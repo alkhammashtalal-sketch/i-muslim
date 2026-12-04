@@ -1753,7 +1753,8 @@
   "situations.graves.name": "Qəbirləri ziyarət",
   "situations.graves.stages.0.items.0.intro": "Qəbirləri ziyarət edəndə deyin:",
   "situations.marriage.name": "Evliliyi təbrik",
-  "situations.marriage.stages.0.items.0.intro": "Evlənənə deyin:"
+  "situations.marriage.stages.0.items.0.intro": "Evlənənə deyin:",
+  "situations.sleep.stages.0.items.11.intro": "Sağ böyrünüz üstə uzanın, sonra deyin:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Hədisin sözləri ilə",
@@ -2048,7 +2049,10 @@
   "timeName.evening": "Axşam",
   "timeName.night": "Gecə",
   "binbazSeries.noor": "Nur ala əd-Dərb",
-  "binbazSeries.duroos": "Dərslərdəki fətvalar"
+  "binbazSeries.duroos": "Dərslərdəki fətvalar",
+  "timeName.sleep": "Yatarkən",
+  "timeName.waking": "Oyananda",
+  "timesUthaymeen": "İbn Useymin, fətva {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Anlamanızı yoxlayın",

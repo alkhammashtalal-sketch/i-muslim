@@ -1,0 +1,39 @@
+{
+ "_about": "Add-on 0072-add279 §2: the answers of Sheikh Ibn Uthaymeen on the time of the adhkar, as binothaimeen.net's own API serves them (shekhapi.binothaimeen.net/lessons/audios/show/<id>; the site draws its pages in the browser), read 5 Dec 2026: the answer after «الجواب:» verbatim (its HTML tags and the speaker's label «الشيخ:» left out, non-breaking spaces as spaces), the title, the series and tape as the site files it, the old fatwa number (`n`, binothaimeen.net/content/<n>) and the page's link. data/adhkar-times.json quotes them whole (scripts/daily/adhkar279-build.mjs).",
+ "c7faf621-dbde-45f0-9649-edb2ee3fa17a": {
+  "n": "9860",
+  "title": "متى تقال أذكار المساء ؟",
+  "series": "فتاوى نور على الدرب / الشريط رقم [228]",
+  "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D8%AA%D9%82%D8%A7%D9%84%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1%20%D8%9F/c7faf621-dbde-45f0-9649-edb2ee3fa17a?CategoryTree=true",
+  "content": "https://binothaimeen.net/content/9860",
+  "read": "2026-12-05",
+  "answer": "أذكار المساء تكون من مساء النهار، وأول الليل، إلا ما ورد مقيداً بالليل، مثل قوله صلى الله عليه وسلم: «من قرأ آية الكرسي في ليلة لم يزل عليه من الله حافظ ولا يقربه شيطان حتى يصبح»، فإنه يتقيد بما قيد به، وهكذا أذكار الصباح تبتدئ من طلوع الفجر إلى أول النهار بعد طلوع الشمس، إلا ما قيد بالنهار، فإنه يتقيد به حسب ما جاء فيه السنة."
+ },
+ "5d3a162c-ee6b-4e73-a32d-5341f7fa4860": {
+  "n": "12621",
+  "title": "متى وقت أذكار الصباح والمساء",
+  "series": "فتاوى نور على الدرب / الشريط رقم [350]",
+  "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/5d3a162c-ee6b-4e73-a32d-5341f7fa4860?CategoryTree=true",
+  "content": "https://binothaimeen.net/content/12621",
+  "read": "2026-12-05",
+  "answer": "الأمر في هذا واسع، فأذكار الصباح من حين يطلع الفجر إلى أن ترتفع الشمس ضحى، وأذكار المساء من حين أن تصفر الشمس إلى منتصف الليل أو قريباً منه، لكن أحياناً تأتي أذكار معينة محددة مثل من قرأ آية الكرسي في ليلة لم يزل عليه من الله حافظ ولا يقربه الشيطان حتى يصبح، فما قيد بالليل فهو في الليل. نعم."
+ },
+ "7a36f583-f293-47d5-acd6-a3a7fa6b8738": {
+  "n": "5754",
+  "title": "وقت أذكار الصباح والمساء",
+  "series": "لقاءات الباب المفتوح / لقاء الباب المفتوح [192]",
+  "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/7a36f583-f293-47d5-acd6-a3a7fa6b8738?CategoryTree=true",
+  "content": "https://binothaimeen.net/content/5754",
+  "read": "2026-12-05",
+  "answer": "المعروف أن المساء يكون من الزوال إلى منتصف الليل، وأن الصباح يكون من طلوع الفجر إلى الزوال.\nلكن كلما قرب من الفجر مثلاً فهو أدنى إلى الإصابة، وكلما قرب إلى المساء فهو أدنى إلى الإصابة، لكن هناك أشياء ينص على أنها بعد الغروب، مثل: «من قرأ آية الكرسي في ليلة» ومثل: «من قرأ في ليلته الآيتين من آخر سورة البقرة كفتاه» فالمهم ما قيد في الليل فهو بالليل، وما لم يقيد فالمساء واسع."
+ },
+ "c1a7ee32-aa6a-4d49-ac0a-1f181f6855d5": {
+  "n": "2001",
+  "title": "هل تقرأ الأذكار عند النوم في النهار ؟",
+  "series": "لقاءات الباب المفتوح / لقاء الباب المفتوح [5]",
+  "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%87%D9%84%20%D8%AA%D9%82%D8%B1%D8%A3%20%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D9%86%D9%88%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%20%D8%9F/c1a7ee32-aa6a-4d49-ac0a-1f181f6855d5?CategoryTree=true",
+  "content": "https://binothaimeen.net/content/2001",
+  "read": "2026-12-05",
+  "answer": "الذي يظهر لي أن أذكار النوم الواردة إنما هي في نوم الليل، لكن لا حرج على الإنسان أن يقولها في نوم النهار؛ لأنها أذكار، وليس هناك نص صريح في أن الرسول -صلى الله عليه وسلم- كان لا يقولها إلا في نوم الليل."
+ }
+}

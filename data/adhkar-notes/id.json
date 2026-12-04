@@ -6,6 +6,18 @@
   "url": "https://hadeethenc.com/id/home"
  },
  "rows": {
+  "3731:hints:1": {
+   "text": "2- Berzikir dan beribadah kepada Allah Ta'ala akan melahirkan kesungguhan hati dan kelapangan dada, mengusir kemalasan, dan mengangkat kesusahan dan amarah, karena ibadah dan zikir dapat mengusir setan, sedangkan amarah dan kemalasan itu adalah bisikannya.",
+   "version": "v1.22.0"
+  },
+  "3731:hints:7": {
+   "text": "8- Ibnu Ḥajar Al-'Asqalāniy berkata, \"Untuk zikir ini tidak ditentukan bacaan zikir khusus yang tidak dapat digantikan dengan bacaan zikir lain. Bahkan, semua hal yang bisa dianggap sebagai zikir kepada Allah bisa dibaca, termasuk membaca Al-Qur`an, membaca hadis Nabi, dan menyibukkan diri dengan ilmu agama. Namun, zikir yang paling utama dibaca ialah yang terdapat dalam sabda Nabi ﷺ: \"Siapa yang terbangun di malam hari lalu membaca, 'Lā ilāha illallāh waḥdahu lā syarīka lah, lahul-mulku walahul-ḥamdu wa huwa 'alā kulli syai`in qadīr. Al-ḥamdu lillāh wa subḥānallāh wa lā ilāha illallāh wallāhu akbar wa lā ḥaula wa lā quwwata illā billāh (Tidak ada sembahan yang benar kecuali Allah semata, tidak ada sekutu bagi-Nya. Milik-Nya seluruh kerajaan, milik-Nya seluruh pujian, dan Dia Mahakuasa atas segala sesuatu. Segala pujian hanya milik Allah. Mahasuci Allah. Tidak ada sembahan yang benar kecuali Allah. Allah Mahabesar. Tidak ada upaya dan kekuatan kecuali dengan pertolongan Allah)', lalu ia membaca, 'Allāhumma-gfir lī (Ya Allah, ampuni aku), atau ia berdoa, niscaya doanya dikabulkan, jika kemudian ia berwudu maka salatnya diterima.\" (HR. Bukhari)",
+   "version": "v1.22.0"
+  },
+  "3731:text": {
+   "text": "Abu Hurairah -raḍiyallāhu 'anhu- meriwayatkan bahwa Rasulullah ﷺ bersabda, \"Setan membuat tiga ikatan di ujung belakang kepala salah seorang kalian ketika tidur. Setiap ikatan ia tepuk (dengan mengatakan), 'Bagimu malam yang panjang, maka tidurlah!' Jika orang tersebut bangun lalu berzikir kepada Allah Ta'ala, terlepaslah satu ikatan. Lalu jika dia berwudu, terlepaslah satu ikatan yang lain. Kemudian jika dia mengerjakan salat, terlepaslah seluruh ikatan itu. Sebab itu, dia memasuki waktu pagi dengan semangat dan jiwa yang baik. Tetapi jika tidak demikian, pasti dia memasuki waktu pagi dengan jiwa yang jelek dan malas.\"",
+   "version": "v1.22.0"
+  },
   "4177:text": {
    "text": "Abu Musa -raḍiyallāhu 'anhu- meriwayatkan, Nabi ﷺ bersabda, \"Perumpamaan orang yang mengingat Tuhannya dengan orang yang tidak mengingat-Nya, seperti perbandingan orang hidup dengan orang mati.\"\nDalam redaksi Muslim disebutkan: \"Perumpamaan rumah yang di dalamnya ada zikir kepada Allah dan rumah yang di dalamnya tidak ada zikir kepada Allah, seperti perbandingan orang yang hidup dengan orang yang mati.\"",
    "version": "v1.22.0"
@@ -26,12 +38,24 @@
    "text": "5- Bimbingan untuk membaca zikir-zikir yang jāmi', yaitu bacaan yang lafaznya sedikit tetapi diberikan keutamaan dan pahala yang besar.",
    "version": "v1.22.0"
   },
+  "6076:hints:1": {
+   "text": "2- Zikir ini tidak dibaca kecuali sebelum tidur malam karena redaksinya dalam riwayat Muslim pada riwayat Mu'āż dari Syu'bah adalah: \"Apabila kalian berdua telah bersiap-siap tidur malam ...\"",
+   "version": "v1.22.0"
+  },
+  "6076:hints:4": {
+   "text": "5- Ibnu Ḥajar Al-'Asqalāniy berkata, \"Orang yang merutinkannya tidak akan mengalami masalah dengan banyak pekerjaan dan tidak pula akan menyulitkannya walaupun ia mengalami kelelahan.\"",
+   "version": "v1.22.0"
+  },
   "6082:hints:0": {
    "text": "1- Anjuran membaca Surah Al-Ikhlāṣ dan Al-Mu'awwiżatān ketika pagi dan petang bahwa itu benteng dari segala keburukan.",
    "version": "v1.22.0"
   },
   "6093:hints:0": {
    "text": "1- Anjuran membaca zikir ini di pagi dan sore hari agar seseorang terjaga dengan izin Allah Ta'ala dari ditimpa keburukan secara tiba-tiba, keburukan musibah atau lainnya.",
+   "version": "v1.22.0"
+  },
+  "6167:hints:2": {
+   "text": "3- As-Sindi berkata, \"Doa beliau: 'Ya Allah, lindungilah aku dari azab-Mu', di dalamnya terkandung pelajaran agar orang yang berakal menjadikan tidur sebagai sarana untuk mengingat kematian dan kebangkitan setelahnya.\"",
    "version": "v1.22.0"
   },
   "6260:text": {
@@ -44,6 +68,10 @@
   },
   "6274:hints:2": {
    "text": "3- Waktu malam dimulai dengan tenggelam matahari dan berakhir dengan terbit fajar.",
+   "version": "v1.22.0"
+  },
+  "65060:hints:0": {
+   "text": "Anjuran membaca surah Al-Ikhlāṣ, Al-Falaq, dan An-Nās sebelum tidur, lalu meniup serta mengusap bagian tubuh yang terjangkau.",
    "version": "v1.22.0"
   }
  }

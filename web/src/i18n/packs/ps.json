@@ -1729,7 +1729,8 @@
   "situations.graves.name": "د قبرونو زیارت",
   "situations.graves.stages.0.items.0.intro": "کله چې د قبرونو زیارت ته ځئ، ووایاست:",
   "situations.marriage.name": "د واده مبارکي",
-  "situations.marriage.stages.0.items.0.intro": "هغه چا ته چې واده یې کړی، ووایاست:"
+  "situations.marriage.stages.0.items.0.intro": "هغه چا ته چې واده یې کړی، ووایاست:",
+  "situations.sleep.stages.0.items.11.intro": "پر ښي اړخ پرېوځئ، بیا ووایاست:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "د حدیث په الفاظو",
@@ -2024,7 +2025,10 @@
   "timeName.evening": "ماښام",
   "timeName.night": "شپه",
   "binbazSeries.noor": "نور على الدرب",
-  "binbazSeries.duroos": "د درسونو فتواوې"
+  "binbazSeries.duroos": "د درسونو فتواوې",
+  "timeName.sleep": "د ویده کېدو پر مهال",
+  "timeName.waking": "د راویښېدو پر مهال",
+  "timesUthaymeen": "ابن عثیمین، فتوا {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",

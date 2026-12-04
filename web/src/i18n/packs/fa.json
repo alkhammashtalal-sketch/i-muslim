@@ -1728,7 +1728,8 @@
   "situations.graves.name": "زیارت قبور",
   "situations.graves.stages.0.items.0.intro": "هنگامی که به زیارت قبرها می‌روید، بگویید:",
   "situations.marriage.name": "تبریک ازدواج",
-  "situations.marriage.stages.0.items.0.intro": "به کسی که ازدواج کرده، بگویید:"
+  "situations.marriage.stages.0.items.0.intro": "به کسی که ازدواج کرده، بگویید:",
+  "situations.sleep.stages.0.items.11.intro": "بر پهلوی راست بخوابید، سپس بگویید:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "با الفاظ حدیث",
@@ -2023,7 +2024,10 @@
   "timeName.evening": "شام",
   "timeName.night": "شب",
   "binbazSeries.noor": "نور علی الدرب",
-  "binbazSeries.duroos": "فتواهای درس‌ها"
+  "binbazSeries.duroos": "فتواهای درس‌ها",
+  "timeName.sleep": "هنگام خواب",
+  "timeName.waking": "هنگام بیدار شدن",
+  "timesUthaymeen": "ابن عثیمین، فتوای {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "فهم خود را بسنجید",

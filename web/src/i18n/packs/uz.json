@@ -1735,7 +1735,8 @@
   "situations.graves.name": "Қабрларни зиёрат қилиш",
   "situations.graves.stages.0.items.0.intro": "Қабрларни зиёрат қилганингизда айтинг:",
   "situations.marriage.name": "Никоҳ билан табриклаш",
-  "situations.marriage.stages.0.items.0.intro": "Уйланган кишига айтинг:"
+  "situations.marriage.stages.0.items.0.intro": "Уйланган кишига айтинг:",
+  "situations.sleep.stages.0.items.11.intro": "Ўнг ёнингиз билан ётинг, сўнг айтинг:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Ҳадис лафзи билан",
@@ -2030,7 +2031,10 @@
   "timeName.evening": "Кеч",
   "timeName.night": "Кеча",
   "binbazSeries.noor": "Нурун ъалад-дарб",
-  "binbazSeries.duroos": "Дарслардаги фатволар"
+  "binbazSeries.duroos": "Дарслардаги фатволар",
+  "timeName.sleep": "Ухлаш олдидан",
+  "timeName.waking": "Уйғонганда",
+  "timesUthaymeen": "Ибн Усаймин, фатво {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Тушунганингизни текширинг",

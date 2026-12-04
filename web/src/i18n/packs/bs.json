@@ -1771,7 +1771,8 @@
   "situations.graves.name": "Posjeta mezarima",
   "situations.graves.stages.0.items.0.intro": "Kada posjetite mezare, recite:",
   "situations.marriage.name": "Čestitka za brak",
-  "situations.marriage.stages.0.items.0.intro": "Onome ko se oženio, recite:"
+  "situations.marriage.stages.0.items.0.intro": "Onome ko se oženio, recite:",
+  "situations.sleep.stages.0.items.11.intro": "Legnite na desnu stranu, zatim recite:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Riječima hadisa",
@@ -2069,7 +2070,10 @@
   "timeName.evening": "Večer",
   "timeName.night": "Noć",
   "binbazSeries.noor": "Nur ala ad-Darb",
-  "binbazSeries.duroos": "Fetve s predavanja"
+  "binbazSeries.duroos": "Fetve s predavanja",
+  "timeName.sleep": "Pred spavanje",
+  "timeName.waking": "Pri buđenju",
+  "timesUthaymeen": "Ibn Usejmin, fetva {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",

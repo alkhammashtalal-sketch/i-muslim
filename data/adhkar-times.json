@@ -1,5 +1,5 @@
 {
- "_about": "Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, and Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026), each with its link. `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).",
+ "_about": "Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026) and Sheikh Ibn Uthaymeen’s from binothaimeen.net’s API (read 5 Dec 2026), each with its link; the lists of batch 2 are the situations «النوم» (sleep) and «الاستيقاظ» (waking). `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).",
  "status": "proposed",
  "lists": {
   "morning": {
@@ -38,6 +38,46 @@
      "text": [
       "وهكذا في الصباح يأتي بالأذكار الشرعية بعد صلاة الفجر، أو بعد طلوع الشمس، نعم."
      ]
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "9860",
+     "title": "متى تقال أذكار المساء ؟",
+     "series": "فتاوى نور على الدرب / الشريط رقم [228]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D8%AA%D9%82%D8%A7%D9%84%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1%20%D8%9F/c7faf621-dbde-45f0-9649-edb2ee3fa17a?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "أذكار المساء تكون من مساء النهار، وأول الليل، إلا ما ورد مقيداً بالليل،",
+      "فإنه يتقيد بما قيد به، وهكذا أذكار الصباح تبتدئ من طلوع الفجر إلى أول النهار بعد طلوع الشمس، إلا ما قيد بالنهار، فإنه يتقيد به حسب ما جاء فيه السنة."
+     ],
+     "cutHadith": true
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "12621",
+     "title": "متى وقت أذكار الصباح والمساء",
+     "series": "فتاوى نور على الدرب / الشريط رقم [350]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/5d3a162c-ee6b-4e73-a32d-5341f7fa4860?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "الأمر في هذا واسع، فأذكار الصباح من حين يطلع الفجر إلى أن ترتفع الشمس ضحى، وأذكار المساء من حين أن تصفر الشمس إلى منتصف الليل أو قريباً منه، لكن أحياناً تأتي أذكار معينة محددة",
+      "فما قيد بالليل فهو في الليل. نعم."
+     ],
+     "cutHadith": true
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "5754",
+     "title": "وقت أذكار الصباح والمساء",
+     "series": "لقاءات الباب المفتوح / لقاء الباب المفتوح [192]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/7a36f583-f293-47d5-acd6-a3a7fa6b8738?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "المعروف أن المساء يكون من الزوال إلى منتصف الليل، وأن الصباح يكون من طلوع الفجر إلى الزوال.",
+      "لكن كلما قرب من الفجر مثلاً فهو أدنى إلى الإصابة، وكلما قرب إلى المساء فهو أدنى إلى الإصابة، لكن هناك أشياء ينص على أنها بعد الغروب،",
+      "فالمهم ما قيد في الليل فهو بالليل، وما لم يقيد فالمساء واسع."
+     ],
+     "cutHadith": true
     }
    ]
   },
@@ -103,6 +143,46 @@
      ],
      "url": "https://hadeethenc.com/ar/browse/hadith/66086",
      "version": "v1.7.0"
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "9860",
+     "title": "متى تقال أذكار المساء ؟",
+     "series": "فتاوى نور على الدرب / الشريط رقم [228]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D8%AA%D9%82%D8%A7%D9%84%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1%20%D8%9F/c7faf621-dbde-45f0-9649-edb2ee3fa17a?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "أذكار المساء تكون من مساء النهار، وأول الليل، إلا ما ورد مقيداً بالليل،",
+      "فإنه يتقيد بما قيد به، وهكذا أذكار الصباح تبتدئ من طلوع الفجر إلى أول النهار بعد طلوع الشمس، إلا ما قيد بالنهار، فإنه يتقيد به حسب ما جاء فيه السنة."
+     ],
+     "cutHadith": true
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "12621",
+     "title": "متى وقت أذكار الصباح والمساء",
+     "series": "فتاوى نور على الدرب / الشريط رقم [350]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/5d3a162c-ee6b-4e73-a32d-5341f7fa4860?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "الأمر في هذا واسع، فأذكار الصباح من حين يطلع الفجر إلى أن ترتفع الشمس ضحى، وأذكار المساء من حين أن تصفر الشمس إلى منتصف الليل أو قريباً منه، لكن أحياناً تأتي أذكار معينة محددة",
+      "فما قيد بالليل فهو في الليل. نعم."
+     ],
+     "cutHadith": true
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "5754",
+     "title": "وقت أذكار الصباح والمساء",
+     "series": "لقاءات الباب المفتوح / لقاء الباب المفتوح [192]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/7a36f583-f293-47d5-acd6-a3a7fa6b8738?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "المعروف أن المساء يكون من الزوال إلى منتصف الليل، وأن الصباح يكون من طلوع الفجر إلى الزوال.",
+      "لكن كلما قرب من الفجر مثلاً فهو أدنى إلى الإصابة، وكلما قرب إلى المساء فهو أدنى إلى الإصابة، لكن هناك أشياء ينص على أنها بعد الغروب،",
+      "فالمهم ما قيد في الليل فهو بالليل، وما لم يقيد فالمساء واسع."
+     ],
+     "cutHadith": true
     }
    ]
   },
@@ -128,6 +208,110 @@
       "ما دَلَّ الدليل على كون الذِّكْر له وقت مُعَيّن في الليل كقراءة آخر آيتين من سورة البقرة فإنها تكون ليلًا بعد غروب الشمس."
      ],
      "url": "https://hadeethenc.com/ar/browse/hadith/5485",
+     "version": "v1.7.0"
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "9860",
+     "title": "متى تقال أذكار المساء ؟",
+     "series": "فتاوى نور على الدرب / الشريط رقم [228]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D8%AA%D9%82%D8%A7%D9%84%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1%20%D8%9F/c7faf621-dbde-45f0-9649-edb2ee3fa17a?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "أذكار المساء تكون من مساء النهار، وأول الليل، إلا ما ورد مقيداً بالليل،",
+      "فإنه يتقيد بما قيد به، وهكذا أذكار الصباح تبتدئ من طلوع الفجر إلى أول النهار بعد طلوع الشمس، إلا ما قيد بالنهار، فإنه يتقيد به حسب ما جاء فيه السنة."
+     ],
+     "cutHadith": true
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "12621",
+     "title": "متى وقت أذكار الصباح والمساء",
+     "series": "فتاوى نور على الدرب / الشريط رقم [350]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/5d3a162c-ee6b-4e73-a32d-5341f7fa4860?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "الأمر في هذا واسع، فأذكار الصباح من حين يطلع الفجر إلى أن ترتفع الشمس ضحى، وأذكار المساء من حين أن تصفر الشمس إلى منتصف الليل أو قريباً منه، لكن أحياناً تأتي أذكار معينة محددة",
+      "فما قيد بالليل فهو في الليل. نعم."
+     ],
+     "cutHadith": true
+    },
+    {
+     "source": "binothaimeen",
+     "fatwa": "5754",
+     "title": "وقت أذكار الصباح والمساء",
+     "series": "لقاءات الباب المفتوح / لقاء الباب المفتوح [192]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/7a36f583-f293-47d5-acd6-a3a7fa6b8738?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "المعروف أن المساء يكون من الزوال إلى منتصف الليل، وأن الصباح يكون من طلوع الفجر إلى الزوال.",
+      "لكن كلما قرب من الفجر مثلاً فهو أدنى إلى الإصابة، وكلما قرب إلى المساء فهو أدنى إلى الإصابة، لكن هناك أشياء ينص على أنها بعد الغروب،",
+      "فالمهم ما قيد في الليل فهو بالليل، وما لم يقيد فالمساء واسع."
+     ],
+     "cutHadith": true
+    }
+   ]
+  },
+  "sleep": {
+   "say": [
+    {
+     "source": "binothaimeen",
+     "fatwa": "2001",
+     "title": "هل تقرأ الأذكار عند النوم في النهار ؟",
+     "series": "لقاءات الباب المفتوح / لقاء الباب المفتوح [5]",
+     "url": "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%87%D9%84%20%D8%AA%D9%82%D8%B1%D8%A3%20%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D9%86%D9%88%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%20%D8%9F/c1a7ee32-aa6a-4d49-ac0a-1f181f6855d5?CategoryTree=true",
+     "read": "2026-12-05",
+     "text": [
+      "الذي يظهر لي أن أذكار النوم الواردة إنما هي في نوم الليل، لكن لا حرج على الإنسان أن يقولها في نوم النهار؛ لأنها أذكار، وليس هناك نص صريح في أن الرسول -صلى الله عليه وسلم- كان لا يقولها إلا في نوم الليل."
+     ]
+    },
+    {
+     "source": "hadeethenc",
+     "hadith": "6076",
+     "field": "hints",
+     "index": 1,
+     "text": [
+      "هذا الذكر لا يقال إلا في نوم الليل ولفظه عند مسلم من رواية معاذ عن شعبة \"إذا أخذتما مضاجعكما من الليل\"."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/6076",
+     "version": "v1.7.0"
+    },
+    {
+     "source": "hadeethenc",
+     "hadith": "65260",
+     "field": "explanation",
+     "index": 0,
+     "cut": true,
+     "text": [
+      "فهذه من الأذكار المشروعة في الليل، ومن ذلك قبل النوم."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/65260",
+     "version": "v1.7.0"
+    }
+   ]
+  },
+  "waking": {
+   "say": [
+    {
+     "source": "hadeethenc",
+     "hadith": "65913",
+     "field": "hints",
+     "index": 1,
+     "text": [
+      "معنى ذكر الله تعالى عند الصباح، ليكون مفتتح الأعمال وابتداؤها ذكر الله، وكذلك ذكر الله عند النوم ليختم عمله بذكر الله تعالى، فتكتب الحفظة في أول صحيفته عملًا صالحًا وتختمها بمثله، فيرجى له مغفرة ما بين ذلك من ذنوبه."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/65913",
+     "version": "v1.7.0"
+    },
+    {
+     "source": "hadeethenc",
+     "hadith": "3731",
+     "field": "hints",
+     "index": 7,
+     "text": [
+      "قال ابن حجر العسقلاني: لا يتعين للذكر شيء مخصوص لا يجزئ غيره، بل كل ما صدق عليه ذكر الله أجزأ، ويدخل فيه تلاوة القرآن، وقراءة الحديث النبوي، والاشتغال بالعلم الشرعي، وأولى ما يذكر به قول النبي صلى الله عليه وسلم: من تعار من الليل فقال: (لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير، الحمد لله، وسبحان الله، ولا إله إلا الله، والله أكبر، ولا حول ولا قوة إلا بالله، ثم قال: اللهم اغفر لي، أو دعا استجيب له، فإن توضأ قُبلت صلاته) رواه البخاري."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/3731",
      "version": "v1.7.0"
     }
    ]

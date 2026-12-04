@@ -24,12 +24,14 @@ vi.stubGlobal('localStorage', new MemStorage())
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = <T,>(rel: string) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')) as T
 type Words = { id: string; words: string[]; grade: string; attribution: string; url: string }
-type Virtue = { id: string; kind: 'stated' | 'other' | 'none'; words?: string[]; other?: Words; explain?: { field: string; index: number; text: string } }
+type Virtue = { id: string; at?: string; kind: 'stated' | 'other' | 'none'; words?: string[]; other?: Words; explain?: { field: string; index: number; text: string } }
 const virtues = read<{ status: string; general: Words; virtues: Virtue[] }>('data/adhkar-virtues.json')
 type Say = { source: string; fatwa?: number; hadith?: string; field?: string; index?: number; cut?: boolean; url: string; text: string[] }
 const times = read<{ status: string; lists: Record<string, { differ?: boolean; say: Say[] }> }>('data/adhkar-times.json')
 const split = read<{ items: { id: string; parts: string[]; quran?: unknown; widget?: string; proposed?: string; extra?: boolean }[] }>('data/adhkar-split.json')
 const highlights = read<{ highlights: { id: string; segments: string[] }[] }>('data/adhkar-highlights.json').highlights
+const uthaymeen = read<Record<string, { n: number; url: string; answer: string }>>('data/adhkar-sources/binothaimeen-times.json')
+const mawaqif = read<{ situations: { id: string; stages: { items: { hadith: string; proposed?: string }[] }[] }[] }>('data/mawaqif.json')
 const binbaz = read<Record<string, { url: string; answer: string }>>('data/adhkar-sources/binbaz-times.json')
 
 const { PARTS, partItems, widgetItems, boxText } = await import('../../web/src/v2/daily/adhkar/adhkar-model')
@@ -42,7 +44,7 @@ const { num } = await import('../../web/src/v2/daily/format')
 
 const strip = (s: string) => s.replace(/[ً-ْٰـ‌‍]/g, '').replace(/\s+/g, ' ').trim()
 type Row = { id: string; lang: string; hadeeth: string; grade: string; attribution: string; class: string; mawquf?: boolean }
-const ids = new Set([...split.items.map((x) => x.id), virtues.general.id, ...virtues.virtues.flatMap((v) => (v.other ? [v.other.id] : []))])
+const ids = new Set([...split.items.map((x) => x.id), virtues.general.id, ...virtues.virtues.flatMap((v) => [v.id, ...(v.other ? [v.other.id] : [])])])
 const ar = new Map<string, Row>()
 if (HAS_HADITH)
   for (const l of hadithLinesOf(ids)) {
@@ -64,24 +66,36 @@ describe('the three lists, each in its time (add279 §2)', () => {
     for (const id of night) expect(split.items.find((x) => x.id === id)!.parts).toEqual(['night'])
   })
   it('every list has its time from the sources, each with its link; the evening\'s differing words said (rule 11)', () => {
-    for (const p of PARTS) {
+    // the three lists, and (batch 2) «النوم» and «الاستيقاظ»
+    for (const p of [...PARTS, 'sleep', 'waking']) {
       const l = times.lists[p]
       expect(l?.say.length, p).toBeGreaterThan(0)
       for (const x of l.say) {
-        expect(x.url, p).toMatch(/^https:\/\/(binbaz\.org\.sa\/fatwas\/\d+\/|hadeethenc\.com\/ar\/browse\/hadith\/\d+$)/)
+        expect(x.url, p).toMatch(/^https:\/\/(binbaz\.org\.sa\/fatwas\/\d+\/[^/]+|hadeethenc\.com\/ar\/browse\/hadith\/\d+|binothaimeen\.net\/ar\/voice_library\/lessonDetails\/[^/]+\/[^/]+\/[0-9a-f-]{36}\?CategoryTree=true)$/)
         expect(x.text.join('').trim().length, p).toBeGreaterThan(10)
         if (x.source === 'binbaz') for (const t of x.text) expect(binbaz[String(x.fatwa)].answer, `${p} ${x.fatwa}`).toContain(t)
+        if (x.source === 'binothaimeen') {
+          const f = Object.values(uthaymeen).find((y) => y.n === x.fatwa)!
+          for (const t of x.text) expect(f.answer, `${p} ${x.fatwa}`).toContain(t)
+          // review-1 (rules 4 and 10): no hadith's words inside an answer unless HadeethEnc's; a cut is marked
+          expect(x.text.join(' '), `${p} ${x.fatwa}`).not.toMatch(/«|آية الكرسي في ليلة|في ليلته الآيتين/)
+          expect(!!(x as { cutHadith?: boolean }).cutHadith, `${p} ${x.fatwa}`).toBe(x.text.length > 1)
+        }
       }
     }
     expect(times.lists.evening.differ).toBe(true)
     // both sources, for the morning and the evening
-    for (const p of ['morning', 'evening']) expect(new Set(times.lists[p].say.map((x) => x.source))).toEqual(new Set(['hadeethenc', 'binbaz']))
+    for (const p of ['morning', 'evening']) expect(new Set(times.lists[p].say.map((x) => x.source))).toEqual(new Set(['hadeethenc', 'binbaz', 'binothaimeen']))
   })
 })
 
 describe('the virtue of each dhikr (add279 §4)', () => {
-  it('every dhikr of the three lists has its entry, and nothing else has one', () => {
-    expect(virtues.virtues.map((v) => v.id).sort()).toEqual(split.items.map((x) => x.id).sort())
+  it('every dhikr of the three lists and (batch 2) of «النوم» and «الاستيقاظ» has its entry, and nothing else has one', () => {
+    const sit = (id: string) => mawaqif.situations.find((x) => x.id === id)!.stages.flatMap((st) => st.items.map((it) => it.hadith))
+    const want = new Set([...split.items.map((x) => x.id), ...sit('sleep'), ...sit('waking')])
+    expect([...new Set(virtues.virtues.map((v) => v.id))].sort()).toEqual([...want].sort())
+    // an entry for one situation names one the hadith is in (65913 on waking)
+    for (const v of virtues.virtues) if (v.at) expect(sit(v.at), `${v.id}@${v.at}`).toContain(v.id)
     for (const v of virtues.virtues) {
       expect(['stated', 'other', 'none'], v.id).toContain(v.kind)
       if (v.kind === 'stated') expect(v.words?.length, v.id).toBeGreaterThan(0)
@@ -187,7 +201,7 @@ describe('the sources\' own words, and every language\'s HadeethEnc row (scripts
   it('no machine text: every language\'s row is HadeethEnc\'s, by key of a text the two files show', () => {
     const keys = new Set<string>([
       `${virtues.general.id}:text`,
-      ...virtues.virtues.flatMap((v) => [...(v.other ? [`${v.other.id}:text`] : []), ...(v.explain ? [`${v.id}:${v.explain.field}:${v.explain.index}`] : [])]),
+      ...virtues.virtues.flatMap((v) => [...(v.other ? [`${v.other.id}:text`] : []), ...(v.explain ? [`${(v.explain as { from?: string }).from ?? v.id}:${v.explain.field}:${v.explain.index}`] : [])]),
       ...Object.values(times.lists).flatMap((l) => l.say.filter((x) => x.source === 'hadeethenc' && !x.cut).map((x) => `${x.hadith}:${x.field}:${x.index}`)),
     ])
     for (const f of fs.readdirSync(path.join(ROOT, 'data/adhkar-notes'))) {

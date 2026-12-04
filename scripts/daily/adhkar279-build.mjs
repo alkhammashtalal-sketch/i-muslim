@@ -25,6 +25,8 @@ const P = (...x) => path.join(ROOT, ...x)
 const PROC = process.env.PROCESSED_DIR ? path.resolve(process.env.PROCESSED_DIR) : P('data/processed')
 const FILES = ['hadith.jsonl', 'hadith-add216.jsonl', 'hadith-add269.jsonl'].map((f) => path.join(PROC, f)).filter((f) => fs.existsSync(f))
 const BINBAZ = P('data/adhkar-sources/binbaz-times.json')
+// Batch 2: Sheikh Ibn Uthaymeen's answers, read from binothaimeen.net's own API (its pages are drawn in the browser).
+const UTHAYMEEN = P('data/adhkar-sources/binothaimeen-times.json')
 export const OUT_VIRTUES = P('data/adhkar-virtues.json')
 export const OUT_TIMES = P('data/adhkar-times.json')
 export const OUT_NOTES = P('data/adhkar-notes')
@@ -56,6 +58,26 @@ const VIRTUES = [
   { id: '65260', kind: 'other', other: { id: '6260', words: ['من القرآن سورة ثلاثون آية شفعت لرجل حتى غفر له، وهي: تبارك الذي بيده الملك'] } },
   { id: '3006', kind: 'none' },
   { id: '5485', kind: 'none' },
+  // Batch 2 (add279 §2–§4): «النوم» and «الاستيقاظ» of «أذكار المواقف» (data/mawaqif.json), by hadith; `at` a situation
+  // where the same hadith's dhikr there has its own entry (65913: its sleeping words, and its waking ones).
+  { id: '65913', kind: 'none', explain: { field: 'hints', index: 1 } },
+  {
+    id: '65913',
+    at: 'waking',
+    kind: 'other',
+    other: { id: '3731', words: ['فإن استيقظ فذكر الله، انحلت عقدة'] },
+    explain: { from: '3731', field: 'hints', index: 1 },
+  },
+  { id: '6034', kind: 'none', explain: { field: 'hints', index: 6 } },
+  { id: '65911', kind: 'stated', words: ['فإن مت من ليلتك، فأنت على الفطرة', 'واجعلهن آخر ما تتكلم به'], explain: { field: 'hints', index: 0 } },
+  { id: '6167', kind: 'none', explain: { field: 'hints', index: 2 } },
+  { id: '65912', kind: 'none', explain: { field: 'hints', index: 0 } },
+  { id: '5882', kind: 'none', explain: { field: 'hints', index: 1 } },
+  { id: '6076', kind: 'stated', words: ['فهو خير لكما من خادم'], explain: { field: 'hints', index: 4 } },
+  { id: '65060', kind: 'none', explain: { field: 'hints', index: 0 } },
+  { id: '65725', kind: 'stated', words: ['استجيب له، فإن توضأ وصلى قبلت صلاته'], explain: { field: 'hints', index: 1 } },
+  // proposed to «النوم» (batch 2): HadeethEnc's own sleep dhikr, of category 308, not in the situation before
+  { id: '6335', kind: 'none', explain: { field: 'hints', index: 0 } },
 ]
 /** The general proof under «لم يثبت له فضل خاص»: the dhikr of Allah in general (متفق عليه). */
 const GENERAL = { id: '4177', words: ['مثل الذي يذكر ربه والذي لا يذكر ربه، مثل الحي والميت'] }
@@ -63,11 +85,30 @@ const GENERAL = { id: '4177', words: ['مثل الذي يذكر ربه والذ�
 // ---- What we choose (§2): by list, the sources' words on its time. ----
 // `hadith`: a whole hint, or the words cut from a paragraph of the explanation (`cut`); `binbaz`: sentences of a saved
 // answer, each found in it whole.
+// `uthaymeen`: a saved answer, whole (batch 2).
+// review-1 (CLAUDE.md §3 rules 4 and 10): a hadith's words inside an answer that are not HadeethEnc's («من قرأ آية الكرسي في
+// ليلة…», and «من قرأ في ليلته الآيتين…» in another wording than 6274's) are cut out, each cut shown «…» and marked
+// `cutHadith`; the answer's own sentences stay whole.
+const IBN_UTHAYMEEN = [
+  {
+    uthaymeen: 'c7faf621-dbde-45f0-9649-edb2ee3fa17a',
+    cut: ['أذكار المساء تكون من مساء النهار، وأول الليل، إلا ما ورد مقيداً بالليل،', 'فإنه يتقيد بما قيد به، وهكذا أذكار الصباح تبتدئ من طلوع الفجر إلى أول النهار بعد طلوع الشمس، إلا ما قيد بالنهار، فإنه يتقيد به حسب ما جاء فيه السنة.'],
+  },
+  {
+    uthaymeen: '5d3a162c-ee6b-4e73-a32d-5341f7fa4860',
+    cut: ['الأمر في هذا واسع، فأذكار الصباح من حين يطلع الفجر إلى أن ترتفع الشمس ضحى، وأذكار المساء من حين أن تصفر الشمس إلى منتصف الليل أو قريباً منه، لكن أحياناً تأتي أذكار معينة محددة', 'فما قيد بالليل فهو في الليل. نعم.'],
+  },
+  {
+    uthaymeen: '7a36f583-f293-47d5-acd6-a3a7fa6b8738',
+    cut: ['المعروف أن المساء يكون من الزوال إلى منتصف الليل، وأن الصباح يكون من طلوع الفجر إلى الزوال.', 'لكن كلما قرب من الفجر مثلاً فهو أدنى إلى الإصابة، وكلما قرب إلى المساء فهو أدنى إلى الإصابة، لكن هناك أشياء ينص على أنها بعد الغروب،', 'فالمهم ما قيد في الليل فهو بالليل، وما لم يقيد فالمساء واسع.'],
+  },
+]
 const TIMES = {
   morning: [
     { hadith: '5490', field: 'hints', index: 2 },
     { binbaz: '14478', cut: ['وأذكار الصباح تكون في أول النهار قبل الصبح، أو بعد صلاة الصبح، أو بعد طلوع الشمس، كله واسع، والحمد لله، نعم.'] },
     { binbaz: '9949', cut: ['وهكذا في الصباح يأتي بالأذكار الشرعية بعد صلاة الفجر، أو بعد طلوع الشمس، نعم.'] },
+    ...IBN_UTHAYMEEN,
   ],
   evening: [
     { hadith: '5490', field: 'hints', index: 2 },
@@ -75,10 +116,22 @@ const TIMES = {
     { binbaz: '14478', cut: ['إن أتى بها قبل غروب الشمس في العصر فحسن، أو بعد الغروب لا بأس،', 'فالمقصود: أن التسبيح والتهليل والمجيء بالأذكار الشرعية يكون في آخر النهار، ويكون في أول الليل، هذه أذكار المساء.'] },
     { binbaz: '28124', cut: ['بعد العصر وبعد المغرب، كلها، الحمد لله.'] },
     { hadith: '66086', field: 'explanation', index: 0, cut: 'وقت المساء وهو من الزوال إلى نصف الليل' },
+    ...IBN_UTHAYMEEN,
   ],
   night: [
     { hadith: '6274', field: 'hints', index: 2 },
     { hadith: '5485', field: 'hints', index: 4 },
+    ...IBN_UTHAYMEEN,
+  ],
+  // batch 2: «النوم» and «الاستيقاظ» (the situations of data/mawaqif.json)
+  sleep: [
+    { uthaymeen: 'c1a7ee32-aa6a-4d49-ac0a-1f181f6855d5' },
+    { hadith: '6076', field: 'hints', index: 1 },
+    { hadith: '65260', field: 'explanation', index: 0, cut: 'فهذه من الأذكار المشروعة في الليل، ومن ذلك قبل النوم.' },
+  ],
+  waking: [
+    { hadith: '65913', field: 'hints', index: 1 },
+    { hadith: '3731', field: 'hints', index: 7 },
   ],
 }
 /** The lists whose time the sources state differently (CLAUDE.md §3 rule 11: said, not settled; add279 §2). */
@@ -133,6 +186,7 @@ const hdeUrl = (id) => `https://hadeethenc.com/ar/browse/hadith/${id}`
 
 export async function build() {
   const ids = new Set([...VIRTUES.map((v) => v.id), ...VIRTUES.flatMap((v) => (v.other ? [v.other.id] : [])), GENERAL.id, ...Object.values(TIMES).flatMap((l) => l.flatMap((x) => (x.hadith ? [x.hadith] : [])))])
+  const uthaymeen = JSON.parse(fs.readFileSync(UTHAYMEEN, 'utf8'))
   const rows = await readRows(ids)
   const ar = (id) => {
     const r = rows.get(id)?.get('ar')
@@ -162,7 +216,7 @@ export async function build() {
   const virtues = VIRTUES.map((v) => {
     const a = ar(v.id)
     // `version`: HadeethEnc's release of the row, shown with its words as its terms ask (review-1)
-    const out = { id: v.id, kind: v.kind, version: a.version ?? null, ...(v.noWhen ? { noWhen: true } : {}) }
+    const out = { id: v.id, ...(v.at ? { at: v.at } : {}), kind: v.kind, version: a.version ?? null, ...(v.noWhen ? { noWhen: true } : {}) }
     if (v.kind === 'stated') out.words = words(v.id, v.words)
     if (v.kind === 'other') {
       const o = ar(v.other.id)
@@ -170,10 +224,12 @@ export async function build() {
       keep(`${v.other.id}:text`, v.other.id, 'text')
     }
     if (v.explain) {
-      const t = pieceOf(a, v.explain.field, v.explain.index)
-      if (!t) throw new Error(`hadith ${v.id}: no ${v.explain.field} ${v.explain.index}`)
-      out.explain = { field: v.explain.field, index: v.explain.index, text: t }
-      keep(`${v.id}:${v.explain.field}:${v.explain.index}`, v.id, v.explain.field, v.explain.index)
+      // `from`: the explanation of the other hadith whose words are the reward (batch 2: 3731)
+      const by = v.explain.from ?? v.id
+      const t = pieceOf(ar(by), v.explain.field, v.explain.index)
+      if (!t) throw new Error(`hadith ${by}: no ${v.explain.field} ${v.explain.index}`)
+      out.explain = { ...(v.explain.from ? { from: by } : {}), field: v.explain.field, index: v.explain.index, text: t }
+      keep(`${by}:${v.explain.field}:${v.explain.index}`, by, v.explain.field, v.explain.index)
     }
     return out
   })
@@ -186,6 +242,12 @@ export async function build() {
     times[list] = {
       ...(DIFFER[list] ? { differ: DIFFER[list] } : {}),
       say: items.map((x) => {
+        if (x.uthaymeen) {
+          const f = uthaymeen[x.uthaymeen]
+          if (!f) throw new Error(`binothaimeen ${x.uthaymeen}: not saved`)
+          for (const c of x.cut ?? []) if (!f.answer.includes(c)) throw new Error(`binothaimeen ${f.n}: «${c}» not in the answer`)
+          return { source: 'binothaimeen', fatwa: f.n, title: f.title, series: f.series, url: f.url, read: f.read, text: x.cut ?? [f.answer], ...(x.cut ? { cutHadith: true } : {}) }
+        }
         if (x.binbaz) {
           const f = binbaz[x.binbaz]
           if (!f) throw new Error(`binbaz ${x.binbaz}: not saved`)
@@ -207,14 +269,14 @@ export async function build() {
 
   const virtuesDoc = {
     _about:
-      'Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
+      'Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `at`: the entry of that hadith’s dhikr in one situation (batch 2, 65913 on waking); `explain.from`: the other hadith whose explanation it is. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
     status: 'proposed',
     general,
     virtues,
   }
   const timesDoc = {
     _about:
-      'Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, and Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026), each with its link. `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
+      'Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026) and Sheikh Ibn Uthaymeen’s from binothaimeen.net’s API (read 5 Dec 2026), each with its link; the lists of batch 2 are the situations «النوم» (sleep) and «الاستيقاظ» (waking). `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
     status: 'proposed',
     lists: times,
   }

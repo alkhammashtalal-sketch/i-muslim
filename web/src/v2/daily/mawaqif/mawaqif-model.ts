@@ -23,6 +23,8 @@ export type MawaqifItem = {
    *  the box ends before the words the takhrij says are not in the sound narrations). */
   note?: string
   intro: Record<Lang, string>
+  /** add-on 0072-add279 (batch 2): proposed to the coordinator; in no situation until the review takes the mark off */
+  proposed?: string
 }
 export type MawaqifStage = { id: string | null; name?: Record<Lang, string>; items: MawaqifItem[] }
 export type Situation = { id: string; icon: string; name: Record<Lang, string>; proposed?: boolean; stages: MawaqifStage[] }
@@ -32,7 +34,17 @@ const DOC = localizeData('data/mawaqif.json', data) as unknown as Doc
 
 // Shown once reviewed, or in a test's preview (mawaqif-shown.ts: the home page asks it without the situations' texts).
 export { mawaqifShown }
-export const situations = (): Situation[] => (mawaqifShown() ? DOC.situations : [])
+// add-on 0072-add279: a proposed item is left out (it is the last of its situation, so the others keep their places and
+// their keys «mq:<situation>-<index>»), unless a test previews it (e2e only, as the adhkar's __adhkar279Preview).
+const preview279 = () => !!(globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview
+let shownCache: { preview: boolean; list: Situation[] } | null = null
+function shownSituations(): Situation[] {
+  const preview = preview279()
+  if (shownCache?.preview !== preview)
+    shownCache = { preview, list: DOC.situations.map((s) => ({ ...s, stages: s.stages.map((st) => ({ ...st, items: st.items.filter((it) => !it.proposed || preview) })) })) }
+  return shownCache.list
+}
+export const situations = (): Situation[] => (mawaqifShown() ? shownSituations() : [])
 export const situation = (id: string) => situations().find((s) => s.id === id) ?? null
 
 /** One page of a situation: a stage's item, in order, across the stages. */

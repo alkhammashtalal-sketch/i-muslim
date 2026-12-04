@@ -6,6 +6,18 @@
   "url": "https://hadeethenc.com/tl/home"
  },
  "rows": {
+  "3731:hints:1": {
+   "text": "Ang pag-alaala kay Allāh (napakataas Siya) at ang pagsamba sa Kanya ay nagsasanhi ng kasiglahan sa kaluluwa at pagkaluwag ng dibdib, nagtataboy ng katamaran at katamlayan, at nag-aalis ng mga pighati at pagkapoot dahil ito ay nagtataboy sa demonyo. Iyan ay mula sa pasaring ng demonyo.",
+   "version": "v1.51.0"
+  },
+  "3731:hints:7": {
+   "text": "Nagsabi pa si Ibnu Ḥajar Al-`Asqalānīy: Walang natatalaga para sa dhikr na isang panalanging itinatangi, na hindi napapalitan ng iba; bagkus ang bawat anumang totoong natatawag na pag-alaala (dhikr) kay Allāh ay sasapat. Napaloloob dito ang pagbigkas ng Qur’ān, ang pagbasa ng ḥadīth na pampropeta, at ang pagpapakaabala sa kaalamang pangkapahayagan. Ang pinakamarapat na nababanggit hinggil dito ay ang sabi ng Propeta (basbasan siya ni Allāh at pangalagaan): {Ang sinumang balisang nagising sa gabi saka nagsabi: \"Lā ilāha illa -llāhu waḥdahu lā sharīka lah. Lahu -lmulku wa-lahu -lḥamdu wa-huwa `alā kulli shay’in qadīr; Alḥamdu lillāh, wa-subḥāna -llāh, wa-lā ilāha illa -llāh, wa-llāhu akbar. Lā ḥawla wa-lā qūwata illā bi-­llāh. (Walang Diyos kundi si Allāh – tanging Siya: walang katambal para sa Kanya. Ukol sa Kanya ang paghahari at ukol sa Kanya ang papuri, at Siya sa bawat bagay ay May-kakayahan. Ang papuri ay ukol kay Allāh, kaluwalhatian kay Allāh, walang Diyos kundi si Allāh, at si Allāh ay pinakadakila. Walang kapangyarihan at walang lakas kundi sa pamamagitan ni Allāh.)\"} (Nagsalaysay nito si Imām Al-Bukhārīy.)",
+   "version": "v1.51.0"
+  },
+  "3731:text": {
+   "text": "Ayon kay Abū Hurayrah (malugod si Allāh sa kanya): {Ang Sugo ni Allāh (basbasan siya ni Allāh at pangalagaan) ay nagsabi: \"Nagbubuhol ang demonyo sa batok ng ulo ng isa sa inyo, kapag ito ay natulog, ng tatlong buhol, na nagtatapik siya sa bawat buhol [at nagsasabi]: Sumaiyo ay isang gabing mahaba, kaya matulog ka. Kung nagising ito saka umalaala ito kay Allāh, may nakakalag na isang buhol; saka kung nagsagawa siya ng wuḍū’, may nakakalag na isang buhol; saka kung nagdasal siya, may nakakalag na isang buhol; saka uumagahin siyang masigla, na kaaya-aya ang kaluluwa; at kung hindi, uumagahin siyang karima-rimarim ang kaluluwa, na tamad.\"}",
+   "version": "v1.51.0"
+  },
   "4177:text": {
    "text": "Ayon kay Abū Mūsā (malugod si Allāh sa kanya) na nagsabi: {Nagsabi ang Propeta (basbasan siya ni Allāh at pangalagaan): \"Ang paghahalintulad sa umaalaala sa Panginoon niya at hindi umaalaala sa Panginoon niya ay tulad ng buhay at patay.\"} Sa pananalita ni Imām Muslim: {\"Ang paghahalintulad sa bahay na inaalaala si Allāh doon at bahay na hindi inaalaala si Allāh doon ay tulad ng buhay at patay.\"}",
    "version": "v1.51.0"
@@ -26,6 +38,14 @@
    "text": "Ang paggabay tungo sa mga malaman sa mga salita na nagdadala ng kaunti mula sa mga pananalita at nagbibigay dahil sa mga ito ng dakila sa kalamangan at gantimpala.",
    "version": "v1.51.0"
   },
+  "6076:hints:1": {
+   "text": "Ang dhikr na ito ay hindi sinasabi malibang sa pagtulog sa gabi at ang pananalita nito sa ganang kay Imām Muslim ay mula sa salaysay ni Mu`ādh ayon kay Shu`bah: \"Kapag humiga kayong dalawa sa mga higaan ninyong dalawa sa gabi.\"",
+   "version": "v1.51.0"
+  },
+  "6076:hints:4": {
+   "text": "Nagsabi si Ibnu Ḥajar Al-`Asqalānīy: Ang sinumang nagtiyaga rito ay hindi napipinsala ng dami ng paggawa at hindi nahihirapan dito kahit pa man nangyari sa kanya ang pagod.",
+   "version": "v1.51.0"
+  },
   "6082:hints:0": {
    "text": "Ang pagsasakaibig-ibig ng pagbigkas ng Sūrah Al-Ikhlāṣ (Qur'ān 112) at dalawang ipinampapakupkop: ang (Qur'ān 113) at ang (Qur'ān 114) sa umaga at gabi at na ang mga ito ay pananggalang sa bawat kasamaan.",
    "version": "v1.51.0"
@@ -34,12 +54,20 @@
    "text": "Ang pagsasakaibig-ibig ng pagsambit ng dhikr na ito sa umaga at gabi upang ang tao ay maging napag-iingatan ayon sa pahintulot ni Allāh (napakataas Siya) laban sa pagdapo sa kanya ng pamimigla ng isang pagsubok o pinsala ng isang kasawiang-palad o tulad niyon.",
    "version": "v1.51.0"
   },
+  "6167:hints:2": {
+   "text": "Nagsabi si As-Sindīy: Ang sabi niya: \"O Allāh, magsanggalang Ka sa akin laban sa pagdurusang dulot Mo\" ay nagsaad ito na nararapat sa nakapag-uunawa na gumawa sa pagtulog niya bilang isang kaparaanan sa pag-alaala sa kamatayan at pagbuhay na matapos nito.",
+   "version": "v1.51.0"
+  },
   "6274:explanation:0": {
    "text": "Nagpabatid ang Propeta (basbasan siya ni Allāh at pangalagaan) na ang sinumang bumigkas ng dalawang huling talata ng Kabanatang Al-Baqarah sa gabi, tunay na si Allāh ay magbibigay-kasapatan sa kanya laban sa kasamaan at kinasusuklaman. Sinabing magbibigay-kasapatan ito sa kanya katumbas ng pagdarasal sa gabi. Sinasabi ring magbibigay-kasapatan ito sa kanya katumbas ng nalalabi sa mga dhikr. Sinabi ring ang dalawang talatang ito ay ang pinakakaunti na sasapat sa pagbigkas ng Qur'ān sa pagdarasal sa gabi. Sinabi rin ang iba pa roon. Marahil ang lahat ng binanggit ay tumpak na sumasaklaw rito ang pananalita.",
    "version": "v1.51.0"
   },
   "6274:hints:2": {
    "text": "Ang gabi ay nagsisimula sa paglubog ng araw at nagwawakas sa pagsapit ng madaling-araw.",
+   "version": "v1.51.0"
+  },
+  "65060:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng pagbigkas ng  ika-112 kabanata, ika-113 kabanata, at ika-114 kabanata ng Qur'ān bago matulog, ang pagbuga sa pamamagitan ng mga ito, at ang pagpahid sa nakakaya mula sa katawan.",
    "version": "v1.51.0"
   }
  }

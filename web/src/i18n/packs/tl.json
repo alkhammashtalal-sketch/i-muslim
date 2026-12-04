@@ -1829,7 +1829,8 @@
   "situations.graves.name": "Pagdalaw sa mga libingan",
   "situations.graves.stages.0.items.0.intro": "Kapag dumalaw ka sa mga libingan, sabihin:",
   "situations.marriage.name": "Pagbati sa kasal",
-  "situations.marriage.stages.0.items.0.intro": "Sa taong ikinasal, sabihin:"
+  "situations.marriage.stages.0.items.0.intro": "Sa taong ikinasal, sabihin:",
+  "situations.sleep.stages.0.items.11.intro": "Humiga sa kanang tagiliran, saka sabihin:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Sa mga salita ng ḥadīth",
@@ -2124,7 +2125,10 @@
   "timeName.evening": "Hapon",
   "timeName.night": "Gabi",
   "binbazSeries.noor": "Nūr ‘ala ad-Darb",
-  "binbazSeries.duroos": "Mga fatwa sa mga aralin"
+  "binbazSeries.duroos": "Mga fatwa sa mga aralin",
+  "timeName.sleep": "Bago matulog",
+  "timeName.waking": "Paggising",
+  "timesUthaymeen": "Ibnu ‘Uthaymīn, fatwa {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Suriin ang pag-unawa mo",

@@ -1720,7 +1720,8 @@
   "situations.graves.name": "墓参り",
   "situations.graves.stages.0.items.0.intro": "墓を訪れたときに、こう言います：",
   "situations.marriage.name": "結婚のお祝い",
-  "situations.marriage.stages.0.items.0.intro": "結婚した人に、こう言います："
+  "situations.marriage.stages.0.items.0.intro": "結婚した人に、こう言います：",
+  "situations.sleep.stages.0.items.11.intro": "右側を下にして横になり、それからこう言います："
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "ハディースの言葉で",
@@ -2012,7 +2013,10 @@
   "timeName.evening": "夕方",
   "timeName.night": "夜",
   "binbazSeries.noor": "ヌール・アラッダルブ",
-  "binbazSeries.duroos": "講義でのファトワー"
+  "binbazSeries.duroos": "講義でのファトワー",
+  "timeName.sleep": "寝る前",
+  "timeName.waking": "目覚めたとき",
+  "timesUthaymeen": "イブン・ウサイミーン、ファトワー {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "理解を確かめる",

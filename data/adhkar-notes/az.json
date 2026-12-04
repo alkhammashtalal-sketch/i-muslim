@@ -10,6 +10,14 @@
    "text": "Qul bu dua ilə Allaha dua etməyə həris olmalıdır, çünki bu dua seyyidul istiğfardır (Bağışlanma istəməyin ən fəzilətli formasıdır).",
    "version": "v1.31.0"
   },
+  "6076:hints:1": {
+   "text": "Bu zikr yalnız gecə yatmazdan əvvəl deyilir və Müslimdə bu hədisin ləfzi Muaz bin Şubədən nəql edilən rəvayətdə bu cürdür: “ Gecə yatağınıza uzandıqda”.",
+   "version": "v1.31.0"
+  },
+  "6076:hints:4": {
+   "text": "İbn Həcər əl-Əsqaləni demişdir: “Kim bu zikri deməkdə davamlı olarsa, çox iş ona zərər verməz və yorulsa belə, bu ona çətin gəlməz.",
+   "version": "v1.31.0"
+  },
   "6082:hints:0": {
    "text": "Səhər-axşam \"İxlas, Fələq və Nəss\" surələrini oxumağın bəyənilən olması və bu bütün şərrdən qorunmadır.",
    "version": "v1.31.0"
@@ -20,6 +28,10 @@
   },
   "6274:hints:2": {
    "text": "Gecə, günəşin batmasıyla başlayır və sübhün girməsiylə - dan yeri ağaranda bitir.",
+   "version": "v1.31.0"
+  },
+  "65060:hints:0": {
+   "text": "Yatmazdan öncə əllərin içinə üfürməklə İxlas, Fələq, Nəs surələrini oxuyub, sonra bədənin bacarıldığı qədər hər yerinə sürtməyin müstəhəb olması.",
    "version": "v1.31.0"
   }
  }

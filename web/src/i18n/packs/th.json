@@ -1725,7 +1725,8 @@
   "situations.graves.name": "การเยี่ยมสุสาน",
   "situations.graves.stages.0.items.0.intro": "เมื่อเยี่ยมสุสาน ให้กล่าวว่า:",
   "situations.marriage.name": "การแสดงความยินดีกับการแต่งงาน",
-  "situations.marriage.stages.0.items.0.intro": "กับผู้ที่แต่งงาน ให้กล่าวว่า:"
+  "situations.marriage.stages.0.items.0.intro": "กับผู้ที่แต่งงาน ให้กล่าวว่า:",
+  "situations.sleep.stages.0.items.11.intro": "นอนตะแคงขวา แล้วกล่าวว่า:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "ตามถ้อยคำของหะดีษ",
@@ -2017,7 +2018,10 @@
   "timeName.evening": "ยามเย็น",
   "timeName.night": "ยามค่ำคืน",
   "binbazSeries.noor": "นูรุน อะลัด-ดัรบ์",
-  "binbazSeries.duroos": "ฟัตวาในบทเรียน"
+  "binbazSeries.duroos": "ฟัตวาในบทเรียน",
+  "timeName.sleep": "ก่อนนอน",
+  "timeName.waking": "เมื่อตื่นนอน",
+  "timesUthaymeen": "อิบนุอุษัยมีน, ฟัตวา {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "ตรวจสอบความเข้าใจของคุณ",

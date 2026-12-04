@@ -27,7 +27,7 @@ import { useSayFiles } from '../mawaqif/say-load'
 import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
-import { TimesPanel, useNotes, VirtueBlock } from './Virtue'
+import { DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type TimeKey } from './Virtue'
 import { watchInk } from '../../ink-centre'
 
 /** The page's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279): the chips both ways, «متى تقال» and
@@ -225,6 +225,8 @@ function SectionCards({ k }: { k: AdhkarSection }) {
   const trFile = useMawaqifTr(content)
   const m2 = useMethod2(content)
   const say = useSayFiles()
+  // add-on 0072-add279 batch 2: the virtues' and the times' texts in the reader's language
+  const notes = useNotes()
   const opened = new URLSearchParams(location.search).get('hadith')
   return (
     <>
@@ -234,6 +236,8 @@ function SectionCards({ k }: { k: AdhkarSection }) {
         const stageHead = (all[i - 1]?.situation.id !== sit.id || all[i - 1]?.step.stage.id !== step.stage.id) && (step.stage.name || ADHKAR_SECTIONS[k].length > 1)
         return (
           <Fragment key={id}>
+            {/* add-on 0072-add279 batch 2: «متى تقال» where a situation with its time begins («النوم»، «الاستيقاظ») */}
+            {all[i - 1]?.situation.id !== sit.id && timesOf(sit.id) && <TimesPanel part={sit.id as TimeKey} notes={notes} />}
             {stageHead && <h2 className="tool-subhead">{step.stage.name ? step.stage.name[lang] : sit.name[lang]}</h2>}
             <DhikrCard
               id={id}
@@ -244,6 +248,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
               tier={/حسن/.test(it.grade) && !/صحيح/.test(it.grade) ? '3' : '1'}
               attribution={it.attribution}
               tr={withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content)}
+              virtue={<DhikrVirtue id={it.hadith} at={sit.id} count={it.count ?? null} when={sit.id} notes={notes} />}
               head={
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>

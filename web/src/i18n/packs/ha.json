@@ -1793,7 +1793,8 @@
   "situations.graves.name": "Ziyarar kaburbura",
   "situations.graves.stages.0.items.0.intro": "Idan ka ziyarci kaburbura, ka ce:",
   "situations.marriage.name": "Taya murnar aure",
-  "situations.marriage.stages.0.items.0.intro": "Ga wanda ya yi aure, ka ce:"
+  "situations.marriage.stages.0.items.0.intro": "Ga wanda ya yi aure, ka ce:",
+  "situations.sleep.stages.0.items.11.intro": "Ka kwanta a gefenka na dama, sannan ka ce:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Da lafazin hadisin",
@@ -2088,7 +2089,10 @@
   "timeName.evening": "Yamma",
   "timeName.night": "Dare",
   "binbazSeries.noor": "Nur ala ad-Darb",
-  "binbazSeries.duroos": "Fatawoyin darussa"
+  "binbazSeries.duroos": "Fatawoyin darussa",
+  "timeName.sleep": "Lokacin kwanciya barci",
+  "timeName.waking": "Lokacin farkawa",
+  "timesUthaymeen": "Ibn Usaimin, fatawa {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",

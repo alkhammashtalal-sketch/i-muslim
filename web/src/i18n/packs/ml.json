@@ -1737,7 +1737,8 @@
   "situations.graves.name": "ഖബറുകൾ സന്ദർശിക്കൽ",
   "situations.graves.stages.0.items.0.intro": "ഖബറുകൾ സന്ദർശിക്കുമ്പോൾ പറയുക:",
   "situations.marriage.name": "വിവാഹ ആശംസ",
-  "situations.marriage.stages.0.items.0.intro": "വിവാഹം കഴിച്ചയാളോട് പറയുക:"
+  "situations.marriage.stages.0.items.0.intro": "വിവാഹം കഴിച്ചയാളോട് പറയുക:",
+  "situations.sleep.stages.0.items.11.intro": "വലതുവശം ചരിഞ്ഞ് കിടന്ന ശേഷം പറയുക:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "ഹദീസിന്റെ വാക്കുകളിൽ",
@@ -2032,7 +2033,10 @@
   "timeName.evening": "പ്രദോഷം",
   "timeName.night": "രാത്രി",
   "binbazSeries.noor": "നൂറുൻ അലദ്ദർബ്",
-  "binbazSeries.duroos": "ക്ലാസുകളിലെ ഫത്‌വകൾ"
+  "binbazSeries.duroos": "ക്ലാസുകളിലെ ഫത്‌വകൾ",
+  "timeName.sleep": "ഉറങ്ങുമ്പോൾ",
+  "timeName.waking": "ഉണരുമ്പോൾ",
+  "timesUthaymeen": "ഇബ്നു ഉഥൈമീൻ, ഫത്‌വ {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "നിങ്ങളുടെ ഗ്രാഹ്യം പരിശോധിക്കുക",

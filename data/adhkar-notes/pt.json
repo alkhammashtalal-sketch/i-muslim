@@ -6,6 +6,18 @@
   "url": "https://hadeethenc.com/pt/home"
  },
  "rows": {
+  "3731:hints:1": {
+   "text": "A lembrança de Allah e a Sua adoração trazem vitalidade à alma, expansão do peito, afastam a preguiça e a indolência, e removem as preocupações e a ira, pois afastam o satanás, que é a fonte de suas sugestões.",
+   "version": "v1.29.0"
+  },
+  "3731:hints:7": {
+   "text": "\"Ibn Hajar al-Asqalani disse: Não se exige uma forma específica de lembrança (dhikr) que não seja substituída por outra, mas tudo o que se encaixa como lembrança de Allah é suficiente. Isso inclui a recitação do Alcorão, a leitura de hadiths, o envolvimento em conhecimento religioso, e o mais recomendável para se lembrar de Allah é a palavra do Profeta صلى الله عليه وسلم: 'Quem acordar durante a noite e disser: \"Não há divindade além de Allah, Único, sem parceiros, a Ele pertence o domínio e a aliança, Ele é sobre tudo capaz, graças a Allah, glorificado seja Allah, não há divindade além de Allah, Allah é o Maior, e não há poder nem força senão em Allah\", e depois pedir: \"Ó Allah, perdoa-me\", ou fizer uma súplica, será atendido, e se fizer a ablução (wudu), sua oração será aceita.' (Relatado por Al-Bukhari).\"",
+   "version": "v1.29.0"
+  },
+  "3731:text": {
+   "text": "Abu Hurairah - Que ALLAH esteja satisfeito com ele - narrou que o Mensageiro de ALLAH - Que a paz e bênçãos de ALLAH estejam sobre ele - disse: \"O diabo dá três nós na nuca de um de vocês quando ele está dormindo. Ele dá a cada nó: 'Esta é uma noite longa, então durma!' Se ele acordar e lembrar de Allah, um nó será desfeito. Se ele fizer ablução (wudu), outro nó será desfeito. E se ele rezar, o terceiro nó será desfeito. Então, ele acorda energizado e com o coração puro. Caso contrário, ele acorda com o coração pesado, preguiçoso.\"",
+   "version": "v1.29.0"
+  },
   "4177:text": {
    "text": "Abu Mussa - Que ALLAH esteja satisfeito com ele - narrou: O Profeta - Que a paz e bênçãos de ALLAH estejam sobre ele - disse: “O exemplo daquele que se recorda do seu Senhor, em comparação com aquele que não recorda, é como o exemplo de uma criatura viva comparada a um morto”; e na versão de Musslim: “O exemplo da casa em que se lembra de Allah, em comparação com a casa em que não se lembra de Allah é como o exemplo de uma (criatura) viva comparada a um morto.”",
    "version": "v1.29.0"
@@ -26,6 +38,14 @@
    "text": "Orientação para utilizar expressões concisas e abrangentes que, apesar de poucas em palavras, trazem imensa virtude e recompensa.",
    "version": "v1.29.0"
   },
+  "6076:hints:1": {
+   "text": "Este zhikr (recordação de Allah) deve ser dito somente ao dormir à noite. No relato de Musslim, narrado por Mu'adh de Shu'bah, é mencionado: “Quando se deitarem à noite.”",
+   "version": "v1.29.0"
+  },
+  "6076:hints:4": {
+   "text": "Ibn Hajar Al-Assqalani disse: Aquele que persiste na prática do zhikr não será prejudicado pela quantidade de trabalho, nem sentirá dificuldade, mesmo que se canse.",
+   "version": "v1.29.0"
+  },
   "6082:hints:0": {
    "text": "\"A recomendação de recitar o Surah Al-Ikhlas (Capítulo da Sinceridade) e os dois últimos Surah's de proteção (Al-Falaq e An-Nas) pela manhã e à noite, pois elas são uma proteção contra todo mal.\"",
    "version": "v1.29.0"
@@ -34,12 +54,20 @@
    "text": "Recomenda-se recitar esse Zhikr (lembrança) pela manhã e á noite para que a pessoa seja protegida, com a permissão de Allah, de qualquer calamidade repentina, infortúnio ou algo similar.",
    "version": "v1.29.0"
   },
+  "6167:hints:2": {
+   "text": "O estudioso As-Sindi comentou: \"Esta súplica ensina que uma pessoa sábia deve usar o momento do sono para lembrar da morte e da ressurreição que virá depois dele.\"",
+   "version": "v1.29.0"
+  },
   "6274:explanation:0": {
    "text": "O Profeta, que a paz e bênçãos de ALLAH estejam sobre ele, informou que quem recitar os dois últimos versos da Surat Al-Baqarah à noite, Allah protegê-lo-á do mal e do dano. Diz-se também que são suficientes para ele no lugar do Qiyamul-Layl (Swaláh facultativo à noite). Diz-se também que lhe são suficientes no lugar de todos os dhikrs regulares. Outros dizem que são a quantidade mínima suficiente de recitação do Alcorão em Qiyamul-Layl. Existem ainda outras opiniões, mas talvez tudo o que foi mencionado esteja correto e incluído no texto do Hadith.",
    "version": "v1.29.0"
   },
   "6274:hints:2": {
    "text": "A noite começa ao pôr do sol e termina ao amanhecer.",
+   "version": "v1.29.0"
+  },
+  "65060:hints:0": {
+   "text": "Recomenda-se recitar a Surah Al-Ikhlas e Al-Mu'awwidhathayn antes de dormir, soprar com eles e esfregar o máximo possível do corpo.",
    "version": "v1.29.0"
   }
  }

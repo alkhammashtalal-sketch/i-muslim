@@ -1851,7 +1851,8 @@
   "situations.graves.name": "Gräberbesuch",
   "situations.graves.stages.0.items.0.intro": "Wenn Sie die Gräber besuchen, sagen Sie:",
   "situations.marriage.name": "Glückwunsch zur Heirat",
-  "situations.marriage.stages.0.items.0.intro": "Zu jemandem, der geheiratet hat, sagen Sie:"
+  "situations.marriage.stages.0.items.0.intro": "Zu jemandem, der geheiratet hat, sagen Sie:",
+  "situations.sleep.stages.0.items.11.intro": "Legen Sie sich auf die rechte Seite, dann sagen Sie:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Im Wortlaut des Hadith",
@@ -2146,7 +2147,10 @@
   "timeName.evening": "Abend",
   "timeName.night": "Nacht",
   "binbazSeries.noor": "Nur ala ad-Darb",
-  "binbazSeries.duroos": "Fatwas aus den Unterrichtsstunden"
+  "binbazSeries.duroos": "Fatwas aus den Unterrichtsstunden",
+  "timeName.sleep": "Vor dem Schlafen",
+  "timeName.waking": "Beim Aufwachen",
+  "timesUthaymeen": "Ibn Uthaimin, Fatwa {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Prüfen Sie Ihr Verständnis",

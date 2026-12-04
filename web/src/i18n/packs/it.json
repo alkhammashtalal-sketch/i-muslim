@@ -1885,7 +1885,8 @@
   "situations.graves.name": "Visitare le tombe",
   "situations.graves.stages.0.items.0.intro": "Quando visiti le tombe, di’:",
   "situations.marriage.name": "Congratularsi per un matrimonio",
-  "situations.marriage.stages.0.items.0.intro": "A chi si è sposato, di’:"
+  "situations.marriage.stages.0.items.0.intro": "A chi si è sposato, di’:",
+  "situations.sleep.stages.0.items.11.intro": "Sdraiati sul fianco destro, poi di’:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Con le parole dell’hadith",
@@ -2183,7 +2184,10 @@
   "timeName.evening": "Sera",
   "timeName.night": "Notte",
   "binbazSeries.noor": "Nur ala ad-Darb",
-  "binbazSeries.duroos": "Fatwa delle lezioni"
+  "binbazSeries.duroos": "Fatwa delle lezioni",
+  "timeName.sleep": "Prima di dormire",
+  "timeName.waking": "Al risveglio",
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifica la tua comprensione",

@@ -1783,7 +1783,8 @@
   "situations.graves.name": "Kuzuru makaburi",
   "situations.graves.stages.0.items.0.intro": "Unapozuru makaburi, sema:",
   "situations.marriage.name": "Kumpongeza aliyeoa",
-  "situations.marriage.stages.0.items.0.intro": "Kwa aliyeoa, sema:"
+  "situations.marriage.stages.0.items.0.intro": "Kwa aliyeoa, sema:",
+  "situations.sleep.stages.0.items.11.intro": "Lala kwa ubavu wako wa kulia, kisha sema:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Kwa maneno ya hadithi",
@@ -2078,7 +2079,10 @@
   "timeName.evening": "Jioni",
   "timeName.night": "Usiku",
   "binbazSeries.noor": "Nur ala ad-Darb",
-  "binbazSeries.duroos": "Fatwa za darsa"
+  "binbazSeries.duroos": "Fatwa za darsa",
+  "timeName.sleep": "Wakati wa kulala",
+  "timeName.waking": "Wakati wa kuamka",
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Pima uelewa wako",

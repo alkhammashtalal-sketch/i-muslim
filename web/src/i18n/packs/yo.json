@@ -73,6 +73,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
    "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesUthaymeen",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/yearTitle",
@@ -1816,7 +1817,8 @@
   "situations.graves.name": "Bibẹ saare wo",
   "situations.graves.stages.0.items.0.intro": "Nigba ti ẹ ba bẹ awọn saare wo, ẹ sọ pe:",
   "situations.marriage.name": "Ikini ku oriire igbeyawo",
-  "situations.marriage.stages.0.items.0.intro": "Fun ẹni ti o ṣe igbeyawo, ẹ sọ pe:"
+  "situations.marriage.stages.0.items.0.intro": "Fun ẹni ti o ṣe igbeyawo, ẹ sọ pe:",
+  "situations.sleep.stages.0.items.11.intro": "Ẹ dubulẹ si ẹgbẹ ọtun yin, lẹyin naa ẹ sọ pe:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Ni awọn ọrọ hadiisi naa",
@@ -2108,7 +2110,10 @@
   "timeName.evening": "Ìrọ̀lẹ́",
   "timeName.night": "Òru",
   "binbazSeries.noor": "Nur ala ad-Darb",
-  "binbazSeries.duroos": "Àwọn fatwa nínú ẹ̀kọ́"
+  "binbazSeries.duroos": "Àwọn fatwa nínú ẹ̀kọ́",
+  "timeName.sleep": "Nígbà tí a bá fẹ́ sùn",
+  "timeName.waking": "Nígbà tí a bá jí",
+  "timesUthaymeen": "Ibn Uthaymeen, fatwa {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Ṣayẹwo oye yin",

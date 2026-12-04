@@ -1775,7 +1775,8 @@
   "situations.graves.name": "Booqashada qabuuraha",
   "situations.graves.stages.0.items.0.intro": "Markaad booqato qabuuraha, dheh:",
   "situations.marriage.name": "Hambalyada guurka",
-  "situations.marriage.stages.0.items.0.intro": "Qofkii guursaday, dheh:"
+  "situations.marriage.stages.0.items.0.intro": "Qofkii guursaday, dheh:",
+  "situations.sleep.stages.0.items.11.intro": "Dhinacaaga midig u seexo, kadib dheh:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Erayada xadiiska",
@@ -2070,7 +2071,10 @@
   "timeName.evening": "Galab",
   "timeName.night": "Habeen",
   "binbazSeries.noor": "Nuur cala ad-Darb",
-  "binbazSeries.duroos": "Fatwooyinka casharrada"
+  "binbazSeries.duroos": "Fatwooyinka casharrada",
+  "timeName.sleep": "Marka la seexanayo",
+  "timeName.waking": "Marka la soo toosayo",
+  "timesUthaymeen": "Ibn Cuthaymiin, fatwo {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Hubi fahamkaaga",

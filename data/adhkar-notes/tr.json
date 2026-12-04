@@ -6,6 +6,18 @@
   "url": "https://hadeethenc.com/tr/home"
  },
  "rows": {
+  "3731:hints:1": {
+   "text": "Allah Teâlâ'yı zikretmek ve O'na ibadet etmek, ruhta hareketlilik ve kalpte neşe meydana getirir. Tembelliği ve uyuşukluğu uzaklaştırır. Sıkıntıyı ve nefreti ortadan kaldırır. Çünkü bunlar Şeytan'ı kovar; zira bu hâller onun vesvesesindendir.",
+   "version": "v1.71.0"
+  },
+  "3731:hints:7": {
+   "text": "“İbn Hacer el-Askalânî şöyle demiştir: Zikir için belirli, özel bir lafız şart değildir. Bilakis Allah’ı zikretme vasfını taşıyan her şey geçerlidir. Buna Kur’ân tilaveti, Nebevî hadislerin okunması ve şer‘î ilimle meşgul olmak da dahildir. Bununla birlikte zikredilmesi en evlâ olan şey, Nebî  -sallallahu aleyhi ve sellem-’in şu sözüdür: Her kim gece uykusundan uyanır da şöyle derse: Allah’tan başka hak ilâh yoktur; O tektir, ortağı yoktur. Mülk O’nundur, hamd O’nadır ve O her şeye kadirdir. Hamd Allah’a mahsustur. Allah’ı tenzih ederim. Allah’tan başka hak ilâh yoktur. Allah en büyüktür. Allah'tan başka güç ve kuvvet yoktur. Sonra da: Allah’ım! Beni bağışla der veya dua ederse, duası kabul edilir. Abdest alırsa namazı da kabul edilir. Buhârî rivayet etmiştir.",
+   "version": "v1.71.0"
+  },
+  "3731:text": {
+   "text": "Ebû Hureyre -radıyallahu anh-'dan rivayet edildiğine göre Rasûlullah -sallallahu aleyhi ve sellem- şöyle buyurmuştur: «Şeytan, sizden biriniz uyuduğu zaman ensesine üç düğüm atar. Her düğümü atarken, düğüm attığı yere vurarak, üzerine uzun bir gece var, yat, uyu der. Eğer kişi uyanır da Allah’ı zikrederse bir düğüm çözülür. Abdest alırsa bir düğüm daha çözülür. Namaz kılarsa bir düğüm daha çözülür. Böylece sabaha dinç ve gönlü huzurlu olarak çıkar. Aksi halde gönlü huzursuz ve tembel olarak sabahlar.»",
+   "version": "v1.71.0"
+  },
   "4177:text": {
    "text": "Ebû Mûsâ -radıyallahu anh-'dan rivayet edildiğine göre, o şöyle demiştir: Peygamber -sallallahu aleyhi ve sellem- şöyle buyurdu: «Rabbini zikreden ile Rabbini zikretmeyen kimsenin misali, diri ile ölünün misali gibidir.» Müslim'de geçen lafızda ise şöyledir: «İçinde Allah'ın anıldığı ev ile içinde Allah'ın anılmadığı evin misali, diri ile ölünün misali gibidir.»",
    "version": "v1.71.0"
@@ -26,12 +38,24 @@
    "text": "Bu hadiste, az sözle çok anlam ifade eden ve söyleyene büyük ecir ve sevap kazandıran kapsamlı zikirlere yönlendirme bulunmaktadır.",
    "version": "v1.71.0"
   },
+  "6076:hints:1": {
+   "text": "Bu zikir sadece gece uykusu sırasında yapılmaktadır. Lafzı, Müslim'de geçen rivayette Muâz'ın Şu'be'den rivayet ettiği şekliyle şöyledir: \"Geceleyin yatacağınız zaman.\"",
+   "version": "v1.71.0"
+  },
+  "6076:hints:4": {
+   "text": "İbn Hacer el-Askalânî şöyle demiştir: Kim bu zikri yapmaya devam ederse çok çalışmaktan zarar görmez, yorulsa bile yaptığı işler o kimseye zor gelmez.",
+   "version": "v1.71.0"
+  },
   "6082:hints:0": {
    "text": "Sabah ve akşam İhlas ve Muavvizeteyn surelerini okumak, her türlü kötülükten korunmak için tavsiye edilmiştir.",
    "version": "v1.71.0"
   },
   "6093:hints:0": {
    "text": "Bu zikrin sabah ve akşam okunması müstehaptır. Öyle ki, insan Allah Teâlâ'nın izniyle başına ansızın bela, zarar, musibet ve benzeri bir olay gelmesinden korunmuş olur.",
+   "version": "v1.71.0"
+  },
+  "6167:hints:2": {
+   "text": "Sindî -rahimehullah- şöyle demiştir: “‘Allah’ım, beni azabından koru’ sözünde, akıl sahibi kimsenin uykuyu, ölümü ve onun ardından gerçekleşecek olan dirilişi hatırlamaya vesile kılması gerektiğine işaret vardır.”",
    "version": "v1.71.0"
   },
   "6260:text": {
@@ -44,6 +68,10 @@
   },
   "6274:hints:2": {
    "text": "Gece, gün batımıyla başlar ve fecrin doğuşu ile biter.",
+   "version": "v1.71.0"
+  },
+  "65060:hints:0": {
+   "text": "Uyumadan önce İhlas ve Muavvizeteyn Sureleri'ni okumak, bu sureleri ele üflemek ve sonrasında vücutta ulaşabildiği yere kadar elleri sürmek müstehaptır.",
    "version": "v1.71.0"
   }
  }

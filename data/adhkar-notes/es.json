@@ -6,6 +6,10 @@
   "url": "https://hadeethenc.com/es/home"
  },
  "rows": {
+  "3731:text": {
+   "text": "Narró Abu Huraira -Al-lah esté complacido con él- que el Mensajero de Al-lah -la paz y las bendiciones de Al-lah sean con él- dijo: “Satán hace tres nudos en la parte trasera de la cabeza de uno de ustedes cuando duerme. Golpea con cada nudo diciendo: ‘la noche es aún larga, así que duerme’. Si se despierta y menciona a Al-lah Enaltecido sea, se abre el primer nudo. Si hace la ablución, se abre el segundo nudo, y si reza, se abren todos los nudos. Se convierte así en una persona activa y de no hacerlo, amanece con una sensación de malestar y pereza.”",
+   "version": "v1.23.0"
+  },
   "4177:text": {
    "text": "De Abu Musa Al-Achaari, que Al-lah esté complacido con él, que el Mensajero, Al-lah le bendiga y le dé paz, dijo: “La diferencia entre el que menciona a su Señor y el que no lo hace es respectivamente como la diferencia entre una persona viva y otra muerta”. En otro relato se transmitió: “La diferencia entre la casa en la que se menciona a Al-lah y la casa en la que no se menciona es respectivamente como la diferencia entre una persona viva y otra muerta.”",
    "version": "v1.23.0"
@@ -28,6 +32,10 @@
   },
   "6274:hints:2": {
    "text": "La noche comienza con el ocaso del sol y termina cuando despunta el alba.",
+   "version": "v1.23.0"
+  },
+  "65060:hints:0": {
+   "text": "Es recomendable recitar la sura de Al Ijlás y las Muawadhatain antes de dormir, soplando en las manos y pasándolas sobre lo que alcance de su cuerpo.",
    "version": "v1.23.0"
   }
  }

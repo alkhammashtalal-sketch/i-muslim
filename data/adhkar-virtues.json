@@ -1,5 +1,5 @@
 {
- "_about": "Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).",
+ "_about": "Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `at`: the entry of that hadith’s dhikr in one situation (batch 2, 65913 on waking); `explain.from`: the other hadith whose explanation it is. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).",
  "status": "proposed",
  "general": {
   "id": "4177",
@@ -127,6 +127,138 @@
    "id": "5485",
    "kind": "none",
    "version": "v1.7.0"
+  },
+  {
+   "id": "65913",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "معنى ذكر الله تعالى عند الصباح، ليكون مفتتح الأعمال وابتداؤها ذكر الله، وكذلك ذكر الله عند النوم ليختم عمله بذكر الله تعالى، فتكتب الحفظة في أول صحيفته عملًا صالحًا وتختمها بمثله، فيرجى له مغفرة ما بين ذلك من ذنوبه."
+   }
+  },
+  {
+   "id": "65913",
+   "at": "waking",
+   "kind": "other",
+   "version": "v1.7.0",
+   "other": {
+    "id": "3731",
+    "words": [
+     "فَإِنِ اسْتَيْقَظَ فَذَكَرَ اللَّهَ، انْحَلَّتْ عُقْدَةٌ"
+    ],
+    "grade": "صحيح",
+    "attribution": "متفق عليه",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3731",
+    "version": "v1.7.0"
+   },
+   "explain": {
+    "from": "3731",
+    "field": "hints",
+    "index": 1,
+    "text": "ذكر الله تعالى وعبادته تُوْرِث النشاطَ في النفس وانْشِرَاح الصَّدر، وتَطْرد الكَسَل والخُمُول، وتُذْهِب الكَرْب والمَقْت؛ لأنها تطرد الشيطان وهذا مِن وسوسته."
+   }
+  },
+  {
+   "id": "6034",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 6,
+    "text": "الحكمة من الأذكار والدعاء عند النوم واليقظة أن تكون خاتمة أعمال المسلم على الطاعة وأول أفعاله على الطاعة."
+   }
+  },
+  {
+   "id": "65911",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "فَإِنْ مُتَّ مِنْ لَيْلَتِكَ، فَأَنْتَ عَلَى الفِطْرَةِ",
+    "وَاجْعَلْهُنَّ آخِرَ مَا تَتَكَلَّمُ بِهِ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "الدعاء عند النوم مرغوب فيه؛ لأنه قد تقبض روحه في نومه، فيكون قد ختم عمله بالدعاء الذي هو من أفضل الأعمال كما ختمه بالوضوء."
+   }
+  },
+  {
+   "id": "6167",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 2,
+    "text": "قال السندي: قوله (اللهم قني عذابك)، فيه أنه ينبغي للعاقل أن يجعل النوم وسيلة لذكر الموت والبعث الذي بعده."
+   }
+  },
+  {
+   "id": "65912",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب النوم على ذكر الله سبحانه وتعالى؛ ليكون خاتمة عمله ذلك."
+   }
+  },
+  {
+   "id": "5882",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "وجود مأوى ومسكن يسكن فيه الإنسان نعمة من الله -تعالى- ينبغي شكره عليها."
+   }
+  },
+  {
+   "id": "6076",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 4,
+    "text": "قال ابن حجر العسقلاني: من واظب عليه لا يتضرر بكثرة العمل ولا يشق عليه ولو حصل له التعب."
+   }
+  },
+  {
+   "id": "65060",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب قراءة سورة الإخلاص والمعوذتين قبل النوم والنفث بهنَّ، ومسح ما استطاع من جسده."
+   }
+  },
+  {
+   "id": "65725",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "استجيب له، فإن توضأ وصلى قبلت صلاته"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "هذا إنما يتفق لمن تعود الذكر واستأنس به، وغلب عليه، حتى صار الذكر له حديث نفسه، في نومه ويقظته، فأُكرِمَ من اتصف بذلك بإجابة دعوته، وقبول صلاته."
+   }
+  },
+  {
+   "id": "6335",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب النوم على الجانب الأيمن وقول هذا الدعاء."
+   }
   }
  ]
 }

@@ -25,7 +25,9 @@ export type VirtueStrings = {
   /** review-1: the fatwa's section on binbaz.org.sa, as its page names it (kind/2, kind/3), {series} in timesBinbaz */
   binbazSeries: { noor: string; duroos: string }
   timesHde: string
-  timeName: Record<'morning' | 'evening' | 'night', string>
+  /** batch 2: Sheikh Ibn Uthaymeen's answer, by its number on binothaimeen.net */
+  timesUthaymeen: string
+  timeName: Record<'morning' | 'evening' | 'night' | 'sleep' | 'waking', string>
   /** Under a source's text with no approved translation in the reader's language. */
   noApprovedText: string
 }
@@ -43,7 +45,8 @@ const ar: VirtueStrings = {
   timesBinbaz: 'ابن باز، {series}، الفتوى {n}',
   binbazSeries: { noor: 'نور على الدرب', duroos: 'فتاوى الدروس' },
   timesHde: 'الموسوعة، شرح الحديث {n}',
-  timeName: { morning: 'الصباح', evening: 'المساء', night: 'الليل' },
+  timesUthaymeen: 'ابن عثيمين، الفتوى {n}',
+  timeName: { morning: 'الصباح', evening: 'المساء', night: 'الليل', sleep: 'عند النوم', waking: 'عند الاستيقاظ' },
   noApprovedText: 'لا ترجمة معتمدة لهذا النص بلغتك بعد',
 }
 
@@ -60,7 +63,8 @@ const en: VirtueStrings = {
   timesBinbaz: 'Ibn Baz, {series}, fatwa {n}',
   binbazSeries: { noor: 'Noor ala al-Darb', duroos: 'Fatwas in lessons' },
   timesHde: 'The encyclopedia, explanation of hadith {n}',
-  timeName: { morning: 'Morning', evening: 'Evening', night: 'Night' },
+  timesUthaymeen: 'Ibn Uthaymeen, fatwa {n}',
+  timeName: { morning: 'Morning', evening: 'Evening', night: 'Night', sleep: 'At bedtime', waking: 'On waking' },
   noApprovedText: 'No approved translation of this text in your language yet',
 }
 
@@ -77,7 +81,8 @@ const ur: VirtueStrings = {
   timesBinbaz: 'ابن باز، {series}، فتویٰ {n}',
   binbazSeries: { noor: 'نور علی الدرب', duroos: 'دروس کے فتاویٰ' },
   timesHde: 'انسائیکلوپیڈیا، حدیث {n} کی شرح',
-  timeName: { morning: 'صبح', evening: 'شام', night: 'رات' },
+  timesUthaymeen: 'ابن عثیمین، فتویٰ {n}',
+  timeName: { morning: 'صبح', evening: 'شام', night: 'رات', sleep: 'سوتے وقت', waking: 'جاگتے وقت' },
   noApprovedText: 'اس متن کا آپ کی زبان میں ابھی کوئی معتمد ترجمہ نہیں',
 }
 
@@ -94,7 +99,8 @@ const id: VirtueStrings = {
   timesBinbaz: 'Ibnu Baz, {series}, fatwa {n}',
   binbazSeries: { noor: 'Nur \'ala ad-Darb', duroos: 'Fatwa dalam pelajaran' },
   timesHde: 'Ensiklopedia, penjelasan hadis {n}',
-  timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam' },
+  timesUthaymeen: 'Ibnu Utsaimin, fatwa {n}',
+  timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam', sleep: 'Menjelang tidur', waking: 'Saat bangun tidur' },
   noApprovedText: 'Belum ada terjemahan yang diakui untuk teks ini dalam bahasa Anda',
 }
 
@@ -111,7 +117,8 @@ const ms: VirtueStrings = {
   timesBinbaz: 'Ibnu Baz, {series}, fatwa {n}',
   binbazSeries: { noor: 'Nur \'ala ad-Darb', duroos: 'Fatwa dalam kuliah' },
   timesHde: 'Ensiklopedia, penjelasan hadis {n}',
-  timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam' },
+  timesUthaymeen: 'Ibnu Uthaimin, fatwa {n}',
+  timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam', sleep: 'Sebelum tidur', waking: 'Ketika bangun tidur' },
   noApprovedText: 'Belum ada terjemahan yang diiktiraf bagi teks ini dalam bahasa anda',
 }
 
@@ -128,7 +135,8 @@ const tr: VirtueStrings = {
   timesBinbaz: 'İbn Baz, {series}, fetva {n}',
   binbazSeries: { noor: 'Nûr ala\'d-Derb', duroos: 'Derslerdeki fetvalar' },
   timesHde: 'Ansiklopedi, {n} numaralı hadisin açıklaması',
-  timeName: { morning: 'Sabah', evening: 'Akşam', night: 'Gece' },
+  timesUthaymeen: 'İbn Useymîn, fetva {n}',
+  timeName: { morning: 'Sabah', evening: 'Akşam', night: 'Gece', sleep: 'Uyurken', waking: 'Uyanınca' },
   noApprovedText: 'Bu metnin dilinizde henüz onaylı bir tercümesi yok',
 }
 
@@ -145,7 +153,8 @@ const fr: VirtueStrings = {
   timesBinbaz: 'Ibn Baz, {series}, fatwa {n}',
   binbazSeries: { noor: 'Nour ‘ala ad-Darb', duroos: 'Fatwas des leçons' },
   timesHde: 'L’encyclopédie, explication du hadith {n}',
-  timeName: { morning: 'Matin', evening: 'Soir', night: 'Nuit' },
+  timesUthaymeen: 'Ibn ‘Uthaymîn, fatwa {n}',
+  timeName: { morning: 'Matin', evening: 'Soir', night: 'Nuit', sleep: 'Au coucher', waking: 'Au réveil' },
   noApprovedText: 'Pas encore de traduction reconnue de ce texte dans votre langue',
 }
 
@@ -162,7 +171,8 @@ const es: VirtueStrings = {
   timesBinbaz: 'Ibn Baz, {series}, fatua {n}',
   binbazSeries: { noor: 'Nur ‘ala ad-Darb', duroos: 'Fatuas de las lecciones' },
   timesHde: 'La enciclopedia, explicación del hadiz {n}',
-  timeName: { morning: 'Mañana', evening: 'Tarde', night: 'Noche' },
+  timesUthaymeen: 'Ibn Uzaimín, fatua {n}',
+  timeName: { morning: 'Mañana', evening: 'Tarde', night: 'Noche', sleep: 'Al acostarse', waking: 'Al despertar' },
   noApprovedText: 'Aún no hay una traducción reconocida de este texto en tu idioma',
 }
 
@@ -179,7 +189,8 @@ const bn: VirtueStrings = {
   timesBinbaz: 'ইবনে বায, {series}, ফতোয়া {n}',
   binbazSeries: { noor: 'নূরুন আলাদ দারব', duroos: 'দরসের ফতোয়া' },
   timesHde: 'বিশ্বকোষ, হাদীস {n}-এর ব্যাখ্যা',
-  timeName: { morning: 'সকাল', evening: 'সন্ধ্যা', night: 'রাত' },
+  timesUthaymeen: 'ইবনে উসাইমীন, ফতোয়া {n}',
+  timeName: { morning: 'সকাল', evening: 'সন্ধ্যা', night: 'রাত', sleep: 'ঘুমানোর সময়', waking: 'ঘুম থেকে জাগার সময়' },
   noApprovedText: 'এই লেখার এখনো আপনার ভাষায় কোনো স্বীকৃত অনুবাদ নেই',
 }
 
@@ -196,7 +207,8 @@ const hi: VirtueStrings = {
   timesBinbaz: 'इब्ने बाज़, {series}, फ़तवा {n}',
   binbazSeries: { noor: 'नूरुन अलद-दर्ब', duroos: 'दरसों के फ़तवे' },
   timesHde: 'विश्वकोश, हदीस {n} की व्याख्या',
-  timeName: { morning: 'सुबह', evening: 'शाम', night: 'रात' },
+  timesUthaymeen: 'इब्ने उसैमीन, फ़तवा {n}',
+  timeName: { morning: 'सुबह', evening: 'शाम', night: 'रात', sleep: 'सोते समय', waking: 'जागते समय' },
   noApprovedText: 'इस पाठ का अभी आपकी भाषा में कोई मान्य अनुवाद नहीं है',
 }
 

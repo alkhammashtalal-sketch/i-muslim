@@ -1729,7 +1729,8 @@
   "situations.graves.name": "መቃብሮችን መጎብኘት",
   "situations.graves.stages.0.items.0.intro": "መቃብሮችን ሲጎበኙ ይበሉ፦",
   "situations.marriage.name": "በትዳር እንኳን ደስ ያለህ ማለት",
-  "situations.marriage.stages.0.items.0.intro": "ላገባ ሰው ይበሉ፦"
+  "situations.marriage.stages.0.items.0.intro": "ላገባ ሰው ይበሉ፦",
+  "situations.sleep.stages.0.items.11.intro": "በቀኝ ጎንዎ ተጋድመው፣ ከዚያም ይበሉ፦"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "በሐዲሡ ቃላት",
@@ -2024,7 +2025,10 @@
   "timeName.evening": "ማታ",
   "timeName.night": "ሌሊት",
   "binbazSeries.noor": "ኑሩን ዐለ ድ-ደርብ",
-  "binbazSeries.duroos": "የትምህርቶቹ ፈትዋዎች"
+  "binbazSeries.duroos": "የትምህርቶቹ ፈትዋዎች",
+  "timeName.sleep": "በመኝታ ጊዜ",
+  "timeName.waking": "ሲነቁ",
+  "timesUthaymeen": "ኢብኑ ዑሠይሚን፣ ፈትዋ {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",

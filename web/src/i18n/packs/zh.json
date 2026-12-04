@@ -1707,7 +1707,8 @@
   "situations.graves.name": "游坟",
   "situations.graves.stages.0.items.0.intro": "游坟时，说：",
   "situations.marriage.name": "祝贺婚姻",
-  "situations.marriage.stages.0.items.0.intro": "对新婚的人说："
+  "situations.marriage.stages.0.items.0.intro": "对新婚的人说：",
+  "situations.sleep.stages.0.items.11.intro": "向右侧卧，然后说："
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "依照圣训原文",
@@ -1999,7 +2000,10 @@
   "timeName.evening": "傍晚",
   "timeName.night": "夜间",
   "binbazSeries.noor": "道路之光",
-  "binbazSeries.duroos": "课程中的教法意见"
+  "binbazSeries.duroos": "课程中的教法意见",
+  "timeName.sleep": "睡前",
+  "timeName.waking": "醒来时",
+  "timesUthaymeen": "伊本·欧赛敏，教法意见 {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "检查您的理解",

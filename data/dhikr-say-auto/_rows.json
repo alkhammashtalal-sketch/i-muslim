@@ -1,5 +1,5 @@
 {
- "_about": "Add-on 0072-add266 (add264): the pronunciation of every dhikr by rule from its vowelled Arabic, for the languages and adhkar no approved source prints one for; shown after the printed readings (web/src/v2/daily/mawaqif/say-model.ts AUTO_SAY). Built by scripts/mawaqif/say-auto.mjs (its rules are there). `ph` the phonemic form (DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes), `vowels` which approved copies gave the marks (own: the stored text; hisn: Hisn al-Muslim's Arabic, IslamHouse 2522; mushaf: source أ; hadeethenc: source ب), `quran` the ayat in it. 173 of 197 read; the rest say why.",
+ "_about": "Add-on 0072-add266 (add264): the pronunciation of every dhikr by rule from its vowelled Arabic, for the languages and adhkar no approved source prints one for; shown after the printed readings (web/src/v2/daily/mawaqif/say-model.ts AUTO_SAY). Built by scripts/mawaqif/say-auto.mjs (its rules are there). `ph` the phonemic form (DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes), `vowels` which approved copies gave the marks (own: the stored text; hisn: Hisn al-Muslim's Arabic, IslamHouse 2522; mushaf: source أ; hadeethenc: source ب), `quran` the ayat in it. 174 of 198 read; the rest say why.",
  "scheme": "DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes",
  "from": "auto",
  "rows": {
@@ -1377,6 +1377,30 @@
     "hisn": 7,
     "own": 7
    }
+  },
+  "mq:sleep-11": {
+   "ph": [
+    "allāhumma rabbis-samāwāti warabbil-ʾarḍi warabbal-ʿaršil-ʿaẓīm",
+    "rabbanā warabba kulli šayʾ",
+    "fal-qal-ḥabbi wan-nawā",
+    "wamunzilat-tawrāti wal-ʾinjīli wal-furqān",
+    "ʾaʿūḏu bika min šarri kulli šayʾin ʾanta ʾāḫiḏun bināṣiyatih",
+    "allāhumma ʾantal-ʾawwalu falaysa qablaka šayʾ",
+    "waʾantal-ʾāḫiru falays baʿdaka šayʾ",
+    "waʾantaẓ-ẓāhiru falaysa fawqaka šayʾ",
+    "waʾantal-bāṭinu falaysa dūnaka šayʾ",
+    "iqḍi ʿannad-dīn",
+    "waʾaġninā minal-faqr"
+   ],
+   "vowels": {
+    "own": 6,
+    "mushaf": 4,
+    "hisn": 44,
+    "word": 1
+   },
+   "quran": [
+    "45:36"
+   ]
   },
   "mq:waking-0": {
    "ph": [

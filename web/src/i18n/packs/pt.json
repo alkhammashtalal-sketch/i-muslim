@@ -1894,7 +1894,8 @@
   "situations.graves.name": "Visitar os túmulos",
   "situations.graves.stages.0.items.0.intro": "Quando visitar os túmulos, diga:",
   "situations.marriage.name": "Felicitar por um casamento",
-  "situations.marriage.stages.0.items.0.intro": "A quem se casou, diga:"
+  "situations.marriage.stages.0.items.0.intro": "A quem se casou, diga:",
+  "situations.sleep.stages.0.items.11.intro": "Deite-se sobre o lado direito e depois diga:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Nas palavras do hadith",
@@ -2192,7 +2193,10 @@
   "timeName.evening": "Tarde",
   "timeName.night": "Noite",
   "binbazSeries.noor": "Nur ala ad-Darb",
-  "binbazSeries.duroos": "Fatwas das lições"
+  "binbazSeries.duroos": "Fatwas das lições",
+  "timeName.sleep": "Ao deitar",
+  "timeName.waking": "Ao acordar",
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifique a sua compreensão",

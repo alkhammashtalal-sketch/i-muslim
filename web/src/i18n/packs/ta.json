@@ -1737,7 +1737,8 @@
   "situations.graves.name": "கப்ருகளைச் சந்தித்தல்",
   "situations.graves.stages.0.items.0.intro": "கப்ருகளைச் சந்திக்கும்போது சொல்லுங்கள்:",
   "situations.marriage.name": "திருமண வாழ்த்து",
-  "situations.marriage.stages.0.items.0.intro": "திருமணம் செய்தவரிடம் சொல்லுங்கள்:"
+  "situations.marriage.stages.0.items.0.intro": "திருமணம் செய்தவரிடம் சொல்லுங்கள்:",
+  "situations.sleep.stages.0.items.11.intro": "உங்கள் வலப்பக்கமாகப் படுத்து, பிறகு சொல்லுங்கள்:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "ஹதீஸின் வார்த்தைகளில்",
@@ -2032,7 +2033,10 @@
   "timeName.evening": "மாலை",
   "timeName.night": "இரவு",
   "binbazSeries.noor": "நூருன் அலத் தர்ப்",
-  "binbazSeries.duroos": "பாடங்களில் ஃபத்வாக்கள்"
+  "binbazSeries.duroos": "பாடங்களில் ஃபத்வாக்கள்",
+  "timeName.sleep": "உறங்கும்போது",
+  "timeName.waking": "விழித்தெழும்போது",
+  "timesUthaymeen": "இப்னு உஸைமீன், ஃபத்வா {n}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "உங்கள் புரிதலைச் சரிபாருங்கள்",

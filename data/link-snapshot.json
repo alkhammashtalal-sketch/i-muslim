@@ -754,6 +754,22 @@
    "ok": true,
    "final": "https://binothaimeen.net/"
   },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D8%AA%D9%82%D8%A7%D9%84%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1%20%D8%9F/c7faf621-dbde-45f0-9649-edb2ee3fa17a?CategoryTree=true": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/5d3a162c-ee6b-4e73-a32d-5341f7fa4860?CategoryTree=true": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%87%D9%84%20%D8%AA%D9%82%D8%B1%D8%A3%20%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D9%86%D9%88%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%20%D8%9F/c1a7ee32-aa6a-4d49-ac0a-1f181f6855d5?CategoryTree=true": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/7a36f583-f293-47d5-acd6-a3a7fa6b8738?CategoryTree=true": {
+   "status": 200,
+   "ok": true
+  },
   "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D8%AD%D9%83%D9%85%20%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D9%81%D8%B8%D8%A9%20%D9%88%D8%A8%D8%B1%D9%83%D8%A7%D8%AA%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/a50daa95-6f0a-44c8-94b1-7a63eb28e3c0?CategoryTree=true": {
    "status": 200,
    "ok": true,
@@ -2061,6 +2077,10 @@
    "ok": true
   },
   "https://d1.islamhouse.com/data/am/ih_books/single/risala_am_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ar/ih_books/single_01/ar_Hisn_Almuslim.docx": {
    "status": 200,
    "ok": true
   },
@@ -8544,6 +8564,10 @@
    "ok": true
   },
   "https://islamhouse.com/ar/books/111275/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ar/books/2522/": {
    "status": 200,
    "ok": true
   },

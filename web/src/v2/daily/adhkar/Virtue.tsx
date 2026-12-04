@@ -16,12 +16,16 @@ import { fill } from '../format'
 import { useTools } from '../ToolParts'
 import { hadeethEncUrl } from '../hadith-client'
 import type { AdhkarItem, AdhkarPart } from './adhkar-model'
+/** A list of the page (adhkar-model.ts PARTS) or, batch 2, a situation of «أذكار المواقف» with its time («النوم»، «الاستيقاظ»). */
+export type TimeKey = AdhkarPart | 'sleep' | 'waking'
 import { VIRTUE_TEXT } from './strings-virtue'
 import './virtue.css'
 
 type Words = { id: string; words: string[]; grade: string; attribution: string; url: string; version?: string | null }
 export type Virtue = {
   id: string
+  /** batch 2: the entry of this hadith's dhikr in one situation (65913 on waking) */
+  at?: string
   kind: 'stated' | 'other' | 'none'
   /** HadeethEnc's release of the row (its terms: the source with its version) */
   version?: string | null
@@ -29,10 +33,10 @@ export type Virtue = {
   noWhen?: boolean
   words?: string[]
   other?: Words
-  explain?: { field: 'hints' | 'explanation'; index: number; text: string }
+  explain?: { from?: string; field: 'hints' | 'explanation'; index: number; text: string }
 }
-type Say = { source: 'binbaz' | 'hadeethenc'; fatwa?: number; seriesKind?: number; version?: string; hadith?: string; field?: string; index?: number; cut?: boolean; url: string; text: string[] }
-type TimesDoc = { status: string; lists: Partial<Record<AdhkarPart, { differ?: boolean; say: Say[] }>> }
+type Say = { source: 'binbaz' | 'binothaimeen' | 'hadeethenc'; fatwa?: number; seriesKind?: number; version?: string; hadith?: string; field?: string; index?: number; cut?: boolean; url: string; text: string[] }
+type TimesDoc = { status: string; lists: Partial<Record<TimeKey, { differ?: boolean; say: Say[] }>> }
 type VirtuesDoc = { status: string; general: Words; virtues: Virtue[] }
 export type NotesFile = { lang: string; rows: Record<string, { text: string; version: string | null }> }
 
@@ -41,7 +45,11 @@ const T = timesDoc as unknown as TimesDoc
 const preview = () => !!(globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview
 export const virtuesShown = () => V.status === 'reviewed' || preview()
 export const timesShown = () => T.status === 'reviewed' || preview()
-export const virtueOf = (id: string): Virtue | null => V.virtues.find((v) => v.id === id) ?? null
+/** The dhikr's entry: its own in the situation where it has one (`at`), else its hadith's. */
+export const virtueOf = (id: string, at?: string | null): Virtue | null =>
+  (at ? V.virtues.find((v) => v.id === id && v.at === at) : undefined) ?? V.virtues.find((v) => v.id === id && !v.at) ?? null
+export const timesOf = (k: string) => (timesShown() ? (T.lists[k as TimeKey] ?? null) : null)
+const TIME_NAMES = new Set<string>(['morning', 'evening', 'night', 'sleep', 'waking'])
 export const GENERAL = V.general
 
 const FILES = import.meta.glob<NotesFile>('../../../../../data/adhkar-notes/*.json', { import: 'default' })
@@ -133,18 +141,24 @@ function Quote({ w, n, grade, attribution, url, version }: { w: string[]; n: str
 
 /** «فضله» under a dhikr of the lists. */
 export function VirtueBlock({ h, part, notes }: { h: AdhkarItem; part: AdhkarPart; notes: NotesFile | null }) {
+  return <DhikrVirtue id={h.id} count={h.count?.n ?? null} when={part} notes={notes} />
+}
+
+/** «فضله» of any dhikr by its hadith (the lists, and «أذكار المواقف» in batch 2): `at` its situation, `count` the number
+ *  its hadith states, `when` the list or situation whose time is its condition. */
+export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id: string; at?: string | null; count: number | null; when: string | null; notes: NotesFile | null }) {
   const { s: t, num, lang } = useTools()
   const s = { ...t, ...VIRTUE_TEXT[lang] }
-  const v = virtuesShown() ? virtueOf(h.id) : null
+  const v = virtuesShown() ? virtueOf(id, at) : null
   if (!v) return null
-  const n = h.count?.n
+  const n = count
   const times = n ? (s.times[n] ?? fill(s.times.n, { n: num(n) })) : ''
-  const when = s.timeName[part]
-  const hdeLink = hadeethEncUrl(h.id, lang)
+  const when = whenKey && TIME_NAMES.has(whenKey) ? s.timeName[whenKey as TimeKey] : null
+  const hdeLink = hadeethEncUrl(id, lang)
   return (
-    <div className="dhikr-virtue" data-testid={`virtue-${h.id}`}>
+    <div className="dhikr-virtue" data-testid={`virtue-${id}`}>
       <p className="lbl">{s.virtueLabel}</p>
-      {v.kind === 'stated' && <Quote w={v.words!} n={h.id} url={hdeLink} version={v.version} />}
+      {v.kind === 'stated' && <Quote w={v.words!} n={id} url={hdeLink} version={v.version} />}
       {v.kind === 'other' && v.other && (
         <>
           <p className="none">{s.virtueOther}</p>
@@ -162,15 +176,15 @@ export function VirtueBlock({ h, part, notes }: { h: AdhkarItem; part: AdhkarPar
       {/* review-1: the time is the condition of a reward its own hadith states, when its words do not say it (5503);
           not under another hadith's (65260 ← 6260) */}
       {v.kind === 'stated' && (!!n || !v.noWhen) && (
-        <p className="dhikr-virtue-cond" data-testid={`virtue-cond-${h.id}`}>
+        <p className="dhikr-virtue-cond" data-testid={`virtue-cond-${id}`}>
           {n ? <span>{fill(s.virtueCount, { times })}</span> : null}
-          {!v.noWhen && <span>{fill(s.virtueWhen, { when })}</span>}
+          {!v.noWhen && when && <span>{fill(s.virtueWhen, { when })}</span>}
         </p>
       )}
       {v.explain && (
         <div className="dhikr-virtue-explain">
           <p className="lbl">{s.explainLabel}</p>
-          <Sourced ar={v.explain.text} k={`${v.id}:${v.explain.field}:${v.explain.index}`} notes={notes} link={hdeLink} />
+          <Sourced ar={v.explain.text} k={`${v.explain.from ?? v.id}:${v.explain.field}:${v.explain.index}`} notes={notes} link={hadeethEncUrl(v.explain.from ?? id, lang)} />
         </div>
       )}
     </div>
@@ -178,7 +192,7 @@ export function VirtueBlock({ h, part, notes }: { h: AdhkarItem; part: AdhkarPar
 }
 
 /** «متى تقال» at the head of a list: the sources' words on its time, each with its link; where they differ, said. */
-export function TimesPanel({ part, notes }: { part: AdhkarPart; notes: NotesFile | null }) {
+export function TimesPanel({ part, notes }: { part: TimeKey; notes: NotesFile | null }) {
   const { num, lang } = useTools()
   const s = VIRTUE_TEXT[lang]
   const list = timesShown() ? T.lists[part] : undefined
@@ -195,7 +209,9 @@ export function TimesPanel({ part, notes }: { part: AdhkarPart; notes: NotesFile
               <a href={x.source === 'hadeethenc' ? hadeethEncUrl(x.hadith!, lang) : x.url} target="_blank" rel="noopener noreferrer">
                 {x.source === 'binbaz'
                   ? fill(s.timesBinbaz, { n: num(x.fatwa!), series: x.seriesKind === 3 ? s.binbazSeries.duroos : s.binbazSeries.noor })
-                  : fill(s.timesHde, { n: num(Number(x.hadith)) })}
+                  : x.source === 'binothaimeen'
+                    ? fill(s.timesUthaymeen, { n: num(x.fatwa!) })
+                    : fill(s.timesHde, { n: num(Number(x.hadith)) })}
               </a>
               {x.version && <span dir="ltr">{` · ${x.version}`}</span>}
             </p>
