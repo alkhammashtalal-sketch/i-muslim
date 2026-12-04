@@ -13,7 +13,7 @@ import { useI18n } from '../../../i18n'
 import { fmt, numFmt } from '../../../quran/format'
 import { WIDGET_STRINGS } from '../../../native/widget-strings'
 import { namePages, type WidgetNamePage } from '../../../native/widget-names'
-import { CardBody, CardButton, ChevronNext, Dots, GoldBand, HeadRow, OpenMark, Pill, ShareIcon, WSky, type WMode } from '../../home/wcard/WCard'
+import { BOARD, CardBody, CardButton, ChevronNext, Dots, GoldBand, HeadRow, OpenMark, Pill, ShareIcon, WSky, type WMode } from '../../home/wcard/WCard'
 import { nextPage } from '../../home/wcard/wcard-model'
 import { openToday } from '../Screen'
 import { namePath, numLabel, type NameDay } from './name-day-api'
@@ -21,6 +21,10 @@ import { SHAMSA_SRC } from './NameCard'
 import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
 import { sepOf } from '../arabic-marks'
+import { useDaySky } from '../day-clock'
+import { langDir } from '../../../../../shared/langs'
+import { lightOf } from '../../home/wcard/wcard-model'
+import { TimeLayer } from './time-layers-lazy'
 
 /** The widget's clear places on the first page (NameViews.swift NameLargeView, build.py name_sky). */
 const NAME_CLEAR = [
@@ -234,6 +238,9 @@ export function NamePagesBody({ d }: { d: NameDay }) {
   const c = NAME_CARD[lang] ?? NAME_CARD.ar
   const num = numFmt(lang)
   const live = useRef<HTMLSpanElement>(null)
+  // «ضوء الوقت» (add-on 0072-add283): the page warms by day and is sky by night, the widget's own state
+  const light = lightOf(useDaySky().state)
+  const rtl = langDir(lang) === 'rtl'
   if (!pages?.length) return null
   const at = Math.min(cur, pages.length - 1)
   const to = nextPage(at, pages.length)
@@ -241,7 +248,10 @@ export function NamePagesBody({ d }: { d: NameDay }) {
   return (
     <CardBody className="wc-namecard" testId="wc-name-body" label={fmt(c.cardLabel, { name: d.entry.name })}>
       <GoldBand />
-      <span className="wc-page" data-page={at} data-kind={pages[at].kind}>
+      <span className="wc-page" data-page={at} data-kind={pages[at].kind} data-light={light}>
+        <TimeLayer part="paper" light={light} rtl={rtl} ground />
+        {/* the board's night pages: «الشاهد» seed 6, the next 12, … */}
+        {light === 'night' && <TimeLayer part="stars" seed={6 * (at + 1)} scale={(w) => w / BOARD} />}
         <span ref={live} tabIndex={-1} style={{ display: 'block', outline: 'none' }}>
           <PageContent page={pages[at]} />
         </span>

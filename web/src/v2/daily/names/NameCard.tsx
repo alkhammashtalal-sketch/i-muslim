@@ -42,6 +42,9 @@ import { SourceLine, useReadingStrings } from '../../reading/ui'
 import type { ReportLoc } from '../../sources/place'
 import { meaningSource } from '../../sources/meaning-source'
 import { useDaySky } from '../day-clock'
+import { langDir } from '../../../../../shared/langs'
+import { lightOf } from '../../home/wcard/wcard-model'
+import { TimeLayer } from './time-layers-lazy'
 import { IcChevron, IcChevronPrev } from '../icons'
 import { openToday } from '../Screen'
 import { HadithBlock, useTools } from '../ToolParts'
@@ -672,6 +675,9 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   const d = NAME_DAY[lang] ?? NAME_DAY.ar
   const num = numFmt(lang)
   const sky = useDaySky()
+  // «ضوء الوقت» (add-on 0072-add283): the widget's state now, the night where there is none (NameNow.sky)
+  const light = lightOf(sky.state)
+  const rtl = langDir(lang) === 'rtl'
   const eastern = useEasternDigits()
   const offset = useHijriOffset()
   const e = data.entry
@@ -761,11 +767,16 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
       data-mode={mode}
       data-n={e.n}
       data-open={open ? 'true' : 'false'}
-      data-night={sky.state === 'night' ? 'true' : undefined}
+      data-night={light === 'night' ? 'true' : undefined}
+      data-light={light}
       aria-label={fmt(day ? c.cardLabel : d.cardLabel, { name: e.name })}
     >
+      {/* the paper's light, held to the screen; by night the card's own ground is the sky (name-card.css) */}
+      <TimeLayer part="paper" light={light} rtl={rtl} sticky />
+      {light === 'night' && <TimeLayer part="stars" whole=".nc-head" />}
       <header className="nc-head">
         <SkyStarsLayer />
+        <TimeLayer part="head" light={light} rtl={rtl} />
         <span className="nc-frame" aria-hidden="true" />
         {day && (
           <p className="nc-title" data-testid="name-title">

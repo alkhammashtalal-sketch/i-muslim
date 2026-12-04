@@ -9,7 +9,6 @@
 .nc {
   --nc-sky: #163a7c;
   --nc-field: #162d5b;
-  --nc-night: rgb(150 150 212);
   --nc-gold: #c9a04e;
   --nc-gold2: #e2c27c;
   --nc-gold-line: #b08d3c;
@@ -42,13 +41,6 @@
    * whole header (cover, no repeat: no tile seam); the shamsa's picture melts into it by its own radial mask. */
   background: var(--nc-field) url('/art/sky-lapis.png') center / cover no-repeat;
   text-align: center;
-}
-/* The night's tone, over the field (and, in .nc-shamsa::after, over the shamsa's outer sky by the same amount). */
-.nc-head::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
 }
 /* The stars over the sky (SkyStarsLayer), above the night's tone as the date card raises its stars at night, under the
  * frame and the text. */
@@ -177,8 +169,8 @@
   color: var(--nc-gold2);
 }
 
-/* ── The night painting (Isha to Fajr): the sky deepened toward indigo from the zenith, its stars and gold raised, as
- *    the home's date card at night (sky.css). The paper as by day. ── */
+/* ── The night (Isha to Fajr): the gold raised, as the home's date card at night. The light of every time, by day and
+ *    by night, on the sky and on the paper, is time-light.css (add-on 0072-add283), read with the page's layers. ── */
 .nc[data-night] {
   --nc-gold: #d9b463;
   --nc-gold2: #ecd293;
@@ -186,21 +178,6 @@
 .nc[data-night] .nc-head {
   background-color: #0f1f45;
 }
-.nc[data-night] .nc-head::before {
-  background: var(--nc-night);
-  mix-blend-mode: multiply;
-}
-/* The shamsa's own outer sky deepened as the field round it; its disc, its flowers and its gold scallops untouched. */
-.nc[data-night] .nc-shamsa::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  /* Within the picture's ring (the field beyond its feathered edge is the field's own tone already). */
-  background: radial-gradient(closest-side, transparent 0 66%, var(--nc-night) 74% 90%, transparent 100%);
-  mix-blend-mode: multiply;
-  pointer-events: none;
-}
-
 /* ── The sections on the paper. ── */
 .nc-body {
   padding: 2px 16px 10px;

@@ -357,9 +357,11 @@ test.describe('the name’s page: the same card, open whole', () => {
 test('night (Isha to Fajr in Riyadh): the night painting; by day the day one', async ({ page }) => {
   const card = await home(page, 'ar', { n: 2, time: '21:30' })
   await expect(card).toHaveAttribute('data-night', 'true')
-  // The night's tone over the field, and the same over the shamsa's outer sky.
-  const night = await card.locator('.nc-head').evaluate((x) => [getComputedStyle(x, '::before').mixBlendMode, getComputedStyle(x.querySelector('.nc-shamsa')!, '::after').mixBlendMode])
-  expect(night).toEqual(['multiply', 'multiply'])
+  // SkyLight's night over the field and the shamsa's outer sky, and the page as sky (add-on 0072-add283, which replaced
+  // the night's multiply tone; e2e/names283-time-light.spec.ts holds the six lights).
+  await expect(card).toHaveAttribute('data-light', 'night')
+  await expect(card.locator('.nc-head .nc-hl')).toHaveCount(1)
+  expect(await card.locator('.nc-head .nc-hl').evaluate((x) => getComputedStyle(x).mixBlendMode)).toBe('normal')
   await page.clock.setFixedTime(at(2, '10:00'))
   await page.reload()
   await expect(page.getByTestId('name-day')).not.toHaveAttribute('data-night', 'true')

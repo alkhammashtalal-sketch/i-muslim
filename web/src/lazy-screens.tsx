@@ -33,6 +33,8 @@ export function warmScreens(): () => void {
   const go = () => {
     void import('./quran/Quran').catch(() => undefined)
     void import('./v2/daily/TodayView').catch(() => undefined)
+    // «ضوء الوقت»'s layers on «هو الله» (add-on 0072-add283), drawn by the name's pages
+    void import('./v2/daily/names/TimeLayers').catch(() => undefined)
   }
   const t = window.setTimeout(() => {
     if (typeof window.requestIdleCallback === 'function') idle = window.requestIdleCallback(go, { timeout: 4000 })
