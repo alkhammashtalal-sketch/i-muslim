@@ -1,0 +1,26 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "so",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/so/home"
+ },
+ "rows": {
+  "5503:hints:1": {
+   "text": "Waxaa la gudboon Adoonka inuu ku dadaalo baryada uu Ilaahay  baryo inuu ducadaa ku baryo, waayo waa Boqorka istiqfaarta.",
+   "version": "v1.19.0"
+  },
+  "6082:hints:0": {
+   "text": "Waxaa Suno ah akhrinta Suurada Alikhlaas iyo labada  Suuradood ee Micwadateynka (Alfalaq, Anaas), Subaxii iyo Galabtii, waxayna xirsi xir ka tahay Shar oo dhan.",
+   "version": "v1.19.0"
+  },
+  "6274:explanation:0": {
+   "text": "Nabigu nabadgelyo iyo naxariis Allaha siiyee wuxuu sheegay in qofka akhriya labada Aayadood ee u dambeeya Suurada Albaqara Habeenkii Ilaahay wuuka kaafiyaa Sharka iyo Dhibaatada, waxaa kaloo la yiri: way ka kaafidaa Salaatul-laylka, waxaa kaloo la yiri: waxay ka kaafidaa adkaarta kale, waxaa kaloo la yiri: waa waxa ugu yar ee ay kaga gudmayso akhrinta Qur'aanka ee Salaatul-laylka, siyaabo kalana waa lagu fasiray, waxaa dhici kara inuu sax yahay dhamaan waxaa lagu fasiray oo dhan oo ay erayadu soo wada galaan.",
+   "version": "v1.19.0"
+  },
+  "6274:hints:2": {
+   "text": "Habeenku wuxuu ka bilawdaa dhicida Qoraxda, wuxuuna ku dhamaadaa soo bixitaanka Fajarka.",
+   "version": "v1.19.0"
+  }
+ }
+}

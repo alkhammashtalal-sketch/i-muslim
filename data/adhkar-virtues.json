@@ -1,0 +1,118 @@
+{
+ "_about": "Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).",
+ "status": "proposed",
+ "general": {
+  "id": "4177",
+  "words": [
+   "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ رَبَّهُ، مَثَلُ الحَيِّ وَالمَيِّتِ"
+  ],
+  "grade": "صحيح",
+  "attribution": "متفق عليه",
+  "url": "https://hadeethenc.com/ar/browse/hadith/4177"
+ },
+ "virtues": [
+  {
+   "id": "3008",
+   "kind": "none"
+  },
+  {
+   "id": "5490",
+   "kind": "none"
+  },
+  {
+   "id": "5503",
+   "kind": "stated",
+   "words": [
+    "سَيِّدُ الِاسْتِغْفَارِ",
+    "وَمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهُوَ مُوقِنٌ بِهَا، فَمَاتَ قَبْلَ أَنْ يُصْبِحَ، فَهُوَ مِنْ أَهْلِ الجَنَّةِ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "أنه ينبغي للعبد أن يحرص على دعاء الله بهذا الدعاء؛ لأنه سيد الاستغفار."
+   }
+  },
+  {
+   "id": "5508",
+   "kind": "stated",
+   "words": [
+    "لَوْ وُزِنَتْ بِمَا قُلْتِ مُنْذُ الْيَوْمِ لَوَزَنَتْهُنَّ"
+   ],
+   "explain": {
+    "field": "explanation",
+    "index": 3,
+    "text": "لقد قلت بعدك أربع كلمات، وكررتها ثلاث مرات، لو قُوبِلت من حيث الأجر بما قلت جميع الوقت الذي أنت جالسة فيه لترجَّحت عليها:"
+   }
+  },
+  {
+   "id": "6082",
+   "kind": "stated",
+   "words": [
+    "تَكْفِيكَ مِنْ كُلِّ شَيْءٍ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب قراءة سورة الإخلاص والمعوذتين في الصباح والمساء وأنها حِرْزٌ من كلِّ شَرٍّ."
+   }
+  },
+  {
+   "id": "6093",
+   "kind": "stated",
+   "words": [
+    "لَمْ تُصِبْهُ فَجْأَةُ بَلَاءٍ، حَتَّى يُصْبِحَ",
+    "لَمْ تُصِبْهُ فَجْأَةُ بَلَاءٍ حَتَّى يُمْسِيَ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب الإتيان بهذا الذِّكْرِ في الصباح والمساء؛ ليكون الإنسان محفوظًا بإذن الله تعالى مِن أن يُصيبَه فجأةُ بلاءٍ أو ضرُّ مصيبةٍ أو نحو ذلك."
+   }
+  },
+  {
+   "id": "66086",
+   "kind": "stated",
+   "words": [
+    "لَمْ يَضُرَّهُ حُمَةٌ تِلْكَ اللَّيْلَةَ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "نفع هذا الدعاء ونحوه من الأدعية النبوية لا بد أن يكون بنية صادقة وعزم قوي، وقد جربه الصادقون، فوجدوا أثره."
+   }
+  },
+  {
+   "id": "6274",
+   "kind": "stated",
+   "words": [
+    "كَفَتَاهُ"
+   ],
+   "explain": {
+    "field": "explanation",
+    "index": 0,
+    "text": "أَخْبَرَ النبيُّ صلى الله عليه وسلم أنَّ مَن قَرأ الآيتين الأخيرتين من سورة البقرة في الليل فإنَّ الله يكفيه الشر والمكروه، وقيل: تكفيه عن قيام الليل، وقيل: تكفيه عن سائر الأوراد، وقيل: إنهما أقلُّ ما يجزىء من قراءة القرآن في قيام الليل، وقيل غير ذلك، ولعل كلَّ ما ذُكِرَ صحيح يَشملُه اللفظ."
+   }
+  },
+  {
+   "id": "65260",
+   "kind": "other",
+   "other": {
+    "id": "6260",
+    "words": [
+     "مِنَ القُرْآنِ سُورَةٌ ثَلاثُونَ آيَةً شَفَعَتْ لِرَجُلٍ حَتَّى غُفِرَ لَهُ، وَهِي: تبارك الذي بيده الملك"
+    ],
+    "grade": "حسن",
+    "attribution": "رواه أبو داود والترمذي وابن ماجه وأحمد",
+    "url": "https://hadeethenc.com/ar/browse/hadith/6260"
+   }
+  },
+  {
+   "id": "3006",
+   "kind": "none"
+  },
+  {
+   "id": "5485",
+   "kind": "none"
+  }
+ ]
+}

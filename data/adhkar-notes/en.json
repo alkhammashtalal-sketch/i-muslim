@@ -1,0 +1,46 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "en",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/en/home"
+ },
+ "rows": {
+  "4177:text": {
+   "text": "Abu Mūsa (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"The example of the one who remembers his Lord and the one who does not remember His Lord is like the example of the living and the dead person.\" The wording of Muslim reads: \"The example of the house in which Allah is remembered and the house in which Allah is not remembered is like the example of the living and the dead person.\"",
+   "version": "v1.25.0"
+  },
+  "5485:hints:4": {
+   "text": "That which is proven by evidence to be recited at a specific time at night, such as reciting the last two verses of Surat al-Baqarah, can be recited after sunset.",
+   "version": "v1.25.0"
+  },
+  "5490:hints:2": {
+   "text": "What is preferable in reciting the Adhkār (regular supplications) in the morning: from the break of dawn until sunrise in the early morning, and from the time after ‘Asr (afternoon) until just before sunset. If one happens to say them after such times, i.e., in the morning after the rise of Duha (forenoon), it will be sufficient for him, and if he says them after Zhuhr, it will be sufficient for him, and if he says them after Maghrib, it will be sufficient for him, as this is a time for making Dhikr.",
+   "version": "v1.25.0"
+  },
+  "5503:hints:1": {
+   "text": "One should be keen on reciting this supplication, which is the best in seeking Allah's forgiveness.",
+   "version": "v1.25.0"
+  },
+  "6082:hints:0": {
+   "text": "It is recommended to recite Surat al-Ikhlās and Al-Mu‘awwidhatān in the morning and evening, as they provide protection against all kinds of evil.",
+   "version": "v1.25.0"
+  },
+  "6093:hints:0": {
+   "text": "It is recommended for one to recite this Dhikr (regular supplication) in the morning and the evening to enjoy protection, by the permission of Allah Almighty, against being overtaken by affliction, harm, calamity, etc.",
+   "version": "v1.25.0"
+  },
+  "6260:text": {
+   "text": "Abu Hurayrah (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"There is a Sūrah in the Qur’an consisting of thirty verses. It interceded for a man until he was forgiven. It is: {Blessed is He in Whose hand is the dominion.} [Sūrat al-Mulk].”\n\nIn another narration by Abu Dawūd: “It intercedes.”",
+   "version": "v1.25.0"
+  },
+  "6274:explanation:0": {
+   "text": "The Prophet (may Allah's peace and blessings be upon him) informed that whoever recites the last two verses of Surat al-Baqarah at night, Allah will protect him from evil and harm. It is also said that they are sufficient for him in place of qiyām al-layl (supererogatory prayer at night). They are also said to suffice him in place of all regular dhikrs. Others say that they are the least sufficient amount of Qur'anic recitation in qiyām al-layl. Other opinions were also expressed. Perhaps all those views are correct and consistent with the Hadīth's wording.",
+   "version": "v1.25.0"
+  },
+  "6274:hints:2": {
+   "text": "The night starts at sunset and ends at dawn.",
+   "version": "v1.25.0"
+  }
+ }
+}

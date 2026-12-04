@@ -1,0 +1,131 @@
+{
+ "_about": "Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, and Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026), each with its link. `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).",
+ "status": "proposed",
+ "lists": {
+  "morning": {
+   "say": [
+    {
+     "source": "hadeethenc",
+     "hadith": "5490",
+     "field": "hints",
+     "index": 2,
+     "text": [
+      "الأفضل في قراءة الأذكار، في الصباح من طلوع الفجر إلى طلوع الشمس في أول النَّهار، ومن بعد العصر إلى ما قبل الغروب، فإن قالها بعد ذلك -يعني: قالها في الصباح بعد ارتفاع الضُّحى- أجزأه، وإن قالها بعد الظُّهر أجزأه، وإن قالها بعد المغرب أجزأه، فذلك وقتٌ للذكر."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/5490",
+     "version": "v1.7.0"
+    },
+    {
+     "source": "binbaz",
+     "fatwa": 14478,
+     "title": "وقت أذكار الصباح والمساء",
+     "series": "نور على الدرب",
+     "url": "https://binbaz.org.sa/fatwas/14478/وقت-اذكار-الصباح-والمساء",
+     "read": "2026-12-04",
+     "text": [
+      "وأذكار الصباح تكون في أول النهار قبل الصبح، أو بعد صلاة الصبح، أو بعد طلوع الشمس، كله واسع، والحمد لله، نعم."
+     ]
+    },
+    {
+     "source": "binbaz",
+     "fatwa": 9949,
+     "title": "وقت أداء أذكار الصباح والمساء",
+     "series": "نور على الدرب",
+     "url": "https://binbaz.org.sa/fatwas/9949/وقت-اداء-اذكار-الصباح-والمساء",
+     "read": "2026-12-04",
+     "text": [
+      "وهكذا في الصباح يأتي بالأذكار الشرعية بعد صلاة الفجر، أو بعد طلوع الشمس، نعم."
+     ]
+    }
+   ]
+  },
+  "evening": {
+   "differ": true,
+   "say": [
+    {
+     "source": "hadeethenc",
+     "hadith": "5490",
+     "field": "hints",
+     "index": 2,
+     "text": [
+      "الأفضل في قراءة الأذكار، في الصباح من طلوع الفجر إلى طلوع الشمس في أول النَّهار، ومن بعد العصر إلى ما قبل الغروب، فإن قالها بعد ذلك -يعني: قالها في الصباح بعد ارتفاع الضُّحى- أجزأه، وإن قالها بعد الظُّهر أجزأه، وإن قالها بعد المغرب أجزأه، فذلك وقتٌ للذكر."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/5490",
+     "version": "v1.7.0"
+    },
+    {
+     "source": "binbaz",
+     "fatwa": 11412,
+     "title": "وقت قراءة أذكار المساء",
+     "series": "نور على الدرب",
+     "url": "https://binbaz.org.sa/fatwas/11412/وقت-قراءة-اذكار-المساء",
+     "read": "2026-12-04",
+     "text": [
+      "أذكار المساء يستحب أداؤها بعد العصر، أو بعد المغرب الأمر واسع من حين تزول الشمس، دخل وقت أذكار المساء العشي، العشي، بعد الزوال كله عشي، وإذا أتى بالأذكار في العصر أو في المغرب، أو بعد العشاء كله طيب، والحمد لله، وإذا تيسر في العصر؛ فهو أحسن، نعم."
+     ]
+    },
+    {
+     "source": "binbaz",
+     "fatwa": 14478,
+     "title": "وقت أذكار الصباح والمساء",
+     "series": "نور على الدرب",
+     "url": "https://binbaz.org.sa/fatwas/14478/وقت-اذكار-الصباح-والمساء",
+     "read": "2026-12-04",
+     "text": [
+      "الأمر موسع قبل الصلاة أو بعدها، إن أتى بها قبل غروب الشمس في العصر فحسن، أو بعد الغروب لا بأس،",
+      "فالمقصود: أن التسبيح والتهليل والمجيء بالأذكار الشرعية يكون في آخر النهار، ويكون في أول الليل، هذه أذكار المساء."
+     ]
+    },
+    {
+     "source": "binbaz",
+     "fatwa": 28124,
+     "title": "ما وقت أذكار المساء؟",
+     "series": "نور على الدرب",
+     "url": "https://binbaz.org.sa/fatwas/28124/ما-وقت-اذكار-المساء",
+     "read": "2026-12-04",
+     "text": [
+      "بعد العصر وبعد المغرب، كلها، الحمد لله."
+     ]
+    },
+    {
+     "source": "hadeethenc",
+     "hadith": "66086",
+     "field": "explanation",
+     "index": 0,
+     "cut": true,
+     "text": [
+      "من قال حين يدخل وقت المساء وهو من الزوال إلى نصف الليل"
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/66086",
+     "version": "v1.7.0"
+    }
+   ]
+  },
+  "night": {
+   "say": [
+    {
+     "source": "hadeethenc",
+     "hadith": "6274",
+     "field": "hints",
+     "index": 2,
+     "text": [
+      "الليلة تبدأ بغروب الشمس، وتنتهي بطلوع الفجر."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/6274",
+     "version": "v1.7.0"
+    },
+    {
+     "source": "hadeethenc",
+     "hadith": "5485",
+     "field": "hints",
+     "index": 4,
+     "text": [
+      "ما دَلَّ الدليل على كون الذِّكْر له وقت مُعَيّن في الليل كقراءة آخر آيتين من سورة البقرة فإنها تكون ليلًا بعد غروب الشمس."
+     ],
+     "url": "https://hadeethenc.com/ar/browse/hadith/5485",
+     "version": "v1.7.0"
+    }
+   ]
+  }
+ }
+}

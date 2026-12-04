@@ -1,0 +1,251 @@
+// Add-on 0072-add279 §2 and §4 (Talal 3 Dec 10:46): when each list of adhkar is said, and the virtue of each dhikr,
+// from the fixed sources alone, letter for letter. Nothing here is written by us or by a model: each text is cut from
+// its source by the rule below, and what we choose is only which hint, paragraph or words of the source to show.
+//   - The virtue (§4): the words of the dhikr's own hadith that state its reward (`stated`), or those of another sahih
+//     or hasan HadeethEnc hadith on the same dhikr (`other`), or none (`none`: the app shows the agreed line, «لم يثبت له
+//     فضل خاص، وفضل الذكر عمومًا:», with the general proof below, a sahih hadith of HadeethEnc). With it, its explanation:
+//     a whole hint (فائدة) or a whole paragraph of HadeethEnc's explanation of the same hadith.
+//   - The time (§2): for each list, what the sources say of its time: whole hints and cut sentences of HadeethEnc, and
+//     the answers of Sheikh Ibn Baz on binbaz.org.sa (read 4 Dec 2026; their pages saved in
+//     data/adhkar-sources/binbaz-times.json), each with its link.
+// The words are found in the source with the diacritics set aside, and written as the source has them (diacritics
+// included). Every language's text is HadeethEnc's own row of the same hadith: the hint or paragraph at the same place
+// only where that row has as many hints or paragraphs as the Arabic (else none, and the app says so), and a hadith's
+// whole text. Nothing is translated here.
+//   node scripts/daily/adhkar279-build.mjs           → data/adhkar-virtues.json, data/adhkar-times.json, data/adhkar-notes/*.json
+//   node scripts/daily/adhkar279-build.mjs --check   → exit 1 when a file differs from what the sources give
+// Reads data/processed/hadith*.jsonl (outside git; PROCESSED_DIR=<dir> for another checkout's) and the saved answers.
+// Checked by worker/test/adhkar-virtues-0072-add279.test.ts.
+import fs from 'node:fs'
+import path from 'node:path'
+import readline from 'node:readline'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const P = (...x) => path.join(ROOT, ...x)
+const PROC = process.env.PROCESSED_DIR ? path.resolve(process.env.PROCESSED_DIR) : P('data/processed')
+const FILES = ['hadith.jsonl', 'hadith-add216.jsonl', 'hadith-add269.jsonl'].map((f) => path.join(PROC, f)).filter((f) => fs.existsSync(f))
+const BINBAZ = P('data/adhkar-sources/binbaz-times.json')
+export const OUT_VIRTUES = P('data/adhkar-virtues.json')
+export const OUT_TIMES = P('data/adhkar-times.json')
+export const OUT_NOTES = P('data/adhkar-notes')
+
+/** The app's 32 languages (shared/langs.ts), but Arabic, whose texts are in the two files themselves. */
+export const LANGS = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'ha', 'de', 'ps', 'uz', 'bs', 'so', 'am', 'yo', 'tl', 'ta', 'ml', 'ku', 'th', 'vi', 'ja', 'pt', 'it', 'az']
+
+// ---- What we choose (§4): by hadith, the words of the reward, found with the diacritics set aside. ----
+// `explain`: { field: 'hints' | 'explanation', index } — a whole hint, or a whole paragraph (non-empty line) of the
+// explanation. `other`: the hadith whose words are the reward, and its words.
+const VIRTUES = [
+  { id: '3008', kind: 'none' },
+  { id: '5490', kind: 'none' },
+  {
+    id: '5503',
+    kind: 'stated',
+    words: ['سيد الاستغفار', 'ومن قالها من النهار موقنا بها، فمات من يومه قبل أن يمسي، فهو من أهل الجنة، ومن قالها من الليل وهو موقن بها، فمات قبل أن يصبح، فهو من أهل الجنة'],
+    explain: { field: 'hints', index: 1 },
+  },
+  { id: '5508', kind: 'stated', words: ['لو وزنت بما قلت منذ اليوم لوزنتهن'], explain: { field: 'explanation', index: 3 } },
+  { id: '6082', kind: 'stated', words: ['تكفيك من كل شيء'], explain: { field: 'hints', index: 0 } },
+  { id: '6093', kind: 'stated', words: ['لم تصبه فجأة بلاء، حتى يصبح', 'لم تصبه فجأة بلاء حتى يمسي'], explain: { field: 'hints', index: 0 } },
+  { id: '66086', kind: 'stated', words: ['لم يضره حمة تلك الليلة'], explain: { field: 'hints', index: 1 } },
+  { id: '6274', kind: 'stated', words: ['كفتاه'], explain: { field: 'explanation', index: 0 } },
+  // The two suras before sleep: their hadith names no reward; al-Mulk's own is hadith 6260 (hasan), of the sura itself.
+  { id: '65260', kind: 'other', other: { id: '6260', words: ['من القرآن سورة ثلاثون آية شفعت لرجل حتى غفر له، وهي: تبارك الذي بيده الملك'] } },
+  { id: '3006', kind: 'none' },
+  { id: '5485', kind: 'none' },
+]
+/** The general proof under «لم يثبت له فضل خاص»: the dhikr of Allah in general (متفق عليه). */
+const GENERAL = { id: '4177', words: ['مثل الذي يذكر ربه والذي لا يذكر ربه، مثل الحي والميت'] }
+
+// ---- What we choose (§2): by list, the sources' words on its time. ----
+// `hadith`: a whole hint, or the words cut from a paragraph of the explanation (`cut`); `binbaz`: sentences of a saved
+// answer, each found in it whole.
+const TIMES = {
+  morning: [
+    { hadith: '5490', field: 'hints', index: 2 },
+    { binbaz: '14478', cut: ['وأذكار الصباح تكون في أول النهار قبل الصبح، أو بعد صلاة الصبح، أو بعد طلوع الشمس، كله واسع، والحمد لله، نعم.'] },
+    { binbaz: '9949', cut: ['وهكذا في الصباح يأتي بالأذكار الشرعية بعد صلاة الفجر، أو بعد طلوع الشمس، نعم.'] },
+  ],
+  evening: [
+    { hadith: '5490', field: 'hints', index: 2 },
+    { binbaz: '11412', cut: ['أذكار المساء يستحب أداؤها بعد العصر، أو بعد المغرب الأمر واسع من حين تزول الشمس، دخل وقت أذكار المساء العشي، العشي، بعد الزوال كله عشي، وإذا أتى بالأذكار في العصر أو في المغرب، أو بعد العشاء كله طيب، والحمد لله، وإذا تيسر في العصر؛ فهو أحسن، نعم.'] },
+    { binbaz: '14478', cut: ['الأمر موسع قبل الصلاة أو بعدها، إن أتى بها قبل غروب الشمس في العصر فحسن، أو بعد الغروب لا بأس،', 'فالمقصود: أن التسبيح والتهليل والمجيء بالأذكار الشرعية يكون في آخر النهار، ويكون في أول الليل، هذه أذكار المساء.'] },
+    { binbaz: '28124', cut: ['بعد العصر وبعد المغرب، كلها، الحمد لله.'] },
+    { hadith: '66086', field: 'explanation', index: 0, cut: 'من قال حين يدخل وقت المساء وهو من الزوال إلى نصف الليل' },
+  ],
+  night: [
+    { hadith: '6274', field: 'hints', index: 2 },
+    { hadith: '5485', field: 'hints', index: 4 },
+  ],
+}
+/** The lists whose time the sources state differently (CLAUDE.md §3 rule 11: said, not settled; add279 §2). */
+// (the evening: from the sun's decline or from after Asr, and until sunset, after Maghrib and Isha, or half the night)
+const DIFFER = { evening: true }
+
+// ---- The rule ----
+const MARKS = /[ً-ْٰـ‌‍]/
+/** The text with the diacritics set aside, and for each of its letters the index of that letter in the text. */
+function bare(t) {
+  let s = ''
+  const at = []
+  for (let i = 0; i < t.length; i++) {
+    if (MARKS.test(t[i])) continue
+    s += t[i]
+    at.push(i)
+  }
+  return { s, at }
+}
+/** The words as the text writes them (diacritics included, up to the next letter), or throws when they are not there. */
+export function cutFrom(text, words, what) {
+  const b = bare(text)
+  const k = b.s.indexOf(bare(words).s)
+  if (k < 0) throw new Error(`${what}: «${words}» not in the source`)
+  const end = k + bare(words).s.length
+  let j = b.at[end - 1] + 1
+  while (j < text.length && MARKS.test(text[j])) j++
+  return text.slice(b.at[k], j)
+}
+const paras = (t) => (t ?? '').split('\n').map((x) => x.trim()).filter(Boolean)
+const hintsOf = (r) => (r?.hints ?? []).map((x) => String(x).trim())
+/** A row's hint or paragraph at the place, or null. */
+const pieceOf = (r, field, index) => (field === 'hints' ? hintsOf(r)[index] : paras(r?.explanation)[index]) ?? null
+const countOf = (r, field) => (field === 'hints' ? hintsOf(r).length : paras(r?.explanation).length)
+
+async function readRows(ids) {
+  const rows = new Map() // id → lang → row (the first file's row wins, as the Worker's load)
+  for (const f of FILES) {
+    const rl = readline.createInterface({ input: fs.createReadStream(f, 'utf8'), crlfDelay: Infinity })
+    for await (const line of rl) {
+      const m = /"id": ?"(\d+)"/.exec(line)
+      if (!m || !ids.has(m[1])) continue
+      const r = JSON.parse(line)
+      if (!rows.has(r.id)) rows.set(r.id, new Map())
+      if (!rows.get(r.id).has(r.lang)) rows.get(r.id).set(r.lang, r)
+    }
+  }
+  return rows
+}
+
+const hdeUrl = (id) => `https://hadeethenc.com/ar/browse/hadith/${id}`
+
+export async function build() {
+  const ids = new Set([...VIRTUES.map((v) => v.id), ...VIRTUES.flatMap((v) => (v.other ? [v.other.id] : [])), GENERAL.id, ...Object.values(TIMES).flatMap((l) => l.flatMap((x) => (x.hadith ? [x.hadith] : [])))])
+  const rows = await readRows(ids)
+  const ar = (id) => {
+    const r = rows.get(id)?.get('ar')
+    if (!r) throw new Error(`hadith ${id}: no Arabic row`)
+    if (!['sahih', 'hasan'].includes(r.class) || r.mawquf) throw new Error(`hadith ${id}: ${r.class}${r.mawquf ? ' mawquf' : ''}, not sahih or hasan marfu'`)
+    return r
+  }
+  const binbaz = JSON.parse(fs.readFileSync(BINBAZ, 'utf8'))
+  // Each language's texts by key, only where its row is at the same place as the Arabic.
+  const notes = new Map(LANGS.map((l) => [l, {}]))
+  const keep = (key, id, field, index) => {
+    const a = ar(id)
+    for (const l of LANGS) {
+      const r = rows.get(id)?.get(l)
+      if (!r) continue
+      if (field === 'text') {
+        if (r.hadeeth?.trim()) notes.get(l)[key] = { text: r.hadeeth.trim(), version: r.version ?? null }
+        continue
+      }
+      if (countOf(r, field) !== countOf(a, field)) continue
+      const t = pieceOf(r, field, index)
+      if (t) notes.get(l)[key] = { text: t, version: r.version ?? null }
+    }
+  }
+  const words = (id, list) => list.map((w) => cutFrom(ar(id).hadeeth, w, `hadith ${id}`))
+
+  const virtues = VIRTUES.map((v) => {
+    const a = ar(v.id)
+    const out = { id: v.id, kind: v.kind }
+    if (v.kind === 'stated') out.words = words(v.id, v.words)
+    if (v.kind === 'other') {
+      const o = ar(v.other.id)
+      out.other = { id: v.other.id, words: words(v.other.id, v.other.words), grade: o.grade, attribution: o.attribution, url: hdeUrl(v.other.id) }
+      keep(`${v.other.id}:text`, v.other.id, 'text')
+    }
+    if (v.explain) {
+      const t = pieceOf(a, v.explain.field, v.explain.index)
+      if (!t) throw new Error(`hadith ${v.id}: no ${v.explain.field} ${v.explain.index}`)
+      out.explain = { field: v.explain.field, index: v.explain.index, text: t }
+      keep(`${v.id}:${v.explain.field}:${v.explain.index}`, v.id, v.explain.field, v.explain.index)
+    }
+    return out
+  })
+  const g = ar(GENERAL.id)
+  keep(`${GENERAL.id}:text`, GENERAL.id, 'text')
+  const general = { id: GENERAL.id, words: words(GENERAL.id, GENERAL.words), grade: g.grade, attribution: g.attribution, url: hdeUrl(GENERAL.id) }
+
+  const times = {}
+  for (const [list, items] of Object.entries(TIMES)) {
+    times[list] = {
+      ...(DIFFER[list] ? { differ: DIFFER[list] } : {}),
+      say: items.map((x) => {
+        if (x.binbaz) {
+          const f = binbaz[x.binbaz]
+          if (!f) throw new Error(`binbaz ${x.binbaz}: not saved`)
+          for (const c of x.cut) if (!f.answer.includes(c)) throw new Error(`binbaz ${x.binbaz}: «${c}» not in the answer`)
+          return { source: 'binbaz', fatwa: Number(x.binbaz), title: f.title, series: f.series, url: f.url, read: f.read, text: x.cut }
+        }
+        const a = ar(x.hadith)
+        const piece = pieceOf(a, x.field, x.index)
+        if (!piece) throw new Error(`hadith ${x.hadith}: no ${x.field} ${x.index}`)
+        const text = x.cut ? cutFrom(piece, x.cut, `hadith ${x.hadith} ${x.field} ${x.index}`) : piece
+        // a cut sentence has no row at its place in another language: Arabic only
+        if (!x.cut) keep(`${x.hadith}:${x.field}:${x.index}`, x.hadith, x.field, x.index)
+        return { source: 'hadeethenc', hadith: x.hadith, field: x.field, index: x.index, ...(x.cut ? { cut: true } : {}), text: [text], url: hdeUrl(x.hadith), version: a.version }
+      }),
+    }
+  }
+
+  const virtuesDoc = {
+    _about:
+      'Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
+    status: 'proposed',
+    general,
+    virtues,
+  }
+  const timesDoc = {
+    _about:
+      'Add-on 0072-add279 §2: when each list is said, in the sources’ words (scripts/daily/adhkar279-build.mjs): HadeethEnc’s hints and sentences of its explanations, and Sheikh Ibn Baz’s answers on binbaz.org.sa (Noor ala al-Darb, read 4 Dec 2026), each with its link. `differ`: the sources state the list’s time differently; the app says so and shows them all, settling nothing (CLAUDE.md §3 rule 11). Shown once the coordinator writes «reviewed» after the independent sharia review (add279 §6).',
+    status: 'proposed',
+    lists: times,
+  }
+  const noteFiles = {}
+  for (const l of LANGS) {
+    const r = notes.get(l)
+    if (!Object.keys(r).length) continue
+    noteFiles[l] = {
+      _about: 'Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.',
+      lang: l,
+      source: { name: 'HadeethEnc', url: `https://hadeethenc.com/${l}/home` },
+      rows: Object.fromEntries(Object.entries(r).sort(([a], [b]) => a.localeCompare(b))),
+    }
+  }
+  return { virtuesDoc, timesDoc, noteFiles }
+}
+
+const dump = (o) => `${JSON.stringify(o, null, 1)}\n`
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const check = process.argv.includes('--check')
+  const { virtuesDoc, timesDoc, noteFiles } = await build()
+  const want = new Map([[OUT_VIRTUES, dump(virtuesDoc)], [OUT_TIMES, dump(timesDoc)], ...Object.entries(noteFiles).map(([l, d]) => [path.join(OUT_NOTES, `${l}.json`), dump(d)])])
+  let bad = 0
+  for (const [f, body] of want) {
+    const has = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null
+    // the status is the coordinator's to change: compared apart from it
+    const norm = (t) => t?.replace(/"status": "(proposed|reviewed)"/, '"status": ""').replace(/\n "reviewed": \{[^\n]*\},?/, '')
+    if (check) {
+      if (norm(has) !== norm(body)) (bad++, console.error(`differs: ${path.relative(ROOT, f)}`))
+      continue
+    }
+    fs.mkdirSync(path.dirname(f), { recursive: true })
+    // a reviewed file keeps its review
+    const out = has && /"status": "reviewed"/.test(has) ? body.replace('"status": "proposed"', '"status": "reviewed"') : body
+    fs.writeFileSync(f, out)
+  }
+  console.log(`${check ? 'checked' : 'wrote'} ${want.size} files: ${virtuesDoc.virtues.length} virtues, ${Object.keys(timesDoc.lists).length} lists' times, ${Object.keys(noteFiles).length} languages`)
+  if (bad) process.exit(1)
+}

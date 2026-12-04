@@ -1,0 +1,46 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "tr",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/tr/home"
+ },
+ "rows": {
+  "4177:text": {
+   "text": "Ebû Mûsâ -radıyallahu anh-'dan rivayet edildiğine göre, o şöyle demiştir: Peygamber -sallallahu aleyhi ve sellem- şöyle buyurdu: «Rabbini zikreden ile Rabbini zikretmeyen kimsenin misali, diri ile ölünün misali gibidir.» Müslim'de geçen lafızda ise şöyledir: «İçinde Allah'ın anıldığı ev ile içinde Allah'ın anılmadığı evin misali, diri ile ölünün misali gibidir.»",
+   "version": "v1.71.0"
+  },
+  "5485:hints:4": {
+   "text": "Delilin, zikrin gece için belirli bir vakti olduğuna işaret ettiği yerler vardır. Nitekim Bakara Sûresi’nin son iki âyetinin okunması, güneş battıktan sonra geceleyin olur.",
+   "version": "v1.71.0"
+  },
+  "5490:hints:2": {
+   "text": "Sabah zikirlerinin okunmasının en fazilet vakti; fecrin doğuşundan güneşin doğuşuna kadar, yani günün başında olan vakittir; (akşam için ise) ikindiden sonra gün batımından önceki zamandır. Ancak kişi bunları daha sonra okursa —yani sabah zikrini Duhâ vaktinde okursa— bu da geçerlidir; öğleden sonra okursa yine geçerli olur; akşam zikrini  de akşam namazından sonra okursa yine geçerli olur. Zira bu vakitlerin tamamı zikir için uygun vakitlerdir.",
+   "version": "v1.71.0"
+  },
+  "5503:hints:1": {
+   "text": "Kul, Yüce Allah'a bu dua ile yalvarıp yakarmada gayretli olmalıdır; çünkü bu dua seyyidu'l istiğfardır.",
+   "version": "v1.71.0"
+  },
+  "6082:hints:0": {
+   "text": "Sabah ve akşam İhlas ve Muavvizeteyn surelerini okumak, her türlü kötülükten korunmak için tavsiye edilmiştir.",
+   "version": "v1.71.0"
+  },
+  "6093:hints:0": {
+   "text": "Bu zikrin sabah ve akşam okunması müstehaptır. Öyle ki, insan Allah Teâlâ'nın izniyle başına ansızın bela, zarar, musibet ve benzeri bir olay gelmesinden korunmuş olur.",
+   "version": "v1.71.0"
+  },
+  "6260:text": {
+   "text": "Ebû Hureyre -radıyallahu anh-’dan rivayet edildiğine göre, Rasûlullah -sallallahu aleyhi ve sellem- şöyle buyurmuştur:\n“Kur’an’da otuz ayetten ibaret bir sûre bir adama şefaat etti; neticede o kişi bağışlandı. O sûre: Tebârekellezî biyedihi’l-mülk’dür.” Ebû Davud rivayetinde: \"Şefaat eder\" olarak gelmektedir.",
+   "version": "v1.71.0"
+  },
+  "6274:explanation:0": {
+   "text": "Nebi -sallallahu aleyhi ve sellem- geceleyin Bakara Suresi'nin son iki ayetini okuyan kimseyi, Allah'ın kötülük ve şerden koruyacağını bildirmiştir. Bu iki ayetin okunması o kimsenin gece namazı yerine geçeceği söylendiği gibi, gece yapacağı zikir ve Kur'an okuma yerine de geçeceği ve gece namazında en az bu iki ayet kadar Kur'an okunması gerektiği de söylenmiştir. Bunun dışında başka şeyler de söylenmiştir. Umulur ki söylenenlerin hepsi doğrudur ve bu ifade hepsini kapsamaktadır.",
+   "version": "v1.71.0"
+  },
+  "6274:hints:2": {
+   "text": "Gece, gün batımıyla başlar ve fecrin doğuşu ile biter.",
+   "version": "v1.71.0"
+  }
+ }
+}

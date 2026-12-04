@@ -1,0 +1,26 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "fr",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/fr/home"
+ },
+ "rows": {
+  "6082:hints:0": {
+   "text": "La recommandation de lire les sourates : La Sincérité et les Deux Protectrices, matin et soir, et le fait qu'elle sont une protection contre tout mal.",
+   "version": "v1.17.0"
+  },
+  "6260:text": {
+   "text": "Abû Hurayrah (qu'Allah l'agrée) relate que le Prophète (sur lui la paix et le salut) a dit : « Du Coran, il est une sourate de trente versets qui a intercédé en faveur d'un homme jusqu'à ce qu'il fût pardonné. C'est la sourate : {( Gloire à Celui qui détient la Royauté dans Sa Main )} [c'est-à-dire la sourate : La Royauté (« Al-Mulk »)]. » Et dans la version d'Abû Dâwud : « intercède. »",
+   "version": "v1.17.0"
+  },
+  "6274:explanation:0": {
+   "text": "Le Prophète (qu'Allah le couvre d'éloges et le préserve) a informé que quiconque lit les deux derniers versets de la sourate : Al-Baqarah (La Vache ) dans la nuit, Allah lui suffira contre tout mal et désagrément ; il a été dit : cette lecture lui suffira en guise de veillée en prière pour la nuit ; il a aussi été dit : cette lecture lui suffira en guise des rappels à dire ; il a encore été dit : cette lecture est le minimum qui est dû concernant la lecture du Coran dans la prière de nuit ; et il a été dit d'autres choses encore. Il se peut que tout ce qui a été mentionné soit correct et compris dans l'expression du hadith.",
+   "version": "v1.17.0"
+  },
+  "6274:hints:2": {
+   "text": "La nuit commence avec le coucher du soleil et se termine avec le lever de l'aube.",
+   "version": "v1.17.0"
+  }
+ }
+}

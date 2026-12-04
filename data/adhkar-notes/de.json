@@ -1,0 +1,42 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "de",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/de/home"
+ },
+ "rows": {
+  "4177:text": {
+   "text": "Über Abu Musa - möge Allah mit ihm zufrieden sein - wird überliefert, dass er sagte: „Der Prophet - Allahs Segen und Frieden auf ihm - sagte: ‚Das Gleichnis desjenigen, der seinen Herrn gedenkt, und desjenigen, der seinen Herrn nicht gedenkt, ist wie das Gleichnis des Lebenden und des Toten.‘“ Und der Wortlaut von Muslim lautet: „Das Gleichnis des Hauses, in dem Allah erwähnt wird, und des Hauses, in dem Allah nicht erwähnt wird, ist wie das Gleichnis des Lebenden und des Toten.“",
+   "version": "v1.58.0"
+  },
+  "5485:hints:4": {
+   "text": "Wenn es einen Beweis dafür gibt, dass ein Dhikr zu einer bestimmten Zeit in der Nacht gesagt wird, wie die zwei letzten Verse in Surah Al-Baqarah, wird es nachts nach dem Sonnenuntergang aufgesagt.",
+   "version": "v1.58.0"
+  },
+  "5490:hints:2": {
+   "text": "Der beste Zeitpunkt für das Aufsagen der Adhkar am Morgen ist am Tagesbeginn nach der Morgendämmerung bis zum Sonnenaufgang und (am Abend) nach dem Nachmittag bis zum Sonnenaufgang. Wenn er es danach sagt, sodass er sie vormittags sagt, ist das in Ordnung, wenn er sie nach dem Mittag sagt, ist das in Ordnung und wenn er sie nach dem Sonnenuntergang sagt, ist das in Ordnung da (all) das Zeit für Dhikr ist.",
+   "version": "v1.58.0"
+  },
+  "5503:hints:1": {
+   "text": "Der Diener sollte sich bemühen, Allah mit diesem Bittgebet anzurufen, denn es ist der Führer des Bittens um Vergebung (Sayyid Al-Istighfar).",
+   "version": "v1.58.0"
+  },
+  "6082:hints:0": {
+   "text": "Es ist empfehlenswert, die Surah Al-Ikhlas und die beiden Schutzsuren (Mu'awwidhatayn) morgens und abends zu rezitieren, da sie ein Schutz vor allem Bösen sind.",
+   "version": "v1.58.0"
+  },
+  "6093:hints:0": {
+   "text": "Die Erwünschtheit, diesen Dhikr morgens und abends aufzusagen, damit der Mensch mit dem Willen Allahs - erhaben ist Er - davor bewahrt wird, plötzlich von einem Unheil oder dem Schaden einer Katastrophe o. ä. getroffen zu werden.",
+   "version": "v1.58.0"
+  },
+  "6274:explanation:0": {
+   "text": "Der Prophet - Allahs Segen und Frieden auf ihm - berichtete, dass wer die letzten beiden Verse der Surah Al-Baqarah in der Nacht liest, von Allah vor Übel und Verhasstem bewahrt wird. Es wurde gesagt, dass sie ihn von dem nächtlichen Gebet (Qiyam Al-Layl) entlasten, oder dass sie ihn von anderen regelmäßigen Gottesdiensten entlasten. Einige sagen auch, dass diese Verse das Minimum an Quran-Lesung im nächtlichen Gebet darstellen. Es gibt verschiedene Interpretationen, und es ist möglich, dass jede dieser Erklärungen zutrifft und die Worte der Überlieferung umfassen.",
+   "version": "v1.58.0"
+  },
+  "6274:hints:2": {
+   "text": "Die Nacht beginnt mit dem Sonnenuntergang und endet mit der Morgendämmerung.",
+   "version": "v1.58.0"
+  }
+ }
+}
