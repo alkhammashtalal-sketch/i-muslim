@@ -58,33 +58,38 @@ async function asIosApp(page: Page, lang: string) {
 }
 
 const L = {
-  ar: { settings: 'الإعدادات', section: 'لكل صلاة صوتها', dhuhr: 'الظهر', system: 'صوت النظام', full: 'الأذان كاملًا', doha: 'الدوحة', fallback: 'يُسمع مطلع الأذان في التنبيه، والأذان كاملًا داخل التطبيق.', iqama: 'تذكير الإقامة' },
-  en: { settings: 'Settings', section: 'A sound for each prayer', dhuhr: 'Dhuhr', system: 'System sound', full: 'Full adhan', doha: 'Doha', fallback: 'The opening of the adhan plays in the alert, and the full adhan inside the app.', iqama: 'Iqama reminder' },
-  ur: { settings: 'ترتیبات', section: 'ہر نماز کی اپنی آواز', dhuhr: 'ظہر', system: 'سسٹم کی آواز', full: 'مکمل اذان', doha: 'دوحہ', fallback: 'اطلاع میں اذان کا آغاز سنائی دیتا ہے، اور مکمل اذان ایپ کے اندر۔', iqama: 'اقامت کی یاد دہانی' },
+  ar: { settings: 'الإعدادات', section: 'لكل صلاة صوتها', dhuhr: 'الظهر', system: 'صوت النظام', short: 'مطلع الأذان', full: 'الأذان كاملًا', doha: 'الدوحة', fallback: 'يُسمع مطلع الأذان في التنبيه، والأذان كاملًا داخل التطبيق.', iqama: 'تذكير الإقامة' },
+  en: { settings: 'Settings', section: 'A sound for each prayer', dhuhr: 'Dhuhr', system: 'System sound', short: 'Opening of the adhan', full: 'Full adhan', doha: 'Doha', fallback: 'The opening of the adhan plays in the alert, and the full adhan inside the app.', iqama: 'Iqama reminder' },
+  ur: { settings: 'ترتیبات', section: 'ہر نماز کی اپنی آواز', dhuhr: 'ظہر', system: 'سسٹم کی آواز', short: 'اذان کا آغاز', full: 'مکمل اذان', doha: 'دوحہ', fallback: 'اطلاع میں اذان کا آغاز سنائی دیتا ہے، اور مکمل اذان ایپ کے اندر۔', iqama: 'اقامت کی یاد دہانی' },
 } as const
+/** Fajr's clip by its words, Arabic in every language (add275; adhan-strings.ts tathwibLabel). */
+const TATHWIB = 'الصلاة خير من النوم'
 
 for (const lang of ['ar', 'en', 'ur'] as const) {
   const t = L[lang]
-  test(`«لكل صلاة صوتها»: defaults as before, a prayer’s own choice stored, the iqama reminder (${lang}, 390)`, async ({ page }) => {
+  test(`«لكل صلاة صوتها»: a fresh install’s defaults, a prayer’s own choice stored, the iqama reminder (${lang}, 390)`, async ({ page }) => {
     await asIosApp(page, lang)
     await page.goto('/')
     await openSettings(page)
     const sec = page.getByTestId('adhan-settings')
     await expect(sec).toBeVisible()
     await expect(sec.getByText(t.section, { exact: true })).toBeVisible()
-    // The five prayers, each showing the setting above it: today's behaviour, nothing stored.
+    // The five prayers on a fresh install, nothing stored: the adhan, since «الأذان يُسمع دائمًا» is on by default (add284,
+    // Talal 4 Dec 18:43: «الأذان دائمًا… إلا لو المستخدم دخل في الإعدادات ولغى»), so the old «صوت النظام» reads as the
+    // opening of the adhan (adhan-prefs.ts modeFor): Fajr its «الصلاة خير من النوم», the four «مطلع الأذان».
     for (const p of ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']) {
       await expect(sec.getByTestId(`adhan-${p}`)).toHaveAttribute('aria-expanded', 'false')
-      await expect(sec.getByTestId(`adhan-${p}`)).toContainText(t.system)
+      await expect(sec.getByTestId(`adhan-${p}`)).toContainText(p === 'fajr' ? TATHWIB : t.short)
     }
     expect(await page.evaluate(() => localStorage.getItem('muslim.adhan.v1'))).toBeNull()
     if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-settings-${lang}.png` })
 
-    // Dhuhr opened: the seven choices, the phone's sound checked; the full adhan chosen.
+    // Dhuhr opened: the seven choices, the opening of the adhan checked; the full adhan chosen.
     await sec.getByTestId('adhan-dhuhr').click()
     const panel = sec.getByTestId('adhan-dhuhr-panel')
     await expect(panel.getByRole('radio')).toHaveCount(7)
-    await expect(panel.getByRole('radio', { name: t.system })).toHaveAttribute('aria-checked', 'true')
+    await expect(panel.getByRole('radio', { name: t.short, exact: true })).toHaveAttribute('aria-checked', 'true')
+    await expect(panel.getByRole('radio', { name: t.system, exact: true })).toHaveAttribute('aria-checked', 'false')
     await panel.getByRole('radio', { name: t.full, exact: true }).click()
     await expect(panel.getByRole('radio', { name: t.full, exact: true })).toHaveAttribute('aria-checked', 'true')
     await expect(panel.getByRole('radio', { name: t.doha, exact: true })).toHaveAttribute('aria-checked', 'true')
@@ -93,7 +98,7 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
     await expect(panel.getByTestId('adhan-dhuhr-mode-full-listen')).toBeVisible()
     await expect.poll(() => page.evaluate(() => localStorage.getItem('muslim.adhan.v1'))).toBe(JSON.stringify({ modes: { dhuhr: 'full' } }))
     // The other four untouched.
-    await expect(sec.getByTestId('adhan-asr')).toContainText(t.system)
+    await expect(sec.getByTestId('adhan-asr')).toContainText(t.short)
     if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-dhuhr-full-${lang}.png` })
 
     // The iqama reminder: off, then on with each prayer's minutes.
