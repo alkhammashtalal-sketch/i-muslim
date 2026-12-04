@@ -45,7 +45,8 @@ describe('adhkar data', () => {
       if (h.reviewed) expect(typeof h.review === 'string' && h.review.includes('0031-add17'), h.id).toBe(true)
       if (!h.segments.length) expect(h.reviewed, h.id).toBe(true)
       // A proposal of the second batch waits for him (add17 §1).
-      if ('proposed' in h) expect(h.proposed === '0031-add17' && !h.reviewed, h.id).toBe(true)
+      // and the morning and evening lists' (add-on 0072-add279 §3: 3006, of another category, data/adhkar-split.json `extra`)
+      if ('proposed' in h) expect(['0031-add17', '0072-add279'].includes(h.proposed!) && !h.reviewed, h.id).toBe(true)
     }
     // The coordinator's review of 13 October (add17 §1): the nine proposals of the first batch.
     expect(list.filter((h) => h.reviewed).map((h) => h.id).sort()).toEqual(['10947', '10948', '3008', '3504', '4949', '5490', '5503', '5508', '65910'])
@@ -53,11 +54,13 @@ describe('adhkar data', () => {
   })
   it.skipIf(!has)('highlights: every segment verbatim, in order, in a sahih or hasan hadith of the adhkar categories', () => {
     const ar = arabic()
+    // add-on 0072-add279 §3: a hadith of another category the morning and evening lists hold (served with 301's)
+    const extra = new Set((json('data/adhkar-split.json').items as { id: string; extra?: boolean }[]).filter((x) => x.extra).map((x) => x.id))
     for (const h of json('data/adhkar-highlights.json').highlights as HighlightEntry[]) {
       const r = ar.get(h.id)
       expect(r, h.id).toBeDefined()
       expect(['1', '2', '3']).toContain(r!.tier)
-      expect(r!.categories.map(String).some((c) => ADHKAR_CATEGORIES.some((x) => x.id === c)), h.id).toBe(true)
+      expect(extra.has(h.id) || r!.categories.map(String).some((c) => ADHKAR_CATEGORIES.some((x) => x.id === c)), h.id).toBe(true)
       for (const s of h.segments) expect(strip(r!.hadeeth), h.id).toContain(strip(s))
       // Each segment's first occurrence, in the list's order and not overlapping: what the app highlights.
       if (h.segments.length) expect(locateSegments(r!.hadeeth, h.segments), h.id).not.toBeNull()
