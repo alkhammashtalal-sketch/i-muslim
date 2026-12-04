@@ -49,6 +49,7 @@
 		0072AD100000000000000001 /* NameViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD100000000000000003 /* NameViews.swift */; };
 		0072AD100000000000000002 /* NameIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD100000000000000004 /* NameIntent.swift */; };
 		0072A24700000000000000A1 /* Paging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B1 /* Paging.swift */; };
+		0072A27900000000000000A1 /* NameAyahFit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A27900000000000000B1 /* NameAyahFit.swift */; };
 		0072A24700000000000000A2 /* PagedViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B2 /* PagedViews.swift */; };
 		0072A24700000000000000A3 /* PageIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A24700000000000000B3 /* PageIntents.swift */; };
 		0072A26400000000000000A1 /* AdhkarNav.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072A26400000000000000B1 /* AdhkarNav.swift */; };
@@ -248,6 +249,7 @@
 		0072AD100000000000000003 /* NameViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameViews.swift; sourceTree = "<group>"; };
 		0072AD100000000000000004 /* NameIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameIntent.swift; sourceTree = "<group>"; };
 		0072A24700000000000000B1 /* Paging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Paging.swift; sourceTree = "<group>"; };
+		0072A27900000000000000B1 /* NameAyahFit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameAyahFit.swift; sourceTree = "<group>"; };
 		0072A24700000000000000B2 /* PagedViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PagedViews.swift; sourceTree = "<group>"; };
 		0072A24700000000000000B3 /* PageIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PageIntents.swift; sourceTree = "<group>"; };
 		0072A26400000000000000B1 /* AdhkarNav.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdhkarNav.swift; sourceTree = "<group>"; };
@@ -574,6 +576,7 @@
 				0072AD100000000000000003 /* NameViews.swift */,
 				0072AD100000000000000004 /* NameIntent.swift */,
 				0072A24700000000000000B1 /* Paging.swift */,
+				0072A27900000000000000B1 /* NameAyahFit.swift */,
 				0072A24700000000000000B2 /* PagedViews.swift */,
 				0072A24700000000000000B3 /* PageIntents.swift */,
 				0072A26400000000000000B1 /* AdhkarNav.swift */,
@@ -950,6 +953,7 @@
 				0072AD100000000000000001 /* NameViews.swift in Sources */,
 				0072AD100000000000000002 /* NameIntent.swift in Sources */,
 				0072A24700000000000000A1 /* Paging.swift in Sources */,
+				0072A27900000000000000A1 /* NameAyahFit.swift in Sources */,
 				0072A24700000000000000A2 /* PagedViews.swift in Sources */,
 				0072A24700000000000000A3 /* PageIntents.swift in Sources */,
 				0072A26400000000000000A1 /* AdhkarNav.swift in Sources */,
