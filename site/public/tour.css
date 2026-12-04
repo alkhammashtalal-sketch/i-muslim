@@ -130,7 +130,9 @@ html[lang=en] .panel h2{font-size:34px;line-height:1.2}
 .ctrl .nx{flex:1;display:flex;align-items:center;justify-content:center;gap:10px;height:52px;border-radius:12px;background:var(--lapis);color:var(--vellum);font-weight:700;box-shadow:inset 0 0 0 1px rgba(201,166,96,.5)}
 .ctrl .pv,.ctrl .pl{width:52px;height:52px;display:grid;place-items:center;border-radius:12px;border:1px solid rgba(147,116,58,.5);color:var(--lapis)}
 .ctrl svg{width:20px;height:20px}
-html[dir=rtl] .flip{transform:scaleX(-1)}
+/* an arrow drawn for each direction (add-on 0072-add281 §1): no CSS mirror on an icon, which an iPhone turned about
+   the icon's edge and left the arrow against its button's side */
+html[dir=rtl] .arw .ltr,html:not([dir=rtl]) .arw .rtl{display:none}
 .prog{display:flex;gap:3px;margin-top:18px}
 .prog i{flex:1;height:3px;background:rgba(147,116,58,.22);position:relative;overflow:hidden}
 .prog i.done{background:var(--gold-ink)}
@@ -181,7 +183,7 @@ html[lang=en] .entry b{font-size:21px}
 #share{padding:100px 0 96px;overflow:hidden}
 #share .sh h2{color:var(--vellum)}
 #share .sh p{color:rgba(247,241,227,.8)}
-.fan{position:relative;height:540px;perspective:1600px}
+.fan{position:relative;height:540px;perspective:1600px;touch-action:pan-y;-webkit-user-select:none;user-select:none}
 .fan .c{position:absolute;left:50%;top:50%;width:330px;aspect-ratio:3/4;margin:-220px 0 0 -165px;border-radius:10px;overflow:hidden;box-shadow:0 34px 60px -24px rgba(0,0,0,.75),0 2px 6px rgba(0,0,0,.3);transition:transform .7s cubic-bezier(.2,.8,.2,1);background:#223}
 .fan .c img{width:100%;height:100%;object-fit:cover}
 .fan .c:nth-child(1){transform:translateX(-142px) rotate(-11deg) translateY(18px)}
@@ -193,7 +195,7 @@ html[lang=en] .entry b{font-size:21px}
 .strip{display:flex;gap:14px;overflow-x:auto;padding:30px 40px 8px;margin-top:20px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--gold) transparent}
 .strip button{flex:none;width:96px;display:flex;flex-direction:column;align-items:center;gap:8px;font-size:13px;color:rgba(247,241,227,.8);scroll-snap-align:center}
 .mini{position:relative;display:block;width:100%;aspect-ratio:1;border-radius:14px;overflow:hidden;background:rgba(255,255,255,.05);border:1px solid rgba(201,166,96,.25);transition:border-color .2s,background .2s}
-.mini img{position:absolute;width:44%;left:28%;top:16%;border-radius:3px;box-shadow:0 6px 12px -6px rgba(0,0,0,.6)}
+.mini img{position:absolute;width:44%;height:auto;aspect-ratio:3/4;left:28%;top:16%;border-radius:3px;box-shadow:0 6px 12px -6px rgba(0,0,0,.6)}
 .mini img:nth-child(1){transform:translateX(-26%) rotate(-12deg)}
 .mini img:nth-child(2){transform:translateX(26%) rotate(12deg)}
 .strip button[aria-pressed=true]{color:var(--gold-hi);font-weight:700}
@@ -226,14 +228,16 @@ html[lang=en] .folio h3{font-size:32px;line-height:1.2}
 /* languages as a colophon of scripts */
 .colophon{max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 38px;font-size:24px;line-height:1.8;color:var(--ink)}
 .colophon span{white-space:nowrap;unicode-bidi:isolate}
-.colophon .cur{color:var(--lapis);font-weight:700;border-bottom:2px solid var(--rubric)}
+/* one weight for every language (add-on 0072-add281 §5): the visitor's own marked by its colour and rule only */
+.colophon .cur{color:var(--lapis);border-bottom:2px solid var(--rubric)}
 @media (max-width:620px){.colophon{font-size:19px;gap:8px 24px}}
 
 /* get */
 #get{padding:90px 0}
 .getgrid{display:grid;grid-template-columns:320px 1fr;gap:72px;align-items:center}
 .painting{position:relative;padding:10px;background:linear-gradient(135deg,#D9BC77,#9C7A3C 45%,#E3C987 70%,#8E6E33);box-shadow:0 40px 70px -30px rgba(0,0,0,.8)}
-.painting img{width:100%;aspect-ratio:430/932;object-fit:cover}
+/* the app's welcome screen whole, at its own shape (add-on 0072-add281 §4): no stretch, no side cut */
+.painting img{width:100%;height:auto;aspect-ratio:430/932;object-fit:contain}
 .get h2{font:700 clamp(40px,4.6vw,60px)/1.25 var(--serif);margin:0 0 12px;color:var(--vellum)}
 .get p{margin:0 0 30px;color:rgba(247,241,227,.82);font-size:18px;max-width:30em}
 .ways{display:grid;grid-template-columns:repeat(2,minmax(0,250px));gap:18px}
@@ -274,7 +278,7 @@ dialog::backdrop{background:rgba(14,27,54,.55)}
 .dlg-s{padding:12px 14px 4px}
 .dlg-s input{width:100%;font:inherit;font-size:16px;padding:11px 14px;border-radius:8px;border:1px solid rgba(147,116,58,.5);background:rgba(255,255,255,.6);color:var(--ink)}
 .dlg-l{padding:10px;display:grid;gap:2px;max-height:min(62vh,560px);overflow-y:auto}
-.dlg-l button{display:flex;justify-content:space-between;padding:12px 14px;border-radius:6px;text-align:start;font-size:17px}
+.dlg-l button{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 14px;border-radius:6px;text-align:start;font-size:17px}
 .dlg-l button:hover,.dlg-l button[aria-current=true]{background:rgba(25,46,85,.08)}
 .dlg-l small{color:var(--ink2)}
 
@@ -332,7 +336,7 @@ html[lang=ur] .mstep b{line-height:1.9}
 /* a simulator's picture brings its own status bar */
 .sbar.own{visibility:hidden}
 .gal{position:absolute;inset:0;background:#000}
-.gal img{position:absolute;inset:0;width:430px;height:932px;object-fit:cover;opacity:0;transition:opacity .6s ease}
+.gal img{position:absolute;inset:0;width:430px;height:932px;object-fit:contain;object-position:top;opacity:0;transition:opacity .6s ease}
 .gal img.on{opacity:1}
 
 /* the features: 18 entries, three columns as before */
@@ -362,7 +366,10 @@ html[dir=rtl] .clip{padding:0 6px 0 14px}
 .viewer::backdrop{background:rgba(10,18,38,.6)}
 .viewer[open]{display:grid;grid-template-rows:1fr auto}
 .vw-stage{display:grid;place-items:center;padding:64px 16px 8px;min-height:0;perspective:1600px;touch-action:none}
-.vw-stage img{max-width:min(100%,600px);max-height:100%;width:auto;height:auto;aspect-ratio:3/4;object-fit:contain;border-radius:10px;box-shadow:0 34px 70px -24px rgba(0,0,0,.8)}
+/* the card within the screen above its bar: Safari does not resolve max-height:100% in the grid row (nor inside min()), and the card’s
+   full 1440 px covered the bar's buttons at 1440 × 900 (add-on 0072-add281 §6) */
+.vw-stage{overflow:hidden}
+.vw-stage img{max-width:min(100%,600px);max-height:calc(100dvh - 190px);width:auto;height:auto;aspect-ratio:3/4;object-fit:contain;border-radius:10px;box-shadow:0 34px 70px -24px rgba(0,0,0,.8)}
 .viewer[open] .vw-stage img{animation:vwflip .5s cubic-bezier(.2,.8,.2,1)}
 @keyframes vwflip{from{transform:rotateY(90deg) scale(.96);opacity:.3}}
 .vw-bar{display:flex;align-items:center;justify-content:center;gap:18px;padding:12px 16px 22px}

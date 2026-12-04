@@ -170,7 +170,16 @@ var IC = {
   calendar: '<path d="M15.8 3.4a8.6 8.6 0 1 0 4.9 13.8 7.1 7.1 0 0 1-4.9-13.8z"/>',
   goals: '<circle cx="12" cy="12" r="8.6"/><path d="M8.3 12.4l2.5 2.5 5-5.2"/>',
   path: '<path d="M4 19.5h4.5v-4.5H13v-4.5h4.5V6H20"/><circle cx="20" cy="4.5" r="1.3"/>',
-  cards: '<rect x="7.5" y="5" width="9" height="12.5" rx="1.2"/><path d="M6 7.6l-2.3.9 3.6 9.4 3.5-1.3M18 7.6l2.3.9-3.6 9.4-3.5-1.3"/>'
+  cards: '<rect x="7.5" y="5" width="9" height="12.5" rx="1.2"/><path d="M6 7.6l-2.3.9 3.6 9.4 3.5-1.3M18 7.6l2.3.9-3.6 9.4-3.5-1.3"/>',
+  /* the six of add277 that had an empty circle (add-on 0072-add281 §2), in the same thin line: a minaret for the
+     muezzins, a word with its sound for the pronunciation and meaning, the mosque lamp for the qudsi hadith of the day,
+     books for the library, the home screen's tiles for the widgets, a palette for «مظهر يومك» */
+  muezzins: '<path d="M12 2.6v2.2M9.4 8.4a2.6 2.6 0 0 1 5.2 0M8.2 8.4h7.6M9.2 8.4V21M14.8 8.4V21M7.9 12.8h8.2M5.5 21h13"/>',
+  meaning: '<path d="M3.5 5.5h11v8.5H8.6l-3.1 2.8V14h-2z"/><path d="M6.5 8.8h5M6.5 11.3h3.2M17.6 7.6a4.2 4.2 0 0 1 0 6.3M19.8 5.6a7 7 0 0 1 0 10.3"/>',
+  qudsi: '<path d="M12 2.4v3.2M10 5.6h4M10.4 5.6l-.8 2.6M13.6 5.6l.8 2.6"/><path d="M9.6 8.2c-3.3 1.3-4.6 4-3.9 6.8.6 2.4 3 3.9 6.3 3.9s5.7-1.5 6.3-3.9c.7-2.8-.6-5.5-3.9-6.8z"/><path d="M12 11.2c1 1.1 1 2.5 0 3.4-1-.9-1-2.3 0-3.4zM10.2 21.2h3.6"/>',
+  library: '<path d="M4.5 4.5h3.2v15H4.5zM9.2 4.5h3.2v15H9.2z"/><path d="M14.2 6.1l3.1-.8 3.6 13.8-3.1.8z"/><path d="M4.5 7.5h3.2M9.2 7.5h3.2M4.5 16.5h3.2M9.2 16.5h3.2"/>',
+  widgets: '<rect x="4" y="4" width="7" height="7" rx="1.8"/><rect x="13" y="4" width="7" height="7" rx="1.8"/><rect x="4" y="13" width="16" height="7" rx="1.8"/>',
+  look: '<path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.3 0 1.8-.9 1.4-1.9-.5-1.1.2-2.3 1.5-2.3h2.2a3.4 3.4 0 0 0 3.4-3.4c0-5.3-3.8-9.4-8.5-9.4z"/><circle cx="7.8" cy="11.2" r="1"/><circle cx="10.6" cy="7.6" r="1"/><circle cx="15" cy="7.8" r="1"/>'
 };
 function icon(k) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">' + IC[k] + '</svg>'; }
 var STAR = '<svg class="star" viewBox="0 0 24 24" aria-hidden="true"><use href="#khatam"/></svg>';
@@ -267,11 +276,27 @@ function tourScroll(layer, step) {
 var liveIdx = 0;
 /* a card of the set: 540 × 720, and 1080 × 1440 for sharp screens (srcset), from the app's own drawing */
 function cardSrc(d, n, big) { return '/img/cards/' + d + '-' + n + (big ? '@2x' : '') + '.webp'; }
+var CARD_SIZES = '(max-width:700px) 230px, 330px';
+/* no lazy loading here: a card turned edge-on (the turn) or in 3D is never «in view» to an iPhone's lazy loader, which
+   left the front card dark (add-on 0072-add281 §3); the fan is drawn only once its section is near, its pictures
+   fetched and decoded before a turn shows them */
 function fanHTML(d) {
   return [3, 2, 1].map(function (n) {
-    var set = FACTS.cards2x ? ' srcset="' + cardSrc(d, n) + ' 540w, ' + cardSrc(d, n, true) + ' 1080w" sizes="(max-width:700px) 230px, 330px"' : '';
-    return '<div class="c"><img src="' + cardSrc(d, n) + '"' + set + ' alt="" width="540" height="720" loading="lazy" decoding="async"></div>';
+    var set = FACTS.cards2x ? ' srcset="' + cardSrc(d, n) + ' 540w, ' + cardSrc(d, n, true) + ' 1080w" sizes="' + CARD_SIZES + '"' : '';
+    return '<div class="c"><img src="' + cardSrc(d, n) + '"' + set + ' alt="" width="540" height="720" decoding="async"></div>';
   }).join('');
+}
+var cardsDone = {};
+function cardsReady(d) {
+  if (cardsDone[d]) return cardsDone[d];
+  var all = [1, 2, 3].map(function (n) {
+    var im = new Image();
+    if (FACTS.cards2x) { im.sizes = CARD_SIZES; im.srcset = cardSrc(d, n) + ' 540w, ' + cardSrc(d, n, true) + ' 1080w'; }
+    im.src = cardSrc(d, n);
+    return im.decode ? im.decode().catch(function () {}) : new Promise(function (r) { im.onload = im.onerror = r; });
+  });
+  var wait = new Promise(function (r) { setTimeout(r, 2500); });   /* a slow network: turn anyway after 2.5 s */
+  return (cardsDone[d] = Promise.race([Promise.all(all), wait]));
 }
 /* the strip's small fans: 120 × 160 pictures for a 42 px card (ج4), fetched when the strip comes near */
 function miniHTML(d) {
@@ -296,12 +321,16 @@ function liveScreen() {
 function liveSet(i) {
   liveIdx = i;
   var fan = $('liveFan'), strip = $('liveStrip'); if (!fan) return;
-  fan.classList.add('flip');
-  setTimeout(function () { fan.innerHTML = fanHTML(DESIGNS[i]); fan.offsetWidth; fan.classList.remove('flip'); }, 260);
+  cardsReady(DESIGNS[i]).then(function () {
+    if (liveIdx !== i || !$('liveFan')) return;
+    fan.classList.add('flip');
+    setTimeout(function () { fan.innerHTML = fanHTML(DESIGNS[i]); fan.offsetWidth; fan.classList.remove('flip'); }, 260);
+  });
   strip.querySelectorAll('button').forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); });
   var b = strip.children[i]; if (b) strip.scrollLeft = b.offsetLeft - (strip.clientWidth - b.offsetWidth) / 2;
 }
-function startLive() { stopLive(); if (reduce) return; liveTimer = setInterval(function () { liveSet((liveIdx + 1) % DESIGNS.length); }, 1700); }
+var LIVE_MS = 5000, GAL_MS = 4500;   /* a design, a widget: long enough to be seen (add-on 0072-add281 §6) */
+function startLive() { stopLive(); if (reduce) return; liveTimer = setInterval(function () { liveSet((liveIdx + 1) % DESIGNS.length); }, LIVE_MS); }
 function stopLive() { clearInterval(liveTimer); liveTimer = null; }
 
 /* real pictures shown in turn (the widgets on the home screen, from the simulator), each whole, cross-faded */
@@ -314,7 +343,7 @@ function galleryEl(names) {
 function startGal(layer) {
   stopGal(); if (reduce) return;
   var ims = layer.querySelectorAll('.gal img'), k = 0;
-  galTimer = setInterval(function () { ims[k].classList.remove('on'); k = (k + 1) % ims.length; ims[k].classList.add('on'); }, 2800);
+  galTimer = setInterval(function () { ims[k].classList.remove('on'); k = (k + 1) % ims.length; ims[k].classList.add('on'); }, GAL_MS);
 }
 function stopGal() { clearInterval(galTimer); galTimer = null; }
 
@@ -401,20 +430,54 @@ var VOW_IC = {
   sch: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5.5C6 4.5 9 4.5 12 6c3-1.5 6-1.5 8-.5v13c-2-1-5-1-8 .5-3-1.5-6-1.5-8-.5z"/><path d="M12 6v13.5"/></svg>'
 };
 var design = 0;
+/* Each script's regular face named on each system (iPhone and Mac, then Android's Noto, then Windows), before any
+   system-ui: a phone's UI font follows its own settings, and on Talal's iPhone it drew বাংলা, Русский, Ўзбекча, தமிழ்,
+   中文, 日本語 and हिन्दी heavier than the rest (add-on 0072-add281 §5). Named only: nothing is fetched. */
+var SYS = {
+  cyrl: "'Helvetica Neue',Helvetica,'Noto Sans',Roboto,'Segoe UI',Arial", grek: "'Helvetica Neue',Helvetica,'Noto Sans',Roboto,'Segoe UI',Arial",
+  beng: "'Kohinoor Bangla','Bangla Sangam MN','Noto Sans Bengali','Nirmala UI'", deva: "'Kohinoor Devanagari','Devanagari Sangam MN','Noto Sans Devanagari','Nirmala UI'",
+  taml: "'Tamil Sangam MN','Noto Sans Tamil','Nirmala UI'", mlym: "'Malayalam Sangam MN','Noto Sans Malayalam','Nirmala UI'",
+  telu: "'Kohinoor Telugu','Telugu Sangam MN','Noto Sans Telugu','Nirmala UI'", knda: "'Kannada Sangam MN','Noto Sans Kannada','Nirmala UI'",
+  gujr: "'Kohinoor Gujarati','Gujarati Sangam MN','Noto Sans Gujarati','Nirmala UI'", guru: "'Gurmukhi Sangam MN','Mukta Mahee','Noto Sans Gurmukhi','Nirmala UI'",
+  orya: "'Oriya Sangam MN','Noto Sans Oriya','Nirmala UI'", sinh: "'Sinhala Sangam MN','Noto Sans Sinhala','Nirmala UI'",
+  thai: "Thonburi,'Noto Sans Thai','Leelawadee UI'", laoo: "'Lao Sangam MN','Noto Sans Lao','Leelawadee UI'", khmr: "'Khmer Sangam MN','Noto Sans Khmer','Leelawadee UI'",
+  mymr: "'Myanmar Sangam MN','Noto Sans Myanmar','Myanmar Text'", ethi: "Kefa,'Noto Sans Ethiopic',Ebrima,Nyala", geor: "'Helvetica Neue','Noto Sans Georgian','Segoe UI'",
+  armn: "'Helvetica Neue','Noto Sans Armenian','Segoe UI'", hebr: "'Arial Hebrew','Noto Sans Hebrew',Arial", thaa: "'Noto Sans Thaana','MV Boli'",
+  tibt: "Kailasa,'Noto Serif Tibetan','Microsoft Himalaya'", tfng: "'Noto Sans Tifinagh','Ebrima'",
+  hans: "'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei'", jpan: "'Hiragino Sans','Hiragino Kaku Gothic ProN','Noto Sans JP','Yu Gothic',Meiryo",
+  kore: "'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic'"
+};
+var SCRIPT_RE = [['cyrl', /[\u0400-\u052F]/], ['grek', /[\u0370-\u03FF]/], ['beng', /[\u0980-\u09FF]/], ['deva', /[\u0900-\u097F]/], ['guru', /[\u0A00-\u0A7F]/],
+  ['gujr', /[\u0A80-\u0AFF]/], ['orya', /[\u0B00-\u0B7F]/], ['taml', /[\u0B80-\u0BFF]/], ['telu', /[\u0C00-\u0C7F]/], ['knda', /[\u0C80-\u0CFF]/],
+  ['mlym', /[\u0D00-\u0D7F]/], ['sinh', /[\u0D80-\u0DFF]/], ['thai', /[\u0E00-\u0E7F]/], ['laoo', /[\u0E80-\u0EFF]/], ['tibt', /[\u0F00-\u0FFF]/],
+  ['mymr', /[\u1000-\u109F]/], ['geor', /[\u10A0-\u10FF]/], ['ethi', /[\u1200-\u139F]/], ['khmr', /[\u1780-\u17FF]/], ['tfng', /[\u2D30-\u2D7F]/],
+  ['armn', /[\u0530-\u058F]/], ['hebr', /[\u0590-\u05FF]/], ['thaa', /[\u0780-\u07BF]/], ['kore', /[\uAC00-\uD7AF\u1100-\u11FF]/], ['jpan', /[\u3040-\u30FF]/], ['hans', /[\u4E00-\u9FFF]/]];
+/** the script a text is written in, when the site's fonts (Plex, Amiri: Arabic and Latin) do not carry it */
+function scriptOf(code, text) {
+  if (code === 'ja') return 'jpan';
+  if (code === 'zh') return 'hans';
+  for (var i = 0; i < SCRIPT_RE.length; i++) if (SCRIPT_RE[i][1].test(text)) return SCRIPT_RE[i][0];
+  return '';
+}
+/** a language's own name in the one weight of the rest: Plex where it has the letters, else its script's named face */
+function nameFace(el, code) { var sc = scriptOf(code, el.textContent); el.style.fontFamily = sc ? 'Plex,' + SYS[sc] + ',sans-serif' : ''; }
 function applyFonts() {
-  var s = TL(), w = world(s) || world('en'), sc = w[3], root = document.documentElement.style;
-  if (s === 'ar' || s === 'en' || sc === 'arab' || sc === 'latn') { root.removeProperty('--serif'); root.removeProperty('--sans'); return; }
+  var s = TL(), root = document.documentElement.style;
+  var sc = s === 'ar' || s === 'en' ? '' : scriptOf(s, String(t('h1')) + String(t('lead')));
+  if (!sc) { root.removeProperty('--serif'); root.removeProperty('--sans'); return; }
   var f = FONTS[sc] || FONTS.latn;   /* named only: the phone's own copy is used if it has one; nothing is fetched */
-  root.setProperty('--serif', "'" + f[1] + "'," + "Amiri,AmiriL,serif");
-  root.setProperty('--sans', "'" + f[0] + "',Plex,system-ui,sans-serif");
+  var lat = sc === 'cyrl' || sc === 'grek';   /* Plex and Amiri keep the Latin letters; the named faces the rest */
+  root.setProperty('--serif', lat ? "Amiri,AmiriL,'Noto Serif',serif" : "'" + f[1] + "'," + "Amiri,AmiriL,serif");
+  root.setProperty('--sans', (lat ? 'Plex,' : "'" + f[0] + "',Plex,") + SYS[sc] + ',sans-serif');
 }
 function renderDialog(q) {
   q = (q || '').trim().toLowerCase();
   var list = WORLD.filter(function (w) { return !q || (w[1] + ' ' + w[2] + ' ' + w[0]).toLowerCase().indexOf(q) >= 0; });
   list.sort(function (a, b) { return (isFull(b[0]) - isFull(a[0])); });
   $('dlgL').innerHTML = list.map(function (w) {
-    return '<button type="button" data-l="' + w[0] + '" aria-current="' + (w[0] === L) + '"><span dir="auto">' + esc(w[1]) + '</span><small>' + esc(w[2]) + (isFull(w[0]) ? '' : ' · ' + esc(t('lang_ai'))) + '</small></button>';
+    return '<button type="button" data-l="' + w[0] + '" aria-current="' + (w[0] === L) + '"><span dir="auto" lang="' + w[0] + '">' + esc(w[1]) + '</span><small>' + esc(w[2]) + (isFull(w[0]) ? '' : ' · ' + esc(t('lang_ai'))) + '</small></button>';
   }).join('') || '<p class="dlg-empty">—</p>';
+  [].forEach.call($('dlgL').querySelectorAll('span[lang]'), function (el) { nameFace(el, el.getAttribute('lang')); });
 }
 function renderStatic() {
   var s = TL(), fb = s !== L, dir = RTL[s] ? 'rtl' : 'ltr';
@@ -423,7 +486,7 @@ function renderStatic() {
   applyFonts();
   document.querySelectorAll('[data-t]').forEach(function (el) { var v = tf(el.getAttribute('data-t')); if (typeof v === 'string') el.textContent = v; });
   document.querySelectorAll('[data-ta]').forEach(function (el) { var v = tf(el.getAttribute('data-ta')); if (typeof v === 'string') el.setAttribute('aria-label', v); });
-  $('langName').textContent = (world(L) || world('en'))[1];
+  $('langName').textContent = (world(L) || world('en'))[1]; nameFace($('langName'), L);
   var F = t('feats');
   $('feats').innerHTML = FEAT_ORDER.map(function (k) {
     var f = (F[k] || T.en.feats[k]).map(fmt);
@@ -436,6 +499,7 @@ function renderStatic() {
   var V = t('vows');
   $('vowList').innerHTML = VOW_ORDER.map(function (k) { return '<li>' + VOW_IC[k] + '<div><b>' + esc(V[k][0]) + '</b><span>' + esc(V[k][1]) + '</span></div></li>'; }).join('');
   $('chipsL').innerHTML = FULL.map(function (c) { return '<span' + (c === L ? ' class="cur"' : '') + ' dir="auto" lang="' + c + '">' + esc(world(c)[1]) + '</span>'; }).join('');
+  [].forEach.call($('chipsL').children, function (el) { nameFace(el, el.getAttribute('lang')); });
   $('pick').innerHTML = DESIGNS.map(function (d, i) { return '<button type="button" data-d="' + i + '" aria-pressed="' + (i === design) + '">' + miniHTML(d, true) + '<span>' + esc(dname(d)) + '</span></button>'; }).join('');
   $('getArt').src = img('welcome');
   $('dCount').textContent = t('designs').replace('{n}', num(DESIGNS.length));
@@ -456,12 +520,17 @@ function renderStatic() {
   renderDialog($('dlgQ').value);
   inkSoon();
 }
-var bigTimer = null;
+var bigTimer = null, fanNear = !('IntersectionObserver' in window), fanSeq = 0;
 function setDesign(i, instant) {
   design = i;
-  var fan = $('bigFan');
-  var put = function () { fan.innerHTML = fanHTML(DESIGNS[i]); $('dName').textContent = dname(DESIGNS[i]); };
-  if (instant) put(); else { fan.classList.add('flip'); setTimeout(function () { put(); fan.offsetWidth; fan.classList.remove('flip'); }, 280); }
+  var fan = $('bigFan'), my = ++fanSeq;
+  var put = function () { if (my !== fanSeq) return; if (fanNear) fan.innerHTML = fanHTML(DESIGNS[i]); $('dName').textContent = dname(DESIGNS[i]); };
+  if (instant || !fanNear) put();
+  else cardsReady(DESIGNS[i]).then(function () {
+    if (my !== fanSeq) return;
+    if (reduce) { put(); return; }
+    fan.classList.add('flip'); setTimeout(function () { put(); fan.offsetWidth; fan.classList.remove('flip'); }, 280);
+  });
   var st = $('pick'), sel = st.children[i];
   st.querySelectorAll('button').forEach(function (b, k) { b.setAttribute('aria-pressed', k === i); });
   if (sel && !instant) { var to = sel.offsetLeft - (st.clientWidth - sel.offsetWidth) / 2; st.scrollTo({left: to, behavior: reduce ? 'auto' : 'smooth'}); }
@@ -577,19 +646,38 @@ function inkOfText(node) {
   inkCx.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; inkCx.direction = 'ltr'; inkCx.textAlign = 'left';
   var m = inkCx.measureText(node.textContent.trim()), b = r.getBoundingClientRect();
   if (!m.width) return null;
-  /* each line's baseline from its own box (a text that wraps: the first line's ink top, the last line's ink bottom) */
-  var fa = m.fontBoundingBoxAscent, fd = m.fontBoundingBoxDescent, rs = [].slice.call(rects).sort(function (p, q) { return p.top - q.top; });
-  var baseOf = function (q) { return q.top + (q.height - fa - fd) / 2 + fa; };
+  /* the first line's baseline and the last's, read from the page itself: an empty inline-block sits with its bottom on
+     the baseline. (Guessed from the line box and the font's ascent, it came out a pixel off on Safari, whose line box
+     is built from other metrics than its canvas reports; add-on 0072-add281 §6.) */
+  var rs = [].slice.call(rects).sort(function (p, q) { return p.top - q.top; });
   var one = rs.length === 1 || Math.abs(rs[0].top - rs[rs.length - 1].top) < 2;
   return {l: one ? b.left - m.actualBoundingBoxLeft : b.left, r: one ? b.left + m.actualBoundingBoxRight : b.right,
-    t: baseOf(rs[0]) - m.actualBoundingBoxAscent, b: baseOf(rs[rs.length - 1]) + m.actualBoundingBoxDescent};
+    t: baseline(node, false) - m.actualBoundingBoxAscent, b: baseline(node, true) + m.actualBoundingBoxDescent};
 }
+function baseline(node, after) {
+  var k = document.createElement('span'), st = k.style;
+  st.display = 'inline-block'; st.width = '0'; st.height = '0'; st.verticalAlign = 'baseline';
+  node.parentNode.insertBefore(k, after ? node.nextSibling : node);
+  var y = k.getBoundingClientRect().bottom; k.remove(); return y;
+}
+/* An icon's ink: its drawing's bounds in its own units (getBBox), placed by its viewBox in its box on the page
+   (getBoundingClientRect, which every engine gets right). Not getScreenCTM: an iPhone's answer for a mirrored icon
+   put the arrow of «السابق» against its button's side (add-on 0072-add281 §1). */
 function inkOfSvg(svg) {
   var bb; try { bb = svg.getBBox(); } catch (e) { return null; }
-  var ctm = svg.getScreenCTM(); if (!ctm || !bb.width) return null;
-  var p = function (x, y) { return {x: ctm.a * x + ctm.c * y + ctm.e, y: ctm.b * x + ctm.d * y + ctm.f}; };
-  var a = p(bb.x, bb.y), c = p(bb.x + bb.width, bb.y + bb.height);
-  return {l: Math.min(a.x, c.x), r: Math.max(a.x, c.x), t: Math.min(a.y, c.y), b: Math.max(a.y, c.y)};
+  if (!bb || (!bb.width && !bb.height)) return null;
+  var R = svg.getBoundingClientRect(); if (!R.width || !R.height) return null;
+  var vb = svg.viewBox && svg.viewBox.baseVal, vx = 0, vy = 0, vw = R.width, vh = R.height;
+  if (vb && vb.width && vb.height) { vx = vb.x; vy = vb.y; vw = vb.width; vh = vb.height; }
+  var k = Math.min(R.width / vw, R.height / vh), ox = R.left + (R.width - vw * k) / 2, oy = R.top + (R.height - vh * k) / 2;
+  var l = ox + (bb.x - vx) * k, r = l + bb.width * k, t = oy + (bb.y - vy) * k, b = t + bb.height * k;
+  var tf = getComputedStyle(svg).transform;
+  if (tf && tf !== 'none' && typeof DOMMatrixReadOnly === 'function') {   /* a mirrored icon: its ink mirrored in its box */
+    var m = new DOMMatrixReadOnly(tf);
+    if (m.a < 0) { var l2 = R.left + R.right - r; r = R.left + R.right - l; l = l2; }
+    if (m.d < 0) { var t2 = R.top + R.bottom - b; b = R.top + R.bottom - t; t = t2; }
+  }
+  return {l: l, r: r, t: t, b: b};
 }
 function inkFix(root) {
   /* the inner frames first (an icon's circle inside a button), so the outer one measures them where they end */
@@ -644,6 +732,11 @@ if ('IntersectionObserver' in window) {
     });
   });
   io.observe(document.querySelector('.stage')); io.observe($('share'));
+  new IntersectionObserver(function (es, o) {
+    if (!es.some(function (e) { return e.isIntersecting; })) return;
+    o.disconnect(); fanNear = true;
+    cardsReady(DESIGNS[design]).then(function () { if (!$('bigFan').children.length) setDesign(design, true); });
+  }, {rootMargin: '900px 0px'}).observe($('share'));
 }
 
 /* ---------- events ---------- */
@@ -665,7 +758,24 @@ $('feats').addEventListener('click', function (e) {
   setTimeout(function () { if (cur !== k || at || anchor) go(k, STEPS[k].from ? 1 : cur === k ? 0 : undefined, at); }, reduce ? 0 : 750);
 });
 $('muezzins').addEventListener('click', function (e) { var b = e.target.closest('button.clip'); if (b) playClip(b); });
-$('bigFan').addEventListener('click', openViewer);
+/* the fan: a tap opens the card, a swipe sideways turns the design; any touch in the section stops the turning for good
+   (add-on 0072-add281 §3) */
+var fanSwiped = false;
+(function () {
+  var x0 = null, y0 = null, fan = $('bigFan');
+  fan.addEventListener('pointerdown', function (e) { x0 = e.clientX; y0 = e.clientY; fanSwiped = false; });
+  fan.addEventListener('pointercancel', function () { x0 = y0 = null; });
+  fan.addEventListener('pointerup', function (e) {
+    if (x0 === null) return;
+    var dx = e.clientX - x0, dy = e.clientY - y0, r = document.documentElement.dir === 'rtl'; x0 = y0 = null;
+    if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy) * 1.2) return;
+    fanSwiped = true;
+    setDesign((design + ((dx < 0) !== r ? 1 : -1) + DESIGNS.length) % DESIGNS.length);
+  });
+})();
+function stopFan() { autoFan = false; clearInterval(bigTimer); bigTimer = null; }
+['pointerdown', 'touchstart', 'wheel', 'keydown'].forEach(function (ev) { $('share').addEventListener(ev, stopFan, {passive: true}); });
+$('bigFan').addEventListener('click', function () { if (fanSwiped) { fanSwiped = false; return; } openViewer(); });
 $('bigFan').addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openViewer(); } });
 $('vwX').addEventListener('click', closeViewer);
 $('vwPrev').addEventListener('click', function () { vwGo(vwAt - 1); });
@@ -675,7 +785,7 @@ $('viewer').addEventListener('keydown', function (e) {
   var r = document.documentElement.dir === 'rtl';
   if (e.key === 'ArrowLeft') vwGo(vwAt + (r ? 1 : -1)); else if (e.key === 'ArrowRight') vwGo(vwAt + (r ? -1 : 1));
 });
-$('viewer').addEventListener('close', function () { if (autoFan && !bigTimer && !reduce) bigTimer = setInterval(turnFan, 3200); });
+$('viewer').addEventListener('close', function () { if (autoFan && !bigTimer && !reduce) bigTimer = setInterval(turnFan, FAN_MS); });
 (function () {   /* a swipe: down closes, sideways turns the card */
   var x0 = null, y0 = null, st = $('vwStage');
   st.addEventListener('pointerdown', function (e) { x0 = e.clientX; y0 = e.clientY; });
@@ -686,7 +796,7 @@ $('viewer').addEventListener('close', function () { if (autoFan && !bigTimer && 
     else if (Math.abs(dx) > 60) vwGo(vwAt + ((dx < 0) !== r ? 1 : -1));
   });
 })();
-$('pick').addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) { autoFan = false; clearInterval(bigTimer); bigTimer = null; setDesign(+b.getAttribute('data-d')); } });
+$('pick').addEventListener('click', function (e) { var b = e.target.closest('button[data-d]'); if (b) { stopFan(); setDesign(+b.getAttribute('data-d')); } });
 $('langBtn').addEventListener('click', function () { var d = $('langDlg'); if (d.showModal) d.showModal(); else d.setAttribute('open', ''); });
 $('dlgX').addEventListener('click', function () { $('langDlg').close(); });
 $('dlgL').addEventListener('click', function (e) {
@@ -703,9 +813,11 @@ document.addEventListener('keydown', function (e) {
   if (e.key === 'ArrowLeft') { r ? next() : prev(); } else if (e.key === 'ArrowRight') { r ? prev() : next(); }
 });
 
-/* share fan rotates on its own until the visitor picks one; it rests while out of sight or in another tab */
+/* share fan turns on its own, slowly (6 s a design), until the visitor touches the section; it rests while out of
+   sight or in another tab, and never with «reduce motion» (add-on 0072-add281 §3) */
+var FAN_MS = 6000;
 function turnFan() { if (fanSeen && !document.hidden && !$('viewer').open) setDesign((design + 1) % DESIGNS.length); }
-if (!reduce) bigTimer = setInterval(turnFan, 3200);
+if (!reduce) bigTimer = setInterval(turnFan, FAN_MS);
 document.addEventListener('visibilitychange', function () { if (document.hidden) stopClip(); });
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { drawMeds(); inkFix(); });
 addEventListener('resize', function () { clearTimeout(window.__medT); window.__medT = setTimeout(function () { drawMeds(); inkFix(); }, 150); });
