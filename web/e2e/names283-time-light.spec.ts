@@ -3,7 +3,8 @@ import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { namesRoute } from './names-stub'
 import { pinLook } from './helpers/look'
-import { LIGHTS, paperLightLayers, skyLightLayers, type Light } from '../src/v2/daily/names/time-light'
+import { LIGHTS, skyLightLayers, type Light } from '../src/v2/daily/names/time-light'
+import { paperLightLayers } from '../src/v2/daily/names/paper-light'
 import { dayObject } from '../src/daily/prayer'
 
 // «ضوء الوقت» on «هو الله» (add-on 0072-add283, Talal 4 Dec 11:06; CLAUDE.md §8): the name's page (/today/name/43,

@@ -4,11 +4,8 @@
 //   lapis. The east is the reading's start: right in Arabic, left otherwise (SkyLight's `direction`). `s` is the box's
 //   scale on the widget board (its width over Board.large's 380), as the widget's `s`. Maghrib's dusk runs between the
 //   two unit points SkyLight names, computed for the box's real size so the CSS line is SwiftUI's line.
-// - The paper by day: the approved board «هو الله بضوء الوقت» (relay/w1/0072-review-queue/watch282/premium.py `plight`),
-//   its places given on the board with the east on the left (build2.py) and mirrored here by the same east rule; `k` the
-//   page's width over the board's 328. Dhuhr has no layer on the board: the paper plain under the noon light.
-// - The paper by night: the sky (the board's `npage(night=True)`): the lapis, SkyLight's night over it, the widget's
-//   stars, and the text in the paper's colour.
+// - The paper's light is paper-light.ts. Both are read with the page's lazy layers (TimeLayers.tsx), after the first
+//   screen; «يومك»'s folded cards keep their own first-screen port of SkyLight (WCard.tsx skyLightLayers).
 // The state is the widget's own: useDaySky (day-clock.ts) reads adhan's currentPrayer from the same day object and the
 // same SKY_OF table that skyOfDay (native/widget-data.ts) writes into the widget's timeline.
 
@@ -20,8 +17,8 @@ export type Blend = 'screen' | 'multiply' | 'normal'
 export type Layer = { background: string; blend: Blend }
 export type Box = { w: number; h: number }
 
-const pc = (x: number) => `${Math.round(x * 10000) / 100}%`
-const px = (x: number) => `${Math.round(x * 100) / 100}px`
+export const pc = (x: number) => `${Math.round(x * 10000) / 100}%`
+export const px = (x: number) => `${Math.round(x * 100) / 100}px`
 
 /** A radial gradient as SwiftUI's RadialGradient(colors:, center:, startRadius: 0, endRadius: r): a circle of radius r
  *  (px) at the unit point (x, y) of the box, the colours spread evenly from the centre to r, clear beyond. */
@@ -86,35 +83,3 @@ export function skyLightLayers(light: Light, s: number, rtl: boolean, box: Box =
       return [{ background: 'linear-gradient(180deg, rgba(10, 22, 64, 0.42) 0%, rgba(10, 22, 64, 0.1) 100%)', blend: 'normal' }]
   }
 }
-
-/** The board's study page (premium.py npage) is 328 px wide. */
-export const PAGE_BOARD = 328
-
-/** The warm light over the paper by day (premium.py plight), for a page `k` times the board's width. The board's places
- *  are written with the east on the left; `at(x)` puts them on the reading's east. The night has none: it is the sky. */
-export function paperLightLayers(light: Light, k: number, rtl: boolean): Layer[] {
-  // the board's x (east on the left) on this page: mirrored in a right-to-left reading
-  const at = (x: number) => (rtl ? 1 - x : x)
-  switch (light) {
-    case 'fajr':
-      return [{ background: 'linear-gradient(0deg, rgba(150, 170, 222, 0.36) 0%, rgba(150, 170, 222, 0) 62%)', blend: 'multiply' }]
-    case 'morning':
-      return [
-        { background: radial(260 * k, at(0.12), 0.16, ['rgba(255, 240, 205, 0.8)', 'rgba(255, 240, 205, 0)']), blend: 'screen' },
-        { background: radial(300 * k, at(1), 1, ['rgba(196, 176, 140, 0.25)', 'rgba(196, 176, 140, 0)']), blend: 'multiply' },
-      ]
-    case 'asr':
-      return [{ background: radial(300 * k, at(0.94), 0.88, ['rgba(236, 160, 80, 0.42)', 'rgba(236, 160, 80, 0)']), blend: 'multiply' }]
-    case 'maghrib':
-      return [{ background: `radial-gradient(circle ${px(340 * k)} at ${pc(at(1))} 100%, rgba(214, 98, 74, 0.42) 0%, rgba(150, 80, 140, 0.18) 55%, rgba(150, 80, 140, 0) 100%)`, blend: 'multiply' }]
-    default:
-      return []
-  }
-}
-
-/** The page by night (premium.py npage, night=True): the text in the paper's colour on the sky, the heads and the
- *  references in the line's gold, the frame gold. */
-export const NIGHT_PAPER = { text: '#f3ead6', gold: '#e2c27c', frame: 'rgba(226, 194, 124, 0.6)' } as const
-
-/** The seeds of the night pages' stars (premium.py: «الشاهد» 6, «ادعُ الله به» 12). */
-export const PAGE_STAR_SEED = 6

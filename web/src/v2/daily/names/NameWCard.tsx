@@ -23,8 +23,8 @@ import { NAME_DAY } from './strings-name-day'
 import { sepOf } from '../arabic-marks'
 import { useDaySky } from '../day-clock'
 import { langDir } from '../../../../../shared/langs'
-import { lightOf, PAGE_STAR_SEED } from './time-light'
-import { PageStars, PaperLight } from './TimePaper'
+import { lightOf } from '../../home/wcard/wcard-model'
+import { TimeLayer } from './time-layers-lazy'
 
 /** The widget's clear places on the first page (NameViews.swift NameLargeView, build.py name_sky). */
 const NAME_CLEAR = [
@@ -249,9 +249,9 @@ export function NamePagesBody({ d }: { d: NameDay }) {
     <CardBody className="wc-namecard" testId="wc-name-body" label={fmt(c.cardLabel, { name: d.entry.name })}>
       <GoldBand />
       <span className="wc-page" data-page={at} data-kind={pages[at].kind} data-light={light}>
-        <PaperLight light={light} rtl={rtl} ground />
+        <TimeLayer part="paper" light={light} rtl={rtl} ground />
         {/* the board's night pages: «الشاهد» seed 6, the next 12, … */}
-        {light === 'night' && <PageStars seed={PAGE_STAR_SEED * (at + 1)} scale={(w) => w / BOARD} />}
+        {light === 'night' && <TimeLayer part="stars" seed={6 * (at + 1)} scale={(w) => w / BOARD} />}
         <span ref={live} tabIndex={-1} style={{ display: 'block', outline: 'none' }}>
           <PageContent page={pages[at]} />
         </span>

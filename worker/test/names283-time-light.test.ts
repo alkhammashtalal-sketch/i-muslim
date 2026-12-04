@@ -13,7 +13,8 @@ import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
 import { dayObject, timesOf, ymdIn } from '../../web/src/daily/prayer'
 import { skyStateOf } from '../../web/src/v2/home/sky-state'
-import { LIGHTS, lightOf, linearBetween, PAGE_BOARD, paperLightLayers, skyLightLayers, type Light } from '../../web/src/v2/daily/names/time-light'
+import { LIGHTS, lightOf, linearBetween, skyLightLayers, type Light } from '../../web/src/v2/daily/names/time-light'
+import { PAGE_BOARD, PAGE_STAR_SEED, paperLightLayers } from '../../web/src/v2/daily/names/paper-light'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -24,7 +25,7 @@ class MemStorage {
 }
 vi.stubGlobal('localStorage', new MemStorage())
 const { skyOfDay } = await import('../../web/src/native/widget-data')
-const { pageLayers, SKY_GROUND } = await import('../../web/src/v2/daily/names/TimePaper')
+const { pageLayers, SKY_GROUND } = await import('../../web/src/v2/daily/names/TimeLayers')
 
 const ROOT = path.resolve(__dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -159,31 +160,34 @@ describe('the paper’s light is the approved board’s (premium.py plight), the
   })
 })
 
-describe('nothing moves and no text is touched', () => {
-  const nc = read('web/src/v2/daily/names/name-card.css')
-  const own = nc.slice(nc.indexOf('/* ── «ضوء الوقت»'), nc.indexOf('/* ── The sections on the paper. ── */'))
+describe('nothing moves, no text is touched, and the first screen does not grow', () => {
+  const css = read('web/src/v2/daily/names/time-light.css')
+  const rules = (c: string) => c.replace(/\/\*[\s\S]*?\*\//g, '')
   it('no transition or animation on the light’s layers or rules (so none with reduced motion either)', () => {
-    expect(own.length).toBeGreaterThan(200)
-    const rules = (css: string) => css.replace(/\/\*[\s\S]*?\*\//g, '')
-    expect(own).toContain('.tl-pl.is-sticky')
-    expect(rules(own)).not.toMatch(/transition|animation|@keyframes/)
-    const wc = read('web/src/v2/home/wcard/wcard.css')
-    const wcOwn = wc.slice(wc.indexOf("/* «ضوء الوقت» on the name's pages"), wc.indexOf('/* ── «الحديث القدسي لليوم» ── */'))
-    expect(wcOwn).toContain('data-light')
-    expect(rules(wcOwn)).not.toMatch(/transition|animation/)
+    expect(css).toContain('.tl-pl.is-sticky')
+    expect(css).toContain(".wc-page[data-light='night']")
+    expect(rules(css)).not.toMatch(/transition|animation|@keyframes/)
   })
   it('the layers are decoration only: hidden from screen readers, no text of their own', () => {
-    const tsx = read('web/src/v2/daily/names/TimePaper.tsx')
-    const card = read('web/src/v2/daily/names/NameCard.tsx')
-    const head = card.slice(card.indexOf('function HeadLight('), card.indexOf('/** The name inside the shamsa'))
-    for (const src of [tsx, head]) {
-      expect(src).toMatch(/aria-hidden="true"/)
-      // no Arabic or other words written into the layers
-      expect(src.replace(/\/\/.*|\/\*[\s\S]*?\*\//g, '').replace(/«[^»]*»/g, '')).not.toMatch(/[؀-ۿ]/)
-    }
+    const tsx = read('web/src/v2/daily/names/TimeLayers.tsx')
+    expect(tsx.match(/aria-hidden="true"/g)?.length).toBeGreaterThanOrEqual(3)
+    // no Arabic or other words written into the layers
+    expect(tsx.replace(/\/\/.*|\/\*[\s\S]*?\*\//g, '').replace(/«[^»]*»/g, '')).not.toMatch(/[؀-ۿ]/)
     // every layer is a CSS gradient, a colour or the sky's picture: nothing else
     for (const light of LIGHTS)
       for (const l of [...skyLightLayers(light, 1, true), ...paperLightLayers(light, 1, true), SKY_GROUND])
         expect(l.background).toMatch(/^(linear-gradient|radial-gradient|rgba\(|#0f1f45 url\('\/art\/sky-lapis\.png'\))/)
+    expect(PAGE_STAR_SEED).toBe(6)
+  })
+  it('read after the first screen: the pages draw the layers through lazy() and the warm-up reads them ahead', () => {
+    const lazyFile = read('web/src/v2/daily/names/time-layers-lazy.tsx')
+    expect(lazyFile).toContain("lazy(() => import('./TimeLayers'))")
+    expect(lazyFile).toMatch(/^import type Layer from '\.\/TimeLayers'$/m)
+    for (const f of ['NameCard.tsx', 'NameWCard.tsx']) {
+      const src = read(`web/src/v2/daily/names/${f}`)
+      expect(src).toContain("from './time-layers-lazy'")
+      expect(src).not.toMatch(/from '\.\/TimeLayers'|from '\.\/paper-light'|time-light\.css/)
+    }
+    expect(read('web/src/lazy-screens.tsx')).toContain("import('./v2/daily/names/TimeLayers')")
   })
 })

@@ -43,8 +43,8 @@ import type { ReportLoc } from '../../sources/place'
 import { meaningSource } from '../../sources/meaning-source'
 import { useDaySky } from '../day-clock'
 import { langDir } from '../../../../../shared/langs'
-import { lightOf, PAGE_STAR_SEED, skyLightLayers, type Light } from './time-light'
-import { PageStars, PaperLight } from './TimePaper'
+import { lightOf } from '../../home/wcard/wcard-model'
+import { TimeLayer } from './time-layers-lazy'
 import { IcChevron, IcChevronPrev } from '../icons'
 import { openToday } from '../Screen'
 import { HadithBlock, useTools } from '../ToolParts'
@@ -163,44 +163,6 @@ function SkyStarsLayer() {
         </>
       )}
     </svg>
-  )
-}
-
-/** «ضوء الوقت» on the sky (add-on 0072-add283): SkyLight's layers (time-light.ts) over the painting's lapis and its
- *  stars, at the header's own scale (its width over the widget board's 380) and size. Above the shamsa's picture and
- *  under the name and every line; kept off the shamsa's ornament by a mask round it (name-card.css), so the name's disc
- *  keeps its ground in every light, as the board draws the medallion whole over the lit sky. */
-function HeadLight({ light, rtl }: { light: Light; rtl: boolean }) {
-  const first = useRef<HTMLSpanElement>(null)
-  const [box, setBox] = useState<{ w: number; h: number } | null>(null)
-  useLayoutEffect(() => {
-    const head = first.current?.parentElement
-    if (!head) return
-    const place = () => {
-      const r = head.getBoundingClientRect()
-      if (!(r.width > 0 && r.height > 0)) return
-      // the shamsa's centre and half side in the header, for the mask that keeps the light off its ornament
-      const sh = head.querySelector<HTMLElement>('.nc-shamsa')?.getBoundingClientRect()
-      if (sh && sh.width > 0) {
-        head.style.setProperty('--nc-shx', `${(sh.left + sh.width / 2 - r.left).toFixed(1)}px`)
-        head.style.setProperty('--nc-shy', `${(sh.top + sh.height / 2 - r.top).toFixed(1)}px`)
-        head.style.setProperty('--nc-shr', `${(sh.width / 2).toFixed(1)}px`)
-      }
-      setBox((b) => (b && Math.abs(b.w - r.width) < 0.5 && Math.abs(b.h - r.height) < 0.5 ? b : { w: r.width, h: r.height }))
-    }
-    place()
-    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(place) : null
-    ro?.observe(head)
-    return () => ro?.disconnect()
-  }, [])
-  const s = box ? box.w / 380 : 1
-  const layers = skyLightLayers(light, s, rtl, box ?? undefined)
-  return (
-    <>
-      {layers.map((l, i) => (
-        <span key={`${light}${i}`} ref={i === 0 ? first : undefined} className="nc-hl" style={{ background: l.background, mixBlendMode: l.blend }} aria-hidden="true" data-testid="name-head-light" />
-      ))}
-    </>
   )
 }
 
@@ -810,11 +772,11 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
       aria-label={fmt(day ? c.cardLabel : d.cardLabel, { name: e.name })}
     >
       {/* the paper's light, held to the screen; by night the card's own ground is the sky (name-card.css) */}
-      <PaperLight light={light} rtl={rtl} sticky />
-      {light === 'night' && <PageStars seed={PAGE_STAR_SEED} whole=".nc-head" />}
+      <TimeLayer part="paper" light={light} rtl={rtl} sticky />
+      {light === 'night' && <TimeLayer part="stars" whole=".nc-head" />}
       <header className="nc-head">
         <SkyStarsLayer />
-        <HeadLight light={light} rtl={rtl} />
+        <TimeLayer part="head" light={light} rtl={rtl} />
         <span className="nc-frame" aria-hidden="true" />
         {day && (
           <p className="nc-title" data-testid="name-title">
