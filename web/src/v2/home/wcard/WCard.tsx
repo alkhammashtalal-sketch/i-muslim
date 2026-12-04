@@ -15,7 +15,9 @@ import { langDir } from '../../../../../shared/langs'
 import { useDaySky } from '../../daily/day-clock'
 import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type SkyClear, type SkyStar } from '../../daily/names/sky-stars'
 import { useCardView, type CardView } from '../yourday/Card'
-import { lightOf, type Light } from './wcard-model'
+import { lightOf } from './wcard-model'
+// The SkyLight of NameViews.swift (names/time-light.ts, shared with the name's page).
+import { skyLightLayers } from '../../daily/names/time-light'
 import { CardSkeleton, OfflineNote, useOnline } from '../sky/full/states'
 import { watchIdle } from '../sky/idle'
 import './wcard.css'
@@ -37,41 +39,6 @@ export const BOARD = 380
 
 /** The widget's clear places are in the reading's order (right to left in Arabic): mirrored for a left-to-right page. */
 const mirror = (c: SkyClear, rtl: boolean): SkyClear => (rtl ? { ...c, x: 1 - c.x - c.w } : c)
-
-/** The SkyLight of NameViews.swift for a box of scale `s`: its layers as CSS backgrounds, each with its blend. The east
- *  is the reading's start: right in Arabic, left otherwise. */
-export function skyLightLayers(light: Light, s: number, rtl: boolean): { background: string; blend: 'screen' | 'normal' }[] {
-  const east = rtl ? 1 : 0
-  const west = 1 - east
-  const pc = (x: number) => `${Math.round(x * 1000) / 10}%`
-  const rad = (r: number, x: number, y: number, stops: string) => `radial-gradient(circle ${Math.round(r * s)}px at ${pc(x)} ${pc(y)}, ${stops})`
-  switch (light) {
-    case 'fajr':
-      return [{ background: 'linear-gradient(to top, rgba(222,228,244,.42) 0%, rgba(205,214,240,.16) 35%, rgba(205,214,240,0) 60%)', blend: 'screen' }]
-    case 'morning':
-      return [
-        { background: rad(220, east * 0.8 + 0.1, 0.3, 'rgba(246,212,150,.38), rgba(246,212,150,0)'), blend: 'screen' },
-        { background: 'rgba(66,96,204,.14)', blend: 'screen' },
-      ]
-    case 'dhuhr':
-      return [
-        { background: 'rgba(66,96,204,.26)', blend: 'screen' },
-        { background: rad(180, 0.5, 0, 'rgba(248,226,170,.2), rgba(248,226,170,0)'), blend: 'screen' },
-      ]
-    case 'asr':
-      return [
-        { background: rad(200, west * 0.85 + 0.075, 0.78, 'rgba(240,176,100,.42), rgba(240,176,100,0)'), blend: 'screen' },
-        { background: 'rgba(66,96,204,.08)', blend: 'screen' },
-      ]
-    case 'maghrib':
-      return [
-        { background: rad(230, west, 0.95, 'rgba(232,104,64,.55), rgba(150,70,140,.18), rgba(150,70,140,0)'), blend: 'screen' },
-        { background: `linear-gradient(${rtl ? 'to bottom left' : 'to bottom right'}, rgba(10,22,64,.35), rgba(10,22,64,0) 60%)`, blend: 'normal' },
-      ]
-    default:
-      return [{ background: 'linear-gradient(to bottom, rgba(10,22,64,.42), rgba(10,22,64,.1))', blend: 'normal' }]
-  }
-}
 
 type Placed = { w: number; h: number; s: number; stars: SkyStar[] }
 
@@ -132,7 +99,7 @@ export function WSky({ seed, clear, className, children, as = 'div', style, test
           ))}
         </svg>
       )}
-      {skyLightLayers(light, placed?.s ?? 1, rtl).map((l, i) => (
+      {skyLightLayers(light, placed?.s ?? 1, rtl, placed ? { w: placed.w, h: placed.h } : undefined).map((l, i) => (
         <span key={i} className="wc-light" aria-hidden="true" style={{ background: l.background, mixBlendMode: l.blend }} />
       ))}
       {children}

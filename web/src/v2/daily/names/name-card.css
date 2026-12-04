@@ -9,7 +9,6 @@
 .nc {
   --nc-sky: #163a7c;
   --nc-field: #162d5b;
-  --nc-night: rgb(150 150 212);
   --nc-gold: #c9a04e;
   --nc-gold2: #e2c27c;
   --nc-gold-line: #b08d3c;
@@ -42,13 +41,6 @@
    * whole header (cover, no repeat: no tile seam); the shamsa's picture melts into it by its own radial mask. */
   background: var(--nc-field) url('/art/sky-lapis.png') center / cover no-repeat;
   text-align: center;
-}
-/* The night's tone, over the field (and, in .nc-shamsa::after, over the shamsa's outer sky by the same amount). */
-.nc-head::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
 }
 /* The stars over the sky (SkyStarsLayer), above the night's tone as the date card raises its stars at night, under the
  * frame and the text. */
@@ -177,8 +169,33 @@
   color: var(--nc-gold2);
 }
 
-/* ── The night painting (Isha to Fajr): the sky deepened toward indigo from the zenith, its stars and gold raised, as
- *    the home's date card at night (sky.css). The paper as by day. ── */
+/* ── «ضوء الوقت» (add-on 0072-add283, Talal 4 Dec 11:06; CLAUDE.md §8): the card carries the light of its time, the
+ *    widget's own state (day-clock.ts useDaySky) on `data-light`: fajr, morning, dhuhr, asr, maghrib, night.
+ *  - The sky: SkyLight's layers (NameViews.swift; time-light.ts) over the lapis and its stars, under the frame, the name
+ *    and every line, kept off the shamsa's ornament by a mask round it (its centre and half side measured: HeadLight),
+ *    so the name's disc keeps its ground in every light. At night the gold is raised, as the home's date card's.
+ *  - The paper by day: the board's warm light (premium.py plight; TimePaper.tsx, time-paper.css), held to the screen
+ *    (sticky, a screen high) under every text, so the page warms where it is read; Dhuhr leaves it plain, as the board.
+ *  - The paper by night: the card is sky (the lapis drawn once as cover, never tiled), SkyLight's night over it, the
+ *    widget's stars clear of every text, and the text in the paper's colour (the board's npage night).
+ *  Nothing moves: a new time is simply there (no transition, so none with reduced motion either). ── */
+.nc {
+  position: relative;
+  isolation: isolate;
+  /* clip, not a scroller, so the paper's light can stay with the screen (sticky); hidden where clip is unknown */
+  overflow: clip;
+}
+.nc-hl {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  -webkit-mask-image: radial-gradient(circle at var(--nc-shx, 50%) var(--nc-shy, 45%), transparent calc(var(--nc-shr, 0px) * 0.66), #000 calc(var(--nc-shr, 0px) * 0.74));
+  mask-image: radial-gradient(circle at var(--nc-shx, 50%) var(--nc-shy, 45%), transparent calc(var(--nc-shr, 0px) * 0.66), #000 calc(var(--nc-shr, 0px) * 0.74));
+}
+.nc-head .nc-disc {
+  z-index: 1;
+}
 .nc[data-night] {
   --nc-gold: #d9b463;
   --nc-gold2: #ecd293;
@@ -186,19 +203,91 @@
 .nc[data-night] .nc-head {
   background-color: #0f1f45;
 }
-.nc[data-night] .nc-head::before {
-  background: var(--nc-night);
-  mix-blend-mode: multiply;
+/* In a lit day time the leaves let the light through a little, so the whole page warms (Dhuhr: as it always was), and
+ * the heads and the small lines a shade deeper, so they keep 4.5:1 where the warm light deepens the paper most (the
+ * Maghrib corner: #5a4213 4.7:1, #4e4336 5.0:1). */
+.nc:is([data-light='fajr'], [data-light='morning'], [data-light='asr'], [data-light='maghrib']) {
+  --nc-leaf: rgba(252, 248, 238, 0.8);
+  --gold-dark: #5a4213;
+  --muted: #4e4336;
 }
-/* The shamsa's own outer sky deepened as the field round it; its disc, its flowers and its gold scallops untouched. */
-.nc[data-night] .nc-shamsa::after {
-  content: '';
+/* The veil behind the small gold lines on the lit sky (as «يومك»'s sky lines, wcard.css): a soft darker sky, so the gold
+ * keeps 4.5:1 where the time's light brightens the lapis. The night's sky is dark enough without it. */
+.nc:not([data-light='night']) .nc-head :is(.nc-line, .nc-title) {
+  width: fit-content;
+  max-width: calc(100% - 16px);
+  margin-inline: auto;
+  border-radius: 999px;
+  background: rgba(12, 24, 62, 0.42);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
+}
+/* the name's pronunciation and meaning outside Arabic (NameGloss), a block of lines: the same veil, rounded to it */
+.nc:not([data-light='night']) .nc-head .ng {
+  border-radius: 16px;
+  background: rgba(12, 24, 62, 0.42);
+  box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
+}
+/* The page by night: sky, the text in the paper's colour, the heads and links in the line's gold and a pale lapis, the
+ * leaves a veil of the night's lapis under a gold edge. */
+.nc[data-light='night'] {
+  background: #0f1f45 url('/art/sky-lapis.png') center / cover no-repeat;
+}
+.nc[data-light='night'] :is(.nc-body, .nc-foot) {
+  --text: #f3ead6;
+  --muted: #c9cfe0;
+  --gold-dark: #e2c27c;
+  --gold: #e2c27c;
+  --primary: #e2c27c;
+  --azure: #bcd0f7;
+  --border: rgba(226, 194, 124, 0.38);
+  --hairline: rgba(226, 194, 124, 0.38);
+  --nc-gold-line: #c9a04e;
+  --nc-leaf: rgba(6, 16, 46, 0.5);
+  --nc-ink: #f3ead6;
+  --soft-box: var(--nc-leaf);
+  --card: var(--nc-leaf);
+  --nd-made: rgba(6, 16, 46, 0.5);
+  --nd-made-line: rgba(226, 194, 124, 0.55);
+  --nd-made-ink: #e2c27c;
+  color: var(--text);
+}
+.nc[data-light='night'] .nc-ar-link {
+  color: var(--azure);
+}
+/* the ayah's marker keeps its own light medallion, so its number keeps its ink */
+.nc[data-light='night'] .mkp-n {
+  color: #1e3a6b;
+}
+
+/* «ضوء الوقت» on the paper (TimePaper.tsx; also «يومك»'s name pages): the page's layers under its text. The parent is
+ * positioned and its stacking context's root carries the paper (so `multiply` and `screen` meet the paper itself);
+ * the layers sit at z-index −1 in it, above the paper and under every text and box. */
+.tl-pl,
+.tl-stars {
   position: absolute;
   inset: 0;
-  /* Within the picture's ring (the field beyond its feathered edge is the field's own tone already). */
-  background: radial-gradient(closest-side, transparent 0 66%, var(--nc-night) 74% 90%, transparent 100%);
-  mix-blend-mode: multiply;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
   pointer-events: none;
+}
+/* A card longer than a screen: the light a screen high and held to it (sticky) as the board's page is; it takes no
+ * room (its height given back by its margin). Its parent must not clip as a scroller (overflow: clip, not hidden). */
+.tl-pl.is-sticky {
+  display: block;
+  position: sticky;
+  inset: auto;
+  top: 0;
+  width: auto;
+  height: 100vh;
+  margin-bottom: -100vh;
+}
+/* Increased contrast or inverted colours: the paper plain, no stars (the night keeps its sky). */
+@media (prefers-contrast: more), (inverted-colors: inverted) {
+  .tl-stars,
+  .tl-pl:not([data-light='night']) {
+    display: none;
+  }
 }
 
 /* ── The sections on the paper. ── */

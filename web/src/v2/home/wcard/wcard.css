@@ -4,7 +4,7 @@
  * made transparent, the worst tenth of the ground under its ink): at least 4.88:1 for every small text of the cards in
  * ar, en and ur at 100 % and 200 % (the heads #77581c, the badge #2f6b4a on #dcefe3, the sky's gold lines on their
  * veil). The paper and the sky keep their colours at night and in a dark theme (the cards keep
- * their paper, add-on 0072-add223 §2). Nothing moves but three stars' twinkle and the arrow's turn, none with reduced
+ * their paper, add-on 0072-add223 §2), but the name's pages carry the light of the time (add-on 0072-add283). Nothing moves but three stars' twinkle and the arrow's turn, none with reduced
  * motion. */
 .wc {
   --wc-paper: #f1e6cc;
@@ -465,6 +465,32 @@ button.wc {
 .wc-page .wc-plain,
 .wc-page .wc-tr {
   text-align: start;
+}
+/* «ضوء الوقت» on the name's pages (add-on 0072-add283; names/TimePaper.tsx): the page's light under its text, in the
+ * card's own stacking (so it meets the paper), by day the board's warm light, by night the sky with the widget's stars
+ * and the text in the paper's colour, the heads in the line's gold (the board's npage). */
+.wc.wc-namecard {
+  isolation: isolate;
+}
+.wc-namecard .wc-page {
+  position: relative;
+}
+/* in a lit day time the heads and small lines a shade deeper, for 4.5:1 where the warm light deepens the paper */
+.wc-page:is([data-light='fajr'], [data-light='morning'], [data-light='asr'], [data-light='maghrib']) {
+  --wc-head: #5a4213;
+  --wc-muted: #4e4336;
+}
+.wc-page[data-light='night'] {
+  --wc-text: #f3ead6;
+  --wc-ink: #f3ead6;
+  --wc-head: #e2c27c;
+  --wc-muted: #c9cfe0;
+}
+.wc-page[data-light='night'] .wc-pill:not(.is-filled) {
+  color: #f3ead6;
+}
+.wc-page[data-light='night'] .wc-dots > span:not(.is-cur) {
+  background: rgba(226, 194, 124, 0.45);
 }
 /* the open name card's «الشاهد» and its reference: Plex 600 13.5 px on the board (Expanded, card_name_open) */
 .wc-page .wc-h {
