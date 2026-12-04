@@ -114,7 +114,9 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang] }
     const bad: string[] = []
     await open(page, lang, 'sleep')
-    for (const k of ['sleep', 'waking']) {
+    // review-2: «الاستيقاظ» has no panel (no statement on its time)
+    await expect(page.getByTestId('times-waking')).toHaveCount(0)
+    for (const k of ['sleep']) {
       const panel = page.getByTestId(`times-${k}`)
       await expect(panel.locator('summary')).toHaveText(s.timesLabel)
       await panel.locator('summary').click()
@@ -123,7 +125,12 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     // 65911: its reward in its words, «الوقت: عند النوم»; 65913 on waking: 3731's, no time line
     await expect(page.getByTestId('virtue-65911').locator('.dhikr-virtue-words')).toContainText('الفِطْرَةِ')
     await expect(page.getByTestId('virtue-cond-65911')).toContainText(s.timeName.sleep)
-    await expect(page.getByTestId('virtue-65725').first().locator('.dhikr-virtue-words')).toBeVisible()
+    // 65725: once, under its second step, with no time line; 6274 in «النوم»: «الوقت: الليل» (its words)
+    await expect(page.getByTestId('virtue-65725')).toHaveCount(1)
+    await expect(page.getByTestId('virtue-cond-65725')).toHaveCount(0)
+    await expect(page.getByTestId('virtue-cond-6274')).toContainText(s.timeName.night)
+    // review-2: no Latin letter in an Arabic line (HadeethEnc's version in the reader's words)
+    if (lang === 'ar') expect(await page.locator('main').innerText()).not.toMatch(/v\d+\.\d/)
     expect(await noSideScroll(page)).toBe(true)
     const summary = await inkCentred(page, page.locator('.adhkar-times summary'))
     const links = await inkCentred(page, page.locator('.dhikr-virtue .src a, .adhkar-times .src a'))
