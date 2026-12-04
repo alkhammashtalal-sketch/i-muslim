@@ -1,0 +1,50 @@
+{
+ "_about": "Add-on 0072-add279 batch 2: the adhkar of «النوم» and «الاستيقاظ» in «حصن المسلم» that HadeethEnc does not have, from the Arabic original on IslamHouse (item 2522), letter for letter (scripts/ingest/hisn-additions-build.py): `words` the dhikr as the book writes it (a saying), or `quran` the sura and ayat it recites (the text from source (أ) in the app, never from here); `footnote` the book’s own takhrij (and reward, where it states one), as written; no grade of ours. `book` the book’s running number, `n` its number in the chapter. Not in the app: each waits for its check on dorar.net and the coordinator’s review (`status`).",
+ "source": {
+  "item": 2522,
+  "url": "https://islamhouse.com/ar/books/2522/",
+  "file": "https://d1.islamhouse.com/data/ar/ih_books/single_01/ar_Hisn_Almuslim.docx",
+  "title": "حصن المسلم من أذكار الكتاب والسنة",
+  "by": "سعيد بن علي بن وهف القحطاني"
+ },
+ "status": "blocked",
+ "dorar": "dorar.net/hadith/search answered 403 (Cloudflare: «Sorry, you have been blocked») to curl and to WebFetch on 5 Dec 2026; not checked",
+ "items": [
+  {
+   "book": 100,
+   "n": 2,
+   "situation": "sleep",
+   "kind": "quran",
+   "quran": [
+    {
+     "s": 2,
+     "from": 255,
+     "to": 255
+    }
+   ],
+   "footnote": "سورة البقرة، الاية: 255، من قرأها إذا أوى إلى فراشه فإنه لن يزال عليه من اللَّه حافظ ولا يقربه شيطان حتى يصبح، البخاري مع الفتح، 4/ 487، برقم 2311."
+  },
+  {
+   "book": 3,
+   "n": 3,
+   "situation": "waking",
+   "kind": "say",
+   "words": "الْحَمْدُ لِلَّهِ الَّذِي عَافَانِي فِي جَسَدِي، وَرَدَّ عَلَيَّ رُوحِي، وَأَذِنَ لي بِذِكْرِهِ",
+   "footnote": "الترمذي، 5/ 473، برقم 3401، وانظر: صحيح الترمذي، 3/144."
+  },
+  {
+   "book": 4,
+   "n": 4,
+   "situation": "waking",
+   "kind": "quran",
+   "quran": [
+    {
+     "s": 3,
+     "from": 190,
+     "to": 200
+    }
+   ],
+   "footnote": "الآيات من سورة آل عمران، 190-200، البخاري مع الفتح، 8/ 337، برقم 4569، ومسلم، 1/ 530، برقم 256."
+  }
+ ]
+}
