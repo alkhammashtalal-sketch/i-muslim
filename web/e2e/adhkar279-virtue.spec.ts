@@ -14,7 +14,7 @@ import times from '../../data/adhkar-times.json' with { type: 'json' }
 // (?i=) opening its dhikr. In ar, en, a third right-to-left (ur) and left-to-right (fr) language, at 390 px:
 //   every new framed text centred by its ink (CLAUDE.md §8: the gap above and under within 1.5 px or 4 %);
 //   no horizontal scroll; the Arabic of a virtue the hadith's own, in every language.
-// The files are «proposed» until the coordinator's review: the page is shown as it will be by the preview flag.
+// The files are reviewed (5 Dec 2026, review-1 and review-2): what the users see, with no preview flag.
 //   npx vite --port 5279 & BASE_URL=http://localhost:5279 [SHOTS=dir] npx playwright test e2e/adhkar279-virtue.spec.ts --project=mobile
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAVE_ROWS, 'data/processed (the rows D1 is loaded from) is not in this tree')
@@ -31,7 +31,6 @@ async function open(page: Page, lang: string, part: string, extra = '') {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.addInitScript(
     ([place, lang]) => {
-      ;(globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview = true
       localStorage.setItem('muslim.welcome.v1', '1')
       localStorage.setItem('muslim.place.v1', JSON.stringify(place))
       localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }))
