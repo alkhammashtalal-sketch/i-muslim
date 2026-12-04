@@ -24,12 +24,13 @@ export function alarmClip(prayer: Prayer, prefs: AdhanPrefs): string | null {
 }
 
 /** The prayers the «always» alarm rings, each with its carried clip: the switch on, the prayer's bell on (`bells`: the
- *  kinds of the planned alerts), and its sound the adhan. Empty when the switch is off. */
-export function alwaysAlarmItems(prefs: AdhanPrefs, legacy: SoundChoice, bells: ReadonlySet<string>): { prayer: Prayer; sound: string }[] {
+ *  kinds of the planned alerts), and its sound the adhan. Empty when the switch is off. `fajrAlarm`: «منبّه الفجر» is on,
+ *  so Fajr stays with it and this alarm never rings Fajr a second time (as AdhanAlarm.swift renewNow keeps it). */
+export function alwaysAlarmItems(prefs: AdhanPrefs, legacy: SoundChoice, bells: ReadonlySet<string>, fajrAlarm = false): { prayer: Prayer; sound: string }[] {
   if (prefs.always === false) return []
   const out: { prayer: Prayer; sound: string }[] = []
   for (const p of PRAYERS) {
-    if (!bells.has(p) || !ALWAYS_MODES.includes(modeFor(prefs, p, legacy))) continue
+    if (!bells.has(p) || (p === 'fajr' && fajrAlarm) || !ALWAYS_MODES.includes(modeFor(prefs, p, legacy))) continue
     const sound = alarmClip(p, prefs)
     if (sound) out.push({ prayer: p, sound })
   }

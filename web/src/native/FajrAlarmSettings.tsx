@@ -56,6 +56,10 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
     return file
   }
 
+  // The adhan's alarms follow at once (add-on 0072-add284): turned on, the Fajr adhan alarm already set goes, so the two
+  // never ring together at Fajr; turned off, it comes back. The enable and disable renew the Fajr alarm alone.
+  const replan = () => void import('./device').then((d) => d.rescheduleAlerts(lang)).catch(() => undefined)
+
   const toggle = async () => {
     if (busy) return
     setBusy(true)
@@ -67,6 +71,7 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
         const next = { ...prefs, on: false }
         setPrefs(next)
         saveAlarmPrefs(next)
+        replan()
         return
       }
       const file = await fileFor(prefs.sound)
@@ -77,6 +82,7 @@ export function FajrAlarmSettings({ lang }: { lang: Lang }) {
         setPrefs(next)
         saveAlarmPrefs(next)
         setScheduled(r.scheduled)
+        replan()
       } else setMsg(res === 'denied' ? t.denied : res === 'no_place' ? t.noPlace : t.error)
     } catch {
       setMsg(t.error)

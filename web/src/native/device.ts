@@ -83,12 +83,14 @@ const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
     // that rings the adhan, through the silent switch and Focus; the notification keeps the same clip beside it.
     if (a.prefs.always !== false) {
       const { alwaysAlarmItems } = await import('./adhan-always')
+      // «منبّه الفجر» on: Fajr is its own (no second alarm at Fajr, also before the native side renews).
+      const fajrAlarm = (await import('./fajr-alarm')).loadAlarmPrefs().on
       // The alarms take their times from the widgets' file: written first, so they are this plan's times (a new place
       // or day), and the native side's «no adhan twice» matches each notification to its alarm. Twice: a write already
       // running when the plan changed is followed by one that started after it.
       await syncWidgets().catch(() => undefined)
       await syncWidgets().catch(() => undefined)
-      await configureAlarmItems(alwaysAlarmItems(a.prefs, ctx.sound.choice, bells), stop, false)
+      await configureAlarmItems(alwaysAlarmItems(a.prefs, ctx.sound.choice, bells, fajrAlarm), stop, false)
       return
     }
     const full = fullPrayers(a.prefs, ctx.sound.choice).filter((x) => a.caps.alarm[x] && bells.has(x))
