@@ -74,10 +74,11 @@ enum MuslimBackground {
     static func refresh(sync: Bool = false) async {
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
-            await FajrAlarmScheduler.renew()
+            // The prayers' alarms first (add-on 0072-add280 §4): AlarmKit's limit has no number (maximumLimitReached), so
+            // when the Fajr alarm meets it while goals' alarms are set, those go and the Fajr alarm is set again.
+            if await FajrAlarmScheduler.renew().limit, GoalAlarmScheduler.cancelAll() { await FajrAlarmScheduler.renew() }
+            // The adhan's alarms, then the goals' in the same renewal (AdhanAlarmScheduler.renew: one scheduler).
             await AdhanAlarmScheduler.renew(sync: sync)
-            // The goals' alarms after the Fajr alarm's and the adhan's (add-on 0072-add280 §4: the prayers first).
-            await GoalAlarmScheduler.renew()
         }
         #endif
         // The goals' reminders of the days ahead into the room the 64 leave, never in a prayer's place (add280 §4).

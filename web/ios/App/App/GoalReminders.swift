@@ -16,10 +16,17 @@ import SwiftUI
 //     delegate PrayerActions sets before the launch ends (apple-docs.md of add278).
 //   - The background refresh (MuslimBackground.refresh) adds the kept reminders of the days ahead into the room the 64
 //     leave (GoalActionsCore.topUp): the prayers planned by the page are never removed or outnumbered.
-//   - «منبّه» on iOS 26 and later, once the person has allowed alarms: an AlarmKit alarm with «تم» as its second button,
-//     set after the Fajr alarm's and the adhan's (MuslimBackground.refresh renews those first), for the days of the
-//     horizon only; AlarmKit's own limit (maximumLimitReached) stops the adding and the page then sends those days as
-//     Time Sensitive notifications instead (goal-device.ts goalSide reads which ids AlarmKit holds).
+//   - «منبّه» on iOS 26 and later, once the person has allowed alarms: an AlarmKit alarm (through the silent switch and
+//     Focus) with «غفوة» as its second button (ten minutes, GoalAlarmSnoozeIntent), for the days of the horizon only.
+//     It is set by the prayers' own renewal, after them: AdhanAlarmScheduler.renew sets the adhan's alarms and then
+//     calls GoalAlarmScheduler.renewNow (one scheduler, add-on 0072-add280 «لا مسار ثانٍ»); a prayer's alarm that meets
+//     AlarmKit's limit (maximumLimitReached; Apple gives no number: «There is no set number as a limit … the device may
+//     impose a limit», AlarmKit FAQ, developer.apple.com/forums/thread/797158) takes the goals' alarms away and is set
+//     again. The notification of a reminder AlarmKit rings stays beside it, quiet (no sound, passive), for «تم» and
+//     «ذكّرني» (notify.ts toGoalNotification `held`); those AlarmKit does not hold ring as Time Sensitive notifications
+//     (goal-device.ts reads which ids AlarmKit holds).
+//   - «تم» on any of a day's reminders marks the goal's day done: that day's other pending reminders of the goal, its
+//     «ذكّرني» and its alarms go at once (no later alert of a thing done).
 
 enum GoalActions {
     private static let lock = NSLock()
@@ -42,17 +49,35 @@ enum GoalActions {
         let request = response.notification.request
         let mark = GoalActionsCore.mark(userInfo: request.content.userInfo)
         if response.actionIdentifier == GoalActionsCore.doneAction {
-            if let m = mark {
-                lock.lock()
-                GoalActionsCore.add(m, to: .standard)
-                lock.unlock()
-                center.removePendingNotificationRequests(withIdentifiers: [GoalActionsCore.snoozeID(m)])
-            }
-            completion()
+            guard let m = mark else { completion(); return }
+            lock.lock()
+            GoalActionsCore.add(m, to: .standard)
+            lock.unlock()
+            done(m, center: center, completion: completion)
             return
         }
         let id = mark.map(GoalActionsCore.snoozeID) ?? GoalActionsCore.snoozeID(original: request.identifier)
         center.add(reminder(of: request.content, id: id)) { _ in completion() }
+    }
+
+    /// The goal's day is done: its other reminders of that day, its «ذكّرني» and its alarms go (the renewal reads the box).
+    static func done(_ m: GoalActionsCore.Mark, center: UNUserNotificationCenter, completion: @escaping () -> Void) {
+        let snooze = GoalActionsCore.snoozeID(m)
+        center.getPendingNotificationRequests { pending in
+            let same = pending.filter { GoalActionsCore.mark(userInfo: $0.content.userInfo) == m }.map(\.identifier)
+            center.removePendingNotificationRequests(withIdentifiers: same + [snooze])
+            #if canImport(AlarmKit)
+            if #available(iOS 26.0, *) {
+                Task { @MainActor in
+                    GoalAlarmScheduler.cancelSnoozes(of: m)
+                    await GoalAlarmScheduler.renew()
+                    completion()
+                }
+                return
+            }
+            #endif
+            completion()
+        }
     }
 
     /// The reminder again in ten minutes: its words, data, sound and level, «تم» alone under it.
@@ -69,21 +94,27 @@ enum GoalActions {
         return UNNotificationRequest(identifier: id, content: c, trigger: trigger)
     }
 
-    /// A kept reminder as the page's plugin would have made it (its id, words, `extra`, category, sound, level).
-    static func request(_ item: GoalActionsCore.Item) -> UNNotificationRequest {
+    /// A kept reminder as the page's plugin would have made it (its id, words, `extra`, category, sound, level);
+    /// `held`: AlarmKit rings it, so the notification beside it is quiet (notify.ts toGoalNotification).
+    static func request(_ item: GoalActionsCore.Item, held: Bool = false) -> UNNotificationRequest {
         let c = UNMutableNotificationContent()
         c.title = item.title
         c.body = item.body
         let at = Date(timeIntervalSince1970: item.at / 1000)
-        c.userInfo = ["cap_extra": ["url": "/today/goals", "kind": "goal", "goal": item.goal, "day": item.day],
-                      "cap_schedule": ["at": ISO8601DateFormatter().string(from: at)]]
+        var extra: [String: Any] = ["url": "/today/goals", "kind": "goal", "goal": item.goal, "day": item.day]
+        if held { extra["alarm"] = true }
+        c.userInfo = ["cap_extra": extra, "cap_schedule": ["at": ISO8601DateFormatter().string(from: at)]]
         c.categoryIdentifier = GoalActionsCore.category
-        switch item.sound {
+        let quiet = held || item.sound == "silent"
+        switch quiet ? "silent" : item.sound {
         case "calm": c.sound = UNNotificationSound(named: UNNotificationSoundName(GoalActionsCore.calmSound))
         case "vibrate": c.sound = UNNotificationSound(named: UNNotificationSoundName(GoalActionsCore.silentSound))
+        case "silent": c.sound = nil
         default: c.sound = .default
         }
-        if #available(iOS 15.0, *), item.style == "alarm" { c.interruptionLevel = .timeSensitive }
+        if #available(iOS 15.0, *) {
+            if quiet { c.interruptionLevel = .passive } else if item.style == "alarm" { c.interruptionLevel = .timeSensitive }
+        }
         let parts = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute, .second], from: at)
         return UNNotificationRequest(identifier: String(item.id), content: c, trigger: UNCalendarNotificationTrigger(dateMatching: parts, repeats: false))
     }
@@ -98,7 +129,11 @@ enum GoalActions {
         let pending = await center.pendingNotificationRequests()
         let add = GoalActionsCore.topUp(items: items, pending: Set(pending.map(\.identifier)), pendingCount: pending.count,
                                         inbox: GoalActionsCore.inbox(.standard), now: now.timeIntervalSince1970 * 1000)
-        for item in add { try? await center.add(request(item)) }
+        var held = Set<UUID>()
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) { held = Set(GoalAlarmScheduler.ours().map(\.id)) }
+        #endif
+        for item in add { try? await center.add(request(item, held: item.style == "alarm" && GoalActionsCore.alarmID(item).map(held.contains) == true)) }
     }
 
     fileprivate static func takeInbox() -> [GoalActionsCore.Mark] {
@@ -129,7 +164,8 @@ public class GoalRemindersPlugin: CAPPlugin, CAPBridgedPlugin {
             call.reject("no_words")
             return
         }
-        let w = GoalActionsCore.Words(done: done, snooze: snooze, stop: call.getString("stop") ?? GoalActionsCore.Words.fallback.stop)
+        let w = GoalActionsCore.Words(done: done, snooze: snooze, stop: call.getString("stop") ?? GoalActionsCore.Words.fallback.stop,
+                                      snoozeAlarm: call.getString("snoozeAlarm") ?? GoalActionsCore.Words.fallback.snoozeAlarm)
         if GoalActionsCore.setWords(w, in: .standard) { PrayerActions.register(PrayerActionsCore.words(.standard)) }
         call.resolve()
     }
@@ -207,6 +243,9 @@ public class GoalRemindersPlugin: CAPPlugin, CAPBridgedPlugin {
             return
         }
         UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: [GoalActionsCore.snoozeID(m)])
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) { Task { @MainActor in GoalAlarmScheduler.cancelSnoozes(of: m) } }
+        #endif
         call.resolve()
     }
 }
@@ -215,69 +254,92 @@ public class GoalRemindersPlugin: CAPPlugin, CAPBridgedPlugin {
 @available(iOS 26.0, *)
 struct GoalAlarmMetadata: AlarmMetadata {}
 
+/// The goals' alarms. Not a scheduler of its own: `renew` asks the prayers' renewal (AdhanAlarmScheduler.renew), which
+/// sets the adhan's alarms and then these through `renewNow`, one renewal at a time.
 @available(iOS 26.0, *)
 enum GoalAlarmScheduler {
     struct Result { var ids: [Int]; var limit: Bool }
     static let signaturesKey = "muslim.goals.alarmSignatures.v1"
-    @MainActor private static var tail: Task<Result, Never>?
+    /// A snoozed alarm's goal and day («غفوة»), so «تم» takes it away.
+    static let snoozesKey = "muslim.goals.alarmSnoozes.v1"
 
-    /// One renewal at a time (the page, the background refresh and «تم» may come together).
+    static func ours() -> [Alarm] { ((try? AlarmManager.shared.alarms) ?? []).filter { GoalActionsCore.isGoalAlarm($0.id) } }
+
+    /// Through the prayers' renewal, after them.
     @MainActor @discardableResult
     static func renew(now: Date = Date()) async -> Result {
-        let before = tail
-        let mine = Task { () -> Result in
-            _ = await before?.value
-            return await renewNow(now: now)
-        }
-        tail = mine
-        return await mine.value
+        await AdhanAlarmScheduler.renew(now: now).goals ?? Result(ids: [], limit: false)
     }
 
-    static func configuration(_ item: GoalActionsCore.Item, words w: GoalActionsCore.Words) -> AlarmManager.AlarmConfiguration<GoalAlarmMetadata> {
+    /// A prayer's alarm met AlarmKit's limit: every goal alarm goes (they come back as notifications); true when any was set.
+    @discardableResult
+    static func cancelAll() -> Bool {
+        let mine = ours()
+        for a in mine { try? AlarmManager.shared.cancel(id: a.id) }
+        UserDefaults.standard.removeObject(forKey: signaturesKey)
+        if !mine.isEmpty { NSLog("[goals] alarms cancelled for the prayers' room: %ld", mine.count) }
+        return !mine.isEmpty
+    }
+
+    /// The prayers' alarms' times (the Fajr alarm's and the adhan's), in ms: no goal alarm rings that minute.
+    static func prayerTimes() -> [Double] {
+        ((try? AlarmManager.shared.alarms) ?? []).filter { PrayerPlan.isOurs($0.id) || PrayerPlan.isAdhan($0.id) }.compactMap { a in
+            if case .fixed(let d)? = a.schedule { return d.timeIntervalSince1970 * 1000 }
+            return nil
+        }
+    }
+
+    static func sound(_ name: String) -> AlertConfiguration.AlertSound {
+        switch name {
+        case "calm": return .named(GoalActionsCore.calmSound)
+        // AlarmKit has no vibration-only alarm: the silent clip, so it shows and vibrates as the phone allows, no tone.
+        case "vibrate", "silent": return .named(GoalActionsCore.silentSound)
+        default: return .default
+        }
+    }
+
+    static func configuration(_ item: GoalActionsCore.Item, words w: GoalActionsCore.Words, at: Date? = nil, snoozed: Bool = false) -> AlarmManager.AlarmConfiguration<GoalAlarmMetadata> {
         let title = LocalizedStringResource(stringLiteral: item.title)
-        let done = AlarmButton(text: LocalizedStringResource(stringLiteral: w.done), textColor: .white, systemImageName: "checkmark.circle")
+        let snooze = AlarmButton(text: LocalizedStringResource(stringLiteral: w.alarmSnooze), textColor: .white, systemImageName: "zzz")
+        let stop = AlarmButton(text: LocalizedStringResource(stringLiteral: w.stop), textColor: .white, systemImageName: "stop.circle")
         let alert: AlarmPresentation.Alert
         if #available(iOS 26.1, *) {
-            alert = AlarmPresentation.Alert(title: title, secondaryButton: done, secondaryButtonBehavior: .custom)
+            alert = snoozed ? AlarmPresentation.Alert(title: title) : AlarmPresentation.Alert(title: title, secondaryButton: snooze, secondaryButtonBehavior: .custom)
         } else {
-            alert = AlarmPresentation.Alert(title: title, stopButton: AlarmButton(text: LocalizedStringResource(stringLiteral: w.stop), textColor: .white, systemImageName: "stop.circle"),
-                                            secondaryButton: done, secondaryButtonBehavior: .custom)
+            alert = snoozed ? AlarmPresentation.Alert(title: title, stopButton: stop)
+                : AlarmPresentation.Alert(title: title, stopButton: stop, secondaryButton: snooze, secondaryButtonBehavior: .custom)
         }
         let attrs = AlarmAttributes<GoalAlarmMetadata>(presentation: AlarmPresentation(alert: alert), metadata: GoalAlarmMetadata(),
                                                        tintColor: Color(red: 0.118, green: 0.227, blue: 0.420))
-        let sound: AlertConfiguration.AlertSound
-        switch item.sound {
-        case "calm": sound = .named(GoalActionsCore.calmSound)
-        case "vibrate": sound = .named(GoalActionsCore.silentSound)
-        default: sound = .default
-        }
         let id = GoalActionsCore.alarmID(item)?.uuidString ?? ""
-        return .alarm(schedule: .fixed(Date(timeIntervalSince1970: item.at / 1000)), attributes: attrs,
-                      stopIntent: GoalAlarmStoppedIntent(), secondaryIntent: GoalAlarmDoneIntent(goal: item.goal, day: item.day, alarm: id), sound: sound)
+        let intent = snoozed ? nil : GoalAlarmSnoozeIntent(alarm: id, item: item)
+        return .alarm(schedule: .fixed(at ?? Date(timeIntervalSince1970: item.at / 1000)), attributes: attrs,
+                      stopIntent: GoalAlarmStoppedIntent(), secondaryIntent: intent, sound: sound(item.sound))
     }
 
-    private static func renewNow(now: Date) async -> Result {
+    /// Called by AdhanAlarmScheduler.renew after the adhan's alarms (and MuslimBackground after the Fajr alarm's).
+    /// `prayersFull`: a prayer's alarm met the limit even with the goals' gone: none is set now.
+    static func renewNow(now: Date, prayersFull: Bool = false) async -> Result {
         let items = GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey)
         let d = UserDefaults.standard
         var signatures = (d.dictionary(forKey: signaturesKey) as? [String: String]) ?? [:]
         // Never used: AlarmKit is not touched at all (no list, no prompt).
         if items.isEmpty && signatures.isEmpty { return Result(ids: [], limit: false) }
-        let allowed = AlarmManager.shared.authorizationState == .authorized
+        let allowed = AlarmManager.shared.authorizationState == .authorized && !prayersFull
         let words = GoalActionsCore.words(d)
-        let wanted = allowed ? GoalActionsCore.wantedAlarms(items: items, inbox: GoalActionsCore.inbox(d), now: now.timeIntervalSince1970 * 1000) : []
+        let wanted = allowed ? GoalActionsCore.wantedAlarms(items: items, inbox: GoalActionsCore.inbox(d), now: now.timeIntervalSince1970 * 1000, busy: prayerTimes()) : []
         var want: [UUID: GoalActionsCore.Item] = [:]
         for item in wanted { if let id = GoalActionsCore.alarmID(item) { want[id] = item } }
-        let existing = ((try? AlarmManager.shared.alarms) ?? []).filter { GoalActionsCore.isGoalAlarm($0.id) }
         var have = Set<UUID>()
-        for a in existing {
+        for a in ours() {
             let key = a.id.uuidString
-            // The one ringing now stays until it is stopped or «تم» is pressed.
+            // The one ringing now stays until it is stopped or snoozed.
             if a.state == .alerting { have.insert(a.id); continue }
             if let item = want[a.id], signatures[key] == GoalActionsCore.signature(item, words: words) { have.insert(a.id); continue }
             try? AlarmManager.shared.cancel(id: a.id)
             signatures[key] = nil
         }
-        var limit = false
+        var limit = prayersFull
         for (id, item) in want.sorted(by: { $0.value.at < $1.value.at }) where !have.contains(id) {
             do {
                 _ = try await AlarmManager.shared.schedule(id: id, configuration: configuration(item, words: words))
@@ -292,40 +354,72 @@ enum GoalAlarmScheduler {
         }
         for key in signatures.keys where !have.contains(where: { $0.uuidString == key }) { signatures[key] = nil }
         if signatures.isEmpty { d.removeObject(forKey: signaturesKey) } else { d.set(signatures, forKey: signaturesKey) }
+        NSLog("[goals] alarms renew items=%ld wanted=%ld set=%ld limit=%@", items.count, wanted.count, have.count, limit ? "true" : "false")
         // The page's ids of the alarms AlarmKit holds: the page sends the others as notifications.
         let ids = wanted.filter { GoalActionsCore.alarmID($0).map(have.contains) ?? false }.map(\.id)
         return Result(ids: ids, limit: limit)
     }
+
+    /// «غفوة»: the same alarm once more in ten minutes, under its own id, with no second snooze.
+    static func snooze(alarm: String, item: GoalActionsCore.Item) async {
+        guard let id = UUID(uuidString: alarm), let later = GoalActionsCore.snoozeAlarmID(after: id) else { return }
+        try? AlarmManager.shared.stop(id: id)
+        try? AlarmManager.shared.cancel(id: later)
+        let at = Date().addingTimeInterval(GoalActionsCore.snoozeSeconds)
+        do {
+            _ = try await AlarmManager.shared.schedule(id: later, configuration: configuration(item, words: GoalActionsCore.words(.standard), at: at, snoozed: true))
+            var map = (UserDefaults.standard.dictionary(forKey: snoozesKey) as? [String: String]) ?? [:]
+            map[later.uuidString] = "\(item.goal)|\(item.day)"
+            UserDefaults.standard.set(map, forKey: snoozesKey)
+        } catch {
+            NSLog("[goals] snooze failed %@", "\(error)")
+        }
+    }
+
+    /// «تم» for a goal's day: its snoozed alarm, if one waits, goes.
+    static func cancelSnoozes(of m: GoalActionsCore.Mark) {
+        var map = (UserDefaults.standard.dictionary(forKey: snoozesKey) as? [String: String]) ?? [:]
+        let live = Set(((try? AlarmManager.shared.alarms) ?? []).map(\.id.uuidString))
+        for (k, v) in map where v == "\(m.goal)|\(m.day)" || !live.contains(k) {
+            if v == "\(m.goal)|\(m.day)", let id = UUID(uuidString: k) { try? AlarmManager.shared.cancel(id: id) }
+            map[k] = nil
+        }
+        if map.isEmpty { UserDefaults.standard.removeObject(forKey: snoozesKey) } else { UserDefaults.standard.set(map, forKey: snoozesKey) }
+    }
 }
 
-/// «تم» on the alarm: the goal marked done for that day (the box the page takes in), the alarm stopped, the days
-/// ahead set again; in the app's process, the app not opened.
+/// «غفوة» on a goal's alarm, in the app's process, the app not opened: the alarm stopped, again in ten minutes.
 @available(iOS 26.0, *)
-struct GoalAlarmDoneIntent: LiveActivityIntent {
-    static let title: LocalizedStringResource = "Goal done"
+struct GoalAlarmSnoozeIntent: LiveActivityIntent {
+    static let title: LocalizedStringResource = "Goal alarm snoozed"
     static let isDiscoverable: Bool = false
     static let openAppWhenRun: Bool = false
 
+    @Parameter(title: "Alarm") var alarm: String
     @Parameter(title: "Goal") var goal: String
     @Parameter(title: "Day") var day: String
-    @Parameter(title: "Alarm") var alarm: String
+    @Parameter(title: "Title") var name: String
+    @Parameter(title: "Sound") var sound: String
+    @Parameter(title: "Id") var item: Int
 
     init() {}
-    init(goal: String, day: String, alarm: String) {
-        self.goal = goal
-        self.day = day
+    init(alarm: String, item: GoalActionsCore.Item) {
         self.alarm = alarm
+        self.goal = item.goal
+        self.day = item.day
+        self.name = item.title
+        self.sound = item.sound
+        self.item = item.id
     }
 
     func perform() async throws -> some IntentResult {
-        if let m = GoalActionsCore.mark(goal: goal, day: day) { GoalActionsCore.add(m, to: .standard) }
-        if let id = UUID(uuidString: alarm) { try? AlarmManager.shared.stop(id: id) }
-        await GoalAlarmScheduler.renew()
+        let it = GoalActionsCore.Item(id: item, at: Date().timeIntervalSince1970 * 1000, title: name, body: "", goal: goal, day: day, style: "alarm", sound: sound)
+        await GoalAlarmScheduler.snooze(alarm: alarm, item: it)
         return .result()
     }
 }
 
-/// The alarm stopped: the days ahead set again.
+/// The alarm stopped: the days ahead set again (through the prayers' renewal).
 @available(iOS 26.0, *)
 struct GoalAlarmStoppedIntent: LiveActivityIntent {
     static let title: LocalizedStringResource = "Goal alarm stopped"

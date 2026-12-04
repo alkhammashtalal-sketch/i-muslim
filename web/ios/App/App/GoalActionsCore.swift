@@ -9,6 +9,11 @@ import Foundation
 //     under it; its id is text, so the page's plan, which cancels and makes its own numbered alerts, never touches it.
 //   - The background refresh adds the goals' notifications of the days ahead, which the page kept here, into the room
 //     the 64 leave (topUp): never more than the room, never in a prayer's place, never a day already marked done.
+//   - «منبّه» (iOS 26): the alarms wanted (wantedAlarms) are those of the horizon, not of a day done, never within
+//     `apart` seconds of a prayer's alarm (AlarmKit decides alone which of two alarms of one minute is heard: «Which
+//     alarm would get activated when multiple alarms are scheduled for the same time is non-deterministic», Apple's
+//     AlarmKit FAQ, developer.apple.com/forums/thread/797158; one of them may stay silent, thread 855535), one a minute
+//     among the goals, at most `alarmCap`; the others come as notifications.
 
 enum GoalActionsCore {
     /// web/src/native/notify.ts GOAL_CATEGORY, and the snoozed reminder's.
@@ -28,9 +33,16 @@ enum GoalActionsCore {
     static let pendingLimit = 64
     static let calmSound = "muslim-calm.caf"
     static let silentSound = "muslim-silence.caf"
-    /// daily/goal-reminders.ts GOAL_ID_BASE and GOAL_SLOTS: id = base + day number × slots + slot.
-    static let idBase = 1_500_000_000
+    /// daily/goal-reminders.ts GOAL_ID_BASE, GOAL_SLOTS and TIME_IDS: id = base + (day number × slots + slot) × timeIDs
+    /// + the time's place in the goal's day. The first pass's ids (legacyBase + day number × slots + slot) are not
+    /// alarms any more.
+    static let idBase = 1_600_000_000
+    static let legacyBase = 1_500_000_000
     static let slots = 64
+    static let timeIDs = 8
+    /// A goal's alarm never this near a prayer's (seconds), and the goals' alarms set at once at most.
+    static let apart: Double = 120
+    static let alarmCap = 32
     static let dayMs = 86_400_000.0
 
     struct Mark: Codable, Equatable { var goal: String; var day: String }
@@ -39,8 +51,11 @@ enum GoalActionsCore {
         var done: String
         var snooze: String
         var stop: String
+        /// The alarm's own snooze button («غفوة»); absent in what the first pass kept.
+        var snoozeAlarm: String?
         /// Until the page has told its language, the Arabic.
-        static let fallback = Words(done: "تم", snooze: "ذكّرني بعد ١٠ دقائق", stop: "إيقاف")
+        static let fallback = Words(done: "تم", snooze: "ذكّرني بعد ١٠ دقائق", stop: "إيقاف", snoozeAlarm: "غفوة")
+        var alarmSnooze: String { (snoozeAlarm?.isEmpty == false ? snoozeAlarm : nil) ?? Words.fallback.snoozeAlarm! }
     }
 
     /// One reminder as the page planned it (goal-device.ts Item).
@@ -143,24 +158,46 @@ enum GoalActionsCore {
         return Array(wanted.prefix(room))
     }
 
-    /// The alarms wanted now (iOS 26): the kept alarm reminders within the horizon, not a day marked done.
-    static func wantedAlarms(items: [Item], inbox: [Mark], now: Double, horizonDays: Int = horizonDays) -> [Item] {
+    /// The alarms wanted now (iOS 26): the kept alarm reminders within the horizon, not a day marked done, none within
+    /// `apart` seconds of a prayer's alarm (`busy`, in ms), one a minute among themselves, the nearest `cap`.
+    static func wantedAlarms(items: [Item], inbox: [Mark], now: Double, busy: [Double] = [], horizonDays: Int = horizonDays, cap: Int = alarmCap) -> [Item] {
         let done = Set(inbox.map { "\($0.goal)|\($0.day)" })
         let end = now + Double(horizonDays) * dayMs
-        return items.filter { $0.at > now + 1000 && $0.at <= end && !done.contains("\($0.goal)|\($0.day)") }.sorted { $0.at < $1.at }
+        var minutes = Set<Int>()
+        var out: [Item] = []
+        for item in items.sorted(by: { $0.at < $1.at || ($0.at == $1.at && $0.id < $1.id) }) {
+            guard out.count < cap, item.at > now + 1000, item.at <= end, !done.contains("\(item.goal)|\(item.day)"), alarmID(item) != nil,
+                  !busy.contains(where: { abs($0 - item.at) < apart * 1000 }) else { continue }
+            let minute = Int((item.at / 60_000).rounded(.down))
+            guard minutes.insert(minute).inserted else { continue }
+            out.append(item)
+        }
+        return out
     }
+
+    /// The kept reminders of one goal and day (its other times, when «تم» is pressed under one of them).
+    static func sameDay(_ items: [Item], as m: Mark) -> [Item] { items.filter { $0.goal == m.goal && $0.day == m.day } }
 
     /// Each goal alarm's own id, apart from the Fajr alarm's and the adhan's (PrayerPlan.swift): «MUSL GOAL», the
-    /// date, the goal's slot. 2026-12-05, slot 3 → 4D55534C-474F-414C-8A52-202612050003
-    static let alarmPrefix = "4D55534C-474F-414C-8A52-"
-    static func alarmID(_ item: Item) -> UUID? {
+    /// date, the goal's slot, the time's place in its day. 2026-12-05, slot 3, second time → 4D55534C-474F-414C-8A53-202612050301.
+    /// The first pass's (…-8A52-, one a day) are still ours, so the renewal takes them away.
+    static let alarmPrefix = "4D55534C-474F-414C-8A53-"
+    static let legacyAlarmPrefix = "4D55534C-474F-414C-8A52-"
+    /// A snoozed alarm («غفوة»): the same digits as the alarm it follows; the renewal leaves it to ring.
+    static let snoozePrefix = "4D55534C-474F-414C-8A54-"
+    static func alarmID(_ item: Item, prefix: String = alarmPrefix) -> UUID? {
         let digits = item.day.filter(\.isNumber)
-        let slot = (item.id - idBase) % slots
-        guard digits.count == 8, item.id >= idBase, slot >= 0 else { return nil }
-        return UUID(uuidString: alarmPrefix + digits + String(format: "%04d", slot))
+        let rel = item.id - idBase
+        guard digits.count == 8, rel >= 0 else { return nil }
+        let k = rel % timeIDs
+        let slot = (rel / timeIDs) % slots
+        return UUID(uuidString: prefix + digits + String(format: "%02d%02d", slot, k))
     }
-    static func isGoalAlarm(_ id: UUID) -> Bool { id.uuidString.hasPrefix(alarmPrefix) }
+    static func isGoalAlarm(_ id: UUID) -> Bool { id.uuidString.hasPrefix(alarmPrefix) || id.uuidString.hasPrefix(legacyAlarmPrefix) }
+    static func isGoalSnooze(_ id: UUID) -> Bool { id.uuidString.hasPrefix(snoozePrefix) }
+    /// The snoozed alarm's id after the alarm `id` (its digits kept).
+    static func snoozeAlarmID(after id: UUID) -> UUID? { UUID(uuidString: snoozePrefix + id.uuidString.suffix(12)) }
 
     /// What an alarm was made with, so a change of time, words or sound makes it again.
-    static func signature(_ item: Item, words: Words) -> String { "\(Int(item.at))|\(item.title)|\(item.sound)|\(words.done)|\(words.stop)" }
+    static func signature(_ item: Item, words: Words) -> String { "\(Int(item.at))|\(item.title)|\(item.sound)|\(words.done)|\(words.stop)|\(words.alarmSnooze)" }
 }
