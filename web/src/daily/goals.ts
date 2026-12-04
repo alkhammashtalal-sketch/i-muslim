@@ -8,6 +8,8 @@ import type { AdhkarPart, GoalMark, GoalReminder } from './goal-reminders'
 export type Goal = { id: string; title: string; createdAt: string; doneDays: string[]; target?: number; reminder?: GoalReminder; adhkar?: AdhkarPart }
 
 const KEY = 'muslim.goals.v1'
+/** The page announces with this event that the goals changed under it (the alerts' «تم» merged, add-on 0072-add280). */
+export const GOALS_EVENT = 'muslim:goals'
 type Store = Pick<Storage, 'getItem' | 'setItem'>
 
 export function loadGoals(storage: Store | undefined = deviceStorage): Goal[] {

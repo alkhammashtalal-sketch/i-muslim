@@ -118,9 +118,11 @@ export const alarmRings = (a: PlannedAlert, ctx: Pick<AlertContext, 'platform' |
 
 /** «حساس للوقت» (add-on 0072-add34 §ب5), iPhone only: the five prayers' entry, when the switch is on and the app carries
  *  the entitlement (alert-sounds.ts interruptionLevelFor). */
-const levelOf = (kind: string, platform?: AlertContext['platform'], ts?: AlertContext['timeSensitive']) => {
+const levelOf = (kind: string, platform?: AlertContext['platform'], ts?: AlertContext['timeSensitive'], goal?: 'passive' | 'timeSensitive') => {
   const level = interruptionLevelFor(kind, platform, ts)
-  return level ? { interruptionLevel: level } : {}
+  // A goal's reminder (add-on 0072-add280) brings its own level, through this one way to it.
+  const chosen = goal ?? level
+  return chosen ? { interruptionLevel: chosen } : {}
 }
 
 /** The category of a prayer's entry notification on the iPhone (add-on 0072-add278 §1): its two buttons «صليت» and
@@ -174,30 +176,36 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
 export const GOAL_CATEGORY = 'muslim-goal'
 
 /** A goal's reminder as the plugin's notification (the iPhone; Android rings them through its own receiver,
- *  GoalReceiver.java): the person's words, «أهدافي» under them, the chosen sound (the calm tone, the phone's, or none:
- *  the silent file, so the phone vibrates as its settings say), «تم» and «ذكّرني» under it, and for «منبّه» where AlarmKit
- *  is not there (before iOS 26, or not allowed) the Time Sensitive level (the app carries its entitlement). */
-export const toGoalNotification = (a: GoalAlert, exact: boolean, platform?: AlertContext['platform']) => {
+ *  GoalReceiver.java): the alert's name, «أهدافي» under it, the chosen sound (the calm tone, the phone's, vibration only
+ *  through the silent file, or silent: no sound at all), «تم» and «ذكّرني» under it, and for «منبّه» where AlarmKit is
+ *  not there (before iOS 26, not allowed, or its limit met) the Time Sensitive level (the app carries its entitlement).
+ *  `held`: AlarmKit rings this one (goal-device.ts): the notification stays beside it for «تم», without a sound and
+ *  without lighting the screen (passive), as the adhan's notification goes quiet under its alarm (add284): one alert. */
+export const toGoalNotification = (a: GoalAlert, exact: boolean, platform?: AlertContext['platform'], held = false) => {
   const ios = platform === 'ios'
-  const sound = !platform || platform === 'web' ? {} : a.sound === 'calm' ? (ios ? { sound: CALM_TONE.ios } : {}) : a.sound === 'vibrate' ? (ios ? { sound: SILENCE_IOS } : {}) : ios ? { sound: 'default' } : {}
+  const sound = !ios || held || a.sound === 'silent' ? {} : a.sound === 'calm' ? { sound: CALM_TONE.ios } : a.sound === 'vibrate' ? { sound: SILENCE_IOS } : { sound: 'default' }
+  // The goal's own level (never the prayers' switch): quiet beside its alarm or silent, Time Sensitive for «منبّه».
+  const level = !ios ? {} : levelOf('goal', platform, undefined, held || a.sound === 'silent' ? 'passive' : a.style === 'alarm' ? 'timeSensitive' : undefined)
   return {
     id: a.id,
     title: a.title,
     body: a.body,
     schedule: { at: new Date(a.at), allowWhileIdle: true },
     isExactNotification: exact,
-    extra: { url: a.url, kind: 'goal', goal: a.goal, day: a.day },
+    extra: { url: a.url, kind: 'goal', goal: a.goal, day: a.day, ...(held ? { alarm: true } : {}) } as Record<string, unknown>,
     ...(platform === 'android' ? ANDROID_ICON : {}),
     ...sound,
     ...(ios ? { actionTypeId: GOAL_CATEGORY } : {}),
-    ...(ios && a.style === 'alarm' ? { interruptionLevel: 'timeSensitive' as const } : {}),
+    ...level,
   }
 }
 
 /** The goals' side of a plan on the iPhone (add-on 0072-add280): their alerts of the days ahead (daily/goal-reminders.ts
- *  planGoalAlerts, those AlarmKit rings left out). Android rings them through its own receiver, outside this plan
- *  (goal-device.ts): it has no 64 to share. */
-export type GoalSide = { alerts: GoalAlert[] }
+ *  planGoalAlerts), and `alarms`, which sets the AlarmKit alarms of those that chose «منبّه» once the prayers' own are
+ *  set (the same renewal: AdhanAlarmScheduler.renew sets the adhan's alarms and then the goals') and answers which ids
+ *  AlarmKit holds. Android rings them through its own receiver, outside this plan (goal-device.ts): it has no 64 to
+ *  share. */
+export type GoalSide = { alerts: GoalAlert[]; alarms?: (wanted: GoalAlert[]) => Promise<ReadonlySet<number>> }
 
 /**
  * Put the system's pending alerts in line with the choice: nothing when everything is off, or when the permission is
@@ -210,6 +218,8 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   if ((!settingsOn && !goalAlerts.length) || (await api.checkPermissions()).display !== 'granted') {
     await cancelAll(api)
     await onPlan?.([])
+    // A goal's alarm needs no notification permission (AlarmKit asks its own): set after the prayers', or taken away.
+    await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
   const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now }) : []
@@ -218,10 +228,20 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const exact = await exactAllowed(api, ctx.platform)
   await cancelAll(api)
   const shown = base.filter((a) => !alarmRings(a, ctx))
-  const notifications = [...shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)), ...chosen.map((a) => toGoalNotification(a, exact, ctx.platform))]
+  const notifications: Parameters<NotifyApi['schedule']>[0]['notifications'] = shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone))
+  // With no goal alarm to set, everything in one call, as before.
+  const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
+  if (!goals?.alarms) notifications.push(...chosen.map((a) => toGoalNotification(a, exact, ctx.platform)))
   if (notifications.length) await api.schedule({ notifications })
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
   await onPlan?.(plan)
+  if (goals?.alarms) {
+    // The prayers' alarms are set: now the goals' (add-on 0072-add280 §4, prayers first), then the goals' notifications
+    // in the room the budget gave them, quiet beside an alarm AlarmKit holds (never two alerts for one reminder).
+    const held = await goals.alarms(goalAlarms).catch(() => new Set<number>())
+    const rest = chosen.map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))
+    if (rest.length) await api.schedule({ notifications: rest })
+  }
   return shown.length + chosen.length
 }
 
