@@ -81,6 +81,12 @@ const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
     // that rings the adhan, through the silent switch and Focus; the notification keeps the same clip beside it.
     if (a.prefs.always !== false) {
       const { alwaysAlarmItems } = await import('./adhan-always')
+      // The alarms take their times from the widgets' file: written first, so they are this plan's times (a new place
+      // or day), and the native side's «no adhan twice» matches each notification to its alarm. Twice: a write already
+      // running when the plan changed is followed by one that started after it.
+      const w = await import('./widget-data')
+      await w.syncWidgets().catch(() => undefined)
+      await w.syncWidgets().catch(() => undefined)
       await configureAlarmItems(alwaysAlarmItems(a.prefs, ctx.sound.choice, bells), stop, false)
       return
     }

@@ -82,7 +82,8 @@ export function AlertSettings({ lang }: { lang: Lang }) {
   // Under «صوت تنبيه الصلاة» (add-on 0072-add172 §٣): the phone on silent or in a Focus, when the app can read it; it
   // cannot yet on either system (no native reader of the ring/silent switch or of Focus in the app), so the fixed line
   // of guidance stands (adhan-sheet.ts silentLine).
-  const silent = silentLine(null, ADHAN_SHEET_TEXT[lang] ?? ADHAN_SHEET_TEXT.ar)
+  // With «الأذان يُسمع دائمًا» on (add-on 0072-add284) the adhan's own settings below say what the silent switch does.
+  const silent = loadAdhanPrefs().always !== false ? null : silentLine(null, ADHAN_SHEET_TEXT[lang] ?? ADHAN_SHEET_TEXT.ar)
   const labels: Record<SoundChoice, string> = { system: t.system, calm: t.calm, adhan: t.adhan }
 
   // «استمع» beside each of the three (add-on 0072-add267 §3): the phone's sound, the calm tone, and the adhan's clip as
