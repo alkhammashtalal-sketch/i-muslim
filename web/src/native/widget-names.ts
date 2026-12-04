@@ -65,7 +65,15 @@ export type WidgetNameDay = {
   url: string
   shareUrl: string
   pages: WidgetNamePage[]
+  /** The Apple Watch's «الدعاء» page (add-on 0072-add282 §٥; iOS only, absent on Android and in an older file): the
+   *  entry's first dua by the name, read by its id as the name's page reads it, under the page's own label. */
+  dua?: WidgetNameDua
 }
+/** A dua of the name: a Quranic dua (its ayah, with the Complex's Uthmanic text on iOS) or a dua or dhikr of the Sunnah
+ *  (its hadith with its grade and takhrij as stored), and its meaning in the reader's language from our sources. */
+export type WidgetNameDua =
+  | { kind: 'ayah'; label: string; text: string; ref: string; source: string; url: string; meaning: WidgetMeaning | null; inArabic: string | null; uthmani?: string }
+  | { kind: 'hadith'; label: string; text: string; grade: string; attribution: string; source: string; url: string; meaning: WidgetMeaning | null; inArabic: string | null }
 export type WidgetSalafDay = {
   day: string
   start: number
@@ -245,6 +253,54 @@ export async function namePages(d: NameDay, lang: Lang, content: string): Promis
   return pages
 }
 
+/** The watch's «الدعاء» (add-on 0072-add282 §٥): the entry's first dua by the name (a praise is not a dua), the way the
+ *  name's page lists it (partsOf: a dua that is the evidence itself is not repeated, so it has no page of its own here
+ *  either), every text by its id; null when the entry has none or it does not load. Nothing is written or translated. */
+export async function nameDua(d: NameDay, lang: Lang, content: string): Promise<WidgetNameDua | null> {
+  const e = d.entry
+  const s: Lab = NAME_DAY[lang] ?? NAME_DAY.ar
+  const r = READING[lang] ?? READING.ar
+  const ml = lang !== 'ar' ? content : 'ar'
+  const note = quoteNote(lang)
+  const parts = partsOf(e, { evidence: s.evidence, meaningAyah: s.meaningAyah, duaQuran: s.duaQuran, praiseQuran: s.praiseQuran, duaSunnah: s.duaSunnah })
+  // A dua whose text is already the evidence or the ayah for the meaning keeps that part's label in partsOf: not one here.
+  const dua = e.duas.find((x) => !x.praise && parts.some((p) => p.kind === x.kind && p.id === x.id && (p.label === s.duaQuran || p.label === s.duaSunnah)))
+  if (!dua) return null
+  const label = dua.kind === 'ayah' ? s.duaQuran : s.duaSunnah
+  if (dua.kind === 'ayah') {
+    const m = quranId(dua.id)
+    const p = m ? await getNameAyah(dua.id, ml, false).catch(() => null) : null
+    if (!m || !p?.ayah) return null
+    const meaning = ayahMeaning(p, lang)
+    const cx = isAndroid() ? null : await complexOf(Number(m[1]), Number(m[2]))
+    return {
+      kind: 'ayah',
+      label,
+      text: p.text,
+      ref: ayahRef(p.ayah, lang),
+      source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`,
+      url: `imuslim://quran/${m[1]}/${m[2]}`,
+      meaning,
+      inArabic: meaning ? null : note,
+      ...(cx && { uthmani: cx.text }),
+    }
+  }
+  const h = await getToolHadith(dua.id, content).catch(() => null)
+  if (!h?.text) return null
+  const meaning = hadithMeaning(h, lang)
+  return {
+    kind: 'hadith',
+    label,
+    text: h.text,
+    grade: h.grade ?? '',
+    attribution: h.attribution ?? '',
+    source: 'موسوعة الأحاديث النبوية',
+    url: `imuslim://hadith/${h.id}`,
+    meaning,
+    inArabic: meaning ? null : note,
+  }
+}
+
 /** `of`: «{n} من {t}» in the app's language (the widgets' strings). */
 export async function nameWidgetDay(day: string, lang: Lang, content: string, of = '{n} / {t}'): Promise<WidgetNameDay | null> {
   const d = await getNameDay(day, lang).catch(() => null)
@@ -252,6 +308,8 @@ export async function nameWidgetDay(day: string, lang: Lang, content: string, of
   const start = Date.parse(`${day}T00:00:00Z`) - RIYADH
   const pages = await namePages(d, lang, content)
   if (!pages.length) return null
+  // The watch is the iPhone's (add-on 0072-add282 §٥): Android's widget file stays as it was.
+  const dua = isAndroid() ? null : await nameDua(d, lang, content)
   return {
     day,
     start,
@@ -268,6 +326,7 @@ export async function nameWidgetDay(day: string, lang: Lang, content: string, of
     url: `imuslim://today/name/${d.entry.n}`,
     shareUrl: `imuslim://today/name/${d.entry.n}/share`,
     pages,
+    ...(dua && { dua }),
   }
 }
 

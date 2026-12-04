@@ -139,6 +139,27 @@
 		0072C2820000000000000201 /* SkyArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000101 /* SkyArt.swift */; };
 		0072C2820000000000000202 /* SkyArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000101 /* SkyArt.swift */; };
 		0072C2820000000000000203 /* SkyArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000101 /* SkyArt.swift */; };
+		0072C2820000000000000204 /* WatchSun.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000102 /* WatchSun.swift */; };
+		0072C2820000000000000205 /* WatchSun.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000102 /* WatchSun.swift */; };
+		0072C2820000000000000206 /* WatchWords.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000103 /* WatchWords.swift */; };
+		0072C2820000000000000207 /* WatchWords.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000103 /* WatchWords.swift */; };
+		0072C2820000000000000208 /* WatchArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000104 /* WatchArt.swift */; };
+		0072C2820000000000000209 /* WatchArt.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000104 /* WatchArt.swift */; };
+		0072C282000000000000020A /* PremiumViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000105 /* PremiumViews.swift */; };
+		0072C282000000000000020B /* PremiumViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000105 /* PremiumViews.swift */; };
+		0072C282000000000000020C /* PremiumComplications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000106 /* PremiumComplications.swift */; };
+		0072C282000000000000020D /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000107 /* HomeScreen.swift */; };
+		0072C282000000000000020E /* NamesScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000108 /* NamesScreen.swift */; };
+		0072C282000000000000020F /* WatchArt.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000109 /* WatchArt.xcassets */; };
+		0072C2820000000000000210 /* WatchArt.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0072C2820000000000000109 /* WatchArt.xcassets */; };
+		0072C2820000000000000211 /* Amiri-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E962F8D4A0100C0FFEE /* Amiri-Regular.ttf */; };
+		0072C2820000000000000212 /* Amiri-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E972F8D4A0100C0FFEE /* Amiri-Bold.ttf */; };
+		0072C2820000000000000213 /* KFGQPC-Hafs-V30.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB92F8D4A0100C0FFEE /* KFGQPC-Hafs-V30.ttf */; };
+		0072C2820000000000000214 /* OFL-Amiri.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB02F8D4A0100C0FFEE /* OFL-Amiri.txt */; };
+		0072C2820000000000000215 /* Amiri-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E962F8D4A0100C0FFEE /* Amiri-Regular.ttf */; };
+		0072C2820000000000000216 /* Amiri-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0E972F8D4A0100C0FFEE /* Amiri-Bold.ttf */; };
+		0072C2820000000000000217 /* KFGQPC-Hafs-V30.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB92F8D4A0100C0FFEE /* KFGQPC-Hafs-V30.ttf */; };
+		0072C2820000000000000218 /* OFL-Amiri.txt in Resources */ = {isa = PBXBuildFile; fileRef = 7A1C0EB02F8D4A0100C0FFEE /* OFL-Amiri.txt */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -444,6 +465,14 @@
 		0072C278000000000000010E /* MuslimWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MuslimWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0072C278000000000000010F /* MuslimWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MuslimWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		0072C2820000000000000101 /* SkyArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SkyArt.swift; sourceTree = "<group>"; };
+		0072C2820000000000000102 /* WatchSun.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSun.swift; sourceTree = "<group>"; };
+		0072C2820000000000000103 /* WatchWords.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchWords.swift; sourceTree = "<group>"; };
+		0072C2820000000000000104 /* WatchArt.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchArt.swift; sourceTree = "<group>"; };
+		0072C2820000000000000105 /* PremiumViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumViews.swift; sourceTree = "<group>"; };
+		0072C2820000000000000106 /* PremiumComplications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PremiumComplications.swift; sourceTree = "<group>"; };
+		0072C2820000000000000107 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		0072C2820000000000000108 /* NamesScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NamesScreen.swift; sourceTree = "<group>"; };
+		0072C2820000000000000109 /* WatchArt.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = WatchArt.xcassets; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -630,6 +659,8 @@
 		0072C2780000000000000227 /* MuslimWatch */ = {
 			isa = PBXGroup;
 			children = (
+				0072C2820000000000000108 /* NamesScreen.swift */,
+				0072C2820000000000000107 /* HomeScreen.swift */,
 				0072C2780000000000000104 /* MuslimWatchApp.swift */,
 				0072C2780000000000000105 /* TimesScreen.swift */,
 				0072C2780000000000000106 /* Assets.xcassets */,
@@ -642,6 +673,12 @@
 		0072C2780000000000000228 /* MuslimWatchWidgets */ = {
 			isa = PBXGroup;
 			children = (
+				0072C2820000000000000109 /* WatchArt.xcassets */,
+				0072C2820000000000000106 /* PremiumComplications.swift */,
+				0072C2820000000000000105 /* PremiumViews.swift */,
+				0072C2820000000000000104 /* WatchArt.swift */,
+				0072C2820000000000000103 /* WatchWords.swift */,
+				0072C2820000000000000102 /* WatchSun.swift */,
 				0072C278000000000000010B /* Complications.swift */,
 				0072C2780000000000000109 /* ComplicationViews.swift */,
 				0072C278000000000000010A /* WatchTheme.swift */,
@@ -878,6 +915,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0072C2820000000000000214 /* OFL-Amiri.txt in Resources */,
+				0072C2820000000000000213 /* KFGQPC-Hafs-V30.ttf in Resources */,
+				0072C2820000000000000212 /* Amiri-Bold.ttf in Resources */,
+				0072C2820000000000000211 /* Amiri-Regular.ttf in Resources */,
+				0072C282000000000000020F /* WatchArt.xcassets in Resources */,
 				0072C278000000000000020B /* Assets.xcassets in Resources */,
 				0072C278000000000000020C /* IBMPlexSansArabic-Regular.ttf in Resources */,
 				0072C278000000000000020D /* IBMPlexSansArabic-Medium.ttf in Resources */,
@@ -891,6 +933,11 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0072C2820000000000000218 /* OFL-Amiri.txt in Resources */,
+				0072C2820000000000000217 /* KFGQPC-Hafs-V30.ttf in Resources */,
+				0072C2820000000000000216 /* Amiri-Bold.ttf in Resources */,
+				0072C2820000000000000215 /* Amiri-Regular.ttf in Resources */,
+				0072C2820000000000000210 /* WatchArt.xcassets in Resources */,
 				0072C2780000000000000216 /* IBMPlexSansArabic-Regular.ttf in Resources */,
 				0072C2780000000000000217 /* IBMPlexSansArabic-Medium.ttf in Resources */,
 				0072C2780000000000000218 /* IBMPlexSansArabic-SemiBold.ttf in Resources */,
@@ -986,6 +1033,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0072C282000000000000020E /* NamesScreen.swift in Sources */,
+				0072C282000000000000020D /* HomeScreen.swift in Sources */,
+				0072C282000000000000020A /* PremiumViews.swift in Sources */,
+				0072C2820000000000000208 /* WatchArt.swift in Sources */,
+				0072C2820000000000000206 /* WatchWords.swift in Sources */,
+				0072C2820000000000000204 /* WatchSun.swift in Sources */,
 				0072C2820000000000000202 /* SkyArt.swift in Sources */,
 				0072C2780000000000000205 /* MuslimWatchApp.swift in Sources */,
 				0072C2780000000000000206 /* TimesScreen.swift in Sources */,
@@ -1000,6 +1053,11 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0072C282000000000000020C /* PremiumComplications.swift in Sources */,
+				0072C282000000000000020B /* PremiumViews.swift in Sources */,
+				0072C2820000000000000209 /* WatchArt.swift in Sources */,
+				0072C2820000000000000207 /* WatchWords.swift in Sources */,
+				0072C2820000000000000205 /* WatchSun.swift in Sources */,
 				0072C2820000000000000203 /* SkyArt.swift in Sources */,
 				0072C2780000000000000211 /* Complications.swift in Sources */,
 				0072C2780000000000000212 /* ComplicationViews.swift in Sources */,

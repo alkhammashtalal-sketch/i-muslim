@@ -5,8 +5,8 @@ import WidgetKit
 import UserNotifications
 #endif
 
-// «مسلم» on the Apple Watch (add-on 0072-add278 §2; Talal 3 Dec 09:43: one screen, the next prayer and today's times,
-// there to carry the complications; everything else waits for part (3)). It receives the iPhone app's slice of the
+// «مسلم» on the Apple Watch (add-on 0072-add278 §2; Talal 3 Dec 09:43), and its premium screens from 1.3.4 (add-on
+// 0072-add282: HomeScreen.swift, NamesScreen.swift). It receives the iPhone app's slice of the
 // times over WatchConnectivity (App/WatchSync.swift on the iPhone), keeps it in the watch's App Group for the
 // complications (MuslimWatchWidgets) and asks WidgetKit to draw them again: «The watchOS app persists the data it
 // receives to the shared UserDefaults, and calls reloadTimelines(ofKind:)» (apple-docs.md e). Nothing is computed here,
@@ -68,12 +68,15 @@ struct MuslimWatchApp: App {
         WindowGroup {
             #if DEBUG
             if let g = ProcessInfo.processInfo.environment["MUSLIM_WATCH_GALLERY"] {
-                GalleryScreen(which: g, data: receiver.data)
+                if g.hasPrefix("premium-") { PremiumGallery(which: g, data: receiver.data) } else { GalleryScreen(which: g, data: receiver.data) }
+            } else if let s = ProcessInfo.processInfo.environment["MUSLIM_WATCH_SCREEN"] {
+                DebugScreen(which: s, data: receiver.data)
             } else {
-                TimesScreen(data: receiver.data)
+                PremiumRoot(data: receiver.data)
             }
             #else
-            TimesScreen(data: receiver.data)
+            // add-on 0072-add282: «مسار الشمس» first; 1.3.3's screen stays as the look «بسيط»
+            PremiumRoot(data: receiver.data)
             #endif
         }
     }

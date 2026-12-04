@@ -7,6 +7,8 @@ import SwiftUI
 
 struct TimesScreen: View {
     var data: Data?
+    /// What follows the day's times (add-on 0072-add282: «هو الله» and the look, when this screen is the «بسيط» look).
+    var extra: AnyView? = nil
 
     var body: some View {
         TimelineView(.periodic(from: Date(), by: 60)) { tl in
@@ -21,6 +23,7 @@ struct TimesScreen: View {
                             ForEach(r.day.times, id: \.key) { t in
                                 TimeRow(time: t, next: t.key == r.next.key && t.at == r.next.at)
                             }
+                            if let extra { extra }
                         }
                         .padding(.horizontal, 4)
                     }

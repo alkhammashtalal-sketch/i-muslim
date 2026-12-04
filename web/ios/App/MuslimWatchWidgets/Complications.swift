@@ -109,6 +109,9 @@ enum Gallery {
 @main
 struct MuslimWatchWidgets: WidgetBundle {
     var body: some Widget {
+        // add-on 0072-add282: the shamsa and the day's name first; 1.3.3's two stay («بسيط»)
+        ShamsaComplication()
+        NameCardComplication()
         NextPrayerComplication()
         HijriComplication()
     }

@@ -30,7 +30,7 @@ enum WatchSlice {
         let names = labels["names"] as? [String: Any] ?? [:]
         let timesName = (names["times"] as? [String: Any])?["name"] as? String
         var outLabels: [String: Any] = [:]
-        for k in ["nextPrayer", "after", "openApp", "noPlace"] { if let v = labels[k] as? String { outLabels[k] = v } }
+        for k in ["nextPrayer", "after", "openApp", "noPlace", "nameOfDay", "continueInApp"] { if let v = labels[k] as? String { outLabels[k] = v } }
         if let t = timesName { outLabels["times"] = t }
         var outDays: [[String: Any]] = []
         let from = now - dayMs
@@ -45,6 +45,12 @@ enum WatchSlice {
             if let h = d["hijri"] as? [String: Any] {
                 day["hijri"] = ["day": h["day"] as? String ?? "", "month": h["month"] as? String ?? "", "year": h["year"] as? String ?? "", "text": h["text"] as? String ?? ""]
             }
+            // The light of the hour through the day (add-on 0072-add282 §١: SkyLight's state), as the app wrote it.
+            let sky = (d["sky"] as? [[String: Any]] ?? []).compactMap { k -> [String: Any]? in
+                guard let state = k["state"] as? String, let at = number(k["at"]) else { return nil }
+                return ["state": state, "at": at]
+            }
+            if !sky.isEmpty { day["sky"] = sky }
             outDays.append(day)
             if outDays.count >= days { break }
         }
@@ -57,7 +63,101 @@ enum WatchSlice {
             "tasbih": ["digits": ((root["tasbih"] as? [String: Any])?["digits"] as? String) ?? "0123456789"],
         ]
         if let p = root["place"] as? [String: Any] { out["place"] = ["name": p["name"] as? String ?? ""] } else { out["place"] = NSNull() }
+        let nameList = nameDays(root["nameDays"] as? [[String: Any]] ?? [], now: now)
+        if !nameList.isEmpty { out["names"] = nameList }
         return try? JSONSerialization.data(withJSONObject: out, options: [.sortedKeys])
+    }
+
+    // MARK: - «هو الله» on the watch (add-on 0072-add282 §٥)
+
+    /// The name days the watch keeps: today's (Riyadh) and the next ones, to swipe to the next name.
+    static let nameDaysKept = 4
+    /// A quoted meaning longer than this is cut after its last whole sentence within it, and the page says
+    /// «التكملة في التطبيق» (as the iPhone widgets cut «القراءة»): the watch's file stays small.
+    static let meaningChars = 700
+
+    /// The name days of the widgets' file, each with its three pages for the crown, every text the file's own:
+    /// «الشاهد» (the first quoted text: its ayah or hadith), «المعنى» (al-Saʿdi's tafsir of that ayah, the name's
+    /// «meaning» page), «الدعاء» (the dua by the name). A page the file does not have is not made.
+    static func nameDays(_ days: [[String: Any]], now: Double) -> [[String: Any]] {
+        var out: [[String: Any]] = []
+        for d in days {
+            guard let end = number(d["end"]), end > now, let start = number(d["start"]), let name = d["name"] as? String else { continue }
+            let pages = d["pages"] as? [[String: Any]] ?? []
+            var mine: [[String: Any]] = []
+            if let first = pages.first, let kind = first["kind"] as? String, kind == "ayah" || kind == "hadith", let p = quoted(first, role: "evidence") { mine.append(p) }
+            if let m = pages.first(where: { $0["kind"] as? String == "meaning" }), let p = meaning(m) { mine.append(p) }
+            if let dua = d["dua"] as? [String: Any], let p = quoted(dua, role: "dua") { mine.append(p) }
+            var day: [String: Any] = ["day": d["day"] as? String ?? "", "start": start, "end": end, "name": name, "pages": mine]
+            for k in ["n", "count"] { if let v = number(d[k]) { day[k] = Int(v) } }
+            day["of"] = d["of"] as? String ?? ""
+            out.append(day)
+            if out.count >= nameDaysKept { break }
+        }
+        return out
+    }
+
+    private static func quoted(_ p: [String: Any], role: String) -> [String: Any]? {
+        guard let text = p["text"] as? String, !text.isEmpty else { return nil }
+        var o: [String: Any] = ["role": role, "kind": p["kind"] as? String ?? "", "label": p["label"] as? String ?? "", "text": text]
+        for k in ["uthmani", "ref", "grade", "attribution", "inArabic"] { if let v = p[k] as? String, !v.isEmpty { o[k] = v } }
+        if let m = p["meaning"] as? [String: Any], let t = m["text"] as? String, !t.isEmpty {
+            o["meaning"] = ["text": t, "lang": m["lang"] as? String ?? "", "source": m["source"] as? String ?? ""]
+        }
+        return o
+    }
+
+    private static func meaning(_ p: [String: Any]) -> [String: Any]? {
+        let paragraphs = (p["paragraphs"] as? [String] ?? []).filter { !$0.isEmpty }
+        guard !paragraphs.isEmpty else { return nil }
+        let cut = cutAtSentence(paragraphs, max: meaningChars)
+        guard !cut.paragraphs.isEmpty else { return nil }
+        var o: [String: Any] = ["role": "meaning", "kind": "meaning", "label": p["label"] as? String ?? "", "paragraphs": cut.paragraphs, "more": cut.more]
+        if let v = p["inArabic"] as? String, !v.isEmpty { o["inArabic"] = v }
+        return o
+    }
+
+    /// Sentences of a text, each ending at «.» «؟» «?» «!» with its mark and a closing quote or bracket after it (the
+    /// widgets' rule: web/src/native/widget-names.ts sentencesOf); the words are the text's own.
+    static func sentences(_ text: String) -> [String] {
+        var out: [String] = []
+        var cur = ""
+        var afterMark = false
+        for ch in text {
+            if afterMark && !".؟?!»\")]".contains(ch) {
+                let t = cur.trimmingCharacters(in: .whitespacesAndNewlines)
+                if !t.isEmpty { out.append(t) }
+                cur = ""
+                afterMark = false
+            }
+            cur.append(ch)
+            if ".؟?!".contains(ch) { afterMark = true }
+        }
+        let t = cur.trimmingCharacters(in: .whitespacesAndNewlines)
+        if !t.isEmpty { out.append(t) }
+        return out
+    }
+
+    /// The paragraphs' whole sentences from the start within `max` characters; never a part of a sentence. `more` when
+    /// some are left for the app.
+    static func cutAtSentence(_ paragraphs: [String], max: Int) -> (paragraphs: [String], more: Bool) {
+        var out: [String] = []
+        var used = 0
+        for (i, p) in paragraphs.enumerated() {
+            var kept: [String] = []
+            for s in sentences(p) {
+                let add = (used > 0 ? 1 : 0) + s.count
+                if used + add > max {
+                    if !kept.isEmpty { out.append(kept.joined(separator: " ")) }
+                    return (out, true)
+                }
+                used += add
+                kept.append(s)
+            }
+            if !kept.isEmpty { out.append(kept.joined(separator: " ")) }
+            if i == paragraphs.count - 1 { return (out, false) }
+        }
+        return (out, false)
     }
 
     private static func number(_ v: Any?) -> Double? {
@@ -75,10 +175,29 @@ enum WatchSlice {
             var openApp: String?
             var noPlace: String?
             var times: String?
+            var nameOfDay: String?
+            var continueInApp: String?
         }
+        struct Sky: Decodable, Equatable { var state: String; var at: Double }
+        struct Meaning: Decodable { var text: String; var lang: String; var source: String }
+        struct NamePage: Decodable {
+            var role: String            // evidence, meaning, dua
+            var kind: String            // ayah, hadith, meaning
+            var label: String
+            var text: String?
+            var uthmani: String?
+            var ref: String?
+            var grade: String?
+            var attribution: String?
+            var inArabic: String?
+            var meaning: Meaning?
+            var paragraphs: [String]?
+            var more: Bool?
+        }
+        struct Name: Decodable { var day: String; var start: Double; var end: Double; var n: Int?; var count: Int?; var name: String; var of: String; var pages: [NamePage] }
         struct Hijri: Decodable { var day: String; var month: String; var year: String; var text: String }
         struct Time: Decodable, Equatable { var key: String; var name: String; var at: Double; var text: String; var prayer: Bool }
-        struct Day: Decodable { var date: String; var start: Double; var end: Double; var hijri: Hijri?; var times: [Time] }
+        struct Day: Decodable { var date: String; var start: Double; var end: Double; var hijri: Hijri?; var times: [Time]; var sky: [Sky]? }
         struct Tasbih: Decodable { var digits: String }
         var lang: String
         var rtl: Bool
@@ -86,6 +205,7 @@ enum WatchSlice {
         var labels: Labels
         var days: [Day]
         var tasbih: Tasbih?
+        var names: [Name]?
     }
 
     static func read(_ data: Data?) -> Model? {
