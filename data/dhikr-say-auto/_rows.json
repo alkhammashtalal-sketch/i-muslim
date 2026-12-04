@@ -326,8 +326,8 @@
    "ph": [
     "allāhumma ʾinnī ʾasʾalukal-ʿāfiyata fid-dunyā wal-ʾāḫirah",
     "allāhumma ʾinnī ʾasʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī",
-    "allāhummastur ʿawratī",
-    "waʾāmin rawʿātī",
+    "allāhummastur ʿawratī ʾaw",
+    "ʿawrātī waʾāmin rawʿātī",
     "allāhummaḥfaẓnī min bayni yadayy",
     "wamin ḫalfī",
     "waʿan yamīnī",
@@ -336,7 +336,7 @@
     "waʾaʿūḏu biʿaẓamatika ʾan ʾuġtāla min taḥtī"
    ],
    "vowels": {
-    "own": 41
+    "own": 43
    }
   },
   "5487": {
@@ -1185,8 +1185,8 @@
    "ph": [
     "allāhumma ʾinnī ʾasʾalukal-ʿāfiyata fid-dunyā wal-ʾāḫirah",
     "allāhumma ʾinnī ʾasʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī",
-    "allāhummastur ʿawratī",
-    "waʾāmin rawʿātī",
+    "allāhummastur ʿawratī ʾaw",
+    "ʿawrātī waʾāmin rawʿātī",
     "allāhummaḥfaẓnī min bayni yadayy",
     "wamin ḫalfī",
     "waʿan yamīnī",
@@ -1195,15 +1195,15 @@
     "waʾaʿūḏu biʿaẓamatika ʾan ʾuġtāla min taḥtī"
    ],
    "vowels": {
-    "own": 41
+    "own": 43
    }
   },
   "evening:5485": {
    "ph": [
     "allāhumma ʾinnī ʾasʾalukal-ʿāfiyata fid-dunyā wal-ʾāḫirah",
     "allāhumma ʾinnī ʾasʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī",
-    "allāhummastur ʿawratī",
-    "waʾāmin rawʿātī",
+    "allāhummastur ʿawratī ʾaw",
+    "ʿawrātī waʾāmin rawʿātī",
     "allāhummaḥfaẓnī min bayni yadayy",
     "wamin ḫalfī",
     "waʿan yamīnī",
@@ -1212,7 +1212,7 @@
     "waʾaʿūḏu biʿaẓamatika ʾan ʾuġtāla min taḥtī"
    ],
    "vowels": {
-    "own": 41
+    "own": 43
    }
   },
   "mq:travel-0": {

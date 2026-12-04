@@ -4,7 +4,7 @@
   "_wording": "0072-add79 §1 (Talal, 1 November 21:20): a box that speaks to Allah without the call, where an established narration has the call, takes that narration's wording and names it under the box. 5490's evening box: «اللَّهُمَّ » before its first saying, at-Tirmidhi 3391's wording (sunnah.com, checked by the coordinator), nothing else changed; the hadith below stays HadeethEnc's whole.",
   "_add279": "Add-on 0072-add279 §2 and §3 (Talal 3 Dec 10:46: «عدم الخلط بين أذكار المساء وأذكار الليل وأذكار النوم»): `night` is a list of its own, «أذكار الليل», after the two, in place of the evening list's end; 6274 and 65260 are in it alone (the `night` mark of 0048-add4 أ is gone). `extra`: a hadith of another HadeethEnc category whose own text names the morning and the evening (3006, 5485), served with 301's by the Worker (worker/src/adhkar.ts ADHKAR_EXTRA). `proposed`: in no list until the coordinator's review takes the mark off (with its highlight entry's). `widget`: for a recitation, the hadith's own words naming what is read, the iPhone widget's line (web/src/native/widget-adhkar.ts timeCats).",
   "status": "reviewed",
-  "reviewed": { "by": "المنسّق", "date": "2026-10-14", "note": "الملحق 0048-add4 أ: راجعه حديثًا حديثًا، والكلمات من نصوصها، والتظليل صحيح؛ و6274 و65260 في «أذكار المساء» وحدها، في آخرها، تحت «من أذكار الليل»" },
+  "reviewed": { "by": "المنسّق", "date": "2026-10-14", "note": "الملحق 0048-add4 أ: راجعه حديثًا حديثًا، والكلمات من نصوصها، والتظليل صحيح؛ و6274 و65260 في «أذكار المساء» وحدها، في آخرها، تحت «من أذكار الليل». ثم نُقلا إلى «أذكار الليل» قائمةً مستقلة بطلب طلال (الملحق 0072-add279 §2)، وأقرّت ذلك المراجعة المستقلة للدفعة 1 (5 ديسمبر، review-1)" },
   "category": "301",
   "items": [
     { "id": "3008", "parts": ["morning", "evening"], "basis": { "morning": "وإذا أصبح قال ذلك أيضًا", "evening": "إذا أمسى قال" }, "segments": { "morning": [0, 1, 2], "evening": [0, 1] }, "compose": { "morning": [{ "segment": 0, "replace": [{ "from": "أمسينا وأمسى الملك لله", "toSegment": 2, "count": 1 }] }, { "segment": 1, "replace": [{ "from": "هذه الليلة", "to": "هذا اليوم", "count": 2 }, { "from": "بعدها", "to": "بعده", "count": 2 }] }] }, "composeLine": "morning" },
@@ -17,6 +17,6 @@
     { "id": "65260", "parts": ["night"], "basis": { "night": "كان لا ينام حتى يقرأ" }, "segments": { "night": [] }, "quran": [{ "s": 32 }, { "s": 67 }], "quranLinks": true, "read": "sleep", "widget": "الم تنزيل، وتبارك الذي بيده الملك" },
     { "id": "66086", "parts": ["evening"], "basis": { "evening": "من قال حين يمسي" }, "segments": { "evening": [0] } },
     { "id": "3006", "extra": true, "proposed": "0072-add279", "parts": ["morning", "evening"], "basis": { "morning": "قلها إذا أصبحت", "evening": "وإذا أمسيت" }, "segments": { "morning": [0], "evening": [0] } },
-    { "id": "5485", "extra": true, "proposed": "0072-add279", "parts": ["morning", "evening"], "basis": { "morning": "وحين يصبح", "evening": "حين يمسي" }, "segments": { "morning": [0, 1], "evening": [0, 1] } }
+    { "id": "5485", "extra": true, "proposed": "0072-add279", "parts": ["morning", "evening"], "basis": { "morning": "وحين يصبح", "evening": "حين يمسي" }, "segments": { "morning": [0], "evening": [0] } }
   ]
 }
