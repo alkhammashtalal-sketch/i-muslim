@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { workerRoutes } from './helpers/worker-data'
 import { openFolds } from './fold'
 import { TOOLS } from '../src/v2/daily/strings-tools'
 
@@ -11,6 +12,9 @@ import { TOOLS } from '../src/v2/daily/strings-tools'
 // SHOTS=dir saves both lists there.
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.use({ serviceWorkers: 'block' })
+// LOCAL_ROWS=1: the Worker's adhkar routes answered from the rows D1 is loaded from (e2e/helpers/worker-data.ts), for a
+// local vite with no Worker (add-on 0072-add279's run); a preview of next answers them itself.
+if (process.env.LOCAL_ROWS) test.beforeEach(({ page }) => workerRoutes(page))
 const SHOTS = process.env.SHOTS
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const at = async (page: Page, iso: string) => {
