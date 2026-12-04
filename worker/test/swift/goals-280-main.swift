@@ -5,7 +5,10 @@ import Foundation
 //   mark <userInfo.json>                                    → {goal, day} or null
 //   box <suite> <n>                                         → adds n marks to a defaults suite, then takes them
 //   topup <items.json> <pending.json> <count> <inbox.json> <nowMs> → the ids to add
-//   wanted <items.json> <inbox.json> <nowMs>                → the alarm ids wanted
+//   wanted <items.json> <inbox.json> <nowMs> <busy.json> [cap] → the alarm ids wanted (busy: the prayers' alarms, ms)
+//   snoozeid <uuid>                                         → the snoozed alarm's id after it
+//   sameday <items.json> <goal> <day>                       → the ids of that goal's reminders that day
+//   words <json|->                                          → the words decoded as the phone keeps them (or the fallback)
 //   alarmid <items.json>                                    → each item's alarm UUID or null
 
 func readJSON(_ path: String) -> Any { try! JSONSerialization.jsonObject(with: Data(contentsOf: URL(fileURLWithPath: path)), options: [.fragmentsAllowed]) }
@@ -35,7 +38,21 @@ case "topup":
 case "wanted":
     let items = decode([GoalActionsCore.Item].self, a[2])
     let inbox = decode([GoalActionsCore.Mark].self, a[3])
-    out(GoalActionsCore.wantedAlarms(items: items, inbox: inbox, now: Double(a[4])!).map(\.id))
+    let busy = decode([Double].self, a[5])
+    let cap = a.count > 6 ? Int(a[6])! : GoalActionsCore.alarmCap
+    out(GoalActionsCore.wantedAlarms(items: items, inbox: inbox, now: Double(a[4])!, busy: busy, cap: cap).map(\.id))
+case "snoozeid":
+    out(GoalActionsCore.snoozeAlarmID(after: UUID(uuidString: a[2])!)?.uuidString ?? "")
+case "sameday":
+    let items = decode([GoalActionsCore.Item].self, a[2])
+    out(GoalActionsCore.sameDay(items, as: GoalActionsCore.Mark(goal: a[3], day: a[4])).map(\.id))
+case "words":
+    let suite = "muslim.test.goals280.words.\(ProcessInfo.processInfo.processIdentifier)"
+    let d = UserDefaults(suiteName: suite)!
+    if a[2] != "-" { d.set(a[2].data(using: .utf8)!, forKey: GoalActionsCore.wordsKey) }
+    let w = GoalActionsCore.words(d)
+    d.removePersistentDomain(forName: suite)
+    out(["done": w.done, "snooze": w.snooze, "stop": w.stop, "alarmSnooze": w.alarmSnooze])
 case "alarmid":
     let items = decode([GoalActionsCore.Item].self, a[2])
     out(items.map { GoalActionsCore.alarmID($0)?.uuidString ?? "" })

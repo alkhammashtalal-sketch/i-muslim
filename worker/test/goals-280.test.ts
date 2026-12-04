@@ -1,5 +1,7 @@
-// Add-on 0072-add280: reminders of «أهدافي».
-//   - every kind of repeat (every day, every other day, chosen weekdays) and of span (no end, from–to, a number of days);
+// Add-on 0072-add280: reminders of «أهدافي», with Talal's 4 Dec 18:11 (several times a day, alarm or notification,
+// sound / vibration only / silent, a free alert name, a free goal, adhkar linked, own or both with one alert a moment).
+//   - every kind of repeat (every day, every other day, chosen weekdays) and of span (no end, from–to, a number of days),
+//     each with several times a day;
 //   - midnight crossing, a time-zone change and a clock change (DST);
 //   - 1.3.3's data read as it was (no reminder), and a reminder kept through a tick, a merge and «تم»;
 //   - a goal turned off or removed leaves no alert behind (the system's pending set, as the plugin keeps it);
@@ -44,7 +46,8 @@ afterAll(() => vi.unstubAllGlobals())
 const DAY = 86_400_000
 const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
 const ALL = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
-const rem = (p: Partial<GoalReminder> = {}): GoalReminder => ({ ...G.newReminder('2026-12-01', 0, '10:00'), ...p })
+/** A reminder; `time` (the first pass's one time) sets `times` to it alone. */
+const rem = ({ time, ...p }: Partial<GoalReminder> & { time?: string } = {}): GoalReminder => ({ ...G.newReminder('2026-12-01', 0, time ?? '10:00'), ...p })
 const goal = (id: string, r?: GoalReminder, extra: Partial<Goal> = {}): Goal => ({ id, title: `goal ${id}`, createdAt: '2026-12-01', doneDays: [], ...(r ? { reminder: r } : {}), ...extra })
 const plan = (goals: Goal[], now: string, tz = 'Asia/Riyadh', days = 14, linked = { morning: false, evening: false }) =>
   G.planGoalAlerts({ goals, now: new Date(now), timeZone: tz, days, label: 'أهدافي', linked })
@@ -148,7 +151,7 @@ describe('1.3.3’s data, and the reminder kept', () => {
     expect(mergeGoalMarks(same, [{ goal: 'zz', day: '2026-12-04' }, { goal: 'a', day: '4-12-2026' }])).toBe(same)
     expect(G.readReminder({ time: '25:00', start: '2026-12-01' })).toBeUndefined()
     expect(G.readReminder({ on: true, time: '07:30', start: '2026-12-01', repeat: 'x', sound: 'adhan', style: 'loud', span: { kind: 'range', from: '2026-12-09', to: '2026-12-01' }, slot: 99 })).toEqual({
-      on: true, time: '07:30', repeat: 'daily', weekdays: [], start: '2026-12-01', span: { kind: 'none' }, style: 'notification', sound: 'calm', message: '', slot: 0,
+      on: true, times: ['07:30'], repeat: 'daily', weekdays: [], start: '2026-12-01', span: { kind: 'none' }, style: 'notification', sound: 'calm', message: '', slot: 0,
     })
   })
   it('two goals with one slot (two phones before iCloud met): each still its own ids', () => {
@@ -310,7 +313,7 @@ describe('the morning and evening adhkar as goals', () => {
     const src = read('web/src/v2/daily/GoalReminderSheet.tsx')
     expect(src).toContain('loadAdhkarReminders')
     expect(src).toContain('applyAdhkarReminders')
-    expect(Object.keys(rem({ link: 'shari' })).sort()).toEqual(['link', 'message', 'on', 'repeat', 'slot', 'sound', 'span', 'start', 'style', 'time', 'weekdays'])
+    expect(Object.keys(rem({ link: 'shari' })).sort()).toEqual(['link', 'message', 'on', 'repeat', 'slot', 'sound', 'span', 'start', 'style', 'times', 'weekdays'])
   })
 })
 
@@ -325,7 +328,8 @@ describe('the words', () => {
       }
       expect(GOAL_ACTION_TEXT[l.code].done.length, l.code).toBeLessThanOrEqual(20)
     }
-    expect(goalActionWords('ar')).toEqual({ done: 'تم', channel: 'تذكيرات الأهداف', channelAlarm: 'منبّهات الأهداف', snooze: 'ذكّرني بعد ١٠ دقائق' })
+    expect(goalActionWords('ar')).toEqual({ done: 'تم', channel: 'تذكيرات الأهداف', channelAlarm: 'منبّهات الأهداف', snoozeAlarm: 'غفوة', snooze: 'ذكّرني بعد ١٠ دقائق' })
+    for (const l of LANG_REGISTRY) expect(GOAL_ACTION_TEXT[l.code].snoozeAlarm.length, l.code).toBeLessThanOrEqual(20)
   })
   it('the sheet’s words: the ten here, the others in their packs, every key, no exclamation, no Latin inside the Arabic', () => {
     const keys = Object.keys(GOAL_REMINDER_TEXT.ar)
@@ -351,6 +355,233 @@ describe('the words', () => {
   })
 })
 
+// ------------------------------------------------------------------------------------- Talal's 4 Dec 18:11 extension
+
+describe('several times a day for one goal (Talal 4 Dec 18:11)', () => {
+  const now = '2026-12-01T03:00:00Z' // 06:00 in Riyadh, a Tuesday
+  const at = (a: { at: number }[]) => a.map((x) => local(x.at, 'Asia/Riyadh'))
+  it('each time of each day, in time order, each with its own id; the morning adhkar at 10:00 and again at 11:00', () => {
+    const a = plan([goal('a', rem({ times: ['10:00', '11:00'] }))], now, 'Asia/Riyadh', 3)
+    expect(daysOf(a)).toEqual(['2026-12-01', '2026-12-01', '2026-12-02', '2026-12-02', '2026-12-03', '2026-12-03'])
+    expect(at(a)).toEqual(['10:00', '11:00', '10:00', '11:00', '10:00', '11:00'])
+    expect(new Set(a.map((x) => x.id)).size).toBe(6)
+    // the ids: the day's and slot's, then the time's place in the day
+    expect(a[1].id - a[0].id).toBe(1)
+    expect(a[0].id).toBe(G.goalAlertId({ y: 2026, m: 12, d: 1 }, 0, 0))
+  })
+  for (const [name, r, days] of [
+    ['every day', { repeat: 'daily' }, ['2026-12-01', '2026-12-02', '2026-12-03', '2026-12-04']],
+    ['every other day', { repeat: 'alternate', start: '2026-12-01' }, ['2026-12-01', '2026-12-03']],
+    ['chosen weekdays (Wednesday, Friday)', { repeat: 'weekdays', weekdays: [3, 5] }, ['2026-12-02', '2026-12-04']],
+    ['from–to', { span: { kind: 'range', from: '2026-12-02', to: '2026-12-03' } }, ['2026-12-02', '2026-12-03']],
+    ['a number of days', { start: '2026-11-30', span: { kind: 'days', n: 3 } }, ['2026-12-01', '2026-12-02']],
+  ] as const) {
+    it(`${name}: three times on each of its days`, () => {
+      const a = plan([goal('a', rem({ ...(r as Partial<GoalReminder>), times: ['07:00', '13:30', '21:15'] }))], now, 'Asia/Riyadh', 4)
+      expect([...new Set(daysOf(a))]).toEqual(days)
+      expect(a.length).toBe(days.length * 3)
+      for (const d of days) expect(at(a.filter((x) => x.day === d))).toEqual(['07:00', '13:30', '21:15'])
+    })
+  }
+  it('across midnight: 23:50 and 00:10 each belong to their own civil day; planned from 23:55', () => {
+    const a = plan([goal('a', rem({ times: ['00:10', '23:50'] }))], '2026-12-01T20:55:00Z', 'Asia/Riyadh', 2) // 23:55 Riyadh
+    expect(a.map((x) => [x.day, local(x.at, 'Asia/Riyadh')])).toEqual([
+      ['2026-12-02', '00:10'],
+      ['2026-12-02', '23:50'],
+    ])
+  })
+  it('a new time zone: every time keeps its hour on the phone’s clock, and its id', () => {
+    const g = [goal('a', rem({ times: ['06:30', '18:45'] }))]
+    const ry = plan(g, '2026-12-01T00:00:00Z', 'Asia/Riyadh', 1)
+    const ny = plan(g, '2026-12-01T00:00:00Z', 'America/New_York', 2).filter((x) => x.day === '2026-12-01')
+    expect(at(ry)).toEqual(['06:30', '18:45'])
+    expect(ny.map((x) => local(x.at, 'America/New_York'))).toEqual(['06:30', '18:45'])
+    expect(ny.map((x) => x.id)).toEqual(ry.map((x) => x.id))
+  })
+  it('the times are kept well-formed, once each, in order, at most six; «أضف وقتًا» an hour after the last', () => {
+    expect(G.readReminder({ on: true, times: ['11:00', '10:00', '11:00', '25:00', 'x'], start: '2026-12-01' })?.times).toEqual(['10:00', '11:00'])
+    expect(G.readReminder({ on: true, times: [], start: '2026-12-01' })).toBeUndefined()
+    expect(G.readReminder({ on: true, times: ['01:00', '02:00', '03:00', '04:00', '05:00', '06:00', '07:00', '08:00'], start: '2026-12-01' })?.times.length).toBe(G.MAX_TIMES)
+    expect(G.nextTime(['10:00'])).toBe('11:00')
+    expect(G.nextTime(['23:30'])).toBe('00:30')
+    expect(G.nextTime(['10:00', '11:00'])).toBe('12:00')
+    expect(G.nextTime(['01:00', '02:00', '03:00', '04:00', '05:00', '06:00'])).toBeUndefined()
+  })
+  it('a day done («تم» on one of its alerts) leaves none of its other times; the other days keep theirs', () => {
+    const a = plan([goal('a', rem({ times: ['10:00', '11:00'] }), { doneDays: ['2026-12-01'] })], now, 'Asia/Riyadh', 2)
+    expect(daysOf(a)).toEqual(['2026-12-02', '2026-12-02'])
+  })
+})
+
+describe('the upgrade: from 1.3.3 and from the first pass’s one time', () => {
+  it('the first pass’s stored goal (`time`) plans as before at its time, in the new ids, nothing lost', () => {
+    const s = new MemStorage()
+    const first = [{ id: 'gx', title: 'ورد', createdAt: '2026-12-01', doneDays: ['2026-11-30'], target: 40, reminder: { on: true, time: '21:00', repeat: 'weekdays', weekdays: [2, 4], start: '2026-12-01', span: { kind: 'days', n: 30 }, style: 'alarm', sound: 'vibrate', message: 'صفحة', slot: 5 } }]
+    s.setItem('muslim.goals.v1', JSON.stringify(first))
+    const goals = loadGoals(s)
+    expect(goals[0].doneDays).toEqual(['2026-11-30'])
+    const r = G.reminderOf(goals[0])!
+    expect(r).toMatchObject({ on: true, times: ['21:00'], repeat: 'weekdays', weekdays: [2, 4], span: { kind: 'days', n: 30 }, style: 'alarm', sound: 'vibrate', message: 'صفحة', slot: 5 })
+    const a = plan(goals, '2026-12-01T03:00:00Z', 'Asia/Riyadh', 7)
+    expect(daysOf(a)).toEqual(['2026-12-01', '2026-12-03'])
+    for (const x of a) {
+      expect(local(x.at, 'Asia/Riyadh')).toBe('21:00')
+      expect(x.id).toBeGreaterThanOrEqual(G.GOAL_ID_BASE)
+      expect(x.title).toBe('صفحة')
+    }
+    // the first pass's pending ids are still the goals' range, so a plan's cancel takes them; the test alarm is not
+    expect(G.isGoalAlertId(G.LEGACY_ID_BASE + 20_000 * 64 + 5)).toBe(true)
+    expect(G.isGoalAlertId(2_000_000_284)).toBe(false)
+  })
+  it('a 1.3.3 store with an adhkar-less goal and no reminder: unchanged, nothing planned, written back as it was', () => {
+    const s = new MemStorage()
+    const old = JSON.stringify([{ id: 'g1', title: 'قيام الليل', createdAt: '2026-10-01', doneDays: ['2026-10-02'] }])
+    s.setItem('muslim.goals.v1', old)
+    const goals = loadGoals(s)
+    expect(plan(goals, '2026-12-01T03:00:00Z')).toEqual([])
+    saveGoals(goals, s)
+    expect(s.getItem('muslim.goals.v1')).toBe(old)
+  })
+  it('the new ids stay apart from the prayers’ and «جرّب الأذان الآن»’s, within Android’s 32 bits, to the year 2100', () => {
+    const last = G.goalAlertId({ y: 2100, m: 12, d: 31 }, G.GOAL_SLOTS - 1, G.TIME_IDS - 1)
+    expect(last).toBeLessThan(G.GOAL_ID_END)
+    expect(G.GOAL_ID_END).toBeLessThan(2_000_000_284)
+    expect(G.goalAlertId({ y: 2026, m: 1, d: 1 }, 0, 0)).toBeGreaterThanOrEqual(G.GOAL_ID_BASE)
+    // never the same id for two (slot, time) pairs of a day
+    const ids = new Set<number>()
+    for (let slot = 0; slot < G.GOAL_SLOTS; slot++) for (let k = 0; k < G.TIME_IDS; k++) ids.add(G.goalAlertId({ y: 2026, m: 12, d: 1 }, slot, k))
+    expect(ids.size).toBe(G.GOAL_SLOTS * G.TIME_IDS)
+  })
+})
+
+describe('the adhkar: linked, own times, or both, one alert a moment', () => {
+  const morning = (r: GoalReminder) => goal('m', r, { adhkar: 'morning', title: 'أذكار الصباح' })
+  const settings = { bells: [], ward: false, adhkar: { morning: true, evening: false, morningMin: 15, eveningMin: 15 } }
+  const settingsPlan = () => planAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: ctx().adhkarTexts, ...settings })
+  it('«الاثنان»: a time of one’s own within half an hour of the settings’ reminder is left to it; the others ring', () => {
+    const legal = settingsPlan().filter((a) => a.kind === 'adhkarMorning')
+    const first = legal[0]
+    // one own time 10 minutes after the settings' one, one at 10:00 (hours later)
+    const near = local(first.at + 10 * 60_000, 'Asia/Riyadh')
+    const g = morning(rem({ link: 'both', times: [near, '10:00'].sort() }))
+    const a = G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
+    expect(a.map((x) => local(x.at, 'Asia/Riyadh'))).toEqual(['10:00', '10:00', '10:00'])
+    for (const x of a) for (const l of legal) expect(Math.abs(x.at - l.at)).toBeGreaterThanOrEqual(G.FOLD_MS)
+    // with the settings' reminder off, «الاثنان» is the own times alone
+    const b = G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: false, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
+    expect(b.length).toBe(6)
+    // «الاثنان» is not a conflict to ask about
+    expect(G.goalConflicts([g], { morning: true, evening: false })).toEqual([])
+    expect(G.reminderOf(G.keepLinked(morning(rem({ link: 'own' })), 'both'))?.link).toBe('both')
+  })
+  it('through the system: settings’ reminder and «الاثنان» together → never two alerts of the morning adhkar within half an hour', async () => {
+    const legal = settingsPlan().filter((a) => a.kind === 'adhkarMorning')
+    const times = [-20, -5, 0, 5, 25, 31, 120].map((m) => local(legal[1].at + m * 60_000, 'Asia/Riyadh'))
+    const g = morning(rem({ link: 'both', times: [...new Set(times)].sort().slice(0, G.MAX_TIMES) }))
+    const goals = G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
+    const { state, api } = fakeSystem()
+    await reschedule(api, settings, ctx(), NOW, undefined, { alerts: goals })
+    const morningAlerts = state.pending.filter((p) => p.extra.kind === 'adhkarMorning' || p.extra.goal === 'm').map((p) => p.at).sort((x, y) => x - y)
+    expect(morningAlerts.length).toBeGreaterThan(legal.filter((x) => x.at <= NOW.getTime() + 3 * DAY).length)
+    for (let i = 1; i < morningAlerts.length; i++) expect(morningAlerts[i] - morningAlerts[i - 1], new Date(morningAlerts[i]).toISOString()).toBeGreaterThanOrEqual(G.FOLD_MS - 60_000)
+  })
+  it('the settings’ own adhkar reminder is planned exactly as before, whatever the goal (Talal: «خليها زي ما هي»)', () => {
+    const base = settingsPlan()
+    const g = morning(rem({ link: 'both', times: ['10:00'] }))
+    const b = budgetPlan(base, G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false } }), NOW.getTime())
+    expect(b.base.filter((a) => a.kind === 'adhkarMorning')).toEqual(base.filter((a) => a.kind === 'adhkarMorning'))
+  })
+  it('the sheet says the rule in one line, in every language', () => {
+    for (const l of LANG_REGISTRY.filter((x) => x.strings === 'inline')) expect(GOAL_REMINDER_TEXT[l.code as 'ar'].bothNote.length, l.code).toBeGreaterThan(20)
+    expect(GOAL_REMINDER_TEXT.ar.bothNote).toContain('نصف ساعة')
+    expect(read('web/src/v2/daily/GoalReminderSheet.tsx')).toContain('{t.bothNote}')
+  })
+})
+
+describe('alarm or notification, sound / vibration only / silent, the alert’s name', () => {
+  const [a] = plan([goal('a', rem({ style: 'alarm', sound: 'calm', message: 'قم للورد' }))], NOW.toISOString(), 'Asia/Riyadh', 1)
+  it('the alert’s name is the person’s words, the goal’s name when empty', () => {
+    expect(a.title).toBe('قم للورد')
+    expect(plan([goal('a', rem({ message: '   ' }))], NOW.toISOString(), 'Asia/Riyadh', 1)[0].title).toBe('goal a')
+  })
+  it('the iPhone: silent has no sound and does not light the screen; vibration only is the silent file; an alarm AlarmKit holds leaves a quiet notification beside it', () => {
+    const silent = toGoalNotification({ ...a, style: 'notification', sound: 'silent' }, false, 'ios')
+    expect(silent).not.toHaveProperty('sound')
+    expect(silent.interruptionLevel).toBe('passive')
+    expect(toGoalNotification({ ...a, style: 'notification', sound: 'vibrate' }, false, 'ios').sound).toBe('muslim-silence.caf')
+    const held = toGoalNotification(a, false, 'ios', true)
+    expect(held).not.toHaveProperty('sound')
+    expect(held).toMatchObject({ interruptionLevel: 'passive', actionTypeId: GOAL_CATEGORY, extra: { kind: 'goal', goal: 'a', alarm: true } })
+    // not held (before iOS 26, not allowed, the limit, or the minute of a prayer's alarm): Time Sensitive with its sound
+    expect(toGoalNotification(a, false, 'ios')).toMatchObject({ interruptionLevel: 'timeSensitive', sound: 'muslim-calm.caf' })
+  })
+  it('the goals’ alarms are set after the prayers’ alarms, from the same plan, and the notifications follow what AlarmKit holds', async () => {
+    const { state, api } = fakeSystem()
+    const order: string[] = []
+    const goals = plan([goal('a', rem({ style: 'alarm', times: ['10:00', '11:00'] })), goal('b', rem({ slot: 1, times: ['12:00'] }))], NOW.toISOString(), 'Asia/Riyadh', 3)
+    const held = new Set(goals.filter((g) => g.goal === 'a' && g.day === '2026-12-01').map((g) => g.id))
+    let asked: number[] = []
+    await reschedule(api, { bells: ALL, ward: false }, ctx(), NOW, async () => void order.push('prayers'), {
+      alerts: goals,
+      alarms: async (w) => {
+        order.push('goals')
+        asked = w.map((x) => x.id)
+        return held
+      },
+    })
+    expect(order).toEqual(['prayers', 'goals'])
+    expect(asked).toEqual(goals.filter((g) => g.style === 'alarm').map((g) => g.id))
+    expect(state.pending.length).toBeLessThanOrEqual(64)
+    for (const p of state.pending.filter((x) => x.extra.goal === 'a')) expect(!!p.extra.alarm).toBe(held.has(p.id))
+  })
+  it('turned off or removed: the goals’ alarms are asked for nothing (AlarmKit’s are taken away), also without the notifications’ permission', async () => {
+    const { api } = fakeSystem()
+    const calls: number[][] = []
+    const alarms = async (w: { id: number }[]) => (calls.push(w.map((x) => x.id)), new Set<number>())
+    await reschedule(api, { bells: [], ward: false }, ctx(), NOW, undefined, { alerts: plan([goal('a', rem({ style: 'alarm', on: false }))], NOW.toISOString()), alarms })
+    const denied = { ...api, checkPermissions: async () => ({ display: 'denied' }) } as unknown as NotifyApi
+    await reschedule(denied, { bells: [], ward: false }, ctx(), NOW, undefined, { alerts: plan([goal('a', rem({ style: 'alarm' }))], NOW.toISOString(), 'Asia/Riyadh', 2), alarms })
+    expect(calls[0]).toEqual([])
+    expect(calls[1].length).toBe(2)
+  })
+  it('the sounds in the sheet: four, «استمع» for the two that make a sound; Android has a channel for each', () => {
+    expect(G.GOAL_SOUNDS).toEqual(['calm', 'system', 'vibrate', 'silent'])
+    const java = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/goals/GoalStore.java')
+    expect(java).toContain('{"calm", "system", "vibrate", "silent"}')
+    expect(java).toContain('c.setBypassDnd(true)')
+    expect(read('web/src/v2/daily/GoalReminderSheet.tsx')).toContain("s === 'vibrate' || s === 'silent' ? {} : { listen")
+  })
+  it('Android: the nearest reminders only (under the system’s 500 alarms an app), «تم» takes the day’s others away', () => {
+    expect(read('web/src/native/goal-device.ts')).toContain('all.slice(0, ANDROID_GOAL_ALARMS)')
+    const java = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/goals/GoalReceiver.java')
+    expect(java).toContain('GoalStore.cancelDay(ctx, goal, day)')
+    expect(read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/goals/GoalStore.java')).toContain('catch (SecurityException | IllegalStateException e)')
+  })
+})
+
+describe('one scheduler for the alarms: the prayers’ renewal sets the goals’ after its own', () => {
+  const adhan = read('web/ios/App/App/AdhanAlarm.swift')
+  const goals = read('web/ios/App/App/GoalReminders.swift')
+  it('AdhanAlarmScheduler.renew: the adhan’s alarms, a retry without the goals’ at the limit, then the goals’', () => {
+    const body = adhan.slice(adhan.indexOf('static func renew(now: Date = Date(), sync: Bool = false)'))
+    const i = body.indexOf('var r = await renewNow(now: now)')
+    const j = body.indexOf('if r.limit && GoalAlarmScheduler.cancelAll() { r = await renewNow(now: now) }')
+    const k = body.indexOf('r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit)')
+    expect(i).toBeGreaterThan(0)
+    expect(j).toBeGreaterThan(i)
+    expect(k).toBeGreaterThan(j)
+    // the background refresh: the Fajr alarm's limit takes the goals' away too
+    expect(read('web/ios/App/App/MuslimBackground.swift')).toContain('if await FajrAlarmScheduler.renew().limit, GoalAlarmScheduler.cancelAll() { await FajrAlarmScheduler.renew() }')
+  })
+  it('the goals have no renewal queue of their own: their renew goes through the prayers’', () => {
+    expect(goals).toContain('await AdhanAlarmScheduler.renew(now: now).goals')
+    expect(goals).not.toMatch(/private static var tail/)
+    // a goal's alarm offers «غفوة» (its own intent), not a second scheduler
+    expect(goals).toContain('secondaryButton: snooze, secondaryButtonBehavior: .custom')
+    expect(goals).toContain('struct GoalAlarmSnoozeIntent: LiveActivityIntent')
+  })
+})
+
 // ------------------------------------------------------------------------------------------------- the native sides
 
 describe('the native wiring', () => {
@@ -361,9 +592,10 @@ describe('the native wiring', () => {
     expect(pa).toContain('GoalActions.categories()')
     expect(pa.indexOf('GoalActions.handles(action)')).toBeLessThan(pa.indexOf('guard action == PrayerActionsCore.prayedAction'))
     const bg = read('web/ios/App/App/MuslimBackground.swift')
-    expect(bg.indexOf('FajrAlarmScheduler.renew()')).toBeLessThan(bg.indexOf('GoalAlarmScheduler.renew()'))
-    expect(bg.indexOf('AdhanAlarmScheduler.renew()')).toBeLessThan(bg.indexOf('GoalAlarmScheduler.renew()'))
-    expect(bg).toContain('GoalActions.topUp()')
+    // the Fajr alarm first, then the adhan's renewal (which sets the goals' after the adhan's), then the top-up
+    expect(bg.indexOf('FajrAlarmScheduler.renew()')).toBeLessThan(bg.indexOf('AdhanAlarmScheduler.renew(sync: sync)'))
+    expect(bg.indexOf('AdhanAlarmScheduler.renew(sync: sync)')).toBeLessThan(bg.indexOf('GoalActions.topUp()'))
+    expect(bg).not.toContain('GoalAlarmScheduler.renew()')
     expect(read('web/ios/App/App/AppViewController.swift')).toContain('registerPluginInstance(GoalRemindersPlugin())')
     expect(read('web/src/native/notify.ts')).toContain("GOAL_CATEGORY = 'muslim-goal'")
     expect(read('web/ios/App/App/GoalActionsCore.swift')).toContain('static let category = "muslim-goal"')
@@ -443,16 +675,45 @@ describe.skipIf(!swiftc)('GoalActionsCore.swift, as the iPhone runs it', () => {
   })
   it('the alarms wanted: within the horizon, not done; each its own id apart from the Fajr alarm’s and the adhan’s', () => {
     const now = NOW.getTime()
-    const wanted = run('wanted', put(items), put([{ goal: items[0].goal, day: items[0].day }]), now) as number[]
+    const wanted = run('wanted', put(items), put([{ goal: items[0].goal, day: items[0].day }]), now, put([])) as number[]
     expect(wanted).not.toContain(items[0].id)
     for (const id of wanted) expect(items.find((x) => x.id === id)!.at).toBeLessThanOrEqual(now + GOAL_DAYS * DAY)
     const uuids = run('alarmid', put(items)) as string[]
     expect(new Set(uuids).size).toBe(items.length)
     for (const u of uuids) {
-      expect(u).toMatch(/^4D55534C-474F-414C-8A52-\d{12}$/)
+      expect(u).toMatch(/^4D55534C-474F-414C-8A53-\d{12}$/)
       expect(u.startsWith('4D55534C-494D-4641-8A52-')).toBe(false)
     }
     const slot0 = items.find((x) => x.goal === 'g00' && x.day === '2026-12-05')!
-    expect(uuids[items.indexOf(slot0)]).toBe('4D55534C-474F-414C-8A52-202612050000')
+    expect(uuids[items.indexOf(slot0)]).toBe('4D55534C-474F-414C-8A53-202612050000')
+  })
+  it('several times: each its own alarm id (slot, then the time’s place); the first pass’s ids are not alarms', () => {
+    const two = plan([goal('m', rem({ slot: 3, times: ['10:00', '11:00'] }))], NOW.toISOString(), 'Asia/Riyadh', 1).map(({ id, at, title, body, goal: g, day, style, sound }) => ({ id, at, title, body, goal: g, day, style, sound }))
+    expect(run('alarmid', put(two))).toEqual(['4D55534C-474F-414C-8A53-202612010300', '4D55534C-474F-414C-8A53-202612010301'])
+    expect(run('alarmid', put([{ ...two[0], id: G.LEGACY_ID_BASE + 3 }]))).toEqual([''])
+    expect(run('snoozeid', '4D55534C-474F-414C-8A53-202612010301')).toBe('4D55534C-474F-414C-8A54-202612010301')
+    expect(run('sameday', put(two), 'm', '2026-12-01')).toEqual(two.map((x) => x.id))
+  })
+  it('goal alarms never displace or meet a prayer’s: none within two minutes of one, one a minute, at most the cap', () => {
+    const now = NOW.getTime()
+    const near = items.filter((x) => x.at > now + 1000 && x.at <= now + GOAL_DAYS * DAY)
+    const all = run('wanted', put(items), put([]), now, put([])) as number[]
+    expect(all).toEqual(near.map((x) => x.id))
+    // a prayer's alarm at the first's minute (and one 90 s after the second): those two are left to notifications
+    const busy = [near[0].at + 30_000, near[1].at + 90_000]
+    const kept = run('wanted', put(items), put([]), now, put(busy)) as number[]
+    expect(kept).not.toContain(near[0].id)
+    expect(kept).not.toContain(near[1].id)
+    expect(kept.length).toBe(near.length - 2)
+    // two goals in one minute: one alarm, the other a notification
+    const same = [{ ...near[0] }, { ...near[0], id: near[0].id + 8, goal: 'other', at: near[0].at + 20_000 }]
+    expect(run('wanted', put(same), put([]), now, put([]))).toEqual([near[0].id])
+    expect((run('wanted', put(items), put([]), now, put([]), 3) as number[]).length).toBe(3)
+  })
+  it('the words: the snooze button kept with the others, the Arabic until the page has told its language', () => {
+    expect(run('words', '-')).toEqual({ done: 'تم', snooze: 'ذكّرني بعد ١٠ دقائق', stop: 'إيقاف', alarmSnooze: 'غفوة' })
+    // what the first pass kept (no snooze word): read, with the Arabic snooze
+    expect(run('words', JSON.stringify({ done: 'Done', snooze: 'Remind me in 10 minutes', stop: 'Stop' })).alarmSnooze).toBe('غفوة')
+    expect(run('words', JSON.stringify({ done: 'Done', snooze: 'Remind me in 10 minutes', stop: 'Stop', snoozeAlarm: 'Snooze' })).alarmSnooze).toBe('Snooze')
   })
 })
