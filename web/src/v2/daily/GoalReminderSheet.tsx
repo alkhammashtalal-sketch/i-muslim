@@ -52,7 +52,8 @@ export function reminderSummary(r: GoalReminder, lang: Lang): string {
   const t = GOAL_REMINDER_TEXT[lang]
   const order = Array.from({ length: 7 }, (_, i) => (firstDay(lang) + i) % 7)
   const repeat = r.repeat === 'weekdays' ? order.filter((d) => r.weekdays.includes(d)).map((d) => weekdayName(d, lang)).join(listSep(lang)) : t[REPEAT_KEYS[r.repeat]]
-  return fill(t.summary, { t: r.times.map((x) => timeText(x, lang)).join(listSep(lang)), r: repeat })
+  // the times apart from the days by a middle dot, so «٦:٣٠ ص · ٩:٠٠ م، أحد، اثنين» reads as two lists
+  return fill(t.summary, { t: r.times.map((x) => timeText(x, lang)).join(' · '), r: repeat })
 }
 
 /** The bell beside a goal's name: opens its reminder; drawn full while the reminder is on. */

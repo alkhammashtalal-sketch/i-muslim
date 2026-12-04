@@ -142,7 +142,7 @@ export function Goals() {
                   </span>
                 </span>
                 {remindersHere() && !editingNow && (
-                  <Suspense fallback={<span className="dt-goal-bell" aria-hidden="true" />}>
+                  <Suspense fallback={<span aria-hidden="true" style={{ width: 44, height: 44, flex: "none" }} />}>
                     <GoalBell goal={g} onOpen={() => setRemindFor(g.id)} />
                   </Suspense>
                 )}
