@@ -1,0 +1,98 @@
+/* A goal's reminder (add-on 0072-add280; GoalReminderSheet.tsx): the settings' own controls (.row, .switch, .segmented,
+ * SoundRows) in a sheet. The segmented choices may wrap at the iPhone's narrow width and its largest text, each label
+ * in the middle of its frame (CLAUDE.md §8); the fields keep a 44 px target. */
+.gr {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-bottom: 8px;
+}
+.gr .v2-set-hint {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.gr-seg .segmented {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+}
+.gr-seg .segmented button {
+  flex: 1 1 auto;
+  line-height: 1.35;
+  padding-block: 6px;
+}
+.gr-field {
+  min-height: 44px;
+  min-width: 7.5rem;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+}
+.gr-num {
+  min-width: 5rem;
+  width: 6rem;
+  text-align: center;
+}
+.gr-field:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.gr-days {
+  margin-top: 0;
+}
+.gr-days .dt-chip {
+  justify-content: center;
+  min-width: 52px;
+}
+.gr-message input {
+  min-height: 48px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--field);
+  color: var(--text);
+  padding: 0 14px;
+  font-size: 1rem;
+}
+.gr-exact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+.gr-privacy {
+  margin-top: 6px;
+}
+.gr-ask {
+  margin: 4px 0 16px;
+  line-height: 1.7;
+}
+.gr-ask-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+/* The goal's bell, beside its name, and the reminder's time under it. */
+.dt-goal-bell {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  margin-inline-end: -6px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+.dt-goal-bell.is-on {
+  color: var(--primary);
+}
+.dt-goal-when {
+  display: block;
+  margin-top: 2px;
+}

@@ -74,8 +74,12 @@ enum MuslimBackground {
         if #available(iOS 26.0, *) {
             await FajrAlarmScheduler.renew()
             await AdhanAlarmScheduler.renew()
+            // The goals' alarms after the Fajr alarm's and the adhan's (add-on 0072-add280 §4: the prayers first).
+            await GoalAlarmScheduler.renew()
         }
         #endif
+        // The goals' reminders of the days ahead into the room the 64 leave, never in a prayer's place (add280 §4).
+        await GoalActions.topUp()
         if #available(iOS 16.2, *) { await PrayerCountdownRunner.endPast() }
         schedule()
     }
@@ -95,6 +99,8 @@ enum MuslimBackground {
             needed = true
         }
         if FajrAlarmConfig.load().on { needed = true }
+        // The goals' reminders kept for the days ahead (add-on 0072-add280 §4).
+        if !GoalActionsCore.items(.standard).isEmpty || !GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey).isEmpty { needed = true }
         guard needed else { return }
         let r = BGAppRefreshTaskRequest(identifier: refreshID)
         r.earliestBeginDate = max(Date().addingTimeInterval(60), earliest ?? Date().addingTimeInterval(12 * 3600))

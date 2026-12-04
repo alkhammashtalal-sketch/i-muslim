@@ -15,12 +15,12 @@ import type { LocalNotificationsPlugin } from '@capacitor/local-notifications'
 import type { Place } from '../daily/location'
 import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
 import { planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
-import { interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
+import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
 import { anyExtraOn, isReminderKind, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
-import { entrySound, type Caps } from './adhan-sound'
+import { entrySound, SILENCE_IOS, type Caps } from './adhan-sound'
 import { DAY_SLOTS, isIqamaKind } from './bells'
 import { PUSH_TEXT } from '../daily/notify-text'
 import { timeOf } from '../v2/daily/format'
@@ -28,6 +28,8 @@ import type { Lang } from '../../../shared/api'
 import { anyOccasionOn, type OccasionPrefs } from './occasions'
 import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
+import type { GoalAlert } from '../daily/goal-reminders'
+import { budgetPlan } from './goal-budget'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'>
 /** The bells, the portion reminder, (add-on 0072-add18 §2) the morning and evening adhkar reminders, (add-on
@@ -147,35 +149,72 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
   ...prayerEntry(a, platform, lang, tz),
 })
 
+/** The category of a goal's reminder on the iPhone (add-on 0072-add280 §3): «تم» and «ذكّرني بعد ١٠ دقائق», handled by
+ *  the app's own code with the app closed (web/ios/App/App/GoalReminders.swift), on the Apple Watch too, as the prayers'
+ *  buttons are (add278). */
+export const GOAL_CATEGORY = 'muslim-goal'
+
+/** A goal's reminder as the plugin's notification (the iPhone; Android rings them through its own receiver,
+ *  GoalReceiver.java): the person's words, «أهدافي» under them, the chosen sound (the calm tone, the phone's, or none:
+ *  the silent file, so the phone vibrates as its settings say), «تم» and «ذكّرني» under it, and for «منبّه» where AlarmKit
+ *  is not there (before iOS 26, or not allowed) the Time Sensitive level (the app carries its entitlement). */
+export const toGoalNotification = (a: GoalAlert, exact: boolean, platform?: AlertContext['platform']) => {
+  const ios = platform === 'ios'
+  const sound = !platform || platform === 'web' ? {} : a.sound === 'calm' ? (ios ? { sound: CALM_TONE.ios } : {}) : a.sound === 'vibrate' ? (ios ? { sound: SILENCE_IOS } : {}) : ios ? { sound: 'default' } : {}
+  return {
+    id: a.id,
+    title: a.title,
+    body: a.body,
+    schedule: { at: new Date(a.at), allowWhileIdle: true },
+    isExactNotification: exact,
+    extra: { url: a.url, kind: 'goal', goal: a.goal, day: a.day },
+    ...(platform === 'android' ? ANDROID_ICON : {}),
+    ...sound,
+    ...(ios ? { actionTypeId: GOAL_CATEGORY } : {}),
+    ...(ios && a.style === 'alarm' ? { interruptionLevel: 'timeSensitive' as const } : {}),
+  }
+}
+
+/** The goals' side of a plan on the iPhone (add-on 0072-add280): their alerts of the days ahead (daily/goal-reminders.ts
+ *  planGoalAlerts, those AlarmKit rings left out). Android rings them through its own receiver, outside this plan
+ *  (goal-device.ts): it has no 64 to share. */
+export type GoalSide = { alerts: GoalAlert[] }
+
 /**
- * Put the system's pending alerts in line with the choice: nothing when everything is off, when no place is set, or
- * when the permission is not granted; otherwise the next 64 at most. Returns how many are pending now.
+ * Put the system's pending alerts in line with the choice: nothing when everything is off, or when the permission is
+ * not granted; the settings' alerts only with a place; otherwise the next 64 at most, the goals' reminders in the one
+ * budget with them (goal-budget.ts). Returns how many are pending now.
  */
-export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertContext, now = new Date(), onPlan?: (plan: PlannedAlert[]) => Promise<unknown>): Promise<number> {
-  if (!anyOn(prefs) || !ctx.place || (await api.checkPermissions()).display !== 'granted') {
+export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertContext, now = new Date(), onPlan?: (plan: PlannedAlert[]) => Promise<unknown>, goals?: GoalSide): Promise<number> {
+  const goalAlerts = goals?.alerts ?? []
+  const settingsOn = anyOn(prefs) && !!ctx.place
+  if ((!settingsOn && !goalAlerts.length) || (await api.checkPermissions()).display !== 'granted') {
     await cancelAll(api)
     await onPlan?.([])
     return 0
   }
-  const plan = planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now })
+  const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now }) : []
+  // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
+  const { base, goals: chosen } = budgetPlan(plan, goalAlerts, now.getTime())
   const exact = await exactAllowed(api, ctx.platform)
   await cancelAll(api)
-  const shown = plan.filter((a) => !alarmRings(a, ctx))
-  if (shown.length) await api.schedule({ notifications: shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)) })
+  const shown = base.filter((a) => !alarmRings(a, ctx))
+  const notifications = [...shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)), ...chosen.map((a) => toGoalNotification(a, exact, ctx.platform))]
+  if (notifications.length) await api.schedule({ notifications })
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
   await onPlan?.(plan)
-  return shown.length
+  return shown.length + chosen.length
 }
 
 /**
  * The user's tap on a bell or on the reminder switch: ask for the permission when something is being turned on,
  * then reschedule. `save` keeps the new choice on the device once it holds.
  */
-export async function applyLocal(api: NotifyApi, next: AlertPrefs, ctx: AlertContext, save: (p: AlertPrefs) => void): Promise<ApplyResult> {
+export async function applyLocal(api: NotifyApi, next: AlertPrefs, ctx: AlertContext, save: (p: AlertPrefs) => void, goals?: GoalSide): Promise<ApplyResult> {
   try {
     if (!anyOn(next)) {
       save(next)
-      await reschedule(api, next, ctx)
+      await reschedule(api, next, ctx, undefined, undefined, goals)
       return 'ok'
     }
     if (!ctx.place) return 'no_place'
@@ -183,7 +222,7 @@ export async function applyLocal(api: NotifyApi, next: AlertPrefs, ctx: AlertCon
     if (perm !== 'granted' && perm !== 'denied') perm = (await api.requestPermissions()).display
     if (perm !== 'granted') return 'denied'
     save(next)
-    await reschedule(api, next, ctx)
+    await reschedule(api, next, ctx, undefined, undefined, goals)
     return 'ok'
   } catch {
     return 'error'
