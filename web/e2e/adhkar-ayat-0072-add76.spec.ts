@@ -76,7 +76,7 @@ async function api(page: Page) {
   })
   await page.route(/\/api\/(explain|mukhtasar|reviewed|asbab|qf)/, (r) => r.fulfill({ status: 404, json: {} }))
 }
-const open = async (page: Page, part: 'morning' | 'evening') => {
+const open = async (page: Page, part: 'morning' | 'evening' | 'night') => {
   await page.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), RIYADH)
   await api(page)
   await page.goto(`/today/adhkar?lang=ar&part=${part}`)
@@ -115,7 +115,8 @@ const wordPoint = (page: Page, box: string, s: number, a: number, k: number) =>
 test('every ayah in the two lists\' boxes is the source\'s (أ) letter for letter', async ({ page }) => {
   for (const [part, box, ranges] of [
     ['morning', '6082', [[112, 4], [113, 5], [114, 6]]],
-    ['evening', '6274', [[2, 285, 286]]],
+    // add-on 0072-add279 §2: the end of al-Baqarah in «أذكار الليل»
+    ['night', '6274', [[2, 285, 286]]],
   ] as const) {
     await open(page, part)
     await expect(page.getByTestId(`box-${box}`).locator('.ayah').first()).toBeVisible()
@@ -179,8 +180,8 @@ test('the two levels in the adhkar: a tap opens the reader\'s ayah sheet; a word
   await expect(page.getByTestId('box-6082')).toBeVisible()
 })
 
-test('the end of al-Baqara in the evening: the long press on a word opens its sheet at once; a tap stays a tap', async ({ page }) => {
-  await open(page, 'evening')
+test('the end of al-Baqara in the night list: the long press on a word opens its sheet at once; a tap stays a tap', async ({ page }) => {
+  await open(page, 'night')
   const a = ayahIn(page, '6274', 2, 286)
   await a.evaluate((el) => el.scrollIntoView({ block: 'center' }))
   const p = (await wordPoint(page, '6274', 2, 286, 2))!
@@ -236,7 +237,7 @@ test('«أذكار المواقف»: the same box; a swipe in its sheet turns th
 })
 
 test('the keyboard: Enter on an ayah\'s marker opens its sheet, after a long press as before it', async ({ page }) => {
-  await open(page, 'evening')
+  await open(page, 'night')
   const a = ayahIn(page, '6274', 2, 286)
   await a.evaluate((el) => el.scrollIntoView({ block: 'center' }))
   const p = (await wordPoint(page, '6274', 2, 286, 1))!

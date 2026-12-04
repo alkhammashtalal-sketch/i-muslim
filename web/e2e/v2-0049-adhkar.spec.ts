@@ -20,7 +20,7 @@ test.use({ serviceWorkers: 'block' })
 test.beforeEach(({ page }) => workerRoutes(page))
 const SHOTS = process.env.SHOTS
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
-const open = async (page: Page, lang: string, part: 'morning' | 'evening') => {
+const open = async (page: Page, lang: string, part: 'morning' | 'evening' | 'night') => {
   await page.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), RIYADH)
   await page.goto(`/today/adhkar?lang=${lang}&part=${part}`)
   await expect(page.locator('.tool-card').first()).toBeVisible()
@@ -119,7 +119,7 @@ test('the morning list in Arabic: the line, the box, the hadith; 3008 its mornin
   await shoot(page, 'morning-ar.png')
 })
 
-test('the evening list in Arabic: 3008\'s two segments joined, 5490\'s first saying alone, the night\'s at the end', async ({ page }) => {
+test('the evening list in Arabic: 3008\'s two segments joined, 5490\'s first saying alone, the night\'s in a list of their own', async ({ page }) => {
   await open(page, 'ar', 'evening')
   await boxesAreTheMarks(page)
   const b3008 = (await page.getByTestId('box-3008').textContent())!
@@ -136,17 +136,25 @@ test('the evening list in Arabic: 3008\'s two segments joined, 5490\'s first say
   await expect(w5490).toHaveAttribute('href', 'https://sunnah.com/tirmidhi:3391')
   await expect(page.locator('.dhikr-wording')).toHaveCount(1)
   await expect(page.locator('[data-hadith="5490"] .tool-text mark')).toHaveCount(2)
-  // The night's: 6274 the last two ayat of al-Baqarah from the Mushaf; 65260 two buttons to the reader.
+  // add-on 0072-add279 §2: the night's are «أذكار الليل», not the evening's end
+  await expect(page.locator('[data-hadith="6274"], [data-hadith="65260"]')).toHaveCount(0)
+  await expect(page.getByTestId('night-adhkar')).toHaveCount(0)
+  // No card of the list without its box.
+  expect(await page.locator('main .tool-card:not(:has(.dhikr-box))').count()).toBe(0)
+  await expect(page.locator('[data-hadith="66086"] .dhikr-intro')).toHaveText('تقول في المساء ثلاث مرات:')
+  await shoot(page, 'evening-ar.png')
+})
+
+test('the night list in Arabic (add-on 0072-add279 §2): 6274 the last two ayat of al-Baqarah from the Mushaf, 65260 two buttons to the reader', async ({ page }) => {
+  await open(page, 'ar', 'night')
+  await expect(page.locator('.tool-chip[aria-pressed="true"]')).toHaveText(TOOLS.ar.cat.night)
   await expect(page.locator('[data-hadith="6274"] .dhikr-intro')).toHaveText('تقرأ في الليل:')
   await quranIsTheMushaf(page, '6274', [{ s: 2, from: 285, to: 286 }])
   await expect(page.locator('[data-hadith="65260"] .dhikr-intro')).toHaveText('تقرأ قبل أن تنام:')
   await expect(page.getByTestId('sura-32')).toHaveText('سورة السجدة')
   await expect(page.getByTestId('sura-67')).toHaveText('سورة الملك')
-  // No card of the list without its box.
-  expect(await page.locator('main .tool-card:not(:has(.dhikr-box))').count()).toBe(0)
-  await expect(page.locator('[data-hadith="66086"] .dhikr-intro')).toHaveText('تقول في المساء ثلاث مرات:')
-  await expect(page.getByTestId('night-adhkar')).toHaveText(TOOLS.ar.nightAdhkar)
-  await shoot(page, 'evening-ar.png')
+  expect(await page.locator('main .tool-card').count()).toBe(2)
+  await shoot(page, 'night-ar.png')
 })
 
 test('in English: our line in English, the words in Arabic as the hadith has them, its translation below', async ({ page }) => {

@@ -28,6 +28,11 @@ import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
 import { TimesPanel, useNotes, VirtueBlock } from './Virtue'
+import { watchInk } from '../../ink-centre'
+
+/** The page's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279): the chips both ways, «متى تقال» and
+ *  the sources' links up and down (their start kept). tools.css reads --ink-x/--ink-y in their padding. */
+const INK = { '.tool-chip': 'both', '.adhkar-times summary': 'y', '.dhikr-virtue .src a': 'y', '.adhkar-times .src a': 'y' } as const
 
 export { CATS }
 
@@ -273,6 +278,8 @@ export function Adhkar() {
   const say = useSayFiles()
   // add-on 0072-add279: the virtues' and the times' texts in the reader's language (HadeethEnc's rows)
   const notes = useNotes()
+  const mainRef = useRef<HTMLElement>(null)
+  useEffect(() => (mainRef.current ? watchInk(mainRef.current, INK) : undefined), [])
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
   const [cat, setCatState] = useState<Chip>(() => {
     const asked = new URLSearchParams(location.search).get('part')
@@ -337,7 +344,7 @@ export function Adhkar() {
   return (
     <>
       <ToolHead title={s.adhkarTitle} />
-      <main id="main" className="tool scroll">
+      <main id="main" className="tool scroll" ref={mainRef}>
         <div role="group" aria-label={s.categories} className="tool-chips">
           {allChips.map((c) => (
             <button key={c} type="button" className="tool-chip" aria-pressed={cat === c} onClick={() => setCat(c)} data-testid={c === MAWAQIF_TAB ? 'chip-mawaqif' : undefined}>

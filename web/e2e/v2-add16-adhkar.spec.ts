@@ -88,7 +88,8 @@ test('Prayer adhkar after the review (add17 §1): 10947 both parts, the istighfa
   await page.goto('/today/adhkar?lang=ar')
   // «أذكار الصباح» and «أذكار المساء» in place of one (0048-add4), then «أذكار المواقف»'s sections (0050 ب): four, and
   // «الصيام» all year since add-on 0072-add38 §1 (8a850f7); and «المواقف», the grid, since add-on 0072-add160 §ب10.
-  await expect(page.locator('.tool-chip')).toHaveCount(15)
+  // and «أذكار الليل» since add-on 0072-add279 §2
+  await expect(page.locator('.tool-chip')).toHaveCount(16)
   await expect(page.locator('.tool-chip', { hasText: 'الصيام' })).toHaveCount(1)
   const api = page.waitForResponse((r) => r.url().includes('/api/adhkar/465?lang=ar'))
   await page.locator('.tool-chip', { hasText: 'الصلاة' }).click()

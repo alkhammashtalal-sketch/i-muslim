@@ -173,8 +173,15 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  /* the ink in the middle (CLAUDE.md §8): moved by ink-centre.ts (--ink-y), 4 px above and under to move in; the
+     font's own line height, as the chips, so the line's box is the one the measure reads */
+  padding: calc(4px + var(--ink-y, 0px)) 0 calc(4px - var(--ink-y, 0px));
+  box-sizing: border-box;
+  line-height: normal;
   color: var(--gold-dark);
   text-decoration: underline;
+  /* the line under the words is the link's mark, not its letters: its own colour, so the letters alone are centred */
+  text-decoration-color: var(--gold-dark);
   text-underline-offset: 3px;
 }
 .dhikr-virtue-cond {
@@ -201,6 +208,8 @@
   display: flex;
   align-items: center;
   min-height: 44px;
+  padding: calc(4px + var(--ink-y, 0px)) 0 calc(4px - var(--ink-y, 0px));
+  box-sizing: border-box;
   font-size: 0.9375rem;
   font-weight: 700;
   color: var(--gold-dark);
@@ -386,7 +395,9 @@
   align-items: center;
   gap: 6px;
   min-height: 44px;
-  padding: 0 14px;
+  /* the ink in the middle (CLAUDE.md §8, add-on 0072-add279): ink-centre.ts sets --ink-x/--ink-y from the words' own
+     letters on the adhkar page (Adhkar.tsx); 4 px above and under to move in, the 44 px holding the size */
+  padding: calc(4px + var(--ink-y, 0px)) calc(14px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(14px + var(--ink-x, 0px));
   border-radius: 999px;
   background: var(--card);
   color: var(--text);
