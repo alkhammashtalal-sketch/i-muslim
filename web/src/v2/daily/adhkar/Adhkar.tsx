@@ -248,7 +248,8 @@ function SectionCards({ k }: { k: AdhkarSection }) {
               tier={/حسن/.test(it.grade) && !/صحيح/.test(it.grade) ? '3' : '1'}
               attribution={it.attribution}
               tr={withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content)}
-              virtue={<DhikrVirtue id={it.hadith} at={sit.id} count={it.count ?? null} when={sit.id} notes={notes} />}
+              // review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last
+              virtue={all[i + 1]?.situation.id === sit.id && all[i + 1]?.step.item.hadith === it.hadith ? undefined : <DhikrVirtue id={it.hadith} at={sit.id} count={it.count ?? null} when={sit.id} notes={notes} />}
               head={
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>

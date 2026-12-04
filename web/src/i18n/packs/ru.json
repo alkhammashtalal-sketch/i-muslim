@@ -2055,7 +2055,8 @@
   "binbazSeries.duroos": "Фетвы на уроках",
   "timeName.sleep": "Перед сном",
   "timeName.waking": "При пробуждении",
-  "timesUthaymeen": "Ибн ‘Усаймин, фетва {n}"
+  "timesUthaymeen": "Ибн ‘Усаймин, фетва {n}",
+  "versionLabel": "Версия {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Проверьте своё понимание",

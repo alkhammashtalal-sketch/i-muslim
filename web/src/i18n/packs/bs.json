@@ -2073,7 +2073,8 @@
   "binbazSeries.duroos": "Fetve s predavanja",
   "timeName.sleep": "Pred spavanje",
   "timeName.waking": "Pri buđenju",
-  "timesUthaymeen": "Ibn Usejmin, fetva {n}"
+  "timesUthaymeen": "Ibn Usejmin, fetva {n}",
+  "versionLabel": "Verzija {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",

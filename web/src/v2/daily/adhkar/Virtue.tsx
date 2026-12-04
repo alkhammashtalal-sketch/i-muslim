@@ -31,6 +31,10 @@ export type Virtue = {
   version?: string | null
   /** review-1: its own words carry the time (5503), so no «الوقت» line */
   noWhen?: boolean
+  /** review-2: its own time, from its words (6274 «في ليلة»), never the place's */
+  when?: TimeKey
+  /** review-2: a further hint of the same hadith under it (6076's time) */
+  more?: { field: 'hints' | 'explanation'; index: number; text: string }[]
   words?: string[]
   other?: Words
   explain?: { from?: string; field: 'hints' | 'explanation'; index: number; text: string }
@@ -79,7 +83,17 @@ export function useNotes(): NotesFile | null {
 
 /** A text of the sources, Arabic in Arabic; outside it, HadeethEnc's row in the reader's language or the line that
  *  there is none yet (with the Arabic, which stays, CLAUDE.md §4), and a link to the explanation in that language. */
-function Sourced({ ar, k, notes, link }: { ar: string; k: string | null; notes: NotesFile | null; link?: string }) {
+/** HadeethEnc's release as its terms ask, in the reader's words and digits only («الإصدار 1.7.0»; review-2: no Latin letter
+ *  in an Arabic line). */
+export const versionText = (version: string, lang: keyof typeof VIRTUE_TEXT) => fill(VIRTUE_TEXT[lang].versionLabel, { v: version.replace(/^v/i, '') })
+
+/** review-2: the time line of a reward: its own (`when`), else none where its words say it (`noWhen`), else the place's. */
+export function whenOf(v: Pick<Virtue, 'when' | 'noWhen'>, place: string | null): string | null {
+  if (v.noWhen) return null
+  return v.when ?? place
+}
+
+function Sourced({ ar, k, notes, link, withAr = true }: { ar: string; k: string | null; notes: NotesFile | null; link?: string; withAr?: boolean }) {
   const { lang } = useTools()
   const s = VIRTUE_TEXT[lang]
   const { content } = useI18n()
@@ -89,9 +103,12 @@ function Sourced({ ar, k, notes, link }: { ar: string; k: string | null; notes: 
   if (row)
     return (
       <>
-        <p className="txt" lang="ar" dir="rtl">
-          {ar}
-        </p>
+        {/* review-2: not again where the quote above already shows it */}
+        {withAr && (
+          <p className="txt" lang="ar" dir="rtl">
+            {ar}
+          </p>
+        )}
         <p className="txt tr" lang={notes!.lang} dir={contentDir(notes!.lang)}>
           {row.text}
         </p>
@@ -99,9 +116,11 @@ function Sourced({ ar, k, notes, link }: { ar: string; k: string | null; notes: 
     )
   return (
     <>
-      <p className="txt" lang="ar" dir="rtl">
-        {ar}
-      </p>
+      {withAr && (
+        <p className="txt" lang="ar" dir="rtl">
+          {ar}
+        </p>
+      )}
       <p className="none">{s.noApprovedText}</p>
       {link && (
         <p className="src">
@@ -116,7 +135,7 @@ function Sourced({ ar, k, notes, link }: { ar: string; k: string | null; notes: 
 
 /** The hadith's words in a quote, its source line under them. */
 function Quote({ w, n, grade, attribution, url, version }: { w: string[]; n: string; grade?: string; attribution?: string; url: string; version?: string | null }) {
-  const { s, num } = useTools()
+  const { s, num, lang } = useTools()
   return (
     <>
       <p className="dhikr-virtue-words" lang="ar" dir="rtl">
@@ -133,7 +152,7 @@ function Quote({ w, n, grade, attribution, url, version }: { w: string[]; n: str
             {attribution ? ` · ${attribution}` : ''}
           </span>
         )}
-        {version && <span dir="ltr">{` · ${version}`}</span>}
+        {version && <span>{` · ${versionText(version, lang)}`}</span>}
       </p>
     </>
   )
@@ -153,7 +172,9 @@ export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id
   if (!v) return null
   const n = count
   const times = n ? (s.times[n] ?? fill(s.times.n, { n: num(n) })) : ''
-  const when = whenKey && TIME_NAMES.has(whenKey) ? s.timeName[whenKey as TimeKey] : null
+  // review-2: a situation never overrides the reward's own time (whenOf)
+  const wk = whenOf(v, whenKey)
+  const when = wk && TIME_NAMES.has(wk) ? s.timeName[wk as TimeKey] : null
   const hdeLink = hadeethEncUrl(id, lang)
   return (
     <div className="dhikr-virtue" data-testid={`virtue-${id}`}>
@@ -163,14 +184,14 @@ export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id
         <>
           <p className="none">{s.virtueOther}</p>
           <Quote w={v.other.words} n={v.other.id} grade={v.other.grade} attribution={v.other.attribution} url={hadeethEncUrl(v.other.id, lang)} version={v.other.version} />
-          {lang !== 'ar' && <Sourced ar={v.other.words.join(' … ')} k={`${v.other.id}:text`} notes={notes} />}
+          {lang !== 'ar' && <Sourced ar={v.other.words.join(' … ')} k={`${v.other.id}:text`} notes={notes} withAr={false} />}
         </>
       )}
       {v.kind === 'none' && (
         <>
           <p className="dhikr-virtue-none">{s.virtueNone}</p>
           <Quote w={GENERAL.words} n={GENERAL.id} grade={GENERAL.grade} attribution={GENERAL.attribution} url={hadeethEncUrl(GENERAL.id, lang)} version={GENERAL.version} />
-          {lang !== 'ar' && <Sourced ar={GENERAL.words.join(' … ')} k={`${GENERAL.id}:text`} notes={notes} />}
+          {lang !== 'ar' && <Sourced ar={GENERAL.words.join(' … ')} k={`${GENERAL.id}:text`} notes={notes} withAr={false} />}
         </>
       )}
       {/* review-1: the time is the condition of a reward its own hadith states, when its words do not say it (5503);
@@ -178,13 +199,16 @@ export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id
       {v.kind === 'stated' && (!!n || !v.noWhen) && (
         <p className="dhikr-virtue-cond" data-testid={`virtue-cond-${id}`}>
           {n ? <span>{fill(s.virtueCount, { times })}</span> : null}
-          {!v.noWhen && when && <span>{fill(s.virtueWhen, { when })}</span>}
+          {when && <span>{fill(s.virtueWhen, { when })}</span>}
         </p>
       )}
       {v.explain && (
         <div className="dhikr-virtue-explain">
           <p className="lbl">{s.explainLabel}</p>
           <Sourced ar={v.explain.text} k={`${v.explain.from ?? v.id}:${v.explain.field}:${v.explain.index}`} notes={notes} link={hadeethEncUrl(v.explain.from ?? id, lang)} />
+          {(v.more ?? []).map((m) => (
+            <Sourced key={m.index} ar={m.text} k={`${v.id}:${m.field}:${m.index}`} notes={notes} link={hadeethEncUrl(id, lang)} />
+          ))}
         </div>
       )}
     </div>
@@ -213,7 +237,7 @@ export function TimesPanel({ part, notes }: { part: TimeKey; notes: NotesFile | 
                     ? fill(s.timesUthaymeen, { n: num(x.fatwa!) })
                     : fill(s.timesHde, { n: num(Number(x.hadith)) })}
               </a>
-              {x.version && <span dir="ltr">{` · ${x.version}`}</span>}
+              {x.version && <span>{` · ${versionText(x.version, lang)}`}</span>}
             </p>
           </li>
         ))}

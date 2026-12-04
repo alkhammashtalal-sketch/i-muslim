@@ -2036,7 +2036,8 @@
   "binbazSeries.duroos": "பாடங்களில் ஃபத்வாக்கள்",
   "timeName.sleep": "உறங்கும்போது",
   "timeName.waking": "விழித்தெழும்போது",
-  "timesUthaymeen": "இப்னு உஸைமீன், ஃபத்வா {n}"
+  "timesUthaymeen": "இப்னு உஸைமீன், ஃபத்வா {n}",
+  "versionLabel": "பதிப்பு {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "உங்கள் புரிதலைச் சரிபாருங்கள்",

@@ -2034,7 +2034,8 @@
   "binbazSeries.duroos": "Дарслардаги фатволар",
   "timeName.sleep": "Ухлаш олдидан",
   "timeName.waking": "Уйғонганда",
-  "timesUthaymeen": "Ибн Усаймин, фатво {n}"
+  "timesUthaymeen": "Ибн Усаймин, фатво {n}",
+  "versionLabel": "Нашр {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Тушунганингизни текширинг",

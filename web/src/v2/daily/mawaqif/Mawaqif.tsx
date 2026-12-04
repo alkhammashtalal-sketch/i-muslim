@@ -180,7 +180,8 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
             </span>
           </div>
           <TrSourceLine tr={withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content)} tier={grade(item.grade) ? '3' : '1'} />
-          <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />
+          {/* review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last */}
+          {steps[at + 1]?.item.hadith !== item.hadith && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
           <FullHadith key={item.hadith + cur.index} item={item} />
         </section>
         <p className="mq-awake">{s.awake}</p>

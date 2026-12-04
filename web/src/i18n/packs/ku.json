@@ -2029,7 +2029,8 @@
   "binbazSeries.duroos": "فەتواکانی وانەکان",
   "timeName.sleep": "کاتی خەوتن",
   "timeName.waking": "کاتی هەستان لە خەو",
-  "timesUthaymeen": "ئیبن عوسەیمین، فەتوای {n}"
+  "timesUthaymeen": "ئیبن عوسەیمین، فەتوای {n}",
+  "versionLabel": "وەشانی {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "تێگەیشتنتان پشتڕاست بکەنەوە",

@@ -53,7 +53,8 @@ const VIRTUES = [
   { id: '6082', kind: 'stated', words: ['تكفيك من كل شيء'], explain: { field: 'hints', index: 0 } },
   { id: '6093', kind: 'stated', words: ['لم تصبه فجأة بلاء، حتى يصبح', 'لم تصبه فجأة بلاء حتى يمسي'], explain: { field: 'hints', index: 0 } },
   { id: '66086', kind: 'stated', words: ['لم يضره حمة تلك الليلة'], explain: { field: 'hints', index: 1 } },
-  { id: '6274', kind: 'stated', words: ['كفتاه'], explain: { field: 'explanation', index: 0 } },
+  // review-2: its time is its own words' «في ليلة», in every place it is shown (the night list, and «النوم»)
+  { id: '6274', kind: 'stated', words: ['كفتاه'], explain: { field: 'explanation', index: 0 }, when: 'night' },
   // The two suras before sleep: their hadith names no reward; al-Mulk's own is hadith 6260 (hasan), of the sura itself.
   { id: '65260', kind: 'other', other: { id: '6260', words: ['من القرآن سورة ثلاثون آية شفعت لرجل حتى غفر له، وهي: تبارك الذي بيده الملك'] } },
   { id: '3006', kind: 'none' },
@@ -73,9 +74,11 @@ const VIRTUES = [
   { id: '6167', kind: 'none', explain: { field: 'hints', index: 2 } },
   { id: '65912', kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '5882', kind: 'none', explain: { field: 'hints', index: 1 } },
-  { id: '6076', kind: 'stated', words: ['فهو خير لكما من خادم'], explain: { field: 'hints', index: 4 } },
+  // review-2: hint 1 («هذا الذكر لا يقال إلا في نوم الليل») is of this dhikr alone: under it, never at the list's head
+  { id: '6076', kind: 'stated', words: ['فهو خير لكما من خادم'], explain: { field: 'hints', index: 4 }, more: [{ field: 'hints', index: 1 }] },
   { id: '65060', kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '65725', kind: 'stated', words: ['استجيب له، فإن توضأ وصلى قبلت صلاته'], explain: { field: 'hints', index: 1 } },
+  // review-2: its words carry its time («من تعار من الليل»): no «عند الاستيقاظ» line from the situation
+  { id: '65725', kind: 'stated', words: ['استجيب له، فإن توضأ وصلى قبلت صلاته'], explain: { field: 'hints', index: 1 }, noWhen: true },
   // proposed to «النوم» (batch 2): HadeethEnc's own sleep dhikr, of category 308, not in the situation before
   { id: '6335', kind: 'none', explain: { field: 'hints', index: 0 } },
 ]
@@ -126,17 +129,14 @@ const TIMES = {
   // batch 2: «النوم» and «الاستيقاظ» (the situations of data/mawaqif.json)
   sleep: [
     { uthaymeen: 'c1a7ee32-aa6a-4d49-ac0a-1f181f6855d5' },
-    { hadith: '6076', field: 'hints', index: 1 },
     { hadith: '65260', field: 'explanation', index: 0, cut: 'فهذه من الأذكار المشروعة في الليل، ومن ذلك قبل النوم.' },
   ],
-  waking: [
-    { hadith: '65913', field: 'hints', index: 1 },
-    { hadith: '3731', field: 'hints', index: 7 },
-  ],
+  // review-2: «الاستيقاظ» has no statement on its time in the sources read (65913:1 and 3731:7 say none), so no panel
 }
 /** The lists whose time the sources state differently (CLAUDE.md §3 rule 11: said, not settled; add279 §2). */
 // (the evening: from the sun's decline or from after Asr, and until sunset, after Maghrib and Isha, or half the night)
-const DIFFER = { evening: true }
+// review-2 (rule 11): the morning too — its end «بعد طلوع الشمس» (9860), «ضحى» (12621), «إلى الزوال» (5754), and 5490's hint
+const DIFFER = { morning: true, evening: true }
 
 // ---- The rule ----
 const MARKS = /[ً-ْٰـ‌‍]/
@@ -216,7 +216,7 @@ export async function build() {
   const virtues = VIRTUES.map((v) => {
     const a = ar(v.id)
     // `version`: HadeethEnc's release of the row, shown with its words as its terms ask (review-1)
-    const out = { id: v.id, ...(v.at ? { at: v.at } : {}), kind: v.kind, version: a.version ?? null, ...(v.noWhen ? { noWhen: true } : {}) }
+    const out = { id: v.id, ...(v.at ? { at: v.at } : {}), kind: v.kind, version: a.version ?? null, ...(v.noWhen ? { noWhen: true } : {}), ...(v.when ? { when: v.when } : {}) }
     if (v.kind === 'stated') out.words = words(v.id, v.words)
     if (v.kind === 'other') {
       const o = ar(v.other.id)
@@ -231,6 +231,14 @@ export async function build() {
       out.explain = { ...(v.explain.from ? { from: by } : {}), field: v.explain.field, index: v.explain.index, text: t }
       keep(`${by}:${v.explain.field}:${v.explain.index}`, by, v.explain.field, v.explain.index)
     }
+    // review-2: a further hint of the same hadith shown under it (6076's time)
+    if (v.more)
+      out.more = v.more.map((m) => {
+        const t = pieceOf(a, m.field, m.index)
+        if (!t) throw new Error(`hadith ${v.id}: no ${m.field} ${m.index}`)
+        keep(`${v.id}:${m.field}:${m.index}`, v.id, m.field, m.index)
+        return { field: m.field, index: m.index, text: t }
+      })
     return out
   })
   const g = ar(GENERAL.id)

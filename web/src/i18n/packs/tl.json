@@ -2128,7 +2128,8 @@
   "binbazSeries.duroos": "Mga fatwa sa mga aralin",
   "timeName.sleep": "Bago matulog",
   "timeName.waking": "Paggising",
-  "timesUthaymeen": "Ibnu ‘Uthaymīn, fatwa {n}"
+  "timesUthaymeen": "Ibnu ‘Uthaymīn, fatwa {n}",
+  "versionLabel": "Bersiyon {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Suriin ang pag-unawa mo",

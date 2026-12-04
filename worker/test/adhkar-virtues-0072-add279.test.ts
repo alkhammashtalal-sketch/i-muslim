@@ -66,8 +66,9 @@ describe('the three lists, each in its time (add279 §2)', () => {
     for (const id of night) expect(split.items.find((x) => x.id === id)!.parts).toEqual(['night'])
   })
   it('every list has its time from the sources, each with its link; the evening\'s differing words said (rule 11)', () => {
-    // the three lists, and (batch 2) «النوم» and «الاستيقاظ»
-    for (const p of [...PARTS, 'sleep', 'waking']) {
+    // the three lists, and (batch 2) «النوم»; «الاستيقاظ» has none in the sources read (review-2)
+    expect(times.lists.waking).toBeUndefined()
+    for (const p of [...PARTS, 'sleep']) {
       const l = times.lists[p]
       expect(l?.say.length, p).toBeGreaterThan(0)
       for (const x of l.say) {
@@ -84,6 +85,11 @@ describe('the three lists, each in its time (add279 §2)', () => {
       }
     }
     expect(times.lists.evening.differ).toBe(true)
+    // review-2 (rule 11): the morning's end differs too (9860, 12621, 5754, 5490's hint)
+    expect(times.lists.morning.differ).toBe(true)
+    // review-2: 6076's «لا يقال إلا في نوم الليل» is its own, under it, never at the head of «النوم»
+    expect(times.lists.sleep.say.some((x) => x.hadith === '6076')).toBe(false)
+    expect((virtues.virtues.find((v) => v.id === '6076') as { more?: { index: number }[] }).more?.map((m) => m.index)).toEqual([1])
     // both sources, for the morning and the evening
     for (const p of ['morning', 'evening']) expect(new Set(times.lists[p].say.map((x) => x.source))).toEqual(new Set(['hadeethenc', 'binbaz', 'binothaimeen']))
   })
@@ -160,6 +166,17 @@ describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' co
       expect(VIRTUE_TEXT[l].timesBinbaz, l).toContain('{n}')
     }
   })
+  it('a situation never overrides a reward\'s own time (review-2: 6274 «في ليلة» is night in «النوم»; 65725 «من تعار من الليل» has none)', async () => {
+    const { whenOf } = await import('../../web/src/v2/daily/adhkar/Virtue')
+    const by = (id: string) => virtues.virtues.find((v) => v.id === id && !v.at) as Virtue & { when?: string; noWhen?: boolean }
+    expect(whenOf(by('6274'), 'sleep')).toBe('night')
+    expect(whenOf(by('65725'), 'waking')).toBeNull()
+    expect(whenOf(by('65911'), 'sleep')).toBe('sleep')
+    for (const v of virtues.virtues as (Virtue & { when?: string; noWhen?: boolean })[]) {
+      if (v.when) for (const place of ['morning', 'evening', 'night', 'sleep', 'waking']) expect(whenOf(v, place), v.id).toBe(v.when)
+      if (v.noWhen) for (const place of ['morning', 'evening', 'night', 'sleep', 'waking']) expect(whenOf(v, place), v.id).toBeNull()
+    }
+  })
   it('the «الوقت» line only under a reward of the dhikr\'s own hadith whose words do not say the time (not 5503, not 65260\'s 6260)', () => {
     expect(virtues.virtues.find((v) => v.id === '5503')).toMatchObject({ noWhen: true })
     expect(virtues.virtues.find((v) => v.id === '65260')!.kind).toBe('other')
@@ -201,7 +218,7 @@ describe('the sources\' own words, and every language\'s HadeethEnc row (scripts
   it('no machine text: every language\'s row is HadeethEnc\'s, by key of a text the two files show', () => {
     const keys = new Set<string>([
       `${virtues.general.id}:text`,
-      ...virtues.virtues.flatMap((v) => [...(v.other ? [`${v.other.id}:text`] : []), ...(v.explain ? [`${(v.explain as { from?: string }).from ?? v.id}:${v.explain.field}:${v.explain.index}`] : [])]),
+      ...virtues.virtues.flatMap((v) => [...(v.other ? [`${v.other.id}:text`] : []), ...(v.explain ? [`${(v.explain as { from?: string }).from ?? v.id}:${v.explain.field}:${v.explain.index}`] : []), ...((v as { more?: { field: string; index: number }[] }).more ?? []).map((m) => `${v.id}:${m.field}:${m.index}`)]),
       ...Object.values(times.lists).flatMap((l) => l.say.filter((x) => x.source === 'hadeethenc' && !x.cut).map((x) => `${x.hadith}:${x.field}:${x.index}`)),
     ])
     for (const f of fs.readdirSync(path.join(ROOT, 'data/adhkar-notes'))) {

@@ -2028,7 +2028,8 @@
   "binbazSeries.duroos": "د درسونو فتواوې",
   "timeName.sleep": "د ویده کېدو پر مهال",
   "timeName.waking": "د راویښېدو پر مهال",
-  "timesUthaymeen": "ابن عثیمین، فتوا {n}"
+  "timesUthaymeen": "ابن عثیمین، فتوا {n}",
+  "versionLabel": "نسخه {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",

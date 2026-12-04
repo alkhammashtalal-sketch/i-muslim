@@ -2052,7 +2052,8 @@
   "binbazSeries.duroos": "Dərslərdəki fətvalar",
   "timeName.sleep": "Yatarkən",
   "timeName.waking": "Oyananda",
-  "timesUthaymeen": "İbn Useymin, fətva {n}"
+  "timesUthaymeen": "İbn Useymin, fətva {n}",
+  "versionLabel": "Versiya {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Anlamanızı yoxlayın",

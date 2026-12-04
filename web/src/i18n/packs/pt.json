@@ -2196,7 +2196,8 @@
   "binbazSeries.duroos": "Fatwas das lições",
   "timeName.sleep": "Ao deitar",
   "timeName.waking": "Ao acordar",
-  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}"
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}",
+  "versionLabel": "Versão {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifique a sua compreensão",

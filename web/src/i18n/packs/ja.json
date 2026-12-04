@@ -2016,7 +2016,8 @@
   "binbazSeries.duroos": "講義でのファトワー",
   "timeName.sleep": "寝る前",
   "timeName.waking": "目覚めたとき",
-  "timesUthaymeen": "イブン・ウサイミーン、ファトワー {n}"
+  "timesUthaymeen": "イブン・ウサイミーン、ファトワー {n}",
+  "versionLabel": "版 {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "理解を確かめる",

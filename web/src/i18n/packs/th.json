@@ -2021,7 +2021,8 @@
   "binbazSeries.duroos": "ฟัตวาในบทเรียน",
   "timeName.sleep": "ก่อนนอน",
   "timeName.waking": "เมื่อตื่นนอน",
-  "timesUthaymeen": "อิบนุอุษัยมีน, ฟัตวา {n}"
+  "timesUthaymeen": "อิบนุอุษัยมีน, ฟัตวา {n}",
+  "versionLabel": "รุ่น {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "ตรวจสอบความเข้าใจของคุณ",

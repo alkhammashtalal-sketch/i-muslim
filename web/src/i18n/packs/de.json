@@ -83,6 +83,7 @@
    "web/src/v2/cards/strings.ts#CARDS/tadhhib",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/versionLabel",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
@@ -2150,7 +2151,8 @@
   "binbazSeries.duroos": "Fatwas aus den Unterrichtsstunden",
   "timeName.sleep": "Vor dem Schlafen",
   "timeName.waking": "Beim Aufwachen",
-  "timesUthaymeen": "Ibn Uthaimin, Fatwa {n}"
+  "timesUthaymeen": "Ibn Uthaimin, Fatwa {n}",
+  "versionLabel": "Version {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Prüfen Sie Ihr Verständnis",

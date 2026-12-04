@@ -2003,7 +2003,8 @@
   "binbazSeries.duroos": "课程中的教法意见",
   "timeName.sleep": "睡前",
   "timeName.waking": "醒来时",
-  "timesUthaymeen": "伊本·欧赛敏，教法意见 {n}"
+  "timesUthaymeen": "伊本·欧赛敏，教法意见 {n}",
+  "versionLabel": "版本 {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "检查您的理解",

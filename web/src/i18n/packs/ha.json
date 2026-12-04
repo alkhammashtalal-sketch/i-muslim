@@ -2092,7 +2092,8 @@
   "binbazSeries.duroos": "Fatawoyin darussa",
   "timeName.sleep": "Lokacin kwanciya barci",
   "timeName.waking": "Lokacin farkawa",
-  "timesUthaymeen": "Ibn Usaimin, fatawa {n}"
+  "timesUthaymeen": "Ibn Usaimin, fatawa {n}",
+  "versionLabel": "Bugu na {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",

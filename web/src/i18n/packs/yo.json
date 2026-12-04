@@ -2113,7 +2113,8 @@
   "binbazSeries.duroos": "Àwọn fatwa nínú ẹ̀kọ́",
   "timeName.sleep": "Nígbà tí a bá fẹ́ sùn",
   "timeName.waking": "Nígbà tí a bá jí",
-  "timesUthaymeen": "Ibn Uthaymeen, fatwa {n}"
+  "timesUthaymeen": "Ibn Uthaymeen, fatwa {n}",
+  "versionLabel": "Ẹ̀dà {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Ṣayẹwo oye yin",

@@ -2074,7 +2074,8 @@
   "binbazSeries.duroos": "Fatwooyinka casharrada",
   "timeName.sleep": "Marka la seexanayo",
   "timeName.waking": "Marka la soo toosayo",
-  "timesUthaymeen": "Ibn Cuthaymiin, fatwo {n}"
+  "timesUthaymeen": "Ibn Cuthaymiin, fatwo {n}",
+  "versionLabel": "Daabacaadda {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Hubi fahamkaaga",

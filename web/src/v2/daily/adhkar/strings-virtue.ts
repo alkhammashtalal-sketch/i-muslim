@@ -30,6 +30,8 @@ export type VirtueStrings = {
   timeName: Record<'morning' | 'evening' | 'night' | 'sleep' | 'waking', string>
   /** Under a source's text with no approved translation in the reader's language. */
   noApprovedText: string
+  /** review-2: HadeethEnc's release, in the reader's words, digits only ({v}: «1.7.0») */
+  versionLabel: string
 }
 
 const ar: VirtueStrings = {
@@ -48,6 +50,7 @@ const ar: VirtueStrings = {
   timesUthaymeen: 'ابن عثيمين، الفتوى {n}',
   timeName: { morning: 'الصباح', evening: 'المساء', night: 'الليل', sleep: 'عند النوم', waking: 'عند الاستيقاظ' },
   noApprovedText: 'لا ترجمة معتمدة لهذا النص بلغتك بعد',
+  versionLabel: 'الإصدار {v}',
 }
 
 const en: VirtueStrings = {
@@ -66,6 +69,7 @@ const en: VirtueStrings = {
   timesUthaymeen: 'Ibn Uthaymeen, fatwa {n}',
   timeName: { morning: 'Morning', evening: 'Evening', night: 'Night', sleep: 'At bedtime', waking: 'On waking' },
   noApprovedText: 'No approved translation of this text in your language yet',
+  versionLabel: 'Version {v}',
 }
 
 const ur: VirtueStrings = {
@@ -84,6 +88,7 @@ const ur: VirtueStrings = {
   timesUthaymeen: 'ابن عثیمین، فتویٰ {n}',
   timeName: { morning: 'صبح', evening: 'شام', night: 'رات', sleep: 'سوتے وقت', waking: 'جاگتے وقت' },
   noApprovedText: 'اس متن کا آپ کی زبان میں ابھی کوئی معتمد ترجمہ نہیں',
+  versionLabel: 'ورژن {v}',
 }
 
 const id: VirtueStrings = {
@@ -102,6 +107,7 @@ const id: VirtueStrings = {
   timesUthaymeen: 'Ibnu Utsaimin, fatwa {n}',
   timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam', sleep: 'Menjelang tidur', waking: 'Saat bangun tidur' },
   noApprovedText: 'Belum ada terjemahan yang diakui untuk teks ini dalam bahasa Anda',
+  versionLabel: 'Versi {v}',
 }
 
 const ms: VirtueStrings = {
@@ -120,6 +126,7 @@ const ms: VirtueStrings = {
   timesUthaymeen: 'Ibnu Uthaimin, fatwa {n}',
   timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam', sleep: 'Sebelum tidur', waking: 'Ketika bangun tidur' },
   noApprovedText: 'Belum ada terjemahan yang diiktiraf bagi teks ini dalam bahasa anda',
+  versionLabel: 'Versi {v}',
 }
 
 const tr: VirtueStrings = {
@@ -138,6 +145,7 @@ const tr: VirtueStrings = {
   timesUthaymeen: 'İbn Useymîn, fetva {n}',
   timeName: { morning: 'Sabah', evening: 'Akşam', night: 'Gece', sleep: 'Uyurken', waking: 'Uyanınca' },
   noApprovedText: 'Bu metnin dilinizde henüz onaylı bir tercümesi yok',
+  versionLabel: 'Sürüm {v}',
 }
 
 const fr: VirtueStrings = {
@@ -156,6 +164,7 @@ const fr: VirtueStrings = {
   timesUthaymeen: 'Ibn ‘Uthaymîn, fatwa {n}',
   timeName: { morning: 'Matin', evening: 'Soir', night: 'Nuit', sleep: 'Au coucher', waking: 'Au réveil' },
   noApprovedText: 'Pas encore de traduction reconnue de ce texte dans votre langue',
+  versionLabel: 'Version {v}',
 }
 
 const es: VirtueStrings = {
@@ -174,6 +183,7 @@ const es: VirtueStrings = {
   timesUthaymeen: 'Ibn Uzaimín, fatua {n}',
   timeName: { morning: 'Mañana', evening: 'Tarde', night: 'Noche', sleep: 'Al acostarse', waking: 'Al despertar' },
   noApprovedText: 'Aún no hay una traducción reconocida de este texto en tu idioma',
+  versionLabel: 'Versión {v}',
 }
 
 const bn: VirtueStrings = {
@@ -192,6 +202,7 @@ const bn: VirtueStrings = {
   timesUthaymeen: 'ইবনে উসাইমীন, ফতোয়া {n}',
   timeName: { morning: 'সকাল', evening: 'সন্ধ্যা', night: 'রাত', sleep: 'ঘুমানোর সময়', waking: 'ঘুম থেকে জাগার সময়' },
   noApprovedText: 'এই লেখার এখনো আপনার ভাষায় কোনো স্বীকৃত অনুবাদ নেই',
+  versionLabel: 'সংস্করণ {v}',
 }
 
 const hi: VirtueStrings = {
@@ -210,6 +221,7 @@ const hi: VirtueStrings = {
   timesUthaymeen: 'इब्ने उसैमीन, फ़तवा {n}',
   timeName: { morning: 'सुबह', evening: 'शाम', night: 'रात', sleep: 'सोते समय', waking: 'जागते समय' },
   noApprovedText: 'इस पाठ का अभी आपकी भाषा में कोई मान्य अनुवाद नहीं है',
+  versionLabel: 'संस्करण {v}',
 }
 
 export const VIRTUE_TABLE_ID = 'web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT'

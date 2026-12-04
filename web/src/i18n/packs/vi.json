@@ -2137,7 +2137,8 @@
   "binbazSeries.duroos": "Các fatwa trong bài giảng",
   "timeName.sleep": "Trước khi ngủ",
   "timeName.waking": "Khi thức dậy",
-  "timesUthaymeen": "Ibn Uthaymeen, fatwa {n}"
+  "timesUthaymeen": "Ibn Uthaymeen, fatwa {n}",
+  "versionLabel": "Phiên bản {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Kiểm tra sự hiểu biết của bạn",

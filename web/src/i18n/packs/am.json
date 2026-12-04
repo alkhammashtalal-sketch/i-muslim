@@ -2028,7 +2028,8 @@
   "binbazSeries.duroos": "የትምህርቶቹ ፈትዋዎች",
   "timeName.sleep": "በመኝታ ጊዜ",
   "timeName.waking": "ሲነቁ",
-  "timesUthaymeen": "ኢብኑ ዑሠይሚን፣ ፈትዋ {n}"
+  "timesUthaymeen": "ኢብኑ ዑሠይሚን፣ ፈትዋ {n}",
+  "versionLabel": "እትም {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",

@@ -2082,7 +2082,8 @@
   "binbazSeries.duroos": "Fatwa za darsa",
   "timeName.sleep": "Wakati wa kulala",
   "timeName.waking": "Wakati wa kuamka",
-  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}"
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}",
+  "versionLabel": "Toleo {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Pima uelewa wako",
