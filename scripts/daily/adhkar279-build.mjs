@@ -43,8 +43,11 @@ const VIRTUES = [
     kind: 'stated',
     words: ['سيد الاستغفار', 'ومن قالها من النهار موقنا بها، فمات من يومه قبل أن يمسي، فهو من أهل الجنة، ومن قالها من الليل وهو موقن بها، فمات قبل أن يصبح، فهو من أهل الجنة'],
     explain: { field: 'hints', index: 1 },
+    // review-1: its own words carry the time («من النهار»، «من الليل»), so no «الوقت» line under them
+    noWhen: true,
   },
-  { id: '5508', kind: 'stated', words: ['لو وزنت بما قلت منذ اليوم لوزنتهن'], explain: { field: 'explanation', index: 3 } },
+  // review-1: hint 4 (with its rows in the languages) in place of paragraph 3, which ends on a hanging «:»
+  { id: '5508', kind: 'stated', words: ['لو وزنت بما قلت منذ اليوم لوزنتهن'], explain: { field: 'hints', index: 4 } },
   { id: '6082', kind: 'stated', words: ['تكفيك من كل شيء'], explain: { field: 'hints', index: 0 } },
   { id: '6093', kind: 'stated', words: ['لم تصبه فجأة بلاء، حتى يصبح', 'لم تصبه فجأة بلاء حتى يمسي'], explain: { field: 'hints', index: 0 } },
   { id: '66086', kind: 'stated', words: ['لم يضره حمة تلك الليلة'], explain: { field: 'hints', index: 1 } },
@@ -69,9 +72,9 @@ const TIMES = {
   evening: [
     { hadith: '5490', field: 'hints', index: 2 },
     { binbaz: '11412', cut: ['أذكار المساء يستحب أداؤها بعد العصر، أو بعد المغرب الأمر واسع من حين تزول الشمس، دخل وقت أذكار المساء العشي، العشي، بعد الزوال كله عشي، وإذا أتى بالأذكار في العصر أو في المغرب، أو بعد العشاء كله طيب، والحمد لله، وإذا تيسر في العصر؛ فهو أحسن، نعم.'] },
-    { binbaz: '14478', cut: ['الأمر موسع قبل الصلاة أو بعدها، إن أتى بها قبل غروب الشمس في العصر فحسن، أو بعد الغروب لا بأس،', 'فالمقصود: أن التسبيح والتهليل والمجيء بالأذكار الشرعية يكون في آخر النهار، ويكون في أول الليل، هذه أذكار المساء.'] },
+    { binbaz: '14478', cut: ['إن أتى بها قبل غروب الشمس في العصر فحسن، أو بعد الغروب لا بأس،', 'فالمقصود: أن التسبيح والتهليل والمجيء بالأذكار الشرعية يكون في آخر النهار، ويكون في أول الليل، هذه أذكار المساء.'] },
     { binbaz: '28124', cut: ['بعد العصر وبعد المغرب، كلها، الحمد لله.'] },
-    { hadith: '66086', field: 'explanation', index: 0, cut: 'من قال حين يدخل وقت المساء وهو من الزوال إلى نصف الليل' },
+    { hadith: '66086', field: 'explanation', index: 0, cut: 'وقت المساء وهو من الزوال إلى نصف الليل' },
   ],
   night: [
     { hadith: '6274', field: 'hints', index: 2 },
@@ -158,11 +161,12 @@ export async function build() {
 
   const virtues = VIRTUES.map((v) => {
     const a = ar(v.id)
-    const out = { id: v.id, kind: v.kind }
+    // `version`: HadeethEnc's release of the row, shown with its words as its terms ask (review-1)
+    const out = { id: v.id, kind: v.kind, version: a.version ?? null, ...(v.noWhen ? { noWhen: true } : {}) }
     if (v.kind === 'stated') out.words = words(v.id, v.words)
     if (v.kind === 'other') {
       const o = ar(v.other.id)
-      out.other = { id: v.other.id, words: words(v.other.id, v.other.words), grade: o.grade, attribution: o.attribution, url: hdeUrl(v.other.id) }
+      out.other = { id: v.other.id, words: words(v.other.id, v.other.words), grade: o.grade, attribution: o.attribution, url: hdeUrl(v.other.id), version: o.version ?? null }
       keep(`${v.other.id}:text`, v.other.id, 'text')
     }
     if (v.explain) {
@@ -175,7 +179,7 @@ export async function build() {
   })
   const g = ar(GENERAL.id)
   keep(`${GENERAL.id}:text`, GENERAL.id, 'text')
-  const general = { id: GENERAL.id, words: words(GENERAL.id, GENERAL.words), grade: g.grade, attribution: g.attribution, url: hdeUrl(GENERAL.id) }
+  const general = { id: GENERAL.id, words: words(GENERAL.id, GENERAL.words), grade: g.grade, attribution: g.attribution, url: hdeUrl(GENERAL.id), version: g.version ?? null }
 
   const times = {}
   for (const [list, items] of Object.entries(TIMES)) {
@@ -186,7 +190,9 @@ export async function build() {
           const f = binbaz[x.binbaz]
           if (!f) throw new Error(`binbaz ${x.binbaz}: not saved`)
           for (const c of x.cut) if (!f.answer.includes(c)) throw new Error(`binbaz ${x.binbaz}: «${c}» not in the answer`)
-          return { source: 'binbaz', fatwa: Number(x.binbaz), title: f.title, series: f.series, url: f.url, read: f.read, text: x.cut }
+          // a fatwa's link always with its slug: the number alone opens another fatwa (review-1)
+          if (!/^https:\/\/binbaz\.org\.sa\/fatwas\/\d+\/[^/]+$/.test(f.url)) throw new Error(`binbaz ${x.binbaz}: a link without its slug`)
+          return { source: 'binbaz', fatwa: Number(x.binbaz), title: f.title, series: f.series, seriesKind: f.seriesKind, url: f.url, read: f.read, text: x.cut }
         }
         const a = ar(x.hadith)
         const piece = pieceOf(a, x.field, x.index)
