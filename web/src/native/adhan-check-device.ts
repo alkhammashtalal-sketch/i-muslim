@@ -139,17 +139,8 @@ export async function tryAdhan(lang: string, prayer: Prayer = 'dhuhr'): Promise<
     const mode = modeFor(prefs, prayer, choice)
     const e = entrySound({ prayer, mode, muezzin: muezzinFor(prefs, prayer), lang, os: p, ready, caps, own: prefs.modes[prayer] !== undefined || prefs.muezzin[prayer] !== undefined })
     const t = ADHAN_TRY_TEXT[lang] ?? ADHAN_TRY_TEXT.ar
-    let notified: TryResult['notified'] = 'ok'
-    if (p === 'ios') {
-      const r = await AlertSounds.testAlert({ seconds: TEST_SECONDS, sound: e.sound ?? '', title: t.testTitle, body: t.testBody, extra: { url: '/today/times', kind: 'test' } })
-      notified = !r.ok ? (r.error === 'denied' ? 'denied' : 'error') : r.sound === 'disabled' ? 'soundOff' : 'ok'
-    } else {
-      await LocalNotifications.schedule({
-        notifications: [
-          { id: TEST_ID, title: t.testTitle, body: t.testBody, schedule: { at: new Date(Date.now() + TEST_SECONDS * 1000), allowWhileIdle: true }, smallIcon: 'ic_stat_muslim', iconColor: '#1E3A6B', ...(e.channelId ? { channelId: e.channelId } : {}), extra: { url: '/today/times', kind: 'test' } },
-        ],
-      })
-    }
+    // The alarm first: where it rings, the notification beside it comes without a sound, as at a prayer's time
+    // (AdhanAlarm.swift syncNotifications: no adhan twice).
     let alarm = false
     if (p === 'ios' && prefs.always !== false && ALWAYS_MODES.includes(mode)) {
       const clip = alarmClip(prayer, prefs)
@@ -160,6 +151,17 @@ export async function tryAdhan(lang: string, prayer: Prayer = 'dhuhr'): Promise<
         const r = await AdhanAlarm.test({ sound: clip, seconds: TEST_SECONDS, title: t.testTitle, stop, ask: true }).catch(() => ({ ok: false }))
         alarm = r.ok
       }
+    }
+    let notified: TryResult['notified'] = 'ok'
+    if (p === 'ios') {
+      const r = await AlertSounds.testAlert({ seconds: TEST_SECONDS, sound: alarm ? 'none' : (e.sound ?? ''), title: t.testTitle, body: t.testBody, extra: { url: '/today/times', kind: 'test' } })
+      notified = !r.ok ? (r.error === 'denied' ? 'denied' : 'error') : r.sound === 'disabled' ? 'soundOff' : 'ok'
+    } else {
+      await LocalNotifications.schedule({
+        notifications: [
+          { id: TEST_ID, title: t.testTitle, body: t.testBody, schedule: { at: new Date(Date.now() + TEST_SECONDS * 1000), allowWhileIdle: true }, smallIcon: 'ic_stat_muslim', iconColor: '#1E3A6B', ...(e.channelId ? { channelId: e.channelId } : {}), extra: { url: '/today/times', kind: 'test' } },
+        ],
+      })
     }
     return { notified, alarm }
   } catch {

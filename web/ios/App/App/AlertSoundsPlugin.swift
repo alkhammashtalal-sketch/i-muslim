@@ -476,7 +476,8 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         let content = UNMutableNotificationContent()
         content.title = call.getString("title") ?? ""
         content.body = call.getString("body") ?? ""
-        content.sound = found != nil ? UNNotificationSound(named: UNNotificationSoundName(name)) : .default
+        // "none": the adhan's alarm rings this test (add-on 0072-add284), so the notification beside it has no sound.
+        content.sound = name == "none" ? nil : found != nil ? UNNotificationSound(named: UNNotificationSoundName(name)) : .default
         if let extra = call.getObject("extra") { content.userInfo = ["cap_extra": extra] }
         let center = UNUserNotificationCenter.current()
         center.getNotificationSettings { s in

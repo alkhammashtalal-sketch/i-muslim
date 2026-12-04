@@ -271,8 +271,9 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     const a = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
     if (r.notified === 'soundOff') setSoundOff(true)
     setTryMsg(r.notified === 'ok' || r.notified === 'soundOff' ? tt.testSoon.replace('{n}', num(TEST_SECONDS, lang)) : r.notified === 'denied' ? a.denied : a.error)
-    // After it has rung: did the muezzin's voice come, or the system's tone (AlarmKit's known fallback)?
-    if (r.alarm) setTimeout(() => setAsked(true), (TEST_SECONDS + 5) * 1000)
+    // Once it has rung: did the muezzin's voice come, or the system's tone (AlarmKit's known fallback)? Asked at once,
+    // so the question waits on the screen while the app is away.
+    if (r.alarm) setAsked(true)
   }
 
   /** The answer after «جرّب الآن»: «لا» keeps the adhan in the notifications beside the alarm on this phone. */
