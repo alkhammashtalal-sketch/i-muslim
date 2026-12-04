@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { inkOf } from './ink'
 
 // Each test here opens its own sizes and languages where it needs them, so it runs once, under the desktop project.
 test.skip(({ isMobile }) => isMobile, 'its own viewports')
@@ -292,126 +293,6 @@ test.describe('motion (ج8, §2)', () => {
     expect(await page.locator('#dName').innerText()).toBe(first)
   })
 })
-
-type InkRow = { what: string; w: number; h: number; top: number; bottom: number; left: number; right: number }
-/** Every framed text, letter and icon's ink inside its frame: the element as drawn, and again with its ink made
- *  transparent (text, currentColor icons, the medallion's letter), the difference is the ink. */
-async function inkOf(page: Page): Promise<InkRow[]> {
-  const SEL = [
-    '.lbtn', '.store', '.tourbtn i', '.ctrl .nx', '.ctrl .pv', '.ctrl .pl', '.chaps button', '.wa', '.entry .ic', '.clip', '.clip i',
-    '.hint:not(.off)', '.ainote:not([hidden])', '.playrow', '.playrow .tag', '.mark', 'nav.top a', '.foot a', '.ledger a', '.way .qr', '#langBtn',
-  ]
-  await page.evaluate(() => document.fonts.ready)
-  // no hover: the pointer stays where it is while the page scrolls under it
-  await page.evaluate(() => document.body.style.setProperty('pointer-events', 'none'))
-  const rows = await page.evaluate((sel) => {
-    const out: { i: number; what: string; x: number; y: number; w: number; h: number }[] = []
-    let i = 0
-    for (const s of sel)
-      for (const e of document.querySelectorAll<HTMLElement>(s)) {
-        if (e.closest('.screen, dialog:not([open])') || e.dataset.ink) continue
-        const r = e.getBoundingClientRect()
-        const cs = getComputedStyle(e)
-        if (r.width < 10 || r.height < 10 || cs.visibility === 'hidden' || cs.display === 'none') continue
-        e.dataset.ink = String(i)
-        out.push({ i: i++, what: `${s} «${(e.innerText || e.getAttribute('aria-label') || '').trim().slice(0, 22)}»`, x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height })
-      }
-    return out
-  }, SEL)
-  const shots: { a: string; b: string }[] = []
-  const grab = async () => {
-    // each pass from the top, so a fixed bar (the header, solid once the page scrolls) is the same in both
-    await page.evaluate(async () => {
-      scrollTo(0, 0)
-      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
-    })
-    const res: string[] = []
-    // each in the middle of the screen, then its box: a full-page picture would resize the window, and the hero's
-    // height follows the window's (min(900px, 100vh − 20px)), so nothing would be where it was measured
-    for (const r of rows) {
-      const c = await page.evaluate(async (i) => {
-        const e = document.querySelector(`[data-ink="${i}"]`)!
-        e.scrollIntoView({ block: 'center', inline: 'nearest' })
-        // the page's own answer to the scroll (the header's solid background) drawn before the picture
-        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)))
-        const q = e.getBoundingClientRect()
-        return { x: q.left, y: q.top, width: q.width, height: q.height }
-      }, r.i)
-      res.push((await page.screenshot({ clip: c, animations: 'disabled', caret: 'hide' })).toString('base64'))
-    }
-    return res
-  }
-  const a = await grab()
-  // CSSOM, which the page's CSP allows (a <style> it would refuse): the ink goes, the frame stays
-  await page.evaluate(() => {
-    for (const e of document.querySelectorAll<HTMLElement>('[data-ink], [data-ink] *')) {
-      e.style.setProperty('color', 'transparent', 'important')
-      e.style.setProperty('-webkit-text-fill-color', 'transparent', 'important')
-      e.style.setProperty('text-shadow', 'none', 'important')
-    }
-  })
-  const b = await grab()
-  for (let k = 0; k < rows.length; k++) shots.push({ a: a[k], b: b[k] })
-  const blank = await page.context().newPage()
-  try {
-    const bounds: (number[] | null)[] = await blank.evaluate(async (shots) => {
-      const load = async (b64: string) => {
-        const bytes = Uint8Array.from(atob(b64), (c) => c.charCodeAt(0))
-        const bmp = await createImageBitmap(new Blob([bytes], { type: 'image/png' }))
-        const c = new OffscreenCanvas(bmp.width, bmp.height).getContext('2d', { willReadFrequently: true })!
-        c.drawImage(bmp, 0, 0)
-        return { w: bmp.width, h: bmp.height, d: c.getImageData(0, 0, bmp.width, bmp.height).data }
-      }
-      const out: (number[] | null)[] = []
-      for (const s of shots) {
-        const A = await load(s.a)
-        const B = await load(s.b)
-        let x0 = Infinity, y0 = Infinity, x1 = -1, y1 = -1
-        for (let y = 0; y < A.h; y++)
-          for (let x = 0; x < A.w; x++) {
-            const p = (y * A.w + x) * 4
-            if (Math.abs(A.d[p] - B.d[p]) + Math.abs(A.d[p + 1] - B.d[p + 1]) + Math.abs(A.d[p + 2] - B.d[p + 2]) > 90) {
-              if (x < x0) x0 = x
-              if (x > x1) x1 = x
-              if (y < y0) y0 = y
-              if (y > y1) y1 = y
-            }
-          }
-        out.push(x1 < 0 ? null : [x0, y0, x1 + 1, y1 + 1, A.w, A.h])
-      }
-      return out
-    }, shots)
-    const dpr = await page.evaluate(() => devicePixelRatio)
-    const res: InkRow[] = []
-    rows.forEach((r, k) => {
-      const b = bounds[k]
-      if (!b) return
-      const [x0, y0, x1, y1, W, H] = b.map((v) => v / dpr)
-      res.push({ what: r.what, w: W, h: H, top: y0, bottom: H - y1, left: x0, right: W - x1 })
-    })
-    // the medallions: the letter's ink read from its own canvas
-    const meds = await page.evaluate(() =>
-      [...document.querySelectorAll<HTMLCanvasElement>('.med canvas')].map((c) => {
-        const x = c.getContext('2d')!
-        const d = x.getImageData(0, 0, c.width, c.height).data
-        let x0 = Infinity, y0 = Infinity, x1 = -1, y1 = -1
-        for (let y = 0; y < c.height; y++)
-          for (let xx = 0; xx < c.width; xx++)
-            if (d[(y * c.width + xx) * 4 + 3] > 60) {
-              if (xx < x0) x0 = xx
-              if (xx > x1) x1 = xx
-              if (y < y0) y0 = y
-              if (y > y1) y1 = y
-            }
-        const k = c.width / c.getBoundingClientRect().width
-        return { what: `.med «${c.dataset.l}»`, w: c.width / k, h: c.height / k, top: y0 / k, bottom: (c.height - y1 - 1) / k, left: x0 / k, right: (c.width - x1 - 1) / k }
-      }),
-    )
-    return [...res, ...meds]
-  } finally {
-    await blank.close()
-  }
-}
 
 test.describe('every text, letter and icon centred in its frame by its ink (CLAUDE.md §8, Talal 3 Dec 09:43)', () => {
   test.describe.configure({ timeout: 600_000 })
