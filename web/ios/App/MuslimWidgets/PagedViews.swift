@@ -254,13 +254,34 @@ struct NameBlocks {
     var blocks: [MWBlock] = []
     var heads: [AnyView] = []
     var tails: [AnyView] = []
-    /// The block of the first ayah page's ayah (NameAyahType.scale measures its pages).
+    /// The block of the first ayah page's ayah.
     var ayahBlock: Int?
 
-    /// `hafs`: how many more points the Complex's text takes than Amiri's (NameAyahType); `reading`: the reading text in
-    /// Amiri, as 1.3.2 drew it (only to measure its pages).
+    /// The label's room above a text: its line, the grade's pill, the note «النص بالعربية» under it.
+    static func headHeight(_ p: WidgetData.NamePage, s: CGFloat, grade: Bool, line: CGFloat = 1.75) -> CGFloat {
+        let note = p.inArabic.flatMap { $0.isEmpty ? nil : $0 }
+        return max(11.5 * s * line, grade && p.grade != nil ? 24 * s : 0) + (note != nil ? 10.5 * s * 1.6 : 0)
+    }
+
+    /// The ayah page's text: the Complex's, verbatim, in Hafs at `rung` (its size × the board's Amiri size, and how far
+    /// the label's and the reference's lines are drawn in towards it), set line by line at `stack` (NameAyahFit.swift);
+    /// where no Complex text came, the reading text in Amiri as 1.3.2 drew it.
+    static func ayahBlock(_ p: WidgetData.NamePage, s: CGFloat, base: CGFloat, rung: NameAyahFit.Rung, stack: MWStack?) -> MWBlock {
+        guard let uthmani = p.uthmani else {
+            let a = base * s
+            return MWBlock(part: "ayah", runs: [MWRun(text: p.text ?? "")], face: .amiri, size: a,
+                           lineGap: MWFont.amiriLineSpacing(a, cssLineHeight: 1.75), rtl: true, center: true,
+                           head: headHeight(p, s: s, grade: false), tail: 11 * s * 1.7, newPage: true)
+        }
+        let a = base * s * rung.k
+        return MWBlock(part: "ayah", runs: [MWRun(text: uthmani)], face: .hafs, size: a, rtl: true, center: true,
+                       head: headHeight(p, s: s, grade: false, line: 1.75 - 0.3 * rung.t), tail: 11 * s * (1.7 - 0.3 * rung.t),
+                       newPage: true, stack: stack)
+    }
+
+    /// `ayah`: the ayah's rung and stack, as NameAyahType.fit chose them for this box.
     init(day: WidgetData.NameDay, labels: WidgetData.Labels, s: CGFloat, base: CGFloat, fullColor: Bool,
-         hafs: CGFloat = NameAyahType.hafsScale, reading: Bool = false) {
+         ayah: (rung: NameAyahFit.Rung, stack: MWStack?)? = nil) {
         let gold = fullColor ? MW.goldInk : Color.white.opacity(0.8)
         let muted = fullColor ? MW.muted : Color.white.opacity(0.75)
         func label(_ p: WidgetData.NamePage, grade: Bool) -> (AnyView, CGFloat) {
@@ -293,14 +314,11 @@ struct NameBlocks {
         for p in day.pages {
             switch p.kind {
             case "ayah":
-                let (h, hh) = label(p, grade: false)
-                // the Complex's text in Hafs at 1.3.2's size (NameViews.swift NameAyahType), over as many lines as it needs
-                let uthmani = reading ? nil : p.uthmani
-                let a = uthmani != nil ? base * s * hafs : base * s
+                let (h, _) = label(p, grade: false)
+                // the Complex's text in Hafs at its rung (NameAyahType.fit), line by line, whole on one page if it can be
+                let r = ayah ?? (NameAyahFit.Rung(k: NameAyahType.hafsScale, t: 0), nil)
                 if ayahBlock == nil { ayahBlock = blocks.count }
-                add(MWBlock(part: "ayah", runs: [MWRun(text: uthmani ?? p.text ?? "")], face: uthmani != nil ? .hafs : .amiri, size: a,
-                            lineGap: MWFont.amiriLineSpacing(a, cssLineHeight: 1.75), rtl: true, center: true, head: hh,
-                            tail: 11 * s * 1.7, newPage: true),
+                add(NameBlocks.ayahBlock(p, s: s, base: base, rung: r.rung, stack: r.stack),
                     h, AnyView(MWLine(text: p.ref ?? "", font: MWFont.plex(11 * s, .semibold), color: gold)))
                 meaning(p)
             case "hadith":
@@ -366,10 +384,10 @@ struct NamePagedBox: View {
     }
 
     private func region(_ size: CGSize) -> some View {
-        // The ayah in the Complex's text at 1.3.2's size; whole on one page where 1.3.2 showed it whole (NameAyahType).
-        let k = NameAyahType.scale(day: day, labels: data.labels, s: s, base: base, fullColor: fullColor, size: size,
-                                   foot: 30 * s * rowScale + 6 * s, firstShrink: firstShrink, onFirst: onFirst)
-        let nb = NameBlocks(day: day, labels: data.labels, s: s, base: base, fullColor: fullColor, hafs: k)
+        // The ayah in the Complex's text at one size, whole on one page whenever it can be (NameAyahType.fit).
+        let fit = NameAyahType.fit(day: day, s: s, base: base, size: size, foot: 30 * s * rowScale + 6 * s,
+                                   firstShrink: firstShrink, onFirst: onFirst)
+        let nb = NameBlocks(day: day, labels: data.labels, s: s, base: base, fullColor: fullColor, ayah: fit)
         return MWPagedRegion(
             kind: MuslimKind.name, family: family, item: day.day, storedPage: page,
             blocks: nb.blocks,

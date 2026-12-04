@@ -102,6 +102,10 @@ struct MWBlock {
     /// Drawn in a dashed box with this padding («القراءة»).
     var inset: CGSize = .zero
     var boxed = false
+    /// Its lines set one by one at these distances (the name of the day's ayah, NameAyahFit.swift): each line ends at a
+    /// space and never before a mark (MWBreak), the lines measured at `stackedWidth` of the box (each is drawn whole,
+    /// never wrapped again), the page's height taken as it is.
+    var stack: MWStack? = nil
 
     var text: String { runs.map(\.text).joined() }
 }
@@ -112,6 +116,8 @@ struct MWFragment: Equatable {
     var range: NSRange
     var first: Bool
     var last: Bool
+    /// Its lines (a stacked block's, drawn one by one).
+    var lines: [NSRange] = []
 }
 
 enum MWPaginate {
@@ -119,6 +125,8 @@ enum MWPaginate {
     /// measured to fit always fits (SwiftUI never has more lines than CoreText counted here).
     static let widthSafety: CGFloat = 0.95
     static let heightSafety: CGFloat = 0.97
+    /// A stacked block's lines are drawn as CoreText broke them, each whole: only the ink's own overhang is kept back.
+    static let stackedWidth: CGFloat = 0.98
 
     static func ctFont(_ face: MWFace, _ size: CGFloat, bold: Bool = false) -> CTFont {
         CTFontCreateWithName((bold ? face.boldName : face.name) as CFString, size, nil)
@@ -145,12 +153,15 @@ enum MWPaginate {
         let n = a.length
         guard n > 0, !b.text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty else { return [] }
         let ts = CTTypesetterCreateWithAttributedString(a)
-        let w = Double(max(8, (width - 2 * b.inset.width) * widthSafety))
+        let w = Double(max(8, (width - 2 * b.inset.width) * (b.stack != nil ? stackedWidth : widthSafety)))
+        let ns = a.string as NSString
         var out: [NSRange] = []
         var i = 0
         while i < n {
             var len = CTTypesetterSuggestLineBreak(ts, i, w)
             if len <= 0 { len = 1 }
+            // a stacked block (the Complex's ayah): at a space only, never before a mark (MWBreak, NameAyahFit.swift)
+            if b.stack != nil { len = MWBreak.safe(ns, start: i, suggested: i + len) - i }
             out.append(NSRange(location: i, length: min(len, n - i)))
             i += len
         }
@@ -168,7 +179,7 @@ enum MWPaginate {
         var pages: [[MWFragment]] = []
         var cur: [MWFragment] = []
         var used: CGFloat = 0
-        func height() -> CGFloat { (pages.isEmpty ? first : rest) * heightSafety }
+        func height(_ exact: Bool = false) -> CGFloat { (pages.isEmpty ? first : rest) * (exact ? 1 : heightSafety) }
         func flush() {
             if !cur.isEmpty { pages.append(cur) }
             cur = []
@@ -179,8 +190,12 @@ enum MWPaginate {
             if ls.isEmpty { continue }
             if b.newPage { flush() }
             let lh = lineHeight(b), g = b.lineGap
-            func textH(_ n: Int) -> CGFloat { n <= 0 ? 0 : CGFloat(n) * lh + CGFloat(n - 1) * g + 2 * b.inset.height }
+            func textH(_ n: Int) -> CGFloat {
+                if let st = b.stack { return st.height(n) }
+                return n <= 0 ? 0 : CGFloat(n) * lh + CGFloat(n - 1) * g + 2 * b.inset.height
+            }
             func fit(_ room: CGFloat) -> Int {
+                if let st = b.stack { return st.lines(in: room) }
                 let r = room - 2 * b.inset.height
                 return r < lh ? 0 : Int(((r + g) / (lh + g)).rounded(.down))
             }
@@ -188,7 +203,7 @@ enum MWPaginate {
             while i < ls.count {
                 let isFirst = i == 0
                 let top = (cur.isEmpty ? 0 : b.gap) + (isFirst ? b.head : 0)
-                let room = height() - used - top
+                let room = height(b.stack != nil) - used - top
                 let left = ls.count - i
                 var n = min(fit(room), left)
                 // Ending here needs its tail too; else one line goes on with the tail to the next page.
@@ -203,7 +218,8 @@ enum MWPaginate {
                 }
                 let a = ls[i].location, z = ls[i + n - 1].location + ls[i + n - 1].length
                 let last = i + n == ls.count
-                cur.append(MWFragment(block: bi, range: NSRange(location: a, length: z - a), first: isFirst, last: last))
+                cur.append(MWFragment(block: bi, range: NSRange(location: a, length: z - a), first: isFirst, last: last,
+                                      lines: b.stack != nil ? Array(ls[i..<(i + n)]) : []))
                 used += top + textH(n) + (last ? b.tail : 0)
                 i += n
                 if !last { flush() }
@@ -520,6 +536,31 @@ struct MWFragmentText: View {
     var s: CGFloat = 1
 
     var body: some View {
+        if let st = block.stack, !fragment.lines.isEmpty { stacked(st) } else { flowing }
+    }
+
+    /// The Complex's ayah (NameAyahFit.swift): each line whole as CoreText broke it, its baseline `pitch` below the one
+    /// before, the block exactly as tall as the pages measured it; one text for VoiceOver.
+    private func stacked(_ st: MWStack) -> some View {
+        let lines = fragment.lines.map { MWPaginate.text(block, $0) }
+        return ZStack(alignment: .top) {
+            ForEach(Array(lines.enumerated()), id: \.offset) { i, line in
+                Text(verbatim: line)
+                    .font(block.face.font(block.size))
+                    .foregroundColor(ink)
+                    .fixedSize()
+                    .frame(maxWidth: .infinity, alignment: block.center ? .center : .leading)
+                    .offset(y: st.top + CGFloat(i) * st.pitch - st.ascent)
+            }
+        }
+        .frame(maxWidth: .infinity, alignment: .top)
+        .frame(height: st.height(lines.count), alignment: .top)
+        .environment(\.layoutDirection, block.rtl ? .rightToLeft : .leftToRight)
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(Text(verbatim: lines.joined(separator: " ")))
+    }
+
+    private var flowing: some View {
         let runs = MWPaginate.runs(block, fragment.range)
         let text = runs.reduce(Text(verbatim: "")) { acc, r in
             acc + Text(verbatim: r.text).font(block.face.font(block.size, bold: r.bold)).foregroundColor(r.dim ? dim : ink)

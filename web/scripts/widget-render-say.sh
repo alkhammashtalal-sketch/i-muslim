@@ -26,7 +26,7 @@ MAIN="$(dirname "$BIN")/widget-render-say-main/main.swift"
 mkdir -p "$(dirname "$MAIN")" && cp "$HERE/widget-render-say.swift" "$MAIN" && rm -f "$BIN"
 ARCH="$(uname -m)"; [ "$ARCH" = arm64 ] || ARCH=x86_64
 SRC=("$W/Theme.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$W/MoreViews.swift" "$W/WeatherFetch.swift"
-     "$W/CountdownViews.swift" "$W/Paging.swift" "$W/PagedViews.swift" "$W/AdhkarNav.swift")
+     "$W/CountdownViews.swift" "$W/NameAyahFit.swift" "$W/Paging.swift" "$W/PagedViews.swift" "$W/AdhkarNav.swift")
 FLAGS=(-D "MODE_$(echo "$MODE" | tr a-z A-Z)")
 xcrun --sdk iphonesimulator swiftc -O -target "$ARCH-apple-ios17.0-simulator" -sdk "$SDK" ${FLAGS[@]+"${FLAGS[@]}"} -o "$BIN" \
   "${SRC[@]}" "$MAIN" 2>&1 | grep -v "^$" || true

@@ -455,39 +455,38 @@ struct PartLabel: View {
     }
 }
 
-// MARK: - The ayah's type (add-on 0072-add279 §1-ب; Talal 4 Dec: the waqf fix without losing 1.3.2's size)
+// MARK: - The ayah's type (add-on 0072-add279 §1-ب; Talal 4 Dec: the waqf fix without losing 1.3.2's size; 02:10: one
+// size, the ayah whole on one page whenever it can be)
 
 /// The name of the day's ayah: the Complex's Uthmanic text exactly as the app wrote it (`uthmani`), in the Complex's
 /// Hafs font, its waqf marks on their words; else the reading text in Amiri, as 1.3.2. The Hafs face draws its letters
 /// smaller than Amiri at the same point size (alef 0.63 em against 0.72; an ayah's letters 1.13 to 1.23 times smaller,
 /// measured with CoreText on the two font files), so at Amiri's 19 / 16 points the ayah read smaller and fitted on one
-/// line. It takes up to `hafsScale` more points, never fewer than Amiri's, and wraps over as many lines as it needs at
-/// word breaks (the pages divide it, MWPaginate): no line limit, no shrinking to one line, and the text is never touched.
+/// line. It is set at `hafsScale` × that size, line by line, and kept whole on one page by NameAyahFit's order (space
+/// first, then smaller sizes down to Amiri's own, then more pages); the text is never touched.
 enum NameAyahType {
     /// Letter for letter as large as Amiri's (measured on the simulator: «الذي له ملك السماوات والأرض والله على كل»
     /// 778 px wide in Amiri 19, 809 in Hafs 22.4; its letters as tall).
     static let hafsScale: CGFloat = 1.18
-    /// The sizes tried, largest first; the last is Amiri's own point size, the floor.
-    static let steps: [CGFloat] = [hafsScale, 1.12, 1.06, 1]
 
-    /// An ayah that 1.3.2's Amiri showed whole on its first page of this box stays whole there: the largest step that
-    /// keeps it there (the medium's 85:9 at 1.12, instead of leaving «شَهِيدٌ» alone on a second page); its meaning, outside
-    /// Arabic, follows on the pages after it as before. One that 1.3.2 already divided takes the full size and the pages
-    /// it needs.
-    static func scale(day: WidgetData.NameDay, labels: WidgetData.Labels, s: CGFloat, base: CGFloat, fullColor: Bool,
-                      size: CGSize, foot: CGFloat, firstShrink: CGFloat, onFirst: Bool) -> CGFloat {
-        guard day.pages.contains(where: { $0.kind == "ayah" && $0.uthmani != nil }) else { return hafsScale }
-        func pages(_ nb: NameBlocks) -> Int {
-            guard let i = nb.ayahBlock else { return 0 }
-            return MWPagedRegion.pages([nb.blocks[i]], size: size, top: 0, foot: foot, inset: EdgeInsets(),
-                                       firstShrink: firstShrink, onFirstLayout: onFirst).count
+    /// The ayah's rung and stack for this box (the region's own size, pager row and first-page shrink): the first rung of
+    /// NameAyahFit.rungs at which it is whole on one page, else the selected size over more pages.
+    static func fit(day: WidgetData.NameDay, s: CGFloat, base: CGFloat, size: CGSize, foot: CGFloat, firstShrink: CGFloat,
+                    onFirst: Bool) -> (rung: NameAyahFit.Rung, stack: MWStack?)? {
+        guard let p = day.pages.first(where: { $0.kind == "ayah" }), p.uthmani != nil else { return nil }
+        var lines: [CGFloat: [NSRange]] = [:]
+        func block(_ r: NameAyahFit.Rung) -> MWBlock {
+            var b = NameBlocks.ayahBlock(p, s: s, base: base, rung: r, stack: .pending)
+            let ls = lines[r.k] ?? MWPaginate.lines(b, width: size.width)
+            lines[r.k] = ls
+            b.stack = NameAyahFit.stack(MWPaginate.attributed(b), lines: ls, font: MWPaginate.ctFont(.hafs, b.size), t: r.t)
+            return b
         }
-        let was = pages(NameBlocks(day: day, labels: labels, s: s, base: base, fullColor: fullColor, reading: true))
-        guard was <= 1 else { return hafsScale }
-        for k in steps.dropLast() where pages(NameBlocks(day: day, labels: labels, s: s, base: base, fullColor: fullColor, hafs: k)) <= 1 {
-            return k
+        let r = NameAyahFit.choose(selected: hafsScale) { r in
+            MWPagedRegion.pages([block(r)], size: size, top: 0, foot: foot, inset: EdgeInsets(), firstShrink: firstShrink,
+                                onFirstLayout: onFirst).count <= 1
         }
-        return steps[steps.count - 1]
+        return (r, block(r).stack)
     }
 
     static func text(_ p: WidgetData.NamePage) -> String { p.uthmani ?? p.text ?? "" }
