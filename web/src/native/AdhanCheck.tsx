@@ -10,6 +10,7 @@ import { PENDING_MAX } from './adhan-always'
 import { checkText } from './adhan-check-strings'
 import { platform } from './platform'
 import { navigate } from '../quran/route'
+import './adhan-always.css'
 
 const goTo = (path: string) => navigate(path)
 

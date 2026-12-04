@@ -157,3 +157,21 @@ export const withMuezzin = (p: AdhanPrefs, prayer: Prayer, m: Muezzin): AdhanPre
 
 /** The prayers whose choice is the full adhan. */
 export const fullPrayers = (p: AdhanPrefs, legacy: SoundChoice): Prayer[] => PRAYERS.filter((x) => modeFor(p, x, legacy) === 'full')
+
+/** The three choices of each prayer under the switch (Talal 18:43: «أذان / تنبيه هادئ / بدون صوت»), read from its
+ *  mode; null for a mode of the detailed list that is none of them (the phone's sound). */
+export type Simple = 'adhan' | 'calm' | 'none'
+export const SIMPLE: readonly Simple[] = ['adhan', 'calm', 'none']
+export function simpleOf(mode: AdhanMode): Simple | null {
+  if (mode === 'short' || mode === 'full') return 'adhan'
+  if (mode === 'calm' || mode === 'spoken') return 'calm'
+  if (mode === 'silent' || mode === 'vibrate') return 'none'
+  return null
+}
+/** One of the three picked: the prayer's own mode («أذان» keeps «الأذان كاملًا» when that was it). */
+export function withSimple(prefs: AdhanPrefs, legacy: SoundChoice, prayer: Prayer, s: Simple): AdhanPrefs {
+  const now = modeFor(prefs, prayer, legacy)
+  const mode: AdhanMode = s === 'adhan' ? (now === 'full' ? 'full' : 'short') : s === 'calm' ? 'calm' : 'silent'
+  return withMode(prefs, prayer, mode)
+}
+

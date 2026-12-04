@@ -16,9 +16,9 @@ import { ALL_LANGS } from '../../shared/langs'
 import { planAlerts, IOS_PENDING_LIMIT } from '../../web/src/native/bells'
 import { alarmRings, reschedule, TEST_ID, toNotification, type AlertContext, type NotifyApi } from '../../web/src/native/notify'
 import { BUNDLED_SOUNDS, MAX_ALERT_SECONDS, parseManifest, saveSoundPrefs, loadSoundPrefs, withBundled, type Ready, type SoundChoice } from '../../web/src/native/alert-sounds'
-import { ADHAN_DEFAULTS, ADHAN_KEY, loadAdhanPrefs, modeFor, MUEZZINS, muezzinFor, PRAYERS, readAdhanPrefs, saveAdhanPrefs, withMode, withMuezzin, type AdhanPrefs, type Muezzin, type Prayer } from '../../web/src/native/adhan-prefs'
+import { ADHAN_DEFAULTS, ADHAN_KEY, loadAdhanPrefs, modeFor, MUEZZINS, muezzinFor, PRAYERS, readAdhanPrefs, saveAdhanPrefs, SIMPLE, simpleOf, withMode, withMuezzin, withSimple, type AdhanPrefs, type Muezzin, type Prayer } from '../../web/src/native/adhan-prefs'
 import { muezzinsFor, shortId, SILENCE_IOS } from '../../web/src/native/adhan-sound'
-import { adhanChecks, alarmClip, alwaysAlarmItems, expectedSounds, simpleOf, staleSounds, withSimple, SIMPLE, type CheckState } from '../../web/src/native/adhan-always'
+import { adhanChecks, alarmClip, alwaysAlarmItems, expectedSounds, staleSounds, type CheckState } from '../../web/src/native/adhan-always'
 import { ADHAN_CHECK_TEXT } from '../../web/src/native/adhan-check-strings'
 import { adhanItems, serviceFile } from '../../web/src/native/android/adhan-alarm'
 import { withMuezzinAll } from '../../web/src/native/AdhanSettings'
@@ -354,6 +354,10 @@ describe('§1 «فحص الأذان»', () => {
   it('the check and «جرّب الآن» are loaded lazily (nothing before the first screen)', () => {
     const s = read('web/src/native/AdhanSettings.tsx')
     expect(s).toContain("lazy(() => import('./AdhanCheck')")
+    // nothing of adhan-always.ts is a static part of the settings' chunk (its file name would be listed before the first screen)
+    expect(s).not.toMatch(/^import .*from '\.\/adhan-always'/m)
+    // the new rules in a style sheet of their own, read with the settings (not the first screen's adhan-settings.css)
+    expect(read('web/src/native/adhan-settings.css')).not.toContain('adhan-check')
     expect(s).not.toMatch(/^import .*from '\.\/adhan-check-device'/m)
     expect(s).toContain("d.tryAdhan(lang, open ?? 'dhuhr')")
   })

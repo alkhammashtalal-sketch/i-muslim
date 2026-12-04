@@ -10,7 +10,7 @@
 //   - Critical Alerts need Apple's own entitlement: not assumed.
 // The notification keeps the same clip beside the alarm (§1: neither is made silent because the other exists).
 import { BUNDLED_SOUNDS, type Ready, type SoundChoice } from './alert-sounds'
-import { DEFAULT_MUEZZIN, isPrayer, modeFor, muezzinFor, PRAYERS, withMode, type AdhanMode, type AdhanPrefs, type Prayer } from './adhan-prefs'
+import { DEFAULT_MUEZZIN, isPrayer, modeFor, muezzinFor, PRAYERS, type AdhanMode, type AdhanPrefs, type Prayer } from './adhan-prefs'
 import { entrySound, shortId, type Caps } from './adhan-sound'
 
 /** The modes that ring the muezzin's voice, so the «always» alarm rings with them. */
@@ -36,22 +36,8 @@ export function alwaysAlarmItems(prefs: AdhanPrefs, legacy: SoundChoice, bells: 
   return out
 }
 
-/** The three choices of each prayer under the switch (Talal 18:43: «أذان / تنبيه هادئ / بدون صوت»), read from its
- *  mode; null for a mode of the detailed list that is none of them (the phone's sound). */
-export type Simple = 'adhan' | 'calm' | 'none'
-export const SIMPLE: readonly Simple[] = ['adhan', 'calm', 'none']
-export function simpleOf(mode: AdhanMode): Simple | null {
-  if (mode === 'short' || mode === 'full') return 'adhan'
-  if (mode === 'calm' || mode === 'spoken') return 'calm'
-  if (mode === 'silent' || mode === 'vibrate') return 'none'
-  return null
-}
-/** One of the three picked: the prayer's own mode («أذان» keeps «الأذان كاملًا» when that was it). */
-export function withSimple(prefs: AdhanPrefs, legacy: SoundChoice, prayer: Prayer, s: Simple): AdhanPrefs {
-  const now = modeFor(prefs, prayer, legacy)
-  const mode: AdhanMode = s === 'adhan' ? (now === 'full' ? 'full' : 'short') : s === 'calm' ? 'calm' : 'silent'
-  return withMode(prefs, prayer, mode)
-}
+// The three choices of each prayer (أذان / تنبيه هادئ / بدون صوت) are in adhan-prefs.ts (SIMPLE, simpleOf, withSimple), so
+// the settings read them without this module before the first scheduling.
 
 /** What each prayer's notification must carry now (adhan-sound.ts entrySound, the scheduler's own rule): the iPhone's
  *  file name, or Android's channel; undefined: no sound (only «صامت» chooses that). */

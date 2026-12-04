@@ -24,6 +24,7 @@ import type { ExtraReminders } from './reminders'
 import type { PreAlert } from './pre-prayer'
 import { platform } from './platform'
 import { WIDGET_STRINGS } from './widget-strings'
+import { syncWidgets } from './widget-data'
 import { fullPrayers, loadAdhanPrefs, saveAdhanPrefs, type AdhanPrefs } from './adhan-prefs'
 import { adhanCaps } from './adhan-device'
 import type { Caps } from './adhan-sound'
@@ -84,9 +85,8 @@ const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
       // The alarms take their times from the widgets' file: written first, so they are this plan's times (a new place
       // or day), and the native side's «no adhan twice» matches each notification to its alarm. Twice: a write already
       // running when the plan changed is followed by one that started after it.
-      const w = await import('./widget-data')
-      await w.syncWidgets().catch(() => undefined)
-      await w.syncWidgets().catch(() => undefined)
+      await syncWidgets().catch(() => undefined)
+      await syncWidgets().catch(() => undefined)
       await configureAlarmItems(alwaysAlarmItems(a.prefs, ctx.sound.choice, bells), stop, false)
       return
     }
