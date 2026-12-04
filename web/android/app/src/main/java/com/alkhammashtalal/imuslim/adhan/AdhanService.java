@@ -75,6 +75,9 @@ public class AdhanService extends Service {
         NotificationChannel c = new NotificationChannel(CHANNEL, name == null ? getString(R.string.adhan_channel) : name, NotificationManager.IMPORTANCE_HIGH);
         c.setSound(null, null);
         c.enableVibration(false);
+        // «الأذان يُسمع دائمًا» (add-on 0072-add284): with the person's «Do Not Disturb» access, the adhan's notification
+        // shows through it too (the recording itself plays on the alarm stream).
+        if (nm.isNotificationPolicyAccessGranted()) c.setBypassDnd(true);
         nm.createNotificationChannel(c);
     }
 

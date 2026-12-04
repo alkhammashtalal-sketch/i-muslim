@@ -255,7 +255,8 @@ describe('the words', () => {
     expect(silentLine('sound', t)).toBeNull()
     expect(silentLine(null, t)).toBe('إن كان جوالك على الصامت أو التركيز، فقد لا يُسمع الصوت')
     const src = read('web/src/native/AlertSettings.tsx')
-    expect(src).toContain('const silent = silentLine(null, ADHAN_SHEET_TEXT[lang] ?? ADHAN_SHEET_TEXT.ar)')
+    // shown while «الأذان يُسمع دائمًا» is off (add-on 0072-add284): with it on, the adhan's own settings say what silent does
+    expect(src).toContain('const silent = loadAdhanPrefs().always !== false ? null : silentLine(null, ADHAN_SHEET_TEXT[lang] ?? ADHAN_SHEET_TEXT.ar)')
     expect(src).toContain('data-testid="alert-silent"')
   })
 })

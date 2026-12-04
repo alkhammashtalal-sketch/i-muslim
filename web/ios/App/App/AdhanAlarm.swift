@@ -1,6 +1,8 @@
 import AppIntents
+import AVFoundation
 import Foundation
 import SwiftUI
+import UserNotifications
 #if canImport(AlarmKit)
 import AlarmKit
 #endif
@@ -27,6 +29,9 @@ enum AdhanAlarmConfig {
         /// prayer key → the verified file in Library/Sounds, or the carried one in the bundle.
         var sounds: [String: String]
         var stop: String
+        /// The person heard AlarmKit's default tone instead of the muezzin in «جرّب الآن» (add-on 0072-add284): the
+        /// notifications then keep their adhan beside the alarm. Absent in what older builds saved.
+        var keepSound: Bool?
     }
 
     static let key = "muslim.adhanAlarm.v1"
@@ -49,6 +54,43 @@ enum AdhanAlarmConfig {
     /// alertconfiguration/alertsound/named(_:)); the full Doha adhan is carried in the bundle (add-on 0072-add251 §1.2,
     /// muslim-adhan-alarm-<prayer>-<sha12>.caf), so it rings with no download and no connection.
     static func present(_ name: String?) -> Bool { whereIs(name) != nil }
+
+    /// A file the app carries in its bundle that a download also left in Library/Sounds under the same name (the same
+    /// bytes: the name carries the SHA-256's first 12 digits) goes from Library/Sounds (add-on 0072-add284): AlarmKit
+    /// plays a custom sound only from the main bundle and falls back to its default tone for one in Library/Sounds
+    /// (Apple Developer Forums 798140), and a notification finds the bundle's copy as well. Returns what went.
+    @discardableResult
+    static func dedupe() -> [String] {
+        guard let lib = FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first else { return [] }
+        let dir = lib.appendingPathComponent("Sounds")
+        guard let names = try? FileManager.default.contentsOfDirectory(atPath: dir.path) else { return [] }
+        var gone: [String] = []
+        for n in names where n.hasPrefix("muslim-") {
+            let ns = n as NSString
+            guard Bundle.main.url(forResource: ns.deletingPathExtension, withExtension: ns.pathExtension) != nil else { continue }
+            if (try? FileManager.default.removeItem(at: dir.appendingPathComponent(n))) != nil { gone.append(n) }
+        }
+        if !gone.isEmpty { NSLog("[adhan] dedupe removed %@ from Library/Sounds (carried in the bundle)", gone.joined(separator: ",")) }
+        return gone
+    }
+
+    /// AlarmKit's view of a sound (add-on 0072-add284 «فحص الأذان»): in the main bundle, its length, and whether it may
+    /// ring (bundle, a format the system plays, under 30 s).
+    static func clipInfo(_ name: String) -> [String: Any] {
+        let ns = name as NSString
+        let url = Bundle.main.url(forResource: ns.deletingPathExtension, withExtension: ns.pathExtension)
+        var library = false
+        if let lib = FileManager.default.urls(for: .libraryDirectory, in: .userDomainMask).first {
+            library = FileManager.default.fileExists(atPath: lib.appendingPathComponent("Sounds").appendingPathComponent(name).path)
+        }
+        var seconds = 0.0
+        var formatOK = false
+        if let url = url, let f = try? AVAudioFile(forReading: url) {
+            seconds = Double(f.length) / f.fileFormat.sampleRate
+            formatOK = AlertSoundsPlugin.formats.contains(f.fileFormat.streamDescription.pointee.mFormatID)
+        }
+        return ["name": name, "bundle": url != nil, "library": library, "seconds": seconds, "ok": url != nil && formatOK && seconds > 0 && seconds < 30]
+    }
 
     /// Where `present` found it: "library" (a verified download wins, as UNNotificationSound looks there first) or "bundle".
     static func whereIs(_ name: String?) -> String? {
@@ -91,17 +133,20 @@ enum AdhanAlarmScheduler {
 
     /// One renewal at a time, as FajrAlarmScheduler.renew.
     @MainActor @discardableResult
-    static func renew(now: Date = Date()) async -> Result {
+    static func renew(now: Date = Date(), sync: Bool = false) async -> Result {
         let before = tail
         let mine = Task { () -> Result in
             _ = await before?.value
-            return await renewNow(now: now)
+            let r = await renewNow(now: now)
+            if sync { await syncNotifications() }
+            return r
         }
         tail = mine
         return await mine.value
     }
 
     private static func renewNow(now: Date) async -> Result {
+        AdhanAlarmConfig.dedupe()
         let cfg = AdhanAlarmConfig.load()
         // Never chosen here: AlarmKit is not touched at all.
         guard !cfg.sounds.isEmpty || UserDefaults.standard.string(forKey: AdhanAlarmConfig.signatureKey) != nil else {
@@ -116,6 +161,12 @@ enum AdhanAlarmScheduler {
         for (p, f) in cfg.sounds { present[p] = AdhanAlarmConfig.present(f) }
         NSLog("[adhan] alarm renew auth=%@ sounds=%@", FajrAlarmScheduler.authString(AlarmManager.shared.authorizationState),
               cfg.sounds.sorted { $0.key < $1.key }.map { "\($0.key)=\($0.value)@\(AdhanAlarmConfig.whereIs($0.value) ?? "none")" }.joined(separator: ","))
+        // A clip of «الأذان يُسمع دائمًا» (under 30 s) must be in the bundle: checked at every renewal and logged, so a
+        // fallback to AlarmKit's default tone is seen in the log (add-on 0072-add284 §1).
+        for (p, f) in cfg.sounds.sorted(by: { $0.key < $1.key }) {
+            let i = AdhanAlarmConfig.clipInfo(f)
+            if (i["seconds"] as? Double ?? 0) < 30 { NSLog("[adhan] alarm clip %@=%@ bundle=%@ seconds=%.2f ok=%@", p, f, (i["bundle"] as? Bool ?? false) ? "true" : "false", i["seconds"] as? Double ?? 0, (i["ok"] as? Bool ?? false) ? "true" : "false") }
+        }
         let prayers = PrayerPlan.adhanPrayers.filter { present[$0] == true && !($0 == "fajr" && fajrAlarm) }
         let nowMs = now.timeIntervalSince1970 * 1000
         let wanted = allowed ? PrayerPlan.prayerSlots(file, prayers: prayers, now: nowMs, days: PrayerPlan.adhanDays(count: prayers.count)) : []
@@ -149,6 +200,65 @@ enum AdhanAlarmScheduler {
     }
 }
 
+@available(iOS 26.0, *)
+extension AdhanAlarmScheduler {
+    /// No adhan twice (add-on 0072-add284, Talal 4 Dec 18:43: «إن رنّ المنبّه لا يُسمع الإشعار فوقه»): a prayer's pending
+    /// notification whose time an adhan alarm of ours rings (within 90 s) goes without its sound; one whose alarm is gone
+    /// (the permission withdrawn, the alarm not set, past the alarms' days) has its clip back, so the notification is the
+    /// adhan wherever no alarm is. The clip is the name the app gave in its extra (`clip`, notify.ts). Run after the app
+    /// plans (the plugin's configure), from the background refresh and from a stop; never while the page plans.
+    static func syncNotifications(now: Date = Date()) async {
+        let center = UNUserNotificationCenter.current()
+        let authorized = AlarmManager.shared.authorizationState == .authorized
+        let keep = AdhanAlarmConfig.load().keepSound == true
+        let alarms: [Double] = authorized ? ours().compactMap { a in
+            if case .fixed(let d)? = a.schedule { return d.timeIntervalSince1970 }
+            return nil
+        } : []
+        var silenced = 0
+        var restored = 0
+        for r in await center.pendingNotificationRequests() {
+            guard let extra = r.content.userInfo["cap_extra"] as? [String: Any], let kind = extra["kind"] as? String,
+                  PrayerPlan.adhanPrayers.contains(kind), let clip = extra["clip"] as? String, !clip.isEmpty,
+                  let at = (r.trigger as? UNTimeIntervalNotificationTrigger)?.nextTriggerDate() ?? (r.trigger as? UNCalendarNotificationTrigger)?.nextTriggerDate()
+            else { continue }
+            let t = at.timeIntervalSince1970
+            let alarmed = !keep && alarms.contains { abs($0 - t) < 90 }
+            if alarmed == (r.content.sound == nil) { continue }
+            let wait = at.timeIntervalSince(now)
+            guard wait > 1, let c = r.content.mutableCopy() as? UNMutableNotificationContent else { continue }
+            c.sound = alarmed ? nil : UNNotificationSound(named: UNNotificationSoundName(clip))
+            var e = extra
+            e["alarm"] = alarmed
+            c.userInfo["cap_extra"] = e
+            do {
+                try await center.add(UNNotificationRequest(identifier: r.identifier, content: c, trigger: UNTimeIntervalNotificationTrigger(timeInterval: wait, repeats: false)))
+                if alarmed { silenced += 1 } else { restored += 1 }
+            } catch {}
+        }
+        NSLog("[adhan] sync notifications alarms=%ld silenced=%ld restored=%ld keepSound=%@", alarms.count, silenced, restored, keep ? "true" : "false")
+    }
+}
+
+/// «جرّب الآن» (add-on 0072-add284 §1): one alarm `seconds` ahead with the clip a prayer's alarm rings, under an id of its
+/// own (not «MUSLIM AD…»), so the prayers' renewal never touches it; it is gone once it has rung or been stopped.
+@available(iOS 26.0, *)
+enum AdhanAlarmTest {
+    static func run(sound: String, seconds: Double, title: String, stop: String) async -> String? {
+        guard AlarmManager.shared.authorizationState == .authorized else { return "denied" }
+        let slot = PrayerPlan.PrayerSlot(day: "2031-01-01", prayer: "dhuhr", at: (Date().timeIntervalSince1970 + seconds) * 1000, name: title)
+        do {
+            _ = try await AlarmManager.shared.schedule(id: UUID(), configuration: AdhanAlarmScheduler.configuration(slot, sound: sound, stop: stop))
+            let i = AdhanAlarmConfig.clipInfo(sound)
+            NSLog("[adhan] alarm test in %.0fs sound=%@ bundle=%@ seconds=%.2f ok=%@", seconds, sound, (i["bundle"] as? Bool ?? false) ? "true" : "false", i["seconds"] as? Double ?? 0, (i["ok"] as? Bool ?? false) ? "true" : "false")
+            return nil
+        } catch {
+            NSLog("[adhan] alarm test failed %@", "\(error)")
+            return "failed"
+        }
+    }
+}
+
 /// Runs when an adhan's alarm is stopped, in the app's process: the days ahead are set again.
 @available(iOS 26.0, *)
 struct AdhanAlarmStoppedIntent: LiveActivityIntent {
@@ -159,7 +269,7 @@ struct AdhanAlarmStoppedIntent: LiveActivityIntent {
     init() {}
 
     func perform() async throws -> some IntentResult {
-        await AdhanAlarmScheduler.renew()
+        await AdhanAlarmScheduler.renew(sync: true)
         return .result()
     }
 }

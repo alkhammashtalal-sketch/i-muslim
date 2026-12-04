@@ -199,6 +199,8 @@
          in the system's settings after the app's explanation (not USE_EXACT_ALARM, which Play keeps for alarm-clock and
          calendar apps); and the alarms set again after a restart. -->
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <!-- «الأذان يُسمع دائمًا» (add-on 0072-add284): «Do Not Disturb» access, granted by the person in the system page. -->
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <!-- «المساجد القريبة» (add-on 0067-add1, web/src/native/android/maps.ts): Google Maps when it is on the phone, else any
          maps app (geo:), else the browser. -->
