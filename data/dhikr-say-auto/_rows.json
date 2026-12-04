@@ -1,5 +1,5 @@
 {
- "_about": "Add-on 0072-add266 (add264): the pronunciation of every dhikr by rule from its vowelled Arabic, for the languages and adhkar no approved source prints one for; shown after the printed readings (web/src/v2/daily/mawaqif/say-model.ts AUTO_SAY). Built by scripts/mawaqif/say-auto.mjs (its rules are there). `ph` the phonemic form (DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes), `vowels` which approved copies gave the marks (own: the stored text; hisn: Hisn al-Muslim's Arabic, IslamHouse 2522; mushaf: source أ; hadeethenc: source ب), `quran` the ayat in it. 169 of 193 read; the rest say why.",
+ "_about": "Add-on 0072-add266 (add264): the pronunciation of every dhikr by rule from its vowelled Arabic, for the languages and adhkar no approved source prints one for; shown after the printed readings (web/src/v2/daily/mawaqif/say-model.ts AUTO_SAY). Built by scripts/mawaqif/say-auto.mjs (its rules are there). `ph` the phonemic form (DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes), `vowels` which approved copies gave the marks (own: the stored text; hisn: Hisn al-Muslim's Arabic, IslamHouse 2522; mushaf: source أ; hadeethenc: source ب), `quran` the ayat in it. 173 of 197 read; the rest say why.",
  "scheme": "DIN 31635 letters (phonemic form of scripts/names/pron.mjs), spelt by its reviewed per-script schemes",
  "from": "auto",
  "rows": {
@@ -1144,6 +1144,76 @@
    "quran": [
     "113:2"
    ]
+  },
+  "morning:3006": {
+   "ph": [
+    "allāhumma fāṭiras-samāwāti wal-ʾarḍi ʿālimal-ġaybi waš-šahādah",
+    "rabba kulli šayʾin wamalīkah",
+    "ʾašhadu ʾan lā ʾilāha ʾillā ʾant",
+    "ʾaʿūḏu bika min šarri nafsī wašarriš-šayṭāni wašarakihi waʾan ʾaqtarifa ʿalā nafsī sūʾan ʾaw ʾajurrahu ʾilā muslim"
+   ],
+   "vowels": {
+    "mushaf": 12,
+    "hisn": 20,
+    "own": 1,
+    "word": 1
+   },
+   "quran": [
+    "21:87",
+    "39:46"
+   ]
+  },
+  "evening:3006": {
+   "ph": [
+    "allāhumma fāṭiras-samāwāti wal-ʾarḍi ʿālimal-ġaybi waš-šahādah",
+    "rabba kulli šayʾin wamalīkah",
+    "ʾašhadu ʾan lā ʾilāha ʾillā ʾant",
+    "ʾaʿūḏu bika min šarri nafsī wašarriš-šayṭāni wašarakihi waʾan ʾaqtarifa ʿalā nafsī sūʾan ʾaw ʾajurrahu ʾilā muslim"
+   ],
+   "vowels": {
+    "mushaf": 12,
+    "hisn": 20,
+    "own": 1,
+    "word": 1
+   },
+   "quran": [
+    "21:87",
+    "39:46"
+   ]
+  },
+  "morning:5485": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾalukal-ʿāfiyata fid-dunyā wal-ʾāḫirah",
+    "allāhumma ʾinnī ʾasʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī",
+    "allāhummastur ʿawratī",
+    "waʾāmin rawʿātī",
+    "allāhummaḥfaẓnī min bayni yadayy",
+    "wamin ḫalfī",
+    "waʿan yamīnī",
+    "waʿan šimālī",
+    "wamin fawqī",
+    "waʾaʿūḏu biʿaẓamatika ʾan ʾuġtāla min taḥtī"
+   ],
+   "vowels": {
+    "own": 41
+   }
+  },
+  "evening:5485": {
+   "ph": [
+    "allāhumma ʾinnī ʾasʾalukal-ʿāfiyata fid-dunyā wal-ʾāḫirah",
+    "allāhumma ʾinnī ʾasʾalukal-ʿafwa wal-ʿāfiyata fī dīnī wadunyāya waʾahlī wamālī",
+    "allāhummastur ʿawratī",
+    "waʾāmin rawʿātī",
+    "allāhummaḥfaẓnī min bayni yadayy",
+    "wamin ḫalfī",
+    "waʿan yamīnī",
+    "waʿan šimālī",
+    "wamin fawqī",
+    "waʾaʿūḏu biʿaẓamatika ʾan ʾuġtāla min taḥtī"
+   ],
+   "vowels": {
+    "own": 41
+   }
   },
   "mq:travel-0": {
    "ph": [

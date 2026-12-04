@@ -13,12 +13,20 @@ export const MORNING_EVENING = '301'
 
 // 0048-add1 §ب (Talal 14 October 09:23): «أذكار الصباح» and «أذكار المساء» as two lists in place of the one, from
 // data/adhkar-split.json, shown only once the coordinator has reviewed it (its status «reviewed»): until then the one list.
-export type AdhkarPart = 'morning' | 'evening'
-export const PARTS: AdhkarPart[] = ['morning', 'evening']
+// Add-on 0072-add279 §2 (Talal 3 Dec 10:46: «عدم الخلط بين أذكار المساء وأذكار الليل وأذكار النوم»): «أذكار الليل» a list
+// of its own, after the two, in place of the evening list's end («من أذكار الليل», 0048-add4 أ).
+export type AdhkarPart = 'morning' | 'evening' | 'night'
+export const PARTS: AdhkarPart[] = ['morning', 'evening', 'night']
 type SplitItem = {
   id: string
   parts: AdhkarPart[]
   night?: boolean
+  /** add279 §3: a hadith of another HadeethEnc category that names the morning and the evening, served with 301's. */
+  extra?: boolean
+  /** add279: proposed to the coordinator; in no list until the review takes this mark off (as the highlights' rule 4). */
+  proposed?: string
+  /** add279 §2: the widget's line for a dhikr that is reading the Quran, the hadith's own words naming what is read. */
+  widget?: string
   segments: Partial<Record<AdhkarPart, number[]>>
   box?: Partial<Record<AdhkarPart, number[]>>
   compose?: Partial<Record<AdhkarPart, Compose>>
@@ -38,9 +46,16 @@ export type QuranRange = { s: number; from?: number; to?: number }
 const SPLIT = split as { status: string; items: SplitItem[] }
 export const ADHKAR_SPLIT = SPLIT.status === 'reviewed'
 export type AdhkarChip = (typeof CATS)[number] | AdhkarPart
-/** The chips: the two lists first in place of «الصباح والمساء» when they are two. */
+/** The chips: the three lists first in place of «الصباح والمساء» when they are split. */
 export const chipsOf = (twoLists = ADHKAR_SPLIT): AdhkarChip[] => (twoLists ? [...PARTS, ...CATS.filter((c) => c !== MORNING_EVENING)] : [...CATS])
-export const isPart = (c: string): c is AdhkarPart => c === 'morning' || c === 'evening'
+export const isPart = (c: string): c is AdhkarPart => c === 'morning' || c === 'evening' || c === 'night'
+
+/** add279: a test's preview of what is proposed (e2e only), as the situations' __mawaqifPreview. */
+const preview = () => !!(globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview
+/** The split's hadiths of other categories, which the Worker serves with 301's (worker/src/adhkar.ts). */
+export const EXTRA_IDS = SPLIT.items.filter((x) => x.extra).map((x) => x.id)
+/** add279 §2: the hadith's own words naming what is read, for the widget's page of a recitation. */
+export const widgetLineOf = (id: string) => SPLIT.items.find((x) => x.id === id)?.widget ?? null
 
 /** The night's adhkar (0048-add4 أ): at the end of «أذكار المساء», under «من أذكار الليل». */
 export const isNightDhikr = (id: string) => SPLIT.items.some((x) => x.id === id && x.night)
@@ -73,6 +88,7 @@ export function partItems(items: ToolHadith[], part: AdhkarPart): AdhkarItem[] {
   const mine = items.flatMap((h) => {
     const x = byId.get(h.id)
     if (!x?.parts.includes(part)) return []
+    if (x.proposed && !preview()) return []
     const all = h.highlights ?? []
     const at = (ix: number[]) => (all.length ? ix.map((i) => all[i]).filter((t): t is string => !!t) : [])
     const pick = x.segments[part] ?? []
@@ -94,6 +110,11 @@ export function partItems(items: ToolHadith[], part: AdhkarPart): AdhkarItem[] {
   })
   return [...mine.filter((h) => !isNightDhikr(h.id)), ...mine.filter((h) => isNightDhikr(h.id))]
 }
+
+/** add-on 0072-add279 §2: the list's dhikrs the iPhone's adhkar widget shows, in order: those with words to say, and
+ *  the recitations by the hadith's own words naming them (`widget`). The widget's `?i=` is a place in this list, so the
+ *  page and the widget count alike. */
+export const widgetItems = (items: AdhkarItem[]): AdhkarItem[] => items.filter((h) => (h.quran ? !!widgetLineOf(h.id) : h.box.length > 0))
 
 /** The box's words: the segments joined by a comma where the first does not end in one, nothing of ours between. */
 export const boxText = (segs: string[]) => segs.reduce((acc, x) => (acc ? `${acc}${/[،,.؛:]$/.test(acc) ? ' ' : '، '}${x}` : x), '')
