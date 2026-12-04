@@ -10,11 +10,12 @@
 //   else it fills its own box (a page of the widget's size).
 // - The scale is the box's width over the board's page (328); the stars' over the widget board's 380 where asked.
 // - Nothing moves: a new time is simply there.
-import { useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { skyLightLayers, type Layer, type Light } from './time-light'
 import { PAGE_BOARD, PAGE_STAR_SEED, paperLightLayers } from './paper-light'
 import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type SkyClear, type SkyStar } from './sky-stars'
 import './time-light.css'
+import { watchCardInk } from './name-card-ink'
 
 /** «ضوء الوقت» on the sky (add-on 0072-add283): SkyLight's layers (time-light.ts) over the painting's lapis and its
  *  stars, at the header's own scale (its width over the widget board's 380) and size. Above the shamsa's picture and
@@ -79,6 +80,13 @@ export function PaperLight({ light, rtl, sticky = false, ground = false }: { lig
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(place) : null
     ro?.observe(box)
     return () => ro?.disconnect()
+  }, [])
+  // The «هو الله» card's framed texts centred by their ink (name-card-ink.ts; CLAUDE.md §8, Talal 4 Dec 13:20): started
+  // here, with this part every card draws and reads lazily, so none of it is read before the first screen (the size
+  // budget, worker/test/budget-0072-add160.test.ts); the card is this layer's parent.
+  useEffect(() => {
+    const card = first.current?.parentElement
+    return card?.matches('.nc') ? watchCardInk(card) : undefined
   }, [])
   const layers = pageLayers(light, k, rtl, ground)
   // one empty layer keeps the measure when the time has none (Dhuhr on the paper)

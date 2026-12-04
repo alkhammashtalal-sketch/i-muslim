@@ -1,0 +1,31 @@
+/* The «هو الله» card's framed texts centred by their ink (CLAUDE.md §8 «التوسيط البصري»; Talal 4 Dec 13:20): the listen
+ * pill, the footer's buttons, «اقرأ المزيد», the previous and next names and «كل الأسماء». ink-centre.ts reads each one's
+ * letters and icons and sets --ink-x/--ink-y on it (px); its padding moves the content by them, the sums kept, so no
+ * frame changes size. Loaded with name-card-ink.ts and TimeLayers.tsx, after the first screen (its sheet stays as it was);
+ * until then each frame is as name-card.css draws it. */
+
+/* «استمع»: the pill in the middle of its 44 px tap area (it sat on the button's line); listen.css's 0 12px 0 10px with
+ * 4 px above and under to move in (the pill keeps its 32 px). */
+.nc .nc-head .nc-listen .hear-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.nc .nc-head .nc-listen .hear-in {
+  padding: calc(4px + var(--ink-y, 0px)) calc(12px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(10px + var(--ink-x, 0px));
+}
+/* «شارك», «اصنع كروتًا», the name in «القواعد المثلى»: name-card.css's 4px 16px. */
+.nc .nc-btn {
+  padding: calc(4px + var(--ink-y, 0px)) calc(16px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(16px + var(--ink-x, 0px));
+}
+/* «اقرأ المزيد», «أكمل القراءة»: name-card.css's 0 24px, with 6 px above and under to move in (min-height 48 holds). */
+.nc .nc-more {
+  padding: calc(6px + var(--ink-y, 0px)) calc(24px - var(--ink-x, 0px)) calc(6px - var(--ink-y, 0px)) calc(24px + var(--ink-x, 0px));
+}
+/* The previous and next names, «كل الأسماء»: name-day.css's 8 px above and under; across they keep the start and the
+ * end, as designed (--ink-y only). */
+.nc .nd-nav a,
+.nc a.nd-all {
+  padding-top: calc(8px + var(--ink-y, 0px));
+  padding-bottom: calc(8px - var(--ink-y, 0px));
+}

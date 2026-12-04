@@ -256,10 +256,12 @@ async function contrast(page: Page, box: Locator) {
 }
 
 /** The framed texts centred by their ink (CLAUDE.md §8, 3 Dec): each frame shot as it is and with its text and icons
- *  made transparent; the rows that differ are the ink; the gap above it and the gap under it within 1.5 px, or 4 % of
- *  the frame's height. */
-type Ink = { label: string; above: number; under: number; h: number; off: boolean }
-async function inkCentred(page: Page, frames: Locator) {
+ *  made transparent; the pixels that differ are the ink; the gap above it and the gap under it within 1.5 px, or 4 % of
+ *  the frame's height, and (axes 'both') the gap at its start and at its end the same. The shot is on whole CSS pixels
+ *  round the frame at the screen's own scale (a fractional clip is rounded by the browser, which moved the measure by up
+ *  to half a pixel on one side), and the frame's edges are placed in it from its box. */
+type Ink = { label: string; above: number; under: number; start: number; end: number; h: number; off: boolean }
+async function inkCentred(page: Page, frames: Locator, axes: 'y' | 'both' = 'y') {
   const bad: string[] = []
   const all: Ink[] = []
   let n = 0
@@ -269,11 +271,11 @@ async function inkCentred(page: Page, frames: Locator) {
     await page.waitForTimeout(80)
     const bb = await f.boundingBox()
     if (!bb || bb.height < 8) continue
-    const clip = { x: bb.x, y: bb.y, width: bb.width, height: bb.height }
-    const a = await page.screenshot({ clip, animations: 'disabled', scale: 'css' })
+    const clip = { x: Math.floor(bb.x) - 2, y: Math.floor(bb.y) - 2, width: Math.ceil(bb.x + bb.width) - Math.floor(bb.x) + 4, height: Math.ceil(bb.y + bb.height) - Math.floor(bb.y) + 4 }
+    const a = await page.screenshot({ clip, animations: 'disabled' })
     await f.evaluate((x) => x.setAttribute('data-ink-off', ''))
     const tag = await page.addStyleTag({ content: '[data-ink-off], [data-ink-off] * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important }' })
-    const b = await page.screenshot({ clip, animations: 'disabled', scale: 'css' })
+    const b = await page.screenshot({ clip, animations: 'disabled' })
     await tag.evaluate((x) => x.remove())
     await f.evaluate((x) => x.removeAttribute('data-ink-off'))
     const r = await page.evaluate(
@@ -297,36 +299,59 @@ async function inkCentred(page: Page, frames: Locator) {
           diff[k] = Math.abs(da.data[i] - db.data[i]) + Math.abs(da.data[i + 1] - db.data[i + 1]) + Math.abs(da.data[i + 2] - db.data[i + 2])
           max = Math.max(max, diff[k])
         }
+        const th = Math.max(60, max / 3)
         let first = -1
         let last = -1
-        for (let y = 0; y < da.height; y++) {
-          let ink = false
-          for (let x = 0; x < da.width && !ink; x++) ink = diff[y * da.width + x] > Math.max(60, max / 3)
-          if (ink) {
-            if (first < 0) first = y
-            last = y
-          }
-        }
-        return { h: da.height, first, last }
+        let left = da.width
+        let right = -1
+        for (let y = 0; y < da.height; y++)
+          for (let x = 0; x < da.width; x++)
+            if (diff[y * da.width + x] > th) {
+              if (first < 0) first = y
+              last = y
+              left = Math.min(left, x)
+              right = Math.max(right, x)
+            }
+        return { w: da.width, first, last, left, right }
       },
       [`data:image/png;base64,${a.toString('base64')}`, `data:image/png;base64,${b.toString('base64')}`] as const,
     )
     if (r.first < 0) continue
     n++
-    const above = r.first
-    const under = r.h - 1 - r.last
+    const s = r.w / clip.width
+    // the ink's edges from the frame's edges, in CSS px (a pixel's ink reaches its far side)
+    const above = r.first / s - (bb.y - clip.y)
+    const under = bb.y + bb.height - (clip.y + (r.last + 1) / s)
+    const start = r.left / s - (bb.x - clip.x)
+    const end = bb.x + bb.width - (clip.x + (r.right + 1) / s)
     const tol = Math.max(1.5, 0.04 * bb.height)
     const label = (await f.innerText()).trim().replace(/\s+/g, ' ').slice(0, 24) || ((await f.getAttribute('class')) ?? '')
-    if (process.env.DEBUG_INK) console.log(`INK ${label} ${above}/${under} in ${Math.round(bb.height)}`)
-    const off = Math.abs(above - under) > tol
-    all.push({ label, above, under, h: Math.round(bb.height), off })
-    if (off) bad.push(`${label}: ${above}/${under} px in ${Math.round(bb.height)}`)
+    if (process.env.DEBUG_INK) console.log(`INK ${label} ${above.toFixed(2)}/${under.toFixed(2)} ${start.toFixed(2)}/${end.toFixed(2)} in ${Math.round(bb.width)}×${Math.round(bb.height)}`)
+    const offY = Math.abs(above - under) > tol + 1e-6
+    const offX = axes === 'both' && Math.abs(start - end) > tol + 1e-6
+    all.push({ label, above, under, start, end, h: Math.round(bb.height), off: offY || offX })
+    if (offY) bad.push(`${label}: above/under ${above.toFixed(1)}/${under.toFixed(1)} px in ${Math.round(bb.height)}`)
+    if (offX) bad.push(`${label}: start/end ${start.toFixed(1)}/${end.toFixed(1)} px in ${Math.round(bb.width)}`)
   }
   return { n, bad, all }
 }
 
-/** The name's page's framed texts besides the name in its disc: the buttons and links with a frame. */
-const FRAMES = '.nc-head .nc-listen button, .nc-btn, .nc-more, .nd-nav a, a.nd-all'
+/** The name's page's framed texts besides the name in its disc (CLAUDE.md §8; Talal 4 Dec 13:20): «استمع» (its pill and
+ *  its tap area), «شارك», «اصنع كروتًا», the name in «القواعد المثلى», «اقرأ المزيد», centred both ways; the previous and
+ *  next names and «كل الأسماء» up and down (across they keep their start and end, as designed). */
+const CENTRED = '.nc-head .nc-listen button, .nc-head .nc-listen .hear-in, .nc-btn, .nc-more'
+const EDGED = '.nd-nav a, a.nd-all'
+
+/** Every framed text of the card centred by its ink, hard (CLAUDE.md §8): the centred ones both ways, the edged ones up
+ *  and down. */
+async function framesCentred(page: Page, card: Locator, what: string) {
+  const c = await inkCentred(page, card.locator(CENTRED), 'both')
+  const e = await inkCentred(page, card.locator(EDGED), 'y')
+  expect(c.n, `${what}: the centred frames`).toBeGreaterThanOrEqual(5)
+  expect(e.n, `${what}: the nav's frames`).toBeGreaterThanOrEqual(1)
+  expect([...c.bad, ...e.bad], `${what}: off the middle by their ink`).toEqual([])
+  return [...c.all, ...e.all]
+}
 
 for (const lang of ['ar', 'en', 'ur', 'fr'])
   test(`the name's page in the six lights: ${lang}`, async ({ page }) => {
@@ -337,7 +362,6 @@ for (const lang of ['ar', 'en', 'ur', 'fr'])
     // Dhuhr first: its paper has no light (the board's), so its frames are the page as it was, the reference below
     const order: Light[] = ONLY ?? ['dhuhr', ...LIGHTS.filter((x) => x !== 'dhuhr')]
     let noon: Ink[] | null = null
-    const before: string[] = []
     for (const light of order) {
       const card = await namePage(page, lang, light)
       // the widget's state, from the prayer engine (day-clock.ts)
@@ -370,28 +394,41 @@ for (const lang of ['ar', 'en', 'ur', 'fr'])
       const c = await contrast(page, card)
       expect(c.n).toBeGreaterThan(15)
       expect(c.bad, `${lang} ${light}`).toEqual([])
-      // the name in its disc centred by its ink in every light; every other framed text where it stands at Dhuhr
-      // (the light moves no ink): a frame already off its centre before this change is listed, not hidden
+      // the name in its disc centred by its ink in every light
       const disc = await inkCentred(page, card.locator('.nc-disc'))
       expect(disc.n).toBe(1)
       expect(disc.bad, `${lang} ${light}: the name in its disc`).toEqual([])
-      const ink = await inkCentred(page, card.locator(FRAMES))
-      expect(ink.n).toBeGreaterThan(3)
-      if (!noon) {
-        noon = ink.all
-        before.push(...ink.all.filter((x) => x.off).map((x) => `${x.label} ${x.above}/${x.under} in ${x.h}`))
-      } else
+      // every framed text centred by its ink, hard (Talal 4 Dec 13:20: they were 1 to 6 px off before), and the light
+      // moving none of them
+      const ink = { all: await framesCentred(page, card, `${lang} ${light}`) }
+      if (!noon) noon = ink.all
+      else
         for (const x of ink.all) {
           const ref = noon.find((y) => y.label === x.label)
           if (ref) expect(Math.abs(x.above - x.under - (ref.above - ref.under)), `${lang} ${light}: «${x.label}» moved off where it stands at Dhuhr`).toBeLessThanOrEqual(1.5)
         }
-      report.push(`${light}: ${c.n} texts, worst ${c.worst.toFixed(2)}:1; ${ink.n + 1} frames`)
+      report.push(`${light}: ${c.n} texts, worst ${c.worst.toFixed(2)}:1; ${ink.all.length + 1} frames`)
       texts.push(await card.innerText())
     }
     // the light never changes a letter: the same text in the six lights
     for (const t of texts) expect(t).toBe(texts[0])
     test.info().annotations.push({ type: 'gates', description: `${lang}: ${report.join(' | ')}` })
-    if (before.length) test.info().annotations.push({ type: 'open: off-centre before this change (§8)', description: `${lang}: ${before.join(' | ')}` })
+  })
+
+// The same frames at the four widths of §8 (320, 390, 768, 1440), by day and by night (Talal 4 Dec 13:20).
+for (const lang of ['ar', 'en', 'ur', 'fr'])
+  test(`the name's page's framed texts by their ink at 320, 390, 768 and 1440: ${lang}`, async ({ browser }) => {
+    test.setTimeout(240_000)
+    for (const width of [320, 390, 768, 1440])
+      for (const light of ['dhuhr', 'night'] as const) {
+        const desk = width >= 1024
+        const ctx = await browser.newContext({ viewport: { width, height: 900 }, deviceScaleFactor: 2, isMobile: !desk, hasTouch: !desk, timezoneId: 'Asia/Riyadh', serviceWorkers: 'block', locale: 'ar' })
+        const page = await ctx.newPage()
+        const card = await namePage(page, lang, light)
+        await expect(card).toHaveAttribute('data-light', light)
+        await framesCentred(page, card, `${lang} ${width} ${light}`)
+        await ctx.close()
+      }
   })
 
 test('a bound crossed while the page is open: Asr turns to Maghrib with no reload', async ({ page }) => {
