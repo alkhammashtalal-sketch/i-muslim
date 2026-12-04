@@ -657,13 +657,11 @@
 				504EC3011FED79650016851F /* Frameworks */,
 				504EC3021FED79650016851F /* Resources */,
 				7A1C0EA62F8D4A0100C0FFEE /* Embed Foundation Extensions */,
-				0072C2780000000000000220 /* Embed Watch Content */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				7A1C0EA92F8D4A0100C0FFEE /* PBXTargetDependency */,
-				0072C2780000000000000229 /* PBXTargetDependency */,
 			);
 			name = App;
 			packageProductDependencies = (
