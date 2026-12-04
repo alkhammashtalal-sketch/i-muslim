@@ -67,15 +67,20 @@ describe('the defaults: a person who changes nothing', () => {
     expect(adhanStored(ADHAN_DEFAULTS)).toBeNull()
     saveAdhanPrefs(loadAdhanPrefs())
     expect(store.has(ADHAN_KEY)).toBe(false)
-    expect(ADHAN_DEFAULTS).toEqual({ modes: {}, muezzin: {}, volume: 1, iqama: { on: false, min: IQAMA_DEFAULTS }, voice: {} })
+    // «الأذان يُسمع دائمًا» on by default (add-on 0072-add284), and stored only when turned off
+    expect(ADHAN_DEFAULTS).toEqual({ modes: {}, muezzin: {}, volume: 1, iqama: { on: false, min: IQAMA_DEFAULTS }, voice: {}, always: true })
   })
 
-  it('each prayer follows the one setting of 1.1–1.2 (system / calm / the opening of the adhan)', () => {
-    for (const c of ['system', 'calm', 'adhan'] as SoundChoice[]) for (const p of PRAYERS) expect(modeFor(ADHAN_DEFAULTS, p, c)).toBe(legacyMode(c))
+  it('each prayer follows the one setting of 1.1–1.2 (system / calm / the opening of the adhan); with «الأذان يُسمع دائمًا» on, «صوت النظام» reads as the adhan', () => {
+    for (const c of ['system', 'calm', 'adhan'] as SoundChoice[]) for (const p of PRAYERS) expect(modeFor({ ...ADHAN_DEFAULTS, always: false }, p, c)).toBe(legacyMode(c))
+    for (const p of PRAYERS) expect([modeFor(ADHAN_DEFAULTS, p, 'system'), modeFor(ADHAN_DEFAULTS, p, 'calm'), modeFor(ADHAN_DEFAULTS, p, 'adhan')]).toEqual(['short', 'calm', 'short'])
     expect(legacyMode('adhan')).toBe('short')
   })
 
-  it('every alert of the plan rings exactly as before, on both systems, whatever the phone holds and whatever the old setting', () => {
+  it('with «الأذان يُسمع دائمًا» off, every alert of the plan rings exactly as before, on both systems, whatever the phone holds and whatever the old setting', () => {
+    const OFF = { ...ADHAN_DEFAULTS, always: false }
+    // the prayer's extra names its sound since add-on 0072-add284 («فحص الأذان»); the rest is as before
+    const bare = (n: ReturnType<typeof toNotification>) => ({ ...n, extra: { ...n.extra, sound: undefined, clip: undefined } })
     const alerts = plan({ pre: { on: true, min: 15 }, adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 }, adhkarTexts: { title: 'مسلم', morning: 'm', evening: 'e', morningUrl: '/m', eveningUrl: '/e' } })
     expect(alerts.length).toBeGreaterThan(20)
     for (const os of ['ios', 'android'] as const)
@@ -84,9 +89,10 @@ describe('the defaults: a person who changes nothing', () => {
           for (const ts of [{ on: true, setting: 'enabled' as const }, { on: false, setting: null }])
             for (const a of alerts) {
               const before = toNotification(a, false, os, { choice, ready }, ts, 'ar')
-              const after = toNotification(a, false, os, { choice, ready, adhan: { prefs: ADHAN_DEFAULTS, caps: { alarm: {} } } }, ts, 'ar')
-              expect(after).toEqual(before)
-              expect(alarmRings(a, { platform: os, sound: { choice, ready, adhan: { prefs: ADHAN_DEFAULTS, caps: { alarm: {} } } } })).toBe(false)
+              const after = toNotification(a, false, os, { choice, ready, adhan: { prefs: OFF, caps: { alarm: {} } } }, ts, 'ar')
+              expect(bare(after)).toEqual(bare(before))
+              expect(after.extra).toEqual(before.extra)
+              expect(alarmRings(a, { platform: os, sound: { choice, ready, adhan: { prefs: OFF, caps: { alarm: {} } } } })).toBe(false)
             }
   })
 

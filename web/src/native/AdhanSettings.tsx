@@ -3,13 +3,13 @@
 // tone, the spoken reminder, vibrate only, silent), its muezzin named by place, a «استمع» beside every choice that makes
 // a sound (add-on 0072-add267 §3, SoundRows.tsx and sound-listen.ts), the volume, and the iqama reminder. A prayer the person has not touched shows, and rings, the setting above it, as before.
 // The device code is imported when used, so the web bundle never runs it.
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { num } from '../v2/daily/format'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { EMPTY_MANIFEST, usable, type SoundChoice, type SoundManifest } from './alert-sounds'
 import type { DeviceVoice } from './alert-sounds-device'
-import { ADHAN_MODES, DEFAULT_MUEZZIN, IQAMA_MINUTES, loadAdhanPrefs, modeFor, MUEZZINS, muezzinFor, PRAYERS, VOLUME_STEPS, withMode, withMuezzin, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from './adhan-prefs'
+import { ADHAN_MODES, DEFAULT_MUEZZIN, IQAMA_MINUTES, loadAdhanPrefs, modeFor, MUEZZINS, muezzinFor, PRAYERS, SIMPLE, simpleOf, VOLUME_STEPS, withMode, withMuezzin, withSimple, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer, type Simple } from './adhan-prefs'
 import { alarmId, fullId, fullOnly, muezzinsFor, shortId } from './adhan-sound'
 import { ADHAN_TEXT, prayerName, tathwibLabel } from './adhan-strings'
 import { MUEZZIN_INFO, muezzinName } from './muezzins'
@@ -23,6 +23,11 @@ import { loadPushPrefs } from '../v2/daily/push'
 import { SoundRows } from './SoundRows'
 import type { Listen } from './sound-listen'
 import './adhan-settings.css'
+import './adhan-always.css'
+import { checkText } from './adhan-check-strings'
+
+// «فحص الأذان» (add-on 0072-add284): read only when the adhan settings show, never before the first screen.
+const AdhanCheck = lazy(() => import('./AdhanCheck').then((m) => ({ default: m.AdhanCheck })))
 
 /** The modes a prayer may take on this phone: the recorded ones only when a recording for it is offered. */
 export function offeredModes(m: SoundManifest, prayer: Prayer, os: 'ios' | 'android'): AdhanMode[] {
@@ -52,7 +57,9 @@ export function withMuezzinAll(prefs: AdhanPrefs, legacy: SoundChoice, z: Muezzi
   let next = prefs
   for (const p of PRAYERS) {
     next = withMuezzin(next, p, z)
-    if (modeFor(next, p, legacy) === 'system') next = withMode(next, p, 'short')
+    // A prayer that follows «صوت النظام» takes his opening as its own choice, whether or not «الأذان يُسمع دائمًا»
+    // already reads it as the adhan (add-on 0072-add284), so turning that switch off later keeps his voice.
+    if (modeFor({ ...next, always: false }, p, legacy) === 'system') next = withMode(next, p, 'short')
   }
   return next
 }
@@ -95,6 +102,12 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
   const [tryMsg, setTryMsg] = useState<string | null>(null)
   const [soundOff, setSoundOff] = useState(false)
   const bellsOn = anyPrayerBell(loadPushPrefs().bells)
+  // «الأذان يُسمع دائمًا» (add-on 0072-add284): AlarmKit on this iPhone and its permission; the answer after «جرّب الآن».
+  const c = checkText(lang)
+  const [kit, setKit] = useState<{ supported: boolean; auth: string } | null>(null)
+  const [asked, setAsked] = useState(false)
+  const [heard, setHeard] = useState<'yes' | 'no' | null>(null)
+  const [nonce, setNonce] = useState(0)
 
   useEffect(() => {
     let alive = true
@@ -110,7 +123,11 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
     if (os === 'ios')
       void import('./adhan-alarm-ios')
         .then((a) => a.AdhanAlarm.available())
-        .then((r) => alive && setAlarm(!r.supported ? 'none' : r.auth === 'denied' ? 'denied' : 'ok'), () => undefined)
+        .then((r) => {
+          if (!alive) return
+          setAlarm(!r.supported ? 'none' : r.auth === 'denied' ? 'denied' : 'ok')
+          setKit({ supported: r.supported, auth: r.auth })
+        }, () => undefined)
     if (isAndroid()) {
       const check = () =>
         void import('./android/adhan-alarm')
@@ -244,13 +261,49 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
   const tryNow = async () => {
     setTrying(true)
     setTryMsg(null)
-    const d = await import('./adhan-try-device')
-    // The open prayer's own sound (Fajr its clip with «الصلاة خير من النوم», add-on 0072-add267 §1), else Dhuhr's.
-    const r = await d.testAdhanNow(lang, open ?? 'dhuhr').catch(() => 'error' as const)
+    setAsked(false)
+    setHeard(null)
+    const d = await import('./adhan-check-device')
+    // The open prayer's own sound (Fajr its clip with «الصلاة خير من النوم», add-on 0072-add267 §1), else Dhuhr's; with
+    // the settings as they are now (the scheduler's own rule), and the alarm beside it where it rings (add-on 0072-add284).
+    const r = await d.tryAdhan(lang, open ?? 'dhuhr').catch(() => ({ notified: 'error' as const, alarm: false }))
     setTrying(false)
     const a = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
-    if (r === 'soundOff') setSoundOff(true)
-    setTryMsg(r === 'ok' || r === 'soundOff' ? tt.testSoon.replace('{n}', num(TEST_SECONDS, lang)) : r === 'denied' ? a.denied : a.error)
+    if (r.notified === 'soundOff') setSoundOff(true)
+    setTryMsg(r.notified === 'ok' || r.notified === 'soundOff' ? tt.testSoon.replace('{n}', num(TEST_SECONDS, lang)) : r.notified === 'denied' ? a.denied : a.error)
+    // Once it has rung: did the muezzin's voice come, or the system's tone (AlarmKit's known fallback)? Asked at once,
+    // so the question waits on the screen while the app is away.
+    if (r.alarm) setAsked(true)
+  }
+
+  /** The answer after «جرّب الآن»: «لا» keeps the adhan in the notifications beside the alarm on this phone. */
+  const answer = async (h: 'yes' | 'no') => {
+    setHeard(h)
+    if (os !== 'ios') return
+    const [{ AdhanAlarm }, { alwaysAlarmItems }, { ADHAN_TEXT: AT }] = await Promise.all([import('./adhan-alarm-ios'), import('./adhan-always'), import('./adhan-strings')])
+    const items = alwaysAlarmItems(prefs, legacy, new Set(loadPushPrefs().bells))
+    await AdhanAlarm.configure({ prayers: items, stop: (AT[lang] ?? AT.ar).stop, ask: false, keepSound: h === 'no' }).catch(() => undefined)
+    setNonce((n) => n + 1)
+  }
+
+  const setAlways = async (on: boolean) => {
+    const next = { ...prefs, always: on }
+    if (on && os === 'ios' && kit?.supported && kit.auth === 'notDetermined') {
+      // The switch turned on by the person's tap: the system's prompt for the alarm, once.
+      const d = await import('./adhan-check-device')
+      const auth = await d.allowAlarm(lang).catch(() => 'notDetermined')
+      setKit({ supported: true, auth })
+    }
+    await apply(next)
+    setNonce((n) => n + 1)
+  }
+
+  const allowAlarm = async () => {
+    const d = await import('./adhan-check-device')
+    const auth = await d.allowAlarm(lang).catch(() => 'notDetermined')
+    setKit((k) => (k ? { ...k, auth } : k))
+    if (auth === 'denied') await d.runFix('settings', lang, () => undefined).catch(() => undefined)
+    setNonce((n) => n + 1)
   }
 
   const panel = (p: Prayer) => {
@@ -346,11 +399,58 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
         </span>
       </div>
       <p className="v2-set-hint">{t.intro}</p>
-      {os === 'ios' && (
+      {/* «الأذان يُسمع دائمًا (حتى على الصامت)» (add-on 0072-add284, Talal 4 Dec 18:43): on by default; only this switch
+          turns it off. */}
+      <div className="row">
+        <span className="row-label" id="adhan-always">
+          {c.always}
+        </span>
+        <span className="switch-wrap">
+          <button type="button" role="switch" className="switch" aria-checked={prefs.always !== false} aria-labelledby="adhan-always" data-testid="adhan-always" onClick={() => void setAlways(prefs.always === false)} />
+        </span>
+      </div>
+      {prefs.always !== false && (
+        <p className="v2-set-hint" data-testid="adhan-always-hint">
+          {isAndroid() ? c.alwaysAndroid : kit?.supported ? c.alwaysHint : c.alwaysOld}
+        </p>
+      )}
+      {prefs.always !== false && os === 'ios' && kit?.supported && kit.auth !== 'authorized' && (
+        <div className="adhan-ask">
+          <button type="button" className="btn" data-testid="adhan-always-allow" onClick={() => void allowAlarm()}>
+            {c.allow}
+          </button>
+        </div>
+      )}
+      <div className="row">
+        <span className="row-label" id="adhan-simple">
+          {c.perPrayer}
+        </span>
+      </div>
+      {PRAYERS.map((p) => {
+        const now = simpleOf(modeFor(prefs, p, legacy))
+        return (
+          <div key={p} className="row" data-testid={`adhan-simple-${p}`}>
+            <span className="row-label" id={`adhan-simple-${p}-label`}>
+              {prayerName(lang, p)}
+            </span>
+            <div className="segmented" role="radiogroup" aria-labelledby={`adhan-simple-${p}-label`}>
+              {SIMPLE.map((x: Simple) => (
+                <button key={x} type="button" role="radio" aria-checked={now === x} data-testid={`adhan-simple-${p}-${x}`} onClick={() => void apply(withSimple(prefs, legacy, p, x))}>
+                  {c[x]}
+                </button>
+              ))}
+            </div>
+          </div>
+        )
+      })}
+      {(os === 'ios' || isAndroid()) && (
         <>
-          <p className="v2-set-hint" data-testid="adhan-help">
-            {tt.help}
-          </p>
+          {/* The ringer line only where the silent switch still mutes the adhan (the switch off, or no alarm allowed). */}
+          {!(prefs.always !== false && (isAndroid() || (kit?.supported && kit.auth === 'authorized'))) && (
+            <p className="v2-set-hint" data-testid="adhan-help">
+              {tt.help}
+            </p>
+          )}
           {!bellsOn && (
             <p className="v2-set-hint" data-testid="adhan-bells-off">
               {tt.bellsOff}
@@ -371,6 +471,27 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
               {tryMsg}
             </p>
           )}
+          {asked && (
+            <div className="adhan-ask" role="group" aria-labelledby="adhan-heard" data-testid="adhan-heard">
+              <span className="row-label" id="adhan-heard">
+                {c.heard}
+              </span>
+              <button type="button" className="text-link" aria-pressed={heard === 'yes'} data-testid="adhan-heard-yes" onClick={() => void answer('yes')}>
+                {c.yes}
+              </button>
+              <button type="button" className="text-link" aria-pressed={heard === 'no'} data-testid="adhan-heard-no" onClick={() => void answer('no')}>
+                {c.no}
+              </button>
+            </div>
+          )}
+          {heard === 'no' && (
+            <p className="v2-set-hint" role="status" data-testid="adhan-heard-no-msg">
+              {c.heardNo}
+            </p>
+          )}
+          <Suspense fallback={null}>
+            <AdhanCheck lang={lang} nonce={nonce} />
+          </Suspense>
         </>
       )}
       {all.length > 1 && (

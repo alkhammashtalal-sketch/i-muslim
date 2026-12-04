@@ -19,7 +19,7 @@ enum MuslimBackground {
         BGTaskScheduler.shared.register(forTaskWithIdentifier: refreshID, using: nil) { task in
             guard let task = task as? BGAppRefreshTask else { task.setTaskCompleted(success: false); return }
             let work = Task {
-                await refresh()
+                await refresh(sync: true)
                 task.setTaskCompleted(success: true)
             }
             task.expirationHandler = { work.cancel() }
@@ -69,11 +69,13 @@ enum MuslimBackground {
     }
 
     /// The work itself: the alarms' days ahead, and the end of a countdown whose time has come; then the next refresh.
-    static func refresh() async {
+    /// `sync`: the prayers' notifications follow the alarms (no adhan twice, add-on 0072-add284); only where the page is
+    /// not planning them at the same moment (the background refresh).
+    static func refresh(sync: Bool = false) async {
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             await FajrAlarmScheduler.renew()
-            await AdhanAlarmScheduler.renew()
+            await AdhanAlarmScheduler.renew(sync: sync)
         }
         #endif
         if #available(iOS 16.2, *) { await PrayerCountdownRunner.endPast() }

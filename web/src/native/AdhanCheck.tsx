@@ -1,0 +1,87 @@
+// «فحص الأذان» in the adhan settings (add-on 0072-add284 §1): one row per condition the adhan needs to be heard at its
+// time with the app closed, each with ✓ or ✗ (and its words, for the screen reader), and a button that fixes it or opens
+// the right page of the system's settings, from the person's tap only. Loaded lazily by AdhanSettings.tsx, so nothing
+// of it is read before the first screen. The rows: adhan-always.ts adhanChecks; what they read: adhan-check-device.ts.
+import { useCallback, useEffect, useState } from 'react'
+import type { Lang } from '../../../shared/api'
+import { num } from '../v2/daily/format'
+import type { CheckRow, Fix } from './adhan-always'
+import { PENDING_MAX } from './adhan-always'
+import { checkText } from './adhan-check-strings'
+import { platform } from './platform'
+import { navigate } from '../quran/route'
+import './adhan-always.css'
+
+const goTo = (path: string) => navigate(path)
+
+export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) {
+  const c = checkText(lang)
+  const [rows, setRows] = useState<CheckRow[] | null>(null)
+  const [busy, setBusy] = useState(false)
+  const os = platform()
+
+  const read = useCallback(async () => {
+    setBusy(true)
+    const d = await import('./adhan-check-device')
+    const r = await d.readCheck(lang).catch(() => null)
+    setRows(r?.rows ?? null)
+    setBusy(false)
+  }, [lang])
+
+  useEffect(() => {
+    void read()
+    // Back from the system's settings: read again.
+    const back = () => document.visibilityState === 'visible' && void read()
+    document.addEventListener('visibilitychange', back)
+    return () => document.removeEventListener('visibilitychange', back)
+  }, [read, nonce])
+
+  const fix = async (f: Fix) => {
+    setBusy(true)
+    const d = await import('./adhan-check-device')
+    await d.runFix(f, lang, goTo).catch(() => undefined)
+    await read()
+  }
+
+  if (os === 'web') return null
+  const label = (r: CheckRow): string => {
+    if (r.id === 'count') return c.count.replace('{n}', num(r.n ?? 0, lang)).replace('{max}', num(PENDING_MAX, lang))
+    if (r.id === 'focus' && os === 'android') return c.dnd
+    return c[r.id]
+  }
+  const button = (f: Fix) => (f === 'ask' || f === 'alarm' ? c.allowBtn : f === 'reschedule' ? c.fixBtn : f === 'times' ? c.timesBtn : c.openBtn)
+  return (
+    <div className="adhan-check" role="group" aria-labelledby="adhan-check-title" data-testid="adhan-check">
+      <div className="row">
+        <span className="row-label" id="adhan-check-title">
+          {c.check}
+        </span>
+        <button type="button" className="text-link" disabled={busy} data-testid="adhan-check-again" onClick={() => void read()}>
+          {c.recheck}
+        </button>
+      </div>
+      {rows && (
+        <ul className="adhan-check-rows">
+          {rows.map((r) => (
+            <li key={r.id} className="adhan-check-row" data-testid={`adhan-check-${r.id}`} data-ok={r.ok === null ? 'unknown' : String(r.ok)}>
+              <span className={`adhan-check-mark ${r.ok === false ? 'is-bad' : r.ok ? 'is-ok' : 'is-unknown'}`} aria-hidden="true">
+                {r.ok === false ? '✗' : r.ok ? '✓' : '–'}
+              </span>
+              <span className="adhan-check-text">
+                <span>{label(r)}</span>
+                <span className="sr-only">{r.ok === false ? c.bad : r.ok ? c.ok : ''}</span>
+                {r.id === 'silent' && r.ok === null && <span className="adhan-check-sub">{c.silentUnknown}</span>}
+                {r.id === 'focus' && os === 'android' && r.ok === false && <span className="adhan-check-sub">{c.dndWhy}</span>}
+              </span>
+              {r.fix && (
+                <button type="button" className="text-link adhan-check-fix" disabled={busy} data-testid={`adhan-check-${r.id}-fix`} onClick={() => void fix(r.fix!)}>
+                  {button(r.fix)}
+                </button>
+              )}
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  )
+}

@@ -61,24 +61,31 @@ public class AlertSoundsPlugin extends Plugin {
     /** slot id → file name of the kept files; and channel:key → channel id for the channels made. */
     private JSObject ready() {
         JSObject out = new JSObject();
+        java.util.Set<String> kept = new java.util.HashSet<>();
         String[] names = dir().list();
         if (names != null) {
             java.util.Arrays.sort(names);
             for (String n : names) {
                 Matcher m = NAME.matcher(n);
-                if (m.matches()) out.put(m.group(1), n);
+                if (m.matches()) {
+                    out.put(m.group(1), n);
+                    kept.add(m.group(2));
+                }
             }
         }
         NotificationManager nm = getContext().getSystemService(NotificationManager.class);
         if (nm != null) {
-            for (NotificationChannel c : nm.getNotificationChannels()) {
-                String id = c.getId();
-                if (!id.startsWith("alert-")) continue;
-                String key = id.substring("alert-".length()).replaceAll("-[0-9a-f]{12}$", "");
-                out.put("channel:" + key, id);
-            }
+            // channel:<key> names the edition whose file is kept (AlertChannels.ready), never the channel the system
+            // lists last: after a new edition, the old channel's file is gone and its alert would ring nothing.
+            for (java.util.Map.Entry<String, String> e : AlertChannels.ready(channelIds(nm), kept).entrySet()) out.put(e.getKey(), e.getValue());
         }
         return out;
+    }
+
+    private static java.util.List<String> channelIds(NotificationManager nm) {
+        java.util.List<String> ids = new java.util.ArrayList<>();
+        for (NotificationChannel c : nm.getNotificationChannels()) ids.add(c.getId());
+        return ids;
     }
 
     @PluginMethod
@@ -225,6 +232,9 @@ public class AlertSoundsPlugin extends Plugin {
                     id = id + "-" + m.group(2);
                     sound = FileProvider.getUriForFile(ctx, ctx.getPackageName() + ".fileprovider", f);
                     ctx.grantUriPermission("com.android.systemui", sound, Intent.FLAG_GRANT_READ_URI_PERMISSION);
+                    // The other editions of this sound (alert-<key>-<another sha12>) ring files that are gone: deleted,
+                    // so no alert can land on them (AlertChannels.stale).
+                    for (String old : AlertChannels.stale(id, channelIds(nm))) nm.deleteNotificationChannel(old);
                 } else if (!raw.isEmpty()) {
                     int res = ctx.getResources().getIdentifier(raw, "raw", ctx.getPackageName());
                     if (res == 0) continue;

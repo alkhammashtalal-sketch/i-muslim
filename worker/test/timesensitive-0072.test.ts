@@ -121,7 +121,9 @@ describe('Android: the five entries’ own high-importance channel', () => {
       const n = toNotification(a, true, 'android', { choice: 'system', ready }, { on: true, setting: null })
       expect(n.channelId).toBe(FIVE.includes(a.kind) ? 'alert-entry-system' : 'alert-system')
       expect(n).not.toHaveProperty('interruptionLevel')
-      expect({ ...n, channelId: 'x' }).toEqual({ ...toNotification(a, true, 'android', { choice: 'system', ready }), channelId: 'x' })
+      // the prayer's extra names its channel since add-on 0072-add284 («فحص الأذان»)
+      const off = toNotification(a, true, 'android', { choice: 'system', ready })
+      expect({ ...n, channelId: 'x', extra: { ...n.extra, sound: 'x' } }).toEqual({ ...off, channelId: 'x', extra: { ...off.extra, sound: 'x' } })
     }
   })
 
@@ -129,7 +131,9 @@ describe('Android: the five entries’ own high-importance channel', () => {
     const java = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/AlertSoundsPlugin.java')
     expect(java).toContain('new NotificationChannel(id, label, NotificationManager.IMPORTANCE_HIGH)')
     expect(java).toContain('if (!key.matches("[a-z0-9-]+")) continue;')
-    expect(java).toContain('id.substring("alert-".length()).replaceAll("-[0-9a-f]{12}$", "")')
+    // The key is read back by AlertChannels (android-channels-279): alert-entry-<key>-<sha12> → entry-<key>.
+    expect(java).toContain('AlertChannels.ready(channelIds(nm), kept)')
+    expect(read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/AlertChannels.java')).toContain('Pattern.compile("^alert-([a-z0-9-]+)-([0-9a-f]{12})$")')
   })
 })
 

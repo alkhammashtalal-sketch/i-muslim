@@ -14,7 +14,16 @@ import { platform } from './platform'
 type Plugin = {
   available(): Promise<{ supported: boolean; auth: 'notDetermined' | 'denied' | 'authorized'; scheduled: number }>
   /** The person's tap: asks the system once (when not answered yet), then sets the chosen prayers' alarms. */
-  configure(o: { prayers: { prayer: Prayer; sound: string }[]; stop: string; ask: boolean }): Promise<{ ok: boolean; error?: string; scheduled: number }>
+  /** `keepSound` (add-on 0072-add284): the person heard the alarm's default tone in «جرّب الآن», so the prayers'
+   *  notifications keep their adhan beside the alarm; absent: as saved. */
+  configure(o: { prayers: { prayer: Prayer; sound: string }[]; stop: string; ask: boolean; keepSound?: boolean }): Promise<{ ok: boolean; error?: string; scheduled: number }>
+  /** «فحص الأذان» (add-on 0072-add284): each sound file as AlarmKit would take it: in the main bundle, its length and
+   *  format (a custom alarm sound plays only from the bundle, under 30 s). */
+  check(o: { sounds: string[] }): Promise<{ items: { name: string; bundle: boolean; library: boolean; seconds: number; ok: boolean }[] }>
+  /** «جرّب الآن»: one alarm in `seconds` with `sound`, apart from the prayers' own (never renewed or cancelled by them). */
+  test(o: { sound: string; seconds: number; title: string; stop: string; ask: boolean }): Promise<{ ok: boolean; error?: string }>
+  /** The person's tap on «اسمح بمنبّه الأذان»: the system's prompt when not answered yet; the answer. */
+  authorize(): Promise<{ auth: 'notDetermined' | 'denied' | 'authorized' }>
 }
 export const AdhanAlarm = registerPlugin<Plugin>('AdhanAlarm')
 
@@ -35,6 +44,12 @@ export function alarmPrayers(prefs: AdhanPrefs, full: readonly Prayer[], ready: 
     if (f && /^[A-Za-z0-9._-]+\.(caf|wav|aiff?)$/.test(f)) out.push({ prayer: p, sound: f })
   }
   return out
+}
+
+/** «الأذان يُسمع دائمًا» (add-on 0072-add284): the prayers and the clips the alarm rings (adhan-always.ts), as given. */
+export async function configureAlarmItems(items: { prayer: Prayer; sound: string }[], stop: string, ask: boolean) {
+  if (platform() !== 'ios') return { ok: false, error: 'unsupported', scheduled: 0 }
+  return AdhanAlarm.configure({ prayers: items, stop, ask }).catch(() => ({ ok: false, error: 'failed', scheduled: 0 }))
 }
 
 /** Hand the chosen prayers to AlarmKit. `ask`: from the person's tap only (the system's prompt may show). */

@@ -444,7 +444,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const perms = [...manifest.matchAll(/uses-permission android:name="android\.permission\.([A-Z_]+)"/g)].map((m) => m[1]).sort()
     // Reply 0067: the recitation with the screen off is a media playback service in the foreground.
     // «الأذان كاملًا» (add-on 0072-add163 §٣.3): the exact alarm the person grants, and setting it again after a restart.
-    expect(perms).toEqual(['ACCESS_COARSE_LOCATION', 'ACCESS_FINE_LOCATION', 'FOREGROUND_SERVICE', 'FOREGROUND_SERVICE_MEDIA_PLAYBACK', 'INTERNET', 'MODIFY_AUDIO_SETTINGS', 'RECEIVE_BOOT_COMPLETED', 'RECORD_AUDIO', 'SCHEDULE_EXACT_ALARM'])
+    // ACCESS_NOTIFICATION_POLICY: «الأذان يُسمع دائمًا» may ask the person for Do Not Disturb access (add-on 0072-add284)
+    expect(perms).toEqual(['ACCESS_COARSE_LOCATION', 'ACCESS_FINE_LOCATION', 'ACCESS_NOTIFICATION_POLICY', 'FOREGROUND_SERVICE', 'FOREGROUND_SERVICE_MEDIA_PLAYBACK', 'INTERNET', 'MODIFY_AUDIO_SETTINGS', 'RECEIVE_BOOT_COMPLETED', 'RECORD_AUDIO', 'SCHEDULE_EXACT_ALARM'])
     expect(manifest).toContain('android:supportsRtl="true"')
     // Android 10 is the oldest the plan supports and tests (reply 0066).
     expect(read('android/variables.gradle')).toMatch(/minSdkVersion = 29\n/)

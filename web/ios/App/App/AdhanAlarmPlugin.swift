@@ -14,7 +14,56 @@ public class AdhanAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "available", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "configure", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "check", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "test", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "authorize", returnType: CAPPluginReturnPromise),
     ]
+
+    static let soundName = "^[A-Za-z0-9._-]+\\.(caf|wav|aiff?)$"
+
+    /// «فحص الأذان» (add-on 0072-add284): each name as AlarmKit would take it (AdhanAlarmConfig.clipInfo).
+    @objc func check(_ call: CAPPluginCall) {
+        let names = (call.getArray("sounds", String.self) ?? []).filter { $0.range(of: Self.soundName, options: .regularExpression) != nil }
+        call.resolve(["items": names.prefix(20).map { AdhanAlarmConfig.clipInfo($0) }])
+    }
+
+    /// «اسمح بمنبّه الأذان»: the person's tap asks the system once; the answer either way.
+    @objc func authorize(_ call: CAPPluginCall) {
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            Task {
+                var auth = AlarmManager.shared.authorizationState
+                if auth == .notDetermined { auth = await FajrAlarmScheduler.requestAuthorization() }
+                call.resolve(["auth": FajrAlarmScheduler.authString(auth)])
+            }
+            return
+        }
+        #endif
+        call.resolve(["auth": "notDetermined"])
+    }
+
+    /// «جرّب الآن»: one alarm with the prayer's clip (AdhanAlarmTest), after asking when `ask` and not answered yet.
+    @objc func test(_ call: CAPPluginCall) {
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            guard let sound = call.getString("sound"), sound.range(of: Self.soundName, options: .regularExpression) != nil else {
+                call.resolve(["ok": false, "error": "input"])
+                return
+            }
+            let seconds = min(60, max(5, call.getDouble("seconds") ?? 10))
+            let title = call.getString("title") ?? ""
+            let stop = call.getString("stop") ?? "إيقاف"
+            let ask = call.getBool("ask") ?? false
+            Task {
+                if ask && AlarmManager.shared.authorizationState == .notDetermined { _ = await FajrAlarmScheduler.requestAuthorization() }
+                let err = await AdhanAlarmTest.run(sound: sound, seconds: seconds, title: title, stop: stop)
+                call.resolve(["ok": err == nil, "error": err ?? ""])
+            }
+            return
+        }
+        #endif
+        call.resolve(["ok": false, "error": "unsupported"])
+    }
 
     @objc func available(_ call: CAPPluginCall) {
         #if canImport(AlarmKit)
@@ -41,13 +90,14 @@ public class AdhanAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
             var cfg = AdhanAlarmConfig.load()
             cfg.sounds = sounds
             if let stop = call.getString("stop"), !stop.isEmpty { cfg.stop = stop }
+            if let keep = call.getBool("keepSound") { cfg.keepSound = keep }
             let ask = call.getBool("ask") ?? false
             let chosen = cfg
             Task {
                 var auth = AlarmManager.shared.authorizationState
                 if ask && !chosen.sounds.isEmpty && auth == .notDetermined { auth = await FajrAlarmScheduler.requestAuthorization() }
                 AdhanAlarmConfig.save(chosen)
-                let r = await AdhanAlarmScheduler.renew()
+                let r = await AdhanAlarmScheduler.renew(sync: true)
                 MuslimBackground.schedule()
                 if !chosen.sounds.isEmpty && auth != .authorized {
                     call.resolve(["ok": false, "error": auth == .denied ? "denied" : "notDetermined", "scheduled": r.scheduled])
