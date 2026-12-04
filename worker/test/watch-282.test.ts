@@ -405,6 +405,60 @@ describe('«الدعاء» in the app’s file (web/src/native/widget-names.ts n
   })
 })
 
+// ------------------------------------------------------------------------------------------------- the ink (CLAUDE.md §8)
+
+describe.skipIf(!swiftc)('every line of the premium screens in the middle of its box by its ink (CLAUDE.md §8)', () => {
+  const ink = path.join(dir, 'ink282')
+  beforeAll(() => {
+    fs.mkdirSync(path.join(dir, 'imain'), { recursive: true })
+    fs.copyFileSync(path.join(import.meta.dirname, 'swift/watch-282-ink.swift'), path.join(dir, 'imain/main.swift'))
+    const files = ['Shared/SkyArt.swift', 'Shared/PrayerPlan.swift', 'Shared/WatchSlice.swift', 'MuslimWatchWidgets/WatchTheme.swift', 'MuslimWatchWidgets/WatchSun.swift', 'MuslimWatchWidgets/WatchWords.swift', 'MuslimWatchWidgets/WatchArt.swift']
+    execFileSync('xcrun', ['swiftc', '-O', '-target', `${process.arch === 'arm64' ? 'arm64' : 'x86_64'}-apple-macos14.0`, '-o', ink, ...files.map((f) => path.join(IOS, f)), path.join(dir, 'imain/main.swift')], { stdio: 'pipe' })
+  }, 300_000)
+  for (const lang of ['ar', 'en', 'ur'])
+    it(`${lang}: 41, 42 and 49 mm`, async () => {
+      const data = await widgets('2026-12-10T01:00:00Z', lang)
+      const words = (run('words') as Record<string, Record<string, string>>)[lang]
+      const digits: string = data.tasbih.digits
+      const d = (s: string) => s.replace(/\d/g, (c) => digits[Number(c)])
+      const six = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
+      const times = (data.days[0].times as { key: string; name: string; text: string }[]).filter((t) => six.includes(t.key))
+      const huwa: string = data.labels.nameOfDay
+      const P = { med: 'IBMPlexSansArabic-Medium', semi: 'IBMPlexSansArabic-SemiBold', reg: 'IBMPlexSansArabic-Regular', bold: 'IBMPlexSansArabic-Bold', amiri: 'Amiri-Bold' }
+      const cases: { id: string; text: string; font: string; size: number; box: number; width: number }[] = []
+      for (const [mm, wpt] of [['41', 176], ['42', 187], ['49', 205]] as const) {
+        const k = wpt / 328
+        const W = 328 * k
+        for (const t of times) {
+          cases.push({ id: `${mm} l1 ${t.key}`, text: words.adhan.replace('{t}', t.text), font: P.med, size: 17 * k, box: 17 * 1.5 * k, width: W })
+          cases.push({ id: `${mm} name ${t.key}`, text: t.name, font: P.amiri, size: Math.max(62 * k, 34), box: Math.max(62 * k, 34) * 1.1, width: W })
+          cases.push({ id: `${mm} name70 ${t.key}`, text: t.name, font: P.amiri, size: Math.max(70 * k, 34), box: Math.max(70 * k, 34) * 1.1, width: W })
+        }
+        cases.push({ id: `${mm} soon`, text: words.soon, font: P.med, size: 17 * k, box: 17 * 1.5 * k, width: W })
+        cases.push({ id: `${mm} itsTime`, text: words.itsTime, font: P.semi, size: 21 * k, box: 21 * 1.3 * k, width: W })
+        for (const cs of [44, 52]) cases.push({ id: `${mm} count${cs}`, text: d('3:55:14'), font: P.semi, size: Math.max(cs * k, 26), box: Math.max(cs * k, 26) * 1.08, width: W })
+        cases.push({ id: `${mm} quiet`, text: words.minutes.replace('{n}', d('8')), font: P.semi, size: Math.max(52 * k, 26), box: Math.max(52 * k, 26) * 1.08, width: W })
+        cases.push({ id: `${mm} names line`, text: `${d('44')} ✦ ${huwa}`, font: P.reg, size: 18 * k, box: 18 * 1.5 * k, width: W })
+        cases.push({ id: `${mm} medal name`, text: 'العالم', font: P.amiri, size: 48 * k, box: 280 * k * 0.36, width: 280 * k * 0.36 })
+        cases.push({ id: `${mm} shamsa screen name`, text: times[0].name, font: P.amiri, size: 300 * k * (38 / 300), box: 300 * k * (38 / 300) * 1.1, width: 300 * k * 0.4 })
+        cases.push({ id: `${mm} shamsa screen count`, text: d('3:55:14'), font: P.bold, size: 300 * k * 0.1, box: 300 * k * 0.1 * 1.08, width: 300 * k * 0.4 })
+      }
+      for (const [fam, s, h] of [['41', 44, 74], ['49', 50, 82]] as const) {
+        const D = s * 1.18, kc = h / 215
+        cases.push({ id: `c${fam} circle name`, text: times[0].name, font: P.amiri, size: D * 0.085, box: D * 0.085 * 1.1, width: D * 0.4 })
+        cases.push({ id: `c${fam} circle count`, text: d('1:56:10'), font: P.bold, size: D * 0.1, box: D * 0.1 * 1.08, width: D * 0.4 })
+        cases.push({ id: `c${fam} card count`, text: d('1:56:10'), font: P.semi, size: 58 * kc, box: 58 * 1.05 * kc, width: 190 * kc })
+        cases.push({ id: `c${fam} card label`, text: words.soon, font: P.semi, size: 19 * kc, box: 19 * 1.3 * kc, width: 190 * kc })
+        cases.push({ id: `c${fam} card time`, text: words.adhan.replace('{t}', times[3].text), font: P.reg, size: 20 * kc, box: 20 * 1.3 * kc, width: 190 * kc })
+      }
+      const out = execFileSync(ink, [path.join(IOS, 'MuslimWidgets/Fonts'), put(cases)], { encoding: 'utf8' }).trim().split('\n').map((l) => JSON.parse(l))
+      expect(out).toHaveLength(cases.length)
+      for (const r of out) expect(r, JSON.stringify(r)).toMatchObject({ pass: true })
+      for (const [i, r] of out.entries()) expect(Math.abs(r.box - cases[i].box), JSON.stringify(r)).toBeLessThanOrEqual(1)
+      if (process.env.INK_DUMP) fs.writeFileSync(process.env.INK_DUMP + '-' + lang + '.json', JSON.stringify(out, null, 1))
+    }, 120_000)
+})
+
 // --------------------------------------------------------------------------------------------------------- the words
 
 describe.skipIf(!swiftc)('every new word in the app’s 32 languages (CLAUDE.md §4)', () => {
