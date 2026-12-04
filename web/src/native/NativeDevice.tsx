@@ -18,6 +18,8 @@
 //   - «ترجمة فورية» (add-on 0072-add242 §2): registered in the iPhone app on iOS 18+ (v2/pending/instant-boot.ts).
 //   - «صليت» pressed under a prayer's notification (add-on 0072-add278 §1): taken into the log at launch and at every
 //     return, iPhone only (prayer-actions.ts).
+//   - «تم» pressed under a goal's reminder or alarm (add-on 0072-add280 §3): taken into «أهدافي» at launch and at every
+//     return, on both phones (goal-device.ts); the day marked done is then not reminded again.
 //   - «بأي صوت ينبّهك وقت الصلاة؟» (add-on 0072-add172 §٣, adhan-sheet.ts): once, when a prayer's alert is first switched
 //     on (the times page's event), or at the first open after the update for a person whose alerts were on, never over
 //     the welcome page; read from the storage layer alone, so nothing at start waits for it.
@@ -48,6 +50,12 @@ import { bootInstantTranslation } from '../v2/pending/instant-boot'
 
 /** The notifications' «صليت» into the log (prayer-actions.ts), iPhone only. */
 const mergePrayed = () => import('./prayer-actions').then((m) => m.mergeInbox()).catch(() => false)
+/** The goals' «تم» into «أهدافي» (goal-device.ts); when a goal changed, the alerts are planned again without its day. */
+const mergeGoals = (lang: () => string) =>
+  import('./goal-device')
+    .then((m) => m.mergeGoalInbox())
+    .then((changed) => (changed ? rescheduleAlerts(lang()).then(() => true) : false))
+    .catch(() => false)
 
 const AdhanSoundSheet = lazy(() => import('./AdhanSoundSheet').then((m) => ({ default: m.AdhanSoundSheet })))
 
@@ -95,6 +103,7 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
   // at every return (below); never on Android (CLAUDE.md §14).
   useEffect(() => {
     if (platform() === 'ios') void mergePrayed()
+    void mergeGoals(() => now.current.lang)
   }, [])
 
   // An active day for the rating's 7/5 rule, and its check a minute later (add-on 0072-add26 §5, review.ts).
@@ -158,6 +167,7 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
       // Then «منبّه الفجر» with «الأذان مرة» takes a new edition of the short adhan, once (fajr-alarm.ts).
       void rescheduleAlerts(now.current.lang).then(() => refreshAlarmSoundNow(now.current.lang))
       if (platform() === 'ios') void mergePrayed()
+      void mergeGoals(() => now.current.lang)
       void offline?.ensureMeanings(now.current.content)
       void offline?.ensureDayFile(now.current.content)
       void warmKept(now.current.content)

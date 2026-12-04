@@ -74,10 +74,15 @@ enum MuslimBackground {
     static func refresh(sync: Bool = false) async {
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
-            await FajrAlarmScheduler.renew()
+            // The prayers' alarms first (add-on 0072-add280 §4): AlarmKit's limit has no number (maximumLimitReached), so
+            // when the Fajr alarm meets it while goals' alarms are set, those go and the Fajr alarm is set again.
+            if await FajrAlarmScheduler.renew().limit, GoalAlarmScheduler.cancelAll() { await FajrAlarmScheduler.renew() }
+            // The adhan's alarms, then the goals' in the same renewal (AdhanAlarmScheduler.renew: one scheduler).
             await AdhanAlarmScheduler.renew(sync: sync)
         }
         #endif
+        // The goals' reminders of the days ahead into the room the 64 leave, never in a prayer's place (add280 §4).
+        await GoalActions.topUp()
         if #available(iOS 16.2, *) { await PrayerCountdownRunner.endPast() }
         schedule()
     }
@@ -97,6 +102,8 @@ enum MuslimBackground {
             needed = true
         }
         if FajrAlarmConfig.load().on { needed = true }
+        // The goals' reminders kept for the days ahead (add-on 0072-add280 §4).
+        if !GoalActionsCore.items(.standard).isEmpty || !GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey).isEmpty { needed = true }
         guard needed else { return }
         let r = BGAppRefreshTaskRequest(identifier: refreshID)
         r.earliestBeginDate = max(Date().addingTimeInterval(60), earliest ?? Date().addingTimeInterval(12 * 3600))

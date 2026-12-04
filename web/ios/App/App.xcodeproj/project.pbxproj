@@ -115,6 +115,8 @@
 		0072AD2600000000000000B4 /* FastingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD2600000000000000F3 /* FastingViews.swift */; };
 		0072C2780000000000000201 /* PrayerActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2780000000000000100 /* PrayerActions.swift */; };
 		0072C2780000000000000202 /* PrayerActionsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2780000000000000101 /* PrayerActionsCore.swift */; };
+		0072C2800000000000000201 /* GoalReminders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2800000000000000100 /* GoalReminders.swift */; };
+		0072C2800000000000000202 /* GoalActionsCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2800000000000000101 /* GoalActionsCore.swift */; };
 		0072C2780000000000000203 /* WatchSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2780000000000000102 /* WatchSync.swift */; };
 		0072C2780000000000000204 /* WatchSlice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2780000000000000103 /* WatchSlice.swift */; };
 		0072C2780000000000000205 /* MuslimWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072C2780000000000000104 /* MuslimWatchApp.swift */; };
@@ -460,6 +462,8 @@
 		015804160000000000000000 /* az */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = az; path = az.lproj/AppShortcuts.strings; sourceTree = "<group>"; };
 		0072C2780000000000000100 /* PrayerActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerActions.swift; sourceTree = "<group>"; };
 		0072C2780000000000000101 /* PrayerActionsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerActionsCore.swift; sourceTree = "<group>"; };
+		0072C2800000000000000100 /* GoalReminders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalReminders.swift; sourceTree = "<group>"; };
+		0072C2800000000000000101 /* GoalActionsCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalActionsCore.swift; sourceTree = "<group>"; };
 		0072C2780000000000000102 /* WatchSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSync.swift; sourceTree = "<group>"; };
 		0072C2780000000000000103 /* WatchSlice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSlice.swift; sourceTree = "<group>"; };
 		0072C2780000000000000104 /* MuslimWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MuslimWatchApp.swift; sourceTree = "<group>"; };
@@ -550,6 +554,8 @@
 				504EC3071FED79650016851F /* AppDelegate.swift */,
 				0072C2780000000000000100 /* PrayerActions.swift */,
 				0072C2780000000000000101 /* PrayerActionsCore.swift */,
+				0072C2800000000000000100 /* GoalReminders.swift */,
+				0072C2800000000000000101 /* GoalActionsCore.swift */,
 				0072C2780000000000000102 /* WatchSync.swift */,
 				0072A1800000000000000003 /* AlertSoundsPlugin.swift */,
 				0072A1800000000000000004 /* TasbihSessionPlugin.swift */,
@@ -976,6 +982,8 @@
 				504EC3081FED79650016851F /* AppDelegate.swift in Sources */,
 				0072C2780000000000000201 /* PrayerActions.swift in Sources */,
 				0072C2780000000000000202 /* PrayerActionsCore.swift in Sources */,
+				0072C2800000000000000201 /* GoalReminders.swift in Sources */,
+				0072C2800000000000000202 /* GoalActionsCore.swift in Sources */,
 				0072C2780000000000000203 /* WatchSync.swift in Sources */,
 				0072C2780000000000000204 /* WatchSlice.swift in Sources */,
 				7A1C0E702F8D4A0100C0FFEE /* AppViewController.swift in Sources */,

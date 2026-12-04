@@ -1,0 +1,57 @@
+// One budget for everything the phone keeps pending (add-on 0072-add280 §4). iOS keeps at most 64 pending local
+// notifications for an app and silently drops the rest (bells.ts IOS_PENDING_LIMIT), so the goals' reminders take their
+// place in the same 64, in this order:
+//   1. the prayers, always: every prayer bell (the five and sunrise) of the next PRAYER_FLOOR_DAYS days;
+//   2. «منبّه الفجر»: AlarmKit's own alarms, outside the 64 (FajrAlarm.swift), set before any goal's alarm
+//      (MuslimBackground.refresh renews the Fajr and the adhan alarms first, then the goals' alarms);
+//   3. the adhkar reminders linked to the legal time (the settings' own), for the same days;
+//   4. what else the person turned on in the settings (the portion, the iqama, the reminders …) for the goals' days;
+//   5. the goals' reminders, for GOAL_DAYS days ahead only;
+//   6. then whatever of the settings' plan is left, nearest first, until the 64 are full.
+// With no goal reminder the plan is exactly the settings' plan, as before 1.3.4. The window keeps moving: the app plans
+// again at every open and every return, and the iPhone's background refresh adds the goals' days ahead into the room
+// left (GoalReminders.swift topUp), never taking a prayer's place. Android has no such limit but follows the same plan.
+// Pure: worker/test/goals-280.test.ts (it fails if more than 64 are planned or a prayer leaves for a goal).
+import type { GoalAlert } from '../daily/goal-reminders'
+import { IOS_PENDING_LIMIT, type PlannedAlert } from './bells'
+
+/** The goals are planned this many days ahead, today counted. */
+export const GOAL_DAYS = 3
+/** The prayers of this many days ahead are never given up for a goal. */
+export const PRAYER_FLOOR_DAYS = 7
+const DAY_MS = 86_400_000
+const BELLS = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'])
+const LINKED = new Set(['adhkarMorning', 'adhkarEvening'])
+export const isBell = (kind: string) => BELLS.has(kind)
+
+export type Budgeted = { alerts: (PlannedAlert | GoalAlert)[]; base: PlannedAlert[]; goals: GoalAlert[] }
+
+/** The settings' plan (`base`, bells.ts planAlerts, at most 64 in time order) and the goals' alerts, as one plan of at
+ *  most `limit`. */
+export function budgetPlan(base: readonly PlannedAlert[], goals: readonly GoalAlert[], now: number, limit = IOS_PENDING_LIMIT): Budgeted {
+  const cap = Math.max(0, Math.min(limit, IOS_PENDING_LIMIT))
+  const goalEnd = now + GOAL_DAYS * DAY_MS
+  const nearGoals = goals.filter((g) => g.at > now && g.at <= goalEnd)
+  if (!nearGoals.length) {
+    const b = base.slice(0, cap)
+    return { alerts: b, base: b, goals: [] }
+  }
+  const floorEnd = now + PRAYER_FLOOR_DAYS * DAY_MS
+  const byTime = <T extends { at: number; id: number }>(a: T, b: T) => a.at - b.at || a.id - b.id
+  const sorted = [...base].sort(byTime)
+  const tiers: (PlannedAlert | GoalAlert)[][] = [
+    sorted.filter((a) => isBell(a.kind) && a.at <= floorEnd),
+    sorted.filter((a) => LINKED.has(a.kind) && a.at <= floorEnd),
+    sorted.filter((a) => !isBell(a.kind) && !LINKED.has(a.kind) && a.at <= goalEnd),
+    [...nearGoals].sort(byTime),
+    sorted,
+  ]
+  const taken = new Set<PlannedAlert | GoalAlert>()
+  for (const tier of tiers)
+    for (const a of tier) {
+      if (taken.size >= cap) break
+      taken.add(a)
+    }
+  const alerts = [...taken].sort(byTime)
+  return { alerts, base: alerts.filter((a): a is PlannedAlert => a.kind !== 'goal'), goals: alerts.filter((a): a is GoalAlert => a.kind === 'goal') }
+}
