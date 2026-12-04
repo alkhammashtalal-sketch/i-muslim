@@ -50,6 +50,11 @@ if (HAS_HADITH)
     if (r.lang === 'ar' && !ar.has(r.id)) ar.set(r.id, r)
   }
 const sound = (r: Row) => ['sahih', 'hasan'].includes(r.class) && !r.mawquf
+/** The lists' rows as the server sends them, every highlight entry's segments (the proposed too, by the preview). */
+const rows = () => {
+  const hl = new Map(highlights.map((h) => [h.id, h.segments]))
+  return split.items.map((x) => ({ id: x.id, title: null, text: '', grade: 'صحيح', attribution: '', tier: '1', version: null, highlights: hl.get(x.id) ?? [], count: null }))
+}
 
 describe('the three lists, each in its time (add279 §2)', () => {
   it('«أذكار الصباح», «أذكار المساء» and «أذكار الليل»: the night\'s recitations in their own list, not the evening\'s', () => {
@@ -118,6 +123,52 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     g.__adhkar279Preview = true
     expect(virtuesShown() && timesShown()).toBe(true)
     delete g.__adhkar279Preview
+  })
+})
+
+describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' commas', () => {
+  it('each Ibn Baz fatwa with its own series as its page names it (28124 is «فتاوى الدروس»), and its link with its slug', () => {
+    expect(Object.fromEntries(Object.entries(binbaz).filter(([k]) => k !== '_about').map(([k, v]) => [k, (v as unknown as { series: string }).series]))).toEqual({
+      '14478': 'نور على الدرب',
+      '9949': 'نور على الدرب',
+      '11412': 'نور على الدرب',
+      '28124': 'فتاوى الدروس',
+    })
+    for (const l of Object.values(times.lists))
+      for (const x of l.say.filter((y) => y.source === 'binbaz')) {
+        // the number alone opens another fatwa: never a bare /fatwas/<n>
+        expect(x.url, String(x.fatwa)).toMatch(/^https:\/\/binbaz\.org\.sa\/fatwas\/\d+\/[^/]+$/)
+        expect((x as { seriesKind?: number }).seriesKind, String(x.fatwa)).toBe(x.fatwa === 28124 ? 3 : 2)
+      }
+    for (const [k, v] of Object.entries(binbaz)) if (k !== '_about') expect(v.url, k).toMatch(/^https:\/\/binbaz\.org\.sa\/fatwas\/\d+\/[^/]+$/)
+    for (const l of Object.keys(VIRTUE_TEXT) as (keyof typeof VIRTUE_TEXT)[]) {
+      expect(VIRTUE_TEXT[l].timesBinbaz, l).toContain('{series}')
+      expect(VIRTUE_TEXT[l].timesBinbaz, l).toContain('{n}')
+    }
+  })
+  it('the «الوقت» line only under a reward of the dhikr\'s own hadith whose words do not say the time (not 5503, not 65260\'s 6260)', () => {
+    expect(virtues.virtues.find((v) => v.id === '5503')).toMatchObject({ noWhen: true })
+    expect(virtues.virtues.find((v) => v.id === '65260')!.kind).toBe('other')
+  })
+  it.runIf(HAS_HADITH)('no box of the lists holds a comma the source does not: between two segments only the source\'s punctuation (3008\'s evening, the reviewed narrator\'s break, apart)', () => {
+    const g = globalThis as { __adhkar279Preview?: boolean }
+    g.__adhkar279Preview = true
+    const lists = PARTS.map((p) => [p, partItems(rows(), p)] as const)
+    delete g.__adhkar279Preview
+    for (const [p, items] of lists)
+      for (const h of items) {
+        if (h.quran || h.box.length < 2 || h.composed) continue
+        if (h.id === '3008') continue // «قال الراوي: أَرَاهُ قال فِيهِنَّ» between its two sayings (0031-add17 §1, reviewed)
+        const text = ar.get(h.id)!.hadeeth
+        let from = 0
+        for (let i = 0; i < h.box.length; i++) {
+          const seg = h.wording && i === 0 ? h.box[0].slice(h.wording.prefix.length) : h.box[i]
+          const at = text.indexOf(seg, from)
+          expect(at, `${h.id} ${p}`).toBeGreaterThanOrEqual(0)
+          if (i > 0) expect(text.slice(from, at), `${h.id} ${p}: between segments`).toMatch(/^[\s،,؛.«»"]*$/)
+          from = at + seg.length
+        }
+      }
   })
 })
 

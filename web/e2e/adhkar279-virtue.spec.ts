@@ -23,7 +23,7 @@ test.use({ serviceWorkers: 'block' })
 
 const SHOTS = process.env.SHOTS ?? ''
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
-type V = { id: string; kind: string; words?: string[] }
+type V = { id: string; kind: string; words?: string[]; noWhen?: boolean; explain?: unknown }
 const V_OF = new Map((virtues.virtues as V[]).map((v) => [v.id, v]))
 
 async function open(page: Page, lang: string, part: string, extra = '') {
@@ -73,7 +73,11 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
           await expect(block.locator('.dhikr-virtue-none')).toHaveText(s.virtueNone)
           await expect(block.locator('.dhikr-virtue-words')).toHaveText(`«${virtues.general.words.join(' … ')}»`)
         }
-        if (v.kind !== 'none') await expect(page.getByTestId(`virtue-cond-${id}`)).toContainText(s.timeName[part])
+        // review-1: «الوقت» only under its own hadith's reward when its words do not say it (not 5503, not 65260's 6260)
+        if (v.kind === 'stated' && !v.noWhen) await expect(page.getByTestId(`virtue-cond-${id}`)).toContainText(s.timeName[part])
+        else await expect(page.getByTestId(`virtue-cond-${id}`)).toHaveCount(0)
+        // the Arabic of the explanation always, beside a language's row (review-1, CLAUDE.md §4)
+        if (v.explain) await expect(block.locator('.dhikr-virtue-explain .txt[lang="ar"]')).toHaveCount(1)
       }
       expect(await noSideScroll(page), `${lang} ${part}: no horizontal scroll`).toBe(true)
       // §8: the list's chips, «متى تقال», and the virtues' and the times' links, centred by their ink
