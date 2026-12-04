@@ -114,7 +114,8 @@ describe('§1 every path rings Fajr with a Fajr file', () => {
     expect(tryOpening({}, 'doha', 'fajr')).toBe(IOS['adhan-fajr-short'])
     expect(tryOpening(both, 'doha')).toBe(IOS['adhan-short'])
     expect(tryOpening(both, 'egypt', 'fajr')).toBe(IOS['adhan-fajr-short'])
-    expect(read('web/src/native/AdhanSettings.tsx')).toContain("d.testAdhanNow(lang, open ?? 'dhuhr')")
+    // add-on 0072-add284: «جرّب الآن» schedules with the scheduler's own rule (adhan-check-device.ts tryAdhan)
+    expect(read('web/src/native/AdhanSettings.tsx')).toContain("d.tryAdhan(lang, open ?? 'dhuhr')")
   })
   it('«استمع» and the adhan inside the app: Fajr’s clip and Fajr’s whole adhan, on both systems', () => {
     for (const os of ['ios', 'android'] as const) {

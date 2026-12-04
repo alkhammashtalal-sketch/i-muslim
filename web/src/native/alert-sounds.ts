@@ -183,6 +183,15 @@ export const channelOf = (key: string, file?: string) => `alert-${key}${file ? `
 export const BUNDLED_SOUNDS: { ios: Partial<Record<SoundId, string>>; android: Partial<Record<SoundId, string>> } = {
   ios: {
     'adhan-short': 'muslim-adhan-short-6dee51f16e84.caf',
+    // Every approved muezzin's opening clip, carried too (add-on 0072-add284, Talal 4 Dec 18:43): an AlarmKit alarm plays
+    // a custom sound only from the main bundle (a file in Library/Sounds falls back to the default tone, Apple Developer
+    // Forums 798140), and a prayer must ring in the chosen voice with no download and no connection. Byte for byte
+    // web/public/sounds/adhan-short--<muezzin>.caf (CAF IMA4 44.1 kHz mono, 16.4–23.4 s), the names a download would get.
+    'adhan-short--daghriri': 'muslim-adhan-short--daghriri-0654bed8114f.caf',
+    'adhan-short--khoj': 'muslim-adhan-short--khoj-5167f0233a70.caf',
+    'adhan-short--afifi': 'muslim-adhan-short--afifi-b7a5f43f7c7b.caf',
+    'adhan-short--surayhi': 'muslim-adhan-short--surayhi-60cd4aeac813.caf',
+    'adhan-short--hakim': 'muslim-adhan-short--hakim-9deb57db5074.caf',
     // The Fajr clip (add-ons 0072-add267 §1, 0072-add275, Talal 2 Dec 18:30: «أبغى بس المقطع حق الصلاة خير من النوم»):
     // «الصلاة خير من النوم» twice and nothing else, cut from each muezzin's own Fajr adhan where his voice starts and
     // after the echo of the second «النوم» dies (relay/w1/0072-review-queue/adhan275/clips.md), under 30 s. Every

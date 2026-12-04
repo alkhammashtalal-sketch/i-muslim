@@ -59,9 +59,13 @@ export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
 const anyOn = (p: AlertPrefs) => p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on || !!p.iqama?.on || anyOccasionOn(p.occasions) || !!p.wird?.on || storyOn(p.stories)
 
+/** «جرّب الأذان الآن» on Android (adhan-check-device.ts): its own id, which a reschedule leaves alone. */
+export const TEST_ID = 2_000_000_284
+
 async function cancelAll(api: NotifyApi) {
   const { notifications } = await api.getPending()
-  if (notifications.length) await api.cancel({ notifications: notifications.map((n) => ({ id: n.id })) })
+  const ours = notifications.filter((n) => Number(n.id) !== TEST_ID)
+  if (ours.length) await api.cancel({ notifications: ours.map((n) => ({ id: n.id })) })
 }
 
 /** Android 12+ only: whether the user has already allowed exact alarms (never asks). */
@@ -102,8 +106,13 @@ const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: A
 
 /** Android: an entry whose full adhan the adhan service plays has no plain notification (the service shows its own,
  *  with «إيقاف»). */
-export const alarmRings = (a: PlannedAlert, ctx: Pick<AlertContext, 'platform' | 'sound'>) =>
-  ctx.platform === 'android' && isPrayer(a.kind) && !!ctx.sound?.adhan?.caps.alarm[a.kind] && modeFor(ctx.sound.adhan.prefs, a.kind, ctx.sound.choice) === 'full'
+export const alarmRings = (a: PlannedAlert, ctx: Pick<AlertContext, 'platform' | 'sound'>) => {
+  if (ctx.platform !== 'android' || !isPrayer(a.kind) || !ctx.sound?.adhan?.caps.alarm[a.kind]) return false
+  const { prefs } = ctx.sound.adhan
+  const mode = modeFor(prefs, a.kind, ctx.sound.choice)
+  // «الأذان يُسمع دائمًا» (add-on 0072-add284): the opening too, on the alarm stream.
+  return mode === 'full' || (prefs.always !== false && mode === 'short')
+}
 
 /** «حساس للوقت» (add-on 0072-add34 §ب5), iPhone only: the five prayers' entry, when the switch is on and the app carries
  *  the entitlement (alert-sounds.ts interruptionLevelFor). */
@@ -134,18 +143,27 @@ const prayerEntry = (a: PlannedAlert, platform?: AlertContext['platform'], lang 
 
 /** The plugin's notification for one planned alert, with its sound (alert-sounds.ts soundFor): a file name on iOS, a
  *  channel on Android; on the iPhone a prayer's entry also carries its buttons (prayerEntry; `tz` the place's zone). */
-export const toNotification = (a: PlannedAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang?: string, tz?: string) => ({
-  id: a.id,
-  title: a.title,
-  body: a.body,
-  schedule: { at: new Date(a.at), allowWhileIdle: true },
-  isExactNotification: exact,
-  extra: { url: a.url, kind: a.kind },
-  ...(platform === 'android' ? ANDROID_ICON : {}),
-  ...soundOf(a, platform, sound, ts, lang),
-  ...levelOf(a.kind, platform, ts),
-  ...prayerEntry(a, platform, lang, tz),
-})
+export const toNotification = (a: PlannedAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang?: string, tz?: string) => {
+  const s: { sound?: string; channelId?: string } = soundOf(a, platform, sound, ts, lang)
+  const entry = prayerEntry(a, platform, lang, tz)
+  // A prayer's entry names its sound in its extra too (add-on 0072-add284 §1): «فحص الأذان» reads the pending ones back
+  // and compares them with the chosen sound (adhan-always.ts staleSounds); the system keeps the sound itself.
+  // On the iPhone the same name rides as `clip`: the native side (AdhanAlarm.swift syncNotifications) takes the sound
+  // off while an adhan alarm rings that minute, and gives this clip back when the alarm is gone (no adhan twice).
+  const heard = isPrayer(a.kind) ? { sound: s.sound ?? s.channelId ?? '', ...(platform === 'ios' && s.sound && s.sound !== 'default' ? { clip: s.sound } : {}) } : {}
+  return {
+    id: a.id,
+    title: a.title,
+    body: a.body,
+    schedule: { at: new Date(a.at), allowWhileIdle: true },
+    isExactNotification: exact,
+    ...(platform === 'android' ? ANDROID_ICON : {}),
+    ...s,
+    ...levelOf(a.kind, platform, ts),
+    ...entry,
+    extra: { ...('extra' in entry ? entry.extra : { url: a.url, kind: a.kind }), ...heard },
+  }
+}
 
 /**
  * Put the system's pending alerts in line with the choice: nothing when everything is off, when no place is set, or

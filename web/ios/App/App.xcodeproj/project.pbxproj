@@ -24,6 +24,11 @@
 		0072D0A131000000000A0001 /* muslim-adhan-short-6dee51f16e84.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0001 /* muslim-adhan-short-6dee51f16e84.caf */; };
 		0072D0A131000000000A0002 /* muslim-adhan-fajr-short-269013e1affc.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A131000000000F0002 /* muslim-adhan-fajr-short-269013e1affc.caf */; };
 		0072D0A275000000000A0001 /* muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A275000000000F0001 /* muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf */; };
+		0072D0A284000000000A0001 /* muslim-adhan-short--afifi-b7a5f43f7c7b.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A284000000000F0001 /* muslim-adhan-short--afifi-b7a5f43f7c7b.caf */; };
+		0072D0A284000000000A0002 /* muslim-adhan-short--daghriri-0654bed8114f.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A284000000000F0002 /* muslim-adhan-short--daghriri-0654bed8114f.caf */; };
+		0072D0A284000000000A0003 /* muslim-adhan-short--khoj-5167f0233a70.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A284000000000F0003 /* muslim-adhan-short--khoj-5167f0233a70.caf */; };
+		0072D0A284000000000A0004 /* muslim-adhan-short--surayhi-60cd4aeac813.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A284000000000F0004 /* muslim-adhan-short--surayhi-60cd4aeac813.caf */; };
+		0072D0A284000000000A0005 /* muslim-adhan-short--hakim-9deb57db5074.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A284000000000F0005 /* muslim-adhan-short--hakim-9deb57db5074.caf */; };
 		0072D0A275000000000A0002 /* muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A275000000000F0002 /* muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf */; };
 		0072D0A275000000000A0003 /* muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A275000000000F0003 /* muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf */; };
 		0072D0A275000000000A0004 /* muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf in Resources */ = {isa = PBXBuildFile; fileRef = 0072D0A275000000000F0004 /* muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf */; };
@@ -240,6 +245,11 @@
 		0072D0A131000000000F0001 /* muslim-adhan-short-6dee51f16e84.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-short-6dee51f16e84.caf"; sourceTree = "<group>"; };
 		0072D0A131000000000F0002 /* muslim-adhan-fajr-short-269013e1affc.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-fajr-short-269013e1affc.caf"; sourceTree = "<group>"; };
 		0072D0A275000000000F0001 /* muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf"; sourceTree = "<group>"; };
+		0072D0A284000000000F0001 /* muslim-adhan-short--afifi-b7a5f43f7c7b.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-short--afifi-b7a5f43f7c7b.caf"; sourceTree = "<group>"; };
+		0072D0A284000000000F0002 /* muslim-adhan-short--daghriri-0654bed8114f.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-short--daghriri-0654bed8114f.caf"; sourceTree = "<group>"; };
+		0072D0A284000000000F0003 /* muslim-adhan-short--khoj-5167f0233a70.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-short--khoj-5167f0233a70.caf"; sourceTree = "<group>"; };
+		0072D0A284000000000F0004 /* muslim-adhan-short--surayhi-60cd4aeac813.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-short--surayhi-60cd4aeac813.caf"; sourceTree = "<group>"; };
+		0072D0A284000000000F0005 /* muslim-adhan-short--hakim-9deb57db5074.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-short--hakim-9deb57db5074.caf"; sourceTree = "<group>"; };
 		0072D0A275000000000F0002 /* muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf"; sourceTree = "<group>"; };
 		0072D0A275000000000F0003 /* muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf"; sourceTree = "<group>"; };
 		0072D0A275000000000F0004 /* muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf"; sourceTree = "<group>"; };
@@ -558,6 +568,11 @@
 				0072D0A131000000000F0001 /* muslim-adhan-short-6dee51f16e84.caf */,
 				0072D0A131000000000F0002 /* muslim-adhan-fajr-short-269013e1affc.caf */,
 				0072D0A275000000000F0001 /* muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf */,
+				0072D0A284000000000F0001 /* muslim-adhan-short--afifi-b7a5f43f7c7b.caf */,
+				0072D0A284000000000F0002 /* muslim-adhan-short--daghriri-0654bed8114f.caf */,
+				0072D0A284000000000F0003 /* muslim-adhan-short--khoj-5167f0233a70.caf */,
+				0072D0A284000000000F0004 /* muslim-adhan-short--surayhi-60cd4aeac813.caf */,
+				0072D0A284000000000F0005 /* muslim-adhan-short--hakim-9deb57db5074.caf */,
 				0072D0A275000000000F0002 /* muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf */,
 				0072D0A275000000000F0003 /* muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf */,
 				0072D0A275000000000F0004 /* muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf */,
@@ -878,6 +893,11 @@
 				0072D0A131000000000A0001 /* muslim-adhan-short-6dee51f16e84.caf in Resources */,
 				0072D0A131000000000A0002 /* muslim-adhan-fajr-short-269013e1affc.caf in Resources */,
 				0072D0A275000000000A0001 /* muslim-adhan-fajr-short--afifi-6437ca5bfb4a.caf in Resources */,
+				0072D0A284000000000A0001 /* muslim-adhan-short--afifi-b7a5f43f7c7b.caf in Resources */,
+				0072D0A284000000000A0002 /* muslim-adhan-short--daghriri-0654bed8114f.caf in Resources */,
+				0072D0A284000000000A0003 /* muslim-adhan-short--khoj-5167f0233a70.caf in Resources */,
+				0072D0A284000000000A0004 /* muslim-adhan-short--surayhi-60cd4aeac813.caf in Resources */,
+				0072D0A284000000000A0005 /* muslim-adhan-short--hakim-9deb57db5074.caf in Resources */,
 				0072D0A275000000000A0002 /* muslim-adhan-fajr-short--daghriri-3f96b59c0bf5.caf in Resources */,
 				0072D0A275000000000A0003 /* muslim-adhan-fajr-short--khoj-0fcb04e5f855.caf in Resources */,
 				0072D0A275000000000A0004 /* muslim-adhan-fajr-short--surayhi-437b36ed51c0.caf in Resources */,

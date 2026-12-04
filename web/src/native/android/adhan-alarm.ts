@@ -8,8 +8,9 @@ import { registerPlugin } from '@capacitor/core'
 import type { ChannelSpec } from './alert-channels'
 import type { PlannedAlert } from '../bells'
 import type { Ready } from '../alert-sounds'
-import { muezzinFor, isPrayer, type AdhanPrefs, type Prayer } from '../adhan-prefs'
-import { fullId, type Caps, type PrayerChannelSpec } from '../adhan-sound'
+import { modeFor, muezzinFor, isPrayer, type AdhanMode, type AdhanPrefs, type Muezzin, type Prayer } from '../adhan-prefs'
+import { fullId, shortId, type Caps, type PrayerChannelSpec } from '../adhan-sound'
+import type { SoundChoice } from '../alert-sounds'
 import { ADHAN_TEXT, prayerName } from '../adhan-strings'
 import { isAndroid } from '../platform'
 
@@ -26,6 +27,13 @@ type Plugin = {
   schedule(o: { items: AdhanItem[]; stop: string; volume: number; channel: string }): Promise<{ scheduled: number }>
   /** Plays a kept full adhan now in the service (the settings' preview of the alarm path), or stops it. */
   stop(): Promise<void>
+  /** «فحص الأذان» (add-on 0072-add284): whether the app may let the adhan through «Do Not Disturb»
+   *  (NotificationManager.isNotificationPolicyAccessGranted). */
+  dnd(): Promise<{ granted: boolean }>
+  /** The system's «Do Not Disturb access» page (ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS), from the person's tap. */
+  openDndSettings(): Promise<void>
+  /** The app's own page in the system settings (its notifications), from the person's tap. */
+  openAppSettings(): Promise<void>
 }
 export const AdhanService = registerPlugin<Plugin>('AdhanService')
 
@@ -37,13 +45,27 @@ export async function exactAllowed(): Promise<boolean> {
   )
 }
 
-/** The full-adhan alarms from the planned alerts: each entry of a prayer the alarm rings (Caps), with its file. */
-export function adhanItems(plan: PlannedAlert[], prefs: AdhanPrefs, caps: Caps, ready: Ready, lang: string): AdhanItem[] {
+export async function dndAllowed(): Promise<boolean> {
+  if (!isAndroid()) return false
+  return AdhanService.dnd().then(
+    (r) => r.granted,
+    () => false,
+  )
+}
+
+/** The file the service plays for a prayer: the full adhan for «الأذان كاملًا», the opening for «مطلع الأذان» with
+ *  «الأذان يُسمع دائمًا» on (add-on 0072-add284; the clip downloaded, under 30 s); the muezzin's own, else none. */
+export function serviceFile(p: Prayer, mode: AdhanMode, z: Muezzin, ready: Ready): string | undefined {
+  return mode === 'full' ? ready[fullId(p, z)] : mode === 'short' ? ready[shortId(p, z)] : undefined
+}
+
+/** The adhan service's alarms from the planned alerts: each entry of a prayer the alarm rings (Caps), with its file. */
+export function adhanItems(plan: PlannedAlert[], prefs: AdhanPrefs, caps: Caps, ready: Ready, lang: string, legacy: SoundChoice = 'system'): AdhanItem[] {
   const t = ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar
   const out: AdhanItem[] = []
   for (const a of plan) {
     if (!isPrayer(a.kind) || !caps.alarm[a.kind]) continue
-    const file = ready[fullId(a.kind, muezzinFor(prefs, a.kind))]
+    const file = serviceFile(a.kind, modeFor(prefs, a.kind, legacy), muezzinFor(prefs, a.kind), ready)
     if (!file) continue
     out.push({ id: a.id, at: a.at, prayer: a.kind, file, title: t.playing.replace('{p}', prayerName(lang, a.kind)), body: a.body })
   }

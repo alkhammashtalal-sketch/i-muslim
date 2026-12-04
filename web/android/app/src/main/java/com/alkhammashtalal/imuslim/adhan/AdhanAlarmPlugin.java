@@ -1,6 +1,7 @@
 package com.alkhammashtalal.imuslim.adhan;
 
 import android.app.AlarmManager;
+import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.content.Context;
 import android.content.Intent;
@@ -62,6 +63,46 @@ public class AdhanAlarmPlugin extends Plugin {
             i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
             try {
                 getContext().startActivity(i);
+            } catch (RuntimeException ignored) {}
+        }
+        call.resolve();
+    }
+
+    /** «فحص الأذان» (add-on 0072-add284): «Do Not Disturb» access, which the person grants in the system's page; with it
+     *  the adhan's channel is made to bypass Do Not Disturb (AdhanService.channel). */
+    static boolean dndGranted(Context ctx) {
+        NotificationManager nm = ctx.getSystemService(NotificationManager.class);
+        return nm != null && nm.isNotificationPolicyAccessGranted();
+    }
+
+    @PluginMethod
+    public void dnd(PluginCall call) {
+        JSObject r = new JSObject();
+        r.put("granted", dndGranted(getContext()));
+        call.resolve(r);
+    }
+
+    @PluginMethod
+    public void openDndSettings(PluginCall call) {
+        Intent i = new Intent(Settings.ACTION_NOTIFICATION_POLICY_ACCESS_SETTINGS);
+        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        try {
+            getContext().startActivity(i);
+        } catch (RuntimeException ignored) {}
+        call.resolve();
+    }
+
+    @PluginMethod
+    public void openAppSettings(PluginCall call) {
+        Intent i = new Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, getContext().getPackageName());
+        i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        try {
+            getContext().startActivity(i);
+        } catch (RuntimeException e) {
+            Intent d = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getContext().getPackageName()));
+            d.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            try {
+                getContext().startActivity(d);
             } catch (RuntimeException ignored) {}
         }
         call.resolve();

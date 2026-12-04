@@ -70,9 +70,14 @@ export type AdhanPrefs = {
   /** The spoken reminder's voice per interface language: a voice id of the phone (AVSpeechSynthesisVoice.identifier /
    *  android Voice.getName()); none: the phone's default voice for the language. */
   voice: Record<string, string>
+  /** «الأذان يُسمع دائمًا (حتى على الصامت)» (add-on 0072-add284, Talal 4 Dec 18:43): on by default. A prayer with no choice
+   *  of its own rings the chosen muezzin's adhan, never the phone's tone, and on iOS 26 an AlarmKit alarm rings that same
+   *  clip (carried in the app's bundle, under 30 s) through the silent switch and Focus, with the notification beside it.
+   *  Off: everything as in 1.3.4. Only the person's tap changes it. */
+  always: boolean
 }
 
-export const ADHAN_DEFAULTS: AdhanPrefs = { modes: {}, muezzin: {}, volume: 1, iqama: { on: false, min: { ...IQAMA_DEFAULTS } }, voice: {} }
+export const ADHAN_DEFAULTS: AdhanPrefs = { modes: {}, muezzin: {}, volume: 1, iqama: { on: false, min: { ...IQAMA_DEFAULTS } }, voice: {}, always: true }
 
 /** The mark of add-on 0072-add275's one-time move of Fajr from the whole adhan to its tathwib clip (readAdhanPrefs). */
 export const FAJR_MOVED = 'fajr275'
@@ -105,7 +110,7 @@ export function readAdhanPrefs(raw: unknown): AdhanPrefs {
   const voice: Record<string, string> = {}
   if (v.voice && typeof v.voice === 'object')
     for (const [k, id] of Object.entries(v.voice as Record<string, unknown>)) if (/^[a-z]{2,3}$/.test(k) && typeof id === 'string' && id.length > 0 && id.length <= 200) voice[k] = id
-  return { modes, muezzin, volume, iqama: { on: iq.on === true, min }, voice }
+  return { modes, muezzin, volume, iqama: { on: iq.on === true, min }, voice, always: v.always !== false }
 }
 
 export function loadAdhanPrefs(): AdhanPrefs {
@@ -127,6 +132,7 @@ export function adhanStored(p: AdhanPrefs): Record<string, unknown> | null {
   const minChanged = PRAYERS.some((x) => p.iqama.min[x] !== IQAMA_DEFAULTS[x])
   if (p.iqama.on || minChanged) out.iqama = minChanged ? p.iqama : { on: p.iqama.on }
   if (Object.keys(p.voice).length) out.voice = p.voice
+  if (p.always === false) out.always = false
   return Object.keys(out).length ? out : null
 }
 
@@ -139,8 +145,10 @@ export function saveAdhanPrefs(p: AdhanPrefs) {
   } catch {}
 }
 
-/** What a prayer rings with: its own choice, else the old single setting. */
-export const modeFor = (p: AdhanPrefs, prayer: Prayer, legacy: SoundChoice): AdhanMode => p.modes[prayer] ?? legacyMode(legacy)
+/** What a prayer rings with: its own choice, else the old single setting; with «الأذان يُسمع دائمًا» on (the default,
+ *  add-on 0072-add284) the old setting's «صوت النظام» reads as the adhan («مطلع الأذان»): Talal 4 Dec 18:43, «يكون
+ *  الأذان دائمًا … مو منبه الجوال». A prayer's own «صوت النظام», picked in its row, stays. */
+export const modeFor = (p: AdhanPrefs, prayer: Prayer, legacy: SoundChoice): AdhanMode => p.modes[prayer] ?? (p.always !== false && legacy === 'system' ? 'short' : legacyMode(legacy))
 export const muezzinFor = (p: AdhanPrefs, prayer: Prayer): Muezzin => p.muezzin[prayer] ?? DEFAULT_MUEZZIN
 
 /** One prayer's choice changed; the rest as they were. */

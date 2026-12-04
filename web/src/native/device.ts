@@ -71,13 +71,21 @@ const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
   const a = ctx.sound.adhan
   if (ctx.platform === 'android') {
     const { adhanItems, scheduleAdhan } = await import('./android/adhan-alarm')
-    await scheduleAdhan(adhanItems(plan, a.prefs, a.caps, ctx.sound.ready, ctx.lang), ctx.lang, a.prefs.volume)
+    await scheduleAdhan(adhanItems(plan, a.prefs, a.caps, ctx.sound.ready, ctx.lang, ctx.sound.choice), ctx.lang, a.prefs.volume)
   } else if (ctx.platform === 'ios') {
-    const { configureAdhanAlarm } = await import('./adhan-alarm-ios')
+    const { configureAdhanAlarm, configureAlarmItems } = await import('./adhan-alarm-ios')
     const { ADHAN_TEXT } = await import('./adhan-strings')
+    const stop = (ADHAN_TEXT[ctx.lang] ?? ADHAN_TEXT.ar).stop
     const bells = new Set(plan.map((x) => x.kind))
+    // «الأذان يُسمع دائمًا» (add-on 0072-add284): the chosen muezzin's carried clip as an AlarmKit alarm for every prayer
+    // that rings the adhan, through the silent switch and Focus; the notification keeps the same clip beside it.
+    if (a.prefs.always !== false) {
+      const { alwaysAlarmItems } = await import('./adhan-always')
+      await configureAlarmItems(alwaysAlarmItems(a.prefs, ctx.sound.choice, bells), stop, false)
+      return
+    }
     const full = fullPrayers(a.prefs, ctx.sound.choice).filter((x) => a.caps.alarm[x] && bells.has(x))
-    await configureAdhanAlarm(a.prefs, full, ctx.sound.ready, (ADHAN_TEXT[ctx.lang] ?? ADHAN_TEXT.ar).stop, false)
+    await configureAdhanAlarm(a.prefs, full, ctx.sound.ready, stop, false)
   }
 }
 

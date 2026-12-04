@@ -87,7 +87,10 @@ export async function deviceVoices(lang: string): Promise<DeviceVoice[]> {
 /** What the full adhan can ring with now, per prayer (adhan-sound.ts Caps): asked of each system's alarm. */
 export async function adhanCaps(prefs: AdhanPrefs, legacy: SoundChoice, ready: Ready): Promise<Caps> {
   const p = os()
-  const want = PRAYERS.filter((x) => modeFor(prefs, x, legacy) === 'full')
+  // Android with «الأذان يُسمع دائمًا» (add-on 0072-add284): the opening too rings through the adhan service, on the
+  // alarm stream (AdhanService.java USAGE_ALARM), so the silent mode does not mute it.
+  const androidAlways = p === 'android' && prefs.always !== false
+  const want = PRAYERS.filter((x) => modeFor(prefs, x, legacy) === 'full' || (androidAlways && modeFor(prefs, x, legacy) === 'short'))
   if (!p || !want.length) return { alarm: {} }
   const alarm: Caps['alarm'] = {}
   if (p === 'ios') {
@@ -95,9 +98,9 @@ export async function adhanCaps(prefs: AdhanPrefs, legacy: SoundChoice, ready: R
     const ok = await adhanAlarmReady()
     for (const x of want) alarm[x] = ok && !!ready[alarmId(x, muezzinFor(prefs, x))]
   } else {
-    const { exactAllowed } = await import('./android/adhan-alarm')
+    const { exactAllowed, serviceFile } = await import('./android/adhan-alarm')
     const ok = await exactAllowed()
-    for (const x of want) alarm[x] = ok && !!ready[fullId(x, muezzinFor(prefs, x))]
+    for (const x of want) alarm[x] = ok && !!serviceFile(x, modeFor(prefs, x, legacy), muezzinFor(prefs, x), ready)
   }
   return { alarm }
 }

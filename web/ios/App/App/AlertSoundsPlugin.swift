@@ -3,6 +3,7 @@ import AudioToolbox
 import Capacitor
 import CryptoKit
 import Foundation
+import UIKit
 import UserNotifications
 
 // The alerts' recorded sounds (add-ons 0072-add18 §1, 0072-add20 §1): downloaded from our own server (the Worker's
@@ -31,6 +32,7 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "stopPreview", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "testAlert", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "diagnose", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "openSettings", returnType: CAPPluginReturnPromise),
     ]
 
     static let maxBytes = 5_000_000
@@ -75,7 +77,20 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
     }
 
     @objc func status(_ call: CAPPluginCall) {
+        // A carried file's old download goes first (AdhanAlarmConfig.dedupe, add-on 0072-add284).
+        AdhanAlarmConfig.dedupe()
         call.resolve(["ready": Self.ready(), "bundled": Self.bundled()])
+    }
+
+    /// «فحص الأذان» (add-on 0072-add284): the app's own page in the system settings, its notifications when iOS offers
+    /// that page (UIApplication.openNotificationSettingsURLString, iOS 16), from the person's tap only.
+    @objc func openSettings(_ call: CAPPluginCall) {
+        DispatchQueue.main.async {
+            var text = UIApplication.openSettingsURLString
+            if call.getBool("notifications") == true, #available(iOS 16.0, *) { text = UIApplication.openNotificationSettingsURLString }
+            guard let url = URL(string: text) else { call.resolve(["ok": false]); return }
+            UIApplication.shared.open(url, options: [:]) { ok in call.resolve(["ok": ok]) }
+        }
     }
 
     /// Android only (one notification channel per sound); on iOS the sound is the notification's own.
@@ -493,7 +508,11 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
                         var at = ""
                         if let t = r.trigger as? UNCalendarNotificationTrigger, let d = t.nextTriggerDate() { at = fmt.string(from: d) }
                         if let t = r.trigger as? UNTimeIntervalNotificationTrigger, let d = t.nextTriggerDate() { at = fmt.string(from: d) }
-                        return ["id": r.identifier, "at": at, "sound": r.content.sound.map { "\($0)" } ?? "none"]
+                        // The name the app gave (notify.ts puts a prayer's sound in its extra, add-on 0072-add284): the
+                        // system's UNNotificationSound does not say its file's name.
+                        let extra = r.content.userInfo["cap_extra"] as? [String: Any]
+                        let named = extra?["sound"] as? String
+                        return ["id": r.identifier, "at": at, "sound": named ?? (r.content.sound == nil ? "none" : "set"), "kind": extra?["kind"] as? String ?? ""]
                     }
                     let out: [String: Any] = ["auth": Self.authName(s.authorizationStatus), "sound": Self.settingName(s.soundSetting),
                                               "alert": Self.settingName(s.alertSetting), "timeSensitive": Self.timeSensitiveName(s.timeSensitiveSetting),

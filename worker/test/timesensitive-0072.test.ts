@@ -121,7 +121,9 @@ describe('Android: the five entries’ own high-importance channel', () => {
       const n = toNotification(a, true, 'android', { choice: 'system', ready }, { on: true, setting: null })
       expect(n.channelId).toBe(FIVE.includes(a.kind) ? 'alert-entry-system' : 'alert-system')
       expect(n).not.toHaveProperty('interruptionLevel')
-      expect({ ...n, channelId: 'x' }).toEqual({ ...toNotification(a, true, 'android', { choice: 'system', ready }), channelId: 'x' })
+      // the prayer's extra names its channel since add-on 0072-add284 («فحص الأذان»)
+      const off = toNotification(a, true, 'android', { choice: 'system', ready })
+      expect({ ...n, channelId: 'x', extra: { ...n.extra, sound: 'x' } }).toEqual({ ...off, channelId: 'x', extra: { ...off.extra, sound: 'x' } })
     }
   })
 
