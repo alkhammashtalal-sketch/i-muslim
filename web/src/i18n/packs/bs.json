@@ -2050,7 +2050,9 @@
   "hisnBook": "Hisnul-muslim",
   "humanTr": "Preveli ljudi",
   "noApprovedTr": "Ovaj zikr još nema priznat prijevod na vašem jeziku",
-  "cat.night": "Noćni zikrovi",
+  "cat.night": "Noćni zikrovi"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Njegova vrijednost",
   "virtueNone": "Za njega nije potvrđena posebna vrijednost; vrijednost spominjanja Allaha općenito:",
   "virtueOther": "Iz drugog hadisa:",

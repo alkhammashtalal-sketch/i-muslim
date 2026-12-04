@@ -2127,7 +2127,9 @@
   "hisnBook": "Die Festung des Muslims",
   "humanTr": "Von Menschen übersetzt",
   "noApprovedTr": "Für dieses Dhikr gibt es noch keine anerkannte Übersetzung in Ihrer Sprache",
-  "cat.night": "Adhkar der Nacht",
+  "cat.night": "Adhkar der Nacht"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Seine Vorzüglichkeit",
   "virtueNone": "Für ihn ist keine besondere Vorzüglichkeit belegt; die Vorzüglichkeit des Gedenkens Allahs allgemein:",
   "virtueOther": "Aus einem anderen Hadith:",

@@ -37,6 +37,7 @@ const { introOf } = await import('../../web/src/v2/daily/adhkar/intro')
 const { timeCats } = await import('../../web/src/native/widget-adhkar')
 const { adhkarOrder } = await import('../../web/src/native/adhkar-order')
 const { TOOLS } = await import('../../web/src/v2/daily/strings-tools')
+const { VIRTUE_TEXT } = await import('../../web/src/v2/daily/adhkar/strings-virtue')
 const { num } = await import('../../web/src/v2/daily/format')
 
 const strip = (s: string) => s.replace(/[ً-ْٰـ‌‍]/g, '').replace(/\s+/g, ' ').trim()
@@ -84,11 +85,11 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     }
   })
   it('no generic praise in place of a virtue: none of «عظيم الأجر» and the like in our lines', () => {
-    for (const l of Object.keys(TOOLS) as (keyof typeof TOOLS)[]) {
-      const s = TOOLS[l]
+    for (const l of Object.keys(VIRTUE_TEXT) as (keyof typeof VIRTUE_TEXT)[]) {
+      const s = VIRTUE_TEXT[l]
       for (const t of [s.virtueLabel, s.virtueNone, s.virtueOther]) expect(t, l).not.toMatch(/عظيم الأجر|من الأذكار المستحبة/)
     }
-    expect(TOOLS.ar.virtueNone).toBe('لم يثبت له فضل خاص، وفضل الذكر عمومًا:')
+    expect(VIRTUE_TEXT.ar.virtueNone).toBe('لم يثبت له فضل خاص، وفضل الذكر عمومًا:')
   })
   it.runIf(HAS_HADITH)('every virtue\'s words are its hadith\'s, letter for letter; every hadith a virtue rests on is sahih or hasan, marfu\', its grade as written', () => {
     for (const v of virtues.virtues) {

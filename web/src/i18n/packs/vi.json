@@ -2112,7 +2112,9 @@
   "hisnBook": "Hisnul Muslim",
   "humanTr": "Do con người dịch",
   "noApprovedTr": "Zikr này chưa có bản dịch được công nhận bằng ngôn ngữ của bạn",
-  "cat.night": "Azkar ban đêm",
+  "cat.night": "Azkar ban đêm"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Ân phúc của nó",
   "virtueNone": "Không có ân phúc riêng nào được xác lập cho nó; ân phúc của việc tụng niệm Allah nói chung:",
   "virtueOther": "Từ một Hadith khác:",

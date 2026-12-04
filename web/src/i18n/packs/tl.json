@@ -2105,7 +2105,9 @@
   "hisnBook": "Hisnul Muslim",
   "humanTr": "Isinalin ng mga tao",
   "noApprovedTr": "Wala pang kinikilalang salin ng dhikr na ito sa iyong wika",
-  "cat.night": "Adhkār sa gabi",
+  "cat.night": "Adhkār sa gabi"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Ang kainaman nito",
   "virtueNone": "Walang napagtibay na natatanging kainaman nito; ang kainaman ng pag-alaala kay Allāh sa pangkalahatan:",
   "virtueOther": "Mula sa ibang ḥadīth:",

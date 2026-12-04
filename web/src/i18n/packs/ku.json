@@ -2006,7 +2006,9 @@
   "hisnBook": "حصن المسلم",
   "humanTr": "وەرگێڕانی مرۆڤ",
   "noApprovedTr": "هێشتا وەرگێڕانێکی پەسەندکراوی ئەم زیکرە بە زمانەکەت نییە",
-  "cat.night": "زیکرەکانی شەو",
+  "cat.night": "زیکرەکانی شەو"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "فەزڵەکەی",
   "virtueNone": "فەزڵێکی تایبەتی بۆ نەسەلمێنراوە؛ فەزڵی زیکر بە گشتی:",
   "virtueOther": "لە فەرموودەیەکی ترەوە:",

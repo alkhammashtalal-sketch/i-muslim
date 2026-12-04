@@ -2051,7 +2051,9 @@
   "hisnBook": "Xisnul Muslim",
   "humanTr": "Waxa dad tarjumay",
   "noApprovedTr": "Dikrigan weli uma jirto tarjumaad la ansixiyey oo luqaddaada ah",
-  "cat.night": "Adkaarta habeenka",
+  "cat.night": "Adkaarta habeenka"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Fadligiisa",
   "virtueNone": "Fadli gaar ah looma sugin; fadliga xusidda Alle guud ahaan:",
   "virtueOther": "Xadiis kale:",

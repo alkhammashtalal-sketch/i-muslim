@@ -16,6 +16,8 @@ import { fill } from '../format'
 import { useTools } from '../ToolParts'
 import { hadeethEncUrl } from '../hadith-client'
 import type { AdhkarItem, AdhkarPart } from './adhkar-model'
+import { VIRTUE_TEXT } from './strings-virtue'
+import './virtue.css'
 
 type Words = { id: string; words: string[]; grade: string; attribution: string; url: string }
 export type Virtue = {
@@ -66,7 +68,8 @@ export function useNotes(): NotesFile | null {
 /** A text of the sources, Arabic in Arabic; outside it, HadeethEnc's row in the reader's language or the line that
  *  there is none yet (with the Arabic, which stays, CLAUDE.md §4), and a link to the explanation in that language. */
 function Sourced({ ar, k, notes, link }: { ar: string; k: string | null; notes: NotesFile | null; link?: string }) {
-  const { lang, s } = useTools()
+  const { lang } = useTools()
+  const s = VIRTUE_TEXT[lang]
   const { content } = useI18n()
   const row = k && notes ? notes.rows[k] : null
   if (lang === 'ar' || content === 'ar') return <p className="txt" lang="ar" dir="rtl">{ar}</p>
@@ -119,7 +122,8 @@ function Quote({ w, n, grade, attribution, url }: { w: string[]; n: string; grad
 
 /** «فضله» under a dhikr of the lists. */
 export function VirtueBlock({ h, part, notes }: { h: AdhkarItem; part: AdhkarPart; notes: NotesFile | null }) {
-  const { s, num, lang } = useTools()
+  const { s: t, num, lang } = useTools()
+  const s = { ...t, ...VIRTUE_TEXT[lang] }
   const v = virtuesShown() ? virtueOf(h.id) : null
   if (!v) return null
   const n = h.count?.n
@@ -162,7 +166,8 @@ export function VirtueBlock({ h, part, notes }: { h: AdhkarItem; part: AdhkarPar
 
 /** «متى تقال» at the head of a list: the sources' words on its time, each with its link; where they differ, said. */
 export function TimesPanel({ part, notes }: { part: AdhkarPart; notes: NotesFile | null }) {
-  const { s, num, lang } = useTools()
+  const { num, lang } = useTools()
+  const s = VIRTUE_TEXT[lang]
   const list = timesShown() ? T.lists[part] : undefined
   if (!list) return null
   return (

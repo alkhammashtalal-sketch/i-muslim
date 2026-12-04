@@ -2005,7 +2005,9 @@
   "hisnBook": "حصن المسلم",
   "humanTr": "د خلکو ژباړه",
   "noApprovedTr": "د دې ذکر په ستاسو ژبه تر اوسه منل شوې ژباړه نشته",
-  "cat.night": "د شپې اذکار",
+  "cat.night": "د شپې اذکار"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "د هغه فضیلت",
   "virtueNone": "د هغه لپاره ځانګړی فضیلت نه دی ثابت شوی؛ په عام ډول د ذکر فضیلت:",
   "virtueOther": "له بل حدیث څخه:",

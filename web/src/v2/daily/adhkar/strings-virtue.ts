@@ -1,0 +1,193 @@
+// The adhkar page's «فضله» and «متى تقال» (add-on 0072-add279 §2, §4; Virtue.tsx), apart from the daily tools' table so
+// they are read with the page's chunk only (the widgets' writer reads strings-tools.ts before the first screen). Arabic
+// and English reviewed; the others machine translations of the interface (CLAUDE.md §4), the later languages in their
+// packs. No sacred text here: the virtues and the times are the sources' own words (data/adhkar-virtues.json,
+// data/adhkar-times.json).
+import type { Lang } from '../../../../../shared/api'
+import { withPacks } from '../../../i18n/pack-core'
+
+export type VirtueStrings = {
+  /** «فضله»: the label; the agreed line where the hadith names no reward, before the general proof; the line over
+   *  another hadith's words; the conditions ({times}, {when}); the encyclopedia's explanation, and the link to it in the
+   *  reader's language where it has no row here. */
+  virtueLabel: string
+  virtueNone: string
+  virtueOther: string
+  virtueCount: string
+  virtueWhen: string
+  explainLabel: string
+  explainInLang: string
+  /** «متى تقال»: the label; the line where the sources differ (CLAUDE.md §3 rule 11); the two sources' lines ({n} the
+   *  fatwa's or the hadith's number); the time's name in «الوقت: …». */
+  timesLabel: string
+  timesDiffer: string
+  timesBinbaz: string
+  timesHde: string
+  timeName: Record<'morning' | 'evening' | 'night', string>
+  /** Under a source's text with no approved translation in the reader's language. */
+  noApprovedText: string
+}
+
+const ar: VirtueStrings = {
+  virtueLabel: 'فضله',
+  virtueNone: 'لم يثبت له فضل خاص، وفضل الذكر عمومًا:',
+  virtueOther: 'من حديث آخر:',
+  virtueCount: 'العدد: {times}',
+  virtueWhen: 'الوقت: {when}',
+  explainLabel: 'شرح الموسوعة',
+  explainInLang: 'شرحه بلغتك في الموسوعة',
+  timesLabel: 'متى تقال',
+  timesDiffer: 'في وقتها أكثر من قول عند أهل العلم، وهذه أقوالهم بمراجعها:',
+  timesBinbaz: 'ابن باز، نور على الدرب، الفتوى {n}',
+  timesHde: 'الموسوعة، شرح الحديث {n}',
+  timeName: { morning: 'الصباح', evening: 'المساء', night: 'الليل' },
+  noApprovedText: 'لا ترجمة معتمدة لهذا النص بلغتك بعد',
+}
+
+const en: VirtueStrings = {
+  virtueLabel: 'Its virtue',
+  virtueNone: 'No particular virtue of it is established; the virtue of remembering Allah in general:',
+  virtueOther: 'From another hadith:',
+  virtueCount: 'Count: {times}',
+  virtueWhen: 'Time: {when}',
+  explainLabel: 'The encyclopedia’s explanation',
+  explainInLang: 'Its explanation in your language in the encyclopedia',
+  timesLabel: 'When to say them',
+  timesDiffer: 'Scholars hold more than one view on their time; here are their words with their references:',
+  timesBinbaz: 'Ibn Baz, Noor ala al-Darb, fatwa {n}',
+  timesHde: 'The encyclopedia, explanation of hadith {n}',
+  timeName: { morning: 'Morning', evening: 'Evening', night: 'Night' },
+  noApprovedText: 'No approved translation of this text in your language yet',
+}
+
+const ur: VirtueStrings = {
+  virtueLabel: 'اس کی فضیلت',
+  virtueNone: 'اس کی کوئی خاص فضیلت ثابت نہیں، اور عمومی طور پر ذکر کی فضیلت:',
+  virtueOther: 'ایک دوسری حدیث سے:',
+  virtueCount: 'تعداد: {times}',
+  virtueWhen: 'وقت: {when}',
+  explainLabel: 'انسائیکلوپیڈیا کی شرح',
+  explainInLang: 'انسائیکلوپیڈیا میں آپ کی زبان میں اس کی شرح',
+  timesLabel: 'کب پڑھے جائیں',
+  timesDiffer: 'ان کے وقت کے بارے میں اہلِ علم کے ایک سے زیادہ اقوال ہیں، یہ ان کے اقوال حوالوں کے ساتھ ہیں:',
+  timesBinbaz: 'ابن باز، نور علی الدرب، فتویٰ {n}',
+  timesHde: 'انسائیکلوپیڈیا، حدیث {n} کی شرح',
+  timeName: { morning: 'صبح', evening: 'شام', night: 'رات' },
+  noApprovedText: 'اس متن کا آپ کی زبان میں ابھی کوئی معتمد ترجمہ نہیں',
+}
+
+const id: VirtueStrings = {
+  virtueLabel: 'Keutamaannya',
+  virtueNone: 'Tidak ada keutamaan khusus yang tetap baginya; keutamaan zikir secara umum:',
+  virtueOther: 'Dari hadis lain:',
+  virtueCount: 'Jumlah: {times}',
+  virtueWhen: 'Waktu: {when}',
+  explainLabel: 'Penjelasan ensiklopedia',
+  explainInLang: 'Penjelasannya dalam bahasa Anda di ensiklopedia',
+  timesLabel: 'Kapan dibaca',
+  timesDiffer: 'Para ulama memiliki lebih dari satu pendapat tentang waktunya; inilah perkataan mereka beserta rujukannya:',
+  timesBinbaz: 'Ibnu Baz, Nur \'ala ad-Darb, fatwa {n}',
+  timesHde: 'Ensiklopedia, penjelasan hadis {n}',
+  timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam' },
+  noApprovedText: 'Belum ada terjemahan yang diakui untuk teks ini dalam bahasa Anda',
+}
+
+const ms: VirtueStrings = {
+  virtueLabel: 'Kelebihannya',
+  virtueNone: 'Tiada kelebihan khusus yang sabit baginya; kelebihan zikir secara umum:',
+  virtueOther: 'Daripada hadis lain:',
+  virtueCount: 'Bilangan: {times}',
+  virtueWhen: 'Waktu: {when}',
+  explainLabel: 'Penjelasan ensiklopedia',
+  explainInLang: 'Penjelasannya dalam bahasa anda di ensiklopedia',
+  timesLabel: 'Bila dibaca',
+  timesDiffer: 'Para ulama mempunyai lebih daripada satu pendapat tentang waktunya; inilah kata-kata mereka berserta rujukannya:',
+  timesBinbaz: 'Ibnu Baz, Nur \'ala ad-Darb, fatwa {n}',
+  timesHde: 'Ensiklopedia, penjelasan hadis {n}',
+  timeName: { morning: 'Pagi', evening: 'Petang', night: 'Malam' },
+  noApprovedText: 'Belum ada terjemahan yang diiktiraf bagi teks ini dalam bahasa anda',
+}
+
+const tr: VirtueStrings = {
+  virtueLabel: 'Fazileti',
+  virtueNone: 'Ona özel bir fazilet sabit olmamıştır; genel olarak zikrin fazileti:',
+  virtueOther: 'Başka bir hadisten:',
+  virtueCount: 'Sayı: {times}',
+  virtueWhen: 'Vakit: {when}',
+  explainLabel: 'Ansiklopedinin açıklaması',
+  explainInLang: 'Ansiklopedide dilinizdeki açıklaması',
+  timesLabel: 'Ne zaman okunur',
+  timesDiffer: 'Vakti hakkında âlimlerin birden fazla görüşü vardır; işte kaynaklarıyla sözleri:',
+  timesBinbaz: 'İbn Baz, Nûr ala\'d-Derb, fetva {n}',
+  timesHde: 'Ansiklopedi, {n} numaralı hadisin açıklaması',
+  timeName: { morning: 'Sabah', evening: 'Akşam', night: 'Gece' },
+  noApprovedText: 'Bu metnin dilinizde henüz onaylı bir tercümesi yok',
+}
+
+const fr: VirtueStrings = {
+  virtueLabel: 'Son mérite',
+  virtueNone: 'Aucun mérite particulier n’est établi pour lui ; le mérite du rappel d’Allah en général :',
+  virtueOther: 'D’un autre hadith :',
+  virtueCount: 'Nombre : {times}',
+  virtueWhen: 'Moment : {when}',
+  explainLabel: 'Explication de l’encyclopédie',
+  explainInLang: 'Son explication dans votre langue dans l’encyclopédie',
+  timesLabel: 'Quand les dire',
+  timesDiffer: 'Les savants ont plus d’un avis sur leur moment ; voici leurs paroles avec leurs références :',
+  timesBinbaz: 'Ibn Baz, Nour ‘ala ad-Darb, fatwa {n}',
+  timesHde: 'L’encyclopédie, explication du hadith {n}',
+  timeName: { morning: 'Matin', evening: 'Soir', night: 'Nuit' },
+  noApprovedText: 'Pas encore de traduction reconnue de ce texte dans votre langue',
+}
+
+const es: VirtueStrings = {
+  virtueLabel: 'Su mérito',
+  virtueNone: 'No consta para él un mérito particular; el mérito del recuerdo de Allah en general:',
+  virtueOther: 'De otro hadiz:',
+  virtueCount: 'Número: {times}',
+  virtueWhen: 'Momento: {when}',
+  explainLabel: 'Explicación de la enciclopedia',
+  explainInLang: 'Su explicación en tu idioma en la enciclopedia',
+  timesLabel: 'Cuándo decirlos',
+  timesDiffer: 'Los sabios tienen más de una opinión sobre su momento; estas son sus palabras con sus referencias:',
+  timesBinbaz: 'Ibn Baz, Nur ‘ala ad-Darb, fatua {n}',
+  timesHde: 'La enciclopedia, explicación del hadiz {n}',
+  timeName: { morning: 'Mañana', evening: 'Tarde', night: 'Noche' },
+  noApprovedText: 'Aún no hay una traducción reconocida de este texto en tu idioma',
+}
+
+const bn: VirtueStrings = {
+  virtueLabel: 'এর ফযীলত',
+  virtueNone: 'এর বিশেষ কোনো ফযীলত প্রমাণিত নয়; সাধারণভাবে যিকিরের ফযীলত:',
+  virtueOther: 'অন্য একটি হাদীস থেকে:',
+  virtueCount: 'সংখ্যা: {times}',
+  virtueWhen: 'সময়: {when}',
+  explainLabel: 'বিশ্বকোষের ব্যাখ্যা',
+  explainInLang: 'বিশ্বকোষে আপনার ভাষায় এর ব্যাখ্যা',
+  timesLabel: 'কখন পড়বেন',
+  timesDiffer: 'এর সময় নিয়ে আলেমদের একাধিক মত আছে; এগুলো তাঁদের কথা, সূত্রসহ:',
+  timesBinbaz: 'ইবনে বায, নূরুন আলাদ দারব, ফতোয়া {n}',
+  timesHde: 'বিশ্বকোষ, হাদীস {n}-এর ব্যাখ্যা',
+  timeName: { morning: 'সকাল', evening: 'সন্ধ্যা', night: 'রাত' },
+  noApprovedText: 'এই লেখার এখনো আপনার ভাষায় কোনো স্বীকৃত অনুবাদ নেই',
+}
+
+const hi: VirtueStrings = {
+  virtueLabel: 'इसकी फ़ज़ीलत',
+  virtueNone: 'इसकी कोई ख़ास फ़ज़ीलत साबित नहीं; आम तौर पर ज़िक्र की फ़ज़ीलत:',
+  virtueOther: 'एक दूसरी हदीस से:',
+  virtueCount: 'संख्या: {times}',
+  virtueWhen: 'समय: {when}',
+  explainLabel: 'विश्वकोश की व्याख्या',
+  explainInLang: 'विश्वकोश में आपकी भाषा में इसकी व्याख्या',
+  timesLabel: 'कब पढ़ें',
+  timesDiffer: 'इनके समय के बारे में विद्वानों के एक से अधिक मत हैं; ये उनकी बातें हवालों के साथ हैं:',
+  timesBinbaz: 'इब्ने बाज़, नूरुन अलद-दर्ब, फ़तवा {n}',
+  timesHde: 'विश्वकोश, हदीस {n} की व्याख्या',
+  timeName: { morning: 'सुबह', evening: 'शाम', night: 'रात' },
+  noApprovedText: 'इस पाठ का अभी आपकी भाषा में कोई मान्य अनुवाद नहीं है',
+}
+
+export const VIRTUE_TABLE_ID = 'web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT'
+/** Through `withPacks`: the ten here, the later languages in their packs. */
+export const VIRTUE_TEXT: Record<Lang, VirtueStrings> = withPacks<VirtueStrings>(VIRTUE_TABLE_ID, { ar, en, ur, id, ms, tr, fr, es, bn, hi })

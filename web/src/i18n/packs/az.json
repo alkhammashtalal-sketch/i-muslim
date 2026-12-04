@@ -2029,7 +2029,9 @@
   "hisnBook": "Müsəlmanın qalası",
   "humanTr": "İnsanların tərcüməsi",
   "noApprovedTr": "Bu zikrin dilinizdə hələ təsdiqlənmiş tərcüməsi yoxdur",
-  "cat.night": "Gecə zikrləri",
+  "cat.night": "Gecə zikrləri"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Onun fəziləti",
   "virtueNone": "Onun üçün xüsusi fəzilət sabit olmayıb; ümumən zikrin fəziləti:",
   "virtueOther": "Başqa bir hədisdən:",

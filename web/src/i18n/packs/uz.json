@@ -2011,7 +2011,9 @@
   "hisnBook": "Мусулмон қўрғони",
   "humanTr": "Одамлар таржимаси",
   "noApprovedTr": "Бу зикрнинг тилингиздаги эътироф этилган таржимаси ҳали йўқ",
-  "cat.night": "Кеча зикрлари",
+  "cat.night": "Кеча зикрлари"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Унинг фазилати",
   "virtueNone": "Унга хос фазилат собит бўлмаган; умуман зикрнинг фазилати:",
   "virtueOther": "Бошқа ҳадисдан:",

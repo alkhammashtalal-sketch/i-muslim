@@ -2163,7 +2163,9 @@
   "hisnBook": "La fortezza del musulmano",
   "humanTr": "Tradotto da persone",
   "noApprovedTr": "Non c’è ancora una traduzione riconosciuta di questo dhikr nella tua lingua",
-  "cat.night": "Adhkar della notte",
+  "cat.night": "Adhkar della notte"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Il suo merito",
   "virtueNone": "Non è attestato per esso un merito particolare; il merito del ricordo di Allah in generale:",
   "virtueOther": "Da un altro hadith:",

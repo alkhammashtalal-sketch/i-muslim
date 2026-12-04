@@ -2172,7 +2172,9 @@
   "hisnBook": "A fortificação do muçulmano",
   "humanTr": "Traduzido por pessoas",
   "noApprovedTr": "Ainda não há uma tradução reconhecida deste dhikr na sua língua",
-  "cat.night": "Adhkar da noite",
+  "cat.night": "Adhkar da noite"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "O seu mérito",
   "virtueNone": "Não está estabelecido um mérito particular para ele; o mérito da recordação de Allah em geral:",
   "virtueOther": "De outro hadith:",

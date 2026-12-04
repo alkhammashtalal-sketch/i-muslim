@@ -2058,7 +2058,9 @@
   "hisnBook": "Ngome ya Muislamu",
   "humanTr": "Imetafsiriwa na watu",
   "noApprovedTr": "Bado hakuna tafsiri iliyoidhinishwa ya dhikri hii kwa lugha yako",
-  "cat.night": "Adhkari za usiku",
+  "cat.night": "Adhkari za usiku"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Fadhila yake",
   "virtueNone": "Haijathibiti fadhila maalumu kwake; fadhila ya kumdhukuru Allah kwa ujumla:",
   "virtueOther": "Kutoka hadithi nyingine:",

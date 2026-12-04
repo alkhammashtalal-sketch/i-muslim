@@ -1980,7 +1980,9 @@
   "hisnBook": "穆斯林的堡垒",
   "humanTr": "人工翻译",
   "noApprovedTr": "这段记念词尚无您所用语言的认可译文",
-  "cat.night": "夜间记念词",
+  "cat.night": "夜间记念词"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "其贵",
   "virtueNone": "此记念词没有确证的特别贵处；记念真主的一般贵处：",
   "virtueOther": "出自另一段圣训：",

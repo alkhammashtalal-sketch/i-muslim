@@ -2088,7 +2088,9 @@
   "hisnBook": "Hisnul Muslim",
   "humanTr": "Ìtumọ̀ ènìyàn",
   "noApprovedTr": "Kò tíì sí ìtumọ̀ tí a fọwọ́ sí fún ìrántí yìí ní èdè rẹ",
-  "cat.night": "Awọn iranti oru",
+  "cat.night": "Awọn iranti oru"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Ọla rẹ",
   "virtueNone": "Kò sí ọla pàtàkì kan tí ó fìdí múlẹ̀ fún un; ọla ìrántí Allāhu ní gbogbogbò:",
   "virtueOther": "Láti inú hadiisi mìíràn:",

@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { TOOLS } from '../src/v2/daily/strings-tools'
+import { VIRTUE_TEXT } from '../src/v2/daily/adhkar/strings-virtue'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 import { inkCentred } from './helpers/ink'
 import virtues from '../../data/adhkar-virtues.json' with { type: 'json' }
@@ -45,7 +46,7 @@ const noSideScroll = (page: Page) => page.evaluate(() => document.documentElemen
 
 for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
   test(`${lang}: the three lists, their times and every dhikr's virtue, framed texts centred by their ink`, async ({ page }) => {
-    const s = TOOLS[lang]
+    const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang] }
     const bad: string[] = []
     for (const part of ['morning', 'evening', 'night'] as const) {
       await open(page, lang, part)

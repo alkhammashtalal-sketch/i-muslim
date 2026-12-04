@@ -2004,7 +2004,9 @@
   "hisnBook": "حصن المسلم",
   "humanTr": "ترجمهٔ انسانی",
   "noApprovedTr": "هنوز ترجمهٔ معتبری از این ذکر به زبان شما نیست",
-  "cat.night": "اذکار شب",
+  "cat.night": "اذکار شب"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "فضیلت آن",
   "virtueNone": "فضیلت خاصی برای آن ثابت نشده است؛ فضیلت ذکر به‌طور عام:",
   "virtueOther": "از حدیثی دیگر:",
