@@ -19,7 +19,10 @@ import org.json.JSONObject;
  * (GoalReceiver), the buttons' words, and the box of «تم» pressed with the app closed. Nothing leaves the phone.
  * Android has no limit of 64 pending alerts to share with the prayers: each reminder is its own exact alarm
  * (setExactAndAllowWhileIdle, or setAlarmClock for «منبّه»), set after the prayers' plan; without «Alarms & reminders»
- * granted it is an inexact one allowed while idle (setAndAllowWhileIdle), never a prompt.
+ * granted it is an inexact one allowed while idle (setAndAllowWhileIdle), never a prompt. Android keeps at most 500
+ * alarms an app (AOSP AlarmManagerService max_alarms_per_uid: «Maximum limit of concurrent alarms 500 reached»): the page
+ * sends the nearest 150 (goal-device.ts ANDROID_GOAL_ALARMS), and a refusal stops the adding, never the prayers'.
+ * The sounds (add-on 0072-add280, Talal 4 Dec 18:11): the calm tone, the phone's, vibration only, or silent.
  */
 public final class GoalStore {
     static final String PREFS = "muslim.goalReminders";
@@ -58,7 +61,7 @@ public final class GoalStore {
         if (nm == null) return;
         JSONObject w = words(ctx);
         JSONObject sounds = w.optJSONObject("sounds");
-        String[] keys = {"calm", "system", "vibrate"};
+        String[] keys = {"calm", "system", "vibrate", "silent"};
         for (int alarm = 0; alarm < 2; alarm++) {
             for (String k : keys) {
                 String id = channelId(alarm == 1, k);
@@ -76,14 +79,20 @@ public final class GoalStore {
                     c.setSound(null, null);
                     c.enableVibration(true);
                     c.setVibrationPattern(new long[] {0, 400, 200, 400});
+                } else if ("silent".equals(k)) {
+                    c.setSound(null, null);
+                    c.enableVibration(false);
                 }
+                // «منبّه»: through «عدم الإزعاج» where the person has given the app that access (add-on 0072-add284 asks it
+                // for the adhan); without it the system keeps its own rule.
+                if (alarm == 1) c.setBypassDnd(true);
                 nm.createNotificationChannel(c);
             }
         }
     }
 
     static String channelId(boolean alarm, String sound) {
-        String s = "system".equals(sound) || "vibrate".equals(sound) ? sound : "calm";
+        String s = "system".equals(sound) || "vibrate".equals(sound) || "silent".equals(sound) ? sound : "calm";
         return CH_PREFIX + (alarm ? "alarm-" : "") + s;
     }
 
@@ -142,12 +151,33 @@ public final class GoalStore {
                     else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, p);
                     kept.put(o);
                     n++;
-                } catch (SecurityException e) {
+                } catch (SecurityException | IllegalStateException e) {
+                    // the grant withdrawn meanwhile, or the system's limit of alarms met: the rest wait for the next open
                     break;
                 }
             }
         sp.edit().putString("items", kept.toString()).apply();
         return n;
+    }
+
+    /** «تم» for a goal's day: its other reminders of that day are taken away (no later alert of a thing done). */
+    static synchronized void cancelDay(Context ctx, String goal, String day) {
+        AlarmManager am = ctx.getSystemService(AlarmManager.class);
+        if (am == null || goal == null || day == null) return;
+        SharedPreferences sp = prefs(ctx);
+        try {
+            JSONArray old = new JSONArray(sp.getString("items", "[]"));
+            JSONArray kept = new JSONArray();
+            for (int i = 0; i < old.length(); i++) {
+                JSONObject o = old.optJSONObject(i);
+                if (o == null) continue;
+                if (goal.equals(o.optString("goal")) && day.equals(o.optString("day"))) {
+                    PendingIntent p = alarmIntent(ctx, o.optInt("id"), null, PendingIntent.FLAG_NO_CREATE);
+                    if (p != null) am.cancel(p);
+                } else kept.put(o);
+            }
+            sp.edit().putString("items", kept.toString()).apply();
+        } catch (Exception ignored) {}
     }
 
     static void rearm(Context ctx) {

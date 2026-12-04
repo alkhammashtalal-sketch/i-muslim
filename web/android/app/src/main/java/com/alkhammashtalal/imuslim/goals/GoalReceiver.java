@@ -51,7 +51,10 @@ public class GoalReceiver extends BroadcastReceiver {
             NotificationManagerCompat.from(ctx).cancel(id);
             if (ACTION_DONE.equals(a)) {
                 GoalStore.addMark(ctx, goal, day);
-                if (goal != null && day != null) GoalStore.cancelSnooze(ctx, goal, day);
+                if (goal != null && day != null) {
+                    GoalStore.cancelSnooze(ctx, goal, day);
+                    GoalStore.cancelDay(ctx, goal, day);
+                }
                 return;
             }
             AlarmManager am = ctx.getSystemService(AlarmManager.class);
