@@ -7,10 +7,12 @@
 //     as Playwright's clock does in the browser tests), so the next-prayer line, the date and the sky agree;
 //   - with `before`, draws no sky (the card's layers and the page's time sky off): the board's «before»;
 //   - with `settings`, those settings too (the look and the qibla mark, sky-0072 v11), and with `probe`, the device
-//     measurements of sky-probe.ts once the app has started, each step logged as «SKYPROBE <mark> <json>».
+//     measurements of sky-probe.ts once the app has started, each step logged as «SKYPROBE <mark> <json>»;
+//   - with `scroll`, the screen moved down that many pixels once its page has drawn (add-on 0072-add283: the paper of
+//     «هو الله» further down the page, as the reader sees it scrolling).
 import type { ProbeOpts } from './sky-probe'
 import { deviceStorage } from './storage/device'
-type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts }
+type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number }
 
 export async function applySkyTest() {
   let t: SkyTest
@@ -38,6 +40,17 @@ export async function applySkyTest() {
     }, 0)
   }
   if (t.textScale) document.documentElement.style.setProperty('font-size', t.textScale)
+  if (t.scroll) {
+    const y = t.scroll
+    // the page's own scroller once it is there and long enough (its texts load after the first paint)
+    let tries = 0
+    const go = () => {
+      const sc = document.querySelector<HTMLElement>('.dt-screen')
+      if (sc && sc.scrollHeight > sc.clientHeight + y) sc.scrollTop = y
+      else if (++tries < 40) setTimeout(go, 150)
+    }
+    setTimeout(go, 1500)
+  }
   if (t.before) {
     const off = document.createElement('style')
     off.textContent = '.sky-l { display: none !important; } :root[data-sky] .v2-sky:not(.is-short) { background: var(--sky) !important; }'
