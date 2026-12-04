@@ -2023,12 +2023,14 @@
   "explainInLang": "Энциклопедияда тилингиздаги шарҳи",
   "timesLabel": "Қачон айтилади",
   "timesDiffer": "Уларнинг вақти ҳақида уламоларнинг бирдан ортиқ қавли бор; мана уларнинг манбали сўзлари:",
-  "timesBinbaz": "Ибн Боз, «Нурун ъалад-дарб», фатво {n}",
+  "timesBinbaz": "Ибн Боз, «{series}», фатво {n}",
   "timesHde": "Энциклопедия, {n}-ҳадис шарҳи",
   "noApprovedText": "Бу матннинг тилингиздаги эътироф этилган таржимаси ҳали йўқ",
   "timeName.morning": "Тонг",
   "timeName.evening": "Кеч",
-  "timeName.night": "Кеча"
+  "timeName.night": "Кеча",
+  "binbazSeries.noor": "Нурун ъалад-дарб",
+  "binbazSeries.duroos": "Дарслардаги фатволар"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Тушунганингизни текширинг",

@@ -2044,12 +2044,14 @@
   "explainInLang": "Его разъяснение на вашем языке в энциклопедии",
   "timesLabel": "Когда их произносить",
   "timesDiffer": "О их времени у учёных больше одного мнения; вот их слова со ссылками:",
-  "timesBinbaz": "Ибн Баз, «Нур ‘аля ад-дарб», фетва {n}",
+  "timesBinbaz": "Ибн Баз, «{series}», фетва {n}",
   "timesHde": "Энциклопедия, разъяснение хадиса {n}",
   "noApprovedText": "Признанного перевода этого текста на вашем языке пока нет",
   "timeName.morning": "Утро",
   "timeName.evening": "Вечер",
-  "timeName.night": "Ночь"
+  "timeName.night": "Ночь",
+  "binbazSeries.noor": "Нур ‘аля ад-дарб",
+  "binbazSeries.duroos": "Фетвы на уроках"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Проверьте своё понимание",

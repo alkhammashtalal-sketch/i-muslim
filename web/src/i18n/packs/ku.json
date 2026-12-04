@@ -2018,12 +2018,14 @@
   "explainInLang": "شەرحەکەی بە زمانەکەت لە ئینسایکلۆپیدیاکەدا",
   "timesLabel": "کەی دەوترێن",
   "timesDiffer": "زانایان لەسەر کاتەکەیان زیاتر لە یەک ڕایان هەیە؛ ئەمانە قسەکانیانن لەگەڵ سەرچاوەکانیان:",
-  "timesBinbaz": "ئیبن باز، نوور عەلەد-دەرب، فەتوای {n}",
+  "timesBinbaz": "ئیبن باز، {series}، فەتوای {n}",
   "timesHde": "ئینسایکلۆپیدیاکە، شەرحی فەرموودەی {n}",
   "noApprovedText": "هێشتا وەرگێڕانێکی پەسەندکراوی ئەم دەقە بە زمانەکەت نییە",
   "timeName.morning": "بەیانی",
   "timeName.evening": "ئێوارە",
-  "timeName.night": "شەو"
+  "timeName.night": "شەو",
+  "binbazSeries.noor": "نوور عەلەد-دەرب",
+  "binbazSeries.duroos": "فەتواکانی وانەکان"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "تێگەیشتنتان پشتڕاست بکەنەوە",

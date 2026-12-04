@@ -2081,12 +2081,14 @@
   "explainInLang": "Sharhinsa a harshenku a cikin kundin",
   "timesLabel": "Yaushe ake faɗarsu",
   "timesDiffer": "Malamai suna da ra'ayi fiye da ɗaya game da lokacinsu; ga maganganunsu tare da madogararsu:",
-  "timesBinbaz": "Ibn Baz, Nur ala ad-Darb, fatawa {n}",
+  "timesBinbaz": "Ibn Baz, {series}, fatawa {n}",
   "timesHde": "Kundin, sharhin hadisi {n}",
   "noApprovedText": "Har yanzu babu fassarar da aka amince da ita ta wannan rubutu a harshenku",
   "timeName.morning": "Safiya",
   "timeName.evening": "Yamma",
-  "timeName.night": "Dare"
+  "timeName.night": "Dare",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatawoyin darussa"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",

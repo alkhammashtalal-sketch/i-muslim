@@ -2041,12 +2041,14 @@
   "explainInLang": "Ensiklopediyada dilinizdəki izahı",
   "timesLabel": "Nə vaxt deyilir",
   "timesDiffer": "Onların vaxtı barədə alimlərin birdən çox rəyi var; bunlar mənbələri ilə onların sözləridir:",
-  "timesBinbaz": "İbn Baz, Nur ala əd-Dərb, fətva {n}",
+  "timesBinbaz": "İbn Baz, {series}, fətva {n}",
   "timesHde": "Ensiklopediya, {n} nömrəli hədisin izahı",
   "noApprovedText": "Bu mətnin dilinizdə hələ təsdiqlənmiş tərcüməsi yoxdur",
   "timeName.morning": "Səhər",
   "timeName.evening": "Axşam",
-  "timeName.night": "Gecə"
+  "timeName.night": "Gecə",
+  "binbazSeries.noor": "Nur ala əd-Dərb",
+  "binbazSeries.duroos": "Dərslərdəki fətvalar"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Anlamanızı yoxlayın",

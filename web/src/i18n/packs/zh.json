@@ -1992,12 +1992,14 @@
   "explainInLang": "百科中以您的语言所作的解释",
   "timesLabel": "何时念诵",
   "timesDiffer": "关于其时间，学者有不止一种说法；以下是他们的原话及出处：",
-  "timesBinbaz": "伊本·巴兹，《道路之光》，教法意见 {n}",
+  "timesBinbaz": "伊本·巴兹，《{series}》，教法意见 {n}",
   "timesHde": "百科，第 {n} 段圣训的解释",
   "noApprovedText": "这段文字尚无您所用语言的认可译文",
   "timeName.morning": "早晨",
   "timeName.evening": "傍晚",
-  "timeName.night": "夜间"
+  "timeName.night": "夜间",
+  "binbazSeries.noor": "道路之光",
+  "binbazSeries.duroos": "课程中的教法意见"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "检查您的理解",

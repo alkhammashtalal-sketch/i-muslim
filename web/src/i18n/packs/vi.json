@@ -82,6 +82,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
@@ -2124,12 +2125,14 @@
   "explainInLang": "Lời giải thích bằng ngôn ngữ của bạn trong bách khoa toàn thư",
   "timesLabel": "Khi nào đọc",
   "timesDiffer": "Các học giả có hơn một quan điểm về thời gian của chúng; đây là lời của họ kèm nguồn dẫn:",
-  "timesBinbaz": "Ibn Baz, Nur ‘ala ad-Darb, fatwa {n}",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
   "timesHde": "Bách khoa toàn thư, giải thích Hadith {n}",
   "noApprovedText": "Văn bản này chưa có bản dịch được công nhận bằng ngôn ngữ của bạn",
   "timeName.morning": "Buổi sáng",
   "timeName.evening": "Buổi chiều",
-  "timeName.night": "Ban đêm"
+  "timeName.night": "Ban đêm",
+  "binbazSeries.noor": "Nur ‘ala ad-Darb",
+  "binbazSeries.duroos": "Các fatwa trong bài giảng"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Kiểm tra sự hiểu biết của bạn",

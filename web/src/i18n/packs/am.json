@@ -2017,12 +2017,14 @@
   "explainInLang": "በኢንሳይክሎፒዲያው በቋንቋዎ ያለው ማብራሪያ",
   "timesLabel": "መቼ ይባላሉ",
   "timesDiffer": "ስለ ጊዜያቸው ዑለማዎች ከአንድ በላይ አቋም አላቸው፤ እነዚህ ቃሎቻቸው ከምንጮቻቸው ጋር ናቸው፦",
-  "timesBinbaz": "ኢብኑ ባዝ፣ ኑሩን ዐለ ድ-ደርብ፣ ፈትዋ {n}",
+  "timesBinbaz": "ኢብኑ ባዝ፣ {series}፣ ፈትዋ {n}",
   "timesHde": "ኢንሳይክሎፒዲያው፣ የሐዲሥ {n} ማብራሪያ",
   "noApprovedText": "የዚህ ጽሑፍ በቋንቋዎ የጸደቀ ትርጉም ገና የለም",
   "timeName.morning": "ጠዋት",
   "timeName.evening": "ማታ",
-  "timeName.night": "ሌሊት"
+  "timeName.night": "ሌሊት",
+  "binbazSeries.noor": "ኑሩን ዐለ ድ-ደርብ",
+  "binbazSeries.duroos": "የትምህርቶቹ ፈትዋዎች"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",

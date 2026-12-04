@@ -2025,12 +2025,14 @@
   "explainInLang": "വിജ്ഞാനകോശത്തിൽ നിങ്ങളുടെ ഭാഷയിലുള്ള വിശദീകരണം",
   "timesLabel": "എപ്പോൾ ചൊല്ലണം",
   "timesDiffer": "ഇവയുടെ സമയത്തെക്കുറിച്ച് പണ്ഡിതന്മാർക്ക് ഒന്നിലധികം അഭിപ്രായങ്ങളുണ്ട്; അവരുടെ വാക്കുകൾ അവലംബങ്ങൾ സഹിതം:",
-  "timesBinbaz": "ഇബ്നു ബാസ്, നൂറുൻ അലദ്ദർബ്, ഫത്‌വ {n}",
+  "timesBinbaz": "ഇബ്നു ബാസ്, {series}, ഫത്‌വ {n}",
   "timesHde": "വിജ്ഞാനകോശം, ഹദീസ് {n} ന്റെ വിശദീകരണം",
   "noApprovedText": "ഈ പാഠത്തിന് നിങ്ങളുടെ ഭാഷയിൽ അംഗീകൃത വിവർത്തനം ഇതുവരെ ഇല്ല",
   "timeName.morning": "പ്രഭാതം",
   "timeName.evening": "പ്രദോഷം",
-  "timeName.night": "രാത്രി"
+  "timeName.night": "രാത്രി",
+  "binbazSeries.noor": "നൂറുൻ അലദ്ദർബ്",
+  "binbazSeries.duroos": "ക്ലാസുകളിലെ ഫത്‌വകൾ"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "നിങ്ങളുടെ ഗ്രാഹ്യം പരിശോധിക്കുക",

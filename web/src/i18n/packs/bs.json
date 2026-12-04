@@ -2062,12 +2062,14 @@
   "explainInLang": "Njegovo objašnjenje na vašem jeziku u enciklopediji",
   "timesLabel": "Kada se izgovaraju",
   "timesDiffer": "O njihovom vremenu učenjaci imaju više od jednog mišljenja; ovo su njihove riječi s izvorima:",
-  "timesBinbaz": "Ibn Baz, Nur ala ad-Darb, fetva {n}",
+  "timesBinbaz": "Ibn Baz, {series}, fetva {n}",
   "timesHde": "Enciklopedija, objašnjenje hadisa {n}",
   "noApprovedText": "Ovaj tekst još nema priznat prijevod na vašem jeziku",
   "timeName.morning": "Jutro",
   "timeName.evening": "Večer",
-  "timeName.night": "Noć"
+  "timeName.night": "Noć",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fetve s predavanja"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",

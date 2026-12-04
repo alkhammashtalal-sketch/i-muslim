@@ -2010,12 +2010,14 @@
   "explainInLang": "คำอธิบายในภาษาของคุณในสารานุกรม",
   "timesLabel": "กล่าวเมื่อใด",
   "timesDiffer": "บรรดาผู้รู้มีมากกว่าหนึ่งทัศนะเรื่องเวลาของมัน นี่คือคำพูดของพวกเขาพร้อมแหล่งอ้างอิง:",
-  "timesBinbaz": "อิบนุบาซ, นูรุน อะลัด-ดัรบ์, ฟัตวา {n}",
+  "timesBinbaz": "อิบนุบาซ, {series}, ฟัตวา {n}",
   "timesHde": "สารานุกรม, คำอธิบายหะดีษที่ {n}",
   "noApprovedText": "ยังไม่มีคำแปลที่ได้รับการรับรองของข้อความนี้ในภาษาของคุณ",
   "timeName.morning": "ยามเช้า",
   "timeName.evening": "ยามเย็น",
-  "timeName.night": "ยามค่ำคืน"
+  "timeName.night": "ยามค่ำคืน",
+  "binbazSeries.noor": "นูรุน อะลัด-ดัรบ์",
+  "binbazSeries.duroos": "ฟัตวาในบทเรียน"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "ตรวจสอบความเข้าใจของคุณ",

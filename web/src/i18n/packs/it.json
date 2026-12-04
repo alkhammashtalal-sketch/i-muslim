@@ -103,6 +103,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
@@ -2175,12 +2176,14 @@
   "explainInLang": "La sua spiegazione nella tua lingua nell’enciclopedia",
   "timesLabel": "Quando dirli",
   "timesDiffer": "I sapienti hanno più di un parere sul loro momento; ecco le loro parole con i riferimenti:",
-  "timesBinbaz": "Ibn Baz, Nur ala ad-Darb, fatwa {n}",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
   "timesHde": "L’enciclopedia, spiegazione dell’hadith {n}",
   "noApprovedText": "Non c’è ancora una traduzione riconosciuta di questo testo nella tua lingua",
   "timeName.morning": "Mattino",
   "timeName.evening": "Sera",
-  "timeName.night": "Notte"
+  "timeName.night": "Notte",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatwa delle lezioni"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifica la tua comprensione",

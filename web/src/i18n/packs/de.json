@@ -2139,12 +2139,14 @@
   "explainInLang": "Seine Erläuterung in Ihrer Sprache in der Enzyklopädie",
   "timesLabel": "Wann man sie spricht",
   "timesDiffer": "Zu ihrer Zeit haben die Gelehrten mehr als eine Ansicht; hier ihre Worte mit ihren Belegen:",
-  "timesBinbaz": "Ibn Baz, Nur ala ad-Darb, Fatwa {n}",
+  "timesBinbaz": "Ibn Baz, {series}, Fatwa {n}",
   "timesHde": "Die Enzyklopädie, Erläuterung des Hadith {n}",
   "noApprovedText": "Für diesen Text gibt es noch keine anerkannte Übersetzung in Ihrer Sprache",
   "timeName.morning": "Morgen",
   "timeName.evening": "Abend",
-  "timeName.night": "Nacht"
+  "timeName.night": "Nacht",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatwas aus den Unterrichtsstunden"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Prüfen Sie Ihr Verständnis",

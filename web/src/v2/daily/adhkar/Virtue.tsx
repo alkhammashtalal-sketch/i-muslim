@@ -19,15 +19,19 @@ import type { AdhkarItem, AdhkarPart } from './adhkar-model'
 import { VIRTUE_TEXT } from './strings-virtue'
 import './virtue.css'
 
-type Words = { id: string; words: string[]; grade: string; attribution: string; url: string }
+type Words = { id: string; words: string[]; grade: string; attribution: string; url: string; version?: string | null }
 export type Virtue = {
   id: string
   kind: 'stated' | 'other' | 'none'
+  /** HadeethEnc's release of the row (its terms: the source with its version) */
+  version?: string | null
+  /** review-1: its own words carry the time (5503), so no «الوقت» line */
+  noWhen?: boolean
   words?: string[]
   other?: Words
   explain?: { field: 'hints' | 'explanation'; index: number; text: string }
 }
-type Say = { source: 'binbaz' | 'hadeethenc'; fatwa?: number; hadith?: string; field?: string; index?: number; cut?: boolean; url: string; text: string[] }
+type Say = { source: 'binbaz' | 'hadeethenc'; fatwa?: number; seriesKind?: number; version?: string; hadith?: string; field?: string; index?: number; cut?: boolean; url: string; text: string[] }
 type TimesDoc = { status: string; lists: Partial<Record<AdhkarPart, { differ?: boolean; say: Say[] }>> }
 type VirtuesDoc = { status: string; general: Words; virtues: Virtue[] }
 export type NotesFile = { lang: string; rows: Record<string, { text: string; version: string | null }> }
@@ -73,11 +77,17 @@ function Sourced({ ar, k, notes, link }: { ar: string; k: string | null; notes: 
   const { content } = useI18n()
   const row = k && notes ? notes.rows[k] : null
   if (lang === 'ar' || content === 'ar') return <p className="txt" lang="ar" dir="rtl">{ar}</p>
+  // the Arabic always, the language's row under it (review-1: a row can differ from its Arabic; CLAUDE.md §4)
   if (row)
     return (
-      <p className="txt" lang={notes!.lang} dir={contentDir(notes!.lang)}>
-        {row.text}
-      </p>
+      <>
+        <p className="txt" lang="ar" dir="rtl">
+          {ar}
+        </p>
+        <p className="txt tr" lang={notes!.lang} dir={contentDir(notes!.lang)}>
+          {row.text}
+        </p>
+      </>
     )
   return (
     <>
@@ -97,7 +107,7 @@ function Sourced({ ar, k, notes, link }: { ar: string; k: string | null; notes: 
 }
 
 /** The hadith's words in a quote, its source line under them. */
-function Quote({ w, n, grade, attribution, url }: { w: string[]; n: string; grade?: string; attribution?: string; url: string }) {
+function Quote({ w, n, grade, attribution, url, version }: { w: string[]; n: string; grade?: string; attribution?: string; url: string; version?: string | null }) {
   const { s, num } = useTools()
   return (
     <>
@@ -115,6 +125,7 @@ function Quote({ w, n, grade, attribution, url }: { w: string[]; n: string; grad
             {attribution ? ` · ${attribution}` : ''}
           </span>
         )}
+        {version && <span dir="ltr">{` · ${version}`}</span>}
       </p>
     </>
   )
@@ -133,25 +144,27 @@ export function VirtueBlock({ h, part, notes }: { h: AdhkarItem; part: AdhkarPar
   return (
     <div className="dhikr-virtue" data-testid={`virtue-${h.id}`}>
       <p className="lbl">{s.virtueLabel}</p>
-      {v.kind === 'stated' && <Quote w={v.words!} n={h.id} url={hdeLink} />}
+      {v.kind === 'stated' && <Quote w={v.words!} n={h.id} url={hdeLink} version={v.version} />}
       {v.kind === 'other' && v.other && (
         <>
           <p className="none">{s.virtueOther}</p>
-          <Quote w={v.other.words} n={v.other.id} grade={v.other.grade} attribution={v.other.attribution} url={hadeethEncUrl(v.other.id, lang)} />
+          <Quote w={v.other.words} n={v.other.id} grade={v.other.grade} attribution={v.other.attribution} url={hadeethEncUrl(v.other.id, lang)} version={v.other.version} />
           {lang !== 'ar' && <Sourced ar={v.other.words.join(' … ')} k={`${v.other.id}:text`} notes={notes} />}
         </>
       )}
       {v.kind === 'none' && (
         <>
           <p className="dhikr-virtue-none">{s.virtueNone}</p>
-          <Quote w={GENERAL.words} n={GENERAL.id} grade={GENERAL.grade} attribution={GENERAL.attribution} url={hadeethEncUrl(GENERAL.id, lang)} />
+          <Quote w={GENERAL.words} n={GENERAL.id} grade={GENERAL.grade} attribution={GENERAL.attribution} url={hadeethEncUrl(GENERAL.id, lang)} version={GENERAL.version} />
           {lang !== 'ar' && <Sourced ar={GENERAL.words.join(' … ')} k={`${GENERAL.id}:text`} notes={notes} />}
         </>
       )}
-      {v.kind !== 'none' && (
+      {/* review-1: the time is the condition of a reward its own hadith states, when its words do not say it (5503);
+          not under another hadith's (65260 ← 6260) */}
+      {v.kind === 'stated' && (!!n || !v.noWhen) && (
         <p className="dhikr-virtue-cond" data-testid={`virtue-cond-${h.id}`}>
           {n ? <span>{fill(s.virtueCount, { times })}</span> : null}
-          <span>{fill(s.virtueWhen, { when })}</span>
+          {!v.noWhen && <span>{fill(s.virtueWhen, { when })}</span>}
         </p>
       )}
       {v.explain && (
@@ -180,8 +193,11 @@ export function TimesPanel({ part, notes }: { part: AdhkarPart; notes: NotesFile
             <Sourced ar={x.text.join(' … ')} k={x.source === 'hadeethenc' && !x.cut ? `${x.hadith}:${x.field}:${x.index}` : null} notes={notes} link={x.source === 'hadeethenc' ? hadeethEncUrl(x.hadith!, lang) : undefined} />
             <p className="src">
               <a href={x.source === 'hadeethenc' ? hadeethEncUrl(x.hadith!, lang) : x.url} target="_blank" rel="noopener noreferrer">
-                {x.source === 'binbaz' ? fill(s.timesBinbaz, { n: num(x.fatwa!) }) : fill(s.timesHde, { n: num(Number(x.hadith)) })}
+                {x.source === 'binbaz'
+                  ? fill(s.timesBinbaz, { n: num(x.fatwa!), series: x.seriesKind === 3 ? s.binbazSeries.duroos : s.binbazSeries.noor })
+                  : fill(s.timesHde, { n: num(Number(x.hadith)) })}
               </a>
+              {x.version && <span dir="ltr">{` · ${x.version}`}</span>}
             </p>
           </li>
         ))}

@@ -2117,12 +2117,14 @@
   "explainInLang": "Ang paliwanag nito sa iyong wika sa ensiklopedya",
   "timesLabel": "Kailan sinasabi",
   "timesDiffer": "May higit sa isang pananaw ang mga maalam tungkol sa oras nito; narito ang kanilang mga salita at sanggunian:",
-  "timesBinbaz": "Ibnu Baz, Nūr ‘ala ad-Darb, fatwa {n}",
+  "timesBinbaz": "Ibnu Baz, {series}, fatwa {n}",
   "timesHde": "Ang ensiklopedya, paliwanag sa ḥadīth {n}",
   "noApprovedText": "Wala pang kinikilalang salin ng tekstong ito sa iyong wika",
   "timeName.morning": "Umaga",
   "timeName.evening": "Hapon",
-  "timeName.night": "Gabi"
+  "timeName.night": "Gabi",
+  "binbazSeries.noor": "Nūr ‘ala ad-Darb",
+  "binbazSeries.duroos": "Mga fatwa sa mga aralin"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Suriin ang pag-unawa mo",

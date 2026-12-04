@@ -72,6 +72,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/yearTitle",
@@ -98,6 +99,9 @@
    "web/src/v2/daily/strings-tools.ts#TOOLS/tasbihUnit",
    "web/src/v2/hadith/strings-understand.ts#UNDERSTAND/prevLabel",
    "web/src/v2/hadith/strings.ts#HADITH/dorarName",
+   "web/src/v2/home/builder/strings.ts#BUILDER_TEXT/names.mihrab-iwan",
+   "web/src/v2/home/mihrab/strings.ts#LOOKS_TEXT/archIwan",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
    "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
    "web/src/v2/home/strings.ts#HOME/cardLabel",
    "web/src/v2/home/strings.ts#HOME/occ.names.ramadan",
@@ -116,10 +120,7 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
    "web/src/v2/wird/strings.ts#WIRD/bukhariN",
-   "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
-   "web/src/v2/home/mihrab/strings.ts#LOOKS_TEXT/archIwan",
-   "web/src/v2/home/builder/strings.ts#BUILDER_TEXT/names.mihrab-iwan"
+   "web/src/verify/strings.ts#VERIFY/ours"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2100,12 +2101,14 @@
   "explainInLang": "Àlàyé rẹ̀ ní èdè rẹ nínú iwe-imọ naa",
   "timesLabel": "Ìgbà wo ni a ń sọ wọ́n",
   "timesDiffer": "Àwọn onímọ̀ ní ju èrò kan lọ nípa àsìkò wọn; ìwọ̀nyí ni ọ̀rọ̀ wọn pẹ̀lú orísun wọn:",
-  "timesBinbaz": "Ibn Baz, Nur ala ad-Darb, fatwa {n}",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
   "timesHde": "Iwe-imọ naa, àlàyé hadiisi {n}",
   "noApprovedText": "Kò tíì sí ìtumọ̀ tí a fọwọ́ sí fún ọ̀rọ̀ yìí ní èdè rẹ",
   "timeName.morning": "Àárọ̀",
   "timeName.evening": "Ìrọ̀lẹ́",
-  "timeName.night": "Òru"
+  "timeName.night": "Òru",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Àwọn fatwa nínú ẹ̀kọ́"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Ṣayẹwo oye yin",

@@ -2005,12 +2005,14 @@
   "explainInLang": "百科事典にあるあなたの言語での解説",
   "timesLabel": "いつ唱えるか",
   "timesDiffer": "その時について学者には複数の見解があります。以下は出典つきの彼らの言葉です：",
-  "timesBinbaz": "イブン・バーズ『ヌール・アラッダルブ』ファトワー {n}",
+  "timesBinbaz": "イブン・バーズ『{series}』ファトワー {n}",
   "timesHde": "百科事典、ハディース {n} の解説",
   "noApprovedText": "この文には、あなたの言語で認められた翻訳がまだありません",
   "timeName.morning": "朝",
   "timeName.evening": "夕方",
-  "timeName.night": "夜"
+  "timeName.night": "夜",
+  "binbazSeries.noor": "ヌール・アラッダルブ",
+  "binbazSeries.duroos": "講義でのファトワー"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "理解を確かめる",

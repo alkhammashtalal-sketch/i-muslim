@@ -2017,12 +2017,14 @@
   "explainInLang": "په پوهنغونډ کې ستاسو په ژبه د هغه شرح",
   "timesLabel": "کله ویل کېږي",
   "timesDiffer": "د هغو د وخت په اړه د علماوو له یوه زیات قولونه دي؛ دا یې خبرې له سرچینو سره دي:",
-  "timesBinbaz": "ابن باز، نور على الدرب، فتوا {n}",
+  "timesBinbaz": "ابن باز، {series}، فتوا {n}",
   "timesHde": "پوهنغونډ، د {n} حدیث شرح",
   "noApprovedText": "د دې متن په ستاسو ژبه تر اوسه منل شوې ژباړه نشته",
   "timeName.morning": "سهار",
   "timeName.evening": "ماښام",
-  "timeName.night": "شپه"
+  "timeName.night": "شپه",
+  "binbazSeries.noor": "نور على الدرب",
+  "binbazSeries.duroos": "د درسونو فتواوې"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",

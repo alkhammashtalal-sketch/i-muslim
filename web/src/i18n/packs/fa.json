@@ -2016,12 +2016,14 @@
   "explainInLang": "شرح آن به زبان شما در دانشنامه",
   "timesLabel": "چه وقت گفته شود",
   "timesDiffer": "دربارهٔ وقت آن، اهل علم بیش از یک قول دارند؛ این سخنان آنان با منابعش است:",
-  "timesBinbaz": "ابن باز، نور علی الدرب، فتوای {n}",
+  "timesBinbaz": "ابن باز، {series}، فتوای {n}",
   "timesHde": "دانشنامه، شرح حدیث {n}",
   "noApprovedText": "هنوز ترجمهٔ معتبری از این متن به زبان شما نیست",
   "timeName.morning": "صبح",
   "timeName.evening": "شام",
-  "timeName.night": "شب"
+  "timeName.night": "شب",
+  "binbazSeries.noor": "نور علی الدرب",
+  "binbazSeries.duroos": "فتواهای درس‌ها"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "فهم خود را بسنجید",

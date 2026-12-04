@@ -2025,12 +2025,14 @@
   "explainInLang": "கலைக்களஞ்சியத்தில் உங்கள் மொழியில் இதன் விளக்கம்",
   "timesLabel": "எப்போது கூறுவது",
   "timesDiffer": "இவற்றின் நேரம் குறித்து அறிஞர்களுக்கு ஒன்றுக்கு மேற்பட்ட கருத்துகள் உள்ளன; இவை ஆதாரங்களுடன் அவர்களின் கூற்றுகள்:",
-  "timesBinbaz": "இப்னு பாஸ், நூருன் அலத் தர்ப், ஃபத்வா {n}",
+  "timesBinbaz": "இப்னு பாஸ், {series}, ஃபத்வா {n}",
   "timesHde": "கலைக்களஞ்சியம், ஹதீஸ் {n} விளக்கம்",
   "noApprovedText": "இந்த உரைக்கு உங்கள் மொழியில் அங்கீகரிக்கப்பட்ட மொழிபெயர்ப்பு இன்னும் இல்லை",
   "timeName.morning": "காலை",
   "timeName.evening": "மாலை",
-  "timeName.night": "இரவு"
+  "timeName.night": "இரவு",
+  "binbazSeries.noor": "நூருன் அலத் தர்ப்",
+  "binbazSeries.duroos": "பாடங்களில் ஃபத்வாக்கள்"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "உங்கள் புரிதலைச் சரிபாருங்கள்",
