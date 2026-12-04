@@ -38,16 +38,16 @@ const at = (hhmm: string) => new Date(`2026-10-22T${hhmm}:00+03:00`)
 const rgbas = (css: string) =>
   [...css.matchAll(/rgba\((\d+), (\d+), (\d+), ([\d.]+)\)/g)].map((m) => m.slice(1).map(Number)).filter((c) => c[3] > 0)
 
-/** SkyLight's case `state` in NameViews.swift: its colours (r, g, b, a) in order, its radii, and its screen layers. */
+/** SkyLight's case `state` (moved unchanged from NameViews.swift to Shared/SkyArt.swift for the watch, add-on 0072-add282): its colours (r, g, b, a) in order, its radii, and its screen layers. */
 function swiftCase(state: string) {
-  const src = read('web/ios/App/MuslimWidgets/NameViews.swift')
+  const src = read('web/ios/App/Shared/SkyArt.swift')
   const body = src.slice(src.indexOf('struct SkyLight: View'), src.indexOf('/// The ground of the name'))
   const start = state === 'night' ? body.indexOf('default:') : body.indexOf(`case "${state}":`)
   const rest = body.slice(start + 5)
   const end = rest.search(/case "|default:|\n\s*}\n\s*}/)
   const block = rest.slice(0, end < 0 ? undefined : end)
   const colors: number[][] = []
-  for (const m of block.matchAll(/Color\(red: (\d+) \/ 255, green: (\d+) \/ 255, blue: (\d+) \/ 255\)\.opacity\(([\d.]+)\)|Color\(hex: 0x([0-9a-f]{6}), alpha: ([\d.]+)\)/g)) {
+  for (const m of block.matchAll(/Color\(red: (\d+) \/ 255, green: (\d+) \/ 255, blue: (\d+) \/ 255\)\.opacity\(([\d.]+)\)|(?:Color\(hex: 0x|SkyArt\.hex\(0x)([0-9a-f]{6}), (?:alpha: )?([\d.]+)\)/g)) {
     if (m[1]) colors.push([+m[1], +m[2], +m[3], +m[4]])
     else {
       const h = parseInt(m[5], 16)

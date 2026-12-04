@@ -40,7 +40,17 @@
 }
 /* The veil behind the small gold lines on the lit sky (as «يومك»'s sky lines, wcard.css): a soft darker sky, so the gold
  * keeps 4.5:1 where the time's light brightens the lapis. The night's sky is dark enough without it. */
-.nc:not([data-light='night']) .nc-head :is(.nc-line, .nc-title) {
+/* the five lit day states listed, not :not()/:is() (WebView 74 and Safari 15 read neither with these lists) */
+.nc[data-light='fajr'] .nc-head .nc-line,
+.nc[data-light='fajr'] .nc-head .nc-title,
+.nc[data-light='morning'] .nc-head .nc-line,
+.nc[data-light='morning'] .nc-head .nc-title,
+.nc[data-light='dhuhr'] .nc-head .nc-line,
+.nc[data-light='dhuhr'] .nc-head .nc-title,
+.nc[data-light='asr'] .nc-head .nc-line,
+.nc[data-light='asr'] .nc-head .nc-title,
+.nc[data-light='maghrib'] .nc-head .nc-line,
+.nc[data-light='maghrib'] .nc-head .nc-title {
   width: fit-content;
   max-width: calc(100% - 16px);
   margin-inline: auto;
@@ -49,7 +59,11 @@
   box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
 }
 /* the name's pronunciation and meaning outside Arabic (NameGloss), a block of lines: the same veil, rounded to it */
-.nc:not([data-light='night']) .nc-head .ng {
+.nc[data-light='fajr'] .nc-head .ng,
+.nc[data-light='morning'] .nc-head .ng,
+.nc[data-light='dhuhr'] .nc-head .ng,
+.nc[data-light='asr'] .nc-head .ng,
+.nc[data-light='maghrib'] .nc-head .ng {
   border-radius: 16px;
   background: rgba(12, 24, 62, 0.42);
   box-shadow: 0 0 14px 10px rgba(12, 24, 62, 0.42);
@@ -112,7 +126,11 @@
 /* Increased contrast or inverted colours: the paper plain, no stars (the night keeps its sky). */
 @media (prefers-contrast: more), (inverted-colors: inverted) {
   .tl-stars,
-  .tl-pl:not([data-light='night']) {
+  .tl-pl[data-light='fajr'],
+  .tl-pl[data-light='morning'],
+  .tl-pl[data-light='dhuhr'],
+  .tl-pl[data-light='asr'],
+  .tl-pl[data-light='maghrib'] {
     display: none;
   }
 }
