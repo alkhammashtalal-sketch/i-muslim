@@ -26,6 +26,7 @@ import { QadaCard, RamadanFastCard } from '../wird/Qada'
 import { HifzLinks } from '../wird/HifzLinks'
 import { qadaStore } from '../wird/stores'
 import { WIRD } from '../wird/strings'
+import { useInk } from '../use-ink'
 
 const GoalBell = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalBell })))
 const GoalWhen = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalWhen })))
@@ -50,6 +51,8 @@ export function Goals() {
   const s = TODAY[lang]
   const [goals, setGoals] = useState<Goal[]>(loadGoals)
   const [prayed, setPrayedLog] = useState<PrayedLog>(loadPrayed)
+  // The tick, the bell, «أضف هدفًا», «عدّل الأهداف» and the reminder's sheet centred by their ink (CLAUDE.md §8): the page.
+  const ink = useInk(true)
   // «صليت» pressed under a notification, taken in while the page is open (add-on 0072-add278 §1, prayer-actions.ts).
   useEffect(() => {
     const again = () => setPrayedLog(loadPrayed())
@@ -95,7 +98,7 @@ export function Goals() {
 
   return (
     <Screen title={s.goalsTitle}>
-      <p className="dt-intro">
+      <p className="dt-intro" ref={ink}>
         {s.goalsIntro} <b>{s.goalsIntroBold}</b>
       </p>
       <RamadanFastCard />

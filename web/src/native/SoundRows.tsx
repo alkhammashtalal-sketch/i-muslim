@@ -2,7 +2,8 @@
 // choice that makes a sound, so the person hears it before choosing. One group per setting (role="group", labelled by
 // the setting's name), the choices role="radio" with aria-checked as before (their test ids unchanged), and «استمع» a
 // button of its own (44 px at least, «أوقف» while it plays, its name saying which sound). The sound itself:
-// sound-listen.ts. Styles: adhan-settings.css (.sound-rows).
+// sound-listen.ts. Styles: adhan-settings.css (.sound-rows). The name in a span of its own, so its ink is centred in the
+// row without moving the drawn ring beside it (CLAUDE.md §8, ink-nudge.ts).
 import './adhan-settings.css'
 
 export type SoundRow = {
@@ -21,7 +22,7 @@ export function SoundRows({ labelledBy, rows, value, onPick, preview, stopPrevie
       {rows.map((r) => (
         <div key={r.value} className="sound-row">
           <button type="button" role="radio" className="sound-pick" aria-checked={value === r.value} data-testid={r.testid} onClick={() => onPick(r.value)}>
-            {r.label}
+            <span>{r.label}</span>
           </button>
           {r.listen && (
             <button type="button" className="text-link sound-listen" aria-pressed={!!r.hearing} aria-label={`${r.hearing ? stopPreview : preview}: ${r.label}`} data-testid={`${r.testid}-listen`} onClick={r.listen}>

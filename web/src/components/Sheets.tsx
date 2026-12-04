@@ -23,6 +23,7 @@ import { ShurutNote } from '../trust/ShurutNote'
 import { isShurutPassage } from '../trust/shurut'
 import { MushafFrame } from './Ornaments'
 import { Sheet } from './Sheet'
+import { useInk } from '../v2/use-ink'
 import { RECITERS, reciterLabel, useReciter } from '../quran/recitation'
 import { RECITATION } from '../quran/recitation-strings'
 import { MeaningBlock } from '../quran/Meaning'
@@ -100,6 +101,8 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
   const a = ANSWER[lang]
   const pins = useSources().pins
   const [pinFor, setPinFor] = useState<PinType | null>(null)
+  // The settings' choices, sound rows and text buttons centred by their ink (CLAUDE.md §8; ink-nudge.ts): the sheet's body.
+  const ink = useInk(true)
   const pinName = (type: PinType) => {
     const v = pins[type]
     if (v === 'muyassar') return t.tafsirMuyassar
@@ -135,7 +138,7 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
     <Sheet open={open} onClose={onClose} title={t.settings}>
       {/* The language (reply 0033 §أ1): one row that opens the picker screen, with the content language's own name. First
           in the list, where it is seen (Talal, 1 November 12:31, add-on 0072-add62 §1). */}
-      <section className="v2-set-section" aria-label={t.language}>
+      <section className="v2-set-section" aria-label={t.language} ref={ink}>
         <div className="v2-set-group">
           <button type="button" className="v2-set-row" onClick={onLanguage} data-testid="settings-language">
             <span className="v2-set-label">{t.language}</span>

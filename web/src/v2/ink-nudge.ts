@@ -1,0 +1,184 @@
+// The settings' and the goals' framed controls centred by their ink (CLAUDE.md §8 «التوسيط البصري», Talal 3 Dec 09:43;
+// QA gate before 1.3.4 (40), relay/w1/0072-review-queue/r134/qa.md §4): the choices of `.segmented`, the marks of
+// «فحص الأذان», the text buttons, the sound rows, a goal's tick and bell, «أضف هدفًا», the reminder's time fields. The
+// measure is ink-centre.ts's (the words' own ascent and descent from the canvas, an icon's drawn shapes); what moves is
+// written on the element itself, so no style sheet is needed and none is added before the first screen:
+//   - the frame's own words (and the boxes beside them): its padding, from the padding its style sheet gives (read with
+//     the move taken off), the sum kept, so the frame keeps its size wherever its content has room (a button's
+//     min-height, a fixed box); a frame that has no padding to give takes the same amount on both sides;
+//   - each icon of the frame (a child svg): translated up or down on its own to the frame's middle, so an icon beside its
+//     words is in the middle too, not only their union;
+//   - a frame whose words are one child box (a sound row's name beside its drawn ring): that box translated, the ring
+//     left where its flex row centres it;
+//   - an input's value: its padding, the value's line centred in the input's content box as the browser draws it.
+// Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
+// Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
+import { canvas, inkBox, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+
+/** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
+export const NUDGE_FRAMES: Record<string, InkAxes> = {
+  '.segmented button': 'both',
+  '.adhan-check-mark': 'both',
+  '.adhan-settings .btn': 'both',
+  '.text-link': 'y',
+  '.sound-pick:not(.muezzin-pick)': 'y',
+  'input.gr-field': 'y',
+  '.gr-remove': 'both',
+  '.dt-goal-tick': 'both',
+  '.dt-goal-bell': 'both',
+  '.dt-btn-wide': 'y',
+  '.dt-textbtn': 'y',
+}
+
+const PADS = ['padding-top', 'padding-right', 'padding-bottom', 'padding-left'] as const
+/** The elements this has written on (their inline padding or translate is this module's own). */
+const moved = new WeakSet<HTMLElement | SVGElement>()
+
+const mid = (b: Box) => (b.top + b.bottom) / 2
+const midX = (b: Box) => (b.left + b.right) / 2
+
+/** An input's value: its line in the middle of the content box (the browser centres a one-line field's text). */
+function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null {
+  const text = el.value || el.placeholder
+  if (!text) return null
+  const cs = getComputedStyle(el)
+  const r = el.getBoundingClientRect()
+  g.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+  g.direction = 'ltr'
+  g.textAlign = 'left'
+  g.textBaseline = 'alphabetic'
+  const m = g.measureText(text)
+  const fa = m.fontBoundingBoxAscent
+  const fd = m.fontBoundingBoxDescent
+  if (!(fa > 0)) return null
+  const top = r.top + parseFloat(cs.borderTopWidth) + parseFloat(cs.paddingTop)
+  const bottom = r.bottom - parseFloat(cs.borderBottomWidth) - parseFloat(cs.paddingBottom)
+  const base = (top + bottom) / 2 - (fa + fd) / 2 + fa
+  return { top: base - m.actualBoundingBoxAscent, bottom: base + m.actualBoundingBoxDescent, left: r.left, right: r.right }
+}
+
+type Pads = [top: number, right: number, bottom: number, left: number]
+type Plan = { frame: HTMLElement; pad?: Pads; shifts: [HTMLElement | SVGElement, number][] }
+
+/** The padding that moves a frame's content down by `y` and right by `x` (px) from its style sheet's padding `base`: one
+ *  side gains what the other gives; where a side has less than that, both take the rest, so the content's middle still
+ *  moves by exactly the amount, and the frame grows only where its content had no room. */
+export function padMove([bt, br, bb, bl]: Pads, y: number, x: number): Pads {
+  const sy = Math.max(0, y - bb, -y - bt)
+  const sx = Math.max(0, x - br, -x - bl)
+  return [bt + y + sy, br - x + sx, bb - y + sy, bl + x + sx]
+}
+
+/** What one frame needs, measured with nothing of this module on it. */
+function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, round: (v: number) => number): Plan | null {
+  const f = frame.getBoundingClientRect()
+  if (f.width < 1 || f.height < 1) return null
+  let words: Box | null = null
+  let lone: HTMLElement | null = null
+  const icons: [SVGSVGElement, Box][] = []
+  if (frame instanceof HTMLInputElement) words = inputInk(frame, g)
+  else {
+    const kids = [...frame.children].filter((c) => !(c instanceof SVGSVGElement)) as HTMLElement[]
+    const ownText = [...frame.childNodes].some((n) => n.nodeType === Node.TEXT_NODE && n.textContent?.trim())
+    // (a box a translate moves: not a run of inline text, which no transform moves)
+    if (!ownText && kids.length === 1 && getComputedStyle(kids[0]).display !== 'inline') lone = kids[0]
+    for (const n of frame.childNodes) {
+      if (n.nodeType === Node.TEXT_NODE) {
+        const t = textInk(n as Text, g)
+        if (t) words = union(words, t)
+      } else if (n instanceof SVGSVGElement) {
+        const s = svgInk(n)
+        if (s) icons.push([n, s])
+      } else if (n instanceof HTMLElement) {
+        const b = inkBox(n)
+        if (b) words = union(words, b)
+      }
+    }
+  }
+  if (!words && !icons.length) return null
+  const fc = (f.top + f.bottom) / 2
+  const y = words ? round(fc - mid(words)) : 0
+  const padY = lone ? 0 : y
+  let x = 0
+  if (axes === 'both') {
+    let all = words
+    for (const [, b] of icons) all = union(all, b)
+    x = round((f.left + f.right) / 2 - midX(all!))
+  }
+  const shifts: Plan['shifts'] = []
+  if (lone && y) shifts.push([lone, y])
+  for (const [svg, b] of icons) {
+    const t = round(fc - mid(b) - padY)
+    if (t) shifts.push([svg, t])
+  }
+  if (!padY && !x) return { frame, shifts }
+  const cs = getComputedStyle(frame)
+  return { frame, pad: padMove(PADS.map((p) => parseFloat(cs.getPropertyValue(p)) || 0) as Pads, padY, x), shifts }
+}
+
+/** Centres every frame matched in the root by its ink, all at once: what this wrote is taken off, all are measured, and
+ *  each is written again (one layout to read, one to draw). */
+export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
+  const g = canvas()
+  if (!g) return
+  const list: [HTMLElement, InkAxes][] = []
+  for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes])
+  for (const [el] of list) {
+    for (const n of [el, ...el.children] as (HTMLElement | SVGElement)[]) {
+      if (!moved.has(n)) continue
+      if (n === el) for (const p of PADS) n.style.removeProperty(p)
+      else n.style.removeProperty('translate')
+      moved.delete(n)
+    }
+  }
+  const step = 1 / (2 * (window.devicePixelRatio || 1))
+  const round = (v: number) => Math.round(v / step) * step
+  const plans = list.map(([el, axes]) => planOf(el, axes, g, round))
+  for (const p of plans) {
+    if (!p) continue
+    if (p.pad) {
+      PADS.forEach((name, i) => p.frame.style.setProperty(name, `${p.pad![i]}px`))
+      moved.add(p.frame)
+    }
+    for (const [n, t] of p.shifts) {
+      n.style.setProperty('translate', `0 ${t}px`)
+      moved.add(n)
+    }
+  }
+}
+
+/** Keeps the root's frames centred: now, when the fonts come, when its words or choices change, and when its size
+ *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. */
+export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {
+  let raf = 0
+  let timer = 0
+  let last = -Infinity
+  let alive = true
+  const run = () => {
+    raf = 0
+    last = performance.now()
+    if (alive && root.isConnected) nudgeAll(root, frames)
+  }
+  const soon = () => {
+    if (!alive || raf || timer) return
+    const wait = last + 120 - performance.now()
+    if (wait > 0) timer = window.setTimeout(() => ((timer = 0), soon()), wait)
+    else raf = requestAnimationFrame(run)
+  }
+  soon()
+  void document.fonts?.ready.then(soon)
+  document.fonts?.addEventListener?.('loadingdone', soon)
+  // the words, the rows that come late, a choice made (its weight); not the style, which this writes itself
+  const mo = new MutationObserver(soon)
+  mo.observe(root, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-checked', 'aria-pressed', 'class', 'hidden'] })
+  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(soon) : null
+  ro?.observe(root)
+  return () => {
+    alive = false
+    if (raf) cancelAnimationFrame(raf)
+    if (timer) clearTimeout(timer)
+    document.fonts?.removeEventListener?.('loadingdone', soon)
+    mo.disconnect()
+    ro?.disconnect()
+  }
+}
