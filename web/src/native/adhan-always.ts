@@ -112,8 +112,10 @@ export function adhanChecks(s: CheckState): CheckRow[] {
     rows.push({ id: 'exact', ok: !!s.exact, ...(s.exact ? {} : { fix: 'exact' as Fix }) })
   }
   rows.push({ id: 'clip', ok: s.clipsOk, ...(s.clipsOk ? {} : { fix: 'reschedule' as Fix }) })
+  // The iPhone names each pending prayer's sound in its extra (notify.ts); Android's prayers ring through the adhan service
+  // and their notifications are left as they were, so there the row says nothing it cannot read.
   const last = s.prayers > 0 && s.stale === 0
-  rows.push({ id: 'last', ok: s.bellsOn ? last : null, ...(s.bellsOn && !last ? { fix: 'reschedule' as Fix } : {}) })
+  if (s.os === 'ios') rows.push({ id: 'last', ok: s.bellsOn ? last : null, ...(s.bellsOn && !last ? { fix: 'reschedule' as Fix } : {}) })
   rows.push({ id: 'count', ok: s.bellsOn ? s.count > 0 && s.count <= PENDING_MAX : null, n: s.count, ...(s.bellsOn && s.count === 0 ? { fix: 'reschedule' as Fix } : {}) })
   return rows
 }

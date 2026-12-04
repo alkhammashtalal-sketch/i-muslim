@@ -126,7 +126,8 @@ describe('(1) the entry notification', () => {
     expect(n.title).toMatch(/^العصر [٠-٩]{1,2}:[٠-٩]{2} م$/)
     expect(n.body).toBe('حان وقت صلاة العصر')
     expect(n.actionTypeId).toBe(PRAYER_CATEGORY)
-    expect(n.extra).toEqual({ url: '/today/times', kind: 'asr', prayer: 'asr', day: '2026-12-10' })
+    // and its sound named (add-on 0072-add284 «فحص الأذان»; the phone's own sound here: no clip)
+    expect(n.extra).toEqual({ url: '/today/times', kind: 'asr', prayer: 'asr', day: '2026-12-10', sound: 'default' })
     // English and Urdu: the language's names and digits
     const en = toNotification(asr, false, 'ios', undefined, undefined, 'en', RIYADH.timeZone) as { title: string }
     expect(en.title).toMatch(/^Asr \d{1,2}:\d{2}\s?PM$/)

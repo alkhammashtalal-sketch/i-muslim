@@ -146,23 +146,24 @@ const prayerEntry = (a: PlannedAlert, platform?: AlertContext['platform'], lang 
 export const toNotification = (a: PlannedAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang?: string, tz?: string) => {
   const s: { sound?: string; channelId?: string } = soundOf(a, platform, sound, ts, lang)
   const entry = prayerEntry(a, platform, lang, tz)
-  // A prayer's entry names its sound in its extra too (add-on 0072-add284 §1): «فحص الأذان» reads the pending ones back
-  // and compares them with the chosen sound (adhan-always.ts staleSounds); the system keeps the sound itself.
-  // On the iPhone the same name rides as `clip`: the native side (AdhanAlarm.swift syncNotifications) takes the sound
-  // off while an adhan alarm rings that minute, and gives this clip back when the alarm is gone (no adhan twice).
-  const heard = isPrayer(a.kind) ? { sound: s.sound ?? s.channelId ?? '', ...(platform === 'ios' && s.sound && s.sound !== 'default' ? { clip: s.sound } : {}) } : {}
-  return {
+  const n = {
     id: a.id,
     title: a.title,
     body: a.body,
     schedule: { at: new Date(a.at), allowWhileIdle: true },
     isExactNotification: exact,
+    extra: { url: a.url, kind: a.kind } as Record<string, unknown>,
     ...(platform === 'android' ? ANDROID_ICON : {}),
     ...s,
     ...levelOf(a.kind, platform, ts),
     ...entry,
-    extra: { ...('extra' in entry ? entry.extra : { url: a.url, kind: a.kind }), ...heard },
   }
+  // iPhone, a prayer's entry (add-on 0072-add284 §1): its sound named in its extra too, so «فحص الأذان» reads the pending
+  // ones back against the chosen sound (adhan-always.ts staleSounds), and as `clip`, which the native side
+  // (AdhanAlarm.swift syncNotifications) takes off while an adhan alarm rings that minute and gives back when it is gone.
+  // Android is left as it was (its adhan rings through the adhan service).
+  if (platform === 'ios' && isPrayer(a.kind)) n.extra = { ...n.extra, sound: s.sound ?? '', ...(s.sound && s.sound !== 'default' ? { clip: s.sound } : {}) }
+  return n
 }
 
 /**

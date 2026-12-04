@@ -272,6 +272,8 @@ describe('§1 «الأذان يُسمع دائمًا»', () => {
     const n = toNotification(p[0], false, 'ios', { choice: 'system', ready: BUNDLE_ONLY, adhan: { prefs, caps: { alarm: { dhuhr: true } } } }, undefined, 'ar', RIYADH.timeZone)
     expect(n.sound).toBe(bundleFile('dhuhr', 'surayhi'))
     expect(n.extra).toMatchObject({ kind: 'dhuhr', sound: n.sound, clip: n.sound })
+    // Android's notifications are left as they were (no new field)
+    expect(toNotification(p[0], false, 'android', { choice: 'system', ready: BUNDLE_ONLY, adhan: { prefs, caps: { alarm: {} } } }).extra).toEqual({ url: p[0].url, kind: 'dhuhr' })
   })
 
   it('the native side: carried copies leave Library/Sounds, the clip is checked at each renewal, notifications follow the alarms', () => {
@@ -344,7 +346,7 @@ describe('§1 «فحص الأذان»', () => {
     expect(ids({ ...base, alarm: { supported: false, auth: 'notDetermined' } })).toEqual(['perm:true', 'bells:true', 'sounds:true', 'silent:null', 'focus:true', 'clip:true', 'last:true', 'count:true'])
   })
   it('Android: Do Not Disturb access and exact alarms', () => {
-    expect(ids({ ...base, os: 'android', dnd: false, exact: false, alarm: null })).toEqual(['perm:true', 'bells:true', 'silent:true', 'focus:false>dnd', 'exact:false>exact', 'clip:true', 'last:true', 'count:true'])
+    expect(ids({ ...base, os: 'android', dnd: false, exact: false, alarm: null })).toEqual(['perm:true', 'bells:true', 'silent:true', 'focus:false>dnd', 'exact:false>exact', 'clip:true', 'count:true'])
   })
   it('stale sounds: a pending prayer whose sound is not the chosen one', () => {
     const want = expectedSounds(withMuezzinAll(ADHAN_DEFAULTS, 'system', 'daghriri'), 'system', 'ios', BUNDLE_ONLY, { alarm: {} }, 'ar')
