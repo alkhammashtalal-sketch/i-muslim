@@ -10,7 +10,9 @@
 // created by the same code as a person's tap. The simulator's calendar is its own, never Talal's.
 import { deviceStorage } from './storage/device'
 type Step = { tap: string; text?: string } | { type: string; value: string } | { scroll: string } | { wait: number }
-type CalTest = { lang?: string; textScale?: string; offset?: number; steps?: Step[] }
+/** `store`: keys of the storage layer written before the first paint, as a person's own use would have left them (the
+ *  goals and their reminders of add-on 0072-add280's shots). */
+type CalTest = { lang?: string; textScale?: string; offset?: number; steps?: Step[]; store?: Record<string, string> }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
@@ -53,6 +55,7 @@ export async function applyCalTest() {
     deviceStorage.setItem('muslim.welcome.v1', '1')
     if (t.lang) deviceStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: t.lang, content: t.lang, fontSize: 'md', simple: false }))
     if (typeof t.offset === 'number') deviceStorage.setItem('muslim.hijri.offset.v1', String(t.offset))
+    for (const [k, v] of Object.entries(t.store ?? {})) if (/^muslim\.[A-Za-z0-9_.-]+$/.test(k)) deviceStorage.setItem(k, v)
   } catch {
     // no storage: the shot shows the first run
   }
