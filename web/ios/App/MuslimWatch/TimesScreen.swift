@@ -64,16 +64,29 @@ struct TimesScreen: View {
     }
 }
 
+/// Every row of the crown's lists, in every look and on every watch (add-on 0072-add282 § قواعد الساعة 2, «صفوف القائمة
+/// ≥ 44pt»; Talal 4 Dec 13:20): at least 44 points high, Apple's least target on the watch; and the rows' text follows
+/// the watch's Dynamic Type upward from the size the boards drew.
+enum WatchRow {
+    static let minHeight: CGFloat = 44
+    /// A row's factor from its @ScaledMetric of 100 (relative to .body): 1 at the watch's own default size, larger when
+    /// the wearer picks a larger text; never smaller, so the boards' look stays where the default is «Small» (41/42 mm).
+    static func scale(_ metric: CGFloat) -> CGFloat { max(1, metric / 100) }
+}
+
 /// One of today's times: its name at the start, its time at the end, both in the middle of the row by their ink; the
-/// next prayer on a gold-edged band.
+/// next prayer on a gold-edged band; the row at least WatchRow.minHeight high.
 struct TimeRow: View {
     var time: WatchSlice.Model.Time
     var next: Bool
     /// The band behind the row (off only for the ink check, which measures the letters alone).
     var band = true
+    /// Dynamic Type (WatchRow.scale).
+    @ScaledMetric(relativeTo: .body) var typeScale: CGFloat = 100
 
     var body: some View {
-        let size: CGFloat = 15
+        let s = WatchRow.scale(typeScale)
+        let size: CGFloat = 15 * s
         let w: WT.Weight = next ? .bold : .medium
         let gn = InkCentre.gaps(time.name, w, size), gt = InkCentre.gaps(time.text, w, size)
         HStack(spacing: 4) {
@@ -88,7 +101,7 @@ struct TimeRow: View {
         .lineLimit(1)
         .foregroundColor(next ? WT.countdown : WT.paper)
         .padding(.horizontal, 8)
-        .frame(height: 30)
+        .frame(height: WatchRow.minHeight * s)
         .background(
             RoundedRectangle(cornerRadius: 8)
                 .fill(next ? WT.gold.opacity(0.18) : Color.white.opacity(0.06))

@@ -284,29 +284,46 @@ struct CrownList: View {
                         .environment(\.layoutDirection, (w?.model.rtl ?? WatchFallback.rtl) ? .rightToLeft : .leftToRight)
                     }
                     .scrollTargetBehavior(.viewAligned)
+                    .defaultScrollAnchor(Self.anchor)
                 }
             }
         }
     }
+
+    /// The list's start; in the debug build MUSLIM_WATCH_LIST_END=1 shows its end, for the simulator's pictures.
+    static var anchor: UnitPoint? {
+        #if DEBUG
+        if ProcessInfo.processInfo.environment["MUSLIM_WATCH_LIST_END"] != nil { return .bottom }
+        #endif
+        return nil
+    }
 }
 
-/// One row of Main's list: 50 board units high, 22 in Plex, the next on a gold band with its gold edge.
+/// One row of Main's list: 22 in Plex, the next on a gold band with its gold edge; 50 board units high on the board, and
+/// never under 44 points on any watch (WatchRow.minHeight: 50 units are 27 points on 41 mm and 32 on 49 mm), its text
+/// larger with the watch's Dynamic Type.
 struct CrownRow: View {
     var name: String
     var value: String
     var next: Bool
     var k: CGFloat
+    /// Dynamic Type (WatchRow.scale).
+    @ScaledMetric(relativeTo: .body) var typeScale: CGFloat = 100
+
+    static func height(_ k: CGFloat) -> CGFloat { max(50 * k, WatchRow.minHeight) }
 
     var body: some View {
-        let size = 22 * k
+        let s = WatchRow.scale(typeScale)
+        let size = 22 * k * s
+        let h = Self.height(k) * s
         let font = WT.plexName(next ? .semibold : .regular)
         HStack(spacing: 4) {
-            InkLine(text: name, font: font, size: size, box: 50 * k, color: next ? WA.countdown : WA.paper)
+            InkLine(text: name, font: font, size: size, box: h, color: next ? WA.countdown : WA.paper)
             Spacer(minLength: 4)
-            InkLine(text: value, font: font, size: size, box: 50 * k, color: next ? WA.countdown : WA.paper)
+            InkLine(text: value, font: font, size: size, box: h, color: next ? WA.countdown : WA.paper)
         }
         .padding(.horizontal, 18 * k)
-        .frame(height: 50 * k)
+        .frame(height: h)
         .background(
             Capsule().fill(next ? WA.hex(0xc9a04e, 0.22) : .clear)
                 .overlay(Capsule().strokeBorder(next ? WA.hex(0xe2c27c, 0.75) : .clear, lineWidth: 1.5))
@@ -315,7 +332,8 @@ struct CrownRow: View {
     }
 }
 
-/// «هو الله» and the look, under the day's times (in every look).
+/// «هو الله» and the look, under the day's times (in every look). A Group, not a stack: each row is a child of the
+/// list's own layout, so the crown stops at each (one detent per row, .scrollTargetLayout in CrownList).
 struct LookAndNames: View {
     var data: Data?
     var k: CGFloat = 0.55
@@ -323,14 +341,16 @@ struct LookAndNames: View {
     var body: some View {
         let m = WatchSlice.read(data)
         let words = WatchWords.of(m?.lang ?? WatchFallback.lang)
-        VStack(spacing: 6 * k) {
-            if let names = m?.names, !names.isEmpty {
+        let hasNames = !(m?.names ?? []).isEmpty
+        Group {
+            if hasNames {
                 NavigationLink {
                     NamesScreen(data: data)
                 } label: {
                     CrownRow(name: m?.labels.nameOfDay ?? words.huwa, value: "✦", next: false, k: k)
                 }
                 .buttonStyle(.plain)
+                .padding(.top, 10 * k)
             }
             NavigationLink {
                 LookPicker(lang: m?.lang ?? WatchFallback.lang)
@@ -338,8 +358,8 @@ struct LookAndNames: View {
                 CrownRow(name: words.look, value: "", next: false, k: k)
             }
             .buttonStyle(.plain)
+            .padding(.top, (hasNames ? 6 : 10) * k)
         }
-        .padding(.top, 10 * k)
     }
 }
 
@@ -363,6 +383,7 @@ struct LookPicker: View {
                 }
             }
         }
+        .environment(\.defaultMinListRowHeight, WatchRow.minHeight)
         .environment(\.layoutDirection, WatchFallback.rtlLangs.contains(lang) ? .rightToLeft : .leftToRight)
         .navigationTitle(Text(verbatim: w.look))
     }
@@ -380,7 +401,8 @@ struct DebugScreen: View {
     var body: some View {
         switch which {
         case "shamsa": ShamsaScreen(data: data)
-        case "list": CrownList(data: data)
+        // in a navigation stack as in PremiumRoot, so its two links («هو الله», the look) are drawn as the wearer sees them
+        case "list": NavigationStack { CrownList(data: data) }
         case "simple": TimesScreen(data: data, extra: AnyView(LookAndNames(data: data)))
         case "names": DebugNamePage(data: data)
         default: SunScreen(data: data)

@@ -58,7 +58,7 @@ MainActor.assumeIsolated {
     measure("hijri-rectangular", rect, start: true, HijriRectangular(face: face))
     if case .ready(let r) = face.state {
         for t in r.day.times {
-            measure("row-\(t.key)", CGSize(width: 180, height: 30), start: true,
+            measure("row-\(t.key)", CGSize(width: 180, height: WatchRow.minHeight), start: true,
                     TimeRow(time: t, next: t.key == r.next.key, band: false).environment(\.layoutDirection, r.model.rtl ? .rightToLeft : .leftToRight))
         }
     }

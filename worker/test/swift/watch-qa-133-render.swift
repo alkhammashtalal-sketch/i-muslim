@@ -65,9 +65,9 @@ MainActor.assumeIsolated {
         measure("\(mm)-hijri-rectangular", rect, start: true, HijriRectangular(face: face))
         measure("\(mm)-quiet-rectangular", rect, start: false, NextRectangular(face: WatchFace(state: .noData, date: date, live: false)))
         if case .ready(let r) = face.state {
-            // the screen's rows: its width less the ScrollView's 4 pt each side
+            // the screen's rows: its width less the ScrollView's 4 pt each side, at least 44 pt high (WatchRow.minHeight)
             for t in r.day.times {
-                measure("\(mm)-row-\(t.key)", CGSize(width: screen - 8, height: 30), start: true,
+                measure("\(mm)-row-\(t.key)", CGSize(width: screen - 8, height: WatchRow.minHeight), start: true,
                         TimeRow(time: t, next: t.key == r.next.key, band: false).environment(\.layoutDirection, r.model.rtl ? .rightToLeft : .leftToRight))
             }
         }

@@ -405,6 +405,69 @@ describe('«الدعاء» in the app’s file (web/src/native/widget-names.ts n
   })
 })
 
+// ------------------------------------------------------------------------------------- the crown's rows (Talal 4 Dec 13:20)
+
+describe('every row of the crown’s lists is at least 44 points high on every watch (add-on 0072-add282 rule 2)', () => {
+  const times = read('web/ios/App/MuslimWatch/TimesScreen.swift')
+  // the screens' widths in points (Apple's: 40, 41, 42 (Series 10/11), 44, 45, 46, 49 mm Ultra and Ultra 3)
+  const WIDTHS = { '40': 162, '41': 176, '42': 187, '44': 184, '45': 198, '46': 208, '49': 205, '49u3': 211 }
+  const least = Number(times.match(/static let minHeight: CGFloat = (\d+)/)![1])
+  // CrownRow's height from its own source: max(<units> * k, WatchRow.minHeight), k the screen's width over the board's
+  const units = Number(home.match(/static func height\(_ k: CGFloat\) -> CGFloat \{ max\((\d+) \* k, WatchRow\.minHeight\) \}/)![1])
+  const board = Number(sun.match(/static let board = CGSize\(width: (\d+), height: \d+\)/)![1])
+  const crownRow = (k: number) => Math.max(units * k, least)
+
+  it('the least is 44 points; the board’s 50 units alone were 27 points on 41 mm and 32 on 49 mm', () => {
+    expect(least).toBe(44)
+    expect(units).toBe(50)
+    expect(board).toBe(328)
+    expect((50 * WIDTHS['41']) / board).toBeLessThan(28)
+    expect((50 * WIDTHS['49']) / board).toBeLessThan(32)
+  })
+
+  it('the smallest watch and every other: the premium list’s rows, «هو الله» and the look, and the simple look’s', () => {
+    const smallest = Math.min(...Object.values(WIDTHS))
+    expect(crownRow(smallest / board)).toBeGreaterThanOrEqual(44)
+    for (const [mm, w] of Object.entries(WIDTHS)) expect(crownRow(w / board), mm).toBeGreaterThanOrEqual(44)
+    // LookAndNames' own scale in the simple look
+    expect(home).toContain('var k: CGFloat = 0.55')
+    expect(crownRow(0.55)).toBeGreaterThanOrEqual(44)
+    // the row, its text's box and its band are that height (times Dynamic Type's factor, never under 1)
+    const row = home.slice(home.indexOf('struct CrownRow'), home.indexOf('struct LookAndNames'))
+    expect(row).toContain('let h = Self.height(k) * s')
+    expect(row.match(/box: h,/g)).toHaveLength(2)
+    expect(row).toContain('.frame(height: h)')
+    expect(row).not.toMatch(/50 \* k\)|box: 50/)
+    const timeRow = times.slice(times.indexOf('struct TimeRow'), times.indexOf('struct Quiet'))
+    expect(timeRow).toContain('.frame(height: WatchRow.minHeight * s)')
+    expect(timeRow).not.toMatch(/frame\(height: 30\)/)
+    expect(times).toContain('static func scale(_ metric: CGFloat) -> CGFloat { max(1, metric / 100) }')
+    // the look's picker: the system list, its rows no lower
+    expect(home).toContain('.environment(\\.defaultMinListRowHeight, WatchRow.minHeight)')
+  })
+
+  it('Dynamic Type: the rows’ text and height grow with the watch’s text size', () => {
+    const row = home.slice(home.indexOf('struct CrownRow'), home.indexOf('struct LookAndNames'))
+    const timeRow = times.slice(times.indexOf('struct TimeRow'), times.indexOf('struct Quiet'))
+    for (const src of [row, timeRow]) {
+      expect(src).toContain('@ScaledMetric(relativeTo: .body) var typeScale: CGFloat = 100')
+      expect(src).toContain('let s = WatchRow.scale(typeScale)')
+    }
+    expect(row).toContain('let size = 22 * k * s')
+    expect(timeRow).toContain('let size: CGFloat = 15 * s')
+  })
+
+  it('the Digital Crown stops once at every row: each row a child of the list’s scroll target layout', () => {
+    const list = home.slice(home.indexOf('struct CrownList'), home.indexOf('struct CrownRow'))
+    expect(list).toContain('.scrollTargetLayout()')
+    expect(list).toContain('.scrollTargetBehavior(.viewAligned)')
+    // «هو الله» and the look are two rows of that layout, not one stack
+    const look = home.slice(home.indexOf('struct LookAndNames'), home.indexOf('struct LookPicker'))
+    expect(look).toMatch(/var body: some View \{[\s\S]*?\n\s+Group \{/)
+    expect(look).not.toContain('VStack')
+  })
+})
+
 // ------------------------------------------------------------------------------------------------- the ink (CLAUDE.md §8)
 
 describe.skipIf(!swiftc)('every line of the premium screens in the middle of its box by its ink (CLAUDE.md §8)', () => {
@@ -433,6 +496,12 @@ describe.skipIf(!swiftc)('every line of the premium screens in the middle of its
           cases.push({ id: `${mm} l1 ${t.key}`, text: words.adhan.replace('{t}', t.text), font: P.med, size: 17 * k, box: 17 * 1.5 * k, width: W })
           cases.push({ id: `${mm} name ${t.key}`, text: t.name, font: P.amiri, size: Math.max(62 * k, 34), box: Math.max(62 * k, 34) * 1.1, width: W })
           cases.push({ id: `${mm} name70 ${t.key}`, text: t.name, font: P.amiri, size: Math.max(70 * k, 34), box: Math.max(70 * k, 34) * 1.1, width: W })
+        }
+        // the crown's rows (CrownRow): 22 in Plex in a row of at least 44 points (Talal 4 Dec 13:20)
+        const row = Math.max(50 * k, 44)
+        for (const t of [...times, { key: 'huwa', name: huwa, text: '✦' }]) {
+          cases.push({ id: `${mm} crown name ${t.key}`, text: t.name, font: P.reg, size: 22 * k, box: row, width: W / 2 - 32 * k })
+          cases.push({ id: `${mm} crown time ${t.key}`, text: t.text, font: P.semi, size: 22 * k, box: row, width: W / 2 - 32 * k })
         }
         cases.push({ id: `${mm} soon`, text: words.soon, font: P.med, size: 17 * k, box: 17 * 1.5 * k, width: W })
         cases.push({ id: `${mm} itsTime`, text: words.itsTime, font: P.semi, size: 21 * k, box: 21 * 1.3 * k, width: W })
