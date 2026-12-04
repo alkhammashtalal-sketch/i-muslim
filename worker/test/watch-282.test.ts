@@ -7,7 +7,8 @@
 //   - the slice's «هو الله» pages (the app's own texts, a cut at whole sentences, a missing page left out) and its size;
 //   - every new word in the app's 32 languages; the one-colour paths; the build (files, pictures, fonts, targets).
 // The Swift is compiled on the Mac as it is (WatchSun.swift, WatchWords.swift, WatchSlice.swift, PrayerPlan.swift).
-import { execFileSync } from 'node:child_process'
+import { execFile, execFileSync } from 'node:child_process'
+import { promisify } from 'node:util'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -56,14 +57,16 @@ const put = (v: unknown) => {
 }
 const run = (...a: (string | number)[]) => JSON.parse(execFileSync(bin, a.map(String), { encoding: 'utf8' }))
 
-beforeAll(() => {
+// The compile runs asynchronously, so the test worker keeps answering vitest (a synchronous swiftc under load blocked it
+// past vitest's 60 s RPC timeout, «Timeout calling onTaskUpdate», and the whole run exited 1; as budget-0072-add160).
+beforeAll(async () => {
   if (!swiftc) return
   fs.mkdirSync(path.join(dir, 'main'))
   fs.copyFileSync(path.join(import.meta.dirname, 'swift/watch-282-main.swift'), path.join(dir, 'main/main.swift'))
-  execFileSync(
+  await promisify(execFile)(
     'xcrun',
     ['swiftc', '-o', bin, ...['Shared/PrayerPlan.swift', 'Shared/WatchSlice.swift', 'MuslimWatchWidgets/WatchSun.swift', 'MuslimWatchWidgets/WatchWords.swift'].map((f) => path.join(IOS, f)), path.join(dir, 'main/main.swift')],
-    { stdio: 'pipe' },
+    { maxBuffer: 16 * 1024 * 1024 },
   )
 }, 300_000)
 afterAll(() => {

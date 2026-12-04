@@ -10,7 +10,8 @@
 //   7 the complications and the screen's rows at the smallest and the largest watch (ink centred, CLAUDE.md §8);
 //   8 no network, no iPhone: the watch keeps showing the next prayer from its slice, then asks to open the app;
 //   9 battery: the timeline's entries and reloads per day, WatchConnectivity's two calls only, no timer.
-import { execFileSync } from 'node:child_process'
+import { execFile, execFileSync } from 'node:child_process'
+import { promisify } from 'node:util'
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -64,17 +65,19 @@ const put = (v: unknown) => {
 }
 const run = (...a: (string | number)[]) => JSON.parse(execFileSync(bin, a.map(String), { encoding: 'utf8' }))
 
-beforeAll(() => {
+// The compiles run asynchronously, so the test worker keeps answering vitest (a synchronous swiftc under load blocked it
+// past vitest's 60 s RPC timeout, «Timeout calling onTaskUpdate»; as budget-0072-add160).
+beforeAll(async () => {
   if (!swiftc) return
   fs.mkdirSync(path.join(dir, 'main'))
   fs.copyFileSync(path.join(import.meta.dirname, 'swift/watch-qa-133-main.swift'), path.join(dir, 'main/main.swift'))
-  execFileSync('xcrun', ['swiftc', '-o', bin, ...['Shared/PrayerPlan.swift', 'Shared/WatchSlice.swift', 'App/PrayerActionsCore.swift'].map((f) => path.join(IOS, f)), path.join(dir, 'main/main.swift')], { stdio: 'pipe' })
+  await promisify(execFile)('xcrun', ['swiftc', '-o', bin, ...['Shared/PrayerPlan.swift', 'Shared/WatchSlice.swift', 'App/PrayerActionsCore.swift'].map((f) => path.join(IOS, f)), path.join(dir, 'main/main.swift')], { maxBuffer: 16 * 1024 * 1024 })
   fs.mkdirSync(path.join(dir, 'rmain'))
   fs.copyFileSync(path.join(import.meta.dirname, 'swift/watch-qa-133-render.swift'), path.join(dir, 'rmain/main.swift'))
-  execFileSync(
+  await promisify(execFile)(
     'xcrun',
     ['swiftc', '-o', render, ...['Shared/PrayerPlan.swift', 'Shared/WatchSlice.swift', 'MuslimWatchWidgets/WatchTheme.swift', 'MuslimWatchWidgets/ComplicationViews.swift', 'MuslimWatch/TimesScreen.swift'].map((f) => path.join(IOS, f)), path.join(dir, 'rmain/main.swift')],
-    { stdio: 'pipe' },
+    { maxBuffer: 16 * 1024 * 1024 },
   )
 }, 300_000)
 
