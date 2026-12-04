@@ -154,7 +154,9 @@ struct NamePageView: View {
                 }
             }
             .padding(.horizontal, 26 * k)
-            .padding(.vertical, 40 * k)
+            // the system's clock stands at the top of every watch app: the label starts under it
+            .padding(.top, 40 * k + 18)
+            .padding(.bottom, 40 * k)
             .environment(\.layoutDirection, model.rtl ? .rightToLeft : .leftToRight)
         }
     }
