@@ -143,7 +143,10 @@ body,
   flex: none;
 }
 
-/* The bottom bar floats over the page on the home and library views. */
+/* The bottom bar floats over the page on the home and library views, as glass (add-on 0072-add286 §1, Talal 5 Dec
+ * 09:42): the page under it blurred and its colours kept (saturate), a thin light edge and a soft shadow. Its words in
+ * a dark ink at 4.7:1 or more over anything that passes under the white at 64 %, black included; where the engine has
+ * no backdrop-filter (Android 10's WebView 74) the white is nearly whole instead (tokens.css, --bar). */
 .v2-nav {
   position: fixed;
   bottom: calc(22px + env(safe-area-inset-bottom));
@@ -154,27 +157,24 @@ body,
   gap: 2px;
   padding: 6px;
   border-radius: 999px;
-  background: var(--glass);
-  border: 1px solid var(--hairline);
-  backdrop-filter: blur(18px);
-  -webkit-backdrop-filter: blur(18px);
+  background: var(--bar);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
   box-shadow:
     0 2px 6px var(--sh1),
     0 16px 36px var(--sh2);
-  max-width: calc(100vw - 32px);
 }
 .v2-nav a {
   display: flex;
   align-items: center;
   gap: 7px;
   min-height: 46px;
-  padding: 0 14px;
   border-radius: 999px;
   text-decoration: none;
-  white-space: nowrap;
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--muted);
+  color: #3d362c;
 }
 /* Reply 0045 ج: a long label («Tentang aplikasi», «À propos de l’application») at 115–135% pushed the centred bar
  * past both edges of a 375–440 phone. The bar keeps 12 px from each edge. Add-on 0072-add226 §2 (Talal, 20 November):
@@ -186,7 +186,6 @@ body,
 }
 .v2-nav a {
   flex: 0 0 auto;
-  flex-wrap: nowrap;
   justify-content: center;
   white-space: nowrap;
   text-align: center;

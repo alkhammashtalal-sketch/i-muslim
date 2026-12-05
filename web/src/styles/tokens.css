@@ -46,6 +46,7 @@
   --fade: rgba(246, 244, 239, 0);
   --icon-btn: #ffffff;
   --glass: rgba(255, 255, 255, 0.88);
+  --bar: rgba(255, 255, 255, 0.64);
   --emb-ground: rgba(80, 55, 20, 0.2);
   --mic-bg: rgba(30, 58, 107, 0.07);
   /* The warning colour (CLAUDE.md §8 «تنبيه»): weak and fabricated hadith badges, errors. */
@@ -101,6 +102,7 @@
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   :root {
     --glass: rgba(255, 255, 255, 0.97);
+    --bar: rgba(255, 255, 255, 0.97);
   }
 }
 :root[data-font='sm'] {
