@@ -14,7 +14,7 @@ const MAX = 500
  *  read where they are at least a third covered, as a photograph of the screen reads them (CLAUDE.md §8, the measure of
  *  the e2e and the simulator's pictures). The font's own extents count the hair of a tail (ؤ, ي) that the eye does not
  *  see, and set «اكتب سؤالك» a pixel high on build 40's line. Falls back to those extents where nothing can be read. */
-function shownInk(text: string, font: string, m: TextMetrics): { asc: number; desc: number } {
+function shownInk(text: string, font: string, m: TextMetrics, lang: string): { asc: number; desc: number } {
   const fallback = { asc: m.actualBoundingBoxAscent, desc: m.actualBoundingBoxDescent }
   const k = Math.max(2, Math.ceil(window.devicePixelRatio || 1))
   const pad = 4
@@ -22,9 +22,11 @@ function shownInk(text: string, font: string, m: TextMetrics): { asc: number; de
   const w = Math.ceil((m.actualBoundingBoxLeft + m.actualBoundingBoxRight + 2 * pad) * k)
   const h = Math.ceil((m.fontBoundingBoxAscent + m.fontBoundingBoxDescent + 2 * pad) * k)
   if (!(w > 0 && h > 0) || w * h > 4e6) return fallback
-  const c = Object.assign(document.createElement('canvas'), { width: w, height: h })
+  const c = Object.assign(document.createElement('canvas'), { width: w, height: h, lang })
   const g = c.getContext('2d', { willReadFrequently: true })
   if (!g) return fallback
+  // the language's own letter forms, as the field draws them (Urdu's ہ ھ ی under Amiri's locl): the canvas's language
+  if ('lang' in g) (g as { lang: string }).lang = lang
   g.scale(k, k)
   g.font = font
   g.textBaseline = 'alphabetic'
@@ -173,8 +175,9 @@ export function AskCard({
     const last = ctx?.measureText(r1)
     if (first && last && lh && first.fontBoundingBoxAscent !== undefined && h <= box) {
       // the home's box (`short`) by the ink that shows; the other looks' boxes as before (their first screens are locked)
-      const asc = short ? shownInk(r0, cs.font, first).asc : first.actualBoundingBoxAscent
-      const desc = short ? shownInk(r1, cs.font, last).desc : last.actualBoundingBoxDescent
+      const tag = el.closest('[lang]')?.getAttribute('lang') ?? lang
+      const asc = short ? shownInk(r0, cs.font, first, tag).asc : first.actualBoundingBoxAscent
+      const desc = short ? shownInk(r1, cs.font, last, tag).desc : last.actualBoundingBoxDescent
       const base = (lh - (first.fontBoundingBoxAscent + first.fontBoundingBoxDescent)) / 2 + first.fontBoundingBoxAscent
       const off = (base - asc + (n - 1) * lh + base + desc) / 2 - (n * lh) / 2
       const k = Math.max(-pt + 2, Math.min(pb - 2, off))
