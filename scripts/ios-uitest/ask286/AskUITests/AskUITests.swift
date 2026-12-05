@@ -1,9 +1,10 @@
 // Add-on 0072-add286 §2 with real taps: «اسأل» in the bottom bar puts the caret in the question box and brings the
 // keyboard up, from the home page, the library and «عن التطبيق». Drives the installed app by its identifier (the app's
 // own project has no UI-test target); its shots go to SHOTS_DIR on the Mac. Run (the app installed on a booted simulator):
-//   TEST_RUNNER_SHOTS_DIR=<dir> xcodebuild test -project web/scripts/ask-uitest/AskUITests.xcodeproj -scheme AskUITests \
+//   TEST_RUNNER_SHOTS_DIR=<dir> xcodebuild test -project scripts/ios-uitest/ask286/AskUITests.xcodeproj -scheme AskUITests \
 //     -destination "id=<simulator udid>" -derivedDataPath <tmp>
-// Passed on 5 December 2026 (iPhone 16e, iOS 26.3, ask286): home, library and «عن التطبيق», each with the keyboard up.
+// A device of the default set made for the run and deleted after (xcodebuild test sees no other set; web/scripts keep to
+// their own). Passed on 5 December 2026 (iPhone 16e, iOS 26.3, ask286): home, library and «عن التطبيق», each with the keyboard up.
 import XCTest
 
 final class AskUITests: XCTestCase {
