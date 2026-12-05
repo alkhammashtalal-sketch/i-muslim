@@ -76,9 +76,10 @@
   text-align: center;
   /* a lone figure («4») sat a pixel and a half above the middle by its ink, and ink-nudge.ts's model of a field's line
    * (input.gr-field) does not see it (add286 §5 check, ar 15.3/17.3 px): this field is not one of its frames, and its
-   * figure is put a pixel lower here */
-  padding-top: 7px;
-  padding-bottom: 5px;
+   * figure is put a pixel and a half lower here (measured at 16.0/16.5 px and, scrolled by the sheet to a fraction of a
+   * pixel, 15.3/17.3: this keeps both within the rule) */
+  padding-top: 7.5px;
+  padding-bottom: 4.5px;
 }
 .gr-field:focus-visible,
 .gr-num:focus-visible {
