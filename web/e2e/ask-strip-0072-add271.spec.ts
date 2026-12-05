@@ -45,12 +45,10 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         const chips = strip.getByTestId('mihrab-ask-chip')
         const texts = await chips.allTextContents()
         expect(texts.length).toBeGreaterThanOrEqual(10)
-        // never the box's own suggestions (the one in the box now included)
+        // add-on 0072-add286 §3: the box shows the short «اكتب سؤالك» alone, and its four examples are in the strip
         const placeholder = await page.locator('.ask-card textarea#q').getAttribute('placeholder')
-        for (const q of texts) {
-          expect(SUGGESTIONS[lang]).not.toContain(q)
-          expect(q).not.toBe(placeholder)
-        }
+        for (const q of SUGGESTIONS[lang]) expect(texts).toContain(q)
+        for (const q of texts) expect(q).not.toBe(placeholder)
         // each chip 44 pt tall at least, its words on one line
         for (const b of await chips.evaluateAll((els) => els.map((e) => ({ h: e.getBoundingClientRect().height, one: e.scrollWidth <= e.clientWidth + 1 && getComputedStyle(e).whiteSpace === 'nowrap' }))))
           expect(b.h >= 44 && b.one).toBe(true)
@@ -63,7 +61,8 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         if (lang === 'en') expect(g.left).toBeLessThan(12)
         else expect(g.right).toBeLessThan(12)
         expect(g.mask).toContain('linear-gradient')
-        // dragged towards the end, it moves, and snaps
+        // held by a touch (add-on 0072-add286 §4: it drifts by itself until then), dragged towards the end, it moves, and snaps
+        await strip.dispatchEvent('pointerdown')
         const moved = await strip.evaluate(async (s) => {
           const before = s.scrollLeft
           s.scrollBy({ left: getComputedStyle(s).direction === 'rtl' ? -160 : 160, behavior: 'instant' as ScrollBehavior })

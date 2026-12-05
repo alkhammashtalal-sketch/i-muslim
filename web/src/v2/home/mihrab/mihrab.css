@@ -749,6 +749,17 @@
   position: relative;
   z-index: 1;
 }
+/* the 16 px at the capsule's round end and the 4 px by the buttons stay where they are when a question typed in the other
+ * direction turns the field (AskCard.tsx dir="auto", add-on 0072-add286 §3): an English line in the Arabic box does not
+ * run into the round end */
+[dir='rtl'] .mh-ask textarea {
+  padding-left: 4px;
+  padding-right: 16px;
+}
+[dir='ltr'] .mh-ask textarea {
+  padding-left: 16px;
+  padding-right: 4px;
+}
 .mh-ask textarea::placeholder {
   color: #6b5636;
   /* whole, not the card's 55 %: «اكتب سؤالك» at 6.2:1 on the capsule's cream (AA), its ink as clear as typed text's
@@ -863,7 +874,8 @@
   grid-row: 2 / span 2;
 }
 .mh-ask form.is-stacked textarea {
-  padding-inline-end: 16px;
+  padding-left: 16px;
+  padding-right: 16px;
 }
 .mh-ask form.is-stacked .ask-actions {
   grid-column: 1;
