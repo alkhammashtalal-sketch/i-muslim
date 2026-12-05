@@ -3425,6 +3425,20 @@
   "keepBoth": "Giữ cả hai",
   "timesNote": "Nếu bạn nhấn «Đã xong» ở một trong số đó, phần còn lại của ngày hôm đó sẽ không đến.",
   "summary": "{t}, {r}",
-  "privacy": "Lời nhắc chỉ được đặt trên điện thoại của bạn, và không có gì về chúng đến với chúng tôi."
+  "privacy": "Lời nhắc chỉ được đặt trên điện thoại của bạn, và không có gì về chúng đến với chúng tôi.",
+  "addReminder": "Thêm nhắc nhở",
+  "newReminder": "Nhắc nhở mới",
+  "remindWhat": "Bạn muốn ghi nhớ điều gì?",
+  "remindWhatHint": "Một mục tiêu, hoặc bất cứ điều gì bạn muốn ghi nhớ.",
+  "saveAndRemind": "Lưu và thêm nhắc nhở",
+  "pageHint": "Tự nhắc mình về bất kỳ mục tiêu hay việc gì: giờ, ngày, trong bao lâu, bằng báo thức hoặc thông báo.",
+  "spanUntil": "Đến một ngày",
+  "spanCount": "Một khoảng thời gian",
+  "unitDays": "Ngày",
+  "unitWeeks": "Tuần",
+  "weeksCount": "Số tuần",
+  "until": "đến {d}",
+  "note": "Chi tiết",
+  "noteHint": "Hiện trong thông báo dưới tên của nó, và trong báo thức sau tên của nó."
  }
 }

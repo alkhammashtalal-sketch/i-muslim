@@ -3493,6 +3493,20 @@
   "keepBoth": "Manter os dois",
   "timesNote": "Se tocar em «Feito» num deles, o resto do dia fica em silêncio.",
   "summary": "{t}, {r}",
-  "privacy": "Os lembretes são configurados apenas no seu celular, e nada sobre eles chega até nós."
+  "privacy": "Os lembretes são configurados apenas no seu celular, e nada sobre eles chega até nós.",
+  "addReminder": "Adicionar um lembrete",
+  "newReminder": "Um lembrete novo",
+  "remindWhat": "O que gostaria de lembrar?",
+  "remindWhatHint": "Uma meta, ou qualquer coisa de que queira se lembrar.",
+  "saveAndRemind": "Salvar e adicionar um lembrete",
+  "pageHint": "Lembre-se de qualquer meta ou de qualquer outra coisa: a hora, os dias, por quanto tempo, como alarme ou notificação.",
+  "spanUntil": "Até uma data",
+  "spanCount": "Um período definido",
+  "unitDays": "Dias",
+  "unitWeeks": "Semanas",
+  "weeksCount": "Número de semanas",
+  "until": "até {d}",
+  "note": "Detalhes",
+  "noteHint": "Aparecem na notificação abaixo do seu nome, e no alarme depois do seu nome."
  }
 }

@@ -3401,6 +3401,20 @@
   "keepBoth": "Jẹ́ kí méjèèjì dúró",
   "timesNote": "Tí o bá tẹ «Ó ti parí» lórí ọ̀kan nínú wọn, àwọn tó kù ní ọjọ́ náà kò ní dé.",
   "summary": "{t}, {r}",
-  "privacy": "Orí fóònù rẹ nìkan ni a ti ń ṣètò àwọn ìrántí, kò sì sí nǹkan kan nípa wọn tó ń dé ọ̀dọ̀ wa."
+  "privacy": "Orí fóònù rẹ nìkan ni a ti ń ṣètò àwọn ìrántí, kò sì sí nǹkan kan nípa wọn tó ń dé ọ̀dọ̀ wa.",
+  "addReminder": "Ṣàfikún ìrántí",
+  "newReminder": "Ìrántí tuntun",
+  "remindWhat": "Kí ni o fẹ́ rántí?",
+  "remindWhatHint": "Àfojúsùn kan, tàbí ohunkóhun tí o fẹ́ rántí.",
+  "saveAndRemind": "Fipamọ́ kí o sì ṣàfikún ìrántí",
+  "pageHint": "Rán ara rẹ létí àfojúsùn èyíkéyìí tàbí ohun mìíràn: àkókò, àwọn ọjọ́, bí ó ṣe pẹ́ tó, gẹ́gẹ́ bí aago ìjí tàbí ìfitónilétí.",
+  "spanUntil": "Títí di ọjọ́ kan",
+  "spanCount": "Àkókò kan pàtó",
+  "unitDays": "Ọjọ́",
+  "unitWeeks": "Ọ̀sẹ̀",
+  "weeksCount": "Iye ọ̀sẹ̀",
+  "until": "títí di {d}",
+  "note": "Àlàyé",
+  "noteHint": "Ó ń hàn nínú ìfitónilétí lábẹ́ orúkọ rẹ̀, àti nínú aago ìjí lẹ́yìn orúkọ rẹ̀."
  }
 }

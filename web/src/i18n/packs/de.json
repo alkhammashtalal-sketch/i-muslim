@@ -3444,6 +3444,20 @@
   "keepBoth": "Beide behalten",
   "timesNote": "Tippen Sie bei einer davon auf „Erledigt“, bleibt der Rest des Tages still.",
   "summary": "{t}, {r}",
-  "privacy": "Erinnerungen werden nur auf Ihrem Handy eingestellt, und nichts davon erreicht uns."
+  "privacy": "Erinnerungen werden nur auf Ihrem Handy eingestellt, und nichts davon erreicht uns.",
+  "addReminder": "Erinnerung hinzufügen",
+  "newReminder": "Eine neue Erinnerung",
+  "remindWhat": "Woran möchten Sie erinnert werden?",
+  "remindWhatHint": "Ein Ziel oder alles, woran Sie denken möchten.",
+  "saveAndRemind": "Speichern und Erinnerung hinzufügen",
+  "pageHint": "Erinnern Sie sich an jedes Ziel oder an alles andere: Uhrzeit, Tage, Dauer, als Wecker oder als Mitteilung.",
+  "spanUntil": "Bis zu einem Datum",
+  "spanCount": "Ein fester Zeitraum",
+  "unitDays": "Tage",
+  "unitWeeks": "Wochen",
+  "weeksCount": "Anzahl der Wochen",
+  "until": "bis {d}",
+  "note": "Einzelheiten",
+  "noteHint": "Erscheinen in der Mitteilung unter ihrem Namen und im Wecker nach seinem Namen."
  }
 }

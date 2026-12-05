@@ -3368,6 +3368,20 @@
   "keepBoth": "Labadaba ha joogaan",
   "timesNote": "Haddii aad mid ka mid ah ku riixdo «Waa la dhammeeyay», inta kale ee maalintaas ma iman doonto.",
   "summary": "{t}, {r}",
-  "privacy": "Xasuusiyada waxaa lagu dejiyaa taleefankaaga oo keliya, waxba oo iyaga ku saabsan nama soo gaaraan."
+  "privacy": "Xasuusiyada waxaa lagu dejiyaa taleefankaaga oo keliya, waxba oo iyaga ku saabsan nama soo gaaraan.",
+  "addReminder": "Ku dar xasuusin",
+  "newReminder": "Xasuusin cusub",
+  "remindWhat": "Maxaad jeclaan lahayd inaad xasuusato?",
+  "remindWhatHint": "Hadaf, ama wax kasta oo aad rabto inaad xasuusato.",
+  "saveAndRemind": "Kaydi oo ku dar xasuusin",
+  "pageHint": "Is xasuusi hadaf kasta ama wax kale: waqtiga, maalmaha, muddada, saacad-toosiye ahaan ama ogeysiis ahaan.",
+  "spanUntil": "Ilaa taariikh",
+  "spanCount": "Muddo go’an",
+  "unitDays": "Maalmo",
+  "unitWeeks": "Toddobaadyo",
+  "weeksCount": "Tirada toddobaadyada",
+  "until": "ilaa {d}",
+  "note": "Faahfaahin",
+  "noteHint": "Waxay ka muuqataa ogeysiiska hoostiisa magaciisa, iyo saacad-toosiyaha magaciisa kadib."
  }
 }

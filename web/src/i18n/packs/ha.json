@@ -3386,6 +3386,20 @@
   "keepBoth": "Duka biyun su zauna",
   "timesNote": "Idan ka danna «An gama» a kan ɗaya daga cikinsu, sauran na ranar ba za su zo ba.",
   "summary": "{t}, {r}",
-  "privacy": "Ana saita tunatarwa a wayarka kaɗai, kuma babu wani abu game da su da ke isowa gare mu."
+  "privacy": "Ana saita tunatarwa a wayarka kaɗai, kuma babu wani abu game da su da ke isowa gare mu.",
+  "addReminder": "Ƙara tunatarwa",
+  "newReminder": "Sabuwar tunatarwa",
+  "remindWhat": "Me kake son ka tuna?",
+  "remindWhatHint": "Wata manufa, ko duk wani abu da kake son ka tuna.",
+  "saveAndRemind": "Ajiye kuma ƙara tunatarwa",
+  "pageHint": "Tunatar da kanka kowace manufa ko wani abu dabam: lokacin, kwanakin, tsawon lokaci, a matsayin ƙararrawa ko sanarwa.",
+  "spanUntil": "Har zuwa wata rana",
+  "spanCount": "Ƙayyadadden lokaci",
+  "unitDays": "Kwanaki",
+  "unitWeeks": "Makonni",
+  "weeksCount": "Adadin makonni",
+  "until": "har zuwa {d}",
+  "note": "Cikakken bayani",
+  "noteHint": "Yana bayyana a sanarwa ƙarƙashin sunanta, kuma a ƙararrawa bayan sunanta."
  }
 }

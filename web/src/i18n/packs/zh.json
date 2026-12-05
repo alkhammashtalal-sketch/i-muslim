@@ -3293,6 +3293,20 @@
   "keepBoth": "两者都保留",
   "timesNote": "在其中一条上点“已完成”，当天其余的就不会再来。",
   "summary": "{t}，{r}",
-  "privacy": "提醒只在您的手机上设置，任何相关内容都不会传给我们。"
+  "privacy": "提醒只在您的手机上设置，任何相关内容都不会传给我们。",
+  "addReminder": "添加提醒",
+  "newReminder": "新提醒",
+  "remindWhat": "你想记住什么？",
+  "remindWhatHint": "一个目标，或任何你想记住的事。",
+  "saveAndRemind": "保存并添加提醒",
+  "pageHint": "为任何目标或其他事情提醒自己：时间、日期、持续多久，用闹钟或通知。",
+  "spanUntil": "直到某日",
+  "spanCount": "固定时长",
+  "unitDays": "天",
+  "unitWeeks": "周",
+  "weeksCount": "周数",
+  "until": "直到{d}",
+  "note": "详情",
+  "noteHint": "在通知中显示于名称下方，在闹钟中显示于名称之后。"
  }
 }

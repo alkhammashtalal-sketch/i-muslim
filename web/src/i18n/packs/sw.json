@@ -3375,6 +3375,20 @@
   "keepBoth": "Zote mbili zibaki",
   "timesNote": "Ukibonyeza «Nimemaliza» kwenye kimoja wapo, vilivyobaki vya siku hiyo havitakuja.",
   "summary": "{t}, {r}",
-  "privacy": "Vikumbusho vinawekwa kwenye simu yako pekee, na hakuna chochote kuvihusu kinachotufikia."
+  "privacy": "Vikumbusho vinawekwa kwenye simu yako pekee, na hakuna chochote kuvihusu kinachotufikia.",
+  "addReminder": "Ongeza kikumbusho",
+  "newReminder": "Kikumbusho kipya",
+  "remindWhat": "Ungependa kukumbuka nini?",
+  "remindWhatHint": "Lengo, au jambo lolote unalotaka kukumbuka.",
+  "saveAndRemind": "Hifadhi na uongeze kikumbusho",
+  "pageHint": "Jikumbushe lengo lolote au jambo jingine lolote: saa, siku, kwa muda gani, kama kengele au arifa.",
+  "spanUntil": "Hadi tarehe fulani",
+  "spanCount": "Muda maalum",
+  "unitDays": "Siku",
+  "unitWeeks": "Wiki",
+  "weeksCount": "Idadi ya wiki",
+  "until": "hadi {d}",
+  "note": "Maelezo",
+  "noteHint": "Yanaonekana kwenye arifa chini ya jina lake, na kwenye kengele baada ya jina lake."
  }
 }

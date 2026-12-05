@@ -3484,6 +3484,20 @@
   "keepBoth": "Tieni entrambi",
   "timesNote": "Se premi «Fatto» su uno di essi, il resto della giornata resta in silenzio.",
   "summary": "{t}, {r}",
-  "privacy": "I promemoria sono impostati solo sul tuo telefono, e nulla di loro ci arriva."
+  "privacy": "I promemoria sono impostati solo sul tuo telefono, e nulla di loro ci arriva.",
+  "addReminder": "Aggiungi un promemoria",
+  "newReminder": "Un nuovo promemoria",
+  "remindWhat": "Che cosa vorresti ricordare?",
+  "remindWhatHint": "Un obiettivo, o qualsiasi cosa tu voglia ricordare.",
+  "saveAndRemind": "Salva e aggiungi un promemoria",
+  "pageHint": "Ricordati di qualsiasi obiettivo o di qualunque altra cosa: l’ora, i giorni, per quanto tempo, come sveglia o come notifica.",
+  "spanUntil": "Fino a una data",
+  "spanCount": "Un periodo stabilito",
+  "unitDays": "Giorni",
+  "unitWeeks": "Settimane",
+  "weeksCount": "Numero di settimane",
+  "until": "fino al {d}",
+  "note": "Dettagli",
+  "noteHint": "Compaiono nella notifica sotto il suo nome, e nella sveglia dopo il suo nome."
  }
 }

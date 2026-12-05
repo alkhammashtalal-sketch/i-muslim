@@ -3346,6 +3346,20 @@
   "keepBoth": "Hər ikisi qalsın",
   "timesNote": "Onlardan birində «Edildi» düyməsini bassanız, o günün qalanları gəlməz.",
   "summary": "{t}, {r}",
-  "privacy": "Xatırlatmalar yalnız telefonunuzda qurulur və onlar haqqında heç nə bizə çatmır."
+  "privacy": "Xatırlatmalar yalnız telefonunuzda qurulur və onlar haqqında heç nə bizə çatmır.",
+  "addReminder": "Xatırlatma əlavə et",
+  "newReminder": "Yeni xatırlatma",
+  "remindWhat": "Nəyi xatırlamaq istəyirsiniz?",
+  "remindWhatHint": "Bir hədəf və ya xatırlamaq istədiyiniz hər hansı bir şey.",
+  "saveAndRemind": "Saxla və xatırlatma əlavə et",
+  "pageHint": "İstənilən hədəfi və ya başqa bir şeyi özünüzə xatırladın: vaxtı, günləri, müddəti, zəngli saat və ya bildiriş kimi.",
+  "spanUntil": "Bir tarixə qədər",
+  "spanCount": "Müəyyən müddət",
+  "unitDays": "Günlər",
+  "unitWeeks": "Həftələr",
+  "weeksCount": "Həftələrin sayı",
+  "until": "{d} tarixinə qədər",
+  "note": "Təfərrüatlar",
+  "noteHint": "Bildirişdə adının altında, zəngli saatda isə adından sonra göstərilir."
  }
 }
