@@ -60,6 +60,10 @@ type Plugin = {
 export const GoalReminders = registerPlugin<Plugin>('GoalReminders')
 
 const item = (a: GoalAlert): Item => ({ id: a.id, at: a.at, title: a.title, body: a.body, goal: a.goal, day: a.day, style: a.style, sound: a.sound })
+/** AlarmKit's alert has a title and no body: the goal's note goes after its name there (add-on 0072-add286 §5), so the
+ *  alarm says what the reminder is for as the notification's body does. */
+export const ALARM_TITLE_MAX = 160
+export const alarmItem = (a: GoalAlert): Item => ({ ...item(a), title: a.note ? `${a.title} — ${a.note}`.slice(0, ALARM_TITLE_MAX) : a.title })
 export const deviceZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC'
 
 /** When the settings' adhkar reminders ring on the days ahead, from the settings' own plan (bells.ts planAlerts with
@@ -104,7 +108,7 @@ async function setGoalAlarms(wanted: GoalAlert[]): Promise<ReadonlySet<number>> 
     await GoalReminders.setAlarms({ items: [] }).catch(() => undefined)
     return new Set()
   }
-  return new Set((await GoalReminders.setAlarms({ items: wanted.map(item) })).ids)
+  return new Set((await GoalReminders.setAlarms({ items: wanted.map(alarmItem) })).ids)
 }
 
 /** The goals' part of a plan (device.ts). iPhone: the days ahead kept for the background refresh, the alerts for the
