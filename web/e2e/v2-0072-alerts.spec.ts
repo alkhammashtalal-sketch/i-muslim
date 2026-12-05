@@ -139,7 +139,7 @@ test.describe('0072-add19 §3: «اعرضها على شاشة القفل» on th
 
 // Store screenshots round 3 (1 November): the rows of «التنبيهات» sat flush against their rounded card, and in Bengali the
 // first letter of «নামাজের বিজ্ঞপ্তির শব্দ» fell under the corner. Every label and hint now keeps the inset of .v2-set-row.
-for (const [lang, settings] of [['ar', 'الإعدادات'], ['en', 'Settings']] as const) {
+for (const lang of ['ar', 'en'] as const) {
   test(`every label and hint in «التنبيهات» keeps 12px from its card's edges (${lang})`, async ({ page }) => {
     await asIosApp(page)
     await page.addInitScript((l) => {
@@ -147,7 +147,8 @@ for (const [lang, settings] of [['ar', 'الإعدادات'], ['en', 'Settings']
       localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false }))
     }, lang)
     await page.goto('/')
-    await page.getByRole('button', { name: settings }).first().click()
+    // the visible settings button (the first «الإعدادات» in the page may sit hidden under the mihrab's head)
+    await openSettings(page)
     const sec = page.getByTestId('alert-settings')
     await expect(sec).toBeVisible()
     const tight = await sec.evaluate((s) => {

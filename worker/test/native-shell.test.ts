@@ -293,7 +293,7 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const WATCH = `${APP_ID}.watchkitapp`
     expect(pbx.match(/PRODUCT_BUNDLE_IDENTIFIER = [^;]+;/g)).toEqual([APP_ID, APP_ID, WIDGETS, WIDGETS, WATCH, WATCH, `${WATCH}.widgets`, `${WATCH}.widgets`].map((id) => `PRODUCT_BUNDLE_IDENTIFIER = ${id};`))
     expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.4;'))
-    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill('CURRENT_PROJECT_VERSION = 39;')) // 1.3.4 (39): the Apple Watch (add-ons 0072-add278, 0072-add282) and «ضوء الوقت» on «هو الله» (add-on 0072-add283)
+    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill('CURRENT_PROJECT_VERSION = 40;')) // 1.3.4 (40): the adhan always heard (add-on 0072-add284), «أهدافي» reminders (add-on 0072-add280), ink centring of their frames
     // The ten languages' permission texts (0048-add2 §6), so iOS offers the app's language and the App Store lists them.
     // …and the later built languages by their Apple tags (add-on 0072-add158 §1.8: their native strings)
     // …and ko, ak, ff, lg, ln, om, rn for the widget extension's String Catalog alone (MuslimWidgets/Localizable.xcstrings,

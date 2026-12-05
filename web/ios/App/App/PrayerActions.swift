@@ -39,8 +39,9 @@ final class PrayerActions: NSObject, UNUserNotificationCenterDelegate {
         let snooze = UNNotificationAction(identifier: PrayerActionsCore.snoozeAction, title: w.snooze, options: [])
         let entry = UNNotificationCategory(identifier: PrayerActionsCore.category, actions: [prayed, snooze], intentIdentifiers: [], options: [])
         let later = UNNotificationCategory(identifier: PrayerActionsCore.laterCategory, actions: [prayed], intentIdentifiers: [], options: [])
-        // The app declares no other category (the page never calls the plugin's registerActionTypes).
-        UNUserNotificationCenter.current().setNotificationCategories([entry, later])
+        // With them, the goals' reminders' «تم» and «ذكّرني» (add-on 0072-add280 §3; GoalReminders.swift): one call sets
+        // every category the app has (the page never calls the plugin's registerActionTypes).
+        UNUserNotificationCenter.current().setNotificationCategories(Set([entry, later] + GoalActions.categories()))
     }
 
     // MARK: - The delegate
@@ -57,6 +58,11 @@ final class PrayerActions: NSObject, UNUserNotificationCenterDelegate {
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse,
                                 withCompletionHandler completionHandler: @escaping () -> Void) {
         let action = response.actionIdentifier
+        // A goal's «تم» or «ذكّرني» (add-on 0072-add280 §3), the same way, the app perhaps not running.
+        if GoalActions.handles(action) {
+            GoalActions.handle(response, center: center, completion: completionHandler)
+            return
+        }
         guard action == PrayerActionsCore.prayedAction || action == PrayerActionsCore.snoozeAction else {
             if let n = next, n.responds(to: #selector(UNUserNotificationCenterDelegate.userNotificationCenter(_:didReceive:withCompletionHandler:))) {
                 n.userNotificationCenter?(center, didReceive: response, withCompletionHandler: completionHandler)

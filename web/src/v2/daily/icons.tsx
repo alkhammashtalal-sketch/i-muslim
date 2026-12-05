@@ -135,6 +135,13 @@ export const IcCheckBadge = () => (
     <path d="m7.8 12.3 2.9 2.9 5.6-6" stroke="var(--on-primary)" strokeWidth="2" />
   </Svg>
 )
+/** A goal's reminder (add-on 0072-add280): a bell, filled when the reminder is on. */
+export const IcBell = ({ on = false }: { on?: boolean }) => (
+  <Svg size={21}>
+    <path d="M6.5 16.5h11l-1.3-1.9V10.5a4.2 4.2 0 0 0-8.4 0v4.1z" fill={on ? 'currentColor' : 'none'} />
+    <path d="M10.4 19a1.7 1.7 0 0 0 3.2 0" />
+  </Svg>
+)
 export const IcClose = () => (
   <Svg size={18} sw={1.8}>
     <path d="M7 7l10 10M17 7 7 17" />

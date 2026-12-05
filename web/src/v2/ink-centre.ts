@@ -12,18 +12,18 @@
 
 export type InkAxes = 'both' | 'y'
 
-type Box = { top: number; bottom: number; left: number; right: number }
+export type Box = { top: number; bottom: number; left: number; right: number }
 
 let ctx: CanvasRenderingContext2D | null | undefined
-function canvas(): CanvasRenderingContext2D | null {
+export function canvas(): CanvasRenderingContext2D | null {
   if (ctx === undefined) ctx = document.createElement('canvas').getContext('2d')
   return ctx
 }
 
-const union = (a: Box | null, b: Box): Box => (a ? { top: Math.min(a.top, b.top), bottom: Math.max(a.bottom, b.bottom), left: Math.min(a.left, b.left), right: Math.max(a.right, b.right) } : b)
+export const union = (a: Box | null, b: Box): Box => (a ? { top: Math.min(a.top, b.top), bottom: Math.max(a.bottom, b.bottom), left: Math.min(a.left, b.left), right: Math.max(a.right, b.right) } : b)
 
 /** Whether the node is drawn (not in a hidden or undisplayed box, nor a screen reader's only text). */
-function shown(el: Element): boolean {
+export function shown(el: Element): boolean {
   if (el.closest('.sr-only, [hidden]')) return false
   const cs = getComputedStyle(el)
   return cs.display !== 'none' && cs.visibility !== 'hidden'
@@ -51,7 +51,7 @@ function linesOf(node: Text): { rect: DOMRect; words: string }[] {
 }
 
 /** The ink of one text node: per line, the line's rect with its words' own ascent and descent. */
-function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
+export function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
   const el = node.parentElement
   if (!el || !node.textContent?.trim() || !shown(el)) return null
   const cs = getComputedStyle(el)
@@ -83,7 +83,7 @@ function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
 }
 
 /** The ink of an icon: its shapes' box in its viewBox, mapped to the page, with half its stroke. */
-function svgInk(svg: SVGSVGElement): Box | null {
+export function svgInk(svg: SVGSVGElement): Box | null {
   if (!shown(svg)) return null
   const r = svg.getBoundingClientRect()
   if (r.width < 1 || r.height < 1) return null

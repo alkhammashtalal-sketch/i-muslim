@@ -111,7 +111,8 @@ struct AdhanAlarmMetadata: AlarmMetadata {}
 
 @available(iOS 26.0, *)
 enum AdhanAlarmScheduler {
-    struct Result { var scheduled: Int; var limit: Bool; var error: String? }
+    /// `goals`: the goals' alarms set in the same renewal, after the prayers' (add-on 0072-add280).
+    struct Result { var scheduled: Int; var limit: Bool; var error: String?; var goals: GoalAlarmScheduler.Result? = nil }
 
     static func ours() -> [Alarm] { ((try? AlarmManager.shared.alarms) ?? []).filter { PrayerPlan.isAdhan($0.id) } }
 
@@ -131,13 +132,18 @@ enum AdhanAlarmScheduler {
 
     @MainActor private static var tail: Task<Result, Never>?
 
-    /// One renewal at a time, as FajrAlarmScheduler.renew.
+    /// One renewal at a time, as FajrAlarmScheduler.renew. The goals' alarms (add-on 0072-add280) are set in it, after
+    /// the adhan's: one scheduler, the prayers first. AlarmKit's limit has no number (maximumLimitReached; «There is no
+    /// set number as a limit», Apple's AlarmKit FAQ, developer.apple.com/forums/thread/797158): when a prayer's alarm
+    /// meets it while goals' alarms are set, those go, the prayers' are set again, and no goal alarm is set this time.
     @MainActor @discardableResult
     static func renew(now: Date = Date(), sync: Bool = false) async -> Result {
         let before = tail
         let mine = Task { () -> Result in
             _ = await before?.value
-            let r = await renewNow(now: now)
+            var r = await renewNow(now: now)
+            if r.limit && GoalAlarmScheduler.cancelAll() { r = await renewNow(now: now) }
+            r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit)
             if sync { await syncNotifications() }
             return r
         }

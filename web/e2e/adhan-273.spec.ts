@@ -97,10 +97,15 @@ test('(a) «الأذان كاملًا» with AlarmKit allowed: every prayer’s 
   const notes = (sched.options as { notifications: { sound?: string; extra: { kind: string } }[] }).notifications.filter((n) => FIVE.includes(n.extra.kind))
   expect(notes.length).toBeGreaterThanOrEqual(5)
   for (const n of notes) expect(n.sound, n.extra.kind).toBe(n.extra.kind === 'fajr' ? CARRIED['adhan-fajr-short'] : CARRIED['adhan-short'])
-  // and the alarm is still asked for the five (the whole adhan where AlarmKit plays it)
+  // The alarm comes after the notifications and the widgets' two writes (device.ts alarmsAfter): waited for, not read at once.
+  await expect.poll(async () => (await calls(page)).filter((c) => c.plugin === 'AdhanAlarm' && c.method === 'configure').length, { timeout: 20_000 }).toBeGreaterThan(0)
   const conf = (await calls(page)).filter((c) => c.plugin === 'AdhanAlarm' && c.method === 'configure').at(-1)!
-  // add275: a Fajr saved as the whole adhan moves to its «الصلاة خير من النوم» once, so the alarm is for the four
-  expect((conf.options as { prayers: { prayer: string }[] }).prayers.map((x) => x.prayer).sort()).toEqual(FIVE.filter((p) => p !== 'fajr').sort())
+  // add275: a Fajr saved as the whole adhan moves to its «الصلاة خير من النوم» once. add284 («الأذان يُسمع دائمًا»,
+  // on by default): every prayer that rings the adhan is an AlarmKit alarm with its carried clip, so the five, Fajr with
+  // its tathwib clip (never its whole adhan); «منبّه الفجر» on takes Fajr out (worker/test/fajr-double-134.test.ts).
+  const items = (conf.options as { prayers: { prayer: string; sound: string }[] }).prayers
+  expect(items.map((x) => x.prayer).sort()).toEqual([...FIVE].sort())
+  for (const x of items) expect(x.sound, x.prayer).toBe(x.prayer === 'fajr' ? CARRIED['adhan-fajr-short'] : CARRIED['adhan-short'])
 })
 
 for (const lang of ['ar', 'en'] as const) {
