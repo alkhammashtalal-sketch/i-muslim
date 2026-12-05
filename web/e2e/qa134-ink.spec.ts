@@ -3,7 +3,7 @@
 // same at their start and end), in ar, en, a third right-to-left (ur) and left-to-right (fr) language, at 390 px:
 //   «الأذان يُسمع دائمًا» in the settings: the per-prayer choices, «اسمح بالمنبّه», «جرّب الآن», «فحص الأذان» (its marks
 //   and its buttons);
-//   «أهدافي»: the list (the tick, the bell, «أضف هدفًا», «تعديل»), and a goal's reminder sheet with two times (the
+//   «أهدافي»: the list (the tick, «أضف تذكيرًا» under each goal (add286 §5, was the bell), «أضف هدفًا», «تعديل»), and a goal's reminder sheet with two times (the
 //   segments, the times, «أضف وقتًا», the remove buttons) and its sounds row.
 // The iPhone app as e2e/v2-0072-adhan-settings.spec.ts shows it (Capacitor's platform «ios», the plugins answered here).
 // The measure is names283-time-light.spec.ts's inkCentred (each frame shot with and without its text; the pixels that
@@ -205,15 +205,15 @@ for (const lang of LANGS) {
     await page.goto('/today/goals')
     const list = page.locator('.dt-goals')
     await expect(list.locator('.dt-goal')).toHaveCount(2)
-    await expect(list.getByTestId('goal-bell').first()).toBeVisible()
-    await expect(list.getByTestId('goal-when').first()).toBeVisible()
+    // add286 §5: «أضف تذكيرًا» (or the reminder's times once on) written under each goal, in place of the bell
+    await expect(list.getByTestId('goal-remind')).toHaveCount(2)
     const a = await measure(page, `${lang} goals`, [
       ['tick', list.locator('.dt-goal-tick'), 'both'],
-      ['bell', list.getByTestId('goal-bell'), 'both'],
+      ['remind', list.getByTestId('goal-remind'), 'both'],
       ['add-goal', page.locator('.dt-btn-wide'), 'y'],
       ['edit', page.locator('.dt-textbtn'), 'y'],
     ])
-    await list.getByTestId('goal-bell').first().click()
+    await list.getByTestId('goal-remind').first().click()
     const sheet = page.getByTestId('goal-reminder')
     await expect(sheet).toBeVisible()
     await expect(sheet.getByTestId('goal-reminder-time-1')).toBeVisible()

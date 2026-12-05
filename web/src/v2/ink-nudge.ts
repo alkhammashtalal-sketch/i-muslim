@@ -1,6 +1,6 @@
 // The settings' and the goals' framed controls centred by their ink (CLAUDE.md §8 «التوسيط البصري», Talal 3 Dec 09:43;
 // QA gate before 1.3.4 (40), relay/w1/0072-review-queue/r134/qa.md §4): the choices of `.segmented`, the marks of
-// «فحص الأذان», the text buttons, the sound rows, a goal's tick and bell, «أضف هدفًا», the reminder's time fields. The
+// «فحص الأذان», the text buttons, the sound rows, a goal's tick and «أضف تذكيرًا» (add286), «أضف هدفًا», the reminder's time fields. The
 // measure is ink-centre.ts's (the words' own ascent and descent from the canvas, an icon's drawn shapes); what moves is
 // written on the element itself, so no style sheet is needed and none is added before the first screen:
 //   - the frame's own words (and the boxes beside them): its padding, from the padding its style sheet gives (read with
@@ -27,8 +27,9 @@ export const NUDGE_FRAMES: Record<string, InkAxes> = {
   'input.gr-field': 'y',
   '.gr-remove': 'both',
   '.dt-goal-tick': 'both',
-  '.dt-goal-bell': 'both',
+  '.dt-goal-remind': 'both',
   '.dt-btn-wide': 'y',
+  '.dt-form .dt-btn': 'y', // «أضف» and «احفظ وأضف تذكيرًا» in «أضف هدفًا» (add286 §5: «أضف» was 4 px low in ar and ur)
   '.dt-textbtn': 'y',
 }
 

@@ -1,6 +1,6 @@
 // A goal's reminder (add-on 0072-add280 §1, §2, and Talal's 4 Dec 18:11): the sheet under the goal's bell in «أهدافي»,
 // in the iOS/Android app, for any goal, a free one with any name or one from the list. This module is loaded only when
-// «أهدافي» shows a goal in the app (Goals.tsx imports it lazily: GoalBell, GoalWhen, GoalConflict, GoalReminderSheet), so
+// «أهدافي» opens in the app (Goals.tsx imports it lazily: GoalRemind, GoalRemindNew, GoalConflict, GoalReminderSheet), so
 // nothing of it, its words or its styles comes before the first screen.
 // Each change is kept at once with the goal (on the phone and in the person's iCloud, daily/goals.ts) and the alerts are
 // planned again a moment later (native/device.ts applyGoalReminders): the notifications' permission is asked from the
@@ -14,11 +14,16 @@
 //     left to it), said in one line under the choice. Choosing «وقت أختاره» while the settings' reminder of that dhikr
 //     is on asks which stays, «الاثنان» among the answers.
 // The controls are the settings' own (.row, .switch, .segmented, SoundRows), so their ink sits as theirs does (§8).
+// The way in (add-on 0072-add286 §5, Talal on build 40: the bell beside a goal was not seen): «أضف تذكيرًا» written under
+// every goal, its times, days and end once set (GoalRemind), and at the head of the page (GoalRemindNew) for a goal of any
+// name at once. A reminder opened from «أضف تذكيرًا» starts on (`fresh`), so the person's tap is the one that asks the
+// notifications' permission. Its duration may be counted in weeks, and the goal's details (`note`) are the body of its
+// alerts, after its name on an alarm (goal-reminders.ts planGoalAlerts, goal-device.ts alarmItem).
 import { useEffect, useId, useRef, useState } from 'react'
 import type { Lang } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
-import type { Goal } from '../../daily/goals'
-import { adhkarOf, freeSlot, goalConflicts, GOAL_SOUNDS, keepLinked, MAX_SPAN_DAYS, MAX_TIMES, newReminder, nextTime, reminderOf, withReminder, ymdOf, type GoalReminder, type GoalSound, type Link, type Repeat } from '../../daily/goal-reminders'
+import { NOTE_MAX, type Goal } from '../../daily/goals'
+import { adhkarOf, freeSlot, goalConflicts, GOAL_SOUNDS, keepLinked, lastDay, MAX_SPAN_DAYS, MAX_SPAN_WEEKS, MAX_TIMES, newReminder, nextTime, reminderOf, withReminder, ymdOf, type GoalReminder, type GoalSound, type Link, type Repeat } from '../../daily/goal-reminders'
 import { useI18n } from '../../i18n'
 import { isAndroid, platform } from '../../native/platform'
 import { ADHAN_TEXT } from '../../native/adhan-strings'
@@ -30,7 +35,7 @@ import type { Listen } from '../../native/sound-listen'
 import { stopAdhan, useAdhan } from './adhan-player'
 import { fill, gregorianText, num, timeOf } from './format'
 import { GOAL_REMINDER_TEXT } from './goal-reminder-strings'
-import { IcBell, IcClose } from './icons'
+import { IcBell, IcClose, IcPlus } from './icons'
 import './goal-reminder.css'
 
 const REPEAT_KEYS: Record<Repeat, 'daily' | 'alternate' | 'weekdays'> = { daily: 'daily', alternate: 'alternate', weekdays: 'weekdays' }
@@ -53,29 +58,53 @@ export function reminderSummary(r: GoalReminder, lang: Lang): string {
   const order = Array.from({ length: 7 }, (_, i) => (firstDay(lang) + i) % 7)
   const repeat = r.repeat === 'weekdays' ? order.filter((d) => r.weekdays.includes(d)).map((d) => weekdayName(d, lang)).join(listSep(lang)) : t[REPEAT_KEYS[r.repeat]]
   // the times apart from the days by a middle dot, so «٦:٣٠ ص · ٩:٠٠ م، أحد، اثنين» reads as two lists
-  return fill(t.summary, { t: r.times.map((x) => timeText(x, lang)).join(' · '), r: repeat })
+  const line = fill(t.summary, { t: r.times.map((x) => timeText(x, lang)).join(' · '), r: repeat })
+  // and its end, when it has one: «… حتى ٣١ ديسمبر»
+  const end = lastDay(r)
+  return end ? `${line}${listSep(lang)}${fill(t.until, { d: dayText(end, lang) })}` : line
+}
+const dayText = (day: string, lang: Lang) => {
+  const d = ymdOf(day)
+  return gregorianText(new Date(Date.UTC(d.y, d.m - 1, d.d, 12)), lang, { day: 'numeric', month: 'long' }, 'UTC')
 }
 
-/** The bell beside a goal's name: opens its reminder; drawn full while the reminder is on. */
-export function GoalBell({ goal, onOpen }: { goal: Goal; onOpen: () => void }) {
+/** Under every goal (add-on 0072-add286 §5): «أضف تذكيرًا», or the reminder's times, days and end once it is on; opens
+ *  the reminder. Written, not a bare bell: the bell alone beside the goal was not found on build 40. */
+export function GoalRemind({ goal, onOpen }: { goal: Goal; onOpen: () => void }) {
   const { lang } = useI18n()
-  const on = !!reminderOf(goal)?.on
+  const t = GOAL_REMINDER_TEXT[lang]
+  const r = reminderOf(goal)
+  const on = !!r?.on
+  // an adhkar goal linked to the legal time rings by the settings' own reminder: that is what it says
+  const label = !r || !on ? t.addReminder : adhkarOf(goal) && (r.link ?? 'own') === 'shari' ? t.linkShari : reminderSummary(r, lang)
   return (
-    <button type="button" className={`dt-goal-bell${on ? ' is-on' : ''}`} aria-label={fill(GOAL_REMINDER_TEXT[lang].remindOf, { g: goal.title })} data-testid="goal-bell" onClick={onOpen}>
-      <IcBell on={on} />
+    <button
+      type="button"
+      className={`dt-goal-remind${on ? ' is-on' : ''}`}
+      // every word shown is in the name (WCAG 2.5.3), the goal's too
+      aria-label={on ? `${fill(t.remindOf, { g: goal.title })}: ${label}` : `${t.addReminder}: ${goal.title}`}
+      data-testid="goal-remind"
+      onClick={onOpen}
+    >
+      {on ? <IcBell on /> : <IcPlus />}
+      <span>{label}</span>
     </button>
   )
 }
 
-/** The reminder's times and days under the goal's name (none while it is off, or only the settings' own rings). */
-export function GoalWhen({ goal }: { goal: Goal }) {
+/** At the head of «أهدافي» (add-on 0072-add286 §5, «أي شيء ورايا»): a reminder for anything, a goal of any name made for
+ *  it at once (Goals.tsx opens «أضف هدفًا» to name it, then its reminder). */
+export function GoalRemindNew({ onOpen }: { onOpen: () => void }) {
   const { lang } = useI18n()
-  const r = reminderOf(goal)
-  if (!r?.on || (adhkarOf(goal) && (r.link ?? 'own') === 'shari')) return null
+  const t = GOAL_REMINDER_TEXT[lang]
   return (
-    <span className="dt-row-sub dt-goal-when" data-testid="goal-when">
-      {reminderSummary(r, lang)}
-    </span>
+    <div className="gr-new">
+      <button type="button" className="dt-btn dt-btn-wide dt-btn-primary" data-testid="goal-remind-new" onClick={onOpen}>
+        <IcBell />
+        {t.addReminder}
+      </button>
+      <p className="dt-row-sub gr-new-hint">{t.pageHint}</p>
+    </div>
   )
 }
 
@@ -96,7 +125,7 @@ export function GoalConflict({ goals, onChange }: { goals: Goal[]; onChange: (g:
   return <ConflictSheet goal={goal} open onClose={() => setGoal(null)} onKeep={(k) => void keep(k)} />
 }
 
-export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today }: { goal: Goal | null; goals: Goal[]; open: boolean; onClose: () => void; onChange: (g: Goal) => void; today: string }) {
+export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today, fresh = false }: { goal: Goal | null; goals: Goal[]; open: boolean; onClose: () => void; onChange: (g: Goal) => void; today: string; fresh?: boolean }) {
   const { lang } = useI18n()
   const t = GOAL_REMINDER_TEXT[lang]
   const at = ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar
@@ -121,17 +150,6 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
     if (isAndroid()) void import('../../native/goal-device').then((m) => m.GoalReminders.exactStatus().then((s) => setExact(s.exact))).catch(() => undefined)
   }, [open])
   useEffect(() => () => void (timer.current && clearTimeout(timer.current)), [])
-
-  if (!goal) return null
-  const saved = reminderOf(goal)
-  // Until the person turns it on, a goal has no reminder: the sheet shows the defaults, off.
-  const r: GoalReminder = saved ?? { ...newReminder(today, freeSlot(goals, goal.id), part === 'evening' ? '17:00' : part === 'morning' ? '07:00' : '09:00', part ? 'shari' : undefined), on: false }
-  const link: Link | undefined = part ? (r.link ?? 'own') : undefined
-  // «مرتبط بالوقت الشرعي» alone: the settings' reminder rings, the goal has no time of its own.
-  const linked = link === 'shari'
-  // The settings' reminder is shown for «مرتبط» and «الاثنان».
-  const legal = link === 'shari' || link === 'both'
-
   /** Plan again a moment after the last change (one plan for a run of taps). */
   const plan = () => {
     if (timer.current) clearTimeout(timer.current)
@@ -143,9 +161,37 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
     }, 500)
   }
   const put = (next: GoalReminder) => {
+    if (!goal) return
     onChange(withReminder(goal, next))
     plan()
   }
+  /** The goal's details, the body of its alerts. */
+  const putNote = (v: string) => {
+    if (!goal) return
+    const { note: _n, ...rest } = goal
+    onChange(v ? { ...rest, note: v.slice(0, NOTE_MAX) } : rest)
+    plan()
+  }
+  // Opened from «أضف تذكيرًا»: the reminder is on from the start (the defaults), planned, the permission asked once.
+  const started = useRef<string | null>(null)
+  useEffect(() => {
+    // (the adhkar goals keep add280's way: their sheet opens on «مرتبط بالوقت الشرعي», off, for the person to choose)
+    if (!open || !fresh || !goal || adhkarOf(goal) || reminderOf(goal) || started.current === goal.id) return
+    started.current = goal.id
+    put(newReminder(today, freeSlot(goals, goal.id)))
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [open, fresh, goal?.id])
+
+  if (!goal) return null
+  const saved = reminderOf(goal)
+  // Until the person turns it on, a goal has no reminder: the sheet shows the defaults, off.
+  const r: GoalReminder = saved ?? { ...newReminder(today, freeSlot(goals, goal.id), part === 'evening' ? '17:00' : part === 'morning' ? '07:00' : '09:00', part ? 'shari' : undefined), on: false }
+  const link: Link | undefined = part ? (r.link ?? 'own') : undefined
+  // «مرتبط بالوقت الشرعي» alone: the settings' reminder rings, the goal has no time of its own.
+  const linked = link === 'shari'
+  // The settings' reminder is shown for «مرتبط» and «الاثنان».
+  const legal = link === 'shari' || link === 'both'
+
   /** The settings' own adhkar reminder, written where the settings keep it (device.ts applyAdhkarReminders). */
   const putLinked = async (next: AdhkarReminders) => {
     setAd(next)
@@ -200,7 +246,13 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
   const order = Array.from({ length: 7 }, (_, i) => (firstDay(lang) + i) % 7)
   const spanKind: SpanKind = r.span.kind
   const setSpan = (k: SpanKind) =>
-    put({ ...r, span: k === 'range' ? { kind: 'range', from: today, to: addDaysStr(today, 29) } : k === 'days' ? { kind: 'days', n: 30 } : { kind: 'none' }, start: k === 'days' ? today : r.start })
+    put({ ...r, span: k === 'range' ? { kind: 'range', from: today, to: addDaysStr(today, 29) } : k === 'days' ? { kind: 'days', n: 28, weeks: true } : { kind: 'none' }, start: k === 'days' ? today : r.start })
+  // a period in days or in weeks (add-on 0072-add286 §5), kept as days
+  const weeks = r.span.kind === 'days' && !!r.span.weeks
+  const setUnit = (w: boolean) => {
+    if (r.span.kind !== 'days' || w === weeks) return
+    put({ ...r, span: w ? { kind: 'days', n: Math.min(MAX_SPAN_WEEKS, Math.max(1, Math.round(r.span.n / 7))) * 7, weeks: true } : { kind: 'days', n: r.span.n } })
+  }
 
   return (
     <Sheet open={open} onClose={onClose} title={fill(t.remindOf, { g: goal.title })}>
@@ -319,7 +371,7 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
               <div className="segmented" role="radiogroup" aria-labelledby={`${id}-span`}>
                 {(['none', 'range', 'days'] as const).map((k) => (
                   <button key={k} type="button" role="radio" aria-checked={spanKind === k} data-testid={`goal-span-${k}`} onClick={() => setSpan(k)}>
-                    {k === 'none' ? t.spanNone : k === 'range' ? t.spanRange : t.spanDays}
+                    {k === 'none' ? t.spanNone : k === 'range' ? t.spanUntil : t.spanCount}
                   </button>
                 ))}
               </div>
@@ -362,25 +414,37 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
               </>
             )}
             {r.span.kind === 'days' && (
-              <div className="row">
-                <label className="row-label" htmlFor={`${id}-days`}>
-                  {t.daysCount}
-                </label>
-                <input
-                  id={`${id}-days`}
-                  className="gr-field gr-num"
-                  type="number"
-                  inputMode="numeric"
-                  min={1}
-                  max={MAX_SPAN_DAYS}
-                  dir="ltr"
-                  value={r.span.n}
-                  onChange={(e) => {
-                    const n = Math.round(Number(e.target.value))
-                    if (n >= 1 && n <= MAX_SPAN_DAYS) put({ ...r, span: { kind: 'days', n } })
-                  }}
-                />
-              </div>
+              <>
+                <div className="row row-seg-only gr-seg">
+                  <div className="segmented" role="radiogroup" aria-labelledby={`${id}-span`}>
+                    {[false, true].map((w) => (
+                      <button key={String(w)} type="button" role="radio" aria-checked={weeks === w} data-testid={`goal-unit-${w ? 'weeks' : 'days'}`} onClick={() => setUnit(w)}>
+                        {w ? t.unitWeeks : t.unitDays}
+                      </button>
+                    ))}
+                  </div>
+                </div>
+                <div className="row">
+                  <label className="row-label" htmlFor={`${id}-days`}>
+                    {weeks ? t.weeksCount : t.daysCount}
+                  </label>
+                  <input
+                    id={`${id}-days`}
+                    className="gr-field gr-num"
+                    type="number"
+                    inputMode="numeric"
+                    min={1}
+                    max={weeks ? MAX_SPAN_WEEKS : MAX_SPAN_DAYS}
+                    dir="ltr"
+                    data-testid="goal-span-count"
+                    value={weeks ? r.span.n / 7 : r.span.n}
+                    onChange={(e) => {
+                      const n = Math.round(Number(e.target.value))
+                      if (weeks ? n >= 1 && n <= MAX_SPAN_WEEKS : n >= 1 && n <= MAX_SPAN_DAYS) put({ ...r, span: weeks ? { kind: 'days', n: n * 7, weeks: true } : { kind: 'days', n } })
+                    }}
+                  />
+                </div>
+              </>
             )}
 
             <div className="row">
@@ -431,6 +495,12 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today 
               <input type="text" value={r.message} maxLength={120} placeholder={goal.title} data-testid="goal-reminder-message" onChange={(e) => put({ ...r, message: e.target.value })} />
             </label>
             <p className="v2-set-hint">{t.messageHint}</p>
+
+            <label className="dt-search gr-message gr-note">
+              <span className="row-label">{t.note}</span>
+              <textarea value={goal.note ?? ''} maxLength={NOTE_MAX} rows={3} data-testid="goal-reminder-note" onChange={(e) => putNote(e.target.value)} />
+            </label>
+            <p className="v2-set-hint">{t.noteHint}</p>
           </>
         )}
 

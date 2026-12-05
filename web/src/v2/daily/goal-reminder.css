@@ -112,23 +112,69 @@
   flex-direction: column;
   gap: 10px;
 }
-/* The goal's bell, beside its name, and the reminder's time under it. */
-.dt-goal-bell {
-  flex: none;
-  width: 44px;
-  height: 44px;
-  margin-inline-end: -6px;
-  border: 0;
-  background: transparent;
-  color: var(--muted);
-  display: grid;
-  place-items: center;
+/* The way in (add-on 0072-add286 §5): «أضف تذكيرًا» written under each goal (or its times once on), and at the head of
+ * the page with its line. 44 px targets; the words and the icon centred by their ink (ink-nudge.ts, CLAUDE.md §8). */
+.dt-goal-remind {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  max-width: 100%;
+  min-height: 44px;
+  margin-top: 6px;
+  padding: 6px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--primary);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  text-align: start;
   cursor: pointer;
 }
-.dt-goal-bell.is-on {
+.dt-goal-remind svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+.dt-goal-remind.is-on {
+  color: var(--text);
+}
+.dt-goal-remind.is-on svg {
   color: var(--primary);
 }
-.dt-goal-when {
+.dt-goal-remind:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+.dt-goal-note {
   display: block;
   margin-top: 2px;
+  white-space: pre-line;
+}
+.gr-new {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0 0 16px;
+}
+.gr-new .dt-btn-wide {
+  gap: 8px;
+}
+.gr-new-hint {
+  margin: 0;
+  line-height: 1.6;
+}
+.gr-note textarea {
+  min-height: 88px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--field);
+  color: var(--text);
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 1rem;
+  line-height: 1.6;
+  resize: vertical;
 }

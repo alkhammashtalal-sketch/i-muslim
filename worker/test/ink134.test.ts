@@ -59,7 +59,7 @@ describe('ink134: what is watched', () => {
       'input.gr-field': 'y',
       '.gr-remove': 'both',
       '.dt-goal-tick': 'both',
-      '.dt-goal-bell': 'both',
+      '.dt-goal-remind': 'both', // «أضف تذكيرًا» under each goal (add286 §5), in place of the bell
       '.dt-btn-wide': 'y',
       '.dt-textbtn': 'y',
     })
@@ -69,7 +69,7 @@ describe('ink134: what is watched', () => {
     expect(read('web/src/native/AdhanSettings.tsx')).toMatch(/className="btn" data-testid="adhan-always-allow"/)
     expect(read('web/src/native/AdhanSettings.tsx')).toMatch(/className="text-link" disabled=\{trying\} data-testid="adhan-try"/)
     expect(read('web/src/native/AdhanCheck.tsx')).toMatch(/className="text-link" disabled=\{busy\} data-testid="adhan-check-again"/)
-    expect(read('web/src/v2/daily/GoalReminderSheet.tsx')).toMatch(/className=\{`dt-goal-bell/)
+    expect(read('web/src/v2/daily/GoalReminderSheet.tsx')).toMatch(/className=\{`dt-goal-remind/)
   })
 
   it('the settings sheet and «أهدافي» (with its reminder sheet inside its page) watch their frames', () => {
