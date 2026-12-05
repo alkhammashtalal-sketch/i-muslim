@@ -208,7 +208,8 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
 
   it('the times page draws the line under each prayer and links its sources', () => {
     const page = read('web/src/v2/daily/PrayerTimes.tsx')
-    expect(page).toMatch(/\{sunanRowName\(n, s\.prayers\[n\], lang, friday\)\}\s*<SunanLineView prayer=\{n\} friday=\{friday\} \/>/)
+    // The name, then (add-on 0072-add271 §2) the «now» tag of the current prayer's row, then the line.
+    expect(page).toMatch(/\{sunanRowName\(n, s\.prayers\[n\], lang, friday\)\}\s*\{isCurrentRow\(n\) && <span className=\"dt-now-tag\">\{pn\.nowTag\}<\/span>\}\s*<\/span>\s*<SunanLineView prayer=\{n\} friday=\{friday\} \/>/)
     expect(page).toMatch(/<SunanSources \/>/)
     expect(SUNAN_SOURCES.hadiths.map((h) => h.id)).toEqual(['65715', '11249', '3062'])
     expect(SUNAN_SOURCES.fatwa.number).toBe('1432')

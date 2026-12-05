@@ -1121,7 +1121,12 @@
   "sourceAppleMaps": "Chanzo: Ramani za Apple",
   "appleMapsLink": "Ramani za Apple",
   "appleDirectionsTo": "Maelekezo ya Ramani za Apple hadi {m}",
-  "privacyMosquesApple": "Mahali pa kukadiria, kwa usahihi wa takriban kilomita moja, huenda kwa Ramani za Apple unapotafuta, na hapatufikii. Tunapanga misikiti kwa umbali kwenye simu yako, na maelekezo hufunguka katika Google Maps au Ramani za Apple."
+  "privacyMosquesApple": "Mahali pa kukadiria, kwa usahihi wa takriban kilomita moja, huenda kwa Ramani za Apple unapotafuta, na hapatufikii. Tunapanga misikiti kwa umbali kwenye simu yako, na maelekezo hufunguka katika Google Maps au Ramani za Apple.",
+  "nowShort": "Wakati wa {p} hadi {t}",
+  "afterSunriseShort": "Hakuna swala ya faradhi sasa",
+  "afterMidnightShort": "Nusu ya usiku imepita",
+  "asrShort": "{p}: unaopendelewa hadi jua liwe njano, dharura hadi {t}",
+  "ishaShort": "{p}: unaopendelewa hadi {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Jinsi nyakati zinavyohesabiwa",
@@ -3376,5 +3381,34 @@
   "timesNote": "Ukibonyeza «Nimemaliza» kwenye kimoja wapo, vilivyobaki vya siku hiyo havitakuja.",
   "summary": "{t}, {r}",
   "privacy": "Vikumbusho vinawekwa kwenye simu yako pekee, na hakuna chochote kuvihusu kinachotufikia."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Sasa ni wakati wa {p} — unaisha {t} ({r})",
+  "afterSunriseLine": "Hakuna swala ya faradhi sasa; tunasubiri kuingia kwa wakati wa {p}",
+  "afterMidnightLine": "Nusu ya usiku imepita: mwisho wa wakati unaopendelewa wa {p}",
+  "nowTag": "Sasa",
+  "asrLine": "Sasa ni wakati wa {p} — wakati unaopendelewa ni hadi jua liwe njano, na wakati wa dharura ni hadi {m} {t}",
+  "ishaLine": "Sasa ni wakati wa {p} — wakati unaopendelewa ni hadi {r} {t}",
+  "afterMidnightQ": "Na baada ya nusu ya usiku?",
+  "ishaDifferTopic": "Wakati wa Isha baada ya nusu ya usiku",
+  "duhaLine": "Swala ya Dhuha (ya sunna): kuanzia {a} hadi {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Ihsani ina maana gani?",
+  "1": "Nitatawadhaje (wudhuu)?",
+  "2": "Masharti ya swala ni yapi?",
+  "3": "Nguzo za swala ni zipi?",
+  "4": "Nyakati za swala tano ni zipi?",
+  "5": "Nitafanyaje tayammum?",
+  "6": "«Hapana mungu ila Allah» ina maana gani?",
+  "7": "Mtume Muhammad ni nani?",
+  "8": "Shirki ni nini?",
+  "9": "Kwa nini Waislamu hufunga Ramadhani?",
+  "10": "Zaka ni nini?",
+  "11": "Hija ni nini?",
+  "12": "Isa (amani iwe juu yake) ni nani katika Uislamu?",
+  "13": "Hukumu ya kuwafanyia wema wazazi ni ipi?",
+  "14": "Laylatul Qadr ni nini?",
+  "15": "Je, Allah husamehe dhambi zote?"
  }
 }

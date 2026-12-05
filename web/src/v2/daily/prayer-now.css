@@ -1,0 +1,106 @@
+/* The prayer page's own rules of add-on 0072-add271, loaded with the page (not in the first screen's style sheet). */
+
+/* The prayer whose time is current, or the wait when none is (§2): its line above the bar, which measures that span.
+ * The wait in the dark gold, the colour the page already gives the time to come («بعد …»); the prayer in lapis. Above
+ * the next prayer, a hairline between the two. */
+.dt-now-line {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--primary);
+}
+.dt-now-line.is-wait {
+  color: var(--gold-dark);
+}
+.dt-progress.is-wait span {
+  background: var(--gold-dark);
+}
+.dt-next-sep {
+  height: 1px;
+  margin: 12px 0 10px;
+  background: var(--border);
+}
+.dt-next-ends {
+  flex-wrap: wrap;
+  gap: 0 12px;
+}
+.dt-next-ends > span,
+.dt-time-at {
+  white-space: nowrap;
+}
+/* The time whole and never squeezed by the name's line (§3). */
+.dt-time-name {
+  min-width: 0;
+}
+.dt-time-at {
+  flex: none;
+}
+/* The current prayer's row: a gold edge on the start side, and «الآن» after its name; the next keeps its lapis tint. */
+.dt-time.is-current {
+  border-inline-start: 3px solid var(--gold-dark);
+}
+/* Each unit, its number with its word («٢ بعدها»), stays whole; the line breaks only at a separator (§3). */
+.dt-sunan-fard,
+.dt-sunan-side:not(.dt-sunan-sep) {
+  white-space: nowrap;
+}
+
+/* Duha's line under the wait, and «وما بعد منتصف الليل؟» folded under Isha's line and the line after midnight (go.md
+ * §1): the box of rule 11 the lessons and the names use (NameKhilafBox), drawn here with the page's own tokens. */
+.dt-now-sub {
+  margin-top: 4px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.dt-differ {
+  margin-top: 4px;
+  font-size: 0.875rem;
+}
+.dt-differ summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--primary);
+  font-weight: 600;
+}
+.dt-differ .nc-khilaf {
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+.dt-differ p {
+  margin: 0 0 4px;
+  line-height: 1.8;
+}
+.dt-differ .nc-khilaf-badge {
+  display: inline-block;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+}
+.dt-differ .nc-khilaf-topic,
+.dt-differ .nc-khilaf-head {
+  font-weight: 700;
+}
+.dt-differ .nc-view + .nc-view {
+  padding-top: 6px;
+  border-top: 1px solid var(--border);
+}
+.dt-differ .nc-view-quote {
+  font-family: var(--font-text);
+}
+.dt-differ .nc-src {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.dt-differ .nc-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 4px;
+  color: var(--primary);
+  text-decoration: underline;
+}

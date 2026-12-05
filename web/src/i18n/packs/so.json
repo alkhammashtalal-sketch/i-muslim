@@ -1114,7 +1114,12 @@
   "sourceAppleMaps": "Isha: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Tilmaamaha jidka Apple Maps ee {m}",
-  "privacyMosquesApple": "Goob qiyaas ah, ilaa hal kiiloomitir, ayaa u gudubta Apple Maps marka aad raadiso, nama soo gaarto. Masaajidda waxaan ku kala horreysiinaa masaafada taleefankaaga, tilmaamaha jidkuna waxay ka furmaan Google Maps ama Apple Maps."
+  "privacyMosquesApple": "Goob qiyaas ah, ilaa hal kiiloomitir, ayaa u gudubta Apple Maps marka aad raadiso, nama soo gaarto. Masaajidda waxaan ku kala horreysiinaa masaafada taleefankaaga, tilmaamaha jidkuna waxay ka furmaan Google Maps ama Apple Maps.",
+  "nowShort": "Waqtiga {p} ilaa {t}",
+  "afterSunriseShort": "Hadda salaad faral ah ma jirto",
+  "afterMidnightShort": "Badhka habeenka waa la dhaafay",
+  "asrShort": "{p}: la doorbiday ilaa qorraxdu huruddo, baahi ilaa {t}",
+  "ishaShort": "{p}: la doorbiday ilaa {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Sida waqtiyada loo xisaabiyo",
@@ -3369,5 +3374,34 @@
   "timesNote": "Haddii aad mid ka mid ah ku riixdo «Waa la dhammeeyay», inta kale ee maalintaas ma iman doonto.",
   "summary": "{t}, {r}",
   "privacy": "Xasuusiyada waxaa lagu dejiyaa taleefankaaga oo keliya, waxba oo iyaga ku saabsan nama soo gaaraan."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Hadda waa waqtiga {p} — wuxuu dhammaanayaa {t} ({r})",
+  "afterSunriseLine": "Hadda ma jiro waqti salaad faral ah; waxaa la sugayaa waqtiga {p}",
+  "afterMidnightLine": "Badhka habeenka waa la dhaafay: dhammaadka waqtiga la doorbiday ee {p}",
+  "nowTag": "Hadda",
+  "asrLine": "Hadda waa waqtiga {p} — waqtiga la doorbiday waa ilaa qorraxdu ka huruddo, waqtiga baahiduna waa ilaa {m} {t}",
+  "ishaLine": "Hadda waa waqtiga {p} — waqtiga la doorbiday waa ilaa {r} {t}",
+  "afterMidnightQ": "Oo badhka habeenka kadib?",
+  "ishaDifferTopic": "Waqtiga Cishaha badhka habeenka kadib",
+  "duhaLine": "Salaadda Duhaa (sunno): laga bilaabo {a} ilaa {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Waa maxay macnaha ihsaanku?",
+  "1": "Sidee baan u qaataa weysada?",
+  "2": "Waa maxay shuruudaha salaadda?",
+  "3": "Waa maxay tiirarka salaadda?",
+  "4": "Waa goorma waqtiyada shanta salaadood?",
+  "5": "Sidee baan u sameeyaa tayammumka?",
+  "6": "Waa maxay macnaha «Ilaah xaq lagu caabudo ma jiro Allah mooyee»?",
+  "7": "Waa kuma Nabi Muxammad?",
+  "8": "Waa maxay shirkigu?",
+  "9": "Muslimiintu maxay u soomaan Ramadaanka?",
+  "10": "Waa maxay sakadu?",
+  "11": "Waa maxay Xajku?",
+  "12": "Waa kuma Ciise (nabadgelyo korkiisa ha ahaato) Islaamka dhexdiisa?",
+  "13": "Waa maxay xukunka u wanaagsanaanta waalidka?",
+  "14": "Waa maxay Laylatul Qadar?",
+  "15": "Allah ma dambi dhaafaa dhammaan dembiyada?"
  }
 }

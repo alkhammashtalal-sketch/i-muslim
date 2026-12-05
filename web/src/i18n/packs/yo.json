@@ -1155,7 +1155,12 @@
   "sourceAppleMaps": "Orisun: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Itọsọna Apple Maps si {m}",
-  "privacyMosquesApple": "Ipo isunmọ, to bii kilomita kan, n lọ si Apple Maps nigba ti ẹ ba wa nnkan, ko si ni de ọdọ wa. A n to awọn mọṣalaaṣi ni ibamu pẹlu ijinna lori foonu yin, itọsọna yoo si ṣi ninu Google Maps tabi Apple Maps."
+  "privacyMosquesApple": "Ipo isunmọ, to bii kilomita kan, n lọ si Apple Maps nigba ti ẹ ba wa nnkan, ko si ni de ọdọ wa. A n to awọn mọṣalaaṣi ni ibamu pẹlu ijinna lori foonu yin, itọsọna yoo si ṣi ninu Google Maps tabi Apple Maps.",
+  "nowShort": "Akoko {p} titi di {t}",
+  "afterSunriseShort": "Ko si irun ọranyan bayii",
+  "afterMidnightShort": "Aarin oru ti kọja",
+  "asrShort": "{p}: ọla titi oorun yoo fi pọn, pajawiri titi di {t}",
+  "ishaShort": "{p}: ọla titi di {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Bí a ṣe ń ṣírò àwọn àkókò",
@@ -3402,5 +3407,34 @@
   "timesNote": "Tí o bá tẹ «Ó ti parí» lórí ọ̀kan nínú wọn, àwọn tó kù ní ọjọ́ náà kò ní dé.",
   "summary": "{t}, {r}",
   "privacy": "Orí fóònù rẹ nìkan ni a ti ń ṣètò àwọn ìrántí, kò sì sí nǹkan kan nípa wọn tó ń dé ọ̀dọ̀ wa."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Akoko {p} ni bayii — yoo pari ni {t} ({r})",
+  "afterSunriseLine": "Ko si irun ọranyan bayii; a n duro de akoko {p}",
+  "afterMidnightLine": "Aarin oru ti kọja: opin akoko ti o lọla julọ fun {p}",
+  "nowTag": "Bayii",
+  "asrLine": "Akoko {p} ni bayii — akoko ti o lọla julọ titi oorun yoo fi pọn, akoko pajawiri si titi di {m} {t}",
+  "ishaLine": "Akoko {p} ni bayii — akoko ti o lọla julọ titi di {r} {t}",
+  "afterMidnightQ": "Ati lẹyin aarin oru?",
+  "ishaDifferTopic": "Akoko Isha lẹyin aarin oru",
+  "duhaLine": "Irun Duha (aṣegbọrẹ): lati {a} titi di {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Kini itumọ ihsan?",
+  "1": "Bawo ni mo ṣe le ṣe aluwala?",
+  "2": "Kini awọn majẹmu irun?",
+  "3": "Kini awọn opo irun?",
+  "4": "Kini awọn akoko irun marun?",
+  "5": "Bawo ni mo ṣe le ṣe taimọmu?",
+  "6": "Kini itumọ «Ko si ọlọhun ti a gbọdọ jọsin fun lododo ayafi Allah»?",
+  "7": "Ta ni Anabi Muhammad?",
+  "8": "Kini ṣirku?",
+  "9": "Ki lo de ti awọn Musulumi fi n gba aawẹ Ramadan?",
+  "10": "Kini saka?",
+  "11": "Kini Hajj?",
+  "12": "Ta ni Anabi Isa (ki ọla Allah maa ba a) ninu Islam?",
+  "13": "Kini idajọ ṣiṣe daradara si awọn obi?",
+  "14": "Kini Laylatul Qadr?",
+  "15": "Ṣe Allah maa n ṣe aforijin gbogbo ẹṣẹ?"
  }
 }

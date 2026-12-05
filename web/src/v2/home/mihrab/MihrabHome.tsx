@@ -17,6 +17,7 @@ import { duration, fill } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
+import { nowShortText } from '../../daily/prayer-now-text'
 import { cardHijri, occasionWhen } from '../occasions'
 import { HOME } from '../strings'
 import { hadithPath, navigate } from '../../../quran/route'
@@ -25,7 +26,7 @@ import { creditText } from '../sky/weather-credit'
 import { SKY_TEXT } from '../sky/strings'
 import { watchIdle } from '../sky/idle'
 import { reducedMotion } from '../sky/full/states'
-import { SUGGESTIONS } from '../../../config/suggestions'
+import { dailyQuestions } from '../../../config/suggestions-more'
 import { YourDaySkinCtx, type YourDaySkin } from '../sections/context'
 import { BrandMarks } from '../../../components/BrandMarks'
 import { useBleedBand } from '../../../components/bleed'
@@ -207,6 +208,10 @@ function NextPrayer({ lang, times, now, place, onCity }: { lang: string; times: 
         <span className="mh-next-name">{tt.prayers[next]}</span> <span className="mh-next-in">{when}</span>
       </a>
       {sunan && <p className="mh-next-sunan">{sunan.text}</p>}
+      {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
+      <p className="mh-next-sunan" data-testid="home-prayer-now">
+        {nowShortText(state.now, lang as never, place.timeZone)}
+      </p>
       <div className="mh-table" data-testid="mihrab-table">
         {/* order B in every language: Fajr on the left, Isha the last on the right */}
         <div className="mh-cells" dir="ltr">
@@ -246,17 +251,30 @@ const Corners = () => (
  *  and send, and one suggested question under it. The same tree in the conversation (dormant), so the voice session
  *  started here goes on. */
 export function AskFrame({ children, dormant, onAsk }: { children: ReactNode; dormant: boolean; onAsk: (q: string) => void }) {
-  const { lang } = useI18n()
-  const q = SUGGESTIONS[lang]?.[0]
   return (
     <div className={`mh-ask${dormant ? ' is-dormant' : ''}`} data-testid="mihrab-ask">
       {!dormant && <Corners />}
       {children}
-      {!dormant && q && (
-        <button type="button" className="mh-btn mh-chip" onClick={() => onAsk(q)} data-testid="mihrab-ask-chip">
-          <Fit className="mh-btn-t">{q}</Fit>
+      {!dormant && <AskStrip onAsk={onAsk} />}
+    </div>
+  )
+}
+
+/** Under the box, a strip of suggested questions the finger drags (add-on 0072-add271, go.md 09:10): pre-written only
+ *  (config/suggestions-more.ts), in a new order each day, never the box's own turning suggestion; from the line's start
+ *  (the right in Arabic), each a chip that asks its question, the end faded where more follow. */
+function AskStrip({ onAsk }: { onAsk: (q: string) => void }) {
+  const { t, lang } = useI18n()
+  const day = new Date().toLocaleDateString('en-CA')
+  const list = useMemo(() => dailyQuestions(lang, day), [lang, day])
+  if (!list.length) return null
+  return (
+    <div className="mh-strip" role="group" aria-label={t.suggestionsTitle} data-testid="mihrab-ask-strip">
+      {list.map((q) => (
+        <button key={q} type="button" className="mh-btn mh-chip" onClick={() => onAsk(q)} data-testid="mihrab-ask-chip">
+          {q}
         </button>
-      )}
+      ))}
     </div>
   )
 }

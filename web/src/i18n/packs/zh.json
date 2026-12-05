@@ -1047,7 +1047,12 @@
   "sourceAppleMaps": "来源：Apple 地图",
   "appleMapsLink": "Apple 地图",
   "appleDirectionsTo": "在 Apple 地图中前往{m}的路线",
-  "privacyMosquesApple": "搜索时，大约一公里精度的大致位置会发送给 Apple 地图，不会传给我们。我们在您的手机上按距离为清真寺排序，路线会在 Google 地图或 Apple 地图中打开。"
+  "privacyMosquesApple": "搜索时，大约一公里精度的大致位置会发送给 Apple 地图，不会传给我们。我们在您的手机上按距离为清真寺排序，路线会在 Google 地图或 Apple 地图中打开。",
+  "nowShort": "{p}时间至{t}",
+  "afterSunriseShort": "现在没有主命拜",
+  "afterMidnightShort": "午夜已过",
+  "asrShort": "{p}：优选至太阳发黄，必要时至{t}",
+  "ishaShort": "{p}：优选至{t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "礼拜时间如何计算",
@@ -3294,5 +3299,34 @@
   "timesNote": "在其中一条上点“已完成”，当天其余的就不会再来。",
   "summary": "{t}，{r}",
   "privacy": "提醒只在您的手机上设置，任何相关内容都不会传给我们。"
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "现在是{p}的时间 — {t}结束（{r}）",
+  "afterSunriseLine": "现在没有到时的主命拜；等待{p}时间进入",
+  "afterMidnightLine": "午夜已过：{p}的优选时间已结束",
+  "nowTag": "现在",
+  "asrLine": "现在是{p}的时间 — 优选时间到太阳发黄为止，必要时间到{m} {t}为止",
+  "ishaLine": "现在是{p}的时间 — 优选时间到{r} {t}为止",
+  "afterMidnightQ": "午夜之后呢？",
+  "ishaDifferTopic": "午夜之后的宵礼时间",
+  "duhaLine": "上午拜（副功）：{a}至{b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "什么是“伊赫萨尼”（至善）？",
+  "1": "我如何做小净？",
+  "2": "礼拜的条件是什么？",
+  "3": "礼拜的要素是什么？",
+  "4": "五番拜的时间是什么时候？",
+  "5": "我如何做土净？",
+  "6": "“除安拉外，绝无应受崇拜者”是什么意思？",
+  "7": "先知穆罕默德是谁？",
+  "8": "什么是以物配主（舍尔克）？",
+  "9": "穆斯林为什么在莱麦丹月斋戒？",
+  "10": "什么是天课？",
+  "11": "什么是朝觐？",
+  "12": "伊斯兰教中的尔萨（愿主赐他平安）是谁？",
+  "13": "孝敬父母的教法规定是什么？",
+  "14": "什么是盖德尔夜？",
+  "15": "安拉会饶恕一切罪过吗？"
  }
 }

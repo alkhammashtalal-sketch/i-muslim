@@ -1109,7 +1109,12 @@
   "sourceAppleMaps": "Izvor: Apple Karte",
   "appleMapsLink": "Apple Karte",
   "appleDirectionsTo": "Upute do {m} u Apple Kartama",
-  "privacyMosquesApple": "Pri pretrazi približna lokacija, s tačnošću od oko kilometra, ide u Apple Karte i ne stiže do nas. Džamije sortiramo po udaljenosti na vašem telefonu, a upute se otvaraju u Google Maps ili Apple Kartama."
+  "privacyMosquesApple": "Pri pretrazi približna lokacija, s tačnošću od oko kilometra, ide u Apple Karte i ne stiže do nas. Džamije sortiramo po udaljenosti na vašem telefonu, a upute se otvaraju u Google Maps ili Apple Kartama.",
+  "nowShort": "Vrijeme namaza {p} do {t}",
+  "afterSunriseShort": "Sada nije vrijeme farz-namaza",
+  "afterMidnightShort": "Prošla je polovina noći",
+  "asrShort": "{p}: odabrano dok sunce ne požuti, nužda do {t}",
+  "ishaShort": "{p}: odabrano do {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Kako se računaju vremena",
@@ -3372,5 +3377,34 @@
   "timesNote": "Ako na jednom od njih pritisnete «Gotovo», ostali tog dana ne dolaze.",
   "summary": "{t}, {r}",
   "privacy": "Podsjetnici se podešavaju samo na vašem telefonu, i ništa o njima ne stiže do nas."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Sada je vrijeme namaza {p} — završava {t} ({r})",
+  "afterSunriseLine": "Sada nije vrijeme nijednog farz-namaza; čeka se vrijeme namaza {p}",
+  "afterMidnightLine": "Prošla je polovina noći: kraj odabranog vremena namaza {p}",
+  "nowTag": "Sada",
+  "asrLine": "Sada je vrijeme namaza {p} — odabrano vrijeme traje dok sunce ne požuti, a vrijeme nužde do {m} {t}",
+  "ishaLine": "Sada je vrijeme namaza {p} — odabrano vrijeme traje do {r} {t}",
+  "afterMidnightQ": "A poslije polovine noći?",
+  "ishaDifferTopic": "Vrijeme jacije poslije polovine noći",
+  "duhaLine": "Duha-namaz (dobrovoljni): od {a} do {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Šta znači ihsan?",
+  "1": "Kako se uzima abdest?",
+  "2": "Koji su šarti namaza?",
+  "3": "Koji su ruknovi namaza?",
+  "4": "Koja su vremena pet dnevnih namaza?",
+  "5": "Kako se uzima tejemmum?",
+  "6": "Šta znači «nema boga osim Allaha»?",
+  "7": "Ko je Poslanik Muhammed?",
+  "8": "Šta je širk?",
+  "9": "Zašto muslimani poste ramazan?",
+  "10": "Šta je zekat?",
+  "11": "Šta je hadž?",
+  "12": "Ko je Isa, a.s., u islamu?",
+  "13": "Koji je propis o dobročinstvu prema roditeljima?",
+  "14": "Šta je Lejletul-kadr?",
+  "15": "Da li Allah oprašta sve grijehe?"
  }
 }

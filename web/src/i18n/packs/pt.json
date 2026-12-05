@@ -1231,7 +1231,12 @@
   "sourceAppleMaps": "Fonte: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Rotas do Apple Maps até {m}",
-  "privacyMosquesApple": "Uma localização aproximada, de cerca de um quilômetro, vai para o Apple Maps quando você busca, e não chega até nós. Ordenamos as mesquitas pela distância no seu celular, e as rotas se abrem no Google Maps ou no Apple Maps."
+  "privacyMosquesApple": "Uma localização aproximada, de cerca de um quilômetro, vai para o Apple Maps quando você busca, e não chega até nós. Ordenamos as mesquitas pela distância no seu celular, e as rotas se abrem no Google Maps ou no Apple Maps.",
+  "nowShort": "Tempo de {p} até {t}",
+  "afterSunriseShort": "Nenhuma oração obrigatória agora",
+  "afterMidnightShort": "Meia-noite passada",
+  "asrShort": "{p}: preferido até o sol amarelar, necessidade até {t}",
+  "ishaShort": "{p}: preferido até {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Como os horários são calculados",
@@ -3494,5 +3499,34 @@
   "timesNote": "Se tocar em «Feito» num deles, o resto do dia fica em silêncio.",
   "summary": "{t}, {r}",
   "privacy": "Os lembretes são configurados apenas no seu celular, e nada sobre eles chega até nós."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Agora é o tempo de {p} — termina às {t} ({r})",
+  "afterSunriseLine": "Nenhuma oração obrigatória é devida agora; aguarda-se o tempo de {p}",
+  "afterMidnightLine": "A meia-noite passou: fim do tempo preferido de {p}",
+  "nowTag": "Agora",
+  "asrLine": "Agora é o tempo de {p} — o tempo preferido vai até o sol amarelar, e o tempo de necessidade até {m} {t}",
+  "ishaLine": "Agora é o tempo de {p} — o tempo preferido vai até {r} {t}",
+  "afterMidnightQ": "E depois da meia-noite?",
+  "ishaDifferTopic": "O tempo do Isha depois da meia-noite",
+  "duhaLine": "A oração de Duha (voluntária): das {a} às {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "O que significa ihsan?",
+  "1": "Como faço o wudu (ablução)?",
+  "2": "Quais são as condições da oração?",
+  "3": "Quais são os pilares da oração?",
+  "4": "Quais são os horários das cinco orações?",
+  "5": "Como faço o tayammum?",
+  "6": "O que significa «não há divindade além de Allah»?",
+  "7": "Quem é o Profeta Muhammad?",
+  "8": "O que é o shirk?",
+  "9": "Por que os muçulmanos jejuam no Ramadã?",
+  "10": "O que é o zakat?",
+  "11": "O que é o Hajj?",
+  "12": "Quem é Jesus (que a paz esteja com ele) no islã?",
+  "13": "Qual é a regra sobre a bondade com os pais?",
+  "14": "O que é Laylat al-Qadr?",
+  "15": "Allah perdoa todos os pecados?"
  }
 }

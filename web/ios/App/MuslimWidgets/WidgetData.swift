@@ -150,6 +150,20 @@ struct WidgetData: Codable {
         /// The date card's occasion line for the day, «الأيام البيض · بعد يومين» (add-on 0072-add246 §2.1); absent
         /// when there is none and in a file written before 1.3.1.
         var occasion: String?
+        /// The prayer state through the day (add-on 0072-add271 §1), written by the app from its one source
+        /// (web/src/daily/prayer-window.ts): the widgets read it and compute none. Absent in a file written before 1.3.2.
+        var windows: [Window]?
+    }
+    /// From `from` until `to`: the prayer whose time it is (`current`, absent between sunrise and Dhuhr and between
+    /// midnight and Fajr), the short line «وقت الفجر حتى ٦:٤٠ ص» ready to show, and the span the ring measures.
+    struct Window: Codable {
+        var from: Double
+        var to: Double
+        var current: String?
+        var line: String
+        var barFrom: Double
+        var barTo: Double
+        var wait: Bool
     }
     struct Sky: Codable {
         var state: String          // night, fajr, morning, dhuhr, asr, maghrib

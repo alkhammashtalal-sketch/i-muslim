@@ -15,6 +15,7 @@ import { useHijriOffset } from '../../daily/hijri-offset'
 import { IcCalendar, IcClock, IcQibla } from '../../daily/icons'
 import { usePlaceName } from '../../daily/place'
 import { prayerState } from '../../daily/prayer-state'
+import { nowShortText } from '../../daily/prayer-now-text'
 import { IcDrop, IcMihrab } from '../../daily/shortcuts/icons'
 import { FAST } from '../../daily/strings-fasting'
 import { TODAY } from '../../daily/strings-today'
@@ -45,9 +46,11 @@ export function NextPrayerCard() {
   const state = useMemo(() => (place && today ? prayerState(place, now, prefs, today) : null), [place, now, prefs, today])
   if (!place || !state) return <CompactCard seal={<IcClock size={22} />} title={H.nextPrayer} line={s.setCity} href={TIMES} large={large} testId="yd-nextPrayer" />
   // The widget's prayer card (add-on 0072-add220 §3); the line below as before outside «يومك».
-  if (view) return <PrayerCard today={state.today} next={state.next} now={now} timeZone={place.timeZone} testId="yd-nextPrayer" />
+  // The prayer whose time is current, or the wait (add-on 0072-add271 §4).
+  const nowText = nowShortText(state.now, lang, place.timeZone)
+  if (view) return <PrayerCard today={state.today} next={state.next} now={now} timeZone={place.timeZone} nowText={nowText} testId="yd-nextPrayer" />
   const at = timeOf(state.next.at, lang, place.timeZone)
-  const when = fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })
+  const when = `${fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })} · ${nowText}`
   return (
     <CompactCard
       seal={<IcClock size={22} />}

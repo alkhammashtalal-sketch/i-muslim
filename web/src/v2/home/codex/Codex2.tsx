@@ -14,6 +14,7 @@ import { duration, fill } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
+import { nowShortText } from '../../daily/prayer-now-text'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
@@ -232,6 +233,10 @@ export function Codex2Next({ lang, times, now, onCity }: NextProps) {
         <span className="c2-next-name mh-next-name">{tt.prayers[next]}</span> <span className="c2-next-in mh-next-in">{when}</span>
       </a>
       {sunan && <p className="c2-sunan">{sunan.text}</p>}
+      {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
+      <p className="c2-sunan" data-testid="home-prayer-now">
+        {nowShortText(state.now, lang as never, place.timeZone)}
+      </p>
       <div className="c2-table" data-testid="mihrab-table">
         {/* order B in every language: Fajr on the left, Isha the last on the right */}
         <div className="c2-cells mh-cells" dir="ltr">

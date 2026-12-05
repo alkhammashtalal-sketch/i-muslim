@@ -1168,7 +1168,12 @@
   "sourceAppleMaps": "Pinagmulan: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Direksiyon sa Apple Maps papunta sa {m}",
-  "privacyMosquesApple": "Napupunta sa Apple Maps ang tinatayang lokasyon, mga isang kilometro, kapag naghahanap ka, at hindi ito nakararating sa amin. Inaayos namin ang mga masjid ayon sa layo sa telepono mo, at bubukas ang direksiyon sa Google Maps o Apple Maps."
+  "privacyMosquesApple": "Napupunta sa Apple Maps ang tinatayang lokasyon, mga isang kilometro, kapag naghahanap ka, at hindi ito nakararating sa amin. Inaayos namin ang mga masjid ayon sa layo sa telepono mo, at bubukas ang direksiyon sa Google Maps o Apple Maps.",
+  "nowShort": "Oras ng {p} hanggang {t}",
+  "afterSunriseShort": "Walang farḍ na ṣalāh ngayon",
+  "afterMidnightShort": "Lampas na ang kalagitnaan ng gabi",
+  "asrShort": "{p}: pinili hanggang manilaw ang araw, pangangailangan hanggang {t}",
+  "ishaShort": "{p}: pinili hanggang {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Paano kinakalkula ang mga oras",
@@ -3423,5 +3428,34 @@
   "timesNote": "Kapag pinindot mo ang «Tapos na» sa isa sa mga ito, hindi na darating ang iba sa araw na iyon.",
   "summary": "{t}, {r}",
   "privacy": "Sa telepono mo lang itinatakda ang mga paalala, at walang anuman tungkol dito ang nakararating sa amin."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Oras ngayon ng {p} — magtatapos sa {t} ({r})",
+  "afterSunriseLine": "Walang farḍ na ṣalāh ngayon; hinihintay ang pagpasok ng oras ng {p}",
+  "afterMidnightLine": "Lumipas na ang kalagitnaan ng gabi: wakas ng piniling oras ng {p}",
+  "nowTag": "Ngayon",
+  "asrLine": "Oras ngayon ng {p} — ang piniling oras ay hanggang manilaw ang araw, at ang oras ng pangangailangan ay hanggang {m} {t}",
+  "ishaLine": "Oras ngayon ng {p} — ang piniling oras ay hanggang {r} {t}",
+  "afterMidnightQ": "At pagkalipas ng kalagitnaan ng gabi?",
+  "ishaDifferTopic": "Ang oras ng ‘Ishā’ pagkalipas ng kalagitnaan ng gabi",
+  "duhaLine": "Ang ṣalāh ng Ḍuḥā (kusang-loob): mula {a} hanggang {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Ano ang kahulugan ng iḥsān?",
+  "1": "Paano ako magsasagawa ng wuḍū’ (paghuhugas)?",
+  "2": "Ano ang mga kondisyon ng ṣalāh?",
+  "3": "Ano ang mga haligi ng ṣalāh?",
+  "4": "Ano ang mga oras ng limang ṣalāh?",
+  "5": "Paano ako magsasagawa ng tayammum?",
+  "6": "Ano ang kahulugan ng «walang diyos kundi si Allāh»?",
+  "7": "Sino si Propeta Muḥammad?",
+  "8": "Ano ang shirk?",
+  "9": "Bakit nag-aayuno ang mga Muslim sa Ramaḍān?",
+  "10": "Ano ang zakāh?",
+  "11": "Ano ang Ḥajj?",
+  "12": "Sino si Jesus (sumakanya ang kapayapaan) sa Islām?",
+  "13": "Ano ang patakaran sa pagmamabuti sa mga magulang?",
+  "14": "Ano ang Laylat al-Qadr?",
+  "15": "Pinatatawad ba ni Allāh ang lahat ng kasalanan?"
  }
 }

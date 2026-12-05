@@ -1092,7 +1092,12 @@
   "sourceAppleMaps": "Mənbə: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Apple Maps-də {m} üçün istiqamət",
-  "privacyMosquesApple": "Axtarış zamanı təxmini yer, təxminən bir kilometr dəqiqliklə, Apple Maps-ə gedir və bizə çatmır. Məscidləri telefonunuzda məsafəyə görə sıralayırıq, istiqamət isə Google Maps və ya Apple Maps-də açılır."
+  "privacyMosquesApple": "Axtarış zamanı təxmini yer, təxminən bir kilometr dəqiqliklə, Apple Maps-ə gedir və bizə çatmır. Məscidləri telefonunuzda məsafəyə görə sıralayırıq, istiqamət isə Google Maps və ya Apple Maps-də açılır.",
+  "nowShort": "{p} vaxtı, bitir {t}",
+  "afterSunriseShort": "İndi fərz namaz yoxdur",
+  "afterMidnightShort": "Gecənin ortası keçdi",
+  "asrShort": "{p}: seçilmiş vaxt günəş saralana qədər, zərurət {t} vaxtınadək",
+  "ishaShort": "{p}: seçilmiş vaxt {t} vaxtınadək"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Vaxtlar necə hesablanır",
@@ -3347,5 +3352,34 @@
   "timesNote": "Onlardan birində «Edildi» düyməsini bassanız, o günün qalanları gəlməz.",
   "summary": "{t}, {r}",
   "privacy": "Xatırlatmalar yalnız telefonunuzda qurulur və onlar haqqında heç nə bizə çatmır."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "İndi {p} vaxtıdır — bitir {t} ({r})",
+  "afterSunriseLine": "İndi fərz namaz vaxtı deyil; {p} vaxtının girməsi gözlənilir",
+  "afterMidnightLine": "Gecənin ortası keçdi: {p} üçün seçilmiş vaxtın sonu",
+  "nowTag": "İndi",
+  "asrLine": "İndi {p} vaxtıdır — seçilmiş vaxt günəş saralana qədər, zərurət vaxtı {m} {t} vaxtınadək",
+  "ishaLine": "İndi {p} vaxtıdır — seçilmiş vaxt {r} {t} vaxtınadək",
+  "afterMidnightQ": "Bəs gecənin ortasından sonra?",
+  "ishaDifferTopic": "Gecənin ortasından sonra işa vaxtı",
+  "duhaLine": "Duha namazı (nafilə): {a} – {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "İhsan nə deməkdir?",
+  "1": "Dəstəmazı necə alım?",
+  "2": "Namazın şərtləri hansılardır?",
+  "3": "Namazın rüknləri hansılardır?",
+  "4": "Beş vaxt namazın vaxtları hansılardır?",
+  "5": "Təyəmmümü necə edim?",
+  "6": "«La ilahə illəllah» nə deməkdir?",
+  "7": "Peyğəmbər Məhəmməd kimdir?",
+  "8": "Şirk nədir?",
+  "9": "Müsəlmanlar Ramazanda niyə oruc tuturlar?",
+  "10": "Zəkat nədir?",
+  "11": "Həcc nədir?",
+  "12": "İslamda İsa əleyhissəlam kimdir?",
+  "13": "Valideynə yaxşılığın hökmü nədir?",
+  "14": "Qədr gecəsi nədir?",
+  "15": "Allah bütün günahları bağışlayırmı?"
  }
 }

@@ -21,6 +21,8 @@ import { bundledDays } from '../v2/hadith/day-bundle'
 import { complexOf } from './widget-complex'
 import { api } from '../api/base'
 import { dayTimes, ymdIn, type DayTimes, type Ymd } from '../daily/prayer'
+import { prayerWindows } from '../daily/prayer-window'
+import { nowShortText } from '../v2/daily/prayer-now-text'
 import { savedPlace, type Place } from '../daily/location'
 import { isLang, langMeta, STRINGS } from '../i18n'
 import { dailyAyah } from '../v2/home/daily-ayah'
@@ -81,11 +83,18 @@ export type WidgetDay = {
   /** The date card's sky through the day (add-on 0071-add16): each state from its moment on, night from midnight, then
    *  fajr, morning (sunrise), dhuhr, asr, maghrib, and night again at isha. Empty with no place. */
   sky: WidgetSky[]
+  /** The prayer state through the day (add-on 0072-add271 §1), from the one source (web/src/daily/prayer-window.ts),
+   *  so the widgets read it and never compute a second one: each window from its moment until the next, cut at the
+   *  day's midnights; `current` the prayer whose time it is (absent in the waits: sunrise → Dhuhr, midnight → Fajr),
+   *  `line` the short line as the home writes it, and the span the lock screen's ring measures (`wait`: a wait). Empty
+   *  with no place; absent in a file written before 1.3.2. */
+  windows?: WidgetWindow[]
   /** The date card's occasion line (add-on 0071-add13 §3) for this day: «الأيام البيض · بعد يومين»; absent when
    *  there is none, and in a file written before 1.3.1 (the widget «اليوم», add-on 0072-add246 §2). */
   occasion?: string
 }
 export type WidgetSky = { state: SkyState; at: number }
+export type WidgetWindow = { from: number; to: number; current?: string; line: string; barFrom: number; barTo: number; wait: boolean }
 export type WidgetTasbih = { steps: { zikr: string; target: number; say?: string }[]; step: number; n: number; after: boolean; total: number; day: string; digits: string; changedByWidget?: boolean }
 export type WidgetData = {
   v: 1
@@ -141,6 +150,10 @@ export function zonedMidnight(day: Ymd, timeZone: string): number {
 const ymdText = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
 const nextYmd = (d: Ymd): Ymd => {
   const t = new Date(Date.UTC(d.y, d.m - 1, d.d) + DAY)
+  return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
+}
+const prevYmd = (d: Ymd): Ymd => {
+  const t = new Date(Date.UTC(d.y, d.m - 1, d.d) - DAY)
   return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
 }
 
@@ -210,6 +223,13 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   const days: WidgetDay[] = []
   const ayahs: Promise<unknown>[] = []
   let ymd = ymdIn(now, tz)
+  // Each day's times with the day before and after it (the windows run from yesterday's Isha to tomorrow's Fajr).
+  const timesOfDay = new Map<string, DayTimes>()
+  const timesAt = (day: Ymd) => {
+    const key = ymdText(day)
+    if (!timesOfDay.has(key)) timesOfDay.set(key, dayTimes(place!, day, popts))
+    return timesOfDay.get(key)!
+  }
   for (let k = 0; k < WIDGET_DAYS; k++, ymd = nextYmd(ymd)) {
     const start = zonedMidnight(ymd, tz)
     const end = zonedMidnight(nextYmd(ymd), tz)
@@ -218,8 +238,10 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
     const disc = hijriDisc(lang, noon, tz, hijriOffset)
     const times: WidgetTime[] = []
     const sky: WidgetSky[] = []
+    const windows: WidgetWindow[] = []
     if (place) {
-      const d = dayTimes(place, ymd, popts)
+      const d = timesAt(ymd)
+      windows.push(...windowsOfDay(start, end, timesAt(prevYmd(ymd)), d, timesAt(nextYmd(ymd)), lang, tz))
       const friday = isFridayYmd(ymd)
       const put = (key: string, name: string, at: Date, prayer: boolean) => {
         const text = timeOf(at, lang, tz)
@@ -271,6 +293,7 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
       ayah: before.get(date)?.ayah ?? null,
       hadith: hadiths.has(date) ? (hadiths.get(date) ?? null) : (before.get(date)?.hadith ?? null),
       sky,
+      windows,
     })
   }
 
@@ -346,6 +369,21 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
 
 /** The day card's occasion line for a day (DayCard.tsx): the occasion that begins that day, else the next one, and
  *  how far it is, in the interface language. None where the Hijri calendar cannot be read. */
+/** The day's windows of the prayer state (add-on 0072-add271 §1), cut at its midnights, each with its short line. */
+export function windowsOfDay(start: number, end: number, yesterday: DayTimes, today: DayTimes, tomorrow: DayTimes, lang: Lang, tz: string): WidgetWindow[] {
+  return prayerWindows(yesterday, today, tomorrow)
+    .filter((w) => w.to.getTime() > start && w.from.getTime() < end)
+    .map((w) => ({
+      from: Math.max(start, w.from.getTime()),
+      to: Math.min(end, w.to.getTime()),
+      ...(w.current && { current: w.current }),
+      line: nowShortText(w, lang, tz),
+      barFrom: w.bar.from.getTime(),
+      barTo: w.bar.to.getTime(),
+      wait: w.bar.kind === 'wait',
+    }))
+}
+
 export function occasionOf(lang: Lang, noon: Date, offset: number): { occasion?: string } {
   try {
     const occ = cardHijri(lang, noon, offset).occasion

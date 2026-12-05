@@ -1190,7 +1190,12 @@
   "sourceAppleMaps": "Quelle: Apple Karten",
   "appleMapsLink": "Apple Karten",
   "appleDirectionsTo": "Route zu {m} in Apple Karten",
-  "privacyMosquesApple": "Bei der Suche geht ein ungefährer Standort, auf etwa einen Kilometer genau, an Apple Karten und erreicht uns nicht. Wir sortieren die Moscheen auf Ihrem Handy nach Entfernung, und Routen öffnen sich in Google Maps oder Apple Karten."
+  "privacyMosquesApple": "Bei der Suche geht ein ungefährer Standort, auf etwa einen Kilometer genau, an Apple Karten und erreicht uns nicht. Wir sortieren die Moscheen auf Ihrem Handy nach Entfernung, und Routen öffnen sich in Google Maps oder Apple Karten.",
+  "nowShort": "Zeit von {p} bis {t}",
+  "afterSunriseShort": "Jetzt kein Pflichtgebet",
+  "afterMidnightShort": "Nach Mitternacht",
+  "asrShort": "{p}: bevorzugt bis die Sonne gelb wird, Notwendigkeit bis {t}",
+  "ishaShort": "{p}: bevorzugt bis {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Wie die Gebetszeiten berechnet werden",
@@ -3445,5 +3450,34 @@
   "timesNote": "Tippen Sie bei einer davon auf „Erledigt“, bleibt der Rest des Tages still.",
   "summary": "{t}, {r}",
   "privacy": "Erinnerungen werden nur auf Ihrem Handy eingestellt, und nichts davon erreicht uns."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Jetzt ist die Zeit von {p} — sie endet um {t} ({r})",
+  "afterSunriseLine": "Jetzt ist kein Pflichtgebet fällig; Warten auf die Zeit von {p}",
+  "afterMidnightLine": "Mitternacht ist vorbei: das Ende der bevorzugten Zeit von {p}",
+  "nowTag": "Jetzt",
+  "asrLine": "Jetzt ist die Zeit von {p} — die bevorzugte Zeit dauert, bis die Sonne gelb wird, die Zeit der Notwendigkeit bis {m} {t}",
+  "ishaLine": "Jetzt ist die Zeit von {p} — die bevorzugte Zeit dauert bis {r} {t}",
+  "afterMidnightQ": "Und nach Mitternacht?",
+  "ishaDifferTopic": "Die Zeit von Isha nach Mitternacht",
+  "duhaLine": "Das Duha-Gebet (freiwillig): von {a} bis {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Was bedeutet Ihsan?",
+  "1": "Wie vollziehe ich das Wudu (die Gebetswaschung)?",
+  "2": "Was sind die Bedingungen des Gebets?",
+  "3": "Was sind die Säulen des Gebets?",
+  "4": "Wann sind die Zeiten der fünf Gebete?",
+  "5": "Wie vollziehe ich Tayammum?",
+  "6": "Was bedeutet „Es gibt keinen Gott außer Allah“?",
+  "7": "Wer ist der Prophet Muhammad?",
+  "8": "Was ist Schirk?",
+  "9": "Warum fasten Muslime im Ramadan?",
+  "10": "Was ist die Zakat?",
+  "11": "Was ist der Hadsch?",
+  "12": "Wer ist Jesus (Friede sei mit ihm) im Islam?",
+  "13": "Was ist das Urteil über die Güte zu den Eltern?",
+  "14": "Was ist Laylat al-Qadr?",
+  "15": "Vergibt Allah alle Sünden?"
  }
 }

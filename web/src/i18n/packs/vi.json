@@ -1179,7 +1179,12 @@
   "sourceAppleMaps": "Nguồn: Apple Maps",
   "appleMapsLink": "Apple Maps",
   "appleDirectionsTo": "Chỉ đường Apple Maps đến {m}",
-  "privacyMosquesApple": "Khi bạn tìm kiếm, một vị trí gần đúng, khoảng một kilômét, được gửi đến Apple Maps và không đến với chúng tôi. Chúng tôi sắp xếp các Masjid theo khoảng cách trên điện thoại của bạn, và chỉ đường mở trong Google Maps hoặc Apple Maps."
+  "privacyMosquesApple": "Khi bạn tìm kiếm, một vị trí gần đúng, khoảng một kilômét, được gửi đến Apple Maps và không đến với chúng tôi. Chúng tôi sắp xếp các Masjid theo khoảng cách trên điện thoại của bạn, và chỉ đường mở trong Google Maps hoặc Apple Maps.",
+  "nowShort": "Giờ {p} đến {t}",
+  "afterSunriseShort": "Hiện không có lễ nguyện Fard",
+  "afterMidnightShort": "Đã qua giữa đêm",
+  "asrShort": "{p}: ưu tiên đến khi mặt trời ngả vàng, bất đắc dĩ đến {t}",
+  "ishaShort": "{p}: ưu tiên đến {t}"
  },
  "web/src/v2/daily/strings-times-explain.ts#TIMES_EXPLAIN": {
   "title": "Cách tính giờ lễ nguyện",
@@ -3426,5 +3431,34 @@
   "timesNote": "Nếu bạn nhấn «Đã xong» ở một trong số đó, phần còn lại của ngày hôm đó sẽ không đến.",
   "summary": "{t}, {r}",
   "privacy": "Lời nhắc chỉ được đặt trên điện thoại của bạn, và không có gì về chúng đến với chúng tôi."
+ },
+ "web/src/v2/daily/strings-prayer-now.ts#PRAYER_NOW": {
+  "currentLine": "Bây giờ là giờ {p} — kết thúc lúc {t} ({r})",
+  "afterSunriseLine": "Hiện không có lễ nguyện Fard nào; đang chờ đến giờ {p}",
+  "afterMidnightLine": "Đã qua giữa đêm: hết thời gian ưu tiên của {p}",
+  "nowTag": "Bây giờ",
+  "asrLine": "Bây giờ là giờ {p} — thời gian ưu tiên đến khi mặt trời ngả vàng, và thời gian bất đắc dĩ đến {m} {t}",
+  "ishaLine": "Bây giờ là giờ {p} — thời gian ưu tiên đến {r} {t}",
+  "afterMidnightQ": "Còn sau giữa đêm?",
+  "ishaDifferTopic": "Giờ Isha sau giữa đêm",
+  "duhaLine": "Lễ nguyện Duha (tự nguyện): từ {a} đến {b}"
+ },
+ "web/src/config/suggestions-more.ts#ASK_MORE": {
+  "0": "Ihsan nghĩa là gì?",
+  "1": "Tôi lấy wudu (tiểu tịnh) như thế nào?",
+  "2": "Các điều kiện của lễ nguyện Salah là gì?",
+  "3": "Các trụ cột của lễ nguyện Salah là gì?",
+  "4": "Giờ của năm lễ nguyện Salah là khi nào?",
+  "5": "Tôi làm tayammum như thế nào?",
+  "6": "«Không có Thượng Đế nào khác ngoài Allah» nghĩa là gì?",
+  "7": "Nabi Muhammad là ai?",
+  "8": "Shirk là gì?",
+  "9": "Vì sao người Muslim nhịn chay tháng Ramadan?",
+  "10": "Zakat là gì?",
+  "11": "Hajj là gì?",
+  "12": "Trong Islam, Isa (cầu xin bằng an cho Người) là ai?",
+  "13": "Giáo luật về hiếu thảo với cha mẹ là gì?",
+  "14": "Laylatul Qadr là gì?",
+  "15": "Allah có tha thứ mọi tội lỗi không?"
  }
 }
