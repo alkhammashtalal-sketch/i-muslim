@@ -49,9 +49,13 @@ test.describe('the 32 language pages (ج11)', () => {
       expect(html, l).toContain(`<html lang="${l}" dir="${['ar', 'ur', 'fa', 'ps', 'ku'].includes(l) ? 'rtl' : 'ltr'}">`)
       const meta = (p: string) => html.match(new RegExp(`<meta (?:property|name)="${p}" content="([^"]*)"`))?.[1]
       expect(html.match(/<title>([^<]*)<\/title>/)?.[1], l).toBe(t.title.replace(/&/g, '&amp;'))
-      expect(meta('og:image'), l).toBe(`${SITE}img/og/${l}.jpg`)
+      // Arabic and English: the one live preview of add-on 0072-add285 (its image and words); each other language its own
+      const og285 = l === 'ar' || l === 'en'
+      expect(meta('og:image'), l).toBe(og285 ? `${SITE}assets/og-image.jpg` : `${SITE}img/og/${l}.jpg`)
       expect(meta('og:url'), l).toBe(l === 'ar' ? SITE : `${SITE}${l}/`)
-      expect(meta('og:title'), l).toBe(t.title.replace(/&/g, '&amp;'))
+      if (og285) expect(meta('og:title'), l).toBe(l === 'ar' ? 'مسلم: تعلّم وتثقّف في الإسلام بلغتك' : 'Muslim: learn about Islam in your language')
+      else expect(meta('og:title'), l).toBe(t.title.replace(/&/g, '&amp;'))
+      expect(meta('twitter:image'), l).toBe(meta('og:image'))
       expect(meta('og:description')?.length, l).toBeGreaterThan(40)
       expect(meta('og:locale'), l).toMatch(new RegExp(`^${l}_[A-Z]{2}$`))
       expect(html.match(/<link rel="canonical" href="([^"]+)">/)?.[1], l).toBe(l === 'ar' ? SITE : `${SITE}${l}/`)
