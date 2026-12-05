@@ -9,7 +9,7 @@
 // Nothing here reaches the server or the calendar by itself: the steps press the page's own buttons, so the event is
 // created by the same code as a person's tap. The simulator's calendar is its own, never Talal's.
 import { deviceStorage } from './storage/device'
-type Step = { tap: string; text?: string } | { type: string; value: string } | { scroll: string } | { wait: number }
+type Step = { tap: string; text?: string } | { type: string; value: string } | { scroll: string } | { wait: number } | { style: string; prop: string; value: string }
 /** `store`: keys of the storage layer written before the first paint, as a person's own use would have left them (the
  *  goals and their reminders of add-on 0072-add280's shots). */
 type CalTest = { lang?: string; textScale?: string; offset?: number; steps?: Step[]; store?: Record<string, string> }
@@ -30,13 +30,13 @@ async function play(steps: Step[]) {
   for (const s of steps) {
     if ('wait' in s) await sleep(s.wait)
     else if ('scroll' in s) (await find(s.scroll))?.scrollIntoView({ block: 'center' })
+    else if ('style' in s) for (const el of document.querySelectorAll<HTMLElement>(s.style)) el.style.setProperty(s.prop, s.value)
     else if ('tap' in s) (await find(s.tap, s.text))?.click()
     else if ('type' in s) {
       const el = (await find(s.type)) as HTMLInputElement | HTMLTextAreaElement | null
       if (!el) continue
-      // React's own setter (an input's or a textarea's, the goal's details of add-on 0072-add286), so its onChange
-      // sees the typed value.
-      Object.getOwnPropertyDescriptor(el instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype, 'value')?.set?.call(el, s.value)
+      // React's own setter (an input's or a text area's, the question box of add-on 0072-add286), so its onChange sees it.
+      Object.getOwnPropertyDescriptor(Object.getPrototypeOf(el), 'value')?.set?.call(el, s.value)
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }
     await sleep(350)
