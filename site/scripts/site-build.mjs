@@ -33,8 +33,17 @@ export const APP_STORE = 'https://apps.apple.com/app/id6822315551'
 const AI = ['kk', 'kmr', 'ky', 'sq', 'tg', 'tk']
 const RTL = new Set(['ar', 'ur', 'fa', 'ps', 'ku'])
 const DIGITS = { ar: '٠١٢٣٤٥٦٧٨٩', fa: '۰۱۲۳۴۵۶۷۸۹', ur: '۰۱۲۳۴۵۶۷۸۹', ps: '۰۱۲۳۴۵۶۷۸۹', ku: '٠١٢٣٤٥٦٧٨٩', bn: '০১২৩৪৫৬৭৮৯' }
-export const OG_LOCALE = { ar: 'ar_AR', en: 'en_US', ur: 'ur_PK', id: 'id_ID', ms: 'ms_MY', tr: 'tr_TR', fr: 'fr_FR', es: 'es_ES', bn: 'bn_BD', hi: 'hi_IN', fa: 'fa_IR', ru: 'ru_RU', zh: 'zh_CN', sw: 'sw_KE', ha: 'ha_NG', de: 'de_DE', ps: 'ps_AF', uz: 'uz_UZ', bs: 'bs_BA', so: 'so_SO', am: 'am_ET', yo: 'yo_NG', tl: 'tl_PH', ta: 'ta_IN', ml: 'ml_IN', ku: 'ku_IQ', th: 'th_TH', vi: 'vi_VN', ja: 'ja_JP', pt: 'pt_PT', it: 'it_IT', az: 'az_AZ' }
+export const OG_LOCALE = { ar: 'ar_SA', en: 'en_US', ur: 'ur_PK', id: 'id_ID', ms: 'ms_MY', tr: 'tr_TR', fr: 'fr_FR', es: 'es_ES', bn: 'bn_BD', hi: 'hi_IN', fa: 'fa_IR', ru: 'ru_RU', zh: 'zh_CN', sw: 'sw_KE', ha: 'ha_NG', de: 'de_DE', ps: 'ps_AF', uz: 'uz_UZ', bs: 'bs_BA', so: 'so_SO', am: 'am_ET', yo: 'yo_NG', tl: 'tl_PH', ta: 'ta_IN', ml: 'ml_IN', ku: 'ku_IQ', th: 'th_TH', vi: 'vi_VN', ja: 'ja_JP', pt: 'pt_PT', it: 'it_IT', az: 'az_AZ' }
 /** The scripts whose fonts the site carries, and the two files a page of that script needs first (ج2، ج3). */
+/** The link preview of add-on 0072-add285 (Talal 4 Dec 23:25, live): one 1200×630 image with the app icon in the
+ *  middle, and its approved words, for the Arabic and English pages; each other language keeps its own preview
+ *  img/og/<code>.jpg in its own words (add-on 0072-add277 ج11). */
+export const OG285 = {
+  image: `${SITE}assets/og-image.jpg`,
+  ar: { title: 'مسلم: تعلّم وتثقّف في الإسلام بلغتك', desc: 'قرآن وتفسير، وحديث بدرجته وشرحه، وأسماء الله الحسنى، والأذان والأذكار، واسأل بلغتك. مجاني، بلا حسابات ولا إعلانات.', alt: 'أيقونة تطبيق مسلم، وتحتها: تعلّم وتثقّف في الإسلام بلغتك' },
+  en: { title: 'Muslim: learn about Islam in your language', desc: 'The Quran and its tafsir, hadith with its grade and explanation, the Beautiful Names of Allah, the adhan and adhkar, and ask in your language. Free, with no accounts and no ads.', alt: 'The Muslim app icon, with its Arabic line: learn about Islam in your language' },
+}
+export const ogImageOf = (code) => (OG285[code] ? OG285.image : `${SITE}img/og/${code}.jpg`)
 const SCRIPT = { ar: 'arab', fa: 'arab', ps: 'arab', ku: 'arab', ur: 'urdu' }
 const LATIN = new Set(['en', 'id', 'ms', 'tr', 'fr', 'es', 'sw', 'ha', 'de', 'bs', 'so', 'yo', 'tl', 'vi', 'pt', 'it', 'az', 'uz'])
 
@@ -141,7 +150,7 @@ export async function build() {
       isAccessibleForFree: true,
       offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
       downloadUrl: APP_STORE,
-      image: `${SITE}img/og/${code}.jpg`,
+      image: ogImageOf(code),
     }
     const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
     let html = tpl
@@ -149,11 +158,14 @@ export async function build() {
       .replace('{{dir}}', RTL.has(code) ? 'rtl' : 'ltr')
       .replaceAll('{{title}}', esc(fmt(v('title'))))
       .replace('{{desc}}', esc(fmt(v('lead'))))
-      .replace('{{og_desc}}', esc(fmt(v('lead'))))
+      .replaceAll('{{og_title}}', esc(OG285[code]?.title ?? fmt(v('title'))))
+      .replaceAll('{{og_desc}}', esc(OG285[code]?.desc ?? fmt(v('lead'))))
+      .replaceAll('{{og_alt}}', esc(OG285[code]?.alt ?? name))
+      .replace('{{og_locale_alt}}', code === 'ar' ? 'en_US' : 'ar_SA')
       .replaceAll('{{name}}', esc(name))
       .replaceAll('{{url}}', urlOf(code))
       .replace('{{og_locale}}', OG_LOCALE[code])
-      .replace('{{og_image}}', `${SITE}img/og/${code}.jpg`)
+      .replaceAll('{{og_image}}', ogImageOf(code))
       .replace('{{hreflang}}', hreflang)
       .replace('{{preload}}', preload.join('\n'))
       .replace('{{jsonld}}', JSON.stringify(ld).replace(/</g, '\\u003c'))

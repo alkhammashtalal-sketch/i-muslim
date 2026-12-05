@@ -74,7 +74,9 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
       const f = l === 'ar' ? 'index.html' : `${l}/index.html`
       const html = String(files[f])
       expect(html).toContain(`<link rel="canonical" href="${l === 'ar' ? SITE : `${SITE}${l}/`}">`)
-      expect(html).toContain(`<meta property="og:image" content="${SITE}img/og/${l}.jpg">`)
+      // Arabic and English: the one image of add-on 0072-add285 (live); each other language its own (ج11)
+      if (l === 'ar' || l === 'en') expect(html).toContain(`<meta property="og:image" content="${SITE}assets/og-image.jpg">`)
+      else expect(html).toContain(`<meta property="og:image" content="${SITE}img/og/${l}.jpg">`)
       expect(fs.existsSync(path.join(PUBLIC, `img/og/${l}.jpg`)), l).toBe(true)
       // the headline written in the page's language before any script
       const h1 = String((T[l] as { h1: string }).h1).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
