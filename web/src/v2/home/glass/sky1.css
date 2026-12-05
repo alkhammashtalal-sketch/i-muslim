@@ -310,14 +310,14 @@
 }
 .g1-ask .ask-label {
   margin: 0;
-  font: 600 13px var(--mh-plex);
+  font: 600 0.8125rem var(--mh-plex);
   color: #7a5a24;
 }
 .g1-ask .ask-label svg {
   display: none;
 }
 .g1-ask .ask-note {
-  font: 400 12.5px var(--mh-plex);
+  font: 400 0.78125rem var(--mh-plex);
   color: #5a6270;
 }
 .g1-ask textarea {
@@ -330,7 +330,7 @@
   background: transparent;
   box-shadow: none;
   font-family: var(--mh-amiri);
-  font-size: 27px;
+  font-size: 1.6875rem;
   line-height: 1.35;
   color: #1d2433;
   resize: none;
@@ -370,7 +370,7 @@
   border: 1px solid #13306b;
   background: #13306b;
   color: #f4ead2;
-  font: 600 15px var(--mh-plex);
+  font: 600 0.9375rem var(--mh-plex);
   display: inline-flex;
   align-items: center;
   gap: 8px;
