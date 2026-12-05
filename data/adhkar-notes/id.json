@@ -1,0 +1,74 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "id",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/id/home"
+ },
+ "rows": {
+  "3731:hints:1": {
+   "text": "2- Berzikir dan beribadah kepada Allah Ta'ala akan melahirkan kesungguhan hati dan kelapangan dada, mengusir kemalasan, dan mengangkat kesusahan dan amarah, karena ibadah dan zikir dapat mengusir setan, sedangkan amarah dan kemalasan itu adalah bisikannya.",
+   "version": "v1.22.0"
+  },
+  "3731:text": {
+   "text": "Abu Hurairah -raḍiyallāhu 'anhu- meriwayatkan bahwa Rasulullah ﷺ bersabda, \"Setan membuat tiga ikatan di ujung belakang kepala salah seorang kalian ketika tidur. Setiap ikatan ia tepuk (dengan mengatakan), 'Bagimu malam yang panjang, maka tidurlah!' Jika orang tersebut bangun lalu berzikir kepada Allah Ta'ala, terlepaslah satu ikatan. Lalu jika dia berwudu, terlepaslah satu ikatan yang lain. Kemudian jika dia mengerjakan salat, terlepaslah seluruh ikatan itu. Sebab itu, dia memasuki waktu pagi dengan semangat dan jiwa yang baik. Tetapi jika tidak demikian, pasti dia memasuki waktu pagi dengan jiwa yang jelek dan malas.\"",
+   "version": "v1.22.0"
+  },
+  "4177:text": {
+   "text": "Abu Musa -raḍiyallāhu 'anhu- meriwayatkan, Nabi ﷺ bersabda, \"Perumpamaan orang yang mengingat Tuhannya dengan orang yang tidak mengingat-Nya, seperti perbandingan orang hidup dengan orang mati.\"\nDalam redaksi Muslim disebutkan: \"Perumpamaan rumah yang di dalamnya ada zikir kepada Allah dan rumah yang di dalamnya tidak ada zikir kepada Allah, seperti perbandingan orang yang hidup dengan orang yang mati.\"",
+   "version": "v1.22.0"
+  },
+  "5485:hints:4": {
+   "text": "5- Zikir yang ditunjukkan oleh dalil memiliki waktu tertentu di malam hari, seperti membaca dua ayat terakhir dari surah Al-Baqarah yang mana waktunya malam hari setelah terbenam matahari.",
+   "version": "v1.22.0"
+  },
+  "5490:hints:2": {
+   "text": "3- Waktu yang paling utama untuk membaca zikir di waktu pagi adalah sejak terbit fajar hingga terbit matahari di awal siang, dan di waktu sore adalah setelah Asar hingga menjelang magrib. Apabila ia membacanya setelah itu, yaitu membacanya di pagi hari setelah waktu duha tinggi, masih bisa. Bila dibaca setelah Zuhur pun masih sah. Demikian juga bila dibaca setelah Magrib, masih bisa. Itu semuanya adalah waktu berzikir.",
+   "version": "v1.22.0"
+  },
+  "5503:hints:1": {
+   "text": "2- Seorang hamba harus semangat berdoa kepada Allah dengan doa ini karena merupakan lafaz istigfar yang paling agung (sayyidul-istigfār).",
+   "version": "v1.22.0"
+  },
+  "5508:hints:4": {
+   "text": "5- Bimbingan untuk membaca zikir-zikir yang jāmi', yaitu bacaan yang lafaznya sedikit tetapi diberikan keutamaan dan pahala yang besar.",
+   "version": "v1.22.0"
+  },
+  "6076:hints:1": {
+   "text": "2- Zikir ini tidak dibaca kecuali sebelum tidur malam karena redaksinya dalam riwayat Muslim pada riwayat Mu'āż dari Syu'bah adalah: \"Apabila kalian berdua telah bersiap-siap tidur malam ...\"",
+   "version": "v1.22.0"
+  },
+  "6076:hints:4": {
+   "text": "5- Ibnu Ḥajar Al-'Asqalāniy berkata, \"Orang yang merutinkannya tidak akan mengalami masalah dengan banyak pekerjaan dan tidak pula akan menyulitkannya walaupun ia mengalami kelelahan.\"",
+   "version": "v1.22.0"
+  },
+  "6082:hints:0": {
+   "text": "1- Anjuran membaca Surah Al-Ikhlāṣ dan Al-Mu'awwiżatān ketika pagi dan petang bahwa itu benteng dari segala keburukan.",
+   "version": "v1.22.0"
+  },
+  "6093:hints:0": {
+   "text": "1- Anjuran membaca zikir ini di pagi dan sore hari agar seseorang terjaga dengan izin Allah Ta'ala dari ditimpa keburukan secara tiba-tiba, keburukan musibah atau lainnya.",
+   "version": "v1.22.0"
+  },
+  "6167:hints:2": {
+   "text": "3- As-Sindi berkata, \"Doa beliau: 'Ya Allah, lindungilah aku dari azab-Mu', di dalamnya terkandung pelajaran agar orang yang berakal menjadikan tidur sebagai sarana untuk mengingat kematian dan kebangkitan setelahnya.\"",
+   "version": "v1.22.0"
+  },
+  "6260:text": {
+   "text": "Dari Abu Hurairah -raḍiyallāhu 'anhu-, dari Rasulullah -ṣallallāhu 'alahi wa sallam- bersabda, “Di antara kandungan Al-Qur`ān ada surah berjumlah 30 ayat yang dapat memberi syafaat bagi seseorang hingga dosanya diampuni”. Yaitu surah \"Tabārakallażi biyadihil-mulk\". Dalam riwayat Abu Daud; \"...akan memberikan syafaat...\"",
+   "version": "v1.22.0"
+  },
+  "6274:explanation:0": {
+   "text": "Nabi ﷺ mengabarkan bahwa orang yang membaca dua ayat terakhir dari Surah Al-Baqarah di malam hari maka Allah akan menjaganya dari keburukan dan hal-hal yang tidak disukai. Ada yang berpendapat maksudnya ialah mencukupkannya dari qiamulail. Ada juga yang berpendapat maksudnya adalah mencukupkannya dari semua wirid. Yang lain lagi berpendapat bahwa kedua ayat tersebut ialah kadar minimal bacaan Al-Qur`an pada qiamulail. Masih ada lagi pendapat lainnya, tetapi barangkali semua yang disebutkan benar dan dicakup oleh redaksi tersebut.",
+   "version": "v1.22.0"
+  },
+  "6274:hints:2": {
+   "text": "3- Waktu malam dimulai dengan tenggelam matahari dan berakhir dengan terbit fajar.",
+   "version": "v1.22.0"
+  },
+  "65060:hints:0": {
+   "text": "Anjuran membaca surah Al-Ikhlāṣ, Al-Falaq, dan An-Nās sebelum tidur, lalu meniup serta mengusap bagian tubuh yang terjangkau.",
+   "version": "v1.22.0"
+  }
+ }
+}

@@ -55,7 +55,8 @@ async function quiet(page: Page) {
 
 const CASES = [
   { lang: 'it', book: 'La fortezza del musulmano', shown: ['morning:3008', 'morning:5490'], none: ['evening:3008'], mq: { sit: 'travel', key: 'mq:travel-0' } },
-  { lang: 'fr', book: 'La Citadelle du musulman', shown: ['morning:5490'], none: ['morning:3008'], mq: { sit: 'sleep', key: 'mq:sleep-0' } },
+  // scope-1.3.2 item 2.4: fr morning:3008 now has binwahaf.com's meaning (e2e/hisn-fr-ur-r132.spec.ts checks it)
+  { lang: 'fr', book: 'La Citadelle du musulman', shown: ['morning:5490'], none: [], mq: { sit: 'sleep', key: 'mq:sleep-0' } },
 ] as const
 
 for (const c of CASES)

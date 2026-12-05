@@ -28,7 +28,7 @@ import { isLang, langMeta, STRINGS } from '../i18n'
 import { dailyAyah } from '../v2/home/daily-ayah'
 import { hijriDisc } from '../v2/home/hijri-disc'
 import { fill, gregorianText, num, timeOf } from '../v2/daily/format'
-import { cityName, nearestCity } from '../v2/daily/place'
+import { placeNameIn } from '../v2/daily/place'
 import { totalOffset } from '../daily/hijri'
 import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs, prayerOptions } from '../v2/daily/store'
 import { TODAY } from '../v2/daily/strings-today'
@@ -167,10 +167,9 @@ function settings(): { lang: Lang; content: string } {
   }
 }
 
+/** The place's name in the interface language (1.3.2 item 2.3: a city picked in another language is named again). */
 async function placeName(place: Place, lang: Lang): Promise<string> {
-  if (place.source === 'city' && place.name) return place.name
-  const near = await nearestCity(place, lang).catch(() => null)
-  return near ? cityName(near, lang) : ''
+  return (await placeNameIn(place, lang).catch(() => place.name ?? null)) ?? ''
 }
 
 /** The hadith of each day from the server's own rule; null for every day when it cannot be reached. Asked once per

@@ -1734,7 +1734,8 @@
   "situations.graves.name": "መቃብሮችን መጎብኘት",
   "situations.graves.stages.0.items.0.intro": "መቃብሮችን ሲጎበኙ ይበሉ፦",
   "situations.marriage.name": "በትዳር እንኳን ደስ ያለህ ማለት",
-  "situations.marriage.stages.0.items.0.intro": "ላገባ ሰው ይበሉ፦"
+  "situations.marriage.stages.0.items.0.intro": "ላገባ ሰው ይበሉ፦",
+  "situations.sleep.stages.0.items.11.intro": "በቀኝ ጎንዎ ተጋድመው፣ ከዚያም ይበሉ፦"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "በሐዲሡ ቃላት",
@@ -2009,7 +2010,31 @@
   "hisnLabel": "የዚክሩ ትርጉም",
   "hisnBook": "ሒስኑል ሙስሊም",
   "humanTr": "በሰዎች የተተረጎመ",
-  "noApprovedTr": "የዚህ ዚክር በቋንቋዎ የጸደቀ ትርጉም ገና የለም"
+  "noApprovedTr": "የዚህ ዚክር በቋንቋዎ የጸደቀ ትርጉም ገና የለም",
+  "cat.night": "የሌሊት አዝካር"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "ትሩፋቱ",
+  "virtueNone": "ለእርሱ የተረጋገጠ ልዩ ትሩፋት የለም፤ በአጠቃላይ አላህን የማውሳት ትሩፋት፦",
+  "virtueOther": "ከሌላ ሐዲሥ፦",
+  "virtueCount": "ብዛት፦ {times}",
+  "virtueWhen": "ጊዜ፦ {when}",
+  "explainLabel": "የኢንሳይክሎፒዲያው ማብራሪያ",
+  "explainInLang": "በኢንሳይክሎፒዲያው በቋንቋዎ ያለው ማብራሪያ",
+  "timesLabel": "መቼ ይባላሉ",
+  "timesDiffer": "ስለ ጊዜያቸው ዑለማዎች ከአንድ በላይ አቋም አላቸው፤ እነዚህ ቃሎቻቸው ከምንጮቻቸው ጋር ናቸው፦",
+  "timesBinbaz": "ኢብኑ ባዝ፣ {series}፣ ፈትዋ {n}",
+  "timesHde": "ኢንሳይክሎፒዲያው፣ የሐዲሥ {n} ማብራሪያ",
+  "noApprovedText": "የዚህ ጽሑፍ በቋንቋዎ የጸደቀ ትርጉም ገና የለም",
+  "timeName.morning": "ጠዋት",
+  "timeName.evening": "ማታ",
+  "timeName.night": "ሌሊት",
+  "binbazSeries.noor": "ኑሩን ዐለ ድ-ደርብ",
+  "binbazSeries.duroos": "የትምህርቶቹ ፈትዋዎች",
+  "timeName.sleep": "በመኝታ ጊዜ",
+  "timeName.waking": "ሲነቁ",
+  "timesUthaymeen": "ኢብኑ ዑሠይሚን፣ ፈትዋ {n}",
+  "versionLabel": "እትም {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",
@@ -3327,6 +3352,21 @@
   "bothNote": "ለእያንዳንዱ ጊዜ አንድ ማንቂያ: ከሶላት ሰዓት ማስታወሻ ከግማሽ ሰዓት ባነሰ የሚርቅ ሰዓትዎ ለዚያ ማስታወሻ ይተዋል።",
   "keepBoth": "ሁለቱም ይቆዩ",
   "timesNote": "ከነሱ በአንዱ ላይ «ተጠናቋል» ከጫኑ የዚያ ቀን ቀሪዎቹ አይመጡም።",
+  "addReminder": "ማስታወሻ ጨምር",
+  "newReminder": "አዲስ ማስታወሻ",
+  "remindWhat": "ምን ማስታወስ ይፈልጋሉ?",
+  "remindWhatHint": "አንድ ግብ፣ ወይም ማስታወስ የሚፈልጉት ማንኛውም ነገር።",
+  "saveAndRemind": "አስቀምጥና ማስታወሻ ጨምር",
+  "pageHint": "ማንኛውንም ግብ ወይም ሌላ ነገር ለራስዎ ያስታውሱ፦ ሰዓቱን፣ ቀኖቹን፣ ለምን ያህል ጊዜ፣ በደወል ወይም በማሳወቂያ።",
+  "spanUntil": "እስከ አንድ ቀን",
+  "spanCount": "የተወሰነ ጊዜ",
+  "unitDays": "ቀናት",
+  "unitWeeks": "ሳምንታት",
+  "weeksCount": "የሳምንታት ብዛት",
+  "until": "እስከ {d}",
+  "note": "ዝርዝር",
+  "noteHint": "በማሳወቂያው ከስሙ በታች፣ በደወሉ ደግሞ ከስሙ በኋላ ይታያል።",
+  "homeLine": "በመረጡት ሰዓት ማስታወሻዎች፣ ለማንኛውም ግብ ወይም ነገር",
   "summary": "{t}፣ {r}",
   "privacy": "ማስታወሻዎች በስልክዎ ላይ ብቻ ይዘጋጃሉ፤ ስለእነሱ ምንም ነገር ወደ እኛ አይደርስም።"
  },
@@ -3358,5 +3398,15 @@
   "13": "ለወላጆች መልካም መዋል ብይኑ ምንድን ነው?",
   "14": "ለይለቱል ቀድር ምንድን ነው?",
   "15": "አላህ ሁሉንም ኃጢአት ይምራልን?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "የወሩ የሶላት ሰዓታት",
+  "prev": "ያለፈው ወር",
+  "next": "የሚቀጥለው ወር",
+  "thisMonth": "ይህ ወር",
+  "colDate": "ቀን",
+  "colHijri": "ሂጅሪ",
+  "share": "ሰንጠረዡን አጋራ",
+  "shareTitle": "የሶላት ሰዓታት — {m}"
  }
 }

@@ -83,6 +83,7 @@
    "web/src/v2/cards/strings.ts#CARDS/tadhhib",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/versionLabel",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
@@ -1856,7 +1857,8 @@
   "situations.graves.name": "Gräberbesuch",
   "situations.graves.stages.0.items.0.intro": "Wenn Sie die Gräber besuchen, sagen Sie:",
   "situations.marriage.name": "Glückwunsch zur Heirat",
-  "situations.marriage.stages.0.items.0.intro": "Zu jemandem, der geheiratet hat, sagen Sie:"
+  "situations.marriage.stages.0.items.0.intro": "Zu jemandem, der geheiratet hat, sagen Sie:",
+  "situations.sleep.stages.0.items.11.intro": "Legen Sie sich auf die rechte Seite, dann sagen Sie:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Im Wortlaut des Hadith",
@@ -2131,7 +2133,31 @@
   "hisnLabel": "Bedeutung des Dhikr",
   "hisnBook": "Die Festung des Muslims",
   "humanTr": "Von Menschen übersetzt",
-  "noApprovedTr": "Für dieses Dhikr gibt es noch keine anerkannte Übersetzung in Ihrer Sprache"
+  "noApprovedTr": "Für dieses Dhikr gibt es noch keine anerkannte Übersetzung in Ihrer Sprache",
+  "cat.night": "Adhkar der Nacht"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Seine Vorzüglichkeit",
+  "virtueNone": "Für ihn ist keine besondere Vorzüglichkeit belegt; die Vorzüglichkeit des Gedenkens Allahs allgemein:",
+  "virtueOther": "Aus einem anderen Hadith:",
+  "virtueCount": "Anzahl: {times}",
+  "virtueWhen": "Zeit: {when}",
+  "explainLabel": "Erläuterung der Enzyklopädie",
+  "explainInLang": "Seine Erläuterung in Ihrer Sprache in der Enzyklopädie",
+  "timesLabel": "Wann man sie spricht",
+  "timesDiffer": "Zu ihrer Zeit haben die Gelehrten mehr als eine Ansicht; hier ihre Worte mit ihren Belegen:",
+  "timesBinbaz": "Ibn Baz, {series}, Fatwa {n}",
+  "timesHde": "Die Enzyklopädie, Erläuterung des Hadith {n}",
+  "noApprovedText": "Für diesen Text gibt es noch keine anerkannte Übersetzung in Ihrer Sprache",
+  "timeName.morning": "Morgen",
+  "timeName.evening": "Abend",
+  "timeName.night": "Nacht",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatwas aus den Unterrichtsstunden",
+  "timeName.sleep": "Vor dem Schlafen",
+  "timeName.waking": "Beim Aufwachen",
+  "timesUthaymeen": "Ibn Uthaimin, Fatwa {n}",
+  "versionLabel": "Version {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Prüfen Sie Ihr Verständnis",
@@ -3449,6 +3475,21 @@
   "bothNote": "Eine Benachrichtigung je Moment: Eine Ihrer Uhrzeiten, die weniger als eine halbe Stunde von der Erinnerung zur Gebetszeit entfernt ist, übernimmt diese Erinnerung.",
   "keepBoth": "Beide behalten",
   "timesNote": "Tippen Sie bei einer davon auf „Erledigt“, bleibt der Rest des Tages still.",
+  "addReminder": "Erinnerung hinzufügen",
+  "newReminder": "Eine neue Erinnerung",
+  "remindWhat": "Woran möchten Sie erinnert werden?",
+  "remindWhatHint": "Ein Ziel oder alles, woran Sie denken möchten.",
+  "saveAndRemind": "Speichern und Erinnerung hinzufügen",
+  "pageHint": "Erinnern Sie sich an jedes Ziel oder an alles andere: Uhrzeit, Tage, Dauer, als Wecker oder als Mitteilung.",
+  "spanUntil": "Bis zu einem Datum",
+  "spanCount": "Ein fester Zeitraum",
+  "unitDays": "Tage",
+  "unitWeeks": "Wochen",
+  "weeksCount": "Anzahl der Wochen",
+  "until": "bis {d}",
+  "note": "Einzelheiten",
+  "noteHint": "Erscheinen in der Mitteilung unter ihrem Namen und im Wecker nach seinem Namen.",
+  "homeLine": "Erinnerungen zu Zeiten Ihrer Wahl, für jedes Ziel oder alles andere",
   "summary": "{t}, {r}",
   "privacy": "Erinnerungen werden nur auf Ihrem Handy eingestellt, und nichts davon erreicht uns."
  },
@@ -3480,5 +3521,15 @@
   "13": "Was ist das Urteil über die Güte zu den Eltern?",
   "14": "Was ist Laylat al-Qadr?",
   "15": "Vergibt Allah alle Sünden?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Gebetszeiten des Monats",
+  "prev": "Vorheriger Monat",
+  "next": "Nächster Monat",
+  "thisMonth": "Dieser Monat",
+  "colDate": "Datum",
+  "colHijri": "Hidschri",
+  "share": "Zeitplan teilen",
+  "shareTitle": "Gebetszeiten — {m}"
  }
 }

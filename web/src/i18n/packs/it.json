@@ -103,6 +103,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
@@ -1889,7 +1890,8 @@
   "situations.graves.name": "Visitare le tombe",
   "situations.graves.stages.0.items.0.intro": "Quando visiti le tombe, di’:",
   "situations.marriage.name": "Congratularsi per un matrimonio",
-  "situations.marriage.stages.0.items.0.intro": "A chi si è sposato, di’:"
+  "situations.marriage.stages.0.items.0.intro": "A chi si è sposato, di’:",
+  "situations.sleep.stages.0.items.11.intro": "Sdraiati sul fianco destro, poi di’:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Con le parole dell’hadith",
@@ -2167,7 +2169,31 @@
   "hisnLabel": "Significato del dhikr",
   "hisnBook": "La fortezza del musulmano",
   "humanTr": "Tradotto da persone",
-  "noApprovedTr": "Non c’è ancora una traduzione riconosciuta di questo dhikr nella tua lingua"
+  "noApprovedTr": "Non c’è ancora una traduzione riconosciuta di questo dhikr nella tua lingua",
+  "cat.night": "Adhkar della notte"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Il suo merito",
+  "virtueNone": "Non è attestato per esso un merito particolare; il merito del ricordo di Allah in generale:",
+  "virtueOther": "Da un altro hadith:",
+  "virtueCount": "Numero: {times}",
+  "virtueWhen": "Momento: {when}",
+  "explainLabel": "Spiegazione dell’enciclopedia",
+  "explainInLang": "La sua spiegazione nella tua lingua nell’enciclopedia",
+  "timesLabel": "Quando dirli",
+  "timesDiffer": "I sapienti hanno più di un parere sul loro momento; ecco le loro parole con i riferimenti:",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
+  "timesHde": "L’enciclopedia, spiegazione dell’hadith {n}",
+  "noApprovedText": "Non c’è ancora una traduzione riconosciuta di questo testo nella tua lingua",
+  "timeName.morning": "Mattino",
+  "timeName.evening": "Sera",
+  "timeName.night": "Notte",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatwa delle lezioni",
+  "timeName.sleep": "Prima di dormire",
+  "timeName.waking": "Al risveglio",
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}",
+  "versionLabel": "Versione {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifica la tua comprensione",
@@ -3489,6 +3515,21 @@
   "bothNote": "Un solo avviso per momento: un tuo orario a meno di mezz’ora dal promemoria legato agli orari della preghiera è lasciato a quel promemoria.",
   "keepBoth": "Tieni entrambi",
   "timesNote": "Se premi «Fatto» su uno di essi, il resto della giornata resta in silenzio.",
+  "addReminder": "Aggiungi un promemoria",
+  "newReminder": "Un nuovo promemoria",
+  "remindWhat": "Che cosa vorresti ricordare?",
+  "remindWhatHint": "Un obiettivo, o qualsiasi cosa tu voglia ricordare.",
+  "saveAndRemind": "Salva e aggiungi un promemoria",
+  "pageHint": "Ricordati di qualsiasi obiettivo o di qualunque altra cosa: l’ora, i giorni, per quanto tempo, come sveglia o come notifica.",
+  "spanUntil": "Fino a una data",
+  "spanCount": "Un periodo stabilito",
+  "unitDays": "Giorni",
+  "unitWeeks": "Settimane",
+  "weeksCount": "Numero di settimane",
+  "until": "fino al {d}",
+  "note": "Dettagli",
+  "noteHint": "Compaiono nella notifica sotto il suo nome, e nella sveglia dopo il suo nome.",
+  "homeLine": "Promemoria agli orari che scegli, per qualsiasi obiettivo o qualunque cosa",
   "summary": "{t}, {r}",
   "privacy": "I promemoria sono impostati solo sul tuo telefono, e nulla di loro ci arriva."
  },
@@ -3520,5 +3561,15 @@
   "13": "Qual è il giudizio sulla bontà verso i genitori?",
   "14": "Che cos’è Laylat al-Qadr?",
   "15": "Allah perdona tutti i peccati?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Orari della preghiera del mese",
+  "prev": "Mese precedente",
+  "next": "Mese successivo",
+  "thisMonth": "Questo mese",
+  "colDate": "Data",
+  "colHijri": "Egira",
+  "share": "Condividi gli orari",
+  "shareTitle": "Orari della preghiera — {m}"
  }
 }

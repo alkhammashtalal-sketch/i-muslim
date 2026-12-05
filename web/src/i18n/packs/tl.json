@@ -1834,7 +1834,8 @@
   "situations.graves.name": "Pagdalaw sa mga libingan",
   "situations.graves.stages.0.items.0.intro": "Kapag dumalaw ka sa mga libingan, sabihin:",
   "situations.marriage.name": "Pagbati sa kasal",
-  "situations.marriage.stages.0.items.0.intro": "Sa taong ikinasal, sabihin:"
+  "situations.marriage.stages.0.items.0.intro": "Sa taong ikinasal, sabihin:",
+  "situations.sleep.stages.0.items.11.intro": "Humiga sa kanang tagiliran, saka sabihin:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Sa mga salita ng ḥadīth",
@@ -2109,7 +2110,31 @@
   "hisnLabel": "Kahulugan ng dhikr",
   "hisnBook": "Hisnul Muslim",
   "humanTr": "Isinalin ng mga tao",
-  "noApprovedTr": "Wala pang kinikilalang salin ng dhikr na ito sa iyong wika"
+  "noApprovedTr": "Wala pang kinikilalang salin ng dhikr na ito sa iyong wika",
+  "cat.night": "Adhkār sa gabi"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Ang kainaman nito",
+  "virtueNone": "Walang napagtibay na natatanging kainaman nito; ang kainaman ng pag-alaala kay Allāh sa pangkalahatan:",
+  "virtueOther": "Mula sa ibang ḥadīth:",
+  "virtueCount": "Bilang: {times}",
+  "virtueWhen": "Oras: {when}",
+  "explainLabel": "Paliwanag ng ensiklopedya",
+  "explainInLang": "Ang paliwanag nito sa iyong wika sa ensiklopedya",
+  "timesLabel": "Kailan sinasabi",
+  "timesDiffer": "May higit sa isang pananaw ang mga maalam tungkol sa oras nito; narito ang kanilang mga salita at sanggunian:",
+  "timesBinbaz": "Ibnu Baz, {series}, fatwa {n}",
+  "timesHde": "Ang ensiklopedya, paliwanag sa ḥadīth {n}",
+  "noApprovedText": "Wala pang kinikilalang salin ng tekstong ito sa iyong wika",
+  "timeName.morning": "Umaga",
+  "timeName.evening": "Hapon",
+  "timeName.night": "Gabi",
+  "binbazSeries.noor": "Nūr ‘ala ad-Darb",
+  "binbazSeries.duroos": "Mga fatwa sa mga aralin",
+  "timeName.sleep": "Bago matulog",
+  "timeName.waking": "Paggising",
+  "timesUthaymeen": "Ibnu ‘Uthaymīn, fatwa {n}",
+  "versionLabel": "Bersiyon {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Suriin ang pag-unawa mo",
@@ -3427,6 +3452,21 @@
   "bothNote": "Isang alerto sa bawat sandali: ang oras mo na wala pang kalahating oras mula sa paalala sa oras ng ṣalāh ay iniiwan sa paalalang iyon.",
   "keepBoth": "Panatilihin ang pareho",
   "timesNote": "Kapag pinindot mo ang «Tapos na» sa isa sa mga ito, hindi na darating ang iba sa araw na iyon.",
+  "addReminder": "Magdagdag ng paalala",
+  "newReminder": "Bagong paalala",
+  "remindWhat": "Ano ang gusto mong matandaan?",
+  "remindWhatHint": "Isang layunin, o anumang bagay na gusto mong matandaan.",
+  "saveAndRemind": "I-save at magdagdag ng paalala",
+  "pageHint": "Paalalahanan ang sarili sa anumang layunin o iba pang bagay: ang oras, ang mga araw, gaano katagal, bilang alarma o abiso.",
+  "spanUntil": "Hanggang sa isang petsa",
+  "spanCount": "Takdang panahon",
+  "unitDays": "Araw",
+  "unitWeeks": "Linggo",
+  "weeksCount": "Bilang ng linggo",
+  "until": "hanggang {d}",
+  "note": "Mga detalye",
+  "noteHint": "Lumalabas sa abiso sa ilalim ng pangalan nito, at sa alarma pagkatapos ng pangalan nito.",
+  "homeLine": "Mga paalala sa oras na pipiliin mo, para sa anumang layunin o anumang bagay",
   "summary": "{t}, {r}",
   "privacy": "Sa telepono mo lang itinatakda ang mga paalala, at walang anuman tungkol dito ang nakararating sa amin."
  },
@@ -3458,5 +3498,15 @@
   "13": "Ano ang patakaran sa pagmamabuti sa mga magulang?",
   "14": "Ano ang Laylat al-Qadr?",
   "15": "Pinatatawad ba ni Allāh ang lahat ng kasalanan?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Mga oras ng ṣalāh sa buwan",
+  "prev": "Nakaraang buwan",
+  "next": "Susunod na buwan",
+  "thisMonth": "Ngayong buwan",
+  "colDate": "Petsa",
+  "colHijri": "Petsang Hijri",
+  "share": "Ibahagi ang talaorasan",
+  "shareTitle": "Mga oras ng ṣalāh — {m}"
  }
 }

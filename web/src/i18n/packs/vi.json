@@ -82,6 +82,8 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesUthaymeen",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
@@ -1844,7 +1846,8 @@
   "situations.graves.name": "Viếng mộ",
   "situations.graves.stages.0.items.0.intro": "Khi viếng mộ, hãy nói:",
   "situations.marriage.name": "Chúc mừng hôn nhân",
-  "situations.marriage.stages.0.items.0.intro": "Với người vừa kết hôn, hãy nói:"
+  "situations.marriage.stages.0.items.0.intro": "Với người vừa kết hôn, hãy nói:",
+  "situations.sleep.stages.0.items.11.intro": "Nằm nghiêng bên phải, rồi nói:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Theo lời của Hadith",
@@ -2116,7 +2119,31 @@
   "hisnLabel": "Ý nghĩa của lời tụng niệm",
   "hisnBook": "Hisnul Muslim",
   "humanTr": "Do con người dịch",
-  "noApprovedTr": "Zikr này chưa có bản dịch được công nhận bằng ngôn ngữ của bạn"
+  "noApprovedTr": "Zikr này chưa có bản dịch được công nhận bằng ngôn ngữ của bạn",
+  "cat.night": "Azkar ban đêm"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Ân phúc của nó",
+  "virtueNone": "Không có ân phúc riêng nào được xác lập cho nó; ân phúc của việc tụng niệm Allah nói chung:",
+  "virtueOther": "Từ một Hadith khác:",
+  "virtueCount": "Số lần: {times}",
+  "virtueWhen": "Thời gian: {when}",
+  "explainLabel": "Lời giải thích của bách khoa toàn thư",
+  "explainInLang": "Lời giải thích bằng ngôn ngữ của bạn trong bách khoa toàn thư",
+  "timesLabel": "Khi nào đọc",
+  "timesDiffer": "Các học giả có hơn một quan điểm về thời gian của chúng; đây là lời của họ kèm nguồn dẫn:",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
+  "timesHde": "Bách khoa toàn thư, giải thích Hadith {n}",
+  "noApprovedText": "Văn bản này chưa có bản dịch được công nhận bằng ngôn ngữ của bạn",
+  "timeName.morning": "Buổi sáng",
+  "timeName.evening": "Buổi chiều",
+  "timeName.night": "Ban đêm",
+  "binbazSeries.noor": "Nur ‘ala ad-Darb",
+  "binbazSeries.duroos": "Các fatwa trong bài giảng",
+  "timeName.sleep": "Trước khi ngủ",
+  "timeName.waking": "Khi thức dậy",
+  "timesUthaymeen": "Ibn Uthaymeen, fatwa {n}",
+  "versionLabel": "Phiên bản {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Kiểm tra sự hiểu biết của bạn",
@@ -3430,6 +3457,21 @@
   "bothNote": "Mỗi thời điểm một thông báo: giờ của bạn cách lời nhắc theo giờ Salah chưa đến nửa tiếng sẽ để lời nhắc đó lo.",
   "keepBoth": "Giữ cả hai",
   "timesNote": "Nếu bạn nhấn «Đã xong» ở một trong số đó, phần còn lại của ngày hôm đó sẽ không đến.",
+  "addReminder": "Thêm nhắc nhở",
+  "newReminder": "Nhắc nhở mới",
+  "remindWhat": "Bạn muốn ghi nhớ điều gì?",
+  "remindWhatHint": "Một mục tiêu, hoặc bất cứ điều gì bạn muốn ghi nhớ.",
+  "saveAndRemind": "Lưu và thêm nhắc nhở",
+  "pageHint": "Tự nhắc mình về bất kỳ mục tiêu hay việc gì: giờ, ngày, trong bao lâu, bằng báo thức hoặc thông báo.",
+  "spanUntil": "Đến một ngày",
+  "spanCount": "Một khoảng thời gian",
+  "unitDays": "Ngày",
+  "unitWeeks": "Tuần",
+  "weeksCount": "Số tuần",
+  "until": "đến {d}",
+  "note": "Chi tiết",
+  "noteHint": "Hiện trong thông báo dưới tên của nó, và trong báo thức sau tên của nó.",
+  "homeLine": "Nhắc nhở vào giờ bạn chọn, cho bất kỳ mục tiêu hay việc gì",
   "summary": "{t}, {r}",
   "privacy": "Lời nhắc chỉ được đặt trên điện thoại của bạn, và không có gì về chúng đến với chúng tôi."
  },
@@ -3461,5 +3503,15 @@
   "13": "Giáo luật về hiếu thảo với cha mẹ là gì?",
   "14": "Laylatul Qadr là gì?",
   "15": "Allah có tha thứ mọi tội lỗi không?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Giờ lễ nguyện Salah trong tháng",
+  "prev": "Tháng trước",
+  "next": "Tháng sau",
+  "thisMonth": "Tháng này",
+  "colDate": "Ngày",
+  "colHijri": "Lịch Hijri",
+  "share": "Chia sẻ lịch giờ",
+  "shareTitle": "Giờ lễ nguyện Salah — {m}"
  }
 }

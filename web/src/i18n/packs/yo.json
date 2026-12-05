@@ -72,6 +72,8 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesUthaymeen",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/yearTitle",
@@ -98,6 +100,9 @@
    "web/src/v2/daily/strings-tools.ts#TOOLS/tasbihUnit",
    "web/src/v2/hadith/strings-understand.ts#UNDERSTAND/prevLabel",
    "web/src/v2/hadith/strings.ts#HADITH/dorarName",
+   "web/src/v2/home/builder/strings.ts#BUILDER_TEXT/names.mihrab-iwan",
+   "web/src/v2/home/mihrab/strings.ts#LOOKS_TEXT/archIwan",
+   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
    "web/src/v2/home/sky/weather-credit.ts#CREDIT_TEXT/name",
    "web/src/v2/home/strings.ts#HOME/cardLabel",
    "web/src/v2/home/strings.ts#HOME/occ.names.ramadan",
@@ -116,10 +121,7 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
    "web/src/v2/wird/strings.ts#WIRD/bukhariN",
-   "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT/qiblaDeg",
-   "web/src/v2/home/mihrab/strings.ts#LOOKS_TEXT/archIwan",
-   "web/src/v2/home/builder/strings.ts#BUILDER_TEXT/names.mihrab-iwan"
+   "web/src/verify/strings.ts#VERIFY/ours"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1820,7 +1822,8 @@
   "situations.graves.name": "Bibẹ saare wo",
   "situations.graves.stages.0.items.0.intro": "Nigba ti ẹ ba bẹ awọn saare wo, ẹ sọ pe:",
   "situations.marriage.name": "Ikini ku oriire igbeyawo",
-  "situations.marriage.stages.0.items.0.intro": "Fun ẹni ti o ṣe igbeyawo, ẹ sọ pe:"
+  "situations.marriage.stages.0.items.0.intro": "Fun ẹni ti o ṣe igbeyawo, ẹ sọ pe:",
+  "situations.sleep.stages.0.items.11.intro": "Ẹ dubulẹ si ẹgbẹ ọtun yin, lẹyin naa ẹ sọ pe:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Ni awọn ọrọ hadiisi naa",
@@ -2092,7 +2095,31 @@
   "hisnLabel": "Ìtumọ̀ àdúà náà",
   "hisnBook": "Hisnul Muslim",
   "humanTr": "Ìtumọ̀ ènìyàn",
-  "noApprovedTr": "Kò tíì sí ìtumọ̀ tí a fọwọ́ sí fún ìrántí yìí ní èdè rẹ"
+  "noApprovedTr": "Kò tíì sí ìtumọ̀ tí a fọwọ́ sí fún ìrántí yìí ní èdè rẹ",
+  "cat.night": "Awọn iranti oru"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Ọla rẹ",
+  "virtueNone": "Kò sí ọla pàtàkì kan tí ó fìdí múlẹ̀ fún un; ọla ìrántí Allāhu ní gbogbogbò:",
+  "virtueOther": "Láti inú hadiisi mìíràn:",
+  "virtueCount": "Iye: {times}",
+  "virtueWhen": "Àsìkò: {when}",
+  "explainLabel": "Àlàyé iwe-imọ naa",
+  "explainInLang": "Àlàyé rẹ̀ ní èdè rẹ nínú iwe-imọ naa",
+  "timesLabel": "Ìgbà wo ni a ń sọ wọ́n",
+  "timesDiffer": "Àwọn onímọ̀ ní ju èrò kan lọ nípa àsìkò wọn; ìwọ̀nyí ni ọ̀rọ̀ wọn pẹ̀lú orísun wọn:",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
+  "timesHde": "Iwe-imọ naa, àlàyé hadiisi {n}",
+  "noApprovedText": "Kò tíì sí ìtumọ̀ tí a fọwọ́ sí fún ọ̀rọ̀ yìí ní èdè rẹ",
+  "timeName.morning": "Àárọ̀",
+  "timeName.evening": "Ìrọ̀lẹ́",
+  "timeName.night": "Òru",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Àwọn fatwa nínú ẹ̀kọ́",
+  "timeName.sleep": "Nígbà tí a bá fẹ́ sùn",
+  "timeName.waking": "Nígbà tí a bá jí",
+  "timesUthaymeen": "Ibn Uthaymeen, fatwa {n}",
+  "versionLabel": "Ẹ̀dà {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Ṣayẹwo oye yin",
@@ -3406,6 +3433,21 @@
   "bothNote": "Ìkìlọ̀ kan fún àkókò kọ̀ọ̀kan: àkókò rẹ tí kò tó ààbọ̀ wákàtí sí ìrántí àkókò ìrun ni a fi sílẹ̀ fún ìrántí náà.",
   "keepBoth": "Jẹ́ kí méjèèjì dúró",
   "timesNote": "Tí o bá tẹ «Ó ti parí» lórí ọ̀kan nínú wọn, àwọn tó kù ní ọjọ́ náà kò ní dé.",
+  "addReminder": "Ṣàfikún ìrántí",
+  "newReminder": "Ìrántí tuntun",
+  "remindWhat": "Kí ni o fẹ́ rántí?",
+  "remindWhatHint": "Àfojúsùn kan, tàbí ohunkóhun tí o fẹ́ rántí.",
+  "saveAndRemind": "Fipamọ́ kí o sì ṣàfikún ìrántí",
+  "pageHint": "Rán ara rẹ létí àfojúsùn èyíkéyìí tàbí ohun mìíràn: àkókò, àwọn ọjọ́, bí ó ṣe pẹ́ tó, gẹ́gẹ́ bí aago ìjí tàbí ìfitónilétí.",
+  "spanUntil": "Títí di ọjọ́ kan",
+  "spanCount": "Àkókò kan pàtó",
+  "unitDays": "Ọjọ́",
+  "unitWeeks": "Ọ̀sẹ̀",
+  "weeksCount": "Iye ọ̀sẹ̀",
+  "until": "títí di {d}",
+  "note": "Àlàyé",
+  "noteHint": "Ó ń hàn nínú ìfitónilétí lábẹ́ orúkọ rẹ̀, àti nínú aago ìjí lẹ́yìn orúkọ rẹ̀.",
+  "homeLine": "Ìrántí ní àkókò tí o yàn, fún àfojúsùn èyíkéyìí tàbí ohunkóhun",
   "summary": "{t}, {r}",
   "privacy": "Orí fóònù rẹ nìkan ni a ti ń ṣètò àwọn ìrántí, kò sì sí nǹkan kan nípa wọn tó ń dé ọ̀dọ̀ wa."
  },
@@ -3437,5 +3479,15 @@
   "13": "Kini idajọ ṣiṣe daradara si awọn obi?",
   "14": "Kini Laylatul Qadr?",
   "15": "Ṣe Allah maa n ṣe aforijin gbogbo ẹṣẹ?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Awọn akoko irun oṣù",
+  "prev": "Oṣù tó kọjá",
+  "next": "Oṣù tó ń bọ̀",
+  "thisMonth": "Oṣù yìí",
+  "colDate": "Ọjọ́",
+  "colHijri": "Hijra",
+  "share": "Pín àtẹ àkókò",
+  "shareTitle": "Awọn akoko irun — {m}"
  }
 }

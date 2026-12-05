@@ -44,10 +44,15 @@ export function moveAdhkar(order: string[], id: string, step: -1 | 1): string[] 
   return out
 }
 
-/** Every category in order: the reader's chosen ones first as set, then the grid's seven, then the rest as the table has them. */
+/** Add-on 0072-add279 §2: the three lists of the adhkar page (adhkar-model.ts PARTS), the widget's first sections. */
+export const LIST_SECTIONS = ['morning', 'evening', 'night'] as const
+
+/** Every category in order: the reader's chosen ones first as set, then the grid's seven, then the rest as the table
+ *  has them. The three lists (add279) come first while the order set before them does not name them. */
 export function adhkarOrder(all: string[], chosen: string[]): string[] {
   const known = new Set(all)
   const out: string[] = []
-  for (const id of [...chosen, ...MAWAQIF_WIDGET, ...all]) if (known.has(id) && !out.includes(id)) out.push(id)
+  const lists = LIST_SECTIONS.some((x) => chosen.includes(x)) ? [] : LIST_SECTIONS
+  for (const id of [...lists, ...chosen, ...MAWAQIF_WIDGET, ...all]) if (known.has(id) && !out.includes(id)) out.push(id)
   return out
 }

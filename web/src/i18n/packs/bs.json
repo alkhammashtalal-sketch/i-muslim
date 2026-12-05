@@ -1776,7 +1776,8 @@
   "situations.graves.name": "Posjeta mezarima",
   "situations.graves.stages.0.items.0.intro": "Kada posjetite mezare, recite:",
   "situations.marriage.name": "Čestitka za brak",
-  "situations.marriage.stages.0.items.0.intro": "Onome ko se oženio, recite:"
+  "situations.marriage.stages.0.items.0.intro": "Onome ko se oženio, recite:",
+  "situations.sleep.stages.0.items.11.intro": "Legnite na desnu stranu, zatim recite:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Riječima hadisa",
@@ -2054,7 +2055,31 @@
   "hisnLabel": "Značenje zikra",
   "hisnBook": "Hisnul-muslim",
   "humanTr": "Preveli ljudi",
-  "noApprovedTr": "Ovaj zikr još nema priznat prijevod na vašem jeziku"
+  "noApprovedTr": "Ovaj zikr još nema priznat prijevod na vašem jeziku",
+  "cat.night": "Noćni zikrovi"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Njegova vrijednost",
+  "virtueNone": "Za njega nije potvrđena posebna vrijednost; vrijednost spominjanja Allaha općenito:",
+  "virtueOther": "Iz drugog hadisa:",
+  "virtueCount": "Broj: {times}",
+  "virtueWhen": "Vrijeme: {when}",
+  "explainLabel": "Objašnjenje enciklopedije",
+  "explainInLang": "Njegovo objašnjenje na vašem jeziku u enciklopediji",
+  "timesLabel": "Kada se izgovaraju",
+  "timesDiffer": "O njihovom vremenu učenjaci imaju više od jednog mišljenja; ovo su njihove riječi s izvorima:",
+  "timesBinbaz": "Ibn Baz, {series}, fetva {n}",
+  "timesHde": "Enciklopedija, objašnjenje hadisa {n}",
+  "noApprovedText": "Ovaj tekst još nema priznat prijevod na vašem jeziku",
+  "timeName.morning": "Jutro",
+  "timeName.evening": "Večer",
+  "timeName.night": "Noć",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fetve s predavanja",
+  "timeName.sleep": "Pred spavanje",
+  "timeName.waking": "Pri buđenju",
+  "timesUthaymeen": "Ibn Usejmin, fetva {n}",
+  "versionLabel": "Verzija {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",
@@ -3376,6 +3401,21 @@
   "bothNote": "Jedno upozorenje za svaki trenutak: vaše vrijeme koje je manje od pola sata od podsjetnika vezanog za namaz prepušta se tom podsjetniku.",
   "keepBoth": "Zadrži oboje",
   "timesNote": "Ako na jednom od njih pritisnete «Gotovo», ostali tog dana ne dolaze.",
+  "addReminder": "Dodaj podsjetnik",
+  "newReminder": "Novi podsjetnik",
+  "remindWhat": "Šta želite zapamtiti?",
+  "remindWhatHint": "Cilj, ili bilo šta što želite zapamtiti.",
+  "saveAndRemind": "Sačuvaj i dodaj podsjetnik",
+  "pageHint": "Podsjetite se na bilo koji cilj ili bilo šta drugo: vrijeme, dane, koliko dugo, kao budilicu ili obavještenje.",
+  "spanUntil": "Do datuma",
+  "spanCount": "Određeni period",
+  "unitDays": "Dani",
+  "unitWeeks": "Sedmice",
+  "weeksCount": "Broj sedmica",
+  "until": "do {d}",
+  "note": "Detalji",
+  "noteHint": "Prikazuju se u obavještenju ispod njegovog naziva, a u budilici nakon naziva.",
+  "homeLine": "Podsjetnici u vrijeme koje izaberete, za bilo koji cilj ili bilo šta",
   "summary": "{t}, {r}",
   "privacy": "Podsjetnici se podešavaju samo na vašem telefonu, i ništa o njima ne stiže do nas."
  },
@@ -3407,5 +3447,15 @@
   "13": "Koji je propis o dobročinstvu prema roditeljima?",
   "14": "Šta je Lejletul-kadr?",
   "15": "Da li Allah oprašta sve grijehe?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Namaska vremena za mjesec",
+  "prev": "Prethodni mjesec",
+  "next": "Sljedeći mjesec",
+  "thisMonth": "Ovaj mjesec",
+  "colDate": "Datum",
+  "colHijri": "Hidžretski",
+  "share": "Podijeli raspored",
+  "shareTitle": "Namaska vremena — {m}"
  }
 }

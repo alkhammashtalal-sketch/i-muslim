@@ -24,8 +24,10 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const split = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/adhkar-split.json'), 'utf8')) as {
   status: string
   category: string
-  items: { id: string; parts: string[]; basis: Record<string, string>; segments: Record<string, number[]> }[]
+  items: { id: string; parts: string[]; basis: Record<string, string>; segments: Record<string, number[]>; extra?: boolean; proposed?: string }[]
 }
+// add-on 0072-add279: a proposed dhikr is in no list until the review takes the mark off (adhkar-model.ts partItems)
+const listed = (part: string) => split.items.filter((x) => x.parts.includes(part) && !x.proposed)
 const highlights = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/adhkar-highlights.json'), 'utf8')).highlights as { id: string; segments: string[] }[]
 // data/processed is outside git: in the clean tree a deploy tests from, the data's own check is skipped.
 const HADITH = path.join(ROOT, 'data/processed/hadith.jsonl')
@@ -40,21 +42,24 @@ describe('the two lists of «أذكار الصباح والمساء»', () => {
     expect(split.status).toBe('reviewed')
     expect((split as unknown as { reviewed: { by: string; date: string } }).reviewed).toMatchObject({ by: 'المنسّق', date: '2026-10-14' })
     expect(ADHKAR_SPLIT).toBe(true)
-    expect(chipsOf()).toEqual(['morning', 'evening', ...CATS.filter((c) => c !== '301')])
+    expect(chipsOf()).toEqual(['morning', 'evening', 'night', ...CATS.filter((c) => c !== '301')])
     // Before the review: the one chip «الصباح والمساء».
     expect(chipsOf(false)).toEqual([...CATS])
   })
-  it('the night\'s adhkar (6274, 65260): in «أذكار المساء» only, at its end', () => {
+  it('the night\'s adhkar (6274, 65260): «أذكار الليل», a list of its own, in neither the evening\'s nor the morning\'s (add-on 0072-add279 §2)', () => {
     const items = split.items.map((x) => ({ id: x.id, title: null, text: '', grade: null, attribution: null, tier: '1', version: null, highlights: [] }))
-    const evening = partItems(items, 'evening').map((h) => h.id)
-    expect(evening.slice(-2)).toEqual(['6274', '65260'])
-    expect(partItems(items, 'morning').map((h) => h.id)).not.toContain('6274')
-    expect(partItems(items, 'morning').map((h) => h.id)).not.toContain('65260')
+    expect(partItems(items, 'night').map((h) => h.id)).toEqual(['6274', '65260'])
+    for (const p of ['morning', 'evening'] as const) {
+      expect(partItems(items, p).map((h) => h.id)).not.toContain('6274')
+      expect(partItems(items, p).map((h) => h.id)).not.toContain('65260')
+    }
   })
 
   it.runIf(hadiths.length > 0)('every hadith of the category is in a list, and each list\'s word is in its own text', () => {
     const cat = hadiths.filter((r) => (r.categories ?? []).map(String).includes(split.category)).map((r) => r.id).sort()
-    expect(split.items.map((x) => x.id).sort()).toEqual(cat)
+    expect(split.items.filter((x) => !x.extra).map((x) => x.id).sort()).toEqual(cat)
+    // add-on 0072-add279 §3: the others are of other categories, and their own text names the morning and the evening
+    for (const x of split.items.filter((y) => y.extra)) expect(cat, x.id).not.toContain(x.id)
     for (const x of split.items) {
       const text = strip(hadiths.find((r) => r.id === x.id)!.hadeeth)
       for (const p of x.parts) {
@@ -70,9 +75,9 @@ describe('the two lists of «أذكار الصباح والمساء»', () => {
     const items = split.items.map((x) => ({ id: x.id, title: null, text: '', grade: null, attribution: null, tier: '1', version: null, highlights: entries.get(x.id) ?? [] }))
     const morning = partItems(items, 'morning')
     const evening = partItems(items, 'evening')
-    expect(morning.map((h) => h.id)).toEqual(split.items.filter((x) => x.parts.includes('morning')).map((x) => x.id))
-    const ev = split.items.filter((x) => x.parts.includes('evening'))
-    expect(evening.map((h) => h.id)).toEqual([...ev.filter((x) => !(x as { night?: boolean }).night), ...ev.filter((x) => (x as { night?: boolean }).night)].map((x) => x.id))
+    expect(morning.map((h) => h.id)).toEqual(listed('morning').map((x) => x.id))
+    expect(evening.map((h) => h.id)).toEqual(listed('evening').map((x) => x.id))
+    expect(partItems(items, 'night').map((h) => h.id)).toEqual(listed('night').map((x) => x.id))
     // 3008: «أصبحنا وأصبح الملك لله» in the morning, «أمسينا…» and what follows in the evening.
     // All three in the morning, its box being built from them (0049-add1 أ5).
     expect(morning.find((h) => h.id === '3008')!.highlights).toEqual(entries.get('3008'))
@@ -90,6 +95,7 @@ describe('the two lists of «أذكار الصباح والمساء»', () => {
     const items = split.items.map((x) => ({ id: x.id, title: null, text: '', grade: null, attribution: null, tier: '1', version: null, highlights: entries.get(x.id) ?? [] }))
     const morning = partItems(items, 'morning')
     const evening = partItems(items, 'evening')
+    const night = partItems(items, 'night')
     const box = (list: typeof morning, id: string) => list.find((h) => h.id === id)!
     // Talal 13:28 (0049-add1 أ): the morning wording whole, letter for letter.
     const MORNING_3008 =
@@ -128,11 +134,11 @@ describe('the two lists of «أذكار الصباح والمساء»', () => {
     expect(box(morning, '5490').wording).toBeUndefined()
     // The recitations: their suras and ayat named, no words of ours.
     expect(box(morning, '6082').quran).toEqual([{ s: 112 }, { s: 113 }, { s: 114 }])
-    expect(box(evening, '6274').quran).toEqual([{ s: 2, from: 285, to: 286 }])
-    expect(box(evening, '65260').quran).toEqual([{ s: 32 }, { s: 67 }])
-    expect(box(evening, '65260').quranLinks).toBe(true)
-    // No empty box in either list.
-    for (const h of [...morning, ...evening]) expect(h.box.length > 0 || !!h.quran, h.id).toBe(true)
+    expect(box(night, '6274').quran).toEqual([{ s: 2, from: 285, to: 286 }])
+    expect(box(night, '65260').quran).toEqual([{ s: 32 }, { s: 67 }])
+    expect(box(night, '65260').quranLinks).toBe(true)
+    // No empty box in any list.
+    for (const h of [...morning, ...evening, ...night]) expect(h.box.length > 0 || !!h.quran, h.id).toBe(true)
     expect(boxText(['أ،', 'ب'])).toBe('أ، ب')
   })
 

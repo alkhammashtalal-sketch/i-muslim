@@ -12,7 +12,7 @@
 // broken, fails the tests. Live mode is behind LINKS_LIVE=1 in the test, or --live here.
 //
 //   node scripts/links/check-links.mjs                 cached: the gathered links against the snapshot; exit 1 if any fails
-//   node scripts/links/check-links.mjs --live [--write] [--report <file.md>] [--only <host>]
+//   node scripts/links/check-links.mjs --live [--write] [--report <file.md>] [--only <host>] [--new]
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -375,7 +375,9 @@ async function main() {
   const args = process.argv.slice(2)
   const live = args.includes('--live')
   const only = args.includes('--only') ? args[args.indexOf('--only') + 1] : null
-  const links = collectLinks().filter((l) => !only || host(l.url) === only)
+  // --new: only the links the snapshot has not checked yet (add-on 0072-add279), merged into it as --only is
+  const fresh = args.includes('--new') ? readSnapshot().links ?? {} : null
+  const links = collectLinks().filter((l) => (!only || host(l.url) === only) && (!fresh || !fresh[l.url]))
   if (!live) {
     const problems = problemsAgainst(links, readSnapshot())
     for (const p of problems) console.log(`${p.url}\n  ${p.why}\n  in ${p.from.join(', ')}`)
@@ -389,7 +391,7 @@ async function main() {
     const snap = readSnapshot()
     snap.about = 'The app-wide link check (add-on 0072-add157 §2.4; scripts/links/check-links.mjs): each link the app shows, its HTTP status after redirects, the final URL when it moved, and for each quote attached to it (by the first 16 hex digits of the SHA-256 of its folded letters) whether the page holds it. Written by --live --write; read by worker/test/links-157.test.ts.'
     snap.checked = new Date().toISOString().slice(0, 10)
-    snap.links = only ? { ...snap.links, ...results } : results
+    snap.links = only || fresh ? { ...snap.links, ...results } : results
     const sorted = Object.fromEntries(Object.entries(snap.links).sort(([a], [b]) => (a < b ? -1 : 1)))
     const written = { about: snap.about, checked: snap.checked, held: snap.held ?? {}, links: sorted }
     fs.writeFileSync(SNAPSHOT, JSON.stringify(written, null, 1) + '\n')

@@ -164,6 +164,10 @@ export default defineConfig(({ mode }) => {
       // «المسلم الجديد»'s questions (add-on 0072-add163 §٥ #5; src/starter/new-muslim/flag.ts): off unless
       // VITE_NEW_MUSLIM_QUESTIONS=1, until the coordinator has reviewed them.
       __NEW_MUSLIM_QUESTIONS__: JSON.stringify((env.VITE_NEW_MUSLIM_QUESTIONS ?? process.env.VITE_NEW_MUSLIM_QUESTIONS) === '1'),
+      // «أذكار المواقف»'s review status, read from data/mawaqif.json at build time (src/v2/daily/mawaqif/mawaqif-shown.ts):
+      // the home page asks it before the first screen, and importing the table for it put the whole table (74 KB, ≈20 KB
+      // gzip) there; the table now loads with its page alone (add-on 0072-add160 §ب12).
+      __MAWAQIF_STATUS__: JSON.stringify((JSON.parse(fs.readFileSync(path.resolve(here, '../data/mawaqif.json'), 'utf8')) as { status: string }).status),
     },
     // Fonts stay separate files: the CSP allows fonts from this origin only (no data: URLs).
     build: {

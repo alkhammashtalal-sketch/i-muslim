@@ -31,6 +31,9 @@ export const CARD_IDS = [
   'mawaqif',
   'ramadan',
   'shareAjr',
+  // «أهدافي» (add-on 0072-add286 §5): the way to its reminders from home, in the app only (names.ts cardAvailable);
+  // shown, after «شاركهم الأجر», under the locked first screen.
+  'goals',
   'nextPrayer',
   'prayerLesson',
   'wuduLesson',
@@ -46,7 +49,7 @@ export const isCardId = (x: unknown): x is CardId => (CARD_IDS as readonly unkno
  *  default (add-on 0072-add177 §0). */
 export const NEW_CARDS: readonly CardId[] = ['nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']
 /** Cards that open their own page on a tap (a tap on the others opens them in place). */
-export const TOOL_CARDS: readonly CardId[] = ['mawaqif', 'ramadan', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla']
+export const TOOL_CARDS: readonly CardId[] = ['mawaqif', 'ramadan', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'goals']
 
 const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
   // «وِردي اليوم» shows only with a plan (the card itself says whether there is one): «on» here is the reader's switch.
@@ -69,6 +72,7 @@ const DEFAULTS: Record<CardId, { on: boolean; size: Size }> = {
   fasting: { on: false, size: 'compact' },
   qibla: { on: false, size: 'compact' },
   weather: { on: false, size: 'compact' },
+  goals: { on: true, size: 'compact' },
 }
 
 /** One card's place: `id` is a string, so that a later build's card survives here. */

@@ -2,7 +2,7 @@
 // Eastern Arabic digits, like the rest of the interface), plural forms through Intl.PluralRules.
 import type { Lang } from '../../../../shared/api'
 import { numberLocale } from '../../i18n'
-import { timeOptions } from '../../i18n/digits'
+import { namedHijriFormat, timeOptions } from '../../i18n/digits'
 import type { Plural } from './strings-today'
 
 export const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? `{${k}}`))
@@ -61,7 +61,7 @@ export function hijriWritten(d: Date, lang: Lang, opts: Intl.DateTimeFormatOptio
       ...opts,
       ...(timeZone ? { timeZone } : {}),
     })
-    return f.resolvedOptions().calendar === 'islamic-umalqura' ? f.format(d) : null
+    return f.resolvedOptions().calendar === 'islamic-umalqura' ? namedHijriFormat(f, d, opts.month) : null
   } catch {
     return null
   }

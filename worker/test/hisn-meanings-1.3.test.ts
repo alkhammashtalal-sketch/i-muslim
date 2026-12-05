@@ -289,3 +289,28 @@ describe('Hisn al-Muslim from binwahaf.com (Talal, 1 Dec 2026 10:33)', () => {
     expect(hisnCredit('Hisnul Muslim', sv!.source.by)).toBe('Hisnul Muslim · islam.nu · IslamHouse')
   })
 })
+
+// scope-1.3.2 item 2.4 (decision 444's list): Hisn al-Muslim in French showed the English meaning for the morning and
+// evening «أصبحنا وأصبح الملك لله» and five more adhkar the book has; binwahaf.com's French edition (decision 433) now
+// gives them, pinned by hand in islamhouse-hisn-build.py (`pin`), each with the book's number. Urdu has no edition
+// whose text can be read letter for letter (relay/w1/0072-review-queue/translation-search-ur-hisn.md): no file.
+describe('Hisn al-Muslim in French and Urdu (scope-1.3.2 item 2.4)', () => {
+  it('French: the pinned adhkar show binwahaf.com\'s meaning, each with the Arabic original\'s number', () => {
+    const fr = json<HisnFile>('data/hisn-meanings-bw/fr.json')
+    const pins: Record<string, number> = { 'morning:3008': 77, 'evening:3008': 77, 'evening:66086': 97, 'mq:travel-7': 216, 'mq:majlis-0': 196, '65461': 57 }
+    for (const [k, n] of Object.entries(pins)) {
+      expect(fr.rows[k]?.hisn, k).toBe(n)
+      const files: SayFiles = { lang: 'fr', hisn: json<HisnFile>('data/hisn-meanings/fr.json'), hisn2: null, hisnBw: fr, hisnEn: null, pron: null, pronEn: null, hde: null, hdeEn: null, books: null, auto: null }
+      expect(meaningLine(k, files).meaning?.text, k).toBe(fr.rows[k].text)
+    }
+    expect(fr.rows['morning:3008'].text).toMatch(/^Nous voilà au matin .* tourments de la tombe\.$/)
+    expect(fr.rows['evening:3008'].text).toMatch(/^Nous voilà au soir .* cette nuit .* tourments de la tombe\.$/)
+    // a «cat» entry whose Arabic stands twice in the book with two different meanings stays out
+    expect(fr.rows['5932']).toBeUndefined()
+    expect(fr.rows['66257']).toBeUndefined()
+  })
+  it('Urdu: no Hisn al-Muslim file until an edition is read letter for letter', () => {
+    expect(fs.existsSync(P('data/hisn-meanings/ur.json'))).toBe(false)
+    expect(fs.existsSync(P('data/hisn-meanings-bw/ur.json'))).toBe(false)
+  })
+})

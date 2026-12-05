@@ -570,7 +570,20 @@ BW34 = {
               'mustEnd': r'\(\d{1,2}\)\s*\.?\s*$',
               'drop': {'mq:adhan-0': '«Moi aussi j\'atteste»: وأنا أشهد, our dhikr opens أشهد',
                        'mq:adhan-1': '«(Car Tu ne manques jamais à Ta promesse)»: not in our dhikr',
-                       'mq:sleep-2': 'the hadith\'s instruction before the dhikr («Lorsque tu désires gagner ta couche…»)'}},
+                       'mq:sleep-2': 'the hadith\'s instruction before the dhikr («Lorsque tu désires gagner ta couche…»)'},
+              # scope-1.3.2 item 2.4 (decision 444's list): adhkar the rule above leaves out though the book has them, each
+              # read by hand against our Arabic and the book's number (r132-hisn agent, 2 Dec 2026). `at`: a line that
+              # stands once in the book, just before the dhikr's meaning (its number or its reading); `from`: the first
+              # words of the meaning's first line after it; the meaning runs to the line closing with its footnote's mark,
+              # a page's number and mark between left out (pinned() below). Two blocks with one Arabic (#97 and #216, #15
+              # and #196) are told apart by the situation our entry is in; a «cat» entry with two blocks whose meanings
+              # differ (5932, 66257) stays out, as the rule says.
+              'pin': {'morning:3008': {'hisn': 77, 'at': '“Aṣbaḥnā wa aṣbaḥa l-mulku li-l-lāh, wa l-ḥamdu', 'from': '“Nous voilà au matin'},
+                      'evening:3008': {'hisn': 77, 'at': '“Amsaynā wa amsā l-mulku li-l-lāh, wa l-ḥamdu', 'from': '“Nous voilà au soir'},
+                      'evening:66086': {'hisn': 97, 'at': '97-(23) Réciter Trois fois (3) le soir:', 'from': 'Je me réfugie auprès des paroles parfaites'},
+                      'mq:travel-7': {'hisn': 216, 'at': '216- «', 'from': 'Je me réfugie auprès des paroles parfaites'},
+                      'mq:majlis-0': {'hisn': 196, 'at': '196- «', 'from': '“Gloire, pureté et louange à Toi'},
+                      '65461': {'hisn': 57, 'at': '“Allāhumma innī ẓalamtu nafsī ẓulman kathīran', 'from': '“Ô Seigneur! Je me suis fait'}}},
     # islam.nu's Swedish edition (IslamHouse 2833377): «N.», the Arabic (its shadda printed as ه, matched on the
     # skeleton), the reading, then the meaning, a footnote's mark glued to its words
     'sv': {'item': 2833377, 'file': 'sv-hisnul-muslim.pdf', 'pick': 'pdf-para', 'kit': True, 'skeleton': True, 'lex': 'sv', 'num': None,
@@ -850,6 +863,36 @@ AR_K = {}
 
 
 KIT = {}
+
+
+def pinned(lang, cfg, have):
+    """The adhkar a config pins by hand (`pin`): the meaning's lines from `from` (the first such line after the one line
+    that starts with `at`) to the line that closes with its footnote's mark, joined with spaces; a page's mark and its
+    number between are left out, and a footnote met before the close holds the dhikr out (never shown in part). Then
+    the book's own marks are taken off as for every row (strip_wrap)."""
+    lines = [l.rstrip('\n') for l in open(os.path.join(stage_of(cfg), lang, cfg['file'] + cfg.get('ext', '.txt')))]
+    out = {}
+    for key, p in cfg.get('pin', {}).items():
+        if key in have:
+            continue
+        ats = [i for i, l in enumerate(lines) if l.strip().startswith(p['at'])]
+        assert len(ats) == 1, (key, 'at', len(ats))
+        start = next((i for i in range(ats[0] + 1, min(len(lines), ats[0] + 25)) if lines[i].strip().startswith(p['from'])), None)
+        assert start is not None, (key, 'from')
+        buf = []
+        for i in range(start, min(len(lines), start + 40)):
+            l = lines[i].strip()
+            if PAGE.match(l) or re.fullmatch(r'\d{1,3}', l):
+                continue
+            assert not FOOT.match(l), (key, 'footnote before the close', i + 1)
+            buf.append(l)
+            if re.search(cfg['mustEnd'], l):
+                break
+        else:
+            raise AssertionError((key, 'no close'))
+        text = re.sub(r'(\w)- (\w)', r'\1-\2', ' '.join(buf))
+        out[key] = {'text': strip_wrap(text), 'hisn': p['hisn'], 'line': start + 1, 'arLine': ats[0] + 1, 'page': page_of(lines, start)}
+    return out
 
 
 def respace(path, text):
@@ -1372,6 +1415,11 @@ if __name__ == '__main__':
                 if os.path.exists(fp_):
                     have |= set(json.load(open(fp_))['rows'])
             rows = {k: v for k, v in rows.items() if k not in have}
+            if cfg.get('pin'):
+                # scope-1.3.2 item 2.4: the adhkar pinned by hand, where the rule above took none
+                got = pinned(lang, cfg, have | set(rows))
+                misses['pinned by hand (read against our Arabic)'] += len(got)
+                rows.update(got)
         elif second:
             # only the adhkar the first edition lacks
             fp1 = os.path.join(ROOT, 'data/hisn-meanings', f'{lang}.json')

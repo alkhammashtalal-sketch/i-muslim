@@ -11,6 +11,8 @@ import { adhkarOrder, loadAdhkarOrder, moveAdhkar, writeAdhkarOrder } from '../.
 import { CARDS } from '../../cards/strings'
 import { fill } from '../format'
 import { situations } from './mawaqif-model'
+import { ADHKAR_SPLIT, PARTS } from '../adhkar/adhkar-model'
+import { TOOLS } from '../strings-tools'
 import { MAWAQIF } from './strings-mawaqif'
 
 const Arrow = ({ up }: { up?: boolean }) => (
@@ -24,7 +26,8 @@ export function WidgetOrder({ force = false }: { force?: boolean }) {
   const { lang } = useI18n()
   const s = MAWAQIF[lang]
   const c = CARDS[lang]
-  const list = situations()
+  // add-on 0072-add279 §2: the three lists first, as the widget has them (widget-adhkar.ts timeCats)
+  const list = [...(ADHKAR_SPLIT ? PARTS.map((p) => ({ id: p as string, name: { [lang]: TOOLS[lang].cat[p] } as Record<string, string> })) : []), ...situations()]
   const [order, setOrder] = useState(() => adhkarOrder(list.map((x) => x.id), loadAdhkarOrder()))
   if (!force && platform() !== 'ios') return null
   if (!list.length) return null

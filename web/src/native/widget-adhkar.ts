@@ -12,6 +12,10 @@ import { adhkarOrder, loadAdhkarOrder } from './adhkar-order'
 import { dhikrGloss, glossSources, type SayFiles, type SayWhy } from '../v2/daily/mawaqif/say-model'
 import { hisnCredit } from '../v2/daily/adhkar/hisn-model'
 import { TOOLS } from '../v2/daily/strings-tools'
+import { ADHKAR_SPLIT, boxText as listBox, PARTS, partItems, widgetItems, widgetLineOf, type AdhkarPart } from '../v2/daily/adhkar/adhkar-model'
+import { introOf } from '../v2/daily/adhkar/intro'
+import { num } from '../v2/daily/format'
+import type { ToolHadith } from '../v2/daily/api'
 
 export type WidgetAdhkarItem = {
   text: string
@@ -333,11 +337,34 @@ function glossFields(key: string, kind: string, say: SayFiles, lang: Lang): Part
   }
 }
 
-/** The widget's block, or null before the table is reviewed. */
-export function adhkarBlock(lang: Lang, chosen: string[] = loadAdhkarOrder(), say: SayFiles | null = null): WidgetAdhkar | null {
+/** Add-on 0072-add279 §2 (Talal: «لاحظت عدم ظهور أذكار المساء وأذكار الليل في الويدجت»): «أذكار الصباح», «أذكار المساء»
+ *  and «أذكار الليل» as the widget's first sections, each the very list the adhkar page shows (partItems, from the
+ *  same server rows, data/adhkar-split.json), each dhikr in the same words, with the same line over it (intro.ts) and
+ *  count; a recitation by the hadith's own words naming it. A tap opens the list at that dhikr, with its virtue. */
+export function timeCats(rows: ToolHadith[], lang: Lang, say: SayFiles | null = null): WidgetAdhkarCat[] {
+  if (!ADHKAR_SPLIT || !rows.length) return []
+  const s = TOOLS[lang] ?? TOOLS.en
+  const n = (x: number) => num(x, lang)
+  return PARTS.map((part: AdhkarPart) => ({
+    id: part,
+    name: s.cat[part],
+    url: `imuslim://today/adhkar?part=${part}`,
+    items: widgetItems(partItems(rows, part)).map((h) => ({
+      text: h.quran ? widgetLineOf(h.id)! : listBox(h.box),
+      count: h.count && h.count.n > 1 ? h.count.n : null,
+      intro: introOf(h, part, s, n),
+      attribution: lang === 'ar' ? h.attribution : null,
+      ...(say && say.lang !== 'ar' && lang !== 'ar' ? glossFields(`${part}:${h.id}`, h.quran ? 'quran' : 'say', say, lang) : {}),
+    })),
+  })).filter((c) => c.items.length > 0)
+}
+
+/** The widget's block, or null before the table is reviewed. `first`: the lists' sections (timeCats), before the
+ *  situations'. */
+export function adhkarBlock(lang: Lang, chosen: string[] = loadAdhkarOrder(), say: SayFiles | null = null, first: WidgetAdhkarCat[] = []): WidgetAdhkar | null {
   const all = situations()
-  if (!all.length) return null
-  const cats = all.map((s) => adhkarCat(s, lang, say)).filter((c) => c.items.length > 0)
+  if (!all.length && !first.length) return null
+  const cats = [...first, ...all.map((s) => adhkarCat(s, lang, say)).filter((c) => c.items.length > 0)]
   return {
     order: adhkarOrder(cats.map((c) => c.id), chosen),
     cats,

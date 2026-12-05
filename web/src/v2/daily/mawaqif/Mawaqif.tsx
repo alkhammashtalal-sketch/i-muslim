@@ -22,6 +22,11 @@ import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { DhikrSay } from './DhikrSay'
+import { DhikrVirtue, TimesPanel, timesOf, useNotes, type TimeKey } from '../adhkar/Virtue'
+import { watchInk } from '../../ink-centre'
+
+/** The virtue's and the time's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279 batch 2). */
+const INK = { '.adhkar-times summary': 'y', '.dhikr-virtue .src a': 'y', '.adhkar-times .src a': 'y' } as const
 import { useSayFiles } from './say-load'
 import { firstStep, mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
 import { mawaqifTrOf, useMawaqifTr } from './mawaqif-langs'
@@ -95,6 +100,10 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
   // add-on 0072-add264: how to say each dhikr and its meaning, outside Arabic
   const say = useSayFiles()
+  // add-on 0072-add279 batch 2: the dhikr's virtue and the situation's time, in the reader's language where HadeethEnc has it
+  const notes = useNotes()
+  const page = useRef<HTMLDivElement>(null)
+  useEffect(() => (page.current ? watchInk(page.current, INK) : undefined), [])
   const steps = useMemo(() => stepsOf(sit), [sit])
   const first = firstStep(steps, step, dhikr)
   const [at, setAt] = useState(first)
@@ -128,7 +137,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
   return (
-    <div className="mq-page" onTouchStart={onStart} onTouchEnd={onEnd}>
+    <div className="mq-page" ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
       <Screen title={sit.name[lang]}>
         {stages.length > 1 && (
           <div role="group" aria-label={s.stages} className="mq-stages">
@@ -146,6 +155,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
             ))}
           </div>
         )}
+        {timesOf(sit.id) && <TimesPanel part={sit.id as TimeKey} notes={notes} />}
         <section className="mq-card" {...(item.kind === 'quran' ? { 'aria-label': item.intro[lang] } : { 'aria-labelledby': 'mq-box' })} data-hadith={item.hadith} data-step={cur.index}>
           <p className="mq-intro">{item.intro[lang]}</p>
           <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" textClass="mq-words" />
@@ -170,6 +180,8 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
             </span>
           </div>
           <TrSourceLine tr={withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content)} tier={grade(item.grade) ? '3' : '1'} />
+          {/* review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last */}
+          {steps[at + 1]?.item.hadith !== item.hadith && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
           <FullHadith key={item.hadith + cur.index} item={item} />
         </section>
         <p className="mq-awake">{s.awake}</p>

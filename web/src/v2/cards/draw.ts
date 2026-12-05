@@ -2031,7 +2031,7 @@ function drawCoverIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i = 0
   type Item = { role: string; text: string; font: string; dir: 'rtl' | 'ltr'; y: number; box: Box }
   /** The lines at a title size, each under the one before by LINE_GAP of ink. */
   const place = (from: number): Item[] => {
-    const t = fitTitle(ctx, big, (px) => face(big, px), from, CHROME, width, deck.shamsaName ? 1 : cv?.lines ?? 3)
+    const t = fitTitle(ctx, big, (px) => face(big, px), from, CHROME, Math.min(width, cv?.titleW ?? width), deck.shamsaName ? 1 : cv?.lines ?? 3)
     const lines: Omit<Item, 'y' | 'box'>[] = []
     if (kick) {
       const k = fitTitle(ctx, kick, (px) => face(kick, px), Math.max(cv?.kickPx ?? z.label, CHROME), CHROME, width, 2)
@@ -2112,7 +2112,7 @@ const midFoot = (d: Spec): Spec => {
 
 /** A cover of the art designs as a round made it: the title's face and largest size, its lines, the kicker's face and
  *  size, «مسلم»'s face and size in the block (none: in the foot), the inks and halo, and the block's own place. */
-type CoverIll = { appMid?: boolean; title?: Face; kick?: Face; app?: Face; titleMax: number; lines?: number; kickPx?: number; appPx?: number; ink?: string; small?: string; halo?: string; shadow?: string; center?: boolean; box?: (d: Spec) => { x0: number; x1: number; top: number; bottom: number }; top?: Orn; under?: Orn }
+type CoverIll = { appMid?: boolean; title?: Face; kick?: Face; app?: Face; titleMax: number; /** the title's lines at most this wide (px), inside the block's width */ titleW?: number; lines?: number; kickPx?: number; appPx?: number; ink?: string; small?: string; halo?: string; shadow?: string; center?: boolean; box?: (d: Spec) => { x0: number; x1: number; top: number; bottom: number }; top?: Orn; under?: Orn }
 /** A small ornament of a round, `h` px tall, drawn about its middle (cx, cy). */
 type Orn = { h: number; draw: (ctx: CanvasRenderingContext2D, cx: number, cy: number) => void }
 // MARK: - The rounds' small ornaments (add-ons 0072-add188 to 0072-add190)
@@ -2273,7 +2273,10 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
   tashjir: { titleMax: 116, lines: 2, kickPx: 42, appPx: SIGN_PX, ink: TASHJIR.ink, small: TASHJIR.cover, shadow: TASHJIR.shadow, box: (d) => ({ x0: d.box.x0, x1: d.box.x1, top: d.ill!.crown.y0 + 10, bottom: d.ill!.foot.y1 - 2 }) },
   // add-on 0072-add185 §1: the block in the middle of the gold the cartouche shows (it runs past the card's edge, so not the
   // card's middle), the kicker over the title, the title about two and a half times larger in Amiri bold, «مسلم» under it
-  goldleaf: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: SIGN_PX, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO, center: true, box: (d) => ({ x0: d.box.x0 + 80, x1: d.box.x1 + 80, top: d.box.top, bottom: d.box.bottom }) },
+  // `titleW` (cards255): a short title at its largest (al-Ikhlas 1, «أركان الإسلام») ran past the gold into the lapis lobe
+  // at its right (x 796–806 at the title's lines, the same at the three sizes) and read 2.27–2.4:1 there, under AA
+  // (CLAUDE.md §8, add-on 0072-add199); its lines are fitted to 550 px about the block's middle (500), so they end by 775
+  goldleaf: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, titleW: 550, lines: 2, kickPx: 46, appPx: SIGN_PX, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO, center: true, box: (d) => ({ x0: d.box.x0 + 80, x1: d.box.x1 + 80, top: d.box.top, bottom: d.box.bottom }) },
   // add-on 0072-add184 §1: no number in the cartouche; the title about two and a half times larger, in Amiri bold;
   // «من أقوال السلف» and «مسلم» larger and bold; a darker ink with a faint gold halo (§3)
   tadhhib: { title: FACES.amiriB, kick: FACES.amiriB, app: FACES.amiriB, titleMax: 124, lines: 2, kickPx: 46, appPx: SIGN_PX, ink: TADHHIB_INK, small: TADHHIB_INK, halo: TADHHIB_HALO },

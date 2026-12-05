@@ -35,7 +35,7 @@ export type ToolStrings = {
   readNight: string
   readSleep: string
   /** morning and evening: the two lists in place of 301 (0048-add1 §ب), once reviewed. */
-  cat: Record<'301' | '465' | '313' | '302' | '303' | '306' | '307' | '308' | 'morning' | 'evening', string>
+  cat: Record<'301' | '465' | '313' | '302' | '303' | '306' | '307' | '308' | 'morning' | 'evening' | 'night', string>
   hadithSource: string
   hadithNo: string
   sourceAbout: string
@@ -115,7 +115,7 @@ const ar: ToolStrings = {
   readInTimes: { morning: 'تقرأ في الصباح {times}:', evening: 'تقرأ في المساء {times}:' },
   readNight: 'تقرأ في الليل:',
   readSleep: 'تقرأ قبل أن تنام:',
-  cat: { '301': 'الصباح والمساء', '465': 'الصلاة', '313': 'الأدعية المأثورة', '302': 'الأذكار المطلقة', '303': 'المنزل', '306': 'المسجد', '307': 'الشدة', '308': 'الأمور العارضة', morning: 'أذكار الصباح', evening: 'أذكار المساء' },
+  cat: { '301': 'الصباح والمساء', '465': 'الصلاة', '313': 'الأدعية المأثورة', '302': 'الأذكار المطلقة', '303': 'المنزل', '306': 'المسجد', '307': 'الشدة', '308': 'الأمور العارضة', morning: 'أذكار الصباح', evening: 'أذكار المساء', night: 'أذكار الليل' },
   hadithSource: 'موسوعة الأحاديث النبوية المترجمة',
   hadithNo: 'الحديث {n}',
   sourceAbout: 'عن المصدر: {name}',
@@ -190,7 +190,7 @@ const en: ToolStrings = {
   readInTimes: { morning: 'In the morning, recite {times}:', evening: 'In the evening, recite {times}:' },
   readNight: 'At night, recite:',
   readSleep: 'Before you sleep, recite:',
-  cat: { '301': 'Morning and evening', '465': 'Prayer', '313': 'Supplications', '302': 'General adhkar', '303': 'Home', '306': 'Mosque', '307': 'Hardship', '308': 'Occasions', morning: 'Morning adhkar', evening: 'Evening adhkar' },
+  cat: { '301': 'Morning and evening', '465': 'Prayer', '313': 'Supplications', '302': 'General adhkar', '303': 'Home', '306': 'Mosque', '307': 'Hardship', '308': 'Occasions', morning: 'Morning adhkar', evening: 'Evening adhkar', night: 'Night adhkar' },
   hadithSource: 'Encyclopedia of Translated Prophetic Hadiths',
   hadithNo: 'Hadith {n}',
   sourceAbout: 'About the source: {name}',
@@ -266,7 +266,7 @@ const ur: ToolStrings = {
   readInTimes: { morning: 'صبح کے وقت {times} پڑھیں:', evening: 'شام کے وقت {times} پڑھیں:' },
   readNight: 'رات کو پڑھیں:',
   readSleep: 'سونے سے پہلے پڑھیں:',
-  cat: { '301': 'صبح و شام', '465': 'نماز', '313': 'مسنون دعائیں', '302': 'عام اذکار', '303': 'گھر', '306': 'مسجد', '307': 'مشکل وقت', '308': 'مختلف مواقع', morning: 'صبح کے اذکار', evening: 'شام کے اذکار' },
+  cat: { '301': 'صبح و شام', '465': 'نماز', '313': 'مسنون دعائیں', '302': 'عام اذکار', '303': 'گھر', '306': 'مسجد', '307': 'مشکل وقت', '308': 'مختلف مواقع', morning: 'صبح کے اذکار', evening: 'شام کے اذکار', night: 'رات کے اذکار' },
   hadithSource: 'ترجمہ شدہ احادیث نبویہ کا انسائیکلوپیڈیا',
   hadithNo: 'حدیث {n}',
   sourceAbout: 'ماخذ کے بارے میں: {name}',
@@ -342,7 +342,7 @@ const id: ToolStrings = {
   readInTimes: { morning: 'Di pagi hari, bacalah {times}:', evening: 'Di petang hari, bacalah {times}:' },
   readNight: 'Di malam hari, bacalah:',
   readSleep: 'Sebelum tidur, bacalah:',
-  cat: { '301': 'Pagi dan petang', '465': 'Salat', '313': 'Doa-doa ma\'tsur', '302': 'Zikir umum', '303': 'Rumah', '306': 'Masjid', '307': 'Kesulitan', '308': 'Berbagai keadaan', morning: 'Zikir pagi', evening: 'Zikir petang' },
+  cat: { '301': 'Pagi dan petang', '465': 'Salat', '313': 'Doa-doa ma\'tsur', '302': 'Zikir umum', '303': 'Rumah', '306': 'Masjid', '307': 'Kesulitan', '308': 'Berbagai keadaan', morning: 'Zikir pagi', evening: 'Zikir petang', night: 'Zikir malam' },
   hadithSource: 'Ensiklopedia Hadis Nabi Terjemahan',
   hadithNo: 'Hadis {n}',
   sourceAbout: 'Tentang sumber: {name}',
@@ -415,7 +415,7 @@ const ms: ToolStrings = {
   readInTimes: { morning: 'Pada waktu pagi, bacalah {times}:', evening: 'Pada waktu petang, bacalah {times}:' },
   readNight: 'Pada waktu malam, bacalah:',
   readSleep: 'Sebelum tidur, bacalah:',
-  cat: { '301': 'Pagi dan petang', '465': 'Solat', '313': 'Doa-doa ma\'thur', '302': 'Zikir umum', '303': 'Rumah', '306': 'Masjid', '307': 'Kesusahan', '308': 'Pelbagai keadaan', morning: 'Zikir pagi', evening: 'Zikir petang' },
+  cat: { '301': 'Pagi dan petang', '465': 'Solat', '313': 'Doa-doa ma\'thur', '302': 'Zikir umum', '303': 'Rumah', '306': 'Masjid', '307': 'Kesusahan', '308': 'Pelbagai keadaan', morning: 'Zikir pagi', evening: 'Zikir petang', night: 'Zikir malam' },
   hadithSource: 'Ensiklopedia Hadis Nabi Terjemahan',
   openSource: 'Buka hadis di lamannya',
   tapEach: 'Tekan setiap kali.',
@@ -494,7 +494,7 @@ const tr: ToolStrings = {
   readInTimes: { morning: 'Sabah {times} okuyun:', evening: 'Akşam {times} okuyun:' },
   readNight: 'Gece okuyun:',
   readSleep: 'Uyumadan önce okuyun:',
-  cat: { '301': 'Sabah ve akşam', '465': 'Namaz', '313': 'Me’sur dualar', '302': 'Genel zikirler', '303': 'Ev', '306': 'Mescit', '307': 'Sıkıntı', '308': 'Çeşitli durumlar', morning: 'Sabah zikirleri', evening: 'Akşam zikirleri' },
+  cat: { '301': 'Sabah ve akşam', '465': 'Namaz', '313': 'Me’sur dualar', '302': 'Genel zikirler', '303': 'Ev', '306': 'Mescit', '307': 'Sıkıntı', '308': 'Çeşitli durumlar', morning: 'Sabah zikirleri', evening: 'Akşam zikirleri', night: 'Gece zikirleri' },
   hadithSource: 'Tercümeli Nebevî Hadisler Ansiklopedisi',
   hadithNo: 'Hadis {n}',
   sourceAbout: 'Kaynak hakkında: {name}',
@@ -570,7 +570,7 @@ const fr: ToolStrings = {
   readInTimes: { morning: 'Le matin, récitez {times} :', evening: 'Le soir, récitez {times} :' },
   readNight: 'La nuit, récitez :',
   readSleep: 'Avant de dormir, récitez :',
-  cat: { '301': 'Matin et soir', '465': 'Prière', '313': 'Invocations transmises', '302': 'Adhkar généraux', '303': 'Maison', '306': 'Mosquée', '307': 'Difficulté', '308': 'Circonstances', morning: 'Adhkar du matin', evening: 'Adhkar du soir' },
+  cat: { '301': 'Matin et soir', '465': 'Prière', '313': 'Invocations transmises', '302': 'Adhkar généraux', '303': 'Maison', '306': 'Mosquée', '307': 'Difficulté', '308': 'Circonstances', morning: 'Adhkar du matin', evening: 'Adhkar du soir', night: 'Adhkar de la nuit' },
   hadithSource: 'Encyclopédie des hadiths prophétiques traduits',
   hadithNo: 'Hadith {n}',
   sourceAbout: 'À propos de la source : {name}',
@@ -646,7 +646,7 @@ const es: ToolStrings = {
   readInTimes: { morning: 'Por la mañana, recita {times}:', evening: 'Por la tarde, recita {times}:' },
   readNight: 'Por la noche, recita:',
   readSleep: 'Antes de dormir, recita:',
-  cat: { '301': 'Mañana y tarde', '465': 'Oración', '313': 'Súplicas transmitidas', '302': 'Adhkar generales', '303': 'Casa', '306': 'Mezquita', '307': 'Dificultad', '308': 'Circunstancias', morning: 'Adhkar de la mañana', evening: 'Adhkar de la tarde' },
+  cat: { '301': 'Mañana y tarde', '465': 'Oración', '313': 'Súplicas transmitidas', '302': 'Adhkar generales', '303': 'Casa', '306': 'Mezquita', '307': 'Dificultad', '308': 'Circunstancias', morning: 'Adhkar de la mañana', evening: 'Adhkar de la tarde', night: 'Adhkar de la noche' },
   hadithSource: 'Enciclopedia de hadices proféticos traducidos',
   hadithNo: 'Hadiz {n}',
   sourceAbout: 'Sobre la fuente: {name}',
@@ -723,7 +723,7 @@ const bn: ToolStrings = {
   readInTimes: { morning: 'সকালে {times} পড়ুন:', evening: 'সন্ধ্যায় {times} পড়ুন:' },
   readNight: 'রাতে পড়ুন:',
   readSleep: 'ঘুমানোর আগে পড়ুন:',
-  cat: { '301': 'সকাল ও সন্ধ্যা', '465': 'নামাজ', '313': 'বর্ণিত দোয়া', '302': 'সাধারণ যিকির', '303': 'ঘর', '306': 'মসজিদ', '307': 'বিপদ', '308': 'বিভিন্ন অবস্থা', morning: 'সকালের যিকির', evening: 'সন্ধ্যার যিকির' },
+  cat: { '301': 'সকাল ও সন্ধ্যা', '465': 'নামাজ', '313': 'বর্ণিত দোয়া', '302': 'সাধারণ যিকির', '303': 'ঘর', '306': 'মসজিদ', '307': 'বিপদ', '308': 'বিভিন্ন অবস্থা', morning: 'সকালের যিকির', evening: 'সন্ধ্যার যিকির', night: 'রাতের যিকির' },
   hadithSource: 'অনূদিত নববী হাদীস বিশ্বকোষ',
   hadithNo: 'হাদীস {n}',
   sourceAbout: 'উৎস সম্পর্কে: {name}',
@@ -799,7 +799,7 @@ const hi: ToolStrings = {
   readInTimes: { morning: 'सुबह {times} पढ़ें:', evening: 'शाम को {times} पढ़ें:' },
   readNight: 'रात को पढ़ें:',
   readSleep: 'सोने से पहले पढ़ें:',
-  cat: { '301': 'सुबह और शाम', '465': 'नमाज़', '313': 'वर्णित दुआएँ', '302': 'सामान्य अज़कार', '303': 'घर', '306': 'मस्जिद', '307': 'कठिनाई', '308': 'विभिन्न अवसर', morning: 'सुबह के अज़कार', evening: 'शाम के अज़कार' },
+  cat: { '301': 'सुबह और शाम', '465': 'नमाज़', '313': 'वर्णित दुआएँ', '302': 'सामान्य अज़कार', '303': 'घर', '306': 'मस्जिद', '307': 'कठिनाई', '308': 'विभिन्न अवसर', morning: 'सुबह के अज़कार', evening: 'शाम के अज़कार', night: 'रात के अज़कार' },
   hadithSource: 'अनूदित नबवी हदीस विश्वकोश',
   hadithNo: 'हदीस {n}',
   sourceAbout: 'स्रोत के बारे में: {name}',

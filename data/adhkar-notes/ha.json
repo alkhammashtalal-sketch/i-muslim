@@ -1,0 +1,70 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "ha",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/ha/home"
+ },
+ "rows": {
+  "3731:hints:1": {
+   "text": "Ambatan Allah - Maɗaukakin sarki - da bauta masa suna gadar da nishaɗi a rai da walwalar ƙirji, kuma suna kore kasala da nauyin jiki, kuma suna tafiyar da baƙin ciki da ƙiyayya; domin cewa su suna korar Shaiɗan wannan yana daga wasiwasinsa.",
+   "version": "v1.25.0"
+  },
+  "3731:text": {
+   "text": "Daga Abu Huraira - Allah Ya yarda da shi - cewa Manzon Allah - tsira da amincin Allah su tabbata agare shi - ya ce: \"Shaiɗan yana ƙulli uku akan ƙarshen kan ɗayanku idan ya yi  bacci, yana buga (hannunsa) akan kowane ƙulli, ka yi dare mai tsawo, sai ka yi bacci, idan ya farka sai ya ambaci Allah, sai kulli ɗaya ya warware, idan ya yi alwala sai ƙulli ɗaya ya warware, idan ya yi  sallah sai ƙulli (ɗaya) ya warware, sai ya wayi gari mai yawan nishaɗi mai daɗin rai, inba haka ba sai ya wayi gari mai mummunar rai mai yawan kasala\".",
+   "version": "v1.25.0"
+  },
+  "4177:text": {
+   "text": "Daga Abu Musa - Allah Ya yarda da shi - ya ce: Annabi - tsira da amincin Allah su tabbata a gareshi - ya ce: \"Misalin wanda yake ambatan Ubangijinsa da wanda ba ya ambatan Ubangijinsa, kamar rayayye ne da matacce\", lafazin Muslim kuma: \"Misalin gidan da ake ambatan Allah a cikinsa, da gidan da ba'a ambatan Allah a cikinsa, kamar rayayye ne da matacce\".",
+   "version": "v1.25.0"
+  },
+  "5485:hints:4": {
+   "text": "Dalili bai yi  nuni ba akan kasancewar zikiri yana da lokaci ayyananne ba a cikin dare kamar karanta ƙarshen ayoyi biyu daga Suratul Baƙarah cewa ita tana kasancewa ne da daddare bayan faɗuwar rana.",
+   "version": "v1.25.0"
+  },
+  "5490:hints:2": {
+   "text": "Abin da yafi a karanta zikirai, a safiya: Daga ɓollowar alfijir zuwa ɓullowar rana a farkon yini, haka kuma daga bayan la'asar zuwa kafin faɗuwar rana, idan ya faɗesu bayan hakan yana nufin: -Ya faɗesu a safiya bayan ɗagawar walaha - ya isar masa, idan ya faɗesu bayan azahar ya isar masa, idan ya faɗesu bayan Magariba ya isar masa, to wannan lokaci ne na zikiri.",
+   "version": "v1.25.0"
+  },
+  "5503:hints:1": {
+   "text": "Cewa yana kamata ga bawa ya yi kwadayi akan rokon Allah da wannan addu'ar; Domin ita ce shugaban istigafari.",
+   "version": "v1.25.0"
+  },
+  "5508:hints:4": {
+   "text": "Shiryarwa zuwa kalmomi masu tattarowa waɗanda suke ɗaukar lafuzza kaɗan, kuma akansu a bada falala mai yawa da kuma sakamako.",
+   "version": "v1.25.0"
+  },
+  "6076:hints:1": {
+   "text": "Wannan zikirin ba'a faɗarsa sai a baccin dare kawai, kuma lafazinsa a wurin Muslim daga riwayar Mu'azu daga Shu'uba \"Idan kuka kwanta da daddare\".",
+   "version": "v1.25.0"
+  },
+  "6076:hints:4": {
+   "text": "Ibnu Hajar al’Asƙalani ya ce: Wanda ya lazimce shi ba zai cutu da yawan aiki ba kuma ba zai wahalar da shi ba koda gajiya ta faru gare shi.",
+   "version": "v1.25.0"
+  },
+  "6082:hints:0": {
+   "text": "An so karanta Suratul Al-ikhlas da Falaki da Nasi safe da yamma, kuma su tsari ne daga kowanne sharri.",
+   "version": "v1.25.0"
+  },
+  "6093:hints:0": {
+   "text": "An so yin wannan zikirin a safe da maraice; dan mutum ya zama abin kiyayewa da izinin Allah - Maɗaukakin sarki - daga wani bala'i na fuj'a ko cuta ta same shi ko makamancin hakan.",
+   "version": "v1.25.0"
+  },
+  "6167:hints:2": {
+   "text": "Sindi ya ce: Faɗinsa (Ya Allah Ka kareni azabarKa), a cikinsa cewa yana kamata ga mai hankali ya maida baccinsa tsani dan tina mutuwa da kuma tashi a bayanta.",
+   "version": "v1.25.0"
+  },
+  "6274:explanation:0": {
+   "text": "Annabi tsira da amincin Allah su tabbata a gare shi ya ba da bayanin duk wanda ya karanta ayoyi biyun ƙarshe na Suratul Baƙara cikin dare, to, Allah zai tsare shi daga sharri da abin ƙi, wasu kuma suka ce: Sun ishe shi nafilar dare, wasu kuma suka ce: Sun ishe shi addu’oin dare. An ce kuma: su ne mafi ƙarancin abin da zai isa na karatun Alkur’ani a nafilar dare, an ma faɗi wanin haka, kuma muna fatan duk abin da aka faɗa ɗin daidai ne, domin zai ƙunshe su duka",
+   "version": "v1.25.0"
+  },
+  "6274:hints:2": {
+   "text": "Dare yana farawa ne daga faɗuwar rana, yana kuma ƙarewa ne da hudowar alfijir.",
+   "version": "v1.25.0"
+  },
+  "65060:hints:0": {
+   "text": "An so karanta suratul Ikhlas da Mu'awwizataini kafin bacci da tofi da su, da shafar abinda zai yi wu daga jikinsa.",
+   "version": "v1.25.0"
+  }
+ }
+}

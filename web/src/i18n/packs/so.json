@@ -1780,7 +1780,8 @@
   "situations.graves.name": "Booqashada qabuuraha",
   "situations.graves.stages.0.items.0.intro": "Markaad booqato qabuuraha, dheh:",
   "situations.marriage.name": "Hambalyada guurka",
-  "situations.marriage.stages.0.items.0.intro": "Qofkii guursaday, dheh:"
+  "situations.marriage.stages.0.items.0.intro": "Qofkii guursaday, dheh:",
+  "situations.sleep.stages.0.items.11.intro": "Dhinacaaga midig u seexo, kadib dheh:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Erayada xadiiska",
@@ -2055,7 +2056,31 @@
   "hisnLabel": "Macnaha dikriga",
   "hisnBook": "Xisnul Muslim",
   "humanTr": "Waxa dad tarjumay",
-  "noApprovedTr": "Dikrigan weli uma jirto tarjumaad la ansixiyey oo luqaddaada ah"
+  "noApprovedTr": "Dikrigan weli uma jirto tarjumaad la ansixiyey oo luqaddaada ah",
+  "cat.night": "Adkaarta habeenka"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Fadligiisa",
+  "virtueNone": "Fadli gaar ah looma sugin; fadliga xusidda Alle guud ahaan:",
+  "virtueOther": "Xadiis kale:",
+  "virtueCount": "Tirada: {times}",
+  "virtueWhen": "Waqtiga: {when}",
+  "explainLabel": "Sharaxa insaykloobiidiyada",
+  "explainInLang": "Sharaxiisa luqaddaada ee insaykloobiidiyada",
+  "timesLabel": "Goorma la yiraahdaa",
+  "timesDiffer": "Culimadu waqtigooda ka qabaan in ka badan hal qaul; kuwan waa erayadooda iyo tixraacyadooda:",
+  "timesBinbaz": "Ibn Baaz, {series}, fatwo {n}",
+  "timesHde": "Insaykloobiidiyada, sharaxa xadiiska {n}",
+  "noApprovedText": "Qoraalkan weli uma jirto tarjumaad la ansixiyey oo luqaddaada ah",
+  "timeName.morning": "Subax",
+  "timeName.evening": "Galab",
+  "timeName.night": "Habeen",
+  "binbazSeries.noor": "Nuur cala ad-Darb",
+  "binbazSeries.duroos": "Fatwooyinka casharrada",
+  "timeName.sleep": "Marka la seexanayo",
+  "timeName.waking": "Marka la soo toosayo",
+  "timesUthaymeen": "Ibn Cuthaymiin, fatwo {n}",
+  "versionLabel": "Daabacaadda {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Hubi fahamkaaga",
@@ -3373,6 +3398,21 @@
   "bothNote": "Hal digniin waqti kasta: waqtigaaga u jira wax ka yar nus saac xasuusinta waqtiga salaadda waxaa loo daayaa xasuusintaas.",
   "keepBoth": "Labadaba ha joogaan",
   "timesNote": "Haddii aad mid ka mid ah ku riixdo «Waa la dhammeeyay», inta kale ee maalintaas ma iman doonto.",
+  "addReminder": "Ku dar xasuusin",
+  "newReminder": "Xasuusin cusub",
+  "remindWhat": "Maxaad jeclaan lahayd inaad xasuusato?",
+  "remindWhatHint": "Hadaf, ama wax kasta oo aad rabto inaad xasuusato.",
+  "saveAndRemind": "Kaydi oo ku dar xasuusin",
+  "pageHint": "Is xasuusi hadaf kasta ama wax kale: waqtiga, maalmaha, muddada, saacad-toosiye ahaan ama ogeysiis ahaan.",
+  "spanUntil": "Ilaa taariikh",
+  "spanCount": "Muddo go’an",
+  "unitDays": "Maalmo",
+  "unitWeeks": "Toddobaadyo",
+  "weeksCount": "Tirada toddobaadyada",
+  "until": "ilaa {d}",
+  "note": "Faahfaahin",
+  "noteHint": "Waxay ka muuqataa ogeysiiska hoostiisa magaciisa, iyo saacad-toosiyaha magaciisa kadib.",
+  "homeLine": "Xasuusin waqtiga aad doorato, hadaf kasta ama wax kasta",
   "summary": "{t}, {r}",
   "privacy": "Xasuusiyada waxaa lagu dejiyaa taleefankaaga oo keliya, waxba oo iyaga ku saabsan nama soo gaaraan."
  },
@@ -3404,5 +3444,15 @@
   "13": "Waa maxay xukunka u wanaagsanaanta waalidka?",
   "14": "Waa maxay Laylatul Qadar?",
   "15": "Allah ma dambi dhaafaa dhammaan dembiyada?"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Waqtiyada salaadda ee bisha",
+  "prev": "Bishii hore",
+  "next": "Bisha xigta",
+  "thisMonth": "Bishan",
+  "colDate": "Taariikh",
+  "colHijri": "Taariikhda Hijriga",
+  "share": "La wadaag jadwalka",
+  "shareTitle": "Waqtiyada salaadda — {m}"
  }
 }

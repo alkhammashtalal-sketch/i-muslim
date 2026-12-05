@@ -1,0 +1,70 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "vi",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/vi/home"
+ },
+ "rows": {
+  "3731:hints:1": {
+   "text": "Việc tưởng nhớ và thờ phượng Allah toàn năng tạo ra hoạt động trong tâm hồn và sự vui tươi của trái tim, xua tan sự lười biếng và thờ ơ, đồng thời loại bỏ nỗi thống khổ và hận thù, bởi vì nó trục xuất Shaytan, và ngăn cản sự quấy nhiễu của hắn.",
+   "version": "v1.19.0"
+  },
+  "3731:text": {
+   "text": "Ông Abu Huroiroh thuật lại rằng Thiên Sứ của Allah ﷺ nói: {Shaytan sẽ buộc ba nút thắt ở phía sau đầu của bất kỳ ai trong số các ngươi khi y đang ngủ. Trên mỗi nút thắt, nó sẽ đọc và thổi vào những lời ‘Đêm vẫn còn dài, vì vậy hãy ngủ yên.' Khi một người thức dậy và nhớ đến Allah, một nút thắt sẽ được gỡ ra, và khi y lấy nước Wudu, nút thắt thứ hai tiếp tục sẽ được gỡ, và khi y dâng lễ nguyện Salah thì nút thắt cuối cùng sẽ được gỡ bỏ, và sáng ra y sẽ trở thành một người tràn đầy năng lượng với một trái tim tốt lành; còn nếu không thì sáng ra y sẽ trở nên lười biếng với một trái tim không tốt lành.}",
+   "version": "v1.19.0"
+  },
+  "4177:text": {
+   "text": "Ông Abu Musa thuật lại rằng Nabi ﷺ nói: {Hình ảnh của người nhớ đến Thượng Đế của mình và người không nhớ đến Thượng Đế của mình giống như hình ảnh của người sống và người chết.} Và lời dẫn của Muslim: {Hình ảnh của một ngôi nhà trong đó Allah được tưởng nhớ và một ngôi nhà trong đó Allah không được nhớ đến giống như người sống và người chết.}",
+   "version": "v1.19.0"
+  },
+  "5485:hints:4": {
+   "text": "Bằng chứng chỉ ra rằng việc tụng niệm có thời gian cụ thể vào ban đêm, chẳng hạn như việc đọc hai câu Kinh cuối cùng của Chương Al-Baqarah, vì nó diễn ra vào ban đêm sau khi mặt trời lặn.",
+   "version": "v1.19.0"
+  },
+  "5490:hints:2": {
+   "text": "Tốt nhất nên đọc những lời Zdikr (tụng niệm) vào buổi sáng, từ lúc bình minh đến khi mặt trời mọc, và từ sau 'Asr cho đến trước khi mặt trời lặn - nghĩa là nếu đọc chúng vào buổi sáng sau khi mặt trời đã lên cao - sẽ được ban phước, và nếu đọc những lời này sau buổi trưa thì cũng được ban phước, và nếu nói chúng sau Maghrib cũng vậy, vì đó là thời gian để tụng niệm.",
+   "version": "v1.19.0"
+  },
+  "5503:hints:1": {
+   "text": "Người bề tôi nên cố gắng duy trì việc cầu nguyện Allah bằng lời Du'a này; bởi vì nó là bậc thầy trong việc tìm kiếm sự tha thứ.",
+   "version": "v1.19.0"
+  },
+  "5508:hints:4": {
+   "text": "Hướng dẫn về các lời tụng niệm toàn diện chỉ chứa ít từ nhưng mang lại ân phước và phần thưởng to lớn.",
+   "version": "v1.19.0"
+  },
+  "6076:hints:1": {
+   "text": "Sự tụng niệm này chỉ được nói ra trước khi ngủ đêm, và cách diễn đạt của nó theo Muslim qua lời thuật của Mu'azd từ Shu'bah: “Khi hai con đi ngủ vào ban đêm.”",
+   "version": "v1.19.0"
+  },
+  "6076:hints:4": {
+   "text": "Ibnu Hajar Al-Asqalani đã nói: Ai kiên trì trong công việc của mình sẽ không bị tổn hại bởi công việc nhiều, và điều đó cũng sẽ không gây khó khăn cho người đó, ngay cả khi người đó mệt mỏi.",
+   "version": "v1.19.0"
+  },
+  "6082:hints:0": {
+   "text": "Khuyến khích đọc chương Al-Ikhlas và hai chương Al-Mu'awwizdatain vào buổi sáng và buổi tối, và việc đọc đó là sự bảo vệ chống lại mọi điều xấu.",
+   "version": "v1.19.0"
+  },
+  "6093:hints:0": {
+   "text": "Khuyến khích đọc Zdikr này vào buổi sáng và buổi chiều. Để một người sẽ được bảo vệ, theo ý muốn của Allah toàn năng, khỏi bị bất ngờ gặp phải tai họa, tổn hại, tai họa hoặc những điều tương tự.",
+   "version": "v1.19.0"
+  },
+  "6167:hints:2": {
+   "text": "As-Sindi nói: Lời nói của Người ﷺ (Lạy Allah, xin bảo vệ bề tôi khỏi sự trừng phạt của Ngài) chỉ ra rằng người khôn ngoan nên coi giấc ngủ là phương tiện để tưởng nhớ đến cái chết và sự phục sinh sau đó.",
+   "version": "v1.19.0"
+  },
+  "6274:explanation:0": {
+   "text": "Nabi ﷺ đã nói rằng bất cứ ai đọc hai câu Kinh cuối cùng của chương Al-Baqarah vào ban đêm, Allah sẽ giúp người đó thoát khỏi những điều xấu và những điều căm ghét. Có lời giảng giải, nói: Nó đủ cho việc lễ nguyện Salah ban đêm; và có lời giảng giải, nói: Nó đủ cho những gì còn lại; và có lời giảng giải, nói: Chúng là phần ít nhất của việc đọc Kinh Qur'an trong lễ nguyện Salah ban đêm, và có lẽ mọi điều được đề cập đều đúng trong cách diễn đạt.",
+   "version": "v1.19.0"
+  },
+  "6274:hints:2": {
+   "text": "Thời gian của ban đêm bắt đầu từ lúc sau khi mặt trời đã lặn khuất và kết thúc khi ánh rạng đông ló dạng.",
+   "version": "v1.19.0"
+  },
+  "65060:hints:0": {
+   "text": "Khuyến khích đọc ba chương Kinh cuối của Qur’an, rồi phun nhẹ nước bọt vào lòng hai bàn tay, sau đó lau vuốt toàn cơ thể.",
+   "version": "v1.19.0"
+  }
+ }
+}

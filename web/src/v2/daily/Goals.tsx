@@ -10,7 +10,13 @@
 // morning and evening adhkar may be added as goals; «تم» pressed under a reminder is taken in while the page is open
 // (GOALS_EVENT, native/goal-device.ts). A tick, a goal removed or a reminder changed plans the alerts again, so a goal
 // done today is not reminded and a goal removed leaves no alert behind.
+// The way in (add-on 0072-add286 §5, Talal on build 40: «أهدافي … ما تغير فيها شيء»): the bell was not seen, so the app
+// writes «أضف تذكيرًا» at the head of the page (a reminder for anything: «أضف هدفًا» names it, then its reminder opens,
+// on) and under every goal (or its times, days and end once on), and «احفظ وأضف تذكيرًا» beside «أضف»; a goal's details
+// show under its name and in its alerts. The words come with the reminder's lazy part (goal-reminder-strings.ts), in the
+// app only.
 import { lazy, Suspense, useEffect, useState } from 'react'
+import type { GoalReminderText } from './goal-reminder-strings'
 import { Sheet } from '../../components/Sheet'
 import { daysDone, GOALS_EVENT, loadGoals, saveGoals, setDone, type Goal } from '../../daily/goals'
 import { platform } from '../../native/platform'
@@ -28,8 +34,8 @@ import { qadaStore } from '../wird/stores'
 import { WIRD } from '../wird/strings'
 import { useInk } from '../use-ink'
 
-const GoalBell = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalBell })))
-const GoalWhen = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalWhen })))
+const GoalRemind = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemind })))
+const GoalRemindNew = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemindNew })))
 const GoalConflict = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalConflict })))
 const GoalReminderSheet = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalReminderSheet })))
 type AdhkarPart = 'morning' | 'evening'
@@ -66,7 +72,19 @@ export function Goals() {
     return () => window.removeEventListener(GOALS_EVENT, again)
   }, [])
   const [remindFor, setRemindFor] = useState<string | null>(null)
-  const [adding, setAdding] = useState(false)
+  // the reminder opened from «أضف تذكيرًا»: it starts on
+  const [fresh, setFresh] = useState(false)
+  // «أضف هدفًا» opened from «أضف تذكيرًا»: the goal named there gets its reminder at once
+  const [adding, setAdding] = useState<false | 'goal' | 'remind'>(false)
+  const [rt, setRt] = useState<Record<string, GoalReminderText> | null>(null)
+  useEffect(() => {
+    if (remindersHere()) void import('./goal-reminder-strings').then((m) => setRt(m.GOAL_REMINDER_TEXT)).catch(() => undefined)
+  }, [])
+  const t = rt?.[lang]
+  const remind = (id: string, start = false) => {
+    setFresh(start)
+    setRemindFor(id)
+  }
   const qada = qadaStore.use()
   const [editing, setEditing] = useState(false)
   const [title, setTitle] = useState('')
@@ -78,22 +96,24 @@ export function Goals() {
     if (plan) replan(lang)
   }
   const w = WIDGET_STRINGS[lang]
-  const addAdhkar = (part: AdhkarPart) => {
-    update([...goals, { id: `g${Date.now().toString(36)}`, title: part === 'morning' ? w.morning : w.evening, createdAt: today, doneDays: [], target, adhkar: part }])
+  /** A goal added: its reminder opens next when it was asked for («أضف تذكيرًا», «احفظ وأضف تذكيرًا»). */
+  const added = (g: Goal, then: boolean) => {
+    update([...goals, g])
     setAdding(false)
+    if (then && remindersHere()) remind(g.id, true)
   }
+  const addAdhkar = (part: AdhkarPart) => added({ id: `g${Date.now().toString(36)}`, title: part === 'morning' ? w.morning : w.evening, createdAt: today, doneDays: [], target, adhkar: part }, adding === 'remind')
   const updatePrayed = (l: PrayedLog) => {
     setPrayedLog(l)
     savePrayed(l)
   }
   const editable = goals.length > 0 || !prayed.hidden
   const editingNow = editing && editable
-  const add = (name: string) => {
-    const t = name.trim()
-    if (!t) return
-    update([...goals, { id: `g${Date.now().toString(36)}`, title: t.slice(0, 80), createdAt: today, doneDays: [], target }])
+  const add = (name: string, then = adding === 'remind') => {
+    const n = name.trim()
+    if (!n) return
+    added({ id: `g${Date.now().toString(36)}`, title: n.slice(0, 80), createdAt: today, doneDays: [], target }, then)
     setTitle('')
-    setAdding(false)
   }
 
   return (
@@ -101,6 +121,11 @@ export function Goals() {
       <p className="dt-intro" ref={ink}>
         {s.goalsIntro} <b>{s.goalsIntroBold}</b>
       </p>
+      {remindersHere() && (
+        <Suspense fallback={null}>
+          <GoalRemindNew onOpen={() => setAdding('remind')} />
+        </Suspense>
+      )}
       <RamadanFastCard />
       {!prayed.hidden && <PrayedCard log={prayed} onChange={updatePrayed} editing={editingNow} />}
       <QadaCard />
@@ -134,27 +159,23 @@ export function Goals() {
                 )}
                 <span className="dt-goal-text">
                   <span className="dt-row-title">{g.title}</span>
+                  {g.note?.trim() && <span className="dt-row-sub dt-goal-note">{g.note.trim()}</span>}
                   <span className="dt-row-sub">{plural(s.doneOf, n, lang, { t: num(of, lang) })}</span>
-                  {remindersHere() && g.reminder !== undefined && (
-                    <Suspense fallback={null}>
-                      <GoalWhen goal={g} />
-                    </Suspense>
-                  )}
                   <span className="dt-bar" role="presentation">
                     <span style={{ width: `${Math.min(100, Math.round((100 * n) / of))}%` }} />
                   </span>
+                  {remindersHere() && !editingNow && (
+                    <Suspense fallback={<span aria-hidden="true" style={{ display: 'block', height: 50 }} />}>
+                      <GoalRemind goal={g} onOpen={() => remind(g.id, true)} />
+                    </Suspense>
+                  )}
                 </span>
-                {remindersHere() && !editingNow && (
-                  <Suspense fallback={<span aria-hidden="true" style={{ width: 44, height: 44, flex: "none" }} />}>
-                    <GoalBell goal={g} onOpen={() => setRemindFor(g.id)} />
-                  </Suspense>
-                )}
               </div>
             )
           })}
         </section>
       )}
-      <button type="button" className="dt-btn dt-btn-wide" onClick={() => setAdding(true)}>
+      <button type="button" className="dt-btn dt-btn-wide" data-testid="goal-add" onClick={() => setAdding('goal')}>
         <IcPlus />
         {s.addGoal}
       </button>
@@ -173,6 +194,7 @@ export function Goals() {
             goals={goals}
             open={!!remindFor}
             today={today}
+            fresh={fresh}
             onClose={() => setRemindFor(null)}
             onChange={(g) => update(goals.map((x) => (x.id === g.id ? g : x)))}
           />
@@ -181,7 +203,7 @@ export function Goals() {
         </Suspense>
       )}
 
-      <Sheet open={adding} onClose={() => setAdding(false)} title={s.addGoalTitle}>
+      <Sheet open={!!adding} onClose={() => setAdding(false)} title={adding === 'remind' && t ? t.newReminder : s.addGoalTitle}>
         {/* A goal of any name first (Talal 4 Dec 18:11: «هدف حر بأي اسم، لا من قائمة فقط»), then the list's. */}
         <form
           className="dt-form"
@@ -192,9 +214,10 @@ export function Goals() {
           }}
         >
           <label className="dt-search">
-            <span className="dt-label">{s.goalName}</span>
-            <input type="text" value={title} maxLength={80} onChange={(e) => setTitle(e.target.value)} />
+            <span className="dt-label">{adding === 'remind' && t ? t.remindWhat : s.goalName}</span>
+            <input type="text" value={title} maxLength={80} data-testid="goal-name" onChange={(e) => setTitle(e.target.value)} />
           </label>
+          {adding === 'remind' && t && <p className="dt-row-sub">{t.remindWhatHint}</p>}
           <fieldset className="dt-choices dt-choices-row">
             <legend className="dt-label">{s.goalDays}</legend>
             {TARGETS.map((n) => (
@@ -204,12 +227,19 @@ export function Goals() {
               </label>
             ))}
           </fieldset>
-          <button type="submit" className="dt-btn dt-btn-primary" disabled={!title.trim()}>
-            {s.save}
+          {/* From «أضف تذكيرًا» the one button goes on to the reminder; from «أضف هدفًا», «أضف» and, in the app, «احفظ وأضف تذكيرًا». */}
+          <button type="submit" className="dt-btn dt-btn-primary" disabled={!title.trim()} data-testid="goal-save">
+            {adding === 'remind' && t ? t.saveAndRemind : s.save}
           </button>
+          {adding === 'goal' && t && (
+            <button type="button" className="dt-btn dt-btn-wide" disabled={!title.trim()} data-testid="goal-save-remind" onClick={() => add(title, true)}>
+              {t.saveAndRemind}
+            </button>
+          )}
         </form>
         <div className="dt-chips">
-          {prayed.hidden && (
+          {/* «الصلوات الخمس» and «قضاء الصيام» have no reminder: not offered from «أضف تذكيرًا». */}
+          {adding !== 'remind' && prayed.hidden && (
             <button
               type="button"
               className="dt-chip"
@@ -221,7 +251,7 @@ export function Goals() {
               {s.prayedTitle}
             </button>
           )}
-          {!qada.owed && !qada.shown && (
+          {adding !== 'remind' && !qada.owed && !qada.shown && (
             <button
               type="button"
               className="dt-chip"

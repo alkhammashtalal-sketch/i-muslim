@@ -1712,7 +1712,8 @@
   "situations.graves.name": "游坟",
   "situations.graves.stages.0.items.0.intro": "游坟时，说：",
   "situations.marriage.name": "祝贺婚姻",
-  "situations.marriage.stages.0.items.0.intro": "对新婚的人说："
+  "situations.marriage.stages.0.items.0.intro": "对新婚的人说：",
+  "situations.sleep.stages.0.items.11.intro": "向右侧卧，然后说："
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "依照圣训原文",
@@ -1984,7 +1985,31 @@
   "hisnLabel": "记念词的意思",
   "hisnBook": "穆斯林的堡垒",
   "humanTr": "人工翻译",
-  "noApprovedTr": "这段记念词尚无您所用语言的认可译文"
+  "noApprovedTr": "这段记念词尚无您所用语言的认可译文",
+  "cat.night": "夜间记念词"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "其贵",
+  "virtueNone": "此记念词没有确证的特别贵处；记念真主的一般贵处：",
+  "virtueOther": "出自另一段圣训：",
+  "virtueCount": "次数：{times}",
+  "virtueWhen": "时间：{when}",
+  "explainLabel": "百科解释",
+  "explainInLang": "百科中以您的语言所作的解释",
+  "timesLabel": "何时念诵",
+  "timesDiffer": "关于其时间，学者有不止一种说法；以下是他们的原话及出处：",
+  "timesBinbaz": "伊本·巴兹，《{series}》，教法意见 {n}",
+  "timesHde": "百科，第 {n} 段圣训的解释",
+  "noApprovedText": "这段文字尚无您所用语言的认可译文",
+  "timeName.morning": "早晨",
+  "timeName.evening": "傍晚",
+  "timeName.night": "夜间",
+  "binbazSeries.noor": "道路之光",
+  "binbazSeries.duroos": "课程中的教法意见",
+  "timeName.sleep": "睡前",
+  "timeName.waking": "醒来时",
+  "timesUthaymeen": "伊本·欧赛敏，教法意见 {n}",
+  "versionLabel": "版本 {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "检查您的理解",
@@ -3298,6 +3323,21 @@
   "bothNote": "每个时刻只提醒一次：离礼拜时间提醒不到半小时的你的时间，交给那条提醒。",
   "keepBoth": "两者都保留",
   "timesNote": "在其中一条上点“已完成”，当天其余的就不会再来。",
+  "addReminder": "添加提醒",
+  "newReminder": "新提醒",
+  "remindWhat": "你想记住什么？",
+  "remindWhatHint": "一个目标，或任何你想记住的事。",
+  "saveAndRemind": "保存并添加提醒",
+  "pageHint": "为任何目标或其他事情提醒自己：时间、日期、持续多久，用闹钟或通知。",
+  "spanUntil": "直到某日",
+  "spanCount": "固定时长",
+  "unitDays": "天",
+  "unitWeeks": "周",
+  "weeksCount": "周数",
+  "until": "直到{d}",
+  "note": "详情",
+  "noteHint": "在通知中显示于名称下方，在闹钟中显示于名称之后。",
+  "homeLine": "在你选定的时间提醒，适用于任何目标或任何事",
   "summary": "{t}，{r}",
   "privacy": "提醒只在您的手机上设置，任何相关内容都不会传给我们。"
  },
@@ -3329,5 +3369,15 @@
   "13": "孝敬父母的教法规定是什么？",
   "14": "什么是盖德尔夜？",
   "15": "安拉会饶恕一切罪过吗？"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "本月礼拜时间表",
+  "prev": "上个月",
+  "next": "下个月",
+  "thisMonth": "本月",
+  "colDate": "日期",
+  "colHijri": "伊斯兰历",
+  "share": "分享时间表",
+  "shareTitle": "礼拜时间 — {m}"
  }
 }

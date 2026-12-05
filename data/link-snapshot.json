@@ -1,6 +1,6 @@
 {
  "about": "The app-wide link check (add-on 0072-add157 §2.4; scripts/links/check-links.mjs): each link the app shows, its HTTP status after redirects, the final URL when it moved, and for each quote attached to it (by the first 16 hex digits of the SHA-256 of its folded letters) whether the page holds it. Written by --live --write; read by worker/test/links-157.test.ts.",
- "checked": "2026-12-01",
+ "checked": "2026-12-04",
  "held": {
   "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal in relay/w1/0072-review-queue/disputed-157/links.md. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/nastaleeq-reading, which answers 404.",
   "https://fonts.qurancomplex.gov.sa/ten-readings": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/ten-readings, which answers 404.",
@@ -148,6 +148,11 @@
     "79212ebcf742b3d0": true
    }
   },
+  "https://binbaz.org.sa/fatwas/11412/وقت-قراءة-اذكار-المساء": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/11412/%D9%88%D9%82%D8%AA-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%A7%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1"
+  },
   "https://binbaz.org.sa/fatwas/1159/%D8%AD%D9%83%D9%85-%D8%AF%D8%B9%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%AA%D8%A7%D8%AD-%D9%81%D9%8A-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%86%D8%A7%D8%B2%D8%A9": {
    "status": 200,
    "ok": true,
@@ -282,6 +287,11 @@
    "quotes": {
     "55d533eeb80f6626": true
    }
+  },
+  "https://binbaz.org.sa/fatwas/14478/وقت-اذكار-الصباح-والمساء": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/14478/%D9%88%D9%82%D8%AA-%D8%A7%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1"
   },
   "https://binbaz.org.sa/fatwas/15824/حكم-الاحتفال-بليلة-النصف-من-شعبان": {
    "status": 200,
@@ -472,6 +482,11 @@
    "quotes": {
     "bf0712b39308f99c": true
    }
+  },
+  "https://binbaz.org.sa/fatwas/28124/ما-وقت-اذكار-المساء": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/28124/%D9%85%D8%A7-%D9%88%D9%82%D8%AA-%D8%A7%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1"
   },
   "https://binbaz.org.sa/fatwas/2912/%D8%AD%D9%83%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D8%B3%D9%88%D8%B1%D8%A9-%D9%85%D8%B9-%D8%A7%D9%84%D9%81%D8%A7%D8%AA%D8%AD%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B1%D9%83%D8%B9%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%84%D8%AB%D8%A9-%D9%88%D8%A7%D9%84%D8%B1%D8%A7%D8%A8%D8%B9%D8%A9": {
    "status": 200,
@@ -736,10 +751,31 @@
     "666ef6dc0a217a3d": true
    }
   },
+  "https://binbaz.org.sa/fatwas/9949/وقت-اداء-اذكار-الصباح-والمساء": {
+   "status": 200,
+   "ok": true,
+   "final": "https://binbaz.org.sa/fatwas/9949/%D9%88%D9%82%D8%AA-%D8%A7%D8%AF%D8%A7%D8%A1-%D8%A7%D8%B0%D9%83%D8%A7%D8%B1-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1"
+  },
   "https://binothaimeen.net": {
    "status": 200,
    "ok": true,
    "final": "https://binothaimeen.net/"
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D8%AA%D9%82%D8%A7%D9%84%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1%20%D8%9F/c7faf621-dbde-45f0-9649-edb2ee3fa17a?CategoryTree=true": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%85%D8%AA%D9%89%20%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/5d3a162c-ee6b-4e73-a32d-5341f7fa4860?CategoryTree=true": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%87%D9%84%20%D8%AA%D9%82%D8%B1%D8%A3%20%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%B9%D9%86%D8%AF%20%D8%A7%D9%84%D9%86%D9%88%D9%85%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%86%D9%87%D8%A7%D8%B1%20%D8%9F/c1a7ee32-aa6a-4d49-ac0a-1f181f6855d5?CategoryTree=true": {
+   "status": 200,
+   "ok": true
+  },
+  "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D9%88%D8%A7%D9%84%D8%A3%D8%AF%D8%B9%D9%8A%D8%A9/%D9%88%D9%82%D8%AA%20%D8%A3%D8%B0%D9%83%D8%A7%D8%B1%20%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD%20%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A1/7a36f583-f293-47d5-acd6-a3a7fa6b8738?CategoryTree=true": {
+   "status": 200,
+   "ok": true
   },
   "https://binothaimeen.net/ar/voice_library/lessonDetails/%D8%A7%D9%84%D8%AA%D8%B4%D9%87%D8%AF%20%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85/%D8%AD%D9%83%D9%85%20%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9%20%D9%84%D9%81%D8%B8%D8%A9%20%D9%88%D8%A8%D8%B1%D9%83%D8%A7%D8%AA%D9%87%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%AA%D8%B3%D9%84%D9%8A%D9%85%20%D9%85%D9%86%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9/a50daa95-6f0a-44c8-94b1-7a63eb28e3c0?CategoryTree=true": {
    "status": 200,
@@ -2055,6 +2091,10 @@
    "ok": true
   },
   "https://d1.islamhouse.com/data/am/ih_books/single/risala_am_hisnulmuslim.pdf": {
+   "status": 200,
+   "ok": true
+  },
+  "https://d1.islamhouse.com/data/ar/ih_books/single_01/ar_Hisn_Almuslim.docx": {
    "status": 200,
    "ok": true
   },
@@ -4729,11 +4769,19 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/5485": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/5486": {
    "status": 200,
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/5488": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/5490": {
    "status": 200,
    "ok": true
   },
@@ -5259,6 +5307,10 @@
    "ok": true
   },
   "https://hadeethenc.com/ar/browse/hadith/6259": {
+   "status": 200,
+   "ok": true
+  },
+  "https://hadeethenc.com/ar/browse/hadith/6260": {
    "status": 200,
    "ok": true
   },
@@ -6896,6 +6948,10 @@
    "status": 200,
    "ok": true
   },
+  "https://hadeethenc.com/ar/browse/hadith/66086": {
+   "status": 200,
+   "ok": true
+  },
   "https://hadeethenc.com/ar/browse/hadith/66093": {
    "status": 200,
    "ok": true
@@ -8522,6 +8578,10 @@
    "ok": true
   },
   "https://islamhouse.com/ar/books/111275/": {
+   "status": 200,
+   "ok": true
+  },
+  "https://islamhouse.com/ar/books/2522/": {
    "status": 200,
    "ok": true
   },

@@ -1,0 +1,70 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "pt",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/pt/home"
+ },
+ "rows": {
+  "3731:hints:1": {
+   "text": "A lembrança de Allah e a Sua adoração trazem vitalidade à alma, expansão do peito, afastam a preguiça e a indolência, e removem as preocupações e a ira, pois afastam o satanás, que é a fonte de suas sugestões.",
+   "version": "v1.29.0"
+  },
+  "3731:text": {
+   "text": "Abu Hurairah - Que ALLAH esteja satisfeito com ele - narrou que o Mensageiro de ALLAH - Que a paz e bênçãos de ALLAH estejam sobre ele - disse: \"O diabo dá três nós na nuca de um de vocês quando ele está dormindo. Ele dá a cada nó: 'Esta é uma noite longa, então durma!' Se ele acordar e lembrar de Allah, um nó será desfeito. Se ele fizer ablução (wudu), outro nó será desfeito. E se ele rezar, o terceiro nó será desfeito. Então, ele acorda energizado e com o coração puro. Caso contrário, ele acorda com o coração pesado, preguiçoso.\"",
+   "version": "v1.29.0"
+  },
+  "4177:text": {
+   "text": "Abu Mussa - Que ALLAH esteja satisfeito com ele - narrou: O Profeta - Que a paz e bênçãos de ALLAH estejam sobre ele - disse: “O exemplo daquele que se recorda do seu Senhor, em comparação com aquele que não recorda, é como o exemplo de uma criatura viva comparada a um morto”; e na versão de Musslim: “O exemplo da casa em que se lembra de Allah, em comparação com a casa em que não se lembra de Allah é como o exemplo de uma (criatura) viva comparada a um morto.”",
+   "version": "v1.29.0"
+  },
+  "5485:hints:4": {
+   "text": "O que a evidência indica é que algumas formas de recordação têm um tempo específico durante a noite, como a recitação dos últimos dois versículos do Surah Al-Baqarah, que deve ser feita à noite após o pôr do sol.",
+   "version": "v1.29.0"
+  },
+  "5490:hints:2": {
+   "text": "O melhor momento para recitar os Azhkar (lembranças de Allah) é pela manhã, desde o nascer da aurora até o nascer do sol, no início do dia. E no período da tarde, após o Âsr até antes do pôr do sol. Se alguém disser as Azhkar depois disso, ou seja, pela manhã após a elevação do sol, isso será aceite; e se disser após o meio-dia, será aceite; e se disser após o Maghrib, também será aceite, pois esse ainda é um tempo para a lembrança.",
+   "version": "v1.29.0"
+  },
+  "5503:hints:1": {
+   "text": "O servo deve se empenhar em fazer essa súplica a Allah, pois ela é o \"mestre\" das súplicas de perdão (Sayyid al-Istighfar).",
+   "version": "v1.29.0"
+  },
+  "5508:hints:4": {
+   "text": "Orientação para utilizar expressões concisas e abrangentes que, apesar de poucas em palavras, trazem imensa virtude e recompensa.",
+   "version": "v1.29.0"
+  },
+  "6076:hints:1": {
+   "text": "Este zhikr (recordação de Allah) deve ser dito somente ao dormir à noite. No relato de Musslim, narrado por Mu'adh de Shu'bah, é mencionado: “Quando se deitarem à noite.”",
+   "version": "v1.29.0"
+  },
+  "6076:hints:4": {
+   "text": "Ibn Hajar Al-Assqalani disse: Aquele que persiste na prática do zhikr não será prejudicado pela quantidade de trabalho, nem sentirá dificuldade, mesmo que se canse.",
+   "version": "v1.29.0"
+  },
+  "6082:hints:0": {
+   "text": "\"A recomendação de recitar o Surah Al-Ikhlas (Capítulo da Sinceridade) e os dois últimos Surah's de proteção (Al-Falaq e An-Nas) pela manhã e à noite, pois elas são uma proteção contra todo mal.\"",
+   "version": "v1.29.0"
+  },
+  "6093:hints:0": {
+   "text": "Recomenda-se recitar esse Zhikr (lembrança) pela manhã e á noite para que a pessoa seja protegida, com a permissão de Allah, de qualquer calamidade repentina, infortúnio ou algo similar.",
+   "version": "v1.29.0"
+  },
+  "6167:hints:2": {
+   "text": "O estudioso As-Sindi comentou: \"Esta súplica ensina que uma pessoa sábia deve usar o momento do sono para lembrar da morte e da ressurreição que virá depois dele.\"",
+   "version": "v1.29.0"
+  },
+  "6274:explanation:0": {
+   "text": "O Profeta, que a paz e bênçãos de ALLAH estejam sobre ele, informou que quem recitar os dois últimos versos da Surat Al-Baqarah à noite, Allah protegê-lo-á do mal e do dano. Diz-se também que são suficientes para ele no lugar do Qiyamul-Layl (Swaláh facultativo à noite). Diz-se também que lhe são suficientes no lugar de todos os dhikrs regulares. Outros dizem que são a quantidade mínima suficiente de recitação do Alcorão em Qiyamul-Layl. Existem ainda outras opiniões, mas talvez tudo o que foi mencionado esteja correto e incluído no texto do Hadith.",
+   "version": "v1.29.0"
+  },
+  "6274:hints:2": {
+   "text": "A noite começa ao pôr do sol e termina ao amanhecer.",
+   "version": "v1.29.0"
+  },
+  "65060:hints:0": {
+   "text": "Recomenda-se recitar a Surah Al-Ikhlas e Al-Mu'awwidhathayn antes de dormir, soprar com eles e esfregar o máximo possível do corpo.",
+   "version": "v1.29.0"
+  }
+ }
+}

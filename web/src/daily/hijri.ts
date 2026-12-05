@@ -3,7 +3,7 @@
 // When the engine lacks Umm al-Qura (Intl.supportedValuesOf('calendar')), nothing is shown: no fallback table.
 // Offsets: the user's (±1/±2) plus a global one from the server's config, set after the Supreme Court's announcement.
 
-import { numberLocale } from '../i18n/digits'
+import { namedHijriFormat, numberLocale } from '../i18n/digits'
 
 export const HIJRI_NOTE = 'وفق تقويم أم القرى، والعبرة في رمضان والعيدين بإعلان المحكمة العليا'
 
@@ -41,7 +41,7 @@ export function hijriParts(at: Date, offsetDays = 0, timeZone?: string): { day: 
 export function hijriText(at: Date, lang = 'ar', offsetDays = 0, timeZone?: string): string | null {
   if (!umalquraSupported()) return null
   const tag = numberLocale(lang, { ca: 'islamic-umalqura', region: lang === 'ar' ? 'SA' : undefined })
-  return new Intl.DateTimeFormat(tag, { day: 'numeric', month: 'long', year: 'numeric', ...(timeZone ? { timeZone } : {}) }).format(new Date(at.getTime() + offsetDays * DAY))
+  return namedHijriFormat(new Intl.DateTimeFormat(tag, { day: 'numeric', month: 'long', year: 'numeric', ...(timeZone ? { timeZone } : {}) }), new Date(at.getTime() + offsetDays * DAY), 'long')
 }
 
 /** The total offset: the user's (clamped to ±2) plus the server's global one (clamped to ±2). */

@@ -1734,7 +1734,8 @@
   "situations.graves.name": "د قبرونو زیارت",
   "situations.graves.stages.0.items.0.intro": "کله چې د قبرونو زیارت ته ځئ، ووایاست:",
   "situations.marriage.name": "د واده مبارکي",
-  "situations.marriage.stages.0.items.0.intro": "هغه چا ته چې واده یې کړی، ووایاست:"
+  "situations.marriage.stages.0.items.0.intro": "هغه چا ته چې واده یې کړی، ووایاست:",
+  "situations.sleep.stages.0.items.11.intro": "پر ښي اړخ پرېوځئ، بیا ووایاست:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "د حدیث په الفاظو",
@@ -2009,7 +2010,31 @@
   "hisnLabel": "د ذکر مانا",
   "hisnBook": "حصن المسلم",
   "humanTr": "د خلکو ژباړه",
-  "noApprovedTr": "د دې ذکر په ستاسو ژبه تر اوسه منل شوې ژباړه نشته"
+  "noApprovedTr": "د دې ذکر په ستاسو ژبه تر اوسه منل شوې ژباړه نشته",
+  "cat.night": "د شپې اذکار"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "د هغه فضیلت",
+  "virtueNone": "د هغه لپاره ځانګړی فضیلت نه دی ثابت شوی؛ په عام ډول د ذکر فضیلت:",
+  "virtueOther": "له بل حدیث څخه:",
+  "virtueCount": "شمېر: {times}",
+  "virtueWhen": "وخت: {when}",
+  "explainLabel": "د پوهنغونډ شرح",
+  "explainInLang": "په پوهنغونډ کې ستاسو په ژبه د هغه شرح",
+  "timesLabel": "کله ویل کېږي",
+  "timesDiffer": "د هغو د وخت په اړه د علماوو له یوه زیات قولونه دي؛ دا یې خبرې له سرچینو سره دي:",
+  "timesBinbaz": "ابن باز، {series}، فتوا {n}",
+  "timesHde": "پوهنغونډ، د {n} حدیث شرح",
+  "noApprovedText": "د دې متن په ستاسو ژبه تر اوسه منل شوې ژباړه نشته",
+  "timeName.morning": "سهار",
+  "timeName.evening": "ماښام",
+  "timeName.night": "شپه",
+  "binbazSeries.noor": "نور على الدرب",
+  "binbazSeries.duroos": "د درسونو فتواوې",
+  "timeName.sleep": "د ویده کېدو پر مهال",
+  "timeName.waking": "د راویښېدو پر مهال",
+  "timesUthaymeen": "ابن عثیمین، فتوا {n}",
+  "versionLabel": "نسخه {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",
@@ -3327,6 +3352,21 @@
   "bothNote": "د هرې شېبې لپاره یو خبرتیا: ستاسو هغه وخت چې د لمانځه د وخت له یادونې نیم ساعت کم واټن لري، هماغې یادونې ته پرېښودل کېږي.",
   "keepBoth": "دواړه دې پاتې شي",
   "timesNote": "که په یوه یې «بشپړ شو» کېکاږئ، د هغې ورځې پاتې نه راځي.",
+  "addReminder": "یادونه ورزیاته کړئ",
+  "newReminder": "نوې یادونه",
+  "remindWhat": "څه غواړئ چې په یاد مو وي؟",
+  "remindWhatHint": "یوه موخه، یا هر هغه څه چې غواړئ یاد یې ولرئ.",
+  "saveAndRemind": "خوندي یې کړئ او یادونه ورزیاته کړئ",
+  "pageHint": "هره موخه یا بل هر څه ځان ته را په یاد کړئ: وخت، ورځې، موده، د زنګ یا خبرتیا په توګه.",
+  "spanUntil": "تر یوې نېټې",
+  "spanCount": "ټاکلې موده",
+  "unitDays": "ورځې",
+  "unitWeeks": "اونۍ",
+  "weeksCount": "د اونیو شمېر",
+  "until": "تر {d}",
+  "note": "جزئیات",
+  "noteHint": "په خبرتیا کې د هغې د نوم لاندې، او په زنګ کې د نوم وروسته ښکاري.",
+  "homeLine": "ستاسو په غوره کړي وخت یادونې، د هرې موخې یا هر څه لپاره",
   "summary": "{t}، {r}",
   "privacy": "یادونې یوازې ستاسو په موبایل کې ټاکل کېږي، او له هغو څخه موږ ته هېڅ نه رسېږي."
  },
@@ -3358,5 +3398,15 @@
   "13": "له مور او پلار سره د نېکۍ حکم څه دی؟",
   "14": "د قدر شپه څه ده؟",
   "15": "ایا الله ټول ګناهونه بخښي؟"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "د میاشتې د لمانځه وختونه",
+  "prev": "تېره میاشت",
+  "next": "راتلونکې میاشت",
+  "thisMonth": "دا میاشت",
+  "colDate": "نېټه",
+  "colHijri": "هجري",
+  "share": "جدول شریک کړئ",
+  "shareTitle": "د لمانځه وختونه — {m}"
  }
 }

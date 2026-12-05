@@ -73,7 +73,8 @@ test('every situation\'s every dhikr: its words as in the table, in its form', a
   await preview(page)
   for (const s of SITS) {
     await page.goto(`/mawaqif/${s.id}?lang=ar`)
-    const items = s.stages.flatMap((st) => st.items)
+    // add-on 0072-add279: a proposed item is not shown until reviewed (mawaqif-model.ts)
+    const items = s.stages.flatMap((st) => st.items).filter((it) => !(it as { proposed?: string }).proposed)
     for (let i = 0; i < items.length; i++) {
       const it = items[i] as Item & { kind?: string; quran?: unknown; asides?: boolean[] }
       // The words to say in the gold box; a hadith's own wording of what to do as a quote under «بلفظ الحديث»

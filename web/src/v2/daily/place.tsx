@@ -99,19 +99,45 @@ export async function nearestCity(p: { lat: number; lng: number }, lang?: Lang):
   return best
 }
 
-/** The place's name for the interface: the chosen city, or for a located place the nearest city if any. */
+/** A picked city's row in the list: the place keeps the row's own coordinates. */
+const rowOf = (rows: CityRow[], p: Place) => rows.find((r) => r[2] === p.lat && r[3] === p.lng && (!p.country || r[4] === p.country)) ?? null
+
+/** The place's name in a language (1.3.2 item 2.3, decision 443): a picked city's name was written in the language it was
+ *  picked in («Riyadh» picked in English stayed Latin in the Chinese interface); here it is the list's name in this
+ *  language where GeoNames has one (cityName), else the name it was saved with. A located place: its nearest city. */
+export async function placeNameIn(place: Place, lang: Lang): Promise<string | null> {
+  if (place.source === 'city') {
+    if (place.nameLang === lang) return place.name ?? null
+    await loadCityNames(lang).catch(() => undefined)
+    const row = rowOf(await loadCities().catch(() => [] as CityRow[]), place)
+    return row ? cityName(row, lang) : (place.name ?? null)
+  }
+  const r = await nearestCity(place, lang).catch(() => null)
+  return r ? cityName(r, lang) : null
+}
+
+/** The place's name for the interface: the chosen city in the interface language, or for a located place the nearest city
+ *  if any. A picked city's name found again in a new language is kept with the place (savePlace, no event: the place is
+ *  the same), so the list is not fetched again on the next start. */
 export function usePlaceName(place: Place | null): string | null {
   const { lang } = useI18n()
-  const [near, setNear] = useState<string | null>(null)
+  const [found, setFound] = useState<{ of: Place; lang: Lang; name: string | null } | null>(null)
   useEffect(() => {
     let alive = true
-    if (place?.source === 'gps') nearestCity(place, lang).then((r) => alive && setNear(r ? cityName(r, lang) : null))
+    if (place && !(place.source === 'city' && place.nameLang === lang))
+      void placeNameIn(place, lang).then((name) => {
+        if (!alive) return
+        setFound({ of: place, lang, name })
+        const now = savedPlace()
+        if (place.source === 'city' && name && now && now.source === 'city' && now.lat === place.lat && now.lng === place.lng) savePlace({ ...now, name, nameLang: lang })
+      })
     return () => {
       alive = false
     }
   }, [place, lang])
   if (!place) return null
-  return place.source === 'city' ? (place.name ?? null) : near
+  if (found && found.of === place && found.lang === lang) return found.name
+  return place.source === 'city' ? (place.name ?? null) : null
 }
 
 /** «حدّد مكانك»: the browser's location (on this tap only) or a city from the list. */
@@ -173,7 +199,7 @@ export function PlaceSheet({ open, onClose, onPick }: { open: boolean; onClose: 
           <ul className="dt-city-list">
             {found.map((r) => (
               <li key={`${r[0]}|${r[2]}|${r[3]}`}>
-                <button type="button" onClick={() => onPick({ lat: r[2], lng: r[3], timeZone: r[5], name: cityName(r, lang), source: 'city', country: r[4] })}>
+                <button type="button" onClick={() => onPick({ lat: r[2], lng: r[3], timeZone: r[5], name: cityName(r, lang), nameLang: lang, source: 'city', country: r[4] })}>
                   <span className="dt-city-name">{cityName(r, lang)}</span>
                   <span className="dt-city-sub" dir="ltr">
                     {r[0] !== cityName(r, lang) ? `${r[0]} · ` : ''}

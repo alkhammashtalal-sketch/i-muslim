@@ -30,6 +30,7 @@ import AFTER_RAIN from '../../../../../data/sky-after-rain.json'
 import { SkyCard } from './SkyCard'
 import { openToday } from '../../daily/Screen'
 import { SOURCES_PATH } from '../../sources/place'
+import { usePlaceName } from '../../daily/place'
 import { creditText, weatherCard } from './weather-credit'
 import { watchIdle } from './idle'
 
@@ -125,6 +126,8 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const place = useMemo(() => placeNow, [placeNow?.lat, placeNow?.lng, placeNow?.timeZone, placeNow?.name])
   const where = place ?? STAND_IN
+  // the place's name in the interface language (1.3.2 item 2.3), for the scene's label
+  const placeNameNow = usePlaceName(place)
   const offset = useHijriOffset()
   // the city's weather (add-on 0072-add140 §5): only for a chosen city, from the device first, refreshed in the background
   const [wx, setWx] = useState<WeatherNow | null>(null)
@@ -582,7 +585,7 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
   const clip = geo ? `polygon(${windowOutline(geo.view.clip, CX, CY).map(([x, y]) => `${x.toFixed(1)}px ${y.toFixed(1)}px`).join(', ')})` : undefined
   clipRef.current = clip ?? ''
   const zoomed = zoom.k > 1
-  const placeName = place?.name ?? (place ? '' : STAND_IN.name)
+  const placeName = (place ? placeNameNow : STAND_IN.name) ?? ''
   return (
     <>
       <section ref={box} className={`sky-top is-${instrument} t-${time} ink-${L.ink}${reduced() ? ' is-still' : ''}${wx ? ` wx-${wx.state}` : ''}`} style={{ height: Hs }} aria-label={fill(t.scene, { place: placeName })} data-testid="sky-top" data-time={time} data-weather={wx?.state ?? ''}>

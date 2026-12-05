@@ -1,0 +1,70 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "bs",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/bs/home"
+ },
+ "rows": {
+  "3731:hints:1": {
+   "text": "b) Spominjanje Allaha Uzvišenog i Njegovo obožavanje uzrokuju živahnost i čilost duše, širinu prsa, a tjeraju lijenost i tromost, te uklanjaju tugu. Ovo udaljava šejtana, a to je dio njegovih spletki.",
+   "version": "v1.45.0"
+  },
+  "3731:text": {
+   "text": "Od Ebu Hurejre, radijallahu anhu, prenosi se da je Allahov Poslanik, sallallahu 'alejhi ve sellem, kazao: \"Kada neko od vas zaspi, šejtan mu na potiljku zaveže tri čvora i pri vezivanju svakog kaže: 'Pred tobom je duga noć, pa spavaj!'  Ukoliko se probudi pa spomene Uzvišenog Allaha, odriješi mu se jedan čvor; pa ako uzme abdest, odriješi se još jedan čvor; pa ako klanja, odriješi se i treći čvor, i on osvane čio i raspoložen. U protivnom, osvane lošeg raspoloženja, i lijen.\"",
+   "version": "v1.45.0"
+  },
+  "4177:text": {
+   "text": "Od Ebu Musaa prenosi se da je rekao: \"Vjerovjesnik, sallallahu alejhi ve sellem, kaže: 'Onaj ko spominje svoga Gospodara i onaj ko Ga ne spominje, oni su poput živog čovjeka i mrtvog.'\" U predaji kod Muslima stoji: \"Kuća u kojoj se spominje Allah i kuća u kojoj se On ne spominje su poput živog čovjeka i mrtvog.\"",
+   "version": "v1.45.0"
+  },
+  "5485:hints:4": {
+   "text": "e) Zikr za koji postoji dokaz da se uči u precizirano vrijeme tokom noći, poput dva posljednja ajeta sure Al-Bakara, može se izgovarati već od zalaska Sunca.",
+   "version": "v1.45.0"
+  },
+  "5490:hints:2": {
+   "text": "c) Najbolje vrijeme za izgovaranje zikrova ujutro je od trenutka pojave zore pa do izlaska Sunca, a zatim nakon ikindije do zalaska Sunca. Ako se zikrovi izgovore i nakon tog vremena, na primjer ujutro nakon izlaska Sunca ili nakon podne, to je također ispravno. Također, zikrovi se mogu izgovarati i nakon akšama, što je također prihvatljivo, jer je to vrijeme kada se treba spominjati Allah.",
+   "version": "v1.45.0"
+  },
+  "5503:hints:1": {
+   "text": "Čovjek treba nastojati da od Allaha traži oprost na ovaj način, jer je ovo sejjidul istigfar (prvak istigfara - najbolji oblik traženja oprosta).",
+   "version": "v1.45.0"
+  },
+  "5508:hints:4": {
+   "text": "Ukazivanje na sažete izraze koji sadrže malo riječi, a donose veliku vrijednost i obilnu nagradu.",
+   "version": "v1.45.0"
+  },
+  "6076:hints:1": {
+   "text": "Ovaj zikr se izgovara samo pred spavanje tokom noći jer na to konkretno ukazuje hadis.",
+   "version": "v1.45.0"
+  },
+  "6076:hints:4": {
+   "text": "Ibn Hadžer el-Askalani je kazao: \"Ko bude ustrajno izgovarao ovaj zikr, neće mu naštetiti mnogo posla niti će mu biti preteško, pa makar se i umorio.\"",
+   "version": "v1.45.0"
+  },
+  "6082:hints:0": {
+   "text": "Pohvalno je učiti sure el-Ihlas, el-Felek i en-Nas ujutro i navečer. To čovjeku pruža zaštitu od svakog zla.",
+   "version": "v1.45.0"
+  },
+  "6093:hints:0": {
+   "text": "a) Preporučuje se izgovaranje ovog zikra ujutro i navečer, kako bi čovjek, uz Allahovu volju, bio zaštićen od iznenadnih nesreća, nevolja ili sličnih neugodnosti.",
+   "version": "v1.45.0"
+  },
+  "6260:text": {
+   "text": "Ebu Hurejre, prenosi da je Poslanik, sallallahu 'alejhi ve sellem, kazao: \"U Kur'anu ima trideset ajeta koji će se zagovorati za čovjeka, sve dok mu ne bude oprošteno. To je sura El-Mulk (Tebarekellezi bi jedihil-mulk).“ U verziji kod Ebu Davuda stoji: \"koja se zagovara.\"",
+   "version": "v1.45.0"
+  },
+  "6274:explanation:0": {
+   "text": "Allahov Poslanik, sallallahu alejhi ve sellem, nas obavještava da onaj ko prouči zadnja dva ajeta sure el-Bekare navečer, Uzvišeni će ga zaštititi od svakoga zla. Po drugim mišljenjima, ova dva ajeta moći će mu zamijeniti noćni namaz, ili ostale zikrove ili će se sa njima ispuniti minimalna mjera koja je potrebna da se Kur'an navečer prouči i tako dalje. Moguće je i da su svi ovi stavovi ispravni budući da je izraz u hadisu općenitog karaktera.",
+   "version": "v1.45.0"
+  },
+  "6274:hints:2": {
+   "text": "Noć počinje od zalaska Sunca i traje do nastupa prave zore.",
+   "version": "v1.45.0"
+  },
+  "65060:hints:0": {
+   "text": "Pohvalno je, prije spavanja proučiti u sakupljene šake sure El-Ihlas, el-Felek i En-Nas, pljucnuti u njih i potrati sa njima tijelo koliko je čovjek u mogućnosti.",
+   "version": "v1.45.0"
+  }
+ }
+}
