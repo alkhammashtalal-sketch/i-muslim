@@ -751,6 +751,9 @@
 }
 .mh-ask textarea::placeholder {
   color: #6b5636;
+  /* whole, not the card's 55 %: «اكتب سؤالك» at 6.2:1 on the capsule's cream (AA), its ink as clear as typed text's
+   * (add-on 0072-add286 §3; at 55 % it read 2.4:1 and its thin tails faded) */
+  opacity: 1;
 }
 /* the text-in-frame rule (add255 §5): a suggestion longer than the frame wraps in it, never clipped (English at
  * 320 px, v2-0070-fit); the box holds the longest suggestion whole (AskCard.tsx fit) */
@@ -772,7 +775,9 @@
   align-items: center;
   gap: 4px;
   margin: 0;
-  padding-inline-end: 5px;
+  /* the send's circle concentric with the capsule's round end (add-on 0072-add286 §3): 7 px from its edge as from its
+   * top and bottom (54 − 40 = 2 × 7); 5 px put the arrow too far to the edge */
+  padding-inline-end: 7px;
   position: relative;
   z-index: 1;
 }
@@ -863,7 +868,7 @@
 .mh-ask form.is-stacked .ask-actions {
   grid-column: 1;
   grid-row: 3;
-  padding: 0 5px 7px;
+  padding: 0 7px 7px;
 }
 .mh-chip {
   margin-top: 14px;
@@ -892,6 +897,10 @@
 [dir='rtl'] .mh-strip {
   -webkit-mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent);
   mask-image: linear-gradient(to left, #000 calc(100% - 32px), transparent);
+}
+/* while it drifts by itself (MihrabHome.tsx driftStrip) nothing snaps it back; held, it turns a chip at a time */
+.mh-strip.is-drifting {
+  scroll-snap-type: none;
 }
 .mh-strip::-webkit-scrollbar {
   display: none;

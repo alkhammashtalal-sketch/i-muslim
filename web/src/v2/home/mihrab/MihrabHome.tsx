@@ -6,7 +6,7 @@
 // clock, the qibla gem's compass. Motion (CLAUDE.md §11 exceptions in Talal's approved board, listed for him): the
 // arch's one glint (3.2 s) and the path's drawing (2.4 s, then the sun 1.1 s) on open; the clouds' slow drift; all off
 // with reduced motion, and the drift paused at rest and off screen.
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { cloneElement, isValidElement, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactElement, type ReactNode } from 'react'
 import { langMeta, numberLocale, useI18n } from '../../../i18n'
 import { dayTimes, ymdIn } from '../../../daily/prayer'
 import { useHijriOffset } from '../../daily/hijri-offset'
@@ -45,6 +45,8 @@ import { degIso } from './strings'
 import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
 import type { KaabaState } from './kaaba-state'
 import { whenOnline } from '../../../lazy-screens'
+import { useInk } from '../../use-ink'
+import type { InkAxes } from '../../ink-centre'
 import GEO from './geometry.gen.json'
 import './mihrab.css'
 
@@ -248,28 +250,44 @@ const Corners = () => (
 )
 
 /** «اسأل» in its double frame (§2.7): AskCard as it is (its behaviour, its voice session), drawn as the capsule with mic
- *  and send, and one suggested question under it. The same tree in the conversation (dormant), so the voice session
- *  started here goes on. */
+ *  and send, and the strip of suggested questions under it. The same tree in the conversation (dormant), so the voice
+ *  session started here goes on. The box takes the short placeholder «اكتب سؤالك» (add-on 0072-add286 §3): its
+ *  examples are the strip's. Its controls are centred by their ink (CLAUDE.md §8): the send's arrow in its circle. */
 export function AskFrame({ children, dormant, onAsk }: { children: ReactNode; dormant: boolean; onAsk: (q: string) => void }) {
+  const ink = useInk(false, ASK_INK)
   return (
-    <div className={`mh-ask${dormant ? ' is-dormant' : ''}`} data-testid="mihrab-ask">
+    <div className={`mh-ask${dormant ? ' is-dormant' : ''}`} data-testid="mihrab-ask" ref={ink}>
       {!dormant && <Corners />}
-      {children}
+      {isValidElement(children) ? cloneElement(children as ReactElement<{ short?: boolean }>, { short: true }) : children}
       {!dormant && <AskStrip onAsk={onAsk} />}
     </div>
   )
 }
 
-/** Under the box, a strip of suggested questions the finger drags (add-on 0072-add271, go.md 09:10): pre-written only
- *  (config/suggestions-more.ts), in a new order each day, never the box's own turning suggestion; from the line's start
- *  (the right in Arabic), each a chip that asks its question, the end faded where more follow. */
+/** The capsule's framed icons centred by their ink (ink-nudge.ts): the send's arrow, the mic and the conversation's
+ *  marks, each in its circle both ways. */
+const ASK_INK: Record<string, InkAxes> = { '.ask-now.send': 'both', '.voice-toggle': 'both', '.mic-btn': 'both' }
+
+/** Under the box, a strip of suggested questions (add-on 0072-add271, go.md 09:10; add-on 0072-add286 §4): pre-written
+ *  only (config/suggestions-more.ts, with the box's own four, which no longer turn in it), in a new order each day; from
+ *  the line's start (the right in Arabic), each a chip that asks its question, the end faded where more follow.
+ *  It moves by itself, slowly, to its end and back (Talal: «يتحرك وانت تقدر توقفه، مجرد ما توقفه خلاص يثبت تقلب
+ *  فيه»): a touch, a wheel or the keyboard's focus stops it for good, and from then the finger turns it either way, a chip
+ *  at a time. With «reduce motion» it never moves by itself; out of sight or with the app in the background it waits. */
 function AskStrip({ onAsk }: { onAsk: (q: string) => void }) {
   const { t, lang } = useI18n()
   const day = new Date().toLocaleDateString('en-CA')
-  const list = useMemo(() => dailyQuestions(lang, day), [lang, day])
+  const list = useMemo(() => dailyQuestions(lang, day, true), [lang, day])
+  const ref = useRef<HTMLDivElement>(null)
+  const [held, setHeld] = useState(reducedMotion)
+  useEffect(() => {
+    const el = ref.current
+    if (!el || held) return
+    return driftStrip(el, () => setHeld(true))
+  }, [held, list])
   if (!list.length) return null
   return (
-    <div className="mh-strip" role="group" aria-label={t.suggestionsTitle} data-testid="mihrab-ask-strip">
+    <div ref={ref} className={`mh-strip${held ? '' : ' is-drifting'}`} role="group" aria-label={t.suggestionsTitle} data-testid="mihrab-ask-strip" data-held={held || undefined}>
       {list.map((q) => (
         <button key={q} type="button" className="mh-btn mh-chip" onClick={() => onAsk(q)} data-testid="mihrab-ask-chip">
           {q}
@@ -277,6 +295,52 @@ function AskStrip({ onAsk }: { onAsk: (q: string) => void }) {
       ))}
     </div>
   )
+}
+
+/** The strip's own slow drift (AskStrip): 16 px a second toward the line's end, a pause of two seconds at each end and
+ *  back, started three seconds after it is drawn. In a right-to-left strip «toward the end» is a smaller scrollLeft in
+ *  both ways engines count it (0 to −max, or max to 0), so it moves by scrollBy alone. Returns the clean-up. */
+function driftStrip(el: HTMLElement, onHold: () => void, speed = 16): () => void {
+  const rtl = getComputedStyle(el).direction === 'rtl'
+  let dir = rtl ? -1 : 1
+  let raf = 0
+  let last = 0
+  let carry = 0
+  let rest = performance.now() + 3000
+  let seen = true
+  const io = typeof IntersectionObserver === 'function' ? new IntersectionObserver(([e]) => (seen = e.isIntersecting)) : null
+  io?.observe(el)
+  const frame = (now: number) => {
+    raf = requestAnimationFrame(frame)
+    const dt = last ? Math.min(64, now - last) : 0
+    last = now
+    if (!seen || document.hidden || now < rest || el.scrollWidth <= el.clientWidth + 1) return
+    carry += (speed * dt) / 1000
+    const step = Math.floor(carry)
+    if (!step) return
+    carry -= step
+    const before = el.scrollLeft
+    el.scrollBy({ left: dir * step, behavior: 'instant' as ScrollBehavior })
+    // at an end: rest there, then back the other way
+    if (Math.abs(el.scrollLeft - before) < 0.5) {
+      dir = -dir
+      rest = now + 2000
+    }
+  }
+  raf = requestAnimationFrame(frame)
+  const hold = () => {
+    stop()
+    onHold()
+  }
+  const opts: AddEventListenerOptions = { passive: true, once: true }
+  const kinds = ['pointerdown', 'touchstart', 'wheel', 'focusin', 'keydown'] as const
+  for (const k of kinds) el.addEventListener(k, hold, opts)
+  const stop = () => {
+    cancelAnimationFrame(raf)
+    io?.disconnect()
+    for (const k of kinds) el.removeEventListener(k, hold)
+  }
+  return stop
 }
 
 /** A section round one card of «يومك»: hidden while the card draws nothing (no network yet, out of season), so no

@@ -25,6 +25,9 @@ export type HomeStrings = {
   askLabel: string
   askNote: string
   askNow: string
+  /** The box's own placeholder on the home page, short (add-on 0072-add286 §3, Talal's suggestion approved): «اكتب سؤالك»;
+   *  the example questions are in the strip under it only. */
+  askShort: string
   dayTitle: string
   hadithDayTitle: string
   ayahDayTitle: string
@@ -47,6 +50,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: 'اسأل «مسلم»',
     askNote: 'يجيب من النص، ولا يفتي',
     askNow: 'اسأل الآن',
+    askShort: 'اكتب سؤالك',
     dayTitle: 'آية وحديث اليوم',
     hadithDayTitle: 'حديث اليوم',
     ayahDayTitle: 'آية اليوم',
@@ -84,6 +88,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: 'Ask «Muslim»',
     askNote: 'Answers from the text, not a mufti',
     askNow: 'Ask now',
+    askShort: 'Write your question',
     dayTitle: 'Ayah and hadith of the day',
     hadithDayTitle: 'Hadith of the day',
     ayahDayTitle: 'Ayah of the day',
@@ -121,6 +126,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: '«مسلم» سے پوچھیں',
     askNote: 'متن سے جواب دیتا ہے، فتویٰ نہیں دیتا',
     askNow: 'ابھی پوچھیں',
+    askShort: 'اپنا سوال لکھیں',
     dayTitle: 'آج کی آیت اور حدیث',
     hadithDayTitle: 'آج کی حدیث',
     ayahDayTitle: 'آج کی آیت',
@@ -158,6 +164,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: 'Tanya «Muslim»',
     askNote: 'Menjawab dari teks, tidak berfatwa',
     askNow: 'Tanya sekarang',
+    askShort: 'Tulis pertanyaan Anda',
     dayTitle: 'Ayat dan hadis hari ini',
     hadithDayTitle: 'Hadis hari ini',
     ayahDayTitle: 'Ayat hari ini',
@@ -195,6 +202,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: 'Tanya «Muslim»',
     askNote: 'Menjawab daripada teks, tidak memberi fatwa',
     askNow: 'Tanya sekarang',
+    askShort: 'Tulis soalan anda',
     dayTitle: 'Ayat dan hadis hari ini',
     hadithDayTitle: 'Hadis hari ini',
     ayahDayTitle: 'Ayat hari ini',
@@ -232,6 +240,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: '«Muslim»e sor',
     askNote: 'Metinden cevap verir, fetva vermez',
     askNow: 'Şimdi sor',
+    askShort: 'Sorunuzu yazın',
     dayTitle: 'Günün ayeti ve hadisi',
     hadithDayTitle: 'Günün hadisi',
     ayahDayTitle: 'Günün ayeti',
@@ -269,6 +278,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: 'Demander à «Muslim»',
     askNote: 'Répond à partir du texte, ne donne pas de fatwa',
     askNow: 'Demander',
+    askShort: 'Écrivez votre question',
     dayTitle: 'Verset et hadith du jour',
     hadithDayTitle: 'Hadith du jour',
     ayahDayTitle: 'Verset du jour',
@@ -306,6 +316,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: 'Pregunta a «Muslim»',
     askNote: 'Responde desde el texto, no da fetuas',
     askNow: 'Preguntar',
+    askShort: 'Escribe tu pregunta',
     dayTitle: 'Aleya y hadiz del día',
     hadithDayTitle: 'Hadiz del día',
     ayahDayTitle: 'Aleya del día',
@@ -343,6 +354,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: '«মুসলিম»-কে জিজ্ঞাসা করুন',
     askNote: 'মূল পাঠ থেকে উত্তর দেয়, ফতোয়া দেয় না',
     askNow: 'এখন জিজ্ঞাসা করুন',
+    askShort: 'আপনার প্রশ্ন লিখুন',
     dayTitle: 'আজকের আয়াত ও হাদীস',
     hadithDayTitle: 'আজকের হাদীস',
     ayahDayTitle: 'আজকের আয়াত',
@@ -380,6 +392,7 @@ const HOME_BASE: Record<BaseLang, HomeStrings> = {
     askLabel: '«मुस्लिम» से पूछें',
     askNote: 'मूल पाठ से उत्तर देता है, फ़तवा नहीं देता',
     askNow: 'अभी पूछें',
+    askShort: 'अपना प्रश्न लिखें',
     dayTitle: 'आज की आयत और हदीस',
     hadithDayTitle: 'आज की हदीस',
     ayahDayTitle: 'आज की आयत',

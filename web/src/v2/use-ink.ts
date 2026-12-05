@@ -3,8 +3,10 @@
 // lazily once that element is there, so nothing of it is read before the first screen. Stable: React calls it only when
 // the element comes or goes.
 import { useCallback, useEffect, useState } from 'react'
+import type { InkAxes } from './ink-centre'
 
-export function useInk(up = false): (el: HTMLElement | null) => void {
+/** `frames`: the frames to centre, when not the settings' and the goals' (NUDGE_FRAMES); a constant, so the watch stays. */
+export function useInk(up = false, frames?: Record<string, InkAxes>): (el: HTMLElement | null) => void {
   const [root, setRoot] = useState<HTMLElement | null>(null)
   useEffect(() => {
     if (!root) return
@@ -12,7 +14,7 @@ export function useInk(up = false): (el: HTMLElement | null) => void {
     let alive = true
     import('./ink-nudge').then(
       (m) => {
-        if (alive) off = m.watchNudge(root)
+        if (alive) off = m.watchNudge(root, frames)
       },
       () => undefined,
     )
@@ -20,6 +22,6 @@ export function useInk(up = false): (el: HTMLElement | null) => void {
       alive = false
       off?.()
     }
-  }, [root])
+  }, [root, frames])
   return useCallback((el: HTMLElement | null) => setRoot(up ? (el?.parentElement ?? null) : el), [up])
 }

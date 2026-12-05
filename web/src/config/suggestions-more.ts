@@ -37,10 +37,12 @@ function seeded(text: string) {
   }
 }
 
-/** The strip's questions for a day (YYYY-MM-DD): shuffled by the date, none of the box's own suggestions. */
-export function dailyQuestions(lang: Lang, day: string): string[] {
-  const own = new Set(SUGGESTIONS[lang] ?? [])
-  const list = [...new Set(ASK_MORE[lang] ?? [])].filter((q) => q && !own.has(q))
+/** The strip's questions for a day (YYYY-MM-DD): shuffled by the date. Without `withOwn`, none of the box's own
+ *  suggestions (a box that turns them as its placeholder); with it, those four too (a box with the short placeholder
+ *  «اكتب سؤالك», whose examples are all in the strip, add-on 0072-add286 §3). */
+export function dailyQuestions(lang: Lang, day: string, withOwn = false): string[] {
+  const own = new Set(withOwn ? [] : (SUGGESTIONS[lang] ?? []))
+  const list = [...new Set([...(withOwn ? (SUGGESTIONS[lang] ?? []) : []), ...(ASK_MORE[lang] ?? [])])].filter((q) => q && !own.has(q))
   const rnd = seeded(`${day}|ask-strip`)
   for (let i = list.length - 1; i > 0; i--) {
     const j = Math.floor(rnd() * (i + 1))

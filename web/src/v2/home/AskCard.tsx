@@ -10,6 +10,61 @@ import { Rose } from '../../components/Ornaments'
 const INLINE_END = 4
 const MAX = 500
 
+/** The letters' ink that shows, above and below the baseline (CSS px): the text drawn at the screen's density and its rows
+ *  read where they are at least a third covered, as a photograph of the screen reads them (CLAUDE.md §8, the measure of
+ *  the e2e and the simulator's pictures). The font's own extents count the hair of a tail (ؤ, ي) that the eye does not
+ *  see, and set «اكتب سؤالك» a pixel high on build 40's line. Falls back to those extents where nothing can be read. */
+function shownInk(text: string, font: string, m: TextMetrics): { asc: number; desc: number } {
+  const fallback = { asc: m.actualBoundingBoxAscent, desc: m.actualBoundingBoxDescent }
+  const k = Math.max(2, Math.ceil(window.devicePixelRatio || 1))
+  const pad = 4
+  const top = Math.ceil(m.fontBoundingBoxAscent) + pad
+  const w = Math.ceil((m.actualBoundingBoxLeft + m.actualBoundingBoxRight + 2 * pad) * k)
+  const h = Math.ceil((m.fontBoundingBoxAscent + m.fontBoundingBoxDescent + 2 * pad) * k)
+  if (!(w > 0 && h > 0) || w * h > 4e6) return fallback
+  const c = Object.assign(document.createElement('canvas'), { width: w, height: h })
+  const g = c.getContext('2d', { willReadFrequently: true })
+  if (!g) return fallback
+  g.scale(k, k)
+  g.font = font
+  g.textBaseline = 'alphabetic'
+  g.fillText(text, pad + m.actualBoundingBoxLeft, top)
+  let a: ImageData
+  try {
+    a = g.getImageData(0, 0, w, h)
+  } catch {
+    return fallback
+  }
+  let r0 = -1
+  let r1 = -1
+  for (let y = 0; y < h; y++)
+    for (let x = 3; x < a.data.length / h; x += 4)
+      if (a.data[y * w * 4 + x] > 85) {
+        if (r0 < 0) r0 = y
+        r1 = y
+        break
+      }
+  return r0 < 0 ? fallback : { asc: top - r0 / k, desc: (r1 + 1) / k - top }
+}
+
+/** The lines a box of `width` px breaks the text into, word by word as the browser does (a word longer than the line
+ *  stands alone on it): the first and the last line's letters are the text's top and bottom ink. */
+function wrapped(text: string, width: number, g: CanvasRenderingContext2D): string[] {
+  const rows: string[] = []
+  for (const para of text.split('\n')) {
+    let row = ''
+    for (const w of para.split(' ')) {
+      const next = row ? `${row} ${w}` : w
+      if (row && g.measureText(next).width > width) {
+        rows.push(row)
+        row = w
+      } else row = next
+    }
+    rows.push(row)
+  }
+  return rows
+}
+
 function IconArrow() {
   return (
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false" className="icon-back">
@@ -27,6 +82,7 @@ export function AskCard({
   busy,
   draft,
   dormant = false,
+  short = false,
   onVoiceSession,
 }: {
   onSubmit: (q: string) => void
@@ -34,11 +90,15 @@ export function AskCard({
   draft?: Draft | null
   /** In a conversation: only the voice session started here stays, hidden, until it closes (no box, no buttons). */
   dormant?: boolean
+  /** The home's box under «السماء في المحراب» (add-on 0072-add286 §3, Talal's suggestion approved): the short placeholder
+   *  «اكتب سؤالك» alone, no turning suggestion and no dots; the example questions are in the strip under the box
+   *  (MihrabHome.tsx AskStrip). A press of the send button with an empty box puts the caret in it, and sends nothing. */
+  short?: boolean
   onVoiceSession?: (open: boolean) => void
 }) {
   const { t, lang } = useI18n()
   const s = HOME[lang]
-  const list = SUGGESTIONS[lang]
+  const list = short ? [] : SUGGESTIONS[lang]
   // A draft («ask about this ayah», the judges' page) fills the box and focuses it; it is never sent by itself. It is
   // applied here rather than by remounting, so a voice session started in this box is never cut.
   const [value, setValue] = useState(() => (draft?.text ?? '').slice(0, MAX))
@@ -73,7 +133,7 @@ export function AskCard({
   // longest suggestion: on one line beside the buttons it stays one row, its ink in the capsule's middle (the font's own
   // ink, from the canvas, against its line box: Arabic's dots and tails sit it off the line's centre by a pixel or two);
   // only a text that wraps beside the buttons takes the capsule's width with the buttons under it, and the box grows.
-  const shown = list[i % list.length] ?? ''
+  const shown = short ? s.askShort : (list[i % list.length] ?? '')
   const fit = useCallback(() => {
     const el = ref.current
     if (!el) return
@@ -99,19 +159,29 @@ export function AskCard({
     // a typed question scrolls past 140 px; a suggestion, shown as the placeholder, cannot scroll, so it is held whole
     const box = Math.min(h, empty ? 260 : 140)
     el.style.height = `${box}px`
-    // one line: its ink at the line's middle, by moving the text within the same height
+    // Its ink in the box's middle, by moving the text within the same height (add-on 0072-add286 §3: on one line, and on
+    // two or three as well, where build 40 left the lines low): the first line's letters make the top, the last line's
+    // the bottom, each line as the box wraps it (the words laid on the content width, as the browser breaks them).
     const pt = parseFloat(cs.paddingTop)
     const pb = parseFloat(cs.paddingBottom)
     const lh = parseFloat(cs.lineHeight)
-    const m = ctx?.measureText(text.split('\n')[0])
-    if (m && lh && Math.round((h - pt - pb) / lh) <= 1 && m.fontBoundingBoxAscent !== undefined) {
-      const base = (lh - (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent)) / 2 + m.fontBoundingBoxAscent
-      const off = (base - m.actualBoundingBoxAscent + base + m.actualBoundingBoxDescent) / 2 - lh / 2
+    const n = lh ? Math.max(1, Math.round((Math.min(h, box) - pt - pb) / lh)) : 1
+    const rows = ctx ? wrapped(text, el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), ctx) : []
+    const r0 = rows[0] ?? text
+    const r1 = rows[Math.min(n, rows.length) - 1] ?? text
+    const first = ctx?.measureText(r0)
+    const last = ctx?.measureText(r1)
+    if (first && last && lh && first.fontBoundingBoxAscent !== undefined && h <= box) {
+      // the home's box (`short`) by the ink that shows; the other looks' boxes as before (their first screens are locked)
+      const asc = short ? shownInk(r0, cs.font, first).asc : first.actualBoundingBoxAscent
+      const desc = short ? shownInk(r1, cs.font, last).desc : last.actualBoundingBoxDescent
+      const base = (lh - (first.fontBoundingBoxAscent + first.fontBoundingBoxDescent)) / 2 + first.fontBoundingBoxAscent
+      const off = (base - asc + (n - 1) * lh + base + desc) / 2 - (n * lh) / 2
       const k = Math.max(-pt + 2, Math.min(pb - 2, off))
       el.style.paddingTop = `${pt - k}px`
       el.style.paddingBottom = `${pb + k}px`
     }
-  }, [t.placeholder, shown])
+  }, [t.placeholder, shown, short])
   useLayoutEffect(fit, [fit, value])
   // Again when the width changes (rotation), when the text size changes (--phone-scale and the size classes on the root,
   // src/text-size.ts) and once the fonts are in.
@@ -136,7 +206,8 @@ export function AskCard({
 
   const submit = () => {
     // The suggestion shown stands in for an empty box only on a press of «اسأل الآن», never for a voice turn.
-    const q = (value.trim() || (dormant ? '' : shown)).slice(0, MAX)
+    const q = (value.trim() || (dormant || short ? '' : shown)).slice(0, MAX)
+    if (!q && short && !dormant) ref.current?.focus()
     if (!q || busy) return
     onSubmit(q)
     setValue('')
@@ -185,6 +256,10 @@ export function AskCard({
             value={value}
             maxLength={MAX}
             placeholder={shown || t.placeholder}
+            // A typed question in its own direction (add-on 0072-add286 §3): an English question in the Arabic box runs
+            // from the left, its question mark at its end; the empty box keeps the page's, so the placeholder starts at the
+            // line's start.
+            dir={value.trim() ? 'auto' : undefined}
             enterKeyHint="send"
             autoComplete="off"
             onChange={(e) => setValue(e.target.value)}
