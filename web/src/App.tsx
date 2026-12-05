@@ -119,6 +119,44 @@ function goTo(path: string) {
   navigate(path)
 }
 
+/** The question box drawn on the page now (the home's, or the conversation's composer), if any. */
+function askField(): HTMLTextAreaElement | null {
+  const el = document.querySelector<HTMLTextAreaElement>('textarea#q')
+  return el && el.getClientRects().length > 0 && !el.closest('[hidden]') ? el : null
+}
+
+/** «اسأل» in the bottom bar (add-on 0072-add286 §2): the question box with the caret in it and the keyboard up, from any
+ *  page. Build 40 only went to the home page, whose box is under the top, so the press seemed to do nothing. The
+ *  keyboard comes up only for a focus given in the tap itself (WKWebView): where the box is drawn it is focused at once;
+ *  elsewhere a field of the moment takes the focus in the tap, the home page is opened, and the focus passes to its box
+ *  as soon as it is drawn (a focus moved from one field to another keeps the keyboard up). */
+function askFromBar() {
+  const now = askField()
+  if (now) {
+    now.focus({ preventScroll: true })
+    now.scrollIntoView({ block: 'center', behavior: 'smooth' })
+    return
+  }
+  const hold = document.createElement('input')
+  hold.setAttribute('aria-hidden', 'true')
+  hold.tabIndex = -1
+  hold.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px;border:0;padding:0'
+  document.body.append(hold)
+  hold.focus({ preventScroll: true })
+  goTo('/')
+  const until = performance.now() + 4000
+  const pass = () => {
+    const el = askField()
+    if (el) {
+      el.scrollIntoView({ block: 'center' })
+      el.focus({ preventScroll: true })
+      hold.remove()
+    } else if (performance.now() < until) requestAnimationFrame(pass)
+    else hold.remove()
+  }
+  requestAnimationFrame(pass)
+}
+
 function useHashView() {
   const read = () => (location.hash === '#about' ? 'about' : 'chat')
   const [view, setView] = useState<'chat' | 'about'>(read)
@@ -761,7 +799,7 @@ export default function App() {
           )}
           {showNav && (
             <nav className={`v2-nav${barHidden ? ' is-hidden' : ''}`} aria-label={t.navLabel} ref={navRef}>
-              <a href="/" aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), goTo('/'))}>
+              <a href="/" aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())} data-testid="nav-ask">
                 <IconChat />
                 {t.navAsk}
               </a>
