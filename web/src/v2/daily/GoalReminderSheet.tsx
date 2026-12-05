@@ -434,16 +434,18 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today,
                   <input
                     id={`${id}-days`}
                     className="gr-field gr-num"
-                    type="number"
+                    // a text field of digits, not type=number: its value sits in the middle of the field as the times'
+                    // do (the number field's inner box drew it 2 px low, add286 §5 ink check)
+                    type="text"
                     inputMode="numeric"
-                    min={1}
-                    max={weeks ? MAX_SPAN_WEEKS : MAX_SPAN_DAYS}
+                    pattern="[0-9]*"
+                    maxLength={3}
                     dir="ltr"
                     data-testid="goal-span-count"
                     value={weeks ? r.span.n / 7 : r.span.n}
                     onChange={(e) => {
-                      const n = Math.round(Number(e.target.value))
-                      if (weeks ? n >= 1 && n <= MAX_SPAN_WEEKS : n >= 1 && n <= MAX_SPAN_DAYS) put({ ...r, span: weeks ? { kind: 'days', n: n * 7, weeks: true } : { kind: 'days', n } })
+                      const n = Number(e.target.value.replace(/[^0-9]/g, ''))
+                      if (n >= 1 && n <= (weeks ? MAX_SPAN_WEEKS : MAX_SPAN_DAYS)) put({ ...r, span: weeks ? { kind: 'days', n: n * 7, weeks: true } : { kind: 'days', n } })
                     }}
                   />
                 </div>

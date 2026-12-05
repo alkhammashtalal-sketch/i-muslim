@@ -191,6 +191,8 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     await page.getByTestId('goal-name').fill(w.name)
     const save = page.getByTestId('goal-save')
     await expect(page.getByTestId('goal-save-remind')).toHaveCount(0)
+    // the sheet up and still before its frames are shot (a frame shot while it slides is not its ink)
+    await page.waitForTimeout(800)
     const b = await measure(page, `${lang} name`, [['save', save, 'y']])
     await save.click()
     const sheet = page.getByTestId('goal-reminder')
@@ -206,7 +208,7 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     await sheet.getByTestId('goal-style-alarm').click()
     await sheet.getByTestId('goal-reminder-message').fill(w.alert)
     await sheet.getByTestId('goal-reminder-note').fill(w.note)
-    await page.waitForTimeout(400)
+    await page.waitForTimeout(800)
     const c = await measure(page, `${lang} sheet`, [
       ['segments', sheet.locator('.segmented button'), 'both'],
       ['count', sheet.getByTestId('goal-span-count'), 'y'],
@@ -245,6 +247,7 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     await page.getByTestId('goal-add').click()
     const both = page.getByTestId('goal-save-remind')
     await page.getByTestId('goal-name').fill('x')
+    await page.waitForTimeout(800)
     const r = await measure(page, `${lang} add`, [
       ['save', page.getByTestId('goal-save'), 'y'],
       ['save-remind', both, 'y'],
