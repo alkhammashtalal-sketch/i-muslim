@@ -84,10 +84,12 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
     expect(await page.evaluate(() => localStorage.getItem('muslim.adhan.v1'))).toBeNull()
     if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-settings-${lang}.png` })
 
-    // Dhuhr opened: the seven choices, the opening of the adhan checked; the full adhan chosen.
+    // Dhuhr opened: the seven choices, the opening of the adhan checked, so the muezzins listed under them (as for any
+    // adhan choice); the full adhan chosen.
     await sec.getByTestId('adhan-dhuhr').click()
     const panel = sec.getByTestId('adhan-dhuhr-panel')
-    await expect(panel.getByRole('radio')).toHaveCount(7)
+    await expect(panel.locator('[role=radio][data-testid^="adhan-dhuhr-mode-"]')).toHaveCount(7)
+    await expect(panel.getByTestId('adhan-dhuhr-muezzins')).toBeVisible()
     await expect(panel.getByRole('radio', { name: t.short, exact: true })).toHaveAttribute('aria-checked', 'true')
     await expect(panel.getByRole('radio', { name: t.system, exact: true })).toHaveAttribute('aria-checked', 'false')
     await panel.getByRole('radio', { name: t.full, exact: true }).click()
