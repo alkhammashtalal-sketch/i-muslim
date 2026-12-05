@@ -23,7 +23,8 @@
   line-height: 1.35;
   padding-block: 6px;
 }
-.gr-field {
+.gr-field,
+.gr-num {
   min-height: 44px;
   min-width: 7.5rem;
   padding: 6px 10px;
@@ -73,12 +74,14 @@
   min-width: 5rem;
   width: 6rem;
   text-align: center;
-  /* a lone figure («4») drew a pixel and a half above the middle by its ink (add286 §5 check, ar 15.3/17.3 px): one
-   * pixel down from the field's padding; ink-nudge.ts then centres from here */
+  /* a lone figure («4») sat a pixel and a half above the middle by its ink, and ink-nudge.ts's model of a field's line
+   * (input.gr-field) does not see it (add286 §5 check, ar 15.3/17.3 px): this field is not one of its frames, and its
+   * figure is put a pixel lower here */
   padding-top: 7px;
   padding-bottom: 5px;
 }
-.gr-field:focus-visible {
+.gr-field:focus-visible,
+.gr-num:focus-visible {
   outline: 2px solid var(--primary);
   outline-offset: 2px;
 }

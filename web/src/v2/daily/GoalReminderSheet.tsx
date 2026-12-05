@@ -433,7 +433,7 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today,
                   </label>
                   <input
                     id={`${id}-days`}
-                    className="gr-field gr-num"
+                    className="gr-num"
                     // a text field of digits, not type=number: its value sits in the middle of the field as the times'
                     // do (the number field's inner box drew it 2 px low, add286 §5 ink check)
                     type="text"
