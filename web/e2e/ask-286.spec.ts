@@ -25,9 +25,9 @@ type L = 'ar' | 'en' | 'ur' | 'fr'
  *  stand on one line beside the three buttons takes the capsule's width with the buttons under it (decision 448). */
 const TYPED: Record<L, [string, string, string]> = {
   ar: ['ما هو الإسلام؟', 'ما الفرق بين الفرض والسنة والواجب في الصلاة عند أهل العلم؟', 'ما الحكمة من خلق الله الإنسان في هذه الحياة الدنيا، وما الغاية من وجوده فيها، وكيف يحقق ذلك؟'],
-  en: ['What is Islam?', 'What breaks the fast in Ramadan?', 'What is the wisdom behind the creation of man in this life?'],
+  en: ['What is Islam?', 'What breaks the fast during the month of Ramadan?', 'What is the wisdom behind the creation of man in this life, and what is his purpose?'],
   ur: ['اسلام کیا ہے؟', 'نماز میں فرض، واجب اور سنت میں کیا فرق ہے اہل علم کے نزدیک؟', 'اس دنیا کی زندگی میں انسان کی تخلیق کی حکمت کیا ہے، اور اس کے وجود کا مقصد کیا ہے؟'],
-  fr: ['Qu’est-ce que l’islam ?', 'Comment faire les ablutions ?', 'Quelle est la sagesse de la création de l’homme ici-bas ?'],
+  fr: ['La zakat ?', 'Comment faire les ablutions avant la prière ?', 'Quelle est la sagesse de la création de l’homme dans cette vie, et quel est son but ?'],
 }
 
 async function open(page: Page, lang: L, opts: { width?: number; clock?: boolean; path?: string } = {}) {
@@ -192,6 +192,8 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as L[])
       keep(tag, { ink, lines, stacked, centres, send, dir })
       expect(ink.top, 'text ink found').toBeGreaterThan(0)
       if (width === 390) expect(lines, 'lines in the field').toBe(Math.max(1, n))
+      // a question or placeholder that stands on one line beside the buttons keeps one row (coordinator, 5 Dec)
+      if (width === 390 && n <= 1) expect(stacked, 'one row').toBe(false)
       // the ink in the field's middle, the box grown with the lines, the text whole (no scrolling)
       // CLAUDE.md §8: at most 1.5 px apart, or 4 % of the frame's height (the simulator's pictures are the ship's measure)
       expect(Math.abs(ink.top - ink.foot), `ink top ${ink.top} foot ${ink.foot}`).toBeLessThanOrEqual(Math.max(1.5, 0.04 * ink.height))
