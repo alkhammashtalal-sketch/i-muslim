@@ -37,6 +37,31 @@ async function open(page: Page, lang: L, width: number, big: boolean) {
   return box
 }
 
+/** The element's pixels at the page's scale, decoded by the page's own canvas (no image library here), from a picture cut
+ *  on the screen's own pixel grid round the element's box: `cut` is how far that grid's edges stand outside the box (CSS
+ *  px), so rows are read against the box itself, not a picture a fraction of a pixel taller at its foot or top (at 320
+ *  the box at y = 395.08 gave a foot 0.5 px too deep, add-on 0072-add286). */
+async function shotOf(el: Locator) {
+  const r = await el.evaluate((e) => {
+    const b = e.getBoundingClientRect()
+    return { x: b.x, y: b.y, w: b.width, h: b.height, k: window.devicePixelRatio || 1 }
+  })
+  const x0 = Math.floor(r.x * r.k) / r.k
+  const y0 = Math.floor(r.y * r.k) / r.k
+  const x1 = Math.ceil((r.x + r.w) * r.k) / r.k
+  const y1 = Math.ceil((r.y + r.h) * r.k) / r.k
+  const b64 = (await el.page().screenshot({ clip: { x: x0, y: y0, width: x1 - x0, height: y1 - y0 }, animations: 'disabled', caret: 'hide' })).toString('base64')
+  const png = await el.page().evaluate(async (src) => {
+    const img = new Image()
+    img.src = `data:image/png;base64,${src}`
+    await img.decode()
+    const c = Object.assign(document.createElement('canvas'), { width: img.naturalWidth, height: img.naturalHeight })
+    const g = c.getContext('2d')!
+    g.drawImage(img, 0, 0)
+    return { width: c.width, height: c.height, data: Array.from(g.getImageData(0, 0, c.width, c.height).data) }
+  }, b64)
+  return { png, scale: png.width / (x1 - x0), box: { x: r.x, y: r.y, width: r.w, height: r.h }, cut: { top: r.y - y0, bottom: y1 - r.y - r.h, left: r.x - x0, right: x1 - r.x - r.w } }
+}
 /** The element's pixels at the page's scale: its screenshot, decoded by the page's own canvas (no image library here). */
 async function pixels(el: Locator) {
   // in the screen's middle, clear of the floating bar at its foot and the status strip at its top
@@ -62,7 +87,9 @@ const lum = (d: number[], i: number) => 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.07
 /** The rows of the text's ink inside the capsule (dark pixels on its cream), in CSS px from the capsule's top. */
 async function textInk(page: Page) {
   const ta = page.locator('.ask-card textarea#q')
-  const { png, scale } = await pixels(ta)
+  await ta.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' as ScrollBehavior }))
+  await page.waitForTimeout(150)
+  const { png, scale, cut } = await shotOf(ta)
   // the capsule's own ring and the buttons lie outside the text's columns: only the field's inner columns are read
   const pad = await ta.evaluate((e) => {
     const cs = getComputedStyle(e)
@@ -87,7 +114,7 @@ async function textInk(page: Page) {
         break
       }
   // `foot`: from the ink's last row to the box's foot; `mid`: the ink's middle from the field's top
-  return { top: top / scale, bottom: bottom / scale, foot: (png.height - bottom - 1) / scale, height: png.height / scale, mid: (top + bottom + 1) / 2 / scale }
+  return { top: top / scale - cut.top, bottom: bottom / scale - cut.top, foot: (png.height - bottom - 1) / scale - cut.bottom, height: png.height / scale - cut.top - cut.bottom, mid: (top + bottom + 1) / 2 / scale - cut.top }
 }
 
 /** The round buttons of the box, in their order on the screen, with the bounding box of each icon's ink. */
@@ -160,7 +187,8 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         // buttons' centre line
         const stacked = await page.locator('.ask-card form').evaluate((f) => f.classList.contains('is-stacked'))
         if (lines <= 1) {
-          expect(Math.abs(ink.top - ink.foot), `ink top ${ink.top} foot ${ink.foot}`).toBeLessThanOrEqual(1)
+          // CLAUDE.md §8 (Talal 3 Dec 09:43): the difference above and below at most 1.5 px (or 4 % of the frame)
+          expect(Math.abs(ink.top - ink.foot), `ink top ${ink.top} foot ${ink.foot}`).toBeLessThanOrEqual(Math.max(1.5, 0.04 * ink.height))
           if (!stacked) {
             // the buttons' centres from the field's top, in one reading of the page
             const centres = await page.locator('.ask-card form').evaluate((f) => {

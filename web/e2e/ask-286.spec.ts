@@ -47,9 +47,20 @@ async function boxOf(page: Page) {
   return box
 }
 
-/** The element's pixels at the page's scale, decoded by the page's own canvas. */
-async function pixels(el: Locator) {
-  const b64 = (await el.screenshot({ animations: 'disabled', caret: 'hide' })).toString('base64')
+/** The element's pixels at the page's scale, decoded by the page's own canvas (no image library here), from a picture cut
+ *  on the screen's own pixel grid round the element's box: `cut` is how far that grid's edges stand outside the box (CSS
+ *  px), so rows are read against the box itself, not a picture a fraction of a pixel taller at its foot or top (at 320
+ *  the box at y = 395.08 gave a foot 0.5 px too deep, add-on 0072-add286). */
+async function shotOf(el: Locator) {
+  const r = await el.evaluate((e) => {
+    const b = e.getBoundingClientRect()
+    return { x: b.x, y: b.y, w: b.width, h: b.height, k: window.devicePixelRatio || 1 }
+  })
+  const x0 = Math.floor(r.x * r.k) / r.k
+  const y0 = Math.floor(r.y * r.k) / r.k
+  const x1 = Math.ceil((r.x + r.w) * r.k) / r.k
+  const y1 = Math.ceil((r.y + r.h) * r.k) / r.k
+  const b64 = (await el.page().screenshot({ clip: { x: x0, y: y0, width: x1 - x0, height: y1 - y0 }, animations: 'disabled', caret: 'hide' })).toString('base64')
   const png = await el.page().evaluate(async (src) => {
     const img = new Image()
     img.src = `data:image/png;base64,${src}`
@@ -59,14 +70,13 @@ async function pixels(el: Locator) {
     g.drawImage(img, 0, 0)
     return { width: c.width, height: c.height, data: Array.from(g.getImageData(0, 0, c.width, c.height).data) }
   }, b64)
-  const b = (await el.boundingBox())!
-  return { png, scale: png.width / b.width, box: b }
+  return { png, scale: png.width / (x1 - x0), box: { x: r.x, y: r.y, width: r.w, height: r.h }, cut: { top: r.y - y0, bottom: y1 - r.y - r.h, left: r.x - x0, right: x1 - r.x - r.w } }
 }
 const lum = (d: number[], i: number) => 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2]
 
 /** The rows of the text's ink in the field (dark on its cream, never the gold ring), in CSS px from its top. */
 async function textInk(box: Locator) {
-  const { png, scale } = await pixels(box)
+  const { png, scale, cut } = await shotOf(box)
   const pad = await box.evaluate((e) => {
     const cs = getComputedStyle(e)
     return Math.min(parseFloat(cs.paddingInlineStart), parseFloat(cs.paddingInlineEnd))
@@ -87,7 +97,7 @@ async function textInk(box: Locator) {
         bottom = y
         break
       }
-  return { top: top / scale, foot: (png.height - bottom - 1) / scale, height: png.height / scale, mid: (top + bottom + 1) / 2 / scale }
+  return { top: top / scale - cut.top, foot: (png.height - bottom - 1) / scale - cut.bottom, height: png.height / scale - cut.top - cut.bottom, mid: (top + bottom + 1) / 2 / scale - cut.top }
 }
 
 /** The send's circle against the capsule, and its arrow's ink against the circle (the painted lapis off, so its stars are
@@ -110,7 +120,7 @@ async function sendOf(page: Page) {
     ;(e as HTMLElement).style.backgroundImage = 'none'
     return v
   })
-  const { png, scale } = await pixels(send)
+  const { png, scale, cut } = await shotOf(send)
   await send.evaluate((e, v) => ((e as HTMLElement).style.backgroundImage = v), was)
   const w = png.width
   const h = png.height
@@ -131,7 +141,8 @@ async function sendOf(page: Page) {
         y0 = Math.min(y0, y)
         y1 = Math.max(y1, y)
       }
-  return { ...g, dx: ((x0 + x1 + 1) / 2 - w / 2) / scale, dy: ((y0 + y1 + 1) / 2 - h / 2) / scale }
+  // from the picture's middle to the box's: the grid's cut on each side
+  return { ...g, dx: ((x0 + x1 + 1) / 2 - w / 2) / scale + (cut.right - cut.left) / 2, dy: ((y0 + y1 + 1) / 2 - h / 2) / scale + (cut.bottom - cut.top) / 2 }
 }
 
 /** Each case's numbers, kept in one file across the run's workers (a failed test starts a new one). */
@@ -143,17 +154,18 @@ function keep(tag: string, v: unknown) {
   fs.writeFileSync(f, JSON.stringify(all, null, 1))
 }
 
+for (const width of [390, 320])
 for (const lang of ['ar', 'en', 'ur', 'fr'] as L[])
-  for (const n of [0, 1, 2, 3])
-    test(`§3 the box by its ink, ${lang}, ${n ? `${n} line${n > 1 ? 's' : ''}` : 'empty'}`, async ({ page }) => {
-      await open(page, lang)
+  for (const n of width === 390 ? [0, 1, 2, 3] : [0, 2])
+    test(`§3 the box by its ink, ${lang}, ${n ? `${n} line${n > 1 ? 's' : ''}` : 'empty'}${width === 390 ? '' : `, ${width}`}`, async ({ page }) => {
+      await open(page, lang, { width })
       const box = await boxOf(page)
       expect(await box.getAttribute('placeholder')).toBe(HOME[lang].askShort)
       if (n) await box.fill(TYPED[lang][n - 1])
       await page.waitForTimeout(250)
       await box.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'instant' as ScrollBehavior }))
       await page.waitForTimeout(150)
-      const tag = `${lang}-${n}`
+      const tag = `${lang}-${n}${width === 390 ? '' : `-${width}`}`
       if (SHOTS) await page.locator('.mh-ask .ask-card form').screenshot({ path: `${SHOTS}/ask-after-${tag}.png`, caret: 'hide' })
       const ink = await textInk(box)
       const lh = await box.evaluate((e) => parseFloat(getComputedStyle(e).lineHeight))
@@ -170,7 +182,7 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as L[])
       const dir = await box.evaluate((e) => getComputedStyle(e).direction)
       keep(tag, { ink, lines, stacked, centres, send, dir })
       expect(ink.top, 'text ink found').toBeGreaterThan(0)
-      expect(lines, 'lines in the field').toBe(Math.max(1, n))
+      if (width === 390) expect(lines, 'lines in the field').toBe(Math.max(1, n))
       // the ink in the field's middle, the box grown with the lines, the text whole (no scrolling)
       expect(Math.abs(ink.top - ink.foot), `ink top ${ink.top} foot ${ink.foot}`).toBeLessThanOrEqual(1.5)
       expect(Math.min(ink.top, ink.foot)).toBeGreaterThanOrEqual(8)
