@@ -12,9 +12,11 @@ import { hijriText } from '../../web/src/daily/hijri'
 const at = new Date('2026-12-02T09:00:00Z') // 22 Jumada II 1448
 const pack = (l: string) => JSON.parse(fs.readFileSync(path.join(__dirname, '../../web/src/i18n/packs', `${l}.json`), 'utf8')) as Pack
 
-beforeAll(() => {
+beforeAll(async () => {
   registerPack('zh', pack('zh'))
   registerPack('ja', pack('ja'))
+  // read with the zh or ja pack in the app (pack-load.ts); here by hand
+  await import('../../web/src/i18n/hijri-named')
 })
 
 describe('zh and ja Hijri month names', () => {
@@ -39,6 +41,14 @@ describe('zh and ja Hijri month names', () => {
       const d = new Date(Date.UTC(2026, 5, 20) + m * 29.5 * 86_400_000)
       for (const l of ['zh', 'ja'] as const) expect(hijriDisc(l, d, 'UTC')!.month).not.toMatch(/^\d+$/)
     }
+  })
+  it('the namer is a chunk of its own, read with the zh or ja pack, never before the first screen', () => {
+    const src = (f: string) => fs.readFileSync(path.join(__dirname, '../..', f), 'utf8')
+    for (const f of ['web/src/v2/daily/format.ts', 'web/src/daily/hijri.ts', 'web/src/v2/home/hijri-disc.ts']) {
+      expect(src(f), f).toMatch(/namedHijri(Format|Parts)[^\n]*from '\.\.\/(\.\.\/)?i18n\/digits'/)
+      expect(src(f), f).not.toMatch(/i18n\/hijri-named'/)
+    }
+    expect(src('web/src/i18n/pack-load.ts')).toMatch(/code === 'zh' \|\| code === 'ja' \? import\('\.\/hijri-named'\)/)
   })
   it('other languages stay as the engine writes them', () => {
     const f = (l: string) => new Intl.DateTimeFormat(`${l}-u-ca-islamic-umalqura`, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Riyadh' }).format(at)

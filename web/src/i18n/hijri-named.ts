@@ -5,7 +5,21 @@
 // carry their «月», so the engine's «月» after the number goes; Japanese keeps it («ラマダーン月22日», as the app's
 // occasion lines write «ムハッラム月九日»). The era «AH» of Japanese takes the pack's «ヒジュラ暦». Every other language is
 // the engine's, untouched.
-import { HIJRI_NAMES } from '../native/android/hijri-names'
+import { setHijriNamer } from './digits'
+import { packTable } from './pack-core'
+
+// A chunk read with the zh or ja pack (pack-load.ts), which fills the hook the formatters call (digits.ts setHijriNamer):
+// the size budget (add-on 0072-add160 §ب12) leaves no room for it before the first screen. The zh and ja packs' table
+// of web/src/native/android/hijri-names.ts is read by its id, not through that module (its ten languages' names).
+const PACK_ID = 'web/src/native/android/hijri-names.ts#HIJRI_NAMES'
+function namesOf(lang: 'zh' | 'ja'): { long: string[]; short: string[]; era: string } | null {
+  const t = packTable(lang, PACK_ID)
+  if (!t) return null
+  const list = (k: 'long' | 'short') => Array.from({ length: 12 }, (_, i) => t[`${k}.${i}`] ?? '')
+  const long = list('long')
+  const short = list('short')
+  return long.every(Boolean) && short.every(Boolean) ? { long, short, era: t.era ?? '' } : null
+}
 
 // Simplified Chinese (the app's zh) and Japanese; Traditional Chinese is not the pack's script and stays as the engine writes it.
 const numbered = (locale: string) => (/^zh(-Hans)?(-|$)/.test(locale) && !/-Hant/.test(locale) ? 'zh' : /^ja(-|$)/.test(locale) ? 'ja' : null)
@@ -20,7 +34,7 @@ export function namedHijriParts(f: Intl.DateTimeFormat, at: Date, month: Intl.Da
   const ro = f.resolvedOptions()
   const lang = numbered(ro.locale)
   if (!lang || ro.calendar !== 'islamic-umalqura' || (month !== 'long' && month !== 'short')) return parts
-  const names = HIJRI_NAMES[lang]
+  const names = namesOf(lang)
   const m = monthNumber(at, ro.timeZone)
   if (!names || !(m >= 1 && m <= 12)) return parts
   const out: Intl.DateTimeFormatPart[] = []
@@ -45,3 +59,5 @@ export function namedHijriParts(f: Intl.DateTimeFormat, at: Date, month: Intl.Da
 /** format(), with the month named as namedHijriParts names it. */
 export const namedHijriFormat = (f: Intl.DateTimeFormat, at: Date, month: Intl.DateTimeFormatOptions['month']): string =>
   numbered(f.resolvedOptions().locale) ? namedHijriParts(f, at, month).map((p) => p.value).join('') : f.format(at)
+
+setHijriNamer({ parts: namedHijriParts, format: namedHijriFormat })

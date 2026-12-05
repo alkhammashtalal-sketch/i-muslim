@@ -2,8 +2,7 @@
 // widget's date is the card's own: the day, the month, the year (with «هـ» in Arabic), and the full date. The card and
 // the widgets' file (native/widget-data.ts) both pass the same Hijri offset (add-on 0071-add15 §3).
 import { umalquraSupported } from '../../daily/hijri'
-import { numberLocale } from '../../i18n/digits'
-import { namedHijriParts } from '../../i18n/hijri-named'
+import { namedHijriParts, numberLocale } from '../../i18n/digits'
 
 export type HijriDisc = { day: string; month: string; year: string; full: string }
 

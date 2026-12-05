@@ -7,7 +7,9 @@
 import { dayTimes, type LatLng, type PrayerOptions, type Ymd } from '../../../daily/prayer'
 import { hijriOf, type Hijri } from '../ramadan/ramadan-model'
 
-export const MONTH_PATH = '/today/month'
+/** The page's path (in strings-month.ts, which the times screen imports for the entry's words: this module and the
+ *  engine's month stay in the page's own chunk). */
+export { MONTH_PATH } from './strings-month'
 
 export type MonthRow = {
   day: Ymd

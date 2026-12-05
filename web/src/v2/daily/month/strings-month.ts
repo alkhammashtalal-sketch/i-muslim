@@ -5,6 +5,9 @@
 import type { Lang } from '../../../../../shared/api'
 import { withPacks } from '../../../i18n/pack-core'
 
+/** «جدول مواقيت الشهر» at /today/month. */
+export const MONTH_PATH = '/today/month'
+
 const en = {
   title: 'Monthly prayer times',
   prev: 'Previous month',

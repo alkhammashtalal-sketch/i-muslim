@@ -18,9 +18,8 @@ import { useI18n } from '../../i18n'
 import { forbiddenQuotes, shownQuote, type Quote } from './fatwas'
 import { duration, fill, hijriWritten, gregorianText, num, timeOf } from './format'
 import { IcBook, IcChevron, IcPin } from './icons'
-import { openToday, Privacy, Screen } from './Screen'
-import { MONTH_PATH } from './month/month-model'
-import { MONTH } from './month/strings-month'
+import { Privacy, Screen } from './Screen'
+import { MonthEntryRow } from './month/month-lazy'
 import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../../native/alert-strings'
@@ -295,12 +294,7 @@ export function PrayerTimes() {
           </section>
           <Forbidden today={state.today} now={now} t={t} />
           {/* «جدول مواقيت الشهر» (add-on 0072-add68 §2, scope-1.3.2 row 2.5): the month's times with these settings. */}
-          <section className="dt-card dt-link-card">
-            <button type="button" className="dt-linkrow" onClick={() => openToday(MONTH_PATH)} data-testid="month-open">
-              <span className="dt-row-title">{MONTH[lang].title}</span>
-              <IcChevron />
-            </button>
-          </section>
+          <MonthEntryRow />
           <section className="dt-card dt-link-card">
             <button type="button" className="dt-linkrow" onClick={() => setSheet('method')}>
               <span>

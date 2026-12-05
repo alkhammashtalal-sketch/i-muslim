@@ -3,8 +3,7 @@
 // When the engine lacks Umm al-Qura (Intl.supportedValuesOf('calendar')), nothing is shown: no fallback table.
 // Offsets: the user's (±1/±2) plus a global one from the server's config, set after the Supreme Court's announcement.
 
-import { numberLocale } from '../i18n/digits'
-import { namedHijriFormat } from '../i18n/hijri-named'
+import { namedHijriFormat, numberLocale } from '../i18n/digits'
 
 export const HIJRI_NOTE = 'وفق تقويم أم القرى، والعبرة في رمضان والعيدين بإعلان المحكمة العليا'
 
