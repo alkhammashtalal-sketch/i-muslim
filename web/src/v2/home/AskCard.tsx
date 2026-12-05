@@ -49,6 +49,40 @@ function shownInk(text: string, font: string, m: TextMetrics, lang: string): { a
   return r0 < 0 ? fallback : { asc: top - r0 / k, desc: (r1 + 1) / k - top }
 }
 
+/** Where the field's first and last lines put their baselines (CSS px from the top of its content), as the engine lays
+ *  the text out: a hidden copy of the field with a mark of no size on the baseline at each end. The line box is not the
+ *  font's alone: a letter the first font lacks (Urdu's ں and ھ outside «Amiri Arabic») comes from the next font, whose
+ *  own ascent and descent move the baseline within the line (on build 40's line «اپنا سوال لکھیں» stood a pixel high). */
+function baselines(el: HTMLTextAreaElement, text: string, cs: CSSStyleDeclaration, lang: string): { first: number; last: number } | null {
+  const copy = document.createElement('div')
+  const width = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+  copy.setAttribute('aria-hidden', 'true')
+  copy.lang = lang
+  copy.dir = cs.direction
+  Object.assign(copy.style, {
+    position: 'absolute',
+    visibility: 'hidden',
+    left: '-10000px',
+    top: '0',
+    width: `${width}px`,
+    font: cs.font,
+    lineHeight: cs.lineHeight,
+    letterSpacing: cs.letterSpacing,
+    wordSpacing: cs.wordSpacing,
+    whiteSpace: 'pre-wrap',
+    overflowWrap: 'break-word',
+  })
+  const mark = () => Object.assign(document.createElement('span'), { style: 'display:inline-block;width:0;height:0;vertical-align:baseline' })
+  const a = mark()
+  const b = mark()
+  copy.append(a, document.createTextNode(text), b)
+  document.body.append(copy)
+  const top = copy.getBoundingClientRect().top
+  const out = { first: a.getBoundingClientRect().top - top, last: b.getBoundingClientRect().top - top }
+  copy.remove()
+  return width > 0 && out.last >= out.first ? out : null
+}
+
 /** The lines a box of `width` px breaks the text into, word by word as the browser does (a word longer than the line
  *  stands alone on it): the first and the last line's letters are the text's top and bottom ink. */
 function wrapped(text: string, width: number, g: CanvasRenderingContext2D): string[] {
@@ -174,12 +208,16 @@ export function AskCard({
     const first = ctx?.measureText(r0)
     const last = ctx?.measureText(r1)
     if (first && last && lh && first.fontBoundingBoxAscent !== undefined && h <= box) {
-      // the home's box (`short`) by the ink that shows; the other looks' boxes as before (their first screens are locked)
+      // the home's box (`short`) by the ink that shows on the baselines the engine lays; the other looks' boxes as before
+      // (their first screens are locked)
       const tag = el.closest('[lang]')?.getAttribute('lang') ?? lang
       const asc = short ? shownInk(r0, cs.font, first, tag).asc : first.actualBoundingBoxAscent
       const desc = short ? shownInk(r1, cs.font, last, tag).desc : last.actualBoundingBoxDescent
       const base = (lh - (first.fontBoundingBoxAscent + first.fontBoundingBoxDescent)) / 2 + first.fontBoundingBoxAscent
-      const off = (base - asc + (n - 1) * lh + base + desc) / 2 - (n * lh) / 2
+      const laid = short ? baselines(el, text, cs, tag) : null
+      const b0 = laid?.first ?? base
+      const b1 = laid ? laid.last : (n - 1) * lh + base
+      const off = (b0 - asc + b1 + desc) / 2 - (n * lh) / 2
       const k = Math.max(-pt + 2, Math.min(pb - 2, off))
       el.style.paddingTop = `${pt - k}px`
       el.style.paddingBottom = `${pb + k}px`
