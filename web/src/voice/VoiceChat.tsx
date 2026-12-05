@@ -1,6 +1,6 @@
 import { useOnline } from '../quran/recitation'
 import offlineSearch from '../config/offline-search.json'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { Suspense, lazy, useCallback, useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useI18n } from '../i18n'
 import type { Heard } from '../trust/speakable'
@@ -10,12 +10,15 @@ import { startReading } from './reply'
 import { unlockAudio } from '../quran/recitation'
 import { primeSpeech, type Reading } from './speaker'
 import { openSession, voiceModeEnabled, type VoiceSession } from './session'
-import { VoiceMode } from './VoiceMode'
 import { VOICE_MODE } from './voicemode-strings'
 import { isAndroid } from '../native/platform'
 import { VoiceMissing } from '../native/android/VoiceMissing'
 import './voice.css'
 import { deviceStorage } from '../storage/device'
+
+// The conversation's full screen is read when a session first opens (add-on 0072-add160 §ب12, the size budget): it and
+// the recitation credit it shows (quran/Listen.tsx, with the player and downloads it brings) leave the first screen's code.
+const VoiceMode = lazy(() => import('./VoiceMode').then((m) => ({ default: m.VoiceMode })))
 
 // «محادثة صوتية» (command 12). Off by default; the user turns it on, and the choice stays on this device.
 // When on: a transcribed question is sent after a visible 3-second delay that can be cancelled; the reply is read
@@ -203,12 +206,14 @@ export function VoiceChat({
       )}
       {session &&
         createPortal(
-          <VoiceMode
-            session={session}
-            onText={onText}
-            onSend={() => send.current()}
-            onClose={() => setSession(null)}
-          />,
+          <Suspense fallback={null}>
+            <VoiceMode
+              session={session}
+              onText={onText}
+              onSend={() => send.current()}
+              onClose={() => setSession(null)}
+            />
+          </Suspense>,
           document.body,
         )}
       <span className="voice-mic">
