@@ -697,14 +697,14 @@
   margin: 0;
   font-family: var(--mh-amiri);
   font-weight: 700;
-  font-size: 19px;
+  font-size: 1.1875rem;
   color: #8a5a1c;
 }
 .mh-ask .ask-label svg {
   display: none;
 }
 .mh-ask .ask-note {
-  font: 400 12.5px var(--mh-plex);
+  font: 400 0.78125rem var(--mh-plex);
   color: #6b5636;
 }
 /* the capsule: the field draws the ring; the mic and the send sit inside it at its end */
@@ -741,7 +741,7 @@
   border-radius: 999px;
   background: transparent;
   font-family: var(--mh-amiri);
-  font-size: 19px;
+  font-size: 1.1875rem;
   line-height: 1.35;
   color: #2a1e14;
   box-shadow: none;
@@ -881,6 +881,9 @@
   grid-column: 1;
   grid-row: 3;
   padding: 0 7px 7px;
+  /* the buttons' row against the field, not the card's 10 px row gap (home.css): the text in the middle of the space
+   * above the buttons, as the simulator measured it (add-on 0072-add286 §3: the gap had left it 5 px high) */
+  margin-top: -10px;
 }
 .mh-chip {
   margin-top: 14px;

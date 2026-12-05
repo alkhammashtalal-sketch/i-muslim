@@ -9,7 +9,7 @@
 // Nothing here reaches the server or the calendar by itself: the steps press the page's own buttons, so the event is
 // created by the same code as a person's tap. The simulator's calendar is its own, never Talal's.
 import { deviceStorage } from './storage/device'
-type Step = { tap: string; text?: string } | { type: string; value: string } | { scroll: string } | { wait: number } | { style: string; prop: string; value: string }
+type Step = { tap: string; text?: string } | { type: string; value: string } | { scroll: string } | { wait: number } | { style: string; prop: string; value: string } | { dump: string }
 /** `store`: keys of the storage layer written before the first paint, as a person's own use would have left them (the
  *  goals and their reminders of add-on 0072-add280's shots). */
 type CalTest = { lang?: string; textScale?: string; offset?: number; steps?: Step[]; store?: Record<string, string> }
@@ -30,7 +30,19 @@ async function play(steps: Step[]) {
   for (const s of steps) {
     if ('wait' in s) await sleep(s.wait)
     else if ('scroll' in s) (await find(s.scroll))?.scrollIntoView({ block: 'center' })
-    else if ('style' in s) for (const el of document.querySelectorAll<HTMLElement>(s.style)) el.style.setProperty(s.prop, s.value)
+    else if ('dump' in s) {
+      // a measuring shot's numbers on the screen itself (the simulator gives no console): the element's box and style
+      const el = await find(s.dump)
+      const d = document.createElement('pre')
+      d.style.cssText = 'position:fixed;top:60px;left:0;right:0;z-index:99999;margin:0;padding:6px;background:#fff;color:#000;font:11px/1.3 monospace;white-space:pre-wrap;direction:ltr'
+      if (el) {
+        const r = el.getBoundingClientRect()
+        const f = (el as HTMLTextAreaElement).form
+        const a = f?.querySelector('.ask-actions')?.getBoundingClientRect()
+        d.textContent = JSON.stringify({ fit: el.dataset.fit, top: r.top, h: r.height, sh: el.scrollHeight, ch: el.clientHeight, css: el.style.cssText, rows: f ? getComputedStyle(f).gridTemplateRows : '', cls: f?.className, actTop: a?.top, actH: a?.height, kids: f ? [...f.children].map((c) => `${c.tagName}.${c.className}:${Math.round(c.getBoundingClientRect().top)}+${Math.round(c.getBoundingClientRect().height)}`) : [] })
+      }
+      document.body.append(d)
+    } else if ('style' in s) for (const el of document.querySelectorAll<HTMLElement>(s.style)) el.style.setProperty(s.prop, s.value)
     else if ('tap' in s) (await find(s.tap, s.text))?.click()
     else if ('type' in s) {
       const el = (await find(s.type)) as HTMLInputElement | HTMLTextAreaElement | null

@@ -54,7 +54,10 @@ async function boxOf(page: Page) {
 async function shotOf(el: Locator) {
   const r = await el.evaluate((e) => {
     const b = e.getBoundingClientRect()
-    return { x: b.x, y: b.y, w: b.width, h: b.height, k: window.devicePixelRatio || 1 }
+    // the field's own place in its frame: the home's box moves the field by a translate to centre its ink (AskCard.tsx)
+    const t = getComputedStyle(e).translate
+    const ty = t && t !== 'none' ? parseFloat(t.split(' ')[1] ?? '0') || 0 : 0
+    return { x: b.x, y: b.y - ty, w: b.width, h: b.height, k: window.devicePixelRatio || 1 }
   })
   const x0 = Math.floor(r.x * r.k) / r.k
   const y0 = Math.floor(r.y * r.k) / r.k
@@ -106,14 +109,18 @@ async function sendOf(page: Page) {
   const send = page.locator('.mh-ask .ask-now.send')
   const g = await send.evaluate((b) => {
     const form = b.closest('form')!
-    const ta = form.querySelector('textarea')!.getBoundingClientRect()
+    const field = form.querySelector('textarea')!
+    const tr = getComputedStyle(field).translate
+    const ty = tr && tr !== 'none' ? parseFloat(tr.split(' ')[1] ?? '0') || 0 : 0
+    const r0 = field.getBoundingClientRect()
+    const ta = { top: r0.top - ty, bottom: r0.bottom - ty }
     const acts = form.querySelector('.ask-actions')!.getBoundingClientRect()
     const f = form.getBoundingClientRect()
     const r = b.getBoundingClientRect()
     const rtl = getComputedStyle(form).direction === 'rtl'
     // the capsule's ring: the field's row, and the buttons' row under it when they stand under the text
     const bottom = Math.max(ta.bottom, acts.bottom)
-    return { side: rtl ? r.left - f.left : f.right - r.right, top: r.top - ta.top, foot: bottom - r.bottom, under: r.top >= ta.bottom - 0.5 }
+    return { side: rtl ? r.left - f.left : f.right - r.right, top: r.top - ta.top, foot: bottom - r.bottom, under: r.top >= ta.bottom - 0.5, gap: acts.top - ta.bottom }
   })
   const was = await send.evaluate((e) => {
     const v = (e as HTMLElement).style.backgroundImage
@@ -172,7 +179,9 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as L[])
       const lines = Math.round((ink.height - parseFloat(await box.evaluate((e) => getComputedStyle(e).paddingTop)) - parseFloat(await box.evaluate((e) => getComputedStyle(e).paddingBottom))) / lh)
       const stacked = await page.locator('.mh-ask form').evaluate((f) => f.classList.contains('is-stacked'))
       const centres = await page.locator('.mh-ask form').evaluate((f) => {
-        const top = f.querySelector('textarea')!.getBoundingClientRect().top
+        const field = f.querySelector('textarea')!
+        const tr = getComputedStyle(field).translate
+        const top = field.getBoundingClientRect().top - (tr && tr !== 'none' ? parseFloat(tr.split(' ')[1] ?? '0') || 0 : 0)
         return [...f.querySelectorAll('.voice-toggle, .mic-btn, .ask-now.send')].filter((b) => b.getClientRects().length).map((b) => {
           const r = b.getBoundingClientRect()
           return r.top + r.height / 2 - top
@@ -195,6 +204,8 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as L[])
       } else {
         // under the text, never over it: the send as far from the capsule's side as from its foot (its round corner)
         expect(send.under).toBe(true)
+        // the buttons' row right under the field: the text in the middle of the space above them, no gap below it
+        expect(Math.abs(send.gap), `gap above the buttons ${send.gap}`).toBeLessThanOrEqual(0.5)
         expect(Math.abs(send.side - send.foot), `send side ${send.side} foot ${send.foot}`).toBeLessThanOrEqual(1)
       }
       expect(Math.abs(send.dx), `arrow dx ${send.dx}`).toBeLessThanOrEqual(1)

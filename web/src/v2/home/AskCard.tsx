@@ -176,6 +176,7 @@ export function AskCard({
     el.style.height = 'auto'
     el.style.paddingTop = ''
     el.style.paddingBottom = ''
+    el.style.translate = ''
     const empty = !el.value
     const text = el.value || shown || t.placeholder
     if (empty) el.value = text
@@ -217,10 +218,20 @@ export function AskCard({
       const laid = short ? baselines(el, text, cs, tag) : null
       const b0 = laid?.first ?? base
       const b1 = laid ? laid.last : (n - 1) * lh + base
-      const off = (b0 - asc + b1 + desc) / 2 - (n * lh) / 2
+      // the lines' own height as laid (WebKit lays 19 px × 1.35 on whole pixels: three lines are 75, not 76.95)
+      const off = (b0 - asc + b1 + desc) / 2 - (short ? Math.min(h, box) - pt - pb : n * lh) / 2
       const k = Math.max(-pt + 2, Math.min(pb - 2, off))
-      el.style.paddingTop = `${pt - k}px`
-      el.style.paddingBottom = `${pb + k}px`
+      // the simulator's measuring shots read what was computed (TEST builds only, cal-test.ts)
+      if (import.meta.env.VITE_CAL_TEST) el.dataset.fit = JSON.stringify({ n, h, pt, pb, lh, b0, b1, asc, desc, off, rows: rows.length, r0, r1, laid })
+      if (short) {
+        // The home's box moves its whole field, text and placeholder alike: the field draws nothing of its own (the
+        // capsule is the form's), and WebKit leaves a textarea's placeholder where it was when only its padding changes
+        // (the simulator: «Écrivez votre question» stayed 2.7 px high while typed text moved).
+        if (Math.abs(k) >= 0.05) el.style.translate = `0 ${-k}px`
+      } else {
+        el.style.paddingTop = `${pt - k}px`
+        el.style.paddingBottom = `${pb + k}px`
+      }
     }
   }, [t.placeholder, shown, short])
   useLayoutEffect(fit, [fit, value])

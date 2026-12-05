@@ -44,7 +44,10 @@ async function open(page: Page, lang: L, width: number, big: boolean) {
 async function shotOf(el: Locator) {
   const r = await el.evaluate((e) => {
     const b = e.getBoundingClientRect()
-    return { x: b.x, y: b.y, w: b.width, h: b.height, k: window.devicePixelRatio || 1 }
+    // the field's own place in its frame: the home's box moves the field by a translate to centre its ink (AskCard.tsx)
+    const t = getComputedStyle(e).translate
+    const ty = t && t !== 'none' ? parseFloat(t.split(' ')[1] ?? '0') || 0 : 0
+    return { x: b.x, y: b.y - ty, w: b.width, h: b.height, k: window.devicePixelRatio || 1 }
   })
   const x0 = Math.floor(r.x * r.k) / r.k
   const y0 = Math.floor(r.y * r.k) / r.k
@@ -192,7 +195,10 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
           if (!stacked) {
             // the buttons' centres from the field's top, in one reading of the page
             const centres = await page.locator('.ask-card form').evaluate((f) => {
-              const top = f.querySelector('textarea')!.getBoundingClientRect().top
+              // the field's place in its frame (the home's box moves the field by a translate to centre its ink)
+              const field = f.querySelector('textarea')!
+              const tr = getComputedStyle(field).translate
+              const top = field.getBoundingClientRect().top - (tr && tr !== 'none' ? parseFloat(tr.split(' ')[1] ?? '0') || 0 : 0)
               return [...f.querySelectorAll('.voice-toggle, .mic-btn, .ask-now.send')].map((b) => {
                 const r = b.getBoundingClientRect()
                 return r.top + r.height / 2 - top
