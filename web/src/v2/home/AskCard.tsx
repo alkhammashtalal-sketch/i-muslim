@@ -53,7 +53,7 @@ function shownInk(text: string, font: string, m: TextMetrics, lang: string): { a
  *  the text out: a hidden copy of the field with a mark of no size on the baseline at each end. The line box is not the
  *  font's alone: a letter the first font lacks (Urdu's ں and ھ outside «Amiri Arabic») comes from the next font, whose
  *  own ascent and descent move the baseline within the line (on build 40's line «اپنا سوال لکھیں» stood a pixel high). */
-function baselines(el: HTMLTextAreaElement, text: string, cs: CSSStyleDeclaration, lang: string): { first: number; last: number } | null {
+function baselines(el: HTMLTextAreaElement, text: string, cs: CSSStyleDeclaration, lang: string): { first: number; last: number; r0: string; r1: string } | null {
   const copy = document.createElement('div')
   const width = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
   copy.setAttribute('aria-hidden', 'true')
@@ -75,10 +75,25 @@ function baselines(el: HTMLTextAreaElement, text: string, cs: CSSStyleDeclaratio
   const mark = () => Object.assign(document.createElement('span'), { style: 'display:inline-block;width:0;height:0;vertical-align:baseline' })
   const a = mark()
   const b = mark()
-  copy.append(a, document.createTextNode(text), b)
+  const node = document.createTextNode(text)
+  copy.append(a, node, b)
   document.body.append(copy)
   const top = copy.getBoundingClientRect().top
-  const out = { first: a.getBoundingClientRect().top - top, last: b.getBoundingClientRect().top - top }
+  // the first and the last line's own words, as the engine broke them (each character's line by the middle of its box)
+  const range = document.createRange()
+  const lineOf = (i: number) => {
+    range.setStart(node, i)
+    range.setEnd(node, i + 1)
+    const r = range.getBoundingClientRect()
+    return r.height > 0 ? Math.round((r.top + r.bottom) / 2) : null
+  }
+  const firstLine = lineOf(0)
+  const lastLine = lineOf(text.length - 1)
+  let i0 = 0
+  while (i0 < text.length - 1 && lineOf(i0 + 1) === firstLine) i0++
+  let i1 = text.length - 1
+  while (i1 > 0 && lineOf(i1 - 1) === lastLine) i1--
+  const out = { first: a.getBoundingClientRect().top - top, last: b.getBoundingClientRect().top - top, r0: text.slice(0, i0 + 1).trim(), r1: text.slice(i1).trim() }
   copy.remove()
   return width > 0 && out.last >= out.first ? out : null
 }
@@ -194,7 +209,9 @@ export function AskCard({
     const h = el.scrollHeight
     if (empty) el.value = ''
     // a typed question scrolls past 140 px; a suggestion, shown as the placeholder, cannot scroll, so it is held whole
-    const box = Math.min(h, empty ? 260 : 140)
+    // (the home's box at the phone's larger text sizes: as many lines as at the usual size, the caps grown with its letters)
+    const grow = short ? Math.max(1, parseFloat(cs.fontSize) / 19) : 1
+    const box = Math.min(h, (empty ? 260 : 140) * grow)
     el.style.height = `${box}px`
     // Its ink in the box's middle, by moving the text within the same height (add-on 0072-add286 §3: on one line, and on
     // two or three as well, where build 40 left the lines low): the first line's letters make the top, the last line's
@@ -204,18 +221,19 @@ export function AskCard({
     const lh = parseFloat(cs.lineHeight)
     const n = lh ? Math.max(1, Math.round((Math.min(h, box) - pt - pb) / lh)) : 1
     const rows = ctx ? wrapped(text, el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), ctx) : []
-    const r0 = rows[0] ?? text
-    const r1 = rows[Math.min(n, rows.length) - 1] ?? text
+    // the first and last lines' words: as the engine broke them for the home's box (its hidden copy), else word by word
+    const tagOf = el.closest('[lang]')?.getAttribute('lang') ?? lang
+    const laid = short ? baselines(el, text, cs, tagOf) : null
+    const r0 = laid?.r0 || (rows[0] ?? text)
+    const r1 = laid?.r1 || (rows[Math.min(n, rows.length) - 1] ?? text)
     const first = ctx?.measureText(r0)
     const last = ctx?.measureText(r1)
     if (first && last && lh && first.fontBoundingBoxAscent !== undefined && h <= box) {
       // the home's box (`short`) by the ink that shows on the baselines the engine lays; the other looks' boxes as before
       // (their first screens are locked)
-      const tag = el.closest('[lang]')?.getAttribute('lang') ?? lang
-      const asc = short ? shownInk(r0, cs.font, first, tag).asc : first.actualBoundingBoxAscent
-      const desc = short ? shownInk(r1, cs.font, last, tag).desc : last.actualBoundingBoxDescent
+      const asc = short ? shownInk(r0, cs.font, first, tagOf).asc : first.actualBoundingBoxAscent
+      const desc = short ? shownInk(r1, cs.font, last, tagOf).desc : last.actualBoundingBoxDescent
       const base = (lh - (first.fontBoundingBoxAscent + first.fontBoundingBoxDescent)) / 2 + first.fontBoundingBoxAscent
-      const laid = short ? baselines(el, text, cs, tag) : null
       const b0 = laid?.first ?? base
       const b1 = laid ? laid.last : (n - 1) * lh + base
       // the lines' own height as laid (WebKit lays 19 px × 1.35 on whole pixels: three lines are 75, not 76.95)

@@ -34,7 +34,7 @@ async function play(steps: Step[]) {
       // a measuring shot's numbers on the screen itself (the simulator gives no console): the element's box and style
       const el = await find(s.dump)
       const d = document.createElement('pre')
-      d.style.cssText = 'position:fixed;top:60px;left:0;right:0;z-index:99999;margin:0;padding:6px;background:#fff;color:#000;font:11px/1.3 monospace;white-space:pre-wrap;direction:ltr'
+      d.style.cssText = 'position:fixed;top:60px;left:0;right:0;z-index:99999;margin:0;padding:6px;background:#fff;color:#000;font:11px/1.3 monospace;white-space:pre-wrap;word-break:break-all;direction:ltr'
       if (el) {
         const r = el.getBoundingClientRect()
         const f = (el as HTMLTextAreaElement).form
