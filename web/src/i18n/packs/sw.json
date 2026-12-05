@@ -3374,8 +3374,6 @@
   "bothNote": "Tahadhari moja kwa kila wakati: wakati wako ulio chini ya nusu saa kutoka kikumbusho cha wakati wa swala unaachiwa kikumbusho hicho.",
   "keepBoth": "Zote mbili zibaki",
   "timesNote": "Ukibonyeza «Nimemaliza» kwenye kimoja wapo, vilivyobaki vya siku hiyo havitakuja.",
-  "summary": "{t}, {r}",
-  "privacy": "Vikumbusho vinawekwa kwenye simu yako pekee, na hakuna chochote kuvihusu kinachotufikia.",
   "addReminder": "Ongeza kikumbusho",
   "newReminder": "Kikumbusho kipya",
   "remindWhat": "Ungependa kukumbuka nini?",
@@ -3390,6 +3388,8 @@
   "until": "hadi {d}",
   "note": "Maelezo",
   "noteHint": "Yanaonekana kwenye arifa chini ya jina lake, na kwenye kengele baada ya jina lake.",
-  "homeLine": "Vikumbusho kwa saa unazochagua, kwa lengo lolote au jambo lolote"
+  "homeLine": "Vikumbusho kwa saa unazochagua, kwa lengo lolote au jambo lolote",
+  "summary": "{t}, {r}",
+  "privacy": "Vikumbusho vinawekwa kwenye simu yako pekee, na hakuna chochote kuvihusu kinachotufikia."
  }
 }

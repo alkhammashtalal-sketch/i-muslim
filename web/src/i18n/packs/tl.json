@@ -3421,8 +3421,6 @@
   "bothNote": "Isang alerto sa bawat sandali: ang oras mo na wala pang kalahating oras mula sa paalala sa oras ng ṣalāh ay iniiwan sa paalalang iyon.",
   "keepBoth": "Panatilihin ang pareho",
   "timesNote": "Kapag pinindot mo ang «Tapos na» sa isa sa mga ito, hindi na darating ang iba sa araw na iyon.",
-  "summary": "{t}, {r}",
-  "privacy": "Sa telepono mo lang itinatakda ang mga paalala, at walang anuman tungkol dito ang nakararating sa amin.",
   "addReminder": "Magdagdag ng paalala",
   "newReminder": "Bagong paalala",
   "remindWhat": "Ano ang gusto mong matandaan?",
@@ -3437,6 +3435,8 @@
   "until": "hanggang {d}",
   "note": "Mga detalye",
   "noteHint": "Lumalabas sa abiso sa ilalim ng pangalan nito, at sa alarma pagkatapos ng pangalan nito.",
-  "homeLine": "Mga paalala sa oras na pipiliin mo, para sa anumang layunin o anumang bagay"
+  "homeLine": "Mga paalala sa oras na pipiliin mo, para sa anumang layunin o anumang bagay",
+  "summary": "{t}, {r}",
+  "privacy": "Sa telepono mo lang itinatakda ang mga paalala, at walang anuman tungkol dito ang nakararating sa amin."
  }
 }

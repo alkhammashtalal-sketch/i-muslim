@@ -3400,8 +3400,6 @@
   "bothNote": "Ìkìlọ̀ kan fún àkókò kọ̀ọ̀kan: àkókò rẹ tí kò tó ààbọ̀ wákàtí sí ìrántí àkókò ìrun ni a fi sílẹ̀ fún ìrántí náà.",
   "keepBoth": "Jẹ́ kí méjèèjì dúró",
   "timesNote": "Tí o bá tẹ «Ó ti parí» lórí ọ̀kan nínú wọn, àwọn tó kù ní ọjọ́ náà kò ní dé.",
-  "summary": "{t}, {r}",
-  "privacy": "Orí fóònù rẹ nìkan ni a ti ń ṣètò àwọn ìrántí, kò sì sí nǹkan kan nípa wọn tó ń dé ọ̀dọ̀ wa.",
   "addReminder": "Ṣàfikún ìrántí",
   "newReminder": "Ìrántí tuntun",
   "remindWhat": "Kí ni o fẹ́ rántí?",
@@ -3416,6 +3414,8 @@
   "until": "títí di {d}",
   "note": "Àlàyé",
   "noteHint": "Ó ń hàn nínú ìfitónilétí lábẹ́ orúkọ rẹ̀, àti nínú aago ìjí lẹ́yìn orúkọ rẹ̀.",
-  "homeLine": "Ìrántí ní àkókò tí o yàn, fún àfojúsùn èyíkéyìí tàbí ohunkóhun"
+  "homeLine": "Ìrántí ní àkókò tí o yàn, fún àfojúsùn èyíkéyìí tàbí ohunkóhun",
+  "summary": "{t}, {r}",
+  "privacy": "Orí fóònù rẹ nìkan ni a ti ń ṣètò àwọn ìrántí, kò sì sí nǹkan kan nípa wọn tó ń dé ọ̀dọ̀ wa."
  }
 }

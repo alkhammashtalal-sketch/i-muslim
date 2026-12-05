@@ -3492,8 +3492,6 @@
   "bothNote": "Um só aviso por momento: um horário seu a menos de meia hora do lembrete ligado aos horários de oração fica com esse lembrete.",
   "keepBoth": "Manter os dois",
   "timesNote": "Se tocar em «Feito» num deles, o resto do dia fica em silêncio.",
-  "summary": "{t}, {r}",
-  "privacy": "Os lembretes são configurados apenas no seu celular, e nada sobre eles chega até nós.",
   "addReminder": "Adicionar um lembrete",
   "newReminder": "Um lembrete novo",
   "remindWhat": "O que gostaria de lembrar?",
@@ -3508,6 +3506,8 @@
   "until": "até {d}",
   "note": "Detalhes",
   "noteHint": "Aparecem na notificação abaixo do seu nome, e no alarme depois do seu nome.",
-  "homeLine": "Lembretes nas horas que escolher, para qualquer meta ou qualquer coisa"
+  "homeLine": "Lembretes nas horas que escolher, para qualquer meta ou qualquer coisa",
+  "summary": "{t}, {r}",
+  "privacy": "Os lembretes são configurados apenas no seu celular, e nada sobre eles chega até nós."
  }
 }

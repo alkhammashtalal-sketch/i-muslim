@@ -3345,8 +3345,6 @@
   "bothNote": "Hər an üçün bir xəbərdarlıq: namaz vaxtına bağlı xatırlatmadan yarım saatdan az aralı olan vaxtınız üçün o xatırlatma kifayətdir.",
   "keepBoth": "Hər ikisi qalsın",
   "timesNote": "Onlardan birində «Edildi» düyməsini bassanız, o günün qalanları gəlməz.",
-  "summary": "{t}, {r}",
-  "privacy": "Xatırlatmalar yalnız telefonunuzda qurulur və onlar haqqında heç nə bizə çatmır.",
   "addReminder": "Xatırlatma əlavə et",
   "newReminder": "Yeni xatırlatma",
   "remindWhat": "Nəyi xatırlamaq istəyirsiniz?",
@@ -3361,6 +3359,8 @@
   "until": "{d} tarixinə qədər",
   "note": "Təfərrüatlar",
   "noteHint": "Bildirişdə adının altında, zəngli saatda isə adından sonra göstərilir.",
-  "homeLine": "Seçdiyiniz vaxtlarda xatırlatmalar, istənilən hədəf və ya hər şey üçün"
+  "homeLine": "Seçdiyiniz vaxtlarda xatırlatmalar, istənilən hədəf və ya hər şey üçün",
+  "summary": "{t}, {r}",
+  "privacy": "Xatırlatmalar yalnız telefonunuzda qurulur və onlar haqqında heç nə bizə çatmır."
  }
 }

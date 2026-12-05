@@ -3424,8 +3424,6 @@
   "bothNote": "Mỗi thời điểm một thông báo: giờ của bạn cách lời nhắc theo giờ Salah chưa đến nửa tiếng sẽ để lời nhắc đó lo.",
   "keepBoth": "Giữ cả hai",
   "timesNote": "Nếu bạn nhấn «Đã xong» ở một trong số đó, phần còn lại của ngày hôm đó sẽ không đến.",
-  "summary": "{t}, {r}",
-  "privacy": "Lời nhắc chỉ được đặt trên điện thoại của bạn, và không có gì về chúng đến với chúng tôi.",
   "addReminder": "Thêm nhắc nhở",
   "newReminder": "Nhắc nhở mới",
   "remindWhat": "Bạn muốn ghi nhớ điều gì?",
@@ -3440,6 +3438,8 @@
   "until": "đến {d}",
   "note": "Chi tiết",
   "noteHint": "Hiện trong thông báo dưới tên của nó, và trong báo thức sau tên của nó.",
-  "homeLine": "Nhắc nhở vào giờ bạn chọn, cho bất kỳ mục tiêu hay việc gì"
+  "homeLine": "Nhắc nhở vào giờ bạn chọn, cho bất kỳ mục tiêu hay việc gì",
+  "summary": "{t}, {r}",
+  "privacy": "Lời nhắc chỉ được đặt trên điện thoại của bạn, và không có gì về chúng đến với chúng tôi."
  }
 }

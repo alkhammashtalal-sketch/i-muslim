@@ -3483,8 +3483,6 @@
   "bothNote": "Un solo avviso per momento: un tuo orario a meno di mezz’ora dal promemoria legato agli orari della preghiera è lasciato a quel promemoria.",
   "keepBoth": "Tieni entrambi",
   "timesNote": "Se premi «Fatto» su uno di essi, il resto della giornata resta in silenzio.",
-  "summary": "{t}, {r}",
-  "privacy": "I promemoria sono impostati solo sul tuo telefono, e nulla di loro ci arriva.",
   "addReminder": "Aggiungi un promemoria",
   "newReminder": "Un nuovo promemoria",
   "remindWhat": "Che cosa vorresti ricordare?",
@@ -3499,6 +3497,8 @@
   "until": "fino al {d}",
   "note": "Dettagli",
   "noteHint": "Compaiono nella notifica sotto il suo nome, e nella sveglia dopo il suo nome.",
-  "homeLine": "Promemoria agli orari che scegli, per qualsiasi obiettivo o qualunque cosa"
+  "homeLine": "Promemoria agli orari che scegli, per qualsiasi obiettivo o qualunque cosa",
+  "summary": "{t}, {r}",
+  "privacy": "I promemoria sono impostati solo sul tuo telefono, e nulla di loro ci arriva."
  }
 }

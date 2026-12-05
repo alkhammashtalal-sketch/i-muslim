@@ -3385,8 +3385,6 @@
   "bothNote": "Faɗakarwa ɗaya a kowane lokaci: lokacinka da bai kai rabin awa ba daga tunatarwar lokacin salla, wannan tunatarwar ta isa.",
   "keepBoth": "Duka biyun su zauna",
   "timesNote": "Idan ka danna «An gama» a kan ɗaya daga cikinsu, sauran na ranar ba za su zo ba.",
-  "summary": "{t}, {r}",
-  "privacy": "Ana saita tunatarwa a wayarka kaɗai, kuma babu wani abu game da su da ke isowa gare mu.",
   "addReminder": "Ƙara tunatarwa",
   "newReminder": "Sabuwar tunatarwa",
   "remindWhat": "Me kake son ka tuna?",
@@ -3401,6 +3399,8 @@
   "until": "har zuwa {d}",
   "note": "Cikakken bayani",
   "noteHint": "Yana bayyana a sanarwa ƙarƙashin sunanta, kuma a ƙararrawa bayan sunanta.",
-  "homeLine": "Tunatarwa a lokacin da ka zaɓa, don kowace manufa ko wani abu"
+  "homeLine": "Tunatarwa a lokacin da ka zaɓa, don kowace manufa ko wani abu",
+  "summary": "{t}, {r}",
+  "privacy": "Ana saita tunatarwa a wayarka kaɗai, kuma babu wani abu game da su da ke isowa gare mu."
  }
 }

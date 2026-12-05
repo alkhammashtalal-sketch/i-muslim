@@ -3443,8 +3443,6 @@
   "bothNote": "Eine Benachrichtigung je Moment: Eine Ihrer Uhrzeiten, die weniger als eine halbe Stunde von der Erinnerung zur Gebetszeit entfernt ist, übernimmt diese Erinnerung.",
   "keepBoth": "Beide behalten",
   "timesNote": "Tippen Sie bei einer davon auf „Erledigt“, bleibt der Rest des Tages still.",
-  "summary": "{t}, {r}",
-  "privacy": "Erinnerungen werden nur auf Ihrem Handy eingestellt, und nichts davon erreicht uns.",
   "addReminder": "Erinnerung hinzufügen",
   "newReminder": "Eine neue Erinnerung",
   "remindWhat": "Woran möchten Sie erinnert werden?",
@@ -3459,6 +3457,8 @@
   "until": "bis {d}",
   "note": "Einzelheiten",
   "noteHint": "Erscheinen in der Mitteilung unter ihrem Namen und im Wecker nach seinem Namen.",
-  "homeLine": "Erinnerungen zu Zeiten Ihrer Wahl, für jedes Ziel oder alles andere"
+  "homeLine": "Erinnerungen zu Zeiten Ihrer Wahl, für jedes Ziel oder alles andere",
+  "summary": "{t}, {r}",
+  "privacy": "Erinnerungen werden nur auf Ihrem Handy eingestellt, und nichts davon erreicht uns."
  }
 }

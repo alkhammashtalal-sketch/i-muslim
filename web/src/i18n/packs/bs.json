@@ -3370,8 +3370,6 @@
   "bothNote": "Jedno upozorenje za svaki trenutak: vaše vrijeme koje je manje od pola sata od podsjetnika vezanog za namaz prepušta se tom podsjetniku.",
   "keepBoth": "Zadrži oboje",
   "timesNote": "Ako na jednom od njih pritisnete «Gotovo», ostali tog dana ne dolaze.",
-  "summary": "{t}, {r}",
-  "privacy": "Podsjetnici se podešavaju samo na vašem telefonu, i ništa o njima ne stiže do nas.",
   "addReminder": "Dodaj podsjetnik",
   "newReminder": "Novi podsjetnik",
   "remindWhat": "Šta želite zapamtiti?",
@@ -3386,6 +3384,8 @@
   "until": "do {d}",
   "note": "Detalji",
   "noteHint": "Prikazuju se u obavještenju ispod njegovog naziva, a u budilici nakon naziva.",
-  "homeLine": "Podsjetnici u vrijeme koje izaberete, za bilo koji cilj ili bilo šta"
+  "homeLine": "Podsjetnici u vrijeme koje izaberete, za bilo koji cilj ili bilo šta",
+  "summary": "{t}, {r}",
+  "privacy": "Podsjetnici se podešavaju samo na vašem telefonu, i ništa o njima ne stiže do nas."
  }
 }

@@ -3367,8 +3367,6 @@
   "bothNote": "Hal digniin waqti kasta: waqtigaaga u jira wax ka yar nus saac xasuusinta waqtiga salaadda waxaa loo daayaa xasuusintaas.",
   "keepBoth": "Labadaba ha joogaan",
   "timesNote": "Haddii aad mid ka mid ah ku riixdo «Waa la dhammeeyay», inta kale ee maalintaas ma iman doonto.",
-  "summary": "{t}, {r}",
-  "privacy": "Xasuusiyada waxaa lagu dejiyaa taleefankaaga oo keliya, waxba oo iyaga ku saabsan nama soo gaaraan.",
   "addReminder": "Ku dar xasuusin",
   "newReminder": "Xasuusin cusub",
   "remindWhat": "Maxaad jeclaan lahayd inaad xasuusato?",
@@ -3383,6 +3381,8 @@
   "until": "ilaa {d}",
   "note": "Faahfaahin",
   "noteHint": "Waxay ka muuqataa ogeysiiska hoostiisa magaciisa, iyo saacad-toosiyaha magaciisa kadib.",
-  "homeLine": "Xasuusin waqtiga aad doorato, hadaf kasta ama wax kasta"
+  "homeLine": "Xasuusin waqtiga aad doorato, hadaf kasta ama wax kasta",
+  "summary": "{t}, {r}",
+  "privacy": "Xasuusiyada waxaa lagu dejiyaa taleefankaaga oo keliya, waxba oo iyaga ku saabsan nama soo gaaraan."
  }
 }
