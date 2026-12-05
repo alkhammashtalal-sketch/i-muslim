@@ -176,9 +176,12 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today,
   const started = useRef<string | null>(null)
   useEffect(() => {
     // (the adhkar goals keep add280's way: their sheet opens on «مرتبط بالوقت الشرعي», off, for the person to choose)
-    if (!open || !fresh || !goal || adhkarOf(goal) || reminderOf(goal) || started.current === goal.id) return
+    if (!open) started.current = null
+    if (!open || !fresh || !goal || adhkarOf(goal) || started.current === goal.id) return
     started.current = goal.id
-    put(newReminder(today, freeSlot(goals, goal.id)))
+    // one that was turned off comes back on as it was kept
+    const kept = reminderOf(goal)
+    if (!kept?.on) put(kept ? { ...kept, on: true } : newReminder(today, freeSlot(goals, goal.id)))
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [open, fresh, goal?.id])
 
