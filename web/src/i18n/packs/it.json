@@ -3498,6 +3498,7 @@
   "weeksCount": "Numero di settimane",
   "until": "fino al {d}",
   "note": "Dettagli",
-  "noteHint": "Compaiono nella notifica sotto il suo nome, e nella sveglia dopo il suo nome."
+  "noteHint": "Compaiono nella notifica sotto il suo nome, e nella sveglia dopo il suo nome.",
+  "homeLine": "Promemoria agli orari che scegli, per qualsiasi obiettivo o qualunque cosa"
  }
 }

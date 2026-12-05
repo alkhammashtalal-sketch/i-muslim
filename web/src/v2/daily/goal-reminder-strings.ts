@@ -64,6 +64,7 @@ export type GoalReminderText = {
   until: string
   note: string
   noteHint: string
+  homeLine: string
 }
 
 const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
@@ -123,6 +124,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: 'حتى {d}',
     note: 'التفاصيل',
     noteHint: 'تظهر في الإشعار تحت اسمه، وفي المنبّه بعد اسمه.',
+    homeLine: 'تذكيرات بالوقت الذي تختاره، لأي هدف أو أي شيء',
   },
   en: {
     remind: 'Reminder',
@@ -180,6 +182,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: 'until {d}',
     note: 'Details',
     noteHint: 'Shown in the notification under its name, and in the alarm after its name.',
+    homeLine: 'Reminders at the times you choose, for any goal or anything',
   },
   ur: {
     remind: 'یاد دہانی',
@@ -237,6 +240,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: '{d} تک',
     note: 'تفصیل',
     noteHint: 'اطلاع میں اس کے نام کے نیچے، اور الارم میں اس کے نام کے بعد دکھائی دیتی ہے۔',
+    homeLine: 'آپ کے چنے ہوئے وقت پر یاد دہانیاں، کسی بھی ہدف یا کسی بھی بات کے لیے',
   },
   id: {
     remind: 'Pengingat',
@@ -294,6 +298,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: 'sampai {d}',
     note: 'Rincian',
     noteHint: 'Tampil di notifikasi di bawah namanya, dan di alarm setelah namanya.',
+    homeLine: 'Pengingat pada waktu pilihan Anda, untuk target apa pun atau hal lain',
   },
   ms: {
     remind: 'Peringatan',
@@ -351,6 +356,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: 'hingga {d}',
     note: 'Butiran',
     noteHint: 'Dipaparkan dalam pemberitahuan di bawah namanya, dan dalam penggera selepas namanya.',
+    homeLine: 'Peringatan pada masa pilihan anda, untuk apa-apa matlamat atau perkara',
   },
   tr: {
     remind: 'Hatırlatma',
@@ -408,6 +414,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: '{d} tarihine kadar',
     note: 'Ayrıntılar',
     noteHint: 'Bildirimde adının altında, alarmda adından sonra gösterilir.',
+    homeLine: 'Seçtiğiniz saatlerde hatırlatmalar, her hedef ya da her şey için',
   },
   fr: {
     remind: 'Rappel',
@@ -465,6 +472,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: 'jusqu’au {d}',
     note: 'Détails',
     noteHint: 'Affichés dans la notification sous son nom, et dans l’alarme après son nom.',
+    homeLine: 'Des rappels aux heures que vous choisissez, pour tout objectif ou toute chose',
   },
   es: {
     remind: 'Recordatorio',
@@ -522,6 +530,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: 'hasta el {d}',
     note: 'Detalles',
     noteHint: 'Se muestran en la notificación bajo su nombre, y en la alarma después de su nombre.',
+    homeLine: 'Recordatorios a las horas que elijas, para cualquier meta o cualquier cosa',
   },
   bn: {
     remind: 'স্মরণ',
@@ -579,6 +588,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: '{d} পর্যন্ত',
     note: 'বিস্তারিত',
     noteHint: 'বিজ্ঞপ্তিতে এর নামের নিচে, এবং অ্যালার্মে এর নামের পরে দেখা যায়।',
+    homeLine: 'আপনার বেছে নেওয়া সময়ে স্মরণ, যেকোনো লক্ষ্য বা যেকোনো কিছুর জন্য',
   },
   hi: {
     remind: 'याद दिलाना',
@@ -636,6 +646,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     until: '{d} तक',
     note: 'विवरण',
     noteHint: 'सूचना में उसके नाम के नीचे, और अलार्म में उसके नाम के बाद दिखता है।',
+    homeLine: 'आपके चुने समय पर याद दिलाना, किसी भी लक्ष्य या किसी भी बात के लिए',
   },
 }
 

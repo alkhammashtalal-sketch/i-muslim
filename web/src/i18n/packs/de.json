@@ -3458,6 +3458,7 @@
   "weeksCount": "Anzahl der Wochen",
   "until": "bis {d}",
   "note": "Einzelheiten",
-  "noteHint": "Erscheinen in der Mitteilung unter ihrem Namen und im Wecker nach seinem Namen."
+  "noteHint": "Erscheinen in der Mitteilung unter ihrem Namen und im Wecker nach seinem Namen.",
+  "homeLine": "Erinnerungen zu Zeiten Ihrer Wahl, für jedes Ziel oder alles andere"
  }
 }

@@ -3385,6 +3385,7 @@
   "weeksCount": "Broj sedmica",
   "until": "do {d}",
   "note": "Detalji",
-  "noteHint": "Prikazuju se u obavještenju ispod njegovog naziva, a u budilici nakon naziva."
+  "noteHint": "Prikazuju se u obavještenju ispod njegovog naziva, a u budilici nakon naziva.",
+  "homeLine": "Podsjetnici u vrijeme koje izaberete, za bilo koji cilj ili bilo šta"
  }
 }

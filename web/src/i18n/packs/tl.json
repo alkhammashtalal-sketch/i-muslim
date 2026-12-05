@@ -3436,6 +3436,7 @@
   "weeksCount": "Bilang ng linggo",
   "until": "hanggang {d}",
   "note": "Mga detalye",
-  "noteHint": "Lumalabas sa abiso sa ilalim ng pangalan nito, at sa alarma pagkatapos ng pangalan nito."
+  "noteHint": "Lumalabas sa abiso sa ilalim ng pangalan nito, at sa alarma pagkatapos ng pangalan nito.",
+  "homeLine": "Mga paalala sa oras na pipiliin mo, para sa anumang layunin o anumang bagay"
  }
 }

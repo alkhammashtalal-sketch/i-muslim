@@ -3507,6 +3507,7 @@
   "weeksCount": "Número de semanas",
   "until": "até {d}",
   "note": "Detalhes",
-  "noteHint": "Aparecem na notificação abaixo do seu nome, e no alarme depois do seu nome."
+  "noteHint": "Aparecem na notificação abaixo do seu nome, e no alarme depois do seu nome.",
+  "homeLine": "Lembretes nas horas que escolher, para qualquer meta ou qualquer coisa"
  }
 }

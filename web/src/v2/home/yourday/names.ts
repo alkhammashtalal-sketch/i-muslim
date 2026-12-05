@@ -17,6 +17,7 @@ import { HOME_CARDS } from './strings'
 import { QUDSI } from '../qudsi/strings-qudsi'
 import { hasWirdPlan } from '../../wird/stores'
 import { WIRD } from '../../wird/strings'
+import { platform } from '../../../native/platform'
 
 const SALAF_TITLE = 'من أقوال السلف'
 const shortcutsLook = () => shortcutStyle(location.search)
@@ -56,6 +57,8 @@ export function cardName(id: CardId, lang: Lang): string {
       return TODAY[lang].tools.qibla
     case 'weather':
       return creditText(lang).title
+    case 'goals':
+      return TODAY[lang].tools.goals
   }
 }
 
@@ -78,6 +81,9 @@ export function cardAvailable(id: CardId, lang: Lang, content: string = lang): b
       return hasLesson('prayer')
     case 'wuduLesson':
       return hasLesson('wudu')
+    // its reminders are the phone's (add-on 0072-add286 §5)
+    case 'goals':
+      return platform() !== 'web'
     default:
       return true
   }

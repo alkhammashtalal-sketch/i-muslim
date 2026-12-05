@@ -3439,6 +3439,7 @@
   "weeksCount": "Số tuần",
   "until": "đến {d}",
   "note": "Chi tiết",
-  "noteHint": "Hiện trong thông báo dưới tên của nó, và trong báo thức sau tên của nó."
+  "noteHint": "Hiện trong thông báo dưới tên của nó, và trong báo thức sau tên của nó.",
+  "homeLine": "Nhắc nhở vào giờ bạn chọn, cho bất kỳ mục tiêu hay việc gì"
  }
 }
