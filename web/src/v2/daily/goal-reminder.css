@@ -73,6 +73,10 @@
   min-width: 5rem;
   width: 6rem;
   text-align: center;
+  /* a lone figure («4») drew a pixel and a half above the middle by its ink (add286 §5 check, ar 15.3/17.3 px): one
+   * pixel down from the field's padding; ink-nudge.ts then centres from here */
+  padding-top: 7px;
+  padding-bottom: 5px;
 }
 .gr-field:focus-visible {
   outline: 2px solid var(--primary);
