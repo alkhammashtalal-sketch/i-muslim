@@ -10,7 +10,7 @@
 // - YourDayFoot: «+ أضف كرتًا» at the end of the home page, the one thing a reader who never arranges sees added; its
 //   sheet lists the hidden cards, each with its preview, and «رتّب يومك». Also the long press's sheet and the
 //   announcements for screen readers.
-import { Fragment, lazy, useContext, useEffect, useId, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
+import { Fragment, lazy, Suspense, useContext, useEffect, useId, useMemo, useRef, useState, type PointerEvent, type ReactNode, type MouseEvent } from 'react'
 import { Sheet } from '../../../components/Sheet'
 import { useI18n } from '../../../i18n'
 import { tapLight } from '../../../native/haptics'
@@ -38,6 +38,7 @@ import { OnceOpened, whenOnline } from '../../../lazy-screens'
 import { YourDaySkinCtx } from '../sections/context'
 
 // «رتّب يومك» loads when first opened (add-on 0072-add160 §ب12).
+const GoalsCard = lazy(() => import('./GoalsCard'))
 const ArrangeSheet = lazy(whenOnline(() => import('./ArrangeSheet').then((m) => ({ default: m.ArrangeSheet }))))
 
 const Ic = ({ children }: { children: ReactNode }) => (
@@ -102,6 +103,12 @@ function renderCard(id: CardId): ReactNode {
       return <QiblaCard />
     case 'weather':
       return <WeatherCard />
+    case 'goals':
+      return (
+        <Suspense fallback={null}>
+          <GoalsCard />
+        </Suspense>
+      )
   }
 }
 

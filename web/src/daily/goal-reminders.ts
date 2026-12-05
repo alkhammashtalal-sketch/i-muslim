@@ -10,14 +10,16 @@
 //
 // A 1.3.3 goal has no `reminder` and no `adhkar`: it is read as it was, and stays a goal without a reminder. The first
 // pass of add280 kept one `time`; readReminder reads it as the one time of `times`.
-import type { Goal } from './goals'
+import { NOTE_MAX, type Goal } from './goals'
 import type { Ymd } from './prayer'
 import { addDays } from '../native/add-days'
 
 export type Repeat = 'daily' | 'alternate' | 'weekdays'
 export const REPEATS: readonly Repeat[] = ['daily', 'alternate', 'weekdays']
-/** How long the reminder runs: with no end, from one day to another (both included), or a number of days from its start. */
-export type Span = { kind: 'none' } | { kind: 'range'; from: string; to: string } | { kind: 'days'; n: number }
+/** How long the reminder runs: with no end, from one day to another (both included), or a number of days from its start.
+ *  `weeks` (add-on 0072-add286 §5): the person counted in weeks, n days being that many weeks (n a multiple of 7); kept
+ *  as days, so a build before it reads the same end. */
+export type Span = { kind: 'none' } | { kind: 'range'; from: string; to: string } | { kind: 'days'; n: number; weeks?: boolean }
 /** A notification, or an alarm: AlarmKit on iOS 26 and later, a Time Sensitive notification before it (the sheet says
  *  so), an exact alarm of high importance on Android. */
 export type GoalStyle = 'notification' | 'alarm'
@@ -57,6 +59,8 @@ export const GOAL_SLOTS = 64
 export const MAX_TIMES = 6
 export const TIME_IDS = 8
 export const MAX_SPAN_DAYS = 400
+/** The weeks the sheet offers at most: within MAX_SPAN_DAYS. */
+export const MAX_SPAN_WEEKS = Math.floor(MAX_SPAN_DAYS / 7)
 /** «الاثنان» for the adhkar (Talal 4 Dec 18:11, «بلا تكرار التنبيه»): a time of the person's own within half an hour of
  *  the settings' reminder of the same dhikr that day is not sent; the settings' one stands for both. */
 export const FOLD_MS = 30 * 60_000
@@ -102,7 +106,10 @@ export function readReminder(v: unknown): GoalReminder | undefined {
   let span: Span = { kind: 'none' }
   const s = r.span as Partial<{ kind: string; from: unknown; to: unknown; n: unknown }> | undefined
   if (s?.kind === 'range' && isDay(s.from) && isDay(s.to) && s.from <= s.to) span = { kind: 'range', from: s.from, to: s.to }
-  else if (s?.kind === 'days' && Number.isInteger(s.n) && (s.n as number) >= 1) span = { kind: 'days', n: Math.min(MAX_SPAN_DAYS, s.n as number) }
+  else if (s?.kind === 'days' && Number.isInteger(s.n) && (s.n as number) >= 1) {
+    const n = Math.min(MAX_SPAN_DAYS, s.n as number)
+    span = (s as { weeks?: unknown }).weeks === true && n % 7 === 0 ? { kind: 'days', n, weeks: true } : { kind: 'days', n }
+  }
   return {
     on: r.on === true,
     times,
@@ -218,7 +225,10 @@ export type GoalAlert = {
   /** The civil day the reminder is for: the day «تم» marks, even when a «ذكّرني» moves it past midnight. */
   day: string
   title: string
+  /** The goal's note when it has one (add-on 0072-add286 §5), else «أهدافي». */
   body: string
+  /** The goal's note alone, for the alarm, whose alert has a title only (goal-device.ts). */
+  note?: string
   url: string
   style: GoalStyle
   sound: GoalSound
@@ -254,6 +264,7 @@ export function planGoalAlerts(input: GoalPlanInput): GoalAlert[] {
   const out: GoalAlert[] = []
   for (const g of input.goals) {
     const r = reminderOf(g)
+    const note = noteOf(g)
     const slot = slots.get(g.id)
     if (!r?.on || slot === undefined) continue
     const part = adhkarOf(g)
@@ -271,11 +282,21 @@ export function planGoalAlerts(input: GoalPlanInput): GoalAlert[] {
         const at = atTimeIn(day, time, input.timeZone)
         if (!(at > now) || at > now + (input.days + 1) * DAY_MS) return
         if (legal.some((l) => Math.abs(l - at) < FOLD_MS)) return
-        out.push({ id: goalAlertId(day, slot, k), at, kind: 'goal', goal: g.id, day: ds, title: (r.message.trim() || g.title).slice(0, 120), body: input.label, url: GOALS_URL, style: r.style, sound: r.sound })
+        out.push({ id: goalAlertId(day, slot, k), at, kind: 'goal', goal: g.id, day: ds, title: (r.message.trim() || g.title).slice(0, 120), body: note || input.label, ...(note ? { note } : {}), url: GOALS_URL, style: r.style, sound: r.sound })
       })
     }
   }
   return out.sort((a, b) => a.at - b.at || a.id - b.id)
+}
+
+/** A goal's note as its alerts show it: trimmed, at most NOTE_MAX, '' when it has none. */
+export const noteOf = (g: Goal): string => (typeof g.note === 'string' ? g.note.trim().slice(0, NOTE_MAX) : '')
+
+/** The reminder's last day, YYYY-MM-DD, or undefined with no end (the summary's «حتى …»). */
+export function lastDay(r: GoalReminder): string | undefined {
+  if (r.span.kind === 'range') return r.span.to
+  if (r.span.kind === 'days') return dayStr(addDays(ymdOf(r.start), r.span.n - 1))
+  return undefined
 }
 
 /** The adhkar goals whose own-time reminder and the settings' reminder of the same dhikr are both on: the page asks the

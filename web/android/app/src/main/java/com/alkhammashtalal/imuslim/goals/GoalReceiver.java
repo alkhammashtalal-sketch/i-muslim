@@ -86,6 +86,8 @@ public class GoalReceiver extends BroadcastReceiver {
             .setColor(0xFF1E3A6B)
             .setContentTitle(in.getStringExtra("title"))
             .setContentText(in.getStringExtra("body"))
+            // The goal's note, whole when the notification is opened (add-on 0072-add286 §5), not cut at one line.
+            .setStyle(new NotificationCompat.BigTextStyle().bigText(in.getStringExtra("body")))
             .setAutoCancel(true)
             .setContentIntent(openIntent(ctx))
             .setCategory(alarm ? NotificationCompat.CATEGORY_ALARM : NotificationCompat.CATEGORY_REMINDER)

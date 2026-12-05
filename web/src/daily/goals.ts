@@ -4,8 +4,11 @@ import { deviceStorage } from '../storage/device'
 import type { AdhkarPart, GoalMark, GoalReminder } from './goal-reminders'
 /** `target`: over how many days the user set it (the board's «من ٤٠»); a measure, never a deadline or a streak.
  *  `reminder`: its optional reminder (add-on 0072-add280, goal-reminders.ts); `adhkar`: the morning or evening adhkar
- *  as a goal (add280 §2). A 1.3.3 goal has neither and is read as it was. */
-export type Goal = { id: string; title: string; createdAt: string; doneDays: string[]; target?: number; reminder?: GoalReminder; adhkar?: AdhkarPart }
+ *  as a goal (add280 §2). A 1.3.3 goal has neither and is read as it was. `note`: the goal's details as the person writes
+ *  them, shown under its name and in its alerts' body (add-on 0072-add286 §5); a build before it keeps it untouched. */
+export type Goal = { id: string; title: string; createdAt: string; doneDays: string[]; target?: number; reminder?: GoalReminder; adhkar?: AdhkarPart; note?: string }
+/** The longest note kept (the alert's body shows it whole on the iPhone, in its big text on Android). */
+export const NOTE_MAX = 300
 
 const KEY = 'muslim.goals.v1'
 /** The page announces with this event that the goals changed under it (the alerts' «تم» merged, add-on 0072-add280). */

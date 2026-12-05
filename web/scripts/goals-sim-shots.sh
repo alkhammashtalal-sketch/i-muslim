@@ -6,6 +6,11 @@
 #   bash web/scripts/goals-sim-shots.sh shot <file.png> @<json> [size] [seconds]
 #   bash web/scripts/goals-sim-shots.sh pending                     the app's pending notifications' ids (its plist)
 #   bash web/scripts/goals-sim-shots.sh down
+#   bash web/scripts/goals-sim-shots.sh route <path>                 the page the app opens on ('' for home; add286)
+#   bash web/scripts/goals-sim-shots.sh grant                       notifications allowed, as a person's «سماح» (add286)
+#   bash web/scripts/goals-sim-shots.sh away <file.png> [seconds]   the app sent behind Settings, then a shot (add286:
+#                                                                   the reminder arriving with its name and details)
+# GOALS_APP: another simulator build to install (the «before» shots of add286 from add280's own TEST build).
 # An iPhone 16e (390 × 844 pt) on iOS 26.3 (AlarmKit there), in a device set of its own under web/ios/App/build
 # (git-ignored), booted headless: Simulator.app is never opened and the user's own simulators are not touched.
 set -euo pipefail
@@ -15,7 +20,7 @@ SET="$WEB/ios/App/build/simset-goals"
 ID=com.alkhammashtalal.imuslim
 TYPE=com.apple.CoreSimulator.SimDeviceType.iPhone-16e
 RUNTIME="${IOS_SIM_RUNTIME:-com.apple.CoreSimulator.SimRuntime.iOS-26-3}"
-APP="$WEB/ios/App/build/DerivedData-sim/Build/Products/Debug-iphonesimulator/App.app"
+APP="${GOALS_APP:-$WEB/ios/App/build/DerivedData-sim/Build/Products/Debug-iphonesimulator/App.app}"
 ROUTE=today/goals
 sim() { xcrun simctl --set "$SET" "$@"; }
 mkdir -p "$SET"
@@ -57,6 +62,32 @@ case "${1:-}" in
     sim ui "$UDID" content_size "$SIZE"
     sim terminate "$UDID" "$ID" >/dev/null 2>&1 || true
     sim launch "$UDID" "$ID" >/dev/null
+    sleep "$WAIT"
+    mkdir -p "$(dirname "$OUTFILE")"
+    sim io "$UDID" screenshot "$OUTFILE" >/dev/null 2>&1
+    echo "$OUTFILE" ;;
+  route)
+    # after a boot the app's folder is a placeholder for a moment, until the phone has the app in place again
+    for _ in $(seq 1 60); do C="$(sim get_app_container "$UDID" "$ID" app)"; case "$C" in *placeholder*) sleep 2 ;; *) break ;; esac; done
+    node -e '
+      const fs = require("fs"); const [f, route] = process.argv.slice(1)
+      const c = JSON.parse(fs.readFileSync(f, "utf8")); c.server = c.server || {}
+      if (route) c.server.appStartPath = route; else delete c.server.appStartPath
+      fs.writeFileSync(f, JSON.stringify(c, null, "\t") + "\n")' "$C/capacitor.config.json" "${2-}"
+    [ -z "${2-}" ] || mkdir -p "$C/public/$2"
+    echo "goals-sim-shots: opens on /${2-}" ;;
+  grant)
+    # The simulator has no simctl privacy switch for notifications: the app's entry in the phone's notification
+    # settings (BulletinBoard), written as the «سماح» of the system's question writes it, with the phone off.
+    sim shutdown "$UDID" 2>/dev/null || true
+    python3 "$WEB/scripts/sim-notify-grant.py" "$SET/$UDID/data/Library/BulletinBoard/VersionedSectionInfo.plist" "$ID"
+    sim boot "$UDID"
+    sim bootstatus "$UDID" -b >/dev/null
+    sim status_bar "$UDID" override --time "9:41" --dataNetwork wifi --wifiBars 3 --cellularBars 4 --batteryState charged --batteryLevel 100
+    echo "goals-sim-shots: notifications allowed" ;;
+  away)
+    OUTFILE="${2:?away <file.png> [seconds]}"; WAIT="${3:-70}"
+    sim launch "$UDID" com.apple.Preferences >/dev/null
     sleep "$WAIT"
     mkdir -p "$(dirname "$OUTFILE")"
     sim io "$UDID" screenshot "$OUTFILE" >/dev/null 2>&1
