@@ -760,6 +760,25 @@
   padding-left: 16px;
   padding-right: 4px;
 }
+/* the field draws nothing (the capsule is the form's ::before), so it clips nothing either: its pill radius rounded a
+ * tall field's corners into the first and last lines' starts at the larger text sizes («ما» read «ا», «عند» read «ند»
+ * at 200 % on the simulator, coordinator 5 Dec; CLAUDE.md §8, nothing cut) */
+.mh-ask textarea {
+  border-radius: 0;
+}
+/* the field's letters (add-on 0072-add286 §3, the coordinator's word of 5 Dec): Amiri at 19 px for the Arabic scripts; the
+ * others in the next font of the stack at 16 px, its letters as tall to the eye, so a one-line question and the short
+ * placeholder stand on one row beside the three buttons («What is Islam?», «Votre question») */
+.mh-ask textarea {
+  font-size: 1rem;
+}
+.mh-ask textarea:lang(ar),
+.mh-ask textarea:lang(ur),
+.mh-ask textarea:lang(fa),
+.mh-ask textarea:lang(ps),
+.mh-ask textarea:lang(ku) {
+  font-size: 1.1875rem;
+}
 .mh-ask textarea::placeholder {
   color: #6b5636;
   /* whole, not the card's 55 %: «اكتب سؤالك» at 6.2:1 on the capsule's cream (AA), its ink as clear as typed text's
@@ -838,7 +857,8 @@
 }
 .mh-ask .ask-actions,
 .mh-ask .voice {
-  gap: 6px;
+  /* 4 px (was 6): the room beside them a one-line question needs */
+  gap: 4px;
 }
 .mh-ask .voice-toggle,
 .mh-ask .mic-btn,
