@@ -32,10 +32,11 @@ async function play(steps: Step[]) {
     else if ('scroll' in s) (await find(s.scroll))?.scrollIntoView({ block: 'center' })
     else if ('tap' in s) (await find(s.tap, s.text))?.click()
     else if ('type' in s) {
-      const el = (await find(s.type)) as HTMLInputElement | null
+      const el = (await find(s.type)) as HTMLInputElement | HTMLTextAreaElement | null
       if (!el) continue
-      // React's own setter, so its onChange sees the typed value.
-      Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value')?.set?.call(el, s.value)
+      // React's own setter (an input's or a textarea's, the goal's details of add-on 0072-add286), so its onChange
+      // sees the typed value.
+      Object.getOwnPropertyDescriptor(el instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype, 'value')?.set?.call(el, s.value)
       el.dispatchEvent(new Event('input', { bubbles: true }))
     }
     await sleep(350)
