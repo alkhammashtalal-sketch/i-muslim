@@ -769,7 +769,11 @@
 /* the text-in-frame rule (add255 §5): a suggestion longer than the frame wraps in it, never clipped (English at
  * 320 px, v2-0070-fit); the box holds the longest suggestion whole (AskCard.tsx fit) */
 .mh-ask textarea:placeholder-shown {
-  max-height: 260px;
+  max-height: 16.25rem;
+}
+/* a typed question's 140 px (home.css) grown with the phone's text size, as AskCard.tsx's cap (Dynamic Type) */
+.mh-ask textarea {
+  max-height: 8.75rem;
 }
 .mh-ask .ask-foot {
   display: contents;
