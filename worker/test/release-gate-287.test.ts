@@ -53,7 +53,7 @@ beforeAll(() => {
     h[b] = commit(`${b}.txt`, `${b}\n`, `${b} work`)
   }
   g('switch', '-q', 'release')
-})
+}, 120_000) // some thirty git commands: under a loaded machine more than the default hook time
 afterAll(() => {
   if (dir) fs.rmSync(dir, { recursive: true, force: true })
 })
