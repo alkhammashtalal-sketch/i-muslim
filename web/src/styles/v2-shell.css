@@ -170,8 +170,10 @@ body,
   align-items: center;
   gap: 7px;
   min-height: 46px;
+  padding: 0 14px;
   border-radius: 999px;
   text-decoration: none;
+  white-space: nowrap;
   font-size: 0.875rem;
   font-weight: 500;
   color: #3d362c;
@@ -187,11 +189,9 @@ body,
 .v2-nav a {
   flex: 0 0 auto;
   justify-content: center;
-  white-space: nowrap;
   text-align: center;
   line-height: 1.2;
   padding-block: 4px;
-  padding-inline: 14px;
 }
 .v2-nav a svg {
   flex: none;
