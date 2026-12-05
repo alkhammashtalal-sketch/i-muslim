@@ -1793,7 +1793,8 @@
   "situations.graves.name": "Ziyarar kaburbura",
   "situations.graves.stages.0.items.0.intro": "Idan ka ziyarci kaburbura, ka ce:",
   "situations.marriage.name": "Taya murnar aure",
-  "situations.marriage.stages.0.items.0.intro": "Ga wanda ya yi aure, ka ce:"
+  "situations.marriage.stages.0.items.0.intro": "Ga wanda ya yi aure, ka ce:",
+  "situations.sleep.stages.0.items.11.intro": "Ka kwanta a gefenka na dama, sannan ka ce:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Da lafazin hadisin",
@@ -2068,7 +2069,31 @@
   "hisnLabel": "Ma’anar zikiri",
   "hisnBook": "Garkuwar Musulmi",
   "humanTr": "Fassarar mutane",
-  "noApprovedTr": "Har yanzu babu fassarar da aka amince da ita ta wannan zikiri a harshenku"
+  "noApprovedTr": "Har yanzu babu fassarar da aka amince da ita ta wannan zikiri a harshenku",
+  "cat.night": "Zikiran dare"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Falalarsa",
+  "virtueNone": "Babu wata falala ta musamman da ta tabbata gare shi; falalar ambaton Allah gaba ɗaya:",
+  "virtueOther": "Daga wani hadisi:",
+  "virtueCount": "Adadi: {times}",
+  "virtueWhen": "Lokaci: {when}",
+  "explainLabel": "Sharhin kundin",
+  "explainInLang": "Sharhinsa a harshenku a cikin kundin",
+  "timesLabel": "Yaushe ake faɗarsu",
+  "timesDiffer": "Malamai suna da ra'ayi fiye da ɗaya game da lokacinsu; ga maganganunsu tare da madogararsu:",
+  "timesBinbaz": "Ibn Baz, {series}, fatawa {n}",
+  "timesHde": "Kundin, sharhin hadisi {n}",
+  "noApprovedText": "Har yanzu babu fassarar da aka amince da ita ta wannan rubutu a harshenku",
+  "timeName.morning": "Safiya",
+  "timeName.evening": "Yamma",
+  "timeName.night": "Dare",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatawoyin darussa",
+  "timeName.sleep": "Lokacin kwanciya barci",
+  "timeName.waking": "Lokacin farkawa",
+  "timesUthaymeen": "Ibn Usaimin, fatawa {n}",
+  "versionLabel": "Bugu na {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Gwada fahimtarka",

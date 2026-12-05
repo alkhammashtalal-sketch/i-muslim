@@ -1753,7 +1753,8 @@
   "situations.graves.name": "Qəbirləri ziyarət",
   "situations.graves.stages.0.items.0.intro": "Qəbirləri ziyarət edəndə deyin:",
   "situations.marriage.name": "Evliliyi təbrik",
-  "situations.marriage.stages.0.items.0.intro": "Evlənənə deyin:"
+  "situations.marriage.stages.0.items.0.intro": "Evlənənə deyin:",
+  "situations.sleep.stages.0.items.11.intro": "Sağ böyrünüz üstə uzanın, sonra deyin:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Hədisin sözləri ilə",
@@ -2028,7 +2029,31 @@
   "hisnLabel": "Zikrin mənası",
   "hisnBook": "Müsəlmanın qalası",
   "humanTr": "İnsanların tərcüməsi",
-  "noApprovedTr": "Bu zikrin dilinizdə hələ təsdiqlənmiş tərcüməsi yoxdur"
+  "noApprovedTr": "Bu zikrin dilinizdə hələ təsdiqlənmiş tərcüməsi yoxdur",
+  "cat.night": "Gecə zikrləri"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Onun fəziləti",
+  "virtueNone": "Onun üçün xüsusi fəzilət sabit olmayıb; ümumən zikrin fəziləti:",
+  "virtueOther": "Başqa bir hədisdən:",
+  "virtueCount": "Say: {times}",
+  "virtueWhen": "Vaxt: {when}",
+  "explainLabel": "Ensiklopediyanın izahı",
+  "explainInLang": "Ensiklopediyada dilinizdəki izahı",
+  "timesLabel": "Nə vaxt deyilir",
+  "timesDiffer": "Onların vaxtı barədə alimlərin birdən çox rəyi var; bunlar mənbələri ilə onların sözləridir:",
+  "timesBinbaz": "İbn Baz, {series}, fətva {n}",
+  "timesHde": "Ensiklopediya, {n} nömrəli hədisin izahı",
+  "noApprovedText": "Bu mətnin dilinizdə hələ təsdiqlənmiş tərcüməsi yoxdur",
+  "timeName.morning": "Səhər",
+  "timeName.evening": "Axşam",
+  "timeName.night": "Gecə",
+  "binbazSeries.noor": "Nur ala əd-Dərb",
+  "binbazSeries.duroos": "Dərslərdəki fətvalar",
+  "timeName.sleep": "Yatarkən",
+  "timeName.waking": "Oyananda",
+  "timesUthaymeen": "İbn Useymin, fətva {n}",
+  "versionLabel": "Versiya {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Anlamanızı yoxlayın",

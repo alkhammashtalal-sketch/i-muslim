@@ -1,0 +1,66 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "sw",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/sw/home"
+ },
+ "rows": {
+  "3731:hints:1": {
+   "text": "Kumtaja Mwenyezi Mungu Mtukufu kunaleta uchangamfu katika nafsi na kunakunjua kifua, na hufukuza uvivu na kupoa, na huondoa matatizo na hasira; kwa sababu humfukuza shetani, na hili ni katika wasi wasi wake.",
+   "version": "v1.18.0"
+  },
+  "3731:text": {
+   "text": "Kutoka kwa Abuu Huraira -radhi za Allah ziwe juu yake- yakwamba Mtume -rehema na amani ziwe juu yake- amesema: \"Anafunga shetani juu ya kisogo cha kichwa cha mmoja wenu, pindi anapolala, mafundo matatu, anafunga katika kila fundo usiku kucha na husema : basi lala, pindi anapoamka na akamtaja Mwenyezi Mungu Mtukufu linafunguka fundo moja, akitawadha, linafunguka fundo jingine, na akiswali, yanafunguka mafundo yake yote, anaamka akiwa na uchangamfu na moyo mkunjufu, na vinginevyo basi anaamka akiwa na nafsi chafu tena mvivu\".",
+   "version": "v1.18.0"
+  },
+  "4177:text": {
+   "text": "Na kutoka kwa Abuu Musa -radhi za Allah ziwe juu yake- amesema: Amesema Mtume wa Mwenyezi Mungu -rehema na amani ziwe juu yake: \"Mfano wa yule anayemtaja Mola wake na yule asiyemtaja Mola wake, ni mfano wa aliyehai na aliyekufa\", Na tamko la Muslim: \"Mfano wa nyumba anayotajwa Mwenyezi Mungu ndani yake, na nyumba asiyotajwa Mwenyezi Mungu ndani yake, ni mfano wa aliyehai na aliyekufa\".",
+   "version": "v1.18.0"
+  },
+  "5485:hints:4": {
+   "text": "Dalili ikionyesha kuwa dhikri inamuda maalum wakati wa usiku kama kusoma aya mbili za mwisho katika suratul baqara basi hii inakuwa ni baada ya kuzama kwa Jua.",
+   "version": "v1.18.0"
+  },
+  "5490:hints:2": {
+   "text": "Kilicho bora katika kusoma Adhkari, asubuhi ni kuanzia kuchomoza kwa Alfajiri mpaka kuchomoza Jua mwanzo wa mchana, na baada ya Laasiri mpaka kabla ya kuzama, ikiwa atazisoma baada ya hapo, yaani: Asubuhi akazisoma baada ya Jua kunyanyuka itafaa, na hata akizisoma baada ya Adhuhuri itafaa pia, na akizisoma baada ya Magharibi itafaa, huo ndio wakati wa kufanya Adhkari.",
+   "version": "v1.18.0"
+  },
+  "5503:hints:1": {
+   "text": "Nakuwa ni wajibu kwa mja apupie kumuomba Mwenyezi Mungu kwa dua hii; kwani ndio bwana wa dua zote za kuomba msamaha.",
+   "version": "v1.18.0"
+  },
+  "5508:hints:4": {
+   "text": "Tumeelekezwa katika maneno machache yanayokusanya maana pana, yanayobeba matamshi kidogo, na yanalipwa kwayo fadhila na thawabu kubwa.",
+   "version": "v1.18.0"
+  },
+  "6076:hints:1": {
+   "text": "Dhikiri hii haisemwi tu wakati wa kulala usiku, na maneno yake kwa mujibu wa Muslim yanatokana na riwaya ya Muadhi kutoka kwa Shu’ba: “Mkichukua vitanda vyenu wakati wa usiku.”",
+   "version": "v1.18.0"
+  },
+  "6076:hints:4": {
+   "text": "Amesema bin Hajar Al-Asqalani: Atakayedumu na dhikiri hii hatadhurika na wingi wa kazi, wala haitakuwa vigumu kwake hata akichoka.",
+   "version": "v1.18.0"
+  },
+  "6082:hints:0": {
+   "text": "Sunna ya kusoma Suratul Ikhlasi na sura mbili za kinga asubuhi na jioni, nakuwa sura hizo ni kinga dhidi ya kila shari.",
+   "version": "v1.18.0"
+  },
+  "6093:hints:0": {
+   "text": "Inapendeza kuleta dhikri hii asubuhi na jioni; ili mwanadam ahifadhike kwa idhini ya Mwenyezi Mungu Mtukufu lisimfike balaa ghafla au madhara ya msiba au mfano wa hayo.",
+   "version": "v1.18.0"
+  },
+  "6167:hints:2": {
+   "text": "Amesema Assanadi: Kauli yake \"Ewe Mwenyezi Mungu nikinge na adhabu yako\" Inaonyesha kuwa inampasa mwenye akili aufanye usingizi kuwa nyenzo ya kukumbuka kifo na kufufuliwa kunakofuata baada yake.",
+   "version": "v1.18.0"
+  },
+  "6274:hints:2": {
+   "text": "Usiku huanza kwa kuzama jua, na humalizika kwa kuchomoza Alfajiri.",
+   "version": "v1.18.0"
+  },
+  "65060:hints:0": {
+   "text": "Ni sunna kusoma suratul Ikhlaas na Muawidhataini (Sura mbili za kinga) kabla ya kulala na kupuliza kwa sura hizo, na kupakaa sehemu aiwezayo katika mwili wake.",
+   "version": "v1.18.0"
+  }
+ }
+}

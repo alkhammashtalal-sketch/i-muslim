@@ -1,0 +1,42 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "es",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/es/home"
+ },
+ "rows": {
+  "3731:text": {
+   "text": "Narró Abu Huraira -Al-lah esté complacido con él- que el Mensajero de Al-lah -la paz y las bendiciones de Al-lah sean con él- dijo: “Satán hace tres nudos en la parte trasera de la cabeza de uno de ustedes cuando duerme. Golpea con cada nudo diciendo: ‘la noche es aún larga, así que duerme’. Si se despierta y menciona a Al-lah Enaltecido sea, se abre el primer nudo. Si hace la ablución, se abre el segundo nudo, y si reza, se abren todos los nudos. Se convierte así en una persona activa y de no hacerlo, amanece con una sensación de malestar y pereza.”",
+   "version": "v1.23.0"
+  },
+  "4177:text": {
+   "text": "De Abu Musa Al-Achaari, que Al-lah esté complacido con él, que el Mensajero, Al-lah le bendiga y le dé paz, dijo: “La diferencia entre el que menciona a su Señor y el que no lo hace es respectivamente como la diferencia entre una persona viva y otra muerta”. En otro relato se transmitió: “La diferencia entre la casa en la que se menciona a Al-lah y la casa en la que no se menciona es respectivamente como la diferencia entre una persona viva y otra muerta.”",
+   "version": "v1.23.0"
+  },
+  "5503:hints:1": {
+   "text": "El siervo debe procurar implorarle a Al-lah con esta súplica porque es la mejor forma de pedir perdón («sayyid al-istighfar»).",
+   "version": "v1.23.0"
+  },
+  "6082:hints:0": {
+   "text": "Se recomienda recitar las suras «al ijlas» y «al mu'awidhatan» (suras «al falaq» y «an-nas») por la mañana y por la tarde porque protegen de todo mal.",
+   "version": "v1.23.0"
+  },
+  "6260:text": {
+   "text": "Se transmitió de Abu Huraira -que Al-láh esté complacido con él- que dijo el Mensajero de Al-láh -que la paz y las bendiciones de Al-láh sean con él-: “En el Corán hay una sura que tiene treinta aleyas, las cuales intercedieron por un hombre que las recitaba hasta que fue perdonado. Y esa sura es: ‘Tabáraka al-ladhí bi yadihi al mulk’. (‘Exaltado sea, Aquel que tiene el Reino bajo su mano’).” Lo relató Abu Daud con el verbo en presente: \"intercede\".",
+   "version": "v1.23.0"
+  },
+  "6274:explanation:0": {
+   "text": "El Profeta —la paz y las bendiciones de Al-lah sean con él— informó que a quien recite las dos últimas aleyas de la sura de la vaca en la noche, Al-lah lo protegerá del mal y lo detestable. También se ha dicho acerca de «le son suficientes» que le bastarán en lugar de la oración voluntaria de la noche, o como la recitación o adoración extra diaria o como la recitación mínima del Corán durante la oración de la noche, etc. Posiblemente, todas las opiniones son correctas y están incluidas en dichas palabras.",
+   "version": "v1.23.0"
+  },
+  "6274:hints:2": {
+   "text": "La noche comienza con el ocaso del sol y termina cuando despunta el alba.",
+   "version": "v1.23.0"
+  },
+  "65060:hints:0": {
+   "text": "Es recomendable recitar la sura de Al Ijlás y las Muawadhatain antes de dormir, soplando en las manos y pasándolas sobre lo que alcance de su cuerpo.",
+   "version": "v1.23.0"
+  }
+ }
+}

@@ -1771,7 +1771,8 @@
   "situations.graves.name": "Posjeta mezarima",
   "situations.graves.stages.0.items.0.intro": "Kada posjetite mezare, recite:",
   "situations.marriage.name": "Čestitka za brak",
-  "situations.marriage.stages.0.items.0.intro": "Onome ko se oženio, recite:"
+  "situations.marriage.stages.0.items.0.intro": "Onome ko se oženio, recite:",
+  "situations.sleep.stages.0.items.11.intro": "Legnite na desnu stranu, zatim recite:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Riječima hadisa",
@@ -2049,7 +2050,31 @@
   "hisnLabel": "Značenje zikra",
   "hisnBook": "Hisnul-muslim",
   "humanTr": "Preveli ljudi",
-  "noApprovedTr": "Ovaj zikr još nema priznat prijevod na vašem jeziku"
+  "noApprovedTr": "Ovaj zikr još nema priznat prijevod na vašem jeziku",
+  "cat.night": "Noćni zikrovi"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Njegova vrijednost",
+  "virtueNone": "Za njega nije potvrđena posebna vrijednost; vrijednost spominjanja Allaha općenito:",
+  "virtueOther": "Iz drugog hadisa:",
+  "virtueCount": "Broj: {times}",
+  "virtueWhen": "Vrijeme: {when}",
+  "explainLabel": "Objašnjenje enciklopedije",
+  "explainInLang": "Njegovo objašnjenje na vašem jeziku u enciklopediji",
+  "timesLabel": "Kada se izgovaraju",
+  "timesDiffer": "O njihovom vremenu učenjaci imaju više od jednog mišljenja; ovo su njihove riječi s izvorima:",
+  "timesBinbaz": "Ibn Baz, {series}, fetva {n}",
+  "timesHde": "Enciklopedija, objašnjenje hadisa {n}",
+  "noApprovedText": "Ovaj tekst još nema priznat prijevod na vašem jeziku",
+  "timeName.morning": "Jutro",
+  "timeName.evening": "Večer",
+  "timeName.night": "Noć",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fetve s predavanja",
+  "timeName.sleep": "Pred spavanje",
+  "timeName.waking": "Pri buđenju",
+  "timesUthaymeen": "Ibn Usejmin, fetva {n}",
+  "versionLabel": "Verzija {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Provjerite svoje razumijevanje",

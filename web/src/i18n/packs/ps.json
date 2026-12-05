@@ -1729,7 +1729,8 @@
   "situations.graves.name": "د قبرونو زیارت",
   "situations.graves.stages.0.items.0.intro": "کله چې د قبرونو زیارت ته ځئ، ووایاست:",
   "situations.marriage.name": "د واده مبارکي",
-  "situations.marriage.stages.0.items.0.intro": "هغه چا ته چې واده یې کړی، ووایاست:"
+  "situations.marriage.stages.0.items.0.intro": "هغه چا ته چې واده یې کړی، ووایاست:",
+  "situations.sleep.stages.0.items.11.intro": "پر ښي اړخ پرېوځئ، بیا ووایاست:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "د حدیث په الفاظو",
@@ -2004,7 +2005,31 @@
   "hisnLabel": "د ذکر مانا",
   "hisnBook": "حصن المسلم",
   "humanTr": "د خلکو ژباړه",
-  "noApprovedTr": "د دې ذکر په ستاسو ژبه تر اوسه منل شوې ژباړه نشته"
+  "noApprovedTr": "د دې ذکر په ستاسو ژبه تر اوسه منل شوې ژباړه نشته",
+  "cat.night": "د شپې اذکار"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "د هغه فضیلت",
+  "virtueNone": "د هغه لپاره ځانګړی فضیلت نه دی ثابت شوی؛ په عام ډول د ذکر فضیلت:",
+  "virtueOther": "له بل حدیث څخه:",
+  "virtueCount": "شمېر: {times}",
+  "virtueWhen": "وخت: {when}",
+  "explainLabel": "د پوهنغونډ شرح",
+  "explainInLang": "په پوهنغونډ کې ستاسو په ژبه د هغه شرح",
+  "timesLabel": "کله ویل کېږي",
+  "timesDiffer": "د هغو د وخت په اړه د علماوو له یوه زیات قولونه دي؛ دا یې خبرې له سرچینو سره دي:",
+  "timesBinbaz": "ابن باز، {series}، فتوا {n}",
+  "timesHde": "پوهنغونډ، د {n} حدیث شرح",
+  "noApprovedText": "د دې متن په ستاسو ژبه تر اوسه منل شوې ژباړه نشته",
+  "timeName.morning": "سهار",
+  "timeName.evening": "ماښام",
+  "timeName.night": "شپه",
+  "binbazSeries.noor": "نور على الدرب",
+  "binbazSeries.duroos": "د درسونو فتواوې",
+  "timeName.sleep": "د ویده کېدو پر مهال",
+  "timeName.waking": "د راویښېدو پر مهال",
+  "timesUthaymeen": "ابن عثیمین، فتوا {n}",
+  "versionLabel": "نسخه {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "خپل پوهېدل وازمویئ",

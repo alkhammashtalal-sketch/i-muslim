@@ -103,6 +103,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
@@ -1884,7 +1885,8 @@
   "situations.graves.name": "Visitare le tombe",
   "situations.graves.stages.0.items.0.intro": "Quando visiti le tombe, di’:",
   "situations.marriage.name": "Congratularsi per un matrimonio",
-  "situations.marriage.stages.0.items.0.intro": "A chi si è sposato, di’:"
+  "situations.marriage.stages.0.items.0.intro": "A chi si è sposato, di’:",
+  "situations.sleep.stages.0.items.11.intro": "Sdraiati sul fianco destro, poi di’:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Con le parole dell’hadith",
@@ -2162,7 +2164,31 @@
   "hisnLabel": "Significato del dhikr",
   "hisnBook": "La fortezza del musulmano",
   "humanTr": "Tradotto da persone",
-  "noApprovedTr": "Non c’è ancora una traduzione riconosciuta di questo dhikr nella tua lingua"
+  "noApprovedTr": "Non c’è ancora una traduzione riconosciuta di questo dhikr nella tua lingua",
+  "cat.night": "Adhkar della notte"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Il suo merito",
+  "virtueNone": "Non è attestato per esso un merito particolare; il merito del ricordo di Allah in generale:",
+  "virtueOther": "Da un altro hadith:",
+  "virtueCount": "Numero: {times}",
+  "virtueWhen": "Momento: {when}",
+  "explainLabel": "Spiegazione dell’enciclopedia",
+  "explainInLang": "La sua spiegazione nella tua lingua nell’enciclopedia",
+  "timesLabel": "Quando dirli",
+  "timesDiffer": "I sapienti hanno più di un parere sul loro momento; ecco le loro parole con i riferimenti:",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
+  "timesHde": "L’enciclopedia, spiegazione dell’hadith {n}",
+  "noApprovedText": "Non c’è ancora una traduzione riconosciuta di questo testo nella tua lingua",
+  "timeName.morning": "Mattino",
+  "timeName.evening": "Sera",
+  "timeName.night": "Notte",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatwa delle lezioni",
+  "timeName.sleep": "Prima di dormire",
+  "timeName.waking": "Al risveglio",
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}",
+  "versionLabel": "Versione {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifica la tua comprensione",

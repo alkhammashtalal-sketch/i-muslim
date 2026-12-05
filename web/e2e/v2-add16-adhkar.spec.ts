@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { workerRoutes } from './helpers/worker-data'
 import split from '../../data/adhkar-split.json' with { type: 'json' }
 import { openFolds } from './fold'
 
@@ -9,6 +10,9 @@ import { openFolds } from './fold'
 // 0031-add17 §1); a hadith with one pair keeps its highlight. After the review 10947 shows both parts and 10948 none.
 test.skip(!process.env.BASE_URL || /i-muslim\.alkhammashtalal\.workers\.dev/.test(process.env.BASE_URL), 'only on a preview (BASE_URL), never the live link')
 test.use({ serviceWorkers: 'block' })
+// LOCAL_ROWS=1: the Worker's adhkar routes answered from the rows D1 is loaded from (e2e/helpers/worker-data.ts), for a
+// local vite with no Worker (add-on 0072-add279's run); a preview of next answers them itself.
+if (process.env.LOCAL_ROWS) test.beforeEach(({ page }) => workerRoutes(page))
 
 const plain = (s: string) => s.replace(/[ً-ْٰـ‌‍]/g, '').replace(/\s+/g, ' ').trim()
 type Item = { id: string; title: string; text: string; highlights: string[]; translation?: { lang: string; title: string | null } }
@@ -88,7 +92,8 @@ test('Prayer adhkar after the review (add17 §1): 10947 both parts, the istighfa
   await page.goto('/today/adhkar?lang=ar')
   // «أذكار الصباح» and «أذكار المساء» in place of one (0048-add4), then «أذكار المواقف»'s sections (0050 ب): four, and
   // «الصيام» all year since add-on 0072-add38 §1 (8a850f7); and «المواقف», the grid, since add-on 0072-add160 §ب10.
-  await expect(page.locator('.tool-chip')).toHaveCount(15)
+  // and «أذكار الليل» since add-on 0072-add279 §2
+  await expect(page.locator('.tool-chip')).toHaveCount(16)
   await expect(page.locator('.tool-chip', { hasText: 'الصيام' })).toHaveCount(1)
   const api = page.waitForResponse((r) => r.url().includes('/api/adhkar/465?lang=ar'))
   await page.locator('.tool-chip', { hasText: 'الصلاة' }).click()

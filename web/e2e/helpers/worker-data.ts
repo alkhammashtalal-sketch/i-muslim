@@ -24,6 +24,7 @@ import { buildStories, entryFor, type StoryRow } from '../../../worker/src/start
 import categories from '../../../worker/src/config/hadith-categories.json' with { type: 'json' }
 import counts from '../../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../../data/adhkar-highlights.json' with { type: 'json' }
+import split from '../../../data/adhkar-split.json' with { type: 'json' }
 import starterFile from '../../../data/starter-stories.json' with { type: 'json' }
 
 const PROCESSED = process.env.PROCESSED_DIR || path.resolve(import.meta.dirname, '../../../data/processed')
@@ -173,6 +174,12 @@ export function adhkarOut(cat: string, lang = 'ar') {
     // hadith_categories' key (category, id), read in its order, as text
     .sort((x, y) => String(x.id).localeCompare(String(y.id)))
     .slice(0, MAX)
+  // add-on 0072-add279 §3: the split's hadiths of other categories, served with 301's (worker/src/adhkar.ts ADHKAR_EXTRA)
+  if (c.id === split.category)
+    for (const x of split.items as { id: string; extra?: boolean }[]) {
+      const r = x.extra ? hadithRow(x.id, 'ar') : undefined
+      if (r && ['1', '2', '3'].includes(String(r.tier)) && !ids.some((y) => String(y.id) === x.id)) ids.push(r)
+    }
   const items = ids
     .map((ar) => {
       const tr = tl ? hadithRow(String(ar.id), tl) : undefined

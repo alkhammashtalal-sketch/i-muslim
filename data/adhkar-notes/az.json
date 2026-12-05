@@ -1,0 +1,38 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "az",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/az/home"
+ },
+ "rows": {
+  "5503:hints:1": {
+   "text": "Qul bu dua ilə Allaha dua etməyə həris olmalıdır, çünki bu dua seyyidul istiğfardır (Bağışlanma istəməyin ən fəzilətli formasıdır).",
+   "version": "v1.31.0"
+  },
+  "6076:hints:1": {
+   "text": "Bu zikr yalnız gecə yatmazdan əvvəl deyilir və Müslimdə bu hədisin ləfzi Muaz bin Şubədən nəql edilən rəvayətdə bu cürdür: “ Gecə yatağınıza uzandıqda”.",
+   "version": "v1.31.0"
+  },
+  "6076:hints:4": {
+   "text": "İbn Həcər əl-Əsqaləni demişdir: “Kim bu zikri deməkdə davamlı olarsa, çox iş ona zərər verməz və yorulsa belə, bu ona çətin gəlməz.",
+   "version": "v1.31.0"
+  },
+  "6082:hints:0": {
+   "text": "Səhər-axşam \"İxlas, Fələq və Nəss\" surələrini oxumağın bəyənilən olması və bu bütün şərrdən qorunmadır.",
+   "version": "v1.31.0"
+  },
+  "6274:explanation:0": {
+   "text": "Peyğəmbər (Allahın salavatı və salamı onun üzərinə olsun) xəbər verir ki, kim gecə Bəqərə surəsinin son iki ayəsini oxuyarsa, Allah onu şər və pisliklərdən qoruyar. Həmçinin deyilmişdir: Gecə namazının əvəzini verər. Həmçinin: Zikr və Quran oxumağın əvəzini verər. Həmçinin deyilmişdir ki: Ən azı, gecə namazında bu iki ayə miqdarında oxumaq yetərli olur və bu kimi digər rəylər mövcuddur. Bütün bu deyilənlərin hamısının doğru olması və həmin sözün bütün bu mənaları ehtiva etməsi ehtimal olunur.",
+   "version": "v1.31.0"
+  },
+  "6274:hints:2": {
+   "text": "Gecə, günəşin batmasıyla başlayır və sübhün girməsiylə - dan yeri ağaranda bitir.",
+   "version": "v1.31.0"
+  },
+  "65060:hints:0": {
+   "text": "Yatmazdan öncə əllərin içinə üfürməklə İxlas, Fələq, Nəs surələrini oxuyub, sonra bədənin bacarıldığı qədər hər yerinə sürtməyin müstəhəb olması.",
+   "version": "v1.31.0"
+  }
+ }
+}

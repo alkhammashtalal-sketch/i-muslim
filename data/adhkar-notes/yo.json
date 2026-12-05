@@ -1,0 +1,34 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "yo",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/yo/home"
+ },
+ "rows": {
+  "4177:text": {
+   "text": "Láti ọdọ baba Musa - kí Ọlọhun yọnu si i - o sọ pé: Anọbi (ki ikẹ Ọlọhun ati ọla Rẹ máa ba a) sọ pe: \"Àpèjúwe ẹniti nrántí Olúwa rẹ ati ẹnití kò rántí Olúwa rẹ da gege bi alààyè ati òkú ni \", gbólóhùn ti Muslim ni\" Àpèjúwe ile ti wọn ti nranti Ọlọhun, ati ile ti wọn kò rántí Ọlọhun níbẹ o da gẹgẹ bí alaayè ati òkú \".",
+   "version": "v1.14.0"
+  },
+  "5503:hints:1": {
+   "text": "O yẹ ki ẹru o maa ṣe ojúkòkòrò lati maa gbadura si Ọlọhun pẹlu adua yii; nítorí pé oun ni olori iwaforijin.",
+   "version": "v1.14.0"
+  },
+  "6082:hints:0": {
+   "text": "Ṣiṣe ni sunnah kika suuratul Ikhlaas ati qul a‘uudhu mejeeji (Falaqi ati Naasi) ni aarọ ati irọlẹ ati pe isọ ni wọn jẹ kuro nibi gbogbo aburu.",
+   "version": "v1.14.0"
+  },
+  "6274:explanation:0": {
+   "text": "Anabi – ki ikẹ ati ọla Ọlọhun maa ba a – sọ wipe dajudaju ẹni tí o ba ka aayah meji ti o gbẹyin Sūratul Bakọra ni alẹ, dajudaju Ọlọhun a to o kuro nibi aburu ati nkan ti ko dáa, wọn tun sọ pe: Yio gbe e nibi didide loru (irun oru),  wọn tun sọ pe: Yio gbe e nibi awọn iranti yòókù, wọn tun sọ pe: Dajudaju mejeji ni odiwọn ti o kere ju ti o le to ninu kika Kuraani nibi idide oru (irun oru), wọn si tun sọ nkan ti o yatọ si ìyẹn, ati pe o sunmọ pe gbogbo nkan ti wọn sọ yẹn naa ni o daa ti gbolohun yẹn naa si ko o sinu.",
+   "version": "v1.14.0"
+  },
+  "6274:hints:2": {
+   "text": "Oru bẹrẹ pẹlu wiwọ oorun, o si pari pẹlu yiyọ alufajari.",
+   "version": "v1.14.0"
+  },
+  "65060:hints:0": {
+   "text": "Fifẹ kika suuratul Ikhlaas ati Qul Ahuuzu kìíní-kejì ṣiwaju oorun, ati fifi wọn fẹnu fẹ atẹgun túẹ́túẹ́, ati fifi wọn pa ohun ti o ba ṣee pa ninu ara rẹ.",
+   "version": "v1.14.0"
+  }
+ }
+}

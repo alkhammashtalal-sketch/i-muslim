@@ -109,6 +109,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
@@ -1893,7 +1894,8 @@
   "situations.graves.name": "Visitar os túmulos",
   "situations.graves.stages.0.items.0.intro": "Quando visitar os túmulos, diga:",
   "situations.marriage.name": "Felicitar por um casamento",
-  "situations.marriage.stages.0.items.0.intro": "A quem se casou, diga:"
+  "situations.marriage.stages.0.items.0.intro": "A quem se casou, diga:",
+  "situations.sleep.stages.0.items.11.intro": "Deite-se sobre o lado direito e depois diga:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Nas palavras do hadith",
@@ -2171,7 +2173,31 @@
   "hisnLabel": "Significado do dhikr",
   "hisnBook": "A fortificação do muçulmano",
   "humanTr": "Traduzido por pessoas",
-  "noApprovedTr": "Ainda não há uma tradução reconhecida deste dhikr na sua língua"
+  "noApprovedTr": "Ainda não há uma tradução reconhecida deste dhikr na sua língua",
+  "cat.night": "Adhkar da noite"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "O seu mérito",
+  "virtueNone": "Não está estabelecido um mérito particular para ele; o mérito da recordação de Allah em geral:",
+  "virtueOther": "De outro hadith:",
+  "virtueCount": "Número: {times}",
+  "virtueWhen": "Momento: {when}",
+  "explainLabel": "Explicação da enciclopédia",
+  "explainInLang": "A sua explicação na sua língua na enciclopédia",
+  "timesLabel": "Quando dizê-los",
+  "timesDiffer": "Os sábios têm mais de uma opinião sobre o seu momento; eis as suas palavras com as referências:",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
+  "timesHde": "A enciclopédia, explicação do hadith {n}",
+  "noApprovedText": "Ainda não há uma tradução reconhecida deste texto na sua língua",
+  "timeName.morning": "Manhã",
+  "timeName.evening": "Tarde",
+  "timeName.night": "Noite",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatwas das lições",
+  "timeName.sleep": "Ao deitar",
+  "timeName.waking": "Ao acordar",
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}",
+  "versionLabel": "Versão {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Verifique a sua compreensão",

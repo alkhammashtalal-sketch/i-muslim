@@ -1750,7 +1750,8 @@
   "situations.graves.name": "Посещение могил",
   "situations.graves.stages.0.items.0.intro": "Посещая могилы, скажите:",
   "situations.marriage.name": "Поздравление с браком",
-  "situations.marriage.stages.0.items.0.intro": "Тому, кто вступил в брак, скажите:"
+  "situations.marriage.stages.0.items.0.intro": "Тому, кто вступил в брак, скажите:",
+  "situations.sleep.stages.0.items.11.intro": "Лягте на правый бок, затем скажите:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Словами хадиса",
@@ -2031,7 +2032,31 @@
   "hisnLabel": "Смысл зикра",
   "hisnBook": "Крепость мусульманина",
   "humanTr": "Перевели люди",
-  "noApprovedTr": "Признанного перевода этого зикра на вашем языке пока нет"
+  "noApprovedTr": "Признанного перевода этого зикра на вашем языке пока нет",
+  "cat.night": "Ночные азкары"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Его достоинство",
+  "virtueNone": "Особого достоинства для него не установлено; достоинство поминания Аллаха в целом:",
+  "virtueOther": "Из другого хадиса:",
+  "virtueCount": "Число: {times}",
+  "virtueWhen": "Время: {when}",
+  "explainLabel": "Разъяснение энциклопедии",
+  "explainInLang": "Его разъяснение на вашем языке в энциклопедии",
+  "timesLabel": "Когда их произносить",
+  "timesDiffer": "О их времени у учёных больше одного мнения; вот их слова со ссылками:",
+  "timesBinbaz": "Ибн Баз, «{series}», фетва {n}",
+  "timesHde": "Энциклопедия, разъяснение хадиса {n}",
+  "noApprovedText": "Признанного перевода этого текста на вашем языке пока нет",
+  "timeName.morning": "Утро",
+  "timeName.evening": "Вечер",
+  "timeName.night": "Ночь",
+  "binbazSeries.noor": "Нур ‘аля ад-дарб",
+  "binbazSeries.duroos": "Фетвы на уроках",
+  "timeName.sleep": "Перед сном",
+  "timeName.waking": "При пробуждении",
+  "timesUthaymeen": "Ибн ‘Усаймин, фетва {n}",
+  "versionLabel": "Версия {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Проверьте своё понимание",

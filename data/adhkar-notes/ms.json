@@ -1,0 +1,14 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "ms",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/ms/home"
+ },
+ "rows": {
+  "65060:hints:0": {
+   "text": "Membaca Surah al-Ikhlas, Surah al-Falaq dan Surah al-Nas sebelum tidur, kemudian menghembus halus dengannya dan mengusap ke seluruh bahagian badan yang mampu dicapai.",
+   "version": "v1.2.0"
+  }
+ }
+}

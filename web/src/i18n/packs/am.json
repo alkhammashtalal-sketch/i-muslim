@@ -1729,7 +1729,8 @@
   "situations.graves.name": "መቃብሮችን መጎብኘት",
   "situations.graves.stages.0.items.0.intro": "መቃብሮችን ሲጎበኙ ይበሉ፦",
   "situations.marriage.name": "በትዳር እንኳን ደስ ያለህ ማለት",
-  "situations.marriage.stages.0.items.0.intro": "ላገባ ሰው ይበሉ፦"
+  "situations.marriage.stages.0.items.0.intro": "ላገባ ሰው ይበሉ፦",
+  "situations.sleep.stages.0.items.11.intro": "በቀኝ ጎንዎ ተጋድመው፣ ከዚያም ይበሉ፦"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "በሐዲሡ ቃላት",
@@ -2004,7 +2005,31 @@
   "hisnLabel": "የዚክሩ ትርጉም",
   "hisnBook": "ሒስኑል ሙስሊም",
   "humanTr": "በሰዎች የተተረጎመ",
-  "noApprovedTr": "የዚህ ዚክር በቋንቋዎ የጸደቀ ትርጉም ገና የለም"
+  "noApprovedTr": "የዚህ ዚክር በቋንቋዎ የጸደቀ ትርጉም ገና የለም",
+  "cat.night": "የሌሊት አዝካር"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "ትሩፋቱ",
+  "virtueNone": "ለእርሱ የተረጋገጠ ልዩ ትሩፋት የለም፤ በአጠቃላይ አላህን የማውሳት ትሩፋት፦",
+  "virtueOther": "ከሌላ ሐዲሥ፦",
+  "virtueCount": "ብዛት፦ {times}",
+  "virtueWhen": "ጊዜ፦ {when}",
+  "explainLabel": "የኢንሳይክሎፒዲያው ማብራሪያ",
+  "explainInLang": "በኢንሳይክሎፒዲያው በቋንቋዎ ያለው ማብራሪያ",
+  "timesLabel": "መቼ ይባላሉ",
+  "timesDiffer": "ስለ ጊዜያቸው ዑለማዎች ከአንድ በላይ አቋም አላቸው፤ እነዚህ ቃሎቻቸው ከምንጮቻቸው ጋር ናቸው፦",
+  "timesBinbaz": "ኢብኑ ባዝ፣ {series}፣ ፈትዋ {n}",
+  "timesHde": "ኢንሳይክሎፒዲያው፣ የሐዲሥ {n} ማብራሪያ",
+  "noApprovedText": "የዚህ ጽሑፍ በቋንቋዎ የጸደቀ ትርጉም ገና የለም",
+  "timeName.morning": "ጠዋት",
+  "timeName.evening": "ማታ",
+  "timeName.night": "ሌሊት",
+  "binbazSeries.noor": "ኑሩን ዐለ ድ-ደርብ",
+  "binbazSeries.duroos": "የትምህርቶቹ ፈትዋዎች",
+  "timeName.sleep": "በመኝታ ጊዜ",
+  "timeName.waking": "ሲነቁ",
+  "timesUthaymeen": "ኢብኑ ዑሠይሚን፣ ፈትዋ {n}",
+  "versionLabel": "እትም {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "መረዳትዎን ያረጋግጡ",

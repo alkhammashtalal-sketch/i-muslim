@@ -32,7 +32,9 @@ import { WIRD } from '../v2/wird/strings'
 import { deviceStorage } from '../storage/device'
 import { changesSkyOnly, homeLookOf } from '../v2/home/sky/look'
 import { moreStrings, type MoreKind } from './widget-strings-131'
-import { adhkarBlock, type WidgetAdhkar } from './widget-adhkar'
+import { adhkarBlock, timeCats, type WidgetAdhkar } from './widget-adhkar'
+import { getAdhkar } from '../v2/daily/api'
+import { MORNING_EVENING } from '../v2/daily/adhkar/adhkar-model'
 import { loadSayFiles } from '../v2/daily/mawaqif/say-load'
 
 const DAY = 86_400_000
@@ -311,6 +313,11 @@ export async function buildMore(
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
     // add-on 0072-add264: under each dhikr outside Arabic, how to say it and its meaning (the content language's files)
-    adhkar: adhkarBlock(lang, undefined, await loadSayFiles(content).catch(() => null)),
+    // add-on 0072-add279 §2: the morning, evening and night lists first, the adhkar page's own rows (offline in the app)
+    adhkar: await (async () => {
+      const say = await loadSayFiles(content).catch(() => null)
+      const rows = await getAdhkar(MORNING_EVENING, content).then((r) => r.items, () => [])
+      return adhkarBlock(lang, undefined, say, timeCats(rows, lang, say))
+    })(),
   }
 }

@@ -1730,7 +1730,8 @@
   "situations.graves.name": "سەردانی گۆڕستان",
   "situations.graves.stages.0.items.0.intro": "کاتێک سەردانی گۆڕەکان دەکەن، بڵێن:",
   "situations.marriage.name": "پیرۆزبایی هاوسەرگیری",
-  "situations.marriage.stages.0.items.0.intro": "بەو کەسەی هاوسەرگیریی کردووە، بڵێن:"
+  "situations.marriage.stages.0.items.0.intro": "بەو کەسەی هاوسەرگیریی کردووە، بڵێن:",
+  "situations.sleep.stages.0.items.11.intro": "لەسەر لای ڕاستتان ڕاکشێن، پاشان بڵێن:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "بە دەستەواژەی فەرموودەکە",
@@ -2005,7 +2006,31 @@
   "hisnLabel": "واتای زیکر",
   "hisnBook": "حصن المسلم",
   "humanTr": "وەرگێڕانی مرۆڤ",
-  "noApprovedTr": "هێشتا وەرگێڕانێکی پەسەندکراوی ئەم زیکرە بە زمانەکەت نییە"
+  "noApprovedTr": "هێشتا وەرگێڕانێکی پەسەندکراوی ئەم زیکرە بە زمانەکەت نییە",
+  "cat.night": "زیکرەکانی شەو"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "فەزڵەکەی",
+  "virtueNone": "فەزڵێکی تایبەتی بۆ نەسەلمێنراوە؛ فەزڵی زیکر بە گشتی:",
+  "virtueOther": "لە فەرموودەیەکی ترەوە:",
+  "virtueCount": "ژمارە: {times}",
+  "virtueWhen": "کات: {when}",
+  "explainLabel": "شەرحی ئینسایکلۆپیدیاکە",
+  "explainInLang": "شەرحەکەی بە زمانەکەت لە ئینسایکلۆپیدیاکەدا",
+  "timesLabel": "کەی دەوترێن",
+  "timesDiffer": "زانایان لەسەر کاتەکەیان زیاتر لە یەک ڕایان هەیە؛ ئەمانە قسەکانیانن لەگەڵ سەرچاوەکانیان:",
+  "timesBinbaz": "ئیبن باز، {series}، فەتوای {n}",
+  "timesHde": "ئینسایکلۆپیدیاکە، شەرحی فەرموودەی {n}",
+  "noApprovedText": "هێشتا وەرگێڕانێکی پەسەندکراوی ئەم دەقە بە زمانەکەت نییە",
+  "timeName.morning": "بەیانی",
+  "timeName.evening": "ئێوارە",
+  "timeName.night": "شەو",
+  "binbazSeries.noor": "نوور عەلەد-دەرب",
+  "binbazSeries.duroos": "فەتواکانی وانەکان",
+  "timeName.sleep": "کاتی خەوتن",
+  "timeName.waking": "کاتی هەستان لە خەو",
+  "timesUthaymeen": "ئیبن عوسەیمین، فەتوای {n}",
+  "versionLabel": "وەشانی {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "تێگەیشتنتان پشتڕاست بکەنەوە",

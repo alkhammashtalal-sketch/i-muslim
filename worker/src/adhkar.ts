@@ -10,6 +10,7 @@
 // received (the card's title).
 import counts from '../../data/adhkar-counts.json'
 import highlights from '../../data/adhkar-highlights.json'
+import split from '../../data/adhkar-split.json'
 import { ADHKAR_CATEGORIES, highlightFor, MAX, strip, type HighlightEntry } from './adhkar-rules'
 import type { Env } from './index'
 import { json } from './reader'
@@ -26,6 +27,9 @@ export const ADHKAR_TRANSLATIONS = [
 ] as const
 const LANGS = new Set<string>(ADHKAR_TRANSLATIONS)
 const ENTRIES = new Map((highlights.highlights as HighlightEntry[]).map((h) => [h.id, h]))
+/** Add-on 0072-add279 §3: hadiths of other HadeethEnc categories whose own text names the morning and the evening (3006,
+ *  5485), served with 301's so the morning and evening lists hold them (data/adhkar-split.json `extra`); read by key. */
+export const ADHKAR_EXTRA: Record<string, string[]> = { [split.category]: (split.items as { id: string; extra?: boolean }[]).filter((x) => x.extra).map((x) => x.id) }
 
 type Row = { id: string; lang: string; title: string | null; text: string; attribution: string | null; grade: string | null; tier: string; version: string | null }
 
@@ -36,9 +40,10 @@ export async function handleAdhkar(request: Request, env: Env, url: URL): Promis
   if (!cat) return json({ ok: false, error: 'not_found' }, 404)
   const lang = url.searchParams.get('lang') ?? 'ar'
   const tl = LANGS.has(lang) ? lang : null
-  const { results: ids } = await env.DB.prepare("SELECT id FROM hadith_categories WHERE category = ? AND tier IN ('1', '2', '3') LIMIT ?")
+  const { results: listed } = await env.DB.prepare("SELECT id FROM hadith_categories WHERE category = ? AND tier IN ('1', '2', '3') LIMIT ?")
     .bind(cat.id, MAX)
     .all<{ id: string }>()
+  const ids = [...listed, ...(ADHKAR_EXTRA[cat.id] ?? []).filter((id) => !listed.some((x) => x.id === id)).map((id) => ({ id }))]
   if (!ids.length) return json({ category: cat.id, items: [] }, 200, 'public, max-age=3600')
   const cols = 'id, lang, title, text, attribution, grade, tier, version'
   const stmts = ids.flatMap(({ id }) => [

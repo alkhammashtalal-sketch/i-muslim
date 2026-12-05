@@ -1720,7 +1720,8 @@
   "situations.graves.name": "墓参り",
   "situations.graves.stages.0.items.0.intro": "墓を訪れたときに、こう言います：",
   "situations.marriage.name": "結婚のお祝い",
-  "situations.marriage.stages.0.items.0.intro": "結婚した人に、こう言います："
+  "situations.marriage.stages.0.items.0.intro": "結婚した人に、こう言います：",
+  "situations.sleep.stages.0.items.11.intro": "右側を下にして横になり、それからこう言います："
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "ハディースの言葉で",
@@ -1992,7 +1993,31 @@
   "hisnLabel": "ズィクルの意味",
   "hisnBook": "ムスリムの砦",
   "humanTr": "人による翻訳",
-  "noApprovedTr": "このズィクルには、あなたの言語で認められた翻訳がまだありません"
+  "noApprovedTr": "このズィクルには、あなたの言語で認められた翻訳がまだありません",
+  "cat.night": "夜のズィクル"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "その徳",
+  "virtueNone": "これに特別な徳は確立されていません。アッラーを念じること全般の徳：",
+  "virtueOther": "別のハディースから：",
+  "virtueCount": "回数：{times}",
+  "virtueWhen": "時：{when}",
+  "explainLabel": "百科事典の解説",
+  "explainInLang": "百科事典にあるあなたの言語での解説",
+  "timesLabel": "いつ唱えるか",
+  "timesDiffer": "その時について学者には複数の見解があります。以下は出典つきの彼らの言葉です：",
+  "timesBinbaz": "イブン・バーズ『{series}』ファトワー {n}",
+  "timesHde": "百科事典、ハディース {n} の解説",
+  "noApprovedText": "この文には、あなたの言語で認められた翻訳がまだありません",
+  "timeName.morning": "朝",
+  "timeName.evening": "夕方",
+  "timeName.night": "夜",
+  "binbazSeries.noor": "ヌール・アラッダルブ",
+  "binbazSeries.duroos": "講義でのファトワー",
+  "timeName.sleep": "寝る前",
+  "timeName.waking": "目覚めたとき",
+  "timesUthaymeen": "イブン・ウサイミーン、ファトワー {n}",
+  "versionLabel": "版 {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "理解を確かめる",

@@ -1735,7 +1735,8 @@
   "situations.graves.name": "Қабрларни зиёрат қилиш",
   "situations.graves.stages.0.items.0.intro": "Қабрларни зиёрат қилганингизда айтинг:",
   "situations.marriage.name": "Никоҳ билан табриклаш",
-  "situations.marriage.stages.0.items.0.intro": "Уйланган кишига айтинг:"
+  "situations.marriage.stages.0.items.0.intro": "Уйланган кишига айтинг:",
+  "situations.sleep.stages.0.items.11.intro": "Ўнг ёнингиз билан ётинг, сўнг айтинг:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Ҳадис лафзи билан",
@@ -2010,7 +2011,31 @@
   "hisnLabel": "Зикрнинг маъноси",
   "hisnBook": "Мусулмон қўрғони",
   "humanTr": "Одамлар таржимаси",
-  "noApprovedTr": "Бу зикрнинг тилингиздаги эътироф этилган таржимаси ҳали йўқ"
+  "noApprovedTr": "Бу зикрнинг тилингиздаги эътироф этилган таржимаси ҳали йўқ",
+  "cat.night": "Кеча зикрлари"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Унинг фазилати",
+  "virtueNone": "Унга хос фазилат собит бўлмаган; умуман зикрнинг фазилати:",
+  "virtueOther": "Бошқа ҳадисдан:",
+  "virtueCount": "Сони: {times}",
+  "virtueWhen": "Вақти: {when}",
+  "explainLabel": "Энциклопедия шарҳи",
+  "explainInLang": "Энциклопедияда тилингиздаги шарҳи",
+  "timesLabel": "Қачон айтилади",
+  "timesDiffer": "Уларнинг вақти ҳақида уламоларнинг бирдан ортиқ қавли бор; мана уларнинг манбали сўзлари:",
+  "timesBinbaz": "Ибн Боз, «{series}», фатво {n}",
+  "timesHde": "Энциклопедия, {n}-ҳадис шарҳи",
+  "noApprovedText": "Бу матннинг тилингиздаги эътироф этилган таржимаси ҳали йўқ",
+  "timeName.morning": "Тонг",
+  "timeName.evening": "Кеч",
+  "timeName.night": "Кеча",
+  "binbazSeries.noor": "Нурун ъалад-дарб",
+  "binbazSeries.duroos": "Дарслардаги фатволар",
+  "timeName.sleep": "Ухлаш олдидан",
+  "timeName.waking": "Уйғонганда",
+  "timesUthaymeen": "Ибн Усаймин, фатво {n}",
+  "versionLabel": "Нашр {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Тушунганингизни текширинг",

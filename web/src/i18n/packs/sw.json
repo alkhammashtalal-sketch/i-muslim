@@ -56,6 +56,7 @@
    "web/src/v2/cards/strings.ts#CARDS/urduNaskh",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/strings-fasting.ts#FAST/join",
    "web/src/v2/daily/strings-today.ts#TODAY/dayLabel",
    "web/src/v2/daily/strings-today.ts#TODAY/fatwaOf",
@@ -1782,7 +1783,8 @@
   "situations.graves.name": "Kuzuru makaburi",
   "situations.graves.stages.0.items.0.intro": "Unapozuru makaburi, sema:",
   "situations.marriage.name": "Kumpongeza aliyeoa",
-  "situations.marriage.stages.0.items.0.intro": "Kwa aliyeoa, sema:"
+  "situations.marriage.stages.0.items.0.intro": "Kwa aliyeoa, sema:",
+  "situations.sleep.stages.0.items.11.intro": "Lala kwa ubavu wako wa kulia, kisha sema:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "Kwa maneno ya hadithi",
@@ -2057,7 +2059,31 @@
   "hisnLabel": "Maana ya dhikri",
   "hisnBook": "Ngome ya Muislamu",
   "humanTr": "Imetafsiriwa na watu",
-  "noApprovedTr": "Bado hakuna tafsiri iliyoidhinishwa ya dhikri hii kwa lugha yako"
+  "noApprovedTr": "Bado hakuna tafsiri iliyoidhinishwa ya dhikri hii kwa lugha yako",
+  "cat.night": "Adhkari za usiku"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "Fadhila yake",
+  "virtueNone": "Haijathibiti fadhila maalumu kwake; fadhila ya kumdhukuru Allah kwa ujumla:",
+  "virtueOther": "Kutoka hadithi nyingine:",
+  "virtueCount": "Idadi: {times}",
+  "virtueWhen": "Wakati: {when}",
+  "explainLabel": "Maelezo ya ensaiklopidia",
+  "explainInLang": "Maelezo yake kwa lugha yako katika ensaiklopidia",
+  "timesLabel": "Husomwa lini",
+  "timesDiffer": "Wanazuoni wana kauli zaidi ya moja kuhusu wakati wake; haya ni maneno yao pamoja na marejeo yake:",
+  "timesBinbaz": "Ibn Baz, {series}, fatwa {n}",
+  "timesHde": "Ensaiklopidia, maelezo ya hadithi {n}",
+  "noApprovedText": "Bado hakuna tafsiri iliyoidhinishwa ya maandishi haya kwa lugha yako",
+  "timeName.morning": "Asubuhi",
+  "timeName.evening": "Jioni",
+  "timeName.night": "Usiku",
+  "binbazSeries.noor": "Nur ala ad-Darb",
+  "binbazSeries.duroos": "Fatwa za darsa",
+  "timeName.sleep": "Wakati wa kulala",
+  "timeName.waking": "Wakati wa kuamka",
+  "timesUthaymeen": "Ibn Uthaymin, fatwa {n}",
+  "versionLabel": "Toleo {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "Pima uelewa wako",

@@ -1,0 +1,279 @@
+{
+ "_about": "Add-on 0072-add279 §4: each dhikr’s virtue, by its hadith, from the fixed sources alone (scripts/daily/adhkar279-build.mjs). `stated`: the words of the dhikr’s own hadith that state its reward, as HadeethEnc writes them; `other`: those of another sahih or hasan HadeethEnc hadith; `none`: no virtue in its hadith, so the app shows the agreed line with `general` under it. `at`: the entry of that hadith’s dhikr in one situation (batch 2, 65913 on waking); `explain.from`: the other hadith whose explanation it is. `explain`: a whole hint or a whole paragraph of HadeethEnc’s explanation of the same hadith; its translations in data/adhkar-notes/<lang>.json. The conditions (the count, the list) are the dhikr’s own (data/adhkar-counts.json, data/adhkar-split.json). Shown since the coordinator wrote «reviewed» after the independent reviews (add279 §6; review-1 and review-2, 5 Dec 2026).",
+ "status": "reviewed",
+ "reviewedBy": "coordinator + review-1 + review-2",
+ "reviewedAt": "2026-12-05",
+ "reviews": [
+  "relay/w1/0072-review-queue/adhkar279/review-1.md",
+  "relay/w1/0072-review-queue/adhkar279/review-2.md"
+ ],
+ "general": {
+  "id": "4177",
+  "words": [
+   "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لاَ يَذْكُرُ رَبَّهُ، مَثَلُ الحَيِّ وَالمَيِّتِ"
+  ],
+  "grade": "صحيح",
+  "attribution": "متفق عليه",
+  "url": "https://hadeethenc.com/ar/browse/hadith/4177",
+  "version": "v1.7.0"
+ },
+ "virtues": [
+  {
+   "id": "3008",
+   "kind": "none",
+   "version": "v1.7.0"
+  },
+  {
+   "id": "5490",
+   "kind": "none",
+   "version": "v1.7.0"
+  },
+  {
+   "id": "5503",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "noWhen": true,
+   "words": [
+    "سَيِّدُ الِاسْتِغْفَارِ",
+    "وَمَنْ قَالَهَا مِنَ النَّهَارِ مُوقِنًا بِهَا، فَمَاتَ مِنْ يَوْمِهِ قَبْلَ أَنْ يُمْسِيَ، فَهُوَ مِنْ أَهْلِ الجَنَّةِ، وَمَنْ قَالَهَا مِنَ اللَّيْلِ وَهُوَ مُوقِنٌ بِهَا، فَمَاتَ قَبْلَ أَنْ يُصْبِحَ، فَهُوَ مِنْ أَهْلِ الجَنَّةِ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "أنه ينبغي للعبد أن يحرص على دعاء الله بهذا الدعاء؛ لأنه سيد الاستغفار."
+   }
+  },
+  {
+   "id": "5508",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "لَوْ وُزِنَتْ بِمَا قُلْتِ مُنْذُ الْيَوْمِ لَوَزَنَتْهُنَّ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 4,
+    "text": "الإرشاد إلى جوامع الكلم التي تحمل القليل من الألفاظ، ويعطى عليها عظيم الفضل والثواب."
+   }
+  },
+  {
+   "id": "6082",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "تَكْفِيكَ مِنْ كُلِّ شَيْءٍ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب قراءة سورة الإخلاص والمعوذتين في الصباح والمساء وأنها حِرْزٌ من كلِّ شَرٍّ."
+   }
+  },
+  {
+   "id": "6093",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "لَمْ تُصِبْهُ فَجْأَةُ بَلَاءٍ، حَتَّى يُصْبِحَ",
+    "لَمْ تُصِبْهُ فَجْأَةُ بَلَاءٍ حَتَّى يُمْسِيَ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب الإتيان بهذا الذِّكْرِ في الصباح والمساء؛ ليكون الإنسان محفوظًا بإذن الله تعالى مِن أن يُصيبَه فجأةُ بلاءٍ أو ضرُّ مصيبةٍ أو نحو ذلك."
+   }
+  },
+  {
+   "id": "66086",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "لَمْ يَضُرَّهُ حُمَةٌ تِلْكَ اللَّيْلَةَ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "نفع هذا الدعاء ونحوه من الأدعية النبوية لا بد أن يكون بنية صادقة وعزم قوي، وقد جربه الصادقون، فوجدوا أثره."
+   }
+  },
+  {
+   "id": "6274",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "when": "night",
+   "words": [
+    "كَفَتَاهُ"
+   ],
+   "explain": {
+    "field": "explanation",
+    "index": 0,
+    "text": "أَخْبَرَ النبيُّ صلى الله عليه وسلم أنَّ مَن قَرأ الآيتين الأخيرتين من سورة البقرة في الليل فإنَّ الله يكفيه الشر والمكروه، وقيل: تكفيه عن قيام الليل، وقيل: تكفيه عن سائر الأوراد، وقيل: إنهما أقلُّ ما يجزىء من قراءة القرآن في قيام الليل، وقيل غير ذلك، ولعل كلَّ ما ذُكِرَ صحيح يَشملُه اللفظ."
+   }
+  },
+  {
+   "id": "65260",
+   "kind": "other",
+   "version": "v1.7.0",
+   "other": {
+    "id": "6260",
+    "words": [
+     "مِنَ القُرْآنِ سُورَةٌ ثَلاثُونَ آيَةً شَفَعَتْ لِرَجُلٍ حَتَّى غُفِرَ لَهُ، وَهِي: تبارك الذي بيده الملك"
+    ],
+    "grade": "حسن",
+    "attribution": "رواه أبو داود والترمذي وابن ماجه وأحمد",
+    "url": "https://hadeethenc.com/ar/browse/hadith/6260",
+    "version": "v1.7.0"
+   }
+  },
+  {
+   "id": "3006",
+   "kind": "none",
+   "version": "v1.7.0"
+  },
+  {
+   "id": "5485",
+   "kind": "none",
+   "version": "v1.7.0"
+  },
+  {
+   "id": "65913",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "معنى ذكر الله تعالى عند الصباح، ليكون مفتتح الأعمال وابتداؤها ذكر الله، وكذلك ذكر الله عند النوم ليختم عمله بذكر الله تعالى، فتكتب الحفظة في أول صحيفته عملًا صالحًا وتختمها بمثله، فيرجى له مغفرة ما بين ذلك من ذنوبه."
+   }
+  },
+  {
+   "id": "65913",
+   "at": "waking",
+   "kind": "other",
+   "version": "v1.7.0",
+   "other": {
+    "id": "3731",
+    "words": [
+     "فَإِنِ اسْتَيْقَظَ فَذَكَرَ اللَّهَ، انْحَلَّتْ عُقْدَةٌ"
+    ],
+    "grade": "صحيح",
+    "attribution": "متفق عليه",
+    "url": "https://hadeethenc.com/ar/browse/hadith/3731",
+    "version": "v1.7.0"
+   },
+   "explain": {
+    "from": "3731",
+    "field": "hints",
+    "index": 1,
+    "text": "ذكر الله تعالى وعبادته تُوْرِث النشاطَ في النفس وانْشِرَاح الصَّدر، وتَطْرد الكَسَل والخُمُول، وتُذْهِب الكَرْب والمَقْت؛ لأنها تطرد الشيطان وهذا مِن وسوسته."
+   }
+  },
+  {
+   "id": "6034",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 6,
+    "text": "الحكمة من الأذكار والدعاء عند النوم واليقظة أن تكون خاتمة أعمال المسلم على الطاعة وأول أفعاله على الطاعة."
+   }
+  },
+  {
+   "id": "65911",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "فَإِنْ مُتَّ مِنْ لَيْلَتِكَ، فَأَنْتَ عَلَى الفِطْرَةِ",
+    "وَاجْعَلْهُنَّ آخِرَ مَا تَتَكَلَّمُ بِهِ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "الدعاء عند النوم مرغوب فيه؛ لأنه قد تقبض روحه في نومه، فيكون قد ختم عمله بالدعاء الذي هو من أفضل الأعمال كما ختمه بالوضوء."
+   }
+  },
+  {
+   "id": "6167",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 2,
+    "text": "قال السندي: قوله (اللهم قني عذابك)، فيه أنه ينبغي للعاقل أن يجعل النوم وسيلة لذكر الموت والبعث الذي بعده."
+   }
+  },
+  {
+   "id": "65912",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب النوم على ذكر الله سبحانه وتعالى؛ ليكون خاتمة عمله ذلك."
+   }
+  },
+  {
+   "id": "5882",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "وجود مأوى ومسكن يسكن فيه الإنسان نعمة من الله -تعالى- ينبغي شكره عليها."
+   }
+  },
+  {
+   "id": "6076",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "words": [
+    "فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 4,
+    "text": "قال ابن حجر العسقلاني: من واظب عليه لا يتضرر بكثرة العمل ولا يشق عليه ولو حصل له التعب."
+   },
+   "more": [
+    {
+     "field": "hints",
+     "index": 1,
+     "text": "هذا الذكر لا يقال إلا في نوم الليل ولفظه عند مسلم من رواية معاذ عن شعبة \"إذا أخذتما مضاجعكما من الليل\"."
+    }
+   ]
+  },
+  {
+   "id": "65060",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب قراءة سورة الإخلاص والمعوذتين قبل النوم والنفث بهنَّ، ومسح ما استطاع من جسده."
+   }
+  },
+  {
+   "id": "65725",
+   "kind": "stated",
+   "version": "v1.7.0",
+   "noWhen": true,
+   "words": [
+    "استجيب له، فإن توضأ وصلى قبلت صلاته"
+   ],
+   "explain": {
+    "field": "hints",
+    "index": 1,
+    "text": "هذا إنما يتفق لمن تعود الذكر واستأنس به، وغلب عليه، حتى صار الذكر له حديث نفسه، في نومه ويقظته، فأُكرِمَ من اتصف بذلك بإجابة دعوته، وقبول صلاته."
+   }
+  },
+  {
+   "id": "6335",
+   "kind": "none",
+   "version": "v1.7.0",
+   "explain": {
+    "field": "hints",
+    "index": 0,
+    "text": "استحباب النوم على الجانب الأيمن وقول هذا الدعاء."
+   }
+  }
+ ]
+}

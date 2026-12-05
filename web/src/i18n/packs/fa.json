@@ -1728,7 +1728,8 @@
   "situations.graves.name": "زیارت قبور",
   "situations.graves.stages.0.items.0.intro": "هنگامی که به زیارت قبرها می‌روید، بگویید:",
   "situations.marriage.name": "تبریک ازدواج",
-  "situations.marriage.stages.0.items.0.intro": "به کسی که ازدواج کرده، بگویید:"
+  "situations.marriage.stages.0.items.0.intro": "به کسی که ازدواج کرده، بگویید:",
+  "situations.sleep.stages.0.items.11.intro": "بر پهلوی راست بخوابید، سپس بگویید:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "با الفاظ حدیث",
@@ -2003,7 +2004,31 @@
   "hisnLabel": "معنای ذکر",
   "hisnBook": "حصن المسلم",
   "humanTr": "ترجمهٔ انسانی",
-  "noApprovedTr": "هنوز ترجمهٔ معتبری از این ذکر به زبان شما نیست"
+  "noApprovedTr": "هنوز ترجمهٔ معتبری از این ذکر به زبان شما نیست",
+  "cat.night": "اذکار شب"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "فضیلت آن",
+  "virtueNone": "فضیلت خاصی برای آن ثابت نشده است؛ فضیلت ذکر به‌طور عام:",
+  "virtueOther": "از حدیثی دیگر:",
+  "virtueCount": "تعداد: {times}",
+  "virtueWhen": "وقت: {when}",
+  "explainLabel": "شرح دانشنامه",
+  "explainInLang": "شرح آن به زبان شما در دانشنامه",
+  "timesLabel": "چه وقت گفته شود",
+  "timesDiffer": "دربارهٔ وقت آن، اهل علم بیش از یک قول دارند؛ این سخنان آنان با منابعش است:",
+  "timesBinbaz": "ابن باز، {series}، فتوای {n}",
+  "timesHde": "دانشنامه، شرح حدیث {n}",
+  "noApprovedText": "هنوز ترجمهٔ معتبری از این متن به زبان شما نیست",
+  "timeName.morning": "صبح",
+  "timeName.evening": "شام",
+  "timeName.night": "شب",
+  "binbazSeries.noor": "نور علی الدرب",
+  "binbazSeries.duroos": "فتواهای درس‌ها",
+  "timeName.sleep": "هنگام خواب",
+  "timeName.waking": "هنگام بیدار شدن",
+  "timesUthaymeen": "ابن عثیمین، فتوای {n}",
+  "versionLabel": "نسخهٔ {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "فهم خود را بسنجید",

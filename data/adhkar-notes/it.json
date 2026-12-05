@@ -1,0 +1,30 @@
+{
+ "_about": "Add-on 0072-add279: HadeethEnc’s own row in this language for the hints, paragraphs and hadiths data/adhkar-virtues.json and data/adhkar-times.json show, verbatim, only where the row has them at the same place as the Arabic (scripts/daily/adhkar279-build.mjs). Nothing translated.",
+ "lang": "it",
+ "source": {
+  "name": "HadeethEnc",
+  "url": "https://hadeethenc.com/it/home"
+ },
+ "rows": {
+  "5503:hints:1": {
+   "text": "Il servo è tenuto a impegnarsi nel supplicare Allah con questa invocazione, poiché essa rappresenta la forma più elevata nella richiesta di perdono.",
+   "version": "v1.14.0"
+  },
+  "6082:hints:0": {
+   "text": "La raccomandabilità di recitare sura al-Ikhlâs e le Mu‘awwidhatân, ossia sura al-Falaq e sura an-Nâs al mattino e alla sera, poiché fanno rappresentano una protezione da ogni tipo di male.",
+   "version": "v1.14.0"
+  },
+  "6274:explanation:0": {
+   "text": "Il Profeta - che Allah conceda in suo favore la preghiera e la salute - ha informato che a chi recita gli ultimi due versetti di Sūrat Al-Baqarah durante la notte Allah è sufficiente, per preservarlo dal male e da ciò che è spiacevole. Si è detto anche a proposito: \"gli bastano dal vegliare la notte in preghiera\"; ed anche: \"gli bastano dal pronunciare tutte le altre formule di Ricordo\"; \"sono il minimo che possa bastare per la lettura del Corano durante la veglia notturna\", così come si è detto anche altro. Ed è probabile che tutto ciò che è stato riportato a proposito sia corretto e compreso effettivamente nell'espressione.",
+   "version": "v1.14.0"
+  },
+  "6274:hints:2": {
+   "text": "La notte inizia a partire dal tramonto del sole e finisce col chiarore dell'alba.",
+   "version": "v1.14.0"
+  },
+  "65060:hints:0": {
+   "text": "È commendevole recitare Sūrat Al-Ìḵlāş, Sūrat Al-Falaq e Sūrat An-Nās prima di dormire, soffiando leggermente sui palmi uniti con un poco di saliva e strofinarli sul corpo, dove si è in grado di arrivare.",
+   "version": "v1.14.0"
+  }
+ }
+}

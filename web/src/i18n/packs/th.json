@@ -1725,7 +1725,8 @@
   "situations.graves.name": "การเยี่ยมสุสาน",
   "situations.graves.stages.0.items.0.intro": "เมื่อเยี่ยมสุสาน ให้กล่าวว่า:",
   "situations.marriage.name": "การแสดงความยินดีกับการแต่งงาน",
-  "situations.marriage.stages.0.items.0.intro": "กับผู้ที่แต่งงาน ให้กล่าวว่า:"
+  "situations.marriage.stages.0.items.0.intro": "กับผู้ที่แต่งงาน ให้กล่าวว่า:",
+  "situations.sleep.stages.0.items.11.intro": "นอนตะแคงขวา แล้วกล่าวว่า:"
  },
  "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF": {
   "hadithWording": "ตามถ้อยคำของหะดีษ",
@@ -1997,7 +1998,31 @@
   "hisnLabel": "ความหมายของซิกิร",
   "hisnBook": "หิศนุลมุสลิม",
   "humanTr": "แปลโดยคน",
-  "noApprovedTr": "ยังไม่มีคำแปลที่ได้รับการรับรองของซิกิรนี้ในภาษาของคุณ"
+  "noApprovedTr": "ยังไม่มีคำแปลที่ได้รับการรับรองของซิกิรนี้ในภาษาของคุณ",
+  "cat.night": "อัซการยามค่ำคืน"
+ },
+ "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
+  "virtueLabel": "ความประเสริฐของมัน",
+  "virtueNone": "ไม่มีความประเสริฐเฉพาะที่ยืนยันได้สำหรับบทนี้ ความประเสริฐของการรำลึกถึงอัลลอฮ์โดยทั่วไป:",
+  "virtueOther": "จากหะดีษอีกบทหนึ่ง:",
+  "virtueCount": "จำนวน: {times}",
+  "virtueWhen": "เวลา: {when}",
+  "explainLabel": "คำอธิบายของสารานุกรม",
+  "explainInLang": "คำอธิบายในภาษาของคุณในสารานุกรม",
+  "timesLabel": "กล่าวเมื่อใด",
+  "timesDiffer": "บรรดาผู้รู้มีมากกว่าหนึ่งทัศนะเรื่องเวลาของมัน นี่คือคำพูดของพวกเขาพร้อมแหล่งอ้างอิง:",
+  "timesBinbaz": "อิบนุบาซ, {series}, ฟัตวา {n}",
+  "timesHde": "สารานุกรม, คำอธิบายหะดีษที่ {n}",
+  "noApprovedText": "ยังไม่มีคำแปลที่ได้รับการรับรองของข้อความนี้ในภาษาของคุณ",
+  "timeName.morning": "ยามเช้า",
+  "timeName.evening": "ยามเย็น",
+  "timeName.night": "ยามค่ำคืน",
+  "binbazSeries.noor": "นูรุน อะลัด-ดัรบ์",
+  "binbazSeries.duroos": "ฟัตวาในบทเรียน",
+  "timeName.sleep": "ก่อนนอน",
+  "timeName.waking": "เมื่อตื่นนอน",
+  "timesUthaymeen": "อิบนุอุษัยมีน, ฟัตวา {n}",
+  "versionLabel": "รุ่น {v}"
  },
  "web/src/v2/hadith/strings-understand.ts#UNDERSTAND": {
   "title": "ตรวจสอบความเข้าใจของคุณ",

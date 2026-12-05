@@ -33,9 +33,9 @@ for (const lang of ['ar', 'en', 'fr'] as const) {
     await page.goto(`/today/adhkar?lang=${lang}&part=morning`)
     const chip = page.getByTestId('chip-mawaqif')
     await expect(chip).toHaveText(MAWAQIF[lang].grid)
-    // after the two lists
+    // after the three lists (add-on 0072-add279 §2: «أذكار الليل» the third)
     const chips = await page.locator('.tool-chip').allTextContents()
-    expect(chips.indexOf(MAWAQIF[lang].grid)).toBe(2)
+    expect(chips.indexOf(MAWAQIF[lang].grid)).toBe(3)
     await expect(page.locator('main .tool-card').first()).toBeVisible()
     await shot(page, `${lang}-adhkar-morning-390`)
     await chip.click()
