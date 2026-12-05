@@ -3322,5 +3322,15 @@
   "homeLine": "選んだ時刻に知らせます。どんな目標にも、ほかのことにも",
   "summary": "{t}、{r}",
   "privacy": "リマインダーはお使いのスマートフォンだけで設定され、その内容が私たちに届くことはありません。"
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "月間の礼拝時刻表",
+  "prev": "前の月",
+  "next": "次の月",
+  "thisMonth": "今月",
+  "colDate": "日付",
+  "colHijri": "ヒジュラ暦",
+  "share": "時刻表を共有",
+  "shareTitle": "礼拝時刻 — {m}"
  }
 }

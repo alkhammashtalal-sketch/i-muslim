@@ -3384,5 +3384,15 @@
   "homeLine": "Xasuusin waqtiga aad doorato, hadaf kasta ama wax kasta",
   "summary": "{t}, {r}",
   "privacy": "Xasuusiyada waxaa lagu dejiyaa taleefankaaga oo keliya, waxba oo iyaga ku saabsan nama soo gaaraan."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Waqtiyada salaadda ee bisha",
+  "prev": "Bishii hore",
+  "next": "Bisha xigta",
+  "thisMonth": "Bishan",
+  "colDate": "Taariikh",
+  "colHijri": "Taariikhda Hijriga",
+  "share": "La wadaag jadwalka",
+  "shareTitle": "Waqtiyada salaadda — {m}"
  }
 }

@@ -150,3 +150,15 @@ export function timeOptions(locale: string): Intl.DateTimeFormatOptions {
   }
   return own ? { ...plain, dayPeriod: 'short' } : plain
 }
+
+// The hook for Chinese and Japanese Hijri month names (hijri-named.ts, 1.3.2 item 2.1), here with the locale helpers
+// the date formatters before the first screen already read: hijri-named.ts, a chunk read with the zh or ja pack
+// (pack-load.ts), fills it in. Until then, and in every other language, the engine's own parts and text.
+type Namer = {
+  parts: (f: Intl.DateTimeFormat, at: Date, month: Intl.DateTimeFormatOptions['month']) => Intl.DateTimeFormatPart[]
+  format: (f: Intl.DateTimeFormat, at: Date, month: Intl.DateTimeFormatOptions['month']) => string
+}
+let namer: Namer | null = null
+export const setHijriNamer = (n: Namer) => void (namer = n)
+export const namedHijriParts: Namer['parts'] = (f, at, month) => (namer ? namer.parts(f, at, month) : f.formatToParts(at))
+export const namedHijriFormat: Namer['format'] = (f, at, month) => (namer ? namer.format(f, at, month) : f.format(at))

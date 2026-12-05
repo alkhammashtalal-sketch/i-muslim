@@ -2,7 +2,7 @@
 // widget's date is the card's own: the day, the month, the year (with «هـ» in Arabic), and the full date. The card and
 // the widgets' file (native/widget-data.ts) both pass the same Hijri offset (add-on 0071-add15 §3).
 import { umalquraSupported } from '../../daily/hijri'
-import { numberLocale } from '../../i18n/digits'
+import { namedHijriParts, numberLocale } from '../../i18n/digits'
 
 export type HijriDisc = { day: string; month: string; year: string; full: string }
 
@@ -13,11 +13,11 @@ export function hijriDisc(lang: string, at: Date, timeZone?: string, offsetDays 
   if (offsetDays) at = new Date(at.getTime() + offsetDays * 86_400_000)
   const tag = numberLocale(lang, { ca: 'islamic-umalqura' })
   const opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'long', year: 'numeric', ...(timeZone ? { timeZone } : {}) }
-  const p = new Intl.DateTimeFormat(tag, opts).formatToParts(at)
+  const p = namedHijriParts(new Intl.DateTimeFormat(tag, opts), at, opts.month)
   const v = (t: string) => p.find((x) => x.type === t)?.value ?? ''
   // The era «هـ» as on the board, in Arabic; other languages write it as a word (ہجری, AH…) that does not fit the
   // disc, so there the disc shows the year alone and the card's label carries the full date with its era.
   const era = v('era')
   const year = era && lang === 'ar' ? `${v('year')}${era.trim()}` : v('year')
-  return { day: v('day'), month: v('month'), year, full: new Intl.DateTimeFormat(tag, opts).format(at) }
+  return { day: v('day'), month: v('month'), year, full: p.map((x) => x.value).join('') }
 }

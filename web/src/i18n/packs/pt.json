@@ -3509,5 +3509,15 @@
   "homeLine": "Lembretes nas horas que escolher, para qualquer meta ou qualquer coisa",
   "summary": "{t}, {r}",
   "privacy": "Os lembretes são configurados apenas no seu celular, e nada sobre eles chega até nós."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Horários de oração do mês",
+  "prev": "Mês anterior",
+  "next": "Próximo mês",
+  "thisMonth": "Este mês",
+  "colDate": "Data",
+  "colHijri": "Hégira",
+  "share": "Partilhar os horários",
+  "shareTitle": "Horários de oração — {m}"
  }
 }

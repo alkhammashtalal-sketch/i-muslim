@@ -3402,5 +3402,15 @@
   "homeLine": "Tunatarwa a lokacin da ka zaɓa, don kowace manufa ko wani abu",
   "summary": "{t}, {r}",
   "privacy": "Ana saita tunatarwa a wayarka kaɗai, kuma babu wani abu game da su da ke isowa gare mu."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Lokutan sallah na wata",
+  "prev": "Watan da ya gabata",
+  "next": "Wata mai zuwa",
+  "thisMonth": "Wannan wata",
+  "colDate": "Kwanan wata",
+  "colHijri": "Hijira",
+  "share": "Raba jadawalin",
+  "shareTitle": "Lokutan sallah — {m}"
  }
 }

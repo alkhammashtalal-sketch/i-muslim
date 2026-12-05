@@ -3362,5 +3362,15 @@
   "homeLine": "Seçdiyiniz vaxtlarda xatırlatmalar, istənilən hədəf və ya hər şey üçün",
   "summary": "{t}, {r}",
   "privacy": "Xatırlatmalar yalnız telefonunuzda qurulur və onlar haqqında heç nə bizə çatmır."
+ },
+ "web/src/v2/daily/month/strings-month.ts#MONTH": {
+  "title": "Aylıq namaz vaxtları",
+  "prev": "Əvvəlki ay",
+  "next": "Növbəti ay",
+  "thisMonth": "Bu ay",
+  "colDate": "Tarix",
+  "colHijri": "Hicri",
+  "share": "Cədvəli paylaş",
+  "shareTitle": "Namaz vaxtları — {m}"
  }
 }
