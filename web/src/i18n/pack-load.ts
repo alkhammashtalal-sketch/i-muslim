@@ -13,8 +13,11 @@ const FILES = import.meta.glob<Pack>('./packs/*.json', { import: 'default' })
 /** Loads the language's pack once, and the Intl polyfill where it needs one; true when its strings are ready (or it
  *  needs none). */
 export async function loadPack(code: string): Promise<boolean> {
-  // Chinese and Japanese: the Hijri month's names with the pack (hijri-named.ts; CLDR has only its number there)
-  const [ok] = await Promise.all([loadStrings(code), ensureIntl(code), code === 'zh' || code === 'ja' ? import('./hijri-named').catch(() => undefined) : undefined])
+  // Chinese and Japanese: the Hijri month's names with the pack (hijri-named.ts; CLDR has only its number there), its own
+  // chunk read alongside, and awaited before the first screen as the strings are
+  const named = code === 'zh' || code === 'ja' ? import('./hijri-named').catch(() => undefined) : undefined
+  const [ok] = await Promise.all([loadStrings(code), ensureIntl(code)])
+  await named
   return ok
 }
 
