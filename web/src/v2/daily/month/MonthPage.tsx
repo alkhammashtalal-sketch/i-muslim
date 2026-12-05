@@ -67,14 +67,17 @@ export function MonthPage() {
 
   const t = (d: Date) => timeOf(d, lang, tz)
   const dateCell = (r: MonthRow) => gregorianText(civilNoon(r.day), lang, { weekday: 'short', day: 'numeric' }, 'UTC')
+  // the month named on its first row; Arabic by its full name (the engine's short Arabic name is «جما٢»)
   const hijriCell = (r: MonthRow, i: number) =>
-    !r.hijri ? '' : (hijriWritten(hijriAt(r, offset), lang, namesHijriMonth(rows!, i) ? { day: 'numeric', month: 'short' } : { day: 'numeric' }, 'UTC') ?? '')
+    !r.hijri ? '' : (hijriWritten(hijriAt(r, offset), lang, namesHijriMonth(rows!, i) ? { day: 'numeric', month: lang === 'ar' ? 'long' : 'short' } : { day: 'numeric' }, 'UTC') ?? '')
   const isToday = (r: MonthRow) => r.day.y === today.y && r.day.m === today.m && r.day.d === today.d
 
-  // Today's row in view once, when the month opens on it.
+  // Today's row in view once, when the month opens on it: by its date cell, the column that stays in place, so the
+  // table is not scrolled sideways (the row itself is wider than the phone, and scrolling to it moved the times under
+  // the date column).
   const todayRef = useRef<HTMLTableRowElement>(null)
   useEffect(() => {
-    if (shift === 0) todayRef.current?.scrollIntoView({ block: 'center', behavior: 'auto' })
+    if (shift === 0) todayRef.current?.querySelector('th')?.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'auto' })
   }, [!!rows])
 
   const [shareOpen, setShareOpen] = useState(false)
@@ -127,7 +130,7 @@ export function MonthPage() {
             {fill(M.shareTitle, { m: title })}
           </h2>
           <p className="dt-note">{placeLine}</p>
-          <div className="rm-scroll" tabIndex={0} role="region" aria-labelledby="mt-table-h">
+          <div className="rm-scroll mt-scroll" tabIndex={0} role="region" aria-labelledby="mt-table-h">
             <table className="rm-table mt-table" data-testid="month-table">
               <thead>
                 <tr>

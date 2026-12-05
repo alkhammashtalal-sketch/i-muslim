@@ -32,6 +32,12 @@
   display: block;
   margin: 6px auto 0;
 }
+/* The table scrolls inside the card's own padding: the Ramadan table's bleed to the card's edges (.rm-scroll) would let
+ * the scrolled times show in that gutter beside the date column that stays in place. */
+.rm-scroll.mt-scroll {
+  margin-inline: 0;
+  padding-inline: 0;
+}
 .mt-table .mt-stick {
   position: sticky;
   inset-inline-start: 0;
