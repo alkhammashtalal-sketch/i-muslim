@@ -10,7 +10,9 @@
 //     words is in the middle too, not only their union;
 //   - a frame whose words are one child box (a sound row's name beside its drawn ring): that box translated, the ring
 //     left where its flex row centres it;
-//   - an input's value: its padding, the value's line centred in the input's content box as the browser draws it.
+//   - an input's value: its padding, the value's line centred in the input's content box as the browser draws it (a time
+//     field's with its morning or evening mark);
+//   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
 import { canvas, inkBox, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
@@ -37,9 +39,21 @@ const moved = new WeakSet<HTMLElement | SVGElement>()
 const mid = (b: Box) => (b.top + b.bottom) / 2
 const midX = (b: Box) => (b.left + b.right) / 2
 
+/** What a time field shows: its value as the browser writes it, in the browser's language with its morning and evening
+ *  mark («10:00 ص», «10:00 AM»), in the Latin digits the field keeps. */
+function timeText(v: string): string {
+  const [h, m] = v.split(':').map(Number)
+  if (!(h >= 0) || !(m >= 0)) return v
+  try {
+    return new Intl.DateTimeFormat(`${navigator.language}-u-nu-latn`, { hour: 'numeric', minute: '2-digit' }).format(new Date(2000, 0, 1, h, m))
+  } catch {
+    return v
+  }
+}
+
 /** An input's value: its line in the middle of the content box (the browser centres a one-line field's text). */
 function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null {
-  const text = el.value || el.placeholder
+  const text = el.type === 'time' && el.value ? timeText(el.value) : el.value || el.placeholder
   if (!text) return null
   const cs = getComputedStyle(el)
   const r = el.getBoundingClientRect()
@@ -55,6 +69,34 @@ function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null
   const bottom = r.bottom - parseFloat(cs.borderBottomWidth) - parseFloat(cs.paddingBottom)
   const base = (top + bottom) / 2 - (fa + fd) / 2 + fa
   return { top: base - m.actualBoundingBoxAscent, bottom: base + m.actualBoundingBoxDescent, left: r.left, right: r.right }
+}
+
+/** The underline of a frame's own words (a text button's), drawn in their colour so part of their ink: under each line,
+ *  `text-underline-offset` below the baseline (the font's tenth where it is auto), its thickness at least a pixel. */
+function underlineBottom(frame: HTMLElement, g: CanvasRenderingContext2D): number | null {
+  const cs = getComputedStyle(frame)
+  if (!cs.textDecorationLine.includes('underline')) return null
+  const size = parseFloat(cs.fontSize) || 16
+  const off = parseFloat(cs.textUnderlineOffset)
+  const th = parseFloat(cs.textDecorationThickness)
+  g.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+  let bottom: number | null = null
+  for (const n of frame.childNodes) {
+    if (n.nodeType !== Node.TEXT_NODE || !n.textContent?.trim()) continue
+    const m = g.measureText(n.textContent.trim())
+    const fa = m.fontBoundingBoxAscent
+    const fd = m.fontBoundingBoxDescent
+    if (!(fa > 0)) continue
+    const range = document.createRange()
+    range.selectNodeContents(n)
+    for (const r of range.getClientRects()) {
+      if (r.width < 0.5 || r.height < 0.5) continue
+      const base = r.top + (r.height * fa) / (fa + fd)
+      const b = base + (Number.isFinite(off) ? off : size / 10) + Math.max(1, Number.isFinite(th) ? th : size / 16)
+      bottom = bottom === null ? b : Math.max(bottom, b)
+    }
+  }
+  return bottom
 }
 
 type Pads = [top: number, right: number, bottom: number, left: number]
@@ -94,6 +136,10 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
         if (b) words = union(words, b)
       }
     }
+  }
+  if (words) {
+    const u = underlineBottom(frame, g)
+    if (u !== null && u > words.bottom) words = { ...words, bottom: u }
   }
   if (!words && !icons.length) return null
   const fc = (f.top + f.bottom) / 2

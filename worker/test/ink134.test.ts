@@ -37,6 +37,15 @@ describe('ink134: the move', () => {
     }
     expect(padMove([4, 4, 4, 4], 0, 0)).toEqual([4, 4, 4, 4])
   })
+
+  it('measures what the gate sees: a text button’s underline, and a time field’s words with its morning or evening mark', () => {
+    // the first gate run on 46ad73280: the Latin text buttons 2 px low (the underline, under letters with no descender)
+    // and the time fields as before («10:00 ص» in the browser's Arabic: the ص under the line)
+    const src = read('web/src/v2/ink-nudge.ts')
+    expect(src).toContain("if (!cs.textDecorationLine.includes('underline')) return null")
+    expect(src).toContain("const text = el.type === 'time' && el.value ? timeText(el.value) : el.value || el.placeholder")
+    expect(src).toContain('`${navigator.language}-u-nu-latn`')
+  })
 })
 
 describe('ink134: what is watched', () => {
