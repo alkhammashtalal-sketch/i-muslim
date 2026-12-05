@@ -67,7 +67,8 @@ case "${1:-}" in
     sim io "$UDID" screenshot "$OUTFILE" >/dev/null 2>&1
     echo "$OUTFILE" ;;
   route)
-    C="$(sim get_app_container "$UDID" "$ID" app)"
+    # after a boot the app's folder is a placeholder for a moment, until the phone has the app in place again
+    for _ in $(seq 1 60); do C="$(sim get_app_container "$UDID" "$ID" app)"; case "$C" in *placeholder*) sleep 2 ;; *) break ;; esac; done
     node -e '
       const fs = require("fs"); const [f, route] = process.argv.slice(1)
       const c = JSON.parse(fs.readFileSync(f, "utf8")); c.server = c.server || {}
