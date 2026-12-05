@@ -4,7 +4,7 @@
 // of the 32 languages. Its requests to i-muslim-next are fetched from next by Playwright (read only); nothing is drawn:
 // each picture is the page as the browser paints it, scaled by nothing (430 px at 2x = 860 px wide), WebP 0.86.
 // The finger's places (BOX in app.js) are the real buttons' boxes read from the page.
-//   node site/scripts/tour-shots.mjs <web/dist> [lang,lang…] [--debug <dir>]
+//   node site/scripts/tour-shots.mjs <web/dist> [lang,lang…] [--only look,…] [--debug <dir>]
 // Playwright's Chrome runs: it takes a web slot (CLAUDE.md §12, skill heavy-locks).
 // Writes site/public/img/s/<lang>-{welcome,home,nav,muezzins,library,look,adhkar}.webp and the BOX and META lines of
 // site/public/app.js (entries of other screens kept).
@@ -116,10 +116,30 @@ async function stitch(parts, height) {
 
 const BOX = {}
 const META = {}
-const out = (lang, name, buf, h, top) => {
-  fs.writeFileSync(path.join(PUBLIC, 'img/s', `${lang}-${name}.webp`), buf)
-  META[`${lang}-${name}`] = { h, top }
+/** --only look[,…]: write those screens alone (their pictures and META entries), nothing else of the run. */
+const ONLY = args.includes('--only') ? args[args.indexOf('--only') + 1].split(',') : null
+const out = (lang, name, buf, h, top, more = {}) => {
   if (dbg) fs.mkdirSync(dbg, { recursive: true })
+  if (ONLY && !ONLY.includes(name)) return
+  fs.writeFileSync(path.join(PUBLIC, 'img/s', `${lang}-${name}.webp`), buf)
+  META[`${lang}-${name}`] = { h, top, ...more }
+}
+/** Waits until every look preview (.bd-thumb) on screen is drawn and every <img> on screen decoded, then returns the
+ *  boxes of `sel` on screen in CSS px of the picture ([x, y, w, h], y from the picture's top). Throws if not in time. */
+async function shown(page, sel, timeout) {
+  await page.waitForFunction(
+    () => {
+      const vh = innerHeight
+      const on = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < vh }
+      const thumbs = [...document.querySelectorAll('.bd-thumb')].filter(on)
+      const imgs = [...document.querySelectorAll('img')].filter(on)
+      return thumbs.every((t) => t.dataset.thumb === 'ready' && t.querySelector('.bd-thumb-in')?.childElementCount) && imgs.every((i) => i.complete && i.naturalWidth > 0)
+    },
+    null,
+    { timeout, polling: 200 },
+  )
+  await page.waitForTimeout(400) // the drawings' own fonts and pictures painted
+  return page.evaluate((sel) => [...document.querySelectorAll(sel)].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0 && r.bottom > 0 && r.top < innerHeight).map((r) => [r.x, r.y, r.width, Math.min(r.height, innerHeight - r.y)].map(Math.round)), sel)
 }
 const settle = (page, ms = 900) => page.evaluate(() => document.fonts.ready).then(() => page.waitForTimeout(ms))
 /** The page's own scroller (the app scrolls a <main>, not the document). */
@@ -245,15 +265,16 @@ async function oneLanguage(lang) {
   const lk = (await lookSec.count()) ? lookSec : lookTitle.first()
   if (await lk.count()) {
     await lk.evaluate((e) => e.scrollIntoView({ block: 'start' }))
-    await page.evaluate(() => {
-      const t = document.activeElement
-      void t
-    })
     await settle(page, 700)
+    // add281 (Talal 5 Dec 06:23): the looks' previews are drawn live, one at a time (builder/Thumbs.tsx), and a fixed
+    // wait took the picture with half of them still blank paper. Wait for every preview on screen to be drawn and
+    // every picture on screen to be decoded; the cards' boxes go with the picture, so the site's test can check them.
+    const cards = await shown(page, '.v2-look-pic', 45_000)
     const lpng = await page.screenshot({ animations: 'disabled', caret: 'hide' })
-    out(lang, 'look', await webp(lpng), VIEW_H, await topColour(lpng))
+    out(lang, 'look', await webp(lpng), VIEW_H, await topColour(lpng), { cards })
     if (dbg) fs.writeFileSync(path.join(dbg, `${lang}-look.png`), lpng)
   }
+  if (ONLY && ONLY.every((n) => n === 'look')) return void (await ctx.close())
   await page.keyboard.press('Escape')
   await page.waitForTimeout(500)
 
@@ -349,7 +370,7 @@ function writeApp() {
   const bi = at('var BOX = ')
   const mi = at('var META = ')
   const box = read(bi, 'var BOX = ')
-  for (const [l, b] of Object.entries(BOX)) box[l] = b // a language's boxes are all of its new home
+  if (!ONLY) for (const [l, b] of Object.entries(BOX)) box[l] = b // a language's boxes are all of its new home
   const meta = { ...read(mi, 'var META = '), ...META }
   lines[bi] = 'var BOX = ' + JSON.stringify(box) + ';'
   lines[mi] = 'var META = ' + JSON.stringify(meta) + ';'
