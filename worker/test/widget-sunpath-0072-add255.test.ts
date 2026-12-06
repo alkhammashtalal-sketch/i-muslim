@@ -114,7 +114,11 @@ describe('the widget «مسار الشمس» (§4)', () => {
   const src = read(`${W}/SunPathWidget.swift`) + read(`${W}/SunPathViews.swift`)
   it('is in the gallery: kind MuslimSunPath, in the 1.3.1 bundle, both its files in the widget target', () => {
     expect(src).toContain('static let kind = "MuslimSunPath"')
-    expect(read(`${W}/MoreWidgets.swift`)).toMatch(/LinksWidget\(\)\n\s+SunPathWidget\(\)/)
+    // after the 1.3.1 widgets in each bundle: on iOS 17+ with its looks (widget-manuscript, SunPathLook.swift), before it as it was
+    const bundles = read(`${W}/Widgets.swift`)
+    expect(bundles).toMatch(/MuslimMoreWidgets\(\)\.body\n\s+SunPathLookWidget\(\)/)
+    expect(bundles).toMatch(/MuslimMoreWidgets\(\)\.body\n\s+SunPathWidget\(\)/)
+    expect(read(`${W}/MoreWidgets.swift`)).not.toMatch(/^\s+SunPathWidget\(\)/m)
     const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
     const phases = [...pbx.matchAll(/\/\* Sources \*\/ = \{\s*isa = PBXSourcesBuildPhase;[\s\S]*?\);/g)].map((m) => m[0])
     const ext = phases.find((p) => p.includes('MoreWidgets.swift in Sources'))!

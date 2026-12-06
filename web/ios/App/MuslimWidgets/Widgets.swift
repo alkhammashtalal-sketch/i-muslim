@@ -55,6 +55,7 @@ struct MuslimWidgetsBundle17: WidgetBundle {
     var body: some Widget {
         MuslimHomeWidgets17().body
         MuslimMoreWidgets().body
+        SunPathLookWidget()                 // «مسار الشمس» with «المظهر» (widget-manuscript.md; SunPathLook.swift)
         TasbihSessionActivity()
         FastingCountdownActivity()
         PrayerCountdownActivity()
@@ -86,6 +87,7 @@ struct MuslimWidgetsBundle: WidgetBundle {
         MuslimHomeWidgets().body
         // A widget for every card of «يومك», «اليوم» with the weather, and the lock screen (add-on 0072-add246; MoreWidgets.swift).
         MuslimMoreWidgets().body
+        SunPathWidget()                     // «مسار الشمس» (add-on 0072-add255 §4; SunPathWidget.swift)
         // «جلسة تسبيح بعد الصلاة» (add-on 0072-add19 §3): ActivityKit's content API is iOS 16.2.
         if #available(iOS 16.2, *) {
             TasbihSessionActivity()
