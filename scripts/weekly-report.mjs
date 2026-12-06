@@ -13,6 +13,7 @@ import { apiTry } from '../relay/w1/0072-store/asc-write-1.3.1.mjs'
 
 const APP = '6822315551'
 const PKG = 'com.alkhammashtalal.imuslim'
+const VENDOR = '94605338' // App Store Connect vendor number (Talal 6 Dec 12:14: not a secret, kept in the script's settings)
 const ROOT = new URL('../', import.meta.url)
 const DAY = 86400000
 const now = new Date()
@@ -158,8 +159,40 @@ if (reqId) {
     }
   }
 }
-P('- التنزيلات من Sales and Trends تحتاج رقم المورّد (vendor number)، وهو غير مسجّل عندنا، فلم تُقرأ.')
-missing.push('Sales and Trends: رقم المورّد غير معروف لدينا (يُرى في App Store Connect ← Payments and Financial Reports). لم يُطلب.')
+{
+  // Sales and Trends (vendor number from Talal 6 Dec 12:14; not a secret). Daily SUMMARY reports; first downloads are the
+  // product types 1, 1F, 1T, F1 (Apple's Product Type Identifiers); 3* re-downloads and 7* updates are counted apart.
+  const day = (d) => d.toISOString().slice(0, 10)
+  const tally = { wk: { first: 0, re: 0, upd: 0, by: {} }, pv: { first: 0, re: 0, upd: 0, by: {} } }
+  let got = 0, err = null
+  for (let i = 1; i <= 14; i++) {
+    const d = new Date(now - i * DAY)
+    const r = await apiTry('GET', `/v1/salesReports?filter[frequency]=DAILY&filter[reportType]=SALES&filter[reportSubType]=SUMMARY&filter[vendorNumber]=${VENDOR}&filter[reportDate]=${day(d)}&filter[version]=1_1`, null, 'application/a-gzip')
+    if (r.status === 404) continue
+    if (!r.ok) { err = `${r.status} ${r.errors.join('; ')}`; continue }
+    got++
+    let buf = r.buf; try { buf = gunzipSync(buf) } catch {}
+    const lines = buf.toString('utf8').split(/\r?\n/).filter(Boolean)
+    const head = lines.shift().split('\t')
+    const t = i <= 7 ? tally.wk : tally.pv
+    for (const l of lines) {
+      const x = Object.fromEntries(l.split('\t').map((v, k) => [head[k], v]))
+      if (x['Apple Identifier'] !== APP) continue
+      const u = Number(x.Units) || 0, pt = x['Product Type Identifier'] || ''
+      if (['1', '1F', '1T', 'F1'].includes(pt)) { t.first += u; t.by[x['Country Code']] = (t.by[x['Country Code']] || 0) + u }
+      else if (pt.startsWith('3')) t.re += u
+      else if (pt.startsWith('7')) t.upd += u
+    }
+  }
+  if (!got) { P(`- التنزيلات (Sales and Trends): لا تقارير مقروءة${err ? ` (${err})` : ''}.`); missing.push(`Sales and Trends: ${err || 'لا تقارير'} (يحتاج مفتاحًا بدور Sales and Reports: relay/w1/0072-review-queue/weekly/analytics-key-steps.md)`) }
+  else {
+    const { wk, pv } = tally
+    P(`- التنزيلات الأولى (Sales and Trends، ${got} تقريرًا يوميًا): ${fmtN(wk.first)}${delta(wk.first, pv.first)} (قبله ${fmtN(pv.first)})؛ وإعادة التنزيل ${fmtN(wk.re)} (قبله ${fmtN(pv.re)})؛ والتحديثات ${fmtN(wk.upd)} (قبله ${fmtN(pv.upd)}).`)
+    const top = Object.entries(wk.by).sort((a, b) => b[1] - a[1]).slice(0, 5)
+    P(`  - الدول الخمس الأعلى هذا الأسبوع: ${top.map(([c, n]) => `${c} ${fmtN(n)}`).join('، ') || '—'}`)
+    P('  - تقرير أبل اليومي يتأخر يومًا تقريبًا، فآخر يوم قد لا يكون فيه.')
+  }
+}
 P()
 
 // ---------- Google Play ----------
@@ -198,9 +231,29 @@ else {
   }
   const rep = await googleToken('https://www.googleapis.com/auth/playdeveloperreporting')
   if (rep) {
-    const cr = await gget(rep, `https://playdeveloperreporting.googleapis.com/v1beta1/apps/${PKG}/crashRateMetricSet`)
-    if (!cr.ok) { P(`- التعطّلات (Play Developer Reporting): تعذّرت (${cr.status} ${cr.err}).`); missing.push(`بلاي التعطّلات: ${cr.status} ${cr.err}`) }
-    else P(`- التعطّلات: مجموعة المقاييس متاحة (آخر تحديث ${cr.json.freshnessInfo?.freshnesses?.[0]?.latestEndTime ? JSON.stringify(cr.json.freshnessInfo.freshnesses[0].latestEndTime) : '—'}). الاستعلام الأسبوعي يُضاف بعد أول بيانات.`)
+    const ymd = (d) => ({ year: d.getUTCFullYear(), month: d.getUTCMonth() + 1, day: d.getUTCDate() })
+    const meta = await gget(rep, `https://playdeveloperreporting.googleapis.com/v1beta1/apps/${PKG}/crashRateMetricSet`)
+    if (!meta.ok) { P(`- التعطّلات (Play Developer Reporting): تعذّرت (${meta.status} ${meta.err}).`); missing.push(`بلاي التعطّلات: ${meta.status} ${meta.err}`) }
+    else {
+      const fr = meta.json.freshnessInfo?.freshnesses?.find((f) => f.aggregationPeriod === 'DAILY')?.latestEndTime
+      const end = fr ? new Date(Date.UTC(fr.year, fr.month - 1, fr.day)) : new Date(now - DAY)
+      const start = new Date(end - 14 * DAY)
+      const q = async (set, metrics) => {
+        const r = await fetch(`https://playdeveloperreporting.googleapis.com/v1beta1/apps/${PKG}/${set}:query`, { method: 'POST', headers: { Authorization: `Bearer ${rep}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ timelineSpec: { aggregationPeriod: 'DAILY', startTime: { ...ymd(start), timeZone: { id: 'America/Los_Angeles' } }, endTime: { ...ymd(end), timeZone: { id: 'America/Los_Angeles' } } }, metrics, pageSize: 100 }) })
+        const j = await r.json().catch(() => ({}))
+        return r.ok ? { rows: j.rows || [] } : { err: `${r.status} ${j.error?.status || ''} ${j.error?.message || ''}`.trim() }
+      }
+      const val = (row, m) => Number(row.metrics?.find((x) => x.metric === m)?.decimalValue?.value ?? NaN)
+      const split = (rows) => { const mid = new Date(end - 7 * DAY); const d = (r) => new Date(Date.UTC(r.startTime.year, r.startTime.month - 1, r.startTime.day)); return [rows.filter((r) => d(r) >= mid), rows.filter((r) => d(r) < mid)] }
+      const crash = await q('crashRateMetricSet', ['crashRate', 'userPerceivedCrashRate', 'distinctUsers'])
+      const anr = await q('anrRateMetricSet', ['anrRate', 'distinctUsers'])
+      const avg = (rows, m) => { const v = rows.map((r) => val(r, m)).filter((x) => !Number.isNaN(x)); return v.length ? `${(100 * v.reduce((a, b) => a + b, 0) / v.length).toFixed(2)}%` : '—' }
+      const users = (rows) => { const v = rows.map((r) => val(r, 'distinctUsers')).filter((x) => !Number.isNaN(x)); return v.length ? fmtN(v.reduce((a, b) => a + b, 0)) : '—' }
+      if (crash.err) { P(`- التعطّلات: ${crash.err}`); missing.push(`بلاي التعطّلات: ${crash.err}`) }
+      else { const [w, p] = split(crash.rows); P(`- التعطّلات (حتى ${end.toISOString().slice(0, 10)}): نسبة التعطّل ${avg(w, 'crashRate')} (قبله ${avg(p, 'crashRate')})، والتي لاحظها المستخدم ${avg(w, 'userPerceivedCrashRate')}، ومستخدمون يوميًا مجموعهم ${users(w)} (قبله ${users(p)})${crash.rows.length ? '' : '؛ لا صفوف بعد (جوجل لا تعرض تحت حدّ أدنى من المستخدمين)'}.`) }
+      if (anr.err) P(`- عدم الاستجابة (ANR): ${anr.err}`)
+      else { const [w, p] = split(anr.rows); P(`- عدم الاستجابة (ANR): ${avg(w, 'anrRate')} (قبله ${avg(p, 'anrRate')})${anr.rows.length ? '' : '؛ لا صفوف بعد'}.`) }
+    }
   }
   P('- التنزيلات في بلاي لا تعطيها واجهة برمجية؛ تُقرأ من تقارير Play Console الشهرية في حاوية التخزين، ولا وصول لنا إليها.')
   missing.push('بلاي التنزيلات: لا واجهة برمجية لها (تقارير الحاوية في Play Console فقط).')
