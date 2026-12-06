@@ -55,6 +55,8 @@ body { width: var(--bw, 390px); font-family: var(--font-ui); color: var(--text);
 .rtt { display: block; font-size: 15.5px; font-weight: 500; line-height: 1.5; }
 .rts { display: block; font-size: 13px; color: var(--muted); line-height: 1.65; margin-top: 1px; }
 .rv { font-size: 15px; font-weight: 500; color: var(--muted); }
+.row > svg, .link > svg { width: 18px; height: 18px; flex: none; color: var(--muted); }
+.row > .rv { flex: none; white-space: nowrap; }
 .sub { padding: 8px 0 10px; }
 .sw { position: relative; width: 51px; height: 31px; flex: none; border-radius: 999px; background: var(--track); }
 .sw::after { content: ''; position: absolute; top: 2px; inset-inline-start: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); }
@@ -92,6 +94,8 @@ table.rm .strong { font-weight: 600; }
 .caption { position: relative; z-index: 2; margin: 0; padding: 12px 16px 16px; background: rgba(255, 252, 240, 0.92); color: #3d342a; font-size: 12px; line-height: 1.7; border-top: 2px dashed #d8c58a; }
 [data-t='night'] .caption { background: rgba(5, 12, 32, 0.9); color: #dfe6f5; border-top-color: #7d6a3a; }
 .caption b { font-weight: 700; }
+.caption bdi { white-space: nowrap; }
+.caption .paths { display: block; margin-top: 4px; text-align: left; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; white-space: nowrap; }
 .stamp { display: inline-block; margin: 0 0 6px; padding: 3px 12px; border-radius: 8px; border: 2px solid #b5523a; color: #b5523a; font-weight: 700; font-size: 13px; background: rgba(255, 255, 255, 0.85); }
 [data-t='night'] .stamp { background: rgba(10, 21, 48, 0.85); color: #f0a48f; border-color: #f0a48f; }
 .dim { position: absolute; inset: 0; background: var(--backdrop); z-index: 2; }
@@ -126,7 +130,7 @@ table.rm .strong { font-weight: 600; }
 [data-t='night'] .alarm { background: rgba(20, 34, 72, 0.72); }
 .alarm .t { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
 .alarm .t svg { width: 20px; height: 20px; color: var(--primary); }
-.alarm .n { font-size: 30px; font-weight: 600; margin: 6px 0 0; line-height: 1.3; }
+.alarm .n { font-size: 30px; font-weight: 600; margin: 6px 0 6px; line-height: 1.5; }
 .alarm .s { font-size: 15px; color: var(--muted); margin: 0 0 14px; }
 .alarm .acts { display: flex; gap: 10px; }
 .alarm .acts .btn { flex: 1; min-height: 54px; font-size: 17px; }
@@ -207,7 +211,7 @@ const t2 = (ar, en) => (AR ? ar : en)
 const IC = {
   back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flipx"><path d="m9 5 7 7-7 7"/></svg>',
   close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
-  chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flipx2"><path d="m15 5-7 7 7 7"/></svg>',
+  chev: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flipx2"><path d="m15 5-7 7 7 7"/></svg>',
   alarm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M4.5 4.5 7 2.5M19.5 4.5 17 2.5"/></svg>',
   check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
   mihrab: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 20.5h15"/><path d="M6 20.5V11c0-3.1 2.6-5.5 6-7.5 3.4 2 6 4.4 6 7.5v9.5"/><path d="M9.5 20.5v-7c0-1.7 1-3 2.5-4 1.5 1 2.5 2.3 2.5 4v7"/></svg>',
@@ -416,7 +420,7 @@ function yourDay(order, moved, title) {
 }
 BOARDS['goals-first-row'] = { light: 'morning', wide: true, html: () => `
 <div class="boardrow">${yourDay(['names', 'prayer', 'wudu', 'adhkar'], null, t2('قبل (البناء ٤١)', 'Before (build 41)'))}${yourDay(['names', 'prayer', 'wudu', 'goals'], 'goals', t2('بعد (المقترح أ)', 'After (proposal A)'))}</div>
-<p class="caption" style="width:780px"><span class="stamp">${t2('يحتاج اعتماد طلال', 'Needs Talal’s approval')}</span><br><b>${t2('«أهدافي» في الصف الأول من مربعات «يومك»', '«My goals» in the first row of the «Your day» tiles')}</b> · ${LIGHT}. ${t2('الصف الأول داخل الشاشة الأولى المقفلة (<bdi dir="ltr">web/e2e/v2-0072-first-screen-lock.spec.ts</bdi>). المقترح (أ): «أهدافي» رابعًا و«الأذكار» أول ما خلف «كل الاختصارات»؛ البديل (ب): «أهدافي» أولًا. لا تُحدَّث صور القفل إلا بسطر اعتماد في <bdi dir="ltr">first-screen-lock.json</bdi>. الإطار الأصفر حول «أهدافي» للمراجعة فقط.', 'The first row is inside the locked first screen. Proposal A: «My goals» fourth, «Adhkar» first behind «All shortcuts»; B: «My goals» first. The lock images change only with an approval line in first-screen-lock.json. The yellow ring around «My goals» is for review only.')}</p>
+<p class="caption" style="width:780px"><span class="stamp">${t2('يحتاج اعتماد طلال', 'Needs Talal’s approval')}</span><br><b>${t2('«أهدافي» في الصف الأول من مربعات «يومك»', '«My goals» in the first row of the «Your day» tiles')}</b> · ${LIGHT}. ${t2('الصف الأول داخل الشاشة الأولى المقفلة (ملف القفل أدناه). المقترح (أ): «أهدافي» رابعًا و«الأذكار» أول ما خلف «كل الاختصارات»؛ البديل (ب): «أهدافي» أولًا. لا تُحدَّث صور القفل إلا بسطر اعتماد في ملف الاعتماد أدناه. الإطار الأصفر حول «أهدافي» للمراجعة فقط.', 'The first row is inside the locked first screen (the lock files below). Proposal A: «My goals» fourth, «Adhkar» first behind «All shortcuts»; B: «My goals» first. The lock images change only with an approval line in the approval file below. The yellow ring around «My goals» is for review only.')}<br><span class="paths" dir="ltr">web/e2e/v2-0072-first-screen-lock.spec.ts<br>web/e2e/first-screen-lock.json</span></p>
 ` }
 
 BOARDS['rating'] = { light: 'morning', html: () => `
@@ -479,6 +483,40 @@ function stars() {
     }
     scr.querySelector('.stars').innerHTML = out.join('')
   }
+}
+// Latin runs (paths, product names) inside an Arabic caption keep their own direction (CLAUDE.md §8, bidi)
+if (AR) for (const cap of document.querySelectorAll('.caption')) {
+  const walk = document.createTreeWalker(cap, NodeFilter.SHOW_TEXT)
+  const nodes = []
+  for (let n = walk.nextNode(); n; n = walk.nextNode()) if (!n.parentElement.closest('bdi') && /[A-Za-z]/.test(n.data)) nodes.push(n)
+  for (const n of nodes) {
+    const span = document.createElement('span')
+    span.innerHTML = n.data.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/[A-Za-z][A-Za-z0-9._\/\- ]*[A-Za-z0-9]/g, (m) => `<bdi dir="ltr">${m}</bdi>`)
+    n.replaceWith(...span.childNodes)
+  }
+}
+// No two texts touch (CLAUDE.md §8): every line box of each text, and each drawing, against every other in the same
+// row or card; a pair that intersects by more than half a pixel each way is reported.
+window.__overlaps = () => {
+  const out = []
+  const scopes = document.querySelectorAll('.row, .sub, .goal, .link, .count, .sheethead, .head, .ydhead, .tile, .alarm, .wsmall, .wmed, .acc-rect, .wc-rect')
+  for (const sc of scopes) {
+    const boxes = []
+    const walk = document.createTreeWalker(sc, NodeFilter.SHOW_TEXT)
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      if (!n.data.trim() || n.parentElement.closest('.newtag')) continue
+      const r = document.createRange(); r.selectNodeContents(n)
+      for (const b of r.getClientRects()) if (b.width > 0.5 && b.height > 0.5) boxes.push({ b, who: n.data.trim().slice(0, 24), node: n })
+    }
+    for (const svg of sc.querySelectorAll(':scope > svg, :scope > span > svg')) { const b = svg.getBoundingClientRect(); boxes.push({ b, who: 'svg', node: svg }) }
+    for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) {
+      const a = boxes[i], c = boxes[j]
+      if (a.node === c.node) continue
+      const w = Math.min(a.b.right, c.b.right) - Math.max(a.b.left, c.b.left), h = Math.min(a.b.bottom, c.b.bottom) - Math.max(a.b.top, c.b.top)
+      if (w > 0.5 && h > 0.5) out.push({ a: a.who, b: c.who, w: +w.toFixed(1), h: +h.toFixed(1) })
+    }
+  }
+  return out
 }
 window.__ready = (async () => {
   await document.fonts.ready

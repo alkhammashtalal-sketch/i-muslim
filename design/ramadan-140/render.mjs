@@ -97,11 +97,12 @@ try {
           const pass = (dv <= 1.5 || dv <= 0.04 * f.h) && (dh <= 1.5 || dh <= 0.04 * f.w)
           return { label: f.label, w: +f.w.toFixed(1), h: +f.h.toFixed(1), top: +top.toFixed(2), bottom: +bottom.toFixed(2), left: +left.toFixed(2), right: +right.toFixed(2), moved: { dx: +moves[i].dx.toFixed(2), dy: +moves[i].dy.toFixed(2) }, pass }
         })
+        const overlaps = await page.evaluate(() => window.__overlaps())
         const name = `${b}-${lang}-${t}.png`
         await page.screenshot({ path: join(OUT, name), fullPage: true })
         const failed = rows.filter((r) => !r.pass)
-        report.push({ board: name, frames: rows.length, failed: failed.length, rows })
-        console.log(`${name}: ${rows.length} frames, ${failed.length} off-centre`)
+        report.push({ board: name, frames: rows.length, failed: failed.length, overlaps, rows })
+        console.log(`${name}: ${rows.length} frames, ${failed.length} off-centre, ${overlaps.length} overlapping texts${overlaps.length ? ' ' + JSON.stringify(overlaps.slice(0, 3)) : ''}`)
         await page.close()
       }
 
@@ -124,4 +125,6 @@ try {
   await browser.close()
 }
 const bad = report.reduce((n, r) => n + r.failed, 0)
-console.log(`boards: ${report.length}, frames off-centre after the ink move: ${bad}`)
+const touching = report.reduce((n, r) => n + r.overlaps.length, 0)
+console.log(`boards: ${report.length}, frames off-centre after the ink move: ${bad}, overlapping texts: ${touching}`)
+if (bad || touching) process.exitCode = 1
