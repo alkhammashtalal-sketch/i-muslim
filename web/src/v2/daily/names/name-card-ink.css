@@ -39,3 +39,9 @@
   padding-top: var(--ink-room-top, 0px);
   padding-bottom: var(--ink-room-bottom, 0px);
 }
+
+/* A name of two words, a line each in the shamsa's disc («المقدم المؤخر»: the hamza of ؤ under the tail of م): the
+ * lower line kept clear of the ink of the upper (ink-room.ts LINE_GAP; it sets --ink-gap only where they come closer). */
+.nc .nc-name-line + .nc-name-line {
+  margin-top: var(--ink-gap, 0px);
+}

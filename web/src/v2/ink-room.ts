@@ -8,7 +8,7 @@
 // rect by the half-leading. What the ink rises above the first line box, or falls below the last, is given to the text
 // as two custom properties its padding reads (`--ink-room-top`, `--ink-room-bottom`, px; 0 for a text whose ink stays
 // inside), so the design's spacing is kept between the title and the verse's letters. The words are never touched.
-import { canvas, linesOf, shown } from './ink-centre'
+import { canvas, inkBox, linesOf, shown } from './ink-centre'
 
 export type Room = { top: number; bottom: number }
 
@@ -58,22 +58,51 @@ export const roomPx = (v: number, dpr = 1) => {
   return v > 0.01 ? Math.ceil(v / step - 1e-6) * step : 0
 }
 
-/** Gives each text matched in `root` the room its ink needs (its padding reads the two properties), now, when the
- *  fonts come, when the words change and when the size changes. Returns the clean-up. */
-export function watchInkRoom(root: HTMLElement, selector: string): () => void {
+/** The paper kept between two stacked lines' ink, px, by the letters' outlines: the 2 px of clear paper that
+ *  e2e/names-ink-gap-140.spec.ts reads from the screen, and a pixel for the anti-aliased edges of the two inks (the
+ *  screen draws each outline's edge a part of a pixel past it, where the line falls between pixels). */
+export const LINE_GAP = 3
+
+/** The margin a line needs over the one above it for `min` px between their ink: `now` (its margin as it stands) and
+ *  `gap` (the paper between the two inks with it), never under 0. */
+export const gapMargin = (now: number, gap: number, min = LINE_GAP) => Math.max(0, now + min - gap)
+
+/** Gives each text matched by `selector` in `root` the room its ink needs (its padding reads the two properties), and
+ *  each line matched by `lines` (a name of two words in its disc, a line each) LINE_GAP px of paper under the
+ *  ink of the line before it (`--ink-gap`, read by its margin-top; 0 when they are apart), now, when the fonts come,
+ *  when the words change and when the size changes. Returns the clean-up. */
+export function watchInkRoom(root: HTMLElement, selector: string, lines?: string): () => void {
   let raf = 0
+  // each measured text watched for its own size too: a name refitted to its disc, a verse at another Text Size
+  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => soon()) : null
+  // set only when it changes, so the watch settles
+  const put = (el: HTMLElement, name: string, v: string) => {
+    if (el.style.getPropertyValue(name) !== v) el.style.setProperty(name, v)
+  }
   const run = () => {
     raf = 0
     const dpr = window.devicePixelRatio || 1
     for (const el of root.querySelectorAll<HTMLElement>(selector)) {
+      ro?.observe(el)
       // measured against the line boxes, so the room already given changes nothing of it
       const r = inkRoom(el)
       if (!r) continue
-      el.style.setProperty('--ink-room-top', `${roomPx(r.top, dpr)}px`)
-      el.style.setProperty('--ink-room-bottom', `${roomPx(r.bottom, dpr)}px`)
+      put(el, '--ink-room-top', `${roomPx(r.top, dpr)}px`)
+      put(el, '--ink-room-bottom', `${roomPx(r.bottom, dpr)}px`)
     }
+    if (lines)
+      for (const el of root.querySelectorAll<HTMLElement>(lines)) {
+        ro?.observe(el)
+        const prev = el.previousElementSibling
+        if (!(prev instanceof HTMLElement) || !prev.matches(lines)) continue
+        const a = inkBox(prev)
+        const b = inkBox(el)
+        if (!a || !b) continue
+        const now = parseFloat(el.style.getPropertyValue('--ink-gap')) || 0
+        put(el, '--ink-gap', `${roomPx(gapMargin(now, b.top - a.bottom), dpr)}px`)
+      }
   }
-  const soon = () => {
+  function soon() {
     if (!raf) raf = requestAnimationFrame(run)
   }
   soon()
@@ -83,7 +112,6 @@ export function watchInkRoom(root: HTMLElement, selector: string): () => void {
   // the words (a page turned, a language, a text that comes late); not the attributes, which this sets itself
   const mo = new MutationObserver(soon)
   mo.observe(root, { childList: true, subtree: true, characterData: true })
-  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(soon) : null
   ro?.observe(root)
   return () => {
     alive = false

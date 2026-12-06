@@ -11,10 +11,12 @@ export const INK_FRAMES: Record<string, InkAxes> = { '.nc-head .nc-listen .hear-
 /** The verses and hadiths in Amiri, given room for the ink past their line boxes (ink-room.ts; item shahid140): on the
  *  name's page and on the open card's pages in «يومك». */
 export const ROOM_TEXTS = '.nd-ayah, .wc-ar'
+/** The name's two lines in the shamsa's disc («المقدم المؤخر»): kept apart by their ink (ink-room.ts LINE_GAP). */
+export const NAME_LINES = '.nc-name-line'
 
 /** On the card (`.nc`): its frames centred and its texts' room; on an open page of «يومك» (`.wc-page`): the room. */
 export function watchCardInk(root: HTMLElement): () => void {
-  const off = [watchInkRoom(root, ROOM_TEXTS)]
+  const off = [watchInkRoom(root, ROOM_TEXTS, NAME_LINES)]
   if (root.matches('.nc')) off.push(watchInk(root, INK_FRAMES))
   return () => off.forEach((f) => f())
 }

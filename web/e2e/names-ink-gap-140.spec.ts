@@ -118,6 +118,14 @@ for (const lang of LANGS) {
         await go(page, '/')
       }
       const head = page.locator('.yd-frame[data-card="name"] > .yd-kc[aria-expanded]')
+      // a name with nothing quoted (no ayah, hadith or dua: «المعطي», «المنان», «المانع») has no card on the home, by
+      // design (NameOfDay.tsx); its own page is measured below
+      if (!(entry.ayah || entry.hadith || entry.meaningAyah || entry.duas?.length)) {
+        await page.waitForTimeout(1500)
+        await expect(head).toHaveCount(0)
+        all.push({ where: `${lang} ${n} ${entry.name}: no card (nothing quoted)`, min: null })
+        continue
+      }
       await expect(head.locator('.sr-only')).toContainText(entry.name, { timeout: 20_000 })
       if ((await head.getAttribute('aria-expanded')) === 'false') await head.click()
       const body = page.getByTestId('wc-name-body')
