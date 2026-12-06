@@ -83,10 +83,11 @@ export function PaperLight({ light, rtl, sticky = false, ground = false }: { lig
   }, [])
   // The «هو الله» card's framed texts centred by their ink (name-card-ink.ts; CLAUDE.md §8, Talal 4 Dec 13:20): started
   // here, with this part every card draws and reads lazily, so none of it is read before the first screen (the size
-  // budget, worker/test/budget-0072-add160.test.ts); the card is this layer's parent.
+  // budget, worker/test/budget-0072-add160.test.ts); the card is this layer's parent. On an open page of «يومك» (the
+  // layer's parent `.wc-page`), its verses' room for their ink (item shahid140).
   useEffect(() => {
     const card = first.current?.parentElement
-    return card?.matches('.nc') ? watchCardInk(card) : undefined
+    return card?.matches('.nc, .wc-page') ? watchCardInk(card) : undefined
   }, [])
   const layers = pageLayers(light, k, rtl, ground)
   // one empty layer keeps the measure when the time has none (Dhuhr on the paper)

@@ -31,7 +31,7 @@ export function shown(el: Element): boolean {
 
 /** A text node's lines: each line's rect and its own words (a wrapped label: its first line's letters make the top, its
  *  last line's the bottom). */
-function linesOf(node: Text): { rect: DOMRect; words: string }[] {
+export function linesOf(node: Text): { rect: DOMRect; words: string }[] {
   const range = document.createRange()
   range.selectNodeContents(node)
   const rects = [...range.getClientRects()].filter((r) => r.width > 0.5 && r.height > 0.5)

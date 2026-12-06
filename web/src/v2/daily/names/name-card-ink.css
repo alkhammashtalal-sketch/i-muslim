@@ -29,3 +29,13 @@
   padding-top: calc(8px + var(--ink-y, 0px));
   padding-bottom: calc(8px - var(--ink-y, 0px));
 }
+
+/* The verses and hadiths in Amiri on the name's page and on the open card's pages in «يومك» (item shahid140, Talal 6 Dec
+ * 13:37): the ink that rises above the first line box (a waqf mark on a space, floated over the letters) or falls below
+ * the last, given back as padding (ink-room.ts sets the two properties, px; 0 when the ink stays inside), so the title
+ * above and the line under keep the design's spacing from the letters themselves. */
+.nc .nd-ayah,
+.wc-page .wc-ar {
+  padding-top: var(--ink-room-top, 0px);
+  padding-bottom: var(--ink-room-bottom, 0px);
+}
