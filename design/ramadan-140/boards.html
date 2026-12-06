@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramadan 1.4.0 boards</title>
+<!-- Static boards for the Ramadan 1448 release (1.4.0), relay/w1/0072-review-queue/r140/spec.md §11. Not app code:
+     the screens are drawn with the app's tokens (web/src/styles/tokens.css), the daily screens' card, row, chip and
+     button shapes (web/src/v2/daily/today.css, ramadan/ramadan.css), the night of «ضوء الوقت» (names/time-light.css)
+     and the paper light by day (names/paper-light.ts). Query: ?b=<board>&lang=ar|en&t=day|night&fs=<@fontsource URL>.
+     Rendered by render.mjs under a web lock; the ink check moves each framed label by its measured ink. -->
+<style>
+:root {
+  --bg: #f6f4ef; --card: #ffffff; --text: #1d1914; --muted: #696053; --faint: #a89e8c;
+  --primary: #1e3a6b; --on-primary: #ffffff; --azure: #1e3a6b; --gold-dark: #795d24; --gold: #c9a24a;
+  --border: #ebe5d9; --hairline: rgba(40, 30, 15, 0.05); --sh1: rgba(40, 30, 15, 0.04); --sh2: rgba(40, 30, 15, 0.07);
+  --track: #ebe6db; --green: #2f6b57; --green-bg: rgba(47, 107, 87, 0.09);
+  --tint-gold: rgba(250, 226, 168, 0.95); --tint-blue: rgba(210, 224, 247, 0.95); --soft-box: #faf7f0;
+  --backdrop: rgb(29 25 20 / 0.45); --sheet: #ffffff; --chip-on-text: #1e3a6b;
+  --font-ui: 'IBM Plex Sans Arabic', system-ui, sans-serif; --font-text: 'Amiri', 'IBM Plex Sans Arabic', serif;
+}
+[data-t='night'] {
+  --bg: #0f1f45; --card: rgba(6, 16, 46, 0.62); --text: #f3ead6; --muted: #c9cfe0; --faint: #9aa3bd;
+  --primary: #e2c27c; --on-primary: #0f1f45; --azure: #bcd0f7; --gold-dark: #e2c27c; --gold: #e2c27c;
+  --border: rgba(226, 194, 124, 0.38); --hairline: rgba(226, 194, 124, 0.38); --sh1: rgba(0, 0, 0, 0.18); --sh2: rgba(0, 0, 0, 0.22);
+  --track: rgba(201, 207, 224, 0.28); --green: #9fd8c2; --green-bg: rgba(159, 216, 194, 0.14);
+  --tint-gold: rgba(226, 194, 124, 0.22); --tint-blue: rgba(188, 208, 247, 0.16); --soft-box: rgba(6, 16, 46, 0.5);
+  --backdrop: rgb(2 8 24 / 0.55); --sheet: #12244f; --chip-on-text: #f3ead6;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { width: var(--bw, 390px); font-family: var(--font-ui); color: var(--text); background: #e9e4d8; -webkit-font-smoothing: antialiased; }
+[data-t='night'] body { background: #0a1530; }
+.boardrow { display: flex; gap: 0; }
+.screen { position: relative; width: 390px; overflow: hidden; background: var(--bg); isolation: isolate; }
+[data-t='night'] .screen { background: #0f1f45 var(--lapis) center / cover no-repeat; }
+.layers, .stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.layers > i { position: absolute; inset: 0; }
+.stars > i { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #f6e7bf; box-shadow: 0 0 4px rgba(246, 231, 191, 0.8); }
+.content { position: relative; z-index: 1; }
+.head { display: flex; align-items: center; gap: 10px; padding: 12px 16px 8px; min-height: 62px; }
+.head h1 { margin: 0; flex: 1; font-size: 23px; font-weight: 500; line-height: 1.2; }
+.icbtn { width: 44px; height: 44px; flex: none; border-radius: 50%; border: 1px solid var(--border); background: var(--card); color: var(--text); display: flex; align-items: center; justify-content: center; }
+.icbtn svg { width: 20px; height: 20px; }
+[dir='ltr'] .flipx { transform: scaleX(-1); }
+.main { padding: 2px 16px 24px; display: flex; flex-direction: column; gap: 14px; }
+.card { background: var(--card); border-radius: 22px; border: 1px solid var(--hairline); box-shadow: 0 1px 2px var(--sh1), 0 12px 32px var(--sh2); }
+.pad { padding: 14px 16px; }
+.card h2, .h2 { margin: 0 0 4px; font-size: 14.5px; font-weight: 600; color: var(--gold-dark); line-height: 1.5; }
+.sect { margin: 6px 4px -4px; font-size: 14.5px; font-weight: 600; color: var(--gold-dark); }
+.list { padding: 4px 16px; }
+.row { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 0; }
+.row + .row, .row + .sub, .sub + .row { border-top: 1px solid var(--border); }
+.rt { flex: 1; min-width: 0; }
+.rtt { display: block; font-size: 15.5px; font-weight: 500; line-height: 1.5; }
+.rts { display: block; font-size: 13px; color: var(--muted); line-height: 1.65; margin-top: 1px; }
+.rv { font-size: 15px; font-weight: 500; color: var(--muted); }
+.sub { padding: 8px 0 10px; }
+.sw { position: relative; width: 51px; height: 31px; flex: none; border-radius: 999px; background: var(--track); }
+.sw::after { content: ''; position: absolute; top: 2px; inset-inline-start: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); }
+.sw.on { background: var(--primary); }
+.sw.on::after { inset-inline-start: 22px; }
+[data-t='night'] .sw.on::after { background: #0f1f45; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+.chip { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); font-size: 14.5px; font-weight: 500; color: var(--text); }
+.chip.on { background: var(--tint-blue); border: 1.5px solid var(--primary); color: var(--chip-on-text); font-weight: 600; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 15.5px; font-weight: 500; }
+.btn.primary { border: 0; background: var(--primary); color: var(--on-primary); font-weight: 600; }
+.btn.wide { width: 100%; min-height: 50px; }
+.note { margin: 4px 0; font-size: 13.5px; line-height: 1.7; color: var(--muted); }
+.big { margin: 2px 0 6px; font-size: 22px; font-weight: 600; line-height: 1.4; }
+.count { display: flex; flex-direction: column; gap: 2px; margin: 8px 0; padding: 10px 12px; border-radius: 16px; background: var(--tint-blue); }
+.count .left { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); font-size: 13px; }
+.quote { margin: 8px 0 6px; padding: 14px 16px; border-radius: 18px; background: var(--soft-box); border-inline-start: 3px solid var(--gold); font-family: var(--font-text); font-size: 21px; line-height: 2.05; text-align: center; }
+.meaning { margin: 4px 2px 8px; font-size: 14.5px; line-height: 1.75; }
+.badges { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.badge { display: inline-flex; align-items: center; justify-content: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: var(--green-bg); color: var(--green); font-size: 13px; font-weight: 600; }
+.src { font-size: 13px; color: var(--muted); line-height: 1.6; }
+.link { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 16px; }
+.link b { flex: 1; font-weight: 600; font-size: 15.5px; }
+.link svg { width: 18px; height: 18px; color: var(--muted); }
+table.rm { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; font-variant-numeric: tabular-nums; }
+table.rm th, table.rm td { padding: 7px 4px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--border); }
+table.rm thead th { font-size: 12px; font-weight: 600; color: var(--gold-dark); vertical-align: bottom; line-height: 1.4; }
+table.rm .subh { display: block; font-weight: 400; color: var(--muted); font-size: 11px; }
+table.rm tr.today > * { background: rgba(250, 226, 168, 0.45); }
+[data-t='night'] table.rm tr.today > * { background: rgba(226, 194, 124, 0.2); }
+table.rm .strong { font-weight: 600; }
+.newtag { position: absolute; inset-inline-end: 10px; top: -9px; z-index: 3; padding: 1px 8px; border-radius: 999px; background: #f5d547; color: #3b2f00; font-size: 11px; font-weight: 700; line-height: 18px; }
+.rel { position: relative; }
+.caption { position: relative; z-index: 2; margin: 0; padding: 12px 16px 16px; background: rgba(255, 252, 240, 0.92); color: #3d342a; font-size: 12px; line-height: 1.7; border-top: 2px dashed #d8c58a; }
+[data-t='night'] .caption { background: rgba(5, 12, 32, 0.9); color: #dfe6f5; border-top-color: #7d6a3a; }
+.caption b { font-weight: 700; }
+.stamp { display: inline-block; margin: 0 0 6px; padding: 3px 12px; border-radius: 8px; border: 2px solid #b5523a; color: #b5523a; font-weight: 700; font-size: 13px; background: rgba(255, 255, 255, 0.85); }
+[data-t='night'] .stamp { background: rgba(10, 21, 48, 0.85); color: #f0a48f; border-color: #f0a48f; }
+.dim { position: absolute; inset: 0; background: var(--backdrop); z-index: 2; }
+.sheetwrap { position: relative; z-index: 3; margin-top: -24px; }
+.sheet { background: var(--sheet); border-radius: 26px 26px 0 0; padding: 8px 16px 22px; box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.18); }
+[data-t='night'] .sheet { border-top: 1px solid var(--border); }
+.grab { width: 40px; height: 5px; border-radius: 3px; background: var(--track); margin: 4px auto 10px; }
+.sheet h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; text-align: center; }
+.sheethead { display: flex; align-items: center; gap: 8px; }
+.sheethead h3 { flex: 1; }
+/* the tiles of «يومك» (shortcuts.css, yourday.css .yd-kgrid, the ringed medallions of the locked first screen) */
+.kgrid { padding: 12px 12px 6px; border: 1px solid var(--border); border-radius: 22px; background: var(--card); box-shadow: 0 1px 2px var(--sh1), 0 10px 26px var(--sh2); }
+.ydhead { display: flex; align-items: center; justify-content: space-between; margin: 0 4px 10px; }
+.ydhead h2 { margin: 0; font-family: var(--font-text); font-size: 28px; font-weight: 700; color: var(--primary); }
+[data-t='night'] .ydhead h2 { color: var(--text); }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.tile { display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 108px; }
+.medal { position: relative; width: 76px; height: 76px; border-radius: 50%; background: radial-gradient(circle, #1b2d57 0 60%, #13234a 61% 100%); box-shadow: inset 0 0 0 2px #c9a04e, 0 2px 6px rgba(0, 0, 0, 0.18); }
+.medal::before { content: ''; position: absolute; inset: 4px; border-radius: 50%; background: repeating-conic-gradient(from 0deg, #c9a04e 0deg 1.6deg, transparent 1.6deg 11.25deg); -webkit-mask: radial-gradient(circle, transparent 0 27px, #000 28px 33px, transparent 34px); mask: radial-gradient(circle, transparent 0 27px, #000 28px 33px, transparent 34px); }
+.disc { position: absolute; inset: 14px; border-radius: 50%; background: #f3ead6; box-shadow: inset 0 0 0 1.5px #c9a04e; color: #1e3a6b; display: flex; align-items: center; justify-content: center; }
+.disc svg { width: 24px; height: 24px; }
+.disc .allah { font-family: var(--font-text); font-size: 25px; font-weight: 700; line-height: 1; }
+.tile .lab { font-size: 13.5px; font-weight: 500; text-align: center; line-height: 1.35; }
+.tile.moved .medal { box-shadow: inset 0 0 0 2px #c9a04e, 0 0 0 3px #f5d547, 0 2px 6px rgba(0, 0, 0, 0.18); }
+.alltiles { display: block; min-height: 44px; margin: 4px auto 0; padding: 0 16px; text-align: center; color: var(--primary); font-size: 14px; font-weight: 600; line-height: 44px; }
+.paneltitle { margin: 0; padding: 10px 16px 0; font-size: 15px; font-weight: 700; color: var(--gold-dark); }
+/* lock screen, widgets, watch */
+.lock { position: relative; padding: 18px 16px 24px; text-align: center; }
+.lock .date { font-size: 17px; font-weight: 500; opacity: 0.9; }
+.lock .clock { font-size: 82px; font-weight: 600; line-height: 1.05; margin: 0 0 18px; letter-spacing: -1px; }
+.alarm { margin: 10px 0 0; padding: 16px; border-radius: 28px; background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(12px); text-align: start; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.12); }
+[data-t='night'] .alarm { background: rgba(20, 34, 72, 0.72); }
+.alarm .t { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+.alarm .t svg { width: 20px; height: 20px; color: var(--primary); }
+.alarm .n { font-size: 30px; font-weight: 600; margin: 6px 0 0; line-height: 1.3; }
+.alarm .s { font-size: 15px; color: var(--muted); margin: 0 0 14px; }
+.alarm .acts { display: flex; gap: 10px; }
+.alarm .acts .btn { flex: 1; min-height: 54px; font-size: 17px; }
+.sysnote { margin: 10px 4px 0; font-size: 11.5px; color: var(--muted); }
+.wgrid { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; padding: 6px 0; }
+.wsmall { width: 158px; height: 158px; border-radius: 22px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14); }
+.wmed { width: 338px; height: 158px; border-radius: 22px; padding: 14px 16px; display: flex; gap: 14px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14); }
+.wpaper { background: #f1e6cc; color: #1b3466; }
+.wpaper .wt { color: #94712c; }
+.wsky { background: radial-gradient(circle at 80% 10%, #1d4a95, #163a7c 45%, #13306b); color: #f3ead6; }
+.wsky .wt { color: #e2c27c; }
+.wt { font-size: 13px; font-weight: 600; }
+.wcount { font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; direction: ltr; }
+.wsub { font-size: 13px; opacity: 0.9; }
+.wdays { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 6px; border-inline-start: 1px solid rgba(201, 160, 78, 0.5); padding-inline-start: 14px; font-size: 13px; }
+.wdays span { display: flex; justify-content: space-between; }
+.lockacc { display: flex; gap: 12px; justify-content: center; align-items: center; margin-top: 4px; }
+.acc-rect { width: 170px; height: 72px; border-radius: 16px; padding: 8px 12px; background: rgba(255, 255, 255, 0.22); color: #fff; display: flex; flex-direction: column; justify-content: center; }
+.acc-circ { width: 72px; height: 72px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 11px; }
+.acc-rect b, .acc-circ b { font-size: 20px; font-weight: 600; direction: ltr; }
+.lockbg { border-radius: 26px; padding: 14px 0 16px; background: linear-gradient(180deg, #2a4d8f, #13306b); }
+.watch { width: 198px; height: 242px; margin: 0 auto; border-radius: 52px; background: #000; border: 8px solid #2b2b2e; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); padding: 18px 14px; color: #f3ead6; display: flex; flex-direction: column; gap: 10px; }
+.wc-rect { border-radius: 14px; background: #1a2e55; padding: 8px 10px; }
+.wc-rect .k { font-size: 11px; color: #e2c27c; font-weight: 600; }
+.wc-rect .v { font-size: 22px; font-weight: 600; color: #f1d391; direction: ltr; text-align: start; }
+.wc-rect .w { font-size: 11px; color: #dfe6f5; }
+.wc-row { display: flex; justify-content: space-between; align-items: center; }
+.wc-circ { width: 54px; height: 54px; border-radius: 50%; background: #1a2e55; box-shadow: inset 0 0 0 3px #e2c27c; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 9.5px; color: #e2c27c; }
+.wc-circ b { font-size: 13px; color: #f1d391; direction: ltr; }
+.wtime { font-size: 30px; font-weight: 600; text-align: center; direction: ltr; }
+.piece { margin: 4px 0 2px; font-size: 12.5px; font-weight: 600; color: var(--gold-dark); text-align: center; }
+/* the system's rating sheet (drawn for the board only; its words are Apple's) */
+.rate { position: relative; z-index: 3; width: 290px; margin: -380px auto 0; border-radius: 16px; background: rgba(245, 245, 247, 0.96); color: #111; text-align: center; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3); overflow: hidden; }
+[data-t='night'] .rate { background: rgba(44, 44, 48, 0.97); color: #f2f2f2; }
+.rate img { width: 60px; height: 60px; border-radius: 14px; margin: 18px auto 6px; display: block; }
+.rate .q { font-size: 17px; font-weight: 600; margin: 0 14px 2px; }
+.rate .d { font-size: 13px; margin: 0 14px 10px; opacity: 0.85; }
+.rate .stars5 { font-size: 26px; letter-spacing: 6px; color: #0a84ff; padding: 6px 0 12px; border-bottom: 1px solid rgba(127, 127, 127, 0.3); direction: ltr; }
+.rate .nn { padding: 12px; font-size: 17px; color: #0a84ff; }
+.goal { display: flex; align-items: center; gap: 12px; padding: 12px 0; }
+.goal + .goal { border-top: 1px solid var(--border); }
+.tick { width: 30px; height: 30px; flex: none; border-radius: 50%; border: 2px solid var(--primary); display: flex; align-items: center; justify-content: center; color: var(--on-primary); }
+.tick.on { background: var(--primary); }
+.tick svg { width: 18px; height: 18px; }
+.bar { height: 6px; border-radius: 3px; background: var(--track); margin-top: 6px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--gold); }
+/* the ink measure: only the letters and the drawings, black on white, for the pixels of each framed label */
+html.measure * { background: transparent !important; box-shadow: none !important; border-color: transparent !important; text-shadow: none !important; color: #000 !important; outline: none !important; backdrop-filter: none !important; }
+html.measure body, html.measure .screen { background: #fff !important; }
+html.measure .stars, html.measure .layers, html.measure img, html.measure .newtag, html.measure .sw, html.measure .medal::before, html.measure .bar { visibility: hidden !important; }
+html.measure .medal::before { display: none !important; }
+html.measure .chip.on { border-color: transparent !important; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const Q = new URLSearchParams(location.search)
+const B = Q.get('b') || 'suhoor-settings'
+const L = Q.get('lang') === 'en' ? 'en' : 'ar'
+const T = Q.get('t') === 'night' ? 'night' : 'day'
+const FS = Q.get('fs') || '../../web/node_modules/@fontsource'
+const ART = Q.get('art') || '../../web/public/art'
+const AR = L === 'ar'
+document.documentElement.lang = L
+document.documentElement.dir = AR ? 'rtl' : 'ltr'
+document.documentElement.dataset.t = T
+document.documentElement.style.setProperty('--lapis', `url('${ART}/sky-lapis.png')`)
+for (const w of [400, 500, 600, 700]) addCss(`${FS}/ibm-plex-sans-arabic/${w}.css`)
+for (const w of [400, 700]) addCss(`${FS}/amiri/${w}.css`)
+function addCss(href) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; document.head.appendChild(l) }
+
+// digits and times as the app writes them (Arabic-Indic digits in Arabic)
+const D = (s) => (AR ? String(s).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]) : String(s))
+const tm = (h, m) => (AR ? D(`${h > 12 ? h - 12 : h}:${String(m).padStart(2, '0')}`) + (h >= 12 ? ' م' : ' ص') : `${h > 12 ? h - 12 : h}:${String(m).padStart(2, '0')} ${h >= 12 ? 'PM' : 'AM'}`)
+const t2 = (ar, en) => (AR ? ar : en)
+
+const IC = {
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flipx"><path d="m9 5 7 7-7 7"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  chev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flipx2"><path d="m15 5-7 7 7 7"/></svg>',
+  alarm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M4.5 4.5 7 2.5M19.5 4.5 17 2.5"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+  mihrab: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 20.5h15"/><path d="M6 20.5V11c0-3.1 2.6-5.5 6-7.5 3.4 2 6 4.4 6 7.5v9.5"/><path d="M9.5 20.5v-7c0-1.7 1-3 2.5-4 1.5 1 2.5 2.3 2.5 4v7"/></svg>',
+  drop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8c-3.1 4-5.6 7-5.6 10.1a5.6 5.6 0 0 0 11.2 0c0-3.1-2.5-6.1-5.6-10.1Z"/><path d="M9.4 14.4a2.7 2.7 0 0 0 2.4 2.6"/></svg>',
+  hands: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 20v-3.2L4.6 13a1.6 1.6 0 0 1 2.5-2l2.4 2.9V7.5a1.3 1.3 0 0 1 2.5 0v6"/><path d="M16.5 20v-3.2l2.9-3.8a1.6 1.6 0 0 0-2.5-2l-2.4 2.9V7.5a1.3 1.3 0 0 0-2.5 0"/></svg>',
+  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>',
+}
+const ink = (html) => `<span class="ink">${html}</span>`
+const sw = (on) => `<span class="sw${on ? ' on' : ''}" aria-hidden="true"></span>`
+const chip = (label, on) => `<span class="chip" data-ink${on ? ' data-on' : ''}>${ink(label)}</span>`.replace('class="chip"', `class="chip${on ? ' on' : ''}"`)
+const btn = (label, cls = '') => `<span class="btn ${cls}" data-ink>${ink(label)}</span>`
+const icbtn = (svg) => `<span class="icbtn" data-ink>${ink(svg)}</span>`
+const head = (title, close) => `<div class="head">${close ? '' : icbtn(IC.back)}<h1>${title}</h1>${close ? icbtn(IC.close) : ''}</div>`
+const NEW = t2('جديد', 'New')
+const newtag = `<span class="newtag">${NEW}</span>`
+const caption = (html) => `<p class="caption">${html}</p>`
+const REVIEW = t2('الشارات الصفراء «جديد» للمراجعة فقط، ولا تظهر في التطبيق.', 'The yellow «New» tags are for review only and do not appear in the app.')
+const LIGHT = T === 'day' ? t2('نهارًا: ورق بضوء الوقت', 'Day: paper in the time’s light') : t2('ليلًا: سماء ونجوم ونص بلون الورق', 'Night: sky, stars, text in the paper’s colour')
+
+// ——— the boards ———
+const BOARDS = {}
+
+BOARDS['suhoor-settings'] = { light: 'morning', html: () => `
+${head(t2('الإعدادات', 'Settings'), true)}
+<div class="main">
+  <p class="sect">${t2('المنبّه', 'Alarm')}</p>
+  <section class="card list">
+    <div class="row"><span class="rt"><span class="rtt">${t2('منبّه الفجر', 'Fajr alarm')}</span><span class="rts">${t2('يرنّ وقت الفجر كل يوم، ولو كان الجوال صامتًا أو في وضع التركيز.', 'Rings at Fajr time every day, even when the phone is silent or in a Focus.')}</span></span>${sw(true)}</div>
+    <div class="row rel">${newtag}<span class="rt"><span class="rtt">${t2('منبّه السحور', 'Suhoor alarm')}</span><span class="rts">${t2('يرنّ قبل أذان الفجر بالوقت الذي تختاره، في أيام رمضان، ولو كان الجوال صامتًا أو في وضع التركيز.', 'Rings before the Fajr adhan by the time you choose, on the days of Ramadan, even when the phone is silent or in a Focus.')}</span></span>${sw(true)}</div>
+    <div class="sub">
+      <span class="rtt">${t2('قبل أذان الفجر بـ', 'Before the Fajr adhan')}</span>
+      <div class="chips">${chip(t2('١٥ دقيقة', '15 min'))}${chip(t2('٣٠ دقيقة', '30 min'))}${chip(t2('٤٥ دقيقة', '45 min'), true)}${chip(t2('ساعة', '1 hour'))}${chip(t2('ساعة ونصف', '1 hour 30 min'))}</div>
+      <p class="note">${t2(`يرنّ غدًا ${tm(4, 24)}، وأذان الفجر ${tm(5, 9)}.`, `Rings tomorrow at ${tm(4, 24)}; the Fajr adhan is at ${tm(5, 9)}.`)}</p>
+    </div>
+    <div class="row"><span class="rt"><span class="rtt">${t2('أيام رمضان', 'The days of Ramadan')}</span><span class="rts">${t2('بتقويم أم القرى وضبط التاريخ الهجري', 'By the Umm al-Qura calendar and the Hijri date adjustment')}</span></span><span class="rv">${IC.check.replace('<svg', '<svg width="22" height="22" style="color:var(--primary)"')}</span></div>
+    <div class="sub">
+      <span class="rtt">${t2('أيام صيام أخرى', 'Other fasting days')}</span>
+      <div class="row" style="border:0;min-height:44px;padding:4px 0"><span class="rt"><span class="rtt" style="font-size:15px;font-weight:400">${t2('الاثنين والخميس', 'Mondays and Thursdays')}</span></span>${sw(false)}</div>
+      <div class="row" style="min-height:44px;padding:4px 0"><span class="rt"><span class="rtt" style="font-size:15px;font-weight:400">${t2('الأيام البيض (١٣ و١٤ و١٥)', 'The White Days (13, 14, 15)')}</span></span>${sw(true)}</div>
+      <p class="note">${t2('لا يرنّ في الأيام التي يعلّمها التقويم بأنها لا تُصام.', 'It does not ring on days the calendar marks as not fasted.')}</p>
+    </div>
+    <div class="row"><span class="rt"><span class="rtt">${t2('غفوة', 'Snooze')}</span><span class="rts">${t2('غفوة عشر دقائق، ولا تتجاوز أذان الفجر.', 'Ten-minute snooze, never past the Fajr adhan.')}</span></span>${sw(true)}</div>
+    <div class="sub">
+      <span class="rtt">${t2('صوت المنبّه', 'Alarm sound')}</span>
+      <div class="chips">${chip(t2('صوت المنبّه المعتاد', 'The usual alarm sound'), true)}${chip(t2('صوت هادئ', 'A gentle sound'))}</div>
+    </div>
+  </section>
+  <p class="note" style="margin:0 4px">${t2('في الأقدم من iOS 26: «في هذا الإصدار من iOS يصلك إشعار، وصوته يتبع وضع الصامت.» وفي أندرويد: «يرنّ بصوت المنبّه في الجوال.»', 'Before iOS 26: «On this version of iOS it comes as a notification, and its sound follows the silent switch.» On Android: «Rings at the phone’s alarm volume.»')}</p>
+</div>
+${caption(`<b>${t2('إعدادات منبّه السحور', 'Suhoor alarm settings')}</b> · ${LIGHT}. ${t2('مطفأ افتراضيًا ويُشغَّل بلمسة المستخدم (لحظة إذن AlarmKit). الأذان أولًا ثم السحور ثم الأهداف. لا صوت أذان للسحور.', 'Off by default; on only by the user’s tap (the AlarmKit permission). Adhan first, then suhoor, then goals. No adhan sound for suhoor.')} ${REVIEW}`)}
+` }
+
+BOARDS['suhoor-ring'] = { light: 'fajr', html: () => `
+<div class="lock">
+  <div class="date">${t2('الاثنين ٨ رمضان', 'Monday, 8 Ramadan')}</div>
+  <div class="clock">${D('4:24')}</div>
+  <div class="alarm rel">${newtag}
+    <div class="t">${IC.alarm}<span>${t2('مسلم · منبّه', 'Muslim · Alarm')}</span></div>
+    <div class="n">${t2('السحور', 'Suhoor')}</div>
+    <div class="s">${t2(`أذان الفجر ${tm(5, 9)}`, `Fajr adhan at ${tm(5, 9)}`)}</div>
+    <div class="acts">${btn(t2('غفوة', 'Snooze'))}${btn(t2('إيقاف', 'Stop'), 'primary')}</div>
+  </div>
+  <p class="sysnote">${t2('شكل التنبيه يرسمه iOS (AlarmKit)، والنصوص منا. والغفوة لا تظهر إن كانت ستتجاوز أذان الفجر.', 'iOS (AlarmKit) draws the alert; the words are ours. Snooze is not offered when it would pass the Fajr adhan.')}</p>
+</div>
+<div style="height:260px"></div>
+${caption(`<b>${t2('منبّه السحور يرن', 'The suhoor alarm ringing')}</b> · ${LIGHT}. ${t2('يرن رغم الصامت والتركيز في iOS 26؛ في الأقدم إشعار بالنص نفسه: «أذان الفجر ٥:٠٩ ص، بعد ٤٥ دقيقة.»', 'Rings through silent and Focus on iOS 26; before it a notification with the same words: «The Fajr adhan is at 5:09 AM, in 45 minutes.»')} ${REVIEW}`)}
+` }
+
+function rows() {
+  const f = [[5, 12], [5, 12], [5, 11], [5, 11], [5, 10], [5, 10], [5, 9], [5, 9], [5, 8], [5, 7]]
+  const m = [[17, 43], [17, 44], [17, 44], [17, 45], [17, 46], [17, 46], [17, 47], [17, 48], [17, 48], [17, 49]]
+  const days = AR ? ['٨ فبراير', '٩ فبراير', '١٠ فبراير', '١١ فبراير', '١٢ فبراير', '١٣ فبراير', '١٤ فبراير', '١٥ فبراير', '١٦ فبراير', '١٧ فبراير'] : ['Feb 8', 'Feb 9', 'Feb 10', 'Feb 11', 'Feb 12', 'Feb 13', 'Feb 14', 'Feb 15', 'Feb 16', 'Feb 17']
+  const hhmm = (h, mm) => D(`${h > 12 ? h - 12 : h}:${String(mm).padStart(2, '0')}`)
+  return f.map((x, i) => `<tr${i === 7 ? ' class="today"' : ''}><th scope="row">${D(i + 1)}</th><td>${days[i]}</td><td class="strong">${hhmm(...x)}</td><td class="strong">${hhmm(...m[i])}</td><td>${hhmm(m[i][0] + 2, m[i][1])}</td><td dir="ltr">${fast(x, m[i])}</td></tr>`).join('')
+}
+function fast(f, m) {
+  const n = m[0] * 60 + m[1] - (f[0] * 60 + f[1])
+  return D(`${Math.floor(n / 60)}:${String(n % 60).padStart(2, '0')}`)
+}
+
+BOARDS['ramadan-page'] = { light: 'asr', html: () => `
+${head(t2('رمضان', 'Ramadan'))}
+<div class="main">
+  <section class="card pad">
+    <h2>${t2('رمضان ١٤٤٨', 'Ramadan 1448')}</h2>
+    <p class="big">${t2('اليوم ٨ من رمضان', 'Day 8 of Ramadan')}</p>
+    <div class="count"><span class="muted">${t2('يبقى على الإفطار', 'Time left until iftar')}</span><span class="left">${t2('١ س ٤٢ د', '1 h 42 min')}</span><span class="muted">${t2(`المغرب ${tm(17, 48)}`, `Maghrib ${tm(17, 48)}`)}</span></div>
+    <p class="note">${t2('مدة الصوم اليوم: ١٢ س ٣٩ د', 'Today’s fast: 12 h 39 min')}</p>
+    <p class="note">${t2('وفق تقويم أم القرى، والعبرة في رمضان والعيدين بإعلان المحكمة العليا', 'By the Umm al-Qura calendar; for Ramadan and the two Eids, the Supreme Court’s announcement prevails')}</p>
+  </section>
+  <section class="card pad rel">${newtag}
+    <h2>${t2('عند الإفطار', 'At iftar')}</h2>
+    <p class="meaning" style="margin:0">${t2('تقول إذا أفطرت:', 'When you break your fast, say:')}</p>
+    <div class="quote" lang="ar" dir="rtl">ذهب الظمأُ، وابتلت العروق، وثبت الأجر إن شاء الله</div>
+    ${AR ? '' : '<p class="meaning">Thirst has gone, the veins are moistened, and the reward is confirmed by Allah’s will.</p><p class="src" style="margin:-4px 2px 8px">Meaning: Fortress of the Muslim (Hisn al-Muslim), IslamHouse</p>'}
+    <div class="badges"><span class="badge" data-ink lang="ar">${ink('حسن')}</span><span class="src" lang="ar">رواه أبو داود</span></div>
+    <p class="src">${t2('موسوعة الأحاديث النبوية · ٦٥٥١١', 'HadeethEnc · 65511')}</p>
+  </section>
+  <section class="card rel">${newtag}
+    <div class="link">${IC.alarm.replace('<svg', '<svg style="color:var(--primary);width:22px;height:22px"')}<b>${t2('منبّه السحور', 'Suhoor alarm')}</b><span class="rv" style="font-size:14px">${t2('قبل الفجر بـ٤٥ دقيقة', '45 min before Fajr')}</span>${IC.chev}</div>
+  </section>
+  <section class="card pad rel">${newtag}
+    <h2>${t2('ختمة رمضان', 'Ramadan khatma')}</h2>
+    <p class="big" style="font-size:18px;margin:0">${t2('ختمتان: ختمة كل ١٤ يومًا', 'Two khatmas: one every 14 days')}</p>
+    <p class="note">${t2('نحو ٤٣ صفحة كل يوم · بعد صلاة العشاء', 'About 43 pages a day · after Isha')}</p>
+    <div class="bar"><i style="width:${(7 / 14) * 100}%"></i></div>
+    <p class="note">${t2('ورد اليوم: من الصفحة ٣٠٢ إلى ٣٤٤', 'Today’s portion: pages 302 – 344')}</p>
+    <div class="chips">${btn(t2('اقرأ ورد اليوم', 'Read today’s portion'), 'primary')}${btn(t2('عدّل الخطة', 'Change the plan'))}</div>
+  </section>
+  <section class="card pad">
+    <h2>${t2('مواقيت الشهر', 'The month’s times')}</h2>
+    <p class="note">${t2('الرياض · أم القرى', 'Riyadh · Umm al-Qura')}</p>
+    <table class="rm"><thead><tr><th>${t2('اليوم', 'Day')}</th><th>${t2('التاريخ', 'Date')}</th><th>${t2('الفجر', 'Fajr')}<span class="subh">${t2('آخر السحور', 'End of suhoor')}</span></th><th>${t2('المغرب', 'Maghrib')}<span class="subh">${t2('الإفطار', 'Iftar')}</span></th><th>${t2('العشاء', 'Isha')}</th><th>${t2('مدة الصوم', 'Fast')}</th></tr></thead><tbody>${rows()}</tbody></table>
+    <p class="note">${t2('الجدول كاملًا في الصفحة كما هو اليوم (ستة أوقات)، واختُصر هنا للوحة.', 'The full table stays as today (six times); shortened here for the board.')}</p>
+  </section>
+  <section class="card"><div class="link"><b>${t2('أذكار الصيام', 'Adhkar of fasting')}</b>${IC.chev}</div></section>
+</div>
+${caption(`<b>${t2('صفحة رمضان', 'The Ramadan page')}</b> · ${LIGHT}. ${t2('الجديد: «عند الإفطار» (HadeethEnc 65511، حسن، رواه أبو داود؛ والعنوان «عند الإفطار» لا «دعاء الإفطار» لأن شرح الموسوعة يقول إنه إخبار)، وصف منبّه السحور، و«ختمة رمضان». تحتها فتوى ابن باز 11916 كما هي.', 'New: «At iftar» (HadeethEnc 65511, hasan, Abu Dawud; titled «At iftar», not «iftar dua», as HadeethEnc’s explanation calls it a statement), the suhoor alarm row and «Ramadan khatma». Ibn Baz’s fatwa 11916 stays under them.')} ${REVIEW}`)}
+` }
+
+BOARDS['khatma-sheet'] = { light: 'asr', html: () => `
+${head(t2('رمضان', 'Ramadan'))}
+<div class="main" style="padding-bottom:40px"><section class="card pad"><h2>${t2('رمضان ١٤٤٨', 'Ramadan 1448')}</h2><p class="big">${t2('اليوم ١ من رمضان', 'Day 1 of Ramadan')}</p><p class="note">${t2('يبقى على الإفطار ٧ س ١٢ د', 'Time left until iftar: 7 h 12 min')}</p></section><section class="card pad" style="height:120px"></section></div>
+<div class="dim"></div>
+<div class="sheetwrap"><div class="sheet rel">${newtag}
+  <div class="grab"></div>
+  <div class="sheethead"><h3>${t2('ختمة رمضان', 'Ramadan khatma')}</h3>${icbtn(IC.close)}</div>
+  <span class="rtt">${t2('عدد الختمات في الشهر', 'Khatmas this month')}</span>
+  <div class="chips">${chip(D(1))}${chip(D(2), true)}${chip(D(3))}</div>
+  <section class="card pad" style="margin:8px 0 10px;box-shadow:none">
+    <p class="big" style="font-size:18px;margin:0">${t2('ختمة كل ١٤ يومًا', 'One khatma every 14 days')}</p>
+    <p class="note">${t2('نحو ٤٣ صفحة كل يوم، من أيام الشهر الباقية (٢٩ يومًا).', 'About 43 pages a day, over the month’s days left (29 days).')}</p>
+  </section>
+  <div class="row"><span class="rt"><span class="rtt">${t2('ذكّرني كل يوم', 'Remind me every day')}</span><span class="rts">${t2('بعد صلاة العشاء · إشعار', 'After Isha · Notification')}</span></span>${sw(true)}</div>
+  <p class="note">${t2('تظهر في «أهدافي» بتذكيرها.', 'It shows in My goals with its reminder.')}</p>
+  <div class="row" style="border-top:1px solid var(--border);display:block"><span class="rtt">${t2('عندك ختمة جارية.', 'You have a khatma under way.')}</span>
+    <div class="chips">${chip(t2('من أول المصحف', 'From the beginning'))}${chip(t2('أكمل من حيث وقفت', 'Continue where I stopped'), true)}</div></div>
+  <div style="margin-top:10px">${btn(t2('ابدأ الخطة', 'Start the plan'), 'primary wide')}</div>
+</div></div>
+${caption(`<b>${t2('ورقة ختمة رمضان', 'The Ramadan khatma sheet')}</b> · ${LIGHT}. ${t2('الختمة في «وردي» نفسه (ختمة واحدة في وقت)، والمدة ⌊الأيام الباقية ÷ العدد⌋ ولا تقل عن ثلاثة أيام؛ والتذكير هدف في «أهدافي» بورقته الموجودة. لا سلسلة ولا لوم.', 'The khatma is the same «My portion» (one at a time); its length ⌊days left ÷ count⌋, never under three days; the reminder is a goal in My goals with its existing sheet. No streak, no blame.')} ${REVIEW}`)}
+` }
+
+BOARDS['iftar-countdown'] = { light: 'asr', html: () => {
+  const sky = T === 'night'
+  const w = sky ? 'wsky' : 'wpaper'
+  const left = D('1:42:10')
+  return `
+${head(t2('عدّ الإفطار', 'Iftar countdown'))}
+<div class="main">
+  <p class="piece">${t2('ودجت «أيام الصيام» في يوم صيام', 'The «Fasting days» widget on a fasting day')}</p>
+  <div class="wgrid">
+    <div class="wsmall ${w} rel">${newtag}<span class="wt">${t2('يبقى على الإفطار', 'Time left until iftar')}</span><span class="wcount">${left}</span><span class="wsub">${t2(`الإفطار ${tm(17, 48)}`, `Iftar at ${tm(17, 48)}`)}</span></div>
+  </div>
+  <div class="wgrid"><div class="wmed ${w} rel">${newtag}
+    <div style="display:flex;flex-direction:column;justify-content:space-between;width:150px"><span class="wt">${t2('يبقى على الإفطار', 'Time left until iftar')}</span><span class="wcount">${left}</span><span class="wsub">${t2(`الإفطار ${tm(17, 48)} · اليوم ٨`, `Iftar at ${tm(17, 48)} · Day 8`)}</span></div>
+    <div class="wdays"><span><b>${t2('الفجر', 'Fajr')}</b><i style="font-style:normal">${tm(5, 9)}</i></span><span><b>${t2('المغرب', 'Maghrib')}</b><i style="font-style:normal">${tm(17, 48)}</i></span><span><b>${t2('العشاء', 'Isha')}</b><i style="font-style:normal">${tm(19, 48)}</i></span></div>
+  </div></div>
+  <p class="piece">${t2('شاشة القفل', 'Lock Screen')}</p>
+  <div class="lockbg"><div class="lockacc">
+    <div class="acc-rect rel">${newtag}<span style="font-size:12px">${t2(`الإفطار ${tm(17, 48)}`, `Iftar ${tm(17, 48)}`)}</span><b>${left}</b></div>
+    <div class="acc-circ"><span>${t2('الإفطار', 'Iftar')}</span><b>${D('1:42')}</b></div>
+  </div></div>
+  <p class="piece">${t2('الساعة: مضاعفة «الإفطار» الجديدة (الشاشة الأولى المعتمدة لا تتغير)', 'Watch: the new «Iftar» complication (the approved first screen is unchanged)')}</p>
+  <div class="watch rel">${newtag}
+    <div class="wtime">${D('4:06')}</div>
+    <div class="wc-rect"><div class="k">${t2('يبقى على الإفطار', 'Until iftar')}</div><div class="v">${left}</div><div class="w">${t2(`الإفطار ${tm(17, 48)}`, `Iftar ${tm(17, 48)}`)}</div></div>
+    <div class="wc-row"><div class="wc-circ"><span>${t2('الإفطار', 'Iftar')}</span><b>${D('1:42')}</b></div><div class="wc-circ"><span>${t2('رمضان', 'Ram.')}</span><b>${D(8)}</b></div></div>
+  </div>
+</div>
+${caption(`<b>${t2('عدّ الإفطار في الودجت وشاشة القفل والساعة', 'Iftar countdown: widget, Lock Screen, watch')}</b> · ${LIGHT}. ${t2('يوم الصيام: أيام رمضان، والأيام الاختيارية التي شغّل لها المستخدم منبّه السحور. العدّ عدّ النظام الحي بلا تحديث كل ثانية. في غير يوم صيام: «الصيام القادم».', 'A fasting day: Ramadan, and the voluntary days the user turned the suhoor alarm on for. The count is the system’s live timer. Other days: «Next fast».')} ${REVIEW}`)}
+` } }
+
+BOARDS['hijri-adjust'] = { light: 'morning', html: () => `
+${head(t2('الإعدادات', 'Settings'), true)}
+<div class="main" style="padding-bottom:30px">
+  <p class="sect">${t2('المنبّه', 'Alarm')}</p>
+  <section class="card list"><div class="row"><span class="rt"><span class="rtt">${t2('منبّه السحور', 'Suhoor alarm')}</span></span><span class="rv" style="font-size:14px">${t2('قبل الفجر بـ٤٥ دقيقة', '45 min before Fajr')}</span></div></section>
+  <p class="sect">${t2('التاريخ الهجري', 'Hijri date')}</p>
+  <section class="card list rel">${newtag}<div class="row"><span class="rt"><span class="rtt">${t2('ضبط التاريخ الهجري', 'Adjust the Hijri date')}</span><span class="rts">${t2('اليوم بعد الضبط: السبت ٢٩ شعبان ١٤٤٨ هـ', 'Today after the adjustment: Saturday, 29 Sha‘ban 1448 AH')}</span></span><span class="rv" style="font-size:14px">${t2('بلا ضبط', 'No adjustment')}</span>${IC.chev}</div></section>
+</div>
+<div class="dim"></div>
+<div class="sheetwrap"><div class="sheet">
+  <div class="grab"></div>
+  <div class="sheethead"><h3>${t2('ضبط التاريخ الهجري', 'Adjust the Hijri date')}</h3>${icbtn(IC.close)}</div>
+  <p class="meaning" style="text-align:center;margin:2px 0 4px">${t2('ضبطك: ٠ يوم', 'Your adjustment: 0 days')}</p>
+  <div class="chips" style="justify-content:center">${chip(t2('يوم قبله', 'One day earlier'))}${chip(t2('بلا ضبط', 'No adjustment'), true)}${chip(t2('يوم بعده', 'One day later'))}</div>
+  <p class="note rel" style="text-align:center">${t2('يُطبَّق على التقويم ورمضان ومنبّه السحور والودجات.', 'Applies to the calendar, Ramadan, the suhoor alarm and the widgets.')}</p>
+  <p class="note" style="text-align:center">${t2('وفق تقويم أم القرى، والعبرة في رمضان والعيدين بإعلان المحكمة العليا', 'By the Umm al-Qura calendar; for Ramadan and the two Eids, the Supreme Court’s announcement prevails')}</p>
+</div></div>
+${caption(`<b>${t2('ضبط التاريخ الهجري في الإعدادات', 'Hijri adjustment in Settings')}</b> · ${LIGHT}. ${t2('الضبط موجود اليوم في شاشة التقويم وحدها (±٢ بخطوة يوم)؛ الجديد صف في الإعدادات يفتح الورقة نفسها والمخزن نفسه، وسطرا «اليوم بعد الضبط» و«يُطبَّق على».', 'It exists today on the calendar screen only (±2, one day a step); new: a Settings row opening the same sheet and store, with «Today after the adjustment» and «Applies to».')} ${REVIEW}`)}
+` }
+
+function tiles(order, moved) {
+  const LAB = { names: t2('هو الله', 'He is Allah'), prayer: t2('علّمني الصلاة', 'Teach me the prayer'), wudu: t2('الوضوء', 'Ablution'), adhkar: t2('الأذكار', 'Adhkar'), goals: t2('أهدافي', 'My goals') }
+  const ICO = { names: '<span class="allah">ﷲ</span>', prayer: IC.mihrab, wudu: IC.drop, adhkar: IC.hands, goals: IC.target }
+  return order.map((k) => `<div class="tile${k === moved ? ' moved' : ''}"><div class="medal"><div class="disc" data-ink>${ink(ICO[k])}</div></div><span class="lab">${LAB[k]}</span></div>`).join('')
+}
+function yourDay(order, moved, title) {
+  return `<div class="screen"><div class="layers"></div><div class="stars"></div><div class="content">
+  <p class="paneltitle">${title}</p>
+  <div class="main" style="padding-top:8px">
+    <div class="ydhead"><h2>${t2('يومك', 'Your day')}</h2>${btn(t2('ترتيب', 'Arrange'))}</div>
+    <section class="kgrid"><div class="tiles">${tiles(order, moved)}</div><span class="alltiles">${t2('كل الاختصارات (١٢)', 'All shortcuts (12)')}</span></section>
+    <section class="card pad" style="height:92px"><h2>${t2('الحديث القدسي لليوم', 'Hadith qudsi of the day')}</h2></section>
+  </div></div></div>`
+}
+BOARDS['goals-first-row'] = { light: 'morning', wide: true, html: () => `
+<div class="boardrow">${yourDay(['names', 'prayer', 'wudu', 'adhkar'], null, t2('قبل (البناء ٤١)', 'Before (build 41)'))}${yourDay(['names', 'prayer', 'wudu', 'goals'], 'goals', t2('بعد (المقترح أ)', 'After (proposal A)'))}</div>
+<p class="caption" style="width:780px"><span class="stamp">${t2('يحتاج اعتماد طلال', 'Needs Talal’s approval')}</span><br><b>${t2('«أهدافي» في الصف الأول من مربعات «يومك»', '«My goals» in the first row of the «Your day» tiles')}</b> · ${LIGHT}. ${t2('الصف الأول داخل الشاشة الأولى المقفلة (<bdi dir="ltr">web/e2e/v2-0072-first-screen-lock.spec.ts</bdi>). المقترح (أ): «أهدافي» رابعًا و«الأذكار» أول ما خلف «كل الاختصارات»؛ البديل (ب): «أهدافي» أولًا. لا تُحدَّث صور القفل إلا بسطر اعتماد في <bdi dir="ltr">first-screen-lock.json</bdi>. الإطار الأصفر حول «أهدافي» للمراجعة فقط.', 'The first row is inside the locked first screen. Proposal A: «My goals» fourth, «Adhkar» first behind «All shortcuts»; B: «My goals» first. The lock images change only with an approval line in first-screen-lock.json. The yellow ring around «My goals» is for review only.')}</p>
+` }
+
+BOARDS['rating'] = { light: 'morning', html: () => `
+${head(t2('أهدافي', 'My goals'))}
+<div class="main" style="padding-bottom:260px">
+  <section class="card pad">
+    <div class="goal"><span class="tick on" data-ink>${ink(IC.check)}</span><span class="rt"><span class="rtt">${t2('قراءة ورد اليوم', 'Read today’s portion')}</span><span class="rts">${t2('تم اليوم · ٨ من ٢٩ يومًا', 'Done today · 8 of 29 days')}</span><div class="bar"><i style="width:28%"></i></div></span></div>
+    <div class="goal"><span class="tick" data-ink>${ink('')}</span><span class="rt"><span class="rtt">${t2('صدقة', 'Charity')}</span><span class="rts">${t2('٣ من ١٠ أيام', '3 of 10 days')}</span><div class="bar"><i style="width:30%"></i></div></span></div>
+  </section>
+</div>
+<div class="dim"></div>
+<div class="rate"><img src="${ART}/app-icon-256.png" alt=""><p class="q">${t2('هل تستمتع باستخدام «مسلم»؟', 'Enjoying Muslim?')}</p><p class="d">${t2('اضغط على نجمة لتقييمه في App Store.', 'Tap a star to rate it on the App Store.')}</p><div class="stars5">☆☆☆☆☆</div><div class="nn">${t2('ليس الآن', 'Not Now')}</div></div>
+<div style="height:120px"></div>
+${caption(`<b>${t2('لحظة طلب التقييم', 'The rating moment')}</b> · ${LIGHT}. ${t2('نافذة النظام وحدها (StoreKit وGoogle Play In-App Review)، ونصّها من أبل ويُرسم هنا للتوضيح. تُطلب بعد لحظة نجاح: إكمال يوم في هدف (هنا)، أو الصلوات الخمس في يوم، أو درس الصلاة، أو جزء من الختمة؛ وبعد ٧ أيام و٥ فتحات؛ ومرة كل ٩٠ أو ١٢٠ يومًا (سؤال ٤). وأبدًا: أول فتح، وحول الأذان والمنبّه، ومن منبّه السحور إلى الفجر، وبعد خطأ، ووسط قراءة أو سؤال. لا زر «قيّمنا».', 'The system’s sheet only (StoreKit, Google Play In-App Review); its words are Apple’s, drawn here to show it. Asked after a moment of success: a goal’s day done (here), the five prayers of a day, the prayer lesson, a khatma portion; after 7 days and 5 opens; once in 90 or 120 days (question 4). Never: first open, around the adhan or an alarm, from the suhoor alarm to Fajr, after an error, mid-reading or mid-question. No «Rate us» button.')}`)}
+` }
+
+// ——— build ———
+const board = BOARDS[B]
+if (!board) throw new Error('no board ' + B)
+const root = document.getElementById('root')
+if (board.wide) {
+  document.documentElement.style.setProperty('--bw', '780px')
+  root.innerHTML = board.html()
+} else {
+  root.innerHTML = `<div class="screen"><div class="layers"></div><div class="stars"></div><div class="content">${board.html()}</div></div>`
+}
+
+// the time's light: paper-light.ts by day (k = 390 / 328), SkyLight's night by night (time-light.ts)
+const k = 390 / 328
+const at = (x) => (AR ? 1 - x : x)
+const pc = (x) => `${Math.round(x * 10000) / 100}%`
+const radial = (r, x, y, c) => `radial-gradient(circle ${Math.round(r)}px at ${pc(x)} ${pc(y)}, ${c.join(', ')})`
+function paperLayers(light) {
+  switch (light) {
+    case 'fajr': return [['linear-gradient(0deg, rgba(150, 170, 222, 0.36) 0%, rgba(150, 170, 222, 0) 62%)', 'multiply']]
+    case 'morning': return [[radial(260 * k, at(0.12), 0.16, ['rgba(255, 240, 205, 0.8)', 'rgba(255, 240, 205, 0)']), 'screen'], [radial(300 * k, at(1), 1, ['rgba(196, 176, 140, 0.25)', 'rgba(196, 176, 140, 0)']), 'multiply']]
+    case 'asr': return [[radial(300 * k, at(0.94), 0.88, ['rgba(236, 160, 80, 0.42)', 'rgba(236, 160, 80, 0)']), 'multiply']]
+    default: return []
+  }
+}
+for (const scr of document.querySelectorAll('.screen')) {
+  const layers = scr.querySelector('.layers')
+  const list = T === 'night' ? [['linear-gradient(180deg, rgba(10, 22, 64, 0.42) 0%, rgba(10, 22, 64, 0.1) 100%)', 'normal']] : paperLayers(board.light)
+  layers.innerHTML = list.map(([bg, blend]) => `<i style="background:${bg};mix-blend-mode:${blend}"></i>`).join('')
+}
+
+// the stars, by night: a fixed seed, and none over a card, a text or a control (the widget's rule: clear of every text)
+function stars() {
+  if (T !== 'night') return
+  let s = 6
+  const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647)
+  for (const scr of document.querySelectorAll('.screen')) {
+    const box = scr.getBoundingClientRect()
+    const avoid = [...scr.querySelectorAll('.card, .kgrid, .head, .sect, .note, .piece, .caption, .sheet, .lock > *, .wgrid, .lockbg, .watch, .paneltitle, .ydhead, .rate, .dim')].map((e) => e.getBoundingClientRect())
+    const out = []
+    for (let i = 0; i < 260 && out.length < 46; i++) {
+      const x = rnd() * box.width, y = rnd() * box.height
+      const hit = avoid.some((r) => x > r.left - box.left - 6 && x < r.right - box.left + 6 && y > r.top - box.top - 6 && y < r.bottom - box.top + 6)
+      if (!hit) out.push(`<i style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;opacity:${(0.45 + rnd() * 0.5).toFixed(2)};transform:scale(${(0.7 + rnd() * 0.9).toFixed(2)})"></i>`)
+    }
+    scr.querySelector('.stars').innerHTML = out.join('')
+  }
+}
+window.__ready = (async () => {
+  await document.fonts.ready
+  await Promise.all(['400', '500', '600', '700'].map((w) => document.fonts.load(`${w} 16px "IBM Plex Sans Arabic"`, 'مسلم Muslim')))
+  await Promise.all(['400', '700'].map((w) => document.fonts.load(`${w} 20px "Amiri"`, 'ذهب الظمأ ﷲ')))
+  await document.fonts.ready
+  stars()
+  return true
+})()
+// the frames to centre by ink, in page pixels
+window.__frames = () => [...document.querySelectorAll('[data-ink]')].map((e, i) => { e.dataset.inkId = i; const r = e.getBoundingClientRect(); return { id: i, x: r.left, y: r.top, w: r.width, h: r.height, label: e.textContent.trim().slice(0, 40) } })
+window.__shift = (moves) => { for (const m of moves) { const e = document.querySelector(`[data-ink-id="${m.id}"] > .ink`); if (e) e.style.transform = `translate(${m.dx.toFixed(2)}px, ${m.dy.toFixed(2)}px)` } }
+</script>
+<style>.ink { display: inline-flex; align-items: center; justify-content: center; gap: 8px; } .flipx2 { } [dir='rtl'] .flipx2 { transform: scaleX(1); } [dir='ltr'] .flipx2 { transform: scaleX(-1); }</style>
+</body>
+</html>
