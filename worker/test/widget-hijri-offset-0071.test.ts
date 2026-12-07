@@ -69,7 +69,9 @@ describe('the widgets’ Hijri day is the card’s and the line’s, under the s
         const noon = new Date(day.start + 12 * 3600_000)
         const card = m.cardHijri('ar', noon, total)
         // The widget's day, month, year and full date are the card's disc's.
-        expect(day.hijri, `day ${k}`).toEqual({ day: card.disc!.day, month: card.disc!.month, year: card.disc!.year, text: card.disc!.full })
+        const { withWeekday, ...hijri } = day.hijri
+        expect(hijri, `day ${k}`).toEqual({ day: card.disc!.day, month: card.disc!.month, year: card.disc!.year, text: card.disc!.full })
+        expect(withWeekday, `day ${k}`).toBe(`${day.weekday} ${card.disc!.full}`)
         // And the offset is really in it: it is the plain date of the day `total` days on.
         const shifted = m.hijriDisc('ar', new Date(noon.getTime() + total * 86_400_000))!
         expect(day.hijri.day, `day ${k}`).toBe(shifted.day)

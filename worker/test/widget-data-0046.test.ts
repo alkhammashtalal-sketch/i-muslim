@@ -117,7 +117,10 @@ describe('the widgets show what the app shows (reply 0046)', () => {
           // The dates: the day card's disc and the app's Gregorian.
           const noon = new Date(day.start + 12 * 3600_000)
           const disc = hijriDisc('ar', noon, tz)!
-          expect(day.hijri).toEqual({ day: disc.day, month: disc.month, year: disc.year, text: disc.full })
+          const { withWeekday, ...hijri } = day.hijri
+          expect(hijri).toEqual({ day: disc.day, month: disc.month, year: disc.year, text: disc.full })
+          // the manuscript footer's line (widget-hijri-weekday-134): in Arabic the weekday, a space, the date
+          expect(withWeekday).toBe(`${day.weekday} ${disc.full}`)
           expect(day.gregorian).toBe(gregorianText(noon, 'ar', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz))
           // The ayah: the card's own rule, its text as the app received it, never shortened.
           const pick = dailyAyah(noon.getTime())!
