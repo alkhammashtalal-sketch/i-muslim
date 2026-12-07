@@ -337,6 +337,60 @@ describe('point 5 and 6, and the 72 hours: the app’s own Swift on a fake clock
     expect(r.failures.join('\n')).toMatch(/notification at \d{3,4}s from its time/)
   })
 
+  // Release safety (ج)2 (Talal 7 Dec 11:29: «تاكد هذا الإخفاق وغيره لن يتكرر»; relay/w1/topics/release-safety.md,
+  // CLAUDE.md «سلامة الإصدارات», docs/incidents/2026-12-07-adhan-late.md): four invariants run on every build and never
+  // deleted. scripts/release-gate.mjs fails when any of these four titles is missing from this file, and its --submit
+  // mode runs this file and fails on any failed or skipped test.
+  describe('release safety invariants (kept forever)', () => {
+    it.skipIf(!swiftc)('invariant: no alert delivered more than 2 minutes after its time', () => {
+      for (const v of ['alarms', 'ios25', 'fajrAlarm']) {
+        const r = run('sim', v)
+        expect(r.events, v).toBeGreaterThan(30)
+        expect(r.maxLateMs, v).toBeLessThanOrEqual(120_000)
+        expect(r.maxLateMs, v).toBeLessThanOrEqual(1_000) // in fact on the second
+      }
+      // the harness sees it: build 41 over the same 72 hours delivers far past two minutes
+      expect(run('sim', 'alarms', '1').maxLateMs).toBeGreaterThan(120_000)
+    })
+
+    it.skipIf(!swiftc)('invariant: one sound per prayer', () => {
+      for (const v of ['alarms', 'ios25', 'fajrAlarm']) {
+        const r = run('sim', v)
+        expect(r.prayers, v).toBe(15)
+        expect(r.counts, v).toEqual([{ audible: 1, prayers: 15 }])
+      }
+      expect(run('sim', 'alarms', '1').counts.some((c: { audible: number }) => c.audible > 1)).toBe(true)
+    })
+
+    it.skipIf(!swiftc)('invariant: no alert for a past time', () => {
+      for (const v of ['alarms', 'ios25', 'fajrAlarm']) {
+        const r = run('sim', v)
+        expect(r.stale, v).toBe(0)
+        expect(r.violations, v).toEqual([]) // the fake centre records any add at or before now + 5 s
+      }
+      // the native rule: at now + 5 s exactly and before it, dropped
+      expect(run('idempotent').margin).toEqual({ added: ['2'], dropped: ['1', '3'] })
+    })
+
+    it.skipIf(!swiftc)('invariant: re-open or sync 10 times leaves the pending set unchanged', () => {
+      const rows = run('reopen10') as { variant: string; pending: number; alarms: number; changed: string[]; fired: number; violations: string[] }[]
+      expect(rows.map((r) => r.variant)).toEqual(['alarms', 'ios25', 'fajrAlarm'])
+      for (const r of rows) {
+        expect(r.pending, r.variant).toBe(64)
+        expect(r.fired, r.variant).toBe(0)
+        expect(r.changed, r.variant).toEqual([])
+        expect(r.violations, r.variant).toEqual([])
+      }
+      expect(rows[0].alarms).toBeGreaterThan(20)
+      // build 41 re-added everything at each open: the harness sees the churn
+      for (const r of run('reopen10', '1') as { changed: string[] }[]) expect(r.changed.length).toBeGreaterThan(0)
+    })
+  })
+
+  it.skipIf(!swiftc)('release safety (ج)4: the log counts the alerts delivered more than two minutes late (two minutes exactly is on time; an alarm seen late by the app is not a delivery)', () => {
+    expect(run('late')).toEqual({ count: 1, maxMs: 121_000, empty: { count: 0, maxMs: 0 }, lateMs: 120_000 })
+  })
+
   it.skipIf(!swiftc)('point 7: the log keeps each alert’s time, its scheduling, its delivery; «غير قابل للتحقق» for what the system cannot prove', () => {
     const r = run('log')
     expect(r.records).toBe(4)
@@ -349,6 +403,46 @@ describe('point 5 and 6, and the 72 hours: the app’s own Swift on a fake clock
     expect(text).toMatch(/dhuhr \| 2026-12-08 \| notification with sound \| 2026-12-07T17:00:00\+03:00 .*\| غير قابل للتحقق \| غير قابل للتحقق/)
     expect(text).toMatch(/asr \| .*\| pending \| -/)
     expect(text).toContain('apply wanted=3')
+  })
+})
+
+describe('release safety (ج)3: the source guard', () => {
+  it('source guard: no UNTimeIntervalNotificationTrigger and no nextTriggerDate() in the prayer or goal alert code (comments may tell the history)', () => {
+    const shared = fs.readdirSync(path.join(ROOT, 'web/ios/App/Shared')).filter((f) => f.endsWith('.swift'))
+    const files = [...appSwift().map((f) => `${APP}/${f}`), ...shared.map((f) => `web/ios/App/Shared/${f}`)]
+    // the guard covers the prayer alerts and the goals: these files exist and are read
+    for (const f of ['AlertPlan.swift', 'AlertPlanCore.swift', 'AdhanAlarm.swift', 'FajrAlarm.swift', 'PrayerActions.swift', 'MuslimBackground.swift', 'AlertSoundsPlugin.swift', 'GoalReminders.swift', 'GoalActionsCore.swift'])
+      expect(files, f).toContain(`${APP}/${f}`)
+    expect(files).toContain('web/ios/App/Shared/PrayerPlan.swift')
+    for (const f of files) {
+      const c = code(f)
+      expect(c, f).not.toContain('nextTriggerDate')
+      expect(c, f).not.toContain('UNTimeIntervalNotificationTrigger')
+    }
+  })
+})
+
+describe('release safety (ج)4: «فحص الأذان» warns of a late alert', () => {
+  it('the page reads the count from the phone’s log and shows a warning row when it is above zero; its words in all 32 languages', () => {
+    const check = read('web/src/native/AdhanCheck.tsx')
+    expect(check).toContain("{os === 'ios' && late > 0 && (")
+    expect(check).toContain('data-testid="adhan-check-late"')
+    expect(check).toContain("c.late.replace('{n}', num(late, lang))")
+    expect(read('web/src/native/alert-plan-ios.ts')).toContain('AlertPlan.late()')
+    const plan = code(`${APP}/AlertPlan.swift`)
+    expect(plan).toContain('CAPPluginMethod(name: "late", returnType: CAPPluginReturnPromise)')
+    expect(plan).toContain('AlertPlanCore.late(load())')
+    expect(code(`${APP}/AlertPlanCore.swift`)).toContain('static let lateMs: Double = 120_000')
+    for (const l of ALL_LANGS) {
+      const t = ADHAN_CHECK_TEXT[l] as unknown as Record<string, string>
+      for (const k of ['late', 'lateHint']) {
+        expect(t[k]?.trim().length, `${l}.${k}`).toBeGreaterThan(0)
+        expect(t[k], `${l}.${k}`).not.toMatch(/!/)
+      }
+      expect(t.late, l).toContain('{n}')
+    }
+    for (const k of ['late', 'lateHint']) expect((ADHAN_CHECK_TEXT.ar as unknown as Record<string, string>)[k].replace('{n}', ''), k).not.toMatch(/[A-Za-z]/)
+    expect(new Set(ALL_LANGS.map((l) => ADHAN_CHECK_TEXT[l].late)).size).toBe(ALL_LANGS.length)
   })
 })
 

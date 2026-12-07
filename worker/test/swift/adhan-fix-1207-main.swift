@@ -8,6 +8,9 @@ import Foundation
 //   main drift                → syncs at +67 min, +6 h, +24 h after a plan: how far any time moved, sounds beside alarms
 //   main legacy               → what the first sync after the update from build 41 does with each kind of old request
 //   main idempotent           → a plan applied twice; a city change; the 5 s margin
+//   main reopen10 <old?>      → release safety (ج)2: ten opens, ten syncs, ten background refreshes, and ten opens a
+//                               minute apart leave what is pending (and the alarms) exactly as they were
+//   main late                 → release safety (ج)4: the log's count of alerts delivered more than two minutes late
 //   main unreadable           → AlarmKit unreadable: no sound changes
 //   main components           → the absolute date components give back the time
 //   main log                  → the log's records and text
@@ -344,6 +347,52 @@ case "idempotent":
          "moved": ["add": moved.add.count, "remove": moved.remove.count, "kept": moved.kept, "wanted": w2.count],
          "margin": ["added": m.add.map(\.id), "dropped": m.dropped.sorted()], "dup": dup.add.map { ["id": $0.id, "at": $0.at - T0] }, "violations": s.violations])
 
+case "reopen10":
+    var rows: [[String: Any]] = []
+    for variant in ["alarms", "ios25", "fajrAlarm"] {
+        let s = Sim(now: T0)
+        s.alarmKit = variant != "ios25"
+        s.fajrAlarmOn = variant == "fajrAlarm"
+        s.old = args.count > 2 && args[2] == "1" // build 41's page and sync, to see the harness catch it
+        s.pageOpens()
+        // what is pending, to the request (its time, when it was added, its sound, its fingerprint), and the alarms
+        func snap() -> [String] {
+            s.pending.map { "n \($0.key) \(Int($0.value.fire)) \(Int($0.value.addedAt)) \($0.value.item.audible) \($0.value.item.fp) \($0.value.item.version)" }.sorted()
+                + s.alarms.map { "a \($0.key) \(Int($0.value.at))" }.sorted()
+        }
+        let before = snap()
+        let events = s.events.count
+        var changed: [String] = []
+        for i in 1...10 { s.pageOpens(); if snap() != before { changed.append("open \(i)") } }
+        for i in 1...10 { s.sync(); if snap() != before { changed.append("sync \(i)") } }
+        for i in 1...10 { s.background(); if snap() != before { changed.append("background \(i)") } }
+        // ten minutes, an open and a refresh each minute: nothing falls due in them (15:00–15:10 in Riyadh)
+        for i in 1...10 {
+            s.run(to: T0 + Double(i) * M)
+            s.pageOpens()
+            s.background()
+            if snap() != before { changed.append("minute \(i)") }
+        }
+        rows.append(["variant": variant, "pending": before.filter { $0.hasPrefix("n ") }.count, "alarms": before.filter { $0.hasPrefix("a ") }.count,
+                     "changed": changed, "fired": s.events.count - events, "violations": s.violations])
+    }
+    out(rows)
+
+case "late":
+    var l = Core.Log()
+    Core.planned(&l, id: "1", kind: "fajr", day: "2026-12-08", at: T0 + H, audible: true, now: T0)
+    Core.planned(&l, id: "2", kind: "dhuhr", day: "2026-12-08", at: T0 + 2 * H, audible: true, now: T0)
+    Core.planned(&l, id: "3", kind: "asr", day: "2026-12-08", at: T0 + 3 * H, audible: true, now: T0)
+    Core.planned(&l, id: "4", kind: "maghrib", day: "2026-12-08", at: T0 + 4 * H, audible: true, now: T0)
+    Core.planned(&l, id: "U", kind: "isha", day: "2026-12-08", type: "alarm", at: T0 + 5 * H, audible: true, now: T0)
+    Core.delivered(&l, id: "1", at: T0 + H, when: T0 + H + 400, via: "willPresent")
+    Core.delivered(&l, id: "2", at: T0 + 2 * H, when: T0 + 2 * H + 120_000, via: "delivered-list") // two minutes exactly: not late
+    Core.delivered(&l, id: "3", at: T0 + 3 * H, when: T0 + 3 * H + 121_000, via: "didReceive") // late
+    Core.alerting(&l, id: "U", when: T0 + 5 * H + 600_000) // an alarm seen alerting late by the app: not a delivery time
+    let none = Core.late(Core.Log())
+    let r = Core.late(l)
+    out(["count": r.count, "maxMs": r.maxMs, "empty": ["count": none.count, "maxMs": none.maxMs], "lateMs": Core.lateMs])
+
 case "unreadable":
     let s = Sim(now: T0)
     s.pageOpens()
@@ -451,15 +500,17 @@ case "sim":
     // Every alert after the update (any kind, sounding or not) at its own time ±1 s, and none for a time before it.
     var late = 0
     var stale = 0
+    var maxLateMs = 0.0
     for e in after {
         let m = Meta(day: e.day, kind: e.kind)
         let want = e.fired > cityChange ? truth(m, city: 1) : truth(m, city: 0)
         let want0 = truth(m, city: 0)
+        maxLateMs = max(maxLateMs, min(e.fired - want, e.fired - want0))
         if abs(e.fired - want) > 1000 && abs(e.fired - want0) > 1000 { late += 1; if failures.count < 40 { failures.append("\(e.kind) \(dateOf(e.day)) \(e.source) off by \(Int((e.fired - want) / 1000))s") } }
         if want0 < T0 - S && e.fired > T0 + S { stale += 1 }
     }
     out(["variant": variant, "old": useOld, "prayers": prayers, "counts": counts.map { ["audible": $0.key, "prayers": $0.value] }.sorted { ($0["audible"] as! Int) < ($1["audible"] as! Int) },
-         "failures": Array(failures.prefix(40)), "late": late, "stale": stale, "legacyLateBeforeUpdate": legacyLate,
+         "failures": Array(failures.prefix(40)), "late": late, "stale": stale, "maxLateMs": maxLateMs, "legacyLateBeforeUpdate": legacyLate,
          "events": after.count, "violations": Array(s.violations.prefix(10)), "pendingAtEnd": s.pending.count])
 
 default:
