@@ -158,8 +158,7 @@ enum AlertPlanner {
             case "active": c.interruptionLevel = .active
             case "passive": c.interruptionLevel = .passive
             case "timeSensitive": c.interruptionLevel = .timeSensitive
-            case "critical": c.interruptionLevel = .critical
-            default: break
+            default: break // never the critical level (add-on 0072-add163 §٣.2): the page never asks for it
             }
         }
         // A bare file name, as the plugin gives it (its www/public search finds nothing: no sound sits at the web
