@@ -312,7 +312,7 @@ describe('4. a tap opens the right text with its source', () => {
     const s = stories({ types: ['asbab', 'qudsi', 'name', 'salaf'] })
     for (const a of s) {
       const n = toNotification(a, false, 'ios')
-      expect(n.extra).toEqual({ url: a.url, kind: 'story' })
+      expect(n.extra).toEqual({ url: a.url, kind: 'story', at: a.at }) // `at` since build 42 (adhan-fix-1207.test.ts)
       const r = parseRoute(a.url)
       if (a.url.startsWith('/hadith/')) {
         expect(r).toEqual({ view: 'hadith', id: a.url.slice(8) })

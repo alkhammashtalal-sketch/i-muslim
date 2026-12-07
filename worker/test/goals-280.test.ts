@@ -563,7 +563,7 @@ describe('one scheduler for the alarms: the prayers’ renewal sets the goals’
   const adhan = read('web/ios/App/App/AdhanAlarm.swift')
   const goals = read('web/ios/App/App/GoalReminders.swift')
   it('AdhanAlarmScheduler.renew: the adhan’s alarms, a retry without the goals’ at the limit, then the goals’', () => {
-    const body = adhan.slice(adhan.indexOf('static func renew(now: Date = Date(), sync: Bool = false)'))
+    const body = adhan.slice(adhan.indexOf('static func renew(now: Date = Date(), sync: Bool = true)'))
     const i = body.indexOf('var r = await renewNow(now: now)')
     const j = body.indexOf('if r.limit && GoalAlarmScheduler.cancelAll() { r = await renewNow(now: now) }')
     const k = body.indexOf('r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit)')
@@ -593,8 +593,8 @@ describe('the native wiring', () => {
     expect(pa.indexOf('GoalActions.handles(action)')).toBeLessThan(pa.indexOf('guard action == PrayerActionsCore.prayedAction'))
     const bg = read('web/ios/App/App/MuslimBackground.swift')
     // the Fajr alarm first, then the adhan's renewal (which sets the goals' after the adhan's), then the top-up
-    expect(bg.indexOf('FajrAlarmScheduler.renew()')).toBeLessThan(bg.indexOf('AdhanAlarmScheduler.renew(sync: sync)'))
-    expect(bg.indexOf('AdhanAlarmScheduler.renew(sync: sync)')).toBeLessThan(bg.indexOf('GoalActions.topUp()'))
+    expect(bg.indexOf('FajrAlarmScheduler.renew()')).toBeLessThan(bg.indexOf('AdhanAlarmScheduler.renew()'))
+    expect(bg.indexOf('AdhanAlarmScheduler.renew()')).toBeLessThan(bg.indexOf('GoalActions.topUp()'))
     expect(bg).not.toContain('GoalAlarmScheduler.renew()')
     expect(read('web/ios/App/App/AppViewController.swift')).toContain('registerPluginInstance(GoalRemindersPlugin())')
     expect(read('web/src/native/notify.ts')).toContain("GOAL_CATEGORY = 'muslim-goal'")

@@ -271,7 +271,7 @@ describe('§1 «الأذان يُسمع دائمًا»', () => {
     const prefs = withMuezzinAll(ADHAN_DEFAULTS, 'system', 'surayhi')
     const n = toNotification(p[0], false, 'ios', { choice: 'system', ready: BUNDLE_ONLY, adhan: { prefs, caps: { alarm: { dhuhr: true } } } }, undefined, 'ar', RIYADH.timeZone)
     expect(n.sound).toBe(bundleFile('dhuhr', 'surayhi'))
-    expect(n.extra).toMatchObject({ kind: 'dhuhr', sound: n.sound, clip: n.sound })
+    expect(n.extra).toMatchObject({ kind: 'dhuhr', sound: n.sound, clip: n.sound, at: p[0].at })
     // Android's notifications are left as they were (no new field)
     expect(toNotification(p[0], false, 'android', { choice: 'system', ready: BUNDLE_ONLY, adhan: { prefs, caps: { alarm: {} } } }).extra).toEqual({ url: p[0].url, kind: 'dhuhr' })
   })
@@ -279,13 +279,16 @@ describe('§1 «الأذان يُسمع دائمًا»', () => {
   it('the native side: carried copies leave Library/Sounds, the clip is checked at each renewal, notifications follow the alarms', () => {
     const alarm = read(`${APP}/AdhanAlarm.swift`)
     expect(alarm).toContain('static func dedupe()')
-    expect(alarm).toContain('static func syncNotifications(')
-    expect(alarm).toMatch(/c\.sound = alarmed \? nil : UNNotificationSound\(named: UNNotificationSoundName\(clip\)\)/)
-    expect(alarm).toContain('abs($0 - t) < 90')
+    // Since build 42 the notifications follow the alarms in AlertPlan.swift / AlertPlanCore.swift, at their absolute
+    // times (Talal 7 Dec, adhan.md (د); worker/test/adhan-fix-1207.test.ts): the clip back where no alarm rings, none beside one.
+    expect(read(`${APP}/AlertPlan.swift`)).toContain('c.sound = audible ? clip.map { UNNotificationSound(named: UNNotificationSoundName($0)) } : nil')
+    expect(read(`${APP}/AlertPlanCore.swift`)).toContain('abs($0 - atMs / 1000) < alarmWindowS')
+    expect(read(`${APP}/AlertPlanCore.swift`)).toContain('static let alarmWindowS: Double = 90')
     expect(alarm).toContain('AdhanAlarmConfig.dedupe()')
     expect(read(`${APP}/AlertSoundsPlugin.swift`)).toMatch(/func status\([^)]*\) \{\s*\/\/[^\n]*\n\s*AdhanAlarmConfig\.dedupe\(\)/)
-    expect(read(`${APP}/MuslimBackground.swift`)).toContain('await refresh(sync: true)')
-    expect(read(`${APP}/AdhanAlarmPlugin.swift`)).toContain('AdhanAlarmScheduler.renew(sync: true)')
+    expect(read(`${APP}/MuslimBackground.swift`)).toContain('await refresh("background")')
+    expect(alarm).toContain('await AlertPlanner.syncNow("adhan renew")')
+    expect(read(`${APP}/AdhanAlarmPlugin.swift`)).toContain('AdhanAlarmScheduler.renew()')
   })
 
   it('Android: the opening rings through the adhan service (the alarm stream) with the switch on, not as a second notification', () => {

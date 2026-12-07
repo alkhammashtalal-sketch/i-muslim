@@ -116,7 +116,9 @@ describe('«جرّب الأذان الآن» (§2.4)', () => {
     const dev = read('web/src/native/adhan-try-device.ts')
     expect(dev).toMatch(/AlertSounds\.testAlert\(\{ seconds: TEST_SECONDS, sound,/)
     const swift = read(`${APP}/AlertSoundsPlugin.swift`)
-    expect(swift).toMatch(/UNTimeIntervalNotificationTrigger\(timeInterval: seconds, repeats: false\)/)
+    // since build 42 at its absolute date, now + seconds (Talal 7 Dec, adhan.md (د); adhan-fix-1207.test.ts)
+    expect(swift).toContain('let at = (Date().timeIntervalSince1970 + seconds) * 1000')
+    expect(swift).toContain('trigger: UNCalendarNotificationTrigger(dateMatching: AlertPlanCore.components(at), repeats: false)')
     expect(swift).toMatch(/UNNotificationSound\(named: UNNotificationSoundName\(name\)\)/)
     expect(swift).toContain('CAPPluginMethod(name: "testAlert"')
     // Its identifier is not a number, so the alerts' reschedule (cancel by numeric id) never removes it.

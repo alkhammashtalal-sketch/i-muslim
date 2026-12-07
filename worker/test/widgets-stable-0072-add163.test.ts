@@ -133,7 +133,7 @@ describe('iOS', () => {
     expect(bg).toContain('for name in [UIApplication.significantTimeChangeNotification, Notification.Name.NSSystemTimeZoneDidChange]')
     expect(bg).toContain('if newBuild() { timeChanged() }')
     const fn = bg.slice(bg.indexOf('static func timeChanged()'), bg.indexOf('static func newBuild'))
-    for (const s of ['WidgetCenter.shared.reloadAllTimelines()', 'ControlCenter.shared.reloadAllControls()', 'await refresh()', 'post(name: timeChangedNotification'])
+    for (const s of ['WidgetCenter.shared.reloadAllTimelines()', 'ControlCenter.shared.reloadAllControls()', 'await refresh("time change")', 'post(name: timeChangedNotification'])
       expect(fn, s).toContain(s)
     expect(bg).toContain('"CFBundleShortVersionString"')
     expect(bg).toContain('"CFBundleVersion"')

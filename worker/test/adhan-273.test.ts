@@ -135,8 +135,10 @@ describe('add273 §1.1 every notification sound on the iPhone is a file the phon
   it('every launch plans the alerts again (so the first open after an update reschedules with the new sound)', () => {
     const src = read('web/src/native/NativeDevice.tsx')
     expect(src).toMatch(/useEffect\(\(\) => \{\s*void rescheduleAlerts\(lang\)\s*\}, \[lang\]\)/)
-    // and a reschedule cancels what is pending before scheduling the new set (notify.ts).
-    expect(read('web/src/native/notify.ts')).toMatch(/await cancelAll\(api\)\s*const shown/)
+    // and a reschedule replaces what is pending with the new set (notify.ts): Android cancels then schedules; the iPhone
+    // hands the whole set to the native side, which changes what differs (since build 42, adhan-fix-1207.test.ts).
+    expect(read('web/src/native/notify.ts')).toMatch(/await cancelAll\(api\)\s*\/\/[^\n]*\n\s*const shown/)
+    expect(read('web/src/native/notify.ts')).toContain('await api.apply({ notifications })')
   })
 })
 

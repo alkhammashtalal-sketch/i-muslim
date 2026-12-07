@@ -155,8 +155,10 @@ function asrUserInfo() {
 describe.skipIf(!swiftc)('2 «صليت» from the watch or the iPhone recorded once', () => {
   it('pressed under the entry on the watch, again on the iPhone, and under its reminder: one mark', () => {
     const entry = asrUserInfo()
-    // the reminder is a copy of the entry's userInfo (PrayerActions.reminder: c.userInfo = content.userInfo)
-    expect(read('web/ios/App/App/PrayerActions.swift')).toContain('c.userInfo = content.userInfo')
+    // the reminder is a copy of the entry's userInfo (PrayerActions.reminder), with its own time as `extra.at` since build 42
+    // (AlertPlanner.snoozeInfo keeps every other key: `var u = info`; adhan-fix-1207.test.ts)
+    expect(read('web/ios/App/App/PrayerActions.swift')).toContain('c.userInfo = AlertPlanner.snoozeInfo(content.userInfo, at: at)')
+    expect(read('web/ios/App/App/AlertPlan.swift')).toMatch(/static func snoozeInfo\(_ info: \[AnyHashable: Any\], at: Double\) -> \[AnyHashable: Any\] \{\s*var u = info/)
     const suite = `muslim.test.qa133.${process.pid}.${Date.now()}`
     const marks = run('press', suite, put(entry), put(entry), put(entry))
     expect(marks).toEqual([{ day: entry.cap_extra.day, prayer: 'asr' }])
@@ -211,8 +213,11 @@ describe.skipIf(!swiftc)('4 «ذكّرني»: one reminder per prayer and day, w
     expect(run('snoozeOf', put(entry))).toBe(a)
     const swift = read('web/ios/App/App/PrayerActions.swift')
     // one request, under that id, not repeating, ten minutes
-    expect(swift).toContain('center.add(Self.reminder(of: request.content, id: id))')
-    expect(swift).toContain('UNTimeIntervalNotificationTrigger(timeInterval: PrayerActionsCore.snoozeSeconds, repeats: false)')
+    expect(swift).toContain('let reminder = Self.reminder(of: request.content, id: id)')
+    expect(swift).toContain('(try? await center.add(reminder))')
+    // ten minutes from the press, as an absolute date since build 42 (adhan-fix-1207.test.ts)
+    expect(swift).toContain('let at = (now.timeIntervalSince1970 + PrayerActionsCore.snoozeSeconds) * 1000')
+    expect(swift).toContain('UNCalendarNotificationTrigger(dateMatching: AlertPlanCore.components(at), repeats: false)')
     expect(swift).toContain('UNNotificationRequest(identifier: id, content: c, trigger: trigger)')
     // the reminder's category has «صليت» alone, so a reminder never makes another
     expect(swift).toContain('c.categoryIdentifier = PrayerActionsCore.laterCategory')

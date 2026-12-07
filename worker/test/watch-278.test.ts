@@ -113,7 +113,13 @@ describe('(1) the entry notification', () => {
 
   it('iPhone: only the five prayers’ entries change; every other notification as before', () => {
     const f = notificationFixture(toNotification)
-    const others = Object.fromEntries(Object.entries(f).filter(([k]) => k.startsWith('ios')).map(([k, v]) => [k, (v as { extra: { kind: string } }[]).filter((n) => !['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].includes(n.extra.kind))]))
+    // Since build 42 every iPhone notification carries its own time as `extra.at` (Talal 7 Dec, adhan.md (د);
+    // adhan-fix-1207.test.ts): equal to its schedule's, and taken out here so the rest is compared as before.
+    const others = Object.fromEntries(Object.entries(f).filter(([k]) => k.startsWith('ios')).map(([k, v]) => [k, (v as { extra: { kind: string; at?: number }; schedule: { at: Date } }[]).filter((n) => !['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'].includes(n.extra.kind)).map((n) => {
+      expect(n.extra.at).toBe(n.schedule.at.getTime())
+      const { at: _at, ...extra } = n.extra
+      return { ...n, extra }
+    })]))
     expect(sha(others).slice(0, 8)).toBe(BASE.iosOthers)
   })
 
@@ -127,7 +133,7 @@ describe('(1) the entry notification', () => {
     expect(n.body).toBe('حان وقت صلاة العصر')
     expect(n.actionTypeId).toBe(PRAYER_CATEGORY)
     // and its sound named (add-on 0072-add284 «فحص الأذان»; the phone's own sound here: no clip)
-    expect(n.extra).toEqual({ url: '/today/times', kind: 'asr', prayer: 'asr', day: '2026-12-10', sound: 'default' })
+    expect(n.extra).toEqual({ url: '/today/times', kind: 'asr', prayer: 'asr', day: '2026-12-10', sound: 'default', at: asr.at })
     // English and Urdu: the language's names and digits
     const en = toNotification(asr, false, 'ios', undefined, undefined, 'en', RIYADH.timeZone) as { title: string }
     expect(en.title).toMatch(/^Asr \d{1,2}:\d{2}\s?PM$/)

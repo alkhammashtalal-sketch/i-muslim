@@ -511,10 +511,12 @@ describe('what the iPhone build carries', () => {
     expect(intent).toContain(': LiveActivityIntent')
     expect(intent).toContain('static let openAppWhenRun: Bool = false')
     expect(intent).toContain('static let isDiscoverable: Bool = false')
-    expect(intent).toMatch(/func perform\(\) async throws -> some IntentResult \{\n\s+await FajrAlarmScheduler\.renew\(\)/)
+    expect(intent).toMatch(/func perform\(\) async throws -> some IntentResult \{\n(\s+AlertLogStore\.event\([^\n]*\)\n)?\s+await FajrAlarmScheduler\.renew\(\)/)
     // Every alarm carries it, and renewals wait for each other (the open, the data and the stop may come together).
     expect(alarm).toContain('stopIntent: FajrAlarmStoppedIntent(), secondaryIntent: nil')
-    expect(alarm).toMatch(/let before = tail[\s\S]*_ = await before\?\.value[\s\S]*tail = mine/)
+    // since build 42 on the one line of every change of the alerts (AlertSerial, AlertPlan.swift; adhan-fix-1207.test.ts)
+    expect(alarm).toMatch(/static func renew\(now: Date = Date\(\)\) async -> Result \{\s*await AlertSerial\.run \{/)
+    expect(read('web/ios/App/App/AlertPlan.swift')).toMatch(/let before = tail[\s\S]*_ = await before\?\.value[\s\S]*tail = Task/)
     // The intent is found by the system in the app's metadata: it is in the app target.
     expect(read('web/ios/App/App.xcodeproj/project.pbxproj')).toMatch(/FajrAlarm\.swift in Sources/)
   })
