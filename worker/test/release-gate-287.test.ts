@@ -4,7 +4,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 // @ts-expect-error: a plain .mjs script
-import { branchStateOk, hashesIn, isDone, run, tables } from '../../scripts/release-gate.mjs'
+import { branchStateOk, hashesIn, isDone, run, SAFEGUARDS, tables } from '../../scripts/release-gate.mjs'
 
 // add-on 0072-add287 §3: the merge check before every build (scripts/release-gate.mjs), on a temporary git repository.
 const SCRIPT = path.resolve(import.meta.dirname, '../../scripts/release-gate.mjs')
@@ -30,6 +30,12 @@ beforeAll(() => {
   g('config', 'user.email', 'gate@example.invalid')
   g('config', 'user.name', 'gate test')
   g('config', 'commit.gpgsign', 'false')
+  // the release-safety safeguards (CLAUDE.md §15) in the base, so this file tests the merge check alone
+  for (const s of SAFEGUARDS as { file: string; needs: string[] }[]) {
+    const prev = fs.existsSync(path.join(dir, s.file)) ? fs.readFileSync(path.join(dir, s.file), 'utf8') : ''
+    write(s.file, `${prev}${s.needs.join('\n')}\n`)
+    g('add', s.file)
+  }
   h.base = commit('a.txt', 'a\n', 'base')
   g('branch', 'release')
   // merged: its tip is an ancestor of the release

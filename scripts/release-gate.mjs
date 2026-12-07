@@ -14,8 +14,31 @@
 //   --topics: default relay/w1/topics of the main checkout (relay/ lives outside git, in the main folder only, so a
 //   worktree finds it through git's common directory).
 // Exit 0 when nothing fails, 1 when something does, 2 on a usage error. Unit test: worker/test/release-gate-287.test.ts.
-import { execFileSync } from 'node:child_process'
+//
+// Release safety (Talal 7 Dec 11:29: «تاكد هذا الإخفاق وغيره لن يتكرر»; relay/w1/topics/release-safety.md (ج),
+// CLAUDE.md §15, docs/incidents/2026-12-07-adhan-late.md). Build 41 reached review with the Fajr adhan an hour late and
+// twice, accepted on the simulator alone. So:
+//   (d) the safeguards, in every mode: the four invariants and the 72-hour fake-clock run (worker/test/adhan-fix-1207.test.ts
+//       and its Swift harness), the source guard against interval triggers and nextTriggerDate(), «فحص الأذان»'s late
+//       warning, the incident report and CLAUDE.md's section, read from the release commit itself; any one missing fails.
+//   (e) the sensitive areas (SENSITIVE: the adhan, the alerts, the alarms, the scheduled goals, the widgets, the watch,
+//       on iOS, Android and the shared page code; texts-only `*-strings*.ts` files aside). The base is the release's
+//       merge-base with the previous release branch: the highest local `release-NNN` (1.3.3 = release-133) or
+//       `rel-X.Y.Z` below the release's own version; `--base <ref>` takes that ref's merge-base instead (when the
+//       previous version was never released, name the last one that was). Changed files there since the base:
+//         - the normal mode (internal archive, TestFlight internal) passes and prints the warning;
+//         - `--submit` (before anything goes to Apple's review or Google's production) fails unless
+//           (1) the safety tests pass now, from a clean checkout of the release, with nothing failed or skipped;
+//           (2) relay/w1/0072-review-queue/device-logs/<release>.md holds the log «انسخ السجل» copied from a real phone
+//               (`commit: <hash>` of the tested build: an ancestor of the release with no sensitive change after it),
+//               spanning ≥ 48 h of delivered alerts, no notification delivered > 2 min after its time, and no prayer
+//               with two sounds (a sounding notification and an alarm, or two of either);
+//           (3) a line «مراجعة المنسّق: مقبول …» and a line «كلمة طلال: …» in that file.
+//       With no base found, `--submit` fails (nothing proves the areas untouched); the normal mode warns.
+// Usage: node scripts/release-gate.mjs <release-branch> [--submit] [--base <ref>] [--topics <dir>] [--device-logs <dir>] [--json]
+import { execFileSync, spawnSync } from 'node:child_process'
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 
 const git = (cwd, ...args) => execFileSync('git', args, { cwd, encoding: 'utf8', maxBuffer: 256 * 1024 * 1024, stdio: ['ignore', 'pipe', 'pipe'] }).trimEnd()
@@ -90,7 +113,220 @@ export function branchStateOk(state) {
   return { ok: false }
 }
 
-export function run(release, { cwd = process.cwd(), topics } = {}) {
+// ---- release safety (d) and (e) ----
+
+/** The sensitive areas: a change here waits for the 72 hours, a real phone's 48 hours, the coordinator and Talal. */
+export const SENSITIVE = [
+  /^web\/ios\/App\/App\/(Adhan|Fajr|AlertPlan|AlertSounds|Goal|PrayerActions|MuslimBackground)[^/]*\.swift$/,
+  /^web\/ios\/App\/Shared\/PrayerPlan\.swift$/,
+  /^web\/ios\/App\/MuslimWidgets\//,
+  /^web\/ios\/App\/MuslimWatch[^/]*\//,
+  /^web\/src\/native\/(notify|bells|device|alert-plan-ios|alert-prefs|alert-sounds|alert-sounds-device|fajr-alarm|goal-device|goal-budget|pre-prayer|reminders|wird-reminder|prayer-actions|sleep-plan|adhan-[^/]*|widget-[^/]*)\.tsx?$/,
+  /^web\/src\/native\/(AdhanCheck|AdhanSettings|AlertSettings|FajrAlarmSettings)\.tsx$/,
+  /^web\/src\/native\/android\/(adhan-alarm|alert-channels)\.ts$/,
+  /^web\/src\/daily\/goal-reminders\.ts$/,
+  /^web\/android\/app\/src\/main\/java\/.*\/(adhan|goals|widget)\/[^/]+$/,
+  /^web\/android\/app\/src\/main\/java\/.*\/(AlertChannels|AlertSoundsPlugin)\.java$/,
+  /^web\/android\/app\/src\/main\/AndroidManifest\.xml$/,
+]
+/** Words only (the translations of the screens): never the times, the sounds or the scheduling. */
+const TEXT_ONLY = /-strings(-[\w]+)?\.ts$/
+export const isSensitive = (f) => !TEXT_ONLY.test(f) && SENSITIVE.some((r) => r.test(f))
+
+const SAFETY_TEST = 'worker/test/adhan-fix-1207.test.ts'
+/** The invariants kept forever (release-safety.md (ج)2): their titles in the safety test. */
+export const INVARIANTS = [
+  'invariant: no alert delivered more than 2 minutes after its time',
+  'invariant: one sound per prayer',
+  'invariant: no alert for a past time',
+  'invariant: re-open or sync 10 times leaves the pending set unchanged',
+]
+/** What must be in the release commit, in every mode. */
+export const SAFEGUARDS = [
+  { what: '(ج)2 the four invariants', file: SAFETY_TEST, needs: INVARIANTS },
+  { what: '(ج)1 the 72-hour fake-clock run', file: SAFETY_TEST, needs: ["run('sim', v)"] },
+  { what: '(ج)1 the fake-clock harness', file: 'worker/test/swift/adhan-fix-1207-main.swift', needs: ['case "sim":', 'case "reopen10":'] },
+  {
+    what: '(ج)3 the source guard',
+    file: SAFETY_TEST,
+    needs: ['source guard: no UNTimeIntervalNotificationTrigger and no nextTriggerDate()', "not.toContain('nextTriggerDate')", "not.toContain('UNTimeIntervalNotificationTrigger')", "'GoalReminders.swift'", "'AlertPlan.swift'"],
+  },
+  { what: '(ج)4 «فحص الأذان» warns of a late alert', file: 'web/src/native/AdhanCheck.tsx', needs: ['data-testid="adhan-check-late"'] },
+  { what: '(ج)4 the late rule in the log', file: 'web/ios/App/App/AlertPlanCore.swift', needs: ['static let lateMs: Double = 120_000'] },
+  { what: '(ج)6 the incident report', file: 'docs/incidents/2026-12-07-adhan-late.md', needs: [] },
+  { what: 'CLAUDE.md «سلامة الإصدارات»', file: 'CLAUDE.md', needs: ['سلامة الإصدارات'] },
+]
+
+/** A version from a release branch's name: release-134 → [1,3,4]; rel-1.3.2 → [1,3,2]. */
+export function versionOf(name) {
+  let m = name.match(/^release-(\d)(\d)(\d+)$/)
+  if (m) return m.slice(1).map(Number)
+  m = name.match(/^rel-(\d+)\.(\d+)\.(\d+)$/)
+  return m ? m.slice(1).map(Number) : null
+}
+const cmpVersion = (a, b) => a[0] - b[0] || a[1] - b[1] || a[2] - b[2]
+
+export const LATE_MS = 120_000
+export const SPAN_MS = 48 * 3_600_000
+const FIVE = new Set(['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'])
+const ISO = '(\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2}))'
+
+/** The alert lines of the copied log (AlertPlanCore.text): kind | day | type | time | scheduled | id | delivered | sound. */
+export function parseDeviceLog(text) {
+  const rows = []
+  const iso = new RegExp(`^${ISO}`)
+  for (const line of text.split('\n')) {
+    const c = line.split(' | ').map((x) => x.trim())
+    if (c.length !== 8 || !/^id /.test(c[5])) continue
+    const at = Date.parse(c[3])
+    if (!Number.isFinite(at)) continue
+    const type = c[2] === 'alarm' ? 'alarm' : /^notification with sound/.test(c[2]) ? 'sound' : /^notification/.test(c[2]) ? 'silent' : null
+    if (!type) continue
+    let delivered = null
+    let rang = false
+    const d = c[6].match(iso)
+    if (d && type !== 'alarm') delivered = Date.parse(d[1])
+    if (type === 'alarm' && (/^gone from AlarmKit by /.test(c[6]) || iso.test(c[7]))) rang = true
+    rows.push({ kind: c[0], day: c[1], type, at, id: c[5].slice(3), delivered, rang })
+  }
+  return rows
+}
+
+/** (e)(2): the copied log's verdict. */
+export function checkDeviceLog(text) {
+  const rows = parseDeviceLog(text)
+  const why = []
+  const got = rows.filter((r) => r.delivered != null || r.rang)
+  const span = got.length ? Math.max(...got.map((r) => r.at)) - Math.min(...got.map((r) => r.at)) : 0
+  if (span < SPAN_MS) why.push(`the log covers ${(span / 3_600_000).toFixed(1)} h of delivered alerts (48 h at least)`)
+  let maxLateMs = 0
+  for (const r of rows) {
+    if (r.delivered == null) continue
+    const late = r.delivered - r.at
+    maxLateMs = Math.max(maxLateMs, late)
+    if (late > LATE_MS) why.push(`${r.kind} ${r.day} id ${r.id}: delivered ${Math.round(late / 1000)} s after its time (2 min at most)`)
+  }
+  const sounds = new Map()
+  for (const r of rows) {
+    if (!FIVE.has(r.kind)) continue
+    const heard = (r.type === 'sound' && r.delivered != null) || (r.type === 'alarm' && r.rang)
+    if (!heard) continue
+    const k = `${r.kind} ${r.day !== '-' ? r.day : new Date(r.at).toISOString().slice(0, 10)}`
+    sounds.set(k, (sounds.get(k) ?? 0) + 1)
+  }
+  for (const [k, n] of sounds) if (n > 1) why.push(`${k}: ${n} sounds for one prayer`)
+  return { rows: rows.length, delivered: got.length, spanH: Math.round(span / 36_000) / 100, maxLateS: Math.round(maxLateMs / 1000), why }
+}
+
+/** (e)(1): the safety tests, run now from a clean checkout of the release; nothing failed, nothing skipped. */
+export function runSafetyTests({ top, releaseSha }) {
+  const head = git(top, 'rev-parse', 'HEAD')
+  if (head !== releaseSha) return { ok: false, why: `run --submit from a checkout of the release (HEAD is ${head.slice(0, 9)})` }
+  const dirty = git(top, 'status', '--porcelain', '--', 'worker', 'web/src', 'web/ios', 'web/android')
+  if (dirty) return { ok: false, why: 'uncommitted changes in the checkout: the tests would not be the release’s' }
+  const out = path.join(os.tmpdir(), `release-gate-${process.pid}-${Date.now()}.json`)
+  const r = spawnSync('npx', ['vitest', 'run', path.relative('worker', SAFETY_TEST), '--reporter=json', `--outputFile=${out}`], {
+    cwd: path.join(top, 'worker'),
+    encoding: 'utf8',
+    timeout: 900_000,
+  })
+  let j = null
+  try {
+    j = JSON.parse(fs.readFileSync(out, 'utf8'))
+  } catch {
+    return { ok: false, why: `the safety tests did not report (exit ${r.status})` }
+  } finally {
+    fs.rmSync(out, { force: true })
+  }
+  return testVerdict(j)
+}
+/** A vitest JSON report: passed only with tests run, none failed, none skipped or todo. */
+export function testVerdict(j) {
+  const n = { total: j.numTotalTests ?? 0, failed: j.numFailedTests ?? 0, skipped: (j.numPendingTests ?? 0) + (j.numTodoTests ?? 0), suitesFailed: j.numFailedTestSuites ?? 0 }
+  const ok = n.total > 0 && n.failed === 0 && n.skipped === 0 && n.suitesFailed === 0 && j.success !== false
+  return { ok, ...n, why: ok ? '' : `safety tests: ${n.total} run, ${n.failed} failed, ${n.skipped} skipped, ${n.suitesFailed} files failed` }
+}
+
+function safety({ top, release, releaseSha, topicsDir, submit, base, deviceLogs, runTests, failures }) {
+  const show = (f) => {
+    try {
+      return execFileSync('git', ['show', `${releaseSha}:${f}`], { cwd: top, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024, stdio: ['ignore', 'pipe', 'ignore'] })
+    } catch {
+      return null
+    }
+  }
+  // (d) the safeguards, in the release commit
+  const safeguards = SAFEGUARDS.map((g) => {
+    const text = show(g.file)
+    const missing = text == null ? ['the file'] : g.needs.filter((n) => !text.includes(n))
+    if (missing.length) failures.push({ kind: 'safeguard', where: g.file, why: `${g.what}: missing ${missing.map((m) => `«${m}»`).join(', ')}` })
+    return { what: g.what, file: g.file, ok: !missing.length }
+  })
+
+  // (e) the sensitive areas since the base
+  let baseRef = base ?? null
+  let baseFrom = base ? '--base' : null
+  if (!baseRef) {
+    const own = versionOf(release)
+    if (own) {
+      const prev = git(top, 'for-each-ref', 'refs/heads', '--format=%(refname:short)')
+        .split('\n')
+        .map((b) => ({ b, v: versionOf(b) }))
+        .filter((x) => x.v && cmpVersion(x.v, own) < 0)
+        .sort((a, b) => cmpVersion(b.v, a.v))[0]
+      if (prev) (baseRef = prev.b), (baseFrom = `previous release branch ${prev.b}`)
+    }
+  }
+  const sens = { base: null, baseFrom, changed: [], submit: !!submit, checks: [] }
+  if (baseRef) {
+    if (!gitOk(top, 'rev-parse', '--verify', '--quiet', `${baseRef}^{commit}`)) throw new Error(`no such base: ${baseRef}`)
+    sens.base = git(top, 'merge-base', baseRef, releaseSha).slice(0, 9)
+    sens.changed = git(top, 'diff', '--name-only', sens.base, releaseSha).split('\n').filter(Boolean).filter(isSensitive)
+  }
+  if (!submit) return { safeguards, sensitive: sens }
+  const fail = (why) => failures.push({ kind: 'submit', where: 'submit', why })
+  if (!sens.base) {
+    fail('no previous release branch to compare with: give --base <the last released version>')
+    return { safeguards, sensitive: sens }
+  }
+  if (!sens.changed.length) return { safeguards, sensitive: sens }
+  // (1) the tests
+  const t = runTests({ top, releaseSha })
+  sens.checks.push({ check: 'safety tests (72-hour fake clock, invariants, guard)', ok: t.ok, note: t.why || `${t.total} passed` })
+  if (!t.ok) fail(t.why)
+  // (2) the real phone's log
+  const dir = deviceLogs ?? path.join(topicsDir, '..', '0072-review-queue', 'device-logs')
+  const file = path.join(dir, `${release}.md`)
+  if (!fs.existsSync(file)) {
+    sens.checks.push({ check: 'device log', ok: false, note: `${file} absent` })
+    fail(`no device log: ${file} (the log «انسخ السجل» from a real phone, 48 h at least, with «commit: <hash>»)`)
+  } else {
+    const text = fs.readFileSync(file, 'utf8')
+    const v = checkDeviceLog(text)
+    const commit = text.match(/^\s*[-*]?\s*\**commit\**\s*:\s*`?([0-9a-f]{7,40})`?/im)?.[1]
+    if (!commit) v.why.push('no «commit: <hash>» of the build the phone ran')
+    else if (!gitOk(top, 'rev-parse', '--verify', '--quiet', `${commit}^{commit}`) || !gitOk(top, 'merge-base', '--is-ancestor', commit, releaseSha))
+      v.why.push(`the tested commit ${commit} is not in ${release}`)
+    else {
+      const after = git(top, 'diff', '--name-only', commit, releaseSha).split('\n').filter(Boolean).filter(isSensitive)
+      if (after.length) v.why.push(`sensitive changes after the tested commit ${commit}: ${after.join(', ')}`)
+    }
+    sens.checks.push({ check: 'device log', ok: !v.why.length, note: `${v.rows} alerts, ${v.delivered} delivered over ${v.spanH} h, worst +${v.maxLateS} s` })
+    for (const w of v.why) fail(`device log: ${w}`)
+    // (3) the coordinator's review and Talal's word
+    const review = text.match(/^.*مراجعة المنسّق\**\s*:(.*)$/m)
+    const reviewOk = !!review && /مقبول/.test(review[1]) && !/مرفوض|غير مقبول/.test(review[1])
+    sens.checks.push({ check: 'coordinator review', ok: reviewOk, note: review ? review[1].trim().slice(0, 80) : 'absent' })
+    if (!reviewOk) fail('no line «مراجعة المنسّق: مقبول …» in the device log')
+    const word = text.match(/^.*كلمة طلال\**\s*:(.*)$/m)
+    const wordOk = !!word && word[1].trim().length > 0
+    sens.checks.push({ check: 'Talal’s word', ok: wordOk, note: word ? word[1].trim().slice(0, 80) : 'absent' })
+    if (!wordOk) fail('no line «كلمة طلال: …» in the device log')
+  }
+  return { safeguards, sensitive: sens }
+}
+
+export function run(release, { cwd = process.cwd(), topics, submit = false, base, deviceLogs, runTests = runSafetyTests } = {}) {
   const top = git(cwd, 'rev-parse', '--show-toplevel')
   if (!gitOk(top, 'rev-parse', '--verify', '--quiet', `${release}^{commit}`)) throw new Error(`no such branch or commit: ${release}`)
   const common = path.resolve(top, git(top, 'rev-parse', '--git-common-dir'))
@@ -181,7 +417,8 @@ export function run(release, { cwd = process.cwd(), topics } = {}) {
       }
     }
   }
-  return { release, releaseSha: releaseSha.slice(0, 9), topicsDir, topicsFound: fs.existsSync(topicsDir), listFound: fs.existsSync(listFile), branches, done, failures }
+  const safe = safety({ top, release, releaseSha, topicsDir, submit, base, deviceLogs, runTests, failures })
+  return { release, releaseSha: releaseSha.slice(0, 9), topicsDir, topicsFound: fs.existsSync(topicsDir), listFound: fs.existsSync(listFile), branches, done, ...safe, failures }
 }
 
 export function report(r) {
@@ -197,27 +434,46 @@ export function report(r) {
   out.push('')
   out.push(`(b) «تم» rows checked: ${r.done.length}, failing: ${r.done.filter((d) => !d.ok).length}`)
   out.push('')
+  out.push(`(d) release-safety safeguards in ${r.release}: ${r.safeguards.length - r.safeguards.filter((g) => !g.ok).length}/${r.safeguards.length}`)
+  for (const g of r.safeguards.filter((x) => !x.ok)) out.push(`  missing: ${g.what} (${g.file})`)
+  out.push('')
+  const s = r.sensitive
+  out.push(`(e) sensitive areas (adhan, alerts, alarms, goals, widgets, watch) since ${s.base ? `${s.base} (merge-base with ${s.baseFrom})` : 'an unknown base'}: ${s.changed.length} files`)
+  for (const f of s.changed.slice(0, 40)) out.push(`  ${f}`)
+  if (s.changed.length > 40) out.push(`  … and ${s.changed.length - 40} more (--json lists them all)`)
+  if (!s.base) out.push('  WARNING: no previous release branch found; give --base <the last released version>.')
+  if (s.changed.length && !s.submit)
+    out.push(
+      '  WARNING: an internal build may go on; submission to Apple or Google waits for the 72-hour fake-clock run, a real phone\'s 48-hour log, the coordinator\'s review and Talal\'s word (--submit; CLAUDE.md §15).',
+    )
+  for (const c of s.checks) out.push(`  ${c.ok ? 'ok ' : 'NO '} ${c.check}: ${c.note}`)
+  out.push('')
   out.push(`(c) failures: ${r.failures.length}`)
   for (const f of r.failures) out.push(`  ${f.kind === 'branch' ? f.branch : f.where}${f.hash ? ` ${f.hash}` : ''}: ${f.why}`)
   out.push('')
-  out.push(r.failures.length ? 'FAIL: the build waits until each line above is merged or marked.' : 'PASS')
+  out.push(r.failures.length ? 'FAIL: the build waits until each line above is merged, marked or met.' : s.changed.length && !s.submit ? 'PASS (internal only: see the warning in (e))' : 'PASS')
   return out.join('\n')
 }
 
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)
 if (isMain) {
   const args = process.argv.slice(2)
-  const ti = args.indexOf('--topics')
-  const topics = ti >= 0 ? args[ti + 1] : undefined
+  const valued = ['--topics', '--base', '--device-logs']
+  const opt = (k) => {
+    const i = args.indexOf(k)
+    return i >= 0 ? args[i + 1] : undefined
+  }
+  const taken = new Set(valued.map((k) => args.indexOf(k)).filter((i) => i >= 0).map((i) => i + 1))
   const json = args.includes('--json')
-  const release = args.filter((a, i) => !a.startsWith('--') && (ti < 0 || i !== ti + 1))[0]
-  if (!release) {
-    console.error('usage: node scripts/release-gate.mjs <release-branch> [--topics <dir>] [--json]')
+  const submit = args.includes('--submit')
+  const release = args.filter((a, i) => !a.startsWith('--') && !taken.has(i))[0]
+  if (!release || valued.some((k) => args.includes(k) && !opt(k))) {
+    console.error('usage: node scripts/release-gate.mjs <release-branch> [--submit] [--base <ref>] [--topics <dir>] [--device-logs <dir>] [--json]')
     process.exit(2)
   }
   let r
   try {
-    r = run(release, { topics })
+    r = run(release, { topics: opt('--topics'), submit, base: opt('--base'), deviceLogs: opt('--device-logs') })
   } catch (e) {
     console.error(`release-gate: ${e.message}`)
     process.exit(2)
