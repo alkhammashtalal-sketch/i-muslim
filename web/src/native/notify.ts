@@ -31,7 +31,15 @@ import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
 import { budgetPlan } from './goal-budget'
 
-export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'>
+export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'> & {
+  /** The iPhone (alert-plan-ios.ts, native AlertPlan.swift; Talal 7 Dec, relay/w1/topics/adhan.md (د)): the whole plan in
+   *  one call, added with absolute dates and compared with what is pending (only what differs changes), on the native
+   *  side's one serial line. Absent (Android, the web): the plugin's cancel and schedule, as before. */
+  apply?: (o: { notifications: Record<string, unknown>[] }) => Promise<unknown>
+}
+/** Nothing is ever handed to the system for a time at or before now + this (the coordinator's review of 7 Dec, point 4:
+ *  the plugin delivers a past `at` at once, so a late plan would ring an old alert). */
+export const PAST_MARGIN_MS = 5_000
 /** The bells, the portion reminder, (add-on 0072-add18 §2) the morning and evening adhkar reminders, (add-on
  *  0072-add30 §5) the optional reminders: Friday, the fasting days, the Name of the day, and (add-on 0072-add68 §3) the
  *  alert before the five prayers, and (add-on 0072-add160 §ب10) the gentle reminders of the calendar's seasons. */
@@ -162,6 +170,9 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
     ...levelOf(a.kind, platform, ts),
     ...entry,
   }
+  // iPhone (Talal 7 Dec, adhan.md (د)): the alert's own time in its extra, the one time the native side ever reads back
+  // (AlertPlan.swift: the sync, «فحص الأذان», the log), never a trigger's «next date». Android is left as it was.
+  if (platform === 'ios') n.extra = { ...n.extra, at: a.at }
   // iPhone, a prayer's entry (add-on 0072-add284 §1): its sound named in its extra too, so «فحص الأذان» reads the pending
   // ones back against the chosen sound (adhan-always.ts staleSounds), and as `clip`, which the native side
   // (AdhanAlarm.swift syncNotifications) takes off while an adhan alarm rings that minute and gives back when it is gone.
@@ -192,7 +203,7 @@ export const toGoalNotification = (a: GoalAlert, exact: boolean, platform?: Aler
     body: a.body,
     schedule: { at: new Date(a.at), allowWhileIdle: true },
     isExactNotification: exact,
-    extra: { url: a.url, kind: 'goal', goal: a.goal, day: a.day, ...(held ? { alarm: true } : {}) } as Record<string, unknown>,
+    extra: { url: a.url, kind: 'goal', goal: a.goal, day: a.day, ...(held ? { alarm: true } : {}), ...(ios ? { at: a.at } : {}) } as Record<string, unknown>,
     ...(platform === 'android' ? ANDROID_ICON : {}),
     ...sound,
     ...(ios ? { actionTypeId: GOAL_CATEGORY } : {}),
@@ -213,10 +224,16 @@ export type GoalSide = { alerts: GoalAlert[]; alarms?: (wanted: GoalAlert[]) => 
  * budget with them (goal-budget.ts). Returns how many are pending now.
  */
 export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertContext, now = new Date(), onPlan?: (plan: PlannedAlert[]) => Promise<unknown>, goals?: GoalSide): Promise<number> {
+  // The plan's clock: `now` moved on by the time this call has taken, so the last filter before the system sees the
+  // moment of handing over, not of planning (point 4 of the 7 Dec review).
+  const started = Date.now()
+  const clock = () => now.getTime() + (Date.now() - started)
+  const ahead = <T extends { at: number }>(xs: T[]) => xs.filter((x) => x.at > clock() + PAST_MARGIN_MS)
   const goalAlerts = goals?.alerts ?? []
   const settingsOn = anyOn(prefs) && !!ctx.place
   if ((!settingsOn && !goalAlerts.length) || (await api.checkPermissions()).display !== 'granted') {
-    await cancelAll(api)
+    if (api.apply) await api.apply({ notifications: [] })
+    else await cancelAll(api)
     await onPlan?.([])
     // A goal's alarm needs no notification permission (AlarmKit asks its own): set after the prayers', or taken away.
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
@@ -226,12 +243,27 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
   const { base, goals: chosen } = budgetPlan(plan, goalAlerts, now.getTime())
   const exact = await exactAllowed(api, ctx.platform)
+  const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
+  if (api.apply) {
+    // The iPhone (Talal 7 Dec, adhan.md (د)): the prayers' alarms first (Android's service has its own path below), then
+    // the goals', then the whole set of notifications in one call, which the native side compares with what is pending
+    // and silences beside the alarms it now sees (AlertPlan.swift), all on its one serial line.
+    // The alarms failing never leaves the phone without its notifications (they then keep their sound).
+    await Promise.resolve(onPlan?.(plan)).catch(() => undefined)
+    const held = goals?.alarms ? await goals.alarms(goalAlarms).catch(() => new Set<number>()) : new Set<number>()
+    const shown = ahead(base.filter((a) => !alarmRings(a, ctx)))
+    const rest = ahead(chosen)
+    const notifications = [...shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)), ...rest.map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))]
+    await api.apply({ notifications })
+    return shown.length + rest.length
+  }
   await cancelAll(api)
-  const shown = base.filter((a) => !alarmRings(a, ctx))
+  // Android and the web: as before, with nothing at or before now + 5 s (point 4).
+  const shown = ahead(base.filter((a) => !alarmRings(a, ctx)))
+  const later = ahead(chosen)
   const notifications: Parameters<NotifyApi['schedule']>[0]['notifications'] = shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone))
   // With no goal alarm to set, everything in one call, as before.
-  const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
-  if (!goals?.alarms) notifications.push(...chosen.map((a) => toGoalNotification(a, exact, ctx.platform)))
+  if (!goals?.alarms) notifications.push(...later.map((a) => toGoalNotification(a, exact, ctx.platform)))
   if (notifications.length) await api.schedule({ notifications })
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
   await onPlan?.(plan)
@@ -239,10 +271,10 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     // The prayers' alarms are set: now the goals' (add-on 0072-add280 §4, prayers first), then the goals' notifications
     // in the room the budget gave them, quiet beside an alarm AlarmKit holds (never two alerts for one reminder).
     const held = await goals.alarms(goalAlarms).catch(() => new Set<number>())
-    const rest = chosen.map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))
+    const rest = ahead(later).map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))
     if (rest.length) await api.schedule({ notifications: rest })
   }
-  return shown.length + chosen.length
+  return shown.length + later.length
 }
 
 /**
