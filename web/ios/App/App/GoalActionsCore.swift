@@ -142,7 +142,8 @@ enum GoalActionsCore {
         if let data = try? JSONEncoder().encode(items) { d.set(data, forKey: key) }
     }
 
-    /// The kept reminders that belong in the pending set now: ahead of `now`, within the horizon, not a day marked done,
+    /// The kept reminders that belong in the pending set now: more than 5 s ahead of `now` (AlertPlanCore.marginMs, the
+    /// coordinator's review of 7 Dec: nothing at or before now + 5 s is ever added), within the horizon, not a day marked done,
     /// not already pending; in time order, no more than the room the 64 leave. `now` in milliseconds.
     static func topUp(items: [Item], pending: Set<String>, pendingCount: Int, inbox: [Mark], now: Double,
                       horizonDays: Int = horizonDays, limit: Int = pendingLimit) -> [Item] {
@@ -152,7 +153,7 @@ enum GoalActionsCore {
         let end = now + Double(horizonDays) * dayMs
         var seen = Set<Int>()
         let wanted = items
-            .filter { $0.at > now + 1000 && $0.at <= end && !pending.contains(String($0.id)) && !done.contains("\($0.goal)|\($0.day)") }
+            .filter { $0.at > now + 5000 && $0.at <= end && !pending.contains(String($0.id)) && !done.contains("\($0.goal)|\($0.day)") }
             .sorted { $0.at < $1.at || ($0.at == $1.at && $0.id < $1.id) }
             .filter { seen.insert($0.id).inserted }
         return Array(wanted.prefix(room))

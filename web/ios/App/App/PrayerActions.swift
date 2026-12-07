@@ -48,6 +48,8 @@ final class PrayerActions: NSObject, UNUserNotificationCenterDelegate {
 
     func userNotificationCenter(_ center: UNUserNotificationCenter, willPresent notification: UNNotification,
                                 withCompletionHandler completionHandler: @escaping (UNNotificationPresentationOptions) -> Void) {
+        // The log (AlertPlan.swift, point 7 of the 7 Dec review): the system's own delivery date, the app open.
+        AlertLogStore.delivered(notification, via: "willPresent")
         if let n = next, n.responds(to: #selector(UNUserNotificationCenterDelegate.userNotificationCenter(_:willPresent:withCompletionHandler:))) {
             n.userNotificationCenter?(center, willPresent: notification, withCompletionHandler: completionHandler)
         } else {
@@ -58,6 +60,7 @@ final class PrayerActions: NSObject, UNUserNotificationCenterDelegate {
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse,
                                 withCompletionHandler completionHandler: @escaping () -> Void) {
         let action = response.actionIdentifier
+        AlertLogStore.delivered(response.notification, via: "didReceive")
         // A goal's «تم» or «ذكّرني» (add-on 0072-add280 §3), the same way, the app perhaps not running.
         if GoalActions.handles(action) {
             GoalActions.handle(response, center: center, completion: completionHandler)
@@ -85,25 +88,32 @@ final class PrayerActions: NSObject, UNUserNotificationCenterDelegate {
             return
         }
         let id = mark.map(PrayerActionsCore.snoozeID) ?? PrayerActionsCore.snoozeID(original: request.identifier)
-        center.add(Self.reminder(of: request.content, id: id)) { _ in completionHandler() }
+        let reminder = Self.reminder(of: request.content, id: id)
+        // On the one line of every change of the alerts (AlertSerial, AlertPlan.swift).
+        Task { @MainActor in
+            _ = await AlertSerial.run { (try? await center.add(reminder)) != nil }
+            completionHandler()
+        }
     }
 
     func userNotificationCenter(_ center: UNUserNotificationCenter, openSettingsFor notification: UNNotification?) {
         next?.userNotificationCenter?(center, openSettingsFor: notification)
     }
 
-    /// The prayer's notification again in ten minutes: its words and data, the calm tone, «صليت» alone under it.
-    static func reminder(of content: UNNotificationContent, id: String) -> UNNotificationRequest {
+    /// The prayer's notification again in ten minutes: its words and data, the calm tone, «صليت» alone under it. Its
+    /// time is absolute like every other (now + ten minutes, `extra.at`; AlertPlan.swift), marked `snooze`.
+    static func reminder(of content: UNNotificationContent, id: String, now: Date = Date()) -> UNNotificationRequest {
         let c = UNMutableNotificationContent()
         c.title = content.title
         c.subtitle = content.subtitle
         c.body = content.body
-        c.userInfo = content.userInfo
+        let at = (now.timeIntervalSince1970 + PrayerActionsCore.snoozeSeconds) * 1000
+        c.userInfo = AlertPlanner.snoozeInfo(content.userInfo, at: at)
         c.threadIdentifier = content.threadIdentifier
         c.categoryIdentifier = PrayerActionsCore.laterCategory
         c.sound = UNNotificationSound(named: UNNotificationSoundName(PrayerActionsCore.calmSound))
         if #available(iOS 15.0, *) { c.interruptionLevel = content.interruptionLevel }
-        let trigger = UNTimeIntervalNotificationTrigger(timeInterval: PrayerActionsCore.snoozeSeconds, repeats: false)
+        let trigger = UNCalendarNotificationTrigger(dateMatching: AlertPlanCore.components(at), repeats: false)
         return UNNotificationRequest(identifier: id, content: c, trigger: trigger)
     }
 

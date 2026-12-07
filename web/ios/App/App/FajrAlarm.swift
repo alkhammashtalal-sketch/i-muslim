@@ -111,18 +111,16 @@ enum FajrAlarmScheduler {
     /// Put the system's alarms in line with the choice and the app's times: nothing when it is off or not allowed;
     /// otherwise the next `FajrAlarmConfig.days` Fajrs. Alarms already right are kept; AlarmKit's own limit
     /// (AlarmManager.AlarmError.maximumLimitReached) stops the adding and is reported.
-    /// One renewal at a time (the open, the widgets' data and the stop can come together): each waits for the one before.
-    @MainActor private static var tail: Task<Result, Never>?
-
+    /// One renewal at a time (the open, the widgets' data and the stop can come together), on the one line of every
+    /// change of the alerts (AlertSerial, AlertPlan.swift); then the prayers' notifications follow the alarms, Fajr's
+    /// entry silent beside this alarm too (point 5 of the coordinator's review, 7 Dec: «لا استثناء»).
     @MainActor @discardableResult
     static func renew(now: Date = Date()) async -> Result {
-        let before = tail
-        let mine = Task { () -> Result in
-            _ = await before?.value
-            return await renewNow(now: now)
+        await AlertSerial.run {
+            let r = await renewNow(now: now)
+            await AlertPlanner.syncNow("fajr alarm renew")
+            return r
         }
-        tail = mine
-        return await mine.value
     }
 
     private static func renewNow(now: Date) async -> Result {
@@ -182,6 +180,7 @@ struct FajrAlarmStoppedIntent: LiveActivityIntent {
     init() {}
 
     func perform() async throws -> some IntentResult {
+        AlertLogStore.event("fajr alarm stopped (stop intent)")
         await FajrAlarmScheduler.renew()
         return .result()
     }

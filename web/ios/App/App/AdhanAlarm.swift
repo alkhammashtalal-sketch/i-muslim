@@ -16,7 +16,7 @@ import AlarmKit
 //   - the system's permission is asked only from the person's tap on «الأذان كاملًا» (AdhanAlarmPlugin.configure with
 //     ask), with NSAlarmKitUsageDescription in the app's languages;
 //   - one-time alarms (Alarm.Schedule.fixed) from widgets.json, renewed on every open, every write of the times, the
-//     background refresh, and every stop (AdhanAlarmStoppedIntent runs in the app's process);
+//     background refresh, and every stop (AdhanAlarmStoppedIntent runs in the app's process), on AlertSerial's one line;
 //   - no countdown and no snooze.
 // Apple documents no length for an alarm's sound (developer.apple.com/documentation/alarmkit/alarmmanager/
 // alarmconfiguration: «You can also include custom sounds for your alarm»), so whether a file longer than 30 seconds
@@ -130,25 +130,23 @@ enum AdhanAlarmScheduler {
                       stopIntent: AdhanAlarmStoppedIntent(), secondaryIntent: nil, sound: .named(sound))
     }
 
-    @MainActor private static var tail: Task<Result, Never>?
-
-    /// One renewal at a time, as FajrAlarmScheduler.renew. The goals' alarms (add-on 0072-add280) are set in it, after
-    /// the adhan's: one scheduler, the prayers first. AlarmKit's limit has no number (maximumLimitReached; «There is no
-    /// set number as a limit», Apple's AlarmKit FAQ, developer.apple.com/forums/thread/797158): when a prayer's alarm
-    /// meets it while goals' alarms are set, those go, the prayers' are set again, and no goal alarm is set this time.
+    /// One renewal at a time, on the one line every change of the alerts takes (AlertSerial, AlertPlan.swift: the page's
+    /// plan, the background refresh, an alarm's stop, the Fajr alarm). The goals' alarms (add-on 0072-add280) are set in
+    /// it, after the adhan's: one scheduler, the prayers first. AlarmKit's limit has no number (maximumLimitReached;
+    /// «There is no set number as a limit», Apple's AlarmKit FAQ, developer.apple.com/forums/thread/797158): when a
+    /// prayer's alarm meets it while goals' alarms are set, those go, the prayers' are set again, and no goal alarm is
+    /// set this time. Then the prayers' notifications follow the alarms as they now are (AlertPlanner.syncNow), always:
+    /// since build 42 every request has its absolute time, so a sync never moves one (Talal 7 Dec, adhan.md (د)).
+    /// `sync` is kept for the callers' words; the sync runs either way.
     @MainActor @discardableResult
-    static func renew(now: Date = Date(), sync: Bool = false) async -> Result {
-        let before = tail
-        let mine = Task { () -> Result in
-            _ = await before?.value
+    static func renew(now: Date = Date(), sync: Bool = true) async -> Result {
+        await AlertSerial.run {
             var r = await renewNow(now: now)
             if r.limit && GoalAlarmScheduler.cancelAll() { r = await renewNow(now: now) }
             r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit)
-            if sync { await syncNotifications() }
+            await AlertPlanner.syncNow("adhan renew")
             return r
         }
-        tail = mine
-        return await mine.value
     }
 
     private static func renewNow(now: Date) async -> Result {
@@ -188,11 +186,13 @@ enum AdhanAlarmScheduler {
         var scheduled = existing.count - diff.cancel.count
         var limit = false
         var failure: String?
+        var added: [PrayerPlan.PrayerSlot] = []
         for slot in diff.add {
             guard let id = PrayerPlan.adhanID(day: slot.day, prayer: slot.prayer), let sound = cfg.sounds[slot.prayer] else { continue }
             do {
                 _ = try await AlarmManager.shared.schedule(id: id, configuration: configuration(slot, sound: sound, stop: cfg.stop))
                 scheduled += 1
+                added.append(slot)
             } catch AlarmManager.AlarmError.maximumLimitReached {
                 limit = true
                 break
@@ -202,49 +202,25 @@ enum AdhanAlarmScheduler {
             }
         }
         UserDefaults.standard.set(signature, forKey: AdhanAlarmConfig.signatureKey)
+        // The log (point 7): each alarm set, its prayer's time and when it was set.
+        if !added.isEmpty || !diff.cancel.isEmpty {
+            AlertLogStore.edit { log, t in
+                for slot in added {
+                    guard let id = PrayerPlan.adhanID(day: slot.day, prayer: slot.prayer) else { continue }
+                    AlertPlanCore.planned(&log, id: id.uuidString, kind: slot.prayer, day: slot.day, type: "alarm", at: slot.at, audible: true, now: t)
+                }
+                AlertPlanCore.event(&log, "adhan alarms set=\(added.count) cancelled=\(diff.cancel.count) limit=\(limit) error=\(failure ?? "-")", now: t)
+            }
+        }
         return Result(scheduled: scheduled, limit: limit, error: failure)
     }
 }
 
-@available(iOS 26.0, *)
-extension AdhanAlarmScheduler {
-    /// No adhan twice (add-on 0072-add284, Talal 4 Dec 18:43: «إن رنّ المنبّه لا يُسمع الإشعار فوقه»): a prayer's pending
-    /// notification whose time an adhan alarm of ours rings (within 90 s) goes without its sound; one whose alarm is gone
-    /// (the permission withdrawn, the alarm not set, past the alarms' days) has its clip back, so the notification is the
-    /// adhan wherever no alarm is. The clip is the name the app gave in its extra (`clip`, notify.ts). Run after the app
-    /// plans (the plugin's configure), from the background refresh and from a stop; never while the page plans.
-    static func syncNotifications(now: Date = Date()) async {
-        let center = UNUserNotificationCenter.current()
-        let authorized = AlarmManager.shared.authorizationState == .authorized
-        let keep = AdhanAlarmConfig.load().keepSound == true
-        let alarms: [Double] = authorized ? ours().compactMap { a in
-            if case .fixed(let d)? = a.schedule { return d.timeIntervalSince1970 }
-            return nil
-        } : []
-        var silenced = 0
-        var restored = 0
-        for r in await center.pendingNotificationRequests() {
-            guard let extra = r.content.userInfo["cap_extra"] as? [String: Any], let kind = extra["kind"] as? String,
-                  PrayerPlan.adhanPrayers.contains(kind), let clip = extra["clip"] as? String, !clip.isEmpty,
-                  let at = (r.trigger as? UNTimeIntervalNotificationTrigger)?.nextTriggerDate() ?? (r.trigger as? UNCalendarNotificationTrigger)?.nextTriggerDate()
-            else { continue }
-            let t = at.timeIntervalSince1970
-            let alarmed = !keep && alarms.contains { abs($0 - t) < 90 }
-            if alarmed == (r.content.sound == nil) { continue }
-            let wait = at.timeIntervalSince(now)
-            guard wait > 1, let c = r.content.mutableCopy() as? UNMutableNotificationContent else { continue }
-            c.sound = alarmed ? nil : UNNotificationSound(named: UNNotificationSoundName(clip))
-            var e = extra
-            e["alarm"] = alarmed
-            c.userInfo["cap_extra"] = e
-            do {
-                try await center.add(UNNotificationRequest(identifier: r.identifier, content: c, trigger: UNTimeIntervalNotificationTrigger(timeInterval: wait, repeats: false)))
-                if alarmed { silenced += 1 } else { restored += 1 }
-            } catch {}
-        }
-        NSLog("[adhan] sync notifications alarms=%ld silenced=%ld restored=%ld keepSound=%@", alarms.count, silenced, restored, keep ? "true" : "false")
-    }
-}
+// «No adhan twice» (add-on 0072-add284, Talal 4 Dec 18:43: «إن رنّ المنبّه لا يُسمع الإشعار فوقه»): the prayers'
+// notifications follow the alarms in AlertPlanner.syncNow (AlertPlan.swift, AlertPlanCore.swift), at the end of every
+// renewal. Build 41's syncNotifications read each request's time from UNTimeIntervalNotificationTrigger.nextTriggerDate()
+// («now + interval») and re-added it with that wait: every sync after the plan moved the prayer later by the time since
+// the plan and gave it its adhan back beside the alarm (the Fajr adhan at 6:29 for 5:22, Talal 7 Dec). Gone.
 
 /// «جرّب الآن» (add-on 0072-add284 §1): one alarm `seconds` ahead with the clip a prayer's alarm rings, under an id of its
 /// own (not «MUSLIM AD…»), so the prayers' renewal never touches it; it is gone once it has rung or been stopped.
@@ -275,7 +251,8 @@ struct AdhanAlarmStoppedIntent: LiveActivityIntent {
     init() {}
 
     func perform() async throws -> some IntentResult {
-        await AdhanAlarmScheduler.renew(sync: true)
+        AlertLogStore.event("adhan alarm stopped (stop intent)")
+        await AdhanAlarmScheduler.renew()
         return .result()
     }
 }

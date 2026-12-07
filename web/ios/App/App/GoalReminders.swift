@@ -57,7 +57,12 @@ enum GoalActions {
             return
         }
         let id = mark.map(GoalActionsCore.snoozeID) ?? GoalActionsCore.snoozeID(original: request.identifier)
-        center.add(reminder(of: request.content, id: id)) { _ in completion() }
+        let r = reminder(of: request.content, id: id)
+        // On the one line of every change of the alerts (AlertSerial, AlertPlan.swift).
+        Task { @MainActor in
+            _ = await AlertSerial.run { (try? await center.add(r)) != nil }
+            completion()
+        }
     }
 
     /// The goal's day is done: its other reminders of that day, its «ذكّرني» and its alarms go (the renewal reads the box).
@@ -81,16 +86,17 @@ enum GoalActions {
     }
 
     /// The reminder again in ten minutes: its words, data, sound and level, «تم» alone under it.
-    static func reminder(of content: UNNotificationContent, id: String) -> UNNotificationRequest {
+    static func reminder(of content: UNNotificationContent, id: String, now: Date = Date()) -> UNNotificationRequest {
         let c = UNMutableNotificationContent()
         c.title = content.title
         c.body = content.body
-        c.userInfo = content.userInfo
+        let at = (now.timeIntervalSince1970 + GoalActionsCore.snoozeSeconds) * 1000
+        c.userInfo = AlertPlanner.snoozeInfo(content.userInfo, at: at)
         c.threadIdentifier = content.threadIdentifier
         c.categoryIdentifier = GoalActionsCore.laterCategory
         c.sound = content.sound
         if #available(iOS 15.0, *) { c.interruptionLevel = content.interruptionLevel }
-        let trigger = UNTimeIntervalNotificationTrigger(timeInterval: GoalActionsCore.snoozeSeconds, repeats: false)
+        let trigger = UNCalendarNotificationTrigger(dateMatching: AlertPlanCore.components(at), repeats: false)
         return UNNotificationRequest(identifier: id, content: c, trigger: trigger)
     }
 
@@ -101,9 +107,10 @@ enum GoalActions {
         c.title = item.title
         c.body = item.body
         let at = Date(timeIntervalSince1970: item.at / 1000)
-        var extra: [String: Any] = ["url": "/today/goals", "kind": "goal", "goal": item.goal, "day": item.day]
+        // `extra.at`, the one time ever read back, and the plan's version (AlertPlan.swift): an absolute date.
+        var extra: [String: Any] = ["url": "/today/goals", "kind": "goal", "goal": item.goal, "day": item.day, "at": item.at]
         if held { extra["alarm"] = true }
-        c.userInfo = ["cap_extra": extra, "cap_schedule": ["at": ISO8601DateFormatter().string(from: at)]]
+        c.userInfo = ["cap_extra": extra, "cap_schedule": ["at": at], "muslim_plan": AlertPlanCore.version, "muslim_fp": "topup"]
         c.categoryIdentifier = GoalActionsCore.category
         let quiet = held || item.sound == "silent"
         switch quiet ? "silent" : item.sound {
@@ -115,8 +122,7 @@ enum GoalActions {
         if #available(iOS 15.0, *) {
             if quiet { c.interruptionLevel = .passive } else if item.style == "alarm" { c.interruptionLevel = .timeSensitive }
         }
-        let parts = Calendar.current.dateComponents([.year, .month, .day, .hour, .minute, .second], from: at)
-        return UNNotificationRequest(identifier: String(item.id), content: c, trigger: UNCalendarNotificationTrigger(dateMatching: parts, repeats: false))
+        return UNNotificationRequest(identifier: String(item.id), content: c, trigger: UNCalendarNotificationTrigger(dateMatching: AlertPlanCore.components(item.at), repeats: false))
     }
 
     /// The background refresh: the kept reminders of the days ahead into the room left, never more.

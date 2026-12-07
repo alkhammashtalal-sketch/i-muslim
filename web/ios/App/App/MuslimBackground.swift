@@ -19,7 +19,7 @@ enum MuslimBackground {
         BGTaskScheduler.shared.register(forTaskWithIdentifier: refreshID, using: nil) { task in
             guard let task = task as? BGAppRefreshTask else { task.setTaskCompleted(success: false); return }
             let work = Task {
-                await refresh(sync: true)
+                await refresh("background")
                 task.setTaskCompleted(success: true)
             }
             task.expirationHandler = { work.cancel() }
@@ -28,7 +28,7 @@ enum MuslimBackground {
         // Every open (the app has scenes, so UIApplicationDelegate's applicationDidBecomeActive is not called; the
         // notification is posted all the same).
         NotificationCenter.default.addObserver(forName: UIApplication.didBecomeActiveNotification, object: nil, queue: .main) { _ in
-            Task { await refresh() }
+            Task { await refresh("open") }
         }
         // Never a stale time (add-on 0072-add163 §٥, idea #2): the clock, the time zone or the day changing, and the first
         // launch of a new version, rebuild every widget's timeline and control, set the alarms again, and tell the page
@@ -43,6 +43,10 @@ enum MuslimBackground {
         for name in [UIApplication.significantTimeChangeNotification, Notification.Name.NSSystemTimeZoneDidChange] {
             NotificationCenter.default.addObserver(forName: name, object: nil, queue: .main) { _ in timeChanged() }
         }
+        // Point 6 of the review (7 Dec): the first launch after the update from build 41 (or any launch) brings every
+        // request of an older version to its absolute time or removes it, before anything else (AlertPlanner.syncNow);
+        // the page plans the whole set again when it opens.
+        Task { @MainActor in await AlertPlanner.sync("launch") }
         if newBuild() { timeChanged() }
     }
 
@@ -53,7 +57,7 @@ enum MuslimBackground {
     static func timeChanged() {
         if #available(iOS 14.0, *) { WidgetCenter.shared.reloadAllTimelines() }
         if #available(iOS 18.0, *) { ControlCenter.shared.reloadAllControls() }
-        Task { await refresh() }
+        Task { await refresh("time change") }
         NotificationCenter.default.post(name: timeChangedNotification, object: nil)
     }
 
@@ -68,28 +72,32 @@ enum MuslimBackground {
         return true
     }
 
-    /// The work itself: the alarms' days ahead, and the end of a countdown whose time has come; then the next refresh.
-    /// `sync`: the prayers' notifications follow the alarms (no adhan twice, add-on 0072-add284); only where the page is
-    /// not planning them at the same moment (the background refresh).
-    static func refresh(sync: Bool = false) async {
+    /// The work itself: the alarms' days ahead, the prayers' notifications following them, and the end of a countdown
+    /// whose time has come; then the next refresh. Every renewal ends with the sync (AlertPlanner.syncNow), on the one
+    /// line (AlertSerial): since build 42 a request's time is absolute, so the sync is safe while the page plans too.
+    @MainActor
+    static func refresh(_ reason: String = "refresh") async {
+        var renewed = false
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             // The prayers' alarms first (add-on 0072-add280 §4): AlarmKit's limit has no number (maximumLimitReached), so
             // when the Fajr alarm meets it while goals' alarms are set, those go and the Fajr alarm is set again.
             if await FajrAlarmScheduler.renew().limit, GoalAlarmScheduler.cancelAll() { await FajrAlarmScheduler.renew() }
             // The adhan's alarms, then the goals' in the same renewal (AdhanAlarmScheduler.renew: one scheduler).
-            await AdhanAlarmScheduler.renew(sync: sync)
+            await AdhanAlarmScheduler.renew()
+            renewed = true
         }
         #endif
+        if !renewed { await AlertPlanner.sync(reason) }
         // The goals' reminders of the days ahead into the room the 64 leave, never in a prayer's place (add280 §4).
-        await GoalActions.topUp()
+        await AlertSerial.run { await GoalActions.topUp() }
         if #available(iOS 16.2, *) { await PrayerCountdownRunner.endPast() }
         schedule()
     }
 
     /// The app wrote new times (a new place, method, day): set the alarms again from them, at once.
     static func dataChanged() {
-        Task { await refresh() }
+        Task { await refresh("data changed") }
     }
 
     /// Ask for the next refresh: at a running countdown's prayer, else in twelve hours, and only while there is

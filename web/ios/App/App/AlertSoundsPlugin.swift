@@ -478,7 +478,11 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
         content.body = call.getString("body") ?? ""
         // "none": the adhan's alarm rings this test (add-on 0072-add284), so the notification beside it has no sound.
         content.sound = name == "none" ? nil : found != nil ? UNNotificationSound(named: UNNotificationSoundName(name)) : .default
-        if let extra = call.getObject("extra") { content.userInfo = ["cap_extra": extra] }
+        // An absolute date like every alert since build 42 (AlertPlan.swift), its time in `extra.at`.
+        let at = (Date().timeIntervalSince1970 + seconds) * 1000
+        var extra = (call.getObject("extra").flatMap { AlertPlanner.plist($0) as? [String: Any] }) ?? [:]
+        extra["at"] = at
+        content.userInfo = ["cap_extra": extra, "muslim_plan": AlertPlanCore.version]
         let center = UNUserNotificationCenter.current()
         center.getNotificationSettings { s in
             let auth = Self.authName(s.authorizationStatus)
@@ -488,9 +492,14 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
                 call.resolve(["ok": false, "error": "denied", "auth": auth, "sound": sound])
                 return
             }
-            let req = UNNotificationRequest(identifier: Self.testID, content: content, trigger: UNTimeIntervalNotificationTrigger(timeInterval: seconds, repeats: false))
-            center.add(req) { err in
-                NSLog("[adhan] test scheduled in %.0fs sound=%@ found=%@ auth=%@ soundSetting=%@ timeSensitive=%@ error=%@", seconds, name, found?.from ?? "none", auth, sound, Self.timeSensitiveName(s.timeSensitiveSetting), err.map { "\($0)" } ?? "-")
+            let req = UNNotificationRequest(identifier: Self.testID, content: content, trigger: UNCalendarNotificationTrigger(dateMatching: AlertPlanCore.components(at), repeats: false))
+            // On the one line of every change of the alerts (AlertSerial, AlertPlan.swift).
+            Task { @MainActor in
+                let err: String? = await AlertSerial.run {
+                    do { try await center.add(req); return nil } catch { return "\(error)" }
+                }
+                AlertLogStore.event("test notification in \(Int(seconds))s sound=\(name) error=\(err ?? "-")")
+                NSLog("[adhan] test scheduled in %.0fs sound=%@ found=%@ auth=%@ soundSetting=%@ timeSensitive=%@ error=%@", seconds, name, found?.from ?? "none", auth, sound, Self.timeSensitiveName(s.timeSensitiveSetting), err ?? "-")
                 call.resolve(["ok": err == nil, "error": err == nil ? "" : "failed", "found": found?.from ?? "none", "auth": auth, "sound": sound])
             }
         }
@@ -506,12 +515,13 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
                 center.getPendingNotificationRequests { reqs in
                     let fmt = ISO8601DateFormatter()
                     let items: [[String: Any]] = reqs.prefix(80).map { r in
-                        var at = ""
-                        if let t = r.trigger as? UNCalendarNotificationTrigger, let d = t.nextTriggerDate() { at = fmt.string(from: d) }
-                        if let t = r.trigger as? UNTimeIntervalNotificationTrigger, let d = t.nextTriggerDate() { at = fmt.string(from: d) }
+                        // The time the app gave (`extra.at`), the only one ever read: a trigger's next date is «now +
+                        // interval» for a time-interval trigger (build 41's fault, Talal 7 Dec); an older request without
+                        // it says so.
+                        let extra = r.content.userInfo["cap_extra"] as? [String: Any]
+                        let at = AlertPlanner.number(extra?["at"]).map { fmt.string(from: Date(timeIntervalSince1970: $0 / 1000)) } ?? "unknown"
                         // The name the app gave (notify.ts puts a prayer's sound in its extra, add-on 0072-add284): the
                         // system's UNNotificationSound does not say its file's name.
-                        let extra = r.content.userInfo["cap_extra"] as? [String: Any]
                         let named = extra?["sound"] as? String
                         return ["id": r.identifier, "at": at, "sound": named ?? (r.content.sound == nil ? "none" : "set"), "kind": extra?["kind"] as? String ?? ""]
                     }

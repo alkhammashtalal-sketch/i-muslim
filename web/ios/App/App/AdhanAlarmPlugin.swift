@@ -56,7 +56,7 @@ public class AdhanAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
             let ask = call.getBool("ask") ?? false
             Task {
                 if ask && AlarmManager.shared.authorizationState == .notDetermined { _ = await FajrAlarmScheduler.requestAuthorization() }
-                let err = await AdhanAlarmTest.run(sound: sound, seconds: seconds, title: title, stop: stop)
+                let err = await AlertSerial.run { await AdhanAlarmTest.run(sound: sound, seconds: seconds, title: title, stop: stop) }
                 call.resolve(["ok": err == nil, "error": err ?? ""])
             }
             return
@@ -97,7 +97,7 @@ public class AdhanAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
                 var auth = AlarmManager.shared.authorizationState
                 if ask && !chosen.sounds.isEmpty && auth == .notDetermined { auth = await FajrAlarmScheduler.requestAuthorization() }
                 AdhanAlarmConfig.save(chosen)
-                let r = await AdhanAlarmScheduler.renew(sync: true)
+                let r = await AdhanAlarmScheduler.renew()
                 MuslimBackground.schedule()
                 if !chosen.sounds.isEmpty && auth != .authorized {
                     call.resolve(["ok": false, "error": auth == .denied ? "denied" : "notDetermined", "scheduled": r.scheduled])
