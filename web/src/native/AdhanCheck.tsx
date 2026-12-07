@@ -19,6 +19,9 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
   const [rows, setRows] = useState<CheckRow[] | null>(null)
   const [busy, setBusy] = useState(false)
   const [copy, setCopy] = useState<'copied' | 'shared' | 'failed' | null>(null)
+  // Release safety (ج)4 (Talal 7 Dec 11:29, relay/w1/topics/release-safety.md): a warning when the log holds an alert
+  // delivered more than two minutes after its time (iPhone only, read from the log on the phone).
+  const [late, setLate] = useState(0)
   const os = platform()
 
   const read = useCallback(async () => {
@@ -26,6 +29,10 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
     const d = await import('./adhan-check-device')
     const r = await d.readCheck(lang).catch(() => null)
     setRows(r?.rows ?? null)
+    if (platform() === 'ios') {
+      const l = await import('./alert-plan-ios').then((m) => m.lateAlerts()).catch(() => null)
+      setLate(l?.count ?? 0)
+    }
     setBusy(false)
   }, [lang])
 
@@ -90,6 +97,17 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
             </li>
           ))}
         </ul>
+      )}
+      {os === 'ios' && late > 0 && (
+        <p className="adhan-check-row adhan-check-late" role="status" data-testid="adhan-check-late">
+          <span className="adhan-check-mark is-bad" aria-hidden="true">
+            ✗
+          </span>
+          <span className="adhan-check-text">
+            <span>{c.late.replace('{n}', num(late, lang))}</span>
+            <span className="adhan-check-sub">{c.lateHint}</span>
+          </span>
+        </p>
       )}
       {os === 'ios' && (
         <div className="row adhan-check-log" data-testid="adhan-check-log">

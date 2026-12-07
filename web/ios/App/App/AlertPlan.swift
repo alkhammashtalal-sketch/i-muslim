@@ -67,6 +67,13 @@ enum AlertLogStore {
         return (AlertPlanCore.text(log, now: Date().timeIntervalSince1970 * 1000), log.records.count)
     }
 
+    /// «فحص الأذان»'s warning (release safety (ج)4): how many alerts arrived more than two minutes late, and the worst.
+    static func late() -> (count: Int, maxMs: Double) {
+        lock.lock()
+        defer { lock.unlock() }
+        return AlertPlanCore.late(load())
+    }
+
     static func event(_ what: String) {
         edit { log, now in AlertPlanCore.event(&log, what, now: now) }
         NSLog("[adhan] %@", what)
@@ -344,6 +351,7 @@ public class AlertPlanPlugin: CAPPlugin, CAPBridgedPlugin {
     public let pluginMethods: [CAPPluginMethod] = [
         CAPPluginMethod(name: "apply", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "log", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "late", returnType: CAPPluginReturnPromise),
     ]
 
     /// The page's whole plan: exactly these pending afterwards (and the requests that are not the plan's untouched).
@@ -365,6 +373,16 @@ public class AlertPlanPlugin: CAPPlugin, CAPBridgedPlugin {
             await AlertSerial.run { await AlertPlanner.observe(AlertPlanner.alarms(), now: Date().timeIntervalSince1970 * 1000) }
             let t = AlertLogStore.text()
             call.resolve(["text": t.text, "count": t.count])
+        }
+    }
+
+    /// «فحص الأذان»: the alerts delivered more than two minutes after their time (release safety (ج)4). Only numbers
+    /// reach the page; the log stays on the phone.
+    @objc func late(_ call: CAPPluginCall) {
+        Task { @MainActor in
+            await AlertSerial.run { await AlertPlanner.observe(AlertPlanner.alarms(), now: Date().timeIntervalSince1970 * 1000) }
+            let l = AlertLogStore.late()
+            call.resolve(["count": l.count, "maxSec": Int((l.maxMs / 1000).rounded())])
         }
     }
 }

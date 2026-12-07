@@ -44,6 +44,9 @@ export type AdhanCheckText = {
   copyLog: string
   copied: string
   copyFailed: string
+  /** Release safety (ج)4 (Talal 7 Dec 11:29): alerts delivered more than two minutes late, and where to look. `{n}`. */
+  late: string
+  lateHint: string
 }
 
 export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
@@ -86,6 +89,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'انسخ السجل',
     copied: 'نُسخ السجل',
     copyFailed: 'تعذّر النسخ',
+    late: 'تنبيهات وصلت بعد وقتها بأكثر من دقيقتين: {n}',
+    lateHint: 'في الأيام السبعة الماضية، والتفاصيل في السجل أدناه.',
   },
   en: {
     always: 'Always hear the adhan (even on silent)',
@@ -126,6 +131,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Copy the log',
     copied: 'Log copied',
     copyFailed: 'Could not copy',
+    late: 'Alerts that arrived more than two minutes late: {n}',
+    lateHint: 'In the last seven days; the details are in the log below.',
   },
   ur: {
     always: 'اذان ہمیشہ سنائی دے (سائلنٹ پر بھی)',
@@ -166,6 +173,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'ریکارڈ کاپی کریں',
     copied: 'ریکارڈ کاپی ہو گیا',
     copyFailed: 'کاپی نہیں ہو سکا',
+    late: 'وقت سے دو منٹ سے زیادہ دیر سے پہنچنے والی اطلاعات: {n}',
+    lateHint: 'پچھلے سات دنوں میں؛ تفصیل نیچے ریکارڈ میں ہے۔',
   },
   id: {
     always: 'Azan selalu terdengar (meski senyap)',
@@ -206,6 +215,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Salin catatan',
     copied: 'Catatan disalin',
     copyFailed: 'Gagal menyalin',
+    late: 'Pengingat yang tiba lebih dari dua menit terlambat: {n}',
+    lateHint: 'Dalam tujuh hari terakhir; rinciannya ada di catatan di bawah.',
   },
   ms: {
     always: 'Azan sentiasa kedengaran (walaupun senyap)',
@@ -246,6 +257,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Salin log',
     copied: 'Log disalin',
     copyFailed: 'Tidak dapat menyalin',
+    late: 'Peringatan yang tiba lewat lebih daripada dua minit: {n}',
+    lateHint: 'Dalam tujuh hari lepas; butirannya ada dalam log di bawah.',
   },
   tr: {
     always: 'Ezan her zaman duyulsun (sessizde bile)',
@@ -286,6 +299,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Kaydı kopyala',
     copied: 'Kayıt kopyalandı',
     copyFailed: 'Kopyalanamadı',
+    late: 'İki dakikadan fazla geç gelen uyarılar: {n}',
+    lateHint: 'Son yedi günde; ayrıntılar aşağıdaki kayıtta.',
   },
   fr: {
     always: 'Toujours entendre l’adhan (même en silencieux)',
@@ -326,6 +341,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Copier le journal',
     copied: 'Journal copié',
     copyFailed: 'Copie impossible',
+    late: 'Alertes arrivées avec plus de deux minutes de retard : {n}',
+    lateHint: 'Au cours des sept derniers jours ; le détail est dans le journal ci-dessous.',
   },
   es: {
     always: 'Oír siempre el adhan (incluso en silencio)',
@@ -366,6 +383,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Copiar el registro',
     copied: 'Registro copiado',
     copyFailed: 'No se pudo copiar',
+    late: 'Avisos que llegaron con más de dos minutos de retraso: {n}',
+    lateHint: 'En los últimos siete días; el detalle está en el registro de abajo.',
   },
   bn: {
     always: 'আজান সবসময় শোনা যাবে (সাইলেন্টেও)',
@@ -406,6 +425,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'লগ কপি করুন',
     copied: 'লগ কপি হয়েছে',
     copyFailed: 'কপি করা যায়নি',
+    late: 'দুই মিনিটের বেশি দেরিতে আসা সতর্কবার্তা: {n}',
+    lateHint: 'গত সাত দিনে; বিস্তারিত নিচের লগে আছে।',
   },
   hi: {
     always: 'अज़ान हमेशा सुनाई दे (साइलेंट पर भी)',
@@ -446,6 +467,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'लॉग कॉपी करें',
     copied: 'लॉग कॉपी हो गया',
     copyFailed: 'कॉपी नहीं हो सका',
+    late: 'दो मिनट से ज़्यादा देर से पहुँची सूचनाएँ: {n}',
+    lateHint: 'पिछले सात दिनों में; विवरण नीचे लॉग में है।',
   },
   // wave 1 (shared/langs.ts)
   fa: {
@@ -487,6 +510,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'کپی گزارش',
     copied: 'گزارش کپی شد',
     copyFailed: 'کپی نشد',
+    late: 'هشدارهایی که بیش از دو دقیقه دیرتر رسیدند: {n}',
+    lateHint: 'در هفت روز گذشته؛ جزئیات در گزارش زیر است.',
   },
   ru: {
     always: 'Азан слышен всегда (даже в бесшумном режиме)',
@@ -527,6 +552,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Скопировать журнал',
     copied: 'Журнал скопирован',
     copyFailed: 'Не удалось скопировать',
+    late: 'Оповещения, пришедшие с опозданием более двух минут: {n}',
+    lateHint: 'За последние семь дней; подробности в журнале ниже.',
   },
   zh: {
     always: '始终听到宣礼（静音时也一样）',
@@ -567,6 +594,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: '复制记录',
     copied: '记录已复制',
     copyFailed: '无法复制',
+    late: '晚到两分钟以上的提醒：{n}',
+    lateHint: '最近七天内；详情见下方记录。',
   },
   sw: {
     always: 'Adhana isikike daima (hata kwenye kimya)',
@@ -607,6 +636,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Nakili kumbukumbu',
     copied: 'Kumbukumbu imenakiliwa',
     copyFailed: 'Imeshindwa kunakili',
+    late: 'Arifa zilizofika zaidi ya dakika mbili kwa kuchelewa: {n}',
+    lateHint: 'Katika siku saba zilizopita; maelezo yako kwenye kumbukumbu hapa chini.',
   },
   ha: {
     always: 'A ji kiran salla koyaushe (har a yanayin shiru)',
@@ -647,6 +678,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Kwafi rajistar',
     copied: 'An kwafi rajistar',
     copyFailed: 'Ba a iya kwafi ba',
+    late: 'Sanarwar da suka iso da jinkiri fiye da minti biyu: {n}',
+    lateHint: 'A cikin kwanaki bakwai da suka wuce; cikakken bayani yana cikin rajistar da ke ƙasa.',
   },
   de: {
     always: 'Adhan immer hören (auch im Stummmodus)',
@@ -687,6 +720,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Protokoll kopieren',
     copied: 'Protokoll kopiert',
     copyFailed: 'Kopieren nicht möglich',
+    late: 'Hinweise, die mehr als zwei Minuten zu spät kamen: {n}',
+    lateHint: 'In den letzten sieben Tagen; die Einzelheiten stehen im Protokoll unten.',
   },
   ps: {
     always: 'اذان تل واورېدل شي (حتی په چوپ حالت کې)',
@@ -727,6 +762,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'ثبت کاپي کړئ',
     copied: 'ثبت کاپي شو',
     copyFailed: 'کاپي نه شو',
+    late: 'هغه خبرتیاوې چې له دوو دقیقو ډېرې ناوخته راغلې: {n}',
+    lateHint: 'په تېرو اوو ورځو کې؛ جزئیات لاندې ثبت کې دي.',
   },
   uz: {
     always: 'Азон доим эшитилсин (жимжит режимда ҳам)',
@@ -767,6 +804,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Қайдни нусхалаш',
     copied: 'Қайд нусхаланди',
     copyFailed: 'Нусхалаб бўлмади',
+    late: 'Икки дақиқадан кўп кечикиб келган огоҳлантиришлар: {n}',
+    lateHint: 'Охирги етти кунда; тафсилотлар пастдаги қайдда.',
   },
   bs: {
     always: 'Ezan se uvijek čuje (i na nečujnom)',
@@ -807,6 +846,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Kopiraj zapis',
     copied: 'Zapis kopiran',
     copyFailed: 'Kopiranje nije uspjelo',
+    late: 'Upozorenja koja su stigla više od dvije minute kasnije: {n}',
+    lateHint: 'U posljednjih sedam dana; pojedinosti su u zapisu ispod.',
   },
   so: {
     always: 'Aadaanku had iyo jeer ha maqlmo (xataa aamusnaan)',
@@ -847,6 +888,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Koobi diiwaanka',
     copied: 'Diiwaanka waa la koobiyeeyay',
     copyFailed: 'Lama koobiyeyn karo',
+    late: 'Ogeysiisyada yimid in ka badan laba daqiiqo oo daahay: {n}',
+    lateHint: 'Toddobadii maalmood ee u dambeeyay; faahfaahintu waxay ku jirtaa diiwaanka hoose.',
   },
   // wave 2
   am: {
@@ -888,6 +931,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'መዝገቡን ቅዳ',
     copied: 'መዝገቡ ተቀድቷል',
     copyFailed: 'መቅዳት አልተቻለም',
+    late: 'ከሁለት ደቂቃ በላይ ዘግይተው የደረሱ ማንቂያዎች፦ {n}',
+    lateHint: 'ባለፉት ሰባት ቀናት፤ ዝርዝሩ ከታች ባለው መዝገብ ውስጥ ነው።',
   },
   yo: {
     always: 'Kí ìpè ìrun máa gbọ́ nígbà gbogbo (kódà ní ìpalọ́lọ́)',
@@ -928,6 +973,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Ṣe ẹ̀dà àkọsílẹ̀',
     copied: 'A ti ṣe ẹ̀dà àkọsílẹ̀',
     copyFailed: 'A kò lè ṣe ẹ̀dà',
+    late: 'Àwọn ìkìlọ̀ tó dé ju ìṣẹ́jú méjì lọ lẹ́yìn àkókò wọn: {n}',
+    lateHint: 'Láàárín ọjọ́ méje tó kọjá; àlàyé wà nínú àkọsílẹ̀ nísàlẹ̀.',
   },
   tl: {
     always: 'Laging maririnig ang adhan (kahit naka-silent)',
@@ -968,6 +1015,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Kopyahin ang talaan',
     copied: 'Nakopya ang talaan',
     copyFailed: 'Hindi makopya',
+    late: 'Mga paalalang dumating nang higit dalawang minutong huli: {n}',
+    lateHint: 'Sa nakaraang pitong araw; nasa talaan sa ibaba ang detalye.',
   },
   ta: {
     always: 'பாங்கு எப்போதும் கேட்கட்டும் (அமைதி நிலையிலும்)',
@@ -1008,6 +1057,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'பதிவை நகலெடு',
     copied: 'பதிவு நகலெடுக்கப்பட்டது',
     copyFailed: 'நகலெடுக்க முடியவில்லை',
+    late: 'இரண்டு நிமிடங்களுக்கு மேல் தாமதமாக வந்த நினைவூட்டல்கள்: {n}',
+    lateHint: 'கடந்த ஏழு நாட்களில்; விவரங்கள் கீழே உள்ள பதிவில் உள்ளன.',
   },
   ml: {
     always: 'ബാങ്ക് എപ്പോഴും കേൾക്കട്ടെ (സൈലന്റിലും)',
@@ -1048,6 +1099,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'രേഖ പകർത്തുക',
     copied: 'രേഖ പകർത്തി',
     copyFailed: 'പകർത്താനായില്ല',
+    late: 'രണ്ട് മിനിറ്റിലധികം വൈകി എത്തിയ ഓർമ്മപ്പെടുത്തലുകൾ: {n}',
+    lateHint: 'കഴിഞ്ഞ ഏഴ് ദിവസത്തിനുള്ളിൽ; വിശദാംശങ്ങൾ താഴെയുള്ള രേഖയിലുണ്ട്.',
   },
   ku: {
     always: 'بانگ هەمیشە ببیسترێت (تەنانەت لە بێدەنگیشدا)',
@@ -1088,6 +1141,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'تۆمارەکە کۆپی بکە',
     copied: 'تۆمارەکە کۆپی کرا',
     copyFailed: 'کۆپی نەکرا',
+    late: 'ئاگادارییەکان کە زیاتر لە دوو خولەک دواکەوتن: {n}',
+    lateHint: 'لە حەوت ڕۆژی ڕابردوودا؛ وردەکارییەکان لە تۆمارەکەی خوارەوەدان.',
   },
   th: {
     always: 'ได้ยินอะซานเสมอ (แม้ในโหมดเงียบ)',
@@ -1128,6 +1183,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'คัดลอกบันทึก',
     copied: 'คัดลอกบันทึกแล้ว',
     copyFailed: 'คัดลอกไม่ได้',
+    late: 'การแจ้งเตือนที่มาช้ากว่าเวลาเกินสองนาที: {n}',
+    lateHint: 'ในเจ็ดวันล่าสุด รายละเอียดอยู่ในบันทึกด้านล่าง',
   },
   vi: {
     always: 'Luôn nghe tiếng Adhan (kể cả khi im lặng)',
@@ -1168,6 +1225,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Sao chép nhật ký',
     copied: 'Đã sao chép nhật ký',
     copyFailed: 'Không sao chép được',
+    late: 'Thông báo đến trễ hơn hai phút: {n}',
+    lateHint: 'Trong bảy ngày gần nhất; chi tiết có trong nhật ký bên dưới.',
   },
   ja: {
     always: 'アザーンを常に鳴らす（消音中も）',
@@ -1208,6 +1267,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: '記録をコピー',
     copied: '記録をコピーしました',
     copyFailed: 'コピーできませんでした',
+    late: '二分以上遅れて届いた通知：{n}件',
+    lateHint: '直近七日間。詳しくは下の記録にあります。',
   },
   pt: {
     always: 'Ouvir sempre o adhan (mesmo no silencioso)',
@@ -1248,6 +1309,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Copiar o registro',
     copied: 'Registro copiado',
     copyFailed: 'Não foi possível copiar',
+    late: 'Avisos que chegaram com mais de dois minutos de atraso: {n}',
+    lateHint: 'Nos últimos sete dias; os detalhes estão no registro abaixo.',
   },
   it: {
     always: 'Sentire sempre l’adhan (anche in silenzioso)',
@@ -1288,6 +1351,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Copia il registro',
     copied: 'Registro copiato',
     copyFailed: 'Impossibile copiare',
+    late: 'Avvisi arrivati con più di due minuti di ritardo: {n}',
+    lateHint: 'Negli ultimi sette giorni; i dettagli sono nel registro qui sotto.',
   },
   az: {
     always: 'Azan həmişə eşidilsin (səssiz rejimdə də)',
@@ -1328,6 +1393,8 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     copyLog: 'Qeydi köçür',
     copied: 'Qeyd köçürüldü',
     copyFailed: 'Köçürmək olmadı',
+    late: 'İki dəqiqədən çox gecikən xəbərdarlıqlar: {n}',
+    lateHint: 'Son yeddi gündə; təfərrüatlar aşağıdakı qeyddədir.',
   },
 }
 

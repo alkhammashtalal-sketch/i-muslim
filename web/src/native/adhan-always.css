@@ -60,3 +60,8 @@
   margin: 0 14px;
   padding-bottom: 10px;
 }
+/* Release safety (ج)4: the warning row when an alert arrived more than two minutes late (a paragraph, outside the list). */
+.adhan-settings .adhan-check-late {
+  margin: 0;
+  padding: 6px 14px;
+}

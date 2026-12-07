@@ -232,6 +232,24 @@ enum AlertPlanCore {
         log.records[i].stoppedAt = when
     }
 
+    /// Release safety (ج)4 (Talal 7 Dec 11:29, relay/w1/topics/release-safety.md): an alert the system says it delivered
+    /// more than two minutes after its time. «فحص الأذان» warns when there is any; the release gate reads the copied log
+    /// by the same rule (scripts/release-gate.mjs).
+    static let lateMs: Double = 120_000
+
+    /// The notifications delivered more than `lateMs` after their time, within the log's seven days, and the worst delay.
+    static func late(_ log: Log) -> (count: Int, maxMs: Double) {
+        var count = 0
+        var worst = 0.0
+        for r in log.records where r.type == "notification" {
+            guard let d = r.deliveredAt else { continue }
+            let delay = d - r.at
+            if delay > lateMs { count += 1 }
+            worst = max(worst, delay)
+        }
+        return (count, worst)
+    }
+
     static func event(_ log: inout Log, _ what: String, now: Double) {
         log.events.append(Event(t: now, what: what))
     }

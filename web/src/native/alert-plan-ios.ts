@@ -14,6 +14,8 @@ type Plugin = {
   apply(o: { notifications: Record<string, unknown>[] }): Promise<{ added: number; removed: number; kept: number; dropped: number; migrated: number; silenced: number; refused: number }>
   /** «انسخ السجل» (the alert log, point 7): its text, on the device only, and how many alerts it holds. */
   log(): Promise<{ text: string; count: number }>
+  /** Release safety (ج)4: the alerts the system delivered more than two minutes after their time (numbers only). */
+  late(): Promise<{ count: number; maxSec: number }>
 }
 export const AlertPlan = registerPlugin<Plugin>('AlertPlan')
 
@@ -47,4 +49,10 @@ export async function copyAlertLog(): Promise<'copied' | 'shared' | 'failed'> {
       return 'failed'
     }
   }
+}
+
+/** «فحص الأذان»'s warning (release safety (ج)4, Talal 7 Dec 11:29, relay/w1/topics/release-safety.md): how many alerts
+ *  of the last seven days arrived more than two minutes late; null where the native side cannot answer. */
+export async function lateAlerts(): Promise<{ count: number; maxSec: number } | null> {
+  return AlertPlan.late().catch(() => null)
 }
