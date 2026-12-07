@@ -69,7 +69,8 @@ export type WidgetDay = {
   weekday: string
   gregorian: string
   gregorianShort: string
-  hijri: { day: string; month: string; year: string; text: string }
+  /** `withWeekday`: the weekday and the date as the sun path widget's manuscript footer writes it (hijriWeekdayText). */
+  hijri: { day: string; month: string; year: string; text: string; withWeekday?: string }
   times: WidgetTime[]
   /** `meaning` (decision 17, decisions-1.3): the ayah's human meaning in the content language under the Arabic in the
    *  medium widget (QuranEnc or the Ayat archive as the reader serves it, else Sahih International), never a machine
@@ -286,7 +287,10 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
       weekday: gregorianText(noon, lang, { weekday: 'long' }, tz),
       gregorian: gregorianText(noon, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz),
       gregorianShort: gregorianText(noon, lang, { weekday: 'long', day: 'numeric', month: 'long' }, tz),
-      hijri: { day: disc?.day ?? '', month: disc?.month ?? '', year: disc?.year ?? '', text: disc?.full ?? '' },
+      hijri: (() => {
+        const h = { day: disc?.day ?? '', month: disc?.month ?? '', year: disc?.year ?? '', text: disc?.full ?? '' }
+        return { ...h, withWeekday: hijriWeekdayText(lang, gregorianText(noon, lang, { weekday: 'long' }, tz), h) }
+      })(),
       ...occasionOf(lang, noon, hijriOffset),
       times,
       ayah: before.get(date)?.ayah ?? null,
@@ -381,6 +385,26 @@ export function windowsOfDay(start: number, end: number, yesterday: DayTimes, to
       barTo: w.bar.to.getTime(),
       wait: w.bar.kind === 'wait',
     }))
+}
+
+/** The app's Latin-script languages (the 32 less the other scripts; uz is written in Cyrillic here, ku in Arabic). */
+export const LATIN_HIJRI_LANGS: ReadonlySet<string> = new Set(['en', 'es', 'fr', 'id', 'ms', 'tr', 'az', 'bs', 'de', 'ha', 'it', 'pt', 'so', 'sw', 'tl', 'vi', 'yo'])
+
+/** The weekday and the Hijri date in one line, for the sun path widget's manuscript footer (coordinator 7 Dec 19:40):
+ *  in the Latin-script languages the weekday, a comma, then the day before the month, «Friday, 10 Jumada II 1448 AH».
+ *  Where the locale's own date already starts with the day (de «10. Dschumada II 1448 AH», es «10 de jumada II de
+ *  1448 AH») it is kept as written after «weekday, »; otherwise (en «Jumada II 10, 1448 AH», tr «Hicri 10 … 1448»,
+ *  yo «AH 1448 Jumada II 10») the day, the month, the year, then the era the locale writes. Other scripts as before:
+ *  the weekday, a space, the date. */
+export function hijriWeekdayText(lang: string, weekday: string, h: { day: string; month: string; year: string; text: string }): string {
+  if (!h.text) return weekday
+  if (!LATIN_HIJRI_LANGS.has(lang) || !h.day || !h.month || !h.year) return `${weekday} ${h.text}`
+  if (h.text.startsWith(h.day)) return `${weekday}, ${h.text}`
+  // the era is what is left of the locale's date without its month, year and day (in that order: «1» is in «1448»)
+  let era = h.text
+  for (const t of [h.month, h.year, h.day]) era = era.replace(t, ' ')
+  era = era.replace(/[,.]/g, ' ').replace(/\s+/g, ' ').trim()
+  return `${weekday}, ${h.day} ${h.month} ${h.year}${era ? ` ${era}` : ''}`
 }
 
 export function occasionOf(lang: Lang, noon: Date, offset: number): { occasion?: string } {

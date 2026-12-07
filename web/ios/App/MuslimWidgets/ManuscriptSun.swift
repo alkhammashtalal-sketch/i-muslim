@@ -165,7 +165,7 @@ struct MSModel {
         }
         return MSModel(d: d, date: date, night: night, path: path, nxt: SunPath.kinds.firstIndex(of: d.nextKey) ?? 0, rtl: d.data.rtl,
                        lang: d.data.lang, digits: d.digits, names: d.five.map(\.name), clocks: d.five.map { SunDay.clock($0.text) },
-                       hijri: "\(d.day.weekday) \(d.day.hijri.text)", qibla: qibla)
+                       hijri: d.day.hijri.withWeekday ?? "\(d.day.weekday) \(d.day.hijri.text)", qibla: qibla)
     }
 }
 

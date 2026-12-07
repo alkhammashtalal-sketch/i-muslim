@@ -234,6 +234,7 @@ struct WidgetData: Codable {
         var month: String          // «جمادى الأولى»
         var year: String           // «١٤٤٨هـ»
         var text: String           // «٣ جمادى الأولى ١٤٤٨هـ»
+        var withWeekday: String?   // «Friday, 10 Jumada II 1448 AH» (widget-data.ts hijriWeekdayText); absent in older files
     }
     struct Time: Codable {
         var key: String            // fajr … isha, midnight, lastThird
