@@ -18,6 +18,7 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
   const c = checkText(lang)
   const [rows, setRows] = useState<CheckRow[] | null>(null)
   const [busy, setBusy] = useState(false)
+  const [copy, setCopy] = useState<'copied' | 'shared' | 'failed' | null>(null)
   const os = platform()
 
   const read = useCallback(async () => {
@@ -48,6 +49,14 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
     if (r.id === 'count') return c.count.replace('{n}', num(r.n ?? 0, lang)).replace('{max}', num(PENDING_MAX, lang))
     if (r.id === 'focus' && os === 'android') return c.dnd
     return c[r.id]
+  }
+  // The alert log (Talal 7 Dec, relay/w1/topics/adhan.md (د)): on the iPhone only, copied from the person's tap, never
+  // sent by the app (alert-plan-ios.ts).
+  const copyLog = async () => {
+    setBusy(true)
+    const r = await import('./alert-plan-ios').then((m) => m.copyAlertLog()).catch(() => 'failed' as const)
+    setCopy(r)
+    setBusy(false)
   }
   const button = (f: Fix) => (f === 'ask' || f === 'alarm' ? c.allowBtn : f === 'reschedule' ? c.fixBtn : f === 'times' ? c.timesBtn : c.openBtn)
   return (
@@ -81,6 +90,19 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
             </li>
           ))}
         </ul>
+      )}
+      {os === 'ios' && (
+        <div className="row adhan-check-log" data-testid="adhan-check-log">
+          <span className="row-label">{c.logRow}</span>
+          <button type="button" className="text-link" disabled={busy} data-testid="adhan-check-log-copy" onClick={() => void copyLog()}>
+            {c.copyLog}
+          </button>
+          {copy && copy !== 'shared' && (
+            <span className="adhan-check-sub" role="status">
+              {copy === 'copied' ? c.copied : c.copyFailed}
+            </span>
+          )}
+        </div>
       )}
     </div>
   )

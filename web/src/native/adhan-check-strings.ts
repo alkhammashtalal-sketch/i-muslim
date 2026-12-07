@@ -39,6 +39,11 @@ export type AdhanCheckText = {
   no: string
   heardNo: string
   dndWhy: string
+  /** The alert log (Talal 7 Dec, adhan.md (د)): its row, the copy button, and what the tap did. */
+  logRow: string
+  copyLog: string
+  copied: string
+  copyFailed: string
 }
 
 export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
@@ -77,6 +82,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'لا، سمعت نغمة عادية',
     heardNo: 'رجع المنبّه في جوالك إلى نغمة النظام، فأبقينا صوت المؤذن في إشعار الصلاة أيضًا. أبقِ الرنين مفعّلًا ليُسمع.',
     dndWhy: 'ليُسمع الأذان في «عدم الإزعاج»، افتح الإعدادات واسمح لتطبيق «مسلم» بالوصول إلى «عدم الإزعاج».',
+    logRow: 'سجل التنبيهات (آخر سبعة أيام، على جوالك وحده)',
+    copyLog: 'انسخ السجل',
+    copied: 'نُسخ السجل',
+    copyFailed: 'تعذّر النسخ',
   },
   en: {
     always: 'Always hear the adhan (even on silent)',
@@ -113,6 +122,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'No, an ordinary tone',
     heardNo: 'The alarm on your phone fell back to the system tone, so we kept the muezzin’s voice in the prayer notification too. Keep the ringer on to hear it.',
     dndWhy: 'To hear the adhan in Do Not Disturb, open Settings and give «مسلم» access to Do Not Disturb.',
+    logRow: 'Alert log (last seven days, on this phone only)',
+    copyLog: 'Copy the log',
+    copied: 'Log copied',
+    copyFailed: 'Could not copy',
   },
   ur: {
     always: 'اذان ہمیشہ سنائی دے (سائلنٹ پر بھی)',
@@ -149,6 +162,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'نہیں، عام ٹون سنی',
     heardNo: 'آپ کے فون کا الارم سسٹم کی ٹون پر واپس چلا گیا، اس لیے ہم نے نماز کی اطلاع میں بھی مؤذن کی آواز رکھی ہے۔ سننے کے لیے رِنگر آن رکھیں۔',
     dndWhy: '«ڈسٹرب نہ کریں» میں اذان سننے کے لیے ترتیبات کھولیں اور «مسلم» کو «ڈسٹرب نہ کریں» تک رسائی دیں۔',
+    logRow: 'تنبیہات کا ریکارڈ (پچھلے سات دن، صرف اسی فون پر)',
+    copyLog: 'ریکارڈ کاپی کریں',
+    copied: 'ریکارڈ کاپی ہو گیا',
+    copyFailed: 'کاپی نہیں ہو سکا',
   },
   id: {
     always: 'Azan selalu terdengar (meski senyap)',
@@ -185,6 +202,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Tidak, nada biasa',
     heardNo: 'Alarm di ponsel Anda kembali ke nada sistem, jadi kami tetap menyertakan suara muazin di notifikasi salat. Biarkan dering menyala agar terdengar.',
     dndWhy: 'Agar azan terdengar saat Jangan Ganggu, buka Pengaturan dan beri «مسلم» akses ke Jangan Ganggu.',
+    logRow: 'Catatan pengingat (tujuh hari terakhir, hanya di ponsel ini)',
+    copyLog: 'Salin catatan',
+    copied: 'Catatan disalin',
+    copyFailed: 'Gagal menyalin',
   },
   ms: {
     always: 'Azan sentiasa kedengaran (walaupun senyap)',
@@ -221,6 +242,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Tidak, nada biasa',
     heardNo: 'Penggera telefon anda kembali kepada nada sistem, jadi kami kekalkan suara muazin dalam pemberitahuan solat juga. Biarkan deringan dihidupkan untuk mendengarnya.',
     dndWhy: 'Untuk mendengar azan semasa Jangan Ganggu, buka Tetapan dan beri «مسلم» akses kepada Jangan Ganggu.',
+    logRow: 'Log peringatan (tujuh hari lepas, di telefon ini sahaja)',
+    copyLog: 'Salin log',
+    copied: 'Log disalin',
+    copyFailed: 'Tidak dapat menyalin',
   },
   tr: {
     always: 'Ezan her zaman duyulsun (sessizde bile)',
@@ -257,6 +282,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Hayır, normal bir ton',
     heardNo: 'Telefonunuzdaki alarm sistem tonuna döndü, bu yüzden müezzinin sesini namaz bildiriminde de tuttuk. Duymak için zil sesini açık tutun.',
     dndWhy: 'Ezanı Rahatsız Etmeyin’de duymak için Ayarları açın ve «مسلم» uygulamasına Rahatsız Etmeyin erişimi verin.',
+    logRow: 'Uyarı kaydı (son yedi gün, yalnızca bu telefonda)',
+    copyLog: 'Kaydı kopyala',
+    copied: 'Kayıt kopyalandı',
+    copyFailed: 'Kopyalanamadı',
   },
   fr: {
     always: 'Toujours entendre l’adhan (même en silencieux)',
@@ -293,6 +322,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Non, une tonalité ordinaire',
     heardNo: 'L’alarme de votre téléphone est revenue à la tonalité du système : nous gardons donc aussi la voix du muezzin dans la notification de la prière. Gardez la sonnerie activée pour l’entendre.',
     dndWhy: 'Pour entendre l’adhan en « Ne pas déranger », ouvrez Réglages et donnez à « مسلم » l’accès à « Ne pas déranger ».',
+    logRow: 'Journal des alertes (sept derniers jours, sur ce téléphone uniquement)',
+    copyLog: 'Copier le journal',
+    copied: 'Journal copié',
+    copyFailed: 'Copie impossible',
   },
   es: {
     always: 'Oír siempre el adhan (incluso en silencio)',
@@ -329,6 +362,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'No, un tono normal',
     heardNo: 'La alarma de tu teléfono volvió al tono del sistema, así que mantenemos también la voz del muecín en el aviso de la oración. Mantén el timbre activado para oírlo.',
     dndWhy: 'Para oír el adhan en «No molestar», abre Ajustes y da a «مسلم» acceso a «No molestar».',
+    logRow: 'Registro de avisos (últimos siete días, solo en este teléfono)',
+    copyLog: 'Copiar el registro',
+    copied: 'Registro copiado',
+    copyFailed: 'No se pudo copiar',
   },
   bn: {
     always: 'আজান সবসময় শোনা যাবে (সাইলেন্টেও)',
@@ -365,6 +402,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'না, সাধারণ সুর',
     heardNo: 'আপনার ফোনের অ্যালার্ম সিস্টেমের সুরে ফিরে গেছে, তাই নামাজের নোটিফিকেশনেও মুয়াজ্জিনের কণ্ঠ রাখা হয়েছে। শুনতে রিংগার চালু রাখুন।',
     dndWhy: '«বিরক্ত করবেন না»-তে আজান শুনতে সেটিংস খুলে «مسلم»-কে «বিরক্ত করবেন না»-র অনুমতি দিন।',
+    logRow: 'সতর্কবার্তার লগ (গত সাত দিন, শুধু এই ফোনে)',
+    copyLog: 'লগ কপি করুন',
+    copied: 'লগ কপি হয়েছে',
+    copyFailed: 'কপি করা যায়নি',
   },
   hi: {
     always: 'अज़ान हमेशा सुनाई दे (साइलेंट पर भी)',
@@ -401,6 +442,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'नहीं, आम धुन',
     heardNo: 'आपके फ़ोन का अलार्म सिस्टम की धुन पर लौट गया, इसलिए हमने नमाज़ की सूचना में भी मुअज़्ज़िन की आवाज़ रखी है। सुनने के लिए रिंगर चालू रखें।',
     dndWhy: '«परेशान न करें» में अज़ान सुनने के लिए सेटिंग्स खोलें और «مسلم» को «परेशान न करें» की पहुँच दें।',
+    logRow: 'सूचनाओं का लॉग (पिछले सात दिन, सिर्फ़ इसी फ़ोन पर)',
+    copyLog: 'लॉग कॉपी करें',
+    copied: 'लॉग कॉपी हो गया',
+    copyFailed: 'कॉपी नहीं हो सका',
   },
   // wave 1 (shared/langs.ts)
   fa: {
@@ -438,6 +483,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'نه، یک آهنگ معمولی',
     heardNo: 'زنگ هشدار گوشی شما به آهنگ سیستم برگشت، پس صدای مؤذن را در اعلان نماز هم نگه داشتیم. برای شنیدن، زنگ را روشن نگه دارید.',
     dndWhy: 'برای شنیدن اذان در «مزاحم نشوید»، تنظیمات را باز کنید و به «مسلم» دسترسی «مزاحم نشوید» بدهید.',
+    logRow: 'گزارش هشدارها (هفت روز گذشته، فقط روی همین تلفن)',
+    copyLog: 'کپی گزارش',
+    copied: 'گزارش کپی شد',
+    copyFailed: 'کپی نشد',
   },
   ru: {
     always: 'Азан слышен всегда (даже в бесшумном режиме)',
@@ -474,6 +523,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Нет, обычный сигнал',
     heardNo: 'Будильник на вашем телефоне вернулся к системному сигналу, поэтому голос муэдзина мы оставили и в уведомлении о молитве. Не выключайте звонок, чтобы его слышать.',
     dndWhy: 'Чтобы слышать азан в режиме «Не беспокоить», откройте настройки и дайте «مسلم» доступ к «Не беспокоить».',
+    logRow: 'Журнал оповещений (последние семь дней, только на этом телефоне)',
+    copyLog: 'Скопировать журнал',
+    copied: 'Журнал скопирован',
+    copyFailed: 'Не удалось скопировать',
   },
   zh: {
     always: '始终听到宣礼（静音时也一样）',
@@ -510,6 +563,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: '没有，是普通铃声',
     heardNo: '您手机上的闹钟退回到了系统铃声，所以我们也在礼拜通知中保留了宣礼员的声音。请保持响铃开启以便听到。',
     dndWhy: '若要在“勿扰”时听到宣礼，请打开设置，并允许“مسلم”访问“勿扰”。',
+    logRow: '提醒记录（最近七天，仅保存在本机）',
+    copyLog: '复制记录',
+    copied: '记录已复制',
+    copyFailed: '无法复制',
   },
   sw: {
     always: 'Adhana isikike daima (hata kwenye kimya)',
@@ -546,6 +603,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Hapana, mlio wa kawaida',
     heardNo: 'Kengele ya simu yako imerudi kwenye mlio wa mfumo, hivyo tumebakiza sauti ya muadhini kwenye arifa ya swala pia. Acha mlio ukiwa umewashwa ili usikie.',
     dndWhy: 'Ili usikie adhana kwenye «Usisumbue», fungua Mipangilio na upe «مسلم» ruhusa ya «Usisumbue».',
+    logRow: 'Kumbukumbu ya arifa (siku saba zilizopita, kwenye simu hii pekee)',
+    copyLog: 'Nakili kumbukumbu',
+    copied: 'Kumbukumbu imenakiliwa',
+    copyFailed: 'Imeshindwa kunakili',
   },
   ha: {
     always: 'A ji kiran salla koyaushe (har a yanayin shiru)',
@@ -582,6 +643,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'A’a, sauti na yau da kullum',
     heardNo: 'Ƙararrawar wayarka ta koma sautin tsarin, don haka mun bar muryar ladani a sanarwar salla ma. Ka bar ƙara a kunne don ka ji.',
     dndWhy: 'Don jin kiran salla a «Kada a dame», buɗe Saituna ka ba «مسلم» damar shiga «Kada a dame».',
+    logRow: 'Rajistar sanarwa (kwanaki bakwai da suka wuce, a wannan wayar kawai)',
+    copyLog: 'Kwafi rajistar',
+    copied: 'An kwafi rajistar',
+    copyFailed: 'Ba a iya kwafi ba',
   },
   de: {
     always: 'Adhan immer hören (auch im Stummmodus)',
@@ -618,6 +683,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Nein, einen normalen Ton',
     heardNo: 'Der Wecker Ihres Telefons ist auf den Systemton zurückgefallen, daher behalten wir die Stimme des Muezzins auch in der Gebetsmitteilung. Lassen Sie den Klingelton an, um sie zu hören.',
     dndWhy: 'Um den Adhan bei „Bitte nicht stören“ zu hören, öffnen Sie die Einstellungen und geben Sie „مسلم“ Zugriff auf „Bitte nicht stören“.',
+    logRow: 'Hinweisprotokoll (letzte sieben Tage, nur auf diesem Telefon)',
+    copyLog: 'Protokoll kopieren',
+    copied: 'Protokoll kopiert',
+    copyFailed: 'Kopieren nicht möglich',
   },
   ps: {
     always: 'اذان تل واورېدل شي (حتی په چوپ حالت کې)',
@@ -654,6 +723,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'نه، عادي ټون',
     heardNo: 'ستاسو د تلیفون الارم د سیسټم ټون ته ستون شو، نو موږ د مؤذن غږ د لمانځه په خبرتیا کې هم وساته. د اورېدو لپاره زنګ روښانه وساتئ.',
     dndWhy: 'په «مه ځوروئ» کې د اذان اورېدو لپاره تنظیمات پرانیزئ او «مسلم» ته «مه ځوروئ» ته لاسرسی ورکړئ.',
+    logRow: 'د خبرتیاوو ثبت (وروستۍ اوه ورځې، یوازې په همدې تلیفون)',
+    copyLog: 'ثبت کاپي کړئ',
+    copied: 'ثبت کاپي شو',
+    copyFailed: 'کاپي نه شو',
   },
   uz: {
     always: 'Азон доим эшитилсин (жимжит режимда ҳам)',
@@ -690,6 +763,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Йўқ, оддий оҳанг',
     heardNo: 'Телефонингиз будильниги тизим оҳангига қайтди, шунинг учун муаззин овозини намоз билдиришномасида ҳам сақладик. Эшитиш учун қўнғироқни ёқиб қўйинг.',
     dndWhy: '«Безовта қилманг»да азонни эшитиш учун созламаларни очинг ва «مسلم»га «Безовта қилманг»га кириш рухсатини беринг.',
+    logRow: 'Огоҳлантиришлар қайди (охирги етти кун, фақат шу телефонда)',
+    copyLog: 'Қайдни нусхалаш',
+    copied: 'Қайд нусхаланди',
+    copyFailed: 'Нусхалаб бўлмади',
   },
   bs: {
     always: 'Ezan se uvijek čuje (i na nečujnom)',
@@ -726,6 +803,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Ne, običan ton',
     heardNo: 'Alarm na vašem telefonu vratio se na sistemski ton, pa smo glas mujezina zadržali i u obavijesti o namazu. Držite zvono uključenim da ga čujete.',
     dndWhy: 'Da biste čuli ezan u „Ne ometaj“, otvorite postavke i dajte aplikaciji „مسلم“ pristup „Ne ometaj“.',
+    logRow: 'Zapis obavijesti (posljednjih sedam dana, samo na ovom telefonu)',
+    copyLog: 'Kopiraj zapis',
+    copied: 'Zapis kopiran',
+    copyFailed: 'Kopiranje nije uspjelo',
   },
   so: {
     always: 'Aadaanku had iyo jeer ha maqlmo (xataa aamusnaan)',
@@ -762,6 +843,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Maya, cod caadi ah',
     heardNo: 'Saacad-toosinta taleefankaagu waxay ku noqotay codka nidaamka, sidaas darteed codka mu’adinka waxaan ku haynay ogeysiiska salaadda sidoo kale. Dhawaaqa ha shidnaado si aad u maqasho.',
     dndWhy: 'Si aad aadaanka ugu maqasho «Ha i dhibin», fur Dejinta oo sii «مسلم» gelitaanka «Ha i dhibin».',
+    logRow: 'Diiwaanka ogeysiisyada (toddobadii maalmood ee u dambeeyay, taleefankan oo keliya)',
+    copyLog: 'Koobi diiwaanka',
+    copied: 'Diiwaanka waa la koobiyeeyay',
+    copyFailed: 'Lama koobiyeyn karo',
   },
   // wave 2
   am: {
@@ -799,6 +884,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'አይ፣ መደበኛ ድምፅ',
     heardNo: 'በስልክዎ ላይ ያለው ማንቂያ ወደ ሲስተሙ ድምፅ ተመልሷል፤ ስለዚህ የሙአዚኑን ድምፅ በሶላት ማሳወቂያው ውስጥም አቆይተናል። ለመስማት ጥሪውን አብርተው ይተዉት።',
     dndWhy: 'አዛኑን በ«አትረብሹ» ለመስማት ቅንብሮችን ከፍተው ለ«مسلم» የ«አትረብሹ» መዳረሻ ይስጡ።',
+    logRow: 'የማሳወቂያዎች መዝገብ (ያለፉት ሰባት ቀናት፣ በዚህ ስልክ ላይ ብቻ)',
+    copyLog: 'መዝገቡን ቅዳ',
+    copied: 'መዝገቡ ተቀድቷል',
+    copyFailed: 'መቅዳት አልተቻለም',
   },
   yo: {
     always: 'Kí ìpè ìrun máa gbọ́ nígbà gbogbo (kódà ní ìpalọ́lọ́)',
@@ -835,6 +924,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Rárá, ohùn lásán',
     heardNo: 'Aago ìjí fóònù rẹ padà sí ohùn ètò, nítorí náà a fi ohùn mùéssìn sílẹ̀ nínú ìfitónilétí ìrun pẹ̀lú. Jẹ́ kí ìró wà ní títàn kí o lè gbọ́ ọ.',
     dndWhy: 'Láti gbọ́ ìpè ìrun ní «Má ṣe dààmú», ṣí Ètò kí o sì fún «مسلم» láṣẹ sí «Má ṣe dààmú».',
+    logRow: 'Àkọsílẹ̀ ìkìlọ̀ (ọjọ́ méje tó kọjá, lórí fóònù yìí nìkan)',
+    copyLog: 'Ṣe ẹ̀dà àkọsílẹ̀',
+    copied: 'A ti ṣe ẹ̀dà àkọsílẹ̀',
+    copyFailed: 'A kò lè ṣe ẹ̀dà',
   },
   tl: {
     always: 'Laging maririnig ang adhan (kahit naka-silent)',
@@ -871,6 +964,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Hindi, karaniwang tono',
     heardNo: 'Bumalik sa tono ng sistema ang alarm ng iyong telepono, kaya pinanatili rin namin ang boses ng muezzin sa notipikasyon ng ṣalāh. Panatilihing naka-on ang ringer para marinig ito.',
     dndWhy: 'Para marinig ang adhan sa «Huwag Istorbohin», buksan ang Settings at bigyan ang «مسلم» ng access sa «Huwag Istorbohin».',
+    logRow: 'Talaan ng mga paalala (huling pitong araw, sa teleponong ito lamang)',
+    copyLog: 'Kopyahin ang talaan',
+    copied: 'Nakopya ang talaan',
+    copyFailed: 'Hindi makopya',
   },
   ta: {
     always: 'பாங்கு எப்போதும் கேட்கட்டும் (அமைதி நிலையிலும்)',
@@ -907,6 +1004,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'இல்லை, சாதாரண ஒலி',
     heardNo: 'உங்கள் போனின் அலாரம் சிஸ்டம் ஒலிக்குத் திரும்பியது; அதனால் தொழுகை அறிவிப்பிலும் முஅத்தினின் குரலை வைத்துள்ளோம். கேட்க ரிங்கரை இயக்கத்தில் வையுங்கள்.',
     dndWhy: '«தொந்தரவு செய்ய வேண்டாம்» நிலையில் பாங்கு கேட்க அமைப்புகளைத் திறந்து «مسلم»-க்கு அதற்கான அணுகலைக் கொடுங்கள்.',
+    logRow: 'அறிவிப்புப் பதிவு (கடந்த ஏழு நாட்கள், இந்தத் தொலைபேசியில் மட்டும்)',
+    copyLog: 'பதிவை நகலெடு',
+    copied: 'பதிவு நகலெடுக்கப்பட்டது',
+    copyFailed: 'நகலெடுக்க முடியவில்லை',
   },
   ml: {
     always: 'ബാങ്ക് എപ്പോഴും കേൾക്കട്ടെ (സൈലന്റിലും)',
@@ -943,6 +1044,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'ഇല്ല, സാധാരണ ശബ്ദം',
     heardNo: 'നിങ്ങളുടെ ഫോണിലെ അലാറം സിസ്റ്റം ശബ്ദത്തിലേക്ക് മടങ്ങി; അതിനാൽ നമസ്കാര അറിയിപ്പിലും മുഅദ്ദിന്റെ ശബ്ദം നിലനിർത്തി. കേൾക്കാൻ റിംഗർ ഓണാക്കി വെക്കുക.',
     dndWhy: '«ശല്യപ്പെടുത്തരുത്» മോഡിൽ ബാങ്ക് കേൾക്കാൻ ക്രമീകരണങ്ങൾ തുറന്ന് «مسلم»-ന് അതിലേക്കുള്ള ആക്സസ് നൽകുക.',
+    logRow: 'അറിയിപ്പുകളുടെ രേഖ (കഴിഞ്ഞ ഏഴ് ദിവസം, ഈ ഫോണിൽ മാത്രം)',
+    copyLog: 'രേഖ പകർത്തുക',
+    copied: 'രേഖ പകർത്തി',
+    copyFailed: 'പകർത്താനായില്ല',
   },
   ku: {
     always: 'بانگ هەمیشە ببیسترێت (تەنانەت لە بێدەنگیشدا)',
@@ -979,6 +1084,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'نەخێر، دەنگێکی ئاسایی',
     heardNo: 'زەنگی مۆبایلەکەت گەڕایەوە بۆ دەنگی سیستەم، بۆیە دەنگی بانگبێژمان لە ئاگاداریی نوێژیشدا هێشتەوە. زەنگ هەڵکراو بهێڵەرەوە بۆ ئەوەی بیبیستیت.',
     dndWhy: 'بۆ بیستنی بانگ لە «مەمخەرە سەر»، ڕێکخستنەکان بکەرەوە و ڕێگەی دەستگەیشتن بە «مەمخەرە سەر» بدە بە «مسلم».',
+    logRow: 'تۆماری ئاگادارکردنەوەکان (حەوت ڕۆژی ڕابردوو، تەنها لەم مۆبایلەدا)',
+    copyLog: 'تۆمارەکە کۆپی بکە',
+    copied: 'تۆمارەکە کۆپی کرا',
+    copyFailed: 'کۆپی نەکرا',
   },
   th: {
     always: 'ได้ยินอะซานเสมอ (แม้ในโหมดเงียบ)',
@@ -1015,6 +1124,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'ไม่ เป็นเสียงธรรมดา',
     heardNo: 'นาฬิกาปลุกในโทรศัพท์ของคุณกลับไปใช้เสียงของระบบ เราจึงคงเสียงมุอัซซินไว้ในการแจ้งเตือนละหมาดด้วย เปิดเสียงเรียกเข้าไว้เพื่อให้ได้ยิน',
     dndWhy: 'หากต้องการได้ยินอะซานในโหมด «ห้ามรบกวน» ให้เปิดการตั้งค่าและอนุญาตให้ «مسلم» เข้าถึง «ห้ามรบกวน»',
+    logRow: 'บันทึกการแจ้งเตือน (เจ็ดวันล่าสุด เฉพาะในโทรศัพท์เครื่องนี้)',
+    copyLog: 'คัดลอกบันทึก',
+    copied: 'คัดลอกบันทึกแล้ว',
+    copyFailed: 'คัดลอกไม่ได้',
   },
   vi: {
     always: 'Luôn nghe tiếng Adhan (kể cả khi im lặng)',
@@ -1051,6 +1164,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Không, một âm báo thường',
     heardNo: 'Báo thức trên điện thoại bạn đã quay về âm của hệ thống, nên chúng tôi giữ cả giọng muezzin trong thông báo giờ Salah. Hãy bật chuông để nghe.',
     dndWhy: 'Để nghe Adhan khi «Không làm phiền», hãy mở Cài đặt và cho «مسلم» quyền truy cập «Không làm phiền».',
+    logRow: 'Nhật ký thông báo (bảy ngày gần nhất, chỉ trên điện thoại này)',
+    copyLog: 'Sao chép nhật ký',
+    copied: 'Đã sao chép nhật ký',
+    copyFailed: 'Không sao chép được',
   },
   ja: {
     always: 'アザーンを常に鳴らす（消音中も）',
@@ -1087,6 +1204,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'いいえ、普通の音でした',
     heardNo: 'お使いの電話のアラームがシステムの音に戻ったため、礼拝の通知にもムアッジンの声を残しました。聞こえるように着信音をオンにしてください。',
     dndWhy: '「サイレントモード」中にアザーンを聞くには、設定を開いて「مسلم」にサイレントモードへのアクセスを許可してください。',
+    logRow: '通知の記録（直近七日間、この端末内のみ）',
+    copyLog: '記録をコピー',
+    copied: '記録をコピーしました',
+    copyFailed: 'コピーできませんでした',
   },
   pt: {
     always: 'Ouvir sempre o adhan (mesmo no silencioso)',
@@ -1123,6 +1244,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Não, um toque comum',
     heardNo: 'O alarme do seu telefone voltou ao toque do sistema, por isso mantivemos a voz do muezim também na notificação da oração. Mantenha o toque ligado para ouvi-la.',
     dndWhy: 'Para ouvir o adhan em «Não perturbar», abra os Ajustes e dê ao «مسلم» acesso a «Não perturbar».',
+    logRow: 'Registro dos alertas (últimos sete dias, só neste telefone)',
+    copyLog: 'Copiar o registro',
+    copied: 'Registro copiado',
+    copyFailed: 'Não foi possível copiar',
   },
   it: {
     always: 'Sentire sempre l’adhan (anche in silenzioso)',
@@ -1159,6 +1284,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'No, un tono normale',
     heardNo: 'La sveglia del tuo telefono è tornata al tono di sistema, quindi teniamo la voce del muezzin anche nella notifica della preghiera. Tieni la suoneria attiva per sentirla.',
     dndWhy: 'Per sentire l’adhan in «Non disturbare», apri Impostazioni e concedi a «مسلم» l’accesso a «Non disturbare».',
+    logRow: 'Registro degli avvisi (ultimi sette giorni, solo su questo telefono)',
+    copyLog: 'Copia il registro',
+    copied: 'Registro copiato',
+    copyFailed: 'Impossibile copiare',
   },
   az: {
     always: 'Azan həmişə eşidilsin (səssiz rejimdə də)',
@@ -1195,6 +1324,10 @@ export const ADHAN_CHECK_TEXT: Record<string, AdhanCheckText> = {
     no: 'Xeyr, adi bir səs',
     heardNo: 'Telefonunuzdakı zəngli saat sistem səsinə qayıtdı, ona görə müəzzinin səsini namaz bildirişində də saxladıq. Eşitmək üçün zəngi açıq saxlayın.',
     dndWhy: '«Narahat etməyin» rejimində azanı eşitmək üçün ayarları açın və «مسلم» tətbiqinə «Narahat etməyin» girişini verin.',
+    logRow: 'Xəbərdarlıq qeydi (son yeddi gün, yalnız bu telefonda)',
+    copyLog: 'Qeydi köçür',
+    copied: 'Qeyd köçürüldü',
+    copyFailed: 'Köçürmək olmadı',
   },
 }
 
