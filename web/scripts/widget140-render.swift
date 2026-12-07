@@ -8,7 +8,8 @@ import WidgetKit
 // (worker/test/widget-sunpath-0072-add255.test.ts SUNPATH_SAMPLES), drawn by SwiftUI's ImageRenderer inside the iOS
 // simulator at the Pro Max's widget sizes, 3×: each look × size × day (13:00, before Asr, as the boards) and night
 // (21:00, before Fajr) × full colour and the one-ink mode (the tinted and clear modes as the view draws them, on a dark
-// glass: SpringBoard's own tint exists only on the home screen, shot apart) × Arabic and English.
+// glass: SpringBoard's own tint exists only on the home screen, shot apart) × Arabic and English; and the sky look kept
+// as a choice (SunPathLook.sky) in the same matrix, named w140-sky-….
 //   render <widgets dir> <samples dir> <out dir>
 
 let args = CommandLine.arguments
@@ -69,6 +70,29 @@ MainActor.assumeIsolated {
                         shot(v.environment(\.mwLiveTimers, false).environment(\.mwShowsBackground, true).environment(\.mwImages, pictures)
                             .containerShape(shape).clipShape(shape), pt, "w140-\(look.rawValue)-\(fam)-\(moment)-\(mode)-\(lang)")
                     }
+                }
+            }
+            // the sky look kept as a choice (SunPathLook.sky): the widget as it was (SunPathEntryView's three sizes), its sky
+            // as the container's background in full colour, and taken away in the one-ink mode as the system does
+            for (fam, size, pt) in sizes {
+                let corner: CGFloat = size == .large ? 26 : 24
+                let shape = RoundedRectangle(cornerRadius: corner, style: .continuous)
+                let view: AnyView
+                switch size {
+                case .small: view = AnyView(SunPathSmallView(data: d, date: t))
+                case .medium: view = AnyView(SunPathMediumView(data: d, date: t))
+                case .large: view = AnyView(SunPathLargeView(data: d, date: t))
+                }
+                let full = ZStack { SunSky(data: d, date: t); view }.environment(\.mwFullColor, true)
+                let plain = ZStack {
+                    LinearGradient(colors: [Color(hex: 0x2b3d5c), Color(hex: 0x3c3350), Color(hex: 0x20283a)], startPoint: .topLeading, endPoint: .bottomTrailing)
+                    Color.white.opacity(0.11)
+                    view
+                }
+                .environment(\.mwFullColor, false)
+                for (mode, v) in [("full", AnyView(full)), ("tinted", AnyView(plain))] {
+                    shot(v.environment(\.mwLiveTimers, false).environment(\.mwShowsBackground, true).environment(\.mwImages, pictures)
+                        .containerShape(shape).clipShape(shape), pt, "w140-sky-\(fam)-\(moment)-\(mode)-\(lang)")
                 }
             }
         }

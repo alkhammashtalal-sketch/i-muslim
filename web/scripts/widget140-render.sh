@@ -16,12 +16,12 @@ MAIN="$(dirname "$BIN")/widget140-render-main/main.swift"
 mkdir -p "$OUT" "$(dirname "$MAIN")" && cp "$HERE/widget140-render.swift" "$MAIN" && rm -f "$BIN"
 SDK="$(xcrun --sdk iphonesimulator --show-sdk-path)"
 ARCH="$(uname -m)"; [ "$ARCH" = arm64 ] || ARCH=x86_64
-# The extension's sources as the widget target compiles them (its own and the five it shares with the app), the bundle's
+# The extension's sources as the widget target compiles them (its own and the six it shares with the app and the watch), the bundle's
 # @main taken out so the renderer's main.swift is the entry.
 SRC="$(dirname "$BIN")/widget140-render-src"
 rm -rf "$SRC" && mkdir -p "$SRC"
 cp "$W"/*.swift "$SRC/"
-for f in FastingCountdown TasbihSession PrayerCountdown OpenPageIntent PrayerPlan; do cp "$WEB/ios/App/Shared/$f.swift" "$SRC/"; done
+for f in FastingCountdown TasbihSession PrayerCountdown OpenPageIntent PrayerPlan SkyArt; do cp "$WEB/ios/App/Shared/$f.swift" "$SRC/"; done
 sed -i '' 's/^@main$//' "$SRC/Widgets.swift"
 nice -n 15 xcrun --sdk iphonesimulator swiftc -O -target "$ARCH-apple-ios17.0-simulator" -sdk "$SDK" -D MAWAQIF_REVIEWED -o "$BIN" \
   "$SRC"/*.swift "$MAIN" 2>&1 | grep -E "error" || true
