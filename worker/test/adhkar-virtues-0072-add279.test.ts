@@ -185,6 +185,8 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     expect(b3b.filter((v) => v.kind === 'none').length).toBe(89)
     // 65905's reward is for a hundred times a day: its condition in the words
     expect(strip(b3b.find((v) => v.id === '6203')!.other!.words.join(''))).toContain('في يوم مائة مرة')
+    // 3b fix verification: 10930's «هؤلاء» with the four words it names, cut from the same narration of 65910
+    expect(b3b.find((v) => v.id === '10930')!.other!.words.map(strip)).toEqual(['قل: اللهم اغفر لي وارحمني وعافني وارزقني', 'فإن هؤلاء تجمع لك دنياك وآخرتك'])
     // rule 10: «سنده صحيح» (10110) shown as «إسناده صحيح», never a stated reward on it
     expect(b3b.find((v) => v.id === '10110')?.kind).toBe('none')
     // a reward with its own condition (6270: the sick whose term has not come; 65915: three times)

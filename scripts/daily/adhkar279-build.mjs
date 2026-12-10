@@ -118,6 +118,8 @@ const VIRTUES = [
   // 3b review §3: a none entry's hint that itself says «فضل» swapped for a neutral one of the same hadith, the same
   // languages' rows (5329 h0 → h1, 10930 h1 → h0, 10571 h2 → h1, 5212 h3 → h0); 5483 h0 kept, none serves as well.
   // 3b review §2: 66257's and 65772's words without their leading «إلا», so the quote opens on the reward itself
+  // 3b fix verification: 10930's quote from 65910 also cuts the four words its «هؤلاء» names, from the same narration
+  // («قل: اللهم اغفر لي وارحمني وعافني وارزقني» … «فإن هؤلاء…»), so the quote does not open on a word with no referent
   // 308
   { id: '3102', batch: 3, kind: 'none', explain: { field: 'hints', index: 6 } },
   { id: '3492', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
@@ -206,7 +208,7 @@ const VIRTUES = [
   { id: '10905', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10915', batch: 3, kind: 'stated', words: ['أما هذا فقد ملأ يده من الخير'], explain: { field: 'hints', index: 0 } },
   { id: '10924', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '10930', batch: 3, kind: 'other', other: { id: '65910', words: ['فإن هؤلاء تجمع لك دنياك وآخرتك'] }, explain: { field: 'hints', index: 0 } },
+  { id: '10930', batch: 3, kind: 'other', other: { id: '65910', words: ['قل: اللهم اغفر لي وارحمني وعافني وارزقني', 'فإن هؤلاء تجمع لك دنياك وآخرتك'] }, explain: { field: 'hints', index: 0 } },
   { id: '10943', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10947', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10948', batch: 3, kind: 'stated', words: ['غفرت خطاياه وإن كانت مثل زبد البحر'], explain: { field: 'hints', index: 3 } },
