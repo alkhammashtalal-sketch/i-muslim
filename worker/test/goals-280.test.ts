@@ -566,7 +566,8 @@ describe('one scheduler for the alarms: the prayers’ renewal sets the goals’
     const body = adhan.slice(adhan.indexOf('static func renew(now: Date = Date(), sync: Bool = true)'))
     const i = body.indexOf('var r = await renewNow(now: now)')
     const j = body.indexOf('if r.limit && GoalAlarmScheduler.cancelAll() { r = await renewNow(now: now) }')
-    const k = body.indexOf('r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit)')
+    // Ramadan 1.4.0: the suhoor's alarms between the adhan's and the goals' (suhoor-148-ios.test.ts); a full suhoor keeps the goals out too
+    const k = body.indexOf('r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit || s.limit)')
     expect(i).toBeGreaterThan(0)
     expect(j).toBeGreaterThan(i)
     expect(k).toBeGreaterThan(j)

@@ -97,6 +97,9 @@ describe('the chain, the project and the guards', () => {
     for (const f of ['SuhoorPlanCore.swift', 'SuhoorAlarm.swift']) expect(pbx.match(new RegExp(`/\\* ${f.replace('.', '\\.')}`, 'g'))?.length, f).toBe(5)
     expect(code(`${APP}/AppViewController.swift`)).toContain('registerPluginInstance(SuhoorAlarmPlugin())')
     expect(code(`${APP}/MuslimBackground.swift`)).toContain('SuhoorPlanCore.load()?.on == true')
+    // the background's Fajr alarm at the limit: the goals out, then the suhoor, never a prayer
+    const bg = code(`${APP}/MuslimBackground.swift`)
+    expect(bg.indexOf('SuhoorAlarmScheduler.cancelAll()')).toBeGreaterThan(bg.indexOf('if await FajrAlarmScheduler.renew().limit, GoalAlarmScheduler.cancelAll()'))
     expect(code(`${APP}/SuhoorAlarm.swift`)).toContain('public let jsName = "SuhoorAlarm"')
   })
   it('the sound: the system’s alarm or the calm tone, never an adhan file', () => {

@@ -83,6 +83,8 @@ enum MuslimBackground {
             // The prayers' alarms first (add-on 0072-add280 §4): AlarmKit's limit has no number (maximumLimitReached), so
             // when the Fajr alarm meets it while goals' alarms are set, those go and the Fajr alarm is set again.
             if await FajrAlarmScheduler.renew().limit, GoalAlarmScheduler.cancelAll() { await FajrAlarmScheduler.renew() }
+            // …and still full: the suhoor's next (Ramadan 1.4.0), never a prayer's; the adhan's renewal sets them again if room.
+            if await FajrAlarmScheduler.renew().limit, SuhoorAlarmScheduler.cancelAll() { await FajrAlarmScheduler.renew() }
             // The adhan's alarms, then the goals' in the same renewal (AdhanAlarmScheduler.renew: one scheduler).
             await AdhanAlarmScheduler.renew()
             renewed = true
