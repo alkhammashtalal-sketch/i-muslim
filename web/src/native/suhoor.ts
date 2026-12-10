@@ -17,7 +17,7 @@
 import { deviceStorage } from '../storage/device'
 import { dayTimes, ymdIn, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd } from '../daily/prayer'
 import { addDays } from './add-days'
-import { hijriParts } from '../daily/hijri'
+import { hijriParts, totalOffset } from '../daily/hijri'
 import { fastDayYmd } from '../v2/daily/fasting-model'
 import { timeOf } from '../v2/daily/format'
 import { numberLocale } from '../i18n/digits'
@@ -87,6 +87,23 @@ export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 
   const wd = new Date(Date.UTC(day.y, day.m - 1, day.d, 12)).getUTCDay()
   if (prefs.monThu && (wd === 1 || wd === 4)) return 'monThu'
   return null
+}
+
+/** The server's offsets (hijri.ts: each of −2…2). */
+export const GLOBAL_OFFSETS = [-2, -1, 0, 1, 2] as const
+
+/** For the native alarms: the days of every server offset, each with the offsets under which it is a fasting day, so the
+ *  phone sets the right ones when the offset changes on a night the app is not opened (SuhoorPlanCore.swift `globals`,
+ *  SuhoorRules.java). The day's time does not depend on the offset. */
+export function suhoorSlotsByGlobal(i: Omit<SuhoorInput, 'offset'> & { user: number }): (SuhoorSlot & { globals: number[] })[] {
+  const by = new Map<string, SuhoorSlot & { globals: number[] }>()
+  for (const g of GLOBAL_OFFSETS)
+    for (const s of suhoorSlots({ ...i, offset: totalOffset(i.user, g) })) {
+      const had = by.get(s.day)
+      if (had) had.globals.push(g)
+      else by.set(s.day, { ...s, globals: [g] })
+    }
+  return [...by.values()].sort((a, b) => a.at - b.at)
 }
 
 export const ymdKey = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
@@ -181,17 +198,21 @@ export type SuhoorNative = {
   stop: string
   snooze: string
   channel: string
-  slots: { day: string; at: number; fajr: number; sub: string }[]
+  slots: { day: string; at: number; fajr: number; sub: string; globals?: number[] }[]
+  /** The server's Hijri offset the page read (its last good value), and the address to read it again from. */
+  global?: number
+  hijriUrl?: string
 }
-export function suhoorNative(slots: readonly SuhoorSlot[], prefs: SuhoorPrefs, lang: string, timeZone: string, stop: string): SuhoorNative {
+export function suhoorNative(slots: readonly (SuhoorSlot & { globals?: number[] })[], prefs: SuhoorPrefs, lang: string, timeZone: string, stop: string, server?: { global: number; hijriUrl?: string }): SuhoorNative {
   const t = suhoorText(lang)
   return {
+    ...(server ? { global: server.global, ...(server.hijriUrl && /^https?:\/\//.test(server.hijriUrl) ? { hijriUrl: server.hijriUrl } : {}) } : {}),
     on: prefs.on,
     sound: prefs.sound,
     title: t.alarmTitle,
     stop,
     snooze: t.snooze,
     channel: t.name,
-    slots: slots.map((s) => ({ day: s.day, at: s.at, fajr: s.fajr, sub: t.alarmSub.replace('{time}', timeOf(new Date(s.fajr), lang as Lang, timeZone)) })),
+    slots: slots.map((s) => ({ day: s.day, at: s.at, fajr: s.fajr, sub: t.alarmSub.replace('{time}', timeOf(new Date(s.fajr), lang as Lang, timeZone)), ...(s.globals ? { globals: s.globals } : {}) })),
   }
 }

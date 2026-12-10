@@ -35,6 +35,8 @@ const INVENTORY = [
   'muslim.suhoor.v1',
   'muslim.suhoor.used',
   'muslim.shortcuts.goalsRow.v1',
+  // the server's Hijri offset last read well (v2/daily/store.ts GLOBAL_OFFSET_KEY)
+  'muslim.hijri.global.v1',
   'imuslim.downloads.queue.v1',
   'imuslim.downloads.v1',
   'imuslim.hifz.v1',
@@ -211,7 +213,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(83)
+    expect(INVENTORY).toHaveLength(84)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

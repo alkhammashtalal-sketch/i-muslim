@@ -3,6 +3,7 @@
 // without a day «لا يُصام», the minutes and their default, the snooze never past the Fajr adhan, the 64's order (no
 // prayer leaves for a suhoor, no suhoor for a goal), no goal within two minutes, the sound never the adhan, which way it
 // rings on each phone, and the words in the 32 languages. With a fake clock throughout (r140/fake-clock-plan.md).
+import fs from 'node:fs'
 import { afterAll, describe, expect, it, vi } from 'vitest'
 
 class MemStorage {
@@ -359,5 +360,48 @@ describe('the words in every language', () => {
     for (const v of Object.values(SUHOOR_TEXT.ar)) expect(v.replace(/\{[a-z]+\}/g, '')).not.toMatch(/[A-Za-z!]/)
     expect(S.minutesText(45, 'ar')).toBe('٤٥ دقيقة')
     expect(S.minutesText(60, 'en')).toBe('1 hour')
+  })
+})
+
+// ————————————————————————— the server's offset on a closed night, and the alarm stopped (coordinator 10 Dec, risks 1–2)
+describe('the server’s offset and the alarm stopped', () => {
+  const place = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
+  const base = { place, method: 'UmmAlQura' as const, asr: 'shafi' as const, prefs: { ...S.SUHOOR_DEFAULTS, on: true }, now: new Date('2027-02-01T00:00:00Z') }
+  it('every server offset’s days, each tagged with the offsets it fasts under; the month’s edges move with it', () => {
+    const t = S.suhoorSlotsByGlobal({ ...base, user: 0 })
+    const of = (g: number) => t.filter((x) => x.globals.includes(g)).map((x) => x.day)
+    for (const g of S.GLOBAL_OFFSETS) expect(of(g)).toEqual(S.suhoorSlots({ ...base, offset: g }).map((x) => x.day))
+    expect(of(1)[0]).toBe('2027-02-07')
+    expect(of(0)[0]).toBe('2027-02-08')
+    // one slot a day, in time order, its time the same whatever the offset
+    expect(new Set(t.map((x) => x.day)).size).toBe(t.length)
+    expect(t.map((x) => x.at)).toEqual([...t.map((x) => x.at)].sort((a, b) => a - b))
+    // the person's own offset taken with each
+    expect(S.suhoorSlotsByGlobal({ ...base, user: -1 }).filter((x) => x.globals.includes(1)).map((x) => x.day)[0]).toBe('2027-02-08')
+  })
+  it('the native side gets the tags, the page’s offset and an absolute address only', () => {
+    const t = S.suhoorSlotsByGlobal({ ...base, user: 0 })
+    const n = S.suhoorNative(t, base.prefs, 'ar', 'Asia/Riyadh', 'إيقاف', { global: 1, hijriUrl: 'https://example.test/api/config/hijri' })
+    expect(n).toMatchObject({ global: 1, hijriUrl: 'https://example.test/api/config/hijri' })
+    expect(n.slots[0].globals).toEqual(t[0].globals)
+    expect(S.suhoorNative(t, base.prefs, 'ar', 'Asia/Riyadh', 'إيقاف', { global: 0, hijriUrl: '/config/hijri.json' }).hijriUrl).toBeUndefined()
+    expect(S.suhoorNative(S.suhoorSlots({ ...base, offset: 0 }), base.prefs, 'ar', 'Asia/Riyadh', 'إيقاف').global).toBeUndefined()
+  })
+  it('suhoorSide: the alarm path hands the tagged days; the notification path keeps the offset in force', async () => {
+    const got: { slots: { day: string; globals?: number[] }[]; global?: number }[] = []
+    const deps = { load: () => ({ ...S.SUHOOR_DEFAULTS, on: true }), available: async () => ({ supported: true, auth: 'authorized' }), configure: async (o: never) => void got.push(o), now: () => base.now, used: () => true, markUsed: () => undefined }
+    const input = { place, method: 'UmmAlQura' as const, asr: 'shafi' as const, offset: 0, server: { user: 0, global: 0, hijriUrl: 'https://example.test/api/config/hijri' }, lang: 'ar', stop: 'إيقاف', idOf: () => 1 }
+    await suhoorSide({ ...input, platform: 'ios' }, deps as never)
+    expect(got[0].global).toBe(0)
+    expect(got[0].slots.some((x) => x.day === '2027-02-07' && x.globals?.includes(1) && !x.globals.includes(0))).toBe(true)
+    const r = await suhoorSide({ ...input, platform: 'ios' }, { ...deps, available: async () => ({ supported: false, auth: 'notDetermined' }) } as never)
+    expect(r.alerts).toHaveLength(S.suhoorSlots({ ...base, offset: 0 }).length)
+  })
+  it('the web’s offset: a failed read gives the last good one, never 0 over it', () => {
+    const read = (f: string) => fs.readFileSync(new URL(`../../${f}`, import.meta.url), 'utf8')
+    const src = read('web/src/v2/daily/store.ts')
+    expect(src).toContain('.catch(() => lastGlobalOffset())')
+    expect(src).toContain('if (!Number.isInteger(n)) return lastGlobalOffset()')
+    expect(read('web/src/native/device.ts')).toContain('server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref() }')
   })
 })

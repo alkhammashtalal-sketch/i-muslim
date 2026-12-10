@@ -123,10 +123,20 @@ export const saveHijriOffset = (n: number) => {
  *  through /api/config/hijri with the connection, and the copy inside the app without it (reply 0037 §3.4). */
 export const hijriHref = () => (API_BASE ? api('/api/config/hijri') : '/config/hijri.json')
 let globalOffset: Promise<number> | null = null
+/** The last offset read well (Ramadan 1.4.0): a failed read gives it, never 0 over a known +1 (the suhoor's first night
+ *  and the native sides take it, suhoor-device.ts). */
+export const GLOBAL_OFFSET_KEY = 'muslim.hijri.global.v1'
+export const lastGlobalOffset = () => Math.max(-2, Math.min(2, Math.trunc(get<number>(GLOBAL_OFFSET_KEY, 0)) || 0))
 export function loadGlobalOffset(): Promise<number> {
   globalOffset ??= fetch(hijriHref())
-    .then((r) => (r.ok ? r.json() : { offset: 0 }))
-    .then((j: { offset?: number }) => Math.max(-2, Math.min(2, Math.trunc(Number(j.offset)) || 0)))
-    .catch(() => 0)
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((j: { offset?: unknown }) => {
+      const n = Number(j?.offset)
+      if (!Number.isInteger(n)) return lastGlobalOffset()
+      const v = Math.max(-2, Math.min(2, n))
+      set(GLOBAL_OFFSET_KEY, v)
+      return v
+    })
+    .catch(() => lastGlobalOffset())
   return globalOffset
 }

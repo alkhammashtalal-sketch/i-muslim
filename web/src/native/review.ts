@@ -78,7 +78,16 @@ function bellTimes(now: Date): number[] {
 /** An alarm was stopped (the suhoor's, the Fajr alarm's, an adhan's or a goal's): none in the half hour after it. */
 export function noteAlarmStop(now = Date.now()) {
   if (!isNative()) return
-  save({ ...load(), alarmStop: now })
+  const s = load()
+  if (s.alarmStop == null || now > s.alarmStop) save({ ...s, alarmStop: now })
+}
+
+/** The native sides keep the last stop by the person (SuhoorPlanCore.noteStop on the iPhone's stop intents,
+ *  SuhoorStore.noteStop on Android's «إيقاف»), through the «SuhoorAlarm» plugin: brought in before each decision. */
+export async function syncAlarmStop(read: () => Promise<{ at: number | null } | null> = () => import('./suhoor-device').then((m) => m.SuhoorAlarm.lastStop()).catch(() => null)) {
+  if (!isNative()) return
+  const r = await read().catch(() => null)
+  if (r && typeof r.at === 'number' && Number.isFinite(r.at)) noteAlarmStop(r.at)
 }
 
 /** The suhoor alarms from yesterday on (Ramadan 1.4.0), with their Fajr; none while it is off or without a place. */
@@ -107,6 +116,7 @@ export function reviewMoment(moment: Moment, delayMs = moment === 'days' ? 60_00
   if (!isNative()) return
   setTimeout(async () => {
     if (document.visibilityState !== 'visible') return
+    await syncAlarmStop()
     const d = await decideNow(moment)
     if (!d.ask || document.visibilityState !== 'visible') return
     // Marked first: whatever the system does with it, the next ask is REVIEW_CAP_DAYS away.

@@ -9,7 +9,7 @@ import type { AsrSchool, Method } from '../daily/prayer'
 import { pushMessage } from '../daily/notify-text'
 import { isLang } from '../i18n'
 import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
-import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
+import { hijriHref, lastGlobalOffset, loadGlobalOffset, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
 import { ADHKAR_SPLIT } from '../v2/daily/adhkar/adhkar-model'
 import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, loadStoryPrefs, loadWirdReminder, saveAdhkarReminders, saveExtraReminders, saveOccasions, savePreAlert, saveStoryPrefs, saveWirdReminder } from './alert-prefs'
@@ -50,7 +50,9 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   if (platform() === 'ios') await import('./prayer-actions').then((m) => m.configurePrayerActions(lang)).catch(() => undefined)
   const ready = await prepareSounds(choice, lang).catch(() => ({}))
   // The calendar's and the date card's Hijri offset (as the widgets take it, widget-data.ts), for al-ayyam al-bid.
-  const hijriOffset = totalOffset(loadHijriOffset(), await loadGlobalOffset().catch(() => 0))
+  const userOffset = loadHijriOffset()
+  const globalOffset = await loadGlobalOffset().catch(() => lastGlobalOffset())
+  const hijriOffset = totalOffset(userOffset, globalOffset)
   const timeSensitive = { on: loadTimeSensitive(), setting: await timeSensitiveSetting().catch(() => null) }
   // «لكل صلاة صوتها» (adhan-prefs.ts): each prayer's own choice, and what the phone's alarm can ring for the full adhan.
   const adhanPrefs = loadAdhanPrefs()
@@ -59,7 +61,7 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const storyContent = stories ? await import('./story-content').then((m) => m.loadStoryContent(lang)).catch(() => null) : null
   // «منبّه السحور» (Ramadan 1.4.0, suhoor-device.ts): the native side told the days ahead; its notifications where it is
   // not an alarm. Off and never used: nothing at all.
-  const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
+  const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref() }, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
     .then((x) => x.alerts)
     .catch(() => [])
   return { suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }

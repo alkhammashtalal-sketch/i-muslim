@@ -56,7 +56,8 @@ describe('one store, and the suhoor follows it', () => {
   it('«muslim:hijri» plans the alerts again, and the plan’s context hands the total offset to the suhoor', () => {
     expect(read('web/src/native/NativeDevice.tsx')).toMatch(/const hijri = \(\) => void rescheduleAlerts\(now\.current\.lang\)\s+window\.addEventListener\('muslim:hijri', hijri\)/)
     const dev = read('web/src/native/device.ts')
-    expect(dev).toContain('const hijriOffset = totalOffset(loadHijriOffset(), await loadGlobalOffset().catch(() => 0))')
+    expect(dev).toContain('const hijriOffset = totalOffset(userOffset, globalOffset)')
+    expect(dev).toContain('const userOffset = loadHijriOffset()')
     expect(dev).toContain('const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset')
   })
   it('a day’s offset moves the suhoor’s first night by a day', () => {

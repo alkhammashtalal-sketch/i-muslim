@@ -7,7 +7,7 @@
 import { registerPlugin } from '@capacitor/core'
 import { deviceStorage } from '../storage/device'
 import type { AsrSchool, LatLng, Method, PrayerOptions, Ymd } from '../daily/prayer'
-import { loadSuhoorPrefs, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
+import { loadSuhoorPrefs, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
 
 export type SuhoorAuth = 'notDetermined' | 'denied' | 'authorized' | 'inexact'
 type Plugin = {
@@ -17,6 +17,8 @@ type Plugin = {
   configure(o: SuhoorNative): Promise<{ scheduled: number }>
   /** The person's tap on the switch: iOS asks AlarmKit once, then as configure. */
   enable(o: SuhoorNative): Promise<{ ok: boolean; error?: string; scheduled: number }>
+  /** When an alarm was last stopped (the suhoor's; on the iPhone also the Fajr alarm's, an adhan's, a goal's), ms. */
+  lastStop(): Promise<{ at: number | null }>
 }
 export const SuhoorAlarm = registerPlugin<Plugin>('SuhoorAlarm')
 
@@ -27,6 +29,9 @@ export type SuhoorSideInput = {
   adjust?: PrayerOptions['adjust']
   /** The total Hijri offset (hijri.ts totalOffset of the person's and the server's). */
   offset: number
+  /** The two apart, for the native alarms' days under every server offset (suhoorSlotsByGlobal), and where the phone
+   *  reads the server's again in the background. Without them: the days of `offset` alone. */
+  server?: { user: number; global: number; hijriUrl?: string }
   lang: string
   platform: 'ios' | 'android' | 'web'
   /** «إيقاف» in the language (alarm-strings.ts). */
@@ -58,7 +63,9 @@ export async function suhoorSide(i: SuhoorSideInput, deps: SuhoorDeps = appDeps)
   if (i.platform === 'web') return { path: 'none', alerts: [], native: null }
   const prefs = deps.load()
   const slots = prefs.on && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now() }) : []
-  const native = suhoorNative(slots, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop)
+  // the alarms: every server offset's days, tagged, so the phone follows an announcement made while the app is closed
+  const tagged = prefs.on && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now() }) : slots
+  const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl } : undefined)
   if (!prefs.on && !deps.used()) return { path: suhoorPath(i.platform, null), alerts: [], native: null }
   if (prefs.on) deps.markUsed()
   const path = suhoorPath(i.platform, await deps.available())
