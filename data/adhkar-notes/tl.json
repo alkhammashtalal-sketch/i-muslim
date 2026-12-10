@@ -6,16 +6,88 @@
   "url": "https://hadeethenc.com/tl/home"
  },
  "rows": {
+  "10046:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng pagsabi ng: \"Ghufrānaka\" matapos ng paglabas mula sa lugar ng pagtugon sa tawag ng kalikasan.",
+   "version": "v1.51.0"
+  },
+  "10635:hints:2": {
+   "text": "Ang pagpapatibay sa Pamamagitan para sa Sugo (basbasan siya ni Allāh at pangalagaan) dahil sa sabi niya: {dadapo sa kanya ang Pamamagitan ko sa Araw ng Pagbangon.}",
+   "version": "v1.51.0"
+  },
+  "10930:hints:1": {
+   "text": "Ang kainaman ng mga panalanging ito dahil sa nilaman ng mga ito na kabutihan sa Mundo at kabutihan sa Kabilang-buhay.",
+   "version": "v1.51.0"
+  },
+  "10947:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng paghingi ng tawad kaagad matapos ng ṣalāh at ang pagpapamalagi nito.",
+   "version": "v1.51.0"
+  },
+  "10948:hints:3": {
+   "text": "Ang pagsambit ng dhikr na ito ay isang kadahilanan ng pagpapatawad ng mga pagkakasala. Ang ibig sabihin ay ang pagtatakip-sala sa maliliit sa mga pagkakasala. Hinggil naman sa malalaki, walang nagtatakip-sala sa mga ito kundi ang pagbabalik-loob.",
+   "version": "v1.51.0"
+  },
+  "10950:hints:0": {
+   "text": "Ang kainaman ng dakilang āyah na ito dahil sa nilalaman nito na mga pangalang pinakamagaganda at mga katangiang pinakamatataas.",
+   "version": "v1.51.0"
+  },
+  "2932:hints:1": {
+   "text": "Ang paglilinaw sa kainaman ng kagalingan at na narito ang kinasalalayan ng kabutihan sa Mundo at Kabilang-buhay.",
+   "version": "v1.51.0"
+  },
   "3037:hints:0": {
    "text": "Ang pagsasakaibig-ibig ng pagbanggit kay Allāh sa sandali ng pagpasok sa bahay at sa sandali ng pagkain sapagkat tunay na ang demonyo ay nagpapamagdamag sa mga bahay at kumakain mula sa pagkain ng mga naninirahan sa mga ito kapag hindi sila bumanggit ng ngalan ni Allāh (napakataas Siya).",
+   "version": "v1.51.0"
+  },
+  "3056:hints:2": {
+   "text": "Ang pagpapakatulad sa Propeta (basbasan siya ni Allāh at pangalagaan) sa pagdalangin sa pamamagitan ng mga masaklaw na matibay na pangungusap na ito, na nagpapahayag ng katapatan ng pananampalataya at kasukdulan ng katiyakan.",
+   "version": "v1.51.0"
+  },
+  "3103:hints:0": {
+   "text": "Ang paghiling ng pagkupkop na ito ay ang mga tunguhin ng mga panalangin at ang mga tagatipon nito dahil sa pagkakalaman ng mga ito ng paghiling ng pagkupkop laban sa mga kasamaan sa Mundo at Kabilang-buhay.",
+   "version": "v1.51.0"
+  },
+  "3104:hints:2": {
+   "text": "May nasaad na mga iba pang porma ng panalangin ng pagpapasimula ng ṣalāh. Ang pinakamainam ay na sundin ng tao ang mga pagpapasimulang nasaad at napagtibay buhat sa Propeta (basbasan siya ni Allāh at pangalagaan) kaya sasambit siya ng isang pormang ito minsan at isa pang pormang ito minsan.",
+   "version": "v1.51.0"
+  },
+  "3142:hints:3": {
+   "text": "Ang paghimok sa pagpapadalas ng pagdalanging ito bilang  pagtulad sa Propeta (sumakanya ang basbas at ang pangangalaga).",
+   "version": "v1.51.0"
+  },
+  "3150:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng panalanging ito sa sandali ng pagnanais ng pagpasok sa palikuran.",
+   "version": "v1.51.0"
+  },
+  "3285:hints:2": {
+   "text": "Ang pinakabuod ng nabanggit mula sa mga paksa ng kinasusuklamang ru'yā ay limang pangyayari: na magpakapalakupkop siya kay Allāh laban sa kasamaan niyon at laban sa kasamaan ng demonyo at na lumura siya sa kaliwa niya nang tatlong ulit kapag nakabangon siya mula sa pagkatulog niya at huwag na huwag siyang bumanggit nito sa isa man. Kapag nagnais siya na bumalik sa tulog niya, lilipat siya sa kabilang tagiliran buhat sa tagiliran ng dating pagkakahiga niya sapagkat tunay na ito ay hindi makapipinsala sa kanya.",
+   "version": "v1.51.0"
+  },
+  "3293:hints:0": {
+   "text": "Ang tindi ng sigasig ng Propeta (basbasan siya ni Allāh at pangalagaan) sa pagtuturo sa mga Kasamahan niya (malugod si Allāh sa kanila) ng ṣalāh na ito dahil sa dulot nito na kapakinabangan at kabutihang dakila.",
    "version": "v1.51.0"
   },
   "3504:explanation:0": {
    "text": "Ipinapahayag ng Sugo ni Allah-pagpalain siya ni Allah at pangalagaan-na kaapag lumabas ang isang lalaki sa bahay niya at sinabi niyang:Sa Ngalan ni Allah,Ipinaubaya ko ang pananalig sa Allah, walang Kapangyarihan at walang lakas kundi sa pamamagitan ni Allah;Mananawagan sa kanya ang isang Anghel: O lingkod ni Allah! Napatnubayan ka sa matuwid na landas,at naging masiyahin ka sa iyong pagkalungkot,at napangalagaan ka laban sa iyong mga kaaway;Lalayo sa kanya ang Satanas na naitlaga sa kanya,At sasabihin ng ibang Satanas sa Satanas na ito,Papaano mo maililigaw ang isang lalaking napatnubayan at nasiyahan at napaangalagaan mula sa mga [kasamaan ng] lahat ng Satanas.Sapagkat sinabi niya ang salitang ito,hindi hindi mo siya makakayanan.",
    "version": "v1.51.0"
   },
+  "3518:hints:2": {
+   "text": "Nasaad sa panalangin sa pamamagitan ng kaunting pananalitang ito ang mga kahilingan sa Mundo at Kabilang-buhay.",
+   "version": "v1.51.0"
+  },
+  "3566:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng mga panalanging ito sa pagkakapatirapa.",
+   "version": "v1.51.0"
+  },
   "3567:hints:0": {
    "text": "Ang paghimok sa pagpaparami ng pag-alaala kay Allāh sa pamamagitan ng Pangungusap ng Tawḥīd at panalangin sa pamamagitan ng pagpuri [kay Allāh].",
+   "version": "v1.51.0"
+  },
+  "3578:hints:2": {
+   "text": "Ang pag-uutos ng paghiling ng pagkupkop kay Allāh laban sa demonyong isinumpa sa sandali ng pagkagalit. Nagsabi si Allāh (Qur'ān 41:36): {Kung may magbubuyo nga sa iyo mula sa demonyo na isang pambubuyo ay humiling ka ng pagkukupkop kay Allāh; ...}",
+   "version": "v1.51.0"
+  },
+  "3596:hints:0": {
+   "text": "Ang karangalan ng mga kakanyahang ito: ang patnubay, ang pangingilag magkasala, ang kalinisang-puri, at ang kawalang-pangangailangan, at ang paghimok sa pagkakaasalan ng mga ito.",
    "version": "v1.51.0"
   },
   "3731:hints:1": {
@@ -34,12 +106,52 @@
    "text": "Ang pagsasakaibig-ibig ng pagdalangin sa pamamagitan ng panalanging ito sa sandali ng pighati.",
    "version": "v1.51.0"
   },
+  "5212:hints:3": {
+   "text": "Ang kainaman ng paghingi ng tawad at ang paghiling nito sa bawat kalagayan.",
+   "version": "v1.51.0"
+  },
+  "5329:hints:0": {
+   "text": "Ang kainaman ng panalanging ito ang pagtugon dito.",
+   "version": "v1.51.0"
+  },
+  "5377:hints:3": {
+   "text": "Ang pormularyong ito ay ang pinakakumpleto sa mga pormularyo sa pagdalangin ng basbas sa Propeta (basbasan siya ni Allāh at pangalagaan).",
+   "version": "v1.51.0"
+  },
+  "5431:hints:1": {
+   "text": "Ang paglilinaw sa kadakilaan ng kabutihang-loob ni Allāh (napakataas Siya) sa mga lingkod Niya yayamang nagtustos Siya sa kanila at nagpadali Siya sa kanila ng mga kadahilanan ng pagtamo ng panustos at naglagay Siya roon ng pagtatakip-sala sa mga masagwang gawa.",
+   "version": "v1.51.0"
+  },
+  "5482:hints:0": {
+   "text": "Ang Relihiyon ay pinakamahalagang bagay. Dahil dito, nagsimula rito ang Propeta (basbasan siya ni Allāh at pangalagaan) sa panalangin.",
+   "version": "v1.51.0"
+  },
+  "5483:hints:0": {
+   "text": "Ang kainaman ng panalanging ito at ang pagsisigasig dito bilang paggaya sa Propeta (basbasan siya ni Allāh at pangalagaan).",
+   "version": "v1.51.0"
+  },
   "5485:hints:4": {
    "text": "Ang pinatunayan ng patunay na pagiging ang dhikr ay may oras na itinakda sa gabi gaya ng pagbigkas ng huling dalawang talata ng Kabanatang Al-Baqarah ay tunay na ito ay sa gabi matapos ng paglubog ng araw.",
    "version": "v1.51.0"
   },
+  "5487:hints:2": {
+   "text": "Nagsabi ang mga maalam tungkol sa ḥadīth na ito: Ito ay pinakamasaklaw na ḥadīth sa paghiling ng kabutihan at paghiling ng pagkupkop laban sa kasamaan sapagkat ito ay kabilang sa masasaklaw sa mga pananalita na ibinigay sa Propeta (basbasan siya ni Allāh at pangalagaan).",
+   "version": "v1.51.0"
+  },
+  "5488:hints:1": {
+   "text": "Naglaman ang pinagpalang paghiling ng pagkupkop na ito ng pagtutuon sa pagpapasalamat sa mga biyaya at pag-iingat laban sa pagkasadlak sa mga pagsuway dahil ang mga ito ay nag-aalis ng mga biyaya.",
+   "version": "v1.51.0"
+  },
+  "5489:hints:0": {
+   "text": "Ang paghimok sa pagpapakupkop kay Allāh laban sa anumang umaabala sa pagtalima at humahatak ng mga alalahanin gaya ng utang at iba pa rito.",
+   "version": "v1.51.0"
+  },
   "5490:hints:2": {
    "text": "Ang pinakamainam sa pagbigkas ng mga dhikr sa umaga ay mula sa pagsapit ng madaling-araw hanggang sa pagsikat ng araw sa simula ng maghapon at mula ng matapos ng hapon hanggang sa bago ng paglubog ng araw. Kaya kung nagsabi nito matapos niyon, ibig sabihin: nagsabi nito sa umaga matapos ng pagkaangat ng ḍuḥā, sasapat ito; kung nagsabi nito matapos ng katanghaliang-tapat, sasapat ito; kung nagsabi nito matapos ng paglubog ng araw, sasapat ito; sapagkat iyon ay oras para sa dhikr.",
+   "version": "v1.51.0"
+  },
+  "5502:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng pagdalangin sa pamamagitan ng mga panalanging masaklaw bilang pagpapakatulad sa Propeta (basbasan siya ni Allāh at pangalagaan).",
    "version": "v1.51.0"
   },
   "5503:hints:1": {
@@ -52,6 +164,34 @@
   },
   "5508:hints:4": {
    "text": "Ang paggabay tungo sa mga malaman sa mga salita na nagdadala ng kaunti mula sa mga pananalita at nagbibigay dahil sa mga ito ng dakila sa kalamangan at gantimpala.",
+   "version": "v1.51.0"
+  },
+  "5542:hints:2": {
+   "text": "Ang pagpapaibig sa sinumang dumadalaw sa maysakit na dumalangin siya para roon sa pamamagitan ng pinagpalang ipinaabot na panalanging ito.",
+   "version": "v1.51.0"
+  },
+  "5878:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng paghiling ng pagkupkop laban sa mga bagay na nabanggit sa ḥadīth.",
+   "version": "v1.51.0"
+  },
+  "5884:hints:3": {
+   "text": "Ang paghimok sa pagpapakatuto ng panalanging ito at paghiling nito kay Allāh.",
+   "version": "v1.51.0"
+  },
+  "5915:hints:1": {
+   "text": "Ang pagsasakaibig-ibig ng pagdalangin sa pamamagitan ng mga masaklaw na pangungusap na ito para sa pagtutuon at pagkatama.",
+   "version": "v1.51.0"
+  },
+  "5932:hints:3": {
+   "text": "Ang pagpapasanggalang sa mga dhikr ay isang kadahilanan ng pagsanggalang sa tao laban sa mga kasamaan.",
+   "version": "v1.51.0"
+  },
+  "5976:hints:1": {
+   "text": "Ang pagbabalik kay Allāh at ang paghiling ng pagkupkop sa Kanya laban sa kasamaan ng nilikha.",
+   "version": "v1.51.0"
+  },
+  "6018:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng pagsasagawa ng ruqyah ng tao sa sarili niya gaya ng nasaad sa ḥadīth.",
    "version": "v1.51.0"
   },
   "6076:hints:1": {
@@ -70,12 +210,32 @@
    "text": "Ang pagsasakaibig-ibig ng pagsambit ng dhikr na ito sa umaga at gabi upang ang tao ay maging napag-iingatan ayon sa pahintulot ni Allāh (napakataas Siya) laban sa pagdapo sa kanya ng pamimigla ng isang pagsubok o pinsala ng isang kasawiang-palad o tulad niyon.",
    "version": "v1.51.0"
   },
+  "6112:hints:0": {
+   "text": "Ang paghimok sa pag-alaala kay Allāh sa pamamagitan ng tahlīl (pagsabi ng Lā ilāha illa -­llāh), takbīr (pagsabi ng Allāhu akbar), taḥmīd (pagsabi ng Alḥamdu lillāh), at tasbīḥ (pagsabi ng Subḥāna -­llāh).",
+   "version": "v1.51.0"
+  },
   "6167:hints:2": {
    "text": "Nagsabi si As-Sindīy: Ang sabi niya: \"O Allāh, magsanggalang Ka sa akin laban sa pagdurusang dulot Mo\" ay nagsaad ito na nararapat sa nakapag-uunawa na gumawa sa pagtulog niya bilang isang kaparaanan sa pag-alaala sa kamatayan at pagbuhay na matapos nito.",
    "version": "v1.51.0"
   },
+  "6203:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng pagpapanatili ng pagsambit ng dhikr na ito matapos ng bawat ṣalāh na isinatungkulin.",
+   "version": "v1.51.0"
+  },
   "6211:hints:0": {
    "text": "Ang paghimok sa pag-alaala kay Allāh at na ito ay higit na kaibig-ibig kaysa sa sinikatan ng araw.",
+   "version": "v1.51.0"
+  },
+  "6259:hints:0": {
+   "text": "Ang kainaman ng tasbīḥ, taḥmīd, at takbīr sapagkat ang mga ito ay ang mga matitirang maayos.",
+   "version": "v1.51.0"
+  },
+  "6270:hints:1": {
+   "text": "Ang pagsasakatotohanan ng kagalingan ng sinumang sinabi sa piling niya ang panalanging ito ay ayon sa pahintulot ni Allāh (t) kung namutawi ito buhat sa katapatan at kaayusan.",
+   "version": "v1.51.0"
+  },
+  "6272:hints:0": {
+   "text": "Ang pag-uulit-ulit ng panalanging ito sa sandali ng pagkarinig ng adhān ay kabilang sa mga tagatakip-sala ng mga pagkakasala.",
    "version": "v1.51.0"
   },
   "6274:explanation:0": {
@@ -86,12 +246,36 @@
    "text": "Ang gabi ay nagsisimula sa paglubog ng araw at nagwawakas sa pagsapit ng madaling-araw.",
    "version": "v1.51.0"
   },
+  "6331:hints:1": {
+   "text": "Nararapat sa Muslim na magpamalagi ng paghiling sa Panginoon niya ng katatagan sa totoo at patnubay.",
+   "version": "v1.51.0"
+  },
   "65060:hints:0": {
    "text": "Ang pagsasakaibig-ibig ng pagbigkas ng  ika-112 kabanata, ika-113 kabanata, at ika-114 kabanata ng Qur'ān bago matulog, ang pagbuga sa pamamagitan ng mga ito, at ang pagpahid sa nakakaya mula sa katawan.",
    "version": "v1.51.0"
   },
   "65092:hints:0": {
    "text": "Ang pagsasakaibig-ibig ng panalanging ito sa sandali ng pagpasok sa masjid at paglabas mula roon.",
+   "version": "v1.51.0"
+  },
+  "65101:hints:0": {
+   "text": "Ang paglilinaw sa isinakaibig-ibig na sabihin ng tagapagsagawa ng ṣalāh kapag nag-angat siya ng ulo niya mula sa pagkakayukod.",
+   "version": "v1.51.0"
+  },
+  "65102:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng dhikr na ito matapos na matapos ng mga ṣalāh dahil sa nilaman nito na mga pananalita ng Tawḥīd at papuri.",
+   "version": "v1.51.0"
+  },
+  "65105:hints:1": {
+   "text": "Ang pagsasakaibig-ibig ng pagpapakamapagpakupkop laban sa demonyo sa sandali ng panunulsol nito sa pagsasagawa ng ṣalāh kasama ng paglura sa kaliwa nang tatlong ulit.",
+   "version": "v1.51.0"
+  },
+  "65188:hints:1": {
+   "text": "Ang paghimok sa paghiling kay Allāh ng Firdaws na Pinakamataas na paraiso.",
+   "version": "v1.51.0"
+  },
+  "65772:hints:1": {
+   "text": "Ang pagtutuon ng panalangin kay Allāh sa mga kasamaang-palad dahil nasa Kanya ang panumbas.",
    "version": "v1.51.0"
   },
   "65906:hints:0": {

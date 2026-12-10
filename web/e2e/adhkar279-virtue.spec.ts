@@ -175,3 +175,72 @@ for (const lang of ['ar', 'en'] as const) {
     }
   })
 }
+
+// Batch 3b (ramadan148, 10 Dec 2026): «فضله» under every hadith of HadeethEnc's categories 308, 313 and 465 on the page,
+// in the preview (batch3Status «proposed»): the hadith's own words of its reward, or the agreed line with the general
+// proof; none under a warning (5403, 6014, 66069). Without the preview, no «فضله» under a category's hadith (5431, and
+// batch 2's 5882, whose block there is batch 3's). Then «أذكار المواقف»: a situation's page with its virtue (6272 at the adhan, 6270 by the sick,
+// its condition kept), and none under «إني صائم» (65525).
+const OUT_3B = ['5403', '6014', '66069', '65525', '3546', '6185', '4498']
+type V3 = V & { at?: string; batch?: number }
+const own = (id: string) => (virtues.virtues as V3[]).find((v) => v.id === id && !v.at)
+for (const lang of ['ar', 'en'] as const) {
+  test(`${lang}: batch 3b, «فضله» under the categories 308, 313 and 465 and on the situations' pages, in the preview`, async ({ page }) => {
+    const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang] }
+    // hidden until the coordinator's review
+    await open(page, lang, 'morning')
+    await page.getByTestId('chip-308').click()
+    await expect(page.locator('main .tool-card[data-hadith="5431"]')).toHaveCount(1)
+    await expect(page.getByTestId('virtue-5431')).toHaveCount(0)
+    // «فضله» under a category's hadith is batch 3's own: none drawn there until its review, batch 2's 5882 too
+    await expect(page.getByTestId('virtue-5882')).toHaveCount(0)
+    await page.addInitScript(() => void ((globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview = true))
+    let seen = 0
+    for (const cat of ['308', '313', '465']) {
+      await open(page, lang, 'morning')
+      await page.getByTestId(`chip-${cat}`).click()
+      const cards = page.locator('main .tool-card[data-hadith]')
+      await expect(cards.first()).toBeVisible()
+      const ids = await cards.evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.hadith!))
+      expect(ids.length, cat).toBeGreaterThan(20)
+      for (const id of ids) {
+        const v = own(id)
+        const block = page.getByTestId(`virtue-${id}`)
+        if (OUT_3B.includes(id)) {
+          expect(v, `${cat} ${id}`).toBeUndefined()
+          await expect(block, `${cat} ${id}`).toHaveCount(0)
+          continue
+        }
+        expect(v, `${cat} ${id}`).toBeTruthy()
+        await expect(block, `${cat} ${id}`).toHaveCount(1)
+        await expect(block.locator('.lbl').first()).toHaveText(s.virtueLabel)
+        if (v!.kind === 'stated') await expect(block.locator('.dhikr-virtue-words').first()).toHaveText(`«${v!.words!.join(' … ')}»`)
+        else await expect(block.locator('.dhikr-virtue-none')).toHaveText(s.virtueNone)
+        // a category names no time
+        if (v!.kind === 'stated' && !(v as { when?: string }).when) await expect(page.getByTestId(`virtue-cond-${id}`)).toHaveCount(0)
+        // the explanation's Arabic always, and a further hint of batch 2's (6076)
+        if (v!.explain) await expect(block.locator('.dhikr-virtue-explain .txt[lang="ar"]')).toHaveCount(1 + ((v as { more?: unknown[] }).more?.length ?? 0))
+        seen++
+      }
+      expect(await noSideScroll(page), `${lang} ${cat}`).toBe(true)
+      if (SHOTS) {
+        fs.mkdirSync(SHOTS, { recursive: true })
+        const shot = { '308': '5431', '313': '65915', '465': '10950' }[cat]!
+        await page.getByTestId(`virtue-${shot}`).scrollIntoViewIfNeeded()
+        await page.screenshot({ path: path.join(SHOTS, `batch3b-${cat}-${lang}-${shot}.png`) })
+      }
+    }
+    expect(seen).toBeGreaterThan(90)
+    // the situations' pages
+    await page.goto(`/mawaqif/adhan?lang=${lang}&i=0`)
+    await expect(page.getByTestId('virtue-6272').locator('.dhikr-virtue-words')).toHaveText(`«${own('6272')!.words!.join(' … ')}»`)
+    if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `batch3b-mawaqif-adhan-${lang}-6272.png`), fullPage: true })
+    await page.goto(`/mawaqif/sick?lang=${lang}&i=0`)
+    await expect(page.getByTestId('virtue-6270').locator('.dhikr-virtue-words')).toHaveText(`«${own('6270')!.words!.join(' … ')}»`)
+    await page.goto(`/mawaqif/fasting?lang=${lang}&i=0`)
+    await expect(page.locator('.mq-card[data-hadith="65525"]')).toHaveCount(1)
+    await expect(page.getByTestId('virtue-65525')).toHaveCount(0)
+    const links = await inkCentred(page, page.locator('.dhikr-virtue .src a'))
+    expect(links.bad, `${lang}: off the middle by their ink`).toEqual([])
+  })
+}

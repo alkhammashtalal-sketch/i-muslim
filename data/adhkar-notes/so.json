@@ -6,12 +6,48 @@
   "url": "https://hadeethenc.com/so/home"
  },
  "rows": {
+  "10930:hints:1": {
+   "text": "Ducooyinkani waa qaar aad u fadli badan waxa ku jira khayrka Aduun iyo kan Aakhiraba.",
+   "version": "v1.19.0"
+  },
+  "10947:hints:0": {
+   "text": "Waxaa Suna ah in la istiqfaarsado Salaadaha gadaashooda, lana joogteeyo.",
+   "version": "v1.19.0"
+  },
+  "10948:hints:3": {
+   "text": "Dikrigaani wuxuu sabab u noqonayaa in dambiga la dhaafo, waxaana loo jeedaa: dambiyada yar-yar, laakiin dambiyada waaweyn laguma dhaafo waxaan towbokeen ahayn.",
+   "version": "v1.19.0"
+  },
+  "10950:hints:0": {
+   "text": "Xadiiskaan waxaa ku cad fadliga wayn ee aayatul-kursigu leedahay, waayo waxa ku jira magacyada Ilaahay ee wanaagsan iyo sifooyinkiisa sareeya ah.",
+   "version": "v1.19.0"
+  },
   "3037:hints:0": {
    "text": "waxaa Suno ah dikriga Ilaahay marka Guriga la galayo iyo marka cuntada la cunaayo, waayo Shaydaanka ayaa ku hoyda Guryaha dadka degana Cuntadooda cuna hadii aan magaca Ilaahay lagu xusin.",
    "version": "v1.19.0"
   },
+  "3103:hints:0": {
+   "text": "Magan galkaani waa waxa ugu muhimsan ducada wax badana soo hoos galayaan, waayo waxaa soo galaya in laga magan galo Sharka Aduunka iyo Aakhiraba.",
+   "version": "v1.19.0"
+  },
+  "3104:hints:2": {
+   "text": "Qaabab kale oo ducada salaada lagu bilaabo ah ayaa soo arooray, sida ugu fadliga badana waa inuu qofku ducooyinka soo arooray ee Nabiga scw ka sugan midba mar la yimaado.",
+   "version": "v1.19.0"
+  },
+  "3150:hints:0": {
+   "text": "Ducadan ayaa la suneeyey in la akhristo marka la gelaayo suuliga.",
+   "version": "v1.19.0"
+  },
   "3567:hints:0": {
    "text": "Waxaa la isku boorinayaa in lagu badiyo dikriga Ilaahay erayga towxiidka, ducadana erayga Alxamdu lillaah.",
+   "version": "v1.19.0"
+  },
+  "5377:hints:3": {
+   "text": "Qaabkan aan soo marnay waa qaabka ugu kaamilsan ee Suubbanaha loogu salliyo-naxariis iyo nabadi korkiisa ha ahaatee-.",
+   "version": "v1.19.0"
+  },
+  "5502:hints:0": {
+   "text": "Waxaa Suno ah in lagu ducaysto ducada kulmisa ducooyinka , iyadoo looga dayanaayo Nabiga nabadgelyo iyo naxariis Allaha siiyee.",
    "version": "v1.19.0"
   },
   "5503:hints:1": {
@@ -22,12 +58,32 @@
    "text": "Waxaa cad Ilahay Raxmadiisa waasica ah ee uu siiyey Adoomadiisa, camal yar ayuu ku abaal marinayaa ajar weyn.",
    "version": "v1.19.0"
   },
+  "5932:hints:3": {
+   "text": "Adkaarta oo xirsi xir laga dhigto waxay sabab u tahay in Adoonka laga ilaaliyo Sharta.",
+   "version": "v1.19.0"
+  },
   "6082:hints:0": {
    "text": "Waxaa Suno ah akhrinta Suurada Alikhlaas iyo labada  Suuradood ee Micwadateynka (Alfalaq, Anaas), Subaxii iyo Galabtii, waxayna xirsi xir ka tahay Shar oo dhan.",
    "version": "v1.19.0"
   },
+  "6112:hints:0": {
+   "text": "Waxaa lagu boorinayaa dadka Ilaahay oo ay ku xusaan tahliil ( laa ilaaha Ilaa Allaah), takbiir (Allaahu akbar), taxmiida (Al-xamdu llillaah), tasbiix (subxaana Allaah).",
+   "version": "v1.19.0"
+  },
+  "6203:hints:0": {
+   "text": "Waa Suno in la ilaaliyo dikrigaan Salaad walba oo waajiba gadaasheeda.",
+   "version": "v1.19.0"
+  },
   "6211:hints:0": {
    "text": "Waxaa laysku boorinayaa dikriga Ilaahay, isagaana laga jecel yahay waxay Qoraxdu u soo baxdo.",
+   "version": "v1.19.0"
+  },
+  "6259:hints:0": {
+   "text": "Tasbiixda iyo taxmiida iyo takbiirtu fadli ayey leeyihiin, waana la dhahaa Albaaqiyaat Alsaalixaat.",
+   "version": "v1.19.0"
+  },
+  "6272:hints:0": {
+   "text": "Ku cel-celinta ducadan marka aadaanka la maqlayo waxay ka mid tahay waxyaabaha dambiyada lagu dhaafo.",
    "version": "v1.19.0"
   },
   "6274:explanation:0": {
@@ -44,6 +100,18 @@
   },
   "65092:hints:0": {
    "text": "Waa Suno in lagu ducaysto ducadan marka Masaajidka la gelayo iyo marka laga baxayaba.",
+   "version": "v1.19.0"
+  },
+  "65101:hints:0": {
+   "text": "Waa cadayn waxa sunada ah ee uu oranaayo Qofka tukanaya markuu Rukuuca Madaxiisa kor uga soo  qaadayo.",
+   "version": "v1.19.0"
+  },
+  "65102:hints:0": {
+   "text": "Waa Suno in la akhristo Adkaartaa Salaadaha gadaashooda, waxaa ku jira darteed ee ah erayada tawxiidka iyo mahad celinta Ilaahay.",
+   "version": "v1.19.0"
+  },
+  "65105:hints:1": {
+   "text": "Waa suno in laga cuwdu bilaysto Shaydaanka markuu Salaada was-waas ku furo, iyo in candhuuf seddex jeer loo tufo xaga bidix.",
    "version": "v1.19.0"
   }
  }

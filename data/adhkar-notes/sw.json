@@ -6,16 +6,88 @@
   "url": "https://hadeethenc.com/sw/home"
  },
  "rows": {
+  "10046:hints:0": {
+   "text": "Ni sunna kusema: \"Ghufraanaka\" baada ya kutoka mahala pa kukidhi haja.",
+   "version": "v1.18.0"
+  },
+  "10635:hints:2": {
+   "text": "Kuthibitisha utetezi wa Mtume rehema na amani ziwe juu yake; kwa kauli yake: \"Ataupata utetezi wangu siku ya Kiyama\".",
+   "version": "v1.18.0"
+  },
+  "10930:hints:1": {
+   "text": "Ubora wa dua hizi kwa kukusanya heri za dunia na akhera.",
+   "version": "v1.18.0"
+  },
+  "10947:hints:0": {
+   "text": "Sunna ya kuomba msamaha baada ya swala na kudumu nazo.",
+   "version": "v1.18.0"
+  },
+  "10948:hints:3": {
+   "text": "Dhikiri hii ni sababu ya kusamehewa madhambi, na kinachokusudiwa hapa ni: kufutiwa madhambi madogo, ama madhambi makubwa hakuna kinachoweza kuyafuta isipokuwa toba.",
+   "version": "v1.18.0"
+  },
+  "10950:hints:0": {
+   "text": "Fadhila ya Aya hii tukufu; kwa kukusanya kwake majina mazuri, na sifa za hali ya juu.",
+   "version": "v1.18.0"
+  },
+  "2932:hints:1": {
+   "text": "Kumebainishwa fadhila za afya nakuwa imekusanya heri zote katika Dunia na Akhera.",
+   "version": "v1.18.0"
+  },
   "3037:hints:0": {
    "text": "Ni sunna kumtaja Mwenyezi Mungu wakati wa kuingia nyumbani na wakati wa chakula, kwani Shetani hulala ndani ya majumba, na hula katika chakula cha wenye nyumba ikiwa hawatomtaja Mwenyezi Mungu Mtukufu.",
+   "version": "v1.18.0"
+  },
+  "3056:hints:2": {
+   "text": "Kumuiga Mtume rehema na amani ziwe juu yake katika dua kwa maneno haya yaliyokusanya kila kitu, na yenye kuzuia kingenecho kuingia humo, yanayoelezea kwa imani ya kweli na yakini ya kiwango cha juu.",
+   "version": "v1.18.0"
+  },
+  "3103:hints:0": {
+   "text": "Ombi hili la kinga ni miongoni mwa dua muhimu na ni dua inayokusanya mambo mengi, kwakuwa imekusanya kuomba kinga dhidi ya shari za Duani na Akhera.",
+   "version": "v1.18.0"
+  },
+  "3104:hints:2": {
+   "text": "Zimekuja namna nyingine za dua ya ufunguzi, na kilicho bora kwa mtu afuatilie dua zilizokuja na kuthibiti kutoka kwake rehema na amani ziwe juu yake, ili asome hii wakati mwingine, na hii wakati mwingine.",
+   "version": "v1.18.0"
+  },
+  "3142:hints:3": {
+   "text": "Himizo la kuomba dua hii kwa wingi, kwa kumuiga Mtume rehema na amani ziwe juu yake.",
+   "version": "v1.18.0"
+  },
+  "3150:hints:0": {
+   "text": "Sunna ya dua hii wakati wa kutaka kuingia msalani.",
+   "version": "v1.18.0"
+  },
+  "3285:hints:2": {
+   "text": "Na uhalisia wa hayo yaliyotajwa katika adabu za ndoto zenye kuchukiza ni mambo matano: Ajikinge kwa Mwenyezi Mungu kutokana na shari yake, na kutokana na shari ya Shetani, na ateme kushoto mara tatu pale anaposhituka kutoka usingizini mwake, na wala asiisimulie kamwe kwa yeyote, na anapotaka kurejea katika usingizi wake basi ageukie ubavu mwingine tofauti na ule aliokuwa mwanzo; kwani ndoto hiyo wala haitomdhuru.",
+   "version": "v1.18.0"
+  },
+  "3293:hints:0": {
+   "text": "Pupa kubwa ya Mtume rehema na amani ziwe juu yake katika kuwafundisha Maswahaba zake radhi za Allah ziwe juu yao swala hii; kwakuwa ndani yake kuna manufaa na kheri kubwa.",
    "version": "v1.18.0"
   },
   "3504:explanation:0": {
    "text": "Ameeleza Nabii -Rehema na Amani ziwe juu yake- kuwa mtu atakapotoka nyumbani kwake na akasema: Bismillaahi -kwa jina la Mwenyezi Mungu-, Tawakkalu a'lallaahi -Nimemtegemea Mwenyezi Mungu-, Laa haulaa walaa quwwata illaa billaahi- hakuna ujanja wala nguvu isipokuwa kwa Mwenyezi Mungu, Malaika humuita Ewe mja wa Mwenyezi Mungu umeongozwa katika njia ya haki, na umetoshelezwa mahitajio yako, na umehifadhiwa dhidi ya maadui; basi shetani aliyewakilishwa kwake hujitenga mbali naye, na hapo husema shetani mwingine kumwambia shetani huyu: utawezaje kumpoteza mtu tayari kaongozwa, na katoshelezwa, na amekingwa na mashetani wote? kwasababu yeye amesema maneno haya basi wewe hutomuweza.",
    "version": "v1.18.0"
   },
+  "3518:hints:2": {
+   "text": "Katika kuomba kwa matamshi haya machache kuna mahitaji yote ya Dunia na Akhera",
+   "version": "v1.18.0"
+  },
+  "3566:hints:0": {
+   "text": "Sunna ya kuomba dua hii katika sijida.",
+   "version": "v1.18.0"
+  },
   "3567:hints:0": {
    "text": "Himizo la kukithirisha kumtaja Allah kwa neno la tauhidi (Laa ilaaha illa llaah), na kuomba kupitia himidi (Shukurani kwa Allah).",
+   "version": "v1.18.0"
+  },
+  "3578:hints:2": {
+   "text": "Amri ya kujilinda kwa Mwenyezi Mungu kutokana na Shetani aliyelaaniwa wakati wa hasira, amesema Mtukufu: \"Na ikiwa uchochezi wa Shetani utakuchochea basi omba ulinzi wa Mwenyezi Mungu..\" Mpaka mwisho wa Aya.",
+   "version": "v1.18.0"
+  },
+  "3596:hints:0": {
+   "text": "Utukufu wa mambo haya: Uongofu, uchamungu, na kujizuia na machafu, na kutosheka, na himizo la kujipamba nayo.",
    "version": "v1.18.0"
   },
   "3731:hints:1": {
@@ -34,12 +106,52 @@
    "text": "Kupendeza kuomba dua hii wakati wa matatizo.",
    "version": "v1.18.0"
   },
+  "5212:hints:3": {
+   "text": "Fadhila ya kuomba msamaha, na kuutafuta katika kila hali.",
+   "version": "v1.18.0"
+  },
+  "5329:hints:0": {
+   "text": "Ubora wa dua hii na kujibiwa kwake.",
+   "version": "v1.18.0"
+  },
+  "5377:hints:3": {
+   "text": "Namna hii ya kuomba ndio namna sahihi zaidi katika kumtakia rehema Mtume rehema na amani ziwe juu yake.",
+   "version": "v1.18.0"
+  },
+  "5431:hints:1": {
+   "text": "Kuna ubainifu wa fadhila kubwa ya Mwenyezi Mungu Mtukufu juu ya waja wake, kwa kuwa amewaruzuku na kuwasahilishia riziki, na akalifanya hilo kuwa ni kafara ya kusamehewa madhambi.",
+   "version": "v1.18.0"
+  },
+  "5482:hints:0": {
+   "text": "Dini ndio kitu muhimu; na ndio maana alianza nayo Mtume rehema na amani ziwe juu yake katika dua.",
+   "version": "v1.18.0"
+  },
+  "5483:hints:0": {
+   "text": "Fadhila za dua hii, na kuipupia kwa kumuiga Mtume rehema na amani ziwe juu yake.",
+   "version": "v1.18.0"
+  },
   "5485:hints:4": {
    "text": "Dalili ikionyesha kuwa dhikri inamuda maalum wakati wa usiku kama kusoma aya mbili za mwisho katika suratul baqara basi hii inakuwa ni baada ya kuzama kwa Jua.",
    "version": "v1.18.0"
   },
+  "5487:hints:2": {
+   "text": "Wanachuoni wanasema kuhusu hadithi hii: Ni hadithi iliyokusanya kila kitu katika kuomba kheri na kuomba kinga dhidi ya shari, hii ni katika maneno mafupi yenye maana pana aliyopewa Mtume rehema na amani ziwe juu yake.",
+   "version": "v1.18.0"
+  },
+  "5488:hints:1": {
+   "text": "Kuomba kinga huku kumeambatana na: Taufiki ya kushukuru neema, na hifadhi ya kutotumbukia ndani ya maasi; kwa sababu huondoa neema.",
+   "version": "v1.18.0"
+  },
+  "5489:hints:0": {
+   "text": "Himizo la kutaka ulinzi kwa Mwenyezi Mungu kutokana na yote yanayomshughulisha mtu na ibada na kuleta msongo wa mawazo kama madeni na mengineyo.",
+   "version": "v1.18.0"
+  },
   "5490:hints:2": {
    "text": "Kilicho bora katika kusoma Adhkari, asubuhi ni kuanzia kuchomoza kwa Alfajiri mpaka kuchomoza Jua mwanzo wa mchana, na baada ya Laasiri mpaka kabla ya kuzama, ikiwa atazisoma baada ya hapo, yaani: Asubuhi akazisoma baada ya Jua kunyanyuka itafaa, na hata akizisoma baada ya Adhuhuri itafaa pia, na akizisoma baada ya Magharibi itafaa, huo ndio wakati wa kufanya Adhkari.",
+   "version": "v1.18.0"
+  },
+  "5502:hints:0": {
+   "text": "Sunna ya kuomba dua kupitia dua zinazokusanya maana pana, kwa kumuiga Mtume rehema na amani ziwe juu yake.",
    "version": "v1.18.0"
   },
   "5503:hints:1": {
@@ -52,6 +164,34 @@
   },
   "5508:hints:4": {
    "text": "Tumeelekezwa katika maneno machache yanayokusanya maana pana, yanayobeba matamshi kidogo, na yanalipwa kwayo fadhila na thawabu kubwa.",
+   "version": "v1.18.0"
+  },
+  "5542:hints:2": {
+   "text": "Himizo kwa mwenye kumtembelea mgonjwa amuombee dua hii yenye baraka na iliyonukuliwa kutoka kwa Mtume rehema na amani ziwe juu yake.",
+   "version": "v1.18.0"
+  },
+  "5878:hints:0": {
+   "text": "Ni sunna kuomba kinga dhidi ya mambo haya yaliyotajwa katika hadithi.",
+   "version": "v1.18.0"
+  },
+  "5884:hints:3": {
+   "text": "Himizo la kujifunza dua hii, na kumuomba Allah kupitia dua hii.",
+   "version": "v1.18.0"
+  },
+  "5915:hints:1": {
+   "text": "Sunna ya kuomba dua kwa maneno haya yaliyokusanya kuwezeshwa na kusimamiwa katika mambo.",
+   "version": "v1.18.0"
+  },
+  "5932:hints:3": {
+   "text": "Kujikinga kupitia adhkari ni sababu ya mja kulindwa na shari.",
+   "version": "v1.18.0"
+  },
+  "5976:hints:1": {
+   "text": "Kurejea kwa Mwenyezi Mungu na kuomba kinga kwake kutokana na shari ya vile alivyoumba.",
+   "version": "v1.18.0"
+  },
+  "6018:hints:0": {
+   "text": "Sunna ya mtu kujifanyia kisomo cha ruqya yeye mwenyewe kama ilivyokuja katika hadithi.",
    "version": "v1.18.0"
   },
   "6076:hints:1": {
@@ -70,16 +210,40 @@
    "text": "Inapendeza kuleta dhikri hii asubuhi na jioni; ili mwanadam ahifadhike kwa idhini ya Mwenyezi Mungu Mtukufu lisimfike balaa ghafla au madhara ya msiba au mfano wa hayo.",
    "version": "v1.18.0"
   },
+  "6112:hints:0": {
+   "text": "Kuna himizo la kumtaja Mwenyezi Mungu kwa neno 'Laa ilaaha illa llaah, na Allaahu Akbar, na Alhamdulillaah, na Sub-haanallaah.",
+   "version": "v1.18.0"
+  },
   "6167:hints:2": {
    "text": "Amesema Assanadi: Kauli yake \"Ewe Mwenyezi Mungu nikinge na adhabu yako\" Inaonyesha kuwa inampasa mwenye akili aufanye usingizi kuwa nyenzo ya kukumbuka kifo na kufufuliwa kunakofuata baada yake.",
+   "version": "v1.18.0"
+  },
+  "6203:hints:0": {
+   "text": "Sunna ya kudumu na adhkari za baada ya swala za faradhi.",
    "version": "v1.18.0"
   },
   "6211:hints:0": {
    "text": "Himizo la kumtaja Mwenyezi Mungu, nakuwa hilo linapendeka zaidi kuliko vyote vilivyochomozewa na jua.",
    "version": "v1.18.0"
   },
+  "6259:hints:0": {
+   "text": "Fadhila za kusema Sub-haanallaah, na Alhamdulillaah, na Allaahu Akbar, maneno haya ndio mema yenye kubakia.",
+   "version": "v1.18.0"
+  },
+  "6270:hints:1": {
+   "text": "Kupatikana kwa ponyo kwa atakayeombewa mbele yake dua hii kwa idhini ya Mwenyezi Mungu Mtukufu, ikisomwa kwa dhati na kwa mtu mwema.",
+   "version": "v1.18.0"
+  },
+  "6272:hints:0": {
+   "text": "Kuirudia rudia dua hii wakati wa kusikia adhana ni miongoni mwa mambo yanayofuta madhambi.",
+   "version": "v1.18.0"
+  },
   "6274:hints:2": {
    "text": "Usiku huanza kwa kuzama jua, na humalizika kwa kuchomoza Alfajiri.",
+   "version": "v1.18.0"
+  },
+  "6331:hints:1": {
+   "text": "Inampasa muislamu kudumu kumuomba Mola wake Mlezi kuthubutu katika haki na uongofu.",
    "version": "v1.18.0"
   },
   "65060:hints:0": {
@@ -88,6 +252,26 @@
   },
   "65092:hints:0": {
    "text": "Sunna ya dua hii wakati wa kuingia msikitini na wakati wa kutoka.",
+   "version": "v1.18.0"
+  },
+  "65101:hints:0": {
+   "text": "Kumebainishwa anayotakiwa kusema mwenye kusali anaponyanyua  kichwa chake kutoka katika rukuu.",
+   "version": "v1.18.0"
+  },
+  "65102:hints:0": {
+   "text": "Kupendeza kusomwa dua hii mwisho wa swala kwakuwa imekusanya lafudhi za tauhidi na himdi.",
+   "version": "v1.18.0"
+  },
+  "65105:hints:1": {
+   "text": "Sunna ya kutaka ulinzi kutokana na shetani wakati wa wasi wasi wake ndani ya sala, pamoja na kutema kushoto mara tatu.",
+   "version": "v1.18.0"
+  },
+  "65188:hints:1": {
+   "text": "Himizo la kumuomba Mwenyezi Mungu Firdausi ya juu katika Pepo.",
+   "version": "v1.18.0"
+  },
+  "65772:hints:1": {
+   "text": "Kuelekeza dua kwa Mwenyezi Mungu katika mambo mazito; kwa sababu kwake ndio kuna mbadala.",
    "version": "v1.18.0"
   },
   "65906:hints:0": {

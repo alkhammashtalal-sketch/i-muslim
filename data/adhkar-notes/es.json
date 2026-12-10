@@ -6,8 +6,36 @@
   "url": "https://hadeethenc.com/es/home"
  },
  "rows": {
+  "10930:hints:1": {
+   "text": "El favor de estas súplicas, ya que comprenden el bien para esta vida y la otra.",
+   "version": "v1.23.0"
+  },
+  "10947:hints:0": {
+   "text": "La recomendación de pedir perdón al finalizar la oración y perseverar en ello.",
+   "version": "v1.23.0"
+  },
+  "10948:hints:3": {
+   "text": "El hecho de que esta invocación sea motivo del perdón de los pecados significa que expía las faltas menores, puesto que los pecados graves requieren del arrepentimiento para ser expiados.",
+   "version": "v1.23.0"
+  },
+  "10950:hints:0": {
+   "text": "La virtud de esta gran aleya por los nombres y atributos sublimes de Al-lah que contiene.",
+   "version": "v1.23.0"
+  },
   "3037:hints:0": {
    "text": "Es recomendable mencionar el nombre de Al-lah al entrar en la casa y antes de comer, pues el Demonio pasa la noche y come en las casas donde sus dueños no mencionan el nombre de Al-lah el Altísimo.",
+   "version": "v1.23.0"
+  },
+  "3103:hints:0": {
+   "text": "Esta petición de refugio es una de las súplicas más importantes y completas por abarcar la protección de los males de esta vida y de la del más allá.",
+   "version": "v1.23.0"
+  },
+  "3104:hints:2": {
+   "text": "Se han narrado otras formas de súplica inicial, y lo preferible es que la persona siga las súplicas que se han confirmado del Profeta —la paz y las bendiciones de Al-lah sean con él— y las vaya alternando.",
+   "version": "v1.23.0"
+  },
+  "3150:hints:0": {
+   "text": "Es recomendable decir esta invocación cuando se quiere ir al baño.",
    "version": "v1.23.0"
   },
   "3504:explanation:0": {
@@ -26,6 +54,14 @@
    "text": "De Abu Musa Al-Achaari, que Al-lah esté complacido con él, que el Mensajero, Al-lah le bendiga y le dé paz, dijo: “La diferencia entre el que menciona a su Señor y el que no lo hace es respectivamente como la diferencia entre una persona viva y otra muerta”. En otro relato se transmitió: “La diferencia entre la casa en la que se menciona a Al-lah y la casa en la que no se menciona es respectivamente como la diferencia entre una persona viva y otra muerta.”",
    "version": "v1.23.0"
   },
+  "5377:hints:3": {
+   "text": "Esta es la forma más completa de invocar las bendiciones de Al-lah sobre el Profeta —la paz y las bendiciones de Al-lah sean con él—.",
+   "version": "v1.23.0"
+  },
+  "5502:hints:0": {
+   "text": "Son recomendables las súplicas concisas y elocuentes, siguiendo el ejemplo del Profeta —la paz y las bendiciones de Al-lah sean con él—",
+   "version": "v1.23.0"
+  },
   "5503:hints:1": {
    "text": "El siervo debe procurar implorarle a Al-lah con esta súplica porque es la mejor forma de pedir perdón («sayyid al-istighfar»).",
    "version": "v1.23.0"
@@ -34,16 +70,36 @@
    "text": "La inmensa misericordia de Al-lah para con Sus siervos, pues retribuye un pequeña acción con una gran recompensa.",
    "version": "v1.23.0"
   },
+  "5932:hints:3": {
+   "text": "Fortalecerse con las súplicas es un medio para que el siervo se proteja del mal.",
+   "version": "v1.23.0"
+  },
   "6082:hints:0": {
    "text": "Se recomienda recitar las suras «al ijlas» y «al mu'awidhatan» (suras «al falaq» y «an-nas») por la mañana y por la tarde porque protegen de todo mal.",
+   "version": "v1.23.0"
+  },
+  "6112:hints:0": {
+   "text": "El hadiz alienta a invocar a Al-lah proclamando su unicidad, su grandeza, alabándolo y glorificándolo.",
+   "version": "v1.23.0"
+  },
+  "6203:hints:0": {
+   "text": "Es recomendable decir esta súplica después de cada oración prescrita.",
    "version": "v1.23.0"
   },
   "6211:hints:0": {
    "text": "La incitación a la invocación de Al-lah, ya que es más amada que todo aquello sobre lo que sale el sol.",
    "version": "v1.23.0"
   },
+  "6259:hints:0": {
+   "text": "La virtud de decir «subhanal-lah», «alhamdulil-lah» y «Al-lahu akbar», pues constituyen las buenas acciones que perduran.",
+   "version": "v1.23.0"
+  },
   "6260:text": {
    "text": "Se transmitió de Abu Huraira -que Al-láh esté complacido con él- que dijo el Mensajero de Al-láh -que la paz y las bendiciones de Al-láh sean con él-: “En el Corán hay una sura que tiene treinta aleyas, las cuales intercedieron por un hombre que las recitaba hasta que fue perdonado. Y esa sura es: ‘Tabáraka al-ladhí bi yadihi al mulk’. (‘Exaltado sea, Aquel que tiene el Reino bajo su mano’).” Lo relató Abu Daud con el verbo en presente: \"intercede\".",
+   "version": "v1.23.0"
+  },
+  "6272:hints:0": {
+   "text": "Repetir esta súplica al escuchar el llamado a la oración es una de las acciones que expían los pecados.",
    "version": "v1.23.0"
   },
   "6274:explanation:0": {
@@ -60,6 +116,18 @@
   },
   "65092:hints:0": {
    "text": "Se recomienda decir esta súplica al entrar y salir de la mezquita.",
+   "version": "v1.23.0"
+  },
+  "65101:hints:0": {
+   "text": "El hadiz aclara lo que es recomendable que diga el orante cuando se incorpora de la inclinación.",
+   "version": "v1.23.0"
+  },
+  "65102:hints:0": {
+   "text": "Es recomendable decir esta invocación después de las oraciones por las expresiones sobre la unicidad y la alabanza que incluye.",
+   "version": "v1.23.0"
+  },
+  "65105:hints:1": {
+   "text": "Es recomendable buscar refugio en Al-lah del Demonio cuando susurra durante la oración, además escupir ligeramente sobre el (hombro) izquierdo tres veces.",
    "version": "v1.23.0"
   }
  }

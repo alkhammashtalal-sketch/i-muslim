@@ -6,12 +6,84 @@
   "url": "https://hadeethenc.com/vi/home"
  },
  "rows": {
+  "10046:hints:0": {
+   "text": "Khuyến khích nói \"Ghuf ro na ka!\" sau khi rời khỏi nhà vệ sinh.",
+   "version": "v1.19.0"
+  },
+  "10635:hints:2": {
+   "text": "Khẳng định sự cầu xin ân xá của Thiên Sứ ﷺ bởi vì Người đã nói: “Thì sẽ có được sự cầu xin ân xá của Ta vào Ngày Phán Xét Cuối Cùng.”",
+   "version": "v1.19.0"
+  },
+  "10930:hints:1": {
+   "text": "Hồng phúc của những lời Du'a này bởi vì nó chứa đựng những điều tốt đẹp của thế giới trần gian và Đời Sau.",
+   "version": "v1.19.0"
+  },
+  "10947:hints:0": {
+   "text": "Khuyến khích duy trì việc nói ba lần câu As tagh fi rul loh ngay sau khi kết thúc lễ nguyện Salah.",
+   "version": "v1.19.0"
+  },
+  "10948:hints:3": {
+   "text": "Việc tụng niệm này là lý do để được tha tội, có nghĩa là: xóa các tội nhỏ, còn các tội lớn thì không được xóa ngoại trừ phải sám hối.",
+   "version": "v1.19.0"
+  },
+  "10950:hints:0": {
+   "text": "Hồng phúc của câu Kinh vĩ đại này, bởi vì nó chứng đựng các tên hoàn mỹ và các thuộc tính tối cao của Allah.",
+   "version": "v1.19.0"
+  },
+  "2932:hints:1": {
+   "text": "Cho biết hồng phúc của sự bình an và nó mang lại sự tốt lành ở đời này và Đời Sau.",
+   "version": "v1.19.0"
+  },
   "3037:hints:0": {
    "text": "Khuyến khích nhân danh Allah khi vào nhà và khi ăn uống, vì Shaytan sẽ ngủ trong nhà và ăn đồ ăn của chủ nhà nếu họ không nhân danh Allah Tối Cao (tức không nói Bismillah).",
    "version": "v1.19.0"
   },
+  "3056:hints:2": {
+   "text": "Theo gương của Nabi ﷺ trong việc cầu nguyện bằng những lời toàn diện này để thể hiện sự chân thành của đức tin và sự kiên định.",
+   "version": "v1.19.0"
+  },
+  "3103:hints:0": {
+   "text": "Đây là các điều quan trọng nhất trong các lời cầu xin che chở khỏi mọi điều xấu của trần gian và Đời Sau.",
+   "version": "v1.19.0"
+  },
+  "3104:hints:2": {
+   "text": "Có nhiều lời Du'a Istiftah khác, và tốt hơn hết là một người nên làm theo những lời Du'a Istiftah xác thực được thuật lại từ Thiên Sứ của Allah ﷺ và một người nên đọc một lần lời Du'a nay và lần khác Du'a kia.",
+   "version": "v1.19.0"
+  },
+  "3142:hints:3": {
+   "text": "Khuyến khích đọc nhiều lời cầu nguyện này, noi gương Thiên Sứ ﷺ.",
+   "version": "v1.19.0"
+  },
+  "3150:hints:0": {
+   "text": "Khuyến khích đọc lời Du'a này trước khi vào nhà vệ sinh.",
+   "version": "v1.19.0"
+  },
+  "3285:hints:2": {
+   "text": "Tóm tắt những gì được đề cập liên quan đến giấc mơ không tốt lành là năm điều: Cầu xin Allah che chở khỏi cái xấu của nó, và khỏi cái xấu của Shaytan, và phun nhẹ nước bọt sang bên trái ba lần khi thức dậy từ giấc ngủ, và không đề cập đến điều đó với bất kỳ ai, và nếu muốn quay lại giấc ngủ của mình hãy nằm đổi bên; và giấc mơ sẽ không gây hại.",
+   "version": "v1.19.0"
+  },
+  "3293:hints:0": {
+   "text": "Sự quan tâm của Nabi ﷺ trong việc giảng dạy cho các bạn đồng hành của Người về hành lễ Salah này, vì lợi ích và sự tốt lành to lớn của nó.",
+   "version": "v1.19.0"
+  },
+  "3518:hints:2": {
+   "text": "Trong lời Du'a này, tuy với những lời ngắn gọn nhưng bao hàm tất cả những gì cần cho thế giới này và thế giới Đời Sau.",
+   "version": "v1.19.0"
+  },
+  "3566:hints:0": {
+   "text": "Khuyến khích cầu nguyện với những lời Du'a này trong Sujud.",
+   "version": "v1.19.0"
+  },
   "3567:hints:0": {
    "text": "Khuyến khích nhiều tụng niệm Allah bằng lời Tawhid và cầu xin Allah bằng sự ca ngợi và tán dương Ngài.",
+   "version": "v1.19.0"
+  },
+  "3578:hints:2": {
+   "text": "Mệnh lệnh tìm sự che chở khỏi Shaytan đáng nguyền rủa (bằng cách nói A 'u zdu bil la hi mi nash shây to nir ro jim) khi tức giận, Allah Tối Cao đã phán: {Nếu có một đề nghị từ Shaytan xúi Ngươi (hỡi Thiên Sứ - làm chuyện xấu và tội lỗi) thì Ngươi hãy cầu xin Allah che chở bởi vì Ngài là Đấng Hằng Nghe, Đấng Hằng Biết.} (chương 41 - Fussilat, câu 36)",
+   "version": "v1.19.0"
+  },
+  "3596:hints:0": {
+   "text": "Tôn vinh những điều này: Sự hướng dẫn, Taqwa, sự khiết tịnh và sự giàu có, cũng như khuyến khích những phẩm chất đó.",
    "version": "v1.19.0"
   },
   "3731:hints:1": {
@@ -30,12 +102,52 @@
    "text": "Khuyến khích cầu xin với lời tụng niệm này khi gặp tai họa và  chuyện đau buồn.",
    "version": "v1.19.0"
   },
+  "5212:hints:3": {
+   "text": "Hồng phúc của việc tìm kiếm sự tha thứ, và cầu xin sự tha thứ trong mọi tình huống.",
+   "version": "v1.19.0"
+  },
+  "5329:hints:0": {
+   "text": "Hồng phúc của lời cầu xin này và khuyến khích cầu xin với lời này.",
+   "version": "v1.19.0"
+  },
+  "5377:hints:3": {
+   "text": "Đây là cách đầy đủ nhất để Salawat cho Thiên Sứ của Allah ﷺ.",
+   "version": "v1.19.0"
+  },
+  "5431:hints:1": {
+   "text": "Hadith cho biết về ân sủng của Allah Tối Cao đối với các tôi tớ của Ngài, khi Ngài cung cấp cho họ và làm dễ dàng cho họ trong việc tìm kiếm nguồn bổng lộc, đồng thời thông qua đó Ngài xóa bỏ những hành động tội lỗi của họ.",
+   "version": "v1.19.0"
+  },
+  "5482:hints:0": {
+   "text": "Tôn giáo là điều quan trọng nhất; đó là lý do tại sao Thiên Sứ của Allah ﷺ bắt đầu cầu nguyện với nó.",
+   "version": "v1.19.0"
+  },
+  "5483:hints:0": {
+   "text": "Hồng phúc của lời cầu nguyện này và sự quan tâm đến nó là noi gương Thiên Sứ của Allah ﷺ.",
+   "version": "v1.19.0"
+  },
   "5485:hints:4": {
    "text": "Bằng chứng chỉ ra rằng việc tụng niệm có thời gian cụ thể vào ban đêm, chẳng hạn như việc đọc hai câu Kinh cuối cùng của Chương Al-Baqarah, vì nó diễn ra vào ban đêm sau khi mặt trời lặn.",
    "version": "v1.19.0"
   },
+  "5487:hints:2": {
+   "text": "Các học giả nói về Hadith này: Đây là Hadith toàn diện nhất liên quan đến việc cầu xin điều tốt và tìm sự che chở khỏi điều xấu. Đó là một trong những lời toàn diện nhất được ban cho Thiên Sứ của Allah ﷺ.",
+   "version": "v1.19.0"
+  },
+  "5488:hints:1": {
+   "text": "Sự cầu xin che chở phúc lành này bao gồm: thành công trong việc tạ ơn những phước lành và bảo vệ khỏi rơi vào tội lỗi, bởi vì tội lỗi làm mất đi phước lành.",
+   "version": "v1.19.0"
+  },
+  "5489:hints:0": {
+   "text": "Khuyến khích cầu xin Allah che chở tránh khỏi mọi điều làm xao lãng sự vâng phục và mang đến những lo lắng, chẳng hạn như nợ nần và những thứ khác.",
+   "version": "v1.19.0"
+  },
   "5490:hints:2": {
    "text": "Tốt nhất nên đọc những lời Zdikr (tụng niệm) vào buổi sáng, từ lúc bình minh đến khi mặt trời mọc, và từ sau 'Asr cho đến trước khi mặt trời lặn - nghĩa là nếu đọc chúng vào buổi sáng sau khi mặt trời đã lên cao - sẽ được ban phước, và nếu đọc những lời này sau buổi trưa thì cũng được ban phước, và nếu nói chúng sau Maghrib cũng vậy, vì đó là thời gian để tụng niệm.",
+   "version": "v1.19.0"
+  },
+  "5502:hints:0": {
+   "text": "Khuyến khích cầu nguyện với những lời Du'a bao hàm ý nghĩa toàn diện, theo gương của Thiên Sứ của Allah ﷺ.",
    "version": "v1.19.0"
   },
   "5503:hints:1": {
@@ -48,6 +160,34 @@
   },
   "5508:hints:4": {
    "text": "Hướng dẫn về các lời tụng niệm toàn diện chỉ chứa ít từ nhưng mang lại ân phước và phần thưởng to lớn.",
+   "version": "v1.19.0"
+  },
+  "5542:hints:2": {
+   "text": "Khuyến khích những người đến thăm người bệnh cầu nguyện cho người bệnh đó bằng lời cầu xin đầy phúc lành này.",
+   "version": "v1.19.0"
+  },
+  "5878:hints:0": {
+   "text": "Khuyến khích cầu xin Allah che chở tránh xa những vấn đề được đề cập trong Hadith.",
+   "version": "v1.19.0"
+  },
+  "5884:hints:3": {
+   "text": "Khuyến khích học lời Du'a này và cầu xin Allah với lời Du'a này.",
+   "version": "v1.19.0"
+  },
+  "5915:hints:1": {
+   "text": "Khuyến khích cầu xin với những lời toàn diện này để được thành công và được ban cho sự đúng đắn và ngay chính.",
+   "version": "v1.19.0"
+  },
+  "5932:hints:3": {
+   "text": "Sự tụng niệm giúp người bề tôi được tăng cường bảo vệ khỏi những điều xấu.",
+   "version": "v1.19.0"
+  },
+  "5976:hints:1": {
+   "text": "Hãy trở về với Allah và cầu xin Ngài sự che chở tránh khỏi sự xấu xa của những gì Ngài đã tạo ra.",
+   "version": "v1.19.0"
+  },
+  "6018:hints:0": {
+   "text": "Khuyến khích tự đọc chữa trị cho chính mình, như đã nêu trong Hadith.",
    "version": "v1.19.0"
   },
   "6076:hints:1": {
@@ -66,12 +206,32 @@
    "text": "Khuyến khích đọc Zdikr này vào buổi sáng và buổi chiều. Để một người sẽ được bảo vệ, theo ý muốn của Allah toàn năng, khỏi bị bất ngờ gặp phải tai họa, tổn hại, tai họa hoặc những điều tương tự.",
    "version": "v1.19.0"
   },
+  "6112:hints:0": {
+   "text": "Khuyến khích việc tưởng nhớ đến Allah bằng Tahlil (nói La i la ha il lol loh), Takbir (nói Ol lo hu ak bar), và Tahmid (nói Al ham du lil lah), và Tasbih (nói Sub ha nol loh).",
+   "version": "v1.19.0"
+  },
   "6167:hints:2": {
    "text": "As-Sindi nói: Lời nói của Người ﷺ (Lạy Allah, xin bảo vệ bề tôi khỏi sự trừng phạt của Ngài) chỉ ra rằng người khôn ngoan nên coi giấc ngủ là phương tiện để tưởng nhớ đến cái chết và sự phục sinh sau đó.",
    "version": "v1.19.0"
   },
+  "6203:hints:0": {
+   "text": "Khuyến khích thuộc lòng và duy trì lời tụng niệm này sau mỗi lễ nguyện Salah bắt buộc.",
+   "version": "v1.19.0"
+  },
   "6211:hints:0": {
    "text": "Khuyến khích tụng niệm Allah và tụng niệm Allah là điều yêu thích đối với Thiên Sứ của Allah ﷺ hơn cả những gì mà mặt trời mọc lên.",
+   "version": "v1.19.0"
+  },
+  "6259:hints:0": {
+   "text": "Hồng phúc của Tasbih, Tahmid, Takbir, chúng là những điều tốt đẹp còn lại.",
+   "version": "v1.19.0"
+  },
+  "6270:hints:1": {
+   "text": "Khẳng định việc người bệnh sẽ được chữa lành nếu người đến thăm nói lời cầu xin này, theo ý của Allah toàn năng, nếu nó được cầu nguyện một cách chân thành và công chính.",
+   "version": "v1.19.0"
+  },
+  "6272:hints:0": {
+   "text": "Nói lời Du'a này khi nghe tiếng Azdan là một trong những điều để bôi xóa tội lỗi.",
    "version": "v1.19.0"
   },
   "6274:explanation:0": {
@@ -82,12 +242,36 @@
    "text": "Thời gian của ban đêm bắt đầu từ lúc sau khi mặt trời đã lặn khuất và kết thúc khi ánh rạng đông ló dạng.",
    "version": "v1.19.0"
   },
+  "6331:hints:1": {
+   "text": "Một người Muslim phải liên tục cầu xin Thượng Đế của mình sự kiên định với sự thật và sự hướng dẫn.",
+   "version": "v1.19.0"
+  },
   "65060:hints:0": {
    "text": "Khuyến khích đọc ba chương Kinh cuối của Qur’an, rồi phun nhẹ nước bọt vào lòng hai bàn tay, sau đó lau vuốt toàn cơ thể.",
    "version": "v1.19.0"
   },
   "65092:hints:0": {
    "text": "Khuyến khích đọc các lời Du'a này lúc vào và ra Masjid.",
+   "version": "v1.19.0"
+  },
+  "65101:hints:0": {
+   "text": "Trình bày cho biết lời tụng niệm mà người thực hiện lễ nguyện Salah được khuyến khích nói lúc trở dậy từ Ruku'a.",
+   "version": "v1.19.0"
+  },
+  "65102:hints:0": {
+   "text": "Khuyến khích nói những lời tụng niệm này sau mỗi lễ nguyện Salah bắt buộc bởi vì chúng chứa đựng những lời của Tawhid và sự ca ngợi, tán dương Allah.",
+   "version": "v1.19.0"
+  },
+  "65105:hints:1": {
+   "text": "Khuyến khích tìm kiếm sự che chở của Allah khỏi sự quấy nhiễu Shaytan trong Salah bằng cách nói \"a 'u zdu bil la hi mi nash shay ta nir ro jim\" và thổi 3 lần vào phía bên trái.",
+   "version": "v1.19.0"
+  },
+  "65188:hints:1": {
+   "text": "Khuyến khích cầu xin Allah Firdaws, nơi cao nhất của Thiên Đàng.",
+   "version": "v1.19.0"
+  },
+  "65772:hints:1": {
+   "text": "Hướng về với Allah trong lúc khốn cùng, bởi vì ở nơi Ngài sự đền bù tốt đẹp.",
    "version": "v1.19.0"
   },
   "65906:hints:0": {

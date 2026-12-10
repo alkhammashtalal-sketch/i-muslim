@@ -10,7 +10,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
-import { HAS_HADITH, hadithLinesOf } from './hadith-data'
+import { HAS_HADITH, hadithLines, hadithLinesOf } from './hadith-data'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -136,7 +136,7 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     for (const w of virtues.general.words) expect(g.hadeeth).toContain(w)
   })
   it.runIf(HAS_HADITH)('batch 3a (ramadan148): one entry each for the hadiths of HadeethEnc\'s categories 302, 303, 306 and 307 on the page, but 5511 (a warning); 5473 («إسناده صحيح», rule 10) in, as `none` (3a review)', () => {
-    const b3 = virtues.virtues.filter((v) => v.batch === 3)
+    const b3 = virtues.virtues.filter((v) => v.batch === 3 && ar.get(v.id)!.categories?.some((c) => ['302', '303', '306', '307'].includes(c)))
     expect(new Set(b3.map((v) => v.id)).size).toBe(b3.length)
     expect(b3.length).toBe(17)
     for (const v of b3) {
@@ -147,6 +147,35 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     expect(b3.find((v) => v.id === '5473')?.kind).toBe('none')
     // 3a review: 3037's reward with its condition, the meal's dhikr
     expect(b3.find((v) => v.id === '3037')!.words!.join('')).toContain('طَعَامِهِ')
+  })
+  it.runIf(HAS_HADITH)('batch 3b (ramadan148): one entry each for every hadith of HadeethEnc\'s categories 308, 313 and 465 and of «أذكار المواقف», but the warnings and deeds that name no dhikr with a reward', () => {
+    // its own reasons in scripts/daily/adhkar279-build.mjs and r140/adhkar-batch3b-review-packet.md
+    const OUT = ['5403', '6014', '66069', '65525', '3546', '6185', '4498']
+    const cats = ['308', '313', '465']
+    const inCats = new Set<string>()
+    for (const l of hadithLines('ar')) {
+      if (!cats.some((c) => l.includes(`"${c}"`))) continue
+      const r = JSON.parse(l) as Row
+      if (r.lang === 'ar' && r.categories?.some((c) => cats.includes(c))) inCats.add(r.id)
+    }
+    expect(inCats.size).toBe(32 + 44 + 31 - 2) // 11206 and 65461 in both 313 and 465
+    const inSit = new Set(mawaqif.situations.flatMap((x) => x.stages.flatMap((st) => st.items.map((it) => it.hadith))))
+    const entries = new Map<string, Virtue[]>()
+    for (const v of virtues.virtues) entries.set(v.id, [...(entries.get(v.id) ?? []), v])
+    for (const id of [...inCats, ...inSit]) {
+      if (OUT.includes(id)) expect(entries.has(id), `${id}: left out`).toBe(false)
+      else expect(entries.get(id)?.some((v) => !v.at), `${id}: its entry`).toBe(true)
+    }
+    const b3b = virtues.virtues.filter((v) => v.batch === 3 && !ar.get(v.id)!.categories?.some((c) => ['302', '303', '306', '307'].includes(c)))
+    expect(b3b.length).toBe(120)
+    for (const v of b3b) {
+      expect(v.at, v.id).toBeUndefined()
+      expect(inCats.has(v.id) || inSit.has(v.id), v.id).toBe(true)
+    }
+    // rule 10: «سنده صحيح» (10110) shown as «إسناده صحيح», never a stated reward on it
+    expect(b3b.find((v) => v.id === '10110')?.kind).toBe('none')
+    // a reward with its own condition (6270: the sick whose term has not come; 65915: three times)
+    expect(strip(b3b.find((v) => v.id === '6270')!.words!.join(' … '))).toBe('من عاد مريضا، لم يحضر أجله … إلا عافاه الله من ذلك المرض')
   })
   it('batch 3 hidden until the coordinator writes «reviewed» in batch3Status (after its own review), or in a test\'s preview; batches 1–2 untouched', async () => {
     expect(['proposed', 'reviewed']).toContain(virtues.batch3Status)

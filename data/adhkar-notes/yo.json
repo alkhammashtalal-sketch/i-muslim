@@ -6,16 +6,64 @@
   "url": "https://hadeethenc.com/yo/home"
  },
  "rows": {
+  "10930:hints:1": {
+   "text": "Ọla ti n bẹ fun àwọn adua yii latari nkan ti o ko sinu ni oore ayé àti ọjọ ìkẹhìn.",
+   "version": "v1.14.0"
+  },
+  "10947:hints:0": {
+   "text": "Ṣíṣe wiwa àforíjìn ni nnkan ti a fẹ lẹyin irun ati didunni mọ ọn.",
+   "version": "v1.14.0"
+  },
+  "10948:hints:3": {
+   "text": "Dajudaju iranti yii okunfa aforijin ẹṣẹ ni, ati pe nkan ti wọn gbero ni: Pipa awọn ẹṣẹ kekere rẹ, ṣugbọn awọn ẹṣẹ nla ko si nkan ti o le pa a rẹ ayaafi ituuba.",
+   "version": "v1.14.0"
+  },
+  "10950:hints:0": {
+   "text": "Ọla ti o n bẹ fun aayah ti o tobi yii; latari nkan ti o ko sinu ninu awọn orukọ to rẹwa ati awọn iroyin ti o ga.",
+   "version": "v1.14.0"
+  },
   "3037:hints:0": {
    "text": "Ṣíṣe iranti Ọlọhun nigba wiwọ inu ile ati oúnjẹ ni nnkan ti a fẹ, nitori pe Shaitan maa n gbe inu awọn ile, ti o si maa n jẹ oúnjẹ awọn ara ile ti wọn ko ba dárúkọ Ọlọhun- ti ọla Rẹ ga-.",
+   "version": "v1.14.0"
+  },
+  "3103:hints:0": {
+   "text": "Iwa iṣọra yii ninu awọn adua ti o pataki ti o si kun fọfọ ni, latari pe o ko iwa iṣọra kuro nibi awọn aburu aye ati alukiyaamọ sinu.",
+   "version": "v1.14.0"
+  },
+  "3104:hints:2": {
+   "text": "Awọn agbekalẹ miiran wa fun adura iṣirun, ati pe eyi ti o daa julọ ni pe ki ọmọniyan tọ ipasẹ awọn adura iṣirun ti o wa ti o si fi ẹsẹ rinlẹ lati ọdọ rẹ- ki ikẹ Ọlọhun ati ọla Rẹ maa ba a-, ki o si mu eyi wa ni ẹẹkan, ki o mu òmíràn wa nigba mii.",
+   "version": "v1.14.0"
+  },
+  "3150:hints:0": {
+   "text": "Ṣiṣe ni sunnah ṣiṣe adua yii nigba ti a ba gbero wiwọ ile ẹgbin.",
+   "version": "v1.14.0"
+  },
+  "3285:hints:2": {
+   "text": "Àpapọ̀ nkan ti wọ́n sọ nípa àlá buruku tí kò daa marun ni: ki a bere iṣọra lọdọ Ọlọhun kuro nibi aburu rẹ, ati nibi aburu èṣù, ki a sì fẹ atẹgun ẹnu wa sí apá òsì wa lẹẹmẹta nigba ti a bá jí, bẹẹ a kò gbọdọ bá ẹnikankan sọrọ nipa rẹ, ti ènìyàn náà bá fẹ sùn pada, kí ó yí ẹgbẹ ti o fi sun pada, àlá buruku naa kò nii kó ìnira ba a.",
+   "version": "v1.14.0"
+  },
+  "3566:hints:0": {
+   "text": "Fifẹ ki a se awọn adua yii nibi iforikanlẹ",
    "version": "v1.14.0"
   },
   "3567:hints:0": {
    "text": "Ìgbani ní ìyànjú lati maa ṣe iranti Ọlọhun ni pupọ pẹlu gbolohun iṣe Ọlọhun lọ́kan, ati lati maa gbadura pẹlu gbolohun ọpẹ́.",
    "version": "v1.14.0"
   },
+  "3578:hints:2": {
+   "text": "Ipani lasẹ lati wa isọra pẹlu Ọlọhun nipa èṣù (Satani) ẹni ẹkọ ẹni egbe nigbati a ba nbinu, Ọlọhun Allah ti ọla Rẹ ga julọ sọ bayi pe: (Tí ìbínú òdì kan bá sì ṣẹ́rí sínú ọkàn rẹ̀ láti ọ̀dọ̀ èṣù (Satani), fi Allāhu wá ìṣọ́rí ...)  dé ìparí aayah.",
+   "version": "v1.14.0"
+  },
   "4177:text": {
    "text": "Láti ọdọ baba Musa - kí Ọlọhun yọnu si i - o sọ pé: Anọbi (ki ikẹ Ọlọhun ati ọla Rẹ máa ba a) sọ pe: \"Àpèjúwe ẹniti nrántí Olúwa rẹ ati ẹnití kò rántí Olúwa rẹ da gege bi alààyè ati òkú ni \", gbólóhùn ti Muslim ni\" Àpèjúwe ile ti wọn ti nranti Ọlọhun, ati ile ti wọn kò rántí Ọlọhun níbẹ o da gẹgẹ bí alaayè ati òkú \".",
+   "version": "v1.14.0"
+  },
+  "5377:hints:3": {
+   "text": "Ọna yii ni o pe julọ ninu awọn ọna ti o wa nibi ṣíṣe asalatu fun Anabi- ki ikẹ Ọlọhun ati ọla Rẹ maa ba a-.",
+   "version": "v1.14.0"
+  },
+  "5502:hints:0": {
+   "text": "Fifẹ ṣíṣe àwọn adua ṣókí tí wọ́n ni ìtumọ̀ pupọ, lati fi kọ́ṣe Anọbi- ki ikẹ ati ọla Ọlọhun maa ba a-.",
    "version": "v1.14.0"
   },
   "5503:hints:1": {
@@ -26,12 +74,36 @@
    "text": "Alaye gbígbòòrò aanu Ọlọhun fun awọn ẹru Rẹ, O maa n ṣẹsan iṣẹ kekere pẹlu ẹ̀san ti o pọ.",
    "version": "v1.14.0"
   },
+  "5932:hints:3": {
+   "text": "Wiwa ààbò pẹ̀lú àwọn iranti Ọlọhun jẹ okùnfà láti ṣọ́ ẹrú kúrò nibi aburú.",
+   "version": "v1.14.0"
+  },
+  "5976:hints:1": {
+   "text": "Iṣẹ r padà sí ọdọ Ọlọhun àti ìwà ìdáàbòbò pẹlu Rẹ̀ níbi aburú nikan toda.",
+   "version": "v1.14.0"
+  },
   "6082:hints:0": {
    "text": "Ṣiṣe ni sunnah kika suuratul Ikhlaas ati qul a‘uudhu mejeeji (Falaqi ati Naasi) ni aarọ ati irọlẹ ati pe isọ ni wọn jẹ kuro nibi gbogbo aburu.",
    "version": "v1.14.0"
   },
+  "6112:hints:0": {
+   "text": "Ṣisẹnilojukokoro lori iranti Ọlọhun pẹlu mimu U lọkan ṣoṣo ati gbigbe E tobi ati didu ọpẹ fun Un ati ṣíṣe afọmọ fun Un.",
+   "version": "v1.14.0"
+  },
+  "6203:hints:0": {
+   "text": "A fẹ́ ki a maa dunni mọ iranti yii lẹyin gbogbo irun ọranyan kọọkan.",
+   "version": "v1.14.0"
+  },
   "6211:hints:0": {
    "text": "Ṣisẹnilojukokoro lori iranti Ọlọhun, ati pe o jẹ nnkan ti a nifẹẹ ju nnkan ti oorun ran le lori lọ.",
+   "version": "v1.14.0"
+  },
+  "6259:hints:0": {
+   "text": "Ọla ti n bẹ fun ṣiṣe subhānallāh ati alhamduliLlāhi ati Allāhu Akbar, ati pe awọn ni awọn iṣẹ rere to maa wa titi láéláé.",
+   "version": "v1.14.0"
+  },
+  "6272:hints:0": {
+   "text": "Pipaara adua yii nigba ti a ba n gbọ irun pipe wa ninu awọn nkan ti maa n pa ẹṣẹ rẹ.",
    "version": "v1.14.0"
   },
   "6274:explanation:0": {
@@ -48,6 +120,18 @@
   },
   "65092:hints:0": {
    "text": "A fẹ ki a ṣe adua yii nigba ti a ba fẹ wọ masalaasi ati nigba ti a ba fẹ jade kuro nibẹ.",
+   "version": "v1.14.0"
+  },
+  "65101:hints:0": {
+   "text": "Ṣíṣe alaye nnkan ti a fẹ fun olukirun lati maa sọ ti o ba gbe ori rẹ dide lati rukuu.",
+   "version": "v1.14.0"
+  },
+  "65102:hints:0": {
+   "text": "Ṣíṣe iranti yii ni nnkan ti a fẹ lẹyin awọn irun fun nnkan ti o ko sinu ninu awọn gbolohun imu Ọlọhun lọkan ṣoṣo ati ọpẹ.",
+   "version": "v1.14.0"
+  },
+  "65105:hints:1": {
+   "text": "Ṣíṣe wiwa iṣọra kuro lọdọ Shaitan lofin nibi royiroyi rẹ lori irun, pẹlu títu itọ́ si ẹgbẹ osi lẹẹmẹta.",
    "version": "v1.14.0"
   }
  }
