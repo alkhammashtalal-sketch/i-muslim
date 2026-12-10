@@ -15,6 +15,7 @@ import { contentDir } from '../../lang/served'
 import { fill } from '../format'
 import { useTools } from '../ToolParts'
 import { hadeethEncUrl } from '../hadith-client'
+import { numFmt } from '../../../quran/format'
 import type { AdhkarItem, AdhkarPart } from './adhkar-model'
 /** A list of the page (adhkar-model.ts PARTS) or, batch 2, a situation of «أذكار المواقف» with its time («النوم»، «الاستيقاظ»). */
 export type TimeKey = AdhkarPart | 'sleep' | 'waking'
@@ -88,9 +89,13 @@ export function useNotes(): NotesFile | null {
 
 /** A text of the sources, Arabic in Arabic; outside it, HadeethEnc's row in the reader's language or the line that
  *  there is none yet (with the Arabic, which stays, CLAUDE.md §4), and a link to the explanation in that language. */
-/** HadeethEnc's release as its terms ask, in the reader's words and digits only («الإصدار 1.7.0»; review-2: no Latin letter
- *  in an Arabic line). */
-export const versionText = (version: string, lang: keyof typeof VIRTUE_TEXT) => fill(VIRTUE_TEXT[lang].versionLabel, { v: version.replace(/^v/i, '') })
+/** HadeethEnc's release as its terms ask, in the reader's words and digits only («الإصدار ١.٧.٠»; review-2: no Latin letter
+ *  in an Arabic line). 3b fix verification: each digit group in the reader's digits by the same function as the
+ *  hadith's number beside it (`numFmt`, the `num` of useTools), so «الحديث ٦٥٩٢٨» and its version never mix digits. */
+export const versionText = (version: string, lang: keyof typeof VIRTUE_TEXT) => {
+  const num = numFmt(lang)
+  return fill(VIRTUE_TEXT[lang].versionLabel, { v: version.replace(/^v/i, '').replace(/\d+/g, (d) => num(Number(d))) })
+}
 
 /** review-2: the time line of a reward: its own (`when`), else none where its words say it (`noWhen`), else the place's. */
 export function whenOf(v: Pick<Virtue, 'when' | 'noWhen'>, place: string | null): string | null {

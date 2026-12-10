@@ -251,6 +251,26 @@ describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' co
       if (v.noWhen) for (const place of ['morning', 'evening', 'night', 'sleep', 'waking']) expect(whenOf(v, place), v.id).toBeNull()
     }
   })
+  it('the version line «الإصدار 1.7.0» in the reader\'s digits, by the same function as the hadith\'s number beside it, in every language (3b fix verification)', async () => {
+    const { versionText } = await import('../../web/src/v2/daily/adhkar/Virtue')
+    const { numFmt } = await import('../../web/src/quran/format')
+    expect(versionText('v1.7.0', 'ar')).toBe('الإصدار ١.٧.٠')
+    expect(versionText('v1.7.0', 'en')).toBe('Version 1.7.0')
+    expect(versionText('v1.7.0', 'ur')).toBe('ورژن ۱.۷.۰')
+    for (const l of Object.keys(VIRTUE_TEXT) as (keyof typeof VIRTUE_TEXT)[]) {
+      const num = numFmt(l)
+      const v = versionText('v1.7.0', l)
+      expect(v, l).toContain(`${num(1)}.${num(7)}.${num(0)}`)
+      expect(v, l).not.toMatch(/v\d/i)
+      // no digit of another system beside the hadith's own
+      const own = new Set([...num(1234567890)])
+      for (const ch of v.match(/\p{Nd}/gu) ?? []) expect(own.has(ch), `${l}: ${ch}`).toBe(true)
+    }
+    // every place it is shown builds it here: the quote's source line and «متى تقال»
+    const page = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/adhkar/Virtue.tsx'), 'utf8')
+    expect(page.match(/versionText\((version|x\.version), lang\)/g)?.length).toBe(2)
+    expect(page).not.toMatch(/versionLabel, \{ v: version\.replace\(\/\^v\/i, ''\) \}/)
+  })
   it('the «الوقت» line only under a reward of the dhikr\'s own hadith whose words do not say the time (not 5503, not 65260\'s 6260)', () => {
     expect(virtues.virtues.find((v) => v.id === '5503')).toMatchObject({ noWhen: true })
     expect(virtues.virtues.find((v) => v.id === '65260')!.kind).toBe('other')
