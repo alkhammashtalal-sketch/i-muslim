@@ -2,8 +2,19 @@
  * the medallion whole across the top (never cropped or stretched: a square as wide as the screen, or centred on its own
  * lapis when the screen is short), a gold double rule, then the page in the light of its time. Sizes in rem, so they
  * follow the phone's text size; the page scrolls when they do not fit. Nothing moves. */
+/* The title's Latin letters in Amiri too, as on the boards (the app's own Amiri face is Arabic only); loaded with this
+ * screen alone, and only where a title has Latin letters. */
+@font-face {
+  font-family: 'Amiri Latin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../../../node_modules/@fontsource/amiri/files/amiri-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F;
+}
 .up-page {
   --m: min(100vw, 46vh, 600px);
+  outline: none;
   position: fixed;
   inset: 0;
   z-index: 2147483000;
@@ -77,7 +88,7 @@
 }
 .up-title {
   margin: 1.875rem 0 0;
-  font-family: var(--font-text);
+  font-family: 'Amiri Arabic', 'Amiri Latin', var(--font-ui);
   font-weight: 700;
   font-size: 1.75rem;
   line-height: 1.6;

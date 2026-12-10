@@ -7,7 +7,7 @@
 // the store's page, and «لاحقًا» as words under it; the mandatory kind has no «لاحقًا» and one calm line instead. The
 // framed words centred by their ink (use-ink.ts). Mounted by App.tsx in the apps only; it asks the server only once the
 // home page is at rest, and never before the first screen (update-check.ts decides; the rules in update-rules.ts).
-import { useEffect, useRef, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { langDir } from '../../../../shared/langs'
 import { lightOf } from '../home/wcard/wcard-model'
 import { useDaySky } from '../daily/day-clock'
@@ -43,8 +43,16 @@ export function UpdateScreen({ shown, lang, onLater, onUpdate }: { shown: Shown;
   const light = lightOf(sky.state)
   const night = light === 'night'
   const ink = useInk(false, INK_FRAMES as never)
-  const button = useRef<HTMLButtonElement>(null)
-  useEffect(() => button.current?.focus(), [])
+  // the dialog itself takes the focus (VoiceOver starts at its title), not the button, so no ring is drawn on it
+  const page = useRef<HTMLDivElement | null>(null)
+  useEffect(() => page.current?.focus(), [])
+  const root = useCallback(
+    (el: HTMLDivElement | null) => {
+      page.current = el
+      ink(el)
+    },
+    [ink],
+  )
   const k = (typeof window !== 'undefined' ? Math.min(window.innerWidth, 600) : 390) / 328
   const layers = night ? [] : paperLightLayers(light, k, dir === 'rtl')
   return (
@@ -58,7 +66,8 @@ export function UpdateScreen({ shown, lang, onLater, onUpdate }: { shown: Shown;
       data-light={light}
       data-testid="update-prompt"
       data-kind={shown.kind}
-      ref={ink}
+      tabIndex={-1}
+      ref={root}
     >
       <div className="up-medal" aria-hidden="true">
         <img className="up-medal-art" src="/art/medallion.png" alt="" />
@@ -89,7 +98,7 @@ export function UpdateScreen({ shown, lang, onLater, onUpdate }: { shown: Shown;
           )}
           {shown.kind === 'mandatory' && <p className="up-must">{t.must}</p>}
           <div className="up-acts">
-            <button ref={button} type="button" className="up-btn" onClick={onUpdate} data-testid="update-now">
+            <button type="button" className="up-btn" onClick={onUpdate} data-testid="update-now">
               <span>{t.update}</span>
             </button>
             {shown.kind === 'normal' && (
