@@ -283,6 +283,16 @@ describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' co
       expect(v.explain!.text.trim(), id).not.toMatch(/:$/)
     }
   })
+  it('the source line: the Arabic grade and narrator isolated in <bdi>, the separators outside it, none doubled (fix verification)', () => {
+    const page = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/adhkar/Virtue.tsx'), 'utf8')
+    const bdi = page.match(/<bdi lang="ar" dir="rtl">([\s\S]*?)<\/bdi>/)
+    expect(bdi).not.toBeNull()
+    expect(bdi![1]).not.toMatch(/\{' · '\}|` · \$\{grade/)
+    expect(bdi![1]).toMatch(/\{grade\}/)
+    // no part carries its own leading separator: each is a «{' · '}» node of its own
+    expect(page).not.toMatch(/\{` · \$\{versionText/)
+    expect(page).not.toMatch(/<span lang="ar" dir="rtl">\s*\{' · '\}/)
+  })
   it('the «الوقت» line only under a reward of the dhikr\'s own hadith whose words do not say the time (not 5503, not 65260\'s 6260)', () => {
     expect(virtues.virtues.find((v) => v.id === '5503')).toMatchObject({ noWhen: true })
     expect(virtues.virtues.find((v) => v.id === '65260')!.kind).toBe('other')

@@ -155,14 +155,23 @@ function Quote({ w, n, grade, attribution, url, version }: { w: string[]; n: str
         <a href={url} target="_blank" rel="noopener noreferrer">
           {fill(s.hadithNo, { n: num(Number(n)) })}
         </a>
+        {/* the separators outside the Arabic, which is isolated: in a left-to-right line «Hadith 65910 · صحيح · رواه مسلم ·
+            Version 1.7.0», never a separator carried to the far end of the Arabic run (fix verification, 10 Dec 2026) */}
         {grade && (
-          <span lang="ar" dir="rtl">
+          <>
             {' · '}
-            {grade}
-            {attribution ? ` · ${attribution}` : ''}
-          </span>
+            <bdi lang="ar" dir="rtl">
+              {grade}
+              {attribution ? ` · ${attribution}` : ''}
+            </bdi>
+          </>
         )}
-        {version && <span>{` · ${versionText(version, lang)}`}</span>}
+        {version && (
+          <>
+            {' · '}
+            <span className="ver">{versionText(version, lang)}</span>
+          </>
+        )}
       </p>
     </>
   )
@@ -247,7 +256,12 @@ export function TimesPanel({ part, notes }: { part: TimeKey; notes: NotesFile | 
                     ? fill(s.timesUthaymeen, { n: num(x.fatwa!) })
                     : fill(s.timesHde, { n: num(Number(x.hadith)) })}
               </a>
-              {x.version && <span>{` · ${versionText(x.version, lang)}`}</span>}
+              {x.version && (
+                <>
+                  {' · '}
+                  <span className="ver">{versionText(x.version, lang)}</span>
+                </>
+              )}
             </p>
           </li>
         ))}

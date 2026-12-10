@@ -160,6 +160,44 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
   })
 }
 
+// Fix verification (10 Dec 2026): the source line under a virtue's words, «Hadith 65448 · صحيح · رواه مسلم · Version 1.7.0»:
+// the Arabic grade and narrator isolated, each separator a node of its own between its two neighbours, never doubled,
+// in their reading order on the screen: left to right in en and de, right to left in ar and ur.
+for (const lang of ['en', 'de', 'ar', 'ur'] as const) {
+  test(`${lang}: the source line's parts and separators in their reading order, none doubled`, async ({ page }) => {
+    await open(page, lang, 'sleep')
+    const src = page.getByTestId('virtue-65060').locator('.src').first()
+    await src.scrollIntoViewIfNeeded()
+    const parts = await src.evaluate((p) =>
+      [...p.childNodes]
+        .filter((n) => (n.textContent ?? '').trim())
+        .map((n) => {
+          const r = document.createRange()
+          r.selectNodeContents(n)
+          const b = r.getBoundingClientRect()
+          return { t: (n.textContent ?? '').trim(), tag: n.nodeType === 1 ? (n as Element).tagName : '#text', left: b.left, right: b.right, top: b.top }
+        }),
+    )
+    // link · Arabic grade and narrator · version
+    expect(parts.map((x) => x.tag)).toEqual(['A', '#text', 'BDI', '#text', 'SPAN'])
+    expect(parts[1].t).toBe('·')
+    expect(parts[3].t).toBe('·')
+    expect(parts[2].t).toBe('صحيح · رواه مسلم')
+    expect(await src.innerText()).not.toMatch(/·\s*·/)
+    // one line at 390 px: each part beside the one before it, in the language's direction
+    expect(new Set(parts.map((x) => Math.round(x.top / 4))).size, lang).toBe(1)
+    const rtl = lang === 'ar' || lang === 'ur'
+    for (let i = 1; i < parts.length; i++) {
+      if (rtl) expect(parts[i].right, `${lang} ${i}`).toBeLessThanOrEqual(parts[i - 1].left + 1)
+      else expect(parts[i].left, `${lang} ${i}`).toBeGreaterThanOrEqual(parts[i - 1].right - 1)
+    }
+    if (SHOTS) {
+      fs.mkdirSync(SHOTS, { recursive: true })
+      await page.screenshot({ path: path.join(SHOTS, `srcline-sleep-${lang}-65060.png`) })
+    }
+  })
+}
+
 // Batch 3a (ramadan148, 10 Dec 2026): «فضله» under the hadiths of HadeethEnc's categories on the page (302, 303, 306,
 // 307), the same block as the lists'. Reviewed (the coordinator's flip of 10 Dec 2026, batch3Status «reviewed»): what
 // the users see, with no preview flag. No «الوقت» line: a category names no time. 5511 has no entry (a warning, not a
