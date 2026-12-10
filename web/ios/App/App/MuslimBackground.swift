@@ -9,7 +9,8 @@ import WidgetKit
 // launch sequence»). It sets the next days' alarms again and ends a countdown whose prayer has come. Its time is the
 // system's: «the system doesn't guarantee launching the task at the specified date, but only that it won't begin sooner»
 // (BGTaskRequest.earliestBeginDate), so the same work runs at every open and whenever the app writes its widgets' data.
-// No network, no server.
+// No network, no server, but one small read while «منبّه السحور» is on: the server's Hijri offset (/api/config/hijri),
+// so the first and last suhoor follow the Supreme Court's announcement on a night the app is not opened (Ramadan 1.4.0).
 
 enum MuslimBackground {
     static let refreshID = "com.alkhammashtalal.imuslim.refresh"
@@ -78,6 +79,8 @@ enum MuslimBackground {
     @MainActor
     static func refresh(_ reason: String = "refresh") async {
         var renewed = false
+        // Before the alarms are set again: the server's offset, read in the background only (an open has the page's).
+        if reason == "background" { await SuhoorGlobalOffset.refresh() }
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             // The prayers' alarms first (add-on 0072-add280 §4): AlarmKit's limit has no number (maximumLimitReached), so

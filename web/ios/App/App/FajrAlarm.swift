@@ -181,6 +181,7 @@ struct FajrAlarmStoppedIntent: LiveActivityIntent {
 
     func perform() async throws -> some IntentResult {
         AlertLogStore.event("fajr alarm stopped (stop intent)")
+        SuhoorPlanCore.noteStop()  // the rating's quiet after an alarm (Ramadan 1.4.0, review-rules.ts)
         await FajrAlarmScheduler.renew()
         return .result()
     }

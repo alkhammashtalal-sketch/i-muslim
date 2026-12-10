@@ -173,6 +173,7 @@ struct SuhoorAlarmStoppedIntent: LiveActivityIntent {
 
     func perform() async throws -> some IntentResult {
         AlertLogStore.event("suhoor alarm stopped (stop intent)")
+        SuhoorPlanCore.noteStop()
         await AdhanAlarmScheduler.renew()
         return .result()
     }
@@ -189,14 +190,17 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "available", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "configure", returnType: CAPPluginReturnPromise),
         CAPPluginMethod(name: "enable", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "lastStop", returnType: CAPPluginReturnPromise),
     ]
 
     static func saved(from call: CAPPluginCall) -> SuhoorPlanCore.Saved {
         let slots: [SuhoorPlanCore.Slot] = (call.getArray("slots") ?? []).compactMap { v in
             guard let o = v as? [String: Any], let day = o["day"] as? String, let at = (o["at"] as? NSNumber)?.doubleValue,
                   let fajr = (o["fajr"] as? NSNumber)?.doubleValue else { return nil }
-            return SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: o["sub"] as? String ?? "")
+            let globals = (o["globals"] as? [Any])?.compactMap { ($0 as? NSNumber)?.intValue }
+            return SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: o["sub"] as? String ?? "", globals: globals)
         }
+        let url = call.getString("hijriUrl") ?? ""
         let old = SuhoorPlanCore.load()
         func word(_ k: String, _ fallback: String) -> String {
             let w = call.getString(k) ?? ""
@@ -204,7 +208,8 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         return SuhoorPlanCore.Saved(on: call.getBool("on") ?? false, sound: call.getString("sound") == "gentle" ? "gentle" : "default",
                                     title: word("title", old?.title ?? "السحور"), stop: word("stop", old?.stop ?? "إيقاف"),
-                                    snooze: word("snooze", old?.snooze ?? "غفوة"), channel: word("channel", old?.channel ?? "منبّه السحور"), slots: slots)
+                                    snooze: word("snooze", old?.snooze ?? "غفوة"), channel: word("channel", old?.channel ?? "منبّه السحور"), slots: slots,
+                                    global: call.getInt("global"), hijriUrl: url.hasPrefix("https://") || url.hasPrefix("http://") ? url : old?.hijriUrl)
     }
 
     @objc func available(_ call: CAPPluginCall) {
@@ -227,6 +232,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
             return
         }
         SuhoorPlanCore.save(s)
+        SuhoorPlanCore.keepGlobal(s.global)
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             Task {
@@ -238,6 +244,11 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         #endif
         call.resolve(["scheduled": 0])
+    }
+
+    /// When an alarm was last stopped (ms), for the rating's quiet (review.ts syncAlarmStop); null when never.
+    @objc func lastStop(_ call: CAPPluginCall) {
+        call.resolve(["at": SuhoorPlanCore.lastStop().map { $0 as Any } ?? NSNull()])
     }
 
     /// The person's tap that turns it on: AlarmKit asked once, then as configure.
@@ -253,6 +264,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
                     return
                 }
                 SuhoorPlanCore.save(s)
+                SuhoorPlanCore.keepGlobal(s.global)
                 let r = await AdhanAlarmScheduler.renew()
                 MuslimBackground.schedule()
                 call.resolve(["ok": true, "scheduled": r.suhoor?.scheduled ?? 0])
@@ -261,5 +273,22 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         #endif
         call.resolve(["ok": false, "error": "unsupported", "scheduled": 0])
+    }
+}
+
+/// The server's Hijri offset read again where the page is not open (MuslimBackground.refresh): /api/config/hijri at the
+/// address the page gave, ten seconds at most; kept only when the answer is well formed, else the last value stands.
+enum SuhoorGlobalOffset {
+    static func refresh() async {
+        guard let s = SuhoorPlanCore.load(), s.on, let str = s.hijriUrl, let url = URL(string: str) else { return }
+        var r = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 10)
+        r.httpMethod = "GET"
+        guard let (data, res) = try? await URLSession.shared.data(for: r), (res as? HTTPURLResponse)?.statusCode == 200,
+              let n = SuhoorPlanCore.parseGlobal(data) else {
+            AlertLogStore.event("suhoor hijri offset: not read, kept \(SuhoorPlanCore.currentGlobal(s).map(String.init) ?? "none")")
+            return
+        }
+        if n != SuhoorPlanCore.currentGlobal(s) { AlertLogStore.event("suhoor hijri offset: \(n)") }
+        SuhoorPlanCore.keepGlobal(n)
     }
 }

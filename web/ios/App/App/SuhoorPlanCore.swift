@@ -12,6 +12,12 @@ import Foundation
 //   - AlarmKit's limit has no number: when a prayer's alarm meets it, the goals' alarms go first, then the suhoor's;
 //     a prayer's never (giveUp).
 //   - Never the adhan's sound: the system's alarm sound, or the app's calm tone.
+//   - The server's Hijri offset (after the Supreme Court's announcement) may change on a night the app is not opened:
+//     the page sends each day with the server offsets under which it is a fasting day (`globals`), and the background
+//     refresh reads the offset again (/api/config/hijri) into `globalKey`, keeping the last good value on any failure;
+//     only the days of the offset in force are set.
+//   - The last alarm stopped (the suhoor's, the Fajr alarm's, an adhan's, a goal's) is kept (`stopKey`) for the page's
+//     rating rules: no rating asked within half an hour of it (review-rules.ts ALARM_STOP_MS).
 
 enum SuhoorPlanCore {
     struct Slot: Codable, Equatable {
@@ -19,6 +25,8 @@ enum SuhoorPlanCore {
         var at: Double          // ms
         var fajr: Double        // ms, that day's Fajr adhan
         var sub: String         // «أذان الفجر ٤:٤٢ ص», as the page writes it
+        /// The server offsets (−2…2) under which this is a fasting day; nil: under every one.
+        var globals: [Int]? = nil
     }
 
     struct Saved: Codable, Equatable {
@@ -29,6 +37,9 @@ enum SuhoorPlanCore {
         var snooze: String
         var channel: String
         var slots: [Slot]
+        /// The server offset the page read (its last good value), and where to read it again.
+        var global: Int? = nil
+        var hijriUrl: String? = nil
     }
 
     static let key = "muslim.suhoor.v1"
@@ -40,6 +51,11 @@ enum SuhoorPlanCore {
     static let snoozeMarginMs: Double = 60_000
     /// No goal's alarm within this of a suhoor alarm (goals.md (ب)6).
     static let apartMs: Double = 120_000
+
+    /// The server's Hijri offset as last read here or by the page; a failed read never changes it.
+    static let globalKey = "muslim.hijri.global"
+    /// When an alarm was last stopped (ms).
+    static let stopKey = "muslim.alarm.lastStop"
 
     static func load(_ d: UserDefaults = .standard) -> Saved? {
         guard let data = d.data(forKey: key) else { return nil }
@@ -68,12 +84,15 @@ enum SuhoorPlanCore {
 
     // MARK: what to set
 
-    /// The next `max` days' alarms after `now` (+ the lead), one a day, in time order; none while it is off.
-    static func wanted(_ s: Saved?, now: Double, max: Int = days) -> [Slot] {
+    /// The next `max` days' alarms after `now` (+ the lead), one a day, in time order; none while it is off. Only the
+    /// days of the server offset in force (`global`, else the one kept, else the page's).
+    static func wanted(_ s: Saved?, now: Double, max: Int = days, global: Int? = nil, defaults d: UserDefaults = .standard) -> [Slot] {
         guard let s = s, s.on, max > 0 else { return [] }
+        let g = global ?? currentGlobal(s, d)
         var seen = Set<String>()
         var out: [Slot] = []
-        for slot in s.slots.sorted(by: { $0.at < $1.at }) where slot.at > now + leadMs && slot.at < slot.fajr && !seen.contains(slot.day) {
+        for slot in s.slots.sorted(by: { $0.at < $1.at }) where slot.at > now + leadMs && slot.at < slot.fajr && !seen.contains(slot.day)
+            && (g == nil || slot.globals == nil || slot.globals!.contains(g!)) {
             seen.insert(slot.day)
             out.append(slot)
             if out.count >= max { break }
@@ -133,6 +152,33 @@ enum SuhoorPlanCore {
         if suhoorSet { return .suhoor }
         return nil
     }
+
+    // MARK: the server's offset
+
+    static func clampGlobal(_ n: Int) -> Int { Swift.max(-2, Swift.min(2, n)) }
+    /// The offset in force: the one read here last, else the page's.
+    static func currentGlobal(_ s: Saved?, _ d: UserDefaults = .standard) -> Int? {
+        if let n = d.object(forKey: globalKey) as? Int { return clampGlobal(n) }
+        return s?.global.map(clampGlobal)
+    }
+    /// /api/config/hijri's answer, `{"offset": n}`: n within −2…2, or nil for anything else (then nothing changes).
+    static func parseGlobal(_ data: Data) -> Int? {
+        guard let o = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let n = o["offset"] as? NSNumber else { return nil }
+        let v = n.doubleValue
+        guard v.isFinite, v == v.rounded() else { return nil }
+        return clampGlobal(Int(v))
+    }
+    /// Keep a value read (the page's, or the background's); nil keeps the last one.
+    static func keepGlobal(_ n: Int?, _ d: UserDefaults = .standard) {
+        if let n = n { d.set(clampGlobal(n), forKey: globalKey) }
+    }
+
+    // MARK: an alarm stopped
+
+    static func noteStop(now: Double = Date().timeIntervalSince1970 * 1000, _ d: UserDefaults = .standard) {
+        d.set(Swift.max(now, lastStop(d) ?? 0), forKey: stopKey)
+    }
+    static func lastStop(_ d: UserDefaults = .standard) -> Double? { d.object(forKey: stopKey) as? Double }
 
     /// The goals keep away from these times by `apartMs` (with the prayers' alarms').
     static func busy(_ s: Saved?, now: Double) -> [Double] { wanted(s, now: now).map(\.at) }

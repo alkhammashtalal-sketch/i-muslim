@@ -436,6 +436,7 @@ struct GoalAlarmStoppedIntent: LiveActivityIntent {
     init() {}
 
     func perform() async throws -> some IntentResult {
+        SuhoorPlanCore.noteStop()  // the rating's quiet after an alarm (Ramadan 1.4.0, review-rules.ts)
         await GoalAlarmScheduler.renew()
         return .result()
     }

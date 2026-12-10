@@ -259,6 +259,7 @@ struct AdhanAlarmStoppedIntent: LiveActivityIntent {
 
     func perform() async throws -> some IntentResult {
         AlertLogStore.event("adhan alarm stopped (stop intent)")
+        SuhoorPlanCore.noteStop()  // the rating's quiet after an alarm (Ramadan 1.4.0, review-rules.ts)
         await AdhanAlarmScheduler.renew()
         return .result()
     }

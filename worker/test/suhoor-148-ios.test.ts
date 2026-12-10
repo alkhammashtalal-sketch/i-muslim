@@ -76,6 +76,33 @@ describe('the suhoor’s Swift on a fake clock', () => {
   })
 })
 
+describe('the server’s offset and the alarm stopped', () => {
+  it.skipIf(!swiftc)('the days of the server offset in force: 0 → 8 Feb … 9 Mar; +1 read in the background → 7 Feb … 8 Mar; a failed read keeps +1; an older page’s untagged days all stand', () => {
+    expect(run('globals')).toEqual({ zeroFirst: '2027-02-08', zeroLast: '2027-03-09', zeroN: 30, oneFirst: '2027-02-07', oneLast: '2027-03-08', oneN: 30, kept: 1, untagged: 31, pageOnly: 30 })
+  })
+  it.skipIf(!swiftc)('/api/config/hijri read strictly: an integer within −2…2 (clamped), anything else changes nothing', () => {
+    expect(run('parse')).toEqual({ values: ['1', '-1', '0', '2', 'nil', 'nil', 'nil', 'nil'] })
+  })
+  it.skipIf(!swiftc)('the last alarm stopped is kept, never moved back', () => {
+    expect(run('stop')).toEqual({ none: true, last: 2000 })
+  })
+  it('every stop intent notes the stop (the suhoor’s, the Fajr alarm’s, the adhan’s, a goal’s); the plugin hands it to the page', () => {
+    for (const f of ['SuhoorAlarm.swift', 'FajrAlarm.swift', 'AdhanAlarm.swift', 'GoalReminders.swift']) expect(code(`${APP}/${f}`), f).toContain('SuhoorPlanCore.noteStop()')
+    const c = code(`${APP}/SuhoorAlarm.swift`)
+    expect(c).toContain('CAPPluginMethod(name: "lastStop", returnType: CAPPluginReturnPromise)')
+    expect(c).toContain('SuhoorPlanCore.keepGlobal(s.global)')
+  })
+  it('the background refresh reads the offset before the alarms are set again, and only in the background', () => {
+    const bg = code(`${APP}/MuslimBackground.swift`)
+    const read = bg.indexOf('if reason == "background" { await SuhoorGlobalOffset.refresh() }')
+    expect(read).toBeGreaterThan(0)
+    expect(read).toBeLessThan(bg.indexOf('await AdhanAlarmScheduler.renew()'))
+    const c = code(`${APP}/SuhoorAlarm.swift`)
+    expect(c).toContain('timeoutInterval: 10')
+    expect(c).toContain('let n = SuhoorPlanCore.parseGlobal(data) else {')
+  })
+})
+
 describe('the chain, the project and the guards', () => {
   it('the renewal: adhan, then the goals out at the limit, then the suhoor out, then the suhoor set, then the goals set', () => {
     const c = code(`${APP}/AdhanAlarm.swift`)

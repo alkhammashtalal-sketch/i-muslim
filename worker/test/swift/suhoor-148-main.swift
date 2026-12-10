@@ -189,6 +189,47 @@ case "run72":
          "snoozeRings": k.rung.filter { SuhoorPlanCore.isSnooze($0.id) }.count, "pendingMax": pendingMax,
          "beforeRamadan": k.rung.filter { r in !(0..<29).contains { SuhoorPlanCore.alarmID(day: dayKey($0)) == r.id || SuhoorPlanCore.alarmID(day: dayKey($0), snooze: true) == r.id } }.count])
 
+case "globals":
+    // The announcement on a night the app is not opened: the page sent the day before Ramadan tagged for a server offset
+    // of +1, the month's days for 0 and +1, and the 30th for 0 only. The background read decides which are set.
+    let d = UserDefaults(suiteName: "suhoor-148-globals")!
+    d.removePersistentDomain(forName: "suhoor-148-globals")
+    var sv = saved(n: 0)
+    let eve = SuhoorPlanCore.Slot(day: dayKey(-1), at: base - DAY - 45 * MIN, fajr: base - DAY, sub: "", globals: [1, 2])
+    let month = slots(29).map { var x = $0; x.globals = [-1, 0, 1]; return x }
+    let last = SuhoorPlanCore.Slot(day: dayKey(29), at: base + 29 * DAY - 45 * MIN, fajr: base + 29 * DAY, sub: "", globals: [-2, -1, 0])
+    sv.slots = [eve] + month + [last]
+    sv.global = 0
+    let now = base - 2 * DAY
+    let atZero = SuhoorPlanCore.wanted(sv, now: now, max: 60, defaults: d).map(\.day)
+    SuhoorPlanCore.keepGlobal(1, d)
+    let atOne = SuhoorPlanCore.wanted(sv, now: now, max: 60, defaults: d).map(\.day)
+    // a failed read keeps the last value
+    SuhoorPlanCore.keepGlobal(nil, d)
+    let kept = SuhoorPlanCore.currentGlobal(sv, d)
+    // untagged (an older page): every day
+    var old = sv
+    old.slots = old.slots.map { var x = $0; x.globals = nil; return x }
+    let untagged = SuhoorPlanCore.wanted(old, now: now, max: 60, defaults: d).count
+    d.removePersistentDomain(forName: "suhoor-148-globals")
+    out(["zeroFirst": atZero.first ?? "", "zeroLast": atZero.last ?? "", "zeroN": atZero.count,
+         "oneFirst": atOne.first ?? "", "oneLast": atOne.last ?? "", "oneN": atOne.count, "kept": kept ?? 99, "untagged": untagged,
+         "pageOnly": SuhoorPlanCore.wanted(sv, now: now, max: 60, defaults: d).count])
+
+case "parse":
+    let cases = ["{\"offset\":1}", "{\"offset\":-1}", "{\"offset\":0}", "{\"offset\":5}", "{\"offset\":0.5}", "{}", "nonsense", "{\"offset\":\"1\"}"]
+    out(["values": cases.map { SuhoorPlanCore.parseGlobal($0.data(using: .utf8)!).map { "\($0)" } ?? "nil" }])
+
+case "stop":
+    let d = UserDefaults(suiteName: "suhoor-148-stop")!
+    d.removePersistentDomain(forName: "suhoor-148-stop")
+    let none = SuhoorPlanCore.lastStop(d)
+    SuhoorPlanCore.noteStop(now: 2000, d)
+    SuhoorPlanCore.noteStop(now: 1000, d) // a clock set back never moves it back
+    let v = SuhoorPlanCore.lastStop(d)
+    d.removePersistentDomain(forName: "suhoor-148-stop")
+    out(["none": none == nil, "last": v ?? -1])
+
 default:
     print("{}")
 }
