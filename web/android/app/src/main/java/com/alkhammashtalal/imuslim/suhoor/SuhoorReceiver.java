@@ -1,0 +1,46 @@
+package com.alkhammashtalal.imuslim.suhoor;
+
+import android.app.PendingIntent;
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import androidx.core.content.ContextCompat;
+import com.alkhammashtalal.imuslim.MainActivity;
+
+/**
+ * The suhoor's alarm arriving: SuhoorService starts in the foreground and rings (an alarm-clock alarm may start one
+ * from the background). After a restart, an update, the «Alarms & reminders» grant changing, or the clock or the zone
+ * changing, the kept days are set again (SuhoorStore.rearm), a time already past dropped, never rung late; no service
+ * is ever started then.
+ */
+public class SuhoorReceiver extends BroadcastReceiver {
+
+    static final String ACTION_ALARM = "com.alkhammashtalal.imuslim.suhoor.ALARM";
+
+    /** The Ramadan page, as a widget's link opens it. */
+    static PendingIntent openIntent(Context ctx) {
+        Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/ramadan"), ctx, MainActivity.class)
+            .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        return PendingIntent.getActivity(ctx, 0x5348, open, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+    }
+
+    @Override
+    public void onReceive(Context ctx, Intent intent) {
+        if (ACTION_ALARM.equals(intent.getAction())) {
+            long fajr = intent.getLongExtra("fajr", 0);
+            // Past Fajr (a phone asleep through it): never rung late.
+            if (fajr > 0 && System.currentTimeMillis() >= fajr) return;
+            Intent s = new Intent(ctx, SuhoorService.class).setAction(SuhoorService.ACTION_RING);
+            s.putExtras(intent);
+            try {
+                ContextCompat.startForegroundService(ctx, s);
+            } catch (RuntimeException e) {
+                // not allowed now: nothing rings (the settings' line says so for an inexact alarm)
+            }
+            return;
+        }
+        // BOOT_COMPLETED, MY_PACKAGE_REPLACED, SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED, TIME_SET, TIMEZONE_CHANGED
+        SuhoorStore.rearm(ctx);
+    }
+}

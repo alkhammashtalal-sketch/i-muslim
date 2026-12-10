@@ -1,0 +1,80 @@
+// «منبّه السحور» on Android (Ramadan 1.4.0; web/android/…/suhoor/): the rules compiled with javac and run on a fake
+// clock (worker/test/java/SuhoorRulesMain.java), and the guards: the alarm stream and setAlarmClock, «غفوة» never past
+// Fajr, never rung late, the receiver and the service in the manifest, the plugin registered, never the adhan's sound,
+// and the adhan's own service untouched (CLAUDE.md §14: Android's code in web/android alone).
+import { execFileSync } from 'node:child_process'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { beforeAll, describe, expect, it } from 'vitest'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const PKG = 'web/android/app/src/main/java/com/alkhammashtalal/imuslim'
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+const code = (f: string) =>
+  read(f)
+    .split('\n')
+    .filter((l) => !/^\s*(\/\/|\*|\/\*\*)/.test(l))
+    .join('\n')
+
+let javac = true
+try {
+  execFileSync('javac', ['-version'], { stdio: 'ignore' })
+} catch {
+  javac = false
+}
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'suhoor-148-android-'))
+const run = (s: string) => JSON.parse(execFileSync('java', ['-cp', dir, 'SuhoorRulesMain', s], { encoding: 'utf8' }))
+
+describe('Android’s suhoor rules on a fake clock', () => {
+  beforeAll(() => {
+    if (!javac) return
+    execFileSync('javac', ['-d', dir, path.join(ROOT, PKG, 'suhoor/SuhoorRules.java'), path.join(import.meta.dirname, 'java/SuhoorRulesMain.java')], { stdio: 'pipe' })
+  }, 120_000)
+  it.skipIf(!javac)('the days ahead: at most 14, ahead of the lead, in order, one a day; none when off', () => {
+    expect(run('wanted')).toEqual({ bad: 0, max: 14, off: 0 })
+  })
+  it.skipIf(!javac)('the snooze: never within a minute of Fajr from any minute choice; the ringing stops at five minutes or at Fajr', () => {
+    expect(run('snooze')).toEqual({ past: 0, rings: [2, 3, 5, 6, 9], refused: true, ringUntil: true, ringFive: true })
+  })
+  it.skipIf(!javac)('request codes: one a day and its snooze, no clash over two years, apart from the adhan’s and the goals’ ids', () => {
+    expect(run('codes')).toEqual({ clash: 0, bad: 0, high: true })
+  })
+  it.skipIf(!javac)('72 hours from the eve of Ramadan: two days rung on time, two snoozes, nothing late, nothing at or past Fajr', () => {
+    expect(run('run72')).toEqual({ rings: 4, snoozes: 2, late: 0, pastFajr: 0 })
+  })
+})
+
+describe('the Android guards', () => {
+  it('the alarm stream, setAlarmClock with the grant, the inexact fallback without it', () => {
+    const s = code(`${PKG}/suhoor/SuhoorStore.java`)
+    expect(s).toContain('AudioAttributes.USAGE_ALARM')
+    expect(s).toContain('am.setAlarmClock(new AlarmManager.AlarmClockInfo(at, SuhoorReceiver.openIntent(ctx)), p)')
+    expect(s).toContain('am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, p)')
+  })
+  it('never rung late: an alarm arriving at or after Fajr rings nothing; a restart re-arms without ringing', () => {
+    const r = code(`${PKG}/suhoor/SuhoorReceiver.java`)
+    expect(r).toContain('if (fajr > 0 && System.currentTimeMillis() >= fajr) return;')
+    expect(r).toContain('SuhoorStore.rearm(ctx);')
+  })
+  it('«غفوة» only while it fits before Fajr; the sound the phone’s alarm or the calm tone, never an adhan', () => {
+    const s = code(`${PKG}/suhoor/SuhoorService.java`)
+    expect(s).toContain('if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction')
+    expect(s).toContain('RingtoneManager.TYPE_ALARM')
+    expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('"muslim_calm"')
+    for (const f of ['SuhoorService.java', 'SuhoorStore.java', 'SuhoorReceiver.java']) expect(code(`${PKG}/suhoor/${f}`)).not.toMatch(/adhan/i)
+  })
+  it('the manifest and the plugin', () => {
+    const m = read('web/android/app/src/main/AndroidManifest.xml')
+    expect(m).toContain('android:name=".suhoor.SuhoorService"')
+    expect(m).toContain('<receiver android:name=".suhoor.SuhoorReceiver" android:exported="false">')
+    expect(code(`${PKG}/MainActivity.java`)).toContain('registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);')
+    expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('@CapacitorPlugin(name = "SuhoorAlarm")')
+  })
+  it('the adhan’s service and receiver are as they were (b1a9715b4)', () => {
+    for (const f of ['adhan/AdhanService.java', 'adhan/AdhanReceiver.java', 'adhan/AdhanAlarmPlugin.java']) {
+      const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/${f}`], { cwd: ROOT, encoding: 'utf8' })
+      expect(read(`${PKG}/${f}`), f).toBe(was)
+    }
+  })
+})

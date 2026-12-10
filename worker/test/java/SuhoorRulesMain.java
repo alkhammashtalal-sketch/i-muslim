@@ -1,0 +1,121 @@
+import com.alkhammashtalal.imuslim.suhoor.SuhoorRules;
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
+
+// Android's suhoor rules (web/android/…/suhoor/SuhoorRules.java) on a fake clock, compiled by
+// worker/test/suhoor-148-android.test.ts with javac; one scenario per run, a line of JSON out.
+public class SuhoorRulesMain {
+    static final long DAY = 86_400_000L, MIN = 60_000L;
+    static final long BASE = 1_802_052_900_000L; // 2027-02-08T02:15:00Z, the first Fajr
+
+    static List<SuhoorRules.Slot> slots(int n, long minutes) {
+        List<SuhoorRules.Slot> out = new ArrayList<>();
+        for (int k = 0; k < n; k++) {
+            long fajr = BASE + k * DAY;
+            java.time.LocalDate d = java.time.LocalDate.of(2027, 2, 8).plusDays(k);
+            out.add(new SuhoorRules.Slot(d.toString(), fajr - minutes * MIN, fajr, ""));
+        }
+        return out;
+    }
+
+    public static void main(String[] a) {
+        String s = a.length > 0 ? a[0] : "";
+        StringBuilder o = new StringBuilder("{");
+        switch (s) {
+            case "wanted": {
+                List<SuhoorRules.Slot> sl = slots(29, 45);
+                int bad = 0, max = 0;
+                for (long h = -48; h <= 30 * 24; h += 5) {
+                    long now = BASE + h * 3_600_000L;
+                    List<SuhoorRules.Slot> w = SuhoorRules.wanted(true, sl, now, SuhoorRules.DAYS);
+                    max = Math.max(max, w.size());
+                    long last = 0;
+                    java.util.Set<String> days = new java.util.HashSet<>();
+                    for (SuhoorRules.Slot x : w) {
+                        if (x.at <= now + SuhoorRules.LEAD_MS || x.at < last || !days.add(x.day)) bad++;
+                        last = x.at;
+                    }
+                }
+                o.append("\"bad\":").append(bad).append(",\"max\":").append(max)
+                 .append(",\"off\":").append(SuhoorRules.wanted(false, sl, BASE - DAY, 14).size());
+                break;
+            }
+            case "snooze": {
+                long[] mins = {15, 30, 45, 60, 90};
+                int past = 0;
+                StringBuilder rings = new StringBuilder("[");
+                for (long m : mins) {
+                    long t = BASE - m * MIN;
+                    int n = 1;
+                    long at;
+                    while ((at = SuhoorRules.snoozeAt(t, BASE)) >= 0) {
+                        if (at > BASE - SuhoorRules.SNOOZE_MARGIN_MS) past++;
+                        t = at;
+                        n++;
+                    }
+                    rings.append(n).append(m == 90 ? "]" : ",");
+                }
+                o.append("\"past\":").append(past).append(",\"rings\":").append(rings)
+                 .append(",\"refused\":").append(SuhoorRules.snoozeAt(BASE - 10 * MIN - 30_000, BASE) < 0)
+                 .append(",\"ringUntil\":").append(SuhoorRules.ringUntil(BASE - 3 * MIN, BASE) == BASE)
+                 .append(",\"ringFive\":").append(SuhoorRules.ringUntil(BASE - 45 * MIN, BASE) == BASE - 40 * MIN);
+                break;
+            }
+            case "codes": {
+                Map<Integer, String> seen = new HashMap<>();
+                int clash = 0;
+                for (int k = 0; k < 800; k++) {
+                    String d = java.time.LocalDate.of(2027, 1, 1).plusDays(k).toString();
+                    for (boolean sn : new boolean[] {false, true}) {
+                        int c = SuhoorRules.code(d, sn);
+                        if (c <= 0 || seen.put(c, d + sn) != null) clash++;
+                    }
+                }
+                o.append("\"clash\":").append(clash).append(",\"bad\":").append(SuhoorRules.code("x", false))
+                 .append(",\"high\":").append((SuhoorRules.code("2027-02-08", false) >>> 24) == 0x53);
+                break;
+            }
+            case "run72": {
+                // 72 hours from the eve of Ramadan, one-minute steps; the phone re-arms at every open (6 h) and after
+                // each ring; the first day snoozed twice. Each ring is checked against its day's Fajr.
+                List<SuhoorRules.Slot> sl = slots(29, 45);
+                long start = BASE - DAY - 135 * MIN;
+                Map<String, Long> set = new HashMap<>();
+                int rings = 0, snoozes = 0, late = 0, pastFajr = 0;
+                Runnable[] arm = new Runnable[1];
+                long[] clock = {start};
+                arm[0] = () -> {
+                    set.keySet().removeIf(k -> !k.endsWith("+s"));
+                    for (SuhoorRules.Slot x : SuhoorRules.wanted(true, sl, clock[0], SuhoorRules.DAYS)) set.put(x.day, x.at);
+                };
+                arm[0].run();
+                for (; clock[0] <= start + 72 * 3_600_000L; clock[0] += MIN) {
+                    long t = clock[0];
+                    for (String k : new ArrayList<>(set.keySet())) {
+                        long at = set.get(k);
+                        if (at > t) continue;
+                        set.remove(k);
+                        String day = k.replace("+s", "");
+                        long fajr = sl.stream().filter(x -> x.day.equals(day)).findFirst().get().fajr;
+                        rings++;
+                        if (t - at > MIN) late++;
+                        if (t >= fajr) pastFajr++;
+                        if (day.equals("2027-02-08") && snoozes < 2) {
+                            long n = SuhoorRules.snoozeAt(t, fajr);
+                            if (n >= 0) { set.put(day + "+s", n); snoozes++; }
+                        }
+                        arm[0].run();
+                    }
+                    if ((t - start) % (6 * 3_600_000L) == 0) arm[0].run();
+                }
+                o.append("\"rings\":").append(rings).append(",\"snoozes\":").append(snoozes)
+                 .append(",\"late\":").append(late).append(",\"pastFajr\":").append(pastFajr);
+                break;
+            }
+            default:
+        }
+        System.out.println(o.append("}"));
+    }
+}

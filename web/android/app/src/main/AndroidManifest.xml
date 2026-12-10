@@ -82,6 +82,23 @@
             </intent-filter>
         </receiver>
 
+        <!-- «منبّه السحور» (Ramadan 1.4.0; suhoor/): an alarm-clock alarm (SuhoorReceiver) starts a foreground service that
+             rings on the alarm stream with «إيقاف» and «غفوة» (mediaPlayback, as the adhan's service); the kept days are set
+             again after a restart, an update, the exact-alarm grant changing, or the clock or the zone changing. -->
+        <service
+            android:name=".suhoor.SuhoorService"
+            android:exported="false"
+            android:foregroundServiceType="mediaPlayback" />
+        <receiver android:name=".suhoor.SuhoorReceiver" android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+
         <!-- The eight widgets (reply 0067), the iPhone's eight (widget/MuslimWidget.java). -->
         <receiver android:name=".widget.MuslimWidget$Next" android:exported="false" android:label="@string/widget_next_name">
             <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
