@@ -91,7 +91,7 @@ struct SunDay {
         while j < chars.count, chars[j].isNumber || ":.٫".contains(chars[j]) { j += 1 }
         return String(chars[i..<j])
     }
-    var sep: String { data.lang == "ar" ? " ✦ " : " · " }
+    var sep: String { SunPath.separator(lang: data.lang, digits: digits) }
     var hijriShort: String { "\(day.hijri.day) \(day.hijri.month)" }
     var digits: String { data.tasbih.digits }
 

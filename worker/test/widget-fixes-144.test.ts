@@ -5,6 +5,8 @@
 //      countdown ran to the next day's (٤:٥٢). From Isha on, the cells are the next day's five.
 //   2. The small sky widget's third line (the prayer's line, f81885421) lay over the sun at its height.
 //   3. VoiceOver read the live countdown in Latin digits: the label is now written in the app's language and digits.
+//   4. (U6) In Urdu the small sky's footer «ریاض · ۱۰ جمادی…» read «۱۰۰»: the middle dot beside digits whose zero is a
+//      dot. Where the app writes Arabic-Indic or Persian digits, the separator is the star Arabic already had.
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
@@ -44,6 +46,9 @@ case "box":
     let b = SunPath.smallBox(line: a[2] == "1")
     let ys = SunPath.points(SunPath.u0, SunPath.u1, b).map { $0.1 }
     print([b.hy, b.ah, ys.min()!, ys.max()!].map { String(format: "%.2f", $0) }.joined(separator: ","))
+case "sep":
+    // sep <digits> <lang>…: the place's and the date's separator, between bars
+    for l in a[3...] { print("|" + SunPath.separator(lang: String(l), digits: a[2]) + "|") }
 default:
     exit(2)
 }
@@ -136,6 +141,43 @@ describe('build 44 widget fixes, SunPath.swift compiled on the Mac', () => {
       for (const d of ds) expect(digits, `${lang}: ${s}`).toContain(d)
       expect(s.replace(ANY_DIGIT, '').trim().length, `${lang}: ${s}`).toBeGreaterThan(2)
     }
+  })
+})
+
+describe('build 44 widget fix 4 (U6), the footer’s separator never read as a zero', () => {
+  // The zeros that are a dot (U+0660 Arabic-Indic, U+06F0 Persian and Urdu) and the dot-like separators
+  const DOTS = /[\u00B7\u2022\u2219\u22C5\u0660\u06F0.\u06D4]/u
+  it.skipIf(!canSwift)('every language whose digits have a dot for zero has the star; the Latin, Bengali and Devanagari keep the dot', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'widget-144c-'))
+    const bin = path.join(dir, 'w144c')
+    fs.copyFileSync(path.join(ROOT, W, 'SunPath.swift'), path.join(dir, 'SunPath.swift'))
+    fs.writeFileSync(path.join(dir, 'main.swift'), MAIN)
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift')], { stdio: 'pipe' })
+    const sep = (digits: string, langs: readonly string[]) =>
+      execFileSync(bin, ['sep', digits, ...langs], { encoding: 'utf8' }).trim().split('\n').map((l) => l.slice(1, -1))
+    expect(INTERFACE_LANGS.length).toBe(32)
+    const dotZero: string[] = []
+    for (const lang of INTERFACE_LANGS) {
+      const numbering = langEntry(lang)!.numbering as string
+      const digits = DIGITS[numbering]
+      const [s] = sep(digits, [lang])
+      if (numbering === 'arab' || numbering === 'arabext') {
+        dotZero.push(lang)
+        expect(s, lang).toBe(' ✦ ')
+        expect(s, lang).not.toMatch(DOTS)
+      } else expect(s, lang).toBe(' · ')
+    }
+    // Arabic, Urdu, Persian, Pashto and Sorani
+    expect(dotZero.sort()).toEqual(['ar', 'fa', 'ku', 'ps', 'ur'])
+    // the footer as the Urdu widget writes it: no dot touches the day's digits
+    const [ur] = sep(DIGITS.arabext, ['ur'])
+    expect(`ریاض${ur}۱۰ جمادی الثانی`).toBe('ریاض ✦ ۱۰ جمادی الثانی')
+    expect(`ریاض${ur}۱۰`).not.toContain('·')
+  }, 240_000)
+  it('the views take the separator from SunPath.separator', () => {
+    const views = read(`${W}/SunPathViews.swift`)
+    expect(views).toContain('var sep: String { SunPath.separator(lang: data.lang, digits: digits) }')
+    expect(views).toContain('Text(verbatim: d.place + d.sep + d.hijriShort)')
   })
 })
 

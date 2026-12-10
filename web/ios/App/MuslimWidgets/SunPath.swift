@@ -146,6 +146,17 @@ enum SunPath {
         })
     }
 
+    /// Between the place and the Hijri date (the small sky's footer, the large one's): the middle dot, except where the
+    /// app writes Arabic-Indic or Persian digits, whose zero is itself a dot, so «۱۰ ·» read as «۱۰۰» in Urdu (build 44,
+    /// DECISIONS-PENDING U6). There, as in Arabic, the board's four-pointed star, which no digit resembles.
+    static func separator(lang: String, digits: String) -> String {
+        if lang == "ar" { return " ✦ " }
+        switch digits.first {
+        case "٠", "۰": return " ✦ "
+        default: return " · "
+        }
+    }
+
     /// The home's five skies (sunpath.ts skyOf): before Fajr, day, before Maghrib, after Maghrib, night.
     static func sky(_ t: Times, _ x: Double) -> String {
         if x >= t.isha { return "night" }
