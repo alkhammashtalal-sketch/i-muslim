@@ -103,10 +103,14 @@ describe('§5 the rating request: the rules', () => {
   const week = ['2026-10-01', '2026-10-02', '2026-10-04', '2026-10-06', '2026-10-07']
 
   it('the moments: a prayer lesson finished, a portion read, or the 7/5 rule', () => {
+    // Ramadan 1.4.0 (rating.md (ب)2): every moment waits for the seventh day of use and five opens on different days
     const s = used(['2026-10-01', '2026-10-02'])
-    expect(reviewDecision(s, 'lesson', ctx('2026-10-02'))).toEqual({ ask: true })
-    expect(reviewDecision(s, 'ward', ctx('2026-10-02'))).toEqual({ ask: true })
-    expect(reviewDecision(s, 'days', ctx('2026-10-02'))).toEqual({ ask: false, why: 'notYet' })
+    expect(reviewDecision(s, 'lesson', ctx('2026-10-02'))).toEqual({ ask: false, why: 'settling' })
+    expect(reviewDecision(s, 'ward', ctx('2026-10-02'))).toEqual({ ask: false, why: 'settling' })
+    const five = used(['2026-10-01', '2026-10-02', '2026-10-03', '2026-10-05', '2026-10-06'])
+    expect(reviewDecision(five, 'lesson', ctx('2026-10-20'))).toEqual({ ask: true })
+    expect(reviewDecision(five, 'ward', ctx('2026-10-20'))).toEqual({ ask: true })
+    expect(reviewDecision(five, 'days', ctx('2026-10-20'))).toEqual({ ask: false, why: 'notYet' })
     expect(reviewDecision(used(week), 'days', ctx('2026-10-07'))).toEqual({ ask: true })
   })
 
@@ -179,7 +183,7 @@ describe('§5 the rating request: the rules', () => {
     const s = used(week, { asked: 5, askTrouble: 6, alertTap: 7 })
     expect(parseReview(JSON.stringify(s))).toEqual(s)
     for (const raw of [null, '', 'nonsense', '42', '{"days":"x"}', '[]']) expect(parseReview(raw)).toEqual(EMPTY_REVIEW)
-    expect(parseReview('{"days":["2026-10-03","bad","2026-10-01","2026-10-03"]}')).toEqual({ ...EMPTY_REVIEW, first: '2026-10-01', days: ['2026-10-01', '2026-10-03'] })
+    expect(parseReview('{"days":["2026-10-03","bad","2026-10-01","2026-10-03"]}')).toEqual({ ...EMPTY_REVIEW, first: '2026-10-01', days: ['2026-10-01', '2026-10-03'], opens: 2 })
   })
 
   it('wired: the lesson’s last step, the portion read, the launch and resume, the alert, «اسأل»; no «قيّمنا» button', () => {

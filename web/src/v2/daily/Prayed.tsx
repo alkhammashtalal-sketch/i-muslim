@@ -10,6 +10,7 @@ import { dayTimes } from '../../daily/prayer'
 import { FIVE, fullDays, marksOn, prayedDay, setPrayed, type PrayedLog } from '../../daily/prayed'
 import { useI18n } from '../../i18n'
 import { platform } from '../../native/platform'
+import { reviewMoment } from '../../native/review'
 import { fill, num, plural } from './format'
 import { IcChecked, IcClose, IcUnchecked } from './icons'
 import { usePlace } from './place'
@@ -107,7 +108,10 @@ export function PrayedCard({ log, onChange, editing }: { log: PrayedLog; onChang
               className={`dt-prayed-tick${done ? ' is-done' : ''}`}
               aria-label={fill(s.prayedOne, { prayer: s.prayers[p] })}
               onClick={() => {
-                onChange(setPrayed(log, day, p, !done))
+                const next = setPrayed(log, day, p, !done)
+                onChange(next)
+                // the five of a day marked: a moment the rating may be asked at, by its rules (review-rules.ts)
+                if (!done && next.full.includes(day) && !log.full.includes(day)) reviewMoment('five')
                 // iPhone only (CLAUDE.md §14): the waiting «ذكّرني» reminder of this prayer goes (add-on 0072-add278 §1).
                 if (!done && platform() === 'ios') void import('../../native/prayer-actions').then((m) => m.cancelReminder(day, p)).catch(() => undefined)
               }}

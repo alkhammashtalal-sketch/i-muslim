@@ -20,6 +20,7 @@ import type { GoalReminderText } from './goal-reminder-strings'
 import { Sheet } from '../../components/Sheet'
 import { daysDone, GOALS_EVENT, loadGoals, saveGoals, setDone, type Goal } from '../../daily/goals'
 import { platform } from '../../native/platform'
+import { reviewMoment } from '../../native/review'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { loadPrayed, PRAYED_EVENT, savePrayed, type PrayedLog } from '../../daily/prayed'
 import { useI18n } from '../../i18n'
@@ -150,6 +151,8 @@ export function Goals() {
                     aria-label={fill(s.doneToday, { g: g.title })}
                     onClick={() => {
                       update(goals.map((x) => (x.id === g.id ? setDone(x, today, !done) : x)), !!g.reminder)
+                      // a day of a goal done: a moment the rating may be asked at, by its rules (review-rules.ts)
+                      if (!done) reviewMoment('goal')
                       // a «ذكّرني» of today waiting for this goal goes too (as «صليت» does for its prayer)
                       if (!done && g.reminder && remindersHere()) void import('../../native/goal-device').then((m) => m.cancelGoalSnooze(g.id, today)).catch(() => undefined)
                     }}
