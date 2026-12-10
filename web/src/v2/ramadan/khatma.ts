@@ -1,0 +1,105 @@
+// «ختمة رمضان» (Ramadan 1.4.0; relay/w1/0072-review-queue/r140/spec.md §4): the model alone, no React (the sheet comes
+// after Talal's answers). How many khatmas in what is left of the month (1, 2 or 3, and more only while each keeps three
+// days at the least, KHATMA_MIN_DAYS, add-on 0072-add163 §٢.2); one khatma every ⌊days ÷ count⌋ days in «وردي» itself
+// (setWard({days})), «نحو {p} صفحة كل يوم», today's portion; «من أول المصحف» or «أكمل من حيث وقفت» (the place kept);
+// and its reminder as a goal in «أهدافي» named «ختمة رمضان» (the existing reminder sheet: a time or after a prayer, an
+// alarm or a notification), which the 64's order puts after the suhoor (goal-budget.ts). No streak, no blame.
+// Pure: worker/test/khatma-148.test.ts.
+import { hijriParts } from '../../daily/hijri'
+import type { Goal } from '../../daily/goals'
+import { dayStr, freeSlot, newReminder, ymdOf, type GoalReminder } from '../../daily/goal-reminders'
+import type { Ymd } from '../../daily/prayer'
+import { KHATMA_MIN_DAYS } from '../wird/model'
+import { portions, PAGES, type Pos } from '../reading/meta'
+import type { Ward } from '../reading/store'
+
+export const KHATMA_COUNTS = [1, 2, 3] as const
+const RAMADAN = 9
+const DAY_MS = 86_400_000
+
+const next = (d: Ymd, n = 1): Ymd => {
+  const t = new Date(Date.UTC(d.y, d.m - 1, d.d + n))
+  return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
+}
+const hijriOf = (d: Ymd, offset: number) => hijriParts(new Date(Date.UTC(d.y, d.m - 1, d.d, 12)), offset, 'UTC')
+
+export type RamadanSpan = { year: number; first: string; last: string; days: number; left: number }
+
+/** This Ramadan (or the next, up to 60 days ahead) after both offsets, from the person's local day `today`: its first
+ *  and last day, its length (29 or 30), and the days left counting today (the whole month before it begins). Null when
+ *  no Ramadan is within reach. */
+export function ramadanSpan(today: string, offset: number): RamadanSpan | null {
+  let d = ymdOf(today)
+  let h = hijriOf(d, offset)
+  for (let i = 0; i < 60 && h && h.month !== RAMADAN; i++) {
+    d = next(d)
+    h = hijriOf(d, offset)
+  }
+  if (!h || h.month !== RAMADAN) return null
+  let first = d
+  for (let p = hijriOf(next(first, -1), offset); p && p.month === RAMADAN; p = hijriOf(next(first, -1), offset)) first = next(first, -1)
+  let last = d
+  for (let n = hijriOf(next(last), offset); n && n.month === RAMADAN; n = hijriOf(next(last), offset)) last = next(last)
+  const num = (x: Ymd) => Math.round(Date.UTC(x.y, x.m - 1, x.d) / DAY_MS)
+  const from = today > dayStr(first) ? ymdOf(today) : first
+  return { year: h.year, first: dayStr(first), last: dayStr(last), days: num(last) - num(first) + 1, left: num(last) - num(from) + 1 }
+}
+
+/** The counts offered for `left` days: 1, 2, 3 and on, while each khatma keeps KHATMA_MIN_DAYS; always 1. */
+export function khatmaCounts(left: number): number[] {
+  return Array.from({ length: Math.max(1, Math.floor(left / KHATMA_MIN_DAYS)) }, (_, i) => i + 1)
+}
+
+export type KhatmaPlan = { count: number; every: number; pagesPerDay: number }
+
+/** `count` khatmas in `left` days: one every ⌊left ÷ count⌋ days (never under three), about ⌈604 ÷ every⌉ pages a
+ *  day. A count beyond what the days allow is brought down to the most they allow. */
+export function khatmaPlan(left: number, count: number): KhatmaPlan {
+  const most = Math.max(1, Math.floor(Math.max(KHATMA_MIN_DAYS, left) / KHATMA_MIN_DAYS))
+  const n = Math.max(1, Math.min(most, Math.round(count) || 1))
+  const every = Math.max(KHATMA_MIN_DAYS, Math.floor(Math.max(KHATMA_MIN_DAYS, left) / n))
+  return { count: n, every, pagesPerDay: Math.ceil(604 / every) }
+}
+
+const cmp = (a: Pos, b: Pos) => a[0] - b[0] || a[1] - b[1]
+
+/** Where the reader is in a khatma of `days` portions with `done` of them read: the first ayah of the next portion. */
+export const placeOf = (w: Pick<Ward, 'days' | 'done'>): Pos => {
+  const p = portions(w.days)
+  return p[Math.min(p.length - 1, Math.max(0, w.done))].from
+}
+
+/** The new «وردي» for the plan: «من أول المصحف» starts at its first portion; «أكمل من حيث وقفت» keeps the place, the
+ *  first new portion the one holding the next ayah to read. A khatma already finished starts fresh either way. */
+export function startKhatma(ward: Ward, plan: KhatmaPlan, fresh: boolean): Pick<Ward, 'days' | 'done'> {
+  const ps = portions(plan.every)
+  if (fresh || ward.done <= 0 || ward.done >= portions(ward.days).length) return { days: plan.every, done: 0 }
+  const at = placeOf(ward)
+  let i = 0
+  while (i + 1 < ps.length && cmp(ps[i + 1].from, at) <= 0) i++
+  return { days: plan.every, done: i }
+}
+
+/** Today's portion (from..to), the one after the last read; null once the khatma is read to its end. */
+export function todayPortion(w: Pick<Ward, 'days' | 'done'>): { from: Pos; to: Pos; page: number } | null {
+  const p = portions(w.days)
+  if (w.done >= p.length) return null
+  const from = p[Math.max(0, w.done)].from
+  return { ...p[Math.max(0, w.done)], page: PAGES.findLastIndex((x) => cmp(x, from) <= 0) + 1 }
+}
+
+/** The goal's id, one per Ramadan, so a second «ابدأ الخطة» updates it and never adds another. */
+export const khatmaGoalId = (year: number) => `ramadan-khatma-${year}`
+
+/** The «ختمة رمضان» goal (title in the person's language), its reminder kept from today to the month's last day; an
+ *  existing one keeps its marks, its reminder's time and style; `time` for a new reminder (after Isha by default, the
+ *  sheet's choice). Returns the goals with it in its place. */
+export function withKhatmaGoal(goals: readonly Goal[], span: RamadanSpan, title: string, today: string, time?: string, now = new Date()): Goal[] {
+  const id = khatmaGoalId(span.year)
+  const had = goals.find((g) => g.id === id)
+  const range = { kind: 'range' as const, from: today > span.first ? today : span.first, to: span.last }
+  const base: GoalReminder = had?.reminder ?? newReminder(today, freeSlot(goals), time)
+  const reminder: GoalReminder = { ...base, on: true, start: range.from, span: range, repeat: 'daily' }
+  const goal: Goal = had ? { ...had, title, reminder, target: span.days } : { id, title, createdAt: now.toISOString(), doneDays: [], target: span.days, reminder }
+  return had ? goals.map((g) => (g.id === id ? goal : g)) : [...goals, goal]
+}
