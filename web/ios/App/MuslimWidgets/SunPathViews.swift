@@ -68,7 +68,13 @@ struct SunDay {
         func at(_ k: String) -> WidgetData.Time? { day.times.first { $0.key == k } }
         guard let f = at("fajr"), let r = at("sunrise"), let d = at("dhuhr"), let a = at("asr"), let m = at("maghrib"), let i = at("isha") else { return nil }
         let t = SunPath.Times(fajr: f.at, sunrise: r.at, dhuhr: d.at, asr: a.at, maghrib: m.at, isha: i.at)
-        return SunDay(data: data, day: day, times: t, five: [f, d, a, m, i], next: next, nextKey: SunPath.next(t, date.ms),
+        // from Isha on, the next day's five (SunPath.cells): the Fajr cell is the Fajr the countdown runs to
+        let tomorrow: [WidgetData.Time]? = data.day(at: Date(ms: day.end + 1)).flatMap { nd in
+            let n = SunPath.kinds.compactMap { k in nd.times.first { $0.key == k } }
+            return n.count == 5 ? n : nil
+        }
+        let five = SunPath.cells(today: [f, d, a, m, i], next: tomorrow, todayIsha: i.at, now: date.ms)
+        return SunDay(data: data, day: day, times: t, five: five, next: next, nextKey: SunPath.next(t, date.ms),
                       sky: SunPath.widgetSky(t, date.ms), line: data.window(at: date)?.line)
     }
 
@@ -107,12 +113,22 @@ struct SunDay {
 
 enum SunCountdown {
     /// «بعد {t}», the timer live in the widget (Text(timerInterval:)), a still picture in the renderer.
+    /// VoiceOver reads the countdown in the app's language and digits (SunPath.spokenLeft), not the timer's own label.
     static func after(_ d: SunDay, now: Date, live: Bool) -> Text {
         let parts = d.data.labels.after.components(separatedBy: "{t}")
-        return Text(verbatim: parts.first ?? "") + timer(d, now: now, live: live) + Text(verbatim: parts.count > 1 ? parts[1] : "")
+        return (Text(verbatim: parts.first ?? "") + bare(d, now: now, live: live) + Text(verbatim: parts.count > 1 ? parts[1] : ""))
+            .accessibilityLabel(Text(verbatim: spoken(d, now: now, after: d.data.labels.after)))
     }
 
     static func timer(_ d: SunDay, now: Date, live: Bool) -> Text {
+        bare(d, now: now, live: live).accessibilityLabel(Text(verbatim: spoken(d, now: now)))
+    }
+
+    static func spoken(_ d: SunDay, now: Date, after: String = "{t}") -> String {
+        SunPath.spokenLeft(seconds: d.next.at.timeIntervalSince(now), lang: d.data.lang, digits: d.digits, after: after)
+    }
+
+    private static func bare(_ d: SunDay, now: Date, live: Bool) -> Text {
         if live {
             if #available(iOS 16.0, *) {
                 return Text(timerInterval: min(now, d.next.at)...d.next.at, countsDown: true)
