@@ -234,13 +234,7 @@ test.describe('«اسم من أسماء الله»', () => {
   })
 })
 
-// The answer's first-time tip over its tafsir sources (TafsirBox, reply 0071 §5) is a dialog with a backdrop, claimed by
-// the first box with several sources that is on screen as it loads: here it is seen already, as v2-answer seeds it (its
-// own test is v2-answer c20); else, when the box laid out in time, it took the touch of «شارك العلم» (cards255).
-const tipSeen = (page: Page) => page.addInitScript(() => localStorage.setItem('muslim.sources.v1', JSON.stringify({ tipSeen: true })))
-
 test.describe('«اسأل»', () => {
-  test.beforeEach(({ page }) => tipSeen(page))
   for (const lang of ['ar', 'en'] as const)
     test(`the answer: each text with its source, its tafsir (${lang})`, async ({ page }) => {
       await page.route('**/api/ask', (r) => r.fulfill({ json: { ...kaaba, answer_lang: lang } }))
@@ -259,7 +253,6 @@ test.describe('«اسأل»', () => {
 })
 
 test.describe('a hadith (the answer to a question on the pillars)', () => {
-  test.beforeEach(({ page }) => tipSeen(page))
   test('the hadith in the large face, its grade and takhrij, its source', async ({ page }) => {
     await page.route('**/api/ask', (r) => r.fulfill({ json: { ...arkan, answer_lang: 'ar' } }))
     await page.route('**/api/explain', (r) => r.fulfill({ status: 404, json: { error: 'not_found' } }))
