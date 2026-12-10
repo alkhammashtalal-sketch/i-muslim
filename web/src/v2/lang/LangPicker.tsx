@@ -8,6 +8,7 @@
 // the eight machine-translated ones (CLAUDE.md §4: marked as such), English for the rest, and the ayat and hadiths
 // never machine-translated.
 import { DraftMtNote } from '../../anylang/DraftMtNote'
+import { loadNkoFont } from '../../styles/load-nko'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
 import { Screen } from '../daily/Screen'
@@ -101,6 +102,7 @@ function LangButton({ row, sub, selected, onPick, s, name, subParts }: { row: La
 /** The language picker screen. `content` is the current content language; `onPick` sets it (and the interface). */
 export function LangPicker({ content, onPick }: { content: string; onPick: (code: string) => void }) {
   const { lang } = useI18n()
+  useEffect(() => loadNkoFont(), [])
   const s = LANG_PICKER[lang]
   const rows = useMemo(() => servedRows(lang), [lang])
   const main = useMemo(() => rows.filter((r) => !MEANINGS_ONLY.has(r.code)), [rows])

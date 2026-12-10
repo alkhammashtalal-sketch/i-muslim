@@ -52,25 +52,3 @@
   font-size: 0.78em;
   opacity: 0.8;
 }
-/* The draft machine translation label (DraftMtNote.tsx, 1.4.0): the language's own words and the Arabic, in one line that
- * wraps, centred in its band. */
-.al-draft {
-  margin: 0.4em 0;
-  padding: 0.35em 0.7em;
-  border-radius: 8px;
-  border: 1px solid currentColor;
-  font-size: 0.82em;
-  line-height: 1.6;
-  text-align: center;
-  opacity: 0.85;
-}
-.lp-draft {
-  display: block;
-  margin: 0.15em 0 0;
-  font-size: 0.74em;
-  line-height: 1.5;
-  opacity: 0.8;
-}
-.v2-home > .al-draft {
-  margin: 0.8em 18px;
-}

@@ -8,8 +8,10 @@ export function DraftMtNote({ code, className = 'al-draft', as: Tag = 'p' }: { c
   const parts = draftMtParts(code)
   if (!parts || !code) return null
   const w = worldLang(code)
+  // inline: the label's few rules stay out of the first screen's style sheet (size budget)
+  const style = Tag === 'span' ? { display: 'block', fontSize: '0.8em', lineHeight: 1.5, opacity: 0.85 } : { margin: '0.8em 18px', fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, textAlign: 'center' as const }
   return (
-    <Tag className={className} role="note" data-testid="draft-mt" data-lang={code}>
+    <Tag className={className} style={style} role="note" data-testid="draft-mt" data-lang={code}>
       <span lang={w?.tag ?? langTag(code)} dir={w?.dir ?? langDir(code)}>{parts.own}</span>
       <span className="al-draft-sep" aria-hidden="true"> · </span>
       <span lang="ar" dir="rtl">{parts.ar}</span>

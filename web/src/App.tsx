@@ -32,6 +32,7 @@ import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen
 import { followPhoneTextSize } from './text-size'
 import { LangPicker } from './v2/lang/LangPicker'
 import { activateWorld, applyRoot, worldDigitsOn } from './anylang/overlay'
+import { loadNkoFont } from './styles/load-nko'
 import { loadReadyUi, readyUi } from './anylang/ready-ui'
 import { dropOthers, progressOf } from './anylang/ui-pack'
 import { fetchWorld } from './anylang/pack-client'
@@ -175,6 +176,9 @@ export default function App() {
   // A world language as the interface (add-on 0072-add179 §1; anylang/overlay.ts), made so before this render reads a
   // table: English's tables then read its strings. Null for the 32, as before.
   const world = settings.world ?? null
+  useEffect(() => {
+    if (content === 'nqo' || world === 'nqo') loadNkoFont()
+  }, [content, world])
   const layout = useMemo(() => activateWorld(world), [world])
   // The recitation's lock-screen controls (Media Session), reading the interface language at each change.
   const langRef = useRef(lang)
