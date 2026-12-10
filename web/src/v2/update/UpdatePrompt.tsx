@@ -42,7 +42,8 @@ export function UpdateScreen({ shown, lang, onLater, onUpdate }: { shown: Shown;
   const sky = useDaySky()
   const light = lightOf(sky.state)
   const night = light === 'night'
-  const ink = useInk(false, INK_FRAMES as never)
+  // the words' ink as painted: «لاحقًا»'s tanween is above the canvas's measure by two pixels (U5)
+  const ink = useInk(false, INK_FRAMES as never, true)
   // the dialog itself takes the focus (VoiceOver starts at its title), not the button, so no ring is drawn on it
   const page = useRef<HTMLDivElement | null>(null)
   useEffect(() => page.current?.focus(), [])

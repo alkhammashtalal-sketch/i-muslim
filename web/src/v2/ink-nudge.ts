@@ -112,8 +112,9 @@ export function padMove([bt, br, bb, bl]: Pads, y: number, x: number): Pads {
   return [bt + y + sy, br - x + sx, bb - y + sy, bl + x + sx]
 }
 
-/** What one frame needs, measured with nothing of this module on it. */
-function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, round: (v: number) => number): Plan | null {
+/** What one frame needs, measured with nothing of this module on it (`painted`: the words' ink as painted,
+ *  ink-centre.ts paintedInk). */
+function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, round: (v: number) => number, painted = false): Plan | null {
   const f = frame.getBoundingClientRect()
   if (f.width < 1 || f.height < 1) return null
   let words: Box | null = null
@@ -127,13 +128,13 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
     if (!ownText && kids.length === 1 && getComputedStyle(kids[0]).display !== 'inline') lone = kids[0]
     for (const n of frame.childNodes) {
       if (n.nodeType === Node.TEXT_NODE) {
-        const t = textInk(n as Text, g)
+        const t = textInk(n as Text, g, painted)
         if (t) words = union(words, t)
       } else if (n instanceof SVGSVGElement) {
         const s = svgInk(n)
         if (s) icons.push([n, s])
       } else if (n instanceof HTMLElement) {
-        const b = inkBox(n)
+        const b = inkBox(n, painted)
         if (b) words = union(words, b)
       }
     }
@@ -165,7 +166,7 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
 
 /** Centres every frame matched in the root by its ink, all at once: what this wrote is taken off, all are measured, and
  *  each is written again (one layout to read, one to draw). */
-export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
+export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, painted = false) {
   const g = canvas()
   if (!g) return
   const list: [HTMLElement, InkAxes][] = []
@@ -180,7 +181,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   }
   const step = 1 / (2 * (window.devicePixelRatio || 1))
   const round = (v: number) => Math.round(v / step) * step
-  const plans = list.map(([el, axes]) => planOf(el, axes, g, round))
+  const plans = list.map(([el, axes]) => planOf(el, axes, g, round, painted))
   for (const p of plans) {
     if (!p) continue
     if (p.pad) {
@@ -196,7 +197,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
 
 /** Keeps the root's frames centred: now, when the fonts come, when its words or choices change, and when its size
  *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. */
-export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {
+export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, painted = false): () => void {
   let raf = 0
   let timer = 0
   let last = -Infinity
@@ -204,7 +205,7 @@ export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = 
   const run = () => {
     raf = 0
     last = performance.now()
-    if (alive && root.isConnected) nudgeAll(root, frames)
+    if (alive && root.isConnected) nudgeAll(root, frames, painted)
   }
   const soon = () => {
     if (!alive || raf || timer) return

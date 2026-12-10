@@ -50,8 +50,62 @@ export function linesOf(node: Text): { rect: DOMRect; words: string }[] {
   return rects.map((rect, k) => ({ rect, words: words[k] }))
 }
 
-/** The ink of one text node: per line, the line's rect with its words' own ascent and descent. */
-export function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
+let paint: CanvasRenderingContext2D | null | undefined
+/** Oversampling of the painted measure: a quarter of a CSS pixel. */
+const PAINT_K = 4
+
+/** The words' ink as the engine paints them: drawn on a canvas of their own (the same shaping as the page's, so an
+ *  Arabic mark sits where the font's anchors put it) and its rows read, at a quarter pixel. WebKit's measureText gives
+ *  the glyphs' boxes before the marks are positioned, so a tanween over an alef («لاحقًا») is short there by about two
+ *  pixels (build 44, DECISIONS-PENDING U5); the paint has it. Null where the canvas cannot be read. Opt-in
+ *  (`painted` below), as it reads pixels: for the few frames of a screen that asks for it. */
+export function paintedInk(words: string, font: string, fa: number, fd: number): { ascent: number; descent: number } | null {
+  if (paint === undefined) paint = document.createElement('canvas').getContext('2d', { willReadFrequently: true })
+  const p = paint
+  if (!p) return null
+  p.setTransform(1, 0, 0, 1, 0, 0)
+  p.font = font
+  p.direction = 'ltr'
+  p.textAlign = 'left'
+  p.textBaseline = 'alphabetic'
+  const m = p.measureText(words)
+  // room for marks well beyond the font's own box, above and below
+  const pad = Math.ceil(fa + fd)
+  const w = Math.ceil((m.actualBoundingBoxLeft + m.actualBoundingBoxRight + 2 * pad) * PAINT_K)
+  const base = 2 * pad
+  const h = Math.ceil((base + fd + pad) * PAINT_K)
+  if (!(w > 0) || !(h > 0) || w * h > 16_000_000) return null
+  p.canvas.width = w
+  p.canvas.height = h
+  p.setTransform(PAINT_K, 0, 0, PAINT_K, 0, 0)
+  p.font = font
+  p.direction = 'ltr'
+  p.textAlign = 'left'
+  p.textBaseline = 'alphabetic'
+  p.fillStyle = '#000'
+  p.fillText(words, pad + m.actualBoundingBoxLeft, base)
+  let data: Uint8ClampedArray
+  try {
+    data = p.getImageData(0, 0, w, h).data
+  } catch {
+    return null
+  }
+  // a row is ink where any of its pixels is a quarter covered or more
+  const row = (y: number) => {
+    for (let i = y * w * 4 + 3, end = (y + 1) * w * 4; i < end; i += 4) if (data[i] >= 64) return true
+    return false
+  }
+  let top = 0
+  while (top < h && !row(top)) top++
+  if (top >= h) return null
+  let bottom = h - 1
+  while (bottom > top && !row(bottom)) bottom--
+  return { ascent: base - top / PAINT_K, descent: (bottom + 1) / PAINT_K - base }
+}
+
+/** The ink of one text node: per line, the line's rect with its words' own ascent and descent (`painted`: as painted,
+ *  paintedInk, where the canvas can be read). */
+export function textInk(node: Text, g: CanvasRenderingContext2D, painted = false): Box | null {
   const el = node.parentElement
   if (!el || !node.textContent?.trim() || !shown(el)) return null
   const cs = getComputedStyle(el)
@@ -71,9 +125,10 @@ export function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
     // the baseline: the rect is the content area (ascent over descent, as the font's own ratio)
     const base = r.top + (r.height * fa) / (fa + fd)
     const one = lines.length === 1
+    const ink = (painted && paintedInk(w, g.font, fa, fd)) || { ascent: m.actualBoundingBoxAscent, descent: m.actualBoundingBoxDescent }
     box = union(box, {
-      top: base - m.actualBoundingBoxAscent,
-      bottom: base + m.actualBoundingBoxDescent,
+      top: base - ink.ascent,
+      bottom: base + ink.descent,
       // on one line the letters' own sides; on more, the lines' rects (the side bearings are under half a pixel)
       left: one ? r.left - m.actualBoundingBoxLeft : r.left,
       right: one ? r.left + m.actualBoundingBoxRight : r.right,
@@ -113,13 +168,13 @@ export function svgInk(svg: SVGSVGElement): Box | null {
 }
 
 /** The ink of everything shown in the frame: its texts and its icons. */
-export function inkBox(frame: HTMLElement): Box | null {
+export function inkBox(frame: HTMLElement, painted = false): Box | null {
   const g = canvas()
   if (!g) return null
   let box: Box | null = null
   const walk = document.createTreeWalker(frame, NodeFilter.SHOW_TEXT)
   for (let n = walk.nextNode(); n; n = walk.nextNode()) {
-    const t = textInk(n as Text, g)
+    const t = textInk(n as Text, g, painted)
     if (t) box = union(box, t)
   }
   for (const svg of frame.querySelectorAll('svg')) {

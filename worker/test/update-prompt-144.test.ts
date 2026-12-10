@@ -276,3 +276,23 @@ describe('the screen’s words in the 32 languages (CLAUDE.md §4), and its plac
     expect(pkg).not.toContain('capacitor-app-update')
   })
 })
+
+describe('U5: the buttons centred by their painted ink (CLAUDE.md §8, DECISIONS-PENDING U5)', () => {
+  // WebKit's measureText left «لاحقًا»'s tanween out (2.25 px high after the nudge, over the 1.5 px rule); the update
+  // screen reads its words' ink from their paint (ink-centre.ts paintedInk). Measured in WebKit and in the simulator:
+  // relay/w1/0072-review-queue/update-prompt/app-shots/ink.txt and sim-shots/ink.txt.
+  it('the update screen asks for the painted ink; the other screens keep the canvas measure by default', () => {
+    expect(read('web/src/v2/update/UpdatePrompt.tsx')).toContain('const ink = useInk(false, INK_FRAMES as never, true)')
+    const centre = read('web/src/v2/ink-centre.ts')
+    expect(centre).toContain('export function paintedInk(words: string, font: string, fa: number, fd: number)')
+    expect(centre).toContain('export function textInk(node: Text, g: CanvasRenderingContext2D, painted = false)')
+    expect(centre).toContain("getContext('2d', { willReadFrequently: true })")
+    expect(read('web/src/v2/ink-nudge.ts')).toContain('export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, painted = false)')
+    expect(read('web/src/v2/use-ink.ts')).toContain('painted = false): (el: HTMLElement | null) => void')
+    // the settings, «أهدافي» and the home's capsule: unchanged calls
+    expect(read('web/src/components/Sheets.tsx')).toContain('const ink = useInk(true)')
+    expect(read('web/src/v2/daily/Goals.tsx')).toContain('const ink = useInk(true)')
+    expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('const ink = useInk(false, ASK_INK)')
+  })
+})
+
