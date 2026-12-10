@@ -497,14 +497,18 @@ describe('point 8: the Apple Watch schedules nothing of its own', () => {
 })
 
 describe('the Xcode project and the build', () => {
-  it('both new files in the app’s sources, the plugin registered, build 42 of 1.3.4', () => {
+  it('both new files in the app’s sources, the plugin registered, one build of 1.3.4 from 42 on', () => {
     const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
     for (const f of ['AlertPlanCore.swift', 'AlertPlan.swift']) {
       expect(pbx).toContain(`/* ${f} in Sources */ = {isa = PBXBuildFile;`)
       expect(pbx.match(new RegExp(`/\\* ${f.replace('.', '\\.')} in Sources \\*/,`, 'g'))).toHaveLength(1)
     }
     expect(read(`${APP}/AppViewController.swift`)).toContain('bridge?.registerPluginInstance(AlertPlanPlugin())')
-    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill('CURRENT_PROJECT_VERSION = 42;'))
+    // the build number read from the project itself, so the test does not go stale with each build (build 44, U7): one
+    // number in the four targets' eight configurations, and no older than 42, the build that brought these files
+    const build = Number(/CURRENT_PROJECT_VERSION = (\d+);/.exec(pbx)?.[1])
+    expect(build).toBeGreaterThanOrEqual(42)
+    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill(`CURRENT_PROJECT_VERSION = ${build};`))
     expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.4;'))
   })
 })
