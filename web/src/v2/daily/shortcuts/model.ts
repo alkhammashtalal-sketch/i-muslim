@@ -8,6 +8,9 @@
 // places, for the review and the tests (?shortcuts=off: the «يومك» grid of eight).
 import { deviceStorage } from '../../../storage/device'
 
+const pick = <T extends string>(v: string | null | undefined, allowed: readonly T[]): T | undefined =>
+  allowed.includes(v as T) ? (v as T) : undefined
+
 /** Talal's default order (add-on 0072-add254 §1, 26 November 11:55), in reading order (right to left in Arabic and
  *  Urdu, left to right otherwise; the DOM order is the same in every language): «هو الله», «علّمني الصلاة», «الوضوء»,
  *  «الأذكار», «القبلة», «المسبحة», «القرآن», «أهدافي», «المواقيت», «التقويم», «المساجد», «اسأل». It was prayerLesson,
@@ -32,9 +35,34 @@ export const DEFAULT_ORDER = [
   'mosques',
   'ask',
 ] as const
+export type ShortcutId = (typeof DEFAULT_ORDER)[number]
+
+/** «أهدافي» in the first row (Ramadan 1.4.0, relay/w1/topics/goals.md (د), r140 spec §6; Talal's question 1 pending):
+ *  'fourth' (proposal (أ): «هو الله», «علّمني الصلاة», «الوضوء», «أهدافي», then «الأذكار» first behind «كل الاختصارات»),
+ *  'first' (alternative (ب)), or 'off' (the order above, as in build 43). The first row is inside the locked first
+ *  screen (web/e2e/v2-0072-first-screen-lock.spec.ts): 'off' until Talal approves and the lock's approval line is
+ *  written; the address's ?goalsRow=fourth|first shows the others for the boards and the simulator's shots. */
+export type GoalsRow = 'off' | 'fourth' | 'first'
+export const GOALS_ROW: GoalsRow = 'off'
+/** The tiles of the compact grid's first row (yourday.css .is-first-row: four, three under 360 px). */
+export const FIRST_ROW = 4
+
+/** The default order with «أهدافي» placed by `row`. */
+export function orderFor(row: GoalsRow): ShortcutId[] {
+  const rest = DEFAULT_ORDER.filter((id) => id !== 'goals')
+  if (row === 'first') return ['goals', ...rest]
+  if (row === 'fourth') return [...rest.slice(0, FIRST_ROW - 1), 'goals', ...rest.slice(FIRST_ROW - 1)]
+  return [...DEFAULT_ORDER]
+}
+
+/** The choice in force: the address's ?goalsRow=, else GOALS_ROW. */
+export function goalsRow(search: string = typeof location === 'undefined' ? '' : location.search): GoalsRow {
+  const q = new URLSearchParams(search).get('goalsRow')
+  return pick(q, ['off', 'fourth', 'first'] as const) ?? GOALS_ROW
+}
+
 /** Every button, in the default order. */
-export const SHORTCUT_IDS = DEFAULT_ORDER
-export type ShortcutId = (typeof SHORTCUT_IDS)[number]
+export const SHORTCUT_IDS: readonly ShortcutId[] = orderFor(goalsRow())
 
 /** Each button's route. «ask» has none: it brings the question box on the home page into view and focuses it. */
 export const SHORTCUT_PATHS: Record<ShortcutId, string | null> = {
@@ -131,8 +159,6 @@ export function allahPlacement(
 export type ShortcutStyle = 'off' | 'emoji' | 'line'
 export type ShortcutPlace = 'times' | 'cards' | 'date'
 
-const pick = <T extends string>(v: string | null | undefined, allowed: readonly T[]): T | undefined =>
-  allowed.includes(v as T) ? (v as T) : undefined
 
 /** Talal's look (add-on 0072-add15 §1). */
 export const SHORTCUTS_LOOK: Exclude<ShortcutStyle, 'off'> = 'emoji'
@@ -188,13 +214,32 @@ export function moveItem<T>(order: readonly T[], from: number, to: number): T[] 
 export const isDefaultOrder = (order: readonly ShortcutId[], all: readonly ShortcutId[] = SHORTCUT_IDS) => order.join() === all.join()
 
 export const ORDER_KEY = 'muslim.shortcuts.order.v1'
+/** Set once «أهدافي» was moved into a rearranged first row (never moved twice: the reader's later order stands). */
+export const GOALS_MOVED_KEY = 'muslim.shortcuts.goalsRow.v1'
+
+/** A rearranged order with «أهدافي» in the first row: left as it is when it already is there; else moved to the place
+ *  `row` names (fourth, or first). */
+export function goalsIntoFirstRow(order: readonly ShortcutId[], row: GoalsRow): ShortcutId[] {
+  const i = order.indexOf('goals')
+  if (row === 'off' || i < 0 || i < FIRST_ROW) return order as ShortcutId[]
+  return moveItem(order, i, row === 'first' ? 0 : Math.min(FIRST_ROW - 1, order.length - 1))
+}
 
 /** The order kept on this device, over the buttons this build has (`all`; a lesson not yet merged has none). Browser
  *  storage may be missing or refuse: the default order then. */
-export function loadOrder(all: readonly ShortcutId[] = SHORTCUT_IDS): ShortcutId[] {
+export function loadOrder(all: readonly ShortcutId[] = SHORTCUT_IDS, row: GoalsRow = goalsRow()): ShortcutId[] {
   try {
     const raw = deviceStorage.getItem(ORDER_KEY)
-    return normalizeOrder(raw ? JSON.parse(raw) : null, all)
+    const order = normalizeOrder(raw ? JSON.parse(raw) : null, all)
+    // A reader who rearranged: never reordered, but for one move of «أهدافي» into the first row, once (as the qudsi
+    // card's, yourday/model.ts), and only while the choice is on.
+    if (raw && row !== 'off' && !deviceStorage.getItem(GOALS_MOVED_KEY)) {
+      deviceStorage.setItem(GOALS_MOVED_KEY, '1')
+      const moved = goalsIntoFirstRow(order, row)
+      if (moved !== order) saveOrder(moved, all)
+      return moved
+    }
+    return order
   } catch {
     return normalizeOrder(null, all)
   }
