@@ -86,9 +86,7 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
       // never wait.
       await expect(page.getByTestId('cards-save')).toBeEnabled()
       if (n > 20 && shape !== 'story' && shape !== 'snap') await expect(page.getByTestId('cards-posts')).toBeVisible()
-      // the fan draws only the cards near its middle (add-on 0072-add169 §١, add-on 0072-add253 §1.2): the front card and
-      // three each side, 7 of a longer set; the set's own count is data-count
-      await expect(strip.locator('img')).toHaveCount(Math.min(n, 7))
+      await expect(strip.locator('img')).toHaveCount(n)
       // Drawn at the base size, except where a card one text has alone (an ayah, one sentence or clause) needs it smaller:
       // never squeezed to fit more; and the other cards of its section at that one size (add-on 0072-add115 §2). On the
       // gold leaf a section may be drawn a step smaller still, so its block has a place clear of the leaf's dark specks.
