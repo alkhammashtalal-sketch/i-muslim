@@ -9,6 +9,7 @@
 # pictures. The debug app and its test APK must be built: ./gradlew :app:assembleDebug :app:assembleDebugAndroidTest
 # (the app module only: the plugins module's own androidTest has duplicate Kotlin classes).
 set -euo pipefail
+V=/Users/talal/i-muslim/scripts/heavy/valves.sh; [ -x "$V" ] && { bash "$V" || exit 3; }  # disk, swap and heat valves (Talal 10 Dec)
 HERE="$(cd "$(dirname "$0")" && pwd)"
 SAMPLES="${1:?android-widget-render.sh <samples dir> <out dir>}"
 OUT="${2:?android-widget-render.sh <samples dir> <out dir>}"
