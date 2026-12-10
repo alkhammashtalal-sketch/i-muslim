@@ -293,7 +293,11 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const WATCH = `${APP_ID}.watchkitapp`
     expect(pbx.match(/PRODUCT_BUNDLE_IDENTIFIER = [^;]+;/g)).toEqual([APP_ID, APP_ID, WIDGETS, WIDGETS, WATCH, WATCH, `${WATCH}.widgets`, `${WATCH}.widgets`].map((id) => `PRODUCT_BUNDLE_IDENTIFIER = ${id};`))
     expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.4;'))
-    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill('CURRENT_PROJECT_VERSION = 42;')) // 1.3.4 (42): the adhan's absolute times, one serial planner, the local alert log (relay/w1/topics/adhan.md (د), Talal 7 Dec). 1.3.4 (41): Talal's notes on build 40 (add-on 0072-add286: the glass bar, «اسأل», the strip, «أهدافي» in sight), the rescued 1.3.2 work (add-on 0072-add287) and the adhkar's virtues and times (add-on 0072-add279)
+    // The build number read from the project itself, so this test does not go stale with each build (build 44, U7): one
+    // number in the eight configurations, and no older than 42.
+    const build = Number(/CURRENT_PROJECT_VERSION = (\d+);/.exec(pbx)?.[1])
+    expect(build).toBeGreaterThanOrEqual(42)
+    expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill(`CURRENT_PROJECT_VERSION = ${build};`)) // 1.3.4 (43): the build number in the four targets (b1a9715b4). 1.3.4 (42): the adhan's absolute times, one serial planner, the local alert log (relay/w1/topics/adhan.md (د), Talal 7 Dec). 1.3.4 (41): Talal's notes on build 40 (add-on 0072-add286: the glass bar, «اسأل», the strip, «أهدافي» in sight), the rescued 1.3.2 work (add-on 0072-add287) and the adhkar's virtues and times (add-on 0072-add279)
     // The ten languages' permission texts (0048-add2 §6), so iOS offers the app's language and the App Store lists them.
     // …and the later built languages by their Apple tags (add-on 0072-add158 §1.8: their native strings)
     // …and ko, ak, ff, lg, ln, om, rn for the widget extension's String Catalog alone (MuslimWidgets/Localizable.xcstrings,
