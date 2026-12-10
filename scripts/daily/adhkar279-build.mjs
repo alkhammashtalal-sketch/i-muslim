@@ -456,8 +456,12 @@ export async function build() {
     reviewedBy: 'coordinator + review-1 + review-2',
     reviewedAt: '2026-12-05',
     reviews: ['relay/w1/0072-review-queue/adhkar279/review-1.md', 'relay/w1/0072-review-queue/adhkar279/review-2.md'],
-    // batch 3 (`batch: 3` entries, and «فضله» under the categories' hadiths): the coordinator's to flip after its review
-    batch3Status: 'proposed',
+    // batch 3 (`batch: 3` entries, and «فضله» under the categories' hadiths): the coordinator's flip of 10 Dec 2026, after
+    // the independent reviews of 3a and 3b and the 3b fix verification («flip 3a+3b to reviewed»)
+    batch3Status: 'reviewed',
+    batch3ReviewedBy: 'coordinator + adhkar3a-review',
+    batch3ReviewedAt: '2026-12-10',
+    batch3Reviews: ['relay/w1/0072-review-queue/r140/adhkar-batch3a-review.md', 'relay/w1/0072-review-queue/r140/adhkar-batch3b-review.md'],
     general,
     virtues,
   }

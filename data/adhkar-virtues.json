@@ -7,7 +7,13 @@
   "relay/w1/0072-review-queue/adhkar279/review-1.md",
   "relay/w1/0072-review-queue/adhkar279/review-2.md"
  ],
- "batch3Status": "proposed",
+ "batch3Status": "reviewed",
+ "batch3ReviewedBy": "coordinator + adhkar3a-review",
+ "batch3ReviewedAt": "2026-12-10",
+ "batch3Reviews": [
+  "relay/w1/0072-review-queue/r140/adhkar-batch3a-review.md",
+  "relay/w1/0072-review-queue/r140/adhkar-batch3b-review.md"
+ ],
  "general": {
   "id": "4177",
   "words": [

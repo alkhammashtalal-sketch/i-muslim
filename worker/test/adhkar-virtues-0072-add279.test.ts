@@ -193,7 +193,8 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     expect(strip(b3b.find((v) => v.id === '6270')!.words!.join(' … '))).toBe('من عاد مريضا، لم يحضر أجله … إلا عافاه الله من ذلك المرض')
   })
   it('batch 3 hidden until the coordinator writes «reviewed» in batch3Status (after its own review), or in a test\'s preview; batches 1–2 untouched', async () => {
-    expect(['proposed', 'reviewed']).toContain(virtues.batch3Status)
+    // the coordinator's flip of 10 Dec 2026, after the 3a and 3b reviews and the 3b fix verification
+    expect(virtues.batch3Status).toBe('reviewed')
     const g = globalThis as { __adhkar279Preview?: boolean }
     const { batch3Shown, virtueOf } = await import('../../web/src/v2/daily/adhkar/Virtue')
     const reviewed = virtues.batch3Status === 'reviewed'
