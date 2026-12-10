@@ -12,7 +12,7 @@ test.skip(({ isMobile }) => !isMobile, '390 px only')
 const SHOTS = process.env.SHOTS ?? ''
 const NINE = ['aa', 'dag', 'kbd', 'nqo', 'yao', 'mos', 'luy', 'ilp', 'mdh']
 const DIR: Record<string, 'rtl' | 'ltr'> = { nqo: 'rtl' }
-const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
 
 for (const code of NINE) {
   test(`${code}: home, settings and the picker at 390`, async ({ page }) => {
@@ -39,6 +39,11 @@ for (const code of NINE) {
       await expect(page.getByTestId('draft-mt').first()).toContainText('ترجمة آلية — تحتاج مراجعة')
     }
     await shot('home')
+    // the label sits under the sky on the home page: a second shot with it scrolled into view
+    if (draft) {
+      await page.getByTestId('draft-mt').first().scrollIntoViewIfNeeded()
+      await shot('home-label')
+    }
     await openSettings(page)
     if (draft) await expect(page.getByRole('dialog').getByTestId('draft-mt')).toBeVisible()
     await shot('settings')
