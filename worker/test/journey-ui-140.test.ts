@@ -18,15 +18,20 @@ vi.mock('../../web/src/native/permission-journey-device', async (orig) => ({
   thisDevice: () => ({ os: 'ios', iosMajor: 26, appleCriticalEntitlement: false }),
   featuresNow: () => ({ alerts: true, adhanAlways: true, fajrAlarm: false }),
 }))
-const { default: Journey } = await import('../../web/src/v2/journey/Journey')
+const { default: Journey, JourneyPage } = await import('../../web/src/v2/journey/Journey')
 const { JOURNEY_TEXT } = await import('../../web/src/native/journey-strings')
 const { DEFAULTS_LIVE } = await import('../../web/src/native/first-run-defaults')
 
-const draw = (lang: string) => renderToStaticMarkup(h(Journey, { lang, onDone: () => undefined }))
+const IOS26 = { os: 'ios' as const, iosMajor: 26, appleCriticalEntitlement: false }
+const draw = (lang: string) => renderToStaticMarkup(h(JourneyPage, { lang, onDone: () => undefined, device: IOS26 }))
 
 describe('the journey\'s screen (behind DEFAULTS_LIVE)', () => {
-  it('the flag is off as committed', () => {
+  it('the flag is off as committed; the screen waits for the phone (AlarmKit asked natively: iOS 26\'s web view says «OS 18_6»)', () => {
     expect(DEFAULTS_LIVE).toBe(false)
+    expect(renderToStaticMarkup(h(Journey, { lang: 'ar', onDone: () => undefined }))).toBe('')
+    const d = src('web/src/native/permission-journey-device.ts')
+    expect(d).toContain('alarmKit = (await AdhanAlarm.available()).supported === true')
+    expect(d).toContain('const major = alarmKit ? 26 : ios ? Math.min(Number(ios[1]), 25) : undefined')
   })
 
   it('a fresh install, Arabic: right to left, what is on with checks, «منبّه الفجر: مفعّل» with its switch on, one line per permission, the two buttons', () => {

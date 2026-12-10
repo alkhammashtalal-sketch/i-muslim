@@ -25,14 +25,34 @@ export const saveLedger = (l: JourneyLedger) => {
   } catch {}
 }
 
-/** This phone, as the steps need it. */
+/** AlarmKit on this iPhone (AdhanAlarm.available), once asked: the web view's user agent cannot tell, since iOS 26
+ *  reports «OS 18_6» there (seen on the iOS 26.3 simulator, defaults140). */
+let alarmKit: boolean | null = null
+
+/** This phone, as the steps need it (call probeDevice first on iOS, for AlarmKit). */
 export function thisDevice(): Device {
   const ua = typeof navigator === 'undefined' ? '' : navigator.userAgent
   const ios = /OS (\d+)_/.exec(ua)
   const api = /Android (\d+)/.exec(ua)
   // Android's version to its API level for the two that matter: 12 → 31, 13 → 33
   const androidApi = api ? (Number(api[1]) >= 13 ? 33 : Number(api[1]) === 12 ? 31 : 30) : undefined
-  return platform() === 'android' ? { os: 'android', androidApi } : { os: 'ios', iosMajor: ios ? Number(ios[1]) : undefined, appleCriticalEntitlement: false }
+  if (platform() === 'android') return { os: 'android', androidApi }
+  // iOS: 26 exactly when AlarmKit answers, else below it (the user agent's frozen 18 says nothing more)
+  const major = alarmKit ? 26 : ios ? Math.min(Number(ios[1]), 25) : undefined
+  return { os: 'ios', iosMajor: major, appleCriticalEntitlement: false }
+}
+
+/** Asks the native side once whether AlarmKit is here, then gives this phone. */
+export async function probeDevice(): Promise<Device> {
+  if (platform() === 'ios' && alarmKit === null) {
+    try {
+      const { AdhanAlarm } = await import('./adhan-alarm-ios')
+      alarmKit = (await AdhanAlarm.available()).supported === true
+    } catch {
+      alarmKit = false
+    }
+  }
+  return thisDevice()
 }
 
 /** The journey is to show after «ابدأ» (the app, the flag on, not yet ended on this device). */
@@ -162,6 +182,7 @@ function settle(choice: JourneyChoice): 'fresh' | 'upgrade' {
 
 /** «موافق، ابدأ»: each permission in turn (`onStep` for «٢ من ٣»), then the plan made again. */
 export async function startJourney(lang: string, choice: JourneyChoice, onStep?: (n: number, total: number) => void): Promise<Awaited<ReturnType<typeof runJourney>>> {
+  await probeDevice()
   const fajr = choice.fajr && fajrOffered()
   const kind = settle(choice)
   const steps = stepsFor(thisDevice(), { ...featuresNow(), fajrAlarm: fajr })
@@ -180,6 +201,7 @@ export async function startJourney(lang: string, choice: JourneyChoice, onStep?:
  *  accepted by the notice); what needs a permission waits for it, and the gentle card offers it later. The Fajr alarm
  *  is set only if AlarmKit is already allowed (no prompt here). */
 export async function laterJourney(lang: string, choice: JourneyChoice): Promise<void> {
+  await probeDevice()
   const fajr = choice.fajr && fajrOffered()
   const kind = settle(choice)
   saveLedger(skipJourney(loadLedger(), kind))
@@ -199,6 +221,7 @@ export function neededNow(): Perm[] {
 /** The one gentle card to show at this open, if any (asks nothing), with what its button does. */
 export async function cardNow(now = new Date()): Promise<{ perm: Perm; action: 'ask' | 'settings' } | null> {
   if (!DEFAULTS_LIVE || platform() === 'web') return null
+  await probeDevice()
   const needed = neededNow()
   const states: Partial<Record<Perm, PermState>> = {}
   for (const p of needed) {

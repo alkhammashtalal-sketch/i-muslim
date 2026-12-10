@@ -10,8 +10,12 @@
   overflow-x: clip;
   background: var(--bg);
   color: var(--text);
-  padding: calc(env(safe-area-inset-top, 0px) + 10px) 18px calc(env(safe-area-inset-bottom, 0px) + 24px);
   -webkit-overflow-scrolling: touch;
+}
+/* the padding inside, so the time's light (its first child, sticky) spans the whole screen */
+.jr-in {
+  position: relative;
+  padding: calc(env(safe-area-inset-top, 0px) + 10px) 18px calc(env(safe-area-inset-bottom, 0px) + 24px);
 }
 .jr[data-light='night'] {
   background: #0f1f45 url('/art/sky-lapis.png') center / cover no-repeat;
@@ -172,9 +176,10 @@
   gap: 10px;
   margin-top: 16px;
 }
-.jr-ghost {
+.jr .btn.jr-ghost {
   border: 0;
   background: transparent;
+  box-shadow: none;
   color: var(--primary);
   font-weight: 600;
 }
