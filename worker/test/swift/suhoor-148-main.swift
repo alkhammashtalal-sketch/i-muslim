@@ -1,0 +1,194 @@
+import Foundation
+
+// The suhoor's rules on the iPhone (web/ios/App/App/SuhoorPlanCore.swift) on a fake clock and a fake AlarmKit:
+// compiled with it by worker/test/suhoor-148-ios.test.ts and run with one scenario's name; prints JSON.
+
+let DAY = 86_400_000.0
+let MIN = 60_000.0
+// 1 Ramadan 1448 = 2027-02-08; Riyadh's Fajr ≈ 05:15 (+03:00) = 02:15Z; the alarm 45 minutes before.
+let base = 1_802_052_900_000.0 // 2027-02-08T02:15:00Z
+func dayKey(_ k: Int) -> String {
+    let f = DateFormatter()
+    f.locale = Locale(identifier: "en_US_POSIX")
+    f.timeZone = TimeZone(identifier: "Asia/Riyadh")
+    f.dateFormat = "yyyy-MM-dd"
+    return f.string(from: Date(timeIntervalSince1970: (base + Double(k) * DAY) / 1000))
+}
+func slots(_ n: Int, minutes: Double = 45) -> [SuhoorPlanCore.Slot] {
+    (0..<n).map { k in
+        let fajr = base + Double(k) * DAY + Double(k % 3) * 30_000 // the time moves a little day to day
+        return SuhoorPlanCore.Slot(day: dayKey(k), at: fajr - minutes * MIN, fajr: fajr, sub: "أذان الفجر")
+    }
+}
+func saved(_ on: Bool = true, n: Int = 29, sound: String = "default", title: String = "السحور") -> SuhoorPlanCore.Saved {
+    SuhoorPlanCore.Saved(on: on, sound: sound, title: title, stop: "إيقاف", snooze: "غفوة", channel: "منبّه السحور", slots: slots(n))
+}
+
+/// A fake AlarmKit: id → (time, alerting).
+final class FakeKit {
+    var alarms: [UUID: (at: Double, alerting: Bool)] = [:]
+    var signature: String?
+    var limit = Int.max
+    var rung: [(id: UUID, at: Double, t: Double)] = []
+
+    /// SuhoorAlarmScheduler.renewNow with this fake in AlarmKit's place.
+    @discardableResult
+    func renew(_ s: SuhoorPlanCore.Saved?, now: Double, prayersFull: Bool = false) -> (scheduled: Int, limit: Bool) {
+        let allowed = !prayersFull
+        let wanted = allowed ? SuhoorPlanCore.wanted(s, now: now) : []
+        let sig = s.map(SuhoorPlanCore.signature) ?? ""
+        let existing = alarms.filter { SuhoorPlanCore.isOurs($0.key) }.map { SuhoorPlanCore.Existing(id: $0.key, at: $0.value.at, alerting: $0.value.alerting) }
+        let diff = SuhoorPlanCore.reconcile(existing: existing, wanted: wanted, sameWords: signature == sig, on: allowed && (s?.on ?? false), now: now)
+        for id in diff.cancel { alarms[id] = nil }
+        var hitLimit = prayersFull
+        for slot in diff.add {
+            if alarms.count >= limit { hitLimit = true; break }
+            alarms[SuhoorPlanCore.alarmID(day: slot.day)!] = (slot.at, false)
+        }
+        if s?.on == true { signature = sig }
+        return (alarms.filter { SuhoorPlanCore.isOurs($0.key) }.count, hitLimit)
+    }
+
+    /// The clock moved to `t`: every alarm due rings (alerting), once.
+    func tick(_ t: Double) {
+        for (id, a) in alarms where !a.alerting && a.at <= t {
+            alarms[id] = (a.at, true)
+            rung.append((id, a.at, t))
+        }
+    }
+
+    func stop(_ id: UUID) { alarms[id] = nil }
+
+    /// SuhoorAlarmScheduler.snooze.
+    func snooze(day: String, fajr: Double, now: Double) -> Double? {
+        let main = SuhoorPlanCore.alarmID(day: day)!, later = SuhoorPlanCore.alarmID(day: day, snooze: true)!
+        alarms[main] = nil
+        alarms[later] = nil
+        guard let at = SuhoorPlanCore.snoozeAt(now: now, fajr: fajr) else { return nil }
+        alarms[later] = (at, false)
+        return at
+    }
+}
+
+func out(_ o: Any) {
+    let d = try! JSONSerialization.data(withJSONObject: o, options: [.sortedKeys])
+    print(String(data: d, encoding: .utf8)!)
+}
+
+switch CommandLine.arguments.dropFirst().first ?? "" {
+case "ids":
+    let id = SuhoorPlanCore.alarmID(day: "2027-02-08")!
+    let sn = SuhoorPlanCore.alarmID(day: "2027-02-08", snooze: true)!
+    let fajrAlarm = UUID(uuidString: "4D55534C-494D-4641-8A52-202702080000")!
+    let adhan = UUID(uuidString: "4D55534C-494D-4144-8A52-202702080001")!
+    out(["id": id.uuidString, "snooze": sn.uuidString, "ours": SuhoorPlanCore.isOurs(id), "snoozeIsSnooze": SuhoorPlanCore.isSnooze(sn),
+         "mainIsSnooze": SuhoorPlanCore.isSnooze(id), "fajrOurs": SuhoorPlanCore.isOurs(fajrAlarm), "adhanOurs": SuhoorPlanCore.isOurs(adhan)])
+
+case "wanted":
+    let s = saved()
+    var rows: [[String: Any]] = []
+    for h in stride(from: -48.0, through: 30 * 24, by: 7) {
+        let now = base + h * 3_600_000
+        let w = SuhoorPlanCore.wanted(s, now: now)
+        rows.append(["n": w.count, "allAhead": w.allSatisfy { $0.at > now + SuhoorPlanCore.leadMs }, "sorted": w.map(\.at) == w.map(\.at).sorted(),
+                     "unique": Set(w.map(\.day)).count == w.count])
+    }
+    out(["rows": rows, "off": SuhoorPlanCore.wanted(saved(false), now: base - DAY).count, "nilSaved": SuhoorPlanCore.wanted(nil, now: base).count])
+
+case "idempotent":
+    let k = FakeKit()
+    let s = saved()
+    let now = base - 2 * DAY
+    k.renew(s, now: now)
+    let first = k.alarms.mapValues(\.at)
+    var changes = 0
+    for i in 1...10 {
+        let before = k.alarms.mapValues(\.at)
+        k.renew(s, now: now + Double(i) * 60_000)
+        if k.alarms.mapValues(\.at) != before { changes += 1 }
+    }
+    // new words: every alarm made again (same days, same times)
+    k.renew(saved(title: "Suhoor"), now: now + 11 * 60_000)
+    out(["count": first.count, "changes": changes, "sameAfterWords": k.alarms.mapValues(\.at) == first])
+
+case "snooze":
+    let fajr = base
+    var chains: [[String: Any]] = []
+    for minutes in [15.0, 30, 45, 60, 90] {
+        var t = fajr - minutes * MIN
+        var times: [Double] = [t]
+        while let n = SuhoorPlanCore.snoozeAt(now: t, fajr: fajr) { times.append(n); t = n }
+        chains.append(["minutes": minutes, "rings": times.count, "last": fajr - times.last!, "firstCanSnooze": SuhoorPlanCore.canSnooze(at: times[0], fajr: fajr)])
+    }
+    out(["chains": chains, "refusedAt": SuhoorPlanCore.snoozeAt(now: fajr - 10.5 * MIN, fajr: fajr) == nil, "edge": SuhoorPlanCore.snoozeAt(now: fajr - 11 * MIN, fajr: fajr) ?? -1])
+
+case "off":
+    let k = FakeKit()
+    let other = UUID(uuidString: "4D55534C-494D-4144-8A52-202702080001")!
+    k.alarms[other] = (base, false)
+    k.renew(saved(), now: base - 2 * DAY)
+    _ = k.snooze(day: dayKey(0), fajr: base, now: base - 40 * MIN)
+    let had = k.alarms.count
+    k.renew(saved(false), now: base - 39 * MIN)
+    out(["had": had, "left": k.alarms.count, "otherKept": k.alarms[other] != nil])
+
+case "ringing":
+    // An open while it rings never cancels it, even past its minute (it is not wanted any more).
+    let k = FakeKit()
+    k.renew(saved(), now: base - DAY)
+    let id = SuhoorPlanCore.alarmID(day: dayKey(0))!
+    k.tick(base - 45 * MIN)
+    k.renew(saved(), now: base - 44 * MIN)
+    out(["kept": k.alarms[id]?.alerting == true])
+
+case "limit":
+    out(["both": "\(SuhoorPlanCore.giveUp(goalsSet: true, suhoorSet: true).map { "\($0)" } ?? "nil")",
+         "suhoorOnly": "\(SuhoorPlanCore.giveUp(goalsSet: false, suhoorSet: true).map { "\($0)" } ?? "nil")",
+         "none": "\(SuhoorPlanCore.giveUp(goalsSet: false, suhoorSet: false).map { "\($0)" } ?? "nil")"])
+
+case "run72":
+    // 72 hours on a fake clock from 2027-02-07 00:00Z (the eve of Ramadan), one-minute steps: opens every
+    // 6 hours, a background refresh at odd hours, the first day snoozed twice then stopped, the others stopped at once
+    // (each stop renews), and AlarmKit's limit met once by the prayers (prayersFull) on the second night.
+    let k = FakeKit()
+    let s = saved()
+    let start = base - DAY - 2.25 * 3_600_000 // 2027-02-07T00:00Z
+    var t = start
+    var problems: [String] = []
+    var snoozes = 0
+    var pendingMax = 0
+    var fullOnce = false
+    k.renew(s, now: t)
+    while t <= start + 72 * 3_600_000 {
+        k.tick(t)
+        for (id, a) in k.alarms where a.alerting {
+            let isSnooze = SuhoorPlanCore.isSnooze(id)
+            let slot = s.slots.first { SuhoorPlanCore.alarmID(day: $0.day) == id || SuhoorPlanCore.alarmID(day: $0.day, snooze: true) == id }!
+            if a.at >= slot.fajr { problems.append("rang at or after Fajr \(slot.day)") }
+            if t - a.at > 60_000 { problems.append("late \(slot.day) by \(t - a.at)") }
+            if slot.day == dayKey(0) && snoozes < 2, let n = k.snooze(day: slot.day, fajr: slot.fajr, now: t) {
+                snoozes += 1
+                if n >= slot.fajr { problems.append("snooze past Fajr") }
+            } else {
+                k.stop(id)
+                _ = isSnooze
+                k.renew(s, now: t)
+            }
+        }
+        let hour = Int((t - start) / 3_600_000)
+        let onHour = (t - start).truncatingRemainder(dividingBy: 3_600_000) == 0
+        if onHour && hour % 6 == 0 { k.renew(s, now: t) }
+        if onHour && hour % 6 == 3 { k.renew(s, now: t) }
+        if onHour && hour == 40 && !fullOnce { fullOnce = true; k.renew(s, now: t, prayersFull: true); k.renew(s, now: t + 60_000) }
+        pendingMax = max(pendingMax, k.alarms.count)
+        t += 60_000
+    }
+    let mains = k.rung.filter { !SuhoorPlanCore.isSnooze($0.id) }
+    let byDay = Dictionary(grouping: mains, by: { $0.id })
+    out(["problems": problems, "mainRings": mains.count, "daysRung": byDay.count, "twice": byDay.values.filter { $0.count > 1 }.count,
+         "snoozeRings": k.rung.filter { SuhoorPlanCore.isSnooze($0.id) }.count, "pendingMax": pendingMax,
+         "beforeRamadan": k.rung.filter { r in !(0..<29).contains { SuhoorPlanCore.alarmID(day: dayKey($0)) == r.id || SuhoorPlanCore.alarmID(day: dayKey($0), snooze: true) == r.id } }.count])
+
+default:
+    print("{}")
+}

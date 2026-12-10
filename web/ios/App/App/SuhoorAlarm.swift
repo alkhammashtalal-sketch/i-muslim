@@ -1,0 +1,265 @@
+import AppIntents
+import Capacitor
+import Foundation
+import SwiftUI
+#if canImport(AlarmKit)
+import AlarmKit
+#endif
+
+// «منبّه السحور» on the iPhone (Ramadan 1.4.0; relay/w1/0072-review-queue/r140/spec.md §2; web/src/native/suhoor.ts,
+// suhoor-device.ts). iOS 26 and later: one AlarmKit alarm a fasting day, before the Fajr adhan by the person's minutes,
+// through the silent switch and Focus, with «غفوة» (ten minutes, never past Fajr) and «إيقاف». The rules are
+// SuhoorPlanCore.swift; this file sets them in AlarmKit, in the prayers' renewal (AdhanAlarmScheduler.renew: the
+// adhan's alarms, then these, then the goals'), on AlertSerial's one line. Before iOS 26, or with AlarmKit refused, the
+// page plans it as a notification in the 64 (goal-budget.ts) and nothing here runs.
+//   - Permission: asked only from the person's tap that turns it on (`enable`), as «منبّه الفجر» (FajrAlarm.swift).
+//   - Never used: AlarmKit is not touched at all (SuhoorPlanCore.untouched).
+//   - The snooze is an alarm of its own (the day's id with 0001), as the goals' (GoalReminders.swift), so no countdown
+//     presentation and no Live Activity is needed.
+
+#if canImport(AlarmKit)
+@available(iOS 26.0, *)
+struct SuhoorAlarmMetadata: AlarmMetadata {}
+
+@available(iOS 26.0, *)
+enum SuhoorAlarmScheduler {
+    struct Result { var scheduled: Int; var limit: Bool }
+
+    static func ours() -> [Alarm] { ((try? AlarmManager.shared.alarms) ?? []).filter { SuhoorPlanCore.isOurs($0.id) } }
+
+    /// A prayer's alarm met AlarmKit's limit and the goals' are gone already: the suhoor's go (they come back once there
+    /// is room); true when any was set.
+    @discardableResult
+    static func cancelAll() -> Bool {
+        if SuhoorPlanCore.untouched() { return false }
+        let mine = ours()
+        for a in mine { try? AlarmManager.shared.cancel(id: a.id) }
+        UserDefaults.standard.removeObject(forKey: SuhoorPlanCore.signatureKey)
+        if !mine.isEmpty { NSLog("[suhoor] alarms cancelled for the prayers' room: %ld", mine.count) }
+        return !mine.isEmpty
+    }
+
+    static func sound(_ s: SuhoorPlanCore.Saved) -> AlertConfiguration.AlertSound {
+        s.sound == "gentle" ? .named(GoalActionsCore.calmSound) : .default
+    }
+
+    static func configuration(_ slot: SuhoorPlanCore.Slot, saved s: SuhoorPlanCore.Saved, at: Double? = nil) -> AlarmManager.AlarmConfiguration<SuhoorAlarmMetadata> {
+        let ringAt = at ?? slot.at
+        let title = LocalizedStringResource(stringLiteral: slot.sub.isEmpty ? s.title : "\(s.title) · \(slot.sub)")
+        let snooze = AlarmButton(text: LocalizedStringResource(stringLiteral: s.snooze), textColor: .white, systemImageName: "zzz")
+        let stop = AlarmButton(text: LocalizedStringResource(stringLiteral: s.stop), textColor: .white, systemImageName: "stop.circle")
+        // «غفوة» only while ten more minutes still ring before Fajr.
+        let withSnooze = SuhoorPlanCore.canSnooze(at: ringAt, fajr: slot.fajr)
+        let alert: AlarmPresentation.Alert
+        if #available(iOS 26.1, *) {
+            alert = withSnooze ? AlarmPresentation.Alert(title: title, secondaryButton: snooze, secondaryButtonBehavior: .custom) : AlarmPresentation.Alert(title: title)
+        } else {
+            alert = withSnooze ? AlarmPresentation.Alert(title: title, stopButton: stop, secondaryButton: snooze, secondaryButtonBehavior: .custom)
+                : AlarmPresentation.Alert(title: title, stopButton: stop)
+        }
+        let attrs = AlarmAttributes<SuhoorAlarmMetadata>(presentation: AlarmPresentation(alert: alert), metadata: SuhoorAlarmMetadata(),
+                                                         tintColor: Color(red: 0.118, green: 0.227, blue: 0.420))
+        let intent = withSnooze ? SuhoorAlarmSnoozeIntent(day: slot.day, fajr: slot.fajr) : nil
+        return .alarm(schedule: .fixed(Date(timeIntervalSince1970: ringAt / 1000)), attributes: attrs,
+                      stopIntent: SuhoorAlarmStoppedIntent(), secondaryIntent: intent, sound: sound(s))
+    }
+
+    /// In AdhanAlarmScheduler.renew, after the adhan's alarms and before the goals'. `prayersFull`: a prayer's alarm
+    /// met the limit even with the goals' and these gone: none is set now.
+    static func renewNow(now: Date, prayersFull: Bool = false) async -> Result {
+        if SuhoorPlanCore.untouched() { return Result(scheduled: 0, limit: false) }
+        let saved = SuhoorPlanCore.load()
+        let allowed = AlarmManager.shared.authorizationState == .authorized && !prayersFull
+        let nowMs = now.timeIntervalSince1970 * 1000
+        let wanted = allowed ? SuhoorPlanCore.wanted(saved, now: nowMs) : []
+        let signature = saved.map(SuhoorPlanCore.signature) ?? ""
+        let same = UserDefaults.standard.string(forKey: SuhoorPlanCore.signatureKey) == signature
+        let existing = ours().map { a -> SuhoorPlanCore.Existing in
+            var fixed: Double?
+            if case .fixed(let d)? = a.schedule { fixed = d.timeIntervalSince1970 * 1000 }
+            return SuhoorPlanCore.Existing(id: a.id, at: fixed, alerting: a.state == .alerting)
+        }
+        let diff = SuhoorPlanCore.reconcile(existing: existing, wanted: wanted, sameWords: same, on: allowed && (saved?.on ?? false), now: nowMs)
+        for id in diff.cancel { try? AlarmManager.shared.cancel(id: id) }
+        var scheduled = existing.count - diff.cancel.count
+        var limit = prayersFull
+        var added: [SuhoorPlanCore.Slot] = []
+        if let s = saved {
+            for slot in diff.add {
+                guard let id = SuhoorPlanCore.alarmID(day: slot.day) else { continue }
+                do {
+                    _ = try await AlarmManager.shared.schedule(id: id, configuration: configuration(slot, saved: s))
+                    scheduled += 1
+                    added.append(slot)
+                } catch AlarmManager.AlarmError.maximumLimitReached {
+                    limit = true
+                    break
+                } catch {
+                    break
+                }
+            }
+        }
+        if (saved?.on ?? false) { UserDefaults.standard.set(signature, forKey: SuhoorPlanCore.signatureKey) } else if diff.cancel.count == existing.count {
+            // Turned off and every alarm gone: back to «never used».
+            UserDefaults.standard.removeObject(forKey: SuhoorPlanCore.signatureKey)
+        }
+        if !added.isEmpty || !diff.cancel.isEmpty {
+            AlertLogStore.edit { log, t in
+                for slot in added {
+                    guard let id = SuhoorPlanCore.alarmID(day: slot.day) else { continue }
+                    AlertPlanCore.planned(&log, id: id.uuidString, kind: "suhoor", day: slot.day, type: "alarm", at: slot.at, audible: true, now: t)
+                }
+                AlertPlanCore.event(&log, "suhoor alarms set=\(added.count) cancelled=\(diff.cancel.count) limit=\(limit)", now: t)
+            }
+        }
+        NSLog("[suhoor] renew on=%@ wanted=%ld set=%ld limit=%@", (saved?.on ?? false) ? "true" : "false", wanted.count, scheduled, limit ? "true" : "false")
+        return Result(scheduled: scheduled, limit: limit)
+    }
+
+    /// «غفوة»: the day's alarm stopped, again in ten minutes under the snooze id, if that still rings before Fajr.
+    static func snooze(day: String, fajr: Double, now: Date = Date()) async {
+        guard let main = SuhoorPlanCore.alarmID(day: day), let later = SuhoorPlanCore.alarmID(day: day, snooze: true) else { return }
+        try? AlarmManager.shared.stop(id: main)
+        try? AlarmManager.shared.stop(id: later)
+        try? AlarmManager.shared.cancel(id: later)
+        let nowMs = now.timeIntervalSince1970 * 1000
+        guard let at = SuhoorPlanCore.snoozeAt(now: nowMs, fajr: fajr), let s = SuhoorPlanCore.load(), s.on else {
+            AlertLogStore.event("suhoor snooze refused (past Fajr) day=\(day)")
+            return
+        }
+        let slot = s.slots.first { $0.day == day } ?? SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: "")
+        do {
+            _ = try await AlarmManager.shared.schedule(id: later, configuration: configuration(slot, saved: s, at: at))
+            AlertLogStore.edit { log, t in
+                AlertPlanCore.planned(&log, id: later.uuidString, kind: "suhoor-snooze", day: day, type: "alarm", at: at, audible: true, now: t)
+            }
+        } catch {
+            NSLog("[suhoor] snooze failed %@", "\(error)")
+        }
+    }
+}
+
+/// «غفوة» on the suhoor's alarm, in the app's process, the app not opened.
+@available(iOS 26.0, *)
+struct SuhoorAlarmSnoozeIntent: LiveActivityIntent {
+    static let title: LocalizedStringResource = "Suhoor alarm snoozed"
+    static let isDiscoverable: Bool = false
+    static let openAppWhenRun: Bool = false
+
+    @Parameter(title: "Day") var day: String
+    @Parameter(title: "Fajr") var fajr: Double
+
+    init() {}
+    init(day: String, fajr: Double) {
+        self.day = day
+        self.fajr = fajr
+    }
+
+    func perform() async throws -> some IntentResult {
+        AlertLogStore.event("suhoor alarm snoozed day=\(day)")
+        await SuhoorAlarmScheduler.snooze(day: day, fajr: fajr)
+        return .result()
+    }
+}
+
+/// The alarm stopped: the days ahead set again, through the prayers' renewal.
+@available(iOS 26.0, *)
+struct SuhoorAlarmStoppedIntent: LiveActivityIntent {
+    static let title: LocalizedStringResource = "Suhoor alarm stopped"
+    static let isDiscoverable: Bool = false
+    static let openAppWhenRun: Bool = false
+
+    init() {}
+
+    func perform() async throws -> some IntentResult {
+        AlertLogStore.event("suhoor alarm stopped (stop intent)")
+        await AdhanAlarmScheduler.renew()
+        return .result()
+    }
+}
+#endif
+
+/// The page's side (web/src/native/suhoor-device.ts, the same name as Android's): what AlarmKit says, the days and words
+/// kept and set (never a prompt), and the person's tap that asks AlarmKit once. Registered in AppViewController.
+@objc(SuhoorAlarmPlugin)
+public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
+    public let identifier = "SuhoorAlarmPlugin"
+    public let jsName = "SuhoorAlarm"
+    public let pluginMethods: [CAPPluginMethod] = [
+        CAPPluginMethod(name: "available", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "configure", returnType: CAPPluginReturnPromise),
+        CAPPluginMethod(name: "enable", returnType: CAPPluginReturnPromise),
+    ]
+
+    static func saved(from call: CAPPluginCall) -> SuhoorPlanCore.Saved {
+        let slots: [SuhoorPlanCore.Slot] = (call.getArray("slots") ?? []).compactMap { v in
+            guard let o = v as? [String: Any], let day = o["day"] as? String, let at = (o["at"] as? NSNumber)?.doubleValue,
+                  let fajr = (o["fajr"] as? NSNumber)?.doubleValue else { return nil }
+            return SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: o["sub"] as? String ?? "")
+        }
+        let old = SuhoorPlanCore.load()
+        func word(_ k: String, _ fallback: String) -> String {
+            let w = call.getString(k) ?? ""
+            return w.isEmpty ? fallback : w
+        }
+        return SuhoorPlanCore.Saved(on: call.getBool("on") ?? false, sound: call.getString("sound") == "gentle" ? "gentle" : "default",
+                                    title: word("title", old?.title ?? "السحور"), stop: word("stop", old?.stop ?? "إيقاف"),
+                                    snooze: word("snooze", old?.snooze ?? "غفوة"), channel: word("channel", old?.channel ?? "منبّه السحور"), slots: slots)
+    }
+
+    @objc func available(_ call: CAPPluginCall) {
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            let auth = AlarmManager.shared.authorizationState
+            call.resolve(["supported": true, "auth": FajrAlarmScheduler.authString(auth),
+                          "scheduled": auth == .authorized && !SuhoorPlanCore.untouched() ? SuhoorAlarmScheduler.ours().count : 0])
+            return
+        }
+        #endif
+        call.resolve(["supported": false, "auth": "notDetermined", "scheduled": 0])
+    }
+
+    /// The page's plan: kept, then the renewal (never a prompt). Off and never used: nothing kept, AlarmKit untouched.
+    @objc func configure(_ call: CAPPluginCall) {
+        let s = Self.saved(from: call)
+        if !s.on && SuhoorPlanCore.untouched() {
+            call.resolve(["scheduled": 0])
+            return
+        }
+        SuhoorPlanCore.save(s)
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            Task {
+                let r = await AdhanAlarmScheduler.renew()
+                MuslimBackground.schedule()
+                call.resolve(["scheduled": r.suhoor?.scheduled ?? 0])
+            }
+            return
+        }
+        #endif
+        call.resolve(["scheduled": 0])
+    }
+
+    /// The person's tap that turns it on: AlarmKit asked once, then as configure.
+    @objc func enable(_ call: CAPPluginCall) {
+        #if canImport(AlarmKit)
+        if #available(iOS 26.0, *) {
+            let s = Self.saved(from: call)
+            Task {
+                var auth = AlarmManager.shared.authorizationState
+                if auth == .notDetermined { auth = await FajrAlarmScheduler.requestAuthorization() }
+                guard auth == .authorized else {
+                    call.resolve(["ok": false, "error": "denied", "scheduled": 0])
+                    return
+                }
+                SuhoorPlanCore.save(s)
+                let r = await AdhanAlarmScheduler.renew()
+                MuslimBackground.schedule()
+                call.resolve(["ok": true, "scheduled": r.suhoor?.scheduled ?? 0])
+            }
+            return
+        }
+        #endif
+        call.resolve(["ok": false, "error": "unsupported", "scheduled": 0])
+    }
+}

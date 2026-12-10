@@ -110,6 +110,8 @@ enum MuslimBackground {
             needed = true
         }
         if FajrAlarmConfig.load().on { needed = true }
+        // «منبّه السحور» (Ramadan 1.4.0): its days ahead kept by the same refresh.
+        if SuhoorPlanCore.load()?.on == true { needed = true }
         // The goals' reminders kept for the days ahead (add-on 0072-add280 §4).
         if !GoalActionsCore.items(.standard).isEmpty || !GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey).isEmpty { needed = true }
         guard needed else { return }

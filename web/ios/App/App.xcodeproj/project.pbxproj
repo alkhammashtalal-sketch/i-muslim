@@ -19,6 +19,8 @@
 		0072B6B70000000000000022 /* PrayerCountdown.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000002 /* PrayerCountdown.swift */; };
 		0072B6B70000000000000023 /* FajrAlarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000003 /* FajrAlarm.swift */; };
 		0072B6B70000000000000024 /* FajrAlarmPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072B6B70000000000000004 /* FajrAlarmPlugin.swift */; };
+		0072D148000000000000F0A1 /* SuhoorPlanCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072D148000000000000F001 /* SuhoorPlanCore.swift */; };
+		0072D148000000000000F0A2 /* SuhoorAlarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072D148000000000000F002 /* SuhoorAlarm.swift */; };
 		0072AD16300000000000A001 /* AdhanAlarm.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD16300000000000F001 /* AdhanAlarm.swift */; };
 		0072AD16300000000000A002 /* AdhanAlarmPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072AD16300000000000F002 /* AdhanAlarmPlugin.swift */; };
 		0072F242000000000000A001 /* OnDeviceTranslationPlugin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0072F242000000000000F001 /* OnDeviceTranslationPlugin.swift */; };
@@ -246,6 +248,8 @@
 		0072B6B70000000000000002 /* PrayerCountdown.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrayerCountdown.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000003 /* FajrAlarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FajrAlarm.swift; sourceTree = "<group>"; };
 		0072B6B70000000000000004 /* FajrAlarmPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FajrAlarmPlugin.swift; sourceTree = "<group>"; };
+		0072D148000000000000F001 /* SuhoorPlanCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuhoorPlanCore.swift; sourceTree = "<group>"; };
+		0072D148000000000000F002 /* SuhoorAlarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SuhoorAlarm.swift; sourceTree = "<group>"; };
 		0072AD16300000000000F001 /* AdhanAlarm.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdhanAlarm.swift; sourceTree = "<group>"; };
 		0072AD16300000000000F002 /* AdhanAlarmPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdhanAlarmPlugin.swift; sourceTree = "<group>"; };
 		0072F242000000000000F001 /* OnDeviceTranslationPlugin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceTranslationPlugin.swift; sourceTree = "<group>"; };
@@ -573,6 +577,8 @@
 				0072AD2600000000000000F2 /* FastingCountdownPlugin.swift */,
 				0072B6B70000000000000003 /* FajrAlarm.swift */,
 				0072B6B70000000000000004 /* FajrAlarmPlugin.swift */,
+				0072D148000000000000F001 /* SuhoorPlanCore.swift */,
+				0072D148000000000000F002 /* SuhoorAlarm.swift */,
 				0072AD16300000000000F001 /* AdhanAlarm.swift */,
 				0072AD16300000000000F002 /* AdhanAlarmPlugin.swift */,
 				0072F242000000000000F001 /* OnDeviceTranslationPlugin.swift */,
@@ -1027,6 +1033,8 @@
 				0072B6B70000000000000022 /* PrayerCountdown.swift in Sources */,
 				0072B6B70000000000000023 /* FajrAlarm.swift in Sources */,
 				0072B6B70000000000000024 /* FajrAlarmPlugin.swift in Sources */,
+				0072D148000000000000F0A1 /* SuhoorPlanCore.swift in Sources */,
+				0072D148000000000000F0A2 /* SuhoorAlarm.swift in Sources */,
 				0072AD16300000000000A001 /* AdhanAlarm.swift in Sources */,
 				0072AD16300000000000A002 /* AdhanAlarmPlugin.swift in Sources */,
 				0072F242000000000000A001 /* OnDeviceTranslationPlugin.swift in Sources */,

@@ -1,0 +1,125 @@
+// «منبّه السحور» on the iPhone (Ramadan 1.4.0; web/ios/App/App/SuhoorPlanCore.swift, SuhoorAlarm.swift): the app's own
+// Swift rules compiled on the Mac and run on a fake clock and a fake AlarmKit (worker/test/swift/suhoor-148-main.swift):
+// ids apart from the Fajr alarm's and the adhan's, the days ahead, idempotent renewals, the snooze never past Fajr, off
+// takes every one away and nothing else, a ringing alarm kept, the limit's order (goals, then suhoor, never a prayer),
+// and 72 hours across the eve of Ramadan. Then the chain's order in the source, the project, the plugin, the sound.
+import { execFileSync } from 'node:child_process'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { beforeAll, describe, expect, it } from 'vitest'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const APP = 'web/ios/App/App'
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+/** The code without its comments. */
+const code = (f: string) =>
+  read(f)
+    .split('\n')
+    .filter((l) => !l.trim().startsWith('//') && !l.trim().startsWith('///'))
+    .join('\n')
+
+let swiftc = true
+try {
+  execFileSync('xcrun', ['--find', 'swiftc'], { stdio: 'ignore' })
+} catch {
+  swiftc = false
+}
+const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'suhoor-148-'))
+const bin = path.join(dir, 'suhoor')
+const run = (s: string) => JSON.parse(execFileSync(bin, [s], { encoding: 'utf8' }))
+
+describe('the suhoor’s Swift on a fake clock', () => {
+  beforeAll(() => {
+    if (!swiftc) return
+    fs.mkdirSync(path.join(dir, 'main'))
+    fs.copyFileSync(path.join(import.meta.dirname, 'swift/suhoor-148-main.swift'), path.join(dir, 'main/main.swift'))
+    execFileSync('xcrun', ['swiftc', '-o', bin, path.join(ROOT, APP, 'SuhoorPlanCore.swift'), path.join(dir, 'main/main.swift')], { stdio: 'pipe' })
+  }, 300_000)
+
+  it.skipIf(!swiftc)('ids: «MUSLIM SU», the date, 0000 (its snooze 0001); never the Fajr alarm’s or the adhan’s', () => {
+    expect(run('ids')).toEqual({ id: '4D55534C-494D-5355-8A52-202702080000', snooze: '4D55534C-494D-5355-8A52-202702080001', ours: true, snoozeIsSnooze: true, mainIsSnooze: false, fajrOurs: false, adhanOurs: false })
+  })
+  it.skipIf(!swiftc)('the days ahead: at most 14, all ahead of the lead, in order, one a day; none when off', () => {
+    const r = run('wanted') as { rows: { n: number; allAhead: boolean; sorted: boolean; unique: boolean }[]; off: number; nilSaved: number }
+    for (const x of r.rows) {
+      expect(x.n).toBeLessThanOrEqual(14)
+      expect(x).toMatchObject({ allAhead: true, sorted: true, unique: true })
+    }
+    expect(r.rows[0].n).toBe(14)
+    expect(r.rows.at(-1)!.n).toBe(0)
+    expect(r.off).toBe(0)
+    expect(r.nilSaved).toBe(0)
+  })
+  it.skipIf(!swiftc)('idempotent: ten renewals change nothing; new words make them again at the same times', () => {
+    expect(run('idempotent')).toEqual({ count: 14, changes: 0, sameAfterWords: true })
+  })
+  it.skipIf(!swiftc)('the snooze: ten minutes, never within a minute of Fajr, from every minute choice', () => {
+    const r = run('snooze') as { chains: { minutes: number; rings: number; last: number; firstCanSnooze: boolean }[]; refusedAt: boolean; edge: number }
+    for (const c of r.chains) {
+      expect(c.firstCanSnooze).toBe(true)
+      expect(c.last).toBeGreaterThanOrEqual(60_000)
+    }
+    expect(r.refusedAt).toBe(true)
+  })
+  it.skipIf(!swiftc)('turned off: every suhoor alarm and its snooze go, another’s alarm stays', () => {
+    expect(run('off')).toEqual({ had: 15, left: 1, otherKept: true })
+  })
+  it.skipIf(!swiftc)('a ringing alarm is never cancelled by a renewal', () => {
+    expect(run('ringing')).toEqual({ kept: true })
+  })
+  it.skipIf(!swiftc)('AlarmKit’s limit: the goals go first, then the suhoor, never a prayer', () => {
+    expect(run('limit')).toEqual({ both: 'goals', suhoorOnly: 'suhoor', none: 'nil' })
+  })
+  it.skipIf(!swiftc)('72 hours from the eve of Ramadan: each day rings once at its minute, two snoozes, nothing at or after Fajr, nothing before Ramadan', () => {
+    expect(run('run72')).toEqual({ problems: [], mainRings: 2, daysRung: 2, twice: 0, snoozeRings: 2, pendingMax: 14, beforeRamadan: 0 })
+  })
+})
+
+describe('the chain, the project and the guards', () => {
+  it('the renewal: adhan, then the goals out at the limit, then the suhoor out, then the suhoor set, then the goals set', () => {
+    const c = code(`${APP}/AdhanAlarm.swift`)
+    const i = (s: string) => c.indexOf(s)
+    const goalsOut = i('if r.limit && GoalAlarmScheduler.cancelAll()')
+    const suhoorOut = i('if r.limit && SuhoorAlarmScheduler.cancelAll()')
+    const suhoorSet = i('await SuhoorAlarmScheduler.renewNow(now: now, prayersFull: r.limit)')
+    const goalsSet = i('await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit || s.limit)')
+    expect(goalsOut).toBeGreaterThan(0)
+    expect(suhoorOut).toBeGreaterThan(goalsOut)
+    expect(suhoorSet).toBeGreaterThan(suhoorOut)
+    expect(goalsSet).toBeGreaterThan(suhoorSet)
+  })
+  it('no goal alarm within two minutes of a suhoor alarm (the goals’ busy times take it)', () => {
+    expect(code(`${APP}/GoalReminders.swift`)).toContain('SuhoorPlanCore.isOurs($0.id)')
+  })
+  it('both files in the app’s sources, the plugin registered, the background refresh kept while it is on', () => {
+    const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
+    for (const f of ['SuhoorPlanCore.swift', 'SuhoorAlarm.swift']) expect(pbx.match(new RegExp(`/\\* ${f.replace('.', '\\.')}`, 'g'))?.length, f).toBe(5)
+    expect(code(`${APP}/AppViewController.swift`)).toContain('registerPluginInstance(SuhoorAlarmPlugin())')
+    expect(code(`${APP}/MuslimBackground.swift`)).toContain('SuhoorPlanCore.load()?.on == true')
+    expect(code(`${APP}/SuhoorAlarm.swift`)).toContain('public let jsName = "SuhoorAlarm"')
+  })
+  it('the sound: the system’s alarm or the calm tone, never an adhan file', () => {
+    const c = code(`${APP}/SuhoorAlarm.swift`)
+    expect(c).toContain('s.sound == "gentle" ? .named(GoalActionsCore.calmSound) : .default')
+    expect(c).not.toMatch(/adhan-/)
+  })
+  it('the permission only from the tap: requestAuthorization in `enable` alone', () => {
+    const c = code(`${APP}/SuhoorAlarm.swift`)
+    expect(c.match(/requestAuthorization/g)?.length).toBe(1)
+    expect(c.indexOf('requestAuthorization')).toBeGreaterThan(c.indexOf('@objc func enable'))
+  })
+  it('no relative time anywhere (release-safety (ج)3): no interval trigger, no nextTriggerDate', () => {
+    for (const f of ['SuhoorPlanCore.swift', 'SuhoorAlarm.swift']) {
+      expect(code(`${APP}/${f}`)).not.toMatch(/UNTimeIntervalNotificationTrigger|nextTriggerDate/)
+    }
+    expect(code(`${APP}/SuhoorAlarm.swift`)).toContain('schedule: .fixed(')
+  })
+  it('never used: AlarmKit is not touched (renewNow and cancelAll return before any list)', () => {
+    const c = code(`${APP}/SuhoorAlarm.swift`)
+    const renew = c.slice(c.indexOf('static func renewNow'))
+    expect(renew.indexOf('SuhoorPlanCore.untouched()')).toBeLessThan(renew.indexOf('ours()'))
+    const cancel = c.slice(c.indexOf('static func cancelAll'))
+    expect(cancel.indexOf('SuhoorPlanCore.untouched()')).toBeLessThan(cancel.indexOf('ours()'))
+  })
+})

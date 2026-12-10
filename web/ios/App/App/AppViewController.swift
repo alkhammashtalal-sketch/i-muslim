@@ -62,6 +62,8 @@ class AppViewController: CAPBridgeViewController {
         bridge?.registerPluginInstance(GoalRemindersPlugin())
         // And «منبّه الفجر» (iOS 26, AlarmKit) and «عدّاد الصلاة القادمة» (add-on 0072-add34 §ب6, §ب7).
         bridge?.registerPluginInstance(FajrAlarmPlugin())
+        // «منبّه السحور» (Ramadan 1.4.0; SuhoorAlarm.swift).
+        bridge?.registerPluginInstance(SuhoorAlarmPlugin())
         bridge?.registerPluginInstance(PrayerCountdownPlugin())
         // And «الأذان كاملًا» for the five prayers (iOS 26, AlarmKit; add-on 0072-add163 §٣.1, AdhanAlarmPlugin.swift).
         bridge?.registerPluginInstance(AdhanAlarmPlugin())

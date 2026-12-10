@@ -111,8 +111,9 @@ struct AdhanAlarmMetadata: AlarmMetadata {}
 
 @available(iOS 26.0, *)
 enum AdhanAlarmScheduler {
-    /// `goals`: the goals' alarms set in the same renewal, after the prayers' (add-on 0072-add280).
-    struct Result { var scheduled: Int; var limit: Bool; var error: String?; var goals: GoalAlarmScheduler.Result? = nil }
+    /// `goals`: the goals' alarms set in the same renewal, after the prayers' (add-on 0072-add280); `suhoor`: «منبّه
+    /// السحور»'s (Ramadan 1.4.0, SuhoorAlarm.swift), between the two.
+    struct Result { var scheduled: Int; var limit: Bool; var error: String?; var goals: GoalAlarmScheduler.Result? = nil; var suhoor: SuhoorAlarmScheduler.Result? = nil }
 
     static func ours() -> [Alarm] { ((try? AlarmManager.shared.alarms) ?? []).filter { PrayerPlan.isAdhan($0.id) } }
 
@@ -142,8 +143,14 @@ enum AdhanAlarmScheduler {
     static func renew(now: Date = Date(), sync: Bool = true) async -> Result {
         await AlertSerial.run {
             var r = await renewNow(now: now)
+            // AlarmKit's limit (Ramadan 1.4.0, r140 spec §1): the goals' alarms go first, then the suhoor's; a prayer's never.
             if r.limit && GoalAlarmScheduler.cancelAll() { r = await renewNow(now: now) }
-            r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit)
+            if r.limit && SuhoorAlarmScheduler.cancelAll() { r = await renewNow(now: now) }
+            // «منبّه السحور» after the adhan's alarms and before the goals': a goal gives way to it at the limit.
+            var s = await SuhoorAlarmScheduler.renewNow(now: now, prayersFull: r.limit)
+            if s.limit && !r.limit && GoalAlarmScheduler.cancelAll() { s = await SuhoorAlarmScheduler.renewNow(now: now) }
+            r.suhoor = s
+            r.goals = await GoalAlarmScheduler.renewNow(now: now, prayersFull: r.limit || s.limit)
             await AlertPlanner.syncNow("adhan renew")
             return r
         }
