@@ -135,7 +135,8 @@ describe('the chain, the project and the guards', () => {
     expect(c).not.toMatch(/adhan-/)
   })
   it('the permission only from the tap: requestAuthorization in `enable` alone', () => {
-    const c = code(`${APP}/SuhoorAlarm.swift`)
+    // The DEBUG ring probe (simulator shots only, never in a release build) asks on its own; outside it, `enable` alone.
+    const c = code(`${APP}/SuhoorAlarm.swift`).replace(/#if DEBUG && canImport\(AlarmKit\)[\s\S]*?#endif/, '')
     expect(c.match(/requestAuthorization/g)?.length).toBe(1)
     expect(c.indexOf('requestAuthorization')).toBeGreaterThan(c.indexOf('@objc func enable'))
   })
