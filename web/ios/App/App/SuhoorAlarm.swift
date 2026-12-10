@@ -3,6 +3,7 @@ import Capacitor
 import Foundation
 import SwiftUI
 #if canImport(AlarmKit)
+import ActivityKit
 import AlarmKit
 #endif
 
