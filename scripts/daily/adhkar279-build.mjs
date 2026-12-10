@@ -117,6 +117,7 @@ const VIRTUES = [
   // merit), 10930 ← 65910 (the four words its «هؤلاء» names, all in 10930). Each keeps its own hint.
   // 3b review §3: a none entry's hint that itself says «فضل» swapped for a neutral one of the same hadith, the same
   // languages' rows (5329 h0 → h1, 10930 h1 → h0, 10571 h2 → h1, 5212 h3 → h0); 5483 h0 kept, none serves as well.
+  // 3b review §2: 66257's and 65772's words without their leading «إلا», so the quote opens on the reward itself
   // 308
   { id: '3102', batch: 3, kind: 'none', explain: { field: 'hints', index: 6 } },
   { id: '3492', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
@@ -142,7 +143,7 @@ const VIRTUES = [
   { id: '66011', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '66116', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '66243', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '66257', batch: 3, kind: 'stated', words: ['إلا غفر له ما كان في مجلسه ذلك'], explain: { field: 'hints', index: 1 } },
+  { id: '66257', batch: 3, kind: 'stated', words: ['غفر له ما كان في مجلسه ذلك'], explain: { field: 'hints', index: 1 } },
   // 313
   { id: '2932', batch: 3, kind: 'other', other: { id: '65921', words: ['وسلوا الله المعافاة، فإنه لم يؤت أحد بعد اليقين خيرا من المعافاة'] }, explain: { field: 'hints', index: 1 } },
   { id: '3056', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
@@ -234,7 +235,7 @@ const VIRTUES = [
   { id: '5337', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '65919', batch: 3, kind: 'stated', words: ['فإنه لم يدع بها رجل مسلم في شيء قط إلا استجاب الله له'], explain: { field: 'hints', index: 0 } },
   { id: '3293', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '65772', batch: 3, kind: 'stated', words: ['إلا أخلف الله له خيرا منها'], explain: { field: 'hints', index: 1 } },
+  { id: '65772', batch: 3, kind: 'stated', words: ['أخلف الله له خيرا منها'], explain: { field: 'hints', index: 1 } },
   { id: '3290', batch: 3, kind: 'none', explain: { field: 'hints', index: 6 } },
   { id: '6270', batch: 3, kind: 'stated', words: ['من عاد مريضا، لم يحضر أجله', 'إلا عافاه الله من ذلك المرض'], explain: { field: 'hints', index: 1 } },
   { id: '5542', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
