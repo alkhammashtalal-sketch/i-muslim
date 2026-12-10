@@ -1,15 +1,17 @@
 // The welcome journey on the phone (permission-journey.ts is its pure rules): the system's answers and prompts through
-// Capacitor, the steps' after-work, and the gentle cards. Imported only inside the app, from the journey's screen
-// (after the boards' approval: relay/w1/0072-review-queue/defaults140/boards/); nothing here runs at launch by itself.
+// Capacitor, the steps' after-work, and the gentle cards. Used by v2/journey (Journey.tsx after «ابدأ», JourneyCard.tsx on
+// the prayer times page); defaults-boot.ts is the launch's part. All of it waits for DEFAULTS_LIVE (first-run-defaults.ts),
+// false until Talal approves the boards (relay/w1/0072-review-queue/defaults140/boards/).
 // Android's settings pages are in android/journey-android.ts, behind isAndroid() (CLAUDE.md §14).
 import { LocalNotifications } from '@capacitor/local-notifications'
-import { deviceStorage } from '../storage/device'
 import { isAndroid, platform } from './platform'
-import { acceptDefaults, firstRun, markTouched } from './first-run-defaults'
-import { cardShown, dismissCard, JOURNEY_KEY, nextCard, readLedger, runJourney, skipJourney, stepsFor, type Device, type Features, type JourneyDeps, type JourneyLedger, type Perm, type PermState } from './permission-journey'
+import { acceptDefaults, declineRows, DEFAULTS_LIVE, firstRun, journeyRows, type JourneyRow } from './first-run-defaults'
+import { deviceStorage } from '../storage/device'
+import { cardAction, cardShown, dismissCard, journeyDue, JOURNEY_KEY, nextCard, readLedger, runJourney, skipJourney, stepsFor, type Device, type Features, type JourneyDeps, type JourneyLedger, type Perm, type PermState } from './permission-journey'
 import { loadPushPrefs } from '../v2/daily/push'
 import { loadAdhanPrefs } from './adhan-prefs'
 import { loadAlarmPrefs, saveAlarmPrefs } from './fajr-alarm'
+import { markSoundSheetAsked } from './alert-sounds'
 import { loadAdhkarReminders, loadExtraReminders, loadOccasions } from './alert-prefs'
 import { anyExtraOn } from './reminders'
 import { anyOccasionOn } from './occasions'
@@ -31,6 +33,27 @@ export function thisDevice(): Device {
   // Android's version to its API level for the two that matter: 12 → 31, 13 → 33
   const androidApi = api ? (Number(api[1]) >= 13 ? 33 : Number(api[1]) === 12 ? 31 : 30) : undefined
   return platform() === 'android' ? { os: 'android', androidApi } : { os: 'ios', iosMajor: ios ? Number(ios[1]) : undefined, critical: false }
+}
+
+/** The journey is to show after «ابدأ» (the app, the flag on, not yet ended on this device). */
+export const journeyNow = (): boolean => platform() !== 'web' && journeyDue(loadLedger(), DEFAULTS_LIVE)
+
+/** The rows of what is on, and whether this is a fresh install's journey or an update's notice. */
+export const journeyView = (): { kind: 'fresh' | 'upgrade'; rows: JourneyRow[]; fajr: boolean } => ({
+  kind: firstRun(deviceStorage)?.kind ?? 'fresh',
+  rows: journeyRows(deviceStorage),
+  fajr: fajrOffered(),
+})
+
+/** «منبّه الفجر: مفعّل» is offered: iOS 26 (AlarmKit) and the person never chose it either way. */
+export function fajrOffered(): boolean {
+  const d = thisDevice()
+  if (d.os !== 'ios' || (d.iosMajor ?? 0) < 26) return false
+  try {
+    return deviceStorage.getItem('muslim.fajrAlarm.v1') === null
+  } catch {
+    return false
+  }
 }
 
 /** What is on now (the new defaults included, through the loaders). */
@@ -98,7 +121,7 @@ export async function requestPerm(p: Perm): Promise<PermState> {
 }
 
 /** After a step: the place read once (location), the Fajr alarm set (alarms, when it stayed on). */
-async function afterStep(p: Perm, s: PermState, lang: string): Promise<void> {
+async function afterStep(p: Perm, s: PermState, lang: string, fajr: boolean): Promise<void> {
   if (s !== 'granted') return
   if (p === 'location') {
     const L = await import('../daily/location')
@@ -107,34 +130,61 @@ async function afterStep(p: Perm, s: PermState, lang: string): Promise<void> {
     L.savePlace(place)
     L.clearPendingPlace()
     window.dispatchEvent(new Event(L.PLACE_EVENT))
-  } else if (p === 'alarms' && loadAlarmPrefs().on) {
-    const { FajrAlarm } = await import('./fajr-alarm')
-    const { ALARM_TEXT } = await import('./alarm-strings')
-    const r = await FajrAlarm.enable({ sound: null, stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop })
-    if (r.ok) saveAlarmPrefs({ on: true, sound: 'default' })
+  } else if (p === 'alarms' && fajr) {
+    await enableFajr(lang)
   }
 }
 
-/** The journey's switch «منبّه الفجر: مفعّل»: the person turned it off (or back on) before «موافق، ابدأ». Saved, so it is
- *  theirs from now on (touched), whatever the defaults say. */
-export function chooseFajrAlarm(on: boolean) {
-  markTouched('muslim.fajrAlarm.v1', deviceStorage)
-  saveAlarmPrefs({ ...loadAlarmPrefs(), on })
+/** The Fajr alarm set, and saved on only once the native side has it (native/device.ts leaves Fajr out of the «always»
+ *  alarms while the pref reads on, so «on» must never be saved without it). */
+async function enableFajr(lang: string): Promise<boolean> {
+  const { FajrAlarm } = await import('./fajr-alarm')
+  const { ALARM_TEXT } = await import('./alarm-strings')
+  const r = await FajrAlarm.enable({ sound: null, stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop })
+  if (r.ok) saveAlarmPrefs({ on: true, sound: 'default' })
+  return r.ok
 }
 
-/** «موافق، ابدأ»: an upgrade's new defaults accepted, then each permission in turn, then the plan made again. */
-export async function startJourney(lang: string): Promise<Awaited<ReturnType<typeof runJourney>>> {
+/** The person's choices on the journey's screen: the rows switched off (an update's notice) and the Fajr alarm's switch. */
+export type JourneyChoice = { off: JourneyRow[]; fajr: boolean }
+
+/** Both buttons first: an update's new defaults accepted (the notice was seen; «لاحقًا» skips only the prompts), the
+ *  rows switched off saved as the person's, the Fajr alarm turned off saved as theirs, and the sound question settled
+ *  (the adhan is already the sound: adhan-prefs `always`), so no sheet comes after the journey. */
+function settle(choice: JourneyChoice): 'fresh' | 'upgrade' {
   const kind = firstRun(deviceStorage)?.kind ?? 'fresh'
   if (kind === 'upgrade') acceptDefaults(deviceStorage)
-  const deps: JourneyDeps = { check: checkPerm, request: requestPerm, after: (p, s) => afterStep(p, s, lang), load: loadLedger, save: saveLedger }
-  const r = await runJourney(stepsFor(thisDevice(), featuresNow()), deps, kind)
+  declineRows(deviceStorage, choice.off)
+  if (!choice.fajr && fajrOffered()) saveAlarmPrefs({ ...loadAlarmPrefs(), on: false })
+  markSoundSheetAsked()
+  return kind
+}
+
+/** «موافق، ابدأ»: each permission in turn (`onStep` for «٢ من ٣»), then the plan made again. */
+export async function startJourney(lang: string, choice: JourneyChoice, onStep?: (n: number, total: number) => void): Promise<Awaited<ReturnType<typeof runJourney>>> {
+  const fajr = choice.fajr && fajrOffered()
+  const kind = settle(choice)
+  const steps = stepsFor(thisDevice(), { ...featuresNow(), fajrAlarm: fajr })
+  let n = 0
+  const check = async (p: Perm) => {
+    onStep?.(++n, steps.length)
+    return checkPerm(p)
+  }
+  const deps: JourneyDeps = { check, request: requestPerm, after: (p, s) => afterStep(p, s, lang, fajr), load: loadLedger, save: saveLedger }
+  const r = await runJourney(steps, deps, kind)
   await (await import('./device')).rescheduleAlerts(lang)
   return r
 }
 
-/** «لاحقًا»: nothing asked. A fresh install keeps its defaults (they wait for the permissions); an update keeps 1.3.4's. */
-export function laterJourney() {
-  saveLedger(skipJourney(loadLedger(), firstRun(deviceStorage)?.kind ?? 'fresh'))
+/** «لاحقًا»: no prompt. Every feature on that needs no permission stays on (a fresh install's defaults; an update's,
+ *  accepted by the notice); what needs a permission waits for it, and the gentle card offers it later. The Fajr alarm
+ *  is set only if AlarmKit is already allowed (no prompt here). */
+export async function laterJourney(lang: string, choice: JourneyChoice): Promise<void> {
+  const fajr = choice.fajr && fajrOffered()
+  const kind = settle(choice)
+  saveLedger(skipJourney(loadLedger(), kind))
+  if (fajr && (await checkPerm('alarms').catch(() => 'unsupported')) === 'granted') await enableFajr(lang).catch(() => false)
+  await (await import('./device')).rescheduleAlerts(lang)
 }
 
 /** The permissions what is on needs now, for the cards (Android: DND access with the adhan always on). */
@@ -146,8 +196,9 @@ export function neededNow(): Perm[] {
   return out
 }
 
-/** The one gentle card to show at this open, if any (asks nothing). */
-export async function cardNow(now = new Date()): Promise<Perm | null> {
+/** The one gentle card to show at this open, if any (asks nothing), with what its button does. */
+export async function cardNow(now = new Date()): Promise<{ perm: Perm; action: 'ask' | 'settings' } | null> {
+  if (!DEFAULTS_LIVE || platform() === 'web') return null
   const needed = neededNow()
   const states: Partial<Record<Perm, PermState>> = {}
   for (const p of needed) {
@@ -156,15 +207,35 @@ export async function cardNow(now = new Date()): Promise<Perm | null> {
   const { savedPlace } = await import('../daily/location')
   const ledger = loadLedger()
   const p = nextCard({ ledger, states, needed, hasPlace: !!savedPlace(), now })
-  if (p) saveLedger(cardShown(ledger, p, now))
-  return p
+  if (!p) return null
+  saveLedger(cardShown(ledger, p, now))
+  return { perm: p, action: cardAction(states[p]) }
 }
 
 /** «ليس الآن» on a card. */
 export const closeCard = (p: Perm) => saveLedger(dismissCard(loadLedger(), p))
 
-/** «فعّل من الإعدادات» on a card: the system's page for that permission, from the person's tap. */
-export async function openCard(p: Perm, lang: string): Promise<void> {
+/** The card's button, from the person's tap: the system's prompt when never asked (recorded, never asked again; the
+ *  after-work as in the journey), else the system's page for that permission («فعّل من الإعدادات»). Returns the answer
+ *  when asked. */
+export async function openCard(p: Perm, action: 'ask' | 'settings', lang: string): Promise<PermState | null> {
+  if (action === 'ask') {
+    let st: PermState = 'denied'
+    try {
+      st = await requestPerm(p)
+    } catch {}
+    if (st === 'prompt') st = 'denied'
+    const l = loadLedger()
+    saveLedger({ ...l, asked: { ...l.asked, [p]: { at: new Date().toISOString(), state: st } } })
+    await afterStep(p, st, lang, false).catch(() => undefined)
+    if (st === 'granted') await (await import('./device')).rescheduleAlerts(lang)
+    return st
+  }
+  await openSettings(p, lang)
+  return null
+}
+
+async function openSettings(p: Perm, lang: string): Promise<void> {
   if (p === 'notifications' || p === 'exactAlarm' || p === 'dnd') {
     const { runFix } = await import('./adhan-check-device')
     return runFix(p === 'notifications' ? 'settings' : p === 'exactAlarm' ? 'exact' : 'dnd', lang, () => undefined)

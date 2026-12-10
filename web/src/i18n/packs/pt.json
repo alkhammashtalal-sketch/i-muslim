@@ -3624,6 +3624,7 @@
   "cardLocation": "A localização não está permitida. Escolha a sua cidade ou ative-a nas Definições.",
   "cardAlarms": "Os alarmes não estão permitidos, por isso o adhan segue o modo silêncio.",
   "cardExact": "«Alarmes e lembretes» não está permitido, por isso o adhan pode chegar alguns minutos atrasado.",
-  "cardDnd": "O adhan não se ouve em Não incomodar até o permitir."
+  "cardDnd": "O adhan não se ouve em Não incomodar até o permitir.",
+  "cardAllow": "Permitir agora"
  }
 }

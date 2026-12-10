@@ -57,6 +57,8 @@ export type JourneyText = {
   cardAlarms: string
   cardExact: string
   cardDnd: string
+  /** The card's button when the permission was never asked (the system's prompt). */
+  cardAllow: string
 }
 
 const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
@@ -97,6 +99,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'المنبّهات غير مسموحة، فيتبع الأذان وضع الصامت.',
     cardExact: 'المنبّهات والتذكيرات غير مسموحة، فقد يتأخر الأذان دقائق.',
     cardDnd: 'لا يُسمع الأذان في وضع عدم الإزعاج حتى تسمح بذلك.',
+    cardAllow: 'اسمح الآن',
   },
   en: {
     title: 'Ready from the first open',
@@ -135,6 +138,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'Alarms are not allowed, so the adhan follows the silent switch.',
     cardExact: 'Alarms & reminders is not allowed, so the adhan may come a few minutes late.',
     cardDnd: 'The adhan is not heard in Do Not Disturb until you allow it.',
+    cardAllow: 'Allow now',
   },
   ur: {
     title: 'پہلی بار کھولتے ہی تیار',
@@ -173,6 +177,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'الارم کی اجازت نہیں، اس لیے اذان خاموش موڈ کے تابع ہے۔',
     cardExact: 'الارم اور یاد دہانیوں کی اجازت نہیں، اس لیے اذان چند منٹ دیر سے آ سکتی ہے۔',
     cardDnd: 'جب تک آپ اجازت نہ دیں، ڈسٹرب نہ کریں میں اذان سنائی نہیں دے گی۔',
+    cardAllow: 'ابھی اجازت دیں',
   },
   id: {
     title: 'Siap sejak pertama dibuka',
@@ -211,6 +216,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'Alarm tidak diizinkan, jadi azan mengikuti mode senyap.',
     cardExact: 'Alarm & pengingat tidak diizinkan, jadi azan bisa terlambat beberapa menit.',
     cardDnd: 'Azan tidak terdengar dalam mode Jangan Ganggu sampai Anda mengizinkannya.',
+    cardAllow: 'Izinkan sekarang',
   },
   ms: {
     title: 'Sedia sejak kali pertama dibuka',
@@ -249,6 +255,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'Penggera tidak dibenarkan, jadi azan mengikut mod senyap.',
     cardExact: 'Penggera & peringatan tidak dibenarkan, jadi azan mungkin lewat beberapa minit.',
     cardDnd: 'Azan tidak didengar dalam mod Jangan Ganggu sehingga anda membenarkannya.',
+    cardAllow: 'Benarkan sekarang',
   },
   tr: {
     title: 'İlk açılıştan itibaren hazır',
@@ -287,6 +294,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'Alarmlara izin verilmedi, bu yüzden ezan sessiz moduna uyar.',
     cardExact: 'Alarmlar ve anımsatıcılara izin verilmedi, bu yüzden ezan birkaç dakika gecikebilir.',
     cardDnd: 'Siz izin verene kadar Rahatsız Etmeyin modunda ezan duyulmaz.',
+    cardAllow: 'Şimdi izin ver',
   },
   fr: {
     title: 'Prêt dès la première ouverture',
@@ -325,6 +333,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'Les alarmes ne sont pas autorisées : l’adhan suit le mode silencieux.',
     cardExact: '« Alarmes et rappels » n’est pas autorisé : l’adhan peut arriver avec quelques minutes de retard.',
     cardDnd: 'L’adhan ne s’entend pas en mode Ne pas déranger tant que vous ne l’autorisez pas.',
+    cardAllow: 'Autoriser maintenant',
   },
   es: {
     title: 'Listo desde la primera apertura',
@@ -363,6 +372,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'Las alarmas no están permitidas, así que el adán sigue el modo silencio.',
     cardExact: '«Alarmas y recordatorios» no está permitido, así que el adán puede llegar unos minutos tarde.',
     cardDnd: 'El adán no se oye en No molestar hasta que lo permitas.',
+    cardAllow: 'Permitir ahora',
   },
   bn: {
     title: 'প্রথমবার খুলতেই প্রস্তুত',
@@ -401,6 +411,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'অ্যালার্মের অনুমতি নেই, তাই আযান নীরব মোড মেনে চলে।',
     cardExact: 'অ্যালার্ম ও রিমাইন্ডারের অনুমতি নেই, তাই আযান কয়েক মিনিট দেরিতে আসতে পারে।',
     cardDnd: 'আপনি অনুমতি না দেওয়া পর্যন্ত বিরক্ত করবেন না মোডে আযান শোনা যাবে না।',
+    cardAllow: 'এখনই অনুমতি দিন',
   },
   hi: {
     title: 'पहली बार खोलते ही तैयार',
@@ -439,6 +450,7 @@ const JOURNEY_TEXT_BASE: Record<BaseLang, JourneyText> = {
     cardAlarms: 'अलार्म की अनुमति नहीं है, इसलिए अज़ान साइलेंट मोड के हिसाब से चलती है।',
     cardExact: 'अलार्म और रिमाइंडर की अनुमति नहीं है, इसलिए अज़ान कुछ मिनट देर से आ सकती है।',
     cardDnd: 'जब तक आप अनुमति न दें, परेशान न करें मोड में अज़ान सुनाई नहीं देगी।',
+    cardAllow: 'अभी अनुमति दें',
   },
 }
 export const JOURNEY_TEXT: Record<string, JourneyText> = withPacks<JourneyText>('web/src/native/journey-strings.ts#JOURNEY_TEXT', JOURNEY_TEXT_BASE)

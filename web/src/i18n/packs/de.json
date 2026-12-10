@@ -3575,6 +3575,7 @@
   "cardLocation": "Standort nicht erlaubt. Wähle deine Stadt oder schalte ihn in den Einstellungen ein.",
   "cardAlarms": "Wecker sind nicht erlaubt, daher folgt der Adhan dem Lautlos-Modus.",
   "cardExact": "„Wecker und Erinnerungen“ ist nicht erlaubt, daher kann der Adhan einige Minuten zu spät kommen.",
-  "cardDnd": "Bei „Nicht stören“ ist der Adhan nicht zu hören, bis du es erlaubst."
+  "cardDnd": "Bei „Nicht stören“ ist der Adhan nicht zu hören, bis du es erlaubst.",
+  "cardAllow": "Jetzt erlauben"
  }
 }

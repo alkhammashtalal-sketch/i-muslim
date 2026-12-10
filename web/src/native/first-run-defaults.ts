@@ -49,9 +49,10 @@ export const NEW_DEFAULTS: Readonly<Record<string, unknown>> = Object.freeze({
   'muslim.push.v1': { bells: [...FIVE_BELLS], ward: false },
   // the morning and evening adhkar, a quarter of an hour after sunrise and after Asr (bells.ts ADHKAR_DEFAULTS' minutes)
   'muslim.adhkarReminders.v1': { morning: true, evening: true, morningMin: 15, eveningMin: 15 },
-  // «منبّه الفجر» (iOS 26): on, shown as «منبّه الفجر: مفعّل» with a one-tap off in the journey; set by the journey's
-  // AlarmKit step (FajrAlarm.enable), never by this default alone
-  'muslim.fajrAlarm.v1': { on: true, sound: 'default' },
+  // «منبّه الفجر» (iOS 26) is NOT a read-time default: native/device.ts leaves Fajr out of the «always» adhan alarms when
+  // the pref reads on, so an «on» without the native alarm enabled would leave Fajr with no alarm at all. It is the
+  // journey's switch («منبّه الفجر: مفعّل», on unless turned off), saved on only after FajrAlarm.enable succeeds in the
+  // AlarmKit step (permission-journey-device.ts).
   // Friday, the white days, Monday and Thursday, the Name of the day (reminders.ts; minutes as its defaults)
   'muslim.extraReminders.v1': { friday: true, fastBid: true, fastMonThu: true, nameDay: true },
   // the calendar's seasons, every one (occasions.ts)
@@ -183,4 +184,45 @@ export function defaultedKeys(storage: Read): string[] {
       return false
     }
   })
+}
+
+/** The journey's rows of what is on (the boards' «يعمل الآن»): each with the keys it turns on. A fresh install shows all
+ *  four with a check; an update shows those whose keys are still defaulted, each with its switch. */
+export type JourneyRow = 'adhan' | 'adhkar' | 'reminders' | 'name'
+export const JOURNEY_ROWS: readonly JourneyRow[] = ['adhan', 'adhkar', 'reminders', 'name']
+export const ROW_KEYS: Readonly<Record<JourneyRow, readonly string[]>> = {
+  adhan: ['muslim.push.v1'],
+  adhkar: ['muslim.adhkarReminders.v1'],
+  reminders: ['muslim.extraReminders.v1', 'muslim.occasions.v1'],
+  name: ['muslim.extraReminders.v1'],
+}
+/** The rows the journey lists for this person now. */
+export function journeyRows(storage: Read): JourneyRow[] {
+  const d = new Set(defaultedKeys(storage))
+  return JOURNEY_ROWS.filter((r) => ROW_KEYS[r].some((k) => d.has(k)))
+}
+
+/**
+ * The rows switched off on the update's notice, written as the person's choice (stored, so touched): the keys still
+ * defaulted take their new default with that row's part off. A row left on writes nothing (it stays a default). Returns
+ * the keys written.
+ */
+export function declineRows(storage: ReadWrite, off: readonly JourneyRow[]): string[] {
+  const no = new Set(off)
+  const d = new Set(defaultedKeys(storage))
+  const out: Record<string, unknown> = {}
+  if (no.has('adhan') && d.has('muslim.push.v1')) out['muslim.push.v1'] = { bells: [], ward: false }
+  if (no.has('adhkar') && d.has('muslim.adhkarReminders.v1')) out['muslim.adhkarReminders.v1'] = { ...(NEW_DEFAULTS['muslim.adhkarReminders.v1'] as object), morning: false, evening: false }
+  if ((no.has('reminders') || no.has('name')) && d.has('muslim.extraReminders.v1')) {
+    const r = no.has('reminders')
+    out['muslim.extraReminders.v1'] = { ...(NEW_DEFAULTS['muslim.extraReminders.v1'] as object), ...(r ? { friday: false, fastBid: false, fastMonThu: false } : {}), ...(no.has('name') ? { nameDay: false } : {}) }
+  }
+  if (no.has('reminders') && d.has('muslim.occasions.v1')) out['muslim.occasions.v1'] = { on: false, off: [] }
+  for (const [k, v] of Object.entries(out)) {
+    markTouched(k, storage)
+    try {
+      storage.setItem(k, JSON.stringify(v))
+    } catch {}
+  }
+  return Object.keys(out)
 }

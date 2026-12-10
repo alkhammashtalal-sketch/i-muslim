@@ -3552,6 +3552,7 @@
   "cardLocation": "Hindi pinapayagan ang lokasyon. Piliin ang iyong lungsod, o buksan ito sa Settings.",
   "cardAlarms": "Hindi pinapayagan ang mga alarm, kaya sumusunod ang adhan sa silent mode.",
   "cardExact": "Hindi pinapayagan ang «Mga alarm at paalala», kaya maaaring mahuli ng ilang minuto ang adhan.",
-  "cardDnd": "Hindi maririnig ang adhan sa Huwag Istorbohin hangga’t hindi mo ito pinapayagan."
+  "cardDnd": "Hindi maririnig ang adhan sa Huwag Istorbohin hangga’t hindi mo ito pinapayagan.",
+  "cardAllow": "Payagan ngayon"
  }
 }

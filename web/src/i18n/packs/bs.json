@@ -3501,6 +3501,7 @@
   "cardLocation": "Lokacija nije dozvoljena. Odaberi svoj grad ili je uključi u Postavkama.",
   "cardAlarms": "Alarmi nisu dozvoljeni, pa ezan prati nečujni način.",
   "cardExact": "„Alarmi i podsjetnici“ nisu dozvoljeni, pa ezan može kasniti nekoliko minuta.",
-  "cardDnd": "Ezan se ne čuje u načinu Ne ometaj dok to ne dozvoliš."
+  "cardDnd": "Ezan se ne čuje u načinu Ne ometaj dok to ne dozvoliš.",
+  "cardAllow": "Dozvoli sada"
  }
 }

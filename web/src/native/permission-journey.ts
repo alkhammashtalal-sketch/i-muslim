@@ -161,6 +161,12 @@ export function skipJourney(ledger: JourneyLedger, kind: InstallKind, now = new 
   return { ...ledger, done: { at: now.toISOString(), how: 'later', kind } }
 }
 
+/** A card for this permission: the phone refused it, or it was never asked (the journey's «لاحقًا» skipped its prompt).
+ *  A prompt the journey already showed is not offered again as a prompt. */
+export const cardWanted = (l: JourneyLedger, p: Perm, st: PermState | undefined): boolean => st === 'denied' || (st === 'prompt' && !l.asked[p])
+/** What the card's button does: the system's own prompt when it was never asked, else the settings page. */
+export const cardAction = (st: PermState | undefined): 'ask' | 'settings' => (st === 'prompt' ? 'ask' : 'settings')
+
 /** The card's order: what the adhan needs first. */
 const CARD_ORDER: readonly Perm[] = ['notifications', 'location', 'exactAlarm', 'alarms', 'dnd']
 const DAY_MS = 86_400_000
@@ -187,7 +193,8 @@ export function nextCard(i: CardInput): Perm | null {
   for (const p of CARD_ORDER) {
     if (!i.needed.includes(p) || i.ledger.dismissed[p]) continue
     if (p === 'location' && i.hasPlace) continue
-    if (i.states[p] !== 'denied') continue
+    // refused; or never asked because the journey was left with «لاحقًا» (its card then asks with the system's prompt)
+    if (!cardWanted(i.ledger, p, i.states[p])) continue
     // the card already up today stays; another waits for tomorrow
     if (shown && shown.perm !== p && i.now.getTime() - Date.parse(shown.at) < DAY_MS) return null
     return p

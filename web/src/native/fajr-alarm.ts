@@ -1,16 +1,13 @@
 // «منبّه الفجر» (add-on 0072-add34 §ب6): an AlarmKit alarm at each day's Fajr on iOS 26 and later, which rings through
 // the silent mode and Focus. Off by default; only the user's tap on its switch turns it on, and that tap is the only
-// moment the system's permission is asked. From 1.4.0 (first-run-defaults.ts, once live) a fresh install reads it on, and
-// the welcome journey's «موافق، ابدأ» is that tap (permission-journey.ts), with «منبّه الفجر: مفعّل» and its one-tap off.
-// Before iOS 26 the settings do not show it: the Fajr bell (a notification) is what the phone has.
-// The native side (web/ios/App/App/FajrAlarm.swift, FajrAlarmPlugin.swift) keeps the alarms of the days ahead from the
-// times the app writes for its widgets, and renews them by itself; this file only says what the user chose.
-// Pure but for the plugin's registration: worker/test/alarm-live-0072.test.ts.
+// moment the system's permission is asked. Before iOS 26 the settings do not show it: the Fajr bell (a notification)
+// is what the phone has. The native side (web/ios/App/App/FajrAlarm.swift, FajrAlarmPlugin.swift) keeps the alarms of
+// the days ahead from the times the app writes for its widgets, and renews them by itself; this file only says what the
+// user chose. Pure but for the plugin's registration: worker/test/alarm-live-0072.test.ts.
 import { registerPlugin } from '@capacitor/core'
 import { deviceStorage } from '../storage/device'
 import { ALARM_TEXT } from './alarm-strings'
-import { isNative, platform } from './platform'
-import { rawWithDefault } from './first-run-defaults'
+import { platform } from './platform'
 import { usable, type Ready, type SoundManifest } from './alert-sounds'
 import { DEFAULT_MUEZZIN, type Muezzin } from './adhan-prefs'
 import { alarmId, shortId } from './adhan-sound'
@@ -36,8 +33,7 @@ export const FajrAlarm = registerPlugin<Plugin>('FajrAlarm')
 const KEY = 'muslim.fajrAlarm.v1'
 export function loadAlarmPrefs(): AlarmPrefs {
   try {
-    // a key never touched reads as 1.4.0's default in the app (first-run-defaults.ts; off until the journey is live)
-    const v = JSON.parse(rawWithDefault(KEY, { storage: deviceStorage, native: isNative() }) ?? '{}') as Partial<AlarmPrefs>
+    const v = JSON.parse(deviceStorage.getItem(KEY) ?? '{}') as Partial<AlarmPrefs>
     const p: AlarmPrefs = { on: v.on === true, sound: v.sound === 'adhan' ? 'adhan' : 'default' }
     if (typeof v.file === 'string' && SOUND_FILE.test(v.file)) p.file = v.file
     return p

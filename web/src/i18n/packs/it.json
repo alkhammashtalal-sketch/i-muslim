@@ -3615,6 +3615,7 @@
   "cardLocation": "La posizione non è consentita. Scegli la tua città o attivala nelle Impostazioni.",
   "cardAlarms": "Le sveglie non sono consentite, quindi l’adhan segue la modalità silenziosa.",
   "cardExact": "«Sveglie e promemoria» non è consentito, quindi l’adhan può arrivare con qualche minuto di ritardo.",
-  "cardDnd": "L’adhan non si sente in Non disturbare finché non lo consenti."
+  "cardDnd": "L’adhan non si sente in Non disturbare finché non lo consenti.",
+  "cardAllow": "Consenti ora"
  }
 }

@@ -9,8 +9,13 @@
 import './styles/boot-css-native'
 import { startCloud } from './storage/cloud'
 import { hydrateStorage } from './storage/device'
+import { bootDefaults } from './native/defaults-boot'
 
 void hydrateStorage()
   .then(() => startCloud())
+  .catch(() => undefined)
+  // 1.4.0 «كل شيء يعمل من أول فتح» (native/defaults-boot.ts): the install's kind and the person's keys noted before the
+  // first render; nothing while DEFAULTS_LIVE is off
+  .then(() => bootDefaults())
   .catch(() => undefined)
   .finally(() => import('./main.tsx'))

@@ -165,6 +165,18 @@ describe('the gentle card «فعّل من الإعدادات»', () => {
     // before the journey ended: no card at all
     expect(J.nextCard({ ledger: J.EMPTY_LEDGER, states: { notifications: 'denied' }, needed, hasPlace: false, now: at(9 * DAY) })).toBeNull()
   })
+  it('after «لاحقًا» a permission never asked gets its card too, whose button is the system\'s prompt; asked once, never again as a prompt', () => {
+    const later = J.skipJourney(J.EMPTY_LEDGER, 'fresh', new Date('2026-12-11T08:00:00Z'))
+    const now = new Date('2026-12-12T09:00:00Z')
+    expect(J.nextCard({ ledger: later, states: { notifications: 'prompt' }, needed: ['notifications'], hasPlace: true, now })).toBe('notifications')
+    expect(J.cardAction('prompt')).toBe('ask')
+    expect(J.cardAction('denied')).toBe('settings')
+    const asked = { ...later, asked: { notifications: { at: now.toISOString(), state: 'prompt' as const } } }
+    expect(J.cardWanted(asked, 'notifications', 'prompt')).toBe(false)
+    expect(J.cardWanted(asked, 'notifications', 'denied')).toBe(true)
+    expect(J.cardWanted(later, 'notifications', 'granted')).toBe(false)
+  })
+
   it('the record read safely (anything stored)', () => {
     expect(J.readLedger('garbage')).toEqual({ v: 1, asked: {}, dismissed: {} })
     expect(J.readLedger(JSON.stringify({ asked: { location: { at: 'x', state: 'granted' }, nope: { at: 'x', state: 'granted' } }, dismissed: { dnd: 'y', bad: 1 } }))).toEqual({ v: 1, asked: { location: { at: 'x', state: 'granted' } }, dismissed: { dnd: 'y' } })
@@ -178,7 +190,7 @@ describe('the journey\'s words in every language', () => {
     expect(langs.length).toBe(32)
     const { registerPack } = await import('../../web/src/i18n/pack-core')
     for (const l of LANG_REGISTRY.filter((x) => x.strings === 'pack')) registerPack(l.code, JSON.parse(fs.readFileSync(new URL(`../../web/src/i18n/packs/${l.code}.json`, import.meta.url), 'utf8')))
-    expect(keys.length).toBe(36)
+    expect(keys.length).toBe(37)
     for (const l of langs) {
       const t = JOURNEY_TEXT[l]
       expect(t, l).toBeTruthy()

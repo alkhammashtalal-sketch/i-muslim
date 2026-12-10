@@ -94,7 +94,10 @@ describe('1.4.0 defaults: the engine', () => {
     expect(r.adhkar).toEqual({ morning: true, evening: true, morningMin: 15, eveningMin: 15 })
     expect(r.extra).toMatchObject({ friday: true, fastBid: true, fastMonThu: true, nameDay: true, fridayMin: 60, fastBidMin: 30, fastMonThuMin: 30, nameDayMin: 30 })
     expect(r.occ).toEqual({ on: true, off: [] })
-    expect(r.fajr).toEqual({ on: true, sound: 'default' })
+    // «منبّه الفجر» is not a read-time default (device.ts leaves Fajr out of the «always» alarms while it reads on): the
+    // journey's switch sets it, saved on only after the native alarm is enabled
+    expect(D.isManaged('muslim.fajrAlarm.v1')).toBe(false)
+    expect(r.fajr.on).toBe(false)
     expect(D.defaultedKeys(s).sort()).toEqual([...D.MANAGED_KEYS].sort())
     // nothing was written for the defaults: no key reaches iCloud or the backup as the person's choice
     expect([...s.m.keys()]).toEqual([D.FIRST_RUN_KEY])
@@ -167,7 +170,7 @@ describe('1.4.0 defaults: the person\'s choices', () => {
     expect(r).toEqual({ v: 140, kind: 'upgrade', at: NOW.toISOString() })
     // a second launch reads the record, never classifies again (even with the keys gone)
     expect(D.classifyInstall(new MemStorage({ [D.FIRST_RUN_KEY]: JSON.stringify(r) }), [], new Date())).toEqual(r)
-    expect(D.noteTouched(s)).toEqual(new Set(['muslim.push.v1', 'muslim.fajrAlarm.v1', 'muslim.extraReminders.v1']))
+    expect(D.noteTouched(s)).toEqual(new Set(['muslim.push.v1', 'muslim.extraReminders.v1']))
     // before the notice: everything as in 1.3.4
     const before = viaDefaults(s)
     expect(before.push.bells).toEqual(['fajr', 'maghrib'])
@@ -243,5 +246,59 @@ describe('1.4.0 defaults: iOS\'s 64 (no scheduling change: the planner as it is,
     const days = fullDays(plan)
     console.log(`defaults140: with pre-alert and iqama the 64 hold ${days} whole days of the five prayers`)
     expect(days).toBeLessThan(7)
+  })
+})
+
+describe('1.4.0 defaults: the journey\'s rows (the boards\' «يعمل الآن»)', () => {
+  it('a fresh install lists all four; an update only those still defaulted', () => {
+    const s = new MemStorage()
+    D.classifyInstall(s, [], NOW)
+    expect(D.journeyRows(s)).toEqual(['adhan', 'adhkar', 'reminders', 'name'])
+    const u = new MemStorage(V134)
+    D.classifyInstall(u, [...u.m.keys()], NOW)
+    D.noteTouched(u)
+    // 1.3.4's person chose the bells and the extra reminders: only the adhkar and the seasons are new to them
+    expect(D.journeyRows(u)).toEqual(['adhkar', 'reminders'])
+  })
+
+  it('a row switched off on the notice is saved as the person\'s (touched, off); a row left on writes nothing', () => {
+    const s = new MemStorage({ 'muslim.welcome.v1': '1' })
+    D.classifyInstall(s, [...s.m.keys()], NOW)
+    D.acceptDefaults(s, NOW)
+    expect(D.declineRows(s, ['adhkar', 'name']).sort()).toEqual(['muslim.adhkarReminders.v1', 'muslim.extraReminders.v1'])
+    const r = viaDefaults(s)
+    expect(r.adhkar.morning || r.adhkar.evening).toBe(false)
+    expect(r.extra).toMatchObject({ friday: true, fastBid: true, fastMonThu: true, nameDay: false })
+    expect(r.push.bells).toHaveLength(5)
+    expect(r.occ.on).toBe(true)
+    expect(D.touchedKeys(s)).toEqual(new Set(['muslim.adhkarReminders.v1', 'muslim.extraReminders.v1']))
+    expect(s.getItem('muslim.push.v1')).toBeNull()
+    // «الجمعة وأيام الصيام والمواسم» off: the three reminders and the seasons
+    const t = new MemStorage()
+    D.classifyInstall(t, [], NOW)
+    D.declineRows(t, ['reminders'])
+    const q = viaDefaults(t)
+    expect(q.extra).toMatchObject({ friday: false, fastBid: false, fastMonThu: false, nameDay: true })
+    expect(q.occ.on).toBe(false)
+  })
+
+  it('a key the person already chose is never written by a row', () => {
+    const u = new MemStorage(V134)
+    D.classifyInstall(u, [...u.m.keys()], NOW)
+    D.noteTouched(u)
+    const before = u.getItem('muslim.push.v1')
+    D.declineRows(u, ['adhan', 'name'])
+    expect(u.getItem('muslim.push.v1')).toBe(before)
+    expect(JSON.parse(u.getItem('muslim.extraReminders.v1')!).friday).toBe(true)
+  })
+})
+
+describe('1.4.0 defaults: the launch while the flag is off', () => {
+  it('bootDefaults and journeyWanted do nothing (no key written, no journey) with DEFAULTS_LIVE off', async () => {
+    LS.clear()
+    const B = await import('../../web/src/native/defaults-boot')
+    B.bootDefaults()
+    expect(LS.getItem(D.FIRST_RUN_KEY)).toBeNull()
+    expect(B.journeyWanted()).toBe(false)
   })
 })
