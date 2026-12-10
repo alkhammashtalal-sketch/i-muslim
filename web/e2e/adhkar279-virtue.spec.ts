@@ -182,11 +182,17 @@ for (const lang of ['ar', 'en'] as const) {
 // batch 2's 5882, whose block there is batch 3's). Then «أذكار المواقف»: a situation's page with its virtue (6272 at the adhan, 6270 by the sick,
 // its condition kept), and none under «إني صائم» (65525).
 const OUT_3B = ['5403', '6014', '66069', '65525', '3546', '6185', '4498']
+/** A language of the packs: its own words of the virtue block, as the app loads them (web/src/i18n/packs/<lang>.json). */
+const packed = (lang: string) =>
+  (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, `../src/i18n/packs/${lang}.json`), 'utf8')) as Record<string, Record<string, string>>)['web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT']
 type V3 = V & { at?: string; batch?: number }
 const own = (id: string) => (virtues.virtues as V3[]).find((v) => v.id === id && !v.at)
-for (const lang of ['ar', 'en'] as const) {
+// ar, en, and (3b review) a right-to-left and a left-to-right language of the packs, fa and de: the reworded line in each
+for (const lang of ['ar', 'en', 'fa', 'de'] as const) {
   test(`${lang}: batch 3b, «فضله» under the categories 308, 313 and 465 and on the situations' pages, in the preview`, async ({ page }) => {
-    const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang] }
+    const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang], ...(lang === 'fa' || lang === 'de' ? packed(lang) : {}) }
+    // 3b review: the reworded line, never «لم يثبت» or its old equivalent
+    expect(s.virtueNone, lang).not.toMatch(/لم يثبت|is established|ثابت نشده|belegt/)
     // hidden until the coordinator's review
     await open(page, lang, 'morning')
     await page.getByTestId('chip-308').click()
@@ -217,7 +223,7 @@ for (const lang of ['ar', 'en'] as const) {
         if (v!.kind === 'stated') await expect(block.locator('.dhikr-virtue-words').first()).toHaveText(`«${v!.words!.join(' … ')}»`)
         else if (v!.kind === 'other') {
           // 3b review §5: another hadith's virtue for the same dhikr, «من حديث آخر»
-          await expect(block.locator('p.none')).toHaveText(s.virtueOther)
+          await expect(block.locator('p.none').first()).toHaveText(s.virtueOther)
           await expect(block.locator('.dhikr-virtue-words').first()).toHaveText(`«${(v as { other?: { words: string[] } }).other!.words.join(' … ')}»`)
         } else await expect(block.locator('.dhikr-virtue-none')).toHaveText(s.virtueNone)
         // a category names no time
