@@ -2060,7 +2060,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Njegova vrijednost",
-  "virtueNone": "Za njega nije potvrđena posebna vrijednost; vrijednost spominjanja Allaha općenito:",
+  "virtueNone": "Ovaj hadis ne spominje za njega posebnu vrijednost; vrijednost spominjanja Allaha općenito:",
   "virtueOther": "Iz drugog hadisa:",
   "virtueCount": "Broj: {times}",
   "virtueWhen": "Vrijeme: {when}",

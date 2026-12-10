@@ -2100,7 +2100,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Ọla rẹ",
-  "virtueNone": "Kò sí ọla pàtàkì kan tí ó fìdí múlẹ̀ fún un; ọla ìrántí Allāhu ní gbogbogbò:",
+  "virtueNone": "Hadiisi yìí kò mẹ́nu ba ọla pàtàkì kan fún un; ọla ìrántí Allāhu ní gbogbogbò:",
   "virtueOther": "Láti inú hadiisi mìíràn:",
   "virtueCount": "Iye: {times}",
   "virtueWhen": "Àsìkò: {when}",

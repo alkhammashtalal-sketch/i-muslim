@@ -2016,7 +2016,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "فەزڵەکەی",
-  "virtueNone": "فەزڵێکی تایبەتی بۆ نەسەلمێنراوە؛ فەزڵی زیکر بە گشتی:",
+  "virtueNone": "لەم فەرموودەیەدا فەزڵێکی تایبەتی بۆ باس نەکراوە؛ فەزڵی زیکر بە گشتی:",
   "virtueOther": "لە فەرموودەیەکی ترەوە:",
   "virtueCount": "ژمارە: {times}",
   "virtueWhen": "کات: {when}",

@@ -2003,7 +2003,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "その徳",
-  "virtueNone": "これに特別な徳は確立されていません。アッラーを念じること全般の徳：",
+  "virtueNone": "このハディースには、これに特別な徳は述べられていません。アッラーを念じること全般の徳：",
   "virtueOther": "別のハディースから：",
   "virtueCount": "回数：{times}",
   "virtueWhen": "時：{when}",

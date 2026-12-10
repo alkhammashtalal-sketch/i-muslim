@@ -237,7 +237,8 @@ const VIRTUES = [
   { id: '10407', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
   { id: '65951', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
 ]
-/** The general proof under «لم يثبت له فضل خاص»: the dhikr of Allah in general (متفق عليه). */
+/** The general proof under «لم يُذكر له في هذا الحديث فضلٌ خاص» (3b review; before, «لم يثبت له فضل خاص»): the dhikr of
+ *  Allah in general (متفق عليه). */
 const GENERAL = { id: '4177', words: ['مثل الذي يذكر ربه والذي لا يذكر ربه، مثل الحي والميت'] }
 
 // ---- What we choose (§2): by list, the sources' words on its time. ----

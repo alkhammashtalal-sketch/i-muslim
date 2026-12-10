@@ -2014,7 +2014,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "فضیلت آن",
-  "virtueNone": "فضیلت خاصی برای آن ثابت نشده است؛ فضیلت ذکر به‌طور عام:",
+  "virtueNone": "در این حدیث فضیلت خاصی برای آن ذکر نشده است؛ فضیلت ذکر به‌طور عام:",
   "virtueOther": "از حدیثی دیگر:",
   "virtueCount": "تعداد: {times}",
   "virtueWhen": "وقت: {when}",

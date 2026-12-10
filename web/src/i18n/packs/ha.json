@@ -2079,7 +2079,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Falalarsa",
-  "virtueNone": "Babu wata falala ta musamman da ta tabbata gare shi; falalar ambaton Allah gaba ɗaya:",
+  "virtueNone": "Wannan Hadisi bai ambaci wata falala ta musamman gare shi ba; falalar ambaton Allah gaba ɗaya:",
   "virtueOther": "Daga wani hadisi:",
   "virtueCount": "Adadi: {times}",
   "virtueWhen": "Lokaci: {when}",

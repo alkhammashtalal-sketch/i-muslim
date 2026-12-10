@@ -2039,7 +2039,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Onun fəziləti",
-  "virtueNone": "Onun üçün xüsusi fəzilət sabit olmayıb; ümumən zikrin fəziləti:",
+  "virtueNone": "Bu hədisdə onun üçün xüsusi fəzilət zikr olunmayıb; ümumən zikrin fəziləti:",
   "virtueOther": "Başqa bir hədisdən:",
   "virtueCount": "Say: {times}",
   "virtueWhen": "Vaxt: {when}",

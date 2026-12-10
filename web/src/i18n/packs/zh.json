@@ -1990,7 +1990,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "其贵",
-  "virtueNone": "此记念词没有确证的特别贵处；记念真主的一般贵处：",
+  "virtueNone": "此圣训未提及此记念词的特别贵处；记念真主的一般贵处：",
   "virtueOther": "出自另一段圣训：",
   "virtueCount": "次数：{times}",
   "virtueWhen": "时间：{when}",

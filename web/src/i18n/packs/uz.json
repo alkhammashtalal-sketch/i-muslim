@@ -2021,7 +2021,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Унинг фазилати",
-  "virtueNone": "Унга хос фазилат собит бўлмаган; умуман зикрнинг фазилати:",
+  "virtueNone": "Бу ҳадисда унга хос фазилат зикр қилинмаган; умуман зикрнинг фазилати:",
   "virtueOther": "Бошқа ҳадисдан:",
   "virtueCount": "Сони: {times}",
   "virtueWhen": "Вақти: {when}",

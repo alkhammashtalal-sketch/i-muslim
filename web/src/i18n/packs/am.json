@@ -2015,7 +2015,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "ትሩፋቱ",
-  "virtueNone": "ለእርሱ የተረጋገጠ ልዩ ትሩፋት የለም፤ በአጠቃላይ አላህን የማውሳት ትሩፋት፦",
+  "virtueNone": "ይህ ሐዲሥ ለእርሱ ልዩ ትሩፋት አልጠቀሰም፤ በአጠቃላይ አላህን የማውሳት ትሩፋት፦",
   "virtueOther": "ከሌላ ሐዲሥ፦",
   "virtueCount": "ብዛት፦ {times}",
   "virtueWhen": "ጊዜ፦ {when}",

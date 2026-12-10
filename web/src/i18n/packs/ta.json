@@ -2023,7 +2023,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "இதன் சிறப்பு",
-  "virtueNone": "இதற்கென்று தனிச் சிறப்பு உறுதியாகவில்லை; பொதுவாக திக்ரின் சிறப்பு:",
+  "virtueNone": "இந்த ஹதீஸில் இதற்கென்று தனிச் சிறப்பு குறிப்பிடப்படவில்லை; பொதுவாக திக்ரின் சிறப்பு:",
   "virtueOther": "மற்றொரு ஹதீஸிலிருந்து:",
   "virtueCount": "எண்ணிக்கை: {times}",
   "virtueWhen": "நேரம்: {when}",

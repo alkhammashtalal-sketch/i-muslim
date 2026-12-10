@@ -2138,7 +2138,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Seine Vorzüglichkeit",
-  "virtueNone": "Für ihn ist keine besondere Vorzüglichkeit belegt; die Vorzüglichkeit des Gedenkens Allahs allgemein:",
+  "virtueNone": "Dieser Hadith nennt für ihn keine besondere Vorzüglichkeit; die Vorzüglichkeit des Gedenkens Allahs allgemein:",
   "virtueOther": "Aus einem anderen Hadith:",
   "virtueCount": "Anzahl: {times}",
   "virtueWhen": "Zeit: {when}",

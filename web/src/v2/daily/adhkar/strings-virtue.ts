@@ -36,7 +36,7 @@ export type VirtueStrings = {
 
 const ar: VirtueStrings = {
   virtueLabel: 'فضله',
-  virtueNone: 'لم يثبت له فضل خاص، وفضل الذكر عمومًا:',
+  virtueNone: 'لم يُذكر له في هذا الحديث فضلٌ خاص، وفضل الذكر عمومًا:',
   virtueOther: 'من حديث آخر:',
   virtueCount: 'العدد: {times}',
   virtueWhen: 'الوقت: {when}',
@@ -55,7 +55,7 @@ const ar: VirtueStrings = {
 
 const en: VirtueStrings = {
   virtueLabel: 'Its virtue',
-  virtueNone: 'No particular virtue of it is established; the virtue of remembering Allah in general:',
+  virtueNone: 'This hadith names no particular virtue for it; the virtue of remembering Allah in general:',
   virtueOther: 'From another hadith:',
   virtueCount: 'Count: {times}',
   virtueWhen: 'Time: {when}',
@@ -74,7 +74,7 @@ const en: VirtueStrings = {
 
 const ur: VirtueStrings = {
   virtueLabel: 'اس کی فضیلت',
-  virtueNone: 'اس کی کوئی خاص فضیلت ثابت نہیں، اور عمومی طور پر ذکر کی فضیلت:',
+  virtueNone: 'اس حدیث میں اس کی کوئی خاص فضیلت مذکور نہیں، اور عمومی طور پر ذکر کی فضیلت:',
   virtueOther: 'ایک دوسری حدیث سے:',
   virtueCount: 'تعداد: {times}',
   virtueWhen: 'وقت: {when}',
@@ -93,7 +93,7 @@ const ur: VirtueStrings = {
 
 const id: VirtueStrings = {
   virtueLabel: 'Keutamaannya',
-  virtueNone: 'Tidak ada keutamaan khusus yang tetap baginya; keutamaan zikir secara umum:',
+  virtueNone: 'Hadis ini tidak menyebutkan keutamaan khusus baginya; keutamaan zikir secara umum:',
   virtueOther: 'Dari hadis lain:',
   virtueCount: 'Jumlah: {times}',
   virtueWhen: 'Waktu: {when}',
@@ -112,7 +112,7 @@ const id: VirtueStrings = {
 
 const ms: VirtueStrings = {
   virtueLabel: 'Kelebihannya',
-  virtueNone: 'Tiada kelebihan khusus yang sabit baginya; kelebihan zikir secara umum:',
+  virtueNone: 'Hadis ini tidak menyebut kelebihan khusus baginya; kelebihan zikir secara umum:',
   virtueOther: 'Daripada hadis lain:',
   virtueCount: 'Bilangan: {times}',
   virtueWhen: 'Waktu: {when}',
@@ -131,7 +131,7 @@ const ms: VirtueStrings = {
 
 const tr: VirtueStrings = {
   virtueLabel: 'Fazileti',
-  virtueNone: 'Ona özel bir fazilet sabit olmamıştır; genel olarak zikrin fazileti:',
+  virtueNone: 'Bu hadis ona özel bir fazilet zikretmez; genel olarak zikrin fazileti:',
   virtueOther: 'Başka bir hadisten:',
   virtueCount: 'Sayı: {times}',
   virtueWhen: 'Vakit: {when}',
@@ -150,7 +150,7 @@ const tr: VirtueStrings = {
 
 const fr: VirtueStrings = {
   virtueLabel: 'Son mérite',
-  virtueNone: 'Aucun mérite particulier n’est établi pour lui ; le mérite du rappel d’Allah en général :',
+  virtueNone: 'Ce hadith ne lui mentionne aucun mérite particulier ; le mérite du rappel d’Allah en général :',
   virtueOther: 'D’un autre hadith :',
   virtueCount: 'Nombre : {times}',
   virtueWhen: 'Moment : {when}',
@@ -169,7 +169,7 @@ const fr: VirtueStrings = {
 
 const es: VirtueStrings = {
   virtueLabel: 'Su mérito',
-  virtueNone: 'No consta para él un mérito particular; el mérito del recuerdo de Allah en general:',
+  virtueNone: 'Este hadiz no menciona para él un mérito particular; el mérito del recuerdo de Allah en general:',
   virtueOther: 'De otro hadiz:',
   virtueCount: 'Número: {times}',
   virtueWhen: 'Momento: {when}',
@@ -188,7 +188,7 @@ const es: VirtueStrings = {
 
 const bn: VirtueStrings = {
   virtueLabel: 'এর ফযীলত',
-  virtueNone: 'এর বিশেষ কোনো ফযীলত প্রমাণিত নয়; সাধারণভাবে যিকিরের ফযীলত:',
+  virtueNone: 'এই হাদীসে এর বিশেষ কোনো ফযীলত উল্লেখ করা হয়নি; সাধারণভাবে যিকিরের ফযীলত:',
   virtueOther: 'অন্য একটি হাদীস থেকে:',
   virtueCount: 'সংখ্যা: {times}',
   virtueWhen: 'সময়: {when}',
@@ -207,7 +207,7 @@ const bn: VirtueStrings = {
 
 const hi: VirtueStrings = {
   virtueLabel: 'इसकी फ़ज़ीलत',
-  virtueNone: 'इसकी कोई ख़ास फ़ज़ीलत साबित नहीं; आम तौर पर ज़िक्र की फ़ज़ीलत:',
+  virtueNone: 'इस हदीस में इसकी कोई ख़ास फ़ज़ीलत बयान नहीं हुई; आम तौर पर ज़िक्र की फ़ज़ीलत:',
   virtueOther: 'एक दूसरी हदीस से:',
   virtueCount: 'संख्या: {times}',
   virtueWhen: 'समय: {when}',

@@ -2023,7 +2023,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "അതിന്റെ ശ്രേഷ്ഠത",
-  "virtueNone": "ഇതിന് പ്രത്യേക ശ്രേഷ്ഠത സ്ഥിരപ്പെട്ടിട്ടില്ല; പൊതുവായി ദിക്റിന്റെ ശ്രേഷ്ഠത:",
+  "virtueNone": "ഈ ഹദീസിൽ ഇതിന് പ്രത്യേക ശ്രേഷ്ഠത പറഞ്ഞിട്ടില്ല; പൊതുവായി ദിക്റിന്റെ ശ്രേഷ്ഠത:",
   "virtueOther": "മറ്റൊരു ഹദീസിൽ നിന്ന്:",
   "virtueCount": "എണ്ണം: {times}",
   "virtueWhen": "സമയം: {when}",

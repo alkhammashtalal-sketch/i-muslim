@@ -2061,7 +2061,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Fadligiisa",
-  "virtueNone": "Fadli gaar ah looma sugin; fadliga xusidda Alle guud ahaan:",
+  "virtueNone": "Xadiiskani ma sheegin fadli gaar ah oo loogu talagalay; fadliga xusidda Alle guud ahaan:",
   "virtueOther": "Xadiis kale:",
   "virtueCount": "Tirada: {times}",
   "virtueWhen": "Waqtiga: {when}",

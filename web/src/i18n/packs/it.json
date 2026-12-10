@@ -2174,7 +2174,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Il suo merito",
-  "virtueNone": "Non è attestato per esso un merito particolare; il merito del ricordo di Allah in generale:",
+  "virtueNone": "Questo hadith non menziona per esso un merito particolare; il merito del ricordo di Allah in generale:",
   "virtueOther": "Da un altro hadith:",
   "virtueCount": "Numero: {times}",
   "virtueWhen": "Momento: {when}",

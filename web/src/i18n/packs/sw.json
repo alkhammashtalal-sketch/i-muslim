@@ -2069,7 +2069,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Fadhila yake",
-  "virtueNone": "Haijathibiti fadhila maalumu kwake; fadhila ya kumdhukuru Allah kwa ujumla:",
+  "virtueNone": "Hadithi hii haitaji fadhila maalumu kwake; fadhila ya kumdhukuru Allah kwa ujumla:",
   "virtueOther": "Kutoka hadithi nyingine:",
   "virtueCount": "Idadi: {times}",
   "virtueWhen": "Wakati: {when}",

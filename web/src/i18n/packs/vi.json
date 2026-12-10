@@ -2124,7 +2124,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Ân phúc của nó",
-  "virtueNone": "Không có ân phúc riêng nào được xác lập cho nó; ân phúc của việc tụng niệm Allah nói chung:",
+  "virtueNone": "Hadith này không nêu ân phúc riêng nào cho nó; ân phúc của việc tụng niệm Allah nói chung:",
   "virtueOther": "Từ một Hadith khác:",
   "virtueCount": "Số lần: {times}",
   "virtueWhen": "Thời gian: {when}",

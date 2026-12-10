@@ -2115,7 +2115,7 @@
  },
  "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT": {
   "virtueLabel": "Ang kainaman nito",
-  "virtueNone": "Walang napagtibay na natatanging kainaman nito; ang kainaman ng pag-alaala kay Allāh sa pangkalahatan:",
+  "virtueNone": "Walang binanggit ang ḥadīth na ito na natatanging kainaman nito; ang kainaman ng pag-alaala kay Allāh sa pangkalahatan:",
   "virtueOther": "Mula sa ibang ḥadīth:",
   "virtueCount": "Bilang: {times}",
   "virtueWhen": "Oras: {when}",
