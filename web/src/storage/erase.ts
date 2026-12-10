@@ -34,6 +34,7 @@ export const ACTIVITY_KEYS: readonly string[] = [
   'muslim.prayed.v1', // «صليت»
   'muslim.qada.v1',
   'muslim.shortcuts.order.v1', // «يومك»: the buttons' order
+  'muslim.shortcuts.goalsRow.v1', // «يومك»: «أهدافي» moved once into the first row (Ramadan 1.4.0)
   'muslim.today.state.v1', // «حالي اليوم»
   'muslim.wird.v1', // the memorisation plan
   'muslim.wird.cards.v1', // the hadiths' review cards
@@ -103,6 +104,8 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.preAlert.v1',
   'muslim.push.v1',
   'muslim.storyNotif.v1', // «قصة وفائدة» (add-on 0072-add246 §4, native/alert-prefs.ts)
+  'muslim.suhoor.v1', // «منبّه السحور» (Ramadan 1.4.0, native/suhoor.ts)
+  'muslim.suhoor.used', // the suhoor alarm was turned on once on this device (native/suhoor-device.ts)
   'muslim.wirdReminder.v1',
 ]
 /** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), and when this device

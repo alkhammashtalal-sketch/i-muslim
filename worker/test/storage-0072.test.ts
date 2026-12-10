@@ -31,6 +31,10 @@ const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as co
 const JUZ_KEYS = Array.from({ length: 30 }, (_, i) => `imuslim.hifz.j${String(i + 1).padStart(2, '0')}.v1`)
 const INVENTORY = [
   'ask.pending',
+  // Ramadan 1.4.0: «منبّه السحور» (native/suhoor.ts, suhoor-device.ts) and «أهدافي»'s one move into the first row
+  'muslim.suhoor.v1',
+  'muslim.suhoor.used',
+  'muslim.shortcuts.goalsRow.v1',
   'imuslim.downloads.queue.v1',
   'imuslim.downloads.v1',
   'imuslim.hifz.v1',
@@ -207,7 +211,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(80)
+    expect(INVENTORY).toHaveLength(83)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

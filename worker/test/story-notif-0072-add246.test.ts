@@ -144,7 +144,8 @@ describe('2. the limits: quiet hours, prayer times, frequency, count', () => {
       expect(a.id).toBe(alertId(days[k], 'story'))
       expect(new Date(a.at).toISOString().slice(11, 16)).toBe('07:00') // 10:00 in Riyadh
     }
-    expect(ALL_KINDS[ALL_KINDS.length - 1]).toBe('story')
+    // the suhoor appended after it (Ramadan 1.4.0), so the story's slot is where it was
+    expect(ALL_KINDS.slice(-2)).toEqual(['story', 'suhoor'])
     expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS)
   })
   it('the time has passed today: from tomorrow', () => {
