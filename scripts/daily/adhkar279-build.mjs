@@ -84,8 +84,9 @@ const VIRTUES = [
   // Batch 3a (add279 §4, ramadan148 10 Dec 2026): the sections of HadeethEnc's categories on the adhkar page — 302 (the
   // general adhkar), 303 (the home), 306 (the mosque), 307 (hardship). `batch: 3`: hidden until the coordinator writes
   // `batch3Status` «reviewed» after the independent review (r140/adhkar-batch3-review-packet.md). Not here: 5511 (its
-  // hadith warns of a gathering with no dhikr; it names no dhikr with a reward) and 5473 (HadeethEnc's class «accepted»,
-  // «إسناده صحيح», is not sahih or hasan in this file's rule).
+  // hadith warns of a gathering with no dhikr; it names no dhikr with a reward).
+  // 3a review (r140/adhkar-batch3a-review.md): 3037's words with their condition; 5473 («إسناده صحيح», CLAUDE.md §3
+  // rule 10) `none`, its reward sentence the explainer's, not the hadith's; 3504's explanation paragraph 0 (18 languages).
   { id: '3567', batch: 3, kind: 'stated', words: ['أفضل الذكر: لا إله إلا الله، وأفضل الدعاء: الحمد لله'], explain: { field: 'hints', index: 0 } },
   { id: '5475', batch: 3, kind: 'stated', words: ['أحب الكلام إلى الله أربع'] },
   { id: '5477', batch: 3, kind: 'stated', words: ['الباقيات الصالحات'], explain: { field: 'hints', index: 1 } },
@@ -95,13 +96,14 @@ const VIRTUES = [
   { id: '65906', batch: 3, kind: 'stated', words: ['وجبت له الجنة'], explain: { field: 'hints', index: 0 } },
   { id: '65910', batch: 3, kind: 'stated', words: ['فإن هؤلاء تجمع لك دنياك وآخرتك'], explain: { field: 'hints', index: 0 } },
   { id: '65928', batch: 3, kind: 'stated', words: ['من صلى علي واحدة صلى الله عليه عشرا'], explain: { field: 'hints', index: 0 } },
-  { id: '3037', batch: 3, kind: 'stated', words: ['قال الشيطان: لا مبيت لكم، ولا عشاء'], explain: { field: 'hints', index: 0 } },
-  { id: '3504', batch: 3, kind: 'stated', words: ['هديت وكفيت ووقيت، وتنحى عنه الشيطان'], explain: { field: 'hints', index: 1 } },
+  { id: '3037', batch: 3, kind: 'stated', words: ['إذا دخل الرجل بيته، فذكر الله عند دخوله وعند طعامه، قال الشيطان: لا مبيت لكم، ولا عشاء'], explain: { field: 'hints', index: 0 } },
+  { id: '3504', batch: 3, kind: 'stated', words: ['هديت وكفيت ووقيت، وتنحى عنه الشيطان'], explain: { field: 'explanation', index: 0 } },
   { id: '8294', batch: 3, kind: 'stated', words: ['حفظ مني سائر اليوم'], explain: { field: 'hints', index: 0 } },
   { id: '65092', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '4949', batch: 3, kind: 'none', explain: { field: 'hints', index: 4 } },
   { id: '5024', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
   { id: '5141', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
+  { id: '5473', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
 ]
 /** The general proof under «لم يثبت له فضل خاص»: the dhikr of Allah in general (متفق عليه). */
 const GENERAL = { id: '4177', words: ['مثل الذي يذكر ربه والذي لا يذكر ربه، مثل الحي والميت'] }
@@ -203,6 +205,11 @@ async function readRows(ids) {
   return rows
 }
 
+/** CLAUDE.md §3 rule 10: «إسناده صحيح» and «إسناده حسن» shown as sahih and hasan, «سنده صحيح» as «إسناده صحيح» (HadeethEnc's
+ *  class `accepted`, by its grade exactly; 3a review). Weak, fabricated and mawquf rows stay out. */
+export const SOUND_ISNAD = ['إسناده صحيح', 'إسناده حسن', 'سنده صحيح']
+export const sound = (r) => !r.mawquf && (['sahih', 'hasan'].includes(r.class) || (r.class === 'accepted' && SOUND_ISNAD.includes(String(r.grade ?? '').trim())))
+
 const hdeUrl = (id) => `https://hadeethenc.com/ar/browse/hadith/${id}`
 
 export async function build() {
@@ -212,7 +219,7 @@ export async function build() {
   const ar = (id) => {
     const r = rows.get(id)?.get('ar')
     if (!r) throw new Error(`hadith ${id}: no Arabic row`)
-    if (!['sahih', 'hasan'].includes(r.class) || r.mawquf) throw new Error(`hadith ${id}: ${r.class}${r.mawquf ? ' mawquf' : ''}, not sahih or hasan marfu'`)
+    if (!sound(r)) throw new Error(`hadith ${id}: ${r.class} «${r.grade}»${r.mawquf ? ' mawquf' : ''}, not sahih or hasan marfu'`)
     return r
   }
   const binbaz = JSON.parse(fs.readFileSync(BINBAZ, 'utf8'))

@@ -51,7 +51,8 @@ if (HAS_HADITH)
     const r = JSON.parse(l) as Row
     if (r.lang === 'ar' && !ar.has(r.id)) ar.set(r.id, r)
   }
-const sound = (r: Row) => ['sahih', 'hasan'].includes(r.class) && !r.mawquf
+// CLAUDE.md §3 rule 10 (3a review): «إسناده صحيح», «إسناده حسن» and «سنده صحيح» (HadeethEnc's class `accepted`) shown as sahih and hasan
+const sound = (r: Row) => !r.mawquf && (['sahih', 'hasan'].includes(r.class) || (r.class === 'accepted' && ['إسناده صحيح', 'إسناده حسن', 'سنده صحيح'].includes(r.grade.trim())))
 /** The lists' rows as the server sends them, every highlight entry's segments (the proposed too, by the preview). */
 const rows = () => {
   const hl = new Map(highlights.map((h) => [h.id, h.segments]))
@@ -134,16 +135,18 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     expect([virtues.general.grade, virtues.general.attribution]).toEqual([g.grade, g.attribution])
     for (const w of virtues.general.words) expect(g.hadeeth).toContain(w)
   })
-  it.runIf(HAS_HADITH)('batch 3a (ramadan148): one entry each for the hadiths of HadeethEnc\'s categories 302, 303, 306 and 307 on the page, but 5511 (a warning) and 5473 («إسناده صحيح», not sahih or hasan here)', () => {
+  it.runIf(HAS_HADITH)('batch 3a (ramadan148): one entry each for the hadiths of HadeethEnc\'s categories 302, 303, 306 and 307 on the page, but 5511 (a warning); 5473 («إسناده صحيح», rule 10) in, as `none` (3a review)', () => {
     const b3 = virtues.virtues.filter((v) => v.batch === 3)
     expect(new Set(b3.map((v) => v.id)).size).toBe(b3.length)
-    expect(b3.length).toBe(16)
+    expect(b3.length).toBe(17)
     for (const v of b3) {
       expect(v.at, v.id).toBeUndefined()
       expect(ar.get(v.id)!.categories?.some((c) => ['302', '303', '306', '307'].includes(c)), v.id).toBe(true)
     }
     expect(b3.map((v) => v.id)).not.toContain('5511')
-    expect(b3.map((v) => v.id)).not.toContain('5473')
+    expect(b3.find((v) => v.id === '5473')?.kind).toBe('none')
+    // 3a review: 3037's reward with its condition, the meal's dhikr
+    expect(b3.find((v) => v.id === '3037')!.words!.join('')).toContain('طَعَامِهِ')
   })
   it('batch 3 hidden until the coordinator writes «reviewed» in batch3Status (after its own review), or in a test\'s preview; batches 1–2 untouched', async () => {
     expect(['proposed', 'reviewed']).toContain(virtues.batch3Status)
