@@ -6,6 +6,14 @@
   "url": "https://hadeethenc.com/sw/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "Ni sunna kumtaja Mwenyezi Mungu wakati wa kuingia nyumbani na wakati wa chakula, kwani Shetani hulala ndani ya majumba, na hula katika chakula cha wenye nyumba ikiwa hawatomtaja Mwenyezi Mungu Mtukufu.",
+   "version": "v1.18.0"
+  },
+  "3567:hints:0": {
+   "text": "Himizo la kukithirisha kumtaja Allah kwa neno la tauhidi (Laa ilaaha illa llaah), na kuomba kupitia himidi (Shukurani kwa Allah).",
+   "version": "v1.18.0"
+  },
   "3731:hints:1": {
    "text": "Kumtaja Mwenyezi Mungu Mtukufu kunaleta uchangamfu katika nafsi na kunakunjua kifua, na hufukuza uvivu na kupoa, na huondoa matatizo na hasira; kwa sababu humfukuza shetani, na hili ni katika wasi wasi wake.",
    "version": "v1.18.0"
@@ -18,6 +26,10 @@
    "text": "Na kutoka kwa Abuu Musa -radhi za Allah ziwe juu yake- amesema: Amesema Mtume wa Mwenyezi Mungu -rehema na amani ziwe juu yake: \"Mfano wa yule anayemtaja Mola wake na yule asiyemtaja Mola wake, ni mfano wa aliyehai na aliyekufa\", Na tamko la Muslim: \"Mfano wa nyumba anayotajwa Mwenyezi Mungu ndani yake, na nyumba asiyotajwa Mwenyezi Mungu ndani yake, ni mfano wa aliyehai na aliyekufa\".",
    "version": "v1.18.0"
   },
+  "5141:hints:1": {
+   "text": "Kupendeza kuomba dua hii wakati wa matatizo.",
+   "version": "v1.18.0"
+  },
   "5485:hints:4": {
    "text": "Dalili ikionyesha kuwa dhikri inamuda maalum wakati wa usiku kama kusoma aya mbili za mwisho katika suratul baqara basi hii inakuwa ni baada ya kuzama kwa Jua.",
    "version": "v1.18.0"
@@ -28,6 +40,10 @@
   },
   "5503:hints:1": {
    "text": "Nakuwa ni wajibu kwa mja apupie kumuomba Mwenyezi Mungu kwa dua hii; kwani ndio bwana wa dua zote za kuomba msamaha.",
+   "version": "v1.18.0"
+  },
+  "5507:hints:1": {
+   "text": "Kumebainishwa upana wa rehama ya Allah kwa waja wake, kwani Yeye analipa kwa amali ndogo thawabu nyingi.",
    "version": "v1.18.0"
   },
   "5508:hints:4": {
@@ -54,12 +70,28 @@
    "text": "Amesema Assanadi: Kauli yake \"Ewe Mwenyezi Mungu nikinge na adhabu yako\" Inaonyesha kuwa inampasa mwenye akili aufanye usingizi kuwa nyenzo ya kukumbuka kifo na kufufuliwa kunakofuata baada yake.",
    "version": "v1.18.0"
   },
+  "6211:hints:0": {
+   "text": "Himizo la kumtaja Mwenyezi Mungu, nakuwa hilo linapendeka zaidi kuliko vyote vilivyochomozewa na jua.",
+   "version": "v1.18.0"
+  },
   "6274:hints:2": {
    "text": "Usiku huanza kwa kuzama jua, na humalizika kwa kuchomoza Alfajiri.",
    "version": "v1.18.0"
   },
   "65060:hints:0": {
    "text": "Ni sunna kusoma suratul Ikhlaas na Muawidhataini (Sura mbili za kinga) kabla ya kulala na kupuliza kwa sura hizo, na kupakaa sehemu aiwezayo katika mwili wake.",
+   "version": "v1.18.0"
+  },
+  "65092:hints:0": {
+   "text": "Sunna ya dua hii wakati wa kuingia msikitini na wakati wa kutoka.",
+   "version": "v1.18.0"
+  },
+  "65906:hints:0": {
+   "text": "Himizo la kusema dua hii, na kumebainishwa thawabu zinazoambatana nayo.",
+   "version": "v1.18.0"
+  },
+  "8294:hints:0": {
+   "text": "Fadhila za kuomba kwa dua hii wakati wa kuingia msikitini, nakuwa dua hii humkinga msemaji wake kutokana na Shetani siku nzima.",
    "version": "v1.18.0"
   }
  }

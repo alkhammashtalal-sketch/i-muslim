@@ -145,3 +145,33 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     expect(bad, `${lang}: off the middle by their ink`).toEqual([])
   })
 }
+
+// Batch 3a (ramadan148, 10 Dec 2026): «فضله» under the hadiths of HadeethEnc's categories on the page (302, 303, 306,
+// 307), the same block as the lists'; hidden until the coordinator writes batch3Status «reviewed», so seen here in the
+// preview. No «الوقت» line: a category names no time. 5511 has no entry (a warning, not a dhikr with a reward).
+for (const lang of ['ar', 'en'] as const) {
+  test(`${lang}: batch 3a, «فضله» under the general adhkar (302) in the preview`, async ({ page }) => {
+    await page.addInitScript(() => void ((globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview = true))
+    await open(page, lang, 'morning')
+    await page.getByTestId('chip-302').click()
+    const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang] }
+    for (const id of ['3567', '5475', '5477', '5507', '6211', '6273', '65906', '65910', '65928']) {
+      const v = V_OF.get(id)!
+      const block = page.getByTestId(`virtue-${id}`)
+      await expect(block, id).toHaveCount(1)
+      await expect(block.locator('.dhikr-virtue-words').first()).toHaveText(`«${v.words!.join(' … ')}»`)
+      await expect(page.getByTestId(`virtue-cond-${id}`)).toHaveCount(0)
+      await expect(block.locator('.dhikr-virtue-explain')).toHaveCount(v.explain ? 1 : 0)
+    }
+    await expect(page.getByTestId('virtue-5511')).toHaveCount(0)
+    expect(s.virtueLabel).toBeTruthy()
+    expect(await noSideScroll(page)).toBe(true)
+    if (SHOTS) {
+      fs.mkdirSync(SHOTS, { recursive: true })
+      await page.getByTestId('virtue-5507').scrollIntoViewIfNeeded()
+      await page.screenshot({ path: path.join(SHOTS, `batch3a-302-${lang}-5507.png`) })
+      await page.getByTestId('virtue-65906').scrollIntoViewIfNeeded()
+      await page.screenshot({ path: path.join(SHOTS, `batch3a-302-${lang}-65906.png`) })
+    }
+  })
+}

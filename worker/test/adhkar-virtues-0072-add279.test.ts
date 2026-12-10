@@ -24,8 +24,8 @@ vi.stubGlobal('localStorage', new MemStorage())
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = <T,>(rel: string) => JSON.parse(fs.readFileSync(path.join(ROOT, rel), 'utf8')) as T
 type Words = { id: string; words: string[]; grade: string; attribution: string; url: string }
-type Virtue = { id: string; at?: string; kind: 'stated' | 'other' | 'none'; words?: string[]; other?: Words; explain?: { field: string; index: number; text: string } }
-const virtues = read<{ status: string; general: Words; virtues: Virtue[] }>('data/adhkar-virtues.json')
+type Virtue = { id: string; at?: string; batch?: number; kind: 'stated' | 'other' | 'none'; words?: string[]; other?: Words; explain?: { field: string; index: number; text: string } }
+const virtues = read<{ status: string; batch3Status?: string; general: Words; virtues: Virtue[] }>('data/adhkar-virtues.json')
 type Say = { source: string; fatwa?: number; hadith?: string; field?: string; index?: number; cut?: boolean; url: string; text: string[] }
 const times = read<{ status: string; lists: Record<string, { differ?: boolean; say: Say[] }> }>('data/adhkar-times.json')
 const split = read<{ items: { id: string; parts: string[]; quran?: unknown; widget?: string; proposed?: string; extra?: boolean }[] }>('data/adhkar-split.json')
@@ -43,7 +43,7 @@ const { VIRTUE_TEXT } = await import('../../web/src/v2/daily/adhkar/strings-virt
 const { num } = await import('../../web/src/v2/daily/format')
 
 const strip = (s: string) => s.replace(/[ً-ْٰـ‌‍]/g, '').replace(/\s+/g, ' ').trim()
-type Row = { id: string; lang: string; hadeeth: string; grade: string; attribution: string; class: string; mawquf?: boolean }
+type Row = { id: string; lang: string; hadeeth: string; grade: string; attribution: string; class: string; mawquf?: boolean; categories?: string[] }
 const ids = new Set([...split.items.map((x) => x.id), virtues.general.id, ...virtues.virtues.flatMap((v) => [v.id, ...(v.other ? [v.other.id] : [])])])
 const ar = new Map<string, Row>()
 if (HAS_HADITH)
@@ -99,7 +99,8 @@ describe('the virtue of each dhikr (add279 §4)', () => {
   it('every dhikr of the three lists and (batch 2) of «النوم» and «الاستيقاظ» has its entry, and nothing else has one', () => {
     const sit = (id: string) => mawaqif.situations.find((x) => x.id === id)!.stages.flatMap((st) => st.items.map((it) => it.hadith))
     const want = new Set([...split.items.map((x) => x.id), ...sit('sleep'), ...sit('waking')])
-    expect([...new Set(virtues.virtues.map((v) => v.id))].sort()).toEqual([...want].sort())
+    // batch 3 (the categories' hadiths) apart: checked below by its categories
+    expect([...new Set(virtues.virtues.filter((v) => !v.batch).map((v) => v.id))].sort()).toEqual([...want].sort())
     // an entry for one situation names one the hadith is in (65913 on waking)
     for (const v of virtues.virtues) if (v.at) expect(sit(v.at), `${v.id}@${v.at}`).toContain(v.id)
     for (const v of virtues.virtues) {
@@ -132,6 +133,32 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     expect(g.class).toBe('sahih')
     expect([virtues.general.grade, virtues.general.attribution]).toEqual([g.grade, g.attribution])
     for (const w of virtues.general.words) expect(g.hadeeth).toContain(w)
+  })
+  it.runIf(HAS_HADITH)('batch 3a (ramadan148): one entry each for the hadiths of HadeethEnc\'s categories 302, 303, 306 and 307 on the page, but 5511 (a warning) and 5473 («إسناده صحيح», not sahih or hasan here)', () => {
+    const b3 = virtues.virtues.filter((v) => v.batch === 3)
+    expect(new Set(b3.map((v) => v.id)).size).toBe(b3.length)
+    expect(b3.length).toBe(16)
+    for (const v of b3) {
+      expect(v.at, v.id).toBeUndefined()
+      expect(ar.get(v.id)!.categories?.some((c) => ['302', '303', '306', '307'].includes(c)), v.id).toBe(true)
+    }
+    expect(b3.map((v) => v.id)).not.toContain('5511')
+    expect(b3.map((v) => v.id)).not.toContain('5473')
+  })
+  it('batch 3 hidden until the coordinator writes «reviewed» in batch3Status (after its own review), or in a test\'s preview; batches 1–2 untouched', async () => {
+    expect(['proposed', 'reviewed']).toContain(virtues.batch3Status)
+    const g = globalThis as { __adhkar279Preview?: boolean }
+    const { batch3Shown, virtueOf } = await import('../../web/src/v2/daily/adhkar/Virtue')
+    const reviewed = virtues.batch3Status === 'reviewed'
+    expect(batch3Shown()).toBe(reviewed)
+    expect(virtueOf('5507') !== null).toBe(reviewed)
+    expect(virtueOf('5503')?.kind).toBe('stated')
+    g.__adhkar279Preview = true
+    expect(batch3Shown()).toBe(true)
+    expect(virtueOf('5507')?.kind).toBe('stated')
+    delete g.__adhkar279Preview
+    const page = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/adhkar/Adhkar.tsx'), 'utf8')
+    expect(page).toMatch(/batch3Shown\(\) && <DhikrVirtue id=\{h\.id\}/)
   })
   it('shown only once the coordinator writes «reviewed» on each file (add279 §6), or in a test\'s preview', async () => {
     expect(['proposed', 'reviewed']).toContain(virtues.status)

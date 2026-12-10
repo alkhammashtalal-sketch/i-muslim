@@ -6,12 +6,28 @@
   "url": "https://hadeethenc.com/so/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "waxaa Suno ah dikriga Ilaahay marka Guriga la galayo iyo marka cuntada la cunaayo, waayo Shaydaanka ayaa ku hoyda Guryaha dadka degana Cuntadooda cuna hadii aan magaca Ilaahay lagu xusin.",
+   "version": "v1.19.0"
+  },
+  "3567:hints:0": {
+   "text": "Waxaa la isku boorinayaa in lagu badiyo dikriga Ilaahay erayga towxiidka, ducadana erayga Alxamdu lillaah.",
+   "version": "v1.19.0"
+  },
   "5503:hints:1": {
    "text": "Waxaa la gudboon Adoonka inuu ku dadaalo baryada uu Ilaahay  baryo inuu ducadaa ku baryo, waayo waa Boqorka istiqfaarta.",
    "version": "v1.19.0"
   },
+  "5507:hints:1": {
+   "text": "Waxaa cad Ilahay Raxmadiisa waasica ah ee uu siiyey Adoomadiisa, camal yar ayuu ku abaal marinayaa ajar weyn.",
+   "version": "v1.19.0"
+  },
   "6082:hints:0": {
    "text": "Waxaa Suno ah akhrinta Suurada Alikhlaas iyo labada  Suuradood ee Micwadateynka (Alfalaq, Anaas), Subaxii iyo Galabtii, waxayna xirsi xir ka tahay Shar oo dhan.",
+   "version": "v1.19.0"
+  },
+  "6211:hints:0": {
+   "text": "Waxaa laysku boorinayaa dikriga Ilaahay, isagaana laga jecel yahay waxay Qoraxdu u soo baxdo.",
    "version": "v1.19.0"
   },
   "6274:explanation:0": {
@@ -24,6 +40,10 @@
   },
   "65060:hints:0": {
    "text": "Waa suno akhrinta suuradaha saddexda ah ee: Alikhlaas iyo labada qul acuudu intaan la seexan iyo in lagu tufo gacmaha, jirkana inta laga gaaro lagu masoxo.",
+   "version": "v1.19.0"
+  },
+  "65092:hints:0": {
+   "text": "Waa Suno in lagu ducaysto ducadan marka Masaajidka la gelayo iyo marka laga baxayaba.",
    "version": "v1.19.0"
   }
  }

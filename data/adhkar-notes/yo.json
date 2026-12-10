@@ -6,6 +6,14 @@
   "url": "https://hadeethenc.com/yo/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "Ṣíṣe iranti Ọlọhun nigba wiwọ inu ile ati oúnjẹ ni nnkan ti a fẹ, nitori pe Shaitan maa n gbe inu awọn ile, ti o si maa n jẹ oúnjẹ awọn ara ile ti wọn ko ba dárúkọ Ọlọhun- ti ọla Rẹ ga-.",
+   "version": "v1.14.0"
+  },
+  "3567:hints:0": {
+   "text": "Ìgbani ní ìyànjú lati maa ṣe iranti Ọlọhun ni pupọ pẹlu gbolohun iṣe Ọlọhun lọ́kan, ati lati maa gbadura pẹlu gbolohun ọpẹ́.",
+   "version": "v1.14.0"
+  },
   "4177:text": {
    "text": "Láti ọdọ baba Musa - kí Ọlọhun yọnu si i - o sọ pé: Anọbi (ki ikẹ Ọlọhun ati ọla Rẹ máa ba a) sọ pe: \"Àpèjúwe ẹniti nrántí Olúwa rẹ ati ẹnití kò rántí Olúwa rẹ da gege bi alààyè ati òkú ni \", gbólóhùn ti Muslim ni\" Àpèjúwe ile ti wọn ti nranti Ọlọhun, ati ile ti wọn kò rántí Ọlọhun níbẹ o da gẹgẹ bí alaayè ati òkú \".",
    "version": "v1.14.0"
@@ -14,8 +22,16 @@
    "text": "O yẹ ki ẹru o maa ṣe ojúkòkòrò lati maa gbadura si Ọlọhun pẹlu adua yii; nítorí pé oun ni olori iwaforijin.",
    "version": "v1.14.0"
   },
+  "5507:hints:1": {
+   "text": "Alaye gbígbòòrò aanu Ọlọhun fun awọn ẹru Rẹ, O maa n ṣẹsan iṣẹ kekere pẹlu ẹ̀san ti o pọ.",
+   "version": "v1.14.0"
+  },
   "6082:hints:0": {
    "text": "Ṣiṣe ni sunnah kika suuratul Ikhlaas ati qul a‘uudhu mejeeji (Falaqi ati Naasi) ni aarọ ati irọlẹ ati pe isọ ni wọn jẹ kuro nibi gbogbo aburu.",
+   "version": "v1.14.0"
+  },
+  "6211:hints:0": {
+   "text": "Ṣisẹnilojukokoro lori iranti Ọlọhun, ati pe o jẹ nnkan ti a nifẹẹ ju nnkan ti oorun ran le lori lọ.",
    "version": "v1.14.0"
   },
   "6274:explanation:0": {
@@ -28,6 +44,10 @@
   },
   "65060:hints:0": {
    "text": "Fifẹ kika suuratul Ikhlaas ati Qul Ahuuzu kìíní-kejì ṣiwaju oorun, ati fifi wọn fẹnu fẹ atẹgun túẹ́túẹ́, ati fifi wọn pa ohun ti o ba ṣee pa ninu ara rẹ.",
+   "version": "v1.14.0"
+  },
+  "65092:hints:0": {
+   "text": "A fẹ ki a ṣe adua yii nigba ti a ba fẹ wọ masalaasi ati nigba ti a ba fẹ jade kuro nibẹ.",
    "version": "v1.14.0"
   }
  }

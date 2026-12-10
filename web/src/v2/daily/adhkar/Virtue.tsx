@@ -26,6 +26,8 @@ export type Virtue = {
   id: string
   /** batch 2: the entry of this hadith's dhikr in one situation (65913 on waking) */
   at?: string
+  /** batch 3 (the categories' hadiths): shown once the coordinator writes `batch3Status` «reviewed» */
+  batch?: number
   kind: 'stated' | 'other' | 'none'
   /** HadeethEnc's release of the row (its terms: the source with its version) */
   version?: string | null
@@ -41,7 +43,7 @@ export type Virtue = {
 }
 type Say = { source: 'binbaz' | 'binothaimeen' | 'hadeethenc'; fatwa?: number; seriesKind?: number; version?: string; hadith?: string; field?: string; index?: number; cut?: boolean; url: string; text: string[] }
 type TimesDoc = { status: string; lists: Partial<Record<TimeKey, { differ?: boolean; say: Say[] }>> }
-type VirtuesDoc = { status: string; general: Words; virtues: Virtue[] }
+type VirtuesDoc = { status: string; batch3Status?: string; general: Words; virtues: Virtue[] }
 export type NotesFile = { lang: string; rows: Record<string, { text: string; version: string | null }> }
 
 const V = virtuesDoc as unknown as VirtuesDoc
@@ -50,8 +52,11 @@ const preview = () => !!(globalThis as { __adhkar279Preview?: boolean }).__adhka
 export const virtuesShown = () => V.status === 'reviewed' || preview()
 export const timesShown = () => T.status === 'reviewed' || preview()
 /** The dhikr's entry: its own in the situation where it has one (`at`), else its hadith's. */
+/** Batch 3 (add279 §4, the categories' hadiths, and «فضله» under them): after its own review, apart from batches 1–2. */
+export const batch3Shown = () => V.batch3Status === 'reviewed' || preview()
+const live = (v: Virtue) => !v.batch || batch3Shown()
 export const virtueOf = (id: string, at?: string | null): Virtue | null =>
-  (at ? V.virtues.find((v) => v.id === id && v.at === at) : undefined) ?? V.virtues.find((v) => v.id === id && !v.at) ?? null
+  (at ? V.virtues.find((v) => v.id === id && v.at === at && live(v)) : undefined) ?? V.virtues.find((v) => v.id === id && !v.at && live(v)) ?? null
 export const timesOf = (k: string) => (timesShown() ? (T.lists[k as TimeKey] ?? null) : null)
 const TIME_NAMES = new Set<string>(['morning', 'evening', 'night', 'sleep', 'waking'])
 export const GENERAL = V.general
@@ -196,7 +201,7 @@ export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id
       )}
       {/* review-1: the time is the condition of a reward its own hadith states, when its words do not say it (5503);
           not under another hadith's (65260 ← 6260) */}
-      {v.kind === 'stated' && (!!n || !v.noWhen) && (
+      {v.kind === 'stated' && (!!n || !!when) && (
         <p className="dhikr-virtue-cond" data-testid={`virtue-cond-${id}`}>
           {n ? <span>{fill(s.virtueCount, { times })}</span> : null}
           {when && <span>{fill(s.virtueWhen, { when })}</span>}

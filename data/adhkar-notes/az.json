@@ -6,8 +6,20 @@
   "url": "https://hadeethenc.com/az/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "Evə girərkən və yemək yeyərkən Allahı zikr etməyin müstəhəb olması. Çünki şeytan, uca Allahın adını zikr etməyən kəslərin evlərində gecələyir və onların yeməklərini yeyir.",
+   "version": "v1.31.0"
+  },
+  "3567:hints:0": {
+   "text": "Bu hədis Uca Allahı tövhid kəlməsi ilə çoxlu zikr etməyə və həmd-səna edərək Ona dua etməyə təşviq etmişdir.",
+   "version": "v1.31.0"
+  },
   "5503:hints:1": {
    "text": "Qul bu dua ilə Allaha dua etməyə həris olmalıdır, çünki bu dua seyyidul istiğfardır (Bağışlanma istəməyin ən fəzilətli formasıdır).",
+   "version": "v1.31.0"
+  },
+  "5507:hints:1": {
+   "text": "Allahın qullarına qarşı olan rəhmətinin genişliyinin bəyanı, və az əməl olsa belə O, əvəzini  böyük mükafatla verir.",
    "version": "v1.31.0"
   },
   "6076:hints:1": {
@@ -22,6 +34,10 @@
    "text": "Səhər-axşam \"İxlas, Fələq və Nəss\" surələrini oxumağın bəyənilən olması və bu bütün şərrdən qorunmadır.",
    "version": "v1.31.0"
   },
+  "6211:hints:0": {
+   "text": "Allahı zikr etməyə təşviq və zikrin günəşin üzərinə doğduğu hər şeydən sevimli olması.",
+   "version": "v1.31.0"
+  },
   "6274:explanation:0": {
    "text": "Peyğəmbər (Allahın salavatı və salamı onun üzərinə olsun) xəbər verir ki, kim gecə Bəqərə surəsinin son iki ayəsini oxuyarsa, Allah onu şər və pisliklərdən qoruyar. Həmçinin deyilmişdir: Gecə namazının əvəzini verər. Həmçinin: Zikr və Quran oxumağın əvəzini verər. Həmçinin deyilmişdir ki: Ən azı, gecə namazında bu iki ayə miqdarında oxumaq yetərli olur və bu kimi digər rəylər mövcuddur. Bütün bu deyilənlərin hamısının doğru olması və həmin sözün bütün bu mənaları ehtiva etməsi ehtimal olunur.",
    "version": "v1.31.0"
@@ -32,6 +48,14 @@
   },
   "65060:hints:0": {
    "text": "Yatmazdan öncə əllərin içinə üfürməklə İxlas, Fələq, Nəs surələrini oxuyub, sonra bədənin bacarıldığı qədər hər yerinə sürtməyin müstəhəb olması.",
+   "version": "v1.31.0"
+  },
+  "65092:hints:0": {
+   "text": "Məscidə daxil olarkən və oradan çıxarkən bu duanı oxumağın müstəhəb olması.",
+   "version": "v1.31.0"
+  },
+  "8294:hints:0": {
+   "text": "Məscidə daxil olarkən bu zikr ilə dua etməyin fəziləti və bu, onu deyəni günün qalan hissəsində şeytandan qoruyar.",
    "version": "v1.31.0"
   }
  }

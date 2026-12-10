@@ -6,6 +6,14 @@
   "url": "https://hadeethenc.com/es/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "Es recomendable mencionar el nombre de Al-lah al entrar en la casa y antes de comer, pues el Demonio pasa la noche y come en las casas donde sus dueños no mencionan el nombre de Al-lah el Altísimo.",
+   "version": "v1.23.0"
+  },
+  "3567:hints:0": {
+   "text": "La exhortación a mencionar frecuentemente a Al-lah por medio de la declaración del monoteísmo y a rogar a Al-láh por medio de la alabanza.",
+   "version": "v1.23.0"
+  },
   "3731:text": {
    "text": "Narró Abu Huraira -Al-lah esté complacido con él- que el Mensajero de Al-lah -la paz y las bendiciones de Al-lah sean con él- dijo: “Satán hace tres nudos en la parte trasera de la cabeza de uno de ustedes cuando duerme. Golpea con cada nudo diciendo: ‘la noche es aún larga, así que duerme’. Si se despierta y menciona a Al-lah Enaltecido sea, se abre el primer nudo. Si hace la ablución, se abre el segundo nudo, y si reza, se abren todos los nudos. Se convierte así en una persona activa y de no hacerlo, amanece con una sensación de malestar y pereza.”",
    "version": "v1.23.0"
@@ -18,8 +26,16 @@
    "text": "El siervo debe procurar implorarle a Al-lah con esta súplica porque es la mejor forma de pedir perdón («sayyid al-istighfar»).",
    "version": "v1.23.0"
   },
+  "5507:hints:1": {
+   "text": "La inmensa misericordia de Al-lah para con Sus siervos, pues retribuye un pequeña acción con una gran recompensa.",
+   "version": "v1.23.0"
+  },
   "6082:hints:0": {
    "text": "Se recomienda recitar las suras «al ijlas» y «al mu'awidhatan» (suras «al falaq» y «an-nas») por la mañana y por la tarde porque protegen de todo mal.",
+   "version": "v1.23.0"
+  },
+  "6211:hints:0": {
+   "text": "La incitación a la invocación de Al-lah, ya que es más amada que todo aquello sobre lo que sale el sol.",
    "version": "v1.23.0"
   },
   "6260:text": {
@@ -36,6 +52,10 @@
   },
   "65060:hints:0": {
    "text": "Es recomendable recitar la sura de Al Ijlás y las Muawadhatain antes de dormir, soplando en las manos y pasándolas sobre lo que alcance de su cuerpo.",
+   "version": "v1.23.0"
+  },
+  "65092:hints:0": {
+   "text": "Se recomienda decir esta súplica al entrar y salir de la mezquita.",
    "version": "v1.23.0"
   }
  }

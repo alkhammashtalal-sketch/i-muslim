@@ -27,7 +27,7 @@ import { useSayFiles } from '../mawaqif/say-load'
 import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
-import { DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type TimeKey } from './Virtue'
+import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type TimeKey } from './Virtue'
 import { watchInk } from '../../ink-centre'
 
 /** The page's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279): the chips both ways, «متى تقال» and
@@ -353,7 +353,7 @@ export function Adhkar() {
       <main id="main" className="tool scroll" ref={mainRef}>
         <div role="group" aria-label={s.categories} className="tool-chips">
           {allChips.map((c) => (
-            <button key={c} type="button" className="tool-chip" aria-pressed={cat === c} onClick={() => setCat(c)} data-testid={c === MAWAQIF_TAB ? 'chip-mawaqif' : undefined}>
+            <button key={c} type="button" className="tool-chip" aria-pressed={cat === c} onClick={() => setCat(c)} data-testid={c === MAWAQIF_TAB ? 'chip-mawaqif' : `chip-${c}`}>
               {chipName(c)}
             </button>
           ))}
@@ -405,6 +405,8 @@ export function Adhkar() {
                     {(h.highlights?.length ?? 0) > 0 && <DhikrSay files={say} k={h.id} meaning={!titleIsMeaning(say, h.id, h)} none={!(h.translation?.text && h.translation.lang === content)} />}
                     {h.count && <Counter key={h.id} h={h} part={null} />}
                   </HadithBlock>
+                  {/* add279 §4–§5 (batch 3): «فضله» under a category's hadith too, the same block as the lists' */}
+                  {batch3Shown() && <DhikrVirtue id={h.id} count={h.count?.n ?? null} when={null} notes={notes} />}
                 </section>
               )}
             </Fragment>

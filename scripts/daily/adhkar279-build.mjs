@@ -81,6 +81,27 @@ const VIRTUES = [
   { id: '65725', kind: 'stated', words: ['استجيب له، فإن توضأ وصلى قبلت صلاته'], explain: { field: 'hints', index: 1 }, noWhen: true },
   // proposed to «النوم» (batch 2): HadeethEnc's own sleep dhikr, of category 308, not in the situation before
   { id: '6335', kind: 'none', explain: { field: 'hints', index: 0 } },
+  // Batch 3a (add279 §4, ramadan148 10 Dec 2026): the sections of HadeethEnc's categories on the adhkar page — 302 (the
+  // general adhkar), 303 (the home), 306 (the mosque), 307 (hardship). `batch: 3`: hidden until the coordinator writes
+  // `batch3Status` «reviewed» after the independent review (r140/adhkar-batch3-review-packet.md). Not here: 5511 (its
+  // hadith warns of a gathering with no dhikr; it names no dhikr with a reward) and 5473 (HadeethEnc's class «accepted»,
+  // «إسناده صحيح», is not sahih or hasan in this file's rule).
+  { id: '3567', batch: 3, kind: 'stated', words: ['أفضل الذكر: لا إله إلا الله، وأفضل الدعاء: الحمد لله'], explain: { field: 'hints', index: 0 } },
+  { id: '5475', batch: 3, kind: 'stated', words: ['أحب الكلام إلى الله أربع'] },
+  { id: '5477', batch: 3, kind: 'stated', words: ['الباقيات الصالحات'], explain: { field: 'hints', index: 1 } },
+  { id: '5507', batch: 3, kind: 'stated', words: ['كلمتان خفيفتان على اللسان، ثقيلتان في الميزان، حبيبتان إلى الرحمن'], explain: { field: 'hints', index: 1 } },
+  { id: '6211', batch: 3, kind: 'stated', words: ['أحب إلي مما طلعت عليه الشمس'], explain: { field: 'hints', index: 0 } },
+  { id: '6273', batch: 3, kind: 'stated', words: ['صدقه ربه', 'من قالها في مرضه ثم مات لم تطعمه النار'], explain: { field: 'hints', index: 0 } },
+  { id: '65906', batch: 3, kind: 'stated', words: ['وجبت له الجنة'], explain: { field: 'hints', index: 0 } },
+  { id: '65910', batch: 3, kind: 'stated', words: ['فإن هؤلاء تجمع لك دنياك وآخرتك'], explain: { field: 'hints', index: 0 } },
+  { id: '65928', batch: 3, kind: 'stated', words: ['من صلى علي واحدة صلى الله عليه عشرا'], explain: { field: 'hints', index: 0 } },
+  { id: '3037', batch: 3, kind: 'stated', words: ['قال الشيطان: لا مبيت لكم، ولا عشاء'], explain: { field: 'hints', index: 0 } },
+  { id: '3504', batch: 3, kind: 'stated', words: ['هديت وكفيت ووقيت، وتنحى عنه الشيطان'], explain: { field: 'hints', index: 1 } },
+  { id: '8294', batch: 3, kind: 'stated', words: ['حفظ مني سائر اليوم'], explain: { field: 'hints', index: 0 } },
+  { id: '65092', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
+  { id: '4949', batch: 3, kind: 'none', explain: { field: 'hints', index: 4 } },
+  { id: '5024', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
+  { id: '5141', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
 ]
 /** The general proof under «لم يثبت له فضل خاص»: the dhikr of Allah in general (متفق عليه). */
 const GENERAL = { id: '4177', words: ['مثل الذي يذكر ربه والذي لا يذكر ربه، مثل الحي والميت'] }
@@ -216,7 +237,7 @@ export async function build() {
   const virtues = VIRTUES.map((v) => {
     const a = ar(v.id)
     // `version`: HadeethEnc's release of the row, shown with its words as its terms ask (review-1)
-    const out = { id: v.id, ...(v.at ? { at: v.at } : {}), kind: v.kind, version: a.version ?? null, ...(v.noWhen ? { noWhen: true } : {}), ...(v.when ? { when: v.when } : {}) }
+    const out = { id: v.id, ...(v.at ? { at: v.at } : {}), ...(v.batch ? { batch: v.batch } : {}), kind: v.kind, version: a.version ?? null, ...(v.noWhen ? { noWhen: true } : {}), ...(v.when ? { when: v.when } : {}) }
     if (v.kind === 'stated') out.words = words(v.id, v.words)
     if (v.kind === 'other') {
       const o = ar(v.other.id)
@@ -283,6 +304,8 @@ export async function build() {
     reviewedBy: 'coordinator + review-1 + review-2',
     reviewedAt: '2026-12-05',
     reviews: ['relay/w1/0072-review-queue/adhkar279/review-1.md', 'relay/w1/0072-review-queue/adhkar279/review-2.md'],
+    // batch 3 (`batch: 3` entries, and «فضله» under the categories' hadiths): the coordinator's to flip after its review
+    batch3Status: 'proposed',
     general,
     virtues,
   }
@@ -320,7 +343,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   for (const [f, body] of want) {
     const has = fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null
     // the status is the coordinator's to change: compared apart from it
-    const norm = (t) => t?.replace(/"status": "(proposed|reviewed)"/, '"status": ""').replace(/\n "reviewed": \{[^\n]*\},?/, '')
+    const norm = (t) => t?.replace(/"status": "(proposed|reviewed)"/, '"status": ""').replace(/"batch3Status": "(proposed|reviewed)"/, '"batch3Status": ""').replace(/\n "reviewed": \{[^\n]*\},?/, '')
     if (check) {
       if (norm(has) !== norm(body)) (bad++, console.error(`differs: ${path.relative(ROOT, f)}`))
       continue
@@ -328,7 +351,8 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     fs.mkdirSync(path.dirname(f), { recursive: true })
     // a reviewed file keeps its review
     const out = has && /"status": "reviewed"/.test(has) ? body.replace('"status": "proposed"', '"status": "reviewed"') : body
-    fs.writeFileSync(f, out)
+    const kept = has && /"batch3Status": "reviewed"/.test(has) ? out.replace('"batch3Status": "proposed"', '"batch3Status": "reviewed"') : out
+    fs.writeFileSync(f, kept)
   }
   console.log(`${check ? 'checked' : 'wrote'} ${want.size} files: ${virtuesDoc.virtues.length} virtues, ${Object.keys(timesDoc.lists).length} lists' times, ${Object.keys(noteFiles).length} languages`)
   if (bad) process.exit(1)

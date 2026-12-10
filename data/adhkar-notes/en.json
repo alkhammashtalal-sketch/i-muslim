@@ -6,6 +6,14 @@
   "url": "https://hadeethenc.com/en/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "It is recommended to mention Allah upon entering the house and before eating as the devil spends the night in the houses and eats from its dwellers' food if they do not mention the name of Allah Almighty.",
+   "version": "v1.25.0"
+  },
+  "3567:hints:0": {
+   "text": "This urges us to mention Allah often by uttering the testimony of faith and the supplication of praise.",
+   "version": "v1.25.0"
+  },
   "3731:hints:1": {
    "text": "Remembering Allah Almighty and worshiping Him provide the soul with energy and bring forth relief in the heart. They dispel laziness and indolence and alleviate distress and hatred because they ward off the devil, who whispers all these things.",
    "version": "v1.25.0"
@@ -18,6 +26,10 @@
    "text": "Abu Mūsa (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"The example of the one who remembers his Lord and the one who does not remember His Lord is like the example of the living and the dead person.\" The wording of Muslim reads: \"The example of the house in which Allah is remembered and the house in which Allah is not remembered is like the example of the living and the dead person.\"",
    "version": "v1.25.0"
   },
+  "5141:hints:1": {
+   "text": "It is recommended to recite this Dhikr (remembrance of Allah) at times of calamity.",
+   "version": "v1.25.0"
+  },
   "5485:hints:4": {
    "text": "That which is proven by evidence to be recited at a specific time at night, such as reciting the last two verses of Surat al-Baqarah, can be recited after sunset.",
    "version": "v1.25.0"
@@ -28,6 +40,10 @@
   },
   "5503:hints:1": {
    "text": "One should be keen on reciting this supplication, which is the best in seeking Allah's forgiveness.",
+   "version": "v1.25.0"
+  },
+  "5507:hints:1": {
+   "text": "The Hadīth shows Allah's vast mercy to His servants, as He gives abundant rewards in return for simple deeds.",
    "version": "v1.25.0"
   },
   "5508:hints:4": {
@@ -54,6 +70,10 @@
    "text": "As-Sindi said: His statement (O Allah, protect me from Your punishment) implies that a wise person should treat sleep as a reminder of death and the resurrection that follows it.",
    "version": "v1.25.0"
   },
+  "6211:hints:0": {
+   "text": "The Hadīth urges us to remember Allah and mentions that His remembrance is dearer than everything the sun rises upon.",
+   "version": "v1.25.0"
+  },
   "6260:text": {
    "text": "Abu Hurayrah (may Allah be pleased with him) reported: The Prophet (may Allah's peace and blessings be upon him) said: \"There is a Sūrah in the Qur’an consisting of thirty verses. It interceded for a man until he was forgiven. It is: {Blessed is He in Whose hand is the dominion.} [Sūrat al-Mulk].”\n\nIn another narration by Abu Dawūd: “It intercedes.”",
    "version": "v1.25.0"
@@ -68,6 +88,18 @@
   },
   "65060:hints:0": {
    "text": "We are recommended to recite Surat al-Ikhlās and the two refuge-seeking surahs of al-Falaq and an-Nās before going to bed and to blow with them into our palms and then wipe over as many parts of our bodies as we can.",
+   "version": "v1.25.0"
+  },
+  "65092:hints:0": {
+   "text": "It is recommended to say this supplication upon entering the mosque and upon leaving it.",
+   "version": "v1.25.0"
+  },
+  "65906:hints:0": {
+   "text": "Encouraging the recitation of this supplication and highlighting the subsequent reward.",
+   "version": "v1.25.0"
+  },
+  "8294:hints:0": {
+   "text": "The Hadīth demonstrates the merit of saying this Dhikr upon entering the mosque and that it protects the one who says it from the devil for the rest of the day.",
    "version": "v1.25.0"
   }
  }

@@ -6,6 +6,14 @@
   "url": "https://hadeethenc.com/tr/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "Eve girerken ve yemek yerken Yüce Allah'ın zikredilmesi müstehaptır. Çünkü Şeytan, Allah Teâlâ'nın zikredilmediği evlerde geceler ve o ev halkının yemeklerinden yer.",
+   "version": "v1.71.0"
+  },
+  "3567:hints:0": {
+   "text": "Yüce Allah'ın kelime-i tevhit ile çokça zikredilmesi ve hamt edilerek kendisinin övülmesi teşvik edilmiştir.",
+   "version": "v1.71.0"
+  },
   "3731:hints:1": {
    "text": "Allah Teâlâ'yı zikretmek ve O'na ibadet etmek, ruhta hareketlilik ve kalpte neşe meydana getirir. Tembelliği ve uyuşukluğu uzaklaştırır. Sıkıntıyı ve nefreti ortadan kaldırır. Çünkü bunlar Şeytan'ı kovar; zira bu hâller onun vesvesesindendir.",
    "version": "v1.71.0"
@@ -18,6 +26,10 @@
    "text": "Ebû Mûsâ -radıyallahu anh-'dan rivayet edildiğine göre, o şöyle demiştir: Peygamber -sallallahu aleyhi ve sellem- şöyle buyurdu: «Rabbini zikreden ile Rabbini zikretmeyen kimsenin misali, diri ile ölünün misali gibidir.» Müslim'de geçen lafızda ise şöyledir: «İçinde Allah'ın anıldığı ev ile içinde Allah'ın anılmadığı evin misali, diri ile ölünün misali gibidir.»",
    "version": "v1.71.0"
   },
+  "5141:hints:1": {
+   "text": "Sıkıntı anında bu duayı okumak müstehaptır.",
+   "version": "v1.71.0"
+  },
   "5485:hints:4": {
    "text": "Delilin, zikrin gece için belirli bir vakti olduğuna işaret ettiği yerler vardır. Nitekim Bakara Sûresi’nin son iki âyetinin okunması, güneş battıktan sonra geceleyin olur.",
    "version": "v1.71.0"
@@ -28,6 +40,10 @@
   },
   "5503:hints:1": {
    "text": "Kul, Yüce Allah'a bu dua ile yalvarıp yakarmada gayretli olmalıdır; çünkü bu dua seyyidu'l istiğfardır.",
+   "version": "v1.71.0"
+  },
+  "5507:hints:1": {
+   "text": "Allah'ın kullarına olan rahmetinin bolluğu ifade edilmiştir. Bundan dolayı az bir amelin karşılığını büyük bir mükâfatla mükâfatlandırır.",
    "version": "v1.71.0"
   },
   "5508:hints:4": {
@@ -54,6 +70,10 @@
    "text": "Sindî -rahimehullah- şöyle demiştir: “‘Allah’ım, beni azabından koru’ sözünde, akıl sahibi kimsenin uykuyu, ölümü ve onun ardından gerçekleşecek olan dirilişi hatırlamaya vesile kılması gerektiğine işaret vardır.”",
    "version": "v1.71.0"
   },
+  "6211:hints:0": {
+   "text": "Allah'ı zikretmeye teşvik edilmiştir ve zikir, Güneş'in üzerine doğduğu her şeyden daha sevgilidir.",
+   "version": "v1.71.0"
+  },
   "6260:text": {
    "text": "Ebû Hureyre -radıyallahu anh-’dan rivayet edildiğine göre, Rasûlullah -sallallahu aleyhi ve sellem- şöyle buyurmuştur:\n“Kur’an’da otuz ayetten ibaret bir sûre bir adama şefaat etti; neticede o kişi bağışlandı. O sûre: Tebârekellezî biyedihi’l-mülk’dür.” Ebû Davud rivayetinde: \"Şefaat eder\" olarak gelmektedir.",
    "version": "v1.71.0"
@@ -68,6 +88,18 @@
   },
   "65060:hints:0": {
    "text": "Uyumadan önce İhlas ve Muavvizeteyn Sureleri'ni okumak, bu sureleri ele üflemek ve sonrasında vücutta ulaşabildiği yere kadar elleri sürmek müstehaptır.",
+   "version": "v1.71.0"
+  },
+  "65092:hints:0": {
+   "text": "Bu dua camiye girerken ve çıkarken söylenmesi müstehaptır.",
+   "version": "v1.71.0"
+  },
+  "65906:hints:0": {
+   "text": "Bu duayı okumayak teşvik edilmiş ve bunun karşılığında elde edilecek sevap açıklanmıştır.",
+   "version": "v1.71.0"
+  },
+  "8294:hints:0": {
+   "text": "Mescide girerken bu zikri okumanın fazileti ifade edilmiştir ve bu zikri okuyan kimse günün geri kalan kısmında Şeytan'dan korunur.",
    "version": "v1.71.0"
   }
  }

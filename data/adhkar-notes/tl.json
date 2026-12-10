@@ -6,6 +6,14 @@
   "url": "https://hadeethenc.com/tl/home"
  },
  "rows": {
+  "3037:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng pagbanggit kay Allāh sa sandali ng pagpasok sa bahay at sa sandali ng pagkain sapagkat tunay na ang demonyo ay nagpapamagdamag sa mga bahay at kumakain mula sa pagkain ng mga naninirahan sa mga ito kapag hindi sila bumanggit ng ngalan ni Allāh (napakataas Siya).",
+   "version": "v1.51.0"
+  },
+  "3567:hints:0": {
+   "text": "Ang paghimok sa pagpaparami ng pag-alaala kay Allāh sa pamamagitan ng Pangungusap ng Tawḥīd at panalangin sa pamamagitan ng pagpuri [kay Allāh].",
+   "version": "v1.51.0"
+  },
   "3731:hints:1": {
    "text": "Ang pag-alaala kay Allāh (napakataas Siya) at ang pagsamba sa Kanya ay nagsasanhi ng kasiglahan sa kaluluwa at pagkaluwag ng dibdib, nagtataboy ng katamaran at katamlayan, at nag-aalis ng mga pighati at pagkapoot dahil ito ay nagtataboy sa demonyo. Iyan ay mula sa pasaring ng demonyo.",
    "version": "v1.51.0"
@@ -18,6 +26,10 @@
    "text": "Ayon kay Abū Mūsā (malugod si Allāh sa kanya) na nagsabi: {Nagsabi ang Propeta (basbasan siya ni Allāh at pangalagaan): \"Ang paghahalintulad sa umaalaala sa Panginoon niya at hindi umaalaala sa Panginoon niya ay tulad ng buhay at patay.\"} Sa pananalita ni Imām Muslim: {\"Ang paghahalintulad sa bahay na inaalaala si Allāh doon at bahay na hindi inaalaala si Allāh doon ay tulad ng buhay at patay.\"}",
    "version": "v1.51.0"
   },
+  "5141:hints:1": {
+   "text": "Ang pagsasakaibig-ibig ng pagdalangin sa pamamagitan ng panalanging ito sa sandali ng pighati.",
+   "version": "v1.51.0"
+  },
   "5485:hints:4": {
    "text": "Ang pinatunayan ng patunay na pagiging ang dhikr ay may oras na itinakda sa gabi gaya ng pagbigkas ng huling dalawang talata ng Kabanatang Al-Baqarah ay tunay na ito ay sa gabi matapos ng paglubog ng araw.",
    "version": "v1.51.0"
@@ -28,6 +40,10 @@
   },
   "5503:hints:1": {
    "text": "Nararapat sa tao na magsigasig sa pagdalangin kay Allāh sa pamamagitan ng panalanging ito dahil ito ay ang pangunahin sa paghingi ng tawad.",
+   "version": "v1.51.0"
+  },
+  "5507:hints:1": {
+   "text": "Ang paglilinaw sa lawak ng awa ni Allāh sa mga lingkod Niya sapagkat Siya ay gumaganti sa kaunting gawa ng masaganang gantimpala.",
    "version": "v1.51.0"
   },
   "5508:hints:4": {
@@ -54,6 +70,10 @@
    "text": "Nagsabi si As-Sindīy: Ang sabi niya: \"O Allāh, magsanggalang Ka sa akin laban sa pagdurusang dulot Mo\" ay nagsaad ito na nararapat sa nakapag-uunawa na gumawa sa pagtulog niya bilang isang kaparaanan sa pag-alaala sa kamatayan at pagbuhay na matapos nito.",
    "version": "v1.51.0"
   },
+  "6211:hints:0": {
+   "text": "Ang paghimok sa pag-alaala kay Allāh at na ito ay higit na kaibig-ibig kaysa sa sinikatan ng araw.",
+   "version": "v1.51.0"
+  },
   "6274:explanation:0": {
    "text": "Nagpabatid ang Propeta (basbasan siya ni Allāh at pangalagaan) na ang sinumang bumigkas ng dalawang huling talata ng Kabanatang Al-Baqarah sa gabi, tunay na si Allāh ay magbibigay-kasapatan sa kanya laban sa kasamaan at kinasusuklaman. Sinabing magbibigay-kasapatan ito sa kanya katumbas ng pagdarasal sa gabi. Sinasabi ring magbibigay-kasapatan ito sa kanya katumbas ng nalalabi sa mga dhikr. Sinabi ring ang dalawang talatang ito ay ang pinakakaunti na sasapat sa pagbigkas ng Qur'ān sa pagdarasal sa gabi. Sinabi rin ang iba pa roon. Marahil ang lahat ng binanggit ay tumpak na sumasaklaw rito ang pananalita.",
    "version": "v1.51.0"
@@ -64,6 +84,18 @@
   },
   "65060:hints:0": {
    "text": "Ang pagsasakaibig-ibig ng pagbigkas ng  ika-112 kabanata, ika-113 kabanata, at ika-114 kabanata ng Qur'ān bago matulog, ang pagbuga sa pamamagitan ng mga ito, at ang pagpahid sa nakakaya mula sa katawan.",
+   "version": "v1.51.0"
+  },
+  "65092:hints:0": {
+   "text": "Ang pagsasakaibig-ibig ng panalanging ito sa sandali ng pagpasok sa masjid at paglabas mula roon.",
+   "version": "v1.51.0"
+  },
+  "65906:hints:0": {
+   "text": "Ang paghimok sa pagsabi ng panalanging ito at ang paglilinaw sa gantimpalang inireresulta rito.",
+   "version": "v1.51.0"
+  },
+  "8294:hints:0": {
+   "text": "Ang kainaman ng pagdalangin ng dhikr na ito sa sandali ng pagpasok sa masjid at na ito ay nag-iingat sa tagapagsabi nito laban sa demonyo sa nalalabi sa araw niya.",
    "version": "v1.51.0"
   }
  }
