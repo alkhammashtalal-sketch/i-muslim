@@ -301,7 +301,7 @@ enum SuhoorGlobalOffset {
 @available(iOS 26.0, *)
 enum SuhoorAlarmProbe {
     static func run(seconds: String) async {
-        let inS = Double(seconds) ?? 60
+        let inS = max(Double(seconds) ?? 90, 90)
         if AlarmManager.shared.authorizationState == .notDetermined { _ = await FajrAlarmScheduler.requestAuthorization() }
         let at = (Date().timeIntervalSince1970 + inS) * 1000
         let slot = SuhoorPlanCore.Slot(day: "2031-01-01", at: at, fajr: at + 25 * 60_000, sub: "أذان الفجر ٥:١٥ ص")
