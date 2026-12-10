@@ -296,3 +296,32 @@ describe('U5: the buttons centred by their painted ink (CLAUDE.md §8, DECISIONS
   })
 })
 
+describe('the approval shots’ hook never ships (update-shot.tsx, VITE_UPDATE_SHOT)', () => {
+  it('App.tsx imports it only behind the build-time switch, which no build sets', () => {
+    const app = read('web/src/App.tsx')
+    expect(app).toContain("const UpdateShot = import.meta.env.VITE_UPDATE_SHOT ? lazy(() => import('./v2/update/update-shot')) : null")
+    expect(app.match(/update-shot/g)).toHaveLength(2) // the comment's name and the import
+    // no other file of the app imports it
+    const walk = (d: string): string[] =>
+      fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []))
+    const users = walk('web/src').filter((f) => f !== 'web/src/App.tsx' && f !== 'web/src/v2/update/update-shot.tsx' && /update-shot['"]/.test(read(f)))
+    expect(users).toEqual([])
+    // the switch is set by hand for a TEST build only: not in the package's scripts, the vite config or an env file
+    expect(read('web/package.json')).not.toContain('VITE_UPDATE_SHOT')
+    expect(read('web/vite.config.ts')).not.toContain('VITE_UPDATE_SHOT')
+    for (const f of fs.readdirSync(path.join(ROOT, 'web'))) if (/^\.env/.test(f)) expect(read(`web/${f}`)).not.toContain('VITE_UPDATE_SHOT')
+  })
+  it('the screen’s hour is forced only through the shots’ prop; the app passes none', () => {
+    const screen = read('web/src/v2/update/UpdatePrompt.tsx')
+    expect(screen).toContain('const light = shotLight ?? lightOf(sky.state)')
+    const mount = screen.slice(screen.indexOf('export default function UpdatePrompt'))
+    expect(mount).toContain('<UpdateScreen')
+    expect(mount).not.toContain('light=')
+  })
+  it('an archive refuses a TEST build’s App/public', () => {
+    const b = read('web/scripts/ios-build.sh')
+    expect(b).toContain("grep -rqE 'update-shot\\.json|cal-test\\.json|sky-test\\.json' \"$APP_DIR/App/public/assets\"")
+    // and the guard sits in the archive's own checks, before xcodebuild archive
+    expect(b.indexOf('update-shot\\.json')).toBeLessThan(b.indexOf(' archive\n'))
+  })
+})

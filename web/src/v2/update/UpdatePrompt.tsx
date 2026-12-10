@@ -9,7 +9,7 @@
 // home page is at rest, and never before the first screen (update-check.ts decides; the rules in update-rules.ts).
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { langDir } from '../../../../shared/langs'
-import { lightOf } from '../home/wcard/wcard-model'
+import { lightOf, type Light } from '../home/wcard/wcard-model'
 import { useDaySky } from '../daily/day-clock'
 import { paperLightLayers } from '../daily/names/paper-light'
 import { useInk } from '../use-ink'
@@ -36,11 +36,13 @@ const STARS: [number, number, number, number][] = [
   [94, 86, 2.2, 0.7],
 ]
 
-export function UpdateScreen({ shown, lang, onLater, onUpdate }: { shown: Shown; lang: string; onLater: () => void; onUpdate: () => void }) {
+/** `light`: the hour's light for the approval shots only (update-shot.tsx, TEST builds); the app passes none, and the
+ *  screen takes the light of its time. */
+export function UpdateScreen({ shown, lang, light: shotLight, onLater, onUpdate }: { shown: Shown; lang: string; light?: Light; onLater: () => void; onUpdate: () => void }) {
   const t = UPDATE_TEXT[lang as keyof typeof UPDATE_TEXT] ?? UPDATE_TEXT.en
   const dir = langDir(lang)
   const sky = useDaySky()
-  const light = lightOf(sky.state)
+  const light = shotLight ?? lightOf(sky.state)
   const night = light === 'night'
   // the words' ink as painted: «لاحقًا»'s tanween is above the canvas's measure by two pixels (U5)
   const ink = useInk(false, INK_FRAMES as never, true)
