@@ -293,6 +293,26 @@ describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' co
     expect(page).not.toMatch(/\{` · \$\{versionText/)
     expect(page).not.toMatch(/<span lang="ar" dir="rtl">\s*\{' · '\}/)
   })
+  it('the alignment audit: the misaligned notes left out (6015 en), and every numbered hint at its own place', async () => {
+    const { MISALIGNED } = await import('../../scripts/daily/adhkar279-build.mjs')
+    expect(Object.fromEntries(Object.entries(MISALIGNED as Record<string, Record<string, string>>).map(([k, v]) => [k, Object.keys(v)]))).toEqual({ '6015:explanation:0': ['en'] })
+    const note = (l: string) => JSON.parse(fs.readFileSync(path.join(ROOT, `data/adhkar-notes/${l}.json`), 'utf8')).rows as Record<string, { text: string }>
+    expect(note('en')['6015:explanation:0']).toBeUndefined()
+    for (const l of ['bn', 'ur']) expect(note(l)['6015:explanation:0'], l).toBeDefined()
+    // a row that numbers its hints («3- …») numbers them at the Arabic's place (62 such notes, all at index + 1)
+    let numbered = 0
+    for (const f of fs.readdirSync(path.join(ROOT, 'data/adhkar-notes'))) {
+      const rows = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/adhkar-notes', f), 'utf8')).rows as Record<string, { text: string }>
+      for (const [k, v] of Object.entries(rows)) {
+        const m = /^(\d+):(hints|explanation):(\d+)$/.exec(k)
+        const n = /^\s*(\d+)\s*[-–.)]/.exec(v.text)
+        if (!m || !n) continue
+        numbered++
+        expect(Number(n[1]), `${f} ${k}`).toBe(Number(m[3]) + 1)
+      }
+    }
+    expect(numbered).toBeGreaterThan(40)
+  })
   it('the «الوقت» line only under a reward of the dhikr\'s own hadith whose words do not say the time (not 5503, not 65260\'s 6260)', () => {
     expect(virtues.virtues.find((v) => v.id === '5503')).toMatchObject({ noWhen: true })
     expect(virtues.virtues.find((v) => v.id === '65260')!.kind).toBe('other')

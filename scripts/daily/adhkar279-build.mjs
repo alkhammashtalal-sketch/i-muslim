@@ -256,6 +256,16 @@ const VIRTUES = [
 ]
 /** The general proof under «لم يُذكر له في هذا الحديث فضلٌ خاص» (3b review; before, «لم يثبت له فضل خاص»): the dhikr of
  *  Allah in general (متفق عليه). */
+/** The alignment audit (r140/adhkar-batch3b-review-packet.md, «alignment audit», 10 Dec 2026): a language's row with as
+ *  many hints or paragraphs as the Arabic is taken at the same place, but a row may split them differently. Where the
+ *  reading showed its item at that place is not the Arabic's, its note is left out: the app shows the Arabic and the line
+ *  that there is no approved text yet. Nothing is moved or translated. The build fails when an entry here no longer
+ *  matches a note it would have written (the row changed: read it again). */
+export const MISALIGNED = {
+  // en splits the Arabic paragraph 0 into its 0 (the narration only) and 1 (the gloss), and joins the Arabic 1 and 2
+  '6015:explanation:0': { en: 'en paragraph 0 is the narration alone; the Arabic paragraph 0 is en 0 + en 1' },
+}
+
 const GENERAL = { id: '4177', words: ['مثل الذي يذكر ربه والذي لا يذكر ربه، مثل الحي والميت'] }
 
 // ---- What we choose (§2): by list, the sources' words on its time. ----
@@ -375,6 +385,7 @@ export async function build() {
   const binbaz = JSON.parse(fs.readFileSync(BINBAZ, 'utf8'))
   // Each language's texts by key, only where its row is at the same place as the Arabic.
   const notes = new Map(LANGS.map((l) => [l, {}]))
+  const dropped = new Set()
   const keep = (key, id, field, index) => {
     const a = ar(id)
     for (const l of LANGS) {
@@ -386,7 +397,8 @@ export async function build() {
       }
       if (countOf(r, field) !== countOf(a, field)) continue
       const t = pieceOf(r, field, index)
-      if (t) notes.get(l)[key] = { text: t, version: r.version ?? null }
+      if (t && MISALIGNED[key]?.[l]) dropped.add(`${key}|${l}`)
+      else if (t) notes.get(l)[key] = { text: t, version: r.version ?? null }
     }
   }
   const words = (id, list) => list.map((w) => cutFrom(ar(id).hadeeth, w, `hadith ${id}`))
@@ -419,6 +431,8 @@ export async function build() {
       })
     return out
   })
+  for (const [key, byLang] of Object.entries(MISALIGNED))
+    for (const l of Object.keys(byLang)) if (!dropped.has(`${key}|${l}`)) throw new Error(`MISALIGNED ${key} ${l}: no longer a note it would write (read the row again)`)
   const g = ar(GENERAL.id)
   keep(`${GENERAL.id}:text`, GENERAL.id, 'text')
   const general = { id: GENERAL.id, words: words(GENERAL.id, GENERAL.words), grade: g.grade, attribution: g.attribution, url: hdeUrl(GENERAL.id), version: g.version ?? null }
