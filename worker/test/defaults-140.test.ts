@@ -304,6 +304,31 @@ describe('1.4.0 defaults: the sound question', () => {
   })
 })
 
+describe('1.4.0 defaults: the launch with the flag on (the sound sheet never opens over the journey)', () => {
+  it('an update with the journey due settles the sound question at boot; one whose journey ended keeps it', async () => {
+    const { Capacitor } = await import('../../web/node_modules/@capacitor/core')
+    const native = vi.spyOn(Capacitor, 'isNativePlatform').mockReturnValue(true)
+    const { deviceStorage } = await import('../../web/src/storage/device')
+    const B = await import('../../web/src/native/defaults-boot')
+    try {
+      LS.clear()
+      deviceStorage.setItem('muslim.push.v1', JSON.stringify({ enabled: true, bells: ['fajr'] }))
+      B.bootDefaults(true)
+      expect(JSON.parse(LS.getItem(D.FIRST_RUN_KEY)!).kind).toBe('upgrade')
+      expect(JSON.parse(deviceStorage.getItem(D.SOUND_KEY)!)).toEqual({ asked: true })
+
+      LS.clear()
+      deviceStorage.setItem('muslim.push.v1', JSON.stringify({ enabled: true, bells: ['fajr'] }))
+      deviceStorage.setItem('muslim.journey.v1', JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-10T20:00:00Z', how: 'later', kind: 'upgrade' } }))
+      B.bootDefaults(true)
+      expect(deviceStorage.getItem(D.SOUND_KEY)).toBeNull()
+    } finally {
+      native.mockRestore()
+      LS.clear()
+    }
+  })
+})
+
 describe('1.4.0 defaults: the launch while the flag is off', () => {
   it('bootDefaults and journeyWanted do nothing (no key written, no journey) with DEFAULTS_LIVE off', async () => {
     LS.clear()

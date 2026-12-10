@@ -13,8 +13,11 @@ export function bootDefaults(live = DEFAULTS_LIVE) {
   try {
     const r = classifyInstall(deviceStorage, [...storageEntries().keys()])
     noteTouched(deviceStorage)
-    // a fresh install's bells are on by default with the adhan as their sound: the sound sheet does not come
-    if (r.kind === 'fresh') settleSoundQuestion(deviceStorage)
+    // a fresh install's bells are on by default with the adhan as their sound: the sound sheet does not come. Nor on an
+    // update while the journey is due: its settle() marks the sheet asked, and NativeDevice reads the question when it
+    // mounts, so without this the sheet opens over the journey as «ابدأ» lowers the welcome (seen on the simulator).
+    const due = journeyDue(readLedger(deviceStorage.getItem(JOURNEY_KEY)), true)
+    if (r.kind === 'fresh' || due) settleSoundQuestion(deviceStorage)
   } catch {}
 }
 // at the first evaluation, before App draws (see the head)
