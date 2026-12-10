@@ -61,6 +61,14 @@ enum SunPath {
 
     struct Box { var x0, x1, hy, ah: Double }
 
+    /// The small sky widget's curve (build 44, fix 2: the third line over the sun). With the current prayer's line under
+    /// the countdown, the text reaches 84 pt down, and the board's arc (horizon 116, height 34) put the noon sun at 82,
+    /// on the line's words. So with a line the horizon goes 8 down and the arc 10 lower: the sun at its highest is at
+    /// 98, its disc clear of the words; the night below stays above the place and the date. Without a line, the board's.
+    static func smallBox(line: Bool) -> Box {
+        line ? Box(x0: 14, x1: 156, hy: 124, ah: 24) : Box(x0: 14, x1: 156, hy: 116, ah: 34)
+    }
+
     /// gen4 sp_xy with ltr = True (order B).
     static func xy(_ u: Double, _ b: Box) -> (Double, Double) { (b.x0 + u * (b.x1 - b.x0), b.hy - alt(u) * b.ah) }
 
@@ -109,7 +117,11 @@ enum SunPath {
         f.unitsStyle = .full
         f.allowedUnits = minutes >= 60 ? [.hour, .minute] : [.minute]
         f.zeroFormattingBehavior = .dropAll
-        let words = f.string(from: TimeInterval(minutes * 60)) ?? String(minutes)
+        var words = f.string(from: TimeInterval(minutes * 60)) ?? String(minutes)
+        // Arabic after «بعد»: the dual in the genitive («بعد ساعتين»), where the system writes it as a subject («ساعتان»)
+        if lang == "ar" && after != "{t}" {
+            words = words.replacingOccurrences(of: "ساعتان", with: "ساعتين").replacingOccurrences(of: "دقيقتان", with: "دقيقتين")
+        }
         return after.replacingOccurrences(of: "{t}", with: writeDigits(words, digits))
     }
 

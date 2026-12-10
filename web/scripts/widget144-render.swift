@@ -82,14 +82,24 @@ func skyView(_ size: MSSize, _ d: WidgetData, _ t: Date) -> AnyView {
     }
 }
 
+/// SwiftUI builds its accessibility tree only for an assistive client: turn on the simulator's automation flag (the
+/// same libAccessibility call snapshot-test tools use), so the labels below are those VoiceOver reads.
+func enableAccessibility() {
+    guard let h = dlopen("/usr/lib/libAccessibility.dylib", RTLD_NOW), let f = dlsym(h, "_AXSSetAutomationEnabled") else { return }
+    typealias Set = @convention(c) (Int32) -> Void
+    unsafeBitCast(f, to: Set.self)(1)
+}
+
 MainActor.assumeIsolated {
+    enableAccessibility()
+    let labelsOnly = ProcessInfo.processInfo.environment["W144_LABELS_ONLY"] == "1"
     let iso = ISO8601DateFormatter()
     var report: [String] = []
     for lang in ["ar", "en", "ur"] {
         let d = load(lang)
         // 1. the night cells at 21:00
         let night = iso.date(from: "2026-11-20T21:00:00+03:00")!
-        if let m = MSModel.make(d, night) {
+        if !labelsOnly, let m = MSModel.make(d, night) {
             for look in [MSLook.lapis, .gilded] {
                 for (fam, size, pt) in sizes where size != .small {
                     let shape = RoundedRectangle(cornerRadius: size == .large ? 26 : 24, style: .continuous)
@@ -101,7 +111,7 @@ MainActor.assumeIsolated {
             }
             report.append("[\(lang) 21:00] cells: \(m.clocks.joined(separator: " | "))  next: \(m.nextName) \(m.nextClock)")
         }
-        for (fam, size, pt) in sizes where size != .small {
+        for (fam, size, pt) in sizes where size != .small && !labelsOnly {
             let shape = RoundedRectangle(cornerRadius: size == .large ? 26 : 24, style: .continuous)
             let v = ZStack { SunSky(data: d, date: night); skyView(size, d, night) }
                 .environment(\.mwFullColor, true).environment(\.mwLiveTimers, false).environment(\.mwShowsBackground, true)
@@ -109,7 +119,7 @@ MainActor.assumeIsolated {
             shot(v, pt, "cells-sky-\(fam)-2100-\(lang)")
         }
         // 2. the small sky widget through the day
-        for hm in ["09:00", "11:45", "14:00"] {
+        for hm in ["09:00", "11:45", "14:00"] where !labelsOnly {
             let t = iso.date(from: "2026-11-20T\(hm):00+03:00")!
             let shape = RoundedRectangle(cornerRadius: 24, style: .continuous)
             let v = ZStack { SunSky(data: d, date: t); SunPathSmallView(data: d, date: t) }

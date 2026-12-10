@@ -453,7 +453,7 @@ struct SunPathSmallView: View {
             let style = SunStyle.of(d.sky)
             SunBoard(CGSize(width: 170, height: 170), rtl: d.data.rtl, lang: d.data.lang) { s in
                 ZStack(alignment: .topLeading) {
-                    SunCurve(d: d, date: date, box: .init(x0: 14, x1: 156, hy: 116, ah: 34), wide: false, sunR: 5.5, glow: 20, style: style,
+                    SunCurve(d: d, date: date, box: SunPath.smallBox(line: d.line != nil), wide: false, sunR: 5.5, glow: 20, style: style,
                              moon: style.moon, s: s)
                     VStack(alignment: .leading, spacing: 0) {
                         Text(verbatim: "\(d.next.time.name) \(d.next.time.text)")

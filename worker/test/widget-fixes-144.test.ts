@@ -39,6 +39,11 @@ case "cells":
 case "spoken":
     // spoken <seconds> <digits> <after> <lang>…
     for l in a[5...] { print(SunPath.spokenLeft(seconds: Double(a[2])!, lang: String(l), digits: a[3], after: a[4])) }
+case "box":
+    // box <line 0|1>: hy, ah, the highest and the lowest point of the path drawn (u0 to u1)
+    let b = SunPath.smallBox(line: a[2] == "1")
+    let ys = SunPath.points(SunPath.u0, SunPath.u1, b).map { $0.1 }
+    print([b.hy, b.ah, ys.min()!, ys.max()!].map { String(format: "%.2f", $0) }.joined(separator: ","))
 default:
     exit(2)
 }
@@ -113,6 +118,12 @@ describe('build 44 widget fixes, SunPath.swift compiled on the Mac', () => {
     const [short] = spoken(20, DIGITS.arab, '{t}', ['ar'])
     expect(short).not.toMatch(/[0-9]/)
     expect(short).toMatch(/دقيقة/)
+    // after «بعد» the dual in the genitive (the simulator's VoiceOver read «بعد ساعتان و٣٩ دقيقة»)
+    const [two] = spoken(2 * 3600 + 39 * 60, DIGITS.arab, 'بعد {t}', ['ar'])
+    expect(two).toContain('بعد ساعتين')
+    expect(two).not.toContain('ساعتان')
+    expect(spoken(2 * 60, DIGITS.arab, 'بعد {t}', ['ar'])[0]).toBe('بعد دقيقتين')
+    expect(spoken(2 * 3600 + 39 * 60, DIGITS.arab, '{t}', ['ar'])[0]).toContain('ساعتان')
   })
 
   it.runIf(canSwift)('3. in each of the 32 languages the label’s digits are the language’s own, and it has words', () => {
@@ -125,6 +136,26 @@ describe('build 44 widget fixes, SunPath.swift compiled on the Mac', () => {
       for (const d of ds) expect(digits, `${lang}: ${s}`).toContain(d)
       expect(s.replace(ANY_DIGIT, '').trim().length, `${lang}: ${s}`).toBeGreaterThan(2)
     }
+  })
+})
+
+describe('build 44 widget fix 2, the small sky widget’s third line clear of the sun', () => {
+  // Measured in the renders (relay/w1/0072-review-queue/widget-144/small-sky-*): the third line's ink ends by 84 pt in
+  // the three languages, and the place and the date begin at 144 pt; the sun's disc is 5.5 pt round.
+  it.skipIf(!canSwift)('with a line: the noon sun’s disc below the line’s ink, the night above the place; without one, the board’s box', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'widget-144b-'))
+    const bin = path.join(dir, 'w144b')
+    fs.copyFileSync(path.join(ROOT, W, 'SunPath.swift'), path.join(dir, 'SunPath.swift'))
+    fs.writeFileSync(path.join(dir, 'main.swift'), MAIN)
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift')], { stdio: 'pipe' })
+    const [hy, ah, top, bottom] = execFileSync(bin, ['box', '1'], { encoding: 'utf8' }).trim().split(',').map(Number)
+    expect([hy, ah]).toEqual([124, 24])
+    expect(top - 5.5).toBeGreaterThanOrEqual(84 + 6)
+    expect(bottom + 5).toBeLessThanOrEqual(144)
+    expect(execFileSync(bin, ['box', '0'], { encoding: 'utf8' }).trim().split(',').map(Number).slice(0, 2)).toEqual([116, 34])
+  }, 240_000)
+  it('the small view takes its box from SunPath.smallBox by its line', () => {
+    expect(read(`${W}/SunPathViews.swift`)).toContain('box: SunPath.smallBox(line: d.line != nil), wide: false, sunR: 5.5, glow: 20')
   })
 })
 
