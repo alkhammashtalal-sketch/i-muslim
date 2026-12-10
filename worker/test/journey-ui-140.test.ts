@@ -15,7 +15,7 @@ const view = { kind: 'fresh' as 'fresh' | 'upgrade', rows: ['adhan', 'adhkar', '
 vi.mock('../../web/src/native/permission-journey-device', async (orig) => ({
   ...(await orig<typeof import('../../web/src/native/permission-journey-device')>()),
   journeyView: () => ({ ...view, rows: [...view.rows] }),
-  thisDevice: () => ({ os: 'ios', iosMajor: 26, critical: false }),
+  thisDevice: () => ({ os: 'ios', iosMajor: 26, appleCriticalEntitlement: false }),
   featuresNow: () => ({ alerts: true, adhanAlways: true, fajrAlarm: false }),
 }))
 const { default: Journey } = await import('../../web/src/v2/journey/Journey')
@@ -74,12 +74,12 @@ describe('the wiring', () => {
     const app = src('web/src/App.tsx')
     expect(app).toMatch(/markWelcomeSeen\(\)\s+setWelcome\(null\)\s+goTo\('\/'\)\s+if \(journeyWanted\(\)\) setJourney\(true\)/)
     expect(app).toContain("const JourneyScreen = lazy(() => import('./v2/journey/Journey'))")
-    // the sound question waits for it, and is settled by it
-    expect(app).toContain('welcomeUp={welcomeUp || journey}')
     const boot = src('web/src/native/defaults-boot.ts')
     expect(boot).toMatch(/if \(!live \|\| !isNative\(\)\) return false/)
-    // the launch notes the install's kind only with the flag on
-    expect(src('web/src/main-native.tsx')).toContain('.then(() => bootDefaults())')
+    // the launch notes the install's kind (only with the flag on) when App first reads the module, before it draws;
+    // main-native.tsx is as it was
+    expect(boot).toContain('\n// at the first evaluation, before App draws (see the head)\nbootDefaults()\n')
+    expect(src('web/src/main-native.tsx')).not.toContain('bootDefaults')
   })
 
   it('the gentle card: on the prayer times page, in the app only, lazy; nothing while the flag is off', () => {

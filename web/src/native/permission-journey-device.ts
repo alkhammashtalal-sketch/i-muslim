@@ -32,7 +32,7 @@ export function thisDevice(): Device {
   const api = /Android (\d+)/.exec(ua)
   // Android's version to its API level for the two that matter: 12 → 31, 13 → 33
   const androidApi = api ? (Number(api[1]) >= 13 ? 33 : Number(api[1]) === 12 ? 31 : 30) : undefined
-  return platform() === 'android' ? { os: 'android', androidApi } : { os: 'ios', iosMajor: ios ? Number(ios[1]) : undefined, critical: false }
+  return platform() === 'android' ? { os: 'android', androidApi } : { os: 'ios', iosMajor: ios ? Number(ios[1]) : undefined, appleCriticalEntitlement: false }
 }
 
 /** The journey is to show after «ابدأ» (the app, the flag on, not yet ended on this device). */

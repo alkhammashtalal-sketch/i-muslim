@@ -1,8 +1,9 @@
-// The launch's part of «كل شيء يعمل من أول فتح» (first-run-defaults.ts), small and with no plugin, for main-native.tsx and
-// App.tsx: the install's kind recorded once and the stored keys noted as the person's, before the first render; and
-// whether the journey (v2/journey/Journey.tsx) shows after «ابدأ». Nothing at all while DEFAULTS_LIVE is off.
+// The launch's part of «كل شيء يعمل من أول فتح» (first-run-defaults.ts), small and with no plugin, read by App.tsx: when
+// this module is first evaluated (main-native.tsx has loaded the storage and iCloud before main.tsx, and nothing is
+// drawn yet), the install's kind is recorded once and the stored keys noted as the person's; then whether the journey
+// (v2/journey/Journey.tsx) shows after «ابدأ». Nothing at all while DEFAULTS_LIVE is off.
 import { deviceStorage, storageEntries } from '../storage/device'
-import { classifyInstall, DEFAULTS_LIVE, noteTouched } from './first-run-defaults'
+import { classifyInstall, DEFAULTS_LIVE, noteTouched, settleSoundQuestion } from './first-run-defaults'
 import { JOURNEY_KEY, journeyDue, readLedger } from './permission-journey'
 import { isNative } from './platform'
 
@@ -10,10 +11,14 @@ import { isNative } from './platform'
 export function bootDefaults(live = DEFAULTS_LIVE) {
   if (!live || !isNative()) return
   try {
-    classifyInstall(deviceStorage, [...storageEntries().keys()])
+    const r = classifyInstall(deviceStorage, [...storageEntries().keys()])
     noteTouched(deviceStorage)
+    // a fresh install's bells are on by default with the adhan as their sound: the sound sheet does not come
+    if (r.kind === 'fresh') settleSoundQuestion(deviceStorage)
   } catch {}
 }
+// at the first evaluation, before App draws (see the head)
+bootDefaults()
 
 /** «ابدأ» was pressed: the journey comes now (the app, the flag on, not yet ended on this device). */
 export function journeyWanted(live = DEFAULTS_LIVE): boolean {

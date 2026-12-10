@@ -226,3 +226,16 @@ export function declineRows(storage: ReadWrite, off: readonly JourneyRow[]): str
   }
   return Object.keys(out)
 }
+
+/** «بأي صوت ينبّهك وقت الصلاة؟» (adhan-sheet.ts) is for bells the person turns on; a fresh install's five come on by
+ *  default with the adhan already their sound (adhan-prefs `always`), so the question is settled for it, keeping
+ *  whatever the sound record holds (alert-sounds.ts reads `asked`). Writes only when not yet settled. */
+export const SOUND_KEY = 'muslim.alertSound.v1'
+export function settleSoundQuestion(storage: ReadWrite) {
+  try {
+    const raw = storage.getItem(SOUND_KEY)
+    const v = raw ? (JSON.parse(raw) as Record<string, unknown>) : {}
+    if (v && typeof v === 'object' && v.asked === true) return
+    storage.setItem(SOUND_KEY, JSON.stringify({ ...(v && typeof v === 'object' ? v : {}), asked: true }))
+  } catch {}
+}

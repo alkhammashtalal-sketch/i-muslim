@@ -10,7 +10,8 @@
 //   A feature's own switch may still ask from the person's tap, as before (notify.ts applyLocal).
 // - A refusal shows later as one gentle card «فعّل من الإعدادات» (nextCard), for a feature that is on and needs it;
 //   one card at a time, never on the day of the journey, and a card closed with «ليس الآن» never comes back.
-// - Critical Alerts only if Apple's entitlement is already in the app (criticalAllowed): it is not today
+// - Critical Alerts only if Apple's entitlement is already in the app: it is not today, so never (add-on 0072-add163
+//   §٣.2; worker/test/permission-journey-140.test.ts reads App.entitlements)
 //   (web/ios/App/App/App.entitlements), so no step asks for it. Nothing here requests the entitlement.
 // - «منبّه الفجر» (AlarmKit, iOS 26): on by default, shown in the journey as «منبّه الفجر: مفعّل» with a one-tap off;
 //   off there is the person's choice (saved, so touched), and its alarm is never set.
@@ -32,8 +33,8 @@ export type Device = {
   iosMajor?: number
   /** Android's API level (POST_NOTIFICATIONS from 33, «Alarms & reminders» from 31). */
   androidApi?: number
-  /** Apple's Critical Alerts entitlement is in this build (criticalAllowed). */
-  critical?: boolean
+  /** Apple's Critical Alerts entitlement is in this build (false: it is not; the test reads App.entitlements). */
+  appleCriticalEntitlement?: boolean
 }
 /** What is on, which decides what is needed. */
 export type Features = {
@@ -46,8 +47,6 @@ export type Features = {
 }
 
 /** Apple's Critical Alerts entitlement, read from the app's entitlements file's text. */
-export const CRITICAL_ENTITLEMENT = 'com.apple.developer.usernotifications.critical-alerts'
-export const criticalAllowed = (entitlements: string) => entitlements.includes(`<key>${CRITICAL_ENTITLEMENT}</key>`)
 
 /** The steps «موافق، ابدأ» walks, in order, for this phone and these features. */
 export function stepsFor(d: Device, f: Features): Perm[] {
@@ -55,7 +54,7 @@ export function stepsFor(d: Device, f: Features): Perm[] {
   if (d.os === 'ios') {
     if (f.alerts) out.push('notifications')
     if ((d.iosMajor ?? 0) >= 26 && ((f.alerts && f.adhanAlways) || f.fajrAlarm)) out.push('alarms')
-    if (d.critical && f.alerts) out.push('critical')
+    if (d.appleCriticalEntitlement === true && f.alerts) out.push('critical')
   } else {
     // Android 12 and before grant notifications at install; the check answers 'granted' and nothing is shown
     if (f.alerts) out.push('notifications')

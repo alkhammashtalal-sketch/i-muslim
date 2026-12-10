@@ -90,8 +90,6 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
   }, [])
   useEffect(() => {
     if (!soundWanted || welcomeUp) return
-    // settled meanwhile (1.4.0's journey marks it: the adhan is already the sound), so it does not come after it
-    if (soundSheetAsked()) return setSoundWanted(false)
     markSoundSheetAsked()
     setSoundWanted(false)
     setSoundSheet(true)

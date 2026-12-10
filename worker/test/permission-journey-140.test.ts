@@ -13,6 +13,9 @@ type Perm = import('../../web/src/native/permission-journey').Perm
 type PermState = import('../../web/src/native/permission-journey').PermState
 type JourneyLedger = import('../../web/src/native/permission-journey').JourneyLedger
 
+// Apple's Critical Alerts entitlement: read here only (the app's code never names it, add-on 0072-add163 §٣.2)
+const CRITICAL_ENTITLEMENT = 'com.apple.developer.usernotifications.critical-alerts'
+const criticalAllowed = (entitlements: string) => entitlements.includes(`<key>${CRITICAL_ENTITLEMENT}</key>`)
 const ALL_ON = { alerts: true, adhanAlways: true, fajrAlarm: true }
 const T0 = new Date('2026-12-11T21:00:00+03:00')
 const DAY = 86_400_000
@@ -64,11 +67,11 @@ describe('the steps for each phone', () => {
   })
   it('Critical Alerts: only with Apple\'s entitlement in the app, which it does not have; never a step today', () => {
     const ent = fs.readFileSync(new URL('../../web/ios/App/App/App.entitlements', import.meta.url), 'utf8')
-    expect(J.criticalAllowed(ent)).toBe(false)
-    expect(J.stepsFor({ os: 'ios', iosMajor: 26, critical: J.criticalAllowed(ent) }, ALL_ON)).not.toContain('critical')
+    expect(criticalAllowed(ent)).toBe(false)
+    expect(J.stepsFor({ os: 'ios', iosMajor: 26, appleCriticalEntitlement: criticalAllowed(ent) }, ALL_ON)).not.toContain('critical')
     // the rule itself: with the entitlement it would be the last step
-    const withIt = ent.replace('<dict>', `<dict>\n\t<key>${J.CRITICAL_ENTITLEMENT}</key>\n\t<true/>`)
-    expect(J.stepsFor({ os: 'ios', iosMajor: 26, critical: J.criticalAllowed(withIt) }, ALL_ON)).toEqual(['location', 'notifications', 'alarms', 'critical'])
+    const withIt = ent.replace('<dict>', `<dict>\n\t<key>${CRITICAL_ENTITLEMENT}</key>\n\t<true/>`)
+    expect(J.stepsFor({ os: 'ios', iosMajor: 26, appleCriticalEntitlement: criticalAllowed(withIt) }, ALL_ON)).toEqual(['location', 'notifications', 'alarms', 'critical'])
     // and nothing in the device code asks Apple for it
     const device = fs.readFileSync(new URL('../../web/src/native/permission-journey-device.ts', import.meta.url), 'utf8')
     expect(device).not.toMatch(/criticalAlert|\.critical\(|requestCritical/)

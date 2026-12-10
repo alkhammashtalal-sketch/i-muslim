@@ -293,6 +293,17 @@ describe('1.4.0 defaults: the journey\'s rows (the boards\' «يعمل الآن�
   })
 })
 
+describe('1.4.0 defaults: the sound question', () => {
+  it('settled for a fresh install (its bells come on with the adhan as their sound), keeping the sound record', () => {
+    const s = new MemStorage()
+    D.settleSoundQuestion(s)
+    expect(JSON.parse(s.getItem(D.SOUND_KEY)!)).toEqual({ asked: true })
+    const t = new MemStorage({ [D.SOUND_KEY]: JSON.stringify({ prayer: 'adhan', timeSensitive: false }) })
+    D.settleSoundQuestion(t)
+    expect(JSON.parse(t.getItem(D.SOUND_KEY)!)).toEqual({ prayer: 'adhan', timeSensitive: false, asked: true })
+  })
+})
+
 describe('1.4.0 defaults: the launch while the flag is off', () => {
   it('bootDefaults and journeyWanted do nothing (no key written, no journey) with DEFAULTS_LIVE off', async () => {
     LS.clear()
