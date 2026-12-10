@@ -150,7 +150,7 @@ const tr: VirtueStrings = {
 
 const fr: VirtueStrings = {
   virtueLabel: 'Son mérite',
-  virtueNone: 'Ce hadith ne lui mentionne aucun mérite particulier ; le mérite du rappel d’Allah en général :',
+  virtueNone: 'Ce hadith ne mentionne pour lui aucun mérite particulier ; le mérite du rappel d’Allah en général :',
   virtueOther: 'D’un autre hadith :',
   virtueCount: 'Nombre : {times}',
   virtueWhen: 'Moment : {when}',

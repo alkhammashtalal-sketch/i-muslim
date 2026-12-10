@@ -119,6 +119,8 @@ describe('the virtue of each dhikr (add279 §4)', () => {
     // 3b review (coordinator, 10 Dec 2026): the line says what was checked, this hadith's own text, never «لم يثبت»
     expect(VIRTUE_TEXT.ar.virtueNone).toBe('لم يُذكر له في هذا الحديث فضلٌ خاص، وفضل الذكر عمومًا:')
     expect(VIRTUE_TEXT.en.virtueNone).toBe('This hadith names no particular virtue for it; the virtue of remembering Allah in general:')
+    // 3b fix verification: the cleaner French, «ne mentionne pour lui»
+    expect(VIRTUE_TEXT.fr.virtueNone).toBe('Ce hadith ne mentionne pour lui aucun mérite particulier ; le mérite du rappel d’Allah en général :')
     for (const l of Object.keys(VIRTUE_TEXT) as (keyof typeof VIRTUE_TEXT)[]) expect(VIRTUE_TEXT[l].virtueNone, l).not.toMatch(/لم يثبت|is established|est établi|belegt|установлено|sabit olmamıştır|ثابت نہیں|প্রমাণিত নয়|साबित नहीं/)
   })
   it.runIf(HAS_HADITH)('every virtue\'s words are its hadith\'s, letter for letter; every hadith a virtue rests on is sahih or hasan, marfu\', its grade as written', () => {
