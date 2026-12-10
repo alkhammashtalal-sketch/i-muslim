@@ -23,6 +23,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
         #if DEBUG && canImport(AlarmKit)
         if #available(iOS 26.0, *), ProcessInfo.processInfo.environment["MUSLIM_ALARM_PROBE"] != nil { Task { await FajrAlarmProbe.run() } }
         if #available(iOS 26.0, *), let f = ProcessInfo.processInfo.environment["MUSLIM_ADHAN_PROBE"] { Task { await AdhanAlarmProbe.run(sound: f) } }
+        if #available(iOS 26.0, *), let n = ProcessInfo.processInfo.environment["MUSLIM_SUHOOR_PROBE"] { Task { await SuhoorAlarmProbe.run(seconds: n) } }
         #endif
         return true
     }

@@ -292,3 +292,21 @@ enum SuhoorGlobalOffset {
         SuhoorPlanCore.keepGlobal(n)
     }
 }
+
+#if DEBUG && canImport(AlarmKit)
+/// The simulator's shot of the suhoor's ring (r140/fake-clock-plan.md): in a Debug build with MUSLIM_SUHOOR_PROBE=<seconds>
+/// in the launch environment, one day's alarm that far ahead, its Fajr twenty-five minutes after (so «غفوة» shows), with
+/// the Arabic words, set through the same renewal. Never in a Release build.
+@available(iOS 26.0, *)
+enum SuhoorAlarmProbe {
+    static func run(seconds: String) async {
+        let inS = Double(seconds) ?? 60
+        if AlarmManager.shared.authorizationState == .notDetermined { _ = await FajrAlarmScheduler.requestAuthorization() }
+        let at = (Date().timeIntervalSince1970 + inS) * 1000
+        let slot = SuhoorPlanCore.Slot(day: "2031-01-01", at: at, fajr: at + 25 * 60_000, sub: "أذان الفجر ٥:١٥ ص")
+        SuhoorPlanCore.save(SuhoorPlanCore.Saved(on: true, sound: "default", title: "السحور", stop: "إيقاف", snooze: "غفوة", channel: "منبّه السحور", slots: [slot]))
+        let r = await AdhanAlarmScheduler.renew()
+        NSLog("[suhoor] probe in=%.0f auth=%@ scheduled=%d", inS, FajrAlarmScheduler.authString(AlarmManager.shared.authorizationState), r.suhoor?.scheduled ?? -1)
+    }
+}
+#endif
