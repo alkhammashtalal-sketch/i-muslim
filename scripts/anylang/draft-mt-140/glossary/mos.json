@@ -1,0 +1,33 @@
+{
+ "lang": "mos",
+ "status": "draft-mt",
+ "note": "Machine draft terms, one per English UI word, used consistently in lines/mos.txt. Kept in Latin as the app does: Quran, hadith, tafsir, fatwa, ayah, surah, Aqeedah, Sharia. Where no reliable word is known the English word stays (a missing key falls back to English). Needs a native speaker.",
+ "terms": {
+  "Muslim": "Muslim",
+  "Send": "Tʋm",
+  "Settings": "Tara-sɛɛgda",
+  "Sources": "Sɛɛga-tãnga",
+  "Close": "Pa",
+  "Back": "Gɩdgame",
+  "Machine translation": "Mashin tarjuma",
+  "Copied": "B ges-a",
+  "Share": "Tara",
+  "Report an error": "Yel-gɛtame",
+  "Try again": "Yã-a a ye",
+  "You are offline": "Fo pa be ne internɛt",
+  "Language": "Gom",
+  "Reviewed": "B ges-a",
+  "Text size": "Gom-yãnda yaoogo",
+  "Small": "Bilfu",
+  "Medium": "Sẽn sɛɛg",
+  "Large": "Wãnga",
+  "Install the app": "Zɩ app-ã",
+  "Arabic text": "Arab gom-yãnda",
+  "English": "Angle",
+  "Copy": "Ges",
+  "Other": "Sẽn pa b yãkre",
+  "Clear": "Ges",
+  "Start": "Cɛt",
+  "Welcome to Muslim": "Bark-wusgo n kẽ Muslim"
+ }
+}

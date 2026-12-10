@@ -3,7 +3,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import src from '../src/config/anylang-ui-source.json'
-import { hasStaticUi, STATIC_UI_COMPLETE, usesEnglishUi } from '../../shared/static-ui'
+import { DRAFT_MT, DRAFT_MT_OWN, draftMtParts, hasStaticUi, isDraftMt, STATIC_UI_COMPLETE, usesEnglishUi } from '../../shared/static-ui'
 import { isEnglishUi, isPaidWorldLang } from '../../shared/world-langs'
 import { activateWorld } from '../../web/src/anylang/overlay'
 import { loadStaticUi } from '../../web/src/anylang/static-ui'
@@ -45,11 +45,42 @@ describe('static UI packs (1.3.1)', () => {
     }
   })
   it('an unfinished language keeps the English interface and stays out of the paid path', () => {
-    for (const code of ['yao', 'mos', 'luy', 'ilp', 'mdh', 'kbd', 'nqo']) {
+    for (const code of ['nqo']) {
       expect(hasStaticUi(code)).toBe(false)
       expect(usesEnglishUi(code)).toBe(true)
       expect(isPaidWorldLang(code)).toBe(false)
       expect(activateWorld(code)).toBeNull()
+    }
+  })
+  it('the draft-mt languages (1.4.0, option (b)) are exactly the eight with a draft pack, marked in the registry, outside the paid path', async () => {
+    expect([...DRAFT_MT].sort()).toEqual(['aa', 'dag', 'ilp', 'kbd', 'luy', 'mdh', 'mos', 'yao'])
+    for (const code of DRAFT_MT) {
+      expect(isDraftMt(code)).toBe(true)
+      expect(hasStaticUi(code)).toBe(true)
+      expect(usesEnglishUi(code)).toBe(false)
+      expect(isPaidWorldLang(code)).toBe(false)
+      expect(STATIC_UI_COMPLETE).not.toContain(code)
+      const pack = JSON.parse(fs.readFileSync(path.join(dir, `${code}.json`), 'utf8')) as Record<string, Record<string, string>>
+      expect(pack._meta.status).toBe('draft-mt')
+      expect(pack._meta.mark).toBe('machine')
+      // the label: own words and Arabic, never missing
+      expect(DRAFT_MT_OWN[code]).toBeTruthy()
+      expect(draftMtParts(code)?.ar).toBe('ترجمة آلية — تحتاج مراجعة')
+      // a partial pack: it has the language picker's, the settings' and the home page's own labels, and nothing sacred
+      expect(pack['web/src/v2/lang/strings.ts#LANG_PICKER'] ?? pack['web/src/i18n#STRINGS']).toBeTruthy()
+      const layout = activateWorld(code)
+      expect(layout, code).not.toBeNull()
+      expect(await loadStaticUi(code)).toBe(true)
+      activateWorld(null)
+    }
+    expect(isDraftMt('nqo')).toBe(false)
+    expect(draftMtParts('ur')).toBeNull()
+  })
+  it('a draft pack holds interface strings only: no key of a religious text table', () => {
+    const ALLOWED = new Set(['web/src/i18n#STRINGS', 'web/src/v2/home/strings.ts#HOME', 'web/src/v2/lang/strings.ts#LANG_PICKER', 'web/src/v2/welcome/strings.ts#WELCOME', 'web/src/anylang/strings.ts#ANYLANG'])
+    for (const code of DRAFT_MT) {
+      const pack = JSON.parse(fs.readFileSync(path.join(dir, `${code}.json`), 'utf8')) as Record<string, Record<string, string>>
+      for (const t of Object.keys(pack)) if (t !== '_meta') expect(ALLOWED.has(t), `${code} ${t}`).toBe(true)
     }
   })
   it('a complete language leaves English: its layout and its pack are served, outside the paid path', async () => {

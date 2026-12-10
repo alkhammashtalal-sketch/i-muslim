@@ -10,6 +10,7 @@ import { worldLang } from '../../../shared/world-langs'
 import { sendSourceReport } from '../v2/sources/api'
 import { nativeName, SERVED } from '../v2/lang/served'
 import { anyText } from './overlay'
+import { DraftMtNote } from './DraftMtNote'
 
 export function WorldSettings({ world, content, onSupport }: { world: string; content: string; onSupport: (code: string) => void }) {
   const { t, lang } = useI18n()
@@ -21,6 +22,7 @@ export function WorldSettings({ world, content, onSupport }: { world: string; co
   if (!w) return null
   return (
     <div className="v2-set-group" data-testid="anylang-settings">
+      <DraftMtNote code={world} />
       <label className="v2-set-row">
         <span className="v2-set-label">{anyText('supportLang', lang)}</span>
         <select className="v2-set-value" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">

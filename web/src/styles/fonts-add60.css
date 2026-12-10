@@ -3,6 +3,11 @@
  * which the iOS 26.3 web view draws as LastResort boxes (relay/w1/0072-store/screenshots/bnhi-tofu-cause.md; styles/fonts-bnhi.css); `sans-serif` reaches the system's
  * own fonts for them. Their meanings, their names in the language picker and in the header carry their lang. Only these
  * five: the languages of the welcome page's locked list are left as they are (CLAUDE.md §8). */
-:root :is([lang='am'], [lang='gu'], [lang='kn'], [lang='pa'], [lang='nqo']) {
+:root :is([lang='am'], [lang='gu'], [lang='kn'], [lang='pa']) {
   font-family: 'IBM Plex Sans Arabic', sans-serif;
+}
+
+/* N'Ko (1.4.0): the bundled Noto Sans NKo first (styles/fonts-nko.css), IBM Plex Sans Arabic for the rest, then the system. */
+:root [lang='nqo'] {
+  font-family: 'Noto Sans NKo', 'IBM Plex Sans Arabic', sans-serif;
 }

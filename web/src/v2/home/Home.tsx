@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import { BrandMarks } from '../../components/BrandMarks'
 import { useI18n } from '../../i18n'
+import { DraftMtNote } from '../../anylang/DraftMtNote'
 import { navigate } from '../../quran/route'
 import { ShortcutsSlot } from '../daily/shortcuts/Shortcuts'
 import { DayCards } from './DayCard'
@@ -38,12 +39,13 @@ const lines = (s: string) =>
  *  box's voice session survives the step into a conversation. The daily grid (part D) follows the card. Talal's marks
  *  stay at the foot (CLAUDE.md §8). */
 export function Home({ onStarter, children }: { onStarter: () => void; children?: ReactNode }) {
-  const { t, lang } = useI18n()
+  const { t, lang, world } = useI18n()
   const s = HOME[lang]
   // «جديد على الإسلام؟» and «ابدأ من هنا»: the string's own two lines
   const starter = s.starterTitle.split('\n')
   return (
     <div className="v2-home">
+      <DraftMtNote code={world} />
       <ShortcutsSlot at="cards" />
       <DayCards />
       {/* «يومك» as cards in the reader's order (add-on 0072-add161 §2): by default the page as it was. */}

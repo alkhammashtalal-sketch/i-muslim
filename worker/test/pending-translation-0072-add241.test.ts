@@ -14,7 +14,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { afterAll, describe, expect, it } from 'vitest'
 import { BASE_LANGS, PACK_LANGS } from '../../shared/langs'
-import { STATIC_UI_COMPLETE } from '../../shared/static-ui'
+import { hasStaticUi, STATIC_UI_COMPLETE } from '../../shared/static-ui'
 import { isEnglishUi } from '../../shared/world-langs'
 import { registerPack, setOverlay, type Pack } from '../../web/src/i18n/pack-core'
 import { activateWorld } from '../../web/src/anylang/overlay'
@@ -218,10 +218,13 @@ describe('the strings in each served interface language', () => {
   it('the nine whose interface is still English read English, like the rest of it', () => {
     for (const l of ENGLISH_NINE) {
       expect(isEnglishUi(l), l).toBe(true)
-      expect(activateWorld(l), l).toBeNull()
+      // 1.4.0: the eight with a partial draft pack (draft-mt) leave English's frame, the pack having no such line; nqo stays English
+      if (hasStaticUi(l)) expect(activateWorld(l), l).not.toBeNull()
+      else expect(activateWorld(l), l).toBeNull()
       expect(PENDING_TR.en.unclear, l).toBe('Not clear?')
       expect(PENDING_TR.en.mail, l).toBe('Write to us')
     }
+    activateWorld(null)
   })
 
   // The languages whose button still reads English's text (pending translation, add241 §1.3).

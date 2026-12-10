@@ -7,5 +7,16 @@
   "rn",
   "ak",
   "ff"
+ ],
+ "_about_draftMt": "1.4.0 (Talal, 10 Dec 2026, option (b)): englishUi languages served from a PARTIAL draft machine pack of interface strings only (scripts/anylang/draft-mt-140), shown with the label «ترجمة آلية — تحتاج مراجعة» in the language's own words (shared/static-ui.ts DRAFT_MT). They are marked draft-mt here, skip the completeness rule of `complete` and the back-translation / quality gate that the other languages keep, and a key a pack lacks shows English. nqo is not listed: it keeps the English interface (no reliable N'Ko wording), its font is bundled.",
+ "draftMt": [
+  "aa",
+  "dag",
+  "kbd",
+  "yao",
+  "mos",
+  "luy",
+  "ilp",
+  "mdh"
  ]
 }

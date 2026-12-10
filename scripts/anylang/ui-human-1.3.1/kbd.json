@@ -1,0 +1,40 @@
+{
+ "_meta": {
+  "lang": "kbd",
+  "name": "Kabardian",
+  "batch": "draft-mt-140",
+  "source": "AI draft translation (Claude Opus 5.5), 10 Dec 2026, interface strings only, never reviewed by a speaker",
+  "status": "draft-mt",
+  "mark": "machine",
+  "glossary": "scripts/anylang/draft-mt-140/glossary/kbd.json",
+  "note": "Partial pack: a missing key shows English. Shown with the label «ترجمة آلية — تحتاج مراجعة» (shared/static-ui.ts DRAFT_MT)."
+ },
+ "web/src/i18n#STRINGS": {
+  "appName": "Muslim",
+  "language": "Бзэ",
+  "mtLang": "Машинэкӏэ зэзыдзэкӏа",
+  "englishText": "Англыбзэ",
+  "navAsk": "Упщӏэ",
+  "readQuran": "Къур'эн еджэ",
+  "quranIndexTitle": "Сурэхэр",
+  "tabQuran": "Къур'эн"
+ },
+ "web/src/v2/home/strings.ts#HOME": {
+  "tafsir": "Тафсир",
+  "listen": "Едэӏу"
+ },
+ "web/src/v2/lang/strings.ts#LANG_PICKER": {
+  "title": "Бзэ",
+  "searchLabel": "Бзэр жып",
+  "allLangs": "Бзэхэр псори",
+  "tierReviewed": "Зэхэплъахьа",
+  "tierA": "ЗэрыщӀэ",
+  "worldLangs": "Нэгъуэщӏ бзэхэр"
+ },
+ "web/src/v2/welcome/strings.ts#WELCOME": {
+  "start": "Ублэ"
+ },
+ "web/src/anylang/strings.ts#ANYLANG": {
+  "mark": "Машинэкӏэ зэдзэкӏа"
+ }
+}

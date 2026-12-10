@@ -7,6 +7,7 @@
 // 21 languages that have no interface; a true version of it stands in its place: the two reviewed interface languages,
 // the eight machine-translated ones (CLAUDE.md §4: marked as such), English for the rest, and the ayat and hadiths
 // never machine-translated.
+import { DraftMtNote } from '../../anylang/DraftMtNote'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
 import { Screen } from '../daily/Screen'
@@ -86,6 +87,7 @@ function LangButton({ row, sub, selected, onPick, s, name, subParts }: { row: La
           {name ? <Marked parts={name} /> : row.native}
         </span>
         {(sub || subParts) && <span className="lp-sub">{subParts ? <Marked parts={subParts} /> : sub}</span>}
+        <DraftMtNote code={row.code} as="span" className="lp-draft" />
       </span>
       <BadgeTags badges={row.badges} s={s} />
       {tier && <TierTag tier={tier} s={s} />}
