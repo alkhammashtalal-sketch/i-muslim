@@ -14,8 +14,8 @@
    "text": "Kuthibitisha utetezi wa Mtume rehema na amani ziwe juu yake; kwa kauli yake: \"Ataupata utetezi wangu siku ya Kiyama\".",
    "version": "v1.18.0"
   },
-  "10930:hints:1": {
-   "text": "Ubora wa dua hizi kwa kukusanya heri za dunia na akhera.",
+  "10930:hints:0": {
+   "text": "Sheria ya kuomba dua hii katika kikao kati ya sijida mbili.",
    "version": "v1.18.0"
   },
   "10947:hints:0": {
@@ -106,12 +106,12 @@
    "text": "Kupendeza kuomba dua hii wakati wa matatizo.",
    "version": "v1.18.0"
   },
-  "5212:hints:3": {
-   "text": "Fadhila ya kuomba msamaha, na kuutafuta katika kila hali.",
+  "5212:hints:0": {
+   "text": "Kupendeza kukithirisha dua hii katika rukuu na sijida.",
    "version": "v1.18.0"
   },
-  "5329:hints:0": {
-   "text": "Ubora wa dua hii na kujibiwa kwake.",
+  "5329:hints:1": {
+   "text": "Muumini anapupia kuepuka tabia mbaya na matendo maovu, na anachukua tahadhari ya kufuata matamanio na kutumbukia katika matamanio.",
    "version": "v1.18.0"
   },
   "5377:hints:3": {

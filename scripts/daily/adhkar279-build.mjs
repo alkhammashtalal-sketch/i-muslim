@@ -115,6 +115,8 @@ const VIRTUES = [
   // (asking for well-being), 65462 and 65188 ← 65915 (asking for Paradise), 6203 and 65102 ← 65905 (its own opening
   // sentence word for word, the reward's «في يوم مائة مرة» kept in the words), 65103 and 5879 ← 65448 (the two suras' own
   // merit), 10930 ← 65910 (the four words its «هؤلاء» names, all in 10930). Each keeps its own hint.
+  // 3b review §3: a none entry's hint that itself says «فضل» swapped for a neutral one of the same hadith, the same
+  // languages' rows (5329 h0 → h1, 10930 h1 → h0, 10571 h2 → h1, 5212 h3 → h0); 5483 h0 kept, none serves as well.
   // 308
   { id: '3102', batch: 3, kind: 'none', explain: { field: 'hints', index: 6 } },
   { id: '3492', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
@@ -149,7 +151,7 @@ const VIRTUES = [
   { id: '3167', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '3596', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '3598', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
-  { id: '5329', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
+  { id: '5329', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
   { id: '5469', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '5482', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '5483', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
@@ -190,7 +192,7 @@ const VIRTUES = [
   { id: '3518', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
   { id: '3566', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '4826', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
-  { id: '5212', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
+  { id: '5212', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '5377', batch: 3, kind: 'other', other: { id: '65928', words: ['من صلى علي واحدة صلى الله عليه عشرا'] }, explain: { field: 'hints', index: 3 } },
   { id: '6015', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '6203', batch: 3, kind: 'other', other: { id: '65905', words: ['من قال: لا إله إلا الله، وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، في يوم مائة مرة، كانت له عدل عشر رقاب، وكتبت له مائة حسنة، ومحيت عنه مائة سيئة، وكانت له حرزا من الشيطان يومه ذلك حتى يمسي'] }, explain: { field: 'hints', index: 0 } },
@@ -203,7 +205,7 @@ const VIRTUES = [
   { id: '10905', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10915', batch: 3, kind: 'stated', words: ['أما هذا فقد ملأ يده من الخير'], explain: { field: 'hints', index: 0 } },
   { id: '10924', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '10930', batch: 3, kind: 'other', other: { id: '65910', words: ['فإن هؤلاء تجمع لك دنياك وآخرتك'] }, explain: { field: 'hints', index: 1 } },
+  { id: '10930', batch: 3, kind: 'other', other: { id: '65910', words: ['فإن هؤلاء تجمع لك دنياك وآخرتك'] }, explain: { field: 'hints', index: 0 } },
   { id: '10943', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10947', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10948', batch: 3, kind: 'stated', words: ['غفرت خطاياه وإن كانت مثل زبد البحر'], explain: { field: 'hints', index: 3 } },
@@ -218,7 +220,7 @@ const VIRTUES = [
   // «أذكار المواقف» (beyond «النوم» and «الاستيقاظ», and the hadiths of the categories above)
   { id: '3058', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
   { id: '3150', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '10571', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
+  { id: '10571', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
   { id: '10046', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '65997', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '65999', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
