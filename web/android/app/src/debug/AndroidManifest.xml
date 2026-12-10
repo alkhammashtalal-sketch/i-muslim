@@ -7,5 +7,11 @@
             android:name=".PinWidgetTestActivity"
             android:exported="true"
             android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+        <!-- «منبّه السحور» on the emulator (Ramadan 1.4.0, r140/fake-clock-plan.md): one alarm N seconds ahead, for its
+             ring's shot; `adb shell am start -n com.alkhammashtalal.imuslim/.suhoor.SuhoorProbeActivity -e in 60`. -->
+        <activity
+            android:name=".suhoor.SuhoorProbeActivity"
+            android:exported="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
     </application>
 </manifest>
