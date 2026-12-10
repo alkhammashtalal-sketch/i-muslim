@@ -37,5 +37,63 @@
   "Complete": "Yosope",
   "More languages": "Yilu yine",
   "Start": "Jandule"
- }
+ },
+ "keptOverReplaced": [
+  {
+   "key": "web/src/i18n#STRINGS#send",
+   "kept": "Tuma",
+   "draft": "Tumice"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#settings",
+   "kept": "Maseŵenye",
+   "draft": "Masaso"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#close",
+   "kept": "Jigale",
+   "draft": "Tijaje"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#back",
+   "kept": "Wujile kunyuma",
+   "draft": "Kuuboka"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#badgeMT",
+   "kept": "Kutaŵa kwa machini",
+   "draft": "Ciwalasyo ca makina"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#copied",
+   "kept": "Yakopedwe",
+   "draft": "Mwakopedwe"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#retry",
+   "kept": "Kombolani kuŵiya",
+   "draft": "Ngajile"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#offline",
+   "kept": "Nganamwe intaneti",
+   "draft": "Ngali pa intaneti"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#language",
+   "kept": "Chiloŵe",
+   "draft": "Cilu"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#reviewedLang",
+   "kept": "Chakulolesedwa",
+   "draft": "Yakasyasya"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#mtLang",
+   "kept": "Kutaŵa kwa machini",
+   "draft": "Ciwalasyo ca makina"
+  }
+ ],
+ "note2": "Merged with the pack at 641ba014d (base/): every old line kept; the new draft only adds lines the old pack lacked. keptOverReplaced lists keys where both existed and differed (old kept)."
 }

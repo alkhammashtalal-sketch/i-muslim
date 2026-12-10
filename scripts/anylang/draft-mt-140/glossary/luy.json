@@ -35,5 +35,43 @@
   "Complete": "Yosi",
   "More languages": "Tsilimi tsindi",
   "Start": "Tsatsia"
- }
+ },
+ "keptOverReplaced": [
+  {
+   "key": "web/src/i18n#STRINGS#send",
+   "kept": "Ruma",
+   "draft": "Tuma"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#settings",
+   "kept": "Okhulongosia",
+   "draft": "Ebiringi"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#close",
+   "kept": "Ikala",
+   "draft": "Funika"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#back",
+   "kept": "Kalukha",
+   "draft": "Resia"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#badgeMT",
+   "kept": "Okhukalusia khwa mashini",
+   "draft": "Okhuvula khwa mashine"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#copied",
+   "kept": "Shihandikwa",
+   "draft": "Vakopele"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#share",
+   "kept": "Kabana",
+   "draft": "Gabana"
+  }
+ ],
+ "note2": "Merged with the pack at 641ba014d (base/): every old line kept; the new draft only adds lines the old pack lacked. keptOverReplaced lists keys where both existed and differed (old kept)."
 }

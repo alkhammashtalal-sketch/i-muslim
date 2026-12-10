@@ -29,5 +29,53 @@
   "Clear": "Ges",
   "Start": "Cɛt",
   "Welcome to Muslim": "Bark-wusgo n kẽ Muslim"
- }
+ },
+ "keptOverReplaced": [
+  {
+   "key": "web/src/i18n#STRINGS#appName",
+   "kept": "Musulmaan",
+   "draft": "Muslim"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#settings",
+   "kept": "Sẽn tõe n sãam",
+   "draft": "Tara-sɛɛgda"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#close",
+   "kept": "Pãnsg",
+   "draft": "Pa"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#back",
+   "kept": "Leb n kẽ",
+   "draft": "Gɩdgame"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#assistant",
+   "kept": "Musulmaan",
+   "draft": "Muslim"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#badgeMT",
+   "kept": "Mashin sɩng-a",
+   "draft": "Mashin tarjuma"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#copied",
+   "kept": "Kopi",
+   "draft": "B ges-a"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#share",
+   "kept": "Kõ",
+   "draft": "Tara"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#report",
+   "kept": "Wilg yɩ-zoeere",
+   "draft": "Yel-gɛtame"
+  }
+ ],
+ "note2": "Merged with the pack at 641ba014d (base/): every old line kept; the new draft only adds lines the old pack lacked. keptOverReplaced lists keys where both existed and differed (old kept)."
 }

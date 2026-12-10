@@ -56,5 +56,33 @@
   "Welcome page": "Pahina sa pagsukat",
   "Welcome to Muslim": "Salamat sa Muslim",
   "Support language": "Sinugu a pagsapi"
- }
+ },
+ "keptOverReplaced": [
+  {
+   "key": "web/src/i18n#STRINGS#settings",
+   "kept": "Manga pangikit",
+   "draft": "Manga pagpili"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#close",
+   "kept": "Sera",
+   "draft": "Sarahun"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#back",
+   "kept": "Mamulit",
+   "draft": "Pagbalik"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#badgeMT",
+   "kept": "Paramanan nu makina",
+   "draft": "Terjemah sa makina"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#report",
+   "kept": "Ibalita su sala",
+   "draft": "Ipaghibad i salaan"
+  }
+ ],
+ "note2": "Merged with the pack at 641ba014d (base/): every old line kept; the new draft only adds lines the old pack lacked. keptOverReplaced lists keys where both existed and differed (old kept)."
 }

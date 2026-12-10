@@ -16,6 +16,27 @@ for (const [code, name] of Object.entries(NAMES)) {
     const [t, k] = keys[Number(line.slice(0, i))]
     ;(pack[t] ??= {})[k] = line.slice(i + 1)
   }
+  // MERGE, never overwrite: the lines of the earlier pack (base/<code>.json = the pack at 641ba014d) are kept; a line of this draft is
+  // added only where the base has none. Keys where both exist are listed in the glossary notes (kept: the base's line).
+  const bf = path.join(here, 'base', `${code}.json`)
+  const overlap = []
+  if (fs.existsSync(bf)) {
+    const base = JSON.parse(fs.readFileSync(bf, 'utf8'))
+    if (base._meta?.uncertain) pack._meta.baseUncertain = base._meta.uncertain
+    pack._meta.baseStatus = base._meta?.status
+    for (const [t, rows] of Object.entries(base)) {
+      if (t === '_meta') continue
+      for (const [k, v] of Object.entries(rows)) {
+        if (pack[t]?.[k] !== undefined && pack[t][k] !== v) overlap.push({ key: `${t}#${k}`, kept: v, draft: pack[t][k] })
+        ;(pack[t] ??= {})[k] = v
+      }
+    }
+    const gf = path.join(here, 'glossary', `${code}.json`)
+    const g = JSON.parse(fs.readFileSync(gf, 'utf8'))
+    g.keptOverReplaced = overlap
+    g.note2 = 'Merged with the pack at 641ba014d (base/): every old line kept; the new draft only adds lines the old pack lacked. keptOverReplaced lists keys where both existed and differed (old kept).'
+    fs.writeFileSync(gf, JSON.stringify(g, null, 1) + '\n')
+  }
   fs.writeFileSync(path.join(root, 'scripts/anylang/ui-human-1.3.1', `${code}.json`), JSON.stringify(pack, null, 1) + '\n')
   console.log(code, Object.values(pack).slice(1).reduce((n, r) => n + Object.keys(r).length, 0), 'lines')
 }

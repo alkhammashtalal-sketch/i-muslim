@@ -56,5 +56,53 @@
   "Welcome page": "Pahina o pagsukat",
   "Welcome to Muslim": "Salamat sa Muslim",
   "Support language": "Basa a pagsapi"
- }
+ },
+ "keptOverReplaced": [
+  {
+   "key": "web/src/i18n#STRINGS#send",
+   "kept": "Sogowa",
+   "draft": "Ipadatar"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#settings",
+   "kept": "Manga Kapaganatan",
+   "draft": "Manga pagpilii"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#sources",
+   "kept": "Manga Pho-onan",
+   "draft": "Manga sabap"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#close",
+   "kept": "Galidi",
+   "draft": "Isarang"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#back",
+   "kept": "Kandod",
+   "draft": "Kasabalikan"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#badgeMT",
+   "kept": "Tarjamah o makina",
+   "draft": "Salin a makina"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#copied",
+   "kept": "Kiyakopya",
+   "draft": "Nakopya"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#share",
+   "kept": "Pamagiaa",
+   "draft": "Pamagitaan"
+  },
+  {
+   "key": "web/src/i18n#STRINGS#report",
+   "kept": "Panothola so sala",
+   "draft": "Ipamaluk i salaan"
+  }
+ ],
+ "note2": "Merged with the pack at 641ba014d (base/): every old line kept; the new draft only adds lines the old pack lacked. keptOverReplaced lists keys where both existed and differed (old kept)."
 }
