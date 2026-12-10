@@ -76,7 +76,9 @@ const VIRTUES = [
   { id: '5882', kind: 'none', explain: { field: 'hints', index: 1 } },
   // review-2: hint 1 («هذا الذكر لا يقال إلا في نوم الليل») is of this dhikr alone: under it, never at the list's head
   { id: '6076', kind: 'stated', words: ['فهو خير لكما من خادم'], explain: { field: 'hints', index: 4 }, more: [{ field: 'hints', index: 1 }] },
-  { id: '65060', kind: 'none', explain: { field: 'hints', index: 0 } },
+  // 3b fix verification: the Mu'awwidhat before sleep (al-Ikhlas and the two, word for word 5879's second narration):
+  // its hadith names no reward; the two suras' own merit is 65448's (sahih, Muslim), as 5879 ← 65448 in batch 3b
+  { id: '65060', kind: 'other', other: { id: '65448', words: ['أنزل -أو أنزلت- علي آيات لم ير مثلهن قط، المعوذتين'] }, explain: { field: 'hints', index: 0 } },
   // review-2: its words carry its time («من تعار من الليل»): no «عند الاستيقاظ» line from the situation
   { id: '65725', kind: 'stated', words: ['استجيب له، فإن توضأ وصلى قبلت صلاته'], explain: { field: 'hints', index: 1 }, noWhen: true },
   // proposed to «النوم» (batch 2): HadeethEnc's own sleep dhikr, of category 308, not in the situation before

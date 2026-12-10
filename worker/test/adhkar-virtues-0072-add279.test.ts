@@ -254,6 +254,11 @@ describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' co
   it('the «الوقت» line only under a reward of the dhikr\'s own hadith whose words do not say the time (not 5503, not 65260\'s 6260)', () => {
     expect(virtues.virtues.find((v) => v.id === '5503')).toMatchObject({ noWhen: true })
     expect(virtues.virtues.find((v) => v.id === '65260')!.kind).toBe('other')
+    // 3b fix verification: batch 2's 65060 (the Mu'awwidhat before sleep) ← 65448, as 5879 in 3b; batch 2's others
+    const b2 = virtues.virtues.filter((v) => !v.batch)
+    expect(Object.fromEntries(b2.filter((v) => v.kind === 'other').map((v) => [`${v.id}${v.at ? `@${v.at}` : ''}`, v.other!.id]))).toEqual({ '65260': '6260', '65913@waking': '3731', '65060': '65448' })
+    expect(virtues.virtues.find((v) => v.id === '65060')!.other!.words).toEqual(virtues.virtues.find((v) => v.id === '5879')!.other!.words)
+    expect([b2.length, b2.filter((v) => v.kind === 'stated').length, b2.filter((v) => v.kind === 'none').length]).toEqual([22, 9, 10])
   })
   it.runIf(HAS_HADITH)('no box of the lists holds a comma the source does not: between two segments only the source\'s punctuation (3008\'s evening, the reviewed narrator\'s break, apart)', () => {
     const g = globalThis as { __adhkar279Preview?: boolean }

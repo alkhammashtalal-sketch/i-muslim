@@ -244,8 +244,18 @@
   },
   {
    "id": "65060",
-   "kind": "none",
+   "kind": "other",
    "version": "v1.7.0",
+   "other": {
+    "id": "65448",
+    "words": [
+     "أُنْزِلَ -أَوْ أُنْزِلَتْ- عَلَيَّ آيَاتٌ لَمْ يُرَ مِثْلُهُنَّ قَطُّ، الْمُعَوِّذَتَيْنِ"
+    ],
+    "grade": "صحيح",
+    "attribution": "رواه مسلم",
+    "url": "https://hadeethenc.com/ar/browse/hadith/65448",
+    "version": "v1.7.0"
+   },
    "explain": {
     "field": "hints",
     "index": 0,
