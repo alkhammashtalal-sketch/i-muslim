@@ -272,6 +272,17 @@ describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' co
     expect(page.match(/versionText\((version|x\.version), lang\)/g)?.length).toBe(2)
     expect(page).not.toMatch(/versionLabel, \{ v: version\.replace\(\/\^v\/i, ''\) \}/)
   })
+  it('language reach (§1): the 22 batch-3 explanations moved to a paragraph HadeethEnc\'s own rows have in more languages, each now in at least one', () => {
+    const REACH: Record<string, number> = { '3102': 0, '4828': 0, '5271': 0, '5879': 0, '5937': 0, '6177': 0, '8957': 3, '3167': 0, '5491': 0, '5883': 0, '6003': 0, '6102': 0, '6163': 0, '11206': 0, '6015': 0, '8281': 0, '8311': 0, '10915': 0, '10943': 0, '10571': 0, '10110': 0, '10407': 0 }
+    const rows = fs.readdirSync(path.join(ROOT, 'data/adhkar-notes')).map((f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/adhkar-notes', f), 'utf8')).rows as Record<string, unknown>)
+    for (const [id, index] of Object.entries(REACH)) {
+      const v = virtues.virtues.find((x) => x.id === id && x.batch === 3)!
+      expect(v.explain, id).toMatchObject({ field: 'explanation', index })
+      expect(rows.filter((r) => r[`${id}:explanation:${index}`]).length, id).toBeGreaterThan(0)
+      // a whole paragraph, never one ending on a hanging «:» (review-1)
+      expect(v.explain!.text.trim(), id).not.toMatch(/:$/)
+    }
+  })
   it('the «الوقت» line only under a reward of the dhikr\'s own hadith whose words do not say the time (not 5503, not 65260\'s 6260)', () => {
     expect(virtues.virtues.find((v) => v.id === '5503')).toMatchObject({ noWhen: true })
     expect(virtues.virtues.find((v) => v.id === '65260')!.kind).toBe('other')
