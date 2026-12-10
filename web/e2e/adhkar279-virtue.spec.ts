@@ -130,6 +130,20 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     await expect(page.getByTestId('virtue-cond-6274')).toContainText(s.timeName.night)
     // review-2: no Latin letter in an Arabic line (HadeethEnc's version in the reader's words)
     if (lang === 'ar') expect(await page.locator('main').innerText()).not.toMatch(/v\d+\.\d/)
+    // 3b fix verification: the version in the reader's digits, as the hadith's number beside it («الإصدار ١.٧.٠»)
+    const srcs = (await page.locator('.dhikr-virtue .src').allInnerTexts()).join(' ')
+    expect(srcs).toContain(`${s.versionLabel.replace('{v}', [1, 7, 0].map((n) => n.toLocaleString(lang === 'ar' ? 'ar-u-nu-arab' : lang === 'ur' ? 'ur-u-nu-arabext' : lang)).join('.'))}`)
+    if (lang === 'ar') expect(srcs).not.toMatch(/[0-9]/)
+    // 3b fix verification: batch 2's 65060 (the Mu'awwidhat before sleep) shows 65448's merit «من حديث آخر», as 5879
+    const m = page.getByTestId('virtue-65060')
+    await expect(m.locator('p.none').first()).toHaveText(s.virtueOther)
+    await expect(m.locator('.dhikr-virtue-words').first()).toHaveText(`«${(V_OF.get('65060') as { other?: { words: string[] } }).other!.words.join(' … ')}»`)
+    await expect(m.locator('.dhikr-virtue-none')).toHaveCount(0)
+    if (SHOTS) {
+      fs.mkdirSync(SHOTS, { recursive: true })
+      await m.scrollIntoViewIfNeeded()
+      await page.screenshot({ path: path.join(SHOTS, `batch2-sleep-${lang}-65060.png`) })
+    }
     expect(await noSideScroll(page)).toBe(true)
     const summary = await inkCentred(page, page.locator('.adhkar-times summary'))
     const links = await inkCentred(page, page.locator('.dhikr-virtue .src a, .adhkar-times .src a'))
@@ -147,11 +161,12 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
 }
 
 // Batch 3a (ramadan148, 10 Dec 2026): «فضله» under the hadiths of HadeethEnc's categories on the page (302, 303, 306,
-// 307), the same block as the lists'; hidden until the coordinator writes batch3Status «reviewed», so seen here in the
-// preview. No «الوقت» line: a category names no time. 5511 has no entry (a warning, not a dhikr with a reward).
-for (const lang of ['ar', 'en'] as const) {
-  test(`${lang}: batch 3a, «فضله» under the general adhkar (302) in the preview`, async ({ page }) => {
-    await page.addInitScript(() => void ((globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview = true))
+// 307), the same block as the lists'. Reviewed (the coordinator's flip of 10 Dec 2026, batch3Status «reviewed»): what
+// the users see, with no preview flag. No «الوقت» line: a category names no time. 5511 has no entry (a warning, not a
+// dhikr with a reward).
+for (const lang of ['ar', 'en', 'fa', 'de'] as const) {
+  test(`${lang}: batch 3a, «فضله» under the general adhkar (302), reviewed, with no preview`, async ({ page }) => {
+    expect(virtues.batch3Status).toBe('reviewed')
     await open(page, lang, 'morning')
     await page.getByTestId('chip-302').click()
     const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang] }
@@ -176,11 +191,12 @@ for (const lang of ['ar', 'en'] as const) {
   })
 }
 
-// Batch 3b (ramadan148, 10 Dec 2026): «فضله» under every hadith of HadeethEnc's categories 308, 313 and 465 on the page,
-// in the preview (batch3Status «proposed»): the hadith's own words of its reward, or the agreed line with the general
-// proof; none under a warning (5403, 6014, 66069). Without the preview, no «فضله» under a category's hadith (5431, and
-// batch 2's 5882, whose block there is batch 3's). Then «أذكار المواقف»: a situation's page with its virtue (6272 at the adhan, 6270 by the sick,
-// its condition kept), and none under «إني صائم» (65525).
+// Batch 3b (ramadan148, 10 Dec 2026): «فضله» under every hadith of HadeethEnc's categories 308, 313 and 465 on the page:
+// the hadith's own words of its reward, or another hadith's «من حديث آخر», or the agreed line with the general proof;
+// none under a warning (5403, 6014, 66069). Reviewed (the coordinator's flip of 10 Dec 2026, batch3Status «reviewed»):
+// what the users see, with no preview flag, batch 2's 5882 under its category too (its block there is batch 3's). Then
+// «أذكار المواقف»: a situation's page with its virtue (6272 at the adhan, 6270 by the sick, its condition kept), and none
+// under «إني صائم» (65525).
 const OUT_3B = ['5403', '6014', '66069', '65525', '3546', '6185', '4498']
 /** A language of the packs: its own words of the virtue block, as the app loads them (web/src/i18n/packs/<lang>.json). */
 const packed = (lang: string) =>
@@ -189,18 +205,18 @@ type V3 = V & { at?: string; batch?: number }
 const own = (id: string) => (virtues.virtues as V3[]).find((v) => v.id === id && !v.at)
 // ar, en, and (3b review) a right-to-left and a left-to-right language of the packs, fa and de: the reworded line in each
 for (const lang of ['ar', 'en', 'fa', 'de'] as const) {
-  test(`${lang}: batch 3b, «فضله» under the categories 308, 313 and 465 and on the situations' pages, in the preview`, async ({ page }) => {
+  test(`${lang}: batch 3b, «فضله» under the categories 308, 313 and 465 and on the situations' pages, reviewed, with no preview`, async ({ page }) => {
     const s = { ...TOOLS[lang], ...VIRTUE_TEXT[lang], ...(lang === 'fa' || lang === 'de' ? packed(lang) : {}) }
     // 3b review: the reworded line, never «لم يثبت» or its old equivalent
     expect(s.virtueNone, lang).not.toMatch(/لم يثبت|is established|ثابت نشده|belegt/)
-    // hidden until the coordinator's review
+    // shown since the coordinator's flip, with no preview flag: 5431's block, and batch 2's 5882 under its category
+    expect(virtues.batch3Status).toBe('reviewed')
     await open(page, lang, 'morning')
+    expect(await page.evaluate(() => (globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview)).toBeFalsy()
     await page.getByTestId('chip-308').click()
     await expect(page.locator('main .tool-card[data-hadith="5431"]')).toHaveCount(1)
-    await expect(page.getByTestId('virtue-5431')).toHaveCount(0)
-    // «فضله» under a category's hadith is batch 3's own: none drawn there until its review, batch 2's 5882 too
-    await expect(page.getByTestId('virtue-5882')).toHaveCount(0)
-    await page.addInitScript(() => void ((globalThis as { __adhkar279Preview?: boolean }).__adhkar279Preview = true))
+    await expect(page.getByTestId('virtue-5431')).toHaveCount(1)
+    await expect(page.getByTestId('virtue-5882')).toHaveCount(1)
     let seen = 0
     for (const cat of ['308', '313', '465']) {
       await open(page, lang, 'morning')
@@ -226,6 +242,12 @@ for (const lang of ['ar', 'en', 'fa', 'de'] as const) {
           await expect(block.locator('p.none').first()).toHaveText(s.virtueOther)
           await expect(block.locator('.dhikr-virtue-words').first()).toHaveText(`«${(v as { other?: { words: string[] } }).other!.words.join(' … ')}»`)
         } else await expect(block.locator('.dhikr-virtue-none')).toHaveText(s.virtueNone)
+        // 3b fix verification: 10930's «هؤلاء» shown with the four words it names, from the same narration of 65910
+        if (id === '10930') {
+          const w = (v as { other?: { words: string[] } }).other!.words
+          expect(w.length).toBe(2)
+          await expect(block.locator('.dhikr-virtue-words').first()).toContainText(w[0])
+        }
         // a category names no time
         if (v!.kind === 'stated' && !(v as { when?: string }).when) await expect(page.getByTestId(`virtue-cond-${id}`)).toHaveCount(0)
         // the explanation's Arabic always, and a further hint of batch 2's (6076)
@@ -235,7 +257,7 @@ for (const lang of ['ar', 'en', 'fa', 'de'] as const) {
       expect(await noSideScroll(page), `${lang} ${cat}`).toBe(true)
       if (SHOTS) {
         fs.mkdirSync(SHOTS, { recursive: true })
-        const shots = { '308': ['5431', '5879'], '313': ['65915', '2932', '5329'], '465': ['10950', '5377', '3103'] }[cat]!
+        const shots = { '308': ['5431', '5879'], '313': ['65915', '2932', '5329'], '465': ['10950', '5377', '3103', '10930'] }[cat]!
         for (const shot of shots) {
           await page.getByTestId(`virtue-${shot}`).scrollIntoViewIfNeeded()
           await page.screenshot({ path: path.join(SHOTS, `batch3b-${cat}-${lang}-${shot}.png`) })
