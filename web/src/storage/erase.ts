@@ -109,9 +109,21 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.wirdReminder.v1',
 ]
 /** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), when this device
- *  last asked for a rating (the system counts per device), and the server's Hijri offset last read (the server's, not
- *  the person's). */
-export const NOT_ERASED: readonly string[] = ['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'muslim.review.v1', 'muslim.hijri.global.v1']
+ *  last asked for a rating (the system counts per device), the server's Hijri offset last read (the server's, not
+ *  the person's), and the record of the keys the person touched (1.4.0's defaults). */
+export const NOT_ERASED: readonly string[] = [
+  'imuslim.downloads.v1',
+  'imuslim.downloads.queue.v1',
+  'imuslim.qf.sync.v1',
+  'muslim.review.v1',
+  'muslim.hijri.global.v1',
+  // «كل شيء يعمل من أول فتح» (1.4.0, native/first-run-defaults.ts): which alert keys the person has touched, and the
+  // install's kind; erasing them would turn a choice back into a default
+  'muslim.touched.v1',
+  'muslim.firstRun.v1',
+  // the welcome journey's record: what it asked, the cards closed (native/permission-journey.ts)
+  'muslim.journey.v1',
+]
 
 export type EraseOptions = { withLangPlace: boolean }
 export type ErasePlan = { remove: string[]; write: Record<string, string>; keep: string[] }
