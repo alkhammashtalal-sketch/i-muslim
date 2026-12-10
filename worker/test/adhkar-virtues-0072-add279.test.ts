@@ -175,6 +175,14 @@ describe('the virtue of each dhikr (add279 §4)', () => {
       expect(v.at, v.id).toBeUndefined()
       expect(inCats.has(v.id) || inSit.has(v.id), v.id).toBe(true)
     }
+    // 3b review §5: a virtue «من حديث آخر» where another sahih hadith states one for the same dhikr
+    expect(b3b.filter((v) => v.kind === 'stated').length).toBe(22)
+    expect(Object.fromEntries(b3b.filter((v) => v.kind === 'other').map((v) => [v.id, v.other!.id]))).toEqual({
+      '5377': '65928', '2932': '65921', '65462': '65915', '65188': '65915', '6203': '65905', '65102': '65905', '65103': '65448', '5879': '65448', '10930': '65910',
+    })
+    expect(b3b.filter((v) => v.kind === 'none').length).toBe(89)
+    // 65905's reward is for a hundred times a day: its condition in the words
+    expect(strip(b3b.find((v) => v.id === '6203')!.other!.words.join(''))).toContain('في يوم مائة مرة')
     // rule 10: «سنده صحيح» (10110) shown as «إسناده صحيح», never a stated reward on it
     expect(b3b.find((v) => v.id === '10110')?.kind).toBe('none')
     // a reward with its own condition (6270: the sick whose term has not come; 65915: three times)

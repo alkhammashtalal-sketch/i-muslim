@@ -110,6 +110,11 @@ const VIRTUES = [
   // 3a) keeps it. Not here, each a warning or a deed rather than a dhikr with a reward: 5403 and 6014 (who hears the
   // Prophet named and does not pray on him), 66069 (do not wish for death; its hint 2: better left), 65525 and 3546
   // («إني صائم»: a reply; 3546's reward is the fast's), 6185 (breaking the fast on dates) and 4498 (the suhoor).
+  // 3b review (r140/adhkar-batch3b-review.md §5): where another sahih HadeethEnc hadith states a virtue for the same
+  // dhikr, it is shown «من حديث آخر» (batch 1's 65260 ← 6260): 5377 ← 65928 (the salat on the Prophet), 2932 ← 65921
+  // (asking for well-being), 65462 and 65188 ← 65915 (asking for Paradise), 6203 and 65102 ← 65905 (its own opening
+  // sentence word for word, the reward's «في يوم مائة مرة» kept in the words), 65103 and 5879 ← 65448 (the two suras' own
+  // merit), 10930 ← 65910 (the four words its «هؤلاء» names, all in 10930). Each keeps its own hint.
   // 308
   { id: '3102', batch: 3, kind: 'none', explain: { field: 'hints', index: 6 } },
   { id: '3492', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
@@ -117,7 +122,7 @@ const VIRTUES = [
   { id: '4828', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '5271', batch: 3, kind: 'stated', words: ['إن ربك تعالى يعجب من عبده إذا قال: اغفر لي ذنوبي، يعلم أنه لا يغفر الذنوب غيري'], explain: { field: 'hints', index: 1 } },
   { id: '5431', batch: 3, kind: 'stated', words: ['غفر له ما تقدم من ذنبه'], explain: { field: 'hints', index: 1 } },
-  { id: '5879', batch: 3, kind: 'none', explain: { field: 'hints', index: 4 } },
+  { id: '5879', batch: 3, kind: 'other', other: { id: '65448', words: ['أنزل -أو أنزلت- علي آيات لم ير مثلهن قط، المعوذتين'] }, explain: { field: 'hints', index: 4 } },
   { id: '5932', batch: 3, kind: 'stated', words: ['لم يضره شيء حتى يرتحل من منزله ذلك'], explain: { field: 'hints', index: 3 } },
   { id: '5937', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '5976', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
@@ -137,7 +142,7 @@ const VIRTUES = [
   { id: '66243', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '66257', batch: 3, kind: 'stated', words: ['إلا غفر له ما كان في مجلسه ذلك'], explain: { field: 'hints', index: 1 } },
   // 313
-  { id: '2932', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
+  { id: '2932', batch: 3, kind: 'other', other: { id: '65921', words: ['وسلوا الله المعافاة، فإنه لم يؤت أحد بعد اليقين خيرا من المعافاة'] }, explain: { field: 'hints', index: 1 } },
   { id: '3056', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
   { id: '3057', batch: 3, kind: 'none', explain: { field: 'hints', index: 6 } },
   { id: '3142', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
@@ -169,7 +174,7 @@ const VIRTUES = [
   { id: '10410', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
   { id: '11206', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
   { id: '11300', batch: 3, kind: 'none', explain: { field: 'hints', index: 16 } },
-  { id: '65188', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
+  { id: '65188', batch: 3, kind: 'other', other: { id: '65915', words: ['من سأل الله الجنة ثلاث مرات قالت الجنة: اللهم أدخله الجنة، ومن استجار من النار ثلاث مرات قالت النار: اللهم أجره من النار'] }, explain: { field: 'hints', index: 1 } },
   { id: '65304', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
   { id: '65461', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
   { id: '65873', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
@@ -186,9 +191,9 @@ const VIRTUES = [
   { id: '3566', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '4826', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
   { id: '5212', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
-  { id: '5377', batch: 3, kind: 'none', explain: { field: 'hints', index: 3 } },
+  { id: '5377', batch: 3, kind: 'other', other: { id: '65928', words: ['من صلى علي واحدة صلى الله عليه عشرا'] }, explain: { field: 'hints', index: 3 } },
   { id: '6015', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '6203', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
+  { id: '6203', batch: 3, kind: 'other', other: { id: '65905', words: ['من قال: لا إله إلا الله، وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، في يوم مائة مرة، كانت له عدل عشر رقاب، وكتبت له مائة حسنة، ومحيت عنه مائة سيئة، وكانت له حرزا من الشيطان يومه ذلك حتى يمسي'] }, explain: { field: 'hints', index: 0 } },
   { id: '6259', batch: 3, kind: 'stated', words: ['معقبات لا يخيب قائلهن -أو فاعلهن- دبر كل صلاة مكتوبة'], explain: { field: 'hints', index: 0 } },
   { id: '8280', batch: 3, kind: 'none', explain: { field: 'hints', index: 2 } },
   { id: '8281', batch: 3, kind: 'none', explain: { field: 'hints', index: 4 } },
@@ -198,16 +203,16 @@ const VIRTUES = [
   { id: '10905', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10915', batch: 3, kind: 'stated', words: ['أما هذا فقد ملأ يده من الخير'], explain: { field: 'hints', index: 0 } },
   { id: '10924', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '10930', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
+  { id: '10930', batch: 3, kind: 'other', other: { id: '65910', words: ['فإن هؤلاء تجمع لك دنياك وآخرتك'] }, explain: { field: 'hints', index: 1 } },
   { id: '10943', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10947', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
   { id: '10948', batch: 3, kind: 'stated', words: ['غفرت خطاياه وإن كانت مثل زبد البحر'], explain: { field: 'hints', index: 3 } },
   { id: '10950', batch: 3, kind: 'stated', words: ['من قرأ آية الكرسي في دبر كل صلاة مكتوبة لم يمنعه من دخول الجنة إلا أن يموت'], explain: { field: 'hints', index: 0 } },
   { id: '65101', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '65102', batch: 3, kind: 'none', explain: { field: 'hints', index: 0 } },
-  { id: '65103', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
+  { id: '65102', batch: 3, kind: 'other', other: { id: '65905', words: ['من قال: لا إله إلا الله، وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير، في يوم مائة مرة، كانت له عدل عشر رقاب، وكتبت له مائة حسنة، ومحيت عنه مائة سيئة، وكانت له حرزا من الشيطان يومه ذلك حتى يمسي'] }, explain: { field: 'hints', index: 0 } },
+  { id: '65103', batch: 3, kind: 'other', other: { id: '65448', words: ['أنزل -أو أنزلت- علي آيات لم ير مثلهن قط، المعوذتين'] }, explain: { field: 'hints', index: 1 } },
   { id: '65443', batch: 3, kind: 'stated', words: ['عجبت لها، فتحت لها أبواب السماء'], explain: { field: 'hints', index: 0 } },
-  { id: '65462', batch: 3, kind: 'none', explain: { field: 'hints', index: 1 } },
+  { id: '65462', batch: 3, kind: 'other', other: { id: '65915', words: ['من سأل الله الجنة ثلاث مرات قالت الجنة: اللهم أدخله الجنة، ومن استجار من النار ثلاث مرات قالت النار: اللهم أجره من النار'] }, explain: { field: 'hints', index: 1 } },
   // its three hints are of the imam's facing and the right side, none of its supplication: no explanation
   { id: '65746', batch: 3, kind: 'none' },
   // «أذكار المواقف» (beyond «النوم» and «الاستيقاظ», and the hadiths of the categories above)

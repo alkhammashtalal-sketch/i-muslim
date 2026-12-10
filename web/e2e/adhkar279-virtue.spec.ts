@@ -215,7 +215,11 @@ for (const lang of ['ar', 'en'] as const) {
         await expect(block, `${cat} ${id}`).toHaveCount(1)
         await expect(block.locator('.lbl').first()).toHaveText(s.virtueLabel)
         if (v!.kind === 'stated') await expect(block.locator('.dhikr-virtue-words').first()).toHaveText(`«${v!.words!.join(' … ')}»`)
-        else await expect(block.locator('.dhikr-virtue-none')).toHaveText(s.virtueNone)
+        else if (v!.kind === 'other') {
+          // 3b review §5: another hadith's virtue for the same dhikr, «من حديث آخر»
+          await expect(block.locator('p.none')).toHaveText(s.virtueOther)
+          await expect(block.locator('.dhikr-virtue-words').first()).toHaveText(`«${(v as { other?: { words: string[] } }).other!.words.join(' … ')}»`)
+        } else await expect(block.locator('.dhikr-virtue-none')).toHaveText(s.virtueNone)
         // a category names no time
         if (v!.kind === 'stated' && !(v as { when?: string }).when) await expect(page.getByTestId(`virtue-cond-${id}`)).toHaveCount(0)
         // the explanation's Arabic always, and a further hint of batch 2's (6076)
@@ -225,9 +229,11 @@ for (const lang of ['ar', 'en'] as const) {
       expect(await noSideScroll(page), `${lang} ${cat}`).toBe(true)
       if (SHOTS) {
         fs.mkdirSync(SHOTS, { recursive: true })
-        const shot = { '308': '5431', '313': '65915', '465': '10950' }[cat]!
-        await page.getByTestId(`virtue-${shot}`).scrollIntoViewIfNeeded()
-        await page.screenshot({ path: path.join(SHOTS, `batch3b-${cat}-${lang}-${shot}.png`) })
+        const shots = { '308': ['5431', '5879'], '313': ['65915', '2932', '5329'], '465': ['10950', '5377', '3103'] }[cat]!
+        for (const shot of shots) {
+          await page.getByTestId(`virtue-${shot}`).scrollIntoViewIfNeeded()
+          await page.screenshot({ path: path.join(SHOTS, `batch3b-${cat}-${lang}-${shot}.png`) })
+        }
       }
     }
     expect(seen).toBeGreaterThan(90)
