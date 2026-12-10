@@ -511,7 +511,8 @@ describe('what the iPhone build carries', () => {
     expect(intent).toContain(': LiveActivityIntent')
     expect(intent).toContain('static let openAppWhenRun: Bool = false')
     expect(intent).toContain('static let isDiscoverable: Bool = false')
-    expect(intent).toMatch(/func perform\(\) async throws -> some IntentResult \{\n(\s+AlertLogStore\.event\([^\n]*\)\n)?\s+await FajrAlarmScheduler\.renew\(\)/)
+    // (Ramadan 1.4.0: the stop is noted for the rating's quiet, SuhoorPlanCore.noteStop, before the renewal)
+    expect(intent).toMatch(/func perform\(\) async throws -> some IntentResult \{\n(\s+AlertLogStore\.event\([^\n]*\)\n)?(\s+SuhoorPlanCore\.noteStop\(\)[^\n]*\n)?\s+await FajrAlarmScheduler\.renew\(\)/)
     // Every alarm carries it, and renewals wait for each other (the open, the data and the stop may come together).
     expect(alarm).toContain('stopIntent: FajrAlarmStoppedIntent(), secondaryIntent: nil')
     // since build 42 on the one line of every change of the alerts (AlertSerial, AlertPlan.swift; adhan-fix-1207.test.ts)
