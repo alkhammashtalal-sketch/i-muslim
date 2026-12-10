@@ -3571,5 +3571,12 @@
   "colHijri": "Egira",
   "share": "Condividi gli orari",
   "shareTitle": "Orari della preghiera — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "È disponibile una nuova versione",
+  "version": "Versione {v}",
+  "update": "Aggiorna ora",
+  "later": "Più tardi",
+  "must": "Contiene una correzione importante, quindi serve aggiornare per continuare a usare l’app."
  }
 }

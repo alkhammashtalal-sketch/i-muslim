@@ -3408,5 +3408,12 @@
   "colHijri": "هجري",
   "share": "جدول شریک کړئ",
   "shareTitle": "د لمانځه وختونه — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "نوې نسخه شته",
+  "version": "نسخه {v}",
+  "update": "اوس یې تازه کړئ",
+  "later": "وروسته",
+  "must": "په دې کې یو مهم سمون دی، نو د اپ د کارولو د دوام لپاره تازه کول اړین دي."
  }
 }

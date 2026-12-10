@@ -3457,5 +3457,12 @@
   "colHijri": "Hidžretski",
   "share": "Podijeli raspored",
   "shareTitle": "Namaska vremena — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Dostupna je nova verzija",
+  "version": "Verzija {v}",
+  "update": "Ažuriraj sada",
+  "later": "Kasnije",
+  "must": "Donosi važnu ispravku, pa je ažuriranje potrebno da biste nastavili koristiti aplikaciju."
  }
 }

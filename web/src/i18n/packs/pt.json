@@ -3580,5 +3580,12 @@
   "colHijri": "Hégira",
   "share": "Partilhar os horários",
   "shareTitle": "Horários de oração — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Há uma nova versão",
+  "version": "Versão {v}",
+  "update": "Atualizar agora",
+  "later": "Mais tarde",
+  "must": "Ela traz uma correção importante, por isso é preciso atualizar para continuar a usar o app."
  }
 }

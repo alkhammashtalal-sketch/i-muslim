@@ -3432,5 +3432,12 @@
   "colHijri": "Hicri",
   "share": "Cədvəli paylaş",
   "shareTitle": "Namaz vaxtları — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Yeni versiya var",
+  "version": "Versiya {v}",
+  "update": "İndi yenilə",
+  "later": "Sonra",
+  "must": "Burada vacib bir düzəliş var, ona görə tətbiqdən istifadəyə davam etmək üçün yeniləmə lazımdır."
  }
 }

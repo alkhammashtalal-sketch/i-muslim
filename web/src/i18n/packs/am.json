@@ -3408,5 +3408,12 @@
   "colHijri": "ሂጅሪ",
   "share": "ሰንጠረዡን አጋራ",
   "shareTitle": "የሶላት ሰዓታት — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "አዲስ ስሪት ተገኝቷል",
+  "version": "ስሪት {v}",
+  "update": "አሁን አዘምን",
+  "later": "በኋላ",
+  "must": "አስፈላጊ ማስተካከያ ይዟል፤ ስለዚህ መተግበሪያውን መጠቀም ለመቀጠል ማዘመን ያስፈልጋል።"
  }
 }

@@ -3508,5 +3508,12 @@
   "colHijri": "Petsang Hijri",
   "share": "Ibahagi ang talaorasan",
   "shareTitle": "Mga oras ng ṣalāh — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "May bagong bersyon",
+  "version": "Bersyon {v}",
+  "update": "I-update ngayon",
+  "later": "Mamaya",
+  "must": "May mahalagang ayos ito, kaya kailangang mag-update para patuloy na magamit ang app."
  }
 }

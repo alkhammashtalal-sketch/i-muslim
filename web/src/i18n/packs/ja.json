@@ -3392,5 +3392,12 @@
   "colHijri": "ヒジュラ暦",
   "share": "時刻表を共有",
   "shareTitle": "礼拝時刻 — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "新しいバージョンがあります",
+  "version": "バージョン {v}",
+  "update": "今すぐアップデート",
+  "later": "あとで",
+  "must": "重要な修正が含まれているため、アプリを使い続けるにはアップデートが必要です。"
  }
 }

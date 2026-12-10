@@ -3489,5 +3489,12 @@
   "colHijri": "Hijra",
   "share": "Pín àtẹ àkókò",
   "shareTitle": "Awọn akoko irun — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Ẹ̀dà tuntun ti wà",
+  "version": "Ẹ̀dà {v}",
+  "update": "Ṣe ìmúdójúìwọ̀n báyìí",
+  "later": "Ní ẹ̀yìn náà",
+  "must": "Ó ní àtúnṣe pàtàkì kan, nítorí náà ìmúdójúìwọ̀n pọndandan láti máa lo áàpù náà nìṣó."
  }
 }

@@ -148,7 +148,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/typeText",
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
    "web/src/v2/wird/strings.ts#WIRD/rHayd",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/v2/update/update-strings.ts#UPDATE_TEXT/version"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3531,5 +3532,12 @@
   "colHijri": "Hidschri",
   "share": "Zeitplan teilen",
   "shareTitle": "Gebetszeiten — {m}"
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Eine neue Version ist verfügbar",
+  "version": "Version {v}",
+  "update": "Jetzt aktualisieren",
+  "later": "Später",
+  "must": "Sie enthält eine wichtige Korrektur, daher ist ein Update nötig, um die App weiter zu nutzen."
  }
 }

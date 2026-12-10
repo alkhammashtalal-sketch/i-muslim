@@ -105,9 +105,10 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.storyNotif.v1', // «قصة وفائدة» (add-on 0072-add246 §4, native/alert-prefs.ts)
   'muslim.wirdReminder.v1',
 ]
-/** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), and when this device
- *  last asked for a rating (the system counts per device). */
-export const NOT_ERASED: readonly string[] = ['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'muslim.review.v1']
+/** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), when this device
+ *  last asked for a rating (the system counts per device), and the update screen's state on this device (the server's
+ *  last reply and «لاحقًا»: not activity, native/update-rules.ts). */
+export const NOT_ERASED: readonly string[] = ['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'muslim.review.v1', 'muslim.update.v1']
 
 export type EraseOptions = { withLangPlace: boolean }
 export type ErasePlan = { remove: string[]; write: Record<string, string>; keep: string[] }
