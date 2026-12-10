@@ -31,6 +31,10 @@ import type { Caps } from './adhan-sound'
 import type { PlannedAlert } from './bells'
 import { goalSide } from './goal-device'
 import { iosNotifyApi } from './alert-plan-ios'
+import { alertId } from './bells'
+import { ALARM_TEXT } from './alarm-strings'
+import { suhoorSide, SuhoorAlarm } from './suhoor-device'
+import { loadSuhoorPrefs, saveSuhoorPrefs, type SuhoorPrefs } from './suhoor'
 
 /** «أذكار الصباح» / «أذكار المساء» (the widgets' own words), each opening its page. */
 export const adhkarTexts = (lang: string): AdhkarTexts => {
@@ -53,7 +57,12 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const caps: Caps = await adhanCaps(adhanPrefs, choice, ready).catch(() => ({ alarm: {} }))
   // «قصة وفائدة» (add-on 0072-add246 §4): the app's own files for it, read only while it is on.
   const storyContent = stories ? await import('./story-content').then((m) => m.loadStoryContent(lang)).catch(() => null) : null
-  return { storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  // «منبّه السحور» (Ramadan 1.4.0, suhoor-device.ts): the native side told the days ahead; its notifications where it is
+  // not an alarm. Off and never used: nothing at all.
+  const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
+    .then((x) => x.alerts)
+    .catch(() => [])
+  return { suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
 const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => ({
   bells: push.bells,
@@ -192,6 +201,43 @@ export function applyGoalReminders(lang: string): Promise<ApplyResult> {
       return 'error'
     }
   })
+}
+
+/** «منبّه السحور» (Ramadan 1.4.0, suhoor.ts): its switch, minutes, days or sound, from the person's tap (the settings'
+ *  row and the Ramadan page's come after Talal's answers, spec §13; this is their one way in). Turning it on asks, from
+ *  that tap only: the notifications' permission (its notification before iOS 26 and Android's alarm notice), and on
+ *  iOS 26 AlarmKit's, once. Then everything is planned again, the suhoor in it (ctxOf). */
+export async function applySuhoor(next: SuhoorPrefs, lang: string): Promise<ApplyResult | 'alarm_denied'> {
+  let alarmDenied = false
+  const r = await queue.tap(async () => {
+    try {
+      const was = loadSuhoorPrefs()
+      if (next.on && !was.on) {
+        if (!savedPlace()) return 'no_place'
+        let perm = (await LocalNotifications.checkPermissions()).display
+        if (perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+        if (platform() === 'ios') {
+          const a = await SuhoorAlarm.available().catch(() => null)
+          if (a?.supported && a.auth === 'notDetermined') {
+            const r = await SuhoorAlarm.enable({ on: true, sound: next.sound, title: '', stop: '', snooze: '', channel: '', slots: [] }).catch(() => null)
+            alarmDenied = r?.error === 'denied'
+          } else alarmDenied = !!a?.supported && a.auth === 'denied'
+        }
+        if (perm !== 'granted' && (platform() !== 'ios' || alarmDenied)) {
+          saveSuhoorPrefs(next)
+          return 'denied'
+        }
+      }
+      saveSuhoorPrefs(next)
+      const ctx = await ctxOf(savedPlace(), lang)
+      await reschedule(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx), await goalSide(lang).catch(() => undefined))
+      return 'ok'
+    } catch {
+      return 'error'
+    }
+  })
+  // AlarmKit refused: it comes as a notification, and the row says so (suhoorHintOld's line).
+  return r === 'ok' && alarmDenied ? 'alarm_denied' : r
 }
 
 /** The iqama reminder's switch or minutes (adhan-prefs.ts): the permission is asked only when it is being turned on,

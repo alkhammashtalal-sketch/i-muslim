@@ -3513,5 +3513,12 @@
   "colHijri": "Lịch Hijri",
   "share": "Chia sẻ lịch giờ",
   "shareTitle": "Giờ lễ nguyện Salah — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Báo thức suhoor",
+  "alarmTitle": "Bữa suhoor",
+  "alarmSub": "Adhan Fajr lúc {time}",
+  "notifBody": "Adhan Fajr lúc {time}, còn {d}.",
+  "snooze": "Báo lại"
  }
 }

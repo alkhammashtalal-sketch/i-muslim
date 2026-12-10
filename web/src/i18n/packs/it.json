@@ -3571,5 +3571,12 @@
   "colHijri": "Egira",
   "share": "Condividi gli orari",
   "shareTitle": "Orari della preghiera — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Sveglia del suhur",
+  "alarmTitle": "Suhur",
+  "alarmSub": "Adhan del Fajr alle {time}",
+  "notifBody": "L’adhan del Fajr è alle {time}, tra {d}.",
+  "snooze": "Posticipa"
  }
 }

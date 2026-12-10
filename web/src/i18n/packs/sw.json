@@ -3462,5 +3462,12 @@
   "colHijri": "Hijria",
   "share": "Shiriki ratiba",
   "shareTitle": "Nyakati za swala — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Kengele ya daku",
+  "alarmTitle": "Daku",
+  "alarmSub": "Adhana ya Alfajiri saa {time}",
+  "notifBody": "Adhana ya Alfajiri ni saa {time}, baada ya {d}.",
+  "snooze": "Ahirisha"
  }
 }

@@ -30,6 +30,7 @@ import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
 import { budgetPlan } from './goal-budget'
+import type { SuhoorAlert } from './suhoor'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'> & {
   /** The iPhone (alert-plan-ios.ts, native AlertPlan.swift; Talal 7 Dec, relay/w1/topics/adhan.md (د)): the whole plan in
@@ -64,6 +65,9 @@ export type AlertContext = {
   /** «قصة وفائدة» (add-on 0072-add246 §4): what the app carries for it in the language, read on the device
    *  (story-content.ts); without it none is planned. */
   storyContent?: StoryContent | null
+  /** «منبّه السحور» as notifications (suhoor.ts suhoorAlerts), only where it is not an alarm (before iOS 26, or AlarmKit
+   *  refused): they take the 64 after the prayers of the floor days (goal-budget.ts). */
+  suhoor?: SuhoorAlert[]
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
@@ -100,6 +104,8 @@ const soundKind = (k: PlannedAlert['kind']): AlertSoundKind =>
 /** The alert's sound; on Android, with the switch on, the five entries' own high-importance channel for that sound. */
 const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang = 'ar') => {
   if (!platform) return {}
+  // «منبّه السحور» (suhoor.ts): the phone's sound or the calm tone, never the adhan, whatever the prayers ring.
+  if (a.kind === 'suhoor') return platform === 'ios' ? { sound: (a as Partial<SuhoorAlert>).sound === 'gentle' ? CALM_TONE.ios : 'default' } : {}
   const ready = sound?.ready ?? {}
   const choice = sound?.choice ?? 'system'
   let base: { sound?: string; channelId?: string }
@@ -167,7 +173,8 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
     extra: { url: a.url, kind: a.kind } as Record<string, unknown>,
     ...(platform === 'android' ? ANDROID_ICON : {}),
     ...s,
-    ...levelOf(a.kind, platform, ts),
+    // The suhoor takes the prayers' «حساس للوقت» (through a Focus, as the Fajr entry), never «critical».
+    ...levelOf(a.kind === 'suhoor' ? 'fajr' : a.kind, platform, ts),
     ...entry,
   }
   // iPhone (Talal 7 Dec, adhan.md (د)): the alert's own time in its extra, the one time the native side ever reads back
@@ -230,8 +237,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const clock = () => now.getTime() + (Date.now() - started)
   const ahead = <T extends { at: number }>(xs: T[]) => xs.filter((x) => x.at > clock() + PAST_MARGIN_MS)
   const goalAlerts = goals?.alerts ?? []
+  const suhoor = ctx.suhoor ?? []
   const settingsOn = anyOn(prefs) && !!ctx.place
-  if ((!settingsOn && !goalAlerts.length) || (await api.checkPermissions()).display !== 'granted') {
+  if ((!settingsOn && !goalAlerts.length && !suhoor.length) || (await api.checkPermissions()).display !== 'granted') {
     if (api.apply) await api.apply({ notifications: [] })
     else await cancelAll(api)
     await onPlan?.([])
@@ -241,7 +249,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   }
   const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now }) : []
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
-  const { base, goals: chosen } = budgetPlan(plan, goalAlerts, now.getTime())
+  // The suhoor's notifications (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's
+  // alarms below are set from `plan` alone.
+  const { base, goals: chosen } = budgetPlan(suhoor.length ? [...plan, ...suhoor] : plan, goalAlerts, now.getTime())
   const exact = await exactAllowed(api, ctx.platform)
   const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
   if (api.apply) {

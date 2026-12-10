@@ -3397,5 +3397,12 @@
   "colHijri": "ฮิจเราะห์",
   "share": "แชร์ตารางเวลา",
   "shareTitle": "เวลาละหมาด — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "นาฬิกาปลุกสุหูร",
+  "alarmTitle": "สุหูร",
+  "alarmSub": "อะซานซุบฮิ {time}",
+  "notifBody": "อะซานซุบฮิเวลา {time} อีก {d}",
+  "snooze": "เลื่อนปลุก"
  }
 }

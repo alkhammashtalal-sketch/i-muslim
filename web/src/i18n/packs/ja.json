@@ -3392,5 +3392,12 @@
   "colHijri": "ヒジュラ暦",
   "share": "時刻表を共有",
   "shareTitle": "礼拝時刻 — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "スフールのアラーム",
+  "alarmTitle": "スフール",
+  "alarmSub": "ファジュルのアザーン {time}",
+  "notifBody": "ファジュルのアザーンは{time}、あと{d}です。",
+  "snooze": "スヌーズ"
  }
 }

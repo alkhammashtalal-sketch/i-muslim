@@ -3409,5 +3409,12 @@
   "colHijri": "کۆچی",
   "share": "هاوبەشکردنی خشتەکە",
   "shareTitle": "کاتەکانی نوێژ — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "ئاگادارکەرەوەی پارشێو",
+  "alarmTitle": "پارشێو",
+  "alarmSub": "بانگی بەیانی {time}",
+  "notifBody": "بانگی بەیانی کاتژمێر {time}ە، دوای {d}.",
+  "snooze": "دواخستن"
  }
 }

@@ -3580,5 +3580,12 @@
   "colHijri": "Hégira",
   "share": "Partilhar os horários",
   "shareTitle": "Horários de oração — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Alarme do suhur",
+  "alarmTitle": "Suhur",
+  "alarmSub": "Adhan do Fajr às {time}",
+  "notifBody": "O adhan do Fajr é às {time}, daqui a {d}.",
+  "snooze": "Adiar"
  }
 }

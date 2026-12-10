@@ -4,6 +4,9 @@
 //   1. the prayers, always: every prayer bell (the five and sunrise) of the next PRAYER_FLOOR_DAYS days;
 //   2. «منبّه الفجر»: AlarmKit's own alarms, outside the 64 (FajrAlarm.swift), set before any goal's alarm
 //      (MuslimBackground.refresh renews the Fajr and the adhan alarms first, then the goals' alarms);
+//   2b. «منبّه السحور» (Ramadan 1.4.0, suhoor.ts): on iOS 26 an AlarmKit alarm outside the 64, set after the adhan's
+//      and before the goals' (AdhanAlarmScheduler.renew); before iOS 26 a notification here, for the same floor days,
+//      before the linked adhkar: never in a prayer's place, and never given up for a goal;
 //   3. the adhkar reminders linked to the legal time (the settings' own), for the same days;
 //   4. what else the person turned on in the settings (the portion, the iqama, the reminders …) for the goals' days;
 //   5. the goals' reminders, for GOAL_DAYS days ahead only;
@@ -23,16 +26,18 @@ const DAY_MS = 86_400_000
 const BELLS = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'])
 const LINKED = new Set(['adhkarMorning', 'adhkarEvening'])
 export const isBell = (kind: string) => BELLS.has(kind)
+const SUHOOR = 'suhoor'
 
 export type Budgeted = { alerts: (PlannedAlert | GoalAlert)[]; base: PlannedAlert[]; goals: GoalAlert[] }
 
-/** The settings' plan (`base`, bells.ts planAlerts, at most 64 in time order) and the goals' alerts, as one plan of at
- *  most `limit`. */
+/** The settings' plan (`base`, bells.ts planAlerts, at most 64 in time order, with the suhoor's notifications when
+ *  they are planned: suhoor.ts suhoorAlerts) and the goals' alerts, as one plan of at most `limit`. */
 export function budgetPlan(base: readonly PlannedAlert[], goals: readonly GoalAlert[], now: number, limit = IOS_PENDING_LIMIT): Budgeted {
   const cap = Math.max(0, Math.min(limit, IOS_PENDING_LIMIT))
   const goalEnd = now + GOAL_DAYS * DAY_MS
   const nearGoals = goals.filter((g) => g.at > now && g.at <= goalEnd)
-  if (!nearGoals.length) {
+  // With neither a goal nor a suhoor, exactly the settings' plan as before 1.4.0.
+  if (!nearGoals.length && !base.some((a) => a.kind === SUHOOR)) {
     const b = base.slice(0, cap)
     return { alerts: b, base: b, goals: [] }
   }
@@ -41,8 +46,9 @@ export function budgetPlan(base: readonly PlannedAlert[], goals: readonly GoalAl
   const sorted = [...base].sort(byTime)
   const tiers: (PlannedAlert | GoalAlert)[][] = [
     sorted.filter((a) => isBell(a.kind) && a.at <= floorEnd),
+    sorted.filter((a) => a.kind === SUHOOR && a.at <= floorEnd),
     sorted.filter((a) => LINKED.has(a.kind) && a.at <= floorEnd),
-    sorted.filter((a) => !isBell(a.kind) && !LINKED.has(a.kind) && a.at <= goalEnd),
+    sorted.filter((a) => !isBell(a.kind) && !LINKED.has(a.kind) && a.kind !== SUHOOR && a.at <= goalEnd),
     [...nearGoals].sort(byTime),
     sorted,
   ]

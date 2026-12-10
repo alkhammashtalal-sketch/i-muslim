@@ -3432,5 +3432,12 @@
   "colHijri": "Hicri",
   "share": "Cədvəli paylaş",
   "shareTitle": "Namaz vaxtları — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Sahur zəngli saatı",
+  "alarmTitle": "Sahur",
+  "alarmSub": "Sübh azanı saat {time}",
+  "notifBody": "Sübh azanı saat {time}-dadır, {d} sonra.",
+  "snooze": "Təxirə sal"
  }
 }

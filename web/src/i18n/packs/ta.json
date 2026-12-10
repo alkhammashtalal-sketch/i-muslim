@@ -3416,5 +3416,12 @@
   "colHijri": "ஹிஜ்ரி",
   "share": "அட்டவணையைப் பகிர்",
   "shareTitle": "தொழுகை நேரங்கள் — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "ஸஹர் அலாரம்",
+  "alarmTitle": "ஸஹர்",
+  "alarmSub": "ஃபஜ்ர் பாங்கு {time}",
+  "notifBody": "ஃபஜ்ர் பாங்கு {time}க்கு, இன்னும் {d}.",
+  "snooze": "ஸ்னூஸ்"
  }
 }

@@ -3472,5 +3472,12 @@
   "colHijri": "Hijira",
   "share": "Raba jadawalin",
   "shareTitle": "Lokutan sallah — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Ƙararrawar sahur",
+  "alarmTitle": "Sahur",
+  "alarmSub": "Kiran sallar Asuba {time}",
+  "notifBody": "Kiran sallar Asuba da {time}, bayan {d}.",
+  "snooze": "Jinkirta"
  }
 }

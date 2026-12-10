@@ -1,0 +1,197 @@
+// «منبّه السحور» (Ramadan 1.4.0; relay/w1/0072-review-queue/r140/spec.md §2, topics/ramadan-1448.md (ج)1): an alarm
+// before the Fajr adhan by the minutes the person picks, on the days of Ramadan by the Umm al-Qura calendar after the
+// Hijri offsets (the person's and the server's, as the calendar and the Ramadan page take them), and on the other
+// fasting days the person adds (Monday and Thursday, the white days), never on a day the calendar marks «لا يُصام».
+// Off until the person's own tap turns it on (spec §13 Q3, pending: the value is SUHOOR_DEFAULTS.on).
+//
+// The ways it rings (each platform's code in its own folder, CLAUDE.md §14):
+//   iOS 26 and later  AlarmKit, through the silent switch and Focus (web/ios/App/App/SuhoorAlarm.swift), in the
+//                     prayers' renewal after the adhan's alarms and before the goals' (AdhanAlarmScheduler.renew);
+//   older iOS         a notification in the one budget of 64, after the prayers of the floor days and before the linked
+//                     adhkar (goal-budget.ts); its sound follows the silent switch, and the settings say so;
+//   Android           an alarm-clock alarm on the alarm stream with «إيقاف» and «غفوة» (web/android/…/suhoor/).
+// Never the adhan's sound: the system's alarm sound or the app's calm tone, so it is never taken for the Fajr adhan.
+// «غفوة» is ten minutes and never past the Fajr adhan (snoozeUntil). The page computes the days; the native sides
+// only keep, renew and ring what it gave them (60 days ahead), so a fake clock drives every rule from here
+// (relay/w1/0072-review-queue/r140/fake-clock-plan.md). Pure but for the storage: worker/test/suhoor-148.test.ts.
+import { deviceStorage } from '../storage/device'
+import { dayTimes, ymdIn, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd } from '../daily/prayer'
+import { addDays } from './add-days'
+import { hijriParts } from '../daily/hijri'
+import { fastDayYmd } from '../v2/daily/fasting-model'
+import { timeOf } from '../v2/daily/format'
+import { numberLocale } from '../i18n/digits'
+import { SUHOOR_TEXT } from './suhoor-strings'
+import type { Lang } from '../../../shared/api'
+
+/** The minutes before the Fajr adhan the settings offer (spec §2; Q2 pending with Talal: one place to change). */
+export const SUHOOR_MINUTES = [15, 30, 45, 60, 90] as const
+export type SuhoorMinutes = (typeof SUHOOR_MINUTES)[number]
+/** The default minutes (spec §2; Q2 pending). */
+export const SUHOOR_DEFAULT_MINUTES: SuhoorMinutes = 45
+/** «غفوة»: ten minutes, as the goals' alarm (GoalActionsCore.snoozeSeconds, GoalStore.SNOOZE_MS). */
+export const SUHOOR_SNOOZE_MS = 10 * 60_000
+/** A snooze must ring at least this long before the Fajr adhan, or it is not offered. */
+export const SUHOOR_SNOOZE_MARGIN_MS = 60_000
+/** No alarm is set for a suhoor less than this far ahead (PrayerPlan.alarmLeadMs). */
+export const SUHOOR_LEAD_MS = 60_000
+/** The days the page writes for the native sides (the widgets' horizon, PLAN_DAYS). */
+export const SUHOOR_PLAN_DAYS = 60
+/** The alarms AlarmKit holds at once (FajrAlarmConfig.days); renewed at every open, stop and background refresh. */
+export const SUHOOR_ALARM_DAYS = 14
+/** No goal's alarm within this of a suhoor alarm (goals.md (ب)6, as with a prayer's). */
+export const SUHOOR_GOAL_APART_MS = 2 * 60_000
+
+export type SuhoorSound = 'default' | 'gentle'
+export type SuhoorPrefs = {
+  on: boolean
+  minutes: SuhoorMinutes
+  /** The other fasting days, by the person's choice (spec §2). Ramadan's days are always in while it is on. */
+  monThu: boolean
+  white: boolean
+  sound: SuhoorSound
+}
+export const SUHOOR_DEFAULTS: SuhoorPrefs = { on: false, minutes: SUHOOR_DEFAULT_MINUTES, monThu: false, white: false, sound: 'default' }
+
+const KEY = 'muslim.suhoor.v1'
+export const suhoorMinutes = (n: unknown): SuhoorMinutes => ((SUHOOR_MINUTES as readonly number[]).includes(n as number) ? (n as SuhoorMinutes) : SUHOOR_DEFAULT_MINUTES)
+export function normalizeSuhoor(v: Partial<SuhoorPrefs> | null | undefined): SuhoorPrefs {
+  const x = v ?? {}
+  return { on: x.on === true, minutes: suhoorMinutes(x.minutes), monThu: x.monThu === true, white: x.white === true, sound: x.sound === 'gentle' ? 'gentle' : 'default' }
+}
+/** The choice on the device only (the alarm is the phone's, like «منبّه الفجر», fajr-alarm.ts). */
+export function loadSuhoorPrefs(): SuhoorPrefs {
+  try {
+    return normalizeSuhoor(JSON.parse(deviceStorage.getItem(KEY) ?? '{}') as Partial<SuhoorPrefs>)
+  } catch {
+    return { ...SUHOOR_DEFAULTS }
+  }
+}
+export function saveSuhoorPrefs(p: SuhoorPrefs) {
+  try {
+    deviceStorage.setItem(KEY, JSON.stringify(normalizeSuhoor(p)))
+  } catch {}
+}
+
+export type SuhoorReason = 'ramadan' | 'monThu' | 'white'
+
+/** Why a civil day has a suhoor alarm, or null. `offset` the total Hijri offset (hijri.ts totalOffset). Ramadan by its
+ *  Umm al-Qura date; Monday and Thursday by the weekday; the white days the 13th–15th; never a day «لا يُصام». */
+export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'>): SuhoorReason | null {
+  const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)), offset, 'UTC')
+  if (!h) return null
+  if (h.month === 9) return 'ramadan'
+  if (!prefs.monThu && !prefs.white) return null
+  if (fastDayYmd(day, offset)?.kind === 'not') return null
+  if (prefs.white && h.day >= 13 && h.day <= 15) return 'white'
+  const wd = new Date(Date.UTC(day.y, day.m - 1, day.d, 12)).getUTCDay()
+  if (prefs.monThu && (wd === 1 || wd === 4)) return 'monThu'
+  return null
+}
+
+export const ymdKey = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
+
+/** One alarm: the fasting day (the place's date), when it rings and that day's Fajr adhan, both in ms. */
+export type SuhoorSlot = { day: string; at: number; fajr: number; reason: SuhoorReason }
+
+export type SuhoorInput = {
+  place: LatLng & { timeZone: string }
+  method: Method
+  asr: AsrSchool
+  adjust?: PrayerOptions['adjust']
+  offset: number
+  prefs: SuhoorPrefs
+  now: Date
+  days?: number
+}
+
+/** The alarms of the days ahead, in time order: nothing while it is off; a day whose Fajr the engine cannot give (the
+ *  far north in summer) has none; one less than SUHOOR_LEAD_MS ahead is not set. */
+export function suhoorSlots(i: SuhoorInput): SuhoorSlot[] {
+  if (!i.prefs.on) return []
+  const days = Math.max(1, Math.min(i.days ?? SUHOOR_PLAN_DAYS, SUHOOR_PLAN_DAYS))
+  const now = i.now.getTime()
+  const today = ymdIn(i.now, i.place.timeZone)
+  const out: SuhoorSlot[] = []
+  for (let k = 0; k <= days; k++) {
+    const day = addDays(today, k)
+    const reason = suhoorReason(day, i.offset, i.prefs)
+    if (!reason) continue
+    const fajr = dayTimes(i.place, day, { method: i.method, asr: i.asr, adjust: i.adjust }).fajr.getTime()
+    if (!Number.isFinite(fajr)) continue
+    const at = fajr - i.prefs.minutes * 60_000
+    if (at <= now + SUHOOR_LEAD_MS) continue
+    out.push({ day: ymdKey(day), at, fajr, reason })
+  }
+  return out
+}
+
+/** «غفوة» pressed at `now`: the alarm again ten minutes later, or null when that would not ring a minute before the
+ *  Fajr adhan (spec §2: never past Fajr). The native sides apply the same rule (SuhoorPlan.swift, SuhoorStore.java). */
+export function snoozeUntil(now: number, fajr: number): number | null {
+  const at = now + SUHOOR_SNOOZE_MS
+  return at <= fajr - SUHOOR_SNOOZE_MARGIN_MS ? at : null
+}
+
+/** A goal's alert is not set within two minutes of a suhoor alarm (as with a prayer's alarm). */
+export const clearOfSuhoor = (at: number, slots: readonly { at: number }[]) => !slots.some((s) => Math.abs(s.at - at) < SUHOOR_GOAL_APART_MS)
+
+/** «{d}»: the minutes before Fajr in the language's own words (Intl's unit), an hour and a half as minutes. */
+export function minutesText(min: number, lang: string): string {
+  const loc = numberLocale(lang)
+  try {
+    if (min % 60 === 0) return new Intl.NumberFormat(loc, { style: 'unit', unit: 'hour', unitDisplay: 'long' }).format(min / 60)
+    return new Intl.NumberFormat(loc, { style: 'unit', unit: 'minute', unitDisplay: 'long' }).format(min)
+  } catch {
+    return String(min)
+  }
+}
+
+export const suhoorText = (lang: string) => SUHOOR_TEXT[lang] ?? SUHOOR_TEXT.ar
+
+/** How it rings on this phone: an alarm (iOS 26 with AlarmKit allowed, Android), a notification (older iOS, or AlarmKit
+ *  refused), or nothing (the web). */
+export type SuhoorPath = 'alarm' | 'notification' | 'none'
+export function suhoorPath(platform: 'ios' | 'android' | 'web', alarm: { supported: boolean; auth: string } | null): SuhoorPath {
+  if (platform === 'android') return 'alarm'
+  if (platform !== 'ios') return 'none'
+  return alarm?.supported && alarm.auth === 'authorized' ? 'alarm' : 'notification'
+}
+
+/** The id of a day's suhoor in the notifications' plan (bells.ts alertId, kind «suhoor»). */
+export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound }
+export const SUHOOR_URL = '/today/ramadan'
+
+/** The notifications before iOS 26 (or with AlarmKit refused): one a day, the alarm's words, the Ramadan page. */
+export function suhoorAlerts(slots: readonly SuhoorSlot[], prefs: SuhoorPrefs, lang: string, timeZone: string, idOf: (day: Ymd) => number): SuhoorAlert[] {
+  const t = suhoorText(lang)
+  const d = minutesText(prefs.minutes, lang)
+  return slots.map((s) => {
+    const [y, m, dd] = s.day.split('-').map(Number)
+    const time = timeOf(new Date(s.fajr), lang as Lang, timeZone)
+    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: t.notifBody.replace('{time}', time).replace('{d}', d), url: SUHOOR_URL, sound: prefs.sound }
+  })
+}
+
+/** What the native sides keep (SuhoorAlarm.configure): the slots with each one's line, and the words. */
+export type SuhoorNative = {
+  on: boolean
+  sound: SuhoorSound
+  title: string
+  stop: string
+  snooze: string
+  channel: string
+  slots: { day: string; at: number; fajr: number; sub: string }[]
+}
+export function suhoorNative(slots: readonly SuhoorSlot[], prefs: SuhoorPrefs, lang: string, timeZone: string, stop: string): SuhoorNative {
+  const t = suhoorText(lang)
+  return {
+    on: prefs.on,
+    sound: prefs.sound,
+    title: t.alarmTitle,
+    stop,
+    snooze: t.snooze,
+    channel: t.name,
+    slots: slots.map((s) => ({ day: s.day, at: s.at, fajr: s.fajr, sub: t.alarmSub.replace('{time}', timeOf(new Date(s.fajr), lang as Lang, timeZone)) })),
+  }
+}

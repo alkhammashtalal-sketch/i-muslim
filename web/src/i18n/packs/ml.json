@@ -3416,5 +3416,12 @@
   "colHijri": "ഹിജ്റ",
   "share": "സമയപ്പട്ടിക പങ്കിടുക",
   "shareTitle": "നമസ്കാര സമയങ്ങൾ — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "അത്താഴ അലാറം",
+  "alarmTitle": "അത്താഴം",
+  "alarmSub": "സുബ്ഹ് ബാങ്ക് {time}",
+  "notifBody": "സുബ്ഹ് ബാങ്ക് {time}-ന്, {d} കഴിഞ്ഞ്.",
+  "snooze": "സ്നൂസ്"
  }
 }

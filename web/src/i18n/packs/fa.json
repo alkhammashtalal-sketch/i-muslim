@@ -3407,5 +3407,12 @@
   "colHijri": "هجری قمری",
   "share": "اشتراک‌گذاری جدول",
   "shareTitle": "اوقات نماز — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "هشدار سحری",
+  "alarmTitle": "سحری",
+  "alarmSub": "اذان صبح {time}",
+  "notifBody": "اذان صبح ساعت {time} است، {d} دیگر.",
+  "snooze": "تعویق"
  }
 }

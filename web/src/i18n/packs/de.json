@@ -3531,5 +3531,12 @@
   "colHijri": "Hidschri",
   "share": "Zeitplan teilen",
   "shareTitle": "Gebetszeiten — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Suhur-Wecker",
+  "alarmTitle": "Suhur",
+  "alarmSub": "Fadschr-Adhan um {time}",
+  "notifBody": "Der Fadschr-Adhan ist um {time}, in {d}.",
+  "snooze": "Schlummern"
  }
 }

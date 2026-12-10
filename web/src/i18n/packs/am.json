@@ -3408,5 +3408,12 @@
   "colHijri": "ሂጅሪ",
   "share": "ሰንጠረዡን አጋራ",
   "shareTitle": "የሶላት ሰዓታት — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "የሱሑር ማንቂያ",
+  "alarmTitle": "ሱሑር",
+  "alarmSub": "የፈጅር አዛን {time}",
+  "notifBody": "የፈጅር አዛን {time} ላይ ነው፣ በ{d} ውስጥ።",
+  "snooze": "አሸልብ"
  }
 }

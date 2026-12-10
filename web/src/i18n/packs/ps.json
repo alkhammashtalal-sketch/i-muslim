@@ -3408,5 +3408,12 @@
   "colHijri": "هجري",
   "share": "جدول شریک کړئ",
   "shareTitle": "د لمانځه وختونه — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "د پېشمني الارم",
+  "alarmTitle": "پېشمنی",
+  "alarmSub": "د سهار اذان {time}",
+  "notifBody": "د سهار اذان په {time} دی، {d} وروسته.",
+  "snooze": "ځنډول"
  }
 }

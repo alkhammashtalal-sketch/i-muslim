@@ -3414,5 +3414,12 @@
   "colHijri": "Ҳижрий",
   "share": "Жадвални улашиш",
   "shareTitle": "Намоз вақтлари — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Саҳарлик будильниги",
+  "alarmTitle": "Саҳарлик",
+  "alarmSub": "Бомдод азони {time}",
+  "notifBody": "Бомдод азони соат {time}да, {d}дан кейин.",
+  "snooze": "Кейинга суриш"
  }
 }

@@ -3454,5 +3454,12 @@
   "colHijri": "Taariikhda Hijriga",
   "share": "La wadaag jadwalka",
   "shareTitle": "Waqtiyada salaadda — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Saacadda kicinta suxuurka",
+  "alarmTitle": "Suxuur",
+  "alarmSub": "Aadaanka Subax {time}",
+  "notifBody": "Aadaanka Subax waa {time}, {d} kadib.",
+  "snooze": "Dib u dhig"
  }
 }

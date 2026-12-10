@@ -3443,5 +3443,12 @@
   "colHijri": "Хиджра",
   "share": "Поделиться расписанием",
   "shareTitle": "Время молитв — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Будильник сухура",
+  "alarmTitle": "Сухур",
+  "alarmSub": "Азан фаджра в {time}",
+  "notifBody": "Азан фаджра в {time}, через {d}.",
+  "snooze": "Отложить"
  }
 }

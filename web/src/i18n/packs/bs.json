@@ -3457,5 +3457,12 @@
   "colHijri": "Hidžretski",
   "share": "Podijeli raspored",
   "shareTitle": "Namaska vremena — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Alarm za sehur",
+  "alarmTitle": "Sehur",
+  "alarmSub": "Sabah-ezan u {time}",
+  "notifBody": "Sabah-ezan je u {time}, za {d}.",
+  "snooze": "Odgodi"
  }
 }

@@ -3508,5 +3508,12 @@
   "colHijri": "Petsang Hijri",
   "share": "Ibahagi ang talaorasan",
   "shareTitle": "Mga oras ng ṣalāh — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Alarma sa suhoor",
+  "alarmTitle": "Sahur",
+  "alarmSub": "Adhan ng Fajr sa {time}",
+  "notifBody": "Ang adhan ng Fajr ay sa {time}, sa loob ng {d}.",
+  "snooze": "I-snooze"
  }
 }

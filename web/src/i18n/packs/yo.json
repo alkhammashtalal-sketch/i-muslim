@@ -3489,5 +3489,12 @@
   "colHijri": "Hijra",
   "share": "Pín àtẹ àkókò",
   "shareTitle": "Awọn akoko irun — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "Aago itaniji saari",
+  "alarmTitle": "Saari",
+  "alarmSub": "Adhan Fajr ni {time}",
+  "notifBody": "Adhan Fajr wa ni {time}, ni {d}.",
+  "snooze": "Sun siwaju"
  }
 }

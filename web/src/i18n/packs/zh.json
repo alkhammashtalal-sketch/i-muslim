@@ -3379,5 +3379,12 @@
   "colHijri": "伊斯兰历",
   "share": "分享时间表",
   "shareTitle": "礼拜时间 — {m}"
+ },
+ "web/src/native/suhoor-strings.ts#SUHOOR_TEXT": {
+  "name": "封斋饭闹钟",
+  "alarmTitle": "封斋饭",
+  "alarmSub": "晨礼宣礼 {time}",
+  "notifBody": "晨礼宣礼在 {time}，还有 {d}。",
+  "snooze": "稍后提醒"
  }
 }
