@@ -11,7 +11,10 @@ import java.util.Set;
  * rules alone, plain Java with no Android class, so worker/test/suhoor-148-android.test.ts compiles and runs them with
  * javac on a fake clock. The same rules as the iPhone's (SuhoorPlanCore.swift): the next days from the page's list, one
  * a day, ahead of a minute's lead; «غفوة» ten minutes and only while it rings at least a minute before Fajr; a request
- * code per day apart from the adhan's and the goals'.
+ * code per day apart from the adhan's and the goals'. The server's Hijri offset (after the Supreme Court's
+ * announcement) may change on a night the app is not opened: each day comes with the server offsets under which it is a
+ * fasting day (`globals`), the offset is read again 6 hours before each candidate day (REFRESH_BEFORE_MS), and only the
+ * days of the offset in force are set; a failed read keeps the last value.
  */
 public final class SuhoorRules {
     public static final long LEAD_MS = 60_000L;
@@ -21,6 +24,10 @@ public final class SuhoorRules {
     public static final int DAYS = 14;
     /** The ringing stops by itself after this, or at Fajr, whichever is first. */
     public static final long RING_MAX_MS = 5 * 60_000L;
+    /** The server's offset read again this long before each candidate day's alarm. */
+    public static final long REFRESH_BEFORE_MS = 6 * 3_600_000L;
+    /** No server offset known. */
+    public static final int NO_GLOBAL = Integer.MIN_VALUE;
 
     private SuhoorRules() {}
 
@@ -29,24 +36,42 @@ public final class SuhoorRules {
         public final long at;
         public final long fajr;
         public final String sub;
+        /** The server offsets under which this is a fasting day; null: under every one. */
+        public final int[] globals;
 
         public Slot(String day, long at, long fajr, String sub) {
+            this(day, at, fajr, sub, null);
+        }
+
+        public Slot(String day, long at, long fajr, String sub, int[] globals) {
             this.day = day;
             this.at = at;
             this.fajr = fajr;
             this.sub = sub == null ? "" : sub;
+            this.globals = globals;
+        }
+
+        public boolean under(int global) {
+            if (globals == null || global == NO_GLOBAL) return true;
+            for (int g : globals) if (g == global) return true;
+            return false;
         }
     }
 
     /** The next `max` days after now + the lead, one a day, in time order; none while it is off. */
     public static List<Slot> wanted(boolean on, List<Slot> slots, long now, int max) {
+        return wanted(on, slots, now, max, NO_GLOBAL);
+    }
+
+    /** As above, only the days of the server offset `global` (NO_GLOBAL: every day). */
+    public static List<Slot> wanted(boolean on, List<Slot> slots, long now, int max, int global) {
         List<Slot> out = new ArrayList<>();
         if (!on || slots == null || max <= 0) return out;
         List<Slot> sorted = new ArrayList<>(slots);
         Collections.sort(sorted, (a, b) -> Long.compare(a.at, b.at));
         Set<String> seen = new HashSet<>();
         for (Slot s : sorted) {
-            if (s.at <= now + LEAD_MS || s.at >= s.fajr || seen.contains(s.day)) continue;
+            if (s.at <= now + LEAD_MS || s.at >= s.fajr || seen.contains(s.day) || !s.under(global)) continue;
             seen.add(s.day);
             out.add(s);
             if (out.size() >= max) break;
@@ -58,6 +83,32 @@ public final class SuhoorRules {
     public static long snoozeAt(long now, long fajr) {
         long at = now + SNOOZE_MS;
         return at <= fajr - SNOOZE_MARGIN_MS ? at : -1;
+    }
+
+    /** When to read the server's offset again: REFRESH_BEFORE_MS before the next candidate day's alarm (under any offset)
+     *  that is still that far ahead; -1 when none is (or it is off). */
+    public static long refreshAt(boolean on, List<Slot> slots, long now) {
+        if (!on || slots == null) return -1;
+        long best = -1;
+        for (Slot s : slots) {
+            long t = s.at - REFRESH_BEFORE_MS;
+            if (t > now && (best < 0 || t < best)) best = t;
+        }
+        return best;
+    }
+
+    /** /api/config/hijri's answer, {"offset": n}: n within -2..2 (clamped), or NO_GLOBAL for anything else. Plain text
+     *  parsing, so the fake-clock harness runs it without Android's JSON. */
+    public static int parseGlobal(String body) {
+        if (body == null) return NO_GLOBAL;
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"offset\"\\s*:\\s*(-?\\d+)(\\.\\d+)?\\s*[,}]").matcher(body);
+        if (!m.find()) return NO_GLOBAL;
+        if (m.group(2) != null && !m.group(2).matches("\\.0+")) return NO_GLOBAL;
+        try {
+            return Math.max(-2, Math.min(2, Integer.parseInt(m.group(1))));
+        } catch (NumberFormatException e) {
+            return NO_GLOBAL;
+        }
     }
 
     /** When the ringing stops by itself: five minutes, never past Fajr. */

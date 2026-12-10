@@ -114,6 +114,33 @@ public class SuhoorRulesMain {
                  .append(",\"late\":").append(late).append(",\"pastFajr\":").append(pastFajr);
                 break;
             }
+            case "globals": {
+                // the eve tagged for a server offset of +1 or +2, the month for -1..+1, the 30th for -2..0
+                List<SuhoorRules.Slot> sl = new ArrayList<>();
+                sl.add(new SuhoorRules.Slot("2027-02-07", BASE - DAY - 45 * MIN, BASE - DAY, "", new int[] {1, 2}));
+                for (SuhoorRules.Slot x : slots(29, 45)) sl.add(new SuhoorRules.Slot(x.day, x.at, x.fajr, "", new int[] {-1, 0, 1}));
+                sl.add(new SuhoorRules.Slot("2027-03-09", BASE + 29 * DAY - 45 * MIN, BASE + 29 * DAY, "", new int[] {-2, -1, 0}));
+                long now = BASE - 2 * DAY;
+                List<SuhoorRules.Slot> z = SuhoorRules.wanted(true, sl, now, 60, 0);
+                List<SuhoorRules.Slot> one = SuhoorRules.wanted(true, sl, now, 60, 1);
+                o.append("\"zero\":\"").append(z.get(0).day).append("…").append(z.get(z.size() - 1).day).append("\",\"zeroN\":").append(z.size())
+                 .append(",\"one\":\"").append(one.get(0).day).append("…").append(one.get(one.size() - 1).day).append("\",\"oneN\":").append(one.size())
+                 .append(",\"none\":").append(SuhoorRules.wanted(true, sl, now, 60).size())
+                 .append(",\"refresh\":").append(SuhoorRules.refreshAt(true, sl, now) == BASE - DAY - 45 * MIN - SuhoorRules.REFRESH_BEFORE_MS)
+                 .append(",\"refreshOff\":").append(SuhoorRules.refreshAt(false, sl, now))
+                 .append(",\"refreshLate\":").append(SuhoorRules.refreshAt(true, sl, BASE + 40 * DAY));
+                break;
+            }
+            case "parse": {
+                String[] in = {"{\"offset\":1}", "{ \"offset\" : -1 }", "{\"offset\":0,\"at\":\"x\"}", "{\"offset\":5}", "{\"offset\":0.5}", "{\"offset\":1.0}", "{}", "nonsense", "{\"offset\":\"1\"}", null};
+                StringBuilder v = new StringBuilder("[");
+                for (int i = 0; i < in.length; i++) {
+                    int g = SuhoorRules.parseGlobal(in[i]);
+                    v.append(g == SuhoorRules.NO_GLOBAL ? "null" : String.valueOf(g)).append(i + 1 < in.length ? "," : "]");
+                }
+                o.append("\"values\":").append(v);
+                break;
+            }
             default:
         }
         System.out.println(o.append("}"));

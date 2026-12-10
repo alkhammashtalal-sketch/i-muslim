@@ -57,7 +57,14 @@ public final class SuhoorStore {
         if (a == null) return out;
         for (int i = 0; i < a.length(); i++) {
             JSONObject o = a.optJSONObject(i);
-            if (o != null) out.add(new SuhoorRules.Slot(o.optString("day"), o.optLong("at"), o.optLong("fajr"), o.optString("sub")));
+            if (o == null) continue;
+            JSONArray g = o.optJSONArray("globals");
+            int[] globals = null;
+            if (g != null) {
+                globals = new int[g.length()];
+                for (int k = 0; k < g.length(); k++) globals[k] = g.optInt(k);
+            }
+            out.add(new SuhoorRules.Slot(o.optString("day"), o.optLong("at"), o.optLong("fajr"), o.optString("sub"), globals));
         }
         return out;
     }
@@ -80,6 +87,54 @@ public final class SuhoorStore {
         c.enableVibration(true);
         if (nm.isNotificationPolicyAccessGranted()) c.setBypassDnd(true);
         nm.createNotificationChannel(c);
+    }
+
+    /** The server's Hijri offset in force: the one read here last, else the page's (SuhoorRules.NO_GLOBAL: none). */
+    static int global(Context ctx, JSONObject saved) {
+        SharedPreferences sp = prefs(ctx);
+        if (sp.contains("global")) return sp.getInt("global", 0);
+        return saved.has("global") ? Math.max(-2, Math.min(2, saved.optInt("global"))) : SuhoorRules.NO_GLOBAL;
+    }
+
+    /** Keep a value read (the page's or this side's); NO_GLOBAL keeps the last one. */
+    static void keepGlobal(Context ctx, int g) {
+        if (g != SuhoorRules.NO_GLOBAL) prefs(ctx).edit().putInt("global", Math.max(-2, Math.min(2, g))).apply();
+    }
+
+    /** /api/config/hijri at the address the page gave, ten seconds at most, off the main thread (the receiver's goAsync
+     *  or the service's thread); kept only when well formed, else the last value stands. */
+    static void readGlobal(Context ctx) {
+        String url = saved(ctx).optString("hijriUrl", "");
+        if (!saved(ctx).optBoolean("on") || !(url.startsWith("https://") || url.startsWith("http://"))) return;
+        java.net.HttpURLConnection c = null;
+        try {
+            c = (java.net.HttpURLConnection) new java.net.URL(url).openConnection();
+            c.setConnectTimeout(10_000);
+            c.setReadTimeout(10_000);
+            c.setUseCaches(false);
+            if (c.getResponseCode() != 200) return;
+            StringBuilder b = new StringBuilder();
+            try (java.io.BufferedReader r = new java.io.BufferedReader(new java.io.InputStreamReader(c.getInputStream(), java.nio.charset.StandardCharsets.UTF_8))) {
+                char[] buf = new char[512];
+                for (int n; (n = r.read(buf)) > 0 && b.length() < 4096; ) b.append(buf, 0, n);
+            }
+            keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()));
+        } catch (Exception ignored) {
+            // no network: the last value stands
+        } finally {
+            if (c != null) c.disconnect();
+        }
+    }
+
+    /** An alarm was stopped by the person: kept for the page's rating rules (review-rules.ts ALARM_STOP_MS). */
+    static void noteStop(Context ctx) {
+        SharedPreferences sp = prefs(ctx);
+        sp.edit().putLong("lastStop", Math.max(System.currentTimeMillis(), sp.getLong("lastStop", 0))).apply();
+    }
+
+    static PendingIntent refreshIntent(Context ctx, int flags) {
+        Intent i = new Intent(ctx, SuhoorReceiver.class).setAction(SuhoorReceiver.ACTION_REFRESH);
+        return PendingIntent.getBroadcast(ctx, 0x53480000, i, flags | PendingIntent.FLAG_IMMUTABLE);
     }
 
     static PendingIntent alarmIntent(Context ctx, int code, SuhoorRules.Slot s, boolean snooze, int flags) {
@@ -113,7 +168,9 @@ public final class SuhoorStore {
         } catch (Exception ignored) {}
         JSONArray set = new JSONArray();
         int n = 0;
-        for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), System.currentTimeMillis(), SuhoorRules.DAYS)) {
+        if (saved != null) keepGlobal(ctx, saved.has("global") ? saved.optInt("global") : SuhoorRules.NO_GLOBAL);
+        long now = System.currentTimeMillis();
+        for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s))) {
             int code = SuhoorRules.code(slot.day, false);
             if (code == 0) continue;
             try {
@@ -125,6 +182,11 @@ public final class SuhoorStore {
                 break;
             }
         }
+        // the server's offset read again six hours before the next candidate day (an inexact alarm: no permission)
+        PendingIntent old = refreshIntent(ctx, PendingIntent.FLAG_NO_CREATE);
+        if (old != null) am.cancel(old);
+        long refresh = SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now);
+        if (refresh > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, refresh, refreshIntent(ctx, PendingIntent.FLAG_UPDATE_CURRENT));
         SharedPreferences.Editor e = sp.edit().putString("set", set.toString());
         if (saved != null) e.putString("saved", saved.toString());
         e.apply();

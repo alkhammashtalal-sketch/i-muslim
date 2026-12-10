@@ -22,10 +22,23 @@ public class SuhoorAlarmPlugin extends Plugin {
             o.put("on", Boolean.TRUE.equals(call.getBoolean("on", false)));
             o.put("sound", "gentle".equals(call.getString("sound")) ? "gentle" : "default");
             for (String k : new String[] {"title", "stop", "snooze", "channel"}) o.put(k, call.getString(k, ""));
+            Integer g = call.getInt("global");
+            if (g != null) o.put("global", g);
+            String url = call.getString("hijriUrl", "");
+            if (url.startsWith("https://") || url.startsWith("http://")) o.put("hijriUrl", url);
             JSArray slots = call.getArray("slots");
             o.put("slots", slots == null ? new JSArray() : slots);
         } catch (Exception ignored) {}
         return o;
+    }
+
+    /** When an alarm was last stopped (ms), for the rating's quiet (review.ts syncAlarmStop); null when never. */
+    @PluginMethod
+    public void lastStop(PluginCall call) {
+        JSObject r = new JSObject();
+        long at = SuhoorStore.prefs(getContext()).getLong("lastStop", 0);
+        r.put("at", at > 0 ? (Object) at : org.json.JSONObject.NULL);
+        call.resolve(r);
     }
 
     @PluginMethod

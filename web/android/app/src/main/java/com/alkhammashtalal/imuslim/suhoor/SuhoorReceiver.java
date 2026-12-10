@@ -17,6 +17,7 @@ import com.alkhammashtalal.imuslim.MainActivity;
 public class SuhoorReceiver extends BroadcastReceiver {
 
     static final String ACTION_ALARM = "com.alkhammashtalal.imuslim.suhoor.ALARM";
+    static final String ACTION_REFRESH = "com.alkhammashtalal.imuslim.suhoor.REFRESH";
 
     /** The Ramadan page, as a widget's link opens it. */
     static PendingIntent openIntent(Context ctx) {
@@ -40,7 +41,17 @@ public class SuhoorReceiver extends BroadcastReceiver {
             }
             return;
         }
-        // BOOT_COMPLETED, MY_PACKAGE_REPLACED, SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED, TIME_SET, TIMEZONE_CHANGED
-        SuhoorStore.rearm(ctx);
+        // ACTION_REFRESH (six hours before a candidate day), BOOT_COMPLETED, MY_PACKAGE_REPLACED,
+        // SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED, TIME_SET, TIMEZONE_CHANGED: the server's offset read again off the
+        // main thread (Ramadan 1.4.0: the Supreme Court's announcement on a night the app is not opened), then the days set.
+        final PendingResult pending = goAsync();
+        new Thread(() -> {
+            try {
+                SuhoorStore.readGlobal(ctx);
+                SuhoorStore.rearm(ctx);
+            } finally {
+                pending.finish();
+            }
+        }, "suhoor-rearm").start();
     }
 }

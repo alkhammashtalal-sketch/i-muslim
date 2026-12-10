@@ -45,6 +45,28 @@ describe('Android’s suhoor rules on a fake clock', () => {
   })
 })
 
+describe('the server’s offset and the alarm stopped (Android)', () => {
+  it.skipIf(!javac)('the days of the server offset in force; a read six hours before the next candidate day; none when off or past', () => {
+    expect(run('globals')).toEqual({ zero: '2027-02-08…2027-03-09', zeroN: 30, one: '2027-02-07…2027-03-08', oneN: 30, none: 31, refresh: true, refreshOff: -1, refreshLate: -1 })
+  })
+  it.skipIf(!javac)('/api/config/hijri read strictly: an integer (1.0 too) within −2…2, clamped; anything else changes nothing', () => {
+    expect(run('parse')).toEqual({ values: [1, -1, 0, 2, null, 1, null, null, null, null] })
+  })
+  it('the read off the main thread before every re-arm (receiver goAsync, service thread), the last value kept; the stop noted; the plugin hands it over', () => {
+    const r = code(`${PKG}/suhoor/SuhoorReceiver.java`)
+    expect(r).toContain('final PendingResult pending = goAsync();')
+    expect(r.indexOf('SuhoorStore.readGlobal(ctx);')).toBeLessThan(r.lastIndexOf('SuhoorStore.rearm(ctx);'))
+    const st = code(`${PKG}/suhoor/SuhoorStore.java`)
+    expect(st).toContain('c.setConnectTimeout(10_000);')
+    expect(st).toContain('keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()));')
+    expect(st).toContain('if (g != SuhoorRules.NO_GLOBAL) prefs(ctx)')
+    expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s))')
+    const sv = code(`${PKG}/suhoor/SuhoorService.java`)
+    expect(sv).toContain('if (ACTION_STOP.equals(a)) SuhoorStore.noteStop(this);')
+    expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('public void lastStop(PluginCall call)')
+  })
+})
+
 describe('the Android guards', () => {
   it('the alarm stream, setAlarmClock with the grant, the inexact fallback without it', () => {
     const s = code(`${PKG}/suhoor/SuhoorStore.java`)

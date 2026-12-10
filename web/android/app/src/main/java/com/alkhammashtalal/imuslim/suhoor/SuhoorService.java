@@ -80,6 +80,8 @@ public class SuhoorService extends Service {
             return START_NOT_STICKY;
         }
         if (!ACTION_RING.equals(a)) {
+            // «إيقاف» or the notification swiped away: the person stopped it (the rating's quiet, review-rules.ts)
+            if (ACTION_STOP.equals(a)) SuhoorStore.noteStop(this);
             stopNow();
             return START_NOT_STICKY;
         }
@@ -89,8 +91,11 @@ public class SuhoorService extends Service {
         ServiceCompat.startForeground(this, NOTIFICATION, notification(now), type);
         play();
         handler.postDelayed(this::stopNow, Math.max(1000, SuhoorRules.ringUntil(now, fajr) - now));
-        // The next days set again from what is kept (as a stop does on the iPhone).
-        SuhoorStore.rearm(this);
+        // The next days set again from what is kept (as a stop does on the iPhone), the server's offset read first.
+        new Thread(() -> {
+            SuhoorStore.readGlobal(getApplicationContext());
+            SuhoorStore.rearm(getApplicationContext());
+        }, "suhoor-rearm").start();
         return START_NOT_STICKY;
     }
 
