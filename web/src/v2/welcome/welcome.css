@@ -221,3 +221,95 @@
     transition: none;
   }
 }
+
+/* The premium welcome (relay/w1/topics/welcome-premium.md; ./design.ts): the garden painting, «مسلم» on its smaller,
+ * lower disc (its centre (660.5, 1145.4) of 1320 × 2857, measured; then moved by its ink as before), 43 of 440 (the
+ * medallion 0.86 of B5's). */
+.wl-premium .wl-name {
+  left: 50.038%;
+  top: 40.091%;
+  font-size: calc(var(--u) * 43);
+}
+/* The gilded cloud (./AyahCloud.tsx, ./cloud.ts): a point at its centre, (659.6, 745.8) of the painting; the SVG and the
+ * text round it in px from the cloud's own units. Drawn from the first frame, as the painting is. */
+.wl-cloud {
+  position: absolute;
+  left: 49.97%;
+  top: 26.104%;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+}
+.wl-cloud-svg {
+  position: absolute;
+  overflow: visible;
+}
+/* A 1rem probe: the phone's text size changing is seen by its size (AyahCloud's ResizeObserver). */
+.wl-rem {
+  position: absolute;
+  width: 1rem;
+  height: 0;
+  visibility: hidden;
+}
+/* The ayah: Amiri 700, 42.6 of the painting (14.2 of 440) times the phone's text size (--ts), lines 1.5 apart (63.9),
+ * lapis #1B3563, centred; one line each (split at the pause marks), wrapping only when the phone's text is so large
+ * that a line is wider than the cloud's widest (never cut). */
+.wl-ayah {
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: calc(var(--u) * 14.2 * var(--ts, 1));
+  line-height: 1.5;
+  color: #1b3563;
+  text-align: center;
+  white-space: nowrap;
+  direction: rtl;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.wl-ayah-line {
+  display: block;
+}
+.wl-ayah-wrap {
+  white-space: normal;
+  width: max-content;
+}
+/* The pause marks: the space before them kept (a no-break space), the mark lowered under it and set in gold-brown (the
+ * spec: Amiri raises it ~1.4em above the space, onto the line above). */
+.wl-pm {
+  position: relative;
+  top: 0.8em;
+  font-size: 0.9em;
+  color: #8a6a2a;
+}
+/* The end of the ayah: U+06DD with «١٧», Amiri's round frame round the number, in gold, 400. */
+.wl-end {
+  color: #9a7428;
+  font-weight: 400;
+}
+/* The lines' baselines, read by AyahCloud: no size. */
+.wl-bs,
+.wl-be {
+  display: inline-block;
+  width: 0;
+  height: 0;
+  vertical-align: baseline;
+}
+/* «سورة الرعد» under the cloud: its centre 26 cloud units under the lobes (890.7 of the painting), Amiri 400, 29 of the
+ * painting (9.67 of 440), #ecd9a6 with a light shadow; in another language the reference in its words, within 60% of
+ * the painting's width as before (Welcome.tsx). */
+.wl-premium .wl-ref-cloud {
+  left: 0;
+  transform: translate(-50%, -50%);
+  max-width: none;
+  font-family: var(--font-text);
+  font-weight: 400;
+  font-size: calc(var(--u) * 9.667 * var(--fit, 1));
+  line-height: 1.5;
+  letter-spacing: calc(var(--u) * 0.19);
+  color: #ecd9a6;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+}

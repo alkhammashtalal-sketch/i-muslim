@@ -1,0 +1,23 @@
+// Which welcome is drawn (relay/w1/topics/welcome-premium.md, «التصميم القديم لا يُحذف»): the premium one (the garden,
+// the palms, the pomegranate and the river, with the gilded cloud of the ayah drawn live) by default on this branch; the
+// one before it (welcome-B5, the ayah ring painted round the shamsa, add257) kept whole and chosen at build time by
+// VITE_WELCOME_DESIGN=b5. Nothing of B5 is removed: its painting, its places and its reference under the ring.
+export type WelcomeDesign = 'premium' | 'b5'
+
+export const WELCOME_DESIGN: WelcomeDesign = import.meta.env.VITE_WELCOME_DESIGN === 'b5' ? 'b5' : 'premium'
+
+/** Each design's painting (1320 × 2857, lossless, its own pixels), the centre of its cream disc (a share of the painting)
+ *  and the size of «مسلم» on it (of 440). */
+export const DESIGNS = {
+  // add257: welcome-B5, the disc measured from its pixels (chords of the cream disc, 0049 أ).
+  b5: { src: '/art/welcome-B5.webp', disc: { x: 0.4992, y: 0.3592 }, name: 50 },
+  // The premium painting (welcome-garden/build/painting-premium.png, lossless): the disc's edge against the flower ring
+  // fitted as a circle (least squares over 360 rays): centre (660.5, 1145.4), radius 157.4 painting px. The medallion is
+  // 0.86 of B5's, and «مسلم» with it (50 × 0.86).
+  premium: { src: '/art/welcome-premium.webp', disc: { x: 660.5 / 1320, y: 1145.4 / 2857 }, name: 43 },
+} as const satisfies Record<WelcomeDesign, { src: string; disc: { x: number; y: number }; name: number }>
+
+/** The ayah in the cloud for the screen reader: off. CLAUDE.md §11 («ممنوع أي تلاوة آلية لنص القرآن أبدًا») governs, as for
+ *  the ring before it (add257 §2.4, decision 379): VoiceOver hears «مسلم» and the reference, never the ayah's words. The
+ *  cloud is live text all the same (it follows the phone's text size, and is never cut). Turned on only by Talal. */
+export const AYAH_FOR_SCREEN_READER = false

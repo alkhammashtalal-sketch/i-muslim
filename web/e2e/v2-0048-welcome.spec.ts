@@ -5,6 +5,7 @@ import { expect, test, type Page } from "@playwright/test";
 import { WELCOME } from "../src/v2/welcome/strings";
 import { BRIEF_WELCOME } from "../src/v2/welcome/seen";
 import { RING_AYAH } from "../src/v2/welcome/ring-ayah";
+import { cloudInPainting } from "../src/v2/welcome/cloud";
 import served from "../../data/served-langs.json" with { type: "json" };
 
 // The welcome page (0048-add2, add3) on a preview of next (never the live link), from nothing, as a first run:
@@ -46,6 +47,17 @@ const SIZES = [
 // add257: the lamp's foot and the ring's top in welcome-B5 (add-on 0072-add257 §2.2): the pill between them.
 const LAMP_FOOT = 0.1399;
 const RING_TOP = 0.1919;
+// The premium welcome (relay/w1/topics/welcome-premium.md; src/v2/welcome/design.ts, the default since
+// welcome-premium-140; B5 with VITE_WELCOME_DESIGN=b5): the disc lower (its centre measured, (660.5, 1145.4) of
+// 1320 × 2857), the cloud's rim top in place of the ring's, «سورة الرعد» under the cloud at 890.7.
+const PREMIUM = {
+  disc: { x: 660.5 / 1320, y: 1145.4 / 2857 },
+  top: cloudInPainting().top / 2857,
+  label: cloudInPainting().label / 2857,
+};
+/** Which welcome the build draws (the class on the page). */
+const premium = (page: Page) =>
+  page.locator(".wl").evaluate((el) => el.classList.contains("wl-premium"));
 const MOON = { x0: 0.239, x1: 0.327, y0: 0.153, y1: 0.203 };
 const SUN = { x0: 0.631, x1: 0.765, y0: 0.149, y1: 0.211 };
 
@@ -60,7 +72,9 @@ const painted = (page: Page) =>
         const i = new Image();
         i.onload = () => r();
         i.onerror = () => r();
-        i.src = "/art/welcome-B5.webp";
+        i.src =
+          document.querySelector(".wl-paint")?.getAttribute("src") ??
+          "/art/welcome-premium.webp";
       }),
   );
 const rel = (b: Box, a: Box) => ({
@@ -89,16 +103,20 @@ test("the first run: the painting, and each element at the board's place", async
     } else expect([Math.round(a.width), Math.round(a.height)]).toEqual([w, h]);
     const at = async (sel: string) =>
       rel((await page.locator(sel).boundingBox())!, a);
+    const prem = await premium(page);
+    const disc = prem ? PREMIUM.disc : { x: 0.499, y: 0.359 };
     const name = await at(".wl-name");
-    expect(Math.abs((name.x0 + name.x1) / 2 - 0.499)).toBeLessThan(0.01);
-    expect(Math.abs((name.y0 + name.y1) / 2 - 0.359)).toBeLessThan(0.01);
+    expect(Math.abs((name.x0 + name.x1) / 2 - disc.x)).toBeLessThan(0.01);
+    expect(Math.abs((name.y0 + name.y1) / 2 - disc.y)).toBeLessThan(0.01);
     // add257 §2.1: no tagline; §2.3: the reference's line from 53.53%, centred, within 60% of the painting's width.
+    // The premium welcome: «سورة الرعد» centred under the cloud at 890.7 of 2857.
     await expect(page.locator(".wl-tagline")).toHaveCount(0);
     const ref = await at(".wl-ref");
-    expect(Math.abs(ref.y0 - 0.5353)).toBeLessThan(0.005);
+    if (prem) expect(Math.abs((ref.y0 + ref.y1) / 2 - PREMIUM.label)).toBeLessThan(0.004);
+    else expect(Math.abs(ref.y0 - 0.5353)).toBeLessThan(0.005);
     expect(Math.abs((ref.x0 + ref.x1) / 2 - 0.5)).toBeLessThan(0.005);
     expect(ref.x1 - ref.x0).toBeLessThanOrEqual(0.6 + 0.001);
-    await expect(page.locator(".wl-ref")).toHaveText("الرعد ١٧");
+    await expect(page.locator(".wl-ref")).toHaveText(prem ? "سورة الرعد" : "الرعد ١٧");
     const start = await at(".wl-start");
     expect(Math.abs((start.x0 + start.x1) / 2 - 0.477)).toBeLessThan(0.005);
     expect(Math.abs(start.y0 - 0.9)).toBeLessThan(0.005);
@@ -107,7 +125,7 @@ test("the first run: the painting, and each element at the board's place", async
     // add257 §2.2: the pill's centre at (50%, 16.49%), between the lamp's foot and the ring's top.
     expect(Math.abs((pill.y0 + pill.y1) / 2 - 0.1649)).toBeLessThan(0.005);
     expect(pill.y0).toBeGreaterThan(LAMP_FOOT);
-    expect(pill.y1).toBeLessThan(RING_TOP);
+    expect(pill.y1).toBeLessThan(prem ? PREMIUM.top : RING_TOP);
     const i = await at(".wl-mark-i");
     const palm = await at(".wl-mark-palm");
     expect(
@@ -166,8 +184,8 @@ test("the language pill sits between the moon and the sun, whole, in the ten lan
     }
 });
 
-// The disc's centre, measured from the painting's pixels (Welcome.tsx).
-const DISC = { x: 0.4992, y: 0.3592 };
+// The disc's centre, measured from the painting's pixels (Welcome.tsx; the premium one in PREMIUM above).
+const DISC_B5 = { x: 0.4992, y: 0.3592 };
 /** The drawn letters of «مسلم» alone (everything else hidden, the word in black on white), read from a screenshot. */
 async function inkCentre(page: Page) {
   await page.evaluate(() => {
@@ -235,6 +253,7 @@ test.describe("the ink", () => {
         await page.evaluate(() => document.fonts.ready);
         await painted(page);
         const a = await art(page);
+        const DISC = (await premium(page)) ? PREMIUM.disc : DISC_B5;
         const c = await inkCentre(page);
         expect(
           Math.abs(c.x - (a.x + DISC.x * a.width)),
@@ -553,12 +572,13 @@ test.describe("the first frame is the full welcome (0061)", () => {
     expect(f.filter((x) => x.tag > 0 && x.tag < 1)).toEqual([]);
     expect(f.at(-1)!.tag).toBe(1);
   });
+  // The premium welcome: the cloud's ayah follows the text size (welcome-premium-140.spec.ts); everything else holds.
   test("at 135% text the welcome is as at 100%: every element in its place and size", async ({ page }) => {
     const boxes = async () => {
       await page.locator(".wl-drawn").waitFor();
       await page.evaluate(() => document.fonts.ready);
       return page.evaluate(() =>
-        [".wl-art", ".wl-name", ".wl-ref", ".wl-lang-pill", ".wl-start", ".wl-mark-i", ".wl-mark-palm"].map((s) => {
+        [".wl-art", ".wl-name", ".wl-ref", ".wl-lang-pill", ".wl-start", ".wl-mark-i", ".wl-mark-palm"].filter((s) => !(s === ".wl-ref" && document.querySelector(".wl-premium"))).map((s) => {
           const r = document.querySelector(s)!.getBoundingClientRect();
           return [s, Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)];
         }),
@@ -609,9 +629,15 @@ test("the ayah's reference for the screen reader after «مسلم», never its w
   const sr = page.getByTestId("welcome-ayah-ref");
   await expect(sr).toHaveAttribute("lang", "ar");
   expect(await sr.textContent()).toBe("الرعد ١٧");
-  // no word of the ayah anywhere a screen reader reads on the page
-  const read = await page.getByTestId("welcome").evaluate((el) => (el as HTMLElement).innerText + (el.textContent ?? ""));
-  for (const word of RING_AYAH.text.split(" ").filter((w) => w.length > 3)) expect(read.includes(word), word).toBe(false);
+  // no word of the ayah anywhere a screen reader reads on the page: the accessibility tree (the premium welcome draws
+  // the ayah live in its cloud, hidden from it: aria-hidden); in B5 not even in the page's text
+  const tree = await page.getByTestId("welcome").ariaSnapshot();
+  for (const word of RING_AYAH.text.split(" ").filter((w) => w.length > 3)) expect(tree.includes(word), word).toBe(false);
+  expect(tree).toContain("الرعد ١٧");
+  if (!(await premium(page))) {
+    const read = await page.getByTestId("welcome").evaluate((el) => (el as HTMLElement).innerText + (el.textContent ?? ""));
+    for (const word of RING_AYAH.text.split(" ").filter((w) => w.length > 3)) expect(read.includes(word), word).toBe(false);
+  } else await expect(page.getByTestId("welcome-ayah")).toHaveAttribute("aria-hidden", "true");
   // read after «مسلم»: the next in the page's order, and not seen
   const order = await page.evaluate(() => {
     const n = document.querySelector(".wl-name")!;

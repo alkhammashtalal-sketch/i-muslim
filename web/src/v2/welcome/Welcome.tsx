@@ -17,6 +17,10 @@
 // Talal's answer to decision 379). On an iPhone with a Dynamic Island or a notch
 // (the top inset 44 or more) the painting runs edge to edge, and on the Dynamic Island phones measured in ./island.ts a
 // gold rim and two leaves round the island. The SE, the iPad, Android and the web as before (add3).
+// The premium welcome (relay/w1/topics/welcome-premium.md; Talal 11 December 17:01 and 17:49 «جميله موافق»): the garden
+// painting (welcome-premium, the medallion smaller and lower, no ring), and the ayah in a gilded cloud under the moon and
+// the sun drawn live (./AyahCloud.tsx), «سورة الرعد» under it; the buttons and the marks as they were. B5 is kept whole,
+// chosen by VITE_WELCOME_DESIGN=b5 (./design.ts).
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useI18n } from '../../i18n'
 import type { Lang } from '../../../../shared/api'
@@ -27,6 +31,9 @@ import { worldLang } from '../../../../shared/world-langs'
 import { WELCOME } from './strings'
 import { RING_AYAH } from './ring-ayah'
 import { islandOf, IslandOrnament } from './island'
+import { DESIGNS, WELCOME_DESIGN } from './design'
+import { AyahCloud } from './AyahCloud'
+import { AYAH_END } from './cloud'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import './welcome.css'
 
@@ -71,8 +78,14 @@ const IcGlobe = () => (
   </svg>
 )
 
-/** The disc's centre in the painting, measured from its pixels (chords of the cream disc, 0049 أ). */
-const DISC = { x: 0.4992, y: 0.3592 }
+/** The design drawn (./design.ts): its painting, and its disc's centre measured from its pixels (0049 أ). */
+const DESIGN = DESIGNS[WELCOME_DESIGN]
+const PREMIUM = WELCOME_DESIGN === 'premium'
+const DISC = DESIGN.disc
+/** The label under the cloud (the spec: «سورة الرعد»), in Arabic; in every other language the reference as before. */
+export function cloudLabel(lang: Lang, t: { ayahSheetTitle: string }): string {
+  return lang === 'ar' ? `سورة ${RING_AYAH.suraName}` : ringRef(lang, t)
+}
 /** The brief welcome of a later launch (0049 ب): its time, then a fade (none with reduced motion). */
 const BRIEF_MS = 1500
 const FADE_MS = 180
@@ -101,6 +114,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const pillLang = world ? (worldLang(world)?.tag ?? world) : content
   const w = WELCOME[lang]
   const ref = ringRef(lang, t)
+  const label = PREMIUM ? cloudLabel(lang, t) : ref
   const start = useRef<HTMLButtonElement>(null)
   const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight))
   // The screen and its top inset, for the edge-to-edge page and the island's rim (add257 §3, §4).
@@ -189,6 +203,9 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       decoded('/brand/logo-palm.png'),
       font(`700 50px ${TEXT_FONT}`, 'مسلم'),
       font(`600 11px 'IBM Plex Sans Arabic'`, ref),
+      // the cloud's ayah, its end and the label under it (premium)
+      PREMIUM && font(`700 20px ${TEXT_FONT}`, RING_AYAH.text),
+      PREMIUM && font(`400 20px ${TEXT_FONT}`, `${AYAH_END} ${label}`),
       !brief && font(`700 26px ${TEXT_FONT}`, w.start),
       !brief && font(`500 15px 'IBM Plex Sans Arabic'`, pillName),
     ]).then(() => f?.ready)
@@ -281,7 +298,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     const need = el.scrollWidth
     el.style.setProperty('--fit', before)
     setFitRef(need > room ? Math.max(0.6, (room - 2) / need) : 1)
-  }, [box.width, lang, fonts])
+  }, [box.width, lang, fonts, label])
   // Light status-bar text over the sky on this page only (add2 §4), with the official plugin; dark again after. On the
   // iPhone the status bar is hidden on this page alone (0072-add3: the clock and the battery sat on the gold ornament),
   // and shown again as the page goes.
@@ -311,7 +328,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const island = isNative() && !isAndroid() ? islandOf(screen.w, screen.h, screen.top) : null
   return (
     <div
-      className={`wl${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
+      className={`wl${PREMIUM ? ' wl-premium' : ''}${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
       role="dialog"
       aria-modal="true"
       aria-label={w.label}
@@ -322,7 +339,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     >
       <div className="wl-safe" ref={safe} aria-hidden="true" />
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
-        <img className="wl-paint" ref={paint} src="/art/welcome-B5.webp" alt="" aria-hidden="true" decoding="sync" draggable={false} />
+        <img className="wl-paint" ref={paint} src={DESIGN.src} alt="" aria-hidden="true" decoding="sync" draggable={false} />
         {!brief && (
         <button
           type="button"
@@ -347,9 +364,13 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         <p className="wl-sr" lang={lang} data-testid="welcome-ayah-ref">
           {ref}
         </p>
-        <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
-          {ref}
-        </p>
+        {PREMIUM ? (
+          <AyahCloud u={u} fonts={fonts} label={label} labelLang={lang} labelRef={refEl} labelFit={fitRef} />
+        ) : (
+          <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
+            {ref}
+          </p>
+        )}
         <span className="wl-mark wl-mark-i" role="img" aria-label={t.logoI} />
         {!brief && (
           <button type="button" ref={start} className="wl-start" onClick={onStart} data-testid="welcome-start" style={{ ['--fit' as string]: String(fitStart) }}>
