@@ -86,6 +86,14 @@ const DISC = DESIGN.disc
 export function cloudLabel(lang: Lang, t: { ayahSheetTitle: string }): string {
   return lang === 'ar' ? `سورة ${RING_AYAH.suraName}` : ringRef(lang, t)
 }
+/** The cloud's name for the screen reader: the reference alone, in the ayah panel's own words (quran/AyahSheet.tsx's
+ *  ayahSheetTitle: «سورة الرعد: ١٧», «Surah 13, ayah 17», in every language); never the ayah (CLAUDE.md §11). */
+export function cloudA11y(lang: Lang, t: { ayahSheetTitle: string }): string {
+  const { sura, aya, suraName } = RING_AYAH
+  if (lang === 'ar') return fmt(t.ayahSheetTitle, { name: `سورة ${suraName}`, a: arabicDigits(aya) })
+  const num = numFmt(lang)
+  return fmt(t.ayahSheetTitle, { s: num(sura), a: num(aya) })
+}
 /** The brief welcome of a later launch (0049 ب): its time, then a fade (none with reduced motion). */
 const BRIEF_MS = 1500
 const FADE_MS = 180
@@ -360,12 +368,15 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         </h1>
         {/* add257 §2.4: after «مسلم» the screen reader hears the reference of the ayah painted round the shamsa, in the
             interface's language, and not the ayah's words: CLAUDE.md §11 («ممنوع أي تلاوة آلية لنص القرآن أبدًا»)
-            governs, the coordinator's decision pending Talal's answer to decision 379 (the order asked for the ayah). */}
-        <p className="wl-sr" lang={lang} data-testid="welcome-ayah-ref">
-          {ref}
-        </p>
+            governs, the coordinator's decision pending Talal's answer to decision 379 (the order asked for the ayah). The
+            premium welcome names its cloud so instead (AyahCloud's role="img" and aria-label, cloudA11y), once. */}
+        {!PREMIUM && (
+          <p className="wl-sr" lang={lang} data-testid="welcome-ayah-ref">
+            {ref}
+          </p>
+        )}
         {PREMIUM ? (
-          <AyahCloud u={u} fonts={fonts} label={label} labelLang={lang} labelRef={refEl} labelFit={fitRef} />
+          <AyahCloud u={u} fonts={fonts} label={label} labelLang={lang} labelRef={refEl} labelFit={fitRef} a11y={cloudA11y(lang, t)} />
         ) : (
           <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
             {ref}

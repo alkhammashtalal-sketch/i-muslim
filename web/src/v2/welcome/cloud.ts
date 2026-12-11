@@ -19,10 +19,10 @@ export const AYAH_PITCH = 63.9 / 3
  *  400, 29 painting px. */
 export const LABEL_GAP = 26
 export const LABEL_SIZE = 29 / 3
-/** The least room kept between the text's ink and the cream's edge before the cloud grows (cloud units), and the
- *  widest the cloud grows (its tails then 8 px inside the painting's inner frame, at x 1232). */
+/** The least room kept between the text's ink and the cream's edge (cloud units). The cloud itself never grows: it
+ *  already fills the free space between the crescent, the sun and the pill above, the arch on each side, and
+ *  «سورة الرعد» and the medallion below (the coordinator's rule, 11 December 2026). */
 export const PAD_MIN = 20
-export const GROW_W_MAX = 1.16
 /** The cream's room for a line across, at the default size (cloud units): the lobes' 816 less 50 on each side. */
 export const ROOM_W = 716
 /** The gold rim outside the cream (half the 13-unit stroke). */
@@ -117,14 +117,12 @@ export function lineParts(line: string): { words: string; mark: string | null } 
 /** The end of the ayah: U+06DD and its number, which Amiri draws as the number in a round frame. */
 export const AYAH_END = `۝${String(RING_AYAH.aya).replace(/\d/g, (d) => String.fromCharCode(0x0660 + Number(d)))}`
 
-/** The cloud's growth for a text size (the phone's, 1 = the default): across first, up to GROW_W_MAX, as the longest
- *  line asks; then down, as the lines' ink asks, with PAD_MIN kept round it. `inkW` and `inkH` in cloud units, measured
- *  at that size. Returns the cloud's width and height and the room across a line has. */
-export function cloudGrowth(inkW: number, inkH: number, base: CloudShape = cloudShape()) {
-  const gw = Math.min(GROW_W_MAX, Math.max(1, inkW / ROOM_W))
+/** The ayah's size for the phone's text size `ts` (1 = the default), as a multiple of AYAH_SIZE: the phone's own as
+ *  far as the cloud's cream holds it, PAD_MIN kept round the ink, and never under the design size. `inkW` (the widest
+ *  line) and `inkH` (the block's ink) in cloud units, measured at the design size. */
+export function ayahScale(ts: number, inkW: number, inkH: number, base: CloudShape = cloudShape()) {
   const roomH = base.bottom - base.top - 2 * PAD_MIN
-  const gh = Math.max(gw, inkH / roomH)
-  return { w: CLOUD.w * gw, h: CLOUD.h * gh, roomW: ROOM_W * gw }
+  return Math.max(1, Math.min(ts, ROOM_W / inkW, roomH / inkH))
 }
 
 /** Its parts for the tests: the cloud's shape at the default size, in painting px round the painting's origin. */

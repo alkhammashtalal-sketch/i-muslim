@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { RING_AYAH } from "../src/v2/welcome/ring-ayah";
-import { AYAH_END, CLOUD, CLOUD_UNIT, RIM, cloudShape } from "../src/v2/welcome/cloud";
+import { AYAH_END, CLOUD, CLOUD_UNIT, RIM, cloudBox, cloudShape } from "../src/v2/welcome/cloud";
 
 // The premium welcome (relay/w1/topics/welcome-premium.md; Talal 11 December 17:01, approved 17:49): the gilded cloud
 // with the ayah drawn live over the garden painting. On a preview (never the live link), as v2-0048-welcome.spec.ts:
@@ -132,6 +132,12 @@ test("the ayah in the cloud: ring-ayah.ts letter for letter, in the spec's faces
   expect(await page.evaluate(() => document.fonts.check('700 20px "Amiri Arabic"', "فَأَمَّا"))).toBe(true);
 });
 
+const DEFAULT_VB = (() => {
+  const c = cloudShape();
+  const b = cloudBox(c);
+  return `${b.x} ${b.y} ${b.w} ${b.h}`;
+})();
+
 test.describe("by the ink", () => {
   for (const scale of [1, 1.35, 2])
     test(`the ayah's ink centred on the cream within 1.5 px, Arabic and English, three widths, text at ${scale * 100}%`, async ({ page }) => {
@@ -148,9 +154,19 @@ test.describe("by the ink", () => {
           expect(cream[2] - ink[2], `${lang} ${w} ${scale}: left of its end`).toBeGreaterThan(2);
           expect(ink[1] - cream[1], `${lang} ${w} ${scale}: under its top`).toBeGreaterThan(2);
           expect(cream[3] - ink[3], `${lang} ${w} ${scale}: over its foot`).toBeGreaterThan(2);
-          // the size follows the text size
+          // the size follows the text size as far as the cream holds it, never under the design size, never over the
+          // phone's; at 100% the design size
           const f = await page.evaluate(() => [parseFloat(getComputedStyle(document.querySelector(".wl-ayah")!).fontSize), document.querySelector(".wl-art")!.getBoundingClientRect().width / 440]);
-          expect(Math.abs(f[0] - 14.2 * f[1] * scale), `${lang} ${w} ${scale}: its size`).toBeLessThan(0.05);
+          const k = f[0] / (14.2 * f[1]);
+          expect(k, `${lang} ${w} ${scale}: its size`).toBeGreaterThan(1 - 1e-3);
+          expect(k, `${lang} ${w} ${scale}: its size`).toBeLessThan(scale + 1e-3);
+          if (scale === 1) expect(k).toBeLessThan(1 + 1e-3);
+          else expect(k, `${lang} ${w} ${scale}: larger than the design`).toBeGreaterThan(1.05);
+          // one line each, never wrapped
+          expect(await page.locator(".wl-ayah-text").evaluateAll((els) => els.map((e) => e.getClientRects().length))).toEqual([1, 1, 1]);
+          // the cloud never grows: the default cloud, where it is at 100%
+          const vb = await page.locator(".wl-cloud-svg").evaluate((el) => [el.getAttribute("viewBox"), (el.parentElement as HTMLElement).style.transform]);
+          expect(vb, `${lang} ${w} ${scale}: the cloud as designed`).toEqual([DEFAULT_VB, ""]);
           // the cloud never over the pill
           const pill = (await page.locator(".wl-lang-pill").boundingBox())!;
           expect(cream[1], `${lang} ${w} ${scale}: under the pill`).toBeGreaterThan(pill.y + pill.height + 4);
@@ -158,7 +174,7 @@ test.describe("by the ink", () => {
     });
 });
 
-test("apart: the cloud from the moon, the sun and the pill; «سورة الرعد» from the medallion (text at 100%)", async ({ page }) => {
+test("apart: the cloud from the moon, the sun and the pill; «سورة الرعد» from the medallion (any text size: the cloud never grows)", async ({ page }) => {
   test.setTimeout(240_000);
   // The cloud's outline in painting px: its lobes and rect with the gold rim round them (cloud.ts), at its default size.
   const c = cloudShape();

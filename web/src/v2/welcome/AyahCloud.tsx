@@ -1,20 +1,22 @@
 // The gilded cloud with the ayah, live (relay/w1/topics/welcome-premium.md): the shape, the gold, the paper and the
 // shadow of the reference (welcome-garden/build/ov_P.html) as SVG, and the ayah over it as text in Amiri, from
 // ring-ayah.ts letter for letter, in three lines split at its two pause marks. Not a picture: it follows the phone's text
-// size (the root's font size, 100%–200%), the cloud growing with it (across; then upward, its foot kept, as far as the
-// pill allows; then down) so no word is ever cut.
+// size (the root's font size, 100%–200%) as far as the cloud's cream holds it, never under the design size, never cut
+// and never wrapped. The cloud does not grow: it already fills the free space between the crescent, the sun and the
+// pill above and «سورة الرعد» and the medallion below (the coordinator, 11 December 2026). Its styles are inline here,
+// not in welcome.css, to keep the first screen's style sheet within its budget (budget-0072-add160).
 // Its ink is centred on the cream by measure (Talal's rule, CLAUDE.md §8): the drawn letters, their marks with them,
 // read from the font (canvas metrics) against each line's baseline, the block moved by the difference.
-import { useEffect, useLayoutEffect, useMemo, useRef, useState, type Ref } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type Ref } from 'react'
 import {
   AYAH_END,
-  CLOUD,
+  AYAH_SIZE,
   CLOUD_UNIT,
   LABEL_GAP,
   RIM,
   ayahLines,
+  ayahScale,
   cloudBox,
-  cloudGrowth,
   cloudShape,
   creamCentre,
   lineParts,
@@ -28,12 +30,39 @@ import { AYAH_FOR_SCREEN_READER } from './design'
  *  `top: .8em` of its own size, .9 of the line's. */
 const MARK_DROP = 0.8 * 0.9
 const LINES = ayahLines().map(lineParts)
-/** The pill's foot in the painting (welcome.css: its centre at 16.49%, 34 of 440 high) and the room kept under it. */
-const PILL_FOOT = 0.1649 * 2857 + 17 * 3
-const UNDER_PILL = 12
+/** The one cloud, at its design size. */
+const SHAPE = cloudShape()
 
-type Layout = { w: number; h: number; wrap: number | null; ts: number; dx: number; dy: number; push: number }
-const START: Layout = { w: CLOUD.w, h: CLOUD.h, wrap: null, ts: 1, dx: 0, dy: 0, push: 0 }
+type Layout = { s: number; dx: number; dy: number }
+const START: Layout = { s: 1, dx: 0, dy: 0 }
+
+/** The styles (inline: see above). The cloud: a point at its centre, (659.6, 745.8) of the painting. */
+const S_CLOUD: CSSProperties = { position: 'absolute', left: '49.97%', top: '26.104%', width: 0, height: 0, pointerEvents: 'none' }
+/** A 1rem probe: the phone's text size changing is seen by its size. */
+const S_REM: CSSProperties = { position: 'absolute', width: '1rem', height: 0, visibility: 'hidden' }
+/** The ayah: Amiri 700, 42.6 of the painting (14.2 of 440) times its scale, lines 1.5 apart (63.9), lapis #1B3563,
+ *  centred, one line each. */
+const S_AYAH: CSSProperties = {
+  position: 'absolute',
+  left: 0,
+  top: 0,
+  margin: 0,
+  fontFamily: 'var(--font-text)',
+  fontWeight: 700,
+  lineHeight: 1.5,
+  color: '#1b3563',
+  textAlign: 'center',
+  whiteSpace: 'nowrap',
+  userSelect: 'none',
+  WebkitUserSelect: 'none',
+}
+/** The pause marks: the space before them kept (a no-break space), the mark lowered under it in gold-brown (the spec:
+ *  Amiri raises it ~1.4em above the space, onto the line above). */
+const S_MARK: CSSProperties = { position: 'relative', top: '0.8em', fontSize: '0.9em', color: '#8a6a2a' }
+/** The end of the ayah: U+06DD with «١٧», Amiri's round frame round the number, in gold, 400. */
+const S_END: CSSProperties = { color: '#9a7428', fontWeight: 400 }
+/** The lines' baselines, read by blockInk: no size. */
+const S_BASE: CSSProperties = { display: 'inline-block', width: 0, height: 0, verticalAlign: 'baseline' }
 
 /** The phone's text size: the root's font size over the browser's 16 px (src/text-size.ts sets it), 1 to 2. */
 const textScale = () => {
@@ -42,7 +71,7 @@ const textScale = () => {
 }
 
 /** The ink of the block, in the page's px, from the font's own metrics against the lines' baselines (probes). */
-function blockInk(block: HTMLElement, wrapped: boolean) {
+function blockInk(block: HTMLElement) {
   const ctx = document.createElement('canvas').getContext('2d')
   if (!ctx) return null
   const cs = getComputedStyle(block)
@@ -78,18 +107,11 @@ function blockInk(block: HTMLElement, wrapped: boolean) {
       top = Math.min(top, b1 - e.actualBoundingBoxAscent)
       bottom = Math.max(bottom, b1 + e.actualBoundingBoxDescent)
     }
-    if (!wrapped) {
-      const r = line.querySelector('.wl-ayah-text')!.getBoundingClientRect()
-      const c = (r.left + r.right) / 2
-      const full = measure(700, F, words + (mark ? `\u00A0${mark}` : `\u00A0${AYAH_END}`))
-      left = Math.min(left, c - full.actualBoundingBoxLeft + full.width / 2)
-      right = Math.max(right, c + full.actualBoundingBoxRight + full.width / 2)
-    } else
-      // wrapped (a very large text size): each visual line's own box, from the text's fragments
-      for (const r of Array.from(line.querySelector('.wl-ayah-text')!.getClientRects())) {
-        left = Math.min(left, r.left)
-        right = Math.max(right, r.right)
-      }
+    const r = line.querySelector('.wl-ayah-text')!.getBoundingClientRect()
+    const c = (r.left + r.right) / 2
+    const full = measure(700, F, words + (mark ? `\u00A0${mark}` : `\u00A0${AYAH_END}`))
+    left = Math.min(left, c - full.actualBoundingBoxLeft + full.width / 2)
+    right = Math.max(right, c + full.actualBoundingBoxRight + full.width / 2)
   })
   if (!Number.isFinite(top)) return null
   return { top, bottom, left, right }
@@ -110,7 +132,7 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
     <svg
       className="wl-cloud-svg"
       viewBox={`${box.x} ${box.y} ${box.w} ${box.h}`}
-      style={{ left: box.x * cu, top: box.y * cu, width: box.w * cu, height: box.h * cu }}
+      style={{ position: 'absolute', overflow: 'visible', left: box.x * cu, top: box.y * cu, width: box.w * cu, height: box.h * cu }}
       aria-hidden="true"
       focusable="false"
     >
@@ -180,12 +202,12 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
 }
 
 /** The cloud and the reference under it, in the painting's box (`u`: one of 440 in px; `fonts`: measured again when
- *  the fonts come). */
-export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit }: { u: number; fonts: number; label: string; labelLang: string; labelRef: Ref<HTMLParagraphElement>; labelFit: number }) {
+ *  the fonts come). `a11y`: the cloud's name for the screen reader, its reference alone (the ayah's text is hidden from
+ *  it: no automated reading of the Quran, CLAUDE.md §11). */
+export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y }: { u: number; fonts: number; label: string; labelLang: string; labelRef: Ref<HTMLParagraphElement>; labelFit: number; a11y: string }) {
   // px per cloud unit
   const cu = (u * CLOUD_UNIT) / 3
   const [lay, setLay] = useState<Layout>(START)
-  const shape = useMemo(() => cloudShape(lay.w, lay.h), [lay.w, lay.h])
   const block = useRef<HTMLDivElement>(null)
   const probe = useRef<HTMLSpanElement>(null)
   // measured again when the phone's text size changes (a 1rem probe), when the app comes back, and when the fonts come
@@ -203,83 +225,86 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit }: { 
   useLayoutEffect(() => {
     const el = block.current
     if (!el || !(cu > 0)) return
-    const ts = textScale()
-    // Measured from the block as it would be drawn at this size: unwrapped first, centred, unmoved.
-    const before = { style: el.getAttribute('style'), cls: el.className }
-    el.style.setProperty('--ts', String(ts))
-    el.style.maxWidth = 'none'
+    // Measured from the block as it would be drawn: at the design size first, centred, unmoved; then at its size.
+    const before = el.getAttribute('style')
     el.style.transform = 'translate(-50%, -50%)'
-    el.classList.remove('wl-ayah-wrap')
-    const widest = Math.max(...Array.from(el.querySelectorAll('.wl-ayah-text')).map((s) => s.getBoundingClientRect().width)) / cu
-    const g0 = cloudGrowth(widest, 0)
-    let wrap: number | null = null
-    if (widest > g0.roomW) {
-      wrap = g0.roomW
-      el.style.maxWidth = `${wrap * cu}px`
-      el.classList.add('wl-ayah-wrap')
+    el.style.fontSize = `${u * AYAH_SIZE}px`
+    const widest = Math.max(...Array.from(el.querySelectorAll('.wl-ayah-text')).map((t) => t.getBoundingClientRect().width)) / cu
+    const ink1 = blockInk(el)
+    let ink = ink1
+    let s = 1
+    if (ink1) {
+      s = ayahScale(textScale(), widest, (ink1.bottom - ink1.top) / cu, SHAPE)
+      if (s !== 1) {
+        el.style.fontSize = `${u * AYAH_SIZE * s}px`
+        ink = blockInk(el)
+      }
     }
-    const ink = blockInk(el, wrap !== null)
     const r = el.getBoundingClientRect()
     const centre = { x: (r.left + r.right) / 2, y: (r.top + r.bottom) / 2 }
-    if (before.style === null) el.removeAttribute('style')
-    else el.setAttribute('style', before.style)
-    el.className = before.cls
+    if (before === null) el.removeAttribute('style')
+    else el.setAttribute('style', before)
     if (!ink) return
-    const g = cloudGrowth(widest, (ink.bottom - ink.top) / cu)
-    const c = cloudShape(g.w, g.h)
-    const cream = creamCentre(c)
-    // A larger cloud grows upward first, its foot where it was (so «سورة الرعد» and the medallion under it stay as they
-    // are), up to 12 px under the pill's foot; only then down (cloud units; painting px for the pill).
-    const up = cloudShape().bottom - c.bottom
-    const rimTop = CLOUD.y * 2857 + (c.top + up - RIM) * CLOUD_UNIT
-    const push = up + Math.max(0, (PILL_FOOT + UNDER_PILL - rimTop) / CLOUD_UNIT)
     // The block's line box is centred on the cloud's centre; its ink then moved onto the cream's centre.
-    const inkX = (ink.left + ink.right) / 2
-    const dx = cream.x * cu - (inkX - centre.x)
+    const cream = creamCentre(SHAPE)
+    const dx = cream.x * cu - ((ink.left + ink.right) / 2 - centre.x)
     const dy = cream.y * cu - ((ink.top + ink.bottom) / 2 - centre.y)
-    const n: Layout = { w: g.w, h: g.h, wrap, ts, dx, dy, push }
-    setLay((o) =>
-      o.w === n.w && o.h === n.h && o.wrap === n.wrap && o.ts === n.ts && Math.abs(o.dx - n.dx) < 0.01 && Math.abs(o.dy - n.dy) < 0.01 && Math.abs(o.push - n.push) < 0.01 ? o : n,
-    )
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [cu, fonts, again])
-  const labelTop = (shape.bottom + LABEL_GAP) * cu
+    setLay((o) => (o.s === s && Math.abs(o.dx - dx) < 0.01 && Math.abs(o.dy - dy) < 0.01 ? o : { s, dx, dy }))
+  }, [u, cu, fonts, again])
+  const labelTop = (SHAPE.bottom + LABEL_GAP) * cu
   return (
-    <div className="wl-cloud" data-testid="welcome-cloud" style={{ transform: lay.push ? `translateY(${lay.push * cu}px)` : undefined }}>
-      <span className="wl-rem" ref={probe} aria-hidden="true" />
-      <CloudSvg c={shape} cu={cu} />
+    <div className="wl-cloud" data-testid="welcome-cloud" style={S_CLOUD} role="img" lang={labelLang} aria-label={a11y}>
+      <span className="wl-rem" ref={probe} aria-hidden="true" style={S_REM} />
+      <CloudSvg c={SHAPE} cu={cu} />
       <div
-        className={`wl-ayah${lay.wrap !== null ? ' wl-ayah-wrap' : ''}`}
+        className="wl-ayah"
         ref={block}
         lang="ar"
         dir="rtl"
         aria-hidden={AYAH_FOR_SCREEN_READER ? undefined : 'true'}
         data-testid="welcome-ayah"
-        style={{
-          ['--ts' as string]: String(lay.ts),
-          maxWidth: lay.wrap !== null ? lay.wrap * cu : undefined,
-          transform: `translate(calc(-50% + ${lay.dx}px), calc(-50% + ${lay.dy}px))`,
-        }}
+        data-scale={lay.s}
+        style={{ ...S_AYAH, fontSize: u * AYAH_SIZE * lay.s, transform: `translate(calc(-50% + ${lay.dx}px), calc(-50% + ${lay.dy}px))` }}
       >
         {LINES.map(({ words, mark }, i) => (
           <div className="wl-ayah-line" key={i}>
             <span className="wl-ayah-text">
-              <span className="wl-bs" />
+              <span className="wl-bs" style={S_BASE} />
               {words}
               {mark ? (
-                <span className="wl-pm">{` ${mark}`}</span>
+                <span className="wl-pm" style={S_MARK}>{`\u00A0${mark}`}</span>
               ) : (
                 <>
-                  {' '}
-                  <span className="wl-end">{AYAH_END}</span>
+                  {'\u00A0'}
+                  <span className="wl-end" style={S_END}>{AYAH_END}</span>
                 </>
               )}
-              <span className="wl-be" />
+              <span className="wl-be" style={S_BASE} />
             </span>
           </div>
         ))}
       </div>
-      <p className="wl-ref wl-ref-cloud" lang={labelLang} ref={labelRef} aria-hidden="true" data-testid="welcome-ref" style={{ top: labelTop, ['--fit' as string]: String(labelFit) }}>
+      <p
+        className="wl-ref wl-ref-cloud"
+        lang={labelLang}
+        ref={labelRef}
+        aria-hidden="true"
+        data-testid="welcome-ref"
+        style={{
+          top: labelTop,
+          left: 0,
+          transform: 'translate(-50%, -50%)',
+          maxWidth: 'none',
+          fontFamily: 'var(--font-text)',
+          fontWeight: 400,
+          fontSize: `calc(var(--u) * 9.667 * ${labelFit})`,
+          lineHeight: 1.5,
+          letterSpacing: 'calc(var(--u) * 0.19)',
+          color: '#ecd9a6',
+          textShadow: '0 1px 2px rgba(0, 0, 0, 0.5)',
+          ['--fit' as string]: String(labelFit),
+        }}
+      >
         {label}
       </p>
     </div>

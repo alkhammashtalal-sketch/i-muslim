@@ -9,10 +9,10 @@ import { describe, expect, it } from 'vitest'
 import { createElement } from '../../web/node_modules/react'
 import { renderToStaticMarkup } from '../../web/node_modules/react-dom/server'
 import { RING_AYAH } from '../../web/src/v2/welcome/ring-ayah'
-import { AYAH_END, CLOUD, CLOUD_UNIT, GROW_W_MAX, ROOM_W, ayahLines, cloudGrowth, cloudInPainting, cloudShape, creamCentre, lineParts } from '../../web/src/v2/welcome/cloud'
+import { AYAH_END, CLOUD, CLOUD_UNIT, PAD_MIN, ROOM_W, ayahLines, ayahScale, cloudInPainting, cloudShape, creamCentre, lineParts } from '../../web/src/v2/welcome/cloud'
 import { AyahCloud } from '../../web/src/v2/welcome/AyahCloud'
 import { AYAH_FOR_SCREEN_READER, DESIGNS, WELCOME_DESIGN } from '../../web/src/v2/welcome/design'
-import { cloudLabel } from '../../web/src/v2/welcome/Welcome'
+import { cloudA11y, cloudLabel } from '../../web/src/v2/welcome/Welcome'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -86,22 +86,30 @@ describe('the cloud, as the reference draws it (ov_P.html)', () => {
     // the tails within the painting's inner frame (x 88 … 1232)
     expect(p.left).toBeGreaterThan(88)
     expect(p.right).toBeLessThan(1232)
-    const css = read('web/src/v2/welcome/welcome.css')
-    expect(css).toMatch(/\.wl-cloud \{\n  position: absolute;\n  left: 49\.97%;\n  top: 26\.104%;/)
+    // its place inline (the first screen's style sheet within its budget)
+    expect(read('web/src/v2/welcome/AyahCloud.tsx')).toContain("const S_CLOUD: CSSProperties = { position: 'absolute', left: '49.97%', top: '26.104%',")
+    expect(read('web/src/v2/welcome/welcome.css')).not.toMatch(/\.wl-(cloud|ayah|pm|end|rem)\b/)
   })
-  it('grows with the text: across to 1.16 at most, then down; never smaller', () => {
+  // The coordinator, 11 December 2026: the cloud grows only into free space, and there is none (the crescent, the sun
+  // and the pill above, the arch on each side, «سورة الرعد» and the medallion below). The ayah follows the phone's text
+  // size as far as the cream holds it (PAD_MIN round its ink), never under the design size.
+  it('never grows; the ayah follows the text size within the cream, never under the design size', () => {
     const base = cloudShape()
-    expect(cloudGrowth(500, 150)).toEqual({ w: CLOUD.w, h: CLOUD.h, roomW: ROOM_W })
-    const g = cloudGrowth(ROOM_W * 1.1, 100)
-    expect(g.w / CLOUD.w).toBeCloseTo(1.1, 6)
-    expect(g.h / CLOUD.h).toBeCloseTo(1.1, 6)
-    const big = cloudGrowth(ROOM_W * 3, 700)
-    expect(big.w / CLOUD.w).toBeCloseTo(GROW_W_MAX, 6)
-    const c = cloudShape(big.w, big.h)
-    expect(c.bottom - c.top - 40).toBeGreaterThanOrEqual(700 - 1e-6)
-    expect(base.bottom - base.top).toBeLessThan(c.bottom - c.top)
-    // the cream's centre moves with the shape, and the text is centred on it
+    const roomH = base.bottom - base.top - 2 * PAD_MIN
+    expect(ayahScale(1, 480, 160)).toBe(1)
+    expect(ayahScale(1.1, 480, 160)).toBeCloseTo(1.1, 6)
+    // height binds: the ink's height grows to the room and no further
+    expect(ayahScale(2, 480, 160)).toBeCloseTo(roomH / 160, 6)
+    // width binds
+    expect(ayahScale(2, ROOM_W / 1.05, 10)).toBeCloseTo(1.05, 6)
+    // never under the design size, whatever the room
+    expect(ayahScale(2, ROOM_W * 2, 1000)).toBe(1)
+    expect(ayahScale(0.8, 480, 160)).toBe(1)
+    // the cream's centre, the text centred on it
     expect(creamCentre(base).y).toBeCloseTo((521.5388 + 773.4237) / 2 - 670, 1)
+    const src = read('web/src/v2/welcome/AyahCloud.tsx')
+    expect(src).toContain('<CloudSvg c={SHAPE} cu={cu} />')
+    expect(src).not.toMatch(/translateY|cloudGrowth|wl-ayah-wrap/)
   })
 })
 
@@ -118,7 +126,7 @@ describe('the ayah in the cloud: ring-ayah.ts, letter for letter', () => {
     expect(AYAH_END).toBe('۝١٧')
   })
   it('the cloud as drawn holds the ayah letter for letter: the pause marks after a no-break space, then the end ۝١٧', () => {
-    const html = renderToStaticMarkup(createElement(AyahCloud, { u: 1, fonts: 0, label: 'سورة الرعد', labelLang: 'ar', labelRef: null, labelFit: 1 }))
+    const html = renderToStaticMarkup(createElement(AyahCloud, { u: 1, fonts: 0, label: 'سورة الرعد', labelLang: 'ar', labelRef: null, labelFit: 1, a11y: 'سورة الرعد: ١٧' }))
     const ayah = html.slice(html.indexOf('data-testid="welcome-ayah"'), html.indexOf('<p class="wl-ref'))
     const text = ayah
       .slice(ayah.indexOf('>') + 1)
@@ -136,25 +144,36 @@ describe('the ayah in the cloud: ring-ayah.ts, letter for letter', () => {
     // ring-ayah.txt's own sha256 (relay/w1/0072-review-queue/welcome-lamp/ring-ayah.txt, as welcome-0048.test.ts)
     expect(createHash('sha256').update(shown, 'utf8').digest('hex')).toBe('5f3d2576c0e166ef53bfd81b57443e51fa01cddca89cde84bd96bf3d79dae167')
     // lowered pause marks and the end in their gold
-    expect(ayah).toContain('<span class="wl-pm"> ۖ</span>')
-    expect(ayah).toContain('<span class="wl-pm"> ۚ</span>')
-    expect(ayah).toContain(`<span class="wl-end">${AYAH_END}</span>`)
-    const css = read('web/src/v2/welcome/welcome.css')
-    expect(css).toMatch(/\.wl-pm \{\n  position: relative;\n  top: 0\.8em;\n  font-size: 0\.9em;\n  color: #8a6a2a;\n\}/)
-    expect(css).toMatch(/\.wl-end \{\n  color: #9a7428;\n  font-weight: 400;\n\}/)
-    expect(css).toMatch(/font-size: calc\(var\(--u\) \* 14\.2 \* var\(--ts, 1\)\);\n  line-height: 1\.5;\n  color: #1b3563;/)
+    expect(ayah).toMatch(/<span class="wl-pm"[^>]*> ۖ<\/span>/)
+    expect(ayah).toMatch(/<span class="wl-pm"[^>]*> ۚ<\/span>/)
+    expect(ayah).toMatch(new RegExp(`<span class="wl-end"[^>]*>${AYAH_END}</span>`))
+    expect(ayah).toContain('<span class="wl-pm" style="position:relative;top:0.8em;font-size:0.9em;color:#8a6a2a">')
+    expect(ayah).toContain('<span class="wl-end" style="color:#9a7428;font-weight:400">')
+    // Amiri 700, 14.2 of 440 at the design size, lines 1.5 apart, lapis
+    expect(ayah).toMatch(/font-family:var\(--font-text\);font-weight:700;line-height:1\.5;color:#1b3563;[^"]*font-size:14\.2\d*px/)
   })
   // CLAUDE.md §11 («ممنوع أي تلاوة آلية لنص القرآن أبدًا»): VoiceOver hears the reference, never the ayah's words, as
   // for the ring (add257 §2.4, decision 379), until Talal decides.
   it('hidden from the screen reader (CLAUDE.md §11); the reference read instead', () => {
     expect(AYAH_FOR_SCREEN_READER).toBe(false)
-    const html = renderToStaticMarkup(createElement(AyahCloud, { u: 1, fonts: 0, label: 'x', labelLang: 'ar', labelRef: null, labelFit: 1 }))
+    const html = renderToStaticMarkup(createElement(AyahCloud, { u: 1, fonts: 0, label: 'x', labelLang: 'ar', labelRef: null, labelFit: 1, a11y: 'سورة الرعد: ١٧' }))
     expect(html).toMatch(/<div class="wl-ayah" lang="ar" dir="rtl" aria-hidden="true" data-testid="welcome-ayah"/)
+    // the cloud is named by its reference alone (an image, its parts hidden)
+    expect(html).toMatch(/^<div class="wl-cloud" data-testid="welcome-cloud" style="[^"]*" role="img" lang="ar" aria-label="سورة الرعد: ١٧">/)
     expect(html).toMatch(/<svg class="wl-cloud-svg"[^>]* aria-hidden="true"/)
     expect(html).toMatch(/<p class="wl-ref wl-ref-cloud" lang="ar" aria-hidden="true" data-testid="welcome-ref"/)
   })
   it('the label: «سورة الرعد» in Arabic, the reference in the ayah panel\'s words elsewhere', () => {
     expect(cloudLabel('ar', { ayahSheetTitle: '{name}: {a}' })).toBe('سورة الرعد')
     expect(cloudLabel('en', { ayahSheetTitle: 'Surah {s}, ayah {a}' })).toBe('Surah 13, ayah 17')
+  })
+  it('the cloud\'s name for the screen reader: the ayah panel\'s own title, in every language (no new string)', () => {
+    expect(cloudA11y('ar', { ayahSheetTitle: '{name}: {a}' })).toBe('سورة الرعد: ١٧')
+    expect(cloudA11y('en', { ayahSheetTitle: 'Surah {s}, ayah {a}' })).toBe('Surah 13, ayah 17')
+    const dir = path.join(ROOT, 'web/src/i18n')
+    for (const f of fs.readdirSync(dir).filter((x) => /^[a-z]{2,3}\.ts$/.test(x))) {
+      const m = fs.readFileSync(path.join(dir, f), 'utf8').match(/ayahSheetTitle: "([^"]+)"/)
+      if (m) expect(m[1], f).toMatch(/\{a\}/)
+    }
   })
 })

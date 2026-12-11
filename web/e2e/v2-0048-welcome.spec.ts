@@ -626,35 +626,47 @@ test.describe("a later launch, its first frame (0061)", () => {
 test("the ayah's reference for the screen reader after «مسلم», never its words (add257 §2.4, CLAUDE.md §11)", async ({ page }) => {
   await page.goto("/?lang=ar");
   await page.locator(".wl-drawn").waitFor();
-  const sr = page.getByTestId("welcome-ayah-ref");
+  const prem = await premium(page);
+  // B5: a hidden line after «مسلم»; the premium welcome: its cloud, an image named by the reference alone (the ayah
+  // panel's title, cloudA11y), once
+  const sr = prem ? page.getByTestId("welcome-cloud") : page.getByTestId("welcome-ayah-ref");
+  const said = async () => (prem ? await sr.getAttribute("aria-label") : await sr.textContent());
+  const AR = prem ? "سورة الرعد: ١٧" : "الرعد ١٧";
   await expect(sr).toHaveAttribute("lang", "ar");
-  expect(await sr.textContent()).toBe("الرعد ١٧");
+  expect(await said()).toBe(AR);
+  if (prem) {
+    await expect(sr).toHaveAttribute("role", "img");
+    await expect(page.getByTestId("welcome-ayah-ref")).toHaveCount(0);
+  }
   // no word of the ayah anywhere a screen reader reads on the page: the accessibility tree (the premium welcome draws
   // the ayah live in its cloud, hidden from it: aria-hidden); in B5 not even in the page's text
   const tree = await page.getByTestId("welcome").ariaSnapshot();
   for (const word of RING_AYAH.text.split(" ").filter((w) => w.length > 3)) expect(tree.includes(word), word).toBe(false);
-  expect(tree).toContain("الرعد ١٧");
-  if (!(await premium(page))) {
+  expect(tree).toContain(AR);
+  expect(tree.split(prem ? "١٧" : "الرعد ١٧").length - 1, "read once").toBe(1);
+  if (!prem) {
     const read = await page.getByTestId("welcome").evaluate((el) => (el as HTMLElement).innerText + (el.textContent ?? ""));
     for (const word of RING_AYAH.text.split(" ").filter((w) => w.length > 3)) expect(read.includes(word), word).toBe(false);
   } else await expect(page.getByTestId("welcome-ayah")).toHaveAttribute("aria-hidden", "true");
-  // read after «مسلم»: the next in the page's order, and not seen
-  const order = await page.evaluate(() => {
+  // read after «مسلم»: the next in the page's order
+  const order = await page.evaluate((sel) => {
     const n = document.querySelector(".wl-name")!;
-    const p = document.querySelector("[data-testid=welcome-ayah-ref]")!;
+    const p = document.querySelector(sel)!;
     return !!(n.compareDocumentPosition(p) & Node.DOCUMENT_POSITION_FOLLOWING);
-  });
+  }, prem ? "[data-testid=welcome-cloud]" : "[data-testid=welcome-ayah-ref]");
   expect(order).toBe(true);
-  const box = (await sr.boundingBox())!;
-  expect(box.width * box.height).toBeLessThanOrEqual(1);
+  if (!prem) {
+    const box = (await sr.boundingBox())!;
+    expect(box.width * box.height).toBeLessThanOrEqual(1);
+  }
   await expect(page.locator(".wl-paint")).toHaveAttribute("aria-hidden", "true");
   await expect(page.locator(".wl-ref")).toHaveAttribute("aria-hidden", "true");
   // in English: the reference in the panel's words
   await page.goto("/?lang=en");
   await page.locator(".wl-drawn").waitFor();
   await expect(page.locator(".wl-ref")).toHaveText("Surah 13, ayah 17");
-  await expect(page.getByTestId("welcome-ayah-ref")).toHaveText("Surah 13, ayah 17");
-  await expect(page.getByTestId("welcome-ayah-ref")).toHaveAttribute("lang", "en");
+  expect(await said()).toBe("Surah 13, ayah 17");
+  await expect(sr).toHaveAttribute("lang", "en");
   // no island rim in a browser
   await expect(page.getByTestId("welcome-island")).toHaveCount(0);
 });
