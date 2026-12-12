@@ -6,9 +6,9 @@ import { useCallback, useEffect, useState } from 'react'
 import type { InkAxes } from './ink-centre'
 
 /** `frames`: the frames to centre, when not the settings' and the goals' (NUDGE_FRAMES); a constant, so the watch stays.
- *  `painted`: the words' ink read from their paint (ink-centre.ts paintedInk: an Arabic mark where it is drawn), for a
- *  screen whose words carry marks the canvas measure misses («لاحقًا»'s tanween on the update screen). */
-export function useInk(up = false, frames?: Record<string, InkAxes>, painted = false): (el: HTMLElement | null) => void {
+ *  Every screen's words are measured as painted (ink-centre.ts paintedInk: an Arabic mark where it is drawn, as the
+ *  tanween of «لاحقًا» that WebKit's measureText leaves out; QUEUE A3). */
+export function useInk(up = false, frames?: Record<string, InkAxes>): (el: HTMLElement | null) => void {
   const [root, setRoot] = useState<HTMLElement | null>(null)
   useEffect(() => {
     if (!root) return
@@ -16,7 +16,7 @@ export function useInk(up = false, frames?: Record<string, InkAxes>, painted = f
     let alive = true
     import('./ink-nudge').then(
       (m) => {
-        if (alive) off = m.watchNudge(root, frames, painted)
+        if (alive) off = m.watchNudge(root, frames)
       },
       () => undefined,
     )
@@ -24,6 +24,6 @@ export function useInk(up = false, frames?: Record<string, InkAxes>, painted = f
       alive = false
       off?.()
     }
-  }, [root, frames, painted])
+  }, [root, frames])
   return useCallback((el: HTMLElement | null) => setRoot(up ? (el?.parentElement ?? null) : el), [up])
 }

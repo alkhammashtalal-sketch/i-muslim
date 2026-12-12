@@ -1,7 +1,7 @@
 // The settings' and the goals' framed controls centred by their ink (CLAUDE.md §8 «التوسيط البصري», Talal 3 Dec 09:43;
 // QA gate before 1.3.4 (40), relay/w1/0072-review-queue/r134/qa.md §4): the choices of `.segmented`, the marks of
 // «فحص الأذان», the text buttons, the sound rows, a goal's tick and «أضف تذكيرًا» (add286), «أضف هدفًا», the reminder's time fields. The
-// measure is ink-centre.ts's (the words' own ascent and descent from the canvas, an icon's drawn shapes); what moves is
+// measure is ink-centre.ts's (the words' own ink as painted on a canvas, an icon's drawn shapes); what moves is
 // written on the element itself, so no style sheet is needed and none is added before the first screen:
 //   - the frame's own words (and the boxes beside them): its padding, from the padding its style sheet gives (read with
 //     the move taken off), the sum kept, so the frame keeps its size wherever its content has room (a button's
@@ -15,7 +15,7 @@
 //   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
-import { canvas, inkBox, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+import { canvas, inkBox, svgInk, textInk, union, wordsInk, type Box, type InkAxes } from './ink-centre'
 
 /** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
 export const NUDGE_FRAMES: Record<string, InkAxes> = {
@@ -52,7 +52,8 @@ function timeText(v: string): string {
   }
 }
 
-/** An input's value: its line in the middle of the content box (the browser centres a one-line field's text). */
+/** An input's value: its line in the middle of the content box (the browser centres a one-line field's text), its ink
+ *  as painted (ink-centre.ts wordsInk). */
 function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null {
   const text = el.type === 'time' && el.value ? timeText(el.value) : el.value || el.placeholder
   if (!text) return null
@@ -69,7 +70,8 @@ function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null
   const top = r.top + parseFloat(cs.borderTopWidth) + parseFloat(cs.paddingTop)
   const bottom = r.bottom - parseFloat(cs.borderBottomWidth) - parseFloat(cs.paddingBottom)
   const base = (top + bottom) / 2 - (fa + fd) / 2 + fa
-  return { top: base - m.actualBoundingBoxAscent, bottom: base + m.actualBoundingBoxDescent, left: r.left, right: r.right }
+  const ink = wordsInk(g, m, text, cs.direction === 'rtl' ? 'rtl' : 'ltr')
+  return { top: base - ink.ascent, bottom: base + ink.descent, left: r.left, right: r.right }
 }
 
 /** The underline of a frame's own words (a text button's), drawn in their colour so part of their ink: under each line,
@@ -112,9 +114,8 @@ export function padMove([bt, br, bb, bl]: Pads, y: number, x: number): Pads {
   return [bt + y + sy, br - x + sx, bb - y + sy, bl + x + sx]
 }
 
-/** What one frame needs, measured with nothing of this module on it (`painted`: the words' ink as painted,
- *  ink-centre.ts paintedInk). */
-function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, round: (v: number) => number, painted = false): Plan | null {
+/** What one frame needs, measured with nothing of this module on it. */
+function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, round: (v: number) => number): Plan | null {
   const f = frame.getBoundingClientRect()
   if (f.width < 1 || f.height < 1) return null
   let words: Box | null = null
@@ -128,13 +129,13 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
     if (!ownText && kids.length === 1 && getComputedStyle(kids[0]).display !== 'inline') lone = kids[0]
     for (const n of frame.childNodes) {
       if (n.nodeType === Node.TEXT_NODE) {
-        const t = textInk(n as Text, g, painted)
+        const t = textInk(n as Text, g)
         if (t) words = union(words, t)
       } else if (n instanceof SVGSVGElement) {
         const s = svgInk(n)
         if (s) icons.push([n, s])
       } else if (n instanceof HTMLElement) {
-        const b = inkBox(n, painted)
+        const b = inkBox(n)
         if (b) words = union(words, b)
       }
     }
@@ -166,7 +167,7 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
 
 /** Centres every frame matched in the root by its ink, all at once: what this wrote is taken off, all are measured, and
  *  each is written again (one layout to read, one to draw). */
-export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, painted = false) {
+export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
   const g = canvas()
   if (!g) return
   const list: [HTMLElement, InkAxes][] = []
@@ -181,7 +182,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   }
   const step = 1 / (2 * (window.devicePixelRatio || 1))
   const round = (v: number) => Math.round(v / step) * step
-  const plans = list.map(([el, axes]) => planOf(el, axes, g, round, painted))
+  const plans = list.map(([el, axes]) => planOf(el, axes, g, round))
   for (const p of plans) {
     if (!p) continue
     if (p.pad) {
@@ -197,7 +198,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
 
 /** Keeps the root's frames centred: now, when the fonts come, when its words or choices change, and when its size
  *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. */
-export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, painted = false): () => void {
+export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {
   let raf = 0
   let timer = 0
   let last = -Infinity
@@ -205,7 +206,7 @@ export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = 
   const run = () => {
     raf = 0
     last = performance.now()
-    if (alive && root.isConnected) nudgeAll(root, frames, painted)
+    if (alive && root.isConnected) nudgeAll(root, frames)
   }
   const soon = () => {
     if (!alive || raf || timer) return

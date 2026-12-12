@@ -3,9 +3,10 @@
 // ascent and descent with the half-leading, not the letters: source (أ)'s text puts a waqf mark («ۚ», «ۖ») on a space,
 // and Amiri floats a mark on a space above every letter, past the line box and into the title above it; how far depends
 // on the words, the engine and the phone's Text Size, so no constant in the style sheet holds every verse. The letters'
-// own reach is read instead, as ink-centre.ts reads a frame's: each line's rect in the page, its baseline at the font's
-// ascent within it, its ink from the canvas's actualBoundingBox* of the same words and font, and the line box round the
-// rect by the half-leading. What the ink rises above the first line box, or falls below the last, is given to the text
+// own reach is read instead: each line's rect in the page, its baseline at the font's ascent within it, its ink from the
+// canvas's actualBoundingBox* of the same words and font, and the line box round the rect by the half-leading (the
+// frames ink-centre.ts centres, and the pair lines' gap below, read their ink as painted, ink-centre.ts paintedInk;
+// this room keeps the canvas measure, QUEUE A3). What the ink rises above the first line box, or falls below the last, is given to the text
 // as two custom properties its padding reads (`--ink-room-top`, `--ink-room-bottom`, px; 0 for a text whose ink stays
 // inside), so the design's spacing is kept between the title and the verse's letters. The words are never touched.
 import { canvas, inkBox, linesOf, shown } from './ink-centre'

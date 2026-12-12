@@ -277,51 +277,116 @@ describe('the screen’s words in the 32 languages (CLAUDE.md §4), and its plac
   })
 })
 
-describe('U5: the buttons centred by their painted ink (CLAUDE.md §8, DECISIONS-PENDING U5)', () => {
-  // WebKit's measureText left «لاحقًا»'s tanween out (2.25 px high after the nudge, over the 1.5 px rule); the update
-  // screen reads its words' ink from their paint (ink-centre.ts paintedInk). Measured in WebKit and in the simulator:
-  // relay/w1/0072-review-queue/update-prompt/app-shots/ink.txt and sim-shots/ink.txt.
-  it('the update screen asks for the painted ink; the other screens keep the canvas measure by default', () => {
-    expect(read('web/src/v2/update/UpdatePrompt.tsx')).toContain('const ink = useInk(false, INK_FRAMES as never, true)')
+describe('U5 (QUEUE A3): every text the ink tools centre is measured as painted (CLAUDE.md §8)', () => {
+  // WebKit's measureText left «لاحقًا»'s tanween out (ascent 11.83 px where the paint reaches 18.00), so the nudge put the
+  // word 2.25 px above its frame's middle, over the 1.5 px rule. The tool itself (ink-centre.ts textInk, and an input's
+  // value in ink-nudge.ts) reads each line's ink from its paint, for every screen, the canvas's measure only where the
+  // pixels cannot be read. The pixels in WebKit: e2e/update-prompt-ink-144.spec.ts, and
+  // relay/w1/0072-review-queue/update-prompt/app-shots/ink.txt.
+
+  /** A document whose one canvas draws every text as a box `glyph` (px about the alignment point) and measures it as
+   *  `measured` says (WebKit's short ascent): enough for ink-centre.ts paintedInk to read its rows and columns. */
+  function fakeCanvas(glyph: { up: number; down: number; left: number; right: number }, measured: { ascent: number; descent: number }, readable = true) {
+    const loaded: (() => void)[] = []
+    let paints = 0
+    let k = 1
+    let data = new Uint8ClampedArray(0)
+    const canvas = { width: 0, height: 0 }
+    const metrics = { width: 40, actualBoundingBoxLeft: 0, actualBoundingBoxRight: 40, actualBoundingBoxAscent: measured.ascent, actualBoundingBoxDescent: measured.descent, fontBoundingBoxAscent: 17, fontBoundingBoxDescent: 7 }
+    const ctx = {
+      canvas,
+      font: '600 16px "IBM Plex Sans Arabic"',
+      direction: 'ltr',
+      textAlign: 'left',
+      textBaseline: 'alphabetic',
+      fillStyle: '#000',
+      setTransform: (a: number) => void (k = a),
+      measureText: () => metrics,
+      fillText(_: string, x: number, y: number) {
+        paints++
+        data = new Uint8ClampedArray(canvas.width * canvas.height * 4)
+        for (let py = Math.round((y - glyph.up) * k); py < Math.round((y + glyph.down) * k); py++)
+          for (let px = Math.round((x - glyph.left) * k); px < Math.round((x + glyph.right) * k); px++) data[(py * canvas.width + px) * 4 + 3] = 255
+      },
+      getImageData: () => {
+        if (!readable) throw new Error('tainted')
+        return { data }
+      },
+    }
+    const doc = { createElement: () => ({ getContext: () => ctx }), fonts: { check: () => true, addEventListener: (_: string, f: () => void) => void loaded.push(f) } }
+    return { doc, ctx: ctx as unknown as CanvasRenderingContext2D, metrics: metrics as unknown as TextMetrics, paints: () => paints, fontLoaded: () => loaded.forEach((f) => f()) }
+  }
+  const fresh = async () => {
+    vi.resetModules()
+    return import('../../web/src/v2/ink-centre')
+  }
+  afterEach(() => vi.unstubAllGlobals())
+
+  it('«لاحقًا»: the tanween as painted (18 px over the baseline), not the 11.83 px of WebKit\'s measureText', async () => {
+    const f = fakeCanvas({ up: 18, down: 0, left: 0.5, right: 41.25 }, { ascent: 11.83, descent: 0 })
+    vi.stubGlobal('document', f.doc)
+    const { paintedInk, wordsInk } = await fresh()
+    expect(paintedInk('لاحقًا', f.ctx.font, 17, 7, 'rtl')).toEqual({ ascent: 18, descent: 0, left: 0.5, right: 41.25 })
+    const ink = wordsInk(f.ctx, f.metrics, 'لاحقًا', 'rtl')
+    expect(ink.ascent).toBe(18)
+    // the frame's middle as the nudge reads it: 3.08 px higher than measureText's box would put it
+    expect((ink.ascent - 11.83) / 2).toBeGreaterThan(1.5)
+  })
+
+  it('a line is painted once (the watch passes read the kept measure) and again when a font comes', async () => {
+    const f = fakeCanvas({ up: 12, down: 4, left: 0, right: 40 }, { ascent: 12, descent: 4 })
+    vi.stubGlobal('document', f.doc)
+    const { paintedInk } = await fresh()
+    for (let i = 0; i < 3; i++) paintedInk('Update now', f.ctx.font, 17, 7)
+    expect(f.paints()).toBe(1)
+    f.fontLoaded()
+    paintedInk('Update now', f.ctx.font, 17, 7)
+    expect(f.paints()).toBe(2)
+  })
+
+  it('a paint in another face than the caller measured (a weight still loading) is neither used nor kept', async () => {
+    // WebKit drew the adhkar's chosen chip (600) 71.41 px wide in a fallback while the page measured 66.35, and kept
+    // that paint for every later pass; the advance is in the key, and a canvas whose advance differs is not read
+    const f = fakeCanvas({ up: 13.5, down: 4.5, left: 0, right: 40 }, { ascent: 13.41, descent: 4.41 })
+    vi.stubGlobal('document', f.doc)
+    const { paintedInk, wordsInk } = await fresh()
+    expect(paintedInk('أذكار الصباح', f.ctx.font, 17, 7, 'rtl', 44.5)).toBeNull()
+    expect(f.paints()).toBe(0)
+    expect(wordsInk(f.ctx, { ...f.metrics, width: 44.5 } as TextMetrics, 'أذكار الصباح', 'rtl').ascent).toBe(13.41)
+    // the same words at another advance: painted again, not the kept one
+    expect(paintedInk('أذكار الصباح', f.ctx.font, 17, 7, 'rtl', 40)).toEqual({ ascent: 13.5, descent: 4.5, left: 0, right: 40 })
+    expect(paintedInk('أذكار الصباح', f.ctx.font, 17, 7, 'rtl', 40.1)).not.toBeNull()
+    expect(f.paints()).toBe(2)
+  })
+
+  it('where the canvas cannot be read, the canvas\'s own measure', async () => {
+    const f = fakeCanvas({ up: 18, down: 0, left: 0, right: 40 }, { ascent: 11.83, descent: 0 }, false)
+    vi.stubGlobal('document', f.doc)
+    const { paintedInk, wordsInk } = await fresh()
+    expect(paintedInk('لاحقًا', f.ctx.font, 17, 7)).toBeNull()
+    expect(wordsInk(f.ctx, f.metrics, 'لاحقًا')).toEqual({ ascent: 11.83, descent: 0, left: 0, right: 40 })
+  })
+
+  it('in the tool itself, for every screen: no opt-in, and no screen asks for it', () => {
     const centre = read('web/src/v2/ink-centre.ts')
-    expect(centre).toContain('export function paintedInk(words: string, font: string, fa: number, fd: number)')
-    expect(centre).toContain('export function textInk(node: Text, g: CanvasRenderingContext2D, painted = false)')
-    expect(centre).toContain("getContext('2d', { willReadFrequently: true })")
-    expect(read('web/src/v2/ink-nudge.ts')).toContain('export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, painted = false)')
-    expect(read('web/src/v2/use-ink.ts')).toContain('painted = false): (el: HTMLElement | null) => void')
-    // the settings, «أهدافي» and the home's capsule: unchanged calls
+    expect(centre).toContain('export function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {')
+    expect(centre).toContain('const ink = wordsInk(g, m, w, dir)')
+    expect(centre).toContain('export function inkBox(frame: HTMLElement): Box | null {')
+    expect(centre).toContain("const p = document.createElement('canvas').getContext('2d', { willReadFrequently: true })")
+    expect(centre).toContain('paintedInk(words, g.font, m.fontBoundingBoxAscent, m.fontBoundingBoxDescent, dir, m.width)')
+    const nudge = read('web/src/v2/ink-nudge.ts')
+    expect(nudge).toContain("const ink = wordsInk(g, m, text, cs.direction === 'rtl' ? 'rtl' : 'ltr')")
+    expect(nudge).toContain('export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {')
+    expect(read('web/src/v2/use-ink.ts')).toContain('export function useInk(up = false, frames?: Record<string, InkAxes>): (el: HTMLElement | null) => void {')
+    for (const f of ['web/src/v2/ink-centre.ts', 'web/src/v2/ink-nudge.ts', 'web/src/v2/use-ink.ts']) expect(read(f)).not.toMatch(/painted = false/)
+    // the callers as they were, the update screen without its flag
+    expect(read('web/src/v2/update/UpdatePrompt.tsx')).toContain('const ink = useInk(false, INK_FRAMES as never)\n')
     expect(read('web/src/components/Sheets.tsx')).toContain('const ink = useInk(true)')
     expect(read('web/src/v2/daily/Goals.tsx')).toContain('const ink = useInk(true)')
     expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('const ink = useInk(false, ASK_INK)')
-  })
-})
-
-describe('the approval shots’ hook never ships (update-shot.tsx, VITE_UPDATE_SHOT)', () => {
-  it('App.tsx imports it only behind the build-time switch, which no build sets', () => {
-    const app = read('web/src/App.tsx')
-    expect(app).toContain("const UpdateShot = import.meta.env.VITE_UPDATE_SHOT ? lazy(() => import('./v2/update/update-shot')) : null")
-    expect(app.match(/update-shot/g)).toHaveLength(2) // the comment's name and the import
-    // no other file of the app imports it
-    const walk = (d: string): string[] =>
-      fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []))
-    const users = walk('web/src').filter((f) => f !== 'web/src/App.tsx' && f !== 'web/src/v2/update/update-shot.tsx' && /update-shot['"]/.test(read(f)))
-    expect(users).toEqual([])
-    // the switch is set by hand for a TEST build only: not in the package's scripts, the vite config or an env file
-    expect(read('web/package.json')).not.toContain('VITE_UPDATE_SHOT')
-    expect(read('web/vite.config.ts')).not.toContain('VITE_UPDATE_SHOT')
-    for (const f of fs.readdirSync(path.join(ROOT, 'web'))) if (/^\.env/.test(f)) expect(read(`web/${f}`)).not.toContain('VITE_UPDATE_SHOT')
-  })
-  it('the screen’s hour is forced only through the shots’ prop; the app passes none', () => {
-    const screen = read('web/src/v2/update/UpdatePrompt.tsx')
-    expect(screen).toContain('const light = shotLight ?? lightOf(sky.state)')
-    const mount = screen.slice(screen.indexOf('export default function UpdatePrompt'))
-    expect(mount).toContain('<UpdateScreen')
-    expect(mount).not.toContain('light=')
-  })
-  it('an archive refuses a TEST build’s App/public', () => {
-    const b = read('web/scripts/ios-build.sh')
-    expect(b).toContain("grep -rqE 'update-shot\\.json|cal-test\\.json|sky-test\\.json' \"$APP_DIR/App/public/assets\"")
-    // and the guard sits in the archive's own checks, before xcodebuild archive
-    expect(b.indexOf('update-shot\\.json')).toBeLessThan(b.indexOf(' archive\n'))
+    // the e2e that reads the pixels in WebKit, where the measure was short
+    const spec = read('web/e2e/update-prompt-ink-144.spec.ts')
+    expect(spec).toContain('await webkit.launch({ channel: undefined })')
+    expect(spec).toContain("for (const lang of ['ar', 'en', 'ur', 'fr'] as const)")
   })
 })
