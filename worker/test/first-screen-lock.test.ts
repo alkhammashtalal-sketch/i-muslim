@@ -25,6 +25,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add257?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; kept: string }
   add255?: { approval: string; approvedBy: string; relay: string; date: string; words: { date: string; words: string }[]; from: string; files: Record<string, string>; kept: string; crescent?: { note: string; date: string; order: string; from: string; previous: Record<string, string>; changed: string } }
   add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
+  'welcome-premium-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; recommendation: string; steps: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; where: string; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -35,6 +36,9 @@ const AFTER_MERGE32 = new Set(Object.keys(LOCK.add254?.files ?? {}))
 /** The «السماء في المحراب» references as add255 left them (add265 took them again, its `previous`): the earlier entries'
  *  checks are on these. */
 const BEFORE_265: Record<string, string> = { ...LOCK.files, ...(LOCK.add265?.previous ?? {}) }
+/** The welcome references as add257 left them (the premium welcome took them again, its `previous`): add257's and
+ *  add265's checks are on these, so add257 stays as Talal approved it on 27 November. */
+const BEFORE_PREMIUM: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-premium-140']?.previous ?? {}) }
 
 describe('the first screens are locked to their approved references', () => {
   it('the record names its approval and the build the references come from', () => {
@@ -164,12 +168,13 @@ describe('the first screens are locked to their approved references', () => {
     expect(a.approvedBy).toBe('w1-coordinator')
     expect(a.date).toBe('2026-11-27T17:12+03:00')
     expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])
-    for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    for (const [f, hash] of Object.entries(a.files)) expect(BEFORE_PREMIUM[f], f).toBe(hash)
     expect(a.previous).toEqual({
       'welcome-16promax-mobile-darwin.png': '511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37',
       'welcome-se-mobile-darwin.png': '5ec61f3d8c5d4f9314f1917e31413ab83887491661a3d92e04bc7f2ae7d68e86',
     })
-    expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', a.launch.file))).digest('hex')).toBe(a.launch.sha256)
+    // its launch image was taken again by the premium welcome (01190ba62): add257's fingerprint is that entry's previous
+    expect(a.launch.sha256).toBe(LOCK['welcome-premium-140']!.launch.previous)
     // nothing else changed
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
@@ -195,7 +200,7 @@ describe('the first screens are locked to their approved references', () => {
     // nothing else changed
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
-    for (const f of ['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add257!.files[f])
+    for (const f of ['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png']) expect(BEFORE_PREMIUM[f], f).toBe(LOCK.add257!.files[f])
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
     for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
   })
@@ -204,5 +209,29 @@ describe('the first screens are locked to their approved references', () => {
     expect(files).toEqual(Object.keys(LOCK.files).sort())
     for (const kind of ['welcome', 'language', 'today', 'today-cards']) for (const size of ['16promax', 'se']) expect(files.some((f) => f.startsWith(`${kind}-${size}-`)), `${kind} ${size}`).toBe(true)
     for (const f of files) expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(LOCK.files[f])
+  })
+  // QUEUE B1 (Talal, 12 December 18:00 «موافق على كل توصياتك»; the coordinator's recommendation «نوافق على الشكل، والدمج
+  // يصير فقط إذا نجحت الفحوص الناقصة», relay/w1/topics/welcome-approval.md): the premium welcome. Only the two welcome
+  // references and the launch fingerprint are taken again (report-3.md category 1), add257's kept as `previous`.
+  it('the premium welcome (QUEUE B1): only the two welcome references and the launch fingerprint, under Talal’s word, the old ones kept', () => {
+    const a = LOCK['welcome-premium-140']!
+    expect(a.approvedBy).toBe('w1-coordinator')
+    expect(a.date).toBe('2026-12-12T18:00+03:00')
+    expect(a.words).toMatch(/^موافق على كل توصياتك/)
+    expect(a.relay).toContain('relay/w1/topics/welcome-approval.md')
+    expect(a.from).toMatch(/^[0-9a-f]{7,}$/)
+    expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    expect(a.previous).toEqual(LOCK.add257!.files)
+    for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
+    expect(a.launch.file).toBe(LOCK.add257!.launch.file)
+    expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', a.launch.file))).digest('hex')).toBe(a.launch.sha256)
+    expect(a.launch.previous).toBe(LOCK.add257!.launch.sha256)
+    // nothing else changed
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+    for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
+    for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add265!.files[f])
   })
 })

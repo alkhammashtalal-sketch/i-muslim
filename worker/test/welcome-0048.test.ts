@@ -97,10 +97,12 @@ describe('the welcome page of add257', () => {
     expect(r.sura_name).toBe(RING_AYAH.suraName)
   })
   // §2.4: the screen reader hears the reference, never the ayah's words (CLAUDE.md §11, pending Talal's answer to
-  // decision 379); the ayah's text stays in ring-ayah.ts, checked above, and is not in the page.
+  // decision 379). Since the premium welcome the ayah is drawn live in the cloud (AyahCloud.tsx, hidden from the screen
+  // reader: welcome-premium-140.test.ts); Welcome.tsx names its text only to load its font.
   it('the screen reader\'s paragraph holds the reference only', () => {
     const wl = fs.readFileSync(path.join(ROOT, 'web/src/v2/welcome/Welcome.tsx'), 'utf8')
-    expect(wl).not.toContain('RING_AYAH.text')
+    expect(wl.match(/RING_AYAH\.text/g)).toEqual(['RING_AYAH.text'])
+    expect(wl).toContain('PREMIUM && font(`700 20px ${TEXT_FONT}`, RING_AYAH.text)')
     expect(wl).toMatch(/<p className="wl-sr" lang=\{lang\} data-testid="welcome-ayah-ref">\s*\{ref\}\s*<\/p>/)
     expect(wl).toContain('decision 379')
   })

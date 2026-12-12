@@ -1,0 +1,261 @@
+import { expect, test, type Page } from "@playwright/test";
+import { RING_AYAH } from "../src/v2/welcome/ring-ayah";
+import { AYAH_END, CLOUD, CLOUD_UNIT, RIM, cloudBox, cloudShape } from "../src/v2/welcome/cloud";
+
+// The premium welcome (relay/w1/topics/welcome-premium.md; Talal 11 December 17:01, approved 17:49): the gilded cloud
+// with the ayah drawn live over the garden painting. On a preview (never the live link), as v2-0048-welcome.spec.ts:
+//   cd web && BASE_URL=… npx playwright test e2e/welcome-premium-140.spec.ts --project=mobile
+// What it holds: the ayah in the cloud is ring-ayah.ts letter for letter with the spec's colours and sizes; its ink is
+// centred on the cream within 1.5 px (Talal's rule, CLAUDE.md §8, read from the pixels: the text alone against the
+// cloud alone, as premium.py measured it); the cloud never touches the moon, the sun or the language pill, and
+// «سورة الرعد» never the medallion; the ayah follows the phone's text size and is never cut.
+test.skip(
+  !process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ""),
+  "previews only, never the live link",
+);
+// The screenshots are read back in the page from data: URLs (the app's CSP refuses them); at 3×, as on an iPhone.
+test.use({
+  serviceWorkers: "block",
+  storageState: { cookies: [], origins: [] },
+  bypassCSP: true,
+  deviceScaleFactor: 3,
+});
+
+const SIZES = [
+  [440, 956],
+  [393, 852],
+  [375, 667],
+] as const;
+type Box = [number, number, number, number];
+
+async function open(page: Page, lang: string, w: number, h: number, scale = 1) {
+  await page.setViewportSize({ width: w, height: h });
+  await page.goto(`/?lang=${lang}`);
+  await page.locator(".wl-drawn").waitFor();
+  test.skip(
+    !(await page.locator(".wl").evaluate((el) => el.classList.contains("wl-premium"))),
+    "the B5 welcome (VITE_WELCOME_DESIGN=b5)",
+  );
+  if (scale !== 1)
+    await page.evaluate((s) => (document.documentElement.style.fontSize = `${s * 100}%`), scale);
+  await page.evaluate(() => document.fonts.ready);
+  await page.waitForTimeout(400);
+}
+
+/** One layer alone (`show`: a selector made visible over nothing), its pixels' box in CSS px: `ink` for any drawn
+ *  pixel (alpha > 40, as premium.py), `cream` for the cloud's cream fill (no gold, no tail) inside `within` px of x. */
+async function layer(page: Page, show: string, kind: "ink" | "cream", within?: [number, number]): Promise<Box> {
+  const tag = await page.addStyleTag({
+    content: `html, body, body * { background: transparent !important } body * { visibility: hidden !important }
+      ${show}, ${show} * { visibility: visible !important }`,
+  });
+  await page.waitForTimeout(120);
+  const png = await page.screenshot({ omitBackground: true });
+  await tag.evaluate((n) => n.remove());
+  const k = 3;
+  const b = await page.evaluate(
+    async ([b64, kind, within]) => {
+      const bmp = await createImageBitmap(await (await fetch(`data:image/png;base64,${b64}`)).blob());
+      const c = document.createElement("canvas");
+      c.width = bmp.width;
+      c.height = bmp.height;
+      const g = c.getContext("2d")!;
+      g.drawImage(bmp, 0, 0);
+      const d = g.getImageData(0, 0, c.width, c.height).data;
+      let x0 = Infinity, y0 = Infinity, x1 = -1, y1 = -1;
+      const lo = within ? within[0] * 3 : 0, hi = within ? within[1] * 3 : c.width;
+      for (let y = 0; y < c.height; y++)
+        for (let x = Math.max(0, Math.floor(lo)); x < Math.min(c.width, Math.ceil(hi)); x++) {
+          const i = (y * c.width + x) * 4;
+          const ok = kind === "ink" ? d[i + 3] > 40 : d[i + 3] > 200 && d[i] > 205 && d[i + 1] > 185 && d[i + 2] > 135 && d[i] - d[i + 2] < 78;
+          if (ok) {
+            x0 = Math.min(x0, x);
+            x1 = Math.max(x1, x + 1);
+            y0 = Math.min(y0, y);
+            y1 = Math.max(y1, y + 1);
+          }
+        }
+      return [x0, y0, x1, y1];
+    },
+    [png.toString("base64"), kind, within ?? null] as const,
+  );
+  return b.map((v) => v / k) as Box;
+}
+const centre = (b: Box) => [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2];
+/** The cloud's cream (its lobes, without the tails) and the ayah's ink, from their own layers. */
+async function creamAndInk(page: Page) {
+  const svg = (await page.locator(".wl-cloud-svg").boundingBox())!;
+  const vb = await page.locator(".wl-cloud-svg").evaluate((el) => el.getAttribute("viewBox")!.split(" ").map(Number));
+  // the lobes reach w/2 + 0.01 h from the centre (cloud.ts); the tails start 2 units outside, the left one light: the cream read within
+  // w/2 - 2 units of the centre, the same on both sides (the viewBox runs 62 units beyond w/2 each side)
+  const cu = svg.width / vb[2];
+  const cx = svg.x - vb[0] * cu;
+  const half = (vb[2] / 2 - 64) * cu;
+  const cream = await layer(page, ".wl-cloud-svg", "cream", [cx - half, cx + half]);
+  const ink = await layer(page, ".wl-ayah", "ink");
+  return { cream, ink, cu };
+}
+
+test("the ayah in the cloud: ring-ayah.ts letter for letter, in the spec's faces and colours", async ({ page }) => {
+  await open(page, "ar", 393, 852);
+  const lines = await page.locator(".wl-ayah-line").allTextContents();
+  expect(lines).toHaveLength(3);
+  const all = lines.join(" ");
+  expect(all.endsWith(` ${AYAH_END}`)).toBe(true);
+  expect(all.slice(0, -(1 + AYAH_END.length)).replace(/ /g, " ")).toBe(RING_AYAH.text);
+  expect((all.match(/ /g) ?? []).length).toBe(3);
+  const st = await page.evaluate(() => {
+    const cs = (s: string) => getComputedStyle(document.querySelector(s)!);
+    const a = cs(".wl-ayah"), pm = cs(".wl-pm"), end = cs(".wl-end"), lab = cs(".wl-ref");
+    const art = document.querySelector(".wl-art")!.getBoundingClientRect();
+    return {
+      u: art.width / 440,
+      ayah: [a.color, a.fontWeight, a.fontFamily, parseFloat(a.fontSize), parseFloat(a.lineHeight) / parseFloat(a.fontSize)],
+      pm: [pm.color, pm.position, parseFloat(pm.top) / parseFloat(pm.fontSize), parseFloat(pm.fontSize) / parseFloat(a.fontSize)],
+      end: [end.color, end.fontWeight],
+      lab: [lab.color, lab.fontWeight, lab.fontFamily, parseFloat(lab.fontSize)],
+    };
+  });
+  expect(st.ayah.slice(0, 2)).toEqual(["rgb(27, 53, 99)", "700"]);
+  expect(st.ayah[2]).toMatch(/Amiri/);
+  expect(Math.abs((st.ayah[3] as number) - 14.2 * st.u)).toBeLessThan(0.05);
+  expect(st.ayah[4]).toBeCloseTo(1.5, 3);
+  expect(st.pm[0]).toBe("rgb(138, 106, 42)");
+  expect(st.pm[1]).toBe("relative");
+  expect(st.pm[2]).toBeCloseTo(0.8, 3);
+  expect(st.pm[3]).toBeCloseTo(0.9, 3);
+  expect(st.end).toEqual(["rgb(154, 116, 40)", "400"]);
+  expect(st.lab.slice(0, 2)).toEqual(["rgb(236, 217, 166)", "400"]);
+  expect(st.lab[2]).toMatch(/Amiri/);
+  expect(Math.abs((st.lab[3] as number) - 9.667 * st.u)).toBeLessThan(0.05);
+  await expect(page.locator(".wl-ref")).toHaveText("سورة الرعد");
+  expect(await page.evaluate(() => document.fonts.check('700 20px "Amiri Arabic"', "فَأَمَّا"))).toBe(true);
+});
+
+const DEFAULT_VB = (() => {
+  const c = cloudShape();
+  const b = cloudBox(c);
+  return `${b.x} ${b.y} ${b.w} ${b.h}`;
+})();
+
+test.describe("by the ink", () => {
+  // welcome-premium-3 §4.4 (CLAUDE.md §8): «ابدأ» and «Start» by their drawn letters on the middle of the marks' row
+  // (each mark by its own ink, the row's middle the mean of the two), within 1.5 px; the word alone, without its shadow.
+  test("«ابدأ» and «Start» by their ink on the middle of the two marks within 1.5 px, three widths", async ({ page }) => {
+    test.setTimeout(240_000);
+    for (const lang of ["ar", "en"])
+      for (const [w, h] of SIZES) {
+        await open(page, lang, w, h);
+        const flat = await page.addStyleTag({ content: ".wl-start { text-shadow: none !important }" });
+        const word = await layer(page, ".wl-start", "ink");
+        await flat.evaluate((n) => n.remove());
+        // the marks are their colour through a mask: their ground kept (the layer clears every other ground)
+        const ground = await page.addStyleTag({ content: ".wl-art .wl-mark { background: #000 !important }" });
+        const i = await layer(page, ".wl-mark-i", "ink");
+        const palm = await layer(page, ".wl-mark-palm", "ink");
+        await ground.evaluate((n) => n.remove());
+        const row = (centre(i)[1] + centre(palm)[1]) / 2;
+        console.log(`${lang} ${w}: the word's ink − the marks' middle ${(centre(word)[1] - row).toFixed(2)} px (the marks apart ${(centre(i)[1] - centre(palm)[1]).toFixed(2)})`);
+        expect(Math.abs(centre(word)[1] - row), `${lang} ${w}: down`).toBeLessThanOrEqual(1.5);
+        // between the marks, apart from both
+        expect(word[0], `${lang} ${w}: after the i`).toBeGreaterThan(i[2]);
+        expect(word[2], `${lang} ${w}: before the palm`).toBeLessThan(palm[0]);
+      }
+  });
+
+  for (const scale of [1, 1.35, 2])
+    test(`the ayah's ink centred on the cream within 1.5 px, Arabic and English, three widths, text at ${scale * 100}%`, async ({ page }) => {
+      test.setTimeout(240_000);
+      for (const lang of ["ar", "en"])
+        for (const [w, h] of SIZES) {
+          await open(page, lang, w, h, scale);
+          const { cream, ink } = await creamAndInk(page);
+          const [cx, cy] = centre(cream), [ix, iy] = centre(ink);
+          expect(Math.abs(ix - cx), `${lang} ${w} ${scale}: across`).toBeLessThanOrEqual(1.5);
+          expect(Math.abs(iy - cy), `${lang} ${w} ${scale}: down`).toBeLessThanOrEqual(1.5);
+          // never cut: the whole ink inside the cream, with room round it
+          expect(ink[0] - cream[0], `${lang} ${w} ${scale}: right of the cream's start`).toBeGreaterThan(2);
+          expect(cream[2] - ink[2], `${lang} ${w} ${scale}: left of its end`).toBeGreaterThan(2);
+          expect(ink[1] - cream[1], `${lang} ${w} ${scale}: under its top`).toBeGreaterThan(2);
+          expect(cream[3] - ink[3], `${lang} ${w} ${scale}: over its foot`).toBeGreaterThan(2);
+          // the size follows the text size as far as the cream holds it, never under the design size, never over the
+          // phone's; at 100% the design size
+          const f = await page.evaluate(() => [parseFloat(getComputedStyle(document.querySelector(".wl-ayah")!).fontSize), document.querySelector(".wl-art")!.getBoundingClientRect().width / 440]);
+          const k = f[0] / (14.2 * f[1]);
+          expect(k, `${lang} ${w} ${scale}: its size`).toBeGreaterThan(1 - 1e-3);
+          expect(k, `${lang} ${w} ${scale}: its size`).toBeLessThan(scale + 1e-3);
+          if (scale === 1) expect(k).toBeLessThan(1 + 1e-3);
+          else expect(k, `${lang} ${w} ${scale}: larger than the design`).toBeGreaterThan(1.05);
+          // one line each, never wrapped
+          expect(await page.locator(".wl-ayah-text").evaluateAll((els) => els.map((e) => e.getClientRects().length))).toEqual([1, 1, 1]);
+          // the cloud never grows: the default cloud, where it is at 100%
+          const vb = await page.locator(".wl-cloud-svg").evaluate((el) => [el.getAttribute("viewBox"), (el.parentElement as HTMLElement).style.transform]);
+          expect(vb, `${lang} ${w} ${scale}: the cloud as designed`).toEqual([DEFAULT_VB, ""]);
+          // the cloud never over the pill
+          const pill = (await page.locator(".wl-lang-pill").boundingBox())!;
+          expect(cream[1], `${lang} ${w} ${scale}: under the pill`).toBeGreaterThan(pill.y + pill.height + 4);
+        }
+    });
+});
+
+test("apart: the cloud from the moon, the sun and the pill; «سورة الرعد» from the medallion (any text size: the cloud never grows)", async ({ page }) => {
+  test.setTimeout(240_000);
+  // The cloud's outline in painting px: its lobes and rect with the gold rim round them (cloud.ts), at its default size.
+  const c = cloudShape();
+  const K = CLOUD_UNIT, X = CLOUD.x * 1320, Y = CLOUD.y * 2857;
+  const dist = (x: number, y: number) => {
+    let d = Infinity;
+    for (const k of c.circles) d = Math.min(d, Math.hypot(x - (X + k.x * K), y - (Y + k.y * K)) - (k.r + RIM) * K);
+    const rx0 = X + (c.rect.x - RIM) * K, rx1 = X + (c.rect.x + c.rect.w + RIM) * K, ry0 = Y + (c.rect.y - RIM) * K, ry1 = Y + (c.rect.y + c.rect.h + RIM) * K;
+    const dx = Math.max(rx0 - x, 0, x - rx1), dy = Math.max(ry0 - y, 0, y - ry1);
+    return Math.min(d, Math.hypot(dx, dy));
+  };
+  await open(page, "ar", 393, 852);
+  // the moon's and the sun's gold, from the painting's own pixels (their boxes measured from painting-premium.png)
+  const gold = await page.evaluate(async () => {
+    const src = document.querySelector(".wl-paint")!.getAttribute("src")!;
+    const bmp = await createImageBitmap(await (await fetch(src)).blob());
+    const cv = document.createElement("canvas");
+    cv.width = bmp.width;
+    cv.height = bmp.height;
+    const g = cv.getContext("2d")!;
+    g.drawImage(bmp, 0, 0);
+    const take = (x0: number, y0: number, x1: number, y1: number) => {
+      const d = g.getImageData(x0, y0, x1 - x0, y1 - y0).data;
+      const out: number[] = [];
+      for (let y = 0; y < y1 - y0; y++)
+        for (let x = 0; x < x1 - x0; x++) {
+          const i = (y * (x1 - x0) + x) * 4;
+          if (d[i] > 120 && d[i] > d[i + 2] + 40) out.push(x0 + x, y0 + y);
+        }
+      return out;
+    };
+    return { moon: take(312, 433, 428, 584), sun: take(830, 391, 1034, 616) };
+  });
+  const near = (pts: number[]) => {
+    let m = Infinity;
+    for (let i = 0; i < pts.length; i += 2) m = Math.min(m, dist(pts[i], pts[i + 1]));
+    return m;
+  };
+  expect(gold.moon.length).toBeGreaterThan(1000);
+  expect(gold.sun.length).toBeGreaterThan(1000);
+  // at least 4 painting px (more than a pixel on any phone) between the gold rim and the moon's or the sun's gold
+  expect(near(gold.moon), "the moon").toBeGreaterThan(4);
+  expect(near(gold.sun), "the sun").toBeGreaterThan(4);
+  for (const lang of ["ar", "en"])
+    for (const [w, h] of SIZES) {
+      await open(page, lang, w, h);
+      const a = (await page.locator(".wl-art").boundingBox())!;
+      const toY = (py: number) => a.y + (py / 2857) * a.height;
+      // the cloud at its default size here (the SVG's viewBox is the default cloud's)
+      const vb = await page.locator(".wl-cloud-svg").evaluate((el) => el.getAttribute("viewBox"));
+      expect(vb!.split(" ").map((v) => Math.round(Number(v)))).toEqual([-447, Math.round(c.top - 30), 894, Math.round(c.bottom + 50 - (c.top - 30))]);
+      const rimTop = toY(Y + (c.top - RIM) * K);
+      const pill = (await page.locator(".wl-lang-pill").boundingBox())!;
+      expect(rimTop - (pill.y + pill.height), `${lang} ${w}: the pill`).toBeGreaterThan(4);
+      // «سورة الرعد» by its ink (its shadow with it): over the medallion's gold (its top at 917 of 2857), under the rim
+      const lab = await layer(page, ".wl-ref", "ink");
+      expect(toY(917) - lab[3], `${lang} ${w}: the medallion`).toBeGreaterThan(1);
+      expect(lab[1] - toY(Y + (c.bottom + RIM) * K), `${lang} ${w}: under the cloud`).toBeGreaterThan(1);
+    }
+});

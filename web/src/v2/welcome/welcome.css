@@ -221,3 +221,14 @@
     transition: none;
   }
 }
+
+/* The premium welcome (relay/w1/topics/welcome-premium.md; ./design.ts): the garden painting, «مسلم» on its smaller,
+ * lower disc (its centre (660.5, 1145.4) of 1320 × 2857, measured; then moved by its ink as before), 43 of 440 (the
+ * medallion 0.86 of B5's). */
+.wl-premium .wl-name {
+  left: 50.038%;
+  top: 40.091%;
+  font-size: calc(var(--u) * 43);
+}
+/* The gilded cloud, the ayah and «سورة الرعد»: their styles are inline in ./AyahCloud.tsx (the first screen's style
+ * sheet within its budget, budget-0072-add160). */

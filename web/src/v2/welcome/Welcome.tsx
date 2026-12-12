@@ -17,6 +17,10 @@
 // Talal's answer to decision 379). On an iPhone with a Dynamic Island or a notch
 // (the top inset 44 or more) the painting runs edge to edge, and on the Dynamic Island phones measured in ./island.ts a
 // gold rim and two leaves round the island. The SE, the iPad, Android and the web as before (add3).
+// The premium welcome (relay/w1/topics/welcome-premium.md; Talal 11 December 17:01 and 17:49 «جميله موافق»): the garden
+// painting (welcome-premium, the medallion smaller and lower, no ring), and the ayah in a gilded cloud under the moon and
+// the sun drawn live (./AyahCloud.tsx), «سورة الرعد» under it; the buttons and the marks as they were. B5 is kept whole,
+// chosen by VITE_WELCOME_DESIGN=b5 (./design.ts).
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useI18n } from '../../i18n'
 import type { Lang } from '../../../../shared/api'
@@ -27,6 +31,9 @@ import { worldLang } from '../../../../shared/world-langs'
 import { WELCOME } from './strings'
 import { RING_AYAH } from './ring-ayah'
 import { islandOf, IslandOrnament } from './island'
+import { DESIGNS, WELCOME_DESIGN } from './design'
+import { AyahCloud } from './AyahCloud'
+import { AYAH_END } from './cloud'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import './welcome.css'
 
@@ -71,8 +78,22 @@ const IcGlobe = () => (
   </svg>
 )
 
-/** The disc's centre in the painting, measured from its pixels (chords of the cream disc, 0049 أ). */
-const DISC = { x: 0.4992, y: 0.3592 }
+/** The design drawn (./design.ts): its painting, and its disc's centre measured from its pixels (0049 أ). */
+const DESIGN = DESIGNS[WELCOME_DESIGN]
+const PREMIUM = WELCOME_DESIGN === 'premium'
+const DISC = DESIGN.disc
+/** The label under the cloud (the spec: «سورة الرعد»), in Arabic; in every other language the reference as before. */
+export function cloudLabel(lang: Lang, t: { ayahSheetTitle: string }): string {
+  return lang === 'ar' ? `سورة ${RING_AYAH.suraName}` : ringRef(lang, t)
+}
+/** The cloud's name for the screen reader: the reference alone, in the ayah panel's own words (quran/AyahSheet.tsx's
+ *  ayahSheetTitle: «سورة الرعد: ١٧», «Surah 13, ayah 17», in every language); never the ayah (CLAUDE.md §11). */
+export function cloudA11y(lang: Lang, t: { ayahSheetTitle: string }): string {
+  const { sura, aya, suraName } = RING_AYAH
+  if (lang === 'ar') return fmt(t.ayahSheetTitle, { name: `سورة ${suraName}`, a: arabicDigits(aya) })
+  const num = numFmt(lang)
+  return fmt(t.ayahSheetTitle, { s: num(sura), a: num(aya) })
+}
 /** The brief welcome of a later launch (0049 ب): its time, then a fade (none with reduced motion). */
 const BRIEF_MS = 1500
 const FADE_MS = 180
@@ -92,6 +113,56 @@ function inkOf(el: HTMLElement) {
   return { cx: (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2, cy: (m.actualBoundingBoxDescent - m.actualBoundingBoxAscent) / 2 }
 }
 
+/** The middle of Talal's two marks, of the painting's height (welcome.css .wl-mark: from 89%, 6.4% high; their own ink
+ *  is centred in that box, measured from the app's shots). */
+const MARKS_MID = 0.89 + 0.064 / 2
+/** Where the drawn ink of a one-line word falls in the page, top to bottom (CLAUDE.md §8: by the letters, not the line
+ *  box). Its baseline from its line's rect (the font's content area, ascent over descent, as ink-centre.ts textInk); its
+ *  letters' rows read from a canvas as drawn, four times finer, so a hamza, a dot or a vowel mark counts as it is seen
+ *  (the canvas's actualBoundingBox* leaves some marks out). */
+function drawnInkY(node: Text): { top: number; bottom: number } | null {
+  const el = node.parentElement
+  const words = node.textContent?.trim()
+  if (!el || !words) return null
+  const range = document.createRange()
+  range.selectNodeContents(node)
+  const r = range.getBoundingClientRect()
+  const g = document.createElement('canvas').getContext('2d', { willReadFrequently: true })
+  if (!g || r.height < 1) return null
+  const cs = getComputedStyle(el)
+  const font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+  g.font = font
+  const m = g.measureText(words)
+  const fa = m.fontBoundingBoxAscent
+  const fd = m.fontBoundingBoxDescent
+  const size = parseFloat(cs.fontSize)
+  if (!(fa > 0) || !(size > 0)) return null
+  const S = 4
+  const c = g.canvas
+  c.width = Math.ceil((m.width + 2 * size) * S)
+  c.height = Math.ceil(4 * size * S)
+  const y0 = 2.5 * size
+  g.setTransform(S, 0, 0, S, 0, 0)
+  g.font = font
+  g.direction = 'ltr'
+  g.textAlign = 'left'
+  g.textBaseline = 'alphabetic'
+  g.fillStyle = '#000'
+  g.fillText(words, size, y0)
+  const d = g.getImageData(0, 0, c.width, c.height).data
+  const row = (y: number) => {
+    for (let x = 0, o = y * c.width * 4 + 3; x < c.width; x++, o += 4) if (d[o] > 40) return true
+    return false
+  }
+  let top = 0
+  while (top < c.height && !row(top)) top++
+  let bottom = c.height
+  while (bottom > top && !row(bottom - 1)) bottom--
+  if (bottom <= top) return null
+  const base = r.top + (r.height * fa) / (fa + fd)
+  return { top: base + top / S - y0, bottom: base + bottom / S - y0 }
+}
+
 export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?: 'first' | 'brief'; onStart: () => void; onLanguage: () => void; onDone?: () => void }) {
   const brief = mode === 'brief'
   const { t, lang, content, world } = useI18n()
@@ -101,6 +172,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const pillLang = world ? (worldLang(world)?.tag ?? world) : content
   const w = WELCOME[lang]
   const ref = ringRef(lang, t)
+  const label = PREMIUM ? cloudLabel(lang, t) : ref
   const start = useRef<HTMLButtonElement>(null)
   const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight))
   // The screen and its top inset, for the edge-to-edge page and the island's rim (add257 §3, §4).
@@ -189,6 +261,9 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       decoded('/brand/logo-palm.png'),
       font(`700 50px ${TEXT_FONT}`, 'مسلم'),
       font(`600 11px 'IBM Plex Sans Arabic'`, ref),
+      // the cloud's ayah, its end and the label under it (premium)
+      PREMIUM && font(`700 20px ${TEXT_FONT}`, RING_AYAH.text),
+      PREMIUM && font(`400 20px ${TEXT_FONT}`, `${AYAH_END} ${label}`),
       !brief && font(`700 26px ${TEXT_FONT}`, w.start),
       !brief && font(`500 15px 'IBM Plex Sans Arabic'`, pillName),
     ]).then(() => f?.ready)
@@ -268,6 +343,25 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     el.style.setProperty('--fit', before)
     setFitStart(need > room ? Math.max(0.6, (room - 2) / need) : 1)
   }, [box.width, lang, fonts])
+  // «ابدأ» by its ink on the marks' row (CLAUDE.md §8; welcome-premium-3 §4.4): its box from 90% (44 at least, to press)
+  // set the word 2–3 pt high on the largest phones and 5–8 pt low on the SE, by the shots. The middle of its drawn letters
+  // is put on the middle of the two marks, measured in the page, in every language and size; the box goes with it.
+  const [startDy, setStartDy] = useState(0)
+  useLayoutEffect(() => {
+    const el = start.current
+    const node = el?.querySelector('span')?.firstChild
+    if (!el || !(node instanceof Text)) return
+    // Measured where the style sheet puts it; React's value put back (it would not set the same value again).
+    const before = el.style.transform
+    el.style.transform = 'translateX(-50%)'
+    const ink = drawnInkY(node)
+    const art = el.parentElement!.getBoundingClientRect()
+    el.style.transform = before
+    if (!ink) return
+    // a half device pixel is as fine as the screen draws
+    const step = 1 / (2 * (window.devicePixelRatio || 1))
+    setStartDy(Math.round((art.top + MARKS_MID * art.height - (ink.top + ink.bottom) / 2) / step) * step)
+  }, [box.width, box.height, lang, fonts, fitStart])
   // The reference under the ring on one line within 60% of the painting's width (add257 §2.3; add255 §5): a long one set
   // smaller to fit, never cut.
   const refEl = useRef<HTMLParagraphElement>(null)
@@ -281,7 +375,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     const need = el.scrollWidth
     el.style.setProperty('--fit', before)
     setFitRef(need > room ? Math.max(0.6, (room - 2) / need) : 1)
-  }, [box.width, lang, fonts])
+  }, [box.width, lang, fonts, label])
   // Light status-bar text over the sky on this page only (add2 §4), with the official plugin; dark again after. On the
   // iPhone the status bar is hidden on this page alone (0072-add3: the clock and the battery sat on the gold ornament),
   // and shown again as the page goes.
@@ -311,7 +405,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const island = isNative() && !isAndroid() ? islandOf(screen.w, screen.h, screen.top) : null
   return (
     <div
-      className={`wl${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
+      className={`wl${PREMIUM ? ' wl-premium' : ''}${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
       role="dialog"
       aria-modal="true"
       aria-label={w.label}
@@ -322,7 +416,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     >
       <div className="wl-safe" ref={safe} aria-hidden="true" />
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
-        <img className="wl-paint" ref={paint} src="/art/welcome-B5.webp" alt="" aria-hidden="true" decoding="sync" draggable={false} />
+        <img className="wl-paint" ref={paint} src={DESIGN.src} alt="" aria-hidden="true" decoding="sync" draggable={false} />
         {!brief && (
         <button
           type="button"
@@ -343,16 +437,23 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         </h1>
         {/* add257 §2.4: after «مسلم» the screen reader hears the reference of the ayah painted round the shamsa, in the
             interface's language, and not the ayah's words: CLAUDE.md §11 («ممنوع أي تلاوة آلية لنص القرآن أبدًا»)
-            governs, the coordinator's decision pending Talal's answer to decision 379 (the order asked for the ayah). */}
-        <p className="wl-sr" lang={lang} data-testid="welcome-ayah-ref">
-          {ref}
-        </p>
-        <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
-          {ref}
-        </p>
+            governs, the coordinator's decision pending Talal's answer to decision 379 (the order asked for the ayah). The
+            premium welcome names its cloud so instead (AyahCloud's role="img" and aria-label, cloudA11y), once. */}
+        {!PREMIUM && (
+          <p className="wl-sr" lang={lang} data-testid="welcome-ayah-ref">
+            {ref}
+          </p>
+        )}
+        {PREMIUM ? (
+          <AyahCloud u={u} fonts={fonts} label={label} labelLang={lang} labelRef={refEl} labelFit={fitRef} a11y={cloudA11y(lang, t)} />
+        ) : (
+          <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
+            {ref}
+          </p>
+        )}
         <span className="wl-mark wl-mark-i" role="img" aria-label={t.logoI} />
         {!brief && (
-          <button type="button" ref={start} className="wl-start" onClick={onStart} data-testid="welcome-start" style={{ ['--fit' as string]: String(fitStart) }}>
+          <button type="button" ref={start} className="wl-start" onClick={onStart} data-testid="welcome-start" style={{ ['--fit' as string]: String(fitStart), transform: `translate(-50%, ${startDy}px)` }}>
             <span>{w.start}</span>
           </button>
         )}

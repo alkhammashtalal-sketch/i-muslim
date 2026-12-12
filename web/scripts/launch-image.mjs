@@ -5,6 +5,9 @@
 // the marks is the painting's (/art/welcome-B5.webp since add-on 0072-add257), or nothing is written.
 // Since add257 the reference under the ring, the pill and «ابدأ» are what is left out (the tagline is gone), and the
 // island's rim (drawn only in the app, on the Dynamic Island phones).
+// The premium welcome (relay/w1/topics/welcome-premium.md): the painting is the page's own (.wl-paint, welcome-premium
+// by default, B5 with VITE_WELCOME_DESIGN=b5), and the gilded cloud with its ayah is drawn from the first frame, so it is
+// in the image too: its box is left out of the check with «مسلم» and the marks.
 //   node web/scripts/launch-image.mjs <https preview>   (WebKit wants https here: wr.sh dev --env next --local-protocol https)
 import fs from 'node:fs'
 import path from 'node:path'
@@ -34,8 +37,8 @@ const outside = await page.evaluate(async (data) => {
     return g.getImageData(0, 0, 1320, 2857).data
   }
   const a = pixels(await load(data))
-  const b = pixels(await load('/art/welcome-B5.webp'))
-  const boxes = [...document.querySelectorAll('.wl-name, .wl-mark')].map((el) => {
+  const b = pixels(await load(document.querySelector('.wl-paint').getAttribute('src')))
+  const boxes = [...document.querySelectorAll('.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah')].map((el) => {
     const r = el.getBoundingClientRect()
     const m = el.matches('.wl-name') ? parseFloat(getComputedStyle(el).fontSize) / 2 : 4
     return [r.left - m, r.top - m, r.right + m, r.bottom + m]
@@ -50,6 +53,6 @@ const outside = await page.evaluate(async (data) => {
   return n
 }, `data:image/png;base64,${png.toString('base64')}`)
 await browser.close()
-if (outside) throw new Error(`launch-image: ${outside} pixels outside «مسلم» and the marks are not the painting's`)
+if (outside) throw new Error(`launch-image: ${outside} pixels outside «مسلم», the cloud and the marks are not the painting's`)
 fs.writeFileSync(OUT, png)
 console.log(`launch-image: ${OUT} (1320 × 2857), the painting's own pixels outside «مسلم» and the marks`)

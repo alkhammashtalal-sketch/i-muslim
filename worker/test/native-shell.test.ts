@@ -641,18 +641,22 @@ describe('building and running the iOS app with no keychain and no window (reply
     // The image is the page itself drawn by WebKit (web/scripts/launch-image.mjs, which checks every pixel outside «مسلم»
     // and the marks is the painting's own), 1320 × 2857 at 3×.
     const png = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png'))
-    expect(createHash('sha256').update(png).digest('hex')).toBe('430caff0082bf58688ead0b4f801e5be6e58b9f8f37a07881f37db60ddde9d5b')
+    expect(createHash('sha256').update(png).digest('hex')).toBe('4499787670f6096477de79e799c795789a82f079a1b07a0ca5dd430a7cd92c9a')
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1320, 2857])
     const set = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/Contents.json')) as { images: { filename: string; scale: string }[] }
     expect(set.images).toEqual([{ filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
     expect(read('scripts/launch-image.mjs')).toContain("'.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }'")
-    expect(read('scripts/launch-image.mjs')).toContain("load('/art/welcome-B5.webp')")
+    // the page's own painting (welcome-premium by default, B5 kept: src/v2/welcome/design.ts), the cloud left out of the check
+    expect(read('scripts/launch-image.mjs')).toContain("load(document.querySelector('.wl-paint').getAttribute('src'))")
+    expect(read('scripts/launch-image.mjs')).toContain("'.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah'")
     const sky = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeSky.colorset/Contents.json')) as { colors: { color: { components: { red: string; green: string; blue: string } } }[] }
     expect(sky.colors.map((c) => [c.color.components.red, c.color.components.green, c.color.components.blue].map((x) => x.slice(2).toLowerCase()).join(''))).toEqual(['182c57'])
     // The page goes under it only once it is the same (Welcome.tsx): the painting an <img> decoded, the marks decoded, the
     // fonts named and loaded; and what changes with the language comes in after (welcome.css).
     const wl = read('src/v2/welcome/Welcome.tsx')
-    expect(wl).toContain('<img className="wl-paint" ref={paint} src="/art/welcome-B5.webp" alt="" aria-hidden="true" decoding="sync"')
+    expect(wl).toContain('<img className="wl-paint" ref={paint} src={DESIGN.src} alt="" aria-hidden="true" decoding="sync"')
+    expect(read('src/v2/welcome/design.ts')).toContain("b5: { src: '/art/welcome-B5.webp'")
+    expect(read('src/v2/welcome/design.ts')).toContain("premium: { src: '/art/welcome-premium.webp'")
     // add257 §1: B4 left the bundle; nothing in the app names it.
     expect(fs.existsSync(path.join(WEB, 'public/art/welcome-B4.webp'))).toBe(false)
     expect(wl).toContain('paint.current?.decode()')
