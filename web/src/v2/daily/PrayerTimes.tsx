@@ -10,7 +10,7 @@
 // (reply 0033 §ب3, web/src/native/notify.ts), planned again when the place or the method changes.
 // «كيف تُحسب المواقيت» under the method's row, and the question after a journey above the times (add-on 0072-add174 §2,
 // TimesExplain.tsx).
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { forbiddenNow, forbiddenWindows } from '../../daily/forbidden'
 import { METHODS, ymdIn, type DayTimes, type Method } from '../../daily/prayer'
@@ -49,6 +49,8 @@ import './prayer-now.css'
 import { NameKhilafBox } from './names/NameKhilaf'
 import type { NameView } from './names/name-day-api'
 import disputed from '../../../../data/disputed-views.json'
+// 1.4.0 «كل شيء يعمل من أول فتح»: the gentle permission card (nothing while DEFAULTS_LIVE is off)
+const JourneyCard = lazy(() => import('../journey/JourneyCard'))
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
@@ -212,6 +214,11 @@ export function PrayerTimes() {
       </div>
 
       <CityPrompt />
+      {isNative() && (
+        <Suspense fallback={null}>
+          <JourneyCard lang={lang} onCity={() => setSheet('place')} />
+        </Suspense>
+      )}
 
       {!place || !state ? (
         <section className="dt-card dt-pad">

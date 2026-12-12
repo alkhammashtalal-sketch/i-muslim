@@ -29,6 +29,7 @@ import { Welcome } from './v2/welcome/Welcome'
 import type { OfflineFound } from './offline-search/client'
 import offlineSearch from './config/offline-search.json'
 import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen'
+import { journeyWanted } from './native/defaults-boot'
 import { followPhoneTextSize } from './text-size'
 import { LangPicker } from './v2/lang/LangPicker'
 import { activateWorld, applyRoot, worldDigitsOn } from './anylang/overlay'
@@ -59,6 +60,8 @@ import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 const About = lazy(whenOnline(() => import('./components/About').then((m) => ({ default: m.About }))))
 const Books = lazy(whenOnline(() => import('./library/Books').then((m) => ({ default: m.Books }))))
 const Quran = lazy(whenOnline(() => import('./quran/Quran').then((m) => ({ default: m.Quran }))))
+// 1.4.0 «كل شيء يعمل من أول فتح» (v2/journey/Journey.tsx): read only when it shows
+const JourneyScreen = lazy(() => import('./v2/journey/Journey'))
 const HadithPage = lazy(whenOnline(() => import('./v2/hadith/HadithPage').then((m) => ({ default: m.HadithPage }))))
 const ToolsView = lazy(whenOnline(() => import('./v2/daily/ToolsView').then((m) => ({ default: m.ToolsView }))))
 const TodayView = lazy(whenOnline(() => import('./v2/daily/TodayView').then((m) => ({ default: m.TodayView }))))
@@ -272,6 +275,9 @@ export default function App() {
   // November 12:31, add-on 0072-add62 §1; v2/welcome/seen.ts); «صفحة الترحيب» in «عن التطبيق» shows it again. A
   // widget's, an alert's or a link's page opens without it.
   const [welcome, setWelcome] = useState(launchWelcome)
+  // 1.4.0 «كل شيء يعمل من أول فتح»: the journey's own screen after «ابدأ» (v2/journey/Journey.tsx), never in place of the
+  // welcome page or the first screen; nothing while DEFAULTS_LIVE is off (native/defaults-boot.ts)
+  const [journey, setJourney] = useState(false)
   useEffect(() => {
     const again = () => setWelcome('first')
     window.addEventListener(WELCOME_EVENT, again)
@@ -615,7 +621,7 @@ export default function App() {
   return (
     <I18nContext.Provider value={i18n}>
       {/* While the welcome is up (a modal over everything), the page behind it takes no focus nor touch (0055 ب). */}
-      <div className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang)}>
+      <div className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang) || journey}>
         <aside className="aside" aria-hidden="true">
           <p className="aside-name wordmark" lang="ar">
             مسلم
@@ -838,9 +844,15 @@ export default function App() {
             markWelcomeSeen()
             setWelcome(null)
             goTo('/')
+            if (journeyWanted()) setJourney(true)
           }}
           onLanguage={openLang}
         />
+      )}
+      {journey && (
+        <Suspense fallback={null}>
+          <JourneyScreen lang={lang} onDone={() => setJourney(false)} />
+        </Suspense>
       )}
       <OnceOpened open={sheet === 'settings'}>
       <SettingsSheet

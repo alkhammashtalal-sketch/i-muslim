@@ -1,0 +1,192 @@
+/* «كل شيء يعمل من أول فتح» (Journey.tsx; the boards in relay/w1/0072-review-queue/defaults140/boards/): its own screen
+ * over the app after the welcome page, in the «سماء» identity with the time's light (TimeLayers.tsx: by day the paper's
+ * warm light, by night the sky with the text in the paper's colour). Nothing moves but the switches' knob (0.15 s). */
+.jr {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  isolation: isolate;
+  overflow-y: auto;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--text);
+  -webkit-overflow-scrolling: touch;
+}
+/* the padding inside, so the time's light (its first child, sticky) spans the whole screen */
+.jr-in {
+  position: relative;
+  padding: calc(env(safe-area-inset-top, 0px) + 10px) 18px calc(env(safe-area-inset-bottom, 0px) + 24px);
+}
+.jr[data-light='night'] {
+  background: #0f1f45 url('/art/sky-lapis.png') center / cover no-repeat;
+  --text: #f3ead6;
+  --muted: #c9cfe0;
+  --gold: #e2c27c;
+  --gold-dark: #e2c27c;
+  --gold-line: #c9a04e;
+  --primary: #e2c27c;
+  --on-primary: #10224d;
+  --azure-fill: #e2c27c;
+  --on-azure-fill: #10224d;
+  --card: rgba(6, 16, 46, 0.5);
+  --border: rgba(226, 194, 124, 0.38);
+}
+.jr-step {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 28px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.jr-dots {
+  display: inline-flex;
+  gap: 6px;
+}
+.jr-dots i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--border, rgba(0, 0, 0, 0.15));
+}
+.jr-dots i.on {
+  background: var(--primary);
+}
+.jr-head {
+  padding: 18px 2px 6px;
+  text-align: center;
+}
+.jr-head h1 {
+  margin: 8px 0 6px;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.jr-lead {
+  margin: 0 auto;
+  max-width: 340px;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.jr-mark {
+  display: inline-flex;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  align-items: center;
+  justify-content: center;
+  background: rgba(226, 194, 124, 0.45);
+  color: var(--gold-dark);
+}
+.jr[data-light='night'] .jr-mark,
+.jr[data-light='night'] .jr-pic {
+  background: rgba(243, 234, 214, 0.14);
+}
+.jr-mark svg {
+  width: 28px;
+  height: 28px;
+}
+.jr-main {
+  max-width: 480px;
+  margin: 0 auto;
+}
+.jr-sect {
+  margin: 20px 6px 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.jr-card {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 4px 16px;
+  border-radius: 22px;
+  background: var(--card);
+  border: 1px solid var(--border, rgba(0, 0, 0, 0.08));
+}
+.jr-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 8px 0;
+}
+.jr-row + .jr-row {
+  border-top: 1px solid var(--border, rgba(0, 0, 0, 0.08));
+}
+.jr-rt {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+.jr-rtt {
+  font-weight: 600;
+}
+.jr-rts {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.jr-ok {
+  width: 26px;
+  height: 26px;
+  flex: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(46, 125, 90, 0.12);
+  color: #2e7d5a;
+}
+.jr[data-light='night'] .jr-ok {
+  background: rgba(243, 234, 214, 0.12);
+  color: #a9dcc3;
+}
+.jr-ok svg {
+  width: 16px;
+  height: 16px;
+}
+.jr-pic {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30, 58, 107, 0.1);
+  color: var(--primary);
+}
+.jr-pic.is-gold {
+  background: rgba(226, 194, 124, 0.45);
+  color: var(--gold-dark);
+}
+.jr-pic svg {
+  width: 20px;
+  height: 20px;
+}
+.jr-acts {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+.jr .btn.jr-ghost {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--primary);
+  font-weight: 600;
+}
+.jr-note {
+  margin: 4px 0 0;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--muted);
+}
