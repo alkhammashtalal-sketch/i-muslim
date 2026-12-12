@@ -89,12 +89,15 @@ export function useNotes(): NotesFile | null {
 
 /** A text of the sources, Arabic in Arabic; outside it, HadeethEnc's row in the reader's language or the line that
  *  there is none yet (with the Arabic, which stays, CLAUDE.md §4), and a link to the explanation in that language. */
-/** HadeethEnc's release as its terms ask, in the reader's words and digits only («الإصدار ١.٧.٠»; review-2: no Latin letter
+/** HadeethEnc's release as its terms ask, in the reader's words and digits only («الإصدار ١٫٧٫٠»; review-2: no Latin letter
  *  in an Arabic line). 3b fix verification: each digit group in the reader's digits by the same function as the
  *  hadith's number beside it (`numFmt`, the `num` of useTools), so «الحديث ٦٥٩٢٨» and its version never mix digits. */
 export const versionText = (version: string, lang: keyof typeof VIRTUE_TEXT) => {
   const num = numFmt(lang)
-  return fill(VIRTUE_TEXT[lang].versionLabel, { v: version.replace(/^v/i, '').replace(/\d+/g, (d) => num(Number(d))) })
+  const v = version.replace(/^v/i, '').replace(/\d+/g, (d) => num(Number(d)))
+  // QUEUE B4: its points as the update screen and the Mushaf's source line write them, the Arabic decimal separator
+  // where the digits are Arabic-Indic or Persian («الإصدار ١٫٧٫٠», «ورژن ۱٫۷٫۰»), a full stop elsewhere.
+  return fill(VIRTUE_TEXT[lang].versionLabel, { v: /[\u0660-\u0669\u06F0-\u06F9]/.test(v) ? v.replace(/\./g, '\u066B') : v })
 }
 
 /** review-2: the time line of a reward: its own (`when`), else none where its words say it (`noWhen`), else the place's. */

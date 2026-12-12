@@ -255,13 +255,16 @@ describe('review-1 (5 Dec): the series, the links, the time line, the boxes\' co
   it('the version line «الإصدار 1.7.0» in the reader\'s digits, by the same function as the hadith\'s number beside it, in every language (3b fix verification)', async () => {
     const { versionText } = await import('../../web/src/v2/daily/adhkar/Virtue')
     const { numFmt } = await import('../../web/src/quran/format')
-    expect(versionText('v1.7.0', 'ar')).toBe('الإصدار ١.٧.٠')
+    expect(versionText('v1.7.0', 'ar')).toBe('الإصدار ١٫٧٫٠')
     expect(versionText('v1.7.0', 'en')).toBe('Version 1.7.0')
-    expect(versionText('v1.7.0', 'ur')).toBe('ورژن ۱.۷.۰')
+    expect(versionText('v1.7.0', 'ur')).toBe('ورژن ۱٫۷٫۰')
     for (const l of Object.keys(VIRTUE_TEXT) as (keyof typeof VIRTUE_TEXT)[]) {
       const num = numFmt(l)
       const v = versionText('v1.7.0', l)
-      expect(v, l).toContain(`${num(1)}.${num(7)}.${num(0)}`)
+      // QUEUE B4: the Arabic decimal separator with Arabic-Indic or Persian digits, as the update screen and the Mushaf
+      const sep = /[\u0660-\u0669\u06F0-\u06F9]/.test(num(1)) ? '\u066B' : '.'
+      expect(v, l).toContain(`${num(1)}${sep}${num(7)}${sep}${num(0)}`)
+      if (sep !== '.') expect(v, l).not.toContain('.')
       expect(v, l).not.toMatch(/v\d/i)
       // no digit of another system beside the hadith's own
       const own = new Set([...num(1234567890)])

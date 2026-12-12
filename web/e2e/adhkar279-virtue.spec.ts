@@ -130,9 +130,11 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     await expect(page.getByTestId('virtue-cond-6274')).toContainText(s.timeName.night)
     // review-2: no Latin letter in an Arabic line (HadeethEnc's version in the reader's words)
     if (lang === 'ar') expect(await page.locator('main').innerText()).not.toMatch(/v\d+\.\d/)
-    // 3b fix verification: the version in the reader's digits, as the hadith's number beside it («الإصدار ١.٧.٠»)
+    // 3b fix verification: the version in the reader's digits, as the hadith's number beside it («الإصدار ١٫٧٫٠»);
+    // QUEUE B4: its points the Arabic decimal separator with Arabic-Indic or Persian digits, as the update screen
     const srcs = (await page.locator('.dhikr-virtue .src').allInnerTexts()).join(' ')
-    expect(srcs).toContain(`${s.versionLabel.replace('{v}', [1, 7, 0].map((n) => n.toLocaleString(lang === 'ar' ? 'ar-u-nu-arab' : lang === 'ur' ? 'ur-u-nu-arabext' : lang)).join('.'))}`)
+    const groups = [1, 7, 0].map((n) => n.toLocaleString(lang === 'ar' ? 'ar-u-nu-arab' : lang === 'ur' ? 'ur-u-nu-arabext' : lang))
+    expect(srcs).toContain(s.versionLabel.replace('{v}', groups.join(/[\u0660-\u0669\u06F0-\u06F9]/.test(groups[0]) ? '\u066B' : '.')))
     if (lang === 'ar') expect(srcs).not.toMatch(/[0-9]/)
     // 3b fix verification: batch 2's 65060 (the Mu'awwidhat before sleep) shows 65448's merit «من حديث آخر», as 5879
     const m = page.getByTestId('virtue-65060')
