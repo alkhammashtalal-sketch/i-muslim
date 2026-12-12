@@ -75,6 +75,8 @@ export interface Env {
   QF_EXTRAS?: string
   /** 'on' with QF_EXTRAS: Content Sync for listening offline to those reciters. Unset: off, and the app says so. */
   QF_SYNC?: string
+  /** 'off': the QCF pages alone off (QUEUE F1; src/qf-extras.ts), the reciters and their sync as they are. Unset: as before. */
+  QF_PAGES?: string
   /** 'on': the meaning word by word in Persian and Tamil from Quran Foundation (src/qf-wbw.ts). Unset: off. */
   QF_WBW?: string
 }
