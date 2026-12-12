@@ -509,6 +509,6 @@ describe('the Xcode project and the build', () => {
     const build = Number(/CURRENT_PROJECT_VERSION = (\d+);/.exec(pbx)?.[1])
     expect(build).toBeGreaterThanOrEqual(42)
     expect(pbx.match(/CURRENT_PROJECT_VERSION = [^;]+;/g)).toEqual(Array(8).fill(`CURRENT_PROJECT_VERSION = ${build};`))
-    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.4;'))
+    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.5;'))
   })
 })
