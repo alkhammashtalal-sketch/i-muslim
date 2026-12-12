@@ -24,8 +24,8 @@
     "today-cards-16promax-mobile-darwin.png": "5e6210f60aa13dd38ab7ea3729fd0d78ce7fb5744153844f17d87f48203bd6a8",
     "today-cards-se-mobile-darwin.png": "24626e790cfe62afcbbda70d7b1e1b03232c4b6c0eb2f88e07ee5ad74fa59ef8",
     "today-se-mobile-darwin.png": "b5231d7092fb23ae7926283a9eee83fcb387f2c6821dcf878519dabb2290434c",
-    "welcome-16promax-mobile-darwin.png": "36d1b2869a983c0fe88a41a09225e1dabcec11ff55633abf8582786864081019",
-    "welcome-se-mobile-darwin.png": "ba030191013c1932951dffbe2c900fecc2112f6de72f0237259aa879fedc59e3",
+    "welcome-16promax-mobile-darwin.png": "fbfecb66ce40663b54b1aa8f36839f68340d0f9669a0349c8104c8a78c7dcd57",
+    "welcome-se-mobile-darwin.png": "26dd3cfbfb8750f22f085dbf24ff262341b5d6b75434cd1cb303b623c48aee73",
     "today-mihrab-16promax-mobile-darwin.png": "be51f2f1dc98daec61bf1367cbf9cfa3232e60dbb4d12e9564f1cf86a5179b5f",
     "today-mihrab-se-mobile-darwin.png": "d068e118d30b6e962ea79446acef1827c5ef638b617a3709051f0d03fc8176e8"
   },
@@ -163,8 +163,8 @@
     "words": "ممتاز اعتمده",
     "from": "welcome257-1.3.1",
     "files": {
-      "welcome-16promax-mobile-darwin.png": "36d1b2869a983c0fe88a41a09225e1dabcec11ff55633abf8582786864081019",
-      "welcome-se-mobile-darwin.png": "ba030191013c1932951dffbe2c900fecc2112f6de72f0237259aa879fedc59e3"
+      "welcome-16promax-mobile-darwin.png": "fbfecb66ce40663b54b1aa8f36839f68340d0f9669a0349c8104c8a78c7dcd57",
+      "welcome-se-mobile-darwin.png": "26dd3cfbfb8750f22f085dbf24ff262341b5d6b75434cd1cb303b623c48aee73"
     },
     "previous": {
       "welcome-16promax-mobile-darwin.png": "511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37",
@@ -172,7 +172,7 @@
     },
     "launch": {
       "file": "web/ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png",
-      "sha256": "430caff0082bf58688ead0b4f801e5be6e58b9f8f37a07881f37db60ddde9d5b",
+      "sha256": "4499787670f6096477de79e799c795789a82f079a1b07a0ca5dd430a7cd92c9a",
       "previous": "a0afa058061136ba24e79a6a32ddcfa9a8cf02a2ab9c9c7f30a235d970a63349",
       "made": "web/scripts/launch-image.mjs from welcome-B5 (version 2, sha256 0d4612a4…a1eb), its check: every pixel outside «مسلم» and the marks the painting's own"
     },
@@ -206,5 +206,39 @@
     },
     "changed": "The qibla band of add265 §4 (overlap263-34, merged in 34): the gold tube above the rose band removed, the band itself the Kaaba compass's holder edge to edge, and what stands under it (the qibla hint, the white-days chip, «الصلاة القادمة» band, the city button) a few pixels higher with it. Rendered from build:native of fixes-34 at 1fc1e11c2, vite preview, the spec's own devices (16 Pro Max 440×956 @3, SE 375×667 @2).",
     "kept": "The welcome, the language picker and the «السماء» references (today-*, today-cards-*) pass unchanged; only the two today-mihrab-* references are taken again, the add255 hashes kept here as previous."
+  },
+  "welcome-premium-140": {
+    "approval": "المنسّق 12 ديسمبر (QUEUE B1): الترحيب الفاخر بموافقة طلال 12 ديس 18:00: «موافق على كل توصياتك» (topics/talal-1212-1800.md، topics/welcome-approval.md)؛ المراجع الثلاثة المتوقعة وحدها، الفئة 1 في report-3.md",
+    "approvedBy": "w1-coordinator",
+    "note": "الترحيب الفاخر (الحديقة، والسحابة المذهّبة بالآية نصًا حيًا)، طلال 12 ديسمبر 18:00",
+    "relay": [
+      "relay/w1/topics/talal-1212-1800.md",
+      "relay/w1/topics/welcome-approval.md",
+      "relay/w1/topics/talal-1212-1339-welcome.md",
+      "relay/w1/0072-review-queue/welcome-garden/report-3.md"
+    ],
+    "date": "2026-12-12T18:00+03:00",
+    "words": "موافق على كل توصياتك، وزود بعد لو في تحسينات ثانية.",
+    "recommendation": "نوافق على الشكل، والدمج يصير فقط إذا نجحت الفحوص الناقصة (المنسّق، 12 ديس 14:00؛ topics/welcome-approval.md)",
+    "steps": "«بعد صدور موافقتي الصريحة: حدّث قفل الشاشة الأولى والصور والبصمات المرجعية المتأثرة فقط. وثّق سبب التحديث والاعتماد.» (طلال 12 ديس 13:39، topics/talal-1212-1339-welcome.md)",
+    "reason": "The welcome page is now the premium one (the garden painting, the gilded cloud with the ayah as live Amiri text, «ابدأ» centred by its ink in 71a94d53f) in place of add257's B5, and the launch image was redrawn from the same painting and cloud in 01190ba62; so add257's two welcome references and its launch fingerprint no longer describe the app. These are the three expected differences of report-3.md, category 1; category 3 (regression): none.",
+    "from": "71a94d53f",
+    "files": {
+      "welcome-16promax-mobile-darwin.png": "fbfecb66ce40663b54b1aa8f36839f68340d0f9669a0349c8104c8a78c7dcd57",
+      "welcome-se-mobile-darwin.png": "26dd3cfbfb8750f22f085dbf24ff262341b5d6b75434cd1cb303b623c48aee73"
+    },
+    "previous": {
+      "welcome-16promax-mobile-darwin.png": "36d1b2869a983c0fe88a41a09225e1dabcec11ff55633abf8582786864081019",
+      "welcome-se-mobile-darwin.png": "ba030191013c1932951dffbe2c900fecc2112f6de72f0237259aa879fedc59e3"
+    },
+    "launch": {
+      "file": "web/ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png",
+      "sha256": "4499787670f6096477de79e799c795789a82f079a1b07a0ca5dd430a7cd92c9a",
+      "previous": "430caff0082bf58688ead0b4f801e5be6e58b9f8f37a07881f37db60ddde9d5b",
+      "made": "01190ba62: web/scripts/launch-image.mjs, drawn by WebKit from the clean premium painting and the cloud, 1320 x 2857 at 3x; the file is unchanged in 71a94d53f"
+    },
+    "where": "worker/test/first-screen-lock.test.ts reads the current welcome hashes and the launch fingerprint under add257 (its files and launch.sha256), so those now carry the values above; add257's own values are kept here as previous and launch.previous. add257.previous (the references before add257) is unchanged, and the test is unchanged.",
+    "rendered": "build:native of welcome-premium-140 at 71a94d53f, vite preview, the spec's own devices (16 Pro Max 440×956 @3, SE 375×667 @2): npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"the welcome page as in build 17\" --update-snapshots (Playwright 1.63.0, Chrome), 12 Dec 2026. Before and after side by side in relay/w1/0072-review-queue/welcome-garden/app-shots/lock-update/.",
+    "kept": "Only the two welcome references and the launch fingerprint change. The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) pass unchanged on the same build: above the top's foot 0 of 193,160 pixels (16 Pro Max) and 0 of 142,500 (SE) differ, checked in the spec on 12 Dec 2026."
   }
 }
