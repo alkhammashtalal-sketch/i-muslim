@@ -7,7 +7,8 @@
 name: gate-web
 on:
   push:
-    branches: ['*-0072', 'candidate-18']
+    # the branches of 1.4.0 and of the exploration (QUEUE F2 §3, 12 Dec 18:40) beside the older ones
+    branches: ['*-0072', 'candidate-18', 'ramadan-*', '*-140', '*-144', '*-148', 'rnd-*', 'qf-*']
   # a change to the share cards checked before it merges (add-on 0072-add170 §٣): the job «cards» below
   pull_request:
     paths: ['web/src/v2/cards/**', 'worker/test/cards-*', '.github/workflows/gate-web.yml']
