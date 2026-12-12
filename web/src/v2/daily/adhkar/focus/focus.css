@@ -588,9 +588,10 @@ html[data-fx-move='right']::view-transition-new(fx-card) {
   }
 }
 
-/* Increased contrast: the frame and the buttons on plain paper. */
+/* Increased contrast: the frame and the buttons on plain paper (by day; the night's own tokens, a weightier selector,
+ * stay; no :not(), which WebView 74's lint reads as a list). */
 @media (prefers-contrast: more) {
-  .fx:not([data-light='night']) {
+  .fx {
     --fx-btn: #fffdf6;
     --fx-frame-bg: #fffdf6;
     --fx-line: #8c6d2a;
