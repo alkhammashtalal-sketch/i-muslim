@@ -27,7 +27,7 @@ import { numberLocale } from '../../i18n/digits'
 //   qf-extras.ts), synced again when older than six days and online (their «next sync at least every 7 days when
 //   connectivity to QF permits»), and still used with no connection («the Application may continue using its
 //   previously synced Content Sync copy»). While the server has no Content Sync (QF_SYNC off), a downloaded print reads
-//   its words from the server as before (kept six days), and says so.
+//   its words online only, in the visit's memory (pages.ts), and says so.
 // Nothing about the person is sent: the requests are the files' own URLs.
 
 export type PrintKey = 'v4' | 'v2' | 'v1'
@@ -467,6 +467,15 @@ export function useBusyPackage(): PrintKey | null {
   return useSyncExternalStore(p.subscribe, p.busy, p.busy)
 }
 export const isReady = (key: PrintKey) => packages().view(key).status === 'ready'
+
+/** The Cache Storage where builds before 1.4.0 kept the regular API's page answers for six days (pages.ts then):
+ *  never written now (QF's §3.1: no offline copy from regular API responses). Not «mushaf-packages», the downloads'. */
+export const OLD_PAGES_CACHE = 'mushaf-pages'
+/** Deletes that old copy, so nothing of it outlives their week after an update. */
+export async function dropOldPageCopies(): Promise<void> {
+  if (typeof caches === 'undefined') return
+  await caches.delete(OLD_PAGES_CACHE).catch(() => false)
+}
 /** Deletes a print from this device; reading it, the reader goes back to «نص المصحف بلا صفحات» (Talal, 5 Nov 2026). */
 export async function deletePrint(key: PrintKey, p: Packages = packages()): Promise<void> {
   await p.remove(key)

@@ -188,12 +188,14 @@ export default function App() {
   useEffect(() => installMediaSession(() => langRef.current), [])
   // Quran Foundation's downloaded recitations synced again within their week, at start (a few seconds after, never
   // waited for) and when the connection returns (add-on 0072-add71 §1; downloads.ts resyncQf). Nothing is asked when
-  // none is downloaded, which is always so with the flag off.
+  // none is downloaded, which is always so with the flag off. And at start the page answers that builds before 1.4.0
+  // kept go (packages.ts dropOldPageCopies; QUEUE B4ب, RND-06 items 10 and 11).
   useEffect(() => {
     // Both modules are read then, not at start (add-on 0072-add160 §ب12).
     const run = () => void import('./quran/downloads').then((m) => m.resyncQf()).catch(() => undefined)
     const t = window.setTimeout(() => {
       run()
+      void import('./quran/mushaf/packages').then((m) => m.dropOldPageCopies()).catch(() => undefined)
       // And whether «صفحة» may draw the QCF pages (only when their fonts are in this build; never waited for).
       void import('./quran/qcf').then((m) => m.prefetchQcf(), () => undefined)
     }, 3000)
