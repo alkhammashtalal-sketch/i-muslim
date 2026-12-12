@@ -10,15 +10,18 @@
 //     §2.2: «credits Quran Foundation in a reasonably accessible place»; §2.3: no exceeding published rate limits (no
 //     number is published; on a 429, back off).
 // So: the token lives in the isolate until a minute before it expires; the secret never leaves the server; each answer
-// is kept at the edge and in the client for CACHE_S each (three days, six together, under their week); a 429 is answered 503 to the app,
-// which shows nothing from QF then. Nothing is stored in D1.
+// is kept at the edge for CACHE_S, and may be kept in the client's HTTP cache as long again (three days each, six
+// together, under their week). From 1.4.0 the app keeps no page answer: asked with no-store, held in the visit's memory
+// a day at most (web/src/quran/mushaf/pages.ts). A 429 is answered 503 to the app, which shows nothing from QF then.
+// Nothing is stored in D1.
 import type { Env } from './index'
 
 export const QF_TRANSLIT = 57
 export const QF_KATHEER_EN = 169
 export const QF_CREDIT = { name: 'Quran Foundation', url: 'https://quran.foundation' }
-/** Three days: an answer may sit at the edge this long and then in the browser as long again, so the two together stay
- *  under the week of their terms (§3.1; the Opus review of add-on 0072-add71 #6). */
+/** Three days: an answer may sit at the edge this long and then in the browser's HTTP cache as long again (page answers
+ *  not from 1.4.0: no-store there), so the two together stay under the week of their terms (§3.1; the Opus review of
+ *  add-on 0072-add71 #6). */
 export const CACHE_S = 3 * 86_400
 
 const HOSTS = {
