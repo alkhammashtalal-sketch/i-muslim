@@ -1,7 +1,7 @@
 // The journey's screen and card wired behind DEFAULTS_LIVE (web/src/v2/journey; relay/w1/topics/talal-1210-2122.md §4):
 // drawn as the boards (a fresh install's checks, an update's switches, «منبّه الفجر: مفعّل» with its switch in step, one
 // line per permission), right to left in Arabic, and reached only after «ابدأ» while the flag is on; the card only in
-// the app; the flag off as committed.
+// the app. No test reads the flag's committed value (review of defaults-140, C5): turning it on changes no test.
 import fs from 'node:fs'
 import path from 'node:path'
 import { createElement as h } from '../../web/node_modules/react'
@@ -11,7 +11,8 @@ import { describe, expect, it, vi } from 'vitest'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const src = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
 
-const view = { kind: 'fresh' as 'fresh' | 'upgrade', rows: ['adhan', 'adhkar', 'reminders', 'name'] as const, fajr: true }
+const ALL_ROWS = ['adhan', 'adhkar', 'reminders', 'name'] as const
+const view: { kind: 'fresh' | 'upgrade'; rows: readonly (typeof ALL_ROWS)[number][]; fajr: boolean } = { kind: 'fresh', rows: ALL_ROWS, fajr: true }
 vi.mock('../../web/src/native/permission-journey-device', async (orig) => ({
   ...(await orig<typeof import('../../web/src/native/permission-journey-device')>()),
   journeyView: () => ({ ...view, rows: [...view.rows] }),
@@ -20,14 +21,12 @@ vi.mock('../../web/src/native/permission-journey-device', async (orig) => ({
 }))
 const { default: Journey, JourneyPage } = await import('../../web/src/v2/journey/Journey')
 const { JOURNEY_TEXT } = await import('../../web/src/native/journey-strings')
-const { DEFAULTS_LIVE } = await import('../../web/src/native/first-run-defaults')
 
 const IOS26 = { os: 'ios' as const, iosMajor: 26, appleCriticalEntitlement: false }
 const draw = (lang: string) => renderToStaticMarkup(h(JourneyPage, { lang, onDone: () => undefined, device: IOS26 }))
 
 describe('the journey\'s screen (behind DEFAULTS_LIVE)', () => {
-  it('the flag is off as committed; the screen waits for the phone (AlarmKit asked natively: iOS 26\'s web view says «OS 18_6»)', () => {
-    expect(DEFAULTS_LIVE).toBe(false)
+  it('the screen waits for the phone (AlarmKit asked natively: iOS 26\'s web view says «OS 18_6»), at most PROBE_MS', () => {
     expect(renderToStaticMarkup(h(Journey, { lang: 'ar', onDone: () => undefined }))).toBe('')
     const d = src('web/src/native/permission-journey-device.ts')
     expect(d).toContain('alarmKit = (await AdhanAlarm.available()).supported === true')
@@ -60,6 +59,31 @@ describe('the journey\'s screen (behind DEFAULTS_LIVE)', () => {
     expect(html).toContain(t.upgradeLead)
     for (const r of ['adhan', 'adhkar', 'reminders', 'name']) expect(html).toMatch(new RegExp(`aria-checked="true"[^>]*data-testid="journey-row-${r}"`))
     view.kind = 'fresh'
+  })
+
+  it('an update with nothing new to list: no «شغّلنا ما لم تغيّره» over an empty list (L2); with rows, the lead is there', () => {
+    view.kind = 'upgrade'
+    view.rows = []
+    for (const lang of ['ar', 'en']) {
+      const html = draw(lang)
+      expect(html).toContain(JOURNEY_TEXT[lang].upgradeTitle)
+      expect(html).not.toContain(JOURNEY_TEXT[lang].upgradeLead)
+      expect(html).not.toContain('jr-lead')
+      expect(html).not.toContain('data-testid="journey-on"')
+    }
+    view.rows = ALL_ROWS
+    expect(draw('ar')).toContain(JOURNEY_TEXT.ar.upgradeLead)
+    view.kind = 'fresh'
+    expect(draw('ar')).toContain(JOURNEY_TEXT.ar.lead)
+  })
+
+  it('a screen reader starts at the title: focusable by script only, focused when the dialog opens, no ring (L4)', () => {
+    const html = draw('ar')
+    expect(html).toMatch(/<h1 id="[^"]+-t" tabindex="-1">/)
+    expect(html).toMatch(/role="dialog" aria-modal="true" aria-labelledby="([^"]+-t)"/)
+    const code = src('web/src/v2/journey/Journey.tsx')
+    expect(code).toMatch(/useEffect\(\(\) => \{\s+titleRef\.current\?\.focus\(\{ preventScroll: true \}\)\s+\}, \[\]\)/)
+    expect(src('web/src/v2/journey/journey.css')).toMatch(/\.jr-head h1:focus \{\s+outline: none;/)
   })
 
   it('the switch\'s line follows it: «مفعّل» on, «مطفأ» off (the same state drives both)', () => {

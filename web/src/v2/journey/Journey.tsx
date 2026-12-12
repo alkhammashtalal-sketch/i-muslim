@@ -9,7 +9,7 @@
 // - «موافق، ابدأ»: each permission in turn, each in the system's own prompt («٢ من ٣» above). «لاحقًا»: no prompt; what
 //   needs no permission stays on, and the gentle card (JourneyCard.tsx) offers the rest from the next day.
 // «ضوء الوقت» (CLAUDE.md §8): the page's light of the time, by night the sky with the text in the paper's colour.
-import { useEffect, useId, useMemo, useState, type ReactElement } from 'react'
+import { useEffect, useId, useMemo, useRef, useState, type ReactElement } from 'react'
 import { JOURNEY_TEXT } from '../../native/journey-strings'
 import { checkPerm, featuresNow, journeyView, laterJourney, probeDevice, startJourney, type JourneyChoice } from '../../native/permission-journey-device'
 import { stepsFor, type Device, type Perm, type PermState } from '../../native/permission-journey'
@@ -59,6 +59,11 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
   const [busy, setBusy] = useState(false)
   const [step, setStep] = useState<{ n: number; total: number } | null>(null)
   const ids = useId()
+  // a screen reader starts at the title: the dialog takes the focus when it opens (review of defaults-140, L4)
+  const titleRef = useRef<HTMLHeadingElement>(null)
+  useEffect(() => {
+    titleRef.current?.focus({ preventScroll: true })
+  }, [])
 
   // The permissions what is on will need, less those the phone already allowed (asked nothing here).
   const wanted = useMemo(() => {
@@ -122,8 +127,11 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
         <span className="jr-mark" aria-hidden="true">
           <Mihrab />
         </span>
-        <h1 id={`${ids}-t`}>{upgrade ? t.upgradeTitle : t.title}</h1>
-        <p className="jr-lead">{upgrade ? t.upgradeLead : t.lead}</p>
+        <h1 id={`${ids}-t`} ref={titleRef} tabIndex={-1}>
+          {upgrade ? t.upgradeTitle : t.title}
+        </h1>
+        {/* «شغّلنا…» only above a list of what is on: never over an empty one (L2) */}
+        {view.rows.length > 0 && <p className="jr-lead">{upgrade ? t.upgradeLead : t.lead}</p>}
       </header>
       <div className="jr-main">
         {view.rows.length > 0 && (

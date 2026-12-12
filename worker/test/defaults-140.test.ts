@@ -3,7 +3,9 @@
 // theirs, and the touched record outlives a removed value); a key never touched takes the new default, after an
 // update only once its notice is accepted; 1.3.4's storage shape upgrades as such; nothing changes while LIVE is off
 // or on the web; and the default set keeps seven days of the five prayers inside iOS's 64 (relay/w1/0072-review-queue/
-// defaults140/inventory.md §3).
+// defaults140/inventory.md §3). No test reads the flag's committed value: each passes `live` (false and true) through
+// the module's own parameter, with a mocked native platform where it matters, so turning DEFAULTS_LIVE on changes one
+// line and no test (review of defaults-140, C5).
 import { afterAll, describe, expect, it, vi } from 'vitest'
 
 class MemStorage {
@@ -33,6 +35,18 @@ const { planAlerts, IOS_PENDING_LIMIT } = await import('../../web/src/native/bel
 const { isUserKey } = await import('../../web/src/storage/device')
 const { NOT_ERASED } = await import('../../web/src/storage/erase')
 const { NOT_IN_BACKUP } = await import('../../web/src/storage/backup')
+// read here, on the web (the platform not mocked yet), so its launch call at evaluation does nothing whatever the flag
+const B = await import('../../web/src/native/defaults-boot')
+const { Capacitor } = await import('../../web/node_modules/@capacitor/core')
+/** Runs `f` as in the app (Capacitor's native platform mocked). */
+async function inApp<T>(f: () => T | Promise<T>): Promise<T> {
+  const native = vi.spyOn(Capacitor, 'isNativePlatform').mockReturnValue(true)
+  try {
+    return await f()
+  } finally {
+    native.mockRestore()
+  }
+}
 
 const NOW = new Date('2026-12-11T06:00:00+03:00')
 const LIVE = (storage: MemStorage, native = true) => ({ storage, native, live: true })
@@ -68,14 +82,17 @@ const V134: Record<string, string> = {
 }
 
 describe('1.4.0 defaults: the engine', () => {
-  it('while LIVE is off (as committed) every key reads exactly as in 1.3.4, in the app and on the web', () => {
-    expect(D.DEFAULTS_LIVE).toBe(false)
+  it('with live off (the module\'s parameter) every key reads exactly as in 1.3.4, in the app and on the web; with it on, the app alone takes the new defaults', () => {
     const s = new MemStorage()
     D.classifyInstall(s, [], NOW)
     for (const k of D.MANAGED_KEYS) {
-      expect(D.rawWithDefault(k, { storage: s, native: true }), k).toBeNull()
-      expect(D.rawWithDefault(k, { storage: s, native: false }), k).toBeNull()
+      expect(D.rawWithDefault(k, { storage: s, native: true, live: false }), k).toBeNull()
+      expect(D.rawWithDefault(k, { storage: s, native: false, live: false }), k).toBeNull()
+      expect(D.rawWithDefault(k, { storage: s, native: false, live: true }), k).toBeNull()
+      expect(JSON.parse(D.rawWithDefault(k, { storage: s, native: true, live: true })!), k).toEqual(D.NEW_DEFAULTS[k])
     }
+    expect(D.defaultsActive({ storage: s, native: true, live: false })).toBe(false)
+    expect(D.defaultsActive({ storage: s, native: true, live: true })).toBe(true)
     // the app's loaders on an empty device: 1.3.4's defaults, all off
     const r = throughLoaders({})
     expect(r.push).toEqual({ bells: [], ward: false })
@@ -306,10 +323,8 @@ describe('1.4.0 defaults: the sound question', () => {
 
 describe('1.4.0 defaults: the launch with the flag on (the sound sheet never opens over the journey)', () => {
   it('an update with the journey due settles the sound question at boot; one whose journey ended keeps it', async () => {
-    const { Capacitor } = await import('../../web/node_modules/@capacitor/core')
-    const native = vi.spyOn(Capacitor, 'isNativePlatform').mockReturnValue(true)
     const { deviceStorage } = await import('../../web/src/storage/device')
-    const B = await import('../../web/src/native/defaults-boot')
+    const native = vi.spyOn(Capacitor, 'isNativePlatform').mockReturnValue(true)
     try {
       LS.clear()
       deviceStorage.setItem('muslim.push.v1', JSON.stringify({ enabled: true, bells: ['fajr'] }))
@@ -329,12 +344,50 @@ describe('1.4.0 defaults: the launch with the flag on (the sound sheet never ope
   })
 })
 
-describe('1.4.0 defaults: the launch while the flag is off', () => {
-  it('bootDefaults and journeyWanted do nothing (no key written, no journey) with DEFAULTS_LIVE off', async () => {
+describe('1.4.0 defaults: the launch, the flag off and on (its parameter; the platform mocked)', () => {
+  const update = () => {
     LS.clear()
-    const B = await import('../../web/src/native/defaults-boot')
-    B.bootDefaults()
-    expect(LS.getItem(D.FIRST_RUN_KEY)).toBeNull()
-    expect(B.journeyWanted()).toBe(false)
+    LS.setItem('muslim.welcome.v1', '1')
+    LS.setItem('muslim.push.v1', JSON.stringify({ bells: ['fajr'], ward: false }))
+  }
+
+  it('off, in the app: bootDefaults writes nothing and journeyWanted is false (no record, no touched, no sound question)', async () => {
+    update()
+    const before = [...LS.m.entries()]
+    await inApp(() => {
+      B.bootDefaults(false)
+      expect(B.journeyWanted(false)).toBe(false)
+    })
+    expect([...LS.m.entries()]).toEqual(before)
+    // the same device with the flag on: recorded, noted, and the journey wanted
+    await inApp(() => {
+      B.bootDefaults(true)
+      expect(B.journeyWanted(true)).toBe(true)
+    })
+    expect(D.firstRun(LS)?.kind).toBe('upgrade')
+    expect(D.touchedKeys(LS)).toEqual(new Set(['muslim.push.v1']))
+    LS.clear()
+  })
+
+  it('on, on the web: nothing either (the web\'s bells are Web Push)', () => {
+    update()
+    const before = [...LS.m.entries()]
+    B.bootDefaults(true)
+    expect(B.journeyWanted(true)).toBe(false)
+    expect([...LS.m.entries()]).toEqual(before)
+    LS.clear()
+  })
+
+  it('a fresh install in the app, the flag on: classified fresh, the sound question settled, the journey wanted; its end ends it', async () => {
+    LS.clear()
+    await inApp(() => {
+      B.bootDefaults(true)
+      expect(B.journeyWanted(true)).toBe(true)
+      LS.setItem('muslim.journey.v1', JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: NOW.toISOString(), how: 'start', kind: 'fresh' } }))
+      expect(B.journeyWanted(true)).toBe(false)
+    })
+    expect(D.firstRun(LS)?.kind).toBe('fresh')
+    expect(JSON.parse(LS.getItem(D.SOUND_KEY)!)).toEqual({ asked: true })
+    LS.clear()
   })
 })

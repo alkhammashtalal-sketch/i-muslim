@@ -63,6 +63,10 @@
   font-weight: 600;
   line-height: 1.5;
 }
+/* the title takes the focus when the screen opens, for a screen reader's start (Journey.tsx); not a control, so no ring */
+.jr-head h1:focus {
+  outline: none;
+}
 .jr-lead {
   margin: 0 auto;
   max-width: 340px;
