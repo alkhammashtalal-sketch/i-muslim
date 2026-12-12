@@ -123,7 +123,11 @@ export const SENSITIVE = [
   /^web\/ios\/App\/MuslimWatch[^/]*\//,
   /^web\/src\/native\/(notify|bells|device|alert-plan-ios|alert-prefs|alert-sounds|alert-sounds-device|fajr-alarm|goal-device|goal-budget|pre-prayer|reminders|wird-reminder|prayer-actions|sleep-plan|adhan-[^/]*|widget-[^/]*)\.tsx?$/,
   /^web\/src\/native\/(AdhanCheck|AdhanSettings|AlertSettings|FajrAlarmSettings)\.tsx$/,
-  /^web\/src\/native\/android\/(adhan-alarm|alert-channels)\.ts$/,
+  // «كل شيء يعمل من أول فتح» (1.4.0): what is on by default, the permission journey and the khatma reminder's default
+  // decide what rings (review of defaults-140, C4)
+  /^web\/src\/native\/(first-run-defaults|defaults-boot|permission-journey[^/]*|ward-default)\.ts$/,
+  /^web\/src\/native\/android\/(adhan-alarm|alert-channels|journey-android)\.ts$/,
+  /^web\/src\/v2\/daily\/push\.ts$/,
   /^web\/src\/daily\/goal-reminders\.ts$/,
   /^web\/android\/app\/src\/main\/java\/.*\/(adhan|goals|widget)\/[^/]+$/,
   /^web\/android\/app\/src\/main\/java\/.*\/(AlertChannels|AlertSoundsPlugin)\.java$/,
