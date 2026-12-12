@@ -18,7 +18,6 @@ const PUB = path.join(ROOT, 'web/public')
 const QURAN = path.join(ROOT, 'data/processed/quran.jsonl')
 const UTH = path.join(PUB, 'uthmani/hafs.json')
 const HERE = [QURAN, UTH, path.join(PUB, 'qcf/v2/p1.woff2'), path.join(PUB, 'qcf/v2/p604.woff2'), path.join(PUB, 'qcf/surah-names-v1.woff2')].every((f) => fs.existsSync(f))
-test.skip(!HERE, 'needs data/processed/quran.jsonl, the Uthmanic layer and web/public/qcf (outside git)')
 test.use({ serviceWorkers: 'block' })
 
 type Row = { id: string; sura: number; aya: number; page: number; sura_name: string; text: string }
@@ -95,37 +94,45 @@ async function laterVisitOffline(page: Page) {
   return asked
 }
 
-test('a downloaded print with no Content Sync copy: a page read online is not drawn again on a later visit without QF; nothing kept', async ({ page }) => {
-  test.setTimeout(360_000)
-  await routeCdn(page)
-  await api(page, false)
-  await downloadAndRead(page, 'unavailable')
-  // The regular API's answer was not put anywhere on the device.
-  expect(await page.evaluate(() => caches.has('mushaf-pages'))).toBe(false)
-  await laterVisitOffline(page)
-  // What the app shows when a print's words cannot be had: the sura in the Complex's text (Quran.tsx → SuraView).
-  await expect(page.locator('.mushaf[data-mushaf=hafs] .mushaf-text')).toBeVisible({ timeout: 30_000 })
-  await expect(page.getByTestId('mushaf-reader')).toHaveCount(0)
-  await expect(page.locator('.mp .mw')).toHaveCount(0)
-  expect(await page.evaluate(() => caches.has('mushaf-pages'))).toBe(false)
-})
+// The two tests of a downloaded print need its fonts and the Complex's text, outside git; the third needs neither.
+test.describe('a downloaded 1422 print', () => {
+  test.skip(!HERE, 'needs data/processed/quran.jsonl, the Uthmanic layer and web/public/qcf (outside git)')
 
-test('a downloaded print with its Content Sync copy: drawn on a later visit without QF, nothing asked of the page API', async ({ page }) => {
-  test.setTimeout(360_000)
-  await routeCdn(page)
-  const online = await api(page, true)
-  await downloadAndRead(page, 'synced')
-  // Its words came by Content Sync (13 answers). The page API may be read while the copy is made, in memory only.
-  expect(online.filter((p) => p.startsWith('/api/qf/mushaf/v2')).length).toBe(13)
-  const offline = await laterVisitOffline(page)
-  await expect(page.getByTestId('mushaf-reader')).toHaveAttribute('data-edition', 'v2', { timeout: 30_000 })
-  await expect(page.locator('.mp[data-page="1"] .mw').first()).toBeVisible({ timeout: 30_000 })
-  await expect(page.locator('.mp[data-page="1"] .mp-fallback')).toHaveCount(0)
-  expect(offline.filter((p) => p.startsWith('/api/qf/page/'))).toEqual([])
+  test('a downloaded print with no Content Sync copy: a page read online is not drawn again on a later visit without QF; nothing kept', async ({ page }) => {
+    test.setTimeout(360_000)
+    await routeCdn(page)
+    await api(page, false)
+    await downloadAndRead(page, 'unavailable')
+    // The regular API's answer was not put anywhere on the device.
+    expect(await page.evaluate(() => caches.has('mushaf-pages'))).toBe(false)
+    await laterVisitOffline(page)
+    // What the app shows when a print's words cannot be had: the sura in the Complex's text (Quran.tsx → SuraView).
+    await expect(page.locator('.mushaf[data-mushaf=hafs] .mushaf-text')).toBeVisible({ timeout: 30_000 })
+    await expect(page.getByTestId('mushaf-reader')).toHaveCount(0)
+    await expect(page.locator('.mp .mw')).toHaveCount(0)
+    expect(await page.evaluate(() => caches.has('mushaf-pages'))).toBe(false)
+  })
+
+  test('a downloaded print with its Content Sync copy: drawn on a later visit without QF, nothing asked of the page API', async ({ page }) => {
+    test.setTimeout(360_000)
+    await routeCdn(page)
+    const online = await api(page, true)
+    await downloadAndRead(page, 'synced')
+    // Its words came by Content Sync (13 answers). The page API may be read while the copy is made, in memory only.
+    expect(online.filter((p) => p.startsWith('/api/qf/mushaf/v2')).length).toBe(13)
+    const offline = await laterVisitOffline(page)
+    await expect(page.getByTestId('mushaf-reader')).toHaveAttribute('data-edition', 'v2', { timeout: 30_000 })
+    await expect(page.locator('.mp[data-page="1"] .mw').first()).toBeVisible({ timeout: 30_000 })
+    await expect(page.locator('.mp[data-page="1"] .mp-fallback')).toHaveCount(0)
+    expect(offline.filter((p) => p.startsWith('/api/qf/page/'))).toEqual([])
+  })
 })
 
 test('the «mushaf-pages» copies an earlier build kept are deleted at start; the downloads\' store stays', async ({ page }) => {
-  await api(page, false)
+  // No fonts and no Quran data: every /api answer is a 404 of ours, QF's extras off.
+  await page.route(/\/api\//, (r) =>
+    new URL(r.request().url()).pathname === '/api/qf/extras' ? r.fulfill({ json: { reciters: false, pages: false, sync: false } }) : r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }),
+  )
   await page.goto('/quran?lang=ar')
   await page.evaluate(async () => {
     await (await caches.open('mushaf-pages')).put(`${location.origin}/api/qf/page/5`, new Response('{"page":5,"words":[],"font":"v2"}', { headers: { 'x-kept': String(Date.now()) } }))
