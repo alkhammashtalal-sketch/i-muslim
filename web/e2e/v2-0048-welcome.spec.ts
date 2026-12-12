@@ -575,13 +575,14 @@ test.describe("the first frame is the full welcome (0061)", () => {
     expect(f.filter((x) => x.tag > 0 && x.tag < 1)).toEqual([]);
     expect(f.at(-1)!.tag).toBe(1);
   });
-  // The premium welcome: the cloud's ayah follows the text size (welcome-premium-140.spec.ts); everything else holds.
+  // The premium welcome too, «سورة الرعد» (.wl-ref) included: since 3ed6488cf the cloud never grows, so nothing on the page
+  // moves with the text size (the independent review of welcome-premium-140, condition 1, report-3).
   test("at 135% text the welcome is as at 100%: every element in its place and size", async ({ page }) => {
     const boxes = async () => {
       await page.locator(".wl-drawn").waitFor();
       await page.evaluate(() => document.fonts.ready);
       return page.evaluate(() =>
-        [".wl-art", ".wl-name", ".wl-ref", ".wl-lang-pill", ".wl-start", ".wl-mark-i", ".wl-mark-palm"].filter((s) => !(s === ".wl-ref" && document.querySelector(".wl-premium"))).map((s) => {
+        [".wl-art", ".wl-name", ".wl-ref", ".wl-lang-pill", ".wl-start", ".wl-mark-i", ".wl-mark-palm"].map((s) => {
           const r = document.querySelector(s)!.getBoundingClientRect();
           return [s, Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)];
         }),
