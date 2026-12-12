@@ -641,7 +641,7 @@ describe('building and running the iOS app with no keychain and no window (reply
     // The image is the page itself drawn by WebKit (web/scripts/launch-image.mjs, which checks every pixel outside «مسلم»
     // and the marks is the painting's own), 1320 × 2857 at 3×.
     const png = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png'))
-    expect(createHash('sha256').update(png).digest('hex')).toBe('430caff0082bf58688ead0b4f801e5be6e58b9f8f37a07881f37db60ddde9d5b')
+    expect(createHash('sha256').update(png).digest('hex')).toBe('4499787670f6096477de79e799c795789a82f079a1b07a0ca5dd430a7cd92c9a')
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1320, 2857])
     const set = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/Contents.json')) as { images: { filename: string; scale: string }[] }
     expect(set.images).toEqual([{ filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
