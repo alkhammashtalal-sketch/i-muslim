@@ -171,9 +171,31 @@ export function useFrameUrl(on: boolean): string | null {
 // draws; any other page shows the Complex's text (MushafPage's fallback), as with no words at all.
 /** A day: how long a page's words (and a page drawn from them) stay in this visit's memory. */
 export const PAGE_MEMORY_MS = 86_400_000
-/** A map for this visit whose entries are forgotten PAGE_MEMORY_MS after they were made. */
+/** A map for this visit whose entries are forgotten PAGE_MEMORY_MS after they were made, read again or not: every
+ *  `set` sweeps out what has expired, and one timer, set for the oldest entry's end, sweeps a memory nothing touches
+ *  any more (a tab left open, an app kept suspended: an overdue timer runs as it wakes). */
 export function visitMemory<K, V>(ms = PAGE_MEMORY_MS) {
   const m = new Map<K, { v: V; at: number }>()
+  let timer: ReturnType<typeof setTimeout> | null = null
+  let due = Infinity
+  const sweep = (now: number) => {
+    let next = Infinity
+    for (const [k, e] of m) {
+      if (now - e.at >= ms) m.delete(k)
+      else next = Math.min(next, e.at + ms)
+    }
+    if (next === due) return
+    if (timer !== null) clearTimeout(timer)
+    timer = null
+    due = next
+    if (next === Infinity) return
+    timer = setTimeout(() => {
+      timer = null
+      due = Infinity
+      sweep(Date.now())
+    }, next - now)
+    ;(timer as { unref?: () => void }).unref?.() // never keeps a test or script process alive
+  }
   return {
     get(k: K, now = Date.now()): V | undefined {
       const e = m.get(k)
@@ -184,10 +206,13 @@ export function visitMemory<K, V>(ms = PAGE_MEMORY_MS) {
     },
     set(k: K, v: V, now = Date.now()) {
       m.set(k, { v, at: now })
+      sweep(now)
     },
     delete(k: K) {
       m.delete(k)
     },
+    /** How many entries are held now (tests). */
+    size: () => m.size,
   }
 }
 const pageApi = (codes: 'v1' | 'v2', page: number) => (codes === 'v1' ? api(`/api/qf/page/${page}?v=1`) : api(`/api/qf/page/${page}`))

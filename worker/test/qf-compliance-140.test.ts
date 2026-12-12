@@ -132,6 +132,46 @@ describe('a print\'s page words from the regular API: this visit\'s memory only 
     expect(pagesSrc).not.toMatch(/caches\.|PAGE_KEEP_MS|x-kept/)
   })
 
+  it('an entry never read again is gone after PAGE_MEMORY_MS too: swept by its timer (a tab left open, an app kept suspended)', () => {
+    vi.useFakeTimers({ now: T0 })
+    try {
+      const m = visitMemory<string, number>()
+      m.set('v2:5', 1)
+      vi.advanceTimersByTime(60_000)
+      m.set('v2:6', 2)
+      expect(m.size()).toBe(2)
+      // Nothing asks for either page again: a day after the first was made, the timer has swept it out alone.
+      vi.advanceTimersByTime(PAGE_MEMORY_MS - 60_000 - 1)
+      expect(m.size()).toBe(2)
+      vi.advanceTimersByTime(1)
+      expect(m.size()).toBe(1)
+      // And the second a day after it was made: the memory is empty, with no timer left.
+      vi.advanceTimersByTime(60_000)
+      expect(m.size()).toBe(0)
+      expect(vi.getTimerCount()).toBe(0)
+    } finally {
+      vi.useRealTimers()
+    }
+  })
+
+  it('every set sweeps out what has expired, whatever its key', () => {
+    const m = visitMemory<string, number>()
+    m.set('v2:5', 1, T0)
+    m.set('v2:7', 3, T0 + 1000)
+    m.set('v2:6', 2, T0 + PAGE_MEMORY_MS)
+    expect(m.size()).toBe(2)
+    m.set('v2:8', 4, T0 + 1000 + PAGE_MEMORY_MS)
+    expect(m.size()).toBe(2)
+    expect(m.get('v2:6', T0 + 1000 + PAGE_MEMORY_MS)).toBe(2)
+  })
+
+  it('every holder of words from the regular API is a visit memory: drawn pages, qcf.ts pages, and the ayah faces (face.ts)', () => {
+    const face = read('web/src/quran/mushaf-ayah/face.ts')
+    expect(face).toContain('const memo = visitMemory<string, Promise<QcfFace | null>>()')
+    for (const f of ['web/src/quran/mushaf/pages.ts', 'web/src/quran/qcf.ts', 'web/src/quran/mushaf-ayah/face.ts'])
+      expect(read(f)).not.toMatch(/^const \w+ = new Map<[^>]*Promise<(QcfWord|DrawnPage|QcfPage|QcfFace)/m)
+  })
+
   it('a downloaded print\'s Content Sync copy still draws with no connection, and nothing is asked', async () => {
     vi.unstubAllGlobals() // the device's store is then this process's memory (blob-store.ts deviceBlobStore)
     const net = server({ down: () => true })
