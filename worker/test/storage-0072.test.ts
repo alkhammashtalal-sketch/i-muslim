@@ -52,6 +52,10 @@ const INVENTORY = [
   'imuslim.voiceChat.v1',
   'muslim.adhan.v1',
   'muslim.adhkar.v1',
+  // the adhkar's reading mode: today's place in each list and the dhikrs without a number said (relay/w1/topics/
+  // adhkar-focus.md G3.7, focus-model.ts FOCUS_KEY), and the vibration switch (G4.4, focus/haptics.ts HAPTICS_KEY)
+  'muslim.adhkar.focus.v1',
+  'muslim.haptics.v1',
   'muslim.adhkarReminders.v1',
   // the adhkar widget's categories in the order set in its settings, read back from the App Group (add-on 0072-add247
   // §1.4, native/widget-adhkar.ts ADHKAR_ORDER_KEY)
@@ -213,7 +217,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(84)
+    expect(INVENTORY).toHaveLength(86)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

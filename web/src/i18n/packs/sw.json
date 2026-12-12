@@ -3469,5 +3469,22 @@
   "alarmSub": "Adhana ya Alfajiri saa {time}",
   "notifBody": "Adhana ya Alfajiri ni saa {time}, baada ya {d}.",
   "snooze": "Ahirisha"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Orodha",
+  "ofN": "{n} kati ya {of}",
+  "more": "Fadhila yake na maelezo",
+  "prev": "Dhikri iliyotangulia",
+  "next": "Dhikri inayofuata",
+  "markHint": "Gusa baada ya kuisema.",
+  "markAria": "Nimeisema, kwenye dhikri inayofuata",
+  "closing.morning": "Adhkari za asubuhi zimekamilika",
+  "closing.evening": "Adhkari za jioni zimekamilika",
+  "closing.night": "Adhkari za usiku zimekamilika",
+  "back": "Rudi",
+  "again": "Kuanzia mwanzo",
+  "hapticsTitle": "Mtetemo",
+  "haptics": "Mtetemo wa adhkari",
+  "hapticsHint": "Mtetemo mwepesi kwa kila hesabu, idadi ikitimia, na mwishoni mwa adhkari."
  }
 }

@@ -3439,5 +3439,22 @@
   "alarmSub": "Sübh azanı saat {time}",
   "notifBody": "Sübh azanı saat {time}-dadır, {d} sonra.",
   "snooze": "Təxirə sal"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Siyahı",
+  "ofN": "{n} / {of}",
+  "more": "Fəziləti və izahı",
+  "prev": "Əvvəlki zikr",
+  "next": "Növbəti zikr",
+  "markHint": "Dedikdən sonra toxunun.",
+  "markAria": "Dedim, növbəti zikrə keç",
+  "closing.morning": "Səhər zikrləri tamamlandı",
+  "closing.evening": "Axşam zikrləri tamamlandı",
+  "closing.night": "Gecə zikrləri tamamlandı",
+  "back": "Geri",
+  "again": "Əvvəldən",
+  "hapticsTitle": "Titrəmə",
+  "haptics": "Zikrlərin titrəməsi",
+  "hapticsHint": "Hər sayda, say tamamlananda və zikrlərin sonunda yüngül titrəmə."
  }
 }

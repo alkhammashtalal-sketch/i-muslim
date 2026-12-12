@@ -3414,5 +3414,22 @@
   "alarmSub": "اذان صبح {time}",
   "notifBody": "اذان صبح ساعت {time} است، {d} دیگر.",
   "snooze": "تعویق"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "فهرست",
+  "ofN": "{n} از {of}",
+  "more": "فضیلت و شرح",
+  "prev": "ذکر قبلی",
+  "next": "ذکر بعدی",
+  "markHint": "پس از گفتن بزنید.",
+  "markAria": "گفتم؛ ذکر بعدی",
+  "closing.morning": "اذکار صبح تمام شد",
+  "closing.evening": "اذکار شام تمام شد",
+  "closing.night": "اذکار شب تمام شد",
+  "back": "بازگشت",
+  "again": "از ابتدا",
+  "hapticsTitle": "لرزش",
+  "haptics": "لرزش اذکار",
+  "hapticsHint": "لرزشی سبک با هر شمارش، هنگام کامل شدن تعداد و در پایان اذکار."
  }
 }

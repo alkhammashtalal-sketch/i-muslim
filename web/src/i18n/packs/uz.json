@@ -3421,5 +3421,22 @@
   "alarmSub": "Бомдод азони {time}",
   "notifBody": "Бомдод азони соат {time}да, {d}дан кейин.",
   "snooze": "Кейинга суриш"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Рўйхат",
+  "ofN": "{n} / {of}",
+  "more": "Фазилати ва шарҳи",
+  "prev": "Олдинги зикр",
+  "next": "Кейинги зикр",
+  "markHint": "Айтиб бўлгач, босинг.",
+  "markAria": "Айтдим, кейинги зикрга",
+  "closing.morning": "Тонг зикрлари тугади",
+  "closing.evening": "Кеч зикрлари тугади",
+  "closing.night": "Кеча зикрлари тугади",
+  "back": "Орқага",
+  "again": "Бошидан",
+  "hapticsTitle": "Тебраниш",
+  "haptics": "Зикрлар тебраниши",
+  "hapticsHint": "Ҳар бир санашда, сон тўлганда ва зикрлар охирида енгил тебраниш."
  }
 }

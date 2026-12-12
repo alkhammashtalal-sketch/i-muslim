@@ -3386,5 +3386,22 @@
   "alarmSub": "晨礼宣礼 {time}",
   "notifBody": "晨礼宣礼在 {time}，还有 {d}。",
   "snooze": "稍后提醒"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "列表",
+  "ofN": "{n}/{of}",
+  "more": "其贵与解释",
+  "prev": "上一条记念词",
+  "next": "下一条记念词",
+  "markHint": "念完后点按。",
+  "markAria": "已念，进入下一条",
+  "closing.morning": "早晨记念词已完成",
+  "closing.evening": "傍晚记念词已完成",
+  "closing.night": "夜间记念词已完成",
+  "back": "返回",
+  "again": "从头开始",
+  "hapticsTitle": "振动",
+  "haptics": "记念词振动",
+  "hapticsHint": "每次计数、次数满时以及记念词结束时轻微振动。"
  }
 }

@@ -3415,5 +3415,22 @@
   "alarmSub": "የፈጅር አዛን {time}",
   "notifBody": "የፈጅር አዛን {time} ላይ ነው፣ በ{d} ውስጥ።",
   "snooze": "አሸልብ"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "ዝርዝር",
+  "ofN": "{n} ከ{of}",
+  "more": "ትሩፋቱና ማብራሪያው",
+  "prev": "ቀዳሚው ዚክር",
+  "next": "ቀጣዩ ዚክር",
+  "markHint": "ካሉት በኋላ ይንኩ።",
+  "markAria": "አልኩት፤ ወደ ቀጣዩ ዚክር",
+  "closing.morning": "የጠዋት አዝካር ተጠናቋል",
+  "closing.evening": "የማታ አዝካር ተጠናቋል",
+  "closing.night": "የሌሊት አዝካር ተጠናቋል",
+  "back": "ተመለስ",
+  "again": "ከመጀመሪያው",
+  "hapticsTitle": "ንዝረት",
+  "haptics": "የአዝካር ንዝረት",
+  "hapticsHint": "በእያንዳንዱ ቆጠራ፣ ቁጥሩ ሲሞላ እና በአዝካሩ መጨረሻ ቀላል ንዝረት።"
  }
 }

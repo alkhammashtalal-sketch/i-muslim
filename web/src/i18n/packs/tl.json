@@ -3515,5 +3515,22 @@
   "alarmSub": "Adhan ng Fajr sa {time}",
   "notifBody": "Ang adhan ng Fajr ay sa {time}, sa loob ng {d}.",
   "snooze": "I-snooze"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Listahan",
+  "ofN": "{n} sa {of}",
+  "more": "Kainaman at paliwanag",
+  "prev": "Naunang dhikr",
+  "next": "Susunod na dhikr",
+  "markHint": "I-tap kapag nasabi mo na.",
+  "markAria": "Nasabi na, sa susunod na dhikr",
+  "closing.morning": "Tapos na ang adhkār sa umaga",
+  "closing.evening": "Tapos na ang adhkār sa takipsilim",
+  "closing.night": "Tapos na ang adhkār sa gabi",
+  "back": "Bumalik",
+  "again": "Mula sa simula",
+  "hapticsTitle": "Pag-vibrate",
+  "haptics": "Pag-vibrate sa adhkār",
+  "hapticsHint": "Mahinang pag-vibrate sa bawat bilang, kapag nabuo ang bilang, at sa pagtatapos ng adhkār."
  }
 }

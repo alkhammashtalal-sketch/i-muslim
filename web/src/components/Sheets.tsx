@@ -16,6 +16,7 @@ import { BackupSettings } from '../storage/BackupSettings'
 import { EraseSettings } from '../storage/EraseSettings'
 import { OurPromise } from '../trust/OurPromise'
 import { FajrAlarmSettings } from '../native/FajrAlarmSettings'
+import { AdhkarHapticsRow } from '../v2/daily/adhkar/focus/settings-entry'
 import type { FontSize, Settings } from '../settings'
 import { IconCheck, IconPlusSquare, IconShareIos } from './Icons'
 import { displayRef, fmt, numFmt } from '../quran/format'
@@ -201,6 +202,9 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
           />
         </div>
       </section>
+
+      {/* «الاهتزاز» of the adhkar (relay/w1/topics/adhkar-focus.md G4.4): nothing unless VITE_ADHKAR_FOCUS=1. */}
+      <AdhkarHapticsRow lang={lang} />
 
       <div className="section">
         <div className="row">

@@ -3520,5 +3520,22 @@
   "alarmSub": "Adhan Fajr lúc {time}",
   "notifBody": "Adhan Fajr lúc {time}, còn {d}.",
   "snooze": "Báo lại"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Danh sách",
+  "ofN": "{n} trên {of}",
+  "more": "Ân phúc và lời giải thích",
+  "prev": "Zikr trước",
+  "next": "Zikr tiếp theo",
+  "markHint": "Nhấn sau khi bạn đã đọc.",
+  "markAria": "Đã đọc, sang zikr tiếp theo",
+  "closing.morning": "Đã xong azkar buổi sáng",
+  "closing.evening": "Đã xong azkar buổi chiều",
+  "closing.night": "Đã xong azkar ban đêm",
+  "back": "Quay lại",
+  "again": "Từ đầu",
+  "hapticsTitle": "Rung",
+  "haptics": "Rung khi đọc azkar",
+  "hapticsHint": "Rung nhẹ mỗi lần đếm, khi đủ số và khi kết thúc azkar."
  }
 }

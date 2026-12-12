@@ -3461,5 +3461,22 @@
   "alarmSub": "Aadaanka Subax {time}",
   "notifBody": "Aadaanka Subax waa {time}, {d} kadib.",
   "snooze": "Dib u dhig"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Liiska",
+  "ofN": "{n} ee {of}",
+  "more": "Fadligiisa iyo sharaxiisa",
+  "prev": "Dikrigii hore",
+  "next": "Dikriga xiga",
+  "markHint": "Taabo kadib markaad tidhaahdo.",
+  "markAria": "Waan idhi, u gudub dikriga xiga",
+  "closing.morning": "Adkaarta subaxa way dhammaatay",
+  "closing.evening": "Adkaarta galabta way dhammaatay",
+  "closing.night": "Adkaarta habeenka way dhammaatay",
+  "back": "Dib u noqo",
+  "again": "Bilowga",
+  "hapticsTitle": "Gariir",
+  "haptics": "Gariirka adkaarta",
+  "hapticsHint": "Gariir fudud tiris kasta, marka tirada la dhammaystiro, iyo dhammaadka adkaarta."
  }
 }

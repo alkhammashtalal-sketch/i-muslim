@@ -3587,5 +3587,22 @@
   "alarmSub": "Adhan do Fajr às {time}",
   "notifBody": "O adhan do Fajr é às {time}, daqui a {d}.",
   "snooze": "Adiar"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Lista",
+  "ofN": "{n} de {of}",
+  "more": "Mérito e explicação",
+  "prev": "Dhikr anterior",
+  "next": "Dhikr seguinte",
+  "markHint": "Toque depois de o dizer.",
+  "markAria": "Dito, passar ao dhikr seguinte",
+  "closing.morning": "Adhkar da manhã concluídos",
+  "closing.evening": "Adhkar da tarde concluídos",
+  "closing.night": "Adhkar da noite concluídos",
+  "back": "Voltar",
+  "again": "Desde o início",
+  "hapticsTitle": "Vibração",
+  "haptics": "Vibração dos adhkar",
+  "hapticsHint": "Uma vibração leve a cada contagem, ao completar o número e no fim dos adhkar."
  }
 }

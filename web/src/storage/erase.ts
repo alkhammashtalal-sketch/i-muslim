@@ -29,6 +29,7 @@ export const ACTIVITY_KEYS: readonly string[] = [
   'imuslim.newmuslim.v1', // «المسلم الجديد» and its 30 days
   'imuslim.starter.v1', // the starting path
   'muslim.adhkar.v1', // today's adhkar counts
+  'muslim.adhkar.focus.v1', // today's place in the adhkar's reading mode
   'muslim.goals.v1',
   'muslim.home.cards.v1', // «يومك»: the cards' order, shown and hidden, sizes
   'muslim.prayed.v1', // «صليت»
@@ -88,6 +89,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.sources.v1',
   'muslim.welcome.v1',
   'muslim.icloud.v1', // «مزامنة آي كلاود» (cloud.ts SYNC_KEY), this device's switch
+  'muslim.haptics.v1', // «اهتزاز الأذكار» (adhkar/focus/haptics.ts)
   // The adhkar widget's categories and their order (add-on 0072-add247 §1.4, native/widget-adhkar.ts): a choice made in
   // the widget's own settings, which the system keeps with the widget and the extension writes to the App Group at each
   // reload; the app only reads it back. A setting, kept (decision 104), and an erase here would come back at the next

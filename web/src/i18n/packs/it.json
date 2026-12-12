@@ -3578,5 +3578,22 @@
   "alarmSub": "Adhan del Fajr alle {time}",
   "notifBody": "L’adhan del Fajr è alle {time}, tra {d}.",
   "snooze": "Posticipa"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Elenco",
+  "ofN": "{n} di {of}",
+  "more": "Merito e spiegazione",
+  "prev": "Dhikr precedente",
+  "next": "Dhikr successivo",
+  "markHint": "Tocca quando l’hai detto.",
+  "markAria": "Detto, passa al dhikr successivo",
+  "closing.morning": "Adhkar del mattino completati",
+  "closing.evening": "Adhkar della sera completati",
+  "closing.night": "Adhkar della notte completati",
+  "back": "Indietro",
+  "again": "Dall’inizio",
+  "hapticsTitle": "Vibrazione",
+  "haptics": "Vibrazione degli adhkar",
+  "hapticsHint": "Una vibrazione leggera a ogni conteggio, quando il numero è completo e alla fine degli adhkar."
  }
 }

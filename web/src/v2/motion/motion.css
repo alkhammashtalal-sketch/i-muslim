@@ -1,0 +1,46 @@
+/* The motion tokens (relay/w1/topics/adhkar-focus.md G4.1; tokens.ts holds the same numbers for the script): three
+ * durations within CLAUDE.md §11's 200 ms, one curve to come in and one to go out. Read by the adhkar's screen first,
+ * under `.adhkar-motion` (VITE_ADHKAR_FOCUS), in place of its scattered 160 ms and ease-out; with «تقليل الحركة» a
+ * motion is a fade or nothing (G4.5). */
+:root {
+  --motion-fast: 120ms;
+  --motion-base: 160ms;
+  --motion-slow: 200ms;
+  --ease-enter: cubic-bezier(0.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+/* G4.3: every button of the screen answers the finger: pressed, it sinks to 0.97 (with less motion, it dims instead). */
+.adhkar-motion :is(button, a, summary) {
+  transition:
+    transform var(--motion-fast) var(--ease-enter),
+    opacity var(--motion-fast) var(--ease-enter);
+  -webkit-tap-highlight-color: transparent;
+}
+.adhkar-motion :is(button, a, summary):active:not(:disabled) {
+  transform: scale(0.97);
+}
+/* the adhkar list's own moves, on the tokens (tools.css keeps its values for every other screen) */
+.adhkar-motion .dhikr-more svg {
+  transition: transform var(--motion-base) var(--ease-enter);
+}
+.adhkar-motion .dhikr-fold:not([hidden]) {
+  animation-duration: var(--motion-base);
+  animation-timing-function: var(--ease-enter);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .adhkar-motion :is(button, a, summary) {
+    transition: opacity var(--motion-fast) linear;
+  }
+  .adhkar-motion :is(button, a, summary):active:not(:disabled) {
+    transform: none;
+    opacity: 0.72;
+  }
+  .adhkar-motion .dhikr-more svg {
+    transition: none;
+  }
+  .adhkar-motion .dhikr-fold:not([hidden]) {
+    animation: none;
+  }
+}
