@@ -169,6 +169,12 @@ describe('the first screens are locked to their approved references', () => {
     expect(a.date).toBe('2026-11-27T17:12+03:00')
     expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])
     for (const [f, hash] of Object.entries(a.files)) expect(BEFORE_PREMIUM[f], f).toBe(hash)
+    // the values Talal approved on 27 November, by their letters (the independent review of welcome-premium-140, L2)
+    expect(a.files).toEqual({
+      'welcome-16promax-mobile-darwin.png': '36d1b2869a983c0fe88a41a09225e1dabcec11ff55633abf8582786864081019',
+      'welcome-se-mobile-darwin.png': 'ba030191013c1932951dffbe2c900fecc2112f6de72f0237259aa879fedc59e3',
+    })
+    expect(a.launch.sha256).toBe('430caff0082bf58688ead0b4f801e5be6e58b9f8f37a07881f37db60ddde9d5b')
     expect(a.previous).toEqual({
       'welcome-16promax-mobile-darwin.png': '511a2ed6b6f5a6c397de809492c58e97c2b51709574f082f611dcd4f445d2d37',
       'welcome-se-mobile-darwin.png': '5ec61f3d8c5d4f9314f1917e31413ab83887491661a3d92e04bc7f2ae7d68e86',
