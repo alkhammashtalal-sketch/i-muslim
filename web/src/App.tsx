@@ -186,23 +186,29 @@ export default function App() {
     langRef.current = lang
   }, [lang])
   useEffect(() => installMediaSession(() => langRef.current), [])
-  // Quran Foundation's downloaded recitations synced again within their week, at start (a few seconds after, never
-  // waited for) and when the connection returns (add-on 0072-add71 §1; downloads.ts resyncQf). Nothing is asked when
-  // none is downloaded, which is always so with the flag off. And at start the page answers that builds before 1.4.0
-  // kept go (packages.ts dropOldPageCopies; QUEUE B4ب, RND-06 items 10 and 11).
+  // Quran Foundation's downloaded recitations and downloaded prints' page words synced again within their week, at
+  // start (a few seconds after, never waited for), when the connection returns, and when the app is back on the screen
+  // (a phone may keep it suspended for days, online all along; add-on 0072-add71 §1; downloads.ts resyncQf; QUEUE B4ب,
+  // RND-06 item 13: packages.ts resyncPrints, which also deletes the page answers builds before 1.4.0 kept). Nothing is
+  // asked when none is downloaded, which is always so with the flag off, nor before a copy is six days old.
   useEffect(() => {
-    // Both modules are read then, not at start (add-on 0072-add160 §ب12).
-    const run = () => void import('./quran/downloads').then((m) => m.resyncQf()).catch(() => undefined)
+    // The modules are read then, not at start (add-on 0072-add160 §ب12).
+    const run = () => {
+      void import('./quran/downloads').then((m) => m.resyncQf()).catch(() => undefined)
+      void import('./quran/mushaf/packages').then((m) => m.resyncPrints()).catch(() => undefined)
+    }
+    const back = () => document.visibilityState === 'visible' && run()
     const t = window.setTimeout(() => {
       run()
-      void import('./quran/mushaf/packages').then((m) => m.dropOldPageCopies()).catch(() => undefined)
       // And whether «صفحة» may draw the QCF pages (only when their fonts are in this build; never waited for).
       void import('./quran/qcf').then((m) => m.prefetchQcf(), () => undefined)
+      document.addEventListener('visibilitychange', back)
     }, 3000)
     window.addEventListener('online', run)
     return () => {
       window.clearTimeout(t)
       window.removeEventListener('online', run)
+      document.removeEventListener('visibilitychange', back)
     }
   }, [])
   // The library and the daily screens read ahead a few seconds after the first screen (lazy-screens.ts).

@@ -1,16 +1,21 @@
-// Quran Foundation compliance for 1.4.0 (QUEUE B4ب; relay/w1/rnd/reports/RND-06.md §4, items 10 and 11), against their
-// Developer Terms updated 2026-11-20 (relay/w1/rnd/evidence/RND-06/qf-developer-terms-2026-12-12.txt): §3.1 «Content
-// Sync is the only permitted path for obtaining and maintaining an offline copy … do not build an offline copy from
-// regular API responses», and no cache or store over a week outside it (pages.ts).
+// Quran Foundation compliance for 1.4.0 (QUEUE B4ب; relay/w1/rnd/reports/RND-06.md §4, items 10, 11 and 13), against
+// their Developer Terms updated 2026-11-20 (relay/w1/rnd/evidence/RND-06/qf-developer-terms-2026-12-12.txt):
+// - §3.1 «Content Sync is the only permitted path for obtaining and maintaining an offline copy … do not build an offline
+//   copy from regular API responses», and no cache or store over a week outside it (items 10 and 11: pages.ts);
+// - §3.1 «perform a next sync at least every 7 days when connectivity … permits» (item 13: packages.ts resyncAll, run
+//   by App.tsx at start, when the connection returns and when the app is back on the screen);
+// No font file is needed: a downloaded print is written as its saved state, which is all the sync reads.
 import fs from 'node:fs'
 import path from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { dropOldPageCopies, OLD_PAGES_CACHE } from '../../web/src/quran/mushaf/packages'
+import { memoryStore, putJson, type BlobStore } from '../../web/src/quran/mushaf/blob-store'
+import { createPackages, dropOldPageCopies, extrasOf, OLD_PAGES_CACHE, resyncPrints, RESYNC_MS, SYNC_SPAN, type Deps, type PrintKey } from '../../web/src/quran/mushaf/packages'
 import { PAGE_MEMORY_MS, visitMemory } from '../../web/src/quran/mushaf/pages'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
 const DAY = 86_400_000
+const CHUNKS = Math.ceil(604 / SYNC_SPAN)
 const T0 = Date.parse('2026-12-12T10:00:00Z')
 const word = (c: string) => ({ s: 1, a: 1, p: 1, t: 'word', c, l: 1, u: 'بِسۡمِ', q: null })
 
@@ -155,5 +160,134 @@ describe('a print\'s page words from the regular API: this visit\'s memory only 
   it('with no Cache Storage (a web view without it) the delete is a no-op', async () => {
     vi.unstubAllGlobals()
     await expect(dropOldPageCopies()).resolves.toBeUndefined()
+  })
+})
+
+// ---- Item 13: a downloaded print's Content Sync copy -------------------------------------------------------------
+type Sync = { calls: string[]; answer?: (codes: string) => Response | 'throw' | null; down?: boolean }
+function syncServer(n: Sync): typeof fetch {
+  return (async (input: RequestInfo | URL) => {
+    const url = String(input)
+    n.calls.push(url)
+    if (n.down) throw new TypeError('Failed to fetch')
+    const s = url.match(/\/api\/qf\/mushaf\/(v1|v2)\?from=(\d+)&to=(\d+)$/)
+    if (!s) return new Response('<!doctype html>', { status: 200, headers: { 'content-type': 'text/html' } })
+    const a = n.answer?.(s[1])
+    if (a === 'throw') throw new TypeError('Failed to fetch')
+    if (a) return a
+    const pages: Record<string, unknown[]> = {}
+    for (let p = Number(s[2]); p <= Number(s[3]); p++) pages[String(p)] = [word(`new${p}`)]
+    return new Response(JSON.stringify({ codes: s[1], resource: { group: 'mushafs', id: s[1] === 'v1' ? 2 : 1 }, sync_sequence: 9, fetched: '2026-12-12T00:00:00Z', pages }))
+  }) as typeof fetch
+}
+/** A print downloaded whole (or, `partial`, one font since lost), as its saved state says. */
+async function downloaded(store: BlobStore, key: PrintKey, o: { partial?: boolean } = {}) {
+  const have = o.partial ? '0' + '1'.repeat(603) : '1'.repeat(604)
+  await putJson(store, `${key}/state.json`, { v: 1, have, extras: extrasOf(key).map((x) => x.path), bytes: 1 })
+}
+/** Its words' copy, synced at `at`. */
+async function synced(store: BlobStore, codes: 'v1' | 'v2', at: number) {
+  await putJson(store, `words-${codes}/meta.json`, { v: 1, synced: at, seq: 1, fetched: null })
+  for (let c = 1; c <= CHUNKS; c++) {
+    const pages: Record<string, unknown[]> = {}
+    for (let p = (c - 1) * SYNC_SPAN + 1; p <= Math.min(604, c * SYNC_SPAN); p++) pages[String(p)] = [word(`old${p}`)]
+    await putJson(store, `words-${codes}/c${c}.json`, pages)
+  }
+}
+function device(net: Sync, o: { store?: ReturnType<typeof memoryStore>; now?: number; online?: boolean } = {}) {
+  const store = o.store ?? memoryStore()
+  let t = o.now ?? T0
+  const p = createPackages({ store: () => store, fetch: syncServer(net), online: () => o.online ?? !net.down, appOrigin: 'https://app.test', sleep: async () => undefined, now: () => t } satisfies Deps)
+  return { p, store, at: (ms: number) => (t = ms) }
+}
+const wordFiles = (store: ReturnType<typeof memoryStore>, codes: string) => [...store.files.keys()].filter((k) => k.startsWith(`words-${codes}/`))
+
+describe('a downloaded print\'s words synced again within the week, opened or not (RND-06 item 13)', () => {
+  it('six days, under their seven', () => {
+    expect(RESYNC_MS).toBe(6 * DAY)
+    expect(RESYNC_MS).toBeLessThan(7 * DAY)
+  })
+  it('at start: nothing before six days; after, the whole copy anew (13 answers), without the print being opened', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v1')
+    await synced(store, 'v1', T0)
+    const early: Sync = { calls: [] }
+    await device(early, { store, now: T0 + RESYNC_MS - 1 }).p.resyncAll()
+    expect(early.calls).toEqual([])
+    const due: Sync = { calls: [] }
+    const d = device(due, { store, now: T0 + RESYNC_MS + 1 })
+    await d.p.resyncAll()
+    expect(due.calls.filter((u) => u.includes('/api/qf/mushaf/v1?'))).toHaveLength(CHUNKS)
+    expect(d.p.view('v1')).toMatchObject({ status: 'ready', words: 'synced', syncedAt: T0 + RESYNC_MS + 1 })
+    expect((await d.p.pageWords('v1', 604))?.[0].c).toBe('new604')
+  })
+  it('nothing downloaded: only the small state files are read, nothing is asked', async () => {
+    const store = memoryStore()
+    const got: string[] = []
+    const spy = { ...store, get: async (k: string) => (got.push(k), store.get(k)) }
+    const net: Sync = { calls: [] }
+    const p = createPackages({ store: () => spy, fetch: syncServer(net), online: () => true, appOrigin: 'https://app.test', now: () => T0 })
+    await p.resyncAll()
+    expect(net.calls).toEqual([])
+    expect(got.sort()).toEqual(['v1/state.json', 'v2/state.json', 'v4/state.json', 'words-v1/meta.json', 'words-v2/meta.json'])
+  })
+  it('1439 and 1422 share one copy: synced once', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v4')
+    await downloaded(store, 'v2')
+    await synced(store, 'v2', T0)
+    const net: Sync = { calls: [] }
+    const d = device(net, { store, now: T0 + 8 * DAY })
+    await d.p.resyncAll()
+    expect(net.calls).toHaveLength(CHUNKS)
+    expect(d.p.view('v4').words).toBe('synced')
+    expect(d.p.view('v2').words).toBe('synced')
+  })
+  it('a copy whose print lost a font since («partial»), still read offline, is synced too', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v1', { partial: true })
+    await synced(store, 'v1', T0)
+    const net: Sync = { calls: [] }
+    const d = device(net, { store, now: T0 + 7 * DAY })
+    await d.p.resyncAll()
+    expect(d.p.view('v1').status).toBe('partial')
+    expect(net.calls).toHaveLength(CHUNKS)
+    expect((await d.p.pageWords('v1', 1))?.[0].c).toBe('new1')
+  })
+  it('offline past the week: nothing asked, the copy kept and still read (their «may continue using»)', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v1')
+    await synced(store, 'v1', T0)
+    const net: Sync = { calls: [], down: true }
+    const d = device(net, { store, now: T0 + 30 * DAY })
+    await d.p.resyncAll()
+    expect(net.calls).toEqual([])
+    expect((await d.p.pageWords('v1', 50))?.[0].c).toBe('old50')
+  })
+  it('one sync of a copy at a time: a print opened while the start\'s resync runs waits for it', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v1')
+    await synced(store, 'v1', T0)
+    const net: Sync = { calls: [] }
+    const d = device(net, { store, now: T0 + 7 * DAY })
+    await Promise.all([d.p.resyncAll(), d.p.resyncIfDue('v1'), d.p.syncWords('v1')])
+    expect(net.calls).toHaveLength(CHUNKS)
+  })
+  it('resyncPrints (App.tsx\'s call): the old page answers go first, then every print\'s resync', async () => {
+    const order: string[] = []
+    vi.stubGlobal('caches', { delete: async (name: string) => (order.push(`delete ${name}`), true) })
+    const resyncAll = vi.fn(async () => void order.push('resyncAll'))
+    await resyncPrints({ resyncAll } as unknown as Parameters<typeof resyncPrints>[0])
+    vi.unstubAllGlobals()
+    expect(order).toEqual(['delete mushaf-pages', 'resyncAll'])
+  })
+  it('App.tsx runs it at start, when the connection returns, and when the app is back on the screen', () => {
+    const app = read('web/src/App.tsx')
+    expect(app).toContain("void import('./quran/mushaf/packages').then((m) => m.resyncPrints()).catch(() => undefined)")
+    expect(app).toContain("window.addEventListener('online', run)")
+    expect(app).toContain("document.addEventListener('visibilitychange', back)")
+    expect(app).toContain("const back = () => document.visibilityState === 'visible' && run()")
+    // The recitations' resync is in the same run, as before.
+    expect(app).toContain("void import('./quran/downloads').then((m) => m.resyncQf()).catch(() => undefined)")
   })
 })

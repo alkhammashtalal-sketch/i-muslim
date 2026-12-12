@@ -25,12 +25,15 @@ import { numberLocale } from '../../i18n/digits'
 //   the web app already serves them (inside the 1439 package, not in the base app: same decision).
 // - The page words (QF Content): through our worker by Content Sync only (GET /api/qf/mushaf/:codes, worker
 //   qf-extras.ts), synced again when older than six days and online (their «next sync at least every 7 days when
-//   connectivity to QF permits»), and still used with no connection («the Application may continue using its
-//   previously synced Content Sync copy»). While the server has no Content Sync (QF_SYNC off), a downloaded print reads
-//   its words online only, in the visit's memory (pages.ts), and says so.
+//   connectivity to QF permits»): when a downloaded print opens, and at start and when the connection returns
+//   (resyncPrints, App.tsx, beside the recitations' resyncQf), whether or not the print is opened. Still used with no
+//   connection («the Application may continue using its previously synced Content Sync copy»). While the server has no
+//   Content Sync (QF_SYNC off), a downloaded print reads its words online only, in the visit's memory (pages.ts), and
+//   says so.
 // Nothing about the person is sent: the requests are the files' own URLs.
 
 export type PrintKey = 'v4' | 'v2' | 'v1'
+const KEYS: PrintKey[] = ['v4', 'v2', 'v1']
 export type Codes = 'v1' | 'v2'
 export const CODES: Record<PrintKey, Codes> = { v4: 'v2', v2: 'v2', v1: 'v1' }
 // 'unavailable': the server answered every try, but not with the file (404, or the app's own page from a single-page
@@ -261,8 +264,19 @@ export function createPackages(d: Deps) {
     job?.abort.abort()
   }
 
-  /** The print's page words by Content Sync, into the package (shared by 1439 and 1422, which take the same codes). */
-  async function syncWords(key: PrintKey): Promise<WordsState> {
+  /** The print's page words by Content Sync, into the package (shared by 1439 and 1422, which take the same codes). One
+   *  sync of a copy at a time: a second call while one runs (a print opened as the start's resync runs) waits for it. */
+  const running = new Map<Codes, Promise<WordsState>>()
+  function syncWords(key: PrintKey): Promise<WordsState> {
+    const codes = CODES[key]
+    let p = running.get(codes)
+    if (!p) {
+      p = syncWordsNow(key).finally(() => running.delete(codes))
+      running.set(codes, p)
+    }
+    return p
+  }
+  async function syncWordsNow(key: PrintKey): Promise<WordsState> {
     const codes = CODES[key]
     const keys = (Object.keys(CODES) as PrintKey[]).filter((k) => CODES[k] === codes)
     const mark = (w: WordsState, at?: number | null) => {
@@ -323,13 +337,31 @@ export function createPackages(d: Deps) {
     for (const k of [...chunks.keys()]) if (k.startsWith(`${codes}:`)) chunks.delete(k)
   }
 
-  /** Syncs the words again when older than six days and online (called when a downloaded print opens). */
+  /** Syncs the words again when older than six days and online (when a downloaded print opens, and resyncAll): a ready
+   *  print's, and any copy on the device, even one whose print lost a file since («partial»): it is still read offline. */
   async function resyncIfDue(key: PrintKey) {
     await load()
     const m = words[CODES[key]]
-    if (views[key].status !== 'ready' || job || !d.online()) return
+    if (!(m || views[key].status === 'ready') || job || !d.online()) return
     if (m && now() - m.synced < RESYNC_MS) return
     await syncWords(key)
+  }
+  /** Every print's words synced again when due (resyncIfDue), each copy once (1439 and 1422 share theirs). Reads only
+   *  the prints' and the copies' small state files when nothing was ever downloaded here, and asks nothing. */
+  async function resyncAll(): Promise<void> {
+    if (!loaded) {
+      const st = d.store()
+      const files = [...KEYS.map((k) => `${k}/state.json`), ...(['v2', 'v1'] as Codes[]).map((c) => `words-${c}/meta.json`)]
+      const kept = await Promise.all(files.map((f) => getJson<unknown>(st, f)))
+      if (!kept.some(Boolean)) return
+    }
+    await load()
+    const done = new Set<Codes>()
+    for (const key of KEYS) {
+      if (done.has(CODES[key])) continue
+      await resyncIfDue(key)
+      if (words[CODES[key]] || views[key].status === 'ready') done.add(CODES[key])
+    }
   }
 
   /** The page's words from the package's synced copy, or null. */
@@ -424,6 +456,7 @@ export function createPackages(d: Deps) {
     remove,
     syncWords,
     resyncIfDue,
+    resyncAll,
     pageWords,
     fontBytes,
     extraBytes,
@@ -475,6 +508,12 @@ export const OLD_PAGES_CACHE = 'mushaf-pages'
 export async function dropOldPageCopies(): Promise<void> {
   if (typeof caches === 'undefined') return
   await caches.delete(OLD_PAGES_CACHE).catch(() => false)
+}
+/** At start and when the connection returns (App.tsx, beside the recitations' resyncQf): the old page answers go, and
+ *  each downloaded print's words are synced again when due, opened or not (QUEUE B4ب, RND-06 items 10, 11 and 13). */
+export async function resyncPrints(p: Packages = packages()): Promise<void> {
+  await dropOldPageCopies()
+  await p.resyncAll()
 }
 /** Deletes a print from this device; reading it, the reader goes back to «نص المصحف بلا صفحات» (Talal, 5 Nov 2026). */
 export async function deletePrint(key: PrintKey, p: Packages = packages()): Promise<void> {
