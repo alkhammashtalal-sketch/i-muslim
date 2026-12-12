@@ -17,7 +17,7 @@ import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
 import { planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
-import { anyExtraOn, isReminderKind, type ExtraReminders } from './reminders'
+import { anyExtraOn, isReminderKind, REMINDER_KINDS, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
 import { entrySound, SILENCE_IOS, type Caps } from './adhan-sound'
@@ -25,7 +25,7 @@ import { DAY_SLOTS, isIqamaKind } from './bells'
 import { PUSH_TEXT } from '../daily/notify-text'
 import { timeOf } from '../v2/daily/format'
 import type { Lang } from '../../../shared/api'
-import { anyOccasionOn, type OccasionPrefs } from './occasions'
+import { anyOccasionOn, OCCASION_IDS, occasionOn, type OccasionPrefs } from './occasions'
 import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
@@ -72,6 +72,33 @@ export type AlertContext = {
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
 const anyOn = (p: AlertPrefs) => p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on || !!p.iqama?.on || anyOccasionOn(p.occasions) || !!p.wird?.on || storyOn(p.stories)
+
+/** Every alert switch that is on, one key each: a bell, the portion reminder, each adhkar reminder, each optional
+ *  reminder, the alert before the prayers, the iqama, each season, the wird, each type of «قصة وفائدة». Some key here
+ *  exactly when anyOn. */
+export function switchesOn(p: AlertPrefs | undefined): Set<string> {
+  const on = new Set<string>()
+  if (!p) return on
+  for (const b of p.bells) on.add(`bell:${b}`)
+  if (p.ward) on.add('ward')
+  if (p.adhkar?.morning) on.add('adhkar:morning')
+  if (p.adhkar?.evening) on.add('adhkar:evening')
+  for (const k of REMINDER_KINDS) if (p.extra?.[k]) on.add(`extra:${k}`)
+  if (p.pre?.on) on.add('pre')
+  if (p.iqama?.on) on.add('iqama')
+  for (const id of OCCASION_IDS) if (occasionOn(p.occasions, id)) on.add(`occasion:${id}`)
+  if (p.wird?.on) on.add('wird')
+  if (storyOn(p.stories)) for (const t of p.stories!.types) on.add(`story:${t}`)
+  return on
+}
+/** Condition C2 of the review of defaults-140 (13 Dec): a change that only turns things off (what is on after it is
+ *  some of what was on before it, and less) needs no permission and no place. Without `was`, never. */
+export function offOnly(was: AlertPrefs | undefined, next: AlertPrefs): boolean {
+  if (!was) return false
+  const before = switchesOn(was)
+  const after = switchesOn(next)
+  return after.size < before.size && [...after].every((k) => before.has(k))
+}
 
 /** «جرّب الأذان الآن» on Android (adhan-check-device.ts): its own id, which a reschedule leaves alone. */
 export const TEST_ID = 2_000_000_284
@@ -287,15 +314,21 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   return shown.length + later.length
 }
 
+/** A tap's own side: `was`, the saved choice before it (C2: a change that only turns things off is saved at once); and
+ *  `onPlan`, what the plan hands the alarms (Android's adhan service, android/notify-android.ts androidTapPlan; none on
+ *  the iPhone, as before). */
+export type TapSide = { was?: AlertPrefs; onPlan?: (plan: PlannedAlert[]) => Promise<unknown> }
+
 /**
  * The user's tap on a bell or on the reminder switch: ask for the permission when something is being turned on,
- * then reschedule. `save` keeps the new choice on the device once it holds.
+ * then reschedule. `save` keeps the new choice on the device once it holds. Everything off, or (with `tap.was`) only
+ * something turned off: saved at once, with no permission and no place asked (C2).
  */
-export async function applyLocal(api: NotifyApi, next: AlertPrefs, ctx: AlertContext, save: (p: AlertPrefs) => void, goals?: GoalSide): Promise<ApplyResult> {
+export async function applyLocal(api: NotifyApi, next: AlertPrefs, ctx: AlertContext, save: (p: AlertPrefs) => void, goals?: GoalSide, tap: TapSide = {}): Promise<ApplyResult> {
   try {
-    if (!anyOn(next)) {
+    if (!anyOn(next) || offOnly(tap.was, next)) {
       save(next)
-      await reschedule(api, next, ctx, undefined, undefined, goals)
+      await reschedule(api, next, ctx, undefined, tap.onPlan, goals)
       return 'ok'
     }
     if (!ctx.place) return 'no_place'
@@ -303,7 +336,7 @@ export async function applyLocal(api: NotifyApi, next: AlertPrefs, ctx: AlertCon
     if (perm !== 'granted' && perm !== 'denied') perm = (await api.requestPermissions()).display
     if (perm !== 'granted') return 'denied'
     save(next)
-    await reschedule(api, next, ctx, undefined, undefined, goals)
+    await reschedule(api, next, ctx, undefined, tap.onPlan, goals)
     return 'ok'
   } catch {
     return 'error'

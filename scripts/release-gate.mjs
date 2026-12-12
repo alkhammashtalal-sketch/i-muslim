@@ -128,6 +128,8 @@ export const SENSITIVE = [
   /^web\/android\/app\/src\/main\/java\/.*\/(adhan|goals|widget)\/[^/]+$/,
   /^web\/android\/app\/src\/main\/java\/.*\/(AlertChannels|AlertSoundsPlugin)\.java$/,
   /^web\/android\/app\/src\/main\/AndroidManifest\.xml$/,
+  // Android's way to the system for every local notification (C1 of the review of defaults-140, 13 Dec).
+  /^web\/src\/native\/android\/notify-android\.ts$/,
 ]
 /** Words only (the translations of the screens): never the times, the sounds or the scheduling. */
 const TEXT_ONLY = /-strings(-[\w]+)?\.ts$/
