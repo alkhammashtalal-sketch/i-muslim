@@ -11,9 +11,9 @@ import { FRAME_PATH, NAMES_PATH, packages, QBSML_PATH, extrasOf, type PrintKey }
 import { toBase64 } from './blob-store'
 import { relayout } from './lines-1439'
 
-// A print's page (add-on 0072-add129 §1, §7): its words and glyph codes from our server (GET /api/qf/page/:n, and ?v=1
-// for the 1405 print; Quran Foundation's content, never bundled, kept no longer than six days: CLAUDE.md §2 «ك»), or
-// from the downloaded package's Content Sync copy (packages.ts), in the print's own page font. A page is drawn only
+// A print's page (add-on 0072-add129 §1, §7): its words and glyph codes from the downloaded package's Content Sync copy
+// (packages.ts), or else from our server (GET /api/qf/page/:n, and ?v=1 for the 1405 print; Quran Foundation's content,
+// never bundled, and held in this visit's memory only: QUEUE B4ب, RND-06 items 10 and 11), in the print's own page font. A page is drawn only
 // when every word on it matches the King Fahd Complex's own Uthmanic word at the same place, letter for letter
 // (qcf-match.ts, add65 §4); otherwise the page shows the Complex's text of its ayat in the Complex's font (MushafPage's
 // fallback). Nothing here writes or changes a word.
@@ -161,64 +161,92 @@ export function useFrameUrl(on: boolean): string | null {
   return u
 }
 
-/** Six days, under Quran Foundation's week (§3.1 of their terms; the same six days as the rest of «ك»). */
-export const PAGE_KEEP_MS = 6 * 86_400_000
-const CACHE = 'mushaf-pages'
+// The regular API's page answers are never kept on the device (QF's Developer Terms §3.1, updated 2026-11-20: «If a
+// content resource is available through Content Sync, Content Sync is the only permitted path for obtaining and
+// maintaining an offline copy of that resource; do not build an offline copy from regular API responses»; the
+// «mushafs» group is in Content Sync). So: no Cache Storage copy (the «mushaf-pages» of builds before 1.4.0, deleted
+// at start by packages.ts dropOldPageCopies), no HTTP cache (`cache: 'no-store'`), and this visit's memory only, for
+// PAGE_MEMORY_MS at most (an app can stay suspended for days). With our edge's three days (worker qf.ts CACHE_S) no copy
+// of an answer is older than four days anywhere, inside their week. Offline, only a downloaded print's synced copy
+// draws; any other page shows the Complex's text (MushafPage's fallback), as with no words at all.
+/** A day: how long a page's words (and a page drawn from them) stay in this visit's memory. */
+export const PAGE_MEMORY_MS = 86_400_000
+/** A map for this visit whose entries are forgotten PAGE_MEMORY_MS after they were made, read again or not: every
+ *  `set` sweeps out what has expired, and one timer, set for the oldest entry's end, sweeps a memory nothing touches
+ *  any more (a tab left open, an app kept suspended: an overdue timer runs as it wakes). */
+export function visitMemory<K, V>(ms = PAGE_MEMORY_MS) {
+  const m = new Map<K, { v: V; at: number }>()
+  let timer: ReturnType<typeof setTimeout> | null = null
+  let due = Infinity
+  const sweep = (now: number) => {
+    let next = Infinity
+    for (const [k, e] of m) {
+      if (now - e.at >= ms) m.delete(k)
+      else next = Math.min(next, e.at + ms)
+    }
+    if (next === due) return
+    if (timer !== null) clearTimeout(timer)
+    timer = null
+    due = next
+    if (next === Infinity) return
+    timer = setTimeout(() => {
+      timer = null
+      due = Infinity
+      sweep(Date.now())
+    }, next - now)
+    ;(timer as { unref?: () => void }).unref?.() // never keeps a test or script process alive
+  }
+  return {
+    get(k: K, now = Date.now()): V | undefined {
+      const e = m.get(k)
+      if (!e) return undefined
+      if (now - e.at < ms) return e.v
+      m.delete(k)
+      return undefined
+    },
+    set(k: K, v: V, now = Date.now()) {
+      m.set(k, { v, at: now })
+      sweep(now)
+    },
+    delete(k: K) {
+      m.delete(k)
+    },
+    /** How many entries are held now (tests). */
+    size: () => m.size,
+  }
+}
 const pageApi = (codes: 'v1' | 'v2', page: number) => (codes === 'v1' ? api(`/api/qf/page/${page}?v=1`) : api(`/api/qf/page/${page}`))
 
 type Answer = { page: number; words: QcfWord[]; font: string }
-/** The page's words: from the server (kept in the device's cache with the day it came), or, offline, the cached copy
- *  while it is under six days old. */
+const asked = visitMemory<string, Promise<QcfWord[] | null>>()
+/** The page's words: the downloaded print's synced copy (with or without a connection), else our server's answer, held
+ *  in this visit's memory only (above); null offline without the package, or when the server has none. */
 export async function fetchPageWords(codes: 'v1' | 'v2', page: number, now = Date.now()): Promise<QcfWord[] | null> {
   // A downloaded print's synced copy first (Content Sync, packages.ts): with or without a connection.
   const synced = await packages().pageWords(codes, page).catch(() => null)
   if (synced) return synced
   const url = pageApi(codes, page)
+  let p = asked.get(url, now)
+  if (!p) {
+    p = askServer(codes, page, url)
+    asked.set(url, p, now)
+    void p.then((w) => w || asked.delete(url))
+  }
+  return p
+}
+async function askServer(codes: 'v1' | 'v2', page: number, url: string): Promise<QcfWord[] | null> {
   const want = codes === 'v1' ? 'v1' : 'v2'
-  const good = (j: Answer | null) => (j && j.page === page && j.font === want && Array.isArray(j.words) && j.words.length ? j.words : null)
-  const r = await fetch(url).catch(() => null)
-  if (r?.ok) {
-    const j = (await r.json().catch(() => null)) as Answer | null
-    const words = good(j)
-    if (words) {
-      void keep(url, j!, now)
-      return words
-    }
-    // An older server answers ?v=1 with V2's codes: not this print's (its font field says so). Nothing is drawn.
-    return null
-  }
-  return cachedWords(url, now, good)
-}
-async function keep(url: string, j: Answer, now: number) {
-  try {
-    if (typeof caches === 'undefined') return
-    const c = await caches.open(CACHE)
-    await c.put(url, new Response(JSON.stringify(j), { headers: { 'content-type': 'application/json', 'x-kept': String(now) } }))
-  } catch {
-    // no cache here: the page is asked again next time
-  }
-}
-async function cachedWords(url: string, now: number, good: (j: Answer | null) => QcfWord[] | null): Promise<QcfWord[] | null> {
-  try {
-    if (typeof caches === 'undefined') return null
-    const c = await caches.open(CACHE)
-    const hit = await c.match(url)
-    if (!hit) return null
-    const kept = Number(hit.headers.get('x-kept'))
-    if (!(now - kept < PAGE_KEEP_MS)) {
-      await c.delete(url)
-      return null
-    }
-    return good((await hit.json().catch(() => null)) as Answer | null)
-  } catch {
-    return null
-  }
+  const r = await fetch(url, { cache: 'no-store' }).catch(() => null)
+  if (!r?.ok) return null
+  const j = (await r.json().catch(() => null)) as Answer | null
+  // An older server answers ?v=1 with V2's codes: not this print's (its font field says so). Nothing is drawn.
+  return j && j.page === page && j.font === want && Array.isArray(j.words) && j.words.length ? j.words : null
 }
 
 export type DrawnPage = { page: number; edition: EditionKey; words: QcfWord[]; ok: true } | { page: number; edition: EditionKey; ok: false; reason: string }
-const drawn = new Map<string, Promise<DrawnPage>>()
-/** A page of a print, ready to draw (its words matched to the Complex's and its font loaded), or why not. A failed
- *  page is asked again on a later visit. */
+const drawn = visitMemory<string, Promise<DrawnPage>>()
+/** A page of a print, ready to draw (its words matched to the Complex's and its font loaded), or why not; held in this
+ *  visit's memory for PAGE_MEMORY_MS at most (it carries the words). A failed page is asked again on a later visit. */
 export function drawPage(e: Edition, page: number): Promise<DrawnPage> {
   const k = `${e.key}:${page}`
   let p = drawn.get(k)

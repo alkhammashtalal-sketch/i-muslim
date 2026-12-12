@@ -11,7 +11,7 @@
 import { colourFontsHere } from '../mushaf/colour-fonts'
 import { edition, getMushafPrefs, isEditionKey, type Edition, type EditionKey } from '../mushaf/editions'
 import { packages, type PrintKey } from '../mushaf/packages'
-import { drawPage, familyOf } from '../mushaf/pages'
+import { drawPage, familyOf, visitMemory } from '../mushaf/pages'
 import { paletteName } from '../mushaf/palettes'
 import { qcfTextOn } from '../qcf'
 import { pageOf } from '../../v2/reading/meta'
@@ -35,7 +35,9 @@ export async function facePrint(): Promise<Edition | null> {
   return null
 }
 
-const memo = new Map<string, Promise<QcfFace | null>>()
+// The ayah's glyph codes, which may come from the regular API (the 1422 glyphs online, no package): held in this
+// visit's memory only, a day at most, as the pages they come from (pages.ts visitMemory; QF's terms §3.1).
+const memo = visitMemory<string, Promise<QcfFace | null>>()
 
 /** The ayah in its page's font: its own words on each page it is on, each page with its font family (and, for the
  *  1439 colour fonts, the plain palette on light paper: the card's paper stays light at night too). */

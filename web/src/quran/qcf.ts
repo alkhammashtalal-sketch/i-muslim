@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { getQfExtras, knownQfExtras } from './qf-extras'
 import { matchSura, type QcfWord } from './qcf-match'
 import { loadMushaf } from './uthmani'
-import { familyOf, fetchPageWords, loadPageFont } from './mushaf/pages'
+import { familyOf, fetchPageWords, loadPageFont, visitMemory } from './mushaf/pages'
 import { isReady } from './mushaf/packages'
 import { getMushafPrefs } from './mushaf/editions'
 
@@ -10,8 +10,8 @@ import { getMushafPrefs } from './mushaf/editions'
 // choice, «بخط صفحات طبعة ١٤٢٢هـ» in «المصاحف», off by default, the Complex's own text in its font staying the
 // default). The page fonts are not in the app: from the 1422 package when it is on this device, else from QF's
 // documented CDN while online (mushaf/pages.ts), each checked by its SHA-256. The words of a page and their glyph
-// codes are QF Content, not bundled: our server gives them (GET /api/qf/page/:n, six days of cache) while QF_EXTRAS is
-// on, or the package's Content Sync copy. A page is drawn in QCF only when every word on it matches the King Fahd
+// codes are QF Content, not bundled: our server gives them (GET /api/qf/page/:n, held in this visit's memory only,
+// mushaf/pages.ts) while QF_EXTRAS is on, or the package's Content Sync copy. A page is drawn in QCF only when every word on it matches the King Fahd
 // Complex's Uthmanic word letter for letter (qcf-match.ts, add65 §4); otherwise, offline without the package, or with
 // the flag off, the page is exactly as before (the Complex's text in its font).
 
@@ -30,9 +30,9 @@ export const qcfFamily = (page: number) => familyOf('v2', page)
 export const loadQcfFont = (page: number): Promise<boolean> => loadPageFont('v2', page)
 
 export type QcfPage = { page: number; words: QcfWord[] }
-const pages = new Map<number, Promise<QcfPage | null>>()
+const pages = visitMemory<number, Promise<QcfPage | null>>()
 /** A page's words (the 1422 package's synced copy, else our server) with its font loaded; null when it cannot be
- *  had. A failed page is asked again on a later visit; an answer is kept for this visit. */
+ *  had. A failed page is asked again on a later visit; an answer is kept for this visit (a day at most, pages.ts). */
 export function qcfPage(page: number): Promise<QcfPage | null> {
   let p = pages.get(page)
   if (!p) {
