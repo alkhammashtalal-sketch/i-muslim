@@ -83,10 +83,21 @@ export function saveNote(sura: number, aya: number, text: string, first: { cut: 
 }
 export const deleteNote = (sura: number, aya: number) => write({ ...data, notes: data.notes.filter((n) => !same(sura, aya)(n)) })
 
-export const setWard = (patch: Partial<Ward>) => {
-  // a new round: another length, or progress back to the start
-  const round = (patch.days !== undefined && patch.days !== data.ward.days) || (patch.done === 0 && data.ward.done !== 0)
-  write({ ...data, ward: { ...data.ward, ...patch, ...(round ? { since: now() } : {}) } })
+/** The khatma as it is now. */
+export const wardNow = (): Ward => data.ward
+
+const started = (w: Ward) => w.done > 0 || !!w.since
+/** A new round of the khatma: another length, or progress back to the start. */
+const newRound = (w: Ward, patch: Partial<Ward>) => (patch.days !== undefined && patch.days !== w.days) || (patch.done === 0 && w.done !== 0)
+/** A khatma begins with this change: a new round (another length, or «ابدأ من جديد»), or the first portion of the
+ *  khatma no one has started read. The moment its reminder comes on by itself (D4, native/ward-default.ts). */
+export const khatmaBegins = (before: Ward, patch: Partial<Ward>): boolean => newRound(before, patch) || (!started(before) && started({ ...before, ...patch }))
+
+/** Returns whether the change began a khatma (khatmaBegins): its caller then calls native/ward-default.ts khatmaBegun. */
+export const setWard = (patch: Partial<Ward>): boolean => {
+  const begins = khatmaBegins(data.ward, patch)
+  write({ ...data, ward: { ...data.ward, ...patch, ...(newRound(data.ward, patch) ? { since: now() } : {}) } })
+  return begins
 }
 
 export function toggleFavReciter(read: number) {

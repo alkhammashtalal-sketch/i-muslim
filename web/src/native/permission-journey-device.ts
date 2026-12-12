@@ -42,15 +42,26 @@ export function thisDevice(): Device {
   return { os: 'ios', iosMajor: major, appleCriticalEntitlement: false }
 }
 
-/** Asks the native side once whether AlarmKit is here, then gives this phone. */
+/** How long the journey waits for the native side's answer on AlarmKit: the app behind the journey is inert until its
+ *  screen draws, so a native call that never answers must not hold it (review of defaults-140, L1). */
+export const PROBE_MS = 1500
+let probing: Promise<void> | null = null
+
+/** Asks the native side once whether AlarmKit is here, then gives this phone. With no answer within PROBE_MS, the phone
+ *  as its user agent tells (no AlarmKit); a late answer is kept for the next call. */
 export async function probeDevice(): Promise<Device> {
   if (platform() === 'ios' && alarmKit === null) {
-    try {
-      const { AdhanAlarm } = await import('./adhan-alarm-ios')
-      alarmKit = (await AdhanAlarm.available()).supported === true
-    } catch {
-      alarmKit = false
-    }
+    probing ??= (async () => {
+      try {
+        const { AdhanAlarm } = await import('./adhan-alarm-ios')
+        alarmKit = (await AdhanAlarm.available()).supported === true
+      } catch {
+        alarmKit = false
+      }
+    })()
+    let timer: ReturnType<typeof setTimeout> | undefined
+    await Promise.race([probing, new Promise<void>((r) => (timer = setTimeout(r, PROBE_MS)))])
+    clearTimeout(timer)
   }
   return thisDevice()
 }

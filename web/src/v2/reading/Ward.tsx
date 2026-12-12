@@ -9,7 +9,8 @@ import { savedPlace } from '../../daily/location'
 import { alertsAvailable, applyAlerts, deniedIn, loadPushPrefs } from '../daily/push'
 import { TODAY } from '../daily/strings-today'
 import { loadPrayerPrefs } from '../daily/store'
-import { setWard, useReading } from './store'
+import { setWard, useReading, type Ward as WardPlan } from './store'
+import { khatmaBegun, wardTapped } from '../../native/ward-default'
 import { reviewMoment } from '../../native/review'
 import { Chips, PageHead, useReadingStrings } from './ui'
 import { isolate, useSuras } from './useSuraNames'
@@ -52,8 +53,15 @@ export function Ward() {
       alive = false
     }
   }, [])
+  // A khatma begun here (another length, «ابدأ من جديد», or its first portion read): its reminder comes on by itself in
+  // the app, once and never over the person's choice (D4, native/ward-default.ts; nothing while DEFAULTS_LIVE is off).
+  const change = (patch: Partial<WardPlan>) => {
+    if (setWard(patch)) void khatmaBegun(lang)
+  }
   const toggleReminder = async () => {
     const on = !ward.reminder
+    // the switch, on or off, is the person's choice from now on (D4)
+    wardTapped()
     if (pushOn) {
       const prefs = loadPrayerPrefs()
       const res = await applyAlerts({ ...loadPushPrefs(), ward: on }, { place: savedPlace(), method: prefs.method, asr: prefs.asr, adjust: prefs.adjust, lang })
@@ -89,7 +97,7 @@ export function Ward() {
   const changeDays = (days: number) => {
     const d = clampKhatmaDays(days)
     // The part already read keeps its share of the Quran in the new plan.
-    setWard({ days: d, done: Math.min(d, Math.round((done / list.length) * portions(d).length)) })
+    change({ days: d, done: Math.min(d, Math.round((done / list.length) * portions(d).length)) })
   }
   const label = (p: [number, number]) => `${name(p[0])} ${num(p[1])}`
   const portionTitle = ward.days === 30 ? 'juzN' : 'wardPortion'
@@ -126,7 +134,7 @@ export function Ward() {
               {r.wardStart}
             </button>
             <button type="button" className="rd-secondary" style={{ marginTop: 8 }} onClick={() => {
-                setWard({ done: done + 1 })
+                change({ done: done + 1 })
                 // A portion of the khatma read: a moment the rating may be asked (add-on 0072-add26 §5).
                 reviewMoment('ward')
               }}
@@ -140,7 +148,7 @@ export function Ward() {
             <p className="rd-ward-big" style={{ margin: 0 }}>
               {r.khatmaComplete}
             </p>
-            <button type="button" className="rd-primary" style={{ marginTop: 12 }} onClick={() => setWard({ done: 0 })}>
+            <button type="button" className="rd-primary" style={{ marginTop: 12 }} onClick={() => change({ done: 0 })}>
               {r.khatmaAgain}
             </button>
           </>

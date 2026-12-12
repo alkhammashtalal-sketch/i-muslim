@@ -45,7 +45,8 @@ export const FIVE_BELLS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
  * days inside iOS's 64 with exactly this set.
  */
 export const NEW_DEFAULTS: Readonly<Record<string, unknown>> = Object.freeze({
-  // the adhan of the five prayers (the sound is already the adhan: adhan-prefs.ts `always`, add284)
+  // the adhan of the five prayers (the sound is already the adhan: adhan-prefs.ts `always`, add284); `ward`, the
+  // khatma's reminder in the same key, reads the khatma's own switch (defaultFor; D4 below)
   'muslim.push.v1': { bells: [...FIVE_BELLS], ward: false },
   // the morning and evening adhkar, a quarter of an hour after sunrise and after Asr (bells.ts ADHKAR_DEFAULTS' minutes)
   'muslim.adhkarReminders.v1': { morning: true, evening: true, morningMin: 15, eveningMin: 15 },
@@ -61,6 +62,20 @@ export const NEW_DEFAULTS: Readonly<Record<string, unknown>> = Object.freeze({
 
 export const MANAGED_KEYS: readonly string[] = Object.freeze(Object.keys(NEW_DEFAULTS))
 export const isManaged = (key: string) => MANAGED_KEYS.includes(key)
+
+// «تذكير بالورد» (D4, Talal 12 Dec 18:00; relay/w1/topics/recs-1212.md §9: «نعم، يعمل عند إنشاء الختمة، ويُطفأ من
+// الإعدادات»): the khatma's reminder (v2/reading/Ward.tsx) comes on by itself when a khatma begins
+// (v2/reading/store.ts khatmaBegins; native/ward-default.ts), and its own switch turns it off. Never over a choice:
+// - its entry in the touched record (WARD_MARK, not a storage key) says the reminder is the person's: a tap on its
+//   switch, on or off (markWard); the one time it came on by itself (wardOnKhatma), so it never comes back on by itself;
+//   and, at the first launch of an update, 1.3.x's reading data on the device (its switch may have been turned on and
+//   off: what is stored cannot tell, so it is taken as theirs);
+// - its notification is the adhan key's `ward` (v2/daily/push.ts): while that key is a default, `ward` reads the
+//   khatma's switch (defaultFor), so nothing is written for the bells as if the person had chosen them.
+/** The khatma reminder's entry in the touched record. */
+export const WARD_MARK = 'khatma-reminder'
+const PUSH_KEY = 'muslim.push.v1'
+const READING_KEY = 'muslim.reading.v1'
 
 type Read = Pick<KeyValue, 'getItem'>
 type ReadWrite = Pick<KeyValue, 'getItem' | 'setItem'>
@@ -135,6 +150,8 @@ export function classifyInstall(storage: ReadWrite, keys: readonly string[], now
   try {
     storage.setItem(FIRST_RUN_KEY, JSON.stringify(r))
   } catch {}
+  // D4: the reading data from before (bookmarks, notes, the khatma and its switch) makes the khatma's reminder theirs
+  if (r.kind === 'upgrade' && keys.includes(READING_KEY)) noteWard(storage)
   return r
 }
 
@@ -170,7 +187,51 @@ export function rawWithDefault(key: string, d: DefaultsDeps): string | null {
   }
   if (raw !== null || !isManaged(key) || !defaultsActive(d)) return raw
   if (touchedKeys(d.storage).has(key)) return null
-  return JSON.stringify(NEW_DEFAULTS[key])
+  return JSON.stringify(defaultFor(key, d.storage))
+}
+
+/** A managed key's new default for this person now: NEW_DEFAULTS, but the adhan key's `ward` (the khatma's reminder)
+ *  reads the khatma's own switch (D4, see WARD_MARK). */
+function defaultFor(key: string, storage: Read): unknown {
+  const v = NEW_DEFAULTS[key]
+  return key === PUSH_KEY ? { ...(v as object), ward: khatmaReminderOn(storage) } : v
+}
+
+/** The khatma's switch («تذكير بالورد», v2/reading/store.ts `ward.reminder`), as stored. */
+export function khatmaReminderOn(storage: Read): boolean {
+  try {
+    const d = JSON.parse(storage.getItem(READING_KEY) ?? 'null') as { ward?: { reminder?: unknown } } | null
+    return d?.ward?.reminder === true
+  } catch {
+    return false
+  }
+}
+
+/** The khatma's reminder is the person's (D4): it never comes on by itself. */
+export const wardIsTheirs = (storage: Read) => touchedKeys(storage).has(WARD_MARK)
+function noteWard(storage: ReadWrite) {
+  const t = touchedKeys(storage)
+  if (t.has(WARD_MARK)) return
+  t.add(WARD_MARK)
+  writeTouched(storage, t)
+}
+
+/** A tap on the khatma reminder's switch, on or off: from now on it is the person's. Only with the new defaults live in
+ *  the app (nothing is written otherwise). */
+export function markWard(storage: ReadWrite, d: { native: boolean; live?: boolean }) {
+  if (!(d.live ?? DEFAULTS_LIVE) || !d.native) return
+  noteWard(storage)
+}
+
+/**
+ * D4, when a khatma has just begun (v2/reading/store.ts khatmaBegins): whether its reminder comes on by itself now. Only
+ * while the new defaults apply on this device (defaultsActive), with the reminder off and never the person's; then the
+ * reminder is noted, so it comes on by itself once on this device and an «off» after it stays off.
+ */
+export function wardOnKhatma(d: DefaultsDeps & { storage: ReadWrite }, reminderOn: boolean): boolean {
+  if (reminderOn || !defaultsActive(d) || wardIsTheirs(d.storage)) return false
+  noteWard(d.storage)
+  return true
 }
 
 /** The keys that are on by the new defaults for this person now (the journey's «يعمل من أول فتح» list, and the upgrade
@@ -211,7 +272,8 @@ export function declineRows(storage: ReadWrite, off: readonly JourneyRow[]): str
   const no = new Set(off)
   const d = new Set(defaultedKeys(storage))
   const out: Record<string, unknown> = {}
-  if (no.has('adhan') && d.has('muslim.push.v1')) out['muslim.push.v1'] = { bells: [], ward: false }
+  // the adhan's row is the bells: the khatma's reminder beside them in the same key stays as its switch says (D4)
+  if (no.has('adhan') && d.has(PUSH_KEY)) out[PUSH_KEY] = { bells: [], ward: khatmaReminderOn(storage) }
   if (no.has('adhkar') && d.has('muslim.adhkarReminders.v1')) out['muslim.adhkarReminders.v1'] = { ...(NEW_DEFAULTS['muslim.adhkarReminders.v1'] as object), morning: false, evening: false }
   if ((no.has('reminders') || no.has('name')) && d.has('muslim.extraReminders.v1')) {
     const r = no.has('reminders')
