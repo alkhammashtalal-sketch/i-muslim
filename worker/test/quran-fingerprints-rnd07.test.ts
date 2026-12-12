@@ -104,9 +104,10 @@ const RULES: Rule[] = [
   //  sura, letter for letter after these same entries; 112 times.)
   //
   // Observed only: same places in both files, no document found. Not applied in the first pass.
-  // A ya in final form (end of a word, or before a hamza on the line): the Complex writes U+064A and its font draws it
-  // without dots; Tanzil writes U+0649 (its Version 1.1 notes replace «Capital Yeh's before Hamza … by dotless Yeh (ى)
-  // to remain compatible with Medina Mushaf», for Uthmani Minimal; NamesList 0649 «no dots in any positional form»).
+  // A ya in final form (end of a word, or before a hamza on the line): the Complex writes U+064A (how its font draws
+  // it was not checked here); Tanzil writes U+0649 (its Version 1.1 notes replace «Capital Yeh's before Hamza … by
+  // dotless Yeh (ى) to remain compatible with Medina Mushaf», for Uthmani Minimal; NamesList 0649 «no dots in any
+  // positional form»).
   { id: 'final-ya', basis: 'observed', side: 'ours', from: new RegExp(`\\u064A(?=${MARK}*(?: |$|\\u0621))`, 'g'), to: 'ى', ours: 3703, tanzil: 0 },
   // Iqlab on a tanween: the Complex writes the one vowel and the small meem (fatha or damma + U+06E2, kasra + U+06ED),
   // Tanzil the tanween and the meem; a shadda or hamza between them stays.
@@ -116,8 +117,9 @@ const RULES: Rule[] = [
   // A hamza with kasra on a ya or waw seat: the Complex writes the seat (U+0649, U+0648), the kasra and U+0655 HAMZA
   // BELOW; Tanzil the precomposed seat with hamza above (U+0626, U+0624) and the kasra. 14 places.
   { id: 'hamza-below', basis: 'observed', side: 'ours', from: /([وى])([ً-ْ]*)ٕ/g, to: (_m, seat, v) => (seat === 'و' ? 'ؤ' : 'ئ') + v, ours: 14, tanzil: 0 },
-  // U+06E4 over each word of a prostration passage (the line the Mushaf draws over them), in the Complex's file only:
-  // all 26 in the 15 sajdah passages. Tanzil marks the place with U+06E9 alone.
+  // U+06E4 on each word of a prostration passage, in the Complex's file only: all 26 in the 15 sajdah passages
+  // (likely the line the Mushaf draws over those words; its glyph in the Complex's font was not checked here). Tanzil
+  // marks the place with U+06E9 alone.
   { id: 'sajdah-overline', basis: 'observed', side: 'ours', from: /ۤ/g, to: '', ours: 26, tanzil: 0 },
   // Tanzil writes the sajdah sign U+06E9 and the saktah U+06DC after a space too (15 + 5).
   { id: 'mark-space-saktah-sajdah', basis: 'observed', side: 'tanzil', from: / ([ۜ۩])/g, to: '$1', ours: 0, tanzil: 20 },
