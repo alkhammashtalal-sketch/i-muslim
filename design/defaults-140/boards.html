@@ -1,0 +1,476 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1.4.0 «ready from the first open» boards</title>
+<!-- Static boards for «كل شيء يعمل من أول فتح» (1.4.0; relay/w1/topics/talal-1210-2122.md §4), made from the Ramadan boards' frame (design/ramadan-140). Not app code:
+     the screens are drawn with the app's tokens (web/src/styles/tokens.css), the daily screens' card, row, chip and
+     button shapes (web/src/v2/daily/today.css, ramadan/ramadan.css), the night of «ضوء الوقت» (names/time-light.css)
+     and the paper light by day (names/paper-light.ts). Query: ?b=<board>&lang=ar|en&t=day|night&fs=<@fontsource URL>.
+     Rendered by render.mjs under a web lock; the ink check moves each framed label by its measured ink. -->
+<style>
+:root {
+  --bg: #f6f4ef; --card: #ffffff; --text: #1d1914; --muted: #696053; --faint: #a89e8c;
+  --primary: #1e3a6b; --on-primary: #ffffff; --azure: #1e3a6b; --gold-dark: #795d24; --gold: #c9a24a;
+  --border: #ebe5d9; --hairline: rgba(40, 30, 15, 0.05); --sh1: rgba(40, 30, 15, 0.04); --sh2: rgba(40, 30, 15, 0.07);
+  --track: #ebe6db; --green: #2f6b57; --green-bg: rgba(47, 107, 87, 0.09);
+  --tint-gold: rgba(250, 226, 168, 0.95); --tint-blue: rgba(210, 224, 247, 0.95); --soft-box: #faf7f0;
+  --backdrop: rgb(29 25 20 / 0.45); --sheet: #ffffff; --chip-on-text: #1e3a6b;
+  --font-ui: 'IBM Plex Sans Arabic', system-ui, sans-serif; --font-text: 'Amiri', 'IBM Plex Sans Arabic', serif;
+}
+[data-t='night'] {
+  --bg: #0f1f45; --card: rgba(6, 16, 46, 0.62); --text: #f3ead6; --muted: #c9cfe0; --faint: #9aa3bd;
+  --primary: #e2c27c; --on-primary: #0f1f45; --azure: #bcd0f7; --gold-dark: #e2c27c; --gold: #e2c27c;
+  --border: rgba(226, 194, 124, 0.38); --hairline: rgba(226, 194, 124, 0.38); --sh1: rgba(0, 0, 0, 0.18); --sh2: rgba(0, 0, 0, 0.22);
+  --track: rgba(201, 207, 224, 0.28); --green: #9fd8c2; --green-bg: rgba(159, 216, 194, 0.14);
+  --tint-gold: rgba(226, 194, 124, 0.22); --tint-blue: rgba(188, 208, 247, 0.16); --soft-box: rgba(6, 16, 46, 0.5);
+  --backdrop: rgb(2 8 24 / 0.55); --sheet: #12244f; --chip-on-text: #f3ead6;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { width: var(--bw, 390px); font-family: var(--font-ui); color: var(--text); background: #e9e4d8; -webkit-font-smoothing: antialiased; }
+[data-t='night'] body { background: #0a1530; }
+.boardrow { display: flex; gap: 0; }
+.screen { position: relative; width: 390px; overflow: hidden; background: var(--bg); isolation: isolate; }
+[data-t='night'] .screen { background: #0f1f45 var(--lapis) center / cover no-repeat; }
+.layers, .stars { position: absolute; inset: 0; pointer-events: none; z-index: 0; }
+.layers > i { position: absolute; inset: 0; }
+.stars > i { position: absolute; width: 2px; height: 2px; border-radius: 50%; background: #f6e7bf; box-shadow: 0 0 4px rgba(246, 231, 191, 0.8); }
+.content { position: relative; z-index: 1; }
+.head { display: flex; align-items: center; gap: 10px; padding: 12px 16px 8px; min-height: 62px; }
+.head h1 { margin: 0; flex: 1; font-size: 23px; font-weight: 500; line-height: 1.2; }
+.icbtn { width: 44px; height: 44px; flex: none; border-radius: 50%; border: 1px solid var(--border); background: var(--card); color: var(--text); display: flex; align-items: center; justify-content: center; }
+.icbtn svg { width: 20px; height: 20px; }
+[dir='ltr'] .flipx { transform: scaleX(-1); }
+.main { padding: 2px 16px 24px; display: flex; flex-direction: column; gap: 14px; }
+.card { background: var(--card); border-radius: 22px; border: 1px solid var(--hairline); box-shadow: 0 1px 2px var(--sh1), 0 12px 32px var(--sh2); }
+.pad { padding: 14px 16px; }
+.card h2, .h2 { margin: 0 0 4px; font-size: 14.5px; font-weight: 600; color: var(--gold-dark); line-height: 1.5; }
+.sect { margin: 6px 4px -4px; font-size: 14.5px; font-weight: 600; color: var(--gold-dark); }
+.list { padding: 4px 16px; }
+.row { display: flex; align-items: center; gap: 12px; min-height: 52px; padding: 8px 0; }
+.row + .row, .row + .sub, .sub + .row { border-top: 1px solid var(--border); }
+.rt { flex: 1; min-width: 0; }
+.rtt { display: block; font-size: 15.5px; font-weight: 500; line-height: 1.5; }
+.rts { display: block; font-size: 13px; color: var(--muted); line-height: 1.65; margin-top: 1px; }
+.rv { font-size: 15px; font-weight: 500; color: var(--muted); }
+.row > svg, .link > svg { width: 18px; height: 18px; flex: none; color: var(--muted); }
+.row > .rv { flex: none; white-space: nowrap; }
+.sub { padding: 8px 0 10px; }
+.sw { position: relative; width: 51px; height: 31px; flex: none; border-radius: 999px; background: var(--track); }
+.sw::after { content: ''; position: absolute; top: 2px; inset-inline-start: 2px; width: 27px; height: 27px; border-radius: 50%; background: #fff; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2); }
+.sw.on { background: var(--primary); }
+.sw.on::after { inset-inline-start: 22px; }
+[data-t='night'] .sw.on::after { background: #0f1f45; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+.chip { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); font-size: 14.5px; font-weight: 500; color: var(--text); }
+.chip.on { background: var(--tint-blue); border: 1.5px solid var(--primary); color: var(--chip-on-text); font-weight: 600; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 15.5px; font-weight: 500; }
+.btn.primary { border: 0; background: var(--primary); color: var(--on-primary); font-weight: 600; }
+.btn.wide { width: 100%; min-height: 50px; }
+.note { margin: 4px 0; font-size: 13.5px; line-height: 1.7; color: var(--muted); }
+.big { margin: 2px 0 6px; font-size: 22px; font-weight: 600; line-height: 1.4; }
+.count { display: flex; flex-direction: column; gap: 2px; margin: 8px 0; padding: 10px 12px; border-radius: 16px; background: var(--tint-blue); }
+.count .left { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.muted { color: var(--muted); font-size: 13px; }
+.quote { margin: 8px 0 6px; padding: 14px 16px; border-radius: 18px; background: var(--soft-box); border-inline-start: 3px solid var(--gold); font-family: var(--font-text); font-size: 21px; line-height: 2.05; text-align: center; }
+.meaning { margin: 4px 2px 8px; font-size: 14.5px; line-height: 1.75; }
+.badges { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.badge { display: inline-flex; align-items: center; justify-content: center; min-height: 28px; padding: 0 12px; border-radius: 999px; background: var(--green-bg); color: var(--green); font-size: 13px; font-weight: 600; }
+.src { font-size: 13px; color: var(--muted); line-height: 1.6; }
+.link { display: flex; align-items: center; gap: 10px; min-height: 56px; padding: 0 16px; }
+.link b { flex: 1; font-weight: 600; font-size: 15.5px; }
+.link svg { width: 18px; height: 18px; color: var(--muted); }
+table.rm { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 13px; font-variant-numeric: tabular-nums; }
+table.rm th, table.rm td { padding: 7px 4px; text-align: center; white-space: nowrap; border-bottom: 1px solid var(--border); }
+table.rm thead th { font-size: 12px; font-weight: 600; color: var(--gold-dark); vertical-align: bottom; line-height: 1.4; }
+table.rm .subh { display: block; font-weight: 400; color: var(--muted); font-size: 11px; }
+table.rm tr.today > * { background: rgba(250, 226, 168, 0.45); }
+[data-t='night'] table.rm tr.today > * { background: rgba(226, 194, 124, 0.2); }
+table.rm .strong { font-weight: 600; }
+.newtag { position: absolute; inset-inline-end: 10px; top: -9px; z-index: 3; padding: 1px 8px; border-radius: 999px; background: #f5d547; color: #3b2f00; font-size: 11px; font-weight: 700; line-height: 18px; }
+.rel { position: relative; }
+.caption { position: relative; z-index: 2; margin: 0; padding: 12px 16px 16px; background: rgba(255, 252, 240, 0.92); color: #3d342a; font-size: 12px; line-height: 1.7; border-top: 2px dashed #d8c58a; }
+[data-t='night'] .caption { background: rgba(5, 12, 32, 0.9); color: #dfe6f5; border-top-color: #7d6a3a; }
+.caption b { font-weight: 700; }
+.caption bdi { white-space: nowrap; }
+.caption .paths { display: block; margin-top: 4px; text-align: left; font-family: ui-monospace, Menlo, monospace; font-size: 11.5px; white-space: nowrap; }
+.stamp { display: inline-block; margin: 0 0 6px; padding: 3px 12px; border-radius: 8px; border: 2px solid #b5523a; color: #b5523a; font-weight: 700; font-size: 13px; background: rgba(255, 255, 255, 0.85); }
+[data-t='night'] .stamp { background: rgba(10, 21, 48, 0.85); color: #f0a48f; border-color: #f0a48f; }
+.dim { position: absolute; inset: 0; background: var(--backdrop); z-index: 2; }
+.sheetwrap { position: relative; z-index: 3; margin-top: -24px; }
+.sheet { background: var(--sheet); border-radius: 26px 26px 0 0; padding: 8px 16px 22px; box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.18); }
+[data-t='night'] .sheet { border-top: 1px solid var(--border); }
+.grab { width: 40px; height: 5px; border-radius: 3px; background: var(--track); margin: 4px auto 10px; }
+.sheet h3 { margin: 0 0 8px; font-size: 18px; font-weight: 600; text-align: center; }
+.sheethead { display: flex; align-items: center; gap: 8px; }
+.sheethead h3 { flex: 1; }
+/* the tiles of «يومك» (shortcuts.css, yourday.css .yd-kgrid, the ringed medallions of the locked first screen) */
+.kgrid { padding: 12px 12px 6px; border: 1px solid var(--border); border-radius: 22px; background: var(--card); box-shadow: 0 1px 2px var(--sh1), 0 10px 26px var(--sh2); }
+.ydhead { display: flex; align-items: center; justify-content: space-between; margin: 0 4px 10px; }
+.ydhead h2 { margin: 0; font-family: var(--font-text); font-size: 28px; font-weight: 700; color: var(--primary); }
+[data-t='night'] .ydhead h2 { color: var(--text); }
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.tile { display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 108px; }
+.medal { position: relative; width: 76px; height: 76px; border-radius: 50%; background: radial-gradient(circle, #1b2d57 0 60%, #13234a 61% 100%); box-shadow: inset 0 0 0 2px #c9a04e, 0 2px 6px rgba(0, 0, 0, 0.18); }
+.medal::before { content: ''; position: absolute; inset: 4px; border-radius: 50%; background: repeating-conic-gradient(from 0deg, #c9a04e 0deg 1.6deg, transparent 1.6deg 11.25deg); -webkit-mask: radial-gradient(circle, transparent 0 27px, #000 28px 33px, transparent 34px); mask: radial-gradient(circle, transparent 0 27px, #000 28px 33px, transparent 34px); }
+.disc { position: absolute; inset: 14px; border-radius: 50%; background: #f3ead6; box-shadow: inset 0 0 0 1.5px #c9a04e; color: #1e3a6b; display: flex; align-items: center; justify-content: center; }
+.disc svg { width: 24px; height: 24px; }
+.disc .allah { font-family: var(--font-text); font-size: 25px; font-weight: 700; line-height: 1; }
+.tile .lab { font-size: 13.5px; font-weight: 500; text-align: center; line-height: 1.35; }
+.tile.moved .medal { box-shadow: inset 0 0 0 2px #c9a04e, 0 0 0 3px #f5d547, 0 2px 6px rgba(0, 0, 0, 0.18); }
+.alltiles { display: block; min-height: 44px; margin: 4px auto 0; padding: 0 16px; text-align: center; color: var(--primary); font-size: 14px; font-weight: 600; line-height: 44px; }
+.paneltitle { margin: 0; padding: 10px 16px 0; font-size: 15px; font-weight: 700; color: var(--gold-dark); }
+/* lock screen, widgets, watch */
+.lock { position: relative; padding: 18px 16px 24px; text-align: center; }
+.lock .date { font-size: 17px; font-weight: 500; opacity: 0.9; }
+.lock .clock { font-size: 82px; font-weight: 600; line-height: 1.05; margin: 0 0 18px; letter-spacing: -1px; }
+.alarm { margin: 10px 0 0; padding: 16px; border-radius: 28px; background: rgba(255, 255, 255, 0.6); backdrop-filter: blur(12px); text-align: start; box-shadow: 0 8px 26px rgba(0, 0, 0, 0.12); }
+[data-t='night'] .alarm { background: rgba(20, 34, 72, 0.72); }
+.alarm .t { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--muted); }
+.alarm .t svg { width: 20px; height: 20px; color: var(--primary); }
+.alarm .n { font-size: 30px; font-weight: 600; margin: 6px 0 6px; line-height: 1.5; }
+.alarm .s { font-size: 15px; color: var(--muted); margin: 0 0 14px; }
+.alarm .acts { display: flex; gap: 10px; }
+.alarm .acts .btn { flex: 1; min-height: 54px; font-size: 17px; }
+.sysnote { margin: 10px 4px 0; font-size: 11.5px; color: var(--muted); }
+.wgrid { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; padding: 6px 0; }
+.wsmall { width: 158px; height: 158px; border-radius: 22px; padding: 14px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14); }
+.wmed { width: 338px; height: 158px; border-radius: 22px; padding: 14px 16px; display: flex; gap: 14px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14); }
+.wpaper { background: #f1e6cc; color: #1b3466; }
+.wpaper .wt { color: #94712c; }
+.wsky { background: radial-gradient(circle at 80% 10%, #1d4a95, #163a7c 45%, #13306b); color: #f3ead6; }
+.wsky .wt { color: #e2c27c; }
+.wt { font-size: 13px; font-weight: 600; }
+.wcount { font-size: 30px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; direction: ltr; }
+.wsub { font-size: 13px; opacity: 0.9; }
+.wdays { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 6px; border-inline-start: 1px solid rgba(201, 160, 78, 0.5); padding-inline-start: 14px; font-size: 13px; }
+.wdays span { display: flex; justify-content: space-between; }
+.lockacc { display: flex; gap: 12px; justify-content: center; align-items: center; margin-top: 4px; }
+.acc-rect { width: 170px; height: 72px; border-radius: 16px; padding: 8px 12px; background: rgba(255, 255, 255, 0.22); color: #fff; display: flex; flex-direction: column; justify-content: center; }
+.acc-circ { width: 72px; height: 72px; border-radius: 50%; background: rgba(255, 255, 255, 0.22); color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 11px; }
+.acc-rect b, .acc-circ b { font-size: 20px; font-weight: 600; direction: ltr; }
+.lockbg { border-radius: 26px; padding: 14px 0 16px; background: linear-gradient(180deg, #2a4d8f, #13306b); }
+.watch { width: 198px; height: 242px; margin: 0 auto; border-radius: 52px; background: #000; border: 8px solid #2b2b2e; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3); padding: 18px 14px; color: #f3ead6; display: flex; flex-direction: column; gap: 10px; }
+.wc-rect { border-radius: 14px; background: #1a2e55; padding: 8px 10px; }
+.wc-rect .k { font-size: 11px; color: #e2c27c; font-weight: 600; }
+.wc-rect .v { font-size: 22px; font-weight: 600; color: #f1d391; direction: ltr; text-align: start; }
+.wc-rect .w { font-size: 11px; color: #dfe6f5; }
+.wc-row { display: flex; justify-content: space-between; align-items: center; }
+.wc-circ { width: 54px; height: 54px; border-radius: 50%; background: #1a2e55; box-shadow: inset 0 0 0 3px #e2c27c; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 9.5px; color: #e2c27c; }
+.wc-circ b { font-size: 13px; color: #f1d391; direction: ltr; }
+.wtime { font-size: 30px; font-weight: 600; text-align: center; direction: ltr; }
+.piece { margin: 4px 0 2px; font-size: 12.5px; font-weight: 600; color: var(--gold-dark); text-align: center; }
+/* the system's rating sheet (drawn for the board only; its words are Apple's) */
+.rate { position: relative; z-index: 3; width: 290px; margin: -380px auto 0; border-radius: 16px; background: rgba(245, 245, 247, 0.96); color: #111; text-align: center; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3); overflow: hidden; }
+[data-t='night'] .rate { background: rgba(44, 44, 48, 0.97); color: #f2f2f2; }
+.rate img { width: 60px; height: 60px; border-radius: 14px; margin: 18px auto 6px; display: block; }
+.rate .q { font-size: 17px; font-weight: 600; margin: 0 14px 2px; }
+.rate .d { font-size: 13px; margin: 0 14px 10px; opacity: 0.85; }
+.rate .stars5 { font-size: 26px; letter-spacing: 6px; color: #0a84ff; padding: 6px 0 12px; border-bottom: 1px solid rgba(127, 127, 127, 0.3); direction: ltr; }
+.rate .nn { padding: 12px; font-size: 17px; color: #0a84ff; }
+.goal { display: flex; align-items: center; gap: 12px; padding: 12px 0; }
+.goal + .goal { border-top: 1px solid var(--border); }
+.tick { width: 30px; height: 30px; flex: none; border-radius: 50%; border: 2px solid var(--primary); display: flex; align-items: center; justify-content: center; color: var(--on-primary); }
+.tick.on { background: var(--primary); }
+.tick svg { width: 18px; height: 18px; }
+.bar { height: 6px; border-radius: 3px; background: var(--track); margin-top: 6px; overflow: hidden; }
+.bar > i { display: block; height: 100%; background: var(--gold); }
+/* defaults-140: the journey's own pieces, with the same tokens */
+.jhead { padding: 26px 20px 6px; text-align: center; }
+.jhead h1 { margin: 8px 0 6px; font-size: 25px; font-weight: 600; line-height: 1.45; }
+.jhead .lead { margin: 0 auto; max-width: 330px; font-size: 15px; line-height: 1.8; color: var(--muted); }
+.jmark { display: inline-flex; width: 52px; height: 52px; border-radius: 50%; align-items: center; justify-content: center; background: var(--tint-gold); color: var(--gold-dark); }
+.jmark svg { width: 28px; height: 28px; }
+.okmark { width: 26px; height: 26px; flex: none; border-radius: 50%; background: var(--green-bg); color: var(--green); display: flex; align-items: center; justify-content: center; }
+.okmark svg { width: 16px; height: 16px; }
+.onrow { min-height: 46px; padding: 6px 0; }
+.pic { width: 36px; height: 36px; flex: none; border-radius: 50%; background: var(--tint-blue); color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.pic.gold { background: var(--tint-gold); color: var(--gold-dark); }
+.pic svg { width: 20px; height: 20px; }
+.acts2 { display: flex; flex-direction: column; gap: 10px; margin-top: 4px; }
+.btn.ghost { border: 0; background: transparent; color: var(--primary); font-weight: 600; }
+.center { text-align: center; }
+.stepbar { display: flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 0 0; }
+.stepdots { display: inline-flex; gap: 6px; }
+.stepdots i { width: 8px; height: 8px; border-radius: 50%; background: var(--track); }
+.stepdots i.on { background: var(--primary); }
+.steptx { font-size: 13px; color: var(--muted); }
+.sysalert { position: absolute; z-index: 4; left: 50%; top: 300px; transform: translateX(-50%); width: 270px; border-radius: 14px; background: rgba(242, 242, 247, 0.97); color: #111; text-align: center; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3); overflow: hidden; font-family: -apple-system, 'IBM Plex Sans Arabic', system-ui, sans-serif; }
+[data-t='night'] .sysalert { background: rgba(44, 44, 48, 0.97); color: #f2f2f2; }
+.sysalert .q { font-size: 17px; font-weight: 600; margin: 18px 16px 4px; line-height: 1.4; }
+.sysalert .d { font-size: 13px; margin: 0 16px 16px; line-height: 1.45; opacity: 0.85; }
+.sysalert .b2 { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid rgba(127, 127, 127, 0.3); }
+.sysalert .b2 span { padding: 12px 6px; font-size: 17px; color: #0a84ff; }
+.sysalert .b2 span + span { border-inline-start: 1px solid rgba(127, 127, 127, 0.3); }
+.sysalert .b2 .strong { font-weight: 600; }
+.softcard { background: var(--tint-gold); }
+[data-t='night'] .softcard { background: rgba(226, 194, 124, 0.16); }
+.crow { display: flex; align-items: flex-start; gap: 12px; }
+.ctext { margin: 2px 0 0; font-size: 15px; line-height: 1.75; }
+.cbtns { margin-top: 12px; }
+.nextp .rtt, .nextp .rv { color: var(--primary); font-weight: 600; }
+html.measure .okmark, html.measure .pic, html.measure .jmark, html.measure .stepdots { background: transparent !important; }
+html.measure .sysalert { visibility: hidden !important; }
+/* the ink measure: only the letters and the drawings, black on white, for the pixels of each framed label */
+html.measure * { background: transparent !important; box-shadow: none !important; border-color: transparent !important; text-shadow: none !important; color: #000 !important; outline: none !important; backdrop-filter: none !important; }
+html.measure body, html.measure .screen { background: #fff !important; }
+html.measure .stars, html.measure .layers, html.measure img, html.measure .newtag, html.measure .sw, html.measure .medal::before, html.measure .bar { visibility: hidden !important; }
+html.measure .medal::before { display: none !important; }
+html.measure .chip.on { border-color: transparent !important; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script>
+const Q = new URLSearchParams(location.search)
+const B = Q.get('b') || 'journey'
+const L = Q.get('lang') === 'en' ? 'en' : 'ar'
+const T = Q.get('t') === 'night' ? 'night' : 'day'
+const FS = Q.get('fs') || '../../web/node_modules/@fontsource'
+const ART = Q.get('art') || '../../web/public/art'
+const AR = L === 'ar'
+document.documentElement.lang = L
+document.documentElement.dir = AR ? 'rtl' : 'ltr'
+document.documentElement.dataset.t = T
+document.documentElement.style.setProperty('--lapis', `url('${ART}/sky-lapis.png')`)
+for (const w of [400, 500, 600, 700]) addCss(`${FS}/ibm-plex-sans-arabic/${w}.css`)
+for (const w of [400, 700]) addCss(`${FS}/amiri/${w}.css`)
+function addCss(href) { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = href; document.head.appendChild(l) }
+
+// digits and times as the app writes them (Arabic-Indic digits in Arabic)
+const D = (s) => (AR ? String(s).replace(/[0-9]/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d]) : String(s))
+const tm = (h, m) => (AR ? D(`${h > 12 ? h - 12 : h}:${String(m).padStart(2, '0')}`) + (h >= 12 ? ' م' : ' ص') : `${h > 12 ? h - 12 : h}:${String(m).padStart(2, '0')} ${h >= 12 ? 'PM' : 'AM'}`)
+const t2 = (ar, en) => (AR ? ar : en)
+
+const IC = {
+  back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flipx"><path d="m9 5 7 7-7 7"/></svg>',
+  close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  chev: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="flipx2"><path d="m15 5-7 7 7 7"/></svg>',
+  alarm: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7.5"/><path d="M12 9v4l2.5 2M4.5 4.5 7 2.5M19.5 4.5 17 2.5"/></svg>',
+  check: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
+  mihrab: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 20.5h15"/><path d="M6 20.5V11c0-3.1 2.6-5.5 6-7.5 3.4 2 6 4.4 6 7.5v9.5"/><path d="M9.5 20.5v-7c0-1.7 1-3 2.5-4 1.5 1 2.5 2.3 2.5 4v7"/></svg>',
+  drop: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.8c-3.1 4-5.6 7-5.6 10.1a5.6 5.6 0 0 0 11.2 0c0-3.1-2.5-6.1-5.6-10.1Z"/><path d="M9.4 14.4a2.7 2.7 0 0 0 2.4 2.6"/></svg>',
+  hands: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 20v-3.2L4.6 13a1.6 1.6 0 0 1 2.5-2l2.4 2.9V7.5a1.3 1.3 0 0 1 2.5 0v6"/><path d="M16.5 20v-3.2l2.9-3.8a1.6 1.6 0 0 0-2.5-2l-2.4 2.9V7.5a1.3 1.3 0 0 0-2.5 0"/></svg>',
+  target: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="4.8"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>',
+}
+const ink = (html) => `<span class="ink">${html}</span>`
+const sw = (on) => `<span class="sw${on ? ' on' : ''}" aria-hidden="true"></span>`
+const chip = (label, on) => `<span class="chip" data-ink${on ? ' data-on' : ''}>${ink(label)}</span>`.replace('class="chip"', `class="chip${on ? ' on' : ''}"`)
+const btn = (label, cls = '') => `<span class="btn ${cls}" data-ink>${ink(label)}</span>`
+const icbtn = (svg) => `<span class="icbtn" data-ink>${ink(svg)}</span>`
+const head = (title, close) => `<div class="head">${close ? '' : icbtn(IC.back)}<h1>${title}</h1>${close ? icbtn(IC.close) : ''}</div>`
+const NEW = t2('جديد', 'New')
+const newtag = `<span class="newtag">${NEW}</span>`
+const caption = (html) => `<p class="caption">${html}</p>`
+const REVIEW = t2('الشارات الصفراء «جديد» للمراجعة فقط، ولا تظهر في التطبيق.', 'The yellow «New» tags are for review only and do not appear in the app.')
+const LIGHT = T === 'day' ? t2('نهارًا: ورق بضوء الوقت', 'Day: paper in the time’s light') : t2('ليلًا: سماء ونجوم ونص بلون الورق', 'Night: sky, stars, text in the paper’s colour')
+
+// ——— the boards: «كل شيء يعمل من أول فتح» (1.4.0, defaults-140) ———
+// The words are the app's own (web/src/native/journey-strings.ts JOURNEY_TEXT, ar and en).
+const BOARDS = {}
+const J = AR ? {
+  title: 'جاهز من أول فتح', lead: 'شغّلنا لك ما يحتاجه يومك. اسمح بما يلي، ويسألك الجوال عن كل إذن على حدة.', onTitle: 'يعمل الآن',
+  onAdhan: 'الأذان للصلوات الخمس', onAdhkar: 'تذكير أذكار الصباح والمساء', onReminders: 'تذكير الجمعة وأيام الصيام والمواسم', onName: 'اسم من أسماء الله كل يوم',
+  permTitle: 'ما نحتاج إذنك فيه', location: 'الموقع', locationWhy: 'للمواقيت والقبلة، ويبقى موقعك على جهازك.', notifications: 'التنبيهات', notificationsWhy: 'ليصلك الأذان والتذكير في وقتهما.',
+  alarms: 'المنبّهات', alarmsWhy: 'ليُسمع الأذان ولو كان الجوال صامتًا.', exact: 'المنبّهات والتذكيرات', exactWhy: 'ليأتي الأذان في دقيقته، وتُفتح لها صفحة الإعدادات.',
+  fajrOn: 'منبّه الفجر: مفعّل', fajrWhy: 'يرنّ وقت الفجر ولو كان الجوال صامتًا، وتطفئه هنا بلمسة.', start: 'موافق، ابدأ', later: 'لاحقًا', changeLater: 'وتغيّر كل ذلك متى شئت من الإعدادات.',
+  step: (n, t) => `${D(n)} من ${D(t)}`, upgradeTitle: 'جديد: يعمل من أول فتح', upgradeLead: 'شغّلنا ما لم تغيّره من قبل، وما اخترته بنفسك بقي كما هو.',
+  cardOpen: 'فعّل من الإعدادات', cardLater: 'ليس الآن', cardNotifications: 'التنبيهات مطفأة لهذا التطبيق، فلا يصلك الأذان.',
+} : {
+  title: 'Ready from the first open', lead: 'We have turned on what your day needs. Allow the following; your phone asks about each one in turn.', onTitle: 'On now',
+  onAdhan: 'The adhan for the five prayers', onAdhkar: 'Morning and evening adhkar reminders', onReminders: 'Reminders for Friday, fasting days and the seasons', onName: 'A Name of Allah each day',
+  permTitle: 'What we need your permission for', location: 'Location', locationWhy: 'For prayer times and the qibla. Your location stays on your phone.', notifications: 'Notifications', notificationsWhy: 'So the adhan and the reminders reach you on time.',
+  alarms: 'Alarms', alarmsWhy: 'So the adhan is heard even when the phone is on silent.', exact: 'Alarms & reminders', exactWhy: 'So the adhan comes at its exact minute. Its settings page opens.',
+  fajrOn: 'Fajr alarm: on', fajrWhy: 'Rings at Fajr even when the phone is on silent. Turn it off here with one tap.', start: 'OK, start', later: 'Later', changeLater: 'You can change any of this in Settings.',
+  step: (n, t) => `${n} of ${t}`, upgradeTitle: 'New: ready from the first open', upgradeLead: 'We turned on what you had never changed. What you chose yourself stays as it was.',
+  cardOpen: 'Turn on in Settings', cardLater: 'Not now', cardNotifications: 'Notifications are off for this app, so the adhan cannot reach you.',
+}
+IC.pin = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg>'
+IC.bell = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 16.5V11a5.5 5.5 0 0 1 11 0v5.5l1.5 1.8H5l1.5-1.8Z"/><path d="M10 20.3a2.2 2.2 0 0 0 4 0"/></svg>'
+IC.moon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10Z"/></svg>'
+const tick = `<span class="okmark" aria-hidden="true">${IC.check}</span>`
+const onRow = (label) => `<div class="row onrow">${tick}<span class="rt"><span class="rtt">${label}</span></span></div>`
+const permRow = (icon, name, why) => `<div class="row"><span class="pic" aria-hidden="true">${icon}</span><span class="rt"><span class="rtt">${name}</span><span class="rts">${why}</span></span></div>`
+const fajrCard = () => `<section class="card list rel">${newtag}<div class="row"><span class="pic gold" aria-hidden="true">${IC.alarm}</span><span class="rt"><span class="rtt">${J.fajrOn}</span><span class="rts">${J.fajrWhy}</span></span>${sw(true)}</div></section>`
+const actions = () => `<div class="acts2">${btn(J.start, 'primary wide')}${btn(J.later, 'ghost wide')}<p class="note center">${J.changeLater}</p></div>`
+const intro = (title, lead) => `<div class="jhead"><span class="jmark" aria-hidden="true">${IC.mihrab}</span><h1>${title}</h1><p class="lead">${lead}</p></div>`
+const onCard = (items) => `<p class="sect">${J.onTitle}</p><section class="card list">${items.map(onRow).join('')}</section>`
+const ALL_ON = [J.onAdhan, J.onAdhkar, J.onReminders, J.onName]
+
+BOARDS['journey'] = { light: 'morning', html: () => `
+${intro(J.title, J.lead)}
+<div class="main">
+  ${onCard(ALL_ON)}
+  ${fajrCard()}
+  <p class="sect">${J.permTitle}</p>
+  <section class="card list">
+    ${permRow(IC.pin, J.location, J.locationWhy)}
+    ${permRow(IC.bell, J.notifications, J.notificationsWhy)}
+    ${permRow(IC.alarm, J.alarms, J.alarmsWhy)}
+  </section>
+  ${actions()}
+</div>
+${caption(`<b>${t2('رحلة الترحيب بعد «ابدأ» (آيفون، iOS 26)', 'The welcome journey after «Start» (iPhone, iOS 26)')}</b> · ${LIGHT}. ${t2('خطوة مستقلة بعد صفحة الترحيب، فلا تتغير صفحة الترحيب ولا أول شاشة في «يومك». «موافق، ابدأ» يطلب الموقع ثم التنبيهات ثم المنبّهات، كلٌّ بنافذة النظام بالتتابع. «منبّه الفجر: مفعّل» يُطفأ بلمسة قبل الضغط. «لاحقًا» لا يطلب شيئًا. في الأقدم من iOS 26 لا صف للمنبّهات ولا لمنبّه الفجر.', 'Its own step after the welcome page, so neither the welcome page nor the first screen of «Your day» changes. «OK, start» asks for location, then notifications, then alarms, each in the system’s own prompt, one after another. «Fajr alarm: on» turns off with one tap before pressing. «Later» asks nothing. Before iOS 26 there is no alarms row and no Fajr alarm.')} ${REVIEW}`)}
+` }
+
+BOARDS['journey-prompt'] = { light: 'morning', html: () => `
+<div class="stepbar"><span class="stepdots"><i class="on"></i><i class="on"></i><i></i></span><span class="steptx">${J.step(2, 3)}</span></div>
+${intro(J.title, J.lead)}
+<div class="main" style="min-height:430px">
+  ${onCard(ALL_ON.slice(0, 2))}
+</div>
+<div class="dim"></div>
+<div class="sysalert">
+  <div class="q">${t2('يودّ «مسلم» أن يرسل إليك إشعارات', '“Muslim” Would Like to Send You Notifications')}</div>
+  <div class="d">${t2('قد تتضمن الإشعارات تنبيهات وأصواتًا وشارات أيقونات. ويمكن تهيئتها في الإعدادات.', 'Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.')}</div>
+  <div class="b2"><span>${t2('عدم السماح', 'Don’t Allow')}</span><span class="strong">${t2('سماح', 'Allow')}</span></div>
+</div>
+${caption(`<b>${t2('الخطوة الثانية: نافذة النظام', 'Step two: the system’s prompt')}</b> · ${LIGHT}. ${t2('النافذة يرسمها iOS بكلماته، ولا تظهر التالية حتى يجيب المستخدم. أعلى الشاشة «٢ من ٣». الرفض يُسجَّل ولا يُعاد السؤال، ويظهر لاحقًا بطاقة لطيفة.', 'iOS draws the prompt in its own words; the next does not appear until the person answers. «2 of 3» at the top. A refusal is recorded and never asked again; it shows later as a gentle card.')} ${REVIEW}`)}
+` }
+
+BOARDS['journey-update'] = { light: 'asr', html: () => `
+${intro(J.upgradeTitle, J.upgradeLead)}
+<div class="main">
+  <p class="sect">${J.onTitle}</p>
+  <section class="card list">
+    <div class="row"><span class="rt"><span class="rtt">${J.onAdhkar}</span></span>${sw(true)}</div>
+    <div class="row"><span class="rt"><span class="rtt">${J.onName}</span></span>${sw(true)}</div>
+  </section>
+  ${fajrCard()}
+  <p class="sect">${J.permTitle}</p>
+  <section class="card list">
+    ${permRow(IC.alarm, J.alarms, J.alarmsWhy)}
+  </section>
+  ${actions()}
+</div>
+${caption(`<b>${t2('لمن حدّث من 1.3.4', 'For someone updating from 1.3.4')}</b> · ${LIGHT}. ${t2('يظهر مرة واحدة. لا يعرض إلا ما لم يلمسه المستخدم قط (هنا: الأذكار واسم اليوم)، ولكل منها مفتاح إطفاء. وما اختاره بنفسه لا يظهر ولا يتغير. ولا يُشغَّل الجديد حتى يضغط «موافق، ابدأ». ولا يُسأل إلا عن إذن لم يُجب عنه من قبل.', 'Shown once. It lists only what the person never touched (here: the adhkar and the Name of the day), each with its own switch. What they chose themselves is neither shown nor changed. Nothing new starts until «OK, start». Only permissions never answered are asked.')} ${REVIEW}`)}
+` }
+
+const prayerRows = () => {
+  const P = AR ? [['الفجر', tm(5, 12)], ['الشروق', tm(6, 34)], ['الظهر', tm(11, 54)], ['العصر', tm(14, 54)], ['المغرب', tm(17, 14)], ['العشاء', tm(18, 44)]] : [['Fajr', tm(5, 12)], ['Sunrise', tm(6, 34)], ['Dhuhr', tm(11, 54)], ['Asr', tm(14, 54)], ['Maghrib', tm(17, 14)], ['Isha', tm(18, 44)]]
+  return P.map(([n, t], i) => `<div class="row${i === 3 ? ' nextp' : ''}"><span class="rt"><span class="rtt">${n}</span></span><span class="rv">${t}</span></div>`).join('')
+}
+BOARDS['card-off'] = { light: 'asr', html: () => `
+${head(t2('المواقيت', 'Prayer times'))}
+<div class="main">
+  <section class="card pad rel softcard">${newtag}
+    <div class="crow"><span class="pic" aria-hidden="true">${IC.bell}</span><p class="ctext">${J.cardNotifications}</p></div>
+    <div class="chips cbtns">${btn(J.cardOpen, 'primary')}${btn(J.cardLater)}</div>
+  </section>
+  <section class="card list">${prayerRows()}</section>
+</div>
+${caption(`<b>${t2('بطاقة «فعّل من الإعدادات» بعد رفض إذن', 'The «Turn on in Settings» card after a refusal')}</b> · ${LIGHT}. ${t2('في صفحة المواقيت (لا في أول شاشة «يومك» المقفلة)، من اليوم التالي للرحلة، بطاقة واحدة في اليوم. «ليس الآن» يخفيها نهائيًا، وتبقى حالة الإذن في صف الإعدادات. ولكل إذن نصه: الموقع (مع «اختر مدينتك»)، والمنبّهات، و«المنبّهات والتذكيرات» في أندرويد.', 'On the prayer times page (not the locked first screen of «Your day»), from the day after the journey, one card a day. «Not now» hides it for good; the settings row still shows the permission’s state. Each permission has its own words: location (with «Choose your city»), alarms, and Android’s «Alarms & reminders».')} ${REVIEW}`)}
+` }
+
+BOARDS['journey-android'] = { light: 'morning', html: () => `
+${intro(J.title, J.lead)}
+<div class="main">
+  ${onCard(ALL_ON)}
+  <p class="sect">${J.permTitle}</p>
+  <section class="card list">
+    ${permRow(IC.pin, J.location, J.locationWhy)}
+    ${permRow(IC.bell, J.notifications, J.notificationsWhy)}
+    ${permRow(IC.alarm, J.exact, J.exactWhy)}
+  </section>
+  ${actions()}
+</div>
+${caption(`<b>${t2('رحلة الترحيب في أندرويد', 'The welcome journey on Android')}</b> · ${LIGHT}. ${t2('الموقع والتنبيهات نافذتا النظام. «المنبّهات والتذكيرات» ليست نافذة بل صفحة في الإعدادات (أندرويد 12 فما بعد)، تُفتح من الضغطة نفسها ويُقرأ جوابها عند العودة؛ وبدونها قد يتأخر الأذان دقائق. «عدم الإزعاج» بطاقة لاحقة فقط. لا منبّه فجر بنظام آبل هنا.', 'Location and notifications are system prompts. «Alarms & reminders» is not a prompt but a settings page (Android 12 and later), opened by the same tap and read again on return; without it the adhan may come minutes late. «Do Not Disturb» is a later card only. No Apple-style Fajr alarm here.')} ${REVIEW}`)}
+` }
+
+const board = BOARDS[B]
+if (!board) throw new Error('no board ' + B)
+const root = document.getElementById('root')
+if (board.wide) {
+  document.documentElement.style.setProperty('--bw', '780px')
+  root.innerHTML = board.html()
+} else {
+  root.innerHTML = `<div class="screen"><div class="layers"></div><div class="stars"></div><div class="content">${board.html()}</div></div>`
+}
+
+// the time's light: paper-light.ts by day (k = 390 / 328), SkyLight's night by night (time-light.ts)
+const k = 390 / 328
+const at = (x) => (AR ? 1 - x : x)
+const pc = (x) => `${Math.round(x * 10000) / 100}%`
+const radial = (r, x, y, c) => `radial-gradient(circle ${Math.round(r)}px at ${pc(x)} ${pc(y)}, ${c.join(', ')})`
+function paperLayers(light) {
+  switch (light) {
+    case 'fajr': return [['linear-gradient(0deg, rgba(150, 170, 222, 0.36) 0%, rgba(150, 170, 222, 0) 62%)', 'multiply']]
+    case 'morning': return [[radial(260 * k, at(0.12), 0.16, ['rgba(255, 240, 205, 0.8)', 'rgba(255, 240, 205, 0)']), 'screen'], [radial(300 * k, at(1), 1, ['rgba(196, 176, 140, 0.25)', 'rgba(196, 176, 140, 0)']), 'multiply']]
+    case 'asr': return [[radial(300 * k, at(0.94), 0.88, ['rgba(236, 160, 80, 0.42)', 'rgba(236, 160, 80, 0)']), 'multiply']]
+    default: return []
+  }
+}
+for (const scr of document.querySelectorAll('.screen')) {
+  const layers = scr.querySelector('.layers')
+  const list = T === 'night' ? [['linear-gradient(180deg, rgba(10, 22, 64, 0.42) 0%, rgba(10, 22, 64, 0.1) 100%)', 'normal']] : paperLayers(board.light)
+  layers.innerHTML = list.map(([bg, blend]) => `<i style="background:${bg};mix-blend-mode:${blend}"></i>`).join('')
+}
+
+// the stars, by night: a fixed seed, and none over a card, a text or a control (the widget's rule: clear of every text)
+function stars() {
+  if (T !== 'night') return
+  let s = 6
+  const rnd = () => ((s = (s * 16807) % 2147483647) / 2147483647)
+  for (const scr of document.querySelectorAll('.screen')) {
+    const box = scr.getBoundingClientRect()
+    const avoid = [...scr.querySelectorAll('.card, .jhead, .stepbar, .acts2, .sysalert, .kgrid, .head, .sect, .note, .piece, .caption, .sheet, .lock > *, .wgrid, .lockbg, .watch, .paneltitle, .ydhead, .rate, .dim')].map((e) => e.getBoundingClientRect())
+    const out = []
+    for (let i = 0; i < 260 && out.length < 46; i++) {
+      const x = rnd() * box.width, y = rnd() * box.height
+      const hit = avoid.some((r) => x > r.left - box.left - 6 && x < r.right - box.left + 6 && y > r.top - box.top - 6 && y < r.bottom - box.top + 6)
+      if (!hit) out.push(`<i style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px;opacity:${(0.45 + rnd() * 0.5).toFixed(2)};transform:scale(${(0.7 + rnd() * 0.9).toFixed(2)})"></i>`)
+    }
+    scr.querySelector('.stars').innerHTML = out.join('')
+  }
+}
+// Latin runs (paths, product names) inside an Arabic caption keep their own direction (CLAUDE.md §8, bidi)
+if (AR) for (const cap of document.querySelectorAll('.caption')) {
+  const walk = document.createTreeWalker(cap, NodeFilter.SHOW_TEXT)
+  const nodes = []
+  for (let n = walk.nextNode(); n; n = walk.nextNode()) if (!n.parentElement.closest('bdi') && /[A-Za-z]/.test(n.data)) nodes.push(n)
+  for (const n of nodes) {
+    const span = document.createElement('span')
+    span.innerHTML = n.data.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/[A-Za-z][A-Za-z0-9._\/\- ]*[A-Za-z0-9]/g, (m) => `<bdi dir="ltr">${m}</bdi>`)
+    n.replaceWith(...span.childNodes)
+  }
+}
+// No two texts touch (CLAUDE.md §8): every line box of each text, and each drawing, against every other in the same
+// row or card; a pair that intersects by more than half a pixel each way is reported.
+window.__overlaps = () => {
+  const out = []
+  const scopes = document.querySelectorAll('.row, .sub, .goal, .link, .count, .sheethead, .head, .ydhead, .jhead, .crow, .stepbar, .acts2, .tile, .alarm, .wsmall, .wmed, .acc-rect, .wc-rect')
+  for (const sc of scopes) {
+    const boxes = []
+    const walk = document.createTreeWalker(sc, NodeFilter.SHOW_TEXT)
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      if (!n.data.trim() || n.parentElement.closest('.newtag')) continue
+      const r = document.createRange(); r.selectNodeContents(n)
+      for (const b of r.getClientRects()) if (b.width > 0.5 && b.height > 0.5) boxes.push({ b, who: n.data.trim().slice(0, 24), node: n })
+    }
+    for (const svg of sc.querySelectorAll(':scope > svg, :scope > span > svg')) { const b = svg.getBoundingClientRect(); boxes.push({ b, who: 'svg', node: svg }) }
+    for (let i = 0; i < boxes.length; i++) for (let j = i + 1; j < boxes.length; j++) {
+      const a = boxes[i], c = boxes[j]
+      if (a.node === c.node) continue
+      const w = Math.min(a.b.right, c.b.right) - Math.max(a.b.left, c.b.left), h = Math.min(a.b.bottom, c.b.bottom) - Math.max(a.b.top, c.b.top)
+      if (w > 0.5 && h > 0.5) out.push({ a: a.who, b: c.who, w: +w.toFixed(1), h: +h.toFixed(1) })
+    }
+  }
+  return out
+}
+window.__ready = (async () => {
+  await document.fonts.ready
+  await Promise.all(['400', '500', '600', '700'].map((w) => document.fonts.load(`${w} 16px "IBM Plex Sans Arabic"`, 'مسلم Muslim')))
+  await Promise.all(['400', '700'].map((w) => document.fonts.load(`${w} 20px "Amiri"`, 'ذهب الظمأ ﷲ')))
+  await document.fonts.ready
+  stars()
+  return true
+})()
+// the frames to centre by ink, in page pixels
+window.__frames = () => [...document.querySelectorAll('[data-ink]')].map((e, i) => { e.dataset.inkId = i; const r = e.getBoundingClientRect(); return { id: i, x: r.left, y: r.top, w: r.width, h: r.height, label: e.textContent.trim().slice(0, 40) } })
+window.__shift = (moves) => { for (const m of moves) { const e = document.querySelector(`[data-ink-id="${m.id}"] > .ink`); if (e) e.style.transform = `translate(${m.dx.toFixed(2)}px, ${m.dy.toFixed(2)}px)` } }
+</script>
+<style>.ink { display: inline-flex; align-items: center; justify-content: center; gap: 8px; } .flipx2 { } [dir='rtl'] .flipx2 { transform: scaleX(1); } [dir='ltr'] .flipx2 { transform: scaleX(-1); }</style>
+</body>
+</html>

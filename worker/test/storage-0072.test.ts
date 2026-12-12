@@ -35,6 +35,11 @@ const INVENTORY = [
   'muslim.suhoor.v1',
   'muslim.suhoor.used',
   'muslim.shortcuts.goalsRow.v1',
+  // «كل شيء يعمل من أول فتح» (1.4.0, defaults-140): the keys the person touched, the install's kind, the welcome journey's
+  // record (native/first-run-defaults.ts, permission-journey.ts)
+  'muslim.touched.v1',
+  'muslim.firstRun.v1',
+  'muslim.journey.v1',
   // the server's Hijri offset last read well (v2/daily/store.ts GLOBAL_OFFSET_KEY)
   'muslim.hijri.global.v1',
   'imuslim.downloads.queue.v1',
@@ -213,7 +218,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(84)
+    expect(INVENTORY).toHaveLength(87)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
@@ -703,7 +708,7 @@ describe('5. «نسخة احتياطية من بياناتي» and «استعا�
     expect(b.v).toBe(1)
     expect(Object.keys(b.data)).not.toContain('imuslim.downloads.v1')
     expect(Object.keys(b.data)).not.toContain('ask.pending')
-    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'imuslim.qf.sync.v1', 'muslim.review.v1'])
+    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'imuslim.qf.sync.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.review.v1'])
     expect(Object.keys(b.data)).not.toContain('workbox-something')
     expect(Object.keys(b.data)).toHaveLength(15)
     const back = parseBackup(JSON.stringify(b, null, 1))

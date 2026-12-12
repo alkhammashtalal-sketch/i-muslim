@@ -1,0 +1,35 @@
+/* The gentle card on the prayer times page (JourneyCard.tsx; the board card-off). */
+.jc {
+  background: rgba(226, 194, 124, 0.22);
+}
+.jc-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.jc-pic {
+  width: 36px;
+  height: 36px;
+  flex: none;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(30, 58, 107, 0.1);
+  color: var(--primary);
+}
+.jc-pic svg {
+  width: 20px;
+  height: 20px;
+}
+.jc-text {
+  margin: 2px 0 0;
+  font-size: 15px;
+  line-height: 1.75;
+}
+.jc-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}

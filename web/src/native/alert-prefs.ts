@@ -3,6 +3,8 @@
 // (web/src/v2/daily/push.ts); the plan joins them (web/src/native/bells.ts).
 import { ADHKAR_DEFAULTS, adhkarMinutes, type AdhkarReminders } from './bells'
 import { deviceStorage } from '../storage/device'
+import { isNative } from './platform'
+import { rawWithDefault } from './first-run-defaults'
 import { readExtra, type ExtraReminders } from './reminders'
 import { readPre, type PreAlert } from './pre-prayer'
 import { readOccasions, type OccasionPrefs } from './occasions'
@@ -10,10 +12,12 @@ import { readWird, type WirdReminder } from './wird-reminder'
 import { readStory, type StoryPrefs } from './story-notif'
 
 const KEY = 'muslim.adhkarReminders.v1'
+/** A key never touched reads as 1.4.0's default in the app (first-run-defaults.ts; off until the journey is live). */
+const stored = (key: string) => rawWithDefault(key, { storage: deviceStorage, native: isNative() })
 
 export function loadAdhkarReminders(): AdhkarReminders {
   try {
-    const v = JSON.parse(deviceStorage.getItem(KEY) ?? '{}') as Partial<AdhkarReminders>
+    const v = JSON.parse(stored(KEY) ?? '{}') as Partial<AdhkarReminders>
     return { morning: v.morning === true, evening: v.evening === true, morningMin: adhkarMinutes(v.morningMin), eveningMin: adhkarMinutes(v.eveningMin) }
   } catch {
     return { ...ADHKAR_DEFAULTS }
@@ -31,7 +35,7 @@ const EXTRA_KEY = 'muslim.extraReminders.v1'
 
 export function loadExtraReminders(): ExtraReminders {
   try {
-    return readExtra(JSON.parse(deviceStorage.getItem(EXTRA_KEY) ?? '{}') as Partial<ExtraReminders>)
+    return readExtra(JSON.parse(stored(EXTRA_KEY) ?? '{}') as Partial<ExtraReminders>)
   } catch {
     return readExtra(null)
   }
@@ -66,7 +70,7 @@ const OCCASIONS_KEY = 'muslim.occasions.v1'
 
 export function loadOccasions(): OccasionPrefs {
   try {
-    return readOccasions(JSON.parse(deviceStorage.getItem(OCCASIONS_KEY) ?? '{}') as Partial<OccasionPrefs>)
+    return readOccasions(JSON.parse(stored(OCCASIONS_KEY) ?? '{}') as Partial<OccasionPrefs>)
   } catch {
     return readOccasions(null)
   }

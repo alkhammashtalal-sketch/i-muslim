@@ -125,14 +125,34 @@ describe('the sensitive areas', () => {
       'web/src/native/widget-data.ts',
       'web/src/native/android/adhan-alarm.ts',
       'web/src/daily/goal-reminders.ts',
+      // «كل شيء يعمل من أول فتح» (1.4.0; review of defaults-140, C4)
+      'web/src/native/first-run-defaults.ts',
+      'web/src/native/defaults-boot.ts',
+      'web/src/native/permission-journey.ts',
+      'web/src/native/permission-journey-device.ts',
+      'web/src/native/ward-default.ts',
+      'web/src/native/android/journey-android.ts',
+      'web/src/v2/daily/push.ts',
       'web/android/app/src/main/java/com/x/imuslim/adhan/AdhanService.java',
       'web/android/app/src/main/java/com/x/imuslim/goals/GoalReceiver.java',
       'web/android/app/src/main/java/com/x/imuslim/AlertChannels.java',
       'web/android/app/src/main/AndroidManifest.xml',
     ])
       expect(isSensitive(f), f).toBe(true)
-    for (const f of ['web/src/native/adhan-check-strings.ts', 'web/src/native/widget-strings-131.ts', 'web/ios/App/App/AppDelegate.swift', 'web/src/v2/Home.tsx', 'web/android/app/src/main/java/com/x/imuslim/MainActivity.java', 'worker/src/ask.ts', 'CLAUDE.md'])
+    for (const f of ['web/src/native/adhan-check-strings.ts', 'web/src/native/widget-strings-131.ts', 'web/src/native/journey-strings.ts', 'web/ios/App/App/AppDelegate.swift', 'web/src/v2/Home.tsx', 'web/android/app/src/main/java/com/x/imuslim/MainActivity.java', 'worker/src/ask.ts', 'CLAUDE.md'])
       expect(isSensitive(f), f).toBe(false)
+  })
+
+  it('the first-run defaults, the permission journey and the khatma reminder\'s default are in it, by their real paths (review of defaults-140, C4)', () => {
+    const repo = path.resolve(import.meta.dirname, '../..')
+    const files = ['first-run-defaults.ts', 'defaults-boot.ts', 'ward-default.ts', ...fs.readdirSync(path.join(repo, 'web/src/native')).filter((f) => /^permission-journey.*\.ts$/.test(f))]
+      .map((f) => `web/src/native/${f}`)
+      .concat(['web/src/native/android/journey-android.ts', 'web/src/v2/daily/push.ts'])
+    expect(files.filter((f) => f.includes('permission-journey')).length).toBeGreaterThanOrEqual(2)
+    for (const f of files) {
+      expect(fs.existsSync(path.join(repo, f)), f).toBe(true)
+      expect(isSensitive(f), f).toBe(true)
+    }
   })
 })
 
