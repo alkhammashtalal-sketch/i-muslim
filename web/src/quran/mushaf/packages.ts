@@ -512,8 +512,9 @@ export async function dropOldPageCopies(): Promise<void> {
   if (typeof caches === 'undefined') return
   await caches.delete(OLD_PAGES_CACHE).catch(() => false)
 }
-/** At start and when the connection returns (App.tsx, beside the recitations' resyncQf): the old page answers go, and
- *  each downloaded print's words are synced again when due, opened or not (QUEUE B4ب, RND-06 items 10, 11 and 13). */
+/** At start, when the connection returns and when the app is back on the screen (App.tsx, beside the recitations'
+ *  resyncQf): the old page answers go, and each downloaded print's words are synced again when due, opened or not
+ *  (QUEUE B4ب, RND-06 items 10, 11 and 13). */
 export async function resyncPrints(p: Packages = packages()): Promise<void> {
   await dropOldPageCopies()
   await p.resyncAll()
