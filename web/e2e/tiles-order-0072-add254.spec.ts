@@ -10,7 +10,8 @@ import { TODAY } from '../src/v2/daily/strings-today'
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 
-const TALAL = ['names', 'prayerLesson', 'wuduLesson', 'adhkar', 'qibla', 'tasbih', 'quran', 'goals', 'times', 'calendar', 'mosques', 'ask']
+// Ramadan 1.4.0 (Talal 12 Dec 18:00, recs-1212 no. 11): «أهدافي» first of the first row.
+const TALAL = ['goals', 'names', 'prayerLesson', 'wuduLesson', 'adhkar', 'qibla', 'tasbih', 'quran', 'times', 'calendar', 'mosques', 'ask']
 const ORDER_KEY = 'muslim.shortcuts.order.v1'
 
 async function open(page: Page, lang: string, stored?: string[]) {
@@ -46,7 +47,7 @@ for (const lang of ['ar', 'en', 'ur'] as const)
     await expect(label('ask')).toContainText(SHORTCUTS[lang].ask)
     if (lang === 'ar') {
       const labels = await page.locator('[data-testid="shortcuts"] .sc-tile').evaluateAll((els) => els.map((e) => (e.querySelector('.sc-label')?.textContent ?? '').replace(/\s+/g, ' ').trim()))
-      expect(labels).toEqual(['هو الله', 'علّمني الصلاة', 'الوضوء', 'الأذكار', 'القبلة', 'المسبحة', 'القرآن', 'أهدافي', 'المواقيت', 'التقويم', 'المساجد', 'اسأل'])
+      expect(labels).toEqual(['أهدافي', 'هو الله', 'علّمني الصلاة', 'الوضوء', 'الأذكار', 'القبلة', 'المسبحة', 'القرآن', 'المواقيت', 'التقويم', 'المساجد', 'اسأل'])
     }
     // the layout follows the direction: «هو الله» starts the first row, on the right in ar/ur, on the left in en
     const a = (await label('names').boundingBox())!
@@ -58,14 +59,15 @@ for (const lang of ['ar', 'en', 'ur'] as const)
     expect(await page.evaluate((k) => localStorage.getItem(k), ORDER_KEY)).toBeNull()
   })
 
-test('a stored order is shown as it is and never rewritten, even the old default', async ({ page }) => {
+test('a stored order is shown as the reader kept it, but for «أهدافي» moved once to the first place, even the old default', async ({ page }) => {
   const old = ['prayerLesson', 'wuduLesson', 'names', 'tasbih', 'adhkar', 'quran', 'qibla', 'times', 'calendar', 'mosques', 'goals', 'ask']
+  const moved = ['goals', ...old.filter((x) => x !== 'goals')]
   await open(page, 'ar', old)
-  expect(await ids(page)).toEqual(old)
+  expect(await ids(page)).toEqual(moved)
   await page.reload()
   await expect(page.getByTestId('shortcuts')).toBeVisible()
-  expect(await ids(page)).toEqual(old)
-  expect(JSON.parse((await page.evaluate((k) => localStorage.getItem(k), ORDER_KEY))!)).toEqual(old)
+  expect(await ids(page)).toEqual(moved)
+  expect(JSON.parse((await page.evaluate((k) => localStorage.getItem(k), ORDER_KEY))!)).toEqual(moved)
 })
 
 test('«إعادة الترتيب الافتراضي» gives Talal\'s order and clears the stored one', async ({ page }) => {

@@ -36,12 +36,14 @@ describe('the order', () => {
   it("Talal's default order (add-on 0072-add254 §1)", () => {
     const talal = ['names', 'prayerLesson', 'wuduLesson', 'adhkar', 'qibla', 'tasbih', 'quran', 'goals', 'times', 'calendar', 'mosques', 'ask']
     expect([...DEFAULT_ORDER]).toEqual(talal)
+    // Ramadan 1.4.0 (Talal 12 Dec 18:00, recs-1212 no. 11): «أهدافي» first of the first row, the other eleven in his order
+    const shown = ['goals', ...talal.filter((x) => x !== 'goals')]
     // every button is in the list, and the twelve come first (a button added later goes after them)
-    expect(SHORTCUT_IDS.slice(0, 12)).toEqual(talal)
-    expect(normalizeOrder(null)).toEqual(talal)
+    expect(SHORTCUT_IDS.slice(0, 12)).toEqual(shown)
+    expect(normalizeOrder(null)).toEqual(shown)
     // a build without the lessons: the same order without them
     const all = SHORTCUT_IDS.filter((x) => x !== 'prayerLesson' && x !== 'wuduLesson')
-    expect(normalizeOrder(null, all)).toEqual(talal.filter((x) => x !== 'prayerLesson' && x !== 'wuduLesson'))
+    expect(normalizeOrder(null, all)).toEqual(shown.filter((x) => x !== 'prayerLesson' && x !== 'wuduLesson'))
     // the labels: «هو الله», «علّمني الصلاة», «الوضوء», «الأذكار», «القبلة», «المسبحة», «القرآن», «أهدافي», «المواقيت»,
     // «التقويم», «المساجد», «اسأل»
     expect(TODAY.ar.tools.names).toBe('هو الله')
@@ -56,7 +58,8 @@ describe('the order', () => {
     const old = ['prayerLesson', 'wuduLesson', 'names', 'tasbih', 'adhkar', 'quran', 'qibla', 'times', 'calendar', 'mosques', 'goals', 'ask']
     expect(normalizeOrder(old)).toEqual(old)
     expect(isDefaultOrder(normalizeOrder(old))).toBe(false)
-    expect(isDefaultOrder([...DEFAULT_ORDER])).toBe(true)
+    expect(isDefaultOrder([...SHORTCUT_IDS])).toBe(true)
+    expect(isDefaultOrder([...DEFAULT_ORDER])).toBe(false)
   })
   it('a missing or broken store gives the default order', () => {
     expect(normalizeOrder(null)).toEqual([...SHORTCUT_IDS])
@@ -75,8 +78,8 @@ describe('the order', () => {
     const out = normalizeOrder(stored)
     // add-on 0072-add254 §1: qibla's default neighbour is now adhkar (it was quran)
     expect(out.indexOf('qibla')).toBe(out.indexOf('adhkar') + 1)
-    // the first default button, missing, goes first (add254: «هو الله», it was prayerLesson)
-    expect(normalizeOrder(SHORTCUT_IDS.slice(1))[0]).toBe('names')
+    // the first default button, missing, goes first («أهدافي» since Ramadan 1.4.0; add254: «هو الله»)
+    expect(normalizeOrder(SHORTCUT_IDS.slice(1))[0]).toBe('goals')
   })
   it('keeps only the buttons this build has', () => {
     const all = SHORTCUT_IDS.filter((x) => x !== 'wuduLesson')

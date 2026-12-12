@@ -37,13 +37,15 @@ export const DEFAULT_ORDER = [
 ] as const
 export type ShortcutId = (typeof DEFAULT_ORDER)[number]
 
-/** «أهدافي» in the first row (Ramadan 1.4.0, relay/w1/topics/goals.md (د), r140 spec §6; Talal's question 1 pending):
+/** «أهدافي» first of the first row (Ramadan 1.4.0, relay/w1/topics/goals.md (د), r140 spec §6; Talal approved
+ *  recommendation 11 of recs-1212.md on 12 Dec 18:00: «أهدافي» in the first row, because the fourth place hides it at
+ *  359 px, where the row holds three). The default is now 'first'; the others stay for the boards (?goalsRow=). History:
  *  'fourth' (proposal (أ): «هو الله», «علّمني الصلاة», «الوضوء», «أهدافي», then «الأذكار» first behind «كل الاختصارات»),
  *  'first' (alternative (ب)), or 'off' (the order above, as in build 43). The first row is inside the locked first
  *  screen (web/e2e/v2-0072-first-screen-lock.spec.ts): 'off' until Talal approves and the lock's approval line is
  *  written; the address's ?goalsRow=fourth|first shows the others for the boards and the simulator's shots. */
 export type GoalsRow = 'off' | 'fourth' | 'first'
-export const GOALS_ROW: GoalsRow = 'off'
+export const GOALS_ROW: GoalsRow = 'first'
 /** The tiles of the compact grid's first row (yourday.css .is-first-row: four, three under 360 px). */
 export const FIRST_ROW = 4
 
