@@ -374,8 +374,10 @@ describe('the stores write what the merge needs', () => {
     const prefs = read('web/src/quran/prefs.ts')
     expect(prefs).toMatch(/JSON\.stringify\(v\) !== JSON\.stringify\(cur\[k as keyof Prefs\]\)\) at\[k\] = now/)
     const store = read('web/src/v2/reading/store.ts')
-    expect(store).toMatch(/patch\.done === 0 && data\.ward\.done !== 0/)
-    expect(store).toMatch(/since: now\(\)/)
+    // a new round (another length, or progress back to the start) takes a new `since`; the rule moved into newRound
+    // with D4 (defaults-cond-140 2aca783f4, khatmaBegins reads it too), applied to the khatma as it is before the patch
+    expect(store).toMatch(/const newRound = \(w: Ward, patch: Partial<Ward>\) => \(patch\.days !== undefined && patch\.days !== w\.days\) \|\| \(patch\.done === 0 && w\.done !== 0\)/)
+    expect(store).toMatch(/ward: \{ \.\.\.data\.ward, \.\.\.patch, \.\.\.\(newRound\(data\.ward, patch\) \? \{ since: now\(\) \} : \{\}\) \}/)
     expect(read('web/src/quran/mushaf/hifz-store.ts')).toMatch(/if \(cards \|\| was\.length\) deviceStorage\.setItem\(k, JSON\.stringify\(\{ v: 1, cards: cards \?\? \{\} \}\)\)/)
     expect(read('web/src/v2/wird/forty-store.ts')).not.toMatch(/removeItem\(CARDS_KEY\)/)
   })
