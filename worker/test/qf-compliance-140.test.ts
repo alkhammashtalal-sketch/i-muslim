@@ -315,6 +315,44 @@ describe('a downloaded print\'s words synced again within the week, opened or no
     await Promise.all([d.p.resyncAll(), d.p.resyncIfDue('v1'), d.p.syncWords('v1')])
     expect(net.calls).toHaveLength(CHUNKS)
   })
+  it('a print deleted while its copy syncs: the sync writes nothing more and takes out what it wrote; no copy outlives its print', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v1')
+    await synced(store, 'v1', T0)
+    const net: Sync = { calls: [] }
+    const base = syncServer(net)
+    let release!: () => void
+    const gate = new Promise<void>((r) => (release = r))
+    // The fifth answer waits until the print is deleted (four chunks already written anew by then).
+    let asked = 0
+    const fetcher = (async (input: RequestInfo | URL) => {
+      if (++asked === 5) await gate
+      return base(input)
+    }) as typeof fetch
+    const p = createPackages({ store: () => store, fetch: fetcher, online: () => true, appOrigin: 'https://app.test', sleep: async () => undefined, now: () => T0 + 7 * DAY } satisfies Deps)
+    const sync = p.resyncAll()
+    await vi.waitFor(() => expect(asked).toBe(5))
+    expect(p.view('v1').words).toBe('syncing')
+    await p.remove('v1')
+    release()
+    await sync
+    expect(net.calls).toHaveLength(5)
+    expect(wordFiles(store, 'v1')).toEqual([])
+    expect(p.view('v1')).toMatchObject({ status: 'none', words: 'none' })
+    expect(await p.pageWords('v1', 1)).toBeNull()
+  })
+  it('a copy left with no print of its own goes at the next resync, and nothing is asked for it', async () => {
+    const store = memoryStore()
+    await synced(store, 'v2', T0)
+    const net: Sync = { calls: [] }
+    const d = device(net, { store, now: T0 + 8 * DAY })
+    await d.p.resyncAll()
+    expect(net.calls).toEqual([])
+    expect(wordFiles(store, 'v2')).toEqual([])
+    expect(d.p.view('v2').words).toBe('none')
+    expect(d.p.view('v4').words).toBe('none')
+    expect(await d.p.resyncIfDue('v2')).toBe(false)
+  })
   it('resyncPrints (App.tsx\'s call): the old page answers go first, then every print\'s resync', async () => {
     const order: string[] = []
     vi.stubGlobal('caches', { delete: async (name: string) => (order.push(`delete ${name}`), true) })

@@ -269,6 +269,9 @@ export function createPackages(d: Deps) {
   /** The print's page words by Content Sync, into the package (shared by 1439 and 1422, which take the same codes). One
    *  sync of a copy at a time: a second call while one runs (a print opened as the start's resync runs) waits for it. */
   const running = new Map<Codes, Promise<WordsState>>()
+  // Moved on when the device's last print of a copy is deleted (remove): a sync running then writes nothing more, and
+  // takes out what it wrote after it, so a copy never outlives its print.
+  const gen: Record<Codes, number> = { v1: 0, v2: 0 }
   function syncWords(key: PrintKey): Promise<WordsState> {
     const codes = CODES[key]
     let p = running.get(codes)
@@ -288,6 +291,15 @@ export function createPackages(d: Deps) {
     const was = views[key].words
     mark('syncing')
     const st = d.store()
+    const g = gen[codes]
+    const gone = () => gen[codes] !== g
+    const drop = async (): Promise<WordsState> => {
+      await st.remove(`words-${codes}`).catch(() => undefined)
+      words[codes] = null
+      clearChunks(codes)
+      mark('none', null)
+      return 'none'
+    }
     let seq: number | null = null
     let fetched: string | null = null
     try {
@@ -322,15 +334,19 @@ export function createPackages(d: Deps) {
         }
         seq = j.sync_sequence ?? null
         fetched = j.fetched ?? null
+        if (gone()) return await drop()
         await st.put(`words-${codes}/c${c}.json`, new TextEncoder().encode(JSON.stringify(j.pages)).buffer as ArrayBuffer)
+        if (gone()) return await drop()
       }
       const meta: WordsMeta = { v: 1, synced: now(), seq, fetched }
       await putJson(st, `words-${codes}/meta.json`, meta)
+      if (gone()) return await drop()
       words[codes] = meta
       clearChunks(codes)
       mark('synced', meta.synced)
       return 'synced'
     } catch {
+      if (gone()) return await drop()
       // A failed sync keeps the copy it had (still used offline, as their terms allow).
       mark(words[codes] ? 'synced' : was === 'unavailable' ? 'unavailable' : 'failed', words[codes]?.synced ?? null)
       return views[key].words
@@ -341,13 +357,16 @@ export function createPackages(d: Deps) {
   }
 
   /** Syncs the words again when older than six days and online (when a downloaded print opens, and resyncAll): a ready
-   *  print's, and any copy on the device, even one whose print lost a file since («partial»): it is still read offline. */
-  async function resyncIfDue(key: PrintKey) {
+   *  print's, and the copy of a print that lost a file since («partial»): it is still read offline. True when the print
+   *  holds the copy (due or not); never for a copy whose print is gone (resyncAll deletes that). */
+  async function resyncIfDue(key: PrintKey): Promise<boolean> {
     await load()
     const m = words[CODES[key]]
-    if (!(m || views[key].status === 'ready') || job || !d.online()) return
-    if (m && now() - m.synced < RESYNC_MS) return
+    const holds = views[key].status === 'ready' || (!!m && !!saved[key])
+    if (!holds || job || !d.online()) return holds
+    if (m && now() - m.synced < RESYNC_MS) return true
     await syncWords(key)
+    return true
   }
   /** Every print's words synced again when due (resyncIfDue), each copy once (1439 and 1422 share theirs). Reads only
    *  the prints' and the copies' small state files when nothing was ever downloaded here, and asks nothing. */
@@ -359,11 +378,18 @@ export function createPackages(d: Deps) {
       if (!kept.some(Boolean)) return
     }
     await load()
+    // A copy left with no print of its own (its print deleted as an older build synced) goes.
+    for (const c of ['v2', 'v1'] as Codes[]) {
+      if (!words[c] || KEYS.some((k) => CODES[k] === c && saved[k])) continue
+      await d.store().remove(`words-${c}`).catch(() => undefined)
+      words[c] = null
+      clearChunks(c)
+      for (const k of KEYS) if (CODES[k] === c) set(k, { words: 'none', syncedAt: null })
+    }
     const done = new Set<Codes>()
     for (const key of KEYS) {
       if (done.has(CODES[key])) continue
-      await resyncIfDue(key)
-      if (words[CODES[key]] || views[key].status === 'ready') done.add(CODES[key])
+      if (await resyncIfDue(key)) done.add(CODES[key])
     }
   }
 
@@ -444,6 +470,7 @@ export function createPackages(d: Deps) {
     const codes = CODES[key]
     const others = (Object.keys(CODES) as PrintKey[]).filter((k) => k !== key && CODES[k] === codes && saved[k])
     if (!others.length) {
+      gen[codes]++
       await st.remove(`words-${codes}`).catch(() => undefined)
       words[codes] = null
       clearChunks(codes)
