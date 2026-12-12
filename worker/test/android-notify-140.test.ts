@@ -1,0 +1,407 @@
+// Conditions C1 and C2 of the independent review of defaults-140 (relay/w1/0072-review-queue/defaults140/
+// independent-review-1213.md), and A-AND1 of RND-03 (relay/w1/DECISIONS-PENDING.md «من RND-03»: on Android 14 a Fajr
+// bell tap saved the choice and scheduled nothing in the same session).
+//
+// C1: Capacitor's plugin object is a Proxy that answers every property name with a function (@capacitor/core 8.5.3,
+// dist/index.js registerPlugin: `get(_, prop) … default: return createPluginMethodWrapper(prop)`), so the raw
+// LocalNotifications handed to notify.ts on Android had an `apply`, and `if (api.apply)` took the iPhone's path; its call
+// then rejected («"LocalNotifications.apply()" is not implemented on android»). Here the phone is the real @capacitor/core
+// with an Android bridge whose plugin headers are the plugins' own @PluginMethod lists, and a fake native side behind
+// `nativePromise`: the same proxy the app gets on the phone, not a hand-made object without `apply`.
+// C2: a tap that only turns things off is saved at once, with no permission or place asked.
+import fs from 'node:fs'
+import path from 'node:path'
+import { beforeEach, describe, expect, it, vi } from 'vitest'
+
+type Pending = { id: number; at: number; kind?: string }
+const phone = vi.hoisted(() => {
+  const store = new Map<string, string>()
+  Object.defineProperty(globalThis, 'localStorage', {
+    configurable: true,
+    value: {
+      getItem: (k: string) => store.get(k) ?? null,
+      setItem: (k: string, v: string) => void store.set(k, String(v)),
+      removeItem: (k: string) => void store.delete(k),
+      clear: () => store.clear(),
+      key: (i: number) => [...store.keys()][i] ?? null,
+      get length() {
+        return store.size
+      },
+    },
+  })
+  const state = {
+    store,
+    display: 'granted' as 'granted' | 'denied' | 'prompt',
+    asked: 0,
+    pending: [] as Pending[],
+    /** AdhanService's kept alarms (AdhanAlarmPlugin.schedule replaces them all). */
+    adhan: [] as { id: number; prayer: string }[],
+    /** Every call that reached the native side, «Plugin.method». */
+    calls: [] as string[],
+    /** The iPhone's AlertPlan.apply calls (the plan in one call). */
+    applied: [] as Record<string, unknown>[][],
+    /** Whether the phone carries the Doha opening (AlertSounds.status `bundled`, add-on 0072-add245 §1.3). */
+    files: false,
+  }
+  // No network in this test: the server's Hijri offset and manifest fall back as offline.
+  globalThis.fetch = (async () => {
+    throw new Error('no network in this test')
+  }) as typeof fetch
+  // The Android plugins' own @PluginMethod lists: @capacitor/local-notifications 8.3.1 LocalNotificationsPlugin.kt and
+  // web/android/…/adhan/AdhanAlarmPlugin.java. No `apply` on Android.
+  const LN = ['schedule', 'update', 'cancel', 'cancelAll', 'getPending', 'registerActionTypes', 'areEnabled', 'getDeliveredNotifications', 'getByIds', 'getAll', 'removeDeliveredNotifications', 'removeDeliveredNotificationsById', 'removeAllDeliveredNotifications', 'createChannel', 'deleteChannel', 'listChannels', 'checkPermissions', 'requestPermissions', 'changeExactNotificationSetting', 'checkExactNotificationSetting']
+  const ADHAN = ['status', 'openExactSettings', 'dnd', 'openDndSettings', 'openAppSettings', 'stop', 'schedule']
+  const SOUNDS = ['status', 'prepare', 'channels', 'voices', 'synthesize', 'preview', 'stopPreview']
+  // the file names RND-03's phone gave AdhanService.schedule (logs/android-logcat-alerts.txt 18:14:25)
+  const BUNDLED = { 'adhan-fajr-short': 'muslim-adhan-fajr-short-3b6884c69707.m4a', 'adhan-short': 'muslim-adhan-short-3b6884c69707.m4a' }
+  type O = Record<string, unknown> & { notifications?: { id: number; schedule?: { at: string | Date }; extra?: { kind?: string } }[]; items?: { id: number; prayer: string }[] }
+  const native: Record<string, Record<string, (o: O) => unknown>> = {
+    LocalNotifications: {
+      checkPermissions: () => ({ display: state.display }),
+      requestPermissions: () => {
+        state.asked++
+        if (state.display === 'prompt') state.display = 'granted'
+        return { display: state.display }
+      },
+      getPending: () => ({ notifications: state.pending.map((p) => ({ id: p.id, title: '', body: '' })) }),
+      cancel: (o) => {
+        const ids = new Set((o.notifications ?? []).map((n) => Number(n.id)))
+        state.pending = state.pending.filter((p) => !ids.has(p.id))
+        return {}
+      },
+      schedule: (o) => {
+        if (state.display !== 'granted') throw new Error('schedule() without the permission')
+        for (const n of o.notifications ?? []) {
+          if (state.pending.some((p) => p.id === n.id)) throw new Error(`duplicate id ${n.id}`)
+          state.pending.push({ id: n.id, at: new Date(n.schedule!.at).getTime(), kind: n.extra?.kind })
+        }
+        return { notifications: (o.notifications ?? []).map((n) => ({ id: n.id })) }
+      },
+      checkExactNotificationSetting: () => ({ exact_alarm: 'granted' }),
+    },
+    AdhanService: {
+      status: () => ({ exact: true, sdk: 34 }),
+      schedule: (o) => {
+        state.adhan = (o.items ?? []).map((i) => ({ id: i.id, prayer: i.prayer }))
+        return { scheduled: state.adhan.length }
+      },
+    },
+    AlertSounds: {
+      status: () => ({ ready: {}, ...(state.files ? { bundled: BUNDLED } : {}) }),
+      channels: () => ({ ready: {} }),
+    },
+    AlertPlan: {
+      apply: (o) => {
+        state.applied.push((o.notifications ?? []) as unknown as Record<string, unknown>[])
+        return { added: (o.notifications ?? []).length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }
+      },
+    },
+  }
+  const g = globalThis as Record<string, unknown>
+  g.androidBridge = { postMessage() {} }
+  g.Capacitor = {
+    PluginHeaders: [
+      { name: 'LocalNotifications', methods: LN.map((name) => ({ name, rtype: 'promise' })) },
+      { name: 'AdhanService', methods: ADHAN.map((name) => ({ name, rtype: 'promise' })) },
+      { name: 'AlertSounds', methods: SOUNDS.map((name) => ({ name, rtype: 'promise' })) },
+      // Only the iPhone has it (web/ios/App/App/AlertPlan.swift); listed so the iPhone case below can reach it.
+      { name: 'AlertPlan', methods: ['apply', 'log', 'late'].map((name) => ({ name, rtype: 'promise' })) },
+    ],
+    nativePromise: async (plugin: string, method: string, options?: O) => {
+      state.calls.push(`${plugin}.${method}`)
+      const f = native[plugin]?.[method]
+      if (!f) throw Object.assign(new Error(`${plugin}.${method}: not answered by this test's phone`), { code: 'UNIMPLEMENTED' })
+      return f(options ?? {})
+    },
+  }
+  /** Switch the phone between Android and the iPhone (Capacitor reads its bridge at every getPlatform()). */
+  const os = (p: 'android' | 'ios') => {
+    if (p === 'android') {
+      g.androidBridge = { postMessage() {} }
+      delete g.webkit
+    } else {
+      delete g.androidBridge
+      g.webkit = { messageHandlers: { bridge: { postMessage() {} } } }
+    }
+  }
+  return { state, os }
+})
+
+const { LocalNotifications } = await import('../../web/node_modules/@capacitor/local-notifications/dist/plugin.cjs.js')
+const { Capacitor } = await import('../../web/node_modules/@capacitor/core/dist/index.cjs.js')
+const device = await import('../../web/src/native/device')
+const { loadPushPrefs, savePushPrefs } = await import('../../web/src/v2/daily/push')
+const { applyLocal, reschedule } = await import('../../web/src/native/notify')
+const { saveAdhkarReminders, loadAdhkarReminders } = await import('../../web/src/native/alert-prefs')
+type AlertPrefs = import('../../web/src/native/notify').AlertPrefs
+type AlertContext = import('../../web/src/native/notify').AlertContext
+type NotifyApi = import('../../web/src/native/notify').NotifyApi
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
+const RIYADH = { lat: 24.688, lng: 46.722, timeZone: 'Asia/Riyadh', name: 'Riyadh', nameLang: 'en', source: 'city' as const }
+const s = phone.state
+
+beforeEach(() => {
+  phone.os('android')
+  s.store.clear()
+  s.store.set('muslim.place.v1', JSON.stringify(RIYADH))
+  s.display = 'granted'
+  s.asked = 0
+  s.pending = []
+  s.adhan = []
+  s.calls = []
+  s.applied = []
+  s.files = false
+})
+const fajrRings = () => s.pending.filter((p) => p.kind === 'fajr').length + s.adhan.filter((a) => a.prayer === 'fajr').length
+
+describe('C1: the plugin proxy on Android (Capacitor 8.5.3)', () => {
+  it('the real proxy answers any name with a function, and its `apply` rejects as not implemented on android', async () => {
+    expect(Capacitor.getPlatform()).toBe('android')
+    const raw = LocalNotifications as unknown as Record<string, unknown>
+    expect(typeof raw.apply).toBe('function')
+    expect(typeof raw.anyNameAtAll).toBe('function')
+    await expect((raw.apply as (o: unknown) => Promise<unknown>)({ notifications: [] })).rejects.toThrow('"LocalNotifications.apply()" is not implemented on android')
+    // The raw proxy through the shared plan: the iPhone's branch is taken, nothing is scheduled.
+    const ctx: AlertContext = { place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'en', platform: 'android' }
+    await expect(reschedule(LocalNotifications as unknown as NotifyApi, { bells: ['fajr'], ward: false }, ctx)).rejects.toThrow('not implemented on android')
+    expect(s.calls).not.toContain('LocalNotifications.schedule')
+  })
+
+  it('a Fajr bell tap (A-AND1) holds and schedules in the same tap, the adhan service included', async () => {
+    const r = await device.applyNativeAlerts({ bells: ['fajr'], ward: false }, RIYADH, 'en')
+    expect(r).toBe('ok')
+    expect(loadPushPrefs()).toEqual({ bells: ['fajr'], ward: false })
+    expect(s.calls).not.toContain('LocalNotifications.apply')
+    // Fajr rings: its notification (no adhan file on this phone, so its channel) or the adhan service's alarm.
+    expect(fajrRings()).toBeGreaterThan(0)
+    expect(s.pending.every((p) => p.at > Date.now())).toBe(true)
+    // The tap told the adhan service its plan, as an open does.
+    expect(s.calls).toContain('AdhanService.schedule')
+
+    // With the Doha opening on the phone and «الأذان يُسمع دائمًا» (the default): Fajr rings through the adhan service,
+    // set by the tap itself, and has no plain notification beside it (notify.ts alarmRings: one sound per prayer).
+    s.files = true
+    s.pending = []
+    s.adhan = []
+    savePushPrefs({ bells: [], ward: false })
+    expect(await device.applyNativeAlerts({ bells: ['fajr'], ward: false }, RIYADH, 'en')).toBe('ok')
+    expect(s.adhan.length).toBeGreaterThan(0)
+    expect(s.adhan.every((a) => a.prayer === 'fajr')).toBe(true)
+    expect(s.pending.filter((p) => p.kind === 'fajr')).toEqual([])
+  })
+
+  it('an open plans the same set; ten opens change nothing (release safety (ج)2, the fourth constant)', async () => {
+    savePushPrefs({ bells: ['fajr', 'dhuhr'], ward: false })
+    expect(await device.rescheduleAlerts('en')).toBeGreaterThan(0)
+    const first = s.pending.map((p) => p.id).sort((a, b) => a - b)
+    expect(first.length).toBeGreaterThan(0)
+    for (let i = 0; i < 10; i++) await device.rescheduleAlerts('en')
+    expect(s.pending.map((p) => p.id).sort((a, b) => a - b)).toEqual(first)
+    expect(s.calls).not.toContain('LocalNotifications.apply')
+  })
+
+  it('everything off by a tap clears the adhan service alarms an open had set (the empty plan reaches it)', async () => {
+    savePushPrefs({ bells: ['fajr'], ward: false })
+    await device.rescheduleAlerts('en')
+    // what an earlier open left with the adhan service (RND-03: 59 alarms after the reopen)
+    s.adhan = [{ id: 665601, prayer: 'fajr' }]
+    s.calls = []
+    const r = await device.applyNativeAlerts({ bells: [], ward: false }, RIYADH, 'en')
+    expect(r).toBe('ok')
+    expect(loadPushPrefs()).toEqual({ bells: [], ward: false })
+    expect(s.pending).toEqual([])
+    expect(s.calls).toContain('AdhanService.schedule')
+    expect(s.adhan).toEqual([])
+  })
+
+  it('an open with everything off clears them too', async () => {
+    savePushPrefs({ bells: [], ward: false })
+    s.adhan = [{ id: 665601, prayer: 'fajr' }]
+    s.pending = [{ id: 665601, at: Date.now() + 3600_000, kind: 'fajr' }]
+    expect(await device.rescheduleAlerts('en')).toBe(0)
+    expect(s.pending).toEqual([])
+    expect(s.adhan).toEqual([])
+  })
+})
+
+describe('C2: a tap that only turns things off is saved at once (Android, through the device side)', () => {
+  it('one bell off while another stays on: no permission asked, no place needed, saved even when refused', async () => {
+    for (const display of ['denied', 'prompt'] as const) {
+      savePushPrefs({ bells: ['fajr', 'dhuhr'], ward: false })
+      s.display = display
+      s.asked = 0
+      expect(await device.applyNativeAlerts({ bells: ['fajr'], ward: false }, RIYADH, 'en'), display).toBe('ok')
+      expect(s.asked, display).toBe(0)
+      expect(loadPushPrefs(), display).toEqual({ bells: ['fajr'], ward: false })
+    }
+    // no place yet: still saved, nothing asked
+    s.store.delete('muslim.place.v1')
+    s.display = 'granted'
+    savePushPrefs({ bells: ['fajr', 'dhuhr'], ward: false })
+    expect(await device.applyNativeAlerts({ bells: ['fajr'], ward: false }, null, 'en')).toBe('ok')
+    expect(loadPushPrefs()).toEqual({ bells: ['fajr'], ward: false })
+  })
+
+  it('the khatma (ward) reminder off from its page while a bell is on and the adhan key is stored: saved at once, «ok»', async () => {
+    // The page's own call (web/src/v2/reading/Ward.tsx toggleReminder): applyAlerts({ ...loadPushPrefs(), ward }).
+    // Before C2 it answered «denied» or «no_place» and kept `ward: true` in storage, so the reminder rang once the
+    // permission came later, and on «no_place» the page left its switch on (the defaults-cond-140 agent's case).
+    const { applyAlerts } = await import('../../web/src/v2/daily/push')
+    const { saveAdhanPrefs, ADHAN_DEFAULTS } = await import('../../web/src/native/adhan-prefs')
+    for (const [display, place] of [['denied', RIYADH], ['prompt', RIYADH], ['granted', null], ['denied', null]] as const) {
+      s.store.clear()
+      if (place) s.store.set('muslim.place.v1', JSON.stringify(place))
+      saveAdhanPrefs({ ...ADHAN_DEFAULTS, iqama: { ...ADHAN_DEFAULTS.iqama, on: true } })
+      savePushPrefs({ bells: ['fajr'], ward: true })
+      s.display = display
+      s.asked = 0
+      const why = `${display}, place ${!!place}`
+      expect(await applyAlerts({ ...loadPushPrefs(), ward: false }, { place: place, method: 'UmmAlQura', asr: 'shafi', lang: 'en' }), why).toBe('ok')
+      expect(loadPushPrefs(), why).toEqual({ bells: ['fajr'], ward: false })
+      expect(s.asked, why).toBe(0)
+    }
+  })
+
+  it('an adhkar reminder off while a bell stays on, permission refused: saved', async () => {
+    savePushPrefs({ bells: ['fajr'], ward: false })
+    saveAdhkarReminders({ morning: true, evening: true, morningMin: 15, eveningMin: 15 })
+    s.display = 'denied'
+    expect(await device.applyAdhkarReminders({ morning: false, evening: true, morningMin: 15, eveningMin: 15 }, 'en')).toBe('ok')
+    expect(loadAdhkarReminders().morning).toBe(false)
+    expect(s.asked).toBe(0)
+  })
+
+  it('turning a new one on still asks once from the tap, and a refusal is not saved', async () => {
+    savePushPrefs({ bells: ['fajr'], ward: false })
+    s.display = 'prompt'
+    expect(await device.applyNativeAlerts({ bells: ['fajr', 'dhuhr'], ward: false }, RIYADH, 'en')).toBe('ok')
+    expect(s.asked).toBe(1)
+    expect(loadPushPrefs().bells).toEqual(['fajr', 'dhuhr'])
+    s.display = 'denied'
+    expect(await device.applyNativeAlerts({ bells: ['fajr', 'dhuhr', 'asr'], ward: false }, RIYADH, 'en')).toBe('denied')
+    expect(loadPushPrefs().bells).toEqual(['fajr', 'dhuhr'])
+  })
+})
+
+describe('C2 in the shared code (notify.ts applyLocal)', () => {
+  /** The system's pending notifications, a plain object as the iPhone's and Android's wrappers give it. */
+  function plain(display: 'granted' | 'denied' | 'prompt' = 'granted') {
+    const st = { display, asked: 0, pending: [] as number[] }
+    const api: NotifyApi = {
+      checkPermissions: async () => ({ display: st.display }) as never,
+      requestPermissions: async () => {
+        st.asked++
+        if (st.display === 'prompt') st.display = 'granted'
+        return { display: st.display } as never
+      },
+      getPending: async () => ({ notifications: st.pending.map((id) => ({ id, title: '', body: '' })) }),
+      cancel: async (o) => void (st.pending = st.pending.filter((id) => !o.notifications.some((n) => n.id === id))),
+      schedule: async (o) => {
+        st.pending.push(...o.notifications.map((n) => n.id))
+        return { notifications: o.notifications.map((n) => ({ id: n.id })) }
+      },
+      checkExactNotificationSetting: async () => ({ exact_alarm: 'granted' }) as never,
+    }
+    return { st, api }
+  }
+  const ctx: AlertContext = { place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', platform: 'ios' }
+  const base: AlertPrefs = {
+    bells: ['fajr', 'dhuhr'],
+    ward: true,
+    adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 },
+    extra: { friday: true, fastBid: true, fastMonThu: false, nameDay: false, fridayMin: 60, fastBidMin: 30, fastMonThuMin: 30, nameDayMin: 30 },
+    pre: { on: true, min: 10 },
+    iqama: { on: true, min: { fajr: 20, dhuhr: 15, asr: 15, maghrib: 10, isha: 15 } },
+    occasions: { on: true, off: [] },
+    wird: { on: true, prayer: 'fajr', min: 30 },
+    stories: { on: true, time: '09:00', every: 1, types: ['qudsi', 'name'], from: null },
+  }
+  const offs: [string, AlertPrefs][] = [
+    ['a bell', { ...base, bells: ['fajr'] }],
+    ['the portion reminder', { ...base, ward: false }],
+    ['the morning adhkar', { ...base, adhkar: { ...base.adhkar!, morning: false } }],
+    ['Friday', { ...base, extra: { ...base.extra!, friday: false } }],
+    ['the alert before the prayers', { ...base, pre: { ...base.pre!, on: false } }],
+    ['the iqama', { ...base, iqama: { ...base.iqama!, on: false } }],
+    ['the seasons', { ...base, occasions: { on: false, off: [] } }],
+    ['the wird', { ...base, wird: { ...base.wird!, on: false } }],
+    ['«قصة وفائدة»', { ...base, stories: { ...base.stories!, on: false } }],
+  ]
+
+  it('each feature turned off, the others on: saved, no permission asked, whatever the answer, with or without a place', async () => {
+    for (const [what, next] of offs) {
+      for (const display of ['denied', 'prompt', 'granted'] as const) {
+        for (const place of [RIYADH, null]) {
+          const { st, api } = plain(display)
+          const saved: AlertPrefs[] = []
+          expect(await applyLocal(api, next, { ...ctx, place }, (p) => saved.push(p), undefined, { was: base }), `${what} ${display} ${!!place}`).toBe('ok')
+          expect(saved, what).toEqual([next])
+          expect(st.asked, what).toBe(0)
+        }
+      }
+    }
+  })
+
+  it('what turns something on keeps the old contract: asked once, refused not saved, no place says so', async () => {
+    const was: AlertPrefs = { ...base, bells: ['fajr'] }
+    const prompt = plain('prompt')
+    const saved: AlertPrefs[] = []
+    expect(await applyLocal(prompt.api, base, ctx, (p) => saved.push(p), undefined, { was })).toBe('ok')
+    expect(prompt.st.asked).toBe(1)
+    const denied = plain('denied')
+    expect(await applyLocal(denied.api, base, ctx, (p) => saved.push(p), undefined, { was })).toBe('denied')
+    expect(await applyLocal(denied.api, base, { ...ctx, place: null }, (p) => saved.push(p), undefined, { was })).toBe('no_place')
+    expect(saved).toEqual([base])
+    // A season turned back on while the switch is on is a new one.
+    const seasonBack = plain('denied')
+    expect(await applyLocal(seasonBack.api, base, ctx, () => undefined, undefined, { was: { ...base, occasions: { on: true, off: ['shawwal'] } } })).toBe('denied')
+    // A change that turns nothing off (a minute) is not «only off»: the path stays as it was.
+    const minutes = plain('denied')
+    expect(await applyLocal(minutes.api, { ...base, pre: { on: true, min: 15 } }, ctx, () => undefined, undefined, { was: base })).toBe('denied')
+  })
+
+  it('a tap that turns everything off hands the empty plan to onPlan (the adhan service on Android)', async () => {
+    const { api } = plain('granted')
+    const plans: unknown[][] = []
+    const onPlan = async (p: unknown[]) => void plans.push(p)
+    expect(await applyLocal(api, { bells: [], ward: false }, { ...ctx, platform: 'android' }, () => undefined, undefined, { was: { bells: ['fajr'], ward: false }, onPlan })).toBe('ok')
+    expect(plans).toEqual([[]])
+    // and a tap that turns one on hands it the plan
+    expect(await applyLocal(api, { bells: ['fajr'], ward: false }, { ...ctx, platform: 'android' }, () => undefined, undefined, { was: { bells: [], ward: false }, onPlan })).toBe('ok')
+    expect(plans).toHaveLength(2)
+    expect((plans[1] as { kind: string }[]).some((a) => a.kind === 'fajr')).toBe(true)
+  })
+})
+
+describe('the iPhone unchanged', () => {
+  it('a Fajr bell tap on iOS goes through AlertPlan.apply as before, and the tap sets no alarm (as before)', async () => {
+    phone.os('ios')
+    expect(Capacitor.getPlatform()).toBe('ios')
+    const r = await device.applyNativeAlerts({ bells: ['fajr'], ward: false }, RIYADH, 'en')
+    expect(r).toBe('ok')
+    expect(s.calls).toContain('AlertPlan.apply')
+    expect(s.calls).not.toContain('LocalNotifications.schedule')
+    expect(s.calls.filter((c) => c.startsWith('AdhanService.') || c.startsWith('AdhanAlarm.'))).toEqual([])
+    expect(s.applied.at(-1)!.some((n) => (n.extra as { kind?: string }).kind === 'fajr')).toBe(true)
+  })
+
+  it('the iPhone keeps its own api; Android gets a plain object without `apply`; the tap\'s onPlan is Android\'s alone', async () => {
+    const src = read('web/src/native/device.ts')
+    expect(src).toContain("platform() === 'ios' ? iosNotifyApi(LocalNotifications)")
+    expect(src).not.toMatch(/: LocalNotifications\)/)
+    const m = await import('../../web/src/native/android/notify-android')
+    const api = m.androidNotifyApi(LocalNotifications)
+    expect('apply' in api).toBe(false)
+    expect(Object.keys(api).sort()).toEqual(['cancel', 'checkExactNotificationSetting', 'checkPermissions', 'getPending', 'requestPermissions', 'schedule'])
+    const f = async () => undefined
+    phone.os('android')
+    expect(m.androidTapPlan(f)).toBe(f)
+    phone.os('ios')
+    expect(m.androidTapPlan(f)).toBeUndefined()
+    // a sensitive area of release safety (CLAUDE.md §15): a change here waits for the 72 hours and the 48
+    const { isSensitive } = await import('../../scripts/release-gate.mjs')
+    expect(isSensitive('web/src/native/android/notify-android.ts')).toBe(true)
+  })
+})

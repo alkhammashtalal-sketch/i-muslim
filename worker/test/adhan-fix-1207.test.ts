@@ -141,7 +141,9 @@ describe('point 1: every iPhone alert carries its own time as `extra.at` (the on
     expect(sys.applied[0]).toHaveLength(n)
     for (const x of sys.applied[0]) expect((x.extra as { at: number }).at).toBe((x.schedule as { at: Date }).at.getTime())
     const device = read('web/src/native/device.ts')
-    expect(device).toContain("platform() === 'ios' ? iosNotifyApi(LocalNotifications) : LocalNotifications")
+    // Android: the plugin's methods in a plain object, never the raw plugin, whose Proxy «has» `apply` (C1 of the
+    // review of defaults-140, 13 Dec; android-notify-140.test.ts runs it on Capacitor's own proxy).
+    expect(device).toContain("platform() === 'ios' ? iosNotifyApi(LocalNotifications) : androidNotifyApi(LocalNotifications)")
     expect(device).not.toMatch(/(reschedule|applyLocal)\(LocalNotifications,/)
     // Android: the plugin's own path, as before (what is pending cancelled, the plan scheduled, then its adhan service)
     const and = fakeSystem(false)

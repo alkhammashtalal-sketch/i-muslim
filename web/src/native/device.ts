@@ -31,6 +31,7 @@ import type { Caps } from './adhan-sound'
 import type { PlannedAlert } from './bells'
 import { goalSide } from './goal-device'
 import { iosNotifyApi } from './alert-plan-ios'
+import { androidNotifyApi, androidTapPlan } from './android/notify-android'
 import { alertId } from './bells'
 import { ALARM_TEXT } from './alarm-strings'
 import { suhoorSide, SuhoorAlarm } from './suhoor-device'
@@ -113,12 +114,19 @@ const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
 // Taps and reschedules go through one queue (notify.ts alertQueue), so they never interleave.
 const queue = alertQueue()
 /** The plan's way to the system: on the iPhone through the app's own native side (alert-plan-ios.ts: absolute dates,
- *  only what differs, one serial line; Talal 7 Dec, relay/w1/topics/adhan.md (د)); elsewhere the plugin, as before. */
-const notifyApi = () => (platform() === 'ios' ? iosNotifyApi(LocalNotifications) : LocalNotifications)
+ *  only what differs, one serial line; Talal 7 Dec, relay/w1/topics/adhan.md (د)); elsewhere the plugin's own methods
+ *  in a plain object (android/notify-android.ts: the raw plugin is a Proxy that «has» every method, `apply` too; C1). */
+const notifyApi = () => (platform() === 'ios' ? iosNotifyApi(LocalNotifications) : androidNotifyApi(LocalNotifications))
+
+/** One tap through the plan (notify.ts applyLocal), with the saved choice before it (an off is saved at once, C2) and
+ *  on Android the adhan service's alarms from the same plan as an open (the empty plan too, C1). Read when its turn in
+ *  the queue comes. */
+const tapLocal = async (next: AlertPrefs, ctx: Ctx, save: (p: AlertPrefs) => void, lang: string) =>
+  applyLocal(notifyApi(), next, ctx, save, await goalSide(lang), { was: prefsOf(loadPushPrefs(), loadAdhkarReminders()), onPlan: androidTapPlan(alarmsAfter(ctx)) })
 
 /** A tap on a bell or on the reminder switch. */
 export function applyNativeAlerts(next: PushPrefs, place: Place | null, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => applyLocal(notifyApi(), prefsOf(next, loadAdhkarReminders()), await ctxOf(place, lang), (p) => savePushPrefs({ bells: p.bells as PushPrefs['bells'], ward: p.ward }), await goalSide(lang)))
+  return queue.tap(async () => tapLocal(prefsOf(next, loadAdhkarReminders()), await ctxOf(place, lang), (p) => savePushPrefs({ bells: p.bells as PushPrefs['bells'], ward: p.ward }), lang))
 }
 
 /** A tap on an adhkar reminder's switch or its minutes (add-on 0072-add18 §2): asks for the permission only when one
@@ -126,7 +134,7 @@ export function applyNativeAlerts(next: PushPrefs, place: Place | null, lang: st
 export function applyAdhkarReminders(next: AdhkarReminders, lang: string): Promise<ApplyResult> {
   // Then once more with the saved choice, so an adhkar goal at its own time gives way to the settings' reminder of the
   // same dhikr at once (add-on 0072-add280 §2: never two alerts for one thing; the goals' page asks which stays).
-  return queue.tap(async () => applyLocal(notifyApi(), prefsOf(loadPushPrefs(), next), await ctxOf(savedPlace(), lang), (p) => saveAdhkarReminders(p.adhkar ?? next), await goalSide(lang))).then((r) => {
+  return queue.tap(async () => tapLocal(prefsOf(loadPushPrefs(), next), await ctxOf(savedPlace(), lang), (p) => saveAdhkarReminders(p.adhkar ?? next), lang)).then((r) => {
     void rescheduleAlerts(lang)
     return r
   })
@@ -135,31 +143,31 @@ export function applyAdhkarReminders(next: AdhkarReminders, lang: string): Promi
 /** A tap on one of the optional reminders' switches or its minutes (add-on 0072-add30 §5): the permission is asked only
  *  when one is being turned on, as the bells do. */
 export function applyExtraReminders(next: ExtraReminders, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => applyLocal(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders(), next), await ctxOf(savedPlace(), lang), (p) => saveExtraReminders(p.extra ?? next), await goalSide(lang)))
+  return queue.tap(async () => tapLocal(prefsOf(loadPushPrefs(), loadAdhkarReminders(), next), await ctxOf(savedPlace(), lang), (p) => saveExtraReminders(p.extra ?? next), lang))
 }
 
 /** A tap on the alert before the prayers (add-on 0072-add68 §3): its switch or its minutes; the permission is asked
  *  only when it is being turned on, as the bells do. */
 export function applyPreAlert(next: PreAlert, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => applyLocal(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), next), await ctxOf(savedPlace(), lang), (p) => savePreAlert(p.pre ?? next), await goalSide(lang)))
+  return queue.tap(async () => tapLocal(prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), next), await ctxOf(savedPlace(), lang), (p) => savePreAlert(p.pre ?? next), lang))
 }
 
 /** A tap on the calendar's seasons (add-on 0072-add160 §ب10): the one switch or a season's; the permission is asked only
  *  when the switch is being turned on, as the bells do. */
 export function applyOccasions(next: OccasionPrefs, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => applyLocal(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), next), await ctxOf(savedPlace(), lang), (p) => saveOccasions(p.occasions ?? next), await goalSide(lang)))
+  return queue.tap(async () => tapLocal(prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), next), await ctxOf(savedPlace(), lang), (p) => saveOccasions(p.occasions ?? next), lang))
 }
 
 /** A tap on the wird's reminder (add-on 0072-add174 §4): its switch, its prayer or its minutes; the permission is asked
  *  only when it is being turned on, as the bells do. Off, it leaves the plan at the next line (notify.ts reschedule). */
 export function applyWirdReminder(next: WirdReminder, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => applyLocal(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), loadOccasions(), next), await ctxOf(savedPlace(), lang), (p) => saveWirdReminder(p.wird ?? next), await goalSide(lang)))
+  return queue.tap(async () => tapLocal(prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), loadOccasions(), next), await ctxOf(savedPlace(), lang), (p) => saveWirdReminder(p.wird ?? next), lang))
 }
 
 /** A tap in «قصة وفائدة» (add-on 0072-add246 §4): its switch, time, frequency or types; the permission is asked only
  *  when it is being turned on, as the bells do. Off, every one of them leaves the pending set at the next line. */
 export function applyStoryPrefs(next: StoryPrefs, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => applyLocal(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), loadOccasions(), loadWirdReminder(), next), await ctxOf(savedPlace(), lang, undefined, next.on), (p) => saveStoryPrefs(p.stories ?? next), await goalSide(lang)))
+  return queue.tap(async () => tapLocal(prefsOf(loadPushPrefs(), loadAdhkarReminders(), loadExtraReminders(), loadPreAlert(), loadOccasions(), loadWirdReminder(), next), await ctxOf(savedPlace(), lang, undefined, next.on), (p) => saveStoryPrefs(p.stories ?? next), lang))
 }
 
 /** A new prayer alert sound: saved, its file made ready (the adhan from our server), and the alerts planned again. The
@@ -245,7 +253,7 @@ export async function applySuhoor(next: SuhoorPrefs, lang: string): Promise<Appl
 /** The iqama reminder's switch or minutes (adhan-prefs.ts): the permission is asked only when it is being turned on,
  *  as the bells do. */
 export function applyIqama(next: AdhanPrefs, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => applyLocal(notifyApi(), { ...prefsOf(loadPushPrefs(), loadAdhkarReminders()), iqama: next.iqama }, await ctxOf(savedPlace(), lang), () => saveAdhanPrefs(next), await goalSide(lang)))
+  return queue.tap(async () => tapLocal({ ...prefsOf(loadPushPrefs(), loadAdhkarReminders()), iqama: next.iqama }, await ctxOf(savedPlace(), lang), () => saveAdhanPrefs(next), lang))
 }
 
 /** A change in «لكل صلاة صوتها»: saved, its files made ready, the alerts and alarms planned again. On iOS 26 a prayer
