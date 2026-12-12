@@ -42,6 +42,8 @@ const phone = vi.hoisted(() => {
     applied: [] as Record<string, unknown>[][],
     /** Whether the phone carries the Doha opening (AlertSounds.status `bundled`, add-on 0072-add245 §1.3). */
     files: false,
+    /** 1.4.0's defaults read as live (first-run-defaults.ts rawWithDefault), for the integration's joint case (C-a). */
+    live: false,
   }
   // No network in this test: the server's Hijri offset and manifest fall back as offline.
   globalThis.fetch = (async () => {
@@ -127,6 +129,13 @@ const phone = vi.hoisted(() => {
   return { state, os }
 })
 
+// The loaders read 1.4.0's defaults as with DEFAULTS_LIVE on only when a test says so (its committed value is never read,
+// review of defaults-140 C5); every other test reads the keys exactly as stored, as before.
+vi.mock('../../web/src/native/first-run-defaults', async (orig) => {
+  const m = await orig<typeof import('../../web/src/native/first-run-defaults')>()
+  return { ...m, rawWithDefault: (key: string, d: Parameters<typeof m.rawWithDefault>[1]) => m.rawWithDefault(key, { ...d, live: d.live ?? phone.state.live }) }
+})
+
 const { LocalNotifications } = await import('../../web/node_modules/@capacitor/local-notifications/dist/plugin.cjs.js')
 const { Capacitor } = await import('../../web/node_modules/@capacitor/core/dist/index.cjs.js')
 const device = await import('../../web/src/native/device')
@@ -153,6 +162,7 @@ beforeEach(() => {
   s.calls = []
   s.applied = []
   s.files = false
+  s.live = false
 })
 const fajrRings = () => s.pending.filter((p) => p.kind === 'fajr').length + s.adhan.filter((a) => a.prayer === 'fajr').length
 
@@ -372,6 +382,113 @@ describe('C2 in the shared code (notify.ts applyLocal)', () => {
     expect(await applyLocal(api, { bells: ['fajr'], ward: false }, { ...ctx, platform: 'android' }, () => undefined, undefined, { was: { bells: [], ward: false }, onPlan })).toBe('ok')
     expect(plans).toHaveLength(2)
     expect((plans[1] as { kind: string }[]).some((a) => a.kind === 'fajr')).toBe(true)
+  })
+})
+
+describe('the integration line (defaults-int-140): the review\'s condition 2 and C-a', () => {
+  const FIVE = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']
+  /** Bells through the adhan service (the Doha opening on the phone, the adhan always heard: the defaults) and the adhkar
+   *  as plain notifications: both kinds held before the permission goes. */
+  async function ringing() {
+    s.files = true
+    savePushPrefs({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false })
+    saveAdhkarReminders({ morning: true, evening: true, morningMin: 15, eveningMin: 15 })
+    expect(await device.rescheduleAlerts('en')).toBeGreaterThan(0)
+    expect(s.adhan.length).toBeGreaterThan(0)
+    expect(s.pending.length).toBeGreaterThan(0)
+    return { adhan: s.adhan.map((a) => a.id).sort((a, b) => a - b), pending: s.pending.map((p) => p.id).sort((a, b) => a - b) }
+  }
+
+  it('the notification permission withdrawn in the settings while bells are on: the next open leaves nothing pending and the adhan service empty, asks nothing, keeps the choice; given back, the same plan returns', async () => {
+    const before = await ringing()
+    s.display = 'denied'
+    s.calls = []
+    expect(await device.rescheduleAlerts('en')).toBe(0)
+    expect(s.adhan).toEqual([])
+    expect(s.pending).toEqual([])
+    expect(s.calls).toContain('AdhanService.schedule')
+    expect(s.calls).not.toContain('LocalNotifications.schedule')
+    expect(s.calls).not.toContain('LocalNotifications.apply')
+    expect(s.asked).toBe(0)
+    expect(loadPushPrefs().bells).toEqual(FIVE)
+    // given back in the settings: the next open plans the same set again
+    s.display = 'granted'
+    await device.rescheduleAlerts('en')
+    expect(s.adhan.map((a) => a.id).sort((a, b) => a - b)).toEqual(before.adhan)
+    expect(s.pending.map((p) => p.id).sort((a, b) => a - b)).toEqual(before.pending)
+  })
+
+  it('withdrawn, then an off tap before any open (one bell, then all): saved at once, nothing pending, the adhan service empty', async () => {
+    await ringing()
+    s.display = 'denied'
+    s.calls = []
+    // what the service and the system hold from before is still there when the tap comes
+    expect(await device.applyNativeAlerts({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib'], ward: false }, RIYADH, 'en')).toBe('ok')
+    expect(loadPushPrefs()).toEqual({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib'], ward: false })
+    expect(s.asked).toBe(0)
+    expect(s.adhan).toEqual([])
+    expect(s.pending).toEqual([])
+    expect(s.calls).toContain('AdhanService.schedule')
+    expect(s.calls).not.toContain('LocalNotifications.apply')
+    // everything off by a tap, the permission still withdrawn
+    s.adhan = [{ id: 665601, prayer: 'fajr' }]
+    s.pending = [{ id: 7001, at: Date.now() + 3600_000, kind: 'adhkar' }]
+    expect(await device.applyNativeAlerts({ bells: [], ward: false }, RIYADH, 'en')).toBe('ok')
+    expect(loadPushPrefs()).toEqual({ bells: [], ward: false })
+    expect(s.adhan).toEqual([])
+    expect(s.pending).toEqual([])
+    expect(s.asked).toBe(0)
+  })
+
+  it('C-a: the adhan key a default (not stored), no saved city, the khatma\'s reminder (on by itself, D4) turned off from its page: saved at once, no permission or place asked, on Android and the iPhone', async () => {
+    const D = await import('../../web/src/native/first-run-defaults')
+    const S = await import('../../web/src/v2/reading/store')
+    const W = await import('../../web/src/native/ward-default')
+    const { applyAlerts } = await import('../../web/src/v2/daily/push')
+    const { savedPlace } = await import('../../web/src/daily/location')
+    let days = 10
+    for (const os of ['android', 'ios'] as const) {
+      for (const display of ['prompt', 'denied', 'granted'] as const) {
+        const why = `${os}, ${display}`
+        phone.os(os)
+        s.store.clear()
+        s.live = true
+        s.display = display
+        s.asked = 0
+        D.classifyInstall(localStorage, [], new Date())
+        // a khatma begun (another length): its reminder comes on by itself, the adhan key stays a default
+        expect(S.setWard({ days: days++, done: 0 }), why).toBe(true)
+        expect(await W.khatmaBegun('en', true), why).toBe(true)
+        expect(S.wardNow().reminder, why).toBe(true)
+        expect(s.store.has('muslim.push.v1'), why).toBe(false)
+        expect(loadPushPrefs(), why).toEqual({ bells: FIVE, ward: true })
+        expect(savedPlace(), why).toBeNull()
+        s.calls = []
+        // the page's tap (web/src/v2/reading/Ward.tsx toggleReminder, its order checked below)
+        W.wardTapped(true)
+        const res = await applyAlerts({ ...loadPushPrefs(), ward: false }, { place: savedPlace(), method: 'UmmAlQura', asr: 'shafi', lang: 'en' })
+        expect(res, why).toBe('ok')
+        if (res === 'ok') S.setWard({ reminder: false })
+        expect(S.wardNow().reminder, why).toBe(false)
+        expect(loadPushPrefs(), why).toEqual({ bells: FIVE, ward: false })
+        expect(s.asked, why).toBe(0)
+        expect(s.calls.filter((c) => c.startsWith('Geolocation.') || c.endsWith('.requestPermissions')), why).toEqual([])
+        expect(D.wardIsTheirs(localStorage), why).toBe(true)
+        // nothing rings with no place: no notification held, no adhan alarm
+        expect(s.pending, why).toEqual([])
+        expect(s.adhan, why).toEqual([])
+      }
+    }
+    // the page: the switch is noted as the person's, then the alerts, then the switch saved (only on «ok» or a refusal)
+    const page = read('web/src/v2/reading/Ward.tsx')
+    const tap = page.slice(page.indexOf('const toggleReminder'), page.indexOf('const [customValue'))
+    const at = (x: string) => {
+      expect(tap).toContain(x)
+      return tap.indexOf(x)
+    }
+    expect(at('wardTapped()')).toBeLessThan(at('applyAlerts({ ...loadPushPrefs(), ward: on }, { place: savedPlace()'))
+    expect(at('applyAlerts({ ...loadPushPrefs(), ward: on }')).toBeLessThan(at('setWard({ reminder: on })'))
+    expect(at("if (res === 'no_place') return")).toBeLessThan(at('setWard({ reminder: on })'))
   })
 })
 
