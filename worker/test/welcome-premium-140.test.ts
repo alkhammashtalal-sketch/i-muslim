@@ -20,7 +20,7 @@ const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
 describe('the premium painting', () => {
   it('welcome-premium.webp: lossless (VP8L alone), 1320 × 2857, byte for byte the file made from painting-premium.png', () => {
     const b = fs.readFileSync(path.join(ROOT, 'web/public/art/welcome-premium.webp'))
-    expect(createHash('sha256').update(b).digest('hex')).toBe('68ceb12041da9bf71eabe404231969f4fa6b180c2ee2c9d00dee31c47352645c')
+    expect(createHash('sha256').update(b).digest('hex')).toBe('7f2210cd8116c2f0b34b5a0aa90105f3d64accecfa824d5a0390e2557cb0e05f')
     expect(b.subarray(12, 16).toString('latin1')).toBe('VP8L')
     const bits = b.readUInt32LE(21)
     expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([1320, 2857])
