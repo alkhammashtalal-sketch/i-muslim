@@ -119,7 +119,8 @@ test("the first run: the painting, and each element at the board's place", async
     await expect(page.locator(".wl-ref")).toHaveText(prem ? "سورة الرعد" : "الرعد ١٧");
     const start = await at(".wl-start");
     expect(Math.abs((start.x0 + start.x1) / 2 - 0.477)).toBeLessThan(0.005);
-    expect(Math.abs(start.y0 - 0.9)).toBeLessThan(0.005);
+    // down: its box goes with its ink, the word's drawn letters on the middle of the marks' row (welcome-premium-3 §4.4;
+    // welcome-premium-140.spec.ts «by the ink»), so no longer its top at 90%; the box's middle within the marks' rows below
     const pill = await at(".wl-lang-pill");
     expect(Math.abs((pill.x0 + pill.x1) / 2 - 0.5)).toBeLessThan(0.005);
     // add257 §2.2: the pill's centre at (50%, 16.49%), between the lamp's foot and the ring's top.
@@ -133,9 +134,11 @@ test("the first run: the painting, and each element at the board's place", async
         (x) => Math.round(x * 1000) / 10,
       ),
     ).toEqual([25.8, 30.9, 64.6, 76.2, 89, 95.4]);
-    // «ابدأ» between the marks, apart from both.
+    // «ابدأ» between the marks, apart from both, and in their row.
     expect(start.x0).toBeGreaterThan(i.x1);
     expect(start.x1).toBeLessThan(palm.x0);
+    expect((start.y0 + start.y1) / 2).toBeGreaterThan(i.y0);
+    expect((start.y0 + start.y1) / 2).toBeLessThan(i.y1);
     expect(
       (await page.locator(".wl-start").boundingBox())!.height,
     ).toBeGreaterThanOrEqual(44);

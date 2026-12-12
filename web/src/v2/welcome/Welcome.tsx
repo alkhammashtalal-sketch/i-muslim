@@ -113,6 +113,56 @@ function inkOf(el: HTMLElement) {
   return { cx: (m.actualBoundingBoxRight - m.actualBoundingBoxLeft) / 2, cy: (m.actualBoundingBoxDescent - m.actualBoundingBoxAscent) / 2 }
 }
 
+/** The middle of Talal's two marks, of the painting's height (welcome.css .wl-mark: from 89%, 6.4% high; their own ink
+ *  is centred in that box, measured from the app's shots). */
+const MARKS_MID = 0.89 + 0.064 / 2
+/** Where the drawn ink of a one-line word falls in the page, top to bottom (CLAUDE.md §8: by the letters, not the line
+ *  box). Its baseline from its line's rect (the font's content area, ascent over descent, as ink-centre.ts textInk); its
+ *  letters' rows read from a canvas as drawn, four times finer, so a hamza, a dot or a vowel mark counts as it is seen
+ *  (the canvas's actualBoundingBox* leaves some marks out). */
+function drawnInkY(node: Text): { top: number; bottom: number } | null {
+  const el = node.parentElement
+  const words = node.textContent?.trim()
+  if (!el || !words) return null
+  const range = document.createRange()
+  range.selectNodeContents(node)
+  const r = range.getBoundingClientRect()
+  const g = document.createElement('canvas').getContext('2d', { willReadFrequently: true })
+  if (!g || r.height < 1) return null
+  const cs = getComputedStyle(el)
+  const font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+  g.font = font
+  const m = g.measureText(words)
+  const fa = m.fontBoundingBoxAscent
+  const fd = m.fontBoundingBoxDescent
+  const size = parseFloat(cs.fontSize)
+  if (!(fa > 0) || !(size > 0)) return null
+  const S = 4
+  const c = g.canvas
+  c.width = Math.ceil((m.width + 2 * size) * S)
+  c.height = Math.ceil(4 * size * S)
+  const y0 = 2.5 * size
+  g.setTransform(S, 0, 0, S, 0, 0)
+  g.font = font
+  g.direction = 'ltr'
+  g.textAlign = 'left'
+  g.textBaseline = 'alphabetic'
+  g.fillStyle = '#000'
+  g.fillText(words, size, y0)
+  const d = g.getImageData(0, 0, c.width, c.height).data
+  const row = (y: number) => {
+    for (let x = 0, o = y * c.width * 4 + 3; x < c.width; x++, o += 4) if (d[o] > 40) return true
+    return false
+  }
+  let top = 0
+  while (top < c.height && !row(top)) top++
+  let bottom = c.height
+  while (bottom > top && !row(bottom - 1)) bottom--
+  if (bottom <= top) return null
+  const base = r.top + (r.height * fa) / (fa + fd)
+  return { top: base + top / S - y0, bottom: base + bottom / S - y0 }
+}
+
 export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?: 'first' | 'brief'; onStart: () => void; onLanguage: () => void; onDone?: () => void }) {
   const brief = mode === 'brief'
   const { t, lang, content, world } = useI18n()
@@ -293,6 +343,25 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     el.style.setProperty('--fit', before)
     setFitStart(need > room ? Math.max(0.6, (room - 2) / need) : 1)
   }, [box.width, lang, fonts])
+  // «ابدأ» by its ink on the marks' row (CLAUDE.md §8; welcome-premium-3 §4.4): its box from 90% (44 at least, to press)
+  // set the word 2–3 pt high on the largest phones and 5–8 pt low on the SE, by the shots. The middle of its drawn letters
+  // is put on the middle of the two marks, measured in the page, in every language and size; the box goes with it.
+  const [startDy, setStartDy] = useState(0)
+  useLayoutEffect(() => {
+    const el = start.current
+    const node = el?.querySelector('span')?.firstChild
+    if (!el || !(node instanceof Text)) return
+    // Measured where the style sheet puts it; React's value put back (it would not set the same value again).
+    const before = el.style.transform
+    el.style.transform = 'translateX(-50%)'
+    const ink = drawnInkY(node)
+    const art = el.parentElement!.getBoundingClientRect()
+    el.style.transform = before
+    if (!ink) return
+    // a half device pixel is as fine as the screen draws
+    const step = 1 / (2 * (window.devicePixelRatio || 1))
+    setStartDy(Math.round((art.top + MARKS_MID * art.height - (ink.top + ink.bottom) / 2) / step) * step)
+  }, [box.width, box.height, lang, fonts, fitStart])
   // The reference under the ring on one line within 60% of the painting's width (add257 §2.3; add255 §5): a long one set
   // smaller to fit, never cut.
   const refEl = useRef<HTMLParagraphElement>(null)
@@ -384,7 +453,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         )}
         <span className="wl-mark wl-mark-i" role="img" aria-label={t.logoI} />
         {!brief && (
-          <button type="button" ref={start} className="wl-start" onClick={onStart} data-testid="welcome-start" style={{ ['--fit' as string]: String(fitStart) }}>
+          <button type="button" ref={start} className="wl-start" onClick={onStart} data-testid="welcome-start" style={{ ['--fit' as string]: String(fitStart), transform: `translate(-50%, ${startDy}px)` }}>
             <span>{w.start}</span>
           </button>
         )}

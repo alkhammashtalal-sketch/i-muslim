@@ -139,6 +139,30 @@ const DEFAULT_VB = (() => {
 })();
 
 test.describe("by the ink", () => {
+  // welcome-premium-3 §4.4 (CLAUDE.md §8): «ابدأ» and «Start» by their drawn letters on the middle of the marks' row
+  // (each mark by its own ink, the row's middle the mean of the two), within 1.5 px; the word alone, without its shadow.
+  test("«ابدأ» and «Start» by their ink on the middle of the two marks within 1.5 px, three widths", async ({ page }) => {
+    test.setTimeout(240_000);
+    for (const lang of ["ar", "en"])
+      for (const [w, h] of SIZES) {
+        await open(page, lang, w, h);
+        const flat = await page.addStyleTag({ content: ".wl-start { text-shadow: none !important }" });
+        const word = await layer(page, ".wl-start", "ink");
+        await flat.evaluate((n) => n.remove());
+        // the marks are their colour through a mask: their ground kept (the layer clears every other ground)
+        const ground = await page.addStyleTag({ content: ".wl-art .wl-mark { background: #000 !important }" });
+        const i = await layer(page, ".wl-mark-i", "ink");
+        const palm = await layer(page, ".wl-mark-palm", "ink");
+        await ground.evaluate((n) => n.remove());
+        const row = (centre(i)[1] + centre(palm)[1]) / 2;
+        console.log(`${lang} ${w}: the word's ink − the marks' middle ${(centre(word)[1] - row).toFixed(2)} px (the marks apart ${(centre(i)[1] - centre(palm)[1]).toFixed(2)})`);
+        expect(Math.abs(centre(word)[1] - row), `${lang} ${w}: down`).toBeLessThanOrEqual(1.5);
+        // between the marks, apart from both
+        expect(word[0], `${lang} ${w}: after the i`).toBeGreaterThan(i[2]);
+        expect(word[2], `${lang} ${w}: before the palm`).toBeLessThan(palm[0]);
+      }
+  });
+
   for (const scale of [1, 1.35, 2])
     test(`the ayah's ink centred on the cream within 1.5 px, Arabic and English, three widths, text at ${scale * 100}%`, async ({ page }) => {
       test.setTimeout(240_000);
