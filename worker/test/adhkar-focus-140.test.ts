@@ -324,24 +324,25 @@ describe('the vibration (G4.4) and the motion tokens (G4.1)', () => {
 })
 
 describe('the flag: off unless VITE_ADHKAR_FOCUS=1, and off the page is the list as it was', () => {
-  it('only «1» turns it on; with no define (a test, a tool) it is off', () => {
+  it('only «1» turns it on; unset (a test, a tool) it is off', () => {
     expect(F.adhkarFocusOn('1')).toBe(true)
     for (const v of [undefined, '', '0', 'true', 'on']) expect(F.adhkarFocusOn(v)).toBe(false)
     expect(F.ADHKAR_FOCUS).toBe(false)
-    const vite = fs.readFileSync(path.join(ROOT, 'web/vite.config.ts'), 'utf8')
-    expect(vite).toContain("__ADHKAR_FOCUS__: JSON.stringify((env.VITE_ADHKAR_FOCUS ?? process.env.VITE_ADHKAR_FOCUS) === '1')")
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/adhkar/focus/flag.ts'), 'utf8')).toContain("export const ADHKAR_FOCUS: boolean = import.meta.env.VITE_ADHKAR_FOCUS === '1'")
   })
 
   it('the page reaches the reading mode only through the flag: a lazy chunk, the motion class and the switch behind it', () => {
     const src = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/adhkar/Adhkar.tsx'), 'utf8')
-    expect(src).toContain("const AdhkarFocus = ADHKAR_FOCUS ? lazy(() => import('./focus/AdhkarFocus')) : null")
+    // the chunks' imports behind the build's own value (Vite writes it in: off, no import and no chunk in the build)
+    expect(src).toContain("const AdhkarFocus = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('./focus/AdhkarFocus')) : null")
+    expect(src).toContain("if (import.meta.env.VITE_ADHKAR_FOCUS === '1') void import('../../motion/motion.css')")
     expect(src).toContain("if (AdhkarFocus && part && view === 'focus')")
     expect(src).toContain("className={ADHKAR_FOCUS ? 'tool scroll adhkar-motion' : 'tool scroll'}")
     expect(src).toContain('if (next === total && (!ADHKAR_FOCUS || adhkarHaptics())) buzz(60)')
     // nothing of the reading mode is imported by the page itself, but its flag and its switch's reader
     expect([...src.matchAll(/from '\.\/focus\/([\w-]+)'/g)].map((m) => m[1]).sort()).toEqual(['flag', 'haptics'])
     const entry = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/adhkar/focus/settings-entry.tsx'), 'utf8')
-    expect(entry).toContain("const Lazy = ADHKAR_FOCUS ? lazy(() => import('./HapticsSetting')) : null")
+    expect(entry).toContain("const Lazy = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('./HapticsSetting')) : null")
   })
 
   it('off, the page is the list as before: its chips and its class, no reading mode', () => {

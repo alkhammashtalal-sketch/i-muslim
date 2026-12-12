@@ -37,6 +37,14 @@
   overflow-wrap: anywhere;
 }
 
+/* app.css makes every child of .column position: relative and z-index 1 (for the old Mushaf frame), at a weight one
+ * class cannot meet (five classes): this page is over the shell, its header and its bar, as the sky's cap is over the
+ * page (sky-full.css .sf-cap) */
+.column > .fx.fx {
+  position: fixed !important;
+  z-index: 50 !important;
+}
+
 /* ── The head: back, the list's name, «القائمة». ── */
 .fx-head {
   display: grid;
@@ -137,6 +145,15 @@
   touch-action: pan-y;
   padding: 10px 18px 12px;
   -webkit-overflow-scrolling: touch;
+}
+/* the words' own sky (by night its stars, TimeLayers.tsx PageStars, under the words and clear of them), at least the
+ * stage high, scrolling with the words */
+.fx-sky {
+  position: relative;
+  isolation: isolate;
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
 }
 .fx-card,
 .fx-end {
@@ -270,13 +287,14 @@
   font-weight: 600;
   line-height: 1.5;
   color: var(--fx-lapis);
-  text-decoration: underline;
-  text-underline-offset: 4px;
+  /* no underline: a line under the words is ink too, and would sit the words above the middle */
   cursor: pointer;
 }
 
 /* ── The controls: the previous, the counter, the next. ── */
 .fx-ctrl {
+  position: relative;
+  isolation: isolate;
   padding: 6px 20px 14px;
 }
 .fx-row {
@@ -293,10 +311,6 @@
 .fx-nav:disabled {
   opacity: 0.4;
   cursor: default;
-}
-/* the arrows point the way the reading goes */
-.fx[dir='rtl'] .fx-nav svg {
-  transform: scaleX(-1);
 }
 .fx-count {
   position: relative;

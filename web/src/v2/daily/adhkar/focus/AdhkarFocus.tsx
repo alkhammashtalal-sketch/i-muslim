@@ -59,7 +59,11 @@ type Props = {
 /** The framed texts centred by their ink (CLAUDE.md §8, Talal 3 Dec 09:43): focus.css reads --ink-x/--ink-y in their padding. */
 const INK = { '.fx-ib': 'both', '.fx-pill-in': 'both', '.fx-nav': 'both', '.fx-count-in': 'both', '.fx-more': 'y', '.fx .dhikr-box': 'y', '.fx-end-btn': 'both', '.fx-again': 'y', '.fx-full': 'y', '.dhikr-virtue .src a': 'y' } as const
 
-type StartVT = (cb: () => void) => { finished: Promise<void> }
+/** Another seed than the page's (names/paper-light.ts PAGE_STAR_SEED), so the two skies do not repeat each other. */
+const SEED_CTRL = 1403
+
+type ViewTR = { finished: Promise<void>; skipTransition?: () => void }
+type StartVT = (cb: () => void) => ViewTR
 const vtOf = (): StartVT | null => {
   const d = document as Document & { startViewTransition?: StartVT }
   return typeof d.startViewTransition === 'function' ? d.startViewTransition.bind(document) : null
@@ -67,6 +71,10 @@ const vtOf = (): StartVT | null => {
 
 const back = () => (history.length > 1 ? history.back() : navigate('/'))
 
+/** The arrows, drawn the way the reading goes (no CSS mirror, so their ink is measured where it is drawn), their ink
+ * (7.5–16.5 with the stroke) in the middle of the 24 box. */
+const LEFT = 'M15.5 5l-7 7 7 7'
+const RIGHT = 'M8.5 5l7 7-7 7'
 const Chevron = ({ d }: { d: string }) => (
   <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
     <path d={d} />
@@ -141,6 +149,8 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   const card = useRef<HTMLElement>(null)
   const moreBtn = useRef<HTMLButtonElement>(null)
   const timer = useRef(0)
+  // the move under way (a view transition), while the words slide
+  const moving = useRef<ViewTR | null>(null)
   // the place for the handlers and the timer (read after the render that set it)
   const atRef = useRef(at)
   useLayoutEffect(() => {
@@ -208,7 +218,9 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
             apply()
           }),
         )
+        moving.current = tr
         void tr.finished.finally(() => {
+          if (moving.current === tr) moving.current = null
           if (html.dataset.fxMove === leave) delete html.dataset.fxMove
         })
       } else {
@@ -218,6 +230,44 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
     },
     [n, rtl],
   )
+
+  // While the words slide (200 ms at most) the browser hit-tests its picture of the page, not the page, so a tap lands
+  // on the root and is lost: a quick «التالي» twice, or the counter pressed as the next dhikr comes. Such a tap cuts the
+  // slide short, and its click goes to the button under the finger, found by its box (the browser's own hit-test,
+  // just after the slide is cut, can still miss this page).
+  useEffect(() => {
+    const html = document.documentElement
+    let pt: { x: number; y: number } | null = null
+    const under = (x: number, y: number) => {
+      const all = root.current ? [...root.current.querySelectorAll<HTMLElement>('button:not(:disabled), a[href]')] : []
+      for (let i = all.length - 1; i >= 0; i--) {
+        const b = all[i].getBoundingClientRect()
+        if (x >= b.left && x <= b.right && y >= b.top && y <= b.bottom) return all[i]
+      }
+      return null
+    }
+    const down = (e: PointerEvent) => {
+      pt = null
+      if (e.target !== html || !moving.current) return
+      moving.current.skipTransition?.()
+      pt = { x: e.clientX, y: e.clientY }
+    }
+    const click = (e: MouseEvent) => {
+      const p = pt
+      pt = null
+      if (e.target !== html || !p) return
+      const el = under(p.x, p.y)
+      if (!el) return
+      e.stopPropagation()
+      el.click()
+    }
+    window.addEventListener('pointerdown', down, true)
+    window.addEventListener('click', click, true)
+    return () => {
+      window.removeEventListener('pointerdown', down, true)
+      window.removeEventListener('click', click, true)
+    }
+  }, [])
 
   const h = items && at !== null && at < n ? items[at] : null
   const total = h?.count?.n ?? 0
@@ -340,7 +390,6 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
     <div ref={root} className="fx adhkar-motion" dir={rtl ? 'rtl' : 'ltr'} data-light={light} data-part={part} data-testid="adhkar-focus">
       {/* the paper of the time by day, the sky by night (CLAUDE.md §8); its stars clear of every text and control */}
       <TimeLayer part="paper" light={light} rtl={rtl} />
-      {light === 'night' && <TimeLayer key={`stars-${at ?? 'x'}`} part="stars" whole=".fx-head, .fx-prog, .fx-pcap, .fx-card, .fx-end, .fx-ctrl" />}
       <header className="fx-head">
         <button type="button" className="fx-ib" aria-label={t.back} onClick={back}>
           <IconChevronBack size={22} />
@@ -377,66 +426,72 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
         onPointerCancel={onCancel}
         onClickCapture={onClickCapture}
       >
-        {error ? (
-          <Failed onRetry={onRetry} />
-        ) : !items || at === null ? (
-          <Loading />
-        ) : n === 0 ? (
-          <p className="tool-note">{s.empty}</p>
-        ) : ended ? (
-          <section ref={card} className="fx-end" data-enter={enter ?? undefined} data-testid="focus-end">
-            <Star className="fx-end-star" />
-            <h2 className="fx-end-title">{f.closing[part]}</h2>
-            <p className="fx-end-note">{s.resetsDaily}</p>
-            <button type="button" className="fx-end-btn" onClick={back} data-testid="focus-back">
-              {f.back}
-            </button>
-            <button type="button" className="fx-again" onClick={() => go(0, 'prev')} data-testid="focus-again">
-              {f.again}
-            </button>
-          </section>
-        ) : (
-          h && (
-            <article
-              ref={card}
-              key={`${part}:${h.id}`}
-              className="fx-card"
-              data-hadith={h.id}
-              data-enter={enter ?? undefined}
-              data-testid="focus-card"
-              {...(labelled ? { 'aria-labelledby': `adhkar-${h.id}` } : { 'aria-label': fill(s.hadithNo, { n: num(Number(h.id)) }) })}
-            >
-              <SayBox h={h} part={part} say={say} />
-              <div className="fx-under">
-                <div className="dhikr-src">
-                  {h.grade && (
-                    <span className={`tool-badge${h.tier === '3' ? ' hasan' : ''}`} lang="ar" dir="rtl">
-                      {h.grade}
-                    </span>
-                  )}
-                  {h.attribution && (
-                    <span className="tool-muted" lang="ar" dir="rtl">
-                      {h.attribution}
-                    </span>
-                  )}
+        {/* the words' sky: it scrolls with them, and by night its stars stay clear of the dhikr whole */}
+        <div className="fx-sky">
+          {light === 'night' && <TimeLayer key={`stars-${at ?? 'x'}`} part="stars" whole=".fx-card, .fx-end" />}
+          {error ? (
+            <Failed onRetry={onRetry} />
+          ) : !items || at === null ? (
+            <Loading />
+          ) : n === 0 ? (
+            <p className="tool-note">{s.empty}</p>
+          ) : ended ? (
+            <section ref={card} className="fx-end" data-enter={enter ?? undefined} data-testid="focus-end">
+              <Star className="fx-end-star" />
+              <h2 className="fx-end-title">{f.closing[part]}</h2>
+              <p className="fx-end-note">{s.resetsDaily}</p>
+              <button type="button" className="fx-end-btn" onClick={back} data-testid="focus-back">
+                {f.back}
+              </button>
+              <button type="button" className="fx-again" onClick={() => go(0, 'prev')} data-testid="focus-again">
+                {f.again}
+              </button>
+            </section>
+          ) : (
+            h && (
+              <article
+                ref={card}
+                key={`${part}:${h.id}`}
+                className="fx-card"
+                data-hadith={h.id}
+                data-enter={enter ?? undefined}
+                data-testid="focus-card"
+                {...(labelled ? { 'aria-labelledby': `adhkar-${h.id}` } : { 'aria-label': fill(s.hadithNo, { n: num(Number(h.id)) }) })}
+              >
+                <SayBox h={h} part={part} say={say} />
+                <div className="fx-under">
+                  <div className="dhikr-src">
+                    {h.grade && (
+                      <span className={`tool-badge${h.tier === '3' ? ' hasan' : ''}`} lang="ar" dir="rtl">
+                        {h.grade}
+                      </span>
+                    )}
+                    {h.attribution && (
+                      <span className="tool-muted" lang="ar" dir="rtl">
+                        {h.attribution}
+                      </span>
+                    )}
+                  </div>
+                  <button ref={moreBtn} type="button" className="fx-more" aria-haspopup="dialog" aria-expanded={sheet} onClick={() => setSheet(true)} data-testid="focus-more">
+                    <span>{f.more}</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+                      <path d="M6 15l6-6 6 6" />
+                    </svg>
+                  </button>
                 </div>
-                <button ref={moreBtn} type="button" className="fx-more" aria-haspopup="dialog" aria-expanded={sheet} onClick={() => setSheet(true)} data-testid="focus-more">
-                  <span>{f.more}</span>
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-                    <path d="M6 15l6-6 6 6" />
-                  </svg>
-                </button>
-              </div>
-              <TrSourceLine tr={tr} tier={h.tier} />
-            </article>
-          )
-        )}
+                <TrSourceLine tr={tr} tier={h.tier} />
+              </article>
+            )
+          )}
+        </div>
       </main>
       {h && (
         <footer className="fx-ctrl">
+          {/* by night the stars round the counter too, clear of its buttons and its line */}
+          {light === 'night' && <TimeLayer key={`stars-ctrl-${at ?? 'x'}`} part="stars" seed={SEED_CTRL} />}
           <div className="fx-row">
             <button type="button" className="fx-nav" aria-label={f.prev} disabled={!at} onClick={() => at && go(at - 1, 'prev')} data-testid="focus-prev">
-              <Chevron d="M15 5l-7 7 7 7" />
+              <Chevron d={rtl ? RIGHT : LEFT} />
             </button>
             <button
               type="button"
@@ -455,7 +510,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
               <span className="fx-count-in">{h.count && !said ? `${num(c)}/${num(total)}` : s.done}</span>
             </button>
             <button type="button" className="fx-nav" aria-label={f.next} onClick={() => at !== null && go(at + 1, 'next')} data-testid="focus-next">
-              <Chevron d="M9 5l7 7-7 7" />
+              <Chevron d={rtl ? LEFT : RIGHT} />
             </button>
           </div>
           <p className="fx-hint" id="fx-hint">

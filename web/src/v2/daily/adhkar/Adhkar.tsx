@@ -39,8 +39,9 @@ const INK = { '.tool-chip': 'both', '.adhkar-times summary': 'y', '.dhikr-virtue
 export { CATS }
 
 /** The reading mode (relay/w1/topics/adhkar-focus.md G3): one dhikr on the screen, read in a build with
- *  VITE_ADHKAR_FOCUS=1 only; in any other build this is null and the page is as it was. */
-const AdhkarFocus = ADHKAR_FOCUS ? lazy(() => import('./focus/AdhkarFocus')) : null
+ *  VITE_ADHKAR_FOCUS=1 only; in any other build this is null and the page is as it was. The build's value is read here
+ *  itself (not through focus/flag.ts), so a build without it has no import of the chunk and no chunk. */
+const AdhkarFocus = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('./focus/AdhkarFocus')) : null
 
 function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
   const { s, num } = useTools()
@@ -329,7 +330,7 @@ export function Adhkar() {
   useEffect(() => {
     if (!ADHKAR_FOCUS) return
     // the shared motion tokens and the buttons' press (G4), with the page's chunk
-    void import('../../motion/motion.css')
+    if (import.meta.env.VITE_ADHKAR_FOCUS === '1') void import('../../motion/motion.css')
     const h = () => setView(new URLSearchParams(location.search).get('view') === 'list' ? 'list' : 'focus')
     window.addEventListener('popstate', h)
     return () => window.removeEventListener('popstate', h)
