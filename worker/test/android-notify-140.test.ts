@@ -244,6 +244,26 @@ describe('C2: a tap that only turns things off is saved at once (Android, throug
     expect(loadPushPrefs()).toEqual({ bells: ['fajr'], ward: false })
   })
 
+  it('the khatma (ward) reminder off from its page while a bell is on and the adhan key is stored: saved at once, «ok»', async () => {
+    // The page's own call (web/src/v2/reading/Ward.tsx toggleReminder): applyAlerts({ ...loadPushPrefs(), ward }).
+    // Before C2 it answered «denied» or «no_place» and kept `ward: true` in storage, so the reminder rang once the
+    // permission came later, and on «no_place» the page left its switch on (the defaults-cond-140 agent's case).
+    const { applyAlerts } = await import('../../web/src/v2/daily/push')
+    const { saveAdhanPrefs, ADHAN_DEFAULTS } = await import('../../web/src/native/adhan-prefs')
+    for (const [display, place] of [['denied', RIYADH], ['prompt', RIYADH], ['granted', null], ['denied', null]] as const) {
+      s.store.clear()
+      if (place) s.store.set('muslim.place.v1', JSON.stringify(place))
+      saveAdhanPrefs({ ...ADHAN_DEFAULTS, iqama: { ...ADHAN_DEFAULTS.iqama, on: true } })
+      savePushPrefs({ bells: ['fajr'], ward: true })
+      s.display = display
+      s.asked = 0
+      const why = `${display}, place ${!!place}`
+      expect(await applyAlerts({ ...loadPushPrefs(), ward: false }, { place: place, method: 'UmmAlQura', asr: 'shafi', lang: 'en' }), why).toBe('ok')
+      expect(loadPushPrefs(), why).toEqual({ bells: ['fajr'], ward: false })
+      expect(s.asked, why).toBe(0)
+    }
+  })
+
   it('an adhkar reminder off while a bell stays on, permission refused: saved', async () => {
     savePushPrefs({ bells: ['fajr'], ward: false })
     saveAdhkarReminders({ morning: true, evening: true, morningMin: 15, eveningMin: 15 })
