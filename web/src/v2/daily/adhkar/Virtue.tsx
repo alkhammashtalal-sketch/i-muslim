@@ -3,7 +3,7 @@
 // the head of each list, when it is said. Every word of the sources is theirs (data/adhkar-virtues.json,
 // data/adhkar-times.json, built by scripts/daily/adhkar279-build.mjs): the reward in its hadith's own words, its
 // conditions (the count and the time, the dhikr's own data), and HadeethEnc's explanation; where its hadith names no
-// reward, the agreed line and the general proof. Outside Arabic, HadeethEnc's own row in the reader's language
+// reward, the agreed line and the general proof (not in build 44: NONE_VIRTUE_SHOWN). Outside Arabic, HadeethEnc's own row in the reader's language
 // (data/adhkar-notes/<code>.json, one chunk per language, read when it is the reader's), else the line that none is
 // approved yet and a link to the explanation in the reader's language on HadeethEnc. Shown once the coordinator has
 // written «reviewed» on each file after the independent review (add279 §6); a test may preview it.
@@ -55,6 +55,13 @@ export const virtueOf = (id: string, at?: string | null): Virtue | null =>
 export const timesOf = (k: string) => (timesShown() ? (T.lists[k as TimeKey] ?? null) : null)
 const TIME_NAMES = new Set<string>(['morning', 'evening', 'night', 'sleep', 'waking'])
 export const GENERAL = V.general
+/** Build 44 (QUEUE A3ب, the coordinator's recommendation 5, approved by Talal 12 Dec 18:00): the line «لم يثبت له فضل خاص»
+ *  says more than was checked, the hadith's own words alone (r140/adhkar-batch3b-review.md §5), so where a dhikr's hadith
+ *  names no reward (`kind: 'none'`) nothing is said of its virtue: no «فضله», no line, and no general proof (4177), which
+ *  without its line would read as this dhikr's own reward. Its encyclopedia explanation stays under its own label. The
+ *  strings stay: 1.4.0 (ramadan-148) shows the reworded line «لم يُذكر له في هذا الحديث فضلٌ خاص»; on the forward merge
+ *  (QUEUE B5ج) this is true there, or goes. */
+export const NONE_VIRTUE_SHOWN = false
 
 const FILES = import.meta.glob<NotesFile>('../../../../../data/adhkar-notes/*.json', { import: 'default' })
 const LOADED = new Map<string, NotesFile | null>()
@@ -170,6 +177,9 @@ export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id
   const s = { ...t, ...VIRTUE_TEXT[lang] }
   const v = virtuesShown() ? virtueOf(id, at) : null
   if (!v) return null
+  // build 44: a hadith that names no reward, its explanation alone, or nothing (NONE_VIRTUE_SHOWN)
+  const quiet = v.kind === 'none' && !NONE_VIRTUE_SHOWN
+  if (quiet && !v.explain) return null
   const n = count
   const times = n ? (s.times[n] ?? fill(s.times.n, { n: num(n) })) : ''
   // review-2: a situation never overrides the reward's own time (whenOf)
@@ -178,7 +188,7 @@ export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id
   const hdeLink = hadeethEncUrl(id, lang)
   return (
     <div className="dhikr-virtue" data-testid={`virtue-${id}`}>
-      <p className="lbl">{s.virtueLabel}</p>
+      {!quiet && <p className="lbl">{s.virtueLabel}</p>}
       {v.kind === 'stated' && <Quote w={v.words!} n={id} url={hdeLink} version={v.version} />}
       {v.kind === 'other' && v.other && (
         <>
@@ -187,7 +197,7 @@ export function DhikrVirtue({ id, at = null, count, when: whenKey, notes }: { id
           {lang !== 'ar' && <Sourced ar={v.other.words.join(' … ')} k={`${v.other.id}:text`} notes={notes} withAr={false} />}
         </>
       )}
-      {v.kind === 'none' && (
+      {v.kind === 'none' && !quiet && (
         <>
           <p className="dhikr-virtue-none">{s.virtueNone}</p>
           <Quote w={GENERAL.words} n={GENERAL.id} grade={GENERAL.grade} attribution={GENERAL.attribution} url={hadeethEncUrl(GENERAL.id, lang)} version={GENERAL.version} />

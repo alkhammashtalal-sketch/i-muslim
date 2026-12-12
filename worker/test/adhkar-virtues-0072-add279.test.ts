@@ -272,3 +272,56 @@ describe('the same words everywhere: the page and the widget (add279 §5)', () =
     expect(mawaqif.situations.flatMap((x) => x.stages.flatMap((st) => st.items)).filter((it) => it.proposed)).toEqual([])
   })
 })
+
+// Build 44 (QUEUE A3ب, the coordinator's recommendation 5, approved by Talal 12 Dec 18:00): the line «لم يثبت له فضل خاص»
+// says more than was checked (r140/adhkar-batch3b-review.md §5), so it is not shown, in any language: where a dhikr's hadith
+// names no reward, no «فضله», no line and no general proof (4177, which alone would read as the dhikr's own reward); the
+// encyclopedia's explanation alone where it has one, else no block. The strings stay for 1.4.0's reworded line.
+describe('build 44: no line «لم يثبت له فضل خاص» (QUEUE A3ب)', async () => {
+  const { createElement: h } = await import('../../web/node_modules/react')
+  const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+  const { I18nContext, STRINGS } = await import('../../web/src/i18n')
+  const { registerPack } = await import('../../web/src/i18n/pack-core')
+  const { BASE_LANGS, PACK_LANGS } = await import('../../shared/langs')
+  const { DhikrVirtue, NONE_VIRTUE_SHOWN } = await import('../../web/src/v2/daily/adhkar/Virtue')
+  type L = (typeof BASE_LANGS)[number] | (typeof PACK_LANGS)[number]
+  const html = (lang: L, v: Virtue) =>
+    renderToStaticMarkup(
+      h(I18nContext.Provider, { value: { lang, t: STRINGS[lang], content: lang, world: null } }, h(DhikrVirtue, { id: v.id, at: v.at ?? null, count: null, when: v.at ?? 'morning', notes: null })),
+    )
+  const esc = (t: string) => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  // the 22 later languages' own strings (else they read English)
+  const packs = fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => f.endsWith('.json'))
+  for (const f of packs) registerPack(f.replace('.json', ''), JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/i18n/packs', f), 'utf8')))
+  it('hidden in this build, the 32 languages\' strings kept', () => {
+    expect(NONE_VIRTUE_SHOWN).toBe(false)
+    expect(packs.length).toBe(22)
+    for (const l of [...BASE_LANGS, ...PACK_LANGS] as L[]) expect(VIRTUE_TEXT[l].virtueNone, l).toBeTruthy()
+    expect(new Set([...BASE_LANGS, ...PACK_LANGS].map((l) => VIRTUE_TEXT[l as L].virtueNone)).size).toBe(32)
+  })
+  it('every «none» entry in every language: no «فضله», no line, no general proof; its explanation alone, or nothing', () => {
+    const none = virtues.virtues.filter((v) => v.kind === 'none')
+    expect(none.length).toBe(11)
+    const general = esc(`«${virtues.general.words.join(' … ')}»`)
+    for (const l of [...BASE_LANGS, ...PACK_LANGS] as L[]) {
+      const s = VIRTUE_TEXT[l]
+      for (const v of none) {
+        const out = html(l, v)
+        const at = `${l} ${v.id}${v.at ? `@${v.at}` : ''}`
+        if (!v.explain) {
+          expect(out, at).toBe('')
+          continue
+        }
+        expect(out, at).not.toContain(esc(s.virtueNone))
+        expect(out, at).not.toContain('dhikr-virtue-none')
+        expect(out, at).not.toContain(general)
+        expect(out, at).not.toContain(`hadith/${virtues.general.id}`)
+        expect(out, at).not.toContain(`<p class="lbl">${esc(s.virtueLabel)}</p>`)
+        expect(out, at).toContain(`<p class="lbl">${esc(s.explainLabel)}</p>`)
+        expect(out, at).toContain(esc(v.explain.text))
+      }
+      // the others unchanged: «فضله» over the hadith's own words or another hadith's
+      for (const v of virtues.virtues.filter((x) => x.kind !== 'none')) expect(html(l, v), `${l} ${v.id}`).toContain(`<p class="lbl">${esc(s.virtueLabel)}</p>`)
+    }
+  })
+})
