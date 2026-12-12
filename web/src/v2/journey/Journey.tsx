@@ -52,7 +52,8 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
       void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: Style.Light })).catch(() => undefined)
     }
   }, [light])
-  const view = useMemo(journeyView, [])
+  // the view and the steps for the phone this screen is drawn for, never a later answer (C-c)
+  const view = useMemo(() => journeyView(device), [device])
   const upgrade = view.kind === 'upgrade'
   const [off, setOff] = useState<JourneyRow[]>([])
   const [fajr, setFajr] = useState(true)
@@ -81,7 +82,7 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
   }, [wanted])
   const perms = wanted.filter((p) => states[p] !== 'granted' && states[p] !== 'unsupported')
 
-  const choice = (): JourneyChoice => ({ off, fajr })
+  const choice = (): JourneyChoice => ({ off, fajr: view.fajr && fajr, device })
   const start = async () => {
     if (busy) return
     setBusy(true)

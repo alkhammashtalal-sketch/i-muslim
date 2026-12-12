@@ -69,16 +69,16 @@ export async function probeDevice(): Promise<Device> {
 /** The journey is to show after «ابدأ» (the app, the flag on, not yet ended on this device). */
 export const journeyNow = (): boolean => platform() !== 'web' && journeyDue(loadLedger(), DEFAULTS_LIVE)
 
-/** The rows of what is on, and whether this is a fresh install's journey or an update's notice. */
-export const journeyView = (): { kind: 'fresh' | 'upgrade'; rows: JourneyRow[]; fajr: boolean } => ({
+/** The rows of what is on, and whether this is a fresh install's journey or an update's notice, for the phone the
+ *  screen is drawn for (`d`, the probe's answer). */
+export const journeyView = (d: Device = thisDevice()): { kind: 'fresh' | 'upgrade'; rows: JourneyRow[]; fajr: boolean } => ({
   kind: firstRun(deviceStorage)?.kind ?? 'fresh',
   rows: journeyRows(deviceStorage),
-  fajr: fajrOffered(),
+  fajr: fajrOffered(d),
 })
 
 /** «منبّه الفجر: مفعّل» is offered: iOS 26 (AlarmKit) and the person never chose it either way. */
-export function fajrOffered(): boolean {
-  const d = thisDevice()
+export function fajrOffered(d: Device = thisDevice()): boolean {
   if (d.os !== 'ios' || (d.iosMajor ?? 0) < 26) return false
   try {
     return deviceStorage.getItem('muslim.fajrAlarm.v1') === null
@@ -176,8 +176,12 @@ async function enableFajr(lang: string): Promise<boolean> {
   return r.ok
 }
 
-/** The person's choices on the journey's screen: the rows switched off (an update's notice) and the Fajr alarm's switch. */
-export type JourneyChoice = { off: JourneyRow[]; fajr: boolean }
+/** The person's choices on the journey's screen: the rows switched off (an update's notice) and the Fajr alarm's switch
+ *  (false when the screen did not show it). `device`: the phone the screen was drawn for. The steps and the Fajr alarm
+ *  follow it, so an answer from AlarmKit that came after the screen was drawn (PROBE_MS) adds no prompt, no alarm and no
+ *  saved «off» the person never saw; that answer is kept, and the gentle card offers AlarmKit later (review of
+ *  defaults-cond-140, C-c; worker/test/journey-late-probe-140.test.ts). */
+export type JourneyChoice = { off: JourneyRow[]; fajr: boolean; device?: Device }
 
 /** Both buttons first: an update's new defaults accepted (the notice was seen; «لاحقًا» skips only the prompts), the
  *  rows switched off saved as the person's, the Fajr alarm turned off saved as theirs, and the sound question settled
@@ -186,17 +190,17 @@ function settle(choice: JourneyChoice): 'fresh' | 'upgrade' {
   const kind = firstRun(deviceStorage)?.kind ?? 'fresh'
   if (kind === 'upgrade') acceptDefaults(deviceStorage)
   declineRows(deviceStorage, choice.off)
-  if (!choice.fajr && fajrOffered()) saveAlarmPrefs({ ...loadAlarmPrefs(), on: false })
+  if (!choice.fajr && fajrOffered(choice.device)) saveAlarmPrefs({ ...loadAlarmPrefs(), on: false })
   markSoundSheetAsked()
   return kind
 }
 
 /** «موافق، ابدأ»: each permission in turn (`onStep` for «٢ من ٣»), then the plan made again. */
 export async function startJourney(lang: string, choice: JourneyChoice, onStep?: (n: number, total: number) => void): Promise<Awaited<ReturnType<typeof runJourney>>> {
-  await probeDevice()
-  const fajr = choice.fajr && fajrOffered()
+  const d = choice.device ?? (await probeDevice())
+  const fajr = choice.fajr && fajrOffered(d)
   const kind = settle(choice)
-  const steps = stepsFor(thisDevice(), { ...featuresNow(), fajrAlarm: fajr })
+  const steps = stepsFor(d, { ...featuresNow(), fajrAlarm: fajr })
   let n = 0
   const check = async (p: Perm) => {
     onStep?.(++n, steps.length)
@@ -212,8 +216,8 @@ export async function startJourney(lang: string, choice: JourneyChoice, onStep?:
  *  accepted by the notice); what needs a permission waits for it, and the gentle card offers it later. The Fajr alarm
  *  is set only if AlarmKit is already allowed (no prompt here). */
 export async function laterJourney(lang: string, choice: JourneyChoice): Promise<void> {
-  await probeDevice()
-  const fajr = choice.fajr && fajrOffered()
+  const d = choice.device ?? (await probeDevice())
+  const fajr = choice.fajr && fajrOffered(d)
   const kind = settle(choice)
   saveLedger(skipJourney(loadLedger(), kind))
   if (fajr && (await checkPerm('alarms').catch(() => 'unsupported')) === 'granted') await enableFajr(lang).catch(() => false)
