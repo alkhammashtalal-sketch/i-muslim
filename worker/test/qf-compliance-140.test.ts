@@ -1,9 +1,11 @@
-// Quran Foundation compliance for 1.4.0 (QUEUE B4ب; relay/w1/rnd/reports/RND-06.md §4, items 10, 11 and 13), against
+// Quran Foundation compliance for 1.4.0 (QUEUE B4ب; relay/w1/rnd/reports/RND-06.md §4, items 10, 11, 13 and 14), against
 // their Developer Terms updated 2026-11-20 (relay/w1/rnd/evidence/RND-06/qf-developer-terms-2026-12-12.txt):
 // - §3.1 «Content Sync is the only permitted path for obtaining and maintaining an offline copy … do not build an offline
 //   copy from regular API responses», and no cache or store over a week outside it (items 10 and 11: pages.ts);
 // - §3.1 «perform a next sync at least every 7 days when connectivity … permits» (item 13: packages.ts resyncAll, run
 //   by App.tsx at start, when the connection returns and when the app is back on the screen);
+// - §6 «Developer must promptly delete Quran Foundation Content» when access ends (item 14: our server's 404 «off»,
+//   «sync_off» or «not_found» deletes the device's copy, as «gone» does).
 // No font file is needed: a downloaded print is written as its saved state, which is all the sync reads.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -163,7 +165,7 @@ describe('a print\'s page words from the regular API: this visit\'s memory only 
   })
 })
 
-// ---- Item 13: a downloaded print's Content Sync copy -------------------------------------------------------------
+// ---- Items 13 and 14: a downloaded print's Content Sync copy -------------------------------------------------------
 type Sync = { calls: string[]; answer?: (codes: string) => Response | 'throw' | null; down?: boolean }
 function syncServer(n: Sync): typeof fetch {
   return (async (input: RequestInfo | URL) => {
@@ -289,5 +291,74 @@ describe('a downloaded print\'s words synced again within the week, opened or no
     expect(app).toContain("const back = () => document.visibilityState === 'visible' && run()")
     // The recitations' resync is in the same run, as before.
     expect(app).toContain("void import('./quran/downloads').then((m) => m.resyncQf()).catch(() => undefined)")
+  })
+})
+
+describe('our server\'s «off», «sync_off» or «not_found» deletes the device\'s copy, as «gone» does (RND-06 item 14)', () => {
+  for (const error of ['off', 'sync_off', 'not_found', 'gone'])
+    it(`404 «${error}»: the words go; the print stays, read online; a later sync makes a new copy with no download`, async () => {
+      const store = memoryStore()
+      await downloaded(store, 'v1')
+      await synced(store, 'v1', T0)
+      const net: Sync = { calls: [], answer: () => new Response(JSON.stringify({ ok: false, error }), { status: 404 }) }
+      const d = device(net, { store, now: T0 + 7 * DAY })
+      await d.p.resyncAll()
+      expect(net.calls).toHaveLength(1)
+      expect(wordFiles(store, 'v1')).toEqual([])
+      expect(store.files.has('v1/state.json')).toBe(true)
+      expect(d.p.view('v1')).toMatchObject({ status: 'ready', words: 'unavailable', syncedAt: null })
+      expect(await d.p.pageWords('v1', 50)).toBeNull()
+      // After a relaunch the copy is still gone.
+      const again = device({ calls: [], down: true }, { store, now: T0 + 7 * DAY })
+      await again.p.load()
+      expect(again.p.view('v1').words).toBe('none')
+      expect(await again.p.pageWords('v1', 50)).toBeNull()
+      // Content Sync back on our server: the next resync (a ready print with no copy is always due) makes a new one.
+      net.answer = undefined
+      await d.p.resyncIfDue('v1')
+      expect(d.p.view('v1').words).toBe('synced')
+      expect((await d.p.pageWords('v1', 50))?.[0].c).toBe('new50')
+    })
+  it('the 1439 and 1422 copy goes for both prints', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v4')
+    await downloaded(store, 'v2')
+    await synced(store, 'v2', T0)
+    const net: Sync = { calls: [], answer: () => new Response(JSON.stringify({ ok: false, error: 'sync_off' }), { status: 404 }) }
+    const d = device(net, { store, now: T0 + 7 * DAY })
+    await d.p.resyncAll()
+    expect(wordFiles(store, 'v2')).toEqual([])
+    expect(d.p.view('v4').words).toBe('unavailable')
+    expect(d.p.view('v2').words).toBe('unavailable')
+  })
+  it('a print downloaded while our server has no Content Sync: «unavailable», nothing kept', async () => {
+    const store = memoryStore()
+    await downloaded(store, 'v1')
+    const net: Sync = { calls: [], answer: () => new Response(JSON.stringify({ ok: false, error: 'sync_off' }), { status: 404 }) }
+    const d = device(net, { store })
+    await d.p.resyncAll()
+    expect(d.p.view('v1')).toMatchObject({ status: 'ready', words: 'unavailable' })
+    expect(wordFiles(store, 'v1')).toEqual([])
+  })
+  for (const [name, answer] of [
+    ['a 503 «unavailable» (QF does not answer our server)', () => new Response(JSON.stringify({ ok: false, error: 'unavailable' }), { status: 503 })],
+    ['a 503 «not_configured» (the keys missing: a fault, not «off»)', () => new Response(JSON.stringify({ ok: false, error: 'not_configured' }), { status: 503 })],
+    ['a 500', () => new Response('', { status: 500 })],
+    ['a 404 that is not our server\'s answer', () => new Response('<html>Not Found</html>', { status: 404, headers: { 'content-type': 'text/html' } })],
+    ['no answer at all', () => 'throw' as const],
+  ] as const)
+    it(`${name}: a failed sync, the copy kept and still read`, async () => {
+      const store = memoryStore()
+      await downloaded(store, 'v1')
+      await synced(store, 'v1', T0)
+      const d = device({ calls: [], answer }, { store, now: T0 + 7 * DAY })
+      await d.p.resyncAll()
+      expect(wordFiles(store, 'v1')).toHaveLength(CHUNKS + 1)
+      expect(d.p.view('v1')).toMatchObject({ words: 'synced', syncedAt: T0 })
+      expect((await d.p.pageWords('v1', 50))?.[0].c).toBe('old50')
+    })
+  it('the reciters\' downloads already go on any 404 of ours (downloads.ts, the model followed here)', () => {
+    expect(read('web/src/quran/downloads.ts')).toContain("if (r.status === 404) return 'gone'")
+    expect(read('web/src/quran/mushaf/packages.ts')).toContain("j?.error === 'gone' || j?.error === 'sync_off' || j?.error === 'off' || j?.error === 'not_found'")
   })
 })

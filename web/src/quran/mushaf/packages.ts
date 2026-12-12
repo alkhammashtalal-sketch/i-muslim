@@ -27,9 +27,11 @@ import { numberLocale } from '../../i18n/digits'
 //   qf-extras.ts), synced again when older than six days and online (their «next sync at least every 7 days when
 //   connectivity to QF permits»): when a downloaded print opens, and at start and when the connection returns
 //   (resyncPrints, App.tsx, beside the recitations' resyncQf), whether or not the print is opened. Still used with no
-//   connection («the Application may continue using its previously synced Content Sync copy»). While the server has no
-//   Content Sync (QF_SYNC off), a downloaded print reads its words online only, in the visit's memory (pages.ts), and
-//   says so.
+//   connection («the Application may continue using its previously synced Content Sync copy»). When our server says it
+//   no longer keeps the copy in sync (404 «off», «sync_off» or «not_found»), or QF no longer offers it («gone»), the
+//   copy is deleted from the device (their §3.1 and §6; QUEUE B4ب, RND-06 item 14): turning QF_SYNC off is how we end
+//   the copies when QF asks or our access ends. Without a copy a downloaded print reads its words online only, in the
+//   visit's memory (pages.ts), and says so.
 // Nothing about the person is sent: the requests are the files' own URLs.
 
 export type PrintKey = 'v4' | 'v2' | 'v1'
@@ -294,15 +296,16 @@ export function createPackages(d: Deps) {
         const r = await d.fetch(api(`/api/qf/mushaf/${codes}?from=${from}&to=${to}`))
         if (!r.ok) {
           const j = (await r.json().catch(() => null)) as { error?: string } | null
-          // No Content Sync on this server (QF_SYNC off, or the extras off; or a server without the route at all,
-          // whose 404 is the worker's generic «not_found», as next today: found on the devices, add146): the print
-          // keeps its words online.
-          if (r.status === 404 && (j?.error === 'sync_off' || j?.error === 'off' || j?.error === 'not_found')) {
-            mark(words[codes] ? 'synced' : 'unavailable', words[codes]?.synced ?? null)
-            return views[key].words
-          }
-          // The resource is no longer public: their «Unavailable Resources», the copy goes.
-          if (r.status === 404 && j?.error === 'gone') {
+          // The copy can no longer be kept in sync, so it goes (their §3.1: an offline copy only through Content Sync,
+          // synced again within the week; §6: deleted when access ends), as downloads.ts does for the reciters:
+          // - «gone»: the resource is no longer public (their «Unavailable Resources»);
+          // - «sync_off» or «off»: our server's Content Sync or all of QF is turned off (our way to end the copies);
+          // - «not_found»: a server of ours without the route at all (the worker's generic 404). No fault answers it
+          //   (those are 5xx, or not our JSON), and a server that cannot sync cannot keep a copy current. When next
+          //   had no route yet (add146) no device had a copy, so nothing changes there.
+          // The print stays (its fonts are the app's to keep, §3.1) and reads its words online; the next sync, once
+          // the server has Content Sync again, makes a new copy with no new download.
+          if (r.status === 404 && (j?.error === 'gone' || j?.error === 'sync_off' || j?.error === 'off' || j?.error === 'not_found')) {
             await st.remove(`words-${codes}`).catch(() => undefined)
             words[codes] = null
             clearChunks(codes)
