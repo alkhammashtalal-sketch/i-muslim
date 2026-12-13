@@ -55,7 +55,7 @@ struct SunDay {
     var data: WidgetData
     var day: WidgetData.Day
     var times: SunPath.Times
-    /// The five, in order B, as the file names and writes them.
+    /// The five, Fajr first, as the file names and writes them (the slots place them by the reading's direction).
     var five: [WidgetData.Time]
     var next: WidgetData.NextPrayer
     var nextKey: String
@@ -79,6 +79,10 @@ struct SunDay {
     }
 
     var place: String { data.place?.name ?? "" }
+
+    /// From the right in a language written from the right, by the language the app saved (SunDir), whatever the phone's.
+    var rtl: Bool { SunDir.rtl(data.lang) }
+    var direction: LayoutDirection { rtl ? .rightToLeft : .leftToRight }
 
     /// A strip time as the board and the home hero write it (MihrabHome.tsx clockOf): the hour and minute alone, with no
     /// «ص/م», "AM/PM" or «صبح/سہ پہر» (order B and the curve say which part of the day). The app's own text, its run of
@@ -193,17 +197,32 @@ struct SunCurve: View {
         let k = CGFloat(s)
         let now = SunPath.u(d.times, date.ms)
         if now > SunPath.u0 {
-            ctx.stroke(line(SunPath.points(SunPath.u0, min(now, SunPath.u1), box)), with: .color(style.past),
-                       style: StrokeStyle(lineWidth: 2 * k, lineCap: .round, lineJoin: .round))
+            let past = line(SunPath.points(SunPath.u0, min(now, SunPath.u1), box))
+            if glow > 0 {
+                // widget-manuscript.md (ز) 8: the day's past softly glowing (a blur under the line itself)
+                var g = ctx
+                g.addFilter(.blur(radius: 1.6 * k))
+                g.stroke(past, with: .color(style.past), style: StrokeStyle(lineWidth: 3 * k, lineCap: .round, lineJoin: .round))
+            }
+            ctx.stroke(past, with: .color(style.past), style: StrokeStyle(lineWidth: 2 * k, lineCap: .round, lineJoin: .round))
         }
-        // the next prayer's ring
+        // the next prayer's ring; (ز) 4: with its glow and a dot at its middle (the home screen's sizes; the lock's one ink keeps the ring)
         let (nx, ny) = SunPath.xy(SunPath.prayerU(d.times, d.nextKey), box)
         let rr = (d.nextKey == "isha" || d.nextKey == "fajr") ? 7.0 : 5.2
+        let ringC = p(nx, ny)
+        if glow > 0 {
+            let gr = rr * 2.2 * Double(s)
+            ctx.fill(Path(ellipseIn: CGRect(x: ringC.x - gr, y: ringC.y - gr, width: 2 * gr, height: 2 * gr)),
+                     with: .radialGradient(Gradient(stops: [.init(color: Color(hex: 0xffd98f, alpha: 0), location: 0.55), .init(color: Color(hex: 0xffd98f, alpha: 0.45), location: 0.75),
+                                                            .init(color: Color(hex: 0xffd98f, alpha: 0), location: 1)]), center: ringC, startRadius: 0, endRadius: gr))
+            let dr = 1.6 * Double(s)
+            ctx.fill(Path(ellipseIn: CGRect(x: ringC.x - dr, y: ringC.y - dr, width: 2 * dr, height: 2 * dr)), with: .color(Color(hex: 0xffd98f)))
+        }
         ctx.stroke(Path(ellipseIn: CGRect(x: (nx - rr) * Double(s), y: (ny - rr) * Double(s), width: 2 * rr * Double(s), height: 2 * rr * Double(s))),
                    with: .color(Color(hex: 0xffd98f)), lineWidth: 1.8 * k)
         if moon {
             let (ix, _) = SunPath.xy(SunPath.uIsha, box)
-            ctx.fill(SunShapes.crescent(ix - 14, box.hy - box.ah * 0.75, wide ? 1.2 : 0.9, s), with: .color(Color(hex: 0xf6ecd2)))
+            ctx.fill(SunShapes.crescent(ix + (box.rtl ? 14 : -14), box.hy - box.ah * 0.75, wide ? 1.2 : 0.9, s), with: .color(Color(hex: 0xf6ecd2)))
             return
         }
         switch SunPath.sun(d.times, date.ms, box) {
@@ -392,7 +411,8 @@ struct SunBoard<Content: View>: View {
 
 private let shade = Color.black.opacity(0.25)
 
-/// The five under the curve (gen4 strip): order B always, the next one in the board's highlight.
+/// The five under the curve (gen4 strip): Fajr in the first cell on the reading's start side (the right in Arabic; Talal
+/// 13 Dec 21:40, it was order B), the next one in the board's highlight.
 struct SunStrip: View {
     var d: SunDay
     var style: SunStyle
@@ -433,11 +453,10 @@ struct SunStrip: View {
                         .overlay(RoundedRectangle(cornerRadius: 14 * s, style: .continuous)
                             .strokeBorder(Color.white.opacity(cur && large ? 0.45 : 0), lineWidth: 1))
                 )
-                .environment(\.layoutDirection, d.data.rtl ? .rightToLeft : .leftToRight)
                 .accessibilityElement(children: .combine)
             }
         }
-        .environment(\.layoutDirection, .leftToRight)       // order B: Fajr on the left in every language
+        .environment(\.layoutDirection, d.direction)       // the app's language: Fajr at the reading's start
     }
 }
 
@@ -451,9 +470,9 @@ struct SunPathSmallView: View {
     var body: some View {
         if let d = SunDay.resolve(data, date) {
             let style = SunStyle.of(d.sky)
-            SunBoard(CGSize(width: 170, height: 170), rtl: d.data.rtl, lang: d.data.lang) { s in
+            SunBoard(CGSize(width: 170, height: 170), rtl: d.rtl, lang: d.data.lang) { s in
                 ZStack(alignment: .topLeading) {
-                    SunCurve(d: d, date: date, box: SunPath.smallBox(line: d.line != nil), wide: false, sunR: 5.5, glow: 20, style: style,
+                    SunCurve(d: d, date: date, box: SunPath.smallBox(line: d.line != nil, rtl: d.rtl), wide: false, sunR: 5.5, glow: 20, style: style,
                              moon: style.moon, s: s)
                     VStack(alignment: .leading, spacing: 0) {
                         Text(verbatim: "\(d.next.time.name) \(d.next.time.text)")
@@ -503,9 +522,9 @@ struct SunPathMediumView: View {
     var body: some View {
         if let d = SunDay.resolve(data, date) {
             let style = SunStyle.of(d.sky)
-            SunBoard(CGSize(width: 364, height: 170), rtl: d.data.rtl, lang: d.data.lang) { s in
+            SunBoard(CGSize(width: 364, height: 170), rtl: d.rtl, lang: d.data.lang) { s in
                 ZStack(alignment: .top) {
-                    SunCurve(d: d, date: date, box: .init(x0: 22, x1: 342, hy: 104, ah: 36), wide: true, sunR: 6.5, glow: 26, style: style,
+                    SunCurve(d: d, date: date, box: .init(x0: 22, x1: 342, hy: 104, ah: 36, rtl: d.rtl), wide: true, sunR: 6.5, glow: 26, style: style,
                              moon: style.moon, s: s)
                     VStack(spacing: 0) {
                         HStack(alignment: .top, spacing: 8 * s) {
@@ -560,9 +579,9 @@ struct SunPathLargeView: View {
     var body: some View {
         if let d = SunDay.resolve(data, date) {
             let style = SunStyle.of(d.sky)
-            SunBoard(CGSize(width: 364, height: 382), rtl: d.data.rtl, lang: d.data.lang) { s in
+            SunBoard(CGSize(width: 364, height: 382), rtl: d.rtl, lang: d.data.lang) { s in
                 ZStack(alignment: .top) {
-                    SunCurve(d: d, date: date, box: .init(x0: 24, x1: 340, hy: 218, ah: 70), wide: true, sunR: 8, glow: 34, style: style,
+                    SunCurve(d: d, date: date, box: .init(x0: 24, x1: 340, hy: 218, ah: 70, rtl: d.rtl), wide: true, sunR: 8, glow: 34, style: style,
                              moon: style.moon, s: s)
                     VStack(alignment: .leading, spacing: 0) {
                         HStack(spacing: 8 * s) {
@@ -639,7 +658,7 @@ struct SunQuiet: View {
             guard let data = data else { return MWFallback.openApp }
             return data.place == nil ? data.labels.noPlace : data.labels.openApp
         }()
-        QuietCard(text: text, ground: .sky, board: board, rtl: data?.rtl ?? MWFallback.rtl, lang: data?.lang ?? MWFallback.lang)
+        QuietCard(text: text, ground: .sky, board: board, rtl: data.map { SunDir.rtl($0.lang) } ?? MWFallback.rtl, lang: data?.lang ?? MWFallback.lang)
     }
 }
 
@@ -651,7 +670,7 @@ struct SunPathRectangularView: View {
 
     var body: some View {
         if let d = SunDay.resolve(data, date) {
-            SunBoard(CGSize(width: 172, height: 76), rtl: d.data.rtl, lang: d.data.lang) { s in
+            SunBoard(CGSize(width: 172, height: 76), rtl: d.rtl, lang: d.data.lang) { s in
                 HStack(spacing: 6 * s) {
                     VStack(alignment: .leading, spacing: 0) {
                         Text(verbatim: "\(d.next.time.name) \(d.next.time.text)")
@@ -666,7 +685,7 @@ struct SunPathRectangularView: View {
                     .minimumScaleFactor(0.6)
                     .padding(.horizontal, 2 * s)
                     .frame(maxWidth: .infinity, alignment: .leading)
-                    SunCurve(d: d, date: date, box: .init(x0: 4, x1: 54, hy: 34, ah: 22), wide: false, sunR: 4, glow: 0, style: SunStyle.lock,
+                    SunCurve(d: d, date: date, box: .init(x0: 4, x1: 54, hy: 34, ah: 22, rtl: d.rtl), wide: false, sunR: 4, glow: 0, style: SunStyle.lock,
                              moon: false, s: s)
                         .frame(width: 58 * s, height: 46 * s)
                 }
@@ -691,9 +710,9 @@ struct SunPathCircularView: View {
 
     var body: some View {
         if let d = SunDay.resolve(data, date) {
-            SunBoard(CGSize(width: 76, height: 76), rtl: d.data.rtl, lang: d.data.lang) { s in
+            SunBoard(CGSize(width: 76, height: 76), rtl: d.rtl, lang: d.data.lang) { s in
                 ZStack(alignment: .top) {
-                    SunCurve(d: d, date: date, box: .init(x0: 10, x1: 66, hy: 46, ah: 24), wide: false, sunR: 3.6, glow: 0, style: SunStyle.lock,
+                    SunCurve(d: d, date: date, box: .init(x0: 10, x1: 66, hy: 46, ah: 24, rtl: d.rtl), wide: false, sunR: 3.6, glow: 0, style: SunStyle.lock,
                              moon: false, s: s)
                     SunCountdown.timer(d, now: date, live: live)
                         .font(MWFont.plex(12 * s, .bold))

@@ -197,7 +197,7 @@ describe('build 44 widget fix 2, the small sky widget’s third line clear of th
     expect(execFileSync(bin, ['box', '0'], { encoding: 'utf8' }).trim().split(',').map(Number).slice(0, 2)).toEqual([116, 34])
   }, 240_000)
   it('the small view takes its box from SunPath.smallBox by its line', () => {
-    expect(read(`${W}/SunPathViews.swift`)).toContain('box: SunPath.smallBox(line: d.line != nil), wide: false, sunR: 5.5, glow: 20')
+    expect(read(`${W}/SunPathViews.swift`)).toContain('box: SunPath.smallBox(line: d.line != nil, rtl: d.rtl), wide: false, sunR: 5.5, glow: 20')
   })
 })
 
