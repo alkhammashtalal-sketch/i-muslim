@@ -31,6 +31,13 @@ async function asIosApp(page: Page) {
         schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
         checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
       },
+      // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): a tap's whole set in one apply. Without
+      // it the proxy throws UNIMPLEMENTED, applyLocal returns 'error' and the switch springs back.
+      AlertPlan: {
+        apply: (o) => ({ added: (o as { notifications: unknown[] }).notifications.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }),
+        log: () => ({ text: '', count: 0 }),
+        late: () => ({ count: 0, maxSec: 0 }),
+      },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
     const w = window as unknown as Record<string, unknown>
@@ -82,15 +89,22 @@ test.describe('0072-add18: «التنبيهات» in the app’s settings', () =
     await expect(sec.getByText('بعد الشروق بـ٣٠ دقيقة', { exact: true })).toBeVisible()
     await sec.scrollIntoViewIfNeeded()
     await shot(page, 'settings-morning-on-ar', sec)
-    const scheduled = await page.evaluate(() =>
-      (window as unknown as { __calls: { plugin: string; method: string; options: { notifications?: { body: string; sound?: string; extra: { kind: string } }[] } }[] }).__calls
-        .filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule')
-        .pop(),
-    )
-    const ns = scheduled?.options.notifications ?? []
-    const m = ns.filter((n) => n.extra.kind === 'adhkarMorning')
+    // On the iPhone the plan goes to AlertPlan.apply (alert-plan-ios.ts, since b76322bcd on 7 Dec), never to the plugin's
+    // schedule: the last one, once the tap's queue has run it.
+    type Note = { body: string; sound?: string; extra: { kind: string } }
+    const morning = async () => {
+      const applied = await page.evaluate(() =>
+        (window as unknown as { __calls: { plugin: string; method: string; options: { notifications?: Note[] } }[] }).__calls
+          .filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply')
+          .pop(),
+      )
+      return (applied?.options.notifications ?? []).filter((n) => n.extra.kind === 'adhkarMorning')
+    }
+    await expect.poll(async () => (await morning()).length).toBeGreaterThan(20)
+    const m = await morning()
     expect(m.length).toBeGreaterThan(20)
     expect(m[0]).toMatchObject({ body: 'أذكار الصباح', sound: 'muslim-calm.caf' })
+    expect(await page.evaluate(() => (window as unknown as { __calls: { plugin: string; method: string }[] }).__calls.filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').length)).toBe(0)
   })
 
   test('the server’s own manifest (approved, add-on 0072-add24 §1) offers the adhan, with «يُسمع عند دخول وقت الصلاة فقط»', async ({ page }) => {

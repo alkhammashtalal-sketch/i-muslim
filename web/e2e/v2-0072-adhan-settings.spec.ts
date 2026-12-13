@@ -41,6 +41,13 @@ async function asIosApp(page: Page, lang: string) {
         schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
         checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
       },
+      // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): a tap's whole set in one apply. Without
+      // it the proxy throws UNIMPLEMENTED, applyLocal returns 'error' and the switch springs back.
+      AlertPlan: {
+        apply: (o) => ({ added: (o as { notifications: unknown[] }).notifications.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }),
+        log: () => ({ text: '', count: 0 }),
+        late: () => ({ count: 0, maxSec: 0 }),
+      },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
     const w = window as unknown as Record<string, unknown>
@@ -109,6 +116,14 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
     await iq.click()
     await expect(iq).toHaveAttribute('aria-checked', 'true')
     await expect(sec.locator('select.adhan-select')).toHaveCount(5)
+    // The tap's plan reached the iPhone's native side (AlertPlan.apply): the five prayers' iqama reminders, each with its
+    // own time in its extra; nothing through the plugin's schedule.
+    type Note = { schedule: { at: Date | string }; extra: { kind: string; at?: number } }
+    const applied = () =>
+      page.evaluate(() => (window as unknown as { __calls: { plugin: string; method: string; options: { notifications: Note[] } }[] }).__calls.filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').map((c) => c.options.notifications))
+    await expect.poll(async () => [...new Set(((await applied()).at(-1) ?? []).map((n) => n.extra.kind).filter((k) => k.startsWith('iq')))].sort()).toEqual(['iqAsr', 'iqDhuhr', 'iqFajr', 'iqIsha', 'iqMaghrib'])
+    for (const n of ((await applied()).at(-1) ?? []).filter((x) => x.extra.kind.startsWith('iq'))) expect(n.extra.at, n.extra.kind).toBe(new Date(n.schedule.at).getTime())
+    expect(await page.evaluate(() => (window as unknown as { __calls: { plugin: string; method: string }[] }).__calls.filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').length)).toBe(0)
     if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-iqama-${lang}.png` })
 
     // Nothing wider than the screen, and every label and hint 12 px from the card's edges.

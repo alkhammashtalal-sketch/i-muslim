@@ -69,6 +69,13 @@ async function asIosApp(page: Page, lang: string, o: { sound?: string; adhan?: u
           schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
           checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
         },
+        // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): the whole set in one apply. Its log and
+        // late count for «فحص الأذان». Without it the proxy throws UNIMPLEMENTED and no notification is planned.
+        AlertPlan: {
+          apply: (o) => ({ added: (o as { notifications: unknown[] }).notifications.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }),
+          log: () => ({ text: '', count: 0 }),
+          late: () => ({ count: 0, maxSec: 0 }),
+        },
         WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
       }
       const w = window as unknown as Record<string, unknown>
@@ -92,12 +99,21 @@ const previews = async (page: Page) => (await calls(page)).filter((c) => c.plugi
 test('(a) «الأذان كاملًا» with AlarmKit allowed: every prayer’s notification carries its clip, Fajr the tathwib clip', async ({ page }) => {
   await asIosApp(page, 'ar', { sound: 'adhan', adhan: { modes: Object.fromEntries(FIVE.map((p) => [p, 'full'])) }, alarm: true })
   await page.goto('/today/times')
-  await expect.poll(async () => (await calls(page)).filter((c) => c.method === 'schedule').length, { timeout: 20_000 }).toBeGreaterThan(0)
-  const sched = (await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').at(-1)!
-  const notes = (sched.options as { notifications: { sound?: string; extra: { kind: string } }[] }).notifications.filter((n) => FIVE.includes(n.extra.kind))
+  // On the iPhone the whole plan goes to AlertPlan.apply (alert-plan-ios.ts, since b76322bcd on 7 Dec), never to the
+  // plugin's schedule, whose dates drift (the Fajr adhan 67 minutes late in build 41).
+  await expect.poll(async () => (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').length, { timeout: 20_000 }).toBeGreaterThan(0)
+  const sched = (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').at(-1)!
+  const notes = (sched.options as { notifications: { sound?: string; schedule: { at: Date | string }; extra: { kind: string; at?: number; clip?: string } }[] }).notifications.filter((n) => FIVE.includes(n.extra.kind))
   expect(notes.length).toBeGreaterThanOrEqual(5)
-  for (const n of notes) expect(n.sound, n.extra.kind).toBe(n.extra.kind === 'fajr' ? CARRIED['adhan-fajr-short'] : CARRIED['adhan-short'])
-  // The alarm comes after the notifications and the widgets' two writes (device.ts alarmsAfter): waited for, not read at once.
+  for (const n of notes) {
+    const clip = n.extra.kind === 'fajr' ? CARRIED['adhan-fajr-short'] : CARRIED['adhan-short']
+    expect(n.sound, n.extra.kind).toBe(clip)
+    // the clip named in its extra too (add284: the native side quiets it beside the alarm), and the alert's own time
+    expect(n.extra.clip, n.extra.kind).toBe(clip)
+    expect(n.extra.at, n.extra.kind).toBe(new Date(n.schedule.at).getTime())
+  }
+  expect((await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule')).toEqual([])
+  // The alarms come with the plan, after the widgets' two writes (device.ts alarmsAfter): waited for, not read at once.
   await expect.poll(async () => (await calls(page)).filter((c) => c.plugin === 'AdhanAlarm' && c.method === 'configure').length, { timeout: 20_000 }).toBeGreaterThan(0)
   const conf = (await calls(page)).filter((c) => c.plugin === 'AdhanAlarm' && c.method === 'configure').at(-1)!
   // add275: a Fajr saved as the whole adhan moves to its «الصلاة خير من النوم» once. add284 («الأذان يُسمع دائمًا»,
