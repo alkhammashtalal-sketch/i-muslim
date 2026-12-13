@@ -535,6 +535,12 @@
   line-height: 1.1;
   font-variant-numeric: tabular-nums;
 }
+/* the lone Arabic zero («٠», «۰») is a speck in the font (tasbih-premium.md item 4): drawn at nearly three times the
+ * size, on a line no taller than the digits', so it reads as a zero and the ring keeps its layout */
+.tasbih-ring .n.is-zero {
+  font-size: 9.5rem;
+  line-height: 0.41;
+}
 .tasbih-ring .of {
   display: block;
   font-size: 0.9375rem;

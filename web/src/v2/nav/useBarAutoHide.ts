@@ -54,6 +54,23 @@ export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolea
  *  الاختصارات». While one of them stands where the bar stands, the bar steps aside (as it does on scrolling down) and
  *  comes back as soon as they move out of its place; the focus moving into the bar keeps it shown. */
 export const COVER_AVOID = '.sc-shortcuts.is-ringed .sc-label, .yd-alltiles'
+/** By day and by night: the tasbih's «بعد الصلاة» (tasbih-premium.md item 7, «الشريط السفلي لا يغطي بعد الصلاة»), in
+ *  its current card and in the premium design's. */
+export const COVER_ALWAYS = '.tasbih-after, .tb-after'
+/** The air kept between the bar and «بعد الصلاة», px: the card's edge never touching the bar. */
+export const COVER_AIR = 8
+/** What the bar steps aside for now: the night page's labels only by night. */
+export const coverAvoid = (night: boolean) => (night ? `${COVER_AVOID}, ${COVER_ALWAYS}` : COVER_ALWAYS)
+/** The event a page sends when a part the bar steps aside for has just been drawn or moved. */
+export const COVER_RECHECK = 'muslim:bar-cover'
+/** Sends it whenever the element's size changes (the words arriving, a font coming in, a card opening), for as long as
+ *  the element is on the page; returns the clean-up. */
+export function coverWatch(el: Element | null): () => void {
+  if (!el || typeof ResizeObserver !== 'function') return () => {}
+  const ro = new ResizeObserver(() => window.dispatchEvent(new Event(COVER_RECHECK)))
+  ro.observe(el)
+  return () => ro.disconnect()
+}
 /** Whether a box overlaps the bar's place (pure; tested). */
 export const overlaps = (a: { top: number; bottom: number; left: number; right: number }, b: { top: number; bottom: number; left: number; right: number }) =>
   a.top < b.bottom && a.bottom > b.top && a.left < b.right && a.right > b.left
@@ -67,19 +84,30 @@ function useNightCover(navRef: RefObject<HTMLElement | null>, on: boolean): bool
     const check = () => {
       raf = 0
       const nav = navRef.current
-      if (!nav || !('lookNight' in root.dataset) || nav.contains(document.activeElement)) return setCover(false)
+      if (!nav || nav.contains(document.activeElement)) return setCover(false)
       // the bar's place where it stands when shown (kept from the last time it was seen there)
       if (!nav.classList.contains('is-hidden')) place = nav.getBoundingClientRect()
       if (!place) return
-      const hit = [...document.querySelectorAll<HTMLElement>(COVER_AVOID)].some((el) => {
-        const r = el.getBoundingClientRect()
-        return r.width > 0 && overlaps(r, place!)
-      })
+      const at = place
+      const near = { top: at.top - COVER_AIR, bottom: at.bottom + COVER_AIR, left: at.left, right: at.right }
+      const hit =
+        ('lookNight' in root.dataset &&
+          [...document.querySelectorAll<HTMLElement>(COVER_AVOID)].some((el) => {
+            const r = el.getBoundingClientRect()
+            return r.width > 0 && overlaps(r, at)
+          })) ||
+        [...document.querySelectorAll<HTMLElement>(COVER_ALWAYS)].some((el) => {
+          const r = el.getBoundingClientRect()
+          return r.width > 0 && overlaps(r, near)
+        })
       setCover(hit)
     }
     const soon = () => (raf ||= requestAnimationFrame(check))
     document.addEventListener('scroll', soon, { capture: true, passive: true })
     window.addEventListener('resize', soon)
+    // a page whose covered part comes late (the tasbih's card after its hadiths load) asks to be looked at again
+    window.addEventListener(COVER_RECHECK, soon)
+    document.fonts?.addEventListener?.('loadingdone', soon)
     const mo = new MutationObserver(soon)
     mo.observe(root, { attributes: true, attributeFilter: ['data-look-night'] })
     const nav = navRef.current
@@ -91,6 +119,8 @@ function useNightCover(navRef: RefObject<HTMLElement | null>, on: boolean): bool
     return () => {
       document.removeEventListener('scroll', soon, { capture: true })
       window.removeEventListener('resize', soon)
+      window.removeEventListener(COVER_RECHECK, soon)
+      document.fonts?.removeEventListener?.('loadingdone', soon)
       mo.disconnect()
       nav?.removeEventListener('focusin', soon)
       nav?.removeEventListener('focusout', soon)
