@@ -3520,5 +3520,12 @@
   "hapticsTitle": "Vibracija",
   "haptics": "Vibracija zikrova",
   "hapticsHint": "Lagana vibracija pri svakom brojanju, kada se broj dostigne i na kraju zikrova."
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Dostupna je nova verzija",
+  "version": "Verzija {v}",
+  "update": "Ažuriraj sada",
+  "later": "Kasnije",
+  "must": "Donosi važnu ispravku, pa je ažuriranje potrebno da biste nastavili koristiti aplikaciju."
  }
 }

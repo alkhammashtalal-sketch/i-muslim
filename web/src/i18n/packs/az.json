@@ -3495,5 +3495,12 @@
   "hapticsTitle": "Titrəmə",
   "haptics": "Zikrlərin titrəməsi",
   "hapticsHint": "Hər sayda, say tamamlananda və zikrlərin sonunda yüngül titrəmə."
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Yeni versiya var",
+  "version": "Versiya {v}",
+  "update": "İndi yenilə",
+  "later": "Sonra",
+  "must": "Burada vacib bir düzəliş var, ona görə tətbiqdən istifadəyə davam etmək üçün yeniləmə lazımdır."
  }
 }

@@ -3517,5 +3517,12 @@
   "hapticsTitle": "Gariir",
   "haptics": "Gariirka adkaarta",
   "hapticsHint": "Gariir fudud tiris kasta, marka tirada la dhammaystiro, iyo dhammaadka adkaarta."
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Nooc cusub ayaa diyaar ah",
+  "version": "Nooca {v}",
+  "update": "Cusboonaysii hadda",
+  "later": "Mar dambe",
+  "must": "Wuxuu wataa sixid muhiim ah, sidaas darteed cusboonaysiin ayaa loo baahan yahay si aad u sii isticmaasho barnaamijka."
  }
 }

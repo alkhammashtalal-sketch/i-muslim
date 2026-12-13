@@ -112,7 +112,8 @@ export const ALERT_KEYS: readonly string[] = [
 ]
 /** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), when this device
  *  last asked for a rating (the system counts per device), the server's Hijri offset last read (the server's, not
- *  the person's), and the record of the keys the person touched (1.4.0's defaults). */
+ *  the person's), the record of the keys the person touched (1.4.0's defaults), and the update screen's state on
+ *  this device (the server's last reply and «لاحقًا»: not activity, native/update-rules.ts). */
 export const NOT_ERASED: readonly string[] = [
   'imuslim.downloads.v1',
   'imuslim.downloads.queue.v1',
@@ -125,6 +126,8 @@ export const NOT_ERASED: readonly string[] = [
   'muslim.firstRun.v1',
   // the welcome journey's record: what it asked, the cards closed (native/permission-journey.ts)
   'muslim.journey.v1',
+  // the update screen's state on this device (native/update-rules.ts)
+  'muslim.update.v1',
 ]
 
 export type EraseOptions = { withLangPlace: boolean }

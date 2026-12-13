@@ -1,0 +1,189 @@
+/* «يتوفر إصدار جديد» (UpdatePrompt.tsx; the approved boards in relay/w1/0072-review-queue/update-prompt/boards/):
+ * the medallion whole across the top (never cropped or stretched: a square as wide as the screen, or centred on its own
+ * lapis when the screen is short), a gold double rule, then the page in the light of its time. Sizes in rem, so they
+ * follow the phone's text size; the page scrolls when they do not fit. Nothing moves. */
+/* The title's Latin letters in Amiri too, as on the boards (the app's own Amiri face is Arabic only); loaded with this
+ * screen alone, and only where a title has Latin letters. */
+@font-face {
+  font-family: 'Amiri Latin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../../../node_modules/@fontsource/amiri/files/amiri-latin-700-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F;
+}
+.up-page {
+  --m: min(100vw, 46vh, 600px);
+  outline: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #f6f1e4 url('/art/paper.png') 0 0 / 300px 300px repeat;
+  color: #1d1914;
+  font-family: var(--font-ui);
+}
+.up-page.is-night {
+  background: #0f1f45 url('/art/sky-lapis.png') center / cover no-repeat;
+  color: #f3ead6;
+}
+.up-medal {
+  position: relative;
+  flex: none;
+  height: var(--m);
+  background: #1a2d68;
+}
+.up-medal-art {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: var(--m);
+  height: var(--m);
+  transform: translateX(-50%);
+  display: block;
+}
+.up-icon {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: calc(var(--m) * 0.2513);
+  height: calc(var(--m) * 0.2513);
+  transform: translate(-50%, -50%);
+  border-radius: 22.4%;
+  box-shadow: 0 1px 6px rgba(20, 14, 4, 0.35);
+}
+.up-rule {
+  flex: none;
+  height: 6px;
+  border-top: 2px solid #c9a24a;
+  border-bottom: 1px solid rgba(201, 162, 74, 0.75);
+}
+.up-body {
+  position: relative;
+  flex: 1 0 auto;
+  display: flex;
+  isolation: isolate;
+}
+.up-light {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.up-star {
+  position: absolute;
+  z-index: -1;
+  fill: #f1d9a0;
+}
+.up-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 0 32px calc(14px + env(safe-area-inset-bottom, 0px));
+}
+.up-title {
+  margin: 1.875rem 0 0;
+  font-family: 'Amiri Arabic', 'Amiri Latin', var(--font-ui);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.6;
+  color: #1e3a6b;
+}
+.up-page[dir='rtl'] .up-title {
+  font-size: 2rem;
+}
+.is-night .up-title {
+  color: #e2c27c;
+}
+.up-version {
+  margin: 2px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #5d5243;
+}
+.is-night .up-version {
+  color: #c9cfe0;
+}
+.up-notes {
+  list-style: none;
+  margin: 1.125rem 0 0;
+  padding: 0;
+}
+.up-notes li {
+  font-size: 1.03rem;
+  line-height: 1.82;
+}
+.up-must {
+  margin: 0.75rem 0 0;
+  max-width: 300px;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+/* Arabic script reads smaller than Latin at the same size: the body, the version and the line about two points up,
+ * with line spacing that keeps every line clear of the next (the coordinator's note on the boards, 10 Dec) */
+.up-page[dir='rtl'] .up-version {
+  font-size: 1rem;
+}
+.up-page[dir='rtl'] .up-notes li {
+  font-size: 1.156rem;
+  line-height: 1.84;
+}
+.up-page[dir='rtl'] .up-must {
+  font-size: 1.0625rem;
+  line-height: 1.76;
+}
+.up-acts {
+  margin-top: auto;
+  padding-top: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+}
+.is-must .up-acts {
+  padding-bottom: 26px;
+}
+.up-btn,
+.up-later {
+  width: min(300px, 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.up-btn {
+  min-height: 52px;
+  border-radius: 26px;
+  padding: 8px 20px;
+  background: #1e3a6b;
+  color: #ffffff;
+  font-size: 1.125rem;
+}
+.is-night .up-btn {
+  background: #e2c27c;
+  color: #0f1f45;
+}
+.up-later {
+  min-height: 44px;
+  padding: 6px 20px;
+  background: transparent;
+  color: #1e3a6b;
+  font-size: 1rem;
+}
+.is-night .up-later {
+  color: #e2c27c;
+}
+.up-btn:focus-visible,
+.up-later:focus-visible {
+  outline: 2px solid #c9a24a;
+  outline-offset: 3px;
+}

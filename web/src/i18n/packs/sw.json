@@ -3525,5 +3525,12 @@
   "hapticsTitle": "Mtetemo",
   "haptics": "Mtetemo wa adhkari",
   "hapticsHint": "Mtetemo mwepesi kwa kila hesabu, idadi ikitimia, na mwishoni mwa adhkari."
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Toleo jipya linapatikana",
+  "version": "Toleo {v}",
+  "update": "Sasisha sasa",
+  "later": "Baadaye",
+  "must": "Lina marekebisho muhimu, kwa hiyo unahitaji kusasisha ili kuendelea kutumia programu."
  }
 }

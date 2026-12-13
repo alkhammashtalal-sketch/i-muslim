@@ -61,6 +61,14 @@ enum SunPath {
 
     struct Box { var x0, x1, hy, ah: Double }
 
+    /// The small sky widget's curve (build 44, fix 2: the third line over the sun). With the current prayer's line under
+    /// the countdown, the text reaches 84 pt down, and the board's arc (horizon 116, height 34) put the noon sun at 82,
+    /// on the line's words. So with a line the horizon goes 8 down and the arc 10 lower: the sun at its highest is at
+    /// 98, its disc clear of the words; the night below stays above the place and the date. Without a line, the board's.
+    static func smallBox(line: Bool) -> Box {
+        line ? Box(x0: 14, x1: 156, hy: 124, ah: 24) : Box(x0: 14, x1: 156, hy: 116, ah: 34)
+    }
+
     /// gen4 sp_xy with ltr = True (order B).
     static func xy(_ u: Double, _ b: Box) -> (Double, Double) { (b.x0 + u * (b.x1 - b.x0), b.hy - alt(u) * b.ah) }
 
@@ -83,6 +91,70 @@ enum SunPath {
     static func next(_ t: Times, _ x: Double) -> String {
         for k in kinds where x < t.at(k) { return k }
         return "fajr"
+    }
+
+    /// The five cells' prayers (build 44, widget134's note «the Fajr of the night cells against the countdown»): until
+    /// today's Isha begins each cell shows today's prayer; from Isha on all five are past, the countdown runs to the next
+    /// day's Fajr, and the cells show the next day's five, so the Fajr cell holds the very time the countdown reaches
+    /// (in Riyadh on 20 Nov at 21:00 the cell said ٤:٥١, today's, and the countdown ran to ٤:٥٢). Without the next day's
+    /// times (none written yet) today's stay. Generic, so the widget passes its Time values and the test plain numbers.
+    static func cells<T>(today: [T], next: [T]?, todayIsha: Double, now: Double) -> [T] {
+        guard now >= todayIsha, let n = next, n.count == today.count else { return today }
+        return n
+    }
+
+    /// The countdown as VoiceOver reads it (build 44, widget134's note «the countdown read in Latin digits»): the live
+    /// timer's own label follows the system, not the app's language and digits. So the label is written out: the hours
+    /// and minutes left (rounded up to the minute) in words of the app's language, from the system's own formatter, every
+    /// digit in it the app's (`digits`, ten characters for 0…9), inside the app's «بعد {t}». The widget's timeline steps
+    /// every ten minutes for three hours and every half hour to twelve, so the words hold to that step.
+    static func spokenLeft(seconds: Double, lang: String, digits: String, after: String = "{t}") -> String {
+        let minutes = max(1, Int((max(0, seconds) / 60).rounded(.up)))
+        let f = DateComponentsFormatter()
+        var cal = Calendar(identifier: .gregorian)
+        cal.locale = Locale(identifier: tag(lang))
+        f.calendar = cal
+        f.unitsStyle = .full
+        f.allowedUnits = minutes >= 60 ? [.hour, .minute] : [.minute]
+        f.zeroFormattingBehavior = .dropAll
+        var words = f.string(from: TimeInterval(minutes * 60)) ?? String(minutes)
+        // Arabic after «بعد»: the dual in the genitive («بعد ساعتين»), where the system writes it as a subject («ساعتان»)
+        if lang == "ar" && after != "{t}" {
+            words = words.replacingOccurrences(of: "ساعتان", with: "ساعتين").replacingOccurrences(of: "دقيقتان", with: "دقيقتين")
+        }
+        return after.replacingOccurrences(of: "{t}", with: writeDigits(words, digits))
+    }
+
+    /// The app's language code as the system's (shared/langs.ts `tag`): the four the app names otherwise.
+    static func tag(_ lang: String) -> String {
+        switch lang {
+        case "zh": return "zh-Hans"
+        case "uz": return "uz-Cyrl"
+        case "tl": return "fil"
+        case "ku": return "ckb"
+        default: return lang
+        }
+    }
+
+    /// Every decimal digit of a text (Latin, Arabic-Indic, Persian, Bengali, Devanagari…) as the app's own (`digits`).
+    static func writeDigits(_ text: String, _ digits: String) -> String {
+        let set = Array(digits)
+        guard set.count == 10 else { return text }
+        return String(text.map { ch -> Character in
+            guard ch.isNumber, let v = ch.wholeNumberValue, (0...9).contains(v) else { return ch }
+            return set[v]
+        })
+    }
+
+    /// Between the place and the Hijri date (the small sky's footer, the large one's): the middle dot, except where the
+    /// app writes Arabic-Indic or Persian digits, whose zero is itself a dot, so «۱۰ ·» read as «۱۰۰» in Urdu (build 44,
+    /// DECISIONS-PENDING U6). There, as in Arabic, the board's four-pointed star, which no digit resembles.
+    static func separator(lang: String, digits: String) -> String {
+        if lang == "ar" { return " ✦ " }
+        switch digits.first {
+        case "٠", "۰": return " ✦ "
+        default: return " · "
+        }
     }
 
     /// The home's five skies (sunpath.ts skyOf): before Fajr, day, before Maghrib, after Maghrib, night.

@@ -99,6 +99,8 @@ const INVENTORY = [
   'muslim.storyNotif.v1',
   'muslim.tasbih.v1',
   'muslim.today.state.v1',
+  // «يتوفر إصدار جديد»: the server's last reply and the person's «لاحقًا» on this device (build 44, native/update-rules.ts)
+  'muslim.update.v1',
   'muslim.welcome.v1',
   'muslim.wird.cards.v1',
   'muslim.wird.v1',
@@ -222,7 +224,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(89)
+    expect(INVENTORY).toHaveLength(90)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
@@ -712,7 +714,7 @@ describe('5. «نسخة احتياطية من بياناتي» and «استعا�
     expect(b.v).toBe(1)
     expect(Object.keys(b.data)).not.toContain('imuslim.downloads.v1')
     expect(Object.keys(b.data)).not.toContain('ask.pending')
-    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'imuslim.qf.sync.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.review.v1'])
+    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'imuslim.qf.sync.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.review.v1', 'muslim.update.v1'])
     expect(Object.keys(b.data)).not.toContain('workbox-something')
     expect(Object.keys(b.data)).toHaveLength(15)
     const back = parseBackup(JSON.stringify(b, null, 1))

@@ -3576,5 +3576,12 @@
   "hapticsTitle": "Rung",
   "haptics": "Rung khi đọc azkar",
   "hapticsHint": "Rung nhẹ mỗi lần đếm, khi đủ số và khi kết thúc azkar."
+ },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Đã có phiên bản mới",
+  "version": "Phiên bản {v}",
+  "update": "Cập nhật ngay",
+  "later": "Để sau",
+  "must": "Phiên bản này có một bản sửa quan trọng, nên cần cập nhật để tiếp tục dùng ứng dụng."
  }
 }
