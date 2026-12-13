@@ -3603,5 +3603,33 @@
   "update": "Jetzt aktualisieren",
   "later": "Später",
   "must": "Sie enthält eine wichtige Korrektur, daher ist ein Update nötig, um die App weiter zu nutzen."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Der Ausspruch des Tages",
+  "byTopic": "Nach Thema",
+  "allSayings": "Alle Aussprüche",
+  "all": "Alle",
+  "ofN": "{a} von {b}",
+  "agreed": "Übereinstimmend überliefert",
+  "prev": "Zurück",
+  "next": "Weiter",
+  "testTitle": "Prüfen Sie, was Sie auswendig können",
+  "testSub": "Sie haben noch nichts gewählt, was Sie auswendig können. Beginnen Sie mit Suren, die Sie schon können, und prüfen Sie sich ab heute.",
+  "step1": "Wählen Sie, was Sie können",
+  "step1Sub": "Suren, die Sie schon können, oder Seiten aus Ihrem Lernplan.",
+  "step2": "Ein Vers aus dem, was Sie können",
+  "step2Sub": "Aus dem Gedächtnis rezitieren Sie den Vers danach.",
+  "step3": "Mit dem Text vergleichen",
+  "step3Sub": "Der folgende Vers erscheint, und Sie wählen: Ich wusste es, oder er muss wiederholt werden.",
+  "pickSuras": "Suren wählen, die ich kann",
+  "startPlan": "Einen Lernplan beginnen",
+  "private": "Nur Sie sehen, was Sie auswendig können, und es bleibt auf Ihrem Telefon.",
+  "pickTitle": "Die Suren, die Sie auswendig können",
+  "pickHint": "Ihre Seiten kommen in Ihre Wiederholung, und die Verse des Tests stammen daraus.",
+  "addThem": "Hinzufügen",
+  "waiting": "Wartet auf die Daten des Komplexes",
+  "tapWord": "Tippen Sie auf ein Wort, um seine Bedeutung zu sehen",
+  "meaningsLater": "Die Bedeutungen erscheinen, sobald die Daten des König-Fahd-Komplexes eintreffen",
+  "complex": "König-Fahd-Komplex zum Druck des edlen Korans"
  }
 }

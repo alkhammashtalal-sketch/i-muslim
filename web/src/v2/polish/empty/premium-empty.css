@@ -1,0 +1,800 @@
+/* The four empty screens in the premium design (relay/w1/topics/empty-screens-premium.md B9, Talal 13 Dec 20:35; the
+ * board relay/w1/0072-review-queue/design-audit/empty/premium/models_v3.html and its shots v3-m1..m4). Read only with the
+ * screens' lazy chunks in a build with VITE_POLISH_EMPTY=on; never in a build without it.
+ * The pieces are the board's own, compressed (art/: the paper and the lectern as WebP, the frame, the
+ * cartouche, the divider and the medal as transparent PNG). Sizes in rem, so the phone's text size reaches every text;
+ * 13 px the smallest text, 44 px the smallest target; the lapis on the paper 10.6:1, the muted 5.6:1, the dark gold
+ * 5.3:1 (AA). By night (CLAUDE.md §8, add-on 0072-add283) the same pieces on the dark lapis: the text outside the frames
+ * in the paper's colour, the heads in the line's gold; inside the framed paper the day's ink, as a lit page. Nothing
+ * moves here; «تقليل الحركة» changes nothing. */
+
+.pe {
+  --pe-ink: #1d1914;
+  --pe-muted: #5f574b;
+  --pe-lapis: #1e3a6b;
+  --pe-gold: #c9a24a;
+  --pe-gold-d: #795d24;
+  --pe-green: #2f6b57;
+  --pe-hair: rgba(201, 162, 74, 0.45);
+  --pe-glass: linear-gradient(180deg, rgba(255, 252, 243, 0.85), rgba(250, 242, 224, 0.75));
+  --text: var(--pe-ink);
+  --muted: var(--pe-muted);
+  --gold-dark: var(--pe-gold-d);
+  position: relative;
+  isolation: isolate;
+  margin-top: calc(-1 * env(safe-area-inset-top));
+  background: #f3e9d2 url('./art/paper2.webp') 0 0 / 360px;
+  color: var(--pe-ink);
+  font-family: var(--font-ui);
+  overflow-wrap: anywhere;
+}
+.pe[data-light='night'] {
+  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
+}
+
+/* ── The head: polish/header/painted-header.css; the pill and the tag on its bar ── */
+.pe-pill,
+.pe-tag {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0 13px;
+  border: 1px solid rgba(246, 231, 189, 0.5);
+  border-radius: 17px;
+  background: rgba(10, 20, 50, 0.4);
+  color: #f6e7bd;
+  font-size: 0.84375rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.pe-tag {
+  border-style: dashed;
+  font-weight: 600;
+}
+/* ── The page ── */
+.pe-main {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 48px;
+}
+.pe[data-light='night'] .pe-main {
+  --pe-ink: #f3ead6;
+  --pe-muted: #c9cfe0;
+  --pe-gold-d: #e2c27c;
+  --pe-lapis: #c9d6f2;
+  --pe-green: #9fd8c0;
+  --pe-glass: linear-gradient(180deg, rgba(14, 30, 72, 0.78), rgba(10, 24, 60, 0.72));
+  --text: var(--pe-ink);
+  --muted: var(--pe-muted);
+  --gold-dark: var(--pe-gold-d);
+  color: var(--pe-ink);
+}
+/* the framed paper and the paper buttons keep the day's ink by night (a lit page on the lapis) */
+.pe[data-light='night'] .pe-frame,
+.pe[data-light='night'] .pe-cart,
+.pe[data-light='night'] .pe-btn,
+.pe[data-light='night'] .pe-cta2,
+.pe[data-light='night'] .pe-chip[aria-pressed='false'],
+.pe[data-light='night'] .pe-word {
+  --pe-ink: #1d1914;
+  --pe-muted: #5f574b;
+  --pe-gold-d: #795d24;
+  --pe-lapis: #1e3a6b;
+  --pe-green: #2f6b57;
+  --text: var(--pe-ink);
+  --muted: var(--pe-muted);
+  --gold-dark: var(--pe-gold-d);
+}
+
+/* by night the frame's and the cartouche's paper is lit and opaque under them (their art is translucent in the middle,
+ * made for the day's paper): the day's ink on it keeps its contrast, and nothing of the sky shows through */
+.pe[data-light='night'] .pe-frame {
+  background: #f6eedb url('./art/paper2.webp') 0 0 / 360px;
+  background-clip: padding-box;
+}
+.pe[data-light='night'] .pe-cart {
+  background:
+    url('./art/cartouche.png') center / 100% 100% no-repeat,
+    linear-gradient(#f6eedb, #f6eedb) center / 74% 58% no-repeat;
+}
+
+.pe-note {
+  margin: 0 0 12px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+  text-align: center;
+}
+
+/* The cartouche (art/cartouche.png): the name of the day's saying, or of the chapter, in its middle */
+.pe-cart {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  margin: 0 -6px 16px;
+  padding: 6px 22%;
+  background: url('./art/cartouche.png') center / 100% 100% no-repeat;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.09375rem;
+  line-height: 1.5;
+  color: #1e3a6b;
+  text-align: center;
+}
+.pe-sub {
+  margin: -8px 0 14px;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: var(--pe-muted);
+  text-align: center;
+}
+
+/* The framed card (art/nine.png, a 9-slice: the corner 290 of 1000 in the board, 87 of 300 here) */
+.pe-frame {
+  position: relative;
+  border: 26px solid transparent;
+  border-image: url('./art/nine.png') 87 fill round;
+  padding: 4px 6px;
+  color: var(--pe-ink);
+}
+.pe-ttag {
+  position: absolute;
+  top: -14px;
+  inset-inline-start: 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 12px;
+  border-radius: 13px;
+  background: #1e3a6b;
+  color: #f6e7bd;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3px #1e3a6b;
+}
+.pe-saying {
+  margin: 10px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.3125rem;
+  line-height: 1.9;
+  text-align: center;
+  color: #1a1610;
+}
+.pe-saying .sl-gloss {
+  font-weight: 400;
+  color: var(--pe-muted);
+}
+.pe-by {
+  margin: 4px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: center;
+  color: var(--pe-gold-d);
+}
+.pe-src {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 2px 6px;
+  margin: 6px 0 2px;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  color: var(--pe-lapis);
+  text-align: center;
+}
+.pe-src a {
+  color: var(--pe-lapis);
+  font-weight: 500;
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.pe-src .pe-dot {
+  color: var(--pe-gold);
+}
+.pe-src-out {
+  justify-content: flex-start;
+  margin-top: 10px;
+}
+
+/* The buttons: paper pills with a gold rim and a hair of lapis inside it; the filled one lapis with a gold rim */
+.pe-acts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+}
+.pe-btn,
+.pe-chip,
+.pe-cta2 {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 22px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.35),
+    0 2px 6px rgba(90, 60, 10, 0.12);
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+.pe-btn svg {
+  flex: none;
+}
+/* the existing actions' own classes inside the premium row (MakeCardsButton, the HadeethEnc link) */
+.pe-acts .pe-btn .dt-source-text {
+  color: inherit;
+}
+.pe-cta,
+.pe-chip[aria-pressed='true'] {
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 2.5px #1e3a6b,
+    inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+    0 3px 10px rgba(20, 35, 80, 0.28);
+}
+.pe-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 50px;
+  margin-top: 14px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 25px;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.pe-cta2 {
+  display: flex;
+  width: 100%;
+  min-height: 46px;
+  margin-top: 10px;
+  border-radius: 23px;
+  font-size: 0.9375rem;
+}
+.pe-cta:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+/* The divider (art/divider.png) and the medal before a section's name (art/medal.png) */
+.pe-div {
+  display: block;
+  width: 150px;
+  height: 44px;
+  margin: 18px auto 0;
+  background: url('./art/divider.png') center / contain no-repeat;
+  mix-blend-mode: multiply;
+}
+.pe[data-light='night'] .pe-div {
+  mix-blend-mode: normal;
+}
+.pe-h {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 20px 2px 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--pe-gold-d);
+}
+.pe-medal {
+  flex: none;
+  width: 15px;
+  height: 15px;
+  background: url('./art/medal.png') center / contain no-repeat;
+  mix-blend-mode: multiply;
+}
+.pe[data-light='night'] .pe-medal {
+  mix-blend-mode: normal;
+}
+.pe-cnt {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--pe-muted);
+}
+
+/* The topics: one row that scrolls across */
+.pe-chips {
+  display: flex;
+  gap: 7px;
+  overflow-x: auto;
+  padding: 4px 2px 6px;
+  scrollbar-width: none;
+}
+.pe-chips::-webkit-scrollbar {
+  display: none;
+}
+.pe-chip {
+  flex: none;
+  padding: 0 14px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* The list in its glass box with the gold rim */
+.pe-table {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-radius: 14px;
+  background: var(--pe-glass);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.5),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
+  overflow: hidden;
+}
+.pe-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 0;
+  border-bottom: 1px solid var(--pe-hair);
+  background: none;
+  color: var(--pe-lapis);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.pe-table > li:last-child .pe-row {
+  border-bottom: 0;
+}
+.pe-row-t {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  color: var(--pe-ink);
+}
+.pe-row-top {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--pe-gold-d);
+}
+.pe-row-x {
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 1.8;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.pe-row-by {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+[dir='ltr'] .pe-row > svg,
+[dir='ltr'] .pe-src svg {
+  transform: scaleX(-1);
+}
+
+/* ── Riyad al-Salihin: the chain and the takhrij in the text face at 1.9, the hadith's words larger in the lapis ── */
+.pe-isnad {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 0.875rem;
+  line-height: 1.9;
+  color: var(--pe-muted);
+  text-align: justify;
+  white-space: pre-line;
+}
+.pe-matn {
+  margin: 8px 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.3125rem;
+  line-height: 1.95;
+  color: #1a2f5c;
+  text-align: justify;
+}
+.pe-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 10px 2px 2px;
+}
+.pe-grade {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 11px;
+  border: 1px solid rgba(47, 107, 87, 0.55);
+  border-radius: 13px;
+  color: var(--pe-green);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.pe-narr {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.pe-attr {
+  font-size: 0.8125rem;
+  line-height: 1.9;
+  color: var(--pe-muted);
+}
+.pe-frame .ry-tr,
+.pe-frame .ry-none {
+  margin-top: 12px;
+}
+.pe-nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 16px;
+}
+.pe-nav .pe-btn {
+  padding: 0 18px;
+}
+.pe-nav .pe-next {
+  margin-inline-start: auto;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 2.5px #1e3a6b,
+    inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+    0 3px 10px rgba(20, 35, 80, 0.28);
+}
+[dir='ltr'] .pe-nav svg {
+  transform: scaleX(-1);
+}
+.pe-link {
+  align-self: center;
+  margin-top: 6px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  color: var(--pe-lapis);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ── The self-test without a plan: the lectern, the three steps in the framed paper, the two buttons ── */
+.pe-hero {
+  text-align: center;
+}
+.pe-rahl {
+  display: block;
+  width: 118px;
+  height: 118px;
+  margin: -14px auto -8px;
+  background: url('./art/rahl.webp') center / contain no-repeat;
+  mix-blend-mode: multiply;
+  -webkit-mask-image: radial-gradient(circle, #000 55%, transparent 72%);
+  mask-image: radial-gradient(circle, #000 55%, transparent 72%);
+}
+/* by night the lectern on its own lit paper, a soft disc on the lapis */
+.pe[data-light='night'] .pe-rahl {
+  mix-blend-mode: normal;
+}
+.pe-h3 {
+  margin: 4px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.625rem;
+  line-height: 1.6;
+  color: var(--pe-lapis);
+}
+.pe-lead {
+  margin: 4px 12px 0;
+  font-size: 0.90625rem;
+  line-height: 1.75;
+  color: var(--pe-muted);
+}
+.pe-steps {
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.pe-step {
+  display: flex;
+  gap: 12px;
+  padding: 8px 4px;
+  border-bottom: 1px solid var(--pe-hair);
+}
+.pe-step:last-child {
+  border-bottom: 0;
+}
+.pe-sn {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1.2px solid var(--pe-gold);
+  border-radius: 50%;
+  color: var(--pe-gold-d);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.pe-step b {
+  display: block;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+.pe-step p {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--pe-muted);
+}
+.pe-priv {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+}
+.pe-picks {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+  max-height: 52vh;
+  overflow-y: auto;
+}
+.pe-picks .pe-chip {
+  width: 100%;
+  justify-content: flex-start;
+}
+.pe-pick-n {
+  font-variant-numeric: tabular-nums;
+  opacity: 0.75;
+}
+
+/* ── The Quran's words: the ayah's words in the frame; under it the word chosen, the quiet ornament and the line ── */
+.pe-ref {
+  margin: 0 0 12px;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--pe-gold-d);
+}
+.pe-words {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.pe-word {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 2px 10px;
+  border: 0;
+  border-radius: 10px;
+  border-bottom: 1.5px dotted rgba(185, 154, 91, 0.8);
+  background: none;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.9;
+  color: #1a1610;
+  cursor: pointer;
+}
+.pe-word[aria-pressed='true'] {
+  background: rgba(201, 162, 74, 0.22);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    0 0 0 2px #c9a24a;
+}
+.pe-tap {
+  margin: 8px 0 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.pe-panel {
+  margin: 22px -20px 0;
+  padding: 12px 26px 26px;
+  border-radius: 24px 24px 0 0;
+  border-top: 1px solid #cdb783;
+  background: rgba(248, 240, 222, 0.9);
+  box-shadow: 0 -8px 24px rgba(20, 24, 40, 0.12);
+}
+.pe[data-light='night'] .pe-panel {
+  background: rgba(10, 24, 60, 0.7);
+  border-top-color: #e2c27c;
+}
+.pe-wd {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 2.125rem;
+  line-height: 1.8;
+  text-align: center;
+  color: var(--pe-lapis);
+}
+.pe-later {
+  margin: 10px 16px 12px;
+  text-align: center;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.7;
+  color: var(--pe-lapis);
+}
+.pe-panel .pe-src {
+  justify-content: center;
+  margin-top: 4px;
+}
+
+@media (prefers-contrast: more) {
+  .pe {
+    --pe-muted: #3f382e;
+  }
+  .pe-btn,
+  .pe-chip,
+  .pe-cta2 {
+    background: #fffaf0;
+  }
+}
+
+/* ── Motion (relay/w1/topics/motion-premium.md; motion-empty.ts), on G4's tokens (v2/motion/motion.css): the topic's 320
+ * is --motion-slow, its 220 --motion-base, its 120 --motion-fast, all within CLAUDE.md §11's 200 ms until Talal rules.
+ * Every entrance fills backwards only: once it ends, no transform is left on the page (a sheet inside stays fixed to the
+ * screen). With «تقليل الحركة», a fade or nothing (the media query at the end). ── */
+
+/* §1 the page comes in the way the language reads (--pe-in, PremiumPage.tsx) */
+.pe-enter .pe-main,
+.pe-enter .ph-title {
+  animation: pe-in var(--motion-slow) var(--ease-enter) backwards;
+}
+@keyframes pe-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--pe-in, 0));
+  }
+}
+
+/* §3 a press sinks to 0.97 (the light tap in motion-empty.ts pressTap) */
+.pe :is(.pe-btn, .pe-cta, .pe-cta2, .pe-chip, .pe-word, .pe-row, .ph-back, .pe-link) {
+  transition:
+    transform var(--motion-fast) var(--ease-enter),
+    opacity var(--motion-fast) var(--ease-enter),
+    box-shadow var(--motion-fast) var(--ease-enter),
+    background-color var(--motion-fast) var(--ease-enter);
+  -webkit-tap-highlight-color: transparent;
+}
+.pe :is(.pe-btn, .pe-cta, .pe-cta2, .pe-chip, .pe-word, .pe-row, .ph-back, .pe-link):active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+/* «من أقوال السلف»: the day's saying rises 8 px as it shows, once at the opening */
+.pe-rise {
+  animation: pe-rise var(--motion-slow) var(--ease-enter) backwards;
+}
+@keyframes pe-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* «رياض الصالحين»: previous and next slide the hadith the way the reading goes, by the view transition (html[data-pe-slide],
+ * --pe-dx) or, where there is none, the CSS entrance on the new hadith (.pe-slide) */
+.pe-hadith-vt {
+  view-transition-name: pe-hadith;
+}
+html[data-pe-slide]::view-transition-group(root),
+html[data-pe-slide]::view-transition-group(pe-hadith) {
+  animation-duration: var(--motion-slow);
+  animation-timing-function: var(--ease-enter);
+}
+html[data-pe-slide]::view-transition-old(root),
+html[data-pe-slide]::view-transition-new(root) {
+  animation-duration: var(--motion-fast);
+}
+html[data-pe-slide]::view-transition-old(pe-hadith) {
+  animation: pe-out var(--motion-base) var(--ease-exit) both;
+}
+html[data-pe-slide]::view-transition-new(pe-hadith) {
+  animation: pe-in-dx var(--motion-slow) var(--ease-enter) both;
+}
+@keyframes pe-out {
+  to {
+    opacity: 0;
+    transform: translateX(calc(-1 * var(--pe-dx, 0px)));
+  }
+}
+@keyframes pe-in-dx {
+  from {
+    opacity: 0;
+    transform: translateX(var(--pe-dx, 0px));
+  }
+}
+.pe-slide {
+  animation: pe-in-dx var(--motion-slow) var(--ease-enter) backwards;
+}
+
+/* «اختبر حفظك»: the lectern shows in a quiet fade, once */
+.pe-rahl {
+  animation: pe-fade var(--motion-slow) ease-out backwards;
+}
+@keyframes pe-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* «كلمات القرآن»: the gold frame round the word pressed, and the panel under it rising on a light spring */
+.pe-spring {
+  animation: pe-spring var(--motion-slow) var(--ease-enter) backwards;
+}
+@keyframes pe-spring {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  70% {
+    opacity: 1;
+    transform: translateY(-2px);
+  }
+}
+
+/* the waiting line of a hadith whose book is loading */
+.pe-wait {
+  margin: 18px 0;
+  text-align: center;
+  font-size: 0.9375rem;
+  color: var(--pe-muted);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pe-enter .pe-main,
+  .pe-enter .ph-title,
+  .pe-rise,
+  .pe-slide,
+  .pe-spring {
+    animation: pe-fade var(--motion-fast) linear backwards;
+  }
+  .pe :is(.pe-btn, .pe-cta, .pe-cta2, .pe-chip, .pe-word, .pe-row, .ph-back, .pe-link) {
+    transition: opacity var(--motion-fast) linear;
+  }
+  .pe :is(.pe-btn, .pe-cta, .pe-cta2, .pe-chip, .pe-word, .pe-row, .ph-back, .pe-link):active:not(:disabled) {
+    transform: none;
+    opacity: 0.72;
+  }
+  .pe-hadith-vt {
+    view-transition-name: none;
+  }
+}

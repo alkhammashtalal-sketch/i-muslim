@@ -3650,5 +3650,33 @@
   "update": "Atualizar agora",
   "later": "Mais tarde",
   "must": "Ela traz uma correção importante, por isso é preciso atualizar para continuar a usar o app."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "O dito do dia",
+  "byTopic": "Por tema",
+  "allSayings": "Todos os ditos",
+  "all": "Todos",
+  "ofN": "{a} de {b}",
+  "agreed": "Concordado por ambos",
+  "prev": "Anterior",
+  "next": "Seguinte",
+  "testTitle": "Teste o que você sabe de cor",
+  "testSub": "Você ainda não escolheu nada do que sabe de cor. Comece com as suratas que já sabe e teste-se a partir de hoje.",
+  "step1": "Escolha o que você sabe",
+  "step1Sub": "Suratas que você já sabe, ou páginas do seu plano de memorização.",
+  "step2": "Um versículo do que você sabe",
+  "step2Sub": "De memória, você recita o versículo seguinte.",
+  "step3": "Compare com o texto",
+  "step3Sub": "O versículo seguinte aparece, e você escolhe: eu sabia, ou precisa de revisão.",
+  "pickSuras": "Escolher as suratas que sei",
+  "startPlan": "Começar um plano de memorização",
+  "private": "Só você vê o que sabe de cor, e isso fica no seu telefone.",
+  "pickTitle": "As suratas que você sabe de cor",
+  "pickHint": "As páginas delas entram na sua revisão, e os versículos do teste vêm delas.",
+  "addThem": "Adicioná-las",
+  "waiting": "À espera dos dados do Complexo",
+  "tapWord": "Toque em qualquer palavra para ver o seu significado",
+  "meaningsLater": "Os significados aparecerão quando chegarem os dados do Complexo do Rei Fahd",
+  "complex": "Complexo do Rei Fahd para a Impressão do Nobre Alcorão"
  }
 }

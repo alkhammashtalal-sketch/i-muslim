@@ -3527,5 +3527,33 @@
   "update": "Ažuriraj sada",
   "later": "Kasnije",
   "must": "Donosi važnu ispravku, pa je ažuriranje potrebno da biste nastavili koristiti aplikaciju."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Izreka dana",
+  "byTopic": "Po temi",
+  "allSayings": "Sve izreke",
+  "all": "Sve",
+  "ofN": "{a} od {b}",
+  "agreed": "Muttefekun alejhi",
+  "prev": "Prethodno",
+  "next": "Sljedeće",
+  "testTitle": "Provjerite ono što znate napamet",
+  "testSub": "Još niste odabrali ništa od onoga što znate napamet. Počnite sa surama koje već znate i provjeravajte se od danas.",
+  "step1": "Odaberite šta znate",
+  "step1Sub": "Sure koje već znate ili stranice iz vašeg plana učenja.",
+  "step2": "Ajet iz onoga što znate",
+  "step2Sub": "Napamet proučite ajet nakon njega.",
+  "step3": "Uporedite s tekstom",
+  "step3Sub": "Pojavi se ajet nakon njega, a vi birate: znao/la sam ili treba ponoviti.",
+  "pickSuras": "Odaberi sure koje znam",
+  "startPlan": "Započni plan učenja",
+  "private": "Samo vi vidite šta znate napamet, i to ostaje na vašem telefonu.",
+  "pickTitle": "Sure koje znate napamet",
+  "pickHint": "Njihove stranice ulaze u vaše ponavljanje, a ajeti provjere dolaze iz njih.",
+  "addThem": "Dodaj ih",
+  "waiting": "Čeka se na podatke Kompleksa",
+  "tapWord": "Dodirnite bilo koju riječ da vidite njeno značenje",
+  "meaningsLater": "Značenja će se pojaviti kad stignu podaci Kompleksa kralja Fahda",
+  "complex": "Kompleks kralja Fahda za štampanje Plemenitog Kur'ana"
  }
 }

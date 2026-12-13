@@ -3524,5 +3524,33 @@
   "update": "Cusboonaysii hadda",
   "later": "Mar dambe",
   "must": "Wuxuu wataa sixid muhiim ah, sidaas darteed cusboonaysiin ayaa loo baahan yahay si aad u sii isticmaasho barnaamijka."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Hadalka maanta",
+  "byTopic": "Mawduuc ahaan",
+  "allSayings": "Hadallada oo dhan",
+  "all": "Dhammaan",
+  "ofN": "{a} ka mid ah {b}",
+  "agreed": "Xadiis la isku waafaqay",
+  "prev": "Kii hore",
+  "next": "Kan xiga",
+  "testTitle": "Tijaabi waxaad xifdisay",
+  "testSub": "Weli wax aad xifdisay ma aadan dooran. Ka bilow suuradaha aad horay u xifdisay, oo is tijaabi maanta laga bilaabo.",
+  "step1": "Dooro waxaad xifdisay",
+  "step1Sub": "Suuradaha aad horay u xifdisay, ama bogag ka mid ah qorshahaaga xifdinta.",
+  "step2": "Aayad ka mid ah waxaad xifdisay",
+  "step2Sub": "Xusuustaada ayaad ka akhrinaysaa aayadda ka dambeysa.",
+  "step3": "Barbar dhig qoraalka",
+  "step3Sub": "Aayadda ka dambeysa ayaa soo baxda, adiguna waxaad dooranaysaa: waan aqaannay, ama waxay u baahan tahay dib u eegis.",
+  "pickSuras": "Dooro suuradaha aan xifdiyey",
+  "startPlan": "Bilow qorshe xifdin",
+  "private": "Adiga keliya ayaa arka waxaad xifdisay, waxayna ku jiraan taleefankaaga.",
+  "pickTitle": "Suuradaha aad xifdisay",
+  "pickHint": "Bogaggooda waxaa lagu daraa dib u eegistaada, aayadaha tijaabadana iyaga ayay ka yimaadaan.",
+  "addThem": "Ku dar",
+  "waiting": "Waxaa la sugayaa xogta Xarunta",
+  "tapWord": "Taabo eray kasta si aad u aragto macnihiisa",
+  "meaningsLater": "Macnayaashu waxay soo bixi doonaan marka xogta Xarunta Boqor Fahd timaado",
+  "complex": "Xarunta Boqor Fahd ee Daabacaadda Kitaabka Qur'aanka Kariimka"
  }
 }

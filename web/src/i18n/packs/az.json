@@ -3502,5 +3502,33 @@
   "update": "İndi yenilə",
   "later": "Sonra",
   "must": "Burada vacib bir düzəliş var, ona görə tətbiqdən istifadəyə davam etmək üçün yeniləmə lazımdır."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Günün sözü",
+  "byTopic": "Mövzuya görə",
+  "allSayings": "Bütün sözlər",
+  "all": "Hamısı",
+  "ofN": "{a} / {b}",
+  "agreed": "Müttəfəqun aleyh",
+  "prev": "Əvvəlki",
+  "next": "Növbəti",
+  "testTitle": "Əzbərinizi yoxlayın",
+  "testSub": "Hələ əzbərinizdən heç nə seçməmisiniz. Əvvəldən əzbərlədiyiniz surələrlə başlayın və bu gündən özünüzü yoxlayın.",
+  "step1": "Əzbərinizi seçin",
+  "step1Sub": "Əvvəldən əzbərlədiyiniz surələr, ya da əzbər planınızdan səhifələr.",
+  "step2": "Əzbərinizdən bir ayə",
+  "step2Sub": "Yaddaşdan ondan sonrakı ayəni oxuyursunuz.",
+  "step3": "Mətnlə tutuşdurun",
+  "step3Sub": "Ondan sonrakı ayə görünür və seçirsiniz: bilirdim, ya da təkrar lazımdır.",
+  "pickSuras": "Əzbərlədiyim surələri seç",
+  "startPlan": "Əzbər planına başla",
+  "private": "Əzbərinizi yalnız siz görürsünüz və o, telefonunuzda qalır.",
+  "pickTitle": "Əzbərlədiyiniz surələr",
+  "pickHint": "Onların səhifələri təkrarınıza əlavə olunur və yoxlamanın ayələri onlardan gəlir.",
+  "addThem": "Əlavə et",
+  "waiting": "Kompleksin məlumatları gözlənilir",
+  "tapWord": "Mənasını görmək üçün istənilən sözə toxunun",
+  "meaningsLater": "Mənalar Kral Fəhd Kompleksinin məlumatları gələndə görünəcək",
+  "complex": "Müqəddəs Quranın Çapı üzrə Kral Fəhd Kompleksi"
  }
 }
