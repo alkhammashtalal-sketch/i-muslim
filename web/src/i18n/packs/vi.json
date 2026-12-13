@@ -3576,5 +3576,33 @@
   "hapticsTitle": "Rung",
   "haptics": "Rung khi đọc azkar",
   "hapticsHint": "Rung nhẹ mỗi lần đếm, khi đủ số và khi kết thúc azkar."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Lời dạy hôm nay",
+  "byTopic": "Theo chủ đề",
+  "allSayings": "Tất cả lời dạy",
+  "all": "Tất cả",
+  "ofN": "{a} trên {b}",
+  "agreed": "Do Al-Bukhari và Muslim ghi",
+  "prev": "Trước",
+  "next": "Tiếp",
+  "testTitle": "Kiểm tra những gì bạn thuộc",
+  "testSub": "Bạn chưa chọn phần nào bạn đã thuộc. Hãy bắt đầu với các chương bạn đã thuộc từ trước, và tự kiểm tra từ hôm nay.",
+  "step1": "Chọn những gì bạn thuộc",
+  "step1Sub": "Các chương bạn đã thuộc từ trước, hoặc các trang trong kế hoạch học thuộc của bạn.",
+  "step2": "Một câu kinh trong những gì bạn thuộc",
+  "step2Sub": "Theo trí nhớ, bạn đọc câu kinh tiếp theo.",
+  "step3": "So với văn bản",
+  "step3Sub": "Câu kinh tiếp theo hiện ra, và bạn chọn: tôi đã nhớ, hoặc cần ôn lại.",
+  "pickSuras": "Chọn các chương tôi đã thuộc",
+  "startPlan": "Bắt đầu kế hoạch học thuộc",
+  "private": "Chỉ bạn thấy những gì bạn thuộc, và nó ở lại trên điện thoại của bạn.",
+  "pickTitle": "Các chương bạn đã thuộc",
+  "pickHint": "Các trang của chúng được thêm vào phần ôn của bạn, và các câu kinh kiểm tra lấy từ đó.",
+  "addThem": "Thêm vào",
+  "waiting": "Đang chờ dữ liệu của Tổ hợp",
+  "tapWord": "Chạm vào bất kỳ từ nào để xem nghĩa",
+  "meaningsLater": "Nghĩa của từ sẽ hiện ra khi dữ liệu của Tổ hợp Vua Fahd đến",
+  "complex": "Tổ hợp Vua Fahd in ấn Thánh Kinh Qur'an"
  }
 }

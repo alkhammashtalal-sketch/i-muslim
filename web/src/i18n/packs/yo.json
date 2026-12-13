@@ -3552,5 +3552,33 @@
   "hapticsTitle": "Gbígbọn",
   "haptics": "Gbígbọn àwọn iranti",
   "hapticsHint": "Gbígbọn díẹ̀ ní gbogbo kíkà, nígbà tí iye bá pé, àti ní òpin àwọn iranti."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Ọ̀rọ̀ ti òní",
+  "byTopic": "Gẹ́gẹ́ bí àkòrí",
+  "allSayings": "Gbogbo ọ̀rọ̀",
+  "all": "Gbogbo",
+  "ofN": "{a} nínú {b}",
+  "agreed": "Ohun ti wọ́n fi ẹnu kò lé lórí",
+  "prev": "Èyí tó ṣáájú",
+  "next": "Èyí tó kàn",
+  "testTitle": "Dán ohun tí o ti há sórí wò",
+  "testSub": "O kò tíì yan ohunkóhun tí o ti há sórí. Bẹ̀rẹ̀ pẹ̀lú àwọn sūrah tí o ti mọ̀ tẹ́lẹ̀, kí o sì dán ara rẹ wò láti òní.",
+  "step1": "Yan ohun tí o ti há sórí",
+  "step1Sub": "Àwọn sūrah tí o ti mọ̀ tẹ́lẹ̀, tàbí ojú-ìwé láti inú ètò ìhásórí rẹ.",
+  "step2": "Ààyá kan nínú ohun tí o ti há sórí",
+  "step2Sub": "Láti inú ìrántí, o máa ka ààyá tó tẹ̀lé e.",
+  "step3": "Fi wé ọ̀rọ̀ inú ìwé",
+  "step3Sub": "Ààyá tó tẹ̀lé e yóò hàn, o sì máa yan: mo mọ̀ ọ́n, tàbí ó nílò àtúnyẹ̀wò.",
+  "pickSuras": "Yan àwọn sūrah tí mo ti há sórí",
+  "startPlan": "Bẹ̀rẹ̀ ètò ìhásórí",
+  "private": "Ìwọ nìkan ló ń rí ohun tí o ti há sórí, ó sì wà lórí fóònù rẹ.",
+  "pickTitle": "Àwọn sūrah tí o ti há sórí",
+  "pickHint": "Àwọn ojú-ìwé wọn máa wọ inú àtúnyẹ̀wò rẹ, àwọn ààyá ìdánwò sì ti ibẹ̀ wá.",
+  "addThem": "Fi wọ́n kún un",
+  "waiting": "Ó ń dúró de dátà Ilé-iṣẹ́ náà",
+  "tapWord": "Tẹ ọ̀rọ̀ èyíkéyìí láti rí ìtumọ̀ rẹ̀",
+  "meaningsLater": "Àwọn ìtumọ̀ yóò hàn nígbà tí dátà Ilé-iṣẹ́ Ọba Fahd bá dé",
+  "complex": "Ilé-iṣẹ́ Ọba Fahd fún Títẹ Al-Kùránì Alápọ̀n-ọ́nlé"
  }
 }

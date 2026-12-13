@@ -3535,5 +3535,33 @@
   "hapticsTitle": "Girgiza",
   "haptics": "Girgizar zikirai",
   "hapticsHint": "Girgiza mai sauƙi a kowace ƙirga, idan adadin ya cika, da kuma a ƙarshen zikirai."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Maganar yau",
+  "byTopic": "Bisa ga jigo",
+  "allSayings": "Duk maganganun",
+  "all": "Duka",
+  "ofN": "{a} cikin {b}",
+  "agreed": "Bukhari da Muslim sun haɗu a kai",
+  "prev": "Na baya",
+  "next": "Na gaba",
+  "testTitle": "Gwada abin da ka haddace",
+  "testSub": "Har yanzu ba ka zaɓi wani abu da ka haddace ba. Fara da surorin da ka riga ka haddace, ka gwada kanka daga yau.",
+  "step1": "Zaɓi abin da ka haddace",
+  "step1Sub": "Surorin da ka riga ka haddace, ko shafuka daga shirin haddarka.",
+  "step2": "Aya ɗaya daga abin da ka haddace",
+  "step2Sub": "Daga ƙwaƙwalwa, kana karanta ayar da ke biye da ita.",
+  "step3": "Kwatanta da rubutun",
+  "step3Sub": "Ayar da ke biye ta bayyana, kai kuma ka zaɓi: na sani, ko tana buƙatar bita.",
+  "pickSuras": "Zaɓi surorin da na haddace",
+  "startPlan": "Fara shirin haddace",
+  "private": "Kai kaɗai kake ganin abin da ka haddace, kuma yana zama a wayarka.",
+  "pickTitle": "Surorin da ka haddace",
+  "pickHint": "Shafukansu suna shiga bitarka, kuma ayoyin gwajin daga cikinsu suke zuwa.",
+  "addThem": "Ƙara su",
+  "waiting": "Ana jiran bayanan Cibiyar",
+  "tapWord": "Taɓa kowace kalma don ganin ma'anarta",
+  "meaningsLater": "Ma'anoni za su bayyana bayan bayanan Cibiyar Sarki Fahd sun iso",
+  "complex": "Cibiyar Sarki Fahd ta Buga Alƙur'ani Mai Girma"
  }
 }

@@ -3525,5 +3525,33 @@
   "hapticsTitle": "Mtetemo",
   "haptics": "Mtetemo wa adhkari",
   "hapticsHint": "Mtetemo mwepesi kwa kila hesabu, idadi ikitimia, na mwishoni mwa adhkari."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Kauli ya leo",
+  "byTopic": "Kwa mada",
+  "allSayings": "Kauli zote",
+  "all": "Zote",
+  "ofN": "{a} kati ya {b}",
+  "agreed": "Wamekubaliana Bukhari na Muslim",
+  "prev": "Iliyopita",
+  "next": "Inayofuata",
+  "testTitle": "Jaribu ulichohifadhi",
+  "testSub": "Bado hujachagua chochote ulichohifadhi. Anza na sura ulizokwisha hifadhi, na ujijaribu kuanzia leo.",
+  "step1": "Chagua ulichohifadhi",
+  "step1Sub": "Sura ulizokwisha hifadhi, au kurasa kutoka mpango wako wa kuhifadhi.",
+  "step2": "Aya moja kutoka ulichohifadhi",
+  "step2Sub": "Kwa kumbukumbu, unasoma aya inayofuata.",
+  "step3": "Linganisha na maandishi",
+  "step3Sub": "Aya inayofuata inaonekana, nawe unachagua: nilijua, au inahitaji marudio.",
+  "pickSuras": "Chagua sura nilizohifadhi",
+  "startPlan": "Anza mpango wa kuhifadhi",
+  "private": "Ni wewe tu unayeona ulichohifadhi, na kinabaki kwenye simu yako.",
+  "pickTitle": "Sura ulizohifadhi",
+  "pickHint": "Kurasa zake zinaongezwa kwenye marudio yako, na aya za jaribio zinatoka humo.",
+  "addThem": "Ziongeze",
+  "waiting": "Inasubiri data ya Kituo",
+  "tapWord": "Gusa neno lolote kuona maana yake",
+  "meaningsLater": "Maana zitaonekana data ya Kituo cha Mfalme Fahd itakapofika",
+  "complex": "Kituo cha Mfalme Fahd cha Kuchapisha Msahafu Mtukufu"
  }
 }

@@ -3634,5 +3634,33 @@
   "hapticsTitle": "Vibrazione",
   "haptics": "Vibrazione degli adhkar",
   "hapticsHint": "Una vibrazione leggera a ogni conteggio, quando il numero è completo e alla fine degli adhkar."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Il detto del giorno",
+  "byTopic": "Per tema",
+  "allSayings": "Tutti i detti",
+  "all": "Tutti",
+  "ofN": "{a} di {b}",
+  "agreed": "Di comune accordo",
+  "prev": "Precedente",
+  "next": "Successivo",
+  "testTitle": "Metti alla prova ciò che sai a memoria",
+  "testSub": "Non hai ancora scelto nulla di ciò che sai a memoria. Inizia con le sure che già conosci e mettiti alla prova da oggi.",
+  "step1": "Scegli ciò che sai",
+  "step1Sub": "Sure che già conosci, o pagine del tuo piano di memorizzazione.",
+  "step2": "Un versetto di ciò che sai",
+  "step2Sub": "A memoria, reciti il versetto che segue.",
+  "step3": "Confronta con il testo",
+  "step3Sub": "Appare il versetto che segue, e scegli: lo sapevo, oppure va ripassato.",
+  "pickSuras": "Scegli le sure che so",
+  "startPlan": "Inizia un piano di memorizzazione",
+  "private": "Solo tu vedi ciò che sai a memoria, e resta sul tuo telefono.",
+  "pickTitle": "Le sure che sai a memoria",
+  "pickHint": "Le loro pagine entrano nel tuo ripasso, e i versetti della prova vengono da lì.",
+  "addThem": "Aggiungile",
+  "waiting": "In attesa dei dati del Complesso",
+  "tapWord": "Tocca una parola per vederne il significato",
+  "meaningsLater": "I significati appariranno all’arrivo dei dati del Complesso di Re Fahd",
+  "complex": "Complesso di Re Fahd per la stampa del Nobile Corano"
  }
 }

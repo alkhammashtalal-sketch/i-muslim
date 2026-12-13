@@ -3571,5 +3571,33 @@
   "hapticsTitle": "Pag-vibrate",
   "haptics": "Pag-vibrate sa adhkār",
   "hapticsHint": "Mahinang pag-vibrate sa bawat bilang, kapag nabuo ang bilang, at sa pagtatapos ng adhkār."
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "Ang pahayag ngayong araw",
+  "byTopic": "Ayon sa paksa",
+  "allSayings": "Lahat ng pahayag",
+  "all": "Lahat",
+  "ofN": "{a} sa {b}",
+  "agreed": "Nagkasang-ayon sa katumpakan nito",
+  "prev": "Nakaraan",
+  "next": "Susunod",
+  "testTitle": "Subukin ang naisaulo mo",
+  "testSub": "Wala ka pang napiling naisaulo. Magsimula sa mga sūrah na naisaulo mo na, at subukin ang sarili mula ngayon.",
+  "step1": "Piliin ang naisaulo mo",
+  "step1Sub": "Mga sūrah na naisaulo mo na, o mga pahina mula sa plano mo ng pagsasaulo.",
+  "step2": "Isang āyah mula sa naisaulo mo",
+  "step2Sub": "Mula sa alaala, bibigkasin mo ang kasunod na āyah.",
+  "step3": "Ihambing sa teksto",
+  "step3Sub": "Lalabas ang kasunod na āyah, at pipili ka: alam ko ito, o kailangang balikan.",
+  "pickSuras": "Piliin ang mga sūrah na naisaulo ko",
+  "startPlan": "Magsimula ng plano ng pagsasaulo",
+  "private": "Ikaw lang ang nakakakita ng naisaulo mo, at nananatili ito sa telepono mo.",
+  "pickTitle": "Ang mga sūrah na naisaulo mo",
+  "pickHint": "Ang mga pahina nila ay mapupunta sa pagbabalik-aral mo, at doon manggagaling ang mga āyah ng pagsubok.",
+  "addThem": "Idagdag",
+  "waiting": "Hinihintay ang datos ng Kompleks",
+  "tapWord": "Pindutin ang anumang salita para makita ang kahulugan nito",
+  "meaningsLater": "Lalabas ang mga kahulugan kapag dumating na ang datos ng Kompleks ni Haring Fahd",
+  "complex": "Kompleks ni Haring Fahd para sa Paglilimbag ng Banal na Qur'an"
  }
 }
