@@ -34,7 +34,9 @@ import { adhkarHaptics } from './focus/haptics'
 
 /** The page's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279): the chips both ways, «متى تقال» and
  *  the sources' links up and down (their start kept). tools.css reads --ink-x/--ink-y in their padding. */
-const INK = { '.tool-chip': 'both', '.adhkar-times summary': 'y', '.dhikr-virtue .src a': 'y', '.adhkar-times .src a': 'y' } as const
+/** The page's framed texts centred by their ink; exported so B10's situation page (polish/mawaqif/SituationPremium.tsx)
+ *  centres the same cards' «فضله» source links. */
+export const INK = { '.tool-chip': 'both', '.adhkar-times summary': 'y', '.dhikr-virtue .src a': 'y', '.adhkar-times .src a': 'y' } as const
 
 export { CATS }
 

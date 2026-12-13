@@ -242,3 +242,44 @@ for (const d of DEVICES)
         await expect(page.getByTestId('adhkar-premium')).toBeVisible({ timeout: 30_000 })
       })
     }
+
+// item 6 (review condition): the duplicate sections are no button of the premium screen, and an old link still opens each
+// in the premium frame, with its dhikrs and no chips; and item 5 on the mosque's page: section 306, every hadith of it.
+const HIDDEN = ['travel', 'sleep', 'toilet', 'food', 'fasting'] as const
+for (const lang of ['ar', 'en'] as const) {
+  const d = DEVICES[0]
+  for (const k of HIDDEN)
+    test(`6 old link ${lang}: ?part=${k} still opens its section in the frame`, async ({ page }) => {
+      await open(page, d, lang, 'day', `/today/adhkar?part=${k}`)
+      await expect(page.getByTestId('adhkar-premium-list')).toBeVisible({ timeout: 90_000 })
+      await expect(page.getByTestId('adhkar-premium')).toHaveCount(0)
+      await expect(page.locator('.tool-chip')).toHaveCount(0)
+      await expect(page.locator('.dhikr-intro').first()).toBeVisible({ timeout: 30_000 })
+      expect(await page.locator('.dhikr-intro').count()).toBeGreaterThan(0)
+      const title = (await page.locator('.ph-title').innerText()).trim()
+      if (k === 'sleep') expect(title).toBe(TOOLS[lang].sleepWaking)
+      else expect(title).not.toBe(TOOLS[lang].adhkarTitle)
+      expect(title.length).toBeGreaterThan(0)
+    })
+
+  test(`7 mosque ${lang}: /mawaqif/mosque shows section 306 under «أذكار أخرى في الموضوع», every hadith, its links centred`, async ({ page }) => {
+    await open(page, d, lang, 'day', '/mawaqif/mosque')
+    await expect(page.getByTestId('mq-sit-premium')).toBeVisible({ timeout: 90_000 })
+    const more = page.getByTestId('mq-more')
+    await expect(more).toHaveAttribute('data-cat', '306')
+    await expect(more.locator('.mq-h')).toHaveText(MQ_PREMIUM_TEXT[lang].moreInTopic)
+    await expect(more).toHaveAttribute('data-count', /\d+/, { timeout: 30_000 })
+    if (HAVE_ROWS) {
+      const want = adhkarOut('306', lang)!.items
+      expect(want.length).toBeGreaterThan(0)
+      await expect(more.locator('.tool-card')).toHaveCount(want.length)
+      expect(await more.locator('.tool-card').evaluateAll((els) => els.map((e) => e.getAttribute('data-hadith')))).toEqual(want.map((x) => x.id))
+    }
+    await settle(page)
+    // the cards' «فضله» source links, centred by their ink as on the adhkar page (watchInk with Adhkar.tsx INK)
+    const bad = await ink(page, `${d.key}-${lang}-mosque-more`, '.mq-more .dhikr-virtue .src a', 'y')
+    await more.scrollIntoViewIfNeeded()
+    await shot(page, `mawaqif-${d.key}-${lang}-day-6-mosque-more`)
+    expect(bad, 'centred by ink').toEqual([])
+  })
+}

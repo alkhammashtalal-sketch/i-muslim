@@ -5,10 +5,11 @@
 // under «أذكار أخرى في الموضوع», at the end of the pages of the home and of the mosque. A move only: the same answer of
 // /api/adhkar/<section>, every hadith of it, in the same order, in the same card the adhkar page drew (Adhkar.tsx
 // CatCard), and the same line under them; worker/test/mawaqif-premium-140.test.ts counts them and compares their bytes.
-import { useCallback, useEffect, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useI18n } from '../../../i18n'
 import { getAdhkar, type ToolHadith } from '../../daily/api'
-import { CatCard } from '../../daily/adhkar/Adhkar'
+import { CatCard, INK } from '../../daily/adhkar/Adhkar'
+import { watchInk } from '../../ink-centre'
 import { useNotes, type NotesFile } from '../../daily/adhkar/Virtue'
 import { Failed, Loading } from '../../daily/ToolParts'
 import { TOOLS } from '../../daily/strings-tools'
@@ -54,13 +55,16 @@ export function MoreInTopic({ cat }: { cat: '303' | '306' }) {
     }
   }, [cat, content])
   useEffect(load, [load])
+  // the cards' framed texts («فضله» and its source links) centred by their ink, as on the adhkar page (Adhkar.tsx INK)
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => (box.current ? watchInk(box.current, INK) : undefined), [state.items])
   return (
     <section className="mq-more" aria-labelledby="mq-more-h" data-testid="mq-more" data-cat={cat} data-count={state.items?.length ?? ''}>
       <h2 className="mq-h" id="mq-more-h">
         <Medal />
         <span>{MQ_PREMIUM_TEXT[lang].moreInTopic}</span>
       </h2>
-      <div className="tool mq-list">
+      <div className="tool mq-list" ref={box}>
         {state.error ? (
           <Failed onRetry={load} />
         ) : !state.items ? (
