@@ -3531,6 +3531,19 @@
   "meaningsLater": "Mənalar Kral Fəhd Kompleksinin məlumatları gələndə görünəcək",
   "complex": "Müqəddəs Quranın Çapı üzrə Kral Fəhd Kompleksi"
  },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "İndi",
+  "times": "Vaxtın zikrləri",
+  "tabMawaqif": "Anların zikrləri",
+  "tabDuas": "Zikrlər və dualar",
+  "groupDay": "Gününüz",
+  "groupSky": "Səfər və səma",
+  "groupFasting": "Oruc",
+  "groupStates": "Halınız",
+  "groupPeople": "İnsanlarla",
+  "fromEnc": "Hədis Ensiklopediyasından",
+  "moreInTopic": "Bu mövzuda digər zikrlər"
+ },
  "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
   "suhoorIftar": "Səhur və iftar",
   "allTimes": "Bütün vaxtlar",

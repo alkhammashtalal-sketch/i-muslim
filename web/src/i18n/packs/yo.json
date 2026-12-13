@@ -3588,6 +3588,19 @@
   "meaningsLater": "Àwọn ìtumọ̀ yóò hàn nígbà tí dátà Ilé-iṣẹ́ Ọba Fahd bá dé",
   "complex": "Ilé-iṣẹ́ Ọba Fahd fún Títẹ Al-Kùránì Alápọ̀n-ọ́nlé"
  },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Nísinsìnyí",
+  "times": "Àwọn ìrántí àsìkò ọjọ́",
+  "tabMawaqif": "Àwọn ìrántí àwọn àsìkò",
+  "tabDuas": "Àwọn ìrántí àti àdúrà",
+  "groupDay": "Ọjọ́ rẹ",
+  "groupSky": "Ìrìn-àjò àti ojú ọ̀run",
+  "groupFasting": "Ààwẹ̀",
+  "groupStates": "Ipò rẹ",
+  "groupPeople": "Pẹ̀lú àwọn ènìyàn",
+  "fromEnc": "Láti inú Ìwé Ìmọ̀ Hadīth",
+  "moreInTopic": "Àwọn ìrántí mìíràn lórí kókó yìí"
+ },
  "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
   "suhoorIftar": "Saari àti ìṣínu",
   "allTimes": "Gbogbo àkókò",

@@ -8,7 +8,7 @@
 // links) and /mawaqif/auto in a browser go there, the address replaced.
 import { notMine } from '../../../paging/covered'
 import { AnyRich } from '../../../anylang/AnyRich'
-import { useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
@@ -35,6 +35,24 @@ import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
 import { AutoAndroid, SituationActions } from '../../../native/android/Mawaqif'
 import './mawaqif.css'
+
+/** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the page in
+ *  B9's painted frame with the situation's icon in its header, and for the home and the mosque HadeethEnc's sections 303
+ *  and 306 under «أذكار أخرى في الموضوع» (polish/mawaqif/SituationPremium.tsx). In any other build it is null, the
+ *  branch is dead code, and the page is as it was. */
+const SitPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/SituationPremium').then((m) => ({ default: m.SituationFrame }))) : null
+
+/** The situation page's frame: the daily screens' (Screen), or the premium one. */
+function SitFrame({ sit, children }: { sit: Situation; children: ReactNode }) {
+  const { lang } = useI18n()
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium)
+    return (
+      <Suspense fallback={<div className="dt-screen" />}>
+        <SitPremium sit={sit}>{children}</SitPremium>
+      </Suspense>
+    )
+  return <Screen title={sit.name[lang]}>{children}</Screen>
+}
 
 const grade = (g: string) => (/حسن/.test(g) && !/صحيح/.test(g) ? ' hasan' : '')
 
@@ -137,8 +155,9 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
   return (
-    <div className="mq-page" ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
-      <Screen title={sit.name[lang]}>
+    // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
+    <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
+      <SitFrame sit={sit}>
         {stages.length > 1 && (
           <div role="group" aria-label={s.stages} className="mq-stages">
             {stages.map((st) => (
@@ -204,7 +223,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
         </div>
         {/* Android: the dhikr on the home screen, and its link for an NFC tag (reply 0067). */}
         {isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}
-      </Screen>
+      </SitFrame>
     </div>
   )
 }

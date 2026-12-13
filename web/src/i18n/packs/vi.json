@@ -3612,6 +3612,19 @@
   "meaningsLater": "Nghĩa của từ sẽ hiện ra khi dữ liệu của Tổ hợp Vua Fahd đến",
   "complex": "Tổ hợp Vua Fahd in ấn Thánh Kinh Qur'an"
  },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Bây giờ",
+  "times": "Azkar theo giờ trong ngày",
+  "tabMawaqif": "Azkar cho các thời điểm",
+  "tabDuas": "Azkar và lời cầu xin",
+  "groupDay": "Ngày của bạn",
+  "groupSky": "Du hành và bầu trời",
+  "groupFasting": "Nhịn chay",
+  "groupStates": "Tình trạng của bạn",
+  "groupPeople": "Cùng mọi người",
+  "fromEnc": "Từ Bách khoa toàn thư Hadith",
+  "moreInTopic": "Thêm azkar về chủ đề này"
+ },
  "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
   "suhoorIftar": "Suhur và iftar",
   "allTimes": "Tất cả giờ",

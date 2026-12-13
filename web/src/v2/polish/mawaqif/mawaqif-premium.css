@@ -1,0 +1,433 @@
+/* «الأذكار» and a situation's page in the premium design (relay/w1/topics/mawaqif-premium.md B10; the board (ب) and its
+ * final, relay/w1/0072-review-queue/design-audit/mawaqif/models_final.html). Read only with their lazy chunks in a build
+ * with VITE_POLISH_EMPTY=on; never in a build without it. On B9's frame (polish/empty/premium-empty.css): the paper by
+ * day, the lapis by night (CLAUDE.md §8, add-on 0072-add283), the painted header.
+ * The board's measures; sizes in rem so the phone's text size reaches every text: 13 px the smallest text, 13.5 the
+ * cards' names, 44 px the smallest target. The cards and the switch are lit paper in every light, so their ink is the
+ * day's by night too (AA: the lapis on them 10:1, the ink 15:1, «الآن» 5.4:1, the cream on the lapis 9:1). */
+
+/* ── 1. The three time cards ── */
+.mq-times {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin-top: 6px;
+}
+.mq-tc {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  min-height: 44px;
+  padding: 6px 6px 9px;
+  border: 0;
+  border-radius: 16px 16px 12px 12px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.35),
+    0 2px 8px rgba(90, 60, 10, 0.14);
+  color: #1e3a6b;
+  font: inherit;
+  cursor: pointer;
+}
+.mq-art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 507 / 520;
+  background: center / 100% 100% no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(80, 55, 10, 0.25));
+}
+.mq-tct {
+  margin-top: 8px;
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #1e3a6b;
+  text-align: center;
+}
+/* the list the time asks for: the lapis, its name in the cream, and «الآن» on its top edge */
+.mq-tc.is-now {
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 2.5px #1e3a6b,
+    inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+    0 4px 12px rgba(20, 35, 80, 0.3);
+}
+.mq-tc.is-now .mq-tct {
+  color: #fbf0d2;
+}
+.mq-nowb {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 0 10px;
+  border-radius: 11px;
+  background: #c9a24a;
+  color: #1b2f57;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  box-shadow: 0 0 0 2px #fbf4e2;
+}
+
+/* ── 2. The switch of two, kept in view under the small header as the page scrolls (item 7) ── */
+.mq-segwrap {
+  position: sticky;
+  top: calc(env(safe-area-inset-top) + 118px);
+  z-index: 2;
+  margin: 10px -20px 0;
+  padding: 6px 20px 8px;
+  background: #f3e9d2 url('../empty/art/paper2.webp') 0 0 / 360px;
+  -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 8px), transparent);
+  mask-image: linear-gradient(180deg, #000 calc(100% - 8px), transparent);
+}
+.pe[data-light='night'] .mq-segwrap {
+  background: none;
+}
+/* held under the header (AdhkarPremium.tsx data-stuck): the night's band, so what scrolls under it does not show */
+.pe[data-light='night'] .mq-segwrap[data-stuck] {
+  background: rgba(13, 28, 64, 0.97);
+}
+.mq-seg {
+  position: relative;
+  display: flex;
+  padding: 4px;
+  border-radius: 26px;
+  background: rgba(255, 250, 238, 0.96);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.25);
+}
+.mq-seg button {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px 8px;
+  border: 0;
+  border-radius: 22px;
+  background: none;
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.mq-seg button[aria-pressed='true'] {
+  color: #fbf0d2;
+}
+.mq-seg-pill {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  inset-inline-start: 4px;
+  width: calc(50% - 4px);
+  border-radius: 22px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 2px 6px rgba(20, 35, 80, 0.25);
+}
+.mq-seg.is-second .mq-seg-pill {
+  transform: translateX(100%);
+}
+[dir='rtl'] .mq-seg.is-second .mq-seg-pill {
+  transform: translateX(-100%);
+}
+
+/* ── The heads of the groups: the medal, the name, a gold line ── */
+.mq-h {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 2px 10px;
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--pe-gold-d);
+}
+.mq-h::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(201, 162, 74, 0), rgba(201, 162, 74, 0.7));
+}
+[dir='ltr'] .mq-h::after {
+  background: linear-gradient(270deg, rgba(201, 162, 74, 0), rgba(201, 162, 74, 0.7));
+}
+
+/* ── 3. The situations: four to a row, fasting's two cards wide ── */
+.mq-pgrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.mq-pgrid.is-wide > li {
+  grid-column: span 2;
+}
+.mq-ptile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  box-sizing: border-box;
+  height: 100%;
+  min-height: 90px;
+  /* 2 px more above: the name's line keeps the room of the letters under the line, so the ink (circle and name) sits
+     about a pixel high in the box; measured by e2e/mawaqif-premium-140.spec.ts (CLAUDE.md §8) */
+  padding: 11px 3px 9px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffcf4, #f6ecd4);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.28),
+    0 2px 6px rgba(90, 60, 10, 0.1);
+  color: #9a7428;
+  text-decoration: none;
+}
+/* the Latin and Cyrillic names (left to right) keep more room under their letters than the Arabic do: one pixel lower
+   again, measured the same way (a name without a descender, «Pain», sat 2 px high in the SE's tile) */
+[dir='ltr'] .mq-ptile {
+  padding-top: 13px;
+}
+.mq-pgrid.is-wide .mq-ptile {
+  flex-direction: row;
+  min-height: 62px;
+  padding: 9px 3px;
+  gap: 10px;
+}
+.mq-rd {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  color: #8a6620;
+  background: radial-gradient(circle at 50% 40%, #fffaf0, #f1e2bd);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffaf0,
+    inset 0 0 0 3.6px rgba(201, 162, 74, 0.55);
+}
+.mq-rd svg {
+  width: 23px;
+  height: 23px;
+  stroke-width: 1.7;
+}
+.mq-tn {
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #1d1914;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.mq-pgrid.is-wide .mq-tn {
+  font-size: 0.875rem;
+}
+/* «افتحها تلقائيًا» (the app only) after the groups, as in the tab until now */
+.mq-p .mq-auto {
+  margin: 20px 0 0;
+}
+
+/* ── 4. HadeethEnc's sections in the glass table ── */
+.mq-enc .mq-enc-row {
+  min-height: 56px;
+  padding: 12px 16px;
+}
+.mq-enc .pe-medal {
+  width: 16px;
+  height: 16px;
+}
+.mq-enc-t {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--pe-ink);
+}
+
+/* ── A list opened from the home, and item 5's section on a situation's page: the adhkar page's cards as they were ── */
+.mq-p .mq-list.tool {
+  padding: 0;
+}
+.mq-more {
+  margin-top: 26px;
+}
+
+/* ── A situation's page in the frame (Mawaqif.tsx SituationPage): it scrolls in the frame ── */
+.mq-page-p {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+}
+/* the header's medallion (PaintedHeader `icon`): the card's circle, larger */
+.mq-hd-ic {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  color: #8a6620;
+  background: radial-gradient(circle at 50% 40%, #fffaf0, #f1e2bd);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffaf0,
+    inset 0 0 0 3.6px rgba(201, 162, 74, 0.55),
+    0 2px 8px rgba(5, 12, 35, 0.35);
+}
+.mq-hd-ic svg {
+  width: 56%;
+  height: 56%;
+  stroke-width: 1.7;
+}
+
+/* ── By night (CLAUDE.md §8): what stands on its own paper keeps the day's ink; the situation's card is a lit page ── */
+.pe[data-light='night'] :is(.mq-card, .mq-stage, .mq-nx, .tool-card, .adhkar-times, .mq-auto) {
+  --pe-ink: #1d1914;
+  --pe-muted: #5f574b;
+  --pe-gold-d: #795d24;
+  --pe-lapis: #1e3a6b;
+  --pe-green: #2f6b57;
+  --text: var(--pe-ink);
+  --muted: var(--pe-muted);
+  --gold-dark: var(--pe-gold-d);
+}
+.pe[data-light='night'] .mq-card {
+  padding: 12px 12px 14px;
+  border-radius: 18px;
+  background: #f6eedb url('../empty/art/paper2.webp') 0 0 / 360px;
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    0 4px 14px rgba(5, 12, 35, 0.35);
+  color: var(--text);
+}
+.pe[data-light='night'] .mq-auto {
+  --text: #f3ead6;
+}
+
+/* ── Motion (relay/w1/topics/motion-premium.md; motion-mawaqif.ts), on G4's tokens (≤ 200 ms, CLAUDE.md §11) ── */
+/* a press sinks to 0.97 (the light tap in the handlers) */
+.mq-p :is(.mq-tc, .mq-ptile, .mq-seg button) {
+  transition:
+    transform var(--motion-fast) var(--ease-enter),
+    color var(--motion-base) var(--ease-enter);
+  -webkit-tap-highlight-color: transparent;
+}
+.mq-p :is(.mq-tc, .mq-ptile, .mq-seg button):active {
+  transform: scale(0.97);
+}
+/* §4 the switch: the lapis pill slides between the two, and the content fades in */
+.mq-seg-pill {
+  transition: transform var(--motion-base) var(--ease-enter);
+}
+.mq-pane {
+  animation: pe-fade var(--motion-base) ease-out backwards;
+}
+/* B10's moment, the «الآن» card's gold glow once at the opening: in 200 ms, held, out in 200 ms */
+.mq-tc.mq-glow {
+  animation:
+    mq-glow-in var(--motion-slow) var(--ease-enter) 120ms both,
+    mq-glow-out var(--motion-slow) var(--ease-exit) 760ms forwards;
+}
+@keyframes mq-glow-in {
+  from {
+    box-shadow:
+      inset 0 0 0 1px #e2c27a,
+      inset 0 0 0 2.5px #1e3a6b,
+      inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+      0 4px 12px rgba(20, 35, 80, 0.3),
+      0 0 0 0 rgba(226, 194, 122, 0);
+  }
+  to {
+    box-shadow:
+      inset 0 0 0 1px #e2c27a,
+      inset 0 0 0 2.5px #1e3a6b,
+      inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+      0 4px 12px rgba(20, 35, 80, 0.3),
+      0 0 18px 4px rgba(226, 194, 122, 0.75);
+  }
+}
+@keyframes mq-glow-out {
+  from {
+    box-shadow:
+      inset 0 0 0 1px #e2c27a,
+      inset 0 0 0 2.5px #1e3a6b,
+      inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+      0 4px 12px rgba(20, 35, 80, 0.3),
+      0 0 18px 4px rgba(226, 194, 122, 0.75);
+  }
+  to {
+    box-shadow:
+      inset 0 0 0 1px #e2c27a,
+      inset 0 0 0 2.5px #1e3a6b,
+      inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+      0 4px 12px rgba(20, 35, 80, 0.3),
+      0 0 0 0 rgba(226, 194, 122, 0);
+  }
+}
+/* the situation's circle into its page's header: one name shared by the view transition (motion-mawaqif.ts), or, where
+ * the browser has none, the header's medallion growing from the card's circle's size */
+html[data-mq-fly] [data-mq-head-icon] {
+  view-transition-name: mq-icon;
+}
+html[data-mq-fly]::view-transition-group(mq-icon),
+html[data-mq-fly]::view-transition-group(root) {
+  animation-duration: var(--motion-slow);
+  animation-timing-function: var(--ease-enter);
+}
+html[data-mq-fly]::view-transition-old(root),
+html[data-mq-fly]::view-transition-new(root) {
+  animation-duration: var(--motion-fast);
+}
+.mq-grow {
+  animation: mq-grow var(--motion-slow) var(--ease-enter) backwards;
+}
+@keyframes mq-grow {
+  from {
+    opacity: 0.4;
+    transform: scale(0.6);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mq-p :is(.mq-tc, .mq-ptile, .mq-seg button) {
+    transition: opacity var(--motion-fast) linear;
+  }
+  .mq-p :is(.mq-tc, .mq-ptile, .mq-seg button):active {
+    transform: none;
+    opacity: 0.72;
+  }
+  .mq-seg-pill {
+    transition: none;
+  }
+  .mq-pane {
+    animation: pe-fade var(--motion-fast) linear backwards;
+  }
+  .mq-tc.mq-glow,
+  .mq-grow {
+    animation: none;
+  }
+}

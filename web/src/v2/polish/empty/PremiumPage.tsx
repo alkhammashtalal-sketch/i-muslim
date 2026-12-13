@@ -44,7 +44,31 @@ export const PE_FRAMES: Record<string, InkAxes> = {
 /** What the night's stars keep clear of entire (TimeLayers.tsx PageStars `whole`). */
 const WHOLE = '.pe-frame, .pe-cart, .pe-table, .pe-panel, .pe-rahl, .pe-div, .pe-acts, .pe-nav, .pe-chips'
 
-export function PremiumPage({ title, titleLang, pill, children, testId }: { title: string; titleLang?: string; pill?: ReactNode; children: ReactNode; testId: string }) {
+export function PremiumPage({
+  title,
+  titleLang,
+  pill,
+  icon,
+  className,
+  whole,
+  frames,
+  children,
+  testId,
+}: {
+  title: string
+  titleLang?: string
+  pill?: ReactNode
+  /** The header's medallion above the title (PaintedHeader `icon`; B10's situation page). */
+  icon?: ReactNode
+  /** More classes on the page (B10's screens). */
+  className?: string
+  /** More boxes the night's stars keep clear of entire (B10's switch). */
+  whole?: string
+  /** More frames centred by their ink (B10's switch, its «الآن», the situations' circles). */
+  frames?: Record<string, InkAxes>
+  children: ReactNode
+  testId: string
+}) {
   const { lang } = useI18n()
   const rtl = langMeta(lang).dir === 'rtl'
   const light = lightOf(useDaySky().state)
@@ -57,17 +81,18 @@ export function PremiumPage({ title, titleLang, pill, children, testId }: { titl
     let alive = true
     let stop: (() => void) | undefined
     void import('../../ink-nudge').then((m) => {
-      if (alive) stop = m.watchNudge(el, PE_FRAMES)
+      if (alive) stop = m.watchNudge(el, frames ? { ...PE_FRAMES, ...frames } : PE_FRAMES)
     })
     return () => {
       alive = false
       stop?.()
     }
-  }, [])
+    // frames: the caller's module constant (polish/mawaqif/frames.ts), the same object at every render
+  }, [frames])
   return (
     <div
       ref={root}
-      className="dt-screen pe pe-enter"
+      className={`dt-screen pe pe-enter${className ? ` ${className}` : ''}`}
       data-light={light}
       data-testid={testId}
       style={{ '--pe-in': `${from}px` } as CSSProperties}
@@ -78,6 +103,7 @@ export function PremiumPage({ title, titleLang, pill, children, testId }: { titl
         title={title}
         titleLang={titleLang}
         pill={pill}
+        icon={icon}
         light={light}
         rtl={rtl}
         backLabel={TODAY[lang].back}
@@ -87,7 +113,7 @@ export function PremiumPage({ title, titleLang, pill, children, testId }: { titl
         }}
       />
       <main id="main" className="pe-main">
-        {light === 'night' && <TimeLayer part="stars" whole={WHOLE} />}
+        {light === 'night' && <TimeLayer part="stars" whole={whole ? `${WHOLE}, ${whole}` : WHOLE} />}
         {children}
       </main>
     </div>

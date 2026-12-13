@@ -3571,6 +3571,19 @@
   "meaningsLater": "Ma'anoni za su bayyana bayan bayanan Cibiyar Sarki Fahd sun iso",
   "complex": "Cibiyar Sarki Fahd ta Buga Alƙur'ani Mai Girma"
  },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Yanzu",
+  "times": "Zikiran lokaci",
+  "tabMawaqif": "Zikiran lokuta",
+  "tabDuas": "Zikirai da addu'o'i",
+  "groupDay": "Ranarka",
+  "groupSky": "Tafiya da sama",
+  "groupFasting": "Azumi",
+  "groupStates": "Halinka",
+  "groupPeople": "Tare da mutane",
+  "fromEnc": "Daga Kundin Hadisai",
+  "moreInTopic": "Wasu zikirai a kan wannan maudu'i"
+ },
  "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
   "suhoorIftar": "Sahur da buda baki",
   "allTimes": "Duk lokuta",

@@ -108,3 +108,23 @@
     0 2px 6px rgba(5, 12, 35, 0.75),
     0 0 1px rgba(5, 12, 35, 0.9);
 }
+/* an icon in the title's row (`icon`; B10's situation page): a medallion at the title's reading start, 44 big and 34
+ * small, the moon and the sun keeping their sides */
+.ph-row.has-icon > .ph-title {
+  order: 2;
+}
+.ph-row.has-icon > .ph-ic:not(.ph-moon) {
+  order: 4;
+}
+.ph-medal {
+  order: 1;
+  flex: none;
+  width: calc(44px - 10px * var(--ph-k, 0));
+  height: calc(44px - 10px * var(--ph-k, 0));
+  margin-right: 10px;
+}
+[dir='rtl'] .ph-medal {
+  order: 3;
+  margin-right: 0;
+  margin-left: 10px;
+}
