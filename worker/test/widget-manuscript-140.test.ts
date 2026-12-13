@@ -46,10 +46,13 @@ describe('«المظهر»: three manuscript looks beside the sky (§ب)', () =>
 })
 
 describe('the drawing (§ب, §ج)', () => {
-  it('the path’s formula', () => {
-    expect(ms).toContain('let s = light > 0 ? sin(Double.pi * (t - T.sunrise) / light) : 0')
-    expect(ms).toContain('let y = Double(g.hz) - Double(g.amp) * s * (0.75 + 0.25 * tanh(6 * s))')
-    expect(ms).toContain('let x = g.x0 + CGFloat(span > 0 ? (t - T.fajr) / span : 0) * (g.x1 - g.x0)')
+  it('the path’s formula (the height unchanged; the x mirrored by hand from the right, widget-rtl-140)', () => {
+    const sp = read(`${W}/SunPath.swift`)
+    expect(sp).toContain('let s = light > 0 ? sin(Double.pi * (t - sunrise) / light) : 0')
+    expect(sp).toContain('return hz - amp * s * (0.75 + 0.25 * tanh(6 * s))')
+    expect(sp).toContain('rtl ? r - f * (r - l) : l + f * (r - l)')
+    expect(ms).toContain('let x = SunDir.x(span > 0 ? (t - T.fajr) / span : 0, Double(g.x0), Double(g.x1), rtl: g.rtl)')
+    expect(ms).toContain('let y = SunDir.arcY(t, sunrise: T.sunrise, maghrib: T.maghrib, hz: Double(g.hz), amp: Double(g.amp))')
   })
   it('day and night by the app’s sky (NameNow.sky, skyOfDay’s states)', () => {
     expect(ms).toContain('return !["morning", "dhuhr", "asr"].contains(NameNow.sky(data, date))')
