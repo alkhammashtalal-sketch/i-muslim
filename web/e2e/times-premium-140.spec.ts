@@ -83,7 +83,8 @@ async function open(page: Page, base: string, url: string, lang: L, at: string, 
       localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: f, simple: false }))
       localStorage.setItem('muslim.place.v1', JSON.stringify(c))
     },
-    [lang, city, fontSize] as const,
+    // the place as the app keeps it after a search in that language (no Latin name inside Arabic or Urdu)
+    [lang, city.key === 'riyadh' && lang !== 'en' ? { ...city, name: 'الرياض' } : city, fontSize] as const,
   )
   await page.addLocatorHandler(page.getByTestId('welcome-start'), (s) => s.click())
   await page.goto(`${base}${url}`)
@@ -105,14 +106,14 @@ test.describe('1 equality with the classic screen', () => {
           await open(page, OLD, '/today/times', lang, at, city)
           await page.locator('.dt-time-at').first().waitFor({ timeout: 60_000 })
           const old6 = await texts(page, '.dt-time .dt-time-at')
-          const oldNight = await texts(page, '.dt-list .dt-row-value')
+          const oldNight = await page.locator('.dt-list').first().locator('.dt-row-value').allInnerTexts()
           await open(page, BASE, '/today/times', lang, at, city)
           await page.getByTestId('tp-rows').waitFor({ timeout: 60_000 })
           const new6 = await texts(page, '[data-testid^="tp-at-"]')
           const newNight = await texts(page, '[data-testid="tp-suhoor"] .tp-row-value')
           expect(old6).toHaveLength(6)
           expect(new6, `${city.key} ${day} ${lang} six`).toEqual(old6)
-          expect(newNight, `${city.key} ${day} ${lang} night`).toEqual(oldNight.slice(0, 4))
+          expect(newNight, `${city.key} ${day} ${lang} night`).toEqual(oldNight)
 
           await open(page, OLD, '/today/month', lang, at, city)
           await page.getByTestId('month-table').waitFor({ timeout: 60_000 })
@@ -268,6 +269,7 @@ for (const d of DEVICES)
           await sizes(page, tag)
           await ink(page, tag)
           if (key === 'ramadan') await top(page)
+          else await page.locator('[data-testid="month-table"] tr.is-today').evaluate((e) => e.scrollIntoView({ block: 'center' }))
           await page.waitForTimeout(300)
           await shot(page, tag)
         }

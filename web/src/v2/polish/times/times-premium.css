@@ -71,7 +71,6 @@
   position: relative;
   isolation: isolate;
   display: grid;
-  aspect-ratio: 728 / 330;
   margin: 0 0 12px;
   border-radius: 20px;
   overflow: hidden;
@@ -114,8 +113,14 @@
   height: auto;
   aspect-ratio: 728 / 330;
 }
-/* the words at the start side, clear of the path's third (13.74% of the width is the board's 100 lower units) */
+/* the words at the start side, clear of the path's third (13.74% of the width is the board's 100 lower units). The
+   board's proportion is the words' own, at least: with the largest text they grow and the card with them, the sky
+   staying at its foot (a ratio on the clipped card itself would hold it and let the words run onto the path) */
 .tp-hero-words {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 728 / 330;
   position: relative;
   z-index: 2;
   display: flex;
@@ -839,12 +844,13 @@
 .tp-rn {
   display: inline-grid;
   place-items: center;
-  width: 28px;
-  height: 28px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   box-shadow: inset 0 0 0 1px #c9a24a;
   color: var(--tp-gold-d);
-  font-size: 0.8125rem;
+  /* 14 px: at 13 the flat top of «5» and «6» fell a device pixel apart from the other digits at 2x, off by ink */
+  font-size: 0.875rem;
   font-weight: 700;
 }
 .tp-table .tp-rs,
