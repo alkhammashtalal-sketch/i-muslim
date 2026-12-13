@@ -27,6 +27,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
   'welcome-premium-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; recommendation: string; steps: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; where: string; rendered: string; kept: string }
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
+  'welcome-label-140'?: { approval: string; approvedBy: string; relay: string[]; date: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; rendered: string; kept: string }
   'welcome-flower-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; launch: { prepared: Record<'@3x' | '@2x', string>; made: string; shipped: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
@@ -40,10 +41,12 @@ const AFTER_MERGE32 = new Set(Object.keys(LOCK.add254?.files ?? {}))
 const BEFORE_265: Record<string, string> = { ...LOCK.files, ...(LOCK.add265?.previous ?? {}) }
 /** The welcome references as add257 left them (the premium welcome took them again, its `previous`): add257's and
  *  add265's checks are on these, so add257 stays as Talal approved it on 27 November. */
-const BEFORE_PREMIUM: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-cloud-140']?.previous ?? {}), ...(LOCK['welcome-premium-140']?.previous ?? {}) }
+const BEFORE_PREMIUM: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-label-140']?.previous ?? {}), ...(LOCK['welcome-cloud-140']?.previous ?? {}), ...(LOCK['welcome-premium-140']?.previous ?? {}) }
 /** The welcome references as the premium welcome left them (B7 took them again, its `previous`): the premium entry's
  *  checks are on these, so it stays as approved on 12 December. */
-const BEFORE_B7: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-cloud-140']?.previous ?? {}) }
+const BEFORE_B7: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-label-140']?.previous ?? {}), ...(LOCK['welcome-cloud-140']?.previous ?? {}) }
+/** The welcome references as B7 left them (B8's label took them again, its `previous`): B7's checks are on these. */
+const BEFORE_LABEL: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-label-140']?.previous ?? {}) }
 
 describe('the first screens are locked to their approved references', () => {
   it('the record names its approval and the build the references come from', () => {
@@ -260,7 +263,7 @@ describe('the first screens are locked to their approved references', () => {
     expect(a.words.map((w) => w.date)).toEqual(['2026-12-13T11:32+03:00', '2026-12-13T11:43+03:00'])
     expect(a.words[1].words).toMatch(/لازم تكون ناعمة من الأسفل/)
     expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])
-    for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    for (const [f, hash] of Object.entries(a.files)) expect(BEFORE_LABEL[f], f).toBe(hash)
     expect(a.previous).toEqual(LOCK['welcome-premium-140']!.files)
     for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
     expect(a.launch.file).toBe(LOCK['welcome-premium-140']!.launch.file)
@@ -289,9 +292,9 @@ describe('the first screens are locked to their approved references', () => {
       expect(LOCK.files[f], f).toBe(hash)
       expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
     }
-    // the default's welcome references and launch image untouched (welcome-cloud-140's)
+    // the default's welcome references B8's label's (welcome-label-140), its launch image B7's untouched
     const b7 = LOCK['welcome-cloud-140']!
-    for (const [f, hash] of Object.entries(b7.files)) expect(LOCK.files[f], f).toBe(hash)
+    for (const [f, hash] of Object.entries(LOCK['welcome-label-140']!.files)) expect(LOCK.files[f], f).toBe(hash)
     expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', b7.launch.file))).digest('hex')).toBe(b7.launch.sha256)
     expect(Object.keys(a.launch.prepared).sort()).toEqual(['@2x', '@3x'])
     expect(a.launch.made).toMatch(/--top chain/)
@@ -302,5 +305,24 @@ describe('the first screens are locked to their approved references', () => {
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+  })
+  // B8 (the coordinator's ruling of 13 December 18:15 and its follow-up): «سورة الرعد» set by its ink between the foot's
+  // gold and the ring in both engines, on the default welcome too. Only its two welcome references are taken again, B7's
+  // kept as `previous`; the launch image (which leaves the label out) is B7's.
+  it('«سورة الرعد» by its ink (B8, the coordinator\'s ruling): only the default\'s two welcome references, B7\'s kept', () => {
+    const a = LOCK['welcome-label-140']!
+    expect(a.approvedBy).toBe('w1-coordinator')
+    expect(a.approval).toMatch(/^حكم المنسّق 13 ديس 18:15/)
+    expect(a.date).toBe('2026-12-13T18:15+03:00')
+    expect(a.relay).toContain('relay/w1/QUEUE.md')
+    expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) {
+      expect(LOCK.files[f], f).toBe(hash)
+      expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
+    }
+    expect(a.previous).toEqual(LOCK['welcome-cloud-140']!.files)
+    for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
   })
 })
