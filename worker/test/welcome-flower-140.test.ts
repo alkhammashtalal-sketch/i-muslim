@@ -10,7 +10,7 @@ import { describe, expect, it } from 'vitest'
 import { createElement } from '../../web/node_modules/react'
 import { renderToStaticMarkup } from '../../web/node_modules/react-dom/server'
 import { CLOUD, CLOUD_UNIT, FOOT_BOTTOM, LABEL_GAP, LABEL_SIZE, RIM, cloudInPainting, cloudShape } from '../../web/src/v2/welcome/cloud'
-import { AYAH_INK, AyahCloud } from '../../web/src/v2/welcome/AyahCloud'
+import { AYAH_INK, AyahCloud, LABEL_ROOM, RING_TOP, labelInkTop } from '../../web/src/v2/welcome/AyahCloud'
 import { DEFAULT_DESIGN, DESIGNS, WELCOME_DESIGN } from '../../web/src/v2/welcome/design'
 import { ISLANDS } from '../../web/src/v2/welcome/island'
 import { CAP, CHAIN, CHAIN_X, CREAM_SRC, CREAM_TILE, EDGE_SRC, HOOK_TOP, NOTCHES, ROSETTE_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, notchOf } from '../../web/src/v2/welcome/flower'
@@ -139,9 +139,9 @@ describe('the cloud in the medallion\'s cream (item 4)', () => {
   it('the gold, the shadow, the brown edge and the hairline as they were, every one the B7 shape', () => {
     const s = svg(html)
     for (const id of ['wlc-gold', 'wlc-shadow', 'wlc-hair']) expect(s).toContain(`url(#${id})`)
-    expect(s.split('<path d="M-387.5,5 C-387.5,72 -250,104 0,104 C250,104 387.5,72 387.5,5 Z"></path>').length - 1).toBe(6)
+    expect(s.split('<path d="M-387.5,5 C-387.5,72 -250,100 0,100 C250,100 387.5,72 387.5,5 Z"></path>').length - 1).toBe(6)
     expect((s.match(/<circle /g) ?? []).length).toBe(6 * 14)
-    expect([FOOT_BOTTOM, LABEL_GAP, LABEL_SIZE * 3, RIM]).toEqual([104, 19, 29, 6.5])
+    expect([FOOT_BOTTOM, LABEL_GAP, LABEL_SIZE * 3, RIM]).toEqual([100, 21, 27, 6.5])
     expect(CLOUD.y * 2857).toBeCloseTo(757.8, 9)
     // the premium cloud and the flower one are one shape
     expect(svg(premium).replace(/<pattern[\s\S]*?<\/pattern>/, '').match(/<circle [^>]+>/g)).toEqual(s.match(/<circle [^>]+>/g))
@@ -178,13 +178,25 @@ describe('the cloud\'s room in the new painting (B7 item 4, measured again)', ()
     expect(Math.max(...pts('crescent').map(([, y]) => y))).toBe(580)
     expect(Math.max(...pts('sun').map(([, y]) => y))).toBe(578)
   })
-  // «سورة الرعد»'s letters 15.05 painting px under its centre (B7's WebKit measure); the new medallion's top gold at
-  // x 643–660 is 916 (premium 917): 5.51 px of room, under B7's 6 by one painting px. Talal's numbers (FOOT_BOTTOM 104,
-  // LABEL_GAP 19, the label's size) are not changed: reported in flower-arch/report-1.md as an open decision.
-  it('«سورة الرعد» clear of the «مسلم» ring: 5.51 painting px (B7 asked 6 on the premium ring at 917)', () => {
-    const room = 916 - (cloudInPainting().label + (910.49 - 895.44))
-    expect(room).toBeGreaterThan(5.5)
-    expect(room).toBeLessThan(6)
+  // «سورة الرعد» by its ink (AyahCloud.tsx labelInkTop; the ruling of 13 December 18:15 and its follow-up): ≥ 2
+  // painting px under the foot's gold rim and ≥ 4 over the ring, in both engines (held in e2e/welcome-premium-140.spec.ts
+  // «apart»). At 27 painting px its letters span about 28.5 (B7's 29 spanned 30.65): the band of 33.03 between rim + 2
+  // and ring − 4 (flower) leaves 4.5 spare, 0.55 of it to the rim's side.
+  it('«سورة الرعد» in the band between the foot\'s gold and the ring, its spare shared 0.55 to the rim', () => {
+    const rim = cloudInPainting().bottom
+    expect(rim).toBeCloseTo(757.8 + 106.5 * CLOUD_UNIT, 6)
+    expect(LABEL_SIZE * 3).toBe(27)
+    expect(RING_TOP).toEqual({ premium: 917, flower: 916 })
+    expect(LABEL_ROOM).toEqual({ rim: 2, ring: 4, rimShare: 0.55 })
+    const H = 28.5
+    for (const look of ['premium', 'flower'] as const) {
+      const top = 757.8 + labelInkTop(look, 1, H)
+      const toRim = top - rim
+      const toRing = RING_TOP[look] - (top + H)
+      expect(toRim, look).toBeGreaterThan(4.4)
+      expect(toRing, look).toBeGreaterThan(5.9)
+      expect((toRim - 2) / (toRim - 2 + toRing - 4)).toBeCloseTo(0.55, 6)
+    }
   })
 })
 

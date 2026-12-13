@@ -1,6 +1,6 @@
 import { expect, test, type Page } from "@playwright/test";
 import { RING_AYAH } from "../src/v2/welcome/ring-ayah";
-import { AYAH_END, CLOUD, CLOUD_UNIT, RIM, cloudBox, cloudShape, footY } from "../src/v2/welcome/cloud";
+import { AYAH_END, CLOUD, CLOUD_UNIT, LABEL_SIZE, RIM, cloudBox, cloudShape, footY } from "../src/v2/welcome/cloud";
 
 // The premium welcome (relay/w1/topics/welcome-premium.md; Talal 11 December 17:01, approved 17:49): the gilded cloud
 // with the ayah drawn live over the garden painting. On a preview (never the live link), as v2-0048-welcome.spec.ts:
@@ -146,7 +146,7 @@ test("the ayah in the cloud: ring-ayah.ts letter for letter, in the spec's faces
   expect(st.end).toEqual(["rgb(154, 116, 40)", "400"]);
   expect(st.lab.slice(0, 2)).toEqual(["rgb(236, 217, 166)", "400"]);
   expect(st.lab[2]).toMatch(/Amiri/);
-  expect(Math.abs((st.lab[3] as number) - 9.667 * st.u)).toBeLessThan(0.05);
+  expect(Math.abs((st.lab[3] as number) - LABEL_SIZE * st.u)).toBeLessThan(0.05);
   await expect(page.locator(".wl-ref")).toHaveText("سورة الرعد");
   expect(await page.evaluate(() => document.fonts.check('700 20px "Amiri Arabic"', "فَأَمَّا"))).toBe(true);
 });
@@ -219,7 +219,7 @@ test.describe("by the ink", () => {
 
 /** The cloud apart from the moon, the sun and the pill, and «سورة الرعد» between the foot's gold and the ring, in the
  *  browser `page` runs in; the label's measured gaps logged and annotated. */
-async function apart(page: Page, engine: string, holdRim: boolean) {
+async function apart(page: Page, engine: string) {
   // The cloud's outline in painting px: its lobes and rect with the gold rim round them (cloud.ts), at its default size.
   const c = cloudShape();
   const K = CLOUD_UNIT, X = CLOUD.x * 1320, Y = CLOUD.y * 2857;
@@ -305,36 +305,35 @@ async function apart(page: Page, engine: string, holdRim: boolean) {
       const rimTop = toY(Y + (c.top - RIM) * K);
       const pill = (await page.locator(".wl-lang-pill").boundingBox())!;
       expect(rimTop - (pill.y + pill.height), `${lang} ${w}: the pill`).toBeGreaterThan(4);
-      // «سورة الرعد» by its letters' ink (its soft shadow off), column by column: clear of the foot's gold rim (≥ 0) and
-      // at least 6 painting px over the ring's gold (B7 item 4; the coordinator's ruling of 13 December 18:15 asks ≥ 4),
-      // with the foot at 100 and LABEL_GAP 21 (that ruling, relay/w1/QUEUE.md). With item 9's 104 and 19 the tips of its
-      // alef and lam met the rim (−0.4 CSS px in WebKit, −1.8 in Chrome).
+      // «سورة الرعد» by its letters' ink (its soft shadow off), column by column, in painting px: at least 2 under the
+      // foot's gold rim and at least 4 over the ring's gold, in this engine as in the other (the coordinator's ruling of
+      // 13 December 18:15 and its follow-up, B8; AyahCloud.tsx puts the label by its ink at the middle of that band).
+      // With B7's fixed gap (foot 100, LABEL_GAP 21) Chromium's alef and lam met the rim (−0.44 / −0.85 CSS px at 440 /
+      // 393), WebKit's cleared it by 0.15–0.27 CSS px only.
       const flat = await page.addStyleTag({ content: ".wl-ref { text-shadow: none !important }" });
       const cols = await layer(page, ".wl-ref", "cols");
       await flat.evaluate((n) => n.remove());
+      const fromY = (y: number) => ((y - a.y) / a.height) * 2857;
       let toRing = Infinity, toRim = Infinity;
       cols.forEach(([t, b], i) => {
         if (t < 0) return;
         const px = Math.round((((i + 0.5) / 3 - a.x) / a.width) * 1320);
-        const fromY = (y: number) => ((y - a.y) / a.height) * 2857;
         if (px >= 500 && px < 820) toRing = Math.min(toRing, ring[px - 500] - fromY(b));
-        toRim = Math.min(toRim, t - toY(rimFoot(px)));
+        toRim = Math.min(toRim, fromY(t) - rimFoot(px));
       });
-      const ringCss = (toRing / 2857) * a.height;
-      console.log(`${engine} ${lang} ${w}: «سورة الرعد» to the foot's rim ${toRim.toFixed(2)} CSS px, to the ring ${toRing.toFixed(2)} painting px (${ringCss.toFixed(2)} CSS px)`);
-      test.info().annotations.push({ type: `${engine} ${lang} ${w}: «سورة الرعد» to the foot's rim / the ring (CSS px)`, description: `${toRim.toFixed(2)} / ${ringCss.toFixed(2)}` });
-      if (holdRim) expect.soft(toRim, `${engine} ${lang} ${w}: clear of the foot's gold`).toBeGreaterThanOrEqual(0);
-      expect.soft(toRing, `${engine} ${lang} ${w}: the ring`).toBeGreaterThanOrEqual(6);
+      const css = (pp: number) => (pp / 2857) * a.height;
+      console.log(`${engine} ${lang} ${w}: «سورة الرعد» to the foot's rim ${toRim.toFixed(2)} painting px (${css(toRim).toFixed(2)} CSS px), to the ring ${toRing.toFixed(2)} painting px (${css(toRing).toFixed(2)} CSS px)`);
+      test.info().annotations.push({ type: `${engine} ${lang} ${w}: «سورة الرعد» to the foot's rim / the ring (painting px)`, description: `${toRim.toFixed(2)} / ${toRing.toFixed(2)}` });
+      expect.soft(toRim, `${engine} ${lang} ${w}: ≥ 2 painting px under the foot's gold`).toBeGreaterThanOrEqual(2);
+      expect.soft(toRing, `${engine} ${lang} ${w}: ≥ 4 painting px over the ring`).toBeGreaterThanOrEqual(4);
     }
 }
 
 test("apart: the cloud from the moon, the sun and the pill; «سورة الرعد» from the foot's gold and the medallion (any text size: the cloud never grows)", async ({ page }) => {
   test.setTimeout(240_000);
-  // Chromium sets the label's alef and lam higher than WebKit: with the ruling's 100 and 21 their tips still meet the
-  // foot's gold here (ar 440 −0.44, ar 393 −0.85, en 393 −0.38 CSS px; 13 December), and no LABEL_GAP alone also keeps
-  // 6 painting px over the ring at 375 (ar 6.07 there). Logged and annotated, not held, until the coordinator rules;
-  // WebKit, the iPhone's engine, holds both (the test below).
-  await apart(page, "chromium", false);
+  // Chromium sets the label's alef and lam higher than WebKit in the same line box; the label is put by its ink, so
+  // both engines hold ≥ 2 under the rim and ≥ 4 over the ring (B8).
+  await apart(page, "chromium");
 });
 
 // The same in WebKit (the iPhone's engine), with this file's context: the label's glyphs sit differently there. WebKit
@@ -348,7 +347,7 @@ test("apart, in WebKit", async ({ playwright }) => {
   const browser = await playwright.webkit.launch({ channel: undefined });
   try {
     const ctx = await browser.newContext({ baseURL, ignoreHTTPSErrors: true, serviceWorkers: "block", bypassCSP: true, deviceScaleFactor: 3, isMobile: true, hasTouch: true });
-    await apart(await ctx.newPage(), "webkit", true);
+    await apart(await ctx.newPage(), "webkit");
   } finally {
     await browser.close();
   }
