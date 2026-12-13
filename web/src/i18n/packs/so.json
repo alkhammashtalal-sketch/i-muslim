@@ -3500,5 +3500,22 @@
   "cardExact": "«Digniinaha iyo xasuusinta» lama oggola, sidaas darteed aadaanku wuxuu dib u dhici karaa dhowr daqiiqo.",
   "cardDnd": "Aadaanka lagama maqlo xaaladda Ha i dhibin ilaa aad oggolaato.",
   "cardAllow": "Hadda oggolow"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Liiska",
+  "ofN": "{n} ee {of}",
+  "more": "Fadligiisa iyo sharaxiisa",
+  "prev": "Dikrigii hore",
+  "next": "Dikriga xiga",
+  "markHint": "Taabo kadib markaad tidhaahdo.",
+  "markAria": "Waan idhi, u gudub dikriga xiga",
+  "closing.morning": "Adkaarta subaxa way dhammaatay",
+  "closing.evening": "Adkaarta galabta way dhammaatay",
+  "closing.night": "Adkaarta habeenka way dhammaatay",
+  "back": "Dib u noqo",
+  "again": "Bilowga",
+  "hapticsTitle": "Gariir",
+  "haptics": "Gariirka adkaarta",
+  "hapticsHint": "Gariir fudud tiris kasta, marka tirada la dhammaystiro, iyo dhammaadka adkaarta."
  }
 }

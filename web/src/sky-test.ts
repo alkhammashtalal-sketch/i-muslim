@@ -9,10 +9,13 @@
 //   - with `settings`, those settings too (the look and the qibla mark, sky-0072 v11), and with `probe`, the device
 //     measurements of sky-probe.ts once the app has started, each step logged as «SKYPROBE <mark> <json>»;
 //   - with `scroll`, the screen moved down that many pixels once its page has drawn (add-on 0072-add283: the paper of
-//     «هو الله» further down the page, as the reader sees it scrolling).
+//     «هو الله» further down the page, as the reader sees it scrolling);
+//   - with `path`, the app opened on that page (a link's way, so no welcome), and with `focus`, the adhkar's reading
+//     mode's shots and measures (focus-probe.ts; relay/w1/topics/adhkar-focus.md).
 import type { ProbeOpts } from './sky-probe'
+import type { FocusProbeOpts } from './focus-probe'
 import { deviceStorage } from './storage/device'
-type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number }
+type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; path?: string; focus?: FocusProbeOpts }
 
 export async function applySkyTest() {
   let t: SkyTest
@@ -26,6 +29,8 @@ export async function applySkyTest() {
   try {
     deviceStorage.setItem('muslim.welcome.v1', '1')
     if (t.place) deviceStorage.setItem('muslim.place.v1', JSON.stringify(t.place))
+    // the reading mode's shots each from a fresh day: no place kept, nothing counted
+    if (t.focus) for (const k of ['muslim.adhkar.focus.v1', 'muslim.adhkar.v1']) deviceStorage.removeItem(k)
     if (t.lang || t.settings) {
       const lang = t.lang ?? 'ar'
       deviceStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false, ...t.settings }))
@@ -37,6 +42,13 @@ export async function applySkyTest() {
     const probe = t.probe
     setTimeout(() => {
       void import('./sky-probe').then((m) => m.skyProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), probe))
+    }, 0)
+  }
+  if (t.path) history.replaceState(null, '', t.path)
+  if (t.focus) {
+    const focus = t.focus
+    setTimeout(() => {
+      void import('./focus-probe').then((m) => m.focusProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), focus))
     }, 0)
   }
   if (t.textScale) document.documentElement.style.setProperty('font-size', t.textScale)

@@ -5,7 +5,7 @@
 // the number (data/adhkar-counts.json). Counts stay on the device and start again each day. No audio.
 // One adhkar page (add-on 0072-add160 §ب10): «أذكار المواقف»'s grid is the tab «المواقف» here (?part=mawaqif), after
 // the two lists; its situations still open whole at /mawaqif/<situation>, and the old /mawaqif comes here.
-import { Fragment, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
+import { Fragment, lazy, Suspense, useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useI18n } from '../../../i18n'
 import { getAdhkar, type ToolHadith } from '../api'
 import { Failed, HadithBlock, HadithTitle, Highlighted, Loading, SourceLine, ToolHead, TrSourceLine, useTools } from '../ToolParts'
@@ -27,14 +27,21 @@ import { useSayFiles } from '../mawaqif/say-load'
 import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
-import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type TimeKey } from './Virtue'
+import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type NotesFile, type TimeKey } from './Virtue'
 import { watchInk } from '../../ink-centre'
+import { ADHKAR_FOCUS } from './focus/flag'
+import { adhkarHaptics } from './focus/haptics'
 
 /** The page's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279): the chips both ways, «متى تقال» and
  *  the sources' links up and down (their start kept). tools.css reads --ink-x/--ink-y in their padding. */
 const INK = { '.tool-chip': 'both', '.adhkar-times summary': 'y', '.dhikr-virtue .src a': 'y', '.adhkar-times .src a': 'y' } as const
 
 export { CATS }
+
+/** The reading mode (relay/w1/topics/adhkar-focus.md G3): one dhikr on the screen, read in a build with
+ *  VITE_ADHKAR_FOCUS=1 only; in any other build this is null and the page is as it was. The build's value is read here
+ *  itself (not through focus/flag.ts), so a build without it has no import of the chunk and no chunk. */
+const AdhkarFocus = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('./focus/AdhkarFocus')) : null
 
 function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
   const { s, num } = useTools()
@@ -46,7 +53,7 @@ function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
     const next = n >= total ? 0 : n + 1
     setN(next)
     saveCounts({ ...loadCounts(), [key]: next })
-    if (next === total) buzz(60)
+    if (next === total && (!ADHKAR_FOCUS || adhkarHaptics())) buzz(60)
   }
   return (
     <div className="tool-count">
@@ -66,7 +73,7 @@ function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
  *  a box, the list's segments of the hadith's own text in their order (3008's morning built from them by the
  *  replacements its text and explanation name, 0049-add1 أ), or the ayat when the dhikr is reading the Quran (0049-add1
  *  ب). The hadith follows whole. */
-function SayBox({ h, part, say }: { h: AdhkarItem; part: AdhkarPart; say: SayFiles | null }) {
+export function SayBox({ h, part, say }: { h: AdhkarItem; part: AdhkarPart; say: SayFiles | null }) {
   const { s, num } = useTools()
   if (!h.box.length && !h.quran) return null
   // add-on 0072-add279 §5: the line the widget shows too (intro.ts)
@@ -177,8 +184,40 @@ function DhikrCard({
   )
 }
 
+/** A dhikr of the three lists as the list shows it: the words to say first and the hadith folded under them (0049 د,
+ *  0049-add2). One component, so the reading mode's identity test (worker/test/adhkar-focus-140.test.ts) reads the
+ *  list's own card. */
+export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; part: AdhkarPart; say: SayFiles | null; notes: NotesFile | null; m2: ReturnType<typeof useMethod2>; open: boolean }) {
+  const { s, num, lang } = useTools()
+  const { content } = useI18n()
+  return (
+    <DhikrCard
+      id={h.id}
+      // A Quran box is not the card's name: its words are hidden from VoiceOver and its markers are buttons
+      // (add76 §4), so the card is named by its hadith's number, as a card with no box.
+      labelled={!!h.box.length && !h.quran}
+      label={fill(s.hadithNo, { n: num(Number(h.id)) })}
+      open={open}
+      head={<SayBox h={h} part={part} say={say} />}
+      grade={h.grade}
+      tier={h.tier}
+      attribution={h.attribution}
+      tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
+      counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
+      virtue={<VirtueBlock h={h} part={part} notes={notes} />}
+    >
+      {h.composed && (
+        <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
+          {s.composedLine}
+        </p>
+      )}
+      <FoldBody h={h} />
+    </DhikrCard>
+  )
+}
+
 /** The hadith in the fold: its text with the highlights, the translation, the encyclopedia's line and number. */
-function FoldBody({ h }: { h: ToolHadith }) {
+export function FoldBody({ h }: { h: ToolHadith }) {
   const { lang, s, num } = useTools()
   const tr = lang !== 'ar' ? h.translation : undefined
   return (
@@ -276,7 +315,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
 type Chip = AdhkarChip | AdhkarSection | typeof MAWAQIF_TAB
 
 export function Adhkar() {
-  const { s, num, lang } = useTools()
+  const { s, lang } = useTools()
   // HadeethEnc's translation in the content language (reply 0033 §أ1); none for a language it does not cover.
   const { content } = useI18n()
   // the reviewed method 2 line where HadeethEnc's row gives no grade or takhrij (add-on 0072-add163 §ب)
@@ -285,7 +324,24 @@ export function Adhkar() {
   // add-on 0072-add279: the virtues' and the times' texts in the reader's language (HadeethEnc's rows)
   const notes = useNotes()
   const mainRef = useRef<HTMLElement>(null)
-  useEffect(() => (mainRef.current ? watchInk(mainRef.current, INK) : undefined), [])
+  // The reading mode first in the three lists, the page whole behind «القائمة» (?view=list, so «back» from it comes back
+  // to the reading); a build without VITE_ADHKAR_FOCUS has the page alone, as before.
+  const [view, setView] = useState<'focus' | 'list'>(() => (ADHKAR_FOCUS && new URLSearchParams(location.search).get('view') !== 'list' ? 'focus' : 'list'))
+  useEffect(() => {
+    if (!ADHKAR_FOCUS) return
+    // the shared motion tokens and the buttons' press (G4), with the page's chunk
+    if (import.meta.env.VITE_ADHKAR_FOCUS === '1') void import('../../motion/motion.css')
+    const h = () => setView(new URLSearchParams(location.search).get('view') === 'list' ? 'list' : 'focus')
+    window.addEventListener('popstate', h)
+    return () => window.removeEventListener('popstate', h)
+  }, [])
+  const showList = () => {
+    const q = new URLSearchParams(location.search)
+    q.set('view', 'list')
+    history.pushState(history.state, '', `${location.pathname}?${q.toString()}`)
+    setView('list')
+  }
+  useEffect(() => (mainRef.current ? watchInk(mainRef.current, INK) : undefined), [view])
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
   const [cat, setCatState] = useState<Chip>(() => {
     const asked = new URLSearchParams(location.search).get('part')
@@ -347,10 +403,17 @@ export function Adhkar() {
           : (situation(ADHKAR_SECTIONS[c][0])?.name[lang] ?? c)
         : s.cat[c]
 
+  if (AdhkarFocus && part && view === 'focus')
+    return (
+      <Suspense fallback={<Loading />}>
+        <AdhkarFocus key={part} part={part} items={state.items as AdhkarItem[] | undefined} error={!!state.error} onRetry={load} opened={opened} say={say} notes={notes} m2={m2} onList={showList} />
+      </Suspense>
+    )
+
   return (
     <>
       <ToolHead title={s.adhkarTitle} />
-      <main id="main" className="tool scroll" ref={mainRef}>
+      <main id="main" className={ADHKAR_FOCUS ? 'tool scroll adhkar-motion' : 'tool scroll'} ref={mainRef}>
         <div role="group" aria-label={s.categories} className="tool-chips">
           {allChips.map((c) => (
             <button key={c} type="button" className="tool-chip" aria-pressed={cat === c} onClick={() => setCat(c)} data-testid={c === MAWAQIF_TAB ? 'chip-mawaqif' : `chip-${c}`}>
@@ -373,29 +436,7 @@ export function Adhkar() {
           state.items.map((h) => (
             <Fragment key={`${cat}:${h.id}`}>
               {part ? (
-                // In the two lists, the words to say first and the hadith folded under them (0049 د, 0049-add2).
-                <DhikrCard
-                  id={h.id}
-                  // A Quran box is not the card's name: its words are hidden from VoiceOver and its markers are buttons
-                  // (add76 §4), so the card is named by its hadith's number, as a card with no box.
-                  labelled={!!(h as AdhkarItem).box.length && !(h as AdhkarItem).quran}
-                  label={fill(s.hadithNo, { n: num(Number(h.id)) })}
-                  open={opened === h.id}
-                  head={<SayBox h={h as AdhkarItem} part={part} say={say} />}
-                  grade={h.grade}
-                  tier={h.tier}
-                  attribution={h.attribution}
-                  tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
-                  counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
-                  virtue={<VirtueBlock h={h as AdhkarItem} part={part} notes={notes} />}
-                >
-                  {(h as AdhkarItem).composed && (
-                    <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
-                      {s.composedLine}
-                    </p>
-                  )}
-                  <FoldBody h={h} />
-                </DhikrCard>
+                <PartCard h={h as AdhkarItem} part={part} say={say} notes={notes} m2={m2} open={opened === h.id} />
               ) : (
                 <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
                   <HadithTitle h={h} id={`adhkar-${h.id}`} />

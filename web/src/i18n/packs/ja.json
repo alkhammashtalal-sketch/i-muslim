@@ -3438,5 +3438,22 @@
   "cardExact": "「アラームとリマインダー」が許可されていないため、アザーンが数分遅れることがあります。",
   "cardDnd": "許可するまで、おやすみモードではアザーンが聞こえません。",
   "cardAllow": "今すぐ許可"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "一覧",
+  "ofN": "{of} 中 {n}",
+  "more": "その徳と解説",
+  "prev": "前のズィクル",
+  "next": "次のズィクル",
+  "markHint": "唱えたらタップしてください。",
+  "markAria": "唱えました。次のズィクルへ",
+  "closing.morning": "朝のズィクルが終わりました",
+  "closing.evening": "夕方のズィクルが終わりました",
+  "closing.night": "夜のズィクルが終わりました",
+  "back": "戻る",
+  "again": "最初から",
+  "hapticsTitle": "振動",
+  "haptics": "ズィクルの振動",
+  "hapticsHint": "数えるたび、回数がそろったとき、ズィクルの終わりに軽く振動します。"
  }
 }

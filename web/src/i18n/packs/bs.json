@@ -3503,5 +3503,22 @@
   "cardExact": "„Alarmi i podsjetnici“ nisu dozvoljeni, pa ezan može kasniti nekoliko minuta.",
   "cardDnd": "Ezan se ne čuje u načinu Ne ometaj dok to ne dozvoliš.",
   "cardAllow": "Dozvoli sada"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Popis",
+  "ofN": "{n} od {of}",
+  "more": "Vrijednost i objašnjenje",
+  "prev": "Prethodni zikr",
+  "next": "Sljedeći zikr",
+  "markHint": "Dodirnite kada ga izgovorite.",
+  "markAria": "Izgovoreno, na sljedeći zikr",
+  "closing.morning": "Jutarnji zikrovi su završeni",
+  "closing.evening": "Večernji zikrovi su završeni",
+  "closing.night": "Noćni zikrovi su završeni",
+  "back": "Nazad",
+  "again": "Ispočetka",
+  "hapticsTitle": "Vibracija",
+  "haptics": "Vibracija zikrova",
+  "hapticsHint": "Lagana vibracija pri svakom brojanju, kada se broj dostigne i na kraju zikrova."
  }
 }

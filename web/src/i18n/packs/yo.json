@@ -3535,5 +3535,22 @@
   "cardExact": "A kò fún «Ìdágìrì àti ìrántí» ní àṣẹ, nítorí náà ìpè àdúà lè pẹ́ ní ìṣẹ́jú díẹ̀.",
   "cardDnd": "A kò ní gbọ́ ìpè àdúà ní ipò Má ṣe yọ mí lẹ́nu títí o fi fún un ní àṣẹ.",
   "cardAllow": "Fààyè gbà báyìí"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Àkójọ",
+  "ofN": "{n} nínú {of}",
+  "more": "Ọla rẹ àti àlàyé rẹ",
+  "prev": "Iranti ti tẹ́lẹ̀",
+  "next": "Iranti tó kàn",
+  "markHint": "Tẹ ẹ lẹ́yìn tí o bá sọ ọ́.",
+  "markAria": "Mo ti sọ ọ́, sí iranti tó kàn",
+  "closing.morning": "Awọn iranti owurọ ti pari",
+  "closing.evening": "Awọn iranti irọlẹ ti pari",
+  "closing.night": "Awọn iranti oru ti pari",
+  "back": "Padà",
+  "again": "Láti ìbẹ̀rẹ̀",
+  "hapticsTitle": "Gbígbọn",
+  "haptics": "Gbígbọn àwọn iranti",
+  "hapticsHint": "Gbígbọn díẹ̀ ní gbogbo kíkà, nígbà tí iye bá pé, àti ní òpin àwọn iranti."
  }
 }

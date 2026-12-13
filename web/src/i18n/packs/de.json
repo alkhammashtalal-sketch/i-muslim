@@ -83,6 +83,7 @@
    "web/src/v2/cards/strings.ts#CARDS/tadhhib",
    "web/src/v2/cards/strings.ts#CARDS/urduNastaliq",
    "web/src/v2/cards/strings.ts#CARDS/zellige",
+   "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT/hapticsTitle",
    "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/versionLabel",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
@@ -3577,5 +3578,22 @@
   "cardExact": "„Wecker und Erinnerungen“ ist nicht erlaubt, daher kann der Adhan einige Minuten zu spät kommen.",
   "cardDnd": "Bei „Nicht stören“ ist der Adhan nicht zu hören, bis du es erlaubst.",
   "cardAllow": "Jetzt erlauben"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Liste",
+  "ofN": "{n} von {of}",
+  "more": "Vorzüglichkeit und Erläuterung",
+  "prev": "Vorheriger Dhikr",
+  "next": "Nächster Dhikr",
+  "markHint": "Tippen Sie, wenn Sie ihn gesprochen haben.",
+  "markAria": "Gesprochen, weiter zum nächsten Dhikr",
+  "closing.morning": "Morgen-Adhkar vollendet",
+  "closing.evening": "Abend-Adhkar vollendet",
+  "closing.night": "Adhkar der Nacht vollendet",
+  "back": "Zurück",
+  "again": "Von vorn",
+  "hapticsTitle": "Vibration",
+  "haptics": "Vibration bei den Adhkar",
+  "hapticsHint": "Ein leichtes Vibrieren bei jeder Zählung, wenn die Zahl erreicht ist, und am Ende der Adhkar."
  }
 }

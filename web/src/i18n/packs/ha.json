@@ -3518,5 +3518,22 @@
   "cardExact": "Ba a ba da izinin «Ƙararrawa da tunatarwa» ba, don haka kiran sallah zai iya jinkirta ’yan mintuna.",
   "cardDnd": "Ba a jin kiran sallah a yanayin Kar a dame ni har sai ka ba da izini.",
   "cardAllow": "Ba da izini yanzu"
+ },
+ "web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT": {
+  "list": "Jeri",
+  "ofN": "{n} cikin {of}",
+  "more": "Falalarsa da sharhinsa",
+  "prev": "Zikirin da ya gabata",
+  "next": "Zikiri na gaba",
+  "markHint": "Taɓa bayan ka faɗe shi.",
+  "markAria": "Na faɗa, zuwa zikiri na gaba",
+  "closing.morning": "An gama zikiran safiya",
+  "closing.evening": "An gama zikiran yamma",
+  "closing.night": "An gama zikiran dare",
+  "back": "Koma",
+  "again": "Daga farko",
+  "hapticsTitle": "Girgiza",
+  "haptics": "Girgizar zikirai",
+  "hapticsHint": "Girgiza mai sauƙi a kowace ƙirga, idan adadin ya cika, da kuma a ƙarshen zikirai."
  }
 }
