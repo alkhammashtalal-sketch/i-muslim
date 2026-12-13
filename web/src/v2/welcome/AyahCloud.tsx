@@ -150,6 +150,16 @@ function blockInk(block: HTMLElement) {
   return { top, bottom, left, right }
 }
 
+/** The flower cloud's cream drawn: its tile loaded in the cloud's own SVG pattern (WebKit loads a pattern's <image> on
+ *  its own, after a separate Image of the same file has decoded: the iPhone showed the gold under it for 0.85 s after
+ *  the launch screen, B8's simulator run). The welcome waits for it before it is shown (./Welcome.tsx). */
+let creamLoaded: () => void = () => undefined
+export const creamDrawn = new Promise<void>((r) => {
+  creamLoaded = r
+})
+/** The tile's mean (#dac8a5, its spread under 6 a channel), under the tile: never the gold rim's fill while it loads. */
+export const CREAM_MEAN = '#dac8a5'
+
 function CloudSvg({ c, cu, look }: { c: CloudShape; cu: number; look: CloudLook }) {
   const flower = look === 'flower'
   // the medallion's tile at the painting's scale: 400 painting px, in cloud units
@@ -176,7 +186,8 @@ function CloudSvg({ c, cu, look }: { c: CloudShape; cu: number; look: CloudLook 
       <defs>
         {flower && (
           <pattern id="wlc-cream" patternUnits="userSpaceOnUse" x={-tile / 2} y={c.top} width={tile} height={tile}>
-            <image href={CREAM_SRC} x="0" y="0" width={tile} height={tile} preserveAspectRatio="none" />
+            <rect x="0" y="0" width={tile} height={tile} fill={CREAM_MEAN} />
+            <image href={CREAM_SRC} x="0" y="0" width={tile} height={tile} preserveAspectRatio="none" onLoad={() => creamLoaded()} onError={() => creamLoaded()} />
           </pattern>
         )}
         <linearGradient id="wlc-fill" gradientUnits="userSpaceOnUse" x1="0" y1={c.top} x2="0" y2={c.bottom}>

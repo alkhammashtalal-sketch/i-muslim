@@ -130,6 +130,13 @@ describe('the cloud in the medallion\'s cream (item 4)', () => {
     expect(svg(premium)).toContain('filter="url(#wlc-paper)"')
     expect(svg(premium)).not.toContain('wlc-cream')
   })
+  it('the tile\'s mean under the tile, and the welcome shown once the pattern\'s own tile has loaded (never the gold while it loads)', () => {
+    const s = svg(html)
+    expect(s).toContain('<rect x="0" y="0" width="' + (CREAM_TILE / CLOUD_UNIT).toString() + '" height="' + (CREAM_TILE / CLOUD_UNIT).toString() + '" fill="#dac8a5"></rect><image')
+    const tsx = read('web/src/v2/welcome/Welcome.tsx')
+    expect(tsx).toContain('Promise.race([creamDrawn, new Promise((r) => setTimeout(r, 1500))])')
+    expect(read('web/src/v2/welcome/AyahCloud.tsx')).toContain('onLoad={() => creamLoaded()} onError={() => creamLoaded()}')
+  })
   it('the ayah in «مسلم»\'s lapis #1b3466 (welcome.css .wl-name); premium keeps #1b3563', () => {
     expect(AYAH_INK).toEqual({ premium: '#1b3563', flower: '#1b3466' })
     expect(read('web/src/v2/welcome/welcome.css')).toMatch(/\.wl-name \{[^}]*color: #1b3466;/)

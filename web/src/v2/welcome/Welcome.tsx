@@ -39,7 +39,7 @@ import { islandOf, IslandOrnament, type Rect } from './island'
 import { DESIGNS, WELCOME_DESIGN } from './design'
 import { drawnInkY } from './ink'
 import { CAP, CHAIN, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, capPath, centreHole, chainClip, cutoutOf, flowerTop, notchOf, type Cutout, type FlowerTop } from './flower'
-import { AyahCloud } from './AyahCloud'
+import { AyahCloud, creamDrawn } from './AyahCloud'
 import { AYAH_END } from './cloud'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import './welcome.css'
@@ -265,7 +265,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       // (the page's own <img>, decoded as the premium welcome's is: a separate Image of the same file left the iPhone
       // drawing the page for 2 s without its painting after the launch screen went, B8's first simulator run)
       FLOWER
-        ? chosen.current!.promise.then(() => Promise.all([paint.current?.decode().catch(() => undefined), decoded(CHAIN.src), decoded(CREAM_SRC), decoded(EDGE_SRC)]))
+        ? chosen.current!.promise.then(() => Promise.all([paint.current?.decode().catch(() => undefined), decoded(CHAIN.src), decoded(CREAM_SRC), Promise.race([creamDrawn, new Promise((r) => setTimeout(r, 1500))]), decoded(EDGE_SRC)]))
         : paint.current?.decode().catch(() => undefined),
       decoded('/brand/logo-i.png'),
       decoded('/brand/logo-palm.png'),
