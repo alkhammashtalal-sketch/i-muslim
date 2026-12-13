@@ -42,13 +42,11 @@ html[data-polish='g1'] .polish-fade.is-hidden {
   }
 }
 
-/* ── 2. No line under the app's words: a link is a lapis text button, and the three the audit names carry an icon
- *       («استمع», «جرّب الأذان الآن», the dhikr's source line). A link inside a quoted text keeps its line. ── */
-html[data-polish='g1'] body * {
-  text-decoration-line: none !important;
-}
-html[data-polish='g1'] :is(blockquote, q, .v2-tbox, .tool-text, [data-quoted]) a {
-  text-decoration-line: underline !important;
+/* ── 2. No line under the controls the audit names: the app's text buttons (.text-link: «استمع», «جرّب الأذان الآن»
+ *       among them) and the dhikr's source line, now lapis text buttons with an icon. Every other underline (a source's
+ *       reference, the About pages, a card's citation, the locked home) stays as it is (G1 review). ── */
+html[data-polish='g1'] :is(.text-link, .dhikr-virtue .src a, .adhkar-times .src a, .dhikr-hisn .src a, .dhikr-wording a) {
+  text-decoration-line: none;
 }
 html[data-polish='g1'] .text-link {
   color: var(--azure);

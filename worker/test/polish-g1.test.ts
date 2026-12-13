@@ -1,7 +1,7 @@
 // The visual polish, batch 1 (relay/w1/topics/design-audit-1.md G1; Talal 12 Dec 18:43), behind VITE_POLISH_G1=on: the
 // acceptance column where a reading of the code can check it. The browser checks are in web/e2e/polish-g1.spec.ts.
 //   1 the bar: the room under the page is the bar + 22 + 24; a fade of the page's ground before the bar;
-//   2 no `text-decoration: underline` in the app's UI outside a quoted text;
+//   2 no underline under the named controls (.text-link, the dhikr's source line); every other underline kept;
 //   3 the days of a reminder: seven equal columns, the chosen one filled in lapis;
 //   4 a city place whose coordinates drifted from its row finds the row (its Arabic name), only with the switch;
 //   5 no green outside the hadith's grade (every other rule that paints with it has its lapis override);
@@ -136,11 +136,19 @@ describe('1 · the bar covers no text', () => {
 })
 
 describe('2 · no underline in the app’s UI', () => {
-  it('every element loses its line; only a link inside a quoted text keeps it', () => {
+  it('only the named controls lose their line (no global rule, no !important); every other underline is left alone', () => {
     const all = rules(CSS).filter(([, d]) => /text-decoration/.test(d))
-    expect(all.map(([s]) => s)).toEqual([`${P} body *`, `${P} :is(blockquote, q, .v2-tbox, .tool-text, [data-quoted]) a`])
-    expect(all[0][1]).toMatch(/text-decoration-line: none !important/)
-    expect(all[1][1]).toMatch(/text-decoration-line: underline !important/)
+    expect(all.map(([s]) => s)).toEqual([`${P} :is(.text-link, .dhikr-virtue .src a, .adhkar-times .src a, .dhikr-hisn .src a, .dhikr-wording a)`])
+    expect(all[0][1]).toMatch(/text-decoration-line: none;/)
+    expect(CSS).not.toMatch(/body \*|text-decoration[^;]*!important/)
+    // the controls drew their line in the base sheets, which the scoped rule outranks (one more attribute)
+    expect(read('web/src/styles/app.css')).toMatch(/\.text-link \{[^}]*text-decoration: underline;/)
+    expect(read('web/src/v2/daily/tools.css')).toMatch(/\.dhikr-wording a \{[^}]*text-decoration: underline;/)
+    // a reference elsewhere keeps its line: none of these is touched
+    for (const [f, sel] of [['web/src/v2/riyad/riyad.css', '.ry-credit'], ['web/src/v2/daily/names/name-day.css', '.nd-cite'], ['web/src/v2/home/yourday/yourday.css', '.yd-credit'], ['web/src/v2/home/wcard/wcard.css', '.wc-link']] as const) {
+      expect(read(f), f).toMatch(/text-decoration: underline/)
+      expect(CSS).not.toContain(sel)
+    }
   })
   it('«استمع», «جرّب الأذان الآن» and the dhikr’s source line: lapis, an icon placed on the frame (never in the words’ flow)', () => {
     for (const s of ['.sound-listen::before', '.adhan-hear > .text-link:first-child::before', '.dhikr-wording a)::after']) expect(CSS).toContain(s)

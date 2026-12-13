@@ -42,7 +42,6 @@ const H = { 390: 844, 320: 568 } as const
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 // the e2e fixture the store shots came from (prayer-now-0072-add271.spec.ts): the list's row is 21.27, 40.416
 const TAIF = { lat: 21.2703, lng: 40.4158, timeZone: 'Asia/Riyadh', name: 'Taif', source: 'city', country: 'SA' }
-const QUOTED = 'blockquote, q, .v2-tbox, .tool-text, [data-quoted]'
 
 const INK: string[] = []
 test.afterAll(() => {
@@ -150,19 +149,28 @@ async function scrollTo(page: Page, share: number) {
   await page.waitForTimeout(1300)
 }
 
-/** Every element of the UI with a line under its words, outside a quoted text. */
+/** The controls the audit names (G1 #2): the text buttons and the dhikr's source line. */
+const NAMED = '.text-link, .dhikr-virtue .src a, .adhkar-times .src a, .dhikr-hisn .src a, .dhikr-wording a'
+/** The page's underlines with the polish and, for a moment, without its mark (the same page, the base sheets alone):
+ *  `named` the named controls still underlined, `lost` any other element the polish took the line from, `kept` the
+ *  other underlines the polish left (a source's reference, a citation). */
 const underlined = (page: Page) =>
-  page.evaluate((quoted) => {
-    const out: string[] = []
-    for (const el of document.querySelectorAll<HTMLElement>('body *')) {
-      if (el.closest(quoted)) continue
-      if (!getComputedStyle(el).textDecorationLine.includes('underline')) continue
-      if (!el.textContent?.trim() || el.getClientRects().length === 0) continue
-      out.push(`${el.tagName.toLowerCase()}.${[...el.classList].join('.')}: ${el.textContent.trim().slice(0, 30)}`)
+  page.evaluate((named) => {
+    const html = document.documentElement
+    const lined = () =>
+      new Set([...document.querySelectorAll<HTMLElement>('body *')].filter((el) => getComputedStyle(el).textDecorationLine.includes('underline') && !!el.textContent?.trim() && el.getClientRects().length > 0))
+    const name = (el: Element) => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')}: ${(el.textContent ?? '').trim().slice(0, 30)}`
+    const now = lined()
+    const mark = html.dataset.polish
+    delete html.dataset.polish
+    const base = lined()
+    if (mark) html.dataset.polish = mark
+    return {
+      named: [...now].filter((el) => el.matches(named)).map(name),
+      lost: [...base].filter((el) => !el.matches(named) && !now.has(el)).map(name),
+      kept: [...now].filter((el) => !el.matches(named)).map(name),
     }
-    return out
-  }, QUOTED)
-
+  }, NAMED)
 /** Every element painted green (#2f6b57 or its 9 % tint, the tokens' green) outside the grade's badges. */
 /** Every element painted green outside the hadith's grade, inside `within` (the settings' dialog over the locked home). */
 const greens = (page: Page, within = 'body') =>
@@ -193,6 +201,10 @@ for (const w of WIDTHS)
           await settle(page, 1500)
           const home = await behindBar(page)
           await shot(page, 'd1-bar', `home-${lang}-${w}-${at}`)
+          // the locked home: the polish takes no underline from it (G1 review)
+          const homeLines = await underlined(page)
+          INK.push(`${ENGINE} ${TAG} home-lines ${lang} ${w} ${at}: named ${homeLines.named.length}, lost ${homeLines.lost.length}, kept ${homeLines.kept.length} [${homeLines.kept.slice(0, 3).join(' | ')}]`)
+          if (POLISH) expect(homeLines.lost, 'the home’s underlines kept').toEqual([])
           await page.goto(`/today/adhkar?lang=${lang}&part=morning`)
           await page.locator('main .tool-card').first().waitFor()
           await settle(page)
@@ -252,9 +264,10 @@ for (const w of WIDTHS)
         }
         const links = await underlined(page)
         const green = await greens(page)
-        INK.push(`${ENGINE} ${TAG} adhkar ${lang} ${w}: underlined ${links.length} [${links.slice(0, 4).join(' | ')}], green ${green.length} [${green.slice(0, 4).join(' | ')}]`)
+        INK.push(`${ENGINE} ${TAG} adhkar ${lang} ${w}: named underlined ${links.named.length}, lost ${links.lost.length}, kept ${links.kept.length} [${links.kept.slice(0, 3).join(' | ')}], green ${green.length} [${green.slice(0, 4).join(' | ')}]`)
         if (POLISH) {
-          expect(links, 'no line under the UI’s words').toEqual([])
+          expect(links.named, 'no line under the named controls').toEqual([])
+          expect(links.lost, 'every other underline kept').toEqual([])
           expect(green, 'no green outside the grade').toEqual([])
           expect(await page.locator('.tool-badge').first().evaluate((x) => getComputedStyle(x).color), 'the grade keeps its green').toBe('rgb(47, 107, 87)')
         }
@@ -334,9 +347,12 @@ for (const w of WIDTHS)
         }
         const linksSettings = await underlined(page)
         const greenSettings = await greens(page, 'dialog[open]')
-        INK.push(`${ENGINE} ${TAG} settings+goals ${lang} ${w}: underlined goals ${linksGoals.length}, settings ${linksSettings.length} [${linksSettings.slice(0, 4).join(' | ')}]; green goals ${greenGoals.length} [${greenGoals.slice(0, 3).join(' | ')}], settings ${greenSettings.length}; days ${geo.map((g) => Math.round(g.top)).join(',')} w ${geo.map((g) => g.width.toFixed(1)).join(',')}; band ${band ? `${(band.x - db.x).toFixed(1)}..${(db.x + db.width - band.x - band.width).toFixed(1)}` : 'none'}`)
+        INK.push(`${ENGINE} ${TAG} settings+goals ${lang} ${w}: named underlined ${linksGoals.named.length + linksSettings.named.length}, lost ${linksGoals.lost.length + linksSettings.lost.length}, kept ${linksGoals.kept.length + linksSettings.kept.length} [${[...linksGoals.kept, ...linksSettings.kept].slice(0, 3).join(' | ')}]; green goals ${greenGoals.length} [${greenGoals.slice(0, 3).join(' | ')}], settings ${greenSettings.length}; days ${geo.map((g) => Math.round(g.top)).join(',')} w ${geo.map((g) => g.width.toFixed(1)).join(',')}; band ${band ? `${(band.x - db.x).toFixed(1)}..${(db.x + db.width - band.x - band.width).toFixed(1)}` : 'none'}`)
         if (POLISH) {
-          expect([...linksGoals, ...linksSettings], 'no line under the UI’s words').toEqual([])
+          expect([...linksGoals.named, ...linksSettings.named], 'no line under the named controls').toEqual([])
+          expect([...linksGoals.lost, ...linksSettings.lost], 'every other underline kept').toEqual([])
+          // a source's reference keeps its line with the switch on: the settings' credit to the weather source
+          expect(linksSettings.kept.length, 'a source reference still underlined').toBeGreaterThan(0)
           expect([...greenGoals, ...greenSettings], 'no green outside the grade').toEqual([])
           // seven in one row, of one width, none cut; the chosen filled with lapis, the others not
           // one row; Urdu at 320 alone has a name («جمعرات») too long for a seventh of the row at 11 px: there the
