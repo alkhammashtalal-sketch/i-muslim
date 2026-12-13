@@ -9,6 +9,9 @@
 //     the frame after it, i.e. drawn), the pause and the move to the next dhikr, the next by its button, a drag that
 //     follows the finger and its swipe, and the sheet in and out; each as its frames' count, rate, longest gap and gaps
 //     over 20 ms (a frame missed at 60 Hz) and 34 ms (two).
+import { HAPTICS_KEY, setAdhkarHaptics } from './v2/daily/adhkar/focus/haptics'
+import { deviceStorage } from './storage/device'
+
 export type FocusProbeOpts = { show?: 'first' | 'sheet' | 'end'; ink?: boolean; perf?: boolean; hold?: number; haptics?: boolean }
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
@@ -115,8 +118,9 @@ export async function focusProbe(say: (mark: string, data: unknown) => void, o: 
     out.settled = { ms: +(last - q0).toFixed(0), quiet: last - calm >= 3000 }
     // `haptics: false`: the same presses with «الاهتزاز في الأذكار» off (haptics.ts reads it at each press), so a stall
     // that is the simulator's feedback generator shows apart from the page's own work
-    if (o.haptics === false) localStorage.setItem('muslim.haptics.v1', JSON.stringify({ adhkar: false }))
-    else localStorage.removeItem('muslim.haptics.v1')
+    // through the app's own storage (in the app it reads from memory, so localStorage alone would not be seen)
+    if (o.haptics === false) setAdhkarHaptics(false)
+    else deviceStorage.removeItem(HAPTICS_KEY)
     out.haptics = o.haptics !== false
     // the counter: each press to its frame and to the frame after (drawn); the third completes it
     const taps: { toFrame: number; drawn: number }[] = []
