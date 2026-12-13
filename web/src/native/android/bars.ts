@@ -15,7 +15,11 @@ export const WELCOME_SKY = '#182C57'
 export const SKY_TOP = '#9FC0E8'
 export const PAPER = '#F6F4EF'
 
-const AndroidBars = registerPlugin<{ setBehind(o: { top: string; bottom: string }): Promise<void> }>('AndroidBars')
+type Box = { x: number; y: number; w: number; h: number }
+const AndroidBars = registerPlugin<{
+  setBehind(o: { top: string; bottom: string }): Promise<void>
+  cutout(): Promise<{ rects: Box[]; width: number; height: number }>
+}>('AndroidBars')
 
 /** The bars for the welcome page (`welcome`) or the rest of the app (`app`); nothing outside the Android app. */
 export async function androidBars(page: 'welcome' | 'app'): Promise<void> {
@@ -24,4 +28,13 @@ export async function androidBars(page: 'welcome' | 'app'): Promise<void> {
   // The style first: Capacitor's SystemBars.setStyle puts the theme's window background back (SystemBars.java).
   await SystemBars.setStyle({ style: welcome ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar: SystemBarType.NavigationBar }).catch(() => undefined)
   await AndroidBars.setBehind(welcome ? { top: WELCOME_SKY, bottom: WELCOME_SKY } : { top: SKY_TOP, bottom: PAPER }).catch(() => undefined)
+}
+
+/** The display's cutouts (B8, relay/w1/topics/welcome-flower-arch.md item 3): the system's DisplayCutout bounding rects in
+ *  the web view's CSS px (AndroidBarsPlugin.java cutout()), and the web view's size; none outside the Android app, on
+ *  Android before 9, or when the call fails. The welcome page hangs its lantern's chain from a punch hole in the middle. */
+export async function androidCutouts(): Promise<{ rects: Box[]; width: number; height: number }> {
+  const none = { rects: [], width: 0, height: 0 }
+  if (!isAndroid()) return none
+  return AndroidBars.cutout().catch(() => none)
 }
