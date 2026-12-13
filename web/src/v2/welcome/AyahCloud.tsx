@@ -20,8 +20,6 @@ import {
   cloudShape,
   creamCentre,
   lineParts,
-  scrollPath,
-  tailStarts,
   type CloudShape,
 } from './cloud'
 import { AYAH_FOR_SCREEN_READER } from './design'
@@ -36,8 +34,8 @@ const SHAPE = cloudShape()
 type Layout = { s: number; dx: number; dy: number }
 const START: Layout = { s: 1, dx: 0, dy: 0 }
 
-/** The styles (inline: see above). The cloud: a point at its centre, (659.6, 745.8) of the painting. */
-const S_CLOUD: CSSProperties = { position: 'absolute', left: '49.97%', top: '26.104%', width: 0, height: 0, pointerEvents: 'none' }
+/** The styles (inline: see above). The cloud: a point at its centre, (659.6, 757.8) of the painting (B7: 12 px lower). */
+const S_CLOUD: CSSProperties = { position: 'absolute', left: '49.97%', top: '26.524%', width: 0, height: 0, pointerEvents: 'none' }
 /** A 1rem probe: the phone's text size changing is seen by its size. */
 const S_REM: CSSProperties = { position: 'absolute', width: '1rem', height: 0, visibility: 'hidden' }
 /** The ayah: Amiri 700, 42.6 of the painting (14.2 of 440) times its scale, lines 1.5 apart (63.9), lapis #1B3563,
@@ -125,6 +123,7 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
       {c.circles.map((k, i) => (
         <circle key={i} cx={k.x.toFixed(1)} cy={k.y.toFixed(1)} r={k.r.toFixed(1)} />
       ))}
+      <path d={c.foot} />
     </>
   )
   const band = { x: box.x, y: c.top - 10, width: box.w, height: c.bottom - c.top + 20 }
@@ -191,12 +190,6 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
       <g filter="url(#wlc-hair)" fill="#000">
         {shape}
       </g>
-      {tailStarts(c).map((t) => (
-        <g key={t.s}>
-          <path d={scrollPath(t.x, t.y, t.s)} fill="none" stroke="url(#wlc-gold)" strokeWidth="6.5" strokeLinecap="round" />
-          <path d={scrollPath(t.x, t.y, t.s)} fill="none" stroke="#fff4cf" strokeWidth="1.6" strokeLinecap="round" opacity=".55" />
-        </g>
-      ))}
     </svg>
   )
 }

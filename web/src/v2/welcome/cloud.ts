@@ -6,18 +6,22 @@
 // follow the cloud's width and height, each radius by its own factor, read back from the reference's circles (its
 // random.seed(3)), so the default cloud is the reference to 0.1 px and a larger one (a larger text size) the same cloud
 // grown.
+// B7 (relay/w1/topics/welcome-cloud-fix.md; Talal 13 December 11:32 and 11:43): the scroll tails gone, the top lobes
+// under the crescent and the sun smaller, the cloud 12 painting px lower, and its foot one smooth curve in place of the
+// nine lower lobes («لازم تكون ناعمة من الأسفل»); the gold, the paper, the shadow, the font and the ayah as they were.
 import { RING_AYAH } from './ring-ayah'
 
 /** One cloud unit in painting pixels (862 / 770 across, 293 / 262 down: the spec's size over the reference's). */
 export const CLOUD_UNIT = 1.119
-/** The cloud's centre in the painting (the spec: (659.6, 745.8) of 1320 × 2857), and its size in cloud units. */
-export const CLOUD = { x: 659.6 / 1320, y: 745.8 / 2857, w: 770, h: 262 }
+/** The cloud's centre in the painting ((659.6, 757.8) of 1320 × 2857: the spec's 745.8 and B7's 12 px lower), and its
+ *  size in cloud units. */
+export const CLOUD = { x: 659.6 / 1320, y: 757.8 / 2857, w: 770, h: 262 }
 /** The ayah: Amiri 700, 42.6 painting px (14.2 of 440), lines 63.9 apart (21.3 of 440), lapis #1B3563 (the spec). */
 export const AYAH_SIZE = 42.6 / 3
 export const AYAH_PITCH = 63.9 / 3
-/** «سورة الرعد» under the cloud: its centre 26 cloud units under the lobes (890.7 of 2857 at the default size), Amiri
- *  400, 29 painting px. */
-export const LABEL_GAP = 26
+/** «سورة الرعد» under the cloud: its centre 19 cloud units under the cloud's foot (B7: 26 before), Amiri 400, 29
+ *  painting px. */
+export const LABEL_GAP = 19
 export const LABEL_SIZE = 29 / 3
 /** The least room kept between the text's ink and the cream's edge (cloud units). The cloud itself never grows: it
  *  already fills the free space between the crescent, the sun and the pill above, the arch on each side, and
@@ -29,7 +33,13 @@ export const ROOM_W = 716
 export const RIM = 6.5
 
 const TOP_K = [0.9686, 1.0053, 0.9841, 1.0123, 1.015, 0.9478, 0.9417, 1.04, 0.9712, 0.9681, 1.0595, 0.9969]
-const BOT_K = [1.0531, 0.9958, 1.0219, 0.9438, 1.0219, 1.0583, 1.0045, 1.0392, 1.0271]
+/** B7 item 2: the top lobes under the crescent and the sun made smaller, each radius times 1 − 0.32·exp(−((x − xc)/110)²)
+ *  for xc at the crescent (−239) and the sun (+293), in cloud units. */
+export const CARVE = { k: 0.32, at: [-239, 293], width: 110 } as const
+/** B7 item 9: the cloud's foot, one smooth curve under it in place of the nine lower lobes (cloud units). */
+export const FOOT = 'M-387.5,5 C-387.5,72 -250,104 0,104 C250,104 387.5,72 387.5,5 Z'
+export const FOOT_BOTTOM = 104
+const FOOT_X = 387.5
 
 export type Circle = { x: number; y: number; r: number }
 export type CloudShape = {
@@ -37,6 +47,8 @@ export type CloudShape = {
   h: number
   rect: { x: number; y: number; w: number; h: number }
   circles: Circle[]
+  /** The smooth foot (an SVG path), drawn with the circles and the rect. */
+  foot: string
   /** The lobes' box: the cream's extent (the gold rim outside it). */
   top: number
   bottom: number
@@ -44,18 +56,19 @@ export type CloudShape = {
   right: number
 }
 
-/** premium.py's lobes(cx=0, cy=0, w, h): twelve over the top, nine under, one at each side, and the rect between. */
-export function cloudShape(w: number = CLOUD.w, h: number = CLOUD.h): CloudShape {
+/** premium.py's lobes(cx=0, cy=0, w, h): twelve over the top (those under the crescent and the sun smaller, B7), one
+ *  at each side, the rect between, and the smooth foot under them (B7, in place of premium.py's nine lower lobes). The
+ *  cloud never grows, so it is the one size. */
+export function cloudShape(): CloudShape {
+  const { w, h } = CLOUD
   const circles: Circle[] = []
   TOP_K.forEach((k, i) => {
     const t = (i + 0.5) / TOP_K.length
     const a = Math.PI * (1 + t)
-    circles.push({ x: (w / 2 - h * 0.18) * Math.cos(a), y: (h / 2 - h * 0.3) * Math.sin(a), r: h * 0.3 * (0.9 + 0.35 * Math.sin(Math.PI * t)) * k })
-  })
-  BOT_K.forEach((k, i) => {
-    const t = (i + 0.5) / BOT_K.length
-    const a = Math.PI * t
-    circles.push({ x: (w / 2 - h * 0.22) * Math.cos(a), y: (h / 2 - h * 0.33) * Math.sin(a), r: h * 0.22 * k })
+    const x = (w / 2 - h * 0.18) * Math.cos(a)
+    let r = h * 0.3 * (0.9 + 0.35 * Math.sin(Math.PI * t)) * k
+    for (const xc of CARVE.at) r *= 1 - CARVE.k * Math.exp(-(((x - xc) / CARVE.width) ** 2))
+    circles.push({ x, y: (h / 2 - h * 0.3) * Math.sin(a), r })
   })
   for (const s of [-1, 1]) circles.push({ x: s * (w / 2 - h * 0.25), y: h * 0.02, r: h * 0.26 })
   const rect = { x: -w / 2 + h * 0.25, y: -h * 0.25, w: w - h * 0.5, h: h * 0.5 }
@@ -64,30 +77,36 @@ export function cloudShape(w: number = CLOUD.w, h: number = CLOUD.h): CloudShape
     h,
     rect,
     circles,
+    foot: FOOT,
     top: Math.min(rect.y, ...circles.map((c) => c.y - c.r)),
-    bottom: Math.max(rect.y + rect.h, ...circles.map((c) => c.y + c.r)),
-    left: Math.min(rect.x, ...circles.map((c) => c.x - c.r)),
-    right: Math.max(rect.x + rect.w, ...circles.map((c) => c.x + c.r)),
+    bottom: Math.max(rect.y + rect.h, FOOT_BOTTOM, ...circles.map((c) => c.y + c.r)),
+    left: Math.min(rect.x, -FOOT_X, ...circles.map((c) => c.x - c.r)),
+    right: Math.max(rect.x + rect.w, FOOT_X, ...circles.map((c) => c.x + c.r)),
   }
 }
 
+/** The foot's lower edge at x (cloud units; null outside it): its two cubic halves solved for x. For the tests. */
+export function footY(x: number): number | null {
+  if (Math.abs(x) > FOOT_X) return null
+  const s = Math.sign(x) || 1
+  // the half from (s·387.5, 5) by (s·387.5, 72) and (s·250, 104) to (0, 104)
+  const P = [s * FOOT_X, s * FOOT_X, s * 250, 0]
+  const Q = [5, 72, 104, 104]
+  const at = (v: number[], t: number) => (1 - t) ** 3 * v[0] + 3 * (1 - t) ** 2 * t * v[1] + 3 * (1 - t) * t ** 2 * v[2] + t ** 3 * v[3]
+  let lo = 0
+  let hi = 1
+  for (let i = 0; i < 60; i++) {
+    const m = (lo + hi) / 2
+    if (Math.abs(at(P, m)) > Math.abs(x)) lo = m
+    else hi = m
+  }
+  return at(Q, (lo + hi) / 2)
+}
 /** The cream's centre (the lobes' box), where the text's ink is centred (Talal's rule: by the ink, measured). */
 export const creamCentre = (c: CloudShape) => ({ x: (c.left + c.right) / 2, y: (c.top + c.bottom) / 2 })
 
-/** premium.py's scroll(): a Persian cloud-scroll tail, a spiral that tapers, s = -1 on the left, 1 on the right. */
-export function scrollPath(x: number, y: number, s: number): string {
-  const f = (n: number) => String(Math.round(n * 100) / 100)
-  return (
-    `M${f(x)},${f(y)} c${f(s * 22)},4 ${f(s * 44)},-6 ${f(s * 48)},-24 c${f(s * 4)},-18 ${f(-s * 12)},-32 ${f(-s * 30)},-26 ` +
-    `c${f(-s * 14)},5 ${f(-s * 14)},22 ${f(-s * 2)},26 c${f(s * 9)},3 ${f(s * 15)},-5 ${f(s * 12)},-11`
-  )
-}
-/** Where the two tails start: 2 units outside the cloud's width, a tenth of its height under its centre. */
-export const tailStarts = (c: CloudShape) => [
-  { x: -c.w / 2 - 2, y: c.h * 0.1, s: -1 },
-  { x: c.w / 2 + 2, y: c.h * 0.1, s: 1 },
-]
-/** The cloud's whole drawing, tails, rim and shadow, in cloud units round its centre (the SVG's viewBox). */
+/** The cloud's whole drawing, rim and shadow, in cloud units round its centre (the SVG's viewBox: the box it had with
+ *  premium.py's scroll tails, which B7 took away; kept, so the drawing's units and place stay as they were). */
 export function cloudBox(c: CloudShape) {
   const left = -c.w / 2 - 2 - 60
   const top = c.top - 30
@@ -125,11 +144,12 @@ export function ayahScale(ts: number, inkW: number, inkH: number, base: CloudSha
   return Math.max(1, Math.min(ts, ROOM_W / inkW, roomH / inkH))
 }
 
-/** Its parts for the tests: the cloud's shape at the default size, in painting px round the painting's origin. */
+/** Its parts for the tests: the cloud's shape at the default size, its gold rim included, in painting px round the
+ *  painting's origin; `label` the centre of «سورة الرعد». */
 export const cloudInPainting = (c: CloudShape = cloudShape()) => ({
   top: CLOUD.y * 2857 + (c.top - RIM) * CLOUD_UNIT,
   bottom: CLOUD.y * 2857 + (c.bottom + RIM) * CLOUD_UNIT,
-  left: CLOUD.x * 1320 + (-c.w / 2 - 2 - 50) * CLOUD_UNIT,
-  right: CLOUD.x * 1320 + (c.w / 2 + 2 + 50) * CLOUD_UNIT,
+  left: CLOUD.x * 1320 + (c.left - RIM) * CLOUD_UNIT,
+  right: CLOUD.x * 1320 + (c.right + RIM) * CLOUD_UNIT,
   label: CLOUD.y * 2857 + (c.bottom + LABEL_GAP) * CLOUD_UNIT,
 })
