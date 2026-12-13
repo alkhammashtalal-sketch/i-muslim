@@ -1,7 +1,7 @@
 // The settings' and the goals' framed controls centred by their ink (CLAUDE.md §8 «التوسيط البصري», Talal 3 Dec 09:43;
 // QA gate before 1.3.4 (40), relay/w1/0072-review-queue/r134/qa.md §4): the choices of `.segmented`, the marks of
 // «فحص الأذان», the text buttons, the sound rows, a goal's tick and «أضف تذكيرًا» (add286), «أضف هدفًا», the reminder's time fields. The
-// measure is ink-centre.ts's (the words' own ascent and descent from the canvas, an icon's drawn shapes); what moves is
+// measure is ink-centre.ts's (the words' own letters as the engine draws them, line by line, an icon's drawn shapes); what moves is
 // written on the element itself, so no style sheet is needed and none is added before the first screen:
 //   - the frame's own words (and the boxes beside them): its padding, from the padding its style sheet gives (read with
 //     the move taken off), the sum kept, so the frame keeps its size wherever its content has room (a button's
@@ -15,7 +15,7 @@
 //   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
-import { canvas, inkBox, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+import { canvas, fontOf, inkBox, lettersOf, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
 
 /** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
 export const NUDGE_FRAMES: Record<string, InkAxes> = {
@@ -58,7 +58,8 @@ function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null
   if (!text) return null
   const cs = getComputedStyle(el)
   const r = el.getBoundingClientRect()
-  g.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+  const font = fontOf(cs)
+  g.font = font
   g.direction = 'ltr'
   g.textAlign = 'left'
   g.textBaseline = 'alphabetic'
@@ -69,7 +70,9 @@ function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null
   const top = r.top + parseFloat(cs.borderTopWidth) + parseFloat(cs.paddingTop)
   const bottom = r.bottom - parseFloat(cs.borderBottomWidth) - parseFloat(cs.paddingBottom)
   const base = (top + bottom) / 2 - (fa + fd) / 2 + fa
-  return { top: base - m.actualBoundingBoxAscent, bottom: base + m.actualBoundingBoxDescent, left: r.left, right: r.right }
+  // the letters as drawn where the canvas's measure leaves marks out (WebKit; ink-centre.ts lettersOf)
+  const k = lettersOf(text, font, 'ltr', m, parseFloat(cs.fontSize))
+  return { top: base - k.ascent, bottom: base + k.descent, left: r.left, right: r.right }
 }
 
 /** The underline of a frame's own words (a text button's), drawn in their colour so part of their ink: under each line,
@@ -101,7 +104,7 @@ function underlineBottom(frame: HTMLElement, g: CanvasRenderingContext2D): numbe
 }
 
 type Pads = [top: number, right: number, bottom: number, left: number]
-type Plan = { frame: HTMLElement; pad?: Pads; shifts: [HTMLElement | SVGElement, number][] }
+type Plan = { frame: HTMLElement; pad?: Pads; shifts: [HTMLElement | SVGElement, number][]; again?: boolean }
 
 /** The padding that moves a frame's content down by `y` and right by `x` (px) from its style sheet's padding `base`: one
  *  side gains what the other gives; where a side has less than that, both take the rest, so the content's middle still
@@ -112,10 +115,9 @@ export function padMove([bt, br, bb, bl]: Pads, y: number, x: number): Pads {
   return [bt + y + sy, br - x + sx, bb - y + sy, bl + x + sx]
 }
 
-/** What one frame needs, measured with nothing of this module on it. */
-function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, round: (v: number) => number): Plan | null {
-  const f = frame.getBoundingClientRect()
-  if (f.width < 1 || f.height < 1) return null
+/** A frame's ink: its words (with the boxes beside them, an input's value, a text button's underline), and its icons
+ *  each on its own; `lone`, the one child box a translate moves. */
+function partsOf(frame: HTMLElement, g: CanvasRenderingContext2D) {
   let words: Box | null = null
   let lone: HTMLElement | null = null
   const icons: [SVGSVGElement, Box][] = []
@@ -142,6 +144,14 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
     const u = underlineBottom(frame, g)
     if (u !== null && u > words.bottom) words = { ...words, bottom: u }
   }
+  return { words, lone, icons }
+}
+
+/** What one frame needs, measured with nothing of this module on it. */
+function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, round: (v: number) => number): Plan | null {
+  const f = frame.getBoundingClientRect()
+  if (f.width < 1 || f.height < 1) return null
+  const { words, lone, icons } = partsOf(frame, g)
   if (!words && !icons.length) return null
   const fc = (f.top + f.bottom) / 2
   const y = words ? round(fc - mid(words)) : 0
@@ -160,11 +170,24 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
   }
   if (!padY && !x) return { frame, shifts }
   const cs = getComputedStyle(frame)
-  return { frame, pad: padMove(PADS.map((p) => parseFloat(cs.getPropertyValue(p)) || 0) as Pads, padY, x), shifts }
+  const base = PADS.map((p) => parseFloat(cs.getPropertyValue(p)) || 0) as Pads
+  // a frame that must grow across to move its content (a side with less padding than the move): where its width is held
+  // (a label wrapped to its line's width, a flex item), it cannot grow, its content box narrows instead and the words
+  // move by another amount; measured again once written (nudgeAll)
+  const again = axes === 'both' && Math.abs(x) > Math.min(base[1], base[3])
+  return { frame, pad: padMove(base, padY, x), shifts, again }
+}
+
+const write = (p: Plan) => {
+  if (p.pad) {
+    PADS.forEach((name, i) => p.frame.style.setProperty(name, `${p.pad![i]}px`))
+    moved.add(p.frame)
+  }
 }
 
 /** Centres every frame matched in the root by its ink, all at once: what this wrote is taken off, all are measured, and
- *  each is written again (one layout to read, one to draw). */
+ *  each is written again (one layout to read, one to draw). A frame whose move asked it to grow across is measured again
+ *  after (at most twice, these frames only), and moved by what is left. */
 export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
   const g = canvas()
   if (!g) return
@@ -183,14 +206,33 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   const plans = list.map(([el, axes]) => planOf(el, axes, g, round))
   for (const p of plans) {
     if (!p) continue
-    if (p.pad) {
-      PADS.forEach((name, i) => p.frame.style.setProperty(name, `${p.pad![i]}px`))
-      moved.add(p.frame)
-    }
+    write(p)
     for (const [n, t] of p.shifts) {
       n.style.setProperty('translate', `0 ${t}px`)
       moved.add(n)
     }
+  }
+  let again = plans.filter((p): p is Plan => !!p?.again)
+  for (let k = 0; k < 2 && again.length; k++) {
+    const next: Plan[] = []
+    for (const p of again) {
+      const f = p.frame.getBoundingClientRect()
+      const { words, icons } = partsOf(p.frame, g)
+      let all = words
+      for (const [, b] of icons) all = union(all, b)
+      if (!all) continue
+      const left = round((f.left + f.right) / 2 - midX(all))
+      if (!left) continue
+      // what is left given to one side and taken from the other, the sum kept (the content box as wide as it is now, so
+      // its lines wrap as they do and move by the amount whichever end they start at), no more than the side has
+      const [t, r, b, l] = p.pad!
+      const d = Math.max(-l, Math.min(r, left))
+      if (!d) continue
+      p.pad = [t, r - d, b, l + d]
+      next.push(p)
+    }
+    next.forEach(write)
+    again = next
   }
 }
 
