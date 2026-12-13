@@ -113,6 +113,8 @@ function useNightCover(navRef: RefObject<HTMLElement | null>, on: boolean): bool
     const nav = navRef.current
     nav?.addEventListener('focusin', soon)
     nav?.addEventListener('focusout', soon)
+    // the bar's place is read where it rests, not mid-slide: looked at again when its move ends
+    nav?.addEventListener('transitionend', soon)
     // the page's content arrives after the first paint (the sky, the cards): look again for a few seconds
     const t = [300, 1000, 2500].map((ms) => setTimeout(soon, ms))
     soon()
@@ -124,6 +126,7 @@ function useNightCover(navRef: RefObject<HTMLElement | null>, on: boolean): bool
       mo.disconnect()
       nav?.removeEventListener('focusin', soon)
       nav?.removeEventListener('focusout', soon)
+      nav?.removeEventListener('transitionend', soon)
       t.forEach(clearTimeout)
       if (raf) cancelAnimationFrame(raf)
     }
