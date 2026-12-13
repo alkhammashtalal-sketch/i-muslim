@@ -135,8 +135,8 @@ describe('the widget «مسار الشمس» (§4)', () => {
     expect(src).toContain('Text(timerInterval: min(now, d.next.at)...d.next.at, countsDown: true)')
     expect(src).toContain('content.muslimURL("imuslim://today")')
   })
-  it('the strip in order B whatever the language, the layout in its reading direction', () => {
-    expect(src).toMatch(/\.environment\(\\\.layoutDirection, \.leftToRight\)\s+\/\/ order B/)
+  it('the strip in the app\'s language\'s direction (order B retired by widget-manuscript.md (و), widget-rtl-140), the layout in its reading direction', () => {
+    expect(src).toContain('.environment(\\.layoutDirection, d.direction)       // the app\'s language: Fajr at the reading\'s start')
     expect(src).toContain('.environment(\\.layoutDirection, rtl ? .rightToLeft : .leftToRight)')
   })
   it('the strip’s times without «ص/م», AM/PM or «صبح/سہ پہر», as the board and the hero (clockOf); the small one keeps it', () => {

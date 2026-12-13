@@ -3572,6 +3572,13 @@
   "haptics": "Pag-vibrate sa adhkār",
   "hapticsHint": "Mahinang pag-vibrate sa bawat bilang, kapag nabuo ang bilang, at sa pagtatapos ng adhkār."
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "May bagong bersyon",
+  "version": "Bersyon {v}",
+  "update": "I-update ngayon",
+  "later": "Mamaya",
+  "must": "May mahalagang ayos ito, kaya kailangang mag-update para patuloy na magamit ang app."
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Ang pahayag ngayong araw",
   "byTopic": "Ayon sa paksa",

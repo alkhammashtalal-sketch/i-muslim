@@ -86,6 +86,10 @@ const ReferralCard = lazy(whenOnline(() => import('./components/Cards').then((m)
 const GradeCard = lazy(whenOnline(() => import('./v2/answer/HadithBox').then((m) => ({ default: m.GradeCard }))))
 const OfflineCard = lazy(whenOnline(() => import('./offline-search/OfflineCard').then((m) => ({ default: m.OfflineCard }))))
 const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ default: m.NativeDevice })))
+// «يتوفر إصدار جديد» (relay/w1/topics/update-prompt.md §(ب)): the apps only; it asks the server once the home page is at rest.
+const UpdatePrompt = lazy(() => import('./v2/update/UpdatePrompt'))
+// Its approval shots, in TEST builds only (VITE_UPDATE_SHOT=1; update-shot.tsx): the store's and the web's builds drop it.
+const UpdateShot = import.meta.env.VITE_UPDATE_SHOT ? lazy(() => import('./v2/update/update-shot')) : null
 // The judges' page (command 17) stays on the web build only: the store app (vite --mode native) does not carry it or
 // its data (reply 0042: no challenge leftovers in the app; its report links point to the repository).
 // The top of «يومك» for every look but «الأصلي»: «السماء» (the default since add-on 0072-add220 §4), «السماء
@@ -950,6 +954,21 @@ export default function App() {
       {isNative() && (
         <Suspense fallback={null}>
           <NativeDevice lang={lang} content={content} go={goNative} welcomeUp={welcomeUp} />
+        </Suspense>
+      )}
+      {isNative() && (
+        <Suspense fallback={null}>
+          {/* at rest: the home page past the welcome, no question asked, no sheet, no reading open (§(ب)5) */}
+          <UpdatePrompt
+            lang={lang}
+            online={online}
+            atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}
+          />
+        </Suspense>
+      )}
+      {UpdateShot && (
+        <Suspense fallback={null}>
+          <UpdateShot />
         </Suspense>
       )}
     </I18nContext.Provider>

@@ -3536,6 +3536,13 @@
   "haptics": "Girgizar zikirai",
   "hapticsHint": "Girgiza mai sauƙi a kowace ƙirga, idan adadin ya cika, da kuma a ƙarshen zikirai."
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Akwai sabuwar siga",
+  "version": "Siga {v}",
+  "update": "Sabunta yanzu",
+  "later": "Daga baya",
+  "must": "Tana ɗauke da gyara mai muhimmanci, don haka ana buƙatar sabuntawa domin ci gaba da amfani da manhajar."
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Maganar yau",
   "byTopic": "Bisa ga jigo",

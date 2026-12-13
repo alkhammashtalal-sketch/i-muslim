@@ -7,10 +7,11 @@ export const BACKUP_FORMAT = 'muslim-backup'
 export const BACKUP_VERSION = 1
 /** Not carried: what belongs to this device alone. The downloaded recitations' list and queue (the files themselves
  *  stay on the device and are not in the file) with their Content Sync copy's list (add-on 0072-add71), the ids of questions still in review (kept a week on the server), and
- *  when this device last asked for a rating (native/review.ts: the system counts per device), and this install's kind
+ *  when this device last asked for a rating (native/review.ts: the system counts per device), this install's kind
  *  (native/first-run-defaults.ts: whether this device was new at 1.4.0; the touched keys do travel, they are choices)
- *  with its journey's record (native/permission-journey.ts: this phone's permissions). */
-export const NOT_IN_BACKUP = new Set(['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'ask.pending', 'muslim.review.v1', 'muslim.firstRun.v1', 'muslim.journey.v1'])
+ *  with its journey's record (native/permission-journey.ts: this phone's permissions), and the update screen's state
+ *  on this device (native/update-rules.ts). */
+export const NOT_IN_BACKUP = new Set(['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'ask.pending', 'muslim.review.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.update.v1'])
 export const inBackup = (k: string) => isUserKey(k) && !NOT_IN_BACKUP.has(k)
 
 const MAX_FILE = 2 * 1024 * 1024

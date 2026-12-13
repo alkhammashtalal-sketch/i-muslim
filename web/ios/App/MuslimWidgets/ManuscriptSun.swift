@@ -15,7 +15,16 @@ import SwiftUI
 //   writes): by day the gilded shamsa on the path, the past solid and the rest dotted; by night the lapis, the stars
 //   and the crescent, and the whole path dotted, being tomorrow's.
 // - The path (§ب): y = horizon − amp·s·(0.75 + 0.25·tanh(6s)), s = sin(π(t − sunrise)/(Maghrib − sunrise)), x linear
-//   in time from Fajr on the left to Isha on the right, in every language.
+//   in time from Fajr to Isha by the app's language (Talal 13 Dec 21:40, widget-manuscript.md (و); it was Fajr on the
+//   left in every language): Fajr on the right and Isha on the left in a language written from the right, mirrored by
+//   hand (SunDir.x: a Path does not take the layout's direction); the five cells likewise, Fajr in the first on the
+//   reading's start side (SunDir.slot); the decorative crescent at the end side, away from the heading.
+// - Raised to «premium» on the approved A (Talal 13 Dec 22:12, widget-manuscript.md (ز); the reference is
+//   relay/w1/0072-review-queue/widget140/rtl2/): the crescent and the sun painted in gold leaf (ms-moon, ms-sun, cut
+//   from the header's banner) in wider halos; a second layer of fine stars and a faint slanted haze by night, none under
+//   the heading; the next prayer's ring glowing round a dot; the name by night in a cream-to-gold gradient, by day cream,
+//   each with a soft shadow; the golden cell's inner light line and outer glow; the paper's line with gold dots beside
+//   its diamond; by day a warmth at the horizon and the day's past path softly glowing.
 // - The countdown is the system's live timer (SunCountdown, Text(timerInterval:)); the path moves with the timeline's
 //   entries (SunPathProvider, unchanged).
 // - The tinted and clear modes of iOS 26 (and StandBy): no picture (the ground is the container background, which the
@@ -30,6 +39,7 @@ enum MSLook: String { case lapis, gilded, shamsa }
 
 enum MSSize {
     case small, medium, large
+    var name: String { self == .small ? "small" : self == .medium ? "medium" : "large" }
     var board: CGSize {
         switch self {
         case .small: return CGSize(width: 340, height: 340)
@@ -64,7 +74,7 @@ struct MSPal {
         MSPal(label: night ? hx(0xe2d3a8) : hx(0xf3ead2), name: night ? hx(0xf8f1dc) : hx(0xfffaf0), cellText: MSC.navy, nextText: MSC.navy,
               line: MSC.gold, ico: MSC.gold, nextIco: MSC.navy, cdLabel: MSC.navy, cdTime: MSC.navy, foot: MSC.navy, qring: MSC.gold,
               qneedle: MSC.navy, rule: MSC.gold, frame: MSC.frame, solid: hx(0xfff3cf),
-              dash: night ? Color(.sRGB, red: 241 / 255, green: 211 / 255, blue: 145 / 255, opacity: 0.7)
+              dash: night ? Color(.sRGB, red: 241 / 255, green: 211 / 255, blue: 145 / 255, opacity: 0.78)
                   : Color(.sRGB, red: 1, green: 248 / 255, blue: 230 / 255, opacity: 0.85),
               dot: night ? MSC.starInk : hx(0xfff8e6), ring: MSC.moon)
     }
@@ -163,7 +173,7 @@ struct MSModel {
             // the degree sign beside Arabic-Indic digits reads as a five (٥): the Arabic says «درجة» (sizes/README §1)
             qibla = (name, deg, d.data.lang == "ar" ? "\(n) درجة" : "\(n)°")
         }
-        return MSModel(d: d, date: date, night: night, path: path, nxt: SunPath.kinds.firstIndex(of: d.nextKey) ?? 0, rtl: d.data.rtl,
+        return MSModel(d: d, date: date, night: night, path: path, nxt: SunPath.kinds.firstIndex(of: d.nextKey) ?? 0, rtl: SunDir.rtl(d.data.lang),
                        lang: d.data.lang, digits: d.digits, names: d.five.map(\.name), clocks: d.five.map { SunDay.clock($0.text) },
                        hijri: d.day.hijri.withWeekday ?? "\(d.day.weekday) \(d.day.hijri.text)", qibla: qibla)
     }
@@ -172,14 +182,20 @@ struct MSModel {
 // MARK: - The path (§ب)
 
 enum MSPath {
-    struct G { var x0, x1, hz, amp: CGFloat }
+    /// The path's ends, horizon and height; `rtl`: Fajr at x1 and Isha at x0.
+    struct G { var x0, x1, hz, amp: CGFloat; var rtl = false }
+
+    /// A look's path from its geometry (SunDir.geom), in the reading's direction.
+    static func g(_ look: MSLook, _ size: MSSize, rtl: Bool) -> G {
+        let q = SunDir.geom(look.rawValue, size.name, rtl: rtl)
+        return G(x0: CGFloat(q.x0), x1: CGFloat(q.x1), hz: CGFloat(q.hz), amp: CGFloat(q.amp), rtl: rtl)
+    }
 
     static func pt(_ t: Double, _ T: SunPath.Times, _ g: G) -> CGPoint {
-        let span = T.isha - T.fajr, light = T.maghrib - T.sunrise
-        let x = g.x0 + CGFloat(span > 0 ? (t - T.fajr) / span : 0) * (g.x1 - g.x0)
-        let s = light > 0 ? sin(Double.pi * (t - T.sunrise) / light) : 0
-        let y = Double(g.hz) - Double(g.amp) * s * (0.75 + 0.25 * tanh(6 * s))
-        return CGPoint(x: x, y: CGFloat(y))
+        let span = T.isha - T.fajr
+        let x = SunDir.x(span > 0 ? (t - T.fajr) / span : 0, Double(g.x0), Double(g.x1), rtl: g.rtl)
+        let y = SunDir.arcY(t, sunrise: T.sunrise, maghrib: T.maghrib, hz: Double(g.hz), amp: Double(g.amp))
+        return CGPoint(x: CGFloat(x), y: CGFloat(y))
     }
 
     static func line(_ t0: Double, _ t1: Double, _ T: SunPath.Times, _ g: G) -> Path {
@@ -203,6 +219,8 @@ enum MSRole { case accent, primary }
 struct MSPaint {
     var ctx: GraphicsContext
     var pass: MSPass
+    /// The catalog's pictures (a renderer's own where it gives them): the gold-leaf crescent and sun.
+    var pics = MWImages()
 
     var full: Bool { pass == .full }
 
@@ -236,13 +254,13 @@ struct MSPaint {
         c.translateBy(x: x, y: y)
         c.rotate(by: rotate)
         c.scaleBy(x: scale, y: scale)
-        return MSPaint(ctx: c, pass: pass)
+        return MSPaint(ctx: c, pass: pass, pics: pics)
     }
 
     func clipped(_ p: Path) -> MSPaint {
         var c = ctx
         c.clip(to: p)
-        return MSPaint(ctx: c, pass: pass)
+        return MSPaint(ctx: c, pass: pass, pics: pics)
     }
 
     /// An SVG radial gradient drawn as an ellipse (radii rx, ry) at `center`, clipped to `clip`.
@@ -362,9 +380,11 @@ enum MSArt {
 
     /// stars(): each (x, y, r, opacity) of the board; the bigger ones with their glow. Mirrored in a left-to-right
     /// language, where the heading stands on the left.
-    static func stars(_ p: MSPaint, _ list: [MSStars.Star], mirror: CGFloat?, color: Color, glow withGlow: Bool) {
+    static func stars(_ p: MSPaint, _ list: [MSStars.Star], mirror: CGFloat?, color: Color, glow withGlow: Bool, keep: SunDir.Rect? = nil) {
         for s in list {
             let x = mirror.map { $0 - s.0 } ?? s.0
+            // (ز) 3: no star under «الصلاة القادمة»
+            if let k = keep, k.holds(Double(x), Double(s.1), pad: Double(s.2) + 2) { continue }
             p.fill(MSShape.spark(x, s.1, s.2), color, .accent, op: s.3)
             if s.2 > 5 && withGlow { glow(p, x, s.1, s.2 * 2, mglow, op: 0.5) }
         }
@@ -398,6 +418,88 @@ enum MSArt {
         p.stroke(MSShape.circle(x, y, 7 * k), hx(0xb8862f), 0.8, op: 0.7)
     }
 
+    // MARK: (ز) premium (gen_rtl.py)
+
+    static let moonGlow = [Gradient.Stop(color: hx(0xfff0c4, 0.55), location: 0), Gradient.Stop(color: hx(0xf4e3b5, 0.18), location: 0.45),
+                           Gradient.Stop(color: hx(0xf4e3b5, 0), location: 1)]
+    static let sunGlow = [Gradient.Stop(color: hx(0xfff2c0, 0.95), location: 0), Gradient.Stop(color: hx(0xffe29a, 0.45), location: 0.35),
+                          Gradient.Stop(color: hx(0xffe29a, 0), location: 1)]
+    static let ringGlow = [Gradient.Stop(color: hx(0xf1d391, 0), location: 0.55), Gradient.Stop(color: hx(0xf1d391, 0.45), location: 0.75),
+                           Gradient.Stop(color: hx(0xf1d391, 0), location: 1)]
+
+    /// The decorative crescent in gold leaf (ms-moon) in its wide halo (mglow2), its disc of radius r as the board's; in
+    /// the tinted and clear modes the board's crescent shape.
+    static func moonPic(_ p: MSPaint, _ x: CGFloat, _ y: CGFloat, _ r: CGFloat) {
+        guard p.full else { p.fill(MSShape.crescent(x, y, r), .white); return }
+        glow(p, x, y, r * 2.95, moonGlow)
+        let w = r * 1.79, h = r * 2.21
+        p.ctx.draw(p.pics.image("ms-moon"), in: CGRect(x: x + 0.05 * r - w / 2, y: y - 0.05 * r - h / 2, width: w, height: h))
+    }
+
+    /// The sun in gold leaf (ms-sun, 42 px at the board's scale 1) in its wide halo (sglow2); the shamsa's shape in the
+    /// tinted and clear modes.
+    static func sunPic(_ p: MSPaint, _ x: CGFloat, _ y: CGFloat, _ k: CGFloat) {
+        guard p.full else { shamsa(p, x, y, k, tint: true); return }
+        glow(p, x, y, 46 * k, sunGlow)
+        let d = 42 * k
+        p.ctx.draw(p.pics.image("ms-sun"), in: CGRect(x: x - d / 2, y: y - d / 2, width: d, height: d))
+    }
+
+    /// The night's sky behind the board's stars (ز 3): the slanted haze (mirrored with the heading) and the fine dots,
+    /// none under the heading, round the crescent or along the horizon.
+    static func nightSky(_ p: MSPaint, _ geo: SunDir.Geom, rtl: Bool, moon: (CGFloat, CGFloat, CGFloat), floor: CGFloat, n: Int,
+                         sparks: Int = 0, haze withHaze: Bool = true, avoid: [SunDir.Rect] = []) {
+        let W = CGFloat(geo.W), hz = CGFloat(geo.hz), sc = W / 728
+        if withHaze {
+            let (cx, cy, rx, ry): (CGFloat, CGFloat, CGFloat, CGFloat) = geo.H < 400 && geo.W < 400 ? (140, 62, 154, 40)
+                : geo.H > 400 ? (300, 150, 330, 130) : (300, 80, 330, 70)
+            // gen_rtl.py draws the haze at the left, turned −12°, in either direction: mirrored it washed the stars by the
+            // crescent in English (the review of 14 Dec)
+            haze(p, cx: cx, cy: cy, rx: rx, ry: ry, turn: -12)
+        }
+        let (mx, my, mr) = moon
+        let moonBox = SunDir.Rect(x0: Double(mx - 3 * mr), y0: Double(my - 2.4 * mr), x1: Double(mx + 3 * mr), y1: Double(my + 2.4 * mr))
+        let horizon = SunDir.Rect(x0: 0, y0: Double(hz - 28 * sc), x1: Double(W), y1: Double(max(floor, hz)))
+        // the heading's column up to the frame (gen_rtl.py avoids it from the box's top): nothing above the label either
+        var column = geo.keep(rtl: rtl, span: 0.52)
+        column.y0 = 0
+        let keep: [SunDir.Rect] = geo.top > 0 ? [column] : []
+        let box = SunDir.Rect(x0: Double(24 * sc), y0: Double(18 * sc), x1: Double(W - 24 * sc), y1: Double(hz - 12 * sc))
+        dots(p, SunDir.dots(seed: UInt32(geo.W + geo.H) &* 2_654_435_761 | 1, n: n, box: box, avoid: keep + [moonBox, horizon] + avoid))
+        // (ز) 3, the first layer: the four-pointed stars placed as gen_rtl.py places them (22 on the medium, in cream at
+        // .55–.9, the largest with their glow), clear of the heading, the crescent and the horizon; the board's fixed lists
+        // read greyer and sparser than the reference (the review of 14 Dec)
+        guard sparks > 0 else { return }
+        let starBox = SunDir.Rect(x0: Double(24 * sc), y0: Double(18 * sc), x1: Double(W - 24 * sc), y1: Double(hz - 8 * sc))
+        let list = SunDir.dots(seed: UInt32(geo.W * 3 + geo.H) &* 2_246_822_519 | 1, n: sparks, box: starBox, avoid: keep + [moonBox, horizon] + avoid,
+                               radii: [3, 3.5, 4, 5, 6.5], ops: [0.55, 0.7, 0.9])
+        stars(p, list.map { (CGFloat($0.x), CGFloat($0.y), CGFloat($0.r), $0.op) }, mirror: nil, color: MSC.starInk, glow: true)
+    }
+
+    /// The night's second layer: fine dots (SunDir.dots), none under the heading.
+    static func dots(_ p: MSPaint, _ list: [SunDir.Dot]) {
+        for d in list { p.fill(MSShape.circle(CGFloat(d.x), CGFloat(d.y), CGFloat(d.r)), hx(0xfff3d0), .accent, op: d.op) }
+    }
+
+    /// The faint slanted haze of the night sky (gen_rtl.py «haze»): a pale blue ellipse turned 12°, mirrored with the
+    /// heading.
+    static func haze(_ p: MSPaint, cx: CGFloat, cy: CGFloat, rx: CGFloat, ry: CGFloat, turn: Double) {
+        guard p.full else { return }
+        var c = p.ctx
+        c.translateBy(x: cx, y: cy)
+        c.rotate(by: .degrees(turn))
+        c.scaleBy(x: rx / ry, y: 1)
+        c.fill(MSShape.circle(0, 0, ry), with: .radialGradient(Gradient(stops: [Gradient.Stop(color: hx(0x9fb4ff, 0.22), location: 0),
+                                                                                 Gradient.Stop(color: hx(0x9fb4ff, 0), location: 1)]),
+                                                                center: .zero, startRadius: 0, endRadius: ry))
+    }
+
+    /// By day a warmth at the horizon (gen_rtl.py «horizon»): from clear at `y0` to the warm light at `y1`.
+    static func warmth(_ p: MSPaint, W: CGFloat, y0: CGFloat, y1: CGFloat) {
+        p.shade(Path(CGRect(x: 0, y: y0, width: W, height: y1 - y0)),
+                .linearGradient(Gradient(colors: [hx(0xffd9a0, 0), hx(0xffd9a0, 0.38)]), startPoint: CGPoint(x: 0, y: y0), endPoint: CGPoint(x: 0, y: y1)))
+    }
+
     static func rosette(_ p: MSPaint, _ x: CGFloat, _ y: CGFloat, _ color: Color) {
         var petals = Path()
         for i in 0..<8 {
@@ -417,7 +519,14 @@ enum MSArt {
             return
         }
         let now = min(max(m.date.ms, T.fajr), T.isha)
-        p.stroke(MSPath.line(T.fajr, now, T, g), solid, 3, round: true)
+        let past = MSPath.line(T.fajr, now, T, g)
+        if p.full {
+            // (ز) 8: the day's past softly glowing (gen_rtl.py filter «soft»: a blur under the line itself)
+            var c = p.ctx
+            c.addFilter(.blur(radius: 1.2))
+            c.stroke(past, with: .color(solid), style: StrokeStyle(lineWidth: 4, lineCap: .round, lineJoin: .round))
+        }
+        p.stroke(past, solid, 3, round: true)
         p.stroke(MSPath.line(now, T.isha, T, g), dash, 2.2, dash: [2, 7], round: true)
     }
 
@@ -428,7 +537,11 @@ enum MSArt {
         for (i, t) in MSPath.five(m.path).enumerated() {
             let q = MSPath.pt(t, m.path, g)
             if i == m.nxt {
+                // (ز) 4: the ring with its glow, a dark disc in it and a dot at its middle
+                glow(p, q.x, q.y, 20 * k, ringGlow)
+                if p.full { p.ctx.fill(MSShape.circle(q.x, q.y, 9 * k), with: .color(Color(.sRGB, red: 20 / 255, green: 40 / 255, blue: 90 / 255, opacity: 0.35))) }
                 p.stroke(MSShape.circle(q.x, q.y, 9 * k), ring, 2.4, .primary)
+                p.fill(MSShape.circle(q.x, q.y, 2.6 * k), ring, .primary)
             } else if i == 0 {
                 p.fill(MSShape.spark(q.x, q.y, 8 * k), dot)
             } else if i == 4 {
@@ -447,6 +560,13 @@ enum MSArt {
             .applying(CGAffineTransform(translationX: W / 2, y: y + 2).rotated(by: .pi / 4).translatedBy(x: -W / 2, y: -(y + 2)))
         p.fill(r, goldDiamond ? MSC.gold2 : col)
         if goldDiamond && p.full { p.stroke(r, hx(0xefe6d2), 1.2) }
+        // (ز) 7: two big gold dots and four small beside the diamond
+        for d in [-16, 16] as [CGFloat] {
+            let c = MSShape.circle(W / 2 + d, y + 2, 2.2)
+            p.fill(c, goldDiamond ? MSC.gold2 : col)
+            if goldDiamond && p.full { p.stroke(c, hx(0xefe6d2), 0.8) }
+        }
+        for d in [-26, 26, -34, 34] as [CGFloat] { p.fill(MSShape.circle(W / 2 + d, y + 2, 1.3), goldDiamond ? MSC.gold : col) }
     }
 
     static func dblBox(_ p: MSPaint, _ x0: CGFloat, _ y0: CGFloat, _ x1: CGFloat, _ y1: CGFloat, _ line: Color) {
@@ -476,7 +596,10 @@ enum MSArt {
     }
 
     static func rectPlate(_ p: MSPaint, _ x: CGFloat, _ y: CGFloat, _ w: CGFloat, _ h: CGFloat) {
+        // (ز) 6: a faint glow outside it and a light line inside, over the mashrabiya
+        if p.full { p.stroke(Path(roundedRect: CGRect(x: x - 2, y: y - 2, width: w + 4, height: h + 4), cornerRadius: 2), hx(0xf3dc95), 3, op: 0.35) }
         plate(p, Path(CGRect(x: x, y: y, width: w, height: h)), edge: Path(CGRect(x: x + 0.6, y: y + 0.6, width: w - 1.2, height: h - 1.2)), edgeWidth: 1.2)
+        if p.full { p.stroke(Path(CGRect(x: x + 3.5, y: y + 3.5, width: w - 7, height: h - 7)), hx(0xfff6d8), 0.8, op: 0.8) }
     }
 
     /// The home cells' prayer icons (gen.py icon()), centred on (0, 0) of `p`.
@@ -620,6 +743,9 @@ struct MSTextOp: Identifiable {
     var align: Align
     var dir: LayoutDirection
     var tabular = false
+    /// (ز) 5: the heading's name on the sky, by night in a cream-to-gold gradient, by day cream, each with a soft shadow.
+    enum Ink { case plain, nameNight, nameDay }
+    var ink: Ink = .plain
 }
 
 struct MSTextView: View {
@@ -640,7 +766,7 @@ struct MSTextView: View {
     private var frameAlign: Alignment { op.align == .start ? .leading : op.align == .end ? .trailing : .center }
 
     var body: some View {
-        styled
+        shaded
             .lineLimit(1)
             .minimumScaleFactor(0.6)
             .multilineTextAlignment(textAlign)
@@ -651,8 +777,26 @@ struct MSTextView: View {
     }
 
     private var styled: Text {
-        let t = text.font(Font.custom(op.font, fixedSize: op.size * s)).foregroundColor(op.color)
+        // the name's gradient and cream come from foregroundStyle (a Text's own colour would win over it)
+        let f = text.font(Font.custom(op.font, fixedSize: op.size * s))
+        let t = op.ink == .plain ? f.foregroundColor(op.color) : f
         return op.tabular ? t.monospacedDigit() : t
+    }
+
+    /// The name's gradient and shadow (gen_rtl.py .nm.g: linear-gradient(180deg, #fff8e4 15%, #f1d391 85%) with
+    /// drop-shadow(0 2px 6px rgba(5,10,30,.45)); .nm.d: #fffaf0 with drop-shadow(0 2px 5px rgba(20,40,90,.35))).
+    @ViewBuilder private var shaded: some View {
+        switch op.ink {
+        case .plain:
+            styled
+        case .nameNight:
+            styled.foregroundStyle(LinearGradient(stops: [Gradient.Stop(color: hx(0xfff8e4), location: 0.15), Gradient.Stop(color: hx(0xf1d391), location: 0.85)],
+                                                  startPoint: .top, endPoint: .bottom))
+                .shadow(color: Color(.sRGB, red: 5 / 255, green: 10 / 255, blue: 30 / 255, opacity: 0.45), radius: 3 * s, x: 0, y: 2 * s)
+        case .nameDay:
+            styled.foregroundStyle(hx(0xfffaf0))
+                .shadow(color: Color(.sRGB, red: 20 / 255, green: 40 / 255, blue: 90 / 255, opacity: 0.35), radius: 2.5 * s, x: 0, y: 2 * s)
+        }
     }
 }
 
@@ -680,9 +824,9 @@ final class MSBuild {
     func paint(_ p: MSPaint) { for f in art { f(p) } }
 
     func text(_ c: MSTextOp.Content, _ font: String, _ size: CGFloat, _ color: Color, cx: CGFloat, cy: CGFloat, w: CGFloat,
-              align: MSTextOp.Align = .center, tabular: Bool = false) {
+              align: MSTextOp.Align = .center, tabular: Bool = false, ink: MSTextOp.Ink = .plain) {
         texts.append(MSTextOp(id: texts.count, content: c, font: font, size: size, color: acc ? .white : color, cx: cx, cy: cy, w: w,
-                              align: align, dir: m.dir, tabular: tabular))
+                              align: align, dir: m.dir, tabular: tabular, ink: acc ? .plain : ink))
     }
 
     var ltr: Bool { !m.rtl }
@@ -703,14 +847,14 @@ final class MSBuild {
 enum MSParts {
     /// The heading (gen.mjs head(), gen.py head()): «الصلاة القادمة», and under it the prayer's name with the live
     /// «بعد ١:٥٠:٣٨» on its baseline, from the reading's start.
-    static func head(_ b: MSBuild, _ pal: MSPal, top: CGFloat, side: CGFloat, big: CGFloat, cd: CGFloat) {
+    static func head(_ b: MSBuild, _ pal: MSPal, top: CGFloat, side: CGFloat, big: CGFloat, cd: CGFloat, nameInk: MSTextOp.Ink = .plain) {
         let m = b.m, W = b.W
         b.text(.plain(m.label), MSFont.plex500, 20, pal.label, cx: b.startBox(side, W - 2 * side), cy: top + 10, w: W - 2 * side, align: .start)
         let nameSize = MSInk.fit(m.nextName, MSFont.amiri, big, (W - 2 * side) * 0.55)
         let n = MSInk.of(m.nextName, MSFont.amiri, nameSize)
         let nameCY = top + 28 + big / 2
         let nameW = n.adv + 2
-        b.text(.plain(m.nextName), MSFont.amiri, nameSize, pal.name, cx: b.startBox(side - 2, nameW), cy: nameCY, w: nameW, align: .start)
+        b.text(.plain(m.nextName), MSFont.amiri, nameSize, pal.name, cx: b.startBox(side - 2, nameW), cy: nameCY, w: nameW, align: .start, ink: nameInk)
         // «بعد …» on the name's baseline (CSS flex align-items: baseline)
         let c = MSInk.of(m.afterSample, MSFont.plex600, cd)
         let baseline = nameCY + (n.a - n.d) / 2
@@ -725,10 +869,12 @@ enum MSParts {
         b.text(.plain(b.m.label), MSFont.plex500, size, pal.label, cx: b.startBox(side, b.W - 2 * side), cy: top + size / 2, w: b.W - 2 * side, align: .start)
     }
 
-    /// The five cells (gen.py cells(), gen.mjs cells()): Fajr on the left in every language; in each the name, the icon
-    /// and the time, the next one in the golden mashrabiya. The five stacks share one ink line (corrected together).
+    /// The five cells (gen.py cells(), gen.mjs cells()): Fajr in the first on the reading's start side (SunDir.slot: the
+    /// right in Arabic; gen_rtl.py cells_rtl); in each the name, the icon and the time, the next one in the golden
+    /// mashrabiya. The five stacks share one ink line (corrected together).
     static func cells(_ b: MSBuild, _ pal: MSPal, x0: CGFloat, x1: CGFloat, y0: CGFloat, y1: CGFloat) {
         let m = b.m, cw = (x1 - x0) / 5, nxt = m.nxt
+        let at = { (i: Int) -> CGFloat in CGFloat(SunDir.slot(i, rtl: m.rtl)) }
         let maxW = cw - 14
         let nameSizes = (0..<5).map { MSInk.fit(m.names[$0], MSFont.amiri, 22, maxW) }
         let timeSizes = (0..<5).map { MSInk.fit(m.clocks[$0], MSFont.amiri, 30, maxW) }
@@ -744,14 +890,14 @@ enum MSParts {
         b.draw { p in
             MSArt.dblBox(p, x0, y0, x1, y1, pal.line)
             for k in 1..<5 { MSArt.vline(p, x0 + cw * CGFloat(k), y0 + 4, y1 - 4, pal.line) }
-            MSArt.rectPlate(p, x0 + cw * CGFloat(nxt) + 4, y0 + 4, cw - 8, y1 - y0 - 8)
+            MSArt.rectPlate(p, x0 + cw * at(nxt) + 4, y0 + 4, cw - 8, y1 - y0 - 8)
             for i in 0..<5 {
                 let on = i == nxt
-                MSArt.icon(p.moved(x0 + cw * (CGFloat(i) + 0.5), c[1]), i, on ? pal.nextIco : pal.ico, on ? .primary : .accent)
+                MSArt.icon(p.moved(x0 + cw * (at(i) + 0.5), c[1]), i, on ? pal.nextIco : pal.ico, on ? .primary : .accent)
             }
         }
         for i in 0..<5 {
-            let cx = x0 + cw * (CGFloat(i) + 0.5), on = i == nxt
+            let cx = x0 + cw * (at(i) + 0.5), on = i == nxt
             let col = on ? pal.nextText : pal.cellText
             b.text(.plain(m.names[i]), MSFont.amiri, nameSizes[i], col, cx: cx - names[i].dx, cy: c[0], w: cw - 8)
             b.text(.plain(m.clocks[i]), MSFont.amiri, timeSizes[i], col, cx: cx - times[i].dx, cy: c[2], w: cw - 8)
@@ -855,23 +1001,27 @@ enum MSLayouts {
     static func lapis(_ b: MSBuild, _ size: MSSize) {
         let m = b.m, acc = b.acc, night = m.night, W = b.W, ltr = b.ltr
         let pal = acc ? MSPal.one : MSPal.lapis(night)
-        let (LAP, g, k, mk, hzPad): (CGFloat, MSPath.G, CGFloat, CGFloat, CGFloat) = {
+        let geo = SunDir.geom("lapis", size.name, rtl: m.rtl), g = MSPath.g(.lapis, size, rtl: m.rtl)
+        let (LAP, k, mk, hzPad): (CGFloat, CGFloat, CGFloat, CGFloat) = {
             switch size {
-            case .small: return (180, MSPath.G(x0: 30, x1: 310, hz: 150, amp: 62), 0.8, 0.85, 22)
-            case .medium: return (208, MSPath.G(x0: 44, x1: 604, hz: 176, amp: 56), 1, 1, 30)
-            case .large: return (500, MSPath.G(x0: 48, x1: 680, hz: 440, amp: 190), 1.15, 1.1, 30)
+            case .small: return (180, 0.8, 0.85, 22)
+            case .medium: return (208, 1, 1, 30)
+            case .large: return (500, 1.15, 1.1, 30)
             }
         }()
         b.draw { p in
             if night {
                 let list = size == .small ? MSStars.smallA : size == .medium ? MSStars.mediumA : MSStars.largeA
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (60, 58, 14) : size == .medium ? (150, 66, 19) : (150, 96, 20)
-                MSArt.stars(p, list, mirror: ltr ? W : nil, color: MSC.starInk, glow: !acc)
-                MSArt.crescent(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2, MSC.moon, glow: !acc)
+                MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: LAP, n: size == .small ? 24 : size == .medium ? 55 : 90,
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34)
+                MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
+            } else {
+                MSArt.warmth(p, W: W, y0: g.hz - 58 * k, y1: LAP)
             }
             p.stroke(MSShape.line(hzPad, g.hz, W - hzPad, g.hz), night ? hx(0xe8dcbc) : hx(0xfff8e6), 1, op: night ? 0.35 : 0.7)
             MSArt.arc(p, m, g, solid: pal.solid, dash: pal.dash)
-            if !night { let q = MSArt.sunNow(m, g); MSArt.shamsa(p, q.x, q.y, k, tint: acc) }
+            if !night { let q = MSArt.sunNow(m, g); MSArt.sunPic(p, q.x, q.y, k) }
             MSArt.markers(p, m, g, dot: pal.dot, ring: pal.ring, k: mk)
             MSArt.rule2(p, W, LAP, pal.rule, goldDiamond: !acc)
         }
@@ -881,11 +1031,11 @@ enum MSLayouts {
             MSParts.label(b, pal, top: 26, side: 30, size: 18)
         case .medium:
             MSParts.cells(b, pal, x0: 40, x1: 688, y0: 222, y1: 318)
-            MSParts.head(b, pal, top: 30, side: 42, big: 54, cd: 26)
+            MSParts.head(b, pal, top: geo.top, side: geo.side, big: geo.big, cd: 26, nameInk: night ? .nameNight : .nameDay)
         case .large:
             MSParts.cells(b, pal, x0: 40, x1: 688, y0: 520, y1: 616)
             MSParts.footer(b, pal, x0: 40, x1: 688, y0: 638, y1: 724, pointed: false)
-            MSParts.head(b, pal, top: 32, side: 42, big: 58, cd: 28)
+            MSParts.head(b, pal, top: geo.top, side: geo.side, big: geo.big, cd: 28, nameInk: night ? .nameNight : .nameDay)
         }
         b.frame = pal.frame
     }
@@ -894,24 +1044,26 @@ enum MSLayouts {
     static func gilded(_ b: MSBuild, _ size: MSSize) {
         let m = b.m, acc = b.acc, night = m.night, W = b.W, H = b.H, ltr = b.ltr
         let pal = acc ? MSPal.one : MSPal.gilded(night, medium: size == .medium)
-        let (g, k, mk, gx): (MSPath.G, CGFloat, CGFloat, CGFloat) = {
+        let geo = SunDir.geom("gilded", size.name, rtl: m.rtl), g = MSPath.g(.gilded, size, rtl: m.rtl)
+        let (k, mk, gx): (CGFloat, CGFloat, CGFloat) = {
             switch size {
-            case .small: return (MSPath.G(x0: 34, x1: 306, hz: 152, amp: 66), 0.8, 0.85, 26)
-            case .medium: return (MSPath.G(x0: 48, x1: 600, hz: 184, amp: 58), 1, 1, 36)
-            case .large: return (MSPath.G(x0: 52, x1: 676, hz: 440, amp: 190), 1.15, 1.1, 36)
+            case .small: return (0.8, 0.85, 26)
+            case .medium: return (1, 1, 36)
+            case .large: return (1.15, 1.1, 36)
             }
         }()
         b.draw { p in
             if night {
                 let list = size == .small ? MSStars.smallB : size == .medium ? MSStars.mediumB : MSStars.largeB
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (62, 60, 14) : size == .medium ? (152, 70, 19) : (152, 98, 20)
-                MSArt.stars(p, list, mirror: ltr ? W : nil, color: MSC.starInk, glow: !acc)
-                MSArt.crescent(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2, MSC.moon, glow: !acc)
+                MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: g.hz, n: size == .small ? 24 : size == .medium ? 55 : 90,
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34)
+                MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
             }
             MSArt.arc(p, m, g, solid: pal.solid, dash: pal.dash)
             p.stroke(MSShape.line(gx, g.hz, W - gx, g.hz), pal.rule, 1, op: 0.85)
             p.stroke(MSShape.line(gx, g.hz + 4, W - gx, g.hz + 4), pal.rule, 0.6, op: 0.6)
-            if !night { let q = MSArt.sunNow(m, g); MSArt.shamsa(p, q.x, q.y, k, tint: acc) }
+            if !night { let q = MSArt.sunNow(m, g); MSArt.sunPic(p, q.x, q.y, k) }
             MSArt.markers(p, m, g, dot: pal.dot, ring: pal.ring, k: mk)
             if size != .small {
                 for (x, y) in [(30, 30), (W - 30, 30), (30, H - 30), (W - 30, H - 30)] as [(CGFloat, CGFloat)] { MSArt.rosette(p, x, y, pal.rule) }
@@ -923,11 +1075,11 @@ enum MSLayouts {
             MSParts.label(b, pal, top: 26, side: 34, size: 18)
         case .medium:
             MSParts.cells(b, pal, x0: 54, x1: 674, y0: 206, y1: 312)
-            MSParts.head(b, pal, top: 30, side: 50, big: 54, cd: 26)
+            MSParts.head(b, pal, top: geo.top, side: geo.side, big: geo.big, cd: 26, nameInk: night ? .nameNight : .plain)
         case .large:
             MSParts.cells(b, pal, x0: 54, x1: 674, y0: 500, y1: 606)
             MSParts.footer(b, pal, x0: 54, x1: 674, y0: 628, y1: 716, pointed: false)
-            MSParts.head(b, pal, top: 32, side: 50, big: 58, cd: 28)
+            MSParts.head(b, pal, top: geo.top, side: geo.side, big: geo.big, cd: 28, nameInk: night ? .nameNight : .plain)
         }
         b.frame = pal.frame
     }
@@ -945,24 +1097,30 @@ enum MSLayouts {
     static func shamsa(_ b: MSBuild, _ size: MSSize) {
         let m = b.m, acc = b.acc, night = m.night
         let pal = acc ? MSPal.one : MSPal.shamsa(night)
-        let (g, k, mk, hz): (MSPath.G, CGFloat, CGFloat, (CGFloat, CGFloat)) = {
+        let geo = SunDir.geom("shamsa", size.name, rtl: m.rtl), g = MSPath.g(.shamsa, size, rtl: m.rtl)
+        let (k, mk, hz): (CGFloat, CGFloat, (CGFloat, CGFloat)) = {
             switch size {
-            case .small: return (MSPath.G(x0: 36, x1: 304, hz: 64, amp: 30), 0.68, 0.7, (28, 312))
-            case .medium: return (MSPath.G(x0: 44, x1: 380, hz: 80, amp: 40), 1, 1, (32, 392))
-            case .large: return (MSPath.G(x0: 52, x1: 676, hz: 216, amp: 140), 1.1, 1.05, (32, 696))
+            case .small: return (0.68, 0.7, (28, 312))
+            case .medium: return (1, 1, (32, 392))
+            case .large: return (1.1, 1.05, (32, 696))
             }
         }()
         let M = medal(size)
         b.draw { p in
             if night {
                 let list = size == .small ? MSStars.smallC : size == .medium ? MSStars.mediumC : MSStars.largeC
-                let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (290, 34, 11) : size == .medium ? (92, 46, 14) : (150, 70, 18)
+                // (ز) 1: the crescent at the path's end side (the left from the right, the right from the left), clear of Fajr's ring
+                let c0: (CGFloat, CGFloat, CGFloat) = size == .small ? (50, 34, 11) : size == .medium ? (92, 46, 14) : (150, 70, 18)
+                let cr = (m.rtl ? c0.0 : g.x0 + g.x1 - c0.0, c0.1, c0.2)
+                let medalBox = SunDir.Rect(x0: Double(M.cx - M.s / 2), y0: Double(M.cy - M.s / 2), x1: Double(M.cx + M.s / 2), y1: Double(M.cy + M.s / 2))
+                MSArt.nightSky(p, geo, rtl: m.rtl, moon: (cr.0, cr.1, cr.2), floor: g.hz, n: size == .small ? 14 : size == .medium ? 30 : 60,
+                               haze: false, avoid: [medalBox])
                 MSArt.stars(p, list, mirror: nil, color: MSC.starInk, glow: !acc)
-                MSArt.crescent(p, cr.0, cr.1, cr.2, MSC.moon, glow: !acc)
+                MSArt.moonPic(p, cr.0, cr.1, cr.2)
             }
             MSArt.arc(p, m, g, solid: pal.solid, dash: pal.dash)
             p.stroke(MSShape.line(hz.0, g.hz, hz.1, g.hz), pal.rule, 1, op: 0.8)
-            if !night { let q = MSArt.sunNow(m, g); MSArt.shamsa(p, q.x, q.y, k, tint: acc) }
+            if !night { let q = MSArt.sunNow(m, g); MSArt.sunPic(p, q.x, q.y, k) }
             MSArt.markers(p, m, g, dot: pal.dot, ring: pal.ring, k: mk)
             if acc {
                 // no picture in the tinted and clear modes: the medallion drawn as its rings
@@ -1086,7 +1244,9 @@ struct MSGround: View {
                 case let .nightA(lap):
                     // radial-gradient(ellipse W·0.72 × max(260, lap·0.6) at 25% 15%)
                     let rx = (size == .medium ? 520 : W * 0.72) * s, ry = (size == .medium ? 260 : max(260, lap * 0.6)) * s
-                    dusk(p, all, center: CGPoint(x: sz.width * 0.25, y: sz.height * 0.15), rx: rx, ry: ry, a: 0.28, b: 0.38)
+                    // the medium as the reference (gen_rtl.py: the ellipse at 22% 18%, to rgba(4,9,28,.42))
+                    dusk(p, all, center: CGPoint(x: sz.width * (size == .medium ? 0.22 : 0.25), y: sz.height * (size == .medium ? 0.18 : 0.15)),
+                         rx: rx, ry: ry, a: size == .medium ? 0.30 : 0.28, b: size == .medium ? 0.42 : 0.38)
                 case .nightB:
                     let rx = (size == .medium ? 560 : W * 0.77) * s, ry = (size == .medium ? 300 : size.board.height * 0.6) * s
                     dusk(p, all, center: CGPoint(x: sz.width * 0.30, y: sz.height * 0.20), rx: rx, ry: ry, a: 0.25, b: 0.40)
@@ -1152,6 +1312,7 @@ struct ManuscriptSunView: View {
     @Environment(\.mwLiveTimers) private var live
     @Environment(\.mwFullColor) private var fullColor
     @Environment(\.mwShowsBackground) private var showsBackground
+    @Environment(\.mwImages) private var images
 
     var body: some View {
         // one ink where the system draws the ground: the tinted and clear modes, and StandBy (no container background)
@@ -1166,7 +1327,7 @@ struct ManuscriptSunView: View {
                         Canvas { ctx, _ in b.paint(MSPaint(ctx: scaled(ctx, s), pass: .accent)) }.mwAccentable()
                         Canvas { ctx, _ in b.paint(MSPaint(ctx: scaled(ctx, s), pass: .primary)) }
                     } else {
-                        Canvas { ctx, _ in b.paint(MSPaint(ctx: scaled(ctx, s), pass: .full)) }
+                        Canvas { ctx, _ in b.paint(MSPaint(ctx: scaled(ctx, s), pass: .full, pics: images)) }
                     }
                     ForEach(b.texts) { op in MSTextView(op: op, m: m, s: s, live: live) }
                 }

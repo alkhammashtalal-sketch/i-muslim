@@ -35,7 +35,13 @@
 //               with two sounds (a sounding notification and an alarm, or two of either);
 //           (3) a line «مراجعة المنسّق: مقبول …» and a line «كلمة طلال: …» in that file.
 //       With no base found, `--submit` fails (nothing proves the areas untouched); the normal mode warns.
-// Usage: node scripts/release-gate.mjs <release-branch> [--submit] [--base <ref>] [--topics <dir>] [--device-logs <dir>] [--json]
+//   (f) a tested build carried (relay/w1/topics/update-prompt.md §(ب)6, build 44, Talal 10 Dec): `--carried-from <ref>`
+//       names the build a real phone was tested on (build 43 = b1a9715b4). Its test counts for this release only if the
+//       adhan and alerts paths (SENSITIVE without the widgets' own files, isAdhanAlert) are byte-identical between the two:
+//       git compares each file's blob, its content hash, and an added or removed file counts as a change. Any such file
+//       fails, in every mode. The widgets' files that changed are listed apart, for the coordinator: the existing
+//       device-log rule in (e) is unchanged and still counts them as sensitive.
+// Usage: node scripts/release-gate.mjs <release-branch> [--submit] [--base <ref>] [--carried-from <ref>] [--topics <dir>] [--device-logs <dir>] [--json]
 import { execFileSync, spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import os from 'node:os'
@@ -138,6 +144,27 @@ export const SENSITIVE = [
 /** Words only (the translations of the screens): never the times, the sounds or the scheduling. */
 const TEXT_ONLY = /-strings(-[\w]+)?\.ts$/
 export const isSensitive = (f) => !TEXT_ONLY.test(f) && SENSITIVE.some((r) => r.test(f))
+
+/** The widgets' own files (they draw the day and its times; they schedule no alert and play no sound). */
+export const WIDGET_ONLY = [/^web\/ios\/App\/MuslimWidgets\//, /^web\/src\/native\/widget-[^/]*\.tsx?$/, /^web\/android\/app\/src\/main\/java\/.*\/widget\/[^/]+$/]
+/** The adhan and the alerts: the sensitive areas without the widgets' own files. */
+export const isAdhanAlert = (f) => isSensitive(f) && !WIDGET_ONLY.some((r) => r.test(f))
+
+/** (f) the files of the sensitive areas that differ between a tested build and the release, byte for byte (blob ids). */
+export function carriedCheck(top, from, releaseSha) {
+  if (!gitOk(top, 'rev-parse', '--verify', '--quiet', `${from}^{commit}`)) throw new Error(`no such commit for --carried-from: ${from}`)
+  const fromSha = git(top, 'rev-parse', `${from}^{commit}`)
+  const changed = git(top, 'diff', '--no-renames', '--no-ext-diff', '--name-only', fromSha, releaseSha).split('\n').filter(Boolean).filter(isSensitive)
+  const adhan = changed.filter(isAdhanAlert)
+  return {
+    from,
+    fromSha: fromSha.slice(0, 9),
+    ancestor: gitOk(top, 'merge-base', '--is-ancestor', fromSha, releaseSha),
+    identical: adhan.length === 0,
+    adhan,
+    widgets: changed.filter((f) => !isAdhanAlert(f)),
+  }
+}
 
 const SAFETY_TEST = 'worker/test/adhan-fix-1207.test.ts'
 /** The invariants kept forever (release-safety.md (ج)2): their titles in the safety test. */
@@ -332,7 +359,7 @@ function safety({ top, release, releaseSha, topicsDir, submit, base, deviceLogs,
   return { safeguards, sensitive: sens }
 }
 
-export function run(release, { cwd = process.cwd(), topics, submit = false, base, deviceLogs, runTests = runSafetyTests } = {}) {
+export function run(release, { cwd = process.cwd(), topics, submit = false, base, carriedFrom, deviceLogs, runTests = runSafetyTests } = {}) {
   const top = git(cwd, 'rev-parse', '--show-toplevel')
   if (!gitOk(top, 'rev-parse', '--verify', '--quiet', `${release}^{commit}`)) throw new Error(`no such branch or commit: ${release}`)
   const common = path.resolve(top, git(top, 'rev-parse', '--git-common-dir'))
@@ -424,7 +451,11 @@ export function run(release, { cwd = process.cwd(), topics, submit = false, base
     }
   }
   const safe = safety({ top, release, releaseSha, topicsDir, submit, base, deviceLogs, runTests, failures })
-  return { release, releaseSha: releaseSha.slice(0, 9), topicsDir, topicsFound: fs.existsSync(topicsDir), listFound: fs.existsSync(listFile), branches, done, ...safe, failures }
+  // (f) the tested build carried
+  const carried = carriedFrom ? carriedCheck(top, carriedFrom, releaseSha) : null
+  for (const f of carried?.adhan ?? [])
+    failures.push({ kind: 'carried', where: f, why: `not byte-identical to ${carried.from} (${carried.fromSha}): its phone test does not count for ${release}` })
+  return { release, releaseSha: releaseSha.slice(0, 9), topicsDir, topicsFound: fs.existsSync(topicsDir), listFound: fs.existsSync(listFile), branches, done, ...safe, carried, failures }
 }
 
 export function report(r) {
@@ -453,6 +484,14 @@ export function report(r) {
       '  WARNING: an internal build may go on; submission to Apple or Google waits for the 72-hour fake-clock run, a real phone\'s 48-hour log, the coordinator\'s review and Talal\'s word (--submit; CLAUDE.md §15).',
     )
   for (const c of s.checks) out.push(`  ${c.ok ? 'ok ' : 'NO '} ${c.check}: ${c.note}`)
+  if (r.carried) {
+    const c = r.carried
+    out.push('')
+    out.push(`(f) the phone test of ${c.from} (${c.fromSha}${c.ancestor ? '' : ', not an ancestor'}) carried: adhan and alerts paths ${c.identical ? 'byte-identical' : `differ in ${c.adhan.length} files`}`)
+    for (const f of c.adhan) out.push(`  DIFFERS ${f}`)
+    out.push(`  widgets' own files changed (listed for the coordinator; (e) still counts them): ${c.widgets.length}`)
+    for (const f of c.widgets) out.push(`    ${f}`)
+  }
   out.push('')
   out.push(`(c) failures: ${r.failures.length}`)
   for (const f of r.failures) out.push(`  ${f.kind === 'branch' ? f.branch : f.where}${f.hash ? ` ${f.hash}` : ''}: ${f.why}`)
@@ -464,7 +503,7 @@ export function report(r) {
 const isMain = process.argv[1] && path.resolve(process.argv[1]) === path.resolve(new URL(import.meta.url).pathname)
 if (isMain) {
   const args = process.argv.slice(2)
-  const valued = ['--topics', '--base', '--device-logs']
+  const valued = ['--topics', '--base', '--carried-from', '--device-logs']
   const opt = (k) => {
     const i = args.indexOf(k)
     return i >= 0 ? args[i + 1] : undefined
@@ -474,12 +513,12 @@ if (isMain) {
   const submit = args.includes('--submit')
   const release = args.filter((a, i) => !a.startsWith('--') && !taken.has(i))[0]
   if (!release || valued.some((k) => args.includes(k) && !opt(k))) {
-    console.error('usage: node scripts/release-gate.mjs <release-branch> [--submit] [--base <ref>] [--topics <dir>] [--device-logs <dir>] [--json]')
+    console.error('usage: node scripts/release-gate.mjs <release-branch> [--submit] [--base <ref>] [--carried-from <ref>] [--topics <dir>] [--device-logs <dir>] [--json]')
     process.exit(2)
   }
   let r
   try {
-    r = run(release, { topics: opt('--topics'), submit, base: opt('--base'), deviceLogs: opt('--device-logs') })
+    r = run(release, { topics: opt('--topics'), submit, base: opt('--base'), carriedFrom: opt('--carried-from'), deviceLogs: opt('--device-logs') })
   } catch (e) {
     console.error(`release-gate: ${e.message}`)
     process.exit(2)

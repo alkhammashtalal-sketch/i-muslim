@@ -52,7 +52,8 @@ function timeText(v: string): string {
   }
 }
 
-/** An input's value: its line in the middle of the content box (the browser centres a one-line field's text). */
+/** An input's value: its line in the middle of the content box (the browser centres a one-line field's text), its ink
+ *  as drawn (ink-centre.ts lettersOf). */
 function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null {
   const text = el.type === 'time' && el.value ? timeText(el.value) : el.value || el.placeholder
   if (!text) return null
