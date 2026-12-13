@@ -11,7 +11,8 @@
 #   - shots: ar and en, by day (08:40, «أذكار الصباح») and by night (21:30, «أذكار المساء»): the first screen, the sheet
 #     open and the closing screen; each saved, then saved again with its framed texts' letters transparent, and the two
 #     measured by adhkar-focus-ink.mjs (CLAUDE.md §8);
-#   - perf: the counter's presses, the move, the drag and swipe, the sheet: focus-probe.ts's frames.
+#   - perf: the counter's presses, the move, the drag and swipe, the sheet: focus-probe.ts's frames; again with the
+#     vibration off, so a stall of the simulator's feedback generator shows apart.
 # Riyadh, 13 December 2026. Needs ~/.lock-sim held and scripts/heavy/valves.sh passed.
 set -uo pipefail
 
@@ -101,9 +102,13 @@ one() { # <key> <name> <type> <runtime>
   fi
   if [ "$WHAT" = all ] || [ "$WHAT" = perf ]; then
     for lang in ar en; do
-      run "$U" "perf-$K-$lang" "{\"at\":\"$DAY\",\"lang\":\"$lang\",\"place\":$PLACE,\"path\":\"/today/adhkar?part=morning&hadith=5508\",\"focus\":{\"perf\":true}}" 0
-      mark_json "$OUT/raw/perf-$K-$lang.log" perf > "$OUT/perf-$K-$lang.json"
-      echo "perf-$K-$lang: $(cat "$OUT/perf-$K-$lang.json")"
+      for hap in on off; do
+        local N="perf-$K-$lang" H=true
+        if [ "$hap" = off ]; then N="perf-$K-$lang-nohaptics"; H=false; fi
+        run "$U" "$N" "{\"at\":\"$DAY\",\"lang\":\"$lang\",\"place\":$PLACE,\"path\":\"/today/adhkar?part=morning&hadith=5508\",\"focus\":{\"perf\":true,\"haptics\":$H}}" 0
+        mark_json "$OUT/raw/$N.log" perf > "$OUT/$N.json"
+        echo "$N: $(cat "$OUT/$N.json")"
+      done
     done
   fi
   sim shutdown "$U" >/dev/null 2>&1 || true
