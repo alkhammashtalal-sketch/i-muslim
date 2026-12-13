@@ -88,6 +88,18 @@
   --gold-dark: var(--pe-gold-d);
 }
 
+/* by night the frame's and the cartouche's paper is lit and opaque under them (their art is translucent in the middle,
+ * made for the day's paper): the day's ink on it keeps its contrast, and nothing of the sky shows through */
+.pe[data-light='night'] .pe-frame {
+  background: #f6eedb url('./art/paper2.webp') 0 0 / 360px;
+  background-clip: padding-box;
+}
+.pe[data-light='night'] .pe-cart {
+  background:
+    url('./art/cartouche.png') center / 100% 100% no-repeat,
+    linear-gradient(#f6eedb, #f6eedb) center / 74% 58% no-repeat;
+}
+
 .pe-note {
   margin: 0 0 12px;
   font-size: 0.8125rem;
