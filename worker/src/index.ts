@@ -1,3 +1,4 @@
+import { handleAppVersion } from './app-version'
 import pkg from '../package.json'
 import { handleAdmin } from './admin'
 import { handleAnylang } from './anylang/routes'
@@ -126,6 +127,9 @@ async function route(request: Request, env: Env): Promise<Response> {
   if (url.pathname === '/api/health' && request.method === 'GET') {
     return json({ ok: true, version: pkg.version })
   }
+
+  const appVersion = handleAppVersion(request, url)
+  if (appVersion) return appVersion
 
   const admin = await handleAdmin(request, env, url.pathname)
   if (admin) return admin

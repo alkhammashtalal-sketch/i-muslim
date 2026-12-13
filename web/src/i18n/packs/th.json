@@ -3461,6 +3461,13 @@
   "haptics": "การสั่นของอัซการ",
   "hapticsHint": "สั่นเบา ๆ ทุกครั้งที่นับ เมื่อนับครบ และเมื่อจบอัซการ"
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "มีเวอร์ชันใหม่",
+  "version": "เวอร์ชัน {v}",
+  "update": "อัปเดตเลย",
+  "later": "ภายหลัง",
+  "must": "เวอร์ชันนี้มีการแก้ไขที่สำคัญ จึงต้องอัปเดตเพื่อใช้แอปต่อไป"
+ },
  "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
   "focus": "โหมดสมาธิ",
   "endFocus": "จบโหมดสมาธิ",

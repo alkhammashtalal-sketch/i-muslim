@@ -56,9 +56,13 @@ export function noteAlertTap(now = Date.now()) {
   save({ ...load(), alertTap: now })
 }
 
+/** This launch is the app's first run (the welcome page not seen when it started); the update screen's rule too
+ *  (update-check.ts). */
+export const launchFirstRun = (): boolean => firstRun ?? !welcomeSeen()
+
 /** The six bells of yesterday, today and tomorrow at the saved place, by the times screen's own settings; none
- *  without a place. */
-function bellTimes(now: Date): number[] {
+ *  without a place. The update screen's quiet windows read them too (update-check.ts). */
+export function bellTimes(now: Date): number[] {
   try {
     const place = savedPlace()
     if (!place) return []
@@ -107,7 +111,7 @@ async function suhoorTimes(now: Date): Promise<{ at: number; fajr: number }[]> {
 
 /** The moment's decision now (exported for the tests and the simulator's check). */
 export async function decideNow(moment: Moment, now = new Date()) {
-  return reviewDecision(load(), moment, { now: now.getTime(), today: localDay(now), native: isNative(), firstRun: firstRun ?? !welcomeSeen(), prayerTimes: bellTimes(now), suhoor: await suhoorTimes(now) })
+  return reviewDecision(load(), moment, { now: now.getTime(), today: localDay(now), native: isNative(), firstRun: launchFirstRun(), prayerTimes: bellTimes(now), suhoor: await suhoorTimes(now) })
 }
 
 /** After a moment (a lesson finished, a portion read, a goal's day done, the five prayers of a day, the 7/5 check): a little later, so the screen has shown what

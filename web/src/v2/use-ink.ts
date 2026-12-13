@@ -5,7 +5,9 @@
 import { useCallback, useEffect, useState } from 'react'
 import type { InkAxes } from './ink-centre'
 
-/** `frames`: the frames to centre, when not the settings' and the goals' (NUDGE_FRAMES); a constant, so the watch stays. */
+/** `frames`: the frames to centre, when not the settings' and the goals' (NUDGE_FRAMES); a constant, so the watch stays.
+ *  Every screen's words are measured as drawn (ink-centre.ts lettersOf: an Arabic mark where it is drawn, as the
+ *  tanween of «لاحقًا» that WebKit's measureText leaves out). */
 export function useInk(up = false, frames?: Record<string, InkAxes>): (el: HTMLElement | null) => void {
   const [root, setRoot] = useState<HTMLElement | null>(null)
   useEffect(() => {

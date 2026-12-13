@@ -256,6 +256,125 @@ export function pickLetters(metric: Letters, seen: Letters | null): Letters {
 /** The canvas font of an element's text, as its computed style draws it. */
 export const fontOf = (cs: CSSStyleDeclaration) => `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
 
+// widget-144's painted measure (build 44, U5), kept beside lettersOf when the two branches met (widget-rtl-140):
+// textInk and ink-nudge's input values read lettersOf (ramadan-148, item ink-webkit-140); paintedInk and wordsInk stay
+// for any caller that wants a line's paint read whole.
+/** Oversampling of the painted measure: a quarter of a CSS pixel. */
+const PAINT_K = 4
+
+/** A line's ink about its alignment point (the left of its advance, on its baseline), px, each side positive away from
+ *  it: as the canvas's actualBoundingBoxAscent, Descent, Left and Right. */
+export type WordsInk = { ascent: number; descent: number; left: number; right: number }
+
+/** The painted measures already read, by direction, font, words and their advance as the canvas measures them now: a
+ *  frame's words are read once, not at each pass of a watch. The advance is in the key because a paint taken while a
+ *  face was still coming is in another face (WebKit drew the adhkar's chosen chip, weight 600, 71.41 px wide in its
+ *  fallback, where the page draws 66.35 once the face is there, and document.fonts.check said it was ready): the new
+ *  face's advance makes a new key. Forgotten too when a font comes. */
+const painted = new Map<string, WordsInk>()
+const PAINTED_MAX = 600
+let fontsWatched = false
+
+/** The words' ink as the engine paints them: drawn on a canvas of their own (the same shaping as the page's, so an Arabic
+ *  mark sits where the font's anchors put it) and its pixels read, at a quarter pixel. WebKit's measureText gives the
+ *  glyphs' boxes before the marks are positioned, so a mark the font lifts over a tall letter is left out: the tanween
+ *  over the alef of «لاحقًا» reaches 18.00 px over the baseline where measureText says 11.83, and the nudge set the word
+ *  2.25 px above its frame's middle (build 44, U5; QUEUE A3). Every text the ink tools measure is read so (textInk, an
+ *  input's value in ink-nudge.ts), the canvas's own measure only where the pixels cannot be read, or where this canvas
+ *  measures the words' advance otherwise than the caller's (`advance`: one of them still in a fallback face). Null then.
+ *  A canvas of its own each time, its pixels given back after: a context kept from one measure to the next held the
+ *  fallback face WebKit resolved while a weight was still loading (the adhkar's chosen chip, 600, painted 71 px wide
+ *  where the page draws 66), and kept it after the font came. */
+export function paintedInk(words: string, font: string, fa: number, fd: number, dir: 'ltr' | 'rtl' = 'ltr', advance = NaN): WordsInk | null {
+  const key = `${dir}\u0001${font}\u0001${Math.round(advance * 64)}\u0001${words}`
+  const hit = painted.get(key)
+  if (hit) return hit
+  const p = document.createElement('canvas').getContext('2d', { willReadFrequently: true })
+  if (!p) return null
+  if (!fontsWatched) {
+    fontsWatched = true
+    document.fonts?.addEventListener?.('loadingdone', () => painted.clear())
+  }
+  const set = () => {
+    p.font = font
+    p.direction = dir
+    p.textAlign = 'left'
+    p.textBaseline = 'alphabetic'
+  }
+  p.setTransform(1, 0, 0, 1, 0, 0)
+  set()
+  const m = p.measureText(words)
+  // this canvas in another face than the caller's measure (one of them still in a fallback): not read, nor kept
+  if (Math.abs((m.width || 0) - advance) > 0.25) return null
+  // room for marks well beyond the font's own box, above, below and on both sides
+  const pad = Math.ceil(fa + fd)
+  const x0 = pad + Math.max(0, m.actualBoundingBoxLeft || 0)
+  const w = Math.ceil((x0 + Math.max(m.width || 0, m.actualBoundingBoxRight || 0) + pad) * PAINT_K)
+  const base = 2 * pad
+  const h = Math.ceil((base + fd + pad) * PAINT_K)
+  if (!(w > 0) || !(h > 0) || w * h > 16_000_000) return null
+  // the pixels given back at once (WebKit counts every canvas's memory until it is collected)
+  const free = () => {
+    p.canvas.width = 0
+    p.canvas.height = 0
+  }
+  p.canvas.width = w
+  p.canvas.height = h
+  p.setTransform(PAINT_K, 0, 0, PAINT_K, 0, 0)
+  set()
+  p.fillStyle = '#000'
+  p.fillText(words, x0, base)
+  let data: Uint8ClampedArray
+  try {
+    data = p.getImageData(0, 0, w, h).data
+  } catch {
+    free()
+    return null
+  }
+  free()
+  // a pixel is ink where it is a quarter covered or more; each row from its two ends, inward
+  let top = -1
+  let bottom = -1
+  let left = w
+  let right = -1
+  for (let y = 0; y < h; y++) {
+    const row = y * w * 4 + 3
+    let l = -1
+    for (let x = 0; x < w; x++)
+      if (data[row + x * 4] >= 64) {
+        l = x
+        break
+      }
+    if (l < 0) continue
+    if (top < 0) top = y
+    bottom = y
+    if (l < left) left = l
+    for (let x = w - 1; x > right; x--)
+      if (data[row + x * 4] >= 64) {
+        right = x
+        break
+      }
+  }
+  if (top < 0) return null
+  const ink = { ascent: base - top / PAINT_K, descent: (bottom + 1) / PAINT_K - base, left: x0 - left / PAINT_K, right: (right + 1) / PAINT_K - x0 }
+  if (painted.size >= PAINTED_MAX) painted.clear()
+  painted.set(key, ink)
+  return ink
+}
+
+/** A line's ink, its words measured by `m` in `g`'s font: as painted (paintedInk), else as the canvas measures it. */
+export function wordsInk(g: CanvasRenderingContext2D, m: TextMetrics, words: string, dir: 'ltr' | 'rtl' = 'ltr'): WordsInk {
+  return (
+    paintedInk(words, g.font, m.fontBoundingBoxAscent, m.fontBoundingBoxDescent, dir, m.width) ?? {
+      ascent: m.actualBoundingBoxAscent,
+      descent: m.actualBoundingBoxDescent,
+      left: m.actualBoundingBoxLeft,
+      right: m.actualBoundingBoxRight,
+    }
+  )
+}
+
+
 /** The ink of one text node: per line, its baseline at the font's ascent within the line's box (canvas
  *  fontBoundingBox*, the metrics the line box is built from), and its words' letters as drawn (lettersOf) from the left
  *  of those words. */

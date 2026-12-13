@@ -3635,6 +3635,13 @@
   "haptics": "Vibrazione degli adhkar",
   "hapticsHint": "Una vibrazione leggera a ogni conteggio, quando il numero è completo e alla fine degli adhkar."
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "È disponibile una nuova versione",
+  "version": "Versione {v}",
+  "update": "Aggiorna ora",
+  "later": "Più tardi",
+  "must": "Contiene una correzione importante, quindi serve aggiornare per continuare a usare l’app."
+ },
  "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
   "focus": "Modalità concentrazione",
   "endFocus": "Termina la concentrazione",

@@ -3553,6 +3553,13 @@
   "haptics": "Gbígbọn àwọn iranti",
   "hapticsHint": "Gbígbọn díẹ̀ ní gbogbo kíkà, nígbà tí iye bá pé, àti ní òpin àwọn iranti."
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Ẹ̀dà tuntun ti wà",
+  "version": "Ẹ̀dà {v}",
+  "update": "Ṣe ìmúdójúìwọ̀n báyìí",
+  "later": "Ní ẹ̀yìn náà",
+  "must": "Ó ní àtúnṣe pàtàkì kan, nítorí náà ìmúdójúìwọ̀n pọndandan láti máa lo áàpù náà nìṣó."
+ },
  "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
   "focus": "Ipo ifọkansi",
   "endFocus": "Pari ifọkansi",

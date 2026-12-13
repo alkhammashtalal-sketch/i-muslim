@@ -67,6 +67,10 @@ case "$MODE" in
       # build 1's copy still had the old About page). It must be the native build (its CSP meta) and equal web/dist.
       cmp -s "$WEB/dist/index.html" "$APP_DIR/App/public/index.html" || { echo "ios-build: App/public is not web/dist; run npm run build:native && npm run cap:sync" >&2; exit 1; }
       grep -q 'http-equiv="Content-Security-Policy"' "$APP_DIR/App/public/index.html" || { echo "ios-build: App/public is the web build, not the native one; run npm run build:native && npm run cap:sync" >&2; exit 1; }
+      # A TEST build's shot hooks (VITE_UPDATE_SHOT, VITE_CAL_TEST, VITE_SKY_TEST) never reach an archive.
+      if grep -rqE 'update-shot\.json|cal-test\.json|sky-test\.json' "$APP_DIR/App/public/assets"; then
+        echo "ios-build: App/public is a TEST build (a shot hook is inside); run npm run build:native && npm run cap:sync" >&2; exit 1
+      fi
     fi
     TEAM=Z5XP77C6S7
     AUTH=()

@@ -3478,6 +3478,13 @@
   "haptics": "Зикрлар тебраниши",
   "hapticsHint": "Ҳар бир санашда, сон тўлганда ва зикрлар охирида енгил тебраниш."
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Янги версия мавжуд",
+  "version": "Версия {v}",
+  "update": "Ҳозир янгилаш",
+  "later": "Кейинроқ",
+  "must": "Унда муҳим тузатиш бор, шунинг учун иловадан фойдаланишни давом эттириш учун янгилаш керак."
+ },
  "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
   "focus": "Диққат режими",
   "endFocus": "Диққатни якунлаш",
