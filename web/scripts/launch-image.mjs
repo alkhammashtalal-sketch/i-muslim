@@ -8,6 +8,10 @@
 // The premium welcome (relay/w1/topics/welcome-premium.md): the painting is the page's own (.wl-paint, welcome-premium
 // by default, B5 with VITE_WELCOME_DESIGN=b5), and the gilded cloud with its ayah is drawn from the first frame, so it is
 // in the image too: its box is left out of the check with «مسلم» and the marks.
+// Drawn with the app's own Content-Security-Policy in force (style-src 'self', the native build's <meta>), never bypassed:
+// bypassed, the image hid the iPhone's launch jump (B7, 13 December 2026: the CSP refused AyahCloud's style="" write, so
+// the ayah stayed where it was measured, 3.5–7.3 px low). What is left out is hidden by a stylesheet of the page's own
+// origin (routed here), which the CSP allows, not by an inline <style>, which it refuses.
 //   node web/scripts/launch-image.mjs <https preview>   (WebKit wants https here: wr.sh dev --env next --local-protocol https)
 import fs from 'node:fs'
 import path from 'node:path'
@@ -18,13 +22,23 @@ if (!BASE || /workers\.dev/.test(BASE)) throw new Error('launch-image: a preview
 const OUT = path.resolve(import.meta.dirname, '../ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png')
 
 const browser = await webkit.launch()
-const ctx = await browser.newContext({ viewport: { width: 1320, height: 2857 }, deviceScaleFactor: 1, serviceWorkers: 'block', ignoreHTTPSErrors: true, bypassCSP: true })
+const ctx = await browser.newContext({ viewport: { width: 1320, height: 2857 }, deviceScaleFactor: 1, serviceWorkers: 'block', ignoreHTTPSErrors: true })
 const page = await ctx.newPage()
+const refused = []
+page.on('console', (m) => { if (/Refused to apply|Content Security Policy/.test(m.text())) refused.push(m.text()) })
+const HIDE = '.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }'
+await page.route('**/__launch-image-hide.css', (r) => r.fulfill({ contentType: 'text/css', body: HIDE }))
 await page.goto(`${BASE}/?lang=ar`, { waitUntil: 'domcontentloaded' })
-await page.addStyleTag({ content: '.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }' })
+const csp = await page.locator('meta[http-equiv="Content-Security-Policy"]').getAttribute('content')
+if (!/style-src 'self'/.test(csp ?? '')) throw new Error('launch-image: draw it from build:native, its CSP in force')
+await page.addStyleTag({ url: `${BASE}/__launch-image-hide.css` })
 await page.locator('.wl-drawn').waitFor()
 await page.evaluate(() => document.fonts.ready)
 await page.waitForTimeout(500)
+if (refused.length) throw new Error(`launch-image: the CSP refused the page's own styles: ${refused[0]}`)
+if (await page.locator('.wl-ref').evaluate((el) => getComputedStyle(el).visibility) !== 'hidden') throw new Error('launch-image: the routed stylesheet did not apply')
+// the ayah where React put it (its measured move), never the measuring state the CSP once left behind
+if (!/^translate\(calc\(-50% [+-] [\d.]+px\), calc\(-50% [+-] [\d.]+px\)\)$/.test(await page.locator('.wl-ayah').evaluate((el) => el.style.transform))) throw new Error('launch-image: the ayah is not where AyahCloud put it')
 const png = await page.screenshot({ animations: 'disabled' })
 // The painting's pixels, outside the boxes of «مسلم» and the marks, against the file itself: round the word half its
 // size (the meem's tail goes below its line), round each mark a few pixels.

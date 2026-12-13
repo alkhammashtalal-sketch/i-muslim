@@ -24,8 +24,8 @@
     "today-cards-16promax-mobile-darwin.png": "5e6210f60aa13dd38ab7ea3729fd0d78ce7fb5744153844f17d87f48203bd6a8",
     "today-cards-se-mobile-darwin.png": "24626e790cfe62afcbbda70d7b1e1b03232c4b6c0eb2f88e07ee5ad74fa59ef8",
     "today-se-mobile-darwin.png": "b5231d7092fb23ae7926283a9eee83fcb387f2c6821dcf878519dabb2290434c",
-    "welcome-16promax-mobile-darwin.png": "fbfecb66ce40663b54b1aa8f36839f68340d0f9669a0349c8104c8a78c7dcd57",
-    "welcome-se-mobile-darwin.png": "26dd3cfbfb8750f22f085dbf24ff262341b5d6b75434cd1cb303b623c48aee73",
+    "welcome-16promax-mobile-darwin.png": "8173691d7ffe78c920ae22c04e7ae632a967c6de41c0b1f72edceeea1ff19883",
+    "welcome-se-mobile-darwin.png": "8ebf1164d6fe30a71dcdde226871ae80a9dd885c2a2b713dc41426ee200bc985",
     "today-mihrab-16promax-mobile-darwin.png": "be51f2f1dc98daec61bf1367cbf9cfa3232e60dbb4d12e9564f1cf86a5179b5f",
     "today-mihrab-se-mobile-darwin.png": "d068e118d30b6e962ea79446acef1827c5ef638b617a3709051f0d03fc8176e8"
   },
@@ -240,5 +240,43 @@
     "where": "The current welcome references and launch fingerprint are this entry's (files, launch.sha256), equal to the top-level files; add257 stays as Talal approved it on 27 November (B5), and worker/test/first-screen-lock.test.ts checks the earlier entries against BEFORE_PREMIUM (this entry's previous), as it does with add257 and add265.",
     "rendered": "build:native of welcome-premium-140 at 71a94d53f, vite preview, the spec's own devices (16 Pro Max 440×956 @3, SE 375×667 @2): npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"the welcome page as in build 17\" --update-snapshots (Playwright 1.63.0, Chrome), 12 Dec 2026. Before and after side by side in relay/w1/0072-review-queue/welcome-garden/app-shots/lock-update/.",
     "kept": "Only the two welcome references and the launch fingerprint change. The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) pass unchanged on the same build: above the top's foot 0 of 193,160 pixels (16 Pro Max) and 0 of 142,500 (SE) differ, checked in the spec on 12 Dec 2026."
+  },
+  "welcome-cloud-140": {
+    "approval": "طلال 13 ديس 11:32 و11:43، topics/welcome-cloud-fix.md",
+    "approvedBy": "Talal",
+    "note": "B7: غيمة الترحيب محسّنة (بلا لفّتين، الفصوص تحت الهلال والشمس أصغر، 12 بكسل أنزل، وأسفل ناعم)",
+    "relay": [
+      "relay/w1/topics/welcome-cloud-fix.md",
+      "relay/w1/0072-review-queue/welcome-garden/cloud-fix/cloud-after.png"
+    ],
+    "date": "2026-12-13T11:43+03:00",
+    "words": [
+      {
+        "date": "2026-12-13T11:32+03:00",
+        "words": "اللي إحنا كنا مسوينه في البداية هو كان أجمل واحد، بس كان محتاج تعديلات زي اللي في الجنبين، السيركل دي اللي مرسومة المفروض إنها تنشال. ... شوف أنت حسنها يعني، بس ما تكون بنفس القصة، حسنها."
+      },
+      {
+        "date": "2026-12-13T11:43+03:00",
+        "words": "بالنسبة لتصميم الغيمة سيء جدا من الأسفل، فيها سنون كثيرة مغطية حتى على الكلام، فلازم تكون ناعمة من الأسفل."
+      }
+    ],
+    "reason": "The cloud of the premium welcome changed by B7 items 1-3 and 9 (no scroll tails, the top lobes under the crescent and the sun smaller, the cloud 12 painting px lower, LABEL_GAP 19, the smooth foot in place of the nine lower lobes), on top of b99d2a155's CSP fix (the ayah put back through the CSSOM). So the two welcome references and the launch image, which carries the cloud, no longer describe the app.",
+    "from": "welcome-cloud-140",
+    "files": {
+      "welcome-16promax-mobile-darwin.png": "8173691d7ffe78c920ae22c04e7ae632a967c6de41c0b1f72edceeea1ff19883",
+      "welcome-se-mobile-darwin.png": "8ebf1164d6fe30a71dcdde226871ae80a9dd885c2a2b713dc41426ee200bc985"
+    },
+    "previous": {
+      "welcome-16promax-mobile-darwin.png": "fbfecb66ce40663b54b1aa8f36839f68340d0f9669a0349c8104c8a78c7dcd57",
+      "welcome-se-mobile-darwin.png": "26dd3cfbfb8750f22f085dbf24ff262341b5d6b75434cd1cb303b623c48aee73"
+    },
+    "launch": {
+      "file": "web/ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png",
+      "sha256": "e1cdf4d4f7d724b834728ce67183eb1dd257a88cb2b2440f68316dbf826d1259",
+      "previous": "4499787670f6096477de79e799c795789a82f079a1b07a0ca5dd430a7cd92c9a",
+      "made": "web/scripts/launch-image.mjs with the app's CSP in force (no bypass; the hiding stylesheet routed from the page's own origin), WebKit, from build:native of welcome-cloud-140, 1320 x 2857; against the previous image 270,613 pixels differ, all within x 168-1150, y 565-905: the cloud and its shadow alone"
+    },
+    "rendered": "build:native of welcome-cloud-140, vite preview, the spec's own devices (16 Pro Max 440x956 @3, SE 375x667 @2), CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"the welcome page as in build 17\" --update-snapshots (Chrome), 13 Dec 2026. Against the previous references: 16 Pro Max 30,570 of 420,640 pixels differ, within y 189-306 (the cloud, the ayah and the label under it); SE 14,977 within y 132-219 (the same) and 18 more under it at 1 of 255 (antialiasing).",
+    "kept": "Only the two welcome references and the launch fingerprint change. The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) keep their hashes and pass unchanged."
   }
 }
