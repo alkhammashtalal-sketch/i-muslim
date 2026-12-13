@@ -41,6 +41,9 @@ const SIDECAR = path.join(TANZIL_DIR, 'quran-uthmani.json')
 const HAS_TANZIL = HAS_RAW && fs.existsSync(TANZIL) && fs.existsSync(SIDECAR)
 const mushaf = HAS_RAW ? (build(HAFS) as Mushaf) : null
 
+/** Any Arabic letter or mark: the Arabic block, Arabic Extended-A/B, and the presentation forms A and B. */
+const ARABIC = /[\u0600-\u06FF\u0750-\u077F\u0870-\u089F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]/
+
 describe('the fingerprints of our Hafs text (data/hafs-fingerprints.json)', () => {
   it('6,236, one per ayah, sura by sura as the Quran\'s count, each a full SHA-256 of the NFC text', () => {
     expect(FX.algorithm).toBe('sha256(utf8(NFC(text)))')
@@ -54,7 +57,7 @@ describe('the fingerprints of our Hafs text (data/hafs-fingerprints.json)', () =
   })
   it('no Quranic text in the fixture: hashes and the source\'s name only', () => {
     const raw = fs.readFileSync(path.join(ROOT, 'data/hafs-fingerprints.json'), 'utf8')
-    expect(JSON.parse(raw).ayat.join('')).not.toMatch(/[؀-ۿ]/)
+    expect(JSON.parse(raw).ayat.join('')).not.toMatch(ARABIC)
   })
 })
 
@@ -63,7 +66,11 @@ describe.skipIf(!HAS_RAW)('the Complex\'s Hafs file read again (data/raw/quranco
     expect(fileSha(ZIP)).toBe(FX.source.zipSha256)
     expect(fingerprints(mushaf)).toEqual(FX.ayat)
   })
-  it.skipIf(!fs.existsSync(BUILT))('the built web/public/uthmani/hafs.json holds each ayah exactly as its fingerprint', () => {
+})
+
+// The built text is checked wherever it is, with or without data/raw (a build carries it; the fixture is in git).
+describe.skipIf(!fs.existsSync(BUILT))('the built web/public/uthmani/hafs.json (outside git)', () => {
+  it('holds each ayah exactly as its fingerprint', () => {
     expect(fingerprints(JSON.parse(fs.readFileSync(BUILT, 'utf8')))).toEqual(FX.ayat)
   })
 })
@@ -216,7 +223,9 @@ describe('the allowlist of source differences (data/hafs-tanzil-allowlist.json)'
       if (e.kind === 'pause-mark') expect(`${e.ours} ${e.tanzil}`.trim().split(' ').every((c) => /^06D[6-9A-C]$/.test(c)), e.ayah).toBe(true)
     }
     // No Quranic text in the entries: code points only.
-    expect(JSON.stringify(ALLOW.entries)).not.toMatch(/[؀-ۿ]/)
+    expect(JSON.stringify(ALLOW.entries)).not.toMatch(ARABIC)
+    // The check itself sees Arabic Extended-A and the presentation forms, not only the Arabic block.
+    for (const c of ['\u08F0', '\uFB51', '\uFDF2', '\uFE8D']) expect(c).toMatch(ARABIC)
   })
 })
 
