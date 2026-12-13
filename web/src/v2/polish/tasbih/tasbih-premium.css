@@ -1,0 +1,633 @@
+/* The tasbih in the premium design (relay/w1/topics/tasbih-premium.md B11; the board models_final.html, layout (ب) with
+ * the small dots of (أ)). Read only with TasbihPremium's lazy chunk in a build with VITE_POLISH_TASBIH=on. The page's
+ * paper, header and shared pieces (chips, paper buttons, the divider, the medal, the glass box) are B9's
+ * (polish/empty/premium-empty.css); this sheet adds the ring, its dots, the controls, «بعد الصلاة» and the focus mode.
+ * Text in rem (the phone's text size reaches it), 13 px the smallest, 44 px the smallest target; the ring's art in px,
+ * its number bounded by the ring. Day: lapis on paper 10.6:1, muted 5.6:1, dark gold 5.3:1; night: the paper's colour
+ * and the line's gold on the lapis (AA). Motion on the shared tokens (v2/motion/motion.css), all ≤ 200 ms. */
+
+/* The header starts small on this screen, as the board draws it (final-1-count: the sky with the moon and the sun beside
+ * the title): the shrink held at its end (the script writes --ph-k inline; a sheet's !important wins over it), and the
+ * room it keeps under itself while shrinking taken away. */
+.pe[data-testid='tasbih-premium'] .ph {
+  --ph-k: 1 !important;
+  margin-bottom: 0 !important;
+}
+/* the paper reaches the screen's foot, under the floating bar (the column keeps the safe area and the frame's margin
+ * under the page; the page takes them back, and keeps the bar's room at its end, as every page under the bar) */
+.pe[data-testid='tasbih-premium'] {
+  margin-bottom: calc(-1 * (env(safe-area-inset-bottom) + var(--folio, 0px)));
+}
+
+.tb {
+  --tb-med: min(300px, 78vw, calc(100dvh - 400px));
+  --tb-ink: #1d1914;
+  --tb-lapis: #1e3a6b;
+  --tb-muted: #5f574b;
+  --tb-gold-d: #795d24;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  /* the whole page under the header counts a tap: the padding of .pe-main taken in */
+  margin: -18px -20px -48px;
+  padding: 10px 20px calc(48px + env(safe-area-inset-bottom) + var(--v2-nav-h, 60px));
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.pe[data-light='night'] .tb {
+  --tb-ink: #f3ead6;
+  --tb-lapis: #f4dfa6;
+  --tb-muted: #c9cfe0;
+  --tb-gold-d: #e2c27c;
+}
+
+/* 1: the words in one row that scrolls across, edge to edge */
+.tb-chips {
+  margin: 0 -20px;
+  padding: 2px 20px 6px;
+  scroll-padding-inline: 20px;
+}
+.tb-chip {
+  flex-direction: column;
+  gap: 0;
+  padding: 0 14px;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.tb-chip.tb-add {
+  flex-direction: row;
+  gap: 4px;
+  font-family: var(--font-ui);
+  font-weight: 500;
+  font-size: 0.875rem;
+  color: #795d24;
+}
+.tb-chip-say {
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.3;
+  opacity: 0.9;
+}
+.tb-field {
+  margin: 10px 0 0;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 14px;
+  background: rgba(255, 252, 243, 0.85);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1d1914;
+  font: inherit;
+  font-size: 1rem;
+}
+
+/* 2: the current words, large Amiri, and the gold divider under them */
+.tb-word {
+  margin: 12px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 2.125rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--tb-lapis);
+  overflow-wrap: anywhere;
+}
+.tb .pe-div,
+.tb-focus .pe-div {
+  width: 120px;
+  height: 30px;
+  margin: -4px auto 0;
+}
+
+/* 3, 4: the medallion: the disc, the painted ring (art/tring.png, Gemini, as approved), the 33 dots, the number */
+.tb-med {
+  position: relative;
+  flex: none;
+  display: block;
+  width: var(--tb-med);
+  height: var(--tb-med);
+  margin: 4px auto 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.tb-med:focus-visible {
+  outline: 3px solid #c9a24a;
+  outline-offset: 2px;
+}
+.tb-disc {
+  position: absolute;
+  inset: 20%;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 38%, #fffdf6, #f3e5c2 80%);
+  box-shadow: inset 0 2px 8px rgba(120, 85, 20, 0.18);
+}
+.tb-ring {
+  position: absolute;
+  inset: 0;
+  background: url('./art/tring.png') center / 100% 100% no-repeat;
+}
+/* the dots: 8 px, the board's (أ) beads; gold when counted; the current one 11 px with its glow */
+.tb-dot {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: #fbf4e2;
+  box-shadow: inset 0 0 0 1px rgba(160, 122, 44, 0.7);
+}
+.tb-dot.on {
+  background: radial-gradient(circle at 35% 30%, #fff3c4, #d6a842 55%, #8f6a1e);
+  box-shadow: 0 0 0 0.6px #7a5a18;
+}
+.tb-dot.cur {
+  width: 11px;
+  height: 11px;
+  margin: -5.5px 0 0 -5.5px;
+  box-shadow:
+    0 0 0 1px #7a5a18,
+    0 0 8px 2px rgba(240, 200, 100, 0.8);
+}
+/* the tap: the dot just filled flashes gold, 120 ms (motion-premium.md, the screen's main moment) */
+.tb-dot.flash {
+  animation: tb-flash var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+@keyframes tb-flash {
+  from {
+    transform: scale(1.7);
+    background: #fff6d2;
+    box-shadow:
+      0 0 0 1px #7a5a18,
+      0 0 14px 6px rgba(255, 214, 110, 0.95);
+  }
+}
+/* the round's end: the whole ring lit once, 200 ms */
+.tb-glow {
+  position: absolute;
+  inset: 2%;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0;
+  box-shadow:
+    0 0 26px 10px rgba(245, 205, 105, 0.75),
+    inset 0 0 30px 12px rgba(245, 205, 105, 0.55);
+  animation: tb-glow var(--motion-slow, 200ms) var(--ease-exit, ease-in);
+}
+@keyframes tb-glow {
+  from {
+    opacity: 1;
+  }
+}
+/* the number's frame: the disc's inside; its content moved by its ink (ink-centre.ts writes --ink-x and --ink-y) */
+.tb-face {
+  position: absolute;
+  inset: 25%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+.tb-count {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translate(var(--ink-x, 0px), var(--ink-y, 0px));
+}
+.tb-n {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: min(3.625rem, calc(var(--tb-med) * 0.193));
+  line-height: 1.15;
+  color: var(--tb-lapis);
+  font-variant-numeric: tabular-nums;
+}
+/* item 4: the lone Arabic zero is a speck in the font; drawn at nearly three times the size it reads as «٠» */
+.tb-n.is-zero {
+  font-size: min(9.5rem, calc(var(--tb-med) * 0.5));
+  line-height: 0.6;
+}
+.tb-of {
+  margin-top: 4px;
+  font-size: min(0.875rem, calc(var(--tb-med) * 0.05));
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--tb-gold-d);
+}
+.pe[data-light='night'] .tb-disc,
+.tb-focus[data-light='night'] .tb-disc {
+  background: radial-gradient(circle at 50% 38%, #20396d, #0f1f42 80%);
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+.pe[data-light='night'] .tb-dot:not(.on),
+.tb-focus[data-light='night'] .tb-dot:not(.on) {
+  background: #132650;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.6);
+}
+.pe[data-light='night'] .tb-of,
+.tb-focus[data-light='night'] .tb-of {
+  color: #cfae62;
+}
+
+.tb-hint {
+  margin: 6px 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--tb-muted);
+}
+
+/* the limit's three choices and the round reset button */
+.tb-ctl {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.tb-ctl.is-after {
+  justify-content: center;
+}
+.tb-seg {
+  flex: 1;
+  display: flex;
+  padding: 4px;
+  border-radius: 26px;
+  background: rgba(255, 250, 238, 0.7);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.25);
+}
+.tb-seg button {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: 22px;
+  background: transparent;
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+.tb-seg button[aria-selected='true'] {
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 2px 6px rgba(20, 35, 80, 0.25);
+}
+.tb-rst,
+.tb-go {
+  flex: none;
+  display: grid;
+  place-items: center;
+  border: 0;
+  font: inherit;
+  cursor: pointer;
+}
+.tb-rst {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  color: #1e3a6b;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.35),
+    0 2px 6px rgba(90, 60, 10, 0.12);
+}
+.pe[data-light='night'] .tb-seg {
+  background: rgba(20, 36, 72, 0.9);
+  box-shadow:
+    inset 0 0 0 1px rgba(201, 162, 74, 0.8),
+    inset 0 0 0 3px rgba(14, 27, 54, 0.9),
+    inset 0 0 0 3.6px rgba(201, 162, 74, 0.35);
+}
+.pe[data-light='night'] .tb-seg button {
+  color: #efdba6;
+}
+.pe[data-light='night'] .tb-seg button[aria-selected='true'] {
+  background: linear-gradient(180deg, #e6c46f, #b98d34);
+  color: #14254a;
+  box-shadow: inset 0 0 0 1px #fff0bf;
+}
+.tb-endafter {
+  width: auto;
+  min-width: 150px;
+  margin: 0;
+}
+
+/* 5: «بعد الصلاة»: the paper card with «ابدأ», and running, the head with the four steps */
+.tb-after {
+  margin-top: 16px;
+  padding: 12px 12px 10px;
+  overflow: visible;
+}
+.tb-after.tb-head {
+  margin: 0 0 4px;
+  padding: 10px 12px 8px;
+}
+.tb-after-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.tb-h {
+  margin: 0;
+  color: #795d24;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+.tb-head .tb-h {
+  margin-bottom: 8px;
+}
+.tb-go {
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 22px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  font-size: 0.875rem;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px #e2c27a;
+}
+.tb-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+.tb-stp {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+}
+.tb-sc {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  color: #795d24;
+  background: radial-gradient(circle at 50% 40%, #fffaf0, #f1e2bd);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffaf0,
+    inset 0 0 0 3.6px rgba(201, 162, 74, 0.55);
+}
+.tb-steps.mini .tb-sc {
+  width: 36px;
+  height: 36px;
+  font-size: 0.875rem;
+}
+.tb-stp.done .tb-sc {
+  background: radial-gradient(circle at 35% 30%, #fff3c4, #d6a842 60%, #9a7224);
+  color: #fffaf0;
+  box-shadow: 0 0 0 1px #7a5a18;
+}
+.tb-stp.cur .tb-sc {
+  width: 46px;
+  height: 46px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3.5px #fbf4e2,
+    0 0 0 4.2px rgba(201, 162, 74, 0.7),
+    0 3px 10px rgba(20, 35, 80, 0.3);
+}
+.tb-sw {
+  max-width: 100%;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.6;
+  text-align: center;
+  color: #1d1914;
+  overflow-wrap: anywhere;
+}
+.tb-stp.cur .tb-sw {
+  color: #1e3a6b;
+}
+.tb-say {
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  color: #5f574b;
+  text-align: center;
+}
+.tb-sn {
+  min-height: 1.1em;
+  font-size: 0.8125rem;
+  color: #5f574b;
+}
+.tb-note {
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-align: center;
+  color: #5f574b;
+}
+/* the glass box is lit paper by night too: its words in the day's ink */
+.pe[data-light='night'] .tb-after,
+.pe[data-light='night'] .tb-vib,
+.pe[data-light='night'] .tb-hadith {
+  --pe-glass: linear-gradient(180deg, rgba(255, 252, 243, 0.94), rgba(250, 242, 224, 0.9));
+  --text: #1d1914;
+  --muted: #5f574b;
+  --gold-dark: #795d24;
+  color: #1d1914;
+}
+
+.tb-total {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  font-size: 0.875rem;
+  color: var(--tb-muted);
+}
+.tb-total b {
+  color: var(--tb-lapis);
+  font-weight: 600;
+}
+.tb-lock {
+  margin-top: 12px;
+}
+.tb-vib {
+  margin-top: 16px;
+  padding: 0 16px;
+}
+.tb-hadith {
+  margin-top: 14px;
+  padding: 14px 16px 6px;
+}
+
+/* the focus mode's button on the header's bar, as the back button */
+.tb-focus-open {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(10, 20, 50, 0.3);
+  color: #f6e7bd;
+  cursor: pointer;
+}
+.tb-focus-open:disabled {
+  opacity: 0.5;
+}
+
+/* 6: the focus mode: the whole screen, over the floating bar and the header */
+.tb-focus {
+  --tb-med: min(342px, 88vw, calc(100dvh - 330px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
+  --tb-lapis: #1e3a6b;
+  --tb-muted: #5f574b;
+  --tb-gold-d: #795d24;
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  background: #f3e9d2 url('../empty/art/paper2.webp') 0 0 / 360px;
+  color: #1d1914;
+  font-family: var(--font-ui);
+  animation: tb-in var(--motion-base, 160ms) var(--ease-enter, ease-out);
+}
+@keyframes tb-in {
+  from {
+    opacity: 0;
+  }
+}
+.tb-focus[data-light='night'] {
+  --tb-lapis: #f4dfa6;
+  --tb-muted: #b9aa86;
+  --tb-gold-d: #cfae62;
+  background: radial-gradient(ellipse at 50% 40%, #1c3466, #0b1630 75%);
+  color: #efdba6;
+}
+.tb-focus[data-light='night'] .pe-div {
+  mix-blend-mode: normal;
+}
+.tb-focus .pe-div {
+  mix-blend-mode: multiply;
+}
+.tb-fm {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 20px 0;
+}
+.tb-focus .tb-word {
+  margin: 0;
+}
+.tb-focus .tb-med {
+  margin: 22px auto 8px;
+}
+.tb-focus[data-light='night'] .tb-hint {
+  color: #a99a77;
+}
+.tb-fbar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 24px 28px;
+}
+.tb-fbtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 24px;
+  background: rgba(255, 250, 238, 0.7);
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(160, 122, 44, 0.75);
+  cursor: pointer;
+}
+.tb-fbtn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.tb-focus[data-light='night'] .tb-fbtn {
+  background: transparent;
+  color: #efdba6;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.6);
+}
+
+/* a press: the buttons sink to 0.97 in 120 ms (motion-premium.md §3) */
+.tb :is(.tb-seg button, .tb-rst, .tb-go, .tb-med),
+.tb-focus-open,
+.tb-fbtn {
+  transition: transform var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+.tb :is(.tb-seg button, .tb-rst, .tb-go):active:not(:disabled),
+.tb-focus-open:active:not(:disabled),
+.tb-fbtn:active:not(:disabled) {
+  transform: scale(0.97);
+}
+.tb-med:active {
+  transform: scale(0.99);
+}
+
+/* «تقليل الحركة»: a fade or nothing */
+@media (prefers-reduced-motion: reduce) {
+  .tb-dot.flash {
+    animation: tb-flash-fade var(--motion-fast, 120ms) linear;
+  }
+  @keyframes tb-flash-fade {
+    from {
+      opacity: 0.4;
+    }
+  }
+  .tb :is(.tb-seg button, .tb-rst, .tb-go, .tb-med),
+  .tb-focus-open,
+  .tb-fbtn {
+    transition: opacity var(--motion-fast, 120ms) linear;
+  }
+  .tb :is(.tb-seg button, .tb-rst, .tb-go, .tb-med):active,
+  .tb-focus-open:active,
+  .tb-fbtn:active {
+    transform: none;
+    opacity: 0.72;
+  }
+  .tb-focus {
+    animation: none;
+  }
+}
