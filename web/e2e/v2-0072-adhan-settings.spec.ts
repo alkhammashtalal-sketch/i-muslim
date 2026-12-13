@@ -18,7 +18,7 @@ async function asIosApp(page: Page, lang: string) {
     localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false }))
     // A city chosen, as the iqama reminder (like every reminder) needs one.
     localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
-    const calls: { plugin: string; method: string; options: unknown }[] = []
+    const calls: { plugin: string; method: string; options: unknown; result: unknown }[] = []
     ;(window as unknown as { __calls: typeof calls }).__calls = calls
     const answers: Record<string, Record<string, (o: unknown) => unknown>> = {
       AlertSounds: {
@@ -44,7 +44,13 @@ async function asIosApp(page: Page, lang: string) {
       // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): a tap's whole set in one apply. Without
       // it the proxy throws UNIMPLEMENTED, applyLocal returns 'error' and the switch springs back.
       AlertPlan: {
-        apply: (o) => ({ added: (o as { notifications: unknown[] }).notifications.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }),
+        apply: (o) => {
+          // as AlertPlan.swift's `wanted` (153-155): an entry without a whole, non-negative numeric id or without a
+          // numeric extra.at is refused, never added
+          const ns = (o as { notifications: { id?: unknown; extra?: { at?: unknown } }[] }).notifications
+          const ok = ns.filter((n) => typeof n.id === 'number' && Number.isInteger(n.id) && n.id >= 0 && !!n.extra && typeof n.extra === 'object' && typeof n.extra.at === 'number' && Number.isFinite(n.extra.at))
+          return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: ns.length - ok.length }
+        },
         log: () => ({ text: '', count: 0 }),
         late: () => ({ count: 0, maxSec: 0 }),
       },
@@ -55,8 +61,9 @@ async function asIosApp(page: Page, lang: string) {
     w.Capacitor = {
       PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
       nativePromise: async (plugin: string, method: string, options: unknown) => {
-        calls.push({ plugin, method, options })
-        return answers[plugin]?.[method]?.(options) ?? {}
+        const result = answers[plugin]?.[method]?.(options) ?? {}
+        calls.push({ plugin, method, options, result })
+        return result
       },
       nativeCallback: () => 'cb',
     }
@@ -124,6 +131,10 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
     await expect.poll(async () => [...new Set(((await applied()).at(-1) ?? []).map((n) => n.extra.kind).filter((k) => k.startsWith('iq')))].sort()).toEqual(['iqAsr', 'iqDhuhr', 'iqFajr', 'iqIsha', 'iqMaghrib'])
     for (const n of ((await applied()).at(-1) ?? []).filter((x) => x.extra.kind.startsWith('iq'))) expect(n.extra.at, n.extra.kind).toBe(new Date(n.schedule.at).getTime())
     expect(await page.evaluate(() => (window as unknown as { __calls: { plugin: string; method: string }[] }).__calls.filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').length)).toBe(0)
+    // nothing the native side would refuse (AlertPlan.swift `wanted`: a whole numeric id and extra.at), in any apply
+    const refused = await page.evaluate(() => (window as unknown as { __calls: { plugin: string; method: string; result: { refused?: number } }[] }).__calls.filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').map((c) => c.result.refused))
+    expect(refused.length).toBeGreaterThan(0)
+    expect(refused.every((r) => r === 0), JSON.stringify(refused)).toBe(true)
     if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-iqama-${lang}.png` })
 
     // Nothing wider than the screen, and every label and hint 12 px from the card's edges.

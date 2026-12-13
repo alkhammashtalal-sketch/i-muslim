@@ -29,7 +29,7 @@ const CARRIED = {
   'adhan-alarm-isha': 'muslim-adhan-alarm-isha-73d5baa7d387.caf',
 }
 const FIVE = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']
-type Call = { plugin: string; method: string; options: Record<string, unknown> }
+type Call = { plugin: string; method: string; options: Record<string, unknown>; result?: Record<string, unknown> }
 
 /** `sound`: the old single setting («system» by default, as a fresh 1.3.1 and an untouched 1.2 have it); `adhan`: the
  *  per-prayer settings stored; `alarm`: AlarmKit allowed (iOS 26). */
@@ -43,7 +43,7 @@ async function asIosApp(page: Page, lang: string, o: { sound?: string; adhan?: u
       localStorage.setItem('muslim.alertSound.v1', JSON.stringify({ prayer: sound, asked: true }))
       if (adhan && !localStorage.getItem('muslim.adhan.v1')) localStorage.setItem('muslim.adhan.v1', JSON.stringify(adhan))
       if (!localStorage.getItem('muslim.push.v1')) localStorage.setItem('muslim.push.v1', JSON.stringify({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false }))
-      const calls: { plugin: string; method: string; options: unknown }[] = []
+      const calls: { plugin: string; method: string; options: unknown; result: unknown }[] = []
       ;(window as unknown as { __calls: typeof calls }).__calls = calls
       const answers: Record<string, Record<string, (o: unknown) => unknown>> = {
         AlertSounds: {
@@ -72,7 +72,13 @@ async function asIosApp(page: Page, lang: string, o: { sound?: string; adhan?: u
         // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): the whole set in one apply. Its log and
         // late count for «فحص الأذان». Without it the proxy throws UNIMPLEMENTED and no notification is planned.
         AlertPlan: {
-          apply: (o) => ({ added: (o as { notifications: unknown[] }).notifications.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }),
+          apply: (o) => {
+            // as AlertPlan.swift's `wanted` (153-155): an entry without a whole, non-negative numeric id or without a
+            // numeric extra.at is refused, never added
+            const ns = (o as { notifications: { id?: unknown; extra?: { at?: unknown } }[] }).notifications
+            const ok = ns.filter((n) => typeof n.id === 'number' && Number.isInteger(n.id) && n.id >= 0 && !!n.extra && typeof n.extra === 'object' && typeof n.extra.at === 'number' && Number.isFinite(n.extra.at))
+            return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: ns.length - ok.length }
+          },
           log: () => ({ text: '', count: 0 }),
           late: () => ({ count: 0, maxSec: 0 }),
         },
@@ -83,8 +89,9 @@ async function asIosApp(page: Page, lang: string, o: { sound?: string; adhan?: u
       w.Capacitor = {
         PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
         nativePromise: async (plugin: string, method: string, options: unknown) => {
-          calls.push({ plugin, method, options })
-          return answers[plugin]?.[method]?.(options) ?? {}
+          const result = answers[plugin]?.[method]?.(options) ?? {}
+          calls.push({ plugin, method, options, result })
+          return result
         },
         nativeCallback: () => 'cb',
       }
@@ -113,6 +120,8 @@ test('(a) «الأذان كاملًا» with AlarmKit allowed: every prayer’s 
     expect(n.extra.at, n.extra.kind).toBe(new Date(n.schedule.at).getTime())
   }
   expect((await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule')).toEqual([])
+  // nothing the native side would refuse (AlertPlan.swift `wanted`: a whole numeric id and extra.at), in any apply
+  for (const c of (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply')) expect(c.result?.refused).toBe(0)
   // The alarms come with the plan, after the widgets' two writes (device.ts alarmsAfter): waited for, not read at once.
   await expect.poll(async () => (await calls(page)).filter((c) => c.plugin === 'AdhanAlarm' && c.method === 'configure').length, { timeout: 20_000 }).toBeGreaterThan(0)
   const conf = (await calls(page)).filter((c) => c.plugin === 'AdhanAlarm' && c.method === 'configure').at(-1)!
