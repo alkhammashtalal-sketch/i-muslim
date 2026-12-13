@@ -18,7 +18,7 @@ const shot = async (page: Page, name: string, el?: ReturnType<Page['locator']>) 
 async function asIosApp(page: Page) {
   await pastWelcome(page)
   await page.addInitScript(() => {
-    const calls: { plugin: string; method: string; options: unknown }[] = []
+    const calls: { plugin: string; method: string; options: unknown; result: unknown }[] = []
     ;(window as unknown as { __calls: typeof calls }).__calls = calls
     const answers: Record<string, Record<string, (o: unknown) => unknown>> = {
       AlertSounds: { status: () => ({ ready: {} }), prepare: () => ({ ok: true }), channels: () => ({ ready: {} }) },
@@ -31,6 +31,19 @@ async function asIosApp(page: Page) {
         schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
         checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
       },
+      // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): a tap's whole set in one apply. Without
+      // it the proxy throws UNIMPLEMENTED, applyLocal returns 'error' and the switch springs back.
+      AlertPlan: {
+        apply: (o) => {
+          // as AlertPlan.swift's `wanted` (153-155): an entry without a whole, non-negative numeric id or without a
+          // numeric extra.at is refused, never added
+          const ns = (o as { notifications: { id?: unknown; extra?: { at?: unknown } }[] }).notifications
+          const ok = ns.filter((n) => typeof n.id === 'number' && Number.isInteger(n.id) && n.id >= 0 && !!n.extra && typeof n.extra === 'object' && typeof n.extra.at === 'number' && Number.isFinite(n.extra.at))
+          return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: ns.length - ok.length }
+        },
+        log: () => ({ text: '', count: 0 }),
+        late: () => ({ count: 0, maxSec: 0 }),
+      },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
     const w = window as unknown as Record<string, unknown>
@@ -38,8 +51,9 @@ async function asIosApp(page: Page) {
     w.Capacitor = {
       PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
       nativePromise: async (plugin: string, method: string, options: unknown) => {
-        calls.push({ plugin, method, options })
-        return answers[plugin]?.[method]?.(options) ?? {}
+        const result = answers[plugin]?.[method]?.(options) ?? {}
+        calls.push({ plugin, method, options, result })
+        return result
       },
       nativeCallback: () => 'cb',
     }
@@ -82,15 +96,29 @@ test.describe('0072-add18: «التنبيهات» in the app’s settings', () =
     await expect(sec.getByText('بعد الشروق بـ٣٠ دقيقة', { exact: true })).toBeVisible()
     await sec.scrollIntoViewIfNeeded()
     await shot(page, 'settings-morning-on-ar', sec)
-    const scheduled = await page.evaluate(() =>
-      (window as unknown as { __calls: { plugin: string; method: string; options: { notifications?: { body: string; sound?: string; extra: { kind: string } }[] } }[] }).__calls
-        .filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule')
-        .pop(),
-    )
-    const ns = scheduled?.options.notifications ?? []
-    const m = ns.filter((n) => n.extra.kind === 'adhkarMorning')
+    // On the iPhone the plan goes to AlertPlan.apply (alert-plan-ios.ts, since b76322bcd on 7 Dec), never to the plugin's
+    // schedule: the last one, once the tap's queue has run it.
+    type Note = { id: unknown; body: string; sound?: string; schedule: { at: Date | string }; extra: { kind: string; at?: unknown } }
+    const morning = async () => {
+      const applied = await page.evaluate(() =>
+        (window as unknown as { __calls: { plugin: string; method: string; options: { notifications?: Note[] } }[] }).__calls
+          .filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply')
+          .pop(),
+      )
+      return (applied?.options.notifications ?? []).filter((n) => n.extra.kind === 'adhkarMorning')
+    }
+    await expect.poll(async () => (await morning()).length).toBeGreaterThan(20)
+    const m = await morning()
     expect(m.length).toBeGreaterThan(20)
     expect(m[0]).toMatchObject({ body: 'أذكار الصباح', sound: 'muslim-calm.caf' })
+    // each as the native side takes it (AlertPlan.swift `wanted`): a whole, non-negative numeric id, and extra.at its time
+    for (const n of m) {
+      expect(Number.isInteger(n.id) && (n.id as number) >= 0, `id ${String(n.id)}`).toBe(true)
+      expect(n.extra.at, `extra.at of ${String(n.id)}`).toBe(new Date(n.schedule.at).getTime())
+    }
+    expect(await page.evaluate(() => (window as unknown as { __calls: { plugin: string; method: string }[] }).__calls.filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').length)).toBe(0)
+    const refused = await page.evaluate(() => (window as unknown as { __calls: { plugin: string; method: string; result: { refused?: number } }[] }).__calls.filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').map((c) => c.result.refused))
+    expect(refused.every((r) => r === 0), JSON.stringify(refused)).toBe(true)
   })
 
   test('the server’s own manifest (approved, add-on 0072-add24 §1) offers the adhan, with «يُسمع عند دخول وقت الصلاة فقط»', async ({ page }) => {

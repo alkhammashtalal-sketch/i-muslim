@@ -33,6 +33,9 @@ const phone = vi.hoisted(() => {
     store,
     calls: [] as string[],
     planned: 0,
+    /** DEFAULTS_LIVE as this test says (the committed value is never read, review of defaults-140 C5): off but in the
+     *  gentle card's test (condition 1 of the review of defaults-int-140). */
+    live: false,
     /** AlarmKit's answer once given; until then AdhanAlarm.available waits (`answer` gives it). */
     late: null as Answer | null,
     answer: (_: Answer) => undefined as void,
@@ -67,6 +70,18 @@ const phone = vi.hoisted(() => {
   }
   return { state }
 })
+// The flag and the loaders' defaults as this test says (android-notify-140.test.ts does the same for the loaders): the
+// card reads DEFAULTS_LIVE itself (cardNow), so it is a getter on the test's state, read at each use.
+vi.mock('../../web/src/native/first-run-defaults', async (orig) => {
+  const m = await orig<typeof import('../../web/src/native/first-run-defaults')>()
+  return {
+    ...m,
+    get DEFAULTS_LIVE() {
+      return phone.state.live
+    },
+    rawWithDefault: (key: string, d: Parameters<typeof m.rawWithDefault>[1]) => m.rawWithDefault(key, { ...d, live: d.live ?? phone.state.live }),
+  }
+})
 // The plan made again after the journey: recorded, not run (android-notify-140.test.ts runs it).
 vi.mock('../../web/src/native/device', () => ({
   rescheduleAlerts: async () => {
@@ -85,6 +100,7 @@ beforeEach(() => {
   s.store.clear()
   s.calls = []
   s.planned = 0
+  s.live = false
   s.late = null
   s.answer = () => undefined
 })
@@ -144,6 +160,39 @@ describe('C-c: a late answer from AlarmKit adds nothing the journey\'s screen di
     expect(new Set(totals)).toEqual(new Set([2]))
     const { stepsFor } = await import('../../web/src/native/permission-journey')
     expect(stepsFor(shown, J.featuresNow())).toEqual(['location', 'notifications'])
+  })
+
+  it('condition 1: the card a day later, with DEFAULTS_LIVE on in this test: «alarms» with the system\'s prompt, and its tap asks AlarmKit once', async () => {
+    // a fresh install of 1.4.0 with the new defaults live: the five bells and «الأذان يُسمع دائمًا» on, nothing stored
+    s.live = true
+    s.store.set('muslim.firstRun.v1', JSON.stringify({ v: 140, kind: 'fresh', at: new Date().toISOString() }))
+    const { J, shown } = await timedOut()
+    const view = J.journeyView(shown)
+    expect(view.fajr).toBe(false)
+    await lateAnswer('notDetermined')
+    expect(J.featuresNow()).toMatchObject({ alerts: true, adhanAlways: true })
+    const totals: number[] = []
+    await J.startJourney('ar', pageChoice(view, shown), (_, total) => totals.push(total))
+    // the journey asked what its screen listed (location, notifications), not AlarmKit
+    expect(new Set(totals)).toEqual(new Set([2]))
+    expect(s.calls).not.toContain('AdhanAlarm.authorize')
+    expect(J.loadLedger().asked.alarms).toBeUndefined()
+    // the journey's own day: no card
+    expect(await J.cardNow(new Date(Date.now() + 60_000))).toBeNull()
+    // a day later: the late answer was kept, so the phone is iOS 26 and the adhan's alarms need AlarmKit, never asked
+    const dayLater = new Date(Date.now() + 86_400_000 + 60_000)
+    expect(J.neededNow()).toContain('alarms')
+    const card = await J.cardNow(dayLater)
+    expect(card).toEqual({ perm: 'alarms', action: 'ask' })
+    expect(s.calls).not.toContain('AdhanAlarm.authorize')
+    // the person's tap on it: AlarmKit's own prompt, once; the answer recorded; the plan made again
+    const planned = s.planned
+    expect(await J.openCard(card!.perm, card!.action, 'ar')).toBe('granted')
+    expect(s.calls.filter((c) => c === 'AdhanAlarm.authorize')).toHaveLength(1)
+    expect(J.loadLedger().asked.alarms).toMatchObject({ state: 'granted' })
+    expect(s.planned).toBe(planned + 1)
+    // asked once: the card does not come back
+    expect(await J.cardNow(new Date(dayLater.getTime() + 2 * 86_400_000))).toBeNull()
   })
 
   it('«لاحقًا» after a late «authorized»: no Fajr alarm set, nothing saved for it', async () => {
