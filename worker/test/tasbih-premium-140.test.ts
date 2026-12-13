@@ -238,7 +238,14 @@ describe('4 and 7: the current faults, fixed without the switch', () => {
     expect(coverAvoid(false)).toBe(COVER_ALWAYS)
     expect(coverAvoid(true)).toContain(COVER_AVOID)
     expect(coverAvoid(true)).toContain(COVER_ALWAYS)
-    expect(read('web/src/v2/daily/tasbih/Tasbih.tsx')).toContain('className="tool-card pad tasbih-after"')
+    const src = read('web/src/v2/daily/tasbih/Tasbih.tsx')
+    expect(src).toContain('className="tool-card pad tasbih-after"')
+    // the page's parts are watched (main#main.scroll is of fixed size: its own size never changes), anew with each
+    // content, and the bar asked to look at once (a page reached inside the app, review of B11)
+    expect(src).not.toContain('coverWatch(mainRef.current)')
+    expect(src).toContain('[...(mainRef.current?.children ?? [])].map((el) => coverWatch(el))')
+    expect(src).toContain('window.dispatchEvent(new Event(COVER_RECHECK))')
+    expect(src).toMatch(/\}, \[texts, error, say\]\)/)
   })
 })
 

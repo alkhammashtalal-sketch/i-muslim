@@ -18,7 +18,7 @@ import { deviceStorage } from '../../../storage/device'
 import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
 import { sayLine } from '../mawaqif/say-model'
-import { coverWatch } from '../../nav/useBarAutoHide'
+import { COVER_RECHECK, coverWatch } from '../../nav/useBarAutoHide'
 
 type Saved = TasbihSaved
 const KEY = TASBIH_KEY
@@ -72,9 +72,6 @@ function TasbihBefore() {
     )
   }, [lang])
   useEffect(fetchAll, [fetchAll])
-  // «بعد الصلاة» is drawn once the hadiths are in, and moves as the fonts come: the floating bar looks again whether it
-  // stands over it each time the page's size changes (item 7)
-  useEffect(() => coverWatch(mainRef.current), [])
 
   // The words, with the source's own diacritics, cut from the hadith texts (tasbih-model.ts, shared with the widgets).
   const words = useMemo(() => (texts ? tasbihWords(texts) : []), [texts])
@@ -86,6 +83,16 @@ function TasbihBefore() {
   // Add-on 0072-add266: outside Arabic, each word's reading (and the current one's meaning) under its Arabic
   const say = useSayFiles()
   const sayOf = (k: string) => (say ? sayLine(k, say).say : null)
+  // «بعد الصلاة» is drawn once the hadiths are in, and moves as the fonts and the readings come: the floating bar looks
+  // again whether it stands over it whenever a part of the page changes size (item 7). The page's parts are watched, not
+  // main#main.scroll: a scrolling box of fixed size, its size never changes when its content arrives. Watching starts
+  // with each new content (its first report is the recheck), so a page reached inside the app, its fonts in, the app's
+  // own start-up rechecks long spent, is looked at too.
+  useEffect(() => {
+    const parts = [...(mainRef.current?.children ?? [])].map((el) => coverWatch(el))
+    window.dispatchEvent(new Event(COVER_RECHECK))
+    return () => parts.forEach((off) => off())
+  }, [texts, error, say])
   const currentKey = st.after ? `tasbih:s${st.step}` : st.word < words.length ? `tasbih:w${st.word}` : null
   const limit = st.after ? (steps[st.step]?.count ?? 33) : st.limit
   const current = st.after ? (steps[st.step]?.label ?? steps[st.step]?.words) : st.word < words.length ? words[st.word] : st.custom
