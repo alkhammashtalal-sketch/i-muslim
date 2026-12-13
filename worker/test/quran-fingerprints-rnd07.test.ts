@@ -17,8 +17,11 @@ import { ayahText, fileSha, fingerprint, fingerprints, HAFS } from '../../script
 //   3. where data/raw/tanzil is here: the two texts compared after the conventions of the table below, each with its
 //      count. Our text is never changed: every mapping works on an in-memory copy, for the comparison only.
 // RND-07 stopped at step 3 (TASKS.md: «أي اختلاف غير مفسَّر يوقف البند ويُرفع للمنسّق، ولا يُصحَّح النص آليًا»): 328
-// ayat still differ, 326 in their pause marks alone and two in letters or marks (UNEXPLAINED below). They are listed so
-// that any new difference fails this test; they are not accepted, and nothing here corrects either text.
+// ayat still differ, 326 in their pause marks alone and two in letters or marks. The coordinator's decision
+// (relay/w1/QUEUE.md, section E): the reference is the Complex's text, and not one letter of ours changes for Tanzil;
+// 15:7 is a source difference (one word in ours, as in the Complex's own file), and 17:7 and the pause marks are
+// «فرق مصدر، لم يُفسَّر بعد». Each is listed, by code points, in data/hafs-tanzil-allowlist.json: the test passes with
+// exactly that list and fails on any difference that is new, moved or changed. Nothing here corrects either text.
 const ROOT = path.resolve(import.meta.dirname, '../..')
 type Fixture = { algorithm: string; source: { zip: string; zipSha256: string; doc: string }; count: number; ayat: string[] }
 type Ayah = { aya: number; words: string[]; hizb?: boolean }
@@ -164,29 +167,58 @@ function apply(side: 'ours' | 'tanzil', text: string, key: string, bases: Basis[
   return t
 }
 
-// RND-07 stopped here. 326 ayat differ in pause marks alone (U+06D6–U+06DC): a sign in one text and none or another in
-// the other, at 352 words (the report lists each, with its code points). No document found explains them.
-const PAUSE_ONLY = `
-2:25 2:57 2:61 2:81 2:95 2:103 2:105 2:112 2:120 2:126 2:129 2:133 2:138 2:145 2:147 2:159 2:160 2:162 2:170
-2:174 2:184 2:195 2:197 2:203 2:205 2:206 2:207 2:216 2:217 2:219 2:222 2:224 2:232 2:246 2:261 2:262 2:280
-2:282 3:7 3:12 3:13 3:15 3:31 3:49 3:51 3:76 3:78 3:80 3:93 3:95 3:107 3:114 3:116 3:144 3:151 3:154 3:162 3:167
-3:176 3:177 3:178 3:194 3:195 3:197 3:199 4:32 4:60 4:102 4:140 4:141 4:152 5:3 5:4 5:9 5:13 5:24 5:39 5:53 5:93
-5:95 5:103 5:106 5:119 6:3 6:5 6:21 6:25 6:32 6:51 6:54 6:56 6:74 6:80 6:119 6:128 6:135 6:144 6:151 6:152 7:27
-7:30 7:34 7:35 7:54 7:65 7:70 7:73 7:85 7:141 7:157 7:163 7:164 7:167 7:169 7:172 8:17 8:31 8:42 8:43 8:50 8:52
-8:53 8:54 8:70 8:75 9:2 9:3 9:12 9:25 9:30 9:53 9:67 9:79 9:99 9:101 10:13 10:15 10:22 10:49 10:54 10:81 11:31
-11:37 11:64 11:66 11:84 12:40 12:64 12:109 13:8 13:14 13:17 13:25 13:27 13:35 14:9 14:22 14:47 15:13 15:60 16:5
-16:11 16:12 16:13 16:14 16:17 16:24 16:25 16:28 16:32 16:38 16:43 16:51 16:55 16:57 16:61 16:62 16:64 16:67
-16:69 16:76 16:78 16:79 16:80 16:94 16:96 16:101 16:125 17:8 17:44 17:69 17:82 17:83 18:86 18:91 19:10 19:34
-19:38 20:12 20:54 20:128 21:10 21:24 21:30 21:42 21:67 21:74 22:30 22:32 22:40 22:44 22:59 22:60 22:63 22:64
-22:65 22:70 22:72 22:74 22:76 23:23 23:27 23:32 23:44 23:62 24:6 24:8 24:22 24:30 24:35 24:37 25:7 25:44 25:59
-26:59 26:139 26:158 27:34 27:36 27:52 28:29 28:31 28:35 28:37 28:71 28:72 28:80 29:10 29:33 29:41 29:50 29:53
-29:66 30:54 31:27 31:28 31:29 32:26 32:27 33:1 33:32 34:22 34:33 35:5 35:13 36:19 36:35 36:68 36:73 37:42 37:138
-38:8 38:30 38:44 38:59 38:76 39:7 39:8 39:20 39:33 39:75 40:7 40:12 40:46 40:56 41:21 41:28 41:40 41:44 41:45
-42:11 42:36 43:51 44:37 46:8 46:10 46:33 47:2 47:4 47:10 47:20 47:25 48:9 57:4 57:8 57:12 57:13 57:27 57:29 58:8
-58:18 60:1 60:10 60:12 64:6 65:6 65:12 67:23 68:39 69:7 71:4 71:28 73:20 74:31 84:15 89:21`.trim().split(/\s+/)
-// And two in their letters or marks, each described exactly below.
-const OTHER = ['15:7', '17:7']
+// What is left after the table: data/hafs-tanzil-allowlist.json (committed, code points only), the coordinator's
+// decision (relay/w1/QUEUE.md, section E). `word` is 1-based in the comparison form. pause-mark: the two words are the
+// same once the pause marks U+06D6–U+06DC are removed, and the entry holds only those marks (empty: none). word-split
+// and letters-marks: the whole differing span, ours against Tanzil's, U+0020 between words.
+type Entry = { ayah: string; word: number; kind: 'pause-mark' | 'word-split' | 'letters-marks'; status: 'source-difference' | 'source-difference-unexplained'; ours: string; tanzil: string }
+const ALLOW_FILE = path.join(ROOT, 'data/hafs-tanzil-allowlist.json')
+const ALLOW = JSON.parse(fs.readFileSync(ALLOW_FILE, 'utf8')) as { counts: Record<string, number>; entries: Entry[] }
 const PAUSE = /[ۖ-ۜ]/g
+const hex = (s: string) => [...s].map((c) => c.codePointAt(0)!.toString(16).toUpperCase().padStart(4, '0')).join(' ')
+const pauseOf = (w: string) => hex((w.match(PAUSE) ?? []).join(''))
+
+/** The differences of one ayah in the comparison form, as allowlist entries (without their status). */
+function hunks(key: string, o: string, t: string): Omit<Entry, 'status'>[] {
+  const ow = o.split(' ')
+  const tw = t.split(' ')
+  const out: Omit<Entry, 'status'>[] = []
+  if (ow.length === tw.length) {
+    ow.forEach((w, i) => {
+      if (w === tw[i]) return
+      if (w.replace(PAUSE, '') === tw[i].replace(PAUSE, '')) out.push({ ayah: key, word: i + 1, kind: 'pause-mark', ours: pauseOf(w), tanzil: pauseOf(tw[i]) })
+      else out.push({ ayah: key, word: i + 1, kind: 'letters-marks', ours: hex(w), tanzil: hex(tw[i]) })
+    })
+    return out
+  }
+  // A different word count: one span, between the longest common start and end.
+  let p = 0
+  while (p < ow.length && p < tw.length && ow[p] === tw[p]) p++
+  let e = 0
+  while (e < ow.length - p && e < tw.length - p && ow[ow.length - 1 - e] === tw[tw.length - 1 - e]) e++
+  const os = ow.slice(p, ow.length - e).join(' ')
+  const ts = tw.slice(p, tw.length - e).join(' ')
+  out.push({ ayah: key, word: p + 1, kind: os.replace(/ /g, '') === ts.replace(/ /g, '') ? 'word-split' : 'letters-marks', ours: hex(os), tanzil: hex(ts) })
+  return out
+}
+
+describe('the allowlist of source differences (data/hafs-tanzil-allowlist.json)', () => {
+  it('354 entries in 328 ayat: 352 pause marks, 15:7 a source difference, 17:7 unexplained; code points only', () => {
+    const by = (k: string) => ALLOW.entries.filter((e) => e.kind === k).length
+    expect([ALLOW.entries.length, by('pause-mark'), by('word-split'), by('letters-marks')]).toEqual([354, 352, 1, 1])
+    expect(new Set(ALLOW.entries.map((e) => e.ayah)).size).toBe(328)
+    expect(ALLOW.counts).toEqual({ 'pause-mark': 352, 'word-split': 1, 'letters-marks': 1, ayat: 328 })
+    // 15:7 is a source difference (our text is the Complex's own); every other entry «فرق مصدر، لم يُفسَّر بعد».
+    for (const e of ALLOW.entries) expect(e.status, `${e.ayah} ${e.word}`).toBe(e.ayah === '15:7' ? 'source-difference' : 'source-difference-unexplained')
+    expect(ALLOW.entries.filter((e) => e.kind !== 'pause-mark').map((e) => `${e.ayah} ${e.word} ${e.kind}`)).toEqual(['15:7 1 word-split', '17:7 12 letters-marks'])
+    for (const e of ALLOW.entries) {
+      expect(`${e.ours}|${e.tanzil}`, e.ayah).toMatch(/^(?:[0-9A-F]{4}(?: [0-9A-F]{4})*)?\|(?:[0-9A-F]{4}(?: [0-9A-F]{4})*)?$/)
+      if (e.kind === 'pause-mark') expect(`${e.ours} ${e.tanzil}`.trim().split(' ').every((c) => /^06D[6-9A-C]$/.test(c)), e.ayah).toBe(true)
+    }
+    // No Quranic text in the entries: code points only.
+    expect(JSON.stringify(ALLOW.entries)).not.toMatch(/[؀-ۿ]/)
+  })
+})
 
 describe.skipIf(!HAS_TANZIL)('against Tanzil\'s Uthmani (data/raw/tanzil, test-only, outside git)', () => {
   const raw = HAS_TANZIL ? fs.readFileSync(TANZIL) : Buffer.alloc(0)
@@ -229,7 +261,6 @@ describe.skipIf(!HAS_TANZIL)('against Tanzil\'s Uthmani (data/raw/tanzil, test-o
       else unexplained.push(k)
     }
   const both = (k: string) => [apply('ours', ours.get(k)!, k, ['documented', 'observed'], basmala), apply('tanzil', tanzil.get(k)!, k, ['documented', 'observed'], basmala)]
-  const cps = (s: string) => [...s].map((c) => c.codePointAt(0)!.toString(16).toUpperCase().padStart(4, '0'))
 
   it('each convention applies exactly as many times as the table says, in each text', () => {
     for (const r of RULES) expect(counts.get(r.id) ?? { ours: 0, tanzil: 0 }, r.id).toEqual({ ours: r.ours, tanzil: r.tanzil })
@@ -245,21 +276,18 @@ describe.skipIf(!HAS_TANZIL)('against Tanzil\'s Uthmani (data/raw/tanzil, test-o
     expect(matched.length + observed.length + unexplained.length).toBe(6236)
   })
 
-  it('UNEXPLAINED, for the coordinator (RND-07 stopped; not accepted): 326 ayat whose pause marks alone differ', () => {
-    expect(unexplained.filter((k) => !OTHER.includes(k))).toEqual(PAUSE_ONLY)
-    for (const k of PAUSE_ONLY) {
-      const [o, t] = both(k)
-      expect(o, k).not.toBe(t)
-      expect(o.replace(PAUSE, ''), k).toBe(t.replace(PAUSE, ''))
-    }
+  it('every difference left is in the allowlist, by code points, and every entry of it is still a difference', () => {
+    const found = unexplained.flatMap((k) => hunks(k, ...(both(k) as [string, string])))
+    const listed = ALLOW.entries.map(({ status: _s, ...e }) => e)
+    // Exactly the list: a new difference (another ayah, another word, another mark) fails, and so does a fixed one.
+    expect(found).toEqual(listed)
   })
 
-  it('UNEXPLAINED, for the coordinator (RND-07 stopped; not accepted): 15:7 one word or two, 17:7 a small waw and maddah', () => {
-    expect(unexplained.filter((k) => OTHER.includes(k))).toEqual(OTHER)
+  it('15:7 one word in ours, two in Tanzil\'s; 17:7 a small waw and maddah in Tanzil\'s; the rest of each the same', () => {
     // 15:7: the Complex's first word «لَّوۡمَا» is one word; Tanzil writes it as two, «لَّوْ مَا». The rest the same.
     const [o15, t15] = both('15:7')
     expect(t15.replace(' ', '')).toBe(o15)
-    expect(cps(t15.split(' ').slice(0, 2).join(' '))).toEqual(['0644', '064E', '0651', '0648', '0652', '0020', '0645', '064E', '0627'])
+    expect(hex(t15.split(' ').slice(0, 2).join(' '))).toBe('0644 064E 0651 0648 0652 0020 0645 064E 0627')
     // 17:7: in «لِيَسُـُٔواْ» Tanzil has, after the sin with damma, a tatweel, a small waw U+06E5 and a maddah U+0653
     // that the Complex's file does not have («لِيَسُـۥٓـُٔوا۟»). The rest the same.
     const [o17, t17] = both('17:7')
