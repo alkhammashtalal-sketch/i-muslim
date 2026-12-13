@@ -20,7 +20,8 @@
 }
 
 .tb {
-  --tb-med: min(300px, 78vw, calc(100dvh - 400px));
+  /* never under 240 px (a browser's own bars on a small phone): the 33 dots keep their air between them */
+  --tb-med: max(240px, min(300px, 78vw, calc(100dvh - 400px)));
   --tb-ink: #1d1914;
   --tb-lapis: #1e3a6b;
   --tb-muted: #5f574b;
@@ -512,7 +513,7 @@
 
 /* 6: the focus mode: the whole screen, over the floating bar and the header */
 .tb-focus {
-  --tb-med: min(342px, 88vw, calc(100dvh - 330px - env(safe-area-inset-top) - env(safe-area-inset-bottom)));
+  --tb-med: max(240px, min(342px, 88vw, calc(100dvh - 330px - env(safe-area-inset-top) - env(safe-area-inset-bottom))));
   --tb-lapis: #1e3a6b;
   --tb-muted: #5f574b;
   --tb-gold-d: #795d24;
