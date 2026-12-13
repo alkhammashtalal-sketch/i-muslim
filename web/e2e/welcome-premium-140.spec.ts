@@ -322,7 +322,8 @@ async function apart(page: Page, engine: string) {
         toRim = Math.min(toRim, fromY(t) - rimFoot(px));
       });
       const css = (pp: number) => (pp / 2857) * a.height;
-      console.log(`${engine} ${lang} ${w}: «سورة الرعد» to the foot's rim ${toRim.toFixed(2)} painting px (${css(toRim).toFixed(2)} CSS px), to the ring ${toRing.toFixed(2)} painting px (${css(toRing).toFixed(2)} CSS px)`);
+      const design = await page.locator(".wl").evaluate((el) => (el.classList.contains("wl-flower") ? "flower" : "premium"));
+      console.log(`${design} ${engine} ${lang} ${w}: «سورة الرعد» to the foot's rim ${toRim.toFixed(2)} painting px (${css(toRim).toFixed(2)} CSS px), to the ring ${toRing.toFixed(2)} painting px (${css(toRing).toFixed(2)} CSS px)`);
       test.info().annotations.push({ type: `${engine} ${lang} ${w}: «سورة الرعد» to the foot's rim / the ring (painting px)`, description: `${toRim.toFixed(2)} / ${toRing.toFixed(2)}` });
       expect.soft(toRim, `${engine} ${lang} ${w}: ≥ 2 painting px under the foot's gold`).toBeGreaterThanOrEqual(2);
       expect.soft(toRing, `${engine} ${lang} ${w}: ≥ 4 painting px over the ring`).toBeGreaterThanOrEqual(4);
