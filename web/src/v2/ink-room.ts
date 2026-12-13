@@ -8,7 +8,7 @@
 // rect by the half-leading. What the ink rises above the first line box, or falls below the last, is given to the text
 // as two custom properties its padding reads (`--ink-room-top`, `--ink-room-bottom`, px; 0 for a text whose ink stays
 // inside), so the design's spacing is kept between the title and the verse's letters. The words are never touched.
-import { canvas, inkBox, linesOf, shown } from './ink-centre'
+import { afterFonts, canvas, inkBox, linesOf, shown } from './ink-centre'
 
 export type Room = { top: number; bottom: number }
 
@@ -69,7 +69,7 @@ export const gapMargin = (now: number, gap: number, min = LINE_GAP) => Math.max(
 
 /** Gives each text matched by `selector` in `root` the room its ink needs (its padding reads the two properties), and
  *  each line matched by `lines` (a name of two words in its disc, a line each) LINE_GAP px of paper under the
- *  ink of the line before it (`--ink-gap`, read by its margin-top; 0 when they are apart), now, when the fonts come,
+ *  ink of the line before it (`--ink-gap`, read by its margin-top; 0 when they are apart), once the fonts are in,
  *  when the words change and when the size changes. Returns the clean-up. */
 export function watchInkRoom(root: HTMLElement, selector: string, lines?: string): () => void {
   let raf = 0
@@ -102,12 +102,16 @@ export function watchInkRoom(root: HTMLElement, selector: string, lines?: string
         put(el, '--ink-gap', `${roomPx(gapMargin(now, b.top - a.bottom), dpr)}px`)
       }
   }
-  function soon() {
-    if (!raf) raf = requestAnimationFrame(run)
-  }
-  soon()
   let alive = true
-  void document.fonts?.ready.then(() => alive && soon())
+  let ready = false
+  function soon() {
+    if (ready && alive && !raf) raf = requestAnimationFrame(run)
+  }
+  // nothing measured before the fonts are in (ink-centre.ts afterFonts)
+  afterFonts(() => {
+    ready = true
+    soon()
+  })
   document.fonts?.addEventListener?.('loadingdone', soon)
   // the words (a page turned, a language, a text that comes late); not the attributes, which this sets itself
   const mo = new MutationObserver(soon)
