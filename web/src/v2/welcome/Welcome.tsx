@@ -262,7 +262,11 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     const font = (spec: string, text: string) => f?.load(spec, text).catch(() => undefined)
     const ready = Promise.all([
       // the painting (the flower arch's once its top is known), and the flower arch's chain, cream and edge with it
-      FLOWER ? chosen.current!.promise.then((src) => Promise.all([decoded(src), decoded(CHAIN.src), decoded(CREAM_SRC), decoded(EDGE_SRC)])) : paint.current?.decode().catch(() => undefined),
+      // (the page's own <img>, decoded as the premium welcome's is: a separate Image of the same file left the iPhone
+      // drawing the page for 2 s without its painting after the launch screen went, B8's first simulator run)
+      FLOWER
+        ? chosen.current!.promise.then(() => Promise.all([paint.current?.decode().catch(() => undefined), decoded(CHAIN.src), decoded(CREAM_SRC), decoded(EDGE_SRC)]))
+        : paint.current?.decode().catch(() => undefined),
       decoded('/brand/logo-i.png'),
       decoded('/brand/logo-palm.png'),
       font(`700 50px ${TEXT_FONT}`, 'مسلم'),
