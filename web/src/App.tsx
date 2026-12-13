@@ -51,6 +51,7 @@ import { useBarAutoHide } from './v2/nav/useBarAutoHide'
 import { fitBar } from './v2/nav/bar-fit'
 import { watchBleed } from './components/bleed'
 import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
+import { WORD_MEANINGS_SOURCE } from './v2/daily/flags'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
 // Everything not on the welcome or the first screen of «يومك» is loaded when first opened (add-on 0072-add160 §ب12;
@@ -318,6 +319,10 @@ export default function App() {
   const inVerify = view === 'chat' && route.view === 'verify'
   // The daily screens (reply 0032 D) bring their own header (back and title).
   const inToday = view === 'chat' && route.view === 'today'
+  // «كلمات القرآن» waiting for the Complex's data, in the premium design (B9 item 4; VITE_POLISH_EMPTY=on only): the page
+  // draws its own banner with the back button, as the daily screens, so no app bar over it (WordsEmpty.tsx)
+  const premiumWords =
+    import.meta.env.VITE_POLISH_EMPTY === 'on' && view === 'chat' && route.view === 'tools' && route.tool === 'words' && WORD_MEANINGS_SOURCE !== 'on' && !(globalThis as { __wordMeaningsTest?: unknown }).__wordMeaningsTest
   const inHadith = view === 'chat' && route.view === 'hadith'
   // The language picker (reply 0033 §أ1): a full screen with its own back button and title, like the daily screens.
   const inLang = view === 'chat' && route.view === 'lang'
@@ -639,7 +644,7 @@ export default function App() {
           {/* The sky behind the header (V2): tall on the home page, short elsewhere. */}
           <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
-          {!inToday && !inLang && !inStarter && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
+          {!inToday && !inLang && !inStarter && !premiumWords && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>

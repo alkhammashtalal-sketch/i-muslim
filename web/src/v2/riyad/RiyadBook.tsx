@@ -7,7 +7,7 @@
 // (Talal 1 Dec 02:37). A hadith HadeethEnc grades weak carries the weak badge (CLAUDE.md §3.10) and has no cards.
 // «اصنع كروت» makes the hadith's set with its chapter (../cards/decks.ts riyadDeck). The day's hadith from the book
 // sits at the top of the index behind RIYAD_DAY (off; decision 420 §4).
-import { useEffect, useMemo, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { riyadhDayOf } from '../../native/offline-data'
 import { navigate, useRoute, hadithPath } from '../../quran/route'
@@ -20,6 +20,7 @@ import { openToday, Screen } from '../daily/Screen'
 import { contentDir } from '../lang/served'
 import { GradeBadge } from '../hadith/GradeBadge'
 import { useRiyad } from './riyad-data'
+import { riyadPremiumView } from './riyad-parts'
 import {
   firstPara,
   riyadBabPath,
@@ -37,6 +38,10 @@ import {
 import { fillR, RIYAD } from './strings-riyad'
 import '../daily/tools.css'
 import './riyad.css'
+
+// One hadith in the premium design (relay/w1/topics/empty-screens-premium.md B9 item 2), in a build with
+// VITE_POLISH_EMPTY=on only (polish/empty/RiyadHadithPremium.tsx); off, the branch is dead code and not in the build.
+const HadithPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../polish/empty/RiyadHadithPremium')) : null
 
 function go(path: string) {
   openToday(path)
@@ -281,6 +286,17 @@ export function RiyadBook() {
   const { bab, n } = riyadOfPath(location.pathname)
   const { ar, own, en, ready } = useRiyad(content)
   const chapter = ar && bab ? ar.babs[bab - 1] : null
+  // the premium hadith page (B9 item 2): drawn at once, waiting for the book with its banner, never an empty screen
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && HadithPremium) {
+    const one = ar && chapter && n ? (ar.hadiths[String(n)] ?? null) : null
+    const view = riyadPremiumView(bab, n, ready, !!one)
+    if (view)
+      return (
+        <Suspense fallback={null}>
+          <HadithPremium book={view === 'hadith' ? ar : null} h={view === 'hadith' ? one : null} own={own} en={en} />
+        </Suspense>
+      )
+  }
   return (
     <Screen title={s.title}>
       <div className="tool ry-screen" data-testid="riyad">

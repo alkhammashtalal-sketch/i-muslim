@@ -2,7 +2,7 @@
 // the saying's card with its share image already open. /today/salaf/<n>: the same card without it (a «قصة وفائدة»
 // notification's tap, add-on 0072-add246 §4.3). The card is Arabic, as on the home page; the widget that links
 // here says «بالعربية» in its gallery. A number not in the list shows the home's link instead.
-import { useMemo, useState } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
 import { quoteNote } from '../arabic-marks'
 import { Screen } from '../Screen'
@@ -12,12 +12,27 @@ import { SALAF_TITLE, SalafShareSheet } from './SalafShare'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { salafDeck } from '../../cards/decks'
 
+// The premium design (relay/w1/topics/empty-screens-premium.md B9 item 1), in a build with VITE_POLISH_EMPTY=on only:
+// the day's saying and the whole list, also where the path names no saying (polish/empty/SalafPremium.tsx). Off, the
+// branch is dead code and its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts).
+const Premium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/empty/SalafPremium')) : null
+
 export const salafOfPath = (path: string) => {
   const m = path.match(/^\/today\/salaf\/(\d{1,3})(?:\/share)?\/?$/)
   return m ? (SALAF_CARDS.find((c) => c.n === Number(m[1])) ?? null) : null
 }
 
 export function SalafPage() {
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Premium)
+    return (
+      <Suspense fallback={null}>
+        <Premium />
+      </Suspense>
+    )
+  return <SalafPageBefore />
+}
+
+function SalafPageBefore() {
   const [card] = useState(() => salafOfPath(location.pathname))
   // The date goes on the image only when it is this Riyadh day's saying.
   const [day] = useState(() => (card && salafOfDay()?.n === card.n ? salafDay() : null))
