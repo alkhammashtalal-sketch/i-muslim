@@ -43,18 +43,25 @@ const phone = vi.hoisted(() => {
     scheduleMs: 0,
     inFlight: 0,
     maxInFlight: 0,
-    /** The server's /api/config/hijri `offset` now; null: the read fails (no connection). */
-    server: 0 as number | null,
+    /** The server's /api/config/hijri `offset` now; null: the read fails (no connection); 'hang': it never answers
+     *  (the request ends only when its signal aborts, as a real fetch). */
+    server: 0 as number | null | 'hang',
     hijriReads: 0,
     /** SuhoorAlarm.configure's and enable's payloads, in order. */
     suhoor: [] as O[],
     /** What GoalReminders.store was given last. */
     goalItems: [] as O[],
   }
-  globalThis.fetch = (async (url: unknown) => {
+  globalThis.fetch = (async (url: unknown, init?: { signal?: AbortSignal }) => {
     if (/hijri/.test(String(url))) {
       state.hijriReads++
       if (state.server === null) throw new Error('offline')
+      if (state.server === 'hang')
+        return new Promise((_, reject) => {
+          const s = init?.signal
+          if (s?.aborted) reject(s.reason)
+          s?.addEventListener('abort', () => reject(s.reason ?? new Error('aborted')))
+        })
       const offset = state.server
       return { ok: true, status: 200, json: async () => ({ offset }) }
     }
@@ -297,6 +304,42 @@ describe('F2: the server\'s Hijri offset across a resume (scenarios 4, 4b–4f)'
     await p.device.rescheduleAlerts('ar')
     expect(lastConfigure().global).toBe(-1)
     expect(p.store.lastGlobalOffset()).toBe(-1)
+  })
+
+  it('a server that never answers: the read gives up after 4 s with the last offset read well, and a bell tap after the TTL waits no longer (review condition F2)', async () => {
+    const p = await launch()
+    suhoorOn(p)
+    s.server = -1
+    await p.device.rescheduleAlerts('ar')
+    expect(p.store.lastGlobalOffset()).toBe(-1)
+    p.push.savePushPrefs({ bells: ['fajr', 'maghrib'], ward: false })
+    // the date was mocked alone (beforeEach): vitest takes fake timers only from real ones
+    vi.useRealTimers()
+    vi.useFakeTimers({ now: T0 + 6 * HOUR })
+    try {
+      s.server = 'hang'
+      // the read itself
+      let read: number | undefined
+      void p.store.loadGlobalOffset().then((n) => void (read = n))
+      await vi.advanceTimersByTimeAsync(3_900)
+      expect(read, 'still waiting at 3.9 s').toBeUndefined()
+      await vi.advanceTimersByTimeAsync(200)
+      expect(read, 'given up by 4.1 s').toBe(-1)
+      // a bell tap after the TTL: its plan reads the offset again, and is held at most as long
+      vi.setSystemTime(T0 + 7 * HOUR)
+      const page = pageOf(p)
+      let answered = false
+      const tap = page.tap('dhuhr').then(() => void (answered = true))
+      await vi.advanceTimersByTimeAsync(3_900)
+      expect(answered, 'the tap waits on the read').toBe(false)
+      await vi.advanceTimersByTimeAsync(400)
+      expect(answered, 'the tap answered once the read gave up').toBe(true)
+      await tap
+      expect(sorted(p.push.loadPushPrefs().bells)).toEqual(['dhuhr', 'fajr', 'maghrib'])
+      expect(lastConfigure().global).toBe(-1)
+    } finally {
+      vi.useRealTimers()
+    }
   })
 
   it('NativeDevice forgets the read on every return to the foreground, before its plan', () => {

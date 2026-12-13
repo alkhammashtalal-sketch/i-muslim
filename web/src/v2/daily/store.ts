@@ -4,6 +4,7 @@ import { savedPlace, type Place } from '../../daily/location'
 import { autoRule, type Adjust } from '../../daily/method-auto'
 import { METHODS, type AsrSchool, type Method } from '../../daily/prayer'
 import { deviceStorage } from '../../storage/device'
+import { afterMs } from '../../anylang/timeout'
 
 const get = <T,>(key: string, fallback: T): T => {
   try {
@@ -128,6 +129,11 @@ export const hijriHref = () => (API_BASE ? api('/api/config/hijri') : '/config/h
  *  after the last read reads it again, and so does the first plan after each return to the foreground
  *  (forgetGlobalOffset); the calls of one open share one read. A clock set back reads it again too. */
 export const GLOBAL_OFFSET_TTL_MS = 5 * 60_000
+/** The read gives up after this (the independent review of fakeclock-fix-140, condition F2): a plan, a bell tap and the
+ *  widgets wait on it, and a slow server held a tap 3 s; on a timeout the last offset read well stands. afterMs
+ *  (anylang/timeout.ts) is a controller and a timer, as iOS 15 has no AbortSignal.timeout; api/client.ts's timeoutSignal
+ *  is the same, but that module carries build-time globals and would close a loop store → client → review → store. */
+export const GLOBAL_OFFSET_TIMEOUT_MS = 4_000
 let globalOffset: { read: Promise<number>; at: number } | null = null
 /** The last offset read well (Ramadan 1.4.0): a failed read gives it, never 0 over a known +1 (the suhoor's first night
  *  and the native sides take it, suhoor-device.ts). */
@@ -140,7 +146,7 @@ export const forgetGlobalOffset = () => {
 export function loadGlobalOffset(): Promise<number> {
   const now = Date.now()
   if (globalOffset && now >= globalOffset.at && now - globalOffset.at < GLOBAL_OFFSET_TTL_MS) return globalOffset.read
-  const read = fetch(hijriHref())
+  const read = fetch(hijriHref(), { signal: afterMs(GLOBAL_OFFSET_TIMEOUT_MS) })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
     .then((j: { offset?: unknown }) => {
       const n = Number(j?.offset)
