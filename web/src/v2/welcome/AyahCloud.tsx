@@ -7,6 +7,10 @@
 // not in welcome.css, to keep the first screen's style sheet within its budget (budget-0072-add160).
 // Its ink is centred on the cream by measure (Talal's rule, CLAUDE.md §8): the drawn letters, their marks with them,
 // read from the font (canvas metrics) against each line's baseline, the block moved by the difference.
+// B8 (relay/w1/topics/welcome-flower-arch.md item 4; Talal 13 December 16:41 «ابغى الالوان متطابقة مع مسلم… كخلفية وكلون
+// الخط»): on the flower-arch welcome the cream is the «مسلم» medallion's own (its tile, ./flower.ts CREAM_SRC, at the
+// painting's scale), without the white glow or the paper noise, and the ayah is «مسلم»'s lapis #1b3466; the gold, the
+// shadow, the hairline and every number of B7 as they are. The premium welcome keeps its own cream and ink.
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type Ref } from 'react'
 import {
   AYAH_END,
@@ -23,6 +27,12 @@ import {
   type CloudShape,
 } from './cloud'
 import { AYAH_FOR_SCREEN_READER } from './design'
+import { CREAM_SRC, CREAM_TILE } from './flower'
+
+/** The cloud's look: the premium welcome's (its gradient cream, glow and paper, ink #1b3563), or the flower arch's
+ *  (the medallion's cream, ink #1b3466 as «مسلم»). */
+export type CloudLook = 'premium' | 'flower'
+export const AYAH_INK: Record<CloudLook, string> = { premium: '#1b3563', flower: '#1b3466' }
 
 /** The pause mark lowered under its space (the spec: Amiri raises it ~1.4em above the space, onto the line above):
  *  `top: .8em` of its own size, .9 of the line's. */
@@ -115,7 +125,10 @@ function blockInk(block: HTMLElement) {
   return { top, bottom, left, right }
 }
 
-function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
+function CloudSvg({ c, cu, look }: { c: CloudShape; cu: number; look: CloudLook }) {
+  const flower = look === 'flower'
+  // the medallion's tile at the painting's scale: 400 painting px, in cloud units
+  const tile = CREAM_TILE / CLOUD_UNIT
   const box = cloudBox(c)
   const shape = (
     <>
@@ -136,6 +149,11 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
       focusable="false"
     >
       <defs>
+        {flower && (
+          <pattern id="wlc-cream" patternUnits="userSpaceOnUse" x={-tile / 2} y={c.top} width={tile} height={tile}>
+            <image href={CREAM_SRC} x="0" y="0" width={tile} height={tile} preserveAspectRatio="none" />
+          </pattern>
+        )}
         <linearGradient id="wlc-fill" gradientUnits="userSpaceOnUse" x1="0" y1={c.top} x2="0" y2={c.bottom}>
           <stop offset="0" stopColor="#fffbf1" />
           <stop offset=".55" stopColor="#f5ead0" />
@@ -184,9 +202,9 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
       <g fill="#7a5a1e" stroke="#7a5a1e" strokeWidth="3" opacity=".35">
         {shape}
       </g>
-      <g fill="url(#wlc-fill)">{shape}</g>
-      <rect {...band} fill="url(#wlc-glow)" clipPath="url(#wlc-clip)" />
-      <rect {...band} filter="url(#wlc-paper)" clipPath="url(#wlc-clip)" />
+      <g fill={flower ? 'url(#wlc-cream)' : 'url(#wlc-fill)'}>{shape}</g>
+      {!flower && <rect {...band} fill="url(#wlc-glow)" clipPath="url(#wlc-clip)" />}
+      {!flower && <rect {...band} filter="url(#wlc-paper)" clipPath="url(#wlc-clip)" />}
       <g filter="url(#wlc-hair)" fill="#000">
         {shape}
       </g>
@@ -197,7 +215,7 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
 /** The cloud and the reference under it, in the painting's box (`u`: one of 440 in px; `fonts`: measured again when
  *  the fonts come). `a11y`: the cloud's name for the screen reader, its reference alone (the ayah's text is hidden from
  *  it: no automated reading of the Quran, CLAUDE.md §11). */
-export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y }: { u: number; fonts: number; label: string; labelLang: string; labelRef: Ref<HTMLParagraphElement>; labelFit: number; a11y: string }) {
+export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y, look = 'premium' }: { u: number; fonts: number; label: string; labelLang: string; labelRef: Ref<HTMLParagraphElement>; labelFit: number; a11y: string; look?: CloudLook }) {
   // px per cloud unit
   const cu = (u * CLOUD_UNIT) / 3
   const [lay, setLay] = useState<Layout>(START)
@@ -254,7 +272,7 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
   return (
     <div className="wl-cloud" data-testid="welcome-cloud" style={S_CLOUD} role="img" lang={labelLang} aria-label={a11y}>
       <span className="wl-rem" ref={probe} aria-hidden="true" style={S_REM} />
-      <CloudSvg c={SHAPE} cu={cu} />
+      <CloudSvg c={SHAPE} cu={cu} look={look} />
       <div
         className="wl-ayah"
         ref={block}
@@ -263,7 +281,7 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
         aria-hidden={AYAH_FOR_SCREEN_READER ? undefined : 'true'}
         data-testid="welcome-ayah"
         data-scale={lay.s}
-        style={{ ...S_AYAH, fontSize: u * AYAH_SIZE * lay.s, transform: `translate(calc(-50% + ${lay.dx}px), calc(-50% + ${lay.dy}px))` }}
+        style={{ ...S_AYAH, color: AYAH_INK[look], fontSize: u * AYAH_SIZE * lay.s, transform: `translate(calc(-50% + ${lay.dx}px), calc(-50% + ${lay.dy}px))` }}
       >
         {LINES.map(({ words, mark }, i) => (
           <div className="wl-ayah-line" key={i}>

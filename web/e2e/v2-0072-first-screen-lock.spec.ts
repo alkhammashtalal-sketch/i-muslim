@@ -61,7 +61,10 @@ for (const [name, width, height, scale] of SIZES)
       await expect(page.locator('.wl-start')).toBeVisible()
       await expect(page.locator('.wl-lang')).toBeVisible()
       await page.clock.runFor(1500)
-      await expect(page).toHaveScreenshot(`welcome-${name}.png`, DIFF)
+      // B8 (first-screen-lock.json «welcome-flower-140»): a flower-arch build (VITE_WELCOME_DESIGN=flower) has its own
+      // references beside the default's, until it is made the default
+      const flower = (await page.locator('.wl').getAttribute('data-design')) === 'flower'
+      await expect(page).toHaveScreenshot(`welcome${flower ? '-flower' : ''}-${name}.png`, DIFF)
     })
 
     test('the language picker from the welcome page, as in build 17', async ({ page }) => {

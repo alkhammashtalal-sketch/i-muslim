@@ -133,7 +133,9 @@ test("the ayah in the cloud: ring-ayah.ts letter for letter, in the spec's faces
       lab: [lab.color, lab.fontWeight, lab.fontFamily, parseFloat(lab.fontSize)],
     };
   });
-  expect(st.ayah.slice(0, 2)).toEqual(["rgb(27, 53, 99)", "700"]);
+  // B8: the flower arch's ayah in «مسلم»'s lapis #1b3466 (relay/w1/topics/welcome-flower-arch.md item 4)
+  const flower = (await page.locator(".wl").getAttribute("data-design")) === "flower";
+  expect(st.ayah.slice(0, 2)).toEqual([flower ? "rgb(27, 52, 102)" : "rgb(27, 53, 99)", "700"]);
   expect(st.ayah[2]).toMatch(/Amiri/);
   expect(Math.abs((st.ayah[3] as number) - 14.2 * st.u)).toBeLessThan(0.05);
   expect(st.ayah[4]).toBeCloseTo(1.5, 3);
