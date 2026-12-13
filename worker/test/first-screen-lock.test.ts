@@ -312,7 +312,8 @@ describe('the first screens are locked to their approved references', () => {
   it('«سورة الرعد» by its ink (B8, the coordinator\'s ruling): only the default\'s two welcome references, B7\'s kept', () => {
     const a = LOCK['welcome-label-140']!
     expect(a.approvedBy).toBe('w1-coordinator')
-    expect(a.approval).toMatch(/^حكم المنسّق 13 ديس 18:15/)
+    // exactly what was approved: the placement by the ink and the two bounds, never a size
+    expect(a.approval).toBe('حكم المنسّق 18:15: الوضع بالحبر، والحدّان ≥2 و≥4')
     expect(a.date).toBe('2026-12-13T18:15+03:00')
     expect(a.relay).toContain('relay/w1/QUEUE.md')
     expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])

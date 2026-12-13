@@ -283,14 +283,14 @@
     "kept": "Only the two welcome references and the launch fingerprint change. The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) keep their hashes and pass unchanged."
   },
   "welcome-label-140": {
-    "approval": "حكم المنسّق 13 ديس 18:15 ومتابعته: «سورة الرعد» ≥ 2 بكسل لوحة عن حافة القدم الذهبية و≥ 4 عن الحلقة، في WebKit وChromium",
+    "approval": "حكم المنسّق 18:15: الوضع بالحبر، والحدّان ≥2 و≥4",
     "approvedBy": "w1-coordinator",
     "relay": [
       "relay/w1/QUEUE.md",
       "relay/w1/0072-review-queue/welcome-garden/flower-arch/report-1.md"
     ],
     "date": "2026-12-13T18:15+03:00",
-    "reason": "B7 left «سورة الرعد» touching the foot's gold rim in Chromium (−0.44 / −0.85 CSS px at 440 / 393, ar). B8 closes it on both welcomes: the label set by its drawn ink into the band between the foot's rim + 2 and the ring − 4 painting px (AyahCloud.tsx labelInkTop, its spare 0.55 to the rim's side), at 27 painting px (9 of 440; B7's 29 left no room for both bounds in both engines). Only the label moves and shrinks, so the default's two welcome references are taken again; the launch image leaves the label out and is unchanged.",
+    "reason": "B7 left «سورة الرعد» touching the foot's gold rim in Chromium (−0.44 / −0.85 CSS px at 440 / 393, ar). B8 closes it on both welcomes: the label set by its drawn ink into the band between the foot's rim + 2 and the ring − 4 painting px (AyahCloud.tsx labelInkTop, its spare 0.55 to the rim's side), at 27 painting px (9 of 440). The approval covers the placement by the ink and the two bounds only; the size 27 (B7's 29 measured 1.63 painting px under the rim in Chromium at 393, ar) awaits the coordinator's decision. Only the label moves and shrinks, so the default's two welcome references are taken again; the launch image leaves the label out and is unchanged.",
     "from": "welcome-flower-140",
     "files": {
       "welcome-16promax-mobile-darwin.png": "d4f874a2cb79287a899345efd6356195cf371813e6c4162515ff5e75c5f4ed3f",
