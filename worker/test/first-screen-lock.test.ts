@@ -27,6 +27,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
   'welcome-premium-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; recommendation: string; steps: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; where: string; rendered: string; kept: string }
   'welcome-cloud-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
+  'welcome-flower-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; launch: { prepared: Record<'@3x' | '@2x', string>; made: string; shipped: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -269,5 +270,35 @@ describe('the first screens are locked to their approved references', () => {
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
     for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
     for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add265!.files[f])
+  })
+  // B8 (Talal, 13 December 16:34–17:03, relay/w1/topics/welcome-flower-arch.md item 7): the flower-arch welcome, a third
+  // design behind VITE_WELCOME_DESIGN=flower. Its two references are added beside the default's (named welcome-flower-*),
+  // nothing of the default's taken again; its launch images prepared, not shipped until it is made the default.
+  it('the flower arch (B8): two references of its own beside the default\'s, under Talal\'s words of 16:34–17:03; its launch images prepared', () => {
+    const a = LOCK['welcome-flower-140']!
+    expect(a.approval).toBe('طلال 13 ديس 16:34–17:03، topics/welcome-flower-arch.md')
+    expect(a.approvedBy).toBe('Talal')
+    expect(a.date).toBe('2026-12-13T17:03+03:00')
+    expect(a.relay).toContain('relay/w1/topics/welcome-flower-arch.md')
+    expect(a.words.map((w) => w.date)).toEqual(['2026-12-13T16:34+03:00', '2026-12-13T16:41+03:00', '2026-12-13T16:58+03:00'])
+    expect(a.words[2].words).toMatch(/المفروض يكون التصميم متوافق مع الايلاند/)
+    expect(Object.keys(a.files).sort()).toEqual(['welcome-flower-16promax-mobile-darwin.png', 'welcome-flower-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) {
+      expect(LOCK.files[f], f).toBe(hash)
+      expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
+    }
+    // the default's welcome references and launch image untouched (welcome-cloud-140's)
+    const b7 = LOCK['welcome-cloud-140']!
+    for (const [f, hash] of Object.entries(b7.files)) expect(LOCK.files[f], f).toBe(hash)
+    expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', b7.launch.file))).digest('hex')).toBe(b7.launch.sha256)
+    expect(Object.keys(a.launch.prepared).sort()).toEqual(['@2x', '@3x'])
+    expect(a.launch.made).toMatch(/--top chain/)
+    expect(a.launch.shipped).toMatch(/DEFAULT_DESIGN = 'flower'/)
+    // the lock spec names a flower build's references apart
+    expect(fs.readFileSync(path.join(WEB, 'e2e/v2-0072-first-screen-lock.spec.ts'), 'utf8')).toContain("`welcome${flower ? '-flower' : ''}-${name}.png`")
+    // nothing else changed
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
   })
 })

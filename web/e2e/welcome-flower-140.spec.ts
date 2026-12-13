@@ -35,7 +35,7 @@ test("a browser: the rosette painting as it is, no chain sprite and no cap", asy
 });
 
 for (const [w, h] of [[440, 956], [375, 812], [375, 667]] as const)
-  test(`?wltop=chain at ${w}: the base painting and its own chain sprite over the band it came from, whole (no cutout known)`, async ({ page }) => {
+  test(`?wltop=chain at ${w} × ${h}: the base painting and its own chain sprite over the band it came from, whole (no cutout known)`, async ({ page }) => {
     await open(page, "&wltop=chain", w, h);
     await expect(page.locator(".wl")).toHaveAttribute("data-top", "chain");
     await expect(page.locator(".wl-paint")).toHaveAttribute("src", "/art/welcome-flower.webp");
