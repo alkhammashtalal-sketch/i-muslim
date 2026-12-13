@@ -3623,5 +3623,18 @@
   "tapWord": "Tippen Sie auf ein Wort, um seine Bedeutung zu sehen",
   "meaningsLater": "Die Bedeutungen erscheinen, sobald die Daten des König-Fahd-Komplexes eintreffen",
   "complex": "König-Fahd-Komplex zum Druck des edlen Korans"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Jetzt",
+  "times": "Adhkar der Tageszeit",
+  "tabMawaqif": "Adhkar für Momente",
+  "tabDuas": "Adhkar und Bittgebete",
+  "groupDay": "Ihr Tag",
+  "groupSky": "Reise und Himmel",
+  "groupFasting": "Fasten",
+  "groupStates": "Ihre Lage",
+  "groupPeople": "Mit anderen",
+  "fromEnc": "Aus der Hadith-Enzyklopädie",
+  "moreInTopic": "Weitere Adhkar zu diesem Thema"
  }
 }

@@ -3671,5 +3671,18 @@
   "tapWord": "Toque em qualquer palavra para ver o seu significado",
   "meaningsLater": "Os significados aparecerão quando chegarem os dados do Complexo do Rei Fahd",
   "complex": "Complexo do Rei Fahd para a Impressão do Nobre Alcorão"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Agora",
+  "times": "Adhkar do momento do dia",
+  "tabMawaqif": "Adhkar dos momentos",
+  "tabDuas": "Adhkar e súplicas",
+  "groupDay": "O seu dia",
+  "groupSky": "A viagem e o céu",
+  "groupFasting": "O jejum",
+  "groupStates": "O seu estado",
+  "groupPeople": "Com os outros",
+  "fromEnc": "Da Enciclopédia de Hadiths",
+  "moreInTopic": "Mais adhkar sobre este tema"
  }
 }

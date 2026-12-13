@@ -3505,5 +3505,18 @@
   "tapWord": "Маъносини кўриш учун исталган сўзга босинг",
   "meaningsLater": "Маънолар Қирол Фаҳд мажмуаси маълумотлари келгач кўринади",
   "complex": "Мусҳафи шарифни чоп этиш бўйича Қирол Фаҳд мажмуаси"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Ҳозир",
+  "times": "Вақт зикрлари",
+  "tabMawaqif": "Ҳолатлар зикрлари",
+  "tabDuas": "Зикрлар ва дуолар",
+  "groupDay": "Кунингиз",
+  "groupSky": "Сафар ва осмон",
+  "groupFasting": "Рўза",
+  "groupStates": "Ҳолларингиз",
+  "groupPeople": "Одамлар билан",
+  "fromEnc": "Ҳадислар энциклопедиясидан",
+  "moreInTopic": "Бу мавзудаги бошқа зикрлар"
  }
 }

@@ -3662,5 +3662,18 @@
   "tapWord": "Tocca una parola per vederne il significato",
   "meaningsLater": "I significati appariranno all’arrivo dei dati del Complesso di Re Fahd",
   "complex": "Complesso di Re Fahd per la stampa del Nobile Corano"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Ora",
+  "times": "Adhkar del momento della giornata",
+  "tabMawaqif": "Adhkar dei momenti",
+  "tabDuas": "Adhkar e suppliche",
+  "groupDay": "La tua giornata",
+  "groupSky": "Il viaggio e il cielo",
+  "groupFasting": "Il digiuno",
+  "groupStates": "Il tuo stato",
+  "groupPeople": "Con gli altri",
+  "fromEnc": "Dall’Enciclopedia degli hadith",
+  "moreInTopic": "Altri adhkar su questo tema"
  }
 }

@@ -3483,5 +3483,18 @@
   "tapWord": "意味を見るには、どの語でも触れてください",
   "meaningsLater": "意味は、ファハド国王クルアーン印刷所のデータが届いてから表示されます",
   "complex": "ファハド国王聖クルアーン印刷所"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "今",
+  "times": "時間帯のズィクル",
+  "tabMawaqif": "場面のズィクル",
+  "tabDuas": "ズィクルとドゥアー",
+  "groupDay": "あなたの一日",
+  "groupSky": "旅と空",
+  "groupFasting": "断食",
+  "groupStates": "あなたの状態",
+  "groupPeople": "人々と",
+  "fromEnc": "ハディース百科事典から",
+  "moreInTopic": "このテーマの他のズィクル"
  }
 }

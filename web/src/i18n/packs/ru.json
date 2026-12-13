@@ -3534,5 +3534,18 @@
   "tapWord": "Нажмите на любое слово, чтобы увидеть его значение",
   "meaningsLater": "Значения появятся, когда придут данные Комплекса короля Фахда",
   "complex": "Комплекс короля Фахда по изданию Священного Корана"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Сейчас",
+  "times": "Азкары времени суток",
+  "tabMawaqif": "Азкары ситуаций",
+  "tabDuas": "Азкары и мольбы",
+  "groupDay": "Ваш день",
+  "groupSky": "Путь и небо",
+  "groupFasting": "Пост",
+  "groupStates": "Ваше состояние",
+  "groupPeople": "С людьми",
+  "fromEnc": "Из Энциклопедии хадисов",
+  "moreInTopic": "Другие азкары по этой теме"
  }
 }
