@@ -111,6 +111,13 @@ describe('the cloud, as the reference draws it (ov_P.html)', () => {
     expect(src).toContain('<CloudSvg c={SHAPE} cu={cu} />')
     expect(src).not.toMatch(/translateY|cloudGrowth|wl-ayah-wrap/)
   })
+  // The app's CSP (style-src 'self') refuses a style="" attribute set by script, so the block measured in place is put
+  // back through the CSSOM: as an attribute it stayed where it was measured, 3–6.5 pt low on the iPhone (13 Dec 2026).
+  it('puts its measured style back through the CSSOM, never as a style attribute the CSP refuses', () => {
+    const src = read('web/src/v2/welcome/AyahCloud.tsx')
+    expect(src).not.toMatch(/(set|remove|get)Attribute\(\s*['"]style['"]/)
+    expect(src).toMatch(/el\.style\.transform = transform\n\s*el\.style\.fontSize = fontSize/)
+  })
 })
 
 describe('the ayah in the cloud: ring-ayah.ts, letter for letter', () => {

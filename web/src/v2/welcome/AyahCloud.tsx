@@ -226,7 +226,13 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
     const el = block.current
     if (!el || !(cu > 0)) return
     // Measured from the block as it would be drawn: at the design size first, centred, unmoved; then at its size.
-    const before = el.getAttribute('style')
+    // React's two values put back through the CSSOM, never as a style="" attribute: the app's Content-Security-Policy
+    // (style-src 'self': index.html in the native build, _headers on the web) refuses an attribute set again by
+    // setAttribute, and the block then stayed where it was measured, its ink 3–6.5 pt under the cream's centre, each
+    // time a later measure came out the same and React had nothing new to set (the iPhone's launch jump, 13 December
+    // 2026, relay/w1/0072-review-queue/welcome/ink-fix).
+    const transform = el.style.transform
+    const fontSize = el.style.fontSize
     el.style.transform = 'translate(-50%, -50%)'
     el.style.fontSize = `${u * AYAH_SIZE}px`
     const widest = Math.max(...Array.from(el.querySelectorAll('.wl-ayah-text')).map((t) => t.getBoundingClientRect().width)) / cu
@@ -242,8 +248,8 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
     }
     const r = el.getBoundingClientRect()
     const centre = { x: (r.left + r.right) / 2, y: (r.top + r.bottom) / 2 }
-    if (before === null) el.removeAttribute('style')
-    else el.setAttribute('style', before)
+    el.style.transform = transform
+    el.style.fontSize = fontSize
     if (!ink) return
     // The block's line box is centred on the cloud's centre; its ink then moved onto the cream's centre.
     const cream = creamCentre(SHAPE)
