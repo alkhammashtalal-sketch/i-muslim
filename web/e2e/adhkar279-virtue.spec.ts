@@ -10,7 +10,7 @@ import times from '../../data/adhkar-times.json' with { type: 'json' }
 
 // Add-on 0072-add279 §2, §4 and §5 on the adhkar page (Talal 3 Dec 10:46): the three lists, «أذكار الليل» its own;
 // «متى تقال» at each list's head, the sources' words with their links; «فضله» under every dhikr, the hadith's words of the
-// reward (build 44: none where the hadith names none, QUEUE A3ب), its conditions and the encyclopedia's explanation; a widget's page
+// reward or the agreed line with the general proof, its conditions and the encyclopedia's explanation; a widget's page
 // (?i=) opening its dhikr. In ar, en, a third right-to-left (ur) and left-to-right (fr) language, at 390 px:
 //   every new framed text centred by its ink (CLAUDE.md §8: the gap above and under within 1.5 px or 4 %);
 //   no horizontal scroll; the Arabic of a virtue the hadith's own, in every language.
@@ -66,21 +66,12 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
       for (const id of ids) {
         const v = V_OF.get(id)!
         const block = page.getByTestId(`virtue-${id}`)
-        if (v.kind === 'none') {
-          // build 44 (QUEUE A3ب, recommendation 5): where the hadith names no reward, no «فضله», no line «لم يثبت له فضل
-          // خاص» and no general proof; the encyclopedia's explanation alone where it has one, else no block at all
-          if (v.explain) {
-            await expect(block.locator('.dhikr-virtue-explain')).toHaveCount(1)
-            await expect(block.locator('.lbl').first()).toHaveText(s.explainLabel)
-            await expect(block.locator('.dhikr-virtue-explain .txt[lang="ar"]')).toHaveCount(1)
-          } else await expect(block).toHaveCount(0)
-          await expect(block.locator('.dhikr-virtue-none')).toHaveCount(0)
-          await expect(block.locator('.dhikr-virtue-words')).toHaveCount(0)
-          await expect(page.locator('main')).not.toContainText(s.virtueNone)
-          continue
-        }
         await expect(block.locator('.lbl').first()).toHaveText(s.virtueLabel)
         if (v.kind === 'stated') await expect(block.locator('.dhikr-virtue-words')).toHaveText(`«${v.words!.join(' … ')}»`)
+        if (v.kind === 'none') {
+          await expect(block.locator('.dhikr-virtue-none')).toHaveText(s.virtueNone)
+          await expect(block.locator('.dhikr-virtue-words')).toHaveText(`«${virtues.general.words.join(' … ')}»`)
+        }
         // review-1: «الوقت» only under its own hadith's reward when its words do not say it (not 5503, not 65260's 6260)
         if (v.kind === 'stated' && !v.noWhen) await expect(page.getByTestId(`virtue-cond-${id}`)).toContainText(s.timeName[part])
         else await expect(page.getByTestId(`virtue-cond-${id}`)).toHaveCount(0)
@@ -137,11 +128,6 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     await expect(page.getByTestId('virtue-65725')).toHaveCount(1)
     await expect(page.getByTestId('virtue-cond-65725')).toHaveCount(0)
     await expect(page.getByTestId('virtue-cond-6274')).toContainText(s.timeName.night)
-    // build 44 (QUEUE A3ب): 6034 names no reward, so its explanation alone, and the line «لم يثبت له فضل خاص» nowhere
-    await expect(page.getByTestId('virtue-6034').locator('.lbl')).toHaveText([s.explainLabel])
-    await expect(page.getByTestId('virtue-6034').locator('.dhikr-virtue-words')).toHaveCount(0)
-    await expect(page.locator('.dhikr-virtue-none')).toHaveCount(0)
-    await expect(page.locator('main')).not.toContainText(s.virtueNone)
     // review-2: no Latin letter in an Arabic line (HadeethEnc's version in the reader's words)
     if (lang === 'ar') expect(await page.locator('main').innerText()).not.toMatch(/v\d+\.\d/)
     // 3b fix verification: the version in the reader's digits, as the hadith's number beside it («الإصدار ١٫٧٫٠»);
