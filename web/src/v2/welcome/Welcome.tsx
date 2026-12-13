@@ -426,7 +426,8 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       onTransitionEnd={(e) => e.target === e.currentTarget && leaving && finish()}
     >
       <div className="wl-safe" ref={safe} aria-hidden="true" />
-      {FLOWER && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}
+      {/* only where the painting leaves room beside it: never under the painting while a slow phone decodes it */}
+      {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
         {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} />}

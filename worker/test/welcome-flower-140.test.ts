@@ -218,7 +218,8 @@ describe('320 × 568 and the SE: the painting\'s own edge beside it (the coordin
   const tsx = read('web/src/v2/welcome/Welcome.tsx')
   it('the strip is laid over the painting\'s rows only, stretched across the width, behind the painting; the painting untouched', () => {
     expect(css).toMatch(/\.wl-edge \{[^}]*background: url\('\/art\/welcome-flower-edge\.webp'\) 0 0 \/ 100% 100% no-repeat;/)
-    expect(tsx).toContain('{FLOWER && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}')
+    // and only where the painting leaves room beside it (none under it while a slow phone decodes it)
+    expect(tsx).toContain('{FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}')
     expect(tsx.indexOf('className="wl-edge"')).toBeLessThan(tsx.indexOf('className="wl-art"'))
     // waited for with the painting, so the first frame (and the launch image) has it
     expect(tsx).toContain('decoded(EDGE_SRC)')
