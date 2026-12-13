@@ -48,7 +48,7 @@ export const BAR = 56
 export const GAP = 8
 export const EDGE = 64
 /** The moon and the sun of the small header: their box and their distance from the title. */
-export const ICON = 34
+export const ICON = 25
 export const ICON_GAP = 14
 
 /** The painting covering a box `w` × `h`, anchored at its bottom centre (background-size: cover, position: center bottom). */

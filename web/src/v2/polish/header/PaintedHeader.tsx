@@ -88,7 +88,7 @@ export function PaintedHeader({ title, titleLang, pill, onBack, backLabel, light
         {pill}
       </div>
       <div className="ph-row">
-        <img className="ph-ic" src={moon} alt="" aria-hidden="true" data-testid="ph-moon" />
+        <img className="ph-ic ph-moon" src={moon} alt="" aria-hidden="true" data-testid="ph-moon" />
         <h1 className="ph-title" lang={titleLang} dir={titleLang === 'ar' ? 'rtl' : undefined}>
           {title}
         </h1>

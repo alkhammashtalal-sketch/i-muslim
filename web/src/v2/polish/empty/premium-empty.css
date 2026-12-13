@@ -395,7 +395,7 @@
 .pe-isnad {
   margin: 0;
   font-family: var(--font-text);
-  font-size: 1rem;
+  font-size: 0.875rem;
   line-height: 1.9;
   color: var(--pe-muted);
   text-align: justify;
@@ -481,9 +481,9 @@
 }
 .pe-rahl {
   display: block;
-  width: 150px;
-  height: 150px;
-  margin: -8px auto -6px;
+  width: 118px;
+  height: 118px;
+  margin: -14px auto -8px;
   background: url('./art/rahl.webp') center / contain no-repeat;
   mix-blend-mode: multiply;
   -webkit-mask-image: radial-gradient(circle, #000 55%, transparent 72%);
@@ -633,13 +633,16 @@
   color: var(--pe-lapis);
 }
 .pe-later {
-  margin: 6px 0 10px;
+  margin: 10px 16px 12px;
   text-align: center;
-  font-size: 0.875rem;
-  line-height: 1.8;
-  color: var(--pe-muted);
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.7;
+  color: var(--pe-lapis);
 }
 .pe-panel .pe-src {
+  justify-content: center;
   margin-top: 4px;
 }
 
