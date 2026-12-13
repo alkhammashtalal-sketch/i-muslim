@@ -3474,12 +3474,12 @@
   "hapticsHint": "لەرزینێکی سووک لەگەڵ هەر ژماردنێک، کاتی تەواوبوونی ژمارەکە و لە کۆتایی زیکرەکاندا."
  },
  "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
-  "focus": "Moda sernjdanê",
-  "endFocus": "Sernjdanê biqedîne",
-  "focusHint": "Li her derê ekranê bitikîne",
-  "start": "Dest pê bike",
-  "limit": "Sînor",
-  "limitIs": "Sînor: {n}"
+  "focus": "دۆخی سەرنجدان",
+  "endFocus": "تەواوکردنی سەرنجدان",
+  "focusHint": "لە هەر شوێنێکی شاشەکە دابگرە",
+  "start": "دەست پێبکە",
+  "limit": "سنوور",
+  "limitIs": "سنوور: {n}"
  },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "وتەی ئەمڕۆ",

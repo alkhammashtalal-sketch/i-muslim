@@ -224,9 +224,11 @@ describe('4 and 7: the current faults, fixed without the switch', () => {
     expect(isDotZero('٠')).toBe(true)
     expect(isDotZero('۰')).toBe(true)
     for (const x of ['0', '١٠', '٠٠', '০', '०', '1', '']) expect(isDotZero(x), x).toBe(false)
-    expect(read('web/src/v2/daily/tasbih/Tasbih.tsx')).toContain("isDotZero(num(st.n)) ? 'n is-zero' : 'n'")
-    const css = read('web/src/v2/daily/tools.css')
-    const size = Number(css.match(/\.tasbih-ring \.n\.is-zero \{[^}]*font-size: ([\d.]+)rem/)![1])
+    const src = read('web/src/v2/daily/tasbih/Tasbih.tsx')
+    expect(src).toMatch(/isDotZero\(num\(st\.n\)\) \? \(\s*<span className="n is-zero" style=\{ZERO\}>/)
+    // inline, so the first screen's style sheet (at its budget) gains nothing
+    expect(read('web/src/v2/daily/tools.css')).not.toMatch(/is-zero/)
+    const size = Number(src.match(/const ZERO = \{ fontSize: '([\d.]+)rem'/)![1])
     // 3.625rem the digits: the zero at more than twice their size
     expect(size).toBeGreaterThan(2 * 3.625)
   })

@@ -31,6 +31,8 @@ export const canVibrate = canBuzz
 // its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the count, its storage and the words are the same.
 const Premium = import.meta.env.VITE_POLISH_TASBIH === 'on' ? lazy(() => import('../../polish/tasbih/TasbihPremium')) : null
 
+const ZERO = { fontSize: '9.5rem', lineHeight: 0.41 } as const
+
 export function Tasbih() {
   if (import.meta.env.VITE_POLISH_TASBIH === 'on' && Premium)
     return (
@@ -159,7 +161,16 @@ function TasbihBefore() {
                 data-testid="tasbih-ring"
               >
                 {/* the lone Arabic zero is a small dot in the font: drawn larger, so it reads as «٠» (tasbih-premium.md item 4) */}
-                <span className={isDotZero(num(st.n)) ? 'n is-zero' : 'n'}>{num(st.n)}</span>
+                {/* the lone Arabic zero («٠», «۰») is a speck in the font (tasbih-premium.md item 4): drawn at nearly three
+                    times the size, on a line no taller than the digits', so it reads as a zero and the ring keeps its
+                    layout (inline, not in tools.css: the first screen's style sheet is at its budget, add160 §ب12) */}
+                {isDotZero(num(st.n)) ? (
+                  <span className="n is-zero" style={ZERO}>
+                    {num(st.n)}
+                  </span>
+                ) : (
+                  <span className="n">{num(st.n)}</span>
+                )}
                 {limit ? <span className="of">{fill(s.ofN, { n: num(limit) })}</span> : null}
               </button>
               <p className="tool-note" style={{ textAlign: 'center', margin: '8px 0 12px' }}>
