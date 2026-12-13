@@ -179,26 +179,26 @@ test('reorder by the arrow buttons and the arrow keys, announced, kept after a r
   await page.getByRole('button', { name: 'قدّم «اسأل»' }).click()
   expect((await rowIds(page)).slice(-2)).toEqual(['ask', 'mosques'])
   await expect(page.getByTestId('shortcuts-live')).toHaveText('«اسأل»: 11 من 12')
-  // the first row's «earlier» is disabled; moving the second up hands the focus to its «later»
-  await expect(page.getByRole('button', { name: 'قدّم «هو الله»' })).toBeDisabled()
-  await page.getByRole('button', { name: 'قدّم «علّمني الصلاة»' }).click()
-  expect((await rowIds(page)).slice(0, 2)).toEqual(['prayerLesson', 'names'])
-  await expect(page.getByRole('button', { name: 'أخّر «علّمني الصلاة»' })).toBeFocused()
+  // the first row's «earlier» is disabled («أهدافي» is first since Ramadan 1.4.0); moving the second up hands the focus to its «later»
+  await expect(page.getByRole('button', { name: 'قدّم «أهدافي»' })).toBeDisabled()
+  await page.getByRole('button', { name: 'قدّم «هو الله»' }).click()
+  expect((await rowIds(page)).slice(0, 2)).toEqual(['names', 'goals'])
+  await expect(page.getByRole('button', { name: 'أخّر «هو الله»' })).toBeFocused()
   // keyboard: the handle and the arrow keys
   const handle = page.getByRole('button', { name: /^ترتيب «القبلة»/ })
   await handle.focus()
   await page.keyboard.press('ArrowUp')
   await page.keyboard.press('ArrowUp')
   await expect(handle).toBeFocused()
-  // qibla was fifth (index 4), two up: third
-  expect((await rowIds(page)).indexOf('qibla')).toBe(2)
-  await expect(page.getByTestId('shortcuts-live')).toHaveText('«القبلة»: 3 من 12')
+  // qibla was sixth (index 5), two up: fourth
+  expect((await rowIds(page)).indexOf('qibla')).toBe(3)
+  await expect(page.getByTestId('shortcuts-live')).toHaveText('«القبلة»: 4 من 12')
   await page.keyboard.press('Home')
   expect((await rowIds(page))[0]).toBe('qibla')
   // done: the grid in the new order, kept after a reload
   await page.getByTestId('shortcuts-arrange').click()
   const order = await ids(page)
-  expect(order.slice(0, 3)).toEqual(['qibla', 'prayerLesson', 'names'])
+  expect(order.slice(0, 3)).toEqual(['qibla', 'names', 'goals'])
   await page.reload()
   await expect(page.getByTestId('shortcuts')).toBeVisible()
   expect(await ids(page)).toEqual(order)
@@ -216,10 +216,10 @@ for (const kind of ['mouse', 'touch'] as const)
     await open(page, 'shortcuts=emoji')
     await page.getByTestId('shortcuts-arrange').click()
     // The grid stands under the date card (add-on 0072-add28 §3): the list's first rows brought on screen before the drag.
-    // the first row is «هو الله» since add-on 0072-add254 §1 (it was «علّمني الصلاة»)
-    await page.locator('.sc-row[data-id="names"]').evaluate((e) => e.scrollIntoView({ block: 'start' }))
+    // the first row is «أهدافي» since Ramadan 1.4.0 (it was «هو الله» since add-on 0072-add254 §1)
+    await page.locator('.sc-row[data-id="goals"]').evaluate((e) => e.scrollIntoView({ block: 'start' }))
     const from = (await page.locator('.sc-row[data-id="tasbih"] .sc-handle').boundingBox())!
-    const to = (await page.locator('.sc-row[data-id="names"]').boundingBox())!
+    const to = (await page.locator('.sc-row[data-id="goals"]').boundingBox())!
     const x = from.x + from.width / 2
     const y0 = from.y + from.height / 2
     const y1 = to.y + 4

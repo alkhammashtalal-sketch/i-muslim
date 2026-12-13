@@ -22,10 +22,12 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 beforeEach(() => mem.clear())
 
 describe('the choice', () => {
-  it('off by default: the order of build 43, untouched, so the locked first screen stays as it is', () => {
-    expect(M.GOALS_ROW).toBe('off')
-    expect(M.goalsRow('')).toBe('off')
-    expect(M.SHORTCUT_IDS).toEqual([...M.DEFAULT_ORDER])
+  it('first by default (Talal 12 Dec 18:00, recs-1212 no. 11): «أهدافي» opens the first row; ?goalsRow=off gives the order of build 43', () => {
+    expect(M.GOALS_ROW).toBe('first')
+    expect(M.goalsRow('')).toBe('first')
+    expect(M.goalsRow('?goalsRow=off')).toBe('off')
+    expect(M.SHORTCUT_IDS).toEqual(M.orderFor('first'))
+    expect(M.SHORTCUT_IDS[0]).toBe('goals')
     expect(M.orderFor('off')).toEqual(['names', 'prayerLesson', 'wuduLesson', 'adhkar', 'qibla', 'tasbih', 'quran', 'goals', 'times', 'calendar', 'mosques', 'ask'])
   })
   it('(أ) fourth: «أهدافي» closes the first row, «الأذكار» first behind it; (ب) first', () => {
@@ -33,7 +35,7 @@ describe('the choice', () => {
     expect(M.orderFor('first')).toEqual(['goals', 'names', 'prayerLesson', 'wuduLesson', 'adhkar', 'qibla', 'tasbih', 'quran', 'times', 'calendar', 'mosques', 'ask'])
     expect(M.goalsRow('?goalsRow=fourth')).toBe('fourth')
     expect(M.goalsRow('?goalsRow=first')).toBe('first')
-    expect(M.goalsRow('?goalsRow=nonsense')).toBe('off')
+    expect(M.goalsRow('?goalsRow=nonsense')).toBe('first')
     for (const r of ['off', 'fourth', 'first'] as const) expect([...M.orderFor(r)].sort()).toEqual([...M.DEFAULT_ORDER].sort())
   })
 })
@@ -55,6 +57,13 @@ describe('a reader who rearranged', () => {
     const back = M.moveItem(a, 3, 11)
     M.saveOrder(back, M.orderFor('fourth'))
     expect(M.loadOrder(M.orderFor('fourth'), 'fourth')).toEqual(back)
+  })
+  it('the default (first): a rearranged reader gets «أهدافي» first, once, the rest in his order', () => {
+    mem.setItem(M.ORDER_KEY, JSON.stringify(mine))
+    const a = M.loadOrder()
+    expect(a[0]).toBe('goals')
+    expect(a.slice(1)).toEqual(mine.filter((x) => x !== 'goals'))
+    expect(mem.getItem(M.GOALS_MOVED_KEY)).toBe('1')
   })
   it('already in the first row: left where it is; (ب) moves it first', () => {
     const early = ['goals', ...mine.filter((x) => x !== 'goals')]
