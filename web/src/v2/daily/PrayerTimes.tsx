@@ -42,6 +42,7 @@ import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { HOME } from '../home/strings'
 import { hadithPath, navigate } from '../../quran/route'
 import { prayerState, useNow, type Five } from './prayer-state'
+import { isCurrentRowOf, isNextRowOf, ONE_MARK } from './row-marks'
 import type { EndReason } from '../../daily/prayer-window'
 import { CityPrompt, TimesExplainBody } from './TimesExplain'
 import { TIMES_EXPLAIN } from './strings-times-explain'
@@ -206,13 +207,10 @@ export function PrayerTimes() {
   const state = useMemo(() => (place ? prayerState(place, now, choices) : null), [place, now, choices])
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
   const t = (d: Date) => timeOf(d, lang, tz)
-  // The row of the prayer whose time is current, today's (add-on 0072-add271 §2): not yesterday's Isha after midnight.
-  const isCurrentRow = (n: string) => !!state && state.now.current === n && state.now.currentStart!.getTime() === state.today[n as Five].getTime()
-  // One highlight at a time (B12 item 1, Talal 13 Dec: «الظهر عليها الآن والعصر مظللة بالأزرق في الوقت نفسه»): the
-  // next prayer's lapis tint only while no prayer's time is current today. Before, the tint (the next prayer) and the
-  // gold edge with «الآن» (the current one, add-on 0072-add271 §2) were two separate tests, both true from Dhuhr to Asr,
-  // from Asr to Maghrib and from Maghrib to Isha: two rows marked at once.
-  const isNextRow = (n: string) => !!state && !SIX.some(isCurrentRow) && state.next.name === n && state.next.at.getTime() === state.today[n as Five].getTime()
+  // The rows' marks (row-marks.ts): the current prayer's gold edge with «الآن» (add-on 0072-add271 §2), the next
+  // prayer's lapis tint; both as add271 has them on the classic screen, one at a time in the premium build.
+  const isCurrentRow = (n: string) => isCurrentRowOf(state, n)
+  const isNextRow = (n: string) => isNextRowOf(state, n, ONE_MARK)
   // Friday in the place's own date (add-on 0072-add67 §1): the Dhuhr row is «الجمعة», «الفرض ٢ ✦ ٤ بعدها» under it.
   const friday = isFridayYmd(ymdIn(now, tz))
   const setP = (c: PrayerChoices) => {

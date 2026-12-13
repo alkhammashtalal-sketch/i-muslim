@@ -169,6 +169,16 @@
   text-shadow: 0 1px 3px rgba(5, 12, 35, 0.55);
 }
 
+/* the drawn star between the time and «in …» where the app's separator is «✦» (iOS draws the character as a box in
+   the Arabic font): the same four-point star, in the line's colour, on the digits' middle */
+.tp-hero-sep {
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  margin: 0 0.42em;
+  vertical-align: -0.02em;
+}
+
 /* ── The quiet strip under the card: the wait, Duha, the forbidden window now, rule 11 ── */
 .tp-strip {
   position: relative;

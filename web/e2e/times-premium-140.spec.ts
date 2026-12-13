@@ -4,7 +4,7 @@
 //   1 the times equal the classic screen's letter for letter, in 8 cities (Riyadh, Makkah, Tromsø, Sydney, Jakarta,
 //     Cairo, London, New York) on 3 dates (13 December 2026, 20 February 2027 in Ramadan, 21 June 2027): the six times
 //     and the night's four, the month's table and Ramadan's (the classic build at OLD_URL, VITE_POLISH_TIMES off; the
-//     tables' «ص/م», left out in the new, taken off the old before comparing);
+//     month table's «ص/م», left out in the new, taken off the old before comparing; Ramadan's kept, compared whole);
 //   2 one «الآن» at a time, on the prayer whose time is current, before Fajr, at Dhuhr, at Asr and after Isha; and the
 //     classic build's rows never marked twice;
 //   3 the card's sky at those moments: night or day, the ring at the next prayer, the sun between Dhuhr's and Asr's marks
@@ -58,6 +58,9 @@ const MOMENTS = [
   { key: 'asr', at: '2026-12-13T15:30:00+03:00', current: 'asr', next: 3, night: false },
   { key: 'after-isha', at: '2026-12-13T21:38:00+03:00', current: 'isha', next: 0, night: true },
 ] as const
+
+// the classic screen's lapis tint at each moment: the next prayer's row when it is today's (tomorrow's Fajr after Isha is not)
+const CLASSIC_NEXT: Record<string, string[]> = { 'before-fajr': ['fajr'], noon: ['asr'], asr: ['maghrib'], 'after-isha': [] }
 
 const INK: string[] = []
 test.afterAll(() => {
@@ -136,11 +139,11 @@ test.describe('1 equality with the classic screen', () => {
         const newR = await page.locator('[data-testid="ramadan-table"] tbody tr').evaluateAll((rows) => rows.map((r) => [...r.querySelectorAll('td[data-k]')].map((c) => (c as HTMLElement).innerText)))
         expect(newR.length).toBeGreaterThanOrEqual(29)
         // the old row: fajr … isha, then the fast's length (kept as it is)
-        expect(newR, `${city.key} ramadan ${lang}`).toEqual(oldR.map((r) => [...r.slice(0, 6).map(noPeriod), r[6]]))
+        expect(newR, `${city.key} ramadan ${lang}`).toEqual(oldR)
         // the default view: the end of suhoor (Fajr), iftar (Maghrib) and Isha of the same rows
         await page.getByTestId('ramadan-view-suhoor').click()
         const short = await page.locator('[data-testid="ramadan-table"] tbody tr').evaluateAll((rows) => rows.map((r) => [...r.querySelectorAll('td[data-k]')].map((c) => (c as HTMLElement).innerText)))
-        expect(short).toEqual(oldR.map((r) => [noPeriod(r[0]), noPeriod(r[4]), noPeriod(r[5])]))
+        expect(short).toEqual(oldR.map((r) => [r[0], r[4], r[5]]))
         // the Supreme Court's line, as it is
         await expect(page.getByTestId('ramadan-court')).toHaveText(await (async () => {
           const p2 = await newPage(browser, DEVICES[1], city.timeZone)
@@ -190,13 +193,15 @@ for (const m of MOMENTS)
       const words = await page.locator('.tp-hero-line').boundingBox()
       expect(words!.y + words!.height).toBeLessThanOrEqual(box!.y + box!.height * (1 - 88 / 330) + 1)
     }
-    // the classic build: never the next prayer's tint beside «الآن»
+    // the classic build (VITE_POLISH_TIMES off): add271's two marks as at ba5152bdb, the current prayer's gold edge and
+    // the next prayer's lapis tint, both between Dhuhr and Asr (row-marks.ts; one mark is the premium design's alone)
     if (OLD) {
       await open(page, OLD, '/today/times', 'ar', m.at, RIYADH)
       await page.locator('.dt-time').first().waitFor({ timeout: 60_000 })
-      const marked = await page.locator('.dt-time.is-next, .dt-time.is-current').count()
-      expect(marked).toBe(1)
-      if (m.current) await expect(page.locator('.dt-time.is-next')).toHaveCount(0)
+      const rows = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
+      const marked = async (cls: string) => (await page.locator('.dt-time').evaluateAll((els, c) => els.map((e, i) => (e.classList.contains(c) ? i : -1)).filter((i) => i >= 0), cls)).map((i) => rows[i])
+      expect(await marked('is-current'), `${m.key} classic current`).toEqual(m.current ? [m.current] : [])
+      expect(await marked('is-next'), `${m.key} classic next`).toEqual(CLASSIC_NEXT[m.key])
     }
     await page.context().close()
   })

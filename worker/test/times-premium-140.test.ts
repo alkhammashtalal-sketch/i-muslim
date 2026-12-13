@@ -7,13 +7,15 @@
 //     letter otherwise, in the 32 languages;
 //   - the times themselves: Riyadh's day, December and Ramadan 1448 equal the board's dataset (times-riyadh-adhan.json,
 //     the app's adhan library, Umm al-Qura, Ramadan's Isha +120), and the screen's engine is the one both designs read;
-//   - one mark at a time (item 1): the root cause of the double mark and its fix in the classic screen;
+//   - the rows' marks (row-marks.ts, called as the screen calls them): the classic two marks of add271 with the flag
+//     off, one at a time in the premium build (item 1);
 //   - the flag: off by default, every branch on a literal, and the four new words in the 32 languages.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { dayTimes, ymdIn, type DayTimes } from '../../web/src/daily/prayer'
 import { prayerState } from '../../web/src/v2/daily/prayer-state'
+import { isCurrentRowOf, isNextRowOf, ONE_MARK } from '../../web/src/v2/daily/row-marks'
 import { prayerOptions, resolvePrayer } from '../../web/src/v2/daily/store'
 import { timeOf } from '../../web/src/v2/daily/format'
 import { monthRows } from '../../web/src/v2/daily/month/month-model'
@@ -195,16 +197,38 @@ describe('the times equal the board\'s dataset (times-riyadh-adhan.json: the app
   })
 })
 
-describe('one mark at a time (item 1): the root cause and the fix', () => {
+describe('the rows\' marks (row-marks.ts): two on the classic screen as add271 has them, one in the premium build', () => {
   const src = read('web/src/v2/daily/PrayerTimes.tsx')
-  it('the classic rows: the next prayer\'s tint only while no prayer\'s time is current today', () => {
-    expect(src).toContain('const isNextRow = (n: string) => !!state && !SIX.some(isCurrentRow) && state.next.name === n')
+  it('the screen reads the shared functions, the premium flag choosing one mark', () => {
+    expect(src).toContain('const isCurrentRow = (n: string) => isCurrentRowOf(state, n)')
+    expect(src).toContain('const isNextRow = (n: string) => isNextRowOf(state, n, ONE_MARK)')
     expect(src).toContain("className={`dt-time${isNextRow(n) ? ' is-next' : ''}${isCurrentRow(n) ? ' is-current' : ''}")
-    // the old double test is gone
-    expect(src).not.toContain("state.next.name === n && state.next.at.getTime() === state.today[n].getTime() ? ' is-next'")
+    expect(read('web/src/v2/daily/row-marks.ts')).toContain("export const ONE_MARK = import.meta.env.VITE_POLISH_TIMES === 'on'")
   })
-  // At every quarter hour of three days in eight cities, the prayer whose time is current today and the next prayer
-  // are never both marked, and at most one row is current.
+  it('flag off (the test run, as the shipped build): ONE_MARK is false', () => {
+    expect(ONE_MARK).toBe(false)
+  })
+  const marks = (st: ReturnType<typeof prayerState>, oneMark: boolean) => ({
+    current: SIX.filter((n) => isCurrentRowOf(st, n)),
+    next: SIX.filter((n) => isNextRowOf(st, n, oneMark)),
+  })
+  it('Riyadh at Dhuhr (12:30): classic, Dhuhr current and Asr tinted; premium, Dhuhr alone', () => {
+    const st = prayerState(RIYADH, at('2026-12-13T12:30:00+03:00'), auto)
+    expect(marks(st, false)).toEqual({ current: ['dhuhr'], next: ['asr'] })
+    expect(marks(st, true)).toEqual({ current: ['dhuhr'], next: [] })
+  })
+  it('Riyadh before Fajr (04:30) and after midnight: no row current, Fajr tinted in both', () => {
+    for (const iso of ['2026-12-13T04:30:00+03:00', '2026-12-13T00:40:00+03:00']) {
+      const st = prayerState(RIYADH, at(iso), auto)
+      expect(marks(st, false)).toEqual({ current: [], next: ['fajr'] })
+      expect(marks(st, true)).toEqual({ current: [], next: ['fajr'] })
+    }
+  })
+  it('Riyadh after Isha (21:38): Isha current; tomorrow\'s Fajr is not today\'s row, so no tint in either', () => {
+    const st = prayerState(RIYADH, at('2026-12-13T21:38:00+03:00'), auto)
+    expect(marks(st, false)).toEqual({ current: ['isha'], next: [] })
+    expect(marks(st, true)).toEqual({ current: ['isha'], next: [] })
+  })
   const CITIES: Place[] = [
     RIYADH,
     { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', source: 'city', country: 'SA' },
@@ -215,25 +239,30 @@ describe('one mark at a time (item 1): the root cause and the fix', () => {
     { lat: 40.7128, lng: -74.006, timeZone: 'America/New_York', source: 'city', country: 'US' },
     { lat: 51.5074, lng: -0.1278, timeZone: 'Europe/London', source: 'city', country: 'GB' },
   ]
-  it('8 cities, 3 days, every 15 minutes: at most one current row, and never a next tint beside it', () => {
-    let both = 0
+  it('8 cities, 3 days, every 15 minutes: at most one current row; premium never two marks; classic unchanged beside it', () => {
+    let premiumBoth = 0
+    let classicBoth = 0
     let checked = 0
     for (const p of CITIES)
       for (const day of ['2026-12-13', '2027-02-20', '2027-06-21']) {
         const t0 = new Date(`${day}T00:00:00Z`).getTime()
         for (let m = 0; m < 24 * 60; m += 15) {
-          const now = new Date(t0 + m * 60_000)
-          const st = prayerState(p, now, auto)
-          const cur = (n: string) => st.now.current === n && st.now.currentStart!.getTime() === st.today[n as (typeof FIVE)[number]].getTime()
-          const current = SIX.filter(cur)
-          expect(current.length).toBeLessThanOrEqual(1)
-          const nextRow = (n: string) => !SIX.some(cur) && st.next.name === n && st.next.at.getTime() === st.today[n as (typeof FIVE)[number]].getTime()
-          if (current.length && SIX.some(nextRow)) both++
+          const st = prayerState(p, new Date(t0 + m * 60_000), auto)
+          const one = marks(st, true)
+          const two = marks(st, false)
+          expect(one.current.length).toBeLessThanOrEqual(1)
+          expect(two.current).toEqual(one.current)
+          // the premium tint is the classic one, kept only while no row is current
+          expect(one.next).toEqual(one.current.length ? [] : two.next)
+          if (one.current.length && one.next.length) premiumBoth++
+          if (two.current.length && two.next.length) classicBoth++
           checked++
         }
       }
     expect(checked).toBe(8 * 3 * 96)
-    expect(both).toBe(0)
+    expect(premiumBoth).toBe(0)
+    // the classic screen's two marks, as at ba5152bdb: present wherever a prayer is current and the next is today's
+    expect(classicBoth).toBeGreaterThan(0)
   })
 })
 

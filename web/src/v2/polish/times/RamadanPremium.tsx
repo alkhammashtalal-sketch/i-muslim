@@ -9,7 +9,7 @@
 //   - the fasting adhkar and Ibn Baz's fatwa 11916, the page's own components, unchanged.
 import { useState } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
-import { fill, gregorianText, num } from '../../daily/format'
+import { fill, gregorianText, num, timeOf } from '../../daily/format'
 import { daysText } from '../../daily/ramadan/days-text'
 import { hoursMinutes } from '../../daily/ramadan/ramadan-model'
 import { dateLong, Fatwa11916, numLocale, TodayInRamadan, type RamadanView } from '../../daily/ramadan/RamadanPage'
@@ -19,7 +19,6 @@ import { IcChevron } from '../../daily/icons'
 import { PremiumPage } from '../empty/PremiumPage'
 import { TIMES_PREMIUM } from './strings-times-premium'
 import { useTpInk } from './use-tp-ink'
-import { bareTime } from './times-format'
 import night from './art/t_night.png'
 import '../../daily/ramadan/ramadan.css'
 import './times-premium.css'
@@ -45,7 +44,8 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
   const [fadeKey, setFadeKey] = useState(0)
   const state = v.state
   const y = state ? num(state.ramadan.year, lang) : ''
-  const t = (d: Date) => bareTime(d, lang, v.tz)
+  // the page's own times with «ص/م» (the spec drops them in the month's table only)
+  const t = (d: Date) => timeOf(d, lang, v.tz)
   const pick = (on: boolean) => {
     if (on === all) return
     setAll(on)
