@@ -45,9 +45,15 @@ export const CAP = { w: 19, h: 6.8, ring: 2.2, ringY: 8.6, stroke: 1.1, clip: 7.
  *  cutout's middle to its foot (none under it, as in mock-island.png). */
 export const SHADE = { opacity: 0.16, blur: 14 } as const
 
-/** The notches, measured on Xcode 26.3's simulators like the islands (relay/w1/0072-review-queue/welcome-garden/
- *  flower-arch/after-b8/notches.md): screen width × height and the top inset, in points → the notch's frame. */
-export const NOTCHES: readonly { w: number; h: number; top: number; notch: Rect; devices: string }[] = []
+/** The notches, measured 13 December 2026 on Xcode 26's simulators like the islands (relay/w1/0072-review-queue/
+ *  welcome-garden/flower-arch/after-b8/notches.md): `simctl io screenshot --mask=black` over Settings in light, the
+ *  notch's black at its half depth (its body; the shoulders above it wider) and its foot under the screen's middle, in
+ *  points (the 13 mini's screenshot is 1080 wide for 375 points). Screen width × height and the top inset → the frame.
+ *  A notch not here (the X to the 14, the XR and the 11 are 2× and take the rosette) has the chain whole under it. */
+export const NOTCHES: readonly { w: number; h: number; top: number; notch: Rect; devices: string }[] = [
+  { w: 375, h: 812, top: 50, notch: { x: 101.39, y: 0, w: 172.22, h: 37.5 }, devices: 'iPhone 13 mini (iOS 26.3)' },
+  { w: 390, h: 844, top: 47, notch: { x: 115.33, y: 0, w: 159.33, h: 33.67 }, devices: 'iPhone 16e (iOS 18.5)' },
+]
 
 /** The notch's frame on this screen, or null where it was not measured. */
 export function notchOf(w: number, h: number, top: number): Rect | null {

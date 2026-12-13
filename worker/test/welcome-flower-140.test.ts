@@ -82,6 +82,12 @@ describe('the top by the cutout (item 3)', () => {
     // never more than the sprite
     expect(chainClip({ kind: 'hole', rect: { x: 0, y: 900, w: 10, h: 10 } }, 0, 956)).toBeCloseTo((CHAIN.h / 2857) * 956, 6)
     for (const n of NOTCHES) expect(notchOf(n.w, n.h, n.top)).toEqual(n.notch)
+    // the 13 mini and the 16e, measured; each notch about the screen's middle (within 1 pt) and its foot under the top inset
+    expect(NOTCHES.map((n) => n.devices)).toEqual(['iPhone 13 mini (iOS 26.3)', 'iPhone 16e (iOS 18.5)'])
+    for (const n of NOTCHES) {
+      expect(Math.abs(n.notch.x + n.notch.w / 2 - n.w / 2)).toBeLessThan(1)
+      expect(n.notch.y + n.notch.h).toBeLessThan(n.top)
+    }
     expect(notchOf(1, 2, 3)).toBeNull()
   })
   it('the sprite is the painting\'s own chain above the hook, on its axis; the cap a bowl on the cutout\'s foot', () => {
