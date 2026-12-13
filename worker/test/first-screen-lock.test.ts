@@ -26,7 +26,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add255?: { approval: string; approvedBy: string; relay: string; date: string; words: { date: string; words: string }[]; from: string; files: Record<string, string>; kept: string; crescent?: { note: string; date: string; order: string; from: string; previous: Record<string, string>; changed: string } }
   add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
   'welcome-premium-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; recommendation: string; steps: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; where: string; rendered: string; kept: string }
-  'welcome-cloud-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
+  'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
   'welcome-flower-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; launch: { prepared: Record<'@3x' | '@2x', string>; made: string; shipped: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
@@ -252,6 +252,8 @@ describe('the first screens are locked to their approved references', () => {
   it('the cloud mended (B7): only the two welcome references and the launch fingerprint, under Talal’s words of 11:32 and 11:43', () => {
     const a = LOCK['welcome-cloud-140']!
     expect(a.approval).toBe('طلال 13 ديس 11:32 و11:43، topics/welcome-cloud-fix.md')
+    // the foot's bottom and LABEL_GAP: the coordinator's numbers, ruled by the coordinator (not Talal's), 13 December 18:15
+    expect(a.ruling).toBe('حكم المنسّق 13 ديس 18:15، القدم 100 وLABEL_GAP 21 (QUEUE.md)')
     expect(a.approvedBy).toBe('Talal')
     expect(a.date).toBe('2026-12-13T11:43+03:00')
     expect(a.relay).toContain('relay/w1/topics/welcome-cloud-fix.md')
