@@ -122,13 +122,25 @@ export const saveHijriOffset = (n: number) => {
  *  announcement); 0 when it cannot be read. The web reads the static file; the iOS/Android app reads the server's
  *  through /api/config/hijri with the connection, and the copy inside the app without it (reply 0037 §3.4). */
 export const hijriHref = () => (API_BASE ? api('/api/config/hijri') : '/config/hijri.json')
-let globalOffset: Promise<number> | null = null
+/** How long one read of the server's offset serves (fake-clock run F2, r140/fake-clock-run-1.md): it was read once for
+ *  the life of the process, so every plan of a warm open sent the offset from before the announcement, and the native
+ *  sides took it over their own fresher read (the suhoor of a day outside Ramadan rang). Now a plan made later than this
+ *  after the last read reads it again, and so does the first plan after each return to the foreground
+ *  (forgetGlobalOffset); the calls of one open share one read. A clock set back reads it again too. */
+export const GLOBAL_OFFSET_TTL_MS = 5 * 60_000
+let globalOffset: { read: Promise<number>; at: number } | null = null
 /** The last offset read well (Ramadan 1.4.0): a failed read gives it, never 0 over a known +1 (the suhoor's first night
  *  and the native sides take it, suhoor-device.ts). */
 export const GLOBAL_OFFSET_KEY = 'muslim.hijri.global.v1'
 export const lastGlobalOffset = () => Math.max(-2, Math.min(2, Math.trunc(get<number>(GLOBAL_OFFSET_KEY, 0)) || 0))
+/** The app came back to the foreground (NativeDevice.tsx): the next plan reads the server's offset again. */
+export const forgetGlobalOffset = () => {
+  globalOffset = null
+}
 export function loadGlobalOffset(): Promise<number> {
-  globalOffset ??= fetch(hijriHref())
+  const now = Date.now()
+  if (globalOffset && now >= globalOffset.at && now - globalOffset.at < GLOBAL_OFFSET_TTL_MS) return globalOffset.read
+  const read = fetch(hijriHref())
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
     .then((j: { offset?: unknown }) => {
       const n = Number(j?.offset)
@@ -138,5 +150,6 @@ export function loadGlobalOffset(): Promise<number> {
       return v
     })
     .catch(() => lastGlobalOffset())
-  return globalOffset
+  globalOffset = { read, at: now }
+  return read
 }
