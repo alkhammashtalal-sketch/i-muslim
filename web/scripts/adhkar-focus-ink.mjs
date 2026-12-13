@@ -12,7 +12,7 @@ const { PNG } = require('playwright-core/lib/utilsBundle')
 const [a, b, framesFile, cssW] = process.argv.slice(2)
 const A = PNG.sync.read(fs.readFileSync(a))
 const B = PNG.sync.read(fs.readFileSync(b))
-const frames = JSON.parse(fs.readFileSync(framesFile, 'utf8')).frames
+const { frames, cut = [] } = JSON.parse(fs.readFileSync(framesFile, 'utf8'))
 const s = A.width / Number(cssW)
 const out = []
 for (const f of frames) {
@@ -57,4 +57,5 @@ for (const f of frames) {
   out.push({ label: f.label, axes: f.axes, h: Math.round(f.h), above: +above.toFixed(2), under: +under.toFixed(2), start: +start.toFixed(2), end: +end.toFixed(2), tol: +tol.toFixed(2), off: offY || offX })
 }
 const bad = out.filter((x) => x.off)
-console.log(JSON.stringify({ frames: out.length, measured: out.filter((x) => x.ink !== false).length, off: bad.length, bad, all: out }))
+// `cut`: the frames their scroller or the screen cut (the probe names them; the e2e measures them whole)
+console.log(JSON.stringify({ frames: out.length, measured: out.filter((x) => x.ink !== false).length, off: bad.length, bad, cut, all: out }))

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # The adhkar's reading mode in the iOS simulator, in the app's own WKWebView (relay/w1/topics/adhkar-focus.md): the shots
-# and the numbers asked for, on the iPhone SE (3rd generation, iOS 18.5: no view transitions, the CSS move) and the
-# iPhone 17 Pro Max (iOS 26.3: the view transition).
+# and the numbers asked for, on the iPhone SE (3rd generation, iOS 18.5) and the iPhone 17 Pro Max (iOS 26.3); both
+# have the view transition (Safari 18+), the CSS move is for iOS 15–17.
 #   cd web && VITE_SKY_TEST=1 VITE_ADHKAR_FOCUS=1 npm run build:native && npx cap copy ios && bash scripts/ios-build.sh sim
 #   bash web/scripts/adhkar-focus-sim.sh <out dir> [se|max|both] [shots|perf|all]
 # Devices of their own in web/ios/App/build/simset-focus (git-ignored), booted headless; Simulator.app is never opened
@@ -67,7 +67,7 @@ run() { # <udid> <name> <json> <ink: 1|0>
       local W
       W="$(mark_json "$LOG" shown | sed 's/.*"w":\([0-9.]*\).*/\1/')"
       node "$WEB/scripts/adhkar-focus-ink.mjs" "$OUT/$N.png" "$OUT/raw/$N-inkoff.png" "$OUT/raw/$N-frames.json" "$W" > "$OUT/$N-ink.json"
-      echo "$N: ink $(sed 's/.*"frames":\([0-9]*\),"measured":\([0-9]*\),"off":\([0-9]*\).*/\2 measured of \1, \3 off/' "$OUT/$N-ink.json")"
+      echo "$N: ink $(node -e 'const j=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log(`${j.measured} measured of ${j.frames}, ${j.off} off; cut: ${j.cut.length ? j.cut.join(" | ") : "none"}`)' "$OUT/$N-ink.json")"
     else
       sleep 1
       sim io "$U" screenshot "$OUT/$N.png" >/dev/null 2>&1
