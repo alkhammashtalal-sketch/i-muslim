@@ -13,7 +13,7 @@ import { CLOUD, CLOUD_UNIT, FOOT_BOTTOM, LABEL_GAP, LABEL_SIZE, RIM, cloudInPain
 import { AYAH_INK, AyahCloud } from '../../web/src/v2/welcome/AyahCloud'
 import { DEFAULT_DESIGN, DESIGNS, WELCOME_DESIGN } from '../../web/src/v2/welcome/design'
 import { ISLANDS } from '../../web/src/v2/welcome/island'
-import { CAP, CHAIN, CHAIN_X, CREAM_SRC, CREAM_TILE, HOOK_TOP, NOTCHES, ROSETTE_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, notchOf } from '../../web/src/v2/welcome/flower'
+import { CAP, CHAIN, CHAIN_X, CREAM_SRC, CREAM_TILE, EDGE_SRC, HOOK_TOP, NOTCHES, ROSETTE_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, notchOf } from '../../web/src/v2/welcome/flower'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -29,6 +29,8 @@ describe('the flower-arch paintings (items 1–2)', () => {
     expect(webp(ROSETTE_SRC)).toEqual({ sha: '1b0f512aac71714a3a030f350c270aab19f89224b97d327d6d8171706384178a', kind: 'VP8L', size: [1320, 2857] })
     expect(webp(CHAIN.src)).toEqual({ sha: '8ef6c38f3e4a4f1a0a99b6aaae013a95167ced88be9671694f96ae832d76ecff', kind: 'VP8L', size: [CHAIN.w, CHAIN.h] })
     expect(webp(CREAM_SRC)).toEqual({ sha: 'b6e46da0428a2921535fffb073c1eccc1c4892fd6aa5f2b77b052a2f02e7521f', kind: 'VP8L', size: [CREAM_TILE, CREAM_TILE] })
+    // the edge strip (step 5, the 320/SE fix): the rosette painting's left and right columns, row by row
+    expect(webp(EDGE_SRC)).toEqual({ sha: '0f2fd47c2f86977e0e685788d2529238fbe50737ce9f02034abf4eeef39b54d7', kind: 'VP8L', size: [2, 2857] })
     // the premium painting's own format, and its shape
     expect(webp('/art/welcome-premium.webp').kind).toBe('VP8L')
     expect(read('design/welcome-flower/make-art.py')).toContain("lossless=True")
@@ -190,5 +192,18 @@ describe('no water line and no row of stars (items 5 and 6)', () => {
     // measured on the files (design/welcome-flower/measure.py, report-1.md): under the fountain (x 640–680, rows
     // 2556–2600) no water-blue column, and across rows 0–60 no gold row of stars
     expect(read('design/welcome-flower/measure.py')).toContain('def stream(')
+  })
+})
+
+describe('320 × 568 and the SE: the painting\'s own edge beside it (the coordinator\'s 18:15 ruling)', () => {
+  const css = read('web/src/v2/welcome/welcome.css')
+  const tsx = read('web/src/v2/welcome/Welcome.tsx')
+  it('the strip is laid over the painting\'s rows only, stretched across the width, behind the painting; the painting untouched', () => {
+    expect(css).toMatch(/\.wl-edge \{[^}]*background: url\('\/art\/welcome-flower-edge\.webp'\) 0 0 \/ 100% 100% no-repeat;/)
+    expect(tsx).toContain('{FLOWER && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}')
+    expect(tsx.indexOf('className="wl-edge"')).toBeLessThan(tsx.indexOf('className="wl-art"'))
+    // waited for with the painting, so the first frame (and the launch image) has it
+    expect(tsx).toContain('decoded(EDGE_SRC)')
+    expect(read('design/welcome-flower/make-art.py')).toContain("'welcome-flower-edge.webp'")
   })
 })

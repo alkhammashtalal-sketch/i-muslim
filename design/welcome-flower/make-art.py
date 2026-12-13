@@ -14,6 +14,11 @@
 # 3. The chain sprite: the chain painting's own pixels, x 644–675, rows 0–285 (the band and 6 px of lapis each side), shown
 #    by the page from just under the cutout (web/src/v2/welcome/flower.ts).
 # 4. The cream tile as it is (400 × 400, the painting's 1320 scale; its four quarters mirrored, so it tiles seamlessly).
+# 5. The edge strip (B8, the 320/SE fix): 2 × 2857, column 0 the mean of the rosette painting's four left columns, column 1
+#    of its four right ones, each smoothed down the rows by a 25-row running mean (edges held). Where the screen is wider
+#    than the painting (the SE, 320 × 568, the iPad) the page lays it behind the painting over the painting's own rows,
+#    so each row's band beside the painting is that row's own edge colour (lapis, the river, the meadow) and not one flat
+#    lapis; the painting itself is not stretched, cropped or touched (welcome.css .wl-edge).
 # Every file lossless WebP (VP8L, exact), like welcome-premium.webp; each read back equal to its source to the pixel.
 import sys, numpy as np
 from PIL import Image
@@ -66,4 +71,11 @@ print('unchain:', int(changed.sum()), 'px within x', xs.min(), '-', xs.max(), 'r
 save(Image.fromarray(base), 'welcome-flower.webp')
 save(rosette, 'welcome-flower-rosette.webp')
 save(chain.crop((644, 0, 676, 286)), 'welcome-flower-chain.webp')
+R = np.asarray(rosette).astype(float)
+def runmean(v, n=25):
+    pad = np.concatenate([np.repeat(v[:1], n // 2, 0), v, np.repeat(v[-1:], n // 2, 0)])
+    c = np.cumsum(np.concatenate([np.zeros((1, 3)), pad]), 0)
+    return (c[n:] - c[:-n]) / n
+edge = np.stack([runmean(R[:, :4].mean(1)), runmean(R[:, -4:].mean(1))], 1)
+save(Image.fromarray(np.clip(np.rint(edge), 0, 255).astype(np.uint8)), 'welcome-flower-edge.webp')
 save(Image.open(SRC + 'cream_tile.png').convert('RGB'), 'welcome-flower-cream.webp')

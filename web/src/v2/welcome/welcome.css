@@ -12,6 +12,16 @@
    * same). Nothing drawn, the painting not stretched. */
   background: #182c57;
 }
+/* The flower arch (B8): beside the painting, where the screen is wider than it, each of its rows goes on in its own edge
+ * colour (flower.ts EDGE_SRC: the lapis, the river, the meadow), over the painting's rows only; the painting over it,
+ * not stretched. Nothing beside the painting where it fills the width. */
+.wl-edge {
+  position: absolute;
+  left: 0;
+  right: 0;
+  background: url('/art/welcome-flower-edge.webp') 0 0 / 100% 100% no-repeat;
+  pointer-events: none;
+}
 /* The safe area, measured by Welcome.tsx (the painting's box inside it); nothing drawn. */
 .wl-safe {
   position: absolute;

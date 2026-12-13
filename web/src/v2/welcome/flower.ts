@@ -31,6 +31,12 @@ export const ROSETTE_SRC = '/art/welcome-flower-rosette.webp'
  *  quarters mirrored so it tiles with no seam), for the cloud's ground (item 4). */
 export const CREAM_SRC = '/art/welcome-flower-cream.webp'
 export const CREAM_TILE = 400
+/** The painting's own edge colour row by row (2 × 2857: its left and right columns, smoothed over 25 rows;
+ *  design/welcome-flower/make-art.py step 5), laid behind the painting over its rows where the screen is wider than the
+ *  painting (the SE, 320 × 568, the iPad): the lapis, the river and the meadow go on to the screen's edge instead of
+ *  ending at the painting's side over one flat lapis (B8, the coordinator's 18:15 ruling on 320/375). The painting is
+ *  not stretched, cropped or touched. */
+export const EDGE_SRC = '/art/welcome-flower-edge.webp'
 
 /** The cap at the cutout's foot (points): a gold bowl 19 wide and 6.8 deep, its top on the cutout's foot, and a ring of
  *  2.2 under it; the chain shown from CLIP under the foot (its cut link behind the ring). */

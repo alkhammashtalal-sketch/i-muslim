@@ -37,7 +37,7 @@ import { WELCOME } from './strings'
 import { RING_AYAH } from './ring-ayah'
 import { islandOf, IslandOrnament, type Rect } from './island'
 import { DESIGNS, WELCOME_DESIGN } from './design'
-import { CAP, CHAIN, CHAIN_X, CREAM_SRC, ROSETTE_SRC, SHADE, capPath, centreHole, chainClip, cutoutOf, flowerTop, notchOf, type Cutout, type FlowerTop } from './flower'
+import { CAP, CHAIN, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, capPath, centreHole, chainClip, cutoutOf, flowerTop, notchOf, type Cutout, type FlowerTop } from './flower'
 import { AyahCloud } from './AyahCloud'
 import { AYAH_END } from './cloud'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
@@ -307,8 +307,8 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     const f = document.fonts
     const font = (spec: string, text: string) => f?.load(spec, text).catch(() => undefined)
     const ready = Promise.all([
-      // the painting (the flower arch's once its top is known), and the flower arch's chain and cream with it
-      FLOWER ? chosen.current!.promise.then((src) => Promise.all([decoded(src), decoded(CHAIN.src), decoded(CREAM_SRC)])) : paint.current?.decode().catch(() => undefined),
+      // the painting (the flower arch's once its top is known), and the flower arch's chain, cream and edge with it
+      FLOWER ? chosen.current!.promise.then((src) => Promise.all([decoded(src), decoded(CHAIN.src), decoded(CREAM_SRC), decoded(EDGE_SRC)])) : paint.current?.decode().catch(() => undefined),
       decoded('/brand/logo-i.png'),
       decoded('/brand/logo-palm.png'),
       font(`700 50px ${TEXT_FONT}`, 'مسلم'),
@@ -472,6 +472,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       onTransitionEnd={(e) => e.target === e.currentTarget && leaving && finish()}
     >
       <div className="wl-safe" ref={safe} aria-hidden="true" />
+      {FLOWER && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
         {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} />}
