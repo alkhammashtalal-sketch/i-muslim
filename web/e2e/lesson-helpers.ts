@@ -19,6 +19,16 @@ const CSP = (fs.readFileSync(path.resolve(import.meta.dirname, '../public/_heade
   .filter((x) => x && x !== 'upgrade-insecure-requests')
   .join('; ')
 
+/** The origins of a policy's connect-src. */
+const connectSrc = (csp: string) =>
+  (csp.split(';').map((x) => x.trim()).find((x) => x.startsWith('connect-src ')) ?? '')
+    .split(/\s+/)
+    .slice(1)
+    .filter((x) => /^https?:\/\//.test(x))
+    .map((x) => new URL(x).origin)
+/** The policy the native build (npm run build:native) carries in a <meta> of index.html (native-build.ts withCspMeta). */
+const metaCsp = (html: string) => html.match(/<meta http-equiv="Content-Security-Policy" content="([^"]*)"/i)?.[1]?.replace(/&quot;/g, '"') ?? null
+
 export type Watch = { errors: string[]; outside: string[]; qf: string[]; texts: string[] }
 
 const PROCESSED = path.resolve(import.meta.dirname, '../../data/processed')
@@ -118,6 +128,16 @@ export async function openLesson(
 ): Promise<Watch> {
   const w: Watch = { errors: [], outside: [], qf: [], texts: [] }
   if (data) loadRows(data)
+  const origin = new URL(process.env.BASE_URL ?? 'http://localhost').origin
+  // The page's own servers: its origin, and in the native build the API origin it was built with (VITE_API_BASE), the
+  // one origin native-build.ts adds to the web's connect-src (read from the page's <meta> when it loads, below).
+  const own = new Set([origin])
+  // That API origin, for what the routes below do not answer (registered first, so it runs last): our server's «not
+  // here», as the web build's preview has no /api either; nothing goes to the network.
+  await page.route(
+    (u) => u.origin !== origin && own.has(u.origin),
+    (r) => r.fulfill({ status: 404, json: { ok: false } }),
+  )
   if (place) await page.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), place)
   if (font)
     await page.addInitScript(([l, f]) => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: f, simple: false })), [lang, font] as const)
@@ -148,10 +168,9 @@ export async function openLesson(
     if (m.type() === 'error') w.errors.push(m.text())
   })
   page.on('pageerror', (e) => w.errors.push(e.message))
-  const origin = new URL(process.env.BASE_URL ?? 'http://localhost').origin
   page.on('request', (r) => {
     const u = r.url()
-    if (!u.startsWith(origin) && !/^(data|blob):/.test(u)) w.outside.push(u)
+    if (!/^(data|blob):/.test(u) && !own.has(new URL(u).origin)) w.outside.push(u)
   })
   if (noGL)
     await page.addInitScript(() => {
@@ -165,11 +184,20 @@ export async function openLesson(
     w.qf.push(r.request().url())
     return qf === 'ok' ? r.fulfill({ json: TRANSLIT }) : r.fulfill({ status: 404, json: { ok: false, error: 'not_configured' } })
   })
-  // the page under the CSP the app is served with: an inline style or an outside script would be refused and logged
+  // the page under the CSP the app is served with: an inline style or an outside script would be refused and logged.
+  // The web build: Cloudflare's header (web/public/_headers). The native build: its own <meta> alone, as the phone serves
+  // the app's files (capacitor://localhost) with no header; the web's header on top would refuse the API origin the
+  // meta adds, a policy no phone and no browser ever has.
   await page.route(
     (u) => u.pathname.startsWith('/today/lesson/'),
     async (r) => {
       const res = await r.fetch()
+      const meta = metaCsp(await res.text())
+      if (meta) {
+        const web = new Set(connectSrc(CSP))
+        for (const o of connectSrc(meta)) if (!web.has(o)) own.add(o)
+        return r.fulfill({ response: res })
+      }
       await r.fulfill({ response: res, headers: { ...res.headers(), 'content-security-policy': CSP } })
     },
   )
