@@ -386,6 +386,9 @@
   box-shadow: 0 -10px 34px rgba(40, 30, 15, 0.16);
   color: var(--text);
   overflow: hidden;
+  /* focused as it opens (FocusSheet.tsx) so VoiceOver and the keyboard start in it; WebKit drew its ring round the
+   * whole sheet, a blue line along its top: the ring stays on its buttons and links */
+  outline: none;
   overscroll-behavior: contain;
 }
 .fx-sheet[open] {
