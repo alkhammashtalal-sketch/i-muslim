@@ -141,6 +141,10 @@ describe('the sun path widget from the right (widget-rtl-140), SunPath.swift com
     expect(views).toContain('var rtl: Bool { SunDir.rtl(data.lang) }')
     // the manuscript looks: the model's direction from the language
     expect(read(`${W}/ManuscriptSun.swift`)).toContain('rtl: SunDir.rtl(d.data.lang)')
+    // (ز) 1: the crescent at the end side in every look (A and B mirrored on the board, C on its path)
+    const msrc = read(`${W}/ManuscriptSun.swift`)
+    expect(msrc.match(/MSArt\.moonPic\(p, ltr \? W - cr\.0 : cr\.0, cr\.1, cr\.2\)/g)?.length).toBe(2)
+    expect(msrc).toContain('let cr = (m.rtl ? c0.0 : g.x0 + g.x1 - c0.0, c0.1, c0.2)')
     // no fixed order B left
     expect(views).not.toMatch(/order B: Fajr on the left in every language/)
   })

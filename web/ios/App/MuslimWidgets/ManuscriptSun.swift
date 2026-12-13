@@ -1096,7 +1096,9 @@ enum MSLayouts {
         b.draw { p in
             if night {
                 let list = size == .small ? MSStars.smallC : size == .medium ? MSStars.mediumC : MSStars.largeC
-                let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (290, 34, 11) : size == .medium ? (92, 46, 14) : (150, 70, 18)
+                // (ز) 1: the crescent at the path's end side (the left from the right, the right from the left), clear of Fajr's ring
+                let c0: (CGFloat, CGFloat, CGFloat) = size == .small ? (50, 34, 11) : size == .medium ? (92, 46, 14) : (150, 70, 18)
+                let cr = (m.rtl ? c0.0 : g.x0 + g.x1 - c0.0, c0.1, c0.2)
                 let medalBox = SunDir.Rect(x0: Double(M.cx - M.s / 2), y0: Double(M.cy - M.s / 2), x1: Double(M.cx + M.s / 2), y1: Double(M.cy + M.s / 2))
                 MSArt.nightSky(p, geo, rtl: m.rtl, moon: (cr.0, cr.1, cr.2), floor: g.hz, n: size == .small ? 14 : size == .medium ? 30 : 60,
                                haze: false, avoid: [medalBox])
