@@ -278,7 +278,7 @@ describe('the sun path widget from the right (widget-rtl-140), SunPath.swift com
   it.runIf(canSwift)('5. the fine dots: in their box, and none under the heading', () => {
     const keep = { x0: 372, y0: 18, x1: 704, y1: 122 }
     const dots = run(['dots', '7', '200', '24,18,704,165', `${keep.x0},${keep.y0},${keep.x1},${keep.y1}`]).map((r) => r.split(',').map(Number))
-    expect(dots.length).toBeGreaterThan(80)
+    expect(dots.length).toBe(200) // n placed, not n tries (the reference's ~55 visible on the medium)
     for (const [x, y, r] of dots) {
       expect(x >= 24 && x <= 704 && y >= 18 && y <= 165).toBe(true)
       expect(x >= keep.x0 - r - 2 && x <= keep.x1 + r + 2 && y >= keep.y0 - r - 2 && y <= keep.y1 + r + 2, `${x},${y}`).toBe(false)
@@ -286,7 +286,10 @@ describe('the sun path widget from the right (widget-rtl-140), SunPath.swift com
     // the board's four-pointed stars keep off the heading too (ManuscriptSun MSArt.stars with `keep`)
     const ms = read(`${W}/ManuscriptSun.swift`)
     expect(ms).toContain('if let k = keep, k.holds(Double(x), Double(s.1), pad: Double(s.2) + 2) { continue }')
-    expect(ms.match(/MSArt\.stars\(p, list, mirror: ltr \? W : nil, color: MSC\.starInk, glow: !acc, keep: geo\.keep\(rtl: m\.rtl, span: 0\.52\)\)/g)?.length).toBe(2)
+    // A and B: the four-pointed stars placed as the reference places them, by the same generator and the same avoided boxes
+    expect(ms.match(/sparks: size == \.small \? list\.count : size == \.medium \? 22 : 34\)/g)?.length).toBe(2)
+    expect(ms).toContain('radii: [3, 3.5, 4, 5, 6.5], ops: [0.55, 0.7, 0.9])')
+    expect(ms).toContain('n: sparks, box: starBox, avoid: keep + [moonBox, horizon] + avoid')
   })
 
   // ---- prayer times untouched ----

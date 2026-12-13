@@ -448,19 +448,32 @@ enum MSArt {
     /// The night's sky behind the board's stars (ز 3): the slanted haze (mirrored with the heading) and the fine dots,
     /// none under the heading, round the crescent or along the horizon.
     static func nightSky(_ p: MSPaint, _ geo: SunDir.Geom, rtl: Bool, moon: (CGFloat, CGFloat, CGFloat), floor: CGFloat, n: Int,
-                         haze withHaze: Bool = true, avoid: [SunDir.Rect] = []) {
+                         sparks: Int = 0, haze withHaze: Bool = true, avoid: [SunDir.Rect] = []) {
         let W = CGFloat(geo.W), hz = CGFloat(geo.hz), sc = W / 728
         if withHaze {
             let (cx, cy, rx, ry): (CGFloat, CGFloat, CGFloat, CGFloat) = geo.H < 400 && geo.W < 400 ? (140, 62, 154, 40)
                 : geo.H > 400 ? (300, 150, 330, 130) : (300, 80, 330, 70)
-            haze(p, cx: rtl ? cx : W - cx, cy: cy, rx: rx, ry: ry, turn: rtl ? -12 : 12)
+            // gen_rtl.py draws the haze at the left, turned −12°, in either direction: mirrored it washed the stars by the
+            // crescent in English (the review of 14 Dec)
+            haze(p, cx: cx, cy: cy, rx: rx, ry: ry, turn: -12)
         }
         let (mx, my, mr) = moon
         let moonBox = SunDir.Rect(x0: Double(mx - 3 * mr), y0: Double(my - 2.4 * mr), x1: Double(mx + 3 * mr), y1: Double(my + 2.4 * mr))
         let horizon = SunDir.Rect(x0: 0, y0: Double(hz - 28 * sc), x1: Double(W), y1: Double(max(floor, hz)))
-        let keep = geo.top > 0 ? [geo.keep(rtl: rtl, span: 0.52)] : []
+        // the heading's column up to the frame (gen_rtl.py avoids it from the box's top): nothing above the label either
+        var column = geo.keep(rtl: rtl, span: 0.52)
+        column.y0 = 0
+        let keep: [SunDir.Rect] = geo.top > 0 ? [column] : []
         let box = SunDir.Rect(x0: Double(24 * sc), y0: Double(18 * sc), x1: Double(W - 24 * sc), y1: Double(hz - 12 * sc))
         dots(p, SunDir.dots(seed: UInt32(geo.W + geo.H) &* 2_654_435_761 | 1, n: n, box: box, avoid: keep + [moonBox, horizon] + avoid))
+        // (ز) 3, the first layer: the four-pointed stars placed as gen_rtl.py places them (22 on the medium, in cream at
+        // .55–.9, the largest with their glow), clear of the heading, the crescent and the horizon; the board's fixed lists
+        // read greyer and sparser than the reference (the review of 14 Dec)
+        guard sparks > 0 else { return }
+        let starBox = SunDir.Rect(x0: Double(24 * sc), y0: Double(18 * sc), x1: Double(W - 24 * sc), y1: Double(hz - 8 * sc))
+        let list = SunDir.dots(seed: UInt32(geo.W * 3 + geo.H) &* 2_246_822_519 | 1, n: sparks, box: starBox, avoid: keep + [moonBox, horizon] + avoid,
+                               radii: [3, 3.5, 4, 5, 6.5], ops: [0.55, 0.7, 0.9])
+        stars(p, list.map { (CGFloat($0.x), CGFloat($0.y), CGFloat($0.r), $0.op) }, mirror: nil, color: MSC.starInk, glow: true)
     }
 
     /// The night's second layer: fine dots (SunDir.dots), none under the heading.
@@ -1000,8 +1013,8 @@ enum MSLayouts {
             if night {
                 let list = size == .small ? MSStars.smallA : size == .medium ? MSStars.mediumA : MSStars.largeA
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (60, 58, 14) : size == .medium ? (150, 66, 19) : (150, 96, 20)
-                MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: LAP, n: size == .small ? 24 : size == .medium ? 55 : 90)
-                MSArt.stars(p, list, mirror: ltr ? W : nil, color: MSC.starInk, glow: !acc, keep: geo.keep(rtl: m.rtl, span: 0.52))
+                MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: LAP, n: size == .small ? 24 : size == .medium ? 55 : 90,
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34)
                 MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
             } else {
                 MSArt.warmth(p, W: W, y0: g.hz - 58 * k, y1: LAP)
@@ -1043,8 +1056,8 @@ enum MSLayouts {
             if night {
                 let list = size == .small ? MSStars.smallB : size == .medium ? MSStars.mediumB : MSStars.largeB
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (62, 60, 14) : size == .medium ? (152, 70, 19) : (152, 98, 20)
-                MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: g.hz, n: size == .small ? 24 : size == .medium ? 55 : 90)
-                MSArt.stars(p, list, mirror: ltr ? W : nil, color: MSC.starInk, glow: !acc, keep: geo.keep(rtl: m.rtl, span: 0.52))
+                MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: g.hz, n: size == .small ? 24 : size == .medium ? 55 : 90,
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34)
                 MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
             }
             MSArt.arc(p, m, g, solid: pal.solid, dash: pal.dash)

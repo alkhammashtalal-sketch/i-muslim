@@ -335,14 +335,17 @@ extension SunDir {
     /// The second layer of the night (widget-manuscript.md (ز) 3, gen_rtl.py: «about 55 fine dots at different
     /// opacities»): seeded dots of radius 0.7 to 1.3 and opacity 0.35, 0.5 or 0.7 in `box`, none in `avoid` (the
     /// heading: no star under «الصلاة القادمة»).
-    static func dots(seed: UInt32, n: Int, box: Rect, avoid: [Rect]) -> [Dot] {
+    /// With the reference's star sizes and opacities (base.py stars: r 3–6.5, opacity .55/.7/.9) it places the four-pointed
+    /// stars the same way.
+    static func dots(seed: UInt32, n: Int, box: Rect, avoid: [Rect],
+                     radii: [Double] = [0.7, 0.9, 1.1, 1.3], ops: [Double] = [0.35, 0.5, 0.7]) -> [Dot] {
         var z = seed == 0 ? 0x9E37_79B9 : seed
         func rnd() -> Double { z ^= z << 13; z ^= z >> 17; z ^= z << 5; return Double(z % 1_000_000) / 1_000_000 }
-        let radii = [0.7, 0.9, 1.1, 1.3], ops = [0.35, 0.5, 0.7]
+        // n dots placed (the reference's ~55 visible), up to 6·n tries where the avoided boxes take room
         var out: [Dot] = []
-        for _ in 0..<n {
+        for _ in 0..<(6 * n) where out.count < n {
             let x = box.x0 + rnd() * (box.x1 - box.x0), y = box.y0 + rnd() * (box.y1 - box.y0)
-            let r = radii[Int(rnd() * 4) % 4], op = ops[Int(rnd() * 3) % 3]
+            let r = radii[Int(rnd() * Double(radii.count)) % radii.count], op = ops[Int(rnd() * Double(ops.count)) % ops.count]
             if avoid.contains(where: { $0.holds(x, y, pad: r + 2) }) { continue }
             out.append(Dot(x: x, y: y, r: r, op: op))
         }
