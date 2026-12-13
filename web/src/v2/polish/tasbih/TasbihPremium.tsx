@@ -280,7 +280,7 @@ export default function TasbihPremium() {
               // 1: the words in one row that scrolls across, then «+ ذكر أكتبه»
               <div ref={chips} role="group" aria-label={s.wordsGroup} className="tb-chips pe-chips">
                 {words.map((w, i) => (
-                  <button key={i} type="button" className="pe-chip tb-chip" lang="ar" aria-pressed={st.word === i} onClick={() => pickWord(i)} data-testid="tasbih-chip">
+                  <button key={i} type="button" className={sayOf(`tasbih:w${i}`) ? 'pe-chip tb-chip has-say' : 'pe-chip tb-chip'} lang="ar" aria-pressed={st.word === i} onClick={() => pickWord(i)} data-testid="tasbih-chip">
                     <span className="tb-chip-w">{w}</span>
                     {sayOf(`tasbih:w${i}`) && (
                       <span className="tb-chip-say" lang={sayOf(`tasbih:w${i}`)!.lang} dir="ltr" data-testid="chip-say">
@@ -311,7 +311,6 @@ export default function TasbihPremium() {
               {current || ' '}
             </p>
             <Divider />
-            {currentKey && <DhikrSay files={say} k={currentKey} meaning={!st.after} />}
 
             {/* 3, 4: the ring, its dots and the number */}
             <Ring {...ringProps} />
@@ -335,6 +334,14 @@ export default function TasbihPremium() {
                 <button type="button" className="tb-rst" aria-label={s.reset} title={s.reset} onClick={reset} data-testid="tasbih-reset">
                   <IconReset />
                 </button>
+              </div>
+            )}
+
+            {/* Add-on 0072-add266, outside Arabic: the current words' reading and meaning, under the controls so the ring
+                keeps the board's place under the words (the chips and the steps already carry each reading) */}
+            {currentKey && (
+              <div className="tb-gloss">
+                <DhikrSay files={say} k={currentKey} meaning={!st.after} />
               </div>
             )}
 
@@ -447,8 +454,10 @@ type FocusProps = {
 function Focus(p: FocusProps) {
   const ref = useRef<HTMLDivElement>(null)
   useInk(ref)
+  // the dialog itself takes the focus (no ring drawn round the medallion after a finger's tap); Tab reaches the
+  // medallion first, and Space or Enter on it counts
   useEffect(() => {
-    ref.current?.querySelector<HTMLElement>('.tb-med')?.focus({ preventScroll: true })
+    ref.current?.focus({ preventScroll: true })
   }, [])
   const onKey = (e: KeyboardEvent) => {
     if (e.key === 'Escape') {
@@ -473,6 +482,7 @@ function Focus(p: FocusProps) {
       role="dialog"
       aria-modal="true"
       aria-label={p.label}
+      tabIndex={-1}
       data-testid="tasbih-focus"
       onKeyDown={onKey}
       onClick={(e) => focusCounts(e.target as Element) && p.onTap()}

@@ -56,6 +56,10 @@
   font-size: 1rem;
   line-height: 1.5;
 }
+/* a word with its reading under it (outside Arabic): air above and under the two lines, so neither touches the rim */
+.tb-chip.has-say {
+  padding: 4px 14px 7px;
+}
 .tb-chip.tb-add {
   flex-direction: row;
   gap: 4px;
@@ -426,6 +430,16 @@
 .tb-stp.cur .tb-sw {
   color: #1e3a6b;
 }
+/* add266's reading and meaning under the controls: the reading centred as the words above it */
+.tb-gloss {
+  margin: 18px 0 0;
+}
+.tb-gloss .dhikr-hisn {
+  margin: 0;
+}
+.tb-gloss .say {
+  text-align: center;
+}
 .tb-say {
   font-size: 0.8125rem;
   line-height: 1.3;
@@ -524,6 +538,9 @@
   from {
     opacity: 0;
   }
+}
+.tb-focus:focus {
+  outline: none;
 }
 .tb-focus[data-light='night'] {
   --tb-lapis: #f4dfa6;
