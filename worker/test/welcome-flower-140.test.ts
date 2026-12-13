@@ -47,6 +47,19 @@ describe('the flower-arch paintings (items 1–2)', () => {
   })
 })
 
+describe('the flower arch\'s files only in a build that draws it (the apps\' folder budget)', () => {
+  it('a build of another design leaves out welcome-flower*.webp; the flower build keeps them', () => {
+    const vite = read('web/vite.config.ts')
+    expect(vite).toContain("if (welcomeDesign === 'flower') return")
+    expect(vite).toMatch(/welcomeDefault = \/DEFAULT_DESIGN: WelcomeDesign = '\(\\w\+\)'\//)
+    expect(vite).toContain('/^welcome-flower(-[a-z]+)?\\.webp$/')
+    expect(vite).toContain('      welcomeArt,\n')
+    for (const f of ['welcome-flower.webp', 'welcome-flower-rosette.webp', 'welcome-flower-chain.webp', 'welcome-flower-cream.webp', 'welcome-flower-edge.webp'])
+      expect(/^welcome-flower(-[a-z]+)?\.webp$/.test(f)).toBe(true)
+    expect(/^welcome-flower(-[a-z]+)?\.webp$/.test('welcome-premium.webp')).toBe(false)
+  })
+})
+
 describe('the top by the cutout (item 3)', () => {
   it('the iPhone: an island or a notch (the top inset 44 or more) the chain, else the rosette', () => {
     expect(flowerTop({ ios: true, android: false, safeTop: 62, hole: null })).toBe('chain')
@@ -224,9 +237,11 @@ describe('320 × 568 and the SE: the painting\'s own edge beside it (the coordin
   const css = read('web/src/v2/welcome/welcome.css')
   const tsx = read('web/src/v2/welcome/Welcome.tsx')
   it('the strip is laid over the painting\'s rows only, stretched across the width, behind the painting; the painting untouched', () => {
-    expect(css).toMatch(/\.wl-edge \{[^}]*background: url\('\/art\/welcome-flower-edge\.webp'\) 0 0 \/ 100% 100% no-repeat;/)
+    // through the CSSOM, not the first screen's style sheet (its budget, worker/test/budget-0072-add160.test.ts)
+    expect(tsx).toContain("const S_EDGE: CSSProperties = { position: 'absolute', left: 0, right: 0, backgroundImage: `url(${EDGE_SRC})`, backgroundSize: '100% 100%', backgroundRepeat: 'no-repeat', pointerEvents: 'none' }")
+    expect(css).not.toContain('.wl-edge')
     // and only where the painting leaves room beside it (none under it while a slow phone decodes it)
-    expect(tsx).toContain('{FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}')
+    expect(tsx).toContain('{FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ ...S_EDGE, top: box.top, height: box.height }} />}')
     expect(tsx.indexOf('className="wl-edge"')).toBeLessThan(tsx.indexOf('className="wl-art"'))
     // waited for with the painting, so the first frame (and the launch image) has it
     expect(tsx).toContain('decoded(EDGE_SRC)')

@@ -105,6 +105,23 @@ export default defineConfig(({ mode }) => {
     },
   }
 
+  // The welcome's paintings of a design not built (B8, relay/w1/topics/welcome-flower-arch.md): the flower arch's two
+  // paintings, chain, cream and edge strip (about 9.5 MB) only in a build that draws it (VITE_WELCOME_DESIGN=flower, or
+  // DEFAULT_DESIGN in src/v2/welcome/design.ts once flipped), so the default app's folder stays inside its budget
+  // (worker/test/budget-0072-add160.test.ts). Every other painting as before.
+  const asked = env.VITE_WELCOME_DESIGN ?? process.env.VITE_WELCOME_DESIGN
+  const welcomeDefault = /DEFAULT_DESIGN: WelcomeDesign = '(\w+)'/.exec(fs.readFileSync(path.resolve(here, 'src/v2/welcome/design.ts'), 'utf8'))?.[1]
+  const welcomeDesign = asked === 'b5' || asked === 'flower' || asked === 'premium' ? asked : welcomeDefault
+  const welcomeArt: Plugin = {
+    name: 'muslim-welcome-art',
+    apply: 'build',
+    closeBundle() {
+      if (welcomeDesign === 'flower') return
+      const art = path.resolve(outDir, 'art')
+      for (const f of fs.existsSync(art) ? fs.readdirSync(art) : []) if (/^welcome-flower(-[a-z]+)?\.webp$/.test(f)) fs.rmSync(path.join(art, f))
+    },
+  }
+
   const nativeShell: Plugin = {
     name: 'muslim-native-shell',
     transformIndexHtml: {
@@ -218,6 +235,7 @@ export default defineConfig(({ mode }) => {
       outDirOf,
       react(),
       noPageFonts,
+      welcomeArt,
       native && nativeEntry,
       // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The
       // polyfills are those core-js finds the code calling (modernPolyfills: true), in their own chunk run first.

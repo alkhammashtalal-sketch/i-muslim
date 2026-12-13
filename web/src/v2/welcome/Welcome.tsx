@@ -26,7 +26,7 @@
 // screen's top edge (./flower.ts): under an island, a notch or a punch hole the lantern's chain hangs from it with a gold
 // cap, edge to edge; elsewhere the rosette painting, the status bar hidden on this page. The cloud in the medallion's
 // cream with «مسلم»'s ink. The buttons, the marks, «مسلم» and the cloud's places as in the premium welcome.
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { useI18n } from '../../i18n'
 import type { Lang } from '../../../../shared/api'
 import { launchReady } from '../../native/launch'
@@ -129,6 +129,12 @@ function inkOf(el: HTMLElement) {
 /** The middle of Talal's two marks, of the painting's height (welcome.css .wl-mark: from 89%, 6.4% high; their own ink
  *  is centred in that box, measured from the app's shots). */
 const MARKS_MID = 0.89 + 0.064 / 2
+/** The flower arch (B8): beside the painting, where the screen is wider than it, each of its rows goes on in its own
+ *  edge colour (./flower.ts EDGE_SRC: the lapis, the river, the meadow), over the painting's rows only; the painting
+ *  over it, not stretched. Through the CSSOM (CSP style-src 'self'), not welcome.css: the first screen's style sheet
+ *  stays inside its budget (worker/test/budget-0072-add160.test.ts). */
+const S_EDGE: CSSProperties = { position: 'absolute', left: 0, right: 0, backgroundImage: `url(${EDGE_SRC})`, backgroundSize: '100% 100%', backgroundRepeat: 'no-repeat', pointerEvents: 'none' }
+
 export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?: 'first' | 'brief'; onStart: () => void; onLanguage: () => void; onDone?: () => void }) {
   const brief = mode === 'brief'
   const { t, lang, content, world } = useI18n()
@@ -431,7 +437,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     >
       <div className="wl-safe" ref={safe} aria-hidden="true" />
       {/* only where the painting leaves room beside it: never under the painting while a slow phone decodes it */}
-      {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ top: box.top, height: box.height }} />}
+      {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ ...S_EDGE, top: box.top, height: box.height }} />}
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
         {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} />}
