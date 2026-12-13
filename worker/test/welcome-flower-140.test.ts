@@ -94,7 +94,9 @@ describe('the top by the cutout (item 3)', () => {
     expect(cutoutOf({ ios: false, island: null, notch: null, hole: { x: 1, y: 2, w: 3, h: 4 } })?.kind).toBe('hole')
     // never more than the sprite
     expect(chainClip({ kind: 'hole', rect: { x: 0, y: 900, w: 10, h: 10 } }, 0, 956)).toBeCloseTo((CHAIN.h / 2857) * 956, 6)
-    for (const n of NOTCHES) expect(notchOf(n.w, n.h, n.top)).toEqual(n.notch)
+    // a key shared with a different notch (the 12, 12 Pro and 12 mini by the simulators' sensor bars) gets no cap
+    expect(NOTCHES.map((n) => n.shared)).toEqual([['iPhone 12 mini'], ['iPhone 12', 'iPhone 12 Pro']])
+    for (const n of NOTCHES) expect(notchOf(n.w, n.h, n.top)).toBeNull()
     // the 13 mini and the 16e, measured; each notch about the screen's middle (within 1 pt) and its foot under the top inset
     expect(NOTCHES.map((n) => n.devices)).toEqual(['iPhone 13 mini (iOS 26.3)', 'iPhone 16e (iOS 18.5)'])
     for (const n of NOTCHES) {

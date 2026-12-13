@@ -48,17 +48,24 @@ export const SHADE = { opacity: 0.16, blur: 14 } as const
 /** The notches, measured 13 December 2026 on Xcode 26's simulators like the islands (relay/w1/0072-review-queue/
  *  welcome-garden/flower-arch/after-b8/notches.md): `simctl io screenshot --mask=black` over Settings in light, the
  *  notch's black at its half depth (its body; the shoulders above it wider) and its foot under the screen's middle, in
- *  points (the 13 mini's screenshot is 1080 wide for 375 points). Screen width × height and the top inset → the frame.
- *  A notch not here (the X to the 14, the XR and the 11 are 2× and take the rosette) has the chain whole under it. */
-export const NOTCHES: readonly { w: number; h: number; top: number; notch: Rect; devices: string }[] = [
-  { w: 375, h: 812, top: 50, notch: { x: 101.39, y: 0, w: 172.22, h: 37.5 }, devices: 'iPhone 13 mini (iOS 26.3)' },
-  { w: 390, h: 844, top: 47, notch: { x: 115.33, y: 0, w: 159.33, h: 33.67 }, devices: 'iPhone 16e (iOS 18.5)' },
+ *  points (the 13 mini's screenshot is 1080 wide for 375 points). Screen width × height and the top inset are the key.
+ *  `shared`: the other models with the same key whose notch is not this one, by the simulator's own sensor-bar drawing
+ *  in each device type (sensor_bar_class_0x.pdf): the 13, 13 Pro and 14 draw the 16e's (the same file, 176 × 34), the
+ *  12 and 12 Pro a wider one (222 × 32), the 12 mini a wider one than the 13 mini's (242 × 34 against 189 × 38). A web
+ *  page cannot tell those models apart, so a key shared with a different notch gets no cap: the chain whole under the
+ *  notch, as on a model not measured (the independent review of B8). Today both keys are shared, so no notch has a cap;
+ *  the islands (./island.tsx) and Android's reported hole keep theirs. Every notched iPhone has a top inset of 44 or
+ *  more, so it takes the chain painting (flowerTop), the 2× XR and 11 included. */
+export const NOTCHES: readonly { w: number; h: number; top: number; notch: Rect; devices: string; shared: readonly string[] }[] = [
+  { w: 375, h: 812, top: 50, notch: { x: 101.39, y: 0, w: 172.22, h: 37.5 }, devices: 'iPhone 13 mini (iOS 26.3)', shared: ['iPhone 12 mini'] },
+  { w: 390, h: 844, top: 47, notch: { x: 115.33, y: 0, w: 159.33, h: 33.67 }, devices: 'iPhone 16e (iOS 18.5)', shared: ['iPhone 12', 'iPhone 12 Pro'] },
 ]
 
-/** The notch's frame on this screen, or null where it was not measured. */
+/** The notch's frame on this screen, or null where it was not measured or its key is shared with a different notch. */
 export function notchOf(w: number, h: number, top: number): Rect | null {
   const r = (n: number) => Math.round(n)
-  return NOTCHES.find((n) => n.w === r(w) && n.h === r(h) && n.top === r(top))?.notch ?? null
+  const n = NOTCHES.find((k) => k.w === r(w) && k.h === r(h) && k.top === r(top))
+  return n && n.shared.length === 0 ? n.notch : null
 }
 
 /** A punch hole Android reports (CSS px of the web view, `width` its width): the one whose middle is within 12% of the
