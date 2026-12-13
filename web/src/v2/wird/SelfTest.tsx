@@ -2,7 +2,7 @@
 // the review cards); the reader recites the ayah after it, then shows it and rates themself: «عرفتها» or «تحتاج
 // مراجعة» (its page comes back in today's review). Nothing is counted or kept: no score, no streak. The ayat are our
 // text from the server, with their surah and number.
-import { useCallback, useEffect, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { getAyah } from '../../quran/api'
 import { plan as hifzPlan, reviewAgain } from '../../quran/mushaf/hifz-store'
@@ -36,6 +36,15 @@ function pick(pages: number[], not?: Pos): Pos | null {
 }
 
 type Ayah = { pos: Pos; text: string } | null
+
+// Before anything is memorised, the premium design (relay/w1/topics/empty-screens-premium.md B9 item 3), in a build with
+// VITE_POLISH_EMPTY=on only (polish/empty/SelfTestEmpty.tsx); off, the branch is dead code and not in the build.
+const Empty = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../polish/empty/SelfTestEmpty')) : null
+/** The memorised pages now (the review cards, due and later). */
+const pagesNow = () => {
+  const p = hifzPlan()
+  return [...p.due, ...p.later].map((x) => x.page)
+}
 
 function AyahBox({ a, label }: { a: Ayah; label: string }) {
   if (!a) return null
@@ -78,6 +87,12 @@ export function SelfTest() {
   }, [pos, load])
   const nxt = pos ? next(pos) : null
   const lastOfSura = !!pos && pos[1] === SURA_AYAT[pos[0]]
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Empty && !pos)
+    return (
+      <Suspense fallback={null}>
+        <Empty onAdded={() => setPos(pick(pagesNow()))} />
+      </Suspense>
+    )
   return (
     <Screen title={WIRD[lang].rowTest}>
       <div className="wd-screen" data-testid="self-test">

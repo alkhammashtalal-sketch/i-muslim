@@ -3442,5 +3442,33 @@
   "hapticsTitle": "振动",
   "haptics": "记念词振动",
   "hapticsHint": "每次计数、次数满时以及记念词结束时轻微振动。"
+ },
+ "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
+  "dayQuote": "今日格言",
+  "byTopic": "按主题",
+  "allSayings": "全部格言",
+  "all": "全部",
+  "ofN": "第{a}条，共{b}条",
+  "agreed": "布哈里和穆斯林共同辑录",
+  "prev": "上一条",
+  "next": "下一条",
+  "testTitle": "检验你背诵的内容",
+  "testSub": "你还没有选择任何已背诵的内容。从你已经背会的章开始，从今天起检验自己。",
+  "step1": "选择你背会的内容",
+  "step1Sub": "你已经背会的章，或你背诵计划中的页。",
+  "step2": "你背会内容中的一节经文",
+  "step2Sub": "凭记忆诵读它的下一节。",
+  "step3": "与经文对照",
+  "step3Sub": "下一节经文出现，你选择：我记得，或需要复习。",
+  "pickSuras": "选择我背会的章",
+  "startPlan": "开始背诵计划",
+  "private": "你背会了什么只有你能看到，并且只保存在你的手机上。",
+  "pickTitle": "你背会的章",
+  "pickHint": "它们的页会加入你的复习，检验的经文也从中选出。",
+  "addThem": "加入",
+  "waiting": "等待古兰经印制局的数据",
+  "tapWord": "点按任何一个词查看其含义",
+  "meaningsLater": "法赫德国王古兰经印制局的数据到达后，词义才会显示",
+  "complex": "法赫德国王《古兰经》印制局"
  }
 }
