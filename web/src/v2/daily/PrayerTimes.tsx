@@ -31,7 +31,7 @@ import { SHEET_EVENT } from '../../native/adhan-sheet'
 import { writtenInLatin } from '../../../../shared/langs'
 import { LockCountdown } from '../../native/LockCountdown'
 import type { SoundManifest } from '../../native/alert-sounds'
-import { alertsAvailable, alertsChanged, applyAlerts, deniedIn, iosNeedsHomeScreen, loadPushPrefs, resyncPush, type Bell, type PushPrefs } from './push'
+import { alertsAvailable, alertsChanged, deniedIn, iosNeedsHomeScreen, loadPushPrefs, resyncPush, tapBell, type Bell, type PushPrefs } from './push'
 import { BD_FAJR_LEAST, adjustHint, tableNote } from '../../daily/method-auto'
 import { MY_MINUTES_MAX, MY_PRAYERS, loadPrayerChoices, resolvePrayer, savePrayerPrefs, type MyMinutes, type PrayerChoices } from './store'
 import { TODAY } from './strings-today'
@@ -163,11 +163,12 @@ export function PrayerTimes() {
     }
     toggleAdhan(n, path)
   }
+  // Each tap on the choice the tap before it saved (push.ts tapBell), never on this render's `push`, which a second tap
+  // before the page draws the first still sees (fake-clock run F1); the bells shown are then the saved ones.
   const toggleBell = async (n: Bell) => {
-    const next = { ...push, bells: push.bells.includes(n) ? push.bells.filter((b) => b !== n) : [...push.bells, n] }
-    const r = await applyAlerts(next, { place, method, asr: prefs.asr, adjust: prefs.adjust, lang })
+    const { r, next } = await tapBell(n, { place, method, asr: prefs.asr, adjust: prefs.adjust, lang })
+    setPush(loadPushPrefs())
     if (r === 'ok') {
-      setPush(next)
       setBellMsg(null)
       // A prayer's alert switched on: in the app, «بأي صوت ينبّهك وقت الصلاة؟» once (add-on 0072-add172 §٣, NativeDevice.tsx).
       if (isNative() && next.bells.includes(n)) window.dispatchEvent(new CustomEvent(SHEET_EVENT, { detail: next.bells }))

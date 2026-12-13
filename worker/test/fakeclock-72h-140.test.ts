@@ -15,6 +15,7 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
+import { bellPage } from './page-toggle-bell'
 
 type O = Record<string, any>
 const phone = vi.hoisted(() => {
@@ -1250,7 +1251,7 @@ SCENARIOS.push(
   },
   {
     id: '15',
-    title: 'Two fast taps (PrayerTimes.tsx:166 toggleBell): two bells within 300 ms, then the same bell twice (iOS 26)',
+    title: 'Two fast taps (PrayerTimes.tsx toggleBell, the page\'s own code): two bells within 300 ms, then the same bell twice (iOS 26)',
     os: 'ios',
     ios26: true,
     setup: async (w) => {
@@ -1264,18 +1265,17 @@ SCENARIOS.push(
         m: at(3),
         name: 'two bells, the second before the first answered',
         run: async (w) => {
-          // toggleBell's own lines: `next` from the page's `push` state, which the first tap has not updated yet
-          const push = w.page.push.loadPushPrefs()
-          const toggle = (s: O, n: string) => ({ ...s, bells: s.bells.includes(n) ? s.bells.filter((b: string) => b !== n) : [...s.bells, n] })
-          const n1 = toggle(push, 'dhuhr')
-          const p1 = w.page.device.applyNativeAlerts(n1 as never, w.place(), LANG)
+          // the page's own toggleBell (page-toggle-bell.ts: its text from PrayerTimes.tsx, each render's closure over that
+          // render's `push`, as React keeps it); the second tap 0 ms after the first, before it answered
+          const pp = w.page.store.loadPrayerPrefs(w.place())
+          const page = bellPage({ push: () => w.page.push as never, place: () => w.place(), method: pp.method, prefs: { asr: pp.asr, adjust: pp.adjust }, lang: LANG })
+          const before = page.push
+          const p1 = page.tap('dhuhr')
           await new Promise((r) => setTimeout(r, 0))
-          const n2 = toggle(push, 'asr')
-          const p2 = w.page.device.applyNativeAlerts(n2 as never, w.place(), LANG)
-          const [r1, r2] = await Promise.all([p1, p2])
-          // setPush(next) of each tap, in order: the page's state is the second's `next`
-          w.marks.state = r2 === 'ok' ? n2 : r1 === 'ok' ? n1 : push
-          w.marks.twoBells = { r1, r2, saved: w.page.push.loadPushPrefs().bells, wanted: [...push.bells, 'dhuhr', 'asr'].sort() }
+          const p2 = page.tap('asr')
+          await Promise.all([p1, p2])
+          w.marks.state = page.push
+          w.marks.twoBells = { saved: [...w.page.push.loadPushPrefs().bells].sort(), page: [...page.push.bells].sort(), wanted: [...before.bells, 'dhuhr', 'asr'].sort() }
           const st = await w.ios!.call({ op: 'state' })
           w.marks.twoBells.planned = [...new Set((st.pending as O[]).map((p) => p.kind).filter((k: string) => (FIVE as readonly string[]).includes(k)))].sort()
         },
@@ -1284,15 +1284,15 @@ SCENARIOS.push(
         m: at(3, 5),
         name: 'the same bell twice',
         run: async (w) => {
-          const push = w.marks.state
-          const toggle = (s: O, n: string) => ({ ...s, bells: s.bells.includes(n) ? s.bells.filter((b: string) => b !== n) : [...s.bells, n] })
-          const n1 = toggle(push, 'isha')
-          const p1 = w.page.device.applyNativeAlerts(n1 as never, w.place(), LANG)
+          // the page as it was left by the two taps before (its state after them)
+          const pp = w.page.store.loadPrayerPrefs(w.place())
+          const page = bellPage({ push: () => w.page.push as never, place: () => w.place(), method: pp.method, prefs: { asr: pp.asr, adjust: pp.adjust }, lang: LANG }, w.marks.state)
+          const before = [...page.push.bells].sort()
+          const p1 = page.tap('isha')
           await new Promise((r) => setTimeout(r, 0))
-          const n2 = toggle(push, 'isha')
-          const p2 = w.page.device.applyNativeAlerts(n2 as never, w.place(), LANG)
-          const [r1, r2] = await Promise.all([p1, p2])
-          w.marks.sameBell = { r1, r2, before: [...push.bells].sort(), saved: [...w.page.push.loadPushPrefs().bells].sort() }
+          const p2 = page.tap('isha')
+          await Promise.all([p1, p2])
+          w.marks.sameBell = { before, saved: [...w.page.push.loadPushPrefs().bells].sort(), page: [...page.push.bells].sort() }
         },
       },
     ],
@@ -1734,9 +1734,10 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
     }
     case '15': {
       const tb = w.marks.twoBells
-      out.push({ name: 'two bells within 300 ms: both choices hold, in the saved key and in the plan', pass: tb ? JSON.stringify([...tb.saved].sort()) === JSON.stringify(tb.wanted) : false, detail: JSON.stringify(tb) })
+      const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b)
+      out.push({ name: 'two bells within 300 ms: both choices hold, in the saved key, the page and the plan', pass: tb ? same(tb.saved, tb.wanted) && same(tb.page, tb.wanted) && same(tb.planned, tb.wanted) : false, detail: JSON.stringify(tb) })
       const sb = w.marks.sameBell
-      out.push({ name: 'the same bell twice ends where two taps should (as before)', pass: sb ? JSON.stringify(sb.before) === JSON.stringify(sb.saved) : false, detail: JSON.stringify(sb) })
+      out.push({ name: 'the same bell twice ends where two taps should (as before), saved and on the page', pass: sb ? same(sb.before, sb.saved) && same(sb.before, sb.page) : false, detail: JSON.stringify(sb) })
       out.push({ name: 'one plan in the queue at a time', pass: (w.ios?.maxInFlight ?? 0) <= 1, detail: `at most ${w.ios?.maxInFlight} AlertPlan.apply at once` })
       break
     }

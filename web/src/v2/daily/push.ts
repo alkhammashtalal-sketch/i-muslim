@@ -143,6 +143,21 @@ export async function applyAlerts(
   return applyNativeAlerts(next, ctx.place, ctx.lang)
 }
 
+/** A tap on one prayer's bell (the times page's toggleBell). The taps run one after another, and each turns its bell in
+ *  the choice the tap before it saved, never in the page's state from before it: a second tap before the page has drawn
+ *  the first used to save its own `next` over the first's (fake-clock run F1, r140/fake-clock-run-1.md). So two fast
+ *  taps both hold, and one bell tapped twice ends where it began. Saved only by applyAlerts, as before. */
+let bellTail: Promise<unknown> = Promise.resolve()
+export function tapBell(n: Bell, ctx: PushCtx): Promise<{ r: Awaited<ReturnType<typeof applyAlerts>>; next: PushPrefs }> {
+  const run = bellTail.then(async () => {
+    const was = loadPushPrefs()
+    const next: PushPrefs = { ...was, bells: was.bells.includes(n) ? was.bells.filter((b) => b !== n) : [...was.bells, n] }
+    return { r: await applyAlerts(next, ctx), next }
+  })
+  bellTail = run.catch(() => undefined)
+  return run
+}
+
 /** After a change of place or calculation settings: the app plans its local alerts again (the web's server row is
  *  sent again by resyncPush when the times page next shows the new settings). */
 export function alertsChanged(lang: string) {
