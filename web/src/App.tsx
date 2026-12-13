@@ -64,6 +64,11 @@ const Quran = lazy(whenOnline(() => import('./quran/Quran').then((m) => ({ defau
 const JourneyScreen = lazy(() => import('./v2/journey/Journey'))
 const HadithPage = lazy(whenOnline(() => import('./v2/hadith/HadithPage').then((m) => ({ default: m.HadithPage }))))
 const ToolsView = lazy(whenOnline(() => import('./v2/daily/ToolsView').then((m) => ({ default: m.ToolsView }))))
+// The visual polish, batch 1 (design-audit-1 G1), in a build with VITE_POLISH_G1=on only (v2/polish/flag.ts): its style
+// sheet, its ink measure and the fade before the bar (start.ts), and the tools' one header row with the app's language
+// and settings (head.tsx). The build's value is read here, where the bundler folds it: off, none of it is in the build.
+if (import.meta.env.VITE_POLISH_G1 === 'on') void import('./v2/polish/start')
+const PolishHeadProvider = import.meta.env.VITE_POLISH_G1 === 'on' ? lazy(() => import('./v2/polish/head').then((m) => ({ default: m.ShellHeadProvider }))) : null
 const TodayView = lazy(whenOnline(() => import('./v2/daily/TodayView').then((m) => ({ default: m.TodayView }))))
 const StarterStep = lazy(whenOnline(() => import('./starter/StarterStep').then((m) => ({ default: m.StarterStep }))))
 const SettingsSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.SettingsSheet }))))
@@ -633,7 +638,8 @@ export default function App() {
           <OrnamentDefs />
           {/* The sky behind the header (V2): tall on the home page, short elsewhere. */}
           <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />
-          {!inToday && !inLang && !inStarter && (
+          {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
+          {!inToday && !inLang && !inStarter && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>
@@ -681,7 +687,13 @@ export default function App() {
             </Suspense>
           ) : view === 'chat' && route.view === 'tools' ? (
             <Suspense fallback={null}>
-              <ToolsView tool={route.tool} />
+              {import.meta.env.VITE_POLISH_G1 === 'on' && PolishHeadProvider ? (
+                <PolishHeadProvider value={mhHeader}>
+                  <ToolsView tool={route.tool} />
+                </PolishHeadProvider>
+              ) : (
+                <ToolsView tool={route.tool} />
+              )}
             </Suspense>
           ) : inLang ? (
             <LangPicker content={world ?? content} onPick={pickLang} />
