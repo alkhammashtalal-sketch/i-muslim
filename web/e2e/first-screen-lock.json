@@ -337,11 +337,11 @@
     },
     "launch": {
       "prepared": {
-        "@3x": "b3e143477c35570ae5dbcb729f9516ef2cf8db311bbeda8a3a6220419c085dbe",
-        "@2x": "b72c0383b7b2d3736c699a15c570d6b8f2b1afa8a933bc0fbe30e4e68ab6dc66"
+        "@3x": "8b035d1a0652eac23c514ee8b18aaa9f85b926c5eb6cfae55a8b1383d0e3d2ba",
+        "@2x": "e05a6b7b88aa5bb0c872ab02727673a0c907a811d091e1bc6276edb242429bb5"
       },
-      "made": "web/scripts/launch-image.mjs <https preview of a flower build:native> --top chain (the @3x) and --top rosette (the @2x), with the app's CSP in force (no bypass), WebKit, 1320 x 2857. Rows 0-399 of the @3x are the chain painting to the pixel (0 differing), of the @2x the rosette painting (0); outside «مسلم», the cloud and the marks nothing differs.",
-      "shipped": "Not yet: LaunchWelcomeFull keeps the default (premium) image until the flower arch is made the default. Then: DEFAULT_DESIGN = 'flower' (src/v2/welcome/design.ts), the two images written into LaunchWelcomeFull.imageset as launch-welcome@3x.png and launch-welcome@2x.png with a 2x entry in its Contents.json, and these hashes become its launch.sha256 (relay/w1/0072-review-queue/welcome-garden/flower-arch/report-1.md, the switch)."
+      "made": "web/scripts/launch-image.mjs <https preview of a flower build:native> --top chain (the @3x) and --top rosette (the @2x), with the app's CSP in force (no bypass), WebKit, 1320 x 2857, after the merge of ramadan-148 (1d9309c28: B7's foot 100). Rows 0-399 of the @3x are the chain painting to the pixel (0 differing), of the @2x the rosette painting (0); outside «مسلم» (rows 1052-1237), the cloud (581-902) and the marks (2543-2725) nothing differs.",
+      "shipped": "Not yet: LaunchWelcomeFull keeps the default (premium) image until the flower arch is made the default. Then: DEFAULT_DESIGN = 'flower' (src/v2/welcome/design.ts), the two images drawn again by launch-image.mjs and written by design/welcome-flower/flip-launch.py (LaunchWelcomeFull @3x and @2x with a 2x entry in its Contents.json; LaunchWelcomeEdge, the painting's edge strip, behind them in LaunchScreen.storyboard), and these hashes become its launch.sha256 (relay/w1/0072-review-queue/welcome-garden/flower-arch/report-1.md, the switch)."
     },
     "rendered": "build:native with VITE_WELCOME_DESIGN=flower of welcome-flower-140 after the merge of ramadan-148 (1d9309c28) with the label set by its ink, vite preview, the spec's own devices (16 Pro Max 440x956 @3, SE 375x667 @2), CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"the welcome page as in build 17\" (written, then passed again unchanged), Chrome, 13 Dec 2026. A browser draws the rosette top.",
     "kept": "The default welcome references (welcome-16promax, welcome-se: welcome-cloud-140's), the language picker and every «يومك» reference keep their hashes; the language picker of the flower build passes against the default references unchanged."
