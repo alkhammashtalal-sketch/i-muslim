@@ -3606,5 +3606,18 @@
   "tapWord": "Pindutin ang anumang salita para makita ang kahulugan nito",
   "meaningsLater": "Lalabas ang mga kahulugan kapag dumating na ang datos ng Kompleks ni Haring Fahd",
   "complex": "Kompleks ni Haring Fahd para sa Paglilimbag ng Banal na Qur'an"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Ngayon",
+  "times": "Adhkār ng oras",
+  "tabMawaqif": "Adhkār ng mga sandali",
+  "tabDuas": "Adhkār at mga panalangin",
+  "groupDay": "Ang iyong araw",
+  "groupSky": "Paglalakbay at ang langit",
+  "groupFasting": "Pag-aayuno",
+  "groupStates": "Ang iyong kalagayan",
+  "groupPeople": "Kasama ang mga tao",
+  "fromEnc": "Mula sa Ensiklopedya ng Hadith",
+  "moreInTopic": "Iba pang adhkār sa paksang ito"
  }
 }

@@ -3506,5 +3506,18 @@
   "tapWord": "ትርጉሙን ለማየት ማንኛውንም ቃል ይንኩ",
   "meaningsLater": "ትርጉሞቹ የንጉሥ ፋህድ ማዕከል መረጃ ሲደርስ ይታያሉ",
   "complex": "የንጉሥ ፋህድ የቅዱስ ቁርኣን ማተሚያ ማዕከል"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "አሁን",
+  "times": "የሰዓቱ አዝካር",
+  "tabMawaqif": "የአጋጣሚዎች አዝካር",
+  "tabDuas": "አዝካርና ዱዓዎች",
+  "groupDay": "ቀንዎ",
+  "groupSky": "ጉዞና ሰማይ",
+  "groupFasting": "ጾም",
+  "groupStates": "ሁኔታዎ",
+  "groupPeople": "ከሰዎች ጋር",
+  "fromEnc": "ከሐዲስ ኢንሳይክሎፒዲያ",
+  "moreInTopic": "በዚህ ርዕስ ላይ ሌሎች አዝካር"
  }
 }

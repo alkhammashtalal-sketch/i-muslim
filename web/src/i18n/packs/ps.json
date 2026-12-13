@@ -3506,5 +3506,18 @@
   "tapWord": "د مانا لیدو لپاره پر هره کلمه ټک وکړئ",
   "meaningsLater": "ماناوې به د ملک فهد مجمع د معلوماتو له رسېدو وروسته ښکاره شي",
   "complex": "د مصحف شریف د چاپ لپاره د ملک فهد مجمع"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "اوس",
+  "times": "د وخت اذکار",
+  "tabMawaqif": "د شېبو اذکار",
+  "tabDuas": "اذکار او دعاګانې",
+  "groupDay": "ستاسې ورځ",
+  "groupSky": "سفر او اسمان",
+  "groupFasting": "روژه",
+  "groupStates": "ستاسې حالات",
+  "groupPeople": "له خلکو سره",
+  "fromEnc": "د احادیثو له پوهنغونډ څخه",
+  "moreInTopic": "په دې موضوع کې نور اذکار"
  }
 }

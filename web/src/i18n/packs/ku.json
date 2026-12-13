@@ -3507,5 +3507,18 @@
   "tapWord": "بۆ بینینی مانا دەست لە هەر وشەیەک بدە",
   "meaningsLater": "ماناکان دوای گەیشتنی زانیارییەکانی کۆمەڵگەی پاشا فەهد دەردەکەون",
   "complex": "کۆمەڵگەی پاشا فەهد بۆ چاپکردنی قورئانی پیرۆز"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "ئێستا",
+  "times": "زیکرەکانی کات",
+  "tabMawaqif": "زیکرەکانی بارەکان",
+  "tabDuas": "زیکر و دوعاکان",
+  "groupDay": "ڕۆژەکەت",
+  "groupSky": "گەشت و ئاسمان",
+  "groupFasting": "ڕۆژوو",
+  "groupStates": "بارودۆخەکانت",
+  "groupPeople": "لەگەڵ خەڵک",
+  "fromEnc": "لە ئینسایکلۆپیدیای فەرموودەکانەوە",
+  "moreInTopic": "زیکری تر لەم بابەتەدا"
  }
 }

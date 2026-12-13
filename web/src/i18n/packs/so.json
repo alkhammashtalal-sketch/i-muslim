@@ -3552,5 +3552,18 @@
   "tapWord": "Taabo eray kasta si aad u aragto macnihiisa",
   "meaningsLater": "Macnayaashu waxay soo bixi doonaan marka xogta Xarunta Boqor Fahd timaado",
   "complex": "Xarunta Boqor Fahd ee Daabacaadda Kitaabka Qur'aanka Kariimka"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Hadda",
+  "times": "Adkaarta waqtiga",
+  "tabMawaqif": "Adkaarta xilliyada",
+  "tabDuas": "Adkaar iyo ducooyin",
+  "groupDay": "Maalintaada",
+  "groupSky": "Safarka iyo cirka",
+  "groupFasting": "Soonka",
+  "groupStates": "Xaaladahaaga",
+  "groupPeople": "Dadka dhexdooda",
+  "fromEnc": "Ka Qaamuuska Xadiisyada",
+  "moreInTopic": "Adkaar kale oo mawduucan ku saabsan"
  }
 }

@@ -26,13 +26,15 @@ type Props = {
   titleLang?: string
   /** Beside the back button, at the bar's other end (a count, a tag). */
   pill?: ReactNode
+  /** Above the title, in the title's row (a situation's medallion, B10): drawn big and shrinking with the header. */
+  icon?: ReactNode
   onBack: () => void
   backLabel: string
   light: Light
   rtl: boolean
 }
 
-export function PaintedHeader({ title, titleLang, pill, onBack, backLabel, light, rtl }: Props) {
+export function PaintedHeader({ title, titleLang, pill, icon, onBack, backLabel, light, rtl }: Props) {
   const ref = useRef<HTMLElement>(null)
   useLayoutEffect(() => {
     const el = ref.current
@@ -87,7 +89,8 @@ export function PaintedHeader({ title, titleLang, pill, onBack, backLabel, light
         </button>
         {pill}
       </div>
-      <div className="ph-row">
+      <div className={icon ? 'ph-row has-icon' : 'ph-row'}>
+        {icon && <span className="ph-medal">{icon}</span>}
         <img className="ph-ic ph-moon" src={moon} alt="" aria-hidden="true" data-testid="ph-moon" />
         <h1 className="ph-title" lang={titleLang} dir={titleLang === 'ar' ? 'rtl' : undefined}>
           {title}

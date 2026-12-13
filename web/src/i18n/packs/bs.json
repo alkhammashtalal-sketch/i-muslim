@@ -3555,5 +3555,18 @@
   "tapWord": "Dodirnite bilo koju riječ da vidite njeno značenje",
   "meaningsLater": "Značenja će se pojaviti kad stignu podaci Kompleksa kralja Fahda",
   "complex": "Kompleks kralja Fahda za štampanje Plemenitog Kur'ana"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Sada",
+  "times": "Zikrovi doba dana",
+  "tabMawaqif": "Zikrovi trenutaka",
+  "tabDuas": "Zikrovi i dove",
+  "groupDay": "Vaš dan",
+  "groupSky": "Putovanje i nebo",
+  "groupFasting": "Post",
+  "groupStates": "Vaša stanja",
+  "groupPeople": "S ljudima",
+  "fromEnc": "Iz Enciklopedije hadisa",
+  "moreInTopic": "Još zikrova o ovoj temi"
  }
 }

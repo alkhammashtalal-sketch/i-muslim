@@ -3505,5 +3505,18 @@
   "tapWord": "برای دیدن معنا روی هر واژه بزنید",
   "meaningsLater": "معناها پس از رسیدن داده‌های مجتمع ملک فهد نمایان می‌شوند",
   "complex": "مجتمع ملک فهد برای چاپ مصحف شریف"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "اکنون",
+  "times": "اذکار وقت",
+  "tabMawaqif": "اذکار موقعیت‌ها",
+  "tabDuas": "اذکار و دعاها",
+  "groupDay": "روز شما",
+  "groupSky": "سفر و آسمان",
+  "groupFasting": "روزه",
+  "groupStates": "حال شما",
+  "groupPeople": "با مردم",
+  "fromEnc": "از دانشنامهٔ احادیث",
+  "moreInTopic": "اذکار دیگر در این موضوع"
  }
 }

@@ -3560,5 +3560,18 @@
   "tapWord": "Gusa neno lolote kuona maana yake",
   "meaningsLater": "Maana zitaonekana data ya Kituo cha Mfalme Fahd itakapofika",
   "complex": "Kituo cha Mfalme Fahd cha Kuchapisha Msahafu Mtukufu"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "Sasa",
+  "times": "Adhkari za wakati",
+  "tabMawaqif": "Adhkari za hali",
+  "tabDuas": "Adhkari na dua",
+  "groupDay": "Siku yako",
+  "groupSky": "Safari na anga",
+  "groupFasting": "Saumu",
+  "groupStates": "Hali zako",
+  "groupPeople": "Pamoja na watu",
+  "fromEnc": "Kutoka Ensaiklopidia ya Hadithi",
+  "moreInTopic": "Adhkari zaidi kuhusu mada hii"
  }
 }

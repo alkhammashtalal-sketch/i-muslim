@@ -3495,5 +3495,18 @@
   "tapWord": "แตะคำใดก็ได้เพื่อดูความหมาย",
   "meaningsLater": "ความหมายจะปรากฏเมื่อข้อมูลจากศูนย์กษัตริย์ฟะฮัดมาถึง",
   "complex": "ศูนย์กษัตริย์ฟะฮัดเพื่อการพิมพ์อัลกุรอาน"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "ตอนนี้",
+  "times": "อัซการตามช่วงเวลา",
+  "tabMawaqif": "อัซการตามสถานการณ์",
+  "tabDuas": "อัซการและดุอาอ์",
+  "groupDay": "วันของคุณ",
+  "groupSky": "การเดินทางและท้องฟ้า",
+  "groupFasting": "การถือศีลอด",
+  "groupStates": "สภาวะของคุณ",
+  "groupPeople": "กับผู้คน",
+  "fromEnc": "จากสารานุกรมหะดีษ",
+  "moreInTopic": "อัซการอื่น ๆ ในหัวข้อนี้"
  }
 }

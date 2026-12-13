@@ -3477,5 +3477,18 @@
   "tapWord": "点按任何一个词查看其含义",
   "meaningsLater": "法赫德国王古兰经印制局的数据到达后，词义才会显示",
   "complex": "法赫德国王《古兰经》印制局"
+ },
+ "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
+  "now": "现在",
+  "times": "时段记念词",
+  "tabMawaqif": "场合记念词",
+  "tabDuas": "记念词与祈祷",
+  "groupDay": "你的一天",
+  "groupSky": "旅行与天空",
+  "groupFasting": "斋戒",
+  "groupStates": "你的状况",
+  "groupPeople": "与人相处",
+  "fromEnc": "摘自圣训百科",
+  "moreInTopic": "本主题的更多记念词"
  }
 }
