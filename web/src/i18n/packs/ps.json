@@ -3472,6 +3472,14 @@
   "haptics": "د اذکارو لړزه",
   "hapticsHint": "په هر شمېرلو، د شمېر په بشپړېدو او د اذکارو په پای کې سپکه لړزه."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "د تمرکز حالت",
+  "endFocus": "تمرکز پای ته ورسوئ",
+  "focusHint": "د سکرین هر ځای ټک کړئ",
+  "start": "پیل",
+  "limit": "حد",
+  "limitIs": "حد: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "د ورځې خبره",
   "byTopic": "د موضوع له مخې",

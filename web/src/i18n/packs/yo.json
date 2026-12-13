@@ -3553,6 +3553,14 @@
   "haptics": "Gbígbọn àwọn iranti",
   "hapticsHint": "Gbígbọn díẹ̀ ní gbogbo kíkà, nígbà tí iye bá pé, àti ní òpin àwọn iranti."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Ipo ifọkansi",
+  "endFocus": "Pari ifọkansi",
+  "focusHint": "Fọwọ kan ibikibi lori iboju",
+  "start": "Bẹrẹ",
+  "limit": "Ààlà",
+  "limitIs": "Ààlà: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Ọ̀rọ̀ ti òní",
   "byTopic": "Gẹ́gẹ́ bí àkòrí",

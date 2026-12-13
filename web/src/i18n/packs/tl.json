@@ -3572,6 +3572,14 @@
   "haptics": "Pag-vibrate sa adhkār",
   "hapticsHint": "Mahinang pag-vibrate sa bawat bilang, kapag nabuo ang bilang, at sa pagtatapos ng adhkār."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Mode ng pagtutok",
+  "endFocus": "Tapusin ang pagtutok",
+  "focusHint": "I-tap kahit saan sa screen",
+  "start": "Simulan",
+  "limit": "Hangganan",
+  "limitIs": "Hangganan: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Ang pahayag ngayong araw",
   "byTopic": "Ayon sa paksa",

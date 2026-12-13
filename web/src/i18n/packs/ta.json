@@ -3480,6 +3480,14 @@
   "haptics": "அத்கார் அதிர்வு",
   "hapticsHint": "ஒவ்வொரு எண்ணிக்கையிலும், எண்ணிக்கை நிறைவடையும்போதும், அத்காரின் முடிவிலும் லேசான அதிர்வு."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "கவன முறை",
+  "endFocus": "கவன முறையை முடி",
+  "focusHint": "திரையில் எங்கு வேண்டுமானாலும் தொடவும்",
+  "start": "தொடங்கு",
+  "limit": "வரம்பு",
+  "limitIs": "வரம்பு: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "இன்றைய கூற்று",
   "byTopic": "தலைப்பு வாரியாக",

@@ -3443,6 +3443,14 @@
   "haptics": "记念词振动",
   "hapticsHint": "每次计数、次数满时以及记念词结束时轻微振动。"
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "专注模式",
+  "endFocus": "结束专注",
+  "focusHint": "轻点屏幕任意位置",
+  "start": "开始",
+  "limit": "上限",
+  "limitIs": "上限：{n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "今日格言",
   "byTopic": "按主题",

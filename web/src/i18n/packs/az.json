@@ -3496,6 +3496,14 @@
   "haptics": "Zikrlərin titrəməsi",
   "hapticsHint": "Hər sayda, say tamamlananda və zikrlərin sonunda yüngül titrəmə."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Diqqət rejimi",
+  "endFocus": "Diqqəti bitir",
+  "focusHint": "Ekranın istənilən yerinə toxunun",
+  "start": "Başla",
+  "limit": "Hədd",
+  "limitIs": "Hədd: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Günün sözü",
   "byTopic": "Mövzuya görə",

@@ -3507,6 +3507,14 @@
   "haptics": "Вибрация азкаров",
   "hapticsHint": "Лёгкая вибрация при каждом счёте, когда число набрано, и в конце азкаров."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Режим сосредоточения",
+  "endFocus": "Завершить сосредоточение",
+  "focusHint": "Коснитесь любого места на экране",
+  "start": "Начать",
+  "limit": "Предел",
+  "limitIs": "Предел: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Изречение дня",
   "byTopic": "По теме",

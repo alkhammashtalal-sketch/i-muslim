@@ -3644,6 +3644,14 @@
   "haptics": "Vibração dos adhkar",
   "hapticsHint": "Uma vibração leve a cada contagem, ao completar o número e no fim dos adhkar."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Modo de concentração",
+  "endFocus": "Terminar a concentração",
+  "focusHint": "Toque em qualquer lugar da tela",
+  "start": "Começar",
+  "limit": "Limite",
+  "limitIs": "Limite: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "O dito do dia",
   "byTopic": "Por tema",

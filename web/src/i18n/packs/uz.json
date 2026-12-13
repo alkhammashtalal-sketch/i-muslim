@@ -3478,6 +3478,14 @@
   "haptics": "Зикрлар тебраниши",
   "hapticsHint": "Ҳар бир санашда, сон тўлганда ва зикрлар охирида енгил тебраниш."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Diqqat rejimi",
+  "endFocus": "Diqqatni yakunlash",
+  "focusHint": "Ekranning istalgan joyiga bosing",
+  "start": "Boshlash",
+  "limit": "Chegara",
+  "limitIs": "Chegara: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Кун сўзи",
   "byTopic": "Мавзу бўйича",

@@ -3518,6 +3518,14 @@
   "haptics": "Gariirka adkaarta",
   "hapticsHint": "Gariir fudud tiris kasta, marka tirada la dhammaystiro, iyo dhammaadka adkaarta."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Habka diiradda",
+  "endFocus": "Dhammee diiradda",
+  "focusHint": "Taabo meel kasta oo shaashadda ah",
+  "start": "Bilow",
+  "limit": "Xad",
+  "limitIs": "Xad: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Hadalka maanta",
   "byTopic": "Mawduuc ahaan",

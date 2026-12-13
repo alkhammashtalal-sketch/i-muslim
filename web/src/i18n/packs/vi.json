@@ -3577,6 +3577,14 @@
   "haptics": "Rung khi đọc azkar",
   "hapticsHint": "Rung nhẹ mỗi lần đếm, khi đủ số và khi kết thúc azkar."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Chế độ tập trung",
+  "endFocus": "Kết thúc tập trung",
+  "focusHint": "Chạm vào bất kỳ đâu trên màn hình",
+  "start": "Bắt đầu",
+  "limit": "Giới hạn",
+  "limitIs": "Giới hạn: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Lời dạy hôm nay",
   "byTopic": "Theo chủ đề",

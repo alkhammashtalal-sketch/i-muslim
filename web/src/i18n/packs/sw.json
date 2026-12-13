@@ -3526,6 +3526,14 @@
   "haptics": "Mtetemo wa adhkari",
   "hapticsHint": "Mtetemo mwepesi kwa kila hesabu, idadi ikitimia, na mwishoni mwa adhkari."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Hali ya umakini",
+  "endFocus": "Maliza umakini",
+  "focusHint": "Gusa popote kwenye skrini",
+  "start": "Anza",
+  "limit": "Kikomo",
+  "limitIs": "Kikomo: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Kauli ya leo",
   "byTopic": "Kwa mada",

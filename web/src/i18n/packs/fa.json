@@ -3471,6 +3471,14 @@
   "haptics": "لرزش اذکار",
   "hapticsHint": "لرزشی سبک با هر شمارش، هنگام کامل شدن تعداد و در پایان اذکار."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "حالت تمرکز",
+  "endFocus": "پایان تمرکز",
+  "focusHint": "هر جای صفحه را لمس کنید",
+  "start": "شروع",
+  "limit": "حد",
+  "limitIs": "حد: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "سخن روز",
   "byTopic": "بر پایهٔ موضوع",

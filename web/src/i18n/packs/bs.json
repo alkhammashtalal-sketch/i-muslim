@@ -3521,6 +3521,14 @@
   "haptics": "Vibracija zikrova",
   "hapticsHint": "Lagana vibracija pri svakom brojanju, kada se broj dostigne i na kraju zikrova."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Način fokusa",
+  "endFocus": "Završi fokus",
+  "focusHint": "Dodirnite bilo gdje na ekranu",
+  "start": "Počni",
+  "limit": "Granica",
+  "limitIs": "Granica: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Izreka dana",
   "byTopic": "Po temi",

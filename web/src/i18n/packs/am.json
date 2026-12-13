@@ -3472,6 +3472,14 @@
   "haptics": "የአዝካር ንዝረት",
   "hapticsHint": "በእያንዳንዱ ቆጠራ፣ ቁጥሩ ሲሞላ እና በአዝካሩ መጨረሻ ቀላል ንዝረት።"
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "የትኩረት ሁኔታ",
+  "endFocus": "ትኩረትን ጨርስ",
+  "focusHint": "በማያ ገጹ ላይ የትም ቦታ ይንኩ",
+  "start": "ጀምር",
+  "limit": "ገደብ",
+  "limitIs": "ገደብ፦ {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "የዕለቱ ንግግር",
   "byTopic": "በርዕስ",

@@ -3461,6 +3461,14 @@
   "haptics": "การสั่นของอัซการ",
   "hapticsHint": "สั่นเบา ๆ ทุกครั้งที่นับ เมื่อนับครบ และเมื่อจบอัซการ"
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "โหมดสมาธิ",
+  "endFocus": "จบโหมดสมาธิ",
+  "focusHint": "แตะที่ใดก็ได้บนหน้าจอ",
+  "start": "เริ่ม",
+  "limit": "ขีดจำกัด",
+  "limitIs": "ขีดจำกัด: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "ถ้อยคำประจำวัน",
   "byTopic": "ตามหัวข้อ",
