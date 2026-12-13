@@ -44,6 +44,7 @@ import { ASK_PATH } from './quick-actions'
 import { focusAskSoon } from '../v2/home/focus-ask'
 import { cardOfPath, requestOpenCard } from '../v2/home/yourday/open-card'
 import { loadPushPrefs } from '../v2/daily/push'
+import { forgetGlobalOffset } from '../v2/daily/store'
 import { markSoundSheetAsked, soundSheetAsked } from './alert-sounds'
 import { SHEET_EVENT, shouldAsk } from './adhan-sheet'
 import { bootInstantTranslation } from '../v2/pending/instant-boot'
@@ -164,6 +165,9 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
     const again = () => {
       if (Date.now() - last < 2000) return
       last = Date.now()
+      // The server's Hijri offset read again for this plan (store.ts; fake-clock run F2: an announcement made while the
+      // app was away reaches the suhoor's days, the widgets and the reminders now).
+      forgetGlobalOffset()
       // Then «منبّه الفجر» with «الأذان مرة» takes a new edition of the short adhan, once (fajr-alarm.ts).
       void rescheduleAlerts(now.current.lang).then(() => refreshAlarmSoundNow(now.current.lang))
       if (platform() === 'ios') void mergePrayed()

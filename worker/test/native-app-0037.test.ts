@@ -174,7 +174,7 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     expect(hijriHref()).toBe('/config/hijri.json')
     expect(reviewedHref('en', '2', '255')).toBe('/explain/en/2_255.json')
     expect(read('web/src/v2/daily/store.ts')).toContain("export const hijriHref = () => (API_BASE ? api('/api/config/hijri') : '/config/hijri.json')")
-    expect(read('web/src/v2/daily/store.ts')).toContain('fetch(hijriHref())')
+    expect(read('web/src/v2/daily/store.ts')).toContain('fetch(hijriHref(), { signal: afterMs(GLOBAL_OFFSET_TIMEOUT_MS) })')
     expect(read('web/src/quran/reviewed.ts')).toContain('API_BASE ? api(`/api/reviewed/${lang}/${sura}/${aya}`) : `/explain/${lang}/${sura}_${aya}.json`')
     expect(read('web/src/quran/reviewed.ts')).toContain('fetch(reviewedHref(lang, m[1], m[2]))')
     // The app's offline layer reads its own copy of the file (dist/<rel>), JSON only.

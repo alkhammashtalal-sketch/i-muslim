@@ -1,0 +1,73 @@
+import com.alkhammashtalal.imuslim.suhoor.SuhoorRules;
+import java.io.BufferedReader;
+import java.io.FileDescriptor;
+import java.io.FileOutputStream;
+import java.io.InputStreamReader;
+import java.io.PrintStream;
+import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
+import java.util.List;
+
+// Android's suhoor rules (web/android/…/suhoor/SuhoorRules.java, the app's own) for the 72-hour integrated run
+// (worker/test/fakeclock-72h-140.test.ts): one long-lived process, one request a line in, one JSON line out. The
+// AlarmManager side (SuhoorStore.arm, rearm, snooze; SuhoorReceiver) is modelled in the test around these answers.
+//   W <on 0|1> <now> <max> <global|N> <slot>…   → the wanted days      (slot: day,at,fajr,g1;g2 or day,at,fajr,-)
+//   R <on 0|1> <now> <slot>…                    → refreshAt
+//   S <now> <fajr>                              → snoozeAt
+//   U <start> <fajr>                            → ringUntil
+//   C <day> <snooze 0|1>                        → code
+public class FakeClockSuhoorServer {
+    static List<SuhoorRules.Slot> slots(String[] p, int from) {
+        List<SuhoorRules.Slot> out = new ArrayList<>();
+        for (int i = from; i < p.length; i++) {
+            String[] f = p[i].split(",");
+            if (f.length < 4) continue;
+            int[] g = null;
+            if (!f[3].equals("-")) {
+                String[] gs = f[3].split(";");
+                g = new int[gs.length];
+                for (int k = 0; k < gs.length; k++) g[k] = Integer.parseInt(gs[k]);
+            }
+            out.add(new SuhoorRules.Slot(f[0], Long.parseLong(f[1]), Long.parseLong(f[2]), "", g));
+        }
+        return out;
+    }
+
+    public static void main(String[] a) throws Exception {
+        BufferedReader in = new BufferedReader(new InputStreamReader(System.in, StandardCharsets.UTF_8));
+        PrintStream out = new PrintStream(new FileOutputStream(FileDescriptor.out), true, "UTF-8");
+        String line;
+        while ((line = in.readLine()) != null) {
+            String[] p = line.trim().split(" ");
+            switch (p[0]) {
+                case "W": {
+                    int g = p[4].equals("N") ? SuhoorRules.NO_GLOBAL : Integer.parseInt(p[4]);
+                    List<SuhoorRules.Slot> w = SuhoorRules.wanted(p[1].equals("1"), slots(p, 5), Long.parseLong(p[2]), Integer.parseInt(p[3]), g);
+                    StringBuilder o = new StringBuilder("[");
+                    for (int i = 0; i < w.size(); i++) {
+                        SuhoorRules.Slot s = w.get(i);
+                        if (i > 0) o.append(',');
+                        o.append("{\"day\":\"").append(s.day).append("\",\"at\":").append(s.at).append(",\"fajr\":").append(s.fajr)
+                            .append(",\"code\":").append(SuhoorRules.code(s.day, false)).append('}');
+                    }
+                    out.println(o.append(']'));
+                    break;
+                }
+                case "R":
+                    out.println(SuhoorRules.refreshAt(p[1].equals("1"), slots(p, 3), Long.parseLong(p[2])));
+                    break;
+                case "S":
+                    out.println(SuhoorRules.snoozeAt(Long.parseLong(p[1]), Long.parseLong(p[2])));
+                    break;
+                case "U":
+                    out.println(SuhoorRules.ringUntil(Long.parseLong(p[1]), Long.parseLong(p[2])));
+                    break;
+                case "C":
+                    out.println(SuhoorRules.code(p[1], p[2].equals("1")));
+                    break;
+                default:
+                    out.println("null");
+            }
+        }
+    }
+}

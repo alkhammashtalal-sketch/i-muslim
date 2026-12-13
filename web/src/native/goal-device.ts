@@ -27,6 +27,7 @@ import { ALARM_TEXT } from './alarm-strings'
 import { ADHAN_TEXT } from './adhan-strings'
 import { platform } from './platform'
 import type { GoalSide } from './notify'
+import { clearOfSuhoorAlarms, suhoorAlarmTimes } from './android/goal-suhoor'
 import type { Lang } from '../../../shared/api'
 
 /** The days the plan reaches: the iPhone adds them into the free room in its background refresh (GOAL_DAYS of them are
@@ -121,7 +122,8 @@ export async function goalSide(lang: string, now = new Date()): Promise<GoalSide
   try {
     await configure(lang)
     if (os === 'android') {
-      await GoalReminders.store({ items: all.slice(0, ANDROID_GOAL_ALARMS).map(item) })
+      // no goal «منبّه» within two minutes of a suhoor alarm, as on the iPhone (android/goal-suhoor.ts; fake-clock F3)
+      await GoalReminders.store({ items: clearOfSuhoorAlarms(all.slice(0, ANDROID_GOAL_ALARMS).map(item), suhoorAlarmTimes(now)) })
       return undefined
     }
     await GoalReminders.store({ items: all.map(item) })
