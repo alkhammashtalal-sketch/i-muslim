@@ -3,7 +3,19 @@
 // one before it (welcome-B5, the ayah ring painted round the shamsa, add257) kept whole and chosen at build time by
 // VITE_WELCOME_DESIGN=b5. Nothing of B5 is removed: its painting, its places and its reference under the ring.
 // B8 (relay/w1/topics/welcome-flower-arch.md; Talal 13 December 16:34–17:03): «القوس من الورد», the arch of flowers, chosen
-// by VITE_WELCOME_DESIGN=flower until it is reviewed; then DEFAULT_DESIGN below is the one line that makes it the default.
+// by VITE_WELCOME_DESIGN=flower until it is reviewed. The flip is more than DEFAULT_DESIGN below («خطوات القلب»,
+// each one with its approval):
+//   1. DEFAULT_DESIGN = 'flower' (vite.config.ts welcomeArt then keeps the flower arch's five files in every build).
+//   2. The two launch images drawn again from that build over https, the CSP enforced: web/scripts/launch-image.mjs
+//      <https> --top chain (@3x, every iPhone with an island or a notch at 3×) and --top rosette (@2x: the SE, the iPad,
+//      the XR and the 11).
+//   3. python3 design/welcome-flower/flip-launch.py web <@3x.png> <@2x.png> web/public/art/welcome-flower-edge.webp:
+//      LaunchWelcomeFull @2x/@3x and the edge strip's LaunchWelcomeEdge view behind it in LaunchScreen.storyboard.
+//   4. web/e2e/first-screen-lock.json: launch.sha256 to the two shipped images, and the welcome references
+//      (welcome-16promax, welcome-se) drawn from the flower build, under the approver's line (CLAUDE.md §8).
+//   5. The apps' folder budget (worker/test/budget-0072-add160.test.ts): with flower the default the iPhone app's folder
+//      is 167.4 MB against its 160 MB limit (Android 152.2 against 143) while premium and B5 still ship; welcomeArt must
+//      leave welcome-premium.webp and welcome-B5.webp out of the flower build (about 7.5 MB) before the flip.
 export type WelcomeDesign = 'premium' | 'b5' | 'flower'
 
 /** The design drawn when VITE_WELCOME_DESIGN names none: the one-line switch (B8 becomes the default only after review). */
