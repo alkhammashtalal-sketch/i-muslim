@@ -639,13 +639,18 @@ describe('building and running the iOS app with no keychain and no window (reply
     // A new name: iOS keeps a launch image by its name, and drew the old wordless painting under the old one (0061).
     expect(fs.existsSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcome.imageset'))).toBe(false)
     // The image is the page itself drawn by WebKit (web/scripts/launch-image.mjs, which checks every pixel outside «مسلم»
-    // and the marks is the painting's own), 1320 × 2857 at 3×.
+    // and the marks is the painting's own), 1320 × 2857 at 3×; since B7 (the cloud mended, first-screen-lock.json
+    // «welcome-cloud-140») drawn with the app's CSP in force, the ayah where AyahCloud put it.
     const png = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png'))
-    expect(createHash('sha256').update(png).digest('hex')).toBe('4499787670f6096477de79e799c795789a82f079a1b07a0ca5dd430a7cd92c9a')
+    expect(createHash('sha256').update(png).digest('hex')).toBe('833d72828fce1838ba079f2211528d456c8bc49618cf1791394f94135b190db5')
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1320, 2857])
     const set = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/Contents.json')) as { images: { filename: string; scale: string }[] }
     expect(set.images).toEqual([{ filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
     expect(read('scripts/launch-image.mjs')).toContain("'.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }'")
+    // under the app's own CSP (B7): never bypassed, the hiding stylesheet of the page's own origin, the ayah checked in place
+    expect(read('scripts/launch-image.mjs')).not.toMatch(/bypassCSP/)
+    expect(read('scripts/launch-image.mjs')).toContain("await page.addStyleTag({ url: `${BASE}/__launch-image-hide.css` })")
+    expect(read('scripts/launch-image.mjs')).toContain("if (!/style-src 'self'/.test(csp ?? '')) throw new Error('launch-image: draw it from build:native, its CSP in force')")
     // the page's own painting (welcome-premium by default, B5 kept: src/v2/welcome/design.ts), the cloud left out of the check
     expect(read('scripts/launch-image.mjs')).toContain("load(document.querySelector('.wl-paint').getAttribute('src'))")
     expect(read('scripts/launch-image.mjs')).toContain("'.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah'")
