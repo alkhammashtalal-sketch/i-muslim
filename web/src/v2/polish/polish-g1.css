@@ -1,0 +1,277 @@
+/* The visual polish, batch 1 (relay/w1/topics/design-audit-1.md G1; Talal 12 Dec 18:43). Read only in a build with
+ * VITE_POLISH_G1=on (start.ts), and every rule under html[data-polish='g1'], so the current look stays whole and is the
+ * default (Talal's rule «التصميم الحالي لا يُحذف»). No new font, no library, no colour outside tokens.css and the app bar's
+ * glass (v2-shell.css); the lapis on the paper and on its tints 9.8:1 or more (tokens.css), so AA as before.
+ * Defects 8 and 9 (the home's sun path labels and its mountains) are not here: the home is locked, and they are shots
+ * for Talal's vote only (relay/w1/0072-review-queue/design-audit/g1/). Defect 4 is in place.tsx (data, not look). */
+
+/* ── 1. The bar never covers text. The room under each page is the bar, the 22 px it floats over the edge, and 24 px
+ *       (was 22), so at the end of the scroll the last line stands wholly over the bar. And a fade of the page's own ground
+ *       under the bar and 44 px over it: what scrolls toward the bar melts before it, and nothing is read through the
+ *       glass. The fade goes with the bar when the bar hides (bar-hide.ts), in the bar's own 200 ms (start.ts). ── */
+html[data-polish='g1'] .has-v2-nav .scroll,
+html[data-polish='g1'] .has-v2-nav main.page {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 22px + 24px);
+}
+html[data-polish='g1'] .polish-fade {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 19;
+  height: calc(var(--pg1-bar, 60px) + 22px + 44px + env(safe-area-inset-bottom));
+  pointer-events: none;
+  background: linear-gradient(to bottom, rgba(246, 244, 239, 0), var(--bg) 44px);
+  transition: opacity 200ms ease-out;
+}
+/* On the home's paper (mihrab.css .mh-page.is-paper; start.ts marks it .on-paper): the same paper, its two gold rails 6 px in, faded in by a mask. */
+html[data-polish='g1'] .polish-fade.on-paper {
+  background:
+    linear-gradient(to left, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px),
+    linear-gradient(to right, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px),
+    #f1e6cc url('/art/paper.png') 0 0 / 320px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 44px);
+  mask-image: linear-gradient(to bottom, transparent, #000 44px);
+}
+html[data-polish='g1'] .polish-fade.is-hidden {
+  opacity: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  html[data-polish='g1'] .polish-fade {
+    transition: opacity 150ms linear;
+  }
+}
+
+/* ── 2. No line under the controls the audit names: the app's text buttons (.text-link: «استمع», «جرّب الأذان الآن»
+ *       among them) and the dhikr's source line, now lapis text buttons with an icon. Every other underline (a source's
+ *       reference, the About pages, a card's citation, the locked home) stays as it is (G1 review). ── */
+html[data-polish='g1'] :is(.text-link, .dhikr-virtue .src a, .adhkar-times .src a, .dhikr-hisn .src a, .dhikr-wording a) {
+  text-decoration-line: none;
+}
+html[data-polish='g1'] .text-link {
+  color: var(--azure);
+  font-weight: 500;
+}
+/* The icon in the button's middle, never in its words' flow: placed on the frame (absolute, its own centre), so the ink
+ * measure that moves the words (ink-nudge.ts, ink-centre.ts) never moves it off the middle. */
+html[data-polish='g1'] :is(.dhikr-virtue .src a, .adhkar-times .src a, .dhikr-hisn .src a, .dhikr-wording a) {
+  position: relative;
+  padding-inline-end: 19px;
+  color: var(--azure);
+  font-weight: 500;
+}
+html[data-polish='g1'] :is(.dhikr-virtue .src a, .adhkar-times .src a, .dhikr-hisn .src a, .dhikr-wording a)::after {
+  content: '';
+  position: absolute;
+  inset-inline-end: 0;
+  top: 50%;
+  width: 14px;
+  height: 14px;
+  margin-top: -7px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.5 5l-7 7 7 7'/%3E%3C/svg%3E") center / 14px 14px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.5 5l-7 7 7 7'/%3E%3C/svg%3E") center / 14px 14px no-repeat;
+}
+html[data-polish='g1'][dir='ltr'] :is(.dhikr-virtue .src a, .adhkar-times .src a, .dhikr-hisn .src a, .dhikr-wording a)::after {
+  transform: scaleX(-1);
+}
+/* «استمع» (SoundRows.tsx, AdhanSettings.tsx): a speaker before the word, a stop square while it plays. */
+html[data-polish='g1'] .sound-listen {
+  position: relative;
+  padding-inline-start: 26px;
+}
+html[data-polish='g1'] .sound-listen::before,
+html[data-polish='g1'] .adhan-hear > .text-link:first-child::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 4px;
+  top: 50%;
+  width: 17px;
+  height: 17px;
+  margin-top: -8.5px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3.5 9.5h3.6L12 5.6v12.8l-4.9-3.9H3.5z' fill='%23000'/%3E%3Cpath d='M15.6 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E") center / 17px 17px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3.5 9.5h3.6L12 5.6v12.8l-4.9-3.9H3.5z' fill='%23000'/%3E%3Cpath d='M15.6 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round'/%3E%3C/svg%3E") center / 17px 17px no-repeat;
+}
+html[data-polish='g1'] .sound-listen[aria-pressed='true']::before {
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='6.5' y='6.5' width='11' height='11' rx='2.4' fill='%23000'/%3E%3C/svg%3E") center / 17px 17px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect x='6.5' y='6.5' width='11' height='11' rx='2.4' fill='%23000'/%3E%3C/svg%3E") center / 17px 17px no-repeat;
+}
+/* «جرّب الأذان الآن» (AdhanSettings.tsx .adhan-hear): a bell before the words. */
+html[data-polish='g1'] .adhan-hear > .text-link:first-child {
+  position: relative;
+  padding-inline-start: 26px;
+}
+html[data-polish='g1'] .adhan-hear > .text-link:first-child::before {
+  inset-inline-start: 2px;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.6a5.2 5.2 0 0 0-5.2 5.2v3.4L5.2 15.4h13.6L17.2 12.2V8.8A5.2 5.2 0 0 0 12 3.6zM9.9 18.3a2.1 2.1 0 0 0 4.2 0'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='1.9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3.6a5.2 5.2 0 0 0-5.2 5.2v3.4L5.2 15.4h13.6L17.2 12.2V8.8A5.2 5.2 0 0 0 12 3.6zM9.9 18.3a2.1 2.1 0 0 0 4.2 0'/%3E%3C/svg%3E");
+}
+
+/* ── 3. The days of a goal's reminder (GoalReminderSheet.tsx .gr-days): seven equal tiles in one row, at 320 too; the
+ *       chosen in lapis, the others with a gold thread. One size for the seven words, fitted to the row (start.ts
+ *       fitDays), never cut; a rounded tile, not a circle, so no corner comes near a letter. ── */
+html[data-polish='g1'] .gr-days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+}
+html[data-polish='g1'] .gr-days.pg1-two-rows {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+html[data-polish='g1'] .gr-days .dt-chip {
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 1px;
+  justify-content: center;
+  text-align: center;
+  white-space: nowrap;
+  border-radius: 12px;
+  font-size: var(--pg1-day-fs, 0.90625rem);
+  font-weight: 500;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--gold);
+}
+html[data-polish='g1'] .gr-days .dt-chip[aria-pressed='true'] {
+  background: var(--primary);
+  color: var(--on-primary);
+  border: 1px solid var(--primary);
+  font-weight: 600;
+}
+
+/* ── 5. Green is the hadith's grade alone (.grade-badge, .dt-grade, .tool-badge, .ss-grade: unchanged). Progress and
+ *       «done» in lapis; the trust badges and the right answer too. ── */
+html[data-polish='g1'] .dt-bar span,
+html[data-polish='g1'] .wd-seal.is-done {
+  background: var(--primary);
+}
+html[data-polish='g1'] .dl-done,
+html[data-polish='g1'] .hd-copied,
+html[data-polish='g1'] .v2-act[aria-pressed='true'],
+html[data-polish='g1'] .adhan-settings .adhan-check-mark.is-ok,
+html[data-polish='g1'] .hd-opt.is-right .hd-opt-mark,
+html[data-polish='g1'] .hd-opt.is-right .hd-opt-note {
+  color: var(--primary);
+}
+html[data-polish='g1'] .ss-done.is-done {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: linear-gradient(rgba(30, 58, 107, 0.08), rgba(30, 58, 107, 0.08)) var(--card);
+}
+html[data-polish='g1'] .badge-verified {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+html[data-polish='g1'] .badge-reviewed,
+html[data-polish='g1'] .hd-opt.is-right {
+  color: var(--primary);
+  border-color: var(--primary);
+  background: rgba(30, 58, 107, 0.08);
+}
+html[data-polish='g1'] .hd-opt.is-right {
+  color: inherit;
+}
+html[data-polish='g1'] .v2-pill,
+html[data-polish='g1'] .hd-num {
+  background: rgba(30, 58, 107, 0.08);
+  color: var(--primary);
+}
+html[data-polish='g1'] .v2-pill.is-plain {
+  background: var(--track);
+  color: var(--muted);
+}
+html[data-polish='g1'] .dt-tool-ic.is-green {
+  background: var(--tint-blue);
+}
+html[data-polish='g1'] .dt-mosque-ic {
+  background: var(--tint-blue);
+  color: var(--primary);
+}
+
+/* ── 6. One header row on the daily tools (head.tsx): back and title at the start, the language and the settings at
+ *       the end; 44 px buttons and 4 px over and under, 52 px over the status bar. The app bar's glass and gold line
+ *       (v2-shell.css), drawn from the screen's top edge through the status bar's safe area, as the bar it replaces. ── */
+html[data-polish='g1'] .column > .polish-head {
+  flex-shrink: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  box-sizing: border-box;
+  margin-top: calc(-1 * env(safe-area-inset-top));
+  padding: calc(4px + env(safe-area-inset-top)) 12px 4px 12px;
+  min-height: calc(52px + env(safe-area-inset-top));
+  background: var(--bar-tint);
+  -webkit-backdrop-filter: var(--bar-blur);
+  backdrop-filter: var(--bar-blur);
+  /* the gold line inside the 52 px, not under them */
+  box-shadow: inset 0 -1px 0 var(--bar-line);
+}
+html[data-polish='g1'] .polish-head .ph-start {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+  flex: 1 1 auto;
+}
+html[data-polish='g1'] .polish-head .ph-back {
+  background: none;
+  border: 0;
+  color: var(--bar-ink);
+  margin-inline-start: -8px;
+}
+html[data-polish='g1'] .polish-head .ph-title {
+  margin: 0;
+  min-width: 0;
+  font-family: var(--font-ui);
+  font-size: 1.3125rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--bar-ink);
+  /* one line always (the row stays 52 px): the language button gives its name's room first (start.ts .ph-tight), and
+     only a title longer than the whole row ends in an ellipsis */
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+/* The page's title in the hand of the headings (معيار الفخامة 3): Amiri 700 in Arabic, the app's own (amiri-text.css). */
+html[data-polish='g1'][lang='ar'] .polish-head .ph-title {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+html[data-polish='g1'] .polish-head .ph-end {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+html[data-polish='g1'] .polish-head .v2-lang-pill,
+html[data-polish='g1'] .polish-head .ph-end .v2-icon-btn {
+  background: var(--bar-btn);
+  border-color: var(--bar-btn-edge);
+  color: var(--bar-ink);
+}
+html[data-polish='g1'] .polish-head.ph-tight .ph-lang-label {
+  display: none;
+}
+html[data-polish='g1'] .polish-head.ph-tight .v2-lang-pill {
+  width: 44px;
+  padding-inline: 0;
+  justify-content: center;
+}
+html[data-polish='g1'] .polish-sub {
+  margin: 6px 16px 0;
+}
+
+/* ── 7. The band at the head of a sheet (Ornaments.tsx Tashjir) clear of the sheet's rounded corners: it begins after
+ *       the curve (28 px, 24 on a wide screen) and 4 px more, its two ends melting in 18 px, so no corner cuts it. ── */
+html[data-polish='g1'] dialog.sheet > .tashjir {
+  width: calc(100% - 64px);
+  margin: 2px auto 0;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+}

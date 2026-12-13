@@ -45,6 +45,9 @@ type SpanKind = GoalReminder['span']['kind']
 const firstDay = (lang: string) => (['ar', 'fa', 'ps', 'ku'].includes(lang) ? 6 : lang === 'en' || lang === 'he' ? 0 : 1)
 /** A weekday's short name in the language (0 Sunday; 2026-01-04 was a Sunday). */
 export const weekdayName = (d: number, lang: Lang) => gregorianText(new Date(Date.UTC(2026, 0, 4 + d, 12)), lang, { weekday: 'short' }, 'UTC')
+/** A day's chip in the polish (design-audit-1 G1 #3, VITE_POLISH_G1=on only): in Arabic the short name without its article,
+ *  as WebKit writes it («أحد» … «جمعة» … «سبت»; Chrome «الأحد» … «السبت»), so the seven fit one row down to 320 px. */
+const dayChip = (d: number, lang: Lang) => (lang === 'ar' ? weekdayName(d, lang).replace(/^ال(?=\S\S)/, '') : weekdayName(d, lang))
 const timeText = (hhmm: string, lang: Lang) => {
   const [h, m] = hhmm.split(':').map(Number)
   return timeOf(new Date(Date.UTC(2026, 0, 4, h, m)), lang, 'UTC')
@@ -359,7 +362,7 @@ export function GoalReminderSheet({ goal, goals, open, onClose, onChange, today,
                     // never no day at all: the last one stays
                     onClick={() => put({ ...r, weekdays: r.weekdays.includes(d) ? (r.weekdays.length > 1 ? r.weekdays.filter((x) => x !== d) : r.weekdays) : [...r.weekdays, d].sort() })}
                   >
-                    {weekdayName(d, lang)}
+                    {import.meta.env.VITE_POLISH_G1 === 'on' ? dayChip(d, lang) : weekdayName(d, lang)}
                   </button>
                 ))}
               </div>

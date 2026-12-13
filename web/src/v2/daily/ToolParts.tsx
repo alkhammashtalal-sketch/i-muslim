@@ -4,7 +4,7 @@
 // languages; the source line). V2 rules 1, 4, 8.
 import { BookLink } from '../../library/BookLink'
 import { LIB } from '../../library/strings-library'
-import { useState, type ReactNode } from 'react'
+import { lazy, Suspense, useState, type ReactNode } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
@@ -24,8 +24,18 @@ export function useTools() {
   return { lang, t, s: TOOLS[lang], num: numFmt(lang) }
 }
 
+/** One header row with the language and the settings (design-audit-1 G1 #6), in a build with VITE_POLISH_G1=on only
+ *  (v2/polish/flag.ts); in any other build this is null and the header is as it was. */
+const PolishHead = import.meta.env.VITE_POLISH_G1 === 'on' ? lazy(() => import('../polish/head').then((m) => ({ default: m.PolishToolHead }))) : null
+
 export function ToolHead({ title, sub }: { title: string; sub?: string }) {
   const { t } = useI18n()
+  if (import.meta.env.VITE_POLISH_G1 === 'on' && PolishHead)
+    return (
+      <Suspense fallback={<div className="polish-head" aria-hidden="true" />}>
+        <PolishHead title={title} sub={sub} />
+      </Suspense>
+    )
   return (
     <div className="tool-head">
       <button type="button" className="v2-icon-btn" aria-label={t.back} onClick={() => (history.length > 1 ? history.back() : navigate('/'))}>

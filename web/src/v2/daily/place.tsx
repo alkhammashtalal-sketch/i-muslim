@@ -102,6 +102,26 @@ export async function nearestCity(p: { lat: number; lng: number }, lang?: Lang):
 /** A picked city's row in the list: the place keeps the row's own coordinates. */
 const rowOf = (rows: CityRow[], p: Place) => rows.find((r) => r[2] === p.lat && r[3] === p.lng && (!p.country || r[4] === p.country)) ?? null
 
+/** A city place whose coordinates are not quite its row's (saved by another build or a test with more decimals: «Taif» at
+ *  21.2703, 40.4158 for the list's «Ta’if» at 21.27, 40.416 kept its Latin name in the Arabic interface; design-audit-1
+ *  G1 #4): the nearest row of its country within `within` metres, else none. */
+export function nearRow(rows: CityRow[], p: Place, within = 2000): CityRow | null {
+  let best: CityRow | null = null
+  let bestD = within
+  for (const r of rows) {
+    if ((p.country && r[4] !== p.country) || Math.abs(r[2] - p.lat) > 0.05 || Math.abs(r[3] - p.lng) > 0.05) continue
+    const d = distanceM(p, { lat: r[2], lng: r[3] })
+    if (d <= bestD) {
+      best = r
+      bestD = d
+    }
+  }
+  return best
+}
+
+/** A saved name in Latin letters that the Arabic-script interface shows only once it is looked up (design-audit-1 G1 #4). */
+const latinIn = (lang: Lang, name: string | undefined) => (lang === 'ar' || lang === 'ur') && !!name && /[A-Za-z]/.test(name)
+
 /** The place's name in a language (1.3.2 item 2.3, decision 443): a picked city's name was written in the language it was
  *  picked in («Riyadh» picked in English stayed Latin in the Chinese interface); here it is the list's name in this
  *  language where GeoNames has one (cityName), else the name it was saved with. A located place: its nearest city. */
@@ -109,6 +129,12 @@ export async function placeNameIn(place: Place, lang: Lang): Promise<string | nu
   if (place.source === 'city') {
     if (place.nameLang === lang) return place.name ?? null
     await loadCityNames(lang).catch(() => undefined)
+    // a city a little off its row's coordinates finds the row (design-audit-1 G1 #4), with VITE_POLISH_G1=on only
+    if (import.meta.env.VITE_POLISH_G1 === 'on') {
+      const rows = await loadCities().catch(() => [] as CityRow[])
+      const near = rowOf(rows, place) ?? nearRow(rows, place)
+      return near ? cityName(near, lang) : (place.name ?? null)
+    }
     const row = rowOf(await loadCities().catch(() => [] as CityRow[]), place)
     return row ? cityName(row, lang) : (place.name ?? null)
   }
@@ -137,6 +163,7 @@ export function usePlaceName(place: Place | null): string | null {
   }, [place, lang])
   if (!place) return null
   if (found && found.of === place && found.lang === lang) return found.name
+  if (import.meta.env.VITE_POLISH_G1 === 'on' && place.source === 'city' && place.nameLang !== lang && latinIn(lang, place.name)) return null
   return place.source === 'city' ? (place.name ?? null) : null
 }
 
