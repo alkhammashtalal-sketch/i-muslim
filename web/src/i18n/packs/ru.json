@@ -3507,6 +3507,13 @@
   "haptics": "Вибрация азкаров",
   "hapticsHint": "Лёгкая вибрация при каждом счёте, когда число набрано, и в конце азкаров."
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "Доступна новая версия",
+  "version": "Версия {v}",
+  "update": "Обновить",
+  "later": "Позже",
+  "must": "В ней важное исправление, поэтому, чтобы пользоваться приложением дальше, нужно обновиться."
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Изречение дня",
   "byTopic": "По теме",

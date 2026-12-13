@@ -6,8 +6,11 @@ import WidgetKit
 // the day's path from Fajr to Isha (SunPath.swift, the hero's maths), the five prayers in a strip under it, the sky by
 // the time of day, the live countdown to the next prayer, the place and the Hijri date. Small, medium, large, and the
 // lock screen's rectangle and circle.
-// - Order B in every language: the path and the strip run Fajr on the left to Isha on the right. Everything else follows
-//   the reading direction of the app's language.
+// - Every part follows the reading direction of the app's language, never the phone's (Talal 13 Dec 21:40,
+//   widget-manuscript.md (و); it was order B, Fajr on the left in every language): in Arabic and the other languages
+//   written from the right, the path runs from Fajr on the right to Isha on the left and the strip starts with Fajr on the
+//   right. The direction is set at the root of every size and look (sunPathDirection), and the paths are mirrored by
+//   hand (SunDir.x), since a Path does not take the layout's direction.
 // - The data is the app's own file (WidgetData.swift): the times, the place and the Hijri date as the other prayer
 //   widgets read them. The qibla's bearing (the large one's corner) is worked out from the place the file holds.
 // - The sun moves in steps: an entry every ten minutes for three hours, every half hour to twelve, and at every prayer,
@@ -21,6 +24,12 @@ enum SunPathKind {
 }
 
 extension View {
+    /// The app's language's direction at the widget's root, every size, look and the lock screen's: the language the app
+    /// saved in the App Group (WidgetData.lang), or before any file the phone's own (MWFallback).
+    func sunPathDirection(_ data: WidgetData?) -> some View {
+        environment(\.layoutDirection, SunDir.rtl(data?.lang ?? MWFallback.lang) ? .rightToLeft : .leftToRight)
+    }
+
     @ViewBuilder func sunPathBackground(_ entry: MuslimEntry) -> some View {
         if #available(iOS 17.0, *) {
             self.containerBackground(for: .widget) { SunSky(data: entry.data, date: entry.date) }
@@ -81,7 +90,7 @@ struct SunPathEntryView: View {
     @Environment(\.widgetFamily) private var family
 
     var body: some View {
-        content.muslimURL("imuslim://today")
+        content.muslimURL("imuslim://today").sunPathDirection(entry.data)
     }
 
     @ViewBuilder private var content: some View {

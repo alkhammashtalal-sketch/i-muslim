@@ -3456,6 +3456,13 @@
   "haptics": "ズィクルの振動",
   "hapticsHint": "数えるたび、回数がそろったとき、ズィクルの終わりに軽く振動します。"
  },
+ "web/src/v2/update/update-strings.ts#UPDATE_TEXT": {
+  "title": "新しいバージョンがあります",
+  "version": "バージョン {v}",
+  "update": "今すぐアップデート",
+  "later": "あとで",
+  "must": "重要な修正が含まれているため、アプリを使い続けるにはアップデートが必要です。"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "今日の言葉",
   "byTopic": "テーマ別",

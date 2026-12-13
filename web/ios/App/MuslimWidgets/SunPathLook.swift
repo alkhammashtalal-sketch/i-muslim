@@ -96,6 +96,7 @@ struct SunPathLookEntryView: View {
             ModeReader { ManuscriptSunView(look: look, size: size, m: m) }
                 .containerBackground(for: .widget) { MSGround(look: look, size: size, night: m.night) }
                 .muslimURL("imuslim://today")
+                .sunPathDirection(entry.data)
         } else {
             // the sky look, the lock screen, and no place or times yet: the widget as it was
             SunPathEntryView(entry: MuslimEntry(date: entry.date, data: entry.data))
