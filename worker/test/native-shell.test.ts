@@ -642,7 +642,7 @@ describe('building and running the iOS app with no keychain and no window (reply
     // and the marks is the painting's own), 1320 × 2857 at 3×; since B7 (the cloud mended, first-screen-lock.json
     // «welcome-cloud-140») drawn with the app's CSP in force, the ayah where AyahCloud put it.
     const png = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png'))
-    expect(createHash('sha256').update(png).digest('hex')).toBe('e1cdf4d4f7d724b834728ce67183eb1dd257a88cb2b2440f68316dbf826d1259')
+    expect(createHash('sha256').update(png).digest('hex')).toBe('833d72828fce1838ba079f2211528d456c8bc49618cf1791394f94135b190db5')
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1320, 2857])
     const set = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/Contents.json')) as { images: { filename: string; scale: string }[] }
     expect(set.images).toEqual([{ filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])

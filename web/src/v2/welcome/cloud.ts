@@ -19,9 +19,10 @@ export const CLOUD = { x: 659.6 / 1320, y: 757.8 / 2857, w: 770, h: 262 }
 /** The ayah: Amiri 700, 42.6 painting px (14.2 of 440), lines 63.9 apart (21.3 of 440), lapis #1B3563 (the spec). */
 export const AYAH_SIZE = 42.6 / 3
 export const AYAH_PITCH = 63.9 / 3
-/** «سورة الرعد» under the cloud: its centre 19 cloud units under the cloud's foot (B7: 26 before), Amiri 400, 29
+/** «سورة الرعد» under the cloud: its centre 21 cloud units under the cloud's foot (B7 with
+ *  the coordinator's ruling of 13 December 18:15: 26 before), Amiri 400, 29
  *  painting px. */
-export const LABEL_GAP = 19
+export const LABEL_GAP = 21
 export const LABEL_SIZE = 29 / 3
 /** The least room kept between the text's ink and the cream's edge (cloud units). The cloud itself never grows: it
  *  already fills the free space between the crescent, the sun and the pill above, the arch on each side, and
@@ -36,9 +37,10 @@ const TOP_K = [0.9686, 1.0053, 0.9841, 1.0123, 1.015, 0.9478, 0.9417, 1.04, 0.97
 /** B7 item 2: the top lobes under the crescent and the sun made smaller, each radius times 1 − 0.32·exp(−((x − xc)/110)²)
  *  for xc at the crescent (−239) and the sun (+293), in cloud units. */
 export const CARVE = { k: 0.32, at: [-239, 293], width: 110 } as const
-/** B7 item 9: the cloud's foot, one smooth curve under it in place of the nine lower lobes (cloud units). */
-export const FOOT = 'M-387.5,5 C-387.5,72 -250,104 0,104 C250,104 387.5,72 387.5,5 Z'
-export const FOOT_BOTTOM = 104
+/** B7 item 9: the cloud's foot, one smooth curve under it in place of the nine lower lobes (cloud units); its bottom 100,
+ *  not the item's 104, so «سورة الرعد» clears its gold (the coordinator's ruling, 13 December 18:15, QUEUE.md). */
+export const FOOT = 'M-387.5,5 C-387.5,72 -250,100 0,100 C250,100 387.5,72 387.5,5 Z'
+export const FOOT_BOTTOM = 100
 const FOOT_X = 387.5
 
 export type Circle = { x: number; y: number; r: number }
@@ -89,9 +91,9 @@ export function cloudShape(): CloudShape {
 export function footY(x: number): number | null {
   if (Math.abs(x) > FOOT_X) return null
   const s = Math.sign(x) || 1
-  // the half from (s·387.5, 5) by (s·387.5, 72) and (s·250, 104) to (0, 104)
+  // the half from (s·387.5, 5) by (s·387.5, 72) and (s·250, 100) to (0, 100)
   const P = [s * FOOT_X, s * FOOT_X, s * 250, 0]
-  const Q = [5, 72, 104, 104]
+  const Q = [5, 72, FOOT_BOTTOM, FOOT_BOTTOM]
   const at = (v: number[], t: number) => (1 - t) ** 3 * v[0] + 3 * (1 - t) ** 2 * t * v[1] + 3 * (1 - t) * t ** 2 * v[2] + t ** 3 * v[3]
   let lo = 0
   let hi = 1

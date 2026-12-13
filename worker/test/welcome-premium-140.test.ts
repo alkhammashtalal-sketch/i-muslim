@@ -65,7 +65,7 @@ describe('the cloud, as the reference draws it (ov_P.html)', () => {
     expect(c.circles[10].r / kept[10][2]).toBeCloseTo(0.69, 1)
     expect(c.circles[6].r / kept[6][2]).toBeGreaterThan(0.99)
     expect(clip).toContain(`<rect x="${c.rect.x + 589}" y="${c.rect.y + 670}" width="${c.rect.w.toFixed(1)}" height="${c.rect.h.toFixed(1)}"/>`)
-    // the lobes' box: the top a little lower (lobe 8 under the sun's reach is 3.5% smaller), the foot's 104 below
+    // the lobes' box: the top a little lower (lobe 8 under the sun's reach is 3.5% smaller), the foot's 100 below (the coordinator's ruling, 13 December 18:15)
     expect(c.top).toBeCloseTo(-144.92, 1)
     expect(c.bottom).toBe(FOOT_BOTTOM)
     expect(c.left).toBeCloseTo(-396.18, 1)
@@ -89,15 +89,15 @@ describe('the cloud, as the reference draws it (ov_P.html)', () => {
     // one gradient for the whole cloud, in the page's units (never one per circle)
     expect(tsx).toMatch(/<linearGradient id="wlc-fill" gradientUnits="userSpaceOnUse"/)
   })
-  it('its place in the painting: the centre (659.6, 757.8), 12 px under the spec\'s 745.8 (B7 item 3), 862 × 293; «سورة الرعد» at 895.4', () => {
+  it('its place in the painting: the centre (659.6, 757.8), 12 px under the spec\'s 745.8 (B7 item 3), 862 × 293; «سورة الرعد» at 893.2', () => {
     expect(CLOUD.x * 1320).toBeCloseTo(659.6, 6)
     expect(CLOUD.y * 2857).toBeCloseTo(745.8 + 12, 6)
-    expect(LABEL_GAP).toBe(19)
+    expect(LABEL_GAP).toBe(21)
     expect(CLOUD.w * CLOUD_UNIT).toBeCloseTo(862, -0.5)
     expect(CLOUD.h * CLOUD_UNIT).toBeCloseTo(293, -0.5)
     const p = cloudInPainting()
-    expect(p.label).toBeCloseTo(757.8 + (104 + 19) * CLOUD_UNIT, 6)
-    expect(Math.abs(p.label - 895.4)).toBeLessThan(0.1)
+    expect(p.label).toBeCloseTo(757.8 + (100 + 21) * CLOUD_UNIT, 6)
+    expect(Math.abs(p.label - 893.2)).toBeLessThan(0.1)
     // under the pill (its foot at 16.49% + 17/440 of the width: 522.1) and over the medallion's gold (917)
     expect(p.top).toBeGreaterThan(0.1649 * 2857 + 51)
     expect(p.label + 20).toBeLessThan(917)
@@ -182,20 +182,26 @@ describe('B7: the cloud mended (welcome-cloud-fix.md item 4)', () => {
     expect(Math.max(...pts('crescent').map(([, y]) => y))).toBe(581)
     expect(Math.max(...pts('sun').map(([, y]) => y))).toBe(599)
   })
-  // «سورة الرعد» (Amiri 400, 29 painting px) centred LABEL_GAP under the foot: its letters' ink 15.05 painting px under
-  // its centre (WebKit under the app's CSP, the native build, 440 × 956 at 3×: ink box 879.61–910.49 about the centre
-  // 895.44); the medallion's ring at 917 under it (its top gold, welcome-premium.webp at x 643–660).
-  it('«سورة الرعد» at least 6 painting px from the «مسلم» ring (item 4)', () => {
+  // «سورة الرعد» (Amiri 400, 29 painting px) centred LABEL_GAP under the foot: its letters' ink 15.83 painting px over
+  // and 15.05 under its centre (WebKit under the app's CSP, the native build, 440 × 956 at 3×: ink box 879.61–910.49
+  // about the centre 895.44); the medallion's ring at 917 under it (its top gold, welcome-premium.webp at x 643–660);
+  // the foot's gold rim RIM under the foot's bottom. The e2e reads both gaps column by column in Chromium and WebKit.
+  it('«سورة الرعد» clear of the foot\'s gold and at least 6 painting px from the «مسلم» ring (item 4, the ruling of 13 December 18:15)', () => {
+    const LETTERS_ABOVE_CENTRE = 895.44 - 879.61
     const LETTERS_BELOW_CENTRE = 910.49 - 895.44
     const RING_TOP = 917
     const p = cloudInPainting()
     expect(RING_TOP - (p.label + LETTERS_BELOW_CENTRE)).toBeGreaterThanOrEqual(6)
-    // the label's centre where B7 puts it: 19 cloud units under the foot's 104
-    expect(p.label).toBeCloseTo(CLOUD.y * 2857 + (FOOT_BOTTOM + 19) * CLOUD_UNIT, 6)
+    const rimBottom = CLOUD.y * 2857 + (FOOT_BOTTOM + RIM) * CLOUD_UNIT
+    expect(p.label - LETTERS_ABOVE_CENTRE - rimBottom).toBeGreaterThanOrEqual(0)
+    // the label's centre where the ruling puts it: 21 cloud units under the foot's 100
+    expect(FOOT_BOTTOM + LABEL_GAP).toBe(121)
+    expect(p.label).toBeCloseTo(CLOUD.y * 2857 + (FOOT_BOTTOM + LABEL_GAP) * CLOUD_UNIT, 6)
   })
   // The ayah's ink, as AyahCloud measures it (WebKit under the CSP, 440, 393 and 375 wide alike): its widest line 484.71
-  // cloud units across, the block's ink 177.99 high (from data-scale 1.17377 at 200%, where the height binds). PAD_MIN
-  // is the room ayahScale keeps between that ink and the cream's lobes' box (cloud.ts), across within ROOM_W.
+  // cloud units across, the block's ink 177.99 high (from data-scale 1.17377 at 200% with the foot at 104, where the
+  // height binds; 1.1513 with the foot at 100). PAD_MIN is the room ayahScale keeps between that ink and the cream's
+  // lobes' box (cloud.ts), across within ROOM_W.
   it('the ink inside the cream with PAD_MIN round it, at the design size and at the largest size ayahScale allows (item 4)', () => {
     const INK_W = 484.71
     const INK_H = 177.99
@@ -207,15 +213,15 @@ describe('B7: the cloud mended (welcome-cloud-fix.md item 4)', () => {
       expect(c.bottom - bottom, `bottom at ${s}`).toBeGreaterThanOrEqual(PAD_MIN - 1e-6)
       expect(INK_W * s, `across at ${s}`).toBeLessThanOrEqual(ROOM_W + 1e-6)
     }
-    expect(ayahScale(2, INK_W, INK_H)).toBeCloseTo(1.1738, 3)
+    expect(ayahScale(2, INK_W, INK_H)).toBeCloseTo(1.1513, 3)
   })
-  it('the foot is the one smooth path of item 9, under the lobes, and every layer of the cloud draws it', () => {
-    expect(FOOT).toBe('M-387.5,5 C-387.5,72 -250,104 0,104 C250,104 387.5,72 387.5,5 Z')
+  it('the foot is the one smooth path of item 9 (its bottom 100 by the ruling of 13 December 18:15), under the lobes, and every layer of the cloud draws it', () => {
+    expect(FOOT).toBe('M-387.5,5 C-387.5,72 -250,100 0,100 C250,100 387.5,72 387.5,5 Z')
     expect(c.foot).toBe(FOOT)
-    expect(FOOT_BOTTOM).toBe(104)
+    expect(FOOT_BOTTOM).toBe(100)
     // no lobe reaches under the side lobes: the foot alone makes the bottom
     for (const k of c.circles) expect(k.y + k.r).toBeLessThan(74)
-    expect(footY(0)).toBeCloseTo(104, 6)
+    expect(footY(0)).toBeCloseTo(100, 6)
     expect(footY(387.5)).toBeCloseTo(5, 6)
     expect(footY(-200)).toBeCloseTo(footY(200)!, 9)
     expect(footY(400)).toBeNull()
