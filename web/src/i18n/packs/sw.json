@@ -3560,5 +3560,11 @@
   "tapWord": "Gusa neno lolote kuona maana yake",
   "meaningsLater": "Maana zitaonekana data ya Kituo cha Mfalme Fahd itakapofika",
   "complex": "Kituo cha Mfalme Fahd cha Kuchapisha Msahafu Mtukufu"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Daku na futari",
+  "allTimes": "Nyakati zote",
+  "monthCard": "Nyakati za swala — {m}",
+  "wholeMonth": "Mwezi mzima"
  }
 }

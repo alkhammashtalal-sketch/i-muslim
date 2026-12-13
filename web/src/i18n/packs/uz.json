@@ -3512,5 +3512,11 @@
   "tapWord": "Маъносини кўриш учун исталган сўзга босинг",
   "meaningsLater": "Маънолар Қирол Фаҳд мажмуаси маълумотлари келгач кўринади",
   "complex": "Мусҳафи шарифни чоп этиш бўйича Қирол Фаҳд мажмуаси"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Саҳарлик ва ифтор",
+  "allTimes": "Барча вақтлар",
+  "monthCard": "Намоз вақтлари — {m}",
+  "wholeMonth": "Бутун ой"
  }
 }

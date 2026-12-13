@@ -3631,5 +3631,11 @@
   "tapWord": "Tippen Sie auf ein Wort, um seine Bedeutung zu sehen",
   "meaningsLater": "Die Bedeutungen erscheinen, sobald die Daten des König-Fahd-Komplexes eintreffen",
   "complex": "König-Fahd-Komplex zum Druck des edlen Korans"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suhur und Iftar",
+  "allTimes": "Alle Zeiten",
+  "monthCard": "Gebetszeiten — {m}",
+  "wholeMonth": "Der ganze Monat"
  }
 }

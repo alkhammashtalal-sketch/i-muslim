@@ -3587,5 +3587,11 @@
   "tapWord": "Tẹ ọ̀rọ̀ èyíkéyìí láti rí ìtumọ̀ rẹ̀",
   "meaningsLater": "Àwọn ìtumọ̀ yóò hàn nígbà tí dátà Ilé-iṣẹ́ Ọba Fahd bá dé",
   "complex": "Ilé-iṣẹ́ Ọba Fahd fún Títẹ Al-Kùránì Alápọ̀n-ọ́nlé"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Saari àti ìṣínu",
+  "allTimes": "Gbogbo àkókò",
+  "monthCard": "Àkókò ìrun — {m}",
+  "wholeMonth": "Gbogbo oṣù"
  }
 }

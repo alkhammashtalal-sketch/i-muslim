@@ -3552,5 +3552,11 @@
   "tapWord": "Taabo eray kasta si aad u aragto macnihiisa",
   "meaningsLater": "Macnayaashu waxay soo bixi doonaan marka xogta Xarunta Boqor Fahd timaado",
   "complex": "Xarunta Boqor Fahd ee Daabacaadda Kitaabka Qur'aanka Kariimka"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suxuurka iyo afurka",
+  "allTimes": "Dhammaan waqtiyada",
+  "monthCard": "Waqtiyada salaadda — {m}",
+  "wholeMonth": "Bisha oo dhan"
  }
 }

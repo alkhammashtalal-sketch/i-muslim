@@ -3495,5 +3495,11 @@
   "tapWord": "แตะคำใดก็ได้เพื่อดูความหมาย",
   "meaningsLater": "ความหมายจะปรากฏเมื่อข้อมูลจากศูนย์กษัตริย์ฟะฮัดมาถึง",
   "complex": "ศูนย์กษัตริย์ฟะฮัดเพื่อการพิมพ์อัลกุรอาน"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "ซะฮูรและอิฟฏอร",
+  "allTimes": "เวลาทั้งหมด",
+  "monthCard": "เวลาละหมาด {m}",
+  "wholeMonth": "ทั้งเดือน"
  }
 }

@@ -3477,5 +3477,11 @@
   "tapWord": "点按任何一个词查看其含义",
   "meaningsLater": "法赫德国王古兰经印制局的数据到达后，词义才会显示",
   "complex": "法赫德国王《古兰经》印制局"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "封斋饭与开斋",
+  "allTimes": "全部时间",
+  "monthCard": "{m}礼拜时间",
+  "wholeMonth": "整月"
  }
 }

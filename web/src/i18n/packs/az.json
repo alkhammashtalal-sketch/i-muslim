@@ -3530,5 +3530,11 @@
   "tapWord": "Mənasını görmək üçün istənilən sözə toxunun",
   "meaningsLater": "Mənalar Kral Fəhd Kompleksinin məlumatları gələndə görünəcək",
   "complex": "Müqəddəs Quranın Çapı üzrə Kral Fəhd Kompleksi"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Səhur və iftar",
+  "allTimes": "Bütün vaxtlar",
+  "monthCard": "{m} namaz vaxtları",
+  "wholeMonth": "Bütün ay"
  }
 }

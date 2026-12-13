@@ -3541,5 +3541,11 @@
   "tapWord": "Нажмите на любое слово, чтобы увидеть его значение",
   "meaningsLater": "Значения появятся, когда придут данные Комплекса короля Фахда",
   "complex": "Комплекс короля Фахда по изданию Священного Корана"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Сухур и ифтар",
+  "allTimes": "Все времена",
+  "monthCard": "Время намаза — {m}",
+  "wholeMonth": "Весь месяц"
  }
 }

@@ -3570,5 +3570,11 @@
   "tapWord": "Taɓa kowace kalma don ganin ma'anarta",
   "meaningsLater": "Ma'anoni za su bayyana bayan bayanan Cibiyar Sarki Fahd sun iso",
   "complex": "Cibiyar Sarki Fahd ta Buga Alƙur'ani Mai Girma"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Sahur da buda baki",
+  "allTimes": "Duk lokuta",
+  "monthCard": "Lokutan sallah — {m}",
+  "wholeMonth": "Watan baki ɗaya"
  }
 }

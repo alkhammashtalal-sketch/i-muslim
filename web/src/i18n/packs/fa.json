@@ -3505,5 +3505,11 @@
   "tapWord": "برای دیدن معنا روی هر واژه بزنید",
   "meaningsLater": "معناها پس از رسیدن داده‌های مجتمع ملک فهد نمایان می‌شوند",
   "complex": "مجتمع ملک فهد برای چاپ مصحف شریف"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "سحری و افطار",
+  "allTimes": "همهٔ اوقات",
+  "monthCard": "اوقات نماز {m}",
+  "wholeMonth": "کل ماه"
  }
 }

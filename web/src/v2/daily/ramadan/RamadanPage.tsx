@@ -3,7 +3,7 @@
 // (and on the iPhone the same countdown on the Lock Screen), and every day the month's table. The table is the app's
 // own prayer times for the saved place with the times screen's settings (ramadan-model.ts); the end of suhoor is the
 // Fajr adhan and there is no «إمساك» column. Under it Ibn Baz's fatwa 11916 as stored from its page, with its link.
-import { useEffect, useMemo, useState, type MouseEvent } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useState, type MouseEvent, type ReactNode } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
 import { ymdIn } from '../../../daily/prayer'
@@ -39,6 +39,27 @@ const toAdhkar = (e: MouseEvent) => {
 }
 const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(d.y, d.m - 1, d.d, 12))
 
+// B12 (relay/w1/topics/times-premium.md item 4): the premium page, in a build with VITE_POLISH_TIMES=on only; off, the
+// literal null, the branch is dead code and its chunk is not in the build. It draws this page's own state, rows, words,
+// countdown and fatwa.
+const RamadanPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/RamadanPremium')) : null
+
+/** What the premium page (polish/times/RamadanPremium.tsx) draws: this page's own state and rows. */
+export type RamadanView = {
+  state: RamadanState | null
+  hasPlace: boolean
+  placeName: string | null
+  rows: ReturnType<typeof monthTable> | null
+  countdown: Countdown | null
+  methodLine: string
+  today: { y: number; m: number; d: number }
+  now: Date
+  tz: string
+  openPlace: () => void
+  toAdhkar: (e: MouseEvent) => void
+  sheets: ReactNode
+}
+
 export function RamadanPage() {
   const { lang } = useI18n()
   const R = RAMADAN[lang]
@@ -57,6 +78,39 @@ export function RamadanPage() {
   const rows = useMemo(() => (place && state ? monthTable(place, state.ramadan.days, opts) : null), [place, state, opts])
   const countdown = place && state?.phase === 'ramadan' ? countdownAt(place, now, state.ramadan.days, opts) : null
   const y = state ? num(state.ramadan.year, lang) : ''
+
+  // The place's sheet: the same in both designs.
+  const sheets = (
+    <PlaceSheet
+      open={sheet}
+      onClose={() => setSheet(false)}
+      onPick={(p) => {
+        setPlace(p)
+        setSheet(false)
+      }}
+    />
+  )
+  if (RamadanPremium)
+    return (
+      <Suspense fallback={null}>
+        <RamadanPremium
+          v={{
+            state,
+            hasPlace: !!place,
+            placeName,
+            rows,
+            countdown,
+            methodLine: fill(s.methodLine, { m: s.methods[prefs.method] }),
+            today,
+            now,
+            tz,
+            openPlace: () => setSheet(true),
+            toAdhkar,
+            sheets,
+          }}
+        />
+      </Suspense>
+    )
 
   return (
     <Screen title={R.title}>
@@ -152,25 +206,18 @@ export function RamadanPage() {
           <Fatwa11916 lang={lang} />
         </>
       )}
-      <PlaceSheet
-        open={sheet}
-        onClose={() => setSheet(false)}
-        onPick={(p) => {
-          setPlace(p)
-          setSheet(false)
-        }}
-      />
+      {sheets}
     </Screen>
   )
 }
 
-const numLocale = (lang: Lang) => numberLocale(lang)
+export const numLocale = (lang: Lang) => numberLocale(lang)
 
 
-const dateLong = (d: { y: number; m: number; d: number }, lang: Lang) =>
+export const dateLong = (d: { y: number; m: number; d: number }, lang: Lang) =>
   gregorianText(civilNoon(d), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, 'UTC')
 
-function TodayInRamadan({
+export function TodayInRamadan({
   state,
   countdown,
   now,
@@ -277,7 +324,7 @@ function LockCountdown({ countdown, now, lang, tz, placeName }: { countdown: Cou
 
 /** Ibn Baz 11916 «حكم الإمساكيات التي توزع في شهر رمضان», as stored from its page (data/fatwas.json): the question,
  *  the answer and its three footnotes, unedited, then its full link. */
-function Fatwa11916({ lang }: { lang: Lang }) {
+export function Fatwa11916({ lang }: { lang: Lang }) {
   const R = RAMADAN[lang]
   const s = TODAY[lang]
   const f = fatwa('11916')

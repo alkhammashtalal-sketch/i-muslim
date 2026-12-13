@@ -3669,5 +3669,11 @@
   "tapWord": "Tocca una parola per vederne il significato",
   "meaningsLater": "I significati appariranno all’arrivo dei dati del Complesso di Re Fahd",
   "complex": "Complesso di Re Fahd per la stampa del Nobile Corano"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suhur e iftar",
+  "allTimes": "Tutti gli orari",
+  "monthCard": "Orari della preghiera — {m}",
+  "wholeMonth": "L'intero mese"
  }
 }

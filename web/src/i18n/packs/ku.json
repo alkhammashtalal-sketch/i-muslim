@@ -3507,5 +3507,11 @@
   "tapWord": "بۆ بینینی مانا دەست لە هەر وشەیەک بدە",
   "meaningsLater": "ماناکان دوای گەیشتنی زانیارییەکانی کۆمەڵگەی پاشا فەهد دەردەکەون",
   "complex": "کۆمەڵگەی پاشا فەهد بۆ چاپکردنی قورئانی پیرۆز"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "پارشێو و بەربانگ",
+  "allTimes": "هەموو کاتەکان",
+  "monthCard": "کاتەکانی نوێژی {m}",
+  "wholeMonth": "هەموو مانگەکە"
  }
 }

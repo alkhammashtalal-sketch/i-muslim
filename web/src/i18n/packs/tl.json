@@ -3606,5 +3606,11 @@
   "tapWord": "Pindutin ang anumang salita para makita ang kahulugan nito",
   "meaningsLater": "Lalabas ang mga kahulugan kapag dumating na ang datos ng Kompleks ni Haring Fahd",
   "complex": "Kompleks ni Haring Fahd para sa Paglilimbag ng Banal na Qur'an"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suḥūr at ifṭār",
+  "allTimes": "Lahat ng oras",
+  "monthCard": "Mga oras ng ṣalāh — {m}",
+  "wholeMonth": "Buong buwan"
  }
 }
