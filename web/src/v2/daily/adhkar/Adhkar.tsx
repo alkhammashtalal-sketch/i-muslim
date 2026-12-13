@@ -43,6 +43,26 @@ export { CATS }
  *  itself (not through focus/flag.ts), so a build without it has no import of the chunk and no chunk. */
 const AdhkarFocus = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('./focus/AdhkarFocus')) : null
 
+/** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the home of
+ *  the time cards, the switch «أذكار المواقف» / «أذكار وأدعية» and the situations by group or the sections, in place of
+ *  the rows of chips; a list opened from it in the same painted frame (polish/mawaqif/AdhkarPremium.tsx). In any other
+ *  build both are null, the branches are dead code, and the page is as it was. */
+const PremiumHome = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/AdhkarPremium').then((m) => ({ default: m.AdhkarHome }))) : null
+const PremiumList = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/AdhkarPremium').then((m) => ({ default: m.ListFrame }))) : null
+/** The premium home's second choice in ?part=, «أذكار وأدعية» (its first is the situations', MAWAQIF_TAB). */
+const DUAS_TAB = 'duas'
+
+/** B10: what the address names in the premium design: a list (a time, a section, a category, an old link's) or else the
+ *  home, on the choice it names. */
+function premiumCat(): Chip {
+  const asked = new URLSearchParams(location.search).get('part')
+  if (asked === DUAS_TAB) return DUAS_TAB
+  if (asked && isSection(asked) && sectionsShown().includes(asked)) return asked
+  if (asked && isPart(asked) && ADHKAR_SPLIT) return asked
+  if (asked && (CATS as readonly string[]).includes(asked)) return asked as AdhkarChip
+  return MAWAQIF_TAB
+}
+
 function Counter({ h, part }: { h: ToolHadith; part: AdhkarPart | null }) {
   const { s, num } = useTools()
   const total = h.count!.n
@@ -240,6 +260,26 @@ export function FoldBody({ h }: { h: ToolHadith }) {
   )
 }
 
+/** A hadith of one of HadeethEnc's categories as the page lists it: its title, the hadith whole with the highlighted
+ *  words' reading, its counter, and «فضله». One component, so the premium design's situation page (B10 item 5,
+ *  polish/mawaqif/SituationPremium.tsx) shows the sections «المنزل» and «المسجد» in the very card drawn here. */
+export function CatCard({ h, say, notes }: { h: ToolHadith; say: SayFiles | null; notes: NotesFile | null }) {
+  const { content } = useI18n()
+  return (
+    <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
+      <HadithTitle h={h} id={`adhkar-${h.id}`} />
+      <HadithBlock h={h} trGrade>
+        {/* add-on 0072-add266: the highlighted words' reading, and their meaning unless the card's title
+            already is HadeethEnc's own translation of the same words */}
+        {(h.highlights?.length ?? 0) > 0 && <DhikrSay files={say} k={h.id} meaning={!titleIsMeaning(say, h.id, h)} none={!(h.translation?.text && h.translation.lang === content)} />}
+        {h.count && <Counter key={h.id} h={h} part={null} />}
+      </HadithBlock>
+      {/* add279 §4–§5 (batch 3): «فضله» under a category's hadith too, the same block as the lists' */}
+      {batch3Shown() && <DhikrVirtue id={h.id} count={h.count?.n ?? null} when={null} notes={notes} />}
+    </section>
+  )
+}
+
 /** A dhikr of «أذكار المواقف» in the adhkar page's new sections (0050 ب): its hadith loaded when opened. */
 function SectionFold({ hadith, highlights }: { hadith: string; highlights: string[] }) {
   const { content } = useI18n()
@@ -312,7 +352,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
   )
 }
 
-type Chip = AdhkarChip | AdhkarSection | typeof MAWAQIF_TAB
+type Chip = AdhkarChip | AdhkarSection | typeof MAWAQIF_TAB | typeof DUAS_TAB
 
 export function Adhkar() {
   const { s, lang } = useTools()
@@ -344,6 +384,7 @@ export function Adhkar() {
   useEffect(() => (mainRef.current ? watchInk(mainRef.current, INK) : undefined), [view])
   // The two lists, when reviewed (0048-add1 §ب): the one the time asks for, or the one a link names (?part=).
   const [cat, setCatState] = useState<Chip>(() => {
+    if (import.meta.env.VITE_POLISH_EMPTY === 'on') return premiumCat()
     const asked = new URLSearchParams(location.search).get('part')
     if (asked === MAWAQIF_TAB && sectionsShown().length) return MAWAQIF_TAB
     if (asked && isSection(asked) && sectionsShown().includes(asked)) return asked
@@ -353,6 +394,18 @@ export function Adhkar() {
   // The tab «المواقف» in the address (add-on 0072-add160 §ب10), so «back» from a situation opened from it comes back to
   // it; leaving it, the address names the chip chosen where ?part= can name it, else none.
   const setCat = (c: Chip) => {
+    if (import.meta.env.VITE_POLISH_EMPTY === 'on') {
+      // B10: the home's switch in place; a list over the home, so «back» comes home to it
+      const q = new URLSearchParams(location.search)
+      q.set('part', c)
+      q.delete('hadith')
+      q.delete('i')
+      const url = `${location.pathname}?${q.toString()}`
+      if (c === MAWAQIF_TAB || c === DUAS_TAB) history.replaceState(history.state, '', url)
+      else history.pushState(history.state, '', url)
+      setCatState(c)
+      return
+    }
     setCatState(c)
     const q = new URLSearchParams(location.search)
     const was = q.get('part')
@@ -364,6 +417,13 @@ export function Adhkar() {
     const qs = q.toString()
     history.replaceState(history.state, '', `${location.pathname}${qs ? `?${qs}` : ''}`)
   }
+  // B10: «back» from a list returns to the premium home (the address read again)
+  useEffect(() => {
+    if (import.meta.env.VITE_POLISH_EMPTY !== 'on') return
+    const h = () => setCatState(premiumCat())
+    window.addEventListener('popstate', h)
+    return () => window.removeEventListener('popstate', h)
+  }, [])
   const part = isPart(cat) ? cat : null
   const section = isSection(cat) ? cat : null
   const [state, setState] = useState<{ items?: (ToolHadith | AdhkarItem)[]; error?: boolean }>({})
@@ -372,7 +432,7 @@ export function Adhkar() {
   const load = useCallback(() => {
     let current = true
     setState({})
-    if (isSection(cat) || cat === MAWAQIF_TAB) return
+    if (isSection(cat) || cat === MAWAQIF_TAB || cat === DUAS_TAB) return
     getAdhkar(isPart(cat) ? MORNING_EVENING : cat, content).then(
       (r) => current && setState({ items: isPart(cat) ? partItems(r.items, cat) : r.items }),
       () => current && setState({ error: true }),
@@ -397,6 +457,8 @@ export function Adhkar() {
   const chipName = (c: Chip) =>
     c === MAWAQIF_TAB
       ? MAWAQIF[lang].grid
+      : c === DUAS_TAB
+        ? s.adhkarTitle
       : isSection(c)
         ? c === 'sleep'
           ? s.sleepWaking
@@ -410,6 +472,51 @@ export function Adhkar() {
       </Suspense>
     )
 
+  // The page's lists under the chips (and, in the premium design, under its painted header in place of them).
+  const body = (
+    <>
+      {part && <TimesPanel part={part} notes={notes} />}
+      {cat === MAWAQIF_TAB ? (
+        <MawaqifTiles />
+      ) : section ? (
+        <SectionCards key={section} k={section} />
+      ) : state.error ? (
+        <Failed onRetry={load} />
+      ) : !state.items ? (
+        <Loading />
+      ) : state.items.length === 0 ? (
+        <p className="tool-note">{s.empty}</p>
+      ) : (
+        state.items.map((h) => (
+          <Fragment key={`${cat}:${h.id}`}>
+            {part ? (
+              <PartCard h={h as AdhkarItem} part={part} say={say} notes={notes} m2={m2} open={opened === h.id} />
+            ) : (
+              <CatCard h={h} say={say} notes={notes} />
+            )}
+          </Fragment>
+        ))
+      )}
+      {cat !== MAWAQIF_TAB && <p className="tool-note">{s.adhkarNote}</p>}
+    </>
+  )
+
+  if (PremiumHome && PremiumList) {
+    if (cat === MAWAQIF_TAB || cat === DUAS_TAB)
+      return (
+        <Suspense fallback={<div className="dt-screen" />}>
+          <PremiumHome choice={cat === DUAS_TAB ? 'duas' : 'mawaqif'} onChoice={setCat} onOpen={setCat} />
+        </Suspense>
+      )
+    return (
+      <Suspense fallback={<div className="dt-screen" />}>
+        <PremiumList title={chipName(cat)} ink={INK}>
+          {body}
+        </PremiumList>
+      </Suspense>
+    )
+  }
+
   return (
     <>
       <ToolHead title={s.adhkarTitle} />
@@ -421,39 +528,7 @@ export function Adhkar() {
             </button>
           ))}
         </div>
-        {part && <TimesPanel part={part} notes={notes} />}
-        {cat === MAWAQIF_TAB ? (
-          <MawaqifTiles />
-        ) : section ? (
-          <SectionCards key={section} k={section} />
-        ) : state.error ? (
-          <Failed onRetry={load} />
-        ) : !state.items ? (
-          <Loading />
-        ) : state.items.length === 0 ? (
-          <p className="tool-note">{s.empty}</p>
-        ) : (
-          state.items.map((h) => (
-            <Fragment key={`${cat}:${h.id}`}>
-              {part ? (
-                <PartCard h={h as AdhkarItem} part={part} say={say} notes={notes} m2={m2} open={opened === h.id} />
-              ) : (
-                <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
-                  <HadithTitle h={h} id={`adhkar-${h.id}`} />
-                  <HadithBlock h={h} trGrade>
-                    {/* add-on 0072-add266: the highlighted words' reading, and their meaning unless the card's title
-                        already is HadeethEnc's own translation of the same words */}
-                    {(h.highlights?.length ?? 0) > 0 && <DhikrSay files={say} k={h.id} meaning={!titleIsMeaning(say, h.id, h)} none={!(h.translation?.text && h.translation.lang === content)} />}
-                    {h.count && <Counter key={h.id} h={h} part={null} />}
-                  </HadithBlock>
-                  {/* add279 §4–§5 (batch 3): «فضله» under a category's hadith too, the same block as the lists' */}
-                  {batch3Shown() && <DhikrVirtue id={h.id} count={h.count?.n ?? null} when={null} notes={notes} />}
-                </section>
-              )}
-            </Fragment>
-          ))
-        )}
-        {cat !== MAWAQIF_TAB && <p className="tool-note">{s.adhkarNote}</p>}
+        {body}
       </main>
     </>
   )

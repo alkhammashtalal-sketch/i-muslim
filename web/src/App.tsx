@@ -323,6 +323,9 @@ export default function App() {
   // draws its own banner with the back button, as the daily screens, so no app bar over it (WordsEmpty.tsx)
   const premiumWords =
     import.meta.env.VITE_POLISH_EMPTY === 'on' && view === 'chat' && route.view === 'tools' && route.tool === 'words' && WORD_MEANINGS_SOURCE !== 'on' && !(globalThis as { __wordMeaningsTest?: unknown }).__wordMeaningsTest
+  // «الأذكار» in the premium design (B10; VITE_POLISH_EMPTY=on only): its home and lists draw their own painted header with
+  // the back button (polish/mawaqif/AdhkarPremium.tsx), so no app bar over them
+  const premiumAdhkar = import.meta.env.VITE_POLISH_EMPTY === 'on' && view === 'chat' && route.view === 'tools' && route.tool === 'adhkar'
   const inHadith = view === 'chat' && route.view === 'hadith'
   // The language picker (reply 0033 §أ1): a full screen with its own back button and title, like the daily screens.
   const inLang = view === 'chat' && route.view === 'lang'
@@ -644,7 +647,7 @@ export default function App() {
           {/* The sky behind the header (V2): tall on the home page, short elsewhere. */}
           <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
-          {!inToday && !inLang && !inStarter && !premiumWords && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
+          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>
