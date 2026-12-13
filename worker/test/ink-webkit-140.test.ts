@@ -63,7 +63,7 @@ describe('ink-webkit-140: every text measure of the shared tools goes through th
     expect(centre).toContain('const SCALE = 4')
     expect(centre).toContain('const ALPHA = 40')
     expect(centre).toContain('const key = `${font}\\u0001${dir}\\u0001${words}`')
-    expect(centre).toContain("document.fonts?.addEventListener?.('loadingdone', () => drawn.clear())")
+    expect(centre).toMatch(/document\.fonts\?\.addEventListener\?\.\('loadingdone', \(\) => \{\s*drawn\.clear\(\)\s*holds\.clear\(\)/)
     // only kept once the fonts are in (a fallback face's letters are not the page's)
     expect(centre).toContain("if (document.fonts?.status === 'loaded')")
     // bounded
@@ -71,11 +71,30 @@ describe('ink-webkit-140: every text measure of the shared tools goes through th
   })
 
   it('a wrapped label: each line its own words, its own box (a line drawn as several rects joined), the spaces at its ends left out', () => {
-    expect(centre).toContain('export function linesOf(node: Text): { rect: LineBox; words: string; tight: LineBox }[]')
+    expect(centre).toContain('export function linesOf(node: Text, ends = false): { rect: LineBox; words: string; tight: LineBox; middle?: boolean }[]')
     expect(centre).toContain('const k = lines.findIndex((l) => m >= l.top && m <= l.bottom)')
     expect(centre).toMatch(/while \(a < b && \/\\s\/\.test\(text\[a\]\)\) a\+\+/)
     // the letters' own sides on every line, from the left of that line's words
     expect(centre).toContain('left: same ? t.left - k.left : t.left, right: same ? t.left + k.right : t.right')
+  })
+
+  it('cheap: a font whose canvas measure holds the marks (Chrome) is probed once and never drawn; a wrapped text draws only its first and last lines; its lines found by halving', () => {
+    const body = centre.slice(centre.indexOf('export function lettersOf('), centre.indexOf('\n}\n', centre.indexOf('export function lettersOf(')))
+    expect(body).toContain('if (!MARKS.test(words) || measureHolds(font, size)) return metric')
+    expect(centre).toContain('const MARKS = /\\p{M}/u')
+    expect(centre).toContain("const PROBE = 'كاملًا بِ'")
+    expect(centre).toContain('for (const { rect: r, words, tight: t, middle } of linesOf(node, true)) {')
+    expect(centre).toContain('if (ends && last > 1) {')
+    expect(centre).toContain('const m = (lo + hi) >> 1')
+  })
+
+  it('no measure before the fonts are in: the three watches start from afterFonts', () => {
+    expect(centre).toContain("if (!f || f.status === 'loaded') run()")
+    for (const f of ['web/src/v2/ink-centre.ts', 'web/src/v2/ink-nudge.ts', 'web/src/v2/ink-room.ts']) {
+      const src = read(f)
+      expect(src).toMatch(/afterFonts\(\(\) => \{\s*ready = true\s*soon\(\)\s*\}\)/)
+      expect(src).not.toMatch(/\n\s*soon\(\)\n\s*(let alive|void document\.fonts)/)
+    }
   })
 
   it('nothing of it before the first screen: no import of the tools from the app’s entry or the first screen', () => {

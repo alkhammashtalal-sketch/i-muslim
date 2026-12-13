@@ -15,7 +15,7 @@
 //   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
-import { canvas, fontOf, inkBox, lettersOf, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+import { afterFonts, canvas, fontOf, inkBox, lettersOf, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
 
 /** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
 export const NUDGE_FRAMES: Record<string, InkAxes> = {
@@ -236,7 +236,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   }
 }
 
-/** Keeps the root's frames centred: now, when the fonts come, when its words or choices change, and when its size
+/** Keeps the root's frames centred: once the fonts are in, when its words or choices change, and when its size
  *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. */
 export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {
   let raf = 0
@@ -248,14 +248,18 @@ export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = 
     last = performance.now()
     if (alive && root.isConnected) nudgeAll(root, frames)
   }
+  let ready = false
   const soon = () => {
-    if (!alive || raf || timer) return
+    if (!alive || !ready || raf || timer) return
     const wait = last + 120 - performance.now()
     if (wait > 0) timer = window.setTimeout(() => ((timer = 0), soon()), wait)
     else raf = requestAnimationFrame(run)
   }
-  soon()
-  void document.fonts?.ready.then(soon)
+  // nothing measured before the fonts are in (ink-centre.ts afterFonts)
+  afterFonts(() => {
+    ready = true
+    soon()
+  })
   document.fonts?.addEventListener?.('loadingdone', soon)
   // the words, the rows that come late, a choice made (its weight); not the style, which this writes itself
   const mo = new MutationObserver(soon)
