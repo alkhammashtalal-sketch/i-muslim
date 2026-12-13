@@ -23,6 +23,9 @@
   position: relative;
   isolation: isolate;
   margin-top: calc(-1 * env(safe-area-inset-top));
+  /* and under the home indicator too (B10): the shell's column keeps the bottom inset as padding, which left a band of
+     its pale margin under the paper, and under the night's lapis, on a phone with a home indicator */
+  margin-bottom: calc(-1 * env(safe-area-inset-bottom));
   background: #f3e9d2 url('./art/paper2.webp') 0 0 / 360px;
   color: var(--pe-ink);
   font-family: var(--font-ui);
@@ -57,7 +60,12 @@
   isolation: isolate;
   display: flex;
   flex-direction: column;
-  padding: 18px 20px 48px;
+  padding: 18px 20px calc(48px + env(safe-area-inset-bottom));
+}
+/* where the app's floating bar shows (the tools' routes: «الأذكار» B10, «كلمات القرآن»), the page ends above it: the bar,
+ * the 22 px it floats over the edge and 22 more, as every page under the bar (v2-shell.css .has-v2-nav .scroll) */
+.has-v2-nav .pe-main {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));
 }
 .pe[data-light='night'] .pe-main {
   --pe-ink: #f3ead6;
