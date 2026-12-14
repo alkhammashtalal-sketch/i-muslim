@@ -3543,5 +3543,11 @@
   "groupPeople": "İnsanlarla",
   "fromEnc": "Hədis Ensiklopediyasından",
   "moreInTopic": "Bu mövzuda digər zikrlər"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Səhur və iftar",
+  "allTimes": "Bütün vaxtlar",
+  "monthCard": "{m} namaz vaxtları",
+  "wholeMonth": "Bütün ay"
  }
 }

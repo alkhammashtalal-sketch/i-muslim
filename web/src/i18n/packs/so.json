@@ -3565,5 +3565,11 @@
   "groupPeople": "Dadka dhexdooda",
   "fromEnc": "Ka Qaamuuska Xadiisyada",
   "moreInTopic": "Adkaar kale oo mawduucan ku saabsan"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suxuurka iyo afurka",
+  "allTimes": "Dhammaan waqtiyada",
+  "monthCard": "Waqtiyada salaadda — {m}",
+  "wholeMonth": "Bisha oo dhan"
  }
 }

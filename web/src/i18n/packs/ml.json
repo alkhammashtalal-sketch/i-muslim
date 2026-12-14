@@ -3527,5 +3527,11 @@
   "groupPeople": "ആളുകളോടൊപ്പം",
   "fromEnc": "ഹദീസ് വിജ്ഞാനകോശത്തിൽ നിന്ന്",
   "moreInTopic": "ഈ വിഷയത്തിൽ കൂടുതൽ അദ്കാർ"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "അത്താഴവും നോമ്പുതുറയും",
+  "allTimes": "എല്ലാ സമയങ്ങളും",
+  "monthCard": "{m} നമസ്കാര സമയങ്ങൾ",
+  "wholeMonth": "മുഴുവൻ മാസം"
  }
 }

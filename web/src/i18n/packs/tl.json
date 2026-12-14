@@ -3619,5 +3619,11 @@
   "groupPeople": "Kasama ang mga tao",
   "fromEnc": "Mula sa Ensiklopedya ng Hadith",
   "moreInTopic": "Iba pang adhkār sa paksang ito"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suḥūr at ifṭār",
+  "allTimes": "Lahat ng oras",
+  "monthCard": "Mga oras ng ṣalāh — {m}",
+  "wholeMonth": "Buong buwan"
  }
 }

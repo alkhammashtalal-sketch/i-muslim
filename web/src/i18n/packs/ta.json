@@ -3527,5 +3527,11 @@
   "groupPeople": "மக்களுடன்",
   "fromEnc": "ஹதீஸ் கலைக்களஞ்சியத்திலிருந்து",
   "moreInTopic": "இந்தத் தலைப்பில் மேலும் அத்கார்"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "ஸஹர் மற்றும் இஃப்தார்",
+  "allTimes": "அனைத்து நேரங்களும்",
+  "monthCard": "{m} தொழுகை நேரங்கள்",
+  "wholeMonth": "முழு மாதம்"
  }
 }

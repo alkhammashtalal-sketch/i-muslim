@@ -4,7 +4,7 @@
 // engine and settings (month-model.ts); today's row marked. «شارك الجدول» draws the month as an image on the device
 // (month-image.ts) and hands it to the browser's share sheet, or saves it where there is none (on the web for now; see
 // MonthShareSheet). Nothing here needs the network.
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { Sheet } from '../../../components/Sheet'
 import { ymdIn, type DayTimes } from '../../../daily/prayer'
@@ -29,6 +29,26 @@ import '../ramadan/ramadan.css'
 import './month.css'
 
 const SIX = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const satisfies readonly (keyof DayTimes)[]
+// B12 (relay/w1/topics/times-premium.md item 3): the premium table, in a build with VITE_POLISH_TIMES=on only; off, the
+// literal null, the branch is dead code and its chunk is not in the build. It draws this page's own rows and words.
+const MonthPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/MonthPremium')) : null
+
+/** What the premium table (polish/times/MonthPremium.tsx) draws: this page's own rows, titles and handlers. */
+export type MonthView = {
+  rows: MonthRow[] | null
+  hasPlace: boolean
+  title: string
+  hijriTitle: string
+  placeLine: string
+  shift: number
+  setShift: (n: number) => void
+  isToday: (r: MonthRow) => boolean
+  hijriAt: (r: MonthRow) => Date
+  tz: string
+  openPlace: () => void
+  share: (() => void) | null
+  sheets: ReactNode
+}
 const DAY = 86_400_000
 const RTL = (lang: Lang) => langMeta(lang).dir === 'rtl'
 
@@ -92,6 +112,43 @@ export function MonthPage() {
         store: storeMark(lang),
       }
     : null
+
+  // The place's and the image's sheets: the same in both designs.
+  const sheets = (
+    <>
+      <PlaceSheet
+        open={placeSheet}
+        onClose={() => setPlaceSheet(false)}
+        onPick={(p) => {
+          setPlace(p)
+          setPlaceSheet(false)
+        }}
+      />
+      {image && <MonthShareSheet open={shareOpen} onClose={() => setShareOpen(false)} input={image} fileBase={`prayer-times-${y}-${String(m).padStart(2, '0')}`} />}
+    </>
+  )
+  if (MonthPremium)
+    return (
+      <Suspense fallback={null}>
+        <MonthPremium
+          v={{
+            rows,
+            hasPlace: !!place,
+            title,
+            hijriTitle,
+            placeLine,
+            shift,
+            setShift,
+            isToday,
+            hijriAt: (r) => hijriAt(r, offset),
+            tz,
+            openPlace: () => setPlaceSheet(true),
+            share: !isNative() && rows ? () => setShareOpen(true) : null,
+            sheets,
+          }}
+        />
+      </Suspense>
+    )
 
   return (
     <Screen title={M.title}>
@@ -176,15 +233,7 @@ export function MonthPage() {
       )}
       <Privacy>{s.privacyTimes}</Privacy>
 
-      <PlaceSheet
-        open={placeSheet}
-        onClose={() => setPlaceSheet(false)}
-        onPick={(p) => {
-          setPlace(p)
-          setPlaceSheet(false)
-        }}
-      />
-      {image && <MonthShareSheet open={shareOpen} onClose={() => setShareOpen(false)} input={image} fileBase={`prayer-times-${y}-${String(m).padStart(2, '0')}`} />}
+      {sheets}
     </Screen>
   )
 }

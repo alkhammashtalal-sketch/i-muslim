@@ -10,7 +10,7 @@
 // (reply 0033 §ب3, web/src/native/notify.ts), planned again when the place or the method changes.
 // «كيف تُحسب المواقيت» under the method's row, and the question after a journey above the times (add-on 0072-add174 §2,
 // TimesExplain.tsx).
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { forbiddenNow, forbiddenWindows } from '../../daily/forbidden'
 import { METHODS, ymdIn, type DayTimes, type Method } from '../../daily/prayer'
@@ -42,6 +42,7 @@ import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { HOME } from '../home/strings'
 import { hadithPath, navigate } from '../../quran/route'
 import { prayerState, useNow, type Five } from './prayer-state'
+import { isCurrentRowOf, isNextRowOf, ONE_MARK } from './row-marks'
 import type { EndReason } from '../../daily/prayer-window'
 import { CityPrompt, TimesExplainBody } from './TimesExplain'
 import { TIMES_EXPLAIN } from './strings-times-explain'
@@ -51,6 +52,10 @@ import type { NameView } from './names/name-day-api'
 import disputed from '../../../../data/disputed-views.json'
 // 1.4.0 «كل شيء يعمل من أول فتح»: the gentle permission card (nothing while DEFAULTS_LIVE is off)
 const JourneyCard = lazy(() => import('../journey/JourneyCard'))
+// B12 (relay/w1/topics/times-premium.md): the premium design of this screen, in a build with VITE_POLISH_TIMES=on only.
+// Vite writes the value at build time, so off this is the literal null, the branch below is dead code and the premium
+// chunk is not in the build. The premium view draws this component's own state, times and handlers (TimesView).
+const TimesPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../polish/times/TimesPremium')) : null
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
@@ -60,6 +65,31 @@ const ISHA_DIFFER = (disputed as unknown as { places: { key: string; where: stri
 
 /** The Fajr clip's path on the server for Android (add-on 0072-add275): the muezzin's «الصلاة خير من النوم». */
 const fajrClipPath = (m: SoundManifest, z: Muezzin): string | null => usable(m, shortId('fajr', z), 'android')?.files.android?.path ?? null
+
+/** What the premium design (polish/times/TimesPremium.tsx, VITE_POLISH_TIMES) draws: this screen's own state, times
+ *  and handlers, so both designs show the same times from the same functions. */
+export type TimesView = {
+  place: ReturnType<typeof usePlace>[0]
+  placeName: string | null
+  state: ReturnType<typeof prayerState> | null
+  now: Date
+  t: (d: Date) => string
+  tz: string
+  friday: boolean
+  choices: PrayerChoices
+  prefs: ReturnType<typeof resolvePrayer>
+  setSheet: (s: 'place' | 'method' | 'explain' | null) => void
+  isCurrentRow: (n: string) => boolean
+  bells: boolean
+  push: PushPrefs
+  toggleBell: (n: Bell) => Promise<void>
+  bellMsg: string | null
+  adhanOf: (n: string) => string | null
+  anyAdhan: boolean
+  playing: ReturnType<typeof useAdhan>
+  playAdhan: (n: string, path: string) => void
+  sheets: ReactNode
+}
 
 export function PrayerTimes() {
   const { lang } = useI18n()
@@ -177,8 +207,10 @@ export function PrayerTimes() {
   const state = useMemo(() => (place ? prayerState(place, now, choices) : null), [place, now, choices])
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
   const t = (d: Date) => timeOf(d, lang, tz)
-  // The row of the prayer whose time is current, today's (add-on 0072-add271 §2): not yesterday's Isha after midnight.
-  const isCurrentRow = (n: string) => !!state && state.now.current === n && state.now.currentStart!.getTime() === state.today[n as Five].getTime()
+  // The rows' marks (row-marks.ts): the current prayer's gold edge with «الآن» (add-on 0072-add271 §2), the next
+  // prayer's lapis tint; both as add271 has them on the classic screen, one at a time in the premium build.
+  const isCurrentRow = (n: string) => isCurrentRowOf(state, n)
+  const isNextRow = (n: string) => isNextRowOf(state, n, ONE_MARK)
   // Friday in the place's own date (add-on 0072-add67 §1): the Dhuhr row is «الجمعة», «الفرض ٢ ✦ ٤ بعدها» under it.
   const friday = isFridayYmd(ymdIn(now, tz))
   const setP = (c: PrayerChoices) => {
@@ -189,6 +221,106 @@ export function PrayerTimes() {
 
   const hijri = hijriWritten(now, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz)
   const greg = gregorianText(now, lang, { day: 'numeric', month: 'long' }, tz)
+
+  // The place, the explainer and the method's sheets: the same in both designs.
+  const sheets = (
+    <>
+      <PlaceSheet
+        open={sheet === 'place'}
+        onClose={() => setSheet(null)}
+        onPick={(p) => {
+          setPlace(p)
+          setSheet(null)
+        }}
+      />
+      <Sheet open={sheet === 'explain'} onClose={() => setSheet(null)} title={TIMES_EXPLAIN[lang].title}>
+        <TimesExplainBody
+          method={method}
+          asr={prefs.asr}
+          at={place}
+          onAdjust={() => {
+            setToAdjust(true)
+            setSheet('method')
+          }}
+        />
+      </Sheet>
+      <Sheet open={sheet === 'method'} onClose={() => setSheet(null)} title={s.methodTitle}>
+        {hint && (
+          <div className="dt-adjust-hint" data-adjust-hint={hint.country}>
+            <p className="dt-body">{s.adjustHint}</p>
+            {hint.reason && (
+              <p className="dt-row-sub" data-adjust-reason={hint.country}>
+                {fill(s.adjustHintBD, { x: num(BD_FAJR_LEAST, lang), y: num(hint.minutes, lang) })}
+              </p>
+            )}
+            <button type="button" className="dt-chip dt-adjust-go" onClick={goAdjust}>
+              {s.adjustOpen}
+            </button>
+          </div>
+        )}
+        <fieldset className="dt-choices">
+          <legend className="sr-only">{s.methodTitle}</legend>
+          <label className="dt-choice">
+            <input type="radio" name="dt-method" checked={choices.choice === 'auto'} onChange={() => setP({ ...choices, choice: 'auto' })} />
+            <span>
+              {s.methodAuto}
+              <span className="dt-row-sub">{fill(Object.keys(auto.adjust).length ? s.methodAutoForAdjust : s.methodAutoFor, { m: s.methods[auto.method] })}</span>
+              <span className="dt-row-sub">{s.methodAutoNote}</span>
+              {note && <span className="dt-row-sub" data-table-note={note}>{note === 'observed' ? s.methodTableObserved : s.methodTableNoTable}</span>}
+            </span>
+          </label>
+          {METHODS.map((m: Method) => (
+            <label key={m} className="dt-choice">
+              <input type="radio" name="dt-method" checked={choices.choice === m} onChange={() => setP({ ...choices, choice: m })} />
+              <span>{s.methods[m]}</span>
+            </label>
+          ))}
+        </fieldset>
+        <fieldset className="dt-choices">
+          <legend>{s.asrTitle}</legend>
+          {(['shafi', 'hanafi'] as const).map((a) => (
+            <label key={a} className="dt-choice">
+              <input type="radio" name="dt-asr" checked={prefs.asr === a} onChange={() => setP({ ...choices, asrChoice: a })} />
+              <span>{a === 'shafi' ? s.asrShafi : s.asrHanafi}</span>
+            </label>
+          ))}
+        </fieldset>
+        <fieldset className="dt-choices dt-adjust" id="dt-adjust" ref={adjustRef} tabIndex={-1}>
+          <legend>{s.adjustTitle}</legend>
+          <span className="dt-row-sub">{s.adjustNote}</span>
+          {MY_PRAYERS.map((k) => {
+            const n = mine[k] ?? 0
+            return (
+              <div key={k} className="dt-adjust-row" data-adjust={k}>
+                <span className="dt-adjust-name">{s.prayers[k]}</span>
+                <button type="button" className="dt-chip" aria-label={fill(s.adjustEarlier, { p: s.prayers[k] })} disabled={n <= -MY_MINUTES_MAX} onClick={() => setMine(k, -1)}>
+                  −
+                </button>
+                <output className="dt-adjust-n" aria-live="polite" aria-label={`${s.prayers[k]} ${signed(n)}`}>
+                  <bdi dir="ltr">{signed(n)}</bdi>
+                </output>
+                <button type="button" className="dt-chip" aria-label={fill(s.adjustLater, { p: s.prayers[k] })} disabled={n >= MY_MINUTES_MAX} onClick={() => setMine(k, 1)}>
+                  +
+                </button>
+              </div>
+            )
+          })}
+          <button type="button" className="dt-textbtn dt-adjust-reset" disabled={!Object.keys(mine).length} onClick={() => setP({ ...choices, mine: {} })}>
+            {s.adjustReset}
+          </button>
+        </fieldset>
+      </Sheet>
+    </>
+  )
+
+  if (TimesPremium)
+    return (
+      <Suspense fallback={null}>
+        <TimesPremium
+          v={{ place, placeName, state, now, t, tz, friday, choices, prefs, setSheet, isCurrentRow, bells, push, toggleBell, bellMsg, adhanOf, anyAdhan, playing, playAdhan, sheets }}
+        />
+      </Suspense>
+    )
 
   return (
     <Screen title={s.timesTitle}>
@@ -237,7 +369,7 @@ export function PrayerTimes() {
             {SIX.map((n) => (
               <div
                 key={n}
-                className={`dt-time${state.next.name === n && state.next.at.getTime() === state.today[n].getTime() ? ' is-next' : ''}${isCurrentRow(n) ? ' is-current' : ''}${sunanLine(n, lang, friday) ? ' has-sunan' : ''}`}
+                className={`dt-time${isNextRow(n) ? ' is-next' : ''}${isCurrentRow(n) ? ' is-current' : ''}${sunanLine(n, lang, friday) ? ' has-sunan' : ''}`}
               >
                 <span className="dt-time-name" data-row-name={n}>
                   <span className="dt-time-title">
@@ -338,91 +470,7 @@ export function PrayerTimes() {
       )}
       <Privacy>{s.privacyTimes}</Privacy>
 
-      <PlaceSheet
-        open={sheet === 'place'}
-        onClose={() => setSheet(null)}
-        onPick={(p) => {
-          setPlace(p)
-          setSheet(null)
-        }}
-      />
-      <Sheet open={sheet === 'explain'} onClose={() => setSheet(null)} title={TIMES_EXPLAIN[lang].title}>
-        <TimesExplainBody
-          method={method}
-          asr={prefs.asr}
-          at={place}
-          onAdjust={() => {
-            setToAdjust(true)
-            setSheet('method')
-          }}
-        />
-      </Sheet>
-      <Sheet open={sheet === 'method'} onClose={() => setSheet(null)} title={s.methodTitle}>
-        {hint && (
-          <div className="dt-adjust-hint" data-adjust-hint={hint.country}>
-            <p className="dt-body">{s.adjustHint}</p>
-            {hint.reason && (
-              <p className="dt-row-sub" data-adjust-reason={hint.country}>
-                {fill(s.adjustHintBD, { x: num(BD_FAJR_LEAST, lang), y: num(hint.minutes, lang) })}
-              </p>
-            )}
-            <button type="button" className="dt-chip dt-adjust-go" onClick={goAdjust}>
-              {s.adjustOpen}
-            </button>
-          </div>
-        )}
-        <fieldset className="dt-choices">
-          <legend className="sr-only">{s.methodTitle}</legend>
-          <label className="dt-choice">
-            <input type="radio" name="dt-method" checked={choices.choice === 'auto'} onChange={() => setP({ ...choices, choice: 'auto' })} />
-            <span>
-              {s.methodAuto}
-              <span className="dt-row-sub">{fill(Object.keys(auto.adjust).length ? s.methodAutoForAdjust : s.methodAutoFor, { m: s.methods[auto.method] })}</span>
-              <span className="dt-row-sub">{s.methodAutoNote}</span>
-              {note && <span className="dt-row-sub" data-table-note={note}>{note === 'observed' ? s.methodTableObserved : s.methodTableNoTable}</span>}
-            </span>
-          </label>
-          {METHODS.map((m: Method) => (
-            <label key={m} className="dt-choice">
-              <input type="radio" name="dt-method" checked={choices.choice === m} onChange={() => setP({ ...choices, choice: m })} />
-              <span>{s.methods[m]}</span>
-            </label>
-          ))}
-        </fieldset>
-        <fieldset className="dt-choices">
-          <legend>{s.asrTitle}</legend>
-          {(['shafi', 'hanafi'] as const).map((a) => (
-            <label key={a} className="dt-choice">
-              <input type="radio" name="dt-asr" checked={prefs.asr === a} onChange={() => setP({ ...choices, asrChoice: a })} />
-              <span>{a === 'shafi' ? s.asrShafi : s.asrHanafi}</span>
-            </label>
-          ))}
-        </fieldset>
-        <fieldset className="dt-choices dt-adjust" id="dt-adjust" ref={adjustRef} tabIndex={-1}>
-          <legend>{s.adjustTitle}</legend>
-          <span className="dt-row-sub">{s.adjustNote}</span>
-          {MY_PRAYERS.map((k) => {
-            const n = mine[k] ?? 0
-            return (
-              <div key={k} className="dt-adjust-row" data-adjust={k}>
-                <span className="dt-adjust-name">{s.prayers[k]}</span>
-                <button type="button" className="dt-chip" aria-label={fill(s.adjustEarlier, { p: s.prayers[k] })} disabled={n <= -MY_MINUTES_MAX} onClick={() => setMine(k, -1)}>
-                  −
-                </button>
-                <output className="dt-adjust-n" aria-live="polite" aria-label={`${s.prayers[k]} ${signed(n)}`}>
-                  <bdi dir="ltr">{signed(n)}</bdi>
-                </output>
-                <button type="button" className="dt-chip" aria-label={fill(s.adjustLater, { p: s.prayers[k] })} disabled={n >= MY_MINUTES_MAX} onClick={() => setMine(k, 1)}>
-                  +
-                </button>
-              </div>
-            )
-          })}
-          <button type="button" className="dt-textbtn dt-adjust-reset" disabled={!Object.keys(mine).length} onClick={() => setP({ ...choices, mine: {} })}>
-            {s.adjustReset}
-          </button>
-        </fieldset>
-      </Sheet>
+      {sheets}
     </Screen>
   )
 }
@@ -510,7 +558,7 @@ function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerSt
 /** «وما بعد منتصف الليل؟» (go.md §1, CLAUDE.md §3 rule 11): the badge and the fixed sentence of rule 11, then each
  *  sheikh's saying in his own words with its link, Ibn Baz then Ibn Uthaymeen, no choice of ours — the box the lessons
  *  and the names use (NameKhilafBox), from data/disputed-views.json («وقت العشاء بعد منتصف الليل»). Folded. */
-function IshaAfterMidnight() {
+export function IshaAfterMidnight() {
   const { lang } = useI18n()
   const pn = PRAYER_NOW[lang]
   const place = ISHA_DIFFER
@@ -525,7 +573,7 @@ function IshaAfterMidnight() {
 
 /** The line under a prayer's name (add-on 0072-add59), as the large times widget writes it: the fard in lapis
  *  (--primary), the sunnahs before and after in the dark gold (--gold-dark, AA); read aloud after the time instead. */
-function SunanLineView({ prayer, friday }: { prayer: string; friday: boolean }) {
+export function SunanLineView({ prayer, friday }: { prayer: string; friday: boolean }) {
   const { lang } = useI18n()
   const line = sunanLine(prayer, lang, friday)
   if (!line) return null
@@ -545,7 +593,7 @@ function SunanLineView({ prayer, friday }: { prayer: string; friday: boolean }) 
  *  Baz's fatwa 1432 on its site. Each hadith by its HadeethEnc title (the interface's language where our data has it,
  *  else the Arabic one), with its attribution and grade in HadeethEnc's own words; the fatwa by its number and series,
  *  not its title (sunan.ts SUNAN_SOURCES). The separators by the app's rule: «✦» in an Arabic line (arabic-marks.ts). */
-function SunanSources() {
+export function SunanSources() {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const su = WIDGET_STRINGS[lang].sunan
@@ -643,7 +691,7 @@ function SunanSources() {
   )
 }
 
-function Forbidden({ today, now, t }: { today: DayTimes; now: Date; t: (d: Date) => string }) {
+export function Forbidden({ today, now, t }: { today: DayTimes; now: Date; t: (d: Date) => string }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const [src, setSrc] = useState(false)
@@ -751,7 +799,7 @@ export function Row({
 }
 
 /** The adhan's button: a speaker to play, a square to stop. */
-function AdhanIcon({ on }: { on: boolean }) {
+export function AdhanIcon({ on }: { on: boolean }) {
   return (
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
       {on ? (
@@ -768,7 +816,7 @@ function AdhanIcon({ on }: { on: boolean }) {
 }
 
 /** The board's bell: gold when on, crossed and faint when off. */
-function BellIcon({ on }: { on: boolean }) {
+export function BellIcon({ on }: { on: boolean }) {
   return (
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
       {on ? (

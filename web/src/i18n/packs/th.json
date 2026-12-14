@@ -3508,5 +3508,11 @@
   "groupPeople": "กับผู้คน",
   "fromEnc": "จากสารานุกรมหะดีษ",
   "moreInTopic": "อัซการอื่น ๆ ในหัวข้อนี้"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "ซะฮูรและอิฟฏอร",
+  "allTimes": "เวลาทั้งหมด",
+  "monthCard": "เวลาละหมาด {m}",
+  "wholeMonth": "ทั้งเดือน"
  }
 }

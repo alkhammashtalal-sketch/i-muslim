@@ -35,7 +35,8 @@
 .dt-time-at {
   flex: none;
 }
-/* The current prayer's row: a gold edge on the start side, and «الآن» after its name; the next keeps its lapis tint. */
+/* The current prayer's row: a gold edge on the start side, and «الآن» after its name; the next keeps its lapis tint
+   (row-marks.ts; in the premium build, VITE_POLISH_TIMES, the tint waits until no row is current). */
 .dt-time.is-current {
   border-inline-start: 3px solid var(--gold-dark);
 }

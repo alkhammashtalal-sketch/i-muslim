@@ -3682,5 +3682,11 @@
   "groupPeople": "Con gli altri",
   "fromEnc": "Dall’Enciclopedia degli hadith",
   "moreInTopic": "Altri adhkar su questo tema"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suhur e iftar",
+  "allTimes": "Tutti gli orari",
+  "monthCard": "Orari della preghiera — {m}",
+  "wholeMonth": "L'intero mese"
  }
 }

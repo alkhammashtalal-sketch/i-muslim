@@ -3519,5 +3519,11 @@
   "groupPeople": "له خلکو سره",
   "fromEnc": "د احادیثو له پوهنغونډ څخه",
   "moreInTopic": "په دې موضوع کې نور اذکار"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "پېشمنی او روژه ماتی",
+  "allTimes": "ټول وختونه",
+  "monthCard": "د {m} د لمانځه وختونه",
+  "wholeMonth": "ټوله میاشت"
  }
 }

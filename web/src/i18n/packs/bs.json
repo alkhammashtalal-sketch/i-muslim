@@ -3568,5 +3568,11 @@
   "groupPeople": "S ljudima",
   "fromEnc": "Iz Enciklopedije hadisa",
   "moreInTopic": "Još zikrova o ovoj temi"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Sehur i iftar",
+  "allTimes": "Sva vremena",
+  "monthCard": "Namaska vremena — {m}",
+  "wholeMonth": "Cijeli mjesec"
  }
 }

@@ -3503,5 +3503,11 @@
   "groupPeople": "人々と",
   "fromEnc": "ハディース百科事典から",
   "moreInTopic": "このテーマの他のズィクル"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "スフールとイフタール",
+  "allTimes": "すべての時刻",
+  "monthCard": "{m}の礼拝時刻",
+  "wholeMonth": "1か月分"
  }
 }

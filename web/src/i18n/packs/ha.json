@@ -3583,5 +3583,11 @@
   "groupPeople": "Tare da mutane",
   "fromEnc": "Daga Kundin Hadisai",
   "moreInTopic": "Wasu zikirai a kan wannan maudu'i"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Sahur da buda baki",
+  "allTimes": "Duk lokuta",
+  "monthCard": "Lokutan sallah — {m}",
+  "wholeMonth": "Watan baki ɗaya"
  }
 }

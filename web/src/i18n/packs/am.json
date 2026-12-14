@@ -3519,5 +3519,11 @@
   "groupPeople": "ከሰዎች ጋር",
   "fromEnc": "ከሐዲስ ኢንሳይክሎፒዲያ",
   "moreInTopic": "በዚህ ርዕስ ላይ ሌሎች አዝካር"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "ሱሑር እና ኢፍጣር",
+  "allTimes": "ሁሉም ሰዓቶች",
+  "monthCard": "የ{m} የሶላት ሰዓቶች",
+  "wholeMonth": "ሙሉ ወሩ"
  }
 }

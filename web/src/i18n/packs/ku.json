@@ -3520,5 +3520,11 @@
   "groupPeople": "لەگەڵ خەڵک",
   "fromEnc": "لە ئینسایکلۆپیدیای فەرموودەکانەوە",
   "moreInTopic": "زیکری تر لەم بابەتەدا"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "پارشێو و بەربانگ",
+  "allTimes": "هەموو کاتەکان",
+  "monthCard": "کاتەکانی نوێژی {m}",
+  "wholeMonth": "هەموو مانگەکە"
  }
 }

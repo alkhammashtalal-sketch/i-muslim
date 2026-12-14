@@ -3518,5 +3518,11 @@
   "groupPeople": "با مردم",
   "fromEnc": "از دانشنامهٔ احادیث",
   "moreInTopic": "اذکار دیگر در این موضوع"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "سحری و افطار",
+  "allTimes": "همهٔ اوقات",
+  "monthCard": "اوقات نماز {m}",
+  "wholeMonth": "کل ماه"
  }
 }

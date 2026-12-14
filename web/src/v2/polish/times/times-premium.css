@@ -1,0 +1,924 @@
+/* The premium times, month and Ramadan screens (relay/w1/topics/times-premium.md B12; the board
+ * design-audit/times/models_final.html and its shots), read only with their lazy chunks in a build with
+ * VITE_POLISH_TIMES=on. The frame is the premium pages' (polish/empty/PremiumPage.tsx and premium-empty.css: the painted
+ * header, the paper by day and the lapis by night). Sizes in rem, so the phone's text size reaches every text; 13 px the
+ * smallest text, 44 px the smallest target; on the paper the ink 15:1, the lapis 10.6:1, the muted 5.6:1, the dark gold
+ * 5.3:1; by night the cream on the lapis 12:1 and the gold 8:1 (AA). Every card is positioned, so the night page's stars
+ * (TimeLayers.tsx PageStars) stay under it. */
+
+.tp {
+  --tp-ink: #1d1914;
+  --tp-muted: #5f574b;
+  --tp-lapis: #1e3a6b;
+  --tp-gold: #c9a24a;
+  --tp-gold-d: #795d24;
+  --tp-friday: #1e5b8a;
+  --tp-hair: rgba(201, 162, 74, 0.45);
+  --tp-card: linear-gradient(180deg, rgba(255, 252, 243, 0.92), rgba(250, 242, 224, 0.88));
+  --tp-frame: inset 0 0 0 1px #c9a24a, inset 0 0 0 3px rgba(255, 252, 243, 0.9), inset 0 0 0 3.6px rgba(30, 58, 107, 0.3), 0 3px 10px rgba(90, 60, 10, 0.12);
+  display: flex;
+  flex-direction: column;
+  color: var(--tp-ink);
+}
+.pe[data-light='night'] .tp {
+  --tp-ink: #efe3c4;
+  --tp-muted: #c4b994;
+  --tp-lapis: #efdba6;
+  --tp-gold-d: #e2c27c;
+  --tp-friday: #9cc8ee;
+  --tp-hair: rgba(201, 162, 74, 0.3);
+  --tp-card: linear-gradient(180deg, rgba(24, 42, 82, 0.96), rgba(16, 30, 62, 0.96));
+  --tp-frame: inset 0 0 0 1px rgba(201, 162, 74, 0.8), inset 0 0 0 3px rgba(14, 27, 54, 0.9), inset 0 0 0 3.6px rgba(201, 162, 74, 0.35), 0 3px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* ── The place and the date, under the header ── */
+.tp-place {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 12px;
+  margin: 0 2px 10px;
+  font-size: 0.84375rem;
+  line-height: 1.5;
+  color: var(--tp-muted);
+}
+.tp-place-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--tp-lapis);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tp-place-btn svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+}
+.tp-muted {
+  color: var(--tp-muted);
+  font-weight: 500;
+}
+
+/* ── «الصلاة القادمة»: the widget's sky (HeroSky.tsx), as tall as the board's 728 × 330 or more with a larger text ── */
+.tp-hero {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  margin: 0 0 12px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #16306a url('/art/sky-lapis.png') center top / 154% auto;
+  box-shadow:
+    0 0 0 1px rgba(201, 162, 74, 0.75),
+    0 6px 16px rgba(20, 30, 60, 0.22);
+  color: #fbf0d2;
+}
+.tp-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(180deg, rgba(96, 140, 212, 0.62), rgba(170, 200, 238, 0.45));
+}
+.tp-hero.is-night::before {
+  background: radial-gradient(ellipse 71% 91% at 22% 18%, rgba(80, 110, 190, 0.3), rgba(4, 9, 28, 0.42));
+}
+[dir='ltr'] .tp-hero.is-night::before {
+  background: radial-gradient(ellipse 71% 91% at 78% 18%, rgba(80, 110, 190, 0.3), rgba(4, 9, 28, 0.42));
+}
+/* the board's double gold rule round the card */
+.tp-hero::after {
+  content: '';
+  position: absolute;
+  inset: 3.4px;
+  z-index: 3;
+  border: 0.9px solid #d4b062;
+  border-radius: 17px;
+  outline: 0.5px solid rgba(212, 176, 98, 0.75);
+  outline-offset: -3.6px;
+  pointer-events: none;
+}
+.tp-sky {
+  position: absolute;
+  inset: auto 0 0;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 728 / 330;
+}
+/* the words at the start side, clear of the path's third (13.74% of the width is the board's 100 lower units). The
+   board's proportion is the words' own, at least: with the largest text they grow and the card with them, the sky
+   staying at its foot (a ratio on the clipped card itself would hold it and let the words run onto the path) */
+.tp-hero-words {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 728 / 330;
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 13px 22px 13.74%;
+  text-align: start;
+}
+.tp-hero-words p {
+  margin: 0;
+}
+.tp-hero-label {
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #fff3d6;
+  text-shadow: 0 1px 3px rgba(5, 12, 35, 0.55);
+}
+.tp-hero.is-night .tp-hero-label {
+  color: #e8d8ad;
+}
+.tp-hero-name {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 2.4375rem;
+  line-height: 1.12;
+  color: #fffaf0;
+  filter: drop-shadow(0 2px 5px rgba(20, 40, 90, 0.35));
+}
+/* by night the name from cream to gold (§ز 5) */
+.tp-hero.is-night .tp-hero-name {
+  background: linear-gradient(180deg, #fff8e4 15%, #f1d391 85%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 2px 6px rgba(5, 10, 30, 0.45));
+}
+.tp-hero-line {
+  margin-top: 2px !important;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #f8f1dc;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 3px rgba(5, 12, 35, 0.55);
+}
+
+/* the drawn star between the time and «in …» where the app's separator is «✦» (iOS draws the character as a box in
+   the Arabic font): the same four-point star, in the line's colour, on the digits' middle */
+.tp-hero-sep {
+  display: inline-block;
+  width: 0.62em;
+  height: 0.62em;
+  margin: 0 0.42em;
+  vertical-align: -0.02em;
+}
+
+/* ── The quiet strip under the card: the wait, Duha, the forbidden window now, rule 11 ── */
+.tp-strip {
+  position: relative;
+  margin: -2px 4px 12px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+.tp-strip p {
+  margin: 0 0 4px;
+}
+.tp-strip-line {
+  font-weight: 600;
+  color: var(--tp-lapis);
+}
+.tp-strip-line.is-wait {
+  color: var(--tp-gold-d);
+}
+.tp-strip-sub {
+  color: var(--tp-muted);
+}
+.tp-strip-forbidden {
+  padding: 6px 10px;
+  border-radius: 12px;
+  background: rgba(250, 226, 168, 0.45);
+  color: var(--tp-ink);
+}
+.pe[data-light='night'] .tp-strip-forbidden {
+  background: rgba(201, 162, 74, 0.18);
+}
+.tp-strip .dt-differ summary {
+  color: var(--tp-lapis);
+}
+
+/* ── Cards ── */
+.tp-card {
+  position: relative;
+  margin: 0 0 12px;
+  border-radius: 18px;
+  background: var(--tp-card);
+  box-shadow: var(--tp-frame);
+  overflow: hidden;
+}
+.tp-pad {
+  padding: 16px;
+}
+.tp-lead {
+  margin: 0 0 12px;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+.tp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 22px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+  color: #fbf0d2;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tp-note {
+  position: relative;
+  margin: 0 4px 12px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--tp-muted);
+}
+.tp-note p {
+  margin: 0;
+}
+.tp-sec {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 10px 2px 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--tp-gold-d);
+}
+.tp-sec .pe-medal {
+  flex: none;
+}
+
+/* ── The six rows ── */
+.tp-rows {
+  padding: 4px 0;
+}
+.tp-pr {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 62px;
+  padding: 8px 14px;
+  border-bottom: 1px solid var(--tp-hair);
+}
+.tp-pr-name {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.tp-pr-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 8px;
+}
+.tp-pr-word {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.45;
+  color: var(--tp-ink);
+}
+.tp-pr .dt-sunan {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--tp-muted);
+}
+.tp-pr .dt-sunan-fard {
+  color: var(--tp-lapis);
+}
+.tp-pr .dt-sunan-side {
+  color: var(--tp-gold-d);
+}
+.tp-pr-at {
+  flex: none;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--tp-ink);
+  font-variant-numeric: tabular-nums;
+}
+/* the current prayer alone (B12 item 1): the gold edge at the start side, a light gold wash, «الآن» and its line */
+.tp-pr.is-current {
+  background: linear-gradient(to left, rgba(201, 162, 74, 0.2), rgba(201, 162, 74, 0.06));
+}
+[dir='ltr'] .tp-pr.is-current {
+  background: linear-gradient(to right, rgba(201, 162, 74, 0.2), rgba(201, 162, 74, 0.06));
+}
+.tp-pr.is-current::before {
+  content: '';
+  position: absolute;
+  inset-block: 8px;
+  inset-inline-start: 0;
+  width: 3px;
+  border-radius: 2px;
+  background: #c9a24a;
+}
+.tp-now {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 0 9px;
+  border-radius: 11px;
+  background: #c9a24a;
+  color: #1b2f57;
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.tp-now-soft {
+  margin-top: 4px;
+  align-self: flex-start;
+  background: rgba(201, 162, 74, 0.3);
+  color: var(--tp-ink);
+}
+.tp-pr-ends {
+  margin-top: 2px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--tp-gold-d);
+}
+/* the adhan and the bell at the row's end: 44 to touch, the bell that is on in a gold disc */
+.tp-ic {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: rgba(121, 93, 36, 0.8);
+  cursor: pointer;
+}
+.tp-ic.is-on {
+  color: #1e3a6b;
+  background: radial-gradient(circle closest-side, rgba(201, 162, 74, 0.24) 0 92%, transparent 96%);
+}
+.pe[data-light='night'] .tp-ic {
+  color: rgba(239, 219, 166, 0.7);
+}
+.pe[data-light='night'] .tp-ic.is-on {
+  color: #14254a;
+  background: radial-gradient(circle closest-side, #d8b866 0 92%, transparent 96%);
+}
+.tp-rows .dt-source {
+  position: relative;
+  border-top: 0;
+  padding-inline: 14px;
+  color: var(--tp-muted);
+}
+
+/* ── Lists under the rows (suhoor, the forbidden windows, the method) ── */
+.tp-list {
+  padding: 2px 0;
+}
+.tp-row,
+.tp-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 56px;
+  padding: 8px 14px;
+  border: 0;
+  border-bottom: 1px solid var(--tp-hair);
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+.tp-row:last-child,
+.tp-link:last-child,
+.tp-pr:last-of-type {
+  border-bottom: 0;
+}
+.tp-link {
+  cursor: pointer;
+}
+.tp-link > svg {
+  flex: none;
+  color: var(--tp-lapis);
+}
+[dir='ltr'] .tp-link > svg,
+[dir='ltr'] .tp-month > svg {
+  transform: scaleX(-1);
+}
+.tp-mark {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background: url('../empty/art/medal.png') center / contain no-repeat;
+}
+.tp-row-text,
+.tp-link-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.tp-row-title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.55;
+  color: var(--tp-ink);
+}
+.tp-row-sub {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--tp-muted);
+}
+.tp-row-value {
+  flex: none;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.tp-forbidden-sheet .dt-card {
+  margin: 0;
+  box-shadow: none;
+}
+
+/* ── «مواقيت ديسمبر»: the lapis card ── */
+.tp-month {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 64px;
+  margin: 0 0 12px;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 3px 10px rgba(20, 35, 80, 0.25);
+  color: #fbf0d2;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.tp-month-day {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #fbf4e2;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1e3a6b;
+  font-size: 1.1875rem;
+  font-weight: 700;
+}
+.tp-month-text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.tp-month-title {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.tp-month-sub {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #ecd7a4;
+}
+.tp-month > svg {
+  flex: none;
+  color: #f0d38c;
+}
+
+/* ── The month's table (MonthPremium.tsx) ── */
+.tp-mnav {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 10px;
+}
+.tp-mnav-titles {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.tp-mnav-title {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.5;
+  color: var(--tp-lapis);
+}
+.tp-mnav-sub {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--tp-muted);
+}
+.tp-arrow {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.3);
+  color: #1e3a6b;
+  cursor: pointer;
+}
+.tp-arrow svg {
+  width: 16px;
+  height: 16px;
+}
+.tp-this {
+  position: relative;
+  align-self: center;
+  min-height: 44px;
+  margin: -4px 0 8px;
+  padding: 0 14px;
+  border: 0;
+  background: none;
+  color: var(--tp-lapis);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.tp-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.tp-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-variant-numeric: tabular-nums;
+}
+.tp-table th,
+.tp-table td {
+  padding: 0 3px;
+  text-align: center;
+  white-space: nowrap;
+}
+.tp-table thead th {
+  padding: 9px 3px 7px;
+  border-bottom: 1px solid rgba(201, 162, 74, 0.6);
+  background: rgba(201, 162, 74, 0.08);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--tp-gold-d);
+  vertical-align: bottom;
+}
+.tp-table thead th i {
+  display: block;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 0.8125rem;
+  color: var(--tp-muted);
+}
+.tp-table tbody td,
+.tp-table tbody th {
+  height: 46px;
+  border-bottom: 1px solid rgba(201, 162, 74, 0.25);
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: var(--tp-ink);
+}
+.tp-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.tp-table .tp-dd {
+  padding-inline-start: 10px;
+  text-align: start;
+}
+.tp-dd b {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.tp-dd i {
+  display: block;
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--tp-muted);
+}
+.tp-table .tp-hh {
+  color: var(--tp-gold-d);
+  font-weight: 600;
+}
+.tp-hs {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 0 6px;
+  border-radius: 7px;
+  background: #c9a24a;
+  color: #1b2f57;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.tp-table tr.is-friday .tp-dd b {
+  color: var(--tp-friday);
+}
+/* today's row in lapis, framed in gold */
+.tp-table tr.is-today > * {
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  box-shadow:
+    inset 0 1px 0 #e2c27a,
+    inset 0 -1px 0 #e2c27a;
+}
+.tp-table tr.is-today > :first-child {
+  border-start-start-radius: 10px;
+  border-end-start-radius: 10px;
+  box-shadow:
+    inset 0 1px 0 #e2c27a,
+    inset 0 -1px 0 #e2c27a;
+}
+[dir='rtl'] .tp-table tr.is-today > :first-child {
+  box-shadow:
+    inset 0 1px 0 #e2c27a,
+    inset 0 -1px 0 #e2c27a,
+    inset -1px 0 0 #e2c27a;
+}
+[dir='ltr'] .tp-table tr.is-today > :first-child {
+  box-shadow:
+    inset 0 1px 0 #e2c27a,
+    inset 0 -1px 0 #e2c27a,
+    inset 1px 0 0 #e2c27a;
+}
+.tp-table tr.is-today > :last-child {
+  border-start-end-radius: 10px;
+  border-end-end-radius: 10px;
+}
+[dir='rtl'] .tp-table tr.is-today > :last-child {
+  box-shadow:
+    inset 0 1px 0 #e2c27a,
+    inset 0 -1px 0 #e2c27a,
+    inset 1px 0 0 #e2c27a;
+}
+[dir='ltr'] .tp-table tr.is-today > :last-child {
+  box-shadow:
+    inset 0 1px 0 #e2c27a,
+    inset 0 -1px 0 #e2c27a,
+    inset -1px 0 0 #e2c27a;
+}
+.tp-table tr.is-today .tp-dd i,
+.tp-table tr.is-today .tp-hh,
+.tp-table tr.is-today.is-friday .tp-dd b {
+  color: #ecd7a4;
+}
+.tp-table tr.is-today .tp-dd b {
+  color: #fbf0d2;
+}
+
+/* ── Ramadan (RamadanPremium.tsx) ── */
+.tp-rhero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 0 8px;
+  padding: 12px;
+  border-radius: 18px;
+  background: var(--tp-card);
+  box-shadow: var(--tp-frame);
+}
+.pe[data-light='night'] .tp-rhero {
+  --tp-ink: #1d1914;
+  --tp-muted: #5f574b;
+  --tp-lapis: #1e3a6b;
+  --tp-gold-d: #795d24;
+  background: linear-gradient(180deg, #fbf5e6, #f3e8cf);
+  box-shadow: inset 0 0 0 1px #c9a24a, inset 0 0 0 3px rgba(255, 252, 243, 0.9), inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
+  color: var(--tp-ink);
+}
+.tp-rart {
+  flex: none;
+  width: 118px;
+  height: 121px;
+  object-fit: fill;
+  filter: drop-shadow(0 2px 4px rgba(60, 40, 10, 0.25));
+}
+.tp-rtx {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+.tp-rtx p {
+  margin: 0;
+}
+.tp-rk {
+  font-size: 0.84375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--tp-gold-d);
+}
+.tp-rlead {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--tp-ink);
+}
+.tp-rbig {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 3.625rem;
+  line-height: 1.1;
+  color: var(--tp-lapis);
+}
+.tp-rlab {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--tp-ink);
+}
+.tp-rfirst {
+  margin-top: 6px !important;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--tp-muted);
+}
+.tp-rtx .rm-big {
+  margin: 0;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  color: var(--tp-lapis);
+}
+.tp-rtx .rm-count {
+  margin-top: 6px;
+}
+.tp-court {
+  position: relative;
+  margin: 6px 6px 12px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--tp-muted);
+  text-align: center;
+}
+/* the switch: the lapis pill slides between its two choices (motion-premium.md §4, the tokens' base) */
+.tp-seg {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 0 12px;
+  padding: 4px;
+  border-radius: 26px;
+  background: var(--tp-card);
+  box-shadow: var(--tp-frame);
+}
+.tp-seg::before {
+  content: '';
+  position: absolute;
+  inset-block: 4px;
+  inset-inline-start: 4px;
+  width: calc(50% - 4px);
+  border-radius: 22px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+  transition: transform var(--motion-base, 160ms) var(--ease-enter, ease-out);
+}
+.tp-seg[data-on='1']::before {
+  transform: translateX(-100%);
+}
+[dir='ltr'] .tp-seg[data-on='1']::before {
+  transform: translateX(100%);
+}
+.tp-seg button {
+  position: relative;
+  z-index: 1;
+  min-height: 44px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 22px;
+  background: transparent;
+  color: var(--tp-lapis);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color var(--motion-base, 160ms) var(--ease-enter, ease-out);
+}
+.tp-seg button[aria-pressed='true'] {
+  color: #fbf0d2;
+}
+.tp-rn {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: var(--tp-gold-d);
+  /* 14 px: at 13 the flat top of «5» and «6» fell a device pixel apart from the other digits at 2x, off by ink */
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+.tp-table .tp-rs,
+.tp-table .tp-rf {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: var(--tp-lapis);
+}
+.tp-rf span {
+  display: inline-block;
+  min-width: 4.2em;
+  padding: 3px 6px;
+  border-radius: 8px;
+  background: rgba(201, 162, 74, 0.16);
+}
+.tp-table .tp-ri {
+  color: var(--tp-muted);
+}
+.tp-rnote {
+  position: relative;
+  margin: 0 4px 12px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--tp-muted);
+}
+.tp .rm-count .dt-muted {
+  color: var(--tp-muted);
+}
+
+/* the switch's content fades between its two choices; with «تقليل الحركة» nothing moves */
+.tp-fade {
+  animation: tp-fade var(--motion-base, 160ms) var(--ease-enter, ease-out);
+}
+@keyframes tp-fade {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .tp-seg::before,
+  .tp-seg button {
+    transition: none;
+  }
+  .tp-fade {
+    animation: none;
+  }
+}
+
+/* Ibn Baz's fatwa 11916, the page's own component, on the premium card */
+.tp-fatwa .dt-card {
+  position: relative;
+  border: 0;
+  border-radius: 18px;
+  background: var(--tp-card);
+  box-shadow: var(--tp-frame);
+  color: var(--tp-ink);
+}
+.tp-fatwa .dt-card h2,
+.tp-fatwa .dt-card h3 {
+  color: var(--tp-lapis);
+}

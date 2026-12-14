@@ -3525,5 +3525,11 @@
   "groupPeople": "Одамлар билан",
   "fromEnc": "Ҳадислар энциклопедиясидан",
   "moreInTopic": "Бу мавзудаги бошқа зикрлар"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Саҳарлик ва ифтор",
+  "allTimes": "Барча вақтлар",
+  "monthCard": "Намоз вақтлари — {m}",
+  "wholeMonth": "Бутун ой"
  }
 }

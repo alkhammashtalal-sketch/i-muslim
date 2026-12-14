@@ -3573,5 +3573,11 @@
   "groupPeople": "Pamoja na watu",
   "fromEnc": "Kutoka Ensaiklopidia ya Hadithi",
   "moreInTopic": "Adhkari zaidi kuhusu mada hii"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Daku na futari",
+  "allTimes": "Nyakati zote",
+  "monthCard": "Nyakati za swala — {m}",
+  "wholeMonth": "Mwezi mzima"
  }
 }

@@ -3644,5 +3644,11 @@
   "groupPeople": "Mit anderen",
   "fromEnc": "Aus der Hadith-Enzyklopädie",
   "moreInTopic": "Weitere Adhkar zu diesem Thema"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Suhur und Iftar",
+  "allTimes": "Alle Zeiten",
+  "monthCard": "Gebetszeiten — {m}",
+  "wholeMonth": "Der ganze Monat"
  }
 }

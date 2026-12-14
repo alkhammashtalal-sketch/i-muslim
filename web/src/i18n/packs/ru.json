@@ -3554,5 +3554,11 @@
   "groupPeople": "С людьми",
   "fromEnc": "Из Энциклопедии хадисов",
   "moreInTopic": "Другие азкары по этой теме"
+ },
+ "web/src/v2/polish/times/strings-times-premium.ts#TIMES_PREMIUM": {
+  "suhoorIftar": "Сухур и ифтар",
+  "allTimes": "Все времена",
+  "monthCard": "Время намаза — {m}",
+  "wholeMonth": "Весь месяц"
  }
 }
