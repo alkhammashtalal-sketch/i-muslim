@@ -752,3 +752,38 @@ describe('the settings name the days intended (review of 15 Dec, point 6)', () =
     expect(JSON.stringify(MY_CALENDAR_TEXT.ur)).not.toMatch(/رکھتا|رکھتی|کرتا ہوں/)
   })
 })
+
+describe('one fasting reminder an evening (review of 15 Dec, merge step 1)', () => {
+  beforeAll(() => void vi.stubEnv('VITE_POLISH_CALENDAR', 'on'))
+  afterAll(() => void vi.unstubAllEnvs())
+  it('on a season\'s night the base\'s Monday-Thursday or white days\' reminder gives way; the adhan stays; other nights keep theirs', async () => {
+    const B = await import('../../web/src/native/bells')
+    const R = await import('../../web/src/native/reminders')
+    const { planWithCalendar } = await import('../../web/src/native/calendar-plan')
+    const night = (id: number) => Math.floor((id - 1) / B.DAY_SLOTS)
+    const voluntary = (k: string) => k === 'fastBid' || k === 'fastMonThu'
+    let met = 0
+    // every evening a season falls on, two Hijri years, in Riyadh and London, with Monday-Thursday and the white days on
+    for (const place of [RIY, { lat: 51.5074, lng: -0.1278, timeZone: 'Europe/London' }])
+      for (let k = 0; k < 720; k++) {
+        const day = new Date(Date.UTC(2026, 5, 20 + k))
+        const ymd = { y: day.getUTCFullYear(), m: day.getUTCMonth() + 1, d: day.getUTCDate() }
+        if (!R.seasonFor(ymd, 0, { fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })) continue
+        const now = new Date(Date.UTC(ymd.y, ymd.m - 1, ymd.d, 6))
+        const input = { place, bells: ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now, extra: { ...R.EXTRA_DEFAULTS, fastBid: true, fastMonThu: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true } } as never as Parameters<typeof B.planAlerts>[0]
+        const base = B.planAlerts(input)
+        const out = planWithCalendar(input, {})
+        const seasonNights = new Set(out.filter((a) => a.kind === 'fastSeason').map((a) => night(a.id)))
+        // never two fasting reminders on one evening
+        for (const n of seasonNights) expect(out.filter((a) => voluntary(a.kind) && night(a.id) === n), `${place.timeZone} ${ymd.y}-${ymd.m}-${ymd.d}`).toEqual([])
+        // the base's voluntary reminders of the other nights stay, as do all the adhan alerts
+        const kept = new Set(out.map((a) => a.id))
+        for (const a of base) if (voluntary(a.kind) && !seasonNights.has(night(a.id)) && a.at <= Math.max(...out.filter((x) => !B.KINDS.slice(0, 6).includes(x.kind)).map((x) => x.at))) expect(kept.has(a.id), `${place.timeZone} ${ymd.y}-${ymd.m}-${ymd.d} ${a.kind} ${new Date(a.at).toISOString()} seasons ${[...seasonNights]} n ${night(a.id)} out ${out.length} base ${base.length}`).toBe(true)
+        expect(out.filter((a) => B.KINDS.slice(0, 6).includes(a.kind))).toEqual(base.filter((a) => B.KINDS.slice(0, 6).includes(a.kind)))
+        expect(out.length).toBeLessThanOrEqual(64)
+        if (base.some((a) => voluntary(a.kind) && seasonNights.has(night(a.id)))) met++
+      }
+    // the case really arose: a season's night that the base gave a Monday-Thursday or white days' reminder
+    expect(met).toBeGreaterThan(3)
+  })
+})

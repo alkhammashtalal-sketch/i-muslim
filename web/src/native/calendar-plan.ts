@@ -10,7 +10,7 @@
 //         an adhan's, never a bell's;
 //     (c) never more than 64.
 //   The same arbiter as B18's (v2/polish/mosques/leave-plan.ts planWithLeave), so the three can share one later.
-import { addDays, alertId, IOS_PENDING_LIMIT, planAlerts, type PlanInput, type PlannedAlert } from './bells'
+import { addDays, alertId, DAY_SLOTS, IOS_PENDING_LIMIT, planAlerts, type PlanInput, type PlannedAlert } from './bells'
 import { isBell } from './goal-budget'
 import { dayTimes, ymdIn } from '../daily/prayer'
 import { anyExtraOn, intendedReminder, remindersOfDay, seasonsOnly, withoutSeasons, SEASON_KIND } from './reminders'
@@ -80,8 +80,21 @@ export function arbitrate(base: readonly PlannedAlert[], extra: readonly Planned
   return [...taken].sort(byTime)
 }
 
-/** The settings' plan with the calendar's new alerts, in one budget of at most 64. */
+/** The civil day an alert of a day's slot belongs to (bells.ts alertId: the day's number × DAY_SLOTS + the kind's). */
+const nightOf = (id: number) => Math.floor((id - 1) / DAY_SLOTS)
+const VOLUNTARY = new Set(['fastBid', 'fastMonThu'])
+
+/** The settings' plan with the calendar's new alerts, in one budget of at most 64. One fasting reminder an evening
+ *  (review of 15 Dec): on a night a season's reminder is planned, the base's Monday-Thursday or white days' reminder of
+ *  that night gives way to it (not an adhan, so the rule allows it), and its place goes to the next alert. */
 export function planWithCalendar(input: PlanInput, cal: CalendarInput): PlannedAlert[] {
   const base = planAlerts(input)
-  return arbitrate(base, calendarAlerts(input, cal), input.now.getTime(), input.limit ?? IOS_PENDING_LIMIT)
+  const extra = calendarAlerts(input, cal)
+  const now = input.now.getTime()
+  const limit = input.limit ?? IOS_PENDING_LIMIT
+  const first = arbitrate(base, extra, now, limit)
+  const seasonNights = new Set(first.filter((a) => a.kind === SEASON_KIND).map((a) => nightOf(a.id)))
+  if (!seasonNights.size) return first
+  const rest = base.filter((a) => !(VOLUNTARY.has(a.kind) && seasonNights.has(nightOf(a.id))))
+  return rest.length === base.length ? first : arbitrate(rest, extra, now, limit)
 }
