@@ -203,6 +203,7 @@ const RUG_LEN = Math.hypot(...mid(COURT.rugPx[2], COURT.rugPx[3]).map((v, i) => 
 
 for (const d of DEVICES)
   test(`${d.key}: the prayer figure on the painted rug, through the calibrated camera`, async ({ page }) => {
+    test.skip(process.env.PAINTED === '1', 'the approved scene: a build without VITE_LESSONS_PAINTED')
     const rug = rugWorld()
     const zs = [rug[0][2], rug[2][2]], xs = [rug[0][0], rug[1][0]]
     const inRug = (p: number[]) => p[0] >= Math.min(...xs) && p[0] <= Math.max(...xs) && p[2] >= zs[0] && p[2] <= zs[1]
@@ -265,6 +266,7 @@ for (const d of DEVICES)
   })
 
 test('between two poses: the camera and the painting do not move, frame by frame (1.5 s)', async ({ page }) => {
+  test.skip(process.env.PAINTED === '1', 'the approved scene: a build without VITE_LESSONS_PAINTED (the painted one zooms)')
   const d = DEVICES[0]
   await open(page, d, 'ar', 'day', 'prayer', 4, { prayer: 'fajr', probe: true, still: false })
   await page.waitForTimeout(1800)
@@ -301,4 +303,153 @@ test('between two poses: the camera and the painting do not move, frame by frame
   for (const b of during) expect(b.equals(before), 'the painting’s patch unchanged mid-move').toBe(true)
   await expect(page.locator('#lsn-prayer .stage .cap')).toBeVisible()
   if (SHOTS) fs.appendFileSync(path.join(SHOTS, 'calibration.txt'), `mid-move (stand → ruku): ${frames.length} frames, ${new Set(frames).size} camera/painting placing; ${during.length} patches identical\n`)
+})
+
+// ── the painted figure (add-on 00:40ب, awaiting Talal's approval): a build with VITE_LESSONS_PAINTED=on as well ────────
+// (a) standing and prostration at the approved model's stage size (406 × 351) against its shots (painted/shot-stand.png,
+//     shot-sujud.png): the figure's box found the same way in both, the shot against the same stage with the figure
+//     hidden, within 12 px; and rukuʿ, sitting, the tashahhud and the taslim drawn on the rug;
+// (b) every frame of a move (stand → rukuʿ → sujud): the painting behind on the camera's own window (the painted rug
+//     where the hidden rug is, ≤ 1 px), the window moving smoothly, the feet on the rug;
+// (c) in sujud the forehead inside the painted rug.
+// (d) 60 frames a second on an iPhone 12 waits for Talal's device.
+//   VITE_POLISH_LESSONS=on VITE_LESSONS_PAINTED=on npx vite --port 5593; PAINTED=1 BASE_URL=… npx playwright test …
+// the approved model's folder: in this checkout, or in the main one when this runs from a worktree (.claude/worktrees/…)
+const REF = [import.meta.dirname, '../..', '../../../../..'].map((up, i) => (i ? path.resolve(import.meta.dirname, up, 'relay/w1/0072-review-queue/design-audit/lessons/painted') : '')).find((d) => d && fs.existsSync(d)) ?? ''
+test.describe('the painted figure', () => {
+  test.skip(process.env.PAINTED !== '1', 'a build with VITE_LESSONS_PAINTED=on (PAINTED=1)')
+
+  /** The figure's box on a shot of the stage at twice its size: where the shot differs from the same stage with the
+   *  figure hidden (rows and columns with at least 4 such pixels; the frame's rounded corners and the band of the model's
+   *  caption, its darkened lower sixth, left out). Drawn at their own size, unscaled. */
+  async function figureBox(page: Page, shot: Buffer, bare: Buffer, skip: number[][]) {
+    return page.evaluate(
+      async ([a, b, skip]) => {
+        const load = (src: string) => new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src }))
+        const [ia, ib] = await Promise.all([load(a), load(b)])
+        const W = Math.min(ia.naturalWidth, ib.naturalWidth), H = Math.min(ia.naturalHeight, ib.naturalHeight), M = 44
+        const px = (im: HTMLImageElement) => {
+          const c = Object.assign(document.createElement('canvas'), { width: W, height: H })
+          const g = c.getContext('2d')!
+          g.drawImage(im, 0, 0)
+          return g.getImageData(0, 0, W, H).data
+        }
+        const da = px(ia), db = px(ib)
+        const cols = new Array(W).fill(0), rows = new Array(H).fill(0)
+        for (let y = M; y < H - M; y++)
+          for (let x = M; x < W - M; x++) {
+            if (skip.some(([l, t, r, bt]) => x >= l && x <= r && y >= t && y <= bt)) continue
+            const i = (y * W + x) * 4
+            if (Math.abs(da[i] - db[i]) + Math.abs(da[i + 1] - db[i + 1]) + Math.abs(da[i + 2] - db[i + 2]) > 120) {
+              cols[x]++
+              rows[y]++
+            }
+          }
+        const x0 = cols.findIndex((n) => n >= 4), x1 = W - 1 - [...cols].reverse().findIndex((n) => n >= 4)
+        const y0 = rows.findIndex((n) => n >= 4), y1 = H - 1 - [...rows].reverse().findIndex((n) => n >= 4)
+        return [x0, y0, x1, y1]
+      },
+      [`data:image/png;base64,${shot.toString('base64')}`, `data:image/png;base64,${bare.toString('base64')}`, skip] as const,
+    )
+  }
+
+  async function openPainted(page: Page, step: number, still = true) {
+    await page.addInitScript(() => ((window as unknown as { __snap: boolean }).__snap = true))
+    await open(page, DEVICES[0], 'ar', 'day', 'prayer', step, { prayer: 'fajr', probe: true, still })
+    expect(await page.evaluate(() => !!(window as unknown as { __lessonProbe: { court(): { Outline?: unknown } } }).__lessonProbe.court().Outline), 'the painted figure is on').toBe(true)
+  }
+
+  test('(a) standing and sujud at the model’s stage size (406 × 350): the figure where the approved shots have it (±12 px)', async ({ page }) => {
+    test.skip(!REF, 'the approved model’s shots (relay/…/lessons/painted) are not on this machine')
+    const lines: string[] = []
+    for (const [step, pose, ref] of [[4, 'stand', 'shot-stand.png'], [8, 'sujud', 'shot-sujud.png']] as const) {
+      await openPainted(page, step)
+      await page.addStyleTag({ content: '.lp #main .lsn .stage { width: 406px !important; height: 350px !important; margin: 0 auto !important; border-radius: 0 !important } .lp #main .lsn .stage::before, .lp #main .lsn .stage::after, .lp #main .lsn .stage > :not(.stage-canvas) { display: none !important }' })
+      await page.waitForTimeout(700)
+      const stage = page.locator('#lsn-prayer .stage')
+      await stage.evaluate((x) => x.scrollIntoView({ block: 'center' }))
+      await page.waitForTimeout(300)
+      const ours = await stage.screenshot()
+      await page.addStyleTag({ content: '#lsn-prayer .stage canvas { visibility: hidden !important }' })
+      await page.waitForTimeout(100)
+      const bare = await stage.screenshot()
+      if (SHOTS) fs.writeFileSync(path.join(SHOTS, `painted-${pose}-bare.png`), bare)
+      const want = await figureBox(page, fs.readFileSync(path.join(REF, ref)), bare, [[0, 576, 812, 702]])
+      const got = await figureBox(page, ours, bare, [[0, 576, 812, 702]])
+      // in the stage's CSS pixels (the shots are at twice the size)
+      const d = want.map((v, i) => Math.abs(v - got[i]) / 2)
+      lines.push(`(a) ${pose}: the model's box ${want.map((v) => v / 2).join(',')} ours ${got.map((v) => v / 2).join(',')} (css px), off ${d.map((v) => v.toFixed(1)).join('/')}`)
+      for (const v of d) expect(v, `${pose}: the figure's box against ${ref}`).toBeLessThanOrEqual(12)
+      if (SHOTS) fs.writeFileSync(path.join(SHOTS, `painted-${pose}-406x351.png`), ours)
+    }
+    if (SHOTS) fs.appendFileSync(path.join(SHOTS, 'painted.txt'), `${lines.join('\n')}\n`)
+  })
+
+  test('(a) the other poses on the rug, (c) the forehead inside the painted rug', async ({ page }) => {
+    const rug = rugWorld(1.44, 0.26)
+    const zs = [rug[0][2], rug[2][2]], xs = [rug[0][0], rug[1][0]]
+    const inRug = (p: number[]) => p[0] >= Math.min(...xs) && p[0] <= Math.max(...xs) && p[2] >= zs[0] && p[2] <= zs[1]
+    const lines: string[] = []
+    for (const [step, pose] of [[4, 'stand'], [6, 'ruku'], [8, 'sujud'], [9, 'sit'], [13, 'tashahhud'], [16, 'taslim']] as const) {
+      await openPainted(page, step)
+      await page.waitForTimeout(400)
+      const r = await probe(page, rug)
+      const errs = r.corners.map((c, i) => Math.hypot(c[0] - COURT.rugPx[i][0], c[1] - COURT.rugPx[i][1]))
+      for (const e of errs) expect(e, `${pose}: rug corner`).toBeLessThanOrEqual(12)
+      const bg = backgroundFor(r.win, r.stage.w)
+      expect(r.stage.bgPos.split(' ').map(parseFloat)).toEqual(bg.position.split(' ').map((v) => expect.closeTo(parseFloat(v), 1)))
+      for (const s of ['R', 'L'] as const) expect(inRug(r.feet[s].ball), `${pose}: ${s} foot on the rug`).toBe(true)
+      if (pose === 'sujud') expect(inRug(r.headLow), '(c) the forehead inside the painted rug').toBe(true)
+      lines.push(`${pose}: corners ${errs.map((e) => e.toFixed(2)).join('/')} px, window ${Math.round(r.win.x0)},${Math.round(r.win.y0)} ${Math.round(r.win.w)}×${Math.round(r.win.h)}${pose === 'sujud' ? `, forehead z ${r.headLow[2].toFixed(3)} in [${zs.map((z) => z.toFixed(3)).join(', ')}]` : ''}`)
+      await shot(page, `painted-${DEVICES[0].key}-ar-day-${pose}`)
+    }
+    if (SHOTS) fs.appendFileSync(path.join(SHOTS, 'painted.txt'), `(a, c) ${lines.join('\n  ')}\n`)
+  })
+
+  test('(b) every frame of a move: the painting on the camera’s window, moving smoothly, the feet on the rug', async ({ page }) => {
+    await page.addInitScript(() => ((window as unknown as { __snap: boolean }).__snap = false))
+    await open(page, DEVICES[0], 'ar', 'day', 'prayer', 4, { prayer: 'fajr', probe: true, still: false })
+    await page.waitForTimeout(1500)
+    const rug = rugWorld(1.44, 0.26)
+    await page.evaluate(() => {
+      type Cam = { view: { offsetX: number; offsetY: number; width: number; height: number } | null }
+      const P = (window as unknown as { __lessonProbe: { companion(): { camera: Cam; measure(): { feet: Record<'R' | 'L', { B: { x: number; z: number } }> } } } }).__lessonProbe
+      const w = window as unknown as { __frames: number[][] }
+      w.__frames = []
+      const t0 = performance.now()
+      const tick = () => {
+        const c = P.companion()
+        const v = c.camera.view!
+        const st = document.querySelector('#lsn-prayer .stage') as HTMLElement
+        const cs = getComputedStyle(st)
+        const [bw] = cs.backgroundSize.split(' ').map(parseFloat)
+        const [bx, by] = cs.backgroundPosition.split(' ').map(parseFloat)
+        // the painting's window read back from its CSS alone (its scale from its drawn width), beside the camera's
+        const kb = bw / 2336
+        const m = c.measure()
+        w.__frames.push([v.offsetX, v.offsetY, v.width, -bx / kb, -by / kb, st.clientWidth / kb, m.feet.R.B.x, m.feet.R.B.z, m.feet.L.B.x, m.feet.L.B.z])
+        if (performance.now() - t0 < 4200) requestAnimationFrame(tick)
+      }
+      requestAnimationFrame(tick)
+    })
+    await page.locator('#lsn-prayer nav.stepper > .btn.primary').click()
+    await page.waitForTimeout(1800)
+    await page.locator('#lsn-prayer nav.stepper > .btn.primary').click() // rukuʿ → its rising
+    await page.waitForTimeout(2600)
+    const frames = await page.evaluate(() => (window as unknown as { __frames: number[][] }).__frames)
+    expect(frames.length).toBeGreaterThan(60)
+    const zs = [rug[0][2], rug[2][2]], xs = [rug[0][0], rug[1][0]]
+    let worstBg = 0, worstStep = 0
+    for (let i = 0; i < frames.length; i++) {
+      const [ox, oy, ow, bx0, by0, bw0, rx, rz, lx, lz] = frames[i]
+      worstBg = Math.max(worstBg, Math.abs(ox - bx0), Math.abs(oy - by0), Math.abs(ow - bw0))
+      for (const [x, z] of [[rx, rz], [lx, lz]]) expect(x >= Math.min(...xs) && x <= Math.max(...xs) && z >= zs[0] && z <= zs[1], `frame ${i}: a foot off the rug`).toBe(true)
+      if (i) worstStep = Math.max(worstStep, Math.abs(ox - frames[i - 1][0]), Math.abs(oy - frames[i - 1][1]), Math.abs(frames[i][2] - frames[i - 1][2]))
+    }
+    // the painting where the camera looks, to a pixel of the painting (about a third of a screen pixel)
+    expect(worstBg, 'the painting on the camera’s window').toBeLessThanOrEqual(1.5)
+    // smooth: no frame moves the window by more than 40 of the painting's pixels (about 12 on the screen)
+    expect(worstStep, 'the window’s largest step between two frames').toBeLessThanOrEqual(40)
+    if (SHOTS) fs.appendFileSync(path.join(SHOTS, 'painted.txt'), `(b) ${frames.length} frames: painting vs camera window ≤ ${worstBg.toFixed(2)} px of the painting, largest step ${worstStep.toFixed(1)}, feet on the rug in every frame\n`)
+  })
 })

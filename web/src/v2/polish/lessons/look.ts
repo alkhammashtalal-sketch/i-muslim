@@ -4,8 +4,12 @@
 import { createContext } from "react";
 import type { Light } from "../../home/wcard/wcard-model";
 
-/** The lesson's look in the premium frame: the time's light (the widget's SkyLight state). */
-export type LessonLook = { light: Light };
+/** The painted figure's look (add-on 00:40ب, awaiting Talal's approval), in a build with VITE_LESSONS_PAINTED=on only:
+ *  three.js's OutlineEffect, loaded by the frame in its own chunk and handed to the prayer lesson's figure. */
+export type LessonPainted = { Outline: unknown };
+
+/** The lesson's look in the premium frame: the time's light (the widget's SkyLight state), and the painted figure. */
+export type LessonLook = { light: Light; painted?: LessonPainted | null };
 
 export const LessonLookContext = /*#__PURE__*/ createContext<LessonLook | null>(
   null,

@@ -63,7 +63,7 @@ describe('the switch off: the lessons as they are', () => {
     expect(screen).toContain("if (import.meta.env.VITE_POLISH_LESSONS === 'on' && Premium)")
     const host = read('web/src/lessons/lesson-host.tsx')
     expect(host).toContain("const look = import.meta.env.VITE_POLISH_LESSONS === 'on' ? useContext(LessonLookContext) : null")
-    expect(host).toContain("...(import.meta.env.VITE_POLISH_LESSONS === 'on' && night !== null ? { premium: { night } } : {})")
+    expect(host).toContain("...(import.meta.env.VITE_POLISH_LESSONS === 'on' && night !== null ? { premium: { night, ...(painted ? { painted } : {}) } } : {})")
     // the frame's files reached only from these two (the host: the context alone, a pure createContext)
     const hits: string[] = []
     const walk = (d: string) => {
@@ -81,7 +81,7 @@ describe('the switch off: the lessons as they are', () => {
     const calls: Record<string, string> = {
       wudu: "theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, rug: false, ...(PREM ? { quality: true, stage: 'painted' } : {})",
       hajj: 'theme: state.theme, still, reducedMotion: () => reducedMQ.matches, rug: false, ihram: true, ...(PREM ? { quality: true } : {})',
-      prayer: 'theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, ...(PREM ? { quality: true, court: COURT } : {})',
+      prayer: 'theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, ...(PREM?.painted ? { painted: COURT } : PREM ? { quality: true, court: COURT } : {})',
     }
     for (const [id, c] of Object.entries(calls)) {
       const src = read(`web/src/lessons/${id}/lesson.js`)
@@ -99,7 +99,7 @@ describe('the switch off: the lessons as they are', () => {
       const src = read(f)
       expect(src, f).toContain('const Q = opts.quality || null')
       expect(src, f).toContain('const contact = Q ? contactShadow(scene) : null')
-      expect(src, f).toMatch(/const mat = \(c, rough = 0\.86\) => \(Q \? qualityMat\(c, rough\) : new THREE\.MeshStandardMaterial\(\{ color: c, roughness: rough, metalness: 0 \}\)\)/)
+      expect(src, f).toMatch(/const mat = \(c, rough = 0\.86\) => \((P \? new THREE\.MeshToonMaterial\(\{ color: c, gradientMap: RAMP \}\) : )?Q \? qualityMat\(c, rough\) : new THREE\.MeshStandardMaterial\(\{ color: c, roughness: rough, metalness: 0 \}\)\)/)
     }
     expect(read('web/src/lessons/prayer/companion.js')).toContain('const CT = opts.court || null')
     expect(read('web/src/lessons/prayer/companion.js')).toContain('if (CT) return CT.place(camera, j)')
@@ -183,5 +183,57 @@ describe('the prayer scene: the camera calibrated on the painting (add-on 00:40)
       expect(by).toBeCloseTo((-win.y0 * sw) / win.w, 6)
       expect((win.w * bw) / COURT.image.w).toBeCloseTo(sw, 6)
     }
+  })
+})
+
+describe('the painted figure (add-on 00:40ب, awaiting Talal’s approval): its own switch, off by default', () => {
+  it('VITE_LESSONS_PAINTED read where it is written; its ink line’s module only in that build', () => {
+    const frame = read('web/src/v2/polish/lessons/LessonsPremium.tsx')
+    expect(frame).toContain('if (import.meta.env.VITE_LESSONS_PAINTED !== "on") return;')
+    expect(frame).toContain('void import("three/addons/effects/OutlineEffect.js")')
+    expect(frame).toContain('const waiting = import.meta.env.VITE_LESSONS_PAINTED === "on" && !painted;')
+    const host = read('web/src/lessons/lesson-host.tsx')
+    expect(host).toContain("const painted = import.meta.env.VITE_LESSONS_PAINTED === 'on' ? (look?.painted ?? null) : null")
+    // nothing else imports three's add-ons: the lessons' figures take the class from opts.painted
+    for (const f of ['web/src/lessons/prayer/companion.js', 'web/src/lessons/wudu/companion.js', 'web/src/lessons/prayer/lesson.js']) expect(read(f), f).not.toContain('three/addons')
+  })
+  it('the figure without opts.painted as before: each painted change behind P, the outline cleared each frame', () => {
+    const src = read('web/src/lessons/prayer/companion.js')
+    expect(src).toContain('const P = opts.painted || null')
+    expect(src).toContain('const outline = P ? new P.Outline(renderer, { defaultThickness: P.line ?? 0.007, defaultColor: P.lineColor ?? [0.36, 0.28, 0.21], defaultAlpha: 0.9 }) : null')
+    expect(src).toContain('if (outline) outline.autoClear = true')
+    expect(src).toContain('const cap = hm(new THREE.SphereGeometry(L.headR * 1.06, 32, 12, 0, Math.PI * 2, 0, Math.PI * (P ? 0.4 : 0.3)), capM)')
+    expect(src).toContain('if (P) return P.place(camera, j, canvas)')
+    expect(src).toContain('if (P) fig.traverse((o) => { o.receiveShadow = false })')
+    expect(src).toContain('    if (P) draw()\n    else renderer.render(scene, camera)')
+  })
+  it('its camera: the add-on’s scale and move back, its zoom inside the painting, the rug still within 12 px', async () => {
+    const { makePainted, paintedWindow, PAINTED_SCENE } = await import('../../web/src/lessons/prayer/court.js')
+    expect(PAINTED_SCENE).toEqual({ S: 1.44, DZ: 0.26 })
+    const C = cameraOf(1.44, 0.26)
+    rugWorld(1.44, 0.26).forEach((P, i) => expect(dist(project(P, C), COURT.rugPx[i])).toBeLessThanOrEqual(12))
+    // a standing figure's joints (metres, the companion's frame) and a prostrating one's
+    const V = (x: number, y: number, z: number) => ({ x, y, z })
+    const stand = { head: V(0, 1.62, 0.02), ballR: V(-0.09, 0, 0.1), ballL: V(0.09, 0, 0.1), kneeR: V(-0.09, 0.5, 0), kneeL: V(0.09, 0.5, 0), pelvis: V(0, 0.95, -0.02), ankleR: V(-0.09, 0.08, -0.06), ankleL: V(0.09, 0.08, -0.06) }
+    const sujud = { head: V(0, 0.1, 0.62), ballR: V(-0.09, 0, 0.1), ballL: V(0.09, 0, 0.1), kneeR: V(-0.1, 0.05, 0.36), kneeL: V(0.1, 0.05, 0.36), pelvis: V(0, 0.62, 0.12), ankleR: V(-0.09, 0.08, -0.02), ankleL: V(0.09, 0.08, -0.02) }
+    for (const j of [stand, sujud]) {
+      const w = paintedWindow(j, 420 / 318)
+      expect(w.x0).toBeGreaterThanOrEqual(0)
+      expect(w.y0).toBeGreaterThanOrEqual(0)
+      expect(w.x0 + w.w).toBeLessThanOrEqual(COURT.image.w + 1e-9)
+      expect(w.y0 + w.h).toBeLessThanOrEqual(COURT.image.h + 1e-9)
+      expect(w.w / w.h).toBeCloseTo(420 / 318, 6)
+    }
+    // closer in prostration: a smaller window
+    expect(paintedWindow(sujud, 420 / 318).h).toBeLessThan(paintedWindow(stand, 420 / 318).h)
+    // the camera and the stage's painting placed together
+    const el = { clientWidth: 420, clientHeight: 318, style: {} as Record<string, string>, dataset: {} as Record<string, string> }
+    const p = makePainted(() => el, class {})
+    const cam = new THREE.PerspectiveCamera(30, 1, 0.05, 40)
+    p.place(cam, stand)
+    const bg = backgroundFor(p.window, 420)
+    expect(el.style.backgroundSize).toBe(bg.size)
+    expect(el.style.backgroundPosition).toBe(bg.position)
+    expect(cam.view?.offsetX).toBeCloseTo(p.window.x0, 6)
   })
 })

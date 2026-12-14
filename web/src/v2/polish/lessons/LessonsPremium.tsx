@@ -10,12 +10,12 @@
 // Motion (motion-premium.md): the page comes in the way the language reads (PremiumPage); the moment is the figure's own
 // soft move into the next posture as today (1.5 s, unchanged), the card sliding in with it (lessons-premium.css, 200 ms);
 // with «تقليل الحركة» a fade or nothing.
-import { useMemo, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type ReactNode } from "react";
 import { useDaySky } from "../../daily/day-clock";
 import { lightOf } from "../../home/wcard/wcard-model";
 import type { InkAxes } from "../../ink-centre";
 import { PremiumPage } from "../empty/PremiumPage";
-import { LessonLookContext } from "./look";
+import { LessonLookContext, type LessonPainted } from "./look";
 import "./lessons-premium.css";
 
 /** The lessons' framed words and marks, centred by their ink (CLAUDE.md §8; ink-nudge.ts): the stage's chips, the step
@@ -46,7 +46,21 @@ export default function LessonsPremium({
   children: ReactNode;
 }) {
   const light = lightOf(useDaySky().state);
-  const look = useMemo(() => ({ light }), [light]);
+  // the painted figure (add-on 00:40ب, awaiting Talal's approval), in a build with VITE_LESSONS_PAINTED=on only: its ink
+  // line's module loaded here, in a chunk of its own, before the lesson is drawn (so the figure is made once, painted)
+  const [painted, setPainted] = useState<LessonPainted | null>(null);
+  useEffect(() => {
+    if (import.meta.env.VITE_LESSONS_PAINTED !== "on") return;
+    let live = true;
+    void import("three/addons/effects/OutlineEffect.js").then((m) => {
+      if (live) setPainted({ Outline: m.OutlineEffect });
+    });
+    return () => {
+      live = false;
+    };
+  }, []);
+  const look = useMemo(() => ({ light, painted }), [light, painted]);
+  const waiting = import.meta.env.VITE_LESSONS_PAINTED === "on" && !painted;
   return (
     <PremiumPage
       title={title}
@@ -56,7 +70,7 @@ export default function LessonsPremium({
       testId="lessons-premium"
     >
       <LessonLookContext.Provider value={look}>
-        {children}
+        {waiting ? null : children}
       </LessonLookContext.Provider>
     </PremiumPage>
   );

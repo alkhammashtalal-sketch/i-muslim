@@ -15,7 +15,7 @@
 // Foundation through our server (add-on 0071-add14 §4, data/qf), the adhkar's where HadeethEnc's English translation
 // writes it; otherwise none.
 import { createCompanion } from './companion.js'
-import { makeCourt } from './court.js'
+import { makeCourt, makePainted } from './court.js'
 import { createTexts } from '../texts.js'
 import { createReaderLang, FALLBACK, needBoth, readerLangViews } from '../reader-lang.js'
 import { photoBlock } from '../photos.js'
@@ -1144,10 +1144,13 @@ function placeTags(v) {
   if (v.seven) v.seven.forEach((p, i) => { const tag = VIEW.seven.tags[i]; tag.style.left = `${p.x * 100}%`; tag.style.top = `${p.y * 100}%` })
 }
 async function makeCompanion(canvas) {
-  if (PREM) COURT = makeCourt(() => canvas.closest('.stage'))
+  // the painted figure (add-on 00:40ب, awaiting Talal's approval; VITE_LESSONS_PAINTED): the toon figure with its ink line
+  // on the same painting, the add-on's camera and zoom; else the approved scene
+  if (PREM?.painted) COURT = makePainted(() => canvas.closest('.stage'), PREM.painted.Outline)
+  else if (PREM) COURT = makeCourt(() => canvas.closest('.stage'))
   // the scene's checks (web/e2e/lessons-premium-140.spec.ts) read the figure and the camera with ?probe=1, only here
   if (PREM && qs.get('probe') === '1') window.__lessonProbe = { companion: () => companion, court: () => COURT }
-  return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, ...(PREM ? { quality: true, court: COURT } : {}) })
+  return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, ...(PREM?.painted ? { painted: COURT } : PREM ? { quality: true, court: COURT } : {}) })
 }
 
 function go(i) {

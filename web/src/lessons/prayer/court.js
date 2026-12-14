@@ -149,3 +149,70 @@ export function makeCourt(stageOf) {
     },
   }
 }
+
+// ── the painted look (add-on 00:40ب, awaiting Talal's approval; behind VITE_LESSONS_PAINTED) ───────────────────────────
+// The same calibration at the add-on's scale (1.44) and move back (0.26 m, §3), and its zoom: in sitting and prostration
+// the stage comes closer by a window of the painting (setViewOffset) that follows the figure, the painting behind moving
+// with the same window so the painted rug never parts from the figure; smoothed with a 260 ms time constant (§3). The
+// look's colours and the light from the qibla's side and the man's left (§2), as painted/demo.html has them.
+export const PAINTED_SCENE = { S: 1.44, DZ: 0.26 }
+export const PAINTED_LOOK = {
+  robe: 0xf7f3ea, skin: 0xeac6aa, ear: 0xdcae94, hair: 0x4a3a30, cap: 0xfffefa, sky: 0xe8ebf1, ground: 0xc9b597, hemi: 0.62, key: 0xfff4e4, keyI: 2.3,
+  keyDir: KEY_DIR, fill: 0xe6ecf5, fillI: 0.2, rimI: 0, shadow: 0.36,
+}
+
+/** The window the painted look aims at for these joints and this stage shape (painted/demo.html place, unchanged). */
+export function paintedWindow(j, aspect, C = cameraOf(PAINTED_SCENE.S, PAINTED_SCENE.DZ)) {
+  const { w: IW, h: IH } = COURT.image
+  const up = { x: j.head.x, y: j.head.y + 0.15, z: j.head.z }
+  const pts = [up, j.head, j.ballR, j.ballL, j.kneeR, j.kneeL, j.pelvis, j.ankleR, j.ankleL].map((p) => project(p, C))
+  const us = pts.map((p) => p[0]), vs = pts.map((p) => p[1])
+  const umin = Math.min(...us), umax = Math.max(...us), vmin = Math.min(...vs), vmax = Math.max(...vs) + 18
+  let h = Math.max((vmax - vmin) / 0.64, (umax - umin) / (0.72 * aspect), 600)
+  h = Math.min(h, IH)
+  const w = h * aspect
+  const x0 = Math.max(0, Math.min(IW - w, (umin + umax) / 2 - w / 2))
+  const y0 = Math.max(0, Math.min(IH - h, vmax - 0.87 * h))
+  return { x0, y0, w, h }
+}
+
+/** opts.painted for the prayer companion: the Outline class the app loaded, the look, and the camera placed on the
+ *  painting each frame through the smoothed window, the stage's painting moved with it. `stageOf()` as makeCourt's. */
+export function makePainted(stageOf, Outline) {
+  const C = cameraOf(PAINTED_SCENE.S, PAINTED_SCENE.DZ)
+  let win = null, lastT = 0, drawn = ''
+  const paint = (el) => {
+    if (!el || !win) return
+    const b = backgroundFor(win, el.clientWidth || 1)
+    const k = `${b.size}|${b.position}`
+    if (el.dataset.court === k) return
+    el.style.backgroundSize = b.size
+    el.style.backgroundPosition = b.position
+    el.dataset.court = k
+  }
+  return {
+    Outline,
+    look: PAINTED_LOOK,
+    keyDir: KEY_DIR,
+    place(camera, j) {
+      const el = stageOf()
+      const w = el?.clientWidth || 390, h = el?.clientHeight || 318
+      const target = paintedWindow(j, w / h, C)
+      const now = performance.now(), dt = Math.min(100, now - lastT || 16)
+      lastT = now
+      const shape = `${w}x${h}`
+      if (!win || drawn !== shape || (typeof window !== 'undefined' && window.__snap)) win = target
+      else {
+        const k = 1 - Math.exp(-dt / 260)
+        for (const n of ['x0', 'y0', 'w', 'h']) win[n] += (target[n] - win[n]) * k
+      }
+      drawn = shape
+      placeCamera(camera, win, C)
+      paint(el)
+    },
+    paint,
+    get window() {
+      return win
+    },
+  }
+}
