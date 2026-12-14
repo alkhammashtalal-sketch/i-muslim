@@ -712,7 +712,8 @@ describe('item 8: the one budget of 64 (the coordinator\'s rule of 15 Dec for B1
   })
   it('notify plans through calendar-plan.ts in the premium build, the intended suhoor among the new; an occasion rings the reminders\' quiet sound', () => {
     const n = read('web/src/native/notify.ts')
-    expect(n).toContain('cal.planWithCalendar(input, {')
+    // after the goals' budget, in the room it leaves, on the leave alerts' fit (the chain review of 15 Dec)
+    expect(n).toMatch(/const budget = budgetPlan\(suhoorRest\.length \? \[\.\.\.plan, \.\.\.suhoorRest\] : plan, goalAlerts, now\.getTime\(\)\)[\s\S]*const room = \{ \.\.\.input!, limit: IOS_PENDING_LIMIT - chosen\.length \}[\s\S]*planWithLeave\(room, prefs\.mosque, undefined, budget\.base\)[\s\S]*cal\.planWithCalendar\(room, \{[\s\S]*, leaveFit\)[\s\S]*nmBudget\(calFit, chosen, ctx\.nm!\)/)
     expect(n).toContain('suhoor: suhoor.filter((a) => a.intended)')
     expect(n).toContain("k === SEASON_KIND || k === 'myEvent' || isPreKind(k)")
     expect(read('web/src/native/device.ts')).toContain("const withCalendar = (p: AlertPrefs): AlertPrefs => (import.meta.env.VITE_POLISH_CALENDAR === 'on' ? {")
@@ -788,7 +789,9 @@ describe('one fasting reminder an evening (review of 15 Dec, merge step 1)', () 
   })
 })
 
-describe('the four arbiters in one plan (merge with ramadan-148: B18 leave, B16 calendar, the goals, B17 new Muslim)', () => {
+describe('the four arbiters in one plan (merge with ramadan-148, then the chain review of 15 Dec)', () => {
+  // The settings' plan with the suhoor and the goals is budgeted first, as every build does (goal-budget.ts budgetPlan);
+  // B18's leave alerts, B16's calendar and B17's reminder then fit only into the room it leaves.
   const FLAGS = ['VITE_POLISH_MOSQUES', 'VITE_POLISH_CALENDAR', 'VITE_POLISH_NEWMUSLIM'] as const
   afterAll(() => void vi.unstubAllEnvs())
   const BELLS = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
@@ -798,126 +801,125 @@ describe('the four arbiters in one plan (merge with ramadan-148: B18 leave, B16 
     { lat: 40.7128, lng: -74.006, timeZone: 'America/New_York' },
     { lat: -6.2088, lng: 106.8456, timeZone: 'Asia/Jakarta' },
     { lat: 64.1466, lng: -21.9426, timeZone: 'Atlantic/Reykjavik' },
+    { lat: -33.8688, lng: 151.2093, timeZone: 'Australia/Sydney' },
   ]
-  // a week of Rajab, the evening before Arafah and the Eid, the morning of the day before Arafah's eve, the eve of
-  // Ramadan, a night in Shawwal
-  const MOMENTS = ['2026-12-14T09:00:00Z', '2026-12-17T00:30:00Z', '2027-05-12T15:00:00Z', '2027-05-14T06:00:00Z', '2027-02-06T19:00:00Z', '2027-03-10T03:00:00Z']
+  // the reviewer's 14: Rajab, Sha'ban, the eve of Ramadan and its days, the last ten, Shawwal, Dhu al-Hijjah and Arafah,
+  // Muharram and Ashura, a year on
+  const MOMENTS = [
+    '2026-12-15T09:00:00Z', '2026-12-17T21:30:00Z', '2027-01-20T12:00:00Z', '2027-02-02T18:00:00Z', '2027-02-05T10:00:00Z',
+    '2027-02-20T02:00:00Z', '2027-03-08T16:00:00Z', '2027-03-27T23:30:00Z', '2027-05-03T08:00:00Z', '2027-05-12T15:00:00Z',
+    '2027-06-10T06:00:00Z', '2027-06-14T17:00:00Z', '2028-01-22T10:00:00Z', '2028-01-24T19:00:00Z',
+  ]
   const DAY = 86_400_000
-  function fakeSystem() {
-    const pending: { id: number; at: number; title: string; kind: string }[] = []
+  type Sent = { id: number; at: number; kind: string; json: string }
+  function fakeSystem(ios: boolean) {
+    const sent: Sent[] = []
+    const take = (ns: { id: number; schedule: { at: Date }; extra: Record<string, unknown> }[]) => {
+      for (const n of ns) {
+        // (d) one id once
+        if (sent.some((p) => p.id === n.id)) throw new Error(`duplicate id ${n.id}`)
+        sent.push({ id: n.id, at: n.schedule.at.getTime(), kind: String(n.extra.kind), json: JSON.stringify(n) })
+      }
+      // (c) iOS keeps 64
+      if (sent.length > 64) throw new Error(`${sent.length} pending`)
+    }
     const api = {
       checkPermissions: async () => ({ display: 'granted' }),
       requestPermissions: async () => ({ display: 'granted' }),
-      getPending: async () => ({ notifications: pending.map((p) => ({ id: p.id, title: '', body: '' })) }),
-      cancel: async ({ notifications }: { notifications: { id: number }[] }) => {
-        const ids = new Set(notifications.map((n) => n.id))
-        pending.splice(0, pending.length, ...pending.filter((p) => !ids.has(p.id)))
-      },
-      schedule: async ({ notifications }: { notifications: { id: number; title: string; schedule: { at: Date }; extra: Record<string, unknown> }[] }) => {
-        for (const n of notifications) {
-          // (d) one id once
-          if (pending.some((p) => p.id === n.id)) throw new Error(`duplicate id ${n.id}`)
-          pending.push({ id: n.id, at: n.schedule.at.getTime(), title: n.title, kind: String(n.extra.kind) })
-        }
-        // (c) iOS keeps 64
-        if (pending.length > 64) throw new Error(`${pending.length} pending`)
-        return { notifications: notifications.map((n) => ({ id: n.id })) }
-      },
-      checkExactNotificationSetting: async () => ({ exact_alarm: 'denied' }),
+      getPending: async () => ({ notifications: [] }),
+      cancel: async () => undefined,
+      schedule: async ({ notifications }: { notifications: never[] }) => (take(notifications), { notifications: (notifications as { id: number }[]).map((n) => ({ id: n.id })) }),
+      checkExactNotificationSetting: async () => ({ exact_alarm: 'granted' }),
+      ...(ios ? { apply: async ({ notifications }: { notifications: never[] }) => take(notifications) } : {}),
     }
-    return { pending, api: api as never }
+    return { sent, api: api as never }
   }
-  it('5 cities × 6 moments × (everything on, the prayers alone): (a) every adhan and suhoor alert as without the four, (b) only the farthest others give way, (c) ≤ 64, (d) every id once and in its range', async () => {
+  it('6 cities × 14 moments × 2 settings × iOS and Android × (no goals, goals, goal alarms), the suhoor as notifications: the adhan, suhoor and goal alerts exactly as with the switches off; only the farthest others give way; ≤ 64; every id once and in its range', async () => {
     const B = await import('../../web/src/native/bells')
+    const S = await import('../../web/src/native/suhoor')
     const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
     const C = await import('../../web/src/native/my-calendar')
+    const { ymdIn } = await import('../../web/src/daily/prayer')
     const { eventWords } = await import('../../web/src/native/my-calendar-strings')
     const { goalAlertId } = await import('../../web/src/daily/goal-reminders')
     const { nmAlertId } = await import('../../web/src/starter/new-muslim/premium/nm-reminder')
     const { reschedule } = await import('../../web/src/native/notify')
     let events = C.readEvents(null)
-    for (let d = 1; d <= 30; d++) events = C.addEvent(events, { name: `م${d}`, basis: 'hijri', y: 1448, m: 1, d, repeat: 'monthly', remind: d % 2 ? 'day' : 'dayBefore', time: `0${d % 9}:15` })
-    const full = {
-      bells: BELLS,
-      ward: true,
-      adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 },
-      extra: { ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true },
-      pre: { on: true, min: 10 },
-      iqama: { on: true, min: { fajr: 20, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } },
-      occasions: { on: true, off: [] },
-      wird: { on: true, prayer: 'fajr', min: 15 },
+    for (let d = 1; d <= 30; d++) events = C.addEvent(events, { name: `م${d}`, basis: d % 3 ? 'hijri' : 'gregorian', y: d % 3 ? 1448 : 2026, m: 1, d, repeat: 'monthly', remind: (['day', 'dayBefore', 'weekBefore'] as const)[d % 3], time: `${String(7 + (d % 12)).padStart(2, '0')}:15` })
+    const ex = { ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true }
+    const seasons = { fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true }
+    const SETTINGS = {
+      full: { bells: BELLS, ward: true, adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 }, extra: ex, pre: { on: true, min: 10 }, iqama: { on: true, min: { fajr: 20, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } }, occasions: { on: true, off: [] }, wird: { on: true, prayer: 'fajr', min: 15 } },
+      bells: { bells: BELLS, ward: false },
     }
-    const bellsAlone = { bells: BELLS, ward: false, extra: { ...EXTRA_DEFAULTS, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true } }
+    const KEPT = new Set([...BELLS, 'suhoor', 'goal'])
     const range = (kind: string): [number, number] =>
-      kind.startsWith('leave') ? [1.1e9, 1.2e9] : kind === 'myEvent' ? [1.2e9, 1.5e9] : kind === 'goal' ? [1.5e9, 1.7e9] : kind === 'newmuslim' ? [1.7e9, 1.8e9] : [0, 1.1e9]
+      kind.startsWith('leave') ? [1.1e9, 1.2e9] : kind === 'myEvent' ? [1.2e9, 1.5e9] : kind === 'goal' ? [1.5e9, 1.7e9] : kind === 'newmuslim' ? [1.7e9, 1.8e9] : [1, 1.1e9]
     const seen = new Set<string>()
+    let cases = 0
     let gaveWay = 0
-    for (const settings of [full, bellsAlone])
+    for (const [sn, settings] of Object.entries(SETTINGS))
       for (const place of CITIES)
-        for (const at of MOMENTS) {
-          const now = new Date(at)
-          const tag = `${settings === full ? 'full' : 'bells'} ${place.timeZone} ${at}`
-          const today = (k: number) => C.ymdOfDate(new Date(now.getTime() + k * DAY))
-          const ctx = {
-            place: { ...place, name: 'x', source: 'city' },
-            method: 'UmmAlQura',
-            asr: 'shafi',
-            lang: 'ar',
-            platform: 'android',
-            adhkarTexts: { title: 'مسلم', morning: 'أ', evening: 'م', morningUrl: '/a', eveningUrl: '/a' },
-          } as never as Parameters<typeof reschedule>[2]
-          // Ramadan's suhoor (the base's) on the next three days, and the intended days' on the five after
-          const suhoorOf = (k: number, intended: boolean) => ({ id: B.alertId(today(k), 'suhoor'), at: now.getTime() + k * DAY - 3_600_000, kind: 'suhoor' as const, title: 'السحور', body: '', url: '/today/ramadan', sound: 'gentle' as const, ...(intended ? { intended: true as const } : {}) })
-          const ramadan = [1, 2, 3].map((k) => suhoorOf(k, false))
-          const intendedSuhoor = [4, 5, 6, 7, 8].map((k) => suhoorOf(k, true))
-          // without the four (their switches off, no goal): the settings' plan and the suhoor
-          for (const f of FLAGS) vi.stubEnv(f, 'off')
-          const bare = fakeSystem()
-          await reschedule(bare.api, settings as never, { ...ctx, suhoor: ramadan } as never, now)
-          // with the four on
-          for (const f of FLAGS) vi.stubEnv(f, 'on')
-          const mosque = { id: 'm', name: 'مسجد', street: null, lat: place.lat + 0.003, lng: place.lng }
-          const prefs = { ...settings, mosque: { mine: mosque, jumua: mosque, leave: { on: true, min: 10, prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] } }, calendar: { events, intended: [4, 5, 6, 7, 8].map((k) => C.dayKey(today(k))) } }
-          const nm = [0, 1, 2].map((k) => ({ id: nmAlertId(today(k)), at: now.getTime() + k * DAY + 5 * 3_600_000, kind: 'newmuslim' as const, title: 'اليوم ٤', body: '', url: '/learn' }))
-          const goals = [0, 1, 2].flatMap((k) => [0, 1].map((slot) => ({ id: goalAlertId(today(k), slot), at: now.getTime() + k * DAY + (2 + slot) * 3_600_000, kind: 'goal' as const, goal: `g${slot}`, day: C.dayKey(today(k)), title: 'هدف', body: 'أهدافي', url: '/today/goals', style: 'notification' as const, sound: 'default' as const })))
-          // the goals alone, as ramadan-148 plans them (goal-budget.ts, add-on 0072-add280 §4)
-          const before = fakeSystem()
-          for (const f of FLAGS) vi.stubEnv(f, 'off')
-          await reschedule(before.api, settings as never, { ...ctx, suhoor: ramadan } as never, now, undefined, { alerts: goals as never })
-          for (const f of FLAGS) vi.stubEnv(f, 'on')
-          const after = fakeSystem()
-          await reschedule(after.api, prefs as never, { ...ctx, suhoor: [...ramadan, ...intendedSuhoor], nm, eventWords: eventWords('ar') } as never, now, undefined, { alerts: goals as never })
-          for (const p of after.pending) seen.add(p.kind.startsWith('leave') ? 'leave' : p.kind)
-          // (a) every adhan alert and every suhoor alert of the plan without the four, unchanged; with the prayers alone
-          // filling the 64, the goals' own rule as on ramadan-148 (add-on 0072-add280 §4: the prayers of PRAYER_FLOOR_DAYS
-          // never given up for a goal), and B18, B16 and B17 together take no adhan or suhoor alert beyond it
-          const kept = (k: string) => BELLS.includes(k) || k === 'suhoor'
-          const key = (p: (typeof before.pending)[number]) => `${p.id}|${p.at}|${p.kind}|${p.title}`
-          const afterKeys = new Set(after.pending.map(key))
-          const floorEnd = now.getTime() + 7 * DAY
-          for (const p of bare.pending.filter((p) => kept(p.kind) && (settings === full || p.at <= floorEnd))) expect(afterKeys.has(key(p)), `${tag} ${p.kind} ${new Date(p.at).toISOString()}`).toBe(true)
-          for (const p of before.pending.filter((p) => kept(p.kind))) expect(afterKeys.has(key(p)), `${tag} ${p.kind} ${new Date(p.at).toISOString()}`).toBe(true)
-          if (settings === full) expect(before.pending.filter((p) => kept(p.kind)).map(key), tag).toEqual(bare.pending.filter((p) => kept(p.kind)).map(key))
-          // (b) what gave way is neither an adhan nor a suhoor alert, and it is farther than every other alert kept
-          const afterIds = new Set(after.pending.map((p) => p.id))
-          const dropped = before.pending.filter((p) => !afterIds.has(p.id))
-          for (const p of dropped) expect(kept(p.kind), tag).toBe(false)
-          // a voluntary fast's evening that a season's reminder took is a replacement, not a drop (one reminder an evening)
-          const seasonNights = new Set(after.pending.filter((p) => p.kind === 'fastSeason').map((p) => Math.floor((p.id - 1) / B.DAY_SLOTS)))
-          const gone = dropped.filter((p) => !((p.kind === 'fastBid' || p.kind === 'fastMonThu') && seasonNights.has(Math.floor((p.id - 1) / B.DAY_SLOTS))))
-          const keptOthers = before.pending.filter((p) => !kept(p.kind) && afterIds.has(p.id))
-          if (gone.length && keptOthers.length) expect(Math.min(...gone.map((p) => p.at)), tag).toBeGreaterThanOrEqual(Math.max(...keptOthers.map((p) => p.at)))
-          gaveWay += gone.length
-          // (c) at most 64 (the fake system throws past it), (d) every id once (it throws on a second) and in its range
-          expect(after.pending.length, tag).toBeLessThanOrEqual(64)
-          expect(new Set(after.pending.map((p) => p.id)).size, tag).toBe(after.pending.length)
-          for (const p of after.pending) {
-            const [lo, hi] = range(p.kind)
-            expect(p.id >= lo && p.id < hi, `${tag} ${p.kind} ${p.id}`).toBe(true)
-          }
-        }
-    // all four were planned, beside the settings' own, and some of the base's farthest alerts really gave way
+        for (const at of MOMENTS)
+          for (const ios of [true, false])
+            for (const goalMode of ['none', 'goals', 'alarms'] as const) {
+              const now = new Date(at)
+              const tag = `${sn} ${place.timeZone} ${at} ${ios ? 'ios' : 'android'} ${goalMode}`
+              const today = ymdIn(now, place.timeZone)
+              const ctx = { place: { ...place, name: 'x', source: 'city' }, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', platform: ios ? 'ios' : 'android', hijriOffset: 0, adhkarTexts: { title: 'مسلم', morning: 'أ', evening: 'م', morningUrl: '/a', eveningUrl: '/a' } }
+              // the suhoor as notifications (no AlarmKit): Ramadan, Mondays-Thursdays and the white days; with B16, the intended days too
+              const intended = [2, 3, 5, 9, 12].map((k) => C.dayKey(B.addDays(today, k)))
+              const sOf = (days: string[]) => {
+                const sp = { ...S.SUHOOR_DEFAULTS, on: true, monThu: true, white: true, days }
+                return S.suhoorAlerts(S.suhoorSlots({ place, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs: sp, now } as never), sp, 'ar', place.timeZone, (d) => B.alertId(d, 'suhoor'))
+              }
+              const goals = () =>
+                goalMode === 'none'
+                  ? undefined
+                  : {
+                      alerts: [0, 1, 2].flatMap((k) => [0, 1].map((slot) => ({ id: goalAlertId(B.addDays(today, k), slot), at: now.getTime() + k * DAY + (2 + slot) * 3_600_000, kind: 'goal' as const, goal: `g${slot}`, day: C.dayKey(B.addDays(today, k)), title: 'هدف', body: 'أهدافي', url: '/today/goals', style: goalMode === 'alarms' && slot ? ('alarm' as const) : ('notification' as const), sound: 'default' as const }))),
+                      ...(goalMode === 'alarms' ? { alarms: async (w: { id: number }[]) => new Set(w.map((g) => g.id)) } : {}),
+                    }
+              // the switches off: the settings' plan, the suhoor and the goals as every build budgets them
+              for (const f of FLAGS) vi.stubEnv(f, 'off')
+              const off = fakeSystem(ios)
+              await reschedule(off.api, settings as never, { ...ctx, suhoor: sOf([]) } as never, now, undefined, goals() as never)
+              // the three on, each with something to plan
+              for (const f of FLAGS) vi.stubEnv(f, 'on')
+              const mosque = { id: 'm', name: 'مسجد', street: null, lat: place.lat + 0.003, lng: place.lng }
+              const prefs = { ...settings, extra: { ...(('extra' in settings && settings.extra) || EXTRA_DEFAULTS), ...seasons }, mosque: { mine: mosque, jumua: mosque, leave: { on: true, min: 10, prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] } }, calendar: { events, intended } }
+              const nm = [0, 1, 2].map((k) => ({ id: nmAlertId(B.addDays(today, k)), at: now.getTime() + k * DAY + 5 * 3_600_000, kind: 'newmuslim' as const, title: 'اليوم ٤', body: '', url: '/learn' }))
+              const on = fakeSystem(ios)
+              const onSuhoor = sOf(intended)
+              await reschedule(on.api, prefs as never, { ...ctx, suhoor: onSuhoor, nm, eventWords: eventWords('ar') } as never, now, undefined, goals() as never)
+              for (const f of FLAGS) vi.stubEnv(f, 'off')
+              cases++
+              for (const p of on.sent) seen.add(p.kind.startsWith('leave') ? 'leave' : p.kind)
+              // (a) the adhan, suhoor and goal alerts of the switches off, exactly, notification by notification; and
+              // none of them the switches add (the intended days' suhoor being B16's own new alerts)
+              const onById = new Map(on.sent.map((p) => [p.id, p]))
+              const offIds = new Set(off.sent.map((p) => p.id))
+              for (const p of off.sent.filter((p) => KEPT.has(p.kind))) expect(onById.get(p.id)?.json, `${tag} ${p.kind} ${new Date(p.at).toISOString()}`).toBe(p.json)
+              const intendedIds = new Set(onSuhoor.filter((a) => a.intended).map((a) => a.id))
+              for (const p of on.sent.filter((p) => KEPT.has(p.kind) && !offIds.has(p.id))) expect(p.kind === 'suhoor' && intendedIds.has(p.id), `${tag} added ${p.kind}`).toBe(true)
+              // (b) what gave way: never kept, and farther than every other alert kept (a voluntary evening a season took
+              // is a replacement: one fasting reminder an evening)
+              const seasonNights = new Set(on.sent.filter((p) => p.kind === 'fastSeason').map((p) => Math.floor((p.id - 1) / B.DAY_SLOTS)))
+              const dropped = off.sent.filter((p) => !onById.has(p.id))
+              for (const p of dropped) expect(KEPT.has(p.kind), tag).toBe(false)
+              const gone = dropped.filter((p) => !((p.kind === 'fastBid' || p.kind === 'fastMonThu') && seasonNights.has(Math.floor((p.id - 1) / B.DAY_SLOTS))))
+              const keptOthers = off.sent.filter((p) => !KEPT.has(p.kind) && onById.has(p.id))
+              if (gone.length && keptOthers.length) expect(Math.min(...gone.map((p) => p.at)), tag).toBeGreaterThanOrEqual(Math.max(...keptOthers.map((p) => p.at)))
+              gaveWay += gone.length
+              // (c) ≤ 64 and (d) every id once: the fake system throws otherwise; each id in its range
+              for (const p of on.sent) {
+                const [lo, hi] = range(p.kind)
+                expect(p.id >= lo && p.id < hi, `${tag} ${p.kind} ${p.id}`).toBe(true)
+              }
+            }
+    expect(cases).toBe(2 * 6 * 14 * 2 * 3)
+    // all four planned beside the settings' own, and some of the base's farthest alerts really gave way
     for (const k of ['leave', 'myEvent', 'fastSeason', 'goal', 'newmuslim', 'suhoor', 'fajr']) expect(seen.has(k), k).toBe(true)
     expect(gaveWay).toBeGreaterThan(0)
-  })
+  }, 900_000)
 })

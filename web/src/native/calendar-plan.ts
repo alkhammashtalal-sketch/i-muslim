@@ -60,17 +60,19 @@ export function calendarAlerts(input: PlanInput, cal: CalendarInput): PlannedAle
   return out.sort(byTime)
 }
 
-/** The arbiter: every adhan alert of `base` stays; the new alerts of the window, nearest first, then `base`'s others by
- *  time, until `limit` (never under the adhan alerts' own number). With no new alert, `base` unchanged. */
+/** Never given up for a new alert: every adhan alert (goal-budget.ts isBell) and «منبّه السحور» of the plan before. */
+const kept = (a: PlannedAlert) => isBell(a.kind) || a.kind === 'suhoor'
+/** The arbiter: every adhan and suhoor alert of `base` stays; the new alerts of the window, nearest first, then `base`'s
+ *  others by time, until `limit` (never under the kept alerts' own number). With no new alert, `base` unchanged. */
 export function arbitrate(base: readonly PlannedAlert[], extra: readonly PlannedAlert[], now: number, limit = IOS_PENDING_LIMIT, windowDays = CALENDAR_DAYS): PlannedAlert[] {
   const end = now + windowDays * DAY_MS
   const fresh = extra.filter((a) => a.at > now && a.at <= end)
   if (!fresh.length) return [...base]
   const cap = Math.max(0, Math.min(limit, IOS_PENDING_LIMIT))
-  const adhan = base.filter((a) => isBell(a.kind))
+  const adhan = base.filter(kept)
   const taken = new Set<PlannedAlert>(adhan)
   const ids = new Set(adhan.map((a) => a.id))
-  for (const tier of [fresh, base.filter((a) => !isBell(a.kind))])
+  for (const tier of [fresh, base.filter((a) => !kept(a))])
     for (const a of tier) {
       if (taken.size >= Math.max(cap, adhan.length)) break
       if (ids.has(a.id)) continue

@@ -107,8 +107,11 @@ export function jumuaLine(m: MosquePrefs | undefined, place: { lat: number; lng:
 
 /** The settings' plan (planAlerts) with the leave alerts and the Friday mosque's line, in one budget of at most 64. With
  *  neither, planAlerts' own plan unchanged. */
-export function planWithLeave(input: PlanInput, mosque: MosquePrefs | undefined, times?: LeaveInput['times']): PlannedAlert[] {
-  const base0 = planAlerts(input)
+//  `prior`: the plan to fit into (notify.ts reschedule: the settings' plan with the suhoor and the goals already budgeted,
+//  goal-budget.ts budgetPlan; its `limit` the 64 less the goals); planAlerts' own by default. Its adhan and suhoor alerts
+//  all stay (the chain review of 15 Dec).
+export function planWithLeave(input: PlanInput, mosque: MosquePrefs | undefined, times?: LeaveInput['times'], prior?: readonly PlannedAlert[]): PlannedAlert[] {
+  const base0 = prior ? [...prior] : planAlerts(input)
   const line = jumuaLine(mosque, input.place, input.lang)
   const base = line
     ? base0.map((a) => {
@@ -123,10 +126,12 @@ export function planWithLeave(input: PlanInput, mosque: MosquePrefs | undefined,
   const now = input.now.getTime()
   const leaveEnd = now + LEAVE_DAYS * DAY_MS
   const byTime = (a: PlannedAlert, b: PlannedAlert) => a.at - b.at || a.id - b.id
-  // every adhan alert of the plan, whatever its day; then the leave alerts, nearest first; then the plan's others by time
-  const adhan = base.filter((a) => isBell(a.kind))
+  // every adhan and suhoor alert of the plan, whatever its day; then the leave alerts, nearest first; then the plan's
+  // others by time
+  const keep = (a: PlannedAlert) => isBell(a.kind) || a.kind === 'suhoor'
+  const adhan = base.filter(keep)
   const taken = new Set<PlannedAlert>(adhan)
-  for (const tier of [leave.filter((a) => a.at <= leaveEnd), base.filter((a) => !isBell(a.kind))])
+  for (const tier of [leave.filter((a) => a.at <= leaveEnd), base.filter((a) => !keep(a))])
     for (const a of tier) {
       if (taken.size >= Math.max(limit, adhan.length)) break
       taken.add(a)

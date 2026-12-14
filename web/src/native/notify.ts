@@ -14,7 +14,7 @@
 import type { LocalNotificationsPlugin } from '@capacitor/local-notifications'
 import type { Place } from '../daily/location'
 import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
-import { planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
+import { IOS_PENDING_LIMIT, planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
 import { anyEventAlert, type MyEvents } from './my-calendar'
@@ -311,31 +311,32 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     return 0
   }
   const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
-  // The one budget of 64 (the coordinator's rule of 15 Dec for B16, B17 and B18), its arbiters one after the other, each
-  // keeping every adhan alert of the plan before it and taking only the farthest other alerts' places:
-  //   1. «مسجدي»'s leave alerts and the Friday mosque's line (B18, v2/polish/mosques/leave-plan.ts), loaded only in a
-  //      build with VITE_POLISH_MOSQUES=on and only with something saved; otherwise the settings' plan as before;
-  //   2. the occasions, the intended days (their evening and their suhoor) and the seasons (B16, calendar-plan.ts), only
-  //      in a build with VITE_POLISH_CALENDAR=on;
-  //   3. the goals (budgetPlan below), 4. «المسلم الجديد»'s daily reminder (nmBudget).
-  const settingsPlan =
-    settingsOn && input
-      ? import.meta.env.VITE_POLISH_MOSQUES === 'on' && (prefs.mosque?.mine || prefs.mosque?.jumua)
-        ? (await import('../v2/polish/mosques/leave-plan')).planWithLeave(input, prefs.mosque)
-        : planAlerts(input)
-      : []
+  // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan. The suhoor's notifications
+  // (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's alarms below are set from
+  // `plan` alone. This is the plan of every build, the premium switches off.
+  const plan = settingsOn && input ? planAlerts(input) : []
   const cal = import.meta.env.VITE_POLISH_CALENDAR === 'on' && settingsOn && input ? await import('./calendar-plan') : null
-  const plan = cal && input ? cal.planWithCalendar(input, { events: prefs.calendar?.events, eventWords: ctx.eventWords, intended: prefs.calendar?.intended, suhoor: suhoor.filter((a) => a.intended) }, settingsPlan) : settingsPlan
   const suhoorRest = cal ? suhoor.filter((a) => !a.intended) : suhoor
-  // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
-  // The suhoor's notifications (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's
-  // alarms below are set from `plan` alone.
   const budget = budgetPlan(suhoorRest.length ? [...plan, ...suhoorRest] : plan, goalAlerts, now.getTime())
   const { goals: chosen } = budget
+  // Then the premium features, one after the other, in what that plan leaves (the coordinator's rule of 15 Dec, after
+  // the chain review): every adhan alert, every suhoor alert and every goal of it stays, unchanged, at any horizon; a new
+  // alert takes only the place of the plan's farthest other alert, within the 64 less the goals:
+  //   1. «مسجدي»'s leave alerts and the Friday mosque's line (B18, v2/polish/mosques/leave-plan.ts), loaded only in a
+  //      build with VITE_POLISH_MOSQUES=on and only with something saved;
+  //   2. the occasions, the intended days (their evening and their suhoor) and the seasons (B16, calendar-plan.ts), only
+  //      in a build with VITE_POLISH_CALENDAR=on;
+  //   3. «المسلم الجديد»'s daily reminder (B17, nmBudget), only in a build with VITE_POLISH_NEWMUSLIM=on.
+  const room = { ...input!, limit: IOS_PENDING_LIMIT - chosen.length }
+  const leaveFit =
+    input && plan.length && import.meta.env.VITE_POLISH_MOSQUES === 'on' && (prefs.mosque?.mine || prefs.mosque?.jumua)
+      ? (await import('../v2/polish/mosques/leave-plan')).planWithLeave(room, prefs.mosque, undefined, budget.base)
+      : budget.base
+  const calFit = cal && input ? cal.planWithCalendar(room, { events: prefs.calendar?.events, eventWords: ctx.eventWords, intended: prefs.calendar?.intended, suhoor: suhoor.filter((a) => a.intended) }, leaveFit) : leaveFit
   // «المسلم الجديد»'s daily reminder (nm-reminder.ts): every adhan alert, the suhoor and the goals as without it; it may
   // take the place of the farthest other alert only.
-  const nmFit = nmOn ? nmBudget(budget.base, chosen, ctx.nm!) : null
-  const base = nmFit ? nmFit.base : budget.base
+  const nmFit = nmOn ? nmBudget(calFit, chosen, ctx.nm!) : null
+  const base = nmFit ? nmFit.base : calFit
   const nmAlerts = nmFit ? ahead(nmFit.nm) : []
   const exact = await exactAllowed(api, ctx.platform)
   const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
