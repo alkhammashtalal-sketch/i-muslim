@@ -337,6 +337,10 @@
   font-size: 0.8125rem;
   cursor: pointer;
 }
+/* Latin letters sit high in the face's line box: a little lower, so the ink is centred (CLAUDE.md §8) */
+[dir='ltr'] .nmp-when-c {
+  padding-top: 2.5px;
+}
 .nmp-when-c[aria-checked='true'] {
   background: #e2c27a;
   color: #1b2f57;
@@ -674,6 +678,7 @@
 }
 .nmp-act {
   flex: 1 1 8rem;
+  line-height: 1.35;
 }
 .nmp-credit {
   margin: 8px 0 0;
@@ -709,9 +714,12 @@
   margin-top: 10px;
   text-align: start;
 }
-.nmp-meaning .section,
-.nmp-meaning.section {
-  margin: 0;
+.nmp-text .nmp-meaning {
+  margin: 14px 0 0;
+}
+/* the reader's meaning block (quran/Meaning.tsx) as it is; here its label, credit and notes at 13 px, the page's least */
+.nmp-meaning :is(.section-label, .small, .meaning-credit, .meaning-notes summary) {
+  font-size: 0.8125rem;
 }
 .nmp-note {
   margin: 8px 0 0;
