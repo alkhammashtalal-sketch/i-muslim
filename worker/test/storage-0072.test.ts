@@ -48,6 +48,9 @@ const INVENTORY = [
   ...JUZ_KEYS,
   // «المسلم الجديد» and «أول 30 يومًا» on this device only (add-on 0072-add160 §ج2; starter/new-muslim/store.ts)
   'imuslim.newmuslim.v1',
+  // «ذكّرني كل يوم» of «أول 30 يومًا» in the premium design, an alert choice kept by «احذف نشاطي» (B17,
+  // relay/w1/topics/newmuslim-premium.md; starter/new-muslim/premium/nm-remind-prefs.ts)
+  'imuslim.newmuslim.remind.v1',
   'imuslim.qf.sync.v1',
   'imuslim.reader.v1',
   'imuslim.recitation.options.v1',
@@ -225,7 +228,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(91)
+    expect(INVENTORY).toHaveLength(92) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

@@ -1,0 +1,880 @@
+/* «المسلم الجديد» in the premium design (relay/w1/topics/newmuslim-premium.md B17; the board
+ * relay/w1/0072-review-queue/design-audit/newmuslim/models_nm.html), read only with the page's lazy chunk in a build
+ * with VITE_POLISH_NEWMUSLIM=on. On PremiumPage's paper, frame, medal and buttons (v2/polish/empty/premium-empty.css);
+ * the plan's card in lapis with gold. Sizes in rem, so the phone's text size reaches every text; 13 px the smallest text,
+ * 44 px the smallest target; AA on every ground (the lapis card's text #fbf0d2 / #e8dcc0 on #1b3463–#27498a over 9:1, the
+ * dark gold on the paper 5.3:1). By night the paper cards keep the day's ink (a lit page on the lapis sky). Motion on the
+ * shared tokens (v2/motion/motion.css), never over 200 ms; with «تقليل الحركة» none. */
+
+.nmp-screen {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── The hero: the painting in the frame, the intro under it in the middle ── */
+.nmp-hero {
+  padding: 2px 2px 6px;
+}
+.nmp-hero-img {
+  display: block;
+  width: 100%;
+  height: 10rem;
+  object-fit: cover;
+  object-position: center 60%;
+  border-radius: 12px;
+  box-shadow: 0 0 0 1px rgba(201, 162, 74, 0.7);
+}
+.nmp-intro {
+  margin: 10px 6px 0;
+  font-size: 0.90625rem;
+  line-height: 1.85;
+  color: var(--pe-ink);
+  text-align: center;
+}
+.nmp .nm-mt {
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+  text-align: center;
+}
+
+/* ── The plan: lapis with a gold rim ── */
+.nmp-plan {
+  --pe-ink: #fbf0d2;
+  --pe-muted: #e8dcc0;
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: 18px;
+  color: #fbf0d2;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 3px #1e3a6b,
+    inset 0 0 0 3.7px rgba(226, 194, 122, 0.55),
+    0 6px 18px rgba(20, 35, 80, 0.28);
+}
+.nmp-plan .nm-mt {
+  color: #e8dcc0;
+}
+.nmp-plan-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 44px;
+}
+.nmp-kick {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #e2c27a;
+}
+.nmp-days-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: #e8dcc0;
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+.nmp-days-btn[aria-expanded='true'] svg {
+  transform: rotate(90deg);
+}
+[dir='rtl'] .nmp-days-btn svg {
+  transform: scaleX(-1);
+}
+[dir='rtl'] .nmp-days-btn[aria-expanded='true'] svg {
+  transform: rotate(-90deg) scaleX(-1);
+}
+.nmp-plan-p {
+  margin: 4px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  color: #e8dcc0;
+}
+.nmp-plan-note {
+  margin: 12px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.75;
+  color: #e8dcc0;
+}
+.nmp-day {
+  margin: 2px 0 0;
+  font-size: 0.8125rem;
+  color: #e8dcc0;
+}
+.nmp-name {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.5;
+  color: #fbf0d2;
+}
+/* the thirty days: dots, no number; the days opened gold, today lit, the review days a little taller */
+.nmp-dots {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 12px;
+  margin: 8px 0 12px;
+}
+.nmp-dots i {
+  flex: 1;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(226, 194, 122, 0.24);
+}
+.nmp-dots i.review {
+  height: 10px;
+}
+.nmp-dots i.seen {
+  background: rgba(226, 194, 122, 0.78);
+}
+.nmp-dots i.today {
+  background: #f4d27e;
+  box-shadow: 0 0 6px 1px rgba(244, 210, 126, 0.75);
+}
+.nmp-day-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+}
+.nmp-day-item {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 22px;
+  color: #fbf0d2;
+  font-size: 0.8125rem;
+  text-decoration: none;
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 122, 0.6);
+}
+.nmp-gold {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 4px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #f6dc95, #d9b35a);
+  box-shadow:
+    inset 0 0 0 1px #fff3cf,
+    0 3px 10px rgba(10, 20, 50, 0.3);
+  color: #1b2f57;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+.nmp-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 10px;
+  margin-top: 4px;
+}
+.nmp-link {
+  min-height: 44px;
+  padding: 0 2px;
+  border: 0;
+  background: none;
+  color: #e8dcc0;
+  font: inherit;
+  font-size: 0.8125rem;
+  text-decoration: underline;
+  text-decoration-color: rgba(232, 220, 192, 0.45);
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.nmp-day-list {
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid rgba(226, 194, 122, 0.3);
+}
+.nmp-day-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 2px;
+  border: 0;
+  border-bottom: 1px solid rgba(226, 194, 122, 0.18);
+  background: none;
+  color: #fbf0d2;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.nmp-day-btn[aria-current='step'] {
+  background: rgba(244, 210, 126, 0.12);
+}
+.nmp-day-n {
+  flex: none;
+  min-width: 4.5em;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #e2c27a;
+}
+.nmp-day-t {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+}
+.nmp-here,
+.nmp-seen {
+  flex: none;
+  font-size: 0.8125rem;
+  color: #f4d27e;
+}
+
+/* «ذكّرني كل يوم» inside the plan's card */
+.nmp-rem-wrap {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(226, 194, 122, 0.3);
+}
+.nmp-rem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.nmp-bell {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  color: #1b2f57;
+  background: #e2c27a;
+}
+.nmp-rem-t {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.nmp-rem-t b {
+  font-size: 0.90625rem;
+  color: #fbf0d2;
+}
+.nmp-rem-t i {
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #e8dcc0;
+}
+.nmp-sw {
+  position: relative;
+  flex: none;
+  width: 52px;
+  height: 44px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.nmp-sw::before {
+  content: '';
+  position: absolute;
+  inset: 7px 1px;
+  border-radius: 15px;
+  background: rgba(201, 162, 74, 0.28);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  transition: background var(--motion-fast, 120ms) var(--ease-enter);
+}
+.nmp-sw i {
+  position: absolute;
+  top: 10px;
+  inset-inline-start: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fbf0d2;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  transition: inset-inline-start var(--motion-fast, 120ms) var(--ease-enter);
+}
+.nmp-sw[aria-checked='true']::before {
+  background: #e2c27a;
+  box-shadow: inset 0 0 0 1px #fff3cf;
+}
+.nmp-sw[aria-checked='true'] i {
+  inset-inline-start: 24px;
+}
+.nmp-when {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+.nmp-when-c {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 0;
+  border-radius: 22px;
+  background: none;
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 122, 0.6);
+  color: #fbf0d2;
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+/* Latin letters sit high in the face's line box: a little lower, so the ink is centred (CLAUDE.md §8) */
+[dir='ltr'] .nmp-when-c {
+  padding-top: 2.5px;
+}
+.nmp-when-c[aria-checked='true'] {
+  background: #e2c27a;
+  color: #1b2f57;
+  font-weight: 700;
+}
+.nmp-time {
+  min-height: 44px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: 12px;
+  background: #fbf0d2;
+  color: #1b2f57;
+  font: inherit;
+  font-size: 0.9375rem;
+}
+.nmp-rem-note {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: #fbf0d2;
+}
+
+/* ── The steps as a path: medallions on a dotted line ── */
+.nmp-path {
+  margin: 0;
+  padding: 4px 8px;
+  list-style: none;
+}
+.nmp-st {
+  position: relative;
+}
+.nmp-st:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  inset-inline-start: 19px;
+  top: 54px;
+  bottom: -10px;
+  border-inline-start: 2px dotted rgba(201, 162, 74, 0.75);
+}
+.nmp-st-a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 8px 0;
+  color: var(--pe-lapis);
+  text-decoration: none;
+}
+.nmp-md {
+  position: relative;
+  z-index: 1;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1;
+  color: #1e3a6b;
+  background: #fffaf0;
+  box-shadow:
+    0 0 0 1.2px #c9a24a,
+    0 0 0 3.5px #f8f0dc,
+    0 0 0 4.5px rgba(201, 162, 74, 0.5);
+}
+.is-open .nmp-md {
+  color: #f4d27e;
+  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3.5px #f8f0dc;
+}
+.is-here .nmp-md {
+  width: 46px;
+  height: 46px;
+  margin-inline: -3px;
+  font-size: 1.3125rem;
+  color: #1b2f57;
+  background: radial-gradient(circle, #fff6da, #f1d58f);
+  box-shadow:
+    0 0 0 1.6px #1e3a6b,
+    0 0 0 4px #f8f0dc,
+    0 0 0 5px rgba(201, 162, 74, 0.7),
+    0 0 14px rgba(244, 210, 126, 0.85);
+  animation: nmp-glow var(--motion-slow, 200ms) var(--ease-enter) backwards;
+}
+@keyframes nmp-glow {
+  from {
+    box-shadow:
+      0 0 0 1.6px #1e3a6b,
+      0 0 0 4px #f8f0dc,
+      0 0 0 5px rgba(201, 162, 74, 0.7),
+      0 0 0 rgba(244, 210, 126, 0);
+  }
+}
+.nmp-st-t {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.nmp-st-t b {
+  font-family: var(--font-text);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--pe-ink);
+}
+.nmp-st-t i {
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--pe-muted);
+}
+.nmp-tag {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 13px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.nmp-tag.is-open {
+  color: #5d4a26;
+  background: #f3ead2;
+}
+.nmp-tag.is-open svg {
+  width: 13px;
+  height: 13px;
+}
+.nmp-tag.is-here {
+  color: #fbf0d2;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+}
+.nmp-st-a > svg:last-child {
+  flex: none;
+  color: var(--pe-gold-d);
+}
+[dir='ltr'] .nmp-st-a > svg:last-child,
+[dir='ltr'] .nmp-ih-a svg {
+  transform: scaleX(-1);
+}
+
+/* ── «تعلّم بالصورة»: two tiles with B14's paintings ── */
+.nmp-tiles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.nmp-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 6px 6px 10px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #fffaf0, #f4e8cc);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.3),
+    0 2px 6px rgba(90, 60, 10, 0.12);
+  color: #1d1914;
+  text-decoration: none;
+}
+.nmp-tile-img {
+  display: block;
+  height: 5.25rem;
+  margin-bottom: 6px;
+  border-radius: 11px;
+  background: center 60% / cover no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.7);
+}
+.nmp-tile b {
+  padding: 0 6px;
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: #1d1914;
+}
+.nmp-tile i {
+  padding: 0 6px;
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #5f574b;
+}
+
+/* ── «اسأل» ── */
+.nmp-ask {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+  padding: 12px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #fffaf0, #f6ecd4);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1d1914;
+}
+.nmp-ask-ic {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  color: #f4d27e;
+  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+}
+.nmp-ask p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 0.84375rem;
+  line-height: 1.65;
+}
+.nmp-ask-btn {
+  flex: none;
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 22px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+  color: #fbf0d2;
+  font: inherit;
+  font-size: 0.90625rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ── IslamHouse in its frame ── */
+.nmp-ih ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nmp-ih-a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 48px;
+  border-bottom: 1px solid var(--pe-hair);
+  color: var(--pe-ink);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.nmp-ih-a svg {
+  flex: none;
+  color: var(--pe-gold-d);
+}
+.nmp-ih-n {
+  margin: 8px 0 2px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+}
+
+/* ── A step ── */
+.nmp-where {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 6px 2px 12px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--pe-gold-d);
+}
+.nmp-segs {
+  display: flex;
+  gap: 4px;
+}
+.nmp-segs i {
+  width: 1.5rem;
+  height: 5px;
+  border-radius: 3px;
+  background: rgba(201, 162, 74, 0.35);
+}
+.nmp-segs i.on {
+  background: #1e3a6b;
+}
+.pe[data-light='night'] .nmp-segs i.on {
+  background: #f4d27e;
+}
+.nmp-body .nm-body {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 2;
+  color: var(--pe-ink);
+}
+.nmp-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.nmp-text {
+  margin: 0;
+  text-align: center;
+}
+.nmp-ayah,
+.nmp-hadith {
+  margin: 4px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.375rem;
+  line-height: 2.1;
+  color: #1a1610;
+  overflow-wrap: normal;
+}
+.nmp-hadith {
+  font-size: 1.1875rem;
+  line-height: 2;
+}
+.nmp-ref {
+  margin: 6px 0 10px;
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.nmp-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+.nmp-act {
+  flex: 1 1 8rem;
+  line-height: 1.35;
+}
+.nmp-credit {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+}
+.nmp-credit a {
+  color: var(--pe-lapis);
+}
+.nmp-tafsir {
+  margin-top: 10px;
+  border-top: 1px solid var(--pe-hair);
+  text-align: start;
+}
+.nmp-tafsir .nmp-tafsir-h {
+  margin: 10px 0 2px;
+  font-family: inherit;
+  font-size: 0.90625rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--pe-gold-d);
+}
+.nmp-tafsir p:not(.nmp-tafsir-h) {
+  margin: 0 0 4px;
+  padding: 0 4px;
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 2;
+  color: var(--pe-ink);
+}
+.nmp-meaning {
+  margin-top: 10px;
+  text-align: start;
+}
+.nmp-text .nmp-meaning {
+  margin: 14px 0 0;
+}
+/* the reader's meaning block (quran/Meaning.tsx) as it is; here its label, credit and notes at 13 px, the page's least */
+.nmp-meaning :is(.section-label, .small, .meaning-credit, .meaning-notes summary) {
+  font-size: 0.8125rem;
+}
+.nmp-note {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.nmp-hadith-tr {
+  margin: 8px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.85;
+  color: var(--pe-ink);
+  text-align: start;
+}
+.nmp-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 10px;
+  margin: 10px 0 0;
+}
+.nmp-grade {
+  gap: 4px;
+}
+.nmp-grade svg {
+  width: 14px;
+  height: 14px;
+}
+.nmp-attr {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+}
+.nmp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.nmp-chip {
+  font-size: 0.875rem;
+  white-space: normal;
+  text-align: center;
+}
+/* a question of the starting path: its title, and its question under it (as the current page's list) */
+.nmp-chip-t {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 0;
+}
+.nmp-chip-t b {
+  font-weight: 700;
+}
+.nmp-chip-t i {
+  font-style: normal;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--pe-muted);
+}
+.nmp-q {
+  margin: 0 0 2px;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: #e8dcc0;
+}
+.nmp-nav {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 4px;
+  margin-top: 20px;
+}
+.nmp-next {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 18px;
+  border-radius: 26px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 2.5px #1e3a6b,
+    inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+    0 3px 10px rgba(20, 35, 80, 0.28);
+  color: #fbf0d2;
+  font-size: 1rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+.nmp-prev {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  color: var(--pe-lapis);
+  font-size: 0.875rem;
+  text-align: center;
+}
+.nmp-last {
+  margin: 0;
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+  text-align: center;
+}
+.nmp-priv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 14px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+  text-align: center;
+}
+.nmp-priv svg {
+  flex: none;
+}
+
+/* ── By night: the paper cards and tiles keep the day's ink (a lit page on the lapis sky) ── */
+.pe[data-light='night'] :is(.nmp-tile, .nmp-ask) {
+  --pe-ink: #1d1914;
+  --pe-muted: #5f574b;
+  --pe-gold-d: #795d24;
+  --pe-lapis: #1e3a6b;
+}
+.pe[data-light='night'] .pe-frame .nmp-tafsir p:not(.nmp-tafsir-h),
+.pe[data-light='night'] .pe-frame :is(.translation, .section-label, .meaning-block *) {
+  color: var(--pe-ink);
+}
+
+/* ── A press sinks, on the shared token ── */
+.nmp :is(.nmp-gold, .nmp-link, .nmp-st-a, .nmp-tile, .nmp-ask-btn, .nmp-next, .nmp-when-c, .nmp-day-item, .nmp-ih-a) {
+  transition:
+    transform var(--motion-fast, 120ms) var(--ease-enter),
+    opacity var(--motion-fast, 120ms) var(--ease-enter);
+}
+.nmp :is(.nmp-gold, .nmp-st-a, .nmp-tile, .nmp-ask-btn, .nmp-next, .nmp-when-c, .nmp-day-item):active {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .is-here .nmp-md {
+    animation: none;
+  }
+  .nmp :is(.nmp-gold, .nmp-st-a, .nmp-tile, .nmp-ask-btn, .nmp-next, .nmp-when-c, .nmp-day-item):active {
+    transform: none;
+  }
+  .nmp-sw::before,
+  .nmp-sw i {
+    transition: none;
+  }
+}
