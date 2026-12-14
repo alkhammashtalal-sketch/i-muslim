@@ -583,6 +583,23 @@
   "openName": "لاپەڕەی ناوەکە",
   "openCalendar": "ڕۆژژمێر"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "نوێ",
+  "sheet": "ڕۆژووم بیر بخەرەوە",
+  "off": "هیچ بیرخستنەوەیەک چالاک نییە",
+  "label.fastArafah": "بیرخستنەوەی ڕۆژووی ڕۆژی عەرەفە",
+  "label.fastAshura": "بیرخستنەوەی ڕۆژووی تاسووعا و عاشوورا",
+  "label.fastShawwal": "بیرخستنەوەی ڕۆژووی شەش ڕۆژی شەووال",
+  "label.fastDhulHijjah": "بیرخستنەوەی دە ڕۆژەکەی زولحیججە",
+  "when.fastArafah": "ئێوارەی ٨ی زولحیججە، {n} خولەک دوای مەغریب",
+  "when.fastAshura": "ئێوارەی ٨ و ٩ی موحەڕەم، {n} خولەک دوای مەغریب",
+  "when.fastShawwal": "ئێوارەی ڕۆژی جەژنی ڕەمەزان، {n} خولەک دوای مەغریب، یەک بیرخستنەوە",
+  "when.fastDhulHijjah": "ئێوارەی دوا ڕۆژی زولقەعدە، {n} خولەک دوای مەغریب",
+  "title.fastArafah": "ڕۆژووی ڕۆژی عەرەفە",
+  "title.fastAshura": "ڕۆژووی تاسووعا و عاشوورا",
+  "title.fastShawwal": "ڕۆژووی شەش ڕۆژی شەووال",
+  "title.fastDhulHijjah": "دە ڕۆژەکەی زولحیججە"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "لە ئەپی «مسلم»ـەوە"
  },

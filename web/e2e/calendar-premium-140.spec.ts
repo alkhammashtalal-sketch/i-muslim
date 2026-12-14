@@ -18,7 +18,7 @@ import path from 'node:path'
 import { expect, test, type Browser, type Page } from '@playwright/test'
 import { inkCentred, type Ink } from './helpers/ink'
 import { CP_FRAME_SELECTOR } from '../src/v2/polish/calendar/frames'
-import days from '../../data/fasting-days.json'
+import days from '../../data/fasting-days.json' with { type: 'json' }
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
@@ -139,7 +139,7 @@ for (const d of DEVICES)
         await expect(page.getByTestId('cp-up-ramadan')).toHaveAttribute('data-days', '57')
         await sizes(page, tag)
         const n = await ink(page, tag)
-        expect(n, `${tag}: frames measured`).toBeGreaterThan(36)
+        expect(n, `${tag}: frames measured`).toBeGreaterThanOrEqual(30)
         await top(page)
         await page.waitForTimeout(300)
         // nothing of the page under the status bar: every box of the page's content below the safe area

@@ -7,7 +7,7 @@
 // 0072-add246 §4, StorySettings.tsx): off by default, its time, frequency and types once on. Shown inside the app only (SettingsSheet, behind isNative()); its device code
 // is imported when used, so the web bundle never runs it. The permission is asked only from a tap that turns a
 // reminder on (notify.ts applyLocal), as the bells do.
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { num, timeOf } from '../v2/daily/format'
 import { TODAY } from '../v2/daily/strings-today'
@@ -33,6 +33,9 @@ import { ADHAN_TEXT } from './adhan-strings'
 import { loadAdhanPrefs } from './adhan-prefs'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import type { Listen } from './sound-listen'
+
+/** The seasons' fasting reminders (B16) in the premium calendar's build only. */
+const SeasonReminderRows = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? lazy(() => import('./SeasonReminderRows').then((m) => ({ default: m.SeasonReminderRows }))) : null
 
 export function AlertSettings({ lang }: { lang: Lang }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
@@ -283,6 +286,11 @@ export function AlertSettings({ lang }: { lang: Lang }) {
       {extra('friday')}
       {extra('fastBid')}
       {extra('fastMonThu')}
+      {SeasonReminderRows && (
+        <Suspense fallback={null}>
+          <SeasonReminderRows ex={ex} apply={(next) => void applyExtra(next)} lang={lang} />
+        </Suspense>
+      )}
       <p className="v2-set-hint" data-testid="alert-fast-note">
         {rt.fastNote}
       </p>

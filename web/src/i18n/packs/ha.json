@@ -646,6 +646,23 @@
   "openName": "Shafin sunan",
   "openCalendar": "Kalanda"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Sabo",
+  "sheet": "Tunatar da ni azumi",
+  "off": "Babu tunatarwar da ke kunne",
+  "label.fastArafah": "Tunatarwar azumin Ranar Arafa",
+  "label.fastAshura": "Tunatarwar azumin Tasu'a da Ashura",
+  "label.fastShawwal": "Tunatarwar azumin kwanaki shida na Shawwal",
+  "label.fastDhulHijjah": "Tunatarwar kwanaki goma na Zul Hijja",
+  "when.fastArafah": "Yammacin 8 ga Zul Hijja, minti {n} bayan Magriba",
+  "when.fastAshura": "Yammacin 8 da 9 ga Muharram, minti {n} bayan Magriba",
+  "when.fastShawwal": "Yammacin Idin Ƙaramar Sallah, minti {n} bayan Magriba, tunatarwa ɗaya",
+  "when.fastDhulHijjah": "Yammacin ranar ƙarshe ta Zul Ƙa'ada, minti {n} bayan Magriba",
+  "title.fastArafah": "Azumin Ranar Arafa",
+  "title.fastAshura": "Azumin Tasu'a da Ashura",
+  "title.fastShawwal": "Azumin kwanaki shida na Shawwal",
+  "title.fastDhulHijjah": "Kwanaki goma na Zul Hijja"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Daga manhajar Muslim"
  },

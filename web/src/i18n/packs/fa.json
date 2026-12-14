@@ -581,6 +581,23 @@
   "openName": "صفحهٔ نام",
   "openCalendar": "تقویم"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "جدید",
+  "sheet": "روزه را یادم بینداز",
+  "off": "هیچ یادآوری‌ای روشن نیست",
+  "label.fastArafah": "یادآوری روزهٔ روز عرفه",
+  "label.fastAshura": "یادآوری روزهٔ تاسوعا و عاشورا",
+  "label.fastShawwal": "یادآوری روزهٔ شش روز از شوال",
+  "label.fastDhulHijjah": "یادآوری ده روز نخست ذی‌الحجه",
+  "when.fastArafah": "شامگاه هشتم ذی‌الحجه، {n} دقیقه پس از مغرب",
+  "when.fastAshura": "شامگاه هشتم و نهم محرم، {n} دقیقه پس از مغرب",
+  "when.fastShawwal": "شامگاه روز عید فطر، {n} دقیقه پس از مغرب، یک یادآوری",
+  "when.fastDhulHijjah": "شامگاه آخرین روز ذی‌القعده، {n} دقیقه پس از مغرب",
+  "title.fastArafah": "روزهٔ روز عرفه",
+  "title.fastAshura": "روزهٔ تاسوعا و عاشورا",
+  "title.fastShawwal": "روزهٔ شش روز از شوال",
+  "title.fastDhulHijjah": "ده روز نخست ذی‌الحجه"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "از برنامهٔ «مسلم»"
  },

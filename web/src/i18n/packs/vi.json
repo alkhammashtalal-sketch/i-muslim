@@ -701,6 +701,23 @@
   "openName": "Trang của tên gọi",
   "openCalendar": "Lịch"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Mới",
+  "sheet": "Nhắc tôi nhịn chay",
+  "off": "Không có lời nhắc nào đang bật",
+  "label.fastArafah": "Nhắc nhịn chay Ngày Arafah",
+  "label.fastAshura": "Nhắc nhịn chay Tasu'a và Ashura",
+  "label.fastShawwal": "Nhắc nhịn chay sáu ngày Shawwal",
+  "label.fastDhulHijjah": "Nhắc mười ngày của Dhul Hijjah",
+  "when.fastArafah": "Tối ngày 8 Dhul Hijjah, {n} phút sau Maghrib",
+  "when.fastAshura": "Tối ngày 8 và 9 Muharram, {n} phút sau Maghrib",
+  "when.fastShawwal": "Tối ngày Eid al-Fitr, {n} phút sau Maghrib, một lời nhắc",
+  "when.fastDhulHijjah": "Tối ngày cuối của Dhul Qa'dah, {n} phút sau Maghrib",
+  "title.fastArafah": "Nhịn chay Ngày Arafah",
+  "title.fastAshura": "Nhịn chay Tasu'a và Ashura",
+  "title.fastShawwal": "Nhịn chay sáu ngày Shawwal",
+  "title.fastDhulHijjah": "Mười ngày của Dhul Hijjah"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Từ ứng dụng Muslim"
  },

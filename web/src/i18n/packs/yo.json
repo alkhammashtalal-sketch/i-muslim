@@ -677,6 +677,23 @@
   "openName": "Oju-iwe orukọ naa",
   "openCalendar": "Kalẹnda"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Tuntun",
+  "sheet": "Rán mi létí awẹ",
+  "off": "Ko si iranti ti o tan",
+  "label.fastArafah": "Iranti awẹ Ọjọ Arafah",
+  "label.fastAshura": "Iranti awẹ Tasu'a ati Ashura",
+  "label.fastShawwal": "Iranti awẹ ọjọ mẹfa Shawwal",
+  "label.fastDhulHijjah": "Iranti ọjọ mẹwaa Dhul Hijjah",
+  "when.fastArafah": "Alẹ ọjọ 8 Dhul Hijjah, iṣẹju {n} lẹhin Maghrib",
+  "when.fastAshura": "Alẹ ọjọ 8 ati 9 Muharram, iṣẹju {n} lẹhin Maghrib",
+  "when.fastShawwal": "Alẹ ọjọ Eid al-Fitr, iṣẹju {n} lẹhin Maghrib, iranti kan",
+  "when.fastDhulHijjah": "Alẹ ọjọ ikẹhin Dhul Qa'dah, iṣẹju {n} lẹhin Maghrib",
+  "title.fastArafah": "Awẹ Ọjọ Arafah",
+  "title.fastAshura": "Awẹ Tasu'a ati Ashura",
+  "title.fastShawwal": "Awẹ ọjọ mẹfa Shawwal",
+  "title.fastDhulHijjah": "Ọjọ mẹwaa Dhul Hijjah"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Lati ohun elo Muslim"
  },

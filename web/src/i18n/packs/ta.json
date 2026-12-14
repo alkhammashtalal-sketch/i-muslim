@@ -590,6 +590,23 @@
   "openName": "திருநாமத்தின் பக்கம்",
   "openCalendar": "நாட்காட்டி"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "புதியது",
+  "sheet": "நோன்பை நினைவூட்டு",
+  "off": "எந்த நினைவூட்டலும் இயக்கத்தில் இல்லை",
+  "label.fastArafah": "அரஃபா நாள் நோன்பு நினைவூட்டல்",
+  "label.fastAshura": "தாஸூஆ, ஆஷூரா நோன்பு நினைவூட்டல்",
+  "label.fastShawwal": "ஷவ்வாலின் ஆறு நாள் நோன்பு நினைவூட்டல்",
+  "label.fastDhulHijjah": "துல் ஹஜ்ஜாவின் பத்து நாட்கள் நினைவூட்டல்",
+  "when.fastArafah": "துல் ஹஜ்ஜா 8 மாலை, மஃரிபுக்கு {n} நிமிடங்கள் பின்",
+  "when.fastAshura": "முஹர்ரம் 8, 9 மாலைகளில், மஃரிபுக்கு {n} நிமிடங்கள் பின்",
+  "when.fastShawwal": "ஈதுல் ஃபித்ர் மாலை, மஃரிபுக்கு {n} நிமிடங்கள் பின், ஒரே நினைவூட்டல்",
+  "when.fastDhulHijjah": "துல் கஅதாவின் கடைசி நாள் மாலை, மஃரிபுக்கு {n} நிமிடங்கள் பின்",
+  "title.fastArafah": "அரஃபா நாள் நோன்பு",
+  "title.fastAshura": "தாஸூஆ, ஆஷூரா நோன்பு",
+  "title.fastShawwal": "ஷவ்வாலின் ஆறு நாள் நோன்பு",
+  "title.fastDhulHijjah": "துல் ஹஜ்ஜாவின் பத்து நாட்கள்"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "«முஸ்லிம்» செயலியிலிருந்து"
  },

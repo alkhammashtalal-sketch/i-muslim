@@ -707,6 +707,23 @@
   "openName": "Die Seite des Namens",
   "openCalendar": "Kalender"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Neu",
+  "sheet": "Ans Fasten erinnern",
+  "off": "Keine Erinnerung aktiv",
+  "label.fastArafah": "Erinnerung an das Fasten am Tag von Arafa",
+  "label.fastAshura": "Erinnerung an das Fasten an Tasu‘a und ‘Aschura",
+  "label.fastShawwal": "Erinnerung an das Fasten von sechs Tagen im Schawwal",
+  "label.fastDhulHijjah": "Erinnerung an die zehn Tage des Dhu l-Hiddscha",
+  "when.fastArafah": "Am Abend des 8. Dhu l-Hiddscha, {n} Minuten nach Maghrib",
+  "when.fastAshura": "An den Abenden des 8. und 9. Muharram, {n} Minuten nach Maghrib",
+  "when.fastShawwal": "Am Abend des Festes des Fastenbrechens, {n} Minuten nach Maghrib, eine Erinnerung",
+  "when.fastDhulHijjah": "Am Abend des letzten Tages des Dhu l-Qa‘da, {n} Minuten nach Maghrib",
+  "title.fastArafah": "Fasten am Tag von Arafa",
+  "title.fastAshura": "Fasten an Tasu‘a und ‘Aschura",
+  "title.fastShawwal": "Sechs Fastentage im Schawwal",
+  "title.fastDhulHijjah": "Die zehn Tage des Dhu l-Hiddscha"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Aus der App „Muslim“"
  },

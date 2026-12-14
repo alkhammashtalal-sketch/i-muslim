@@ -617,6 +617,23 @@
   "openName": "Stranica imena",
   "openCalendar": "Kalendar"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Novo",
+  "sheet": "Podsjeti me na post",
+  "off": "Nijedan podsjetnik nije uključen",
+  "label.fastArafah": "Podsjetnik na post Dana Arefata",
+  "label.fastAshura": "Podsjetnik na post Tasue i Ašure",
+  "label.fastShawwal": "Podsjetnik na šest dana posta u ševvalu",
+  "label.fastDhulHijjah": "Podsjetnik na deset dana zul-hidždžeta",
+  "when.fastArafah": "Uveče 8. zul-hidždžeta, {n} minuta nakon akšama",
+  "when.fastAshura": "Uveče 8. i 9. muharrema, {n} minuta nakon akšama",
+  "when.fastShawwal": "Uveče na Ramazanski bajram, {n} minuta nakon akšama, jedan podsjetnik",
+  "when.fastDhulHijjah": "Uveče posljednjeg dana zul-ka‘deta, {n} minuta nakon akšama",
+  "title.fastArafah": "Post Dana Arefata",
+  "title.fastAshura": "Post Tasue i Ašure",
+  "title.fastShawwal": "Šest dana posta u ševvalu",
+  "title.fastDhulHijjah": "Deset dana zul-hidždžeta"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Iz aplikacije „Muslim“"
  },

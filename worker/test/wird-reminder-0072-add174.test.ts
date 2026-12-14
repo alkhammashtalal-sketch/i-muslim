@@ -95,7 +95,7 @@ describe('2. relative to the chosen prayer and minutes, through the bells’ pla
   })
   it('its own slot, last, within the day’s ids; with every other alert on it stays within the 64', () => {
     // after it only «قصة وفائدة» (add-on 0072-add246 §4), added last in its turn
-    expect(ALL_KINDS.slice(ALL_KINDS.indexOf('wird') + 1)).toEqual(['story', 'suhoor']) // the suhoor appended after (Ramadan 1.4.0): earlier ids unchanged
+    expect(ALL_KINDS.slice(ALL_KINDS.indexOf('wird') + 1)).toEqual(['story', 'suhoor', 'fastSeason']) // the suhoor appended after (Ramadan 1.4.0), then the seasons' fasting reminder (B16): earlier ids unchanged
     expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS)
     const all = plan({ bells: ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: true, pre: { on: true, min: 15 }, wird: { on: true, prayer: 'asr', min: 10 } })
     expect(all.length).toBeLessThanOrEqual(64)

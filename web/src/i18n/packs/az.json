@@ -606,6 +606,23 @@
   "openName": "Adın səhifəsi",
   "openCalendar": "Təqvim"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Yeni",
+  "sheet": "Orucu xatırlat",
+  "off": "Açıq xatırlatma yoxdur",
+  "label.fastArafah": "Ərəfə günü orucu xatırlatması",
+  "label.fastAshura": "Tasua və Aşura orucu xatırlatması",
+  "label.fastShawwal": "Şəvvalın altı günlük orucu xatırlatması",
+  "label.fastDhulHijjah": "Zilhiccənin on günü xatırlatması",
+  "when.fastArafah": "8 Zilhiccə axşamı, məğribdən {n} dəqiqə sonra",
+  "when.fastAshura": "8 və 9 Məhərrəm axşamları, məğribdən {n} dəqiqə sonra",
+  "when.fastShawwal": "Ramazan bayramı axşamı, məğribdən {n} dəqiqə sonra, bir xatırlatma",
+  "when.fastDhulHijjah": "Zilqədənin son günü axşamı, məğribdən {n} dəqiqə sonra",
+  "title.fastArafah": "Ərəfə günü orucu",
+  "title.fastAshura": "Tasua və Aşura orucu",
+  "title.fastShawwal": "Şəvvalın altı günlük orucu",
+  "title.fastDhulHijjah": "Zilhiccənin on günü"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Muslim tətbiqindən"
  },

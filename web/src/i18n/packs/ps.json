@@ -582,6 +582,23 @@
   "openName": "د نوم مخ",
   "openCalendar": "کلیز"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "نوی",
+  "sheet": "د روژې یادونه راکړه",
+  "off": "هېڅ یادونه چالانه نه ده",
+  "label.fastArafah": "د عرفې د ورځې د روژې یادونه",
+  "label.fastAshura": "د تاسوعا او عاشورا د روژې یادونه",
+  "label.fastShawwal": "د شوال د شپږو ورځو د روژې یادونه",
+  "label.fastDhulHijjah": "د ذوالحجې د لسو ورځو یادونه",
+  "when.fastArafah": "د ذوالحجې د ۸مې ماښام، له ماښام لمانځه {n} دقیقې وروسته",
+  "when.fastAshura": "د محرم د ۸مې او ۹مې ماښام، له ماښام لمانځه {n} دقیقې وروسته",
+  "when.fastShawwal": "د کوچني اختر د ورځې ماښام، له ماښام لمانځه {n} دقیقې وروسته، یوه یادونه",
+  "when.fastDhulHijjah": "د ذوالقعدې د وروستۍ ورځې ماښام، له ماښام لمانځه {n} دقیقې وروسته",
+  "title.fastArafah": "د عرفې د ورځې روژه",
+  "title.fastAshura": "د تاسوعا او عاشورا روژه",
+  "title.fastShawwal": "د شوال د شپږو ورځو روژه",
+  "title.fastDhulHijjah": "د ذوالحجې لس ورځې"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "د «مسلم» له اپلیکېشن څخه"
  },

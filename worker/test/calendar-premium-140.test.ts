@@ -314,3 +314,58 @@ describe('the new words in the 32 languages (CLAUDE.md §4), SunCalc\'s line and
     }
   })
 })
+
+describe('«ذكّرني بالصيام» (add-on 19:10 §1–2): the settings\' own switches over one saved choice', () => {
+  it('the sheet: Monday and Thursday, the white days, the four seasons each with «جديد», the settings\' fastNote', async () => {
+    const { FastRemindSheet, fastRemindersOn } = await import('../../web/src/v2/polish/calendar/FastRemindSheet')
+    const { EXTRA_DEFAULTS, SEASON_IDS } = await import('../../web/src/native/reminders')
+    const { REMINDER_TEXT } = await import('../../web/src/native/reminder-strings')
+    const { SEASON_REMINDER_TEXT } = await import('../../web/src/native/season-reminder-strings')
+    for (const lang of ['ar', 'en', 'ur'] as const) {
+      const ex = { ...EXTRA_DEFAULTS, fastMonThu: true, fastArafah: true }
+      const html = render(lang, h(FastRemindSheet, { date: local(2026, 12, 13), ex, setEx: () => {}, onClose: () => {} }))
+      for (const k of ['cp-remind-fastMonThu', 'cp-remind-fastBid', ...SEASON_IDS.map((x) => `alert-${x}`)]) expect(html, k).toContain(`data-testid="${k}"`)
+      expect(html.match(/class="v2-set-new"/g)?.length).toBe(4)
+      expect(html).toContain(SEASON_REMINDER_TEXT[lang].fresh)
+      expect(textsOf(html, 'v2-set-hint').at(-1)).toBe(REMINDER_TEXT[lang].fastNote)
+      const sw = (id: string) => html.match(new RegExp(`<button[^>]*data-testid="${id}"[^>]*>`))![0]
+      expect(sw('cp-remind-fastMonThu')).toContain('aria-checked="true"')
+      expect(sw('cp-remind-fastBid')).toContain('aria-checked="false"')
+      expect(sw('alert-fastArafah')).toContain('aria-checked="true"')
+      expect(sw('alert-fastAshura')).toContain('aria-checked="false"')
+      expect(html).toContain('data-testid="alert-fastSeason-min"')
+      expect(fastRemindersOn(ex, lang)).toEqual([REMINDER_TEXT[lang].monThuTitle, SEASON_REMINDER_TEXT[lang].title.fastArafah])
+    }
+  })
+  it('one source of state: the settings and the sheet read alert-prefs and plan through device.applyExtraReminders; the seasons\' rows one component', () => {
+    const sheet = read('web/src/v2/polish/calendar/FastRemindSheet.tsx')
+    const set = read('web/src/native/AlertSettings.tsx')
+    expect(sheet).toContain("import { loadExtraReminders } from '../../../native/alert-prefs'")
+    expect(sheet).toContain('d.applyExtraReminders(next, lang)')
+    expect(set).toContain('d.applyExtraReminders(next, lang)')
+    expect(sheet).toContain('<SeasonReminderRows')
+    expect(set).toContain('<SeasonReminderRows ex={ex}')
+    // the settings' rows only in the premium calendar's build, the chunk lazy
+    expect(set).toMatch(/const SeasonReminderRows = import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(/)
+    // the tile in the phone's app only
+    expect(read('web/src/v2/polish/calendar/CalendarPremium.tsx')).toMatch(/\{native && \(\s*<div className="cp-tiles"/)
+  })
+  it('the 32 languages: every season string, {n} or {min} kept', async () => {
+    const { SEASON_REMINDER_TEXT } = await import('../../web/src/native/season-reminder-strings')
+    const { SEASON_IDS } = await import('../../web/src/native/reminders')
+    for (const lang of INTERFACE_LANGS) {
+      const t = SEASON_REMINDER_TEXT[lang]
+      for (const k of ['fresh', 'sheet', 'off'] as const) expect(t[k], `${lang}.${k}`).toBeTruthy()
+      for (const k of SEASON_IDS) {
+        expect(t.label[k], `${lang}.label.${k}`).toBeTruthy()
+        expect(t.title[k], `${lang}.title.${k}`).toBeTruthy()
+        expect(t.when[k], `${lang}.when.${k}`).toMatch(lang === 'ar' ? /\{min\}/ : /\{n\}/)
+        if (lang !== 'en') expect(t.label[k], `${lang} is English`).not.toBe(SEASON_REMINDER_TEXT.en.label[k])
+      }
+    }
+    for (const code of PACK_LANGS) {
+      const keys = Object.keys(JSON.parse(read(`web/src/i18n/packs/${code}.json`)))
+      expect(keys[keys.indexOf('web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT') - 1]).toBe('web/src/native/reminder-strings.ts#REMINDER_TEXT')
+    }
+  })
+})

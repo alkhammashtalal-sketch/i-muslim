@@ -582,6 +582,23 @@
   "openName": "የስሙ ገጽ",
   "openCalendar": "የቀን መቁጠሪያ"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "አዲስ",
+  "sheet": "ጾምን አስታውሰኝ",
+  "off": "የበራ ማስታወሻ የለም",
+  "label.fastArafah": "የዐረፋ ቀን ጾም ማስታወሻ",
+  "label.fastAshura": "የታሱዓእ እና የዓሹራእ ጾም ማስታወሻ",
+  "label.fastShawwal": "የሸዋል ስድስት ቀናት ጾም ማስታወሻ",
+  "label.fastDhulHijjah": "የዙል ሒጃ አሥር ቀናት ማስታወሻ",
+  "when.fastArafah": "በዙል ሒጃ 8 ምሽት፣ ከመግሪብ {n} ደቂቃ በኋላ",
+  "when.fastAshura": "በሙሐረም 8 እና 9 ምሽት፣ ከመግሪብ {n} ደቂቃ በኋላ",
+  "when.fastShawwal": "በዒድ አል-ፊጥር ምሽት፣ ከመግሪብ {n} ደቂቃ በኋላ፣ አንድ ማስታወሻ",
+  "when.fastDhulHijjah": "በዙል ቂዕዳ የመጨረሻ ቀን ምሽት፣ ከመግሪብ {n} ደቂቃ በኋላ",
+  "title.fastArafah": "የዐረፋ ቀን ጾም",
+  "title.fastAshura": "የታሱዓእ እና የዓሹራእ ጾም",
+  "title.fastShawwal": "የሸዋል ስድስት ቀናት ጾም",
+  "title.fastDhulHijjah": "የዙል ሒጃ አሥር ቀናት"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "ከ«ሙስሊም» መተግበሪያ"
  },

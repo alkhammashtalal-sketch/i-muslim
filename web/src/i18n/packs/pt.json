@@ -740,6 +740,23 @@
   "openName": "A página do nome",
   "openCalendar": "Calendário"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Novo",
+  "sheet": "Lembrar-me de jejuar",
+  "off": "Nenhum lembrete ativado",
+  "label.fastArafah": "Lembrete do jejum do Dia de Arafah",
+  "label.fastAshura": "Lembrete do jejum de Tasu'a e Ashura",
+  "label.fastShawwal": "Lembrete do jejum de seis dias de Shawwal",
+  "label.fastDhulHijjah": "Lembrete dos dez dias de Dhul-Hijjah",
+  "when.fastArafah": "Na noite de 8 de Dhul-Hijjah, {n} minutos depois do Maghrib",
+  "when.fastAshura": "Nas noites de 8 e 9 de Muharram, {n} minutos depois do Maghrib",
+  "when.fastShawwal": "Na noite do Eid al-Fitr, {n} minutos depois do Maghrib, um só lembrete",
+  "when.fastDhulHijjah": "Na noite do último dia de Dhul-Qa'dah, {n} minutos depois do Maghrib",
+  "title.fastArafah": "O jejum do Dia de Arafah",
+  "title.fastAshura": "O jejum de Tasu'a e Ashura",
+  "title.fastShawwal": "O jejum de seis dias de Shawwal",
+  "title.fastDhulHijjah": "Os dez dias de Dhul-Hijjah"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Do app Muslim"
  },

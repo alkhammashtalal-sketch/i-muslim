@@ -636,6 +636,23 @@
   "openName": "Ukurasa wa jina",
   "openCalendar": "Kalenda"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Mpya",
+  "sheet": "Nikumbushe kufunga",
+  "off": "Hakuna ukumbusho uliowashwa",
+  "label.fastArafah": "Ukumbusho wa kufunga Siku ya Arafa",
+  "label.fastAshura": "Ukumbusho wa kufunga Tasua na Ashura",
+  "label.fastShawwal": "Ukumbusho wa kufunga siku sita za Shawwal",
+  "label.fastDhulHijjah": "Ukumbusho wa siku kumi za Dhul Hijja",
+  "when.fastArafah": "Jioni ya tarehe 8 Dhul Hijja, dakika {n} baada ya Magharibi",
+  "when.fastAshura": "Jioni za tarehe 8 na 9 Muharram, dakika {n} baada ya Magharibi",
+  "when.fastShawwal": "Jioni ya Idi al-Fitr, dakika {n} baada ya Magharibi, ukumbusho mmoja",
+  "when.fastDhulHijjah": "Jioni ya siku ya mwisho ya Dhul Qaada, dakika {n} baada ya Magharibi",
+  "title.fastArafah": "Kufunga Siku ya Arafa",
+  "title.fastAshura": "Kufunga Tasua na Ashura",
+  "title.fastShawwal": "Kufunga siku sita za Shawwal",
+  "title.fastDhulHijjah": "Siku kumi za Dhul Hijja"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Kutoka programu ya «Muslim»"
  },

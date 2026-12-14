@@ -731,6 +731,23 @@
   "openName": "La pagina del nome",
   "openCalendar": "Calendario"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Nuovo",
+  "sheet": "Ricordami di digiunare",
+  "off": "Nessun promemoria attivo",
+  "label.fastArafah": "Promemoria del digiuno del Giorno di Arafah",
+  "label.fastAshura": "Promemoria del digiuno di Tasu'a e Ashura",
+  "label.fastShawwal": "Promemoria del digiuno di sei giorni di Shawwal",
+  "label.fastDhulHijjah": "Promemoria dei dieci giorni di Dhu al-Hijja",
+  "when.fastArafah": "La sera dell'8 Dhu al-Hijja, {n} minuti dopo il Maghrib",
+  "when.fastAshura": "Le sere dell'8 e del 9 Muharram, {n} minuti dopo il Maghrib",
+  "when.fastShawwal": "La sera dell'Eid al-Fitr, {n} minuti dopo il Maghrib, un solo promemoria",
+  "when.fastDhulHijjah": "La sera dell'ultimo giorno di Dhu al-Qa'da, {n} minuti dopo il Maghrib",
+  "title.fastArafah": "Il digiuno del Giorno di Arafah",
+  "title.fastAshura": "Il digiuno di Tasu'a e Ashura",
+  "title.fastShawwal": "Il digiuno di sei giorni di Shawwal",
+  "title.fastDhulHijjah": "I dieci giorni di Dhu al-Hijja"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Dall’app Muslim"
  },

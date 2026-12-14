@@ -784,3 +784,53 @@
   line-height: 1.4;
   cursor: pointer;
 }
+
+/* «ذكّرني بالصيام» (add-on 19:10 §1): the tile under the grid, paper in the gold rule as the fasting line; its sheet's
+   rows are the settings' own (v2-set-group), on the sheet's paper. */
+.cp-tiles {
+  display: grid;
+  gap: 8px;
+  margin: 10px 4px 0;
+}
+.cp-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 56px;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffaf0, #f6ecd4);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.22);
+  color: #1d1914;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.cp-tile-text {
+  display: grid;
+  flex: 1;
+  gap: 2px;
+  min-width: 0;
+}
+.cp-tile-k {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #1e3a6b;
+}
+.cp-tile-v {
+  font-size: 0.8125rem;
+  color: #5b4f3c;
+}
+.cp-tile:focus-visible {
+  outline: 2px solid #1e3a6b;
+  outline-offset: 2px;
+}
+.cp-remind {
+  display: grid;
+  gap: 2px;
+  padding: 4px 2px 8px;
+}

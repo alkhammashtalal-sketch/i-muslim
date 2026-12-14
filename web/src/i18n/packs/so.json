@@ -628,6 +628,23 @@
   "openName": "Bogga magaca",
   "openCalendar": "Kalandarka"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Cusub",
+  "sheet": "I xasuusi soonka",
+  "off": "Xasuusin la shiday ma jirto",
+  "label.fastArafah": "Xasuusinta soonka Maalinta Carafo",
+  "label.fastAshura": "Xasuusinta soonka Taasuucaa iyo Caashuuraa",
+  "label.fastShawwal": "Xasuusinta soonka lix maalmood ee Shawwaal",
+  "label.fastDhulHijjah": "Xasuusinta tobanka maalmood ee Dul Xijja",
+  "when.fastArafah": "Fiidka 8da Dul Xijja, {n} daqiiqo kadib Maqrib",
+  "when.fastAshura": "Fiidka 8da iyo 9ka Muxarram, {n} daqiiqo kadib Maqrib",
+  "when.fastShawwal": "Fiidka Ciidul Fidri, {n} daqiiqo kadib Maqrib, hal xasuusin",
+  "when.fastDhulHijjah": "Fiidka maalinta ugu dambeysa ee Dul Qacda, {n} daqiiqo kadib Maqrib",
+  "title.fastArafah": "Soonka Maalinta Carafo",
+  "title.fastAshura": "Soonka Taasuucaa iyo Caashuuraa",
+  "title.fastShawwal": "Soonka lix maalmood ee Shawwaal",
+  "title.fastDhulHijjah": "Tobanka maalmood ee Dul Xijja"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Waxaa laga soo diray barnaamijka Muslim"
  },

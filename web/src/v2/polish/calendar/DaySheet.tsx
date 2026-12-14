@@ -8,7 +8,7 @@
 // takes it (DeviceCalendarSheets.tsx AddDaySheet).
 // A modal dialog: the page behind it takes no touch and no focus, Tab stays inside it, Escape, the close button and a
 // press outside close it, and the focus goes back where it was.
-import { useEffect, useId, useRef } from 'react'
+import { useEffect, useId, useRef, type ReactNode } from 'react'
 import { IconClose } from '../../../components/Icons'
 import { useI18n } from '../../../i18n'
 import { hadithPath, navigate } from '../../../quran/route'
@@ -89,12 +89,10 @@ type Props = {
   onAdd?: () => void
 }
 
-export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Props) {
-  const { lang, t } = useI18n()
-  const s = FAST[lang]
-  const T = TODAY[lang]
+/** The premium calendar's sheet: a modal dialog over the page (inert behind it), the focus on the sheet itself and back
+ *  where it was after, Escape and a tap outside closing it, Tab kept inside. The day's sheet and «ذكّرني بالصيام». */
+export function CpSheet({ head, labelledBy, testId, onClose, children }: { head: ReactNode; labelledBy: string; testId: string; onClose: () => void; children: ReactNode }) {
   const ref = useRef<HTMLDialogElement>(null)
-  const titleId = useId()
   const closing = useRef(onClose)
   closing.current = onClose
   useEffect(() => {
@@ -115,19 +113,13 @@ export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Pro
       back?.focus?.({ preventScroll: true })
     }
   }, [])
-  const st = fast ? statusOf(fast) : null
-  const evidence = fast && (fast.kind || fast.ramadan) ? fast : null
-  const shown = new Set(evidence ? hadithsOf(evidence).map((x) => x.h.id) : [])
-  // the day's occasions as the classic day card names them, and one hadith per id not already shown above
-  const seen = new Set<string>()
-  const more = events.filter((e) => !shown.has(e.hadith_id) && !seen.has(e.hadith_id) && seen.add(e.hadith_id))
   return (
     <dialog
       ref={ref}
       className="cp-sheet"
       tabIndex={-1}
-      aria-labelledby={titleId}
-      data-testid="cp-sheet"
+      aria-labelledby={labelledBy}
+      data-testid={testId}
       onCancel={(e) => {
         e.preventDefault()
         closing.current()
@@ -153,18 +145,44 @@ export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Pro
       }}
     >
       <span className="cp-grab" aria-hidden="true" />
-      <div className="cp-sh-head">
-        <span className="cp-medal cp-medal-sheet" aria-hidden="true">
-          <MoonDisc date={date} r={15} />
-        </span>
-        <div className="cp-sh-title">
-          <h2 id={titleId}>{title}</h2>
-          <p>{sub}</p>
-        </div>
-        <button type="button" className="cp-x" onClick={() => closing.current()} aria-label={t.close} data-testid="cp-sheet-close">
-          <IconClose size={18} />
-        </button>
+      {head}
+      {children}
+    </dialog>
+  )
+}
+
+/** The sheet's head: a medal, the title and its line, the close button. */
+export function CpSheetHead({ id, medal, title, sub, onClose, closeId = 'cp-sheet-close' }: { id: string; medal: ReactNode; title: string; sub?: string; onClose: () => void; closeId?: string }) {
+  const { t } = useI18n()
+  return (
+    <div className="cp-sh-head">
+      <span className="cp-medal cp-medal-sheet" aria-hidden="true">
+        {medal}
+      </span>
+      <div className="cp-sh-title">
+        <h2 id={id}>{title}</h2>
+        {sub && <p>{sub}</p>}
       </div>
+      <button type="button" className="cp-x" onClick={onClose} aria-label={t.close} data-testid={closeId}>
+        <IconClose size={18} />
+      </button>
+    </div>
+  )
+}
+
+export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Props) {
+  const { lang } = useI18n()
+  const s = FAST[lang]
+  const T = TODAY[lang]
+  const titleId = useId()
+  const st = fast ? statusOf(fast) : null
+  const evidence = fast && (fast.kind || fast.ramadan) ? fast : null
+  const shown = new Set(evidence ? hadithsOf(evidence).map((x) => x.h.id) : [])
+  // the day's occasions as the classic day card names them, and one hadith per id not already shown above
+  const seen = new Set<string>()
+  const more = events.filter((e) => !shown.has(e.hadith_id) && !seen.has(e.hadith_id) && seen.add(e.hadith_id))
+  return (
+    <CpSheet labelledBy={titleId} testId="cp-sheet" onClose={onClose} head={<CpSheetHead id={titleId} medal={<MoonDisc date={date} r={15} />} title={title} sub={sub} onClose={onClose} />}>
       {fast && st && (
         <p className="cp-status" data-testid="cp-status">
           <FastMark kind={fast.kind} />
@@ -172,7 +190,7 @@ export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Pro
         </p>
       )}
       {fast?.sighting && <p className="cp-sighting">{capital(s.sighting)}</p>}
-      {evidence && <Evidence day={evidence} onLeave={() => closing.current()} />}
+      {evidence && <Evidence day={evidence} onLeave={onClose} />}
       {events.length > 0 && (
         <div className="cp-events" data-testid="cp-events">
           <p className="cp-events-title">{events.map((e) => T.events[e.key as keyof typeof T.events] ?? e.name).join(' · ')}</p>
@@ -188,6 +206,6 @@ export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Pro
           <span>{DEVCAL[lang].addDay}</span>
         </button>
       )}
-    </dialog>
+    </CpSheet>
   )
 }

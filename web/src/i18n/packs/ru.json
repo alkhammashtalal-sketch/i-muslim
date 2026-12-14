@@ -589,6 +589,23 @@
   "openName": "Страница имени",
   "openCalendar": "Календарь"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Новое",
+  "sheet": "Напомнить о посте",
+  "off": "Напоминания выключены",
+  "label.fastArafah": "Напоминание о посте в день Арафа",
+  "label.fastAshura": "Напоминание о посте в Тасуа и Ашуру",
+  "label.fastShawwal": "Напоминание о шести днях поста в Шаввале",
+  "label.fastDhulHijjah": "Напоминание о десяти днях Зуль-хиджи",
+  "when.fastArafah": "Вечером 8 Зуль-хиджи, через {n} минут после магриба",
+  "when.fastAshura": "Вечером 8 и 9 Мухаррама, через {n} минут после магриба",
+  "when.fastShawwal": "Вечером в Праздник разговения, через {n} минут после магриба, одно напоминание",
+  "when.fastDhulHijjah": "Вечером последнего дня Зуль-каады, через {n} минут после магриба",
+  "title.fastArafah": "Пост в день Арафа",
+  "title.fastAshura": "Пост в Тасуа и Ашуру",
+  "title.fastShawwal": "Шесть дней поста в Шаввале",
+  "title.fastDhulHijjah": "Десять дней Зуль-хиджи"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Из приложения «Муслим»"
  },

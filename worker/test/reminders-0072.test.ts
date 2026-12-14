@@ -30,6 +30,10 @@ import {
   REMINDER_VIRTUE,
   remindersOfDay,
   riyadhDay,
+  SEASON_DAYS,
+  SEASON_IDS,
+  seasonFor,
+  seasonHadithLines,
   type ExtraReminders,
   type ReminderHadiths,
 } from '../../web/src/native/reminders'
@@ -135,7 +139,7 @@ describe('settings: off by default, minutes among the offered ones', () => {
 describe('ids: eighteen kinds within the 32 slots a day (16 before the alerts before the prayers, add-on 0072-add68 §3)', () => {
   it('unique across kinds and days, under 2^31', () => {
     // Then the iqama reminders (add-on 0072-add163 §٣.7), last so no earlier id moves.
-    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha', 'occasion', 'wird', 'story', 'suhoor'])
+    expect(ALL_KINDS).toEqual([...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, 'iqFajr', 'iqDhuhr', 'iqAsr', 'iqMaghrib', 'iqIsha', 'occasion', 'wird', 'story', 'suhoor', 'fastSeason'])
     expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS - 1)
     const ids = new Set<number>()
     for (let k = 0; k < 400; k++) for (const kind of ALL_KINDS) ids.add(alertId({ y: 2026, m: 10, d: 13 + k }, kind))
@@ -250,12 +254,22 @@ describe('Monday and Thursday', () => {
     for (const d of [9, 14, 15]) expect(noVoluntaryFast({ day: d, month: 12 }), `${d} Dhu al-Hijjah`).toBe(false)
     for (const m of [1, 2, 3, 4, 5, 6, 7, 8, 11]) for (const d of [13, 14, 15]) expect(noVoluntaryFast({ day: d, month: m })).toBe(false)
     // A whole Hijri year from 1 Ramadan 1448, every day with both on: no fasting reminder for Ramadan, the Eids or Tashreeq.
-    for (let k = 0; k < 360; k++) {
-      const day = ymd(new Date(Date.UTC(2027, 1, 7 + k)).toISOString().slice(0, 10))
-      const f = fastingFor(day, 0, { fastBid: true, fastMonThu: true })
-      const tomorrow = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d + 1, 12)), 0, 'UTC')!
-      if (noVoluntaryFast(tomorrow)) expect(f, JSON.stringify(tomorrow)).toEqual({})
-    }
+    // B16 (add-on 19:10 §8): with the seasons' four on too, and through the planner's own day (remindersOfDay), for the
+    // offsets −1, 0 and +1: no voluntary-fast reminder on the evening before any of those days, of any kind.
+    const all = on({ fastBid: true, fastMonThu: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
+    for (const offset of [-1, 0, 1])
+      for (let k = 0; k < 360; k++) {
+        const day = ymd(new Date(Date.UTC(2027, 1, 7 + k)).toISOString().slice(0, 10))
+        const f = fastingFor(day, offset, { fastBid: true, fastMonThu: true })
+        const tomorrow = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d + 1, 12)), offset, 'UTC')!
+        if (!noVoluntaryFast(tomorrow)) continue
+        expect(f, JSON.stringify(tomorrow)).toEqual({})
+        expect(seasonFor(day, offset, all), JSON.stringify(tomorrow)).toBeNull()
+        const fasting = remindersOfDay(day, times(day), all, 'ar', offset, H).filter((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === 'fastSeason')
+        // only the calendar's notice «غدًا عيد الفطر: لا يُصام» may stand that evening, never a reminder to fast
+        for (const r of fasting) expect(r.body, JSON.stringify(tomorrow)).not.toMatch(/يُستحب/)
+        expect(fasting.filter((r) => r.kind === 'fastSeason'), JSON.stringify(tomorrow)).toEqual([])
+      }
   })
 
   it('not on the eve of an Eid day or a day of Tashreeq, nor in Ramadan', () => {
@@ -269,6 +283,104 @@ describe('Monday and Thursday', () => {
 
   it('its hadith: the first narration of 5908, sahih, at-Tirmidhi', () => {
     expect(hadithLines('fastMonThu', 'ar', H)).toEqual([`«${data.hadiths.fastMonThu.quote.ar}»`, 'صحيح · حديث أبي هريرة الأول رواه الترمذي'])
+  })
+})
+
+describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium.md add-on 19:10 §2)', () => {
+  const FD = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/fasting-days.json'), 'utf8')) as { reasons: Record<string, { id: string; quote: Record<string, string>; gradeAr: string; attributionAr: string }> }
+  const allOn = on({ fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
+  /** Every evening from 20 June 2026, two years, on which a season reminder falls, with its tomorrow's Hijri date. */
+  const evenings = (r: ExtraReminders, offset = 0) => {
+    const out: { day: string; id: string; reason: string; h: string }[] = []
+    for (let k = 0; k < 720; k++) {
+      const day = ymd(new Date(Date.UTC(2026, 5, 20 + k)).toISOString().slice(0, 10))
+      const s = seasonFor(day, offset, r)
+      if (!s) continue
+      const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d + 1, 12)), offset, 'UTC')!
+      out.push({ day: `${day.y}-${String(day.m).padStart(2, '0')}-${String(day.d).padStart(2, '0')}`, id: s.id, reason: s.reason, h: `${h.day}/${h.month}/${h.year}` })
+    }
+    return out
+  }
+  it('off by default, and readExtra keeps only a true and an offered minute', () => {
+    for (const k of SEASON_IDS) expect(EXTRA_DEFAULTS[k]).toBe(false)
+    expect(EXTRA_DEFAULTS.fastSeasonMin).toBe(30)
+    expect(readExtra({ fastArafah: 'yes' as never, fastAshura: true, fastSeasonMin: 7 })).toMatchObject({ fastArafah: false, fastAshura: true, fastSeasonMin: 30 })
+    expect(readExtra({ fastSeasonMin: 45 }).fastSeasonMin).toBe(45)
+    // nothing planned while all are off: the plan as before
+    const now = new Date('2027-05-14T12:00:00+03:00')
+    expect(plan({ now, extra: EXTRA_DEFAULTS })).toEqual([])
+  })
+  it('each on its own evenings: Arafah the 8th of Dhul-Hijjah, Tasu\'a and Ashura the 8th and 9th of Muharram, six of Shawwal the Eid\'s evening, the ten the last of Dhul-Qa\'dah', () => {
+    expect(evenings(allOn).map((e) => [e.id, e.reason, e.h])).toEqual([
+      ['fastAshura', 'tasua', '9/1/1448'],
+      ['fastAshura', 'ashura', '10/1/1448'],
+      ['fastShawwal', 'six_shawwal', '2/10/1448'],
+      ['fastDhulHijjah', 'dhul_hijjah_ten', '1/12/1448'],
+      ['fastArafah', 'arafah', '9/12/1448'],
+      ['fastAshura', 'tasua', '9/1/1449'],
+      ['fastAshura', 'ashura', '10/1/1449'],
+      ['fastShawwal', 'six_shawwal', '2/10/1449'],
+      ['fastDhulHijjah', 'dhul_hijjah_ten', '1/12/1449'],
+      ['fastArafah', 'arafah', '9/12/1449'],
+      ['fastAshura', 'tasua', '9/1/1450'],
+      ['fastAshura', 'ashura', '10/1/1450'],
+    ])
+    // Arafah 1448 is Saturday 15 May 2027, so its evening before is Friday 14 May; the Eid al-Fitr is Tuesday 9 March
+    expect(evenings(allOn).find((e) => e.reason === 'arafah')!.day).toBe('2027-05-14')
+    expect(evenings(allOn).find((e) => e.reason === 'six_shawwal')!.day).toBe('2027-03-09')
+    // one switch, its own evenings only
+    for (const k of SEASON_IDS) expect(new Set(evenings(on({ [k]: true })).map((e) => e.id))).toEqual(new Set([k]))
+    // the offset moves them with the calendar
+    expect(evenings(on({ fastArafah: true }), 1)[0].day).toBe('2027-05-13')
+  })
+  it('its words are the calendar\'s own «غدًا…» line, its evidence the row of data/fasting-days.json as it is', () => {
+    const day = ymd('2027-05-14')
+    const [r] = remindersOfDay(day, times(day), on({ fastArafah: true }), 'ar', 0, H)
+    expect(r).toMatchObject({ kind: 'fastSeason', title: 'صيام يوم عرفة', url: '/today/calendar' })
+    const row = FD.reasons.arafah
+    expect(r.body.split('\n')).toEqual(['غدًا يوم عرفة: يُستحب صيامه', `«${row.quote.ar}»`, `${row.gradeAr} · ${row.attributionAr}`])
+    expect(r.at).toBe(times(day).maghrib.getTime() + 30 * 60_000)
+    for (const reason of Object.values(SEASON_DAYS).flatMap((x) => x.reasons)) {
+      const h = FD.reasons[reason]
+      expect(seasonHadithLines(reason, 'ar', null)).toEqual([`«${h.quote.ar}»`, `${h.gradeAr} · ${h.attributionAr}`])
+      // HadeethEnc's English where the row has it, never a translation of ours
+      expect(seasonHadithLines(reason, 'en', null)).toEqual(h.quote.en ? [`«${h.quote.ar}»`, `“${h.quote.en}”`, `${h.gradeAr} · ${h.attributionAr}`] : [`«${h.quote.ar}»`, `${h.gradeAr} · ${h.attributionAr}`])
+      expect(['65519', '10603']).not.toContain(h.id)
+    }
+    // six of Shawwal: «يُستحب صيام ستة أيام منه»; the evening of the Eid, 9 March 2027
+    const eid = ymd('2027-03-09')
+    expect(remindersOfDay(eid, times(eid), on({ fastShawwal: true }), 'ar', 0, H)[0].body.split('\n')[0]).toBe('غدًا من شوال: يُستحب صيام ستة أيام منه')
+    // the 32 languages: a title and the calendar's line in each
+    for (const l of BUILT) {
+      const [x] = remindersOfDay(day, times(day), on({ fastArafah: true }), l, 0, H)
+      expect(x.title, l).toBeTruthy()
+      expect(x.body.split('\n')[0], l).not.toContain('{')
+    }
+  })
+  it('one fasting reminder an evening: a season before the white days and the Monday and Thursday', () => {
+    // every season evening with all on: the season's alone, and some of them fall before a Monday or a Thursday
+    const both = on({ fastMonThu: true, fastBid: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
+    let met = 0
+    for (const e of evenings(allOn)) {
+      const day = ymd(e.day)
+      const rs = remindersOfDay(day, times(day), both, 'ar', 0, H).filter((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === 'fastSeason')
+      expect(rs.map((r) => r.kind), e.day).toEqual(['fastSeason'])
+      const w = new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCDay()
+      if (w === 1 || w === 4) met++
+    }
+    expect(met).toBeGreaterThan(0)
+  })
+  it('its id slot: one a day, after every earlier kind; its sound the reminders\' quiet one', () => {
+    expect(ALL_KINDS.at(-1)).toBe('fastSeason')
+    expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS - 1)
+    const now = new Date('2027-05-14T12:00:00+03:00')
+    const p = plan({ now, extra: on({ fastArafah: true }), days: 3 })
+    expect(p.map((a) => [a.kind, a.id])).toEqual([['fastSeason', alertId(ymd('2027-05-14'), 'fastSeason')]])
+    // the reminders' quiet sound, as Friday's, never the prayer's (the adhan when chosen)
+    for (const choice of ['calm', 'adhan:afasy'] as const) {
+      const ctx = { choice, ready: {} } as never
+      expect(toNotification(p[0], false, 'ios', ctx).sound, choice).toBe(toNotification({ ...p[0], kind: 'friday' }, false, 'ios', ctx).sound)
+    }
   })
 })
 

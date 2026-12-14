@@ -585,6 +585,23 @@
   "openName": "หน้าของพระนาม",
   "openCalendar": "ปฏิทิน"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "ใหม่",
+  "sheet": "เตือนฉันให้ถือศีลอด",
+  "off": "ไม่มีการเตือนที่เปิดอยู่",
+  "label.fastArafah": "เตือนการถือศีลอดวันอะเราะฟะฮ์",
+  "label.fastAshura": "เตือนการถือศีลอดตาซูอาอ์และอาชูรออ์",
+  "label.fastShawwal": "เตือนการถือศีลอดหกวันในเชาวาล",
+  "label.fastDhulHijjah": "เตือนสิบวันของซุลฮิจญะฮ์",
+  "when.fastArafah": "ค่ำวันที่ 8 ซุลฮิจญะฮ์ {n} นาทีหลังมัฆริบ",
+  "when.fastAshura": "ค่ำวันที่ 8 และ 9 มุฮัรร็อม {n} นาทีหลังมัฆริบ",
+  "when.fastShawwal": "ค่ำวันอีดิ้ลฟิฏร์ {n} นาทีหลังมัฆริบ เตือนครั้งเดียว",
+  "when.fastDhulHijjah": "ค่ำวันสุดท้ายของซุลเกาะอ์ดะฮ์ {n} นาทีหลังมัฆริบ",
+  "title.fastArafah": "การถือศีลอดวันอะเราะฟะฮ์",
+  "title.fastAshura": "การถือศีลอดตาซูอาอ์และอาชูรออ์",
+  "title.fastShawwal": "การถือศีลอดหกวันในเชาวาล",
+  "title.fastDhulHijjah": "สิบวันของซุลฮิจญะฮ์"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "จากแอป «มุสลิม»"
  },

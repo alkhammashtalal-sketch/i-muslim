@@ -29,7 +29,7 @@ import { tomorrowLine } from '../../daily/fasting-line'
 import { fastDayLocal } from '../../daily/fasting-model'
 import { FastMark } from '../../daily/FastMark'
 import { fill, gregorianText, hijriWritten, num, plural } from '../../daily/format'
-import { IcAdjust, IcCalendar, IcChevron, IcChevronPrev, IcQuestion } from '../../daily/icons'
+import { IcAdjust, IcCalendar, IcChevron, IcQuestion } from '../../daily/icons'
 import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
 import { DEVCAL } from '../../daily/strings-devcal'
 import { FAST } from '../../daily/strings-fasting'
@@ -38,6 +38,10 @@ import { HOME } from '../../home/strings'
 import { Medal, PremiumPage } from '../empty/PremiumPage'
 import { isWhite, slideOf, upcoming, type Upcoming } from './cal-premium-model'
 import { DaySheet } from './DaySheet'
+import { FastRemindSheet, FastRemindTile } from './FastRemindSheet'
+import { loadExtraReminders } from '../../../native/alert-prefs'
+import { isNative } from '../../../native/platform'
+import type { ExtraReminders } from '../../../native/reminders'
 import { CP_FRAMES, CP_WHOLE } from './frames'
 import { MoonDisc } from './MoonDisc'
 import { CALENDAR_PREMIUM } from './strings-calendar-premium'
@@ -46,6 +50,14 @@ import './calendar-premium.css'
 const DAY = 86_400_000
 const local = (d: Date, k: number) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + k, 12)
 const capital = (x: string) => x.charAt(0).toLocaleUpperCase() + x.slice(1)
+
+/** The months' arrows: the board's chevron, its ink centred on the box (the shared one sits half a unit off, and at 19 px
+ *  half a pixel, which the mirror of left-to-right pages doubles); 20 px, pointing to the reading direction's end. */
+const NavChevron = ({ way }: { way: 'prev' | 'next' }) => (
+  <svg width={20} height={20} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false" className="dt-chev">
+    <path d={way === 'next' ? 'm15 6-6 6 6 6' : 'm9 6 6 6-6 6'} />
+  </svg>
+)
 
 export default function CalendarPremium({ v }: { v: CalendarView }) {
   const { lang } = useI18n()
@@ -99,6 +111,10 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
   // The day's sheet: a day of the grid, or tomorrow from the fasting line (maybe in the next month).
   const [open, setOpen] = useState<Date | null>(null)
   const [addDay, setAddDay] = useState<Date | null>(null)
+  // «ذكّرني بالصيام» (add-on 19:10 §1–2): the settings' one saved choice, in the phone's app only
+  const native = useMemo(() => isNative(), [])
+  const [ex, setEx] = useState<ExtraReminders>(loadExtraReminders)
+  const [remind, setRemind] = useState(false)
   const sheetDay = useMemo(() => {
     if (!open) return null
     const inMonth = month.find((d) => sameDay(d.date, open))
@@ -121,7 +137,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
       <section className="pe-frame cp-frame" data-testid="cp-month" aria-label={`${monthName} ${year}`}>
         <div className="cp-sky" data-testid="cp-sky">
           <button type="button" className="cp-nav" aria-label={s.prevMonth} onClick={() => step('prev')} data-testid="cp-prev">
-            <IcChevronPrev />
+            <NavChevron way="prev" />
           </button>
           <div className={`cp-sky-title${slide.className}`} style={slide.style} key={`t${first.date.getTime()}`}>
             <p className="cp-mname" data-testid="cp-mname">
@@ -130,7 +146,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
             <p className="cp-myear">{year}</p>
           </div>
           <button type="button" className="cp-nav" aria-label={s.nextMonth} onClick={() => step('next')} data-testid="cp-next">
-            <IcChevron size={19} />
+            <NavChevron way="next" />
           </button>
           <p className="cp-range" data-testid="cp-range">
             {range}
@@ -200,6 +216,12 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
           </span>
         </div>
       </section>
+
+      {native && (
+        <div className="cp-tiles" data-testid="cp-tiles">
+          <FastRemindTile ex={ex} onOpen={() => setRemind(true)} />
+        </div>
+      )}
 
       <section className="cp-today" data-testid="cp-today" aria-label={P.today}>
         <span className="cp-medal" aria-hidden="true">
@@ -276,6 +298,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
         />
       )}
       {addDay && v.device.day && <AddDaySheet open onClose={() => setAddDay(null)} date={addDay} offset={offset} ability={v.device} />}
+      {remind && <FastRemindSheet date={today} ex={ex} setEx={setEx} onClose={() => setRemind(false)} />}
       {v.sheets}
     </PremiumPage>
   )

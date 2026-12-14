@@ -17,7 +17,7 @@ import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
 import { planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
-import { anyExtraOn, isReminderKind, REMINDER_KINDS, type ExtraReminders } from './reminders'
+import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
 import { entrySound, SILENCE_IOS, type Caps } from './adhan-sound'
@@ -84,6 +84,7 @@ export function switchesOn(p: AlertPrefs | undefined): Set<string> {
   if (p.adhkar?.morning) on.add('adhkar:morning')
   if (p.adhkar?.evening) on.add('adhkar:evening')
   for (const k of REMINDER_KINDS) if (p.extra?.[k]) on.add(`extra:${k}`)
+  for (const k of SEASON_IDS) if (p.extra?.[k]) on.add(`extra:${k}`)
   if (p.pre?.on) on.add('pre')
   if (p.iqama?.on) on.add('iqama')
   for (const id of OCCASION_IDS) if (occasionOn(p.occasions, id)) on.add(`occasion:${id}`)
@@ -126,7 +127,7 @@ const ANDROID_ICON = { smallIcon: 'ic_stat_muslim', iconColor: '#1E3A6B' }
 // The alert before a prayer (add-on 0072-add68 §3) takes the reminders' quiet sound: the prayer's own sound (the adhan
 // when chosen) stays for its entry.
 const soundKind = (k: PlannedAlert['kind']): AlertSoundKind =>
-  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || isPreKind(k) || isIqamaKind(k) || k === 'occasion' || k === 'wird' || k === 'story' ? 'adhkar' : 'prayer'
+  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || k === SEASON_KIND || isPreKind(k) || isIqamaKind(k) || k === 'occasion' || k === 'wird' || k === 'story' ? 'adhkar' : 'prayer'
 
 /** The alert's sound; on Android, with the switch on, the five entries' own high-importance channel for that sound. */
 const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang = 'ar') => {

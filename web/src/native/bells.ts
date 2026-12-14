@@ -12,7 +12,7 @@
 import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd, ymdIn } from '../daily/prayer'
 import { preMessage, pushMessage } from '../daily/notify-text'
 import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
-import { anyExtraOn, REMINDER_KINDS, remindersOfDay, type ExtraReminders, type ReminderHadiths, type ReminderKind } from './reminders'
+import { anyExtraOn, REMINDER_KINDS, remindersOfDay, SEASON_KIND, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { anyOccasionOn, occasionOfDay, type OccasionPrefs } from './occasions'
 import { OCCASION_TEXT } from './occasion-strings'
@@ -40,7 +40,7 @@ export type StoryKind = 'story'
 /** «منبّه السحور» as a notification where AlarmKit is not (Ramadan 1.4.0, suhoor.ts): planned by suhoor.ts, not here;
  *  its id slot comes last so no earlier kind's id moves. */
 export type SuhoorKind = 'suhoor'
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind | SuhoorKind
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind | SuhoorKind | SeasonKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening
@@ -48,9 +48,10 @@ export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', '
  *  al-ayyam al-bid, Monday and Thursday, the Name of the day), then the alerts before the five prayers (add-on
  *  0072-add68 §3, pre-prayer.ts), then the iqama reminders (add-on 0072-add163 §٣.7), then the calendar's seasons (add-on
  *  0072-add160 §ب10), then the wird's reminder (add-on 0072-add174 §4), then «قصة وفائدة» (add-on 0072-add246 §4), then
- *  «منبّه السحور» (Ramadan 1.4.0, suhoor.ts; planAlerts never plans it), each last when added so no earlier kind's id
- *  moves. 27 kinds, within the id's DAY_SLOTS a day. */
-export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS, 'occasion', 'wird', 'story', 'suhoor']
+ *  «منبّه السحور» (Ramadan 1.4.0, suhoor.ts; planAlerts never plans it), then the seasons' fasting reminder (B16, one
+ *  slot: no two seasons fall on one evening, reminders.ts seasonFor), each last when added so no earlier kind's id
+ *  moves. 28 kinds, within the id's DAY_SLOTS a day. */
+export const ALL_KINDS: readonly AlertKind[] = [...KINDS, 'adhkarMorning', 'adhkarEvening', ...REMINDER_KINDS, ...PRE_KINDS, ...IQAMA_KINDS, 'occasion', 'wird', 'story', 'suhoor', SEASON_KIND]
 /** The id's slots a day: 32 since 1.2 (16 before, when there were 13 kinds). Every plan replaces the whole pending set
  *  (notify.ts reschedule), so the ids of an older plan never meet these. */
 export const DAY_SLOTS = 32

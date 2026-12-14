@@ -588,6 +588,23 @@
   "openName": "Исм саҳифаси",
   "openCalendar": "Тақвим"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "Янги",
+  "sheet": "Рўзани эслатинг",
+  "off": "Ёқилган эслатма йўқ",
+  "label.fastArafah": "Арафа куни рўзаси эслатмаси",
+  "label.fastAshura": "Тосуъо ва Ошуро рўзаси эслатмаси",
+  "label.fastShawwal": "Шаввол олти кунлик рўзаси эслатмаси",
+  "label.fastDhulHijjah": "Зулҳижжанинг ўн куни эслатмаси",
+  "when.fastArafah": "8 Зулҳижжа оқшоми, шомдан {n} дақиқа кейин",
+  "when.fastAshura": "8 ва 9 Муҳаррам оқшомлари, шомдан {n} дақиқа кейин",
+  "when.fastShawwal": "Рамазон ҳайити оқшоми, шомдан {n} дақиқа кейин, битта эслатма",
+  "when.fastDhulHijjah": "Зулқаъданинг охирги куни оқшоми, шомдан {n} дақиқа кейин",
+  "title.fastArafah": "Арафа куни рўзаси",
+  "title.fastAshura": "Тосуъо ва Ошуро рўзаси",
+  "title.fastShawwal": "Шаввол олти кунлик рўзаси",
+  "title.fastDhulHijjah": "Зулҳижжанинг ўн куни"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "«Муслим» иловасидан"
  },

@@ -590,6 +590,23 @@
   "openName": "നാമത്തിന്റെ പേജ്",
   "openCalendar": "കലണ്ടർ"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "പുതിയത്",
+  "sheet": "നോമ്പ് ഓർമ്മിപ്പിക്കുക",
+  "off": "ഓർമ്മപ്പെടുത്തലൊന്നും ഓണല്ല",
+  "label.fastArafah": "അറഫാ ദിന നോമ്പിന്റെ ഓർമ്മപ്പെടുത്തൽ",
+  "label.fastAshura": "താസൂആഅ്, ആശൂറാഅ് നോമ്പിന്റെ ഓർമ്മപ്പെടുത്തൽ",
+  "label.fastShawwal": "ശവ്വാലിലെ ആറ് നോമ്പിന്റെ ഓർമ്മപ്പെടുത്തൽ",
+  "label.fastDhulHijjah": "ദുൽഹിജ്ജയിലെ പത്ത് ദിവസങ്ങളുടെ ഓർമ്മപ്പെടുത്തൽ",
+  "when.fastArafah": "ദുൽഹിജ്ജ 8-ന്റെ വൈകുന്നേരം, മഗ്‌രിബിന് {n} മിനിറ്റ് ശേഷം",
+  "when.fastAshura": "മുഹർറം 8, 9 തീയതികളുടെ വൈകുന്നേരം, മഗ്‌രിബിന് {n} മിനിറ്റ് ശേഷം",
+  "when.fastShawwal": "ഈദുൽ ഫിത്ർ ദിനത്തിന്റെ വൈകുന്നേരം, മഗ്‌രിബിന് {n} മിനിറ്റ് ശേഷം, ഒരു ഓർമ്മപ്പെടുത്തൽ",
+  "when.fastDhulHijjah": "ദുൽഖഅ്ദയുടെ അവസാന ദിവസത്തിന്റെ വൈകുന്നേരം, മഗ്‌രിബിന് {n} മിനിറ്റ് ശേഷം",
+  "title.fastArafah": "അറഫാ ദിന നോമ്പ്",
+  "title.fastAshura": "താസൂആഅ്, ആശൂറാഅ് നോമ്പ്",
+  "title.fastShawwal": "ശവ്വാലിലെ ആറ് നോമ്പ്",
+  "title.fastDhulHijjah": "ദുൽഹിജ്ജയിലെ പത്ത് ദിവസങ്ങൾ"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "«മുസ്‌ലിം» ആപ്പിൽ നിന്ന്"
  },

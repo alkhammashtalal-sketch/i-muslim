@@ -580,6 +580,23 @@
   "openName": "御名のページ",
   "openCalendar": "カレンダー"
  },
+ "web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT": {
+  "fresh": "新規",
+  "sheet": "斎戒を知らせる",
+  "off": "オンのリマインダーはありません",
+  "label.fastArafah": "アラファの日の斎戒のリマインダー",
+  "label.fastAshura": "タースーアーとアーシューラーの斎戒のリマインダー",
+  "label.fastShawwal": "シャウワールの六日間の斎戒のリマインダー",
+  "label.fastDhulHijjah": "ズー・アル＝ヒッジャの十日間のリマインダー",
+  "when.fastArafah": "ズー・アル＝ヒッジャ月 8 日の夕方、マグリブの {n} 分後",
+  "when.fastAshura": "ムハッラム月 8 日と 9 日の夕方、マグリブの {n} 分後",
+  "when.fastShawwal": "イード・アル＝フィトルの日の夕方、マグリブの {n} 分後、一回だけ",
+  "when.fastDhulHijjah": "ズー・アル＝カアダ月の最終日の夕方、マグリブの {n} 分後",
+  "title.fastArafah": "アラファの日の斎戒",
+  "title.fastAshura": "タースーアーとアーシューラーの斎戒",
+  "title.fastShawwal": "シャウワールの六日間の斎戒",
+  "title.fastDhulHijjah": "ズー・アル＝ヒッジャの十日間"
+ },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "アプリ「ムスリム」から"
  },
