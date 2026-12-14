@@ -182,7 +182,8 @@
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
    "web/src/v2/wird/strings.ts#WIRD/bukhariN",
    "web/src/verify/strings.ts#VERIFY/manual",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3159,7 +3160,7 @@
   "tripTitle": "Seu caminho até a oração",
   "stopLeave": "Saia",
   "stopArrive": "Chegue",
-  "stopAdhan": "Chamada",
+  "stopAdhan": "Adhan",
   "walkShort": "{n} min a pé",
   "marginShort": "{n} min antes do adhan",
   "leaveAlert": "Avisar quando for hora de sair",

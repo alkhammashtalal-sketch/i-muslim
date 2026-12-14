@@ -173,7 +173,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
    "web/src/v2/wird/strings.ts#WIRD/bukhariN",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3150,7 +3151,7 @@
   "tripTitle": "La tua strada verso la preghiera",
   "stopLeave": "Esci",
   "stopArrive": "Arrivi",
-  "stopAdhan": "Chiamata",
+  "stopAdhan": "Adhan",
   "walkShort": "{n} min a piedi",
   "marginShort": "{n} min prima dell’adhan",
   "leaveAlert": "Avvisami quando è ora di uscire",

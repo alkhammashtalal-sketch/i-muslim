@@ -150,7 +150,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
    "web/src/v2/wird/strings.ts#WIRD/rHayd",
    "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/v2/update/update-strings.ts#UPDATE_TEXT/version"
+   "web/src/v2/update/update-strings.ts#UPDATE_TEXT/version",
+   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3108,7 +3109,7 @@
   "tripTitle": "Ihr Weg zum Gebet",
   "stopLeave": "Losgehen",
   "stopArrive": "Ankommen",
-  "stopAdhan": "Gebetsruf",
+  "stopAdhan": "Adhan",
   "walkShort": "{n} Min. zu Fuß",
   "marginShort": "{n} Min. vor dem Adhan",
   "leaveAlert": "Erinnern, wenn es Zeit zum Losgehen ist",

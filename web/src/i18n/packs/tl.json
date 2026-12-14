@@ -125,7 +125,8 @@
    "web/src/v2/reading/strings.ts#READING/srcMuyassar",
    "web/src/v2/reading/strings.ts#READING/srcSaadi",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3083,7 +3084,7 @@
   "tripTitle": "Ang daan mo sa dasal",
   "stopLeave": "Umalis",
   "stopArrive": "Dumating",
-  "stopAdhan": "Azan",
+  "stopAdhan": "Adhan",
   "walkShort": "{n} min lakad",
   "marginShort": "{n} min bago ang adhan",
   "leaveAlert": "Ipaalam kapag oras nang umalis",
