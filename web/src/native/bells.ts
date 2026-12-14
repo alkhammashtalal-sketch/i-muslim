@@ -40,7 +40,10 @@ export type StoryKind = 'story'
 /** «منبّه السحور» as a notification where AlarmKit is not (Ramadan 1.4.0, suhoor.ts): planned by suhoor.ts, not here;
  *  its id slot comes last so no earlier kind's id moves. */
 export type SuhoorKind = 'suhoor'
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind | SuhoorKind
+/** «نبّهني وقت الخروج» (B18, relay/w1/topics/mosques-premium.md; v2/polish/mosques/leave-plan.ts, behind VITE_POLISH_MOSQUES):
+ *  planned there, never here; each its own slot of the day after every kind of ALL_KINDS (a type only: no id moves). */
+export type LeaveKind = 'leaveFajr' | 'leaveDhuhr' | 'leaveAsr' | 'leaveMaghrib' | 'leaveIsha'
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind | SuhoorKind | LeaveKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening

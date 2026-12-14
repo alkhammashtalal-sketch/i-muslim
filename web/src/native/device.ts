@@ -36,6 +36,7 @@ import { alertId } from './bells'
 import { ALARM_TEXT } from './alarm-strings'
 import { suhoorSide, SuhoorAlarm } from './suhoor-device'
 import { loadSuhoorPrefs, saveSuhoorPrefs, type SuhoorPrefs } from './suhoor'
+import { loadMosquePrefs } from '../daily/saved-mosques'
 
 /** «أذكار الصباح» / «أذكار المساء» (the widgets' own words), each opening its page. */
 export const adhkarTexts = (lang: string): AdhkarTexts => {
@@ -77,6 +78,8 @@ const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders
   occasions,
   wird,
   stories,
+  // «مسجدي» and «جامع الجمعة» (B18), only in a build with VITE_POLISH_MOSQUES=on: off, the choice is as before
+  ...(import.meta.env.VITE_POLISH_MOSQUES === 'on' ? { mosque: loadMosquePrefs() } : {}),
 })
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>
