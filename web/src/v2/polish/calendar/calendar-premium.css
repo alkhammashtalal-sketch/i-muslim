@@ -834,3 +834,183 @@
   gap: 2px;
   padding: 4px 2px 8px;
 }
+
+/* «مناسباتي» and «صيامي» (add-on 19:10 §3–7): the person's occasion a small lapis diamond in the cell's corner, a day
+   fasted a small gold mark in the other; the same two in the key, the tiles and the rows. */
+.cp-diamond {
+  display: inline-block;
+  flex: none;
+  width: 8px;
+  height: 8px;
+  background: #1e3a6b;
+  transform: rotate(45deg);
+  border-radius: 1.5px;
+}
+.cp-diamond-big {
+  width: 12px;
+  height: 12px;
+}
+.cp-gold-mark {
+  display: inline-block;
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #f3d98a, #b48a2e 70%);
+  box-shadow: 0 0 0 1px rgba(122, 88, 20, 0.45);
+}
+.cp-corner-mine,
+.cp-corner-fasted {
+  position: absolute;
+  top: 6px;
+}
+.cp-corner-mine {
+  inset-inline-end: 6px;
+  width: 6px;
+  height: 6px;
+}
+.cp-corner-fasted {
+  inset-inline-start: 5px;
+  width: 7px;
+  height: 7px;
+}
+.cp-diamond.is-legend,
+.cp-gold-mark.is-legend {
+  margin-inline-end: 6px;
+  vertical-align: middle;
+}
+.cp-row-mine {
+  width: 100%;
+  border-top: 0;
+  border-inline: 0;
+  background: none;
+  font: inherit;
+  color: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.cp-mine {
+  display: grid;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
+.cp-times {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.cp-times > span {
+  display: grid;
+  gap: 2px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(255, 250, 240, 0.9);
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.7);
+  text-align: center;
+}
+.cp-times-k {
+  font-size: 0.8125rem;
+  color: #5b4f3c;
+}
+.cp-times-v {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  color: #1e3a6b;
+}
+.cp-switch-row {
+  min-height: 48px;
+}
+.cp-cta-soft {
+  background: #fffaf0;
+  color: #1e3a6b;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+.cp-form {
+  display: grid;
+  gap: 12px;
+  padding: 6px 0 10px;
+}
+.cp-field {
+  display: grid;
+  gap: 6px;
+}
+.cp-field-k {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #1e3a6b;
+}
+.cp-field-v {
+  font-size: 0.8125rem;
+  color: #5b4f3c;
+}
+.cp-input {
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid rgba(201, 162, 74, 0.9);
+  border-radius: 12px;
+  background: #fffdf7;
+  color: #1d1914;
+  font: inherit;
+  font-size: 1rem;
+}
+.cp-input:focus-visible {
+  outline: 2px solid #1e3a6b;
+  outline-offset: 2px;
+}
+.cp-btn-danger {
+  color: #8a2a1e;
+}
+.cp-qada {
+  display: grid;
+  gap: 8px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 250, 240, 0.92);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+.cp-qada-title {
+  margin: 0;
+  font-size: 1rem;
+  color: #1e3a6b;
+}
+.cp-qada-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cp-qada-row .cp-field-k {
+  flex: 1;
+}
+.cp-step {
+  font-size: 1.25rem;
+  line-height: 1;
+  color: #1e3a6b;
+}
+.cp-step:disabled {
+  opacity: 0.45;
+}
+.cp-qada-n {
+  min-width: 2ch;
+  font-size: 1.25rem;
+  font-weight: 700;
+  text-align: center;
+  color: #1d1914;
+}
+.cp-qada-made {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: #1d1914;
+}
+/* Latin figures and words carry no descent in these two lines: their ink sits high, 2 px more above (the ink measure) */
+.cp-times.is-ltr > span {
+  padding: 12px 12px 8px;
+}
+/* the occasion sheet's choices: the whole width, wrapping, each 44 high (its own touch, no extension needed) */
+.cp-form .segmented {
+  display: flex;
+  flex-wrap: wrap;
+}
+.cp-form .segmented button {
+  flex: 1 1 auto;
+  min-height: 44px;
+}

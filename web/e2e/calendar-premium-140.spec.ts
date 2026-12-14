@@ -9,7 +9,10 @@
 //     inside it, Escape closes it and the focus goes back to the day; the close button closes it too;
 //   4 the month's slide: after «التالي» the grid comes in from the left in Arabic and from the right in English, 200 ms
 //     at most; with «تقليل الحركة» a fade with no move;
-//   5 a month of 30 days that begins on Saturday (six rows), one of 29 days, Ramadan and Dhul-Hijjah with their marks.
+//   5 a month of 30 days that begins on Saturday (six rows), one of 29 days, Ramadan and Dhul-Hijjah with their marks;
+//   6 (add-on 19:10 §3–7) the day sheet's suhoor and iftar, «نويتُ صيامه» on a day ahead (saved in the suhoor's days),
+//     «صمتُ هذا اليوم» today (the gold mark), an occasion added from the day, its diamond and its row in «القادم», edited
+//     and deleted; «صيامي» and «قضاء رمضان»; the key's two entries; ink and sizes in each sheet.
 // SHOTS=<dir> saves each scene as <name>-playwright.png; the ink measures go to <dir>/ink.txt.
 //   cd web && VITE_POLISH_CALENDAR=on npx vite build --mode native --outDir <on> && npx vite preview --mode native --outDir <on> --port <p>
 //   BASE_URL=http://localhost:<p> SHOTS=<dir> npx playwright test e2e/calendar-premium-140.spec.ts --project=mobile
@@ -280,3 +283,78 @@ test('5 the months: Sha\'ban 1448 (29 or 30), Ramadan, Shawwal and Dhul-Hijjah w
   INK.push(`months ${JSON.stringify(seen)}`)
   await page.context().close()
 })
+
+// ── 6: «مناسباتي» and «صيامي» (add-on 19:10 §3–7) ──
+for (const lang of ['ar', 'en'] as const)
+  test(`6 ${lang}: the day's times and intention, a day fasted, an occasion added, edited and deleted, «صيامي»`, async ({ browser }) => {
+    const page = await newPage(browser, DEVICES[1])
+    await open(page, lang, DAY_AT)
+    await expect(page.getByTestId('cp-legend-mine')).toBeVisible()
+    await expect(page.getByTestId('cp-legend-fasted')).toBeVisible()
+    if (lang === 'ar') {
+      await expect(page.getByTestId('cp-legend-mine')).toHaveText('مناسبتك')
+      await expect(page.getByTestId('cp-legend-fasted')).toHaveText('صمتَه')
+    }
+    const sheet = page.getByTestId('cp-sheet')
+    // Thursday 8 Rajab (17 December): ahead, recommended: the times and «نويتُ صيامه»; no «صمتُ»
+    await page.locator('.cp-day[data-h="8"]').click()
+    await expect(sheet).toBeVisible()
+    await expect(sheet.getByTestId('cp-times').locator('.cp-times-v')).toHaveCount(2)
+    await expect(sheet.getByTestId('cp-fasted')).toHaveCount(0)
+    await sheet.getByTestId('cp-intend').click()
+    await expect(sheet.getByTestId('cp-intend')).toHaveAttribute('aria-checked', 'true')
+    expect(await page.evaluate(() => JSON.parse(localStorage.getItem('muslim.suhoor.v1') ?? '{}').days)).toEqual(['2026-12-17'])
+    await sizes(page, `mine-day-${lang}`, '[data-testid="cp-sheet"]')
+    await ink(page, `mine-day-${lang}`, '.cp-sheet .cp-x, .cp-sheet .cp-medal, .cp-sheet .cp-cta, .cp-sheet .cp-times > span')
+    await shot(page, `calendar-mine-day-w390-${lang}`)
+    await page.keyboard.press('Escape')
+    // today, 4 Rajab: «صمتُ هذا اليوم», no intention; the cell's gold mark
+    await page.locator('.cp-day[data-h="4"]').click()
+    await expect(sheet.getByTestId('cp-intend')).toHaveCount(0)
+    await sheet.getByTestId('cp-fasted').click()
+    await page.keyboard.press('Escape')
+    await expect(page.locator('.cp-day[data-h="4"]')).toHaveAttribute('data-fasted', 'true')
+    // an occasion on 20 Rajab from the day's sheet
+    await page.locator('.cp-day[data-h="20"]').click()
+    await sheet.getByTestId('cp-add-event').click()
+    const ev = page.getByTestId('cp-event-sheet')
+    await expect(ev).toBeVisible()
+    await expect(ev.getByTestId('cp-event-privacy')).toBeVisible()
+    if (lang === 'ar') await expect(ev.getByTestId('cp-event-privacy')).toHaveText('مناسباتك على جوالك، ولا تصلنا.')
+    await ev.getByTestId('cp-event-name').fill(lang === 'ar' ? 'ذكرى العائلة' : 'Family day')
+    await page.waitForTimeout(250)
+    await sizes(page, `mine-event-${lang}`, '[data-testid="cp-event-sheet"]')
+    await ink(page, `mine-event-${lang}`, '.cp-sheet .cp-x, .cp-sheet .cp-cta')
+    await shot(page, `calendar-mine-event-w390-${lang}`)
+    await ev.getByTestId('cp-event-save').click()
+    await expect(ev).toHaveCount(0)
+    await expect(page.locator('.cp-day[data-h="20"]')).toHaveAttribute('data-mine', 'true')
+    await expect(page.locator('.cp-day[data-h="20"] .cp-corner-mine')).toHaveCount(1)
+    const row = page.getByTestId('cp-up-mine-e1')
+    await expect(row).toBeVisible()
+    await expect(row).toHaveAttribute('data-days', '16')
+    const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('muslim.myEvents.v1') ?? '{}'))
+    expect(stored.list).toEqual([expect.objectContaining({ id: 'e1', basis: 'hijri', y: 1448, m: 7, d: 20, repeat: 'yearly' })])
+    await shot(page, `calendar-mine-month-w390-${lang}`, true)
+    // edited from «القادم»: once, on the Gregorian 29 December; then deleted
+    await row.click()
+    await expect(ev).toBeVisible()
+    await ev.getByTestId('cp-event-name').fill('X')
+    await ev.getByTestId('cp-event-save').click()
+    await expect(row.locator('.cp-row-name')).toHaveText('X')
+    await row.click()
+    await ev.getByTestId('cp-event-delete').click()
+    await expect(row).toHaveCount(0)
+    await expect(page.locator('.cp-day[data-h="20"]')).not.toHaveAttribute('data-mine', 'true')
+    // «صيامي»: today counted; «قضاء رمضان» set to 3, no ruling text
+    await expect(page.getByTestId('cp-fasted-count')).toContainText(lang === 'ar' ? '١' : '1')
+    await page.getByTestId('cp-tile-fasts').click()
+    const fs_ = page.getByTestId('cp-fasts-sheet')
+    for (let i = 0; i < 3; i++) await fs_.getByTestId('cp-qada-more').click()
+    await expect(fs_.getByTestId('cp-qada-owed')).toHaveText(lang === 'ar' ? '٣' : '3')
+    expect(await fs_.textContent()).not.toMatch(/يجب|واجب|فتوى|must|obligat|fatwa/i)
+    await sizes(page, `mine-fasts-${lang}`, '[data-testid="cp-fasts-sheet"]')
+    await ink(page, `mine-fasts-${lang}`, '.cp-sheet .cp-x, .cp-sheet .cp-medal, .cp-qada .cp-nav')
+    await shot(page, `calendar-mine-fasts-w390-${lang}`)
+    await page.context().close()
+  })

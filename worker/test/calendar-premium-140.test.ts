@@ -347,8 +347,8 @@ describe('«ذكّرني بالصيام» (add-on 19:10 §1–2): the settings\'
     expect(set).toContain('<SeasonReminderRows ex={ex}')
     // the settings' rows only in the premium calendar's build, the chunk lazy
     expect(set).toMatch(/const SeasonReminderRows = import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(/)
-    // the tile in the phone's app only
-    expect(read('web/src/v2/polish/calendar/CalendarPremium.tsx')).toMatch(/\{native && \(\s*<div className="cp-tiles"/)
+    // the reminder's tile in the phone's app only (the other two, «مناسباتي» and «صيامي», everywhere)
+    expect(read('web/src/v2/polish/calendar/CalendarPremium.tsx')).toContain('{native && <FastRemindTile ex={ex} onOpen={() => setRemind(true)} />}')
   })
   it('the 32 languages: every season string, {n} or {min} kept', async () => {
     const { SEASON_REMINDER_TEXT } = await import('../../web/src/native/season-reminder-strings')
@@ -408,6 +408,36 @@ describe('item 3: «منبّه السحور» on the days intended, 45 minutes b
   })
 })
 
+describe('item 4: the day sheet', () => {
+  it('«نويتُ صيامه» from tomorrow on, never a day «لا يُصام» nor in Ramadan; «صمتُ هذا اليوم» today and before', async () => {
+    const { canIntend, canMarkFasted } = await import('../../web/src/v2/polish/calendar/MyCalendar')
+    const today = local(2026, 12, 13)
+    const day = (y: number, m: number, d: number) => fastDayLocal(local(y, m, d), 0)
+    expect(canIntend(local(2026, 12, 14), today, day(2026, 12, 14), false)).toBe(true)
+    expect(canIntend(today, today, day(2026, 12, 13), false)).toBe(false)
+    expect(canIntend(local(2027, 3, 9), today, day(2027, 3, 9), false)).toBe(false) // Eid al-Fitr
+    expect(canIntend(local(2027, 5, 17), today, day(2027, 5, 17), false)).toBe(false) // Tashreeq
+    expect(canIntend(local(2027, 2, 20), today, day(2027, 2, 20), true)).toBe(false) // Ramadan
+    expect(canMarkFasted(today, today, day(2026, 12, 13))).toBe(true)
+    expect(canMarkFasted(local(2026, 12, 14), today, day(2026, 12, 14))).toBe(false)
+  })
+  it('the sheet\'s part: no switch to intend on an Eid; the occasion button; the times from the prayer engine when a place is saved', async () => {
+    const { DayExtras } = await import('../../web/src/v2/polish/calendar/MyCalendar')
+    const { readFasts } = await import('../../web/src/native/my-calendar')
+    const props = (d: Date) => ({ date: d, today: local(2026, 12, 13), fast: fastDayLocal(d, 0), inRamadan: false, intended: false, fasts: readFasts(null), dayEvents: [], onIntend: () => {}, onFasts: () => {}, onNewEvent: () => {}, onEditEvent: () => {} })
+    const eid = render('ar', h(DayExtras, props(local(2027, 3, 9))))
+    expect(eid).not.toContain('data-testid="cp-intend"')
+    expect(eid).toContain('data-testid="cp-add-event"')
+    const thu = render('ar', h(DayExtras, props(local(2026, 12, 17))))
+    expect(thu).toContain('data-testid="cp-intend"')
+    expect(thu).not.toContain('data-testid="cp-fasted"')
+    // the times use the engine's dayTimes and the saved method (no new computation): read from the source
+    const src = read('web/src/v2/polish/calendar/MyCalendar.tsx')
+    expect(src).toContain('dayTimes(place, ymdOfDate(date), { ...prayerOptions(loadPrayerPrefs(place))')
+    expect(src).toContain('timeOf(t.fajr, lang, place.timeZone), iftar: timeOf(t.maghrib, lang, place.timeZone)')
+  })
+})
+
 describe('item 5: «مناسباتي»', () => {
   it('a yearly Hijri occasion on the 30th falls on the last day of a month of 29; monthly too; Gregorian 31 and 29 February', async () => {
     const C = await import('../../web/src/native/my-calendar')
@@ -463,7 +493,7 @@ describe('item 5: «مناسباتي»', () => {
       schedule: async ({ notifications }: { notifications: { id: number }[] }) => ((st.pending = notifications.slice(0, 64)), { notifications }),
       checkExactNotificationSetting: async () => ({ exact_alarm: 'denied' }),
     } as never
-    const ctx = { place: { ...RIY, source: 'city' }, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', platform: 'ios', hijriOffset: 0 } as never
+    const ctx = { place: { ...RIY, source: 'city' }, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', platform: 'ios', hijriOffset: 0, eventWords: eventWords('ar') } as never
     await reschedule(api, { bells: ['fajr'], ward: false, calendar: { events: all, intended: [] } }, ctx, now)
     expect(st.pending.map((x) => x.id)).toContain(p[0].id)
     await reschedule(api, { bells: ['fajr'], ward: false, calendar: { events: C.deleteEvent(all, 'e1'), intended: [] } }, ctx, now)
@@ -485,6 +515,36 @@ describe('item 5: «مناسباتي»', () => {
     expect(read('web/src/native/my-calendar-strings.ts')).toContain("'مناسباتك على جوالك، ولا تصلنا.'")
     const { ACTIVITY_KEYS } = await import('../../web/src/storage/erase')
     expect(ACTIVITY_KEYS).toEqual(expect.arrayContaining([C.MY_EVENTS_KEY, C.MY_FASTS_KEY]))
+  })
+})
+
+describe('item 6: «صيامي» and «قضاء رمضان», no ruling', () => {
+  it('the days fasted counted as completed days; the number owed the person\'s own; no ruling word', async () => {
+    const C = await import('../../web/src/native/my-calendar')
+    const f = C.readFasts({ fasted: ['2026-12-10', '2026-12-14', '2026-12-14', 'x'], owed: 5, made: ['2026-12-17'] })
+    expect(f).toEqual({ fasted: ['2026-12-10', '2026-12-14'], owed: 5, made: ['2026-12-17'] })
+    expect(C.fastedIn(f, ['2026-12-10', '2026-12-11', '2026-12-14', '2026-12-17'])).toBe(3)
+    expect(C.readFasts({ owed: 400 }).owed).toBe(0)
+    const { FastsSheet } = await import('../../web/src/v2/polish/calendar/MyCalendar')
+    for (const lang of ['ar', 'en'] as const) {
+      const html = render(lang, h(FastsSheet, { fasts: f, monthKeys: ['2026-12-10'], today: local(2026, 12, 13), onFasts: () => {}, onClose: () => {} }))
+      expect(html).toContain('data-testid="cp-qada"')
+      expect(html).not.toMatch(/يجب|واجب|حكم|فتوى|يلزم|must|obligat|ruling|fatwa/i)
+    }
+    const all = read('web/src/native/my-calendar-strings.ts')
+    expect(all).not.toMatch(/يجب|واجب|فتوى|يلزم|must |obligat|fatwa/i)
+  })
+})
+
+describe('item 7: the key adds «مناسبتك» and «صمتَه»', () => {
+  it('two entries after the white days, the cell\'s diamond and gold mark', async () => {
+    const { MY_CALENDAR_TEXT } = await import('../../web/src/native/my-calendar-strings')
+    expect([MY_CALENDAR_TEXT.ar.keyEvent, MY_CALENDAR_TEXT.ar.keyFasted]).toEqual(['مناسبتك', 'صمتَه'])
+    const src = read('web/src/v2/polish/calendar/CalendarPremium.tsx')
+    expect(src.indexOf('cp-legend-mine')).toBeGreaterThan(src.indexOf('cp-legend-white'))
+    expect(src.indexOf('cp-legend-fasted')).toBeGreaterThan(src.indexOf('cp-legend-mine'))
+    expect(src).toContain('{mine && <span className="cp-diamond cp-corner-mine" aria-hidden="true" />}')
+    expect(src).toContain('{fasted && <span className="cp-gold-mark cp-corner-fasted" aria-hidden="true" />}')
   })
 })
 
@@ -579,6 +639,9 @@ describe('item 8: the one budget of 64, no adhan alert ever dropped for another'
     const n = read('web/src/native/notify.ts')
     expect(n).toContain('bellFloorDays: PRAYER_FLOOR_DAYS')
     expect(n).toContain("k === SEASON_KIND || k === 'myEvent' || isPreKind(k)")
-    expect(read('web/src/native/device.ts')).toContain("const CALENDAR = import.meta.env.VITE_POLISH_CALENDAR === 'on'")
+    expect(read('web/src/native/device.ts')).toContain("const withCalendar = (p: AlertPrefs): AlertPrefs => (import.meta.env.VITE_POLISH_CALENDAR === 'on' ? {")
+    // the occasions' words only in the premium build (the strings' module out of the other)
+    expect(read('web/src/native/device.ts')).toContain("const eventWords = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? await import('./my-calendar-strings')")
+    expect(n).not.toContain('my-calendar-strings')
   })
 })

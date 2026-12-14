@@ -66,7 +66,9 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref() }, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
     .then((x) => x.alerts)
     .catch(() => [])
-  return { suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  // B16 «مناسباتي»: the occasions' words, in the premium calendar's build only (the module out of the other)
+  const eventWords = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? await import('./my-calendar-strings').then((m) => m.eventWords(lang)).catch(() => undefined) : undefined
+  return { eventWords, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
 const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => withCalendar({
   bells: push.bells,
@@ -79,9 +81,9 @@ const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders
   wird,
   stories,
 })
-/** B16: the person's occasions and intended days in the plan, in the premium calendar's build only. */
-const CALENDAR = import.meta.env.VITE_POLISH_CALENDAR === 'on'
-const withCalendar = (p: AlertPrefs): AlertPrefs => (CALENDAR ? { ...p, calendar: { events: loadMyEvents(), intended: loadSuhoorPrefs().days } } : p)
+/** B16: the person's occasions and intended days in the plan, in the premium calendar's build only (the flag written
+ *  out at each use, so the other build folds it away). */
+const withCalendar = (p: AlertPrefs): AlertPrefs => (import.meta.env.VITE_POLISH_CALENDAR === 'on' ? { ...p, calendar: { events: loadMyEvents(), intended: loadSuhoorPrefs().days } } : p)
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>
 /** After the notifications: the full adhan's alarms from the same plan (Android: the adhan service; iOS 26: AlarmKit

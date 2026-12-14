@@ -39,6 +39,10 @@ import { Medal, PremiumPage } from '../empty/PremiumPage'
 import { isWhite, slideOf, upcoming, type Upcoming } from './cal-premium-model'
 import { DaySheet } from './DaySheet'
 import { FastRemindSheet, FastRemindTile } from './FastRemindSheet'
+import { DayExtras, EventSheet, FastsSheet, MineTiles, MyEventsSheet } from './MyCalendar'
+import { addEvent, dayKey, deleteEvent, eventsOnDay, loadMyEvents, loadMyFasts, nextOccurrence, saveMyEvents, saveMyFasts, updateEvent, ymdOfDate, type MyEvent, type MyEvents, type MyFasts } from '../../../native/my-calendar'
+import { MY_CALENDAR_TEXT } from '../../../native/my-calendar-strings'
+import { loadSuhoorPrefs, saveSuhoorPrefs } from '../../../native/suhoor'
 import { loadExtraReminders } from '../../../native/alert-prefs'
 import { isNative } from '../../../native/platform'
 import type { ExtraReminders } from '../../../native/reminders'
@@ -115,6 +119,42 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
   const native = useMemo(() => isNative(), [])
   const [ex, setEx] = useState<ExtraReminders>(loadExtraReminders)
   const [remind, setRemind] = useState(false)
+  // «مناسباتي» and «صيامي» (add-on 19:10 §3–6): on the phone (my-calendar.ts); their reminders through the one plan
+  const M = MY_CALENDAR_TEXT[lang]
+  const [mine, setMine] = useState<MyEvents>(loadMyEvents)
+  const [myFasts, setMyFasts] = useState<MyFasts>(loadMyFasts)
+  const [intended, setIntended] = useState<string[]>(() => loadSuhoorPrefs().days)
+  const [eventsOpen, setEventsOpen] = useState(false)
+  const [fastsOpen, setFastsOpen] = useState(false)
+  const [editing, setEditing] = useState<{ event: MyEvent | null; date: Date } | null>(null)
+  const keyOf = (d: Date) => dayKey(ymdOfDate(d))
+  const saveEvents = (next: MyEvents) => {
+    setMine(next)
+    if (native) void import('../../../native/device').then((d) => d.applyMyEvents(next, lang)).catch(() => saveMyEvents(next))
+    else saveMyEvents(next)
+  }
+  const saveFasts = (next: MyFasts) => {
+    setMyFasts(next)
+    saveMyFasts(next)
+  }
+  const intend = (date: Date, on: boolean) => {
+    const key = keyOf(date)
+    const days = on ? [...new Set([...intended, key])].sort() : intended.filter((x) => x !== key)
+    setIntended(days)
+    const next = { ...loadSuhoorPrefs(), days }
+    if (native) void import('../../../native/device').then((d) => d.applySuhoor(next, lang)).catch(() => saveSuhoorPrefs(next))
+    else saveSuhoorPrefs(next)
+  }
+  const monthKeys = useMemo(() => month.map((d) => keyOf(d.date)), [month])
+  const fastedThisMonth = monthKeys.filter((k) => myFasts.fasted.includes(k) || myFasts.made.includes(k)).length
+  const nextMine = useMemo(() => {
+    const from = ymdOfDate(today)
+    return mine.list
+      .map((e) => ({ e, n: nextOccurrence(e, from, offset, 60) }))
+      .filter((x): x is { e: MyEvent; n: NonNullable<typeof x.n> } => !!x.n)
+      .sort((a, b) => a.n.days - b.n.days)
+      .slice(0, 3)
+  }, [mine, today.getTime(), offset])
   const sheetDay = useMemo(() => {
     if (!open) return null
     const inMonth = month.find((d) => sameDay(d.date, open))
@@ -185,11 +225,15 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
                   kind === 'recommended' ? f.legend.recommended : kind === 'not' ? f.legend.not : '',
                   single ? f.legend.single : '',
                   isWhite(d) ? occ.names.white_days : '',
+                  eventsOnDay(mine, ymdOfDate(d.date), offset).map((e) => e.name).join(sep),
+                  myFasts.fasted.includes(keyOf(d.date)) || myFasts.made.includes(keyOf(d.date)) ? M.keyFasted : '',
                 ]
                   .filter(Boolean)
                   .join(sep)
               }
               fast={fasts.get(d.date.getTime()) ?? null}
+              mine={eventsOnDay(mine, ymdOfDate(d.date), offset).length > 0}
+              fasted={myFasts.fasted.includes(keyOf(d.date)) || myFasts.made.includes(keyOf(d.date))}
               onPick={() => {
                 v.select(d.date)
                 setOpen(d.date)
@@ -214,14 +258,21 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
             <span className="cp-white-key" aria-hidden="true" />
             {occ.names.white_days}
           </span>
+          <span data-testid="cp-legend-mine">
+            <span className="cp-diamond is-legend" aria-hidden="true" />
+            {M.keyEvent}
+          </span>
+          <span data-testid="cp-legend-fasted">
+            <span className="cp-gold-mark is-legend" aria-hidden="true" />
+            {M.keyFasted}
+          </span>
         </div>
       </section>
 
-      {native && (
-        <div className="cp-tiles" data-testid="cp-tiles">
-          <FastRemindTile ex={ex} onOpen={() => setRemind(true)} />
-        </div>
-      )}
+      <div className="cp-tiles" data-testid="cp-tiles">
+        {native && <FastRemindTile ex={ex} onOpen={() => setRemind(true)} />}
+        <MineTiles events={mine} fastedThisMonth={fastedThisMonth} onEvents={() => setEventsOpen(true)} onFasts={() => setFastsOpen(true)} />
+      </div>
 
       <section className="cp-today" data-testid="cp-today" aria-label={P.today}>
         <span className="cp-medal" aria-hidden="true">
@@ -244,7 +295,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
         </button>
       )}
 
-      {(next.length > 0 || v.device.many) && (
+      {(next.length > 0 || nextMine.length > 0 || v.device.many) && (
         <>
           <h2 className="cp-sec">
             <Medal />
@@ -253,6 +304,9 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
           <section className="pe-frame cp-frame cp-next" data-testid="cp-upcoming">
             {next.map((u) => (
               <UpcomingRow key={u.kind === 'occasion' ? u.key : u.kind} u={u} offset={offset} />
+            ))}
+            {nextMine.map(({ e, n }) => (
+              <MineRow key={e.id} e={e} at={new Date(n.day.y, n.day.m - 1, n.day.d, 12)} days={n.days} onOpen={() => setEditing({ event: e, date: today })} />
             ))}
             {v.device.many && (
               <button type="button" className="cp-btn cp-btn-in" data-devcal="occasions" onClick={v.openOccasions}>
@@ -287,6 +341,27 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
           fast={sheetDay.fast}
           events={sheetDay.events}
           onClose={() => setOpen(null)}
+          mine={
+            <DayExtras
+              date={sheetDay.date}
+              today={today}
+              fast={sheetDay.fast}
+              inRamadan={hijriParts(sheetDay.date, offset)?.month === 9}
+              intended={intended.includes(keyOf(sheetDay.date))}
+              fasts={myFasts}
+              dayEvents={eventsOnDay(mine, ymdOfDate(sheetDay.date), offset)}
+              onIntend={(on) => intend(sheetDay.date, on)}
+              onFasts={saveFasts}
+              onNewEvent={() => {
+                setEditing({ event: null, date: sheetDay.date })
+                setOpen(null)
+              }}
+              onEditEvent={(e) => {
+                setEditing({ event: e, date: sheetDay.date })
+                setOpen(null)
+              }}
+            />
+          }
           onAdd={
             v.device.day
               ? () => {
@@ -298,6 +373,41 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
         />
       )}
       {addDay && v.device.day && <AddDaySheet open onClose={() => setAddDay(null)} date={addDay} offset={offset} ability={v.device} />}
+      {eventsOpen && (
+        <MyEventsSheet
+          events={mine}
+          today={today}
+          offset={offset}
+          onNew={() => {
+            setEditing({ event: null, date: v.selected })
+            setEventsOpen(false)
+          }}
+          onEdit={(e) => {
+            setEditing({ event: e, date: today })
+            setEventsOpen(false)
+          }}
+          onClose={() => setEventsOpen(false)}
+        />
+      )}
+      {editing && (
+        <EventSheet
+          event={editing.event}
+          date={editing.date}
+          offset={offset}
+          native={native}
+          onSave={(e, id) => {
+            const was = id ? mine.list.find((x) => x.id === id) : undefined
+            saveEvents(was ? updateEvent(mine, { ...was, ...e }) : addEvent(mine, e))
+            setEditing(null)
+          }}
+          onDelete={(id) => {
+            saveEvents(deleteEvent(mine, id))
+            setEditing(null)
+          }}
+          onClose={() => setEditing(null)}
+        />
+      )}
+      {fastsOpen && <FastsSheet fasts={myFasts} monthKeys={monthKeys} today={today} onFasts={saveFasts} onClose={() => setFastsOpen(false)} />}
       {remind && <FastRemindSheet date={today} ex={ex} setEx={setEx} onClose={() => setRemind(false)} />}
       {v.sheets}
     </PremiumPage>
@@ -310,6 +420,8 @@ function DayCell({
   selected,
   fast,
   label,
+  mine,
+  fasted,
   onPick,
 }: {
   d: CalDay
@@ -317,6 +429,8 @@ function DayCell({
   selected: Date
   fast: ReturnType<typeof fastDayLocal>
   label: (kind: string | null, single: boolean) => string
+  mine: boolean
+  fasted: boolean
   onPick: () => void
 }) {
   const { lang } = useI18n()
@@ -327,9 +441,11 @@ function DayCell({
   const past = d.date.getTime() < today.getTime() && !isToday
   const cls = ['cp-day', isToday && 'is-today', isSel && !isToday && 'is-selected', past && 'is-past', isWhite(d) && 'is-white', d.weekday === 5 && 'is-fri'].filter(Boolean).join(' ')
   return (
-    <button type="button" className={cls} data-fast={kind ?? undefined} data-h={d.h.day} aria-label={label(kind, single)} aria-pressed={isSel} aria-current={isToday ? 'date' : undefined} onClick={onPick}>
+    <button type="button" className={cls} data-fast={kind ?? undefined} data-h={d.h.day} data-mine={mine || undefined} data-fasted={fasted || undefined} aria-label={label(kind, single)} aria-pressed={isSel} aria-current={isToday ? 'date' : undefined} onClick={onPick}>
       <span className="cp-h">{num(d.h.day, lang)}</span>
       <span className="cp-g">{num(d.date.getDate(), lang)}</span>
+      {mine && <span className="cp-diamond cp-corner-mine" aria-hidden="true" />}
+      {fasted && <span className="cp-gold-mark cp-corner-fasted" aria-hidden="true" />}
       {(kind || single) && (
         <span className="cp-marks" aria-hidden="true">
           {kind === 'recommended' && <span className="dt-cal-dot" />}
@@ -337,6 +453,24 @@ function DayCell({
           {single && <span className="dt-cal-mark is-single" />}
         </span>
       )}
+    </button>
+  )
+}
+
+function MineRow({ e, at, days, onOpen }: { e: MyEvent; at: Date; days: number; onOpen: () => void }) {
+  const { lang } = useI18n()
+  const occ = HOME[lang].occ
+  const when = days <= 0 ? capital(occ.today) : days === 1 ? capital(occ.tomorrow) : plural(occ.days, days, lang)
+  return (
+    <button type="button" className="cp-row cp-row-mine" data-testid={`cp-up-mine-${e.id}`} data-days={days} onClick={onOpen}>
+      <span className="cp-medal cp-medal-row" aria-hidden="true">
+        <span className="cp-diamond cp-diamond-big" />
+      </span>
+      <span className="cp-row-text">
+        <span className="cp-row-name">{e.name}</span>
+        <span className="cp-row-sub">{gregorianText(at, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}</span>
+      </span>
+      <span className="cp-pill">{when}</span>
     </button>
   )
 }

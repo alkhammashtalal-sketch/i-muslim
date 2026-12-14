@@ -18,7 +18,6 @@ import { planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert }
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
 import { anyEventAlert, type MyEvents } from './my-calendar'
-import { eventWords } from './my-calendar-strings'
 import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
@@ -73,6 +72,9 @@ export type AlertContext = {
   /** «منبّه السحور» as notifications (suhoor.ts suhoorAlerts), only where it is not an alarm (before iOS 26, or AlarmKit
    *  refused): they take the 64 after the prayers of the floor days (goal-budget.ts). */
   suhoor?: SuhoorAlert[]
+  /** B16 «مناسباتي»: the occasions' reminder lines in the language (device.ts ctxOf), in the premium calendar's
+   *  build only; without them no occasion is planned. */
+  eventWords?: { day: string; dayBefore: string; weekBefore: string }
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
@@ -282,7 +284,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now, ...(prefs.calendar ? { events: prefs.calendar.events, eventWords: eventWords(ctx.lang), intended: prefs.calendar.intended, bellFloorDays: PRAYER_FLOOR_DAYS } : {}) }) : []
+  const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now, ...(prefs.calendar ? { events: prefs.calendar.events, eventWords: ctx.eventWords, intended: prefs.calendar.intended, bellFloorDays: PRAYER_FLOOR_DAYS } : {}) }) : []
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
   // The suhoor's notifications (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's
   // alarms below are set from `plan` alone.

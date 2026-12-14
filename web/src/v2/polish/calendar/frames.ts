@@ -19,4 +19,4 @@ export const CP_FRAMES: Record<string, InkAxes> = {
 export const CP_FRAME_SELECTOR = Object.keys(CP_FRAMES).join(', ')
 
 /** What the night's stars keep clear of entire, beside the premium pages' own (PremiumPage.tsx WHOLE). */
-export const CP_WHOLE = '.cp-today, .cp-tmr, .cp-tile, .cp-btn, .cp-sec, .cp-court, .cp-note'
+export const CP_WHOLE = '.cp-today, .cp-tmr, .cp-tile, .cp-row-mine, .cp-btn, .cp-sec, .cp-court, .cp-note'

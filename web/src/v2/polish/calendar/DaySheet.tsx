@@ -87,6 +87,8 @@ type Props = {
   onClose: () => void
   /** «أضف هذا اليوم إلى تقويم الجهاز», where the phone's calendar takes a day. */
   onAdd?: () => void
+  /** B16 add-on 19:10 §3: the day's times, «نويتُ صيامه» or «صمتُ هذا اليوم», the person's occasions (MyCalendar.tsx). */
+  mine?: ReactNode
 }
 
 /** The premium calendar's sheet: a modal dialog over the page (inert behind it), the focus on the sheet itself and back
@@ -170,7 +172,7 @@ export function CpSheetHead({ id, medal, title, sub, onClose, closeId = 'cp-shee
   )
 }
 
-export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Props) {
+export function DaySheet({ date, title, sub, fast, events, onClose, onAdd, mine }: Props) {
   const { lang } = useI18n()
   const s = FAST[lang]
   const T = TODAY[lang]
@@ -200,6 +202,7 @@ export function DaySheet({ date, title, sub, fast, events, onClose, onAdd }: Pro
         </div>
       )}
       {(evidence || more.length > 0) && <p className="cp-src">{T.hadithSource}</p>}
+      {mine}
       {onAdd && (
         <button type="button" className="cp-cta" data-devcal="day" onClick={onAdd}>
           <IcCalendar />
