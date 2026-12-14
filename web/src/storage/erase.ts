@@ -59,6 +59,8 @@ export const ACTIVITY_FIELDS: Record<string, (o: Obj, at: string) => Obj> = {
   // the last place read goes, marked with the erase's time so that the place another device read before it does not
   // come back in iCloud's merge field by field (cloud.ts mergeFields); the reading mode, the print, the paper and the
   // other choices stay
+  // «منبّه السحور»'s choices stay; the days the person intended to fast (B16 «نويتُ صيامه», native/suhoor.ts days) go
+  'muslim.suhoor.v1': (o) => omit(o, ['days']),
   'imuslim.reader.v1': (o, at) => ({ ...omit(o, ['last', 'lastPage']), at: { ...(o.at && typeof o.at === 'object' ? (o.at as Obj) : {}), last: at, lastPage: at } }),
 }
 /** The reader's key, which keeps the erase's mark even on a phone that never read (iCloud may hold another's place). */
@@ -108,7 +110,7 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.preAlert.v1',
   'muslim.push.v1',
   'muslim.storyNotif.v1', // «قصة وفائدة» (add-on 0072-add246 §4, native/alert-prefs.ts)
-  'muslim.suhoor.v1', // «منبّه السحور» (Ramadan 1.4.0, native/suhoor.ts)
+  // 'muslim.suhoor.v1' (Ramadan 1.4.0, native/suhoor.ts): its choices kept, its intended days erased (ACTIVITY_FIELDS)
   'muslim.suhoor.used', // the suhoor alarm was turned on once on this device (native/suhoor-device.ts)
   'muslim.wirdReminder.v1',
 ]

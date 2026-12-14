@@ -237,8 +237,8 @@ describe('item by item, the newest of each: never the whole key', () => {
 })
 
 describe('Apple’s limits: 64 KB an entry here, 1 MB and 1024 keys in all', () => {
-  it('keys: 48, each far under Apple’s key length', () => {
-    expect(Object.keys(CLOUD_KEYS)).toHaveLength(48)
+  it('keys: 50 (B16’s occasions and fasting log), each far under Apple’s key length', () => {
+    expect(Object.keys(CLOUD_KEYS)).toHaveLength(50)
     expect(Object.keys(CLOUD_KEYS).length).toBeLessThan(1024)
     for (const k of Object.keys(CLOUD_KEYS)) expect(bytes(k)).toBeLessThanOrEqual(64)
     expect(CLOUD_TOTAL).toBeLessThan(1024 * 1024)
