@@ -163,6 +163,9 @@ async function fits(page: Page) {
     return wide.slice(0, 12)
   })
   expect(r, 'wider than the screen').toEqual([])
+  // the sheet is as tall as its rows: none clipped inside it, whatever the phone's height
+  const clipped = await page.getByTestId('qp-sheet').evaluate((x) => x.scrollHeight - x.clientHeight)
+  expect(clipped, 'rows clipped inside the sheet').toBeLessThanOrEqual(1)
 }
 /** The approved compass is there, 350 wide at most and in the middle, with its Kaaba drawn by the app, on the sky. */
 async function compassThere(page: Page, lang: string) {
@@ -190,8 +193,8 @@ for (const d of DEVICES)
         await open(page, d, lang, at, { sensor: 'none', remind: at === 'night' })
         await clearOfTop(page, d)
         await compassThere(page, lang)
-        await expect(page.getByTestId('qp-placerow')).toContainText('الرياض')
-        await expect(page.getByTestId('qp-change')).toHaveAttribute('aria-label', /الرياض/)
+        await expect(page.getByTestId('qp-placerow')).toContainText(lang === 'ar' ? 'الرياض' : 'Riyadh')
+        await expect(page.getByTestId('qp-change')).toHaveAttribute('aria-label', lang === 'ar' ? /الرياض/ : /Riyadh/)
         await expect(page.getByTestId('qp-advice')).toContainText(lang === 'ar' ? 'اتجه ٢٤٤° من الشمال' : 'Face 244° from north')
         await expect(page.getByTestId('qp-start')).toBeVisible()
         await expect(page.getByTestId('qp-distance')).toContainText(lang === 'ar' ? '٧٩٠ كم' : '790 km')
@@ -203,6 +206,7 @@ for (const d of DEVICES)
         // the sheet: the Sun's row, the two moments in the phone's time, the switch
         await toView(page, 'qp-sun')
         await settle(page)
+        await expect(page.getByTestId('qp-moment-0')).toBeInViewport()
         await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? '٢٨ مايو ٢٠٢٧' : 'May 28, 2027')
         await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? '١٢:١٨' : '12:18')
         await expect(page.getByTestId('qp-moment-1')).toContainText(lang === 'ar' ? '١٦ يوليو ٢٠٢٧' : 'July 16, 2027')
