@@ -58,6 +58,7 @@ const { I18nContext, STRINGS } = await import('../../web/src/i18n')
 const Cards = await import('../../web/src/components/Cards')
 const CardsB = await import('../../web/.ask140-base/Cards')
 const { ListenAyah } = await import('../../web/src/listen/Listen')
+const { Saved } = await import('../../web/src/v2/reading/Saved')
 const ListenAyahB = (await import('../../web/.ask140-base/Listen')).ListenAyah
 const S = await import('../../web/src/v2/polish/ask/ask-store')
 const { ASK_PREMIUM_TEXT } = await import('../../web/src/v2/polish/ask/strings-ask-premium')
@@ -111,9 +112,38 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
       expect(render(lang, h(Cards.AnswerCard, answerProps(res) as never))).not.toContain('ak-save')
     })
   }
-  it('the off build is the base build but the packs\' new block and the erase and backup lists (scratchpad cmp, report)', () => {
-    // measured in the report by building both and comparing every file with the content hashes masked
-    expect(read('web/src/storage/erase.ts')).toContain("'muslim.ask.recent.v1'")
+  it('off, the screens never touch the new keys: the cards, the recitation and «محفوظاتي» rendered with the store watched', () => {
+    const touched: string[] = []
+    const watch = (k: string) => void (/^muslim\.ask\./.test(k) && touched.push(k))
+    const { getItem, setItem, removeItem } = store
+    store.getItem = (k) => (watch(k), getItem(k))
+    store.setItem = (k, v) => (watch(k), setItem(k, v))
+    store.removeItem = (k) => (watch(k), removeItem(k))
+    try {
+      for (const lang of ['ar', 'en'] as Lang[]) {
+        render(lang, h(Cards.AnswerCard, answerProps({ ...kaaba, answer_lang: lang }) as never))
+        render(lang, h(Cards.ReferralCard, { res: REFERRAL_C } as never))
+        render(lang, h(Cards.AbstainCard, { link: ABSTAIN.link, res: ABSTAIN } as never))
+        render(lang, h(ListenAyah, { id: '2:144' }))
+        render(lang, h(Saved))
+      }
+      expect(touched).toEqual([])
+      // the watch sees the store's own reads (so the empty list above means something)
+      S.loadRecent()
+      expect(touched).toEqual([S.RECENT_KEY])
+    } finally {
+      Object.assign(store, { getItem, setItem, removeItem })
+    }
+    // and no ask-store code runs off: the store module is reached only by App.tsx's two calls, each behind the switch
+    const app = read('web/src/App.tsx')
+    const calls = app.split('\n').filter((l) => l.includes("import('./v2/polish/ask/ask-store')"))
+    expect(calls).toHaveLength(2)
+    for (const l of calls) expect(l).toMatch(/if \(import\.meta\.env\.VITE_POLISH_ASK === 'on' && !demo\) void import\('\.\/v2\/polish\/ask\/ask-store'\)/)
+    // the keys' literals live in the store, and in the erase and backup lists that name every key (never read there)
+    const hits = execFileSync('git', ['grep', '-l', '-E', 'muslim\\.ask\\.(recent|saved|prefs)\\.v1', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').sort()
+    expect(hits).toEqual(['web/src/storage/backup.ts', 'web/src/storage/erase.ts', 'web/src/v2/polish/ask/ask-store.ts'])
+    // with the switch off, VITE_POLISH_ASK is unset in this run, as in a default build
+    expect(import.meta.env.VITE_POLISH_ASK).toBeUndefined()
   })
 })
 
