@@ -14,6 +14,18 @@
 import * as THREE from 'three'
 import { applyQualityLook, contactShadow, qualityMat, smoothRound, smoothTube, SMOOTH, softShadows } from '../companion-quality.js'
 
+// The painted look (B14, add-on 00:40ب, awaiting Talal's approval; behind VITE_LESSONS_PAINTED): the same figure, poses
+// and motion, drawn like the approved painting: a soft five-step toon shading, a thin warm ink line (three.js's
+// OutlineEffect, given by the app as opts.painted.Outline so its module is loaded only in that build), and a fixed camera
+// calibrated on the painted courtyard (./court.js makePainted). Without opts.painted nothing here is used.
+function toonRamp() {
+  const d = new Uint8Array([150, 150, 150, 255, 186, 186, 186, 255, 220, 220, 220, 255, 244, 244, 244, 255, 255, 255, 255, 255])
+  const t = new THREE.DataTexture(d, 5, 1, THREE.RGBAFormat)
+  t.minFilter = t.magFilter = THREE.LinearFilter
+  t.needsUpdate = true
+  return t
+}
+
 const D = Math.PI / 180
 const L = { thigh: 0.43, shin: 0.42, foot: 0.148, toe: 0.05, spine1: 0.25, spine2: 0.25, neck: 0.14, headR: 0.105, upper: 0.29, fore: 0.25, hipHalf: 0.095, shoulderHalf: 0.165 }
 const RIGHT = -1 // the figure's right side is -x when it faces +z
@@ -468,7 +480,14 @@ function newRenderer(canvas) {
 export function createCompanion(canvas, opts = {}) {
   // the premium design's quality (B14 item 2; ../companion-quality.js): given by the app only with VITE_POLISH_LESSONS=on
   const Q = opts.quality || null
+  const P = opts.painted || null
   const renderer = newRenderer(canvas)
+  if (P) renderer.toneMapping = THREE.NoToneMapping
+  const RAMP = P ? toonRamp() : null
+  const outline = P ? new P.Outline(renderer, { defaultThickness: P.line ?? 0.007, defaultColor: P.lineColor ?? [0.36, 0.28, 0.21], defaultAlpha: 0.9 }) : null
+  if (outline) outline.autoClear = true // OutlineEffect r186 leaves autoClear undefined: clear each frame (00:40ب §2)
+  if (P) renderer.shadowMap.type = THREE.PCFShadowMap
+  const draw = () => (outline || renderer).render(scene, camera)
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 30)
 
@@ -494,10 +513,11 @@ export function createCompanion(canvas, opts = {}) {
   rim.position.set(1.4, 3.2, -3.4)
   scene.add(rim)
 
-  const mat = (c, rough = 0.86) => (Q ? qualityMat(c, rough) : new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 }))
+  const mat = (c, rough = 0.86) => (P ? new THREE.MeshToonMaterial({ color: c, gradientMap: RAMP }) : Q ? qualityMat(c, rough) : new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 }))
   const robeM = mat(0xffffff, 0.9), skinM = mat(0xffffff, 0.62), hairM = mat(0xffffff, 0.95), capM = mat(0xffffff, 0.9)
   // the ears a shade warmer than the skin around them (add-on 0072-add156 §3, as the wudu companion)
   const earM = mat(0xffffff, 0.6)
+  if (P) earM.userData.outlineParameters = { visible: false }
 
   // floor glow, rug, and a shadow catcher
   const floorMat = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false })
@@ -518,6 +538,18 @@ export function createCompanion(canvas, opts = {}) {
   scene.add(rug)
   // the Hajj lesson (add-on 0072-add160 §ب5) stands its figure on the floor alone: no prayer rug under a pilgrim
   if (opts.rug === false) rug.visible = false
+  if (P) {
+    rug.visible = false
+    floor.visible = false
+    shadowCatch.material.color = new THREE.Color(P.shadowColor ?? 0x4a3524)
+    shadowCatch.material.userData.outlineParameters = { visible: false }
+    shadowCatch.scale.set(2, 2, 1)
+    Object.assign(key.shadow.camera, { left: -2.6, right: 2.6, top: 2.6, bottom: -2.6, near: 0.5, far: 14 })
+    key.shadow.camera.updateProjectionMatrix()
+    key.shadow.radius = 4
+    key.shadow.bias = -0.0005
+    key.shadow.mapSize.set(2048, 2048)
+  }
   // B14 (add-on 00:40, approved in 00:15): the painted courtyard with its rug behind the figure, through a fixed camera
   // calibrated on the painting (./court.js, opts.court): our own rug and floor glow left to the close-ups (layer 3), the
   // shadow on the ground warm brown, long enough for the light from the qibla's side
@@ -575,6 +607,11 @@ export function createCompanion(canvas, opts = {}) {
   const feet = { R: makeFoot(), L: makeFoot() }
   fig.add(feet.R.body.mesh, feet.L.body.mesh)
   const neck = limb(0.046, 0.046, skinM)
+  // the painted look: the robe's placket, a thin line down the chest (00:40ب §2)
+  const seamM = P ? new THREE.MeshBasicMaterial({ color: 0xa08b74 }) : null
+  if (seamM) seamM.userData.outlineParameters = { visible: false }
+  const seam = P ? limb(0.0024, 0.0024, seamM, 8) : null
+  if (seam) for (const m of [seam.cyl, seam.a, seam.b]) m.castShadow = false
 
   // head: no facial features; hair at the back and a cap on top show which way the head is turned
   const headG = new THREE.Group()
@@ -591,7 +628,8 @@ export function createCompanion(canvas, opts = {}) {
   const hair = hm(sph(L.headR), hairM)
   hair.scale.set(0.95, 1.03, 0.97)
   hair.position.set(0, 0.014, -0.024)
-  const cap = hm(new THREE.SphereGeometry(L.headR * 1.06, 32, 12, 0, Math.PI * 2, 0, Math.PI * 0.3), capM)
+  if (P) hair.visible = false
+  const cap = hm(new THREE.SphereGeometry(L.headR * 1.06, 32, 12, 0, Math.PI * 2, 0, Math.PI * (P ? 0.4 : 0.3)), capM)
   cap.scale.set(0.93, 1.04, 1)
   cap.position.y = 0.004
   cap.rotation.x = -0.12
@@ -680,6 +718,18 @@ export function createCompanion(canvas, opts = {}) {
       key.target.position.set(0, 0, 0.4)
       shadowCatch.material.opacity = name === 'night' ? 0.4 : 0.36
     }
+    if (P) {
+      const K = P.look
+      robeM.color.setHex(K.robe); skinM.color.setHex(K.skin); hairM.color.setHex(K.hair); capM.color.setHex(K.cap); earM.color.setHex(K.ear)
+      hemi.color.setHex(K.sky); hemi.groundColor.setHex(K.ground); hemi.intensity = K.hemi
+      key.color.setHex(K.key); key.intensity = K.keyI
+      key.position.set(K.keyDir[0] * 6, K.keyDir[1] * 6, K.keyDir[2] * 6 + 0.4)
+      key.target.position.set(0, 0, 0.4)
+      fill.color.setHex(K.fill); fill.intensity = K.fillI
+      rim.intensity = K.rimI
+      shadowCatch.material.opacity = K.shadow
+      renderer.toneMappingExposure = 1
+    }
     requestRender()
   }
 
@@ -720,6 +770,10 @@ export function createCompanion(canvas, opts = {}) {
     // torso along the curved spine
     torso.update((u) => ({ c: j.spine.getPoint(u), t: j.spine.getTangent(u).normalize() }),
       (u) => { const [a, b] = lerpProfile(TORSO, u); const k = 1 + breathe * (u > 0.5 ? 1 : 0.3); return [a * k, b * k] }, 0.12, 0.02)
+    if (seam) {
+      const front = (u, out) => { const t = j.spine.getTangent(u).normalize(); const n = V(1, 0, 0).cross(t).normalize(); return j.spine.getPoint(u).addScaledVector(n, lerpProfile(TORSO, u)[1] + out) }
+      place(seam, front(0.955, 0.0015), front(0.77, 0.0015))
+    }
     // the robe: hips to knees, and knees to ankles, each around both legs (in tawarruk, the lower part around each shin)
     const kneeMid = j.kneeR.clone().add(j.kneeL).multiplyScalar(0.5)
     const ankleMid = j.ankleR.clone().add(j.ankleL).multiplyScalar(0.5)
@@ -848,12 +902,14 @@ export function createCompanion(canvas, opts = {}) {
   function frame() {
     const w = canvas.clientWidth || 390, h = canvas.clientHeight || 320
     renderer.setSize(w, h, false)
+    if (P) P.resize?.(w, h)
     camera.aspect = w / h
     camera.updateProjectionMatrix()
   }
   // The camera comes a little closer and lower as the figure goes down, so kneeling and prostration read as clearly
   // as standing; it follows the hips, so it moves as softly as the figure does.
   function placeCamera(j) {
+    if (P) return P.place(camera, j, canvas)
     if (CT) return CT.place(camera, j)
     const low = Math.min(1, Math.max(0, (0.92 - j.pelvis.y) / 0.6))
     const e = low * low * (3 - 2 * low)
@@ -1034,7 +1090,8 @@ export function createCompanion(canvas, opts = {}) {
       }
     }
     build(poseAt(k), time)
-    renderer.render(scene, camera)
+    if (P) draw()
+    else renderer.render(scene, camera)
     lastViews = renderViews()
     if (opts.onFeet) opts.onFeet(lastViews.feet)
     if (opts.onViews) opts.onViews(lastViews)
@@ -1100,6 +1157,7 @@ export function createCompanion(canvas, opts = {}) {
       footBody: { R: pts(feet.R.body), L: pts(feet.L.body) } }
   }
 
+  if (P) fig.traverse((o) => { o.receiveShadow = false })
   frame()
   setTheme(theme)
   const ro = new ResizeObserver(() => { frame(); requestRender() })
@@ -1126,7 +1184,7 @@ export function createCompanion(canvas, opts = {}) {
     },
     get ready() { return true },
     // renders now; returns where the close-ups' labels go: { feet: {x, y}, seven: [{x, y} × 7], hand }
-    renderNow() { build(poseAt(1), performance.now()); renderer.render(scene, camera); lastViews = renderViews(); return lastViews },
+    renderNow() { build(poseAt(1), performance.now()); if (P) draw(); else renderer.render(scene, camera); lastViews = renderViews(); return lastViews },
     // a close-up on its own canvas: name 'feet' (mode 'sit', 'sujud', 'tawarruk'), 'seven' (mode 'sujud'), 'hand'
     // (mode 'tashahhud'); a null mode stops it
     attachView(name, c2, mode) {
