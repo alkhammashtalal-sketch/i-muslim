@@ -65,6 +65,9 @@ export const NOT_TEXT_FILES = new Set([
   'web/src/v2/wird/wird-hadiths.json',
   'web/src/v2/wird/state-sources.json',
   'web/src/v2/wird/forty.json',
+  // «فضل الذهاب إلى المسجد» (B18, scripts/mosques/build-virtue-5436.mjs): HadeethEnc 5436 as its API gives it, each
+  // language's own translation where HadeethEnc has one, else the Arabic alone (CLAUDE.md §4); data, never translated here
+  'data/mosque-virtue.json',
   // the day hadiths each language can understand (add-on 0072-add177 §2, scripts/index/hadith-day-langs.mjs): bitsets of
   // seqs by language code, no text
   'worker/src/config/hadith-day-langs.json',

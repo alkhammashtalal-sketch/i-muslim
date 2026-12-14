@@ -1,0 +1,138 @@
+{
+ "_about": "web/src/lessons/prayer/prayers-batch-2.json step b2_jm_ready (title and do) as the prayer lesson shows it in each language (ar and en from the step, the rest from web/src/lessons/tr/<code>.json); copied by scripts/mosques/build-jumua-ready.mjs, checked byte for byte by worker/test/mosques-premium-140.test.ts.",
+ "key": "b2_jm_ready",
+ "keys": {
+  "title": "223d820d",
+  "do": "a21e8cde"
+ },
+ "texts": {
+  "ar": {
+   "title": "قبل الجمعة",
+   "do": "تغتسل، وتتسوّك، وتتطيّب، وتبكّر إلى المسجد."
+  },
+  "en": {
+   "title": "Before Jumu‘a",
+   "do": "You bathe, use the siwak, put on perfume and go to the mosque early."
+  },
+  "am": {
+   "title": "ከጁሙዓ በፊት",
+   "do": "ገላዎን ይታጠባሉ፣ ሲዋክ ይጠቀማሉ፣ ሽቶ ይቀባሉ፣ ቀደም ብለውም ወደ መስጊድ ይሄዳሉ።"
+  },
+  "az": {
+   "title": "Cümədən əvvəl",
+   "do": "Qüsl edir, misvakdan istifadə edir, ətir vurur və məscidə erkən gedirsiniz."
+  },
+  "bn": {
+   "title": "জুমার আগে",
+   "do": "আপনি গোসল করেন, মিসওয়াক করেন, সুগন্ধি লাগান এবং আগে আগে মসজিদে যান।"
+  },
+  "bs": {
+   "title": "Prije džume",
+   "do": "Okupate se, koristite misvak, namirišete se i rano odete u džamiju."
+  },
+  "de": {
+   "title": "Vor der Dschumu‘a",
+   "do": "Sie nehmen die Ganzkörperwaschung vor, benutzen den Siwak, tragen Duft auf und gehen früh zur Moschee."
+  },
+  "es": {
+   "title": "Antes de la Yumu‘a",
+   "do": "Te bañas, usas el siwak, te perfumas y vas temprano a la mezquita."
+  },
+  "fa": {
+   "title": "پیش از جمعه",
+   "do": "غسل می‌کنید، مسواک می‌زنید، خوشبو می‌شوید و زود به مسجد می‌روید."
+  },
+  "fr": {
+   "title": "Avant la Joumou‘a",
+   "do": "Vous faites le grand lavage, utilisez le siwak, vous parfumez et vous rendez tôt à la mosquée."
+  },
+  "ha": {
+   "title": "Kafin Juma'a",
+   "do": "Za ka yi wanka, ka yi asuwaki, ka sa turare, ka tafi masallaci da wuri."
+  },
+  "hi": {
+   "title": "जुमे से पहले",
+   "do": "आप ग़ुस्ल करते हैं, मिस्वाक करते हैं, ख़ुशबू लगाते हैं और जल्दी मस्जिद जाते हैं।"
+  },
+  "id": {
+   "title": "Sebelum Jumat",
+   "do": "Anda mandi, bersiwak, memakai wewangian, dan berangkat lebih awal ke masjid."
+  },
+  "it": {
+   "title": "Prima della Jumu‘a",
+   "do": "Fai il lavaggio completo, usi il siwak, ti profumi e vai presto in moschea."
+  },
+  "ja": {
+   "title": "ジュムアの前に",
+   "do": "沐浴し、ミスワークを使い、香をつけ、早めにモスクへ行きます。"
+  },
+  "ku": {
+   "title": "پێش هەینی",
+   "do": "خۆت دەشۆیت، سیواک بەکاردێنیت، بۆن لێدەدەیت و زوو دەچیتە مزگەوت."
+  },
+  "ml": {
+   "title": "ജുമുഅക്ക് മുമ്പ്",
+   "do": "നിങ്ങൾ കുളിക്കുന്നു, മിസ്‌വാക് ഉപയോഗിക്കുന്നു, സുഗന്ധം പൂശുന്നു, നേരത്തെ പള്ളിയിലേക്ക് പോകുന്നു."
+  },
+  "ms": {
+   "title": "Sebelum Jumaat",
+   "do": "Anda mandi, bersugi, memakai wangian dan pergi awal ke masjid."
+  },
+  "ps": {
+   "title": "له جمعې مخکې",
+   "do": "غسل کوئ، مسواک وهئ، خوشبويي لګوئ او جومات ته وختي ځئ."
+  },
+  "pt": {
+   "title": "Antes da Jumu‘a",
+   "do": "Você toma banho, usa o siwak, passa perfume e vai cedo à mesquita."
+  },
+  "ru": {
+   "title": "Перед Джумой",
+   "do": "Вы совершаете полное омовение, пользуетесь сиваком, умащаетесь благовониями и рано идёте в мечеть."
+  },
+  "so": {
+   "title": "Jimcaha ka hor",
+   "do": "Waad qubaysataa, cadayataa, is udgisaa oo goor hore ayaad masjidka u tagtaa."
+  },
+  "sw": {
+   "title": "Kabla ya Ijumaa",
+   "do": "Unaoga, unatumia mswaki, unajipaka manukato na unakwenda msikitini mapema."
+  },
+  "ta": {
+   "title": "ஜுமுஆவுக்கு முன்",
+   "do": "நீங்கள் குளிக்கிறீர்கள், மிஸ்வாக் பயன்படுத்துகிறீர்கள், நறுமணம் பூசுகிறீர்கள், முன்கூட்டியே பள்ளிவாசலுக்குச் செல்கிறீர்கள்."
+  },
+  "th": {
+   "title": "ก่อนญุมอะฮ์",
+   "do": "คุณอาบน้ำ แปรงฟันด้วยมิสวาก ใส่น้ำหอม และไปมัสยิดแต่เช้า"
+  },
+  "tl": {
+   "title": "Bago ang Jumu‘ah",
+   "do": "Maliligo ka, gagamit ng siwāk, magpapabango at maagang pupunta sa masjid."
+  },
+  "tr": {
+   "title": "Cumadan önce",
+   "do": "Gusledersiniz, misvak kullanırsınız, güzel koku sürünür ve mescide erken gidersiniz."
+  },
+  "ur": {
+   "title": "جمعہ سے پہلے",
+   "do": "آپ غسل کرتے ہیں، مسواک کرتے ہیں، خوشبو لگاتے ہیں اور جلد مسجد جاتے ہیں۔"
+  },
+  "uz": {
+   "title": "Жумадан олдин",
+   "do": "Ғусл қиласиз, мисвок ишлатасиз, хушбўйлик сурасиз ва масжидга эрта борасиз."
+  },
+  "vi": {
+   "title": "Trước Jumu‘ah",
+   "do": "Bạn tắm, dùng Siwak, xức dầu thơm và đến Masjid sớm."
+  },
+  "yo": {
+   "title": "Ṣaaju Jimọ",
+   "do": "O wẹ, o fọ ẹnu pẹlu pako, o fi lọfinda si ara, o si lọ si mọsalasi ni kutukutu."
+  },
+  "zh": {
+   "title": "主麻之前",
+   "do": "您洗大净、用米斯瓦克刷牙、擦香水，并早早去清真寺。"
+  }
+ }
+}
