@@ -814,7 +814,7 @@ export default function MosquesPremium() {
             </div>
           )}
 
-          {virtue && (top || failed) && (
+          {virtue && top && (
             <>
               <Divider />
               {virtue}

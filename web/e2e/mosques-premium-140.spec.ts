@@ -82,7 +82,8 @@ async function open(page: Page, d: Device | { key: string; w: number; h: number;
   }, store)
   await page.goto('/today/mosques')
   await expect(page.getByTestId('mp-page')).toBeVisible({ timeout: 90_000 })
-  await expect(page.getByTestId('mp-page')).toHaveAttribute('data-light', at === 'night' ? 'night' : /^(?!night)/)
+  // the light of the time follows the place's times: with no place there is none to follow
+  if (seed.place !== false) await expect(page.getByTestId('mp-page')).toHaveAttribute('data-light', at === 'night' ? 'night' : /^(?!night)/)
   await settle(page)
 }
 async function settle(page: Page) {
