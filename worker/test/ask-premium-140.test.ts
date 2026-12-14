@@ -317,9 +317,19 @@ describe('the privacy policy: one line in each of the ten pages', () => {
 
 describe('the look: motion on the tokens (≤ 200 ms) and «تقليل الحركة»; 13 px and 44 px', () => {
   const css = read('web/src/v2/polish/ask/ask-premium.css')
-  it('transitions on the shared tokens only; a reduced-motion block; the star still there', () => {
-    for (const m of css.matchAll(/transition:\s*([^;]+);/g)) expect(m[1]).not.toMatch(/\d+m?s\b/)
-    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\)[\s\S]*\.ak-star \{\s*animation: none;/)
+  it('transitions and animations on the shared tokens only, never endless; a reduced-motion block', () => {
+    for (const m of css.matchAll(/(?:transition|animation):\s*([^;]+);/g)) {
+      expect(m[1], m[0]).not.toMatch(/\d+m?s\b/)
+      expect(m[1], m[0]).not.toMatch(/infinite/)
+    }
+    expect(css).not.toMatch(/animation-iteration-count/)
+  })
+  it('the search\'s star stands still and turns 45° once, in 160 ms, when the server reaches the review (§11)', () => {
+    expect(css).toMatch(/\.ak-star \{\s*transition: transform var\(--motion-base\) var\(--ease-enter\);\s*\}/)
+    expect(css).toMatch(/\.ak-lod\[data-stage='review'\] \.ak-star \{\s*transform: rotate\(45deg\);\s*\}/)
+    expect(css).toMatch(/\.ak-steps li\.is-on span \{\s*animation: ak-line var\(--motion-base\)/)
+    expect(read('web/src/v2/motion/motion.css')).toMatch(/--motion-base: 160ms;/)
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\)[\s\S]*\.ak-star \{\s*transition: none;\s*\}\s*\.ak-steps li\.is-on span \{\s*animation: none;/)
   })
   it('no text under 13 px (0.8125rem) and every button at least 44 px', () => {
     for (const m of css.matchAll(/font-size:\s*([\d.]+)(rem|px)/g)) {

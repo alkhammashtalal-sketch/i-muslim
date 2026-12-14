@@ -6,7 +6,7 @@
  * the smallest text, 44 px the smallest target; the lapis on the paper 10.6:1, the muted 5.6:1, the dark gold 5.3:1 (AA).
  * By night the page is the lapis sky (CLAUDE.md §8, add-on 0072-add283): outside the frames the paper's colour, inside the
  * framed paper the day's ink, as a lit page. Motion on G4's tokens (≤ 200 ms); with «تقليل الحركة» a fade or nothing, and
- * the search's star stays still. */
+ * the search's star turns 45° in 160 ms at each step of the server and never spins (still with «تقليل الحركة»). */
 
 .ak {
   --ak-lapis-g: linear-gradient(180deg, #27498a, #1b3463);
@@ -720,12 +720,20 @@
   place-items: center;
   margin-bottom: 10px;
 }
+/* the star stands still; at each of the server's steps it turns 45° once, in 160 ms (CLAUDE.md §11: motion ≤ 200 ms) */
 .ak-star {
-  animation: ak-turn 3s linear infinite;
+  transition: transform var(--motion-base) var(--ease-enter);
 }
-@keyframes ak-turn {
-  to {
-    transform: rotate(360deg);
+.ak-lod[data-stage='review'] .ak-star {
+  transform: rotate(45deg);
+}
+/* the step's line comes in 160 ms as the server reaches it */
+.ak-steps li.is-on span {
+  animation: ak-line var(--motion-base) var(--ease-enter) both;
+}
+@keyframes ak-line {
+  from {
+    opacity: 0;
   }
 }
 .ak-steps {
@@ -926,6 +934,9 @@
 
 @media (prefers-reduced-motion: reduce) {
   .ak-star {
+    transition: none;
+  }
+  .ak-steps li.is-on span {
     animation: none;
   }
   .ak :is(.ak-sg, .ak-rc, .ak-svd, .ak-save, .ak-clr, .ak-pill, .ak-hbtn, .ak-sw) {

@@ -11,7 +11,7 @@
 //     «أسئلة مقترحة» (SUGGESTIONS as they are) in two columns, «أسئلتك الأخيرة» with «امسحها» and its line, the box;
 //   - the question in a lapis bubble with a gold rim under «سؤالك»; a gold rose and «مسلم» before each reply;
 //   - the search in its two honest steps from the server's own stage (the line moves to the second only when the
-//     server says the texts are in review), a star turning (still with «تقليل الحركة») and the card's outline;
+//     server says the texts are in review), a still star that turns 45° in 160 ms at that step, and the card's outline;
 //   - «احفظ / حُفظت» on an answer of level أ or ب (ask-store.ts keepable; never a referral: CLAUDE.md §3.8);
 //   - with no connection: the calm paper line, then under the connection's card «أعد السؤال تلقائيًا» (on by default; App
 //     asks again once, on the browser's «online» while the app is open) and «إجاباتك المحفوظة».
@@ -101,7 +101,8 @@ export const AkRose = ({ size = 22 }: { size?: number }) => (
     <circle cx="12" cy="12" r="1.3" fill="#c9a24a" />
   </svg>
 )
-/** The search's star (models_ask.py STARS): two squares and the lapis dot, turning while the search runs. */
+/** The search's star (models_ask.py STARS): two squares and the lapis dot; it stands still, and turns 45° once (160 ms)
+ *  when the server moves from the search to the review (ask-premium.css; CLAUDE.md §11: no motion past 200 ms). */
 const AkStar = () => (
   <svg className="ak-star" width="44" height="44" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
     <g fill="none" stroke="#c9a24a" strokeWidth="1.1">
