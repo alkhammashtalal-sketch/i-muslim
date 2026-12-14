@@ -72,6 +72,7 @@ const INVENTORY = [
   'muslim.extraReminders.v1',
   'muslim.fajrAlarm.v1',
   'muslim.goals.v1',
+  'muslim.mosques.v1', // «مسجدي» and «جامع الجمعة» (B18, web/src/daily/saved-mosques.ts)
   'muslim.home.cards.v1',
   'muslim.icloud.v1',
   'muslim.hijri.offset.v1',
@@ -224,7 +225,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(90)
+    expect(INVENTORY).toHaveLength(91)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
