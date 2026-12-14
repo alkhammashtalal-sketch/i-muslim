@@ -76,7 +76,7 @@ function expectIstiraha({ s, ref }: { s: Sample[]; ref: Ref }, tag: string) {
   expect(sat, `${tag}: reaches the sitting near ${MS.sit} ms (${sat.toFixed(0)})`).toBeLessThan(MS.sit + 150)
   expect(s.some(([t, y]) => t > 200 && t < 600 && !near(y, ref.sit) && !near(y, ref.sujud)), `${tag}: moving between 200 and 600 ms`).toBe(true)
   // held: the sitting from the end of the first move to the end of the hold
-  const held = s.filter(([t]) => t >= MS.sit + 80 && t <= MS.sit + MS.hold - 20)
+  const held = s.filter(([t]) => t >= MS.sit + 150 && t <= MS.sit + MS.hold - 20) // 150: the replay button starts the move 60 ms late (companion.js), and reaching the sitting is allowed up to +150 above
   expect(held.length, `${tag}: frames in the hold`).toBeGreaterThan(3)
   for (const [t, y] of held) expect(near(y, ref.sit), `${tag}: sitting at ${t.toFixed(0)} ms (${y.toFixed(4)} vs ${ref.sit.toFixed(4)})`).toBe(true)
   // then up: between the two halfway through, standing at the end of the 1500 ms
