@@ -705,7 +705,8 @@
   "qadaMade": "An rama",
   "qadaHint": "Yi alama a kan ranakun ramuwa daga takardar ranar",
   "less": "Rage",
-  "more": "Ƙara"
+  "more": "Ƙara",
+  "intendedDays": "Ƙararrawar sahur da tunatarwar yamma a ranakun da ka yi niyyar azumi: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Daga manhajar Muslim"

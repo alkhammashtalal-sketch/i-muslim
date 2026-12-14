@@ -626,7 +626,8 @@
   "qadaMade": "已补",
   "qadaHint": "在当天的页面上标记已补的日子",
   "less": "减少",
-  "more": "增加"
+  "more": "增加",
+  "intendedDays": "你打算封斋的日子里的封斋饭闹钟和傍晚提醒：{days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "来自“穆斯林”应用"

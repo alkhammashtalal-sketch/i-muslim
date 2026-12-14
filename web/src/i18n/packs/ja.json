@@ -639,7 +639,8 @@
   "qadaMade": "補った日",
   "qadaHint": "補った日をその日のシートで記録してください",
   "less": "減らす",
-  "more": "増やす"
+  "more": "増やす",
+  "intendedDays": "斎戒を予定している日のスフールのアラームと前夜の通知：{days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "アプリ「ムスリム」から"

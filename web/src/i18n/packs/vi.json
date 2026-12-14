@@ -761,7 +761,8 @@
   "qadaMade": "Đã bù",
   "qadaHint": "Đánh dấu ngày đã bù từ trang của ngày",
   "less": "Bớt",
-  "more": "Thêm"
+  "more": "Thêm",
+  "intendedDays": "Báo thức suhur và nhắc buổi tối vào những ngày bạn định nhịn chay: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Từ ứng dụng Muslim"

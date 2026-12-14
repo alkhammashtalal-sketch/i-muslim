@@ -737,7 +737,8 @@
   "qadaMade": "Tí a ti san",
   "qadaHint": "Sàmì sí àwọn ọjọ́ tí o san láti inú ojú-ewé ọjọ́",
   "less": "Dín kù",
-  "more": "Fi kún"
+  "more": "Fi kún",
+  "intendedDays": "Agogo saàrì àti ìránnilétí alẹ́ ní àwọn ọjọ́ tí o ní èròńgbà láti gbààwẹ̀: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Lati ohun elo Muslim"

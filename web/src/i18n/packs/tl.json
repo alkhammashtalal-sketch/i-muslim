@@ -744,7 +744,8 @@
   "qadaMade": "Nabayaran",
   "qadaHint": "Markahan ang mga araw na binayaran mula sa pahina ng araw",
   "less": "Bawasan",
-  "more": "Dagdagan"
+  "more": "Dagdagan",
+  "intendedDays": "Alarma ng suhur at paalala sa gabi sa mga araw na balak mong mag-ayuno: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Mula sa app na Muslim"

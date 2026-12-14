@@ -640,7 +640,8 @@
   "qadaMade": "قضا شده",
   "qadaHint": "روزهای قضا را از برگهٔ روز علامت بزنید",
   "less": "کمتر",
-  "more": "بیشتر"
+  "more": "بیشتر",
+  "intendedDays": "زنگ سحری و یادآوری شبانه در روزهایی که قصد روزه‌اش را داری: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "از برنامهٔ «مسلم»"

@@ -768,7 +768,8 @@
   "qadaMade": "Nachgeholt",
   "qadaHint": "Markiere die nachgeholten Tage im Blatt des Tages",
   "less": "Weniger",
-  "more": "Mehr"
+  "more": "Mehr",
+  "intendedDays": "Suhur-Wecker und Erinnerung am Vorabend an den Tagen, an denen du fasten möchtest: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Aus der App „Muslim“"

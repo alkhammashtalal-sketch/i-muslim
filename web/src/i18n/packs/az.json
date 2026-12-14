@@ -665,7 +665,8 @@
   "qadaMade": "Qəza edildi",
   "qadaHint": "Qəza günlərini günün vərəqindən qeyd edin",
   "less": "Azalt",
-  "more": "Artır"
+  "more": "Artır",
+  "intendedDays": "Oruc tutmağa niyyət etdiyiniz günlərdə sübh yeməyi zəngi və axşam xatırlatması: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Muslim tətbiqindən"

@@ -45,6 +45,8 @@ export type MyCalendarText = {
   qadaHint: string
   less: string
   more: string
+  /** The settings' line (SeasonReminderRows): the days intended, {days} their dates. */
+  intendedDays: string
 }
 const BASE: Record<BaseLang, MyCalendarText> = {
   ar: {
@@ -88,6 +90,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'علّم ما قضيته منها من ورقة اليوم',
     less: 'أنقص',
     more: 'زد',
+
+    intendedDays: 'منبّه السحور وتذكير المساء في أيام نويتَ صيامها: {days}',
   },
   en: {
     eventDay: 'Your occasion is today',
@@ -130,6 +134,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'Mark the days you make up from the day’s sheet',
     less: 'Fewer',
     more: 'More',
+
+    intendedDays: 'Suhoor alarm and evening reminder on the days you intend to fast: {days}',
   },
   ur: {
     eventDay: 'آپ کا موقع آج ہے',
@@ -137,7 +143,7 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     eventWeekBefore: 'آپ کا موقع ایک ہفتے بعد ہے',
     suhoorEnds: 'سحری کا وقت ختم',
     iftar: 'افطار',
-    intend: 'میں اس دن روزے کی نیت رکھتا ہوں',
+    intend: 'اس دن روزے کی نیت ہے',
     fasted: 'میں نے اس دن روزہ رکھا',
     madeUp: 'میں نے اس دن رمضان کا ایک روزہ قضا کیا',
     addEvent: 'اس دن کوئی موقع',
@@ -172,6 +178,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'قضا کے دن دن کی شیٹ سے نشان زد کریں',
     less: 'کم کریں',
     more: 'بڑھائیں',
+
+    intendedDays: 'جن دنوں کے روزے کی آپ نے نیت کی، ان میں سحری کا الارم اور شام کی یاد دہانی: {days}',
   },
   id: {
     eventDay: 'Acara Anda hari ini',
@@ -214,6 +222,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'Tandai hari qada dari lembar hari',
     less: 'Kurangi',
     more: 'Tambah',
+
+    intendedDays: 'Alarm sahur dan pengingat malam pada hari yang Anda niatkan untuk berpuasa: {days}',
   },
   ms: {
     eventDay: 'Acara anda hari ini',
@@ -256,6 +266,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'Tandakan hari qada dari helaian hari',
     less: 'Kurangkan',
     more: 'Tambah',
+
+    intendedDays: 'Penggera sahur dan peringatan petang pada hari yang anda niatkan untuk berpuasa: {days}',
   },
   tr: {
     eventDay: 'Etkinliğiniz bugün',
@@ -298,6 +310,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'Kaza günlerini günün sayfasından işaretleyin',
     less: 'Azalt',
     more: 'Artır',
+
+    intendedDays: 'Oruç tutmaya niyet ettiğiniz günlerde sahur alarmı ve akşam hatırlatması: {days}',
   },
   fr: {
     eventDay: 'Votre événement est aujourd’hui',
@@ -340,6 +354,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'Marquez les jours rattrapés depuis la fiche du jour',
     less: 'Moins',
     more: 'Plus',
+
+    intendedDays: 'Alarme du suhour et rappel du soir les jours où vous avez l’intention de jeûner : {days}',
   },
   es: {
     eventDay: 'Tu evento es hoy',
@@ -382,6 +398,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'Marca los días recuperados desde la hoja del día',
     less: 'Menos',
     more: 'Más',
+
+    intendedDays: 'Alarma del suhur y recordatorio de la tarde en los días que tienes intención de ayunar: {days}',
   },
   bn: {
     eventDay: 'আপনার অনুষ্ঠান আজ',
@@ -424,6 +442,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'দিনের পাতা থেকে কাজার দিন চিহ্নিত করুন',
     less: 'কমান',
     more: 'বাড়ান',
+
+    intendedDays: 'যেসব দিনে রোজার নিয়ত করেছেন, সেসব দিনে সাহরির অ্যালার্ম ও সন্ধ্যার রিমাইন্ডার: {days}',
   },
   hi: {
     eventDay: 'आपका अवसर आज है',
@@ -466,6 +486,8 @@ const BASE: Record<BaseLang, MyCalendarText> = {
     qadaHint: 'क़ज़ा के दिन दिन की शीट से चिह्नित करें',
     less: 'कम करें',
     more: 'बढ़ाएँ',
+
+    intendedDays: 'जिन दिनों के रोज़े की नीयत है, उनमें सहरी का अलार्म और शाम का रिमाइंडर: {days}',
   },
 }
 

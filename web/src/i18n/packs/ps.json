@@ -641,7 +641,8 @@
   "qadaMade": "قضا شوې",
   "qadaHint": "د قضا ورځې د ورځې له پاڼې په نښه کړئ",
   "less": "کمول",
-  "more": "زیاتول"
+  "more": "زیاتول",
+  "intendedDays": "په هغو ورځو کې چې د روژې نیت مو کړی، د پیشمنۍ زنګ او د ماښام یادونه: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "د «مسلم» له اپلیکېشن څخه"

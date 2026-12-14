@@ -688,7 +688,8 @@
   "qadaMade": "La gutay",
   "qadaHint": "Ka calaamadee maalmaha la gutay warqadda maalinta",
   "less": "Yaree",
-  "more": "Kordhi"
+  "more": "Kordhi",
+  "intendedDays": "Saacadda suxuurta iyo xasuusinta fiidkii maalmaha aad niyaysatay inaad soonto: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Waxaa laga soo diray barnaamijka Muslim"

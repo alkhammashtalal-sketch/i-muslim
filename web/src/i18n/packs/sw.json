@@ -695,7 +695,8 @@
   "qadaMade": "Zilizolipwa",
   "qadaHint": "Weka alama siku ulizolipa kutoka kwenye karatasi ya siku",
   "less": "Punguza",
-  "more": "Ongeza"
+  "more": "Ongeza",
+  "intendedDays": "Kengele ya daku na ukumbusho wa jioni katika siku ulizonuia kufunga: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Kutoka programu ya «Muslim»"

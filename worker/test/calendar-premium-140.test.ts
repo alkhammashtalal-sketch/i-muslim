@@ -722,3 +722,33 @@ describe('item 8: the one budget of 64 (the coordinator\'s rule of 15 Dec for B1
     expect(read('web/src/native/my-calendar.ts')).toMatch(/EVENT_ID_BASE = 1_200_000_000[\s\S]*EVENT_ID_END = 1_500_000_000/)
   })
 })
+
+describe('the settings name the days intended (review of 15 Dec, point 6)', () => {
+  beforeAll(() => void vi.stubEnv('VITE_POLISH_CALENDAR', 'on'))
+  afterAll(() => void vi.unstubAllEnvs())
+  it('a line under the fasting reminders with each day ahead, in the language; none without a day; Urdu not masculine-only', async () => {
+    const { SeasonReminderRows } = await import('../../web/src/native/SeasonReminderRows')
+    const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
+    const { MY_CALENDAR_TEXT } = await import('../../web/src/native/my-calendar-strings')
+    const { gregorianText } = await import('../../web/src/v2/daily/format')
+    const ahead = new Date(Date.now() + 3 * 86_400_000)
+    const key = `${ahead.getFullYear()}-${String(ahead.getMonth() + 1).padStart(2, '0')}-${String(ahead.getDate()).padStart(2, '0')}`
+    const row = (lang: Lang, intended: string[]) => render(lang, h(SeasonReminderRows, { ex: EXTRA_DEFAULTS, apply: () => {}, lang, intended }))
+    expect(row('ar', [])).not.toContain('alert-intended-days')
+    expect(row('ar', ['2020-01-01'])).not.toContain('alert-intended-days')
+    {
+      const ar = row('ar', ['2020-01-01', key])
+      expect(ar).toContain('data-testid="alert-intended-days"')
+      expect(ar).toContain('منبّه السحور وتذكير المساء في أيام نويتَ صيامها: ')
+      expect(ar).toContain(gregorianText(new Date(ahead.getFullYear(), ahead.getMonth(), ahead.getDate(), 12), 'ar', { weekday: 'long', day: 'numeric', month: 'long' }))
+      expect(ar).not.toContain('2020')
+      expect(row('en', [key])).toContain('Suhoor alarm and evening reminder on the days you intend to fast: ')
+    }
+    // the settings read the saved days themselves (suhoor.ts loadSuhoorPrefs)
+    expect(read('web/src/native/SeasonReminderRows.tsx')).toContain('(intended ?? loadSuhoorPrefs().days)')
+    for (const l of Object.keys(MY_CALENDAR_TEXT)) expect(MY_CALENDAR_TEXT[l as Lang].intendedDays, l).toContain('{days}')
+    // Urdu: «اس دن روزے کی نیت ہے» (no «رکھتا»: the reader may be a woman)
+    expect(MY_CALENDAR_TEXT.ur.intend).toBe('اس دن روزے کی نیت ہے')
+    expect(JSON.stringify(MY_CALENDAR_TEXT.ur)).not.toMatch(/رکھتا|رکھتی|کرتا ہوں/)
+  })
+})

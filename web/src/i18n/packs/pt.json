@@ -800,7 +800,8 @@
   "qadaMade": "Compensados",
   "qadaHint": "Marque os dias compensados na folha do dia",
   "less": "Menos",
-  "more": "Mais"
+  "more": "Mais",
+  "intendedDays": "Alarme do suhur e lembrete da noite nos dias em que pretende jejuar: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Do app Muslim"

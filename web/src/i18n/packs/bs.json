@@ -677,7 +677,8 @@
   "qadaMade": "Naklanjano",
   "qadaHint": "Označi naklanjane dane na listu dana",
   "less": "Manje",
-  "more": "Više"
+  "more": "Više",
+  "intendedDays": "Alarm za sehur i večernji podsjetnik u dane kada namjeravaš postiti: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Iz aplikacije „Muslim“"

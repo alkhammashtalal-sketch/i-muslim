@@ -791,7 +791,8 @@
   "qadaMade": "Recuperati",
   "qadaHint": "Segna i giorni recuperati dalla scheda del giorno",
   "less": "Meno",
-  "more": "Più"
+  "more": "Più",
+  "intendedDays": "Sveglia del suhur e promemoria serale nei giorni in cui intendi digiunare: {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "Dall’app Muslim"

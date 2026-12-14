@@ -641,7 +641,8 @@
   "qadaMade": "ቀዷ የተደረገ",
   "qadaHint": "ቀዷ ያደረጉባቸውን ቀናት ከቀኑ ገጽ ምልክት ያድርጉ",
   "less": "ቀንስ",
-  "more": "ጨምር"
+  "more": "ጨምር",
+  "intendedDays": "ለመጾም ባሰቡባቸው ቀናት የሱሑር ደወል እና የምሽት ማስታወሻ፦ {days}"
  },
  "web/src/native/share-text.ts#SHARE_STRINGS": {
   "fromApp": "ከ«ሙስሊም» መተግበሪያ"
