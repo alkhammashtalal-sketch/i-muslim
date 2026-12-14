@@ -316,7 +316,7 @@ describe('«ذكّرني كل يوم»: one a day, its text alone, none while pa
   })
 })
 
-describe('the 64: the reminder only takes free room; nothing the settings plan ever leaves', () => {
+describe('the 64: every adhan alert and the suhoor stay; the reminder takes only the farthest other alert’s place', () => {
   const ids = (xs: { id: number; kind: string }[]) => xs.filter((x) => BELLS.includes(x.kind)).map((x) => x.id)
   const nm3 = (from: Date) => [0, 1, 2].map((k) => ({ id: 1e9 + k, at: from.getTime() + 13 * 3600_000 + k * 86_400_000, kind: 'newmuslim' as const, title: 'اليوم ٤: الطهارة', body: '', url: '/today/newmuslim' }))
   it('its ids: a fixed range of their own, never a bell’s id whatever the number of kinds (27 to 32)', { timeout: 60_000 }, () => {
@@ -352,19 +352,49 @@ describe('the 64: the reminder only takes free room; nothing the settings plan e
     const bells = planAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: alertCtx().adhkarTexts, ...everything })
     for (const b of bells) expect(R.isNmAlertId(b.id), b.kind).toBe(false)
   })
-  it('everything on (64 full): the settings’ plan stays exactly as it is, every kind; the reminder waits', () => {
-    const base = planAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: alertCtx().adhkarTexts, ...everything })
-    expect(base).toHaveLength(IOS_PENDING_LIMIT)
-    const fit = R.nmBudget(base, [], nm3(NOW))
-    expect(fit.base).toEqual(base)
-    expect(fit.nm).toEqual([])
+  const CITIES = [
+    { ...RIYADH },
+    { lat: 51.5072, lng: -0.1276, timeZone: 'Europe/London' },
+    { lat: -6.2088, lng: 106.8456, timeZone: 'Asia/Jakarta' },
+    { lat: 40.7128, lng: -74.006, timeZone: 'America/New_York' },
+    { lat: 64.1466, lng: -21.9426, timeZone: 'Atlantic/Reykjavik' },
+  ]
+  const full = { ...everything, iqama: { on: true, min: { fajr: 25, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } }, wird: { on: true, prayer: 'asr' as const, min: 10 } }
+  /** The rule's three checks on one plan: the adhan and suhoor set identical, the dropped others the farthest, ≤ 64. */
+  function checkRule(base: { id: number; at: number; kind: string }[], goals: unknown[], nm: ReturnType<typeof nm3>) {
+    const fit = R.nmBudget(base, goals, nm)
+    const keep = (xs: { kind: string }[]) => xs.filter((x) => R.keptForNm(x.kind))
+    expect(keep(fit.base)).toEqual(keep(base))
+    const dropped = base.filter((a) => !fit.base.includes(a))
+    expect(dropped.every((a) => !R.keptForNm(a.kind))).toBe(true)
+    const keptOthers = fit.base.filter((a) => !R.keptForNm(a.kind))
+    const lastKept = Math.max(-Infinity, ...keptOthers.map((a) => a.at))
+    for (const d of dropped) expect(d.at, d.kind).toBeGreaterThanOrEqual(lastKept)
+    expect(fit.base.length + fit.nm.length + goals.length).toBeLessThanOrEqual(IOS_PENDING_LIMIT)
+    // as many reminders as the room and the others' places allow, nearest first
+    const can = Math.min(nm.length, Math.max(0, IOS_PENDING_LIMIT - goals.length - keep(base).length))
+    expect(fit.nm).toEqual(nm.slice(0, can))
+    return fit
+  }
+  it('across five cities and full toggles (and with the suhoor): the rule holds', () => {
+    for (const place of CITIES)
+      for (const settings of [full, everything, { bells: BELLS, ward: false }, { bells: ['fajr', 'maghrib'], ward: true, adhkar: everything.adhkar }]) {
+        const base = planAlerts({ place, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: alertCtx().adhkarTexts, ...settings })
+        expect(base.length).toBeLessThanOrEqual(IOS_PENDING_LIMIT)
+        checkRule(base, [], nm3(NOW))
+        // with «منبّه السحور» in the budget, as notify.ts gives it
+        const suhoor = [1, 2, 3].map((k) => ({ id: 900 + k, at: NOW.getTime() + k * 86_400_000 - 3600_000, kind: 'suhoor' }))
+        checkRule([...base.slice(0, IOS_PENDING_LIMIT - 3), ...suhoor], [], nm3(NOW))
+        // with goals the budget chose
+        checkRule(base.slice(0, 60), [{}, {}], nm3(NOW))
+      }
   })
-  it('with goals: the goals and the base untouched, the reminder only in what is left', () => {
-    const base = planAlerts({ place: RIYADH, bells: ['fajr'], ward: false, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, days: 30 })
-    const goals = Array.from({ length: IOS_PENDING_LIMIT - base.length - 1 }, (_, k) => ({ k }))
-    const fit = R.nmBudget(base, goals, nm3(NOW))
-    expect(fit.base).toEqual(base)
-    expect(fit.nm).toEqual([nm3(NOW)[0]])
+  it('everything on (64 full): the reminders take the farthest other alerts’ places, no adhan alert leaves', () => {
+    const base = planAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: alertCtx().adhkarTexts, ...full })
+    expect(base).toHaveLength(IOS_PENDING_LIMIT)
+    const fit = checkRule(base, [], nm3(NOW))
+    expect(fit.nm).toHaveLength(3)
+    expect(ids(fit.base)).toEqual(ids(base))
   })
   it('the prayers alone filling the 64: the reminder waits, every adhan alert stays', () => {
     const base = planAlerts({ place: RIYADH, bells: BELLS, ward: false, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW })
@@ -379,18 +409,19 @@ describe('the 64: the reminder only takes free room; nothing the settings plan e
     expect(fit.base).toEqual(base)
     expect(fit.nm).toHaveLength(3)
   })
-  it('through the phone’s plan, for full settings: the base set with the reminder on is identical to the base set', async () => {
+  it('through the phone’s plan with full settings: the same adhan alerts with the reminder as without it, at most 64', async () => {
     vi.stubEnv('VITE_POLISH_NEWMUSLIM', 'on')
     try {
       readerAt(4)
-      const full = { ...everything, iqama: { on: true, min: { fajr: 25, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } }, wird: { on: true, prayer: 'asr' as const, min: 10 } }
-      for (const settings of [full, everything, { bells: BELLS, ward: false }]) {
+      for (const settings of [full, everything]) {
         const without = fakeSystem()
         await reschedule(without.api, settings, alertCtx(), NOW)
         const withNm = fakeSystem()
         await reschedule(withNm.api, settings, alertCtx(nmAlertsNow(RIYADH as never, PRAYER, 'ar', NOW)), NOW)
-        expect(withNm.state.pending.filter((p) => p.extra.kind !== 'newmuslim')).toEqual(without.state.pending)
+        const bellIds = (st: typeof without.state) => st.pending.filter((p) => BELLS.includes(String(p.extra.kind))).map((p) => p.id)
+        expect(bellIds(withNm.state)).toEqual(bellIds(without.state))
         expect(withNm.state.pending.length).toBeLessThanOrEqual(IOS_PENDING_LIMIT)
+        expect(withNm.state.pending.some((p) => p.extra.kind === 'newmuslim')).toBe(true)
       }
     } finally {
       vi.unstubAllEnvs()
