@@ -452,6 +452,17 @@ describe('every item of path.json still appears', () => {
     expect(M.dayName(4, 'ar')).toBe('الطهارة')
     expect(code(`${PDIR}/NewMuslimPremium.tsx`)).toMatch(/\{NM_PLAN\.map\(\(d\) => \{\s*const titles = dayItems\(d\.day, lang\)/)
   })
+  it('a chip shows its question under its title, as the current page’s list; a day of a question alone shows it', () => {
+    const src = code(`${PDIR}/NewMuslimPremium.tsx`)
+    expect(src).toMatch(/<b>\{it\.title\}<\/b>\s*\{it\.sub && <i>\{it\.sub\}<\/i>\}/)
+    expect(src).toMatch(/\{items\.length === 1 && first\?\.sub && \(\s*<p className="nmp-q" data-testid="nm-today-q">\s*\{first\.sub\}/)
+    // the days of one question of the starting path: each has its question to show
+    const alone = D.NM_PLAN.filter((d) => d.do.length === 1 && d.do[0].startsWith('starter:')).map((d) => d.day)
+    expect(alone).toEqual([2, 3, 13, 16, 17, 18, 19, 20, 22])
+    for (const l of ['ar', 'en'] as const) for (const d of alone) expect(M.dayItems(d, l)[0].sub, `${l} ${d}`).toBeTruthy()
+    // every starter link of a step keeps its question
+    for (const s of D.NM_STEPS) for (const it of M.stepLinks(s, 'ar').starter) expect(it.sub, it.key).toBeTruthy()
+  })
   it('the plan’s buttons, «من موقع دار الإسلام بلغتك», the intro, the privacy line: all there', () => {
     const src = code(`${PDIR}/NewMuslimPremium.tsx`)
     for (const k of ['planStart', 'resume', 'restart', 'next', 'skip', 'pause', 'paused', 'planEnd', 'allDays', 'review', 'intro', 'ihHead', 'ihNote', 'stepOf', 'texts', 'more', 'openAyah', 'hadithNo', 'trEnglish', 'opened', 'current', 'planIntro'])

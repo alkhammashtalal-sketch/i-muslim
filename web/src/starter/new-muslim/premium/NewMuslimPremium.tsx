@@ -265,6 +265,12 @@ function PlanCard({ lang }: { lang: Lang }) {
           <div className="nmp-today" data-testid="nm-today" data-day={plan.day}>
             <p className="nmp-day">{fill(S.day, { n: num(plan.day, lang) })}</p>
             <p className="nmp-name">{dayName(plan.day, lang)}</p>
+            {/* a question of the starting path alone that day: its question under its title, as the current page shows */}
+            {items.length === 1 && first?.sub && (
+              <p className="nmp-q" data-testid="nm-today-q">
+                {first.sub}
+              </p>
+            )}
             {today?.review && <p className="nmp-plan-p">{S.review}</p>}
           </div>
           <div className="nmp-dots" aria-hidden="true" data-testid="nm-dots">
@@ -608,7 +614,10 @@ function Chips({ items, testId }: { items: NmItem[]; testId: string }) {
       {items.map((it) => (
         <li key={it.key}>
           <a className="pe-chip nmp-chip" href={it.href} onClick={go(it.href)} data-item={it.key}>
-            {it.title}
+            <span className="nmp-chip-t">
+              <b>{it.title}</b>
+              {it.sub && <i>{it.sub}</i>}
+            </span>
           </a>
         </li>
       ))}

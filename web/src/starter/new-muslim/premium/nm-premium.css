@@ -766,6 +766,28 @@
   white-space: normal;
   text-align: center;
 }
+/* a question of the starting path: its title, and its question under it (as the current page's list) */
+.nmp-chip-t {
+  display: flex;
+  flex-direction: column;
+  padding: 6px 0;
+}
+.nmp-chip-t b {
+  font-weight: 700;
+}
+.nmp-chip-t i {
+  font-style: normal;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--pe-muted);
+}
+.nmp-q {
+  margin: 0 0 2px;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: #e8dcc0;
+}
 .nmp-nav {
   display: flex;
   flex-direction: column;
