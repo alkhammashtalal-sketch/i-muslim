@@ -29,6 +29,10 @@ export const LBP_FRAMES: Record<string, InkAxes> = {
   '.lbp-rd': 'both',
   '.lbp .rd-tabs > button': 'both',
   '.lbp-tjw-chev': 'both',
+  '.lbp-cta': 'both',
+  '.lbp-cta2': 'both',
+  '.lbp-close': 'both',
+  '.lbp-link': 'y',
 }
 /** What the night's stars keep clear of entire (TimeLayers.tsx PageStars `whole`). */
 export const LBP_WHOLE = '.lbp-tabs, .rd-shortcuts, .lbp-tjw, .reader-search, .rd-tabs, .sura-list, .rd-card, .rd-reminder, .lbp-shelf, .lbp-lgd, .lbp-link, .juz-index'

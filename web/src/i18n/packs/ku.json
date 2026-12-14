@@ -3314,9 +3314,9 @@
   "noBook": "هێشتا هیچ کتێبێک بە زمانەکەت ئەم ناوە ڕوون ناکاتەوە؛ ئەمە دەقە عەرەبییەکەیەتی."
  },
  "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
-  "legend": "Pirtûka ku şerîtek tê de heye di nav sepanê de tê xwendin; yên din li malperên xwe vedibin.",
-  "readsHere": "Li vir tê xwendin",
-  "opensOnSite": "Li malpera xwe vedibe"
+  "legend": "ئەو کتێبەی شریتی تێدایە لەناو ئەپەکەدا دەخوێندرێتەوە؛ ئەوانی تر لە ماڵپەڕی خۆیان دەکرێنەوە.",
+  "readsHere": "لێرە دەخوێندرێتەوە",
+  "opensOnSite": "لە ماڵپەڕی خۆی دەکرێتەوە"
  },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "بیرخستنەوە",

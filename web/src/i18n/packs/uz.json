@@ -3319,9 +3319,9 @@
   "noBook": "Ҳозирча сизнинг тилингизда бу исмни тушунтирадиган китоб йўқ; мана унинг арабча матни."
  },
  "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
-  "legend": "Lentali kitob ilova ichida o‘qiladi; qolganlari o‘z saytlarida ochiladi.",
-  "readsHere": "Shu yerda o‘qiladi",
-  "opensOnSite": "O‘z saytida ochiladi"
+  "legend": "Тасмаси бор китоб илова ичида ўқилади; қолганлари ўз сайтида очилади.",
+  "readsHere": "Шу ерда ўқилади",
+  "opensOnSite": "Ўз сайтида очилади"
  },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Эслатма",

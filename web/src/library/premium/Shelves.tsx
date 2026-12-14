@@ -94,31 +94,33 @@ export function Shelves({ entry }: { entry?: string }) {
                 {shelf.map((g, gi) => (
                   <div key={g.group} className="lbp-seg-wrap">
                     {gi > 0 && <i className="lbp-bookend" aria-hidden="true" />}
-                    <div className="lbp-seg" role="list" aria-labelledby={`lbp-g-${g.group}`} data-group={g.group}>
-                      {g.books.map(({ book: b, spine: sp }) => (
-                        <span key={b.id} role="listitem" className="lbp-li">
-                          <button
-                            type="button"
-                            className="lbp-sp"
-                            style={spineStyle(sp)}
-                            data-testid="library-spine"
-                            data-book={b.id}
-                            data-group={g.group}
-                            data-leather={sp.leather}
-                            data-reader={b.reader ? '1' : '0'}
-                            data-lines={sp.lines}
-                            aria-haspopup="dialog"
-                            aria-expanded={open === b.id}
-                            aria-label={`${sp.text}${comma}${b.reader ? P.readsHere : P.opensOnSite}`}
-                            onClick={() => {
-                              feel('tap')
-                              setOpen(b.id)
-                            }}
-                          >
-                            <SpineArt s={sp} />
-                          </button>
-                        </span>
-                      ))}
+                    <div className="lbp-seg" data-group={g.group}>
+                      <div className="lbp-seg-books" role="list" aria-labelledby={`lbp-g-${g.group}`}>
+                        {g.books.map(({ book: b, spine: sp }) => (
+                          <span key={b.id} role="listitem" className="lbp-li">
+                            <button
+                              type="button"
+                              className="lbp-sp"
+                              style={spineStyle(sp)}
+                              data-testid="library-spine"
+                              data-book={b.id}
+                              data-group={g.group}
+                              data-leather={sp.leather}
+                              data-reader={b.reader ? '1' : '0'}
+                              data-lines={sp.lines}
+                              aria-haspopup="dialog"
+                              aria-expanded={open === b.id}
+                              aria-label={`${sp.text}${comma}${b.reader ? P.readsHere : P.opensOnSite}`}
+                              onClick={() => {
+                                feel('tap')
+                                setOpen(b.id)
+                              }}
+                            >
+                              <SpineArt s={sp} />
+                            </button>
+                          </span>
+                        ))}
+                      </div>
                       <span className="lbp-plate" id={`lbp-g-${g.group}`}>
                         <span className="lbp-plate-in">{s.groups[g.group]}</span>
                       </span>

@@ -305,29 +305,29 @@
   font-size: 0.8125rem;
   color: #5f574b;
 }
-.pe[data-light='night'] .lbp .reader-index > .small,
-.pe[data-light='night'] .lbp .reader-index > .card-body,
-.pe[data-light='night'] .lbp .jump-link {
+.lbp[data-light='night'] .reader-index > .small,
+.lbp[data-light='night'] .reader-index > .card-body,
+.lbp[data-light='night'] .jump-link {
   color: #c9cfe0;
 }
-.pe[data-light='night'] .lbp .sura-list {
+.lbp[data-light='night'] .sura-list {
   background: linear-gradient(180deg, rgba(24, 42, 82, 0.95), rgba(16, 30, 62, 0.95));
   box-shadow:
     inset 0 0 0 1px rgba(201, 162, 74, 0.8),
     inset 0 0 0 3px rgba(14, 27, 54, 0.9),
     inset 0 0 0 3.6px rgba(201, 162, 74, 0.35);
 }
-.pe[data-light='night'] .lbp .sura-list > li + li {
+.lbp[data-light='night'] .sura-list > li + li {
   border-top-color: rgba(201, 162, 74, 0.3);
 }
-.pe[data-light='night'] .lbp .sura-row,
-.pe[data-light='night'] .lbp .sura-row-name {
+.lbp[data-light='night'] .sura-row,
+.lbp[data-light='night'] .sura-row-name {
   color: #f3ead6;
 }
-.pe[data-light='night'] .lbp .sura-row .small {
+.lbp[data-light='night'] .sura-row .small {
   color: #c9cfe0;
 }
-.pe[data-light='night'] .lbp .sura-num .mkp-n {
+.lbp[data-light='night'] .sura-num .mkp-n {
   color: #795d24;
 }
 
@@ -427,8 +427,15 @@
   display: flex;
   align-items: flex-end;
 }
+/* a group: its spines, and under them its plate; the group as wide as the wider of the two, so a long name never
+ * hangs past the shelf's edge */
 .lbp-seg {
   position: relative;
+  display: grid;
+  justify-items: center;
+  align-items: end;
+}
+.lbp-seg-books {
   display: flex;
   align-items: flex-end;
   gap: 2px;
@@ -457,12 +464,13 @@
 }
 /* a brass plate under each group, with its shine */
 .lbp-plate {
-  position: absolute;
+  position: relative;
   z-index: 3;
-  left: 0;
-  right: 0;
-  bottom: -22px;
+  grid-row: 2;
+  height: 0;
+  padding: 0 6px;
   display: flex;
+  align-items: flex-start;
   justify-content: center;
   pointer-events: none;
 }
@@ -482,6 +490,7 @@
   font-weight: 600;
   line-height: 1.5;
   white-space: nowrap;
+  margin-top: 2px;
 }
 
 /* a spine: the head's ornament, the title's panel stretched by border-image (slice 40 24 of the board's 278 × 484, as
