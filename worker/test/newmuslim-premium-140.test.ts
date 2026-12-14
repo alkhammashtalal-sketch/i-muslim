@@ -52,6 +52,8 @@ const { TextCard } = await import('../../web/src/starter/new-muslim/NewMuslim')
 const { planAlerts, IOS_PENDING_LIMIT, ALL_KINDS, DAY_SLOTS } = await import('../../web/src/native/bells')
 const { reschedule } = await import('../../web/src/native/notify')
 const { ALERT_KEYS } = await import('../../web/src/storage/erase')
+const { GOAL_ID_END } = await import('../../web/src/daily/goal-reminders')
+const { TEST_ID } = await import('../../web/src/native/notify')
 const { BASE_LANGS, PACK_LANGS } = await import('../../shared/langs')
 type NotifyApi = import('../../web/src/native/notify').NotifyApi
 type Lang = keyof typeof STRINGS
@@ -317,10 +319,38 @@ describe('«ذكّرني كل يوم»: one a day, its text alone, none while pa
 describe('the 64: the reminder never takes a prayer’s place', () => {
   const ids = (xs: { id: number; kind: string }[]) => xs.filter((x) => BELLS.includes(x.kind)).map((x) => x.id)
   const nm3 = (from: Date) => [0, 1, 2].map((k) => ({ id: 1e9 + k, at: from.getTime() + 13 * 3600_000 + k * 86_400_000, kind: 'newmuslim' as const, title: 'اليوم ٤: الطهارة', body: '', url: '/today/newmuslim' }))
-  it('its id is a day slot no kind uses', () => {
-    expect(ALL_KINDS.length).toBeLessThan(DAY_SLOTS)
-    expect(R.NM_SLOT).toBe(DAY_SLOTS)
-    expect(R.nmAlertId({ y: 2026, m: 12, d: 14 }) % DAY_SLOTS).toBe(0)
+  it('its ids: a fixed range of their own, never a bell’s id whatever the number of kinds (27 to 32)', { timeout: 60_000 }, () => {
+    expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS)
+    expect(R.NM_ID_BASE).toBe(1_700_000_000)
+    expect(R.NM_ID_END).toBe(1_800_000_000)
+    // above the goals' range, under the adhan check's id and Android's int ids
+    expect(R.NM_ID_BASE).toBeGreaterThanOrEqual(GOAL_ID_END)
+    expect(R.NM_ID_END).toBeLessThanOrEqual(TEST_ID)
+    expect(R.NM_ID_END).toBeLessThan(2 ** 31)
+    const DAY = 86_400_000
+    const from = Date.UTC(2026, 0, 1)
+    const days = Array.from({ length: 366 * 75 }, (_, k) => new Date(from + k * DAY)).map((d) => ({ y: d.getUTCFullYear(), m: d.getUTCMonth() + 1, d: d.getUTCDate() }))
+    const nmIds = new Set<number>()
+    const outside: number[] = []
+    for (const d of days) {
+      const id = R.nmAlertId(d)
+      if (!R.isNmAlertId(id) || nmIds.has(id)) outside.push(id)
+      nmIds.add(id)
+    }
+    expect(outside).toEqual([])
+    expect(nmIds.size).toBe(days.length)
+    // the bells' ids (bells.ts alertId: day × slots + kind + 1), for any number of kinds 27…32 and slots as many
+    const clash: string[] = []
+    for (let kinds = 27; kinds <= 32; kinds++)
+      for (const slots of new Set([DAY_SLOTS, kinds]))
+        for (const d of days) {
+          const n = Math.round(Date.UTC(d.y, d.m - 1, d.d) / DAY)
+          for (let k = 0; k < kinds; k++) if (nmIds.has(n * slots + k + 1)) clash.push(`${kinds}/${slots} ${d.y}-${d.m}-${d.d} ${k}`)
+        }
+    expect(clash).toEqual([])
+    // and the real plan's ids
+    const bells = planAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: alertCtx().adhkarTexts, ...everything })
+    for (const b of bells) expect(R.isNmAlertId(b.id), b.kind).toBe(false)
   })
   it('everything on (64 full): every adhan alert stays; the reminder takes a later reminder’s place, never a prayer’s', () => {
     const base = planAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: alertCtx().adhkarTexts, ...everything })
