@@ -5,7 +5,7 @@
 //     «ضوء الوقت»), every framed word centred by its ink, the page coming in the way the language reads;
 //   - item 1: «القرآن الكريم | الكتب» one gilded switch, its lapis pill sliding between the two (motion-premium.md §4),
 //     the page under it fading in;
-//   - item 2: the Quran's index (QuranIndex.tsx with `premium`: the four shortcuts in lapis and gold circles, «دروس
+//   - item 2: the Quran's index (QuranIndex.tsx inside premium-index.ts's context: the four shortcuts in lapis and gold circles, «دروس
 //     التجويد» a lapis card with the lectern's circle, the search and the switch with a gold edge, each sura by its gilded
 //     medallion and its name in Amiri), its behaviour unchanged;
 //   - item 3 (add-ons 23:00 and 23:25): the books on leather shelves (Shelves.tsx).
@@ -19,6 +19,7 @@ import type { InkAxes } from '../../v2/ink-centre'
 import { feel } from '../../v2/daily/adhkar/focus/haptics'
 import { LIB } from '../strings-library'
 import { Shelves } from './Shelves'
+import { PremiumIndex } from './premium-index'
 import './library-premium.css'
 
 /** The frames centred by their ink (ink-nudge.ts), beside the premium frame's own: the switch's two words, the sheet's
@@ -64,7 +65,13 @@ export function LibraryPremium({ tab, entry }: { tab: 'quran' | 'books'; entry?:
     <PremiumPage title={t.navLibrary} titleLang={lang} testId="library-premium" className="lbp" frames={LBP_FRAMES} whole={LBP_WHOLE}>
       <LibraryTabsPremium current={tab} />
       <div key={tab} className="lbp-pane" data-testid={`lbp-pane-${tab}`}>
-        {tab === 'quran' ? <QuranIndex premium /> : <Shelves entry={entry} />}
+        {tab === 'quran' ? (
+          <PremiumIndex.Provider value>
+            <QuranIndex />
+          </PremiumIndex.Provider>
+        ) : (
+          <Shelves entry={entry} />
+        )}
       </div>
     </PremiumPage>
   )

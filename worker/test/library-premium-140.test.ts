@@ -44,6 +44,7 @@ const { BookSheet } = await import('../../web/src/library/premium/BookSheet')
 const { LBP_TEXT } = await import('../../web/src/library/premium/strings-library-premium')
 const { LIB } = await import('../../web/src/library/strings-library')
 const { QuranIndex } = await import('../../web/src/quran/QuranIndex')
+const { PremiumIndex } = await import('../../web/src/library/premium/premium-index')
 const { MOTION, MOTION_CAP } = await import('../../web/src/v2/motion/tokens')
 const { LANG_REGISTRY, PACK_LANGS } = await import('../../shared/langs')
 const lib = JSON.parse(read('data/library.json')) as { groups: string[]; books: { id: string; group: string; lang?: string; title: string; titleEn?: string; reader?: string; url: string; editions: unknown[] }[] }
@@ -264,24 +265,29 @@ describe('behind the switch: off, the library is as it was', () => {
     expect(app).not.toMatch(/^import [^\n]*library\/premium/m)
     expect(app).toMatch(/const LibraryPremium =\n\s+import\.meta\.env\.VITE_POLISH_LIBRARY === 'on' \? lazy\(whenOnline\(\(\) => import\('\.\/library\/premium\/LibraryPremium'\)/)
     expect(app).toMatch(/const premiumLibrary =\n\s+import\.meta\.env\.VITE_POLISH_LIBRARY === 'on' &&/)
-    expect(read('web/src/quran/QuranIndex.tsx')).toMatch(/const P = import\.meta\.env\.VITE_POLISH_LIBRARY === 'on' && !!premium/)
-    expect(read('web/src/lessons/TajweedLessonsLink.tsx')).toMatch(/if \(import\.meta\.env\.VITE_POLISH_LIBRARY === 'on' && premium\)/)
+    expect(read('web/src/quran/QuranIndex.tsx')).toMatch(/const P = import\.meta\.env\.VITE_POLISH_LIBRARY === 'on' \? useContext\(PremiumIndex\) : false/)
+    expect(read('web/src/lessons/TajweedLessonsLink.tsx')).toMatch(/const premium = import\.meta\.env\.VITE_POLISH_LIBRARY === 'on' \? useContext\(PremiumIndex\) : false/)
+    // the components keep their signatures, so off they compile as before; the context's one call marked pure
+    expect(read('web/src/quran/QuranIndex.tsx')).toMatch(/export function QuranIndex\(\) \{/)
+    expect(read('web/src/lessons/TajweedLessonsLink.tsx')).toMatch(/export function TajweedLessonsLink\(\{ lang \}: \{ lang: Lang \}\) \{/)
+    expect(read('web/src/library/premium/premium-index.ts')).toMatch(/= \/\* @__PURE__ \*\/ createContext\(false\)/)
     for (const f of ['web/src/quran/QuranIndex.tsx', 'web/src/lessons/TajweedLessonsLink.tsx', 'web/src/library/Library.tsx', 'web/src/library/Books.tsx', 'web/src/library/LibraryTabs.tsx'])
-      expect(read(f), f).not.toMatch(/(from |import\()'[^']*library\/premium|import '[^']*library-premium\.css'/)
+      // only the pure context module (dropped when off), never the premium page, its parts or its style sheet
+      expect(read(f), f).not.toMatch(/(from |import\()'[^']*library\/premium\/(?!premium-index')|import '[^']*library-premium\.css'/)
   })
-  it('off, the Quran index renders the same markup with `premium` as without it; on, the premium shortcuts and card', () => {
+  it('off, the Quran index renders the same markup inside the premium context as outside it; on, the premium shortcuts and card', () => {
     const off = render('ar', h(QuranIndex, {}))
-    expect(render('ar', h(QuranIndex, { premium: true }))).toBe(off)
+    expect(render('ar', h(PremiumIndex.Provider, { value: true }, h(QuranIndex)))).toBe(off)
     expect(off).toContain('class="library-tabs"')
     expect(off).not.toContain('lbp-')
     vi.stubEnv('VITE_POLISH_LIBRARY', 'on')
     try {
-      const on = render('ar', h(QuranIndex, { premium: true }))
+      const on = render('ar', h(PremiumIndex.Provider, { value: true }, h(QuranIndex)))
       expect(on).not.toContain('class="library-tabs"')
       expect((on.match(/class="lbp-rd"/g) ?? []).length).toBe(4)
       expect(on).toContain('class="lbp-tjw"')
       expect(on).toContain('class="lbp-tjw-art"')
-      // on, without `premium` (no other caller), as before
+      // on, outside the premium page (the old library route), as before
       expect(render('ar', h(QuranIndex, {}))).toBe(off)
     } finally {
       vi.unstubAllEnvs()
