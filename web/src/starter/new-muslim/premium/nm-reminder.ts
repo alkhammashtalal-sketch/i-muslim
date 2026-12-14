@@ -6,9 +6,10 @@
 //   - The plan has no dates (../store.ts: it moves only when the reader moves it), so each day's reminder names the day
 //     the reader is at; a new plan is made at every open and every change, so it follows the reader's own steps.
 //   - On the phone it shares iOS's 64 pending notifications with everything else (native/bells.ts planAlerts, the goals'
-//     budget native/goal-budget.ts), and never takes a prayer's place: it fits in the room left, or in the place of the
-//     latest reminder that is not a prayer (nor «منبّه السحور», nor a goal) and comes after it; where there is no such
-//     room it waits (nmBudget). Its ids are a fixed range of their own (NM_ID_BASE…NM_ID_END).
+//     budget native/goal-budget.ts), and takes only the room left, as the goals do: everything the settings plan (every
+//     prayer, its reminder and iqama, the adhkar, the wird, «منبّه السحور») and every goal stays exactly as without it;
+//     with no room left it waits for the next plan (nmBudget). Its ids are a fixed range of their own
+//     (NM_ID_BASE…NM_ID_END).
 // Pure (no Capacitor): worker/test/newmuslim-premium-140.test.ts.
 import type { Ymd } from '../../../daily/prayer'
 import { addDays } from '../../../native/add-days'
@@ -67,31 +68,11 @@ export function nmReminderAlerts(i: NmPlanInput): NmAlert[] {
   return out
 }
 
-/** Never given up for the reminder: every prayer bell (the adhan), «منبّه السحور»'s notification. The goals are kept
- *  apart by the caller and never touched. */
-const KEPT = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'suhoor'])
-export const keptForNm = (kind: string) => KEPT.has(kind)
-
 /** The reminders in the one budget of 64 with the plan already made (`base`, the settings' and the suhoor's, and the
- *  goals' `goals`, as goal-budget.ts budgetPlan gives them): each, nearest first, in the room left, else in the place
- *  of the latest alert of `base` that comes after it and is neither a prayer nor the suhoor. No prayer is ever left
- *  out for it. */
-export function nmBudget<A extends { at: number; kind: string }>(base: readonly A[], goals: readonly unknown[], nm: readonly NmAlert[], limit = IOS_PENDING_LIMIT): { base: A[]; nm: NmAlert[] } {
+ *  goals' `goals`, as goal-budget.ts budgetPlan gives them): nearest first, in the room left and nowhere else. `base`
+ *  and the goals are never touched; with no room the reminder waits. */
+export function nmBudget<A>(base: readonly A[], goals: readonly unknown[], nm: readonly NmAlert[], limit = IOS_PENDING_LIMIT): { base: A[]; nm: NmAlert[] } {
   const cap = Math.max(0, Math.min(limit, IOS_PENDING_LIMIT))
-  let room = cap - base.length - goals.length
-  const kept = [...base]
-  const taken: NmAlert[] = []
-  for (const a of [...nm].sort((x, y) => x.at - y.at)) {
-    if (room > 0) {
-      taken.push(a)
-      room--
-      continue
-    }
-    let last = -1
-    for (let j = 0; j < kept.length; j++) if (!keptForNm(kept[j].kind) && kept[j].at > a.at && (last < 0 || kept[j].at >= kept[last].at)) last = j
-    if (last < 0) break
-    kept.splice(last, 1)
-    taken.push(a)
-  }
-  return { base: kept, nm: taken }
+  const room = Math.max(0, cap - base.length - goals.length)
+  return { base: [...base], nm: [...nm].sort((x, y) => x.at - y.at).slice(0, room) }
 }

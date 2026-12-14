@@ -70,7 +70,7 @@ export type AlertContext = {
    *  refused): they take the 64 after the prayers of the floor days (goal-budget.ts). */
   suhoor?: SuhoorAlert[]
   /** «ذكّرني كل يوم» of «المسلم الجديد»'s plan (B17, starter/new-muslim/premium/nm-reminder.ts), read only in a build
-   *  with VITE_POLISH_NEWMUSLIM=on (device.ts): in the room the prayers leave, never in a prayer's place (nmBudget). */
+   *  with VITE_POLISH_NEWMUSLIM=on (device.ts): only in the room left, the plan and the goals untouched (nmBudget). */
   nm?: NmAlert[]
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
@@ -299,9 +299,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   // alarms below are set from `plan` alone.
   const budget = budgetPlan(suhoor.length ? [...plan, ...suhoor] : plan, goalAlerts, now.getTime())
   const { goals: chosen } = budget
-  // «المسلم الجديد»'s daily reminder in the room left, or for a later reminder that is not a prayer (nm-reminder.ts).
+  // «المسلم الجديد»'s daily reminder only in the room left (nm-reminder.ts): the plan and the goals as without it.
   const nmFit = nmOn ? nmBudget(budget.base, chosen, ctx.nm!) : null
-  const base = nmFit ? nmFit.base : budget.base
+  const base = budget.base
   const nmAlerts = nmFit ? ahead(nmFit.nm) : []
   const exact = await exactAllowed(api, ctx.platform)
   const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
