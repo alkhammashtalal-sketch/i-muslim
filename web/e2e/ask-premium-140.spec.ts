@@ -200,6 +200,12 @@ for (const d of DEVICES)
         const A = await open(page, d, lang, at, {}, { hold: new Promise<void>((r) => (release = r)) })
         await ask(page, Q[lang])
         await expect(page.getByTestId('ak-loading')).toBeVisible()
+        // §11: the star stands still in the search (no endless turn), its one 45° step at the review in 160 ms
+        const star = await page.locator('.ak-star').evaluate((e) => {
+          const c = getComputedStyle(e)
+          return { anim: c.animationName, iter: c.animationIterationCount, tr: c.transform, dur: c.transitionDuration }
+        })
+        expect(star).toEqual({ anim: 'none', iter: '1', tr: 'none', dur: '0.16s' })
         await settle(page)
         await shot(page, `answer-${tag}-0-loading`)
         release()
