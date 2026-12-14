@@ -3487,6 +3487,14 @@
   "later": "പിന്നീട്",
   "must": "ഇതിൽ ഒരു പ്രധാന തിരുത്തുണ്ട്, അതിനാൽ ആപ്പ് തുടർന്നും ഉപയോഗിക്കാൻ അപ്ഡേറ്റ് ആവശ്യമാണ്."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "ശ്രദ്ധാ മോഡ്",
+  "endFocus": "ശ്രദ്ധാ മോഡ് അവസാനിപ്പിക്കുക",
+  "focusHint": "സ്ക്രീനിൽ എവിടെയും തൊടുക",
+  "start": "ആരംഭിക്കുക",
+  "limit": "പരിധി",
+  "limitIs": "പരിധി: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "ഇന്നത്തെ വാക്ക്",
   "byTopic": "വിഷയമനുസരിച്ച്",

@@ -3543,6 +3543,14 @@
   "later": "Daga baya",
   "must": "Tana ɗauke da gyara mai muhimmanci, don haka ana buƙatar sabuntawa domin ci gaba da amfani da manhajar."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Yanayin mayar da hankali",
+  "endFocus": "Kammala mayar da hankali",
+  "focusHint": "Taɓa ko’ina a kan allo",
+  "start": "Fara",
+  "limit": "Iyaka",
+  "limitIs": "Iyaka: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Maganar yau",
   "byTopic": "Bisa ga jigo",

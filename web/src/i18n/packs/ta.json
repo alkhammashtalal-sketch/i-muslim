@@ -3487,6 +3487,14 @@
   "later": "பிறகு",
   "must": "இதில் முக்கியமான திருத்தம் உள்ளது, எனவே செயலியைத் தொடர்ந்து பயன்படுத்தப் புதுப்பிக்க வேண்டும்."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "கவன முறை",
+  "endFocus": "கவன முறையை முடி",
+  "focusHint": "திரையில் எங்கு வேண்டுமானாலும் தொடவும்",
+  "start": "தொடங்கு",
+  "limit": "வரம்பு",
+  "limitIs": "வரம்பு: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "இன்றைய கூற்று",
   "byTopic": "தலைப்பு வாரியாக",

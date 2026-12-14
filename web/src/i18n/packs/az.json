@@ -3503,6 +3503,14 @@
   "later": "Sonra",
   "must": "Burada vacib bir düzəliş var, ona görə tətbiqdən istifadəyə davam etmək üçün yeniləmə lazımdır."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Diqqət rejimi",
+  "endFocus": "Diqqəti bitir",
+  "focusHint": "Ekranın istənilən yerinə toxunun",
+  "start": "Başla",
+  "limit": "Hədd",
+  "limitIs": "Hədd: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Günün sözü",
   "byTopic": "Mövzuya görə",

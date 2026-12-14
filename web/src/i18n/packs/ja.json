@@ -3463,6 +3463,14 @@
   "later": "あとで",
   "must": "重要な修正が含まれているため、アプリを使い続けるにはアップデートが必要です。"
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "集中モード",
+  "endFocus": "集中を終える",
+  "focusHint": "画面のどこでもタップしてください",
+  "start": "始める",
+  "limit": "上限",
+  "limitIs": "上限：{n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "今日の言葉",
   "byTopic": "テーマ別",

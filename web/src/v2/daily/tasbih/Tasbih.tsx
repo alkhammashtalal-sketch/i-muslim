@@ -4,12 +4,12 @@
 // the device. The words are cut at run time from sahih hadiths (data/tasbih-after-prayer.json: 5475 and 10947), and
 // «بعد الصلاة» follows hadith 10948 word for word: 33, 33, 33, then the hundredth once, the counter moving on by
 // itself (Talal 22:58: «طيب والعداد حطه حتى مع التسبيح»).
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import data from '../../../../../data/tasbih-after-prayer.json'
 import { getToolHadith, type ToolHadith } from '../api'
 import { Failed, HadithBlock, Loading, ToolHead, useTools } from '../ToolParts'
 import { fill } from '../strings-tools'
-import { loadTasbih, TASBIH_HADITHS, TASBIH_KEY, tasbihSteps, tasbihWords, type Limit, type TasbihSaved } from './tasbih-model'
+import { isDotZero, loadTasbih, TASBIH_HADITHS, TASBIH_KEY, tasbihSteps, tasbihTap, tasbihWords, type Limit, type TasbihSaved } from './tasbih-model'
 import { buzz as feel, canBuzz } from '../../../native/haptics'
 import { platform } from '../../../native/platform'
 import { TasbihLockSession } from '../../../native/TasbihLockSession'
@@ -18,6 +18,7 @@ import { deviceStorage } from '../../../storage/device'
 import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
 import { sayLine } from '../mawaqif/say-model'
+import { COVER_RECHECK, coverWatch } from '../../nav/useBarAutoHide'
 
 type Saved = TasbihSaved
 const KEY = TASBIH_KEY
@@ -25,11 +26,29 @@ const load = loadTasbih
 
 export const canVibrate = canBuzz
 
+// The premium design (relay/w1/topics/tasbih-premium.md B11), in a build with VITE_POLISH_TASBIH=on only: the painted
+// header, the ring with its 33 dots, the focus mode (polish/tasbih/TasbihPremium.tsx). Off, the branch is dead code and
+// its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the count, its storage and the words are the same.
+const Premium = import.meta.env.VITE_POLISH_TASBIH === 'on' ? lazy(() => import('../../polish/tasbih/TasbihPremium')) : null
+
+const ZERO = { fontSize: '9.5rem', lineHeight: 0.41 } as const
+
 export function Tasbih() {
+  if (import.meta.env.VITE_POLISH_TASBIH === 'on' && Premium)
+    return (
+      <Suspense fallback={null}>
+        <Premium />
+      </Suspense>
+    )
+  return <TasbihBefore />
+}
+
+function TasbihBefore() {
   const { lang, s, num } = useTools()
   const [st, setSt] = useState<Saved>(load)
   const [texts, setTexts] = useState<Record<string, ToolHadith> | null>(null)
   const [error, setError] = useState(false)
+  const mainRef = useRef<HTMLElement>(null)
   useEffect(() => {
     try {
       deviceStorage.setItem(KEY, JSON.stringify(st))
@@ -64,31 +83,30 @@ export function Tasbih() {
   // Add-on 0072-add266: outside Arabic, each word's reading (and the current one's meaning) under its Arabic
   const say = useSayFiles()
   const sayOf = (k: string) => (say ? sayLine(k, say).say : null)
+  // «بعد الصلاة» is drawn once the hadiths are in, and moves as the fonts and the readings come: the floating bar looks
+  // again whether it stands over it whenever a part of the page changes size (item 7). The page's parts are watched, not
+  // main#main.scroll: a scrolling box of fixed size, its size never changes when its content arrives. Watching starts
+  // with each new content (its first report is the recheck), so a page reached inside the app, its fonts in, the app's
+  // own start-up rechecks long spent, is looked at too.
+  useEffect(() => {
+    const parts = [...(mainRef.current?.children ?? [])].map((el) => coverWatch(el))
+    window.dispatchEvent(new Event(COVER_RECHECK))
+    return () => parts.forEach((off) => off())
+  }, [texts, error, say])
   const currentKey = st.after ? `tasbih:s${st.step}` : st.word < words.length ? `tasbih:w${st.word}` : null
   const limit = st.after ? (steps[st.step]?.count ?? 33) : st.limit
   const current = st.after ? (steps[st.step]?.label ?? steps[st.step]?.words) : st.word < words.length ? words[st.word] : st.custom
   const tap = useCallback(() => {
     setSt((v) => {
-      const buzz = (ms: number) => v.vibrate && canVibrate() && feel(ms)
-      if (v.after) {
-        // After the prayer: 33, 33, 33, then the hundredth; each step moves on by itself, and the last one stays done.
-        const lim = steps[v.step]?.count ?? 1
-        const last = v.step >= steps.length - 1
-        if (last && v.n >= lim) return v
-        const n = v.n + 1
-        if (n < lim) return buzz(15), { ...v, total: v.total + 1, n }
-        buzz(200)
-        return last ? { ...v, total: v.total + 1, n } : { ...v, total: v.total + 1, n: 0, step: v.step + 1 }
-      }
-      // A free count: at the limit it stays full; the next tap starts again at one.
-      const n = v.limit && v.n >= v.limit ? 1 : v.n + 1
-      buzz(v.limit && n === v.limit ? 200 : 15)
-      return { ...v, total: v.total + 1, n }
+      // After the prayer: 33, 33, 33, then the hundredth, each step moving on by itself; a free count stays full at its
+      // limit and starts again at one (tasbih-model.ts tasbihTap, shared with the premium design).
+      const r = tasbihTap(v, steps)
+      if (r.buzz && v.vibrate && canVibrate()) feel(r.buzz)
+      return r.v
     })
   }, [steps])
 
   // A tap anywhere on the screen counts, except on another control.
-  const mainRef = useRef<HTMLElement>(null)
   const onScreenTap = (e: React.MouseEvent) => {
     const el = e.target as HTMLElement
     if (el.closest('button, a, input, [role="switch"], [role="tab"], dialog')) return
@@ -149,7 +167,17 @@ export function Tasbih() {
                 aria-label={limit ? fill(s.countAria, { n: num(st.n), of: num(limit) }) : num(st.n)}
                 data-testid="tasbih-ring"
               >
-                <span className="n">{num(st.n)}</span>
+                {/* the lone Arabic zero is a small dot in the font: drawn larger, so it reads as «٠» (tasbih-premium.md item 4) */}
+                {/* the lone Arabic zero («٠», «۰») is a speck in the font (tasbih-premium.md item 4): drawn at nearly three
+                    times the size, on a line no taller than the digits', so it reads as a zero and the ring keeps its
+                    layout (inline, not in tools.css: the first screen's style sheet is at its budget, add160 §ب12) */}
+                {isDotZero(num(st.n)) ? (
+                  <span className="n is-zero" style={ZERO}>
+                    {num(st.n)}
+                  </span>
+                ) : (
+                  <span className="n">{num(st.n)}</span>
+                )}
                 {limit ? <span className="of">{fill(s.ofN, { n: num(limit) })}</span> : null}
               </button>
               <p className="tool-note" style={{ textAlign: 'center', margin: '8px 0 12px' }}>
@@ -171,7 +199,8 @@ export function Tasbih() {
               )}
             </section>
 
-            <section className="tool-card pad">
+            {/* the floating bar steps aside while this card stands in its place (tasbih-premium.md item 7; useBarAutoHide.ts) */}
+            <section className="tool-card pad tasbih-after">
               <h2>{s.afterPrayer}</h2>
               <div className="tasbih-steps">
                 {steps.map((x, i) => (

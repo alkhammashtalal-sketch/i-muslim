@@ -335,6 +335,9 @@ export default function App() {
   const inLang = view === 'chat' && route.view === 'lang'
   // A step of the starting path (reply 0036 part ب): a page in the daily screens' frame, with its own back and title.
   const inStarter = view === 'chat' && route.view === 'starter'
+  // «المسبحة» in the premium design (B11; VITE_POLISH_TASBIH=on only): it draws its own painted header with the back
+  // button (polish/tasbih/TasbihPremium.tsx), so no app bar over it
+  const premiumTasbih = import.meta.env.VITE_POLISH_TASBIH === 'on' && view === 'chat' && route.view === 'tools' && route.tool === 'tasbih'
   // The iPhone app launches with no status bar (Info.plist UIStatusBarHidden, 0072-add7 §3.5): shown again on every page
   // but the welcome page, which hides it itself (Welcome.tsx).
   const welcomeUp = Boolean(welcome && !inLang)
@@ -651,7 +654,7 @@ export default function App() {
           {/* The sky behind the header (V2): tall on the home page, short elsewhere. */}
           <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
-          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
+          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>

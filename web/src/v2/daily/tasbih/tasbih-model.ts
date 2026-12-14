@@ -21,6 +21,27 @@ export function loadTasbih(): TasbihSaved {
   }
 }
 
+/** One tap on the count, the same for the screen in both its designs (Tasbih.tsx, polish/tasbih/TasbihPremium.tsx):
+ *  the state after it and the vibration it asks for (ms: 15 a tap, 200 the end of a round; null none). After the prayer
+ *  it goes 33, 33, 33, then the hundredth, each step moving on by itself and the last one staying done; a free count
+ *  stays full at its limit and starts again at one on the next tap. The saved state's shape is not changed by it. */
+export function tasbihTap(v: TasbihSaved, steps: readonly { count: number }[]): { v: TasbihSaved; buzz: 15 | 200 | null } {
+  if (v.after) {
+    const lim = steps[v.step]?.count ?? 1
+    const last = v.step >= steps.length - 1
+    if (last && v.n >= lim) return { v, buzz: null }
+    const n = v.n + 1
+    if (n < lim) return { v: { ...v, total: v.total + 1, n }, buzz: 15 }
+    return { v: last ? { ...v, total: v.total + 1, n } : { ...v, total: v.total + 1, n: 0, step: v.step + 1 }, buzz: 200 }
+  }
+  const n = v.limit && v.n >= v.limit ? 1 : v.n + 1
+  return { v: { ...v, total: v.total + 1, n }, buzz: v.limit && n === v.limit ? 200 : 15 }
+}
+
+/** A count shown as the lone Arabic zero, «٠» or «۰», which the fonts draw as a small dot (tasbih-premium.md item 4):
+ *  the screen draws it larger so it reads as a zero. */
+export const isDotZero = (shown: string) => /^[٠۰]$/.test(shown)
+
 /** The words, with the source's own diacritics, cut from the hadith texts. */
 export const tasbihWords = (texts: Record<string, { text: string }>) =>
   data.words.map((w) => {

@@ -3480,6 +3480,14 @@
   "later": "دواتر",
   "must": "چاکسازییەکی گرنگی تێدایە، بۆیە بۆ بەردەوامبوون لە بەکارهێنانی ئەپەکە نوێکردنەوە پێویستە."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "دۆخی سەرنجدان",
+  "endFocus": "تەواوکردنی سەرنجدان",
+  "focusHint": "لە هەر شوێنێکی شاشەکە دابگرە",
+  "start": "دەست پێبکە",
+  "limit": "سنوور",
+  "limitIs": "سنوور: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "وتەی ئەمڕۆ",
   "byTopic": "بەپێی بابەت",

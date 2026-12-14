@@ -3525,6 +3525,14 @@
   "later": "Mar dambe",
   "must": "Wuxuu wataa sixid muhiim ah, sidaas darteed cusboonaysiin ayaa loo baahan yahay si aad u sii isticmaasho barnaamijka."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Habka diiradda",
+  "endFocus": "Dhammee diiradda",
+  "focusHint": "Taabo meel kasta oo shaashadda ah",
+  "start": "Bilow",
+  "limit": "Xad",
+  "limitIs": "Xad: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Hadalka maanta",
   "byTopic": "Mawduuc ahaan",

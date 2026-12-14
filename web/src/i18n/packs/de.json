@@ -3604,6 +3604,14 @@
   "later": "Später",
   "must": "Sie enthält eine wichtige Korrektur, daher ist ein Update nötig, um die App weiter zu nutzen."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Fokusmodus",
+  "endFocus": "Fokus beenden",
+  "focusHint": "Tippen Sie irgendwo auf den Bildschirm",
+  "start": "Starten",
+  "limit": "Grenze",
+  "limitIs": "Grenze: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Der Ausspruch des Tages",
   "byTopic": "Nach Thema",

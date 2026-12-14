@@ -3560,6 +3560,14 @@
   "later": "Ní ẹ̀yìn náà",
   "must": "Ó ní àtúnṣe pàtàkì kan, nítorí náà ìmúdójúìwọ̀n pọndandan láti máa lo áàpù náà nìṣó."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Ipo ifọkansi",
+  "endFocus": "Pari ifọkansi",
+  "focusHint": "Fọwọ kan ibikibi lori iboju",
+  "start": "Bẹrẹ",
+  "limit": "Ààlà",
+  "limitIs": "Ààlà: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Ọ̀rọ̀ ti òní",
   "byTopic": "Gẹ́gẹ́ bí àkòrí",

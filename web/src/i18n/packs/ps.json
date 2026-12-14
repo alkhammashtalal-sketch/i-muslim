@@ -3479,6 +3479,14 @@
   "later": "وروسته",
   "must": "په دې کې یو مهم سمون دی، نو د اپ د کارولو د دوام لپاره تازه کول اړین دي."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "د تمرکز حالت",
+  "endFocus": "تمرکز پای ته ورسوئ",
+  "focusHint": "د سکرین هر ځای ټک کړئ",
+  "start": "پیل",
+  "limit": "حد",
+  "limitIs": "حد: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "د ورځې خبره",
   "byTopic": "د موضوع له مخې",

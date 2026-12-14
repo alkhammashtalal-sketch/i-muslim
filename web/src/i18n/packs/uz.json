@@ -3485,6 +3485,14 @@
   "later": "Кейинроқ",
   "must": "Унда муҳим тузатиш бор, шунинг учун иловадан фойдаланишни давом эттириш учун янгилаш керак."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Диққат режими",
+  "endFocus": "Диққатни якунлаш",
+  "focusHint": "Экраннинг исталган жойига босинг",
+  "start": "Бошлаш",
+  "limit": "Чегара",
+  "limitIs": "Чегара: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Кун сўзи",
   "byTopic": "Мавзу бўйича",

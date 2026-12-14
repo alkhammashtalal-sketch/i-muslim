@@ -3642,6 +3642,14 @@
   "later": "Più tardi",
   "must": "Contiene una correzione importante, quindi serve aggiornare per continuare a usare l’app."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Modalità concentrazione",
+  "endFocus": "Termina la concentrazione",
+  "focusHint": "Tocca un punto qualsiasi dello schermo",
+  "start": "Inizia",
+  "limit": "Limite",
+  "limitIs": "Limite: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Il detto del giorno",
   "byTopic": "Per tema",

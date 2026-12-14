@@ -3584,6 +3584,14 @@
   "later": "Để sau",
   "must": "Phiên bản này có một bản sửa quan trọng, nên cần cập nhật để tiếp tục dùng ứng dụng."
  },
+ "web/src/v2/polish/tasbih/strings-tasbih-premium.ts#TASBIH_PREMIUM_TEXT": {
+  "focus": "Chế độ tập trung",
+  "endFocus": "Kết thúc tập trung",
+  "focusHint": "Chạm vào bất kỳ đâu trên màn hình",
+  "start": "Bắt đầu",
+  "limit": "Giới hạn",
+  "limitIs": "Giới hạn: {n}"
+ },
  "web/src/v2/polish/empty/strings-empty.ts#EMPTY_TEXT": {
   "dayQuote": "Lời dạy hôm nay",
   "byTopic": "Theo chủ đề",
