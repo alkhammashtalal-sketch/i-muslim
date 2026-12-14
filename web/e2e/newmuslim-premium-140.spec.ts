@@ -40,23 +40,24 @@ test.afterAll(() => {
 })
 
 type Size = { w: number; h: number; safe: number }
-async function open(page: Page, d: Size, lang: string, at: keyof typeof TIMES, url: string) {
+async function open(page: Page, d: Size, lang: string, at: keyof typeof TIMES, url: string, o: { day?: number; noPlace?: boolean } = {}) {
   await page.setViewportSize({ width: d.w, height: d.h })
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: d.safe, bottom: d.safe > 20 ? 34 : 0, left: 0, right: 0 } } as never)
   await page.clock.setFixedTime(new Date(TIMES[at]))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await workerRoutes(page, ['passage', 'sura', 'hadith'], { samples: true })
-  await page.addInitScript((l) => {
+  await page.addInitScript(({ l, day, noPlace }) => {
     ;(globalThis as { __nmRemindersHere?: boolean }).__nmRemindersHere = true
     localStorage.setItem('muslim.welcome.v1', '1')
     localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: true }))
-    localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
+    if (noPlace) localStorage.removeItem('muslim.place.v1')
+    else localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
     // the plan on day 4, three days seen, the first two steps opened; the reminder on, after Asr
     if (!localStorage.getItem('imuslim.newmuslim.v1'))
-      localStorage.setItem('imuslim.newmuslim.v1', JSON.stringify({ steps: ['shahada', 'taharah'], plan: { on: true, paused: false, day: 4, seen: [1, 2, 3] }, q: {} }))
+      localStorage.setItem('imuslim.newmuslim.v1', JSON.stringify({ steps: ['shahada', 'taharah'], plan: { on: true, paused: false, day, seen: Array.from({ length: day - 1 }, (_, k) => k + 1) }, q: {} }))
     localStorage.setItem('imuslim.newmuslim.remind.v1', JSON.stringify({ on: true, mode: 'asr', clock: '17:00' }))
-  }, lang)
+  }, { l: lang, day: o.day ?? 4, noPlace: !!o.noPlace })
   await page.goto(url)
 }
 
@@ -223,3 +224,33 @@ for (const d of DEVICES)
         await inkAndShot(page, `step-${tag}`)
       })
     }
+
+// 3. «استمع»: shown online (the chosen reciter has the sura timed); offline with no sura kept on the phone, hidden
+for (const lang of ['ar', 'en'] as const)
+  test(`listen ${lang}: shown online, hidden offline with nothing on the phone, back when online again`, async ({ page, context }) => {
+    await open(page, { w: 390, h: 844, safe: 47 }, lang, 'day', '/today/newmuslim/wudu')
+    await checkStep(page)
+    const listen = page.getByTestId('nm-listen')
+    await expect(listen).toBeVisible()
+    await expect(page.getByTestId('nm-listen-stop')).toHaveCount(0)
+    // a fresh profile: no sura of the reciter kept on the phone
+    await context.setOffline(true)
+    await expect(listen).toHaveCount(0)
+    await expect(page.getByTestId('nm-open-ayah').first()).toBeVisible()
+    if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `listen-offline-${lang}-playwright.png`) })
+    await context.setOffline(false)
+    await expect(listen).toBeVisible()
+  })
+
+// 4. A day of one question of the starting path shows its question; no city saved with «بعد العصر»: its line
+test('day 2 (a question alone): its question under the day’s name; no city: the gentle line', async ({ page }) => {
+  await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', '/today/newmuslim', { day: 2, noPlace: true })
+  await expect(page.getByTestId('nm-premium')).toBeVisible({ timeout: 90_000 })
+  await expect(page.getByTestId('nm-today-q')).toBeVisible({ timeout: 60_000 })
+  expect((await page.getByTestId('nm-today-q').innerText()).trim().length).toBeGreaterThan(3)
+  await expect(page.getByTestId('nm-remind-place')).toBeVisible()
+  if (SHOTS) {
+    await page.getByTestId('nm-remind-place').scrollIntoViewIfNeeded()
+    await page.screenshot({ path: path.join(SHOTS, `day2-noplace-ar-playwright.png`) })
+  }
+})
