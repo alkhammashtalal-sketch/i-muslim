@@ -3,7 +3,7 @@
 // ends of ayat, with the approximate Hijri day of the end. Under the setting, once: «تعاهدوا هذا القرآن» as our data
 // has it (HadeethEnc 5907). Then: today's portion, «أوقف الخطة أيامًا» with no reason asked (A6), and the days ahead.
 // Pages memorised enter the review cards (FSRS, quran/mushaf/hifz-store.ts). No counter, no streak.
-import { useId, useMemo, useState } from 'react'
+import { lazy, Suspense, useId, useMemo, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { navigate, quranPath } from '../../quran/route'
@@ -24,10 +24,10 @@ import { WIRD } from './strings'
 import { WIRD_PLAN, type WirdPlanStrings } from './strings-plan'
 import './wird.css'
 
-const at = (day: string) => new Date(`${day}T12:00:00`)
-const linesLabel = (l: Lines, P: WirdPlanStrings) => (l === 3 ? P.lines3 : l === 5 ? P.lines5 : l === 7 ? P.lines7 : P.lines15)
+export const at = (day: string) => new Date(`${day}T12:00:00`)
+export const linesLabel = (l: Lines, P: WirdPlanStrings) => (l === 3 ? P.lines3 : l === 5 ? P.lines5 : l === 7 ? P.lines7 : P.lines15)
 
-function useNames() {
+export function useNames() {
   const { lang } = useI18n()
   const suras = useSuras()
   const n = (x: number) => num(x, lang)
@@ -36,7 +36,7 @@ function useNames() {
   return { suras, n, sura, range }
 }
 
-function Switch({ on, onChange, title, sub, testId }: { on: boolean; onChange: (v: boolean) => void; title: string; sub?: string; testId?: string }) {
+export function Switch({ on, onChange, title, sub, testId }: { on: boolean; onChange: (v: boolean) => void; title: string; sub?: string; testId?: string }) {
   const id = useId()
   return (
     <div className="wd-switch-row">
@@ -178,7 +178,7 @@ const PAUSE_LIST = (P: WirdPlanStrings): [PauseChoice, string][] => [
   ['resume', P.untilResume],
 ]
 
-function DaysList({ plan, today, limit }: { plan: Plan; today: string; limit: number }) {
+export function DaysList({ plan, today, limit }: { plan: Plan; today: string; limit: number }) {
   const { lang } = useI18n()
   const P = WIRD_PLAN[lang]
   const { range } = useNames()
@@ -203,7 +203,7 @@ function DaysList({ plan, today, limit }: { plan: Plan; today: string; limit: nu
   )
 }
 
-function PauseSheet({ open, onClose, plan }: { open: boolean; onClose: () => void; plan: Plan }) {
+export function PauseSheet({ open, onClose, plan }: { open: boolean; onClose: () => void; plan: Plan }) {
   const { lang } = useI18n()
   const P = WIRD_PLAN[lang]
   const [choice, setChoice] = useState<PauseChoice>(3)
@@ -353,7 +353,22 @@ function Current({ plan }: { plan: Plan }) {
   )
 }
 
+// «خطتي» in the premium design (relay/w1/topics/goals-premium.md B15), in a build with VITE_POLISH_GOALS=on only: the
+// preview of the plan, the pickers in sheets, the daily face (polish/goals/WirdPlanPremium.tsx). Off, the branch is dead
+// code and its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the plan, its storage and its words are the same.
+const Premium = import.meta.env.VITE_POLISH_GOALS === 'on' ? lazy(() => import('../polish/goals/WirdPlanPremium')) : null
+
 export function WirdPlan() {
+  if (import.meta.env.VITE_POLISH_GOALS === 'on' && Premium)
+    return (
+      <Suspense fallback={null}>
+        <Premium />
+      </Suspense>
+    )
+  return <WirdPlanBefore />
+}
+
+function WirdPlanBefore() {
   const { lang } = useI18n()
   const P = WIRD_PLAN[lang]
   const plan = planStore.use()
