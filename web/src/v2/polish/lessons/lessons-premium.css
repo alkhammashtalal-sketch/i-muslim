@@ -1,0 +1,848 @@
+/* The lessons in the premium design (relay/w1/topics/lessons-premium.md B14; the board
+ * relay/w1/0072-review-queue/design-audit/lessons/models_final.html, final-board.png). Read only with
+ * LessonsPremium's lazy chunk, in a build with VITE_POLISH_LESSONS=on; never in a build without it.
+ * Every rule sits under `.lp #main` (the premium page's main, an id), so it outweighs each lesson's own stylesheet
+ * (scoped to #lsn-<id>, an id and a class) and its reset, without !important. Nothing here hides or changes a text:
+ * the lesson's elements are drawn as they are, in the board's look:
+ *   1 the stage the screen's width (10 px from each edge), 318 high, a thin double gold frame with round corners; inside
+ *     the painted courtyard (art/wudu_bg.jpg, Gemini, no people) for the wudu lesson and the calibrated prayer court
+ *     (art/prayer_court_rug.jpg, Gemini) for the prayer lesson, placed by its lesson (prayer/court.js); the Hajj lesson
+ *     keeps its current sky until the coordinator's painting comes (no Kaaba or sacred site is painted by AI); one
+ *     light over the whole scene; the step's kind in lapis at the start, replay at the end, «بلا ملامح وجه» under;
+ *   3 «السابق» paper and «التالي» lapis, «الخطوة ١ من ١٤» between them over a row of dashes from the line's start;
+ *   4 the step's card on the framed paper (nine.png), the kind and number small, the title in Amiri, «ماذا تفعل» in
+ *     bold Amiri, «استمع» a gold button, each evidence a reference row with its lapis book circle (its full text opens
+ *     on a tap as today);
+ *   5 «علّمني الصلاة»: the title and its line, «أصلّي:» with the switch, the prayers in rows with the times' marks in
+ *     lapis circles, rakahs and recitation, and today's time;
+ *   6 the tajweed book's title page in the manuscript frame with the title plate and the gold dividers, the same lines
+ *     as today, «الكتاب في المكتبة الشاملة» a gold button, the chapters with numbered medallions;
+ *   7 by night the page's lapis sky (PremiumPage) with the paper of the cards lit, and the stage under a night glaze.
+ * Sizes in rem, so the phone's text size reaches every text; 13 px the smallest text, 44 px the smallest target. Day:
+ * the ink on the paper 15:1, lapis 10.6:1, muted 5.6:1, dark gold 5.3:1; the chips' cream on lapis 10:1 (AA). Motion: the
+ * card slides in with the figure's move (200 ms, the way the step went), with «تقليل الحركة» a fade. */
+
+.lp {
+  --lp-ink: #1d1914;
+  --lp-muted: #5f574b;
+  --lp-lapis: #1e3a6b;
+  --lp-gold: #c9a24a;
+  --lp-gold-d: #795d24;
+  --lp-cream: #fbf0d2;
+  --lp-paper-btn: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  --lp-paper-ring:
+    inset 0 0 0 1px #c9a24a, inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.35);
+  --lp-lapis-btn: linear-gradient(180deg, #27498a, #1b3463);
+  --lp-lapis-ring:
+    inset 0 0 0 1px #e2c27a, inset 0 0 0 2.5px #1e3a6b,
+    inset 0 0 0 3.2px rgba(226, 194, 122, 0.6);
+}
+
+/* ── the lesson's own frame: the premium page's gutters (20 px) taken back, its colours the board's ── */
+.lp #main .lsn-frame {
+  margin-inline: -20px;
+}
+.lp #main .lsn {
+  --bg: transparent;
+  --card: #fffaf0;
+  --text: var(--lp-ink);
+  --muted: var(--lp-muted);
+  --primary: var(--lp-lapis);
+  --azure: var(--lp-lapis);
+  --gold: var(--lp-gold);
+  --gold-dark: var(--lp-gold-d);
+  --border: rgba(201, 162, 74, 0.55);
+  --soft-box: rgba(255, 250, 238, 0.85);
+  --chip: #fffaf0;
+  background: transparent;
+  color: var(--lp-ink);
+}
+.lp #main .lsn .wrap {
+  max-width: 520px;
+}
+.lp #main .lsn .lesson {
+  padding-top: 2px;
+}
+.lp #main .lsn .content-note {
+  margin: 0 20px 12px;
+  font-size: 0.8125rem;
+  color: var(--lp-muted);
+  text-align: center;
+}
+
+/* ── 1 the stage ── */
+.lp #main .lsn .stage {
+  position: relative;
+  isolation: isolate;
+  margin: 0 10px;
+  height: 318px;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #e9dfca;
+  box-shadow:
+    0 0 0 1px #c9a24a,
+    0 6px 16px rgba(60, 40, 10, 0.22);
+}
+.lp-wudu #main .lsn .stage {
+  background: #e9dfca url("./art/wudu_bg.jpg") center 62% / cover no-repeat;
+}
+/* the Hajj lesson: its current sky and floor inside the new frame, until the coordinator's painting comes */
+.lp-hajj #main .lsn .stage {
+  background: var(--sky);
+}
+/* the prayer court: the painting at its own size, its window placed by prayer/court.js (background-size and -position) */
+.lp-prayer #main .lsn .stage {
+  background: #e9dfca url("./art/prayer_court_rug.jpg") 0 0 / cover no-repeat;
+}
+.lp #main .lsn .stage-canvas {
+  z-index: 1;
+}
+/* one light over the whole scene (add-on 23:55 §3): warm from above, a little shade at the foot */
+.lp #main .lsn .stage::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      ellipse at 50% 8%,
+      rgba(255, 236, 190, 0.22),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse at 50% 120%,
+      rgba(70, 45, 15, 0.22),
+      transparent 60%
+    );
+  mix-blend-mode: soft-light;
+}
+/* the frame's second, inner gold line */
+.lp #main .lsn .stage::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  z-index: 6;
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 0.8px rgba(233, 205, 140, 0.85);
+  pointer-events: none;
+}
+/* by night: the painting under a lapis glaze, its light kept on the figure (CLAUDE.md §8 «ضوء الوقت») */
+.lp[data-light="night"] #main .lsn .stage::after {
+  background:
+    radial-gradient(
+      ellipse at 50% 30%,
+      rgba(255, 228, 170, 0.18),
+      transparent 60%
+    ),
+    linear-gradient(180deg, rgba(14, 30, 72, 0.55), rgba(10, 22, 56, 0.42));
+  mix-blend-mode: multiply;
+}
+/* the glaze is on the painting only: the figure over it keeps its own night light */
+.lp[data-light="night"] #main .lsn .stage-canvas {
+  z-index: 5;
+}
+.lp[data-light="night"] #main .lsn .stage {
+  box-shadow:
+    0 0 0 1px #e2c27a,
+    0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+/* the step's kind: lapis, at the start */
+.lp #main .lsn .stage .cap {
+  z-index: 7;
+  top: 12px;
+  inset-inline-start: 12px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 28px;
+  padding: 0 12px;
+  border-radius: 14px;
+  background: var(--lp-lapis-btn);
+  color: var(--lp-cream);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  box-shadow: inset 0 0 0 1px #e2c27a;
+}
+/* replay: a paper circle with its gold ring, at the end; the button 44 px */
+.lp #main .lsn .stage .replay {
+  z-index: 7;
+  top: 8px;
+  inset-inline-end: 8px;
+}
+.lp #main .lsn .stage .replay button {
+  min-width: 44px;
+  min-height: 44px;
+}
+.lp #main .lsn .stage .replay span {
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 250, 240, 0.94);
+  color: var(--lp-lapis);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+/* «بلا ملامح وجه»: under, at the start */
+.lp #main .lsn .stage .noface {
+  z-index: 7;
+  bottom: 12px;
+  inset-inline-start: 12px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 13px;
+  background: rgba(255, 250, 240, 0.92);
+  color: #4e3d1f;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  box-shadow: inset 0 0 0 0.8px #c9a24a;
+}
+
+/* ── 3 the step bar ── */
+.lp #main .lsn .stepper {
+  margin: 10px 20px 0;
+  gap: 10px;
+}
+/* the middle gives way before the buttons do (a long lesson's dashes on a small phone) */
+.lp #main .lsn .stepper:not(.stack, .column) {
+  grid-template-columns: auto minmax(0, 1fr) auto;
+}
+.lp #main .lsn .progress {
+  min-width: 0;
+}
+.lp #main .lsn .btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--lp-paper-btn);
+  color: var(--lp-lapis);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  box-shadow: var(--lp-paper-ring);
+}
+.lp #main .lsn .btn.primary {
+  background: var(--lp-lapis-btn);
+  color: var(--lp-cream);
+  box-shadow:
+    var(--lp-lapis-ring),
+    0 3px 8px rgba(20, 35, 80, 0.25);
+}
+.lp #main .lsn .btn:disabled {
+  opacity: 0.55;
+}
+.lp #main .lsn .progress .count {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--lp-gold-d);
+}
+.lp #main .lsn .dots {
+  flex-wrap: nowrap;
+  gap: 2px;
+  max-width: 100%;
+}
+/* a long lesson (the Hajj's 26, a prayer's 29) keeps one row: the dashes give way down to 1.5 px */
+.lp #main .lsn .dots i {
+  flex: 0 1 7px;
+  min-width: 1.5px;
+  width: 7px;
+  height: 3px;
+  border-radius: 2px;
+  background: rgba(201, 162, 74, 0.45);
+}
+.lp #main .lsn .dots i.done {
+  background: rgba(201, 162, 74, 0.85);
+}
+.lp #main .lsn .dots i.on {
+  flex: 0 0 18px;
+  width: 18px;
+  background: var(--lp-lapis);
+}
+
+/* ── 4 the step's card: the framed paper (nine.png, the premium pages' frame) ── */
+.lp #main .lsn .card {
+  margin: 14px 14px 0;
+  border: 26px solid transparent;
+  border-image: url("../empty/art/nine.png") 87 fill round;
+  border-radius: 0;
+  padding: 4px 6px 8px;
+  background: none;
+  box-shadow: none;
+}
+.lp[data-light="night"] #main .lsn .card {
+  background: #f6eedb url("../empty/art/paper2.webp") 0 0 / 360px;
+  background-clip: padding-box;
+}
+.lp #main .lsn .card .kicker {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--lp-gold-d);
+}
+.lp #main .lsn .card h1 {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.625rem;
+  line-height: 1.45;
+  margin: 2px 0 8px;
+  color: var(--lp-lapis);
+}
+.lp #main .lsn .card h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 18px 0 8px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--lp-gold-d);
+}
+.lp #main .lsn .card h2::before {
+  content: "";
+  flex: none;
+  width: 15px;
+  height: 15px;
+  background: url("../empty/art/medal.png") center / contain no-repeat;
+}
+.lp #main .lsn .card .intro-text {
+  font-size: 0.90625rem;
+  line-height: 1.85;
+  color: var(--lp-ink);
+}
+.lp #main .lsn .card .do-text {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: #1a1610;
+}
+/* «استمع»: the gold paper button */
+.lp #main .lsn .hear-btn {
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--lp-paper-btn);
+  color: var(--lp-lapis);
+  font-weight: 600;
+  box-shadow: var(--lp-paper-ring);
+}
+/* each evidence: a reference row, the lapis book circle at its start, its text and source in it, its full text under
+   «النص كاملًا» as today */
+.lp #main .lsn .card .how-item {
+  position: relative;
+  margin: 8px 0 10px;
+  padding: 10px 12px 8px;
+  padding-inline-start: 54px;
+  border: 0;
+  border-radius: 12px;
+  background: rgba(255, 252, 243, 0.78);
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.6);
+}
+.lp #main .lsn .card .how-item::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  inset-inline-start: 11px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6c3-1.5 5.5-1.5 8 0 2.5-1.5 5-1.5 8 0v12c-3-1.5-5.5-1.5-8 0-2.5-1.5-5-1.5-8 0z'/%3E%3Cpath d='M12 6v12'/%3E%3C/svg%3E")
+      center / 17px no-repeat,
+    radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow: 0 0 0 1px #e2c27a;
+}
+.lp #main .lsn .card .how-item .topic {
+  font-weight: 600;
+}
+/* the boxes of a step (what to say, a disputed matter, a notice) on the same lit paper */
+.lp #main .lsn .card .say-box,
+.lp #main .lsn .card .khilaf,
+.lp #main .lsn .card .notice {
+  border-radius: 12px;
+  background: rgba(255, 252, 243, 0.7);
+}
+.lp #main .lsn .card .lsn-cards {
+  margin-top: 12px;
+}
+
+/* the card slides in with the figure's move (motion-premium.md: the screen's one moment), the way the step went */
+@keyframes lp-in-fwd {
+  from {
+    opacity: 0.4;
+    transform: translateX(var(--lp-in, -16px));
+  }
+}
+.lp #main .lsn .card.lp-in {
+  animation: lp-in-fwd 200ms cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.lp #main .lsn[dir="rtl"] .card.lp-in {
+  --lp-in: -16px;
+}
+.lp #main .lsn[dir="ltr"] .card.lp-in {
+  --lp-in: 16px;
+}
+.lp #main .lsn[dir="rtl"] .card.lp-in.lp-back {
+  --lp-in: 16px;
+}
+.lp #main .lsn[dir="ltr"] .card.lp-in.lp-back {
+  --lp-in: -16px;
+}
+@media (prefers-reduced-motion: reduce) {
+  @keyframes lp-fade {
+    from {
+      opacity: 0.4;
+    }
+  }
+  .lp #main .lsn .card.lp-in {
+    animation: lp-fade 120ms linear both;
+  }
+}
+
+/* ── the prayer's bar and map, on the paper ── */
+.lp #main .lsn .pm-bar {
+  margin: 0 20px 10px;
+}
+.lp #main .lsn .pm-practice-btn {
+  border: 0;
+}
+.lp #main .lsn .pm-pr-note {
+  font-size: 0.8125rem;
+}
+.lp #main .lsn .pm-map {
+  margin: 0 20px 10px;
+}
+.lp #main .lsn .pm-pos {
+  color: var(--lp-gold-d);
+}
+
+/* ── 5 «علّمني الصلاة»: the choice of a prayer ── */
+.lp #main .lsn .pm-choose .card {
+  margin: 0 20px;
+  border: 0;
+  border-image: none;
+  padding: 0;
+  background: none;
+}
+.lp[data-light="night"] #main .lsn .pm-choose .card {
+  background: none;
+}
+.lp #main .lsn .pm-choose .card h1 {
+  font-size: 1.5625rem;
+}
+.lp #main .lsn .pm-choose .intro-text {
+  font-size: 0.875rem;
+  color: var(--lp-muted);
+}
+/* «أصلّي:» and its two choices: the switch, the lapis pill on the chosen one */
+.lp #main .lsn .pm-mode {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 10px;
+}
+.lp #main .lsn .pm-mode-h {
+  flex: none;
+  font-weight: 600;
+  font-size: 0.90625rem;
+  color: var(--lp-ink);
+}
+.lp #main .lsn .pm-mode-btn {
+  flex: 1;
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: 22px;
+  justify-content: center;
+  font-size: 0.875rem;
+  transition:
+    background-color 200ms ease,
+    color 200ms ease;
+}
+.lp #main .lsn .pm-mode-btn.on {
+  background: var(--lp-lapis-btn);
+  color: var(--lp-cream);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 2px 6px rgba(20, 35, 80, 0.25);
+}
+/* the prayers: one table of rows */
+.lp #main .lsn .pm-cards {
+  gap: 0;
+  margin-top: 4px;
+  border-radius: 14px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 252, 243, 0.88),
+    rgba(250, 242, 224, 0.8)
+  );
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
+  overflow: hidden;
+}
+.lp #main .lsn .pm-cards > li + li .pm-card {
+  border-top: 1px solid rgba(201, 162, 74, 0.45);
+}
+.lp #main .lsn .pm-card {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: baseline;
+  gap: 0;
+  width: 100%;
+  min-height: 64px;
+  margin: 0;
+  padding: 10px 14px;
+  padding-inline-start: 66px;
+  padding-inline-end: 104px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--lp-ink);
+  text-align: start;
+  box-shadow: none;
+}
+.lp #main .lsn .pm-card:not(:has(.pm-time)) {
+  padding-inline-end: 36px;
+}
+.lp #main .lsn .pm-card::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 14px;
+  width: 40px;
+  height: 40px;
+  margin-top: -20px;
+  border-radius: 50%;
+  background:
+    var(--lp-icon, none) center / 21px no-repeat,
+    radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3px #fbf4e2,
+    0 0 0 3.6px rgba(201, 162, 74, 0.6);
+}
+/* the times' marks (the board's): dawn, noon, afternoon, sunset, night; a star for the other prayers */
+.lp #main .lsn .pm-card {
+  --lp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 9.3l5-.7z'/%3E%3C/svg%3E");
+}
+.lp #main .lsn .pm-card[data-prayer="fajr"] {
+  --lp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 17h14M8 17a4 4 0 0 1 8 0'/%3E%3Cpath d='M12 8v2.5M7.5 11l1.4 1.2M16.5 11l-1.4 1.2'/%3E%3Cpath d='M4 20h16'/%3E%3C/svg%3E");
+}
+.lp #main .lsn .pm-card[data-prayer="dhuhr"] {
+  --lp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='3.6'/%3E%3Cpath d='M12 4v2M12 18v2M4 12h2M18 12h2M6.3 6.3l1.4 1.4M16.3 16.3l1.4 1.4M6.3 17.7l1.4-1.4M16.3 7.7l1.4-1.4'/%3E%3C/svg%3E");
+}
+.lp #main .lsn .pm-card[data-prayer="asr"] {
+  --lp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 16a5 5 0 0 1 10 0'/%3E%3Cpath d='M12 6.5V9M5.8 9.8l1.6 1.2M18.2 9.8l-1.6 1.2M4 19h16'/%3E%3C/svg%3E");
+}
+.lp #main .lsn .pm-card[data-prayer="maghrib"] {
+  --lp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 17a5 5 0 0 1 10 0'/%3E%3Cpath d='M3.5 17h17M6 20h12M12 8.5V10.5'/%3E%3C/svg%3E");
+}
+.lp #main .lsn .pm-card[data-prayer="isha"] {
+  --lp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.5 15A6 6 0 0 1 10 6a6 6 0 1 0 5.5 9z'/%3E%3Cpath d='M17 5.5l.5 1 1 .5-1 .5-.5 1-.5-1-1-.5 1-.5z'/%3E%3C/svg%3E");
+}
+/* the chevron at the row's end, the reading way */
+.lp #main .lsn .pm-card::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 12px;
+  width: 13px;
+  height: 13px;
+  margin-top: -6.5px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e3a6b' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M15 5l-7 7 7 7'/%3E%3C/svg%3E")
+    center / contain no-repeat;
+}
+.lp #main .lsn[dir="ltr"] .pm-card::after {
+  transform: scaleX(-1);
+}
+.lp #main .lsn .pm-name {
+  flex: 0 0 100%;
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.lp #main .lsn .pm-meta {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--lp-muted);
+}
+.lp #main .lsn .pm-meta + .pm-meta::before {
+  content: " · ";
+  white-space: pre;
+}
+.lp #main .lsn .pm-time {
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 32px;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.lp #main .lsn .pm-today {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--lp-muted);
+}
+.lp #main .lsn .pm-other-h {
+  margin-top: 20px;
+}
+.lp[data-light="night"] #main .lsn .pm-choose .card h1,
+.lp[data-light="night"] #main .lsn .pm-choose .card h2 {
+  color: #f1d590;
+}
+.lp[data-light="night"] #main .lsn .pm-choose .intro-text,
+.lp[data-light="night"] #main .lsn .pm-mode-h,
+.lp[data-light="night"] #main .lsn .pm-note {
+  color: #f3ead6;
+}
+.lp[data-light="night"] #main .lsn .pm-note a {
+  color: #f1d590;
+}
+
+/* ── by night, outside the framed paper: the paper's colour on the lapis ── */
+.lp[data-light="night"] #main .lsn .progress .count,
+.lp[data-light="night"] #main .lsn .pm-pos {
+  color: #e2c27c;
+}
+.lp[data-light="night"] #main .lsn .content-note {
+  color: #c9cfe0;
+}
+.lp[data-light="night"] #main .lsn footer {
+  --text: #f3ead6;
+  --muted: #c9cfe0;
+  --azure: #c9d6f2;
+  color: #f3ead6;
+}
+.lp[data-light="night"] #main .lsn footer h2 {
+  color: #e2c27c;
+}
+.lp[data-light="night"] #main .lsn footer a {
+  color: #f1d590;
+}
+.lp[data-light="night"] #main .lsn .dots i.on {
+  background: #f1d590;
+}
+
+/* ── 6 the tajweed lessons: the book's title page ── */
+.lp #main .tj {
+  background: transparent;
+}
+.lp #main .tj .tj-card {
+  background: transparent;
+  box-shadow: none;
+}
+.lp #main .tj .tj-title {
+  margin: 4px 14px 0;
+  border: 26px solid transparent;
+  border-image: url("../empty/art/nine.png") 87 fill round;
+  border-radius: 0;
+  padding: 2px 6px 10px;
+  text-align: center;
+}
+.lp[data-light="night"] #main .tj .tj-title {
+  background: #f6eedb url("../empty/art/paper2.webp") 0 0 / 360px;
+  background-clip: padding-box;
+}
+/* the title in its plate (the premium pages' cartouche) */
+.lp #main .tj .tj-title .tj-title-1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 58px;
+  margin: 0 -14px 12px;
+  padding: 6px 22%;
+  background: url("../empty/art/cartouche.png") center / 100% 100% no-repeat;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.09375rem;
+  line-height: 1.5;
+  color: #1e3a6b;
+}
+.lp #main .tj .tj-title .tj-title-l {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+  color: var(--lp-lapis);
+}
+/* the board's sizes by the line's place on the printed page (the lines are the book's own, as today): the small words
+   in dark gold, the names in lapis, the descriptions muted */
+.lp
+  #main
+  .tj
+  .tj-title
+  .tj-title-l:is(:nth-child(2), :nth-child(4), :nth-child(7), :nth-child(8)) {
+  font-size: 0.9375rem;
+  color: var(--lp-gold-d);
+}
+.lp #main .tj .tj-title .tj-title-l:is(:nth-child(6), :nth-child(10)) {
+  font-family: var(--font-text);
+  font-weight: 400;
+  font-size: 0.90625rem;
+  color: var(--lp-muted);
+}
+.lp #main .tj .tj-title .tj-title-l:is(:nth-child(3), :nth-child(5)) {
+  font-size: 1.25rem;
+}
+/* the gold divider before «تأليف» and before «مذيلة» (the board's places), drawn between the lines, no text added */
+.lp #main .tj .tj-title .tj-title-l:is(:nth-child(4), :nth-child(7))::before {
+  content: "";
+  display: block;
+  width: 110px;
+  height: 32px;
+  margin: 4px auto;
+  background: url("../empty/art/divider.png") center / contain no-repeat;
+}
+.lp #main .tj .tj-title .tj-src {
+  margin-top: 10px;
+}
+.lp #main .tj .tj-title .tj-src a {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0;
+  padding: 0 16px;
+  border-radius: 22px;
+  background: var(--lp-paper-btn);
+  color: var(--lp-gold-d);
+  font-size: 0.84375rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+/* the chapters: one table of rows, each number in its medallion */
+.lp #main .tj .tj-h {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--lp-gold-d);
+  font-size: 0.9375rem;
+}
+.lp #main .tj .tj-h::before {
+  content: "";
+  flex: none;
+  width: 15px;
+  height: 15px;
+  background: url("../empty/art/medal.png") center / contain no-repeat;
+}
+.lp #main .tj .tj-map {
+  border-radius: 14px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 252, 243, 0.88),
+    rgba(250, 242, 224, 0.8)
+  );
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
+}
+.lp #main .tj .tj-map li + li {
+  border-top: 1px solid rgba(201, 162, 74, 0.4);
+}
+.lp #main .tj .tj-n {
+  display: inline-grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 0;
+  border-radius: 0;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cg transform='translate(20 20)'%3E%3Crect x='-12' y='-12' width='24' height='24' rx='2' fill='%23f7ecd0' stroke='%23c9a24a' stroke-width='1.3'/%3E%3Crect x='-12' y='-12' width='24' height='24' rx='2' fill='%23f7ecd0' stroke='%23c9a24a' stroke-width='1.3' transform='rotate(45)'/%3E%3Ccircle r='9.5' fill='%23fffaf0' stroke='%23c9a24a' stroke-width='.9'/%3E%3C/g%3E%3C/svg%3E")
+    center / contain no-repeat;
+  color: var(--lp-gold-d);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+.lp #main .tj .tj-map button {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--lp-ink);
+}
+.lp #main .tj .tj-btn {
+  border: 0;
+  background: var(--lp-paper-btn);
+  color: var(--lp-lapis);
+  box-shadow: var(--lp-paper-ring);
+}
+.lp #main .tj .tj-btn.tj-primary {
+  background: var(--lp-lapis-btn);
+  color: var(--lp-cream);
+  box-shadow: var(--lp-lapis-ring);
+}
+.lp #main .tj .tj-section {
+  border: 26px solid transparent;
+  border-image: url("../empty/art/nine.png") 87 fill round;
+  border-radius: 0;
+  padding: 4px 6px;
+}
+.lp[data-light="night"] #main .tj .tj-section {
+  background: #f6eedb url("../empty/art/paper2.webp") 0 0 / 360px;
+  background-clip: padding-box;
+}
+.lp[data-light="night"] #main .tj .tj-h,
+.lp[data-light="night"] #main .tj .tj-count,
+.lp[data-light="night"] #main .tj .tj-lead,
+.lp[data-light="night"] #main .tj .tj-mt {
+  color: #e2c27c;
+}
+.lp[data-light="night"] #main .tj footer {
+  color: #f3ead6;
+}
+.lp[data-light="night"] #main .tj footer a {
+  color: #f1d590;
+}
+
+/* by night the tables are lit paper, opaque, with the day's ink on them (the premium pages' rule for framed paper) */
+.lp[data-light="night"] #main .lsn .pm-cards,
+.lp[data-light="night"] #main .tj .tj-map,
+.lp[data-light="night"] #main .lsn .card .how-item {
+  background: #f6eedb;
+}
+
+/* no text under 13 px in the premium frame: the lesson map's numbers in a 28 px medallion, the licences' text */
+.lp #main .lsn .map .n {
+  width: 28px;
+  height: 28px;
+  font-size: 13px;
+  background: var(--lp-cream);
+  border-color: rgba(176, 138, 62, 0.55);
+  color: var(--lp-lapis);
+}
+.lp #main .lsn footer pre {
+  font-size: 13px;
+}
+/* the lesson map: each step's title a 44 px target, its number beside it */
+.lp #main .lsn .map li {
+  grid-template-columns: 30px 1fr;
+  align-items: center;
+}
+.lp #main .lsn .map button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--lp-lapis);
+}
+/* the lessons' small labels at 13 px in the premium frame */
+.lp #main .lsn :is(.ayah .tl-label, .part-label, .pm-pr-note, .num-tag) {
+  font-size: 13px;
+}
+.lp #main .lsn .num-tag {
+  height: 22px;
+  min-width: 22px;
+}
+/* «شارك العلم» under a lesson step: a 44 px target in the premium frame */
+.lp #main .cd-make {
+  min-height: 44px;
+}

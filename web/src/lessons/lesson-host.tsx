@@ -5,7 +5,7 @@
 // transliteration when our server sends it. In every other interface language the lesson's own words come translated
 // (tr.ts, add-on 0072-add157 §7): the lesson is drawn once they are loaded.
 // Imported by the lesson pages only: it is in their lazy chunks.
-import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useContext, useEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import type { Lang } from '../../../shared/api'
 import { api } from '../api/base'
@@ -29,6 +29,7 @@ import { lessonDeck, lessonStepDeck } from '../v2/cards/lesson-deck'
 import type { Deck } from '../v2/cards/model'
 import { cardsStrings } from '../v2/cards/strings'
 import { AnyRich } from '../anylang/AnyRich'
+import { LessonLookContext } from '../v2/polish/lessons/look'
 
 export type MountOptions = {
   data: unknown
@@ -68,6 +69,10 @@ export type MountOptions = {
   times?: Record<string, string> | null
   /** the lesson's last step reached (add-on 0072-add26 §5: a moment the app may ask for a rating) */
   onFinished?: () => void
+  /** The premium design (relay/w1/topics/lessons-premium.md B14), given only in a build with VITE_POLISH_LESSONS=on: by
+   *  night (the time's light, the widget's SkyLight state) the figure's night light (item 7); with it the lesson asks the
+   *  figure's quality and the stage's scene (items 1-3). Absent in a build without the flag: the lesson as it is. */
+  premium?: { night: boolean }
 }
 /** What a listen slot plays: an ayah by its id (the reciter's recording; outside Arabic its meaning beside it), or a
  *  text of the lesson in the device's voice by the rules of listen/guard.ts. */
@@ -259,6 +264,11 @@ export function LessonHost({
   }, [])
   const rich = isPaidWorldLang(world) ? richSlot : undefined
   const mounted = useRef<MountedLesson | null>(null)
+  // the premium frame's look (B14), read only in a build with VITE_POLISH_LESSONS=on (the flag written here, so off the
+  // branch is gone and the lesson is mounted as it is); by value, so the lesson is drawn again only when night comes or goes
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const look = import.meta.env.VITE_POLISH_LESSONS === 'on' ? useContext(LessonLookContext) : null
+  const night = look ? look.light === 'night' : null
   const [deck, setDeck] = useState<Deck | Promise<Deck | null> | null>(null)
   const title = LESSONS[id]?.title[lang] ?? ''
   const openStep = (el: HTMLElement) => {
@@ -320,6 +330,7 @@ export function LessonHost({
       cards,
       rich,
       ...more,
+      ...(import.meta.env.VITE_POLISH_LESSONS === 'on' && night !== null ? { premium: { night } } : {}),
     })
     mounted.current = lesson
     let alive = true
@@ -337,7 +348,7 @@ export function LessonHost({
       setMushafSlots([])
       setRichSlots([])
     }
-  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, mushaf, cards, rich, more, onMounted])
+  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, mushaf, cards, rich, more, onMounted, night])
   // the page's stylesheet is scoped to #lsn-<id> (scripts/lessons/build.mjs): an id, so the app's classes do not reach in
   return (
     <div className="lsn-frame">
