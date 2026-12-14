@@ -114,7 +114,7 @@ describe('every book on the shelves, once, as the file has it', () => {
       expect(html.indexOf('lbp-lgd')).toBeLessThan(html.indexOf('lbp-shelf'))
     })
   }
-  it('the ribbons: exactly the books with a reader (20 of 42 today)', () => {
+  it('the ribbons: exactly the books with a reader (15 of 42 today)', () => {
     const s = spines(render('ar', h(Shelves, {})))
     expect(s.filter((x) => x.ribbon).map((x) => x.id)).toEqual(ORDER.filter((id) => lib.books.find((b) => b.id === id)!.reader))
   })
