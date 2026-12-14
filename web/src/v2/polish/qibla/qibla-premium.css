@@ -1,458 +1,482 @@
-/* «القبلة» in the premium design (QiblaPremium.tsx; relay/w1/topics/qibla-premium.md B20 and its addendum 15 Dec 01:10,
- * the board qibla-board-v2.jpg and models_qb.py), read only in a build with VITE_POLISH_QIBLA=on. The page, the header,
- * the frame (nine.png), the buttons and the light of the time are the premium pages' own (premium-empty.css); these are
- * the screen's own parts, at the board's sizes. Every text 13 px or more, every target 44 px or more (CLAUDE.md §8); the
- * lapis on the paper 10.6:1, the muted 5.6:1, the dark gold 5.3:1. Motion: the gold glow on facing fades in 200 ms (the
- * compass's own, today.css), none with «تقليل الحركة». */
+/* «القبلة» in the premium design, its third look «البوصلة هي الشاشة» (QiblaPremium.tsx; relay/w1/topics/qibla-premium.md
+ * B20, addendum 15 Dec 01:55; the board qibla-board-v3.jpg and models_qb3.py), read only in a build with
+ * VITE_POLISH_QIBLA=on. The page's paper, its way in and its press are the premium pages' own (premium-empty.css); these
+ * are the screen's own parts at the board's sizes. Every text 13 px or more, every target 44 px or more (CLAUDE.md §8);
+ * on the lapis the cream 12:1, the light reading 8:1, the gold 9:1; on the paper the ink 15:1, the muted 5.6:1.
+ * Motion: the glow on facing fades in 200 ms (the compass's own), none with «تقليل الحركة». */
 
-.qp .pe-main {
-  gap: 0;
-}
-.qp-muted {
-  color: var(--pe-muted);
-  font-weight: 500;
-}
-
-/* ── the place row on the paper: «الرياض · تلقائي», the bearing, «غيّر المكان» ── */
-.qp-placerow {
+.qp {
+  --qp-cream: #fbf0d2;
+  --qp-gold: #f4d27e;
+  --qp-hair: rgba(201, 162, 74, 0.45);
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  column-gap: 10px;
-  margin: -6px 2px 8px;
-  font-size: 0.8125rem;
-  color: var(--pe-muted);
+  flex-direction: column;
 }
-.qp-place {
+
+/* ── the top: a whole sky behind the head, the place, the compass and its words, fading into the paper ── */
+.qp-top {
+  position: relative;
+  isolation: isolate;
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: 54px;
+}
+.qp-bg {
+  position: absolute;
+  inset: 0 0 -40px;
+  z-index: -1;
+  background: #13265a var(--qp-night) center top / cover no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, #000 88%, transparent);
+  mask-image: linear-gradient(180deg, #000 88%, transparent);
+}
+
+/* the head, clear over the sky: a glass back button, «القبلة» Amiri 28 gold, a spacer of the button's width */
+.qp-hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 14px 0;
+}
+.qp-back,
+.qp-hsp {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+.qp-back {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  background: rgba(255, 255, 255, 0.12);
+  box-shadow: inset 0 0 0 1px rgba(233, 200, 119, 0.45);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: var(--qp-cream);
+  cursor: pointer;
+}
+[dir='ltr'] .qp-back svg {
+  transform: scaleX(-1);
+}
+.qp-title {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.5;
+  color: var(--qp-gold);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* the place: a 34 px glass pill in a 44 px target, opening the place sheet */
+.qp-placebtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin: 2px auto 0;
+  padding: 0 8px;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.qp-pill {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  min-height: 44px;
-}
-.qp-place b {
-  color: var(--pe-ink);
+  min-height: 34px;
+  padding: 0 14px;
+  border-radius: 17px;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: inset 0 0 0 1px rgba(233, 200, 119, 0.4);
   font-size: 0.875rem;
+  color: #e9dfc6;
+}
+.qp-pill b {
+  color: var(--qp-cream);
   font-weight: 700;
 }
-.qp-north {
-  font-variant-numeric: tabular-nums;
-}
-.qp-change {
-  margin-inline-start: auto;
-  min-height: 44px;
-  min-width: 44px;
-  padding: 0 4px;
-  border: 0;
-  background: none;
-  color: var(--pe-lapis);
-  font: inherit;
-  font-size: 0.8125rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-/* ── the compass in its frame, over the sunset sky ── */
-.qp-card {
-  padding: 4px 2px 10px;
-  text-align: center;
-}
-.qp-sky {
-  padding: 10px 6px 6px;
-  border-radius: 14px;
-  background: #e9c48d var(--qp-sky) center 30% / cover no-repeat;
-  box-shadow:
-    inset 0 0 0 1px rgba(226, 194, 122, 0.9),
-    inset 0 0 0 3px rgba(20, 35, 80, 0.35);
-}
-.qp-sky .dt-compass {
-  margin: 0 auto;
-  transition: filter 200ms ease-out;
-}
-.qp-card.is-ok .dt-compass {
-  filter: drop-shadow(0 0 14px rgba(233, 200, 119, 0.85));
-}
-.qp-adv {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  margin: 12px 4px 0;
-  font-family: var(--font-text);
-  font-size: 1.4375rem;
-  font-weight: 700;
-  line-height: 1.5;
-  color: #1e3a6b;
-}
-.qp-adv.is-ok {
-  color: #7a5718;
-}
-.qp-okdot {
-  flex: none;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: #c9a24a;
-  box-shadow:
-    0 0 0 4px rgba(201, 162, 74, 0.25),
-    0 0 14px rgba(233, 200, 119, 0.9);
-}
-.qp-hnow {
-  margin: 2px 4px 0;
-  font-size: 0.84375rem;
-  line-height: 1.6;
-  color: #5f574b;
-  font-variant-numeric: tabular-nums;
-}
-.qp-hint {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  width: max-content;
-  max-width: 94%;
-  min-height: 32px;
-  margin: 10px auto 0;
-  padding: 4px 12px;
-  border-radius: 16px;
-  font-size: 0.8125rem;
-  line-height: 1.5;
-  color: #5b4a2a;
-  background: rgba(201, 162, 74, 0.12);
-  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.45);
-}
-.qp-hint svg {
-  flex: none;
-}
-.qp-hint.qp-cal {
-  color: #7a3b1e;
-  background: #fbeee2;
-  box-shadow: inset 0 0 0 1px rgba(160, 80, 40, 0.35);
-}
-.qp-start {
-  margin-top: 12px;
-}
-
-/* ── the two tiles ── */
-.qp-tiles {
-  display: flex;
-  gap: 8px;
-  margin-top: 12px;
-}
-.qp-tile {
-  flex: 1 1 0;
-  min-width: 0;
-  display: grid;
-  grid-template-columns: auto 1fr;
-  grid-template-rows: auto auto;
-  column-gap: 8px;
-  align-items: center;
-  padding: 10px 12px;
-  border-radius: 16px;
-  background: linear-gradient(180deg, #fffaf0, #f6ecd4);
-  box-shadow: inset 0 0 0 1px #c9a24a;
-}
-.qp-ti {
-  grid-row: 1 / 3;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  color: #f0d38c;
-  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
-  box-shadow: 0 0 0 1px #e2c27a;
-}
-.qp-tile b {
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: #1e3a6b;
-  line-height: 1.3;
-  font-variant-numeric: tabular-nums;
-}
-.qp-tile i {
+.qp-pill i {
   font-style: normal;
-  font-size: 0.8125rem;
-  line-height: 1.4;
-  color: #5f574b;
+  color: #d4c8a8;
+}
+.qp-pill svg {
+  flex: none;
+  color: #e9c877;
 }
 
-/* ── «بلا بوصلة: الشمس فوق الكعبة» ── */
-.qp-sun {
-  margin-top: 14px;
-  padding: 4px 2px 8px;
-}
-.qp-sunimg {
-  display: block;
-  width: 100%;
-  height: 140px;
-  object-fit: cover;
-  object-position: 40% 60%;
-  border-radius: 12px;
-  margin-bottom: 12px;
-  box-shadow: 0 0 0 1px rgba(201, 162, 74, 0.8);
-}
-.qp-kicker {
-  margin: 0;
-  font-size: 0.8125rem;
-  font-weight: 700;
-  color: #795d24;
-}
-.qp-sunt {
-  margin: 0;
-  font-family: var(--font-text);
-  font-size: 1.375rem;
-  font-weight: 700;
-  line-height: 1.45;
-  color: #1e3a6b;
-}
-.qp-sunb {
-  margin: 8px 2px 0;
-  font-size: 0.875rem;
-  line-height: 1.8;
-  color: #1d1914;
-}
-.qp-moments {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  margin: 10px 0 0;
-  padding: 0;
-  list-style: none;
-}
-.qp-mo {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
-  column-gap: 10px;
-  min-height: 44px;
-  padding: 6px 12px;
-  border-radius: 12px;
-  background: #fffaf0;
-  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.55);
-}
-.qp-mo-k {
-  min-width: 2.6em;
-  font-size: 0.8125rem;
-  font-weight: 700;
-  color: #795d24;
-}
-.qp-mo-d {
-  font-size: 0.875rem;
-  font-weight: 700;
-  color: #1d1914;
-}
-.qp-mo-t {
-  font-size: 0.84375rem;
-  font-weight: 700;
-  color: #1e3a6b;
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
-}
-.qp-mo-z {
-  font-weight: 500;
-}
-.qp-mo-u {
-  grid-column: 1 / -1;
-  margin-top: 2px;
-  font-size: 0.8125rem;
-  line-height: 1.5;
-  color: #5f574b;
-}
-.qp-mo.is-next {
-  background: linear-gradient(180deg, #27498a, #1b3463);
-  box-shadow: inset 0 0 0 1px #e2c27a;
-}
-.qp-mo.is-next .qp-mo-k {
-  color: #e9cf8a;
-}
-.qp-mo.is-next .qp-mo-d {
-  color: #fbf0d2;
-}
-.qp-mo.is-next .qp-mo-t {
-  color: #f4d27e;
-}
-.qp-mo.is-next .qp-mo-u {
-  color: #e3e8f4;
-}
-.qp-rem {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-top: 10px;
-  padding: 6px 8px 6px 12px;
-  border-radius: 14px;
-  background: linear-gradient(180deg, #fffaf0, #f6ecd4);
-  box-shadow: inset 0 0 0 1px #c9a24a;
-}
-.qp-bell {
-  flex: none;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  color: #f0d38c;
-  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
-  box-shadow: 0 0 0 1px #e2c27a;
-}
-.qp-rem-t {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-}
-.qp-rem-t b {
-  font-size: 0.90625rem;
-  color: #1d1914;
-}
-.qp-rem-t i {
-  font-style: normal;
-  font-size: 0.8125rem;
-  line-height: 1.5;
-  color: #5f574b;
-}
-.qp-sw {
-  flex: none;
+.qp-main {
   position: relative;
-  width: 56px;
-  height: 44px;
-  border: 0;
-  background: none;
-  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 16px;
 }
-.qp-sw::before {
+.pe-enter .qp-main {
+  animation: pe-in var(--motion-slow) var(--ease-enter) backwards;
+}
+
+/* the compass itself, 350 wide in the middle, no frame: a soft gold light behind it, stronger on facing */
+.qp-dial {
+  position: relative;
+  isolation: isolate;
+  width: min(350px, 100%);
+  margin: 10px auto 0;
+}
+.qp-dial::before {
   content: '';
   position: absolute;
-  inset: 7px 3px;
+  left: 50%;
+  top: 50%;
+  z-index: -1;
+  width: 120%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(233, 200, 119, 0.28), rgba(233, 200, 119, 0) 65%);
+  pointer-events: none;
+}
+.qp.is-ok .qp-dial::before {
+  background: radial-gradient(circle, rgba(233, 200, 119, 0.55), rgba(233, 200, 119, 0) 68%);
+}
+.qp-dial .dt-compass {
+  width: 100%;
+  margin: 0 auto;
+  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.35));
+  transition: filter 200ms ease-out;
+}
+.qp.is-ok .qp-dial .dt-compass {
+  filter: drop-shadow(0 0 22px rgba(240, 205, 120, 0.75)) drop-shadow(0 12px 28px rgba(0, 0, 0, 0.3));
+}
+
+/* under the disc: the advice Amiri 27 cream (gold and glowing on facing), the reading, one glass pill */
+.qp-adv {
+  margin: 6px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.6875rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--qp-cream);
+}
+.qp-adv.is-ok {
+  color: var(--qp-gold);
+  text-shadow: 0 0 16px rgba(240, 205, 120, 0.55);
+}
+.qp-hnow {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: center;
+  color: #d3cde0;
+  font-variant-numeric: tabular-nums;
+}
+.qp-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 32px;
+  margin: 12px 0 0;
+  padding: 0 13px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px rgba(233, 200, 119, 0.35);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #e9dfc6;
+  text-align: center;
+}
+.qp-chip svg {
+  flex: none;
+  color: #e9c877;
+}
+.qp-chip.qp-cal {
+  max-width: 100%;
+  padding: 5px 14px;
+  border-radius: 18px;
+}
+/* «شغّل البوصلة» while the compass is off, and the no-place card's two buttons */
+.qp-go,
+.qp-gbtn,
+.qp-ghb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 48px;
+  border: 0;
+  border-radius: 24px;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.qp-go,
+.qp-gbtn {
+  color: #1b3463;
+  background: linear-gradient(180deg, #f6dc95, #d9b45c);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+.qp-go {
+  margin-top: 14px;
+  padding: 0 28px;
+}
+.qp-ghb {
+  color: var(--qp-cream);
+  background: transparent;
+  box-shadow: inset 0 0 0 1px rgba(233, 200, 119, 0.6);
+}
+
+/* without a place: the dial faint under a glass card */
+.qp-ghost {
+  opacity: 0.28;
+  filter: saturate(0.6);
+}
+.qp-ghost .dt-compass {
+  filter: none;
+}
+.qp-cta {
+  position: absolute;
+  inset: 56px 4px auto;
+  padding: 18px 16px 16px;
+  border-radius: 22px;
+  background: rgba(16, 30, 66, 0.62);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: inset 0 0 0 1px rgba(233, 200, 119, 0.5);
+  text-align: center;
+}
+.qp-ctt {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: var(--qp-gold);
+}
+.qp-cts {
+  margin: 2px 0 12px;
+  font-size: 0.84375rem;
+  line-height: 1.6;
+  color: #ddd6e8;
+}
+.qp-gbtn,
+.qp-ghb {
+  width: 100%;
+  margin-top: 8px;
+}
+.qp-gbtn[disabled] {
+  opacity: 0.7;
+}
+.qp-npmsg {
+  margin: 10px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #ddd6e8;
+}
+
+/* ── one sheet of paper: top corners 28, a grip, gold hairlines between its rows, no cards ── */
+.qp-sheet {
+  position: relative;
+  isolation: isolate;
+  z-index: 1;
+  flex: 1;
+  margin-top: -28px;
+  padding: 10px 18px calc(28px + env(safe-area-inset-bottom));
+  border-radius: 28px 28px 0 0;
+  overflow: hidden;
+  background: #fbf5e6 url('../empty/art/paper2.webp') 0 0 / 360px;
+  box-shadow:
+    0 -10px 30px rgba(10, 20, 50, 0.28),
+    inset 0 1px 0 rgba(233, 200, 119, 0.9);
+  color: var(--pe-ink);
+}
+.has-v2-nav .qp-sheet {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));
+}
+.qp-grab {
+  display: block;
+  width: 44px;
+  height: 5px;
+  margin: 0 auto 14px;
+  border-radius: 3px;
+  background: rgba(122, 87, 24, 0.3);
+}
+.qp-facts {
+  display: flex;
+  align-items: stretch;
+  padding: 4px 0 14px;
+  border-bottom: 1px solid var(--qp-hair);
+}
+.qp-facts > div {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  padding: 0 6px;
+  text-align: center;
+}
+.qp-facts b {
+  font-size: 1.375rem;
+  line-height: 1.35;
+  color: var(--pe-lapis);
+  font-variant-numeric: tabular-nums;
+}
+.qp-facts i {
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--pe-muted);
+}
+.qp-vr {
+  flex: none;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, #c9a24a, transparent);
+}
+
+.qp-srow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+}
+.qp-med {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--qp-gold);
+  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow: 0 0 0 1px #e2c27a;
+}
+.qp-med.is-light {
+  color: #8a6420;
+  background: radial-gradient(circle at 50% 35%, #fffaf0, #f1e2bd);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+.qp-stx {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.qp-stx h2 {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.45;
+  color: var(--pe-ink);
+}
+.qp-stx p {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--pe-muted);
+}
+.qp-mo-k {
+  font-weight: 700;
+}
+/* «ذكّرني قبلها»: a 50 × 30 switch in a 56 × 44 target */
+.qp-sw {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.qp-sw-track {
+  position: relative;
+  width: 50px;
+  height: 30px;
   border-radius: 15px;
   background: rgba(201, 162, 74, 0.28);
   box-shadow: inset 0 0 0 1px #c9a24a;
-  transition: background-color var(--motion-base, 200ms) var(--ease-enter, ease-out);
-}
-.qp-sw[aria-checked='true']::before {
-  background: linear-gradient(180deg, #27498a, #1b3463);
-  box-shadow: inset 0 0 0 1px #e2c27a;
 }
 .qp-sw-knob {
   position: absolute;
-  top: 10px;
-  inset-inline-start: 6px;
+  top: 3px;
+  inset-inline-start: 3px;
   width: 24px;
   height: 24px;
   border-radius: 50%;
   background: #fffaf0;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
-  transition: inset-inline-start var(--motion-base, 200ms) var(--ease-enter, ease-out);
+  transition: inset-inline-start 200ms ease-out;
+}
+.qp-sw[aria-checked='true'] .qp-sw-track {
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow: inset 0 0 0 1px #e2c27a;
 }
 .qp-sw[aria-checked='true'] .qp-sw-knob {
-  inset-inline-start: 26px;
+  inset-inline-start: 23px;
 }
-.qp-note {
-  margin: 8px 4px 0;
-  font-size: 0.8125rem;
-  line-height: 1.6;
-  color: #5f574b;
-}
-
-/* ── without a place ── */
-.qp-noplace {
-  padding: 14px 8px 10px;
-  text-align: center;
-}
-.qp-npi {
-  width: 60px;
-  height: 60px;
-  margin: 0 auto;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  color: #f0d38c;
-  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
-  box-shadow:
-    0 0 0 1px #e2c27a,
-    0 0 0 5px rgba(201, 162, 74, 0.18);
-}
-.qp-npt {
-  margin: 12px 0 0;
-  font-family: var(--font-text);
-  font-size: 1.4375rem;
-  font-weight: 700;
-  line-height: 1.5;
-  color: #1e3a6b;
-}
-.qp-nps {
-  margin: 4px 0 6px;
+.qp-sunx {
+  margin: 8px 0 0;
+  padding-inline-start: 52px;
+  padding-bottom: 14px;
   font-size: 0.84375rem;
-  line-height: 1.6;
-  color: #5f574b;
+  line-height: 1.75;
+  color: var(--pe-ink);
+  border-bottom: 1px solid var(--qp-hair);
 }
-.qp-npb {
-  gap: 6px;
-}
-.qp-npb svg {
-  flex: none;
-}
-.qp-npmsg {
-  margin: 10px 4px 0;
+.qp-unseen,
+.qp-note {
+  display: block;
+  margin: 4px 0 0;
   font-size: 0.8125rem;
   line-height: 1.6;
-  color: #5f574b;
-}
-
-/* ── «لدقة أكثر» ── */
-.qp-acc {
-  margin: 14px 0 14px;
-  padding: 12px 14px;
-  border-radius: 16px;
-  background: linear-gradient(180deg, #fffaf0, #f6ecd4);
-  box-shadow:
-    inset 0 0 0 1px #c9a24a,
-    inset 0 0 0 2.5px #fffaf0,
-    inset 0 0 0 3.2px rgba(30, 58, 107, 0.25);
-}
-.qp-acc-t {
-  margin: 0 0 6px;
-  font-family: var(--font-text);
-  font-size: 1.1875rem;
+  color: var(--pe-gold-d);
   font-weight: 700;
-  line-height: 1.5;
-  color: #7a5718;
 }
-.qp-acc-r {
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
+.qp-sun > .qp-unseen,
+.qp-sun > .qp-note {
+  padding-inline-start: 52px;
+  padding-bottom: 12px;
 }
-.qp-acc-r p {
-  margin: 0;
-  font-size: 0.875rem;
-  line-height: 1.75;
-  color: #1d1914;
+.qp-sheet [data-testid='qp-accuracy'] {
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--qp-hair);
 }
-.qp-aci {
-  flex: none;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  color: #795d24;
-  background: radial-gradient(circle at 50% 35%, #fffaf0, #f1e2bd);
-  box-shadow: inset 0 0 0 1px #c9a24a;
+.qp-sheet .dt-privacy {
+  margin-top: 16px;
+  justify-content: center;
+  color: var(--pe-muted);
 }
 
-/* by night the paper pieces outside the frames keep the day's ink (a lit page on the lapis), as the frames do */
-.pe[data-light='night'] :is(.qp-tile, .qp-acc) {
-  --pe-ink: #1d1914;
-  --pe-muted: #5f574b;
-  --pe-lapis: #1e3a6b;
-  color: #1d1914;
+/* by night the sheet is the night's sky (PaperLight's night layers and the widget's stars) with the paper's ink */
+.qp[data-light='night'] .qp-sheet {
+  --pe-ink: #f3ead6;
+  --pe-muted: #c9cfe0;
+  --pe-gold-d: #e2c27c;
+  --pe-lapis: #c9d6f2;
+  background: #0f1f45;
+  box-shadow:
+    0 -10px 30px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(233, 200, 119, 0.9);
+}
+.qp[data-light='night'] .qp-grab {
+  background: rgba(233, 200, 119, 0.4);
+}
+.qp[data-light='night'] .qp-facts b {
+  color: var(--qp-gold);
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .qp-sky .dt-compass,
-  .qp-sw::before,
+  .qp-dial .dt-compass,
   .qp-sw-knob {
     transition: none;
+  }
+  .pe-enter .qp-main {
+    animation: pe-fade var(--motion-fast) linear backwards;
   }
 }

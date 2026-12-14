@@ -1,9 +1,12 @@
 // «القبلة» in the premium design (relay/w1/topics/qibla-premium.md B20 and its addendum 15 Dec 01:10;
 // web/src/v2/polish/qibla), on a build with VITE_POLISH_QIBLA=on, in Chrome at the iPhone 17 Pro Max's and the SE's
 // sizes (Playwright, not the simulator: so named in the shots, «ليس محاكي»), by day (14:00) and by night (22:00):
+// The third look (addendum 15 Dec 01:55 «البوصلة هي الشاشة»: the sky the whole top, the compass 350 wide, one sheet):
 //   1 the compass states in the browser: no sensor (no reading in 2 s), the compass refused, a weak calibration, facing
-//     the qibla (the gold glow and its dot), with the place row, the sky, the tiles, the Sun's card and its switch;
-//   2 no place: «حدّد مكانك لنحسب القبلة» with its two buttons, and the Sun's card in Makkah's time;
+//     the qibla (the gold glow and the gold advice), with the place pill, the sky, the two facts, the Sun's row and its
+//     switch, «لدقة أكثر» and the privacy line on the one sheet;
+//   2 no place: the dial faint under «حدّد مكانك لنحسب القبلة» with its two buttons, the sheet with the Sun's row in
+//     Makkah's time only;
 //   3 widths 320 and 390 in ar, en and ur: nothing wider than the screen, text ≥ 13 px, targets ≥ 44, ink centred;
 //   4 «تقليل الحركة»: no transition on the compass's glow, the page without its slide;
 //   nothing under the clock or the island (the title and the back button below the status area) in every test.
@@ -104,10 +107,12 @@ async function ink(page: Page, name: string, sel: string, axes: 'y' | 'both') {
 }
 async function inkAll(page: Page, tag: string) {
   return [
-    ...(await ink(page, tag, '.qp-change', 'both')),
-    ...(await ink(page, tag, '.qp-hint', 'both')),
-    ...(await ink(page, tag, '.pe-cta', 'both')),
-    ...(await ink(page, tag, '.pe-cta2', 'both')),
+    ...(await ink(page, tag, '.qp-pill', 'both')),
+    ...(await ink(page, tag, '.qp-chip', 'both')),
+    ...(await ink(page, tag, '.qp-go', 'both')),
+    ...(await ink(page, tag, '.qp-gbtn', 'both')),
+    ...(await ink(page, tag, '.qp-ghb', 'both')),
+    ...(await ink(page, tag, '.qp-med', 'both')),
   ]
 }
 async function shot(page: Page, name: string) {
@@ -121,17 +126,17 @@ const toView = (page: Page, testId: string) => page.getByTestId(testId).first().
 async function clearOfTop(page: Page, d: { safe: number }) {
   await page.evaluate(() => (document.querySelector('.dt-screen') as HTMLElement | null)?.scrollTo(0, 0))
   await page.waitForTimeout(120)
-  const title = await page.locator('[data-testid="painted-header"] h1').first().boundingBox()
+  const title = await page.locator('.qp-title').first().boundingBox()
   expect(title!.y, 'the title under the status bar').toBeGreaterThanOrEqual(d.safe)
-  const back = await page.locator('.ph-back').first().boundingBox()
+  const back = await page.locator('.qp-back').first().boundingBox()
   expect(back!.y, 'the back button under the status bar').toBeGreaterThanOrEqual(d.safe)
 }
 /** Every text at least 13 px; every target at least 44. */
 async function sizes(page: Page) {
-  const small = await page.locator('.pe-main').evaluate((main) => {
+  const small = await page.getByTestId('qp-page').evaluate((main) => {
     const out: string[] = []
     for (const el of main.querySelectorAll<HTMLElement>('*')) {
-      if (el.closest('svg') || !el.getClientRects().length || el.closest('.sr-only')) continue
+      if (el.closest('svg') || !el.getClientRects().length || el.closest('.sr-only') || el.closest('[role="dialog"]')) continue
       if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim())) continue
       const st = getComputedStyle(el)
       if (st.visibility === 'hidden') continue
@@ -141,7 +146,7 @@ async function sizes(page: Page) {
   })
   expect(small, 'text under 13 px').toEqual([])
   const tiny = await page
-    .locator('.pe-cta, .pe-cta2, .qp-change, .qp-sw, .ph-back')
+    .locator('.qp-go, .qp-gbtn, .qp-ghb, .qp-placebtn, .qp-sw, .qp-back')
     .evaluateAll((els) => els.filter((e) => e.getClientRects().length).map((e) => [e.className, e.getBoundingClientRect()]).filter(([, r]) => (r as DOMRect).height < 43.5 || (r as DOMRect).width < 43.5).map(([c, r]) => `${c} ${(r as DOMRect).width}×${(r as DOMRect).height}`))
   expect(tiny, 'targets under 44').toEqual([])
 }
@@ -150,8 +155,8 @@ async function fits(page: Page) {
   const r = await page.evaluate(() => {
     const vw = document.documentElement.clientWidth
     const wide: string[] = []
-    for (const el of document.querySelectorAll<HTMLElement>('.pe-main *')) {
-      if (el.closest('svg') || !el.getClientRects().length || el.closest('.sr-only')) continue
+    for (const el of document.querySelectorAll<HTMLElement>('[data-testid="qp-page"] *')) {
+      if (el.closest('svg') || !el.getClientRects().length || el.closest('.sr-only') || el.closest('[role="dialog"]')) continue
       const b = el.getBoundingClientRect()
       if (b.right > vw + 0.5 || b.left < -0.5) wide.push(`${el.className} ${b.left.toFixed(1)}–${b.right.toFixed(1)}`)
     }
@@ -159,16 +164,21 @@ async function fits(page: Page) {
   })
   expect(r, 'wider than the screen').toEqual([])
 }
-/** The approved compass is there, with its Kaaba drawn by the app. */
-async function compassThere(page: Page) {
-  const svg = page.locator('[data-testid="qp-sky"] svg.dt-compass')
+/** The approved compass is there, 350 wide at most and in the middle, with its Kaaba drawn by the app, on the sky. */
+async function compassThere(page: Page, lang: string) {
+  const svg = page.locator('.qp-dial svg.dt-compass')
   await expect(svg).toHaveCount(1)
   await expect(svg).toHaveAttribute('viewBox', '-14 0 348 356')
-  // the sky behind it: the delivered image, cover at centre 30%
-  const bg = await page.getByTestId('qp-sky').evaluate((x) => getComputedStyle(x))
-  expect(await page.getByTestId('qp-sky').evaluate((x) => getComputedStyle(x).backgroundImage)).toMatch(/qibla_sky.*\.jpg/)
-  expect(await page.getByTestId('qp-sky').evaluate((x) => getComputedStyle(x).backgroundPosition)).toBe('50% 30%')
-  void bg
+  await expect(svg).toHaveAttribute('aria-label', new RegExp(lang === 'ar' ? '٢٤٤° من الشمال' : '244° from north'))
+  const b = (await svg.boundingBox())!
+  const vw = await page.evaluate(() => document.documentElement.clientWidth)
+  expect(b.width).toBeLessThanOrEqual(350.5)
+  expect(Math.abs(b.x + b.width / 2 - vw / 2)).toBeLessThan(1)
+  // the sky behind the top: the delivered image, cover from the top, under the status bar too
+  const sky = page.getByTestId('qp-sky')
+  expect(await sky.evaluate((x) => getComputedStyle(x).backgroundImage)).toMatch(/qibla_night.*\.jpg/)
+  expect(await sky.evaluate((x) => getComputedStyle(x).backgroundPosition)).toBe('50% 0%')
+  expect((await sky.boundingBox())!.y).toBeLessThanOrEqual(0.5)
 }
 
 for (const d of DEVICES)
@@ -179,9 +189,9 @@ for (const d of DEVICES)
       test(`1 the screen ${tag}: the place row, the compass on the sky, the tiles, the Sun's card; no sensor in the browser`, async ({ page }) => {
         await open(page, d, lang, at, { sensor: 'none', remind: at === 'night' })
         await clearOfTop(page, d)
-        await compassThere(page)
-        await expect(page.getByTestId('qp-placerow')).toContainText(lang === 'ar' ? 'غيّر المكان' : 'Change place')
-        await expect(page.getByTestId('qp-north')).toContainText(lang === 'ar' ? '٢٤٤° من الشمال' : '244° from north')
+        await compassThere(page, lang)
+        await expect(page.getByTestId('qp-placerow')).toContainText('الرياض')
+        await expect(page.getByTestId('qp-change')).toHaveAttribute('aria-label', /الرياض/)
         await expect(page.getByTestId('qp-advice')).toContainText(lang === 'ar' ? 'اتجه ٢٤٤° من الشمال' : 'Face 244° from north')
         await expect(page.getByTestId('qp-start')).toBeVisible()
         await expect(page.getByTestId('qp-distance')).toContainText(lang === 'ar' ? '٧٩٠ كم' : '790 km')
@@ -190,11 +200,9 @@ for (const d of DEVICES)
         await sizes(page)
         await fits(page)
         expect(await inkAll(page, tag), `${tag}: centred by ink`).toEqual([])
-        // the Sun's card: the stick in the sand, the two moments in the phone's time, the switch
+        // the sheet: the Sun's row, the two moments in the phone's time, the switch
         await toView(page, 'qp-sun')
         await settle(page)
-        await expect(page.getByTestId('qp-sunimg')).toBeVisible()
-        expect(await page.getByTestId('qp-sunimg').evaluate((x) => (x as HTMLImageElement).naturalWidth)).toBe(1500)
         await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? '٢٨ مايو ٢٠٢٧' : 'May 28, 2027')
         await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? '١٢:١٨' : '12:18')
         await expect(page.getByTestId('qp-moment-1')).toContainText(lang === 'ar' ? '١٦ يوليو ٢٠٢٧' : 'July 16, 2027')
@@ -215,10 +223,10 @@ for (const d of DEVICES)
       test(`2 facing the qibla ${tag}: the gold advice and its dot, the glow, the reading`, async ({ page }) => {
         await open(page, d, lang, at, { sensor: 'facing' })
         await start(page)
-        await expect(page.getByTestId('qp-compass-card')).toHaveClass(/is-ok/)
+        await expect(page.getByTestId('qp-page')).toHaveClass(/is-ok/)
         await expect(page.getByTestId('qp-advice')).toContainText(lang === 'ar' ? 'أنت مستقبل القبلة' : 'You are facing the qibla')
-        await expect(page.locator('.qp-okdot')).toHaveCount(1)
-        expect(await page.locator('.qp-sky .dt-compass').evaluate((x) => getComputedStyle(x).filter)).toMatch(/drop-shadow/)
+        await expect(page.getByTestId('qp-advice')).toHaveClass(/is-ok/)
+        expect(await page.locator('.qp-dial .dt-compass').evaluate((x) => getComputedStyle(x).filter)).toMatch(/drop-shadow\(rgba\(240, 205, 120/)
         await expect(page.locator('svg.dt-compass-aligned')).toHaveCount(1)
         await expect(page.getByTestId('qp-flat')).toBeVisible()
         await shot(page, `facing-${tag}`)
@@ -235,7 +243,7 @@ test.describe('the compass states and the place', () => {
     test(`turning ${lang}: «أدِر جوالك قليلًا…» in lapis, the reading, «ضع الجوال مسطحًا»`, async ({ page }) => {
       await open(page, d, lang, 'day', { sensor: 'turning' })
       await start(page)
-      await expect(page.getByTestId('qp-compass-card')).not.toHaveClass(/is-ok/)
+      await expect(page.getByTestId('qp-page')).not.toHaveClass(/is-ok/)
       await expect(page.getByTestId('qp-advice')).not.toHaveClass(/is-ok/)
       await expect(page.locator('.qp-hnow')).toBeVisible()
       await expect(page.getByTestId('qp-calibrate')).toHaveCount(0)
@@ -252,21 +260,25 @@ test.describe('the compass states and the place', () => {
       await sizes(page)
       await fits(page)
     })
-    test(`weak calibration ${lang}: the calibration line in its own pill`, async ({ page }) => {
+    test(`weak calibration ${lang}: the calibration line in the glass pill`, async ({ page }) => {
       await open(page, d, lang, 'day', { sensor: 'weak' })
       await start(page)
       await expect(page.getByTestId('qp-calibrate')).toBeVisible()
+      await expect(page.getByTestId('qp-flat')).toHaveCount(0)
       await expect(page.getByTestId('qp-calibrate')).toHaveAttribute('role', 'status')
       await shot(page, `calibrate-${lang}`)
       await sizes(page)
       await fits(page)
-      expect(await ink(page, `calibrate-${lang}`, '.qp-hint', 'both')).toEqual([])
+      expect(await ink(page, `calibrate-${lang}`, '.qp-chip', 'both')).toEqual([])
     })
     for (const at of ['day', 'night'] as const)
       test(`no place ${lang} ${at}: the card with its two buttons, the Sun's card in Makkah time`, async ({ page }) => {
         await open(page, d, lang, at, { place: false })
         await expect(page.getByTestId('qp-noplace')).toBeVisible()
         await expect(page.getByTestId('qp-compass-card')).toHaveCount(0)
+        expect(await page.locator('.qp-ghost').evaluate((x) => getComputedStyle(x).opacity)).toBe('0.28')
+        await expect(page.getByTestId('qp-distance')).toHaveCount(0)
+        await expect(page.getByTestId('qp-accuracy')).toHaveCount(0)
         await expect(page.getByTestId('qp-use-location')).toBeVisible()
         await expect(page.getByTestId('qp-search-city')).toBeVisible()
         await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? 'بتوقيت مكة' : lang === 'en' ? 'Makkah time' : 'مکہ کے وقت سے')
@@ -318,12 +330,12 @@ test.describe('«تقليل الحركة»', () => {
   test('no transition on the glow or the switch; the page does not slide', async ({ page }) => {
     const d = DEVICES[1]
     await open(page, d, 'ar', 'day', { sensor: 'facing', reduced: true })
-    expect(await page.locator('.qp-sky .dt-compass').evaluate((x) => getComputedStyle(x).transitionDuration)).toMatch(/^0s/)
+    expect(await page.locator('.qp-dial .dt-compass').evaluate((x) => getComputedStyle(x).transitionDuration)).toMatch(/^0s/)
     expect(await page.locator('.qp-sw-knob').evaluate((x) => getComputedStyle(x).transitionDuration)).toMatch(/^0s/)
     const moving = await page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running' && /pe-in/.test((a as CSSAnimation).animationName ?? '')).length)
     expect(moving).toBe(0)
     await start(page)
-    await expect(page.getByTestId('qp-compass-card')).toHaveClass(/is-ok/)
+    await expect(page.getByTestId('qp-page')).toHaveClass(/is-ok/)
     await shot(page, 'reduced-motion-facing')
   })
 })

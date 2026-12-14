@@ -1,5 +1,5 @@
 // «القبلة» in the premium design (relay/w1/topics/qibla-premium.md B20 and its addendum 15 Dec 01:10), behind
-// VITE_POLISH_QIBLA: its new interface words, labels only. Arabic as the board writes them (models_qb.py), English
+// VITE_POLISH_QIBLA: its new interface words, labels only. Arabic as the boards write them (models_qb.py, models_qb3.py), English
 // written for them, short and calm (CLAUDE.md §11: no exclamation, no reproach); the other eight here and the later
 // languages in their packs (web/src/i18n/packs/<code>.json, their own block after «المساجد»'s), machine-translated like
 // the rest of the interface, in the same work (CLAUDE.md §4). No ayah or hadith is here. Every other word of the screen
@@ -47,12 +47,12 @@ const ar: QiblaPremiumStrings = {
   decEast: '{d}° شرقًا',
   decWest: '{d}° غربًا',
   decZero: 'أقل من درجة',
-  decSub: 'فرق البوصلة، نصحّحه تلقائيًا',
+  decSub: 'فرق البوصلة، مصحَّح تلقائيًا',
   sunKicker: 'بلا بوصلة',
   sunTitle: 'الشمس فوق الكعبة',
   sunBody: 'مرتين في السنة تمرّ الشمس فوق الكعبة تمامًا. في تلك اللحظة استقبل الشمس فأنت مستقبل القبلة، وظل أي عود قائم يشير إلى عكسها.',
   sunNext: 'القادم',
-  sunThen: 'ثم',
+  sunThen: 'وبعدها',
   sunUnseen: 'لا تُرى الشمس عندك في هذا الوقت',
   makkahTime: 'بتوقيت مكة',
   remind: 'ذكّرني قبلها',

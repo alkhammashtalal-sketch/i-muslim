@@ -145,16 +145,19 @@ describe('the compass is the approved one, its rules daily/qibla.ts\'s', () => {
     expect(src).toContain("import { Compass } from '../../daily/Qibla'")
     expect(src).toContain('<Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} />')
     for (const f of fs.readdirSync(path.join(ROOT, QDIR)).filter((x) => /\.tsx?$/.test(x))) expect(code(`${QDIR}/${f}`), f).not.toMatch(/KaabaArt|DialArt|<svg[^>]*viewBox="-14 0 348 356"/)
-    // the images are the sky and the stick only
-    expect(fs.readdirSync(path.join(ROOT, `${QDIR}/art`)).sort()).toEqual(['qibla_sky.jpg', 'qibla_sun.jpg'])
+    // the one image is the night sky behind it (the third look: qibla_sky.jpg and qibla_sun.jpg are not used)
+    expect(fs.readdirSync(path.join(ROOT, `${QDIR}/art`)).sort()).toEqual(['qibla_night.jpg'])
   })
   it('the glow on facing and the one light tap, armed again past 8°, as the screen\'s', () => {
     const src = code(`${QDIR}/QiblaPremium.tsx`)
     expect(src).toContain("const aligned = sensor === 'on' && turn != null && Math.abs(turn) < 5")
     expect(src).toContain('} else if (Math.abs(turn) > 8) armed.current = true')
     expect(src).toContain('tapLight()')
-    expect(read(`${QDIR}/qibla-premium.css`)).toMatch(/\.qp-card\.is-ok \.dt-compass \{\s*filter: drop-shadow\(0 0 14px rgba\(233, 200, 119, 0\.85\)\);/)
-    expect(read(`${QDIR}/qibla-premium.css`)).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.qp-sky \.dt-compass,/)
+    const css = read(`${QDIR}/qibla-premium.css`)
+    expect(css).toMatch(/\.qp\.is-ok \.qp-dial \.dt-compass \{\s*filter: drop-shadow\(0 0 22px rgba\(240, 205, 120, 0\.75\)\)/)
+    expect(css).toMatch(/\.qp-dial \.dt-compass \{[^}]*transition: filter 200ms ease-out;/)
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.qp-dial \.dt-compass,/)
+    expect(src).toContain("className={`dt-screen pe pe-enter qp${aligned ? ' is-ok' : ''}")
   })
   it('the sensor: the screen\'s own start (native heading in the iOS app, the permission, the two events, 2 s, the accuracy)', () => {
     const hook = code(`${QDIR}/use-qibla-sensor.ts`)
@@ -165,9 +168,11 @@ describe('the compass is the approved one, its rules daily/qibla.ts\'s', () => {
   })
   it('every existing text of the screen is on the premium one', () => {
     const src = code(`${QDIR}/QiblaPremium.tsx`)
-    for (const k of ['qiblaTitle', 'fromNorth', 'turnRight', 'turnLeft', 'facing', 'headingNow', 'holdFlat', 'calibrate', 'noSensor', 'startCompass', 'compassDenied', 'accuracyTitle', 'accuracy', 'privacyQibla', 'auto', 'changePlace', 'placeTitle', 'useMyLocation', 'searchCity'])
+    for (const k of ['qiblaTitle', 'turnRight', 'turnLeft', 'facing', 'headingNow', 'holdFlat', 'calibrate', 'noSensor', 'startCompass', 'compassDenied', 'accuracyTitle', 'accuracy', 'privacyQibla', 'auto', 'changePlace', 'placeTitle', 'useMyLocation', 'searchCity'])
       expect(src, k).toMatch(new RegExp(`\\bs\\.${k}\\b`))
     expect(src).toContain('<PlaceSheet')
+    // «٢٤٤° من الشمال» is the compass's own, in its middle and its label (Qibla.tsx fromNorth, fromNorthShort)
+    expect(read('web/src/v2/daily/Qibla.tsx')).toContain('aria-label={`${s.compassLabel}: ${fill(s.fromNorth, { d: deg })}`}')
   })
 })
 
@@ -202,11 +207,11 @@ describe('the tiles: the distance and the declination', () => {
     expect(S.declinationTile(-0.4)).toEqual({ d: 0, side: null })
     console.log(`declination 15 Dec 2026: Riyadh ${got[0].toFixed(2)}, Jakarta ${got[1].toFixed(2)}, London ${got[2].toFixed(2)}; distance Riyadh ${S.distanceKm(RIYADH).toFixed(1)}, Jakarta ${S.distanceKm(JAKARTA).toFixed(1)}, London ${S.distanceKm(LONDON).toFixed(1)} km`)
   })
-  it('the screen: «٧٩٠ كم · بينك وبين مكة» and «٣° شرقًا · فرق البوصلة، نصحّحه تلقائيًا» for Riyadh', () => {
+  it('the screen: «٧٩٠ كم · بينك وبين مكة» and «٣° شرقًا · فرق البوصلة، مصحَّح تلقائيًا» for Riyadh', () => {
     savePlace({ ...RIYADH, source: 'city', name: 'الرياض' })
     const out = decode(render('ar', h(QiblaPremium)))
     expect(out).toMatch(/data-testid="qp-distance"[^]*?<b>٧٩٠ كم<\/b><i>بينك وبين مكة<\/i>/)
-    expect(out).toMatch(/data-testid="qp-declination"[^]*?<b>٣° شرقًا<\/b><i>فرق البوصلة، نصحّحه تلقائيًا<\/i>/)
+    expect(out).toMatch(/data-testid="qp-declination"[^]*?<b>٣° شرقًا<\/b><i>فرق البوصلة، مصحَّح تلقائيًا<\/i>/)
     const en = decode(render('en', h(QiblaPremium)))
     expect(en).toContain('<b>790 km</b><i>Between you and Makkah</i>')
     // at the Haram: no distance tile
@@ -267,8 +272,8 @@ describe('«بلا بوصلة: الشمس فوق الكعبة»', () => {
     const tz = Intl.DateTimeFormat().resolvedOptions().timeZone
     const t = (ms: number) => new Intl.DateTimeFormat('ar-u-nu-arab', { timeZone: tz, hour: 'numeric', minute: '2-digit' }).format(new Date(S.toMinute(ms)))
     expect(out).toContain('data-testid="qp-moment-0"')
-    expect(out).toContain('<span class="qp-mo-k">القادم</span>')
-    expect(out).toContain('<span class="qp-mo-k">ثم</span>')
+    expect(out).toContain('<span class="qp-mo-k">القادم:</span>')
+    expect(out).toContain('<span class="qp-mo-k">وبعدها:</span>')
     expect(out).toContain(t(S.sunOverKaaba(Date.now(), 1)[0].at).replace(/\s/g, ' ').slice(0, 4))
     expect(out).not.toContain('بتوقيت مكة')
   })
@@ -301,8 +306,9 @@ describe('«بلا بوصلة: الشمس فوق الكعبة»', () => {
     const t = new Intl.DateTimeFormat('ar-u-nu-arab', { timeZone: 'Asia/Riyadh', hour: 'numeric', minute: '2-digit' }).format(new Date(S.toMinute(S.sunOverKaaba(Date.now(), 1)[0].at)))
     expect(out).toContain(t.split(' ')[0])
     expect(out).not.toContain('qp-compass-card')
-    // the accuracy and the privacy lines stay
-    expect(out).toContain('لدقة أكثر')
+    // the sheet: the Sun's row only (addendum 15 Dec 01:55 §5), and the privacy line
+    expect(out).not.toContain('qp-distance')
+    expect(out).not.toContain('لدقة أكثر')
     expect(out).toContain('اتجاه القبلة يُحسب على جوالك من موقعك، ولا يصلنا.')
   })
 })
@@ -515,16 +521,18 @@ describe('the new words in every language (CLAUDE.md §4), the images, the stora
     expect(QIBLA_PREMIUM_TEXT.ar.remindSub).toBe('قبلها بيوم، وقبلها بعشر دقائق')
     expect(QIBLA_PREMIUM_TEXT.ar.sunUnseen).toBe('لا تُرى الشمس عندك في هذا الوقت')
   })
-  it('the two Gemini images byte for byte as delivered, and registered in COMPONENTS', () => {
-    expect(sha(fs.readFileSync(path.join(ROOT, `${QDIR}/art/qibla_sky.jpg`)))).toBe('9c8d1840cd1044a2e4fbd62d8873b2ff91f70c17c963bca59ef63d302a38a884')
-    expect(sha(fs.readFileSync(path.join(ROOT, `${QDIR}/art/qibla_sun.jpg`)))).toBe('e20f16977b4be1e35f03812a3cb549b861c2a96a9fae5e61ac80c5c39875784e')
+  it('the Gemini night sky byte for byte as delivered, registered in COMPONENTS; the first two looks\' images gone', () => {
+    expect(sha(fs.readFileSync(path.join(ROOT, `${QDIR}/art/qibla_night.jpg`)))).toBe('888512eb85ac71cc844319358ba2ab1aac124c79dc85620397a3ec1ce51a47ce')
     const csv = read('docs/COMPONENTS.csv')
-    expect(csv).toContain('asset,Qibla premium sky painting (qibla_sky.jpg)')
-    expect(csv).toContain('asset,Qibla premium sun painting (qibla_sun.jpg)')
+    expect(csv).toContain('asset,Qibla premium night sky painting (qibla_night.jpg)')
+    expect(csv).not.toMatch(/qibla_sky\.jpg|qibla_sun\.jpg/)
     const css = read(`${QDIR}/qibla-premium.css`)
-    expect(css).toContain('center 30% / cover no-repeat')
-    expect(css).toMatch(/\.qp-sky \{[^}]*border-radius: 14px;/)
-    expect(css).toMatch(/\.qp-sunimg \{[^}]*height: 140px;/)
+    expect(css).toContain('var(--qp-night) center top / cover no-repeat')
+    expect(css).toMatch(/\.qp-sheet \{[^}]*border-radius: 28px 28px 0 0;/)
+    expect(css).toMatch(/\.qp-dial \{[^}]*width: min\(350px, 100%\);/)
+    expect(css).toMatch(/\.qp-ghost \{[^}]*opacity: 0\.28;/)
+    expect(css).toMatch(/\.qp-adv \{[^}]*font-size: 1\.6875rem;/)
+    expect(css).toMatch(/\.qp-title \{[^}]*font-size: 1\.75rem;/)
   })
   it('the switch\'s key in the inventory of alert choices (erased by «احذف نشاطي» with the others)', () => {
     expect(Prefs.QIBLA_REMIND_KEY).toBe('imuslim.qibla.remind.v1')
