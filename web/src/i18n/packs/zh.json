@@ -3615,5 +3615,29 @@
   "allTimes": "全部时间",
   "monthCard": "{m}礼拜时间",
   "wholeMonth": "整月"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "你最近的问题",
+  "clearRecent": "全部清除",
+  "clearedRecent": "已清除你最近的问题。",
+  "recentNote": "你的问题及其回答只保存在你的设备上，无网络也能打开。",
+  "answerKept": "回答已保存在你的设备上",
+  "askAgain": "点按可再问一次",
+  "today": "今天",
+  "yesterday": "昨天",
+  "save": "保存",
+  "saved": "已保存",
+  "saveAria": "将回答保存在你的设备上",
+  "unsaveAria": "从已保存的回答中移除",
+  "autoRetry": "自动重新提问",
+  "autoRetryNote": "网络恢复后，回答会出现在这里",
+  "savedLink": "你保存的回答",
+  "savedCount": "现在无网络即可打开：{n}",
+  "tabAnswers": "回答（{n}）",
+  "emptyAnswers": "还没有保存的回答。点按任一回答下方的“保存”。",
+  "removeAnswer": "从已保存中移除",
+  "answersNote": "你保存的回答只在你的设备上，不会传给我们。",
+  "setKeep": "在我的设备上保留最近的问题",
+  "setKeepHint": "关闭后会清除你最近的问题。"
  }
 }

@@ -3816,5 +3816,29 @@
   "allTimes": "Tutti gli orari",
   "monthCard": "Orari della preghiera — {m}",
   "wholeMonth": "L'intero mese"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Le tue domande recenti",
+  "clearRecent": "Cancellale",
+  "clearedRecent": "Le tue domande recenti sono state cancellate.",
+  "recentNote": "Le tue domande e le loro risposte restano solo sul tuo dispositivo e si aprono senza connessione.",
+  "answerKept": "Risposta conservata sul tuo dispositivo",
+  "askAgain": "Tocca per chiederla di nuovo",
+  "today": "Oggi",
+  "yesterday": "Ieri",
+  "save": "Salva",
+  "saved": "Salvata",
+  "saveAria": "Salva la risposta sul tuo dispositivo",
+  "unsaveAria": "Togli la risposta dalle risposte salvate",
+  "autoRetry": "Richiedi automaticamente",
+  "autoRetryNote": "Quando torna la connessione, la risposta arriva qui",
+  "savedLink": "Le tue risposte salvate",
+  "savedCount": "Da aprire ora senza connessione: {n}",
+  "tabAnswers": "Risposte ({n})",
+  "emptyAnswers": "Nessuna risposta salvata per ora. Tocca «Salva» sotto una risposta.",
+  "removeAnswer": "Togli dalle risposte salvate",
+  "answersNote": "Le tue risposte salvate restano sul tuo dispositivo e non ci raggiungono.",
+  "setKeep": "Conserva le mie domande recenti sul mio dispositivo",
+  "setKeepHint": "Disattivarlo cancella le tue domande recenti."
  }
 }

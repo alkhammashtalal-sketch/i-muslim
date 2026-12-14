@@ -3702,5 +3702,29 @@
   "allTimes": "Nyakati zote",
   "monthCard": "Nyakati za swala — {m}",
   "wholeMonth": "Mwezi mzima"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Maswali yako ya karibuni",
+  "clearRecent": "Yafute",
+  "clearedRecent": "Maswali yako ya karibuni yamefutwa.",
+  "recentNote": "Maswali yako na majibu yake yanahifadhiwa kwenye kifaa chako tu, na yanafunguka bila mtandao.",
+  "answerKept": "Jibu limehifadhiwa kwenye kifaa chako",
+  "askAgain": "Gusa ili kuuliza tena",
+  "today": "Leo",
+  "yesterday": "Jana",
+  "save": "Hifadhi",
+  "saved": "Limehifadhiwa",
+  "saveAria": "Hifadhi jibu kwenye kifaa chako",
+  "unsaveAria": "Ondoa jibu kwenye majibu yaliyohifadhiwa",
+  "autoRetry": "Uliza tena kiotomatiki",
+  "autoRetryNote": "Mtandao ukirudi, jibu litakuja hapa",
+  "savedLink": "Majibu yako yaliyohifadhiwa",
+  "savedCount": "Yanafunguka sasa bila mtandao: {n}",
+  "tabAnswers": "Majibu ({n})",
+  "emptyAnswers": "Bado hakuna majibu yaliyohifadhiwa. Gusa «Hifadhi» chini ya jibu lolote.",
+  "removeAnswer": "Ondoa kwenye majibu yaliyohifadhiwa",
+  "answersNote": "Majibu yako yaliyohifadhiwa yanabaki kwenye kifaa chako na hayatufikii.",
+  "setKeep": "Hifadhi maswali yangu ya karibuni kwenye kifaa changu",
+  "setKeepHint": "Kuizima kunafuta maswali yako ya karibuni."
  }
 }

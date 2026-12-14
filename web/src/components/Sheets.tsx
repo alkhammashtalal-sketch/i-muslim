@@ -1,4 +1,4 @@
-import { useEffect, useId, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useId, useState, type ReactNode } from 'react'
 import { WorldSettings } from '../anylang/WorldSettings'
 import { worldLang } from '../../../shared/world-langs'
 import type { PassageResponse, Quote, ReportReason } from '../../../shared/api'
@@ -94,6 +94,10 @@ type SettingsProps = Base & {
   onDownloads: () => void // «التنزيلات» (reply 0056 أ)
   onDemo?: (kind: DemoKind) => void // demo buttons, local development only
 }
+
+// «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19 «اسأل», relay/w1/topics/ask-premium.md), in a build with
+// VITE_POLISH_ASK=on only: off, the row below is dead code and its chunk is not in the build.
+const AskSettings = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../v2/polish/ask/AskSettings')) : null
 
 export function SettingsSheet({ open, onClose, settings, update, onClear, onSources, onAbout, onInstall, onLanguage, onReciters, onDownloads, onDemo, onBuild, thumbPage }: SettingsProps) {
   const { t, lang } = useI18n()
@@ -204,7 +208,16 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
       </section>
 
       {/* «الاهتزاز» of the adhkar (relay/w1/topics/adhkar-focus.md G4.4): nothing unless VITE_ADHKAR_FOCUS=1. */}
-      <AdhkarHapticsRow lang={lang} />
+      {import.meta.env.VITE_POLISH_ASK === 'on' && AskSettings ? (
+        <>
+          <AdhkarHapticsRow lang={lang} />
+          <Suspense fallback={null}>
+            <AskSettings />
+          </Suspense>
+        </>
+      ) : (
+        <AdhkarHapticsRow lang={lang} />
+      )}
 
       <div className="section">
         <div className="row">

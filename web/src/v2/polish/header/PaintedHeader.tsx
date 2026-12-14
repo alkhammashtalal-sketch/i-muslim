@@ -28,13 +28,15 @@ type Props = {
   pill?: ReactNode
   /** Above the title, in the title's row (a situation's medallion, B10): drawn big and shrinking with the header. */
   icon?: ReactNode
-  onBack: () => void
-  backLabel: string
+  /** In place of the back button, at the bar's start (B19 «اسأل»: the language's pill, no back). */
+  lead?: ReactNode
+  onBack?: () => void
+  backLabel?: string
   light: Light
   rtl: boolean
 }
 
-export function PaintedHeader({ title, titleLang, pill, icon, onBack, backLabel, light, rtl }: Props) {
+export function PaintedHeader({ title, titleLang, pill, icon, lead, onBack, backLabel, light, rtl }: Props) {
   const ref = useRef<HTMLElement>(null)
   useLayoutEffect(() => {
     const el = ref.current
@@ -84,9 +86,11 @@ export function PaintedHeader({ title, titleLang, pill, icon, onBack, backLabel,
       <div className="ph-sky" aria-hidden="true" data-testid="ph-sky" />
       <TimeLayer part="head" light={light} rtl={rtl} />
       <div className="ph-bar">
-        <button type="button" className="ph-back" onClick={onBack} aria-label={backLabel} data-testid="ph-back">
-          <IconChevronBack />
-        </button>
+        {lead ?? (
+          <button type="button" className="ph-back" onClick={onBack} aria-label={backLabel} data-testid="ph-back">
+            <IconChevronBack />
+          </button>
+        )}
         {pill}
       </div>
       <div className={icon ? 'ph-row has-icon' : 'ph-row'}>
