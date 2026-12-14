@@ -53,6 +53,11 @@ export const minKey = (k: ReminderKind) => `${k}Min` as const
 
 export const anyExtraOn = (r: ExtraReminders | undefined) => !!r && (REMINDER_KINDS.some((k) => r[k]) || SEASON_IDS.some((k) => r[k]))
 
+/** The choice with the seasons' five switches off: what bells.ts planAlerts plans (the seasons are calendar-plan.ts's). */
+export const withoutSeasons = (r: ExtraReminders): ExtraReminders => (SEASON_IDS.some((k) => r[k]) ? { ...r, fastArafah: false, fastAshura: false, fastShawwal: false, fastDhulHijjah: false } : r)
+/** The seasons' switches alone, every other reminder off (calendar-plan.ts: remindersOfDay then says the season's only). */
+export const seasonsOnly = (r: ExtraReminders): ExtraReminders => ({ ...EXTRA_DEFAULTS, fastArafah: r.fastArafah, fastAshura: r.fastAshura, fastShawwal: r.fastShawwal, fastDhulHijjah: r.fastDhulHijjah, fastSeasonMin: r.fastSeasonMin })
+
 export function readExtra(v: Partial<ExtraReminders> | null | undefined): ExtraReminders {
   const o = v ?? {}
   const r = { ...EXTRA_DEFAULTS }
@@ -60,7 +65,9 @@ export function readExtra(v: Partial<ExtraReminders> | null | undefined): ExtraR
     r[k] = o[k] === true
     r[minKey(k)] = extraMinutes(o[minKey(k)], EXTRA_DEFAULTS[minKey(k)])
   }
-  for (const k of SEASON_IDS) r[k] = o[k] === true
+  // the seasons' switches only in the premium calendar's build (B16): a phone that once ran it keeps nothing ringing
+  // in the other (the flag written out, so the other build folds it away)
+  if (import.meta.env.VITE_POLISH_CALENDAR === 'on') for (const k of SEASON_IDS) r[k] = o[k] === true
   r.fastSeasonMin = extraMinutes(o.fastSeasonMin, EXTRA_DEFAULTS.fastSeasonMin)
   return r
 }
@@ -131,6 +138,8 @@ export function fastingFor(day: Ymd, offset: number, on: Pick<ExtraReminders, 'f
   const tomorrow = nextDay(day)
   const h = hijriOf(tomorrow, offset)
   if (!h || noVoluntaryFast(h)) return {}
+  // never a day the calendar marks «لا يُصام» (also the 29th and 30th of Sha'ban): its notice says so instead (fastNotice)
+  if (fastDayYmd(tomorrow, offset)?.kind === 'not') return {}
   const bid = on.fastBid && (h.day === 13 || h.day === 14 || h.day === 15) ? (h.day as 13 | 14 | 15) : undefined
   const w = weekday(tomorrow)
   const monThu = on.fastMonThu && !bid && (w === 1 || w === 4) ? (w === 1 ? 'mon' : 'thu') : undefined

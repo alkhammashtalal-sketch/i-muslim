@@ -5,11 +5,13 @@
 // part of the text, the grade and takhrij verbatim parts of the Arabic row, sahih or hasan only.
 import fs from 'node:fs'
 import path from 'node:path'
-import { describe, expect, it } from 'vitest'
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 import { LANG_REGISTRY } from '../../shared/langs'
 import data from '../../data/reminders.json'
 import namesDaily from '../../data/names-daily.json'
 import { hijriParts } from '../../web/src/daily/hijri'
+import { fastDayYmd } from '../../web/src/v2/daily/fasting-model'
+import { planWithCalendar } from '../../web/src/native/calendar-plan'
 import { dayTimes, ymdIn, type Ymd } from '../../web/src/daily/prayer'
 import { PRE_KINDS } from '../../web/src/native/pre-prayer'
 import { ADHKAR_DEFAULTS, alertId, ALL_KINDS, DAY_SLOTS, IOS_PENDING_LIMIT, KINDS, PLAN_DAYS, planAlerts, type AdhkarTexts, type PlanInput } from '../../web/src/native/bells'
@@ -257,12 +259,19 @@ describe('Monday and Thursday', () => {
     // B16 (add-on 19:10 §8): with the seasons' four on too, and through the planner's own day (remindersOfDay), for the
     // offsets −1, 0 and +1: no voluntary-fast reminder on the evening before any of those days, of any kind.
     const all = on({ fastBid: true, fastMonThu: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
+    // From 20 January 2027 (before the end of Sha'ban 1448) for 380 days (past the end of Sha'ban 1449), every day the
+    // fasting calendar marks «لا يُصام» (fastDayYmd: the Eids, Tashreeq, and the 29th and 30th of Sha'ban, the day of
+    // doubt and the day before Ramadan) as well as all Ramadan.
+    let notDays = 0
     for (const offset of [-1, 0, 1])
-      for (let k = 0; k < 360; k++) {
-        const day = ymd(new Date(Date.UTC(2027, 1, 7 + k)).toISOString().slice(0, 10))
+      for (let k = 0; k < 380; k++) {
+        const day = ymd(new Date(Date.UTC(2027, 0, 20 + k)).toISOString().slice(0, 10))
         const f = fastingFor(day, offset, { fastBid: true, fastMonThu: true })
         const tomorrow = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d + 1, 12)), offset, 'UTC')!
-        if (!noVoluntaryFast(tomorrow)) continue
+        const tomorrowYmd = { y: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCFullYear(), m: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCMonth() + 1, d: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCDate() }
+        const not = fastDayYmd(tomorrowYmd, offset)?.kind === 'not'
+        if (!not && !noVoluntaryFast(tomorrow)) continue
+        if (not) notDays++
         expect(f, JSON.stringify(tomorrow)).toEqual({})
         expect(seasonFor(day, offset, all), JSON.stringify(tomorrow)).toBeNull()
         const fasting = remindersOfDay(day, times(day), all, 'ar', offset, H).filter((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === 'fastSeason')
@@ -270,6 +279,8 @@ describe('Monday and Thursday', () => {
         for (const r of fasting) expect(r.body, JSON.stringify(tomorrow)).not.toMatch(/يُستحب/)
         expect(fasting.filter((r) => r.kind === 'fastSeason'), JSON.stringify(tomorrow)).toEqual([])
       }
+    // the two Eids (1 and 4 days), and Sha'ban's last days twice, under three offsets
+    expect(notDays).toBeGreaterThanOrEqual(3 * (1 + 4 + 2))
   })
 
   it('not on the eve of an Eid day or a day of Tashreeq, nor in Ramadan', () => {
@@ -287,6 +298,9 @@ describe('Monday and Thursday', () => {
 })
 
 describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium.md add-on 19:10 §2)', () => {
+  // the premium calendar's build: the seasons' switches are read only there (readExtra)
+  beforeAll(() => void vi.stubEnv('VITE_POLISH_CALENDAR', 'on'))
+  afterAll(() => void vi.unstubAllEnvs())
   const FD = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/fasting-days.json'), 'utf8')) as { reasons: Record<string, { id: string; quote: Record<string, string>; gradeAr: string; attributionAr: string }> }
   const allOn = on({ fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
   /** Every evening from 20 June 2026, two years, on which a season reminder falls, with its tomorrow's Hijri date. */
@@ -306,6 +320,10 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
     expect(EXTRA_DEFAULTS.fastSeasonMin).toBe(30)
     expect(readExtra({ fastArafah: 'yes' as never, fastAshura: true, fastSeasonMin: 7 })).toMatchObject({ fastArafah: false, fastAshura: true, fastSeasonMin: 30 })
     expect(readExtra({ fastSeasonMin: 45 }).fastSeasonMin).toBe(45)
+    // the build without the flag never reads them: a phone that once ran the premium build has nothing hidden ringing
+    vi.stubEnv('VITE_POLISH_CALENDAR', '')
+    expect(readExtra({ fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })).toMatchObject({ fastArafah: false, fastAshura: false, fastShawwal: false, fastDhulHijjah: false })
+    vi.stubEnv('VITE_POLISH_CALENDAR', 'on')
     // nothing planned while all are off: the plan as before
     const now = new Date('2027-05-14T12:00:00+03:00')
     expect(plan({ now, extra: EXTRA_DEFAULTS })).toEqual([])
@@ -374,7 +392,9 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
     expect(ALL_KINDS.at(-1)).toBe('fastSeason')
     expect(ALL_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS - 1)
     const now = new Date('2027-05-14T12:00:00+03:00')
-    const p = plan({ now, extra: on({ fastArafah: true }), days: 3 })
+    // not the base plan's (bells.ts): the calendar's new alerts, in the room the adhan leaves (calendar-plan.ts)
+    expect(plan({ now, extra: on({ fastArafah: true }), days: 3 })).toEqual([])
+    const p = planWithCalendar({ place: RIYADH, bells: [], ward: false, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', adhkarTexts: TEXTS, reminderHadiths: H, now, extra: on({ fastArafah: true }) }, {})
     expect(p.map((a) => [a.kind, a.id])).toEqual([['fastSeason', alertId(ymd('2027-05-14'), 'fastSeason')]])
     // the reminders' quiet sound, as Friday's, never the prayer's (the adhan when chosen)
     for (const choice of ['calm', 'adhan:afasy'] as const) {

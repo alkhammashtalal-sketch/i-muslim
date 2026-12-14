@@ -59,7 +59,11 @@ export const SUHOOR_DEFAULTS: SuhoorPrefs = { on: false, minutes: SUHOOR_DEFAULT
 export const SUHOOR_DAYS_KEPT = 120
 const DAY_KEY = /^\d{4}-\d{2}-\d{2}$/
 /** On for some day: the switch, or a day intended. */
-export const suhoorActive = (p: Pick<SuhoorPrefs, 'on'> & Partial<Pick<SuhoorPrefs, 'days'>>) => p.on || (p.days?.length ?? 0) > 0
+/** The days intended (B16 «نويتُ صيامه»), read only in the premium calendar's build: kept in the saved choice in the
+ *  other build but never acted on, so a phone that once ran it has nothing hidden ringing (the flag written out, so the
+ *  other build folds it away). */
+export const intendedDays = (p: Partial<Pick<SuhoorPrefs, 'days'>>): readonly string[] => (import.meta.env.VITE_POLISH_CALENDAR === 'on' ? (p.days ?? []) : [])
+export const suhoorActive = (p: Pick<SuhoorPrefs, 'on'> & Partial<Pick<SuhoorPrefs, 'days'>>) => p.on || intendedDays(p).length > 0
 
 const KEY = 'muslim.suhoor.v1'
 export const suhoorMinutes = (n: unknown): SuhoorMinutes => ((SUHOOR_MINUTES as readonly number[]).includes(n as number) ? (n as SuhoorMinutes) : SUHOOR_DEFAULT_MINUTES)
@@ -90,7 +94,7 @@ export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 
   const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)), offset, 'UTC')
   if (!h) return null
   // a day intended (B16): its alarm whether the switch is on or not, never on a day «لا يُصام»
-  const intended = !!prefs.days?.includes(ymdKey(day))
+  const intended = intendedDays(prefs).includes(ymdKey(day))
   if (prefs.on === false) return intended && fastDayYmd(day, offset)?.kind !== 'not' ? 'intended' : null
   if (h.month === 9) return 'ramadan'
   if (!prefs.monThu && !prefs.white && !intended) return null
@@ -188,7 +192,9 @@ export function suhoorPath(platform: 'ios' | 'android' | 'web', alarm: { support
 }
 
 /** The id of a day's suhoor in the notifications' plan (bells.ts alertId, kind «suhoor»). */
-export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound }
+/** `intended`: a day only the person's intention gives an alarm (B16): calendar-plan.ts places it in the room the adhan
+ *  leaves, not in the suhoor's own place of the budget. */
+export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound; intended?: true }
 export const SUHOOR_URL = '/today/ramadan'
 
 /** The notifications before iOS 26 (or with AlarmKit refused): one a day, the alarm's words, the Ramadan page. */
@@ -198,7 +204,7 @@ export function suhoorAlerts(slots: readonly SuhoorSlot[], prefs: SuhoorPrefs, l
   return slots.map((s) => {
     const [y, m, dd] = s.day.split('-').map(Number)
     const time = timeOf(new Date(s.fajr), lang as Lang, timeZone)
-    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: t.notifBody.replace('{time}', time).replace('{d}', d), url: SUHOOR_URL, sound: prefs.sound }
+    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: t.notifBody.replace('{time}', time).replace('{d}', d), url: SUHOOR_URL, sound: prefs.sound, ...(s.reason === 'intended' ? { intended: true as const } : {}) }
   })
 }
 

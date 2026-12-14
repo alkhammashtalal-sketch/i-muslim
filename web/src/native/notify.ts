@@ -30,7 +30,7 @@ import { anyOccasionOn, OCCASION_IDS, occasionOn, type OccasionPrefs } from './o
 import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
-import { budgetPlan, PRAYER_FLOOR_DAYS } from './goal-budget'
+import { budgetPlan } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'> & {
@@ -46,8 +46,8 @@ export const PAST_MARGIN_MS = 5_000
  *  0072-add30 §5) the optional reminders: Friday, the fasting days, the Name of the day, and (add-on 0072-add68 §3) the
  *  alert before the five prayers, and (add-on 0072-add160 §ب10) the gentle reminders of the calendar's seasons. */
 export type AlertPrefs = { bells: string[]; ward: boolean; adhkar?: AdhkarReminders; extra?: ExtraReminders; pre?: PreAlert; iqama?: AdhanPrefs['iqama']; occasions?: OccasionPrefs; wird?: WirdReminder; stories?: StoryPrefs; calendar?: CalendarAlerts }
-/** B16 (VITE_POLISH_CALENDAR, device.ts prefsOf): the person's occasions and the days they intend to fast. With it the
- *  plan keeps the prayers' floor (goal-budget.ts PRAYER_FLOOR_DAYS) before any other alert. */
+/** B16 (VITE_POLISH_CALENDAR, device.ts prefsOf): the person's occasions and the days they intend to fast; planned with
+ *  the seasons' reminders by calendar-plan.ts, in the room the adhan alerts leave. */
 export type CalendarAlerts = { events: MyEvents; intended: string[] }
 export type AlertContext = {
   place: Place | null
@@ -284,11 +284,16 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now, ...(prefs.calendar ? { events: prefs.calendar.events, eventWords: ctx.eventWords, intended: prefs.calendar.intended, bellFloorDays: PRAYER_FLOOR_DAYS } : {}) }) : []
+  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
+  // B16 (VITE_POLISH_CALENDAR): the occasions, the intended days (their evening and their suhoor) and the seasons, in
+  // the room the adhan alerts leave (calendar-plan.ts); the module only in that build
+  const cal = import.meta.env.VITE_POLISH_CALENDAR === 'on' && settingsOn && input ? await import('./calendar-plan') : null
+  const plan = settingsOn && input ? (cal ? cal.planWithCalendar(input, { events: prefs.calendar?.events, eventWords: ctx.eventWords, intended: prefs.calendar?.intended, suhoor: suhoor.filter((a) => a.intended) }) : planAlerts(input)) : []
+  const suhoorRest = cal ? suhoor.filter((a) => !a.intended) : suhoor
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
   // The suhoor's notifications (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's
   // alarms below are set from `plan` alone.
-  const { base, goals: chosen } = budgetPlan(suhoor.length ? [...plan, ...suhoor] : plan, goalAlerts, now.getTime())
+  const { base, goals: chosen } = budgetPlan(suhoorRest.length ? [...plan, ...suhoorRest] : plan, goalAlerts, now.getTime())
   const exact = await exactAllowed(api, ctx.platform)
   const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
   if (api.apply) {

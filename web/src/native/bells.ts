@@ -12,12 +12,11 @@
 import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd, ymdIn } from '../daily/prayer'
 import { preMessage, pushMessage } from '../daily/notify-text'
 import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
-import { anyExtraOn, intendedReminder, REMINDER_KINDS, remindersOfDay, SEASON_KIND, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
+import { anyExtraOn, REMINDER_KINDS, remindersOfDay, SEASON_KIND, withoutSeasons, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { anyOccasionOn, occasionOfDay, type OccasionPrefs } from './occasions'
 import { OCCASION_TEXT } from './occasion-strings'
 import { WIRD_URL, wirdMinutes, type WirdReminder } from './wird-reminder'
-import { anyEventAlert, eventAlertsOfDay, type MyEvents } from './my-calendar'
 import { WIRD_REMINDER_TEXT } from './wird-reminder-strings'
 import { TODAY } from '../v2/daily/strings-today'
 import type { Lang } from '../../../shared/api'
@@ -41,7 +40,8 @@ export type StoryKind = 'story'
 /** «منبّه السحور» as a notification where AlarmKit is not (Ramadan 1.4.0, suhoor.ts): planned by suhoor.ts, not here;
  *  its id slot comes last so no earlier kind's id moves. */
 export type SuhoorKind = 'suhoor'
-/** The person's own occasions (B16, my-calendar.ts): ids of their own range (eventAlertId), not a day's slot. */
+/** The person's own occasions (B16, my-calendar.ts): ids of their own range (eventAlertId), not a day's slot; planned
+ *  by calendar-plan.ts, not here. */
 export type MyEventKind = 'myEvent'
 export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind | SuhoorKind | SeasonKind | MyEventKind
 /** The order of a day's bells and the portion reminder. */
@@ -108,14 +108,6 @@ export type PlanInput = {
   now: Date
   limit?: number
   days?: number
-  /** B16 (VITE_POLISH_CALENDAR): the person's occasions and their reminders' words; the days they intend to fast (the
-   *  evening's reminder of each, suhoor.ts SuhoorPrefs.days); and the prayers' floor: every prayer bell of this many
-   *  days ahead is kept before any other alert, the rest nearest first (add-on 19:10 §7: no adhan alert is ever dropped
-   *  for another). 0 or absent: the plan as before, nearest first. */
-  events?: MyEvents
-  eventWords?: { day: string; dayBefore: string; weekBefore: string }
-  intended?: readonly string[]
-  bellFloorDays?: number
 }
 
 export type PlannedAlert = { id: number; at: number; kind: AlertKind; title: string; body: string; url: string }
@@ -148,14 +140,14 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   if (pre) for (const k of PRE_KINDS) on.add(k)
   if (input.iqama?.on) for (const k of IQAMA_KINDS) on.add(k)
   if (input.wird?.on) on.add('wird')
-  const ex = anyExtraOn(input.extra) ? input.extra : undefined
+  // The seasons' five reminders (B16) are not this plan's: calendar-plan.ts adds them in the room the adhan leaves, so
+  // this plan is the same with them on or off (the Monday and Thursday reminder never gives way to one here).
+  const ex0 = input.extra ? withoutSeasons(input.extra) : undefined
+  const ex = anyExtraOn(ex0) ? ex0 : undefined
   const occ = anyOccasionOn(input.occasions) ? input.occasions : undefined
   const story = input.stories?.on && input.storyContent ? input.stories : undefined
   let stories = 0
-  const events = anyEventAlert(input.events) && input.eventWords ? input.events : undefined
-  const intended = input.intended?.length ? input.intended : undefined
-  const floorDays = Math.max(0, Math.min(input.bellFloorDays ?? 0, days))
-  if ((!on.size && !ex && !occ && !story && !events && !intended) || !limit) return []
+  if ((!on.size && !ex && !occ && !story) || !limit) return []
   const now = input.now.getTime()
   const out: PlannedAlert[] = []
   // From yesterday (an Isha + 30 minutes may fall after midnight) until the limit is passed by whole days.
@@ -208,15 +200,7 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
       out.push({ id: alertId(day, kind), at, kind, title: m.title, body: m.body, url: m.url })
     }
     // The optional reminders of the day (each on its own days: Fridays, the evenings before a fast, every morning).
-    const said = ex ? remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths) : []
-    for (const r of said) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
-    // B16: the evening before a day the person intends to fast, when no fasting reminder is said that evening already
-    if (intended && !said.some((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === SEASON_KIND)) {
-      const r = intendedReminder(day, t, ex, input.lang, input.hijriOffset ?? 0, intended)
-      if (r && r.at > now) out.push({ id: alertId(day, r.kind), ...r })
-    }
-    // B16: the person's occasions, each its reminder's day at its time
-    if (events) for (const a of eventAlertsOfDay(day, input.place.timeZone, events, input.hijriOffset ?? 0, input.eventWords!)) if (a.at > now) out.push(a)
+    if (ex) for (const r of remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths)) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
     // The calendar's season beginning the day after, the evening before at the fixed hour (add-on 0072-add160 §ب10).
     if (occ) {
       const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar))
@@ -232,22 +216,8 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
       }
     }
     // Every alert of a later day comes after all of this one's (a day is a day later), so once the limit is reached
-    // with a whole day planned, nothing later can enter the first `limit`; with the floor, not before the day that holds
-    // its end (now + floorDays days falls in day `floorDays`).
-    if (out.length >= limit && k >= floorDays) break
+    // with a whole day planned, nothing later can enter the first `limit`.
+    if (out.length >= limit) break
   }
-  const byTime = (a: PlannedAlert, b: PlannedAlert) => a.at - b.at || a.id - b.id
-  if (!floorDays) return out.sort(byTime).slice(0, limit)
-  // The prayers' floor (B16 add-on 19:10 §7): the bells of the first `floorDays` days first, then every other alert
-  // nearest first, until the 64 are full; in time order.
-  const floorEnd = now + floorDays * 86_400_000
-  const sorted = out.sort(byTime)
-  const kept = new Set<PlannedAlert>()
-  for (const a of sorted) if (kept.size < limit && isBellKind(a.kind) && a.at <= floorEnd) kept.add(a)
-  for (const a of sorted) if (kept.size < limit) kept.add(a)
-  return [...kept].sort(byTime)
+  return out.sort((a, b) => a.at - b.at).slice(0, limit)
 }
-
-const BELL_KINDS: ReadonlySet<string> = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'])
-/** A prayer's bell: the adhan's own alert (the five and sunrise). */
-export const isBellKind = (k: string) => BELL_KINDS.has(k)

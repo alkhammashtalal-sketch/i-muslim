@@ -13,7 +13,7 @@
 //   - the three new words in the 32 languages and SunCalc's line in the packs; SunCalc's version and licence.
 import fs from 'node:fs'
 import path from 'node:path'
-import { describe, expect, it, vi } from 'vitest'
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 import { getMoonIllumination } from '../../web/node_modules/suncalc/index.js'
 import { INTERFACE_LANGS, PACK_LANGS } from '../../shared/langs'
 import type { Lang } from '../../shared/api'
@@ -375,36 +375,67 @@ const RIY = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
 const ymdK = (s: string) => ({ y: Number(s.slice(0, 4)), m: Number(s.slice(5, 7)), d: Number(s.slice(8, 10)) })
 
 describe('item 3: «منبّه السحور» on the days intended, 45 minutes before Fajr, no native change', () => {
-  it('a day intended has its alarm with the switch off; never a day «لا يُصام»; the default 45 minutes', async () => {
+  beforeAll(() => void vi.stubEnv('VITE_POLISH_CALENDAR', 'on'))
+  afterAll(() => void vi.unstubAllEnvs())
+  // inside the window: Friday 5 March 2027 at noon; Tuesday 9 March is Eid al-Fitr («لا يُصام»), Thursday 11 March
+  // (3 Shawwal) an ordinary day, Monday 8 March the last of Ramadan
+  const NOW = new Date('2027-03-05T12:00:00+03:00')
+  it('a day intended has its alarm with the switch off and with it on; never a day «لا يُصام»; the default 45 minutes', async () => {
     const S = await import('../../web/src/native/suhoor')
     const { dayTimes } = await import('../../web/src/daily/prayer')
     expect(S.SUHOOR_DEFAULTS.minutes).toBe(45)
     expect(S.SUHOOR_DEFAULTS.days).toEqual([])
-    // Wednesday 16 December 2026 (an ordinary day), 9 March 2027 (Eid al-Fitr, «لا يُصام»)
-    const prefs = S.normalizeSuhoor({ on: false, days: ['2026-12-16', '2027-03-09', 'nonsense'] })
-    expect(prefs.days).toEqual(['2026-12-16', '2027-03-09'])
+    const prefs = S.normalizeSuhoor({ on: false, days: ['2027-03-09', '2027-03-11', 'nonsense'] })
+    expect(prefs.days).toEqual(['2027-03-09', '2027-03-11'])
     expect(S.suhoorActive(prefs)).toBe(true)
-    const slots = S.suhoorSlots({ place: RIY, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs, now: new Date('2026-12-14T12:00:00+03:00'), days: 60 })
-    expect(slots.map((x) => [x.day, x.reason])).toEqual([['2026-12-16', 'intended']])
-    const fajr = dayTimes(RIY, ymdK('2026-12-16'), { method: 'UmmAlQura', asr: 'shafi' }).fajr.getTime()
-    expect(slots[0].at).toBe(fajr - 45 * 60_000)
-    // the switch on: Monday/Thursday and the intended day together, each once
-    const both = S.suhoorSlots({ place: RIY, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs: { ...prefs, on: true, monThu: true }, now: new Date('2026-12-14T12:00:00+03:00'), days: 7 })
-    expect(both.map((x) => [x.day, x.reason])).toEqual([['2026-12-16', 'intended'], ['2026-12-17', 'monThu'], ['2026-12-21', 'monThu']])
+    const at = (p: typeof prefs) => S.suhoorSlots({ place: RIY, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs: p, now: NOW, days: 10 }).map((x) => [x.day, x.reason])
+    // the switch off: the intended day alone; the Eid, intended too, never (suhoor.ts: the guard of the switch off)
+    expect(at(prefs)).toEqual([['2027-03-11', 'intended']])
+    // the switch on, no other day chosen: Ramadan's last nights by the switch, then the intended day; the Eid never
+    // (suhoor.ts: the guard of the switch on)
+    expect(at({ ...prefs, on: true })).toEqual([['2027-03-06', 'ramadan'], ['2027-03-07', 'ramadan'], ['2027-03-08', 'ramadan'], ['2027-03-11', 'intended']])
+    const fajr = dayTimes(RIY, ymdK('2027-03-11'), { method: 'UmmAlQura', asr: 'shafi' }).fajr.getTime()
+    expect(S.suhoorSlots({ place: RIY, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs, now: NOW, days: 10 })[0].at).toBe(fajr - 45 * 60_000)
+    // the suhoorReason itself on the Eid, both ways
+    expect(S.suhoorReason(ymdK('2027-03-09'), 0, { ...prefs, on: false })).toBeNull()
+    expect(S.suhoorReason(ymdK('2027-03-09'), 0, { ...prefs, on: true })).toBeNull()
+    // the notifications carry the intention (calendar-plan.ts places them in the room the adhan leaves)
+    const slots = S.suhoorSlots({ place: RIY, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs, now: NOW, days: 10 })
+    expect(S.suhoorAlerts(slots, prefs, 'ar', RIY.timeZone, () => 1).map((a) => a.intended)).toEqual([true])
     // nothing native: the page hands the same slots to the existing SuhoorAlarm (suhoorNative), «on» while a day is intended
     expect(S.suhoorNative(slots, prefs, 'ar', RIY.timeZone, 'إيقاف').on).toBe(true)
     expect(S.suhoorActive(S.normalizeSuhoor({}))).toBe(false)
   })
-  it('the evening before an intended day: one reminder in the seasons\' slot, never twice, never before a day «لا يُصام»', async () => {
-    const { planAlerts, alertId } = await import('../../web/src/native/bells')
+  it('the evening before an intended day: one reminder, never before a day «لا يُصام», never beside another fasting reminder', async () => {
+    const { alertId } = await import('../../web/src/native/bells')
     const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
-    const now = new Date('2026-12-14T12:00:00+03:00')
-    const base = { place: RIY, bells: [], ward: false, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', now, days: 30 }
-    const p = planAlerts({ ...base, intended: ['2026-12-16', '2027-03-09'] })
-    expect(p.map((a) => [a.kind, a.id, a.title])).toEqual([['fastSeason', alertId(ymdK('2026-12-15'), 'fastSeason'), 'صيام نويتَه']])
-    // Thursday 17 December intended with the Monday-Thursday reminder on: the reminder that evening is the one
-    const q = planAlerts({ ...base, days: 5, extra: { ...EXTRA_DEFAULTS, fastMonThu: true }, intended: ['2026-12-17'] })
-    expect(q.filter((a) => a.at < new Date('2026-12-17T00:00:00+03:00').getTime()).map((a) => a.kind)).toEqual(['fastMonThu'])
+    const { calendarAlerts } = await import('../../web/src/native/calendar-plan')
+    const base = { place: RIY, bells: [], ward: false, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', now: NOW }
+    // the Eid intended too: only the evening of 10 March (before the 11th), never the Eid's eve (reminders.ts's guard)
+    const p = calendarAlerts(base, { intended: ['2027-03-09', '2027-03-11'] })
+    expect(p.map((a) => [a.kind, a.id, a.title])).toEqual([['fastSeason', alertId(ymdK('2027-03-10'), 'fastSeason'), 'صيام نويتَه']])
+    // Thursday 17 December 2026 intended with the Monday-Thursday reminder on: that evening's own reminder says it
+    const dec = { ...base, now: new Date('2026-12-14T12:00:00+03:00'), extra: { ...EXTRA_DEFAULTS, fastMonThu: true } }
+    expect(calendarAlerts(dec, { intended: ['2026-12-17'] })).toEqual([])
+    expect(calendarAlerts(dec, { intended: ['2026-12-16'] }).map((a) => a.kind)).toEqual(['fastSeason'])
+  })
+  it('the build without the flag reads neither the intended days nor the seasons\' switches', async () => {
+    vi.stubEnv('VITE_POLISH_CALENDAR', '')
+    try {
+      const S = await import('../../web/src/native/suhoor')
+      const R = await import('../../web/src/native/reminders')
+      const prefs = S.normalizeSuhoor({ on: false, days: ['2027-03-11'] })
+      expect(S.suhoorActive(prefs)).toBe(false)
+      expect(S.suhoorSlots({ place: RIY, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs, now: NOW, days: 10 })).toEqual([])
+      expect(S.suhoorReason(ymdK('2027-03-11'), 0, { ...prefs, on: true })).toBeNull()
+      const ex = R.readExtra({ fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
+      expect(R.SEASON_IDS.map((k) => ex[k])).toEqual([false, false, false, false])
+      expect(R.anyExtraOn(ex)).toBe(false)
+      // notify loads calendar-plan.ts behind the flag written out
+      expect(read('web/src/native/notify.ts')).toContain("const cal = import.meta.env.VITE_POLISH_CALENDAR === 'on' && settingsOn && input ? await import('./calendar-plan') : null")
+    } finally {
+      vi.stubEnv('VITE_POLISH_CALENDAR', 'on')
+    }
   })
 })
 
@@ -439,6 +470,8 @@ describe('item 4: the day sheet', () => {
 })
 
 describe('item 5: «مناسباتي»', () => {
+  beforeAll(() => void vi.stubEnv('VITE_POLISH_CALENDAR', 'on'))
+  afterAll(() => void vi.unstubAllEnvs())
   it('a yearly Hijri occasion on the 30th falls on the last day of a month of 29; monthly too; Gregorian 31 and 29 February', async () => {
     const C = await import('../../web/src/native/my-calendar')
     const ev = (p: Partial<import('../../web/src/native/my-calendar').MyEvent>) => C.readEvents({ list: [{ id: 'e1', n: 1, name: 'x', basis: 'hijri', y: 1447, m: 9, d: 30, repeat: 'yearly', remind: 'none', time: '09:00', ...p }] }).list[0]
@@ -470,15 +503,15 @@ describe('item 5: «مناسباتي»', () => {
   })
   it('its reminder at its time on the day, the day before or a week before; deleting it cancels its alert', async () => {
     const C = await import('../../web/src/native/my-calendar')
-    const { planAlerts } = await import('../../web/src/native/bells')
+    const { calendarAlerts } = await import('../../web/src/native/calendar-plan')
     const { reschedule } = await import('../../web/src/native/notify')
     const { eventWords } = await import('../../web/src/native/my-calendar-strings')
     let all = C.addEvent(C.readEvents(null), { name: 'ذكرى', basis: 'gregorian', y: 2026, m: 12, d: 20, repeat: 'yearly', remind: 'dayBefore', time: '20:30' })
     all = C.addEvent(all, { name: 'موعد', basis: 'hijri', y: 1448, m: 7, d: 10, repeat: 'once', remind: 'weekBefore', time: '08:00' })
     expect(all.list.map((e) => [e.id, e.n])).toEqual([['e1', 1], ['e2', 2]])
     const now = new Date('2026-12-14T12:00:00+03:00')
-    const base = { place: RIY, bells: [], ward: false, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', now, days: 30, eventWords: eventWords('ar') }
-    const p = planAlerts({ ...base, events: all })
+    const base = { place: RIY, bells: [], ward: false, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', now }
+    const p = calendarAlerts(base, { events: all, eventWords: eventWords('ar') })
     // 10 Rajab 1448 is Saturday 19 December: a week before is the 12th, already past; the 20 December one the evening before
     expect(p.map((a) => [a.kind, a.title, a.body, new Date(a.at).toISOString()])).toEqual([['myEvent', 'ذكرى', 'مناسبتك غدًا', '2026-12-19T17:30:00.000Z']])
     expect(p[0].id).toBe(C.eventAlertId(1, { y: 2026, m: 12, d: 19 }))
@@ -512,9 +545,17 @@ describe('item 5: «مناسباتي»', () => {
     const { inBackup } = await import('../../web/src/storage/backup')
     expect(inBackup(C.MY_EVENTS_KEY)).toBe(true)
     expect(inBackup(C.MY_FASTS_KEY)).toBe(true)
+    // the iCloud copy (spec §4): both keys are in the one list it copies, the latest copy whole
+    const { CLOUD_KEYS, isCloudKey } = await import('../../web/src/storage/cloud')
+    expect(isCloudKey(C.MY_EVENTS_KEY)).toBe(true)
+    expect(isCloudKey(C.MY_FASTS_KEY)).toBe(true)
+    expect([CLOUD_KEYS['muslim.myEvents.v1'], CLOUD_KEYS['muslim.myFasts.v1']]).toEqual(['newest', 'newest'])
     expect(read('web/src/native/my-calendar-strings.ts')).toContain("'مناسباتك على جوالك، ولا تصلنا.'")
-    const { ACTIVITY_KEYS } = await import('../../web/src/storage/erase')
+    const { ACTIVITY_KEYS, partKept } = await import('../../web/src/storage/erase')
     expect(ACTIVITY_KEYS).toEqual(expect.arrayContaining([C.MY_EVENTS_KEY, C.MY_FASTS_KEY]))
+    // «احذف نشاطي»: the days intended go, the suhoor alarm's own choices stay
+    const kept = JSON.parse(partKept('muslim.suhoor.v1', JSON.stringify({ on: true, monThu: true, white: false, minutes: 30, sound: 'gentle', days: ['2027-03-11'] }), { withLangPlace: false })!)
+    expect(kept).toEqual({ on: true, monThu: true, white: false, minutes: 30, sound: 'gentle' })
   })
 })
 
@@ -548,100 +589,136 @@ describe('item 7: the key adds «مناسبتك» and «صمتَه»', () => {
   })
 })
 
-describe('item 8: the one budget of 64, no adhan alert ever dropped for another', () => {
-  it('everything on and the budget full: every prayer bell of the floor days stays, before any other alert; the rest nearest first', async () => {
+describe('item 8: the one budget of 64 (the coordinator\'s rule of 15 Dec for B16, B17 and B18)', () => {
+  beforeAll(() => void vi.stubEnv('VITE_POLISH_CALENDAR', 'on'))
+  afterAll(() => void vi.unstubAllEnvs())
+  const BELLS = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
+  const CITIES = [
+    { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' },
+    { lat: 51.5074, lng: -0.1278, timeZone: 'Europe/London' },
+    { lat: 40.7128, lng: -74.006, timeZone: 'America/New_York' },
+    { lat: -6.2088, lng: 106.8456, timeZone: 'Asia/Jakarta' },
+    { lat: 64.1466, lng: -21.9426, timeZone: 'Atlantic/Reykjavik' },
+  ]
+  // a week of Rajab, the evening before Arafah and the Eid, the eve of Ramadan, a night in Shawwal
+  const MOMENTS = ['2026-12-14T09:00:00Z', '2026-12-17T00:30:00Z', '2027-05-12T15:00:00Z', '2027-02-06T19:00:00Z', '2027-03-10T03:00:00Z']
+  async function inputs() {
     const B = await import('../../web/src/native/bells')
     const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
-    const { OCCASION_IDS } = await import('../../web/src/native/occasions')
-    const { PRAYER_FLOOR_DAYS, budgetPlan } = await import('../../web/src/native/goal-budget')
     const C = await import('../../web/src/native/my-calendar')
     const { eventWords } = await import('../../web/src/native/my-calendar-strings')
-    const BELLS = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
-    // forty occasions with a reminder every day of the month (monthly on each day, a reminder on the day and the day before)
     let events = C.readEvents(null)
     for (let d = 1; d <= 30; d++) events = C.addEvent(events, { name: `م${d}`, basis: 'hijri', y: 1448, m: 1, d, repeat: 'monthly', remind: d % 2 ? 'day' : 'dayBefore', time: `0${d % 9}:15` })
-    const intended = Array.from({ length: 30 }, (_, k) => C.dayKey({ y: 2026, m: 12, d: 15 + (k % 17) }))
-    const extra = { ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true }
-    const everything = {
-      place: RIY,
-      bells: BELLS,
-      ward: true,
-      adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 },
-      adhkarTexts: { title: 'مسلم', morning: 'أ', evening: 'م', morningUrl: '/a', eveningUrl: '/a' },
-      extra,
-      pre: { on: true, min: 10 },
-      iqama: { on: true, min: { fajr: 20, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } },
-      occasions: { on: true, off: [] },
-      wird: { on: true, prayer: 'fajr', min: 15 },
-      events,
-      eventWords: eventWords('ar'),
-      intended,
-      method: 'UmmAlQura' as const,
-      asr: 'shafi' as const,
-      lang: 'ar',
-    } as never as Parameters<typeof B.planAlerts>[0]
-    expect(OCCASION_IDS.length).toBeGreaterThan(0)
-    let checked = 0
-    // many moments: a week of Rajab, Dhul-Hijjah 1448 (Arafah, the Eid, Tashreeq), the eve of Ramadan
-    for (const at of ['2026-12-14T12:00:00+03:00', '2026-12-17T03:00:00+03:00', '2026-12-20T23:50:00+03:00', '2027-05-12T18:00:00+03:00', '2027-02-06T21:00:00+03:00']) {
-      const now = new Date(at)
-      const floorEnd = now.getTime() + PRAYER_FLOOR_DAYS * 86_400_000
-      const bellsOnly = B.planAlerts({ ...everything, ward: false, adhkar: undefined, extra: undefined, pre: undefined, iqama: undefined, occasions: undefined, wird: undefined, events: undefined, intended: undefined, now } as never)
-      const full = B.planAlerts({ ...everything, now, bellFloorDays: PRAYER_FLOOR_DAYS })
-      // the budget is full, and never more than 64
-      expect(full.length, at).toBe(64)
-      // every kind there is: the floor's bells and others
-      expect(full.some((a) => !BELLS.includes(a.kind)), at).toBe(true)
-      // 1. every prayer bell of the floor days that the bells alone would plan is planned with everything on
-      const floorBells = bellsOnly.filter((a) => a.at <= floorEnd).map((a) => a.id)
-      expect(floorBells.length, at).toBeGreaterThanOrEqual(PRAYER_FLOOR_DAYS * 6 - 6)
-      const ids = new Set(full.map((a) => a.id))
-      for (const id of floorBells) expect(ids.has(id), `${at}: bell ${id}`).toBe(true)
-      // 2. no other alert is kept while a bell before it is dropped (no adhan gives way to another alert)
-      const kept = full.filter((a) => !BELLS.includes(a.kind))
-      const lastOther = Math.max(...kept.map((a) => a.at))
-      for (const b of bellsOnly) if (b.at <= Math.min(lastOther, floorEnd)) expect(ids.has(b.id), `${at}: bell ${b.id} before ${lastOther}`).toBe(true)
-      // 3. the rest nearest first: no alert outside the floor is dropped while a later one is kept
-      const wide = B.planAlerts({ ...everything, now, limit: 10_000, days: 14 })
-      const otherKept = full.filter((a) => !(BELLS.includes(a.kind) && a.at <= floorEnd))
-      const cut = Math.max(...otherKept.map((a) => a.at))
-      for (const a of wide) if (!(BELLS.includes(a.kind) && a.at <= floorEnd) && a.at < cut) expect(ids.has(a.id), `${at}: ${a.kind} ${a.id}`).toBe(true)
-      // 4. in time order, unique ids
-      expect(full.map((a) => a.at)).toEqual([...full.map((a) => a.at)].sort((a, b) => a - b))
-      expect(ids.size).toBe(full.length)
-      // 5. and through the goals' budget too (goal-budget.ts): the floor's bells before any goal
-      const goals = Array.from({ length: 40 }, (_, k) => ({ id: 1_600_000_000 + k, at: now.getTime() + (k + 1) * 3_600_000, kind: 'goal' as const, title: 'g', body: '', url: '/', goal: 'g', day: '2026-12-14', style: 'notification' as const }))
-      const budget = budgetPlan(full, goals as never, now.getTime())
-      expect(budget.alerts.length).toBeLessThanOrEqual(64)
-      const bids = new Set(budget.alerts.map((a) => a.id))
-      for (const id of floorBells) expect(bids.has(id), `${at}: bell ${id} with goals`).toBe(true)
-      checked += floorBells.length
-    }
-    expect(checked).toBeGreaterThan(200)
+    const full = (place: (typeof CITIES)[number], now: Date) =>
+      ({
+        place,
+        bells: BELLS,
+        ward: true,
+        adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 },
+        adhkarTexts: { title: 'مسلم', morning: 'أ', evening: 'م', morningUrl: '/a', eveningUrl: '/a' },
+        extra: { ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true },
+        pre: { on: true, min: 10 },
+        iqama: { on: true, min: { fajr: 20, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } },
+        occasions: { on: true, off: [] },
+        wird: { on: true, prayer: 'fajr', min: 15 },
+        method: 'UmmAlQura',
+        asr: 'shafi',
+        lang: 'ar',
+        now,
+      }) as never as Parameters<typeof B.planAlerts>[0]
+    const intended = (now: Date) => Array.from({ length: 8 }, (_, k) => C.dayKey(C.ymdOfDate(new Date(now.getTime() + (k + 1) * 86_400_000))))
+    const suhoor = (now: Date) => Array.from({ length: 6 }, (_, k) => ({ id: 1_000 + k, at: now.getTime() + (k + 1) * 86_400_000 - 3_600_000, kind: 'suhoor' as const, title: 'السحور', body: '', url: '/today/ramadan', sound: 'gentle' as const, intended: true as const }))
+    return { B, full, events, eventWords: eventWords('ar'), intended, suhoor }
+  }
+  it('5 cities × 5 moments, everything on: every adhan alert of the base stays unchanged; only the farthest others give way; never more than 64', async () => {
+    const { B, full, events, eventWords, intended, suhoor } = await inputs()
+    const { planWithCalendar, calendarAlerts } = await import('../../web/src/native/calendar-plan')
+    let cases = 0
+    let entered = 0
+    let gaveWay = 0
+    for (const place of CITIES)
+      for (const at of MOMENTS) {
+        const now = new Date(at)
+        const tag = `${place.timeZone} ${at}`
+        const input = full(place, now)
+        const base = B.planAlerts(input)
+        const cal = { events, eventWords, intended: intended(now), suhoor: suhoor(now) }
+        const out = planWithCalendar(input, cal)
+        const extras = calendarAlerts(input, cal)
+        // (c) never more than 64, unique ids, in time order
+        expect(out.length, tag).toBeLessThanOrEqual(64)
+        expect(new Set(out.map((a) => a.id)).size, tag).toBe(out.length)
+        expect(out.map((a) => a.at), tag).toEqual([...out.map((a) => a.at)].sort((a, b) => a - b))
+        // (a) the adhan alerts identical to the base's, every day, unchanged object by object
+        expect(out.filter((a) => BELLS.includes(a.kind)), tag).toEqual(base.filter((a) => BELLS.includes(a.kind)))
+        // every alert is the base's, unchanged, or a new one
+        const baseById = new Map(base.map((a) => [a.id, a]))
+        const extraById = new Map(extras.map((a) => [a.id, a]))
+        for (const a of out) expect(baseById.get(a.id) ?? extraById.get(a.id), `${tag} ${a.kind}`).toEqual(a)
+        // (b) the base's other alerts that gave way are its farthest: none kept after one dropped
+        const kept = new Set(out.map((a) => a.id))
+        const others = base.filter((a) => !BELLS.includes(a.kind))
+        const dropped = others.filter((a) => !kept.has(a.id))
+        const keptOthers = others.filter((a) => kept.has(a.id))
+        if (dropped.length && keptOthers.length) expect(Math.min(...dropped.map((a) => a.at)), tag).toBeGreaterThanOrEqual(Math.max(...keptOthers.map((a) => a.at)))
+        // as many base alerts gave way as new ones came in, no more
+        const fresh = out.filter((a) => !baseById.has(a.id))
+        expect(base.length - (out.length - fresh.length), tag).toBe(dropped.length)
+        expect(out.length, tag).toBe(Math.min(64, base.length + fresh.length))
+        // the new ones nearest first: none left out while a later new one is in
+        const freshIds = new Set(fresh.map((a) => a.id))
+        const left = extras.filter((a) => !freshIds.has(a.id) && a.at <= now.getTime() + 8 * 86_400_000)
+        if (left.length && fresh.length) expect(Math.min(...left.map((a) => a.at)), tag).toBeGreaterThanOrEqual(Math.max(...fresh.map((a) => a.at)))
+        cases++
+        entered += fresh.length
+        gaveWay += dropped.length
+      }
+    expect(cases).toBe(25)
+    // the rule was met with new alerts really coming in, and base alerts really giving way
+    expect(entered).toBeGreaterThan(100)
+    expect(gaveWay).toBeGreaterThan(100)
   })
-  it('without the floor (the build without the flag) nearest first alone would drop the later days\' bells: the floor is what keeps them', async () => {
-    const B = await import('../../web/src/native/bells')
+  it('with no new alert (the flag on, no occasion, no intended day, the seasons off) the plan is the base, unchanged', async () => {
+    const { B, full } = await inputs()
     const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
-    const now = new Date('2026-12-14T12:00:00+03:00')
-    const input = { place: RIY, bells: ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: true, adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 }, adhkarTexts: { title: 'مسلم', morning: 'أ', evening: 'م', morningUrl: '/a', eveningUrl: '/a' }, extra: { ...EXTRA_DEFAULTS, nameDay: true, friday: true }, pre: { on: true, min: 10 }, iqama: { on: true, min: { fajr: 20, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } }, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', now } as never as Parameters<typeof B.planAlerts>[0]
-    const bells = (p: { kind: string }[]) => p.filter((a) => ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'].includes(a.kind)).length
-    const before = B.planAlerts(input)
-    const floored = B.planAlerts({ ...input, bellFloorDays: 7 })
-    expect(before).toHaveLength(64)
-    expect(floored).toHaveLength(64)
-    expect(bells(floored)).toBeGreaterThan(bells(before))
-    expect(bells(floored)).toBe(42)
-    // with the bells alone the floor changes nothing
-    const only = { ...input, ward: false, adhkar: undefined, extra: undefined, pre: undefined, iqama: undefined } as never as Parameters<typeof B.planAlerts>[0]
-    expect(B.planAlerts({ ...only, bellFloorDays: 7 })).toEqual(B.planAlerts(only))
+    const { planWithCalendar } = await import('../../web/src/native/calendar-plan')
+    for (const place of CITIES)
+      for (const at of MOMENTS) {
+        const input = { ...full(place, new Date(at)), extra: { ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true } }
+        expect(planWithCalendar(input, {}), `${place.timeZone} ${at}`).toEqual(B.planAlerts(input))
+      }
   })
-  it('notify passes the floor with the calendar\'s prefs (the premium build), and the sound of an occasion is the reminders\' quiet one', () => {
+  it('the base is the same with the seasons on or off: they are new alerts, never the base\'s', async () => {
+    const { B, full } = await inputs()
+    const { withoutSeasons } = await import('../../web/src/native/reminders')
+    for (const place of CITIES.slice(0, 2))
+      for (const at of MOMENTS) {
+        const input = full(place, new Date(at))
+        expect(B.planAlerts(input)).toEqual(B.planAlerts({ ...input, extra: withoutSeasons(input.extra!) }))
+      }
+  })
+  it('the arbiter is B18\'s: every bell kept even past 64 of them; only non-bells give way; with nothing new, the base', async () => {
+    const { arbitrate } = await import('../../web/src/native/calendar-plan')
+    const mk = (id: number, h: number, kind: string) => ({ id, at: 1e12 + h * 3_600_000, kind, title: '', body: '', url: '' }) as never
+    const base = [mk(1, 1, 'fajr'), mk(2, 2, 'ward'), mk(3, 3, 'dhuhr'), mk(4, 4, 'friday')]
+    expect(arbitrate(base, [], 1e12, 3)).toEqual(base)
+    const out = arbitrate(base, [mk(9, 5, 'myEvent')], 1e12, 3) as { id: number }[]
+    expect(out.map((a) => a.id)).toEqual([1, 3, 9])
+    const bells = Array.from({ length: 3 }, (_, k) => mk(k + 1, k + 1, 'isha'))
+    expect((arbitrate(bells, [mk(9, 5, 'myEvent')], 1e12, 2) as { id: number }[]).map((a) => a.id)).toEqual([1, 2, 3])
+    // no bellFloorDays reordering left in the base planner
+    expect(read('web/src/native/bells.ts')).not.toContain('bellFloorDays')
+    expect(read('web/src/native/notify.ts')).not.toContain('bellFloorDays')
+  })
+  it('notify plans through calendar-plan.ts in the premium build, the intended suhoor among the new; an occasion rings the reminders\' quiet sound', () => {
     const n = read('web/src/native/notify.ts')
-    expect(n).toContain('bellFloorDays: PRAYER_FLOOR_DAYS')
+    expect(n).toContain('cal.planWithCalendar(input, {')
+    expect(n).toContain('suhoor: suhoor.filter((a) => a.intended)')
     expect(n).toContain("k === SEASON_KIND || k === 'myEvent' || isPreKind(k)")
     expect(read('web/src/native/device.ts')).toContain("const withCalendar = (p: AlertPrefs): AlertPrefs => (import.meta.env.VITE_POLISH_CALENDAR === 'on' ? {")
-    // the occasions' words only in the premium build (the strings' module out of the other)
     expect(read('web/src/native/device.ts')).toContain("const eventWords = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? await import('./my-calendar-strings')")
     expect(n).not.toContain('my-calendar-strings')
+    // the id ranges: B18's leave 1.1e9–1.2e9, the occasions 1.2e9–1.5e9, the goals 1.5e9–1.7e9, B17's plan 1.7e9–1.8e9
+    expect(read('web/src/native/my-calendar.ts')).toMatch(/EVENT_ID_BASE = 1_200_000_000[\s\S]*EVENT_ID_END = 1_500_000_000/)
   })
 })
