@@ -183,6 +183,15 @@ describe('a book\'s sheet', () => {
       expect(decode(html), id).toContain(`href="${b.url}" target="_blank"`)
     }
   })
+  it('a title in a script Amiri lacks never falls to system-ui (the iOS web view draws it as the LastResort box)', () => {
+    const css = read('web/src/library/premium/library-premium.css')
+    const spine = /\.lbp-spt > span \{[^}]*font-family: ([^;]+);/.exec(css)![1]
+    expect(spine).toBe("'Amiri Arabic', 'Amiri Latin', 'Noto Sans Bengali', 'Noto Sans Devanagari', serif")
+    expect(read('web/src/library/premium/Shelves.tsx')).toContain(`const family = \`${spine}\``)
+    const meta = /\.lbp-sh-eds \{\s*font-family: ([^;]+);/.exec(css)![1]
+    expect(meta).not.toMatch(/system-ui|--font-ui/)
+    expect(lib.books.map((b) => b.lang).filter((l) => l && ['si', 'ja', 'bn'].includes(l)).sort()).toEqual(['bn', 'ja', 'si'])
+  })
   it('the bar steps away while it is open', () => {
     expect(read('web/src/library/premium/library-premium.css')).toMatch(/html\[data-lbp-sheet\] \.v2-nav \{\s*visibility: hidden;/)
     expect(read('web/src/library/premium/BookSheet.tsx')).toMatch(/html\.dataset\.lbpSheet = ''[\s\S]*delete html\.dataset\.lbpSheet/)

@@ -22,20 +22,20 @@ const BOOKS = data.books as unknown as SheetBook[]
 const GROUPS = data.groups as Group[]
 
 /** The browser's own measure of the titles in the spines' font (library-premium.css .lbp-spt), once its two subsets are
- *  in: before that (and in the tests) the model's estimate, which is never short. 6% to spare for the tooled edge. */
-function useMeasure(root: { current: HTMLElement | null }): Measure | undefined {
+ *  in (and the Bengali face): before that (and in the tests) the model's estimate, which is never short. 6% to spare for the tooled edge. */
+function useMeasure(): Measure | undefined {
   const [m, setM] = useState<Measure>()
   useEffect(() => {
     let alive = true
     const fonts = typeof document !== 'undefined' ? document.fonts : undefined
     if (!fonts) return
-    void Promise.all([fonts.load("700 13px 'Amiri Arabic'", 'كتاب'), fonts.load("700 13px 'Amiri Latin'", 'Book')])
+    void Promise.all([fonts.load("700 13px 'Amiri Arabic'", 'كتاب'), fonts.load("700 13px 'Amiri Latin'", 'Book'), fonts.load("600 13px 'Noto Sans Bengali'", 'দুআ')])
       .catch(() => undefined)
       .then(() => {
         const g = alive ? document.createElement('canvas').getContext('2d') : null
         if (!g) return
-        const ui = root.current ? getComputedStyle(root.current).getPropertyValue('--font-ui').trim() : ''
-        const family = `'Amiri Arabic', 'Amiri Latin', ${ui || 'sans-serif'}`
+        // the spine's own stack (library-premium.css .lbp-spt > span)
+        const family = `'Amiri Arabic', 'Amiri Latin', 'Noto Sans Bengali', 'Noto Sans Devanagari', serif`
         const seen = new Map<string, number>()
         setM(() => (text: string, px: number) => {
           const k = `${px}|${text}`
@@ -51,7 +51,7 @@ function useMeasure(root: { current: HTMLElement | null }): Measure | undefined 
     return () => {
       alive = false
     }
-  }, [root])
+  }, [])
   return m
 }
 
@@ -61,7 +61,7 @@ export function Shelves({ entry }: { entry?: string }) {
   const P = LBP_TEXT[lang]
   const comma = dirOf(lang) === 'rtl' ? '، ' : ', '
   const root = useRef<HTMLDivElement>(null)
-  const measure = useMeasure(root)
+  const measure = useMeasure()
   const shelves = useMemo(() => shelfModel(BOOKS, GROUPS, lang, measure), [lang, measure])
   const [open, setOpen] = useState<string | null>(entry && BOOKS.some((b) => b.id === entry) ? entry : null)
   // a book's entry (/books/<id>, every source line's link): its spine brought into view, lifted, and its sheet open

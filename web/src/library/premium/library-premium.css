@@ -612,7 +612,9 @@
 .lbp-spt > span {
   display: block;
   max-inline-size: 100%;
-  font-family: 'Amiri Arabic', 'Amiri Latin', var(--font-ui);
+  /* the titles in Bengali take the app's own Noto face, the others in a script Amiri lacks (Sinhala, Japanese) the
+   * system's serif: never system-ui, which the iOS web view draws as the LastResort box for them (styles/fonts-bnhi.css) */
+  font-family: 'Amiri Arabic', 'Amiri Latin', 'Noto Sans Bengali', 'Noto Sans Devanagari', serif;
   font-weight: 700;
   font-size: calc(var(--f) * var(--k));
   line-height: 1.22;
@@ -766,11 +768,19 @@
   color: #1e3a6b;
 }
 .lbp-sh-title2 {
-  font-family: var(--font-ui);
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.5;
   color: #3d4f73;
+}
+/* the lines in the book's own language (its author, publisher, editions): the same reason, the generic sans-serif after
+ * the app's faces, not system-ui */
+.lbp-sh-title2,
+.lbp-sh-by,
+.lbp-sh-pub,
+.lbp-sh-mine,
+.lbp-sh-eds {
+  font-family: 'IBM Plex Sans Arabic', 'Noto Sans Bengali', 'Noto Sans Devanagari', sans-serif;
 }
 .lbp-sh-by {
   margin: 0;
