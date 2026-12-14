@@ -23,6 +23,15 @@ export const ASK_PREFS_KEY = 'muslim.ask.prefs.v1'
 export const RECENT_MAX = 20
 /** The saved answers the device keeps at most (the oldest goes first past it). */
 export const SAVED_MAX = 100
+/** And their store's size at most, in UTF-8 bytes (about 1.5 MB): past it the oldest go first, as many as needed. */
+export const SAVED_BYTES = 1_500_000
+const bytes = (s: string) => new TextEncoder().encode(s).length
+/** The list cut to SAVED_MAX entries and SAVED_BYTES bytes, the newest kept (the list is newest first). */
+export function capSaved(list: Kept[]): Kept[] {
+  const out = list.slice(0, SAVED_MAX)
+  while (out.length && bytes(JSON.stringify(out)) > SAVED_BYTES) out.pop()
+  return out
+}
 /** The window event after any change here (the start screen, the saved tab and the save button read again). */
 export const ASK_STORE_EVENT = 'muslim:ask-store'
 
@@ -134,7 +143,10 @@ export function saveAnswer(q: string, lang: string, raw: string, storage: KeyVal
   const same = have.find((x) => x.raw === raw && norm(x.q) === norm(q))
   if (same) return same.id
   const id = `${now.toString(36)}-s${have.length}`
-  writeList(SAVED_KEY, [{ id, q: norm(q), at: now, lang, raw }, ...have].slice(0, SAVED_MAX), storage)
+  const next = capSaved([{ id, q: norm(q), at: now, lang, raw }, ...have])
+  // an answer larger than the whole store alone is not kept (nothing else is dropped for it)
+  if (!next.length || next[0].id !== id) return null
+  writeList(SAVED_KEY, next, storage)
   return id
 }
 /** The saved entry holding this answer of this question, if any. */

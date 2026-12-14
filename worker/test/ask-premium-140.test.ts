@@ -141,6 +141,34 @@ describe('«احفظ الإجابة»: exactly as received; never ج or د', () 
     S.removeSaved(id!, store)
     expect(S.loadSaved(store)).toHaveLength(0)
   })
+  it('100 at most: the 101st pushes the oldest out, the newest first', () => {
+    const raw = JSON.stringify(kaaba)
+    for (let i = 0; i < 105; i++) S.saveAnswer(`سؤال محفوظ ${i}`, 'ar', raw, store, 1_000 + i)
+    const kept = S.loadSaved(store)
+    expect(S.SAVED_MAX).toBe(100)
+    expect(kept).toHaveLength(100)
+    expect(kept[0].q).toBe('سؤال محفوظ 104')
+    expect(kept.at(-1)!.q).toBe('سؤال محفوظ 5')
+    expect(kept.every((k) => k.raw === raw)).toBe(true)
+  })
+  it('about 1.5 MB at most: past it the oldest go first; one answer larger than the store alone is not kept', () => {
+    const bytes = (x: string) => new TextEncoder().encode(x).length
+    // each answer ~ 240 KB in UTF-8 (Arabic letters are two bytes each)
+    const big = (i: number) => JSON.stringify({ ...kaaba, considered: [...kaaba.considered, 'ا'.repeat(120_000) + i] })
+    for (let i = 0; i < 10; i++) expect(S.saveAnswer(`سؤال كبير ${i}`, 'ar', big(i), store, 2_000 + i), `answer ${i}`).toBeTruthy()
+    const kept = S.loadSaved(store)
+    expect(S.SAVED_BYTES).toBe(1_500_000)
+    expect(bytes(store.getItem(S.SAVED_KEY)!)).toBeLessThanOrEqual(S.SAVED_BYTES)
+    expect(kept.length).toBeGreaterThanOrEqual(5)
+    expect(kept.length).toBeLessThan(10)
+    // the newest stay, in order, the oldest went
+    expect(kept.map((k) => k.q)).toEqual(Array.from({ length: kept.length }, (_, j) => `سؤال كبير ${9 - j}`))
+    expect(kept.every((k, j) => k.raw === big(9 - j))).toBe(true)
+    // one answer larger than the whole store: not kept, and nothing else dropped for it
+    const huge = JSON.stringify({ ...kaaba, considered: ['ب'.repeat(800_000)] })
+    expect(S.saveAnswer('سؤال ضخم', 'ar', huge, store)).toBeNull()
+    expect(S.loadSaved(store).map((k) => k.q)).toEqual(kept.map((k) => k.q))
+  })
   it('ج and د (referrals) are never kept, nor a disputed matter, an abstain, a grade, an error, nor level ج on an answer', () => {
     const never = [REFERRAL_C, REFERRAL_D, ABSTAIN, { ...kaaba, disputed: true }, { ...kaaba, level: 'C' }, { ...kaaba, level: 'D' }, { type: 'grade', level: 'A' }, { type: 'error', code: 'network' }]
     for (const res of never) {
