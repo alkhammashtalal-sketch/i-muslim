@@ -13,9 +13,10 @@
 //     plan's other alerts by time. When the adhan alerts fill the 64, no leave alert is planned; none beyond LEAVE_DAYS.
 //   - The Friday reminder (reminders.ts, «friday»), when it is on and «جامع الجمعة» is saved near: its first line is
 //     followed by «جامع الجمعة: <الاسم> · نحو <ن> دقائق مشيًا».
-// Ids: each leave alert its own slot of the day after the 27 kinds of ALL_KINDS (bells.ts DAY_SLOTS is 32), so an alert
-// keeps its id from one plan to the next and never meets another kind's.
-import { addDays, alertId, ALL_KINDS, DAY_SLOTS, IOS_PENDING_LIMIT, planAlerts, PLAN_DAYS, type LeaveKind, type PlanInput, type PlannedAlert } from '../../../native/bells'
+// Ids: a range of their own (LEAVE_ID_BASE, as the occasions' eventAlertId), the day's number × 5 + the prayer, so an
+// alert keeps its id from one plan to the next and never meets a bell's (bells.ts alertId, about 7e5 now, whatever the
+// number of kinds), an occasion's (1.2e9), a goal's (1.5e9) or the test alert's (2e9).
+import { addDays, IOS_PENDING_LIMIT, planAlerts, PLAN_DAYS, type LeaveKind, type PlanInput, type PlannedAlert } from '../../../native/bells'
 import { isBell } from '../../../native/goal-budget'
 import { dayTimes, ymdIn, type DayTimes, type Ymd } from '../../../daily/prayer'
 import { distanceM } from '../../../daily/mosques'
@@ -38,10 +39,13 @@ export const LEAVE_DAYS = 3
 export const MOSQUES_URL = '/today/mosques'
 const DAY_MS = 86_400_000
 
-/** The id of a leave alert of a civil day: its own slot after every kind of ALL_KINDS. */
-export const leaveId = (day: Ymd, k: LeaveKind) => alertId(day, ALL_KINDS[0]) - 1 + ALL_KINDS.length + LEAVE_KINDS.indexOf(k) + 1
-/** The slots a day has room for: ALL_KINDS and the five leave kinds within DAY_SLOTS. */
-export const LEAVE_SLOTS_FIT = ALL_KINDS.length + LEAVE_KINDS.length <= DAY_SLOTS
+/** The leave alerts' ids: their own range, under the occasions' (my-calendar.ts EVENT_ID_BASE 1.2e9) and far above the
+ *  settings' (bells.ts alertId). The day's number × 5 + the prayer: one id a day for each, until about 2547. */
+export const LEAVE_ID_BASE = 1_100_000_000
+export const LEAVE_ID_END = 1_200_000_000
+const dayNumber = (d: Ymd) => Math.round(Date.UTC(d.y, d.m - 1, d.d) / DAY_MS)
+export const leaveId = (day: Ymd, k: LeaveKind) => LEAVE_ID_BASE + dayNumber(day) * LEAVE_KINDS.length + LEAVE_KINDS.indexOf(k)
+export const isLeaveId = (id: number) => id >= LEAVE_ID_BASE && id < LEAVE_ID_END
 
 const langOf = (lang: string): Lang => (isLang(lang) ? (lang as Lang) : 'ar')
 /** A saved mosque's name as the screen writes it: its own, «مسجد · <street>», or «مسجد». */

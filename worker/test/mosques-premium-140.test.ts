@@ -247,17 +247,30 @@ describe('«نبّهني وقت الخروج»: the alerts and the 64', () => {
           expect(after.map((a) => a.at)).toEqual([...after.map((a) => a.at)].sort((x, y) => x - y))
           survived.push(`${city} ${season} ${setting} ${others}: ${leave.length} (adhan ${adhan(before).length}, plan ${before.length})`)
         })
-  it('their ids: the day\'s own slots after every kind (27 + 5 within 32), never another alert\'s', () => {
-    expect(LP.LEAVE_SLOTS_FIT).toBe(true)
-    expect(ALL_KINDS.length + LP.LEAVE_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS)
-    const day = { y: 2026, m: 12, d: 14 }
-    const own = new Set(ALL_KINDS.map((k) => alertId(day, k)))
-    const next = new Set(ALL_KINDS.map((k) => alertId({ y: 2026, m: 12, d: 15 }, k)))
-    for (const k of LP.LEAVE_KINDS) {
-      const id = LP.leaveId(day, k)
-      expect(own.has(id) || next.has(id)).toBe(false)
-      expect(id).toBeLessThan(alertId({ y: 2026, m: 12, d: 15 }, ALL_KINDS[0]))
-    }
+  it('the leave alerts\' ids: a range of their own; none equals any bell id whatever the number of kinds (27 to 32)', () => {
+    expect(LP.LEAVE_ID_BASE).toBe(1_100_000_000)
+    // a bell's id for a number of kinds N (bells.ts alertId: the day's number × DAY_SLOTS + the kind's index + 1)
+    const dayNo = (d: { y: number; m: number; d: number }) => Math.round(Date.UTC(d.y, d.m - 1, d.d) / 86_400_000)
+    const days = Array.from({ length: 3 * 366 }, (_, i) => {
+      const t = new Date(Date.UTC(2026, 0, 1 + i))
+      return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
+    })
+    const leaveIds = new Set(days.flatMap((d) => LP.LEAVE_KINDS.map((k) => LP.leaveId(d, k))))
+    expect(leaveIds.size).toBe(days.length * 5)
+    for (let n = 27; n <= 32; n++)
+      for (const d of days)
+        for (let i = 0; i < n; i++) {
+          const id = dayNo(d) * DAY_SLOTS + i + 1
+          expect(leaveIds.has(id), `n=${n} ${d.y}-${d.m}-${d.d} kind ${i}`).toBe(false)
+        }
+    // today's kinds, by the app's own alertId
+    for (const d of days.slice(0, 60)) for (const k of ALL_KINDS) expect(leaveIds.has(alertId(d, k))).toBe(false)
+    // within the range, under the occasions' (1.2e9) and the goals' (1.5e9), an int32 for Android, until 2100
+    for (const id of leaveIds) expect(LP.isLeaveId(id)).toBe(true)
+    expect(LP.leaveId({ y: 2100, m: 12, d: 31 }, 'leaveIsha')).toBeLessThan(1_200_000_000)
+    expect(dayNo({ y: 2100, m: 12, d: 31 }) * DAY_SLOTS + DAY_SLOTS).toBeLessThan(LP.LEAVE_ID_BASE)
+    // the same day and prayer: the same id from one plan to the next
+    expect(LP.leaveId({ y: 2026, m: 12, d: 14 }, 'leaveAsr')).toBe(LP.leaveId({ y: 2026, m: 12, d: 14 }, 'leaveAsr'))
   })
   it('the Friday reminder names «جامع الجمعة» and its walk, after its first line', () => {
     const p = input({ extra: { ...EXTRA_DEFAULTS, friday: true } })
