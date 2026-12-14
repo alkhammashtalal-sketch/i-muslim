@@ -18,7 +18,7 @@ import type { Lang } from '../../../../../shared/api'
 import { machineUi, useI18n } from '../../../i18n'
 import { MeaningBlock } from '../../../quran/Meaning'
 import { RecitationCredit } from '../../../quran/Listen'
-import { hasRecitation, pause, play, playableOffline, prime, resume, useOnline, useRecitation, useReciter } from '../../../quran/recitation'
+import { hasRecitation, pause, play, playableOffline, prime, resume, stop, useOnline, useRecitation, useReciter } from '../../../quran/recitation'
 import { RECITATION } from '../../../quran/recitation-strings'
 import { useDownloads } from '../../../quran/downloads'
 import { hadithPath, navigate, quranPath } from '../../../quran/route'
@@ -27,6 +27,7 @@ import { platform } from '../../../native/platform'
 import { contentDir } from '../../../v2/lang/served'
 import { fill, num, timeOf } from '../../../v2/daily/format'
 import { IcBook, IcCheckBadge, IcChevron } from '../../../v2/daily/icons'
+import { usePlace } from '../../../v2/daily/place'
 import { openToday } from '../../../v2/daily/Screen'
 import { TODAY } from '../../../v2/daily/strings-today'
 import { focusAskSoon } from '../../../v2/home/focus-ask'
@@ -112,6 +113,11 @@ const IcSpeaker = () => (
     <path d="M15.5 9a4 4 0 0 1 0 6M18 7a7 7 0 0 1 0 10" />
   </Svg>
 )
+const IcStopS = () => (
+  <Svg>
+    <rect x="6.5" y="6.5" width="11" height="11" rx="1.6" fill="currentColor" />
+  </Svg>
+)
 const IcPauseS = () => (
   <Svg>
     <path d="M8 5v14M16 5v14" strokeWidth="2.6" />
@@ -151,6 +157,7 @@ const IcCheck = () => (
 function Remind({ lang, paused }: { lang: Lang; paused: boolean }) {
   const P = NM_PREMIUM[lang]
   const r = useRemind()
+  const [place] = usePlace()
   const [denied, setDenied] = useState(false)
   const change = (next: NmRemind, ask: boolean) => {
     saveRemind(next)
@@ -201,6 +208,11 @@ function Remind({ lang, paused }: { lang: Lang; paused: boolean }) {
             />
           )}
         </div>
+      )}
+      {r.on && !paused && r.mode === 'asr' && !place && (
+        <p className="nmp-rem-note" data-testid="nm-remind-place">
+          {P.needPlace}
+        </p>
       )}
       {denied && (
         <p className="nmp-rem-note" role="status">
@@ -290,7 +302,17 @@ function PlanCard({ lang }: { lang: Lang }) {
             </ul>
           )}
           {first && (
-            <a className="nmp-gold" href={first.href} onClick={go(first.href)} data-testid="nm-open-today" data-item={first.key}>
+            <a
+              className="nmp-gold"
+              href={first.href}
+              onClick={(e) => {
+                // the last day opened is kept as opened (store.ts nextDay keeps the last day): the reminders then stop
+                if (plan.day >= PLAN_DAYS && !plan.seen.includes(PLAN_DAYS)) act(nextDay)()
+                go(first.href)(e)
+              }}
+              data-testid="nm-open-today"
+              data-item={first.key}
+            >
               {P.openToday}
             </a>
           )}
@@ -502,11 +524,20 @@ function Listen({ sura, aya }: { sura: number; aya: number }) {
     else if (status === 'paused') resume()
     else play(sura, aya, aya)
   }
+  // as the reader's own buttons (quran/Listen.tsx): the first keeps its place, «إيقاف» beside it while a recitation is on
   return (
-    <button type="button" className="pe-btn nmp-act" onClick={main} aria-busy={status === 'loading'} data-testid="nm-listen">
-      {playing ? <IcPauseS /> : <IcSpeaker />}
-      <span>{playing ? t.pause : status === 'paused' ? t.resume : t.listen}</span>
-    </button>
+    <>
+      <button type="button" className="pe-btn nmp-act" onClick={main} aria-busy={status === 'loading'} data-testid="nm-listen">
+        {playing ? <IcPauseS /> : <IcSpeaker />}
+        <span>{playing ? t.pause : status === 'paused' ? t.resume : t.listen}</span>
+      </button>
+      {on && (
+        <button type="button" className="pe-btn nmp-act" onClick={stop} data-testid="nm-listen-stop">
+          <IcStopS />
+          <span>{t.stop}</span>
+        </button>
+      )}
+    </>
   )
 }
 

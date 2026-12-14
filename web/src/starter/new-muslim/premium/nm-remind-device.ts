@@ -7,6 +7,7 @@ import { dayTimes, ymdIn, type Ymd } from '../../../daily/prayer'
 import { isLang } from '../../../i18n'
 import type { PrayerPrefs } from '../../../v2/daily/store'
 import { fill, num } from '../../../v2/daily/format'
+import { PLAN_DAYS } from '../data'
 import { NM_PATH } from '../route'
 import { getState } from '../store'
 import { NM } from '../strings'
@@ -23,6 +24,7 @@ export function nmAlertsNow(place: Place | null, prefs: Pick<PrayerPrefs, 'metho
   const text = reminderText(fill(NM[L].day, { n: num(plan.day, L) }), dayName(plan.day, L))
   return nmReminderAlerts({
     plan,
+    lastSeen: plan.seen.includes(PLAN_DAYS),
     remind: loadRemind(),
     text,
     url: NM_PATH,

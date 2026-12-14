@@ -16,6 +16,7 @@ export type NmPremiumStrings = {
   otherTime: string
   timeLabel: string
   remindPaused: string
+  needPlace: string
   ayah1: string
   ayah2: string
   ayahN: string
@@ -48,6 +49,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "وقت آخر",
     timeLabel: "وقت التذكير",
     remindPaused: "الخطة متوقفة، فلا تذكير حتى تتابعها",
+    needPlace: "ليعرف التذكير وقت العصر يحتاج مدينتك. اختر مدينتك، أو وقتًا آخر.",
     ayah1: "آية",
     ayah2: "آيتان",
     ayahN: "آيات",
@@ -78,6 +80,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "Another time",
     timeLabel: "Reminder time",
     remindPaused: "The plan is paused, so no reminder until you resume it",
+    needPlace: "To know the time of Asr, the reminder needs your city. Choose your city, or another time.",
     ayah1: "a verse",
     ayah2: "two verses",
     ayahN: "verses",
@@ -108,6 +111,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "کوئی اور وقت",
     timeLabel: "یاد دہانی کا وقت",
     remindPaused: "منصوبہ رکا ہوا ہے، جاری کرنے تک یاد دہانی نہیں",
+    needPlace: "عصر کا وقت جاننے کے لیے یاد دہانی کو آپ کا شہر چاہیے۔ اپنا شہر منتخب کریں، یا کوئی اور وقت۔",
     ayah1: "ایک آیت",
     ayah2: "دو آیات",
     ayahN: "آیات",
@@ -138,6 +142,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "Waktu lain",
     timeLabel: "Waktu pengingat",
     remindPaused: "Rencana sedang dijeda, jadi tidak ada pengingat sampai Anda melanjutkannya",
+    needPlace: "Untuk mengetahui waktu Asar, pengingat memerlukan kota Anda. Pilih kota Anda, atau waktu lain.",
     ayah1: "satu ayat",
     ayah2: "dua ayat",
     ayahN: "ayat-ayat",
@@ -168,6 +173,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "Masa lain",
     timeLabel: "Masa peringatan",
     remindPaused: "Pelan sedang dijeda, jadi tiada peringatan sehingga anda meneruskannya",
+    needPlace: "Untuk mengetahui waktu Asar, peringatan memerlukan bandar anda. Pilih bandar anda, atau masa lain.",
     ayah1: "satu ayat",
     ayah2: "dua ayat",
     ayahN: "ayat-ayat",
@@ -198,6 +204,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "Başka bir saat",
     timeLabel: "Hatırlatma saati",
     remindPaused: "Plan duraklatıldı; devam edene kadar hatırlatma yok",
+    needPlace: "İkindi vaktini bilmek için hatırlatıcının şehrinize ihtiyacı var. Şehrinizi ya da başka bir saat seçin.",
     ayah1: "bir ayet",
     ayah2: "iki ayet",
     ayahN: "ayetler",
@@ -228,6 +235,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "Une autre heure",
     timeLabel: "Heure du rappel",
     remindPaused: "Le plan est en pause : pas de rappel tant que vous ne le reprenez pas",
+    needPlace: "Pour connaître l’heure de ʿAsr, le rappel a besoin de votre ville. Choisissez votre ville, ou une autre heure.",
     ayah1: "un verset",
     ayah2: "deux versets",
     ayahN: "des versets",
@@ -258,6 +266,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "Otra hora",
     timeLabel: "Hora del recordatorio",
     remindPaused: "El plan está en pausa: no hay recordatorio hasta que lo retomes",
+    needPlace: "Para saber la hora del ʿAsr, el recordatorio necesita tu ciudad. Elige tu ciudad u otra hora.",
     ayah1: "una aleya",
     ayah2: "dos aleyas",
     ayahN: "aleyas",
@@ -288,6 +297,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "অন্য সময়",
     timeLabel: "স্মরণের সময়",
     remindPaused: "পরিকল্পনা বিরতিতে আছে, আবার শুরু না করা পর্যন্ত স্মরণ নেই",
+    needPlace: "আসরের সময় জানতে রিমাইন্ডারের আপনার শহর দরকার। আপনার শহর বেছে নিন, অথবা অন্য সময়।",
     ayah1: "একটি আয়াত",
     ayah2: "দুটি আয়াত",
     ayahN: "আয়াতসমূহ",
@@ -318,6 +328,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     otherTime: "कोई और समय",
     timeLabel: "याद-दहानी का समय",
     remindPaused: "योजना रुकी हुई है, फिर से शुरू करने तक याद-दहानी नहीं",
+    needPlace: "अस्र का समय जानने के लिए रिमाइंडर को आपका शहर चाहिए। अपना शहर चुनें, या कोई और समय।",
     ayah1: "एक आयत",
     ayah2: "दो आयतें",
     ayahN: "आयतें",

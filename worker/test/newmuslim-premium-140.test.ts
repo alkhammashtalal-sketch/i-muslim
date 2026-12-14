@@ -308,6 +308,24 @@ describe('«ذكّرني كل يوم»: one a day, its text alone, none while pa
     for (const f of ['startPlan', 'resumePlan', 'restartPlan', 'nextDay', 'skipDay', 'pausePlan']) expect(src, f).toMatch(new RegExp(`onClick=\\{act\\(${f}\\)\\}`))
     expect(src).toMatch(/onClick=\{act\(\(\) => goToDay\(d\.day\)\)\}/)
   })
+  it('the last day done (opened), it stops: no «اليوم ٣٠» day after day; before that, day 30 is reminded', () => {
+    readerAt(30)
+    expect(nmAlertsNow(RIYADH as never, PRAYER, 'ar', NOW).map((a) => a.title)).toEqual(['اليوم ٣٠: ' + M.dayName(30, 'ar')].flatMap((t) => [t, t, t]))
+    store.nextDay() // «افتح خطوة اليوم» on the last day keeps it as opened (the day stays 30)
+    expect(store.getState().plan).toMatchObject({ day: 30, seen: [30] })
+    expect(nmAlertsNow(RIYADH as never, PRAYER, 'ar', NOW)).toEqual([])
+    expect(code(`${PDIR}/NewMuslimPremium.tsx`)).toMatch(/if \(plan\.day >= PLAN_DAYS && !plan\.seen\.includes\(PLAN_DAYS\)\) act\(nextDay\)\(\)\s*go\(first\.href\)\(e\)/)
+  })
+  it('after Asr with no city saved: one gentle line, in all the languages (its words in the table above)', () => {
+    const src = code(`${PDIR}/NewMuslimPremium.tsx`)
+    expect(src).toMatch(/\{r\.on && !paused && r\.mode === 'asr' && !place && \(\s*<p className="nmp-rem-note" data-testid="nm-remind-place">\s*\{P\.needPlace\}/)
+    expect(NM_PREMIUM.ar.needPlace).toBe('ليعرف التذكير وقت العصر يحتاج مدينتك. اختر مدينتك، أو وقتًا آخر.')
+    // with no place, after Asr, nothing is planned (no Asr to count from); a time of one's own needs none
+    readerAt(4)
+    expect(nmAlertsNow(null, PRAYER, 'ar', NOW)).toEqual([])
+    Prefs.saveRemind({ on: true, mode: 'clock', clock: '23:30' })
+    expect(nmAlertsNow(null, PRAYER, 'ar', NOW).length).toBeGreaterThan(0)
+  })
   it('its choice: off by default, after Asr by default, read back safely; an alert choice kept by «احذف نشاطي»', () => {
     expect(Prefs.readRemind(null)).toEqual({ on: false, mode: 'asr', clock: '17:00' })
     expect(Prefs.readRemind('{"on":true,"mode":"clock","clock":"25:99"}')).toEqual({ on: true, mode: 'clock', clock: '17:00' })
@@ -443,6 +461,11 @@ describe('«استمع»: the reciter’s voice as the Quran reader plays it, hi
     expect(src).toMatch(/else play\(sura, aya, aya\)/)
     expect(src).toMatch(/from '\.\.\/\.\.\/\.\.\/quran\/recitation'/)
     for (const f of fs.readdirSync(path.join(ROOT, PDIR)).filter((x) => /\.tsx?$/.test(x))) expect(code(`${PDIR}/${f}`), f).not.toMatch(/speechSynthesis|SpeechSynthesis|tts|textToSpeech/i)
+  })
+  it('a stop beside it while a recitation is on, as the reader has', () => {
+    const src = code(`${PDIR}/NewMuslimPremium.tsx`)
+    expect(src).toMatch(/\{on && \(\s*<button type="button" className="pe-btn nmp-act" onClick=\{stop\} data-testid="nm-listen-stop">\s*<IcStopS \/>\s*<span>\{t\.stop\}<\/span>/)
+    expect(read('web/src/quran/Listen.tsx')).toMatch(/\{on && \(\s*<button type="button" className="btn listen-stop" onClick=\{stop\}>/)
   })
   it('online with the sura timed (the server’s render is online): «استمع» beside «افتحها في المصحف»', () => {
     const html = render('ar', h(TextFrame, { id: 'quran:47:19', lang: 'ar', tr: null }))

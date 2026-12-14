@@ -1,6 +1,7 @@
 // «ذكّرني كل يوم» of «المسلم الجديد»'s plan (relay/w1/topics/newmuslim-premium.md B17 §1.3), behind
 // VITE_POLISH_NEWMUSLIM: one reminder a day at the reader's time (half an hour after Asr by default), whose whole text
 // is «اليوم {n}: {اسم الخطوة}» (no urging, no count), opening the plan.
+//   - None once the plan's last day is done (opened: store.ts `seen` has it), so «اليوم ٣٠» is not said day after day.
 //   - None while the plan is paused: no day of a pause has one, and pausing takes away those already pending (the app
 //     plans again at once, device.ts applyNmReminder, and at every open). None when the switch or the plan is off.
 //   - The plan has no dates (../store.ts: it moves only when the reader moves it), so each day's reminder names the day
@@ -17,6 +18,7 @@ import type { Ymd } from '../../../daily/prayer'
 import { addDays } from '../../../native/add-days'
 import { IOS_PENDING_LIMIT } from '../../../native/bells'
 import { isBell } from '../../../native/goal-budget'
+import { PLAN_DAYS } from '../data'
 import type { Plan } from '../store'
 import type { NmRemind } from './nm-remind-prefs'
 
@@ -44,6 +46,8 @@ export const clockAt = (day: Ymd, clock: string) => {
 
 export type NmPlanInput = {
   plan: Pick<Plan, 'on' | 'paused' | 'day'>
+  /** The plan's last day already opened (../store.ts `seen` has it): nothing more to remind of. */
+  lastSeen?: boolean
   remind: NmRemind
   /** «اليوم {n}: {اسم الخطوة}», made by the caller in the reader's language (nm-premium-model.ts reminderText). */
   text: string
@@ -59,6 +63,8 @@ export type NmPlanInput = {
 /** The reminders of the next days: none when off, when the plan is off, or on any day the plan is paused. */
 export function nmReminderAlerts(i: NmPlanInput): NmAlert[] {
   if (!i.remind.on || !i.plan.on || i.plan.paused || !i.text) return []
+  // the last day done: no «اليوم ٣٠» again and again
+  if (i.plan.day >= PLAN_DAYS && i.lastSeen) return []
   const now = i.now.getTime()
   const out: NmAlert[] = []
   for (let k = 0; k < (i.days ?? NM_REMIND_DAYS); k++) {
