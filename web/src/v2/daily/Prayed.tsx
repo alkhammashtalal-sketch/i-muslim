@@ -23,7 +23,7 @@ import { WIRD } from '../wird/strings'
 
 /** «أيام هذا الشهر التي أتممت فيها الخمس»: the month's days so far, those with all five marked lit; the others plain
  *  (never marked as missed). Shown once the month has one. */
-function MonthDays({ log, day }: { log: PrayedLog; day: string }) {
+export function MonthDays({ log, day }: { log: PrayedLog; day: string }) {
   const { lang } = useI18n()
   const W = WIRD[lang]
   const month = day.slice(0, 7)
@@ -48,14 +48,14 @@ function MonthDays({ log, day }: { log: PrayedLog; day: string }) {
 }
 
 /** The log's day now: from Fajr to Fajr at the saved place, else the device's calendar day. */
-function logDay(place: Place | null, now: Date): string {
+export function logDay(place: Place | null, now: Date): string {
   if (!place) return prayedDay(now)
   const prefs = loadPrayerPrefs()
   return prayedDay(now, place.timeZone, (ymd) => dayTimes(place, ymd, { method: prefs.method, asr: prefs.asr }).fajr)
 }
 
 /** A clock for the day's turn: every minute, and when the page is shown again. */
-function useMinute() {
+export function useMinute() {
   const [now, setNow] = useState(() => new Date())
   useEffect(() => {
     const tick = () => setNow(new Date())
