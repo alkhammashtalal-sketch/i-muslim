@@ -17,6 +17,9 @@ export type SeasonReminderText = {
   label: Record<SeasonId, string>
   when: Record<SeasonId, string>
   title: Record<SeasonId, string>
+  /** The evening before a day intended («نويتُ صيامه»): the notification's title, and its line when the calendar has none. */
+  intendTitle: string
+  intendLine: string
 }
 
 const BASE: Record<BaseLang, SeasonReminderText> = {
@@ -32,6 +35,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'مساء آخر يوم من ذي القعدة، بعد المغرب {min}',
     },
     title: { fastArafah: 'صيام يوم عرفة', fastAshura: 'صيام تاسوعاء وعاشوراء', fastShawwal: 'صيام ست من شوال', fastDhulHijjah: 'عشر ذي الحجة' },
+    intendTitle: 'صيام نويتَه',
+    intendLine: 'غدًا يوم نويتَ صيامه',
   },
   en: {
     fresh: 'New',
@@ -45,6 +50,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'The evening of the last day of Dhul-Qa’dah, {n} minutes after Maghrib',
     },
     title: { fastArafah: 'Fasting the Day of Arafah', fastAshura: 'Fasting Tasu’a and Ashura', fastShawwal: 'Fasting six days of Shawwal', fastDhulHijjah: 'The ten days of Dhul-Hijjah' },
+    intendTitle: 'A fast you intended',
+    intendLine: 'Tomorrow is a day you intended to fast',
   },
   ur: {
     fresh: 'نیا',
@@ -58,6 +65,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'ذو القعدہ کے آخری دن کی شام، مغرب کے {n} منٹ بعد',
     },
     title: { fastArafah: 'یومِ عرفہ کا روزہ', fastAshura: 'تاسوعا اور عاشورا کے روزے', fastShawwal: 'شوال کے چھ روزے', fastDhulHijjah: 'ذو الحجہ کے دس دن' },
+    intendTitle: 'آپ کی نیت کا روزہ',
+    intendLine: 'کل وہ دن ہے جس کے روزے کی آپ نے نیت کی',
   },
   id: {
     fresh: 'Baru',
@@ -71,6 +80,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'Malam hari terakhir Zulkaidah, {n} menit setelah Magrib',
     },
     title: { fastArafah: 'Puasa hari Arafah', fastAshura: 'Puasa Tasu’a dan Asyura', fastShawwal: 'Puasa enam hari Syawal', fastDhulHijjah: 'Sepuluh hari Zulhijah' },
+    intendTitle: 'Puasa yang Anda niatkan',
+    intendLine: 'Besok hari yang Anda niatkan untuk berpuasa',
   },
   ms: {
     fresh: 'Baharu',
@@ -84,6 +95,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'Petang hari terakhir Zulkaedah, {n} minit selepas Maghrib',
     },
     title: { fastArafah: 'Puasa hari Arafah', fastAshura: 'Puasa Tasu’a dan Asyura', fastShawwal: 'Puasa enam hari Syawal', fastDhulHijjah: 'Sepuluh hari Zulhijjah' },
+    intendTitle: 'Puasa yang anda niatkan',
+    intendLine: 'Esok hari yang anda niat untuk berpuasa',
   },
   tr: {
     fresh: 'Yeni',
@@ -97,6 +110,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'Zilkade’nin son günü akşamı, akşam namazından {n} dakika sonra',
     },
     title: { fastArafah: 'Arefe günü orucu', fastAshura: 'Tasua ve Aşure orucu', fastShawwal: 'Şevval’in altı günü orucu', fastDhulHijjah: 'Zilhicce’nin on günü' },
+    intendTitle: 'Niyet ettiğiniz oruç',
+    intendLine: 'Yarın oruç tutmaya niyet ettiğiniz gün',
   },
   fr: {
     fresh: 'Nouveau',
@@ -110,6 +125,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'Le soir du dernier jour de Dhou al-Qiʿda, {n} minutes après le Maghrib',
     },
     title: { fastArafah: 'Le jeûne du jour de ʿArafa', fastAshura: 'Le jeûne de Tasouʿa et ʿAchoura', fastShawwal: 'Le jeûne de six jours de Chawwal', fastDhulHijjah: 'Les dix jours de Dhou al-Hijja' },
+    intendTitle: 'Un jeûne que vous avez prévu',
+    intendLine: 'Demain, le jour que vous avez prévu de jeûner',
   },
   es: {
     fresh: 'Nuevo',
@@ -123,6 +140,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'La tarde del último día de Dhul Qa’da, {n} minutos después del Magrib',
     },
     title: { fastArafah: 'El ayuno del día de Arafah', fastAshura: 'El ayuno de Tasu’a y Ashura', fastShawwal: 'El ayuno de seis días de Shawwal', fastDhulHijjah: 'Los diez días de Dhul Hiyya' },
+    intendTitle: 'Un ayuno que te propusiste',
+    intendLine: 'Mañana es el día que te propusiste ayunar',
   },
   bn: {
     fresh: 'নতুন',
@@ -136,6 +155,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'যিলকদের শেষ দিনের সন্ধ্যায়, মাগরিবের {n} মিনিট পরে',
     },
     title: { fastArafah: 'আরাফার দিনের রোজা', fastAshura: 'তাসুআ ও আশুরার রোজা', fastShawwal: 'শাওয়ালের ছয় রোজা', fastDhulHijjah: 'যিলহজের দশ দিন' },
+    intendTitle: 'আপনার নিয়তের রোজা',
+    intendLine: 'আগামীকাল সেই দিন, যেদিন রোজার নিয়ত করেছেন',
   },
   hi: {
     fresh: 'नया',
@@ -149,6 +170,8 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
       fastDhulHijjah: 'ज़ुल-क़ादा के आख़िरी दिन की शाम, मग़रिब के {n} मिनट बाद',
     },
     title: { fastArafah: 'अरफ़ा के दिन का रोज़ा', fastAshura: 'तासूआ और आशूरा के रोज़े', fastShawwal: 'शव्वाल के छह रोज़े', fastDhulHijjah: 'ज़ुल-हिज्जा के दस दिन' },
+    intendTitle: 'आपकी नीयत का रोज़ा',
+    intendLine: 'कल वह दिन है जिसके रोज़े की आपने नीयत की',
   },
 }
 

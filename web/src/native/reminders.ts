@@ -220,6 +220,23 @@ export function fastNotice(day: Ymd, offset: number, on: Pick<ExtraReminders, 'f
   return { kind, lines: line.sighting ? [line.text, line.sighting] : [line.text] }
 }
 
+/** The evening before a day the person intends to fast (B16, «نويتُ صيامه»): the calendar's «غدًا…» line of that day
+ *  when it has one, or «غدًا يوم نويتَ صيامه»; after Maghrib by the seasons' minutes; never before a day «لا يُصام». It
+ *  takes the seasons' slot: planAlerts says it only on an evening with no other fasting reminder. */
+export function intendedReminder(day: Ymd, t: Pick<DayTimes, 'maghrib'>, r: ExtraReminders | undefined, lang: string, offset: number, intended: readonly string[]): ReminderAlert | null {
+  const tomorrow = nextDay(day)
+  const key = `${tomorrow.y}-${String(tomorrow.m).padStart(2, '0')}-${String(tomorrow.d).padStart(2, '0')}`
+  if (!intended.includes(key)) return null
+  const fd = fastDayYmd(tomorrow, offset)
+  if (fd?.kind === 'not') return null
+  const L = (SEASON_REMINDER_TEXT as Record<string, unknown>)[lang] ? lang : 'ar'
+  const st = SEASON_REMINDER_TEXT[L as keyof typeof SEASON_REMINDER_TEXT]
+  const line = tomorrowLine(fd, weekday(tomorrow), ((FAST as Record<string, unknown>)[L] ? L : 'ar') as keyof typeof FAST)
+  const at = t.maghrib.getTime() + (r?.fastSeasonMin ?? EXTRA_DEFAULTS.fastSeasonMin) * 60_000
+  if (!Number.isFinite(at)) return null
+  return { kind: SEASON_KIND, at, title: st.intendTitle, body: line?.text ?? st.intendLine, url: '/today/calendar' }
+}
+
 /** The reminders of one civil day of the place, after `now` (the planner keeps the 64). */
 export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'>, r: ExtraReminders, lang: string, hijriOffset: number, source: ReminderHadiths = REMINDER_HADITHS): ReminderAlert[] {
   const s = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar

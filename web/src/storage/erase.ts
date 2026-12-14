@@ -32,6 +32,8 @@ export const ACTIVITY_KEYS: readonly string[] = [
   'muslim.adhkar.focus.v1', // today's place in the adhkar's reading mode
   'muslim.goals.v1',
   'muslim.home.cards.v1', // «يومك»: the cards' order, shown and hidden, sizes
+  'muslim.myEvents.v1', // «مناسباتي» (B16, native/my-calendar.ts): the person's occasions
+  'muslim.myFasts.v1', // «صيامي» (B16): the days fasted, and «قضاء رمضان»
   'muslim.prayed.v1', // «صليت»
   'muslim.qada.v1',
   'muslim.shortcuts.order.v1', // «يومك»: the buttons' order

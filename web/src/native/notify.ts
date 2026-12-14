@@ -17,6 +17,8 @@ import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
 import { planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
+import { anyEventAlert, type MyEvents } from './my-calendar'
+import { eventWords } from './my-calendar-strings'
 import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
@@ -29,7 +31,7 @@ import { anyOccasionOn, OCCASION_IDS, occasionOn, type OccasionPrefs } from './o
 import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
-import { budgetPlan } from './goal-budget'
+import { budgetPlan, PRAYER_FLOOR_DAYS } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'> & {
@@ -44,7 +46,10 @@ export const PAST_MARGIN_MS = 5_000
 /** The bells, the portion reminder, (add-on 0072-add18 §2) the morning and evening adhkar reminders, (add-on
  *  0072-add30 §5) the optional reminders: Friday, the fasting days, the Name of the day, and (add-on 0072-add68 §3) the
  *  alert before the five prayers, and (add-on 0072-add160 §ب10) the gentle reminders of the calendar's seasons. */
-export type AlertPrefs = { bells: string[]; ward: boolean; adhkar?: AdhkarReminders; extra?: ExtraReminders; pre?: PreAlert; iqama?: AdhanPrefs['iqama']; occasions?: OccasionPrefs; wird?: WirdReminder; stories?: StoryPrefs }
+export type AlertPrefs = { bells: string[]; ward: boolean; adhkar?: AdhkarReminders; extra?: ExtraReminders; pre?: PreAlert; iqama?: AdhanPrefs['iqama']; occasions?: OccasionPrefs; wird?: WirdReminder; stories?: StoryPrefs; calendar?: CalendarAlerts }
+/** B16 (VITE_POLISH_CALENDAR, device.ts prefsOf): the person's occasions and the days they intend to fast. With it the
+ *  plan keeps the prayers' floor (goal-budget.ts PRAYER_FLOOR_DAYS) before any other alert. */
+export type CalendarAlerts = { events: MyEvents; intended: string[] }
 export type AlertContext = {
   place: Place | null
   method: Method
@@ -71,7 +76,7 @@ export type AlertContext = {
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
-const anyOn = (p: AlertPrefs) => p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on || !!p.iqama?.on || anyOccasionOn(p.occasions) || !!p.wird?.on || storyOn(p.stories)
+const anyOn = (p: AlertPrefs) => anyEventAlert(p.calendar?.events) || !!p.calendar?.intended.length || p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on || !!p.iqama?.on || anyOccasionOn(p.occasions) || !!p.wird?.on || storyOn(p.stories)
 
 /** Every alert switch that is on, one key each: a bell, the portion reminder, each adhkar reminder, each optional
  *  reminder, the alert before the prayers, the iqama, each season, the wird, each type of «قصة وفائدة». Some key here
@@ -85,6 +90,8 @@ export function switchesOn(p: AlertPrefs | undefined): Set<string> {
   if (p.adhkar?.evening) on.add('adhkar:evening')
   for (const k of REMINDER_KINDS) if (p.extra?.[k]) on.add(`extra:${k}`)
   for (const k of SEASON_IDS) if (p.extra?.[k]) on.add(`extra:${k}`)
+  for (const e of p.calendar?.events.list ?? []) if (e.remind !== 'none') on.add(`event:${e.id}`)
+  for (const d of p.calendar?.intended ?? []) on.add(`intend:${d}`)
   if (p.pre?.on) on.add('pre')
   if (p.iqama?.on) on.add('iqama')
   for (const id of OCCASION_IDS) if (occasionOn(p.occasions, id)) on.add(`occasion:${id}`)
@@ -127,7 +134,7 @@ const ANDROID_ICON = { smallIcon: 'ic_stat_muslim', iconColor: '#1E3A6B' }
 // The alert before a prayer (add-on 0072-add68 §3) takes the reminders' quiet sound: the prayer's own sound (the adhan
 // when chosen) stays for its entry.
 const soundKind = (k: PlannedAlert['kind']): AlertSoundKind =>
-  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || k === SEASON_KIND || isPreKind(k) || isIqamaKind(k) || k === 'occasion' || k === 'wird' || k === 'story' ? 'adhkar' : 'prayer'
+  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || k === SEASON_KIND || k === 'myEvent' || isPreKind(k) || isIqamaKind(k) || k === 'occasion' || k === 'wird' || k === 'story' ? 'adhkar' : 'prayer'
 
 /** The alert's sound; on Android, with the switch on, the five entries' own high-importance channel for that sound. */
 const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang = 'ar') => {
@@ -275,7 +282,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now }) : []
+  const plan = settingsOn && ctx.place ? planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now, ...(prefs.calendar ? { events: prefs.calendar.events, eventWords: eventWords(ctx.lang), intended: prefs.calendar.intended, bellFloorDays: PRAYER_FLOOR_DAYS } : {}) }) : []
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
   // The suhoor's notifications (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's
   // alarms below are set from `plan` alone.
