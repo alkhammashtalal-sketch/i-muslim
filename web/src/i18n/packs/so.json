@@ -3061,6 +3061,27 @@
   "notifyLeave": "Waa waqtigii loo bixi lahaa {m} · qiyaastii {d} lugta",
   "notifyJumua": "Masjidka Jimcaha: {m} · qiyaastii {d} lugta"
  },
+ "web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT": {
+  "changePlace": "Beddel goobta",
+  "distanceSub": "Inta u dhaxaysa adiga iyo Makka",
+  "decEast": "{d}° bari",
+  "decWest": "{d}° galbeed",
+  "decZero": "Ka yar hal darajo",
+  "decSub": "Farqiga jiheeyaha, si toos ah ayaa loo saxaa",
+  "sunKicker": "Jiheeye la'aan",
+  "sunTitle": "Qorraxda korka Kacbada",
+  "sunBody": "Sannadkii laba jeer qorraxdu waxay si sax ah uga gudubtaa korka Kacbada. Daqiiqaddaas u jeeso qorraxda oo waxaad u jeeddaa qiblada, hooska ul kasta oo taagan wuxuu tilmaamaa dhinaca ka soo horjeeda.",
+  "sunNext": "Kan xiga",
+  "sunThen": "Kadib",
+  "sunUnseen": "Waqtigaas qorraxda lagama arko meesha aad joogto",
+  "makkahTime": "waqtiga Makka",
+  "remind": "I xusuusi ka hor",
+  "remindSub": "Maalin ka hor, iyo toban daqiiqo ka hor",
+  "noPlaceTitle": "Dooro goobtaada si aan u xisaabinno qiblada",
+  "noPlaceSub": "Jihada waxaa lagu xisaabiyaa taleefankaaga; goobtaadu nama soo gaarto.",
+  "notifyEve": "Berri saacadda {time} qorraxdu waxay ka gudbaysaa korka Kacbada. Markaas u jeeso oo waxaad u jeeddaa qiblada.",
+  "notifyTen": "Toban daqiiqo kadib qorraxdu waxay ka gudbaysaa korka Kacbada. Markaas u jeeso oo waxaad u jeeddaa qiblada."
+ },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Shahaadada",
   "steps.shahada.body": "Qofku wuxuu Islaamka ku galaa inuu marag ka furo in aanu jirin ilaah xaq lagu caabudo oo aan Allaah ahayn, iyo in Muxammad yahay Rasuulka Allaah. Tan hore macnaheedu waa: ma jiro cid xaq loogu caabudo oo aan ahayn Allaah keligiis. Tan labaad macnaheedu waa: Muxammad waa addoonka Allaah iyo Rasuulkiisa loo diray dadka oo dhan, waxaanan raacnaa wixii uu la yimid.",

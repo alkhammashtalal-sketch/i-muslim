@@ -10,7 +10,7 @@
 // Without a sensor (no reading within two seconds): the degrees and «اتجه X° من الشمال». Nothing leaves the phone.
 // Reply 0043-add6: the «سماء» compass below; facing the qibla (|turn| < 5°) glows, with one light tap on entering it
 // (@capacitor/haptics in the app), not again until the phone has turned more than 8° away and come back.
-import { memo, useEffect, useId, useRef, useState } from 'react'
+import { lazy, memo, Suspense, useEffect, useId, useRef, useState } from 'react'
 import { askCompassPermission, headingFromNative, norm360, qiblaBearing, smoothHeading, trueFromAndroidAlpha, trueFromIosHeading, turnBy, weakCalibration } from '../../daily/qibla'
 import { tapLight } from '../../native/haptics'
 import { isAndroid, isNative } from '../../native/platform'
@@ -23,7 +23,24 @@ import { TODAY } from './strings-today'
 
 type Sensor = 'idle' | 'on' | 'denied' | 'none'
 
+// «القبلة» in the premium design (relay/w1/topics/qibla-premium.md B20 and its addendum 15 Dec 01:10), in a build with
+// VITE_POLISH_QIBLA=on only: the same compass below (Compass, DialArt, KaabaArt, the glow and the tap) on Gemini's sunset
+// sky, the distance and the declination tiles, «بلا بوصلة: الشمس فوق الكعبة» with «ذكّرني قبلها», and the card without a
+// place (polish/qibla/QiblaPremium.tsx). Off, the branch is dead code and its chunk is not in the build; the screen below
+// is as it was.
+const Premium = import.meta.env.VITE_POLISH_QIBLA === 'on' ? lazy(() => import('../polish/qibla/QiblaPremium')) : null
+
 export function Qibla() {
+  if (import.meta.env.VITE_POLISH_QIBLA === 'on' && Premium)
+    return (
+      <Suspense fallback={null}>
+        <Premium />
+      </Suspense>
+    )
+  return <QiblaScreen />
+}
+
+function QiblaScreen() {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const [place, setPlace] = usePlace()
@@ -374,7 +391,7 @@ const PointerArt = memo(function PointerArt({ id }: { id: string }) {
 
 /** The compass: the dial turns with the phone (−heading), the Kaaba sits on the bearing, the pointer shows the turn
  *  (bearing − heading); the small mark at the top is the phone's direction. */
-function Compass({ bearing, heading, aligned }: { bearing: number; heading: number; aligned: boolean }) {
+export function Compass({ bearing, heading, aligned }: { bearing: number; heading: number; aligned: boolean }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const id = `qc${useId().replace(/[^a-zA-Z0-9]/g, '')}`

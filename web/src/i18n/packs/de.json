@@ -3141,6 +3141,27 @@
   "notifyLeave": "Zeit, zur {m} aufzubrechen · etwa {d} zu Fuß",
   "notifyJumua": "Freitagsmoschee: {m} · etwa {d} zu Fuß"
  },
+ "web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT": {
+  "changePlace": "Ort ändern",
+  "distanceSub": "Zwischen Ihnen und Mekka",
+  "decEast": "{d}° Ost",
+  "decWest": "{d}° West",
+  "decZero": "Weniger als ein Grad",
+  "decSub": "Kompassabweichung, automatisch korrigiert",
+  "sunKicker": "Ohne Kompass",
+  "sunTitle": "Die Sonne über der Kaaba",
+  "sunBody": "Zweimal im Jahr zieht die Sonne genau über die Kaaba. In diesem Augenblick wenden Sie sich der Sonne zu und sind der Qibla zugewandt; der Schatten jedes senkrecht stehenden Stabes zeigt in die Gegenrichtung.",
+  "sunNext": "Als Nächstes",
+  "sunThen": "Danach",
+  "sunUnseen": "Bei Ihnen ist die Sonne zu dieser Zeit nicht zu sehen",
+  "makkahTime": "Mekka-Zeit",
+  "remind": "Vorher erinnern",
+  "remindSub": "Einen Tag vorher und zehn Minuten vorher",
+  "noPlaceTitle": "Legen Sie Ihren Ort fest, um die Qibla zu berechnen",
+  "noPlaceSub": "Die Richtung wird auf Ihrem Telefon berechnet; Ihr Standort erreicht uns nicht.",
+  "notifyEve": "Morgen um {time} zieht die Sonne über die Kaaba. Wenden Sie sich ihr dann zu, und Sie sind der Qibla zugewandt.",
+  "notifyTen": "In zehn Minuten zieht die Sonne über die Kaaba. Wenden Sie sich ihr dann zu, und Sie sind der Qibla zugewandt."
+ },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Die Schahada",
   "steps.shahada.body": "Ein Mensch tritt in den Islam ein, indem er bezeugt, dass es keine Gottheit gibt außer Allah und dass Muhammad der Gesandte Allahs ist. Das Erste bedeutet: Niemand wird zu Recht angebetet außer Allah allein. Das Zweite bedeutet: Muhammad ist der Diener Allahs und Sein Gesandter an alle Menschen, und wir folgen dem, was er gebracht hat.",

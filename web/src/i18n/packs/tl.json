@@ -3116,6 +3116,27 @@
   "notifyLeave": "Oras nang umalis papunta sa {m} · mga {d} lakad",
   "notifyJumua": "Masjid ng Biyernes: {m} · mga {d} lakad"
  },
+ "web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT": {
+  "changePlace": "Palitan ang lugar",
+  "distanceSub": "Sa pagitan mo at ng Makkah",
+  "decEast": "{d}° silangan",
+  "decWest": "{d}° kanluran",
+  "decZero": "Wala pang isang digri",
+  "decSub": "Diperensiya ng kompas, awtomatikong itinatama",
+  "sunKicker": "Nang walang kompas",
+  "sunTitle": "Ang araw sa ibabaw ng Ka'bah",
+  "sunBody": "Dalawang beses sa isang taon, dumaraan ang araw nang eksakto sa ibabaw ng Ka'bah. Sa sandaling iyon, humarap sa araw at nakaharap ka sa qiblah, at ang anino ng anumang patayong patpat ay tumuturo sa kabilang direksyon.",
+  "sunNext": "Susunod",
+  "sunThen": "Pagkatapos",
+  "sunUnseen": "Hindi makikita ang araw sa kinaroroonan mo sa oras na iyon",
+  "makkahTime": "oras sa Makkah",
+  "remind": "Paalalahanan ako bago nito",
+  "remindSub": "Isang araw bago, at sampung minuto bago",
+  "noPlaceTitle": "Itakda ang iyong lugar para makalkula ang qiblah",
+  "noPlaceSub": "Kinakalkula ang direksyon sa iyong telepono; hindi umaabot sa amin ang iyong lokasyon.",
+  "notifyEve": "Bukas nang {time}, dadaan ang araw sa ibabaw ng Ka'bah. Humarap ka rito sa oras na iyon at nakaharap ka sa qiblah.",
+  "notifyTen": "Sa loob ng sampung minuto, dadaan ang araw sa ibabaw ng Ka'bah. Humarap ka rito sa oras na iyon at nakaharap ka sa qiblah."
+ },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Ang Shahādah",
   "steps.shahada.body": "Pumapasok ang tao sa Islām sa pagsaksi na walang diyos maliban kay Allāh at na si Muḥammad ay Sugo ni Allāh. Ang una ay nangangahulugang walang karapat-dapat sambahin nang totoo maliban kay Allāh lamang. Ang ikalawa ay nangangahulugang si Muḥammad ay alipin ni Allāh at Kanyang Sugo sa lahat ng tao, at sinusunod natin ang dinala niya.",

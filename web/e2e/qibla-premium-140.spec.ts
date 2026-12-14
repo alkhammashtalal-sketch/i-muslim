@@ -1,0 +1,329 @@
+// «القبلة» in the premium design (relay/w1/topics/qibla-premium.md B20 and its addendum 15 Dec 01:10;
+// web/src/v2/polish/qibla), on a build with VITE_POLISH_QIBLA=on, in Chrome at the iPhone 17 Pro Max's and the SE's
+// sizes (Playwright, not the simulator: so named in the shots, «ليس محاكي»), by day (14:00) and by night (22:00):
+//   1 the compass states in the browser: no sensor (no reading in 2 s), the compass refused, a weak calibration, facing
+//     the qibla (the gold glow and its dot), with the place row, the sky, the tiles, the Sun's card and its switch;
+//   2 no place: «حدّد مكانك لنحسب القبلة» with its two buttons, and the Sun's card in Makkah's time;
+//   3 widths 320 and 390 in ar, en and ur: nothing wider than the screen, text ≥ 13 px, targets ≥ 44, ink centred;
+//   4 «تقليل الحركة»: no transition on the compass's glow, the page without its slide;
+//   nothing under the clock or the island (the title and the back button below the status area) in every test.
+// SHOTS=<dir> saves each scene; the ink measures go to <dir>/ink.txt.
+//   cd web && VITE_POLISH_QIBLA=on npx vite build --mode native --outDir <on> && npx vite preview --mode native --outDir <on> --port <p>
+//   BASE_URL=http://localhost:<p> SHOTS=<dir> npx playwright test e2e/qibla-premium-140.spec.ts --project=mobile
+import fs from 'node:fs'
+import path from 'node:path'
+import { expect, test, type Page } from '@playwright/test'
+import { inkCentred, type Ink } from './helpers/ink'
+
+test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
+test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
+test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.setTimeout(300_000)
+
+const SHOTS = process.env.SHOTS ?? ''
+type Device = { key: string; w: number; h: number; safe: number; bottom: number }
+const DEVICES: Device[] = [
+  { key: 'iphone-17-pro-max', w: 440, h: 956, safe: 62, bottom: 34 },
+  { key: 'iphone-se', w: 375, h: 667, safe: 20, bottom: 0 },
+]
+const TIMES = { day: '2026-12-14T14:00:00+03:00', night: '2026-12-14T22:00:00+03:00' } as const
+const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'gps' }
+/** The magnetic heading that faces the qibla in Riyadh (243.9° true − the WMM2025 declination 3.1° east). */
+const FACING = 240.8
+
+type Sensor = 'none' | 'denied' | 'weak' | 'facing' | 'turning'
+type Seed = { place?: boolean; sensor?: Sensor; remind?: boolean; reduced?: boolean }
+
+const INK: string[] = []
+test.afterAll(() => {
+  if (!SHOTS || !INK.length) return
+  fs.mkdirSync(SHOTS, { recursive: true })
+  fs.appendFileSync(path.join(SHOTS, 'ink.txt'), `${INK.join('\n')}\n`)
+})
+
+async function open(page: Page, d: Device, lang: string, at: keyof typeof TIMES, seed: Seed = {}) {
+  await page.setViewportSize({ width: d.w, height: d.h })
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: d.safe, bottom: d.bottom, left: 0, right: 0 } } as never)
+  if (seed.reduced) await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.clock.setFixedTime(new Date(TIMES[at]))
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  const store: Record<string, string> = {
+    'muslim.welcome.v1': '1',
+    'imuslim.settings.v1': JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }),
+  }
+  if (seed.place !== false) store['muslim.place.v1'] = JSON.stringify(PLACE)
+  if (seed.remind) store['imuslim.qibla.remind.v1'] = JSON.stringify({ on: true })
+  await page.addInitScript(
+    ([s, sensor, facing]) => {
+      ;(globalThis as { __qiblaRemindersHere?: boolean }).__qiblaRemindersHere = true
+      if (!sessionStorage.getItem('qp-seeded')) {
+        sessionStorage.setItem('qp-seeded', '1')
+        for (const [k, v] of Object.entries(s as Record<string, string>)) localStorage.setItem(k, v)
+      }
+      // the browser's compass as iOS Safari gives it: the permission, then webkitCompassHeading (magnetic) and its accuracy
+      if (sensor === 'none') return
+      const D = window.DeviceOrientationEvent as unknown as { requestPermission?: () => Promise<string> }
+      D.requestPermission = async () => (sensor === 'denied' ? 'denied' : 'granted')
+      if (sensor === 'denied') return
+      const add = window.addEventListener.bind(window)
+      window.addEventListener = ((type: string, fn: EventListenerOrEventListenerObject, o?: AddEventListenerOptions) => {
+        add(type, fn, o)
+        if (type !== 'deviceorientation') return
+        const h = sensor === 'turning' ? (facing as number) - 12 : (facing as number)
+        const acc = sensor === 'weak' ? 35 : 5
+        const tick = () => {
+          const e = new Event('deviceorientation')
+          Object.defineProperties(e, { alpha: { value: null }, webkitCompassHeading: { value: h }, webkitCompassAccuracy: { value: acc } })
+          window.dispatchEvent(e)
+        }
+        for (let i = 0; i < 40; i++) setTimeout(tick, 20 + i * 25)
+      }) as typeof window.addEventListener
+    },
+    [store, seed.sensor ?? 'none', FACING] as const,
+  )
+  await page.goto('/today/qibla')
+  await expect(page.getByTestId('qp-page')).toBeVisible({ timeout: 90_000 })
+  if (seed.place !== false) await expect(page.getByTestId('qp-page')).toHaveAttribute('data-light', at === 'night' ? 'night' : /^(?!night)/)
+  await settle(page)
+}
+async function settle(page: Page) {
+  await page.evaluate(() => document.fonts.ready)
+  await page.waitForTimeout(700)
+}
+async function start(page: Page) {
+  await page.getByTestId('qp-start').click()
+  await page.waitForTimeout(1600)
+}
+async function ink(page: Page, name: string, sel: string, axes: 'y' | 'both') {
+  if (!(await page.locator(sel).count())) return []
+  const r = await inkCentred(page, page.locator(sel), axes)
+  for (const x of r.all as Ink[])
+    INK.push(`${name} ${sel} «${x.label}» above/under ${x.above.toFixed(2)}/${x.under.toFixed(2)} start/end ${x.start.toFixed(2)}/${x.end.toFixed(2)} h ${x.h}${x.off ? ' OFF' : ''}`)
+  return r.bad
+}
+async function inkAll(page: Page, tag: string) {
+  return [
+    ...(await ink(page, tag, '.qp-change', 'both')),
+    ...(await ink(page, tag, '.qp-hint', 'both')),
+    ...(await ink(page, tag, '.pe-cta', 'both')),
+    ...(await ink(page, tag, '.pe-cta2', 'both')),
+  ]
+}
+async function shot(page: Page, name: string) {
+  if (!SHOTS) return
+  fs.mkdirSync(SHOTS, { recursive: true })
+  await page.screenshot({ path: path.join(SHOTS, `${name}-ليس-محاكي.png`) })
+}
+const toView = (page: Page, testId: string) => page.getByTestId(testId).first().evaluate((x) => x.scrollIntoView({ block: 'center' }))
+
+/** Nothing under the clock and the island: the title and the back button below the status area. */
+async function clearOfTop(page: Page, d: { safe: number }) {
+  await page.evaluate(() => (document.querySelector('.dt-screen') as HTMLElement | null)?.scrollTo(0, 0))
+  await page.waitForTimeout(120)
+  const title = await page.locator('[data-testid="painted-header"] h1').first().boundingBox()
+  expect(title!.y, 'the title under the status bar').toBeGreaterThanOrEqual(d.safe)
+  const back = await page.locator('.ph-back').first().boundingBox()
+  expect(back!.y, 'the back button under the status bar').toBeGreaterThanOrEqual(d.safe)
+}
+/** Every text at least 13 px; every target at least 44. */
+async function sizes(page: Page) {
+  const small = await page.locator('.pe-main').evaluate((main) => {
+    const out: string[] = []
+    for (const el of main.querySelectorAll<HTMLElement>('*')) {
+      if (el.closest('svg') || !el.getClientRects().length || el.closest('.sr-only')) continue
+      if (![...el.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim())) continue
+      const st = getComputedStyle(el)
+      if (st.visibility === 'hidden') continue
+      if (parseFloat(st.fontSize) < 12.99) out.push(`${el.className} ${st.fontSize} «${el.textContent!.trim().slice(0, 20)}»`)
+    }
+    return out
+  })
+  expect(small, 'text under 13 px').toEqual([])
+  const tiny = await page
+    .locator('.pe-cta, .pe-cta2, .qp-change, .qp-sw, .ph-back')
+    .evaluateAll((els) => els.filter((e) => e.getClientRects().length).map((e) => [e.className, e.getBoundingClientRect()]).filter(([, r]) => (r as DOMRect).height < 43.5 || (r as DOMRect).width < 43.5).map(([c, r]) => `${c} ${(r as DOMRect).width}×${(r as DOMRect).height}`))
+  expect(tiny, 'targets under 44').toEqual([])
+}
+/** Nothing wider than the screen. */
+async function fits(page: Page) {
+  const r = await page.evaluate(() => {
+    const vw = document.documentElement.clientWidth
+    const wide: string[] = []
+    for (const el of document.querySelectorAll<HTMLElement>('.pe-main *')) {
+      if (el.closest('svg') || !el.getClientRects().length || el.closest('.sr-only')) continue
+      const b = el.getBoundingClientRect()
+      if (b.right > vw + 0.5 || b.left < -0.5) wide.push(`${el.className} ${b.left.toFixed(1)}–${b.right.toFixed(1)}`)
+    }
+    return wide.slice(0, 12)
+  })
+  expect(r, 'wider than the screen').toEqual([])
+}
+/** The approved compass is there, with its Kaaba drawn by the app. */
+async function compassThere(page: Page) {
+  const svg = page.locator('[data-testid="qp-sky"] svg.dt-compass')
+  await expect(svg).toHaveCount(1)
+  await expect(svg).toHaveAttribute('viewBox', '-14 0 348 356')
+  // the sky behind it: the delivered image, cover at centre 30%
+  const bg = await page.getByTestId('qp-sky').evaluate((x) => getComputedStyle(x))
+  expect(await page.getByTestId('qp-sky').evaluate((x) => getComputedStyle(x).backgroundImage)).toMatch(/qibla_sky.*\.jpg/)
+  expect(await page.getByTestId('qp-sky').evaluate((x) => getComputedStyle(x).backgroundPosition)).toBe('50% 30%')
+  void bg
+}
+
+for (const d of DEVICES)
+  for (const lang of ['ar', 'en'] as const)
+    for (const at of ['day', 'night'] as const) {
+      const tag = `${d.key}-${lang}-${at}`
+
+      test(`1 the screen ${tag}: the place row, the compass on the sky, the tiles, the Sun's card; no sensor in the browser`, async ({ page }) => {
+        await open(page, d, lang, at, { sensor: 'none', remind: at === 'night' })
+        await clearOfTop(page, d)
+        await compassThere(page)
+        await expect(page.getByTestId('qp-placerow')).toContainText(lang === 'ar' ? 'غيّر المكان' : 'Change place')
+        await expect(page.getByTestId('qp-north')).toContainText(lang === 'ar' ? '٢٤٤° من الشمال' : '244° from north')
+        await expect(page.getByTestId('qp-advice')).toContainText(lang === 'ar' ? 'اتجه ٢٤٤° من الشمال' : 'Face 244° from north')
+        await expect(page.getByTestId('qp-start')).toBeVisible()
+        await expect(page.getByTestId('qp-distance')).toContainText(lang === 'ar' ? '٧٩٠ كم' : '790 km')
+        await expect(page.getByTestId('qp-declination')).toContainText(lang === 'ar' ? '٣° شرقًا' : '3° east')
+        await shot(page, `screen-${tag}-1-top`)
+        await sizes(page)
+        await fits(page)
+        expect(await inkAll(page, tag), `${tag}: centred by ink`).toEqual([])
+        // the Sun's card: the stick in the sand, the two moments in the phone's time, the switch
+        await toView(page, 'qp-sun')
+        await settle(page)
+        await expect(page.getByTestId('qp-sunimg')).toBeVisible()
+        expect(await page.getByTestId('qp-sunimg').evaluate((x) => (x as HTMLImageElement).naturalWidth)).toBe(1500)
+        await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? '٢٨ مايو ٢٠٢٧' : 'May 28, 2027')
+        await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? '١٢:١٨' : '12:18')
+        await expect(page.getByTestId('qp-moment-1')).toContainText(lang === 'ar' ? '١٦ يوليو ٢٠٢٧' : 'July 16, 2027')
+        await expect(page.getByTestId('qp-moment-1')).toContainText(lang === 'ar' ? '١٢:٢٧' : '12:27')
+        await expect(page.getByTestId('qp-remind-switch')).toHaveAttribute('aria-checked', at === 'night' ? 'true' : 'false')
+        await shot(page, `screen-${tag}-2-sun`)
+        await toView(page, 'qp-accuracy')
+        await settle(page)
+        await shot(page, `screen-${tag}-3-accuracy`)
+        // no sensor: after the tap and two seconds, the degrees stay and the button goes
+        await page.evaluate(() => (document.querySelector('.dt-screen') as HTMLElement | null)?.scrollTo(0, 0))
+        await page.getByTestId('qp-start').click()
+        await page.waitForTimeout(2600)
+        await expect(page.getByTestId('qp-start')).toHaveCount(0)
+        await expect(page.getByTestId('qp-advice')).toContainText(lang === 'ar' ? 'اتجه ٢٤٤° من الشمال' : 'Face 244° from north')
+      })
+
+      test(`2 facing the qibla ${tag}: the gold advice and its dot, the glow, the reading`, async ({ page }) => {
+        await open(page, d, lang, at, { sensor: 'facing' })
+        await start(page)
+        await expect(page.getByTestId('qp-compass-card')).toHaveClass(/is-ok/)
+        await expect(page.getByTestId('qp-advice')).toContainText(lang === 'ar' ? 'أنت مستقبل القبلة' : 'You are facing the qibla')
+        await expect(page.locator('.qp-okdot')).toHaveCount(1)
+        expect(await page.locator('.qp-sky .dt-compass').evaluate((x) => getComputedStyle(x).filter)).toMatch(/drop-shadow/)
+        await expect(page.locator('svg.dt-compass-aligned')).toHaveCount(1)
+        await expect(page.getByTestId('qp-flat')).toBeVisible()
+        await shot(page, `facing-${tag}`)
+        await clearOfTop(page, d)
+        await sizes(page)
+        await fits(page)
+        expect(await inkAll(page, `${tag}-facing`), `${tag}: centred by ink`).toEqual([])
+      })
+    }
+
+test.describe('the compass states and the place', () => {
+  const d = DEVICES[0]
+  for (const lang of ['ar', 'en', 'ur'] as const) {
+    test(`turning ${lang}: «أدِر جوالك قليلًا…» in lapis, the reading, «ضع الجوال مسطحًا»`, async ({ page }) => {
+      await open(page, d, lang, 'day', { sensor: 'turning' })
+      await start(page)
+      await expect(page.getByTestId('qp-compass-card')).not.toHaveClass(/is-ok/)
+      await expect(page.getByTestId('qp-advice')).not.toHaveClass(/is-ok/)
+      await expect(page.locator('.qp-hnow')).toBeVisible()
+      await expect(page.getByTestId('qp-calibrate')).toHaveCount(0)
+      await shot(page, `turning-${lang}`)
+      await sizes(page)
+      await fits(page)
+    })
+    test(`refused ${lang}: «لم يُسمح بالبوصلة…», the degrees and the button again`, async ({ page }) => {
+      await open(page, d, lang, 'day', { sensor: 'denied' })
+      await page.getByTestId('qp-start').click()
+      await expect(page.getByTestId('qp-denied')).toBeVisible()
+      await expect(page.getByTestId('qp-start')).toBeVisible()
+      await shot(page, `denied-${lang}`)
+      await sizes(page)
+      await fits(page)
+    })
+    test(`weak calibration ${lang}: the calibration line in its own pill`, async ({ page }) => {
+      await open(page, d, lang, 'day', { sensor: 'weak' })
+      await start(page)
+      await expect(page.getByTestId('qp-calibrate')).toBeVisible()
+      await expect(page.getByTestId('qp-calibrate')).toHaveAttribute('role', 'status')
+      await shot(page, `calibrate-${lang}`)
+      await sizes(page)
+      await fits(page)
+      expect(await ink(page, `calibrate-${lang}`, '.qp-hint', 'both')).toEqual([])
+    })
+    for (const at of ['day', 'night'] as const)
+      test(`no place ${lang} ${at}: the card with its two buttons, the Sun's card in Makkah time`, async ({ page }) => {
+        await open(page, d, lang, at, { place: false })
+        await expect(page.getByTestId('qp-noplace')).toBeVisible()
+        await expect(page.getByTestId('qp-compass-card')).toHaveCount(0)
+        await expect(page.getByTestId('qp-use-location')).toBeVisible()
+        await expect(page.getByTestId('qp-search-city')).toBeVisible()
+        await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? 'بتوقيت مكة' : lang === 'en' ? 'Makkah time' : 'مکہ کے وقت سے')
+        await clearOfTop(page, d)
+        await shot(page, `noplace-${lang}-${at}-1`)
+        await sizes(page)
+        await fits(page)
+        expect(await inkAll(page, `noplace-${lang}-${at}`)).toEqual([])
+        await toView(page, 'qp-sun')
+        await settle(page)
+        await shot(page, `noplace-${lang}-${at}-2-sun`)
+        // «ابحث عن مدينة» opens the place sheet with its search and GeoNames
+        await page.getByTestId('qp-search-city').click()
+        const sheet = page.getByRole('dialog')
+        await expect(sheet).toBeVisible()
+        await expect(sheet.locator('input[type="search"]')).toBeVisible()
+        await expect(sheet.locator('.dt-attrib a')).toHaveAttribute('href', 'https://www.geonames.org/')
+      })
+  }
+  test('«غيّر المكان» opens the place sheet', async ({ page }) => {
+    await open(page, d, 'ar', 'day', {})
+    await page.getByTestId('qp-change').click()
+    await expect(page.getByRole('dialog')).toBeVisible()
+  })
+})
+
+test.describe('widths 320 and 390', () => {
+  for (const w of [320, 390])
+    for (const lang of ['ar', 'en', 'ur'] as const)
+      test(`${w} ${lang}: nothing wider than the screen, text and targets, ink`, async ({ page }) => {
+        const dev = { key: `w${w}`, w, h: 760, safe: 47, bottom: 34 }
+        await open(page, dev, lang, 'day', { sensor: 'facing' })
+        await clearOfTop(page, dev)
+        await fits(page)
+        await sizes(page)
+        await shot(page, `width-${w}-${lang}-1`)
+        await start(page)
+        await fits(page)
+        await sizes(page)
+        expect(await inkAll(page, `w${w}-${lang}`)).toEqual([])
+        await toView(page, 'qp-sun')
+        await settle(page)
+        await fits(page)
+        await shot(page, `width-${w}-${lang}-2-sun`)
+      })
+})
+
+test.describe('«تقليل الحركة»', () => {
+  test('no transition on the glow or the switch; the page does not slide', async ({ page }) => {
+    const d = DEVICES[1]
+    await open(page, d, 'ar', 'day', { sensor: 'facing', reduced: true })
+    expect(await page.locator('.qp-sky .dt-compass').evaluate((x) => getComputedStyle(x).transitionDuration)).toMatch(/^0s/)
+    expect(await page.locator('.qp-sw-knob').evaluate((x) => getComputedStyle(x).transitionDuration)).toMatch(/^0s/)
+    const moving = await page.evaluate(() => document.getAnimations().filter((a) => a.playState === 'running' && /pe-in/.test((a as CSSAnimation).animationName ?? '')).length)
+    expect(moving).toBe(0)
+    await start(page)
+    await expect(page.getByTestId('qp-compass-card')).toHaveClass(/is-ok/)
+    await shot(page, 'reduced-motion-facing')
+  })
+})

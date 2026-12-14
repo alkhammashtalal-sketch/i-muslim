@@ -33,6 +33,7 @@ import { budgetPlan } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
 import type { MosquePrefs } from '../daily/saved-mosques'
 import { nmBudget, type NmAlert } from '../starter/new-muslim/premium/nm-reminder'
+import type { QiblaAlert } from '../v2/polish/qibla/qibla-reminder'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'> & {
   /** The iPhone (alert-plan-ios.ts, native AlertPlan.swift; Talal 7 Dec, relay/w1/topics/adhan.md (د)): the whole plan in
@@ -76,6 +77,10 @@ export type AlertContext = {
    *  with VITE_POLISH_NEWMUSLIM=on (device.ts): never in an adhan alert's or the suhoor's place, only in the farthest
    *  other alert's (nmBudget). */
   nm?: NmAlert[]
+  /** «ذكّرني قبلها» of «الشمس فوق الكعبة» (B20, v2/polish/qibla/qibla-reminder.ts), read only in a build with
+   *  VITE_POLISH_QIBLA=on (device.ts): never in an adhan alert's or the suhoor's place, nor in the goals' or B17's, only
+   *  in the farthest other alert's (qiblaBudget). */
+  qibla?: QiblaAlert[]
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
@@ -244,6 +249,19 @@ export const toNmNotification = (a: NmAlert, exact: boolean, platform?: AlertCon
   ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
 })
 
+/** «الشمس فوق الكعبة»'s alert (B20) as the plugin's notification: its title and line, the reminders' quiet sound (the
+ *  adhkar's: soundFor), and the Qibla screen on a tap. Only in a build with VITE_POLISH_QIBLA=on. */
+export const toQiblaNotification = (a: QiblaAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound']) => ({
+  id: a.id,
+  title: a.title,
+  body: a.body,
+  schedule: { at: new Date(a.at), allowWhileIdle: true },
+  isExactNotification: exact,
+  extra: { url: a.url, kind: a.kind, ...(platform === 'ios' ? { at: a.at } : {}) } as Record<string, unknown>,
+  ...(platform === 'android' ? ANDROID_ICON : {}),
+  ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
+})
+
 /** A goal's reminder as the plugin's notification (the iPhone; Android rings them through its own receiver,
  *  GoalReceiver.java): the alert's name, «أهدافي» under it, the chosen sound (the calm tone, the phone's, vibration only
  *  through the silent file, or silent: no sound at all), «تم» and «ذكّرني» under it, and for «منبّه» where AlarmKit is
@@ -292,7 +310,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const settingsOn = anyOn(prefs) && !!ctx.place
   // «المسلم الجديد»'s daily reminder (B17): only in a build with VITE_POLISH_NEWMUSLIM=on; off, this is false.
   const nmOn = import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && !!ctx.nm?.length
-  if ((!settingsOn && !goalAlerts.length && !suhoor.length && !nmOn) || (await api.checkPermissions()).display !== 'granted') {
+  // «الشمس فوق الكعبة»'s alerts (B20): only in a build with VITE_POLISH_QIBLA=on; off, this is false.
+  const qiblaOn = import.meta.env.VITE_POLISH_QIBLA === 'on' && !!ctx.qibla?.length
+  if ((!settingsOn && !goalAlerts.length && !suhoor.length && !nmOn && !qiblaOn) || (await api.checkPermissions()).display !== 'granted') {
     if (api.apply) await api.apply({ notifications: [] })
     else await cancelAll(api)
     await onPlan?.([])
@@ -316,8 +336,15 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   // «المسلم الجديد»'s daily reminder (nm-reminder.ts): every adhan alert, the suhoor and the goals as without it; it may
   // take the place of the farthest other alert only.
   const nmFit = nmOn ? nmBudget(budget.base, chosen, ctx.nm!) : null
-  const base = nmFit ? nmFit.base : budget.base
+  // «الشمس فوق الكعبة»'s alerts (qibla-reminder.ts, B20): after B17's, the same rule: the adhan alerts, the suhoor, the
+  // goals and the plan's reminders as without them; they may take the place of the farthest other alert only.
+  const qiblaFit =
+    import.meta.env.VITE_POLISH_QIBLA === 'on' && qiblaOn
+      ? (await import('../v2/polish/qibla/qibla-reminder')).qiblaBudget(nmFit ? nmFit.base : budget.base, [...chosen, ...(nmFit ? nmFit.nm : [])], ctx.qibla!)
+      : null
+  const base = qiblaFit ? qiblaFit.base : nmFit ? nmFit.base : budget.base
   const nmAlerts = nmFit ? ahead(nmFit.nm) : []
+  const qiblaAlerts = qiblaFit ? ahead(qiblaFit.qibla) : []
   const exact = await exactAllowed(api, ctx.platform)
   const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
   if (api.apply) {
@@ -331,8 +358,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const rest = ahead(chosen)
     const notifications = [...shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)), ...rest.map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))]
     if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
+    if (qiblaFit) notifications.push(...qiblaAlerts.map((a) => toQiblaNotification(a, exact, ctx.platform, ctx.sound)))
     await api.apply({ notifications })
-    return shown.length + rest.length + nmAlerts.length
+    return shown.length + rest.length + nmAlerts.length + qiblaAlerts.length
   }
   await cancelAll(api)
   // Android and the web: as before, with nothing at or before now + 5 s (point 4).
@@ -342,6 +370,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   // With no goal alarm to set, everything in one call, as before.
   if (!goals?.alarms) notifications.push(...later.map((a) => toGoalNotification(a, exact, ctx.platform)))
   if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
+  if (qiblaFit) notifications.push(...qiblaAlerts.map((a) => toQiblaNotification(a, exact, ctx.platform, ctx.sound)))
   if (notifications.length) await api.schedule({ notifications })
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
   await onPlan?.(plan)
@@ -352,7 +381,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const rest = ahead(later).map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))
     if (rest.length) await api.schedule({ notifications: rest })
   }
-  return shown.length + later.length + nmAlerts.length
+  return shown.length + later.length + nmAlerts.length + qiblaAlerts.length
 }
 
 /** A tap's own side: `was`, the saved choice before it (C2: a change that only turns things off is saved at once); and

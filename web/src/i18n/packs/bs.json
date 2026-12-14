@@ -3068,6 +3068,27 @@
   "notifyLeave": "Vrijeme je za polazak u {m} · oko {d} pješice",
   "notifyJumua": "Džamija za džumu: {m} · oko {d} pješice"
  },
+ "web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT": {
+  "changePlace": "Promijeni mjesto",
+  "distanceSub": "Između vas i Mekke",
+  "decEast": "{d}° istočno",
+  "decWest": "{d}° zapadno",
+  "decZero": "Manje od jednog stepena",
+  "decSub": "Razlika kompasa, ispravlja se automatski",
+  "sunKicker": "Bez kompasa",
+  "sunTitle": "Sunce iznad Kabe",
+  "sunBody": "Dva puta godišnje Sunce prolazi tačno iznad Kabe. U tom trenutku okrenite se prema Suncu i okrenuti ste prema kibli, a sjena bilo kojeg uspravnog štapa pokazuje u suprotnom smjeru.",
+  "sunNext": "Sljedeće",
+  "sunThen": "Zatim",
+  "sunUnseen": "U to vrijeme Sunce se ne vidi tamo gdje ste",
+  "makkahTime": "po mekanskom vremenu",
+  "remind": "Podsjeti me prije",
+  "remindSub": "Dan prije i deset minuta prije",
+  "noPlaceTitle": "Odredite svoje mjesto da izračunamo kiblu",
+  "noPlaceSub": "Smjer se računa na vašem telefonu; vaša lokacija ne stiže do nas.",
+  "notifyEve": "Sutra u {time} Sunce prolazi iznad Kabe. Okrenite se tada prema njemu i okrenuti ste prema kibli.",
+  "notifyTen": "Za deset minuta Sunce prolazi iznad Kabe. Okrenite se tada prema njemu i okrenuti ste prema kibli."
+ },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Šehadet",
   "steps.shahada.body": "Čovjek ulazi u islam svjedočeći da nema boga osim Allaha i da je Muhammed Allahov Poslanik. Prvo znači da niko ne zaslužuje da bude istinski obožavan osim samo Allaha. Drugo znači da je Muhammed Allahov rob i Njegov Poslanik svim ljudima, i da slijedimo ono što je donio.",

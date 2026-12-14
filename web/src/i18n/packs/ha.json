@@ -3079,6 +3079,27 @@
   "notifyLeave": "Lokacin fita zuwa {m} ya yi · kusan {d} a ƙafa",
   "notifyJumua": "Masallacin Juma'a: {m} · kusan {d} a ƙafa"
  },
+ "web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT": {
+  "changePlace": "Canza wuri",
+  "distanceSub": "Tsakaninka da Makka",
+  "decEast": "{d}° gabas",
+  "decWest": "{d}° yamma",
+  "decZero": "Ƙasa da digiri ɗaya",
+  "decSub": "Bambancin kamfas, ana gyara shi kai tsaye",
+  "sunKicker": "Ba tare da kamfas ba",
+  "sunTitle": "Rana a saman Ka'aba",
+  "sunBody": "Sau biyu a shekara rana kan wuce daidai saman Ka'aba. A wannan lokacin ka fuskanci rana sai ka fuskanci alƙibla, kuma inuwar kowane sanda da ke tsaye tana nuna akasin hanyarta.",
+  "sunNext": "Na gaba",
+  "sunThen": "Sannan",
+  "sunUnseen": "Ba a ganin rana a inda kake a wannan lokacin",
+  "makkahTime": "agogon Makka",
+  "remind": "Tunatar da ni kafin",
+  "remindSub": "Kwana ɗaya kafin, da minti goma kafin",
+  "noPlaceTitle": "Saita wurinka don mu lissafa alƙibla",
+  "noPlaceSub": "Ana lissafa hanyar a wayarka; wurinka ba ya isowa gare mu.",
+  "notifyEve": "Gobe da ƙarfe {time} rana za ta wuce saman Ka'aba. Ka fuskance ta a lokacin sai ka fuskanci alƙibla.",
+  "notifyTen": "Bayan minti goma rana za ta wuce saman Ka'aba. Ka fuskance ta a lokacin sai ka fuskanci alƙibla."
+ },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Kalmar Shahada",
   "steps.shahada.body": "Mutum yana shiga Musulunci ta hanyar shaida cewa babu abin bauta sai Allah, kuma Muhammadu Manzon Allah ne. Ma’anar ta farko: babu wanda ya cancanci bauta da gaskiya sai Allah shi kaɗai. Ma’anar ta biyu: Muhammadu bawan Allah ne kuma Manzonsa zuwa ga dukkan mutane, kuma muna bin abin da ya zo da shi.",

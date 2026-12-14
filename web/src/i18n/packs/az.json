@@ -3039,6 +3039,27 @@
   "notifyLeave": "{m} üçün çıxmaq vaxtıdır · piyada təxminən {d}",
   "notifyJumua": "Cümə məscidi: {m} · piyada təxminən {d}"
  },
+ "web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT": {
+  "changePlace": "Yeri dəyiş",
+  "distanceSub": "Sizinlə Məkkə arasında",
+  "decEast": "{d}° şərq",
+  "decWest": "{d}° qərb",
+  "decZero": "Bir dərəcədən az",
+  "decSub": "Kompas fərqi, avtomatik düzəldilir",
+  "sunKicker": "Kompassız",
+  "sunTitle": "Kəbənin üzərində Günəş",
+  "sunBody": "İldə iki dəfə Günəş düz Kəbənin üzərindən keçir. O anda üzünüzü Günəşə tutsanız, qibləyə yönəlmiş olursunuz; şaquli duran istənilən çubuğun kölgəsi isə onun əksini göstərir.",
+  "sunNext": "Növbəti",
+  "sunThen": "Sonra",
+  "sunUnseen": "O vaxt olduğunuz yerdə Günəş görünmür",
+  "makkahTime": "Məkkə vaxtı ilə",
+  "remind": "Əvvəlcədən xatırlat",
+  "remindSub": "Bir gün əvvəl və on dəqiqə əvvəl",
+  "noPlaceTitle": "Qibləni hesablamaq üçün yerinizi seçin",
+  "noPlaceSub": "İstiqamət telefonunuzda hesablanır; yeriniz bizə çatmır.",
+  "notifyEve": "Sabah saat {time}-da Günəş Kəbənin üzərindən keçəcək. O an üzünüzü ona tutsanız, qibləyə yönəlmiş olursunuz.",
+  "notifyTen": "On dəqiqədən sonra Günəş Kəbənin üzərindən keçəcək. O an üzünüzü ona tutsanız, qibləyə yönəlmiş olursunuz."
+ },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Şəhadət",
   "steps.shahada.body": "İnsan Allahdan başqa ilah olmadığına və Muhəmmədin Allahın Elçisi olduğuna şəhadət verməklə İslama daxil olur. Birincinin mənası: tək Allahdan başqa haqq olaraq ibadət edilməyə layiq kimsə yoxdur. İkincinin mənası: Muhəmməd Allahın qulu və bütün insanlara göndərdiyi Elçisidir, biz də onun gətirdiyinə tabe oluruq.",
