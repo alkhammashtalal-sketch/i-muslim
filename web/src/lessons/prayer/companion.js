@@ -81,6 +81,12 @@ POSES.tawarruk = tawarrukPose()
 // 6797) and then on the chest, as the rising from bowing does (setPose below)
 POSES.taslim_tw = { ...POSES.tawarruk, head: 6, arms: 'thighs' }
 POSES.stand3 = { ...POSES.stand }
+// the resting sit (add-on 16:55, Talal's words: «جلسة خفيفة ثم القيام مباشرة»): from the prostration to the sitting, a
+// short hold, then up to the standing of the next rakah (setPose below), so the learner sees a short sit and the rising,
+// not a sitting to settle in. Still (or with reduced motion) it is the sitting itself, as the step was. Its durations are
+// Talal's own (ms), not the §11 limit on the frame's movements.
+POSES.istiraha = { ...POSES.sit }
+export const ISTIRAHA_MS = { sit: 900, hold: 400, rise: 1500 }
 
 const NUM_KEYS = ['fR', 'sR', 'tR', 'tL', 'sL', 'fL', 'yfR', 'ysR', 'ytR', 'ytL', 'ysL', 'yfL', 'tbR', 'tbL', 'pr', 'split', 'hemAt', 'trunk1', 'trunk2', 'head', 'yaw', 'protract']
 
@@ -737,6 +743,7 @@ export function createCompanion(canvas, opts = {}) {
   let from = { ...POSES.ready }, to = { ...POSES.ready }
   let t0 = 0, dur = 1, animating = false
   let seq = null // taslim keyframes
+  let current = 'ready' // the posture last asked for (setPose), read by the lesson's checks (pose below)
   const reduced = () => opts.reducedMotion?.() ?? false
 
   function poseAt(k) {
@@ -1117,6 +1124,7 @@ export function createCompanion(canvas, opts = {}) {
 
   function setPose(name, { instant = false } = {}) {
     seq = null
+    current = name
     const target = POSES[name] || POSES.stand
     const instantNow = instant || reduced() || opts.still
     if (name === 'taslim' || name === 'taslim_tw') {
@@ -1139,6 +1147,11 @@ export function createCompanion(canvas, opts = {}) {
     if (name === 'itidal' || name === 'stand3') {
       go(POSES.raise, 1500)
       seq = [{ pose: POSES[name], dur: 1300, hold: 700 }]
+      return
+    }
+    if (name === 'istiraha') {
+      go(POSES.sit, ISTIRAHA_MS.sit)
+      seq = [{ pose: POSES.stand, dur: ISTIRAHA_MS.rise, hold: ISTIRAHA_MS.hold }]
       return
     }
     go(target, 1500)
@@ -1183,6 +1196,8 @@ export function createCompanion(canvas, opts = {}) {
       }
     },
     get ready() { return true },
+    // the posture last asked for by its name (the e2e checks, through the lesson's ?probe=1)
+    get pose() { return current },
     // renders now; returns where the close-ups' labels go: { feet: {x, y}, seven: [{x, y} × 7], hand }
     renderNow() { build(poseAt(1), performance.now()); if (P) draw(); else renderer.render(scene, camera); lastViews = renderViews(); return lastViews },
     // a close-up on its own canvas: name 'feet' (mode 'sit', 'sujud', 'tawarruk'), 'seven' (mode 'sujud'), 'hand'

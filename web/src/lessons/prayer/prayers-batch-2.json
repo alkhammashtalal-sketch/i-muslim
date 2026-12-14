@@ -5125,7 +5125,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -5533,7 +5542,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -5769,7 +5787,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -6008,7 +6035,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -6244,7 +6280,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -6523,7 +6568,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -6830,7 +6884,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -7181,7 +7244,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -7467,7 +7539,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -7754,7 +7835,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",

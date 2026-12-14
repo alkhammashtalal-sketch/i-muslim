@@ -31,10 +31,12 @@ describe('the sacred text untouched (CLAUDE.md §3.4)', () => {
     'web/src/lessons/wudu-data.json': 'a2ad94282f2df4b9565208c1f0d344fccc7e9e231e50163bd20742e797884933',
     'web/src/lessons/hajj-data.json': '9112a3f9b68b73b6f1ca5e93a20dc9b6224800e05e743b09fb52775d1c709536',
     'web/src/lessons/prayer-data.json': 'f968854b0d5bb1cfff5b4a99b7e1f6256345d683b1ddf15b0b2e2dd47e98b79c',
-    'web/src/lessons/prayer/prayers-texts.json': 'e88ee4dfcac4071c90e872649dc7d1179a483133aa82d57eb509ec47de15dbe0',
+    // add-on 16:55 (lessons-seq-140): Ibn Baz 6988's sentence on the resting sit added (prayer-texts.mjs, cut from his
+    // live page), and the resting sit's own pose and that note in both batches (template.js); nothing else changed
+    'web/src/lessons/prayer/prayers-texts.json': 'b59d6d17b00eda31ba06ae8502f28ee31a51b797f39358c543e26f72a7f4d821',
     'web/src/lessons/prayer/prayers-2-texts.json': 'a4cd0957c490042a978bf42e252dc8548ca006c678a3c297d451fa95b2bf4e22',
-    'web/src/lessons/prayer/prayers-batch-1.json': 'a58039dc3c89d6b7f3a5c805eb73f111a3cf3984b1ac1e0995c773456f554c7a',
-    'web/src/lessons/prayer/prayers-batch-2.json': 'a961326b002a7e20319cb300b1e8aef2591d5d60225fb2a2ea4e114fd3e574a4',
+    'web/src/lessons/prayer/prayers-batch-1.json': 'e6e6e1ebc2ef236af3a17eccc115028e08aaf6825cf3da1dc35ae0056058e17d',
+    'web/src/lessons/prayer/prayers-batch-2.json': '6f26f05f05729447f4fa6c52ee2fd6c7215b9dd95fe5bb01c5c3b50133d144c9',
     'web/src/lessons/texts.js': 'd2a3adae7fcc3e0cbdf3e04192937b6742b9d18722c97ee23d3d2d7ea39efcf4',
     'web/src/lessons/tajweed/page-tajweed.tsx': '30ca434b4c7e6c8762259a9eb473a933325b857396c6d6e0a3115fedad2afcf8',
     'web/src/lessons/tajweed/info.ts': '18e5da68e7e60e7588a52c72eb9863635be5286e23d7f53004411b6b2463e8af',
