@@ -13,7 +13,7 @@
   flex-direction: column;
 }
 .gp-intro {
-  margin: 4px 6px 14px;
+  margin: 18px 6px 14px; /* «بمسافة عن الترويسة» (spec §2.1, B15 review) */
 }
 .gp-intro b {
   color: var(--pe-lapis);
