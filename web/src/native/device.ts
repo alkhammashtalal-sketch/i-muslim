@@ -37,6 +37,7 @@ import { ALARM_TEXT } from './alarm-strings'
 import { suhoorSide, SuhoorAlarm } from './suhoor-device'
 import { loadSuhoorPrefs, saveSuhoorPrefs, suhoorActive, type SuhoorPrefs } from './suhoor'
 import { loadMyEvents, saveMyEvents, type MyEvents } from './my-calendar'
+import { loadMosquePrefs } from '../daily/saved-mosques'
 
 /** «أذكار الصباح» / «أذكار المساء» (the widgets' own words), each opening its page. */
 export const adhkarTexts = (lang: string): AdhkarTexts => {
@@ -68,7 +69,13 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
     .catch(() => [])
   // B16 «مناسباتي»: the occasions' words, in the premium calendar's build only (the module out of the other)
   const eventWords = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? await import('./my-calendar-strings').then((m) => m.eventWords(lang)).catch(() => undefined) : undefined
-  return { eventWords, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  // «ذكّرني كل يوم» of «المسلم الجديد»'s plan (B17), only in a build with VITE_POLISH_NEWMUSLIM=on: its next days, in
+  // the one budget with the prayers (notify.ts, nm-reminder.ts nmBudget); none while the plan is paused.
+  const nm =
+    import.meta.env.VITE_POLISH_NEWMUSLIM === 'on'
+      ? await import('../starter/new-muslim/premium/nm-remind-device').then((m) => m.nmAlertsNow(place, p, lang)).catch(() => undefined)
+      : undefined
+  return { eventWords, nm, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
 const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => withCalendar({
   bells: push.bells,
@@ -77,6 +84,8 @@ const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders
   extra,
   pre,
   iqama: loadAdhanPrefs().iqama,
+  // «مسجدي» and «جامع الجمعة» (B18), only in a build with VITE_POLISH_MOSQUES=on: off, the choice is as before
+  ...(import.meta.env.VITE_POLISH_MOSQUES === 'on' ? { mosque: loadMosquePrefs() } : {}),
   occasions,
   wird,
   stories,
@@ -223,6 +232,23 @@ export function applyGoalReminders(lang: string): Promise<ApplyResult> {
       const ctx = await ctxOf(savedPlace(), lang)
       await reschedule(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx), await goalSide(lang))
       return perm === 'granted' ? 'ok' : 'denied'
+    } catch {
+      return 'error'
+    }
+  })
+}
+
+/** «ذكّرني كل يوم» of «المسلم الجديد» (B17; the premium page, VITE_POLISH_NEWMUSLIM=on): its switch, its time, or the
+ *  plan moved, paused or resumed. Turning it on asks for the notifications' permission when not answered yet, from that
+ *  tap only; then everything is planned again, the reminder in the room the prayers leave (a pause takes it away). */
+export function applyNmReminder(lang: string, ask: boolean): Promise<ApplyResult> {
+  return queue.tap(async () => {
+    try {
+      let perm = (await LocalNotifications.checkPermissions()).display
+      if (ask && perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+      const ctx = await ctxOf(savedPlace(), lang)
+      await reschedule(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx), await goalSide(lang).catch(() => undefined))
+      return !ask || perm === 'granted' ? 'ok' : 'denied'
     } catch {
       return 'error'
     }

@@ -35,25 +35,41 @@ import { qadaStore } from '../wird/stores'
 import { WIRD } from '../wird/strings'
 import { useInk } from '../use-ink'
 
-const GoalRemind = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemind })))
-const GoalRemindNew = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemindNew })))
-const GoalConflict = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalConflict })))
-const GoalReminderSheet = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalReminderSheet })))
-type AdhkarPart = 'morning' | 'evening'
+export const GoalRemind = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemind })))
+export const GoalRemindNew = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemindNew })))
+export const GoalConflict = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalConflict })))
+export const GoalReminderSheet = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalReminderSheet })))
+export type AdhkarPart = 'morning' | 'evening'
 
 /** Today's date on the device, YYYY-MM-DD. */
 export const localDay = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
-const TARGETS = [30, 40, 100]
+export const TARGETS = [30, 40, 100]
 /** The preset «أذكار الصباح والمساء» (TODAY.presets[3]): offered as the two adhkar goals instead (add-on 0072-add280 §2). */
-const ADHKAR_PRESET = 3
+export const ADHKAR_PRESET = 3
 /** The reminders live in the phone app only (local notifications and alarms); the web page has none. */
-const remindersHere = () => platform() !== 'web'
+export const remindersHere = () => platform() !== 'web'
 /** Plan the alerts again after a change of the goals (device.ts: the reminders of the goals in the one budget). */
-const replan = (lang: string) => {
+export const replan = (lang: string) => {
   if (remindersHere()) void import('../../native/device').then((d) => d.rescheduleAlerts(lang)).catch(() => undefined)
 }
 
+// «أهدافي» in the premium design (relay/w1/topics/goals-premium.md B15), in a build with VITE_POLISH_GOALS=on only: the
+// five on the sun's path, the goals' cards, the memorising rows with their state (polish/goals/GoalsPremium.tsx). Off, the
+// branch is dead code and its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the goals and their storage
+// are the same.
+const Premium = import.meta.env.VITE_POLISH_GOALS === 'on' ? lazy(() => import('../polish/goals/GoalsPremium')) : null
+
 export function Goals() {
+  if (import.meta.env.VITE_POLISH_GOALS === 'on' && Premium)
+    return (
+      <Suspense fallback={null}>
+        <Premium />
+      </Suspense>
+    )
+  return <GoalsBefore />
+}
+
+function GoalsBefore() {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const [goals, setGoals] = useState<Goal[]>(loadGoals)

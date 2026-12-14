@@ -1,0 +1,137 @@
+{
+ "_about": "The mosques screen's «فضل الذهاب إلى المسجد» (relay/w1/topics/mosques-premium.md, addendum 18:40 item 7): HadeethEnc 5436 from its API (source ب). `quote` is the Arabic hadeeth's own bytes between its «…» (bytes [start, end) of the field's UTF-8, cp the same in code points, sha16 as the lessons' slices, sha256 of the bytes); grade and attribution as the API's fields; each translation the language's own hadeeth, whole. Written by scripts/mosques/build-virtue-5436.mjs, not by hand.",
+ "id": "5436",
+ "version": "v1.7.0",
+ "url": "https://hadeethenc.com/api/v1/hadeeths/one/?language=ar&id=5436",
+ "hadeeth": "عَنْ أَبِي هُرَيْرَةَ رضي الله عنه عَنِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: «مَنْ غَدَا إِلَى الْمَسْجِدِ أَوْ رَاحَ أَعَدَّ اللهُ لَهُ فِي الْجَنَّةِ نُزُلًا، كُلَّمَا غَدَا أَوْ رَاحَ».",
+ "hadeethSha256": "ae21992ec8e5c73a71c024e36bc2e23aa7c8698bae0aa216d6237b6f7904e8c6",
+ "quote": {
+  "field": "hadeeth",
+  "start": 157,
+  "end": 358,
+  "cpStart": 85,
+  "cpEnd": 193,
+  "text": "مَنْ غَدَا إِلَى الْمَسْجِدِ أَوْ رَاحَ أَعَدَّ اللهُ لَهُ فِي الْجَنَّةِ نُزُلًا، كُلَّمَا غَدَا أَوْ رَاحَ",
+  "sha": "f4e6d4c4ea9167be",
+  "sha256": "f4e6d4c4ea9167be4ee76bb4d588c086e26d685ae19ff667044410e608b92c56"
+ },
+ "grade": "صحيح",
+ "attribution": "متفق عليه",
+ "translations": {
+  "en": {
+   "version": "v1.25.0",
+   "hadeeth": "Abu Hurayrah (may Allah be pleased with him) reported that the Prophet (may Allah's peace and blessings be upon him) said: \"Whoever goes to the mosque in the morning or the evening, Allah has prepared an abode for him in Paradise every time he goes in the morning or the evening.\"",
+   "sha": "e2dd1d97784eddbd"
+  },
+  "ur": {
+   "version": "v1.36.0",
+   "hadeeth": "ابو ہریرہ رضی اللہ عنہ سے روایت ہے کہ اللہ کے نبی صلی اللہ علیہ و سلم  نے فرمایا : \"جو شخص صبح کے وقت یا شام کے وقت مسجد جاتا ہے، اللہ تعالیٰ اس کے لیے جنت میں ضیافت تیارکرتا ہے، جب بھی وہ صبح یا شام کے وقت مسجد جاتاہے۔\"",
+   "sha": "27877f81f6f79e09"
+  },
+  "id": {
+   "version": "v1.22.0",
+   "hadeeth": "Abu Hurairah -raḍiyallāhu 'anhu- meriwayatkan dari Nabi ﷺ bahwa beliau bersabda, \"Siapa yang pergi ke masjid pada waktu pagi atau sore hari, niscaya Allah menyediakan satu tempat peristirahatan untuknya di surga setiap kali ia pergi di pagi atau sore hari.\"",
+   "sha": "59345cb369654704"
+  },
+  "tr": {
+   "version": "v1.71.0",
+   "hadeeth": "Ebû Hureyre -radıyallahu anh-'dan rivayet edildiğine göre Peygamber -sallallahu aleyhi ve sellem- şöyle buyurmuştur: «Kim sabah akşam camiye gider gelirse, her gidip gelişinde Allah Teâlâ o kimseye Cennet'teki ikramını hazırlar.»",
+   "sha": "f6fd8468e07e0361"
+  },
+  "es": {
+   "version": "v1.23.0",
+   "hadeeth": "Narró Abu Huraira, Al-lah esté complacido con él, que dijo el Profeta, Al-lah le bendiga y le dé paz: “A aquel que acude a la mezquita por la mañana o por la tarde, Al-lah le tendrá presentes preparados en el Jardín, cada vez que acuda por la mañana y por la tarde.”.",
+   "sha": "b0cfe98b4b37f0a8"
+  },
+  "bn": {
+   "version": "v1.59.0",
+   "hadeeth": "আবূ হুরাইরাহ্ রাদিয়াল্লাহু আনহু হতে বর্ণিত। নবী সাল্লাল্লাহু আলাইহি ওয়াসাল্লাম বলেছেন: যে ব্যক্তি সকাল অথবা সন্ধ্যায় মসজিদে গমন করে, আল্লাহ তার জন্য আপ্যায়নস্থল জান্নাতে প্রস্তুত করেন। সে যতবার সকাল অথবা সন্ধ্যায় গমনাগমন করে।",
+   "sha": "53c3884e883729b0"
+  },
+  "hi": {
+   "version": "v1.59.0",
+   "hadeeth": "अबू हुरैरा रज़ियल्लाहु अनहु का वर्णन है कि अल्लाह के नबी सल्लल्लाहु अलैहि व सल्लम ने फ़रमाया : \"जो सुबह के समय या शाम के समय मस्जिद की ओर जाता है, तो वह सुबह या शाम को जब भी जाता है, उसके बदले अल्लाह उसके लिए जन्नत में सत्कार का सामान तैयार करता है।\"",
+   "sha": "97cd803e650c9e7a"
+  },
+  "fa": {
+   "version": "v1.30.0",
+   "hadeeth": "از ابوهریره رضی الله عنه روایت است که پیامبر صلی الله علیه وسلم فرمودند: «مَنْ غَدَا إِلَى الْمَسْجِدِ أَوْ رَاحَ أَعَدَّ اللهُ لَهُ فِي الْجَنَّةِ نُزُلًا، كُلَّمَا غَدَا أَوْ رَاحَ»: «کسی که در ابتدا يا پايان روز به مسجد برود، الله برای هر نوبت که در ابتدا يا انتهای روز به مسجد می‌رود، ضيافتی در بهشت برای او فراهم می‌سازد».",
+   "sha": "dd9cd68a448e1fb7"
+  },
+  "ru": {
+   "version": "v2.25.0",
+   "hadeeth": "От Абу Хурайры, да будет доволен им Аллах, передаётся, что Пророк, да благословит его Аллах и приветствует, сказал: «Тому, кто отправляется в мечеть утром или вечером, Аллах готовит для него приём в раю всякий раз, когда он отправляется утром или вечером».",
+   "sha": "1300cbf1fd0addb6"
+  },
+  "zh": {
+   "version": "v1.16.0",
+   "hadeeth": "艾布·胡莱赖（愿主喜悦他）传述，先知（愿主福安之）说： “凡清晨前往清真寺，或傍晚前往清真寺的人，安拉都会在乐园中为他准备款待；每一次清晨或傍晚前往，皆是如此。”",
+   "sha": "2e2ccf4d3540857d"
+  },
+  "sw": {
+   "version": "v1.18.0",
+   "hadeeth": "Imepokelewa kutoka kwa Abuu Huraira -radhi za Allah ziwe juu yake- kutoka kwa Mtume -rehema na amani ziwe juu yake-: \"Atakayekwenda asubuhi msikitini au mchana, Mwenyezi Mungu humuandalia nyumba peponi kila anapotoka asubuhi au jioni\"",
+   "sha": "c03bd6a412072ed5"
+  },
+  "ha": {
+   "version": "v1.25.0",
+   "hadeeth": "Daga Abu Huraira - Allah Ya yarda da shi - daga Annabi - tsira da amincin Allah su tabbata agare shi -: \"Wanda ya yi sammako zuwa masallaci ko ya maraita, Allah zai tanadar masa wani masauki a cikin aljanna duk lokacin da ya yi sammako ko ya maraita\".",
+   "sha": "d4442d41c13236cf"
+  },
+  "de": {
+   "version": "v1.58.0",
+   "hadeeth": "Von Abu Hurayrah - möge Allah mit ihm zufrieden sein - wird überliefert, dass der Prophet - Allahs Segen und Frieden auf ihm - sagte: „Wer morgens oder abends zur Moschee kommt, dem bereitet Allah im Paradies eine Stellung vor, jedes Mal wenn er morgens oder abends kommt.“",
+   "sha": "b37f2cffb432ed0d"
+  },
+  "ps": {
+   "version": "v1.46.0",
+   "hadeeth": "له ابوهریرة رضي الله عنه څخه روایت دی چې رسول الله صلی الله علیه وسلم فرمایلي: \"څوک چې سهار او یا بیګا مهال جومات ته لاړ شي، نو الله تعالی به د هغه لپاره په جنت کې د مېلمستیا ځای چمتو کړي، هر ځل چې دی سهار او یا هم بیګا کوي\".",
+   "sha": "7e61fc3b8e53bfc4"
+  },
+  "bs": {
+   "version": "v1.45.0",
+   "hadeeth": "Od Ebu Hurejre, radijallahu 'anhu, prenosi se da je Allahov Poslanik,sallallahu 'alejhi ve sellem, rekao: \"Ko ode u džamiju početkom ili krajem dana, Allah će mu pripremiti darove (počasti) u Džennetu svaki put kada ode.\"",
+   "sha": "919efef409d1cb5a"
+  },
+  "am": {
+   "version": "v1.23.0",
+   "hadeeth": "ከአቡ ሁረይራ (ረዲየሏሁ ዐንሁ) - አላህ መልካም ሥራቸውን ይውደድላቸውና - እንደተላለፈው: ነቢዩ  (ሶለላሁ ዐለይሂ ወሰለም) የአላህ ሶላትና ሰላም በእርሳቸው ላይ ይስፈንና እንዲህ ብለዋል: \"ማለዳ ላይ ወይም ከቀትር በኋላ ወደ መስጂድ የሄደ ሰው ማልዶ በሄደና ከቀትር በኋላ በሄደ ቁጥር አላህ ለርሱ ጀነት ውስጥ መስተንግዶ ያዘጋጅለታል።\"",
+   "sha": "7cb9e16f11e6e6ef"
+  },
+  "tl": {
+   "version": "v1.51.0",
+   "hadeeth": "Ayon kay Abū Hurayrah (malugod si Allāh sa kanya): {Ayon sa Propeta (basbasan siya ni Allāh at pangalagaan): \"Ang sinumang pumunta sa umaga sa masjid o pumunta sa gabi, maghahanda si Allāh para sa kanya sa Paraiso ng isang tuluyan sa tuwing pumupunta siya sa umaga o pumupunta siya sa gabi.\"}",
+   "sha": "c21ffe0e760a6949"
+  },
+  "ta": {
+   "version": "v1.36.0",
+   "hadeeth": "நபி (ஸல்) அவர்கள் கூறியதாக, அபூ ஹுரைரா (ரலி) அவர்கள் அறிவிக்கின்றார்கள் : யார் பள்ளிவாசலுக்கு காலையிலோ, மாலையிலோ செல்கின்றாரோ, அவ்வாறு காலையிலோ, மாலையிலோ செல்லும் போதெல்லாம் சுவனத்தில் ஒரு விருந்தை ஏற்பாடு செய்வான்.",
+   "sha": "46f9287de53322d5"
+  },
+  "ml": {
+   "version": "v1.34.0",
+   "hadeeth": "അബൂ ഹുറൈറ -رَضِيَ اللَّهُ عَنْهُ- നിവേദനം: നബി -ﷺ- പറഞ്ഞു: \"ആരെങ്കിലും മസ്ജിദിലേക്ക് പകലിൻ്റെ ആദ്യത്തിലോ മദ്ധ്യാഹ്നത്തിന് ശേഷമോ പോയാൽ അല്ലാഹു അവനു വേണ്ടി സ്വർഗത്തിൽ  വിരുന്ന് ഒരുക്കുന്നതാണ്. പകലിൻ്റെ ആദ്യത്തിലോ മദ്ധ്യാഹ്നത്തിന് ശേഷമോ അവൻ ഓരോ തവണ പുറപ്പെടുമ്പോഴും.\"",
+   "sha": "6e9f347827340b84"
+  },
+  "ku": {
+   "version": "v2.21.0",
+   "hadeeth": "لە ئەبی هوڕەیڕەوە -ڕەزای خوای لێبێت- کە پێغەمبەر -صلى اللە علیە وسلم- دەفەرموێت: «هەرکەسێک بەیانیان یان ئێواران بچێت بۆ مزگەوت، ئەوا خواى گەورە میواندارییەکی ڕێزلێگیراوانەى بۆ ئامادە دەکات لە بەهەشتدا.",
+   "sha": "17848ed622fe170f"
+  },
+  "th": {
+   "version": "v1.34.0",
+   "hadeeth": "จากอบูฮุรัยเราะฮ์ เราะฎิยัลลอฮุอันฮุ กล่าวว่า ท่านเราะสูลุลลอฮ์ ศ็อลลัลลอฮุอะลัยฮิวะสัลลัม กล่าวว่า : \"ผู้ใดที่ออกจากบ้านไปมัสยิดในตอนเช้าหรือตอนเย็น อัลลอฮ์จะทรงเตรียมที่พักในสวรรค์ให้แก่เขา ทุกครั้งที่เขาไปตอนเช้าหรือตอนเย็น",
+   "sha": "b54938b2048c8d36"
+  },
+  "vi": {
+   "version": "v1.19.0",
+   "hadeeth": "Ôn Abu Huroiroh dẫn lời Nabi ﷺ đã nói: {Ai đi Masjid sáng hoặc chiều, Allah sẽ chuẩn bị cho người đó một nơi ở trên Thiên Đàng bất cứ khi nào y đi sáng hoặc chiều.}",
+   "sha": "8994baedd22c1207"
+  },
+  "pt": {
+   "version": "v1.29.0",
+   "hadeeth": "Abu Hurairah - Que ALLAH esteja satisfeito com ele - narrou que o Profeta - Que a paz e bênçãos de ALLAH esteja sobre ele - disse: \"Para aquele que constantemente vai, de manhã, ou à tarde, à mesquita, Allah prepara uma hospedagem no Paraíso, toda vez que for de manhã ou de tarde.\"",
+   "sha": "979ad6a8db832410"
+  }
+ }
+}

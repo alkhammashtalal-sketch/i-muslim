@@ -91,6 +91,10 @@ const bb = {
   alone_more: slice('2912', 'لكن يستحب له في بعض الأحيان', 'أن يقرأ زيادة'),
   // ش2: the takbir with the resting sit
   istiraha_takbir: slice('20567', 'هو مُخَيَّرٌ في هذا، حسب ظاهر النصوص', 'ولا يتخلَّفوا عنه'),
+  // add-on 16:55 (relay/w1/topics/lessons-premium.md «جلسة الاستراحة»): the resting sit is light, then the rising, at its
+  // «what to do»; Talal's sentence from 6988, saved from the live page on 14 December 2026 (its URL as the site answers
+  // /fatwas/6988/<any>: the bare /fatwas/6988 is a 404)
+  istiraha_light: slice('6988', 'وليس فيها ذكر ولا دعاء', 'إلى الثانية وإلى الرابعة.'),
 }
 
 // on the rakah table (ش5), among its other Ibn Baz texts under the same topic as theirs (the approved «rakat» step's)

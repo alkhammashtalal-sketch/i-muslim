@@ -52,6 +52,8 @@ const BB = {
   takbirRise: T('takbir_rise', '9934'), taawwudh1: T('taawwudh_1', '24833'), taawwudh2: T('taawwudh_2', '24833'), salatT1: T('salat_t1', '10166'),
   salatKhilaf: T('salat_khilaf', '4110'), salatSahih: T('salat_sahih', '4110'), tongue: T('tongue', '17391'), aloneSunna: T('alone_sunna', '2912'), aloneMore: T('alone_more', '2912'),
   istirahaTakbir: T('istiraha_takbir', '20567'),
+  // add-on 16:55: the resting sit is light, then the rising (6988)
+  istirahaLight: T('istiraha_light', '6988'),
 }
 const HE = { rise2: TH('rise2', '65098'), rabbanaEn: TH('rabbana_en', '3095') }
 // the boxes of the set: a disputed matter (kind 'khilaf': the fixed sentence, the texts as they are, the referral; rule
@@ -74,6 +76,9 @@ const NOTE = {
   sirr: { topic: 'topic.sirr', refs: [BB.tongue] }, // م4
   alone: { topic: 'topic.alone', refs: [BB.aloneSunna, BB.aloneMore] }, // ش1
   istiraha: { topic: 'topic.istiraha', refs: [BB.istirahaTakbir] }, // ش2
+  // add-on 16:55: at the resting sit's «what to do», Ibn Baz's sentence on its lightness, under «من كلام ابن باز» alone
+  // (no topic of ours: no new words)
+  istirahaLight: { refs: [BB.istirahaLight] },
   salat1: { topic: 'topic.salat1', refs: [BB.salatT1] }, // م3
   // ش3: the tawarruk described, the approved step's own benefit 8 of 10902
   tawarruk: { topic: 'topic.tawarruk', refs: ['tawarruk/how/1#10902'] },
@@ -291,7 +296,9 @@ export function sequence(p, mode = 'solo') {
       add({ k: 'taslim', r, pos: 'pos.taslim', sit: 2, ...(tw ? { pose: 'taslim_tw', feet: 'tawarruk' } : {}),
         say: { kind: 'binbaz', texts: [BB.salam], en: 'taslim/say/en#10945' }, add: ['taslim/say/texts/0#10166', 'taslim/say/texts/1#19967'] })
     } else if (r === 2) add({ k: 'tashahhud', r, pos: 'pos.tash1', sit: 1, title: 'title.tash1', cue: 'cue.tash1', ev: [...EV.tash1, ...EV.rise], rulings: RULINGS.tash1, khilaf: KHILAF.first, notes: [{ at: 'say', ...NOTE.salat1 }], boxes: ['salat1'] })
-    else add({ k: 'istiraha', r, pos: 'pos.istiraha', ...(r === 3 ? { do: 'do.istiraha4' } : {}) })
+    // the resting sit (add-on 16:55): its own posture, a short sit then the rising (companion.js 'istiraha'), and Ibn
+    // Baz's sentence at its «what to do»
+    else add({ k: 'istiraha', r, pos: 'pos.istiraha', ...(r === 3 ? { do: 'do.istiraha4' } : {}), pose: 'istiraha', notes: [{ at: 'do', ...NOTE.istirahaLight }] })
   }
   add({ k: 'after', r: null, pos: 'pos.after' })
   // the approved lesson's appendix, as it is: for the new Muslim, the seated prayer, mistakes, the rakah table, the

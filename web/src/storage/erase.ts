@@ -101,6 +101,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.adhkarWidget.order.v1',
 ]
 export const ALERT_KEYS: readonly string[] = [
+  'imuslim.newmuslim.remind.v1', // «المسلم الجديد»'s «ذكّرني كل يوم» (B17, starter/new-muslim/premium/nm-remind-prefs.ts)
   'muslim.adhan.v1',
   'muslim.adhkarReminders.v1',
   'muslim.alertSound.v1',
@@ -113,6 +114,8 @@ export const ALERT_KEYS: readonly string[] = [
   // 'muslim.suhoor.v1' (Ramadan 1.4.0, native/suhoor.ts): its choices kept, its intended days erased (ACTIVITY_FIELDS)
   'muslim.suhoor.used', // the suhoor alarm was turned on once on this device (native/suhoor-device.ts)
   'muslim.wirdReminder.v1',
+  // «مسجدي» and «جامع الجمعة» with «نبّهني وقت الخروج» (B18, daily/saved-mosques.ts): a choice of the alerts, kept
+  'muslim.mosques.v1',
 ]
 /** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), when this device
  *  last asked for a rating (the system counts per device), the server's Hijri offset last read (the server's, not

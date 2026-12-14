@@ -43,7 +43,10 @@ export type SuhoorKind = 'suhoor'
 /** The person's own occasions (B16, my-calendar.ts): ids of their own range (eventAlertId), not a day's slot; planned
  *  by calendar-plan.ts, not here. */
 export type MyEventKind = 'myEvent'
-export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind | SuhoorKind | SeasonKind | MyEventKind
+/** «نبّهني وقت الخروج» (B18, relay/w1/topics/mosques-premium.md; v2/polish/mosques/leave-plan.ts, behind VITE_POLISH_MOSQUES):
+ *  planned there, never here; each its own slot of the day after every kind of ALL_KINDS (a type only: no id moves). */
+export type LeaveKind = 'leaveFajr' | 'leaveDhuhr' | 'leaveAsr' | 'leaveMaghrib' | 'leaveIsha'
+export type AlertKind = BellKind | 'ward' | AdhkarKind | ReminderKind | PreKind | IqamaKind | OccasionKind | WirdKind | StoryKind | SuhoorKind | SeasonKind | MyEventKind | LeaveKind
 /** The order of a day's bells and the portion reminder. */
 export const KINDS: readonly AlertKind[] = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha', 'ward']
 /** Every kind, also each kind's slot in the notification id: the bells, the portion, then the morning and evening

@@ -87,8 +87,8 @@ const VOLUNTARY = new Set(['fastBid', 'fastMonThu'])
 /** The settings' plan with the calendar's new alerts, in one budget of at most 64. One fasting reminder an evening
  *  (review of 15 Dec): on a night a season's reminder is planned, the base's Monday-Thursday or white days' reminder of
  *  that night gives way to it (not an adhan, so the rule allows it), and its place goes to the next alert. */
-export function planWithCalendar(input: PlanInput, cal: CalendarInput): PlannedAlert[] {
-  const base = planAlerts(input)
+//  `base` is the plan the arbiter before it made (notify.ts reschedule: B18's planWithLeave), planAlerts' own by default.
+export function planWithCalendar(input: PlanInput, cal: CalendarInput, base: readonly PlannedAlert[] = planAlerts(input)): PlannedAlert[] {
   const extra = calendarAlerts(input, cal)
   const now = input.now.getTime()
   const limit = input.limit ?? IOS_PENDING_LIMIT

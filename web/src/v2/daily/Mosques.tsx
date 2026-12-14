@@ -9,7 +9,7 @@
 // outside the web view), with a small «خرائط أبل» link on Apple devices. A mosque OpenStreetMap leaves unnamed shows
 // «مسجد» with its street (addr:street) when it has one.
 import { AppLauncher } from '@capacitor/app-launcher'
-import { useCallback, useEffect, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
 import { byDistance, cellOf, directions, OSM_ATTRIBUTION, OSM_COPYRIGHT_URL, type Mosque } from '../../daily/mosques'
 import { useI18n } from '../../i18n'
 import { distanceText, fill } from './format'
@@ -54,7 +54,23 @@ function askOnce(url: string): Promise<Answer> {
   return p
 }
 
+// «المساجد» in the premium design, version 2 (relay/w1/topics/mosques-premium.md B18), in a build with
+// VITE_POLISH_MOSQUES=on only: «مسجدي» and «جامع الجمعة», the walk and «طريقك إلى الصلاة», «نبّهني وقت الخروج», «حولك»
+// and the virtue of the mosque (polish/mosques/MosquesPremium.tsx). Off, the branch is dead code and its chunk is not in
+// the build; the screen below is as it was.
+const Premium = import.meta.env.VITE_POLISH_MOSQUES === 'on' ? lazy(() => import('../polish/mosques/MosquesPremium')) : null
+
 export function Mosques() {
+  if (import.meta.env.VITE_POLISH_MOSQUES === 'on' && Premium)
+    return (
+      <Suspense fallback={null}>
+        <Premium />
+      </Suspense>
+    )
+  return <MosquesScreen />
+}
+
+function MosquesScreen() {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const [place, setPlace] = usePlace()

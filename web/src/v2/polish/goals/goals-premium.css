@@ -1,0 +1,1161 @@
+/* «خطتي» and «أهدافي» in the premium design (relay/w1/topics/goals-premium.md B15, addenda 17:45 and 18:05; the board
+ * design-audit/goals/goals-board-v3.jpg and models_gl2.html). Read only with their lazy chunks in a build with
+ * VITE_POLISH_GOALS=on. On the premium pages' pieces (polish/empty/premium-empty.css): the frame, the cartouche, the
+ * paper and lapis buttons. Sizes in rem so the phone's text size reaches every text; 13 px the smallest text, 44 px the
+ * smallest target; the lapis on the paper 10.6:1, the muted 5.6:1, the dark gold 5.3:1. Motion on the shared tokens
+ * (motion/motion.css), never past 200 ms; with «تقليل الحركة» none. */
+
+.gp .pe-main {
+  gap: 0;
+}
+.gp-screen {
+  display: flex;
+  flex-direction: column;
+}
+.gp-intro {
+  margin: 18px 6px 14px; /* «بمسافة عن الترويسة» (spec §2.1, B15 review) */
+}
+.gp-intro b {
+  color: var(--pe-lapis);
+}
+.gp-h {
+  margin: 18px 2px 8px;
+}
+.gp-sub,
+.gp-note,
+.gp-hint {
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+}
+.gp-note {
+  text-align: center;
+}
+.gp-hint {
+  margin: -2px 4px 8px;
+}
+
+/* ── The page in lines: the sheet, its inner rule, the lines; the day's in gold ── */
+.gp-page {
+  display: block;
+  flex: none;
+}
+.gp-page-sheet {
+  fill: #fffaf0;
+  stroke: #c9a24a;
+  stroke-width: 1.2;
+}
+.gp-page-in {
+  fill: none;
+  stroke: rgba(201, 162, 74, 0.55);
+  stroke-width: 0.8;
+}
+.gp-page-h {
+  fill: none;
+  stroke: #b99a5b;
+  stroke-width: 0.9;
+}
+.gp-page-l {
+  fill: #d8cdb6;
+  transition: fill var(--motion-base) var(--ease-enter);
+}
+.gp-page-l.is-gold {
+  fill: #c9a24a;
+}
+
+/* ── Setting a plan: the preview ── */
+.gp-preview .pe-cart {
+  margin-top: -6px;
+}
+.gp-pv {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.gp-pv-t {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.gp-pv-t p {
+  margin: 0;
+}
+.gp-pv-name {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.6;
+  color: #1e3a6b;
+}
+.gp-pv-meta {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-pv-per {
+  margin-top: 6px !important;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.gp-pv-per b {
+  font-family: var(--font-text);
+  font-size: 1.15rem;
+  color: #a37f2c;
+}
+.gp-pv-days {
+  margin-top: 6px !important;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.gp-pv-date {
+  font-size: 0.875rem;
+  color: var(--pe-gold-d);
+  font-weight: 600;
+}
+.gp-pv-page {
+  width: 78px;
+  height: auto;
+  filter: drop-shadow(0 2px 4px rgba(90, 60, 10, 0.14));
+}
+.gp-preview .gp-note {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--pe-hair);
+}
+
+/* the switch «سورة | جزء» (mawaqif-premium.css .mq-seg), the chosen one with «تغيير» */
+.gp-seg {
+  margin: 0 0 8px;
+}
+.gp-seg .mq-seg-pill {
+  transition: transform var(--motion-base) var(--ease-enter);
+}
+.gp-chosen,
+.gp-glass,
+.gp-card,
+.gp-tile,
+.gp-goal {
+  border-radius: 16px;
+  background: linear-gradient(180deg, #fffaf0, #f6ecd5);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffaf0,
+    inset 0 0 0 3.6px rgba(201, 162, 74, 0.45),
+    0 2px 8px rgba(90, 60, 10, 0.1);
+  color: #1d1914;
+  --pe-ink: #1d1914;
+  --pe-muted: #5f574b;
+  --pe-gold-d: #795d24;
+  --pe-lapis: #1e3a6b;
+  --text: #1d1914;
+  --muted: #5f574b;
+  --gold-dark: #795d24;
+}
+.gp-chosen {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+}
+.gp-chosen-t {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.gp-chosen-n {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.6;
+}
+.gp-chosen-s {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-change {
+  flex: none;
+  padding: 0 14px;
+  font-size: 0.8125rem;
+}
+
+/* the number in an eight-pointed medallion */
+.gp-medal {
+  position: relative;
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  color: #1e3a6b;
+}
+.gp-medal svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.gp-medal-o {
+  fill: #fffaf0;
+  stroke: #c9a24a;
+  stroke-width: 1.3;
+  stroke-linejoin: round;
+}
+.gp-medal-i {
+  fill: none;
+  stroke: rgba(201, 162, 74, 0.55);
+  stroke-width: 0.8;
+}
+/* « · » in the gold, apart from the digits (by Arabic digits it would read as a zero) */
+.gp-dot {
+  color: #c9a24a;
+  font-weight: 700;
+}
+.pe[data-light='night'] .pe-main > .gp-screen > .pe-lead .gp-dot {
+  color: #e2c27a;
+}
+/* «عدّل الأهداف», «عدّل الخطة», «أوقف الخطة أيامًا» as the premium pages' links, on buttons */
+.gp button.pe-link {
+  padding: 0 10px;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--pe-lapis);
+  cursor: pointer;
+}
+.gp-medal-n {
+  position: relative;
+  z-index: 1;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.gp-medal.is-big {
+  width: 58px;
+  height: 58px;
+}
+.gp-medal.is-big .gp-medal-n {
+  font-size: 1.25rem;
+}
+
+/* the four amounts, each with its page */
+.gp-amounts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.gp-amount {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 10px 4px 8px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    0 2px 6px rgba(90, 60, 10, 0.1);
+  color: #1e3a6b;
+  font: inherit;
+  cursor: pointer;
+  transition: background-color var(--motion-fast) ease-out;
+}
+.gp-amount[aria-pressed='true'] {
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 2.5px #1e3a6b,
+    0 3px 10px rgba(20, 35, 80, 0.28);
+}
+.gp-amount-page {
+  width: 40px;
+  height: auto;
+}
+.gp-amount-l {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+}
+
+/* «جدولي مع صلواتي»: a row a part, the prayer it follows a button */
+.gp-sched-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--pe-hair);
+}
+.gp-sched-l {
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+.gp-when {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 10px 0 6px;
+  border: 0;
+  border-radius: 22px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.gp-when-ic {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #1e3a6b;
+  color: #f4d27e;
+}
+.gp-switch {
+  padding-top: 6px;
+}
+.gp-switch .wd-switch-row {
+  padding: 4px 0;
+}
+
+.gp-glass {
+  margin-top: 14px;
+  padding: 12px 16px;
+}
+.gp-glass-h {
+  margin: 0 0 4px;
+  font-size: 0.875rem;
+  color: var(--pe-muted);
+}
+.gp-glass-h b {
+  color: #1e3a6b;
+}
+
+/* the picker in a sheet */
+.gp-pick {
+  display: flex;
+  flex-direction: column;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: 2px;
+}
+.gp-opt {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 6px 10px;
+  border: 0;
+  border-bottom: 1px solid var(--line, rgba(0, 0, 0, 0.08));
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.gp-opt[aria-checked='true'] {
+  background: rgba(30, 58, 107, 0.08);
+  border-radius: 12px;
+}
+.gp-opt-lead {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  color: #1e3a6b;
+}
+.gp-opt-t {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.gp-opt-l {
+  font-weight: 600;
+  font-size: 0.9375rem;
+}
+.gp-opt-l[lang='ar'] {
+  font-family: var(--font-text);
+  font-size: 1.125rem;
+}
+.gp-opt-s {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.gp-opt-tick {
+  flex: none;
+  width: 22px;
+  color: #1e3a6b;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ── The daily face: the painting, the ring, «تختمها نحو» ── */
+.gp-hero {
+  padding: 2px 4px 4px;
+}
+.gp-hero-img {
+  position: relative;
+  aspect-ratio: 1.95;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.7);
+}
+/* cut so the painting's own corner ornaments stay outside the gilded frame (addendum 18:05 §4). Its numbers, 46% 58% /
+ * 122%, still left the vines' tips in the corners at the board's own height (1 : 1.95, the shots of 14 Dec): the painting's
+ * vines take its outer 14% on each side, so it is drawn at 140%, its middle on the lectern, which leaves them out. */
+.gp-hero-img > span {
+  position: absolute;
+  inset: 0;
+  background-position: 48% 58%;
+  background-size: 140% auto;
+  background-repeat: no-repeat;
+}
+.gp-hero-night {
+  display: none;
+}
+.pe[data-light='night'] .gp-hero-day {
+  display: none;
+}
+.pe[data-light='night'] .gp-hero-night {
+  display: block;
+}
+.pe[data-light='night'] .gp-chip.is-own {
+  background: #fbf4e2;
+}
+.gp-hero-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 10px;
+}
+.gp-hero-t {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.gp-hero-t p,
+.gp-hero-h {
+  margin: 0;
+}
+.gp-hero-s {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-hero-h {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #1e3a6b;
+}
+.gp-hero-d {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-hero-d b {
+  color: #795d24;
+}
+/* the ring grows with the phone's text, so its words stay inside it */
+.gp-ring {
+  position: relative;
+  flex: none;
+  width: max(72px, 4.5rem);
+  height: max(72px, 4.5rem);
+}
+.gp-ring svg {
+  width: 100%;
+  height: 100%;
+}
+.gp-ring-t {
+  fill: #fffaf0;
+  stroke: rgba(201, 162, 74, 0.35);
+  stroke-width: 6;
+}
+.gp-ring-f {
+  fill: none;
+  stroke: #1e3a6b;
+  stroke-width: 6;
+  stroke-linecap: round;
+  transition: stroke-dasharray var(--motion-slow) var(--ease-enter);
+}
+.gp-ring-n {
+  position: absolute;
+  inset: 12%;
+  display: grid;
+  place-items: center;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1e3a6b;
+  text-align: center;
+}
+
+/* «وِردي اليوم»: a card a part */
+.gp-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.gp-card {
+  padding: 12px 14px;
+}
+.gp-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+.gp-card-head h3 {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+.gp-card-big {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.gp-new {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+.gp-new-page {
+  width: 46px;
+  height: auto;
+}
+.gp-new-t {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.gp-range {
+  margin: 0;
+  font-size: 0.875rem;
+}
+.gp-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.gp-acts .pe-btn {
+  flex: 1 1 140px;
+  font-size: 0.875rem;
+}
+.gp-mark {
+  background: linear-gradient(180deg, #27498a, #1b3463) !important;
+  color: #fbf0d2 !important;
+}
+.gp-mark.is-done {
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8) !important;
+  color: #1e3a6b !important;
+}
+.gp-rev {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.gp-rev-p {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 22px;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1d1914;
+  font: inherit;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+/* the round tick: empty, or lapis with the gold tick once done */
+.gp-tick {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.4px #1e3a6b;
+  color: #f4d27e;
+  transition: background-color var(--motion-fast) ease-out;
+}
+.is-done > .gp-tick,
+.gp-gtick.is-done .gp-tick {
+  background: radial-gradient(circle at 40% 35%, #2c4f8f, #1b3463);
+  box-shadow:
+    inset 0 0 0 1.4px #e2c27a,
+    0 0 0 1px #1e3a6b;
+}
+.gp-bar {
+  display: flex;
+  height: 8px;
+  margin: 12px 0 6px;
+  border-radius: 4px;
+  background: rgba(201, 162, 74, 0.22);
+  overflow: hidden;
+}
+.gp-bar span {
+  display: block;
+  flex: none;
+  height: 100%;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #e2c27a, #c9a24a);
+}
+.gp-khatma {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1d1914;
+  font: inherit;
+  font-size: 0.875rem;
+  text-align: start;
+  cursor: pointer;
+}
+
+/* the two tiles */
+.gp-tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+.gp-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 64px;
+  padding: 10px 12px;
+  border: 0;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.gp-tile-ic {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #2c4f8f, #1b3463);
+  color: #f4d27e;
+  box-shadow: inset 0 0 0 1.2px #e2c27a;
+}
+.gp-tile-t {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.gp-tile-t b {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.gp-tile-t span {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+
+/* «أيام الخطة»: the plan's days around today's, the memorised ticked; none marked missed */
+.gp-week {
+  margin-top: 14px;
+}
+.gp-week-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+}
+.gp-week-head h2 {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.125rem;
+}
+.gp-week-head span {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-week-days {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  margin: 10px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+.gp-week-days li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  flex: 1 1 0;
+}
+.gp-day {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 1.2px rgba(201, 162, 74, 0.8);
+  color: #f4d27e;
+}
+.is-marked .gp-day {
+  background: radial-gradient(circle at 40% 35%, #2c4f8f, #1b3463);
+  box-shadow: inset 0 0 0 1.4px #e2c27a;
+}
+.is-today .gp-day {
+  box-shadow:
+    inset 0 0 0 2px #1e3a6b,
+    0 0 0 2px #e2c27a;
+}
+.is-ahead .gp-day {
+  opacity: 0.55;
+}
+.gp-day-n {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-week .wd-days {
+  margin-top: 8px;
+}
+
+.gp-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 22px;
+  margin-top: 8px;
+}
+
+/* ── «أهدافي»: the five on the sun's path ── */
+.gp-five {
+  margin-top: 8px;
+}
+.gp-five .pe-cart {
+  margin-top: -6px;
+  margin-bottom: 10px;
+}
+/* the cartouche's words kept inside its paper when they take two lines (a long language, the phone's large text) */
+.gp .pe-cart {
+  padding: 16px 20%;
+  line-height: 1.35;
+  font-size: min(1.09375rem, 24px);
+}
+.gp-hide {
+  position: absolute;
+  top: -6px;
+  inset-inline-end: -6px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1e3a6b;
+  cursor: pointer;
+}
+.gp-sky {
+  position: relative;
+  height: 15.5rem;
+  min-height: 236px;
+  max-height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.7);
+  /* the path's places in the sky's east and west, the same in every language */
+  direction: ltr;
+}
+.gp-sky > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center bottom;
+}
+/* the night's sky as delivered at 17:20, already turned about (addendum 18:05 §3: its crescent right of the middle, clear
+ * of Isha and its name, as on final-v3-goals-night.png), so it is not turned again here */
+.gp-sky-night {
+  display: none;
+}
+.pe[data-light='night'] .gp-sky-day {
+  display: none;
+}
+.pe[data-light='night'] .gp-sky-night {
+  display: block;
+}
+.gp-arc {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+/* a soft light along the path under the stations, so no cloud competes with a station or a name (addendum 18:05 §2) */
+.gp-arc-glow {
+  fill: none;
+  stroke: rgba(255, 250, 236, 0.62);
+  stroke-width: 46px;
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+  filter: blur(8px);
+}
+.pe[data-light='night'] .gp-arc-glow {
+  stroke: rgba(14, 30, 72, 0.45);
+}
+.gp-arc-line {
+  fill: none;
+  stroke: rgba(255, 250, 236, 0.95);
+  stroke-width: 1.6px;
+  stroke-dasharray: 4 5;
+  vector-effect: non-scaling-stroke;
+}
+.pe[data-light='night'] .gp-arc-line {
+  stroke: rgba(251, 240, 210, 0.7);
+}
+.gp-st {
+  position: absolute;
+  z-index: 1;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+.gp-st-dot {
+  position: absolute;
+  inset: 6px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fffaf0;
+  box-shadow:
+    inset 0 0 0 1.5px #c9a24a,
+    0 2px 5px rgba(20, 35, 80, 0.25);
+  color: #1e3a6b;
+  transition:
+    background-color var(--motion-base) var(--ease-enter),
+    color var(--motion-base) var(--ease-enter);
+}
+.gp-st.is-done .gp-st-dot {
+  background: #1e3a6b;
+  box-shadow:
+    inset 0 0 0 1.5px #e2c27a,
+    0 2px 5px rgba(20, 35, 80, 0.3);
+  color: #f4d27e;
+}
+.gp-st.is-next .gp-st-dot {
+  box-shadow:
+    inset 0 0 0 2.6px #1e3a6b,
+    0 0 0 2.5px #e2c27a,
+    0 2px 6px rgba(20, 35, 80, 0.3);
+}
+.gp-st-label {
+  position: absolute;
+  top: 50%;
+  white-space: nowrap;
+  font-family: var(--font-text);
+  font-weight: 700;
+  /* the names grow with the phone's text up to a size the path holds without crowding (the station's own label, read
+     by a screen reader, is the button's) */
+  font-size: min(0.9375rem, 19px);
+  line-height: 1.4;
+  color: #1e3a6b;
+  paint-order: stroke;
+  -webkit-text-stroke: 3px rgba(255, 250, 236, 0.9);
+  transform: translateY(-50%);
+}
+.gp-st.is-right .gp-st-label {
+  left: 42px;
+}
+.gp-st.is-left .gp-st-label {
+  right: 42px;
+}
+.gp-st.is-below .gp-st-label {
+  top: 42px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.pe[data-light='night'] .gp-st-label {
+  color: #fbf0d2;
+  -webkit-text-stroke: 3px rgba(12, 26, 62, 0.85);
+}
+.gp-statechip {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: max-content;
+  min-height: 44px;
+  max-width: calc(100% - 20px);
+  margin: 0 auto;
+  overflow-wrap: normal;
+  text-align: center;
+  padding: 0 14px 0 8px;
+  border: 0;
+  border-radius: 22px;
+  background: rgba(255, 250, 238, 0.94);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    0 2px 6px rgba(20, 35, 80, 0.2);
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+[dir='rtl'] .gp-statechip {
+  direction: rtl;
+}
+.gp-statechip-ic {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  color: #a37f2c;
+}
+.gp-statechip-ic svg {
+  width: 18px;
+  height: 18px;
+}
+.gp-count {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: rgba(255, 250, 240, 0.7);
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.6);
+}
+.gp-count-t {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.gp-count-t b {
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.gp-count-t span,
+.gp-count-none {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-five .wd-how,
+.gp-five .wd-month {
+  margin-top: 10px;
+}
+
+/* the existing cards (Ramadan's, «قضاء الصيام») in the goals' cards' dress */
+.gp-dress:empty {
+  display: none;
+}
+.gp-dress .dt-card {
+  margin: 12px 0 0;
+  border: 0;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #fffaf0, #f6ecd5);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffaf0,
+    inset 0 0 0 3.6px rgba(201, 162, 74, 0.45),
+    0 2px 8px rgba(90, 60, 10, 0.1);
+  color: #1d1914;
+  --text: #1d1914;
+  --muted: #5f574b;
+}
+.gp-dress .dt-card h2 {
+  font-family: var(--font-text);
+  color: #1e3a6b;
+}
+
+/* «أهداف أضفتها» */
+.gp-goals {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.gp-goal {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+}
+.gp-goal-t {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.gp-goal-t b {
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.gp-goal-note,
+.gp-goal-n {
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+.gp-dots {
+  display: flex;
+  gap: 2px;
+  margin-top: 6px;
+}
+.gp-dots i {
+  flex: 1 1 0;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(201, 162, 74, 0.28);
+}
+.gp-dots i.is-on {
+  background: #c9a24a;
+}
+.gp-gtick {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1e3a6b;
+  cursor: pointer;
+}
+.gp-gtick .gp-tick {
+  width: 36px;
+  height: 36px;
+  box-shadow:
+    inset 0 0 0 1.4px #c9a24a,
+    inset 0 0 0 3px #fffaf0,
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.35);
+}
+.gp-gtick.is-x {
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+
+/* «أضف هدفًا»: the chips wrap; «هدف من عندك» dashed */
+.gp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.gp-chip {
+  white-space: normal;
+  text-align: center;
+}
+.gp-chip.is-own {
+  background: rgba(255, 250, 240, 0.85);
+  box-shadow: none;
+  outline: 1.4px dashed #c9a24a;
+  outline-offset: -2px;
+}
+.gp-edit-goals {
+  margin-top: 4px;
+}
+
+/* «الحفظ» */
+.gp-hifz {
+  padding: 0 4px;
+}
+.gp-hrow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 2px;
+  border-bottom: 1px solid var(--pe-hair);
+  color: #1d1914;
+  text-decoration: none;
+}
+.gp-hrow:last-child {
+  border-bottom: 0;
+}
+.gp-hrow-ic {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 35%, #2c4f8f, #1b3463);
+  color: #f4d27e;
+  box-shadow: inset 0 0 0 1.2px #e2c27a;
+}
+.gp-hrow-ic svg {
+  width: 20px;
+  height: 20px;
+}
+.gp-hrow-t {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.gp-hrow-t b {
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+.gp-hrow-t span {
+  font-size: 0.8125rem;
+  color: #5f574b;
+}
+
+/* by night: the text outside the frames in the paper's colour (premium-empty.css), the framed and carded paper lit */
+.pe[data-light='night'] .gp-intro b {
+  color: #f4d27e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gp-page-l,
+  .gp-ring-f,
+  .gp-st-dot,
+  .gp-tick,
+  .gp-amount,
+  .gp-seg .mq-seg-pill {
+    transition: none;
+  }
+}
