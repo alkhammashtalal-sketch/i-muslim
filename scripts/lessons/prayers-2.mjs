@@ -9,6 +9,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { definitions2 } from '../../web/src/lessons/prayer/template-2.js'
 import { buildSteps, mergeSets, validate } from '../../web/src/lessons/prayer/prayers.js'
+import { sequenceErrors } from '../../web/src/lessons/prayer/sequence.js'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f) => {
@@ -20,7 +21,7 @@ const batch1 = read('web/src/lessons/prayer/prayers-batch-1.json')
 const texts = read('web/src/lessons/prayer/prayers-2-texts.json')
 const set = definitions2(texts)
 const merged = { v: 1, batch: 2, words: { ...set.words, ...batch1.words }, steps: [...batch1.steps, ...set.steps], hadith: { ...set.hadith }, prayers: [...batch1.prayers, ...set.prayers] }
-const errs = validate(merged, data)
+const errs = [...validate(merged, data), ...sequenceErrors(merged, data)]
 if (errs.length) {
   console.error(errs.join('\n'))
   process.exit(1)
