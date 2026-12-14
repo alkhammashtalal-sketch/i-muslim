@@ -75,11 +75,11 @@ const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders
   extra,
   pre,
   iqama: loadAdhanPrefs().iqama,
+  // «مسجدي» and «جامع الجمعة» (B18), only in a build with VITE_POLISH_MOSQUES=on: off, the choice is as before
+  ...(import.meta.env.VITE_POLISH_MOSQUES === 'on' ? { mosque: loadMosquePrefs() } : {}),
   occasions,
   wird,
   stories,
-  // «مسجدي» and «جامع الجمعة» (B18), only in a build with VITE_POLISH_MOSQUES=on: off, the choice is as before
-  ...(import.meta.env.VITE_POLISH_MOSQUES === 'on' ? { mosque: loadMosquePrefs() } : {}),
 })
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>

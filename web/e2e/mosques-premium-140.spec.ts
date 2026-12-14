@@ -34,7 +34,7 @@ const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'ال
 // 25 mosques within 3 km, deterministic; two with long names and one unnamed with its street
 const NAMES = ['جامع الإمام تركي بن عبدالله', 'مسجد الملك عبدالعزيز', 'جامع الراجحي', 'مسجد الحي', 'جامع الملك خالد الكبير بحي أم الحمام الشرقي في مدينة الرياض', 'مسجد التقوى', 'مسجد النور', 'جامع الفيصلية']
 const MOSQUES = Array.from({ length: 25 }, (_, i) => {
-  const r = 0.0025 + i * 0.0011 // ~280 m to ~3 km
+  const r = 0.0025 + i * 0.00095 // ~280 m to ~2.8 km
   const t = (i * 137.5 * Math.PI) / 180
   return {
     id: `osm:node/${1000 + i}`,

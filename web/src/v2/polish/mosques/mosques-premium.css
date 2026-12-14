@@ -88,7 +88,7 @@
 }
 .mp-hero-acts {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 10px;
   margin-top: 12px;
 }
@@ -105,6 +105,9 @@
 .mp-dir.is-wide .pe-cta {
   margin-top: 0;
   gap: 8px;
+}
+.mp-dir-go {
+  text-decoration: none;
 }
 .mp-dir-apple {
   display: inline-flex;

@@ -320,7 +320,7 @@ function AroundDisc({ place, dots, selected, onSelect, heading }: { place: { lat
   const { lang } = useI18n()
   const s = TODAY[lang]
   const P = MOSQUES_PREMIUM_TEXT[lang]
-  const R = 0.4
+  const R = 0.38
   const q = qiblaBearing(place)
   const qAt = onDisc(1, screenDeg(q, heading), R)
   const cards: [keyof typeof s.compass, number][] = [
@@ -334,7 +334,7 @@ function AroundDisc({ place, dots, selected, onSelect, heading }: { place: { lat
     <div className="mp-disc" role="group" aria-label={P.aroundLabel} data-testid="mp-disc" data-heading={heading == null ? '' : Math.round(heading)}>
       <svg className="mp-disc-svg" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
         <circle className="mp-disc-bg" cx="50" cy="50" r={R * 100 + 3} />
-        {heading != null && <path className="mp-cone" d={`M50 50 L${50 + 40 * Math.sin(-0.44)} ${50 - 40 * Math.cos(-0.44)} A40 40 0 0 1 ${50 + 40 * Math.sin(0.44)} ${50 - 40 * Math.cos(0.44)} Z`} />}
+        {heading != null && <path className="mp-cone" d={`M50 50 L${50 + R * 100 * Math.sin(-0.44)} ${50 - R * 100 * Math.cos(-0.44)} A${R * 100} ${R * 100} 0 0 1 ${50 + R * 100 * Math.sin(0.44)} ${50 - R * 100 * Math.cos(0.44)} Z`} />}
         {RINGS.map((m) => (
           <circle key={m} className={`mp-ring${m === RADIUS_M ? ' is-edge' : ''}`} cx="50" cy="50" r={R * 100 * ringScale(m)} />
         ))}
@@ -364,7 +364,7 @@ function AroundDisc({ place, dots, selected, onSelect, heading }: { place: { lat
         )
       })}
       {cards.map(([k, b]) => {
-        const at = onDisc(1, screenDeg(b, heading), R + 0.075)
+        const at = onDisc(1, screenDeg(b, heading), R + 0.065)
         return (
           <span key={k} className={`mp-card${k === 'n' ? ' is-n' : ''}`} style={{ left: pct(at.x), top: pct(at.y) }} aria-hidden="true">
             {s.compass[k]}

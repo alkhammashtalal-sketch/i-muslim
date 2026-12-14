@@ -80,7 +80,6 @@ const keep = {
   id: ID,
   version: rows.ar?.version ?? null,
   url: apiUrl('ar'),
-  page: `https://hadeethenc.com/ar/browse/hadith/${ID}`,
   hadeeth: ar.hadeeth,
   hadeethSha256: sha256(bytes),
   quote: { field: 'hadeeth', start, end: c, cpStart, cpEnd, text: quote, sha: sha16(quote), sha256: sha256(quoteBytes) },

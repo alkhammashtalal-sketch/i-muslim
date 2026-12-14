@@ -109,6 +109,8 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.suhoor.v1', // «منبّه السحور» (Ramadan 1.4.0, native/suhoor.ts)
   'muslim.suhoor.used', // the suhoor alarm was turned on once on this device (native/suhoor-device.ts)
   'muslim.wirdReminder.v1',
+  // «مسجدي» and «جامع الجمعة» with «نبّهني وقت الخروج» (B18, daily/saved-mosques.ts): a choice of the alerts, kept
+  'muslim.mosques.v1',
 ]
 /** Never erased here: the downloads' lists (the files themselves are removed from «التنزيلات»), when this device
  *  last asked for a rating (the system counts per device), the server's Hijri offset last read (the server's, not
