@@ -305,7 +305,13 @@ describe('the privacy policy: one line in each of the ten pages', () => {
       expect(dev, p).toMatch(/«[^»]+»/)
       expect(html, p).not.toMatch(/<li><strong>[^<]*<\/strong>[^<]*!/)
     }
-    expect(read('site/public/privacy.html')).toContain('أسئلتك الأخيرة وإجاباتها المحفوظة في «اسأل»:</strong> تبقى على جهازك فقط')
+    const ar = read('site/public/privacy.html')
+    expect(ar).toContain('أسئلتك الأخيرة وإجاباتك المحفوظة في «اسأل»:</strong> تبقى على جهازك فقط')
+    // what clears what: «امسحها» and the switch the recent questions only; the saved answers one by one, or «احذف نشاطي»
+    expect(ar).toContain('يمسحان الأسئلة الأخيرة وحدها')
+    expect(ar).toContain('تُحذف واحدةً واحدةً من «الإجابات» في «محفوظاتي»، أو كلها مع «احذف نشاطي»')
+    expect(read('site/public/en/privacy.html')).toContain('clear the recent questions only; the answers you keep are removed one by one from «Answers» in «Saved», or all together with «Delete my activity»')
+    for (const p of pages) expect(read(`site/public/${p}`), p).toMatch(/<time datetime="2026-12-15">/)
   })
 })
 
