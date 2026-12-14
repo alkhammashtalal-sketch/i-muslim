@@ -3743,5 +3743,29 @@
   "allTimes": "Alle Zeiten",
   "monthCard": "Gebetszeiten — {m}",
   "wholeMonth": "Der ganze Monat"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Ihre letzten Fragen",
+  "clearRecent": "Alle löschen",
+  "clearedRecent": "Ihre letzten Fragen wurden gelöscht.",
+  "recentNote": "Ihre Fragen und deren Antworten bleiben nur auf Ihrem Gerät und lassen sich ohne Verbindung öffnen.",
+  "answerKept": "Antwort auf Ihrem Gerät gespeichert",
+  "askAgain": "Tippen, um sie erneut zu stellen",
+  "today": "Heute",
+  "yesterday": "Gestern",
+  "save": "Speichern",
+  "saved": "Gespeichert",
+  "saveAria": "Die Antwort auf Ihrem Gerät speichern",
+  "unsaveAria": "Die Antwort aus Ihren gespeicherten Antworten entfernen",
+  "autoRetry": "Frage automatisch erneut stellen",
+  "autoRetryNote": "Wenn die Verbindung zurück ist, kommt die Antwort hierher",
+  "savedLink": "Ihre gespeicherten Antworten",
+  "savedCount": "Jetzt ohne Verbindung zu öffnen: {n}",
+  "tabAnswers": "Antworten ({n})",
+  "emptyAnswers": "Noch keine gespeicherten Antworten. Tippen Sie unter einer Antwort auf „Speichern“.",
+  "removeAnswer": "Aus den gespeicherten Antworten entfernen",
+  "answersNote": "Ihre gespeicherten Antworten bleiben auf Ihrem Gerät und erreichen uns nicht.",
+  "setKeep": "Meine letzten Fragen auf meinem Gerät behalten",
+  "setKeepHint": "Ausschalten löscht Ihre letzten Fragen."
  }
 }

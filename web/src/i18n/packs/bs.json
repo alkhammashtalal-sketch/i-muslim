@@ -3670,5 +3670,29 @@
   "allTimes": "Sva vremena",
   "monthCard": "Namaska vremena — {m}",
   "wholeMonth": "Cijeli mjesec"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Vaša nedavna pitanja",
+  "clearRecent": "Obriši ih",
+  "clearedRecent": "Vaša nedavna pitanja su obrisana.",
+  "recentNote": "Vaša pitanja i njihovi odgovori čuvaju se samo na vašem uređaju i otvaraju se bez veze.",
+  "answerKept": "Odgovor je sačuvan na vašem uređaju",
+  "askAgain": "Dodirnite da ponovo pitate",
+  "today": "Danas",
+  "yesterday": "Jučer",
+  "save": "Sačuvaj",
+  "saved": "Sačuvano",
+  "saveAria": "Sačuvajte odgovor na svom uređaju",
+  "unsaveAria": "Uklonite odgovor iz sačuvanih odgovora",
+  "autoRetry": "Ponovo postavi pitanje automatski",
+  "autoRetryNote": "Kad se veza vrati, odgovor stiže ovdje",
+  "savedLink": "Vaši sačuvani odgovori",
+  "savedCount": "Sada se otvaraju bez veze: {n}",
+  "tabAnswers": "Odgovori ({n})",
+  "emptyAnswers": "Još nema sačuvanih odgovora. Dodirnite «Sačuvaj» ispod bilo kojeg odgovora.",
+  "removeAnswer": "Ukloni iz sačuvanih odgovora",
+  "answersNote": "Vaši sačuvani odgovori ostaju na vašem uređaju i ne stižu do nas.",
+  "setKeep": "Čuvaj moja nedavna pitanja na mom uređaju",
+  "setKeepHint": "Isključivanje briše vaša nedavna pitanja."
  }
 }

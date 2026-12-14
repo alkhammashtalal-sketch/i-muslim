@@ -3718,5 +3718,29 @@
   "allTimes": "Tất cả giờ",
   "monthCard": "Giờ salah {m}",
   "wholeMonth": "Cả tháng"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Câu hỏi gần đây của bạn",
+  "clearRecent": "Xóa hết",
+  "clearedRecent": "Đã xóa các câu hỏi gần đây của bạn.",
+  "recentNote": "Câu hỏi và câu trả lời của bạn chỉ được lưu trên thiết bị của bạn, và mở được khi không có kết nối.",
+  "answerKept": "Câu trả lời được lưu trên thiết bị của bạn",
+  "askAgain": "Chạm để hỏi lại",
+  "today": "Hôm nay",
+  "yesterday": "Hôm qua",
+  "save": "Lưu",
+  "saved": "Đã lưu",
+  "saveAria": "Lưu câu trả lời trên thiết bị của bạn",
+  "unsaveAria": "Bỏ câu trả lời khỏi các câu đã lưu",
+  "autoRetry": "Tự động hỏi lại",
+  "autoRetryNote": "Khi có kết nối trở lại, câu trả lời sẽ đến đây",
+  "savedLink": "Các câu trả lời đã lưu của bạn",
+  "savedCount": "Mở được ngay khi không có kết nối: {n}",
+  "tabAnswers": "Câu trả lời ({n})",
+  "emptyAnswers": "Chưa có câu trả lời nào được lưu. Chạm «Lưu» bên dưới bất kỳ câu trả lời nào.",
+  "removeAnswer": "Bỏ khỏi các câu đã lưu",
+  "answersNote": "Các câu trả lời đã lưu nằm trên thiết bị của bạn và không đến với chúng tôi.",
+  "setKeep": "Lưu các câu hỏi gần đây trên thiết bị của tôi",
+  "setKeepHint": "Tắt đi sẽ xóa các câu hỏi gần đây của bạn."
  }
 }

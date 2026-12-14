@@ -39,6 +39,8 @@ export const ACTIVITY_KEYS: readonly string[] = [
   'muslim.today.state.v1', // «حالي اليوم»
   'muslim.wird.v1', // the memorisation plan
   'muslim.wird.cards.v1', // the hadiths' review cards
+  'muslim.ask.recent.v1', // «أسئلتك الأخيرة» (B19, polish/ask/ask-store.ts): the last 20 questions with their replies
+  'muslim.ask.saved.v1', // «احفظ الإجابة» (B19): the answers kept to open with no connection
 ]
 /** The memorisation plan's review cards, one key a juz (quran/mushaf/hifz-keys.ts JUZ_KEYS). */
 export const isJuzKey = (k: string) => /^imuslim\.hifz\.j\d{2}\.v1$/.test(k)
@@ -95,6 +97,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   // reload; the app only reads it back. A setting, kept (decision 104), and an erase here would come back at the next
   // widget sync. Unlike «يومك»'s order (muslim.home.cards.v1, muslim.shortcuts.order.v1), which the erase names.
   'muslim.adhkarWidget.order.v1',
+  'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19, polish/ask/ask-store.ts)
 ]
 export const ALERT_KEYS: readonly string[] = [
   'muslim.adhan.v1',
