@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
 import type { SuraSummary } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { getSuras } from './api'
@@ -17,6 +17,7 @@ import { IcTextSize } from '../v2/reading/ReaderDisplay'
 import '../v2/reading/display.css'
 import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
 import { toWesternDigits } from '../i18n/digits'
+import { PremiumIndex } from '../library/premium/premium-index'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -59,6 +60,11 @@ function parseRef(q: string): { sura: number; aya?: number } | null {
 
 export function QuranIndex() {
   const { t, lang } = useI18n()
+  // «المكتبة» in the premium design (B13, library/premium/LibraryPremium.tsx), in a build with VITE_POLISH_LIBRARY=on
+  // only and inside the premium page (premium-index.ts): the switch above is the page's, each shortcut's icon sits in a
+  // lapis circle, and «دروس التجويد» is its lapis card. Off, the literal false: every branch below is dead code, the
+  // context's module is dropped, and the index compiles as it was.
+  const P = import.meta.env.VITE_POLISH_LIBRARY === 'on' ? useContext(PremiumIndex) : false
   const num = numFmt(lang)
   const [suras, setSuras] = useState<SuraSummary[] | null>(null)
   const [failed, setFailed] = useState(false)
@@ -96,7 +102,7 @@ export function QuranIndex() {
 
   return (
     <div className="reader-index">
-      <LibraryTabs current="quran" />
+      {!P && <LibraryTabs current="quran" />}
       {badLink && (
         <p className="card-body" role="status">
           {t.readerNotFound}
@@ -131,20 +137,44 @@ export function QuranIndex() {
       <WardReminderLine />
       <nav className="rd-shortcuts" aria-label={r.myReading}>
         <ReaderLink to="/quran/saved" className="rd-shortcut">
-          <IcBookmark />
+          {P ? (
+            <span className="lbp-rd">
+              <IcBookmark />
+            </span>
+          ) : (
+            <IcBookmark />
+          )}
           {r.savedTitle}
         </ReaderLink>
         <ReaderLink to="/quran/ward" className="rd-shortcut">
-          <IcBook />
+          {P ? (
+            <span className="lbp-rd">
+              <IcBook />
+            </span>
+          ) : (
+            <IcBook />
+          )}
           {r.wardTitle}
         </ReaderLink>
         <ReaderLink to="/quran/reciters" className="rd-shortcut">
-          <IcMic />
+          {P ? (
+            <span className="lbp-rd">
+              <IcMic />
+            </span>
+          ) : (
+            <IcMic />
+          )}
           {r.recitersTitle}
         </ReaderLink>
         {/* «الخط والحجم» (add-on 0072-add60 §5). */}
         <ReaderLink to="/quran/display" className="rd-shortcut">
-          <IcTextSize />
+          {P ? (
+            <span className="lbp-rd">
+              <IcTextSize />
+            </span>
+          ) : (
+            <IcTextSize />
+          )}
           {DISPLAY[lang].open}
         </ReaderLink>
       </nav>

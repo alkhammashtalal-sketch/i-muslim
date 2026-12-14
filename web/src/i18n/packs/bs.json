@@ -3361,6 +3361,11 @@
   "arabicFrom": "Na arapskom, iz knjige koju kartica citira",
   "noBook": "Još nijedna knjiga na vašem jeziku ne objašnjava ovo ime; ovo je njegov arapski tekst."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Knjiga s trakom čita se u aplikaciji; ostale se otvaraju na svojim stranicama.",
+  "readsHere": "Čita se ovdje",
+  "opensOnSite": "Otvara se na svojoj stranici"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Podsjetnik",
   "remindOf": "Podsjetnik za «{g}»",

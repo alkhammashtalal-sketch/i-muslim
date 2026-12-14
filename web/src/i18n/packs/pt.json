@@ -3484,6 +3484,11 @@
   "arabicFrom": "Em árabe, do livro que o cartão cita",
   "noBook": "Ainda não há livro no seu idioma que explique este nome; este é o seu texto árabe."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "O livro com fita lê-se dentro da aplicação; os outros abrem no seu próprio site.",
+  "readsHere": "Lê-se aqui",
+  "opensOnSite": "Abre no seu site"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Lembrete",
   "remindOf": "Lembrete de «{g}»",

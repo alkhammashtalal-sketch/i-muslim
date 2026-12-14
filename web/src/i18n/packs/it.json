@@ -3475,6 +3475,11 @@
   "arabicFrom": "In arabo, dal libro che la scheda cita",
   "noBook": "Nessun libro nella tua lingua spiega ancora questo nome; ecco il suo testo arabo."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Un libro con il segnalibro si legge nell’app; gli altri si aprono sul proprio sito.",
+  "readsHere": "Si legge qui",
+  "opensOnSite": "Si apre sul suo sito"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Promemoria",
   "remindOf": "Promemoria per «{g}»",

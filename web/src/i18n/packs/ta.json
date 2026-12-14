@@ -3320,6 +3320,11 @@
   "arabicFrom": "அரபியில், அட்டை மேற்கோள் காட்டும் நூலிலிருந்து",
   "noBook": "இந்தப் பெயரை விளக்கும் நூல் உங்கள் மொழியில் இன்னும் இல்லை; இது அதன் அரபு உரை."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "நாடா உள்ள புத்தகம் செயலிக்குள்ளேயே படிக்கப்படும்; மற்றவை அவற்றின் சொந்தத் தளத்தில் திறக்கும்.",
+  "readsHere": "இங்கே படிக்கலாம்",
+  "opensOnSite": "அதன் தளத்தில் திறக்கும்"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "நினைவூட்டல்",
   "remindOf": "«{g}» நினைவூட்டல்",

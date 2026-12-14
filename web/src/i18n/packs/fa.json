@@ -3311,6 +3311,11 @@
   "arabicFrom": "به عربی، از کتابی که کارت از آن نقل می‌کند",
   "noBook": "هنوز کتابی به زبان شما این نام را شرح نمی‌دهد؛ این متن عربی آن است."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "کتابی که روبان دارد در خود برنامه خوانده می‌شود و بقیه در سایت خودشان باز می‌شوند.",
+  "readsHere": "همین‌جا خوانده می‌شود",
+  "opensOnSite": "در سایت خودش باز می‌شود"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "یادآوری",
   "remindOf": "یادآوری «{g}»",

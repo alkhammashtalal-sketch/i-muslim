@@ -3347,6 +3347,11 @@
   "arabicFrom": "На арабском, из книги, которую цитирует карточка",
   "noBook": "Пока нет книги на вашем языке, объясняющей это имя; вот его арабский текст."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Книга с ленточкой читается в приложении; остальные открываются на своих сайтах.",
+  "readsHere": "Читается здесь",
+  "opensOnSite": "Открывается на своём сайте"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Напоминание",
   "remindOf": "Напоминание: «{g}»",

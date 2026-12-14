@@ -3313,6 +3313,11 @@
   "arabicFrom": "بە عەرەبی، لەو کتێبەی کارتەکە لێی دەگوازێتەوە",
   "noBook": "هێشتا هیچ کتێبێک بە زمانەکەت ئەم ناوە ڕوون ناکاتەوە؛ ئەمە دەقە عەرەبییەکەیەتی."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "ئەو کتێبەی شریتی تێدایە لەناو ئەپەکەدا دەخوێندرێتەوە؛ ئەوانی تر لە ماڵپەڕی خۆیان دەکرێنەوە.",
+  "readsHere": "لێرە دەخوێندرێتەوە",
+  "opensOnSite": "لە ماڵپەڕی خۆی دەکرێتەوە"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "بیرخستنەوە",
   "remindOf": "بیرخستنەوەی «{g}»",
