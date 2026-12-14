@@ -22,7 +22,7 @@ export type SeasonReminderText = {
   intendLine: string
 }
 
-const BASE: Record<BaseLang, SeasonReminderText> = {
+const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
   ar: {
     fresh: 'جديد',
     sheet: 'ذكّرني بالصيام',
@@ -175,4 +175,4 @@ const BASE: Record<BaseLang, SeasonReminderText> = {
   },
 }
 
-export const SEASON_REMINDER_TEXT = withPacks('web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT', BASE)
+export const SEASON_REMINDER_TEXT = withPacks('web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT', SEASON_REMINDER_TEXT_BASE)

@@ -48,7 +48,7 @@ export type MyCalendarText = {
   /** The settings' line (SeasonReminderRows): the days intended, {days} their dates. */
   intendedDays: string
 }
-const BASE: Record<BaseLang, MyCalendarText> = {
+const MY_CALENDAR_TEXT_BASE: Record<BaseLang, MyCalendarText> = {
   ar: {
     eventDay: 'مناسبتك اليوم',
     eventDayBefore: 'مناسبتك غدًا',
@@ -491,7 +491,7 @@ const BASE: Record<BaseLang, MyCalendarText> = {
   },
 }
 
-export const MY_CALENDAR_TEXT = withPacks('web/src/native/my-calendar-strings.ts#MY_CALENDAR_TEXT', BASE)
+export const MY_CALENDAR_TEXT = withPacks('web/src/native/my-calendar-strings.ts#MY_CALENDAR_TEXT', MY_CALENDAR_TEXT_BASE)
 
 /** The occasions' reminder lines (bells.ts planAlerts eventWords), Arabic for a language without them. */
 export function eventWords(lang: string) {
