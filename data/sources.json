@@ -1420,6 +1420,31 @@
    "site": "https://github.com/cosinekitty/astronomy"
   },
   {
+   "id": "suncalc",
+   "group": "tools",
+   "name": "SunCalc",
+   "take": {
+    "ar": "طور القمر المرسوم في التقويم لكل يوم",
+    "en": "The Moon’s phase drawn for each day in the calendar",
+    "ur": "کیلنڈر میں ہر دن کے لیے بنی چاند کی منزل",
+    "id": "Fase Bulan yang digambar untuk setiap hari di kalender",
+    "ms": "Fasa Bulan yang dilukis bagi setiap hari dalam kalendar",
+    "tr": "Takvimde her gün için çizilen Ay’ın evresi",
+    "fr": "La phase de la Lune dessinée pour chaque jour du calendrier",
+    "es": "La fase de la Luna dibujada para cada día del calendario",
+    "bn": "ক্যালেন্ডারে প্রতিটি দিনের জন্য আঁকা চাঁদের কলা",
+    "hi": "कैलेंडर में हर दिन के लिए बनी चाँद की कला"
+   },
+   "prepared": "Volodymyr Agafonkin",
+   "version": "2.1.4",
+   "licence": {
+    "name": "BSD-2-Clause",
+    "url": "https://github.com/mourner/suncalc/blob/e74c269603dc232d0b3c9d0b4cabe9d75be35c25/LICENSE"
+   },
+   "site": "https://github.com/mourner/suncalc",
+   "flag": "calendar"
+  },
+  {
    "id": "sky-open-meteo",
    "group": "tools",
    "name": "Open-Meteo",

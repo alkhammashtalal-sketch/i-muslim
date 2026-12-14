@@ -1982,6 +1982,11 @@
   "willAdd.other": "{n} event ang idaragdag",
   "hint": "Para ipakita ang petsang Hijri sa Calendar app: Settings → Apps → Calendar → Alternate Calendars → Hijri (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Ngayon",
+  "upcoming": "Paparating",
+  "dayRange": "{from}–{to} {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "Itinatagubilin",
   "legend.not": "Hindi inaayunuhan",
@@ -2548,6 +2553,7 @@
   "sources.sky-hyg.take": "Ang mga bituin: ang kanilang mga lugar, magnitude, kulay, layo at mga pangalan sa IAU",
   "sources.sky-d3celestial.take": "Ang mga pangalang Arabe ng mga bituin gaya ng ibinibigay ng pinagmulan, at ang mga pangalan at linya ng mga konstelasyon",
   "sources.sky-astronomy-engine.take": "Ang mga lugar ng Araw at ng Buwan, ang yugto ng Buwan at ang sidereal na oras para sa langit ng lungsod mo",
+  "sources.suncalc.take": "Ang yugto ng Buwan na iginuhit para sa bawat araw sa kalendaryo",
   "sources.sky-open-meteo.take": "Datos ng panahon para sa lugar mo sa «Ang itsura ng araw mo»: ulap, ulan at temperatura",
   "sources.sky-open-meteo.fetchedNote": "Hanggang isang beses kada oras, gamit ang posisyon ng lugar mo na inikot; itinatago sa device mo; iniaangkop ang datos nito para iguhit ang langit",
   "sources.sky-cams.take": "Alikabok malapit sa lupa sa «Ang itsura ng araw mo», sa pamamagitan ng serbisyo ng kalidad ng hangin ng Open-Meteo",

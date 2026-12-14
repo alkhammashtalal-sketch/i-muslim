@@ -1,0 +1,345 @@
+// «التقويم» in the premium design (relay/w1/topics/calendar-premium.md B16; the board design-audit/calendar/calendar-board.jpg
+// and final-day, final-day-sheet, final-night), read only in a build with VITE_POLISH_CALENDAR=on. It draws the classic
+// screen's own month, marks, offset and sheets (Calendar.tsx CalendarView); nothing on it is computed in a new way.
+// Nothing of the classic screen is gone: the months' arrows, the Hijri and Gregorian grid, the three marks and their key,
+// the day's line, the Umm al-Qura and Supreme Court line, «ضبط التاريخ», «لماذا لا نعرض بعض المناسبات؟», the day's
+// evidence and «أضف إلى تقويم الجهاز»; a tapped day's occasions and their hadiths, under the grid before, are in the
+// day's sheet now (DaySheet.tsx), with its evidence.
+//   1 the month's head: the sky inside the gilded frame (cal_sky.jpg by day, cal_sky_night.jpg with its crescent by night,
+//     as approved), the month's name in Amiri, «١٤٤٨ هـ» under it, the two gold arrows at the sides, the Gregorian span
+//     on the horizon (the year at both ends when they differ);
+//   2 the grid: paper cells, the Hijri day in Amiri over the Gregorian, the mark under them; Friday's column a little
+//     darker with its name in lapis; past days fainter; today a lapis medal in a gold ring; the white days (13–15) in the
+//     full moon's glow with a gold edge and their own key; the chosen day in a gold ring;
+//   3 today's lapis card with the true moon of the day (SunCalc), and the fasting line «غدًا …» under it, opening the
+//     next day's sheet;
+//   4 «القادم»: the white days, Ramadan (the home's and the Ramadan page's own counts, cal-premium-model.ts), then
+//     «أضف إلى تقويم الجهاز» where it is offered;
+//   5 the day's sheet (DaySheet.tsx);
+//   6 the foot: the Supreme Court's line, then «ضبط التاريخ» and «لماذا لا نعرض بعض المناسبات؟».
+// Motion (motion-premium.md; the tokens of v2/motion/tokens.ts, 200 ms at most by CLAUDE.md §11): one moment, the month
+// sliding in the way the language reads (the next from the left in Arabic); with «تقليل الحركة» a fade.
+import { useLayoutEffect, useMemo, useRef, useState, type AnimationEvent, type CSSProperties } from 'react'
+import { langMeta, useI18n } from '../../../i18n'
+import { hijriParts } from '../../../daily/hijri'
+import type { CalendarView } from '../../daily/Calendar'
+import { eventsOn, sameDay, type CalDay } from '../../daily/calendar-model'
+import { AddDaySheet } from '../../daily/DeviceCalendarSheets'
+import { tomorrowLine } from '../../daily/fasting-line'
+import { fastDayLocal } from '../../daily/fasting-model'
+import { FastMark } from '../../daily/FastMark'
+import { fill, gregorianText, hijriWritten, num, plural } from '../../daily/format'
+import { IcAdjust, IcCalendar, IcChevron, IcChevronPrev, IcQuestion } from '../../daily/icons'
+import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
+import { DEVCAL } from '../../daily/strings-devcal'
+import { FAST } from '../../daily/strings-fasting'
+import { TODAY } from '../../daily/strings-today'
+import { HOME } from '../../home/strings'
+import { Medal, PremiumPage } from '../empty/PremiumPage'
+import { isWhite, slideOf, upcoming, type Upcoming } from './cal-premium-model'
+import { DaySheet } from './DaySheet'
+import { CP_FRAMES, CP_WHOLE } from './frames'
+import { MoonDisc } from './MoonDisc'
+import { CALENDAR_PREMIUM } from './strings-calendar-premium'
+import './calendar-premium.css'
+
+const DAY = 86_400_000
+const local = (d: Date, k: number) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + k, 12)
+const capital = (x: string) => x.charAt(0).toLocaleUpperCase() + x.slice(1)
+
+export default function CalendarPremium({ v }: { v: CalendarView }) {
+  const { lang } = useI18n()
+  const rtl = langMeta(lang).dir === 'rtl'
+  const s = TODAY[lang]
+  const f = FAST[lang]
+  const P = CALENDAR_PREMIUM[lang]
+  const occ = HOME[lang].occ
+  const { month, fasts, offset, today } = v
+  const shift = (d: Date) => new Date(d.getTime() + offset * DAY)
+  const first = month[0]
+  const last = month[month.length - 1]
+  const monthName = hijriWritten(shift(first.date), lang, { month: 'long' }) ?? ''
+  const year = hijriWritten(shift(first.date), lang, { year: 'numeric' }) ?? ''
+  const twoYears = first.date.getFullYear() !== last.date.getFullYear()
+  const range = `${gregorianText(first.date, lang, { day: 'numeric', month: 'long', ...(twoYears ? { year: 'numeric' } : {}) })} – ${gregorianText(last.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}`
+  const weekdayIn = (weekday: 'short' | 'narrow' | 'long') => Array.from({ length: 7 }, (_, i) => gregorianText(new Date(2026, 9, 11 + i, 12), lang, { weekday }))
+  const weekdays = weekdayIn('short')
+  const narrowDays = weekdayIn('narrow')
+  const longDays = weekdayIn('long')
+  const hijriName = (d: Date) => hijriWritten(shift(d), lang, { day: 'numeric', month: 'long' }) ?? ''
+
+  // The weekday names: the short ones where each fits its column, else the narrow («ح»), the whole name for screen readers.
+  const headRef = useRef<HTMLDivElement>(null)
+  const [narrow, setNarrow] = useState(false)
+  useLayoutEffect(() => {
+    const el = headRef.current
+    if (!el) return
+    const check = () => {
+      const spans = [...el.querySelectorAll<HTMLElement>('.cp-wd-measure')]
+      const col = el.querySelector<HTMLElement>('.cp-wd')
+      if (col && spans.length) setNarrow(Math.max(...spans.map((x) => x.getBoundingClientRect().width)) > col.clientWidth - 2)
+    }
+    check()
+    const ro = new ResizeObserver(check)
+    ro.observe(el)
+    return () => ro.disconnect()
+  }, [lang])
+
+  // The month's one moment: it slides in the way the language reads, after an arrow only.
+  const [dx, setDx] = useState(0)
+  const step = (way: 'prev' | 'next') => {
+    setDx(slideOf(way, rtl))
+    v.step(way)
+  }
+  const settled = (e: AnimationEvent) => {
+    if (e.target === e.currentTarget) setDx(0)
+  }
+  const slide = dx ? { className: ' cp-slide', style: { '--cp-dx': `${dx}px` } as CSSProperties } : { className: '', style: undefined }
+
+  // The day's sheet: a day of the grid, or tomorrow from the fasting line (maybe in the next month).
+  const [open, setOpen] = useState<Date | null>(null)
+  const [addDay, setAddDay] = useState<Date | null>(null)
+  const sheetDay = useMemo(() => {
+    if (!open) return null
+    const inMonth = month.find((d) => sameDay(d.date, open))
+    const h = inMonth?.h ?? hijriParts(open, offset)
+    return {
+      date: open,
+      fast: inMonth ? (fasts.get(inMonth.date.getTime()) ?? null) : fastDayLocal(open, offset),
+      events: inMonth ? inMonth.events : h ? eventsOn(h, open.getDay()) : [],
+    }
+  }, [open, month, fasts, offset])
+
+  const tomorrow = local(today, 1)
+  const tomorrowFast = useMemo(() => fastDayLocal(tomorrow, offset), [tomorrow.getTime(), offset])
+  const tLine = tomorrowLine(tomorrowFast, tomorrow.getDay(), lang)
+  const next = useMemo(() => upcoming(today, offset), [today.getTime(), offset])
+  const sep = lang === 'ar' || lang === 'ur' ? '، ' : ', '
+
+  return (
+    <PremiumPage title={s.calTitle} testId="calendar-premium" className="cp-page" frames={CP_FRAMES} whole={CP_WHOLE}>
+      <section className="pe-frame cp-frame" data-testid="cp-month" aria-label={`${monthName} ${year}`}>
+        <div className="cp-sky" data-testid="cp-sky">
+          <button type="button" className="cp-nav" aria-label={s.prevMonth} onClick={() => step('prev')} data-testid="cp-prev">
+            <IcChevronPrev />
+          </button>
+          <div className={`cp-sky-title${slide.className}`} style={slide.style} key={`t${first.date.getTime()}`}>
+            <p className="cp-mname" data-testid="cp-mname">
+              {monthName}
+            </p>
+            <p className="cp-myear">{year}</p>
+          </div>
+          <button type="button" className="cp-nav" aria-label={s.nextMonth} onClick={() => step('next')} data-testid="cp-next">
+            <IcChevron size={19} />
+          </button>
+          <p className="cp-range" data-testid="cp-range">
+            {range}
+          </p>
+        </div>
+        <div className="cp-wds" ref={headRef} aria-hidden="true">
+          {weekdays.map((w, i) => (
+            <span key={w} className={`cp-wd${i === 5 ? ' is-fri' : ''}`}>
+              {narrow ? narrowDays[i] : w}
+              <span className="cp-wd-measure">{w}</span>
+            </span>
+          ))}
+        </div>
+        <div
+          key={first.date.getTime()}
+          className={`cp-grid${slide.className}`}
+          style={slide.style}
+          onAnimationEnd={settled}
+          data-testid="cp-grid"
+          data-rows={Math.ceil((first.weekday + month.length) / 7)}
+          data-days={month.length}
+        >
+          {Array.from({ length: first.weekday }, (_, i) => (
+            <span key={`b${i}`} className="cp-blank" aria-hidden="true" />
+          ))}
+          {month.map((d) => (
+            <DayCell
+              key={d.date.getTime()}
+              d={d}
+              today={today}
+              selected={v.selected}
+              label={(kind, single) =>
+                [
+                  longDays[d.weekday],
+                  fill(s.dayLabel, { hijri: hijriName(d.date), greg: gregorianText(d.date, lang, { day: 'numeric', month: 'long' }) }),
+                  kind === 'recommended' ? f.legend.recommended : kind === 'not' ? f.legend.not : '',
+                  single ? f.legend.single : '',
+                  isWhite(d) ? occ.names.white_days : '',
+                ]
+                  .filter(Boolean)
+                  .join(sep)
+              }
+              fast={fasts.get(d.date.getTime()) ?? null}
+              onPick={() => {
+                v.select(d.date)
+                setOpen(d.date)
+              }}
+            />
+          ))}
+        </div>
+        <div className="cp-legend">
+          <span>
+            <span className="dt-cal-dot is-legend" aria-hidden="true" />
+            {f.legend.recommended}
+          </span>
+          <span>
+            <span className="dt-cal-mark is-not is-legend" aria-hidden="true" />
+            {f.legend.not}
+          </span>
+          <span>
+            <span className="dt-cal-mark is-single is-legend" aria-hidden="true" />
+            {f.legend.single}
+          </span>
+          <span data-testid="cp-legend-white">
+            <span className="cp-white-key" aria-hidden="true" />
+            {occ.names.white_days}
+          </span>
+        </div>
+      </section>
+
+      <section className="cp-today" data-testid="cp-today" aria-label={P.today}>
+        <span className="cp-medal" aria-hidden="true">
+          <MoonDisc date={today} r={17} />
+        </span>
+        <span className="cp-today-text">
+          <span className="cp-today-k">{P.today}</span>
+          <span className="cp-today-h">{hijriWritten(shift(today), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) ?? ''}</span>
+          <span className="cp-today-g">{gregorianText(today, lang, { day: 'numeric', month: 'long', year: 'numeric' })}</span>
+        </span>
+      </section>
+      {tLine && (
+        <button type="button" className="cp-tmr" data-testid="cp-tomorrow" onClick={() => setOpen(tomorrow)} aria-label={`${tLine.text}${tLine.sighting ? `${sep}${tLine.sighting}` : ''}${sep}${f.opens}`}>
+          <FastMark kind={tomorrowFast?.kind ?? null} />
+          <span className="cp-tmr-text">
+            <span>{tLine.text}</span>
+            {tLine.sighting && <span className="cp-tmr-sub">{tLine.sighting}</span>}
+          </span>
+          <IcChevron />
+        </button>
+      )}
+
+      {(next.length > 0 || v.device.many) && (
+        <>
+          <h2 className="cp-sec">
+            <Medal />
+            {P.upcoming}
+          </h2>
+          <section className="pe-frame cp-frame cp-next" data-testid="cp-upcoming">
+            {next.map((u) => (
+              <UpcomingRow key={u.kind === 'occasion' ? u.key : u.kind} u={u} offset={offset} />
+            ))}
+            {v.device.many && (
+              <button type="button" className="cp-btn cp-btn-in" data-devcal="occasions" onClick={v.openOccasions}>
+                <IcCalendar />
+                <span>{DEVCAL[lang].addOccasions}</span>
+              </button>
+            )}
+          </section>
+          {v.device.many && <p className="cp-note dt-devcal-hint">{DEVCAL[lang].hint}</p>}
+        </>
+      )}
+
+      <p className="cp-court" data-testid="cp-court">
+        {s.courtLine}
+      </p>
+      <div className="cp-foot">
+        <button type="button" className="cp-btn" onClick={v.openAdjust} data-testid="cp-adjust">
+          <IcAdjust />
+          <span>{s.adjustDate}</span>
+        </button>
+        <button type="button" className="cp-btn" onClick={v.openWhy} data-testid="cp-why">
+          <IcQuestion />
+          <span>{s.whyButton}</span>
+        </button>
+      </div>
+
+      {sheetDay && (
+        <DaySheet
+          date={sheetDay.date}
+          title={hijriWritten(shift(sheetDay.date), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+          sub={gregorianText(sheetDay.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
+          fast={sheetDay.fast}
+          events={sheetDay.events}
+          onClose={() => setOpen(null)}
+          onAdd={
+            v.device.day
+              ? () => {
+                  setAddDay(sheetDay.date)
+                  setOpen(null)
+                }
+              : undefined
+          }
+        />
+      )}
+      {addDay && v.device.day && <AddDaySheet open onClose={() => setAddDay(null)} date={addDay} offset={offset} ability={v.device} />}
+      {v.sheets}
+    </PremiumPage>
+  )
+}
+
+function DayCell({
+  d,
+  today,
+  selected,
+  fast,
+  label,
+  onPick,
+}: {
+  d: CalDay
+  today: Date
+  selected: Date
+  fast: ReturnType<typeof fastDayLocal>
+  label: (kind: string | null, single: boolean) => string
+  onPick: () => void
+}) {
+  const { lang } = useI18n()
+  const isToday = sameDay(d.date, today)
+  const isSel = sameDay(d.date, selected)
+  const kind = fast?.kind ?? null
+  const single = kind === 'single' || !!fast?.reasons.includes('friday')
+  const past = d.date.getTime() < today.getTime() && !isToday
+  const cls = ['cp-day', isToday && 'is-today', isSel && !isToday && 'is-selected', past && 'is-past', isWhite(d) && 'is-white', d.weekday === 5 && 'is-fri'].filter(Boolean).join(' ')
+  return (
+    <button type="button" className={cls} data-fast={kind ?? undefined} data-h={d.h.day} aria-label={label(kind, single)} aria-pressed={isSel} aria-current={isToday ? 'date' : undefined} onClick={onPick}>
+      <span className="cp-h">{num(d.h.day, lang)}</span>
+      <span className="cp-g">{num(d.date.getDate(), lang)}</span>
+      {(kind || single) && (
+        <span className="cp-marks" aria-hidden="true">
+          {kind === 'recommended' && <span className="dt-cal-dot" />}
+          {kind === 'not' && <span className="dt-cal-mark is-not" />}
+          {single && <span className="dt-cal-mark is-single" />}
+        </span>
+      )}
+    </button>
+  )
+}
+
+function UpcomingRow({ u, offset }: { u: Upcoming; offset: number }) {
+  const { lang } = useI18n()
+  const P = CALENDAR_PREMIUM[lang]
+  const occ = HOME[lang].occ
+  const when = u.days <= 0 ? capital(occ.today) : u.days === 1 ? capital(occ.tomorrow) : plural(occ.days, u.days, lang)
+  const longDate = (d: Date) => gregorianText(d, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+  const at = u.kind === 'white' ? u.from : u.first
+  const name = u.kind === 'white' ? occ.names.white_days : u.kind === 'ramadan' ? fill(RAMADAN[lang].yearTitle, { y: num(u.year, lang) }) : occ.names[u.key]
+  const sub =
+    u.kind === 'white'
+      ? fill(P.dayRange, { from: num(13, lang), to: num(15, lang), month: hijriWritten(new Date(u.from.getTime() + offset * DAY), lang, { month: 'long' }) ?? '' })
+      : longDate(u.first)
+  return (
+    <div className="cp-row" data-testid={`cp-up-${u.kind}`} data-days={u.days}>
+      <span className="cp-medal cp-medal-row" aria-hidden="true">
+        <MoonDisc date={at} r={13} />
+      </span>
+      <span className="cp-row-text">
+        <span className="cp-row-name">{name}</span>
+        <span className="cp-row-sub">{sub}</span>
+      </span>
+      <span className="cp-pill">{when}</span>
+    </div>
+  )
+}

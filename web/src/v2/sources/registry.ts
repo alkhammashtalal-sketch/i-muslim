@@ -45,8 +45,9 @@ export type Source = {
   site?: string
   /** 'qf': a row shown only while our server has Quran Foundation's extras on (add-on 0072-add71; qf-extras.ts).
    *  'roots': only in a build whose search by root data comes from QUL (add-on 0072-add147 §2; __ROOTS_DATA__);
-   *  'roots-qac': only in one whose data comes from the Quranic Arabic Corpus too (add-on 0072-add144 §2). */
-  flag?: 'qf' | 'roots' | 'roots-qac'
+   *  'roots-qac': only in one whose data comes from the Quranic Arabic Corpus too (add-on 0072-add144 §2).
+   *  'calendar': only in a build with the premium calendar, which alone draws with it (VITE_POLISH_CALENDAR, B16). */
+  flag?: 'qf' | 'roots' | 'roots-qac' | 'calendar'
 }
 
 // The texts in the later languages from their packs (web/src/i18n/pack-core.ts); `versions` is a release per language, not text.

@@ -1991,6 +1991,11 @@
   "willAdd.other": "Sẽ thêm {n} sự kiện",
   "hint": "Để hiển thị ngày Hijri trong ứng dụng Lịch: Cài đặt → Ứng dụng → Lịch → Lịch thay thế → Hijri (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Hôm nay",
+  "upcoming": "Sắp tới",
+  "dayRange": "{from}–{to} {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "Khuyến khích",
   "legend.not": "Không nhịn chay",
@@ -2554,6 +2559,7 @@
   "sources.sky-hyg.take": "Các ngôi sao: vị trí, cấp sao, màu sắc, khoảng cách và tên IAU",
   "sources.sky-d3celestial.take": "Tên tiếng Ả Rập của các ngôi sao như nguồn ghi, cùng tên và đường nối của các chòm sao",
   "sources.sky-astronomy-engine.take": "Vị trí của Mặt Trời và Mặt Trăng, pha Mặt Trăng và giờ sao cho bầu trời thành phố của bạn",
+  "sources.suncalc.take": "Pha Mặt Trăng được vẽ cho mỗi ngày trong lịch",
   "sources.sky-open-meteo.take": "Dữ liệu thời tiết nơi bạn ở trong «Diện mạo ngày của bạn»: mây, mưa và nhiệt độ",
   "sources.sky-open-meteo.fetchedNote": "Tối đa mỗi giờ một lần, với vị trí nơi bạn ở đã làm tròn; lưu trên thiết bị của bạn; dữ liệu được chuyển thể để vẽ bầu trời",
   "sources.sky-cams.take": "Bụi gần mặt đất trong «Diện mạo ngày của bạn», qua dịch vụ chất lượng không khí của Open-Meteo",

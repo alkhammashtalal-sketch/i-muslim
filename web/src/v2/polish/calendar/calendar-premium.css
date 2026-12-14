@@ -1,0 +1,786 @@
+/* «التقويم» in the premium design (CalendarPremium.tsx; relay/w1/topics/calendar-premium.md B16; the board
+ * design-audit/calendar/models_cal.html). Read only with the screen's lazy chunk in a build with VITE_POLISH_CALENDAR=on.
+ * On the premium pages' paper and frame (polish/empty/premium-empty.css: .pe, .pe-frame with nine.png, the gold buttons'
+ * rim, the lapis by night). Sizes in rem, so the phone's text size reaches every text; 13 px the smallest text; every
+ * button at least 44 px high (a day's cell 56 high and its whole column wide); the lapis on the paper 10.6:1, the muted
+ * 5.6:1, the dark gold 5.3:1. Motion: the month's slide alone, on the shared tokens (motion.css), a fade with «تقليل
+ * الحركة». */
+
+.cp-page {
+  --cp-paper: linear-gradient(180deg, #fffcf4, #f7eed8);
+  --cp-rim: inset 0 0 0 0.8px rgba(201, 162, 74, 0.6);
+}
+/* the grid wants the width: the page's sides and the frame's edge narrower than the other premium pages' */
+.cp-page .pe-main {
+  padding-inline: 8px;
+}
+.pe-frame.cp-frame {
+  border-width: 14px;
+  padding: 4px 2px 6px;
+}
+
+/* ── 1 the month's head: the sky inside the frame ── */
+.cp-sky {
+  position: relative;
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  grid-template-rows: auto auto;
+  align-items: center;
+  gap: 0 6px;
+  min-height: 7.75rem;
+  padding: 10px 8px 0;
+  border-radius: 12px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #efe6cf url('./art/cal_sky.jpg') center bottom / cover no-repeat;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.75);
+}
+/* the paper's light over the painted sky and a soft glow on the horizon, so the words keep their contrast */
+.cp-sky::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background:
+    radial-gradient(60% 46% at 50% 32%, rgba(255, 250, 236, 0.7), rgba(255, 250, 236, 0) 100%),
+    linear-gradient(180deg, rgba(255, 250, 236, 0.1) 40%, rgba(255, 248, 232, 0.78) 88%);
+}
+.pe[data-light='night'] .cp-sky {
+  background-image: url('./art/cal_sky_night.jpg');
+  background-color: #14275a;
+}
+.pe[data-light='night'] .cp-sky::before {
+  background:
+    radial-gradient(60% 46% at 50% 32%, rgba(10, 20, 50, 0.45), rgba(10, 20, 50, 0) 100%),
+    linear-gradient(180deg, rgba(10, 20, 50, 0) 40%, rgba(10, 20, 50, 0.72) 90%);
+}
+.cp-sky-title {
+  grid-column: 2;
+  grid-row: 1;
+  min-width: 0;
+  text-align: center;
+}
+.cp-mname {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 2.125rem;
+  line-height: 1.35;
+  color: #1e3a6b;
+  overflow-wrap: anywhere;
+  text-shadow:
+    0 1px 0 rgba(255, 250, 236, 0.9),
+    0 0 12px rgba(255, 250, 236, 0.9);
+}
+.cp-myear {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #795d24;
+  text-shadow: 0 0 8px rgba(255, 250, 236, 0.95);
+}
+.pe[data-light='night'] .cp-mname {
+  color: #fbf0d2;
+  text-shadow: 0 0 10px rgba(10, 20, 50, 0.85);
+}
+.pe[data-light='night'] .cp-myear {
+  color: #f0d38c;
+  text-shadow: 0 0 8px rgba(10, 20, 50, 0.9);
+}
+.cp-nav {
+  grid-row: 1;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 250, 240, 0.94);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.3),
+    0 2px 6px rgba(60, 40, 10, 0.15);
+  color: #1e3a6b;
+  cursor: pointer;
+}
+.cp-range {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  margin: 6px 0 0;
+  padding-bottom: 8px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.6;
+  text-align: center;
+  color: #3f3325;
+  text-shadow: 0 0 6px rgba(255, 248, 232, 0.95);
+}
+.pe[data-light='night'] .cp-range {
+  color: #f3ead6;
+  text-shadow: 0 0 6px rgba(10, 20, 50, 0.95);
+}
+
+/* ── 2 the grid ── */
+.cp-wds,
+.cp-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 3px;
+}
+.cp-wds {
+  margin: 10px 0 4px;
+}
+.cp-wd {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.6;
+  text-align: center;
+  white-space: nowrap;
+  color: #5f574b;
+}
+.cp-wd.is-fri {
+  color: #1e3a6b;
+}
+.cp-wd-measure {
+  position: absolute;
+  visibility: hidden;
+  white-space: nowrap;
+  inset-inline-start: 0;
+}
+.cp-blank {
+  min-height: 56px;
+}
+.cp-day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  height: 3.5rem;
+  min-height: 56px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--cp-paper);
+  box-shadow: var(--cp-rim);
+  color: #1d1914;
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.cp-h {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.3125rem;
+  line-height: 1.15;
+}
+.cp-g {
+  font-size: 0.8125rem;
+  line-height: 1.2;
+  color: #5f574b;
+}
+.cp-day .dt-cal-marks {
+  position: static;
+  margin-top: 2px;
+  min-height: 6px;
+}
+.cp-day .dt-cal-dot {
+  width: 6px;
+  height: 6px;
+  background: #b48a2e;
+  box-shadow: 0 0 0 1px rgba(255, 250, 236, 0.9);
+}
+.cp-day .dt-cal-mark.is-not,
+.cp-legend .dt-cal-mark.is-not {
+  background: #1e3a6b;
+}
+.cp-day .dt-cal-mark.is-single,
+.cp-legend .dt-cal-mark.is-single {
+  border-color: #6d604b;
+}
+.cp-legend .dt-cal-dot {
+  background: #b48a2e;
+}
+.cp-day.is-fri {
+  background: linear-gradient(180deg, #f8f2e2, #efe3c4);
+}
+.cp-day.is-past .cp-h {
+  color: #6b5f4e;
+}
+/* the white days: the full moon's glow and a gold edge */
+.cp-day.is-white {
+  background: radial-gradient(circle at 50% 40%, #fffdf6 0, #fbf3dc 55%, #f3e4bd 100%);
+  box-shadow:
+    inset 0 0 0 1px #d2b264,
+    0 0 10px rgba(240, 215, 150, 0.7);
+}
+.cp-day.is-selected {
+  box-shadow:
+    inset 0 0 0 2px #c9a24a,
+    0 0 0 3px rgba(201, 162, 74, 0.3);
+}
+/* today: the lapis medal in its gold ring */
+.cp-day.is-today {
+  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3px #fbf4e2,
+    0 0 0 3.6px rgba(201, 162, 74, 0.6);
+  color: #fbf0d2;
+}
+.cp-day.is-today .cp-h {
+  color: #fbf0d2;
+}
+.cp-day.is-today .cp-g {
+  color: #f0d38c;
+}
+.cp-day.is-today .dt-cal-dot {
+  background: #f0d38c;
+  box-shadow: none;
+}
+.cp-day.is-today .dt-cal-mark.is-not {
+  background: #fbf0d2;
+}
+.cp-day.is-today .dt-cal-mark.is-single {
+  border-color: #fbf0d2;
+}
+.cp-day:focus-visible,
+.cp-nav:focus-visible,
+.cp-btn:focus-visible,
+.cp-tmr:focus-visible,
+.cp-x:focus-visible,
+.cp-cta:focus-visible,
+.cp-read:focus-visible {
+  outline: 2px solid #1e3a6b;
+  outline-offset: 2px;
+}
+.cp-legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 14px;
+  margin: 10px 2px 2px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #5f574b;
+}
+.cp-legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.cp-white-key {
+  display: inline-block;
+  width: 14px;
+  height: 10px;
+  border-radius: 4px;
+  background: radial-gradient(circle, #fffdf6, #f3e4bd);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+
+/* the month's one moment: in the way the language reads (--cp-dx), on the shared tokens; a fade with less motion */
+.cp-slide {
+  animation: cp-in var(--motion-slow, 200ms) var(--ease-enter, cubic-bezier(0.2, 0, 0, 1)) both;
+}
+@keyframes cp-in {
+  from {
+    transform: translateX(var(--cp-dx, 0));
+    opacity: 0.25;
+  }
+}
+@keyframes cp-fade {
+  from {
+    opacity: 0.4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cp-slide {
+    animation: cp-fade var(--motion-fast, 120ms) linear both;
+  }
+}
+
+/* ── 3 today's card and the fasting line ── */
+.cp-today {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 4px 0;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 3px #1e3a6b,
+    inset 0 0 0 3.7px rgba(226, 194, 122, 0.55),
+    0 4px 12px rgba(20, 35, 80, 0.25);
+}
+.cp-medal {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #1a2f5e, #10224a);
+  box-shadow: 0 0 0 1px #e2c27a;
+}
+.cp-medal .cp-moon {
+  filter: drop-shadow(0 0 4px rgba(255, 240, 200, 0.6));
+}
+.cp-today-text {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.cp-today-k {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #e9cd88;
+}
+.cp-today-h {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.3125rem;
+  line-height: 1.45;
+  color: #fbf0d2;
+}
+.cp-today-g {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #ddd4bd;
+}
+.cp-tmr {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: calc(100% - 8px);
+  min-height: 48px;
+  margin: 8px 4px 0;
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffaf0, #f6ecd4);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.22);
+  color: #1d1914;
+  font: inherit;
+  font-size: 0.9375rem;
+  text-align: start;
+  cursor: pointer;
+}
+.cp-tmr .dt-cal-dot,
+.cp-tmr .dt-cal-mark {
+  flex: none;
+}
+.cp-tmr .dt-cal-dot {
+  width: 8px;
+  height: 8px;
+  background: #b48a2e;
+}
+.cp-tmr-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.6;
+  color: #6b4e14;
+  font-weight: 600;
+}
+.cp-tmr-sub {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: #5f574b;
+}
+.cp-tmr svg {
+  flex: none;
+  color: #1e3a6b;
+}
+
+/* ── 4 «القادم» ── */
+.cp-sec {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 22px 6px 8px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--pe-gold-d);
+}
+.cp-next {
+  padding: 2px 10px 10px;
+}
+.cp-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 60px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(201, 162, 74, 0.45);
+}
+.cp-medal-row {
+  width: 40px;
+  height: 40px;
+}
+.cp-row-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+.cp-row-name {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.45;
+  color: #1d1914;
+}
+.cp-row-sub {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #5f574b;
+}
+.cp-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  min-height: 32px;
+  max-width: 45%;
+  padding: 0 12px;
+  border-radius: 16px;
+  background: #fbf3dc;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #6b4e14;
+  text-align: center;
+}
+
+/* the gold buttons: in «القادم» (inside the frame) and the foot's two wide ones */
+.cp-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 48px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.28),
+    0 2px 6px rgba(90, 60, 10, 0.1);
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+}
+.cp-btn svg {
+  flex: none;
+}
+.cp-btn-in {
+  margin-top: 10px;
+}
+.cp-note {
+  margin: 8px 8px 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+  text-align: center;
+}
+
+/* ── 6 the foot ── */
+.cp-court {
+  margin: 20px 8px 0;
+  font-size: 0.8125rem;
+  line-height: 1.75;
+  color: var(--pe-muted);
+  text-align: center;
+}
+.cp-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 12px 4px 0;
+}
+
+/* the presses sink (motion-premium.md §3), on the tokens; with less motion they dim */
+.cp-day,
+.cp-nav,
+.cp-btn,
+.cp-tmr,
+.cp-x,
+.cp-cta {
+  transition: transform var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+:is(.cp-day, .cp-nav, .cp-btn, .cp-tmr, .cp-x, .cp-cta):active {
+  transform: scale(0.97);
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.cp-day, .cp-nav, .cp-btn, .cp-tmr, .cp-x, .cp-cta) {
+    transition: opacity var(--motion-fast, 120ms) linear;
+  }
+  :is(.cp-day, .cp-nav, .cp-btn, .cp-tmr, .cp-x, .cp-cta):active {
+    transform: none;
+    opacity: 0.72;
+  }
+}
+
+/* by night the paper pieces keep the day's ink (a lit page on the lapis) */
+.pe[data-light='night'] .cp-tmr,
+.pe[data-light='night'] .cp-btn,
+.pe[data-light='night'] .cp-sheet {
+  --pe-ink: #1d1914;
+  --pe-muted: #5f574b;
+  --pe-gold-d: #795d24;
+  --pe-lapis: #1e3a6b;
+  --pe-green: #2f6b57;
+  --text: var(--pe-ink);
+  --muted: var(--pe-muted);
+  --gold-dark: var(--pe-gold-d);
+}
+
+/* ── 5 the day's sheet ── */
+.cp-sheet {
+  --pe-ink: #1d1914;
+  --pe-muted: #5f574b;
+  --pe-gold-d: #795d24;
+  --pe-lapis: #1e3a6b;
+  --text: var(--pe-ink);
+  --muted: var(--pe-muted);
+  --gold-dark: var(--pe-gold-d);
+  position: fixed;
+  inset: auto 0 0;
+  width: 100%;
+  max-width: 560px;
+  max-height: calc(100dvh - env(safe-area-inset-top) - 24px);
+  margin: 0 auto;
+  padding: 10px 18px calc(24px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  border: 0;
+  border-radius: 24px 24px 0 0;
+  background: #f6eedb url('../empty/art/paper2.webp') 0 0 / 360px;
+  box-shadow:
+    0 -1px 0 #c9a24a,
+    0 -10px 30px rgba(20, 15, 5, 0.3);
+  color: #1d1914;
+  font-family: var(--font-ui);
+  overflow-wrap: anywhere;
+}
+.cp-sheet[open] {
+  animation: cp-up var(--motion-slow, 200ms) var(--ease-enter, ease-out);
+}
+.cp-sheet::backdrop {
+  background: rgba(25, 20, 10, 0.42);
+}
+.cp-sheet:focus {
+  outline: none;
+}
+@keyframes cp-up {
+  from {
+    transform: translateY(24px);
+    opacity: 0.4;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cp-sheet[open] {
+    animation: cp-fade var(--motion-fast, 120ms) linear;
+  }
+}
+.cp-grab {
+  display: block;
+  width: 40px;
+  height: 5px;
+  margin: 0 auto 10px;
+  border-radius: 3px;
+  background: rgba(120, 100, 60, 0.35);
+}
+.cp-sh-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.cp-medal-sheet {
+  width: 52px;
+  height: 52px;
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3px #fbf4e2,
+    0 0 0 3.6px rgba(201, 162, 74, 0.6);
+}
+.cp-sh-title {
+  flex: 1;
+  min-width: 0;
+}
+.cp-sh-title h2 {
+  margin: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.4;
+  color: #1e3a6b;
+}
+.cp-sh-title p {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #5f574b;
+}
+.cp-x {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1e3a6b;
+  cursor: pointer;
+}
+.cp-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  margin: 14px 0 6px;
+  padding: 4px 14px;
+  border-radius: 18px;
+  background: #fbf3dc;
+  box-shadow: inset 0 0 0 1px #d2b264;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #6b4e14;
+}
+.cp-status .dt-cal-dot {
+  width: 8px;
+  height: 8px;
+  background: #b48a2e;
+}
+.cp-status .dt-cal-mark.is-not {
+  background: #1e3a6b;
+}
+.cp-sighting {
+  margin: 4px 2px 8px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: #5f574b;
+}
+.pe-frame.cp-ev {
+  margin-top: 12px;
+  border-width: 16px;
+  padding: 6px 10px 8px;
+}
+.cp-ev-head {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: #795d24;
+}
+.cp-ev-quote {
+  margin: 6px 0 8px;
+  font-family: var(--font-text);
+  font-size: 1.3125rem;
+  line-height: 1.85;
+  color: #1a1610;
+}
+.cp-ev-tr {
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: #1d1914;
+}
+.cp-ev-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #5f574b;
+}
+.cp-grade {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 26px;
+  padding: 0 10px;
+  border-radius: 13px;
+  background: #e5f1e3;
+  box-shadow: inset 0 0 0 0.8px #8fbf96;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #1f5a37;
+}
+.cp-read {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  color: #1e3a6b;
+  text-decoration: none;
+}
+.cp-events {
+  margin-top: 14px;
+}
+.cp-events-title {
+  margin: 0 2px 6px;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #1e3a6b;
+}
+.cp-src {
+  margin: 10px 4px 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #5f574b;
+}
+.cp-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 48px;
+  margin-top: 14px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 24px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 3px 8px rgba(20, 35, 80, 0.25);
+  color: #fbf0d2;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+}

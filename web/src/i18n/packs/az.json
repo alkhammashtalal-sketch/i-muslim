@@ -1906,6 +1906,11 @@
   "willAdd.other": "{n} hadisə əlavə olunacaq",
   "hint": "Təqvim tətbiqində hicri tarixi göstərmək üçün: Ayarlar → Tətbiqlər → Təqvim → Alternativ təqvimlər → Hicri (Ümmül-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Bu gün",
+  "upcoming": "Qarşıda",
+  "dayRange": "{from}–{to} {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "Tövsiyə olunur",
   "legend.not": "Oruc tutulmur",
@@ -2472,6 +2477,7 @@
   "sources.sky-hyg.take": "Ulduzlar: yerləri, ölçüləri, rəngləri, məsafələri və BAİ adları",
   "sources.sky-d3celestial.take": "Ulduzların mənbədə verildiyi kimi ərəb adları, bürclərin adları və xətləri",
   "sources.sky-astronomy-engine.take": "Şəhərinizin səması üçün Günəşin və Ayın yerləri, Ayın fazası və ulduz vaxtı",
+  "sources.suncalc.take": "Təqvimdə hər gün üçün çəkilən Ayın fazası",
   "sources.sky-open-meteo.take": "«Gününüzün görünüşü»ndə yeriniz üçün hava məlumatları: buludlar, yağış və temperatur",
   "sources.sky-open-meteo.fetchedNote": "Ən çoxu saatda bir dəfə, yerinizin yuvarlaqlaşdırılmış mövqeyi ilə; cihazınızda saxlanılır; məlumatları səmanı çəkmək üçün uyğunlaşdırılır",
   "sources.sky-cams.take": "«Gününüzün görünüşü»ndə yerə yaxın toz, Open-Meteo-nun hava keyfiyyəti xidməti vasitəsilə",

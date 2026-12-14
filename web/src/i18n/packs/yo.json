@@ -1967,6 +1967,11 @@
   "willAdd.other": "A o fi iṣẹlẹ {n} kun un",
   "hint": "Lati fi ọjọ Hijrah han ninu ohun elo Calendar: Settings → Apps → Calendar → Alternate Calendars → Hijri (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Òní",
+  "upcoming": "Àwọn tó ń bọ̀",
+  "dayRange": "{from}–{to} {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "A ṣe e ni ẹni ire",
   "legend.not": "A ki i gba awẹ rẹ",
@@ -2530,6 +2535,7 @@
   "sources.sky-hyg.take": "Awọn irawọ: ipo wọn, iwọn imọlẹ wọn, awọ wọn, ijinna wọn ati orukọ IAU wọn",
   "sources.sky-d3celestial.take": "Orukọ Larubawa awọn irawọ gẹgẹ bi orisun ṣe fun wọn, ati orukọ ati ila awọn akojọ irawọ",
   "sources.sky-astronomy-engine.take": "Ipo Oorun ati Oṣupa, ipele Oṣupa ati akoko irawọ fun sanma ilu yin",
+  "sources.suncalc.take": "Ìpele òṣùpá tí a yà fún ọjọ́ kọ̀ọ̀kan nínú kàlẹ́ńdà",
   "sources.sky-open-meteo.take": "Data oju ọjọ fun ibi ti ẹ wa ninu «Irisi ọjọ yin»: awọsanma, ojo ati iwọn ooru",
   "sources.sky-open-meteo.fetchedNote": "Lẹẹkan ni wakati kan ni pupọ julọ, pẹlu ipo ibi ti ẹ wa ti a yi pada si isunmọ; a n pa a mọ sori ẹrọ yin; a n yi data rẹ pada lati ya sanma",
   "sources.sky-cams.take": "Eruku nitosi ilẹ ninu «Irisi ọjọ yin», nipasẹ iṣẹ didara afẹfẹ Open-Meteo",

@@ -1870,6 +1870,11 @@
   "willAdd.other": "{n} 件の予定が追加されます",
   "hint": "カレンダーアプリにヒジュラ暦の日付を表示するには：設定 → アプリ → カレンダー → 別の暦 → イスラム暦（ウンム・アル＝クラー）"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "今日",
+  "upcoming": "これから",
+  "dayRange": "{month}{from}～{to}日"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "推奨",
   "legend.not": "斎戒しない",
@@ -2433,6 +2438,7 @@
   "sources.sky-hyg.take": "星：位置、等級、色、距離、国際天文学連合の名称",
   "sources.sky-d3celestial.take": "典拠どおりの星のアラビア語名と、星座の名前と線",
   "sources.sky-astronomy-engine.take": "あなたの都市の空のための、太陽と月の位置、月の満ち欠け、恒星時",
+  "sources.suncalc.take": "カレンダーの各日に描かれる月の満ち欠け",
   "sources.sky-open-meteo.take": "「一日の見た目」のあなたの場所の気象データ：雲、雨、気温",
   "sources.sky-open-meteo.fetchedNote": "最大で 1 時間に 1 回、あなたの場所の位置を丸めて。端末に保存し、そのデータを空の描画に合わせて変換します",
   "sources.sky-cams.take": "「一日の見た目」の地表付近の砂塵：Open-Meteo の大気質サービスから",

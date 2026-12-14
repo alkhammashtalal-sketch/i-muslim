@@ -2050,6 +2050,11 @@
   "willAdd.other": "{n} eventos serão adicionados",
   "hint": "Para mostrar a data hijri no app Calendário: Ajustes → Apps → Calendário → Calendários Alternativos → Hijri (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Hoje",
+  "upcoming": "Em breve",
+  "dayRange": "{from} a {to} de {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "Recomendado",
   "legend.not": "Não se jejua",
@@ -2619,6 +2624,7 @@
   "sources.sky-hyg.take": "As estrelas: as suas posições, magnitudes, cores, distâncias e nomes da IAU",
   "sources.sky-d3celestial.take": "Os nomes árabes das estrelas como a fonte os dá, e os nomes e as linhas das constelações",
   "sources.sky-astronomy-engine.take": "As posições do Sol e da Lua, a fase da Lua e o tempo sideral para o céu da sua cidade",
+  "sources.suncalc.take": "A fase da Lua desenhada para cada dia do calendário",
   "sources.sky-open-meteo.take": "Dados meteorológicos do seu local em «O visual do seu dia»: nuvens, chuva e temperatura",
   "sources.sky-open-meteo.fetchedNote": "No máximo uma vez por hora, com a posição do seu local, arredondada; guardados no seu dispositivo; os seus dados são adaptados para desenhar o céu",
   "sources.sky-cams.take": "A poeira perto do solo em «O visual do seu dia», através do serviço de qualidade do ar do Open-Meteo",

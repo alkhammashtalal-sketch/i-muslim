@@ -93,7 +93,7 @@ export function Sources() {
   // Tamil (worker/src/qf-wbw.ts), are on; the page is otherwise as it was.
   const qf = useQfExtras()
   // Search by root's sources (add-on 0072-add144 §2, add-on 0072-add147 §2) only in a build whose data comes from them.
-  const shownSource = (x: Source) => (x.flag === 'roots' || x.flag === 'roots-qac' ? rootsFrom(x.flag === 'roots' ? 'qul' : 'qac-0.4') : x.flag !== 'qf' || qf.reciters || qf.pages || qf.wbw)
+  const shownSource = (x: Source) => (x.flag === 'calendar' ? import.meta.env.VITE_POLISH_CALENDAR === 'on' : x.flag === 'roots' || x.flag === 'roots-qac' ? rootsFrom(x.flag === 'roots' ? 'qul' : 'qac-0.4') : x.flag !== 'qf' || qf.reciters || qf.pages || qf.wbw)
 
   useEffect(() => {
     let alive = true

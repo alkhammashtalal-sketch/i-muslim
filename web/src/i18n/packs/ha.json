@@ -1946,6 +1946,11 @@
   "willAdd.other": "Za a ƙara taruka {n}",
   "hint": "Don nuna kwanan watan Hijira a manhajar Calendar: Settings → Apps → Calendar → Alternate Calendars → Hijri (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Yau",
+  "upcoming": "Masu zuwa",
+  "dayRange": "{from}–{to} {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "Mustahabbi",
   "legend.not": "Ba a azumi",
@@ -2512,6 +2517,7 @@
   "sources.sky-hyg.take": "Taurari: wurarensu, haskensu, launukansu, nisansu da sunayensu na IAU",
   "sources.sky-d3celestial.take": "Sunayen taurari na Larabci kamar yadda majiyar ta bayar, da sunaye da layukan rukunin taurari",
   "sources.sky-astronomy-engine.take": "Wuraren Rana da Wata, matakin Wata da lokacin taurari don sararin samaniyar garinka",
+  "sources.suncalc.take": "Yanayin wata da aka zana don kowace rana a kalanda",
   "sources.sky-open-meteo.take": "Bayanan yanayi na wurinka a cikin «Kamannin ranarka»: gajimare, ruwan sama da zafin yanayi",
   "sources.sky-open-meteo.fetchedNote": "Sau ɗaya a awa a mafi yawa, tare da matsayin wurinka, an zagaye shi; ana ajiye shi a na'urarka; ana daidaita bayanansa don zana sararin sama",
   "sources.sky-cams.take": "Ƙura kusa da ƙasa a cikin «Kamannin ranarka», ta hanyar sabis ɗin ingancin iska na Open-Meteo",

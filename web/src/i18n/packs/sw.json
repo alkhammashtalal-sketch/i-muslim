@@ -1936,6 +1936,11 @@
   "willAdd.other": "Matukio {n} yataongezwa",
   "hint": "Kuonyesha tarehe ya Hijria katika programu ya Kalenda: Settings → Apps → Calendar → Alternate Calendars → Hijri (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Leo",
+  "upcoming": "Yanayokuja",
+  "dayRange": "{from}–{to} {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "Inapendekezwa",
   "legend.not": "Haifungwi",
@@ -2502,6 +2507,7 @@
   "sources.sky-hyg.take": "Nyota: mahali pake, ung'avu, rangi, umbali na majina ya IAU",
   "sources.sky-d3celestial.take": "Majina ya Kiarabu ya nyota kama chanzo kinavyoyataja, na majina na mistari ya makundinyota",
   "sources.sky-astronomy-engine.take": "Mahali pa Jua na Mwezi, hali ya Mwezi na wakati wa nyota kwa anga la mji wako",
+  "sources.suncalc.take": "Awamu ya Mwezi iliyochorwa kwa kila siku kwenye kalenda",
   "sources.sky-open-meteo.take": "Data ya hali ya hewa ya mahali ulipo katika «Mwonekano wa siku yako»: mawingu, mvua na joto",
   "sources.sky-open-meteo.fetchedNote": "Mara moja kwa saa zaidi, kwa nafasi ya mahali ulipo iliyokadiriwa; huhifadhiwa kwenye kifaa chako; data yake hurekebishwa kuchora anga",
   "sources.sky-cams.take": "Vumbi karibu na ardhi katika «Mwonekano wa siku yako», kupitia huduma ya ubora wa hewa ya Open-Meteo",

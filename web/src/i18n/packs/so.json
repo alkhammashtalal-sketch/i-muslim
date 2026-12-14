@@ -1928,6 +1928,11 @@
   "willAdd.other": "{n} dhacdooyin ayaa lagu dari doonaa",
   "hint": "Si taariikhda Hijriga loogu muujiyo barnaamijka Calendar: Settings → Apps → Calendar → Alternate Calendars → Hijri (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Maanta",
+  "upcoming": "Soo socda",
+  "dayRange": "{from}–{to} {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "La jecel yahay",
   "legend.not": "Lama soomo",
@@ -2494,6 +2499,7 @@
   "sources.sky-hyg.take": "Xiddigaha: meelahooda, iftiinkooda, midabadooda, masaafadooda iyo magacyadooda IAU",
   "sources.sky-d3celestial.take": "Magacyada Carabiga ah ee xiddigaha sida ay ishu u bixiso, iyo magacyada iyo xariiqyada kooxaha xiddigaha",
   "sources.sky-astronomy-engine.take": "Meelaha Qorraxda iyo Dayaxa, wejiga Dayaxa iyo waqtiga xiddigaha ee cirka magaaladaada",
+  "sources.suncalc.take": "Wejiga Dayaxa ee loo sawiray maalin kasta oo jadwalka ah",
   "sources.sky-open-meteo.take": "Xogta cimilada meeshaada ee «Muuqaalka maalintaada»: daruur, roob iyo heerkul",
   "sources.sky-open-meteo.fetchedNote": "Ugu badnaan saacaddii hal mar, iyadoo la isticmaalayo goobta meeshaada oo la soo koobay; waxaa lagu hayaa qalabkaaga; xogtiisa waxaa loo habeeyaa sawirista cirka",
   "sources.sky-cams.take": "Boorka u dhow dhulka ee «Muuqaalka maalintaada», iyada oo loo marayo adeegga tayada hawada ee Open-Meteo",

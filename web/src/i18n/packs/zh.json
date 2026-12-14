@@ -1857,6 +1857,11 @@
   "willAdd.other": "将添加 {n} 个事件",
   "hint": "要在“日历”应用中显示伊斯兰历日期：设置 → App → 日历 → 其他历法 → 伊斯兰历（乌姆古拉）"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "今天",
+  "upcoming": "即将到来",
+  "dayRange": "{month}{from}–{to}日"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "可嘉",
   "legend.not": "不封斋",
@@ -2420,6 +2425,7 @@
   "sources.sky-hyg.take": "恒星：其位置、星等、颜色、距离和国际天文学联合会名称",
   "sources.sky-d3celestial.take": "来源所给出的恒星阿拉伯语名称，以及星座的名称和连线",
   "sources.sky-astronomy-engine.take": "为您所在城市天空计算的太阳和月亮位置、月相和恒星时",
+  "sources.suncalc.take": "日历中为每一天绘制的月相",
   "sources.sky-open-meteo.take": "“您的一天的外观”中您所在地的天气数据：云、雨和气温",
   "sources.sky-open-meteo.fetchedNote": "最多每小时一次，使用经过取整的您所在地的位置；保存在您的设备上；其数据经过调整以绘制天空",
   "sources.sky-cams.take": "“您的一天的外观”中近地面的沙尘，来自 Open-Meteo 的空气质量服务",

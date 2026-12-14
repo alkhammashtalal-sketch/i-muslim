@@ -2007,6 +2007,11 @@
   "willAdd.other": "{n} Termine werden hinzugefügt",
   "hint": "Um das Hidschra-Datum in der Kalender-App zu zeigen: Einstellungen → Apps → Kalender → Alternative Kalender → Islamisch (Umm al-Qura)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "Heute",
+  "upcoming": "Demnächst",
+  "dayRange": "{from}.–{to}. {month}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "Empfohlen",
   "legend.not": "Nicht gefastet",
@@ -2573,6 +2578,7 @@
   "sources.sky-hyg.take": "Die Sterne: ihre Positionen, Helligkeiten, Farben, Entfernungen und IAU-Namen",
   "sources.sky-d3celestial.take": "Die arabischen Namen der Sterne, wie die Quelle sie angibt, und die Namen und Linien der Sternbilder",
   "sources.sky-astronomy-engine.take": "Die Positionen von Sonne und Mond, die Mondphase und die Sternzeit für den Himmel Ihrer Stadt",
+  "sources.suncalc.take": "Die für jeden Tag im Kalender gezeichnete Mondphase",
   "sources.sky-open-meteo.take": "Wetterdaten für Ihren Ort in „Das Aussehen Ihres Tages“: Wolken, Regen und Temperatur",
   "sources.sky-open-meteo.fetchedNote": "Höchstens einmal pro Stunde, mit der gerundeten Position Ihres Ortes; auf Ihrem Gerät gespeichert; seine Daten werden zum Zeichnen des Himmels angepasst",
   "sources.sky-cams.take": "Staub in Bodennähe in „Das Aussehen Ihres Tages“, über den Luftqualitätsdienst von Open-Meteo",

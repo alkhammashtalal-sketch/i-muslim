@@ -26,7 +26,7 @@ const quoteMarks = (lang: string, q: string) => (lang === 'ar' || lang === 'ur' 
 
 /** The grade and takhrij in the reader's language under the Arabic line: the reviewed method 2 line, marked «ترجمة
  *  آلية» (add-on 0072-add163 §ب; data/fasting-days.json holds no HadeethEnc wording of them); nothing otherwise. */
-function BesideLine({ ar, m2, lang }: { ar: { grade: string; attribution: string }; m2: Method2File | null; lang: string }) {
+export function BesideLine({ ar, m2, lang }: { ar: { grade: string; attribution: string }; m2: Method2File | null; lang: string }) {
   const b = lineBeside(ar, null, m2, lang)
   if (!b) return null
   return (

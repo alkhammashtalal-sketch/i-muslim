@@ -1882,6 +1882,11 @@
   "willAdd.other": "{n} ክስተቶች ይታከላሉ",
   "hint": "በቀን መቁጠሪያ መተግበሪያው የሂጅራ ቀንን ለማሳየት፦ ቅንብሮች → መተግበሪያዎች → የቀን መቁጠሪያ → ተለዋጭ የቀን መቁጠሪያዎች → ሂጅራ (ኡሙል ቁራ)"
  },
+ "web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM": {
+  "today": "ዛሬ",
+  "upcoming": "የሚመጡ",
+  "dayRange": "{month} {from}–{to}"
+ },
  "web/src/v2/daily/strings-fasting.ts#FAST": {
   "legend.recommended": "የሚወደድ",
   "legend.not": "የማይጾም",
@@ -2448,6 +2453,7 @@
   "sources.sky-hyg.take": "ከዋክብት፦ ቦታቸው፣ ብሩህነታቸው፣ ቀለማቸው፣ ርቀታቸው እና በዓለም አቀፉ የሥነ ፈለክ ኅብረት ስሞቻቸው",
   "sources.sky-d3celestial.take": "በምንጮቻቸው መሠረት የከዋክብት የዐረብኛ ስሞች፣ እና የህብረ ከዋክብት ስሞችና መስመሮች",
   "sources.sky-astronomy-engine.take": "ለከተማዎ ሰማይ የፀሐይና የጨረቃ ቦታዎች፣ የጨረቃ ገጽታዎች እና የከዋክብት ሰዓት",
+  "sources.suncalc.take": "በቀን መቁጠሪያው ውስጥ ለእያንዳንዱ ቀን የተሳለው የጨረቃ ገጽታ",
   "sources.sky-open-meteo.take": "በ«የቀንዎ ገጽታ» ውስጥ የቦታዎ የአየር ሁኔታ ውሂብ፦ ደመና፣ ዝናብና የሙቀት መጠን",
   "sources.sky-open-meteo.fetchedNote": "በሰዓት ከአንድ ጊዜ አይበልጥም፣ በግምታዊ አካባቢዎ፤ በመሣሪያዎ ላይ ይቀመጣል፣ ውሂቡም ሰማዩን ለመሣል ይስተካከላል",
   "sources.sky-cams.take": "በ«የቀንዎ ገጽታ» ውስጥ ከመሬት አጠገብ ያለ አቧራ፣ በ Open-Meteo የአየር ጥራት አገልግሎት በኩል",
