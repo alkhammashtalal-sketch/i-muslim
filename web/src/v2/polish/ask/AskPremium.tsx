@@ -239,7 +239,8 @@ function OfflineExtras() {
   )
 }
 
-/** welcomeTitle on one line (19:15): the largest size up to Amiri 27 that fits; past the smallest, it wraps. */
+/** welcomeTitle on one line (19:15): the largest size up to Amiri 27 that fits, down to 15 px; a longer title (a language
+ *  whose words run longer than the screen at 15 px) wraps, balanced. */
 function useOneLine() {
   const ref = useRef<HTMLHeadingElement>(null)
   useLayoutEffect(() => {
@@ -249,7 +250,7 @@ function useOneLine() {
       el.style.removeProperty('font-size')
       el.classList.remove('is-wrap')
       const max = parseFloat(getComputedStyle(el).fontSize) || 27
-      const min = Math.min(max, 18)
+      const min = Math.min(max, 15)
       let size = max
       while (el.scrollWidth > el.clientWidth + 0.5 && size > min) {
         size -= 0.5
