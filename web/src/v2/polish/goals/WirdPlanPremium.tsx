@@ -44,7 +44,7 @@ import { DaysList, PauseSheet, Switch, at, linesLabel, useNames } from '../../wi
 import { Medal, PremiumPage } from '../empty/PremiumPage'
 import { ayatIn, dayOnPage, daysLeft, hifzCards, linesOnPage, reviewToday, shareRows, suraType, weekOf } from './goals-premium-model'
 import { GP_FRAMES, GP_WHOLE } from './frames'
-import { Medallion, PageDrawing, PickSheet, PrayerIcon, Ring } from './parts'
+import { Dots, Medallion, PageDrawing, PickSheet, PrayerIcon, Ring } from './parts'
 import { GOALS_PREMIUM_TEXT } from './strings-goals-premium'
 import hero from './art/hifz_hero.jpg'
 import heroNight from './art/hifz_hero_night.jpg'
@@ -151,7 +151,7 @@ function Setup() {
               {title}
             </p>
             <p className="gp-pv-meta" data-testid="plan-meta">
-              {ayat} · {pages}
+              <Dots text={`${ayat} · ${pages}`} />
             </p>
             <p className="gp-pv-per">
               {pre}
@@ -187,7 +187,9 @@ function Setup() {
           <span className="gp-chosen-n" lang={kind === 'sura' ? 'ar' : undefined}>
             {kind === 'sura' ? isolate(name(sn) ?? n(sn)) : fill(P.juzN, { n: n(jn) })}
           </span>
-          <span className="gp-chosen-s">{kind === 'sura' ? [type ? READING[lang][type] : null, ayat].filter(Boolean).join(' · ') : range(from, to)}</span>
+          <span className="gp-chosen-s">
+            <Dots text={kind === 'sura' ? [type ? READING[lang][type] : null, ayat].filter(Boolean).join(' · ') : range(from, to)} />
+          </span>
         </span>
         <button type="button" className="pe-btn gp-change" aria-haspopup="dialog" aria-label={`${G.change}: ${kind === 'sura' ? G.pickSura : G.pickJuz}`} onClick={() => setPicking(true)} data-testid={kind === 'sura' ? 'sura-select' : 'juz-select'}>
           {G.change}
@@ -328,7 +330,7 @@ function Today({ plan }: { plan: Plan }) {
               {page && <PageDrawing rows={page.rows} gold={page.gold} className="gp-new-page" testId="today-page" />}
               <div className="gp-new-t">
                 <p className="gp-card-big" data-testid="today-lines">
-                  {onPage ? fill(G.pageLines, { p: n(onPage.page), a: n(onPage.a), b: n(onPage.b) }) : fill(P.pagesRange, { a: n(pageOf(...portion.from)), b: n(pageOf(...portion.to)) })}
+                  <Dots text={onPage ? fill(G.pageLines, { p: n(onPage.page), a: n(onPage.a), b: n(onPage.b) }) : fill(P.pagesRange, { a: n(pageOf(...portion.from)), b: n(pageOf(...portion.to)) })} />
                 </p>
                 <p className="gp-range">{range(portion.from, portion.to)}</p>
                 <p className="gp-sub">{G.startsEnds}</p>
@@ -382,7 +384,7 @@ function Today({ plan }: { plan: Plan }) {
           </span>
           <button type="button" className="gp-khatma" onClick={() => navigate('/quran/ward')} data-testid="khatma-open">
             <span>
-              {fill(ward.days === 30 ? R.juzN : R.wardPortion, { n: n(kDone + 1) })} · {plural(G.pagesToday, pageOf(...k.to) - pageOf(...k.from) + 1, lang)}
+              <Dots text={`${fill(ward.days === 30 ? R.juzN : R.wardPortion, { n: n(kDone + 1) })} · ${plural(G.pagesToday, pageOf(...k.to) - pageOf(...k.from) + 1, lang)}`} />
             </span>
             <IcChevron size={16} />
           </button>
@@ -396,8 +398,8 @@ function Today({ plan }: { plan: Plan }) {
     <>
       <section className="pe-frame gp-hero" aria-labelledby="gp-hero-h" data-testid="plan-hero">
         <div className="gp-hero-img" aria-hidden="true">
-          <img src={hero} alt="" className="gp-hero-day" />
-          <img src={heroNight} alt="" className="gp-hero-night" />
+          <span className="gp-hero-day" style={{ backgroundImage: `url(${hero})` }} />
+          <span className="gp-hero-night" style={{ backgroundImage: `url(${heroNight})` }} />
         </div>
         <div className="gp-hero-row">
           <Ring value={plan.done} total={total}>
@@ -405,7 +407,7 @@ function Today({ plan }: { plan: Plan }) {
           </Ring>
           <div className="gp-hero-t">
             <p className="gp-hero-s">
-              {what} · {fill(G.perDay, { lines: linesLabel(plan.lines, P) })}
+              <Dots text={`${what} · ${fill(G.perDay, { lines: linesLabel(plan.lines, P) })}`} />
             </p>
             <h2 className="gp-hero-h" id="gp-hero-h">
               {paused ? W.pausedLine : portion ? fill(G.dayOf, { n: n(dayNo), total: n(total) }) : W.planDone}

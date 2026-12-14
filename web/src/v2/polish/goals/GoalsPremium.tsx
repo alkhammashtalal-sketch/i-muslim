@@ -50,7 +50,7 @@ import { HowChips, StateIcon, StateSheet, stateName } from '../../wird/TodayStat
 import { Medal, PremiumPage } from '../empty/PremiumPage'
 import { arcPath, hifzCards, LABEL_SIDE, nextPrayer, onPath } from './goals-premium-model'
 import { GP_FRAMES, GP_WHOLE } from './frames'
-import { Medallion, PrayerIcon } from './parts'
+import { Dots, Medallion, PrayerIcon } from './parts'
 import { GOALS_PREMIUM_TEXT } from './strings-goals-premium'
 import { Check } from './WirdPlanPremium'
 import sky from './art/goals_sky.jpg'
@@ -158,7 +158,9 @@ function FivePath({ log, onChange, editing }: { log: PrayedLog; onChange: (l: Pr
             <Medallion big>{num(n, lang)}</Medallion>
             <span className="gp-count-t">
               <b>{plural(G.fullDays, n, lang)}</b>
-              <span>{G.sinceStart}</span>
+              <span>
+                <Dots text={G.sinceStart} />
+              </span>
             </span>
           </>
         ) : (
@@ -227,7 +229,11 @@ function HifzRows() {
             </span>
             <span className="gp-hrow-t">
               <b>{r.title}</b>
-              {r.sub && <span data-testid={`${r.testId}-status`}>{r.sub}</span>}
+              {r.sub && (
+                <span data-testid={`${r.testId}-status`}>
+                  <Dots text={r.sub} />
+                </span>
+              )}
             </span>
             <IcChevron size={16} />
           </a>

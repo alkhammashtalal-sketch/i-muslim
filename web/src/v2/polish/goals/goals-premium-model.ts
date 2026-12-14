@@ -165,7 +165,7 @@ export function linesOnPage(from: Pos, to: Pos): { page: number; a: number; b: n
 export const PATH = { cx: 0.5, cy: 0.55, rx: 0.4, ry: 0.45 } as const
 export const PATH_DEG: Record<'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha', number> = { fajr: 20, dhuhr: 90, asr: 130, maghrib: 155, isha: 172 }
 /** Where a station's name sits: toward the inside of the arc, so the names do not crowd (addendum 17:45 §3). */
-export const LABEL_SIDE: Record<keyof typeof PATH_DEG, 'below' | 'right' | 'left'> = { fajr: 'below', dhuhr: 'below', asr: 'below', maghrib: 'right', isha: 'right' }
+export const LABEL_SIDE: Record<keyof typeof PATH_DEG, 'below' | 'right' | 'left'> = { fajr: 'below', dhuhr: 'right', asr: 'right', maghrib: 'right', isha: 'right' }
 /** The arc as an SVG path in a box of `w` × `h`, from Isha's end to Fajr's (for the dashed line and the soft glow). */
 export function arcPath(w: number, h: number): string {
   const pts: string[] = []

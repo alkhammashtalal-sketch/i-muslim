@@ -15,13 +15,14 @@ const Svg = ({ children, size = 18 }: { children: ReactNode; size?: number }) =>
   </svg>
 )
 
-/** A prayer's drawing: the sun rising, high, leaning, setting, and the crescent with a star. */
+/** A prayer's drawing: the sun rising, high, leaning, setting, and the crescent with a star; each drawn about the
+ *  middle of its box (12, 12), so its ink sits in the middle of the station (CLAUDE.md §8). */
 export function PrayerIcon({ p, size }: { p: Five; size?: number }) {
   switch (p) {
     case 'fajr':
       return (
         <Svg size={size}>
-          <path d="M3 18h18M7.5 18a4.5 4.5 0 0 1 9 0M12 9.5V7M7.2 12.2 5.6 10.6M16.8 12.2l1.6-1.6" />
+          <path d="M3 17.5h18M7.5 17.5a4.5 4.5 0 0 1 9 0M12 9V6.5M7.2 11.7 5.6 10.1M16.8 11.7l1.6-1.6" />
         </Svg>
       )
     case 'dhuhr':
@@ -34,20 +35,23 @@ export function PrayerIcon({ p, size }: { p: Five; size?: number }) {
     case 'asr':
       return (
         <Svg size={size}>
-          <path d="M3 19h18M8 15.5a4 4 0 0 1 8 0M12 7.5v2M6.6 10.4l1.3 1.3M17.4 10.4l-1.3 1.3M4.5 15.5h1.5M18 15.5h1.5" />
+          <path d="M3 17.75h18M8 14.25a4 4 0 0 1 8 0M12 6.25v2M6.6 9.15l1.3 1.3M17.4 9.15l-1.3 1.3M4.5 14.25h1.5M18 14.25h1.5" />
         </Svg>
       )
     case 'maghrib':
       return (
         <Svg size={size}>
-          <path d="M3 15h18M7 15a5 5 0 0 1 10 0M6 18.5h12M12 6.5v2" />
+          <path d="M3 14.5h18M7 14.5a5 5 0 0 1 10 0M6 18h12M12 6v2" />
         </Svg>
       )
     default:
       return (
         <Svg size={size}>
-          <path d="M15.5 4.5a7.5 7.5 0 1 0 4 12.6A6.2 6.2 0 0 1 15.5 4.5Z" />
-          <path d="m18.5 6.2.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5Z" />
+          {/* the crescent's ink leans right of its box: drawn 1.2 to the left so its ink sits in the middle (CLAUDE.md §8) */}
+          <g transform="translate(-1.2 0)">
+            <path d="M15.5 4.5a7.5 7.5 0 1 0 4 12.6A6.2 6.2 0 0 1 15.5 4.5Z" />
+            <path d="m18.5 6.2.5 1.2 1.2.5-1.2.5-.5 1.2-.5-1.2-1.2-.5 1.2-.5Z" />
+          </g>
         </Svg>
       )
   }
@@ -136,9 +140,43 @@ export function PickSheet<T extends string | number>({ open, onClose, title, cho
   )
 }
 
+/** The eight-pointed star round a number: two squares, one turned an eighth, drawn as one outline. */
+const STAR = (() => {
+  const pts: string[] = []
+  for (let i = 0; i < 16; i++) {
+    const r = i % 2 ? 15.2 : 19.5
+    const t = ((i * 22.5 - 90) * Math.PI) / 180
+    pts.push(`${(20 + r * Math.cos(t)).toFixed(2)},${(20 + r * Math.sin(t)).toFixed(2)}`)
+  }
+  return pts.join(' ')
+})()
+
 /** The number in an eight-pointed medallion (a surah's or a juz's number, the days all five were done). */
 export const Medallion = ({ children, big }: { children: ReactNode; big?: boolean }) => (
   <span className={`gp-medal${big ? ' is-big' : ''}`}>
+    <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+      <polygon className="gp-medal-o" points={STAR} />
+      <circle className="gp-medal-i" cx="20" cy="20" r="12.4" />
+    </svg>
     <span className="gp-medal-n">{children}</span>
   </span>
 )
+
+/** A line with its parts apart: « · » in the gold, so that by Arabic digits it never reads as a zero (٠). */
+export function Dots({ text }: { text: string }) {
+  const parts = text.split(' · ')
+  return (
+    <>
+      {parts.map((p, i) => (
+        <span key={i}>
+          {i > 0 && (
+            <span className="gp-dot" aria-hidden="true">
+              {' · '}
+            </span>
+          )}
+          {p}
+        </span>
+      ))}
+    </>
+  )
+}

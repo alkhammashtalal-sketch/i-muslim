@@ -33,17 +33,21 @@ vi.stubGlobal('location', new URL('https://example.invalid/today/goals'))
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
-// the base files of ramadan-148, beside today's (their imports are relative), rendered and removed after
+// the base files of ramadan-148, rendered beside today's: written outside web/src (so no other test that reads the source
+// meets them), their relative imports pointed at today's files, removed after
 const BASE = '77cb07770'
+const TMP = path.join(ROOT, 'web/.goals140-base')
+fs.mkdirSync(TMP, { recursive: true })
 const baseCopy = (f: string, as: string) => {
-  fs.writeFileSync(path.join(ROOT, as), execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
-  return as
+  const dir = path.dirname(path.join(ROOT, f))
+  const src = execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }).replace(/(from |import\(|import )'(\.{1,2}\/[^']+)'/g, (_, k, rel) => `${k}'${path.resolve(dir, rel)}'`)
+  // outside web/src the JSX is compiled to React.createElement (web/tsconfig.json covers src only): React in scope
+  fs.writeFileSync(path.join(TMP, as), `import React from 'react'\n${src}`)
+  return path.join(TMP, as)
 }
-const GOALS_BASE = baseCopy('web/src/v2/daily/Goals.tsx', 'web/src/v2/daily/Goals.base140.tsx')
-const PLAN_BASE = baseCopy('web/src/v2/wird/WirdPlan.tsx', 'web/src/v2/wird/WirdPlan.base140.tsx')
-afterAll(() => {
-  for (const f of [GOALS_BASE, PLAN_BASE]) fs.rmSync(path.join(ROOT, f), { force: true })
-})
+baseCopy('web/src/v2/daily/Goals.tsx', 'Goals.tsx')
+baseCopy('web/src/v2/wird/WirdPlan.tsx', 'WirdPlan.tsx')
+afterAll(() => fs.rmSync(TMP, { recursive: true, force: true }))
 
 const { createElement: h } = await import('../../web/node_modules/react')
 const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
@@ -60,8 +64,8 @@ const { PlanBody } = await import('../../web/src/v2/polish/goals/WirdPlanPremium
 const { GoalsBody } = await import('../../web/src/v2/polish/goals/GoalsPremium')
 const { Goals } = await import('../../web/src/v2/daily/Goals')
 const { WirdPlan } = await import('../../web/src/v2/wird/WirdPlan')
-const GoalsB = (await import('../../web/src/v2/daily/Goals.base140')).Goals
-const WirdPlanB = (await import('../../web/src/v2/wird/WirdPlan.base140')).WirdPlan
+const GoalsB = (await import('../../web/.goals140-base/Goals')).Goals
+const WirdPlanB = (await import('../../web/.goals140-base/WirdPlan')).WirdPlan
 const { plural } = await import('../../web/src/v2/daily/format')
 const { MOTION, MOTION_CAP } = await import('../../web/src/v2/motion/tokens')
 const { LANG_REGISTRY, PACK_LANGS } = await import('../../shared/langs')
@@ -259,7 +263,7 @@ describe('nothing existing removed', () => {
     expect(html.indexOf('data-testid="part-new"')).toBeLessThan(html.indexOf('data-testid="part-review"'))
     expect(html.indexOf('data-testid="part-review"')).toBeLessThan(html.indexOf('data-testid="part-khatma"'))
     // «الصفحة ٥٠ · الأسطر …» of the 1439 page
-    expect(html).toMatch(/الصفحة ٥٠ · الأسطر [٠-٩]+–[٠-٩]+/)
+    expect(html.replace(/<[^>]+>/g, '')).toMatch(/الصفحة ٥٠ · الأسطر [٠-٩]+–[٠-٩]+/)
     // without «أظهر ختمتي في وردي», no khatma card
     expect(render('ar', h(PlanBody, { plan: { ...p, withKhatma: false } }))).not.toContain('data-testid="part-khatma"')
   })
@@ -283,9 +287,10 @@ describe('nothing existing removed', () => {
     store.setItem('imuslim.hifz.j01.v1', JSON.stringify({ cards: { '5': { due: '2099-01-01T00:00:00Z' } } }))
     setWard({ days: 30, done: 3 })
     html = decode(render('ar', h(GoalsBody)))
-    expect(html).toMatch(/data-testid="row-plan-status">[^<]*يومك ١ من/)
+    const status = (id: string) => (new RegExp(`data-testid="${id}">(.*?)<svg`).exec(html)?.[1] ?? '').replace(/<[^>]+>/g, '')
+    expect(status('row-plan-status')).toMatch(/· يومك ١ من/)
     expect(html).toContain('data-testid="row-test-status"')
-    expect(html).toMatch(/data-testid="row-khatma-status">الجزء ٤ من ٣٠/)
+    expect(status('row-khatma-status')).toBe('الجزء ٤ من ٣٠')
   })
 })
 
@@ -296,7 +301,7 @@ describe('the sun path', () => {
     expect(at.isha.x).toBeLessThan(0.15)
     expect(Math.min(...prayed.FIVE.map((p) => at[p].y))).toBe(at.dhuhr.y)
     for (let i = 1; i < prayed.FIVE.length; i++) expect(at[prayed.FIVE[i]].x).toBeLessThan(at[prayed.FIVE[i - 1]].x)
-    expect(M.LABEL_SIDE.dhuhr).toBe('below')
+    expect(M.LABEL_SIDE.dhuhr).toBe('right')
     expect(M.LABEL_SIDE.isha).toBe('right')
   })
   it('the next prayer: the first after now; none after Isha', () => {
