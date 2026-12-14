@@ -1,0 +1,912 @@
+/* «المكتبة» in the premium design (relay/w1/topics/library-premium.md B13, add-ons 23:00 and 23:25; the boards
+ * design-audit/library/models_final.html and models_shelves.html). Read only with LibraryPremium's lazy chunk, in a build
+ * with VITE_POLISH_LIBRARY=on; never in a build without it. On the premium frame (polish/empty/premium-empty.css).
+ * Sizes in rem, so the phone's text size reaches every text but the spines' titles (their spines are sized to them,
+ * shelf-model.ts); 13 px the smallest text, 44 px the smallest target. The lapis on the paper 10.6:1, the muted 5.6:1;
+ * by night the words outside the paper in the paper's colour, the paper's controls with the day's ink (a lit page).
+ * Motion on the shared tokens (v2/motion/motion.css, ≤ 200 ms, CLAUDE.md §11): the switch's pill slides, the page under
+ * it fades in, a pressed spine rises from its shelf; with «تقليل الحركة» a fade or nothing. */
+
+/* Amiri's Latin letters for the titles of the books in Latin script on their spines (the app's Amiri is its Arabic
+ * subset alone, styles/amiri-text.css); the same font (OFL, docs/COMPONENTS.csv), its Latin subset. */
+@font-face {
+  font-family: 'Amiri Latin';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src:
+    url('../../../node_modules/@fontsource/amiri/files/amiri-latin-700-normal.woff2') format('woff2'),
+    url('../../../node_modules/@fontsource/amiri/files/amiri-latin-700-normal.woff') format('woff');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02BE-02BF, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ── item 1: «القرآن الكريم | الكتب», one gilded switch ── */
+.lbp-tabs {
+  position: relative;
+  display: flex;
+  margin: 0 0 14px;
+  padding: 4px;
+  border-radius: 26px;
+  background: rgba(255, 250, 238, 0.96);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.25);
+}
+.lbp-tab {
+  position: relative;
+  z-index: 1;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  border-radius: 22px;
+  color: #1e3a6b;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.lbp-tab[aria-current='page'] {
+  color: #fbf0d2;
+}
+.lbp-tabs-pill {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  inset-inline-start: 4px;
+  width: calc(50% - 4px);
+  border-radius: 22px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 2px 6px rgba(20, 35, 80, 0.25);
+}
+.lbp-tabs.is-second .lbp-tabs-pill {
+  transform: translateX(100%);
+}
+[dir='rtl'] .lbp-tabs.is-second .lbp-tabs-pill {
+  transform: translateX(-100%);
+}
+.pe[data-light='night'] .lbp-tabs {
+  background: rgba(20, 36, 72, 0.92);
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.8);
+}
+.pe[data-light='night'] .lbp-tab {
+  color: #efdba6;
+}
+.pe[data-light='night'] .lbp-tab[aria-current='page'] {
+  color: #14254a;
+}
+.pe[data-light='night'] .lbp-tabs-pill {
+  background: linear-gradient(180deg, #e6c46f, #b98d34);
+  box-shadow: inset 0 0 0 1px #fff0bf;
+}
+
+/* ── item 2: the Quran's index on the paper (QuranIndex.tsx `premium`) ── */
+.lbp .reader-index {
+  gap: 12px;
+}
+.lbp .rd-card,
+.lbp .continue-card {
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 252, 243, 0.92), rgba(250, 242, 224, 0.86));
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
+  color: #1d1914;
+}
+.lbp .rd-card .continue-card {
+  box-shadow: none;
+  background: none;
+}
+.lbp .continue-label,
+.lbp .rd-row-label {
+  font-size: 0.8125rem;
+  color: #5f574b;
+}
+.lbp .continue-ref {
+  color: #1e3a6b;
+}
+.lbp .rd-tile {
+  border-radius: 50%;
+  color: #f0d38c;
+  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3px #fbf4e2;
+}
+.lbp .rd-reminder {
+  background: linear-gradient(180deg, rgba(255, 252, 243, 0.92), rgba(250, 242, 224, 0.86));
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1d1914;
+  font-size: 0.875rem;
+}
+.lbp .rd-shortcuts {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.lbp .rd-shortcut {
+  min-height: 90px;
+  gap: 7px;
+  padding: 8px 3px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(180deg, #fffaf0, #f4e8cc);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.28),
+    0 2px 6px rgba(90, 60, 10, 0.1);
+  color: #1d1914;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-align: center;
+}
+.lbp-rd {
+  width: 40px;
+  height: 40px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow:
+    0 0 0 1.2px #e2c27a,
+    0 0 0 3px #fbf4e2,
+    0 0 0 3.6px rgba(201, 162, 74, 0.6);
+}
+.lbp .rd-shortcut .lbp-rd svg {
+  color: #f0d38c;
+}
+/* «دروس التجويد»: a lapis card with the lectern's circle (art from B9, polish/empty/art/rahl.webp, as provided) */
+.lbp-tjw {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 70px;
+  padding: 8px 12px 8px 10px;
+  border-radius: 16px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 3px #1e3a6b,
+    inset 0 0 0 3.6px rgba(226, 194, 122, 0.5),
+    0 3px 10px rgba(20, 35, 80, 0.25);
+  color: #fbf0d2;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.lbp-tjw-art {
+  width: 54px;
+  height: 54px;
+  flex: none;
+  border-radius: 50%;
+  background: #fbf4e2 url('../../v2/polish/empty/art/rahl.webp') center / 100% no-repeat;
+  box-shadow:
+    0 0 0 1.5px #e2c27a,
+    0 0 0 4px rgba(251, 244, 226, 0.15);
+}
+.lbp-tjw-t {
+  flex: 1;
+  min-width: 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: #fbf0d2;
+}
+.lbp-tjw-chev {
+  flex: none;
+  display: grid;
+  place-items: center;
+  min-width: 28px;
+  min-height: 44px;
+  color: #f0d38c;
+}
+[dir='rtl'] .lbp-tjw-chev svg {
+  transform: scaleX(-1);
+}
+/* the search and the index's own switch with a gold edge */
+.lbp .reader-search {
+  position: relative;
+}
+.lbp .reader-search input {
+  min-height: 48px;
+  border: 0;
+  border-radius: 24px;
+  padding-inline: 46px 16px;
+  background: linear-gradient(180deg, #fffcf4, #f8efd8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffaf0,
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.25);
+  color: #1d1914;
+  font-size: 0.9375rem;
+}
+.lbp .reader-search input::placeholder {
+  color: #6b6152;
+}
+.lbp .reader-search::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 17px;
+  top: 50%;
+  width: 18px;
+  height: 18px;
+  margin-top: -9px;
+  background: #795d24;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 20 20'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='10.5' cy='10.5' r='6.5'/%3E%3Cpath d='M15.5 15.5 20 20'/%3E%3C/svg%3E") center / contain no-repeat;
+  pointer-events: none;
+}
+.lbp .rd-tabs {
+  flex-wrap: nowrap;
+  gap: 0;
+  padding: 4px;
+  border-radius: 26px;
+  background: rgba(255, 250, 238, 0.96);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.25);
+}
+.lbp .rd-tabs > button {
+  min-height: 44px;
+  border-radius: 22px;
+  color: #1e3a6b;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+.lbp .rd-tabs > button[aria-selected='true'] {
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  color: #fbf0d2;
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 2px 6px rgba(20, 35, 80, 0.25);
+}
+/* the suras: a gilded medallion and the name in Amiri */
+.lbp .sura-list {
+  padding: 2px 0;
+  border: 0;
+  background: linear-gradient(180deg, rgba(255, 252, 243, 0.85), rgba(250, 242, 224, 0.75));
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
+}
+.lbp .sura-list > li + li {
+  border-top: 1px solid rgba(201, 162, 74, 0.4);
+}
+.lbp .sura-row {
+  min-height: 56px;
+  color: #1d1914;
+}
+.lbp .sura-row-name {
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: #1d1914;
+}
+.lbp .sura-num .mkp-n {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #795d24;
+}
+.lbp .reader-index .small {
+  font-size: 0.8125rem;
+  color: #5f574b;
+}
+.pe[data-light='night'] .lbp .reader-index > .small,
+.pe[data-light='night'] .lbp .reader-index > .card-body,
+.pe[data-light='night'] .lbp .jump-link {
+  color: #c9cfe0;
+}
+.pe[data-light='night'] .lbp .sura-list {
+  background: linear-gradient(180deg, rgba(24, 42, 82, 0.95), rgba(16, 30, 62, 0.95));
+  box-shadow:
+    inset 0 0 0 1px rgba(201, 162, 74, 0.8),
+    inset 0 0 0 3px rgba(14, 27, 54, 0.9),
+    inset 0 0 0 3.6px rgba(201, 162, 74, 0.35);
+}
+.pe[data-light='night'] .lbp .sura-list > li + li {
+  border-top-color: rgba(201, 162, 74, 0.3);
+}
+.pe[data-light='night'] .lbp .sura-row,
+.pe[data-light='night'] .lbp .sura-row-name {
+  color: #f3ead6;
+}
+.pe[data-light='night'] .lbp .sura-row .small {
+  color: #c9cfe0;
+}
+.pe[data-light='night'] .lbp .sura-num .mkp-n {
+  color: #795d24;
+}
+
+/* ── item 3: the books on leather shelves ── */
+.lbp-books {
+  display: flex;
+  flex-direction: column;
+}
+.lbp-bti {
+  margin: 2px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.5;
+  color: #1e3a6b;
+}
+.lbp-bin {
+  margin: 2px 0 4px;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  color: #5f574b;
+}
+.lbp-lgd {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin: 6px 0 2px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #5f574b;
+}
+.lbp-rbx {
+  position: relative;
+  flex: none;
+  width: 16px;
+  height: 20px;
+  border-radius: 2px;
+  background: #1d3a78;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25);
+}
+.pe[data-light='night'] .lbp-bti {
+  color: #f4dfa6;
+}
+.pe[data-light='night'] .lbp-bin,
+.pe[data-light='night'] .lbp-lgd {
+  color: #d3d8e6;
+}
+
+/* the cabinet: dark wood lit a little from above, an inner shadow and a gold edge */
+.lbp-shelf {
+  position: relative;
+  margin: 14px -8px 0;
+  border-radius: 10px 10px 4px 4px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 220, 150, 0.1), transparent 60%),
+    linear-gradient(180deg, #2b1c10, #3b2715 70%, #2a1b0e);
+  box-shadow:
+    inset 0 10px 18px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1px rgba(201, 162, 74, 0.55),
+    0 4px 10px rgba(50, 30, 10, 0.25);
+}
+.lbp-shelf::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: url('../../v2/polish/empty/art/paper2.webp') 0 0 / 260px;
+  mix-blend-mode: overlay;
+  opacity: 0.18;
+  pointer-events: none;
+}
+.lbp-scroll {
+  position: relative;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.lbp-scroll::-webkit-scrollbar {
+  display: none;
+}
+.lbp-inner {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  min-width: 100%;
+}
+.lbp-row {
+  display: flex;
+  align-items: flex-end;
+  min-height: 226px;
+  padding: 26px 12px 0;
+}
+.lbp-seg-wrap {
+  display: flex;
+  align-items: flex-end;
+}
+.lbp-seg {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  gap: 2px;
+}
+.lbp-li {
+  display: flex;
+}
+.lbp-bookend {
+  flex: none;
+  width: 8px;
+  height: 100px;
+  margin: 0 6px;
+  border-radius: 2px 2px 0 0;
+  background: linear-gradient(90deg, #7a5418, #f3dc95 45%, #a07a2c);
+  box-shadow: 1px 0 2px rgba(40, 25, 5, 0.35);
+}
+/* the plank: wood grain and a gold line */
+.lbp-plank {
+  position: relative;
+  z-index: 1;
+  height: 24px;
+  background:
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 3px, rgba(0, 0, 0, 0.04) 3px 7px),
+    linear-gradient(180deg, #f3dc95 0, #c9a24a 1.5px, #8a5a2b 2.5px, #6b4220 40%, #4a2c13 100%);
+  box-shadow: 0 5px 10px rgba(40, 25, 8, 0.35);
+}
+/* a brass plate under each group, with its shine */
+.lbp-plate {
+  position: absolute;
+  z-index: 3;
+  left: 0;
+  right: 0;
+  bottom: -22px;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.lbp-plate-in {
+  display: inline-flex;
+  align-items: center;
+  min-height: 20px;
+  padding: 0 12px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #fbeab4, #d9b257 60%, #b98d34);
+  box-shadow:
+    inset 0 0 0 0.8px #7a5418,
+    inset 0 1px 0 rgba(255, 255, 255, 0.6),
+    0 1px 2px rgba(0, 0, 0, 0.4);
+  color: #2e1f0b;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+/* a spine: the head's ornament, the title's panel stretched by border-image (slice 40 24 of the board's 278 × 484, as
+ * percentages so the compressed pieces keep it), the tail's ornament; each piece at its own proportions */
+.lbp-sp {
+  --k: 1;
+  position: relative;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  width: calc(var(--w) * var(--k));
+  height: calc(var(--h) * var(--k));
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 4px 4px 2px 2px;
+  background: none;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  box-shadow:
+    2px 0 3px rgba(10, 5, 0, 0.45),
+    -1px 0 1px rgba(10, 5, 0, 0.25);
+  transition:
+    transform var(--motion-base) var(--ease-enter),
+    box-shadow var(--motion-base) var(--ease-enter);
+  -webkit-tap-highlight-color: transparent;
+}
+.lbp-sp[aria-expanded='true'] {
+  transform: translateY(-14px);
+  box-shadow:
+    0 10px 14px rgba(10, 5, 0, 0.5),
+    0 0 0 2px #f1d391;
+}
+.lbp-sp:focus-visible {
+  outline: 2px solid #f1d391;
+  outline-offset: 3px;
+}
+.lbp-cap {
+  display: block;
+  flex: none;
+  width: 100%;
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.lbp-cap-t {
+  height: calc(var(--w) * var(--k) * 0.99);
+  border-radius: 4px 4px 0 0;
+}
+.lbp-cap-b {
+  height: calc(var(--w) * var(--k) * 0.85);
+  border-radius: 0 0 2px 2px;
+}
+.lbp-pn {
+  position: relative;
+  display: block;
+  flex: 1;
+  min-height: 0;
+  border-style: solid;
+  border-width: calc(6px * var(--k)) calc(3.5px * var(--k));
+  border-image-slice: 8.26% 8.63% fill;
+  border-image-repeat: stretch;
+}
+.lbp-sp[data-leather='lapis'] .lbp-cap-t {
+  background-image: url('./art/spt_lapis.webp');
+}
+.lbp-sp[data-leather='lapis'] .lbp-pn {
+  border-image-source: url('./art/spp_lapis.webp');
+}
+.lbp-sp[data-leather='lapis'] .lbp-cap-b {
+  background-image: url('./art/spb_lapis.webp');
+}
+.lbp-sp[data-leather='oxblood'] .lbp-cap-t {
+  background-image: url('./art/spt_oxblood.webp');
+}
+.lbp-sp[data-leather='oxblood'] .lbp-pn {
+  border-image-source: url('./art/spp_oxblood.webp');
+}
+.lbp-sp[data-leather='oxblood'] .lbp-cap-b {
+  background-image: url('./art/spb_oxblood.webp');
+}
+.lbp-sp[data-leather='green'] .lbp-cap-t {
+  background-image: url('./art/spt_green.webp');
+}
+.lbp-sp[data-leather='green'] .lbp-pn {
+  border-image-source: url('./art/spp_green.webp');
+}
+.lbp-sp[data-leather='green'] .lbp-cap-b {
+  background-image: url('./art/spb_green.webp');
+}
+.lbp-sp[data-leather='cognac'] .lbp-cap-t {
+  background-image: url('./art/spt_cognac.webp');
+}
+.lbp-sp[data-leather='cognac'] .lbp-pn {
+  border-image-source: url('./art/spp_cognac.webp');
+}
+.lbp-sp[data-leather='cognac'] .lbp-cap-b {
+  background-image: url('./art/spb_cognac.webp');
+}
+.lbp-sp[data-leather='black'] .lbp-cap-t {
+  background-image: url('./art/spt_black.webp');
+}
+.lbp-sp[data-leather='black'] .lbp-pn {
+  border-image-source: url('./art/spp_black.webp');
+}
+.lbp-sp[data-leather='black'] .lbp-cap-b {
+  background-image: url('./art/spb_black.webp');
+}
+/* the title: Amiri bold down the sunk panel in gold leaf, with a dark 1 px edge as if tooled */
+.lbp-spt {
+  position: absolute;
+  inset: 2px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  writing-mode: vertical-rl;
+  overflow: hidden;
+}
+.lbp-spt > span {
+  display: block;
+  max-inline-size: 100%;
+  font-family: 'Amiri Arabic', 'Amiri Latin', var(--font-ui);
+  font-weight: 700;
+  font-size: calc(var(--f) * var(--k));
+  line-height: 1.22;
+  text-align: center;
+  overflow-wrap: normal;
+  background: linear-gradient(90deg, #fff1c2, #e8c56f 55%, #b98d34);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 0 rgba(0, 0, 0, 0.75));
+}
+/* every script laid on its side down the spine as one line of type (a quote mark or a dash is not turned upright
+ * between the letters); the Japanese title stands upright, as a Japanese spine is printed */
+.lbp-spt > span:not(:lang(ja)):not(:lang(zh)) {
+  text-orientation: sideways;
+}
+/* the red silk ribbon of a book read here, out of its head */
+.lbp-rib {
+  position: absolute;
+  z-index: 2;
+  top: -10px;
+  left: 58%;
+  width: 6px;
+  height: 18px;
+  background: linear-gradient(90deg, #7e1717, #d0473c 50%, #7e1717);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+}
+.lbp-rib.is-small {
+  top: -6px;
+  left: 5px;
+  width: 5px;
+  height: 12px;
+}
+.lbp-sp.is-big {
+  cursor: default;
+}
+.lbp-sp.is-big .lbp-rib {
+  transform: scale(1.3);
+  transform-origin: top;
+}
+
+/* «المواقع والخدمات والشكر», one row away as before */
+.lbp-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 52px;
+  margin-top: 26px;
+  padding: 6px 16px;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255, 252, 243, 0.92), rgba(250, 242, 224, 0.86));
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px rgba(255, 252, 243, 0.9),
+    inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
+  color: #1e3a6b;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+[dir='rtl'] .lbp-link svg {
+  transform: scaleX(-1);
+}
+
+/* ── the book's sheet ── */
+.lbp-sheet {
+  position: fixed;
+  inset: auto 0 0;
+  width: min(100%, 560px);
+  max-width: 100%;
+  max-height: min(88dvh, 720px);
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  border-radius: 24px 24px 0 0;
+  background: #f6eedc url('../../v2/polish/empty/art/paper2.webp') 0 0 / 360px;
+  box-shadow:
+    0 -8px 24px rgba(10, 15, 40, 0.3),
+    inset 0 1px 0 #c9a24a;
+  color: #1d1914;
+  font-family: var(--font-ui);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.lbp-sheet[open] {
+  animation: lbp-up var(--motion-slow) var(--ease-enter) both;
+}
+.lbp-sheet::backdrop {
+  background: rgba(15, 20, 40, 0.38);
+  animation: lbp-fade var(--motion-slow) ease-out both;
+}
+.lbp-sheet:focus {
+  outline: none;
+}
+.lbp-sh-in {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 10px 22px calc(26px + env(safe-area-inset-bottom));
+}
+.lbp-grab {
+  width: 40px;
+  height: 4.5px;
+  margin: 0 auto 6px;
+  border-radius: 3px;
+  background: rgba(121, 93, 36, 0.35);
+}
+.lbp-close {
+  position: absolute;
+  top: 6px;
+  inset-inline-end: 10px;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: #795d24;
+  cursor: pointer;
+}
+.lbp-sh-head {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 8px;
+}
+.lbp-sh-head .lbp-sp {
+  margin: 10px 4px 0 6px;
+}
+.lbp-sh-meta {
+  flex: 1;
+  min-width: 0;
+}
+.lbp-sh-k {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #795d24;
+}
+.lbp-sh-title {
+  display: flex;
+  flex-direction: column;
+  margin: 2px 0 4px;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.35;
+  color: #1e3a6b;
+}
+.lbp-sh-title2 {
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: #3d4f73;
+}
+.lbp-sh-by {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: #5d4a26;
+}
+.lbp-sh-pub {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #5f574b;
+}
+.lbp-sh-mine {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 12px;
+  font-size: 0.875rem;
+}
+.lbp-sh-mine a,
+.lbp-sh-eds a {
+  color: #1e3a6b;
+}
+.lbp-cta,
+.lbp-cta2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  border-radius: 25px;
+  font-weight: 600;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform var(--motion-fast) var(--ease-enter);
+}
+.lbp-cta {
+  min-height: 50px;
+  margin-top: 18px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    inset 0 0 0 2.5px #1e3a6b,
+    inset 0 0 0 3.2px rgba(226, 194, 122, 0.6),
+    0 3px 10px rgba(20, 35, 80, 0.28);
+  color: #fbf0d2;
+  font-size: 1rem;
+}
+.lbp-cta2 {
+  min-height: 46px;
+  margin-top: 10px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.35),
+    0 2px 6px rgba(90, 60, 10, 0.12);
+  color: #1e3a6b;
+  font-size: 0.9375rem;
+}
+[dir='rtl'] .lbp-cta svg {
+  transform: scaleX(-1);
+}
+.lbp-cta:active,
+.lbp-cta2:active,
+.lbp-tjw:active,
+.lbp .rd-shortcut:active,
+.lbp-link:active {
+  transform: scale(0.97);
+}
+.lbp-sh-eds {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  color: #5f574b;
+}
+.lbp-sh-eds summary {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.8125rem;
+  color: #5f574b;
+}
+.lbp-sh-eds ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+/* the bar steps away while a book's sheet is open (23:00) */
+html[data-lbp-sheet] .v2-nav {
+  visibility: hidden;
+}
+
+/* ── motion: the switch's pill slides, the page under it fades in (motion-premium.md §4), on the tokens ── */
+.lbp-tabs-pill {
+  transition: transform var(--motion-base) var(--ease-enter);
+}
+.lbp-tab {
+  transition: color var(--motion-base) var(--ease-enter);
+}
+.lbp-pane {
+  animation: lbp-fade var(--motion-base) ease-out backwards;
+}
+.lbp .rd-shortcut,
+.lbp-tjw,
+.lbp-link {
+  transition: transform var(--motion-fast) var(--ease-enter);
+  -webkit-tap-highlight-color: transparent;
+}
+@keyframes lbp-fade {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes lbp-up {
+  from {
+    transform: translateY(32px);
+    opacity: 0.6;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lbp-tabs-pill,
+  .lbp-tab,
+  .lbp-sp,
+  .lbp .rd-shortcut,
+  .lbp-tjw,
+  .lbp-link,
+  .lbp-cta,
+  .lbp-cta2 {
+    transition: none;
+  }
+  .lbp-cta:active,
+  .lbp-cta2:active,
+  .lbp-tjw:active,
+  .lbp .rd-shortcut:active,
+  .lbp-link:active {
+    transform: none;
+    opacity: 0.72;
+  }
+  .lbp-sheet[open] {
+    animation: lbp-fade var(--motion-fast) linear both;
+  }
+}

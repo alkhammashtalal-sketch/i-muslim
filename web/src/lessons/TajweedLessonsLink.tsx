@@ -8,9 +8,30 @@ import { lessonPath } from './registry'
 import { TAJWEED_META } from './tajweed/info'
 import { TAJWEED_LESSONS } from './tajweed-flag'
 
-export function TajweedLessonsLink({ lang }: { lang: Lang }) {
+export function TajweedLessonsLink({ lang, premium }: { lang: Lang; premium?: boolean }) {
   if (!TAJWEED_LESSONS) return null
   const href = lessonPath('tajweed')
+  // «المكتبة» in the premium design (B13 item 2), VITE_POLISH_LIBRARY=on only: a lapis card with the lectern's circle
+  // (library-premium.css draws it from polish/empty/art/rahl.webp) and no other words. Off, dead code.
+  if (import.meta.env.VITE_POLISH_LIBRARY === 'on' && premium)
+    return (
+      <a
+        href={href}
+        className="lbp-tjw"
+        data-testid="tajweed-lessons-link"
+        onClick={(e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
+          e.preventDefault()
+          openToday(href)
+        }}
+      >
+        <span className="lbp-tjw-art" aria-hidden="true" />
+        <span className="lbp-tjw-t">{TAJWEED_META.title[lang] ?? TAJWEED_META.title.en}</span>
+        <span className="lbp-tjw-chev">
+          <IcChevron />
+        </span>
+      </a>
+    )
   return (
     <section className="rd-card" data-testid="tajweed-lessons-link">
       <a

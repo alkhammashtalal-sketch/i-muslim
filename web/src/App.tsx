@@ -61,6 +61,11 @@ import { WORD_MEANINGS_SOURCE } from './v2/daily/flags'
 const About = lazy(whenOnline(() => import('./components/About').then((m) => ({ default: m.About }))))
 const Books = lazy(whenOnline(() => import('./library/Books').then((m) => ({ default: m.Books }))))
 const Quran = lazy(whenOnline(() => import('./quran/Quran').then((m) => ({ default: m.Quran }))))
+// «المكتبة» in the premium design (B13, relay/w1/topics/library-premium.md), in a build with VITE_POLISH_LIBRARY=on only:
+// the Quran's index and the books' shelves in the painted frame (library/premium/LibraryPremium.tsx). Read where the
+// bundler folds it: off, the chunk is not in the build and the library is as it was.
+const LibraryPremium =
+  import.meta.env.VITE_POLISH_LIBRARY === 'on' ? lazy(whenOnline(() => import('./library/premium/LibraryPremium').then((m) => ({ default: m.LibraryPremium })))) : null
 // 1.4.0 «كل شيء يعمل من أول فتح» (v2/journey/Journey.tsx): read only when it shows
 const JourneyScreen = lazy(() => import('./v2/journey/Journey'))
 const HadithPage = lazy(whenOnline(() => import('./v2/hadith/HadithPage').then((m) => ({ default: m.HadithPage }))))
@@ -330,6 +335,12 @@ export default function App() {
   // «الأذكار» in the premium design (B10; VITE_POLISH_EMPTY=on only): its home and lists draw their own painted header with
   // the back button (polish/mawaqif/AdhkarPremium.tsx), so no app bar over them
   const premiumAdhkar = import.meta.env.VITE_POLISH_EMPTY === 'on' && view === 'chat' && route.view === 'tools' && route.tool === 'adhkar'
+  // «المكتبة»'s two index pages in the premium design (B13; VITE_POLISH_LIBRARY=on only): the painted header with the back
+  // button and «المكتبة» (header-safe-area.md), so no app bar over them; a sura, a reader's page and a book stay as they are
+  const premiumLibrary =
+    import.meta.env.VITE_POLISH_LIBRARY === 'on' &&
+    inLibrary &&
+    ((route.view === 'quran' && !route.sura && !route.page && !route.mushafPage) || (route.view === 'books' && !route.book))
   const inHadith = view === 'chat' && route.view === 'hadith'
   // The language picker (reply 0033 §أ1): a full screen with its own back button and title, like the daily screens.
   const inLang = view === 'chat' && route.view === 'lang'
@@ -651,7 +662,7 @@ export default function App() {
           {/* The sky behind the header (V2): tall on the home page, short elsewhere. */}
           <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
-          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
+          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumLibrary && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>
@@ -738,6 +749,10 @@ export default function App() {
                 <HadithPage id={route.id} />
               </Suspense>
             </main>
+          ) : premiumLibrary && LibraryPremium ? (
+            <Suspense fallback={null}>
+              <LibraryPremium tab={route.view === 'books' ? 'books' : 'quran'} entry={route.view === 'books' ? route.entry : undefined} />
+            </Suspense>
           ) : inLibrary ? (
             <main id="main" className="scroll reader">
               <Suspense fallback={null}>

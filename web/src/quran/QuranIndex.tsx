@@ -57,8 +57,12 @@ function parseRef(q: string): { sura: number; aya?: number } | null {
   return { sura: Number(m[1]), aya: m[2] ? Number(m[2]) : undefined }
 }
 
-export function QuranIndex() {
+export function QuranIndex({ premium }: { premium?: boolean } = {}) {
   const { t, lang } = useI18n()
+  // «المكتبة» in the premium design (B13, library/premium/LibraryPremium.tsx), in a build with VITE_POLISH_LIBRARY=on
+  // only: the switch above is the premium page's, each shortcut's icon sits in a lapis circle, and «دروس التجويد» is its
+  // lapis card. Off, the literal false: every branch below is dead code and the index is as it was.
+  const P = import.meta.env.VITE_POLISH_LIBRARY === 'on' && !!premium
   const num = numFmt(lang)
   const [suras, setSuras] = useState<SuraSummary[] | null>(null)
   const [failed, setFailed] = useState(false)
@@ -96,7 +100,7 @@ export function QuranIndex() {
 
   return (
     <div className="reader-index">
-      <LibraryTabs current="quran" />
+      {!P && <LibraryTabs current="quran" />}
       {badLink && (
         <p className="card-body" role="status">
           {t.readerNotFound}
@@ -131,24 +135,48 @@ export function QuranIndex() {
       <WardReminderLine />
       <nav className="rd-shortcuts" aria-label={r.myReading}>
         <ReaderLink to="/quran/saved" className="rd-shortcut">
-          <IcBookmark />
+          {P ? (
+            <span className="lbp-rd">
+              <IcBookmark />
+            </span>
+          ) : (
+            <IcBookmark />
+          )}
           {r.savedTitle}
         </ReaderLink>
         <ReaderLink to="/quran/ward" className="rd-shortcut">
-          <IcBook />
+          {P ? (
+            <span className="lbp-rd">
+              <IcBook />
+            </span>
+          ) : (
+            <IcBook />
+          )}
           {r.wardTitle}
         </ReaderLink>
         <ReaderLink to="/quran/reciters" className="rd-shortcut">
-          <IcMic />
+          {P ? (
+            <span className="lbp-rd">
+              <IcMic />
+            </span>
+          ) : (
+            <IcMic />
+          )}
           {r.recitersTitle}
         </ReaderLink>
         {/* «الخط والحجم» (add-on 0072-add60 §5). */}
         <ReaderLink to="/quran/display" className="rd-shortcut">
-          <IcTextSize />
+          {P ? (
+            <span className="lbp-rd">
+              <IcTextSize />
+            </span>
+          ) : (
+            <IcTextSize />
+          )}
           {DISPLAY[lang].open}
         </ReaderLink>
       </nav>
-      <TajweedLessonsLink lang={lang} />
+      <TajweedLessonsLink lang={lang} premium={P} />
 
       <form
         className="reader-search"
