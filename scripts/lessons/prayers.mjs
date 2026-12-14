@@ -9,13 +9,14 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { definitions } from '../../web/src/lessons/prayer/template.js'
 import { validate } from '../../web/src/lessons/prayer/prayers.js'
+import { sequenceErrors } from '../../web/src/lessons/prayer/sequence.js'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/lessons/prayer-data.json'), 'utf8'))
 // the set's own texts (add-on 0072-add17), written by scripts/lessons/prayer-texts.mjs from Ibn Baz's live pages
 const texts = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/lessons/prayer/prayers-texts.json'), 'utf8'))
 const set = definitions(data, texts)
-const errs = validate(set, data)
+const errs = [...validate(set, data), ...sequenceErrors(set, data)]
 if (errs.length) {
   console.error(errs.join('\n'))
   process.exit(1)

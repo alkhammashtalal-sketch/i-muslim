@@ -545,6 +545,16 @@
      "end": 366,
      "text": "هو مُخَيَّرٌ في هذا، حسب ظاهر النصوص: إذا رفع جلس قليلًا ثم قام مُكبِّرًا حتى يُتابعوه ولا يتخلَّفوا عنه",
      "topic": null
+    },
+    "istiraha_light": {
+     "src": "binbaz",
+     "id": "6988",
+     "url": "https://binbaz.org.sa/fatwas/6988/%D9%87%D9%84-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9-%D9%85%D8%B3%D8%AA%D8%AD%D8%A8%D8%A9",
+     "title": "هل جلسة الاستراحة مستحبة؟",
+     "start": 512,
+     "end": 583,
+     "text": "وليس فيها ذكر ولا دعاء، بل جلسة خفيفة ثم ينهض إلى الثانية وإلى الرابعة.",
+     "topic": null
     }
    },
    "hadith": {
@@ -748,7 +758,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -1037,7 +1056,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -1343,7 +1371,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -1560,7 +1597,16 @@
      "k": "istiraha",
      "r": 3,
      "pos": "pos.istiraha",
-     "do": "do.istiraha4"
+     "do": "do.istiraha4",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -1868,7 +1914,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -2107,7 +2162,16 @@
      "k": "istiraha",
      "r": 3,
      "pos": "pos.istiraha",
-     "do": "do.istiraha4"
+     "do": "do.istiraha4",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -2435,7 +2499,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -2652,7 +2725,16 @@
      "k": "istiraha",
      "r": 3,
      "pos": "pos.istiraha",
-     "do": "do.istiraha4"
+     "do": "do.istiraha4",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -2960,7 +3042,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -3199,7 +3290,16 @@
      "k": "istiraha",
      "r": 3,
      "pos": "pos.istiraha",
-     "do": "do.istiraha4"
+     "do": "do.istiraha4",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -3527,7 +3627,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -3959,7 +4068,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -4420,7 +4538,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -4638,7 +4765,16 @@
      "k": "istiraha",
      "r": 3,
      "pos": "pos.istiraha",
-     "do": "do.istiraha4"
+     "do": "do.istiraha4",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -4949,7 +5085,16 @@
     {
      "k": "istiraha",
      "r": 1,
-     "pos": "pos.istiraha"
+     "pos": "pos.istiraha",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",
@@ -5189,7 +5334,16 @@
      "k": "istiraha",
      "r": 3,
      "pos": "pos.istiraha",
-     "do": "do.istiraha4"
+     "do": "do.istiraha4",
+     "pose": "istiraha",
+     "notes": [
+      {
+       "at": "do",
+       "refs": [
+        "pm_texts/bb/istiraha_light#6988"
+       ]
+      }
+     ]
     },
     {
      "k": "rakah2",

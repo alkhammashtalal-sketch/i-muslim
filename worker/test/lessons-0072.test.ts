@@ -565,7 +565,8 @@ describe('each prayer step by step (add-on 0072-add13)', () => {
       const meta = index[String(x.id)]
       expect(meta?.http, k).toBe('200')
       expect(meta?.own_page, k).toBe(true)
-      expect(String(meta?.fetched), k).toMatch(/^2026-10-25T/)
+      // the review's pages were saved on 25 October; 6988 by add-on 16:55 (lessons-premium.md «جلسة الاستراحة»)
+      expect(String(meta?.fetched), k).toMatch(x.id === '6988' ? /^2026-12-14T/ : /^2026-10-25T/)
       expect(x.url, k).toBe(meta.url)
       const page = fs.readFileSync(path.join(RELAY_BB, `${x.id}.txt`), 'utf8')
       expect(bytes(x.text), k).toEqual(bytes(cut(page, x.start, x.end)))

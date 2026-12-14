@@ -20,6 +20,8 @@
 // before its recitation (before) and what is said in it (say), each text by its ref. The set's own texts are one step
 // of the set marked hidden (the bundled batch: pm_texts, template.js), never shown as a step.
 
+import { sequenceErrors } from './sequence.js'
+
 const ID = /^[a-z][a-z0-9_]{1,23}$/
 // a ref's id: a hadith's or an Ibn Baz fatwa's number, or an Ibn Uthaymeen lesson's id (batch 2, add-on 0072-add160 §ب6)
 const REF = /^[a-z][a-z0-9_]*(\/[a-z0-9_]+)+#(\d{1,7}|[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})$/
@@ -119,7 +121,9 @@ export function validate(set, data) {
 }
 
 /** The bundled set with what our server adds: its new prayers after the bundled ones, and a newer definition of a
- *  bundled prayer (a higher batch) in its place. A server set that does not hold together adds nothing. */
+ *  bundled prayer (a higher batch) in its place. A server set that does not hold together adds nothing, nor one whose
+ *  prayers' order does not hold (./sequence.js, add-ons 07:05 and 16:55: a missing prostration, a resting sit out of
+ *  its place): any problem keeps the bundled set. */
 export function mergeSets(bundled, remote, data) {
   if (!remote || typeof remote !== 'object' || remote.v !== 1 || !Array.isArray(remote.prayers) || !remote.prayers.length) return bundled
   const prayers = [...bundled.prayers]
@@ -138,7 +142,7 @@ export function mergeSets(bundled, remote, data) {
     prayers,
   }
   // the bundled words keep their reviewed wording; a remote prayer that needs one of its own must name it anew
-  return validate(merged, data).length ? bundled : merged
+  return validate(merged, data).length || sequenceErrors(merged, data).length ? bundled : merged
 }
 
 /** Our server's set, merged with the bundled one; the bundled set when it does not answer. `fetchJson()` → the parsed
