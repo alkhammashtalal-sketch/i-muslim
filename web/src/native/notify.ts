@@ -31,6 +31,7 @@ import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
 import { budgetPlan } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
+import { nmBudget, type NmAlert } from '../starter/new-muslim/premium/nm-reminder'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'> & {
   /** The iPhone (alert-plan-ios.ts, native AlertPlan.swift; Talal 7 Dec, relay/w1/topics/adhan.md (د)): the whole plan in
@@ -68,6 +69,9 @@ export type AlertContext = {
   /** «منبّه السحور» as notifications (suhoor.ts suhoorAlerts), only where it is not an alarm (before iOS 26, or AlarmKit
    *  refused): they take the 64 after the prayers of the floor days (goal-budget.ts). */
   suhoor?: SuhoorAlert[]
+  /** «ذكّرني كل يوم» of «المسلم الجديد»'s plan (B17, starter/new-muslim/premium/nm-reminder.ts), read only in a build
+   *  with VITE_POLISH_NEWMUSLIM=on (device.ts): in the room the prayers leave, never in a prayer's place (nmBudget). */
+  nm?: NmAlert[]
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
@@ -220,6 +224,19 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
  *  buttons are (add278). */
 export const GOAL_CATEGORY = 'muslim-goal'
 
+/** «المسلم الجديد»'s daily reminder (B17) as the plugin's notification: its one line as the title, the reminders' quiet
+ *  sound (the adhkar's: soundFor), and the plan's page on a tap. Only in a build with VITE_POLISH_NEWMUSLIM=on. */
+export const toNmNotification = (a: NmAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound']) => ({
+  id: a.id,
+  title: a.title,
+  body: a.body,
+  schedule: { at: new Date(a.at), allowWhileIdle: true },
+  isExactNotification: exact,
+  extra: { url: a.url, kind: a.kind, ...(platform === 'ios' ? { at: a.at } : {}) } as Record<string, unknown>,
+  ...(platform === 'android' ? ANDROID_ICON : {}),
+  ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
+})
+
 /** A goal's reminder as the plugin's notification (the iPhone; Android rings them through its own receiver,
  *  GoalReceiver.java): the alert's name, «أهدافي» under it, the chosen sound (the calm tone, the phone's, vibration only
  *  through the silent file, or silent: no sound at all), «تم» and «ذكّرني» under it, and for «منبّه» where AlarmKit is
@@ -266,7 +283,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const goalAlerts = goals?.alerts ?? []
   const suhoor = ctx.suhoor ?? []
   const settingsOn = anyOn(prefs) && !!ctx.place
-  if ((!settingsOn && !goalAlerts.length && !suhoor.length) || (await api.checkPermissions()).display !== 'granted') {
+  // «المسلم الجديد»'s daily reminder (B17): only in a build with VITE_POLISH_NEWMUSLIM=on; off, this is false.
+  const nmOn = import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && !!ctx.nm?.length
+  if ((!settingsOn && !goalAlerts.length && !suhoor.length && !nmOn) || (await api.checkPermissions()).display !== 'granted') {
     if (api.apply) await api.apply({ notifications: [] })
     else await cancelAll(api)
     await onPlan?.([])
@@ -278,7 +297,12 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
   // The suhoor's notifications (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's
   // alarms below are set from `plan` alone.
-  const { base, goals: chosen } = budgetPlan(suhoor.length ? [...plan, ...suhoor] : plan, goalAlerts, now.getTime())
+  const budget = budgetPlan(suhoor.length ? [...plan, ...suhoor] : plan, goalAlerts, now.getTime())
+  const { goals: chosen } = budget
+  // «المسلم الجديد»'s daily reminder in the room left, or for a later reminder that is not a prayer (nm-reminder.ts).
+  const nmFit = nmOn ? nmBudget(budget.base, chosen, ctx.nm!) : null
+  const base = nmFit ? nmFit.base : budget.base
+  const nmAlerts = nmFit ? ahead(nmFit.nm) : []
   const exact = await exactAllowed(api, ctx.platform)
   const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
   if (api.apply) {
@@ -291,8 +315,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const shown = ahead(base.filter((a) => !alarmRings(a, ctx)))
     const rest = ahead(chosen)
     const notifications = [...shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)), ...rest.map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))]
+    if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
     await api.apply({ notifications })
-    return shown.length + rest.length
+    return shown.length + rest.length + nmAlerts.length
   }
   await cancelAll(api)
   // Android and the web: as before, with nothing at or before now + 5 s (point 4).
@@ -301,6 +326,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const notifications: Parameters<NotifyApi['schedule']>[0]['notifications'] = shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone))
   // With no goal alarm to set, everything in one call, as before.
   if (!goals?.alarms) notifications.push(...later.map((a) => toGoalNotification(a, exact, ctx.platform)))
+  if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
   if (notifications.length) await api.schedule({ notifications })
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
   await onPlan?.(plan)
@@ -311,7 +337,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const rest = ahead(later).map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))
     if (rest.length) await api.schedule({ notifications: rest })
   }
-  return shown.length + later.length
+  return shown.length + later.length + nmAlerts.length
 }
 
 /** A tap's own side: `was`, the saved choice before it (C2: a change that only turns things off is saved at once); and

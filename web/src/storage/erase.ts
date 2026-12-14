@@ -97,6 +97,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.adhkarWidget.order.v1',
 ]
 export const ALERT_KEYS: readonly string[] = [
+  'imuslim.newmuslim.remind.v1', // «المسلم الجديد»'s «ذكّرني كل يوم» (B17, starter/new-muslim/premium/nm-remind-prefs.ts)
   'muslim.adhan.v1',
   'muslim.adhkarReminders.v1',
   'muslim.alertSound.v1',

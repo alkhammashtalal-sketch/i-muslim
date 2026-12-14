@@ -5,7 +5,7 @@
 // A step: our short words (marked «ترجمة آلية» outside Arabic and English), then its texts from our data letter for
 // letter (./texts.ts: the ayah with the reader's human meaning, the hadith with its grade and HadeethEnc's translation),
 // then its links into the lessons and the starting path; the questions only behind ./flag.ts.
-import { useEffect, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react'
 import type { Lang } from '../../../../shared/api'
 import { islamHouseLinks } from './islamhouse'
 import { machineUi, useI18n } from '../../i18n'
@@ -192,7 +192,7 @@ function Ours({ children, lang }: { children: ReactNode; lang: Lang }) {
   )
 }
 
-function Question({ q, lang, tr }: { q: NmQuestion; lang: Lang; tr: LangTexts | null }) {
+export function Question({ q, lang, tr }: { q: NmQuestion; lang: Lang; tr: LangTexts | null }) {
   const S = NM[lang]
   const said = useNm().q[q.id]
   const [shown, setShown] = useState(false)
@@ -440,6 +440,11 @@ function IslamHouseCard({ lang }: { lang: Lang }) {
   )
 }
 
+// The premium design (relay/w1/topics/newmuslim-premium.md B17), in a build with VITE_POLISH_NEWMUSLIM=on only: the
+// path and a step with every text and button of this page (premium/NewMuslimPremium.tsx). Off, the branch is dead
+// code and its chunk is not in the build (as VITE_POLISH_G1, v2/polish/flag.ts).
+const Premium = import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' ? lazy(() => import('./premium/NewMuslimPremium')) : null
+
 /** /today/newmuslim and /today/newmuslim/<step>. */
 export function NewMuslim() {
   const { lang } = useI18n()
@@ -448,6 +453,12 @@ export function NewMuslim() {
   useEffect(() => {
     if (id && !step) navigate(NM_PATH, { replace: true })
   }, [id, step])
+  if (import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && Premium)
+    return id && !step ? null : (
+      <Suspense fallback={null}>
+        <Premium step={step} lang={lang} />
+      </Suspense>
+    )
   if (id) return step ? <StepPage key={step.id} step={step} lang={lang} /> : null
   return <IndexPage lang={lang} />
 }
