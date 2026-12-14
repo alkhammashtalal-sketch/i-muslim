@@ -15,6 +15,7 @@
 // Foundation through our server (add-on 0071-add14 §4, data/qf), the adhkar's where HadeethEnc's English translation
 // writes it; otherwise none.
 import { createCompanion } from './companion.js'
+import { makeCourt } from './court.js'
 import { createTexts } from '../texts.js'
 import { createReaderLang, FALLBACK, needBoth, readerLangViews } from '../reader-lang.js'
 import { photoBlock } from '../photos.js'
@@ -112,6 +113,13 @@ const DATA = structuredClone(opts.data)
 // the lesson's own words in the interface's language (../tr.ts, add-on 0072-add157 §7): the data's { ar, en } texts,
 // and the prayers' definitions' (a translated copy of each set, kept by the set it came from)
 const TR = opts.tr ?? null
+// the premium design (relay/w1/topics/lessons-premium.md B14), given by the app only in a build with VITE_POLISH_LESSONS=on
+// (../lesson-host.tsx): by night the figure's night light, and the card sliding in with the figure's move; absent, the
+// lesson is as it is
+const PREM = opts.premium ?? null
+// the premium design's prayer scene (B14, add-on 00:40 approved in 00:15; ./court.js): the painted court behind the figure,
+// a fixed camera calibrated on it; made with the companion
+let COURT = null
 if (TR) TR.data(DATA)
 const SETS = new WeakMap()
 const own = (set) => {
@@ -320,7 +328,7 @@ const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
 const qs = new URLSearchParams(location.search)
 const state = {
   lang: opts.lang === 'en' ? 'en' : 'ar',
-  theme: 'day', // the app is day-only (reply 0043-add7)
+  theme: PREM?.night ? 'night' : 'day', // the app is day-only (reply 0043-add7); the premium design's night (B14 item 7)
   step: 0,
   ayah: null,
   practice: null, // «تدرّب معي»: { beat, playing } while it is open
@@ -748,6 +756,7 @@ function lessonMap() {
 
 // ---- render ----
 let companion = null, lastPose = 'ready', reTexts = false
+let drawnStep = null // B14: the step the card was last drawn for
 // true while a step's card is built away from the page (lessonCards): the close-ups' shared canvases stay where they are
 let offscreen = false
 let gl = hasWebGL()
@@ -993,12 +1002,18 @@ function render() {
     h('button', { class: 'btn primary', type: 'button', disabled: state.step === N - 1, onclick: () => go(state.step + 1) }, h('span', { text: t.next }), svg(t.dir === 'rtl' ? ICON.left : ICON.right)))
 
   const card = stepCard(st)
+  // B14 (motion-premium.md): the card slides in the way the step went, with the figure's move; not when its texts come
+  if (PREM) {
+    if (drawnStep !== null && drawnStep !== state.step) card.classList.add('lp-in', ...(state.step < drawnStep ? ['lp-back'] : []))
+    drawnStep = state.step
+  }
   // «اصنع كروت» (add-on 0072-add30 §1): the app draws its buttons in this element at the step's foot
   if (opts.cards) card.append(opts.cards({ kind: 'step', step: state.step, count: N }))
 
   const note = TR || opts.chrome ? h('p', { class: 'content-note', text: TR ? TR.note : opts.chrome.contentNote }) : null
   const main = h('div', { class: 'lesson' }, note, PRAYER ? prayerBar() : null, PRAYER ? prayerMap(st, go) : null, stage, nav, card)
   app.replaceChildren(main, footer())
+  COURT?.paint(stage) // the new stage on the painting's window at once (B14)
   stepper.fit()
   drive(st)
 }
@@ -1129,7 +1144,10 @@ function placeTags(v) {
   if (v.seven) v.seven.forEach((p, i) => { const tag = VIEW.seven.tags[i]; tag.style.left = `${p.x * 100}%`; tag.style.top = `${p.y * 100}%` })
 }
 async function makeCompanion(canvas) {
-  return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags })
+  if (PREM) COURT = makeCourt(() => canvas.closest('.stage'))
+  // the scene's checks (web/e2e/lessons-premium-140.spec.ts) read the figure and the camera with ?probe=1, only here
+  if (PREM && qs.get('probe') === '1') window.__lessonProbe = { companion: () => companion, court: () => COURT }
+  return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, ...(PREM ? { quality: true, court: COURT } : {}) })
 }
 
 function go(i) {
