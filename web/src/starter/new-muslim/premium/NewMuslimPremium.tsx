@@ -540,15 +540,12 @@ export function TextFrame({ id, lang, tr }: { id: string; lang: Lang; tr: LangTe
         </div>
         <ListenNotes sura={a.sura} aya={a.aya} />
         {lang === 'ar' ? (
-          <details className="nmp-tafsir">
-            <summary>
-              <span>{MUYASSAR_AR}</span>
-              <IcChevron size={16} />
-            </summary>
+          <div className="nmp-tafsir">
+            <p className="nmp-tafsir-h">{MUYASSAR_AR}</p>
             <p lang="ar" dir="rtl" data-testid="nm-muyassar">
               {a.muyassar}
             </p>
-          </details>
+          </div>
         ) : meaning ? (
           <div className="nmp-meaning">
             <MeaningBlock meaning={meaning} textEn={a.text_en} />

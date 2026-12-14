@@ -14,7 +14,6 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { inkCentred, type Ink } from './helpers/ink'
 import { workerRoutes } from './helpers/worker-data'
-import base from '../src/starter/new-muslim/texts/base.json'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
@@ -29,7 +28,8 @@ const DEVICES = [
 const TIMES = { day: '2026-12-14T12:30:00+03:00', night: '2026-12-14T22:00:00+03:00' } as const
 const FRAMES = '.pe-btn, .pe-chip, .pe-grade, .ph-back, .nmp-gold, .nmp-md, .nmp-tag, .nmp-next, .nmp-ask-btn, .nmp-when-c, .nmp-day-item'
 const RTL = new Set(['ar', 'ur'])
-const B = base as unknown as { ayat: Record<string, { text: string; muyassar: string }>; hadith: Record<string, { text: string; grade: string; attribution: string }> }
+const base = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../src/starter/new-muslim/texts/base.json'), 'utf8'))
+const B = base as { ayat: Record<string, { text: string; muyassar: string }>; hadith: Record<string, { text: string; grade: string; attribution: string }> }
 const norm = (t: string) => t.replace(/\s+/g, ' ').trim()
 
 const INK: string[] = []
@@ -121,8 +121,20 @@ async function inkAndShot(page: Page, name: string) {
   await page.waitForTimeout(300)
   if (SHOTS) {
     fs.mkdirSync(SHOTS, { recursive: true })
-    await page.screenshot({ path: path.join(SHOTS, `${name}-top-playwright.png`) })
-    await page.screenshot({ path: path.join(SHOTS, `${name}-full-playwright.png`), fullPage: true })
+    // the page scrolls inside .pe: one shot per screen, top to bottom
+    const { total, view } = await page.evaluate(() => {
+      const pe = document.querySelector('.pe') as HTMLElement
+      return { total: pe.scrollHeight, view: pe.clientHeight }
+    })
+    const head = await page.evaluate(() => document.querySelector('.ph')?.getBoundingClientRect().height ?? 0)
+    const step = Math.max(200, view - Math.max(head, 200) - 40)
+    for (let i = 0, y = 0; y < total - 40 && i < 12; i++, y += step) {
+      await page.evaluate((t) => document.querySelector('.pe')?.scrollTo({ top: t }), y)
+      await page.waitForTimeout(250)
+      await page.screenshot({ path: path.join(SHOTS, `${name}-${String(i + 1).padStart(2, '0')}-playwright.png`) })
+      if (y + view >= total) break
+    }
+    await page.evaluate(() => document.querySelector('.pe')?.scrollTo({ top: 0 }))
   }
   expect(r.bad, `${name}: centred by ink`).toEqual([])
 }
@@ -132,7 +144,7 @@ async function checkPath(page: Page) {
   await expect(page.getByTestId('nm-hero')).toBeVisible()
   await expect(page.getByTestId('nm-plan')).toBeVisible()
   await expect(page.getByTestId('nm-steps').locator('li')).toHaveCount(6)
-  await expect(page.getByTestId('nm-steps').locator('li.is-open')).toHaveCount(2)
+  await expect(page.getByTestId('nm-steps').locator('li.is-open')).toHaveCount(1) // shahada; taharah opened too, but today's (day 4) so «أنت هنا»
   await expect(page.getByTestId('nm-steps').locator('li.is-here')).toHaveCount(1)
   await expect(page.getByTestId('nm-dots').locator('i')).toHaveCount(30)
   await expect(page.getByTestId('nm-remind')).toBeVisible()
@@ -184,7 +196,7 @@ for (const lang of ['ar', 'en', 'ur', 'tl', 'ta', 'ml'] as const)
       expect(s.tiny).toEqual([])
       if (SHOTS && (w === 320 || lang !== 'ar')) {
         fs.mkdirSync(SHOTS, { recursive: true })
-        await page.screenshot({ path: path.join(SHOTS, `step-${lang}-${w}-playwright.png`), fullPage: true })
+        await page.screenshot({ path: path.join(SHOTS, `sizes-step-${lang}-${w}-playwright.png`) })
       }
     })
   }

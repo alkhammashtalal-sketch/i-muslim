@@ -689,29 +689,15 @@
   border-top: 1px solid var(--pe-hair);
   text-align: start;
 }
-.nmp-tafsir summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 44px;
-  padding: 0 4px;
+.nmp-tafsir .nmp-tafsir-h {
+  margin: 10px 0 2px;
+  font-family: inherit;
   font-size: 0.90625rem;
   font-weight: 700;
+  line-height: 1.6;
   color: var(--pe-gold-d);
-  list-style: none;
-  cursor: pointer;
 }
-.nmp-tafsir summary::-webkit-details-marker {
-  display: none;
-}
-.nmp-tafsir summary svg {
-  transform: rotate(90deg);
-  transition: transform var(--motion-fast, 120ms) var(--ease-enter);
-}
-.nmp-tafsir[open] summary svg {
-  transform: rotate(-90deg);
-}
-.nmp-tafsir p {
+.nmp-tafsir p:not(.nmp-tafsir-h) {
   margin: 0 0 4px;
   padding: 0 4px;
   font-family: var(--font-text);
@@ -835,7 +821,7 @@
   --pe-gold-d: #795d24;
   --pe-lapis: #1e3a6b;
 }
-.pe[data-light='night'] .pe-frame .nmp-tafsir p,
+.pe[data-light='night'] .pe-frame .nmp-tafsir p:not(.nmp-tafsir-h),
 .pe[data-light='night'] .pe-frame :is(.translation, .section-label, .meaning-block *) {
   color: var(--pe-ink);
 }
@@ -858,8 +844,7 @@
     transform: none;
   }
   .nmp-sw::before,
-  .nmp-sw i,
-  .nmp-tafsir summary svg {
+  .nmp-sw i {
     transition: none;
   }
 }

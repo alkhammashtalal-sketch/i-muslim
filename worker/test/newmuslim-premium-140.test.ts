@@ -424,8 +424,8 @@ describe('every item of path.json still appears', () => {
       expect(src, k).toMatch(new RegExp(`S\\.${k}\\b`))
     expect(src).toMatch(/islamHouseLinks\(world \?\? lang, content\)/)
     expect(src).toMatch(/\{P\.privacy\}/)
-    // no text folded but al-Muyassar under its ayah (as on the board) and the plan's day list (as now)
-    expect((src.match(/<details/g) ?? []).length).toBe(1)
+    // nothing folded: al-Muyassar open beneath its ayah (the plan's thirty days behind «أيام الخطة» as now)
+    expect(src).not.toMatch(/<details|<summary/)
   })
 })
 
