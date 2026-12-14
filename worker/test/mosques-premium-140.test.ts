@@ -58,7 +58,7 @@ const V = await import('../../web/src/v2/polish/mosques/virtue')
 const SM = await import('../../web/src/daily/saved-mosques')
 const { MOSQUES_PREMIUM_TEXT } = await import('../../web/src/v2/polish/mosques/strings-mosques-premium')
 const { planAlerts, ALL_KINDS, DAY_SLOTS, alertId, IOS_PENDING_LIMIT } = await import('../../web/src/native/bells')
-const { isBell, PRAYER_FLOOR_DAYS } = await import('../../web/src/native/goal-budget')
+const { isBell } = await import('../../web/src/native/goal-budget')
 const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
 const { savePlace } = await import('../../web/src/daily/location')
 const { qiblaBearing } = await import('../../web/src/daily/qibla')
@@ -214,29 +214,39 @@ describe('«نبّهني وقت الخروج»: the alerts and the 64', () => {
     // and a change of place far away
     expect(LP.planWithLeave({ ...p, place: { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh' } }, prefs())).toEqual(planAlerts({ ...p, place: { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh' } }))
   })
-  it('the 64: every prayer bell of the first 7 days of the plan before stays; the leave alerts of the next 3 days in', () => {
-    const p = full()
-    const before = planAlerts(p)
-    expect(before).toHaveLength(IOS_PENDING_LIMIT)
-    const after = LP.planWithLeave(p, prefs())
-    expect(after.length).toBeLessThanOrEqual(IOS_PENDING_LIMIT)
-    const floor = NOW.getTime() + PRAYER_FLOOR_DAYS * 86_400_000
-    const bells = before.filter((a) => isBell(a.kind) && a.at <= floor)
-    expect(bells.length).toBeGreaterThan(15)
-    const ids = new Set(after.map((a) => a.id))
-    for (const b of bells) expect(ids.has(b.id), `${b.kind} ${new Date(b.at).toISOString()}`).toBe(true)
-    const leave = LP.leaveAlerts({ ...p, mosque: prefs() }).filter((a) => a.at <= NOW.getTime() + LP.LEAVE_DAYS * 86_400_000)
-    expect(leave.length).toBeGreaterThan(10)
-    for (const l of leave) expect(ids.has(l.id)).toBe(true)
-    // in time order, no id twice, none of another kind's
-    expect(after.map((a) => a.at)).toEqual([...after.map((a) => a.at)].sort((x, y) => x - y))
-    expect(ids.size).toBe(after.length)
-    // the bells alone (only the five): every bell kept within 7 days with the leave alerts beside
-    const bellsOnly = input({ ward: false })
-    const b2 = LP.planWithLeave(bellsOnly, prefs())
-    const ids2 = new Set(b2.map((a) => a.id))
-    for (const b of planAlerts(bellsOnly).filter((a) => a.at <= floor)) expect(ids2.has(b.id)).toBe(true)
-  })
+  // the cities, seasons and settings of the review (15 Dec): «لا يُسقط أي أذان»
+  const CITIES = {
+    riyadh: { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' },
+    london: { lat: 51.5072, lng: -0.1276, timeZone: 'Europe/London' },
+    oslo: { lat: 59.9139, lng: 10.7522, timeZone: 'Europe/Oslo' },
+    jakarta: { lat: -6.2088, lng: 106.8456, timeZone: 'Asia/Jakarta' },
+  }
+  const SEASONS = { winter: '2026-12-21T05:00:00Z', spring: '2026-03-20T05:00:00Z', summer: '2026-06-21T05:00:00Z' }
+  const SETTINGS = { sixAndSunrise: ALL, five: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], fajrOnly: ['fajr'] }
+  const survived: string[] = []
+  afterAll(() => console.log(`leave alerts kept in the 64:\n${survived.join('\n')}`))
+  for (const [city, place] of Object.entries(CITIES))
+    for (const [season, at] of Object.entries(SEASONS))
+      for (const [setting, bells] of Object.entries(SETTINGS))
+        for (const others of ['bellsAlone', 'allReminders'] as const)
+        it(`the 64, ${city} ${season} ${setting} ${others}: every adhan alert of the plan before stays unchanged; leave alerts only in the slots left, within 3 days`, () => {
+          const now = new Date(at)
+          const p = { ...(others === 'allReminders' ? full() : input({ ward: false })), place, bells, now, method: 'MuslimWorldLeague' as const }
+          const mine = { ...MINE, lat: place.lat + 0.003, lng: place.lng }
+          const before = planAlerts(p)
+          const after = LP.planWithLeave(p, prefs({ mine }))
+          expect(after.length).toBeLessThanOrEqual(IOS_PENDING_LIMIT)
+          const adhan = (xs: typeof before) => xs.filter((a) => isBell(a.kind)).map((a) => JSON.stringify(a)).sort()
+          expect(adhan(after)).toEqual(adhan(before))
+          const leave = after.filter((a) => LP.isLeaveKind(a.kind))
+          for (const l of leave) expect(l.at).toBeLessThanOrEqual(now.getTime() + LP.LEAVE_DAYS * 86_400_000)
+          // nearest first: those kept are the earliest of the window
+          const all = LP.leaveAlerts({ ...p, mosque: prefs({ mine }) })
+          expect(leave.map((a) => a.id)).toEqual(all.slice(0, leave.length).map((a) => a.id))
+          expect(new Set(after.map((a) => a.id)).size).toBe(after.length)
+          expect(after.map((a) => a.at)).toEqual([...after.map((a) => a.at)].sort((x, y) => x - y))
+          survived.push(`${city} ${season} ${setting} ${others}: ${leave.length} (adhan ${adhan(before).length}, plan ${before.length})`)
+        })
   it('their ids: the day\'s own slots after every kind (27 + 5 within 32), never another alert\'s', () => {
     expect(LP.LEAVE_SLOTS_FIT).toBe(true)
     expect(ALL_KINDS.length + LP.LEAVE_KINDS.length).toBeLessThanOrEqual(DAY_SLOTS)

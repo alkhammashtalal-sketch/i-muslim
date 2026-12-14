@@ -7,16 +7,16 @@
 //     From yesterday's times (a late Isha's leave can fall before midnight, a Fajr's after it), as planAlerts does.
 //   - None when «مسجدي» is not saved (cancelling it cancels them), when the switch is off, or when the place has moved
 //     farther than LEAVE_FAR_M from the mosque (a change of place far away cancels them; they come back near it).
-//   - The 64 (iOS keeps 64 pending at most): the plan without the leave alerts is made first, exactly as before; then the
-//     prayers' bells of its first PRAYER_FLOOR_DAYS (goal-budget.ts: the floor no goal may take) are kept whole, every
-//     one, then the leave alerts of the next LEAVE_DAYS, then everything else by time until the 64 are full. So a leave
-//     alert never takes an adhan's place in the days the phone keeps for the prayers.
+//   - The 64 (iOS keeps 64 pending at most; «لا يُسقط أي أذان», the review of 15 Dec): the plan without the leave alerts
+//     is made first, exactly as before, and every adhan alert in it (goal-budget.ts isBell) stays, unchanged, whatever
+//     its day. The slots the adhan alerts leave go to the leave alerts of the next LEAVE_DAYS, nearest first, then to the
+//     plan's other alerts by time. When the adhan alerts fill the 64, no leave alert is planned; none beyond LEAVE_DAYS.
 //   - The Friday reminder (reminders.ts, «friday»), when it is on and «جامع الجمعة» is saved near: its first line is
 //     followed by «جامع الجمعة: <الاسم> · نحو <ن> دقائق مشيًا».
 // Ids: each leave alert its own slot of the day after the 27 kinds of ALL_KINDS (bells.ts DAY_SLOTS is 32), so an alert
 // keeps its id from one plan to the next and never meets another kind's.
 import { addDays, alertId, ALL_KINDS, DAY_SLOTS, IOS_PENDING_LIMIT, planAlerts, PLAN_DAYS, type LeaveKind, type PlanInput, type PlannedAlert } from '../../../native/bells'
-import { PRAYER_FLOOR_DAYS, isBell } from '../../../native/goal-budget'
+import { isBell } from '../../../native/goal-budget'
 import { dayTimes, ymdIn, type DayTimes, type Ymd } from '../../../daily/prayer'
 import { distanceM } from '../../../daily/mosques'
 import type { MosquePrefs, PrayerOfFive, SavedMosque } from '../../../daily/saved-mosques'
@@ -117,14 +117,14 @@ export function planWithLeave(input: PlanInput, mosque: MosquePrefs | undefined,
   if (!leave.length) return base
   const limit = Math.max(0, Math.min(input.limit ?? IOS_PENDING_LIMIT, IOS_PENDING_LIMIT))
   const now = input.now.getTime()
-  const floorEnd = now + PRAYER_FLOOR_DAYS * DAY_MS
   const leaveEnd = now + LEAVE_DAYS * DAY_MS
   const byTime = (a: PlannedAlert, b: PlannedAlert) => a.at - b.at || a.id - b.id
-  const tiers: PlannedAlert[][] = [base.filter((a) => isBell(a.kind) && a.at <= floorEnd), leave.filter((a) => a.at <= leaveEnd), [...base, ...leave].sort(byTime)]
-  const taken = new Set<PlannedAlert>()
-  for (const tier of tiers)
+  // every adhan alert of the plan, whatever its day; then the leave alerts, nearest first; then the plan's others by time
+  const adhan = base.filter((a) => isBell(a.kind))
+  const taken = new Set<PlannedAlert>(adhan)
+  for (const tier of [leave.filter((a) => a.at <= leaveEnd), base.filter((a) => !isBell(a.kind))])
     for (const a of tier) {
-      if (taken.size >= limit) break
+      if (taken.size >= Math.max(limit, adhan.length)) break
       taken.add(a)
     }
   return [...taken].sort(byTime)
