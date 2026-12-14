@@ -12,6 +12,7 @@
 // The figure faces +z (the qibla); its right side is -x; the ground is y = 0. The ball of the right foot stays where it
 // is in every posture, as the feet do in prayer.
 import * as THREE from 'three'
+import { applyQualityLook, contactShadow, qualityMat, reflection, smoothRound, smoothTube, SMOOTH, softShadows } from '../companion-quality.js'
 
 const D = Math.PI / 180
 const L = { thigh: 0.43, shin: 0.42, foot: 0.148, toe: 0.05, spine1: 0.25, spine2: 0.25, neck: 0.14, headR: 0.105, upper: 0.29, fore: 0.25, hipHalf: 0.095, shoulderHalf: 0.165 }
@@ -533,6 +534,11 @@ function newRenderer(canvas) {
 }
 
 export function createCompanion(canvas, opts = {}) {
+  // the premium design (B14; ../companion-quality.js), given by the app only with VITE_POLISH_LESSONS=on: the figure's
+  // quality (item 2), and the painted courtyard behind it (item 1, opts.stage 'painted'): no floor glow, the figure sized
+  // to the painting's floor, a faint reflection on its marble
+  const Q = opts.quality || null
+  const PAINTED = Q && opts.stage === 'painted'
   const renderer = newRenderer(canvas)
   const scene = new THREE.Scene()
   const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 30)
@@ -549,6 +555,7 @@ export function createCompanion(canvas, opts = {}) {
   key.shadow.normalBias = 0.02
   Object.assign(key.shadow.camera, { left: -1.6, right: 1.6, top: 1.8, bottom: -1.2, near: 0.5, far: 10 })
   scene.add(key, key.target)
+  if (Q) softShadows(renderer, key)
   const fill = new THREE.DirectionalLight(0xffffff, 0.5)
   fill.position.set(2.5, 2, -2)
   scene.add(fill)
@@ -558,7 +565,7 @@ export function createCompanion(canvas, opts = {}) {
   rim.position.set(1.4, 3.2, -3.4)
   scene.add(rim)
 
-  const mat = (c, rough = 0.86) => new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 })
+  const mat = (c, rough = 0.86) => (Q ? qualityMat(c, rough) : new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 }))
   const robeM = mat(0xffffff, 0.9), skinM = mat(0xffffff, 0.62), hairM = mat(0xffffff, 0.95), capM = mat(0xffffff, 0.9)
   // the ears a shade warmer than the skin around them, as ears are, so the hand at the ear reads against them
   const earM = mat(0xffffff, 0.6)
@@ -574,6 +581,10 @@ export function createCompanion(canvas, opts = {}) {
   shadowCatch.position.set(0, -0.001, 0.4)
   shadowCatch.receiveShadow = true
   scene.add(shadowCatch)
+  // B14: the dark soft shadow under what touches the ground; on the painting no glow of our own on its floor
+  const contact = Q ? contactShadow(scene) : null
+  if (PAINTED) floor.visible = false
+  const mirror = PAINTED ? reflection() : null
   const rug = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.008, 1.62), [mat(0xb08d3c), mat(0xb08d3c), new THREE.MeshStandardMaterial({ map: rugTexture(), roughness: 0.95 }), mat(0xb08d3c), mat(0xb08d3c), mat(0xb08d3c)])
   rug.position.set(0, -0.004, 0.4)
   rug.receiveShadow = true
@@ -588,10 +599,12 @@ export function createCompanion(canvas, opts = {}) {
 
   const fig = new THREE.Group()
   scene.add(fig)
-  const torso = new Tube(robeM, 26, 32)
-  const robeUp = new Tube(robeM, 20, 32)
-  const robeLow = new Tube(robeM, 20, 32)
-  const robeLow2 = new Tube(robeM, 20, 32) // tawarruk: the robe around the left shin
+  // B14 item 2: the same shapes with more segments (smooth), when the quality is asked
+  const tube = (m, rings, seg) => (Q ? new Tube(m, ...smoothTube(rings, seg)) : new Tube(m, rings, seg))
+  const torso = tube(robeM, 26, 32)
+  const robeUp = tube(robeM, 20, 32)
+  const robeLow = tube(robeM, 20, 32)
+  const robeLow2 = tube(robeM, 20, 32) // tawarruk: the robe around the left shin
   fig.add(torso.mesh, robeUp.mesh, robeLow.mesh, robeLow2.mesh)
 
   const mk = (geo, m) => {
@@ -601,8 +614,8 @@ export function createCompanion(canvas, opts = {}) {
     fig.add(x)
     return x
   }
-  const unitCyl = (r0, r1) => new THREE.CylinderGeometry(r1, r0, 1, 20, 1, true)
-  const sph = (r, w = 24, h = 16) => new THREE.SphereGeometry(r, w, h)
+  const unitCyl = (r0, r1) => new THREE.CylinderGeometry(r1, r0, 1, Q ? SMOOTH.cyl : 20, 1, true)
+  const sph = (r, w = 24, h = 16) => (Q ? new THREE.SphereGeometry(r, smoothRound(w), smoothRound(h)) : new THREE.SphereGeometry(r, w, h))
   const limb = (r0, r1, m, seg) => ({ cyl: mk(unitCyl(r0, r1), m), a: mk(sph(r0, seg, seg ? seg * 0.66 : 16), m), b: mk(sph(r1, seg, seg ? seg * 0.66 : 16), m), r0, r1 })
   const place = (l, A, B) => {
     const d = B.clone().sub(A)
@@ -630,7 +643,7 @@ export function createCompanion(canvas, opts = {}) {
   // the shins, bare below the lifted hem when the feet are washed (wFeet)
   const shins = ['R', 'L'].map(() => limb(0.046, 0.034, skinM, 20))
   // feet: a heel-to-ball body, five toes, and the ankle under the robe
-  const makeFoot = () => ({ body: new Tube(skinM, 16, 20), ankle: limb(0.034, 0.032, skinM, 16), toes: TOES.map(([, , , r]) => limb(r, r * 0.86, skinM, 12)) })
+  const makeFoot = () => ({ body: tube(skinM, 16, 20), ankle: limb(0.034, 0.032, skinM, 16), toes: TOES.map(([, , , r]) => limb(r, r * 0.86, skinM, 12)) })
   const feet = { R: makeFoot(), L: makeFoot() }
   fig.add(feet.R.body.mesh, feet.L.body.mesh)
   const neck = limb(0.046, 0.046, skinM)
@@ -733,6 +746,10 @@ export function createCompanion(canvas, opts = {}) {
     renderer.toneMappingExposure = T.exposure
     for (const v of Object.values(views)) if (v.renderer) v.renderer.toneMappingExposure = T.exposure
     dotM.color.setHex(T.dot); arrowM.color.setHex(T.arrow); ringM.color.setHex(T.arrow)
+    if (Q) {
+      applyQualityLook(name, { robeM, skinM, capM, earM, hemi, key, fill, rim, shadowCatch, renderer })
+      for (const v of Object.values(views)) if (v.renderer) v.renderer.toneMappingExposure = renderer.toneMappingExposure
+    }
     requestRender()
   }
 
@@ -877,6 +894,7 @@ export function createCompanion(canvas, opts = {}) {
       stool.position.set(j.pelvis.x, top / 2, j.pelvis.z - 0.03)
     }
     last = { j, p, hands: handPts, feet: feetPts, headLowest: headLowest(j), headLow: headLowestPoint(j) }
+    if (contact) contact.update(j, [handPts.R?.palmC, handPts.L?.palmC])
   }
 
   // a foot: the body from the heel to the ball along the sole, the toes from the ball, the ankle into the robe
@@ -972,6 +990,16 @@ export function createCompanion(canvas, opts = {}) {
   function placeCamera(j) {
     const low = Math.min(1, Math.max(0, (0.92 - j.pelvis.y) / 0.6))
     const e = low * low * (3 - 2 * low)
+    if (PAINTED) {
+      // B14 item 1: the figure in the painting's middle at its floor's scale (the feet on the tiles, the head under the
+      // middle of the arch), from the same front three-quarters, a little lower so the eye meets the painting's
+      const target = V(j.pelvis.x * 0.8, lerp(1.08, 0.78, e), j.pelvis.z + lerp(0.12, 0.3, e))
+      const dir = V(-0.5, lerp(0.07, 0.2, e), 0.86).normalize()
+      const dist = (camera.aspect < 1.05 ? 1.1 : 1) * lerp(6.0, 5.4, e)
+      camera.position.copy(target).addScaledVector(dir, dist)
+      camera.lookAt(target)
+      return
+    }
     if (opts.rug === false) {
       // the wudu lesson: more from the front and a little closer, so the hands at the face, the head and the arms read
       const target = V(j.pelvis.x * 0.8, lerp(0.86, 0.5, e), j.pelvis.z + lerp(0.12, 0.3, e))
@@ -1174,6 +1202,8 @@ export function createCompanion(canvas, opts = {}) {
     return out
   }
 
+  // the frame: on the painting, the faint reflection under the figure first (B14), else the scene as it was
+  const draw = () => (mirror ? mirror.render(renderer, scene, camera, fig) : renderer.render(scene, camera))
   let raf = 0, needs = true, disposed = false
   function requestRender() {
     if (disposed) return
@@ -1197,7 +1227,7 @@ export function createCompanion(canvas, opts = {}) {
       }
     }
     build(poseAt(k), time)
-    renderer.render(scene, camera)
+    draw()
     lastViews = renderViews()
     if (opts.onFeet) opts.onFeet(lastViews.feet)
     if (opts.onViews) opts.onViews(lastViews)
@@ -1274,6 +1304,8 @@ export function createCompanion(canvas, opts = {}) {
       cancelAnimationFrame(raf)
       raf = 0
       ro.disconnect()
+      contact?.dispose()
+      mirror?.dispose()
       for (const r of [renderer, ...Object.values(views).map((v) => v.renderer)]) {
         if (!r) continue
         r.dispose()
@@ -1282,7 +1314,7 @@ export function createCompanion(canvas, opts = {}) {
     },
     get ready() { return true },
     // renders now; returns where the close-ups' labels go: { feet: {x, y}, seven: [{x, y} × 7], hand }
-    renderNow() { build(poseAt(1), performance.now()); renderer.render(scene, camera); lastViews = renderViews(); return lastViews },
+    renderNow() { build(poseAt(1), performance.now()); draw(); lastViews = renderViews(); return lastViews },
     // a close-up on its own canvas: name 'feet' (mode 'sit', 'sujud', 'tawarruk'), 'seven' (mode 'sujud'), 'hand'
     // (mode 'tashahhud'); a null mode stops it
     attachView(name, c2, mode) {

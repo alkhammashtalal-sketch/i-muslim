@@ -31,6 +31,10 @@ export function mountLesson(root, opts) {
 const DATA = structuredClone(opts.data)
 // the lesson's own words in the interface's language (../tr.ts, add-on 0072-add157 §7): the data's { ar, en } texts
 const TR = opts.tr ?? null
+// the premium design (relay/w1/topics/lessons-premium.md B14), given by the app only in a build with VITE_POLISH_LESSONS=on
+// (../lesson-host.tsx): by night the figure's night light, and the card sliding in with the figure's move; absent, the
+// lesson is as it is
+const PREM = opts.premium ?? null
 if (TR) TR.data(DATA)
 // the step's hadith and ayah texts, from our server by id (../texts.js)
 const TX = createTexts({ data: DATA, lang: opts.lang === 'en' ? 'en' : 'ar', fetchHadith: opts.fetchHadith, fetchAyah: opts.fetchAyah })
@@ -143,7 +147,7 @@ const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
 const qs = new URLSearchParams(location.search)
 const state = {
   lang: opts.lang === 'en' ? 'en' : 'ar',
-  theme: 'day', // the app is day-only (reply 0043-add7)
+  theme: PREM?.night ? 'night' : 'day', // the app is day-only (reply 0043-add7); the premium design's night (B14 item 7)
   step: Math.min(N - 1, Math.max(0, Number(qs.get('step') || 1) - 1)),
 }
 const still = qs.get('still') === '1'
@@ -329,6 +333,7 @@ function lessonMap() {
 
 // ---- render ----
 let companion = null, lastPose = 'ready'
+let drawnStep = null // B14: the step the card was last drawn for
 // true while a step's card is built away from the page (lessonCards)
 let offscreen = false
 let gl = hasWebGL()
@@ -392,6 +397,11 @@ function render() {
     h('button', { class: 'btn primary', type: 'button', disabled: state.step === N - 1, onclick: () => go(state.step + 1) }, h('span', { text: t.next }), svg(t.dir === 'rtl' ? ICON.left : ICON.right)))
 
   const card = stepCard(st)
+  // B14 (motion-premium.md): the card slides in the way the step went, with the figure's move; not when its texts come
+  if (PREM) {
+    if (drawnStep !== null && drawnStep !== state.step) card.classList.add('lp-in', ...(state.step < drawnStep ? ['lp-back'] : []))
+    drawnStep = state.step
+  }
   // «اصنع كروت» (add-on 0072-add30 §1): the app draws its buttons in this element at the step's foot
   if (opts.cards) card.append(opts.cards({ kind: 'step', step: state.step, count: N }))
 
@@ -426,7 +436,7 @@ function render() {
 
 let loading = null
 async function makeCompanion(canvas) {
-  return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, rug: false, ihram: true })
+  return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, rug: false, ihram: true, ...(PREM ? { quality: true } : {}) })
 }
 
 function go(i) {
