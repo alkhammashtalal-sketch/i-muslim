@@ -3313,6 +3313,11 @@
   "arabicFrom": "بە عەرەبی، لەو کتێبەی کارتەکە لێی دەگوازێتەوە",
   "noBook": "هێشتا هیچ کتێبێک بە زمانەکەت ئەم ناوە ڕوون ناکاتەوە؛ ئەمە دەقە عەرەبییەکەیەتی."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Pirtûka ku şerîtek tê de heye di nav sepanê de tê xwendin; yên din li malperên xwe vedibin.",
+  "readsHere": "Li vir tê xwendin",
+  "opensOnSite": "Li malpera xwe vedibe"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "بیرخستنەوە",
   "remindOf": "بیرخستنەوەی «{g}»",

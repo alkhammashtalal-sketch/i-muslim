@@ -3376,6 +3376,11 @@
   "arabicFrom": "Da Larabci, daga littafin da katin ke ambato",
   "noBook": "Har yanzu babu littafi a harshenka da ke bayanin wannan suna; ga rubutunsa na Larabci."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Littafin da ke da zare ana karanta shi a cikin manhajar; sauran suna buɗewa a shafukansu.",
+  "readsHere": "Ana karanta shi a nan",
+  "opensOnSite": "Yana buɗewa a shafinsa"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Tunatarwa",
   "remindOf": "Tunatarwar «{g}»",

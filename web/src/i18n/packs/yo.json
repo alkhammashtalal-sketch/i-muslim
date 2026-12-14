@@ -3393,6 +3393,11 @@
   "arabicFrom": "Ní èdè Lárúbáwá, láti inú ìwé tí káàdì náà ń fà yọ",
   "noBook": "Kò tíì sí ìwé ní èdè rẹ tí ó ṣàlàyé orúkọ yìí; èyí ni ọ̀rọ̀ Lárúbáwá rẹ̀."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Ìwé tí ó ní ìtẹ́ẹ̀rẹ̀ ni a ń kà nínú áàpù; àwọn yòókù ń ṣí lórí ojú-òpó tiwọn.",
+  "readsHere": "A ń kà á níbí",
+  "opensOnSite": "Ó ń ṣí lórí ojú-òpó rẹ̀"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Ìrántí",
   "remindOf": "Ìrántí «{g}»",

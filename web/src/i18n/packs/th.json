@@ -3301,6 +3301,11 @@
   "arabicFrom": "ภาษาอาหรับ จากหนังสือที่การ์ดอ้างอิง",
   "noBook": "ยังไม่มีหนังสือในภาษาของคุณที่อธิบายพระนามนี้ นี่คือตัวบทภาษาอาหรับ"
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "หนังสือที่มีริบบิ้นอ่านได้ในแอป ส่วนเล่มอื่นจะเปิดในเว็บไซต์ของตัวเอง",
+  "readsHere": "อ่านได้ที่นี่",
+  "opensOnSite": "เปิดในเว็บไซต์ของตัวเอง"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "การเตือน",
   "remindOf": "การเตือน «{g}»",

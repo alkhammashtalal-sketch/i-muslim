@@ -3312,6 +3312,11 @@
   "arabicFrom": "په عربي، له هغه کتاب څخه چې کارت ترې نقل کوي",
   "noBook": "تر اوسه ستاسو په ژبه کوم کتاب د دې نوم شرح نه کوي؛ دا یې عربي متن دی."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "هغه کتاب چې فیته لري په اپ کې دننه لوستل کېږي، او نور یې په خپلو ویبپاڼو کې پرانیستل کېږي.",
+  "readsHere": "دلته لوستل کېږي",
+  "opensOnSite": "په خپله ویبپاڼه کې پرانیستل کېږي"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "یادونه",
   "remindOf": "د «{g}» یادونه",

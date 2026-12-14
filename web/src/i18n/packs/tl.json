@@ -3412,6 +3412,11 @@
   "arabicFrom": "Sa Arabe, mula sa aklat na sinisipi ng card",
   "noBook": "Wala pang aklat sa iyong wika na nagpapaliwanag sa pangalang ito; ito ang tekstong Arabe nito."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Ang aklat na may laso ay binabasa sa loob ng app; ang iba ay nagbubukas sa sarili nilang site.",
+  "readsHere": "Binabasa rito",
+  "opensOnSite": "Nagbubukas sa sarili nitong site"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Paalala",
   "remindOf": "Paalala para sa «{g}»",

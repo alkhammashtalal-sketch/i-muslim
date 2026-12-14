@@ -3417,6 +3417,11 @@
   "arabicFrom": "Bằng tiếng Ả Rập, từ cuốn sách mà thẻ trích dẫn",
   "noBook": "Chưa có sách bằng ngôn ngữ của bạn giải thích đại danh này; đây là văn bản tiếng Ả Rập."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Sách có dải ruy băng được đọc ngay trong ứng dụng; các sách khác mở trên trang web của chúng.",
+  "readsHere": "Đọc tại đây",
+  "opensOnSite": "Mở trên trang web của sách"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Nhắc nhở",
   "remindOf": "Nhắc nhở «{g}»",

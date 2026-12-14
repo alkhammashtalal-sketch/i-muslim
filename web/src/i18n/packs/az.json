@@ -3336,6 +3336,11 @@
   "arabicFrom": "Ərəbcə, kartın sitat gətirdiyi kitabdan",
   "noBook": "Hələ sizin dilinizdə bu adı izah edən kitab yoxdur; bu onun ərəbcə mətnidir."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Lentli kitab tətbiqin içində oxunur; qalanları öz saytlarında açılır.",
+  "readsHere": "Burada oxunur",
+  "opensOnSite": "Öz saytında açılır"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Xatırlatma",
   "remindOf": "«{g}» xatırlatması",

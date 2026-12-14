@@ -3312,6 +3312,11 @@
   "arabicFrom": "በዐረብኛ፣ ካርዱ ከሚጠቅሰው መጽሐፍ",
   "noBook": "እስካሁን ይህን ስም የሚያብራራ መጽሐፍ በቋንቋዎ የለም፤ ይህ የዐረብኛ ጽሑፉ ነው።"
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "ሪባን ያለው መጽሐፍ በመተግበሪያው ውስጥ ይነበባል፤ ሌሎቹ በራሳቸው ድረ-ገጽ ይከፈታሉ።",
+  "readsHere": "እዚህ ይነበባል",
+  "opensOnSite": "በድረ-ገጹ ይከፈታል"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "ማስታወሻ",
   "remindOf": "የ«{g}» ማስታወሻ",

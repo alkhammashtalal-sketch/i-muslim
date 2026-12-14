@@ -3296,6 +3296,11 @@
   "arabicFrom": "アラビア語で、カードが引用する本から",
   "noBook": "この御名を説明する本はあなたの言語ではまだありません。これはそのアラビア語の本文です。"
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "しおりひもの付いた本はアプリ内で読めます。その他の本はそれぞれのサイトで開きます。",
+  "readsHere": "ここで読めます",
+  "opensOnSite": "サイトで開きます"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "リマインダー",
   "remindOf": "「{g}」のリマインダー",

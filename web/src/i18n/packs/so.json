@@ -3358,6 +3358,11 @@
   "arabicFrom": "Carabi ahaan, buugga kaarku ka soo xigtay",
   "noBook": "Weli ma jiro buug luqaddaada ku sharxaya magacan; kani waa qoraalkiisa Carabiga."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Buugga xadhigga leh waxaa lagu akhriyaa gudaha barnaamijka; kuwa kalena waxay ka furmaan boggooda.",
+  "readsHere": "Halkan lagu akhriyaa",
+  "opensOnSite": "Wuxuu ka furmaa boggiisa"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Xasuusin",
   "remindOf": "Xasuusinta «{g}»",

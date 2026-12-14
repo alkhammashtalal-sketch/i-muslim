@@ -3283,6 +3283,11 @@
   "arabicFrom": "阿拉伯语，出自卡片引用的书",
   "noBook": "目前还没有以您的语言解释这个尊名的书；这是它的阿拉伯语原文。"
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "带丝带的书可在应用内阅读，其余的在其自己的网站上打开。",
+  "readsHere": "在此阅读",
+  "opensOnSite": "在其网站上打开"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "提醒",
   "remindOf": "“{g}”的提醒",

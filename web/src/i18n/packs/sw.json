@@ -3366,6 +3366,11 @@
   "arabicFrom": "Kwa Kiarabu, kutoka kitabu ambacho kadi inanukuu",
   "noBook": "Bado hakuna kitabu kwa lugha yako kinachoeleza jina hili; haya ni maandishi yake ya Kiarabu."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Kitabu chenye utepe husomwa ndani ya programu; vingine hufunguka kwenye tovuti zao.",
+  "readsHere": "Husomwa hapa",
+  "opensOnSite": "Hufunguka kwenye tovuti yake"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Kikumbusho",
   "remindOf": "Kikumbusho cha «{g}»",

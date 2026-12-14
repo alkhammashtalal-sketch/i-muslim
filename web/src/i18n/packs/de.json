@@ -3437,6 +3437,11 @@
   "arabicFrom": "Auf Arabisch, aus dem Buch, das die Karte zitiert",
   "noBook": "Noch erklärt kein Buch in Ihrer Sprache diesen Namen; hier ist sein arabischer Text."
  },
+ "web/src/library/premium/strings-library-premium.ts#LBP_TEXT": {
+  "legend": "Ein Buch mit Lesebändchen wird in der App gelesen; die übrigen öffnen sich auf ihrer eigenen Website.",
+  "readsHere": "Hier lesen",
+  "opensOnSite": "Öffnet sich auf seiner Website"
+ },
  "web/src/v2/daily/goal-reminder-strings.ts#GOAL_REMINDER_TEXT": {
   "remind": "Erinnerung",
   "remindOf": "Erinnerung an „{g}“",
