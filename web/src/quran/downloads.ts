@@ -390,11 +390,26 @@ export function cancelAll() {
   setQueue(null)
 }
 let running = false
+// B22 (relay/w1/topics/reciters-premium.md item 7), read only in a build with VITE_POLISH_RECITERS=on: the gate the
+// premium module sets, asked before each sura of a queue; what is downloading, read outside React; and the module
+// started with this one, so a queue left waiting for Wi-Fi goes on by itself once the phone is on Wi-Fi, even after the
+// app was closed. Off, none of these is reached: Rollup drops them and the build is byte for byte the one before.
+let wifiHold: (() => Promise<boolean>) | null = null
+/** The premium module's gate (wifi-only.ts): true when the queue was paused to wait for Wi-Fi. */
+export function setWifiHold(f: (() => Promise<boolean>) | null) {
+  wifiHold = f
+}
+/** The downloads' state now, outside React (wifi-only.ts). */
+export const downloadsNow = (): DownloadsState => snap()
+if (import.meta.env.VITE_POLISH_RECITERS === 'on') void import('../v2/polish/reciters/wifi-only').then((m) => m.startWifiOnly()).catch(() => undefined)
 async function runQueue() {
   if (running) return
   running = true
   try {
     while (queue && !queue.paused && queue.left.length) {
+      // «التنزيل على الواي فاي فقط» (B22, VITE_POLISH_RECITERS=on only): on mobile data with the switch on, the queue
+      // pauses here, before its next sura, and waits for Wi-Fi (v2/polish/reciters/wifi-only.ts). Off: dead code.
+      if (import.meta.env.VITE_POLISH_RECITERS === 'on' && wifiHold && (await wifiHold())) break
       const { read, left } = queue
       const sura = left[0]
       try {
