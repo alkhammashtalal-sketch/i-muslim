@@ -18,7 +18,8 @@ const rel = (f: string) => path.relative(ROOT, f).split(path.sep).join('/')
 /** Every import of a file that loads code (static `import … from '…'`, `export … from '…'`, a bare `import '…'`, dynamic
  *  `import('…')`; never `import type`, which the build erases), in any quotes, resolved to the module it loads (its
  *  extension dropped, a folder to its index), with the line it is on. */
-const Q = `(['"\`])(\\.[^'"\`]+)\\1`
+/** A quoted relative path; `n` is the quote's group number in the whole pattern (its closing quote must match). */
+const Q = (n: number) => `(['"\`])(\\.[^'"\`]+)\\${n}`
 function resolveTo(from: string, spec: string): string {
   const abs = path.resolve(path.dirname(from), spec)
   const bare = abs.replace(/\.(tsx?|jsx?)$/, '')
@@ -29,10 +30,10 @@ function importsOf(file: string): { to: string; dynamic: boolean; line: number }
   const src = fs.readFileSync(file, 'utf8')
   const out: { to: string; dynamic: boolean; line: number }[] = []
   const at = (i: number) => src.slice(0, i).split('\n').length
-  for (const m of src.matchAll(new RegExp(`(?:^|\\n)[ \\t]*(?:import|export)(\\s+type\\b)?[^'"\`;]*?\\bfrom\\s+${Q}`, 'g')))
+  for (const m of src.matchAll(new RegExp(`(?:^|\\n)[ \\t]*(?:import|export)(\\s+type\\b)?[^'"\`;]*?\\bfrom\\s+${Q(2)}`, 'g')))
     if (!m[1]) out.push({ to: resolveTo(file, m[3]), dynamic: false, line: at(m.index + m[0].length) })
-  for (const m of src.matchAll(new RegExp(`(?:^|\\n)[ \\t]*import\\s+${Q}`, 'g'))) out.push({ to: resolveTo(file, m[2]), dynamic: false, line: at(m.index + m[0].length) })
-  for (const m of src.matchAll(new RegExp(`import\\s*\\(\\s*${Q}`, 'g'))) out.push({ to: resolveTo(file, m[2]), dynamic: true, line: at(m.index) })
+  for (const m of src.matchAll(new RegExp(`(?:^|\\n)[ \\t]*import\\s+${Q(1)}`, 'g'))) out.push({ to: resolveTo(file, m[2]), dynamic: false, line: at(m.index + m[0].length) })
+  for (const m of src.matchAll(new RegExp(`import\\s*\\(\\s*${Q(1)}`, 'g'))) out.push({ to: resolveTo(file, m[2]), dynamic: true, line: at(m.index) })
   return out
 }
 
