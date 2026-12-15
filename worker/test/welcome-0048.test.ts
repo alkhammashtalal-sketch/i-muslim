@@ -102,7 +102,7 @@ describe('the welcome page of add257', () => {
   it('the screen reader\'s paragraph holds the reference only', () => {
     const wl = fs.readFileSync(path.join(ROOT, 'web/src/v2/welcome/Welcome.tsx'), 'utf8')
     expect(wl.match(/RING_AYAH\.text/g)).toEqual(['RING_AYAH.text'])
-    expect(wl).toContain('PREMIUM && font(`700 20px ${TEXT_FONT}`, RING_AYAH.text)')
+    expect(wl).toContain('CLOUDED && font(`700 20px ${TEXT_FONT}`, RING_AYAH.text)')
     expect(wl).toMatch(/<p className="wl-sr" lang=\{lang\} data-testid="welcome-ayah-ref">\s*\{ref\}\s*<\/p>/)
     expect(wl).toContain('decision 379')
   })

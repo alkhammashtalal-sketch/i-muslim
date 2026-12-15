@@ -653,13 +653,16 @@ describe('building and running the iOS app with no keychain and no window (reply
     expect(read('scripts/launch-image.mjs')).toContain("if (!/style-src 'self'/.test(csp ?? '')) throw new Error('launch-image: draw it from build:native, its CSP in force')")
     // the page's own painting (welcome-premium by default, B5 kept: src/v2/welcome/design.ts), the cloud left out of the check
     expect(read('scripts/launch-image.mjs')).toContain("load(document.querySelector('.wl-paint').getAttribute('src'))")
-    expect(read('scripts/launch-image.mjs')).toContain("'.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah'")
+    // and the flower arch's chain sprite (B8: the chain painting's own pixels, not the base painting's)
+    expect(read('scripts/launch-image.mjs')).toContain("'.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah, .wl-chain'")
     const sky = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeSky.colorset/Contents.json')) as { colors: { color: { components: { red: string; green: string; blue: string } } }[] }
     expect(sky.colors.map((c) => [c.color.components.red, c.color.components.green, c.color.components.blue].map((x) => x.slice(2).toLowerCase()).join(''))).toEqual(['182c57'])
     // The page goes under it only once it is the same (Welcome.tsx): the painting an <img> decoded, the marks decoded, the
     // fonts named and loaded; and what changes with the language comes in after (welcome.css).
     const wl = read('src/v2/welcome/Welcome.tsx')
-    expect(wl).toContain('<img className="wl-paint" ref={paint} src={DESIGN.src} alt="" aria-hidden="true" decoding="sync"')
+    // (B8: the flower arch's painting by its top, once known: DESIGN.src elsewhere, as before)
+    expect(wl).toContain('{paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync"')
+    expect(wl).toContain("const paintSrc = FLOWER ? (top === 'chain' ? DESIGN.src : top === 'rosette' ? ROSETTE_SRC : null) : DESIGN.src")
     expect(read('src/v2/welcome/design.ts')).toContain("b5: { src: '/art/welcome-B5.webp'")
     expect(read('src/v2/welcome/design.ts')).toContain("premium: { src: '/art/welcome-premium.webp'")
     // add257 §1: B4 left the bundle; nothing in the app names it.
