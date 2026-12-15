@@ -39,7 +39,8 @@
   box-shadow: inset 0 0 0 1px var(--border);
 }
 .sts-card[aria-checked='true'] .sts-frame {
-  box-shadow: inset 0 0 0 2px var(--text);
+  /* the ring outside the card, on the page's own ground: seen on the light and the navy preview, by day and by night */
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text);
 }
 .sts-card:focus-visible {
   outline: none;
@@ -58,8 +59,10 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--text);
-  color: var(--bg);
+  /* on the preview's picture, never the page's colours: the paper's ink with a paper rim (light and navy previews) */
+  background: #17202d;
+  color: #fbf8f1;
+  box-shadow: 0 0 0 2px #fbf8f1;
 }
 .sts-name {
   margin-top: 8px;
