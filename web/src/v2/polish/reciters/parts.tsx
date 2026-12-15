@@ -41,7 +41,7 @@ export const RCP_FRAMES: Record<string, InkAxes> = {
   '.rcp .rd-chip': 'both',
   '.rcp .dl-actions > button': 'both',
   '.rcp .dl-range-open': 'both',
-  '.rcp .rd-danger': 'both',
+  '.rcp-danger': 'both',
 }
 /** What the night's stars keep clear of entire. */
 export const RCP_WHOLE = '.rcp-cur, .rcp-card, .rcp-tot, .rcp-act, .rcp-wf, .rcp-emp, .rcp .rd-search, .rcp .rd-chips, .rcp-danger'

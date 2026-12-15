@@ -69,21 +69,23 @@
     0 6px 18px rgba(20, 35, 80, 0.14);
 }
 .rcp .rcp-cur-bg {
+  /* inside the card's head, so the waves follow its height (a long name, a narrow phone): every word of the head on the
+   * dark lapis, then 2.5rem fading into the paper under it */
   position: absolute;
-  inset: 0 0 auto;
+  inset: 0 0 -2.5rem;
   z-index: -1;
-  block-size: 19rem;
   background:
-    linear-gradient(180deg, rgba(14, 28, 62, 0.05) 0%, rgba(14, 28, 62, 0.45) 34%, rgba(14, 28, 62, 0.8) 58%, rgba(14, 28, 62, 0.72) 82%, rgba(14, 28, 62, 0)),
+    linear-gradient(180deg, rgba(14, 28, 62, 0.05) 0%, rgba(14, 28, 62, 0.45) 30%, rgba(14, 28, 62, 0.8) 52%, rgba(14, 28, 62, 0.8) calc(100% - 2.5rem), rgba(14, 28, 62, 0.4)),
     #16305f url('./art/rc_wave.jpg') center 20% / 170% auto no-repeat;
-  -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent);
-  mask-image: linear-gradient(180deg, #000 78%, transparent);
+  -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 2.5rem), transparent);
+  mask-image: linear-gradient(180deg, #000 calc(100% - 2.5rem), transparent);
 }
 .rcp .rcp-cur-in {
+  position: relative;
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 22px 16px 4px;
+  padding: 22px 16px 18px;
   text-align: center;
 }
 .rcp .rcp-cur .rd-avatar.is-large {
@@ -161,6 +163,14 @@
 }
 .rcp .rcp-cur-dl .dl-card > :not(button) {
   grid-column: 1 / -1;
+}
+/* the base card's own margins (the size line's 13px, the range button's 8px) off: the grid's gap spaces them, and
+ * the two buttons sit on one line at one height */
+.rcp .rcp-cur-dl .dl-card > * {
+  margin: 0;
+}
+.rcp .rcp-cur-dl .dl-card > button {
+  margin-top: 4px;
 }
 .rcp .rcp-cur-dl .rd-group-title {
   margin: 0;
@@ -314,7 +324,8 @@
 
 /* ── 4 a reciter's row: photo, name, riwaya and «منزّلة N»; ▷; the star; the lapis check ── */
 .rcp .rcp-row {
-  gap: 6px;
+  /* the ▷, the star and the mark side by side, 44 each, so the name and «منزّلة N» keep the room */
+  gap: 2px;
   min-block-size: 68px;
 }
 .rcp .rd-reciter + .rd-reciter {
@@ -326,7 +337,7 @@
   background: rgba(233, 200, 119, 0.2);
 }
 .rcp .rcp-pick {
-  gap: 10px;
+  gap: 8px;
   padding-block: 8px;
 }
 .rcp .rcp-rt {
@@ -348,14 +359,22 @@
   line-height: 1.55;
   color: var(--rcp-muted);
 }
+/* «منزّلة N» beside the riwaya (addendum 03:05 §2), each whole: never cut inside, never truncated; where a narrow
+ * phone or a long language leaves no room for both, the count goes under the riwaya as one piece */
 .rcp .rcp-sub {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   column-gap: 6px;
+  max-inline-size: 100%;
 }
 .rcp .rcp-sub > * {
   white-space: nowrap;
+  max-inline-size: 100%;
+}
+/* a long riwaya with its style («حفص عن عاصم · القصر - المصحف المعلم») wraps as a sentence, as before */
+.rcp .rcp-sub > span[lang] {
+  white-space: normal;
 }
 .rcp .rcp-sub > span[lang] + .rcp-dl::before {
   content: '·';
@@ -363,6 +382,7 @@
   color: var(--rcp-muted);
 }
 .rcp .rcp-dl {
+  flex-shrink: 0;
   display: inline-flex;
   align-items: center;
   gap: 3px;
@@ -798,6 +818,10 @@
   .rcp .rcp-row.is-sel {
     margin: 0 -10px;
     padding: 0 10px;
+  }
+  /* the narrowest phones: a long language's count may break between its words, never past the row */
+  .rcp .rcp-sub > .rcp-dl {
+    white-space: normal;
   }
   .rcp .rcp-ring {
     inline-size: 6rem;

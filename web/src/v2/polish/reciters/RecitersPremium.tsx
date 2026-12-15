@@ -149,8 +149,8 @@ export default function RecitersPremium() {
   return (
     <PremiumPage title={r.recitersTitle} titleLang={lang} testId="reciters-premium" className="rcp" frames={RCP_FRAMES} whole={RCP_WHOLE} onBack={back}>
       <section ref={card} className="rcp-cur" aria-labelledby="rcp-cur-name" data-testid="rcp-current">
-        <div className="rcp-cur-bg" aria-hidden="true" />
         <div className="rcp-cur-in">
+          <div className="rcp-cur-bg" aria-hidden="true" />
           <ReciterAvatar reciter={chosen} large />
           <p className="rcp-cur-k">{P.now}</p>
           <h2 className="rcp-cur-n" id="rcp-cur-name">
