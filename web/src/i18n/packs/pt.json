@@ -3827,6 +3827,25 @@
   "monthCard": "Horários de oração — {m}",
   "wholeMonth": "O mês inteiro"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Pesquisar nas configurações",
+  "clear": "Limpar a pesquisa",
+  "count.one": "{n} resultado",
+  "count.many": "{n} resultados",
+  "count.other": "{n} resultados",
+  "none": "Nenhum resultado",
+  "tryWords": "Experimente:",
+  "suggest.0": "Tamanho",
+  "suggest.1": "Fajr",
+  "suggest.2": "Recitador",
+  "suggest.3": "backup",
+  "general": "Geral",
+  "reminders": "Lembretes",
+  "aboutGroup": "Sobre o {app}",
+  "allLooks": "Todos os designs",
+  "buildSub": "Escolha cada parte você mesmo",
+  "preview": "Pré-visualização"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "As suas perguntas recentes",
   "clearRecent": "Apagá-las",
@@ -3850,24 +3869,5 @@
   "answersNote": "As suas respostas guardadas ficam no seu dispositivo e não nos chegam.",
   "setKeep": "Guardar as minhas perguntas recentes no meu dispositivo",
   "setKeepHint": "Desligar apaga as suas perguntas recentes."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Pesquisar nas configurações",
-  "clear": "Limpar a pesquisa",
-  "count.one": "{n} resultado",
-  "count.many": "{n} resultados",
-  "count.other": "{n} resultados",
-  "none": "Nenhum resultado",
-  "tryWords": "Experimente:",
-  "suggest.0": "Tamanho",
-  "suggest.1": "Fajr",
-  "suggest.2": "Recitador",
-  "suggest.3": "backup",
-  "general": "Geral",
-  "reminders": "Lembretes",
-  "aboutGroup": "Sobre o {app}",
-  "allLooks": "Todos os designs",
-  "buildSub": "Escolha cada parte você mesmo",
-  "preview": "Pré-visualização"
  }
 }

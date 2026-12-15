@@ -3703,6 +3703,24 @@
   "monthCard": "Nyakati za swala — {m}",
   "wholeMonth": "Mwezi mzima"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Tafuta katika mipangilio",
+  "clear": "Futa utafutaji",
+  "count.one": "Tokeo {n}",
+  "count.other": "Matokeo {n}",
+  "none": "Hakuna tokeo",
+  "tryWords": "Jaribu:",
+  "suggest.0": "Ukubwa",
+  "suggest.1": "Alfajiri",
+  "suggest.2": "Msomaji",
+  "suggest.3": "nakala",
+  "general": "Jumla",
+  "reminders": "Vikumbusho",
+  "aboutGroup": "Kuhusu {app}",
+  "allLooks": "Miundo yote",
+  "buildSub": "Chagua kila sehemu mwenyewe",
+  "preview": "Onyesho la awali"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Maswali yako ya karibuni",
   "clearRecent": "Yafute",
@@ -3726,23 +3744,5 @@
   "answersNote": "Majibu yako yaliyohifadhiwa yanabaki kwenye kifaa chako na hayatufikii.",
   "setKeep": "Hifadhi maswali yangu ya karibuni kwenye kifaa changu",
   "setKeepHint": "Kuizima kunafuta maswali yako ya karibuni."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Tafuta katika mipangilio",
-  "clear": "Futa utafutaji",
-  "count.one": "Tokeo {n}",
-  "count.other": "Matokeo {n}",
-  "none": "Hakuna tokeo",
-  "tryWords": "Jaribu:",
-  "suggest.0": "Ukubwa",
-  "suggest.1": "Alfajiri",
-  "suggest.2": "Msomaji",
-  "suggest.3": "nakala",
-  "general": "Jumla",
-  "reminders": "Vikumbusho",
-  "aboutGroup": "Kuhusu {app}",
-  "allLooks": "Miundo yote",
-  "buildSub": "Chagua kila sehemu mwenyewe",
-  "preview": "Onyesho la awali"
  }
 }

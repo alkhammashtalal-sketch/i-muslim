@@ -3629,6 +3629,23 @@
   "monthCard": "{m}の礼拝時刻",
   "wholeMonth": "1か月分"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "設定を検索",
+  "clear": "検索を消去",
+  "count.other": "{n}件",
+  "none": "見つかりません",
+  "tryWords": "お試し:",
+  "suggest.0": "文字",
+  "suggest.1": "ファジュル",
+  "suggest.2": "読誦者",
+  "suggest.3": "バックアップ",
+  "general": "一般",
+  "reminders": "リマインダー",
+  "aboutGroup": "{app}について",
+  "allLooks": "すべてのデザイン",
+  "buildSub": "すべての部分を自分で選ぶ",
+  "preview": "プレビュー"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "最近の質問",
   "clearRecent": "すべて消去",
@@ -3652,22 +3669,5 @@
   "answersNote": "保存した答えは端末だけにあり、私たちには届きません。",
   "setKeep": "最近の質問を端末に保存する",
   "setKeepHint": "オフにすると最近の質問が消去されます。"
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "設定を検索",
-  "clear": "検索を消去",
-  "count.other": "{n}件",
-  "none": "見つかりません",
-  "tryWords": "お試し:",
-  "suggest.0": "文字",
-  "suggest.1": "ファジュル",
-  "suggest.2": "読誦者",
-  "suggest.3": "バックアップ",
-  "general": "一般",
-  "reminders": "リマインダー",
-  "aboutGroup": "{app}について",
-  "allLooks": "すべてのデザイン",
-  "buildSub": "すべての部分を自分で選ぶ",
-  "preview": "プレビュー"
  }
 }

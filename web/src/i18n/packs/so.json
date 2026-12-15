@@ -3695,6 +3695,24 @@
   "monthCard": "Waqtiyada salaadda — {m}",
   "wholeMonth": "Bisha oo dhan"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Ka raadi dejinta",
+  "clear": "Tirtir raadinta",
+  "count.one": "{n} natiijo",
+  "count.other": "{n} natiijo",
+  "none": "Natiijo ma jirto",
+  "tryWords": "Isku day:",
+  "suggest.0": "qoraalka",
+  "suggest.1": "Subaxa",
+  "suggest.2": "Akhriste",
+  "suggest.3": "Kaydi",
+  "general": "Guud",
+  "reminders": "Xasuusin",
+  "aboutGroup": "Ku saabsan {app}",
+  "allLooks": "Dhammaan naqshadaha",
+  "buildSub": "Adigu dooro qayb kasta",
+  "preview": "Horudhac"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Su’aalahaagii ugu dambeeyay",
   "clearRecent": "Tirtir dhammaan",
@@ -3718,23 +3736,5 @@
   "answersNote": "Jawaabahaaga la kaydiyay waxay ku jiraan qalabkaaga, nagumana soo gaaraan.",
   "setKeep": "Ku kaydi su’aalahaygii ugu dambeeyay qalabkayga",
   "setKeepHint": "Damintiisu waxay tirtiraysaa su’aalahaagii ugu dambeeyay."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Ka raadi dejinta",
-  "clear": "Tirtir raadinta",
-  "count.one": "{n} natiijo",
-  "count.other": "{n} natiijo",
-  "none": "Natiijo ma jirto",
-  "tryWords": "Isku day:",
-  "suggest.0": "qoraalka",
-  "suggest.1": "Subaxa",
-  "suggest.2": "Akhriste",
-  "suggest.3": "Kaydi",
-  "general": "Guud",
-  "reminders": "Xasuusin",
-  "aboutGroup": "Ku saabsan {app}",
-  "allLooks": "Dhammaan naqshadaha",
-  "buildSub": "Adigu dooro qayb kasta",
-  "preview": "Horudhac"
  }
 }

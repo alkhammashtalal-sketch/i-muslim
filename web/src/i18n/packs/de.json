@@ -3775,6 +3775,24 @@
   "monthCard": "Gebetszeiten — {m}",
   "wholeMonth": "Der ganze Monat"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Einstellungen durchsuchen",
+  "clear": "Suche löschen",
+  "count.one": "{n} Ergebnis",
+  "count.other": "{n} Ergebnisse",
+  "none": "Kein Ergebnis",
+  "tryWords": "Versuchen Sie:",
+  "suggest.0": "Textgröße",
+  "suggest.1": "Fadschr",
+  "suggest.2": "Rezitator",
+  "suggest.3": "sichern",
+  "general": "Allgemein",
+  "reminders": "Erinnerungen",
+  "aboutGroup": "Über {app}",
+  "allLooks": "Alle Designs",
+  "buildSub": "Wählen Sie jeden Teil selbst",
+  "preview": "Vorschau"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ihre letzten Fragen",
   "clearRecent": "Alle löschen",
@@ -3798,23 +3816,5 @@
   "answersNote": "Ihre gespeicherten Antworten bleiben auf Ihrem Gerät und erreichen uns nicht.",
   "setKeep": "Meine letzten Fragen auf meinem Gerät behalten",
   "setKeepHint": "Ausschalten löscht Ihre letzten Fragen."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Einstellungen durchsuchen",
-  "clear": "Suche löschen",
-  "count.one": "{n} Ergebnis",
-  "count.other": "{n} Ergebnisse",
-  "none": "Kein Ergebnis",
-  "tryWords": "Versuchen Sie:",
-  "suggest.0": "Textgröße",
-  "suggest.1": "Fadschr",
-  "suggest.2": "Rezitator",
-  "suggest.3": "sichern",
-  "general": "Allgemein",
-  "reminders": "Erinnerungen",
-  "aboutGroup": "Über {app}",
-  "allLooks": "Alle Designs",
-  "buildSub": "Wählen Sie jeden Teil selbst",
-  "preview": "Vorschau"
  }
 }

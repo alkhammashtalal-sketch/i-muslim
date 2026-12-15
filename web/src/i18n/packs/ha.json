@@ -3713,6 +3713,24 @@
   "monthCard": "Lokutan sallah — {m}",
   "wholeMonth": "Watan baki ɗaya"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Bincika a cikin saituna",
+  "clear": "Share binciken",
+  "count.one": "Sakamako {n}",
+  "count.other": "Sakamako {n}",
+  "none": "Babu sakamako",
+  "tryWords": "Gwada:",
+  "suggest.0": "Girman",
+  "suggest.1": "Asuba",
+  "suggest.2": "karatu",
+  "suggest.3": "kwafin",
+  "general": "Gabaɗaya",
+  "reminders": "Tunatarwa",
+  "aboutGroup": "Game da {app}",
+  "allLooks": "Duk zane-zane",
+  "buildSub": "Zaɓi kowane sashe da kanka",
+  "preview": "Samfoti"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Tambayoyinka na kwanan nan",
   "clearRecent": "Goge su",
@@ -3736,23 +3754,5 @@
   "answersNote": "Amsoshinka da aka adana suna zama a na’urarka, ba sa isowa gare mu.",
   "setKeep": "Adana tambayoyina na kwanan nan a na’urata",
   "setKeepHint": "Kashe shi yana goge tambayoyinka na kwanan nan."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Bincika a cikin saituna",
-  "clear": "Share binciken",
-  "count.one": "Sakamako {n}",
-  "count.other": "Sakamako {n}",
-  "none": "Babu sakamako",
-  "tryWords": "Gwada:",
-  "suggest.0": "Girman",
-  "suggest.1": "Asuba",
-  "suggest.2": "karatu",
-  "suggest.3": "kwafin",
-  "general": "Gabaɗaya",
-  "reminders": "Tunatarwa",
-  "aboutGroup": "Game da {app}",
-  "allLooks": "Duk zane-zane",
-  "buildSub": "Zaɓi kowane sashe da kanka",
-  "preview": "Samfoti"
  }
 }

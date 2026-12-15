@@ -3818,6 +3818,25 @@
   "monthCard": "Orari della preghiera — {m}",
   "wholeMonth": "L'intero mese"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Cerca nelle impostazioni",
+  "clear": "Cancella la ricerca",
+  "count.one": "{n} risultato",
+  "count.many": "{n} risultati",
+  "count.other": "{n} risultati",
+  "none": "Nessun risultato",
+  "tryWords": "Prova:",
+  "suggest.0": "testo",
+  "suggest.1": "Fajr",
+  "suggest.2": "Recitatore",
+  "suggest.3": "backup",
+  "general": "Generale",
+  "reminders": "Promemoria",
+  "aboutGroup": "Informazioni su {app}",
+  "allLooks": "Tutti i design",
+  "buildSub": "Scegli tu ogni parte",
+  "preview": "Anteprima"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Le tue domande recenti",
   "clearRecent": "Cancellale",
@@ -3841,24 +3860,5 @@
   "answersNote": "Le tue risposte salvate restano sul tuo dispositivo e non ci raggiungono.",
   "setKeep": "Conserva le mie domande recenti sul mio dispositivo",
   "setKeepHint": "Disattivarlo cancella le tue domande recenti."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Cerca nelle impostazioni",
-  "clear": "Cancella la ricerca",
-  "count.one": "{n} risultato",
-  "count.many": "{n} risultati",
-  "count.other": "{n} risultati",
-  "none": "Nessun risultato",
-  "tryWords": "Prova:",
-  "suggest.0": "testo",
-  "suggest.1": "Fajr",
-  "suggest.2": "Recitatore",
-  "suggest.3": "backup",
-  "general": "Generale",
-  "reminders": "Promemoria",
-  "aboutGroup": "Informazioni su {app}",
-  "allLooks": "Tutti i design",
-  "buildSub": "Scegli tu ogni parte",
-  "preview": "Anteprima"
  }
 }

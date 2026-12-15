@@ -3726,6 +3726,23 @@
   "monthCard": "Àkókò ìrun — {m}",
   "wholeMonth": "Gbogbo oṣù"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Wá nínú ètò",
+  "clear": "Pa wíwá rẹ́",
+  "count.other": "Àbájáde {n}",
+  "none": "Kò sí àbájáde",
+  "tryWords": "Gbìyànjú:",
+  "suggest.0": "Iwọn",
+  "suggest.1": "Subhi",
+  "suggest.2": "Oluka",
+  "suggest.3": "afẹyinti",
+  "general": "Gbogbogbò",
+  "reminders": "Àwọn ìrántí",
+  "aboutGroup": "Nípa {app}",
+  "allLooks": "Gbogbo àwọn àwòrán",
+  "buildSub": "Yan apá kọ̀ọ̀kan fúnra rẹ",
+  "preview": "Àgbéyẹ̀wò"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Àwọn ìbéèrè rẹ àìpẹ́",
   "clearRecent": "Pa wọ́n rẹ́",
@@ -3749,22 +3766,5 @@
   "answersNote": "Àwọn ìdáhùn tí o fi pamọ́ wà lórí ẹ̀rọ rẹ, wọn kò dé ọ̀dọ̀ wa.",
   "setKeep": "Fi àwọn ìbéèrè mi àìpẹ́ pamọ́ sórí ẹ̀rọ mi",
   "setKeepHint": "Pípa á yóò pa àwọn ìbéèrè rẹ àìpẹ́ rẹ́."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Wá nínú ètò",
-  "clear": "Pa wíwá rẹ́",
-  "count.other": "Àbájáde {n}",
-  "none": "Kò sí àbájáde",
-  "tryWords": "Gbìyànjú:",
-  "suggest.0": "Iwọn",
-  "suggest.1": "Subhi",
-  "suggest.2": "Oluka",
-  "suggest.3": "afẹyinti",
-  "general": "Gbogbogbò",
-  "reminders": "Àwọn ìrántí",
-  "aboutGroup": "Nípa {app}",
-  "allLooks": "Gbogbo àwọn àwòrán",
-  "buildSub": "Yan apá kọ̀ọ̀kan fúnra rẹ",
-  "preview": "Àgbéyẹ̀wò"
  }
 }

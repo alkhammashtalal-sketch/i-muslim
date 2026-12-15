@@ -3702,6 +3702,25 @@
   "monthCard": "Namaska vremena — {m}",
   "wholeMonth": "Cijeli mjesec"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Pretraži postavke",
+  "clear": "Očisti pretragu",
+  "count.one": "{n} rezultat",
+  "count.few": "{n} rezultata",
+  "count.other": "{n} rezultata",
+  "none": "Nema rezultata",
+  "tryWords": "Probajte:",
+  "suggest.0": "Veličina",
+  "suggest.1": "sabah",
+  "suggest.2": "Učač",
+  "suggest.3": "kopiju",
+  "general": "Opće",
+  "reminders": "Podsjetnici",
+  "aboutGroup": "O aplikaciji {app}",
+  "allLooks": "Svi dizajni",
+  "buildSub": "Sami izaberite svaki dio",
+  "preview": "Pregled"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Vaša nedavna pitanja",
   "clearRecent": "Obriši ih",
@@ -3725,24 +3744,5 @@
   "answersNote": "Vaši sačuvani odgovori ostaju na vašem uređaju i ne stižu do nas.",
   "setKeep": "Čuvaj moja nedavna pitanja na mom uređaju",
   "setKeepHint": "Isključivanje briše vaša nedavna pitanja."
- },
- "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
-  "search": "Pretraži postavke",
-  "clear": "Očisti pretragu",
-  "count.one": "{n} rezultat",
-  "count.few": "{n} rezultata",
-  "count.other": "{n} rezultata",
-  "none": "Nema rezultata",
-  "tryWords": "Probajte:",
-  "suggest.0": "Veličina",
-  "suggest.1": "sabah",
-  "suggest.2": "Učač",
-  "suggest.3": "kopiju",
-  "general": "Opće",
-  "reminders": "Podsjetnici",
-  "aboutGroup": "O aplikaciji {app}",
-  "allLooks": "Svi dizajni",
-  "buildSub": "Sami izaberite svaki dio",
-  "preview": "Pregled"
  }
 }
