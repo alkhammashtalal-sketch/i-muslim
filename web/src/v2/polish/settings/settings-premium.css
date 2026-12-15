@@ -652,6 +652,11 @@ dialog.sp-dialog.sp-ornate::backdrop {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
+/* a section that opens with its line (احذف نشاطي): the line clear of the rule above it */
+.sp-ornate .sp-dev .v2-set-section > h3 + .v2-set-hint.v2-set-hint {
+  margin-top: 0;
+  padding-top: 10px;
+}
 /* «بياناتك»'s hint is drawn under the group's title */
 .sp-ornate .sp-dev [data-testid='backup-settings'] > h3 + .v2-set-hint {
   display: none;

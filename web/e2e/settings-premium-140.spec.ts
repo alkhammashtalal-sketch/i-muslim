@@ -50,6 +50,7 @@ async function asIosApp(page: Page) {
   await page.addInitScript(() => {
     const calls: { plugin: string; method: string; options: unknown }[] = []
     ;(window as unknown as { __calls: typeof calls }).__calls = calls
+    const prefs = new Map<string, string>()
     const answers: Record<string, Record<string, (o: unknown) => unknown>> = {
       AlertSounds: {
         status: () => ({ ready: {} }),
@@ -77,6 +78,14 @@ async function asIosApp(page: Page) {
         late: () => ({ count: 0, maxSec: 0 }),
       },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
+      // the app's storage (in memory), so the data rows are as in the app: «احذف نشاطي» enabled
+      Preferences: {
+        get: (o) => ({ value: prefs.get((o as { key: string }).key) ?? null }),
+        set: (o) => void prefs.set((o as { key: string }).key, (o as { value: string }).value),
+        remove: (o) => void prefs.delete((o as { key: string }).key),
+        keys: () => ({ keys: [...prefs.keys()] }),
+        clear: () => void prefs.clear(),
+      },
     }
     const w = window as unknown as Record<string, unknown>
     w.CapacitorCustomPlatform = { name: 'ios', plugins: {} }
@@ -345,11 +354,13 @@ async function inView(page: Page, testid: string) {
 }
 
 // 4b. A result that opens content in place (independent review 3a): the search closes, and what it opened is shown
-test(`a result opening content in place: «احذف نشاطي» and the adhan's rows shown, the search closed`, async ({ page }) => {
+// «احذف نشاطي» works in the app's own build only (vite build --mode native: the device's storage; in the web build its
+// button is disabled, as the base's): BASE_URL on that build, or skipped
+test(`a result opening content in place: «احذف نشاطي» pressed, the search closed, its confirmation shown (the app's build)`, async ({ page }) => {
   await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
   await settle(page)
+  test.skip(await page.getByTestId('erase-open').isDisabled(), 'the web build: «احذف نشاطي» is the app build\'s')
   const q = page.getByTestId('sp-search')
-  // «احذف نشاطي»: its button pressed, its confirmation in view
   await q.fill('احذف نشاطي')
   await page.getByTestId('sp-hit-scan-erase-open').click()
   await expect(q).toHaveValue('')
@@ -358,6 +369,13 @@ test(`a result opening content in place: «احذف نشاطي» and the adhan's
   await page.waitForTimeout(700)
   await inView(page, 'erase-open')
   await inView(page, 'erase-confirm')
+  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'opened-erase-ar-390-playwright.png') })
+})
+
+test(`a result opening content in place: the adhan's rows unfolded and shown, the search closed`, async ({ page }) => {
+  await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
+  await settle(page)
+  const q = page.getByTestId('sp-search')
   // a row of the folded «صوت تنبيه الصلاة»: the panel unfolds, the row shown in it
   await expect(page.getByTestId('sp-sound-panel')).toBeHidden()
   await q.fill('فحص الأذان')
