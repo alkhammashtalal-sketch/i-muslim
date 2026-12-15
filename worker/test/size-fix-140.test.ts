@@ -15,16 +15,25 @@ const SRC = path.join(ROOT, 'web/src')
 const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : /\.(ts|tsx)$/.test(e.name) ? [path.join(d, e.name)] : []))
 const FILES = walk(SRC)
 const rel = (f: string) => path.relative(ROOT, f).split(path.sep).join('/')
-/** Every import of a file that loads code (static `import … from '…'`, `export … from '…'`, dynamic `import('…')`;
- *  never `import type`, which the build erases), resolved, with the line it is on. */
+/** Every import of a file that loads code (static `import … from '…'`, `export … from '…'`, a bare `import '…'`, dynamic
+ *  `import('…')`; never `import type`, which the build erases), in any quotes, resolved to the module it loads (its
+ *  extension dropped, a folder to its index), with the line it is on. */
+/** A quoted relative path; `n` is the quote's group number in the whole pattern (its closing quote must match). */
+const Q = (n: number) => `(['"\`])(\\.[^'"\`]+)\\${n}`
+function resolveTo(from: string, spec: string): string {
+  const abs = path.resolve(path.dirname(from), spec)
+  const bare = abs.replace(/\.(tsx?|jsx?)$/, '')
+  for (const c of [bare, path.join(abs, 'index')]) if (['.ts', '.tsx'].some((x) => fs.existsSync(c + x))) return rel(c)
+  return rel(bare)
+}
 function importsOf(file: string): { to: string; dynamic: boolean; line: number }[] {
   const src = fs.readFileSync(file, 'utf8')
   const out: { to: string; dynamic: boolean; line: number }[] = []
   const at = (i: number) => src.slice(0, i).split('\n').length
-  for (const m of src.matchAll(/(?:^|\n)[ \t]*(?:import|export)(\s+type\b)?[^'"`;]*?\bfrom\s+'(\.[^']+)'/g))
-    if (!m[1]) out.push({ to: rel(path.resolve(path.dirname(file), m[2])), dynamic: false, line: at(m.index + m[0].length) })
-  for (const m of src.matchAll(/(?:^|\n)[ \t]*import\s+'(\.[^']+)'/g)) out.push({ to: rel(path.resolve(path.dirname(file), m[1])), dynamic: false, line: at(m.index + m[0].length) })
-  for (const m of src.matchAll(/import\s*\(\s*'(\.[^']+)'/g)) out.push({ to: rel(path.resolve(path.dirname(file), m[1])), dynamic: true, line: at(m.index) })
+  for (const m of src.matchAll(new RegExp(`(?:^|\\n)[ \\t]*(?:import|export)(\\s+type\\b)?[^'"\`;]*?\\bfrom\\s+${Q(2)}`, 'g')))
+    if (!m[1]) out.push({ to: resolveTo(file, m[3]), dynamic: false, line: at(m.index + m[0].length) })
+  for (const m of src.matchAll(new RegExp(`(?:^|\\n)[ \\t]*import\\s+${Q(1)}`, 'g'))) out.push({ to: resolveTo(file, m[2]), dynamic: false, line: at(m.index + m[0].length) })
+  for (const m of src.matchAll(new RegExp(`import\\s*\\(\\s*${Q(1)}`, 'g'))) out.push({ to: resolveTo(file, m[2]), dynamic: true, line: at(m.index) })
   return out
 }
 
@@ -75,9 +84,12 @@ describe('the premium strings out of a build with their switch off (web/flag-pac
             ways++
             expect(imp.dynamic, `${m}:${imp.line} imports ${imp.to} statically`).toBe(true)
             expect(lines.slice(Math.max(0, imp.line - 4), imp.line).join('\n'), `${m}:${imp.line} → ${imp.to}`).toContain(gate)
+            // the switch alone decides it: no `||` that could open the way with the switch off
+            expect(lines.slice(Math.max(0, imp.line - 4), imp.line).join('\n').split(gate)[1] ?? '', `${m}:${imp.line} → ${imp.to}`).not.toMatch(/^\s*\|\|/)
           }
       }
       expect(ways, id).toBeGreaterThan(0)
+      for (const entry of ['web/src/main', 'web/src/main-native']) expect(readers.has(entry), `${id} reaches ${entry} statically`).toBe(false)
     }
   })
   it('the plugin runs in every build, with the build\'s own variables', () => {

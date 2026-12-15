@@ -35,7 +35,8 @@ import { androidNotifyApi, androidTapPlan } from './android/notify-android'
 import { alertId } from './bells'
 import { ALARM_TEXT } from './alarm-strings'
 import { suhoorSide, SuhoorAlarm } from './suhoor-device'
-import { loadSuhoorPrefs, saveSuhoorPrefs, type SuhoorPrefs } from './suhoor'
+import { loadSuhoorPrefs, saveSuhoorPrefs, suhoorActive, type SuhoorPrefs } from './suhoor'
+import { loadMyEvents, saveMyEvents, type MyEvents } from './my-calendar'
 import { loadMosquePrefs } from '../daily/saved-mosques'
 
 /** «أذكار الصباح» / «أذكار المساء» (the widgets' own words), each opening its page. */
@@ -66,15 +67,23 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref() }, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
     .then((x) => x.alerts)
     .catch(() => [])
+  // B16 «مناسباتي»: the occasions' words, in the premium calendar's build only (the module out of the other)
+  const eventWords = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? await import('./my-calendar-strings').then((m) => m.eventWords(lang)).catch(() => undefined) : undefined
   // «ذكّرني كل يوم» of «المسلم الجديد»'s plan (B17), only in a build with VITE_POLISH_NEWMUSLIM=on: its next days, in
   // the one budget with the prayers (notify.ts, nm-reminder.ts nmBudget); none while the plan is paused.
   const nm =
     import.meta.env.VITE_POLISH_NEWMUSLIM === 'on'
       ? await import('../starter/new-muslim/premium/nm-remind-device').then((m) => m.nmAlertsNow(place, p, lang)).catch(() => undefined)
       : undefined
-  return { nm, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  // «ذكّرني قبلها» of «الشمس فوق الكعبة» (B20), only in a build with VITE_POLISH_QIBLA=on: the next two moments, in the
+  // one budget with the prayers (notify.ts, qibla-reminder.ts qiblaBudget); none with the switch off.
+  const qibla =
+    import.meta.env.VITE_POLISH_QIBLA === 'on'
+      ? await import('../v2/polish/qibla/qibla-remind-device').then((m) => m.qiblaAlertsNow(place, lang)).catch(() => undefined)
+      : undefined
+  return { eventWords, nm, qibla, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
-const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => ({
+const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => withCalendar({
   bells: push.bells,
   ward: push.ward,
   adhkar,
@@ -87,6 +96,9 @@ const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders
   wird,
   stories,
 })
+/** B16: the person's occasions and intended days in the plan, in the premium calendar's build only (the flag written
+ *  out at each use, so the other build folds it away). */
+const withCalendar = (p: AlertPrefs): AlertPrefs => (import.meta.env.VITE_POLISH_CALENDAR === 'on' ? { ...p, calendar: { events: loadMyEvents(), intended: loadSuhoorPrefs().days } } : p)
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>
 /** After the notifications: the full adhan's alarms from the same plan (Android: the adhan service; iOS 26: AlarmKit
@@ -153,6 +165,16 @@ export function applyAdhkarReminders(next: AdhkarReminders, lang: string): Promi
  *  when one is being turned on, as the bells do. */
 export function applyExtraReminders(next: ExtraReminders, lang: string): Promise<ApplyResult> {
   return queue.tap(async () => tapLocal(prefsOf(loadPushPrefs(), loadAdhkarReminders(), next), await ctxOf(savedPlace(), lang), (p) => saveExtraReminders(p.extra ?? next), lang))
+}
+
+/** B16 «مناسباتي»: an occasion added, changed or deleted. Saved, then everything planned again (its reminder in the one
+ *  budget, or gone with it: the plan replaces the whole pending set); the permission is asked only when a reminder is
+ *  being turned on, as the bells do. */
+export function applyMyEvents(next: MyEvents, lang: string): Promise<ApplyResult> {
+  return queue.tap(async () => {
+    const p = prefsOf(loadPushPrefs(), loadAdhkarReminders())
+    return tapLocal({ ...p, calendar: { events: next, intended: p.calendar?.intended ?? loadSuhoorPrefs().days } }, await ctxOf(savedPlace(), lang), (x) => saveMyEvents(x.calendar?.events ?? next), lang)
+  })
 }
 
 /** A tap on the alert before the prayers (add-on 0072-add68 §3): its switch or its minutes; the permission is asked
@@ -239,6 +261,23 @@ export function applyNmReminder(lang: string, ask: boolean): Promise<ApplyResult
   })
 }
 
+/** «ذكّرني قبلها» of «الشمس فوق الكعبة» (B20; the premium Qibla screen, VITE_POLISH_QIBLA=on): its switch. Turning it
+ *  on asks for the notifications' permission when not answered yet, from that tap only; then everything is planned
+ *  again, these alerts in the room the prayers leave (the switch off takes them away). */
+export function applyQiblaReminder(lang: string, ask: boolean): Promise<ApplyResult> {
+  return queue.tap(async () => {
+    try {
+      let perm = (await LocalNotifications.checkPermissions()).display
+      if (ask && perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+      const ctx = await ctxOf(savedPlace(), lang)
+      await reschedule(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx), await goalSide(lang).catch(() => undefined))
+      return !ask || perm === 'granted' ? 'ok' : 'denied'
+    } catch {
+      return 'error'
+    }
+  })
+}
+
 /** «منبّه السحور» (Ramadan 1.4.0, suhoor.ts): its switch, minutes, days or sound, from the person's tap (the settings'
  *  row and the Ramadan page's come after Talal's answers, spec §13; this is their one way in). Turning it on asks, from
  *  that tap only: the notifications' permission (its notification before iOS 26 and Android's alarm notice), and on
@@ -248,7 +287,7 @@ export async function applySuhoor(next: SuhoorPrefs, lang: string): Promise<Appl
   const r = await queue.tap(async () => {
     try {
       const was = loadSuhoorPrefs()
-      if (next.on && !was.on) {
+      if (suhoorActive(next) && !suhoorActive(was)) {
         if (!savedPlace()) return 'no_place'
         let perm = (await LocalNotifications.checkPermissions()).display
         if (perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display

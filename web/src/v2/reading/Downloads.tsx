@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { createContext, useContext, useState, type ReactNode } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
 import { fmt, numFmt } from '../../quran/format'
 import {
@@ -90,6 +90,12 @@ export function SuraDownload({ sura }: { sura: number }) {
   )
 }
 
+/** «القرّاء» in the premium design (B22, relay/w1/topics/reciters-premium.md item 7), in a build with
+ *  VITE_POLISH_RECITERS=on only: what the premium page hands MushafDownload while «التنزيل على الواي فاي فقط» is on, a
+ *  note in place of the mobile-data warning and the line of a queue waiting for Wi-Fi. Off, null, never read: the card
+ *  renders as before, and the bundler drops every use. */
+export const RecitersSlot = import.meta.env.VITE_POLISH_RECITERS === 'on' ? createContext<{ cellular?: ReactNode; waiting?: ReactNode } | null>(null) : null
+
 /** «تنزيل المصحف كاملًا بصوته» on the reciters page, for the chosen reciter: the whole size, a confirmation (with a
  *  warning on mobile data) before it starts, then sura after sura with pause and resume. Under it, «من سورة … إلى سورة …»
  *  (add-on 0072-add60 §6): the same for a range of suras, its size shown before anything starts. */
@@ -106,6 +112,8 @@ export function MushafDownload() {
   const [from, setFrom] = useState(1)
   const [to, setTo] = useState(114)
   const [rangeOpen, setRangeOpen] = useState(false)
+  // B22 only (the switch is a build constant, so the hooks' order never changes)
+  const P = import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersSlot ? useContext(RecitersSlot) : null
   const name = reciterLabel(reciter, lang)
   const have = downloadedSuras(reciter.read).length
   const total = reciterBytes(reciter.read)
@@ -149,7 +157,15 @@ export function MushafDownload() {
             <span className="dl-bar" aria-hidden="true">
               <span style={{ inlineSize: `${q?.all ? (100 * rangeHave) / q.all.length : (100 * have) / 114}%` }} />
             </span>
-            {q?.paused && <span className="small">{t.paused}</span>}
+            {q?.paused &&
+              (import.meta.env.VITE_POLISH_RECITERS === 'on' && P?.waiting ? (
+                <>
+                  <span className="small">{t.paused}</span>
+                  {P.waiting}
+                </>
+              ) : (
+                <span className="small">{t.paused}</span>
+              ))}
           </div>
           <div className="dl-actions">
             {q?.paused ? (
@@ -180,11 +196,14 @@ export function MushafDownload() {
                 })
               : fmt(t.mushafConfirm, { name, size: formatBytes(left, lang) })}
           </p>
-          {confirm.cellular && (
-            <p className="dl-warn" role="alert">
-              {fmt(t.cellular, { size: formatBytes(confirm.range ? range.bytes : left, lang) })}
-            </p>
-          )}
+          {confirm.cellular &&
+            (import.meta.env.VITE_POLISH_RECITERS === 'on' && P?.cellular ? (
+              P.cellular
+            ) : (
+              <p className="dl-warn" role="alert">
+                {fmt(t.cellular, { size: formatBytes(confirm.range ? range.bytes : left, lang) })}
+              </p>
+            ))}
           <div className="dl-actions">
             <button
               type="button"

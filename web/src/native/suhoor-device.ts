@@ -7,7 +7,7 @@
 import { registerPlugin } from '@capacitor/core'
 import { deviceStorage } from '../storage/device'
 import type { AsrSchool, LatLng, Method, PrayerOptions, Ymd } from '../daily/prayer'
-import { loadSuhoorPrefs, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
+import { loadSuhoorPrefs, suhoorActive, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
 
 export type SuhoorAuth = 'notDetermined' | 'denied' | 'authorized' | 'inexact'
 type Plugin = {
@@ -62,12 +62,12 @@ const appDeps: SuhoorDeps = {
 export async function suhoorSide(i: SuhoorSideInput, deps: SuhoorDeps = appDeps): Promise<{ path: SuhoorPath; alerts: SuhoorAlert[]; native: SuhoorNative | null }> {
   if (i.platform === 'web') return { path: 'none', alerts: [], native: null }
   const prefs = deps.load()
-  const slots = prefs.on && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now() }) : []
+  const slots = suhoorActive(prefs) && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now() }) : []
   // the alarms: every server offset's days, tagged, so the phone follows an announcement made while the app is closed
-  const tagged = prefs.on && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now() }) : slots
+  const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now() }) : slots
   const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl } : undefined)
-  if (!prefs.on && !deps.used()) return { path: suhoorPath(i.platform, null), alerts: [], native: null }
-  if (prefs.on) deps.markUsed()
+  if (!suhoorActive(prefs) && !deps.used()) return { path: suhoorPath(i.platform, null), alerts: [], native: null }
+  if (suhoorActive(prefs)) deps.markUsed()
   const path = suhoorPath(i.platform, await deps.available())
   await deps.configure(path === 'alarm' ? native : { ...native, slots: [] })
   const alerts = path === 'notification' && i.place ? suhoorAlerts(slots, prefs, i.lang, i.place.timeZone, i.idOf) : []

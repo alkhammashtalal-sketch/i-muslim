@@ -50,14 +50,27 @@ export type SuhoorPrefs = {
   monThu: boolean
   white: boolean
   sound: SuhoorSound
+  /** The days the person intends to fast («نويتُ صيامه» in the calendar's day sheet, B16 add-on 19:10 §2–3), as the
+   *  place's dates «YYYY-MM-DD»: each has its alarm, the switch on or not, unless the calendar marks it «لا يُصام». */
+  days: string[]
 }
-export const SUHOOR_DEFAULTS: SuhoorPrefs = { on: false, minutes: SUHOOR_DEFAULT_MINUTES, monThu: false, white: false, sound: 'default' }
+export const SUHOOR_DEFAULTS: SuhoorPrefs = { on: false, minutes: SUHOOR_DEFAULT_MINUTES, monThu: false, white: false, sound: 'default', days: [] }
+/** The intended days kept: the latest this many (the plan looks 60 days ahead). */
+export const SUHOOR_DAYS_KEPT = 120
+const DAY_KEY = /^\d{4}-\d{2}-\d{2}$/
+/** On for some day: the switch, or a day intended. */
+/** The days intended (B16 «نويتُ صيامه»), read only in the premium calendar's build: kept in the saved choice in the
+ *  other build but never acted on, so a phone that once ran it has nothing hidden ringing (the flag written out, so the
+ *  other build folds it away). */
+export const intendedDays = (p: Partial<Pick<SuhoorPrefs, 'days'>>): readonly string[] => (import.meta.env.VITE_POLISH_CALENDAR === 'on' ? (p.days ?? []) : [])
+export const suhoorActive = (p: Pick<SuhoorPrefs, 'on'> & Partial<Pick<SuhoorPrefs, 'days'>>) => p.on || intendedDays(p).length > 0
 
 const KEY = 'muslim.suhoor.v1'
 export const suhoorMinutes = (n: unknown): SuhoorMinutes => ((SUHOOR_MINUTES as readonly number[]).includes(n as number) ? (n as SuhoorMinutes) : SUHOOR_DEFAULT_MINUTES)
 export function normalizeSuhoor(v: Partial<SuhoorPrefs> | null | undefined): SuhoorPrefs {
   const x = v ?? {}
-  return { on: x.on === true, minutes: suhoorMinutes(x.minutes), monThu: x.monThu === true, white: x.white === true, sound: x.sound === 'gentle' ? 'gentle' : 'default' }
+  const days = Array.isArray(x.days) ? [...new Set(x.days.filter((d): d is string => typeof d === 'string' && DAY_KEY.test(d)))].sort().slice(-SUHOOR_DAYS_KEPT) : []
+  return { on: x.on === true, minutes: suhoorMinutes(x.minutes), monThu: x.monThu === true, white: x.white === true, sound: x.sound === 'gentle' ? 'gentle' : 'default', days }
 }
 /** The choice on the device only (the alarm is the phone's, like «منبّه الفجر», fajr-alarm.ts). */
 export function loadSuhoorPrefs(): SuhoorPrefs {
@@ -73,20 +86,23 @@ export function saveSuhoorPrefs(p: SuhoorPrefs) {
   } catch {}
 }
 
-export type SuhoorReason = 'ramadan' | 'monThu' | 'white'
+export type SuhoorReason = 'ramadan' | 'monThu' | 'white' | 'intended'
 
 /** Why a civil day has a suhoor alarm, or null. `offset` the total Hijri offset (hijri.ts totalOffset). Ramadan by its
  *  Umm al-Qura date; Monday and Thursday by the weekday; the white days the 13th–15th; never a day «لا يُصام». */
-export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'>): SuhoorReason | null {
+export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'> & Partial<Pick<SuhoorPrefs, 'on' | 'days'>>): SuhoorReason | null {
   const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)), offset, 'UTC')
   if (!h) return null
+  // a day intended (B16): its alarm whether the switch is on or not, never on a day «لا يُصام»
+  const intended = intendedDays(prefs).includes(ymdKey(day))
+  if (prefs.on === false) return intended && fastDayYmd(day, offset)?.kind !== 'not' ? 'intended' : null
   if (h.month === 9) return 'ramadan'
-  if (!prefs.monThu && !prefs.white) return null
+  if (!prefs.monThu && !prefs.white && !intended) return null
   if (fastDayYmd(day, offset)?.kind === 'not') return null
   if (prefs.white && h.day >= 13 && h.day <= 15) return 'white'
   const wd = new Date(Date.UTC(day.y, day.m - 1, day.d, 12)).getUTCDay()
   if (prefs.monThu && (wd === 1 || wd === 4)) return 'monThu'
-  return null
+  return intended ? 'intended' : null
 }
 
 /** The server's offsets (hijri.ts: each of −2…2). */
@@ -125,7 +141,7 @@ export type SuhoorInput = {
 /** The alarms of the days ahead, in time order: nothing while it is off; a day whose Fajr the engine cannot give (the
  *  far north in summer) has none; one less than SUHOOR_LEAD_MS ahead is not set. */
 export function suhoorSlots(i: SuhoorInput): SuhoorSlot[] {
-  if (!i.prefs.on) return []
+  if (!suhoorActive(i.prefs)) return []
   const days = Math.max(1, Math.min(i.days ?? SUHOOR_PLAN_DAYS, SUHOOR_PLAN_DAYS))
   const now = i.now.getTime()
   const today = ymdIn(i.now, i.place.timeZone)
@@ -176,7 +192,9 @@ export function suhoorPath(platform: 'ios' | 'android' | 'web', alarm: { support
 }
 
 /** The id of a day's suhoor in the notifications' plan (bells.ts alertId, kind «suhoor»). */
-export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound }
+/** `intended`: a day only the person's intention gives an alarm (B16): calendar-plan.ts places it in the room the adhan
+ *  leaves, not in the suhoor's own place of the budget. */
+export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound; intended?: true }
 export const SUHOOR_URL = '/today/ramadan'
 
 /** The notifications before iOS 26 (or with AlarmKit refused): one a day, the alarm's words, the Ramadan page. */
@@ -186,7 +204,7 @@ export function suhoorAlerts(slots: readonly SuhoorSlot[], prefs: SuhoorPrefs, l
   return slots.map((s) => {
     const [y, m, dd] = s.day.split('-').map(Number)
     const time = timeOf(new Date(s.fajr), lang as Lang, timeZone)
-    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: t.notifBody.replace('{time}', time).replace('{d}', d), url: SUHOOR_URL, sound: prefs.sound }
+    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: t.notifBody.replace('{time}', time).replace('{d}', d), url: SUHOOR_URL, sound: prefs.sound, ...(s.reason === 'intended' ? { intended: true as const } : {}) }
   })
 }
 
@@ -207,7 +225,7 @@ export function suhoorNative(slots: readonly (SuhoorSlot & { globals?: number[] 
   const t = suhoorText(lang)
   return {
     ...(server ? { global: server.global, ...(server.hijriUrl && /^https?:\/\//.test(server.hijriUrl) ? { hijriUrl: server.hijriUrl } : {}) } : {}),
-    on: prefs.on,
+    on: suhoorActive(prefs),
     sound: prefs.sound,
     title: t.alarmTitle,
     stop,

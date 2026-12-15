@@ -1,0 +1,13 @@
+/* «جديد» beside a B16 reminder's name (SeasonReminderRows.tsx): a quiet chip in the settings' own muted ink, which
+   follows the theme, so it reads by day and by night. */
+.v2-set-new {
+  display: inline-block;
+  margin-inline-start: 6px;
+  padding: 1px 8px 2px;
+  border-radius: 999px;
+  border: 1px solid currentColor;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  vertical-align: middle;
+}

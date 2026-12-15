@@ -32,6 +32,8 @@ export const ACTIVITY_KEYS: readonly string[] = [
   'muslim.adhkar.focus.v1', // today's place in the adhkar's reading mode
   'muslim.goals.v1',
   'muslim.home.cards.v1', // «يومك»: the cards' order, shown and hidden, sizes
+  'muslim.myEvents.v1', // «مناسباتي» (B16, native/my-calendar.ts): the person's occasions
+  'muslim.myFasts.v1', // «صيامي» (B16): the days fasted, and «قضاء رمضان»
   'muslim.prayed.v1', // «صليت»
   'muslim.qada.v1',
   'muslim.shortcuts.order.v1', // «يومك»: the buttons' order
@@ -59,6 +61,8 @@ export const ACTIVITY_FIELDS: Record<string, (o: Obj, at: string) => Obj> = {
   // the last place read goes, marked with the erase's time so that the place another device read before it does not
   // come back in iCloud's merge field by field (cloud.ts mergeFields); the reading mode, the print, the paper and the
   // other choices stay
+  // «منبّه السحور»'s choices stay; the days the person intended to fast (B16 «نويتُ صيامه», native/suhoor.ts days) go
+  'muslim.suhoor.v1': (o) => omit(o, ['days']),
   'imuslim.reader.v1': (o, at) => ({ ...omit(o, ['last', 'lastPage']), at: { ...(o.at && typeof o.at === 'object' ? (o.at as Obj) : {}), last: at, lastPage: at } }),
 }
 /** The reader's key, which keeps the erase's mark even on a phone that never read (iCloud may hold another's place). */
@@ -98,9 +102,11 @@ export const SETTINGS_KEYS: readonly string[] = [
   // widget sync. Unlike «يومك»'s order (muslim.home.cards.v1, muslim.shortcuts.order.v1), which the erase names.
   'muslim.adhkarWidget.order.v1',
   'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19, polish/ask/ask-store.ts)
+  'imuslim.downloads.wifiOnly.v1', // «التنزيل على الواي فاي فقط» and the queue it holds (B22, polish/reciters/wifi-only.ts)
 ]
 export const ALERT_KEYS: readonly string[] = [
   'imuslim.newmuslim.remind.v1', // «المسلم الجديد»'s «ذكّرني كل يوم» (B17, starter/new-muslim/premium/nm-remind-prefs.ts)
+  'imuslim.qibla.remind.v1', // «ذكّرني قبلها» of «الشمس فوق الكعبة» (B20, v2/polish/qibla/qibla-remind-prefs.ts)
   'muslim.adhan.v1',
   'muslim.adhkarReminders.v1',
   'muslim.alertSound.v1',
@@ -110,7 +116,7 @@ export const ALERT_KEYS: readonly string[] = [
   'muslim.preAlert.v1',
   'muslim.push.v1',
   'muslim.storyNotif.v1', // «قصة وفائدة» (add-on 0072-add246 §4, native/alert-prefs.ts)
-  'muslim.suhoor.v1', // «منبّه السحور» (Ramadan 1.4.0, native/suhoor.ts)
+  // 'muslim.suhoor.v1' (Ramadan 1.4.0, native/suhoor.ts): its choices kept, its intended days erased (ACTIVITY_FIELDS)
   'muslim.suhoor.used', // the suhoor alarm was turned on once on this device (native/suhoor-device.ts)
   'muslim.wirdReminder.v1',
   // «مسجدي» and «جامع الجمعة» with «نبّهني وقت الخروج» (B18, daily/saved-mosques.ts): a choice of the alerts, kept

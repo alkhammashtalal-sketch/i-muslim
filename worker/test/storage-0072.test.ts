@@ -51,6 +51,9 @@ const INVENTORY = [
   // «ذكّرني كل يوم» of «أول 30 يومًا» in the premium design, an alert choice kept by «احذف نشاطي» (B17,
   // relay/w1/topics/newmuslim-premium.md; starter/new-muslim/premium/nm-remind-prefs.ts)
   'imuslim.newmuslim.remind.v1',
+  // «ذكّرني قبلها» of «الشمس فوق الكعبة» in the premium Qibla screen, an alert choice kept by «احذف نشاطي» (B20,
+  // relay/w1/topics/qibla-premium.md; v2/polish/qibla/qibla-remind-prefs.ts)
+  'imuslim.qibla.remind.v1',
   'imuslim.qf.sync.v1',
   'imuslim.reader.v1',
   'imuslim.recitation.options.v1',
@@ -79,7 +82,11 @@ const INVENTORY = [
   'muslim.ask.recent.v1', // «أسئلتك الأخيرة» (B19, web/src/v2/polish/ask/ask-store.ts)
   'muslim.ask.saved.v1', // «احفظ الإجابة» (B19)
   'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19)
+  'imuslim.downloads.wifiOnly.v1', // «التنزيل على الواي فاي فقط» and the queue that waits for Wi-Fi (B22, web/src/v2/polish/reciters/wifi-only.ts)
   'muslim.home.cards.v1',
+  // B16 (VITE_POLISH_CALENDAR): «مناسباتي» and «صيامي», on the phone and in the iCloud copy (native/my-calendar.ts)
+  'muslim.myEvents.v1',
+  'muslim.myFasts.v1',
   'muslim.icloud.v1',
   'muslim.hijri.offset.v1',
   'muslim.lang.v1',
@@ -231,7 +238,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(95) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19)
+    expect(INVENTORY).toHaveLength(99) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

@@ -14,10 +14,11 @@
 import type { LocalNotificationsPlugin } from '@capacitor/local-notifications'
 import type { Place } from '../daily/location'
 import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
-import { planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
+import { IOS_PENDING_LIMIT, planAlerts, type AdhkarReminders, type AdhkarTexts, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
-import { anyExtraOn, isReminderKind, REMINDER_KINDS, type ExtraReminders } from './reminders'
+import { anyEventAlert, type MyEvents } from './my-calendar'
+import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
 import { entrySound, SILENCE_IOS, type Caps } from './adhan-sound'
@@ -33,6 +34,7 @@ import { budgetPlan } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
 import type { MosquePrefs } from '../daily/saved-mosques'
 import { nmBudget, type NmAlert } from '../starter/new-muslim/premium/nm-reminder'
+import type { QiblaAlert } from '../v2/polish/qibla/qibla-reminder'
 
 export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'requestPermissions' | 'getPending' | 'cancel' | 'schedule' | 'checkExactNotificationSetting'> & {
   /** The iPhone (alert-plan-ios.ts, native AlertPlan.swift; Talal 7 Dec, relay/w1/topics/adhan.md (د)): the whole plan in
@@ -48,7 +50,10 @@ export const PAST_MARGIN_MS = 5_000
  *  alert before the five prayers, and (add-on 0072-add160 §ب10) the gentle reminders of the calendar's seasons. */
 /** `mosque`: «مسجدي», «جامع الجمعة» and «نبّهني وقت الخروج» (B18, daily/saved-mosques.ts), only in a build with
  *  VITE_POLISH_MOSQUES=on (device.ts prefsOf); every use below reads the switch where it is written, so off it is dead code. */
-export type AlertPrefs = { bells: string[]; ward: boolean; adhkar?: AdhkarReminders; extra?: ExtraReminders; pre?: PreAlert; iqama?: AdhanPrefs['iqama']; occasions?: OccasionPrefs; wird?: WirdReminder; stories?: StoryPrefs; mosque?: MosquePrefs }
+export type AlertPrefs = { bells: string[]; ward: boolean; adhkar?: AdhkarReminders; extra?: ExtraReminders; pre?: PreAlert; iqama?: AdhanPrefs['iqama']; occasions?: OccasionPrefs; wird?: WirdReminder; stories?: StoryPrefs; mosque?: MosquePrefs; calendar?: CalendarAlerts }
+/** B16 (VITE_POLISH_CALENDAR, device.ts prefsOf): the person's occasions and the days they intend to fast; planned with
+ *  the seasons' reminders by calendar-plan.ts, in the room the adhan alerts leave. */
+export type CalendarAlerts = { events: MyEvents; intended: string[] }
 export type AlertContext = {
   place: Place | null
   method: Method
@@ -72,16 +77,23 @@ export type AlertContext = {
   /** «منبّه السحور» as notifications (suhoor.ts suhoorAlerts), only where it is not an alarm (before iOS 26, or AlarmKit
    *  refused): they take the 64 after the prayers of the floor days (goal-budget.ts). */
   suhoor?: SuhoorAlert[]
+  /** B16 «مناسباتي»: the occasions' reminder lines in the language (device.ts ctxOf), in the premium calendar's
+   *  build only; without them no occasion is planned. */
+  eventWords?: { day: string; dayBefore: string; weekBefore: string }
   /** «ذكّرني كل يوم» of «المسلم الجديد»'s plan (B17, starter/new-muslim/premium/nm-reminder.ts), read only in a build
    *  with VITE_POLISH_NEWMUSLIM=on (device.ts): never in an adhan alert's or the suhoor's place, only in the farthest
    *  other alert's (nmBudget). */
   nm?: NmAlert[]
+  /** «ذكّرني قبلها» of «الشمس فوق الكعبة» (B20, v2/polish/qibla/qibla-reminder.ts), read only in a build with
+   *  VITE_POLISH_QIBLA=on (device.ts): never in an adhan alert's or the suhoor's place, nor in the goals' or B17's, only
+   *  in the farthest other alert's (qiblaBudget). */
+  qibla?: QiblaAlert[]
 }
 export type ApplyResult = 'ok' | 'denied' | 'no_place' | 'error'
 
 /** «نبّهني وقت الخروج» is on with «مسجدي» saved (B18; VITE_POLISH_MOSQUES=on only). */
 const leaveOn = (p: AlertPrefs) => import.meta.env.VITE_POLISH_MOSQUES === 'on' && !!p.mosque?.leave.on && !!p.mosque.mine
-const anyOn = (p: AlertPrefs) => p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on || !!p.iqama?.on || anyOccasionOn(p.occasions) || !!p.wird?.on || storyOn(p.stories) || leaveOn(p)
+const anyOn = (p: AlertPrefs) => anyEventAlert(p.calendar?.events) || !!p.calendar?.intended.length || p.bells.length > 0 || p.ward || !!p.adhkar?.morning || !!p.adhkar?.evening || anyExtraOn(p.extra) || !!p.pre?.on || !!p.iqama?.on || anyOccasionOn(p.occasions) || !!p.wird?.on || storyOn(p.stories) || leaveOn(p)
 
 /** Every alert switch that is on, one key each: a bell, the portion reminder, each adhkar reminder, each optional
  *  reminder, the alert before the prayers, the iqama, each season, the wird, each type of «قصة وفائدة». Some key here
@@ -94,6 +106,9 @@ export function switchesOn(p: AlertPrefs | undefined): Set<string> {
   if (p.adhkar?.morning) on.add('adhkar:morning')
   if (p.adhkar?.evening) on.add('adhkar:evening')
   for (const k of REMINDER_KINDS) if (p.extra?.[k]) on.add(`extra:${k}`)
+  for (const k of SEASON_IDS) if (p.extra?.[k]) on.add(`extra:${k}`)
+  for (const e of p.calendar?.events.list ?? []) if (e.remind !== 'none') on.add(`event:${e.id}`)
+  for (const d of p.calendar?.intended ?? []) on.add(`intend:${d}`)
   if (p.pre?.on) on.add('pre')
   if (p.iqama?.on) on.add('iqama')
   for (const id of OCCASION_IDS) if (occasionOn(p.occasions, id)) on.add(`occasion:${id}`)
@@ -137,7 +152,7 @@ const ANDROID_ICON = { smallIcon: 'ic_stat_muslim', iconColor: '#1E3A6B' }
 // The alert before a prayer (add-on 0072-add68 §3) takes the reminders' quiet sound: the prayer's own sound (the adhan
 // when chosen) stays for its entry.
 const soundKind = (k: PlannedAlert['kind']): AlertSoundKind =>
-  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || isPreKind(k) || isIqamaKind(k) || k === 'occasion' || k === 'wird' || k === 'story' || (import.meta.env.VITE_POLISH_MOSQUES === 'on' && k.startsWith('leave')) ? 'adhkar' : 'prayer'
+  k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || k === SEASON_KIND || k === 'myEvent' || isPreKind(k) || isIqamaKind(k) || k === 'occasion' || k === 'wird' || k === 'story' || (import.meta.env.VITE_POLISH_MOSQUES === 'on' && k.startsWith('leave')) ? 'adhkar' : 'prayer'
 
 /** The alert's sound; on Android, with the switch on, the five entries' own high-importance channel for that sound. */
 const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang = 'ar') => {
@@ -244,6 +259,19 @@ export const toNmNotification = (a: NmAlert, exact: boolean, platform?: AlertCon
   ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
 })
 
+/** «الشمس فوق الكعبة»'s alert (B20) as the plugin's notification: its title and line, the reminders' quiet sound (the
+ *  adhkar's: soundFor), and the Qibla screen on a tap. Only in a build with VITE_POLISH_QIBLA=on. */
+export const toQiblaNotification = (a: QiblaAlert, exact: boolean, platform?: AlertContext['platform'], sound?: AlertContext['sound']) => ({
+  id: a.id,
+  title: a.title,
+  body: a.body,
+  schedule: { at: new Date(a.at), allowWhileIdle: true },
+  isExactNotification: exact,
+  extra: { url: a.url, kind: a.kind, ...(platform === 'ios' ? { at: a.at } : {}) } as Record<string, unknown>,
+  ...(platform === 'android' ? ANDROID_ICON : {}),
+  ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
+})
+
 /** A goal's reminder as the plugin's notification (the iPhone; Android rings them through its own receiver,
  *  GoalReceiver.java): the alert's name, «أهدافي» under it, the chosen sound (the calm tone, the phone's, vibration only
  *  through the silent file, or silent: no sound at all), «تم» and «ذكّرني» under it, and for «منبّه» where AlarmKit is
@@ -292,7 +320,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const settingsOn = anyOn(prefs) && !!ctx.place
   // «المسلم الجديد»'s daily reminder (B17): only in a build with VITE_POLISH_NEWMUSLIM=on; off, this is false.
   const nmOn = import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && !!ctx.nm?.length
-  if ((!settingsOn && !goalAlerts.length && !suhoor.length && !nmOn) || (await api.checkPermissions()).display !== 'granted') {
+  // «الشمس فوق الكعبة»'s alerts (B20): only in a build with VITE_POLISH_QIBLA=on; off, this is false.
+  const qiblaOn = import.meta.env.VITE_POLISH_QIBLA === 'on' && !!ctx.qibla?.length
+  if ((!settingsOn && !goalAlerts.length && !suhoor.length && !nmOn && !qiblaOn) || (await api.checkPermissions()).display !== 'granted') {
     if (api.apply) await api.apply({ notifications: [] })
     else await cancelAll(api)
     await onPlan?.([])
@@ -300,24 +330,42 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const plan =
-    settingsOn && ctx.place
-      ? // «مسجدي»'s leave alerts and the Friday mosque's line in the same 64 (B18, v2/polish/mosques/leave-plan.ts), loaded
-        // only in a build with VITE_POLISH_MOSQUES=on and only with something saved; otherwise the plan as before
-        import.meta.env.VITE_POLISH_MOSQUES === 'on' && (prefs.mosque?.mine || prefs.mosque?.jumua)
-        ? (await import('../v2/polish/mosques/leave-plan')).planWithLeave({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now }, prefs.mosque)
-        : planAlerts({ place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now })
-      : []
-  // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan.
-  // The suhoor's notifications (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's
-  // alarms below are set from `plan` alone.
-  const budget = budgetPlan(suhoor.length ? [...plan, ...suhoor] : plan, goalAlerts, now.getTime())
+  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
+  // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan. The suhoor's notifications
+  // (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's alarms below are set from
+  // `plan` alone. This is the plan of every build, the premium switches off.
+  const plan = settingsOn && input ? planAlerts(input) : []
+  const cal = import.meta.env.VITE_POLISH_CALENDAR === 'on' && settingsOn && input ? await import('./calendar-plan') : null
+  const suhoorRest = cal ? suhoor.filter((a) => !a.intended) : suhoor
+  const budget = budgetPlan(suhoorRest.length ? [...plan, ...suhoorRest] : plan, goalAlerts, now.getTime())
   const { goals: chosen } = budget
+  // Then the premium features, one after the other, in what that plan leaves (the coordinator's rule of 15 Dec, after
+  // the chain review): every adhan alert, every suhoor alert and every goal of it stays, unchanged, at any horizon; a new
+  // alert takes only the place of the plan's farthest other alert, within the 64 less the goals:
+  //   1. «مسجدي»'s leave alerts and the Friday mosque's line (B18, v2/polish/mosques/leave-plan.ts), loaded only in a
+  //      build with VITE_POLISH_MOSQUES=on and only with something saved;
+  //   2. the occasions, the intended days (their evening and their suhoor) and the seasons (B16, calendar-plan.ts), only
+  //      in a build with VITE_POLISH_CALENDAR=on;
+  //   3. «المسلم الجديد»'s daily reminder (B17, nmBudget), only in a build with VITE_POLISH_NEWMUSLIM=on;
+  //   4. «الشمس فوق الكعبة»'s «ذكّرني قبلها» (B20, qiblaBudget), only in a build with VITE_POLISH_QIBLA=on.
+  const room = { ...input!, limit: IOS_PENDING_LIMIT - chosen.length }
+  const leaveFit =
+    input && plan.length && import.meta.env.VITE_POLISH_MOSQUES === 'on' && (prefs.mosque?.mine || prefs.mosque?.jumua)
+      ? (await import('../v2/polish/mosques/leave-plan')).planWithLeave(room, prefs.mosque, undefined, budget.base)
+      : budget.base
+  const calFit = cal && input ? cal.planWithCalendar(room, { events: prefs.calendar?.events, eventWords: ctx.eventWords, intended: prefs.calendar?.intended, suhoor: suhoor.filter((a) => a.intended) }, leaveFit) : leaveFit
   // «المسلم الجديد»'s daily reminder (nm-reminder.ts): every adhan alert, the suhoor and the goals as without it; it may
   // take the place of the farthest other alert only.
-  const nmFit = nmOn ? nmBudget(budget.base, chosen, ctx.nm!) : null
-  const base = nmFit ? nmFit.base : budget.base
+  const nmFit = nmOn ? nmBudget(calFit, chosen, ctx.nm!) : null
+  // «الشمس فوق الكعبة»'s alerts (qibla-reminder.ts, B20): after B17's, the same rule: the adhan alerts, the suhoor, the
+  // goals and the plan's reminders as without them; they may take the place of the farthest other alert only.
+  const qiblaFit =
+    import.meta.env.VITE_POLISH_QIBLA === 'on' && qiblaOn
+      ? (await import('../v2/polish/qibla/qibla-reminder')).qiblaBudget(nmFit ? nmFit.base : calFit, [...chosen, ...(nmFit ? nmFit.nm : [])], ctx.qibla!)
+      : null
+  const base = qiblaFit ? qiblaFit.base : nmFit ? nmFit.base : calFit
   const nmAlerts = nmFit ? ahead(nmFit.nm) : []
+  const qiblaAlerts = qiblaFit ? ahead(qiblaFit.qibla) : []
   const exact = await exactAllowed(api, ctx.platform)
   const goalAlarms = goals?.alarms ? goalAlerts.filter((a) => a.style === 'alarm') : []
   if (api.apply) {
@@ -331,8 +379,9 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const rest = ahead(chosen)
     const notifications = [...shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)), ...rest.map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))]
     if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
+    if (qiblaFit) notifications.push(...qiblaAlerts.map((a) => toQiblaNotification(a, exact, ctx.platform, ctx.sound)))
     await api.apply({ notifications })
-    return shown.length + rest.length + nmAlerts.length
+    return shown.length + rest.length + nmAlerts.length + qiblaAlerts.length
   }
   await cancelAll(api)
   // Android and the web: as before, with nothing at or before now + 5 s (point 4).
@@ -342,6 +391,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   // With no goal alarm to set, everything in one call, as before.
   if (!goals?.alarms) notifications.push(...later.map((a) => toGoalNotification(a, exact, ctx.platform)))
   if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
+  if (qiblaFit) notifications.push(...qiblaAlerts.map((a) => toQiblaNotification(a, exact, ctx.platform, ctx.sound)))
   if (notifications.length) await api.schedule({ notifications })
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
   await onPlan?.(plan)
@@ -352,7 +402,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const rest = ahead(later).map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))
     if (rest.length) await api.schedule({ notifications: rest })
   }
-  return shown.length + later.length + nmAlerts.length
+  return shown.length + later.length + nmAlerts.length + qiblaAlerts.length
 }
 
 /** A tap's own side: `was`, the saved choice before it (C2: a change that only turns things off is saved at once); and
