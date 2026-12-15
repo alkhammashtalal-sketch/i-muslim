@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url'
 import { defineConfig, loadEnv, searchForWorkspaceRoot, type Plugin } from 'vite'
 import { VitePWA, type ManifestOptions } from 'vite-plugin-pwa'
 import { css74, UA74 } from './android-css74.ts'
+import { flagPacks } from './flag-packs.ts'
 import { checkApiBase, NATIVE_API_DEFAULT, NATIVE_DROPPED_ICONS, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
 import { onDemandOnAndroid } from './src/native/android/uthmani-paths.ts'
 // The web app's manifest; capacitor.config.ts takes the app's name under the icon from its short_name.
@@ -216,6 +217,8 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [
       outDirOf,
+      // the premium switches' own strings only in a build with the switch on (flag-packs.ts)
+      flagPacks({ ...process.env, ...env }),
       react(),
       noPageFonts,
       native && nativeEntry,
