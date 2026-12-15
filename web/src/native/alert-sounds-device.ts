@@ -43,20 +43,26 @@ export type DeviceVoice = { id: string; name: string; lang: string; gender: 'mal
 export const AlertSounds = registerPlugin<Plugin>('AlertSounds')
 
 let memo: { at: number; m: SoundManifest; ttl: number } | null = null
+let manifestAsked: Promise<SoundManifest> | null = null
 /** The server's manifest, asked at most once an hour. With no connection («بلا إنترنت», B11 of 1.3): the copy the app
  *  carries (web/public/sounds/manifest.json, kept in the native build by native-build.ts serverOnly), asked of the
  *  server again a minute later, so the settings show the same choices and the files already on the phone stand; an
  *  empty one only when neither can be read. Nothing is downloaded from the app's copy: the files come from the server. */
 export async function serverManifest(now = Date.now()): Promise<SoundManifest> {
   if (memo && now - memo.at < memo.ttl) return memo.m
+  // asked at once by several settings (the sounds, the adhan, Fajr's alarm): one request, its answer to each
+  if (manifestAsked) return manifestAsked
   const read = (url: string, init?: RequestInit) =>
     fetch(url, init)
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => (j ? parseManifest(j) : null), () => null)
-  const server = API_BASE ? await read(API_BASE + MANIFEST_PATH, { cache: 'no-store' }) : null
-  const m = await carriedOn(server ?? (await read(MANIFEST_PATH)) ?? EMPTY_MANIFEST)
-  memo = { at: now, m, ttl: server ? 3600_000 : 60_000 }
-  return m
+  manifestAsked = (async () => {
+    const server = API_BASE ? await read(API_BASE + MANIFEST_PATH, { cache: 'no-store' }) : null
+    const m = await carriedOn(server ?? (await read(MANIFEST_PATH)) ?? EMPTY_MANIFEST)
+    memo = { at: now, m, ttl: server ? 3600_000 : 60_000 }
+    return m
+  })().finally(() => (manifestAsked = null))
+  return manifestAsked
 }
 
 /** On the iPhone, the full Doha adhan the app carries is offered even when the manifest lacks it (add-on 0072-add251
