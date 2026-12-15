@@ -64,7 +64,7 @@ const W = await import('../../web/src/v2/polish/reciters/wifi-only')
 const { LANG_REGISTRY, PACK_LANGS } = await import('../../shared/langs')
 const { isUserKey } = await import('../../web/src/storage/device')
 const { CLOUD_KEYS } = await import('../../web/src/storage/cloud')
-const { planErase } = await import('../../web/src/storage/erase')
+const { planErase, SETTINGS_KEYS } = await import('../../web/src/storage/erase')
 
 type Lang = keyof typeof STRINGS
 const ctx = (lang: Lang) => ({ lang, t: STRINGS[lang], content: lang, world: null })
@@ -123,8 +123,8 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     } finally {
       Object.assign(store, { getItem, setItem })
     }
-    // its literal lives in the premium module alone
-    expect(git('grep', '-l', '--untracked', 'imuslim.downloads.wifiOnly.v1', '--', 'web/src').trim()).toBe('web/src/v2/polish/reciters/wifi-only.ts')
+    // its literal lives in the premium module, and in erase.ts's settings (kept by «احذف نشاطي», decision 104)
+    expect(git('grep', '-l', '--untracked', 'imuslim.downloads.wifiOnly.v1', '--', 'web/src').trim().split('\n').sort()).toEqual(['web/src/storage/erase.ts', 'web/src/v2/polish/reciters/wifi-only.ts'])
   })
 })
 
@@ -174,6 +174,7 @@ describe('«التنزيل على الواي فاي فقط»: the rule', () => {
     expect(Object.keys(CLOUD_KEYS)).not.toContain(W.WIFI_KEY)
     const plan = planErase(new Map([[W.WIFI_KEY, '{"on":false,"wait":null}']]), { withLangPlace: true })
     expect(plan.keep).toContain(W.WIFI_KEY)
+    expect(SETTINGS_KEYS).toContain(W.WIFI_KEY)
   })
   it('mobile data pauses a running queue and waits; Wi-Fi resumes only the queue that waited', () => {
     const on = { on: true, wait: null }
@@ -317,7 +318,9 @@ describe('«التنزيل على الواي فاي فقط»: the queue, with th
 describe('«استمع لنموذج: الفاتحة»: his own recording', () => {
   const src = read('web/src/v2/polish/reciters/sample.ts')
   it('from the device when downloaded, else his server\'s file as «استمع» plays it; never a machine voice', () => {
-    expect(src).toMatch(/localUrl\(r\.read, FATIHA\) \?\? \(r\.qf \? null : `\$\{r\.server\}001\.mp3`\)/)
+    // a downloaded al-Fatiha is read from the device first, awaited, never his server (which fails offline)
+    expect(src).toMatch(/localUrl\(r\.read, FATIHA\) \?\? \(isDownloaded\(r\.read, FATIHA\) \|\| r\.qf \? null : `\$\{r\.server\}001\.mp3`\)/)
+    expect(src).toMatch(/const local = await prepareSample\(r\)\n {2}if \(local\) return local\n {2}if \(!r\.qf\) return `\$\{r\.server\}001\.mp3`/)
     // the player's own address for the same sura (recitation.ts audioUrl)
     expect(read('web/src/quran/recitation.ts')).toContain("`${reciter.server}${String(sura).padStart(3, '0')}.mp3`")
     expect(src).not.toMatch(/speechSynthesis|SpeechSynthesisUtterance/)

@@ -17,7 +17,7 @@ import { DOWNLOADS } from '../../../quran/download-strings'
 import { foldArabic, numFmt } from '../../../quran/format'
 import { QF_RECITERS_NOTE } from '../../../quran/qf-strings'
 import { RECITATION } from '../../../quran/recitation-strings'
-import { reciterLabel, setReciter, useAllReciters, useOnline, useReciter, type Reciter } from '../../../quran/recitation'
+import { isAddedReciter, reciterLabel, setReciter, useAllReciters, useOnline, useReciter, type Reciter } from '../../../quran/recitation'
 import { navigate } from '../../../quran/route'
 import { MushafDownload, RecitersSlot } from '../../reading/Downloads'
 import { IcDownload, IcPause, IcPlay, IcSearch, IcStar } from '../../reading/icons'
@@ -87,6 +87,14 @@ export default function RecitersPremium() {
   // with no connection, only a downloaded al-Fatiha plays
   const sampleOff = (x: Reciter) => !canSample(x) || (!online && !sampleHere(x))
   const failedNote = (!online && !sampleHere(chosen)) || (sample?.read === chosen.read && sample.status === 'failed')
+  // the rows' ▷ that cannot play (no connection and his al-Fatiha not downloaded, or a sample that failed) say why,
+  // with the same words, in one line above the list
+  const rowFailed = (x: Reciter) => (!online && canSample(x) && !sampleHere(x)) || (sample?.read === x.read && sample.status === 'failed')
+  const listNote = !online || (!!sample && sample.read !== chosen.read && sample.status === 'failed')
+  // MushafDownload with no connection: its buttons are disabled (Downloads.tsx busy); the same words say why, unless
+  // there is nothing left to download or it shows its own note
+  const chosenHave = downloadedSuras(chosen.read).length
+  const dlNote = !online && chosenHave < 114 && !isAddedReciter(chosen) && !(chosen.qf && !chosen.offline && !chosenHave)
 
   const row = (x: Reciter) => {
     const fav = favReciters.includes(x.read)
@@ -130,6 +138,7 @@ export default function RecitersPremium() {
           className="rcp-pv"
           aria-pressed={playing(x)}
           aria-label={fill(P.sampleOf, { name })}
+          aria-describedby={rowFailed(x) && listNote ? 'rcp-list-note' : undefined}
           disabled={sampleOff(x)}
           onClick={() => toggleSample(x)}
           data-testid="rcp-sample-row"
@@ -203,6 +212,11 @@ export default function RecitersPremium() {
               <MushafDownload />
             </RecitersSlot.Provider>
           )}
+          {dlNote && (
+            <p className="rcp-note" role="status" data-testid="rcp-download-failed">
+              {t.failed}
+            </p>
+          )}
         </div>
       </section>
 
@@ -231,6 +245,11 @@ export default function RecitersPremium() {
           ...riwayat.map((x) => ({ value: x, label: <span lang="ar">{x}</span> })),
         ]}
       />
+      {listNote && (
+        <p className="rcp-note rcp-list-note" id="rcp-list-note" role="status" data-testid="rcp-list-failed">
+          {t.failed}
+        </p>
+      )}
       {favs.length > 0 && (
         <section aria-labelledby="rec-fav">
           <h2 className="rcp-sgt" id="rec-fav">

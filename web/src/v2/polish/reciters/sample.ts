@@ -34,16 +34,21 @@ export const canSample = (r: Reciter) => r.suras.includes(FATIHA) || !!r.whole?.
 /** It plays with no connection: his al-Fatiha is on the device. */
 export const sampleHere = (r: Reciter) => isDownloaded(r.read, FATIHA)
 /** The address now, without waiting (iOS plays only inside the press): the downloaded file made ready before
- *  (prepareSample), else his server's; null for a Quran Foundation reciter, whose address is in his timing file. */
-export const sampleUrlNow = (r: Reciter): string | null => localUrl(r.read, FATIHA) ?? (r.qf ? null : `${r.server}001.mp3`)
+ *  (prepareSample), else his server's. Null when the downloaded file is not ready yet (it is read first, never his
+ *  server: with no connection the server fails) and for a Quran Foundation reciter, whose address is in his timing
+ *  file. */
+export const sampleUrlNow = (r: Reciter): string | null => localUrl(r.read, FATIHA) ?? (isDownloaded(r.read, FATIHA) || r.qf ? null : `${r.server}001.mp3`)
 /** The downloaded file's local address made ready before a press (downloads.ts prepareLocal). */
 export const prepareSample = (r: Reciter) => (isDownloaded(r.read, FATIHA) ? prepareLocal(r.read, FATIHA).catch(() => null) : Promise.resolve(null))
 
-async function sampleUrl(r: Reciter): Promise<string> {
+/** The address after waiting: the downloaded file first (read from the device, awaited), then his server's; a file
+ *  gone from the device leaves the list (prepareLocal) and his server plays it, as «استمع» does. */
+export async function sampleUrl(r: Reciter): Promise<string> {
   const now = sampleUrlNow(r)
   if (now) return now
   const local = await prepareSample(r)
   if (local) return local
+  if (!r.qf) return `${r.server}001.mp3`
   const t = (await (await fetch(qfTimingUrl(r.read, FATIHA))).json()) as { audio?: string }
   if (!t.audio) throw new Error('no audio')
   return t.audio

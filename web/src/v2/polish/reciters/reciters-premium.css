@@ -146,6 +146,14 @@
   color: var(--rcp-warn);
   font-weight: 600;
 }
+/* on the lapis of «قارئك الآن»: the same words in a light warm ink (the paper's red is under AA there) */
+.rcp .rcp-cur-in .rcp-note {
+  color: #ffd8c8;
+  text-shadow: 0 1px 6px rgba(10, 20, 50, 0.7);
+}
+.rcp .rcp-list-note {
+  margin: 0 4px 10px;
+}
 /* MushafDownload inside the card, every state as it is */
 .rcp .rcp-cur-dl {
   padding: 12px 10px 10px;
