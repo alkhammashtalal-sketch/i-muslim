@@ -3727,6 +3727,23 @@
   "monthCard": "เวลาละหมาด {m}",
   "wholeMonth": "ทั้งเดือน"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "ค้นหาในการตั้งค่า",
+  "clear": "ล้างการค้นหา",
+  "count.other": "{n} ผลลัพธ์",
+  "none": "ไม่พบผลลัพธ์",
+  "tryWords": "ลอง:",
+  "suggest.0": "ขนาด",
+  "suggest.1": "ศุบฮิ",
+  "suggest.2": "ผู้อ่าน",
+  "suggest.3": "สำรอง",
+  "general": "ทั่วไป",
+  "reminders": "การแจ้งเตือนความจำ",
+  "aboutGroup": "เกี่ยวกับ {app}",
+  "allLooks": "ดีไซน์ทั้งหมด",
+  "buildSub": "เลือกแต่ละส่วนด้วยตัวเอง",
+  "preview": "ตัวอย่าง"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "คำถามล่าสุดของคุณ",
   "clearRecent": "ล้างทั้งหมด",

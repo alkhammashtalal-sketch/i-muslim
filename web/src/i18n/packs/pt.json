@@ -184,7 +184,8 @@
    "web/src/v2/wird/strings.ts#WIRD/bukhariN",
    "web/src/verify/strings.ts#VERIFY/manual",
    "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan"
+   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan",
+   "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT/suggest.1"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3919,6 +3920,25 @@
   "allTimes": "Todos os horários",
   "monthCard": "Horários de oração — {m}",
   "wholeMonth": "O mês inteiro"
+ },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Pesquisar nas configurações",
+  "clear": "Limpar a pesquisa",
+  "count.one": "{n} resultado",
+  "count.many": "{n} resultados",
+  "count.other": "{n} resultados",
+  "none": "Nenhum resultado",
+  "tryWords": "Experimente:",
+  "suggest.0": "Tamanho",
+  "suggest.1": "Fajr",
+  "suggest.2": "Recitador",
+  "suggest.3": "backup",
+  "general": "Geral",
+  "reminders": "Lembretes",
+  "aboutGroup": "Sobre o {app}",
+  "allLooks": "Todos os designs",
+  "buildSub": "Escolha cada parte você mesmo",
+  "preview": "Pré-visualização"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "As suas perguntas recentes",

@@ -3742,6 +3742,24 @@
   "monthCard": "د {m} د لمانځه وختونه",
   "wholeMonth": "ټوله میاشت"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "په امستنو کې لټون",
+  "clear": "لټون پاک کړئ",
+  "count.one": "{n} پایله",
+  "count.other": "{n} پایلې",
+  "none": "هیڅ پایله نشته",
+  "tryWords": "وازمایئ:",
+  "suggest.0": "متن",
+  "suggest.1": "سهار",
+  "suggest.2": "قاري",
+  "suggest.3": "بیک اپ",
+  "general": "عمومي",
+  "reminders": "یادونې",
+  "aboutGroup": "د {app} په اړه",
+  "allLooks": "ټول ډیزاینونه",
+  "buildSub": "هره برخه پخپله وټاکئ",
+  "preview": "مخکتنه"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "ستاسو وروستۍ پوښتنې",
   "clearRecent": "ټولې یې پاکې کړئ",

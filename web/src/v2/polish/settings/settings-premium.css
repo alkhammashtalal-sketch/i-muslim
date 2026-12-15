@@ -1,0 +1,1055 @@
+/* «الإعدادات» in the premium design (relay/w1/topics/settings-premium.md B21 and its addendum 15 Dec 02:40; the board
+ * design-audit/settings/models_st.html, version 2). Read only with SettingsPremium's lazy chunk, in a build with
+ * VITE_POLISH_SETTINGS=on; never in a build without it.
+ * Sizes in rem, so the phone's text size reaches every text; 13 px the smallest text, 44 px the smallest target; the ink
+ * on the paper 15:1, the muted 5.6:1, the dark gold 5.3:1, the warning 6.1:1 (AA). By night (CLAUDE.md §8, add-on
+ * 0072-add283) the lapis sky with its stars: the titles outside the boxes in the line's gold and the paper's colour, the
+ * boxes and cards lit paper with the day's ink. Motion within CLAUDE.md §11's 200 ms (the tokens, motion.css); with
+ * «تقليل الحركة» a fade or nothing.
+ * Every rule under the ornate style's root, .sp-ornate on the page's dialog, so a sibling style (the «حبر» of the
+ * addendum 15 Dec 07:05) can come beside it with its own root and its own file. */
+
+/* ── The page: a full-screen dialog over the app, its own scroll ── */
+dialog.sp-dialog.sp-ornate {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #f3e9d2;
+  color: #1d1914;
+  overflow: hidden;
+}
+dialog.sp-dialog.sp-ornate[open] {
+  display: flex;
+  flex-direction: column;
+}
+dialog.sp-dialog.sp-ornate:focus {
+  outline: none;
+}
+dialog.sp-dialog.sp-ornate::backdrop {
+  background: rgba(10, 20, 50, 0.4);
+}
+.sp-ornate .sp {
+  --sp-ink: #1d1914;
+  --sp-muted: #5f574b;
+  --sp-lapis: #1e3a6b;
+  --sp-gold: #c9a24a;
+  --sp-gold-d: #795d24;
+  --sp-danger: #a2412a;
+  --sp-rule: rgba(201, 162, 74, 0.38);
+  --text: var(--sp-ink);
+  --muted: var(--sp-muted);
+  --gold-dark: var(--sp-gold-d);
+  position: relative;
+  isolation: isolate;
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: #f3e9d2 url('../empty/art/paper2.webp') 0 0 / 360px;
+  color: var(--sp-ink);
+  font-family: var(--font-ui);
+  overflow-wrap: anywhere;
+  animation: sp-in var(--motion-slow, 200ms) var(--ease-enter, ease-out);
+}
+.sp-ornate .sp[data-light='night'] {
+  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
+}
+@keyframes sp-in {
+  from {
+    opacity: 0;
+    transform: translateX(var(--sp-in, 0px));
+  }
+}
+.sp-ornate .sp-main {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  flex-direction: column;
+  padding: 16px 18px calc(40px + env(safe-area-inset-bottom));
+}
+.sp-ornate .sp[data-light='night'] .sp-main {
+  --sp-ink: #f3ead6;
+  --sp-muted: #c9cfe0;
+  --sp-gold-d: #e2c27c;
+  --text: var(--sp-ink);
+  --muted: var(--sp-muted);
+  --gold-dark: var(--sp-gold-d);
+  color: var(--sp-ink);
+}
+/* the boxes, cards and the field keep the day's ink by night: a lit page on the lapis */
+.sp-ornate .sp[data-light='night'] :is(.sp-box, .sp-ornate .sp-card, .sp-ornate .sp-search, .sp-ornate .sp-icons > .v2-set-section, .sp-ornate .sp-promise .v2-set-group) {
+  --sp-ink: #1d1914;
+  --sp-muted: #5f574b;
+  --sp-gold-d: #795d24;
+  --text: var(--sp-ink);
+  --muted: var(--sp-muted);
+  --gold-dark: var(--sp-gold-d);
+  color: var(--sp-ink);
+}
+
+/* ── The search field ── */
+.sp-ornate .sp-search {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 48px;
+  padding-inline: 14px 4px;
+  border-radius: 24px;
+  background: #fffdf6;
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    0 3px 10px rgba(70, 48, 12, 0.08);
+  color: #6f6450;
+}
+.sp-ornate .sp-search-ic {
+  flex: none;
+}
+.sp-ornate .sp-q {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  color: var(--sp-ink);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.sp-ornate .sp-q::placeholder {
+  color: #6f6450;
+  font-weight: 400;
+  opacity: 1;
+}
+.sp-ornate .sp-q::-webkit-search-cancel-button {
+  display: none;
+}
+.sp-ornate .sp-search:focus-within {
+  box-shadow:
+    inset 0 0 0 2px #1e3a6b,
+    0 3px 10px rgba(70, 48, 12, 0.08);
+}
+.sp-ornate .sp-clear {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #4a3d22;
+  cursor: pointer;
+}
+.sp-ornate .sp-clear svg {
+  box-sizing: content-box;
+  padding: 6px;
+  border-radius: 50%;
+  background: rgba(122, 87, 24, 0.14);
+}
+
+/* ── The results ── */
+.sp-ornate .sp-count {
+  margin: 16px 6px 8px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--sp-gold-d);
+}
+.sp-ornate .sp-path {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #795d24;
+}
+.sp-ornate .sp-mark {
+  padding: 0 2px;
+  border-radius: 3px;
+  background: rgba(233, 200, 119, 0.6);
+  color: inherit;
+}
+.sp-ornate .sp-try {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 4px;
+  margin: 10px 6px;
+  font-size: 0.8125rem;
+  color: var(--sp-muted);
+}
+.sp-ornate .sp-sug {
+  min-height: 44px;
+  padding: 0 6px;
+  border: 0;
+  background: transparent;
+  color: var(--sp-lapis);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sp-ornate .sp[data-light='night'] .sp-sug {
+  color: #e2c27c;
+}
+
+/* ── The groups: the Amiri title in dark gold, a line under it, one paper box ── */
+.sp-ornate .sp-group {
+  margin-top: 22px;
+}
+.sp-ornate .sp-gt {
+  margin: 0 6px 8px;
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--sp-gold-d);
+}
+.sp-ornate .sp-gh {
+  margin: -4px 6px 10px;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--sp-muted);
+}
+.sp-ornate .sp-box {
+  border-radius: 18px;
+  padding: 0 14px;
+  background: linear-gradient(180deg, #fffcf3, #f8eed6);
+  box-shadow:
+    inset 0 0 0 1px rgba(201, 162, 74, 0.75),
+    0 2px 8px rgba(70, 48, 12, 0.06);
+  color: var(--sp-ink);
+}
+.sp-ornate .sp-box > * + * {
+  border-top: 1px solid var(--sp-rule);
+}
+.sp-ornate .sp-box > :empty {
+  display: none;
+}
+.sp-ornate .sp-box > :empty + * {
+  border-top: 0;
+}
+
+/* ── A row: the icon in its lapis square, the title and its line, the value, the end ── */
+.sp-ornate .sp-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 58px;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+  color: var(--sp-ink);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+.sp-ornate .sp-box > .sp-row + .sp-row {
+  border-top: 1px solid var(--sp-rule);
+}
+.sp-ornate .sp-row.is-switch {
+  cursor: default;
+}
+.sp-ornate .sp-ic {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  color: #f0d38c;
+  background: linear-gradient(160deg, #2d5196, #1a3361);
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 122, 0.7);
+}
+.sp-ornate .sp-ic.is-danger {
+  background: linear-gradient(160deg, #b4573a, #8a3420);
+}
+.sp-ornate .sp-tx {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.sp-ornate .sp-t {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: var(--sp-ink);
+}
+.sp-ornate .sp-row.is-danger .sp-t {
+  color: var(--sp-danger);
+}
+.sp-ornate .sp-sb {
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--sp-muted);
+}
+.sp-ornate .sp-v {
+  flex: none;
+  max-width: 46%;
+  gap: 6px;
+  font-size: 0.84375rem;
+  color: var(--sp-muted);
+  text-align: end;
+}
+.sp-ornate .sp-v > span,
+.sp-ornate .sp-v > bdi {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sp-ornate .sp-e {
+  color: #8a7653;
+}
+.sp-ornate .sp-ext svg {
+  display: block;
+}
+
+/* the switch in the board's colours: gold track off, lapis on, the paper knob */
+.sp-ornate .sp .switch::before {
+  border-color: #c9a24a;
+  background: rgba(201, 162, 74, 0.26);
+}
+.sp-ornate .sp .switch::after {
+  background: #fffaf0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.28);
+}
+.sp-ornate .sp .switch[aria-checked='true']::before {
+  border-color: #e2c27a;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+}
+.sp-ornate .sp .switch[aria-checked='true']::after {
+  background: #fffaf0;
+}
+
+/* a row lit for a moment when a result brings it into view (fades in its last 200 ms) */
+.sp-ornate .sp-flash {
+  animation: sp-flash 1400ms linear;
+}
+@keyframes sp-flash {
+  0%,
+  86% {
+    box-shadow: 0 0 0 3px rgba(201, 162, 74, 0.85);
+    border-radius: 12px;
+  }
+  100% {
+    box-shadow: 0 0 0 3px rgba(201, 162, 74, 0);
+  }
+}
+
+/* ── «مظهر يومك»: the card with the two large previews ── */
+.sp-ornate .sp-card {
+  margin-top: 14px;
+  padding: 14px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #fffcf3, #f8eed6);
+  box-shadow:
+    inset 0 0 0 1px rgba(201, 162, 74, 0.75),
+    0 2px 8px rgba(70, 48, 12, 0.06);
+  color: var(--sp-ink);
+}
+.sp-ornate .sp-look {
+  margin-top: 18px;
+  background: linear-gradient(180deg, #fffcf3, #f6ead0);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffcf3,
+    inset 0 0 0 3.8px rgba(30, 58, 107, 0.22),
+    0 4px 14px rgba(70, 48, 12, 0.08);
+}
+.sp-ornate .sp-look-h {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sp-ornate .sp-look-hx {
+  min-width: 0;
+}
+.sp-ornate .sp-look-t {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #1e3a6b;
+}
+.sp-ornate .sp-look-s {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: #5f574b;
+}
+.sp-ornate .sp-link {
+  flex: none;
+  min-height: 44px;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: #1e3a6b;
+  font: inherit;
+  font-size: 0.84375rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sp-ornate .sp-look-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+.sp-ornate .sp-look-th {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #1d1914;
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+  transition: transform var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+.sp-ornate .sp-look-pic {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 190px;
+  margin-bottom: 6px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: radial-gradient(120% 80% at 50% 0%, #fbf5e6, #efe3c6);
+  box-shadow:
+    0 0 0 1px rgba(201, 162, 74, 0.8),
+    0 6px 14px rgba(20, 35, 80, 0.18);
+}
+.sp-ornate .sp-look-th.is-on .sp-look-pic {
+  box-shadow:
+    0 0 0 2.5px #c9a24a,
+    0 0 0 5px rgba(201, 162, 74, 0.25),
+    0 6px 14px rgba(20, 35, 80, 0.2);
+}
+.sp-ornate .sp-look-pic > .bd-thumb,
+.sp-ornate .sp-look-pic > img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center top;
+}
+.sp-ornate .sp-ck {
+  position: absolute;
+  top: 8px;
+  inset-inline-start: 8px; /* the board's corner: the line's start (the right in Arabic) */
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  color: #1b3463;
+  background: linear-gradient(180deg, #f6dc95, #d9b45c);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+.sp-ornate .sp-look-name {
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #1d1914;
+}
+.sp-ornate .sp-look-def {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #795d24;
+}
+.sp-ornate .sp-look-sub {
+  font-size: 0.8125rem;
+  color: #5f574b;
+}
+/* «صمّم صفحتك»: the entry card's two tilted pages, larger, on the paper */
+.sp-ornate .sp-build-pics {
+  background: linear-gradient(180deg, #fcf5e5, #f6ebd3);
+}
+.sp-ornate .sp-build-pic {
+  position: absolute;
+  top: 50%;
+  width: 46%;
+  height: 72%;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+}
+.sp-ornate .sp-build-pic > .bd-thumb {
+  width: 100% !important;
+  height: 100% !important;
+}
+.sp-ornate .sp-build-pic.is-a {
+  inset-inline-start: 14%;
+  transform: translateY(-46%) rotate(6deg);
+}
+.sp-ornate .sp-build-pic.is-b {
+  inset-inline-end: 14%;
+  transform: translateY(-54%) rotate(-6deg);
+}
+
+/* ── «أيقونة التطبيق»: AppIconSettings' own section as the card ── */
+.sp-ornate .sp-icons > .v2-set-section {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-radius: 20px;
+  background: linear-gradient(180deg, #fffcf3, #f8eed6);
+  box-shadow:
+    inset 0 0 0 1px rgba(201, 162, 74, 0.75),
+    0 2px 8px rgba(70, 48, 12, 0.06);
+}
+.sp-ornate .sp-icons > .v2-set-section > h3,
+.sp-ornate .sp-card-t {
+  margin: 0 0 8px;
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #795d24;
+}
+.sp-ornate .sp-icons .v2-set-group {
+  border: 0;
+  background: transparent;
+  overflow: visible;
+}
+.sp-ornate .sp-icons .v2-appicons {
+  padding: 0;
+}
+.sp-ornate .sp-icons .v2-appicon {
+  min-height: 44px;
+  transition: transform var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+.sp-ornate .sp-icons .v2-appicon img {
+  width: 62px;
+  height: 62px;
+  border-radius: 15px;
+  outline: 0;
+  box-shadow:
+    0 0 0 1px rgba(201, 162, 74, 0.7),
+    0 3px 8px rgba(20, 35, 80, 0.18);
+}
+.sp-ornate .sp-icons .v2-appicon[aria-checked='true'] img {
+  outline: 0;
+  box-shadow:
+    0 0 0 2.5px #c9a24a,
+    0 0 0 5px rgba(201, 162, 74, 0.25);
+}
+.sp-ornate .sp-icons .v2-appicon-name {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #1d1914;
+}
+.sp-ornate .sp-icons .v2-appicon-default {
+  margin-top: -4px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #795d24;
+}
+.sp-ornate .sp-icons .v2-set-hint {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  color: #5f574b;
+  text-align: center;
+}
+
+/* ── «حجم الخط»: the sample line at the chosen size over the three steps ── */
+.sp-ornate .sp-font-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.sp-ornate .sp-font-h .sp-card-t {
+  margin: 0;
+}
+.sp-ornate .sp-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 0 10px;
+  border-radius: 12px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: #795d24;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.6);
+}
+.sp-ornate .sp-font-prev {
+  margin: 8px 0 12px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #fffdf6;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.4);
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #1d1914;
+}
+/* the steps (here and in the device components' minutes): a gold track, the chosen one a lapis pill */
+.sp-ornate .sp-seg,
+.sp-ornate .sp .segmented {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  padding: 4px;
+  border: 0;
+  border-radius: 24px;
+  background: rgba(201, 162, 74, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.5);
+}
+.sp-ornate .sp-seg button,
+.sp-ornate .sp .segmented button {
+  flex: 1 1 auto;
+  min-width: 44px; /* a target ≥ 44 px wide, the shortest word too (Urdu «بڑا», «اذان») */
+  min-height: 44px;
+  padding: 4px 10px;
+  border: 0;
+  border-radius: 22px;
+  background: transparent;
+  color: #1d1914;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: normal;
+  cursor: pointer;
+  transition:
+    background-color var(--motion-base, 160ms) var(--ease-enter, ease-out),
+    color var(--motion-base, 160ms) var(--ease-enter, ease-out);
+}
+.sp-ornate .sp-seg button.is-mid {
+  flex-grow: 1.45; /* the board's: the middle about half the track */
+}
+.sp-ornate .sp-seg button[aria-checked='true'],
+.sp-ornate .sp .segmented button[aria-checked='true'] {
+  color: #fbf0d2;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+}
+
+/* ── The device components' rows (alerts, reminders, data, a world language) inside the box, as they are ── */
+.sp-ornate .sp-dev .v2-set-section {
+  margin: 0;
+}
+.sp-ornate .sp-dev .v2-set-section > h3 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+/* a section that opens with its line (احذف نشاطي): the line clear of the rule above it */
+.sp-ornate .sp-dev .v2-set-section > h3 + .v2-set-hint.v2-set-hint {
+  margin-top: 0;
+  padding-top: 10px;
+}
+/* «بياناتك»'s hint is drawn under the group's title */
+.sp-ornate .sp-dev [data-testid='backup-settings'] > h3 + .v2-set-hint {
+  display: none;
+}
+.sp-ornate .sp-dev .v2-set-group,
+.sp-ornate .sp-box > [data-sp-scan] .v2-set-group {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+.sp-ornate .sp-dev .v2-set-group > * + *,
+.sp-ornate .sp-box > [data-sp-scan] .v2-set-group > * + * {
+  border-top: 0;
+}
+.sp-ornate .sp-dev .v2-set-group + .v2-set-group,
+.sp-ornate .sp-dev .v2-set-section + .v2-set-section,
+.sp-ornate .sp-dev .v2-set-hint + .v2-set-group,
+.sp-ornate .sp-dev .v2-set-group > .v2-set-row + .v2-set-row {
+  border-top: 1px solid var(--sp-rule);
+}
+.sp-ornate .sp-dev .v2-set-group > .row:not(.row-seg-only),
+.sp-ornate .sp-box > [data-sp-scan] .v2-set-group > .row:not(.row-seg-only) {
+  min-height: 56px;
+  padding: 8px 0;
+  flex-wrap: wrap;
+  gap: 11px;
+}
+/* the label takes the room left, never under its longest word: where it and its control do not fit side by side (a
+ * prayer's three sounds at the phone's largest text) the control goes under it, whole */
+.sp-ornate .sp-dev .row .row-label {
+  flex: 1 1 0;
+  min-width: min-content;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #1d1914;
+}
+/* each card's first row: its icon in the lapis square (the icon by the row, below); the rows under it follow it */
+.sp-ornate .sp-dev .v2-set-group > .row:first-child::before,
+.sp-ornate .sp-dev .v2-set-group > .v2-set-row::before {
+  content: '';
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background:
+    var(--sp-icon) center / 18px 18px no-repeat,
+    linear-gradient(160deg, #2d5196, #1a3361);
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 122, 0.7);
+}
+.sp-ornate .sp-dev [data-testid='erase-open']::before {
+  background:
+    var(--sp-icon) center / 18px 18px no-repeat,
+    linear-gradient(160deg, #b4573a, #8a3420);
+}
+.sp-ornate .sp-dev .v2-set-group > .row:not(:first-child):not(.row-seg-only),
+.sp-ornate .sp-dev .v2-set-group > .row-seg-only,
+.sp-ornate .sp-dev .v2-set-group > .sound-rows,
+.sp-ornate .sp-dev .v2-set-group > .v2-set-hint,
+.sp-ornate .sp-dev .v2-set-group > .adhan-panel,
+.sp-ornate .sp-dev .v2-set-group > .adhan-ask,
+.sp-ornate .sp-dev .v2-set-group > div:not(.row):not(.sound-rows) {
+  margin-inline-start: 45px;
+}
+.sp-ornate .sp-dev .v2-set-group > .v2-set-hint,
+.sp-ornate .sp-dev > .v2-set-section > .v2-set-hint,
+.sp-ornate .sp-dev .v2-set-section > .v2-set-hint {
+  margin-top: -6px;
+  margin-inline-end: 0;
+  padding: 0 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: #5f574b;
+}
+.sp-ornate .sp-dev .v2-set-group .segmented {
+  margin: 2px 0 10px;
+}
+.sp-ornate .sp-dev .v2-set-row {
+  min-height: 56px;
+  padding: 9px 0;
+  gap: 11px;
+}
+.sp-ornate .sp-dev .v2-set-row .v2-set-label {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #1d1914;
+}
+.sp-ornate .sp-dev .v2-set-row:disabled .v2-set-label {
+  color: #5f574b;
+}
+.sp-ornate .sp-dev .v2-set-row[data-testid='erase-open'] .v2-set-label {
+  color: var(--sp-danger);
+}
+/* the erase's and the backup's own confirmations, under their row */
+.sp-ornate .sp-dev .section,
+.sp-ornate .sp-dev .erase-confirm {
+  margin: 0 0 12px;
+}
+.sp-ornate .sp-dev .btn {
+  min-height: 44px;
+}
+/* a world language's settings and the adhkar's vibration, under the language */
+.sp-ornate .sp-box > [data-sp-scan] .v2-set-row {
+  min-height: 56px;
+  padding: 9px 0;
+}
+.sp-ornate .sp-box > [data-sp-scan] .v2-set-hint {
+  margin: -4px 0 0;
+  padding: 0 0 10px;
+}
+
+/* «وعدنا» under «بياناتك»: its own lit card */
+.sp-ornate .sp-promise .v2-set-section {
+  margin: 12px 0 0;
+}
+.sp-ornate .sp-promise .v2-set-section > h3 {
+  margin: 0 6px 6px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: var(--sp-gold-d);
+}
+.sp-ornate .sp-promise .v2-set-group {
+  border: 0;
+  border-radius: 18px;
+  padding: 4px 14px;
+  background: linear-gradient(180deg, #fffcf3, #f8eed6);
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.75);
+  color: #1d1914;
+}
+
+/* the version line */
+.sp-ornate .sp-ver {
+  margin: 22px 0 8px;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--sp-muted);
+}
+
+/* ── The press: the card or row sinks to 0.97 (with less motion, it dims instead) ── */
+.sp-ornate .sp-row:active:not(:disabled):not(.is-switch),
+.sp-ornate .sp-press:active,
+.sp-ornate .sp-look-th:active,
+.sp-ornate .sp-icons .v2-appicon:active,
+.sp-ornate .sp-seg button:active {
+  transform: scale(0.97);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-ornate .sp {
+    animation: sp-fade var(--motion-base, 160ms) linear;
+  }
+  .sp-ornate .sp-row:active:not(:disabled):not(.is-switch),
+  .sp-ornate .sp-press:active,
+  .sp-ornate .sp-look-th:active,
+  .sp-ornate .sp-icons .v2-appicon:active,
+  .sp-ornate .sp-seg button:active {
+    transform: none;
+    opacity: 0.8;
+  }
+  .sp-ornate .sp-flash {
+    animation: none;
+    box-shadow: 0 0 0 3px rgba(201, 162, 74, 0.85);
+    border-radius: 12px;
+  }
+}
+@keyframes sp-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* The icons of the rows the device components draw (generated from icons.tsx SP_ICONS: the gold line on the lapis
+ * square). The first row of each card takes its group's; each
+ * row its own, by its label's id (data-sp-ic, set by SettingsPremium from the label: no :has()). */
+.sp-ornate .sp-dev .v2-set-group > .row:first-child::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15z'/%3E%3Cpath d='M10 20.5a2 2 0 0 0 4 0'/%3E%3C/svg%3E");
+}
+.sp-ornate [data-testid="sp-group-reminders"] .sp-dev .v2-set-group > .row:first-child::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev [data-testid="backup-save"]::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h11l3 3v13H5z'/%3E%3Cpath d='M8 4v5h7V4M8 20v-6h8v6'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev [data-testid="backup-restore"]::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 12a7.5 7.5 0 1 0 2.2-5.3'/%3E%3Cpath d='M4.5 4.5v3.8h3.8'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev [data-testid="erase-open"]::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7h14M10 7V4.5h4V7M7 7l1 13h8l1-13'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-ts']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 3L5 13h6l-1 8 8-10h-6z'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alarm-fajr']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='13' r='7'/%3E%3Cpath d='M12 9.5V13l2.5 2M4 6l3-2.5M20 6l-3-2.5'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-evening']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M19 14.5A7.5 7.5 0 0 1 9.5 5a7.5 7.5 0 1 0 9.5 9.5z'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-friday']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6c3-1.5 5.5-1.5 8 0 2.5-1.5 5-1.5 8 0v12c-3-1.5-5.5-1.5-8 0-2.5-1.5-5-1.5-8 0z'/%3E%3Cpath d='M12 6v12'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-fastBid']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 4.5A8 8 0 1 0 19.5 16 6.5 6.5 0 1 1 17 4.5z'/%3E%3Cpath d='M16 9l.7 1.6 1.6.2-1.2 1.1.3 1.7-1.4-.8-1.4.8.3-1.7-1.2-1.1 1.6-.2z'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-fastMonThu']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 4.5A8 8 0 1 0 19.5 16 6.5 6.5 0 1 1 17 4.5z'/%3E%3Cpath d='M16 9l.7 1.6 1.6.2-1.2 1.1.3 1.7-1.4-.8-1.4.8.3-1.7-1.2-1.1 1.6-.2z'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-nameDay']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3l2.2 4.6 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L4.8 8.3l5-.7z'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-wird']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6c3-1.5 5.5-1.5 8 0 2.5-1.5 5-1.5 8 0v12c-3-1.5-5.5-1.5-8 0-2.5-1.5-5-1.5-8 0z'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-occasions']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='5.5' width='16' height='14' rx='2'/%3E%3Cpath d='M4 10h16M8.5 3.5v4M15.5 3.5v4'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='alert-story']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 19c0-8 5-13 14-14-1 9-6 14-14 14z'/%3E%3Cpath d='M5 19l7-7'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='sync-icloud']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9.5 4.3 4.3 0 0 0 7 18z'/%3E%3C/svg%3E");
+}
+
+/* B19 «اسأل»'s two rows (AskSettings: .section > .row + p.small, the settings' own markup), drawn as the device
+ * components' rows: the icon square, the line under each indented, a rule between them */
+.sp-ornate .sp-ask > .section {
+  gap: 0;
+}
+.sp-ornate .sp-ask > .section > .row {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 8px 0;
+  gap: 11px;
+  flex-wrap: wrap;
+}
+.sp-ornate .sp-ask > .section > .row::before {
+  content: '';
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background:
+    var(--sp-icon) center / 18px 18px no-repeat,
+    linear-gradient(160deg, #2d5196, #1a3361);
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 122, 0.7);
+}
+.sp-ornate .sp-ask > .section > p.small {
+  margin: -6px 0 0;
+  margin-inline-start: 45px;
+  padding: 0 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: #5f574b;
+}
+.sp-ornate .sp-ask > .section > p.small + .row {
+  border-top: 1px solid var(--sp-rule);
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='ak-set-keep']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h11l3 3v13H5z'/%3E%3Cpath d='M8 4v5h7V4M8 20v-6h8v6'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev .row[data-sp-ic][data-sp-ic][data-sp-ic='ak-set-retry']::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 12a7.5 7.5 0 1 0 2.2-5.3'/%3E%3Cpath d='M4.5 4.5v3.8h3.8'/%3E%3C/svg%3E");
+}
+
+/* «التنبيهات»: «صوت تنبيه الصلاة» one row (its sound's name, the board's), unfolding the sounds and the adhan's settings
+ * under it; then «حساس للوقت», before the prayer and the Fajr alarm as they are; a gold rule between them */
+.sp-ornate .sp-alerts > .sp-fold,
+.sp-ornate .sp-alerts > [data-sp-scan] {
+  border-top: 1px solid var(--sp-rule);
+}
+/* the panel's own title row repeats the row above it */
+.sp-ornate .sp-fold > .v2-set-section > .v2-set-group:first-child > .row:first-child {
+  display: none;
+}
+.sp-ornate .sp-fold > .v2-set-section > .v2-set-group:first-child > .sound-rows {
+  margin-top: 4px;
+}
+.sp-ornate .sp-row[aria-expanded] .sp-e {
+  transition: transform var(--motion-base, 160ms) var(--ease-enter, ease-out);
+}
+.sp-ornate .sp-row[aria-expanded='true'] .sp-e {
+  transform: rotate(-90deg);
+}
+[dir='ltr'] .sp-ornate .sp-row[aria-expanded='true'] .sp-e {
+  transform: rotate(90deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .sp-ornate .sp-row[aria-expanded] .sp-e {
+    transition: none;
+  }
+}
+
+/* A row with the line under it (data-sp-pair: SettingsPremium tags a device group that opens with a row and its hint):
+ * the board's row, the title and its line together, the icon and the switch centred on both; what follows in the
+ * group (the minutes, more lines, a panel) under the title's column. The row itself is display: contents, so its
+ * label, its switch and its icon are the grid's (its role and its control's stay theirs). */
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  column-gap: 11px;
+  align-items: center;
+  padding: 8px 0;
+}
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] > .row:first-child {
+  display: contents;
+}
+/* the icon and the switch by the title: centred on a title with one line under it, and by the title still when its
+ * line is long (a centre in the middle of six lines would leave them far from what they name) */
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] > .row:first-child::before {
+  grid-column: 1;
+  grid-row: 1 / span 2;
+  align-self: start;
+  margin-top: 4px;
+}
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] > .row:first-child > .row-label {
+  grid-column: 2;
+  grid-row: 1;
+  align-self: end;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] > .row:first-child > :not(.row-label) {
+  grid-column: 3;
+  grid-row: 1 / span 2;
+  align-self: start;
+}
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] > .row:first-child + .v2-set-hint {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: start;
+  margin: 2px 0 0;
+  padding: 0;
+}
+/* (the :not()s raise it over the indent rules above, which the grid's column does here) */
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] > :nth-child(n + 3):not(.sp-x):not(.sp-x) {
+  grid-column: 2 / -1;
+  margin-inline-start: 0;
+}
+.sp-ornate .sp-dev .v2-set-group[data-sp-pair] > .v2-set-hint:nth-child(n + 3):not(.sp-x):not(.sp-x) {
+  margin-top: 4px;
+  padding: 0;
+}
+
+/* B19's rows in the sources' card, after its own rows */
+.sp-ornate .sp-box > .sp-ask {
+  border-top: 1px solid var(--sp-rule);
+}
+
+/* B19's two rows as the board's rows too: each title with its line, the icon and the switch centred on both; an inset
+ * rule between them */
+.sp-ornate .sp-ask > .section {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) auto;
+  column-gap: 11px;
+  align-items: center;
+}
+.sp-ornate .sp-ask > .section > .row {
+  display: contents;
+}
+.sp-ornate .sp-ask > .section > .row::before {
+  grid-column: 1;
+  grid-row: span 2;
+}
+.sp-ornate .sp-ask > .section > .row > .row-label {
+  grid-column: 2;
+  align-self: end;
+  padding-top: 11px;
+  min-width: 0;
+}
+.sp-ornate .sp-ask > .section > .row > .switch-wrap {
+  grid-column: 3;
+  grid-row: span 2;
+}
+.sp-ornate .sp-ask > .section > p.small {
+  grid-column: 2;
+  align-self: start;
+  margin: 2px 0 0;
+  padding: 0 0 11px;
+}
+.sp-ornate .sp-ask > .section > p.small:not(:last-child) {
+  border-bottom: 1px solid var(--sp-rule);
+}
+
+/* The adhan's panel on the card's paper (AA, 4.5 and over): the prayer's sound («مطلع الأذان», «الصلاة خير من النوم»)
+ * and the check's small lines take the hints' ink, here only (the base keeps var(--faint)) */
+.sp-ornate .sp-dev .adhan-settings .adhan-now,
+.sp-ornate .sp-dev .adhan-settings .adhan-check-sub {
+  color: #5f574b;
+}
+
+/* the adhan's note is the row's line («صوت تنبيه الصلاة»), drawn once: not again in its panel */
+.sp-ornate .sp-fold [data-testid='alert-adhan-note'] {
+  display: none;
+}

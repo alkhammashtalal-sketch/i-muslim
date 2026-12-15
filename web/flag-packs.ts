@@ -35,6 +35,8 @@ export const FLAG_TABLES: Readonly<Record<string, readonly [env: string, on: str
   'web/src/native/my-calendar-strings.ts#MY_CALENDAR_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
   'web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
   'web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM': ['VITE_POLISH_CALENDAR', 'on'],
+  // B21 «الإعدادات»: the search, its count and suggestions, the groups' and the cards' own words (SettingsPremium.tsx)
+  'web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT': ['VITE_POLISH_SETTINGS', 'on'],
 }
 
 const PACK_FILE = /\/src\/i18n\/packs\/[a-z]{2,3}\.json$/

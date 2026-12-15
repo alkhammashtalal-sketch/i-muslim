@@ -3766,6 +3766,24 @@
   "monthCard": "{m} namaz vaxtları",
   "wholeMonth": "Bütün ay"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Ayarlarda axtar",
+  "clear": "Axtarışı təmizlə",
+  "count.one": "{n} nəticə",
+  "count.other": "{n} nəticə",
+  "none": "Nəticə yoxdur",
+  "tryWords": "Sınayın:",
+  "suggest.0": "Mətn",
+  "suggest.1": "Sübh",
+  "suggest.2": "Qari",
+  "suggest.3": "ehtiyat",
+  "general": "Ümumi",
+  "reminders": "Xatırlatmalar",
+  "aboutGroup": "{app} haqqında",
+  "allLooks": "Bütün dizaynlar",
+  "buildSub": "Hər hissəni özünüz seçin",
+  "preview": "Önizləmə"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Son suallarınız",
   "clearRecent": "Hamısını sil",
