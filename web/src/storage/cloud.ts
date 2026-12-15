@@ -89,6 +89,10 @@ export const CLOUD_KEYS = {
   'muslim.wird.v1': 'plan',
   'muslim.wird.cards.v1': 'cards',
   'muslim.qada.v1': 'newest',
+  // B16 «مناسباتي» and «صيامي» (relay/w1/topics/calendar-premium.md add-on 19:10 §4–5, native/my-calendar.ts): with the
+  // copy on, the person's occasions and fasting log follow them to their other devices, the latest copy whole
+  'muslim.myEvents.v1': 'newest',
+  'muslim.myFasts.v1': 'newest',
   'imuslim.hifz.j01.v1': 'cards',
   'imuslim.hifz.j02.v1': 'cards',
   'imuslim.hifz.j03.v1': 'cards',

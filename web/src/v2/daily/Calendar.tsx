@@ -8,12 +8,12 @@
 // The fasting calendar (add-on 0072-add156 §2, fasting-model.ts): a small gold dot «يُستحب», a grey mark «لا يُصام» and a
 // ring «يُكره إفراده» on the days, the three under the month; a tap on a marked day (or on Ramadan's first and last)
 // opens its evidence (FastingSheet.tsx) over the day's card. The marks follow the offset, as the Hijri days do.
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
+import { lazy, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { totalOffset } from '../../daily/hijri'
 import { useI18n } from '../../i18n'
 import { monthAround, noon, sameDay, type CalDay, type CalEvent } from './calendar-model'
-import { fastDayLocal } from './fasting-model'
+import { fastDayLocal, type FastDay } from './fasting-model'
 import { FastingSheet } from './FastingSheet'
 import { FAST } from './strings-fasting'
 import { fill, gregorianText, hijriWritten, num } from './format'
@@ -30,6 +30,30 @@ import { loadGlobalOffset, loadHijriOffset, saveHijriOffset } from './store'
 import { TODAY } from './strings-today'
 
 const DAY = 86_400_000
+
+// B16 (relay/w1/topics/calendar-premium.md): the premium design of this screen, in a build with VITE_POLISH_CALENDAR=on
+// only. Vite writes the value at build time, so off this is the literal null, the branch below is dead code and the
+// premium chunk is not in the build. The premium view draws this component's own month, marks, offset and sheets
+// (CalendarView); nothing is computed there in a new way.
+const CalendarPremium = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? lazy(() => import('../polish/calendar/CalendarPremium')) : null
+
+/** What the premium design (polish/calendar/CalendarPremium.tsx, VITE_POLISH_CALENDAR) draws: this screen's own state. */
+export type CalendarView = {
+  month: CalDay[]
+  fasts: Map<number, FastDay | null>
+  offset: number
+  today: Date
+  selected: Date
+  select: (d: Date) => void
+  /** The month before or after the one shown (the classic arrows' own steps). */
+  step: (way: 'prev' | 'next') => void
+  device: ReturnType<typeof useDeviceCalendar>
+  openAdjust: () => void
+  openWhy: () => void
+  openOccasions: () => void
+  /** The screen's own sheets: «ضبط التاريخ», «لماذا لا نعرض بعض المناسبات؟», «أضف المناسبات إلى تقويم الجهاز». */
+  sheets: ReactNode
+}
 
 export function Calendar() {
   const { lang } = useI18n()
@@ -93,6 +117,38 @@ export function Calendar() {
   }, [lang])
   const sel = month.find((d) => sameDay(d.date, selected)) ?? null
   const hijriName = (d: CalDay) => hijriWritten(shift(d.date), lang, { day: 'numeric', month: 'long' }) ?? ''
+
+  if (CalendarPremium)
+    return (
+      <Suspense fallback={null}>
+        <CalendarPremium
+          v={{
+            month,
+            fasts,
+            offset,
+            today,
+            selected,
+            select: setSelected,
+            step: (way) => setAnchor(new Date(way === 'prev' ? first.date.getTime() - DAY : last.date.getTime() + DAY)),
+            device,
+            openAdjust: () => setSheet(true),
+            openWhy: () => setWhy(true),
+            openOccasions: () => setAddOccasions(true),
+            sheets: (
+              <>
+                {device.many && addOccasions && <AddOccasionsSheet open onClose={() => setAddOccasions(false)} offset={offset} />}
+                <Sheet open={why} onClose={() => setWhy(false)} title={s.whyButton}>
+                  <WhyNotMarked />
+                </Sheet>
+                <Sheet open={sheet} onClose={() => setSheet(false)} title={s.offsetTitle}>
+                  <OffsetChoices userOffset={userOffset} set={setUserOffset} />
+                </Sheet>
+              </>
+            ),
+          }}
+        />
+      </Suspense>
+    )
 
   return (
     <Screen title={s.calTitle}>
@@ -224,32 +280,43 @@ export function Calendar() {
         <WhyNotMarked />
       </Sheet>
       <Sheet open={sheet} onClose={() => setSheet(false)} title={s.offsetTitle}>
-        <p className="dt-body">{fill(s.offsetNow, { n: num(userOffset, lang) })}</p>
-        <div className="dt-chips">
-          {(
-            [
-              [s.minusDay, userOffset - 1],
-              [s.resetOffset, 0],
-              [s.plusDay, userOffset + 1],
-            ] as const
-          ).map(([label, v]) => (
-            <button
-              key={label}
-              type="button"
-              className="dt-chip"
-              disabled={v < -2 || v > 2}
-              aria-pressed={label === s.resetOffset ? userOffset === 0 : undefined}
-              onClick={() => {
-                setUserOffset(v)
-                saveHijriOffset(v)
-              }}
-            >
-              {label}
-            </button>
-          ))}
-        </div>
+        <OffsetChoices userOffset={userOffset} set={setUserOffset} />
       </Sheet>
     </Screen>
+  )
+}
+
+/** «ضبط التاريخ»'s body: the user's offset now and its three choices (−1, none, +1, within ±2). */
+function OffsetChoices({ userOffset, set }: { userOffset: number; set: (v: number) => void }) {
+  const { lang } = useI18n()
+  const s = TODAY[lang]
+  return (
+    <>
+      <p className="dt-body">{fill(s.offsetNow, { n: num(userOffset, lang) })}</p>
+      <div className="dt-chips">
+        {(
+          [
+            [s.minusDay, userOffset - 1],
+            [s.resetOffset, 0],
+            [s.plusDay, userOffset + 1],
+          ] as const
+        ).map(([label, v]) => (
+          <button
+            key={label}
+            type="button"
+            className="dt-chip"
+            disabled={v < -2 || v > 2}
+            aria-pressed={label === s.resetOffset ? userOffset === 0 : undefined}
+            onClick={() => {
+              set(v)
+              saveHijriOffset(v)
+            }}
+          >
+            {label}
+          </button>
+        ))}
+      </div>
+    </>
   )
 }
 
@@ -288,7 +355,7 @@ function DayCard({ day, hijri, onAdd }: { day: CalDay; hijri: string; onAdd?: ()
   )
 }
 
-function EventHadith({ event }: { event: CalEvent }) {
+export function EventHadith({ event }: { event: CalEvent }) {
   // HadeethEnc's translation in the content language (reply 0033 §أ1); the interface's texts stay in `lang`.
   const { lang, content } = useI18n()
   const s = TODAY[lang]

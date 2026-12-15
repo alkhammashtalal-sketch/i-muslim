@@ -54,6 +54,7 @@
     "raindrop-fx": "1.0.8",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
+    "suncalc": "2.1.4",
     "three": "0.186.1",
     "ts-fsrs": "5.4.2"
   },

@@ -164,9 +164,10 @@ describe('the 64: the prayers first, then the suhoor, then the rest, then the go
   const base = () =>
     planAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now: NOW, adhkarTexts: { title: 'مسلم', morning: 'a', evening: 'b', morningUrl: '/a', eveningUrl: '/b' }, ...(everything as object) } as never)
   const suhoor = () => S.suhoorAlerts(slots(NOW.toISOString()), ON, 'ar', RIYADH.timeZone, (d) => alertId(d, 'suhoor'))
-  it('«suhoor» is the last id slot: no earlier kind’s id moves', () => {
-    expect(ALL_KINDS.at(-1)).toBe('suhoor')
-    expect(ALL_KINDS.indexOf('story')).toBe(ALL_KINDS.length - 2)
+  it('«suhoor» the last id slot of its day, then only the seasons’ (B16): no earlier kind’s id moves', () => {
+    // then the seasons' fasting reminder (B16), appended after it: the suhoor's slot and every earlier one unchanged
+    expect(ALL_KINDS.slice(-2)).toEqual(['suhoor', 'fastSeason'])
+    expect(ALL_KINDS.indexOf('story')).toBe(ALL_KINDS.length - 3)
   })
   it('with everything on: no prayer of the floor days leaves for a suhoor, every suhoor of the floor days is in, at most 64', () => {
     const b = base()
