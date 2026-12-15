@@ -133,7 +133,7 @@ describe('3. the engine: «الحبر والورق» from Fajr to Maghrib, «ا�
     expect(src.match(/setTimeout\(/g)).toHaveLength(1)
     expect(src).toMatch(/setTimeout\(then, 400\)/)
     for (const ev of ["'visibilitychange'", "'resume'", "'pageshow'", 'NAVIGATE', "'popstate'", "'hashchange'"]) expect(src).toContain(ev)
-    expect([...src.matchAll(/refresh\('([a-z]+)'\)|look\('([a-z]+)'\)/g)].map((m) => m[1] ?? m[2]).sort()).toEqual(['navigate', 'open', 'resume', 'setting'])
+    expect([...new Set([...src.matchAll(/refresh\('([a-z]+)'\)|look\('([a-z]+)'\)/g)].map((m) => m[1] ?? m[2]))].sort()).toEqual(['navigate', 'open', 'resume', 'setting'])
     // the bars follow: theme-color, color-scheme and the iPhone's status bar
     expect(src).toContain("meta('theme-color')")
     expect(src).toContain("meta('color-scheme')")
@@ -145,8 +145,10 @@ describe('3. the engine: «الحبر والورق» from Fajr to Maghrib, «ا�
 })
 
 describe('3. the choice: one key of its own, and nothing else of the reader’s touched', () => {
-  it('read back safely; the default is today’s style, «مزخرف», with «المظهر» auto', () => {
-    expect(STYLE_DEFAULT).toEqual({ style: 'ornate', appearance: 'auto' })
+  it('read back safely; the default is «حبر» (Talal 10:13), with «المظهر» auto; «مزخرف» kept once chosen', () => {
+    // «حبر» the default since Talal's 10:13 «نفذ 2» (QUEUE 10:18); «مزخرف» kept once chosen
+    expect(STYLE_DEFAULT).toEqual({ style: 'ink', appearance: 'auto' })
+    expect(readStylePrefs('{"style":"ornate","appearance":"auto"}')).toEqual({ style: 'ornate', appearance: 'auto' })
     expect(readStylePrefs(null)).toEqual(STYLE_DEFAULT)
     expect(readStylePrefs('not json')).toEqual(STYLE_DEFAULT)
     expect(readStylePrefs('{"style":"neon","appearance":"dusk"}')).toEqual(STYLE_DEFAULT)
@@ -269,17 +271,34 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
   const TOK = rules(read('web/src/styles/tokens-ink.css'))
   const COMP = rules(read('web/src/theme/ink-components.css'))
   const vars = (sel: string) => TOK.find(([s]) => s === sel)?.[1] ?? {}
-  const DAY = ":root[data-style='ink'][data-ink='day']"
-  const NIGHT = ":root[data-style='ink'][data-ink='night']"
+  const DAY = ":root[data-style='ink']:not([data-ink-home])[data-ink='day']"
+  const NIGHT = ":root[data-style='ink']:not([data-ink-home])[data-ink='night']"
   it('every rule is scoped under the root’s data-style="ink" (or is a class of «حبر»’s own)', () => {
     for (const [sel] of [...TOK, ...COMP]) for (const one of sel.split(',')) expect(one.trim(), sel).toMatch(/^(?::root\[data-style='ink'\]|\.ink-)/)
+  })
+  it('the home and the welcome as they are in both styles: every rule but the bottom bar’s stands aside on data-ink-home (Talal 10:16)', () => {
+    for (const [sel] of [...TOK, ...COMP])
+      for (const one of sel.split(',').map((x) => x.trim()))
+        if (one.startsWith(':root'))
+          expect(one, sel).toMatch(/^:root\[data-style='ink'\](?::not\(\[data-ink-home\]\)| \.v2-nav\b|\[data-ink-home\]\[data-ink='(?:day|night)'\] \.v2-nav$)/)
+    // the bar's own names on the home are the variant's, value for value
+    for (const v of ['day', 'night']) {
+      const bar = vars(`:root[data-style='ink'][data-ink-home][data-ink='${v}'] .v2-nav`)
+      const all = vars(`:root[data-style='ink']:not([data-ink-home])[data-ink='${v}']`)
+      expect(Object.keys(bar).sort(), v).toEqual(['--gold', '--hair', '--muted', '--raised', '--text'])
+      for (const [k, x] of Object.entries(bar)) expect(x, `${v} ${k}`).toBe(all[k])
+    }
+    const rt = read('web/src/theme/ink-runtime.ts')
+    expect(rt).toContain("export const atHome = () => !!document.querySelector('.wl') || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))")
+    // on the home the bars and meta tags are the home's own
+    expect(rt).toMatch(/if \(s\.style !== 'ink' \|\| root\.hasAttribute\('data-ink-home'\)\) \{\n\s+meta\('theme-color'\)\?\.setAttribute\('content', ORIGINAL\.theme\)/)
   })
   it('the day and the night as §2 gives them', () => {
     expect(vars(DAY)).toMatchObject({ '--bg': '#f4efe5', '--raised': '#fbf8f1', '--text': '#17202d', '--muted': '#6b655c', '--gold-dark': '#7e6230', '--gold': '#a3824b', '--hair': 'rgba(23, 32, 45, 0.13)', '--surface': 'rgba(23, 32, 45, 0.035)', '--warn': '#a4472d' })
     expect(vars(NIGHT)).toMatchObject({ '--bg': '#0d1828', '--raised': '#132238', '--text': '#eee6d4', '--muted': '#98a1b3', '--gold-dark': '#cdae72', '--gold': '#cdae72', '--gold-glow': '#e3c68c', '--hair': 'rgba(238, 230, 212, 0.13)', '--surface': 'rgba(238, 230, 212, 0.05)', '--warn': '#e08a6e' })
   })
   it('the existing names mapped: the cards to the ground, no shadow, the button in ink on the ground, the frames a hairline', () => {
-    const map = vars(":root[data-style='ink']")
+    const map = vars(":root[data-style='ink']:not([data-ink-home])")
     for (const k of ['--card', '--field', '--chip', '--icon-btn', '--soft-box']) expect(map[k], k).toBe('var(--bg)')
     for (const k of ['--border', '--hairline', '--gold-line', '--ink-line']) expect(map[k], k).toBe('var(--hair)')
     expect(map['--sh1']).toBe('transparent')
@@ -352,8 +371,8 @@ const EDGE = 20
 describe('6. contrast in both variants: text ≥ 4.5:1, icons ≥ 3:1 (WCAG)', () => {
   const TOK = rules(read('web/src/styles/tokens-ink.css'))
   const get = (sel: string) => TOK.find(([s]) => s === sel)?.[1] ?? {}
-  const DAY = ":root[data-style='ink'][data-ink='day']"
-  const NIGHT = ":root[data-style='ink'][data-ink='night']"
+  const DAY = ":root[data-style='ink']:not([data-ink-home])[data-ink='day']"
+  const NIGHT = ":root[data-style='ink']:not([data-ink-home])[data-ink='night']"
   /** Each variant and light: its grounds, solid (the ground, the raised layer, the track, the chosen surface over the
    *  ground, the warning's tint over the ground, the time's light at its strongest). */
   const variants = () => {

@@ -5,11 +5,11 @@
  * No card with a shadow, no gold frame, no gradient button, no coloured square behind an icon; the gold is one touch. */
 
 /* ---------- The page: the ground and the time's light (§5) ---------- */
-:root[data-style='ink'] {
+:root[data-style='ink']:not([data-ink-home]) {
   background: var(--bg);
 }
-:root[data-style='ink'] body,
-:root[data-style='ink'] .column {
+:root[data-style='ink']:not([data-ink-home]) body,
+:root[data-style='ink']:not([data-ink-home]) .column {
   background: transparent;
 }
 /* The light of the time, behind everything (theme/ink-runtime.ts adds it): a warm glow in the top 300 points by day,
@@ -18,7 +18,7 @@
 .ink-light {
   display: none;
 }
-:root[data-style='ink'] .ink-light {
+:root[data-style='ink']:not([data-ink-home]) .ink-light {
   display: block;
   position: fixed;
   inset: 0;
@@ -28,7 +28,7 @@
     var(--sky) top / 100% 300px no-repeat,
     var(--sky-low, none) bottom / 100% 300px no-repeat;
 }
-:root[data-style='ink'][data-ink='night'] .ink-light {
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .ink-light {
   background:
     var(--sky) top / 100% 330px no-repeat,
     var(--sky-low, none) bottom / 100% 300px no-repeat;
@@ -36,44 +36,44 @@
 .ink-light svg {
   display: none;
 }
-:root[data-style='ink'][data-ink='night'] .ink-light svg {
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .ink-light svg {
   display: block;
   position: absolute;
   inset: 0 0 auto 0;
   width: 100%;
   height: 330px;
 }
-:root[data-style='ink'] .v2-sky {
+:root[data-style='ink']:not([data-ink-home]) .v2-sky {
   visibility: hidden;
 }
 
 /* ---------- The top bar and the section titles ---------- */
 /* The glass bar of the pages under the short sky (v2-shell.css, add249) in «حبر»'s paper or night: the same names,
  * ink on the ground's own glass, a hairline at its foot (night: --text #eee6d4 on #0d1828 at 82 %). */
-:root[data-style='ink'][data-ink='day'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='day'] {
   --bar-tint: rgba(244, 239, 229, 0.86);
   --bar-btn: rgba(23, 32, 45, 0.035);
 }
-:root[data-style='ink'][data-ink='night'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] {
   --bar-tint: rgba(13, 24, 40, 0.86);
   --bar-btn: rgba(238, 230, 212, 0.05);
 }
-:root[data-style='ink'] {
+:root[data-style='ink']:not([data-ink-home]) {
   --bar-line: var(--hair);
   --bar-ink: var(--text);
   --bar-btn-edge: var(--hair);
 }
-:root[data-style='ink'] .topbar,
-:root[data-style='ink'] .sheet-head {
+:root[data-style='ink']:not([data-ink-home]) .topbar,
+:root[data-style='ink']:not([data-ink-home]) .sheet-head {
   background: transparent;
   box-shadow: none;
 }
-:root[data-style='ink'] .sheet-head h2 {
+:root[data-style='ink']:not([data-ink-home]) .sheet-head h2 {
   font-weight: 500;
   font-size: 1rem;
   color: var(--text);
 }
-:root[data-style='ink'] .v2-set-section h3 {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-section h3 {
   margin: 0 0 8px;
   font-size: 0.8125rem;
   font-weight: 500;
@@ -81,51 +81,51 @@
 }
 
 /* ---------- Lists: hairlines instead of cards ---------- */
-:root[data-style='ink'] .v2-set-group,
-:root[data-style='ink'] .list {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group,
+:root[data-style='ink']:not([data-ink-home]) .list {
   background: transparent;
   border: 0;
   border-top: 1px solid var(--hair);
   border-radius: 0;
   box-shadow: none;
 }
-:root[data-style='ink'] .v2-set-row,
-:root[data-style='ink'] .list > li {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-row,
+:root[data-style='ink']:not([data-ink-home]) .list > li {
   min-height: 52px;
   padding-inline: 0;
   border-bottom: 1px solid var(--hair);
 }
-:root[data-style='ink'] .v2-set-row + .v2-set-row,
-:root[data-style='ink'] .v2-set-group > * + * {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-row + .v2-set-row,
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group > * + * {
   border-top: 0;
 }
-:root[data-style='ink'] .v2-set-group > .row:not(.row-seg-only) {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group > .row:not(.row-seg-only) {
   padding-inline: 0;
   border-bottom: 1px solid var(--hair);
 }
-:root[data-style='ink'] .v2-set-group > .v2-set-hint {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group > .v2-set-hint {
   margin-inline: 0;
 }
-:root[data-style='ink'] .v2-set-group .segmented {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group .segmented {
   margin-inline: 0;
 }
-:root[data-style='ink'] .v2-set-value,
-:root[data-style='ink'] .v2-set-end {
+:root[data-style='ink']:not([data-ink-home]) .v2-set-value,
+:root[data-style='ink']:not([data-ink-home]) .v2-set-end {
   color: var(--muted);
 }
 
 /* ---------- The switch: 46 × 28 in a hairline, ink (cream at night) when on, never green ---------- */
-:root[data-style='ink'] .switch {
+:root[data-style='ink']:not([data-ink-home]) .switch {
   width: 46px;
 }
-:root[data-style='ink'] .switch::before {
+:root[data-style='ink']:not([data-ink-home]) .switch::before {
   top: 8px;
   height: 28px;
   border-radius: 14px;
   border: 1px solid var(--hair);
   background: transparent;
 }
-:root[data-style='ink'] .switch::after {
+:root[data-style='ink']:not([data-ink-home]) .switch::after {
   top: 11px;
   inset-inline-start: 3px;
   width: 22px;
@@ -133,30 +133,30 @@
   background: var(--muted);
   opacity: 0.55;
 }
-:root[data-style='ink'] .switch[aria-checked='true']::before {
+:root[data-style='ink']:not([data-ink-home]) .switch[aria-checked='true']::before {
   background: var(--text);
   border-color: var(--text);
 }
-:root[data-style='ink'] .switch[aria-checked='true']::after {
+:root[data-style='ink']:not([data-ink-home]) .switch[aria-checked='true']::after {
   inset-inline-start: 21px;
   background: var(--bg);
   opacity: 1;
 }
 
 /* ---------- Segmented: a hairline of radius 16, the chosen one a light surface ---------- */
-:root[data-style='ink'] .segmented {
+:root[data-style='ink']:not([data-ink-home]) .segmented {
   border: 0;
   background: transparent;
   box-shadow: inset 0 0 0 1px var(--hair);
   border-radius: 16px;
   padding: 0;
 }
-:root[data-style='ink'] .segmented button {
+:root[data-style='ink']:not([data-ink-home]) .segmented button {
   border-radius: 16px;
   color: var(--muted);
   font-weight: 400;
 }
-:root[data-style='ink'] .segmented button[aria-checked='true'] {
+:root[data-style='ink']:not([data-ink-home]) .segmented button[aria-checked='true'] {
   background: var(--surface);
   color: var(--text);
   box-shadow: inset 0 0 0 1px var(--hair);
@@ -164,13 +164,13 @@
 }
 
 /* ---------- Tabs: text alone, the chosen one in ink with a gold line under it ---------- */
-:root[data-style='ink'] [role='tablist'] {
+:root[data-style='ink']:not([data-ink-home]) [role='tablist'] {
   background: transparent;
   box-shadow: inset 0 -1px 0 var(--hair);
   border: 0;
   border-radius: 0;
 }
-:root[data-style='ink'] [role='tab'] {
+:root[data-style='ink']:not([data-ink-home]) [role='tab'] {
   background: transparent;
   border: 0;
   border-radius: 0;
@@ -178,7 +178,7 @@
   color: var(--muted);
   font-weight: 400;
 }
-:root[data-style='ink'] [role='tab'][aria-selected='true'] {
+:root[data-style='ink']:not([data-ink-home]) [role='tab'][aria-selected='true'] {
   background: transparent;
   color: var(--text);
   font-weight: 500;
@@ -186,8 +186,8 @@
 }
 
 /* ---------- Chips: 34 drawn (44 touched), a hairline; the chosen one framed in ink ---------- */
-:root[data-style='ink'] .chip,
-:root[data-style='ink'] .v2-chip {
+:root[data-style='ink']:not([data-ink-home]) .chip,
+:root[data-style='ink']:not([data-ink-home]) .v2-chip {
   position: relative;
   min-height: 34px;
   border: 0;
@@ -197,15 +197,15 @@
   color: var(--muted);
   font-weight: 400;
 }
-:root[data-style='ink'] .chip::after,
-:root[data-style='ink'] .v2-chip::after {
+:root[data-style='ink']:not([data-ink-home]) .chip::after,
+:root[data-style='ink']:not([data-ink-home]) .v2-chip::after {
   content: '';
   position: absolute;
   inset: -5px 0;
 }
-:root[data-style='ink'] .v2-chip.is-on,
-:root[data-style='ink'] .chip[aria-pressed='true'],
-:root[data-style='ink'] .chip[aria-checked='true'] {
+:root[data-style='ink']:not([data-ink-home]) .v2-chip.is-on,
+:root[data-style='ink']:not([data-ink-home]) .chip[aria-pressed='true'],
+:root[data-style='ink']:not([data-ink-home]) .chip[aria-checked='true'] {
   background: transparent;
   border: 0;
   box-shadow: inset 0 0 0 1px var(--text);
@@ -214,7 +214,7 @@
 }
 
 /* ---------- Buttons: one filled pill of one colour, a hairline for the second, a hairline under a text link ---------- */
-:root[data-style='ink'] .btn {
+:root[data-style='ink']:not([data-ink-home]) .btn {
   border: 0;
   background: transparent;
   box-shadow: inset 0 0 0 1px var(--hair);
@@ -222,7 +222,7 @@
   color: var(--text);
   font-weight: 500;
 }
-:root[data-style='ink'] .btn-primary {
+:root[data-style='ink']:not([data-ink-home]) .btn-primary {
   min-height: 48px;
   border: 0;
   background: var(--text);
@@ -230,52 +230,52 @@
   box-shadow: none;
   font-weight: 500;
 }
-:root[data-style='ink'] .text-link {
+:root[data-style='ink']:not([data-ink-home]) .text-link {
   color: var(--text);
   text-decoration: none;
   border-bottom: 1px solid var(--hair);
 }
-:root[data-style='ink'] .pill,
-:root[data-style='ink'] .icon-btn {
+:root[data-style='ink']:not([data-ink-home]) .pill,
+:root[data-style='ink']:not([data-ink-home]) .icon-btn {
   border: 0;
   background: transparent;
   box-shadow: none;
   color: var(--text);
 }
-:root[data-style='ink'] .pill {
+:root[data-style='ink']:not([data-ink-home]) .pill {
   box-shadow: inset 0 0 0 1px var(--hair);
 }
 
 /* ---------- Icons: line icons of 1.4 in ink or muted, nothing behind them ---------- */
-:root[data-style='ink'] .icon-btn svg,
-:root[data-style='ink'] .v2-set-end svg,
+:root[data-style='ink']:not([data-ink-home]) .icon-btn svg,
+:root[data-style='ink']:not([data-ink-home]) .v2-set-end svg,
 :root[data-style='ink'] .v2-nav svg,
-:root[data-style='ink'] .v2-act svg {
+:root[data-style='ink']:not([data-ink-home]) .v2-act svg {
   stroke-width: 1.4;
 }
-:root[data-style='ink'] .v2-act {
+:root[data-style='ink']:not([data-ink-home]) .v2-act {
   background: transparent;
   box-shadow: none;
 }
 
 /* ---------- Sheets and the composer: the raised layer, radius 28 on top, a hairline and one soft shadow ---------- */
-:root[data-style='ink'] dialog.sheet,
-:root[data-style='ink'] dialog.v2-sheet {
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet {
   background: var(--raised);
   border-radius: 28px 28px 0 0;
   box-shadow:
     inset 0 1px 0 var(--hair),
     0 10px 30px rgba(0, 0, 0, 0.08);
 }
-:root[data-style='ink'] dialog.sheet .v2-set-group,
-:root[data-style='ink'] dialog.sheet .segmented button[aria-checked='false'] {
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .v2-set-group,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .segmented button[aria-checked='false'] {
   background: transparent;
 }
-:root[data-style='ink'] dialog.sheet::backdrop,
-:root[data-style='ink'] dialog.v2-sheet::backdrop {
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet::backdrop,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet::backdrop {
   background: rgba(10, 15, 25, 0.28);
 }
-:root[data-style='ink'] .v2-sheet-handle {
+:root[data-style='ink']:not([data-ink-home]) .v2-sheet-handle {
   background: var(--hair);
 }
 
@@ -362,29 +362,29 @@
 }
 
 /* ---------- The type scale (§3): headings and reading text in Markazi; the interface stays Plex ---------- */
-:root[data-style='ink'] .ink-h1 {
+:root[data-style='ink']:not([data-ink-home]) .ink-h1 {
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 2.125rem;
   line-height: 1.25;
 }
-:root[data-style='ink'] .ink-h2 {
+:root[data-style='ink']:not([data-ink-home]) .ink-h2 {
   font-family: var(--font-display);
   font-weight: 600;
   font-size: 1.75rem;
   line-height: 1.25;
 }
-:root[data-style='ink'] .ink-read {
+:root[data-style='ink']:not([data-ink-home]) .ink-read {
   font-family: var(--font-display);
   font-size: 1.375rem;
   line-height: 1.65;
 }
 
 /* ---------- The reciters' real photos: a circle with a thin gold ring at 40% ---------- */
-:root[data-style='ink'] .rd-avatar.has-photo {
+:root[data-style='ink']:not([data-ink-home]) .rd-avatar.has-photo {
   border: 0;
   box-shadow: 0 0 0 1px rgba(163, 130, 75, 0.4);
 }
-:root[data-style='ink'][data-ink='night'] .rd-avatar.has-photo {
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rd-avatar.has-photo {
   box-shadow: 0 0 0 1px rgba(205, 174, 114, 0.4);
 }

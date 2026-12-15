@@ -475,9 +475,11 @@ describe('«حبر»: «نمط التصميم» and «المظهر» in «عام
         for (const q of [part.title, ...(part.value ? [part.value] : []), ...part.words])
           expect(Q.searchRows(all, q).map((h) => h.row.key), `${lang} ${key} «${q}»`).toContain(key)
       }
-      // B21's suggestions lead to their own rows, never to these two
-      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(all, w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('style')
-      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(all, w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('appearance')
+      // B21's suggestions lead to their own rows: never to these two by their words (the automatic choice's value, «تلقائي مع
+      // الفجر والمغرب», is found by «الفجر» as any value is)
+      const bare = SP.buildRows({ lang, t: STRINGS[lang], settings: { ...(SETTINGS as object), lang, content: lang } as never, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink: { style: { ...ink.style, value: '' }, appearance: { ...ink.appearance, value: undefined } } })
+      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(Object.values(bare), w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('style')
+      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(Object.values(bare), w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('appearance')
     }
     const ar = inkSearch('ar')
     for (const [q, key] of [['النمط', 'style'], ['المظهر', 'appearance'], ['ليلي', 'appearance'], ['نهاري', 'appearance'], ['حبر', 'style'], ['مزخرف', 'style']] as const)

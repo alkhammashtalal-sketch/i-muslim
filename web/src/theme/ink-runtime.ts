@@ -1,8 +1,9 @@
 // «حبر» on the page (relay/w1/topics/design-system-ink.md §5; QUEUE 15 Dec 03:45 §2), loaded by main.tsx only in a
 // build with VITE_THEME_INK=on. It marks the root with the reader's style (data-style="ornate" | "ink"); with «حبر» it
 // loads its style sheets and font (ink-styles.ts) and sets the variant and the time's light (data-ink, data-ink-light),
-// the page's color-scheme and theme-color, and the iPhone's status bar. With «مزخرف», the default, nothing on the page
-// changes: no style sheet, no attribute a rule reads, the bars as they were.
+// the page's color-scheme and theme-color, and the iPhone's status bar. «حبر» is the default (Talal 15 Dec 10:13 «نفذ 2»);
+// with «مزخرف», chosen, nothing on the page changes: no style sheet, no attribute a rule reads, the bars as they were.
+// The home and the welcome keep their look in both (atHome below).
 // The switch looks again only on the app's opening, its return from the background, a move between screens, or a change
 // of «نمط التصميم» / «المظهر»: never on a timer, so the page does not change while it is read (ink-engine.ts).
 import { dayObject, timesOf } from '../daily/prayer'
@@ -81,20 +82,36 @@ function statusBar(night: boolean | null) {
   void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: night ? Style.Dark : Style.Light })).catch(() => undefined)
 }
 
+/** The home and the welcome keep their look in both styles (Talal 15 Dec 10:16 «لا خل الرأيسية مثل ما هي»; CLAUDE.md §8's
+ *  first-screen lock): the welcome page wherever it shows, and the home («يومك», the path «/» with no screen in its
+ *  hash). There the root carries data-ink-home, and every rule of «حبر» but the bottom bar's stands aside
+ *  (tokens-ink.css, ink-components.css); the bars and the meta tags are the home's own. */
+export const atHome = () => !!document.querySelector('.wl') || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))
+function markHome(): boolean {
+  const root = document.documentElement
+  const home = atHome()
+  if (home === root.hasAttribute('data-ink-home')) return false
+  root.toggleAttribute('data-ink-home', home)
+  return true
+}
+
 export function applyInk(s: InkState) {
   const root = document.documentElement
   root.dataset.style = s.style
   if (s.style !== 'ink') {
     delete root.dataset.ink
     delete root.dataset.inkLight
+  } else {
+    lightLayer()
+    root.dataset.ink = s.variant
+    root.dataset.inkLight = s.light
+  }
+  if (s.style !== 'ink' || root.hasAttribute('data-ink-home')) {
     meta('theme-color')?.setAttribute('content', ORIGINAL.theme)
     meta('color-scheme')?.setAttribute('content', ORIGINAL.scheme)
     statusBar(null)
     return
   }
-  lightLayer()
-  root.dataset.ink = s.variant
-  root.dataset.inkLight = s.light
   meta('theme-color')?.setAttribute('content', themeColorOf(s))
   meta('color-scheme')?.setAttribute('content', s.variant === 'night' ? 'dark' : 'light')
   statusBar(s.variant === 'night')
@@ -115,10 +132,27 @@ export async function startInk(): Promise<void> {
   })
   started = sw
   if (loadStylePrefs().style === 'ink') await loadInkStyles().catch(() => undefined)
+  markHome()
   sw.refresh('open')
+  // the home's mark moves with the screen (a move, a return, the welcome gone); the shown state is put again only then
+  const turn = (reason: Reason) => {
+    const moved = markHome()
+    sw.refresh(reason)
+    const shown = sw.shown()
+    if (moved && shown) applyInk(shown)
+  }
   const look = (reason: Reason) => () => {
-    if (loadStylePrefs().style === 'ink') void loadInkStyles().then(() => sw.refresh(reason), () => sw.refresh(reason))
-    else sw.refresh(reason)
+    if (loadStylePrefs().style === 'ink') void loadInkStyles().then(() => turn(reason), () => turn(reason))
+    else turn(reason)
+  }
+  // the welcome over another screen: that screen's look once it has gone
+  if (document.querySelector('.wl')) {
+    const mo = new MutationObserver(() => {
+      if (document.querySelector('.wl')) return
+      mo.disconnect()
+      look('navigate')()
+    })
+    mo.observe(document.body, { childList: true, subtree: true })
   }
   const resume = look('resume')
   document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && resume())

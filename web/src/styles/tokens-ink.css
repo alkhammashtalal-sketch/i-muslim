@@ -6,7 +6,7 @@
  * Contrast (WCAG): every text on every background here, and on the time's light, ≥ 4.5:1; every icon ≥ 3:1
  * (worker/test/ink-foundation-140.test.ts reads this file). The ornament gold (--gold) is never text. */
 
-:root[data-style='ink'][data-ink='day'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='day'] {
   --bg: #f4efe5;
   /* the raised layer: the bottom sheets and the composer only */
   --raised: #fbf8f1;
@@ -32,14 +32,14 @@
   --sky: radial-gradient(85% 100% at 50% 0%, rgba(236, 221, 190, 0.32), rgba(244, 239, 229, 0) 72%);
   color-scheme: light;
 }
-:root[data-style='ink'][data-ink='day'][data-ink-light='fajr'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='day'][data-ink-light='fajr'] {
   --sky: radial-gradient(85% 100% at 50% 0%, rgba(214, 222, 226, 0.45), rgba(244, 239, 229, 0) 72%);
 }
-:root[data-style='ink'][data-ink='day'][data-ink-light='asr'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='day'][data-ink-light='asr'] {
   --sky: radial-gradient(85% 100% at 50% 0%, rgba(232, 206, 160, 0.38), rgba(244, 239, 229, 0) 72%);
 }
 
-:root[data-style='ink'][data-ink='night'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] {
   --bg: #0d1828;
   --raised: #132238;
   --text: #eee6d4;
@@ -64,18 +64,18 @@
   color-scheme: dark;
 }
 /* the deeper night after its first half, and «السحر» with a faint light from below */
-:root[data-style='ink'][data-ink='night'][data-ink-light='late'],
-:root[data-style='ink'][data-ink='night'][data-ink-light='sahar'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'][data-ink-light='late'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'][data-ink-light='sahar'] {
   --bg: #0a1322;
   --fade: rgba(10, 19, 34, 0);
   --sky: radial-gradient(120% 100% at 50% 0%, #14213b, rgba(10, 19, 34, 0) 72%);
 }
-:root[data-style='ink'][data-ink='night'][data-ink-light='sahar'] {
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'][data-ink-light='sahar'] {
   --sky-low: radial-gradient(120% 100% at 50% 100%, rgba(120, 138, 176, 0.16), rgba(10, 19, 34, 0) 70%);
 }
 
 /* The names tokens.css gives, each to its role in §2 (both variants). */
-:root[data-style='ink'] {
+:root[data-style='ink']:not([data-ink-home]) {
   --card: var(--bg);
   --field: var(--bg);
   --chip: var(--bg);
@@ -108,4 +108,22 @@
   --ink-line: var(--hair);
   --focus: var(--text);
   --font-display: 'Markazi Text', var(--font-ui);
+}
+
+/* The home and the welcome stay as they are in both styles (Talal 15 Dec 10:16 «لا خل الرأيسية مثل ما هي»; CLAUDE.md
+ * §8's first-screen lock): there the root carries data-ink-home (ink-runtime.ts) and none of the blocks above apply.
+ * The bottom bar alone follows the chosen style there (ink-components.css), with these few names on itself. */
+:root[data-style='ink'][data-ink-home][data-ink='day'] .v2-nav {
+  --raised: #fbf8f1;
+  --text: #17202d;
+  --muted: #6b655c;
+  --gold: #a3824b;
+  --hair: rgba(23, 32, 45, 0.13);
+}
+:root[data-style='ink'][data-ink-home][data-ink='night'] .v2-nav {
+  --raised: #132238;
+  --text: #eee6d4;
+  --muted: #98a1b3;
+  --gold: #cdae72;
+  --hair: rgba(238, 230, 212, 0.13);
 }

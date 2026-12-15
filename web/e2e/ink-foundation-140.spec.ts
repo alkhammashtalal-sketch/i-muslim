@@ -1,16 +1,19 @@
 // «حبر»'s foundation (relay/w1/topics/design-system-ink.md §7, steps 1 and 7; QUEUE 15 Dec 03:45 §2 and §4), in Chrome at
 // the iPhone 17 Pro Max's and the SE's sizes (Playwright, not the simulator: so named in the shots, «ليس محاكي»), in
 // Arabic and English, by day (11:00) and by night (22:00) in Riyadh:
-//   1 the main screens with the style left at its default look exactly as a build without VITE_THEME_INK: a run on that
-//     build (INK_MODE=off) records them into INK_BASE, and the run on the build with the flag (INK_MODE=on) finds each
-//     shot byte for byte the same (but the settings and «المصادر والشكر», where the flag adds its rows), with no «حبر»
-//     style sheet or font loaded;
+//   1 the main screens with «مزخرف» chosen look exactly as a build without VITE_THEME_INK: a run on that build
+//     (INK_MODE=off) records them into INK_BASE, and the run on the build with the flag (INK_MODE=on) finds each shot
+//     byte for byte the same (but the settings and «المصادر والشكر», where the flag adds its rows), with no «حبر» style
+//     sheet or font loaded;
+//   1b «حبر» the default (Talal 15 Dec 10:13): a reader with no choice kept opens in it; and the home in «حبر» is the home
+//     in «مزخرف», pixel for pixel but the bottom bar (Talal 10:16 «لا خل الرأيسية مثل ما هي»), by day and by night;
 //   2 every main screen in both styles × day and night, with the root's marks, the page's colour, theme-color and
 //     color-scheme as the variant asks, the time's light behind the page;
 //   3 «نمط التصميم» and «المظهر» in the settings: the two cards, the four choices, the style applied at once, and only
 //     muslim.style.v1 written;
 //   4 no change while reading: Maghrib passes with the page open and nothing moves; the next screen is night.
-// SHOTS=<dir> saves the scenes of 2 and 3.
+// SHOTS=<dir> saves the scenes of 1b, 2 and 3. The first screens' lock (e2e/v2-0072-first-screen-lock.spec.ts) runs on
+// the build with the flag as it is, with «حبر» the default.
 //   cd web && npx vite build --mode native --outDir <off> && npx vite preview --mode native --outDir <off> --port <p1>
 //   BASE_URL=http://localhost:<p1> INK_MODE=off INK_BASE=<dir> npx playwright test e2e/ink-foundation-140.spec.ts --project=mobile
 //   cd web && VITE_THEME_INK=on npx vite build --mode native --outDir <on> && npx vite preview --mode native --outDir <on> --port <p2>
@@ -38,7 +41,8 @@ const LANGS = ['ar', 'en'] as const
 /** The main screens: the path, and for the settings the sheet opened over the home. */
 const SCREENS: [key: string, path: string][] = [
   ['home', '/'],
-  ['settings', '/'],
+  // the settings over the library: over the home they keep the home's look
+  ['settings', '/books'],
   ['library', '/books'],
   ['quran', '/quran'],
   ['sura', '/quran/36'],
@@ -103,6 +107,7 @@ const root = (page: Page) =>
   page.evaluate(() => ({
     style: document.documentElement.dataset.style ?? null,
     ink: document.documentElement.dataset.ink ?? null,
+    home: document.documentElement.hasAttribute('data-ink-home'),
     light: document.documentElement.dataset.inkLight ?? null,
     bg: getComputedStyle(document.documentElement).backgroundColor,
     theme: document.querySelector('meta[name="theme-color"]')?.getAttribute('content') ?? null,
@@ -163,13 +168,13 @@ async function pixels(page: Page, a: Buffer, b: Buffer) {
   )
 }
 
-test('1. the style left at its default: every main screen as a build without the flag, byte for byte or within the rasteriser\'s noise', async ({ page }) => {
+test('1. «مزخرف» chosen: every main screen as a build without the flag, byte for byte or within the rasteriser\'s noise', async ({ page }) => {
   test.skip(!BASE, 'INK_BASE: the folder of the flag-off shots')
   const differ: string[] = []
   for (const d of DEVICES)
     for (const lang of LANGS)
       for (const [key, route] of SCREENS) {
-        await open(page, d, lang, 'day', route)
+        await open(page, d, lang, 'day', route, MODE === 'on' ? { style: 'ornate' } : {})
         if (key === 'settings') await openSettings(page)
         const name = `${d.key}-${lang}-${key}`
         const r = await root(page)
@@ -198,6 +203,34 @@ test('1. the style left at its default: every main screen as a build without the
   expect(differ).toEqual([])
 })
 
+test('1b. «حبر» the default; the home in «حبر» is the home in «مزخرف» but the bottom bar, by day and by night', async ({ page }) => {
+  test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
+  const differ: string[] = []
+  for (const d of DEVICES)
+    for (const lang of LANGS)
+      for (const at of ['day', 'night'] as const) {
+        // no choice kept: «حبر»
+        await open(page, d, lang, at, '/books')
+        expect(await page.evaluate(() => document.documentElement.dataset.style), `${d.key} ${lang} ${at}`).toBe('ink')
+        const shots: Buffer[] = []
+        for (const style of ['ink', 'ornate'] as const) {
+          await open(page, d, lang, at, '/', style === 'ink' ? {} : { style })
+          const name = `${d.key}-${lang}-home-${style}-${at}`
+          const r = await root(page)
+          expect(r.style, name).toBe(style)
+          // the home's mark, its own bars and meta tags, and no light of «حبر» behind it
+          if (style === 'ink') expect(r, name).toMatchObject({ home: true, theme: '#9FC0E8', scheme: 'light' })
+          if (style === 'ink') expect(await page.locator('body > .ink-light').evaluate((e) => getComputedStyle(e).display), name).toBe('none')
+          shots.push(await page.screenshot({ animations: 'disabled', caret: 'hide', mask: [page.locator('.v2-nav')], maskColor: '#FF00FF' }))
+          await shot(page, name)
+        }
+        if (shots[0].equals(shots[1])) continue
+        const px = await pixels(page, shots[1], shots[0])
+        if (px.size || px.over > px.all * NOISE || px.far > px.all * FAR) differ.push(`${d.key}-${lang}-${at} ${JSON.stringify(px)}`)
+      }
+  expect(differ).toEqual([])
+})
+
 test('2. every main screen in both styles, by day and by night (ليس محاكي)', async ({ page }) => {
   test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
   const want = {
@@ -214,8 +247,10 @@ test('2. every main screen in both styles, by day and by night (ليس محاك�
             const name = `${d.key}-${lang}-${key}-${style}-${at}`
             const r = await root(page)
             expect(r.style, name).toBe(style)
-            if (style === 'ink') {
-              expect(r, name).toMatchObject({ ink: at, light: want[at].light, bg: want[at].bg, theme: want[at].theme, scheme: want[at].scheme, inkSheets: true })
+            // the home keeps its look (1b): its mark, its own bars
+            if (style === 'ink' && key === 'home') expect(r, name).toMatchObject({ ink: at, home: true, theme: '#9FC0E8', inkSheets: true })
+            else if (style === 'ink') {
+              expect(r, name).toMatchObject({ ink: at, home: false, light: want[at].light, bg: want[at].bg, theme: want[at].theme, scheme: want[at].scheme, inkSheets: true })
               expect(await page.locator('body > .ink-light').count(), name).toBe(1)
               // nothing wider than the screen
               expect(await page.evaluate(() => document.documentElement.scrollWidth), name).toBeLessThanOrEqual(d.w)
@@ -224,27 +259,21 @@ test('2. every main screen in both styles, by day and by night (ليس محاك�
           }
 })
 
-test('3. «نمط التصميم» and «المظهر»: the cards, the four choices, at once, and only muslim.style.v1 written', async ({ page }) => {
+test('3. «نمط التصميم» and «المظهر»: «حبر» the default, the cards, the four choices, at once, and only muslim.style.v1 written', async ({ page }) => {
   test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
   for (const d of DEVICES)
     for (const lang of LANGS) {
-      await open(page, d, lang, 'day', '/')
+      await open(page, d, lang, 'day', '/books')
       await openSettings(page)
       const block = page.getByTestId('style-settings')
       await block.scrollIntoViewIfNeeded()
       await expect(block.getByRole('radio')).toHaveCount(2)
-      await expect(block.locator('[data-style-choice="ornate"]')).toHaveAttribute('aria-checked', 'true')
-      // «المظهر» shows with «حبر» only
-      await expect(block.locator('[data-appearance]')).toHaveCount(0)
-      await shot(page, `${d.key}-${lang}-style-settings-ornate`)
-      const before = await page.evaluate(() => Object.fromEntries(Object.keys(localStorage).map((k) => [k, localStorage.getItem(k)])))
-      await block.locator('[data-style-choice="ink"]').click()
-      await expect.poll(() => page.evaluate(() => document.documentElement.dataset.style)).toBe('ink')
+      // no choice kept: «حبر», with «المظهر» and its four choices, the automatic one chosen
       await expect(block.locator('[data-style-choice="ink"]')).toHaveAttribute('aria-checked', 'true')
       await expect(block.locator('[data-appearance]')).toHaveCount(4)
       await expect(block.locator('[data-appearance="auto"]')).toHaveAttribute('aria-checked', 'true')
+      const before = await page.evaluate(() => Object.fromEntries(Object.keys(localStorage).map((k) => [k, localStorage.getItem(k)])))
       await page.waitForTimeout(400)
-      await block.scrollIntoViewIfNeeded()
       await shot(page, `${d.key}-${lang}-style-settings-ink-day`)
       await block.locator('[data-appearance="night"]').click()
       await expect.poll(() => page.evaluate(() => document.documentElement.dataset.ink)).toBe('night')
@@ -254,12 +283,20 @@ test('3. «نمط التصميم» and «المظهر»: the cards, the four cho
       await block.locator('[data-appearance="day"]').click()
       await expect.poll(() => page.evaluate(() => document.documentElement.dataset.ink)).toBe('day')
       await block.locator('[data-appearance="auto"]').click()
+      // «مزخرف» chosen: at once, and «المظهر» goes with «حبر»
       await block.locator('[data-style-choice="ornate"]').click()
       await expect.poll(() => page.evaluate(() => document.documentElement.dataset.style)).toBe('ornate')
+      await expect(block.locator('[data-style-choice="ornate"]')).toHaveAttribute('aria-checked', 'true')
+      await expect(block.locator('[data-appearance]')).toHaveCount(0)
+      await page.waitForTimeout(400)
+      await block.scrollIntoViewIfNeeded()
+      await shot(page, `${d.key}-${lang}-style-settings-ornate`)
+      await block.locator('[data-style-choice="ink"]').click()
+      await expect.poll(() => page.evaluate(() => document.documentElement.dataset.style)).toBe('ink')
       const after = await page.evaluate(() => Object.fromEntries(Object.keys(localStorage).map((k) => [k, localStorage.getItem(k)])))
       const changed = [...new Set([...Object.keys(before), ...Object.keys(after)])].filter((k) => before[k] !== after[k] && /^(i?muslim\.|ask\.pending)/.test(k))
       expect(changed).toEqual(['muslim.style.v1'])
-      expect(JSON.parse(after['muslim.style.v1']!)).toEqual({ style: 'ornate', appearance: 'auto' })
+      expect(JSON.parse(after['muslim.style.v1']!)).toEqual({ style: 'ink', appearance: 'auto' })
     }
 })
 
