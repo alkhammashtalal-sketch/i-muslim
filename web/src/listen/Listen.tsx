@@ -7,7 +7,7 @@
 //                 when the device has a voice for that language (else, once, «ثبّت صوت <اللغة> من الإعدادات»).
 //   <NameListen>  the slot for the names card and page: «استمع» under the name, by the recitation of its ayah, only
 //                 when the name is a word of that ayah (name-word.ts); otherwise nothing.
-import { useEffect, useId, useMemo, useState, type ReactNode } from 'react'
+import { createContext, useContext, useEffect, useId, useMemo, useState, type Context, type ReactNode } from 'react'
 import { STRINGS, isLang, useI18n } from '../i18n'
 import { hasRecitation, parseAyahId, playableOffline, prime, stop as stopRecitation, useOnline, useRecitation } from '../quran/recitation'
 import { RECITATION } from '../quran/recitation-strings'
@@ -18,6 +18,17 @@ import { speakableText, type SpeakGuard, type SpeakRole } from './guard'
 import { nameInAyah } from './name-word'
 import { LISTEN } from './strings'
 import './listen.css'
+
+/** «اسأل» in the premium design (B19, v2/polish/ask/AskPremium.tsx provides it per turn): `save` is the turn's «احفظ /
+ *  حُفظت» in the answer's row of actions (item 9, components/Cards.tsx); `listenAyah` the ayah's recitation reads «استمع
+ *  للآية» in its own line (item 6, ListenAyah below). Made only in a build with VITE_POLISH_ASK=on, and reached there as
+ *  ListenAyah.askCard (AskCardHost): off, it is the literal null, every read folds away with it, and the module's exports
+ *  and both components compile exactly as before. */
+export type AskCardCtx = { save: ReactNode; listenAyah: true }
+const AskPremiumCard = import.meta.env.VITE_POLISH_ASK === 'on' ? createContext<AskCardCtx | null>(null) : null
+/** How the premium page and the card reach the context: `(ListenAyah as AskCardHost).askCard` (no export of its own,
+ *  so a build without the switch has this module's exports as before). */
+export type AskCardHost = { askCard?: Context<AskCardCtx | null> }
 
 function IcSpeaker() {
   return (
@@ -240,6 +251,9 @@ export function ListenAyah({ id, to, meaning, className }: { id: string; to?: nu
   const noteId = useId()
   const a = parseAyahId(id)
   const uiDir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+  // «اسأل» in the premium design (B19 item 6): the answer's ayah reads «استمع للآية» in its own row. Read only behind the
+  // switch: off, P is the literal null and the label is as it was, byte for byte.
+  const P = import.meta.env.VITE_POLISH_ASK === 'on' && AskPremiumCard ? useContext(AskPremiumCard) : null
   if (!a) return null
   const last = to && to >= a.aya ? to : a.aya
   const recite = hasRecitation(a.sura)
@@ -248,13 +262,15 @@ export function ListenAyah({ id, to, meaning, className }: { id: string; to?: nu
   return (
     <div className={`hear-block ${className ?? ''}`.trim()}>
       <ListenRow dir="rtl">
-        {recite && <ReciteButton sura={a.sura} from={a.aya} to={last} label={both ? s.listenAyah : s.listen} aria={s.ariaRecite} uiDir={uiDir} noteId={noteId} />}
+        {recite && <ReciteButton sura={a.sura} from={a.aya} to={last} label={P ? s.listenAyah : both ? s.listenAyah : s.listen} aria={s.ariaRecite} uiDir={uiDir} noteId={noteId} />}
         {both && <SpeakButton text={meaning!.text} lang={meaning!.lang} role="meaning" guard={{ ayat: meaning!.ayah ? [meaning!.ayah] : [] }} label={s.listenMeaning} uiDir={uiDir} />}
       </ListenRow>
       {recite && <ReciteNotes sura={a.sura} from={a.aya} to={last} id={noteId} />}
     </div>
   )
 }
+// the context above on ListenAyah, in a build with VITE_POLISH_ASK=on only (AskCardHost)
+if (import.meta.env.VITE_POLISH_ASK === 'on') Object.assign(ListenAyah, { askCard: AskPremiumCard })
 
 /** The names' slot (§4): «استمع» under the name, by the recitation of the ayah shown with it, when the name is a word of
  *  that ayah; otherwise nothing. The names card and page place it where their design puts it. */

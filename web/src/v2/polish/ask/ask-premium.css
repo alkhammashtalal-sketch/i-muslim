@@ -1,0 +1,960 @@
+/* «اسأل» in the premium design (relay/w1/topics/ask-premium.md B19, addenda 19:05 and 19:15; the board
+ * design-audit/ask/models_ask.html version 'd'), read only with AskPremium.tsx's lazy chunk in a build with
+ * VITE_POLISH_ASK=on; never in a build without it. On the premium pages' paper, frame and header
+ * (polish/empty/premium-empty.css, polish/header/painted-header.css). The answer's own cards keep their content and their
+ * order: only their look changes here, scoped to `.ak`. Sizes in rem so the phone's text size reaches every text; 13 px
+ * the smallest text, 44 px the smallest target; the lapis on the paper 10.6:1, the muted 5.6:1, the dark gold 5.3:1 (AA).
+ * By night the page is the lapis sky (CLAUDE.md §8, add-on 0072-add283): outside the frames the paper's colour, inside the
+ * framed paper the day's ink, as a lit page. Motion on G4's tokens (≤ 200 ms); with «تقليل الحركة» a fade or nothing, and
+ * the search's star turns 45° in 160 ms at each step of the server and never spins (still with «تقليل الحركة»). */
+
+.ak {
+  --ak-lapis-g: linear-gradient(180deg, #27498a, #1b3463);
+  --ak-paper-g: linear-gradient(180deg, #fffaf0, #f6ecd4);
+  /* the page a screen high at least, so the box sits at the screen's foot under a short conversation */
+  display: flex;
+  flex-direction: column;
+}
+.ak > * {
+  flex-shrink: 0;
+}
+.ak-main {
+  flex: 1 0 auto;
+  display: flex;
+  flex-direction: column;
+  padding-top: 14px;
+  padding-inline: 16px;
+}
+/* a conversation: the box at the screen's foot, nothing under it but the safe area (no bar of tabs there) */
+.ak:not(.is-start) .pe-main {
+  padding-bottom: 0;
+}
+
+/* ── the head's bar: the language's pill at its start, «محادثة جديدة» and the settings at its end ── */
+.ak-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid rgba(246, 231, 189, 0.5);
+  border-radius: 22px;
+  background: rgba(10, 20, 50, 0.4);
+  color: #f6e7bd;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.ak-pill svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+.ak-hacts {
+  display: inline-flex;
+  gap: 8px;
+}
+.ak-hbtn {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(10, 20, 50, 0.3);
+  color: #f6e7bd;
+  cursor: pointer;
+}
+.ak-hbtn svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* ── no connection: one calm paper line under the head (item د) ── */
+.ak-offbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  margin: 0 0 12px;
+  padding: 0 14px;
+  border-radius: 20px;
+  background: #fbeee2;
+  box-shadow: inset 0 0 0 1px rgba(160, 80, 40, 0.35);
+  color: #7a3b1e;
+  font-size: 0.84375rem;
+  font-weight: 700;
+  text-align: center;
+}
+.ak-offbar svg {
+  flex: none;
+}
+
+/* ── the start screen (19:15): no image and no frame over it ── */
+.ak-hero {
+  padding: 22px 0 10px;
+  text-align: center;
+}
+.ak-orn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 40px;
+}
+.ak-orn i {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c9a24a);
+}
+.ak-orn i:last-child {
+  background: linear-gradient(90deg, #c9a24a, transparent);
+}
+.ak-orn svg {
+  flex: none;
+}
+.ak-wt {
+  margin: 12px 0 0;
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.6875rem;
+  line-height: 1.6;
+  color: var(--pe-lapis);
+  white-space: nowrap;
+  overflow: hidden;
+}
+.ak-wt.is-wrap {
+  white-space: normal;
+  text-wrap: balance;
+}
+.ak-ws {
+  margin: 4px 6px 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--pe-ink);
+}
+.ak-h {
+  margin: 18px 2px 10px;
+}
+.ak-sgs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.ak-sg {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 52px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--ak-paper-g);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #1d1914;
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: start;
+  cursor: pointer;
+}
+.ak-sg svg {
+  flex: none;
+}
+.ak-sg:disabled {
+  opacity: 0.6;
+}
+.ak-rch {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.ak-rch .ak-h {
+  flex: 1;
+}
+.ak-clr {
+  min-height: 44px;
+  margin-top: 8px;
+  padding: 0 10px;
+  border: 0;
+  background: none;
+  color: var(--pe-lapis);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ak-rcs {
+  margin: 0;
+  padding: 2px 6px;
+  list-style: none;
+}
+.ak-rcs > li + li {
+  border-top: 1px solid rgba(201, 162, 74, 0.4);
+}
+.ak-rc,
+.ak-svd {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 56px;
+  padding: 10px 0;
+  border: 0;
+  background: none;
+  color: #1d1914;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.ak-rci {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, #fffaf0, #f1e2bd);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #8a6420;
+}
+.ak-rct {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.ak-rct b {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #1d1914;
+}
+.ak-rct i {
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #5f574b;
+}
+.ak-chev {
+  display: grid;
+  flex: none;
+  color: #8a6420;
+}
+[dir='ltr'] .ak-chev svg {
+  transform: scaleX(-1);
+}
+.ak-priv {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 6px;
+  margin: 14px 4px 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--pe-muted);
+  text-align: center;
+}
+.ak-priv svg {
+  flex: none;
+  margin-top: 3px;
+}
+
+/* ── the box: paper with a gold rim, the send button lapis (item 10); at the page's foot in a conversation, in the
+ *    page's flow on the start screen ── */
+.ak-composer {
+  position: sticky;
+  bottom: 0;
+  z-index: 2;
+  margin: auto -16px 0;
+  padding: 10px 16px calc(8px + env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, rgba(243, 233, 210, 0), #f3e9d2 30%);
+}
+.ak[data-light='night'] .ak-composer {
+  background: linear-gradient(180deg, rgba(15, 31, 69, 0), #0f1f45 30%);
+}
+.ak-composer.is-inline {
+  position: static;
+  margin: 16px 0 0;
+  margin-top: 16px;
+  padding: 0;
+  background: none;
+}
+.ak[data-light='night'] .ak-composer.is-inline {
+  background: none;
+}
+.ak .composer {
+  padding: 0;
+  border: 0;
+  background: none;
+  box-shadow: none;
+}
+.ak .composer form {
+  border: 0;
+  align-items: center;
+  gap: 4px;
+  min-height: 58px;
+  padding: 6px 8px 6px 6px;
+  border-radius: 29px;
+  background: #fffdf6;
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 3px #fffdf6,
+    inset 0 0 0 3.8px rgba(30, 58, 107, 0.22),
+    0 8px 20px rgba(70, 48, 12, 0.14);
+  color: #1d1914;
+}
+.ak .composer textarea {
+  border: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #1d1914;
+  min-height: 44px;
+}
+.ak .composer textarea::placeholder {
+  color: #6b5f4a;
+}
+.ak .composer .send {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--ak-lapis-g);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+  color: #fbf0d2;
+}
+.ak .composer .send:disabled {
+  opacity: 1;
+}
+.ak .composer :is(.mic-btn, .voice-toggle) {
+  color: #5f574b;
+}
+.ak .composer .counter {
+  color: var(--pe-muted);
+}
+.ak-foot {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--pe-muted);
+}
+
+/* ── a turn: the question's bubble (item 2) and «مسلم» before the reply (item 3) ── */
+.ak-turns {
+  margin-bottom: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.ak-turn {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  scroll-margin-top: calc(env(safe-area-inset-top) + 126px);
+}
+.ak-q {
+  display: flex;
+  justify-content: flex-start;
+  margin: 4px 0 6px;
+}
+.ak-qb {
+  max-width: 86%;
+  margin: 0;
+  padding: 10px 16px 12px;
+  border-radius: 20px 20px 20px 6px;
+  background: var(--ak-lapis-g);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 4px 12px rgba(20, 35, 80, 0.18);
+  color: #fbf0d2;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+[dir='rtl'] .ak-qb {
+  border-radius: 20px 20px 6px 20px;
+}
+.ak-ql {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #f0d690;
+}
+.ak-qt {
+  display: block;
+}
+.ak-who {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 4px;
+  min-height: 28px;
+}
+.ak-who b {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  line-height: 1.5;
+  color: var(--pe-lapis);
+}
+
+/* ── the replies' cards in the premium frame (items 4 and 10): the answer, the referral, the disputed matter, the
+ *    apology, the grade, the connection's card, each the framed paper (nine.png) with the day's ink ── */
+.ak .turn .card {
+  --text: #1d1914;
+  --muted: #5f574b;
+  --card: #fffdf6;
+  --gold-dark: #795d24;
+  --primary: #1e3a6b;
+  --azure: #1e3a6b;
+  --hairline: rgba(201, 162, 74, 0.45);
+  --border: rgba(201, 162, 74, 0.6);
+  --track: rgba(201, 162, 74, 0.14);
+  --seg-on: #fffaf0;
+  --green: #2d6a3e;
+  --green-bg: #f3f7ec;
+  --tint-blue: rgba(30, 58, 107, 0.08);
+  position: relative;
+  margin: 0;
+  padding: 6px 4px;
+  border: 26px solid transparent;
+  border-image: url('../empty/art/nine.png') 87 fill round;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  color: #1d1914;
+}
+.ak[data-light='night'] .turn .card {
+  background: #f6eedb url('../empty/art/paper2.webp') 0 0 / 360px;
+  background-clip: padding-box;
+}
+.ak .turn .card :is(.text-link, a:not(.btn):not(.v2-more-link)) {
+  color: #1e3a6b;
+}
+.ak .turn .card .btn {
+  min-height: 46px;
+  border: 0;
+  border-radius: 23px;
+  background: var(--ak-paper-g);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.28);
+  color: #1e3a6b;
+  font-weight: 700;
+}
+.ak .turn .card .btn-primary {
+  background: var(--ak-lapis-g);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+  color: #fbf0d2;
+}
+.ak .turn .card .badge {
+  min-height: 28px;
+  border-radius: 14px;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 1px #d8bb72;
+  color: #5b4a2a;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+/* the answer: the strip of ayat under the badges, inside the frame (the card's own parts in their order; the strip and
+ * the badges change places on the screen only, the reading order stays the card's) */
+.ak .card.v2-answer {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.ak .v2-ans-card {
+  display: contents;
+}
+.ak .v2-ans-head {
+  order: -3;
+  justify-content: flex-start;
+}
+.ak .v2-ayat-seg {
+  order: -1;
+  position: relative;
+  margin-top: 34px;
+  align-self: stretch;
+  gap: 6px;
+  padding: 4px;
+  border-radius: 24px;
+  background: rgba(201, 162, 74, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.55);
+}
+.ak .v2-ayat-seg [role='tab'] {
+  flex: 1;
+  min-height: 44px;
+  border-radius: 22px;
+  color: #1d1914;
+  font-weight: 700;
+}
+.ak .v2-ayat-seg [role='tab'][aria-selected='true'] {
+  background: var(--ak-lapis-g);
+  box-shadow:
+    inset 0 0 0 1px #e2c27a,
+    0 2px 6px rgba(20, 35, 80, 0.22);
+  color: #fbf0d2;
+}
+/* «الآيات في الإجابة» (ANSWER.ayatGroup, the strip's own name) a visible line over it, item 4 */
+.ak .v2-ayat-seg[aria-label]::before {
+  content: attr(aria-label);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  inset-inline-start: 2px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: #795d24;
+  white-space: nowrap;
+}
+/* the badges: paper pills (the level, «مطابق للمصدر», the reviewed one, «إجابة محفوظة») */
+.ak .v2-pill {
+  min-height: 28px;
+  padding: 0 11px;
+  border-radius: 14px;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 1px #d8bb72;
+  color: #5b4a2a;
+  font-weight: 700;
+}
+.ak .v2-pill .v2-dot {
+  width: 7px;
+  height: 7px;
+  background: #1e3a6b;
+  box-shadow: 0 0 0 2px rgba(30, 58, 107, 0.18);
+}
+.ak .v2-pill.badge-verified {
+  background: #f3f7ec;
+  box-shadow: inset 0 0 0 1px rgba(45, 106, 62, 0.45);
+  color: #2d6a3e;
+}
+/* the ayah's frame (item 5): a double gold line round it; the sura's band and the ayah inside are AyahMushaf's own */
+.ak .v2-answer .frame {
+  border: 0;
+  border-radius: 14px;
+  background: #fffdf6;
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 4px #fffdf6,
+    inset 0 0 0 5px rgba(201, 162, 74, 0.55);
+}
+/* item 6: the reference and its two links in one row, «استمع للآية» in a row of its own under them */
+.ak .v2-quote .quote-meta {
+  order: 1;
+}
+.ak .v2-quote .frame-listen-row {
+  order: 2;
+}
+.ak .v2-quote > :not(.frame):not(.quote-meta):not(.frame-listen-row) {
+  order: 3;
+}
+/* item 7: the source's line a paper row with its arrow; the tafsir in Amiri 19.5 / 1.95; the four sources' buttons equal,
+ * «الأنسب» a small gold tag over the best */
+.ak .v2-srcline {
+  border-radius: 12px;
+  background: rgba(201, 162, 74, 0.1);
+}
+.ak .v2-tbox-title {
+  font-family: var(--font-text);
+  font-weight: 700;
+  font-size: 1.1875rem;
+  color: #795d24;
+}
+.ak .v2-chips {
+  flex-wrap: nowrap;
+  gap: 5px;
+  padding-top: 12px;
+}
+.ak .v2-chip {
+  position: relative;
+  flex: 1 1 0;
+  justify-content: center;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0 6px;
+  border: 0;
+  border-radius: 22px;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 1px #d8bb72;
+  color: #1d1914;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.ak .v2-chip.is-on {
+  background: var(--ak-lapis-g);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+  color: #fbf0d2;
+}
+.ak .v2-chip .v2-best {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%);
+  min-height: 20px;
+  padding: 0 7px;
+  border-radius: 10px;
+  background: #fbf0d2;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  color: #795d24;
+  font-size: 0.8125rem;
+  line-height: 20px;
+  white-space: nowrap;
+}
+.ak .v2-chip .v2-best svg {
+  display: none;
+}
+.ak .v2-tafsir-text,
+.ak .v2-tafsir-text p {
+  font-family: var(--font-text);
+  font-size: 1.21875rem;
+  line-height: 1.95;
+}
+/* item 8: «إن أردت تفصيلًا أكثر…» in a paper box; «شارك العلم» a wide button with a gold rim */
+.ak .v2-more-help {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  background: var(--ak-paper-g);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+.ak .v2-more-link {
+  color: #1e3a6b;
+}
+.ak .cd-make-row {
+  margin: 14px 0 0;
+}
+.ak .cd-make {
+  width: 100%;
+  min-height: 46px;
+  border: 0;
+  border-radius: 23px;
+  background: linear-gradient(180deg, #fffaf0, #f3e6c8);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.28);
+  color: #1e3a6b;
+  font-weight: 700;
+}
+/* item 9: «احفظ / حُفظت», copy, helpful, not helpful; «كيف وُجدت هذه الإجابة؟» a full row under them */
+.ak .v2-actions-row {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(201, 162, 74, 0.4);
+}
+.ak .v2-actions-row .how-found-link {
+  order: 9;
+  flex: 1 0 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 6px;
+  border-radius: 22px;
+  background: rgba(30, 58, 107, 0.06);
+  box-shadow: inset 0 0 0 1px rgba(30, 58, 107, 0.22);
+  color: #1e3a6b;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ak .v2-act {
+  color: #5b4a2a;
+}
+.ak-save {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 44px;
+  padding: 0 14px 0 12px;
+  border: 0;
+  border-radius: 22px;
+  background: #fbf3dc;
+  box-shadow: inset 0 0 0 1px #d8bb72;
+  color: #795d24;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.ak-save svg {
+  flex: none;
+}
+.ak-save.is-on {
+  background: #f6e7bd;
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+/* the card's small labels («المعنى بالإنجليزية» and the like) at 13 px, the page's smallest */
+.ak .turn .card .section-label {
+  font-size: 0.8125rem;
+}
+.ak .disclaimer {
+  margin: 6px 6px 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--pe-muted);
+}
+
+/* ── the search in two steps (item ج) ── */
+.ak-lod {
+  padding: 8px 6px 6px;
+  text-align: center;
+}
+.ak-spin {
+  display: grid;
+  place-items: center;
+  margin-bottom: 10px;
+}
+/* the star stands still; at each of the server's steps it turns 45° once, in 160 ms (CLAUDE.md §11: motion ≤ 200 ms) */
+.ak-star {
+  transition: transform var(--motion-base) var(--ease-enter);
+}
+.ak-lod[data-stage='review'] .ak-star {
+  transform: rotate(45deg);
+}
+/* the step's line comes in 160 ms as the server reaches it */
+.ak-steps li.is-on span {
+  animation: ak-line var(--motion-base) var(--ease-enter) both;
+}
+@keyframes ak-line {
+  from {
+    opacity: 0;
+  }
+}
+.ak-steps {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin: 0;
+  padding: 0 4px;
+  list-style: none;
+}
+.ak-steps li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 26px;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #5f574b;
+}
+.ak-steps li i {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #fffaf0;
+  box-shadow: inset 0 0 0 2px #c9a24a;
+}
+.ak-steps li.is-on {
+  color: #1e3a6b;
+  font-weight: 700;
+}
+.ak-steps li.is-on i {
+  background: #1e3a6b;
+  box-shadow: 0 0 0 4px rgba(30, 58, 107, 0.15);
+}
+.ak-steps li.is-done i {
+  background: #c9a24a;
+  box-shadow: none;
+}
+.ak-steps .ak-stl {
+  width: 2px;
+  min-height: 16px;
+  height: 16px;
+  margin: 3px 6px;
+  background: repeating-linear-gradient(180deg, #c9a24a 0 3px, transparent 3px 6px);
+}
+.ak-skel {
+  display: block;
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 14px;
+  background: #fffdf6;
+  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.6);
+}
+.ak-skc,
+.ak-skl {
+  display: block;
+  border-radius: 17px;
+}
+.ak-skc {
+  height: 34px;
+  background: linear-gradient(90deg, rgba(30, 58, 107, 0.16), rgba(30, 58, 107, 0.08), rgba(30, 58, 107, 0.16));
+}
+.ak-skl {
+  height: 12px;
+  margin: 12px auto 0;
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(201, 162, 74, 0.28), rgba(201, 162, 74, 0.12), rgba(201, 162, 74, 0.28));
+}
+.ak-skl.w80 {
+  width: 80%;
+}
+.ak-skl.w60 {
+  width: 60%;
+}
+.ak-skl.w90 {
+  width: 90%;
+}
+.ak-skl.w50 {
+  width: 50%;
+}
+
+/* ── offline: «أعد السؤال تلقائيًا» and «إجاباتك المحفوظة» under the connection's card (item د) ── */
+.ak-offx {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ak-auto {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: var(--ak-paper-g);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+}
+.ak-bi {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
+  box-shadow: 0 0 0 1px #e2c27a;
+  color: #f0d38c;
+}
+.ak-autt {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+.ak-autt b {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #1d1914;
+}
+.ak-autt i {
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #5f574b;
+}
+.ak-sw {
+  position: relative;
+  flex: none;
+  width: 52px;
+  height: 44px;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.ak-sw::before {
+  content: '';
+  position: absolute;
+  inset: 7px 1px;
+  border-radius: 15px;
+  background: rgba(201, 162, 74, 0.28);
+  box-shadow: inset 0 0 0 1px #c9a24a;
+  transition: background-color var(--motion-base) var(--ease-enter);
+}
+.ak-sw i {
+  position: absolute;
+  top: 10px;
+  inset-inline-start: 4px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #fffaf0;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform var(--motion-base) var(--ease-enter);
+}
+.ak-sw[aria-checked='true']::before {
+  background: var(--ak-lapis-g);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+}
+.ak-sw[aria-checked='true'] i {
+  transform: translateX(20px);
+}
+[dir='rtl'] .ak-sw[aria-checked='true'] i {
+  transform: translateX(-20px);
+}
+.ak-svd {
+  padding: 10px 12px;
+  border-radius: 16px;
+  background: var(--ak-paper-g);
+  box-shadow:
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #fffaf0,
+    inset 0 0 0 3.2px rgba(30, 58, 107, 0.25);
+}
+
+/* ── by night: outside the frames the paper's colour; the paper pieces keep the day's ink ── */
+.ak[data-light='night'] .ak-ws,
+.ak[data-light='night'] .ak-foot,
+.ak[data-light='night'] .ak-priv,
+.ak[data-light='night'] .disclaimer {
+  color: #e9e1cd;
+}
+.ak[data-light='night'] .ak-wt,
+.ak[data-light='night'] .ak-who b {
+  color: #f3ead6;
+}
+.ak[data-light='night'] .ak-clr {
+  color: #c9d6f2;
+}
+
+/* ── presses sink with the light tap (motion-empty.ts pressTap reads .pe-btn…; these sink by CSS) ── */
+.ak :is(.ak-sg, .ak-rc, .ak-svd, .ak-save, .ak-clr, .ak-pill, .ak-hbtn, .ak-sw) {
+  transition: transform var(--motion-fast) var(--ease-enter), opacity var(--motion-fast) var(--ease-enter);
+  -webkit-tap-highlight-color: transparent;
+}
+.ak :is(.ak-sg, .ak-rc, .ak-svd, .ak-save, .ak-clr, .ak-pill, .ak-hbtn):active:not(:disabled) {
+  transform: scale(0.97);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ak-star {
+    transition: none;
+  }
+  .ak-steps li.is-on span {
+    animation: none;
+  }
+  .ak :is(.ak-sg, .ak-rc, .ak-svd, .ak-save, .ak-clr, .ak-pill, .ak-hbtn, .ak-sw) {
+    transition: opacity var(--motion-fast) linear;
+  }
+  .ak :is(.ak-sg, .ak-rc, .ak-svd, .ak-save, .ak-clr, .ak-pill, .ak-hbtn):active:not(:disabled) {
+    transform: none;
+    opacity: 0.72;
+  }
+  .ak-sw::before,
+  .ak-sw i {
+    transition: none;
+  }
+}
+
+/* narrow phones: one column of suggestions when two would squeeze their words */
+@media (max-width: 339px) {
+  .ak-sgs {
+    grid-template-columns: 1fr;
+  }
+}

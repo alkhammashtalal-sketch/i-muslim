@@ -3740,5 +3740,29 @@
   "allTimes": "Bütün vaxtlar",
   "monthCard": "{m} namaz vaxtları",
   "wholeMonth": "Bütün ay"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Son suallarınız",
+  "clearRecent": "Hamısını sil",
+  "clearedRecent": "Son suallarınız silindi.",
+  "recentNote": "Suallarınız və cavabları yalnız cihazınızda saxlanılır və bağlantı olmadan açılır.",
+  "answerKept": "Cavab cihazınızda saxlanılıb",
+  "askAgain": "Yenidən soruşmaq üçün toxunun",
+  "today": "Bu gün",
+  "yesterday": "Dünən",
+  "save": "Saxla",
+  "saved": "Saxlanıldı",
+  "saveAria": "Cavabı cihazınızda saxlayın",
+  "unsaveAria": "Cavabı saxlanılmış cavablardan çıxarın",
+  "autoRetry": "Sualı avtomatik yenidən soruş",
+  "autoRetryNote": "Bağlantı qayıdanda cavab bura gələcək",
+  "savedLink": "Saxlanılmış cavablarınız",
+  "savedCount": "İndi bağlantısız açıla bilər: {n}",
+  "tabAnswers": "Cavablar ({n})",
+  "emptyAnswers": "Hələ saxlanılmış cavab yoxdur. İstənilən cavabın altında «Saxla»ya toxunun.",
+  "removeAnswer": "Saxlanılmış cavablardan çıxar",
+  "answersNote": "Saxlanılmış cavablarınız yalnız cihazınızda qalır və bizə çatmır.",
+  "setKeep": "Son suallarımı cihazımda saxla",
+  "setKeepHint": "Söndürmək son suallarınızı silir."
  }
 }
