@@ -1,0 +1,111 @@
+/* «حبر»: «الحبر والورق» by day and «الليل» by night (relay/w1/topics/design-system-ink.md §2, Talal 15 Dec 03:18;
+ * QUEUE 15 Dec 03:45 §2). The names of tokens.css, mapped exactly as §2 lists them, under the root's
+ * data-style="ink" alone, so every screen not yet drawn in «حبر» follows them; tokens.css and the «مزخرف» look are
+ * untouched. Loaded only in a build with VITE_THEME_INK=on and only once the reader chooses «حبر» (theme/ink-runtime.ts);
+ * data-ink (day | night) and data-ink-light (the time's light) are set by the switch (theme/ink-engine.ts).
+ * Contrast (WCAG): every text on every background here, and on the time's light, ≥ 4.5:1; every icon ≥ 3:1
+ * (worker/test/ink-foundation-140.test.ts reads this file). The ornament gold (--gold) is never text. */
+
+:root[data-style='ink'][data-ink='day'] {
+  --bg: #f4efe5;
+  /* the raised layer: the bottom sheets and the composer only */
+  --raised: #fbf8f1;
+  --text: #17202d;
+  --muted: #6b655c;
+  --faint: #6b655c;
+  /* the text gold: small headings and one chosen word */
+  --gold-dark: #7e6230;
+  /* the ornament gold: a hairline, an arc, one mark; never text (3.1:1) */
+  --gold: #a3824b;
+  --gold-glow: #a3824b;
+  --hair: rgba(23, 32, 45, 0.13);
+  --surface: rgba(23, 32, 45, 0.035);
+  --warn: #a4472d;
+  --warn-bg: rgba(164, 71, 45, 0.08);
+  --track: #ece8df;
+  --bar: rgba(251, 248, 241, 0.92);
+  --glass: rgba(251, 248, 241, 0.94);
+  --fade: rgba(244, 239, 229, 0);
+  --o-white: #fbf8f1;
+  --o-ink: #17202d;
+  --o-rule: #17202d;
+  --sky: radial-gradient(85% 100% at 50% 0%, rgba(236, 221, 190, 0.32), rgba(244, 239, 229, 0) 72%);
+  color-scheme: light;
+}
+:root[data-style='ink'][data-ink='day'][data-ink-light='fajr'] {
+  --sky: radial-gradient(85% 100% at 50% 0%, rgba(214, 222, 226, 0.45), rgba(244, 239, 229, 0) 72%);
+}
+:root[data-style='ink'][data-ink='day'][data-ink-light='asr'] {
+  --sky: radial-gradient(85% 100% at 50% 0%, rgba(232, 206, 160, 0.38), rgba(244, 239, 229, 0) 72%);
+}
+
+:root[data-style='ink'][data-ink='night'] {
+  --bg: #0d1828;
+  --raised: #132238;
+  --text: #eee6d4;
+  --muted: #98a1b3;
+  --faint: #98a1b3;
+  --gold-dark: #cdae72;
+  --gold: #cdae72;
+  /* the lit arc */
+  --gold-glow: #e3c68c;
+  --hair: rgba(238, 230, 212, 0.13);
+  --surface: rgba(238, 230, 212, 0.05);
+  --warn: #e08a6e;
+  --warn-bg: rgba(224, 138, 110, 0.1);
+  --track: #182231;
+  --bar: rgba(19, 34, 56, 0.92);
+  --glass: rgba(19, 34, 56, 0.94);
+  --fade: rgba(13, 24, 40, 0);
+  --o-white: #132238;
+  --o-ink: #eee6d4;
+  --o-rule: #eee6d4;
+  --sky: radial-gradient(120% 100% at 50% 0%, #18294a, rgba(13, 24, 40, 0) 72%);
+  color-scheme: dark;
+}
+/* the deeper night after its first half, and «السحر» with a faint light from below */
+:root[data-style='ink'][data-ink='night'][data-ink-light='late'],
+:root[data-style='ink'][data-ink='night'][data-ink-light='sahar'] {
+  --bg: #0a1322;
+  --fade: rgba(10, 19, 34, 0);
+  --sky: radial-gradient(120% 100% at 50% 0%, #14213b, rgba(10, 19, 34, 0) 72%);
+}
+:root[data-style='ink'][data-ink='night'][data-ink-light='sahar'] {
+  --sky-low: radial-gradient(120% 100% at 50% 100%, rgba(120, 138, 176, 0.16), rgba(10, 19, 34, 0) 70%);
+}
+
+/* The names tokens.css gives, each to its role in §2 (both variants). */
+:root[data-style='ink'] {
+  --card: var(--bg);
+  --field: var(--bg);
+  --chip: var(--bg);
+  --icon-btn: var(--bg);
+  --soft-box: var(--bg);
+  --seg-on: var(--surface);
+  --border: var(--hair);
+  --hairline: var(--hair);
+  --sh1: transparent;
+  --sh2: transparent;
+  --primary: var(--text);
+  --on-primary: var(--bg);
+  --azure: var(--text);
+  --green: var(--text);
+  --green-bg: var(--surface);
+  --lp-tier-full: var(--text);
+  --lp-tier-full-bg: var(--surface);
+  --user: var(--surface);
+  --tint-gold: var(--surface);
+  --tint-blue: var(--surface);
+  --tint-green: var(--surface);
+  --mic-bg: var(--surface);
+  --emb-ground: var(--hair);
+  --o-gold: var(--gold);
+  --o-gold-dark: var(--gold-dark);
+  --o-azure: var(--text);
+  --o-tig: var(--text);
+  /* the first version's aliases follow, and the gold line that framed every card becomes the hairline */
+  --gold-line: var(--hair);
+  --ink-line: var(--hair);
+  --focus: var(--text);
+  --font-display: 'Markazi Text', var(--font-ui);
+}

@@ -1,0 +1,372 @@
+/* «حبر»'s shared components (relay/w1/topics/design-system-ink.md §4; ds-kit.png), in one place, under the root's
+ * data-style="ink" alone: the classes every screen already uses (app.css, v2-shell.css, answer.css), drawn the new way
+ * through the same token names, so the old screens follow without a line of theirs changed. Nothing here removes a
+ * rule of «مزخرف»: with the style «مزخرف», or in a build without VITE_THEME_INK, this file is not loaded at all.
+ * No card with a shadow, no gold frame, no gradient button, no coloured square behind an icon; the gold is one touch. */
+
+/* ---------- The page: the ground and the time's light (§5) ---------- */
+:root[data-style='ink'] {
+  background: var(--bg);
+}
+:root[data-style='ink'] body,
+:root[data-style='ink'] .column {
+  background: transparent;
+}
+/* The light of the time, behind everything (theme/ink-runtime.ts adds it): a warm glow in the top 300 points by day,
+ * the night's gradient and its still stars in the top 330 by night, a faint light from below at «السحر». It replaces
+ * the sky band of «مزخرف» (.v2-sky); it never moves, so «تقليل الحركة» has nothing to stop. */
+.ink-light {
+  display: none;
+}
+:root[data-style='ink'] .ink-light {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    var(--sky) top / 100% 300px no-repeat,
+    var(--sky-low, none) bottom / 100% 300px no-repeat;
+}
+:root[data-style='ink'][data-ink='night'] .ink-light {
+  background:
+    var(--sky) top / 100% 330px no-repeat,
+    var(--sky-low, none) bottom / 100% 300px no-repeat;
+}
+.ink-light svg {
+  display: none;
+}
+:root[data-style='ink'][data-ink='night'] .ink-light svg {
+  display: block;
+  position: absolute;
+  inset: 0 0 auto 0;
+  width: 100%;
+  height: 330px;
+}
+:root[data-style='ink'] .v2-sky {
+  visibility: hidden;
+}
+
+/* ---------- The top bar and the section titles ---------- */
+:root[data-style='ink'] .topbar,
+:root[data-style='ink'] .sheet-head {
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-style='ink'] .sheet-head h2 {
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--text);
+}
+:root[data-style='ink'] .v2-set-section h3 {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+
+/* ---------- Lists: hairlines instead of cards ---------- */
+:root[data-style='ink'] .v2-set-group,
+:root[data-style='ink'] .list {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  box-shadow: none;
+}
+:root[data-style='ink'] .v2-set-row,
+:root[data-style='ink'] .list > li {
+  min-height: 52px;
+  padding-inline: 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .v2-set-row + .v2-set-row,
+:root[data-style='ink'] .v2-set-group > * + * {
+  border-top: 0;
+}
+:root[data-style='ink'] .v2-set-group > .row:not(.row-seg-only) {
+  padding-inline: 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .v2-set-group > .v2-set-hint {
+  margin-inline: 0;
+}
+:root[data-style='ink'] .v2-set-group .segmented {
+  margin-inline: 0;
+}
+:root[data-style='ink'] .v2-set-value,
+:root[data-style='ink'] .v2-set-end {
+  color: var(--muted);
+}
+
+/* ---------- The switch: 46 × 28 in a hairline, ink (cream at night) when on, never green ---------- */
+:root[data-style='ink'] .switch {
+  width: 46px;
+}
+:root[data-style='ink'] .switch::before {
+  top: 8px;
+  height: 28px;
+  border-radius: 14px;
+  border: 1px solid var(--hair);
+  background: transparent;
+}
+:root[data-style='ink'] .switch::after {
+  top: 11px;
+  inset-inline-start: 3px;
+  width: 22px;
+  height: 22px;
+  background: var(--muted);
+  opacity: 0.55;
+}
+:root[data-style='ink'] .switch[aria-checked='true']::before {
+  background: var(--text);
+  border-color: var(--text);
+}
+:root[data-style='ink'] .switch[aria-checked='true']::after {
+  inset-inline-start: 21px;
+  background: var(--bg);
+  opacity: 1;
+}
+
+/* ---------- Segmented: a hairline of radius 16, the chosen one a light surface ---------- */
+:root[data-style='ink'] .segmented {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  border-radius: 16px;
+  padding: 0;
+}
+:root[data-style='ink'] .segmented button {
+  border-radius: 16px;
+  color: var(--muted);
+  font-weight: 400;
+}
+:root[data-style='ink'] .segmented button[aria-checked='true'] {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: inset 0 0 0 1px var(--hair);
+  font-weight: 500;
+}
+
+/* ---------- Tabs: text alone, the chosen one in ink with a gold line under it ---------- */
+:root[data-style='ink'] [role='tablist'] {
+  background: transparent;
+  box-shadow: inset 0 -1px 0 var(--hair);
+  border: 0;
+  border-radius: 0;
+}
+:root[data-style='ink'] [role='tab'] {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--muted);
+  font-weight: 400;
+}
+:root[data-style='ink'] [role='tab'][aria-selected='true'] {
+  background: transparent;
+  color: var(--text);
+  font-weight: 500;
+  box-shadow: inset 0 -1.5px 0 var(--gold);
+}
+
+/* ---------- Chips: 34 drawn (44 touched), a hairline; the chosen one framed in ink ---------- */
+:root[data-style='ink'] .chip,
+:root[data-style='ink'] .v2-chip {
+  position: relative;
+  min-height: 34px;
+  border: 0;
+  border-radius: 17px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+  font-weight: 400;
+}
+:root[data-style='ink'] .chip::after,
+:root[data-style='ink'] .v2-chip::after {
+  content: '';
+  position: absolute;
+  inset: -5px 0;
+}
+:root[data-style='ink'] .v2-chip.is-on,
+:root[data-style='ink'] .chip[aria-pressed='true'],
+:root[data-style='ink'] .chip[aria-checked='true'] {
+  background: transparent;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--text);
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* ---------- Buttons: one filled pill of one colour, a hairline for the second, a hairline under a text link ---------- */
+:root[data-style='ink'] .btn {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  border-radius: 999px;
+  color: var(--text);
+  font-weight: 500;
+}
+:root[data-style='ink'] .btn-primary {
+  min-height: 48px;
+  border: 0;
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: none;
+  font-weight: 500;
+}
+:root[data-style='ink'] .text-link {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .pill,
+:root[data-style='ink'] .icon-btn {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+}
+:root[data-style='ink'] .pill {
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+
+/* ---------- Icons: line icons of 1.4 in ink or muted, nothing behind them ---------- */
+:root[data-style='ink'] .icon-btn svg,
+:root[data-style='ink'] .v2-set-end svg,
+:root[data-style='ink'] .v2-nav svg,
+:root[data-style='ink'] .v2-act svg {
+  stroke-width: 1.4;
+}
+:root[data-style='ink'] .v2-act {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* ---------- Sheets and the composer: the raised layer, radius 28 on top, a hairline and one soft shadow ---------- */
+:root[data-style='ink'] dialog.sheet,
+:root[data-style='ink'] dialog.v2-sheet {
+  background: var(--raised);
+  border-radius: 28px 28px 0 0;
+  box-shadow:
+    inset 0 1px 0 var(--hair),
+    0 10px 30px rgba(0, 0, 0, 0.08);
+}
+:root[data-style='ink'] dialog.sheet .v2-set-group,
+:root[data-style='ink'] dialog.sheet .segmented button[aria-checked='false'] {
+  background: transparent;
+}
+:root[data-style='ink'] dialog.sheet::backdrop,
+:root[data-style='ink'] dialog.v2-sheet::backdrop {
+  background: rgba(10, 15, 25, 0.28);
+}
+:root[data-style='ink'] .v2-sheet-handle {
+  background: var(--hair);
+}
+
+/* ---------- The bottom bar: the page's own colour, a hairline, the chosen word in ink over a gold point ---------- */
+:root[data-style='ink'] .v2-nav {
+  background: var(--raised);
+  border: 0;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  box-shadow:
+    inset 0 0 0 1px var(--hair),
+    0 10px 30px rgba(0, 0, 0, 0.08);
+}
+:root[data-style='ink'] .v2-nav.is-hidden {
+  box-shadow: none;
+}
+:root[data-style='ink'] .v2-nav a {
+  position: relative;
+  color: var(--muted);
+}
+:root[data-style='ink'] .v2-nav a[aria-current='page'] {
+  background: transparent;
+  color: var(--text);
+  font-weight: 600;
+}
+:root[data-style='ink'] .v2-nav a[aria-current='page']::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 4px;
+  width: 4px;
+  height: 4px;
+  margin-inline-start: -2px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+/* ---------- The empty state: a small faint star, a Markazi line, a muted line, one text link (ink-empty) ---------- */
+.ink-empty {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 40px 24px;
+  text-align: center;
+}
+.ink-empty-star {
+  color: var(--muted);
+  opacity: 0.6;
+}
+.ink-empty-title {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text);
+}
+.ink-empty-line {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+/* ---------- The one ornament: «hairline ◆ hairline» in the ornament gold at 45% ---------- */
+.ink-orn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0.45;
+  color: var(--gold);
+}
+.ink-orn::before,
+.ink-orn::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: currentColor;
+}
+.ink-orn > i {
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  background: currentColor;
+}
+
+/* ---------- The type scale (§3): headings and reading text in Markazi; the interface stays Plex ---------- */
+:root[data-style='ink'] .ink-h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 2.125rem;
+  line-height: 1.25;
+}
+:root[data-style='ink'] .ink-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1.25;
+}
+:root[data-style='ink'] .ink-read {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.65;
+}
+
+/* ---------- The reciters' real photos: a circle with a thin gold ring at 40% ---------- */
+:root[data-style='ink'] .rd-avatar.has-photo {
+  border: 0;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--gold) 40%, transparent);
+}
