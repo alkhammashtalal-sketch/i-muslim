@@ -48,7 +48,7 @@ vi.mock('../../web/src/v2/home/builder/Thumbs', () => ({
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
-const BASE = 'e0c456d37'
+const BASE = 'c574a026e'
 
 // the base's SettingsSheet and AlertSettings, their imports pointed at the branch's files (but AlertSettings, the base's)
 const TMP = path.join(ROOT, 'web/.settings140-base')
