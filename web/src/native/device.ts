@@ -75,7 +75,13 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
     import.meta.env.VITE_POLISH_NEWMUSLIM === 'on'
       ? await import('../starter/new-muslim/premium/nm-remind-device').then((m) => m.nmAlertsNow(place, p, lang)).catch(() => undefined)
       : undefined
-  return { eventWords, nm, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  // «ذكّرني قبلها» of «الشمس فوق الكعبة» (B20), only in a build with VITE_POLISH_QIBLA=on: the next two moments, in the
+  // one budget with the prayers (notify.ts, qibla-reminder.ts qiblaBudget); none with the switch off.
+  const qibla =
+    import.meta.env.VITE_POLISH_QIBLA === 'on'
+      ? await import('../v2/polish/qibla/qibla-remind-device').then((m) => m.qiblaAlertsNow(place, lang)).catch(() => undefined)
+      : undefined
+  return { eventWords, nm, qibla, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
 const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => withCalendar({
   bells: push.bells,
@@ -242,6 +248,23 @@ export function applyGoalReminders(lang: string): Promise<ApplyResult> {
  *  plan moved, paused or resumed. Turning it on asks for the notifications' permission when not answered yet, from that
  *  tap only; then everything is planned again, the reminder in the room the prayers leave (a pause takes it away). */
 export function applyNmReminder(lang: string, ask: boolean): Promise<ApplyResult> {
+  return queue.tap(async () => {
+    try {
+      let perm = (await LocalNotifications.checkPermissions()).display
+      if (ask && perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+      const ctx = await ctxOf(savedPlace(), lang)
+      await reschedule(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx), await goalSide(lang).catch(() => undefined))
+      return !ask || perm === 'granted' ? 'ok' : 'denied'
+    } catch {
+      return 'error'
+    }
+  })
+}
+
+/** «ذكّرني قبلها» of «الشمس فوق الكعبة» (B20; the premium Qibla screen, VITE_POLISH_QIBLA=on): its switch. Turning it
+ *  on asks for the notifications' permission when not answered yet, from that tap only; then everything is planned
+ *  again, these alerts in the room the prayers leave (the switch off takes them away). */
+export function applyQiblaReminder(lang: string, ask: boolean): Promise<ApplyResult> {
   return queue.tap(async () => {
     try {
       let perm = (await LocalNotifications.checkPermissions()).display
