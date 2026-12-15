@@ -3843,5 +3843,22 @@
   "answersNote": "Àwọn ìdáhùn tí o fi pamọ́ wà lórí ẹ̀rọ rẹ, wọn kò dé ọ̀dọ̀ wa.",
   "setKeep": "Fi àwọn ìbéèrè mi àìpẹ́ pamọ́ sórí ẹ̀rọ mi",
   "setKeepHint": "Pípa á yóò pa àwọn ìbéèrè rẹ àìpẹ́ rẹ́."
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Ara apẹrẹ",
+  "newBadge": "Tuntun",
+  "ornate": "Olọ́ṣọ̀ọ́",
+  "ornateSub": "Àwọn férémù wúrà àti àwòrán",
+  "ink": "Táǹdàǹ",
+  "inkSub": "Ìdákẹ́jẹ́, kíkọ ló ṣe pàtàkì",
+  "appearanceTitle": "Ìrísí",
+  "auto": "Láìfọwọ́yí pẹ̀lú Subhi àti Magrib",
+  "autoSub": "Ọ̀sán láti Subhi, òru láti Magrib",
+  "system": "Gẹ́gẹ́ bí ètò fóònù",
+  "day": "Ọ̀sán nígbà gbogbo",
+  "night": "Òru nígbà gbogbo",
+  "note": "Kì í yí padà nígbà tí o ń kà; ó ń yí padà nígbà tí o bá ṣí áàpù tàbí lọ sí ojú-ìwé mìíràn.",
+  "credit": "Ara Táǹdàǹ ń lo Markazi Text fún àkọlé àti ọ̀rọ̀ kíkà, lábẹ́ SIL Open Font License.",
+  "licence": "Ọ̀rọ̀ ìwé-àṣẹ"
  }
 }

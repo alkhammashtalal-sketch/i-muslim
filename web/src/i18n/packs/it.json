@@ -3934,5 +3934,22 @@
   "answersNote": "Le tue risposte salvate restano sul tuo dispositivo e non ci raggiungono.",
   "setKeep": "Conserva le mie domande recenti sul mio dispositivo",
   "setKeepHint": "Disattivarlo cancella le tue domande recenti."
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Stile del design",
+  "newBadge": "Nuovo",
+  "ornate": "Ornato",
+  "ornateSub": "Cornici dorate e dipinti",
+  "ink": "Inchiostro",
+  "inkSub": "Calmo, con la scrittura al centro",
+  "appearanceTitle": "Aspetto",
+  "auto": "Automatico con Fajr e Maghrib",
+  "autoSub": "Giorno da Fajr, notte da Maghrib",
+  "system": "Come impostato sul telefono",
+  "day": "Sempre giorno",
+  "night": "Sempre notte",
+  "note": "Non cambia mentre leggi; cambia quando apri l’app o passi da una schermata all’altra.",
+  "credit": "Lo stile Inchiostro usa Markazi Text per titoli e testo di lettura, con la SIL Open Font License.",
+  "licence": "Testo della licenza"
  }
 }

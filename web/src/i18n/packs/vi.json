@@ -3867,5 +3867,22 @@
   "answersNote": "Các câu trả lời đã lưu nằm trên thiết bị của bạn và không đến với chúng tôi.",
   "setKeep": "Lưu các câu hỏi gần đây trên thiết bị của tôi",
   "setKeepHint": "Tắt đi sẽ xóa các câu hỏi gần đây của bạn."
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Phong cách thiết kế",
+  "newBadge": "Mới",
+  "ornate": "Trang trí",
+  "ornateSub": "Khung vàng và tranh vẽ",
+  "ink": "Mực",
+  "inkSub": "Tĩnh lặng, chữ viết là trọng tâm",
+  "appearanceTitle": "Giao diện",
+  "auto": "Tự động theo Fajr và Maghrib",
+  "autoSub": "Ngày từ Fajr, đêm từ Maghrib",
+  "system": "Theo cài đặt của điện thoại",
+  "day": "Luôn là ngày",
+  "night": "Luôn là đêm",
+  "note": "Không đổi khi bạn đang đọc; đổi khi bạn mở ứng dụng hoặc chuyển giữa các màn hình.",
+  "credit": "Phong cách Mực dùng phông Markazi Text cho tiêu đề và văn bản đọc, theo SIL Open Font License.",
+  "licence": "Văn bản giấy phép"
  }
 }

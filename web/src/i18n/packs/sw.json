@@ -3819,5 +3819,22 @@
   "answersNote": "Majibu yako yaliyohifadhiwa yanabaki kwenye kifaa chako na hayatufikii.",
   "setKeep": "Hifadhi maswali yangu ya karibuni kwenye kifaa changu",
   "setKeepHint": "Kuizima kunafuta maswali yako ya karibuni."
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Mtindo wa muundo",
+  "newBadge": "Mpya",
+  "ornate": "Uliopambwa",
+  "ornateSub": "Fremu za dhahabu na michoro",
+  "ink": "Wino",
+  "inkSub": "Utulivu, maandishi ndiyo kiini",
+  "appearanceTitle": "Mwonekano",
+  "auto": "Kiotomatiki pamoja na Alfajiri na Magharibi",
+  "autoSub": "Mchana kuanzia Alfajiri, usiku kuanzia Magharibi",
+  "system": "Kulingana na mpangilio wa simu",
+  "day": "Mchana daima",
+  "night": "Usiku daima",
+  "note": "Haubadiliki unaposoma; hubadilika unapofungua programu au kuhamia skrini nyingine.",
+  "credit": "Mtindo wa Wino huandika vichwa na maandishi ya kusoma kwa Markazi Text, chini ya SIL Open Font License.",
+  "licence": "Maandishi ya leseni"
  }
 }

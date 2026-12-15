@@ -3745,5 +3745,22 @@
   "answersNote": "保存した答えは端末だけにあり、私たちには届きません。",
   "setKeep": "最近の質問を端末に保存する",
   "setKeepHint": "オフにすると最近の質問が消去されます。"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "デザインのスタイル",
+  "newBadge": "新しい",
+  "ornate": "装飾",
+  "ornateSub": "金の枠と絵画",
+  "ink": "インク",
+  "inkSub": "静かで、文字が主役",
+  "appearanceTitle": "表示",
+  "auto": "ファジュルとマグリブで自動",
+  "autoSub": "ファジュルから昼、マグリブから夜",
+  "system": "スマートフォンの設定に合わせる",
+  "day": "常に昼",
+  "night": "常に夜",
+  "note": "読んでいる間は切り替わりません。アプリを開いたときや画面を移動したときに切り替わります。",
+  "credit": "「インク」スタイルの見出しと本文は Markazi Text フォントを使用しています（SIL Open Font License）。",
+  "licence": "ライセンス本文"
  }
 }

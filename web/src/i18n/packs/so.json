@@ -3812,5 +3812,22 @@
   "answersNote": "Jawaabahaaga la kaydiyay waxay ku jiraan qalabkaaga, nagumana soo gaaraan.",
   "setKeep": "Ku kaydi su’aalahaygii ugu dambeeyay qalabkayga",
   "setKeepHint": "Damintiisu waxay tirtiraysaa su’aalahaagii ugu dambeeyay."
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Qaabka naqshadda",
+  "newBadge": "Cusub",
+  "ornate": "La qurxiyey",
+  "ornateSub": "Looxyo dahab ah iyo sawirro",
+  "ink": "Khad",
+  "inkSub": "Deggan, qoraalka ayaa udub dhexaad ah",
+  "appearanceTitle": "Muuqaal",
+  "auto": "Si toos ah oo la socota Subax iyo Maqrib",
+  "autoSub": "Maalin laga bilaabo Subax, habeen laga bilaabo Maqrib",
+  "system": "Sida taleefanka loo dejiyey",
+  "day": "Had iyo jeer maalin",
+  "night": "Had iyo jeer habeen",
+  "note": "Isma beddelo inta aad akhrinayso; wuu is beddelaa marka aad furto app-ka ama aad u gudubto shaashad kale.",
+  "credit": "Qaabka Khadku wuxuu cinwaannada iyo qoraalka akhriska ku qoraa Markazi Text, hoos yimaada SIL Open Font License.",
+  "licence": "Qoraalka shatiga"
  }
 }

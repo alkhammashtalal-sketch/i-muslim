@@ -3789,5 +3789,22 @@
   "answersNote": "Saxlanılmış cavablarınız yalnız cihazınızda qalır və bizə çatmır.",
   "setKeep": "Son suallarımı cihazımda saxla",
   "setKeepHint": "Söndürmək son suallarınızı silir."
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Dizayn üslubu",
+  "newBadge": "Yeni",
+  "ornate": "Naxışlı",
+  "ornateSub": "Qızıl çərçivələr və lövhələr",
+  "ink": "Mürəkkəb",
+  "inkSub": "Sakit, yazı ön planda",
+  "appearanceTitle": "Görünüş",
+  "auto": "Sübh və Məğrib ilə avtomatik",
+  "autoSub": "Sübhdən gündüz, Məğribdən gecə",
+  "system": "Telefonun ayarına görə",
+  "day": "Həmişə gündüz",
+  "night": "Həmişə gecə",
+  "note": "Oxuyarkən dəyişmir; tətbiqi açanda və ya ekranlar arasında keçəndə dəyişir.",
+  "credit": "Mürəkkəb üslubunun başlıqları və oxu mətni Markazi Text şrifti ilədir, SIL Open Font License ilə.",
+  "licence": "Lisenziya mətni"
  }
 }

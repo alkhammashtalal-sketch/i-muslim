@@ -35,6 +35,9 @@ export const FLAG_TABLES: Readonly<Record<string, readonly [env: string, on: str
   'web/src/native/my-calendar-strings.ts#MY_CALENDAR_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
   'web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
   'web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM': ['VITE_POLISH_CALENDAR', 'on'],
+  // «حبر»: «نمط التصميم», «المظهر» and Markazi Text's line on «المصادر والشكر» (read by theme/StyleSettings.tsx and
+  // theme/InkCredit.tsx, both loaded only under the switch)
+  'web/src/theme/strings-ink.ts#INK_TEXT': ['VITE_THEME_INK', 'on'],
 }
 
 const PACK_FILE = /\/src\/i18n\/packs\/[a-z]{2,3}\.json$/
