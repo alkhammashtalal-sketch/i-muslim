@@ -48,6 +48,21 @@
 }
 
 /* ---------- The top bar and the section titles ---------- */
+/* The glass bar of the pages under the short sky (v2-shell.css, add249) in «حبر»'s paper or night: the same names,
+ * ink on the ground's own glass, a hairline at its foot (night: --text #eee6d4 on #0d1828 at 82 %). */
+:root[data-style='ink'][data-ink='day'] {
+  --bar-tint: rgba(244, 239, 229, 0.86);
+  --bar-btn: rgba(23, 32, 45, 0.035);
+}
+:root[data-style='ink'][data-ink='night'] {
+  --bar-tint: rgba(13, 24, 40, 0.86);
+  --bar-btn: rgba(238, 230, 212, 0.05);
+}
+:root[data-style='ink'] {
+  --bar-line: var(--hair);
+  --bar-ink: var(--text);
+  --bar-btn-edge: var(--hair);
+}
 :root[data-style='ink'] .topbar,
 :root[data-style='ink'] .sheet-head {
   background: transparent;
