@@ -67,6 +67,7 @@ const { planAlerts, IOS_PENDING_LIMIT, ALL_KINDS, alertId } = await import('../.
 const { reschedule, TEST_ID } = await import('../../web/src/native/notify')
 const { ALERT_KEYS } = await import('../../web/src/storage/erase')
 const { LANG_REGISTRY, PACK_LANGS } = await import('../../shared/langs')
+const { FLAG_TABLES, dropFlagTables } = await import('../../web/flag-packs')
 const AE = await import('../../web/node_modules/astronomy-engine')
 type NotifyApi = import('../../web/src/native/notify').NotifyApi
 type Lang = keyof typeof STRINGS
@@ -607,6 +608,15 @@ describe('the new words in every language (CLAUDE.md §4), the images, the stora
     expect(QIBLA_PREMIUM_TEXT.ar.sunBody).toBe('مرتين في السنة تمرّ الشمس فوق الكعبة تمامًا. في تلك اللحظة استقبل الشمس فأنت مستقبل القبلة، وظل أي عود قائم يشير إلى عكسها.')
     expect(QIBLA_PREMIUM_TEXT.ar.remindSub).toBe('قبلها بيوم، وقبلها بعشر دقائق')
     expect(QIBLA_PREMIUM_TEXT.ar.sunUnseen).toBe('لا تُرى الشمس عندك في هذا الوقت')
+    // out of a build with the switch off (web/flag-packs.ts; the size review of 15 Dec), the packs byte for byte with it on
+    expect(FLAG_TABLES['web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT']).toEqual(['VITE_POLISH_QIBLA', 'on'])
+    for (const l of PACK_LANGS) {
+      const src = read(`web/src/i18n/packs/${l}.json`)
+      const off = JSON.parse(dropFlagTables(src, {}) ?? src) as Record<string, unknown>
+      expect(off['web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT'], l).toBeUndefined()
+      const on = dropFlagTables(src, Object.fromEntries(Object.values(FLAG_TABLES).map(([k, v]) => [k, v])))
+      expect(on, l).toBeNull()
+    }
   })
   it('the Gemini night sky byte for byte as delivered, registered in COMPONENTS; the first two looks\' images gone', () => {
     expect(sha(fs.readFileSync(path.join(ROOT, `${QDIR}/art/qibla_night.jpg`)))).toBe('888512eb85ac71cc844319358ba2ab1aac124c79dc85620397a3ec1ce51a47ce')

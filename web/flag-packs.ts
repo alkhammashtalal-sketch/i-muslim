@@ -26,6 +26,9 @@ export const FLAG_TABLES: Readonly<Record<string, readonly [env: string, on: str
   'web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT': ['VITE_POLISH_MOSQUES', 'on'],
   // B19 «اسأل»
   'web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT': ['VITE_POLISH_ASK', 'on'],
+  // B20 «القبلة» (its screen, the Sun's card and «ذكّرني قبلها»'s words; read by QiblaPremium.tsx and
+  // qibla-remind-device.ts, both loaded only under the switch)
+  'web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT': ['VITE_POLISH_QIBLA', 'on'],
   // the adhkar's focus mode (VITE_ADHKAR_FOCUS=1)
   'web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT': ['VITE_ADHKAR_FOCUS', '1'],
 }
