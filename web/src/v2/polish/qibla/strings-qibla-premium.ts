@@ -38,6 +38,12 @@ const en = {
   /** the alerts: the title is sunTitle */
   notifyEve: 'Tomorrow at {time} the Sun passes over the Kaaba. Face it then and you face the qibla.',
   notifyTen: 'In ten minutes the Sun passes over the Kaaba. Face it then and you face the qibla.',
+  /** the advice past 20° (under it «قليلًا», TODAY turnRight/turnLeft), addendum 15 Dec 02:05 §9 */
+  turnRightFar: 'Turn your phone to the right',
+  turnLeftFar: 'Turn your phone to the left',
+  /** under the degrees in the new dial's middle (QiblaDial.tsx) */
+  sideRight: 'to the right',
+  sideLeft: 'to the left',
 }
 export type QiblaPremiumStrings = typeof en
 
@@ -61,6 +67,10 @@ const ar: QiblaPremiumStrings = {
   noPlaceSub: 'يُحسب الاتجاه على جوالك، ولا يصلنا موقعك.',
   notifyEve: 'غدًا الساعة {time} تمرّ الشمس فوق الكعبة. استقبلها حينها فأنت مستقبل القبلة.',
   notifyTen: 'بعد عشر دقائق تمرّ الشمس فوق الكعبة. استقبلها حينها فأنت مستقبل القبلة.',
+  turnRightFar: 'أدِر جوالك لليمين',
+  turnLeftFar: 'أدِر جوالك لليسار',
+  sideRight: 'لليمين',
+  sideLeft: 'لليسار',
 }
 
 const ur: QiblaPremiumStrings = {
@@ -83,6 +93,10 @@ const ur: QiblaPremiumStrings = {
   noPlaceSub: 'سمت آپ کے فون پر نکالی جاتی ہے، اور آپ کا مقام ہم تک نہیں پہنچتا۔',
   notifyEve: 'کل {time} بجے سورج کعبہ کے اوپر سے گزرے گا۔ اس وقت اس کی طرف رخ کریں تو آپ کا رخ قبلہ کی طرف ہوگا۔',
   notifyTen: 'دس منٹ بعد سورج کعبہ کے اوپر سے گزرے گا۔ اس وقت اس کی طرف رخ کریں تو آپ کا رخ قبلہ کی طرف ہوگا۔',
+  turnRightFar: 'اپنا فون دائیں طرف گھمائیں',
+  turnLeftFar: 'اپنا فون بائیں طرف گھمائیں',
+  sideRight: 'دائیں طرف',
+  sideLeft: 'بائیں طرف',
 }
 
 const id: QiblaPremiumStrings = {
@@ -105,6 +119,10 @@ const id: QiblaPremiumStrings = {
   noPlaceSub: 'Arah dihitung di ponsel Anda; lokasi Anda tidak sampai kepada kami.',
   notifyEve: 'Besok pukul {time} matahari melintas di atas Ka’bah. Hadaplah saat itu, maka Anda menghadap kiblat.',
   notifyTen: 'Sepuluh menit lagi matahari melintas di atas Ka’bah. Hadaplah saat itu, maka Anda menghadap kiblat.',
+  turnRightFar: 'Putar ponsel Anda ke kanan',
+  turnLeftFar: 'Putar ponsel Anda ke kiri',
+  sideRight: 'ke kanan',
+  sideLeft: 'ke kiri',
 }
 
 const ms: QiblaPremiumStrings = {
@@ -127,6 +145,10 @@ const ms: QiblaPremiumStrings = {
   noPlaceSub: 'Arah dikira pada telefon anda; lokasi anda tidak sampai kepada kami.',
   notifyEve: 'Esok pukul {time} matahari melintas di atas Kaabah. Hadaplah ketika itu, maka anda menghadap kiblat.',
   notifyTen: 'Sepuluh minit lagi matahari melintas di atas Kaabah. Hadaplah ketika itu, maka anda menghadap kiblat.',
+  turnRightFar: 'Pusingkan telefon anda ke kanan',
+  turnLeftFar: 'Pusingkan telefon anda ke kiri',
+  sideRight: 'ke kanan',
+  sideLeft: 'ke kiri',
 }
 
 const tr: QiblaPremiumStrings = {
@@ -149,6 +171,10 @@ const tr: QiblaPremiumStrings = {
   noPlaceSub: 'Yön telefonunuzda hesaplanır; konumunuz bize ulaşmaz.',
   notifyEve: 'Yarın saat {time}’da güneş Kâbe’nin üzerinden geçecek. O anda ona yönelirseniz kıbleye yönelmiş olursunuz.',
   notifyTen: 'On dakika sonra güneş Kâbe’nin üzerinden geçecek. O anda ona yönelirseniz kıbleye yönelmiş olursunuz.',
+  turnRightFar: 'Telefonunuzu sağa çevirin',
+  turnLeftFar: 'Telefonunuzu sola çevirin',
+  sideRight: 'sağa',
+  sideLeft: 'sola',
 }
 
 const fr: QiblaPremiumStrings = {
@@ -171,6 +197,10 @@ const fr: QiblaPremiumStrings = {
   noPlaceSub: 'La direction est calculée sur votre téléphone ; votre position ne nous parvient pas.',
   notifyEve: 'Demain à {time}, le Soleil passe au-dessus de la Kaaba. Faites-lui face à ce moment et vous faites face à la qibla.',
   notifyTen: 'Dans dix minutes, le Soleil passe au-dessus de la Kaaba. Faites-lui face à ce moment et vous faites face à la qibla.',
+  turnRightFar: 'Tournez votre téléphone vers la droite',
+  turnLeftFar: 'Tournez votre téléphone vers la gauche',
+  sideRight: 'à droite',
+  sideLeft: 'à gauche',
 }
 
 const es: QiblaPremiumStrings = {
@@ -193,6 +223,10 @@ const es: QiblaPremiumStrings = {
   noPlaceSub: 'La dirección se calcula en su teléfono; su ubicación no nos llega.',
   notifyEve: 'Mañana a las {time} el Sol pasa sobre la Kaaba. Oriéntese hacia él en ese momento y estará orientado hacia la qibla.',
   notifyTen: 'Dentro de diez minutos el Sol pasa sobre la Kaaba. Oriéntese hacia él en ese momento y estará orientado hacia la qibla.',
+  turnRightFar: 'Gire el teléfono a la derecha',
+  turnLeftFar: 'Gire el teléfono a la izquierda',
+  sideRight: 'a la derecha',
+  sideLeft: 'a la izquierda',
 }
 
 const bn: QiblaPremiumStrings = {
@@ -215,6 +249,10 @@ const bn: QiblaPremiumStrings = {
   noPlaceSub: 'দিক আপনার ফোনেই নির্ণয় করা হয়; আপনার অবস্থান আমাদের কাছে আসে না।',
   notifyEve: 'আগামীকাল {time}-এ সূর্য কাবার ওপর দিয়ে যাবে। তখন সূর্যের দিকে মুখ করলে আপনি কিবলার দিকে মুখ করবেন।',
   notifyTen: 'দশ মিনিট পর সূর্য কাবার ওপর দিয়ে যাবে। তখন সূর্যের দিকে মুখ করলে আপনি কিবলার দিকে মুখ করবেন।',
+  turnRightFar: 'আপনার ফোনটি ডানদিকে ঘোরান',
+  turnLeftFar: 'আপনার ফোনটি বাঁদিকে ঘোরান',
+  sideRight: 'ডানদিকে',
+  sideLeft: 'বাঁদিকে',
 }
 
 const hi: QiblaPremiumStrings = {
@@ -237,6 +275,10 @@ const hi: QiblaPremiumStrings = {
   noPlaceSub: 'दिशा आपके फ़ोन पर ही निकाली जाती है; आपकी लोकेशन हम तक नहीं पहुँचती।',
   notifyEve: 'कल {time} बजे सूरज काबा के ऊपर से गुज़रेगा। उस समय उसकी ओर मुँह करें तो आपका मुँह क़िबला की ओर होगा।',
   notifyTen: 'दस मिनट बाद सूरज काबा के ऊपर से गुज़रेगा। उस समय उसकी ओर मुँह करें तो आपका मुँह क़िबला की ओर होगा।',
+  turnRightFar: 'अपना फ़ोन दाईं ओर घुमाएँ',
+  turnLeftFar: 'अपना फ़ोन बाईं ओर घुमाएँ',
+  sideRight: 'दाईं ओर',
+  sideLeft: 'बाईं ओर',
 }
 
 export const QIBLA_PREMIUM_TEXT: Record<Lang, QiblaPremiumStrings> = withPacks<QiblaPremiumStrings>('web/src/v2/polish/qibla/strings-qibla-premium.ts#QIBLA_PREMIUM_TEXT', {

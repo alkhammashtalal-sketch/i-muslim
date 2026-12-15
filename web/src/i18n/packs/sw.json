@@ -3088,7 +3088,11 @@
   "noPlaceTitle": "Weka mahali ulipo ili tuhesabu Kibla",
   "noPlaceSub": "Mwelekeo unahesabiwa kwenye simu yako; mahali ulipo hapatufikii.",
   "notifyEve": "Kesho saa {time} jua litapita juu ya Al-Ka'ba. Lielekee wakati huo na utakuwa umeelekea Kibla.",
-  "notifyTen": "Baada ya dakika kumi jua litapita juu ya Al-Ka'ba. Lielekee wakati huo na utakuwa umeelekea Kibla."
+  "notifyTen": "Baada ya dakika kumi jua litapita juu ya Al-Ka'ba. Lielekee wakati huo na utakuwa umeelekea Kibla.",
+  "turnRightFar": "Geuza simu yako kulia",
+  "turnLeftFar": "Geuza simu yako kushoto",
+  "sideRight": "kulia",
+  "sideLeft": "kushoto"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Shahada",

@@ -3098,7 +3098,11 @@
   "noPlaceTitle": "Saita wurinka don mu lissafa alƙibla",
   "noPlaceSub": "Ana lissafa hanyar a wayarka; wurinka ba ya isowa gare mu.",
   "notifyEve": "Gobe da ƙarfe {time} rana za ta wuce saman Ka'aba. Ka fuskance ta a lokacin sai ka fuskanci alƙibla.",
-  "notifyTen": "Bayan minti goma rana za ta wuce saman Ka'aba. Ka fuskance ta a lokacin sai ka fuskanci alƙibla."
+  "notifyTen": "Bayan minti goma rana za ta wuce saman Ka'aba. Ka fuskance ta a lokacin sai ka fuskanci alƙibla.",
+  "turnRightFar": "Juya wayarka zuwa dama",
+  "turnLeftFar": "Juya wayarka zuwa hagu",
+  "sideRight": "zuwa dama",
+  "sideLeft": "zuwa hagu"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Kalmar Shahada",

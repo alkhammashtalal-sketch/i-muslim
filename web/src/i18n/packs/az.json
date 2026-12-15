@@ -3058,7 +3058,11 @@
   "noPlaceTitle": "Qibləni hesablamaq üçün yerinizi seçin",
   "noPlaceSub": "İstiqamət telefonunuzda hesablanır; yeriniz bizə çatmır.",
   "notifyEve": "Sabah saat {time}-da Günəş Kəbənin üzərindən keçəcək. O an üzünüzü ona tutsanız, qibləyə yönəlmiş olursunuz.",
-  "notifyTen": "On dəqiqədən sonra Günəş Kəbənin üzərindən keçəcək. O an üzünüzü ona tutsanız, qibləyə yönəlmiş olursunuz."
+  "notifyTen": "On dəqiqədən sonra Günəş Kəbənin üzərindən keçəcək. O an üzünüzü ona tutsanız, qibləyə yönəlmiş olursunuz.",
+  "turnRightFar": "Telefonu sağa çevirin",
+  "turnLeftFar": "Telefonu sola çevirin",
+  "sideRight": "sağa",
+  "sideLeft": "sola"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Şəhadət",

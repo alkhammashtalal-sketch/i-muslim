@@ -34,7 +34,7 @@ const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'ال
 /** The magnetic heading that faces the qibla in Riyadh (243.9° true − the WMM2025 declination 3.1° east). */
 const FACING = 240.8
 
-type Sensor = 'none' | 'denied' | 'weak' | 'facing' | 'turning'
+type Sensor = 'none' | 'denied' | 'weak' | 'facing' | 'turning' | 'far'
 type Seed = { place?: boolean; sensor?: Sensor; remind?: boolean; reduced?: boolean }
 
 const INK: string[] = []
@@ -73,7 +73,7 @@ async function open(page: Page, d: Device, lang: string, at: keyof typeof TIMES,
       window.addEventListener = ((type: string, fn: EventListenerOrEventListenerObject, o?: AddEventListenerOptions) => {
         add(type, fn, o)
         if (type !== 'deviceorientation') return
-        const h = sensor === 'turning' ? (facing as number) - 12 : (facing as number)
+        const h = sensor === 'turning' ? (facing as number) - 12 : sensor === 'far' ? (facing as number) - 40 : (facing as number)
         const acc = sensor === 'weak' ? 35 : 5
         const tick = () => {
           const e = new Event('deviceorientation')
@@ -150,6 +150,57 @@ async function sizes(page: Page) {
     .evaluateAll((els) => els.filter((e) => e.getClientRects().length).map((e) => [e.className, e.getBoundingClientRect()]).filter(([, r]) => (r as DOMRect).height < 43.5 || (r as DOMRect).width < 43.5).map(([c, r]) => `${c} ${(r as DOMRect).width}×${(r as DOMRect).height}`))
   expect(tiny, 'targets under 44').toEqual([])
 }
+/** AA on the sky (the review of 15 Dec): each text of the top shot with its text hidden, the ground's luminance at its
+ *  95th percentile (the lightest of it, but for a star's speck) against the text's own colour, at least 4.5. */
+const CONTRAST: string[] = []
+async function contrastAA(page: Page, tag: string) {
+  const bad: string[] = []
+  for (const sel of ['.qp-chip', '.qp-hnow', '.qp-pill b', '.qp-pill i', '.qp-adv', '.qp-cts']) {
+    for (const el of await page.locator(sel).all()) {
+      if (!(await el.isVisible())) continue
+      await el.evaluate((x) => x.scrollIntoView({ block: 'center' }))
+      await page.waitForTimeout(60)
+      const bb = (await el.boundingBox())!
+      const clip = { x: Math.max(0, Math.floor(bb.x)), y: Math.max(0, Math.floor(bb.y)), width: Math.ceil(bb.width), height: Math.ceil(bb.height) }
+      await el.evaluate((x) => x.setAttribute('data-ink-off', ''))
+      const tagEl = await page.addStyleTag({ content: '[data-ink-off], [data-ink-off] * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important } [data-ink-off] svg { visibility: hidden }' })
+      const png = await page.screenshot({ clip, animations: 'disabled' })
+      await tagEl.evaluate((x) => x.remove())
+      await el.evaluate((x) => x.removeAttribute('data-ink-off'))
+      const r = await page.evaluate(
+        async ([src, color]) => {
+          const im = await new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src }))
+          const c = Object.assign(document.createElement('canvas'), { width: im.naturalWidth, height: im.naturalHeight })
+          const g = c.getContext('2d')!
+          g.drawImage(im, 0, 0)
+          const d = g.getImageData(0, 0, c.width, c.height).data
+          const lin = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
+          const L = (r: number, g: number, b: number) => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b)
+          const ls: number[] = []
+          for (let i = 0; i < d.length; i += 4) ls.push(L(d[i], d[i + 1], d[i + 2]))
+          ls.sort((a, b) => a - b)
+          const lo = ls[Math.floor(ls.length * 0.05)]
+          const hi = ls[Math.floor(ls.length * 0.95)]
+          const [tr, tg, tb] = (color.match(/\d+(\.\d+)?/g) ?? ['0', '0', '0']).map(Number)
+          const lt = L(tr, tg, tb)
+          const ratio = (a: number, b: number) => (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05)
+          // a light text against the lightest of its ground, a dark one against the darkest
+          return lt > (hi + lo) / 2 ? ratio(lt, hi) : ratio(lt, lo)
+        },
+        [`data:image/png;base64,${png.toString('base64')}`, await el.evaluate((x) => getComputedStyle(x).color)] as const,
+      )
+      const label = (await el.innerText()).trim().slice(0, 24)
+      CONTRAST.push(`${tag} ${sel} «${label}» ${r.toFixed(2)}`)
+      if (r < 4.5) bad.push(`${sel} «${label}» ${r.toFixed(2)}`)
+    }
+  }
+  return bad
+}
+test.afterAll(() => {
+  if (!SHOTS || !CONTRAST.length) return
+  fs.appendFileSync(path.join(SHOTS, 'contrast.txt'), `${CONTRAST.join('\n')}\n`)
+})
+
 /** Nothing wider than the screen. */
 async function fits(page: Page) {
   const r = await page.evaluate(() => {
@@ -171,7 +222,9 @@ async function fits(page: Page) {
 async function compassThere(page: Page, lang: string) {
   const svg = page.locator('.qp-dial svg.dt-compass')
   await expect(svg).toHaveCount(1)
-  await expect(svg).toHaveAttribute('viewBox', '-14 0 348 356')
+  await expect(svg).toHaveAttribute('viewBox', '0 0 360 372')
+  await expect(svg).toHaveAttribute('data-testid', 'qp-dial-v4')
+  await expect(page.getByTestId('qd-kaaba')).toHaveCount(1)
   await expect(svg).toHaveAttribute('aria-label', new RegExp(lang === 'ar' ? '٢٤٤° من الشمال' : '244° from north'))
   const b = (await svg.boundingBox())!
   const vw = await page.evaluate(() => document.documentElement.clientWidth)
@@ -200,6 +253,7 @@ for (const d of DEVICES)
         await expect(page.getByTestId('qp-distance')).toContainText(lang === 'ar' ? '٧٩٠ كم' : '790 km')
         await expect(page.getByTestId('qp-declination')).toContainText(lang === 'ar' ? '٣° شرقًا' : '3° east')
         await shot(page, `screen-${tag}-1-top`)
+        expect(await contrastAA(page, tag), `${tag}: AA on the sky`).toEqual([])
         await sizes(page)
         await fits(page)
         expect(await inkAll(page, tag), `${tag}: centred by ink`).toEqual([])
@@ -232,6 +286,9 @@ for (const d of DEVICES)
         await expect(page.getByTestId('qp-advice')).toHaveClass(/is-ok/)
         expect(await page.locator('.qp-dial .dt-compass').evaluate((x) => getComputedStyle(x).filter)).toMatch(/drop-shadow\(rgba\(240, 205, 120/)
         await expect(page.locator('svg.dt-compass-aligned')).toHaveCount(1)
+        await expect(page.getByTestId('qd-ok')).toContainText(lang === 'ar' ? 'القبلة' : 'Qibla')
+        await expect(page.getByTestId('qd-arc')).toHaveCount(0)
+        expect(await contrastAA(page, `${tag}-facing`), `${tag}: AA on the sky`).toEqual([])
         await expect(page.getByTestId('qp-flat')).toBeVisible()
         await shot(page, `facing-${tag}`)
         await clearOfTop(page, d)
@@ -251,6 +308,12 @@ test.describe('the compass states and the place', () => {
       await expect(page.getByTestId('qp-advice')).not.toHaveClass(/is-ok/)
       await expect(page.locator('.qp-hnow')).toBeVisible()
       await expect(page.getByTestId('qp-calibrate')).toHaveCount(0)
+      // under 20°: «قليلًا» as before; the arc and the degrees with their side in the middle
+      await expect(page.getByTestId('qd-arc')).toHaveCount(1)
+      await expect(page.getByTestId('qd-centre')).toContainText(lang === 'ar' ? '١٢°' : lang === 'en' ? '12°' : '°')
+      await expect(page.getByTestId('qd-centre')).toContainText(lang === 'ar' ? 'لليمين' : lang === 'en' ? 'to the right' : 'دائیں طرف')
+      if (lang === 'ar') await expect(page.getByTestId('qp-advice')).toHaveText('أدِر جوالك قليلًا لليمين')
+      expect(await contrastAA(page, `turning-${lang}`)).toEqual([])
       await shot(page, `turning-${lang}`)
       await sizes(page)
       await fits(page)
@@ -269,6 +332,7 @@ test.describe('the compass states and the place', () => {
       await start(page)
       await expect(page.getByTestId('qp-calibrate')).toBeVisible()
       await expect(page.getByTestId('qp-flat')).toHaveCount(0)
+      expect(await contrastAA(page, `calibrate-${lang}`)).toEqual([])
       await expect(page.getByTestId('qp-calibrate')).toHaveAttribute('role', 'status')
       await shot(page, `calibrate-${lang}`)
       await sizes(page)
@@ -283,6 +347,9 @@ test.describe('the compass states and the place', () => {
         expect(await page.locator('.qp-ghost').evaluate((x) => getComputedStyle(x).opacity)).toBe('0.28')
         await expect(page.getByTestId('qp-distance')).toHaveCount(0)
         await expect(page.getByTestId('qp-accuracy')).toHaveCount(0)
+        await expect(page.getByTestId('qd-kaaba')).toHaveCount(0)
+        await expect(page.getByTestId('qd-arc')).toHaveCount(0)
+        expect(await contrastAA(page, `noplace-${lang}-${at}`)).toEqual([])
         await expect(page.getByTestId('qp-use-location')).toBeVisible()
         await expect(page.getByTestId('qp-search-city')).toBeVisible()
         await expect(page.getByTestId('qp-moment-0')).toContainText(lang === 'ar' ? 'بتوقيت مكة' : lang === 'en' ? 'Makkah time' : 'مکہ کے وقت سے')
@@ -302,6 +369,15 @@ test.describe('the compass states and the place', () => {
         await expect(sheet.locator('.dt-attrib a')).toHaveAttribute('href', 'https://www.geonames.org/')
       })
   }
+  test('past 20°: «أدِر جوالك لليمين», the arc, «٤٠°» and «لليمين» in the middle', async ({ page }) => {
+    await open(page, d, 'ar', 'day', { sensor: 'far' })
+    await start(page)
+    await expect(page.getByTestId('qp-advice')).toHaveText('أدِر جوالك لليمين')
+    await expect(page.getByTestId('qd-arc')).toHaveCount(1)
+    await expect(page.getByTestId('qd-centre')).toContainText('٤٠°')
+    await expect(page.getByTestId('qd-centre')).toContainText('لليمين')
+    await shot(page, 'far-ar')
+  })
   test('«غيّر المكان» opens the place sheet', async ({ page }) => {
     await open(page, d, 'ar', 'day', {})
     await page.getByTestId('qp-change').click()
@@ -323,6 +399,7 @@ test.describe('widths 320 and 390', () => {
         await fits(page)
         await sizes(page)
         expect(await inkAll(page, `w${w}-${lang}`)).toEqual([])
+        expect(await contrastAA(page, `w${w}-${lang}`)).toEqual([])
         await toView(page, 'qp-sun')
         await settle(page)
         await fits(page)
@@ -340,6 +417,7 @@ test.describe('«تقليل الحركة»', () => {
     expect(moving).toBe(0)
     await start(page)
     await expect(page.getByTestId('qp-page')).toHaveClass(/is-ok/)
+    expect(await page.locator('.qd .qd-glow').first().evaluate((x) => getComputedStyle(x).animationName)).toBe('none')
     await shot(page, 'reduced-motion-facing')
   })
 })

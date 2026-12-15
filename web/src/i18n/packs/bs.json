@@ -3087,7 +3087,11 @@
   "noPlaceTitle": "Odredite svoje mjesto da izračunamo kiblu",
   "noPlaceSub": "Smjer se računa na vašem telefonu; vaša lokacija ne stiže do nas.",
   "notifyEve": "Sutra u {time} Sunce prolazi iznad Kabe. Okrenite se tada prema njemu i okrenuti ste prema kibli.",
-  "notifyTen": "Za deset minuta Sunce prolazi iznad Kabe. Okrenite se tada prema njemu i okrenuti ste prema kibli."
+  "notifyTen": "Za deset minuta Sunce prolazi iznad Kabe. Okrenite se tada prema njemu i okrenuti ste prema kibli.",
+  "turnRightFar": "Okrenite telefon udesno",
+  "turnLeftFar": "Okrenite telefon ulijevo",
+  "sideRight": "udesno",
+  "sideLeft": "ulijevo"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Šehadet",

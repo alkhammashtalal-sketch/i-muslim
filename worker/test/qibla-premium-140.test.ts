@@ -51,9 +51,11 @@ afterAll(() => fs.rmSync(TMP, { recursive: true, force: true }))
 const { createElement: h } = await import('../../web/node_modules/react')
 const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
 const { I18nContext, STRINGS } = await import('../../web/src/i18n')
+const TODAY_AR = (await import('../../web/src/v2/daily/strings-today')).TODAY.ar
 const { Qibla } = await import('../../web/src/v2/daily/Qibla')
 const QiblaB = (await import('../../web/.qibla140-base/Qibla')).Qibla
 const QiblaPremium = (await import('../../web/src/v2/polish/qibla/QiblaPremium')).default
+const { QiblaDial } = await import('../../web/src/v2/polish/qibla/QiblaDial')
 const S = await import('../../web/src/v2/polish/qibla/qibla-sun')
 const R = await import('../../web/src/v2/polish/qibla/qibla-reminder')
 const Prefs = await import('../../web/src/v2/polish/qibla/qibla-remind-prefs')
@@ -123,6 +125,7 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
         .replace("import { lazy, memo, Suspense, useEffect, useId, useRef, useState } from 'react'", "import { memo, useEffect, useId, useRef, useState } from 'react'")
         .replace(/\n\/\/ «القبلة» in the premium design[\s\S]*?\nfunction QiblaScreen\(\) \{/, '\nexport function Qibla() {')
         .replace('export function Compass({ bearing, heading, aligned }', 'function Compass({ bearing, heading, aligned }')
+        .replace('export const KaabaArt = memo(', 'const KaabaArt = memo(')
     expect(strip(read('web/src/v2/daily/Qibla.tsx'))).toBe(base)
   })
   it('daily/qibla.ts and native/heading.ts byte for byte as on ramadan-148', () => {
@@ -144,7 +147,10 @@ describe('the compass is the approved one, its rules daily/qibla.ts\'s', () => {
     const src = code(`${QDIR}/QiblaPremium.tsx`)
     expect(src).toContain("import { Compass } from '../../daily/Qibla'")
     expect(src).toContain('<Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} />')
-    for (const f of fs.readdirSync(path.join(ROOT, QDIR)).filter((x) => /\.tsx?$/.test(x))) expect(code(`${QDIR}/${f}`), f).not.toMatch(/KaabaArt|DialArt|<svg[^>]*viewBox="-14 0 348 356"/)
+    // the new face (QiblaDial.tsx) takes the Kaaba from Qibla.tsx, never draws its own, and never copies the October dial
+    for (const f of fs.readdirSync(path.join(ROOT, QDIR)).filter((x) => /\.tsx?$/.test(x))) expect(code(`${QDIR}/${f}`), f).not.toMatch(/function KaabaArt|const KaabaArt|DialArt|viewBox="-14 0 348 356"|x="-7\.5" y="-7\.5"/)
+    expect(code(`${QDIR}/QiblaDial.tsx`)).toContain("import { KaabaArt } from '../../daily/Qibla'")
+    expect(code(`${QDIR}/QiblaDial.tsx`)).toContain('<KaabaArt id={id} />')
     // the one image is the night sky behind it (the third look: qibla_sky.jpg and qibla_sun.jpg are not used)
     expect(fs.readdirSync(path.join(ROOT, `${QDIR}/art`)).sort()).toEqual(['qibla_night.jpg'])
   })
@@ -154,9 +160,14 @@ describe('the compass is the approved one, its rules daily/qibla.ts\'s', () => {
     expect(src).toContain('} else if (Math.abs(turn) > 8) armed.current = true')
     expect(src).toContain('tapLight()')
     const css = read(`${QDIR}/qibla-premium.css`)
-    expect(css).toMatch(/\.qp\.is-ok \.qp-dial \.dt-compass \{\s*filter: drop-shadow\(0 0 22px rgba\(240, 205, 120, 0\.75\)\)/)
+    expect(css).toMatch(/\.qp\.is-ok \.qp-dial \.dt-compass \{\s*filter: drop-shadow\(0 0 14px rgba\(240, 205, 120, 0\.7\)\)/)
     expect(css).toMatch(/\.qp-dial \.dt-compass \{[^}]*transition: filter 200ms ease-out;/)
-    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.qp-dial \.dt-compass,/)
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{[^@]*\.qp-dial \.dt-compass,/)
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.qp \.qd \.qd-glow \{\s*animation: none;/)
+    // every rule under the premium root (.qp), so a sibling style («حبر», data-style) can come beside it untouched
+    const sels = [...css.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/(?:^|[}\n])\s*([^{}@;]+?)\s*\{/g)].map((m) => m[1].trim()).filter((x) => !/^(from|to|\d)/.test(x))
+    expect(sels.length).toBeGreaterThan(60)
+    for (const sel of sels) for (const one of sel.split(',')) expect(one.trim(), sel).toMatch(/^(\.has-v2-nav |\[dir='ltr'\] )?\.qp([ .\[]|$)/)
     expect(src).toContain("className={`dt-screen pe pe-enter qp${aligned ? ' is-ok' : ''}")
   })
   it('the sensor: the screen\'s own start (native heading in the iOS app, the permission, the two events, 2 s, the accuracy)', () => {
@@ -185,7 +196,7 @@ describe('the tiles: the distance and the declination', () => {
     expect(S.kaabaKm(LONDON)).toBe(4790)
     // under 2 km: hidden (at the Haram); 2 km and over: shown
     expect(S.kaabaKm({ lat: 21.4225, lng: 39.83 })).toBeNull()
-    // 2 to 5 km rounds to 0: no tile, never «٠ كم» (the review of 15 Dec)
+    // 2 to 5 km rounds to 0: hidden, never «٠ كم» (the review of 15 Dec)
     expect(S.kaabaKm({ lat: 21.4225 + 0.019, lng: 39.8262 })).toBeNull()
     expect(S.kaabaKm({ lat: 21.4225 + 0.044, lng: 39.8262 })).toBeNull()
     expect(S.kaabaKm({ lat: 21.4225 + 0.046, lng: 39.8262 })).toBe(10)
@@ -497,6 +508,77 @@ describe('«ذكّرني قبلها»: the alerts, their ids and the 64', () => 
     } finally {
       vi.unstubAllEnvs()
     }
+  })
+})
+
+describe('the new compass face (addendum 15 Dec 02:05, compass2.py), the October dial an option', () => {
+  const dial = (lang: Lang, p: Parameters<typeof QiblaDial>[0]) => decode(render(lang, h(QiblaDial, p)))
+  const B = 243.9
+  it('the ring: viewBox 0 0 360 372, a gold rim 2.4 on r 174, the ticks every 5° (72) turning with the phone', () => {
+    const out = dial('ar', { bearing: B, heading: 200, live: true, aligned: false })
+    expect(out).toContain('viewBox="0 0 360 372"')
+    expect(out).toMatch(/<circle cx="180" cy="180" r="174" fill="none" stroke="url\(#qd[^"]*gold\)" stroke-width="2.4"/)
+    expect(out).toContain('<g transform="rotate(-200.00 180 180)" data-testid="qd-ring">')
+    const ring = out.slice(out.indexOf('data-testid="qd-ring"'), out.indexOf('</g>', out.indexOf('data-testid="qd-ring"')))
+    expect(ring.match(/<line /g)).toHaveLength(72)
+    expect(ring.match(/stroke="#e9c877"/g)).toHaveLength(12)
+    // the faint star: two squares and a circle at r 104
+    expect(ring.match(/<polygon [^>]*stroke-opacity="0.22"/g)).toHaveLength(2)
+    expect(ring).toContain('r="104"')
+  })
+  it('the letters and numbers upright: placed by the heading, never rotated; north gold, Amiri 21', () => {
+    const out = dial('ar', { bearing: B, heading: 90, live: true, aligned: false })
+    const texts = out.match(/<text [^>]*>[^<]*<\/text>/g) ?? []
+    expect(texts.every((t) => !/transform=/.test(t))).toBe(true)
+    // heading 90: north stands at the left (x = 180 − 138), Arabic letters
+    expect(out).toMatch(/<text x="42.00" y="187.00"[^>]*font-size="21" fill="#f4d27e">ش<\/text>/)
+    for (const l of ['ق', 'ج', 'غ', '٣٠', '٣٣٠']) expect(out).toContain(`>${l}</text>`)
+    expect(dial('en', { bearing: B, heading: 0, live: true, aligned: false })).toContain('>N</text>')
+  })
+  it('turning: the arc 7 wide on r 158 from the triangle to the Kaaba, the way of turnBy; |turn| and the side in the middle', () => {
+    const right = dial('ar', { bearing: B, heading: B - 30, live: true, aligned: false })
+    expect(right).toMatch(/<path class="qd-arc" d="M180.00 22.00 A158 158 0 0 1 [^"]+" fill="none" stroke="#f0cd78" stroke-width="7"/)
+    expect(right).toMatch(/data-testid="qd-centre"[^]*>٣٠°<\/text>[^]*>لليمين<\/text>/)
+    expect(right).toContain('data-testid="qd-kaaba"')
+    const left = dial('en', { bearing: B, heading: B - 200, live: true, aligned: false })
+    // 200° to the right is 160° to the left: the short way, sweep 0
+    expect(left).toMatch(/d="M180.00 22.00 A158 158 0 0 0 /)
+    expect(left).toMatch(/>160°<\/text>[^]*>to the left<\/text>/)
+    // the fixed gold triangle at the top
+    expect(right).toContain('<path d="M171 -6 L189 -6 L180 10 z"')
+  })
+  it('facing: no arc, the gold disc with a lapis ✓ and «القبلة», the glow round the ring', () => {
+    const out = dial('ar', { bearing: B, heading: B - 2, live: true, aligned: true })
+    expect(out).not.toContain('qd-arc')
+    expect(out).toMatch(/data-testid="qd-ok"[^]*<path d="M163 174 l11 11 l22 -24" fill="none" stroke="#1b3463" stroke-width="6"[^]*>القبلة<\/text>/)
+    expect(out.match(/class="qd-glow"/g)).toHaveLength(2)
+    expect(out).toContain('dt-compass-aligned')
+  })
+  it('before a reading: north up, the Kaaba on the bearing, the bearing in the middle, no arc; no place: no Kaaba, no arc', () => {
+    const idle = dial('ar', { bearing: B, heading: 123, live: false, aligned: false })
+    expect(idle).toContain('<g transform="rotate(0.00 180 180)" data-testid="qd-ring">')
+    expect(idle).not.toContain('qd-arc')
+    expect(idle).toMatch(/>٢٤٤°<\/text>[^]*>من الشمال<\/text>/)
+    expect(idle).toContain('aria-label="البوصلة: ٢٤٤° من الشمال"'.replace('البوصلة', TODAY_AR.compassLabel))
+    const ghost = dial('ar', { bearing: null, heading: 0, live: false, aligned: false })
+    expect(ghost).not.toContain('qd-kaaba')
+    expect(ghost).not.toContain('qd-arc')
+    expect(ghost).not.toContain('qd-centre')
+    expect(ghost).toContain('is-ghost')
+  })
+  it('the screen: the new face unless VITE_QIBLA_DIAL=october; past 20° «أدِر جوالك لليمين», under it «قليلًا»', () => {
+    const src = code(`${QDIR}/QiblaPremium.tsx`)
+    expect(src).toContain("const OCTOBER = import.meta.env.VITE_QIBLA_DIAL === 'october'")
+    expect(src).toContain('{OCTOBER ? <Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} /> : <QiblaDial bearing={bearing} heading={heading ?? 0} live={sensor === \'on\' && heading != null} aligned={aligned} />}')
+    expect(src).toContain('Math.abs(turn) > 20 ? (turn > 0 ? P.turnRightFar : P.turnLeftFar) : turn > 0 ? s.turnRight : s.turnLeft')
+    savePlace({ ...RIYADH, source: 'city', name: 'الرياض' })
+    const out = render('ar', h(QiblaPremium))
+    expect(out).toContain('data-testid="qp-dial-v4"')
+    expect(QIBLA_PREMIUM_TEXT.ar.turnRightFar).toBe('أدِر جوالك لليمين')
+    expect(QIBLA_PREMIUM_TEXT.ar.turnLeftFar).toBe('أدِر جوالك لليسار')
+    // the sky takes the time's light over the image (CLAUDE.md §8)
+    expect(out).toMatch(/data-testid="qp-sky" data-light="[a-z]+">/)
+    expect(src).toMatch(/data-testid="qp-sky" data-light=\{light\}>\s*<TimeLayer part="head" light=\{light\} rtl=\{rtl\} \/>/)
   })
 })
 

@@ -3135,7 +3135,11 @@
   "noPlaceTitle": "Đặt địa điểm của bạn để tính hướng Qiblah",
   "noPlaceSub": "Hướng được tính trên điện thoại của bạn; vị trí của bạn không đến với chúng tôi.",
   "notifyEve": "Ngày mai lúc {time} mặt trời đi qua phía trên Ka'bah. Hãy hướng về nó lúc đó là bạn hướng về Qiblah.",
-  "notifyTen": "Mười phút nữa mặt trời đi qua phía trên Ka'bah. Hãy hướng về nó lúc đó là bạn hướng về Qiblah."
+  "notifyTen": "Mười phút nữa mặt trời đi qua phía trên Ka'bah. Hãy hướng về nó lúc đó là bạn hướng về Qiblah.",
+  "turnRightFar": "Xoay điện thoại sang phải",
+  "turnLeftFar": "Xoay điện thoại sang trái",
+  "sideRight": "sang phải",
+  "sideLeft": "sang trái"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Shahadah",

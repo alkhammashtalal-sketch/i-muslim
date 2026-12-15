@@ -3111,7 +3111,11 @@
   "noPlaceTitle": "Ẹ yan ibi tí ẹ wà kí a lè ṣírò Qibla",
   "noPlaceSub": "A ń ṣírò ìtọ́sọ́nà lórí fóònù yín; ibi tí ẹ wà kò dé ọ̀dọ̀ wa.",
   "notifyEve": "Lọ́la ní {time} oòrùn yóò kọjá lókè Kaaba. Ẹ kọjú sí i nígbà náà, ẹ ti kọjú sí Qibla.",
-  "notifyTen": "Lẹ́yìn ìṣẹ́jú mẹ́wàá oòrùn yóò kọjá lókè Kaaba. Ẹ kọjú sí i nígbà náà, ẹ ti kọjú sí Qibla."
+  "notifyTen": "Lẹ́yìn ìṣẹ́jú mẹ́wàá oòrùn yóò kọjá lókè Kaaba. Ẹ kọjú sí i nígbà náà, ẹ ti kọjú sí Qibla.",
+  "turnRightFar": "Ẹ yi foonu yin si ọtun",
+  "turnLeftFar": "Ẹ yi foonu yin si osi",
+  "sideRight": "si ọtun",
+  "sideLeft": "si osi"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Ẹri mejeeji (Shahada)",

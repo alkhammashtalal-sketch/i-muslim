@@ -3211,7 +3211,11 @@
   "noPlaceTitle": "Defina o seu local para calcular a qibla",
   "noPlaceSub": "A direção é calculada no seu telefone; a sua localização não chega até nós.",
   "notifyEve": "Amanhã às {time} o Sol passa sobre a Kaaba. Volte-se para ele nesse momento e você estará voltado para a qibla.",
-  "notifyTen": "Daqui a dez minutos o Sol passa sobre a Kaaba. Volte-se para ele nesse momento e você estará voltado para a qibla."
+  "notifyTen": "Daqui a dez minutos o Sol passa sobre a Kaaba. Volte-se para ele nesse momento e você estará voltado para a qibla.",
+  "turnRightFar": "Gire o celular para a direita",
+  "turnLeftFar": "Gire o celular para a esquerda",
+  "sideRight": "para a direita",
+  "sideLeft": "para a esquerda"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "A Shahada",

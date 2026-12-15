@@ -27,6 +27,7 @@ import { langMeta, numberLocale, useI18n } from '../../../i18n'
 import { tapLight } from '../../../native/haptics'
 import { platform } from '../../../native/platform'
 import { Compass } from '../../daily/Qibla'
+import { QiblaDial } from './QiblaDial'
 import { fill, gregorianText, num, timeOf } from '../../daily/format'
 import { PlaceSheet, usePlace, usePlaceName } from '../../daily/place'
 import { goBack, Privacy } from '../../daily/Screen'
@@ -55,6 +56,9 @@ function replan(lang: string, ask: boolean): Promise<string> {
   if (platform() === 'web') return Promise.resolve('ok')
   return import('../../../native/device').then((d) => d.applyQiblaReminder(lang, ask)).catch(() => 'error')
 }
+/** The October dial (Qibla.tsx Compass, DialArt) instead of the new face, chosen back at build time
+ *  (VITE_QIBLA_DIAL=october; addendum 15 Dec 02:05: «واحتفظ بالقديم خلف خيار للرجوع»). */
+const OCTOBER = import.meta.env.VITE_QIBLA_DIAL === 'october'
 /** The phone's own time zone. */
 const phoneZone = () => Intl.DateTimeFormat().resolvedOptions().timeZone
 
@@ -128,7 +132,8 @@ export default function QiblaPremium() {
   const bearing = place ? qiblaBearing(place) : null
   const deg = bearing == null ? '' : num(Math.round(bearing), lang)
   const turn = heading != null && bearing != null ? turnBy(heading, bearing) : null
-  const advice = turn == null ? null : Math.abs(turn) < 5 ? s.facing : turn > 0 ? s.turnRight : s.turnLeft
+  // past 20° «أدِر جوالك لليمين» (addendum 02:05 §9), under it «قليلًا» as before
+  const advice = turn == null ? null : Math.abs(turn) < 5 ? s.facing : Math.abs(turn) > 20 ? (turn > 0 ? P.turnRightFar : P.turnLeftFar) : turn > 0 ? s.turnRight : s.turnLeft
   const aligned = sensor === 'on' && turn != null && Math.abs(turn) < 5
   // What a screen reader hears: the advice once it has held for a second (as Qibla.tsx).
   const [heard, setHeard] = useState<string | null>(null)
@@ -183,7 +188,9 @@ export default function QiblaPremium() {
       onClick={(e) => pressTap(e.target)}
     >
       <div className="qp-top">
-        <div className="qp-bg" style={{ '--qp-night': `url(${night})` } as CSSProperties} aria-hidden="true" data-testid="qp-sky" />
+        <div className="qp-bg" style={{ '--qp-night': `url(${night})` } as CSSProperties} aria-hidden="true" data-testid="qp-sky" data-light={light}>
+          <TimeLayer part="head" light={light} rtl={rtl} />
+        </div>
         <header className="qp-hd" data-testid="qp-head">
           <button
             type="button"
@@ -214,8 +221,9 @@ export default function QiblaPremium() {
           {place && bearing != null ? (
             <>
               <div className="qp-dial" data-testid="qp-compass-card">
-                <Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} />
+                {OCTOBER ? <Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} /> : <QiblaDial bearing={bearing} heading={heading ?? 0} live={sensor === 'on' && heading != null} aligned={aligned} />}
               </div>
+              <div className="qp-words">
               {sensor === 'on' && advice ? (
                 <>
                   <p className={`qp-adv${aligned ? ' is-ok' : ''}`} aria-hidden="true" data-testid="qp-advice">
@@ -253,6 +261,7 @@ export default function QiblaPremium() {
                   )}
                 </>
               )}
+              </div>
             </>
           ) : (
             <NoPlace lang={lang} onSearch={() => setSheet(true)} onPick={setPlace} />
@@ -331,7 +340,7 @@ function NoPlace({ lang, onSearch, onPick }: { lang: Lang; onSearch: () => void;
   return (
     <div className="qp-dial is-ghost">
       <div className="qp-ghost" aria-hidden="true" inert>
-        <Compass bearing={0} heading={0} aligned={false} />
+        {OCTOBER ? <Compass bearing={0} heading={0} aligned={false} /> : <QiblaDial bearing={null} heading={0} live={false} aligned={false} />}
       </div>
       <section className="qp-cta" aria-labelledby="qp-np-h" data-testid="qp-noplace">
         <h2 className="qp-ctt" id="qp-np-h">

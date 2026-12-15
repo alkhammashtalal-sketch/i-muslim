@@ -334,7 +334,7 @@ const DialArt = memo(function DialArt({ id, labels }: { id: string; labels: { n:
   )
 })
 
-const KaabaArt = memo(function KaabaArt({ id }: { id: string }) {
+export const KaabaArt = memo(function KaabaArt({ id }: { id: string }) {
   return (
     <>
       <circle r="14.5" fill="#0c1f47" stroke={`url(#${id}gold)`} strokeWidth="1.6" />

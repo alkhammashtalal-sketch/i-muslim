@@ -3080,7 +3080,11 @@
   "noPlaceTitle": "Dooro goobtaada si aan u xisaabinno qiblada",
   "noPlaceSub": "Jihada waxaa lagu xisaabiyaa taleefankaaga; goobtaadu nama soo gaarto.",
   "notifyEve": "Berri saacadda {time} qorraxdu waxay ka gudbaysaa korka Kacbada. Markaas u jeeso oo waxaad u jeeddaa qiblada.",
-  "notifyTen": "Toban daqiiqo kadib qorraxdu waxay ka gudbaysaa korka Kacbada. Markaas u jeeso oo waxaad u jeeddaa qiblada."
+  "notifyTen": "Toban daqiiqo kadib qorraxdu waxay ka gudbaysaa korka Kacbada. Markaas u jeeso oo waxaad u jeeddaa qiblada.",
+  "turnRightFar": "Taleefankaaga u leexi midig",
+  "turnLeftFar": "Taleefankaaga u leexi bidix",
+  "sideRight": "midig",
+  "sideLeft": "bidix"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Shahaadada",

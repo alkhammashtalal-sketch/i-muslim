@@ -3160,7 +3160,11 @@
   "noPlaceTitle": "Legen Sie Ihren Ort fest, um die Qibla zu berechnen",
   "noPlaceSub": "Die Richtung wird auf Ihrem Telefon berechnet; Ihr Standort erreicht uns nicht.",
   "notifyEve": "Morgen um {time} zieht die Sonne über die Kaaba. Wenden Sie sich ihr dann zu, und Sie sind der Qibla zugewandt.",
-  "notifyTen": "In zehn Minuten zieht die Sonne über die Kaaba. Wenden Sie sich ihr dann zu, und Sie sind der Qibla zugewandt."
+  "notifyTen": "In zehn Minuten zieht die Sonne über die Kaaba. Wenden Sie sich ihr dann zu, und Sie sind der Qibla zugewandt.",
+  "turnRightFar": "Drehen Sie Ihr Handy nach rechts",
+  "turnLeftFar": "Drehen Sie Ihr Handy nach links",
+  "sideRight": "nach rechts",
+  "sideLeft": "nach links"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Die Schahada",

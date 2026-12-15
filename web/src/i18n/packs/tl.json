@@ -3135,7 +3135,11 @@
   "noPlaceTitle": "Itakda ang iyong lugar para makalkula ang qiblah",
   "noPlaceSub": "Kinakalkula ang direksyon sa iyong telepono; hindi umaabot sa amin ang iyong lokasyon.",
   "notifyEve": "Bukas nang {time}, dadaan ang araw sa ibabaw ng Ka'bah. Humarap ka rito sa oras na iyon at nakaharap ka sa qiblah.",
-  "notifyTen": "Sa loob ng sampung minuto, dadaan ang araw sa ibabaw ng Ka'bah. Humarap ka rito sa oras na iyon at nakaharap ka sa qiblah."
+  "notifyTen": "Sa loob ng sampung minuto, dadaan ang araw sa ibabaw ng Ka'bah. Humarap ka rito sa oras na iyon at nakaharap ka sa qiblah.",
+  "turnRightFar": "Ipihit pakanan ang telepono mo",
+  "turnLeftFar": "Ipihit pakaliwa ang telepono mo",
+  "sideRight": "pakanan",
+  "sideLeft": "pakaliwa"
  },
  "web/src/starter/new-muslim/path.json": {
   "steps.shahada.title": "Ang Shahādah",
