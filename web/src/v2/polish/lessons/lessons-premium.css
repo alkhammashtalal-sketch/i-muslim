@@ -206,7 +206,7 @@
   gap: 10px;
 }
 /* the middle gives way before the buttons do (a long lesson's dashes on a small phone) */
-.lp #main .lsn .stepper:not(.stack, .column) {
+.lp #main .lsn .stepper:not(.stack):not(.column) {
   grid-template-columns: auto minmax(0, 1fr) auto;
 }
 .lp #main .lsn .progress {
@@ -506,7 +506,8 @@
   text-align: start;
   box-shadow: none;
 }
-.lp #main .lsn .pm-card:not(:has(.pm-time)) {
+/* a card with no time today (pm-notime, set by lesson.js; :has() is past WebView 74) */
+.lp #main .lsn .pm-card.pm-notime {
   padding-inline-end: 36px;
 }
 .lp #main .lsn .pm-card::before {
