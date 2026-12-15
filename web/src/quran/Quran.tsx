@@ -23,6 +23,11 @@ import './quran.css'
 // «محفوظاتي» with its third tab «الإجابات» (B19 «اسأل» item أ, relay/w1/topics/ask-premium.md), in a build with
 // VITE_POLISH_ASK=on only: off, the branch below is dead code, its chunk is not in the build, and the page is as it was.
 const SavedWithAnswers = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../v2/polish/ask/SavedWithAnswers')) : null
+// «القرّاء» and «التنزيلات» in the premium design (B22, relay/w1/topics/reciters-premium.md), in a build with
+// VITE_POLISH_RECITERS=on only; off, the branches are dead code, their chunks are not in the build, and the two pages
+// are the ones below as they were.
+const RecitersPremium = import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../v2/polish/reciters/RecitersPremium')) : null
+const DownloadsPremium = import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../v2/polish/reciters/DownloadsPremium')) : null
 
 type Props = {
   sura?: number
@@ -108,8 +113,22 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         <Saved />
       )
     if (page === 'ward') return <Ward />
-    if (page === 'reciters') return <Reciters />
-    if (page === 'downloads') return <DownloadsPage />
+    if (page === 'reciters')
+      return import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersPremium ? (
+        <Suspense fallback={null}>
+          <RecitersPremium />
+        </Suspense>
+      ) : (
+        <Reciters />
+      )
+    if (page === 'downloads')
+      return import.meta.env.VITE_POLISH_RECITERS === 'on' && DownloadsPremium ? (
+        <Suspense fallback={null}>
+          <DownloadsPremium />
+        </Suspense>
+      ) : (
+        <DownloadsPage />
+      )
     if (page === 'display') return <ReaderDisplayPage />
     return <QuranIndex />
   }

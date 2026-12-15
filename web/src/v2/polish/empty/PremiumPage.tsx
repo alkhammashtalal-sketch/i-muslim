@@ -54,6 +54,7 @@ export function PremiumPage({
   frames,
   children,
   testId,
+  onBack,
 }: {
   title: string
   titleLang?: string
@@ -68,6 +69,9 @@ export function PremiumPage({
   frames?: Record<string, InkAxes>
   children: ReactNode
   testId: string
+  /** Where «back» goes when this page was not opened from a daily screen (B22's reader pages: the reader, as before);
+   *  none, the home as before. */
+  onBack?: () => void
 }) {
   const { lang } = useI18n()
   const rtl = langMeta(lang).dir === 'rtl'
@@ -109,7 +113,8 @@ export function PremiumPage({
         backLabel={TODAY[lang].back}
         onBack={() => {
           markBack()
-          goBack()
+          if (onBack) onBack()
+          else goBack()
         }}
       />
       <main id="main" className="pe-main">
