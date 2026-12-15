@@ -28,6 +28,8 @@ export const FLAG_TABLES: Readonly<Record<string, readonly [env: string, on: str
   'web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT': ['VITE_POLISH_ASK', 'on'],
   // the adhkar's focus mode (VITE_ADHKAR_FOCUS=1)
   'web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT': ['VITE_ADHKAR_FOCUS', '1'],
+  // B21 «الإعدادات»: the search, its count and suggestions, the groups' and the cards' own words (SettingsPremium.tsx)
+  'web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT': ['VITE_POLISH_SETTINGS', 'on'],
 }
 
 const PACK_FILE = /\/src\/i18n\/packs\/[a-z]{2,3}\.json$/
