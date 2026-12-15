@@ -263,6 +263,8 @@ describe('the search', () => {
     expect(Q.fold('١٠ دقائق')).toBe(Q.fold('10 دقائق'))
     expect(Q.fold('۱۰ دقیقه')).toBe(Q.fold('10 دقيقه'))
     expect(Q.fold('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹')).toBe('01234567890123456789')
+    expect(Q.fold('০১২৩৪৫৬৭৮৯०१२३४५६७८९')).toBe('01234567890123456789')
+    expect(Q.fold('১০ মিনিট')).toBe(Q.fold('10 মিনিট'))
     // one written letter, one folded letter: the gold marks fall on the letters as written
     expect(Q.marks('بعد ١٠ دقائق', '10')).toEqual([[4, 6]])
     expect(Q.marks('اپنے سوالات', 'اپني')).toEqual([[0, 4]])

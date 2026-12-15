@@ -54,8 +54,9 @@ const MAP: Record<string, string> = {
   // Turkish dotless i: «ı» finds «i» as «İ» does
   'ı': 'i',
 }
-// the Arabic-Indic (٠–٩) and Persian (۰–۹) digits as the ASCII ones: «١٠» finds «10» and «۱۰»
-for (let d = 0; d < 10; d++) MAP[String.fromCharCode(0x660 + d)] = MAP[String.fromCharCode(0x6f0 + d)] = String(d)
+// the Arabic-Indic (٠–٩), Persian (۰–۹), Bengali (০–৯) and Devanagari (०–९) digits as the ASCII ones: «١٠» finds «10»,
+// «۱۰» and «১০»
+for (let d = 0; d < 10; d++) for (const zero of [0x660, 0x6f0, 0x9e6, 0x966]) MAP[String.fromCharCode(zero + d)] = String(d)
 
 /** One written character folded: '' when it is a mark the search ignores. */
 function foldChar(ch: string): string {
