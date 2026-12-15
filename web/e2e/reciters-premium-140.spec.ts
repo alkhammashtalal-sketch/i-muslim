@@ -119,7 +119,9 @@ async function ink(page: Page, name: string, sel: string, axes: 'y' | 'both') {
 }
 async function inkAll(page: Page, tag: string) {
   const out: string[] = []
-  for (const sel of ['.rcp-smp', '.rcp .rd-chip', '.rcp-snum', '.rcp-pz', '.rcp .dl-actions > button', '.rcp .dl-range-open', '.rcp-btn', '.rcp-danger', '.ph-back'])
+  // the framed words, and the icon buttons (▷, the star, the chosen mark, a sura's delete) in the first rows of each list
+  const ICONS = ['.rcp-pv', '.rd-star', '.rcp-ck.is-on', '.rcp-del'].map((x) => `.rcp-card > :nth-child(-n+4) ${x}`)
+  for (const sel of ['.rcp-smp', '.rcp .rd-chip', '.rcp-snum', '.rcp-pz', '.rcp .dl-actions > button', '.rcp .dl-range-open', '.rcp-btn', '.rcp-danger', '.ph-back', ...ICONS])
     out.push(...(await ink(page, tag, sel, 'both')))
   return out
 }
@@ -402,6 +404,12 @@ test.describe('3–5 the states', () => {
       await expect(page.getByTestId('rcp-sample')).toBeDisabled()
       await expect(page.getByTestId('rcp-sample-failed')).toHaveText(t.failed)
       await expect(page.getByTestId('mushaf-ask')).toBeDisabled()
+      await expect(page.getByTestId('rcp-download-failed')).toHaveText(t.failed)
+      // every row whose al-Fatiha is not on the device: its ▷ disabled, with the same words above the list
+      await expect(page.getByTestId('rcp-list-failed')).toHaveText(t.failed)
+      const basit = page.locator('[data-testid="rcp-row"][data-read="53"] [data-testid="rcp-sample-row"]')
+      await expect(basit).toBeDisabled()
+      await expect(basit).toHaveAttribute('aria-describedby', 'rcp-list-note')
       // al-Afasy's Fatiha is on the device: his sample still plays
       const afasy = page.locator('[data-testid="rcp-row"][data-read="123"] [data-testid="rcp-sample-row"]')
       await expect(afasy).toBeEnabled()
@@ -409,9 +417,16 @@ test.describe('3–5 the states', () => {
       await expect(afasy).toHaveAttribute('aria-pressed', 'true')
       await afasy.click()
       await shot(page, `state-offline-${lang}`)
+      await expect(afasy).not.toHaveAttribute('aria-describedby', /./)
+      await toView(page, 'rcp-list-failed')
+      await settle(page)
+      await shot(page, `state-offline-${lang}-2-list`)
+      await aa(page, `offline-${lang}`, ['#rcp-smp-note', '.rcp-cur-dl .rcp-note', '.rcp-list-note'])
       await context.setOffline(false)
       await expect(page.getByTestId('rcp-sample')).toBeEnabled()
       await expect(page.getByTestId('rcp-sample-failed')).toHaveCount(0)
+      await expect(page.getByTestId('rcp-list-failed')).toHaveCount(0)
+      await expect(basit).toBeEnabled()
     })
 
     test(`4a mobile data, the switch on ${lang}: the note, the queue waits, Wi-Fi resumes it by itself`, async ({ page }) => {
@@ -484,6 +499,22 @@ test.describe('3–5 the states', () => {
       await shot(page, `state-relaunch-paused-${lang}`)
       await page.getByTestId('mushaf-resume').click()
       await expect.poll(async () => (await downloaded(page, 123)).length, { timeout: 60_000 }).toBe(5 + 11)
+    })
+  }
+})
+
+test.describe('7 ink in a third RTL and LTR language', () => {
+  for (const lang of ['ur', 'fr'] as const) {
+    test(`${lang}: the words and the icon buttons of both pages centred by ink`, async ({ page }) => {
+      const d = DEVICES[0]
+      await open(page, d, lang, 'day', '/quran/reciters')
+      expect(await inkAll(page, `ink-${lang}`), `${lang}: «القرّاء» centred by ink`).toEqual([])
+      await page.goto('/quran/downloads')
+      await expect(page.getByTestId('downloads-premium')).toBeVisible()
+      await settle(page)
+      await page.getByTestId('downloads-54').click()
+      await settle(page)
+      expect(await inkAll(page, `ink-${lang}`), `${lang}: «التنزيلات» centred by ink`).toEqual([])
     })
   }
 })
