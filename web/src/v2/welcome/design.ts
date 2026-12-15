@@ -18,8 +18,10 @@
 //      leave welcome-premium.webp and welcome-B5.webp out of the flower build (about 7.5 MB) before the flip.
 export type WelcomeDesign = 'premium' | 'b5' | 'flower'
 
-/** The design drawn when VITE_WELCOME_DESIGN names none: the one-line switch (B8 becomes the default only after review). */
-export const DEFAULT_DESIGN: WelcomeDesign = 'premium'
+/** The design drawn when VITE_WELCOME_DESIGN names none. The flower arch since Talal's word of 15 December 10:45 on it
+ *  («هذا الي عجبني لاكن محتاج تشوف حل لتصميم الايلاند الي فوق») and of 10:48 on its island (option A, «هذا»),
+ *  relay/w1/topics/welcome-island.md item 1. The garden (premium) and B5 stay, each by VITE_WELCOME_DESIGN. */
+export const DEFAULT_DESIGN: WelcomeDesign = 'flower'
 const ASKED = import.meta.env.VITE_WELCOME_DESIGN
 export const WELCOME_DESIGN: WelcomeDesign = import.meta.env.VITE_WELCOME_DESIGN === 'b5' ? 'b5' : ASKED === 'flower' || ASKED === 'premium' ? ASKED : DEFAULT_DESIGN
 

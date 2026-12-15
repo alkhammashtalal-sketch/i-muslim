@@ -117,8 +117,13 @@ export default defineConfig(({ mode }) => {
     name: 'muslim-welcome-art',
     apply: 'build',
     closeBundle() {
-      if (welcomeDesign === 'flower') return
       const art = path.resolve(outDir, 'art')
+      // The flower build leaves out the garden's painting (welcome-premium.webp, 4.2 MB), drawn only by a premium build
+      // (design.ts, «خطوات القلب» step 5); welcome-B5.webp stays, the share cards' painting (v2/cards/draw.ts).
+      if (welcomeDesign === 'flower') {
+        if (fs.existsSync(path.join(art, 'welcome-premium.webp'))) fs.rmSync(path.join(art, 'welcome-premium.webp'))
+        return
+      }
       for (const f of fs.existsSync(art) ? fs.readdirSync(art) : []) if (/^welcome-flower(-[a-z]+)?\.webp$/.test(f)) fs.rmSync(path.join(art, f))
     },
   }

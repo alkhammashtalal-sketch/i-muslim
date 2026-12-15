@@ -38,7 +38,8 @@ import { RING_AYAH } from './ring-ayah'
 import { islandOf, IslandOrnament, type Rect } from './island'
 import { DESIGNS, WELCOME_DESIGN } from './design'
 import { drawnInkY } from './ink'
-import { CAP, CHAIN, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, capPath, centreHole, chainClip, cutoutOf, flowerTop, notchOf, type Cutout, type FlowerTop } from './flower'
+import { CAP, CHAIN, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, SKY_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, frameOf, notchOf, notchSkyOf, skyOf, type Cutout, type FlowerTop } from './flower'
+import { IslandFrame, SkyPatch } from './island-frame'
 import { AyahCloud, creamDrawn } from './AyahCloud'
 import { AYAH_END } from './cloud'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
@@ -271,7 +272,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       // (the page's own <img>, decoded as the premium welcome's is: a separate Image of the same file left the iPhone
       // drawing the page for 2 s without its painting after the launch screen went, B8's first simulator run)
       FLOWER
-        ? chosen.current!.promise.then(() => Promise.all([paint.current?.decode().catch(() => undefined), decoded(CHAIN.src), decoded(CREAM_SRC), Promise.race([creamDrawn, new Promise((r) => setTimeout(r, 1500))]), decoded(EDGE_SRC)]))
+        ? chosen.current!.promise.then(() => Promise.all([paint.current?.decode().catch(() => undefined), decoded(CHAIN.src), decoded(CREAM_SRC), Promise.race([creamDrawn, new Promise((r) => setTimeout(r, 1500))]), decoded(EDGE_SRC), decoded(SKY_SRC)]))
         : paint.current?.decode().catch(() => undefined),
       decoded('/brand/logo-i.png'),
       decoded('/brand/logo-palm.png'),
@@ -422,6 +423,11 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const island = isNative() && !isAndroid() ? islandOf(screen.w, screen.h, screen.top) : null
   // B8: the cutout the flower arch's chain hangs from (null: none measured, the chain whole to the top edge)
   const cut: Cutout | null = FLOWER && top === 'chain' ? cutoutOf({ ios: isNative() && !isAndroid(), island, notch: isNative() && !isAndroid() ? notchOf(screen.w, screen.h, screen.top) : null, hole: hole.current.rect }) : null
+  // The island's setting (./flower.ts, welcome-island.md): the gold frame round a measured island; the clear sky round
+  // it, round a measured notch and round Android's hole; nothing more anywhere else.
+  const frame = cut?.kind === 'island' && cut.rect ? frameOf(cut.rect) : null
+  const skyCut = FLOWER && top === 'chain' ? (cut?.rect ?? (isNative() && !isAndroid() ? notchSkyOf(screen.w, screen.h, screen.top) : null)) : null
+  const sky = skyCut ? skyOf(skyCut) : null
   return (
     <div
       className={`wl${CLOUDED ? ' wl-premium' : ''}${FLOWER ? ' wl-flower' : ''}${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
@@ -440,6 +446,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ ...S_EDGE, top: box.top, height: box.height }} />}
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
+        {sky && <SkyPatch sky={sky} box={box} />}
         {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} />}
         {!brief && (
         <button
@@ -484,7 +491,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         <span className="wl-mark wl-mark-palm" role="img" aria-label={t.logoPalm} />
       </div>
       {island && !FLOWER && <IslandOrnament island={island} w={screen.w} h={screen.h} />}
-      {cut?.rect && <FlowerCap cut={cut} x={box.left + (CHAIN_X / 1320) * box.width} w={screen.w} h={screen.h} />}
+      {frame ? <IslandFrame frame={frame} w={screen.w} h={screen.h} /> : cut?.rect && <FlowerCap cut={cut} x={box.left + (CHAIN_X / 1320) * box.width} w={screen.w} h={screen.h} />}
     </div>
   )
 }
@@ -554,3 +561,4 @@ function FlowerCap({ cut, x, w, h }: { cut: Cutout; x: number; w: number; h: num
     </svg>
   )
 }
+

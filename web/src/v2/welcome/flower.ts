@@ -105,3 +105,65 @@ export function capPath(x: number, y: number): string {
   const f = (n: number) => +n.toFixed(2)
   return `M${f(x - h)} ${f(y)} L${f(x + h)} ${f(y)} Q${f(x + h - 1.5)} ${f(y + CAP.h - 0.3)} ${f(x)} ${f(y + CAP.h)} Q${f(x - h + 1.5)} ${f(y + CAP.h - 0.3)} ${f(x - h)} ${f(y)} Z`
 }
+
+// The island's setting (relay/w1/topics/welcome-island.md; Talal 15 December 10:45 on the flower arch «هذا الي عجبني
+// لاكن محتاج تشوف حل لتصميم الايلاند الي فوق», and 10:48 «هذا» on option A: island-options/A-gold-setting.png).
+//   - Round a Dynamic Island measured in ./island.tsx: a patch of clear sky (below) and the gold frame of option A, the
+//     chain leaving the frame's foot on its middle; the frame in place of the cap and the darkening.
+//   - A notch measured in NOTCHES (even one whose key is shared: the sky is soft, it needs no exact frame): the sky
+//     alone, the chain whole under the notch as before; no frame (notches.md: a key fits more than one notch).
+//   - Android's punch hole: the sky alone, the cap as before.
+//   - Anything not measured: as before, nothing added.
+// iOS gives a web view no word of the island growing (a call, a live activity): the safe area, the window's size and
+// the page's events stay the same, and UIKit has no public island frame or state, even natively. So the frame stays
+// as it is (item 5: «إن لم يكن في WebView إشارة موثوقة لذلك، يبقى الإطار»); the island grows over it as over the
+// painting. The frame and the sky are not in the launch screen: they come in with the pill and «ابدأ» (.wl-isle).
+
+/** The frame of option A, in points: the inner line a capsule 4.3 out from the island's edge (its centre line), 1 wide,
+ *  in #D6B262, its corners half its height; a hairline 3.3 further out in the same gold at 45%; the bezel between the
+ *  island and the hairline the setting's deep lapis (the mock's 17, 38, 83); a dot 4 across 13 out from the inner line
+ *  on each side on the island's middle, a short line either side of it (2.3 clear of the dot: the inner one to the
+ *  hairline, the outer one 6 long). Measured on A-gold-setting.png (1320 wide for 440): the line 12 px out, the dot 12 px
+ *  across, the dashes 18 px with 7 px gaps. */
+export const FRAME = { gap: 4.3, stroke: 1, gold: '#D6B262', outer: 3.3, hair: 0.5, hairOpacity: 0.45, fill: '#112653', dot: 4, dotOut: 13, dashGap: 2.3, dash: 6, dashStroke: 0.6 } as const
+export type Capsule = { x: number; y: number; w: number; h: number; r: number }
+export type Frame = { cx: number; cy: number; inner: Capsule; outer: Capsule; foot: number; dots: { x: number; y: number }[]; dashes: { x1: number; x2: number; y: number }[] }
+
+/** The frame round an island (points): every part centred on the island's own centre. */
+export function frameOf(island: Rect): Frame {
+  const grow = (g: number): Capsule => ({ x: island.x - g, y: island.y - g, w: island.w + 2 * g, h: island.h + 2 * g, r: island.h / 2 + g })
+  const inner = grow(FRAME.gap)
+  const outer = grow(FRAME.gap + FRAME.outer)
+  const cx = island.x + island.w / 2
+  const cy = island.y + island.h / 2
+  const dots: Frame['dots'] = []
+  const dashes: Frame['dashes'] = []
+  for (const s of [-1, 1]) {
+    // the inner line's side, then out from it
+    const side = s < 0 ? inner.x : inner.x + inner.w
+    const hairSide = s < 0 ? outer.x : outer.x + outer.w
+    const dot = side + s * FRAME.dotOut
+    dots.push({ x: dot, y: cy })
+    const near = dot - s * (FRAME.dot / 2 + FRAME.dashGap)
+    const far = dot + s * (FRAME.dot / 2 + FRAME.dashGap)
+    dashes.push({ x1: Math.min(hairSide, near), x2: Math.max(hairSide, near), y: cy })
+    dashes.push({ x1: Math.min(far, far + s * FRAME.dash), x2: Math.max(far, far + s * FRAME.dash), y: cy })
+  }
+  return { cx, cy, inner, outer, foot: outer.y + outer.h, dots, dashes }
+}
+
+/** The clear sky round the cutout (item 2), in points: from the screen's top edge to 78 down, from 37 left of the cutout
+ *  to 37 right of it; its sides and foot fading out over their last 9 (the top is the screen's edge). The ground is the
+ *  painting's own lapis (SKY_SRC, design/welcome-flower/make-sky.py: 200 × 200 painting px, laid with its mirror images
+ *  in a 400 × 400 cell at the painting's scale). Over the painting, under the chain: the chain and the lantern stay. */
+export const SKY = { side: 37, foot: 78, feather: 9, tile: 200 } as const
+export const SKY_SRC = '/art/welcome-flower-sky.webp'
+export function skyOf(cut: Rect): Rect {
+  return { x: cut.x - SKY.side, y: 0, w: cut.w + 2 * SKY.side, h: SKY.foot }
+}
+
+/** A notch measured in NOTCHES, its key shared or not: the sky's place (the cap waits for an exact frame, notchOf). */
+export function notchSkyOf(w: number, h: number, top: number): Rect | null {
+  const r = (n: number) => Math.round(n)
+  return NOTCHES.find((k) => k.w === r(w) && k.h === r(h) && k.top === r(top))?.notch ?? null
+}

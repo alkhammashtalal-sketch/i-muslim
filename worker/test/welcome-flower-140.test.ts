@@ -35,9 +35,9 @@ describe('the flower-arch paintings (items 1–2)', () => {
     expect(webp('/art/welcome-premium.webp').kind).toBe('VP8L')
     expect(read('design/welcome-flower/make-art.py')).toContain("lossless=True")
   })
-  it('behind VITE_WELCOME_DESIGN=flower; premium the default until the one line DEFAULT_DESIGN; no earlier design removed', () => {
-    expect(DEFAULT_DESIGN).toBe('premium')
-    expect(WELCOME_DESIGN).toBe('premium')
+  it('the default by the one line DEFAULT_DESIGN (Talal 15 December 10:45, welcome-island.md item 1); no earlier design removed', () => {
+    expect(DEFAULT_DESIGN).toBe('flower')
+    expect(WELCOME_DESIGN).toBe('flower')
     expect(Object.keys(DESIGNS).sort()).toEqual(['b5', 'flower', 'premium'])
     for (const d of Object.values(DESIGNS)) expect(fs.existsSync(path.join(ROOT, 'web/public', d.src)), d.src).toBe(true)
     // «مسلم» on the same disc: the medallion matched over its gold ring at (−0.03, +0.20) px of the premium one's
@@ -48,13 +48,15 @@ describe('the flower-arch paintings (items 1–2)', () => {
 })
 
 describe('the flower arch\'s files only in a build that draws it (the apps\' folder budget)', () => {
-  it('a build of another design leaves out welcome-flower*.webp; the flower build keeps them', () => {
+  it('a build of another design leaves out welcome-flower*.webp; the flower build keeps them and leaves out the garden\'s painting', () => {
     const vite = read('web/vite.config.ts')
-    expect(vite).toContain("if (welcomeDesign === 'flower') return")
+    expect(vite).toMatch(/if \(welcomeDesign === 'flower'\) \{\n\s+if \(fs\.existsSync\(path\.join\(art, 'welcome-premium\.webp'\)\)\) fs\.rmSync\(path\.join\(art, 'welcome-premium\.webp'\)\)\n\s+return\n/)
+    // the share cards' painting stays in every build
+    expect(vite).not.toMatch(/rmSync\([^)]*welcome-B5/)
     expect(vite).toMatch(/welcomeDefault = \/DEFAULT_DESIGN: WelcomeDesign = '\(\\w\+\)'\//)
     expect(vite).toContain('/^welcome-flower(-[a-z]+)?\\.webp$/')
     expect(vite).toContain('      welcomeArt,\n')
-    for (const f of ['welcome-flower.webp', 'welcome-flower-rosette.webp', 'welcome-flower-chain.webp', 'welcome-flower-cream.webp', 'welcome-flower-edge.webp'])
+    for (const f of ['welcome-flower.webp', 'welcome-flower-rosette.webp', 'welcome-flower-chain.webp', 'welcome-flower-cream.webp', 'welcome-flower-edge.webp', 'welcome-flower-sky.webp'])
       expect(/^welcome-flower(-[a-z]+)?\.webp$/.test(f)).toBe(true)
     expect(/^welcome-flower(-[a-z]+)?\.webp$/.test('welcome-premium.webp')).toBe(false)
   })
