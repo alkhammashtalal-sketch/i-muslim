@@ -44,5 +44,11 @@ else if (import.meta.env.VITE_CAL_TEST) void import('./cal-test').then((m) => m.
 else {
   activateWorld(initialWorld())
   const w0 = initialWorld()
-  void Promise.all([loadPack(initialLang()), w0 && readyUi(w0) ? loadReadyUi(w0) : null]).finally(start)
+  // «حبر» (VITE_THEME_INK=on only; theme/ink-runtime.ts): the reader's style marked on the root before the first render,
+  // and «حبر»'s sheets first when it is the choice. Off, this folds to the line as it was.
+  void (
+    import.meta.env.VITE_THEME_INK === 'on'
+      ? Promise.all([loadPack(initialLang()), w0 && readyUi(w0) ? loadReadyUi(w0) : null, import('./theme/ink-runtime').then((m) => m.startInk(), () => undefined)])
+      : Promise.all([loadPack(initialLang()), w0 && readyUi(w0) ? loadReadyUi(w0) : null])
+  ).finally(start)
 }
