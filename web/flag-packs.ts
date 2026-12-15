@@ -28,6 +28,10 @@ export const FLAG_TABLES: Readonly<Record<string, readonly [env: string, on: str
   'web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT': ['VITE_POLISH_ASK', 'on'],
   // the adhkar's focus mode (VITE_ADHKAR_FOCUS=1)
   'web/src/v2/daily/adhkar/focus/strings-focus.ts#FOCUS_TEXT': ['VITE_ADHKAR_FOCUS', '1'],
+  // B16 «التقويم»: «مناسباتي», the seasons' reminders (calendar-plan.ts, SeasonReminderRows.tsx) and the screen's own
+  'web/src/native/my-calendar-strings.ts#MY_CALENDAR_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
+  'web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
+  'web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM': ['VITE_POLISH_CALENDAR', 'on'],
 }
 
 const PACK_FILE = /\/src\/i18n\/packs\/[a-z]{2,3}\.json$/

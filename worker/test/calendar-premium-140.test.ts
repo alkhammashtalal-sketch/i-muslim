@@ -923,3 +923,37 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
     expect(gaveWay).toBeGreaterThan(0)
   }, 900_000)
 })
+
+describe('the flag-off build carries none of B16\'s strings (the size review of 15 Dec, budget-0072-add160)', () => {
+  it('the packs keep every string; a build with VITE_POLISH_CALENDAR off drops only B16\'s three tables, one with it on keeps the pack byte for byte', async () => {
+    const { FLAG_TABLES, dropFlagTables } = await import('../../web/flag-packs')
+    const ids = Object.keys(FLAG_TABLES).filter((id) => FLAG_TABLES[id][0] === 'VITE_POLISH_CALENDAR')
+    expect(ids.sort()).toEqual(['web/src/native/my-calendar-strings.ts#MY_CALENDAR_TEXT', 'web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT', 'web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM'])
+    const dir = path.join(ROOT, 'web/src/i18n/packs')
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) {
+      const src = fs.readFileSync(path.join(dir, f), 'utf8')
+      const pack = JSON.parse(src)
+      for (const id of ids) expect(Object.keys(pack[id] ?? {}).length, `${f} ${id}`).toBeGreaterThan(0)
+      // switch on: the pack as it is
+      expect(dropFlagTables(src, Object.fromEntries(Object.values(FLAG_TABLES))), f).toBeNull()
+      // switch off: those tables gone, every other table and string the same
+      const off = JSON.parse(dropFlagTables(src, {})!)
+      for (const id of ids) expect(off[id], f).toBeUndefined()
+      const rest = Object.fromEntries(Object.entries(pack).filter(([k]) => !(k in FLAG_TABLES)))
+      expect(Object.fromEntries(Object.entries(off).filter(([k]) => !(k in FLAG_TABLES))), f).toEqual(rest)
+    }
+    expect(read('web/vite.config.ts')).toMatch(/flagPacks\(\{ \.\.\.process\.env, \.\.\.env \}\)/)
+  })
+  it('only the premium code reads the seasons\' words: the reminders module takes them as a type, B16\'s planner hands them in', () => {
+    const rem = read('web/src/native/reminders.ts')
+    expect(rem).not.toMatch(/^import \{[^}]*\} from '\.\/season-reminder-strings'/m)
+    expect(rem).toMatch(/^import type \{ SeasonReminderText \} from '\.\/season-reminder-strings'/m)
+    const plan = read('web/src/native/calendar-plan.ts')
+    expect(plan).toContain("remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths, SEASON_REMINDER_TEXT)")
+    expect(plan).toContain('intendedReminder(day, t, input.extra, input.lang, offset, intended, SEASON_REMINDER_TEXT)')
+    // every module that imports the strings' values is behind the switch, lazily
+    for (const f of ['web/src/native/SeasonReminderRows.tsx', 'web/src/v2/polish/calendar/FastRemindSheet.tsx', 'web/src/v2/polish/calendar/CalendarPremium.tsx', 'web/src/v2/polish/calendar/MyCalendar.tsx', 'web/src/native/calendar-plan.ts'])
+      expect(read(f), f).toMatch(/from '[./]+(native\/)?(season-reminder|my-calendar)-strings'/)
+    expect(read('web/src/native/AlertSettings.tsx')).toMatch(/const SeasonReminderRows = import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(/)
+  })
+})
