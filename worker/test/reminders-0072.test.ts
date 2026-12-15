@@ -39,6 +39,7 @@ import {
   type ExtraReminders,
   type ReminderHadiths,
 } from '../../web/src/native/reminders'
+import { SEASON_REMINDER_TEXT } from '../../web/src/native/season-reminder-strings'
 import { parseRoute } from '../../web/src/quran/route'
 import { toolHadithIds } from '../../web/scripts/native-offline-gen'
 import { hadithLinesOf } from './hadith-data'
@@ -353,7 +354,7 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
   })
   it('its words are the calendar\'s own «غدًا…» line, its evidence the row of data/fasting-days.json as it is', () => {
     const day = ymd('2027-05-14')
-    const [r] = remindersOfDay(day, times(day), on({ fastArafah: true }), 'ar', 0, H)
+    const [r] = remindersOfDay(day, times(day), on({ fastArafah: true }), 'ar', 0, H, SEASON_REMINDER_TEXT)
     expect(r).toMatchObject({ kind: 'fastSeason', title: 'صيام يوم عرفة', url: '/today/calendar' })
     const row = FD.reasons.arafah
     expect(r.body.split('\n')).toEqual(['غدًا يوم عرفة: يُستحب صيامه', `«${row.quote.ar}»`, `${row.gradeAr} · ${row.attributionAr}`])
@@ -367,10 +368,10 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
     }
     // six of Shawwal: «يُستحب صيام ستة أيام منه»; the evening of the Eid, 9 March 2027
     const eid = ymd('2027-03-09')
-    expect(remindersOfDay(eid, times(eid), on({ fastShawwal: true }), 'ar', 0, H)[0].body.split('\n')[0]).toBe('غدًا من شوال: يُستحب صيام ستة أيام منه')
+    expect(remindersOfDay(eid, times(eid), on({ fastShawwal: true }), 'ar', 0, H, SEASON_REMINDER_TEXT)[0].body.split('\n')[0]).toBe('غدًا من شوال: يُستحب صيام ستة أيام منه')
     // the 32 languages: a title and the calendar's line in each
     for (const l of BUILT) {
-      const [x] = remindersOfDay(day, times(day), on({ fastArafah: true }), l, 0, H)
+      const [x] = remindersOfDay(day, times(day), on({ fastArafah: true }), l, 0, H, SEASON_REMINDER_TEXT)
       expect(x.title, l).toBeTruthy()
       expect(x.body.split('\n')[0], l).not.toContain('{')
     }
@@ -381,8 +382,10 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
     let met = 0
     for (const e of evenings(allOn)) {
       const day = ymd(e.day)
-      const rs = remindersOfDay(day, times(day), both, 'ar', 0, H).filter((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === 'fastSeason')
+      const rs = remindersOfDay(day, times(day), both, 'ar', 0, H, SEASON_REMINDER_TEXT).filter((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === 'fastSeason')
       expect(rs.map((r) => r.kind), e.day).toEqual(['fastSeason'])
+      // without the seasons' words (any caller but B16's planner): no season alert, and still no other that evening
+      expect(remindersOfDay(day, times(day), both, 'ar', 0, H).filter((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === 'fastSeason'), e.day).toEqual([])
       const w = new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCDay()
       if (w === 1 || w === 4) met++
     }

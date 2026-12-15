@@ -15,6 +15,7 @@ import { isBell } from './goal-budget'
 import { dayTimes, ymdIn } from '../daily/prayer'
 import { anyExtraOn, intendedReminder, remindersOfDay, seasonsOnly, withoutSeasons, SEASON_KIND } from './reminders'
 import { anyEventAlert, eventAlertsOfDay, type MyEvents } from './my-calendar'
+import { SEASON_REMINDER_TEXT } from './season-reminder-strings'
 import type { SuhoorAlert } from './suhoor'
 
 /** The new alerts are planned this many days ahead (an occasion's «a week before» reminder included). */
@@ -44,13 +45,13 @@ export function calendarAlerts(input: PlanInput, cal: CalendarInput): PlannedAle
     for (let k = -1; k < CALENDAR_DAYS; k++) {
       const day = addDays(today, k)
       const t = dayTimes(input.place, day, { method: input.method, asr: input.asr, adjust: input.adjust })
-      const said = seasons ? remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths) : []
+      const said = seasons ? remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths, SEASON_REMINDER_TEXT) : []
       for (const r of said) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
       // the evening before a day intended: when that evening says no other fasting reminder (the plan's or a season's)
       if (intended) {
         const planned = base && anyExtraOn(base) ? remindersOfDay(day, t, base, input.lang, offset, input.reminderHadiths) : []
         if (![...said, ...planned].some((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === SEASON_KIND)) {
-          const r = intendedReminder(day, t, input.extra, input.lang, offset, intended)
+          const r = intendedReminder(day, t, input.extra, input.lang, offset, intended, SEASON_REMINDER_TEXT)
           if (r && r.at > now) out.push({ id: alertId(day, r.kind), ...r })
         }
       }

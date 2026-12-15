@@ -16,7 +16,11 @@ import { FAST_HADITHS, fastDayYmd, type FastReason } from '../v2/daily/fasting-m
 import { tomorrowLine } from '../v2/daily/fasting-line'
 import { FAST } from '../v2/daily/strings-fasting'
 import { REMINDER_TEXT } from './reminder-strings'
-import { SEASON_REMINDER_TEXT } from './season-reminder-strings'
+// The seasons' words (B16) only as a type: the premium planner (calendar-plan.ts) and screens hand them in, so a build
+// without VITE_POLISH_CALENDAR carries none of them (the flag-off Android folder, budget-0072-add160).
+import type { SeasonReminderText } from './season-reminder-strings'
+/** The seasons' words in every language (season-reminder-strings.ts SEASON_REMINDER_TEXT). */
+export type SeasonTexts = Readonly<Record<string, SeasonReminderText>>
 import { lineBeside, type Method2File } from '../v2/method2/m2-model'
 import { peekMethod2 } from '../v2/method2/m2-cache'
 
@@ -232,22 +236,24 @@ export function fastNotice(day: Ymd, offset: number, on: Pick<ExtraReminders, 'f
 /** The evening before a day the person intends to fast (B16, «نويتُ صيامه»): the calendar's «غدًا…» line of that day
  *  when it has one, or «غدًا يوم نويتَ صيامه»; after Maghrib by the seasons' minutes; never before a day «لا يُصام». It
  *  takes the seasons' slot: planAlerts says it only on an evening with no other fasting reminder. */
-export function intendedReminder(day: Ymd, t: Pick<DayTimes, 'maghrib'>, r: ExtraReminders | undefined, lang: string, offset: number, intended: readonly string[]): ReminderAlert | null {
+export function intendedReminder(day: Ymd, t: Pick<DayTimes, 'maghrib'>, r: ExtraReminders | undefined, lang: string, offset: number, intended: readonly string[], text: SeasonTexts): ReminderAlert | null {
   const tomorrow = nextDay(day)
   const key = `${tomorrow.y}-${String(tomorrow.m).padStart(2, '0')}-${String(tomorrow.d).padStart(2, '0')}`
   if (!intended.includes(key)) return null
   const fd = fastDayYmd(tomorrow, offset)
   if (fd?.kind === 'not') return null
-  const L = (SEASON_REMINDER_TEXT as Record<string, unknown>)[lang] ? lang : 'ar'
-  const st = SEASON_REMINDER_TEXT[L as keyof typeof SEASON_REMINDER_TEXT]
+  const L = text[lang] ? lang : 'ar'
+  const st = text[L]
   const line = tomorrowLine(fd, weekday(tomorrow), ((FAST as Record<string, unknown>)[L] ? L : 'ar') as keyof typeof FAST)
   const at = t.maghrib.getTime() + (r?.fastSeasonMin ?? EXTRA_DEFAULTS.fastSeasonMin) * 60_000
   if (!Number.isFinite(at)) return null
   return { kind: SEASON_KIND, at, title: st.intendTitle, body: line?.text ?? st.intendLine, url: '/today/calendar' }
 }
 
-/** The reminders of one civil day of the place, after `now` (the planner keeps the 64). */
-export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'>, r: ExtraReminders, lang: string, hijriOffset: number, source: ReminderHadiths = REMINDER_HADITHS): ReminderAlert[] {
+/** The reminders of one civil day of the place, after `now` (the planner keeps the 64). A season's reminder needs its
+ *  words (`seasonText`, B16's planner only); without them a season that evening says nothing here, its evening's
+ *  Monday-Thursday or white days' reminder still giving way to it. */
+export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'>, r: ExtraReminders, lang: string, hijriOffset: number, source: ReminderHadiths = REMINDER_HADITHS, seasonText?: SeasonTexts): ReminderAlert[] {
   const s = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
   const L = REMINDER_TEXT[lang] ? lang : 'ar'
   const at = (k: ReminderKind) => t[ANCHOR[k]].getTime() + r[minKey(k)] * 60_000
@@ -262,10 +268,10 @@ export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'
   const season = seasonFor(day, hijriOffset, r)
   if (season) {
     const fs = FAST[L as keyof typeof FAST] ?? FAST.ar
-    const st = SEASON_REMINDER_TEXT[L as keyof typeof SEASON_REMINDER_TEXT] ?? SEASON_REMINDER_TEXT.ar
+    const st = seasonText ? (seasonText[L] ?? seasonText.ar) : null
     const line = fs.tomorrow.replace('{day}', fs.names[season.reason as keyof typeof fs.names]).replace('{status}', fs.status[season.reason === 'six_shawwal' ? 'recSix' : 'rec'])
     const when = t.maghrib.getTime() + r.fastSeasonMin * 60_000
-    if (Number.isFinite(when)) out.push({ kind: SEASON_KIND, at: when, title: st.title[season.id], body: [line, ...seasonHadithLines(season.reason, L)].join('\n'), url: '/today/calendar' })
+    if (st && Number.isFinite(when)) out.push({ kind: SEASON_KIND, at: when, title: st.title[season.id], body: [line, ...seasonHadithLines(season.reason, L)].join('\n'), url: '/today/calendar' })
   } else if (r.fastBid || r.fastMonThu) {
     // The day's line, then what the fasting calendar says of it (add-on 0072-add156 §2): «غدًا الاثنين: يُستحب صيامه».
     const fs = FAST[L as keyof typeof FAST] ?? FAST.ar
