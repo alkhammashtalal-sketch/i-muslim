@@ -398,6 +398,55 @@ test(`a result opening content in place: the adhan's rows unfolded and shown, th
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'opened-sound-ar-390-playwright.png') })
 })
 
+// the review of 3c03fed1a: a group's closing line is no row's own (the prayers' rows, then the silent switch's line);
+// the light on a shown row goes; the adhan panel's small words at AA on the card; the language's name in its <bdi lang>;
+// the sources' rows open a sheet
+test(`a group's closing line is not the last row's: «الأذان» finds no «العشاء» with the silent line; the light goes; AA in the adhan panel`, async ({ page }) => {
+  await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
+  await settle(page)
+  const help = (await page.getByTestId('adhan-help').textContent())!.replace(/\s+/g, ' ').trim()
+  expect(help.length).toBeGreaterThan(10)
+  const q = page.getByTestId('sp-search')
+  await q.fill('الأذان')
+  const results = page.locator('[data-testid="sp-results"] .sp-row')
+  await expect(results.first()).toBeVisible()
+  for (const row of await results.all()) {
+    const title = (await row.locator('.sp-t').textContent())!.trim()
+    const sub = (await row.locator('.sp-sb').allTextContents()).join(' ').replace(/\s+/g, ' ').trim()
+    if (['الفجر', 'الظهر', 'العصر', 'المغرب', 'العشاء'].includes(title)) expect(sub, title).toBe('')
+    expect(sub === help && title !== '', `${title}: ${sub}`).toBe(false)
+  }
+  // a row's own line still its own: «الأذان يُسمع دائمًا» by a word of it
+  await q.fill('يتجاوزه')
+  await expect(page.locator('[data-testid="sp-results"] .sp-t', { hasText: 'الأذان يُسمع دائمًا' })).toHaveCount(1)
+  // the light on the row shown, then gone
+  await q.fill('فحص الأذان')
+  await page.locator('[data-testid="sp-results"] .sp-row', { hasText: 'فحص الأذان' }).first().click()
+  await expect(page.locator('.sp-flash')).toHaveCount(1)
+  await expect(page.locator('.sp-flash')).toHaveCount(0, { timeout: 3000 })
+  await page.getByTestId('sp-sound').click()
+  await expect(page.getByTestId('sp-sound-panel')).toBeHidden()
+  // the language's name in its own language; the sources' rows open a sheet
+  await expect(page.getByTestId('settings-language').locator('bdi[lang="ar"]')).toHaveText('العربية')
+  for (const k of ['pin-tafsir', 'pin-hadith']) await expect(page.locator(`[data-sp-key="${k}"]`)).toHaveAttribute('aria-haspopup', 'dialog')
+  // the adhan panel's small words: 4.5 and over on the card's paper (#f8eed6, its darker end)
+  await page.getByTestId('sp-sound').click()
+  await expect(page.getByTestId('sp-sound-panel')).toBeVisible()
+  const ratios = await page.evaluate(() => {
+    const lum = (c: string) => {
+      const [r, g, b] = c.match(/\d+(\.\d+)?/g)!.slice(0, 3).map((x) => Number(x) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b
+    }
+    const paper = lum('rgb(248, 238, 214)')
+    return [...document.querySelectorAll('#sp-sound-panel .adhan-now, #sp-sound-panel .adhan-check-sub')].map((e) => {
+      const l = lum(getComputedStyle(e).color)
+      return (Math.max(l, paper) + 0.05) / (Math.min(l, paper) + 0.05)
+    })
+  })
+  expect(ratios.length).toBeGreaterThan(0)
+  for (const r of ratios) expect(r).toBeGreaterThanOrEqual(4.5)
+})
+
 test(`«صوت تنبيه الصلاة»: one row with its sound's name, unfolding the sounds and the adhan; a row's own line is searched`, async ({ page }) => {
   await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
   await settle(page)

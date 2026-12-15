@@ -302,7 +302,8 @@ dialog.sp-dialog.sp-ornate::backdrop {
   color: var(--sp-muted);
   text-align: end;
 }
-.sp-ornate .sp-v > span {
+.sp-ornate .sp-v > span,
+.sp-ornate .sp-v > bdi {
   min-width: 0;
   overflow-wrap: anywhere;
 }
@@ -1039,4 +1040,16 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-ask > .section > p.small:not(:last-child) {
   border-bottom: 1px solid var(--sp-rule);
+}
+
+/* The adhan's panel on the card's paper (AA, 4.5 and over): the prayer's sound («مطلع الأذان», «الصلاة خير من النوم»)
+ * and the check's small lines take the hints' ink, here only (the base keeps var(--faint)) */
+.sp-ornate .sp-dev .adhan-settings .adhan-now,
+.sp-ornate .sp-dev .adhan-settings .adhan-check-sub {
+  color: #5f574b;
+}
+
+/* the adhan's note is the row's line («صوت تنبيه الصلاة»), drawn once: not again in its panel */
+.sp-ornate .sp-fold [data-testid='alert-adhan-note'] {
+  display: none;
 }

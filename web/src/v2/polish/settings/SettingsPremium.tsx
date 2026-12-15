@@ -107,6 +107,10 @@ export type SpRow = SearchRow & {
   expanded?: boolean
   controls?: string
   open?: () => void
+  /** the value's language, drawn in its own <bdi lang> (the language row's name of the language, as SettingsSheet) */
+  valueLang?: string
+  /** the tap opens a sheet (aria-haspopup, as SettingsSheet's pin rows) */
+  popup?: 'dialog'
 }
 
 /** The frames centred by their ink (ink-nudge.ts; CLAUDE.md §8, Talal 3 Dec 09:43). */
@@ -230,18 +234,24 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
   // (AlertSettings part="sound", mounted folded, so the search reads its rows and its effects run as before)
   const [soundOpen, setSoundOpen] = useState(false)
   const [soundValue, setSoundValue] = useState<string>()
+  // the adhan's note under the row only where the adhan is offered (AlertSettings: offered.includes('adhan')), and once:
+  // the panel's own copy is not drawn (settings-premium.css, alert-adhan-note)
+  const [adhanOffered, setAdhanOffered] = useState(false)
   const soundPanel = useRef<HTMLDivElement>(null)
   useEffect(() => {
     const p = soundPanel.current
     if (!open || !p) return
-    const read = () => setSoundValue(p.querySelector('.sound-rows [role=radio][aria-checked="true"]')?.textContent?.trim() || undefined)
+    const read = () => {
+      setSoundValue(p.querySelector('.sound-rows [role=radio][aria-checked="true"]')?.textContent?.trim() || undefined)
+      setAdhanOffered(!!p.querySelector('[data-testid="alert-sound-adhan"]'))
+    }
     read()
     if (typeof MutationObserver !== 'function') return
     const mo = new MutationObserver(read)
     mo.observe(p, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-checked'] })
     return () => mo.disconnect()
   }, [open, native])
-  const sound = useMemo(() => ({ value: soundValue, open: soundOpen, toggle: () => setSoundOpen((o) => !o), show: () => setSoundOpen(true) }), [soundValue, soundOpen])
+  const sound = useMemo(() => ({ value: soundValue, adhan: adhanOffered, open: soundOpen, toggle: () => setSoundOpen((o) => !o), show: () => setSoundOpen(true) }), [soundValue, adhanOffered, soundOpen])
   const rows = useMemo(
     () => buildRows({ lang, t, settings, pins, reciter, native, openLook, setPinFor, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound }),
     [lang, t, settings, pins, reciter, native, openLook, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound],
@@ -272,9 +282,18 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
         const f = el.matches('button, a, select, input, [tabindex]') ? el : el.querySelector<HTMLElement>('[role=radio][aria-checked=true], button, select, input, a')
         f?.focus({ preventScroll: true })
       }
+      // a brief light on the row shown, then gone: after its 1.4 s animation, or with less motion a still ring for 1.5 s
+      // (each reveal its own: an earlier one's timer leaves a newer light alone)
       el.classList.remove('sp-flash')
       void el.offsetWidth
       el.classList.add('sp-flash')
+      const mark = String(Date.now() + Math.random())
+      el.dataset.spFlash = mark
+      window.setTimeout(() => {
+        if (el.dataset.spFlash !== mark) return
+        el.classList.remove('sp-flash')
+        delete el.dataset.spFlash
+      }, 1500)
     }, 60)
   }, [])
 
@@ -684,11 +703,16 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
         {(r.value || r.valueNode) && (
           <span className="v2-set-value sp-v">
             {r.valueNode}
-            {r.value && (
-              <span>
-                <Marked text={r.value} ranges={hit?.value} />
-              </span>
-            )}
+            {r.value &&
+              (r.valueLang ? (
+                <bdi lang={r.valueLang}>
+                  <Marked text={r.value} ranges={hit?.value} />
+                </bdi>
+              ) : (
+                <span>
+                  <Marked text={r.value} ranges={hit?.value} />
+                </span>
+              ))}
             {(r.key === 'pin-tafsir' || r.key === 'pin-hadith') && pins[r.key === 'pin-tafsir' ? 'tafsir' : 'hadith'] !== 'best' && pins[r.key === 'pin-tafsir' ? 'tafsir' : 'hadith'] !== 'all' && (
               <span className="v2-pinmark">
                 <IconPin />
@@ -732,7 +756,7 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
         </div>
       )
     return (
-      <button key={r.key} type="button" className={cls} onClick={tap} disabled={r.disabled} aria-expanded={hit ? undefined : r.expanded} aria-controls={hit ? undefined : r.controls} data-sp-key={own} data-testid={testid}>
+      <button key={r.key} type="button" className={cls} onClick={tap} disabled={r.disabled} aria-expanded={hit ? undefined : r.expanded} aria-controls={hit ? undefined : r.controls} aria-haspopup={r.popup} data-sp-key={own} data-testid={testid}>
         {body}
       </button>
     )
@@ -778,7 +802,7 @@ export type RowsInput = Pick<Props, 'settings' | 'update' | 'onLanguage' | 'onBu
   openLook: (id?: HomeLook) => void
   setPinFor: (type: PinType) => void
   /** «صوت تنبيه الصلاة» (the app only): the chosen sound's name, and its panel (the sounds and the adhan's settings) */
-  sound?: { value?: string; open: boolean; toggle: () => void; show: () => void }
+  sound?: { value?: string; adhan?: boolean; open: boolean; toggle: () => void; show: () => void }
 }
 
 /** The page's own rows by key, each with its texts and its tap: the list draws them and the search finds them, so a
@@ -799,9 +823,10 @@ export function buildRows(x: RowsInput): Record<string, SpRow> {
   }
   const fontLabel = (f: FontSize) => (f === 'md' ? a.setFontPhone : f === 'sm' ? t.fontSmall : t.fontLarge)
     const lng = settings.world ? (worldLang(settings.world)?.native ?? settings.world) : nativeName(settings.content)
+    const lngTag = settings.world ? (worldLang(settings.world)?.tag ?? settings.world) : settings.content
     const r: Record<string, SpRow> = {}
     const add = (key: string, row: Omit<SpRow, 'key'>) => (r[key] = { key, ...row })
-    add('language', { group: groups.general, icon: 'globe', title: t.language, value: lng, end: 'chev', act: onLanguage, testid: 'settings-language' })
+    add('language', { group: groups.general, icon: 'globe', title: t.language, value: lng, valueLang: lngTag, end: 'chev', act: onLanguage, testid: 'settings-language' })
     // «مظهر يومك»: the card and its names (each design's own, «تصميمي», «صمّم صفحتك»)
     add('look', { group: groups.look, icon: 'look', title: sky.section, sub: sky.hint, end: 'chev', act: () => openLook(), testid: 'sp-look-all', searchOnly: true })
     add('build', { group: groups.look, icon: 'look', title: b.title, sub: S.buildSub, end: 'chev', act: onBuild, searchOnly: true })
@@ -811,10 +836,10 @@ export function buildRows(x: RowsInput): Record<string, SpRow> {
     add('font', { group: groups.font, icon: 'text', title: a.setFont, value: fontLabel(settings.fontSize), words: [t.fontSmall, a.setFontPhone, t.fontLarge, t.fontSize], end: 'chev', searchOnly: true })
     if (native && x.sound) {
       const al = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
-      add('sound', { group: groups.alerts, icon: 'bell', title: al.prayerSound, sub: al.adhanNote, value: x.sound.value, end: 'chev', act: x.sound.toggle, open: x.sound.show, expanded: x.sound.open, controls: 'sp-sound-panel', testid: 'sp-sound' })
+      add('sound', { group: groups.alerts, icon: 'bell', title: al.prayerSound, sub: x.sound.adhan ? al.adhanNote : undefined, value: x.sound.value, end: 'chev', act: x.sound.toggle, open: x.sound.show, expanded: x.sound.open, controls: 'sp-sound-panel', testid: 'sp-sound' })
     }
-    add('pin-tafsir', { group: groups.sources, icon: 'tafsir', title: a.setTafsir, value: pinName('tafsir'), end: 'chev', act: () => setPinFor('tafsir') })
-    add('pin-hadith', { group: groups.sources, icon: 'hadith', title: a.setHadith, value: pinName('hadith'), end: 'chev', act: () => setPinFor('hadith') })
+    add('pin-tafsir', { group: groups.sources, icon: 'tafsir', title: a.setTafsir, value: pinName('tafsir'), end: 'chev', act: () => setPinFor('tafsir'), popup: 'dialog' })
+    add('pin-hadith', { group: groups.sources, icon: 'hadith', title: a.setHadith, value: pinName('hadith'), end: 'chev', act: () => setPinFor('hadith'), popup: 'dialog' })
     add('simple', { group: groups.sources, icon: 'leaf', title: t.simpleMode, sub: t.simpleModeHint, end: 'switch', on: settings.simple, act: () => update({ simple: !settings.simple }) })
     if (settings.simple)
       add('nm', {
@@ -905,11 +930,15 @@ export function scanRows(box: HTMLElement, root: HTMLElement, reveal: (el: Eleme
     const field = el.querySelector<HTMLSelectElement | HTMLInputElement>('select, input')
     const sw = control?.getAttribute('role') === 'switch'
     const describedBy = control?.getAttribute('aria-describedby')
-    // its own line: the one its control names, else the hint right under it (each row's, not only a group's first),
-    // unless that hint is another control's own
+    // its own line: the one its control names, else the hint right under it when that hint is the row's (each row's, not
+    // only a group's first): under the group's first row (data-sp-pair), or under a row of one switch (the line it
+    // turns, «الأذان يُسمع دائمًا»); never a group's closing line under the last of a series of choices (the prayers'
+    // rows, then the silent switch's line: not «العشاء»'s), nor another control's own
     const next = el.nextElementSibling as HTMLElement | null
     const owner = next?.id ? [...box.querySelectorAll('[aria-describedby]')].find((x) => x.getAttribute('aria-describedby')!.split(/\s+/).includes(next.id)) : undefined
-    const hintUnder = next?.matches('.v2-set-hint, p.small') && (!owner || owner === control) ? next.textContent : ''
+    const first = el.parentElement?.firstElementChild === el
+    const oneSwitch = sw && !el.querySelector('.segmented, [role=radiogroup], select')
+    const hintUnder = next?.matches('.v2-set-hint, p.small') && (first || oneSwitch) && (!owner || owner === control) ? next.textContent : ''
     const sub = (describedBy && document.getElementById(describedBy)?.textContent) || hintUnder || undefined
     const value = el.classList.contains('v2-appicon') ? (el.querySelector('.v2-appicon-default')?.textContent ?? undefined) : field instanceof HTMLSelectElement ? field.selectedOptions[0]?.textContent ?? undefined : undefined
     const id = control?.dataset.testid ?? label?.id ?? el.dataset.testid ?? ''

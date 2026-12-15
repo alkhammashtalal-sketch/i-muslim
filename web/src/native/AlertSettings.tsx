@@ -44,6 +44,9 @@ const SeasonReminderRows = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? lazy(
  *  «التنبيهات». */
 export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 'sound' | 'timing' | 'reminders' }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
+  const sound = !part || part === 'alerts' || part === 'sound'
+  const timing = !part || part === 'alerts' || part === 'timing'
+  const reminders = !part || part === 'reminders'
   const [choice, setChoice] = useState<SoundChoice>(() => loadSoundPrefs().prayer)
   // The adhan appears only when our server offers it, approved (alert-sounds.ts offeredChoices).
   const [offered, setOffered] = useState<SoundChoice[]>(['system', 'calm'])
@@ -62,7 +65,9 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 's
   const tsText = android ? { tsTitle: (ENTRY_TEXT[lang] ?? ENTRY_TEXT.ar).title, tsHint: (ENTRY_TEXT[lang] ?? ENTRY_TEXT.ar).hint } : t
   const [tsOn, setTsOn] = useState<boolean>(loadTimeSensitive)
   const [tsSetting, setTsSetting] = useState<TimeSensitiveSetting | null>(null)
+  // each part asks the phone and the server only what it draws (B21 mounts three parts: the manifest read once)
   useEffect(() => {
+    if (!timing) return
     let alive = true
     void import('./alert-sounds-device')
       .then((d) => d.timeSensitiveSetting())
@@ -70,7 +75,7 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 's
     return () => {
       alive = false
     }
-  }, [])
+  }, [timing])
   const toggleTs = async () => {
     const next = !tsOn
     setTsOn(next)
@@ -78,6 +83,7 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 's
     await d.applyTimeSensitive(next, lang).catch(() => undefined)
   }
   useEffect(() => {
+    if (!sound) return
     let alive = true
     void import('./alert-sounds-device')
       .then((d) => d.soundChoices())
@@ -85,7 +91,7 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 's
     return () => {
       alive = false
     }
-  }, [])
+  }, [sound])
   const shown: SoundChoice = offered.includes(choice) ? choice : 'system'
   // Under «صوت تنبيه الصلاة» (add-on 0072-add172 §٣): the phone on silent or in a Focus, when the app can read it; it
   // cannot yet on either system (no native reader of the ring/silent switch or of Focus in the app), so the fixed line
@@ -223,9 +229,6 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 's
     )
   }
 
-  const sound = !part || part === 'alerts' || part === 'sound'
-  const timing = !part || part === 'alerts' || part === 'timing'
-  const reminders = !part || part === 'reminders'
   return (
     <section className="v2-set-section" aria-labelledby={part ? undefined : 'set-alerts'} data-testid={part === 'reminders' ? 'alert-settings-reminders' : part === 'sound' ? 'alert-settings-sound' : 'alert-settings'}>
       {!part && <h3 id="set-alerts">{t.section}</h3>}
@@ -245,7 +248,11 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 's
           stopPreview={at.stopPreview}
           rows={offered.map((c) => ({ value: c, label: labels[c], testid: `alert-sound-${c}`, hearing: playing?.prayer === listenKey(c) && playing.status !== 'error', listen: () => void hear(c) }))}
         />
-        {offered.includes('adhan') && <p className="v2-set-hint">{t.adhanNote}</p>}
+        {offered.includes('adhan') && (
+          <p className="v2-set-hint" data-testid="alert-adhan-note">
+            {t.adhanNote}
+          </p>
+        )}
         {silent && (
           <p className="v2-set-hint" data-testid="alert-silent">
             {silent}
