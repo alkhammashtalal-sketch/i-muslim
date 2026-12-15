@@ -850,7 +850,7 @@ function chooser() {
     : null
   const card = (p) => {
     const time = p.time && times ? times[p.time] : null
-    return h('li', {}, h('button', { type: 'button', class: 'pm-card', 'data-prayer': p.id, onclick: () => pick(p.id) },
+    return h('li', {}, h('button', { type: 'button', class: time ? 'pm-card' : 'pm-card pm-notime', 'data-prayer': p.id, onclick: () => pick(p.id) },
       h('span', { class: 'pm-name', text: p.name[state.lang] }),
       // the count where it is a count of rakahs (the witr's one, the funeral prayer's none: their line says it)
       p.rakat >= 2 ? h('span', { class: 'pm-meta', text: t.rakat(p.rakat) }) : null,

@@ -76,6 +76,11 @@ const ToolsView = lazy(whenOnline(() => import('./v2/daily/ToolsView').then((m) 
 if (import.meta.env.VITE_POLISH_G1 === 'on') void import('./v2/polish/start')
 const PolishHeadProvider = import.meta.env.VITE_POLISH_G1 === 'on' ? lazy(() => import('./v2/polish/head').then((m) => ({ default: m.ShellHeadProvider }))) : null
 const TodayView = lazy(whenOnline(() => import('./v2/daily/TodayView').then((m) => ({ default: m.TodayView }))))
+// «اسأل» in the premium design (B19, relay/w1/topics/ask-premium.md), in a build with VITE_POLISH_ASK=on only: the
+// conversation and its start screen at /ask in the painted frame (v2/polish/ask/AskPremium.tsx), with «أسئلتك الأخيرة»
+// and «احفظ الإجابة» on the device (ask-store.ts). Read where the bundler folds it: off, every branch below is dead code,
+// the chunk is not in the build, and «اسأل» is as it was. The request to /api/ask is the same either way.
+const AskPremium = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('./v2/polish/ask/AskPremium')) : null
 const StarterStep = lazy(whenOnline(() => import('./starter/StarterStep').then((m) => ({ default: m.StarterStep }))))
 // «الإعدادات» in the premium design with its search (B21, relay/w1/topics/settings-premium.md), in a build with
 // VITE_POLISH_SETTINGS=on only: the same props, the same place (v2/polish/settings/SettingsPremium.tsx). Read where the
@@ -116,7 +121,9 @@ const Verify = import.meta.env.MODE === 'native' ? null : lazy(() => import('./v
 /** stage: what is under way while loading (add-on 0071-add4 §2): the search, then the texts in review. */
 /** prev: a question asked from an abstain's clarify parts (add-ons 0072-add262, 0072-add265) goes with the abstained
  *  question, marked clarify, for one search together; any other question takes the conversation's own (prevTurnOf). */
-type Turn = { id: number; q: string; demo?: DemoKind; status: 'loading' | 'done' | 'network' | 'offline'; stage?: AskStage; res?: AskResponse; off?: OfflineFound; prev?: AskRequest['prev'] }
+/** raw and restored (B19, VITE_POLISH_ASK only): a reply opened from the device, its JSON as received; never a follow-up's
+ *  earlier question (nothing kept on the device is sent). */
+type Turn = { id: number; q: string; demo?: DemoKind; status: 'loading' | 'done' | 'network' | 'offline'; stage?: AskStage; res?: AskResponse; off?: OfflineFound; prev?: AskRequest['prev']; raw?: string; restored?: boolean }
 
 type SheetName = 'settings' | 'install' | 'full' | 'report' | 'starter' | 'howfound' | null
 
@@ -364,6 +371,10 @@ export default function App() {
   const [draft, setDraft] = useState<Draft | null>(null)
   // A full-screen voice session opened from the home page's question box (reply 0032 B): the box stays mounted.
   const [homeVoice, setHomeVoice] = useState(false)
+  // «اسأل» in the premium design (B19; VITE_POLISH_ASK=on only): a conversation, or its start screen at /ask, in the
+  // painted frame with its own header (no app bar over it). A voice session from the home's box keeps the home as before.
+  const askPath = import.meta.env.VITE_POLISH_ASK === 'on' && /^\/ask\/?$/.test(location.pathname)
+  const premiumAsk = import.meta.env.VITE_POLISH_ASK === 'on' && view === 'chat' && route.view === 'chat' && !homeVoice && (turns.length > 0 || askPath)
   const install = useInstall()
   const nextId = useRef(1)
   const scrollRef = useRef<HTMLDivElement>(null)
@@ -402,8 +413,10 @@ export default function App() {
         }
         // A question in the same conversation goes with the one before it and the texts its card showed (add-on
         // 0072-add157 §4.3): the server reads it in their light when it leans on them; nothing else is sent.
-        const prev = clarifyPrev ?? prevTurnOf(turnsRef.current, id)
+        const prev = clarifyPrev ?? prevTurnOf(import.meta.env.VITE_POLISH_ASK === 'on' ? turnsRef.current.filter((x) => !x.restored) : turnsRef.current, id)
         const res = await ask({ q, lang, simple: settings.simple, ...(content !== lang ? { ml: content } : {}), ...(prev ? { prev } : {}) }, demo, review)
+        // «أسئلتك الأخيرة» (B19 item ب): the reply beside its question on the device, as received; only أ and ب kept
+        if (import.meta.env.VITE_POLISH_ASK === 'on' && !demo) void import('./v2/polish/ask/ask-store').then((m) => m.noteAnswer(q, lang, res))
         setTurns((ts) => ts.map((x) => (x.id === id ? { ...x, status: 'done', res } : x)))
         announceReply(res)
       } catch (e) {
@@ -419,6 +432,8 @@ export default function App() {
   const submit = useCallback(
     (q: string, demo?: DemoKind, prev?: AskRequest['prev']) => {
       const id = nextId.current++
+      // «أسئلتك الأخيرة» (B19 item ب): the question first in the device's list, while the switch is on
+      if (import.meta.env.VITE_POLISH_ASK === 'on' && !demo) void import('./v2/polish/ask/ask-store').then((m) => m.noteAsked(q, langRef.current))
       setTurns((ts) => [...ts, { id, q, demo, status: 'loading', stage: 'search', ...(prev ? { prev } : {}) }])
       if (location.hash) history.replaceState(null, '', location.pathname + location.search)
       void run(id, q, demo, prev)
@@ -671,7 +686,7 @@ export default function App() {
           {/* The sky behind the header (V2): tall on the home page, short elsewhere. */}
           <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
-          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
+          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !premiumAsk && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>
@@ -706,7 +721,7 @@ export default function App() {
           </header>
           )}
 
-          {!online && (
+          {!online && !premiumAsk && (
             <div className="banner banner-offline" role="status">
               {t.offline}
             </div>
@@ -791,6 +806,31 @@ export default function App() {
               )}
               </Suspense>
             </main>
+          ) : premiumAsk && AskPremium ? (
+            <Suspense fallback={null}>
+              <AskPremium
+                turns={turns}
+                renderRes={(x) => renderRes(x as Turn)}
+                online={online}
+                busy={busy}
+                onAsk={(q) => submit(q)}
+                onOpen={(q, raw, res) => {
+                  const id = nextId.current++
+                  setTurns([{ id, q, status: 'done', res, raw, restored: true }])
+                  if (!askPath) navigate('/ask')
+                }}
+                onRetry={(x) => run(x.id, x.q, x.demo as DemoKind | undefined, (x as Turn).prev)}
+                onNewChat={() => {
+                  setTurns([])
+                  if (!askPath) navigate('/ask')
+                }}
+                onSettings={() => setSheet('settings')}
+                onLang={openLang}
+                langLabel={mhHeader.langLabel}
+                langAria={mhHeader.langAria}
+                composer={<Composer key={draft?.n ?? 0} onSubmit={(q) => submit(q)} busy={busy} draft={draft} />}
+              />
+            </Suspense>
           ) : (
             <>
               <main id="main" className={`scroll${turns.length === 0 ? ' is-home' : ''}`} ref={scrollRef}>
