@@ -8,7 +8,12 @@ import { describe, expect, it } from 'vitest'
 const WEB = path.resolve(__dirname, '../../web')
 const read = (f: string) => fs.readFileSync(path.join(WEB, f), 'utf8')
 const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))
-const src = walk(path.join(WEB, 'src'))
+// «حبر» (web/src/theme/, behind VITE_THEME_INK, out of the build without it) has its night and its «حسب إعداد الجوال» by
+// Talal's design system of 15 December (relay/w1/topics/design-system-ink.md §2 and item 7 step 3; QUEUE 03:45 §2):
+// the reader's choice, never the default. Every other file, and «مزخرف» the default, stay day only
+// (worker/test/ink-foundation-140.test.ts holds the flag's gates and the folds).
+const INK = path.join(WEB, 'src', 'theme') + path.sep
+const src = walk(path.join(WEB, 'src')).filter((f) => !f.startsWith(INK) && !f.endsWith(path.join('styles', 'tokens-ink.css')))
 
 describe('day only (0043-add7)', () => {
   it('one place: data-theme="light" on the root and color-scheme light', () => {

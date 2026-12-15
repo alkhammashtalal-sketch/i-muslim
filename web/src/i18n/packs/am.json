@@ -3742,6 +3742,23 @@
   "monthCard": "የ{m} የሶላት ሰዓቶች",
   "wholeMonth": "ሙሉ ወሩ"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "የዲዛይን ስልት",
+  "newBadge": "አዲስ",
+  "ornate": "ያጌጠ",
+  "ornateSub": "የወርቅ ክፈፎችና ስዕሎች",
+  "ink": "ቀለም",
+  "inkSub": "ጸጥ ያለ፣ ጽሑፉ ዋና ነው",
+  "appearanceTitle": "መልክ",
+  "auto": "ከፈጅርና ከመግሪብ ጋር በራስ-ሰር",
+  "autoSub": "ከፈጅር ጀምሮ ቀን፣ ከመግሪብ ጀምሮ ሌሊት",
+  "system": "በስልኩ ቅንብር መሰረት",
+  "day": "ሁልጊዜ ቀን",
+  "night": "ሁልጊዜ ሌሊት",
+  "note": "እያነበቡ አይለወጥም፤ መተግበሪያውን ሲከፍቱ ወይም ከአንድ ማያ ገጽ ወደ ሌላ ሲሄዱ ይለወጣል።",
+  "credit": "የ«ቀለም» ስልት ርዕሶችና የንባብ ጽሑፍ በ Markazi Text ፊደል ናቸው፣ በ SIL Open Font License ስር።",
+  "licence": "የፈቃዱ ጽሑፍ"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "የቅርብ ጊዜ ጥያቄዎችዎ",
   "clearRecent": "ሁሉንም አጥፋ",
@@ -3765,22 +3782,5 @@
   "answersNote": "የተቀመጡ መልሶችዎ በመሣሪያዎ ላይ ብቻ ይቆያሉ፣ ወደ እኛ አይደርሱም።",
   "setKeep": "የቅርብ ጊዜ ጥያቄዎቼን በመሣሪያዬ ላይ አስቀምጥ",
   "setKeepHint": "ማጥፋቱ የቅርብ ጊዜ ጥያቄዎችዎን ይሰርዛል።"
- },
- "web/src/theme/strings-ink.ts#INK_TEXT": {
-  "styleTitle": "የዲዛይን ስልት",
-  "newBadge": "አዲስ",
-  "ornate": "ያጌጠ",
-  "ornateSub": "የወርቅ ክፈፎችና ስዕሎች",
-  "ink": "ቀለም",
-  "inkSub": "ጸጥ ያለ፣ ጽሑፉ ዋና ነው",
-  "appearanceTitle": "መልክ",
-  "auto": "ከፈጅርና ከመግሪብ ጋር በራስ-ሰር",
-  "autoSub": "ከፈጅር ጀምሮ ቀን፣ ከመግሪብ ጀምሮ ሌሊት",
-  "system": "በስልኩ ቅንብር መሰረት",
-  "day": "ሁልጊዜ ቀን",
-  "night": "ሁልጊዜ ሌሊት",
-  "note": "እያነበቡ አይለወጥም፤ መተግበሪያውን ሲከፍቱ ወይም ከአንድ ማያ ገጽ ወደ ሌላ ሲሄዱ ይለወጣል።",
-  "credit": "የ«ቀለም» ስልት ርዕሶችና የንባብ ጽሑፍ በ Markazi Text ፊደል ናቸው፣ በ SIL Open Font License ስር።",
-  "licence": "የፈቃዱ ጽሑፍ"
  }
 }

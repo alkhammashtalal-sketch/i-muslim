@@ -3796,6 +3796,23 @@
   "monthCard": "Namaska vremena — {m}",
   "wholeMonth": "Cijeli mjesec"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Stil dizajna",
+  "newBadge": "Novo",
+  "ornate": "Ukrašeni",
+  "ornateSub": "Zlatni okviri i slike",
+  "ink": "Mastilo",
+  "inkSub": "Smiren, pismo u središtu",
+  "appearanceTitle": "Izgled",
+  "auto": "Automatski sa sabahom i akšamom",
+  "autoSub": "Dan od sabaha, noć od akšama",
+  "system": "Prema postavci telefona",
+  "day": "Uvijek dan",
+  "night": "Uvijek noć",
+  "note": "Ne mijenja se dok čitate; mijenja se kad otvorite aplikaciju ili pređete na drugi ekran.",
+  "credit": "Stil Mastilo piše naslove i tekst za čitanje fontom Markazi Text, pod licencom SIL Open Font License.",
+  "licence": "Tekst licence"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Vaša nedavna pitanja",
   "clearRecent": "Obriši ih",
@@ -3819,22 +3836,5 @@
   "answersNote": "Vaši sačuvani odgovori ostaju na vašem uređaju i ne stižu do nas.",
   "setKeep": "Čuvaj moja nedavna pitanja na mom uređaju",
   "setKeepHint": "Isključivanje briše vaša nedavna pitanja."
- },
- "web/src/theme/strings-ink.ts#INK_TEXT": {
-  "styleTitle": "Stil dizajna",
-  "newBadge": "Novo",
-  "ornate": "Ukrašeni",
-  "ornateSub": "Zlatni okviri i slike",
-  "ink": "Mastilo",
-  "inkSub": "Smiren, pismo u središtu",
-  "appearanceTitle": "Izgled",
-  "auto": "Automatski sa sabahom i akšamom",
-  "autoSub": "Dan od sabaha, noć od akšama",
-  "system": "Prema postavci telefona",
-  "day": "Uvijek dan",
-  "night": "Uvijek noć",
-  "note": "Ne mijenja se dok čitate; mijenja se kad otvorite aplikaciju ili pređete na drugi ekran.",
-  "credit": "Stil Mastilo piše naslove i tekst za čitanje fontom Markazi Text, pod licencom SIL Open Font License.",
-  "licence": "Tekst licence"
  }
 }

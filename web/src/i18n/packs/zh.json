@@ -3709,6 +3709,23 @@
   "monthCard": "{m}礼拜时间",
   "wholeMonth": "整月"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "设计风格",
+  "newBadge": "新",
+  "ornate": "装饰",
+  "ornateSub": "金色边框与画作",
+  "ink": "墨",
+  "inkSub": "安静，以文字为主",
+  "appearanceTitle": "外观",
+  "auto": "随晨礼和昏礼自动切换",
+  "autoSub": "晨礼起为白天，昏礼起为夜晚",
+  "system": "跟随手机设置",
+  "day": "始终白天",
+  "night": "始终夜晚",
+  "note": "阅读时不会切换；在打开应用或切换页面时切换。",
+  "credit": "「墨」风格的标题和阅读文字使用 Markazi Text 字体，采用 SIL Open Font License。",
+  "licence": "许可证文本"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "你最近的问题",
   "clearRecent": "全部清除",
@@ -3732,22 +3749,5 @@
   "answersNote": "你保存的回答只在你的设备上，不会传给我们。",
   "setKeep": "在我的设备上保留最近的问题",
   "setKeepHint": "关闭后会清除你最近的问题。"
- },
- "web/src/theme/strings-ink.ts#INK_TEXT": {
-  "styleTitle": "设计风格",
-  "newBadge": "新",
-  "ornate": "装饰",
-  "ornateSub": "金色边框与画作",
-  "ink": "墨",
-  "inkSub": "安静，以文字为主",
-  "appearanceTitle": "外观",
-  "auto": "随晨礼和昏礼自动切换",
-  "autoSub": "晨礼起为白天，昏礼起为夜晚",
-  "system": "跟随手机设置",
-  "day": "始终白天",
-  "night": "始终夜晚",
-  "note": "阅读时不会切换；在打开应用或切换页面时切换。",
-  "credit": "「墨」风格的标题和阅读文字使用 Markazi Text 字体，采用 SIL Open Font License。",
-  "licence": "许可证文本"
  }
 }

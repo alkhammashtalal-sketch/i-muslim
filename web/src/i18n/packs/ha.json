@@ -3806,6 +3806,23 @@
   "monthCard": "Lokutan sallah — {m}",
   "wholeMonth": "Watan baki ɗaya"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Salon zane",
+  "newBadge": "Sabo",
+  "ornate": "Mai ado",
+  "ornateSub": "Firam-firam na zinariya da zane-zane",
+  "ink": "Tawada",
+  "inkSub": "Natsuwa, rubutu ne a gaba",
+  "appearanceTitle": "Kamanni",
+  "auto": "Kai-tsaye tare da Asuba da Magariba",
+  "autoSub": "Rana daga Asuba, dare daga Magariba",
+  "system": "Kamar yadda aka saita a waya",
+  "day": "Kullum rana",
+  "night": "Kullum dare",
+  "note": "Ba ya canjawa yayin da kake karatu; yana canjawa idan ka buɗe manhajar ko ka koma wani allo.",
+  "credit": "Salon Tawada yana rubuta kanun labarai da rubutun karatu da Markazi Text, ƙarƙashin SIL Open Font License.",
+  "licence": "Rubutun lasisi"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Tambayoyinka na kwanan nan",
   "clearRecent": "Goge su",
@@ -3829,22 +3846,5 @@
   "answersNote": "Amsoshinka da aka adana suna zama a na’urarka, ba sa isowa gare mu.",
   "setKeep": "Adana tambayoyina na kwanan nan a na’urata",
   "setKeepHint": "Kashe shi yana goge tambayoyinka na kwanan nan."
- },
- "web/src/theme/strings-ink.ts#INK_TEXT": {
-  "styleTitle": "Salon zane",
-  "newBadge": "Sabo",
-  "ornate": "Mai ado",
-  "ornateSub": "Firam-firam na zinariya da zane-zane",
-  "ink": "Tawada",
-  "inkSub": "Natsuwa, rubutu ne a gaba",
-  "appearanceTitle": "Kamanni",
-  "auto": "Kai-tsaye tare da Asuba da Magariba",
-  "autoSub": "Rana daga Asuba, dare daga Magariba",
-  "system": "Kamar yadda aka saita a waya",
-  "day": "Kullum rana",
-  "night": "Kullum dare",
-  "note": "Ba ya canjawa yayin da kake karatu; yana canjawa idan ka buɗe manhajar ko ka koma wani allo.",
-  "credit": "Salon Tawada yana rubuta kanun labarai da rubutun karatu da Markazi Text, ƙarƙashin SIL Open Font License.",
-  "licence": "Rubutun lasisi"
  }
 }

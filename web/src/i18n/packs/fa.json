@@ -3741,6 +3741,23 @@
   "monthCard": "اوقات نماز {m}",
   "wholeMonth": "کل ماه"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "سبک طراحی",
+  "newBadge": "جدید",
+  "ornate": "تزئینی",
+  "ornateSub": "قاب‌های طلایی و تابلوها",
+  "ink": "جوهر",
+  "inkSub": "آرام، و خط در مرکز",
+  "appearanceTitle": "نما",
+  "auto": "خودکار با فجر و مغرب",
+  "autoSub": "روز از فجر، شب از مغرب",
+  "system": "مطابق تنظیم گوشی",
+  "day": "همیشه روز",
+  "night": "همیشه شب",
+  "note": "هنگام خواندن تغییر نمی‌کند؛ با باز کردن برنامه یا رفتن میان صفحه‌ها تغییر می‌کند.",
+  "credit": "عنوان‌ها و متن خواندنی سبک «جوهر» با قلم Markazi Text است، با مجوز SIL Open Font License.",
+  "licence": "متن مجوز"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "پرسش‌های اخیر شما",
   "clearRecent": "همه را پاک کن",
@@ -3764,22 +3781,5 @@
   "answersNote": "پاسخ‌های ذخیره‌شدهٔ شما فقط روی دستگاهتان می‌ماند و به ما نمی‌رسد.",
   "setKeep": "پرسش‌های اخیرم را روی دستگاهم نگه دار",
   "setKeepHint": "خاموش کردن آن پرسش‌های اخیر شما را پاک می‌کند."
- },
- "web/src/theme/strings-ink.ts#INK_TEXT": {
-  "styleTitle": "سبک طراحی",
-  "newBadge": "جدید",
-  "ornate": "تزئینی",
-  "ornateSub": "قاب‌های طلایی و تابلوها",
-  "ink": "جوهر",
-  "inkSub": "آرام، و خط در مرکز",
-  "appearanceTitle": "نما",
-  "auto": "خودکار با فجر و مغرب",
-  "autoSub": "روز از فجر، شب از مغرب",
-  "system": "مطابق تنظیم گوشی",
-  "day": "همیشه روز",
-  "night": "همیشه شب",
-  "note": "هنگام خواندن تغییر نمی‌کند؛ با باز کردن برنامه یا رفتن میان صفحه‌ها تغییر می‌کند.",
-  "credit": "عنوان‌ها و متن خواندنی سبک «جوهر» با قلم Markazi Text است، با مجوز SIL Open Font License.",
-  "licence": "متن مجوز"
  }
 }
