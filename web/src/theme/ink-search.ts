@@ -19,12 +19,14 @@ export function inkSearch(lang: Lang): InkSearch {
   const p = loadStylePrefs()
   const ink = p.style === 'ink'
   return {
-    style: { title: s.styleTitle, value: ink ? s.ink : s.ornate, words: [s.ink, s.ornate, s.inkSub, s.ornateSub, ...split(s.searchStyle)] },
+    style: { title: s.styleTitle, value: ink ? s.ink : s.ornate, words: [s.ink, s.ornate, ...split(s.searchStyle)] },
     appearance: {
       title: s.appearanceTitle,
       // the choice shows with «حبر» only, as the page shows «المظهر»
       value: ink ? s[p.appearance] : undefined,
-      words: [s.auto, s.system, s.day, s.night, ...split(s.searchAppearance)],
+      // B21's suggested words («الخط», «الفجر», «القارئ», «نسخة») keep to their rows: not the cards' lines nor «تلقائي مع
+      // الفجر والمغرب» here (its value, once chosen, still finds it; worker/test/settings-premium-140.test.ts)
+      words: [s.system, s.day, s.night, ...split(s.searchAppearance)],
     },
   }
 }

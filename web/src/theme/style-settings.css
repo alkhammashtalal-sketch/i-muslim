@@ -234,3 +234,9 @@
   line-height: 1.6;
   color: var(--muted);
 }
+
+/* In B21's «الإعدادات» (v2/polish/settings/SettingsPremium.tsx): the block under «اللغة»'s box in «عام», a section's
+ * breath from it, as the page's groups are spaced */
+.sp-ink {
+  margin-top: 24px;
+}
