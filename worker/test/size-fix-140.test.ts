@@ -15,14 +15,16 @@ const SRC = path.join(ROOT, 'web/src')
 const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : /\.(ts|tsx)$/.test(e.name) ? [path.join(d, e.name)] : []))
 const FILES = walk(SRC)
 const rel = (f: string) => path.relative(ROOT, f).split(path.sep).join('/')
-/** Every import of a file (static `from '…'`, dynamic `import('…')`), resolved, with the line it starts on. */
+/** Every import of a file that loads code (static `import … from '…'`, `export … from '…'`, dynamic `import('…')`;
+ *  never `import type`, which the build erases), resolved, with the line it is on. */
 function importsOf(file: string): { to: string; dynamic: boolean; line: number }[] {
   const src = fs.readFileSync(file, 'utf8')
   const out: { to: string; dynamic: boolean; line: number }[] = []
-  for (const m of src.matchAll(/(?:from\s+|import\s*\(\s*)'(\.[^']+)'/g)) {
-    const to = rel(path.resolve(path.dirname(file), m[1]))
-    out.push({ to, dynamic: m[0].startsWith('import'), line: src.slice(0, m.index).split('\n').length })
-  }
+  const at = (i: number) => src.slice(0, i).split('\n').length
+  for (const m of src.matchAll(/(?:^|\n)[ \t]*(?:import|export)(\s+type\b)?[^'"`;]*?\bfrom\s+'(\.[^']+)'/g))
+    if (!m[1]) out.push({ to: rel(path.resolve(path.dirname(file), m[2])), dynamic: false, line: at(m.index + m[0].length) })
+  for (const m of src.matchAll(/(?:^|\n)[ \t]*import\s+'(\.[^']+)'/g)) out.push({ to: rel(path.resolve(path.dirname(file), m[1])), dynamic: false, line: at(m.index + m[0].length) })
+  for (const m of src.matchAll(/import\s*\(\s*'(\.[^']+)'/g)) out.push({ to: rel(path.resolve(path.dirname(file), m[1])), dynamic: true, line: at(m.index) })
   return out
 }
 
