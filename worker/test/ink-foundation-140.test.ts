@@ -276,22 +276,36 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
   it('every rule is scoped under the root’s data-style="ink" (or is a class of «حبر»’s own)', () => {
     for (const [sel] of [...TOK, ...COMP]) for (const one of sel.split(',')) expect(one.trim(), sel).toMatch(/^(?::root\[data-style='ink'\]|\.ink-)/)
   })
-  it('the home and the welcome as they are in both styles: every rule but the bottom bar’s stands aside on data-ink-home (Talal 10:16)', () => {
+  it('the home and the welcome as they are in both styles: every rule stands aside on data-ink-home (Talal 10:16)', () => {
     for (const [sel] of [...TOK, ...COMP])
       for (const one of sel.split(',').map((x) => x.trim()))
-        if (one.startsWith(':root'))
-          expect(one, sel).toMatch(/^:root\[data-style='ink'\](?::not\(\[data-ink-home\]\)| \.v2-nav\b|\[data-ink-home\]\[data-ink='(?:day|night)'\] \.v2-nav$)/)
-    // the bar's own names on the home are the variant's, value for value
-    for (const v of ['day', 'night']) {
-      const bar = vars(`:root[data-style='ink'][data-ink-home][data-ink='${v}'] .v2-nav`)
-      const all = vars(`:root[data-style='ink']:not([data-ink-home])[data-ink='${v}']`)
-      expect(Object.keys(bar).sort(), v).toEqual(['--gold', '--hair', '--muted', '--raised', '--text'])
-      for (const [k, x] of Object.entries(bar)) expect(x, `${v} ${k}`).toBe(all[k])
-    }
+        if (one.startsWith(':root')) expect(one, sel).toMatch(/^:root\[data-style='ink'\](?::not\(\[data-ink-home\]\)|( \.v2-nav)$)/)
     const rt = read('web/src/theme/ink-runtime.ts')
     expect(rt).toContain("export const atHome = () => !!document.querySelector('.wl') || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))")
     // on the home the bars and meta tags are the home's own
     expect(rt).toMatch(/if \(s\.style !== 'ink' \|\| root\.hasAttribute\('data-ink-home'\)\) \{\n\s+meta\('theme-color'\)\?\.setAttribute\('content', ORIGINAL\.theme\)/)
+  })
+  it('the bottom bar keeps its own design in both styles and on every screen (Talal 10:21 «طيب عدل الشريط السفلي»)', () => {
+    // no component rule of «حبر» names the bar
+    for (const [sel] of COMP) expect(sel).not.toMatch(/v2-nav/)
+    expect(read('web/src/theme/ink-components.css').replace(/\/\*[\s\S]*?\*\//g, '')).not.toMatch(/v2-nav/)
+    // the names its rules read (v2-shell.css, and the focus ring) are given back on itself with tokens.css's values
+    const shell = read('web/src/styles/v2-shell.css').replace(/\/\*[\s\S]*?\*\//g, '')
+    const read_ = new Set<string>()
+    for (const m of shell.matchAll(/([^{}]+)\{([^{}]*)\}/g)) if (/\.v2-nav\b/.test(m[1])) for (const v of m[2].matchAll(/var\((--[a-z0-9-]+)/g)) read_.add(v[1])
+    read_.delete('--v2-nav-h') // the bar's own height, set on the shell by App.tsx
+    read_.add('--focus')
+    const reset = TOK.filter(([s]) => s === ":root[data-style='ink'] .v2-nav")
+    expect(reset.length).toBe(2) // the glass, and the nearly whole white where the engine has no backdrop-filter
+    expect(Object.keys(reset[0][1]).sort()).toEqual([...read_].sort())
+    const base = rules(read('web/src/styles/tokens.css'))
+    const root = base.find(([s]) => s === ':root')![1]
+    for (const [k, x] of Object.entries(reset[0][1])) expect(x, k).toBe(k === '--focus' ? root['--primary'] : root[k])
+    expect(root['--focus']).toBe('var(--azure)')
+    expect(root['--azure']).toBe(root['--primary'])
+    const noBlur = base.filter(([s]) => s === ':root').find(([, d]) => d['--bar'] && d['--bar'] !== root['--bar'])![1]
+    expect(reset[1][1]).toEqual({ '--bar': noBlur['--bar'] })
+    expect(read('web/src/styles/tokens-ink.css')).toContain("@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {\n  :root[data-style='ink'] .v2-nav {")
   })
   it('the day and the night as §2 gives them', () => {
     expect(vars(DAY)).toMatchObject({ '--bg': '#f4efe5', '--raised': '#fbf8f1', '--text': '#17202d', '--muted': '#6b655c', '--gold-dark': '#7e6230', '--gold': '#a3824b', '--hair': 'rgba(23, 32, 45, 0.13)', '--surface': 'rgba(23, 32, 45, 0.035)', '--warn': '#a4472d' })
@@ -440,6 +454,29 @@ describe('6. contrast in both variants: text ≥ 4.5:1, icons ≥ 3:1 (WCAG)', (
           if (r < 3) low.push(`${name}: the mark ${t} on ${g} ${r.toFixed(2)}:1`)
         }
     }
+    expect(low).toEqual([])
+  })
+  it('the bottom bar, as it is, over the night of «حبر»: its words ≥ 4.5:1, the chosen word ≥ 4.5:1, the pill ≥ 3:1 on the ground (Talal 10:21)', () => {
+    // The bar's glass is white at 64 % over what passes under it (v2-shell.css), blurred and saturated: over a flat
+    // ground both keep the ground's grey, so the white over the ground is what the words stand on. Black is the worst
+    // anything can be under it; the ink's light text passing under only lightens it.
+    const shell = read('web/src/styles/v2-shell.css').replace(/\/\*[\s\S]*?\*\//g, '')
+    const words = parse(/\.v2-nav a \{[^}]*?color: (#[0-9a-f]{6});/.exec(shell)![1])
+    const root = rules(read('web/src/styles/tokens.css')).find(([x]) => x === ':root')![1]
+    const glass = parse(root['--bar'])
+    const low: string[] = []
+    const night = variants().filter((x) => x.name.startsWith('night'))
+    for (const { name, grounds } of [...night, { name: 'black under the glass', grounds: { ground: [0, 0, 0, 1] as RGBA } }]) {
+      const pill = over(glass, grounds.ground)
+      const w = ratio(words, pill)
+      const edge = ratio(pill, grounds.ground)
+      results.push(`bar ${name}: words ${w.toFixed(2)}, pill on the ground ${edge.toFixed(2)}`)
+      if (w < 4.5) low.push(`${name}: the bar's words ${w.toFixed(2)}:1`)
+      if (edge < 3) low.push(`${name}: the pill on the ground ${edge.toFixed(2)}:1`)
+    }
+    const chosen = ratio(parse(root['--on-primary']), parse(root['--primary']))
+    results.push(`bar chosen word: ${chosen.toFixed(2)}`)
+    expect(chosen).toBeGreaterThanOrEqual(4.5)
     expect(low).toEqual([])
   })
   it('the measures of §2 hold (ink 14.3, muted 5.0, the text gold 5.0, the ornament gold 3.1; night 14.4, 6.9, 8.4)', () => {

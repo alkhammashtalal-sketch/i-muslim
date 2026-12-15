@@ -6,12 +6,17 @@
 //     byte for byte the same (but the settings and «المصادر والشكر», where the flag adds its rows), with no «حبر» style
 //     sheet or font loaded;
 //   1b «حبر» the default (Talal 15 Dec 10:13): a reader with no choice kept opens in it; and the home in «حبر» is the home
-//     in «مزخرف», pixel for pixel but the bottom bar (Talal 10:16 «لا خل الرأيسية مثل ما هي»), by day and by night;
+//     in «مزخرف», the whole screen pixel for pixel, the bottom bar with it (Talal 10:16 «لا خل الرأيسية مثل ما هي», 10:21
+//     «طيب عدل الشريط السفلي»), by day and by night;
 //   2 every main screen in both styles × day and night, with the root's marks, the page's colour, theme-color and
-//     color-scheme as the variant asks, the time's light behind the page;
+//     color-scheme as the variant asks, the time's light behind the page, and the bottom bar's every computed style the
+//     same in «حبر» as in «مزخرف» (Talal 10:21);
 //   3 «نمط التصميم» and «المظهر» in the settings: the two cards, the four choices, the style applied at once, and only
 //     muslim.style.v1 written;
-//   4 no change while reading: Maghrib passes with the page open and nothing moves; the next screen is night.
+//   4 no change while reading: Maghrib passes with the page open and nothing moves; the next screen is night;
+//   5 the bar never covers the last row: on each of the 10 screens in «حبر», by day and by night, the last focusable
+//     element at the page's end stands clear of the bar where it shows (Talal 10:21);
+//   6 the bar's words over the night of «حبر», measured on the screen: the pill's own colour under them, ≥ 4.5:1.
 // SHOTS=<dir> saves the scenes of 1b, 2 and 3. The first screens' lock (e2e/v2-0072-first-screen-lock.spec.ts) runs on
 // the build with the flag as it is, with «حبر» the default.
 //   cd web && npx vite build --mode native --outDir <off> && npx vite preview --mode native --outDir <off> --port <p1>
@@ -122,6 +127,22 @@ const root = (page: Page) =>
     markazi: [...document.fonts].some((f) => f.family.replace(/"/g, '') === 'Markazi Text'),
   }))
 
+/** The bottom bar's computed styles: the pill, each word, each icon. */
+const barLook = (page: Page) =>
+  page.evaluate(() => {
+    const n = document.querySelector('.v2-nav')
+    if (!n) return null
+    const pick = (e: Element, ks: string[]) => Object.fromEntries(ks.map((k) => [k, getComputedStyle(e).getPropertyValue(k)]))
+    const a = [...n.querySelectorAll('a')]
+    return {
+      bar: pick(n, ['background-color', 'border-top', 'border-radius', 'box-shadow', 'backdrop-filter', 'padding', 'width', 'height', 'bottom', 'transform']),
+      words: a.map((x) => pick(x, ['color', 'background-color', 'font-family', 'font-size', 'font-weight', 'padding', 'border-radius', 'width', 'height'])),
+      icons: a.map((x) => (x.querySelector('svg') ? pick(x.querySelector('svg')!, ['stroke-width', 'width', 'height', 'color']) : null)),
+      after: a.map((x) => getComputedStyle(x, '::after').content),
+      focus: getComputedStyle(n).getPropertyValue('--focus').trim(),
+    }
+  })
+
 /**
  * The rasteriser's own noise: two runs of the same flag-off build differ on the sky's soft textures (at most 6 pixels
  * past 16 of 255 out of 1.7 million; on the Quran's index 14 past 16 and the farthest 65, 15 December). A shot of the
@@ -203,9 +224,10 @@ test('1. «مزخرف» chosen: every main screen as a build without the flag, b
   expect(differ).toEqual([])
 })
 
-test('1b. «حبر» the default; the home in «حبر» is the home in «مزخرف» but the bottom bar, by day and by night', async ({ page }) => {
+test('1b. «حبر» the default; the home in «حبر» is the home in «مزخرف», the whole screen and its bottom bar, by day and by night', async ({ page }) => {
   test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
   const differ: string[] = []
+  const same: string[] = []
   for (const d of DEVICES)
     for (const lang of LANGS)
       for (const at of ['day', 'night'] as const) {
@@ -221,13 +243,20 @@ test('1b. «حبر» the default; the home in «حبر» is the home in «مزخ
           // the home's mark, its own bars and meta tags, and no light of «حبر» behind it
           if (style === 'ink') expect(r, name).toMatchObject({ home: true, theme: '#9FC0E8', scheme: 'light' })
           if (style === 'ink') expect(await page.locator('body > .ink-light').evaluate((e) => getComputedStyle(e).display), name).toBe('none')
-          shots.push(await page.screenshot({ animations: 'disabled', caret: 'hide', mask: [page.locator('.v2-nav')], maskColor: '#FF00FF' }))
+          // the whole screen, the bottom bar in it: nothing masked
+          shots.push(await page.screenshot({ animations: 'disabled', caret: 'hide' }))
           await shot(page, name)
         }
-        if (shots[0].equals(shots[1])) continue
+        if (shots[0].equals(shots[1])) {
+          same.push(`${d.key}-${lang}-${at} byte for byte`)
+          continue
+        }
         const px = await pixels(page, shots[1], shots[0])
+        same.push(`${d.key}-${lang}-${at} ${JSON.stringify(px)}`)
+        // zero pixels apart beyond the rasteriser's own noise of the same build (NOISE, FAR)
         if (px.size || px.over > px.all * NOISE || px.far > px.all * FAR) differ.push(`${d.key}-${lang}-${at} ${JSON.stringify(px)}`)
       }
+  if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'home-ink-vs-ornate.txt'), `${same.join('\n')}\n`)
   expect(differ).toEqual([])
 })
 
@@ -237,6 +266,7 @@ test('2. every main screen in both styles, by day and by night (ليس محاك�
     day: { bg: 'rgb(244, 239, 229)', theme: '#F4EFE5', scheme: 'light', light: 'duha' },
     night: { bg: 'rgb(13, 24, 40)', theme: '#0D1828', scheme: 'dark', light: 'early' },
   }
+  const ornateBar: Record<string, unknown> = {}
   for (const d of DEVICES)
     for (const lang of LANGS)
       for (const [key, route] of SCREENS)
@@ -247,6 +277,10 @@ test('2. every main screen in both styles, by day and by night (ليس محاك�
             const name = `${d.key}-${lang}-${key}-${style}-${at}`
             const r = await root(page)
             expect(r.style, name).toBe(style)
+            // the bottom bar as it is in «مزخرف», every computed style of it (Talal 10:21)
+            const look = await barLook(page)
+            if (style === 'ornate') ornateBar[at] = look
+            else expect(look, `${name} the bottom bar`).toEqual(ornateBar[at])
             // the home keeps its look (1b): its mark, its own bars
             if (style === 'ink' && key === 'home') expect(r, name).toMatchObject({ ink: at, home: true, theme: '#9FC0E8', inkSheets: true })
             else if (style === 'ink') {
@@ -267,7 +301,7 @@ test('3. «نمط التصميم» and «المظهر»: «حبر» the default,
       await openSettings(page)
       const block = page.getByTestId('style-settings')
       await block.scrollIntoViewIfNeeded()
-      await expect(block.getByRole('radio')).toHaveCount(2)
+      await expect(block.locator('[data-style-choice]')).toHaveCount(2)
       // no choice kept: «حبر», with «المظهر» and its four choices, the automatic one chosen
       await expect(block.locator('[data-style-choice="ink"]')).toHaveAttribute('aria-checked', 'true')
       await expect(block.locator('[data-appearance]')).toHaveCount(4)
@@ -324,4 +358,130 @@ test('4. no change while reading: Maghrib passes on an open page; the next scree
   // nothing of it moves: with «تقليل الحركة» the light has no animation either
   await page.emulateMedia({ reducedMotion: 'reduce' })
   expect(await page.evaluate(() => getComputedStyle(document.querySelector('.ink-light')!).animationName)).toBe('none')
+})
+
+test('5. the bar never covers the last row: each of the 10 screens in «حبر», by day and by night, to its end', async ({ page }) => {
+  test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
+  const under: string[] = []
+  const seen: string[] = []
+  for (const d of DEVICES)
+    for (const lang of LANGS)
+      for (const [key, route] of SCREENS)
+        for (const at of ['day', 'night'] as const) {
+          await open(page, d, lang, at, route)
+          if (key === 'settings') await openSettings(page)
+          const name = `${d.key}-${lang}-${key}-ink-${at}`
+          expect(await page.evaluate(() => document.documentElement.dataset.style), name).toBe('ink')
+          // the screens of «يومك» (the times, the qibla, the adhkar) and «المصادر والشكر» have no bar (App.tsx showNav)
+          if ((await page.locator('.v2-nav').count()) === 0) {
+            seen.push(`${name}: no bottom bar on this screen`)
+            continue
+          }
+          // where the bar shows: it is fixed, so its place before the page moves is its place at the end too
+          const bar = await page.locator('.v2-nav').boundingBox()
+          expect(bar, name).not.toBeNull()
+          // to the very end of every scrolling box, and once more when what loads late has come
+          for (let i = 0; i < 3; i++) {
+            await page.evaluate(() => {
+              for (const e of document.querySelectorAll<HTMLElement>('*')) {
+                const o = getComputedStyle(e).overflowY
+                if ((o === 'auto' || o === 'scroll') && e.scrollHeight > e.clientHeight + 1) {
+                  e.style.scrollBehavior = 'auto'
+                  e.scrollTop = e.scrollHeight
+                }
+              }
+              document.documentElement.style.scrollBehavior = 'auto'
+              window.scrollTo(0, document.documentElement.scrollHeight)
+            })
+            await page.waitForTimeout(400)
+          }
+          const last = await page.evaluate(() => {
+            const nav = document.querySelector('.v2-nav')
+            const dlg = document.querySelector('dialog[open]')
+            const scope = dlg ?? document.querySelector('.shell') ?? document.body
+            const sel = 'a[href], button:not([disabled]), input:not([type="hidden"]), select, textarea, summary, [tabindex]:not([tabindex="-1"])'
+            // the page's own rows: not the bar, nothing pinned (a top bar, a floating button), nothing hidden
+            const pinned = (e: Element) => {
+              for (let x: Element | null = e; x && x !== dlg; x = x.parentElement) {
+                const p = getComputedStyle(x).position
+                if (p === 'fixed' || p === 'sticky') return true
+              }
+              return false
+            }
+            const all = [...scope.querySelectorAll(sel)].filter(
+              (e) =>
+                !nav?.contains(e) &&
+                !e.closest('[inert], [aria-hidden="true"]') &&
+                e.getClientRects().length > 0 &&
+                getComputedStyle(e).visibility !== 'hidden' &&
+                !pinned(e),
+            )
+            const e = all.at(-1)
+            if (!e) return null
+            const r = e.getBoundingClientRect()
+            // what the eye sees at the row's middle: the row itself (or inside it), not the bar
+            const top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+            return {
+              what: `${e.tagName.toLowerCase()} «${(e.textContent ?? e.getAttribute('aria-label') ?? '').trim().slice(0, 40)}»`,
+              x: r.left,
+              y: r.top,
+              w: r.width,
+              h: r.height,
+              byBar: !!(top && nav?.contains(top)),
+              inDialog: !!dlg,
+            }
+          })
+          expect(last, name).not.toBeNull()
+          const b = bar!
+          const l = last!
+          const meets = l.x < b.x + b.width && l.x + l.w > b.x && l.y < b.y + b.height && l.y + l.h > b.y
+          seen.push(`${name}: ${l.what} ends at ${Math.round(l.y + l.h)}, the bar from ${Math.round(b.y)}${l.inDialog ? ' (in the sheet, over the bar)' : ''}`)
+          // a sheet stands over the bar (its top layer), so there the eye's test alone; on a page, no overlap at all
+          if (l.byBar || (!l.inDialog && meets)) under.push(`${name}: ${l.what} ${JSON.stringify(l)} bar ${JSON.stringify(b)}`)
+        }
+  if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'last-row-vs-bar.txt'), `${seen.join('\n')}\n`)
+  expect(under).toEqual([])
+})
+
+test('6. the bar\'s words over the night of «حبر», measured on the screen: ≥ 4.5:1 on the pill under them', async ({ page }) => {
+  test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
+  const out: string[] = []
+  const low: string[] = []
+  for (const d of DEVICES)
+    for (const [key, route] of SCREENS.filter(([k]) => k !== 'home' && k !== 'settings'))
+      for (const t of ['2026-12-14T22:00:00+03:00', '2026-12-15T02:30:00+03:00'] as const) {
+        await open(page, d, 'ar', new Date(t), route)
+        const name = `${d.key}-${key}-${t.slice(11, 16)}`
+        expect(await page.evaluate(() => document.documentElement.dataset.ink), name).toBe('night')
+        if ((await page.locator('.v2-nav').count()) === 0) continue // no bar on this screen (App.tsx showNav)
+        // a word not chosen: its pill's colour is the one most of its box shows; the word's own is the bar's ink
+        const a = page.locator('.v2-nav a:not([aria-current])').first()
+        const png = await a.screenshot({ animations: 'disabled', caret: 'hide' })
+        const m = await page.evaluate(async (b64) => {
+          const i = new Image()
+          i.src = `data:image/png;base64,${b64}`
+          await i.decode()
+          const c = document.createElement('canvas')
+          c.width = i.width
+          c.height = i.height
+          const k = c.getContext('2d')!
+          k.drawImage(i, 0, 0)
+          const p = k.getImageData(0, 0, c.width, c.height).data
+          const n = new Map<string, number>()
+          for (let j = 0; j < p.length; j += 4) {
+            const key = `${p[j]},${p[j + 1]},${p[j + 2]}`
+            n.set(key, (n.get(key) ?? 0) + 1)
+          }
+          const pill = [...n.entries()].sort((x, y) => y[1] - x[1])[0][0].split(',').map(Number)
+          const ink = getComputedStyle(document.querySelector('.v2-nav a:not([aria-current])')!).color.match(/\d+/g)!.map(Number)
+          const f = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
+          const L = ([r, g, b]: number[]) => 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b)
+          const [x, y] = [L(pill), L(ink)].sort((p1, q1) => q1 - p1)
+          return { pill, ink, ratio: (x + 0.05) / (y + 0.05), ground: getComputedStyle(document.documentElement).backgroundColor }
+        }, png.toString('base64'))
+        out.push(`${name}: words rgb(${m.ink}) on the pill rgb(${m.pill}) over ${m.ground}: ${m.ratio.toFixed(2)}:1`)
+        if (m.ratio < 4.5) low.push(out.at(-1)!)
+      }
+  if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'bar-contrast-night.txt'), `${out.join('\n')}\n`)
+  expect(low).toEqual([])
 })
