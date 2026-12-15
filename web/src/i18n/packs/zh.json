@@ -3615,5 +3615,22 @@
   "allTimes": "全部时间",
   "monthCard": "{m}礼拜时间",
   "wholeMonth": "整月"
+ },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "搜索设置",
+  "clear": "清除搜索",
+  "count.other": "{n} 个结果",
+  "none": "没有结果",
+  "tryWords": "试试：",
+  "suggest.0": "文字",
+  "suggest.1": "晨礼",
+  "suggest.2": "诵读者",
+  "suggest.3": "备份",
+  "general": "通用",
+  "reminders": "提醒",
+  "aboutGroup": "关于{app}",
+  "allLooks": "全部设计",
+  "buildSub": "每个部分由你自己选择",
+  "preview": "预览"
  }
 }

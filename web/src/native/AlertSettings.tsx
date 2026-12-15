@@ -34,7 +34,11 @@ import { loadAdhanPrefs } from './adhan-prefs'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import type { Listen } from './sound-listen'
 
-export function AlertSettings({ lang }: { lang: Lang }) {
+/** `part` (B21, «الإعدادات» in the premium design, VITE_POLISH_SETTINGS only): the alerts alone (the prayer's sound,
+ *  the adhan's own settings, «حساس للوقت», before the prayer) or the reminders alone (the adhkar, Friday, the fasting
+ *  days, the Name of the day, the wird, the seasons, «قصة وفائدة»), each under its own group's title, which the page
+ *  draws. Without it, everything as before, under «التنبيهات». */
+export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 'reminders' }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
   const [choice, setChoice] = useState<SoundChoice>(() => loadSoundPrefs().prayer)
   // The adhan appears only when our server offers it, approved (alert-sounds.ts offeredChoices).
@@ -215,9 +219,13 @@ export function AlertSettings({ lang }: { lang: Lang }) {
     )
   }
 
+  const alerts = part !== 'reminders'
+  const reminders = part !== 'alerts'
   return (
-    <section className="v2-set-section" aria-labelledby="set-alerts" data-testid="alert-settings">
-      <h3 id="set-alerts">{t.section}</h3>
+    <section className="v2-set-section" aria-labelledby={part ? undefined : 'set-alerts'} data-testid={part === 'reminders' ? 'alert-settings-reminders' : 'alert-settings'}>
+      {!part && <h3 id="set-alerts">{t.section}</h3>}
+      {alerts && (
+        <>
       <div className="v2-set-group">
         <div className="row">
           <span className="row-label" id="alert-sound">
@@ -278,6 +286,10 @@ export function AlertSettings({ lang }: { lang: Lang }) {
           </div>
         )}
       </div>
+        </>
+      )}
+      {reminders && (
+        <>
       {reminder('morning')}
       {reminder('evening')}
       {extra('friday')}
@@ -354,6 +366,8 @@ export function AlertSettings({ lang }: { lang: Lang }) {
         {occ.on && <p className="v2-set-hint">{ot.others}</p>}
       </div>
       <StorySettings lang={lang} />
+        </>
+      )}
       {msg && (
         <p className="v2-set-hint" role="status">
           {msg}

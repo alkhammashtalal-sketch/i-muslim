@@ -126,7 +126,8 @@
    "web/src/v2/reading/strings.ts#READING/srcSaadi",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
    "web/src/verify/strings.ts#VERIFY/ours",
-   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan"
+   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan",
+   "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT/suggest.1"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3749,5 +3750,23 @@
   "allTimes": "Lahat ng oras",
   "monthCard": "Mga oras ng ṣalāh — {m}",
   "wholeMonth": "Buong buwan"
+ },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Maghanap sa mga setting",
+  "clear": "Burahin ang paghahanap",
+  "count.one": "{n} resulta",
+  "count.other": "{n} resulta",
+  "none": "Walang resulta",
+  "tryWords": "Subukan:",
+  "suggest.0": "Laki",
+  "suggest.1": "Fajr",
+  "suggest.2": "Mambibigkas",
+  "suggest.3": "back up",
+  "general": "Pangkalahatan",
+  "reminders": "Mga paalala",
+  "aboutGroup": "Tungkol sa {app}",
+  "allLooks": "Lahat ng disenyo",
+  "buildSub": "Ikaw ang pumili ng bawat bahagi",
+  "preview": "Silip"
  }
 }

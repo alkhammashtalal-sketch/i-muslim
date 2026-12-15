@@ -3647,5 +3647,23 @@
   "allTimes": "همهٔ اوقات",
   "monthCard": "اوقات نماز {m}",
   "wholeMonth": "کل ماه"
+ },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "جست‌وجو در تنظیمات",
+  "clear": "پاک کردن جست‌وجو",
+  "count.one": "{n} نتیجه",
+  "count.other": "{n} نتیجه",
+  "none": "نتیجه‌ای نیست",
+  "tryWords": "امتحان کنید:",
+  "suggest.0": "متن",
+  "suggest.1": "فجر",
+  "suggest.2": "قاری",
+  "suggest.3": "پشتیبان",
+  "general": "عمومی",
+  "reminders": "یادآوری‌ها",
+  "aboutGroup": "دربارهٔ {app}",
+  "allLooks": "همهٔ طرح‌ها",
+  "buildSub": "هر بخش را خودتان انتخاب کنید",
+  "preview": "پیش‌نمایش"
  }
 }

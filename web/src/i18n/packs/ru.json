@@ -3691,5 +3691,25 @@
   "allTimes": "Все времена",
   "monthCard": "Время намаза — {m}",
   "wholeMonth": "Весь месяц"
+ },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Поиск в настройках",
+  "clear": "Очистить поиск",
+  "count.one": "{n} результат",
+  "count.few": "{n} результата",
+  "count.many": "{n} результатов",
+  "count.other": "{n} результата",
+  "none": "Ничего не найдено",
+  "tryWords": "Попробуйте:",
+  "suggest.0": "Размер",
+  "suggest.1": "Фаджр",
+  "suggest.2": "Чтец",
+  "suggest.3": "копию",
+  "general": "Общие",
+  "reminders": "Напоминания",
+  "aboutGroup": "О приложении {app}",
+  "allLooks": "Все оформления",
+  "buildSub": "Выберите каждую часть сами",
+  "preview": "Предпросмотр"
  }
 }
