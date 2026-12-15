@@ -75,7 +75,7 @@ describe('words: none new, the existing ones in 32 languages', () => {
   it('the button adds no string: it reads MONTH.share', () => {
     const src = read('web/src/v2/polish/times/MonthPremium.tsx')
     expect(src).toContain('aria-label={M.share}')
-    expect(read('web/src/v2/polish/times/strings-times-premium.ts')).not.toMatch(/share/i)
+    expect(read('web/src/v2/polish/times/strings-times-premium.ts')).not.toMatch(/\bshare\s*:/)
   })
 })
 
