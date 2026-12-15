@@ -10,7 +10,6 @@ import { Sheet } from '../../../components/Sheet'
 import { ymdIn, type DayTimes } from '../../../daily/prayer'
 import { langMeta, useI18n } from '../../../i18n'
 import { isNative } from '../../../native/platform'
-import { shareImage } from '../../../native/share'
 import { toBlob } from '../../reading/share-image'
 import { storeMark } from '../../reading/store-mark'
 import { useReadingStrings } from '../../reading/ui'
@@ -144,7 +143,7 @@ export function MonthPage() {
             hijriAt: (r) => hijriAt(r, offset),
             tz,
             openPlace: () => setPlaceSheet(true),
-            share: rows ? () => setShareOpen(true) : null,
+            share: !isNative() && rows ? () => setShareOpen(true) : null,
             sheets,
           }}
         />
@@ -273,8 +272,6 @@ function MonthShareSheet({ open, onClose, input, fileBase }: { open: boolean; on
   const share = async () => {
     if (!got) return
     try {
-      // the apps: the same path as the ayah's card (native/share.ts: cache file, then the system sheet)
-      if (isNative()) return void (await shareImage(await toBlob(got.canvas), fileName, input.title, text))
       const file = new File([await toBlob(got.canvas)], fileName, { type: 'image/png' })
       const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean }
       if (nav.share && nav.canShare?.({ files: [file] })) return void (await nav.share({ files: [file], title: input.title, text }).catch(() => undefined))
@@ -296,11 +293,9 @@ function MonthShareSheet({ open, onClose, input, fileBase }: { open: boolean; on
         <button type="button" className="rd-primary" onClick={share} disabled={!got} data-testid="month-share-go">
           {r.shareImage}
         </button>
-        {!isNative() && (
-          <button type="button" className="rd-secondary" onClick={save} disabled={!got}>
-            {r.saveImage}
-          </button>
-        )}
+        <button type="button" className="rd-secondary" onClick={save} disabled={!got}>
+          {r.saveImage}
+        </button>
       </div>
     </Sheet>
   )

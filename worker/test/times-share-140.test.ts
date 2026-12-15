@@ -80,9 +80,11 @@ describe('words: none new, the existing ones in 32 languages', () => {
 })
 
 describe('on the device, no network, no new dependency', () => {
-  it('share goes through the existing shareImage (cache file + system sheet, or Web Share, or download); nothing is fetched', () => {
+  it('share is the Web Share API with files, else a download; nothing is fetched', () => {
     const page = read('web/src/v2/daily/month/MonthPage.tsx')
-    expect(page).toContain("import { shareImage } from '../../../native/share'")
+    // in the apps the table's image is not offered (native-shell.test.ts: only the ayah's and the qudsi card's images use
+    // shareImage, and the iOS Photos purpose text names only them): the premium button is hidden there as the classic one is
+    expect(page).toContain('share: !isNative() && rows ?')
     const src = [page, read('web/src/v2/daily/month/month-image.ts'), read('web/src/v2/polish/times/MonthPremium.tsx')].join('\n')
     expect(src).not.toMatch(/fetch\(|XMLHttpRequest|sendBeacon|WebSocket/)
     expect(read('web/src/v2/polish/times/MonthPremium.tsx')).toContain("data-testid=\"month-share\"")
