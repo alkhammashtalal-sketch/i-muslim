@@ -154,9 +154,10 @@ export function frameOf(island: Rect): Frame {
 
 /** The clear sky round the cutout (item 2), in points: from the screen's top edge to 78 down, from 37 left of the cutout
  *  to 37 right of it; its sides and foot fading out over their last 9 (the top is the screen's edge). The ground is the
- *  painting's own lapis (SKY_SRC, design/welcome-flower/make-sky.py: 200 × 200 painting px, laid with its mirror images
- *  in a 400 × 400 cell at the painting's scale). Over the painting, under the chain: the chain and the lantern stay. */
-export const SKY = { side: 37, foot: 78, feather: 9, tile: 200 } as const
+ *  painting's own lapis (SKY_SRC, design/welcome-flower/make-sky.py: one piece of 900 × 280 painting px, at the
+ *  painting's scale from the patch's top left corner, larger than every patch, so no seam; its mirror images beyond it
+ *  only on a larger patch). Over the painting, under the chain: the chain and the lantern stay. */
+export const SKY = { side: 37, foot: 78, feather: 9, w: 900, h: 280 } as const
 export const SKY_SRC = '/art/welcome-flower-sky.webp'
 export function skyOf(cut: Rect): Rect {
   return { x: cut.x - SKY.side, y: 0, w: cut.w + 2 * SKY.side, h: SKY.foot }

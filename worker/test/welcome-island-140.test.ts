@@ -110,13 +110,21 @@ describe('item 2: the clear sky round the cutout', () => {
       expect(f.foot).toBeLessThan(s.h - SKY.feather)
     }
   })
-  it('the painting\'s own lapis (make-sky.py), lossless; laid with its mirror images, faded by two masks', () => {
+  it('the painting\'s own lapis (make-sky.py), lossless, one piece larger than every patch; faded by two masks', () => {
     const b = fs.readFileSync(path.join(ROOT, 'web/public', SKY_SRC))
     expect(b.subarray(12, 16).toString('latin1')).toBe('VP8L')
     const bits = b.readUInt32LE(21)
-    expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([SKY.tile, SKY.tile])
-    expect(createHash('sha256').update(b).digest('hex')).toBe('ee241dc2a1003ac19fb22b4023b73d7d9f6b500042b308ff0b01bbc2ec36bd76')
-    expect(read('design/welcome-flower/make-sky.py')).toContain('SKY_BOX = (600, 680, 800, 880)')
+    expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([SKY.w, SKY.h])
+    expect(createHash('sha256').update(b).digest('hex')).toBe('fcd7aca77379ecd059b98b8e0ef4438adbcb4d0fd3efa0c04a648d34ba8832a2')
+    expect(read('design/welcome-flower/make-sky.py')).toContain('SKY_BOX = (220, 610, 1120, 890)')
+    // every patch fits in the one piece at the painting's scale (no seam): the islands, the notches, a Pixel's hole
+    const fits = (cut: { w: number }, screenW: number) => {
+      const s = skyOf({ x: 0, y: 0, w: cut.w, h: 1 })
+      return s.w * (1320 / screenW) <= SKY.w && s.h * (1320 / screenW) <= SKY.h
+    }
+    for (const r of ISLANDS) expect(fits(r.island, r.w), r.devices).toBe(true)
+    for (const r of NOTCHES) expect(fits(r.notch, r.w), r.devices).toBe(true)
+    expect(fits({ w: 26 }, 412)).toBe(true)
     const html = renderToStaticMarkup(createElement(SkyPatch, { sky: { x: 120.28, y: 0, w: 199.44, h: 78 }, box: { left: 0, top: 0, width: 440 } }))
     expect(html.startsWith('<svg class="wl-isle wl-sky"')).toBe(true)
     expect(html.split(`<image href="${SKY_SRC}"`).length - 1).toBe(4)

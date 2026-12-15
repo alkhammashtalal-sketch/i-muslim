@@ -3,12 +3,14 @@
 // ./flower.ts (SKY, skyOf, FRAME, frameOf); Welcome.tsx chooses which to draw.
 import { FRAME, SKY, SKY_SRC, type Frame } from './flower'
 
-/** The clear sky round the cutout (./flower.ts SKY): the painting's own lapis, its tile and its three mirror images in a
- *  cell of 400 painting px, at the painting's scale and from its origin; its sides and foot fading out over 9 pt. In the
- *  painting's box, over the painting and under the chain. It comes in with the frame (.wl-isle), not in the launch screen. */
+/** The clear sky round the cutout (./flower.ts SKY): one piece of the painting's own lapis at the painting's scale, from
+ *  the patch's top left corner (its mirror images beyond it, on a patch larger than the piece); its sides and foot fading
+ *  out over 9 pt. In the painting's box, over the painting and under the chain. It comes in with the frame (.wl-isle),
+ *  not in the launch screen. */
 export function SkyPatch({ sky, box }: { sky: { x: number; y: number; w: number; h: number }; box: { left: number; top: number; width: number } }) {
   const s = box.width / 1320
-  const t = SKY.tile * s
+  const tw = SKY.w * s
+  const th = SKY.h * s
   const x = sky.x - box.left
   const y = sky.y - box.top
   const f = SKY.feather
@@ -16,11 +18,11 @@ export function SkyPatch({ sky, box }: { sky: { x: number; y: number; w: number;
   return (
     <svg className="wl-isle wl-sky" width={n(sky.w)} height={n(sky.h)} viewBox={`0 0 ${n(sky.w)} ${n(sky.h)}`} style={{ left: n(x), top: n(y) }} aria-hidden="true" focusable="false" data-testid="welcome-sky">
       <defs>
-        <pattern id="wl-sky-p" patternUnits="userSpaceOnUse" x={n(-x)} y={n(-y)} width={n(2 * t)} height={n(2 * t)}>
-          <image href={SKY_SRC} width={n(t)} height={n(t)} preserveAspectRatio="none" />
-          <image href={SKY_SRC} width={n(t)} height={n(t)} preserveAspectRatio="none" transform={`translate(${n(2 * t)} 0) scale(-1 1)`} />
-          <image href={SKY_SRC} width={n(t)} height={n(t)} preserveAspectRatio="none" transform={`translate(0 ${n(2 * t)}) scale(1 -1)`} />
-          <image href={SKY_SRC} width={n(t)} height={n(t)} preserveAspectRatio="none" transform={`translate(${n(2 * t)} ${n(2 * t)}) scale(-1 -1)`} />
+        <pattern id="wl-sky-p" patternUnits="userSpaceOnUse" x="0" y="0" width={n(2 * tw)} height={n(2 * th)}>
+          <image href={SKY_SRC} width={n(tw)} height={n(th)} preserveAspectRatio="none" />
+          <image href={SKY_SRC} width={n(tw)} height={n(th)} preserveAspectRatio="none" transform={`translate(${n(2 * tw)} 0) scale(-1 1)`} />
+          <image href={SKY_SRC} width={n(tw)} height={n(th)} preserveAspectRatio="none" transform={`translate(0 ${n(2 * th)}) scale(1 -1)`} />
+          <image href={SKY_SRC} width={n(tw)} height={n(th)} preserveAspectRatio="none" transform={`translate(${n(2 * tw)} ${n(2 * th)}) scale(-1 -1)`} />
         </pattern>
         <linearGradient id="wl-sky-x" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2={n(sky.w)} y2="0">
           <stop offset="0" stopColor="#000" />

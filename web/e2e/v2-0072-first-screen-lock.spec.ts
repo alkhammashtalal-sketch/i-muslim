@@ -61,8 +61,9 @@ for (const [name, width, height, scale] of SIZES)
       await expect(page.locator('.wl-start')).toBeVisible()
       await expect(page.locator('.wl-lang')).toBeVisible()
       await page.clock.runFor(1500)
-      // B8 (first-screen-lock.json «welcome-flower-140»): a flower-arch build (VITE_WELCOME_DESIGN=flower) has its own
-      // references beside the default's, until it is made the default
+      // B8 (first-screen-lock.json «welcome-flower-140»): a flower-arch build has its own references; since
+      // «welcome-island-140» (Talal 15 December 10:45) the flower arch is the default, so the default build is checked
+      // against them, and welcome-16promax / welcome-se stay the garden's (a VITE_WELCOME_DESIGN=premium build)
       const flower = (await page.locator('.wl').getAttribute('data-design')) === 'flower'
       await expect(page).toHaveScreenshot(`welcome${flower ? '-flower' : ''}-${name}.png`, DIFF)
     })
