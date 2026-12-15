@@ -82,7 +82,13 @@ const TodayView = lazy(whenOnline(() => import('./v2/daily/TodayView').then((m) 
 // the chunk is not in the build, and «اسأل» is as it was. The request to /api/ask is the same either way.
 const AskPremium = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('./v2/polish/ask/AskPremium')) : null
 const StarterStep = lazy(whenOnline(() => import('./starter/StarterStep').then((m) => ({ default: m.StarterStep }))))
-const SettingsSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.SettingsSheet }))))
+// «الإعدادات» in the premium design with its search (B21, relay/w1/topics/settings-premium.md), in a build with
+// VITE_POLISH_SETTINGS=on only: the same props, the same place (v2/polish/settings/SettingsPremium.tsx). Read where the
+// bundler folds it: off, the chunk is not in the build and the settings are SettingsSheet as they were.
+const SettingsSheet =
+  import.meta.env.VITE_POLISH_SETTINGS === 'on'
+    ? lazy(whenOnline(() => import('./v2/polish/settings/SettingsPremium').then((m) => ({ default: m.SettingsPremium }))))
+    : lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.SettingsSheet }))))
 const InstallSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.InstallSheet }))))
 const FullTextSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.FullTextSheet }))))
 const ReportSheet = lazy(whenOnline(() => import('./components/Sheets').then((m) => ({ default: m.ReportSheet }))))

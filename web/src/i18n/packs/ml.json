@@ -3750,6 +3750,24 @@
   "monthCard": "{m} നമസ്കാര സമയങ്ങൾ",
   "wholeMonth": "മുഴുവൻ മാസം"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "ക്രമീകരണങ്ങളിൽ തിരയുക",
+  "clear": "തിരയൽ മായ്ക്കുക",
+  "count.one": "{n} ഫലം",
+  "count.other": "{n} ഫലങ്ങൾ",
+  "none": "ഫലമൊന്നുമില്ല",
+  "tryWords": "ശ്രമിക്കൂ:",
+  "suggest.0": "അക്ഷര",
+  "suggest.1": "ഫജ്ർ",
+  "suggest.2": "ഖാരിഅ്",
+  "suggest.3": "ബാക്കപ്പ്",
+  "general": "പൊതുവായത്",
+  "reminders": "ഓർമ്മപ്പെടുത്തലുകൾ",
+  "aboutGroup": "{app} എന്നതിനെക്കുറിച്ച്",
+  "allLooks": "എല്ലാ ഡിസൈനുകളും",
+  "buildSub": "ഓരോ ഭാഗവും നിങ്ങൾതന്നെ തിരഞ്ഞെടുക്കുക",
+  "preview": "പ്രിവ്യൂ"
+ },
  "web/src/theme/strings-ink.ts#INK_TEXT": {
   "styleTitle": "ഡിസൈൻ ശൈലി",
   "newBadge": "പുതിയത്",

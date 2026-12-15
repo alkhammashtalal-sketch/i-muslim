@@ -146,7 +146,8 @@
    "web/src/v2/sources/strings.ts#SOURCES_UI/whereHadith",
    "web/src/v2/wird/strings-plan.ts#WIRD_PLAN/juzN",
    "web/src/v2/wird/strings.ts#WIRD/bukhariN",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT/suggest.1"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -3843,6 +3844,23 @@
   "allTimes": "Tất cả giờ",
   "monthCard": "Giờ salah {m}",
   "wholeMonth": "Cả tháng"
+ },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Tìm trong cài đặt",
+  "clear": "Xóa tìm kiếm",
+  "count.other": "{n} kết quả",
+  "none": "Không có kết quả",
+  "tryWords": "Thử:",
+  "suggest.0": "Cỡ chữ",
+  "suggest.1": "Fajr",
+  "suggest.2": "Qari",
+  "suggest.3": "Sao lưu",
+  "general": "Chung",
+  "reminders": "Lời nhắc",
+  "aboutGroup": "Về {app}",
+  "allLooks": "Tất cả thiết kế",
+  "buildSub": "Tự chọn từng phần",
+  "preview": "Xem trước"
  },
  "web/src/theme/strings-ink.ts#INK_TEXT": {
   "styleTitle": "Phong cách thiết kế",

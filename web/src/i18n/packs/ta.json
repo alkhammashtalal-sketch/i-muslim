@@ -3750,6 +3750,24 @@
   "monthCard": "{m} தொழுகை நேரங்கள்",
   "wholeMonth": "முழு மாதம்"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "அமைப்புகளில் தேடுக",
+  "clear": "தேடலை அழி",
+  "count.one": "{n} முடிவு",
+  "count.other": "{n} முடிவுகள்",
+  "none": "முடிவு இல்லை",
+  "tryWords": "முயலுங்கள்:",
+  "suggest.0": "அளவு",
+  "suggest.1": "ஃபஜ்ர்",
+  "suggest.2": "காரி",
+  "suggest.3": "காப்புப்பிரதி",
+  "general": "பொது",
+  "reminders": "நினைவூட்டல்கள்",
+  "aboutGroup": "{app} பற்றி",
+  "allLooks": "அனைத்து வடிவமைப்புகளும்",
+  "buildSub": "ஒவ்வொரு பகுதியையும் நீங்களே தேர்வுசெய்க",
+  "preview": "முன்னோட்டம்"
+ },
  "web/src/theme/strings-ink.ts#INK_TEXT": {
   "styleTitle": "வடிவமைப்பு பாணி",
   "newBadge": "புதியது",

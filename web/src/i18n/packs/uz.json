@@ -3748,6 +3748,24 @@
   "monthCard": "Намоз вақтлари — {m}",
   "wholeMonth": "Бутун ой"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Созламаларда қидириш",
+  "clear": "Қидирувни тозалаш",
+  "count.one": "{n} натижа",
+  "count.other": "{n} натижа",
+  "none": "Натижа йўқ",
+  "tryWords": "Синаб кўринг:",
+  "suggest.0": "Матн",
+  "suggest.1": "Бомдод",
+  "suggest.2": "Қори",
+  "suggest.3": "заҳира",
+  "general": "Умумий",
+  "reminders": "Эслатмалар",
+  "aboutGroup": "{app} ҳақида",
+  "allLooks": "Барча дизайнлар",
+  "buildSub": "Ҳар бир қисмни ўзингиз танланг",
+  "preview": "Олдиндан кўриш"
+ },
  "web/src/theme/strings-ink.ts#INK_TEXT": {
   "styleTitle": "Дизайн услуби",
   "newBadge": "Янги",

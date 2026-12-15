@@ -3806,6 +3806,24 @@
   "monthCard": "Lokutan sallah — {m}",
   "wholeMonth": "Watan baki ɗaya"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "Bincika a cikin saituna",
+  "clear": "Share binciken",
+  "count.one": "Sakamako {n}",
+  "count.other": "Sakamako {n}",
+  "none": "Babu sakamako",
+  "tryWords": "Gwada:",
+  "suggest.0": "Girman",
+  "suggest.1": "Asuba",
+  "suggest.2": "karatu",
+  "suggest.3": "kwafin",
+  "general": "Gabaɗaya",
+  "reminders": "Tunatarwa",
+  "aboutGroup": "Game da {app}",
+  "allLooks": "Duk zane-zane",
+  "buildSub": "Zaɓi kowane sashe da kanka",
+  "preview": "Samfoti"
+ },
  "web/src/theme/strings-ink.ts#INK_TEXT": {
   "styleTitle": "Salon zane",
   "newBadge": "Sabo",

@@ -3743,6 +3743,24 @@
   "monthCard": "کاتەکانی نوێژی {m}",
   "wholeMonth": "هەموو مانگەکە"
  },
+ "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT": {
+  "search": "لە ڕێکخستنەکاندا بگەڕێ",
+  "clear": "گەڕانەکە پاک بکەرەوە",
+  "count.one": "{n} ئەنجام",
+  "count.other": "{n} ئەنجام",
+  "none": "هیچ ئەنجامێک نییە",
+  "tryWords": "تاقی بکەرەوە:",
+  "suggest.0": "نووسین",
+  "suggest.1": "بەیانی",
+  "suggest.2": "قورئانخوێن",
+  "suggest.3": "یەدەگ",
+  "general": "گشتی",
+  "reminders": "بیرخستنەوەکان",
+  "aboutGroup": "دەربارەی {app}",
+  "allLooks": "هەموو دیزاینەکان",
+  "buildSub": "هەموو بەشێک خۆت هەڵبژێرە",
+  "preview": "پیشاندان"
+ },
  "web/src/theme/strings-ink.ts#INK_TEXT": {
   "styleTitle": "شێوازی دیزاین",
   "newBadge": "نوێ",
