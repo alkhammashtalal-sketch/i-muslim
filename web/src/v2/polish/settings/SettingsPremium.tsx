@@ -24,7 +24,7 @@
 // control, kept in the page behind the results; a row with no single control (a choice of several) is shown in its place.
 // Motion (motion-premium.md on the tokens, CLAUDE.md §11's 200 ms): the page comes in from the side the language reads
 // from; a press sinks to 0.97; with «تقليل الحركة» a fade or nothing.
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentProps, type CSSProperties, type ReactNode, type SyntheticEvent } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ComponentProps, type CSSProperties, type ReactNode, type SyntheticEvent } from 'react'
 import { createPortal } from 'react-dom'
 import type { SettingsSheet } from '../../../components/Sheets'
 import { Sheet } from '../../../components/Sheet'
@@ -46,6 +46,7 @@ import { PROMISE } from '../../../trust/promise-strings'
 import { AdhkarHapticsRow } from '../../daily/adhkar/focus/settings-entry'
 import type { FontSize } from '../../../settings'
 import { fmt, numFmt } from '../../../quran/format'
+import { numberLocale } from '../../../i18n/digits'
 import { RECITERS, reciterLabel, useReciter, type Reciter } from '../../../quran/recitation'
 import { RECITATION } from '../../../quran/recitation-strings'
 import { DOWNLOADS } from '../../../quran/download-strings'
@@ -101,6 +102,11 @@ export type SpRow = SearchRow & {
   disabled?: boolean
   /** shown by the search only (a design's name), never as a row of the page */
   searchOnly?: boolean
+  /** a row that unfolds its content under it (`controls`, the panel's id): open or not, and the open alone, which its
+   *  result calls before showing the row with what it opened (the search closed) */
+  expanded?: boolean
+  controls?: string
+  open?: () => void
 }
 
 /** The frames centred by their ink (ink-nudge.ts; CLAUDE.md §8, Talal 3 Dec 09:43). */
@@ -119,7 +125,13 @@ export const SP_FRAMES: Record<string, InkAxes> = {
 const WHOLE = '.sp-box, .sp-card, .sp-search, .sp-v2, .v2-set-section'
 
 /** The icon of a row drawn by a device component, by its control's or its label's id (the rest take their group's). */
+// «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19 «اسأل»), as SettingsSheet loads them: in a build with
+// VITE_POLISH_ASK=on only, lazily; off, dead code and no chunk.
+const AskSettings = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../ask/AskSettings')) : null
+
 const SCAN_ICONS: Record<string, SpIcon> = {
+  'ak-set-keep': 'save',
+  'ak-set-retry': 'restore',
   'alert-sound': 'bell',
   'adhan-section': 'bell',
   'adhan-always': 'bell',
@@ -178,6 +190,7 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     if (!open) {
       setQ('')
       setLookOpen(false)
+      setSoundOpen(false)
     }
   }, [open])
 
@@ -213,23 +226,56 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
 
   // ── the page's own rows, by group: drawn from these and searched in these, so a result's tap is the row's own ──
   const groups = useMemo(() => groupsOf(lang, t), [lang, t])
+  // «صوت تنبيه الصلاة»: one row with the chosen sound's name, unfolding the sounds and the adhan's own settings under it
+  // (AlertSettings part="sound", mounted folded, so the search reads its rows and its effects run as before)
+  const [soundOpen, setSoundOpen] = useState(false)
+  const [soundValue, setSoundValue] = useState<string>()
+  const soundPanel = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    const p = soundPanel.current
+    if (!open || !p) return
+    const read = () => setSoundValue(p.querySelector('.sound-rows [role=radio][aria-checked="true"]')?.textContent?.trim() || undefined)
+    read()
+    if (typeof MutationObserver !== 'function') return
+    const mo = new MutationObserver(read)
+    mo.observe(p, { subtree: true, childList: true, attributes: true, attributeFilter: ['aria-checked'] })
+    return () => mo.disconnect()
+  }, [open, native])
+  const sound = useMemo(() => ({ value: soundValue, open: soundOpen, toggle: () => setSoundOpen((o) => !o), show: () => setSoundOpen(true) }), [soundValue, soundOpen])
   const rows = useMemo(
-    () => buildRows({ lang, t, settings, pins, reciter, native, openLook, setPinFor, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose }),
-    [lang, t, settings, pins, reciter, native, openLook, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose],
+    () => buildRows({ lang, t, settings, pins, reciter, native, openLook, setPinFor, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound }),
+    [lang, t, settings, pins, reciter, native, openLook, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound],
   )
 
-  /** A row of the page brought into view, focused, and lit for a moment (a result with no single control). */
-  const reveal = useCallback((el: Element | null) => {
+  /** A row of the page brought into view, focused, and lit for a moment: a result with no single control, or (opened)
+   *  one whose button opens its content in place (a panel, a check, «احذف نشاطي»'s confirmation), pressed behind the
+   *  results: the search is closed, so the list shows again, and the row with what it opened is brought below the
+   *  header, whole where it fits, from its top where it does not. */
+  const reveal = useCallback((el: Element | null, opened?: boolean) => {
     setQ('')
     window.setTimeout(() => {
       if (!(el instanceof HTMLElement)) return
-      el.scrollIntoView({ block: 'center', behavior: reduced() ? 'auto' : 'smooth' })
-      const f = el.matches('button, a, select, input, [tabindex]') ? el : el.querySelector<HTMLElement>('[role=radio][aria-checked=true], button, select, input, a')
-      f?.focus({ preventScroll: true })
+      const behavior: ScrollBehavior = reduced() ? 'auto' : 'smooth'
+      const sc = scroller.current
+      if (opened && sc) {
+        const ctl = el.matches('[aria-controls]') ? el : el.querySelector('[aria-controls]')
+        const box = ctl ? document.getElementById(ctl.getAttribute('aria-controls')!) : null
+        const head = sc.querySelector('.ph')?.getBoundingClientRect().bottom ?? 0
+        const r = el.getBoundingClientRect()
+        const top = r.top
+        const bottom = Math.max(r.bottom, box?.getBoundingClientRect().bottom ?? 0)
+        const room = sc.getBoundingClientRect().bottom - head
+        sc.scrollBy({ top: bottom - top <= room - 24 ? top - head - (room - (bottom - top)) / 2 : top - head - 12, behavior })
+      } else el.scrollIntoView({ block: 'center', behavior })
+      // the opened content keeps the focus its component gave it; else the row's control takes it
+      if (!opened || !list.current?.contains(document.activeElement)) {
+        const f = el.matches('button, a, select, input, [tabindex]') ? el : el.querySelector<HTMLElement>('[role=radio][aria-checked=true], button, select, input, a')
+        f?.focus({ preventScroll: true })
+      }
       el.classList.remove('sp-flash')
       void el.offsetWidth
       el.classList.add('sp-flash')
-    }, 30)
+    }, 60)
   }, [])
 
   // ── the search ──
@@ -247,7 +293,15 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
           const row = rows[key]
           if (row) found.push(row)
           if (key === 'look') for (const k of ['build', 'look-mine', ...HOME_LOOKS.map((id) => `look-${id}`)]) if (rows[k]) found.push(rows[k])
-        } else found.push(...scanRows(el, root, reveal))
+        } else {
+          // the rows of a folded panel: their result unfolds it, then does what the row does
+          const fold = el.hasAttribute('data-sp-fold')
+          for (const r of scanRows(el, root, reveal)) {
+            // the panel's own title row repeats the row that unfolds it: found once, as that row
+            if (fold && !r.sub && !r.value && found.some((f) => f.group === r.group && f.title === r.title)) continue
+            found.push(fold ? { ...r, act: () => (setSoundOpen(true), window.setTimeout(() => r.act?.(), 0)) } : r)
+          }
+        }
       }
     setHits(searchRows(found, q))
   }, [q, rows, tick, reveal])
@@ -272,9 +326,18 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     const root = list.current
     if (!open || !root) return
     const tag = () => {
+      // a group opening with a row and the line under it: drawn as one row of the board (title, line, icon and switch
+      // centred on both), settings-premium.css [data-sp-pair]
+      for (const g of root.querySelectorAll<HTMLElement>('.sp-dev .v2-set-group')) {
+        const [a, b] = [g.children[0], g.children[1]]
+        const pair = !!a?.matches('.row:not(.row-seg-only)') && !!b?.matches('.v2-set-hint')
+        if (pair !== g.hasAttribute('data-sp-pair')) g.toggleAttribute('data-sp-pair', pair)
+      }
       for (const l of root.querySelectorAll<HTMLElement>('.sp-dev .row-label[id]')) {
         const row = l.closest<HTMLElement>('.row')
-        if (row && row.dataset.spIc !== l.id) row.dataset.spIc = l.id
+        // a label's id made by useId («:r1:-k») is not a name: its switch's testid is
+        const id = /^[a-z]/i.test(l.id) ? l.id : row?.querySelector<HTMLElement>('[role=switch][data-testid]')?.dataset.testid
+        if (row && id && row.dataset.spIc !== id) row.dataset.spIc = id
       }
     }
     tag()
@@ -315,7 +378,8 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
   return (
     <dialog
       ref={dialog}
-      className="sp-dialog"
+      // the ornate style's root (settings-premium.css, every rule under it): a sibling style takes its own root here
+      className="sp-dialog sp-ornate"
       tabIndex={-1}
       aria-label={t.settings}
       data-testid="settings-premium"
@@ -483,9 +547,15 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
               {/* «التنبيهات» and «التذكيرات»: the app only (AlertSettings, FajrAlarmSettings), each row as it was */}
               {native && (
                 <Group id="alerts" title={groups.alerts}>
-                  <div className="sp-box sp-dev" data-sp-scan>
-                    <AlertSettings lang={lang} part="alerts" />
-                    <FajrAlarmSettings lang={lang} />
+                  <div className="sp-box sp-dev sp-alerts">
+                    {row('sound')}
+                    <div ref={soundPanel} id="sp-sound-panel" className="sp-fold" hidden={!soundOpen} data-sp-scan data-sp-fold data-testid="sp-sound-panel">
+                      <AlertSettings lang={lang} part="sound" />
+                    </div>
+                    <div data-sp-scan>
+                      <AlertSettings lang={lang} part="timing" />
+                      <FajrAlarmSettings lang={lang} />
+                    </div>
                   </div>
                 </Group>
               )}
@@ -503,6 +573,15 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                   {row('pin-hadith')}
                   {row('simple')}
                   {row('nm')}
+                  {/* B19 «اسأل»'s two rows in the same card: the questions kept on this device, and a question asked again
+                      when the connection is back */}
+                  {import.meta.env.VITE_POLISH_ASK === 'on' && AskSettings && (
+                    <div className="sp-dev sp-ask" data-sp-scan>
+                      <Suspense fallback={null}>
+                        <AskSettings />
+                      </Suspense>
+                    </div>
+                  )}
                 </div>
               </Group>
 
@@ -545,7 +624,7 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                 </Group>
               )}
 
-              <p className="sp-ver">{fmt(t.versionLine, { v: __APP_VERSION__ })}</p>
+              <p className="sp-ver">{fmt(t.versionLine, { v: versionIn(lang, __APP_VERSION__) })}</p>
             </div>
           </main>
         </div>
@@ -633,7 +712,9 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     const testid = hit ? (r.testid ? `sp-hit-${r.testid}` : `sp-hit-${r.key}`) : r.testid
     const own = hit ? undefined : r.key
     // a result of the page's own rows calls its row's own `act`; the search-only rows (the cards' names) do the same
-    const tap = hit && r.searchOnly && !r.act ? () => reveal(list.current?.querySelector(`[data-sp-key="${r.key}"]`) ?? null) : r.act
+    // a row that unfolds in place, from its result: opened (not toggled), and shown with what it opened, the search closed
+    const inList = () => list.current?.querySelector(`[data-sp-key="${r.key}"]`) ?? null
+    const tap = hit && r.open ? () => (r.open!(), reveal(inList(), true)) : hit && r.searchOnly && !r.act ? () => reveal(inList()) : r.act
     if (r.href)
       return (
         <a key={r.key} className={cls} href={r.href} target="_blank" rel="noopener noreferrer" data-sp-key={own} data-testid={testid}>
@@ -651,11 +732,22 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
         </div>
       )
     return (
-      <button key={r.key} type="button" className={cls} onClick={tap} disabled={r.disabled} data-sp-key={own} data-testid={testid}>
+      <button key={r.key} type="button" className={cls} onClick={tap} disabled={r.disabled} aria-expanded={hit ? undefined : r.expanded} aria-controls={hit ? undefined : r.controls} data-sp-key={own} data-testid={testid}>
         {body}
       </button>
     )
   }
+}
+
+/** The version in the reader's digits and decimal mark, as the board writes it («١٫٤٫٠»; «1.4.0» in English). */
+export function versionIn(lang: Lang, v: string): string {
+  const loc = numberLocale(lang)
+  const n = new Intl.NumberFormat(loc, { useGrouping: false })
+  const mark = new Intl.NumberFormat(loc).formatToParts(1.5).find((p) => p.type === 'decimal')?.value ?? '.'
+  return v
+    .split('.')
+    .map((x) => (/^\d+$/.test(x) ? n.format(Number(x)) : x))
+    .join(mark)
 }
 
 /** The groups' names in the reader's language, each from its own table (only «عام», «التذكيرات» and «عن مسلم» are new). */
@@ -685,6 +777,8 @@ export type RowsInput = Pick<Props, 'settings' | 'update' | 'onLanguage' | 'onBu
   native: boolean
   openLook: (id?: HomeLook) => void
   setPinFor: (type: PinType) => void
+  /** «صوت تنبيه الصلاة» (the app only): the chosen sound's name, and its panel (the sounds and the adhan's settings) */
+  sound?: { value?: string; open: boolean; toggle: () => void; show: () => void }
 }
 
 /** The page's own rows by key, each with its texts and its tap: the list draws them and the search finds them, so a
@@ -715,6 +809,10 @@ export function buildRows(x: RowsInput): Record<string, SpRow> {
     for (const id of HOME_LOOKS)
       add(`look-${id}`, { group: groups.look, icon: 'look', title: lookName(lang, id), value: id === HOME_LOOK_DEFAULT ? sky.isDefault : undefined, end: 'chev', act: () => openLook(id), searchOnly: true })
     add('font', { group: groups.font, icon: 'text', title: a.setFont, value: fontLabel(settings.fontSize), words: [t.fontSmall, a.setFontPhone, t.fontLarge, t.fontSize], end: 'chev', searchOnly: true })
+    if (native && x.sound) {
+      const al = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
+      add('sound', { group: groups.alerts, icon: 'bell', title: al.prayerSound, sub: al.adhanNote, value: x.sound.value, end: 'chev', act: x.sound.toggle, open: x.sound.show, expanded: x.sound.open, controls: 'sp-sound-panel', testid: 'sp-sound' })
+    }
     add('pin-tafsir', { group: groups.sources, icon: 'tafsir', title: a.setTafsir, value: pinName('tafsir'), end: 'chev', act: () => setPinFor('tafsir') })
     add('pin-hadith', { group: groups.sources, icon: 'hadith', title: a.setHadith, value: pinName('hadith'), end: 'chev', act: () => setPinFor('hadith') })
     add('simple', { group: groups.sources, icon: 'leaf', title: t.simpleMode, sub: t.simpleModeHint, end: 'switch', on: settings.simple, act: () => update({ simple: !settings.simple }) })
@@ -789,15 +887,17 @@ function Marked({ text, ranges }: { text: string; ranges?: Ranges }) {
 /** The rows a device component draws (the alerts, the reminders, the icon, the data, a world language), read from its
  *  markup in the page's order: the title from its label, the line under it, its value; a tap is a tap on its very control
  *  (its switch, its button), or, for a row of several choices, the row shown in its place. */
-export function scanRows(box: HTMLElement, root: HTMLElement, reveal: (el: Element | null) => void): SpRow[] {
+export function scanRows(box: HTMLElement, root: HTMLElement, reveal: (el: Element | null, opened?: boolean) => void): SpRow[] {
   const out: SpRow[] = []
   const group = box.closest<HTMLElement>('[data-sp-group]')?.dataset.spGroup ?? ''
   let n = 0
   for (const el of box.querySelectorAll<HTMLElement>('.row, .v2-set-row, .v2-appicon')) {
     if (el.classList.contains('row-seg-only') || el.parentElement?.closest('.v2-set-row')) continue
     // nothing folded away (a closed panel, a hidden input), but the page's own list while the results show
-    const hidden = el.closest('[hidden]')
-    if (hidden && hidden !== root) continue
+    // (a folded panel's rows are read: their result unfolds it)
+    let hidden = el.closest('[hidden]')
+    while (hidden && (hidden === root || hidden.hasAttribute('data-sp-fold'))) hidden = hidden.parentElement?.closest('[hidden]') ?? null
+    if (hidden) continue
     const label = el.querySelector<HTMLElement>('.row-label, .v2-set-label, .v2-appicon-name') ?? (el.matches('button') ? el : null)
     const title = label?.textContent?.replace(/\s+/g, ' ').trim()
     if (!title) continue
@@ -805,8 +905,12 @@ export function scanRows(box: HTMLElement, root: HTMLElement, reveal: (el: Eleme
     const field = el.querySelector<HTMLSelectElement | HTMLInputElement>('select, input')
     const sw = control?.getAttribute('role') === 'switch'
     const describedBy = control?.getAttribute('aria-describedby')
-    const next = el.nextElementSibling
-    const sub = (describedBy && document.getElementById(describedBy)?.textContent) || (next?.classList.contains('v2-set-hint') && el === el.parentElement?.firstElementChild ? next.textContent : '') || undefined
+    // its own line: the one its control names, else the hint right under it (each row's, not only a group's first),
+    // unless that hint is another control's own
+    const next = el.nextElementSibling as HTMLElement | null
+    const owner = next?.id ? [...box.querySelectorAll('[aria-describedby]')].find((x) => x.getAttribute('aria-describedby')!.split(/\s+/).includes(next.id)) : undefined
+    const hintUnder = next?.matches('.v2-set-hint, p.small') && (!owner || owner === control) ? next.textContent : ''
+    const sub = (describedBy && document.getElementById(describedBy)?.textContent) || hintUnder || undefined
     const value = el.classList.contains('v2-appicon') ? (el.querySelector('.v2-appicon-default')?.textContent ?? undefined) : field instanceof HTMLSelectElement ? field.selectedOptions[0]?.textContent ?? undefined : undefined
     const id = control?.dataset.testid ?? label?.id ?? el.dataset.testid ?? ''
     const icon = SCAN_ICONS[id] ?? SCAN_ICONS[label?.id ?? ''] ?? (el.classList.contains('v2-appicon') ? 'appicon' : group ? groupIcon(box) : 'info')
@@ -821,7 +925,8 @@ export function scanRows(box: HTMLElement, root: HTMLElement, reveal: (el: Eleme
       on: sw ? control!.getAttribute('aria-checked') === 'true' : undefined,
       disabled: control instanceof HTMLButtonElement ? control.disabled : undefined,
       testid: id ? `scan-${id}` : undefined,
-      act: control && !field ? () => control.click() : () => reveal(el),
+      // a switch turns in its result; a button opens its content in the list, shown with it; a row of choices is shown
+      act: sw ? () => control!.click() : control && !field ? () => (control.click(), reveal(el, true)) : () => reveal(el),
     })
   }
   return out

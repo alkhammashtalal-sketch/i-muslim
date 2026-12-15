@@ -1,6 +1,6 @@
 // «الإعدادات» in the premium design with its search (relay/w1/topics/settings-premium.md B21 and its addendum 15 Dec
 // 02:40; web/src/v2/polish/settings), behind VITE_POLISH_SETTINGS:
-//   - off (the switch unset, as here), the settings are SettingsSheet exactly as on ramadan-148 (9f733fd67): the same
+//   - off (the switch unset, as here), the settings are SettingsSheet exactly as on ramadan-148 (e0c456d37): the same
 //     markup in ar, en and ur, in a browser and in the app; App.tsx reads the switch where it is written and reaches the
 //     premium page only lazily; AlertSettings without `part` draws what it drew;
 //   - on, every row of the base SettingsSheet is in the premium page (the inventory), in a browser and in the app;
@@ -48,7 +48,7 @@ vi.mock('../../web/src/v2/home/builder/Thumbs', () => ({
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
-const BASE = '9f733fd67'
+const BASE = 'e0c456d37'
 
 // the base's SettingsSheet and AlertSettings, their imports pointed at the branch's files (but AlertSettings, the base's)
 const TMP = path.join(ROOT, 'web/.settings140-base')
@@ -157,7 +157,7 @@ describe('off: the settings as they were (ramadan-148)', () => {
       expect(render(lang, h(AlertSettings, { lang }))).toBe(render(lang, h(AlertSettingsB, { lang })))
     })
   }
-  it('AlertSettings in two parts: the alerts and the reminders, together every row it draws whole', () => {
+  it('AlertSettings in parts: the alerts (its sound, its timing) and the reminders, together every row it draws whole', () => {
     const rowsOf = (s: string) => [...s.matchAll(/data-testid="([^"]+)"/g)].map((m) => m[1]).filter((x) => !/^alert-settings/.test(x))
     const whole = rowsOf(render('ar', h(AlertSettings, { lang: 'ar' })))
     const alerts = rowsOf(render('ar', h(AlertSettings, { lang: 'ar', part: 'alerts' })))
@@ -168,6 +168,13 @@ describe('off: the settings as they were (ramadan-148)', () => {
     expect(reminders).toContain('alert-morning')
     expect(reminders).toContain('alert-story')
     expect(alerts).not.toContain('alert-morning')
+    // the alerts in two again: «صوت تنبيه الصلاة» with the adhan's settings (the page's folded panel), then the rest
+    const sound = rowsOf(render('ar', h(AlertSettings, { lang: 'ar', part: 'sound' })))
+    const timing = rowsOf(render('ar', h(AlertSettings, { lang: 'ar', part: 'timing' })))
+    expect([...sound, ...timing]).toEqual(alerts)
+    expect(sound).toContain('alert-sound-system')
+    expect(timing).toContain('alert-pre')
+    expect(timing).not.toContain('alert-sound-system')
   })
 })
 
@@ -196,7 +203,11 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
         const premAll = texts(prem).join('\n')
         const A = ANSWER[lang]
         // the base's «القراءة» title: the font size is now its own card, titled «حجم الخط» (A.setFont, there)
+        // and the version line, now in the reader's digits (SP.versionIn: «الإصدار ١٫٤٫٠», «Version 1.4.0»)
         const moved = new Set([A.setReading])
+        const version = STRINGS[lang].versionLine.replace('{v}', '1.4.0')
+        expect(premAll).toContain(STRINGS[lang].versionLine.replace('{v}', SP.versionIn(lang, '1.4.0')))
+        moved.add(version)
         expect(texts(baseRest).length).toBeGreaterThan(where === 'app' ? 60 : 25)
         const missing = texts(baseRest).filter((s) => !moved.has(s) && !premTexts.has(s) && !premAll.includes(s))
         expect(missing).toEqual([])
@@ -243,6 +254,18 @@ describe('the search', () => {
     expect(Q.fold('Cỡ chữ')).toBe(Q.fold('co chu'))
     expect(Q.fold('अक्षर का आकार')).toBe('अक्षर का आकार')
     expect(Q.fold('ഖാരിഅ്')).toBe('ഖാരിഅ്')
+    // the independent review (3b): Urdu's do-chashmi he, bari ye and he with hamza; Turkish dotless i; the digits
+    expect(Q.fold('ھ')).toBe(Q.fold('ه'))
+    expect(Q.fold('یاد دہانیاں')).toBe(Q.fold('ياد دهانياں'))
+    expect(Q.fold('ے')).toBe('ي')
+    expect(Q.fold('ۀ')).toBe('ه')
+    expect(Q.fold('Hatırlatıcı')).toBe('hatirlatici')
+    expect(Q.fold('١٠ دقائق')).toBe(Q.fold('10 دقائق'))
+    expect(Q.fold('۱۰ دقیقه')).toBe(Q.fold('10 دقيقه'))
+    expect(Q.fold('٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹')).toBe('01234567890123456789')
+    // one written letter, one folded letter: the gold marks fall on the letters as written
+    expect(Q.marks('بعد ١٠ دقائق', '10')).toEqual([[4, 6]])
+    expect(Q.marks('اپنے سوالات', 'اپني')).toEqual([[0, 4]])
   })
   it('finds with and without diacritics, and marks the letters as written (their marks with them)', () => {
     const rows = [
@@ -356,9 +379,21 @@ describe('every result taps its row: the same function, doing the row’s work',
   it('the page draws its rows and its results with the one row function: a result calls the row’s `act`', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/\{hits\.map\(\(h\) => rowEl\(h\.row, h\)\)\}/)
-    expect(src).toMatch(/const tap = hit && r\.searchOnly && !r\.act \? \(\) => reveal\([^\n]+\) : r\.act/)
-    // the device components' rows: a tap on their very control
-    expect(src).toMatch(/act: control && !field \? \(\) => control\.click\(\) : \(\) => reveal\(el\)/)
+    // a page row that unfolds in place: its result opens it and shows it with what it opened (the search closed)
+    expect(src).toContain('const tap = hit && r.open ? () => (r.open!(), reveal(inList(), true)) : hit && r.searchOnly && !r.act ? () => reveal(inList()) : r.act')
+    // the device components' rows: a switch turned in its result; a button pressed, then shown with what it opened, the
+    // search closed (independent review 3a); a row of choices shown
+    expect(src).toContain('act: sw ? () => control!.click() : control && !field ? () => (control.click(), reveal(el, true)) : () => reveal(el),')
+    // the rows of the folded panel: their result unfolds it first
+    expect(src).toContain('found.push(fold ? { ...r, act: () => (setSoundOpen(true), window.setTimeout(() => r.act?.(), 0)) } : r)')
+  })
+})
+
+describe('the version line', () => {
+  it('in the reader\'s digits and decimal mark, as the board writes it', () => {
+    expect(SP.versionIn('ar', '1.4.0')).toBe('١٫٤٫٠')
+    expect(SP.versionIn('en', '1.4.0')).toBe('1.4.0')
+    expect(SP.versionIn('ar', '1.10.2')).toBe('١٫١٠٫٢')
   })
 })
 

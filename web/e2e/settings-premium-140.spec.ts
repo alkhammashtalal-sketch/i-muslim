@@ -333,6 +333,97 @@ test('a result taps its row: the reciter, a pin, the simple switch, the font, a 
   await expect(page.getByTestId('settings-premium')).toBeHidden()
 })
 
+/** The element shown whole between the header and the screen's foot (or from its top, when taller than that room). */
+async function inView(page: Page, testid: string) {
+  const r = await page.evaluate((id) => {
+    const el = document.querySelector(`[data-testid="${id}"]`)!.getBoundingClientRect()
+    const head = document.querySelector('.sp-ornate .ph')!.getBoundingClientRect().bottom
+    return { top: el.top, bottom: el.bottom, head, foot: window.innerHeight }
+  }, testid)
+  expect(r.top, `${testid} under the header`).toBeGreaterThanOrEqual(r.head - 1)
+  expect(r.top, `${testid} on the screen`).toBeLessThan(r.foot - 40)
+}
+
+// 4b. A result that opens content in place (independent review 3a): the search closes, and what it opened is shown
+test(`a result opening content in place: «احذف نشاطي» and the adhan's rows shown, the search closed`, async ({ page }) => {
+  await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
+  await settle(page)
+  const q = page.getByTestId('sp-search')
+  // «احذف نشاطي»: its button pressed, its confirmation in view
+  await q.fill('احذف نشاطي')
+  await page.getByTestId('sp-hit-scan-erase-open').click()
+  await expect(q).toHaveValue('')
+  await expect(page.locator('.sp-list')).toBeVisible()
+  await expect(page.getByTestId('erase-confirm')).toBeVisible()
+  await page.waitForTimeout(700)
+  await inView(page, 'erase-open')
+  await inView(page, 'erase-confirm')
+  // a row of the folded «صوت تنبيه الصلاة»: the panel unfolds, the row shown in it
+  await expect(page.getByTestId('sp-sound-panel')).toBeHidden()
+  await q.fill('فحص الأذان')
+  await page.locator('[data-testid="sp-results"] .sp-row', { hasText: 'فحص الأذان' }).first().click()
+  await expect(q).toHaveValue('')
+  await expect(page.getByTestId('sp-sound-panel')).toBeVisible()
+  await page.waitForTimeout(700)
+  const row = page.getByTestId('sp-sound-panel').locator('.row', { hasText: 'فحص الأذان' }).first()
+  await expect(row).toBeInViewport()
+  // the row that unfolds it, from its result: opened (not closed again), shown
+  await page.getByTestId('sp-sound').click()
+  await expect(page.getByTestId('sp-sound-panel')).toBeHidden()
+  await q.fill('صوت تنبيه الصلاة')
+  await expect(page.locator('[data-testid="sp-results"] .sp-row', { hasText: 'صوت تنبيه الصلاة' })).toHaveCount(1)
+  await page.getByTestId('sp-hit-sp-sound').click()
+  await expect(page.getByTestId('sp-sound-panel')).toBeVisible()
+  await expect(page.getByTestId('sp-sound')).toHaveAttribute('aria-expanded', 'true')
+  await page.waitForTimeout(700)
+  await inView(page, 'sp-sound')
+  if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'opened-sound-ar-390-playwright.png') })
+})
+
+test(`«صوت تنبيه الصلاة»: one row with its sound's name, unfolding the sounds and the adhan; a row's own line is searched`, async ({ page }) => {
+  await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
+  await settle(page)
+  const sound = page.getByTestId('sp-sound')
+  await expect(sound).toHaveAttribute('aria-expanded', 'false')
+  await expect(sound.locator('.sp-v')).toHaveText('صوت النظام')
+  await expect(sound.locator('.sp-sb')).toHaveText('يُسمع عند دخول وقت الصلاة فقط')
+  await sound.click()
+  await expect(page.getByTestId('sp-sound-panel')).toBeVisible()
+  await page.getByTestId('alert-sound-calm').click()
+  await expect(sound.locator('.sp-v')).toHaveText('نغمة هادئة')
+  await sound.click()
+  await expect(page.getByTestId('sp-sound-panel')).toBeHidden()
+  // each row's own line under it (not only a group's first row's): «الأذان يُسمع دائمًا» by a word of its line
+  const q = page.getByTestId('sp-search')
+  await q.fill('يتجاوزه')
+  await expect(page.locator('[data-testid="sp-results"] .sp-t', { hasText: 'الأذان يُسمع دائمًا' })).toHaveCount(1)
+  // Urdu's letters and the digits as the review asked
+  await q.fill('١٠ دقائق')
+  const ten = await page.locator('[data-testid="sp-results"] .sp-row').count()
+  await q.fill('10 دقائق')
+  await expect(page.locator('[data-testid="sp-results"] .sp-row')).toHaveCount(ten)
+})
+
+// B19 «اسأل»'s two rows, in a build with VITE_POLISH_ASK=on too
+test('«احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» under «مصادر الإجابة», found and turned from the search', async ({ page }) => {
+  await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day')
+  await settle(page)
+  const box = page.getByTestId('sp-group-sources').getByTestId('ak-settings-rows')
+  test.skip((await box.count()) === 0, 'a build without VITE_POLISH_ASK')
+  await expect(box.getByTestId('ak-set-keep')).toHaveAttribute('aria-checked', 'true')
+  await expect(box.getByTestId('ak-set-retry')).toHaveAttribute('aria-checked', 'true')
+  await expect(page.locator('.sp-dev .row[data-sp-ic="ak-set-keep"]')).toHaveCount(1)
+  const q = page.getByTestId('sp-search')
+  await q.fill('اعد السؤال')
+  const hit = page.locator('[data-testid="sp-hit-scan-ak-set-retry"]')
+  await expect(hit).toHaveCount(1)
+  await expect(hit.locator('.sp-path')).toHaveText('مصادر الإجابة')
+  await hit.getByRole('switch').click()
+  await expect(page.getByTestId('ak-set-retry')).toHaveAttribute('aria-checked', 'false')
+  await q.fill('احفظ اسئلتي')
+  await expect(page.locator('[data-testid="sp-hit-scan-ak-set-keep"]')).toHaveCount(1)
+})
+
 // 5. Each row opens its destination as before
 test('each row opens its destination (ar, the app, then the web’s install)', async ({ page }) => {
   await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
@@ -475,3 +566,46 @@ for (const d of DEVICES)
         expect(r.bad, 'search: centred by ink').toEqual([])
         if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `${d.key}-${lang}-${at}-search-playwright.png`) })
       })
+
+// 7. The page beside v2's reference (design-audit/settings/final-v2-settings.png, 390 wide at 3×): the whole page in one
+// shot at 390, as the app on an iPhone (the app's rows), by day, Arabic; and the two side by side. SHOTS only.
+const REF = path.resolve(import.meta.dirname, '../../../../../relay/w1/0072-review-queue/design-audit/settings/final-v2-settings.png')
+test('beside v2: the whole page at 390, Arabic, the app, by day, next to final-v2-settings.png', async ({ page }) => {
+  test.skip(!SHOTS || !fs.existsSync(REF), 'shots only, with the reference')
+  await open(page, { w: 390, h: 844, safe: 47 }, 'ar', 'day', { native: true })
+  await settle(page)
+  const full = await page.evaluate(() => (document.querySelector('.sp') as HTMLElement).scrollHeight)
+  await page.setViewportSize({ width: 390, height: full })
+  await page.evaluate(() => document.querySelector('.sp')!.scrollTo({ top: 0 }))
+  await settle(page)
+  const mine = path.join(SHOTS, 'v2-beside-ar-app-390-mine-playwright.png')
+  await page.screenshot({ path: mine })
+  // the two on one canvas at the same scale (ours at 2×, the reference's 3× brought to it), each under its name
+  const b64 = (f: string) => `data:image/png;base64,${fs.readFileSync(f).toString('base64')}`
+  const side = await page.context().newPage()
+  const png = await side.evaluate(
+    async ([ref, ours]) => {
+      const load = (src: string) => new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src }))
+      const [a, b] = await Promise.all([load(ref), load(ours)])
+      const w = 780
+      const ha = Math.round((a.height * w) / a.width)
+      const hb = Math.round((b.height * w) / b.width)
+      const c = document.createElement('canvas')
+      c.width = w * 2 + 40
+      c.height = Math.max(ha, hb) + 60
+      const g = c.getContext('2d')!
+      g.fillStyle = '#d8d2c4'
+      g.fillRect(0, 0, c.width, c.height)
+      g.fillStyle = '#1d1914'
+      g.font = '600 28px system-ui'
+      g.fillText('v2: final-v2-settings.png', 10, 38)
+      g.fillText('B21 (Playwright Chrome, not the simulator)', w + 30, 38)
+      g.drawImage(a, 0, 60, w, ha)
+      g.drawImage(b, w + 40, 60, w, hb)
+      return c.toDataURL('image/png')
+    },
+    [b64(REF), b64(mine)] as const,
+  )
+  fs.writeFileSync(path.join(SHOTS, 'v2-beside-ar-app-390-playwright.png'), Buffer.from(png.split(',')[1], 'base64'))
+  await side.close()
+})

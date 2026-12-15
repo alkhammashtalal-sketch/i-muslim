@@ -2,8 +2,9 @@
 // nothing leaves the phone. It reads each row's title, value and line under it, the cards' titles, the designs' names
 // and the icons' names, all as the page shows them in the reader's language.
 //   - Arabic folded both sides (`fold`): no diacritics or tatweel, every hamza form one letter («أ إ آ ٱ» → «ا», «ؤ» → «و»,
-//     «ئ» → «ي»), «ى» → «ي», ta marbuta as ha («ة» → «ه»), and the Persian and Urdu letters with their Arabic twins (ک ی ہ ۃ);
-//     Latin accents dropped and case ignored; the joiners of Persian gone. Every other script as it is.
+//     «ئ» → «ي»), «ى» → «ي», ta marbuta as ha («ة» → «ه»), and the Persian and Urdu letters with their Arabic twins (ک ی ہ ۃ
+//     ھ ے ۀ); Latin accents dropped, case ignored and Turkish «ı» as «i»; the Arabic-Indic and Persian digits as ASCII; the
+//     joiners of Persian gone. Every other script as it is.
 //   - `marks` maps the folded match back onto the text as written, so the gold highlight covers the letters with their
 //     diacritics.
 // Pure, so worker/test/settings-premium-140.test.ts reads it without a page.
@@ -46,7 +47,15 @@ const MAP: Record<string, string> = {
   'ک': 'ك',
   'ڪ': 'ك',
   'ء': '',
+  // Urdu's do-chashmi he, bari ye and he with hamza (independent review of B21's search)
+  'ھ': 'ه',
+  'ے': 'ي',
+  'ۀ': 'ه',
+  // Turkish dotless i: «ı» finds «i» as «İ» does
+  'ı': 'i',
 }
+// the Arabic-Indic (٠–٩) and Persian (۰–۹) digits as the ASCII ones: «١٠» finds «10» and «۱۰»
+for (let d = 0; d < 10; d++) MAP[String.fromCharCode(0x660 + d)] = MAP[String.fromCharCode(0x6f0 + d)] = String(d)
 
 /** One written character folded: '' when it is a mark the search ignores. */
 function foldChar(ch: string): string {

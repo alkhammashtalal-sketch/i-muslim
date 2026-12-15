@@ -34,11 +34,12 @@ import { loadAdhanPrefs } from './adhan-prefs'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import type { Listen } from './sound-listen'
 
-/** `part` (B21, «الإعدادات» in the premium design, VITE_POLISH_SETTINGS only): the alerts alone (the prayer's sound,
- *  the adhan's own settings, «حساس للوقت», before the prayer) or the reminders alone (the adhkar, Friday, the fasting
- *  days, the Name of the day, the wird, the seasons, «قصة وفائدة»), each under its own group's title, which the page
- *  draws. Without it, everything as before, under «التنبيهات». */
-export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 'reminders' }) {
+/** `part` (B21, «الإعدادات» in the premium design, VITE_POLISH_SETTINGS only): the alerts alone (`alerts`: the prayer's
+ *  sound and the adhan's own settings, which are `sound`, then «حساس للوقت» and before the prayer, which are `timing`)
+ *  or the reminders alone (the adhkar, Friday, the fasting days, the Name of the day, the wird, the seasons, «قصة
+ *  وفائدة»), each under its own group's title or sheet, which the page draws. Without it, everything as before, under
+ *  «التنبيهات». */
+export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 'sound' | 'timing' | 'reminders' }) {
   const t = ALERT_TEXT[lang] ?? ALERT_TEXT.ar
   const [choice, setChoice] = useState<SoundChoice>(() => loadSoundPrefs().prayer)
   // The adhan appears only when our server offers it, approved (alert-sounds.ts offeredChoices).
@@ -219,12 +220,13 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 'r
     )
   }
 
-  const alerts = part !== 'reminders'
-  const reminders = part !== 'alerts'
+  const sound = !part || part === 'alerts' || part === 'sound'
+  const timing = !part || part === 'alerts' || part === 'timing'
+  const reminders = !part || part === 'reminders'
   return (
-    <section className="v2-set-section" aria-labelledby={part ? undefined : 'set-alerts'} data-testid={part === 'reminders' ? 'alert-settings-reminders' : 'alert-settings'}>
+    <section className="v2-set-section" aria-labelledby={part ? undefined : 'set-alerts'} data-testid={part === 'reminders' ? 'alert-settings-reminders' : part === 'sound' ? 'alert-settings-sound' : 'alert-settings'}>
       {!part && <h3 id="set-alerts">{t.section}</h3>}
-      {alerts && (
+      {sound && (
         <>
       <div className="v2-set-group">
         <div className="row">
@@ -248,6 +250,10 @@ export function AlertSettings({ lang, part }: { lang: Lang; part?: 'alerts' | 'r
         )}
       </div>
       <AdhanSettings lang={lang} legacy={shown} />
+        </>
+      )}
+      {timing && (
+        <>
       {(android || (tsSetting && tsSetting !== 'notSupported')) && (
         <div className="v2-set-group" data-testid="alert-ts">
           <div className="row">
