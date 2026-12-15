@@ -26,6 +26,10 @@ import { TODAY } from '../../daily/strings-today'
 import { QIBLA_PREMIUM_TEXT } from './strings-qibla-premium'
 
 const C = 180
+/** The centre disc's words raised to the middle of the disc by their ink (CLAUDE.md §8; the review of 15 Dec measured
+ *  both groups about 9 units low): the degrees and the side while turning, ✓ and «القبلة» on facing. */
+const UP_TURN = 9
+const UP_OK = 9
 const rad = (d: number) => (d * Math.PI) / 180
 const pol = (r: number, a: number): [number, number] => [C + r * Math.sin(rad(a)), C - r * Math.cos(rad(a))]
 const f = (n: number) => n.toFixed(2)
@@ -150,8 +154,8 @@ export function QiblaDial({ bearing, heading, live, aligned }: { bearing: number
             <circle className="qd-glow" cx={C} cy={C} r="70" fill="#f0cd78" opacity=".55" filter={`url(#${id}gl)`} />
             <circle cx={C} cy={C} r="66" fill={`url(#${id}gg)`} stroke="#fff4d6" strokeWidth="2" />
             <circle cx={C} cy={C} r="59" fill="none" stroke="#8a6420" strokeOpacity=".5" />
-            <path d={`M${C - 17} ${C - 6} l11 11 l22 -24`} fill="none" stroke="#1b3463" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
-            <text x={C} y={C + 36} textAnchor="middle" fontFamily={AMIRI} fontWeight="700" fontSize="17" fill="#1b3463">
+            <path className="qd-ink" d={`M${C - 17} ${C - 6 - UP_OK} l11 11 l22 -24`} fill="none" stroke="#1b3463" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round" />
+            <text className="qd-ink" x={C} y={C + 36 - UP_OK} textAnchor="middle" fontFamily={AMIRI} fontWeight="700" fontSize="17" fill="#1b3463">
               {s.qiblaTitle}
             </text>
           </g>
@@ -159,10 +163,10 @@ export function QiblaDial({ bearing, heading, live, aligned }: { bearing: number
           <g data-testid="qd-centre">
             <circle cx={C} cy={C} r="66" fill={`url(#${id}pp)`} stroke={gold} strokeWidth="2.4" />
             <circle cx={C} cy={C} r="59" fill="none" stroke="#c9a24a" strokeOpacity=".6" />
-            <text x={C} y={C + 10} textAnchor="middle" fontFamily={PLEX} fontWeight="700" fontSize="40" fill="#1b3463">
+            <text className="qd-ink" x={C} y={C + 10 - UP_TURN} textAnchor="middle" fontFamily={PLEX} fontWeight="700" fontSize="40" fill="#1b3463">
               {live ? num(Math.abs(Math.round(t)), lang) : deg}°
             </text>
-            <text x={C} y={C + 34} textAnchor="middle" fontFamily={PLEX} fontWeight="600" fontSize="14" fill="#7a5718">
+            <text className="qd-ink" x={C} y={C + 34 - UP_TURN} textAnchor="middle" fontFamily={PLEX} fontWeight="600" fontSize="14" fill="#7a5718">
               {live ? (t > 0 ? P.sideRight : P.sideLeft) : s.fromNorthShort}
             </text>
           </g>

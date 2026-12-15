@@ -105,6 +105,62 @@ async function ink(page: Page, name: string, sel: string, axes: 'y' | 'both') {
     INK.push(`${name} ${sel} «${x.label}» above/under ${x.above.toFixed(2)}/${x.under.toFixed(2)} start/end ${x.start.toFixed(2)}/${x.end.toFixed(2)} h ${x.h}${x.off ? ' OFF' : ''}`)
   return r.bad
 }
+/** The centre disc (CLAUDE.md §8): its words' ink (the .qd-ink texts and ✓, hidden for the second shot) in the disc's
+ *  own circle, the gap above and under within 1.5 px or 4 % of the disc; across, the same. */
+async function discInk(page: Page, tag: string) {
+  const disc = page.locator('[data-testid="qd-centre"] circle[r="66"], [data-testid="qd-ok"] circle[r="66"]').first()
+  await disc.evaluate((x) => x.closest('.qp-dial')?.scrollIntoView({ block: 'center' }))
+  await page.waitForTimeout(300)
+  const bb = (await disc.boundingBox())!
+  const clip = { x: Math.floor(bb.x) - 2, y: Math.floor(bb.y) - 2, width: Math.ceil(bb.width) + 4, height: Math.ceil(bb.height) + 4 }
+  const a = await page.screenshot({ clip, animations: 'disabled' })
+  const st = await page.addStyleTag({ content: '.qd-ink { visibility: hidden !important }' })
+  const b = await page.screenshot({ clip, animations: 'disabled' })
+  await st.evaluate((x) => x.remove())
+  const r = await page.evaluate(
+    async ([a, b]) => {
+      const load = (src: string) => new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src }))
+      const [ia, ib] = await Promise.all([load(a), load(b)])
+      const px = (im: HTMLImageElement) => {
+        const c = Object.assign(document.createElement('canvas'), { width: im.naturalWidth, height: im.naturalHeight })
+        const g = c.getContext('2d')!
+        g.drawImage(im, 0, 0)
+        return g.getImageData(0, 0, c.width, c.height)
+      }
+      const da = px(ia)
+      const db = px(ib)
+      const diff = new Float32Array(da.width * da.height)
+      let max = 0
+      for (let k = 0; k < diff.length; k++) {
+        const i = k * 4
+        diff[k] = Math.abs(da.data[i] - db.data[i]) + Math.abs(da.data[i + 1] - db.data[i + 1]) + Math.abs(da.data[i + 2] - db.data[i + 2])
+        max = Math.max(max, diff[k])
+      }
+      const th = Math.max(60, max / 3)
+      let first = -1, last = -1, left = da.width, right = -1
+      for (let y = 0; y < da.height; y++)
+        for (let x = 0; x < da.width; x++)
+          if (diff[y * da.width + x] > th) {
+            if (first < 0) first = y
+            last = y
+            left = Math.min(left, x)
+            right = Math.max(right, x)
+          }
+      return { w: da.width, first, last, left, right }
+    },
+    [`data:image/png;base64,${a.toString('base64')}`, `data:image/png;base64,${b.toString('base64')}`] as const,
+  )
+  expect(r.first, `${tag}: the disc has ink`).toBeGreaterThanOrEqual(0)
+  const s = r.w / clip.width
+  const above = r.first / s - (bb.y - clip.y)
+  const under = bb.y + bb.height - (clip.y + (r.last + 1) / s)
+  const start = r.left / s - (bb.x - clip.x)
+  const end = bb.x + bb.width - (clip.x + (r.right + 1) / s)
+  const tol = Math.max(1.5, 0.04 * bb.height)
+  const off = Math.abs(above - under) > tol + 1e-6
+  INK.push(`${tag} disc above/under ${above.toFixed(2)}/${under.toFixed(2)} start/end ${start.toFixed(2)}/${end.toFixed(2)} h ${Math.round(bb.height)}${off ? ' OFF' : ''}`)
+  return off ? [`${tag} disc: above/under ${above.toFixed(1)}/${under.toFixed(1)} px in ${Math.round(bb.height)}`] : []
+}
 async function inkAll(page: Page, tag: string) {
   return [
     ...(await ink(page, tag, '.qp-pill', 'both')),
@@ -421,3 +477,15 @@ test.describe('«تقليل الحركة»', () => {
     await shot(page, 'reduced-motion-facing')
   })
 })
+
+// the centre disc centred by its ink, turning and facing, in ar, en, ur, fa (RTL) and fr (LTR), at 390 (§8)
+const W390: Device = { key: 'w390', w: 390, h: 844, safe: 47, bottom: 34 }
+for (const lang of ['ar', 'en', 'ur', 'fa', 'fr'] as const)
+  for (const sensor of ['turning', 'facing'] as const)
+    test(`disc ${sensor} ${lang}: ${sensor === 'turning' ? 'the degrees and the side' : '✓ and «القبلة»'} centred in the disc by their ink`, async ({ page }) => {
+      await open(page, W390, lang, 'day', { sensor })
+      await start(page)
+      await expect(page.getByTestId(sensor === 'turning' ? 'qd-centre' : 'qd-ok')).toBeVisible()
+      expect(await discInk(page, `disc-${sensor}-${lang}`)).toEqual([])
+      await shot(page, `disc-${sensor}-${lang}`)
+    })

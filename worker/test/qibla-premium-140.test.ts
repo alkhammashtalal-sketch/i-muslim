@@ -550,8 +550,10 @@ describe('the new compass face (addendum 15 Dec 02:05, compass2.py), the October
   it('facing: no arc, the gold disc with a lapis ✓ and «القبلة», the glow round the ring', () => {
     const out = dial('ar', { bearing: B, heading: B - 2, live: true, aligned: true })
     expect(out).not.toContain('qd-arc')
-    expect(out).toMatch(/data-testid="qd-ok"[^]*<path d="M163 174 l11 11 l22 -24" fill="none" stroke="#1b3463" stroke-width="6"[^]*>القبلة<\/text>/)
+    expect(out).toMatch(/data-testid="qd-ok"[^]*<path class="qd-ink" d="M163 165 l11 11 l22 -24" fill="none" stroke="#1b3463" stroke-width="6"[^]*>القبلة<\/text>/)
     expect(out.match(/class="qd-glow"/g)).toHaveLength(2)
+    // the words raised to the disc's middle by their ink (CLAUDE.md §8; e2e «disc …» measures it)
+    expect(out).toMatch(/<text class="qd-ink" x="180" y="207"[^>]*>القبلة<\/text>/)
     expect(out).toContain('dt-compass-aligned')
   })
   it('before a reading: north up, the Kaaba on the bearing, the bearing in the middle, no arc; no place: no Kaaba, no arc', () => {
