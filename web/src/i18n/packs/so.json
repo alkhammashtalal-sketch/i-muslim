@@ -3822,7 +3822,9 @@
   "night": "Had iyo jeer habeen",
   "note": "Isma beddelo inta aad akhrinayso; wuu is beddelaa marka aad furto app-ka ama aad u gudubto shaashad kale.",
   "credit": "Qaabka Khadku wuxuu cinwaannada iyo qoraalka akhriska ku qoraa Markazi Text, hoos yimaada SIL Open Font License.",
-  "licence": "Qoraalka shatiga"
+  "licence": "Qoraalka shatiga",
+  "searchStyle": "qaab, mawduuc, naqshad, muuqaal",
+  "searchAppearance": "muuqaal, mugdi, iftiin, habeen, maalin"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Su’aalahaagii ugu dambeeyay",

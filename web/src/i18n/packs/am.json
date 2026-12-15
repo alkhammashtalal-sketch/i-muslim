@@ -3775,7 +3775,9 @@
   "night": "ሁልጊዜ ሌሊት",
   "note": "እያነበቡ አይለወጥም፤ መተግበሪያውን ሲከፍቱ ወይም ከአንድ ማያ ገጽ ወደ ሌላ ሲሄዱ ይለወጣል።",
   "credit": "የ«ቀለም» ስልት ርዕሶችና የንባብ ጽሑፍ በ Markazi Text ፊደል ናቸው፣ በ SIL Open Font License ስር።",
-  "licence": "የፈቃዱ ጽሑፍ"
+  "licence": "የፈቃዱ ጽሑፍ",
+  "searchStyle": "ቅጥ, ገጽታ, ንድፍ",
+  "searchAppearance": "ገጽታ, ጨለማ, ብሩህ, ሌሊት, ቀን"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "የቅርብ ጊዜ ጥያቄዎችዎ",

@@ -3774,7 +3774,9 @@
   "night": "همیشه شب",
   "note": "هنگام خواندن تغییر نمی‌کند؛ با باز کردن برنامه یا رفتن میان صفحه‌ها تغییر می‌کند.",
   "credit": "عنوان‌ها و متن خواندنی سبک «جوهر» با قلم Markazi Text است، با مجوز SIL Open Font License.",
-  "licence": "متن مجوز"
+  "licence": "متن مجوز",
+  "searchStyle": "سبک، پوسته، طراحی، ظاهر",
+  "searchAppearance": "ظاهر، تیره، روشن، شب، روز، حالت تیره"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "پرسش‌های اخیر شما",

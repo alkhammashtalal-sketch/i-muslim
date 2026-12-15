@@ -3830,7 +3830,9 @@
   "night": "Uvijek noć",
   "note": "Ne mijenja se dok čitate; mijenja se kad otvorite aplikaciju ili pređete na drugi ekran.",
   "credit": "Stil Mastilo piše naslove i tekst za čitanje fontom Markazi Text, pod licencom SIL Open Font License.",
-  "licence": "Tekst licence"
+  "licence": "Tekst licence",
+  "searchStyle": "stil, tema, dizajn, izgled",
+  "searchAppearance": "izgled, tamno, svijetlo, noć, dan, tamni način"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Vaša nedavna pitanja",

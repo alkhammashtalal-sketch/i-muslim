@@ -3741,7 +3741,9 @@
   "night": "始终夜晚",
   "note": "阅读时不会切换；在打开应用或切换页面时切换。",
   "credit": "「墨」风格的标题和阅读文字使用 Markazi Text 字体，采用 SIL Open Font License。",
-  "licence": "许可证文本"
+  "licence": "许可证文本",
+  "searchStyle": "风格、主题、设计、外观",
+  "searchAppearance": "外观、深色、浅色、夜间、白天、深色模式"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "你最近的问题",

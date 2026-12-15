@@ -28,6 +28,9 @@ const en = {
   /** on «المصادر والشكر», before the du'a */
   credit: 'The Ink style sets its headings and reading text in Markazi Text, under the SIL Open Font License.',
   licence: 'Licence text',
+  /** the search in «الإعدادات» (B21): the other words that find each row, comma-separated */
+  searchStyle: 'style, theme, design, look',
+  searchAppearance: 'appearance, dark, light, night, day, dark mode',
 }
 export type InkStrings = typeof en
 
@@ -47,6 +50,8 @@ const ar: InkStrings = {
   note: 'لا يتبدّل وأنت تقرأ؛ يتبدّل حين تفتح التطبيق أو تنتقل بين الشاشات.',
   credit: 'عناوين نمط «حبر» ونص القراءة فيه بخط «مركزي»، برخصة الخطوط المفتوحة.',
   licence: 'نص الرخصة',
+  searchStyle: 'النمط، الثيم، التصميم، الشكل',
+  searchAppearance: 'المظهر، ليلي، نهاري، داكن، فاتح، الوضع الليلي',
 }
 
 const ur: InkStrings = {
@@ -65,6 +70,8 @@ const ur: InkStrings = {
   note: 'پڑھتے ہوئے نہیں بدلتا؛ ایپ کھولنے یا اسکرینوں کے درمیان جانے پر بدلتا ہے۔',
   credit: '«سیاہی» انداز کی سرخیاں اور مطالعے کا متن «مرکزی» فونٹ میں ہیں، اوپن فونٹ لائسنس کے تحت۔',
   licence: 'لائسنس کا متن',
+  searchStyle: 'انداز، تھیم، ڈیزائن، شکل',
+  searchAppearance: 'ظاہری شکل، رات، دن، گہرا، ہلکا',
 }
 
 const id: InkStrings = {
@@ -83,6 +90,8 @@ const id: InkStrings = {
   note: 'Tidak berubah saat Anda membaca; berubah saat Anda membuka aplikasi atau berpindah layar.',
   credit: 'Gaya Tinta memakai Markazi Text untuk judul dan teks bacaan, dengan SIL Open Font License.',
   licence: 'Teks lisensi',
+  searchStyle: 'gaya, tema, desain, tampilan',
+  searchAppearance: 'tampilan, gelap, terang, malam, siang, mode gelap',
 }
 
 const ms: InkStrings = {
@@ -101,6 +110,8 @@ const ms: InkStrings = {
   note: 'Tidak berubah semasa anda membaca; berubah apabila anda membuka aplikasi atau beralih skrin.',
   credit: 'Gaya Dakwat menggunakan Markazi Text untuk tajuk dan teks bacaan, di bawah SIL Open Font License.',
   licence: 'Teks lesen',
+  searchStyle: 'gaya, tema, reka bentuk, rupa',
+  searchAppearance: 'penampilan, gelap, cerah, malam, siang, mod gelap',
 }
 
 const tr: InkStrings = {
@@ -119,6 +130,8 @@ const tr: InkStrings = {
   note: 'Okurken değişmez; uygulamayı açtığınızda veya ekranlar arasında geçtiğinizde değişir.',
   credit: 'Mürekkep stilinin başlıkları ve okuma metni Markazi Text yazı tipiyle, SIL Open Font License altında.',
   licence: 'Lisans metni',
+  searchStyle: 'stil, tema, tasarım, görünüm',
+  searchAppearance: 'görünüm, koyu, açık, gece, gündüz, karanlık mod',
 }
 
 const fr: InkStrings = {
@@ -137,6 +150,8 @@ const fr: InkStrings = {
   note: 'Il ne change pas pendant votre lecture ; il change quand vous ouvrez l’application ou passez d’un écran à l’autre.',
   credit: 'Le style Encre compose ses titres et son texte de lecture en Markazi Text, sous SIL Open Font License.',
   licence: 'Texte de la licence',
+  searchStyle: 'style, thème, design, apparence',
+  searchAppearance: 'apparence, sombre, clair, nuit, jour, mode sombre',
 }
 
 const es: InkStrings = {
@@ -155,6 +170,8 @@ const es: InkStrings = {
   note: 'No cambia mientras lees; cambia al abrir la aplicación o al pasar de una pantalla a otra.',
   credit: 'El estilo Tinta usa Markazi Text en sus títulos y en su texto de lectura, con SIL Open Font License.',
   licence: 'Texto de la licencia',
+  searchStyle: 'estilo, tema, diseño, aspecto',
+  searchAppearance: 'apariencia, oscuro, claro, noche, día, modo oscuro',
 }
 
 const bn: InkStrings = {
@@ -173,6 +190,8 @@ const bn: InkStrings = {
   note: 'পড়ার সময় বদলায় না; অ্যাপ খুললে বা এক স্ক্রিন থেকে অন্যটিতে গেলে বদলায়।',
   credit: '«কালি» ধরনের শিরোনাম ও পাঠের লেখা Markazi Text ফন্টে, SIL Open Font License-এর অধীনে।',
   licence: 'লাইসেন্সের লেখা',
+  searchStyle: 'স্টাইল, থিম, নকশা, ধরন',
+  searchAppearance: 'চেহারা, অন্ধকার, হালকা, রাত, দিন',
 }
 
 const hi: InkStrings = {
@@ -191,6 +210,8 @@ const hi: InkStrings = {
   note: 'पढ़ते समय नहीं बदलता; ऐप खोलने या स्क्रीन बदलने पर बदलता है।',
   credit: '«स्याही» शैली के शीर्षक और पढ़ने का पाठ Markazi Text फ़ॉन्ट में, SIL Open Font License के तहत।',
   licence: 'लाइसेंस का पाठ',
+  searchStyle: 'शैली, थीम, डिज़ाइन, रूप',
+  searchAppearance: 'रूप-रंग, गहरा, हल्का, रात, दिन, डार्क मोड',
 }
 
 export const INK_TEXT: Record<Lang, InkStrings> = withPacks<InkStrings>('web/src/theme/strings-ink.ts#INK_TEXT', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

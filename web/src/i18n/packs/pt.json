@@ -3955,7 +3955,9 @@
   "night": "Sempre noite",
   "note": "Não muda enquanto lê; muda quando abre a aplicação ou passa de um ecrã para outro.",
   "credit": "O estilo Tinta usa Markazi Text nos títulos e no texto de leitura, sob a SIL Open Font License.",
-  "licence": "Texto da licença"
+  "licence": "Texto da licença",
+  "searchStyle": "estilo, tema, design, visual",
+  "searchAppearance": "aparência, escuro, claro, noite, dia, modo escuro"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "As suas perguntas recentes",

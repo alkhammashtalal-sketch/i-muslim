@@ -142,7 +142,13 @@ describe('off: the settings as they were (ramadan-148)', () => {
     expect(strip).toBe(base)
   })
   it('components/Sheets.tsx is the base file, byte for byte', () => {
-    expect(read('web/src/components/Sheets.tsx')).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+    // «حبر» (ink-foundation-140) adds «نمط التصميم» above «مظهر يومك» behind VITE_THEME_INK, folding to the element it
+    // was without the flag (worker/test/ink-foundation-140.test.ts); with that fold undone the file is the base's
+    const unInk = (f: string) =>
+      f
+        .replace(/\/\/ «نمط التصميم».*\n\/\/ VITE_THEME_INK=on only.*\nconst StyleSettings = .*\n/, '')
+        .replace(/ {6}\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n[\s\S]*?\n {6}\) : \(\n {8}(.*)\n {6}\)\}\n/, '      $1\n')
+    expect(unInk(read('web/src/components/Sheets.tsx'))).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: SettingsSheet renders the base's markup, in a browser and in the app`, () => {
@@ -227,7 +233,11 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', 'web/src/trust', 'web/src/v2/answer', 'web/src/anylang'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    // untouched but for «حبر»'s one kept setting (muslim.style.v1 in storage/erase.ts, ink-foundation-140)
+    const changed = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', 'web/src/trust', 'web/src/v2/answer', 'web/src/anylang'], { cwd: ROOT, encoding: 'utf8' })
+      .split('\n')
+      .filter((l) => /^[+-]/.test(l) && !/^(\+\+\+|---) /.test(l))
+    expect(changed.filter((l) => !/^\+ {2}'muslim\.style\.v1', \/\/ /.test(l))).toEqual([])
   })
 })
 
@@ -428,5 +438,51 @@ describe('the words', () => {
   })
   it('no exclamation mark in any of them (CLAUDE.md §11)', () => {
     for (const l of ALL) expect(JSON.stringify(SETTINGS_PREMIUM_TEXT[l]), l).not.toMatch(/[!！¡]/)
+  })
+})
+
+// «نمط التصميم» and «المظهر» («حبر», relay/w1/topics/settings-premium.md addendum 15 Dec 07:05 §3, ink-foundation-140):
+// in «عام» after the language and before the three cards, behind VITE_THEME_INK, and found by the search in every
+// language by their titles, their values and their other words («النمط», «المظهر», «ليلي», «نهاري»).
+describe('«حبر»: «نمط التصميم» and «المظهر» in «عام», and the search finds them', () => {
+  const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
+  it('placed after the language and before the three cards, only with VITE_THEME_INK, lazily', () => {
+    const general = src.indexOf('<Group id="general"')
+    const block = src.indexOf('data-sp-key="style"')
+    const cards = src.indexOf('data-sp-key="look" data-testid="sp-look-card"')
+    expect(general).toBeGreaterThan(0)
+    expect(block).toBeGreaterThan(src.indexOf("{row('language')}", general))
+    expect(block).toBeLessThan(src.indexOf('</Group>', general))
+    expect(cards).toBeGreaterThan(block)
+    expect(src).toContain("const StyleSettings = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/StyleSettings')) : null")
+    expect(src).toMatch(/\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n\s+<div className="sp-ink" data-sp-key="style">\n\s+<div data-sp-key="appearance">/)
+  })
+  it('in all 32 languages: each row found by its title, its value and each of its words, in «عام»', async () => {
+    const { INK_TEXT } = await import('../../web/src/theme/strings-ink')
+    const { inkSearch } = await import('../../web/src/theme/ink-search')
+    const langs = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code) as Lang[]
+    expect(langs).toHaveLength(32)
+    for (const lang of langs) {
+      const ink = inkSearch(lang)
+      const s = INK_TEXT[lang]
+      expect(s?.searchStyle && s.searchAppearance, lang).toBeTruthy()
+      const rows = SP.buildRows({ lang, t: STRINGS[lang], settings: { ...(SETTINGS as object), lang, content: lang } as never, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink })
+      const all = Object.values(rows)
+      const general = rows.language.group
+      for (const [key, part] of [['style', ink.style], ['appearance', ink.appearance]] as const) {
+        expect(rows[key].group, `${lang} ${key}`).toBe(general)
+        expect(rows[key].searchOnly, `${lang} ${key}`).toBe(true)
+        for (const q of [part.title, ...(part.value ? [part.value] : []), ...part.words])
+          expect(Q.searchRows(all, q).map((h) => h.row.key), `${lang} ${key} «${q}»`).toContain(key)
+      }
+    }
+    const ar = inkSearch('ar')
+    for (const [q, key] of [['النمط', 'style'], ['المظهر', 'appearance'], ['ليلي', 'appearance'], ['نهاري', 'appearance'], ['حبر', 'style'], ['مزخرف', 'style']] as const)
+      expect([...ar.style.words, ar.style.title].concat(key === 'appearance' ? [...ar.appearance.words, ar.appearance.title] : []).some((w) => w.includes(q)), q).toBe(true)
+  })
+  it('without the flag, no row of them', () => {
+    const rows = SP.buildRows({ lang: 'ar', t: STRINGS.ar, settings: SETTINGS, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn() })
+    expect(rows.style).toBeUndefined()
+    expect(rows.appearance).toBeUndefined()
   })
 })

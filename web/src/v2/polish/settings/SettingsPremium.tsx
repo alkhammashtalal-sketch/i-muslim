@@ -81,6 +81,7 @@ import { PaintedHeader } from '../header/PaintedHeader'
 import { stopUp } from '../../../components/Sheet'
 import { Ico, type SpIcon } from './icons'
 import { pieces, searchRows, type Hit, type Ranges, type SearchRow } from './settings-search'
+import type { InkSearch } from '../../../theme/ink-search'
 import { SETTINGS_PREMIUM_TEXT } from './strings-settings-premium'
 import '../../motion/motion.css'
 import './settings-premium.css'
@@ -132,6 +133,34 @@ const WHOLE = '.sp-box, .sp-card, .sp-search, .sp-v2, .v2-set-section'
 // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19 «اسأل»), as SettingsSheet loads them: in a build with
 // VITE_POLISH_ASK=on only, lazily; off, dead code and no chunk.
 const AskSettings = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../ask/AskSettings')) : null
+// «نمط التصميم» and «المظهر» («حبر», relay/w1/topics/settings-premium.md, addendum 15 Dec 07:05): in «عام» after the
+// language, before the three cards, in a build with VITE_THEME_INK=on only, lazily (theme/StyleSettings.tsx, the same
+// block as the old sheet's); off, dead code and no chunk. The search's words for its two rows come with it
+// (theme/ink-search.ts), read as the choice changes.
+const StyleSettings = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/StyleSettings')) : null
+type InkSearchMod = { inkSearch: (lang: Lang) => InkSearch; onStylePrefs: (f: () => void) => () => void }
+function useInkSearchOn(lang: Lang) {
+  const [mod, setMod] = useState<InkSearchMod | null>(null)
+  const [tick, setTick] = useState(0)
+  useEffect(() => {
+    let off = () => undefined as void
+    let live = true
+    void (import.meta.env.VITE_THEME_INK === 'on' ? import('../../../theme/ink-search') : Promise.resolve(null)).then(
+      (m) => {
+        if (!m || !live) return
+        setMod(m)
+        off = m.onStylePrefs(() => setTick((n) => n + 1))
+      },
+      () => undefined,
+    )
+    return () => {
+      live = false
+      off()
+    }
+  }, [])
+  return useMemo(() => (mod ? mod.inkSearch(lang) : null), [mod, lang, tick])
+}
+const useInkSearch: (lang: Lang) => InkSearch | null = import.meta.env.VITE_THEME_INK === 'on' ? useInkSearchOn : () => null
 
 const SCAN_ICONS: Record<string, SpIcon> = {
   'ak-set-keep': 'save',
@@ -252,9 +281,10 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     return () => mo.disconnect()
   }, [open, native])
   const sound = useMemo(() => ({ value: soundValue, adhan: adhanOffered, open: soundOpen, toggle: () => setSoundOpen((o) => !o), show: () => setSoundOpen(true) }), [soundValue, adhanOffered, soundOpen])
+  const ink = useInkSearch(lang)
   const rows = useMemo(
-    () => buildRows({ lang, t, settings, pins, reciter, native, openLook, setPinFor, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound }),
-    [lang, t, settings, pins, reciter, native, openLook, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound],
+    () => buildRows({ lang, t, settings, pins, reciter, native, openLook, setPinFor, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound, ink }),
+    [lang, t, settings, pins, reciter, native, openLook, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound, ink],
   )
 
   /** A row of the page brought into view, focused, and lit for a moment: a result with no single control, or (opened)
@@ -488,6 +518,16 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                     <AdhkarHapticsRow lang={lang} />
                   </div>
                 </div>
+                {/* «نمط التصميم» then «المظهر» (VITE_THEME_INK): the search finds them by these keys */}
+                {import.meta.env.VITE_THEME_INK === 'on' && StyleSettings ? (
+                  <div className="sp-ink" data-sp-key="style">
+                    <div data-sp-key="appearance">
+                      <Suspense fallback={null}>
+                        <StyleSettings />
+                      </Suspense>
+                    </div>
+                  </div>
+                ) : null}
               </Group>
 
               {/* «مظهر يومك»: the chosen design, drawn live, and «صمّم صفحتك»; «كل التصاميم» opens its whole page */}
@@ -803,6 +843,8 @@ export type RowsInput = Pick<Props, 'settings' | 'update' | 'onLanguage' | 'onBu
   setPinFor: (type: PinType) => void
   /** «صوت تنبيه الصلاة» (the app only): the chosen sound's name, and its panel (the sounds and the adhan's settings) */
   sound?: { value?: string; adhan?: boolean; open: boolean; toggle: () => void; show: () => void }
+  /** «نمط التصميم» and «المظهر» (VITE_THEME_INK, theme/ink-search.ts): their words, or nothing without the flag */
+  ink?: InkSearch | null
 }
 
 /** The page's own rows by key, each with its texts and its tap: the list draws them and the search finds them, so a
@@ -827,6 +869,11 @@ export function buildRows(x: RowsInput): Record<string, SpRow> {
     const r: Record<string, SpRow> = {}
     const add = (key: string, row: Omit<SpRow, 'key'>) => (r[key] = { key, ...row })
     add('language', { group: groups.general, icon: 'globe', title: t.language, value: lng, valueLang: lngTag, end: 'chev', act: onLanguage, testid: 'settings-language' })
+    // «نمط التصميم» and «المظهر» («حبر»): drawn by StyleSettings in «عام»; a result shows the block in its place
+    if (x.ink) {
+      add('style', { group: groups.general, icon: 'look', title: x.ink.style.title, value: x.ink.style.value, words: x.ink.style.words, end: 'chev', searchOnly: true })
+      add('appearance', { group: groups.general, icon: 'moon', title: x.ink.appearance.title, value: x.ink.appearance.value, words: x.ink.appearance.words, end: 'chev', searchOnly: true })
+    }
     // «مظهر يومك»: the card and its names (each design's own, «تصميمي», «صمّم صفحتك»)
     add('look', { group: groups.look, icon: 'look', title: sky.section, sub: sky.hint, end: 'chev', act: () => openLook(), testid: 'sp-look-all', searchOnly: true })
     add('build', { group: groups.look, icon: 'look', title: b.title, sub: S.buildSub, end: 'chev', act: onBuild, searchOnly: true })

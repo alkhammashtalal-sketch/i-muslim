@@ -3839,7 +3839,9 @@
   "night": "Kullum dare",
   "note": "Ba ya canjawa yayin da kake karatu; yana canjawa idan ka buɗe manhajar ko ka koma wani allo.",
   "credit": "Salon Tawada yana rubuta kanun labarai da rubutun karatu da Markazi Text, ƙarƙashin SIL Open Font License.",
-  "licence": "Rubutun lasisi"
+  "licence": "Rubutun lasisi",
+  "searchStyle": "salo, jigo, zane, kama",
+  "searchAppearance": "kamanni, duhu, haske, dare, rana"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Tambayoyinka na kwanan nan",

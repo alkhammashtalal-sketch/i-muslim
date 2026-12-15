@@ -3852,7 +3852,9 @@
   "night": "Òru nígbà gbogbo",
   "note": "Kì í yí padà nígbà tí o ń kà; ó ń yí padà nígbà tí o bá ṣí áàpù tàbí lọ sí ojú-ìwé mìíràn.",
   "credit": "Ara Táǹdàǹ ń lo Markazi Text fún àkọlé àti ọ̀rọ̀ kíkà, lábẹ́ SIL Open Font License.",
-  "licence": "Ọ̀rọ̀ ìwé-àṣẹ"
+  "licence": "Ọ̀rọ̀ ìwé-àṣẹ",
+  "searchStyle": "ara, àkòrí, àwòṣe, ìrísí",
+  "searchAppearance": "ìrísí, òkùnkùn, ìmọ́lẹ̀, òru, ọ̀sán"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Àwọn ìbéèrè rẹ àìpẹ́",

@@ -198,6 +198,8 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
       for (const m of src.matchAll(/^.*['"](\.\.?\/[^'"]*theme\/[^'"]*)['"].*$/gm)) {
         const line = m[0]
         if (/^\s*\/\//.test(line)) continue
+        // a type alone (`import type`), which the build erases
+        if (/^\s*import type /.test(line)) continue
         ways++
         // the switch on its line or the three before it (as worker/test/size-fix-140.test.ts reads a gate)
         const n = src.slice(0, m.index).split('\n').length
@@ -206,8 +208,9 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
         expect(line, f).not.toMatch(/^\s*import\s/)
       }
     }
-    // main.tsx (the runtime), Sheets.tsx (the settings block), Sources.tsx (the font's line)
-    expect(ways).toBe(3)
+    // main.tsx (the runtime), Sheets.tsx (the settings block), Sources.tsx (the font's line), and B21's page
+    // (v2/polish/settings/SettingsPremium.tsx: the same block, and its two rows' words for the search)
+    expect(ways).toBe(5)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)
   })
   it('off, each place folds to exactly what it was (the same element, the same call)', () => {
@@ -229,7 +232,7 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     expect(FLAG_TABLES[id]).toEqual(['VITE_THEME_INK', 'on'])
     for (const f of fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => f.endsWith('.json'))) {
       const src = read(`web/src/i18n/packs/${f}`)
-      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(15)
+      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(17)
       expect(JSON.parse(dropFlagTables(src, {})!)[id], f).toBeUndefined()
     }
   })

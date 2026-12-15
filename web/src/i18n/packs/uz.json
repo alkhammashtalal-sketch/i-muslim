@@ -3781,7 +3781,9 @@
   "night": "Доим тун",
   "note": "Ўқиётганингизда ўзгармайди; иловани очганингизда ёки экранлар орасида ўтганингизда ўзгаради.",
   "credit": "«Сиёҳ» услубининг сарлавҳалари ва ўқиш матни Markazi Text шрифтида, SIL Open Font License асосида.",
-  "licence": "Лицензия матни"
+  "licence": "Лицензия матни",
+  "searchStyle": "услуб, мавзу, дизайн, кўриниш",
+  "searchAppearance": "кўриниш, қоронғи, ёруғ, тун, кун"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Сўнгги саволларингиз",

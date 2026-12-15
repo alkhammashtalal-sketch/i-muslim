@@ -3946,7 +3946,9 @@
   "night": "Sempre notte",
   "note": "Non cambia mentre leggi; cambia quando apri l’app o passi da una schermata all’altra.",
   "credit": "Lo stile Inchiostro usa Markazi Text per titoli e testo di lettura, con la SIL Open Font License.",
-  "licence": "Testo della licenza"
+  "licence": "Testo della licenza",
+  "searchStyle": "stile, tema, grafica, aspetto",
+  "searchAppearance": "aspetto, scuro, chiaro, notte, giorno, modalità scura"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Le tue domande recenti",

@@ -3776,7 +3776,9 @@
   "night": "هەمیشە شەو",
   "note": "لە کاتی خوێندندا ناگۆڕێت؛ کاتێک ئەپەکە دەکەیتەوە یان لە نێوان شاشەکان دەگوازیتەوە دەگۆڕێت.",
   "credit": "سەردێڕ و دەقی خوێندنەوەی شێوازی «مەرەکەب» بە فۆنتی Markazi Text نووسراون، بە مۆڵەتی SIL Open Font License.",
-  "licence": "دەقی مۆڵەت"
+  "licence": "دەقی مۆڵەت",
+  "searchStyle": "شێواز، ڕووکار، دیزاین",
+  "searchAppearance": "دیمەن، تاریک، ڕووناک، شەو، ڕۆژ"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "پرسیارە دواییەکانت",
