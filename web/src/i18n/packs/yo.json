@@ -3750,5 +3750,29 @@
   "allTimes": "Gbogbo àkókò",
   "monthCard": "Àkókò ìrun — {m}",
   "wholeMonth": "Gbogbo oṣù"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Àwọn ìbéèrè rẹ àìpẹ́",
+  "clearRecent": "Pa wọ́n rẹ́",
+  "clearedRecent": "A ti pa àwọn ìbéèrè rẹ àìpẹ́ rẹ́.",
+  "recentNote": "Àwọn ìbéèrè rẹ àti ìdáhùn wọn wà lórí ẹ̀rọ rẹ nìkan, wọ́n sì ń ṣí láìsí ìsopọ̀.",
+  "answerKept": "Ìdáhùn wà ní ìpamọ́ lórí ẹ̀rọ rẹ",
+  "askAgain": "Fọwọ́ kàn án láti béèrè lẹ́ẹ̀kan sí i",
+  "today": "Òní",
+  "yesterday": "Àná",
+  "save": "Fi pamọ́",
+  "saved": "A ti fi pamọ́",
+  "saveAria": "Fi ìdáhùn pamọ́ sórí ẹ̀rọ rẹ",
+  "unsaveAria": "Yọ ìdáhùn kúrò nínú àwọn ìdáhùn tí a fi pamọ́",
+  "autoRetry": "Béèrè lẹ́ẹ̀kan sí i fúnra rẹ̀",
+  "autoRetryNote": "Nígbà tí ìsopọ̀ bá padà, ìdáhùn yóò dé síbí",
+  "savedLink": "Àwọn ìdáhùn tí o fi pamọ́",
+  "savedCount": "Ó ṣí báyìí láìsí ìsopọ̀: {n}",
+  "tabAnswers": "Àwọn ìdáhùn ({n})",
+  "emptyAnswers": "Kò sí ìdáhùn tí a fi pamọ́ síbẹ̀. Fọwọ́ kan «Fi pamọ́» lábẹ́ ìdáhùn èyíkéyìí.",
+  "removeAnswer": "Yọ kúrò nínú àwọn tí a fi pamọ́",
+  "answersNote": "Àwọn ìdáhùn tí o fi pamọ́ wà lórí ẹ̀rọ rẹ, wọn kò dé ọ̀dọ̀ wa.",
+  "setKeep": "Fi àwọn ìbéèrè mi àìpẹ́ pamọ́ sórí ẹ̀rọ mi",
+  "setKeepHint": "Pípa á yóò pa àwọn ìbéèrè rẹ àìpẹ́ rẹ́."
  }
 }

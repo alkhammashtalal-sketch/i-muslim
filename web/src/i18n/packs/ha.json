@@ -3737,5 +3737,29 @@
   "allTimes": "Duk lokuta",
   "monthCard": "Lokutan sallah — {m}",
   "wholeMonth": "Watan baki ɗaya"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Tambayoyinka na kwanan nan",
+  "clearRecent": "Goge su",
+  "clearedRecent": "An goge tambayoyinka na kwanan nan.",
+  "recentNote": "Tambayoyinka da amsoshinsu ana adana su a na’urarka kaɗai, kuma suna buɗewa ba tare da haɗi ba.",
+  "answerKept": "An adana amsar a na’urarka",
+  "askAgain": "Taɓa don sake tambaya",
+  "today": "Yau",
+  "yesterday": "Jiya",
+  "save": "Adana",
+  "saved": "An adana",
+  "saveAria": "Adana amsar a na’urarka",
+  "unsaveAria": "Cire amsar daga amsoshin da aka adana",
+  "autoRetry": "Sake tambaya da kanta",
+  "autoRetryNote": "Idan haɗi ya dawo, amsar za ta zo nan",
+  "savedLink": "Amsoshinka da aka adana",
+  "savedCount": "Ana iya buɗewa yanzu ba tare da haɗi ba: {n}",
+  "tabAnswers": "Amsoshi ({n})",
+  "emptyAnswers": "Babu amsar da aka adana tukuna. Taɓa «Adana» ƙarƙashin kowace amsa.",
+  "removeAnswer": "Cire daga amsoshin da aka adana",
+  "answersNote": "Amsoshinka da aka adana suna zama a na’urarka, ba sa isowa gare mu.",
+  "setKeep": "Adana tambayoyina na kwanan nan a na’urata",
+  "setKeepHint": "Kashe shi yana goge tambayoyinka na kwanan nan."
  }
 }

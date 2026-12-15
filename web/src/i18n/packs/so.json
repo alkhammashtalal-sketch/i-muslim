@@ -3719,5 +3719,29 @@
   "allTimes": "Dhammaan waqtiyada",
   "monthCard": "Waqtiyada salaadda — {m}",
   "wholeMonth": "Bisha oo dhan"
+ },
+ "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
+  "recentTitle": "Su’aalahaagii ugu dambeeyay",
+  "clearRecent": "Tirtir dhammaan",
+  "clearedRecent": "Su’aalahaagii ugu dambeeyay waa la tirtiray.",
+  "recentNote": "Su’aalahaaga iyo jawaabahooda waxaa lagu kaydiyaa qalabkaaga oo keliya, waxayna furmaan internet la’aan.",
+  "answerKept": "Jawaabta waxaa lagu kaydiyay qalabkaaga",
+  "askAgain": "Taabo si aad mar kale u weydiiso",
+  "today": "Maanta",
+  "yesterday": "Shalay",
+  "save": "Kaydi",
+  "saved": "La kaydiyay",
+  "saveAria": "Ku kaydi jawaabta qalabkaaga",
+  "unsaveAria": "Ka saar jawaabta jawaabaha la kaydiyay",
+  "autoRetry": "Si toos ah mar kale u weydii",
+  "autoRetryNote": "Marka internetku soo laabto, jawaabtu halkan ayay imaan doontaa",
+  "savedLink": "Jawaabahaaga la kaydiyay",
+  "savedCount": "Hadda waxaa lagu furi karaa internet la’aan: {n}",
+  "tabAnswers": "Jawaabaha ({n})",
+  "emptyAnswers": "Weli ma jiraan jawaabo la kaydiyay. Taabo «Kaydi» hoosta jawaab kasta.",
+  "removeAnswer": "Ka saar jawaabaha la kaydiyay",
+  "answersNote": "Jawaabahaaga la kaydiyay waxay ku jiraan qalabkaaga, nagumana soo gaaraan.",
+  "setKeep": "Ku kaydi su’aalahaygii ugu dambeeyay qalabkayga",
+  "setKeepHint": "Damintiisu waxay tirtiraysaa su’aalahaagii ugu dambeeyay."
  }
 }

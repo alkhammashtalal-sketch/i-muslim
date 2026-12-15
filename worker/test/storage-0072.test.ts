@@ -79,6 +79,9 @@ const INVENTORY = [
   'muslim.fajrAlarm.v1',
   'muslim.goals.v1',
   'muslim.mosques.v1', // «مسجدي» and «جامع الجمعة» (B18, web/src/daily/saved-mosques.ts)
+  'muslim.ask.recent.v1', // «أسئلتك الأخيرة» (B19, web/src/v2/polish/ask/ask-store.ts)
+  'muslim.ask.saved.v1', // «احفظ الإجابة» (B19)
+  'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19)
   'muslim.home.cards.v1',
   'muslim.icloud.v1',
   'muslim.hijri.offset.v1',
@@ -231,7 +234,7 @@ describe('1. the inventory: one storage for every file', () => {
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(93) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the Qibla sun reminder (B20)
+    expect(INVENTORY).toHaveLength(96) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + the Qibla sun reminder (B20)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
@@ -721,7 +724,7 @@ describe('5. «نسخة احتياطية من بياناتي» and «استعا�
     expect(b.v).toBe(1)
     expect(Object.keys(b.data)).not.toContain('imuslim.downloads.v1')
     expect(Object.keys(b.data)).not.toContain('ask.pending')
-    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'imuslim.qf.sync.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.review.v1', 'muslim.update.v1'])
+    expect([...NOT_IN_BACKUP].sort()).toEqual(['ask.pending', 'imuslim.downloads.queue.v1', 'imuslim.downloads.v1', 'imuslim.qf.sync.v1', 'muslim.ask.recent.v1', 'muslim.ask.saved.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.review.v1', 'muslim.update.v1'])
     expect(Object.keys(b.data)).not.toContain('workbox-something')
     expect(Object.keys(b.data)).toHaveLength(15)
     const back = parseBackup(JSON.stringify(b, null, 1))

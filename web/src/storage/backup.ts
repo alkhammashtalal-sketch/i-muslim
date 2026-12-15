@@ -10,8 +10,9 @@ export const BACKUP_VERSION = 1
  *  when this device last asked for a rating (native/review.ts: the system counts per device), this install's kind
  *  (native/first-run-defaults.ts: whether this device was new at 1.4.0; the touched keys do travel, they are choices)
  *  with its journey's record (native/permission-journey.ts: this phone's permissions), and the update screen's state
- *  on this device (native/update-rules.ts). */
-export const NOT_IN_BACKUP = new Set(['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'ask.pending', 'muslim.review.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.update.v1'])
+ *  on this device (native/update-rules.ts); and «أسئلتك الأخيرة» with the answers kept by «احفظ» (B19,
+ *  polish/ask/ask-store.ts: on this device only, as its line in «اسأل» says). */
+export const NOT_IN_BACKUP = new Set(['imuslim.downloads.v1', 'imuslim.downloads.queue.v1', 'imuslim.qf.sync.v1', 'ask.pending', 'muslim.review.v1', 'muslim.firstRun.v1', 'muslim.journey.v1', 'muslim.update.v1', 'muslim.ask.recent.v1', 'muslim.ask.saved.v1'])
 export const inBackup = (k: string) => isUserKey(k) && !NOT_IN_BACKUP.has(k)
 
 const MAX_FILE = 2 * 1024 * 1024

@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useContext, useState } from 'react'
 import { worldLang } from '../../../shared/world-langs'
 import type { AbstainResponse, AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
 import { ALIFTA_URL, USE_MOCK } from '../api/client'
@@ -35,7 +35,7 @@ import '../v2/answer/answer.css'
 import './witness.css'
 import { MeaningBlock } from '../quran/Meaning'
 import { StoredText } from '../v2/daily/StoredText'
-import { ListenText } from '../listen/Listen'
+import { ListenAyah, ListenText, type AskCardHost } from '../listen/Listen'
 import { CardsSheet } from '../v2/cards/LazyCardsSheet'
 import { MakeCardsButton } from '../v2/cards/MakeCardsButton'
 import { answerDeck } from '../v2/cards/decks'
@@ -144,6 +144,9 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
   const [copied, setCopied] = useState(false)
   const [rated, setRated] = useState(false)
   const [src, setSrc] = useState<{ key: SourceKey; name?: string; url?: string; loc?: ReportLoc } | null>(null)
+  // «اسأل» in the premium design (B19, polish/ask/AskPremium.tsx): its turn's «احفظ / حُفظت» in the row of actions. Read
+  // only behind the switch: off, P is the literal null, every use below folds to the card as it was, byte for byte.
+  const P = import.meta.env.VITE_POLISH_ASK === 'on' ? useContext((ListenAyah as AskCardHost).askCard!) : null
   const showEnglish = lang !== 'ar'
   // The explanation is in the language the model answered in (command 08), which may differ from the interface.
   const ansLang = res.answer_lang ?? lang
@@ -398,7 +401,14 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
           </div>
 
           <div className="v2-actions-row">
-            <HowFoundButton onClick={onHowFound} />
+            {P ? (
+              <>
+                {P.save}
+                <HowFoundButton onClick={onHowFound} />
+              </>
+            ) : (
+              <HowFoundButton onClick={onHowFound} />
+            )}
             <span className="v2-flex" />
             <button type="button" className="v2-act" onClick={doCopy} aria-label={copied ? a.copied : a.copy} aria-live="polite">
               {copied ? <IconCheck /> : <IconCopy />}

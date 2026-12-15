@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
 import type { Quote, SuraResponse } from '../../../shared/api'
 import { AyahSheet, type WordStart } from './AyahSheet'
 import { loadPrefs, savePrefs } from './prefs'
@@ -19,6 +19,10 @@ import { SearchPage } from './mushaf/SearchPage'
 import { HifzPlan } from './mushaf/HifzViews'
 import { useI18n } from '../i18n'
 import './quran.css'
+
+// «محفوظاتي» with its third tab «الإجابات» (B19 «اسأل» item أ, relay/w1/topics/ask-premium.md), in a build with
+// VITE_POLISH_ASK=on only: off, the branch below is dead code, its chunk is not in the build, and the page is as it was.
+const SavedWithAnswers = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../v2/polish/ask/SavedWithAnswers')) : null
 
 type Props = {
   sura?: number
@@ -95,7 +99,14 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     if (page === 'search') return <SearchPage />
     if (page === 'hifz') return <HifzPlan />
     // The reader's own pages (reply 0032 C): saved, my portion, reciters.
-    if (page === 'saved') return <Saved />
+    if (page === 'saved')
+      return import.meta.env.VITE_POLISH_ASK === 'on' && SavedWithAnswers ? (
+        <Suspense fallback={null}>
+          <SavedWithAnswers />
+        </Suspense>
+      ) : (
+        <Saved />
+      )
     if (page === 'ward') return <Ward />
     if (page === 'reciters') return <Reciters />
     if (page === 'downloads') return <DownloadsPage />
