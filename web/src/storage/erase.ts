@@ -98,6 +98,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   // widget sync. Unlike «يومك»'s order (muslim.home.cards.v1, muslim.shortcuts.order.v1), which the erase names.
   'muslim.adhkarWidget.order.v1',
   'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19, polish/ask/ask-store.ts)
+  'imuslim.downloads.wifiOnly.v1', // «التنزيل على الواي فاي فقط» and the queue it holds (B22, polish/reciters/wifi-only.ts)
 ]
 export const ALERT_KEYS: readonly string[] = [
   'imuslim.newmuslim.remind.v1', // «المسلم الجديد»'s «ذكّرني كل يوم» (B17, starter/new-muslim/premium/nm-remind-prefs.ts)
