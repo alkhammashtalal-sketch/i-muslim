@@ -21,6 +21,7 @@ import { CLOUD_KEYS, ICLOUD_SYNC, mergeKey, parseEntry, readStamps, startCloud, 
 import { cloudOn, eraseCloud } from '../../web/src/storage/erase-cloud'
 import { isUserKey, STAMPS_KEY, type KeyValue } from '../../web/src/storage/device'
 import { WEATHER_KEY } from '../../web/src/v2/home/sky/weather'
+import { WIFI_KEY } from '../../web/src/v2/polish/reciters/wifi-only'
 import { deviceKey } from '../src/lib/keys'
 import { USAGE_DAYS } from '../src/retention'
 
@@ -288,7 +289,11 @@ const isLangPlace = (k: string) => k.startsWith(PLACE_PREFIX) || LANG_KEYS.inclu
 /** Decision 104's groups, each key of the inventory in one. */
 const ERASED = (k: string) => ACTIVITY_KEYS.includes(k) || isJuzKey(k)
 const PART = (k: string) => k in ACTIVITY_FIELDS
-const KEPT = (k: string) => SETTINGS_KEYS.includes(k) || ALERT_KEYS.includes(k) || NOT_ERASED.includes(k)
+// «التنزيل على الواي فاي فقط» (B22): a setting of this device beside the downloads, kept, as planErase keeps a key it
+// does not list (reciters-premium-140.test.ts). Not named in erase.ts, so a build with VITE_POLISH_RECITERS off stays
+// byte for byte the one before; its group is named here.
+const PREMIUM_KEPT: readonly string[] = [WIFI_KEY]
+const KEPT = (k: string) => SETTINGS_KEYS.includes(k) || ALERT_KEYS.includes(k) || NOT_ERASED.includes(k) || PREMIUM_KEPT.includes(k)
 const READING_AFTER = { favReciters: [7], ward: { reminder: true } }
 const TASBIH_AFTER = { word: 1, limit: 33, custom: 'x', vibrate: false, after: true }
 const READER_AFTER = { mode: 'mushaf', paper: 'cream', edition: 'hafs' }

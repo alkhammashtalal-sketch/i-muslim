@@ -212,18 +212,20 @@
   font-weight: 700;
   line-height: 1.35;
 }
-.rcp .rcp-cur-dl .rd-primary,
-.rcp .rcp-cur-dl [data-testid='mushaf-ask'] {
-  border: 0;
-  background: var(--rcp-lapis-g);
-  color: #fbf0d2;
-  box-shadow: inset 0 0 0 1px #e2c27a;
-}
-.rcp .rcp-cur-dl .rd-secondary:not([data-testid='mushaf-ask']) {
+/* the secondary buttons gold on paper; the primary and «تنزيل المصحف كاملًا» lapis (after it, so it wins without :not()
+ * of an attribute, which WebView 74's lint refuses) */
+.rcp .rcp-cur-dl .rd-secondary {
   border: 0;
   background: #fbf3dc;
   color: #6e4f15;
   box-shadow: inset 0 0 0 1px #d8bb72;
+}
+.rcp .rcp-cur-dl .rd-primary,
+.rcp .rcp-cur-dl .rd-secondary[data-testid='mushaf-ask'] {
+  border: 0;
+  background: var(--rcp-lapis-g);
+  color: #fbf0d2;
+  box-shadow: inset 0 0 0 1px #e2c27a;
 }
 .rcp .rcp-cur-dl .dl-danger-btn {
   color: var(--rcp-warn);
