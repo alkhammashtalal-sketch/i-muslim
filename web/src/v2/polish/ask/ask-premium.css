@@ -25,8 +25,9 @@
   padding-top: 14px;
   padding-inline: 16px;
 }
-/* a conversation: the box at the screen's foot, nothing under it but the safe area (no bar of tabs there) */
-.ak:not(.is-start) .pe-main {
+/* no room of the page's own under the box: a conversation's box at the screen's foot with nothing under it but the safe
+ * area (no bar of tabs there); the start screen's box keeps the bar's room itself (.ak-composer.is-inline) */
+.ak .pe-main.ak-main {
   padding-bottom: 0;
 }
 
@@ -278,15 +279,26 @@
 .ak[data-light='night'] .ak-composer {
   background: linear-gradient(180deg, rgba(15, 31, 69, 0), #0f1f45 30%);
 }
+/* The start screen: the box with the privacy line over it and the line under it held at the screen's foot too, the page
+ * scrolling under them, above the floating bar (the bar never covers the last row or control, add-on 0072-add151 §1.2;
+ * the simulator's shots of 15 Dec had it over the line and the box's top until the page was scrolled). Under them the
+ * room the page kept for the bar (v2-shell.css): its measured height (--v2-nav-h), the 22 px it floats over the edge
+ * and 22 more, and the safe area, now theirs, so at the page's end each stands where it stood. The page is .ak's
+ * scroller, as high as the screen (.column 100dvh: Safari's toolbar, the app's shell and an open keyboard that
+ * shortens the screen all reach it). The box, the bar and their looks unchanged. */
 .ak-composer.is-inline {
-  position: static;
-  margin: 16px 0 0;
-  margin-top: 16px;
-  padding: 0;
-  background: none;
+  margin: 0 -16px;
+  padding: 14px 16px calc(48px + env(safe-area-inset-bottom));
+  background: linear-gradient(180deg, rgba(243, 233, 210, 0), #f3e9d2 14px);
+}
+.has-v2-nav .ak-composer.is-inline {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));
 }
 .ak[data-light='night'] .ak-composer.is-inline {
-  background: none;
+  background: linear-gradient(180deg, rgba(15, 31, 69, 0), #0f1f45 14px);
+}
+.ak-composer.is-inline .ak-priv {
+  margin: 0 4px 16px;
 }
 .ak .composer {
   padding: 0;

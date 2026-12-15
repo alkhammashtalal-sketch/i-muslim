@@ -347,13 +347,21 @@ function StartScreen({ onAsk, onOpen, busy }: { onAsk: (q: string) => void; onOp
           {s.clearedRecent}
         </p>
       )}
-      {prefs.keepRecent && (
-        <p className="ak-priv">
-          <IcLock />
-          <span>{s.recentNote}</span>
-        </p>
-      )}
     </section>
+  )
+}
+
+/** The privacy line over the box on the start screen: drawn with the box (AskPremium's .ak-composer), so the two stay in
+ *  sight together above the floating bar (the bar never covers them, e2e/ask-tabbar-140.spec.ts). */
+function PrivLine() {
+  const { lang } = useI18n()
+  const prefs = useKept(() => S.loadAskPrefs(), 'prefs')
+  if (!prefs.keepRecent) return null
+  return (
+    <p className="ak-priv">
+      <IcLock />
+      <span>{ASK_PREMIUM_TEXT[lang].recentNote}</span>
+    </p>
   )
 }
 
@@ -429,6 +437,35 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       stop?.()
     }
   }, [])
+  // The start screen's box with the keyboard up: where the keyboard shortens the page (Android, Chrome), the box held at
+  // the screen's foot (ask-premium.css .ak-composer.is-inline) can stay lower, still in the page's flow under the tall
+  // header; then the page is scrolled until it reaches the foot, where the room under it keeps it clear of the bar
+  // (e2e/ask-tabbar-140.spec.ts). Where the keyboard lies over the page and its size stays (iOS), nothing moves.
+  useEffect(() => {
+    const el = root.current
+    if (!start || !el) return
+    let raf = 0
+    const fit = (n: number) => {
+      cancelAnimationFrame(raf)
+      raf = requestAnimationFrame(() => {
+        const box = el.querySelector('.ak-composer')
+        if (!box || !box.contains(document.activeElement)) return
+        const over = box.getBoundingClientRect().bottom - el.getBoundingClientRect().bottom
+        if (over > 0.5 && n < 4) {
+          el.scrollTop += Math.ceil(over)
+          fit(n + 1)
+        }
+      })
+    }
+    const on = () => fit(0)
+    el.addEventListener('focusin', on)
+    window.addEventListener('resize', on)
+    return () => {
+      cancelAnimationFrame(raf)
+      el.removeEventListener('focusin', on)
+      window.removeEventListener('resize', on)
+    }
+  }, [start])
   // a new question: its turn at the top, under the small header (no glide with «تقليل الحركة»)
   useEffect(() => {
     if (!turns.length) {
@@ -518,6 +555,7 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
           </div>
         )}
         <div className={`ak-composer${start ? ' is-inline' : ''}`} data-testid="ak-composer">
+          {start && <PrivLine />}
           {composer}
           {start && <p className="ak-foot">{t.footer}</p>}
         </div>
