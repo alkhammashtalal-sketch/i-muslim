@@ -34,11 +34,13 @@ export function distanceKm(a: LatLng, b: LatLng = KAABA): number {
   return 2 * EARTH_KM * Math.asin(Math.min(1, Math.sqrt(h)))
 }
 
-/** The tile's distance: to the nearest 10 km, or null under 2 km. */
+/** The tile's distance: to the nearest 10 km; null under 2 km, and null where that rounds to 0 (under 5 km, which
+ *  would read «٠ كم»). */
 export function kaabaKm(at: LatLng): number | null {
   const km = distanceKm(at)
   if (km < NEAR_KM) return null
-  return Math.round(km / 10) * 10
+  const r = Math.round(km / 10) * 10
+  return r > 0 ? r : null
 }
 
 /** The tile's declination: whole degrees and the side (0: no side). */

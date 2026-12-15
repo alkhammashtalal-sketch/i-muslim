@@ -185,7 +185,10 @@ describe('the tiles: the distance and the declination', () => {
     expect(S.kaabaKm(LONDON)).toBe(4790)
     // under 2 km: hidden (at the Haram); 2 km and over: shown
     expect(S.kaabaKm({ lat: 21.4225, lng: 39.83 })).toBeNull()
-    expect(S.kaabaKm({ lat: 21.4225 + 0.019, lng: 39.8262 })).toBe(0)
+    // 2 to 5 km rounds to 0: no tile, never «٠ كم» (the review of 15 Dec)
+    expect(S.kaabaKm({ lat: 21.4225 + 0.019, lng: 39.8262 })).toBeNull()
+    expect(S.kaabaKm({ lat: 21.4225 + 0.044, lng: 39.8262 })).toBeNull()
+    expect(S.kaabaKm({ lat: 21.4225 + 0.046, lng: 39.8262 })).toBe(10)
     expect(S.kaabaKm({ lat: 21.4225 + 0.05, lng: 39.8262 })).toBe(10)
     // the same as the spherical law of cosines on the same sphere
     for (const p of [RIYADH, JAKARTA, LONDON]) {
