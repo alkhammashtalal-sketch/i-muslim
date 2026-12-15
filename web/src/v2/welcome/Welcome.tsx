@@ -427,7 +427,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   // it, round a measured notch and round Android's hole; nothing more anywhere else.
   const frame = cut?.kind === 'island' && cut.rect ? frameOf(cut.rect) : null
   const skyCut = FLOWER && top === 'chain' ? (cut?.rect ?? (isNative() && !isAndroid() ? notchSkyOf(screen.w, screen.h, screen.top) : null)) : null
-  const sky = skyCut ? skyOf(skyCut) : null
+  const sky = skyCut ? skyOf(skyCut, box.top) : null
   return (
     <div
       className={`wl${CLOUDED ? ' wl-premium' : ''}${FLOWER ? ' wl-flower' : ''}${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}

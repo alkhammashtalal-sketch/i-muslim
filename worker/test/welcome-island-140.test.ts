@@ -102,6 +102,9 @@ describe('item 2: the clear sky round the cutout', () => {
     expect(SKY).toMatchObject({ side: 37, foot: 78, feather: 9 })
     const i = ISLANDS.find((r) => r.w === 440)!.island
     expect(skyOf(i)).toEqual({ x: i.x - 37, y: 0, w: i.w + 74, h: 78 })
+    // never above the painting (Android, a screen taller than the painting): from its top to the same foot
+    expect(skyOf({ x: 193, y: 12, w: 26, h: 26 }, 11.6)).toEqual({ x: 156, y: 11.6, w: 100, h: 78 - 11.6 })
+    expect(read('web/src/v2/welcome/Welcome.tsx')).toContain('const sky = skyCut ? skyOf(skyCut, box.top) : null')
     // the frame inside it, with room for the fade
     for (const row of ISLANDS) {
       const s = skyOf(row.island)

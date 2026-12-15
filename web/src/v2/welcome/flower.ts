@@ -159,8 +159,11 @@ export function frameOf(island: Rect): Frame {
  *  only on a larger patch). Over the painting, under the chain: the chain and the lantern stay. */
 export const SKY = { side: 37, foot: 78, feather: 9, w: 900, h: 280 } as const
 export const SKY_SRC = '/art/welcome-flower-sky.webp'
-export function skyOf(cut: Rect): Rect {
-  return { x: cut.x - SKY.side, y: 0, w: cut.w + 2 * SKY.side, h: SKY.foot }
+export function skyOf(cut: Rect, artTop = 0): Rect {
+  // never above the painting: where a screen is taller than it (a Pixel 7's 412 × 915), the band of the painting's
+  // lapis edge above it stays whole, and the sky starts at the painting's top
+  const y = Math.max(0, artTop)
+  return { x: cut.x - SKY.side, y, w: cut.w + 2 * SKY.side, h: Math.max(0, SKY.foot - y) }
 }
 
 /** A notch measured in NOTCHES, its key shared or not: the sky's place (the cap waits for an exact frame, notchOf). */
