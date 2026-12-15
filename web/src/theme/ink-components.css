@@ -368,5 +368,8 @@
 /* ---------- The reciters' real photos: a circle with a thin gold ring at 40% ---------- */
 :root[data-style='ink'] .rd-avatar.has-photo {
   border: 0;
-  box-shadow: 0 0 0 1px color-mix(in srgb, var(--gold) 40%, transparent);
+  box-shadow: 0 0 0 1px rgba(163, 130, 75, 0.4);
+}
+:root[data-style='ink'][data-ink='night'] .rd-avatar.has-photo {
+  box-shadow: 0 0 0 1px rgba(205, 174, 114, 0.4);
 }
