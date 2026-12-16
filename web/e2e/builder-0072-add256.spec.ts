@@ -113,8 +113,8 @@ test('step 2, the header: tabs on paper, the Sky heroes on the sky; the frame tu
   expect(heroH).toBeGreaterThan(80)
   await shot(page, '3-hero-ar')
   await page.locator('[data-testid=builder-tab-arch]').click()
-  await page.locator('[data-testid=builder-opt-codex3-hero]').click()
-  await expect(page.locator('[data-testid=builder-preview] [data-testid=mihrab-home]')).toHaveAttribute('data-hero', 'codex3-hero')
+  await page.locator('[data-testid=builder-opt-codex1-hero]').click()
+  await expect(page.locator('[data-testid=builder-preview] [data-testid=mihrab-home]')).toHaveAttribute('data-hero', 'codex1-hero')
   // on the sky: the three Sky heroes and the first forms of ٢ and ٣ (decision 411/5), no tabs
   await page.locator('[data-testid=builder-prev]').click()
   await page.locator('[data-testid=builder-base-sky]').click()

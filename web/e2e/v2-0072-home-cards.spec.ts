@@ -194,7 +194,8 @@ async function hold(page: Page, l: Locator) {
 for (const [lang, width] of COMBOS)
   test(`REF: 9a44ce3f’s home page, its sections and texts (${lang} ${width})`, async ({ page }) => {
     test.skip(!REF_OUT, 'REF_OUT not given')
-    await setup(page, { layout: EXPANDED, look: 'original' })
+    test.skip(true, '«الأصلي» removed (talal-1216 §3): no page left to compare with 9a44ce3f')
+    await setup(page, { layout: EXPANDED, look: 'khalil' })
     await open(page, lang, width)
     const ref = fs.existsSync(REF_OUT) ? JSON.parse(fs.readFileSync(REF_OUT, 'utf8')) : { build: '9a44ce3f', day: DAY.toISOString(), sections: {} }
     ref.sections[`${lang}-${width}`] = await signature(page)
@@ -210,7 +211,9 @@ for (const [lang, width] of COMBOS) {
   test.describe(`${lang} at ${width}`, () => {
     test('D: by default the page is 9a44ce3f’s, with «+ أضف كرتًا» alone added at its end; nothing stored', async ({ page }) => {
       test.skip(!!REF_OUT)
-      await setup(page, { layout: EXPANDED, look: 'original' })
+      // the page 9a44ce3f's reference is of, «الأصلي», was removed by Talal's word of 16 December (talal-1216-review.md §3)
+      test.skip(true, '«الأصلي» removed (talal-1216 §3): no page left to compare with 9a44ce3f')
+      await setup(page, { layout: EXPANDED, look: 'khalil' })
       await open(page, lang, width)
       await expect(page.locator('.day-date')).toBeVisible()
       const ref = JSON.parse(fs.readFileSync(REF, 'utf8')) as { sections: Record<string, string[]> }
@@ -383,8 +386,9 @@ for (const [lang, width] of COMBOS) {
     })
 
     test('N: the new cards from «أضف كرتًا», each with its preview; the next-prayer line stays as it is', async ({ page }) => {
-      // «الأصلي»'s next-prayer line (.dt-nextline), the look this test was written for
-      await setup(page, { look: 'original' })
+      // the next-prayer line (.dt-nextline) of the look this test was written for, «الأصلي», removed on 16 December:
+      // «عنكبوت خليل» draws the same day page under its sky
+      await setup(page, { look: 'khalil' })
       await open(page, lang, width)
       const line = await page.locator('.dt-nextline').innerHTML()
       await page.getByTestId('yd-add').click()

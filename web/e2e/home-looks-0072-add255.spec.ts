@@ -54,8 +54,6 @@ const CASES: { name: string; o: Open; hero: string; qibla: boolean }[] = [
   { name: 'crest-icon', o: { crest: 'icon' }, hero: 'mihrab-hero', qibla: true },
   { name: 'crest-crown', o: { crest: 'crown' }, hero: 'mihrab-hero', qibla: true },
   { name: 'codex1', o: { look: 'codex1' }, hero: 'codex1-hero', qibla: true },
-  { name: 'codex2', o: { look: 'codex2' }, hero: 'codex2-hero', qibla: true },
-  { name: 'codex3', o: { look: 'codex3' }, hero: 'codex3-hero', qibla: true },
   { name: 'sky1', o: { look: 'sky1' }, hero: 'sky1-hero', qibla: true },
   { name: 'sky2', o: { look: 'sky2' }, hero: 'sky2-hero', qibla: true },
   { name: 'sky3', o: { look: 'sky3' }, hero: 'sky3-hero', qibla: true },
@@ -113,13 +111,13 @@ for (const c of CASES)
 // ---- 2. every new skin, chosen in code
 const NEW_SKINS: [string, string[]][] = [
   ['base', ['sky-page', 'sky-page2', 'sky-page3']],
-  ['hero', ['mihrab-iwan', 'mihrab-band', 'codex1-hero', 'codex2-hero', 'codex3-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero', 'sky2-hero-first', 'sky3-hero-first']],
+  ['hero', ['mihrab-iwan', 'mihrab-band', 'codex1-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero', 'sky2-hero-first', 'sky3-hero-first']],
   ['crest', ['crest-dawn', 'crest-icon', 'crest-crown', 'none']],
   ['next', ['next-simple', 'next-gilded', 'next-lattice', 'next-glass-arc', 'next-glass-ring', 'next-glass-ring-first', 'next-glass-strip']],
-  ['ask', ['ask-codex1', 'ask-codex2', 'ask-corners', 'ask-glass', 'ask-glass-bar', 'ask-glass-chip']],
+  ['ask', ['ask-codex1', 'ask-glass', 'ask-glass-bar', 'ask-glass-chip']],
   ['tiles', ['tiles-shamsa', 'tiles-khatam', 'tiles-glass', 'tiles-squircle']],
   ['name', ['name-panel', 'name-arch', 'name-lapis', 'name-lapis-2']],
-  ['cards', ['cards-codex1', 'cards-codex2', 'cards-glass', 'cards-glass-stack', 'cards-glass-stack-first']],
+  ['cards', ['cards-codex1', 'cards-glass', 'cards-glass-stack', 'cards-glass-stack-first']],
   ['footer', ['footer-codex', 'footer-glass']],
 ]
 test.describe('every new skin in its section, through the registry', () => {
@@ -152,10 +150,10 @@ test.describe('«مظهر يومك»: the mihrab’s shape and the header’s or
     const stored = await page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.settings.v1') ?? '{}'))
     expect(stored).toMatchObject({ arch: 'iwan', crest: 'crown' })
   })
-  test('the six new looks in the list, each with its live preview; choosing one draws it', async ({ page }) => {
+  test('the new looks in the list (codex2 and codex3 removed, Talal 16 December), each with its live preview; choosing one draws it', async ({ page }) => {
     await open(page)
     await page.getByTestId('mihrab-settings').click()
-    for (const id of ['codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3']) {
+    for (const id of ['codex1', 'sky1', 'sky2', 'sky3']) {
       const b = page.getByTestId(`home-look-${id}`)
       await expect(b).toBeVisible()
       // drawn live from its skins (thumbs255, add256 §4): never a picture of text
@@ -163,10 +161,10 @@ test.describe('«مظهر يومك»: the mihrab’s shape and the header’s or
       await expect(b.locator('.bd-thumb')).toHaveCount(1)
     }
     // the sub-options show only under the default look
-    await page.getByTestId('home-look-codex2').click()
+    await page.getByTestId('home-look-codex1').click()
     await expect(page.getByTestId('look-variant-arch')).toHaveCount(0)
     await page.keyboard.press('Escape')
-    await expect(page.getByTestId('codex2-hero')).toBeVisible()
+    await expect(page.getByTestId('codex1-hero')).toBeVisible()
   })
   test('the sky looks rest: reduced motion stops the path’s drawing, the sun’s coming and the drift', async ({ page }) => {
     await page.emulateMedia({ reducedMotion: 'reduce' })

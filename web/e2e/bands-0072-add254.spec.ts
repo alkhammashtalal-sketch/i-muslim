@@ -185,8 +185,8 @@ for (const [w, h] of WIDTHS) for (const lang of w < IPAD ? ['ar'] : ['ar', 'en']
 // band.webp bands under the question box and over the colophon. On the iPad (decision 4) each from the screen's left
 // edge to its right edge, a whole number of half tiles from the left edge at a uniform scale near its phone height, the
 // Kaaba on the column's middle, the content in the column. On a phone they are as before (the phone references).
-const LOOKS = ['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'] as const
-const SHOT_LOOKS = new Set(['mihrab', 'codex2', 'sky1'])
+const LOOKS = ['mihrab', 'codex1', 'sky1', 'sky2', 'sky3'] as const
+const SHOT_LOOKS = new Set(['mihrab', 'codex1', 'sky1'])
 for (const [w, h] of WIDTHS.filter(([w]) => w >= IPAD))
   for (const look of LOOKS)
     for (const lang of SHOT_LOOKS.has(look) ? ['ar', 'en'] : ['ar']) {

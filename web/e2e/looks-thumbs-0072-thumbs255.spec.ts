@@ -15,7 +15,7 @@ test.use({ viewport: { width: 390, height: 844 } })
 const DAY = '2026-11-20'
 const PAIRS = process.env.PAIRS ?? ''
 const OLD = process.env.OLD ?? ''
-const NEW = ['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'] as const
+const NEW = ['mihrab', 'codex1', 'sky1', 'sky2', 'sky3'] as const
 // Riyadh as the city list names it in each interface (public/geo/cities.json, and names/ur.json for Urdu): a reader who
 // picked the city in that language
 const NAMES: Record<string, string> = { ar: 'الرياض', en: 'Riyadh', ur: 'ریاض' }
