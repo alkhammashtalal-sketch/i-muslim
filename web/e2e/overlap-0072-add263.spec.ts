@@ -8,7 +8,8 @@ import { namesRoute } from './names-stub'
 // the app, on six devices, at day and at night, in Arabic and in English. Nothing about style: colours, fonts, ornament
 // and card styles are not looked at; the checks are geometry only.
 //   status   no text under the status bar at any scroll position, unless something with a background covers it there
-//            (an element hit there with an opaque or frosted background, or a [data-cover] veil);
+//            (an element hit there with an opaque or frosted background, or a [data-cover] veil), or the page's scroll
+//            fades it out there (talal-1216 §2: the home's 24 pt mask);
 //   nav      at the page's end, with the floating bar shown, no text or control under it (the content's bottom room);
 //   rail     on a page with the mushaf's margin rules (the two gold rails), no painted box crosses a rail: a card or
 //            an ornament drawn over the rail; whole-width bands between the rails' ends are listed in DECOR;
@@ -191,7 +192,8 @@ function scan(o: { top: number; screen: string; at: number; decor: string; end: 
     .filter((e) => {
       if (!e.hasAttribute('data-cover')) {
         const st = getComputedStyle(e)
-        if (!['fixed', 'absolute', 'sticky'].includes(st.position) || e.closest('main')) return false
+        // the page's ground copied under the scroll (talal-1216 §2, status-ground.ts) is behind the text, not over it
+        if (!['fixed', 'absolute', 'sticky'].includes(st.position) || e.closest('main, .mh-ground')) return false
         if (!coverBg(e)) return false
       }
       const r = e.getBoundingClientRect()
@@ -199,12 +201,17 @@ function scan(o: { top: number; screen: string; at: number; decor: string; end: 
     })
     .map((e) => e.getBoundingClientRect())
 
+  // talal-1216 §2 (Talal 16 Dec 11:36, «يتلاشى بقناع ناعم»): the home's scroll fades its top over 24 pt to the safe
+  // area's foot (mihrab.css .mh-fade) in place of a veil: the page's text there fades out by design
+  const sc = document.querySelector('main.scroll')
+  const faded = !!sc && /gradient/.test(getComputedStyle(sc).maskImage || '')
   // ---- status: text in [0, top) not covered there. A text's box is its font's whole line (Amiri's reaches far above
   // its letters): its middle 60 % stands for the letters.
   if (o.top > 0)
     for (const x of texts) {
       const pad = (x.r.bottom - x.r.top) * 0.2
       if (x.r.top + pad >= o.top || x.r.bottom - pad <= 0) continue
+      if (faded && x.el.closest('main')) continue
       const cy = (Math.max(x.r.top, 0) + Math.min(x.r.bottom, o.top)) / 2
       const cx = (Math.max(x.r.left, 0) + Math.min(x.r.right, W)) / 2
       if (covers.some((c) => c.left <= cx && cx <= c.right && c.top <= cy && cy <= c.bottom)) continue
