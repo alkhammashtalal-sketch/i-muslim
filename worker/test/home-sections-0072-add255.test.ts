@@ -26,7 +26,7 @@ describe('the section registry (add255 §1)', () => {
       expect(['paper', 'sky']).toContain(def.base)
     }
   })
-  it('the default is «السماء في المحراب», on paper, every skin of its own fitting the paper', () => {
+  it('the default («الافتراضي»), on paper, every skin of its own fitting the paper', () => {
     expect(HOME_LOOK_DEFAULT).toBe('mihrab')
     expect(HOME_LOOKS[0]).toBe('mihrab')
     expect(homeLookOf(undefined)).toBe('mihrab')
@@ -37,7 +37,7 @@ describe('the section registry (add255 §1)', () => {
     expect(isLegacyLook(def)).toBe(false)
   })
   it('today’s looks are wrapped as they are: every skin in the main bundle, so App.tsx renders them as before', () => {
-    for (const id of ['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const) {
+    for (const id of ['sky', 'khalil', 'zaman', 'maghribi', 'viewer'] as const) {
       expect(isLegacyLook(LOOKS[id]), id).toBe(true)
       expect(chunksOf(LOOKS[id])).toEqual(['main'])
     }
@@ -67,8 +67,6 @@ describe('the section registry (add255 §1)', () => {
 // add-on 0072-add255 §3: every other look and its variants, built from section skins
 const CHUNK_FILE: Record<string, string> = {
   codex: 'codex/Codex1.tsx',
-  codex2: 'codex/Codex2.tsx',
-  codex3: 'codex/Codex3.tsx',
   glass: 'glass/Sky1.tsx',
   arc: 'glass/arc.tsx',
   sky2: 'glass/Sky2.tsx',
@@ -76,13 +74,13 @@ const CHUNK_FILE: Record<string, string> = {
 }
 const HOME = path.resolve(__dirname, '../../web/src/v2/home')
 describe('the other looks (add255 §3)', () => {
-  it('the six looks of today’s boards, after the default and before the earlier ones; the older ones all kept', () => {
-    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
-    expect(NEW_LOOKS).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'])
-    for (const id of ['sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'] as const) expect(isNewLook(id)).toBe(false)
+  it('the looks of today’s boards, after the default and before the earlier ones (codex2, codex3 removed on 16 December)', () => {
+    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'sky1', 'sky2', 'sky3', 'sky', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    expect(NEW_LOOKS).toEqual(['mihrab', 'codex1', 'sky1', 'sky2', 'sky3'])
+    for (const id of ['sky', 'khalil', 'zaman', 'maghribi', 'viewer'] as const) expect(isNewLook(id)).toBe(false)
   })
   it('Codex on paper, Sky on the sky: every skin of a look fits its base (glass needs sky behind it)', () => {
-    for (const id of ['codex1', 'codex2', 'codex3'] as const) {
+    for (const id of ['codex1'] as const) {
       expect(LOOKS[id].base, id).toBe('paper')
       for (const s of SECTION_IDS) expect(fitsBase(skinOf(s, LOOKS[id].skins[s])!, 'paper'), `${id}.${s}`).toBe(true)
     }
@@ -95,8 +93,6 @@ describe('the other looks (add255 §3)', () => {
   })
   it('each look has its own chunk; no new skin is in the main bundle', () => {
     expect(chunksOf(LOOKS.codex1)).toContain('codex')
-    expect(chunksOf(LOOKS.codex2)).toContain('codex2')
-    expect(chunksOf(LOOKS.codex3)).toContain('codex3')
     expect(chunksOf(LOOKS.sky1)).toContain('glass')
     expect(chunksOf(LOOKS.sky2)).toContain('sky2')
     expect(chunksOf(LOOKS.sky3)).toContain('sky3')
@@ -116,11 +112,11 @@ describe('the other looks (add255 §3)', () => {
   it('the builder can list the skins by its steps: the hero’s two tabs, and the Codex and Sky heroes', () => {
     expect(skinsOf('hero').filter((k) => k.tab === 'arch').map((k) => k.id)).toEqual(['mihrab-lobed', 'mihrab-iwan', 'mihrab-band'])
     expect(skinsOf('crest').filter((k) => k.tab === 'crest').map((k) => k.id)).toEqual(['crest-dawn', 'crest-icon', 'crest-crown'])
-    expect(skinsOf('hero').map((k) => k.id)).toEqual(expect.arrayContaining(['codex1-hero', 'codex2-hero', 'codex3-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero']))
-    expect(skinsOf('next').map((k) => k.id)).toEqual(expect.arrayContaining(['next-glyphs', 'next-gilded', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring', 'next-lattice']))
-    expect(skinsOf('tiles').map((k) => k.id)).toEqual(expect.arrayContaining(['tiles-stars', 'tiles-shamsa', 'tiles-khatam', 'tiles-squircle', 'tiles-glass']))
-    expect(skinsOf('name').map((k) => k.id)).toEqual(expect.arrayContaining(['name-niche', 'name-panel', 'name-arch', 'name-lapis', 'name-lapis-2']))
-    expect(skinsOf('cards').map((k) => k.id)).toEqual(expect.arrayContaining(['cards-surah', 'cards-codex1', 'cards-codex2', 'cards-glass', 'cards-glass-stack']))
+    expect(skinsOf('hero').map((k) => k.id)).toEqual(expect.arrayContaining(['codex1-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero']))
+    expect(skinsOf('next').map((k) => k.id)).toEqual(expect.arrayContaining(['next-glyphs', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring']))
+    expect(skinsOf('tiles').map((k) => k.id)).toEqual(expect.arrayContaining(['tiles-stars', 'tiles-shamsa', 'tiles-squircle', 'tiles-glass']))
+    expect(skinsOf('name').map((k) => k.id)).toEqual(expect.arrayContaining(['name-niche', 'name-panel', 'name-lapis', 'name-lapis-2']))
+    expect(skinsOf('cards').map((k) => k.id)).toEqual(expect.arrayContaining(['cards-surah', 'cards-codex1', 'cards-glass', 'cards-glass-stack']))
   })
 })
 
@@ -141,7 +137,7 @@ describe('the default look’s sub-options (add255 §3): «شكل المحراب
     const base = { lang: 'ar', fontSize: 'md', simple: false, content: 'ar' } as const
     expect(toStored({ ...base, arch: 'lobed', crest: 'dawn' } as never)).not.toHaveProperty('arch')
     expect(toStored({ ...base, arch: 'lobed', crest: 'dawn' } as never)).not.toHaveProperty('crest')
-    expect(toStored({ ...base, arch: 'iwan', crest: 'crown', look: 'codex2' } as never)).toMatchObject({ arch: 'iwan', crest: 'crown', look: 'codex2' })
+    expect(toStored({ ...base, arch: 'iwan', crest: 'crown', look: 'codex1' } as never)).toMatchObject({ arch: 'iwan', crest: 'crown', look: 'codex1' })
   })
   it('names in Arabic and English by hand, the eight and the 22 packs beside them (so yo ha am ku ps ml by Opus, stage E2)', () => {
     expect(looksText('ar').archIwan).toBe('إيوان')
@@ -150,7 +146,7 @@ describe('the default look’s sub-options (add255 §3): «شكل المحراب
     // a later language's lines live in its pack (web/src/i18n/packs/so.json), registered as the app does on choosing it
     registerPack('so', SO_PACK as never)
     expect(looksText('so').archIwan).not.toBe(looksText('en').archIwan)
-    expect(LOOKS_KEYS).toEqual(['archTitle', 'crestTitle', 'archLobed', 'archIwan', 'archBand', 'crestDawn', 'crestIcon', 'crestCrown', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3'])
+    expect(LOOKS_KEYS).toEqual(['archTitle', 'crestTitle', 'archLobed', 'archIwan', 'archBand', 'crestDawn', 'crestIcon', 'crestCrown', 'codex1', 'sky1', 'sky2', 'sky3'])
   })
 })
 

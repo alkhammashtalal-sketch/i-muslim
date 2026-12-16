@@ -68,7 +68,7 @@ import { useDaySky } from '../../daily/day-clock'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { lightOf } from '../../home/wcard/wcard-model'
 import { LookSettings } from '../../home/sky/LookSettings'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, homeLookOf, isNewLook, lookHistoryOf, qiblaOf, variantSkins, type HomeLook } from '../../home/sky/look'
+import { HOME_LOOKS, homeLookOf, isNewLook, lookHistoryOf, qiblaOf, variantSkins, type HomeLook } from '../../home/sky/look'
 import { SKY_TEXT, lookName } from '../../home/sky/strings'
 import { builderText } from '../../home/builder/strings'
 import { DEFAULTS, defOf, designOf } from '../../home/builder/model'
@@ -514,7 +514,7 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                       </span>
                     </span>
                     <span className="sp-look-name">{mineOn ? b.mine : lookName(lang, look)}</span>
-                    {!mineOn && look === HOME_LOOK_DEFAULT && <span className="sp-look-def">{sky.isDefault}</span>}
+                    {/* the default's name is «الافتراضي» itself (Talal 16 December): no line under it */}
                   </button>
                   {onBuild && (
                     <button type="button" className="sp-look-th is-build sp-press" onClick={onBuild} data-testid="sp-build">
@@ -832,7 +832,7 @@ export function buildRows(x: RowsInput): Record<string, SpRow> {
     add('build', { group: groups.look, icon: 'look', title: b.title, sub: S.buildSub, end: 'chev', act: onBuild, searchOnly: true })
     if (settings.mine) add('look-mine', { group: groups.look, icon: 'look', title: b.mine, end: 'chev', act: () => openLook(), searchOnly: true })
     for (const id of HOME_LOOKS)
-      add(`look-${id}`, { group: groups.look, icon: 'look', title: lookName(lang, id), value: id === HOME_LOOK_DEFAULT ? sky.isDefault : undefined, end: 'chev', act: () => openLook(id), searchOnly: true })
+      add(`look-${id}`, { group: groups.look, icon: 'look', title: lookName(lang, id), end: 'chev', act: () => openLook(id), searchOnly: true })
     add('font', { group: groups.font, icon: 'text', title: a.setFont, value: fontLabel(settings.fontSize), words: [t.fontSmall, a.setFontPhone, t.fontLarge, t.fontSize], end: 'chev', searchOnly: true })
     if (native && x.sound) {
       const al = ALERT_TEXT[lang] ?? ALERT_TEXT.ar

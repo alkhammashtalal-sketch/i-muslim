@@ -105,7 +105,7 @@ test('D6 with the keyboard: the number takes the focus, Enter opens the card on 
   await expect(tp).toBeFocused()
 })
 
-test('D7: one quiet line under the looks, Talal\'s words, the service\'s name linked; not on «الأصلي»', async ({ page }) => {
+test('D7: one quiet line under the looks, Talal\'s words, the service\'s name linked; on every look («الأصلي» removed 16 December)', async ({ page }) => {
   await setup(page)
   await openSky(page)
   await openSettings(page)
@@ -113,6 +113,6 @@ test('D7: one quiet line under the looks, Talal\'s words, the service\'s name li
   await expect(line).toHaveText('طقس مكانك من خدمة أوبن ميتيو، بموضع تقريبي')
   await expect(line.getByRole('link', { name: C.name })).toHaveAttribute('href', 'https://open-meteo.com/')
   if (SHOTS) await page.locator('[data-testid=home-look-settings]').screenshot({ path: path.join(SHOTS, 'd7-look-line-ar-390.png') })
-  await page.locator('[data-testid=home-look-original]').click()
-  await expect(line).toHaveCount(0)
+  await page.locator('[data-testid=home-look-mihrab]').click()
+  await expect(line).toHaveCount(1)
 })

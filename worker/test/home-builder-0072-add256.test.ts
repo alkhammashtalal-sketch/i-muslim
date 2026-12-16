@@ -33,7 +33,7 @@ describe('the steps and their options (add256 §2)', () => {
   })
   it('the header: on paper the crests and the shapes with the Codex heroes; on the sky the Sky heroes', () => {
     expect(optionsOf('hero', 'paper', 'crest')).toEqual(['crest-dawn', 'crest-crown', 'crest-icon'])
-    expect(optionsOf('hero', 'paper', 'arch')).toEqual(['mihrab-lobed', 'mihrab-iwan', 'mihrab-band', 'codex1-hero', 'codex2-hero', 'codex3-hero'])
+    expect(optionsOf('hero', 'paper', 'arch')).toEqual(['mihrab-lobed', 'mihrab-iwan', 'mihrab-band', 'codex1-hero'])
     // decision 411/5: ٢ and ٣ each followed by its first form (build 34's), kept as a choice
     expect(optionsOf('hero', 'sky')).toEqual(['sky1-hero', 'sky2-hero', 'sky2-hero-first', 'sky3-hero', 'sky3-hero-first'])
   })
@@ -46,21 +46,21 @@ describe('the steps and their options (add256 §2)', () => {
 })
 
 describe('the defaults and the drawn look', () => {
-  it('the paper default is «السماء في المحراب», the sky default «السماء الممتدّة ١»', () => {
+  it('the paper default is «الافتراضي», the sky default «السماء الممتدّة»', () => {
     expect(defOf(DEFAULTS.paper).skins).toEqual(LOOKS.mihrab.skins)
     expect(defOf(DEFAULTS.sky).skins).toEqual(LOOKS.sky1.skins)
     expect(defOf(DEFAULTS.sky).base).toBe('sky')
   })
   it('the band and the page’s sky follow the hero', () => {
     expect(defOf(choose(DEFAULTS.paper, 'hero', 'codex1-hero')).skins.band).toBe('none')
-    expect(defOf(choose(DEFAULTS.paper, 'hero', 'codex3-hero')).skins.band).toBe('band-kaaba')
+    expect(defOf(choose(DEFAULTS.paper, 'hero', 'mihrab-iwan')).skins.band).toBe('band-kaaba')
     expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky2-hero')).skins.base).toBe('sky-page2')
     expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky3-hero')).skins.base).toBe('sky-page3')
     expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky2-hero-first')).skins.base).toBe('sky-page2')
     expect(defOf(choose(DEFAULTS.sky, 'hero', 'sky3-hero-first')).skins.base).toBe('sky-page3')
   })
   it('the crest goes with a mihrab hero only', () => {
-    const c = choose(DEFAULTS.paper, 'hero', 'codex2-hero')
+    const c = choose(DEFAULTS.paper, 'hero', 'codex1-hero')
     expect(c.crest).toBe('none')
     const back = choose(c, 'crest', 'crest-icon')
     expect(back.hero).toBe('mihrab-lobed')
@@ -72,11 +72,11 @@ describe('compatibility and the base change (add256 §3)', () => {
   it('every skin declares its base, and fits says whether it may stand on one', () => {
     expect(fits('next', 'next-glass-strip', 'paper')).toBe(false)
     expect(fits('next', 'next-glass-strip', 'sky')).toBe(true)
-    expect(fits('next', 'next-lattice', 'sky')).toBe(false)
+    expect(fits('next', 'next-simple', 'sky')).toBe(false)
     expect(fits('next', 'nope', 'paper')).toBe(false)
   })
   it('keeps every compatible choice, replaces the others with the new base’s default, and names them', () => {
-    const d = { ...DEFAULTS.paper, next: 'next-lattice', tiles: 'tiles-shamsa' }
+    const d = { ...DEFAULTS.paper, next: 'next-simple', tiles: 'tiles-shamsa' }
     const r = rebase(d, 'sky')
     expect(r.design.base).toBe('sky')
     for (const k of DESIGN_KEYS) if (k !== 'crest') expect(r.design[k]).toBe(DEFAULTS.sky[k])
@@ -140,7 +140,7 @@ describe('«مظهر يومك»: the new looks drawn live (thumbs255)', () => {
     expect(s).not.toMatch(/thumb-(mihrab|codex|sky\d)/)
     // the drawings are made only while the settings show
     expect(s).toMatch(/\{open && page && createPortal\(<ThumbFactory page=\{page\} \/>, document\.body\)\}/)
-    for (const id of ['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3']) expect(fs.existsSync(path.join(WEB, `public/sky/thumb-${id}.webp`)), id).toBe(false)
+    for (const id of ['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'original', 'drawn']) expect(fs.existsSync(path.join(WEB, `public/sky/thumb-${id}.webp`)), id).toBe(false)
   })
   it('the entry card and the grid draw the same page for the two bases as the builder’s first step (one drawing each)', () => {
     expect(defOf(DEFAULTS.paper).skins).toEqual(LOOKS.mihrab.skins)

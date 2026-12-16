@@ -21,19 +21,20 @@ export const DEFAULTS: Record<Base, Design> = { paper: fromLook('mihrab', 'paper
 export type StepId = 'base' | 'hero' | 'next' | 'ask' | 'tiles' | 'name' | 'cards'
 export const STEPS: readonly StepId[] = ['base', 'hero', 'next', 'ask', 'tiles', 'name', 'cards']
 
-/** The options of each step, from the registry, in the order add256 §2 names them. The hero step on paper has two tabs
+/** The options of each step, from the registry, in the order add256 §2 names them (the parts of «المخطوطة المذهّبة ٢»
+ *  and «٣» removed with those looks on 16 December, sky/look.ts). The hero step on paper has two tabs
  *  («زينة الرأس»: the crests; «شكل المحراب»: the mihrab's shapes, then the Codex heroes); on the sky, the Sky heroes. */
 export const OPTIONS = {
   crest: ['crest-dawn', 'crest-crown', 'crest-icon'],
-  heroPaper: ['mihrab-lobed', 'mihrab-iwan', 'mihrab-band', 'codex1-hero', 'codex2-hero', 'codex3-hero'],
+  heroPaper: ['mihrab-lobed', 'mihrab-iwan', 'mihrab-band', 'codex1-hero'],
   // decision 411/5: each of ٢ and ٣ followed by its first form (build 34's), kept as a choice
   heroSky: ['sky1-hero', 'sky2-hero', 'sky2-hero-first', 'sky3-hero', 'sky3-hero-first'],
-  next: ['next-glyphs', 'next-lattice', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring', 'next-glass-ring-first'],
-  ask: ['ask-capsule', 'ask-codex1', 'ask-codex2', 'ask-corners', 'ask-glass-bar'],
-  tiles: ['tiles-stars', 'tiles-shamsa', 'tiles-khatam', 'tiles-squircle'],
-  name: ['name-dome-pointed', 'name-dome-four', 'name-niche', 'name-niche-first', 'name-panel', 'name-arch', 'name-lapis'],
+  next: ['next-glyphs', 'next-simple', 'next-glass-strip', 'next-glass-arc', 'next-glass-ring', 'next-glass-ring-first'],
+  ask: ['ask-capsule', 'ask-codex1', 'ask-glass-bar'],
+  tiles: ['tiles-stars', 'tiles-shamsa', 'tiles-squircle'],
+  name: ['name-dome-pointed', 'name-dome-four', 'name-niche', 'name-niche-first', 'name-panel', 'name-lapis'],
   // decision 411/5: «السماء الممتدّة ٢ و٣»'s glass cards, and their first form (two pages under each card) kept as a choice
-  cards: ['cards-surah', 'cards-codex1', 'cards-codex2', 'cards-glass', 'cards-glass-stack', 'cards-glass-stack-first'],
+  cards: ['cards-surah', 'cards-codex1', 'cards-glass', 'cards-glass-stack', 'cards-glass-stack-first'],
 } as const
 
 /** A step's options on a base (the hero's tab on paper: 'crest' or 'arch'). */
@@ -80,7 +81,7 @@ export function rebase(d: Design, base: Base): { design: Design; changed: Design
 }
 
 /** The look a design draws (registry.lookOf): the base's default look with every section's skin in place. The band
- *  comes from the hero's own look (the Kaaba band under the mihrab and Codex 2/3, none under Codex 1 and the sky), the
+ *  comes from the hero's own look (the Kaaba band under the mihrab, none under Codex 1 and the sky), the
  *  page's sky from the Sky hero, the foot from the base. */
 export function defOf(d: Design): LookDef {
   const look = d.base === 'paper' ? 'mihrab' : 'sky1'
@@ -95,7 +96,8 @@ export function defOf(d: Design): LookDef {
 export const STEP_TARGET: Record<StepId, string> = { base: 'page', hero: 'hero', next: 'next', ask: 'ask', tiles: 'tiles', name: 'name', cards: 'cards' }
 
 /** A stored design → the design, or null (an older or broken value: dropped). Unknown skins fall back to the base's
- *  default, so a design kept by a later app still opens. */
+ *  default, so a design kept by a later app still opens, and a part of a removed look (16 December: the parts of
+ *  «المخطوطة المذهّبة ٢» and «٣», sky/look.ts RETIRED_LOOKS) silently takes the default's part in its place. */
 export function designOf(x: unknown): Design | null {
   if (!x || typeof x !== 'object') return null
   const o = x as Record<string, unknown>

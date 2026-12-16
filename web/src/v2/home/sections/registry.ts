@@ -20,7 +20,7 @@ export type SkinBase = Base | 'both'
 /** One skin of one section. `chunk`: the lazily loaded chunk that draws it ('main' for the skins the app always has:
  *  today's looks, wrapped as they are). `legacy`: a skin that wraps today's page exactly (pixel-identical). `none`: the
  *  section is not drawn by this skin (the look has no such part, or another skin of the look draws it). */
-export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab' | 'codex' | 'codex2' | 'codex3' | 'glass' | 'arc' | 'sky2' | 'sky3'; legacy?: true; none?: true; tab?: 'crest' | 'arch' }
+export type SkinDef = { id: string; section: SectionId; base: SkinBase; chunk: 'main' | 'mihrab' | 'codex' | 'glass' | 'arc' | 'sky2' | 'sky3'; legacy?: true; none?: true; tab?: 'crest' | 'arch' }
 /** The chunks a skin may need, in the order they load. */
 export type Chunk = SkinDef['chunk']
 
@@ -43,10 +43,6 @@ export const SKINS: readonly SkinDef[] = [
   skin('hero', 'mihrab-band', 'paper', 'mihrab', { tab: 'arch' }),
   // المخطوطة المذهّبة ١ (board PremiumCodex): the sky over the folio, on paper
   skin('hero', 'codex1-hero', 'paper', 'codex'),
-  // المخطوطة المذهّبة ٢ (board PremiumCodex2): the gilded window over the sky, on paper
-  skin('hero', 'codex2-hero', 'paper', 'codex2'),
-  // المخطوطة المذهّبة ٣ (board PremiumCodex3): the sky through the 14-lobed arch with its pearls and finial, on paper
-  skin('hero', 'codex3-hero', 'paper', 'codex3'),
   // السماء الممتدّة ١ (board PremiumSky): the header and the date over the sky
   skin('hero', 'sky1-hero', 'sky', 'glass'),
   // السماء الممتدّة ٢ و٣ (boards PremiumSky2, PremiumSky3): the big arc over the ridges
@@ -70,8 +66,6 @@ export const SKINS: readonly SkinDef[] = [
   skin('next', 'next-glyphs', 'paper', 'mihrab'),
   skin('next', 'next-simple', 'paper', 'codex'),
   skin('next', 'next-glass-arc', 'sky', 'glass'),
-  skin('next', 'next-gilded', 'paper', 'codex2'),
-  skin('next', 'next-lattice', 'paper', 'codex3'),
   skin('next', 'next-glass-ring', 'sky', 'sky2'),
   // decision 411/5: «الصلاة القادمة» of ٢ as build 34 drew it (the prayer's time running under the Kaaba), kept as a choice
   skin('next', 'next-glass-ring-first', 'sky', 'sky2'),
@@ -81,8 +75,6 @@ export const SKINS: readonly SkinDef[] = [
   skin('ask', 'ask-capsule', 'paper', 'mihrab'),
   skin('ask', 'ask-codex1', 'paper', 'codex'),
   skin('ask', 'ask-glass', 'sky', 'glass'),
-  skin('ask', 'ask-codex2', 'paper', 'codex2'),
-  skin('ask', 'ask-corners', 'paper', 'codex3'),
   skin('ask', 'ask-glass-bar', 'sky', 'arc'),
   skin('ask', 'ask-glass-chip', 'sky', 'arc'),
   skin('ask', 'legacy-card', 'both', 'main', { legacy: true }),
@@ -90,7 +82,6 @@ export const SKINS: readonly SkinDef[] = [
   skin('tiles', 'tiles-stars', 'paper', 'mihrab'),
   skin('tiles', 'tiles-shamsa', 'paper', 'codex'),
   skin('tiles', 'tiles-glass', 'sky', 'glass'),
-  skin('tiles', 'tiles-khatam', 'paper', 'codex2'),
   skin('tiles', 'tiles-squircle', 'sky', 'arc'),
   skin('tiles', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('name', 'name-niche', 'paper', 'mihrab'),
@@ -103,13 +94,11 @@ export const SKINS: readonly SkinDef[] = [
   skin('name', 'name-dome-four', 'paper', 'mihrab'),
   skin('name', 'name-panel', 'paper', 'codex'),
   skin('name', 'name-lapis', 'sky', 'glass'),
-  skin('name', 'name-arch', 'paper', 'codex2'),
   skin('name', 'name-lapis-2', 'sky', 'arc'),
   skin('name', 'legacy-yourday', 'both', 'main', { legacy: true }),
   skin('cards', 'cards-surah', 'paper', 'mihrab'),
   skin('cards', 'cards-codex1', 'paper', 'codex'),
   skin('cards', 'cards-glass', 'sky', 'glass'),
-  skin('cards', 'cards-codex2', 'paper', 'codex2'),
   skin('cards', 'cards-glass-stack', 'sky', 'arc'),
   // decision 411/5 (Talal 1 December 03:03, «السماء الممتدّة ٢ و٣»): the glass cards with the two pages under each, as
   // build 34 drew them, kept as a choice; 'cards-glass-stack' is now the glass card alone (no card under a card)
@@ -140,30 +129,17 @@ const legacy = (id: HomeLook, hero: string): LookDef => ({
 
 /** The looks of «مظهر يومك», each a list of skins. */
 export const LOOKS: Record<HomeLook, LookDef> = {
-  // add255 §2: «السماء في المحراب», the default
+  // add255 §2: the default («الافتراضي» since 16 December)
   mihrab: {
     id: 'mihrab',
     base: 'paper',
     skins: { base: 'paper', hero: 'mihrab-lobed', crest: 'crest-dawn', band: 'band-kaaba', next: 'next-glyphs', ask: 'ask-capsule', tiles: 'tiles-stars', name: NAME_DEFAULT, cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
   },
-  // add255 §3: المخطوطة المذهّبة ١ (board PremiumCodex), on paper
+  // add255 §3: «المخطوطة المذهّبة» (board PremiumCodex), on paper; ٢ and ٣ removed on 16 December with their skins
   codex1: {
     id: 'codex1',
     base: 'paper',
     skins: { base: 'paper', hero: 'codex1-hero', crest: 'none', band: 'none', next: 'next-simple', ask: 'ask-codex1', tiles: 'tiles-shamsa', name: 'name-panel', cards: 'cards-codex1', footer: 'footer-codex', nav: 'app-nav' },
-  },
-  // add255 §3: المخطوطة المذهّبة ٢ (board PremiumCodex2), on paper; its band is the default look's, its foot the colophon
-  codex2: {
-    id: 'codex2',
-    base: 'paper',
-    skins: { base: 'paper', hero: 'codex2-hero', crest: 'none', band: 'band-kaaba', next: 'next-gilded', ask: 'ask-codex2', tiles: 'tiles-khatam', name: 'name-arch', cards: 'cards-codex2', footer: 'footer-colophon', nav: 'app-nav' },
-  },
-  // add255 §3: المخطوطة المذهّبة ٣ (board PremiumCodex3), on paper; the default look was drawn from it, so its band,
-  // tiles, Name, cards and foot are the default's own skins
-  codex3: {
-    id: 'codex3',
-    base: 'paper',
-    skins: { base: 'paper', hero: 'codex3-hero', crest: 'none', band: 'band-kaaba', next: 'next-lattice', ask: 'ask-corners', tiles: 'tiles-stars', name: NAME_DEFAULT, cards: 'cards-surah', footer: 'footer-colophon', nav: 'app-nav' },
   },
   // add255 §3: السماء الممتدّة ١ (board PremiumSky), on the sky
   sky1: {
@@ -171,7 +147,7 @@ export const LOOKS: Record<HomeLook, LookDef> = {
     base: 'sky',
     skins: { base: 'sky-page', hero: 'sky1-hero', crest: 'none', band: 'none', next: 'next-glass-arc', ask: 'ask-glass', tiles: 'tiles-glass', name: 'name-lapis', cards: 'cards-glass', footer: 'footer-glass', nav: 'app-nav' },
   },
-  // add255 §3: السماء الممتدّة ٢ و٣ (boards PremiumSky2, PremiumSky3), on the sky; their foot is ١'s
+  // add255 §3: «مسار الشمس» and «مسار الشمس بألوانها» (boards PremiumSky2, PremiumSky3), on the sky; their foot is sky1's
   sky2: {
     id: 'sky2',
     base: 'sky',
@@ -182,14 +158,12 @@ export const LOOKS: Record<HomeLook, LookDef> = {
     base: 'sky',
     skins: { base: 'sky-page3', hero: 'sky3-hero', crest: 'none', band: 'none', next: 'next-glass-strip', ask: 'ask-glass-chip', tiles: 'tiles-squircle', name: 'name-lapis-2', cards: 'cards-glass-stack', footer: 'footer-glass', nav: 'app-nav' },
   },
-  // today's looks, wrapped as they are (add222: no look is ever removed)
+  // today's looks, wrapped as they are («السماء المرسومة» and «الأصلي» removed by Talal's word of 16 December, sky/look.ts)
   sky: legacy('sky', 'legacy-sky'),
   viewer: legacy('viewer', 'legacy-sky'),
-  drawn: legacy('drawn', 'legacy-sky'),
   khalil: legacy('khalil', 'legacy-instrument'),
   zaman: legacy('zaman', 'legacy-instrument'),
   maghribi: legacy('maghribi', 'legacy-instrument'),
-  original: { ...legacy('original', 'none'), base: 'paper' },
 }
 
 export const skinOf = (section: SectionId, id: string): SkinDef | undefined => SKINS.find((s) => s.section === section && s.id === id)

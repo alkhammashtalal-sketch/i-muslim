@@ -194,6 +194,7 @@ async function hold(page: Page, l: Locator) {
 for (const [lang, width] of COMBOS)
   test(`REF: 9a44ce3f’s home page, its sections and texts (${lang} ${width})`, async ({ page }) => {
     test.skip(!REF_OUT, 'REF_OUT not given')
+    // run against 9a44ce3f's own build, where «الأصلي» is its page
     await setup(page, { layout: EXPANDED, look: 'original' })
     await open(page, lang, width)
     const ref = fs.existsSync(REF_OUT) ? JSON.parse(fs.readFileSync(REF_OUT, 'utf8')) : { build: '9a44ce3f', day: DAY.toISOString(), sections: {} }
@@ -208,9 +209,13 @@ for (const [lang, width] of COMBOS) {
   const hadith = HOME[lang].hadithDayTitle
 
   test.describe(`${lang} at ${width}`, () => {
-    test('D: by default the page is 9a44ce3f’s, with «+ أضف كرتًا» alone added at its end; nothing stored', async ({ page }) => {
+    // the page 9a44ce3f's reference is of, «الأصلي», was removed by Talal's word of 16 December (talal-1216-review.md §3):
+    // the three instrument looks draw the same day page (.v2-home) under their sky, so the comparison holds there, line
+    // for line («السماء» and «النجوم» put the date in the sky, the looks of add255 draw their own page)
+    for (const look of ['khalil', 'zaman', 'maghribi'])
+    test(`D: by default the page is 9a44ce3f’s, with «+ أضف كرتًا» alone added at its end; nothing stored (${look})`, async ({ page }) => {
       test.skip(!!REF_OUT)
-      await setup(page, { layout: EXPANDED, look: 'original' })
+      await setup(page, { layout: EXPANDED, look })
       await open(page, lang, width)
       await expect(page.locator('.day-date')).toBeVisible()
       const ref = JSON.parse(fs.readFileSync(REF, 'utf8')) as { sections: Record<string, string[]> }
@@ -383,8 +388,9 @@ for (const [lang, width] of COMBOS) {
     })
 
     test('N: the new cards from «أضف كرتًا», each with its preview; the next-prayer line stays as it is', async ({ page }) => {
-      // «الأصلي»'s next-prayer line (.dt-nextline), the look this test was written for
-      await setup(page, { look: 'original' })
+      // the next-prayer line (.dt-nextline) of the look this test was written for, «الأصلي», removed on 16 December:
+      // «عنكبوت خليل» draws the same day page under its sky
+      await setup(page, { look: 'khalil' })
       await open(page, lang, width)
       const line = await page.locator('.dt-nextline').innerHTML()
       await page.getByTestId('yd-add').click()
