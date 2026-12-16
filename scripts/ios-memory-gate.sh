@@ -6,8 +6,8 @@
 #   bash scripts/ios-memory-gate.sh [out dir]          # every device of DEVICES
 #   DEVICES="iPhone 13 mini" PASSES=3 bash scripts/ios-memory-gate.sh /tmp/g
 #
-# Before it (in web/): the looks' pictures drawn from this code (web/scripts/looks-pictures.ts; checked below), then a
-# TEST build of the branch that goes to TestFlight, with its own flags:
+# Before it (in web/): the looks' pictures drawn from this code (web/scripts/looks-pictures.ts; checked below) and on
+# the app's server (below), then a TEST build of the branch that goes to TestFlight, with its own flags:
 #   VITE_SKY_TEST=1 npm run build:native && npx cap sync ios && bash scripts/ios-build.sh sim
 # and ~/.lock-sim held (the skill heavy-locks), after `bash scripts/heavy/valves.sh`.
 #
@@ -37,9 +37,18 @@ cap_of() {
 }
 [ -d "$APP" ] || { echo "gate: no app at $APP (build it first, see the head of this file)" >&2; exit 2; }
 grep -rqE 'sky-test\.json' "$APP/public/assets" || { echo "gate: $APP is not a TEST build (VITE_SKY_TEST=1)" >&2; exit 2; }
-# the looks' pictures (web/public/looks, option (c)) drawn from this very code, and in the app
+# the looks' pictures (web/public/looks, option (c)) drawn from this very code, and served by the app's server: the
+# app carries none and fetches them from it (web/src/v2/home/builder/look-pictures.ts). The server is the build's
+# VITE_API_BASE: `next` once deployed with this code, or before that a preview of this branch's web build
+# (in web/: npx vite build --outDir <d> && npx vite preview --outDir <d> --port <p>, and the TEST build made with
+# VITE_API_BASE=http://localhost:<p>).
 node "$ROOT/web/scripts/looks-pictures-hash.mjs" --check || exit 2
-[ -d "$APP/public/looks" ] || { echo "gate: $APP has no looks' pictures (public/looks)" >&2; exit 2; }
+API="$(grep -o 'connect-src [^;"]*' "$APP/public/index.html" | head -1 | awk '{print $NF}')"
+PIC="looks/$LANG_/$(node -p "Object.keys(require('$ROOT/web/src/v2/home/builder/pictures.json').looks)[0]").webp"
+if ! curl -sf "$API/$PIC" | cmp -s - "$ROOT/web/public/$PIC"; then
+  echo "gate: $API/$PIC is not this code's picture (the server has not this build: see above)" >&2
+  exit 2
+fi
 mkdir -p "$OUT"
 
 # the pids of a simulator's processes (its launchd_sim and all under it), by its UDID

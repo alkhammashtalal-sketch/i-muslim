@@ -26,6 +26,12 @@ const OUT = path.join(WEB, 'public/looks')
 const W = 430
 const H = 645
 const DPR = 432 / 430
+/** The picture's width and WebP quality: the app folder's budget (budget-0072-add160) holds 224 of them in the iPhone's
+ *  headroom; PIC_TRIAL="288:0.6,324:0.7" prints the bytes each choice would take, writing nothing. */
+const PIC_W = Number(process.env.PIC_W ?? 432)
+const PIC_Q = Number(process.env.PIC_Q ?? 0.75)
+const TRIAL = process.env.PIC_TRIAL ? process.env.PIC_TRIAL.split(',').map((t) => t.split(':').map(Number) as [number, number]) : null
+const trial: Record<string, number> = {}
 const DAY = '2026-12-16T09:10:00+03:00'
 const looks = HOME_LOOKS.filter((l) => (NEW_LOOKS as readonly string[]).includes(l))
 const only = process.env.LANGS ? process.env.LANGS.split(',') : null
@@ -72,16 +78,28 @@ async function main() {
       await page.addStyleTag({ content: '.v2-nav { display: none !important; }' })
       await page.clock.runFor(1500)
       const png = await page.screenshot({ clip: { x: 0, y: 0, width: W, height: H }, animations: 'disabled', caret: 'hide' })
-      const webp = await page.evaluate(async (b64) => {
-        const img = new Image()
-        img.src = `data:image/png;base64,${b64}`
-        await img.decode()
-        const c = document.createElement('canvas')
-        c.width = img.naturalWidth
-        c.height = img.naturalHeight
-        c.getContext('2d')!.drawImage(img, 0, 0)
-        return c.toDataURL('image/webp', 0.75).split(',')[1]
-      }, png.toString('base64'))
+      const encode = (w: number, q: number) =>
+        page.evaluate(
+          async ([b64, w, q]) => {
+            const img = new Image()
+            img.src = `data:image/png;base64,${b64}`
+            await img.decode()
+            const c = document.createElement('canvas')
+            c.width = w
+            c.height = Math.round((img.naturalHeight * w) / img.naturalWidth)
+            const x = c.getContext('2d')!
+            x.imageSmoothingQuality = 'high'
+            x.drawImage(img, 0, 0, c.width, c.height)
+            return c.toDataURL('image/webp', q).split(',')[1]
+          },
+          [png.toString('base64'), w, q] as const,
+        )
+      if (TRIAL) {
+        for (const [w, q] of TRIAL) trial[`${w}@${q}`] = (trial[`${w}@${q}`] ?? 0) + Buffer.from(await encode(w, q), 'base64').length
+        await page.close()
+        continue
+      }
+      const webp = await encode(PIC_W, PIC_Q)
       const buf = Buffer.from(webp, 'base64')
       fs.writeFileSync(path.join(OUT, lang, `${look}.webp`), buf)
       bytes += buf.length
@@ -91,12 +109,16 @@ async function main() {
     console.log(`looks-pictures: ${lang} done`)
   }
   await browser.close()
+  if (TRIAL) {
+    for (const [k, n] of Object.entries(trial)) console.log(`looks-pictures trial ${k}: ${n} bytes for ${langs.length} languages, ${Math.round((n * 32) / langs.length)} for 32`)
+    return
+  }
   const all = LANGS.map((l) => l.code).filter((c) => looks.every((k) => fs.existsSync(path.join(OUT, c, `${k}.webp`))))
   const manifest = {
     _about: 'The pictures of «التصاميم الجاهزة» (Talal 16 Dec §1.2 option (c)): web/public/looks/<lang>/<look>.webp, drawn by web/scripts/looks-pictures.ts from the code whose fingerprint is `sources` (looks-pictures-hash.mjs); `looks` each look’s parts when drawn (a look drawn with other parts is drawn live).',
     sources: sourcesHash(),
     day: DAY,
-    size: [Math.round(W * DPR), Math.round(H * DPR)],
+    size: [PIC_W, Math.round((H * DPR * PIC_W) / Math.round(W * DPR))],
     langs: all,
     looks: Object.fromEntries(looks.map((l) => [l, Object.values(lookOf(l).skins).join(',')])),
   }

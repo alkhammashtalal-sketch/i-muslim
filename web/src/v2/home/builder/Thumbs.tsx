@@ -8,6 +8,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { usePlace } from '../../daily/place'
 import type { LookDef } from '../sections/registry'
+import { pictureNow, pictureUrl } from './look-pictures'
 import PICTURES from './pictures.json'
 import './thumbs.css'
 
@@ -45,13 +46,30 @@ const keyOf = (def: LookDef, section: string, lang: string, city: string) => `${
 /** One picture: the section of the look `def`'s page ('page': the page from its top), scaled to `w`×`h`. Used by the
  *  builder's options (with builder/model.ts defOf) and by «مظهر يومك»'s looks and entry card (LookSettings.tsx). */
 export function Thumb(p: { def: LookDef; section: string; lang: string; w: number; h: number }) {
-  const src = pictureOf(p.def, p.section, p.lang)
-  return src ? (
-    <span className="bd-thumb is-ready is-pic" style={{ width: p.w, height: p.h }} data-thumb="ready" aria-hidden="true">
-      <img className="bd-thumb-img" src={src} alt="" draggable={false} />
+  const path = pictureOf(p.def, p.section, p.lang)
+  const [failed, setFailed] = useState<string | null>(null)
+  return path && failed !== path ? <PicThumb key={path} path={path} w={p.w} h={p.h} onFail={() => setFailed(path)} /> : <LiveThumb {...p} />
+}
+
+/** A ready look's kept picture (look-pictures.ts): at once on the web, from the device or the server on the phones;
+ *  if it cannot come, `onFail` and the look is drawn live. */
+function PicThumb({ path, w, h, onFail }: { path: string; w: number; h: number; onFail: () => void }) {
+  const [url, setUrl] = useState(() => pictureNow(path))
+  useEffect(() => {
+    if (url) return
+    let on = true
+    pictureUrl(path).then(
+      (u) => on && setUrl(u),
+      () => on && onFail(),
+    )
+    return () => {
+      on = false
+    }
+  }, [path]) // eslint-disable-line react-hooks/exhaustive-deps
+  return (
+    <span className={`bd-thumb is-pic${url ? ' is-ready' : ''}`} style={{ width: w, height: h }} data-thumb={url ? 'ready' : 'wait'} aria-hidden="true">
+      {url && <img className="bd-thumb-img" src={url} alt="" draggable={false} onError={onFail} />}
     </span>
-  ) : (
-    <LiveThumb {...p} />
   )
 }
 

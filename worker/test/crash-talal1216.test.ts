@@ -146,6 +146,19 @@ describe('Thumbs: the ready looks are kept pictures in the reader’s language; 
     const other = { ...lookOf(look as never), skins: { ...lookOf(look as never).skins, hero: 'another-hero' } }
     expect(pictureOf(other as never, 'page', 'ur')).toBeNull()
   })
+  it('neither app carries them (no room under either folder limit): the phones fetch the reader’s language’s once and keep them; else drawn live', async () => {
+    expect(read('web/vite.config.ts')).toMatch(/for \(const f of NATIVE_DROPPED_ICONS\)[^\n]*\n(?:\s*\/\/[^\n]*\n)*\s*fs\.rmSync\(path\.resolve\(outDir, 'looks'\), \{ recursive: true, force: true \}\)/)
+    const lp = read('web/src/v2/home/builder/look-pictures.ts')
+    expect(lp).toMatch(/fetch\(`\$\{API_BASE\}\$\{path\}\?v=\$\{PICTURES\.sources\}`/)
+    expect(lp).toMatch(/image\\\/webp/)
+    expect(lp).toMatch(/deviceBlobStore\(\)/)
+    expect(lp).toMatch(/data:image\/webp;base64,/)
+    // the web: its own file, at once
+    const { pictureNow } = await import('../../web/src/v2/home/builder/look-pictures')
+    expect(pictureNow('/looks/ur/mihrab.webp')).toBe('/looks/ur/mihrab.webp')
+    expect(t).toMatch(/failed !== path \? <PicThumb[^:]*: <LiveThumb \{\.\.\.p\} \/>/)
+    expect(t).toMatch(/onError=\{onFail\}/)
+  })
   it('drawn live: the still is the shown part of the page, let go off screen, its own box with nothing moving inside', () => {
     expect(t).not.toMatch(/html: el\.innerHTML/)
     expect(t).toMatch(/const PAGE_SHOWN = 860/)

@@ -133,6 +133,9 @@ export default defineConfig(({ mode }) => {
       // mipmap), so these two leave the app's copy of public/. icon-512 stays (the lock screen's artwork,
       // src/quran/media-session.ts), and icon-192 and apple-touch-icon stay (index.html).
       for (const f of NATIVE_DROPPED_ICONS) fs.rmSync(path.resolve(outDir, 'icons', f), { force: true })
+      // The ready looks' pictures (Talal 16 Dec §1, src/v2/home/builder/look-pictures.ts, 5 MB): no room under either app
+      // folder's limit; the phones fetch the reader's language's from the server once and keep them.
+      fs.rmSync(path.resolve(outDir, 'looks'), { recursive: true, force: true })
       // The Android app's riwayat on request (add-on 0072-add160 §ب12; src/native/android/uthmani-paths.ts): the texts,
       // fonts and comparison files of the riwayat other than Hafs leave the Android app's copy (about 15 MB) and come
       // from the server when first opened. The iPhone app's build keeps them all, as before.

@@ -32,6 +32,7 @@
      bash scripts/ios-page-end-test.sh                     # إنهاء WebContent يدويًا: شاشة الإقلاع ثم الإعدادات بموضعها
      ```
      - النجاح: صفر «WebView process terminated»، وذروة WebContent تحت سقف الجهاز في السكربت، وكل مصغّر جاهز خلال ثانية ولا يرجع فارغًا.
+     - الصور لا يحملها التطبيق (لا مكان لها تحت حد المجلد): يجلبها الهاتف مرة من خادمه ويحفظها، فالبوابة تشترط أن يكون `next` منشورًا بهذا الكود، أو تُبنى نسخة الاختبار على معاينة محلية (`VITE_API_BASE=http://localhost:<المنفذ>`)، كما في رأس السكربت.
      - ثم يُبنى بناء الإصدار من جديد بلا `VITE_SKY_TEST` (الأرشيف يرفض بناء الاختبار).
 2. **رقم البناء:** `CURRENT_PROJECT_VERSION` و`MARKETING_VERSION` في `web/ios/App/App.xcodeproj`، ويفحصهما `worker/test/native-shell.test.ts`.
 3. **الويب للتطبيق:** في `web/`:
