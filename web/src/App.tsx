@@ -29,6 +29,7 @@ import { Welcome } from './v2/welcome/Welcome'
 import type { OfflineFound } from './offline-search/client'
 import offlineSearch from './config/offline-search.json'
 import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen'
+import { followsEnd, keepScrolls, keepSheet, pageReady, restoreScrolls, resumeAfterEnd, sayDrawn } from './native/page-resume'
 import { journeyWanted } from './native/defaults-boot'
 import { followPhoneTextSize } from './text-size'
 import { LangPicker } from './v2/lang/LangPicker'
@@ -297,12 +298,27 @@ export default function App() {
   useEffect(() => {
     turnsRef.current = turns
   }, [turns])
-  const [sheet, setSheet] = useState<SheetName>(null)
+  // After iOS ended the page's process (Talal 16 Dec §1.3, native/page-resume.ts): the sheet that was open, again.
+  const [sheet, setSheet] = useState<SheetName>(() => (resumeAfterEnd()?.sheet as SheetName) ?? null)
   const [building, setBuilding] = useState(false)
   // The welcome page (0048-add2): the first run, until «ابدأ»; and in the app on every launch on its home (Talal, 1
   // November 12:31, add-on 0072-add62 §1; v2/welcome/seen.ts); «صفحة الترحيب» in «عن التطبيق» shows it again. A
   // widget's, an alert's or a link's page opens without it.
-  const [welcome, setWelcome] = useState(launchWelcome)
+  // And the reload that follows an ended process puts back the screen the reader was on, without the welcome over it.
+  const [welcome, setWelcome] = useState(() => {
+    const l = launchWelcome()
+    return l !== 'first' && followsEnd() ? null : l
+  })
+  // The open sheet and the scrolls kept as the reader goes (this run only), put back after an ended process, and the
+  // page's first drawing told to the launch screen that covers that reload (AppViewController.swift).
+  useEffect(() => {
+    if (isNative()) keepSheet(sheet)
+  }, [sheet])
+  useEffect(() => {
+    if (!isNative()) return
+    keepScrolls()
+    sayDrawn(pageReady().then(() => restoreScrolls(resumeAfterEnd())))
+  }, [])
   // 1.4.0 «كل شيء يعمل من أول فتح»: the journey's own screen after «ابدأ» (v2/journey/Journey.tsx), never in place of the
   // welcome page or the first screen; nothing while DEFAULTS_LIVE is off (native/defaults-boot.ts)
   const [journey, setJourney] = useState(false)
