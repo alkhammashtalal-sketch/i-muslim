@@ -14,11 +14,12 @@ import { HAVE_ROWS, hadithPair, passageOut } from './helpers/worker-data'
 //           320 × 568 and 440 × 956. Measured on the screen's two side margins (8 pt each, where no text or button of
 //           the header stands), in 1 pt bands: an edge is a step of colour between the 3 pt above a row and the 3 pt
 //           under it that is sharp against the change inside them, or a flat side meeting a textured one (W,
-//           STEP_RATIO, grainJump). Moving, the page's own texts and cards are set aside first, so what is measured is
-//           the ground the area shows. On the section looks also: no veil or cap drawn over the area, at rest no mask,
-//           and once the page moves, the scroll's top faded by its mask (talal-1216 §2: «يتلاشى بقناع ناعم»). On the
-//           build before the change it fails on mihrab, codex1, codex2 and codex3 at rest (the strip, 19 pt) and on
-//           every section look moving (add263's veil, no mask).
+//           STEP_RATIO, grainJump). On the section looks moved, pixel for pixel: the status area above the fade is the
+//           look's own ground (the same screen with everything set aside but the page's paper or colour, its sky
+//           backdrop and the hero box: GROUND_ONLY), so a cover of any name fails; and on that ground with only what is
+//           drawn over the area, no edge where it ends. At rest nothing is drawn over the area. On the build before the
+//           change it fails on mihrab, codex1, codex2 and codex3 at rest (the strip, 19 pt) and on every section look
+//           moving (add263's veil).
 //   rule 2  «لا كرت داخل كرت»: in each section of the home, at most one frame layer: no framed box (a border, a ring of
 //           box-shadow, a framing ::before/::after, or its own ground with round corners) holding another framed box
 //           that fills most of it and shows its own edge inside it. The Name of the day is checked folded and open.
@@ -151,6 +152,60 @@ async function bands(page: Page, png: Buffer, dpr: number, margin: number) {
   )
 }
 
+/** Everything set aside but the grounds a section look is drawn on: the page (its paper or colour), its sky backdrop
+ *  and the hero box, each its own background only. */
+const GROUND_ONLY = `body * { visibility: hidden !important }
+.mh-page, .mh-page > .g1-backdrop, .mh-page > .g2-backdrop, [data-testid=mihrab-hero-box] { visibility: visible !important }
+:is(.mh-page > .g1-backdrop, .mh-page > .g2-backdrop, [data-testid=mihrab-hero-box]) * { visibility: hidden !important }`
+
+/** The status area and 8 pt under it, with `css` added for the shot (through the CSSOM: the app's CSP refuses a
+ *  <style> written into the page). */
+async function shoot(page: Page, sz: (typeof SIZES)[number], css: string) {
+  if (css)
+    await page.evaluate((css) => {
+      const sh = new CSSStyleSheet()
+      sh.replaceSync(css)
+      document.adoptedStyleSheets = [...document.adoptedStyleSheets, sh]
+    }, css)
+  const png = await page.screenshot({ clip: { x: 0, y: 0, width: sz.w, height: sz.top + 8 }, animations: 'disabled', caret: 'hide' })
+  if (css) await page.evaluate(() => (document.adoptedStyleSheets = document.adoptedStyleSheets.slice(0, -1)))
+  return png
+}
+
+/** How far two shots are apart in their rows above `rows` pt: the mean and the 99th percentile of the largest channel's
+ *  difference per pixel. */
+async function apart(page: Page, a: Buffer, b: Buffer, dpr: number, rows: number) {
+  return page.evaluate(
+    async ([a, b, dpr, rows]) => {
+      const load = (src: string) => new Promise<HTMLImageElement>((ok, ko) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, onerror: ko, src }))
+      const [A, B] = await Promise.all([load(a), load(b)])
+      const W = A.naturalWidth
+      const H = Math.max(1, Math.round(rows * dpr))
+      const px = (im: HTMLImageElement) => {
+        const c = Object.assign(document.createElement('canvas'), { width: W, height: H })
+        const g = c.getContext('2d', { colorSpace: 'srgb' })!
+        g.drawImage(im, 0, 0)
+        return g.getImageData(0, 0, W, H).data
+      }
+      const da = px(A)
+      const db = px(B)
+      const hist = new Array(256).fill(0)
+      let sum = 0
+      for (let i = 0; i < da.length; i += 4) {
+        const d = Math.max(Math.abs(da[i] - db[i]), Math.abs(da[i + 1] - db[i + 1]), Math.abs(da[i + 2] - db[i + 2]))
+        hist[d]++
+        sum += d
+      }
+      const n = da.length / 4
+      let acc = 0
+      let p99 = 0
+      for (let d = 0; d < 256; d++) if ((acc += hist[d]) >= 0.99 * n) { p99 = d; break }
+      return { mean: sum / n, p99 }
+    },
+    [`data:image/png;base64,${a.toString('base64')}`, `data:image/png;base64,${b.toString('base64')}`, dpr, rows] as const,
+  )
+}
+
 for (const sz of SIZES)
   for (const time of Object.keys(TIMES) as (keyof typeof TIMES)[])
     test(`rule 4: the status area of every look, ${sz.name}, ${time}`, async ({ browser }) => {
@@ -166,50 +221,36 @@ for (const sz of SIZES)
           await page.clock.runFor(400)
           await page.waitForTimeout(250)
           const at = `${look} @${y}`
-          if (section) {
-            // nothing drawn over the area from outside the scroll but the page's own ground under it
-            const over = await page.evaluate((top) => {
-              const out: string[] = []
-              for (const e of document.querySelectorAll<HTMLElement>('body *')) {
-                if (e.closest('main, .mh-ground, nav, [role=dialog]')) continue
-                const st = getComputedStyle(e)
-                if (!['fixed', 'absolute', 'sticky'].includes(st.position) || st.display === 'none' || st.visibility === 'hidden') continue
-                const r = e.getBoundingClientRect()
-                if (r.height < 1 || r.top > 1 || r.bottom < top / 2) continue
-                const painted = st.backgroundImage !== 'none' || !/rgba\(.*,\s*0\)$|transparent/.test(st.backgroundColor)
-                if (painted && parseFloat(st.opacity) > 0.05) out.push(`${e.tagName.toLowerCase()}.${String(e.className).split(' ')[0]}`)
-              }
-              // inside the scroll: a veil fixed at the top (add263's) is gone
-              for (const e of document.querySelectorAll<HTMLElement>('main [data-cover]')) if (getComputedStyle(e).display !== 'none') out.push(`[data-cover] ${e.className}`)
-              return out
-            }, sz.top)
-            if (over.length) bad.push(`${at}: drawn over the status area: ${over.join(', ')}`)
-            const mask = await page.evaluate(() => {
-              const s = document.querySelector<HTMLElement>('main.scroll')
-              if (!s) return 'none'
-              const st = getComputedStyle(s)
-              return (st.maskImage || (st as unknown as { webkitMaskImage: string }).webkitMaskImage || 'none') as string
-            })
-            if (y > 0 && !/gradient/.test(mask)) bad.push(`${at}: the page moved but its top is not faded (mask ${mask})`)
-            if (y === 0 && mask !== 'none') bad.push(`${at}: at rest the scroll is masked (${mask})`)
-          }
-          // what is measured is the area and 8 pt under it (where a veil or a strip ends). Moving, the page's own texts,
-          // cards and ornaments are set aside (they fade under the clock by design), so what is left is the page's
-          // ground (data-ground: its paper, its sky, the hero's lapis), the copy of it under the scroll, and whatever
-          // else is drawn there (a veil, a cap); through the CSSOM (the app's CSP refuses a <style> written into the page)
-          if (y > 0) {
-            if (section && !(await page.locator('main [data-ground]').count())) bad.push(`${at}: the page's ground is not marked (data-ground)`)
-            await page.evaluate(() => {
-              const sh = new CSSStyleSheet()
-              sh.replaceSync('main.scroll *:not([data-ground], [data-ground] *, :has([data-ground])) { visibility: hidden !important }')
-              document.adoptedStyleSheets = [...document.adoptedStyleSheets, sh]
-            })
-          }
-          const shot = await page.screenshot({ clip: { x: 0, y: 0, width: sz.w, height: sz.top + 8 }, animations: 'disabled', caret: 'hide' })
-          if (y > 0) await page.evaluate(() => (document.adoptedStyleSheets = document.adoptedStyleSheets.slice(0, -1)))
-          if (SHOTS) {
-            fs.mkdirSync(SHOTS, { recursive: true })
-            fs.writeFileSync(path.join(SHOTS, `top-${sz.name}-${time}-${look}-${y}.png`), shot)
+          // the section looks, moved: what the status area shows is the look's own ground, pixel for pixel, down to
+          // the fade (24 pt above the safe area's foot). The reference is the same screen with everything set aside but
+          // the grounds the look is drawn on (the page's paper or colour, its sky backdrop, the hero box), so any cover,
+          // under any name, inside the scroll or outside it, that is not that ground fails here (talal-1216 §2)
+          let shot: Buffer
+          if (section && y > 0) {
+            const shown = await shoot(page, sz, '')
+            const ground = await shoot(page, sz, GROUND_ONLY)
+            if (SHOTS) {
+              fs.mkdirSync(SHOTS, { recursive: true })
+              fs.writeFileSync(path.join(SHOTS, `top-${sz.name}-${time}-${look}-${y}.png`), shown)
+              fs.writeFileSync(path.join(SHOTS, `top-${sz.name}-${time}-${look}-${y}-ground.png`), ground)
+            }
+            // where the area is high enough to have room above the fade (not the SE's 20 pt)
+            if (sz.top - 24 >= 6) {
+              const d = await apart(page, shown, ground, sz.dpr, sz.top - 26)
+              test.info().annotations.push({ type: 'ground', description: `${at}: the area against the look's ground: mean ${d.mean.toFixed(2)}, 99th ${d.p99}` })
+              if (d.mean > 1.5 || d.p99 > 12) bad.push(`${at}: the status area is not the look's own ground (mean ${d.mean.toFixed(1)}, 99th percentile ${d.p99}, over 1.5 / 12)`)
+            }
+            // and what is drawn over the area, on the ground alone: no edge where it ends
+            shot = await shoot(page, sz, `${GROUND_ONLY}\n.mh-ground, .mh-ground * { visibility: visible !important }`)
+          } else {
+            // at rest, and the other looks moved: no edge in the area and 8 pt under it (where a veil or a strip
+            // ends); the other looks' own texts set aside while moving (their app bar stays, it is outside the scroll)
+            if (section && (await page.locator('.mh-ground:not([hidden])').count())) bad.push(`${at}: at rest, something drawn over the status area`)
+            shot = await shoot(page, sz, y > 0 ? 'main.scroll * { visibility: hidden !important }' : '')
+            if (SHOTS) {
+              fs.mkdirSync(SHOTS, { recursive: true })
+              fs.writeFileSync(path.join(SHOTS, `top-${sz.name}-${time}-${look}-${y}.png`), shot)
+            }
           }
           const b = await bands(page, shot, sz.dpr, 8)
           const most = (a: number[], b: number[]) => Math.max(...[0, 1, 2].map((c) => Math.abs(a[c] - b[c])))
@@ -235,16 +276,21 @@ for (const sz of SIZES)
     })
 
 /** Ornaments drawn as frames on purpose, named (not a card): a button or a pill, the tiles' glow, the prayer table's
- *  ruled cells (the table's own rules inside its frame), the qibla's medal, the shamsa. */
-const ORNAMENTS = ['button', '.wc-pill', '.mh-btn', '.wc-fold', '.wc-shamsa', '.nc-btn', '.yd-add', '.sc-arrange', '.tile-glow', '.mh-cells']
+ *  ruled cells (the table's own rules inside its frame), the qibla's medal, the shamsa. A card that is a button (the
+ *  folded Name, Talal's images 05 and 08) is a card, not a button. */
+const ORNAMENTS = ['button:not(.wc, .yd-kc)', '.wc-pill', '.mh-btn', '.wc-fold', '.wc-shamsa', '.nc-btn', '.yd-add', '.sc-arrange', '.tile-glow', '.mh-cells']
 /** What other sections still draw (§7 rule 2 over the whole home), each with what owns it; a finding listed here that
  *  no longer occurs fails the run, so the list is taken off as each is mended. */
-const OUTSIDE_5 = 'talal-1216 §7 rule 2, outside §5 (the Name): the sky looks\' «الصلاة القادمة», the glass card with its label holding the paper card (the board\'s «glass with the paper inside»); for the coordinator'
-const KNOWN: Record<string, string> = {
-  'sky1 section[mihrab-card-nextPrayer].g1-glass.g1-card > a[yd-nextPrayer].wc.wc-prayer': OUTSIDE_5,
-  'sky2 div.g2-glass.g2-card > a[yd-nextPrayer].wc.wc-prayer': OUTSIDE_5,
-  'sky3 div.g2-glass.g2-card > a[yd-nextPrayer].wc.wc-prayer': OUTSIDE_5,
-}
+const OUTSIDE_5 = 'talal-1216 §7 rule 2, outside §5 (the Name): the sky looks\' section cards («الصلاة القادمة», the Qudsi, the verse, the hadith), the glass card with its label holding the paper card (the board\'s «glass with the paper inside», Talal\'s image 08 under the Name); for the coordinator'
+/** Each listed by look and pattern (which of a look's section cards are drawn depends on the hour and on what the
+ *  page has drawn so far): a finding of that look matching it is known, and each must still be found once. */
+const KNOWN: { look: string; re: RegExp; owner: string }[] = [
+  { look: 'sky1', re: /^section\[mihrab-card-\w+\]\.g1-glass\.g1-card > (a|button)\[[\w-]+\]\.wc\./, owner: OUTSIDE_5 },
+  { look: 'sky2', re: /^div\.g2-glass\.g2-card > (a|button)\[[\w-]+\]\.wc\./, owner: OUTSIDE_5 },
+  { look: 'sky3', re: /^div\.g2-glass\.g2-card > (a|button)\[[\w-]+\]\.wc\./, owner: OUTSIDE_5 },
+]
+const matches = (n: (typeof KNOWN)[number], k: string) => k.startsWith(`${n.look} `) && n.re.test(k.slice(n.look.length + 1))
+const known = (k: string) => KNOWN.some((n) => matches(n, k))
 
 type Pair = { look: string; state: string; outer: string; inner: string; name: boolean }
 async function cardInCard(page: Page, look: string, state: string): Promise<Pair[]> {
@@ -326,7 +372,7 @@ for (const time of Object.keys(TIMES) as (keyof typeof TIMES)[])
     const named = found.filter((f) => f.name)
     expect(named.map((f) => `${f.state} ${key(f)}`), 'the Name: one card in every look, folded and open').toEqual([])
     const other = [...new Set(found.filter((f) => !f.name).map(key))]
-    expect(other.filter((k) => !(k in KNOWN)), 'a card in a card not listed in KNOWN').toEqual([])
-    const live = Object.keys(KNOWN).filter((k) => (HOME_LOOKS as readonly string[]).includes(k.split(' ')[0]))
-    expect(live.filter((k) => !other.includes(k)), 'listed in KNOWN but no longer found').toEqual([])
+    expect(other.filter((k) => !known(k)), 'a card in a card not listed in KNOWN').toEqual([])
+    const live = KNOWN.filter((n) => (HOME_LOOKS as readonly string[]).includes(n.look))
+    expect(live.filter((n) => !other.some((k) => matches(n, k))).map((n) => `${n.look} ${n.re}`), 'listed in KNOWN but no longer found').toEqual([])
   })
