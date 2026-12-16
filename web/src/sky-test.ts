@@ -9,10 +9,12 @@
 //   - with `settings`, those settings too (the look and the qibla mark, sky-0072 v11), and with `probe`, the device
 //     measurements of sky-probe.ts once the app has started, each step logged as «SKYPROBE <mark> <json>»;
 //   - with `scroll`, the screen moved down that many pixels once its page has drawn (add-on 0072-add283: the paper of
-//     «هو الله» further down the page, as the reader sees it scrolling).
+//     «هو الله» further down the page, as the reader sees it scrolling);
+//   - with `thumbs`, the memory gate of the looks' previews (thumbs-probe.ts; scripts/ios-memory-gate.sh).
 import type { ProbeOpts } from './sky-probe'
+import type { ThumbsProbeOpts } from './thumbs-probe'
 import { deviceStorage } from './storage/device'
-type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number }
+type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; thumbs?: ThumbsProbeOpts }
 
 export async function applySkyTest() {
   let t: SkyTest
@@ -37,6 +39,13 @@ export async function applySkyTest() {
     const probe = t.probe
     setTimeout(() => {
       void import('./sky-probe').then((m) => m.skyProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), probe))
+    }, 0)
+  }
+  if (t.thumbs) {
+    // the memory gate of «التصاميم الجاهزة» (thumbs-probe.ts, scripts/ios-memory-gate.sh; Talal 16 Dec §1)
+    const thumbs = t.thumbs
+    setTimeout(() => {
+      void import('./thumbs-probe').then((m) => m.thumbsProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), thumbs))
     }, 0)
   }
   if (t.textScale) document.documentElement.style.setProperty('font-size', t.textScale)
