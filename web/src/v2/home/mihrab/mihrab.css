@@ -68,6 +68,14 @@
 .mh-page.is-paper > .mh-bandrow {
   z-index: 3;
 }
+/* Talal 16 Dec 11:37 (topics/talal-1216-review.md §4, IMG 14): «وحتى الافتراضي أبغى أشيل الخطين الذهبية هذه اللي في
+ * الجنوب، ما أبغى فيه أي حدود». The default look draws no margin rules and no palmette hung on them at a band's end;
+ * nothing takes their place, the bands and the cards' frames stay as they are. The other paper looks keep theirs. */
+.mh-page.is-paper[data-look='mihrab']::before,
+.mh-page.is-paper[data-look='mihrab']::after,
+.mh-page[data-look='mihrab'] .mh-band-palm {
+  display: none;
+}
 
 /* ---- the home under this look: the hero's own header in place of the app's top bar, the page from the screen's top */
 :root[data-home-mihrab] .column > .topbar.v2,

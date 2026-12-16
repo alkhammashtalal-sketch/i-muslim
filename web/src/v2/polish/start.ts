@@ -35,6 +35,9 @@ function fadeBeforeBar() {
     }
     fade.classList.toggle('is-hidden', !n || n.classList.contains('is-hidden'))
     fade.classList.toggle('on-paper', !!document.querySelector('.mh-page.is-paper'))
+    // the fade's two gold rails continue the page's margin rules: none where the page draws none (talal-1216 §4)
+    const paper = document.querySelector<HTMLElement>('.mh-page.is-paper')
+    fade.classList.toggle('no-rails', !!paper && getComputedStyle(paper, '::before').display === 'none')
     if (n && n.offsetHeight) fade.style.setProperty('--pg1-bar', `${n.offsetHeight}px`)
     fitDays()
     fitHeads()
