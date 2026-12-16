@@ -492,6 +492,38 @@
 .cx1-panel-in {
   position: relative;
 }
+/* Talal 16 Dec 11:30 (topics/talal-1216-review.md §5, IMG 05 and 08): «كرت اسم الله جوا كرت ثاني … المفترض إن هو كرت
+ * واحد، تصميم موحد للكرت». The panel is the card: one frame (its gold line, drawn over the card's edge), one ground (the
+ * card's own sky over its paper), the medallion, «… من ٩٩ ✦ هو الله» and the witness row with its fold button inside.
+ * The card inside gives up its own box (corners, shadow, the 6 px inner rule) and fills the panel; the panel's padding
+ * goes to the card's sky, so the medallion stands where it stood. Folded and open, by day and at night. */
+.cx1-panel {
+  padding: 0;
+  box-shadow: none;
+}
+.cx1-panel::after {
+  content: '';
+  position: absolute;
+  z-index: 7;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1.5px #b8913f;
+  pointer-events: none;
+}
+.cx1-panel .wc,
+.cx1-panel .wc.yd-kc,
+.cx1-panel .wc.yd-kc.is-top,
+.cx1-panel .wc.is-top,
+.cx1-panel .wc-bottom {
+  border-radius: 0;
+  box-shadow: none;
+}
+.cx1-panel .wc::after {
+  display: none;
+}
+.cx1-panel .wc-namesky {
+  padding-top: calc(4px * var(--s) + 34px);
+}
 
 /* ---- the day's cards under their rubric and double rule */
 .mh-page .cx1-card {
