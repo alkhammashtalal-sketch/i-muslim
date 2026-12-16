@@ -1414,9 +1414,10 @@
 /* ---- Talal 16 Dec 11:36 (topics/talal-1216-review.md §2): no strip under the status bar, at rest or moving, in place
  * of add263 §2's veil. At rest the room above the hero (--mh-extra, the hero box's flat colour before) shows the hero
  * itself reflected at its top edge, so its lapis, lattice and sky run on unbroken (no copy of it: the engine's own
- * reflection). Moving, status-ground.ts lays the look's own grounds in a band as high as the status area, over the
- * page, its foot faded over 24 pt down to --f. */
-.is-home :is(.mh-hero-in, .cx1-hero-in, .c2-hero-in, .c3-hero-in) {
+ * reflection; the default look's hero is a composited layer already, its clouds moving). «المخطوطة المذهّبة ١» runs
+ * its sky on into the room instead (codex.css). Moving, status-ground.ts lays the look's own grounds in a band as high
+ * as the status area, over the page, its foot faded over 24 pt down to --f. */
+.is-home :is(.mh-hero-in, .c2-hero-in, .c3-hero-in) {
   -webkit-box-reflect: above;
 }
 /* app.css makes every child of .column position: relative (0,5,0) */

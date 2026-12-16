@@ -3,14 +3,15 @@
 // In place of add263's veil (lapis or paper, fixed, with its own edge): the look's own ground, the same image in its
 // place, over the page under the clock, its foot faded over 24 pt so what passes under the clock fades into it.
 // The ground is only the look's grounds, each painted once from its own computed background (no copy of the page): the
-// page's paper or colour, the look's sky backdrop (its gradient), the hero box's ground (its lapis or colour). They sit
+// page's paper or colour and its margin rules, the sky backdrop (its gradient), the hero box's ground. They sit
 // in a band as high as the status area, scrolled with the page (the band's own scroll offset, set once a frame). The
 // fade's line comes down with the page from the screen's top to the safe area's foot, so nothing changes at rest and
 // nothing jumps at the first pixel.
 // Nothing is drawn under the clock that is not the page's own (the 13 December rule, topics/header-safe-area.md).
 // The room above the hero at rest is mihrab.css's (the hero reflected, talal-1216 §2).
 
-const KEYS = ['backgroundColor', 'backgroundImage', 'backgroundSize', 'backgroundPosition', 'backgroundRepeat'] as const
+const KEYS = ['background-color', 'background-image', 'background-size', 'background-position', 'background-repeat']
+const RULE = [...KEYS, 'box-sizing', 'border-left', 'border-right', 'box-shadow']
 
 /** Under the status bar, over the scroll: the look's ground at the scroll's place, shown once the page moves. */
 export function watchStatusGround(page: HTMLElement): () => void {
@@ -31,19 +32,29 @@ export function watchStatusGround(page: HTMLElement): () => void {
   /** The grounds, from their sources' places in the scroll (read once, and again when the page is resized). */
   const lay = () => {
     const y0 = sc.scrollTop
-    const srcs = [page, page.querySelector(':scope > .g1-backdrop, :scope > .g2-backdrop'), page.querySelector('[data-testid=mihrab-hero-box]')]
-    inner.replaceChildren(
-      ...srcs.flatMap((s) => {
-        if (!(s instanceof HTMLElement)) return []
-        const cs = getComputedStyle(s)
-        if (cs.backgroundImage === 'none' && /rgba\(.*,\s*0\)|transparent/.test(cs.backgroundColor)) return []
-        const r = s.getBoundingClientRect()
-        const g = document.createElement('div')
-        for (const k of KEYS) g.style[k] = cs[k]
-        Object.assign(g.style, { left: `${r.left}px`, top: `${r.top + y0}px`, width: `${r.width}px`, height: `${r.height}px` })
-        return [g]
-      }),
-    )
+    const P = page.getBoundingClientRect()
+    /** One ground: `cs`'s background (and for a margin rule its lines) over the box at x, y (in the scroll), w × h. */
+    const ground = (cs: CSSStyleDeclaration, x: number, y: number, w: number, h: number, keys: readonly string[]) => {
+      const g = document.createElement('div')
+      for (const k of keys) g.style.setProperty(k, cs.getPropertyValue(k))
+      Object.assign(g.style, { left: `${x}px`, top: `${y}px`, width: `${w}px`, height: `${h}px` })
+      return g
+    }
+    const out: HTMLElement[] = []
+    for (const s of [page, page.querySelector(':scope > .g1-backdrop, :scope > .g2-backdrop'), page.querySelector('[data-testid=mihrab-hero-box]')]) {
+      if (!(s instanceof HTMLElement)) continue
+      const cs = getComputedStyle(s)
+      if (cs.backgroundImage === 'none' && /rgba\(.*,\s*0\)|transparent/.test(cs.backgroundColor)) continue
+      const r = s.getBoundingClientRect()
+      out.push(ground(cs, r.left, r.top + y0, r.width, r.height, KEYS))
+    }
+    // the paper's margin rules (the page's ::before and ::after), over its ground as on the page
+    for (const p of ['::before', '::after']) {
+      const ps = getComputedStyle(page, p)
+      if (ps.content === 'none' || ps.display === 'none' || ps.position !== 'absolute') continue
+      out.push(ground(ps, P.left + parseFloat(ps.left), P.top + y0 + parseFloat(ps.top), parseFloat(ps.width), parseFloat(ps.height), RULE))
+    }
+    inner.replaceChildren(...out)
     laid = true
   }
   let shown = false

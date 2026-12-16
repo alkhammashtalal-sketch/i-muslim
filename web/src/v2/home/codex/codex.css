@@ -29,6 +29,24 @@
   overflow: hidden;
   background: linear-gradient(180deg, #27529a 0%, #3a68b0 26%, #5d89c6 48%, #8eb0d9 66%, #c6d3df 80%, #e9dcc0 92%);
 }
+/* Talal 16 Dec 11:36 (topics/talal-1216-review.md §2): no strip over the hero at rest. The room above it (--mh-extra,
+ * under the clock) is the sky itself: the sky's ground mirrored at its top edge (its own gradient, by day or by night)
+ * and its clouds running on into it, clipped by the hero's box (no reflection: that made the hero and the section
+ * under it composited layers, +3 screens of layer area). The sides and the foot clip as before. */
+.is-home .cx1-hero-in,
+.is-home .cx1-sky {
+  overflow: clip visible;
+}
+.is-home .cx1-sky::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 100%;
+  height: 520px;
+  background: inherit;
+  transform: scaleY(-1);
+}
 .cx1-cl {
   position: absolute;
   pointer-events: none;
