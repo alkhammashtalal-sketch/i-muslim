@@ -1076,8 +1076,19 @@
 .mh-page.is-paper .mh-body .home-sections {
   margin: 14px 24px 0;
 }
-.mh-page.is-paper .mh-body .yd-add {
-  margin-top: 14px;
+/* talal-1216 §6.2 (Talal 16 December, picture 09): «+ أضف كرتًا» sat flush under the Quran and library tiles on the sky
+ * looks, and those tiles with «مسار البداية» ran from the screen's edge to its edge. In every look of this page: 16 px
+ * above the pill, and the three at the side margin of the cards above them (the glass cards' 18 px on the sky, 16 px in
+ * «مسار الشمس بألوانها»; the paper keeps its 24 px inside the margin rules). Their own drawing is unchanged. */
+.mh-page .mh-body .yd-add {
+  margin-top: 16px;
+}
+.mh-page:not(.is-paper) .mh-body .home-sections {
+  margin: 16px 18px 0;
+}
+/* «مسار الشمس بألوانها» sets its cards 16 px in (sky3.css) */
+.mh-page[data-skins~='sky-page3'] .mh-body .home-sections {
+  margin-inline: 16px;
 }
 
 /* ---- the Name in its lobed niche, night inside. Add-on 0072-add263 §2: the card sits wholly inside the niche's night,
