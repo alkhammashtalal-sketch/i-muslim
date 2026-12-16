@@ -98,8 +98,11 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     expect(read('web/src/listen/Listen.tsx')).toMatch(/if \(import\.meta\.env\.VITE_POLISH_ASK === 'on'\) Object\.assign\(ListenAyah/)
   })
   it('nothing on the /api/ask path of the Worker changes (client only)', () => {
-    const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim()
-    expect(changed).toBe('')
+    // the one file outside the ask path that may change: the interface strings the Worker translates for the world
+    // languages (the looks removed and renamed by Talal's word of 16 December, talal-1216-review.md §3)
+    const ALLOWED = ['worker/src/config/anylang-ui-source.json']
+    const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
+    expect(changed.filter((f) => !ALLOWED.includes(f))).toEqual([])
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: the answer, the referral, the disputed matter, the apology and the ayah's recitation render as on ramadan-148`, () => {
