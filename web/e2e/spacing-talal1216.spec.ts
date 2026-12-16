@@ -2,6 +2,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { HOME_LOOKS } from '../src/v2/home/sky/look'
+import { SUGGESTIONS } from '../src/config/suggestions'
+import { ASK_MORE } from '../src/config/suggestions-more'
 import { namesRoute } from './names-stub'
 
 // Talal's review of 16 December 2026, §7 rule 3 (relay/w1/topics/talal-1216-review.md): «لا تلاصق ولا قص», measured on
@@ -11,8 +13,10 @@ import { namesRoute } from './names-stub'
 //          text and icon), so a 44 px touch area around an icon is not taken for the icon;
 //   clip   a text, a button (and what it paints: a card's fold mark) or a picture cut by an ancestor that clips
 //          (overflow hidden or clip, contain paint; a scrolling box and an ellipsis are meant), more than 1 px;
-//   ink    the letters of a question box (its text or its placeholder, with «أ» and «إ») higher than the box: the
-//          hamza of «أ» cut into «آ» (§6.3), by the font's own metrics (canvas measureText) in the box's line;
+//   ink    the letters of a question box higher than the box: its text, its placeholder and every question it may
+//          rotate through (SUGGESTIONS and ASK_MORE), with every mark (hamza above and below, madda, shadda, dagger alif,
+//          each haraka and tanwin, «الله»), by the font's own metrics (canvas measureText) in the box's line (§6.3:
+//          the hamza of «أ» cut into «آ»);
 //   edge   a card (a painted box with a radius, a border or a shadow) touching the screen's side, unless it is named
 //          full-bleed (data-full-bleed) or is the page's own ornament (DECOR).
 // A finding not in spacing-talal1216-known.json (each with its reason) fails the test; SPACING_OUT writes them all.
@@ -41,7 +45,7 @@ const KNOWN: { kind: string; look?: string; has: string; why: string }[] = (() =
 })()
 
 /** Runs in the page: the findings on screen now. */
-function scan(o: { at: number; decor: string; top: number; bottom: number }) {
+function scan(o: { at: number; decor: string; top: number; bottom: number; asks: string[] }) {
   const W = innerWidth
   const H = innerHeight
   const out: { kind: string; at: number; detail: string }[] = []
@@ -186,22 +190,30 @@ function scan(o: { at: number; decor: string; top: number; bottom: number }) {
 
   // ink: a question box's letters inside its box (the font's metrics, the box's line)
   const cv = document.createElement('canvas').getContext('2d')!
+  // every mark, each on the tallest letter (lam): the hamza forms and madda, each haraka and tanwin, sukun, shadda,
+  // the dagger alif, and «الله» (the fonts draw its shadda and dagger alif themselves)
+  const MARKS = ['أ', 'إ', 'آ', 'ؤ', 'ئ', 'لَ', 'لُ', 'لِ', 'لً', 'لٌ', 'لٍ', 'لْ', 'لّ', 'لٰ', 'الله']
   for (const e of document.querySelectorAll<HTMLTextAreaElement | HTMLInputElement>('textarea, input[type=text], input[type=search], input:not([type])')) {
     const r = e.getBoundingClientRect()
     if (!shown(e) || !onScreen(r)) continue
     const text = e.value || e.placeholder
-    if (!text) continue
     const s = getComputedStyle(e)
     cv.font = `${s.fontStyle} ${s.fontWeight} ${s.fontSize} ${s.fontFamily}`
-    // with «أ» and «إ» added: the box rotates its questions (reduced motion holds one), so it must hold the tallest
-    // letters any of them has, not only the one shown
-    const m = cv.measureText(`${text} أإ`)
+    // the box rotates its questions (reduced motion holds one), so it must hold the tallest letters and marks of any
+    let m = cv.measureText(text || 'ا')
+    let worst = text
+    for (const q of [...o.asks, ...MARKS]) {
+      const x = cv.measureText(q)
+      if (x.actualBoundingBoxAscent <= m.actualBoundingBoxAscent) continue
+      m = x
+      worst = q
+    }
     const face = m.fontBoundingBoxAscent + m.fontBoundingBoxDescent
     const lh = s.lineHeight === 'normal' ? face : parseFloat(s.lineHeight)
     const top = r.top + parseFloat(s.borderTopWidth)
     const baseline = top + parseFloat(s.paddingTop) + (lh - face) / 2 + m.fontBoundingBoxAscent - e.scrollTop
     const over = top - (baseline - m.actualBoundingBoxAscent)
-    if (over > 0.5) out.push({ kind: 'ink', at: o.at, detail: `${name(e)}: «${text.slice(0, 20)}» rises ${over.toFixed(1)} px above its box (${s.fontFamily.split(',')[0]} ${s.fontSize})` })
+    if (over > 0.2) out.push({ kind: 'ink', at: o.at, detail: `${name(e)}: «${worst.slice(0, 20)}» rises ${over.toFixed(1)} px above its box (${s.fontFamily.split(',')[0]} ${s.fontSize})` })
   }
 
   // edge: a card on the screen's side
@@ -252,6 +264,8 @@ const looks = pick([...HOME_LOOKS], process.env.SPACING_LOOKS)
 const sizes = SIZES.filter((s) => pick(SIZES.map((x) => x.name), process.env.SPACING_SIZES).includes(s.name))
 const times = pick(['day', 'night'], process.env.SPACING_TIMES) as (keyof typeof TIMES)[]
 const OUT = process.env.SPACING_OUT
+/** Every question an Arabic question box may show (the home is opened in Arabic). */
+const ASKS = [...new Set([...SUGGESTIONS.ar, ...ASK_MORE.ar])]
 
 for (const look of looks)
   for (const size of sizes)
@@ -274,7 +288,7 @@ for (const look of looks)
           for (const at of stops) {
             await scroller.evaluate((e, at) => ((e as HTMLElement).scrollTop = at), at)
             await page.waitForTimeout(200)
-            found.push(...((await page.evaluate(scan, { at, decor: DECOR, top: size.top, bottom: size.bottom })) as Finding[]))
+            found.push(...((await page.evaluate(scan, { at, decor: DECOR, top: size.top, bottom: size.bottom, asks: ASKS })) as Finding[]))
           }
           // every card that opens, opened in turn (§6.1: the fold button of an open card), its head and what follows
           const folded = await page.evaluate(() => [...document.querySelectorAll('button.yd-kc[data-state=folded][data-testid]')].map((e) => e.getAttribute('data-testid')!))
@@ -294,7 +308,7 @@ for (const look of looks)
             for (const at of [Math.max(0, top), Math.max(0, top) + Math.floor(size.h / 2)]) {
               await scroller.evaluate((e, at) => ((e as HTMLElement).scrollTop = at), at)
               await page.waitForTimeout(200)
-              found.push(...((await page.evaluate(scan, { at: -1, decor: DECOR, top: size.top, bottom: size.bottom })).map((f) => ({ ...f, detail: `${f.detail} (${id} open)` })) as Finding[]))
+              found.push(...((await page.evaluate(scan, { at: -1, decor: DECOR, top: size.top, bottom: size.bottom, asks: ASKS })).map((f) => ({ ...f, detail: `${f.detail} (${id} open)` })) as Finding[]))
             }
           }
         } finally {

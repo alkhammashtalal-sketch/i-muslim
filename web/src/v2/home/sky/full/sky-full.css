@@ -774,6 +774,13 @@
   font-weight: 400;
   line-height: 1.5;
   color: #2a1e14;
+  /* talal-1216 review: room for Amiri's marks over the line (the hamza +0.4 px and «الله» +2.4 px were cut, a tanwin
+   * over a lam 6 px); the margin and the least height moved by as much, and AskCard's fit leaves that room out
+   * (--ask-ink-room), so the text and the card stay where they were (the first screen is locked) */
+  --ask-ink-room: 1;
+  min-height: calc(2.75rem + 0.4em);
+  margin-top: -0.4em;
+  padding-top: 0.4em;
 }
 :root[data-look='sky'] .ask-card textarea::placeholder {
   color: #6b5a45;
