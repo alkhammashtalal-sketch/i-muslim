@@ -71,16 +71,24 @@ for (const lang of ['en', 'ur']) {
     const pics = await sheet.locator('img').evaluateAll((l) => l.map((i) => (i as HTMLImageElement).getAttribute('src') ?? ''))
     for (const src of pics) expect(src, src).not.toMatch(/thumb-(mihrab|codex\d|sky\d)\.webp/)
     for (const sel of ['[data-testid=build-entry]', '[data-testid=home-look-mine]', ...NEW.map((id) => `[data-testid=home-look-${id}]`)]) {
-      // no picture in its place (the drawing's own page may hold the skin's art: never a preview picture)
-      await expect(page.locator(`${sel} img:not(.bd-thumb-in img)`), sel).toHaveCount(0)
+      // no picture in its place but the look's own, drawn in the reader's language (Talal 16 Dec §1.2, option (c):
+      // web/public/looks/<lang>/<look>.webp; the drawing's own page may hold the skin's art)
+      const own = (await page.locator(`${sel} img:not(.bd-thumb-in img)`).evaluateAll((l) => l.map((i) => (i as HTMLImageElement).getAttribute('src') ?? ''))).filter((s) => !s.startsWith(`/looks/${lang}/`))
+      expect(own, sel).toEqual([])
       await ready(page, sel)
       const srcs = await page.locator(`${sel} img`).evaluateAll((l) => l.map((i) => (i as HTMLImageElement).getAttribute('src') ?? ''))
       for (const src of srcs) expect(src, `${sel} ${src}`).not.toMatch(/\/sky\/thumb-/)
       expect(await outOfFrame(page, sel), sel).toEqual([])
     }
     await expect(page.locator('[data-testid=build-entry] [data-thumb=ready]')).toHaveCount(2)
-    // each drawing is the page in the reader's language: its header names the language, its date is in it
-    const still = page.locator('[data-testid=home-look-mihrab] .bd-thumb-in')
+    // «تصميمي» is drawn live (its parts are the reader's own): its still in the reader's language (a still is in the
+    // page only near the screen)
+    await ready(page, '[data-testid=home-look-mine]')
+    await expect(page.locator('[data-testid=home-look-mine] .bd-thumb-in')).toHaveCount(1)
+    // a ready look is its picture in the reader's language
+    await expect(page.locator('[data-testid=home-look-mihrab] img.bd-thumb-img')).toHaveAttribute('src', `/looks/${lang}/mihrab.webp`)
+    // each live drawing is the page in the reader's language: its header names the language, its date is in it
+    const still = page.locator('[data-testid=home-look-mine] .bd-thumb-in')
     await expect(still).toHaveAttribute('class', /bd-thumb-in/)
     const text = (await still.textContent()) ?? ''
     const date = new Intl.DateTimeFormat(lang, { month: 'long' }).format(new Date(`${DAY}T12:00:00+03:00`))
@@ -88,18 +96,16 @@ for (const lang of ['en', 'ur']) {
     expect(text).toContain(NAMES[lang])
     if (lang === 'en') {
       // the hero's own lines (the city, the dates, the header) carry no Arabic letter in English
-      const hero = (await page.locator('[data-testid=home-look-mihrab] .bd-thumb-in .mh-date').allTextContents()).join(' ')
+      const hero = (await page.locator('[data-testid=home-look-mine] .bd-thumb-in .mh-date').allTextContents()).join(' ')
       expect(hero).not.toMatch(ARABIC_ONLY)
     }
   })
 }
 
-test('ar: the looks are drawn live too, in Arabic', async ({ page }) => {
+test('ar: the looks are their Arabic pictures', async ({ page }) => {
   await open(page, 'ar')
   await ready(page, '[data-testid=home-look-codex1]')
-  const ar = (await page.locator('[data-testid=home-look-codex1] .bd-thumb-in').textContent()) ?? ''
-  expect(ar).toMatch(ARABIC_ONLY)
-  await expect(page.locator('[data-testid=home-look-codex1] img:not(.bd-thumb-in img)')).toHaveCount(0)
+  await expect(page.locator('[data-testid=home-look-codex1] img.bd-thumb-img')).toHaveAttribute('src', '/looks/ar/codex1.webp')
 })
 
 // The review's pairs: the earlier picture beside the live drawing, in Arabic, English and Urdu at 390.
