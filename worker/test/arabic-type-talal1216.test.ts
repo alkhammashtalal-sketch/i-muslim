@@ -4,8 +4,10 @@ import zlib from 'node:zlib'
 import { describe, expect, it } from 'vitest'
 import { SUGGESTIONS } from '../../web/src/config/suggestions'
 
-// Talal's review of 16 December 2026, §7 rule 6 (relay/w1/topics/talal-1216-review.md): no `letter-spacing` on Arabic
-// text, and a check of the hamza letters' shapes in the display fonts (§6.3: «آ ركان» in the ask box's large question).
+// A GUARD, not the proof of §6.3: it passes on c8f3c5830 too, and keeps what holds today from breaking. Talal's review
+// of 16 December 2026, §7 rule 6 (relay/w1/topics/talal-1216-review.md): no `letter-spacing` on Arabic text, and the
+// hamza letters of the display fonts each drawn as themselves. «آ ركان» itself (§6.3) was a box cutting the marks, not
+// the fonts: web/e2e/spacing-talal1216.spec.ts («ink») is the check that fails on c8f3c5830 and passes now.
 
 const ROOT = path.resolve(__dirname, '../..')
 const WEB = path.join(ROOT, 'web')
@@ -33,7 +35,7 @@ const ALLOWED: Record<string, string> = {
 }
 const zero = (v: string) => /^(0|0px|0em|0rem|normal|initial|inherit|unset)$/.test(v.trim())
 
-describe('§7 rule 6: no letter-spacing on Arabic text', () => {
+describe('guard, §7 rule 6: no letter-spacing on Arabic text', () => {
   it('every non-zero letter-spacing in web/src is one the list shows never to space Arabic letters', () => {
     const found: string[] = []
     for (const f of walk(path.join(WEB, 'src'))) {
@@ -127,7 +129,7 @@ const FONTS = [
 // ء آ أ ؤ إ ئ, the alef, and the hamza mark above and below
 const HAMZAS = [0x621, 0x622, 0x623, 0x624, 0x625, 0x626]
 
-describe('§7 rule 6: the hamza letters in the display fonts', () => {
+describe('guard, §7 rule 6: the hamza letters in the display fonts', () => {
   for (const [name, file] of FONTS)
     it(`${name}: every hamza letter its own glyph, «أ» and «إ» as wide as the alef (no gap after them), «أ» never «آ»`, () => {
       const t = woffTables(fs.readFileSync(path.join(WEB, file)))
