@@ -200,7 +200,9 @@ describe('1. the inventory: one storage for every file', () => {
     const direct = all.filter((f) => /\blocalStorage\b/.test(code(f))).map((f) => path.relative(SRC, f))
     expect(direct).toEqual(['storage/device.ts'])
     const session = all.filter((f) => /\bsessionStorage\b/.test(code(f))).map((f) => path.relative(SRC, f))
-    expect(session).toEqual(['quran/QuranIndex.tsx'])
+    // and the screen to give back after iOS ends the page's process (Talal 16 Dec §1.3, native/page-resume.ts) with the
+    // memory gate's probe (thumbs-probe.ts, TEST builds): the tab's own state, never the person's data
+    expect(session).toEqual(['native/page-resume.ts', 'quran/QuranIndex.tsx', 'thumbs-probe.ts'])
     expect(all.filter((f) => /\bindexedDB\b/.test(code(f)))).toEqual([])
   })
 
@@ -208,6 +210,7 @@ describe('1. the inventory: one storage for every file', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
+    for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
     expect(INVENTORY).toHaveLength(81)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
