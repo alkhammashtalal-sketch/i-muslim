@@ -81,7 +81,7 @@ export function SalafCardView({ card, onShare, onCards, tr }: { card: Card; onSh
       </p>
       <SalafMore card={card} />
       {onShare && (
-        <p className="sl-share">
+        <p className={`sl-share${onCards ? ' has-two' : ''}`}>
           <button type="button" className="sl-share-btn" onClick={onShare} aria-haspopup="dialog" data-testid="salaf-share">
             <IcShare size={17} />
             {SHARE}
@@ -232,7 +232,7 @@ function SalafCardTr({ card, onShare, onCards, tr }: { card: Card; onShare?: () 
         )
       )}
       {onShare && (
-        <p className="sl-share">
+        <p className={`sl-share${onCards ? ' has-two' : ''}`}>
           <button type="button" className="sl-share-btn" onClick={onShare} aria-haspopup="dialog" data-testid="salaf-share">
             <IcShare size={17} />
             {tr.share}

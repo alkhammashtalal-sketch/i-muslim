@@ -109,6 +109,11 @@
   gap: 8px;
   margin-inline-start: auto;
 }
+/* talal-1216 §7 rule 3: under the sky looks (the root's data-look) the voice switch and the microphone 8 px apart, not
+ * voice.css's 6 (two buttons never nearer); the looks of add255 set their own. */
+:root[data-look] .ask-card .voice {
+  gap: 8px;
+}
 .ask-actions .icon-btn,
 .ask-actions .mic-btn {
   border: 0;
