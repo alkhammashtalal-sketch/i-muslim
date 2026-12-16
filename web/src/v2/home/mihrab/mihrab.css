@@ -1432,6 +1432,11 @@
   -webkit-mask-image: linear-gradient(#000 calc(var(--f) - 24px), transparent var(--f));
   mask-image: linear-gradient(#000 calc(var(--f) - 24px), transparent var(--f));
 }
+/* hidden at rest: not drawn, its box kept (status-ground.ts reads the status area's height from it) */
+:root .column > .mh-ground.mh-ground[hidden] {
+  display: block;
+  visibility: hidden;
+}
 /* the grounds at their places from the band's top left, whatever the page's direction */
 .mh-ground div {
   position: absolute;

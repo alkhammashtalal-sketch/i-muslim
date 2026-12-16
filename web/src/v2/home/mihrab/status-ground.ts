@@ -73,16 +73,17 @@ export function watchStatusGround(page: HTMLElement): () => void {
     const g = Math.min(Math.round(y), top)
     if (g !== f) band.style.setProperty('--f', `${(f = g)}px`)
   }
+  // the band keeps its box while hidden (mihrab.css: hidden is invisible, not undisplayed), so the status area's height
+  // is read from it whenever it changes: the safe area may come after the first frame (the web view sets it late)
   const resized = () => {
-    band.hidden = false
     top = band.offsetHeight
-    band.hidden = !shown
     laid = false
     f = -1
     move()
   }
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(resized) : null
   ro?.observe(page)
+  ro?.observe(band)
   sc.addEventListener('scroll', move, { passive: true })
   resized()
   return () => {
