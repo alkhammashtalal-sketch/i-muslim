@@ -206,7 +206,7 @@ for (const lang of LANGS)
         // 4. the looks sheet with «الشكل السابق» and «وقبله», then the toast with «تراجع»
         const p3 = await context.newPage()
         await p3.setViewportSize(viewport)
-        await setup(p3, { lang, size, place: true, look: 'drawn', history: ['sky', 'original'] })
+        await setup(p3, { lang, size, place: true, look: 'viewer', history: ['sky', 'khalil'] })
         await open(p3, lang, false)
         await p3.locator('.topbar.v2 .v2-icon-btn').last().click()
         const sheet = p3.locator('[data-testid=home-look-settings]')

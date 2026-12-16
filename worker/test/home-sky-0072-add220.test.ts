@@ -3,7 +3,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, LOOK_HISTORY_MAX, changesSkyOnly, drawsQibla, homeLookOf, isInstrument, lookChange, lookHistoryOf } from '../../web/src/v2/home/sky/look'
+import { HOME_LOOKS, HOME_LOOK_DEFAULT, LOOK_HISTORY_MAX, drawsQibla, homeLookOf, isInstrument, lookChange, lookHistoryOf } from '../../web/src/v2/home/sky/look'
 import { toStored } from '../../web/src/settings'
 import { DARK_INK, hourOf, skyWeatherOf } from '../../web/src/v2/home/sky/weather'
 import { DUST_LOOK, DUST_THRESHOLD, dustUrl, dustyAt } from '../../web/src/v2/home/sky/dust'
@@ -18,11 +18,10 @@ const ROOT = path.resolve(__dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
 describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
-  it('seven (add236 §4 added «السماء كلها»), in Talal’s order; since add255 §2 «السماء في المحراب» first and the default; none removed', () => {
-    // add255 §3: the six looks of today's boards after the default, every earlier one kept
-    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+  it('in Talal’s order, the default first; four removed by his word of 16 December (looks-retired-talal1216.test.ts)', () => {
+    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'sky1', 'sky2', 'sky3', 'sky', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(HOME_LOOK_DEFAULT).toBe('mihrab')
-    for (const old of ['original', 'drawn', 'khalil', 'zaman', 'maghribi']) expect(HOME_LOOKS).toContain(old)
+    for (const old of ['khalil', 'zaman', 'maghribi']) expect(HOME_LOOKS).toContain(old)
   })
   it('a reader on the default (nothing stored) moves to the new default (add255 §2: «السماء في المحراب»); a reader who chose keeps it', () => {
     expect(homeLookOf(undefined)).toBe('mihrab')
@@ -31,10 +30,9 @@ describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
     expect(toStored({ ...base, look: 'mihrab' })).toEqual(base)
     // «السماء» chosen is now written (no longer the default)
     expect(toStored({ ...base, look: 'sky' })).toEqual({ ...base, look: 'sky' })
-    expect(toStored({ ...base, look: 'original' })).toEqual({ ...base, look: 'original' })
+    expect(toStored({ ...base, look: 'khalil' })).toEqual({ ...base, look: 'khalil' })
   })
-  it('add226 §1: every look but «الأصلي» changes the sky alone; the instruments are the three', () => {
-    expect(HOME_LOOKS.filter(changesSkyOnly)).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+  it('the instruments are the three', () => {
     expect(HOME_LOOKS.filter(isInstrument)).toEqual(['khalil', 'zaman', 'maghribi'])
     expect(drawsQibla('sky')).toBe(true)
     expect(drawsQibla('viewer')).toBe(true)
@@ -44,24 +42,24 @@ describe('the looks (add221 §2, add222, add223 «Looks»)', () => {
 describe('«الشكل السابق» and «تراجع» (add222 §2): the last three looks, kept with the settings', () => {
   it('a change puts the look left first, drops the one picked, keeps three at most', () => {
     expect(lookChange('sky', [], 'sky')).toBeNull()
-    expect(lookChange('sky', [], 'drawn')).toEqual({ look: 'drawn', lookHistory: ['sky'] })
-    expect(lookChange('drawn', ['sky'], 'original')).toEqual({ look: 'original', lookHistory: ['drawn', 'sky'] })
-    expect(lookChange('original', ['drawn', 'sky'], 'khalil')).toEqual({ look: 'khalil', lookHistory: ['original', 'drawn', 'sky'] })
-    expect(lookChange('khalil', ['original', 'drawn', 'sky'], 'zaman')!.lookHistory).toEqual(['khalil', 'original', 'drawn'])
+    expect(lookChange('sky', [], 'sky1')).toEqual({ look: 'sky1', lookHistory: ['sky'] })
+    expect(lookChange('sky1', ['sky'], 'codex1')).toEqual({ look: 'codex1', lookHistory: ['sky1', 'sky'] })
+    expect(lookChange('codex1', ['sky1', 'sky'], 'khalil')).toEqual({ look: 'khalil', lookHistory: ['codex1', 'sky1', 'sky'] })
+    expect(lookChange('khalil', ['codex1', 'sky1', 'sky'], 'zaman')!.lookHistory).toEqual(['khalil', 'codex1', 'sky1'])
     // «ارجع إليه»: back to the one before, which leaves the history
-    expect(lookChange('khalil', ['original', 'drawn', 'sky'], 'original')).toEqual({ look: 'original', lookHistory: ['khalil', 'drawn', 'sky'] })
+    expect(lookChange('khalil', ['codex1', 'sky1', 'sky'], 'codex1')).toEqual({ look: 'codex1', lookHistory: ['khalil', 'sky1', 'sky'] })
     expect(LOOK_HISTORY_MAX).toBe(3)
   })
   it('the seventh look «السماء كلها» (add236 §4) goes through the same history and undo', () => {
     // choosing it from «السماء»: «الشكل السابق» names «السماء», its undo puts back exactly the look and the history
-    const c = lookChange('sky', ['original'], 'viewer')!
-    expect(c).toEqual({ look: 'viewer', lookHistory: ['sky', 'original'] })
-    expect(lookChange(c.look, c.lookHistory, 'sky')).toEqual({ look: 'sky', lookHistory: ['viewer', 'original'] })
-    // «وقبله: الأصلي» one tap: from the viewer with history sky, original → original
-    expect(lookChange('viewer', ['sky', 'original'], 'original')).toEqual({ look: 'original', lookHistory: ['viewer', 'sky'] })
+    const c = lookChange('sky', ['codex1'], 'viewer')!
+    expect(c).toEqual({ look: 'viewer', lookHistory: ['sky', 'codex1'] })
+    expect(lookChange(c.look, c.lookHistory, 'sky')).toEqual({ look: 'sky', lookHistory: ['viewer', 'codex1'] })
+    // «وقبله: المخطوطة المذهّبة» one tap: from the viewer with history sky, codex1 → codex1
+    expect(lookChange('viewer', ['sky', 'codex1'], 'codex1')).toEqual({ look: 'codex1', lookHistory: ['viewer', 'sky'] })
     // leaving the viewer and returning: no repeat in the history, three at most
-    expect(lookChange('khalil', ['viewer', 'sky', 'original'], 'viewer')).toEqual({ look: 'viewer', lookHistory: ['khalil', 'sky', 'original'] })
-    expect(lookChange('viewer', ['khalil', 'sky', 'original'], 'zaman')!.lookHistory).toEqual(['viewer', 'khalil', 'sky'])
+    expect(lookChange('khalil', ['viewer', 'sky', 'codex1'], 'viewer')).toEqual({ look: 'viewer', lookHistory: ['khalil', 'sky', 'codex1'] })
+    expect(lookChange('viewer', ['khalil', 'sky', 'codex1'], 'zaman')!.lookHistory).toEqual(['viewer', 'khalil', 'sky'])
     expect(lookHistoryOf(['viewer', 'sky', 'viewer'])).toEqual(['viewer', 'sky'])
     expect(homeLookOf('viewer')).toBe('viewer')
     const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
@@ -74,11 +72,11 @@ describe('«الشكل السابق» and «تراجع» (add222 §2): the last 
   it('a stored history is read safely: known looks, no repeats, three at most', () => {
     expect(lookHistoryOf(undefined)).toEqual([])
     expect(lookHistoryOf('sky')).toEqual([])
-    expect(lookHistoryOf(['x', 'drawn', 'drawn', 'sky', 'zaman', 'khalil'])).toEqual(['drawn', 'sky', 'zaman'])
+    expect(lookHistoryOf(['x', 'sky1', 'sky1', 'sky', 'zaman', 'khalil'])).toEqual(['sky1', 'sky', 'zaman'])
   })
   it('it travels with the settings (imuslim.settings.v1, so iCloud and the backup carry it); empty is not written', () => {
     const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
-    expect(toStored({ ...base, look: 'drawn', lookHistory: ['sky'] })).toEqual({ ...base, look: 'drawn', lookHistory: ['sky'] })
+    expect(toStored({ ...base, look: 'sky1', lookHistory: ['sky'] })).toEqual({ ...base, look: 'sky1', lookHistory: ['sky'] })
     expect(toStored({ ...base, look: 'mihrab', lookHistory: [] })).toEqual(base)
     expect(read('web/src/storage/cloud.ts')).toContain("'imuslim.settings.v1': 'newest'")
     expect(read('web/src/settings.ts')).toMatch(/s\.lookHistory = lookHistoryOf\(stored\.lookHistory\)/)
@@ -249,13 +247,13 @@ describe('the new strings: in every built language, short', () => {
       expect(t, l).toBeTruthy()
       for (const k of ['prevLook', 'backTo', 'undo', 'qiblaLabel', 'offline', 'waitNet'] as const) expect(t[k], `${l} ${k}`).toBeTruthy()
       expect(t.names.sky, l).toBeTruthy()
-      expect(t.names.drawn, l).toBeTruthy()
+      expect(t.names.viewer, l).toBeTruthy()
       expect(t.before, l).toContain('{name}')
       expect(t.changed, l).toContain('{name}')
       for (const k of ['thunder', 'fog', 'after', 'dust'] as const) expect(t.wx[k], `${l} ${k}`).toBeTruthy()
     }
     expect(SKY_TEXT.ar.names.sky).toBe('السماء')
-    expect(SKY_TEXT.ar.names.drawn).toBe('السماء المرسومة')
+    expect(SKY_TEXT.ar.names.viewer).toBe('النجوم')
     expect(SKY_TEXT.ar.changed).toBe('تغيّر المظهر إلى «{name}»')
     expect(SKY_TEXT.ar.offline).toBe('أنت بلا اتصال، والمعروض محفوظ على جهازك')
     expect(SKY_TEXT.ar.waitNet).toBe('يظهر وحده حين يعود الاتصال بالإنترنت.')
