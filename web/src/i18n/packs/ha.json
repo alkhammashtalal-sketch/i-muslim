@@ -2170,7 +2170,7 @@
   "names.khalil": "Ragar Khalil",
   "names.zaman": "Zoben Muhammad Zaman",
   "names.maghribi": "Ragar Maroko",
-  "isDefault": "Na asali",
+  "isDefault": "Na yau da kullum",
   "qiblaMark": "Alamar alƙibla",
   "qiblaHint": "Tana nuna alƙibla daga inda kake.",
   "qiblaStyles.A": "Kyubi",
@@ -3227,7 +3227,7 @@
   "testBody": "Haka ake jin kiran sallah idan lokacin sallah ya yi."
  },
  "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT": {
-  "lookName": "Na asali",
+  "lookName": "Na yau da kullum",
   "facing": "Kana fuskantar alƙibla",
   "tapToEnable": "Taɓa don kunna alƙibla",
   "qiblaDeg": "Alƙibla {deg}°",

@@ -2106,7 +2106,7 @@
   "names.khalil": "د خلیل شبکه",
   "names.zaman": "د محمد زمان کړۍ",
   "names.maghribi": "مراکشي شبکه",
-  "isDefault": "اصلي",
+  "isDefault": "معیاري",
   "qiblaMark": "د قبلې نښه",
   "qiblaHint": "له ستاسو له ځایه قبلې ته اشاره کوي.",
   "qiblaStyles.A": "مکعب",
@@ -3163,7 +3163,7 @@
   "testBody": "کله چې د لمانځه وخت راشي، اذان داسې اورېدل کېږي."
  },
  "web/src/v2/home/mihrab/strings.ts#MIHRAB_TEXT": {
-  "lookName": "اصلي",
+  "lookName": "معیاري",
   "facing": "تاسو قبلې ته مخ یاست",
   "tapToEnable": "د قبلې د فعالولو لپاره کېکاږئ",
   "qiblaDeg": "قبله {deg}°",

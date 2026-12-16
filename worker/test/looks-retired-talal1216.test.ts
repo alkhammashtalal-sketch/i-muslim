@@ -158,6 +158,8 @@ describe('the names (§3), in every completed language', () => {
     expect(langs.length).toBe(32)
     for (const l of langs) {
       expect(lookName(l as never, 'mihrab'), l).toBe((SKY_TEXT as Record<string, { isDefault: string }>)[l].isDefault)
+      // «الافتراضي» never the word for «الأصلي» (the builder's first-form parts): ha and ps read «original» before
+      expect(lookName(l as never, 'mihrab'), `${l}: default ≠ original`).not.toBe((SKY_TEXT as Record<string, { original: string }>)[l].original)
       for (const id of ['codex1', 'sky1'] as const) expect(lookName(l as never, id), `${l} ${id}`).not.toMatch(/\s[0-9١٢٣۱۲۳১২৩१२३]$/)
       if (l !== 'en') for (const id of ['sky2', 'sky3', 'viewer'] as const) expect(lookName(l as never, id), `${l} ${id}`).not.toBe(lookName('en', id))
       // six distinct names
