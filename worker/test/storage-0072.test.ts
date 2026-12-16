@@ -239,7 +239,7 @@ describe('1. the inventory: one storage for every file', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
-    for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.probe.held']) keys.delete(k)
+    for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
     expect(INVENTORY).toHaveLength(99) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)

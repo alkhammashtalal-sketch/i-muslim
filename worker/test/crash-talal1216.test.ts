@@ -6,7 +6,7 @@
 // browser's: web/e2e/thumbs-memory-talal1216.spec.ts.
 import fs from 'node:fs'
 import path from 'node:path'
-import { afterEach, beforeEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 const ROOT = path.resolve(__dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
@@ -37,11 +37,13 @@ describe('page-resume: only the load that follows an ended process resumes, once
   const g = globalThis as Record<string, unknown>
   let ss: Mem
   beforeEach(() => {
+    vi.useFakeTimers({ toFake: ['Date'] })
     ss = new Mem()
     g.window = g
     g.sessionStorage = ss
   })
   afterEach(() => {
+    vi.useRealTimers()
     delete g.__muslimPageEnded
     delete g.sessionStorage
     delete g.window
@@ -69,11 +71,32 @@ describe('page-resume: only the load that follows an ended process resumes, once
     m = await fresh()
     expect(m.followsEnd()).toBe(false)
     expect(m.resumeAfterEnd()).toBeNull()
-    // a second ended process in the same run resumes again
+    // a second ended process in the same run, a minute later, resumes again
+    vi.setSystemTime(Date.now() + m.LOOP_MS + 1000)
     g.__muslimPageEnded = 2
     m = await fresh()
     expect(m.followsEnd()).toBe(true)
     expect(m.resumeAfterEnd()?.sheet).toBe('settings')
+  })
+
+  it('a loop is broken: an end within a minute of a resume gives nothing back and goes to the home page, no welcome', async () => {
+    const loc = { pathname: '/today/times', search: '' }
+    g.location = loc
+    g.history = { replaceState: (_a: unknown, _b: unknown, url: string) => void (loc.pathname = url) }
+    ss.setItem('muslim.pageResume', JSON.stringify({ path: '/today/times', sheet: 'settings', scroll: { '.sheet@0': 900 } }))
+    g.__muslimPageEnded = 1
+    let m = await fresh()
+    expect(m.resumeAfterEnd()?.sheet).toBe('settings')
+    // the page given back ends again 20 s later
+    vi.setSystemTime(Date.now() + 20_000)
+    g.__muslimPageEnded = 2
+    m = await fresh()
+    expect(m.followsEnd()).toBe(true)
+    expect(m.resumeAfterEnd()).toBeNull()
+    expect(loc.pathname).toBe('/')
+    expect(ss.getItem('muslim.pageResume')).toBeNull()
+    delete g.location
+    delete g.history
   })
 
   it('a broken record resumes nothing and throws nothing', async () => {

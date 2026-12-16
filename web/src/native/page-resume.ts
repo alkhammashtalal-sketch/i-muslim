@@ -8,9 +8,14 @@
 //     itself, the sheet is opened again by App.tsx, and the scrolls are put back as their content comes;
 //   - says when the page has drawn (window.__muslimDrawn), so the launch screen leaves on a drawn page, not a blank one.
 // In a browser, or on a load that follows no ended process, it changes nothing.
+// A loop is broken (coordinator's review, 16 Dec): if the process ends again within LOOP_MS of a resume, the screen that
+// was given back may be what ends it, so nothing is given back: the home page, still under the launch screen until drawn.
 
 const KEY = 'muslim.pageResume'
 const USED = 'muslim.pageResume.used'
+const AT = 'muslim.pageResume.at'
+/** A second end this soon after a resume: no route, sheet or scroll given back. */
+export const LOOP_MS = 60_000
 
 type Kept = { path: string; sheet: string | null; scroll: Record<string, number> }
 type W = { __muslimPageEnded?: number; __muslimDrawn?: boolean }
@@ -69,14 +74,21 @@ function decide() {
   const ended = Number(w().__muslimPageEnded ?? 0)
   const s = store()
   const follows = ended > 0 && Number(s?.getItem(USED) ?? 0) < ended
+  let loop = false
   if (follows) {
+    const last = Number(s?.getItem(AT) ?? 0)
+    loop = last > 0 && Date.now() - last < LOOP_MS
     try {
       s?.setItem(USED, String(ended))
+      s?.setItem(AT, String(Date.now()))
+      if (loop) s?.removeItem(KEY)
     } catch {
       // nothing
     }
+    // the loop broken: the home page, read by the router after this (App.tsx asks here first)
+    if (loop && typeof history !== 'undefined' && location.pathname + location.search !== '/') history.replaceState(null, '', '/')
   }
-  decided = { follows, kept: follows ? read() : null }
+  decided = { follows, kept: follows && !loop ? read() : null }
   return decided
 }
 
