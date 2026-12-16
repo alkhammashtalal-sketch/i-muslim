@@ -14,7 +14,9 @@
 # Pass, on every device:
 #   - no «WebView process terminated» in the app's log and the page never started again (one «boot» mark);
 #   - the peak footprint of the web content process under its cap (CAP_<device> MB below, measured 16 Dec; the
-#     simulator has no jetsam, so the cap stands for it);
+#     simulator has no jetsam, so the cap stands for it), and the page's layers under LAYER_CAP MB (the debug build's
+#     count, AppViewController.swift LayerCount: the measure that told the old grid apart, 910 / 482 / 339 MB on the
+#     three iPhones against 166 / 121 / 59);
 #   - every preview drawn within 1 s of showing, and none blank again once drawn (thumbs-probe.ts: over1s, blankAgain).
 # The numbers of each run: <out>/<device>/gate.json; the app's log beside it.
 set -uo pipefail
@@ -26,15 +28,17 @@ PASSES="${PASSES:-30}"
 LOOKS="${LOOKS:-5}"
 LANG_="${GATE_LANG:-ar}"
 IFS=',' read -r -a DEVS <<< "${DEVICES:-iPhone 17 Pro Max,iPhone 13 mini,iPhone SE (3rd generation)}"
-# the caps (MB of the web content process's footprint), from the measured peaks of 16 Dec with room (gate.md)
+# the caps (MB of the web content process's footprint): the peaks measured on 16 Dec with the pictures (Pro Max 162 to
+# 232, 13 mini 198, SE 268; c8f3c5830: 248, 363, 305) and a fifth more; the layers' cap for all three
 cap_of() {
   case "$1" in
-    *"Pro Max"*) echo "${CAP_PROMAX:-400}" ;;
-    *"13 mini"*) echo "${CAP_MINI:-400}" ;;
-    *SE*) echo "${CAP_SE:-360}" ;;
-    *) echo "${CAP_OTHER:-400}" ;;
+    *"Pro Max"*) echo "${CAP_PROMAX:-280}" ;;
+    *"13 mini"*) echo "${CAP_MINI:-280}" ;;
+    *SE*) echo "${CAP_SE:-320}" ;;
+    *) echo "${CAP_OTHER:-320}" ;;
   esac
 }
+LAYER_CAP="${LAYER_CAP:-250}"
 [ -d "$APP" ] || { echo "gate: no app at $APP (build it first, see the head of this file)" >&2; exit 2; }
 grep -rqE 'sky-test\.json' "$APP/public/assets" || { echo "gate: $APP is not a TEST build (VITE_SKY_TEST=1)" >&2; exit 2; }
 # the looks' pictures (web/public/looks, option (c)) drawn from this very code, and served by the app's server: the
@@ -104,7 +108,7 @@ for DEV in "${DEVS[@]}"; do
   xcrun simctl terminate "$UDID" "$ID" >/dev/null 2>&1
   xcrun simctl shutdown "$UDID" >/dev/null 2>&1
   CAP="$(cap_of "$DEV")"
-  node - "$D" "$DEV" "$CAP" <<'EOF' | tee -a "$SUMMARY"
+  LAYER_CAP="$LAYER_CAP" node - "$D" "$DEV" "$CAP" <<'EOF' | tee -a "$SUMMARY"
 const fs = require('fs'), path = require('path')
 const [d, dev, cap] = process.argv.slice(2)
 const log = fs.readFileSync(path.join(d, 'app.log'), 'utf8')
@@ -125,6 +129,8 @@ if (terminated) why.push(`${terminated} terminated`)
 if (boots !== 1) why.push(`${boots} boots`)
 if (!end) why.push(`no end${fail ? ' (' + fail.why + ')' : ''}`)
 if (wc >= Number(cap)) why.push(`web content ${wc} MB ≥ ${cap}`)
+if (!lay.length) why.push('layers not counted (a debug TEST build counts them)')
+else if (layerMB >= Number(process.env.LAYER_CAP)) why.push(`layers ${layerMB} MB ≥ ${process.env.LAYER_CAP}`)
 if (end && end.over1s) why.push(`${end.over1s} previews over 1 s`)
 if (end && end.blankAgain) why.push(`${end.blankAgain} blank again`)
 out.pass = why.length === 0
