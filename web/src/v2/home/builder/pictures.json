@@ -1,0 +1,52 @@
+{
+  "_about": "The pictures of «التصاميم الجاهزة» (Talal 16 Dec §1.2 option (c)): web/public/looks/<lang>/<look>.webp, drawn by web/scripts/looks-pictures.ts from the code whose fingerprint is `sources` (looks-pictures-hash.mjs); `looks` each look’s parts when drawn (a look drawn with other parts is drawn live).",
+  "sources": "67cc82e72b1dd5cd",
+  "day": "2026-12-16T09:10:00+03:00",
+  "size": [
+    432,
+    648
+  ],
+  "langs": [
+    "ar",
+    "en",
+    "ur",
+    "id",
+    "ms",
+    "tr",
+    "fr",
+    "es",
+    "bn",
+    "hi",
+    "fa",
+    "ru",
+    "zh",
+    "sw",
+    "ha",
+    "de",
+    "ps",
+    "uz",
+    "bs",
+    "so",
+    "am",
+    "yo",
+    "tl",
+    "ta",
+    "ml",
+    "ku",
+    "th",
+    "vi",
+    "ja",
+    "pt",
+    "it",
+    "az"
+  ],
+  "looks": {
+    "mihrab": "paper,mihrab-lobed,crest-dawn,band-kaaba,next-glyphs,ask-capsule,tiles-stars,name-dome-pointed,cards-surah,footer-colophon,app-nav",
+    "codex1": "paper,codex1-hero,none,none,next-simple,ask-codex1,tiles-shamsa,name-panel,cards-codex1,footer-codex,app-nav",
+    "codex2": "paper,codex2-hero,none,band-kaaba,next-gilded,ask-codex2,tiles-khatam,name-arch,cards-codex2,footer-colophon,app-nav",
+    "codex3": "paper,codex3-hero,none,band-kaaba,next-lattice,ask-corners,tiles-stars,name-dome-pointed,cards-surah,footer-colophon,app-nav",
+    "sky1": "sky-page,sky1-hero,none,none,next-glass-arc,ask-glass,tiles-glass,name-lapis,cards-glass,footer-glass,app-nav",
+    "sky2": "sky-page2,sky2-hero,none,none,next-glass-ring,ask-glass-bar,tiles-squircle,name-lapis-2,cards-glass-stack,footer-glass,app-nav",
+    "sky3": "sky-page3,sky3-hero,none,none,next-glass-strip,ask-glass-chip,tiles-squircle,name-lapis-2,cards-glass-stack,footer-glass,app-nav"
+  }
+}

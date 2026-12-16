@@ -8,6 +8,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { usePlace } from '../../daily/place'
 import type { LookDef } from '../sections/registry'
+import PICTURES from './pictures.json'
 import './thumbs.css'
 
 type Shot = { html: string; top: number; height: number }
@@ -43,7 +44,28 @@ const keyOf = (def: LookDef, section: string, lang: string, city: string) => `${
 
 /** One picture: the section of the look `def`'s page ('page': the page from its top), scaled to `w`×`h`. Used by the
  *  builder's options (with builder/model.ts defOf) and by «مظهر يومك»'s looks and entry card (LookSettings.tsx). */
-export function Thumb({ def, section, lang, w, h }: { def: LookDef; section: string; lang: string; w: number; h: number }) {
+export function Thumb(p: { def: LookDef; section: string; lang: string; w: number; h: number }) {
+  const src = pictureOf(p.def, p.section, p.lang)
+  return src ? (
+    <span className="bd-thumb is-ready is-pic" style={{ width: p.w, height: p.h }} data-thumb="ready" aria-hidden="true">
+      <img className="bd-thumb-img" src={src} alt="" draggable={false} />
+    </span>
+  ) : (
+    <LiveThumb {...p} />
+  )
+}
+
+/** The kept picture of a ready look's page in this language (web/scripts/looks-pictures.ts, pictures.json; Talal 16 Dec
+ *  §1.2 option (c), the lightest measured: no copy of the page, nothing drawn while the grid scrolls), if it was drawn
+ *  with these very parts; else null, and the preview is drawn live. */
+export function pictureOf(def: LookDef, section: string, lang: string): string | null {
+  if (section !== 'page' || !(PICTURES.langs as string[]).includes(lang)) return null
+  const parts = (PICTURES.looks as Record<string, string | undefined>)[def.id]
+  return parts && parts === Object.values(def.skins).join(',') ? `/looks/${lang}/${def.id}.webp` : null
+}
+
+/** A preview drawn live: a still copy of the part of the page it shows. */
+function LiveThumb({ def, section, lang, w, h }: { def: LookDef; section: string; lang: string; w: number; h: number }) {
   const [place] = usePlace()
   const city = place ? `${place.lat.toFixed(2)},${place.lng.toFixed(2)}` : '-'
   const key = keyOf(def, section, lang, city)
@@ -51,14 +73,15 @@ export function Thumb({ def, section, lang, w, h }: { def: LookDef; section: str
   const shot = cache.get(key)
   const box = useRef<HTMLSpanElement>(null)
   const [seen, setSeen] = useState(false)
-  // visible, or one option beyond the edge (about one thumbnail's width)
+  // visible, or one option beyond the edge (a thumbnail's width across, its height down the grid): only then is it
+  // drawn, and only then is its still in the page (Talal 16 Dec §1: a still off screen is let go, kept as markup)
   useEffect(() => {
     const el = box.current
     if (!el || typeof IntersectionObserver !== 'function') return setSeen(true)
-    const io = new IntersectionObserver((l) => setSeen(l.some((e) => e.isIntersecting)), { rootMargin: `0px ${w + 10}px` })
+    const io = new IntersectionObserver((l) => setSeen(l.some((e) => e.isIntersecting)), { rootMargin: `${h + 10}px ${w + 10}px` })
     io.observe(el)
     return () => io.disconnect()
-  }, [w])
+  }, [w, h])
   useEffect(() => {
     if (!seen || shot) return
     want(key, def, section)
@@ -80,7 +103,7 @@ export function Thumb({ def, section, lang, w, h }: { def: LookDef; section: str
   const y = shot ? shot.top : 0
   return (
     <span ref={box} className={`bd-thumb${shot ? ' is-ready' : ''}`} style={{ width: w, height: h }} data-thumb={shot ? 'ready' : 'wait'} aria-hidden="true">
-      {shot && <Still html={shot.html} style={{ transform: `scale(${k}) translateY(${-y}px)` }} />}
+      {shot && seen && <Still html={shot.html} style={{ transform: `scale(${k}) translateY(${-y}px)` }} />}
     </span>
   )
 }
@@ -105,6 +128,31 @@ function Still({ html, style }: { html: string; style: CSSProperties }) {
     restyle(el)
   }, [html])
   return <span ref={ref} className="bd-thumb-in" style={style} />
+}
+
+/** How much of the page a 'page' picture shows from its top, at the board's 430: the tallest picture (the builder's
+ *  183×340) shows 799; what lies below is never in a still. */
+const PAGE_SHOWN = 860
+
+/** The drawing's markup without what lies wholly outside [from, to) of its height: a copy, cut by the live page's own
+ *  boxes (what is fixed to the screen stays). */
+export function shown(live: HTMLElement, from: number, to: number): string {
+  const copy = live.cloneNode(true) as HTMLElement
+  const base = live.getBoundingClientRect().top
+  const gone: Element[] = []
+  const walk = (a: Element, b: Element) => {
+    const ac = a.children
+    const bc = b.children
+    for (let i = 0; i < ac.length && i < bc.length; i++) {
+      const r = ac[i].getBoundingClientRect()
+      const out = (r.width > 0 || r.height > 0) && (r.top - base >= to || r.bottom - base <= from) && getComputedStyle(ac[i]).position !== 'fixed'
+      if (out) gone.push(bc[i])
+      else walk(ac[i], bc[i])
+    }
+  }
+  walk(live, copy)
+  for (const g of gone) g.remove()
+  return copy.innerHTML
 }
 
 /** Draws the queued thumbnails one at a time, off screen, with the home's own page. */
@@ -146,8 +194,10 @@ function Drawing({ job, page }: { job: Job; page: (def: LookDef) => ReactNode })
           }
         }
         if (cache.size >= CACHE_MAX) cache.delete(cache.keys().next().value as string)
-        // still markup: no test ids (the page's own stay unique) and no focusable parts
-        cache.set(job.key, { html: el.innerHTML.replace(/ data-testid="[^"]*"/g, ''), top, height })
+        // still markup of the part a picture shows only (Talal 16 Dec §1: each still was the whole page, its full height,
+        // and a grid of them held a dozen pages); no test ids (the page's own stay unique) and no focusable parts
+        const to = job.section === 'page' ? PAGE_SHOWN : top + height
+        cache.set(job.key, { html: shown(el, top, to).replace(/ data-testid="[^"]*"/g, ''), top, height })
         done()
       }, 350)
     }

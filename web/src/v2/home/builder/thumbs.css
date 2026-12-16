@@ -4,6 +4,8 @@
   position: relative;
   display: block;
   overflow: hidden;
+  /* its own box: nothing inside lays out, paints or sizes the page around it (Talal 16 Dec §1) */
+  contain: strict;
   background: radial-gradient(120% 80% at 50% 0%, #fbf5e6, #efe3c6);
 }
 .bd-thumb-in {
@@ -13,6 +15,27 @@
   width: 430px;
   transform-origin: top left;
   pointer-events: none;
+}
+/* a still is still: nothing in it moves or asks for its own layer (no animation, no filter, no backdrop) */
+.bd-thumb-in,
+.bd-thumb-in * {
+  animation: none !important;
+  transition: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  will-change: auto !important;
+}
+/* a kept picture (Thumbs.tsx pictureOf): the page from its top, the preview's width */
+.bd-thumb-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
 }
 [dir='rtl'] .bd-thumb-in {
   transform-origin: top right;

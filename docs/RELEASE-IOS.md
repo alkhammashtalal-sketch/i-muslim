@@ -24,6 +24,15 @@
 1. **الفرع والوسم:**
    - البناء من وسم المرشح (مثل `candidate-1.3.1-rc4`) في شجرة عمل نظيفة: `git worktree add …`، والروابط إلى `node_modules` والبيانات كما في الأشجار الأخرى.
    - ثم البوابة كاملة: tsc، والوحدات، وPlaywright، وقفل الشاشة الأولى. بلا فشل جديد.
+   - **وبوابة الذاكرة (طلال 16 ديس §1، الخروج المفاجئ في «التصاميم الجاهزة»):** على 17 Pro Max و13 mini وSE، بقفل المحاكي:
+     ```
+     node web/scripts/looks-pictures-hash.mjs --check     # صور التصاميم من هذا الكود، وإلا: BASE_URL=… npx tsx web/scripts/looks-pictures.ts (بقفل الويب)
+     cd web && VITE_SKY_TEST=1 npm run build:native && npx cap sync ios && bash scripts/ios-build.sh sim && cd ..
+     bash scripts/ios-memory-gate.sh                       # 30 مرورًا على الشبكة و5 مظاهر لكل جهاز
+     bash scripts/ios-page-end-test.sh                     # إنهاء WebContent يدويًا: شاشة الإقلاع ثم الإعدادات بموضعها
+     ```
+     - النجاح: صفر «WebView process terminated»، وذروة WebContent تحت سقف الجهاز في السكربت، وكل مصغّر جاهز خلال ثانية ولا يرجع فارغًا.
+     - ثم يُبنى بناء الإصدار من جديد بلا `VITE_SKY_TEST` (الأرشيف يرفض بناء الاختبار).
 2. **رقم البناء:** `CURRENT_PROJECT_VERSION` و`MARKETING_VERSION` في `web/ios/App/App.xcodeproj`، ويفحصهما `worker/test/native-shell.test.ts`.
 3. **الويب للتطبيق:** في `web/`:
    ```
