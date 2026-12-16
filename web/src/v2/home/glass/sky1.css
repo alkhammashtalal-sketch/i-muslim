@@ -320,12 +320,17 @@
   font: 400 0.78125rem var(--mh-plex);
   color: #5a6270;
 }
+/* talal-1216 §6.3 (Talal 16 December, picture 04: «آ ركان»): Amiri's hamza rises to 1.007 em above the baseline while
+ * a 1.35 line puts the baseline 0.92 em under the box's top (its 1.124 + 0.634 em face in a 1.35 em line), so with no
+ * padding the textarea cut the top of «أ»'s hamza, leaving a flat stroke read as a madda, and the alef's own gap after
+ * it read as a space. 0.2 em of room above, taken from the margin so the card keeps its height
+ * (web/e2e/spacing-talal1216.spec.ts measures the ink against the box in every look). */
 .g1-ask textarea {
   display: block;
   width: 100%;
   min-height: 44px;
-  margin: 8px 0 14px;
-  padding: 0;
+  margin: max(0px, calc(8px - 0.2em)) 0 14px;
+  padding: 0.2em 0 0;
   border: 0;
   background: transparent;
   box-shadow: none;
