@@ -864,7 +864,7 @@ export default function App() {
                       header={mhHeader}
                       legacy={{
                         hero:
-                          look !== 'original' && !isNewLook(look) ? (
+                          !isNewLook(look) ? (
                             <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
                               <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
                             </Suspense>
@@ -887,7 +887,7 @@ export default function App() {
                   </Suspense>
                 ) : (
                   <>
-                    {turns.length === 0 && look !== 'original' && !isNewLook(look) && (
+                    {turns.length === 0 && !isNewLook(look) && (
                       <Suspense fallback={<div style={{ height: look === 'zaman' ? 336 : 372, flex: 'none' }} aria-hidden="true" />}>
                         <SkyTop instrument={look} qibla={qiblaOf(settings.qibla)} />
                       </Suspense>

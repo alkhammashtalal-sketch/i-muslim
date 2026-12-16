@@ -111,10 +111,11 @@ describe('the weather the widget starts from, and its look', () => {
     expect(hoursOf(s, 21.49, 39.19, t0)).toBeNull() // another city: nothing
   })
 
-  it('«السماء» under every look of «مظهر يومك» but «الأصلي», which keeps the widgets’ first look', () => {
+  it('«السماء» under every look of «مظهر يومك» (the widgets’ first look went with «الأصلي», 16 December)', () => {
     expect(more.widgetLookOf(undefined)).toBe('sky')
+    // «الأصلي» (the classic widget) and «السماء المرسومة» removed on 16 December: a stored one is the default's sky
     expect(more.widgetLookOf('drawn')).toBe('sky')
-    expect(more.widgetLookOf('original')).toBe('classic')
+    expect(more.widgetLookOf('original')).toBe('sky')
   })
 
   it('the occasion line of a day, as the date card writes it', () => {

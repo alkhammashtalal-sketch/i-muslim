@@ -137,7 +137,8 @@ describe('off: the settings as they were (ramadan-148)', () => {
     const hits = execFileSync('git', ['grep', '-lE', "(from |import\\()'[^']*polish/settings", '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
     expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/settings/'))).toEqual(['web/src/App.tsx'])
     // App.tsx differs from the base by that switch alone
-    const base = execFileSync('git', ['show', `${BASE}:web/src/App.tsx`], { cwd: ROOT, encoding: 'utf8' })
+    // …and by Talal's word of 16 December (talal-1216-review.md §3): «الأصلي» removed, so App.tsx no longer names it
+    const base = execFileSync('git', ['show', `${BASE}:web/src/App.tsx`], { cwd: ROOT, encoding: 'utf8' }).replaceAll("look !== 'original' && !isNewLook(look)", '!isNewLook(look)')
     const strip = app.replace(/\/\/ «الإعدادات» in the premium design[\s\S]*?\n {4}: (lazy\(whenOnline\(\(\) => import\('\.\/components\/Sheets'\)\.then\(\(m\) => \(\{ default: m\.SettingsSheet \}\)\)\)\))\n/, 'const SettingsSheet = $1\n')
       // and the return after an ended page process (Talal 16 Dec §1.3, native/page-resume.ts), set aside as its own
       .replace("import { followsEnd, keepScrolls, keepSheet, pageReady, restoreScrolls, resumeAfterEnd, sayDrawn } from './native/page-resume'\n", '')
@@ -231,7 +232,12 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', 'web/src/trust', 'web/src/v2/answer', 'web/src/anylang'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', 'web/src/trust', 'web/src/v2/answer', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
+    // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
+    const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })
+    for (const line of look.split('\n').filter((l) => /^[-+](?![-+])/.test(l)))
+      expect(line, 'LookSettings.tsx: only the default\'s line, its imports and the weather row').toMatch(/HOME_LOOK_DEFAULT|changesSkyOnly|WeatherSource|weather|16 December|^\+import \{ HOME_LOOKS, /)
   })
 })
 

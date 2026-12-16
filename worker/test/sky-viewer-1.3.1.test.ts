@@ -127,10 +127,12 @@ describe('the viewer’s strings in the 32 languages (the existing strings.ts + 
       expect(t.v.tz, code).toContain('{place}')
     }
   })
-  it('the 22 packs carry the same, with the same placeholders, and names.viewer equals their «السماء كلها»', () => {
+  it('the 22 packs carry the same, with the same placeholders, and names.viewer its own name «النجوم» (Talal 16 December)', () => {
     for (const code of PACK_LANGS) {
       const t = JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/i18n/packs/${code}.json`), 'utf8'))[TABLE] as Record<string, string>
-      expect(t['names.viewer'], code).toBe(t.wholeSky)
+      // talal-1216-review.md §3: the look is «النجوم» now; the button that opens it keeps «السماء كلها»
+      expect(t['names.viewer'], code).toBeTruthy()
+      expect(t['names.viewer'], code).not.toBe(t.wholeSky)
       for (const k of KEYS) expect(t['v.' + k], `${code}.${k}`).toBeTruthy()
       for (const ph of ['{dir}', '{deg}']) expect(t['v.facing'], code).toContain(ph)
       expect(t['v.aboveHorizon'], code).toContain('{n}')

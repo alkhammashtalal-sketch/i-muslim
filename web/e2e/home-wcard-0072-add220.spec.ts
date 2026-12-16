@@ -255,10 +255,10 @@ for (const lang of LANGS)
       // sources have nothing in shows no card, add-on 0072-add177 §2), so in the 32 they are measured where shown
       await expect(page.locator('.yd-frame[data-card="name"] > [data-yd-head]')).toBeVisible({ timeout: 15000 })
       await page.waitForTimeout(2500)
-      // under «السماء» and «السماء المرسومة» the dates are the sky's: the blue date card is not repeated
+      // under «السماء» the dates are the sky's: the blue date card is not repeated
       const look = await page.evaluate(() => document.documentElement.dataset.look ?? '')
-      test.info().annotations.push({ type: 'look', description: look || 'original' })
-      if (look === 'sky' || look === 'drawn') await expect(page.locator('.day-date')).toBeHidden()
+      test.info().annotations.push({ type: 'look', description: look || 'default' })
+      if (look === 'sky') await expect(page.locator('.day-date')).toBeHidden()
       const shown: string[] = []
       for (const id of CARDS) {
         const frame = page.locator(`.yd-frame[data-card="${id}"]`)

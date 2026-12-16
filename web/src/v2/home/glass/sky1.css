@@ -320,12 +320,17 @@
   font: 400 0.78125rem var(--mh-plex);
   color: #5a6270;
 }
+/* talal-1216 §6.3 (Talal 16 December, picture 04: «آ ركان») and the review after it: Amiri's marks rise high over the
+ * baseline (the hamza 1.007 em, a tanwin over a lam 1.34 em) while a 1.35 line puts the baseline 0.92 em under the box's
+ * top, so with no padding the textarea cut the hamza's head into a madda («آ ركان»). 0.45 em of room above, with the
+ * margin and the least height moved by as much, so the text and the card stay where they were
+ * (web/e2e/spacing-talal1216.spec.ts measures every question and every mark against the box in every look). */
 .g1-ask textarea {
   display: block;
   width: 100%;
-  min-height: 44px;
-  margin: 8px 0 14px;
-  padding: 0;
+  min-height: calc(44px + 0.45em);
+  margin: calc(8px - 0.45em) 0 14px;
+  padding: 0.45em 0 0;
   border: 0;
   background: transparent;
   box-shadow: none;

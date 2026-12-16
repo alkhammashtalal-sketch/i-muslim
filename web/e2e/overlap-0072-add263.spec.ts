@@ -55,7 +55,7 @@ export const DEVICES: Device[] = [
   { name: 'ipad', w: 375, h: 667, top: 20, bottom: 0, dpr: 2 },
 ]
 const TIMES = { day: '2026-11-25T10:00:00+03:00', night: '2026-11-25T22:00:00+03:00' } as const
-const HOME_LOOKS = ['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer']
+const HOME_LOOKS = ['mihrab', 'codex1', 'sky1', 'sky2', 'sky3', 'sky', 'khalil', 'zaman', 'maghribi', 'viewer']
 const ALL_CARDS = ['wird', 'shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif', 'ramadan', 'shareAjr', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']
 
 type Screen = { name: string; url: string; look?: string; allCards?: boolean; open?: (p: Page) => Promise<unknown> }
