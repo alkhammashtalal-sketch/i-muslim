@@ -14,9 +14,9 @@
 # Pass, on every device:
 #   - no «WebView process terminated» in the app's log and the page never started again (one «boot» mark);
 #   - the peak footprint of the web content process under its cap (CAP_<device> MB below, measured 16 Dec; the
-#     simulator has no jetsam, so the cap stands for it), and the page's layers under LAYER_CAP MB (the debug build's
+#     simulator has no jetsam, so the cap stands for it), and the page's layers under its LAYER_CAP_<device> MB (the debug build's
 #     count, AppViewController.swift LayerCount: the measure that told the old grid apart, 910 / 482 / 339 MB on the
-#     three iPhones against 166 / 121 / 59);
+#     three iPhones against 167 / 122 / 59);
 #   - every preview drawn within 1 s of showing, and none blank again once drawn (thumbs-probe.ts: over1s, blankAgain).
 # The numbers of each run: <out>/<device>/gate.json; the app's log beside it.
 set -uo pipefail
@@ -28,17 +28,25 @@ PASSES="${PASSES:-30}"
 LOOKS="${LOOKS:-5}"
 LANG_="${GATE_LANG:-ar}"
 IFS=',' read -r -a DEVS <<< "${DEVICES:-iPhone 17 Pro Max,iPhone 13 mini,iPhone SE (3rd generation)}"
-# the caps (MB of the web content process's footprint): the peaks measured on 16 Dec with the pictures (Pro Max 162 to
-# 232, 13 mini 198, SE 268; c8f3c5830: 248, 363, 305) and a fifth more; the layers' cap for all three
+# the caps (MB), from the peaks measured on 16 Dec with each ready look a shipped ground and its live words (Pro Max:
+# web content 186, layers 167; 13 mini: 214, 122; SE: 201, 59; the same with the server unreachable) and about an eighth
+# more; the base c8f3c5830 fails every one of them (web content 248, 363, 305; layers 910, 482, 339)
 cap_of() {
   case "$1" in
-    *"Pro Max"*) echo "${CAP_PROMAX:-280}" ;;
-    *"13 mini"*) echo "${CAP_MINI:-280}" ;;
-    *SE*) echo "${CAP_SE:-320}" ;;
-    *) echo "${CAP_OTHER:-320}" ;;
+    *"Pro Max"*) echo "${CAP_PROMAX:-210}" ;;
+    *"13 mini"*) echo "${CAP_MINI:-240}" ;;
+    *SE*) echo "${CAP_SE:-230}" ;;
+    *) echo "${CAP_OTHER:-240}" ;;
   esac
 }
-LAYER_CAP="${LAYER_CAP:-250}"
+layer_cap_of() {
+  case "$1" in
+    *"Pro Max"*) echo "${LAYER_CAP_PROMAX:-190}" ;;
+    *"13 mini"*) echo "${LAYER_CAP_MINI:-140}" ;;
+    *SE*) echo "${LAYER_CAP_SE:-80}" ;;
+    *) echo "${LAYER_CAP_OTHER:-190}" ;;
+  esac
+}
 [ -d "$APP" ] || { echo "gate: no app at $APP (build it first, see the head of this file)" >&2; exit 2; }
 grep -rqE 'sky-test\.json' "$APP/public/assets" || { echo "gate: $APP is not a TEST build (VITE_SKY_TEST=1)" >&2; exit 2; }
 # the looks' grounds (web/public/looks, one picture per look and reading direction, shipped in the app; their words are
@@ -102,7 +110,7 @@ for DEV in "${DEVS[@]}"; do
   xcrun simctl terminate "$UDID" "$ID" >/dev/null 2>&1
   xcrun simctl shutdown "$UDID" >/dev/null 2>&1
   CAP="$(cap_of "$DEV")"
-  LAYER_CAP="$LAYER_CAP" node - "$D" "$DEV" "$CAP" <<'EOF' | tee -a "$SUMMARY"
+  LAYER_CAP="$(layer_cap_of "$DEV")" node - "$D" "$DEV" "$CAP" <<'EOF' | tee -a "$SUMMARY"
 const fs = require('fs'), path = require('path')
 const [d, dev, cap] = process.argv.slice(2)
 const log = fs.readFileSync(path.join(d, 'app.log'), 'utf8')
@@ -130,7 +138,7 @@ if (end && end.blankAgain) why.push(`${end.blankAgain} blank again`)
 out.pass = why.length === 0
 out.why = why
 fs.writeFileSync(path.join(d, 'gate.json'), JSON.stringify(out, null, 2))
-console.log(`${out.pass ? 'PASS' : 'FAIL'} ${dev}: terminated ${terminated}, boots ${boots}, peak WebContent ${wc} MB (cap ${cap}), GPU ${gpu} MB, app ${app} MB, layers ${layerMB} MB in ${layerCount}, max wait ${out.maxWaitMs} ms, over 1 s ${out.over1s}, blank again ${out.blankAgain}${why.length ? ' — ' + why.join('; ') : ''}`)
+console.log(`${out.pass ? 'PASS' : 'FAIL'} ${dev}: terminated ${terminated}, boots ${boots}, peak WebContent ${wc} MB (cap ${cap}), GPU ${gpu} MB, app ${app} MB, layers ${layerMB} MB in ${layerCount} (cap ${process.env.LAYER_CAP}), max wait ${out.maxWaitMs} ms, over 1 s ${out.over1s}, blank again ${out.blankAgain}${why.length ? ' — ' + why.join('; ') : ''}`)
 process.exitCode = out.pass ? 0 : 1
 EOF
   [ "${PIPESTATUS[0]}" -eq 0 ] || FAIL=1
