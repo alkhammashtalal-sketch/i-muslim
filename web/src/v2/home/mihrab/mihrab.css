@@ -70,9 +70,11 @@
 }
 /* Talal 16 Dec 11:37 (topics/talal-1216-review.md §4, IMG 14): «وحتى الافتراضي أبغى أشيل الخطين الذهبية هذه اللي في
  * الجنوب، ما أبغى فيه أي حدود». The default look draws no margin rules and no palmette hung on them at a band's end;
- * nothing takes their place, the bands and the cards' frames stay as they are. The other paper looks keep theirs. */
+ * nothing takes their place, and nor the rule that closed them under the marks («لا من تحت ولا من الجنبين»); the bands
+ * and the cards' frames stay as they are. The other paper looks keep theirs. */
 .mh-page.is-paper[data-look='mihrab']::before,
 .mh-page.is-paper[data-look='mihrab']::after,
+.mh-page.is-paper[data-look='mihrab'] > .mh-colophon::after,
 .mh-page[data-look='mihrab'] .mh-band-palm {
   display: none;
 }
