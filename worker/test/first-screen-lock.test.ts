@@ -26,7 +26,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add255?: { approval: string; approvedBy: string; relay: string; date: string; words: { date: string; words: string }[]; from: string; files: Record<string, string>; kept: string; crescent?: { note: string; date: string; order: string; from: string; previous: Record<string, string>; changed: string } }
   add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
   'welcome-premium-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; recommendation: string; steps: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; where: string; rendered: string; kept: string }
-  'talal-1216'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; diff: Record<string, Record<string, number>>; rendered: string; kept: string }
+  'talal-1216'?: { approval: string; approvedBy: string; confirmed: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; diff: Record<string, Record<string, number>>; rendered: string; kept: string }
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
@@ -284,6 +284,8 @@ describe('the first screens are locked to their approved references', () => {
     const a = LOCK['talal-1216']!
     expect(a.approval).toBe('النافذة 1، 16 ديس، من QUEUE 16 ديس 11:58')
     expect(a.approvedBy).toBe('Talal')
+    // the coordinator's confirmation of the re-take, in its words (review of 61e442068, condition 3)
+    expect(a.confirmed).toMatch(/^I, window 1 the coordinator, confirm the re-take of today-mihrab-\{16promax,se\} for the side rails, the band bead and the bottom colophon line of the default look \(Talal 16 Dec 11:37: /)
     expect(a.relay).toContain('relay/w1/topics/talal-1216-review.md')
     expect(a.words.map((w) => w.date)).toEqual(['2026-12-16T11:36+03:00', '2026-12-16T11:37+03:00'])
     expect(a.words[1].words).toMatch(/أشيل الخطين الذهبية/)
@@ -295,6 +297,8 @@ describe('the first screens are locked to their approved references', () => {
     for (const f of Object.keys(a.files)) {
       expect(a.diff[f].rails, f).toBeGreaterThan(0)
       expect(a.diff[f].outside, f).toBe(0)
+      // the closing rule under the page is a region of its own, below the first screen
+      expect(a.diff[f].colophon, f).toBe(0)
     }
     // nothing else changed
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
