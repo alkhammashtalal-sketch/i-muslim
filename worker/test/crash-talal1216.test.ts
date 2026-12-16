@@ -152,6 +152,8 @@ describe('Thumbs: the ready looks are kept pictures in the reader’s language; 
     expect(lp).toMatch(/fetch\(`\$\{API_BASE\}\$\{path\}\?v=\$\{PICTURES\.sources\}`/)
     expect(lp).toMatch(/image\\\/webp/)
     expect(lp).toMatch(/deviceBlobStore\(\)/)
+    // the apps' origins may read them (the Worker's static files take their CORS from _headers)
+    expect(read('web/public/_headers')).toMatch(/\n\/looks\/\*\n {2}Access-Control-Allow-Origin: \*/)
     expect(lp).toMatch(/data:image\/webp;base64,/)
     // the web: its own file, at once
     const { pictureNow } = await import('../../web/src/v2/home/builder/look-pictures')

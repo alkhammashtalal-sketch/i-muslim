@@ -32,3 +32,9 @@
 # request and kept on the phone. Public files, no credentials, nothing personal: open to any origin, as /mushaf/* is.
 /uthmani/*
   Access-Control-Allow-Origin: *
+
+# The ready looks' pictures (Talal 16 Dec §1; web/src/v2/home/builder/look-pictures.ts): neither app carries them, and
+# the phones (capacitor://localhost, https://localhost) fetch the reader's language's once and keep them. Public files,
+# no credentials, nothing personal: open to any origin, as /uthmani/* is.
+/looks/*
+  Access-Control-Allow-Origin: *
