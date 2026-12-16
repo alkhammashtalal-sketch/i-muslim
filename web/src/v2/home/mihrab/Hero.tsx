@@ -64,7 +64,7 @@ function Sky({ sky, times, now }: { sky: SkyKey; times: Times; now: Date }) {
   const stars = T.stars ? (GEO.stars as Record<string, number[][]>)[T.stars] : []
   const cf = T.cfilter ? { filter: T.cfilter } : undefined
   return (
-    <div className="mh-sky" aria-hidden="true" data-ground="" style={{ background: `linear-gradient(180deg,${T.sky})` }}>
+    <div className="mh-sky" aria-hidden="true" style={{ background: `linear-gradient(180deg,${T.sky})` }}>
       {stars.length > 0 && (
         <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs">
           {stars.map(([x, y, rr, o], i) => (
@@ -284,10 +284,9 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
           <stop offset="1" stopColor="#a89060" stopOpacity="0" />
         </radialGradient>
       </defs>
-      {/* the spandrels' lapis and lattice: the hero's ground (status-ground.ts) */}
-      <path d={spandrel} fill={`url(#${id}l)`} fillRule="evenodd" data-ground="" />
-      {arch === 'band' && <path d={spandrel} fill={`url(#${id}sh)`} fillRule="evenodd" data-ground="" />}
-      {arch !== 'band' && <path d={spandrel} fill={`url(#${id}g)`} fillRule="evenodd" data-ground="" />}
+      <path d={spandrel} fill={`url(#${id}l)`} fillRule="evenodd" />
+      {arch === 'band' && <path d={spandrel} fill={`url(#${id}sh)`} fillRule="evenodd" />}
+      {arch !== 'band' && <path d={spandrel} fill={`url(#${id}g)`} fillRule="evenodd" />}
       {arch === 'lobed' && (
         <>
           <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />

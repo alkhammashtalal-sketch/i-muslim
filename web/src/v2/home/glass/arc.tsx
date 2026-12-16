@@ -57,7 +57,7 @@ export function ArcBackdrop({ sky, v }: { sky: SkyKey; v: V }) {
   const k = day ? 1 : T.clouds
   const stars = T.stars ? (STARS.stars as Record<string, number[][]>)[T.stars] : []
   return (
-    <div className={`g2-backdrop is-v${v}`} aria-hidden="true" style={{ background: `linear-gradient(180deg,${arcGradient(v, sky)})` }} data-testid="arc-backdrop" data-sky={sky} data-ground="">
+    <div className={`g2-backdrop is-v${v}`} aria-hidden="true" style={{ background: `linear-gradient(180deg,${arcGradient(v, sky)})` }} data-testid="arc-backdrop" data-sky={sky}>
       {stars.length > 0 && (
         <svg className="g2-stars" width="430" height="556" viewBox="0 0 430 556">
           {stars.map(([x, y, r, o], i) => (
@@ -220,7 +220,7 @@ export function ArcHero({ d, v, first = false }: { d: HeroInfo; v: V; first?: bo
     <div className={`g2-hero-in is-v${v}${d.still ? ' is-still' : ''}`} style={{ height: H }} data-testid={`sky${v}-hero`}>
       {/* the ridges under the path in both (٢'s board drew them over its older arc, whose ends stayed above them; the
           Fajr-to-Isha path's ends sit below the horizon, rule 2, so their marks and names stay in front) */}
-      <svg className="g2-ridges" width="430" height={H} viewBox={`0 0 430 ${H}`} aria-hidden="true" data-ground="">
+      <svg className="g2-ridges" width="430" height={H} viewBox={`0 0 430 ${H}`} aria-hidden="true">
         {ridgeEls}
       </svg>
       {path}

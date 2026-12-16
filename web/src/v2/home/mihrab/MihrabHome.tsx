@@ -36,7 +36,7 @@ import { defOf, designOf, type Design } from '../builder/model'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
-import { watchHeroTop, watchStatusGround } from './status-ground'
+import { watchStatusGround } from './status-ground'
 import { HB, Hero, LapisPattern, type ArchKind, type CrestKind, type HeroData } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { TitleBand } from './TitleBand'
@@ -367,17 +367,8 @@ export function Framed({ className, testId, cardSkin, children }: { className: s
   )
 }
 
-/** The room above the hero, under the status bar (talal-1216 §2, status-ground.ts): the hero's own ground mirrored at
- *  its top edge, so the sky or the lapis runs on to the screen's top with no strip. --mh-extra high (0 where the safe
- *  area asks for no room). Never touched, not read by screen readers. */
-function HeroTop() {
-  const ref = useRef<HTMLDivElement>(null)
-  useEffect(() => (ref.current ? watchHeroTop(ref.current) : undefined), [])
-  return <div ref={ref} className="mh-hero-top" data-ground="" data-decor="" aria-hidden="true" />
-}
-
-/** The status bar's area while the page moves (talal-1216 §2, in place of add263 §2's veil): the scroll fades its top
- *  over a copy of the page's ground held at the scroll's place (status-ground.ts). Draws nothing itself. */
+/** The status bar's area while the page moves (talal-1216 §2, in place of add263 §2's veil): the look's own ground at
+ *  the scroll's place, its foot faded (status-ground.ts). Draws nothing itself. */
 function StatusGround() {
   const ref = useRef<HTMLSpanElement>(null)
   useEffect(() => {
@@ -689,12 +680,10 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const heroEl =
     S.hero.startsWith('mihrab-') ? (
       <div ref={outer} className="mh-hero" data-testid="mihrab-hero-box" style={{ height: `calc(${HB}px * var(--s) + var(--mh-extra))` }}>
-        <HeroTop />
         {data && <Hero data={data} still={still} header={<Header h={header} lang={lang} />} date={date} arch={S.hero.slice(7) as ArchKind} crest={(S.crest.startsWith('crest-') ? S.crest.slice(6) : 'dawn') as CrestKind} />}
       </div>
     ) : heroPart?.kind === 'hero' ? (
       <div ref={outer} className={heroPart.cls} data-testid="mihrab-hero-box" style={{ height: `calc(${heroPart.height}px * var(--s) + var(--mh-extra))` }}>
-        <HeroTop />
         <heroPart.C d={info} />
       </div>
     ) : S.hero === 'none' || skinOf('hero', S.hero)?.chunk !== 'main' ? null : (

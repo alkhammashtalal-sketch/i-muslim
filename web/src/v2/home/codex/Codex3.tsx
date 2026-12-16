@@ -50,7 +50,7 @@ export function Codex3Hero({ d }: { d: HeroInfo }) {
   const g = [d.gDate, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(' ✦ ')
   return (
     <div className={`c3-hero-in${d.still ? ' is-still' : ''}`} data-testid="codex3-hero">
-      <div className="c3-sky" aria-hidden="true" data-ground="" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
+      <div className="c3-sky" aria-hidden="true" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
         <img className="c3-cl" src="/sky/cloud-alto.webp" alt="" style={{ width: 640, left: -130, top: -40, ...at.cloud(0.3) }} draggable={false} />
         <img className="c3-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 780, left: -260, top: 350, ...at.cloud(0.9) }} draggable={false} />
         <img className="c3-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 520, left: 120, top: 90, ...at.cloud(0.42), transform: 'scaleX(-1)' }} draggable={false} />
@@ -68,8 +68,8 @@ export function Codex3Hero({ d }: { d: HeroInfo }) {
             <stop offset="1" stopColor="#8f6a26" />
           </linearGradient>
         </defs>
-        <path d={GEO.spandrel} fill={`url(#${id}l)`} fillRule="evenodd" data-ground="" />
-        <path d={GEO.spandrel} fill={`url(#${id}g)`} fillRule="evenodd" opacity=".9" data-ground="" />
+        <path d={GEO.spandrel} fill={`url(#${id}l)`} fillRule="evenodd" />
+        <path d={GEO.spandrel} fill={`url(#${id}g)`} fillRule="evenodd" opacity=".9" />
         <path d={GEO.outer} fill="none" stroke="#e2c27c" strokeWidth=".8" />
         {(GEO.pearls as number[][]).map(([x, y], i) => (
           <circle key={i} cx={x} cy={y} r="1.3" fill="#e2c27c" />

@@ -51,7 +51,7 @@ export function Codex2Hero({ d }: { d: HeroInfo }) {
   const g = [d.gDate, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(' ✦ ')
   return (
     <div className="c2-hero-in" data-testid="codex2-hero">
-      <div className="c2-sky" aria-hidden="true" data-ground="" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
+      <div className="c2-sky" aria-hidden="true" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
         <img className="c2-cl" src="/sky/cloud-alto.webp" alt="" style={{ width: 640, left: -130, top: -60, ...at.cloud(0.32) }} draggable={false} />
         <img className="c2-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 780, left: -260, top: 340, ...at.cloud(0.9) }} draggable={false} />
         <img className="c2-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 520, left: 120, top: 60, ...at.cloud(0.45), transform: 'scaleX(-1)' }} draggable={false} />
@@ -68,7 +68,7 @@ export function Codex2Hero({ d }: { d: HeroInfo }) {
             <stop offset="1" stopColor="#8f6a26" />
           </linearGradient>
         </defs>
-        <path d={`M0 0 L430 0 L430 470 ${WINDOW.replace(/^M/, 'L')} L0 470 Z`} fill="url(#c2-lap)" fillRule="evenodd" data-ground="" />
+        <path d={`M0 0 L430 0 L430 470 ${WINDOW.replace(/^M/, 'L')} L0 470 Z`} fill="url(#c2-lap)" fillRule="evenodd" />
         {(GEO.heroStars as number[][]).map(([x, y, r], i) => (
           <circle key={i} cx={x} cy={y} r={r} fill="#e2c27c" opacity=".85" />
         ))}

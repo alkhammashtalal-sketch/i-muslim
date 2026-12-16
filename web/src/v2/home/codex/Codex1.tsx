@@ -63,7 +63,7 @@ export function Codex1Hero({ d }: { d: HeroInfo }) {
   const g = [d.gDate, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(' ✦ ')
   return (
     <div className="cx1-hero-in" data-testid="codex1-hero">
-      <div className="cx1-sky" aria-hidden="true" data-ground="" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
+      <div className="cx1-sky" aria-hidden="true" style={at.bg ? { background: at.bg } : undefined} data-sky={d.sky}>
         <img className="cx1-cl" src="/sky/cloud-alto.webp" alt="" style={{ width: 640, left: -130, top: -140, ...at.cloud(0.32) }} draggable={false} />
         <img className="cx1-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 780, left: -260, top: 300, ...at.cloud(0.9) }} draggable={false} />
         <img className="cx1-cl" src="/sky/cloud-wisp.webp" alt="" style={{ width: 520, left: 120, top: -30, ...at.cloud(0.45), transform: 'scaleX(-1)' }} draggable={false} />
@@ -102,7 +102,7 @@ export function Codex1Hero({ d }: { d: HeroInfo }) {
         <p className="cx1-gdate">{g}</p>
         {d.occasion}
       </div>
-      <div className="cx1-folio" aria-hidden="true" data-ground="" />
+      <div className="cx1-folio" aria-hidden="true" />
       <svg className="cx1-folio-lines" width="430" height="120" viewBox="0 0 430 120" aria-hidden="true" focusable="false" fill="none">
         <path d="M0 82 L134 82 C166 82 188 69 202 40 C207 29 211 18 215 9 C219 18 223 29 228 40 C242 69 264 82 296 82 L430 82" stroke="#b8913f" strokeWidth="1.2" />
         <path d="M0 86 L136 86 C168 86 191 73 205 44 C209 35 212 26 215 19 C218 26 221 35 225 44 C239 73 262 86 294 86 L430 86" stroke="#e2c27c" strokeWidth=".8" opacity=".9" />

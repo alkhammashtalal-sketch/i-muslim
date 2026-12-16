@@ -57,7 +57,7 @@ export function Sky1Backdrop({ sky }: { sky: SkyKey }) {
   const k = day ? 1 : T.clouds
   const stars = T.stars ? (GEO.stars as Record<string, number[][]>)[T.stars] : []
   return (
-    <div className="g1-backdrop" aria-hidden="true" style={{ background: `linear-gradient(180deg,${sky1Gradient(sky)})` }} data-testid="sky1-backdrop" data-sky={sky} data-ground="">
+    <div className="g1-backdrop" aria-hidden="true" style={{ background: `linear-gradient(180deg,${sky1Gradient(sky)})` }} data-testid="sky1-backdrop" data-sky={sky}>
       {stars.length > 0 && (
         <svg className="g1-stars" width="430" height="556" viewBox="0 0 430 556">
           {stars.map(([x, y, r, o], i) => (
