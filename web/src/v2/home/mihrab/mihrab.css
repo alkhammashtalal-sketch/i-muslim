@@ -1301,6 +1301,22 @@
 .mh-page .mh-card .wc-sky.wc-linesky + .wc-gold {
   display: none;
 }
+/* talal-1216 §6.1 (Talal 16 December, picture 01): the open card's head in this skin is its count line alone (31 px), and
+ * the fold button (44 px, centred on it by .wc-skyfold) ran past both its edges: clipped at the top, sitting on the
+ * gold line under it, and grey (the lapis sky's own button, drawn here on paper). The head now holds the button whole,
+ * on the count line's row, 10 px clear above and below (the gold line ≥ 8 pt away), in the paper card's colours. */
+.mh-page .mh-card .wc.is-top .wc-sky.wc-linesky {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: 10px 70px;
+}
+.mh-page .mh-card .wc.is-top .wc-skyfold .wc-open.is-sky {
+  border-color: rgba(167, 127, 51, 0.55);
+  background: rgba(255, 255, 255, 0.35);
+  color: var(--wc-head, #7f5318);
+}
 .mh-page .mh-card .wc-sky .wc-skyline {
   background: none;
   box-shadow: none;
