@@ -41,18 +41,12 @@ cap_of() {
 LAYER_CAP="${LAYER_CAP:-250}"
 [ -d "$APP" ] || { echo "gate: no app at $APP (build it first, see the head of this file)" >&2; exit 2; }
 grep -rqE 'sky-test\.json' "$APP/public/assets" || { echo "gate: $APP is not a TEST build (VITE_SKY_TEST=1)" >&2; exit 2; }
-# the looks' pictures (web/public/looks, option (c)) drawn from this very code, and served by the app's server: the
-# app carries none and fetches them from it (web/src/v2/home/builder/look-pictures.ts). The server is the build's
-# VITE_API_BASE: `next` once deployed with this code, or before that a preview of this branch's web build
-# (in web/: npx vite build --outDir <d> && npx vite preview --outDir <d> --port <p>, and the TEST build made with
-# VITE_API_BASE=http://localhost:<p>).
+# the looks' grounds (web/public/looks, one picture per look and reading direction, shipped in the app; their words are
+# set live, builder/thumb-text.tsx) drawn from this very code, and carried by this build: nothing is fetched
 node "$ROOT/web/scripts/looks-pictures-hash.mjs" --check || exit 2
-API="$(grep -o 'connect-src [^;"]*' "$APP/public/index.html" | head -1 | awk '{print $NF}')"
-PIC="looks/$LANG_/$(node -p "Object.keys(require('$ROOT/web/src/v2/home/builder/pictures.json').looks)[0]").webp"
-if ! curl -sf "$API/$PIC" | cmp -s - "$ROOT/web/public/$PIC"; then
-  echo "gate: $API/$PIC is not this code's picture (the server has not this build: see above)" >&2
-  exit 2
-fi
+for f in "$ROOT"/web/public/looks/*.webp; do
+  cmp -s "$f" "$APP/public/looks/$(basename "$f")" || { echo "gate: $APP does not carry this code's $(basename "$f") (build it again)" >&2; exit 2; }
+done
 mkdir -p "$OUT"
 
 # the pids of a simulator's processes (its launchd_sim and all under it), by its UDID

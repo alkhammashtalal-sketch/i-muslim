@@ -1,7 +1,10 @@
-// The pictures of «التصاميم الجاهزة» (web/public/looks/<lang>/<look>.webp, Talal 16 Dec §1.2 option (c)) are drawn from
-// the home's own code. This is the fingerprint of that code (every file of web/src/v2/home but the previews' own, which
-// show the pictures and draw nothing of the page: pictures.json, Thumbs.tsx, thumbs.css, look-pictures.ts), kept in pictures.json when they are drawn; scripts/ios-memory-gate.sh refuses a build whose pictures were drawn
-// from other code, so a changed look is never shown by an old picture.
+// The pictures of «التصاميم الجاهزة» (web/public/looks/<look>-<dir>.webp, Talal 16 Dec §1) and the frames of their
+// words (pictures.json) are drawn from the home's own code. This is the fingerprint of every file that draws a look's
+// ground or places its words: the home's code (web/src/v2/home, but the previews' own files, which show the pictures
+// and draw nothing of the page), the shared parts it draws with (the shell's styles and fonts, the ornaments, the brand
+// marks, the ink centring), and the pictures it lays (web/public/art, the sky's clouds and grounds). It is kept in
+// pictures.json when they are drawn; the unit suite (worker/test/crash-talal1216.test.ts) and the memory gate
+// (scripts/ios-memory-gate.sh) refuse pictures drawn from other code, so a changed look is never shown by an old one.
 //   node web/scripts/looks-pictures-hash.mjs           # prints the fingerprint
 //   node web/scripts/looks-pictures-hash.mjs --check   # exit 1 if pictures.json was drawn from other code
 import crypto from 'node:crypto'
@@ -12,20 +15,49 @@ import { fileURLToPath } from 'node:url'
 const WEB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const HOME = path.join(WEB, 'src/v2/home')
 export const MANIFEST = path.join(HOME, 'builder/pictures.json')
-const NOT_DRAWN = new Set([MANIFEST, ...['Thumbs.tsx', 'thumbs.css', 'look-pictures.ts'].map((f) => path.join(HOME, 'builder', f))])
+/** What a look's ground is drawn from: folders (all their files) and single files, from web/. */
+export const GROUND = [
+  'src/v2/home',
+  'src/styles',
+  'src/v2/ink-centre.ts',
+  'src/v2/ink-nudge.ts',
+  'src/v2/ink-room.ts',
+  'src/v2/use-ink.ts',
+  'src/components/BrandMarks.tsx',
+  'src/components/bleed.ts',
+  'src/components/Ornaments.tsx',
+  'src/main.tsx',
+  'index.html',
+  'public/art',
+  'public/sky',
+]
+/** The previews' own files and what only the settings show: they draw nothing of a page. */
+const NOT_DRAWN = new Set(
+  [MANIFEST, ...['Thumbs.tsx', 'thumbs.css', 'thumb-text.tsx'].map((f) => path.join(HOME, 'builder', f)), ...['LookSettings.tsx', 'look-settings.css'].map((f) => path.join(HOME, 'sky', f))],
+)
+const isNotDrawn = (p) => NOT_DRAWN.has(p) || /[\\/]sky[\\/]thumb-[^\\/]+\.webp$/.test(p)
 
-export function sourcesHash() {
+export function groundFiles() {
   const files = []
   const walk = (d) => {
     for (const e of fs.readdirSync(d, { withFileTypes: true })) {
       const p = path.join(d, e.name)
       if (e.isDirectory()) walk(p)
-      else if (!NOT_DRAWN.has(p)) files.push(p)
+      else if (!isNotDrawn(p)) files.push(p)
     }
   }
-  walk(HOME)
+  for (const g of GROUND) {
+    const p = path.join(WEB, g)
+    if (!fs.existsSync(p)) continue
+    if (fs.statSync(p).isDirectory()) walk(p)
+    else files.push(p)
+  }
+  return files.sort()
+}
+
+export function sourcesHash() {
   const h = crypto.createHash('sha256')
-  for (const f of files.sort()) h.update(path.relative(WEB, f)).update('\0').update(fs.readFileSync(f)).update('\0')
+  for (const f of groundFiles()) h.update(path.relative(WEB, f).split(path.sep).join('/')).update('\0').update(fs.readFileSync(f)).update('\0')
   return h.digest('hex').slice(0, 16)
 }
 

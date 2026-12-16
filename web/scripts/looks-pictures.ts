@@ -1,18 +1,19 @@
-// The pictures of «التصاميم الجاهزة» (Talal 16 Dec, relay/w1/topics/talal-1216-review.md §1.2, option (c), measured the
-// lightest): each ready look's page, from its top, drawn once per interface language when the app is built, kept as WebP
-// in web/public/looks/<lang>/<look>.webp, with its list in web/src/v2/home/builder/pictures.json. The grid shows them as
-// pictures (builder/Thumbs.tsx): no copy of the page per preview, nothing drawn while the reader scrolls. Each picture is
-// in its language (add256 §4), with Makkah named in that language and one fixed day.
-// A look not in the list, a look with other parts (the default's arch or crest, «تصميمي», the builder's options) or a
-// language without its pictures is drawn live as before (Thumbs.tsx LiveThumb).
+// The pictures of «التصاميم الجاهزة» (Talal 16 Dec, relay/w1/topics/talal-1216-review.md §1; the coordinator's decision
+// of 16 Dec 18:07: one shared picture per look, no word in it, nothing fetched): each ready look's page from its top,
+// drawn once per reading direction when the app is built, with every word the page writes hidden (its ground, frames
+// and ornaments only), kept small in web/public/looks/<look>-<dir>.webp and shipped in the app. The words are set over
+// it live in the reader's language (builder/thumb-text.tsx), where the page sets them and as it sets them: this script
+// measures each word's frame on the page itself (its box, how it grows with a longer text, and its type) and keeps
+// them in web/src/v2/home/builder/pictures.json.
+// A look not in the list, or drawn with other parts (the default's arch or crest, «تصميمي», the builder's options), is
+// drawn live as before (Thumbs.tsx LiveThumb).
 //   (in web/) npx vite build && npx vite preview --port <p> &   then   BASE_URL=http://localhost:<p> npx tsx scripts/looks-pictures.ts
-// Under the web lock (the skill heavy-locks). Draw them again whenever the home's code changes: the memory gate
-// (scripts/ios-memory-gate.sh) checks the fingerprint (looks-pictures-hash.mjs).
+// Under the web lock (the skill heavy-locks). Draw them again whenever a look's ground changes: the unit suite
+// (worker/test/crash-talal1216.test.ts) and the memory gate check the fingerprint (looks-pictures-hash.mjs).
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { chromium } from 'playwright'
-import { LANGS } from '../src/i18n'
+import { chromium, type Page } from 'playwright'
 import { HOME_LOOKS, NEW_LOOKS } from '../src/v2/home/sky/look'
 import { lookOf } from '../src/v2/home/sections/registry'
 import { MANIFEST, sourcesHash } from './looks-pictures-hash.mjs'
@@ -21,108 +22,280 @@ const BASE = process.env.BASE_URL ?? ''
 if (!/^http:\/\/(localhost|127\.0\.0\.1):\d+/.test(BASE)) throw new Error('BASE_URL: a local preview of this build (vite preview)')
 const WEB = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const OUT = path.join(WEB, 'public/looks')
-// the picture: the board's 430 wide, 1.5 times as tall (the tallest preview that takes a picture, «مظهر يومك»'s 58×86,
-// shows 1.48; the builder's are drawn live), at the grid's 144 drawn three times: 432 × 648
+// the board's 430 wide, 1.5 times as tall (the tallest preview that takes a picture, «مظهر يومك»'s 58×86, shows 1.48);
+// kept at twice the grid's 144 (three to a row on a phone draw it at 120–130)
 const W = 430
 const H = 645
-const DPR = 432 / 430
-/** The picture's width and WebP quality: the app folder's budget (budget-0072-add160) holds 224 of them in the iPhone's
- *  headroom; PIC_TRIAL="288:0.6,324:0.7" prints the bytes each choice would take, writing nothing. */
-const PIC_W = Number(process.env.PIC_W ?? 432)
-const PIC_Q = Number(process.env.PIC_Q ?? 0.75)
-const TRIAL = process.env.PIC_TRIAL ? process.env.PIC_TRIAL.split(',').map((t) => t.split(':').map(Number) as [number, number]) : null
-const trial: Record<string, number> = {}
-const DAY = '2026-12-16T09:10:00+03:00'
+const PIC_W = Number(process.env.PIC_W ?? 288)
+const PIC_Q = Number(process.env.PIC_Q ?? 0.62)
+export const DAY = '2026-12-16T09:10:00+03:00'
+const PLACE = { lat: 21.427, lng: 39.826, timeZone: 'Asia/Riyadh', source: 'city', name: 'مكة المكرمة', nameLang: 'ar' }
 const looks = HOME_LOOKS.filter((l) => (NEW_LOOKS as readonly string[]).includes(l))
-const only = process.env.LANGS ? process.env.LANGS.split(',') : null
-const langs = LANGS.map((l) => l.code).filter((c) => !only || only.includes(c))
+/** Each direction drawn in its reference language. */
+export const DIRS = { rtl: 'ar', ltr: 'en' } as const
 
-// Makkah (public/geo/cities.json row 303) in each language: the list's own Arabic, GeoNames' name, else its Latin name
-const cities = JSON.parse(fs.readFileSync(path.join(WEB, 'public/geo/cities.json'), 'utf8')) as { rows: [string, string | 0, number, number][] }
-const MAKKAH = cities.rows.findIndex((r) => r[0] === 'Makkah')
-const makkah = (lang: string) => {
-  const row = cities.rows[MAKKAH]
-  if (lang === 'ar') return String(row[1])
-  const f = path.join(WEB, `public/geo/names/${lang}.json`)
-  const n = fs.existsSync(f) ? (JSON.parse(fs.readFileSync(f, 'utf8')) as { names: Record<string, string> }).names[String(MAKKAH)] : undefined
-  return n ?? row[0]
+/** Opens a look's page at the fixed day, in `lang`, ready and still. */
+export async function openLook(page: Page, base: string, look: string, lang: string, place: object | null = PLACE) {
+  await page.clock.install({ time: new Date(DAY) })
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  await page.route('**/api/**', (r) => r.abort())
+  await page.addInitScript(
+    ([lang, look, place]) => {
+      localStorage.setItem('muslim.welcome.v1', '1')
+      if (place) localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false, look }))
+    },
+    [lang, look, place] as const,
+  )
+  await page.goto(`${base}/?lang=${lang}`)
+  await page.locator('[data-testid=mihrab-home]').waitFor({ timeout: 30_000 })
+  await page.clock.runFor(4500)
+  await page.locator('[data-testid=mihrab-home]:not(.is-loading)').waitFor({ timeout: 30_000 })
+  await page.evaluate(() => document.fonts.ready)
+  // the page alone, as a preview draws it: not the app's tab bar over it
+  await page.addStyleTag({ content: '.v2-nav { display: none !important; }' })
+  await page.clock.runFor(1500)
 }
+
+// In the page: every word in the picture's height, its slot, its frame and the frame's type; then every frame hidden.
+const RECORD = `(() => {
+  const H = ${H}
+  const PROPS = ['display','flex-direction','flex-wrap','justify-content','align-items','align-self','align-content','row-gap','column-gap','flex-grow','flex-shrink','flex-basis','order','text-align','direction','unicode-bidi','white-space','overflow-wrap','word-break','font-family','font-size','font-weight','font-style','line-height','font-feature-settings','font-variant-numeric','letter-spacing','word-spacing','text-transform','color','-webkit-text-fill-color','-webkit-text-stroke-width','-webkit-text-stroke-color','text-shadow','opacity','background-color','background-image','-webkit-background-clip','background-clip','background-size','background-position','background-repeat','border-top-width','border-top-style','border-top-color','border-right-width','border-right-style','border-right-color','border-bottom-width','border-bottom-style','border-bottom-color','border-left-width','border-left-style','border-left-color','border-top-left-radius','border-top-right-radius','border-bottom-right-radius','border-bottom-left-radius','box-shadow','padding-top','padding-right','padding-bottom','padding-left','margin-top','margin-right','margin-bottom','margin-left','min-width','max-width','min-height','box-sizing','vertical-align','text-decoration-line']
+  const DEF = { 'flex-grow':'0','flex-shrink':'1','flex-basis':'auto','order':'0','row-gap':'normal','column-gap':'normal','opacity':'1','background-color':'rgba(0, 0, 0, 0)','background-image':'none','box-shadow':'none','text-shadow':'none','-webkit-text-stroke-width':'0px','min-width':'auto','max-width':'none','min-height':'auto','unicode-bidi':'normal','letter-spacing':'normal','word-spacing':'0px','text-transform':'none','font-style':'normal','font-feature-settings':'normal','font-variant-numeric':'normal','vertical-align':'baseline','text-decoration-line':'none','overflow-wrap':'normal','word-break':'normal','align-self':'auto','align-content':'normal','background-size':'auto','background-position':'0% 0%','background-repeat':'repeat','background-clip':'border-box','-webkit-background-clip':'border-box' }
+  const camel = (p) => (p.startsWith('-webkit-') ? 'Webkit-' + p.slice(8) : p).replace(/-(.)/g, (_, c) => c.toUpperCase())
+  const INHERITED = /^(text-align|direction|white-space|overflow-wrap|word-break|font-.*|line-height|letter-spacing|word-spacing|text-transform|color|-webkit-text-.*|text-shadow)$/
+  const FLEX = /^(flex-direction|flex-wrap|justify-content|align-items|align-content|row-gap|column-gap)$/
+  const MORE_DEF = { 'flex-direction':'row','flex-wrap':'nowrap','justify-content':'normal','align-items':'normal','box-sizing':'border-box','white-space':'normal','line-height':'normal','text-align':'start','font-weight':'400' }
+  const full = (el) => { const cs = getComputedStyle(el); const m = {}; for (const p of PROPS) m[p] = cs.getPropertyValue(p); return m }
+  const styleOf = (el, parent) => {
+    const m = full(el)
+    const st = {}
+    const flex = /flex|grid/.test(m.display)
+    for (const p of PROPS) {
+      const v = m[p]
+      if (v === '' || p === 'direction') continue
+      if (INHERITED.test(p)) {
+        if (parent ? parent[p] === v : MORE_DEF[p] === v || DEF[p] === v) continue
+        if ((p === '-webkit-text-fill-color' || p === '-webkit-text-stroke-color') && v === m.color) continue
+      } else {
+        if (DEF[p] === v || MORE_DEF[p] === v) continue
+        if (FLEX.test(p) && !flex) continue
+        if (p === 'display' && v === 'block') continue
+      }
+      if (/^(margin|padding|border-.*-width)/.test(p) && v === '0px') continue
+      if (/^border-.*-(style|color)$/.test(p) && m[p.replace(/(style|color)$/, 'width')] === '0px') continue
+      if (/radius$/.test(p) && v === '0px') continue
+      if (!parent && /^margin/.test(p)) continue
+      st[camel(p)] = v
+    }
+    // one border and one radius when the four sides agree
+    const sides = ['Top', 'Right', 'Bottom', 'Left']
+    for (const k of ['Width', 'Style', 'Color']) {
+      const vs = sides.map((sd) => st['border' + sd + k])
+      if (vs[0] !== undefined && vs.every((v) => v === vs[0])) { sides.forEach((sd) => delete st['border' + sd + k]); st['border' + k] = vs[0] }
+    }
+    const rs = ['TopLeft', 'TopRight', 'BottomRight', 'BottomLeft'].map((c) => 'border' + c + 'Radius')
+    if (st[rs[0]] !== undefined && rs.every((r) => st[r] === st[rs[0]])) { const v = st[rs[0]]; rs.forEach((r) => delete st[r]); st.borderRadius = v }
+    return { st, m }
+  }
+  const own = (el) => [...el.childNodes].filter((n) => n.nodeType === 3 && n.textContent.trim())
+  const els = []
+  const walk = (el) => {
+    const r = el.getBoundingClientRect()
+    if (own(el).length && r.top < H && r.bottom > 0 && r.width > 1 && getComputedStyle(el).visibility !== 'hidden' && !el.closest('.v2-nav, .sr-only')) els.push(el)
+    for (const c of el.children) walk(c)
+  }
+  walk(document.body)
+  const slotOf = (el) => {
+    const cls = el.getAttribute('class') || ''
+    const t = el.textContent.trim()
+    if (el.closest('.wordmark')) return null
+    if (el.tagName.toLowerCase() === 'text') return 'arc:' + el.getAttribute('data-label')
+    if (el.closest('[data-testid=mihrab-lang]')) return 'lang'
+    if (el.closest('[data-testid=mihrab-occasion]')) return 'occ'
+    if (el.closest('[data-testid=home-prayer-now]')) return 'now'
+    if (/-city\\b/.test(cls)) return 'city'
+    if (/-hday\\b/.test(cls)) return 'hday'
+    if (/-hmonth\\b/.test(cls)) return 'hmonth'
+    if (/-gdate\\b/.test(cls)) return 'gdate'
+    if (/\\bmh-qlabel\\b/.test(cls)) return 'qlabel'
+    if (/-sunan\\b/.test(cls)) return 'sunan'
+    if (/-next-in\\b/.test(cls)) return 'nextIn'
+    if (el.closest('[class*=-next-name]')) return /[0-9\\u0660-\\u0669\\u06f0-\\u06f9:]/.test(t) ? 'nextNameAt' : 'nextName'
+    if (el.closest('h2') && el.closest('[data-testid=mihrab-next]')) return 'nextTitle'
+    throw new Error('a word with no slot: ' + cls + ' «' + t + '»')
+  }
+  const inline = (e) => /^inline($| )/.test(getComputedStyle(e).display) && getComputedStyle(e).display !== 'inline-block' && getComputedStyle(e).display !== 'inline-flex'
+  const decorated = (e) => { const cs = getComputedStyle(e); return cs.backgroundImage !== 'none' || cs.backgroundColor !== 'rgba(0, 0, 0, 0)' || cs.borderTopWidth !== '0px' }
+  const rect = (e) => e.getBoundingClientRect()
+  const doubled = (el, f) => {
+    const nodes = own(el)
+    const old = nodes.map((n) => n.textContent)
+    nodes.forEach((n) => (n.textContent = n.textContent + ' ' + n.textContent.trim()))
+    const out = f()
+    nodes.forEach((n, i) => (n.textContent = old[i]))
+    return out
+  }
+  const arc = []
+  const words = []
+  for (const el of els) {
+    const slot = slotOf(el)
+    if (!slot) continue
+    if (slot.startsWith('arc:')) {
+      const cs = getComputedStyle(el)
+      arc.push({ s: slot, x: +el.getAttribute('x'), y: +el.getAttribute('y'), a: el.getAttribute('text-anchor') || 'start', fs: parseFloat(el.getAttribute('font-size')), fw: el.getAttribute('font-weight'), fill: el.getAttribute('fill'), stroke: el.getAttribute('stroke'), sw: +el.getAttribute('stroke-width') })
+      el.style.visibility = 'hidden'
+      continue
+    }
+    words.push({ el, slot })
+  }
+  // each word's frame: its first box that is not inline, then up through boxes that grow with it and are drawn (a pill)
+  const frameOf = (el) => {
+    let f = el
+    while (f.parentElement && inline(f)) f = f.parentElement
+    for (;;) {
+      const p = f.parentElement
+      if (!p || !decorated(p) && !/inline/.test(getComputedStyle(p).display)) break
+      const b = rect(p).width
+      const a = doubled(el, () => rect(p).width)
+      if (Math.abs(a - b) < 0.5) break
+      f = p
+    }
+    return f
+  }
+  const fr = words.map((w) => ({ ...w, f: frameOf(w.el) }))
+  // words whose frames move each other (one line, or one row that wraps) share their nearest common box
+  const group = fr.map((_, i) => i)
+  const find = (i) => (group[i] === i ? i : (group[i] = find(group[i])))
+  for (let i = 0; i < fr.length; i++) {
+    const before = fr.map((w) => rect(w.f))
+    const after = doubled(fr[i].el, () => fr.map((w) => rect(w.f)))
+    // on one line: moved along it, not pushed down by a line above that wraps (that push is kept as measured)
+    for (let j = 0; j < fr.length; j++) if (j !== i && Math.abs(after[j].left - before[j].left) > 0.5 && Math.abs(after[j].top - before[j].top) < 0.5) group[find(j)] = find(i)
+  }
+  const lca = (a, b) => { let x = a; while (x && !x.contains(b)) x = x.parentElement; return x }
+  const roots = new Map()
+  fr.forEach((w, i) => { const g = find(i); roots.set(g, roots.has(g) ? lca(roots.get(g), w.f) : w.f) })
+  const frames = []
+  for (const [g, root] of roots) {
+    const mine = fr.filter((_, i) => find(i) === g)
+    const r0 = rect(root)
+    // how the frame takes a longer word: its width, its edges
+    let wGrow = false, lMove = false, rMove = false, tMove = false, hGrow = false
+    for (const w of mine) {
+      const r1 = doubled(w.el, () => rect(root))
+      if (Math.abs(r1.width - r0.width) > 0.5) wGrow = true
+      if (Math.abs(r1.left - r0.left) > 0.5) lMove = true
+      if (Math.abs(r1.right - r0.right) > 0.5) rMove = true
+      if (Math.abs(r1.top - r0.top) > 0.5) tMove = true
+      if (Math.abs(r1.height - r0.height) > 0.5) hGrow = true
+    }
+    const at = {}
+    if (!wGrow) { at.l = r0.left; at.w = r0.width } else if (!lMove) at.l = r0.left; else if (!rMove) at.r = ${W} - r0.right; else at.cx = (r0.left + r0.right) / 2
+    if (!tMove) at.t = r0.top; else at.cy = (r0.top + r0.bottom) / 2
+    if (!hGrow) at.h = r0.height
+    // a frame that grows: its room, up to the inner edge of the first box around it that does not grow with it
+    if (wGrow) {
+      let A = root.parentElement
+      while (A && A.parentElement) {
+        const b = rect(A).width
+        if (mine.every((w) => Math.abs(doubled(w.el, () => rect(A).width) - b) < 0.5)) break
+        A = A.parentElement
+      }
+      const ra = rect(A)
+      const pc = getComputedStyle(A)
+      const inL = ra.left + parseFloat(pc.paddingLeft)
+      const inR = ra.right - parseFloat(pc.paddingRight)
+      at.mw = at.l != null ? inR - r0.left : at.r != null ? r0.right - inL : 2 * Math.min(at.cx - inL, inR - at.cx)
+    }
+    const k = root.offsetWidth ? r0.width / root.offsetWidth : 1
+    if (Math.abs(k - 1) > 0.01) at.k = k
+    // the tree from the frame down to its words, each with its type
+    const keep = new Set()
+    for (const w of mine) { let x = w.el; while (x && x !== root) { keep.add(x); x = x.parentElement } }
+    const node = (el, parent) => {
+      const { st, m } = styleOf(el, parent)
+      const n = { st }
+      const w = mine.find((m) => m.el === el)
+      if (w) n.s = w.slot
+      if (/(^|\\s)(mh-fit|[a-z0-9]+-t)(\\s|$)/.test(el.getAttribute('class') || '')) {
+        n.fit = 1
+        // its size before the page shrank it to fit (the overlay fits it again, in the reader's language)
+        const k = parseFloat(getComputedStyle(el).getPropertyValue('--fit'))
+        if (k > 0 && k < 1) n.st.fontSize = Math.round((parseFloat(m['font-size']) / k) * 100) / 100 + 'px'
+      }
+      if (el.tagName.toLowerCase() === 'bdi') n.bdi = 1
+      const kids = [...el.children].filter((c) => keep.has(c)).map((c) => node(c, m))
+      if (kids.length) n.k = kids
+      return n
+    }
+    frames.push({ at: Object.fromEntries(Object.entries(at).map(([a, v]) => [a, Math.round(v * 10) / 10])), n: node(root, null) })
+    root.style.visibility = 'hidden'
+  }
+  for (const w of fr) w.el.style.visibility = 'hidden'
+  return { html: frames, arc }
+})()`
 
 async function main() {
   const browser = await chromium.launch({ channel: 'chrome' })
+  fs.rmSync(OUT, { recursive: true, force: true })
+  fs.mkdirSync(OUT, { recursive: true })
+  const words: Record<string, Record<string, unknown>> = {}
   let bytes = 0
-  if (!only) fs.rmSync(OUT, { recursive: true, force: true })
-  for (const lang of langs) {
-    fs.mkdirSync(path.join(OUT, lang), { recursive: true })
-    const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: DPR, isMobile: true, hasTouch: true, locale: lang })
+  for (const [dir, lang] of Object.entries(DIRS)) {
+    const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, locale: lang })
     for (const look of looks) {
       const page = await ctx.newPage()
-      await page.clock.install({ time: new Date(DAY) })
-      await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-      await page.route('**/api/**', (r) => r.abort())
-      const place = { lat: 21.427, lng: 39.826, timeZone: 'Asia/Riyadh', source: 'city', name: makkah(lang) }
-      await page.addInitScript(
-        ([lang, look, place]) => {
-          localStorage.setItem('muslim.welcome.v1', '1')
-          localStorage.setItem('muslim.place.v1', JSON.stringify(place))
-          localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false, look }))
-        },
-        [lang, look, place] as const,
-      )
-      await page.goto(`${BASE}/?lang=${lang}`)
-      await page.locator('[data-testid=mihrab-home]').waitFor({ timeout: 30_000 })
-      await page.clock.runFor(4500)
-      await page.locator('[data-testid=mihrab-home]:not(.is-loading)').waitFor({ timeout: 30_000 })
-      await page.evaluate(() => document.fonts.ready)
-      // the page alone, as a preview draws it: not the app's tab bar over it
-      await page.addStyleTag({ content: '.v2-nav { display: none !important; }' })
-      await page.clock.runFor(1500)
+      await openLook(page, BASE, look, lang)
+      const rec = (await page.evaluate(RECORD)) as { html: unknown[]; arc: unknown[] }
+      ;(words[look] ??= {})[dir] = rec
+      await page.clock.runFor(300)
       const png = await page.screenshot({ clip: { x: 0, y: 0, width: W, height: H }, animations: 'disabled', caret: 'hide' })
-      const encode = (w: number, q: number) =>
-        page.evaluate(
-          async ([b64, w, q]) => {
-            const img = new Image()
-            img.src = `data:image/png;base64,${b64}`
-            await img.decode()
-            const c = document.createElement('canvas')
-            c.width = w
-            c.height = Math.round((img.naturalHeight * w) / img.naturalWidth)
-            const x = c.getContext('2d')!
-            x.imageSmoothingQuality = 'high'
-            x.drawImage(img, 0, 0, c.width, c.height)
-            return c.toDataURL('image/webp', q).split(',')[1]
-          },
-          [png.toString('base64'), w, q] as const,
-        )
-      if (TRIAL) {
-        for (const [w, q] of TRIAL) trial[`${w}@${q}`] = (trial[`${w}@${q}`] ?? 0) + Buffer.from(await encode(w, q), 'base64').length
-        await page.close()
-        continue
-      }
-      const webp = await encode(PIC_W, PIC_Q)
+      const webp = await page.evaluate(
+        async ([b64, w, q]) => {
+          const img = new Image()
+          img.src = `data:image/png;base64,${b64}`
+          await img.decode()
+          const c = document.createElement('canvas')
+          c.width = w
+          c.height = Math.round((img.naturalHeight * w) / img.naturalWidth)
+          const x = c.getContext('2d')!
+          x.imageSmoothingQuality = 'high'
+          x.drawImage(img, 0, 0, c.width, c.height)
+          return c.toDataURL('image/webp', q).split(',')[1]
+        },
+        [png.toString('base64'), PIC_W, PIC_Q] as const,
+      )
       const buf = Buffer.from(webp, 'base64')
-      fs.writeFileSync(path.join(OUT, lang, `${look}.webp`), buf)
+      fs.writeFileSync(path.join(OUT, `${look}-${dir}.webp`), buf)
       bytes += buf.length
+      console.log(`looks-pictures: ${look}-${dir} ${buf.length} bytes, ${rec.html.length} frames, ${rec.arc.length} path words`)
       await page.close()
     }
     await ctx.close()
-    console.log(`looks-pictures: ${lang} done`)
   }
   await browser.close()
-  if (TRIAL) {
-    for (const [k, n] of Object.entries(trial)) console.log(`looks-pictures trial ${k}: ${n} bytes for ${langs.length} languages, ${Math.round((n * 32) / langs.length)} for 32`)
-    return
+  // the long values met more than once (the fonts, the shadows) kept once, by their number
+  const count = new Map<string, number>()
+  type N = { st: Record<string, string>; k?: N[] }
+  const each = (f: (n: N) => void) => {
+    const walk = (n: N) => (f(n), n.k?.forEach(walk))
+    for (const l of Object.values(words)) for (const d of Object.values(l)) for (const fr of (d as { html: { n: N }[] }).html) walk(fr.n)
   }
-  const all = LANGS.map((l) => l.code).filter((c) => looks.every((k) => fs.existsSync(path.join(OUT, c, `${k}.webp`))))
+  each((n) => Object.values(n.st).forEach((v) => v.length > 20 && count.set(v, (count.get(v) ?? 0) + 1)))
+  const dict = [...count].filter(([, c]) => c > 1).map(([v]) => v)
+  each((n) => {
+    for (const [k, v] of Object.entries(n.st)) if (dict.includes(v)) n.st[k] = `@${dict.indexOf(v)}`
+  })
   const manifest = {
-    _about: 'The pictures of «التصاميم الجاهزة» (Talal 16 Dec §1.2 option (c)): web/public/looks/<lang>/<look>.webp, drawn by web/scripts/looks-pictures.ts from the code whose fingerprint is `sources` (looks-pictures-hash.mjs); `looks` each look’s parts when drawn (a look drawn with other parts is drawn live).',
+    _about: 'The pictures of «التصاميم الجاهزة» (Talal 16 Dec §1; the coordinator, 16 Dec 18:07): web/public/looks/<look>-<dir>.webp, each look’s ground with no word in it, drawn by web/scripts/looks-pictures.ts from the code whose fingerprint is `sources` (looks-pictures-hash.mjs); `looks`: each look’s parts when drawn (a look with other parts is drawn live) and, per direction, the frames of its words (builder/thumb-text.tsx).',
     sources: sourcesHash(),
     day: DAY,
-    size: [PIC_W, Math.round((H * DPR * PIC_W) / Math.round(W * DPR))],
-    langs: all,
-    looks: Object.fromEntries(looks.map((l) => [l, Object.values(lookOf(l).skins).join(',')])),
+    size: [PIC_W, Math.round((H * PIC_W) / W)],
+    dict,
+    looks: Object.fromEntries(looks.map((l) => [l, { parts: Object.values(lookOf(l).skins).join(','), ...words[l] }])),
   }
-  fs.writeFileSync(MANIFEST, JSON.stringify(manifest, null, 2) + '\n')
-  console.log(`looks-pictures: ${langs.length} languages × ${looks.length} looks, ${bytes} bytes; ${MANIFEST}`)
+  fs.writeFileSync(MANIFEST, JSON.stringify(manifest) + '\n')
+  console.log(`looks-pictures: ${looks.length} looks × 2 directions, ${bytes} bytes; ${MANIFEST}`)
 }
-void main()
+if (process.argv[1] === fileURLToPath(import.meta.url)) void main()

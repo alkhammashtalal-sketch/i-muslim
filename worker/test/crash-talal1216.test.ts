@@ -143,46 +143,78 @@ describe('AppViewController: the launch screen over the reload, and the count on
   })
 })
 
-describe('Thumbs: the ready looks are kept pictures in the reader’s language; what is drawn live holds only what it shows', () => {
+describe('Thumbs: a ready look is its ground (one picture with no word, in the app) and its words set live over it; what is drawn live holds only what it shows', () => {
   const t = read('web/src/v2/home/builder/Thumbs.tsx')
+  const tx = read('web/src/v2/home/builder/thumb-text.tsx')
   const css = read('web/src/v2/home/builder/thumbs.css')
-  const pics = JSON.parse(read('web/src/v2/home/builder/pictures.json')) as { sources: string; langs: string[]; looks: Record<string, string>; size: number[] }
-  it('every look of the list has its picture in every language of the list, and only looks of the app are listed', async () => {
-    const { HOME_LOOKS } = await import('../../web/src/v2/home/sky/look')
-    const { LANGS } = await import('../../web/src/i18n')
-    const { lookOf } = await import('../../web/src/v2/home/sections/registry')
-    expect(pics.langs.length).toBe(LANGS.length)
-    for (const [look, parts] of Object.entries(pics.looks)) {
-      expect((HOME_LOOKS as readonly string[]).includes(look), look).toBe(true)
-      expect(parts, look).toBe(Object.values(lookOf(look as never).skins).join(','))
-      for (const lang of pics.langs) expect(fs.existsSync(path.join(ROOT, `web/public/looks/${lang}/${look}.webp`)), `${lang}/${look}`).toBe(true)
-    }
-    expect(pics.size).toEqual([432, 648])
+  type Node = { st: Record<string, string>; s?: string; k?: Node[] }
+  type Words = { html: { at: Record<string, number>; n: Node }[]; arc: { s: string }[] }
+  const pics = JSON.parse(read('web/src/v2/home/builder/pictures.json')) as { sources: string; dict: string[]; size: number[]; looks: Record<string, { parts: string; rtl: Words; ltr: Words }> }
+  const slots = (n: Node): string[] => [...(n.s ? [n.s] : []), ...(n.k ?? []).flatMap(slots)]
+  const count = (n: Node): number => 1 + (n.k ?? []).reduce((a, k) => a + count(k), 0)
+  it('the pictures were drawn from this code: every file of a look’s ground or of its words’ places (the unit suite’s own check)', async () => {
+    const { sourcesHash, groundFiles, GROUND } = await import('../../web/scripts/looks-pictures-hash.mjs')
+    expect(pics.sources, 'draw them again: BASE_URL=… npx tsx web/scripts/looks-pictures.ts (web/scripts/looks-pictures.ts)').toBe(sourcesHash())
+    // wider than the home's code: the shell's styles, the shared parts, and the art and the sky's pictures
+    for (const g of ['src/v2/home', 'src/styles', 'src/components/BrandMarks.tsx', 'src/components/Ornaments.tsx', 'public/art', 'public/sky']) expect(GROUND).toContain(g)
+    const files = (groundFiles() as string[]).map((f) => path.relative(path.join(ROOT, 'web'), f))
+    expect(files).toContain('src/v2/home/mihrab/mihrab.css')
+    expect(files).toContain('src/styles/tokens.css')
+    expect(files.some((f) => f.startsWith('public/art/'))).toBe(true)
+    // the previews' own files draw nothing of a page
+    for (const f of ['src/v2/home/builder/Thumbs.tsx', 'src/v2/home/builder/thumb-text.tsx', 'src/v2/home/builder/pictures.json']) expect(files).not.toContain(f)
   })
-  it('a picture only for a ready look drawn with its very parts, in a language of the list; else drawn live', async () => {
+  it('one picture per ready look and reading direction, no more, small, in the app; only looks of the app, with their parts', async () => {
+    const { HOME_LOOKS, NEW_LOOKS } = await import('../../web/src/v2/home/sky/look')
+    const { lookOf } = await import('../../web/src/v2/home/sections/registry')
+    const ready = HOME_LOOKS.filter((l) => (NEW_LOOKS as readonly string[]).includes(l))
+    expect(Object.keys(pics.looks).sort()).toEqual([...ready].sort())
+    const files = fs.readdirSync(path.join(ROOT, 'web/public/looks')).sort()
+    expect(files).toEqual(ready.flatMap((l) => [`${l}-ltr.webp`, `${l}-rtl.webp`]).sort())
+    let bytes = 0
+    for (const f of files) bytes += fs.statSync(path.join(ROOT, 'web/public/looks', f)).size
+    expect(bytes).toBeLessThan(70_000)
+    for (const [look, p] of Object.entries(pics.looks)) expect(p.parts, look).toBe(Object.values(lookOf(look as never).skins).join(','))
+    expect(pics.size).toEqual([288, 432])
+    // the apps carry them: no build drops them, nothing is fetched, no server path
+    expect(read('web/vite.config.ts')).not.toMatch(/'looks'/)
+    expect(read('web/public/_headers')).not.toMatch(/\/looks\//)
+    expect(fs.existsSync(path.join(ROOT, 'web/src/v2/home/builder/look-pictures.ts'))).toBe(false)
+    expect(t + tx).not.toMatch(/fetch\(|API_BASE|deviceBlobStore/)
+  })
+  it('the words: the reader’s city, day, Hijri date and next prayer, a few boxes each (under 60 a preview), no word drawn in the picture', () => {
+    const known = /^(lang|city|hday|hmonth|gdate|occ|qlabel|nextTitle|nextName|nextNameAt|nextIn|sunan|now|arc:(fajr|dhuhr|asr|maghrib|isha))$/
+    for (const [look, p] of Object.entries(pics.looks))
+      for (const d of ['rtl', 'ltr'] as const) {
+        const all = [...p[d].html.flatMap((f) => slots(f.n)), ...p[d].arc.map((a) => a.s)]
+        for (const s of all) expect(s, `${look} ${d}`).toMatch(known)
+        for (const s of ['city', 'hday', 'hmonth', 'gdate']) expect(all, `${look} ${d}`).toContain(s)
+        // the overlay's boxes: its root, each frame's boxes, the path's drawing and its words
+        const nodes = 1 + p[d].html.reduce((a, f) => a + count(f.n), 0) + (p[d].arc.length ? 1 + p[d].arc.length : 0)
+        expect(nodes, `${look} ${d}`).toBeLessThan(60)
+      }
+    expect(tx).toMatch(/cardHijri\(lang, now, offset\)/)
+    expect(tx).toMatch(/prayerState\(place, now, line\.prefs, line\.today\)/)
+    expect(tx).toMatch(/usePlaceName\(place\)/)
+    // nothing inherited from the grid (its centred text), and the language kept for the shaping (no `all: initial`)
+    expect(css).toMatch(/\.bd-thumb-words \{[^}]*text-align: start;[^}]*font: 400 16px \/ normal sans-serif;/)
+    expect(css).not.toMatch(/all: initial/)
+  })
+  it('a picture only for a ready look drawn with its very parts, by the reading direction; else drawn live', async () => {
     const { pictureOf } = await import('../../web/src/v2/home/builder/Thumbs')
     const { lookOf } = await import('../../web/src/v2/home/sections/registry')
     const [look] = Object.keys(pics.looks)
-    expect(pictureOf(lookOf(look as never), 'page', 'ur')).toBe(`/looks/ur/${look}.webp`)
-    expect(pictureOf(lookOf(look as never), 'page', 'xx')).toBeNull()
+    expect(pictureOf(lookOf(look as never), 'page', 'ur')?.src).toBe(`/looks/${look}-rtl.webp`)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.src).toBe(`/looks/${look}-ltr.webp`)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.arc).toEqual(pics.looks[look].ltr.arc)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.html.length).toBe(pics.looks[look].ltr.html.length)
     expect(pictureOf(lookOf(look as never), 'hero', 'ur')).toBeNull()
     const other = { ...lookOf(look as never), skins: { ...lookOf(look as never).skins, hero: 'another-hero' } }
     expect(pictureOf(other as never, 'page', 'ur')).toBeNull()
-  })
-  it('neither app carries them (no room under either folder limit): the phones fetch the reader’s language’s once and keep them; else drawn live', async () => {
-    expect(read('web/vite.config.ts')).toMatch(/for \(const f of NATIVE_DROPPED_ICONS\)[^\n]*\n(?:\s*\/\/[^\n]*\n)*\s*fs\.rmSync\(path\.resolve\(outDir, 'looks'\), \{ recursive: true, force: true \}\)/)
-    const lp = read('web/src/v2/home/builder/look-pictures.ts')
-    expect(lp).toMatch(/fetch\(`\$\{API_BASE\}\$\{path\}\?v=\$\{PICTURES\.sources\}`/)
-    expect(lp).toMatch(/image\\\/webp/)
-    expect(lp).toMatch(/deviceBlobStore\(\)/)
-    // the apps' origins may read them (the Worker's static files take their CORS from _headers)
-    expect(read('web/public/_headers')).toMatch(/\n\/looks\/\*\n {2}Access-Control-Allow-Origin: \*/)
-    expect(lp).toMatch(/data:image\/webp;base64,/)
-    // the web: its own file, at once
-    const { pictureNow } = await import('../../web/src/v2/home/builder/look-pictures')
-    expect(pictureNow('/looks/ur/mihrab.webp')).toBe('/looks/ur/mihrab.webp')
-    expect(t).toMatch(/failed !== path \? <PicThumb[^:]*: <LiveThumb \{\.\.\.p\} \/>/)
-    expect(t).toMatch(/onError=\{onFail\}/)
+    // the long values kept once are put back
+    const f = pictureOf(lookOf(look as never), 'page', 'ar')!.words.html[0].n.st
+    expect(Object.values(f).some((v) => v.startsWith('@'))).toBe(false)
+    expect(t).toMatch(/return pic \? <PicThumb \{\.\.\.pic\} lang=\{p\.lang\} w=\{p\.w\} h=\{p\.h\} \/> : <LiveThumb \{\.\.\.p\} \/>/)
   })
   it('drawn live: the still is the shown part of the page, let go off screen, its own box with nothing moving inside', () => {
     expect(t).not.toMatch(/html: el\.innerHTML/)

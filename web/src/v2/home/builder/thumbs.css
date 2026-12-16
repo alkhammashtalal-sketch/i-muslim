@@ -37,6 +37,51 @@
   pointer-events: none;
   user-select: none;
 }
+/* the words over a ready look's ground (thumb-text.tsx): the board's 430, scaled to the preview; each frame where the
+ * page sets it, with the page's own type */
+.bd-thumb-words {
+  /* nothing from the grid around it (its centred text, its font): the frames carry the page's own type. Each inherited
+   * property reset by name: `all` would also drop the language the glyphs are shaped in (Urdu's own digits) */
+  display: block;
+  text-align: start;
+  text-indent: 0;
+  text-transform: none;
+  text-shadow: none;
+  font: 400 16px / normal sans-serif;
+  font-feature-settings: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
+  white-space: normal;
+  color: #000;
+  visibility: visible;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 430px;
+  height: 645px;
+  transform-origin: top left;
+  pointer-events: none;
+  user-select: none;
+}
+.bd-word {
+  position: absolute;
+}
+/* what the frames' types leave out (web/scripts/looks-pictures.ts takes these as given) */
+.bd-thumb-words *,
+.bd-thumb-words {
+  box-sizing: border-box;
+}
+.bd-thumb-words span,
+.bd-thumb-words bdi {
+  display: block;
+}
+.bd-thumb-arc {
+  position: absolute;
+  top: 0;
+  left: 0;
+  direction: ltr;
+  overflow: visible;
+}
 [dir='rtl'] .bd-thumb-in {
   transform-origin: top right;
 }
