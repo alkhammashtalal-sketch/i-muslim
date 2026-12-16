@@ -23,7 +23,7 @@ export type MihrabText = {
 }
 
 const MIHRAB_AR: MihrabText = {
-  lookName: 'السماء في المحراب',
+  lookName: 'الافتراضي',
   facing: 'أنت مستقبل القبلة',
   tapToEnable: 'اضغط لتفعيل القبلة',
   qiblaDeg: 'القبلة {deg}°',
@@ -32,7 +32,7 @@ const MIHRAB_AR: MihrabText = {
   ariaOff: 'القبلة غير مفعّلة، اضغط لفتحها وتفعيلها',
 }
 const MIHRAB_EN: MihrabText = {
-  lookName: 'The sky in the mihrab',
+  lookName: 'Default',
   facing: 'You are facing the qibla',
   tapToEnable: 'Tap to turn on the qibla',
   qiblaDeg: 'Qibla {deg}°',
@@ -41,7 +41,7 @@ const MIHRAB_EN: MihrabText = {
   ariaOff: 'The qibla is off, tap to open it and turn it on',
 }
 const MIHRAB_UR: MihrabText = {
-  lookName: 'محراب میں آسمان',
+  lookName: 'طے شدہ',
   facing: 'آپ قبلہ رخ ہیں',
   tapToEnable: 'قبلہ فعال کرنے کے لیے تھپتھپائیں',
   qiblaDeg: 'قبلہ {deg}°',
@@ -50,7 +50,7 @@ const MIHRAB_UR: MihrabText = {
   ariaOff: 'قبلہ فعال نہیں، اسے کھولنے اور فعال کرنے کے لیے تھپتھپائیں',
 }
 const MIHRAB_ID: MihrabText = {
-  lookName: 'Langit di dalam mihrab',
+  lookName: 'Bawaan',
   facing: 'Anda menghadap kiblat',
   tapToEnable: 'Ketuk untuk mengaktifkan kiblat',
   qiblaDeg: 'Kiblat {deg}°',
@@ -59,7 +59,7 @@ const MIHRAB_ID: MihrabText = {
   ariaOff: 'Kiblat nonaktif, ketuk untuk membukanya dan mengaktifkannya',
 }
 const MIHRAB_MS: MihrabText = {
-  lookName: 'Langit dalam mihrab',
+  lookName: 'Lalai',
   facing: 'Anda menghadap kiblat',
   tapToEnable: 'Ketik untuk mengaktifkan kiblat',
   qiblaDeg: 'Kiblat {deg}°',
@@ -68,7 +68,7 @@ const MIHRAB_MS: MihrabText = {
   ariaOff: 'Kiblat tidak aktif, ketik untuk membukanya dan mengaktifkannya',
 }
 const MIHRAB_TR: MihrabText = {
-  lookName: 'Mihrapta gökyüzü',
+  lookName: 'Varsayılan',
   facing: 'Kıbleye dönüksünüz',
   tapToEnable: 'Kıbleyi etkinleştirmek için dokunun',
   qiblaDeg: 'Kıble {deg}°',
@@ -77,7 +77,7 @@ const MIHRAB_TR: MihrabText = {
   ariaOff: 'Kıble kapalı, açmak ve etkinleştirmek için dokunun',
 }
 const MIHRAB_FR: MihrabText = {
-  lookName: 'Le ciel dans le mihrab',
+  lookName: 'Par défaut',
   facing: 'Vous faites face à la qibla',
   tapToEnable: 'Touchez pour activer la qibla',
   qiblaDeg: 'Qibla {deg}°',
@@ -86,7 +86,7 @@ const MIHRAB_FR: MihrabText = {
   ariaOff: 'La qibla est désactivée, touchez pour l’ouvrir et l’activer',
 }
 const MIHRAB_ES: MihrabText = {
-  lookName: 'El cielo en el mihrab',
+  lookName: 'Por defecto',
   facing: 'Estás orientado a la qibla',
   tapToEnable: 'Toca para activar la qibla',
   qiblaDeg: 'Qibla {deg}°',
@@ -95,7 +95,7 @@ const MIHRAB_ES: MihrabText = {
   ariaOff: 'La qibla está desactivada, toca para abrirla y activarla',
 }
 const MIHRAB_BN: MihrabText = {
-  lookName: 'মিহরাবে আকাশ',
+  lookName: 'ডিফল্ট',
   facing: 'আপনি কিবলামুখী',
   tapToEnable: 'কিবলা চালু করতে ট্যাপ করুন',
   qiblaDeg: 'কিবলা {deg}°',
@@ -104,7 +104,7 @@ const MIHRAB_BN: MihrabText = {
   ariaOff: 'কিবলা বন্ধ আছে, খুলে চালু করতে ট্যাপ করুন',
 }
 const MIHRAB_HI: MihrabText = {
-  lookName: 'मेहराब में आकाश',
+  lookName: 'डिफ़ॉल्ट',
   facing: 'आप क़िबला की ओर हैं',
   tapToEnable: 'क़िबला चालू करने के लिए टैप करें',
   qiblaDeg: 'क़िबला {deg}°',
@@ -133,7 +133,7 @@ export const qiblaDegText = (template: string, deg: string, rtl: boolean) => tem
 /** add255 §3: the names in «مظهر يومك» for the default look's two sub-options and for the other looks (Arabic and
  *  English by hand, the eight here, the later languages in their packs, as MIHRAB_TEXT; the names are the boards' own). */
 export type LooksText = {
-  /** the two groups under «السماء في المحراب» */
+  /** the two groups under the default («الافتراضي») */
   archTitle: string
   crestTitle: string
   archLobed: string
@@ -142,10 +142,9 @@ export type LooksText = {
   crestDawn: string
   crestIcon: string
   crestCrown: string
-  /** the looks «المخطوطة المذهّبة ١، ٢، ٣» and «السماء الممتدّة ١، ٢، ٣» */
+  /** the looks «المخطوطة المذهّبة»، «السماء الممتدّة»، «مسار الشمس» and «مسار الشمس بألوانها» (Talal 16 December; ٢ and ٣ of
+   *  the manuscript removed) */
   codex1: string
-  codex2: string
-  codex3: string
   sky1: string
   sky2: string
   sky3: string
@@ -159,12 +158,10 @@ const LOOKS_AR: LooksText = {
   crestDawn: 'فجر ذهبي',
   crestIcon: 'مثل الأيقونة',
   crestCrown: 'تاج المخطوطة',
-  codex1: 'المخطوطة المذهّبة ١',
-  codex2: 'المخطوطة المذهّبة ٢',
-  codex3: 'المخطوطة المذهّبة ٣',
-  sky1: 'السماء الممتدّة ١',
-  sky2: 'السماء الممتدّة ٢',
-  sky3: 'السماء الممتدّة ٣',
+  codex1: 'المخطوطة المذهّبة',
+  sky1: 'السماء الممتدّة',
+  sky2: 'مسار الشمس',
+  sky3: 'مسار الشمس بألوانها',
 }
 const LOOKS_EN: LooksText = {
   archTitle: 'Mihrab shape',
@@ -175,12 +172,10 @@ const LOOKS_EN: LooksText = {
   crestDawn: 'Golden dawn',
   crestIcon: 'Like the icon',
   crestCrown: 'Manuscript crown',
-  codex1: 'The gilded manuscript 1',
-  codex2: 'The gilded manuscript 2',
-  codex3: 'The gilded manuscript 3',
-  sky1: 'The open sky 1',
-  sky2: 'The open sky 2',
-  sky3: 'The open sky 3',
+  codex1: 'The gilded manuscript',
+  sky1: 'The open sky',
+  sky2: 'The sun’s path',
+  sky3: 'The sun’s path in its colours',
 }
 const LOOKS_UR: LooksText = {
   archTitle: 'محراب کی شکل',
@@ -191,12 +186,10 @@ const LOOKS_UR: LooksText = {
   crestDawn: 'سنہری سحر',
   crestIcon: 'آئیکن جیسا',
   crestCrown: 'مخطوطے کا تاج',
-  codex1: 'سنہری مخطوطہ ۱',
-  codex2: 'سنہری مخطوطہ ۲',
-  codex3: 'سنہری مخطوطہ ۳',
-  sky1: 'پھیلا ہوا آسمان ۱',
-  sky2: 'پھیلا ہوا آسمان ۲',
-  sky3: 'پھیلا ہوا آسمان ۳',
+  codex1: 'سنہری مخطوطہ',
+  sky1: 'پھیلا ہوا آسمان',
+  sky2: 'سورج کا راستہ',
+  sky3: 'سورج کا راستہ اپنے رنگوں میں',
 }
 const LOOKS_ID: LooksText = {
   archTitle: 'Bentuk mihrab',
@@ -207,12 +200,10 @@ const LOOKS_ID: LooksText = {
   crestDawn: 'Fajar emas',
   crestIcon: 'Seperti ikon',
   crestCrown: 'Mahkota manuskrip',
-  codex1: 'Manuskrip berlapis emas 1',
-  codex2: 'Manuskrip berlapis emas 2',
-  codex3: 'Manuskrip berlapis emas 3',
-  sky1: 'Langit terbentang 1',
-  sky2: 'Langit terbentang 2',
-  sky3: 'Langit terbentang 3',
+  codex1: 'Manuskrip berlapis emas',
+  sky1: 'Langit terbentang',
+  sky2: 'Lintasan matahari',
+  sky3: 'Lintasan matahari dengan warnanya',
 }
 const LOOKS_MS: LooksText = {
   archTitle: 'Bentuk mihrab',
@@ -223,12 +214,10 @@ const LOOKS_MS: LooksText = {
   crestDawn: 'Fajar emas',
   crestIcon: 'Seperti ikon',
   crestCrown: 'Mahkota manuskrip',
-  codex1: 'Manuskrip bersepuh emas 1',
-  codex2: 'Manuskrip bersepuh emas 2',
-  codex3: 'Manuskrip bersepuh emas 3',
-  sky1: 'Langit terbentang 1',
-  sky2: 'Langit terbentang 2',
-  sky3: 'Langit terbentang 3',
+  codex1: 'Manuskrip bersepuh emas',
+  sky1: 'Langit terbentang',
+  sky2: 'Laluan matahari',
+  sky3: 'Laluan matahari dengan warnanya',
 }
 const LOOKS_TR: LooksText = {
   archTitle: 'Mihrap biçimi',
@@ -239,12 +228,10 @@ const LOOKS_TR: LooksText = {
   crestDawn: 'Altın şafak',
   crestIcon: 'Simge gibi',
   crestCrown: 'Yazma tacı',
-  codex1: 'Tezhipli yazma 1',
-  codex2: 'Tezhipli yazma 2',
-  codex3: 'Tezhipli yazma 3',
-  sky1: 'Uzanan gökyüzü 1',
-  sky2: 'Uzanan gökyüzü 2',
-  sky3: 'Uzanan gökyüzü 3',
+  codex1: 'Tezhipli yazma',
+  sky1: 'Uzanan gökyüzü',
+  sky2: 'Güneşin yolu',
+  sky3: 'Renkleriyle güneşin yolu',
 }
 const LOOKS_FR: LooksText = {
   archTitle: 'Forme du mihrab',
@@ -255,12 +242,10 @@ const LOOKS_FR: LooksText = {
   crestDawn: 'Aube dorée',
   crestIcon: 'Comme l’icône',
   crestCrown: 'Couronne de manuscrit',
-  codex1: 'Le manuscrit doré 1',
-  codex2: 'Le manuscrit doré 2',
-  codex3: 'Le manuscrit doré 3',
-  sky1: 'Le ciel étendu 1',
-  sky2: 'Le ciel étendu 2',
-  sky3: 'Le ciel étendu 3',
+  codex1: 'Le manuscrit doré',
+  sky1: 'Le ciel étendu',
+  sky2: 'La course du soleil',
+  sky3: 'La course du soleil et ses couleurs',
 }
 const LOOKS_ES: LooksText = {
   archTitle: 'Forma del mihrab',
@@ -271,12 +256,10 @@ const LOOKS_ES: LooksText = {
   crestDawn: 'Alba dorada',
   crestIcon: 'Como el icono',
   crestCrown: 'Corona del manuscrito',
-  codex1: 'El manuscrito dorado 1',
-  codex2: 'El manuscrito dorado 2',
-  codex3: 'El manuscrito dorado 3',
-  sky1: 'El cielo extendido 1',
-  sky2: 'El cielo extendido 2',
-  sky3: 'El cielo extendido 3',
+  codex1: 'El manuscrito dorado',
+  sky1: 'El cielo extendido',
+  sky2: 'El camino del sol',
+  sky3: 'El camino del sol con sus colores',
 }
 const LOOKS_BN: LooksText = {
   archTitle: 'মিহরাবের আকার',
@@ -287,12 +270,10 @@ const LOOKS_BN: LooksText = {
   crestDawn: 'সোনালি ভোর',
   crestIcon: 'আইকনের মতো',
   crestCrown: 'পাণ্ডুলিপির মুকুট',
-  codex1: 'সোনালি পাণ্ডুলিপি ১',
-  codex2: 'সোনালি পাণ্ডুলিপি ২',
-  codex3: 'সোনালি পাণ্ডুলিপি ৩',
-  sky1: 'বিস্তৃত আকাশ ১',
-  sky2: 'বিস্তৃত আকাশ ২',
-  sky3: 'বিস্তৃত আকাশ ৩',
+  codex1: 'সোনালি পাণ্ডুলিপি',
+  sky1: 'বিস্তৃত আকাশ',
+  sky2: 'সূর্যের পথ',
+  sky3: 'সূর্যের পথ, তার রঙে',
 }
 const LOOKS_HI: LooksText = {
   archTitle: 'मेहराब का आकार',
@@ -303,12 +284,10 @@ const LOOKS_HI: LooksText = {
   crestDawn: 'सुनहरी भोर',
   crestIcon: 'आइकन जैसा',
   crestCrown: 'पांडुलिपि का मुकुट',
-  codex1: 'सुनहरी पांडुलिपि 1',
-  codex2: 'सुनहरी पांडुलिपि 2',
-  codex3: 'सुनहरी पांडुलिपि 3',
-  sky1: 'फैला हुआ आकाश 1',
-  sky2: 'फैला हुआ आकाश 2',
-  sky3: 'फैला हुआ आकाश 3',
+  codex1: 'सुनहरी पांडुलिपि',
+  sky1: 'फैला हुआ आकाश',
+  sky2: 'सूरज का रास्ता',
+  sky3: 'सूरज का रास्ता, उसके रंगों में',
 }
 
 export const LOOKS_TEXT_TABLE_ID = 'web/src/v2/home/mihrab/strings.ts#LOOKS_TEXT'

@@ -12,8 +12,11 @@ import type { BaseLang } from '../../../../../shared/langs'
 export type SkyText = {
   section: string
   hint: string
-  /** today's looks; «السماء في المحراب» (add255) has its name in ../mihrab/strings.ts (lookName below) */
+  /** today's looks; the default (add255, «الافتراضي») has its name in ../mihrab/strings.ts (lookName below) */
   names: Record<Exclude<HomeLook, NewLook>, string>
+  /** the word «الأصلي»: once the name of the look removed on 16 December, now only the name of a part's first form in
+   *  «صمّم صفحتك» (builder/strings.ts: «محراب الاسم · الأصلي»), so no new translation */
+  original: string
   isDefault: string
   /** «رمز القبلة» in «مظهر يومك» (the compass looks only): its title, a line on what it shows, and the two styles' names */
   qiblaMark: string
@@ -90,7 +93,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   ar: {
     section: 'مظهر يومك',
     hint: 'السماء محسوبة لمدينتك ووقتك.',
-    names: { sky: 'السماء', original: 'الأصلي', khalil: 'عنكبوت خليل', zaman: 'حلقة محمد زمان', maghribi: 'العنكبوت المغربي', drawn: 'السماء المرسومة', viewer: 'السماء كلها' },
+    names: { sky: 'السماء', khalil: 'عنكبوت خليل', zaman: 'حلقة محمد زمان', maghribi: 'العنكبوت المغربي', viewer: 'النجوم' },
+    original: 'الأصلي',
     isDefault: 'الافتراضي',
     qiblaMark: 'رمز القبلة',
     qiblaHint: 'يدلّ على اتجاه القبلة من مكانك.',
@@ -148,7 +152,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   en: {
     section: 'Your day’s look',
     hint: 'The sky is computed for your city and time.',
-    names: { sky: 'The sky', original: 'Original', khalil: 'Khalil’s rete', zaman: 'Muhammad Zaman’s ring', maghribi: 'The Moroccan rete', drawn: 'The drawn sky', viewer: 'The whole sky' },
+    names: { sky: 'The sky', khalil: 'Khalil’s rete', zaman: 'Muhammad Zaman’s ring', maghribi: 'The Moroccan rete', viewer: 'The stars' },
+    original: 'Original',
     isDefault: 'Default',
     qiblaMark: 'Qibla mark',
     qiblaHint: 'Points to the qibla from where you are.',
@@ -206,7 +211,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   ur: {
     section: 'آپ کے دن کی شکل',
     hint: 'آسمان آپ کے شہر اور وقت کے لیے حساب کیا گیا ہے۔',
-    names: { sky: 'آسمان', original: 'اصل', khalil: 'خلیل کی عنکبوت', zaman: 'محمد زمان کا حلقہ', maghribi: 'مغربی عنکبوت', drawn: 'تصویری آسمان', viewer: 'پورا آسمان' },
+    names: { sky: 'آسمان', khalil: 'خلیل کی عنکبوت', zaman: 'محمد زمان کا حلقہ', maghribi: 'مغربی عنکبوت', viewer: 'ستارے' },
+    original: 'اصل',
     isDefault: 'طے شدہ',
     qiblaMark: 'قبلہ کا نشان',
     qiblaHint: 'آپ کی جگہ سے قبلہ کی سمت دکھاتا ہے۔',
@@ -264,7 +270,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   id: {
     section: 'Tampilan hari Anda',
     hint: 'Langit dihitung untuk kota dan waktu Anda.',
-    names: { sky: 'Langit', original: 'Asli', khalil: 'Rete Khalil', zaman: 'Cincin Muhammad Zaman', maghribi: 'Rete Maroko', drawn: 'Langit lukisan', viewer: 'Seluruh langit' },
+    names: { sky: 'Langit', khalil: 'Rete Khalil', zaman: 'Cincin Muhammad Zaman', maghribi: 'Rete Maroko', viewer: 'Bintang-bintang' },
+    original: 'Asli',
     isDefault: 'Bawaan',
     qiblaMark: 'Tanda kiblat',
     qiblaHint: 'Menunjukkan arah kiblat dari tempat Anda.',
@@ -322,7 +329,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   ms: {
     section: 'Rupa hari anda',
     hint: 'Langit dikira untuk bandar dan waktu anda.',
-    names: { sky: 'Langit', original: 'Asal', khalil: 'Rete Khalil', zaman: 'Gelang Muhammad Zaman', maghribi: 'Rete Maghribi', drawn: 'Langit lukisan', viewer: 'Seluruh langit' },
+    names: { sky: 'Langit', khalil: 'Rete Khalil', zaman: 'Gelang Muhammad Zaman', maghribi: 'Rete Maghribi', viewer: 'Bintang-bintang' },
+    original: 'Asal',
     isDefault: 'Lalai',
     qiblaMark: 'Tanda kiblat',
     qiblaHint: 'Menunjukkan arah kiblat dari tempat anda.',
@@ -380,7 +388,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   tr: {
     section: 'Gününüzün görünümü',
     hint: 'Gökyüzü şehriniz ve saatiniz için hesaplanır.',
-    names: { sky: 'Gökyüzü', original: 'Orijinal', khalil: 'Halil’in örümceği', zaman: 'Muhammed Zaman’ın halkası', maghribi: 'Mağrip örümceği', drawn: 'Çizilmiş gökyüzü', viewer: 'Bütün gökyüzü' },
+    names: { sky: 'Gökyüzü', khalil: 'Halil’in örümceği', zaman: 'Muhammed Zaman’ın halkası', maghribi: 'Mağrip örümceği', viewer: 'Yıldızlar' },
+    original: 'Orijinal',
     isDefault: 'Varsayılan',
     qiblaMark: 'Kıble işareti',
     qiblaHint: 'Bulunduğunuz yerden kıble yönünü gösterir.',
@@ -438,7 +447,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   fr: {
     section: 'L’aspect de votre journée',
     hint: 'Le ciel est calculé pour votre ville et votre heure.',
-    names: { sky: 'Le ciel', original: 'Original', khalil: 'L’araignée de Khalil', zaman: 'L’anneau de Muhammad Zaman', maghribi: 'L’araignée marocaine', drawn: 'Le ciel dessiné', viewer: 'Tout le ciel' },
+    names: { sky: 'Le ciel', khalil: 'L’araignée de Khalil', zaman: 'L’anneau de Muhammad Zaman', maghribi: 'L’araignée marocaine', viewer: 'Les étoiles' },
+    original: 'Original',
     isDefault: 'Par défaut',
     qiblaMark: 'Repère de la qibla',
     qiblaHint: 'Indique la direction de la qibla depuis votre lieu.',
@@ -496,7 +506,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   es: {
     section: 'El aspecto de tu día',
     hint: 'El cielo se calcula para tu ciudad y tu hora.',
-    names: { sky: 'El cielo', original: 'Original', khalil: 'La araña de Khalil', zaman: 'El anillo de Muhammad Zaman', maghribi: 'La araña marroquí', drawn: 'El cielo dibujado', viewer: 'Todo el cielo' },
+    names: { sky: 'El cielo', khalil: 'La araña de Khalil', zaman: 'El anillo de Muhammad Zaman', maghribi: 'La araña marroquí', viewer: 'Las estrellas' },
+    original: 'Original',
     isDefault: 'Por defecto',
     qiblaMark: 'Señal de la qibla',
     qiblaHint: 'Indica la dirección de la qibla desde donde estás.',
@@ -554,7 +565,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   bn: {
     section: 'আপনার দিনের রূপ',
     hint: 'আকাশ আপনার শহর ও সময়ের জন্য হিসাব করা।',
-    names: { sky: 'আকাশ', original: 'মূল', khalil: 'খলিলের জালিকা', zaman: 'মুহাম্মদ জামানের বলয়', maghribi: 'মরক্কোর জালিকা', drawn: 'আঁকা আকাশ', viewer: 'পুরো আকাশ' },
+    names: { sky: 'আকাশ', khalil: 'খলিলের জালিকা', zaman: 'মুহাম্মদ জামানের বলয়', maghribi: 'মরক্কোর জালিকা', viewer: 'তারাগুলো' },
+    original: 'মূল',
     isDefault: 'ডিফল্ট',
     qiblaMark: 'কিবলার চিহ্ন',
     qiblaHint: 'আপনার অবস্থান থেকে কিবলার দিক দেখায়।',
@@ -612,7 +624,8 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
   hi: {
     section: 'आपके दिन का रूप',
     hint: 'आकाश आपके शहर और समय के लिए गणना किया गया है।',
-    names: { sky: 'आकाश', original: 'मूल', khalil: 'ख़लील का जाल', zaman: 'मुहम्मद ज़मान का वलय', maghribi: 'मोरक्को का जाल', drawn: 'चित्रित आकाश', viewer: 'पूरा आकाश' },
+    names: { sky: 'आकाश', khalil: 'ख़लील का जाल', zaman: 'मुहम्मद ज़मान का वलय', maghribi: 'मोरक्को का जाल', viewer: 'तारे' },
+    original: 'मूल',
     isDefault: 'डिफ़ॉल्ट',
     qiblaMark: 'क़िबला का चिह्न',
     qiblaHint: 'आपकी जगह से क़िबला की दिशा दिखाता है।',
