@@ -210,7 +210,7 @@ describe('1. the inventory: one storage for every file', () => {
     const keys = new Set<string>()
     for (const f of all) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
     keys.delete('muslim.index.by')
-    for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.probe.held']) keys.delete(k)
+    for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
     expect(INVENTORY).toHaveLength(81)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
