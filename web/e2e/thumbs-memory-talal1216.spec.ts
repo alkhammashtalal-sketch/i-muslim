@@ -4,7 +4,8 @@ import { expect, test, type Page } from '@playwright/test'
 // web content process on his iPhone (Capacitor's «WebView process terminated», the app started again on the home page).
 // Measured cause: every preview held a whole copy of the home page (its full height, thousands of nodes, its moving
 // parts), so a grid of them held a dozen pages at once (on the simulator: 910 MB of layers with a picture, against 166).
-// Now the ready looks are pictures drawn when the app is built, in each language (option (c), the lightest measured).
+// Now the ready looks are pictures drawn when the app is built, in each language (option (c), the lightest measured;
+// the web serves them, the phones fetch theirs once and keep them: builder/look-pictures.ts).
 // This test holds the grid to a measured budget after scrolling it end to end, in Chrome's own measures (its DOM and its
 // compositor's layers, over DevTools): it failed on c8f3c5830.
 // The device's own gate is scripts/ios-memory-gate.sh. Run on the app's own build (vite preview), the mobile project:
@@ -14,7 +15,8 @@ test.skip(({ isMobile }) => !isMobile, 'phone layouts (the mobile project)')
 test.use({ viewport: { width: 390, height: 844 } })
 
 const DAY = '2026-12-16'
-// the budget (measured 16 Dec: see the report). The nodes of every preview together, and the compositor's layers' area
+// the budget (measured 16 Dec, ar: c8f3c5830 8,067 nodes and 2,670 MB of layers; with the pictures 9 nodes and 91 MB;
+// the cut stills of (a), drawn live where no picture comes, about 1,100 nodes). The nodes of every preview together, and the compositor's layers' area
 // in device pixels (each 4 bytes), with the whole grid drawn once.
 const MAX_THUMB_NODES = 1500
 const MAX_LAYER_MB = 120
