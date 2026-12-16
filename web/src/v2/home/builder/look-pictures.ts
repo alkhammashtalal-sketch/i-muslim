@@ -20,10 +20,29 @@ export function pictureNow(path: string): string | null {
   return isNative() ? (shown.get(path) ?? null) : path
 }
 
-/** The picture's URL for an <img>: on the phones its bytes as a data URL, from the device or once from the server. */
-export async function pictureUrl(path: string): Promise<string> {
+const asked = new Map<string, Promise<string>>()
+const warmed = new Set<string>()
+
+/** The picture's URL for an <img>: on the phones its bytes as a data URL, from the device or once from the server. The
+ *  first one asked in a language brings that language's others too, in the background (the settings' card asks two
+ *  before the grid of all of them shows). */
+export function pictureUrl(path: string): Promise<string> {
   const now = pictureNow(path)
-  if (now) return now
+  if (now) return Promise.resolve(now)
+  let p = asked.get(path)
+  if (!p) {
+    p = load(path).finally(() => asked.delete(path))
+    asked.set(path, p)
+  }
+  const lang = path.split('/')[2]
+  if (lang && !warmed.has(lang)) {
+    warmed.add(lang)
+    for (const id of Object.keys(PICTURES.looks)) void pictureUrl(`/looks/${lang}/${id}.webp`).catch(() => undefined)
+  }
+  return p
+}
+
+async function load(path: string): Promise<string> {
   const store = deviceBlobStore()
   // kept by the pictures' own fingerprint: an app with pictures drawn from other code fetches its own again
   const key = `looks-pictures/${PICTURES.sources}${path.replace(/^\/looks/, '')}`
@@ -39,7 +58,8 @@ export async function pictureUrl(path: string): Promise<string> {
     } finally {
       clearTimeout(t)
     }
-    await store.put(key, bytes).catch(() => undefined)
+    // kept for the next time, not awaited: the picture shows now
+    void store.put(key, bytes).catch(() => undefined)
   }
   const url = `data:image/webp;base64,${toBase64(bytes)}`
   shown.set(path, url)
