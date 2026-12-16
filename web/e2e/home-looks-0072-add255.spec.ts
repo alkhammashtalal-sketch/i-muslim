@@ -113,10 +113,10 @@ const NEW_SKINS: [string, string[]][] = [
   ['base', ['sky-page', 'sky-page2', 'sky-page3']],
   ['hero', ['mihrab-iwan', 'mihrab-band', 'codex1-hero', 'sky1-hero', 'sky2-hero', 'sky3-hero', 'sky2-hero-first', 'sky3-hero-first']],
   ['crest', ['crest-dawn', 'crest-icon', 'crest-crown', 'none']],
-  ['next', ['next-simple', 'next-gilded', 'next-lattice', 'next-glass-arc', 'next-glass-ring', 'next-glass-ring-first', 'next-glass-strip']],
+  ['next', ['next-simple', 'next-glass-arc', 'next-glass-ring', 'next-glass-ring-first', 'next-glass-strip']],
   ['ask', ['ask-codex1', 'ask-glass', 'ask-glass-bar', 'ask-glass-chip']],
-  ['tiles', ['tiles-shamsa', 'tiles-khatam', 'tiles-glass', 'tiles-squircle']],
-  ['name', ['name-panel', 'name-arch', 'name-lapis', 'name-lapis-2']],
+  ['tiles', ['tiles-shamsa', 'tiles-glass', 'tiles-squircle']],
+  ['name', ['name-panel', 'name-lapis', 'name-lapis-2']],
   ['cards', ['cards-codex1', 'cards-glass', 'cards-glass-stack', 'cards-glass-stack-first']],
   ['footer', ['footer-codex', 'footer-glass']],
 ]

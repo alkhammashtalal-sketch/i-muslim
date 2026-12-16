@@ -586,7 +586,7 @@ test('«رمز القبلة» in Arabic (RTL): a named radio group, B chosen; A 
   await expect(page.locator('[data-dir=q]')).toHaveClass(/q-B/, { timeout: 30_000 })
 })
 
-test('«رمز القبلة» in English (LTR): B first on the left, its words in English; hidden on «الأصلي» and on Zaman’s ring', async ({ page }) => {
+test('«رمز القبلة» in English (LTR): B first on the left, its words in English; hidden on Zaman’s ring', async ({ page }) => {
   const E = SKY_TEXT.en
   await setup(page, 'khalil', '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=en')
@@ -608,11 +608,9 @@ test('«رمز القبلة» in English (LTR): B first on the left, its words i
   // the qibla mark's name in English
   await page.keyboard.press('Escape')
   await expect(page.locator('[data-dir=q]')).toHaveAttribute('aria-label', E.points.q)
-  // Zaman's ring draws no qibla: no picker; «الأصلي»: no picker
+  // Zaman's ring draws no qibla: no picker («الأصلي», the other, removed on 16 December)
   await openSettings(page, 'Settings')
   await page.locator('[data-testid=home-look-zaman]').click()
-  await expect(pick).toHaveCount(0)
-  await page.locator('[data-testid=home-look-original]').click()
   await expect(pick).toHaveCount(0)
   // and the choice is still kept for when a compass look comes back
   await page.locator('[data-testid=home-look-maghribi]').click()
