@@ -4,8 +4,9 @@
 // place, over the page under the clock, its foot faded over 24 pt so what passes under the clock fades into it.
 // The ground is only the look's grounds, each painted once from its own computed background (no copy of the page): the
 // page's paper or colour, the look's sky backdrop (its gradient), the hero box's ground (its lapis or colour). They sit
-// in a band as high as the status area, moved with the scroll by one transform. The fade's line comes down with the page
-// from the screen's top to the safe area's foot, so nothing changes at rest and nothing jumps at the first pixel.
+// in a band as high as the status area, scrolled with the page (the band's own scroll offset, set once a frame). The
+// fade's line comes down with the page from the screen's top to the safe area's foot, so nothing changes at rest and
+// nothing jumps at the first pixel.
 // Nothing is drawn under the clock that is not the page's own (the 13 December rule, topics/header-safe-area.md).
 // The room above the hero at rest is mihrab.css's (the hero reflected, talal-1216 §2).
 
@@ -47,14 +48,6 @@ export function watchStatusGround(page: HTMLElement): () => void {
   }
   let shown = false
   let f = -1
-  // on the compositor where the scroll can drive it (no style write a frame), else one transform a frame
-  const Tl = (globalThis as { ScrollTimeline?: new (o: { source: Element; axis: string }) => AnimationTimeline }).ScrollTimeline
-  let anim: Animation | null = null
-  const drive = () => {
-    anim?.cancel()
-    const max = sc.scrollHeight - sc.clientHeight
-    anim = Tl && max > 0 ? inner.animate([{ transform: 'none' }, { transform: `translateY(${-max}px)` }], { timeline: new Tl({ source: sc, axis: 'block' }), fill: 'both', easing: 'linear' }) : null
-  }
   const move = () => {
     const y = sc.scrollTop
     const want = y > 0.5 && top > 0
@@ -62,7 +55,9 @@ export function watchStatusGround(page: HTMLElement): () => void {
     if (want !== shown) band.hidden = !(shown = want)
     // read again at the next move from the top (the sky's gradient changes with the hour)
     if (!shown) return void (laid = false)
-    if (!anim) inner.style.transform = `translateY(${-y}px)`
+    // the band scrolled with the page: a scroll offset, not a style (a style written here made the next layout read
+    // of the frame, the tiles' rAF, pass the styles a second time: review of 61e442068)
+    band.scrollTop = y
     // the fade's foot comes down with the page to the safe area's foot, then stays (written only while it moves)
     const g = Math.min(Math.round(y), top)
     if (g !== f) band.style.setProperty('--f', `${(f = g)}px`)
@@ -73,7 +68,6 @@ export function watchStatusGround(page: HTMLElement): () => void {
     band.hidden = !shown
     laid = false
     f = -1
-    drive()
     move()
   }
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(resized) : null
@@ -83,7 +77,6 @@ export function watchStatusGround(page: HTMLElement): () => void {
   return () => {
     sc.removeEventListener('scroll', move)
     ro?.disconnect()
-    anim?.cancel()
     band.remove()
   }
 }
