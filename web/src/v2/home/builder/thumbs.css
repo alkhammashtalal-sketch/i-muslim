@@ -4,6 +4,8 @@
   position: relative;
   display: block;
   overflow: hidden;
+  /* its own box: nothing inside lays out, paints or sizes the page around it (Talal 16 Dec §1) */
+  contain: strict;
   background: radial-gradient(120% 80% at 50% 0%, #fbf5e6, #efe3c6);
 }
 .bd-thumb-in {
@@ -13,6 +15,85 @@
   width: 430px;
   transform-origin: top left;
   pointer-events: none;
+}
+/* a still is still: nothing in it moves or asks for its own layer (no animation, no filter, no backdrop) */
+.bd-thumb-in,
+.bd-thumb-in * {
+  animation: none !important;
+  transition: none !important;
+  filter: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  will-change: auto !important;
+}
+/* a kept picture (Thumbs.tsx pictureOf): the page from its top, the preview's width */
+.bd-thumb-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+/* the words over a ready look's ground (thumb-text.tsx): the board's 430, scaled to the preview; each frame where the
+ * page sets it, with the page's own type */
+.bd-thumb-words {
+  /* nothing from the grid around it (its centred text, its font): the frames carry the page's own type. Each inherited
+   * property reset by name: `all` would also drop the language the glyphs are shaped in (Urdu's own digits) */
+  display: block;
+  text-align: start;
+  text-indent: 0;
+  text-transform: none;
+  text-shadow: none;
+  font: 400 16px / normal sans-serif;
+  font-feature-settings: normal;
+  letter-spacing: normal;
+  word-spacing: normal;
+  white-space: normal;
+  color: #000;
+  visibility: visible;
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 430px;
+  height: 645px;
+  transform-origin: top left;
+  pointer-events: none;
+  user-select: none;
+}
+.bd-word {
+  position: absolute;
+}
+/* a line of the page that has one line keeps it (CLAUDE.md §8.3): shrunk to fit by thumb-text.tsx, then an ellipsis */
+.bd-thumb-words .is-one {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+/* the interface stack of the scripts IBM Plex Sans Arabic does not draw, as styles/fonts-add60.css gives the page */
+.bd-thumb-words:is([lang='am'], [lang='gu'], [lang='kn'], [lang='pa']) {
+  --font-ui: 'IBM Plex Sans Arabic', sans-serif;
+}
+.bd-thumb-words[lang='nqo'] {
+  --font-ui: 'Noto Sans NKo', 'IBM Plex Sans Arabic', sans-serif;
+}
+/* what the frames' types leave out (web/scripts/looks-pictures.ts takes these as given) */
+.bd-thumb-words *,
+.bd-thumb-words {
+  box-sizing: border-box;
+}
+.bd-thumb-words span,
+.bd-thumb-words bdi {
+  display: block;
+}
+.bd-thumb-arc {
+  position: absolute;
+  top: 0;
+  left: 0;
+  direction: ltr;
+  overflow: visible;
 }
 [dir='rtl'] .bd-thumb-in {
   transform-origin: top right;

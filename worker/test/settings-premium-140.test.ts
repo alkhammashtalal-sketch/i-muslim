@@ -140,6 +140,10 @@ describe('off: the settings as they were (ramadan-148)', () => {
     // …and by Talal's word of 16 December (talal-1216-review.md §3): «الأصلي» removed, so App.tsx no longer names it
     const base = execFileSync('git', ['show', `${BASE}:web/src/App.tsx`], { cwd: ROOT, encoding: 'utf8' }).replaceAll("look !== 'original' && !isNewLook(look)", '!isNewLook(look)')
     const strip = app.replace(/\/\/ «الإعدادات» in the premium design[\s\S]*?\n {4}: (lazy\(whenOnline\(\(\) => import\('\.\/components\/Sheets'\)\.then\(\(m\) => \(\{ default: m\.SettingsSheet \}\)\)\)\))\n/, 'const SettingsSheet = $1\n')
+      // and the return after an ended page process (Talal 16 Dec §1.3, native/page-resume.ts), set aside as its own
+      .replace("import { followsEnd, keepScrolls, keepSheet, pageReady, restoreScrolls, resumeAfterEnd, sayDrawn } from './native/page-resume'\n", '')
+      .replace(/ {2}\/\/ After iOS ended the page's process[^\n]*\n {2}const \[sheet, setSheet\] = useState<SheetName>\([^\n]*\n/, '  const [sheet, setSheet] = useState<SheetName>(null)\n')
+      .replace(/ {2}\/\/ And the reload that follows an ended process[\s\S]*?sayDrawn\(pageReady\(\)\.then\(\(\) => restoreScrolls\(resumeAfterEnd\(\)\)\)\)\n {2}\}, \[\]\)\n/, '  const [welcome, setWelcome] = useState(launchWelcome)\n')
     expect(strip).toBe(base)
   })
   it('components/Sheets.tsx is the base file, byte for byte', () => {

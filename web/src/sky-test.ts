@@ -11,11 +11,13 @@
 //   - with `scroll`, the screen moved down that many pixels once its page has drawn (add-on 0072-add283: the paper of
 //     «هو الله» further down the page, as the reader sees it scrolling);
 //   - with `path`, the app opened on that page (a link's way, so no welcome), and with `focus`, the adhkar's reading
-//     mode's shots and measures (focus-probe.ts; relay/w1/topics/adhkar-focus.md).
+//     mode's shots and measures (focus-probe.ts; relay/w1/topics/adhkar-focus.md);
+//   - with `thumbs`, the memory gate of the looks' previews (thumbs-probe.ts; scripts/ios-memory-gate.sh).
 import type { ProbeOpts } from './sky-probe'
 import type { FocusProbeOpts } from './focus-probe'
+import type { ThumbsProbeOpts } from './thumbs-probe'
 import { deviceStorage } from './storage/device'
-type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; path?: string; focus?: FocusProbeOpts }
+type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; path?: string; focus?: FocusProbeOpts; thumbs?: ThumbsProbeOpts }
 
 export async function applySkyTest() {
   let t: SkyTest
@@ -49,6 +51,13 @@ export async function applySkyTest() {
     const focus = t.focus
     setTimeout(() => {
       void import('./focus-probe').then((m) => m.focusProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), focus))
+    }, 0)
+  }
+  if (t.thumbs) {
+    // the memory gate of «التصاميم الجاهزة» (thumbs-probe.ts, scripts/ios-memory-gate.sh; Talal 16 Dec §1)
+    const thumbs = t.thumbs
+    setTimeout(() => {
+      void import('./thumbs-probe').then((m) => m.thumbsProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), thumbs))
     }, 0)
   }
   if (t.textScale) document.documentElement.style.setProperty('font-size', t.textScale)
