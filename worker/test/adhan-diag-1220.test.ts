@@ -56,13 +56,24 @@ describe('the line, to the second, in the language’s digits', () => {
     const base = { lang: 'ar', next: { prayer: 'fajr' as const, at: FAJR, via: 'alarm' as const }, prayerName: () => 'الفجر', method: 'تقويم أم القرى', place: 'الرياض', words: words('ar'), timeZone: RIYADH }
     expect(nextLine({ ...base, adjust: {} })).toBe('الفجر ٥:٠٩:٠٠ ص · تقويم أم القرى · الرياض')
     const adjusted = nextLine({ ...base, adjust: { fajr: -1, dhuhr: 2 } })
-    expect(adjusted).toContain(`تعديل الدقائق ${signedMinutes(-1, 'ar')}`)
+    expect(adjusted).toContain(`تعديل الدقائق\u00a0${signedMinutes(-1, 'ar')}`)
     expect(adjusted).toContain('١')
     expect(adjusted).not.toMatch(/[A-Za-z]/)
   })
   it('English: "Fajr 5:09:00 AM · Umm al-Qura · Riyadh · minutes adjusted +2"', () => {
     const line = nextLine({ lang: 'en', next: { prayer: 'fajr', at: FAJR, via: 'notification' }, prayerName: () => 'Fajr', method: 'Umm al-Qura', place: 'Riyadh', adjust: { fajr: 2 }, words: words('en'), timeZone: RIYADH })
-    expect(line.replace(/ /g, ' ')).toBe('Fajr 5:09:00 AM · Umm al-Qura · Riyadh · minutes adjusted +2')
+    expect(line.replace(/[ \u00a0]/g, ' ')).toBe('Fajr 5:09:00 AM · Umm al-Qura · Riyadh · minutes adjusted +2')
+  })
+  it('the minutes never wrap alone: a no-break space joins the number to its words, in every language', () => {
+    for (const l of ALL_LANGS) {
+      const line = nextLine({ lang: l, next: { prayer: 'fajr', at: FAJR, via: 'alarm' }, prayerName: () => 'x', method: 'm', place: 'p', adjust: { fajr: 2 }, words: words(l), timeZone: RIYADH })
+      const tail = line.split(' · ').pop()!
+      const n = signedMinutes(2, l)
+      expect(tail.includes(n), l).toBe(true)
+      const at = tail.indexOf(n)
+      if (at > 0) expect(tail[at - 1], `${l} before`).not.toBe(' ')
+      if (at + n.length < tail.length) expect(tail[at + n.length], `${l} after`).not.toBe(' ')
+    }
   })
   it('none held: says so, with the method and the place still', () => {
     const line = nextLine({ lang: 'ar', next: null, prayerName: () => '', method: 'تقويم أم القرى', place: null, adjust: { fajr: -1 }, words: words('ar') })

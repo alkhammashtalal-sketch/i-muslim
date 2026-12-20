@@ -54,6 +54,7 @@ export function nextLine(o: { lang: string; next: Scheduled | null; prayerName: 
   parts.push(o.method)
   if (o.place) parts.push(o.place)
   const m = o.next ? (o.adjust[o.next.prayer] ?? 0) : 0
-  if (m) parts.push(o.words.nextAdjust.replace('{n}', signedMinutes(m, o.lang)))
+  // The number never wraps alone onto a line of its own (Urdu on the SE): no-break spaces on either side of it.
+  if (m) parts.push(o.words.nextAdjust.replace(/ ?\{n\} ?/, (t) => t.replace(/ /g, '\u00a0').replace('{n}', signedMinutes(m, o.lang))))
   return parts.join(' · ')
 }
