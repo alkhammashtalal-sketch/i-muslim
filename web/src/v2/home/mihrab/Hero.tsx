@@ -11,6 +11,9 @@ import { BOX, KINDS, THEMES, U0, U1, alt, labelsOf, pathOf, prayerU, sunOf, uOf,
 import type { PrayerKey } from './geo'
 
 export const HB = 600
+/** The room above the hero mirrored on the home (mihrab.css, talal-1216 §2), in the hero's units: more than the most the
+ *  safe area leaves above it (--mh-extra / --s: about 16 on a 13 mini, 19 on a 17 Pro Max). */
+export const ROOM = 40
 const APEX = 134
 const ARCH = new Arch(215, 316, 176, APEX, HB, 6, 10)
 const CUSPED = ARCH.cuspedD()
@@ -221,7 +224,7 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
   const [mx, my] = MOON_C
   const { spandrel, line } = SHAPES[arch]
   return (
-    <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs" aria-hidden="true" data-arch={arch} data-crest={crest}>
+    <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs mh-frame" aria-hidden="true" data-arch={arch} data-crest={crest}>
       <defs>
         <LapisPattern id={`${id}l`} w={430} h={HB} />
         {arch === 'band' ? (
@@ -284,76 +287,85 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
           <stop offset="1" stopColor="#a89060" stopOpacity="0" />
         </radialGradient>
       </defs>
-      <path d={spandrel} fill={`url(#${id}l)`} fillRule="evenodd" />
-      {arch === 'band' && <path d={spandrel} fill={`url(#${id}sh)`} fillRule="evenodd" />}
-      {arch !== 'band' && <path d={spandrel} fill={`url(#${id}g)`} fillRule="evenodd" />}
-      {arch === 'lobed' && (
-        <>
-          <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />
-          <path d={ARCH_INNER} fill="none" stroke={G2} strokeWidth=".6" opacity=".85" />
-        </>
-      )}
-      {arch === 'iwan' && (
-        <>
-          <path d={IWAN_SHADOW} fill="none" stroke="rgba(3,10,30,.45)" strokeWidth="16" filter={`url(#${id}sh)`} />
-          <path d={IWAN_INNER} fill="none" stroke={G2} strokeWidth=".7" opacity=".9" />
-          <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2.2" />
-        </>
-      )}
-      {arch === 'band' && (
-        <>
-          <path d={BAND_RING} fill="#14295e" />
-          <path d={BAND_RING} fill={`url(#${id}g)`} />
-          <path d={BAND_O15} fill="none" stroke={G} strokeWidth="1.1" />
-          <path d={BAND_O19} fill="none" stroke={G2} strokeWidth=".5" opacity=".8" />
-          <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />
-        </>
-      )}
-      <path className="mh-glint" d={line} fill="none" stroke="#fff6da" strokeWidth={arch === 'iwan' ? 2.6 : 2.4} strokeLinecap="round" />
-      {crest === 'dawn' && <path d={spandrel} fill={`url(#${id}gb)`} fillRule="evenodd" mask={`url(#${id}mk)`} />}
-      {crest === 'crown' && (
-        <>
-          <path d={cartoucheD(CROWN.x, CROWN.y, CROWN.w, CROWN.h)} fill="#f6ecd2" stroke={G} strokeWidth="1.6" />
-          <path d={cartoucheD(CROWN.x + 4, CROWN.y + 4, CROWN.w - 8, CROWN.h - 8)} fill="none" stroke={G2} strokeWidth=".6" />
-          <line x1="215" y1={CROWN.y + CROWN.h} x2="215" y2={STAR_Y - 9} stroke={G} strokeWidth="1" />
-        </>
-      )}
-      <polygon points={starPts(215, STAR_Y, 8)} fill={GL} stroke={GD} strokeWidth=".6" />
-      {crest === 'crown' ? (
-        <>
-          <Medallion cx={CROWN.sun[0]} cy={CROWN.sun[1]} R={CROWN.R} />
-          <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
-            {CROWN_RAYS.map((r, i) => (
-              <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
-            ))}
-            <circle cx={CROWN.sun[0]} cy={CROWN.sun[1]} r={8.5} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
-            <circle cx={CROWN.sun[0]} cy={CROWN.sun[1]} r={(8.5 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
-          </g>
-          <Medallion cx={CROWN.moon[0]} cy={CROWN.moon[1]} R={CROWN.R} />
-          <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
-            <path d={CROWN_CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
-          </g>
-        </>
-      ) : (
-        <>
-          <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
-            {crest === 'dawn' && day && <circle cx={sx} cy={sy} r={(14 * 4.2).toFixed(1)} fill={`url(#${id}sug)`} style={{ mixBlendMode: 'screen' }} />}
-            {RAYS.map((r, i) => (
-              <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
-            ))}
-            <circle cx={sx} cy={sy} r={14} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
-            <circle cx={sx} cy={sy} r={(14 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
-          </g>
-          <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
-            {crest === 'dawn' && !day && <circle cx={mx} cy={my} r={(19 * 3.8).toFixed(1)} fill={`url(#${id}mng)`} style={{ mixBlendMode: 'screen' }} />}
-            <path d={CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
-          </g>
-        </>
-      )}
-      {crest === 'dawn' &&
-        SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill="#fff1c8" opacity=".95" />)}
-      {crest === 'icon' &&
-        ICON_SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill={GL} opacity=".85" />)}
+      <g id={`${id}fr`}>
+        <path d={spandrel} fill={`url(#${id}l)`} fillRule="evenodd" />
+        {arch === 'band' && <path d={spandrel} fill={`url(#${id}sh)`} fillRule="evenodd" />}
+        {arch !== 'band' && <path d={spandrel} fill={`url(#${id}g)`} fillRule="evenodd" />}
+        {arch === 'lobed' && (
+          <>
+            <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />
+            <path d={ARCH_INNER} fill="none" stroke={G2} strokeWidth=".6" opacity=".85" />
+          </>
+        )}
+        {arch === 'iwan' && (
+          <>
+            <path d={IWAN_SHADOW} fill="none" stroke="rgba(3,10,30,.45)" strokeWidth="16" filter={`url(#${id}sh)`} />
+            <path d={IWAN_INNER} fill="none" stroke={G2} strokeWidth=".7" opacity=".9" />
+            <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2.2" />
+          </>
+        )}
+        {arch === 'band' && (
+          <>
+            <path d={BAND_RING} fill="#14295e" />
+            <path d={BAND_RING} fill={`url(#${id}g)`} />
+            <path d={BAND_O15} fill="none" stroke={G} strokeWidth="1.1" />
+            <path d={BAND_O19} fill="none" stroke={G2} strokeWidth=".5" opacity=".8" />
+            <path d={line} fill="none" stroke={`url(#${id}p)`} strokeWidth="2" />
+          </>
+        )}
+        <path className="mh-glint" d={line} fill="none" stroke="#fff6da" strokeWidth={arch === 'iwan' ? 2.6 : 2.4} strokeLinecap="round" />
+        {crest === 'dawn' && <path d={spandrel} fill={`url(#${id}gb)`} fillRule="evenodd" mask={`url(#${id}mk)`} />}
+        {crest === 'crown' && (
+          <>
+            <path d={cartoucheD(CROWN.x, CROWN.y, CROWN.w, CROWN.h)} fill="#f6ecd2" stroke={G} strokeWidth="1.6" />
+            <path d={cartoucheD(CROWN.x + 4, CROWN.y + 4, CROWN.w - 8, CROWN.h - 8)} fill="none" stroke={G2} strokeWidth=".6" />
+            <line x1="215" y1={CROWN.y + CROWN.h} x2="215" y2={STAR_Y - 9} stroke={G} strokeWidth="1" />
+          </>
+        )}
+        <polygon points={starPts(215, STAR_Y, 8)} fill={GL} stroke={GD} strokeWidth=".6" />
+        {crest === 'crown' ? (
+          <>
+            <Medallion cx={CROWN.sun[0]} cy={CROWN.sun[1]} R={CROWN.R} />
+            <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
+              {CROWN_RAYS.map((r, i) => (
+                <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
+              ))}
+              <circle cx={CROWN.sun[0]} cy={CROWN.sun[1]} r={8.5} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
+              <circle cx={CROWN.sun[0]} cy={CROWN.sun[1]} r={(8.5 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
+            </g>
+            <Medallion cx={CROWN.moon[0]} cy={CROWN.moon[1]} R={CROWN.R} />
+            <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
+              <path d={CROWN_CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
+            </g>
+          </>
+        ) : (
+          <>
+            <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
+              {crest === 'dawn' && day && <circle cx={sx} cy={sy} r={(14 * 4.2).toFixed(1)} fill={`url(#${id}sug)`} style={{ mixBlendMode: 'screen' }} />}
+              {RAYS.map((r, i) => (
+                <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
+              ))}
+              <circle cx={sx} cy={sy} r={14} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
+              <circle cx={sx} cy={sy} r={(14 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
+            </g>
+            <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
+              {crest === 'dawn' && !day && <circle cx={mx} cy={my} r={(19 * 3.8).toFixed(1)} fill={`url(#${id}mng)`} style={{ mixBlendMode: 'screen' }} />}
+              <path d={CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
+            </g>
+          </>
+        )}
+        {crest === 'dawn' &&
+          SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill="#fff1c8" opacity=".95" />)}
+        {crest === 'icon' &&
+          ICON_SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill={GL} opacity=".85" />)}
+      </g>
+      {/* the room above the hero on the home (talal-1216 §2, mihrab.css): the frame's top strip, ROOM high, mirrored at
+          its top edge. Clipped by a clip path, which also bounds what the engine counts of it: drawn in the hero's own
+          layer and no larger than the strip */}
+      <clipPath id={`${id}rc`}>
+        <rect width="430" height={ROOM} />
+      </clipPath>
+      <use className="mh-room" href={`#${id}fr`} transform="scale(1 -1)" clipPath={`url(#${id}rc)`} />
     </svg>
   )
 }
