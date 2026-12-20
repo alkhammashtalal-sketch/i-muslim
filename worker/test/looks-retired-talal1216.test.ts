@@ -74,9 +74,8 @@ describe('the four looks are gone completely (Talal 16 December: «لازم تت
       expect(HOME_LOOKS as readonly string[]).not.toContain(id)
       expect(Object.keys(LOOKS)).not.toContain(id)
     }
-    // the grid is HOME_LOOKS itself, in both settings pages
+    // the grid is HOME_LOOKS itself (1.3.5 has the one settings page, without settings-premium-140)
     expect(read('web/src/v2/home/sky/LookSettings.tsx')).toMatch(/\{HOME_LOOKS\.map\(\(id\) =>/)
-    expect(read('web/src/v2/polish/settings/SettingsPremium.tsx')).toMatch(/for \(const id of HOME_LOOKS\)/)
   })
   it('their chunks, style sheets and pictures', () => {
     for (const f of ['src/v2/home/codex/Codex2.tsx', 'src/v2/home/codex/Codex3.tsx', 'src/v2/home/codex/codex2.css', 'src/v2/home/codex/codex3.css', 'src/v2/home/codex/codex2.gen.json', 'src/v2/home/codex/codex3.gen.json', 'public/sky/thumb-original.webp', 'public/sky/thumb-drawn.webp'])
@@ -168,6 +167,5 @@ describe('the names (§3), in every completed language', () => {
   })
   it('no line under the default in the grid: its name is «الافتراضي» itself', () => {
     expect(read('web/src/v2/home/sky/LookSettings.tsx')).not.toMatch(/id === HOME_LOOK_DEFAULT && <span className="v2-look-default">/)
-    expect(read('web/src/v2/polish/settings/SettingsPremium.tsx')).not.toMatch(/sp-look-def/)
   })
 })
