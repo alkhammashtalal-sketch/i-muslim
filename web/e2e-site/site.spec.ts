@@ -204,7 +204,7 @@ for (const scheme of ['light', 'dark'] as const) {
   })
 }
 
-test('every link inside the site leads to a page; App Store a link, the Play Store disabled «in testing» until it exists', async ({ page, request, baseURL }) => {
+test('every link inside the site leads to a page; the App Store and the Play Store both links', async ({ page, request, baseURL }) => {
   const origin = new URL(baseURL!).origin
   for (const p of PAGES) {
     await page.goto(p.path)
@@ -225,18 +225,40 @@ test('every link inside the site leads to a page; App Store a link, the Play Sto
       // the tour page's own: App Store a link, «افتحه على الويب», the Play Store a disabled pill «قيد الاختبار»
       await expect(page.locator('a.store[href="https://apps.apple.com/app/id6822315551"]')).toBeVisible()
       await expect(page.locator('a.store[data-web]')).toBeVisible()
-      await expect(page.locator('#playPill')).toHaveAttribute('aria-disabled', 'true')
-      expect(await page.locator('#playPill').getAttribute('href')).toBeNull()
+      // the Play Store beside it, a link (20 Dec): no «قيد الاختبار» mark, no disabled pill
+      await expect(page.locator('a.store[href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim"]')).toBeVisible()
+      await expect(page.locator('.store.off, .playrow')).toHaveCount(0)
     } else await expect(page.locator('[data-store]')).toHaveCount(0)
   }
   expect((await request.get('/nope')).status()).toBe(404)
   expect((await request.get('/_headers')).status()).toBe(404)
 })
 
-test('/get, the link of every QR code: the home page for every phone, iPhone or not (add-on 0072-add209 §3, _redirects)', async ({ request }) => {
-  for (const ua of ['iPhone', 'Android', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', '']) {
-    const r = await request.get('/get', { headers: ua ? { 'user-agent': ua } : {}, maxRedirects: 0 })
-    expect([r.status(), r.headers().location], ua).toEqual([302, '/'])
+test('/get and /app, the links of every QR code: a page for every device, and assets/route.js sends a phone to its store (20 Dec)', async ({ browser, baseURL, request }) => {
+  for (const path of ['/get', '/app']) {
+    for (const ua of ['iPhone', 'Android', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', '']) {
+      const r = await request.get(path, { headers: ua ? { 'user-agent': ua } : {}, maxRedirects: 0 })
+      expect(r.status(), `${path} ${ua}`).toBe(200)
+    }
+    const stores: Record<string, string | null> = {
+      'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Mobile Safari/537.36': 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim',
+      'Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1': 'https://apps.apple.com/app/id6822315551',
+      'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36': null,
+    }
+    for (const [userAgent, store] of Object.entries(stores)) {
+      const ctx = await browser.newContext({ userAgent, baseURL })
+      const page = await ctx.newPage()
+      const left: string[] = []
+      await page.route(/^https:\/\/(play\.google\.com|apps\.apple\.com)\//, (r) => { left.push(r.request().url()); return r.fulfill({ status: 200, contentType: 'text/html', body: '<title>store</title>' }) })
+      await page.goto(path)
+      if (store) await expect.poll(() => left[0] ?? '', { message: `${path} ${userAgent}` }).toBe(store)
+      else {
+        await expect(page.locator('a[data-store="app-store"]')).toBeVisible()
+        await expect(page.locator('a[data-store="google-play"]')).toBeVisible()
+        expect(left).toEqual([])
+      }
+      await ctx.close()
+    }
   }
 })
 

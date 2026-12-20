@@ -262,16 +262,16 @@ test.describe('«شارك العلم» (§1.3)', () => {
   })
 })
 
-test('the Play Store stays «قيد الاختبار»: no link, no third way, until its one switch (§1.5)', async ({ page }) => {
-  expect(FACTS.play).toBeNull()
+test('the Play Store is open (20 Dec): a link, a third way with its QR code, no «قيد الاختبار» (§1.5)', async ({ page }) => {
+  expect(FACTS.play).toBe('https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim')
   for (const l of ['ar', 'en']) {
     await page.goto(open(l))
-    await expect(page.locator('#playPill')).toHaveAttribute('aria-disabled', 'true')
-    expect(await page.locator('#playPill').getAttribute('href')).toBeNull()
-    await expect(page.locator('#ways .way')).toHaveCount(2)
-    await expect(page.locator('#playRow')).toBeVisible()
+    await expect(page.locator('a.store[href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim"]')).toBeVisible()
+    await expect(page.locator('#ways .way')).toHaveCount(3)
+    await expect(page.locator('#ways .way[href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim"] img.qr')).toBeVisible()
+    await expect(page.locator('.store.off, .playrow')).toHaveCount(0)
     const body = await page.locator('body').innerText()
-    expect(body).not.toMatch(/Google Play|جوجل بلاي|أندرويد/)
+    expect(body).not.toMatch(/Google Play|جوجل بلاي|أندرويد|قيد الاختبار|in testing/i)
     expect(body).toContain(l === 'ar' ? 'بلاي ستور' : 'Play Store')
   }
 })
