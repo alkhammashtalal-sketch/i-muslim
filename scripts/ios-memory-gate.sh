@@ -28,14 +28,15 @@ PASSES="${PASSES:-30}"
 LOOKS="${LOOKS:-5}"
 LANG_="${GATE_LANG:-ar}"
 IFS=',' read -r -a DEVS <<< "${DEVICES:-iPhone 17 Pro Max,iPhone 13 mini,iPhone SE (3rd generation)}"
-# the caps (MB), from the peaks measured on 16 Dec with each ready look a shipped ground and its live words (Pro Max:
-# web content 186, layers 167; 13 mini: 214, 122; SE: 201, 59; the same with the server unreachable) and about an eighth
-# more; the base c8f3c5830 fails every one of them (web content 248, 363, 305; layers 910, 482, 339)
+# the caps (MB), re-measured on 1.3.5 for hotfix-1216 (20 Dec): the peaks with each ready look a shipped ground and its
+# live words (Pro Max: web content 192, layers 167; 13 mini: 210, 122; SE: 181, 59) and an eighth more, rounded up to 5;
+# the 1.3.5 base (bb95546b6 with the probe and the net, 688359731) fails every one of them (web content 250, 345, 285;
+# layers 910, 482, 340)
 cap_of() {
   case "$1" in
-    *"Pro Max"*) echo "${CAP_PROMAX:-210}" ;;
+    *"Pro Max"*) echo "${CAP_PROMAX:-220}" ;;
     *"13 mini"*) echo "${CAP_MINI:-240}" ;;
-    *SE*) echo "${CAP_SE:-230}" ;;
+    *SE*) echo "${CAP_SE:-205}" ;;
     *) echo "${CAP_OTHER:-240}" ;;
   esac
 }
@@ -43,7 +44,7 @@ layer_cap_of() {
   case "$1" in
     *"Pro Max"*) echo "${LAYER_CAP_PROMAX:-190}" ;;
     *"13 mini"*) echo "${LAYER_CAP_MINI:-140}" ;;
-    *SE*) echo "${LAYER_CAP_SE:-80}" ;;
+    *SE*) echo "${LAYER_CAP_SE:-70}" ;;
     *) echo "${LAYER_CAP_OTHER:-190}" ;;
   esac
 }
