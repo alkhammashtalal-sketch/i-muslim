@@ -66,7 +66,7 @@ export function ringRef(lang: Lang, t: { ayahSheetTitle: string }): string {
 /** Its box on a screen of vw × vh, inside the safe area (0072-add3: nothing over the arch's top, the home indicator not
  *  over the marks): that whole area within 2% of the shape, else whole at its height (or width), centred in it. Around
  *  it, the painting's own lapis edge (welcome.css). Never cut, never stretched more. */
-export function artBox(vw: number, vh: number, safe: Insets = NO_INSETS) {
+export function artBox(vw: number, vh: number, safe: Insets = NO_INSETS, top = false) {
   const w = vw - safe.left - safe.right
   const h = vh - safe.top - safe.bottom
   const r = w / h
@@ -76,7 +76,10 @@ export function artBox(vw: number, vh: number, safe: Insets = NO_INSETS) {
     return { left: safe.left + (w - width) / 2, top: safe.top, width, height: h }
   }
   const height = w / ART_RATIO
-  return { left: safe.left, top: safe.top + (h - height) / 2, width: w, height }
+  // `top`: the flower arch on a screen taller than it (a Pixel 7's 412 × 915) hangs from the safe area's top, so the
+  // screen's top is the painting's own sky, never a band with an edge under the status area (CLAUDE.md §8 «حتى لا
+  // يتكرر» 4); what is left is below it, on the page's ground (welcome.css), with the navigation bar's inset
+  return { left: safe.left, top: top ? safe.top : safe.top + (h - height) / 2, width: w, height }
 }
 
 const IcGlobe = () => (
@@ -147,7 +150,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const ref = ringRef(lang, t)
   const label = CLOUDED ? cloudLabel(lang, t) : ref
   const start = useRef<HTMLButtonElement>(null)
-  const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight))
+  const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight, NO_INSETS, FLOWER))
   // The screen and its top inset, for the edge-to-edge page and the island's rim (add257 §3, §4).
   const [screen, setScreen] = useState({ w: window.innerWidth, h: window.innerHeight, top: 0 })
   // B8: the flower arch's top (null until known: on Android the cutout comes from the system a moment after load, and
@@ -196,7 +199,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         setTop(ft)
       }
       setBox((b) => {
-        const n = edge ? artBox(vw, vh) : android ? artBox(vw, vh, { ...insets, top: 0 }) : artBox(vw, vh, insets)
+        const n = edge ? artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0 }, FLOWER) : artBox(vw, vh, insets, FLOWER)
         return n.left === b.left && n.top === b.top && n.width === b.width && n.height === b.height ? b : n
       })
     }

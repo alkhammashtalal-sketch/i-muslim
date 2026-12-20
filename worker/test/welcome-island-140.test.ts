@@ -13,6 +13,7 @@ import { DEFAULT_DESIGN, DESIGNS } from '../../web/src/v2/welcome/design'
 import { ISLANDS } from '../../web/src/v2/welcome/island'
 import { CAP, CHAIN, FRAME, NOTCHES, SKY, SKY_SRC, chainClip, cutoutOf, frameOf, notchSkyOf, skyOf } from '../../web/src/v2/welcome/flower'
 import { IslandFrame, SkyPatch } from '../../web/src/v2/welcome/island-frame'
+import { artBox } from '../../web/src/v2/welcome/Welcome'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -172,5 +173,23 @@ describe('items 5 and 6: the frame stays; the rest unchanged', () => {
   it('the frame and the sky come in with the pill and «ابدأ», never in the launch screen (.wl-isle)', () => {
     const css = read('web/src/v2/welcome/welcome.css')
     expect(css).toMatch(/\.wl-start,\n\.wl-isle \{\n  opacity: 0;\n  transition: opacity 200ms ease-out;/)
+  })
+  // CLAUDE.md §8 «حتى لا يتكرر» 4 (the coordinator, 21 Dec): on a screen taller than the painting (a Pixel 7's 412 × 915)
+  // the flower arch hangs from the top, so no band with an edge under the status area; the rest goes below it.
+  it('the flower arch hangs from the top of a taller screen: no band above it', () => {
+    const none = { top: 0, right: 0, bottom: 0, left: 0 }
+    const centred = artBox(412, 915, none)
+    expect(centred.top).toBeCloseTo(11.6, 1)
+    const hung = artBox(412, 915, none, true)
+    expect(hung).toEqual({ left: 0, top: 0, width: 412, height: centred.height })
+    expect(artBox(412, 915, { top: 0, right: 0, bottom: 24, left: 0 }, true).top).toBe(0)
+    // the sky from the screen's top there
+    expect(skyOf({ x: 193, y: 12, w: 26, h: 26 }, hung.top)).toEqual({ x: 156, y: 0, w: 100, h: 78 })
+    // screens of the painting's shape, and wider ones, as before
+    expect(artBox(440, 956, none, true)).toEqual(artBox(440, 956, none))
+    expect(artBox(375, 667, none, true)).toEqual(artBox(375, 667, none))
+    const src = fs.readFileSync(path.join(__dirname, '../../web/src/v2/welcome/Welcome.tsx'), 'utf8')
+    expect(src).toContain('artBox(window.innerWidth, window.innerHeight, NO_INSETS, FLOWER)')
+    expect(src).toContain("artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0 }, FLOWER) : artBox(vw, vh, insets, FLOWER)")
   })
 })
