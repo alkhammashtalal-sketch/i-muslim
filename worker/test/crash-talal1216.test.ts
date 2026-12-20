@@ -276,7 +276,10 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     expect(g).toMatch(/iPhone 17 Pro Max,iPhone 13 mini,iPhone SE \(3rd generation\)/)
     expect(g).toMatch(/PASSES="\$\{PASSES:-30\}"/)
     expect(g).toMatch(/LOOKS="\$\{LOOKS:-5\}"/)
-    expect(g).toMatch(/WebView process terminated/)
+    expect(g).toMatch(/RUNS="\$\{RUNS:-3\}"/)
+    expect(g).toMatch(/for RUN in \$\(seq 1 "\$RUNS"\); do/)
+    expect(g).toMatch(/node "\$ROOT\/scripts\/ios-memory-gate-judge\.mjs" "\$D" "\$DEV" "\$CAP" "\$\(layer_cap_of "\$DEV"\)"/)
+    expect(read('scripts/ios-memory-gate-judge.mjs')).toMatch(/WebView process terminated/)
     // the caps under the base on every device (c8f3c5830: web content 248, 363, 305 MB; layers 910, 482, 339 MB)
     const cap = (re: RegExp) => Number(g.match(re)?.[1])
     expect(cap(/\*"Pro Max"\*\) echo "\$\{CAP_PROMAX:-(\d+)\}"/)).toBeLessThan(248)
@@ -290,6 +293,31 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     expect(g).not.toMatch(/curl /)
     expect(g).toMatch(/looks-pictures-hash\.mjs" --check/)
     expect(read('web/src/thumbs-probe.ts')).toMatch(/blankAgain/)
+  })
+
+  it('the gate’s verdict: the layers strict on every run, the web content process by the median of the runs', async () => {
+    const { judge, median, readRun } = await import('../../scripts/ios-memory-gate-judge.mjs')
+    const end = { over1s: 0, blankAgain: 0, maxWait: 0 }
+    const log = (layerMB: number, extra = '') =>
+      `SKYPROBE boot {"at":1}\nLAYERS home {"layers":20,"backed":5,"mb":${layerMB}}\n${extra}SKYPROBE end ${JSON.stringify(end)}\n`
+    const mem = (wc: number) => `t\tpid\tname\tmb\n1\t10\tcom.apple.WebKit.WebContent\t${wc}\n1\t11\tApp\t20\n`
+    const run = (wc: number, layerMB = 100, extra = '') => readRun(log(layerMB, extra), mem(wc))
+    expect(run(201).peakWebContentMB).toBe(201)
+    expect(run(201, 122).peakLayerMB).toBe(122)
+    expect(median([250, 199, 205])).toBe(205)
+    // one launch peak over the cap: the median under it passes (the 13 mini's cap 240, layers 140)
+    expect(judge([run(252), run(208), run(211)], 240, 140)).toMatchObject({ pass: true, medianWebContentMB: 211 })
+    // two of three over: fails
+    expect(judge([run(252), run(245), run(211)], 240, 140).pass).toBe(false)
+    // the layers over their cap on a single run: fails, whatever the median
+    const v = judge([run(200), run(200, 141), run(200)], 240, 140)
+    expect(v.pass).toBe(false)
+    expect(v.why).toEqual(['run 2: layers 141 MB ≥ 140'])
+    // a termination on any run fails
+    expect(judge([run(200), run(200, 100, 'WebView process terminated\n'), run(200)], 240, 140).why).toEqual(['run 2: 1 terminated'])
+    // no layer count (not a debug TEST build), no run: fails
+    expect(judge([readRun('SKYPROBE boot {}\nSKYPROBE end {}\n', mem(200))], 240, 140).why).toEqual(['run 1: layers not counted (a debug TEST build counts them)'])
+    expect(judge([], 240, 140).pass).toBe(false)
   })
 
   it('the kill test ends the page twice within a minute: the second reload is the home page, no sheet, sessionStorage kept', () => {

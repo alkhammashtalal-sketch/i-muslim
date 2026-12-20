@@ -11,14 +11,15 @@
 #   VITE_SKY_TEST=1 npm run build:native && npx cap sync ios && bash scripts/ios-build.sh sim
 # and ~/.lock-sim held (the skill heavy-locks), after `bash scripts/heavy/valves.sh`.
 #
-# Pass, on every device:
-#   - no «WebView process terminated» in the app's log and the page never started again (one «boot» mark);
-#   - the peak footprint of the web content process under its cap (CAP_<device> MB below, measured 16 Dec; the
-#     simulator has no jetsam, so the cap stands for it), and the page's layers under its LAYER_CAP_<device> MB (the debug build's
+# Each device is run RUNS times (3 by default). Pass, on every device (scripts/ios-memory-gate-judge.mjs):
+#   - on every run: no «WebView process terminated» in the app's log and the page never started again (one «boot» mark);
+#   - the median of the runs' peak footprints of the web content process under its cap (CAP_<device> MB below,
+#     measured 16 Dec; the simulator has no jetsam, so the cap stands for it; the peak at launch moves by about 40 MB
+#     from run to run, the review of 20 Dec), and on every run the page's layers under its LAYER_CAP_<device> MB (the debug build's
 #     count, AppViewController.swift LayerCount: the measure that told the old grid apart, 910 / 482 / 339 MB on the
 #     three iPhones against 167 / 122 / 59);
-#   - every preview drawn within 1 s of showing, and none blank again once drawn (thumbs-probe.ts: over1s, blankAgain).
-# The numbers of each run: <out>/<device>/gate.json; the app's log beside it.
+#   - on every run, every preview drawn within 1 s of showing, and none blank again once drawn (thumbs-probe.ts: over1s, blankAgain).
+# The numbers: <out>/<device>/gate.json; each run's log and samples in <out>/<device>/run<N>/.
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 APP="${APP:-$ROOT/web/ios/App/build/DerivedData-sim/Build/Products/Debug-iphonesimulator/App.app}"
@@ -26,6 +27,7 @@ ID=com.alkhammashtalal.imuslim
 OUT="${1:-$ROOT/out/memory-gate/$(date +%Y%m%d-%H%M)}"
 PASSES="${PASSES:-30}"
 LOOKS="${LOOKS:-5}"
+RUNS="${RUNS:-3}"
 LANG_="${GATE_LANG:-ar}"
 IFS=',' read -r -a DEVS <<< "${DEVICES:-iPhone 17 Pro Max,iPhone 13 mini,iPhone SE (3rd generation)}"
 # the caps (MB), from the peaks measured on 16 Dec with each ready look a shipped ground and its live words (Pro Max:
@@ -76,71 +78,44 @@ for DEV in "${DEVS[@]}"; do
   [ -n "$UDID" ] || { echo "gate: no simulator named «$DEV»" | tee -a "$SUMMARY"; FAIL=1; continue; }
   D="$OUT/$(echo "$DEV" | tr ' ()' '-__')"; mkdir -p "$D"
   echo "gate: $DEV ($UDID)"
-  xcrun simctl boot "$UDID" >/dev/null 2>&1 || true
-  xcrun simctl bootstatus "$UDID" -b >/dev/null 2>&1
-  xcrun simctl install "$UDID" "$APP" || { echo "gate: install failed on $DEV" | tee -a "$SUMMARY"; FAIL=1; continue; }
-  C="$(xcrun simctl get_app_container "$UDID" "$ID" app)"
-  printf '{"at":"2026-12-16T09:10:00+03:00","lang":"%s","place":{"lat":21.27,"lng":40.42,"timeZone":"Asia/Riyadh","source":"city","name":"الطائف"},"thumbs":{"passes":%s,"looks":%s}}' "$LANG_" "$PASSES" "$LOOKS" > "$C/public/sky-test.json"
-  LOG="$D/app.log"; : > "$LOG"
-  xcrun simctl launch --console-pty --terminate-running-process "$UDID" "$ID" > "$LOG" 2>&1 &
-  LP=$!
-  MEM="$D/mem.tsv"; printf 't\tpid\tname\tmb\n' > "$MEM"
-  T0=$(date +%s)
-  LIMIT=$(( 120 + PASSES * 40 + LOOKS * 10 ))
-  while :; do
-    now=$(( $(date +%s) - T0 ))
-    for p in $(sim_pids "$UDID"); do
-      n="$(ps -o comm= -p "$p" 2>/dev/null | sed 's#.*/##')"
-      case "$n" in
-        *WebContent* | *GPU* | App) printf '%s\t%s\t%s\t%s\n' "$now" "$p" "$n" "$(fp_mb "$p")" >> "$MEM" ;;
-      esac
+  for RUN in $(seq 1 "$RUNS"); do
+    R="$D/run$RUN"; mkdir -p "$R"
+    xcrun simctl boot "$UDID" >/dev/null 2>&1 || true
+    xcrun simctl bootstatus "$UDID" -b >/dev/null 2>&1
+    xcrun simctl install "$UDID" "$APP" || { echo "gate: install failed on $DEV" | tee -a "$SUMMARY"; FAIL=1; continue 2; }
+    C="$(xcrun simctl get_app_container "$UDID" "$ID" app)"
+    printf '{"at":"2026-12-16T09:10:00+03:00","lang":"%s","place":{"lat":21.27,"lng":40.42,"timeZone":"Asia/Riyadh","source":"city","name":"الطائف"},"thumbs":{"passes":%s,"looks":%s}}' "$LANG_" "$PASSES" "$LOOKS" > "$C/public/sky-test.json"
+    LOG="$R/app.log"; : > "$LOG"
+    xcrun simctl launch --console-pty --terminate-running-process "$UDID" "$ID" > "$LOG" 2>&1 &
+    LP=$!
+    MEM="$R/mem.tsv"; printf 't\tpid\tname\tmb\n' > "$MEM"
+    T0=$(date +%s)
+    LIMIT=$(( 120 + PASSES * 40 + LOOKS * 10 ))
+    while :; do
+      now=$(( $(date +%s) - T0 ))
+      for p in $(sim_pids "$UDID"); do
+        n="$(ps -o comm= -p "$p" 2>/dev/null | sed 's#.*/##')"
+        case "$n" in
+          *WebContent* | *GPU* | App) printf '%s\t%s\t%s\t%s\n' "$now" "$p" "$n" "$(fp_mb "$p")" >> "$MEM" ;;
+        esac
+      done
+      # the shots: the grid as it opens, and after the first pass
+      [ -f "$R/open.png" ] || { grep -q 'SKYPROBE open ' "$LOG" && xcrun simctl io "$UDID" screenshot "$R/open.png" >/dev/null 2>&1; }
+      [ -f "$R/pass1.png" ] || { grep -q 'SKYPROBE pass {"n":1,' "$LOG" && xcrun simctl io "$UDID" screenshot "$R/pass1.png" >/dev/null 2>&1; }
+      grep -qE 'SKYPROBE (end|fail) ' "$LOG" && break
+      [ "$now" -gt "$LIMIT" ] && { echo "SKYPROBE fail {\"why\":\"timeout ${LIMIT}s\"}" >> "$LOG"; break; }
+      sleep 1
     done
-    # the shots: the grid as it opens, and after the first pass
-    [ -f "$D/open.png" ] || { grep -q 'SKYPROBE open ' "$LOG" && xcrun simctl io "$UDID" screenshot "$D/open.png" >/dev/null 2>&1; }
-    [ -f "$D/pass1.png" ] || { grep -q 'SKYPROBE pass {"n":1,' "$LOG" && xcrun simctl io "$UDID" screenshot "$D/pass1.png" >/dev/null 2>&1; }
-    grep -qE 'SKYPROBE (end|fail) ' "$LOG" && break
-    [ "$now" -gt "$LIMIT" ] && { echo "SKYPROBE fail {\"why\":\"timeout ${LIMIT}s\"}" >> "$LOG"; break; }
-    sleep 1
+    # the footprint's breakdown of the web content process at the end (its IOSurface and layers)
+    WC="$(awk -F'\t' '$3 ~ /WebContent/ {p=$2} END {print p}' "$MEM")"
+    [ -n "$WC" ] && footprint "$WC" > "$R/footprint-webcontent.txt" 2>&1
+    xcrun simctl io "$UDID" screenshot "$R/end.png" >/dev/null 2>&1
+    kill $LP 2>/dev/null; wait $LP 2>/dev/null
+    xcrun simctl terminate "$UDID" "$ID" >/dev/null 2>&1
+    xcrun simctl shutdown "$UDID" >/dev/null 2>&1
   done
-  # the footprint's breakdown of the web content process at the end (its IOSurface and layers)
-  WC="$(awk -F'\t' '$3 ~ /WebContent/ {p=$2} END {print p}' "$MEM")"
-  [ -n "$WC" ] && footprint "$WC" > "$D/footprint-webcontent.txt" 2>&1
-  xcrun simctl io "$UDID" screenshot "$D/end.png" >/dev/null 2>&1
-  kill $LP 2>/dev/null; wait $LP 2>/dev/null
-  xcrun simctl terminate "$UDID" "$ID" >/dev/null 2>&1
-  xcrun simctl shutdown "$UDID" >/dev/null 2>&1
   CAP="$(cap_of "$DEV")"
-  LAYER_CAP="$(layer_cap_of "$DEV")" node - "$D" "$DEV" "$CAP" <<'EOF' | tee -a "$SUMMARY"
-const fs = require('fs'), path = require('path')
-const [d, dev, cap] = process.argv.slice(2)
-const log = fs.readFileSync(path.join(d, 'app.log'), 'utf8')
-const marks = log.split('\n').filter((l) => l.includes('SKYPROBE ')).map((l) => { const m = l.slice(l.indexOf('SKYPROBE ') + 9); const i = m.indexOf(' '); let data = null; try { data = JSON.parse(m.slice(i + 1)) } catch {} return { mark: m.slice(0, i), data } })
-const terminated = (log.match(/WebView process terminated/g) || []).length
-const boots = marks.filter((m) => m.mark === 'boot').length
-const end = marks.filter((m) => m.mark === 'end').pop()?.data
-const fail = marks.find((m) => m.mark === 'fail')?.data
-const rows = fs.readFileSync(path.join(d, 'mem.tsv'), 'utf8').trim().split('\n').slice(1).map((l) => l.split('\t'))
-const peak = (re) => Math.max(0, ...rows.filter((r) => re.test(r[2])).map((r) => Number(r[3]) || 0))
-const wc = peak(/WebContent/), gpu = peak(/GPU/), app = peak(/^App$/)
-// the page's layers with a picture, counted by the app (AppViewController.swift LayerCount): their peak, in MB
-const lay = log.split('\n').filter((l) => l.includes('LAYERS ')).map((l) => { try { return JSON.parse(l.slice(l.indexOf('{'))) } catch { return null } }).filter(Boolean)
-const layerMB = Math.max(0, ...lay.map((x) => x.mb)), layerCount = Math.max(0, ...lay.map((x) => x.backed))
-const out = { device: dev, terminated, boots, peakWebContentMB: wc, peakGpuMB: gpu, peakAppMB: app, peakLayerMB: layerMB, peakBackedLayers: layerCount, capMB: Number(cap), over1s: end?.over1s ?? null, blankAgain: end?.blankAgain ?? null, maxWaitMs: end?.maxWait ?? null, end, fail }
-const why = []
-if (terminated) why.push(`${terminated} terminated`)
-if (boots !== 1) why.push(`${boots} boots`)
-if (!end) why.push(`no end${fail ? ' (' + fail.why + ')' : ''}`)
-if (wc >= Number(cap)) why.push(`web content ${wc} MB ≥ ${cap}`)
-if (!lay.length) why.push('layers not counted (a debug TEST build counts them)')
-else if (layerMB >= Number(process.env.LAYER_CAP)) why.push(`layers ${layerMB} MB ≥ ${process.env.LAYER_CAP}`)
-if (end && end.over1s) why.push(`${end.over1s} previews over 1 s`)
-if (end && end.blankAgain) why.push(`${end.blankAgain} blank again`)
-out.pass = why.length === 0
-out.why = why
-fs.writeFileSync(path.join(d, 'gate.json'), JSON.stringify(out, null, 2))
-console.log(`${out.pass ? 'PASS' : 'FAIL'} ${dev}: terminated ${terminated}, boots ${boots}, peak WebContent ${wc} MB (cap ${cap}), GPU ${gpu} MB, app ${app} MB, layers ${layerMB} MB in ${layerCount} (cap ${process.env.LAYER_CAP}), max wait ${out.maxWaitMs} ms, over 1 s ${out.over1s}, blank again ${out.blankAgain}${why.length ? ' — ' + why.join('; ') : ''}`)
-process.exitCode = out.pass ? 0 : 1
-EOF
+  node "$ROOT/scripts/ios-memory-gate-judge.mjs" "$D" "$DEV" "$CAP" "$(layer_cap_of "$DEV")" | tee -a "$SUMMARY"
   [ "${PIPESTATUS[0]}" -eq 0 ] || FAIL=1
 done
 echo "gate: $OUT ($([ $FAIL -eq 0 ] && echo PASS || echo FAIL))"
