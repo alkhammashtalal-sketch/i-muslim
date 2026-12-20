@@ -38,9 +38,10 @@ export function secondsTime(at: number, lang: string, timeZone?: string): string
   return new Intl.DateTimeFormat(loc, { ...(timeZone ? { timeZone } : {}), ...timeOptions(loc), second: '2-digit' }).format(new Date(at))
 }
 
-/** A whole number of minutes with its sign, in the language's digits («‎+١», "-2"). */
+/** A whole number of minutes with its sign, in the language's digits («+١», "-2"). The sign is written here, not by
+ *  Intl's signDisplay: that adds a bidi mark (U+061C, U+200E) that the interface's font drew as a box in Urdu. */
 export function signedMinutes(n: number, lang: string): string {
-  return new Intl.NumberFormat(numberLocale(lang), { signDisplay: 'always', maximumFractionDigits: 0 }).format(n)
+  return `${n < 0 ? '-' : '+'}${new Intl.NumberFormat(numberLocale(lang), { useGrouping: false, maximumFractionDigits: 0 }).format(Math.abs(n))}`
 }
 
 export type NextWords = { nextNone: string; nextAdjust: string }

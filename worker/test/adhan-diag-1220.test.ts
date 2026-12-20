@@ -68,6 +68,11 @@ describe('the line, to the second, in the language’s digits', () => {
     const line = nextLine({ lang: 'ar', next: null, prayerName: () => '', method: 'تقويم أم القرى', place: null, adjust: { fajr: -1 }, words: words('ar') })
     expect(line).toBe(`${ADHAN_CHECK_TEXT.ar.nextNone} · تقويم أم القرى`)
   })
+  it('the minutes’ sign without a bidi mark in any language (Urdu drew U+200E as a box on the simulator)', () => {
+    for (const l of ALL_LANGS) for (const n of [2, -1]) expect(signedMinutes(n, l), l).not.toMatch(/[\u061c\u200e\u200f]/)
+    expect(signedMinutes(2, 'ur')).toMatch(/^\+[۰-۹0-9]$/)
+    expect(signedMinutes(-1, 'ar')).toBe('-١')
+  })
   it('every language has its three words, `{n}` kept in the minutes', () => {
     for (const l of ALL_LANGS) {
       const t = ADHAN_CHECK_TEXT[l]
@@ -82,7 +87,8 @@ describe('the row and what it reads', () => {
   it('one plain row in «فحص الأذان» on the iPhone, its existing classes only (CLAUDE.md §8 rule 1)', () => {
     const check = read('web/src/native/AdhanCheck.tsx')
     expect(check).toContain("{os === 'ios' && next && (")
-    expect(check).toContain('<p className="adhan-check-row" data-testid="adhan-check-next">')
+    // the log row's own box (`.adhan-check > .row`: the card's 14 px inset), not a bare paragraph at the card's edge
+    expect(check).toContain('<div className="row" data-testid="adhan-check-next">')
     expect(check).toContain('setNext(await d.readNext(lang).catch(() => null))')
     expect(read('web/src/native/adhan-always.css')).not.toContain('adhan-check-next')
   })

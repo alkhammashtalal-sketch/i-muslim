@@ -113,14 +113,14 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
         </p>
       )}
       {os === 'ios' && next && (
-        <p className="adhan-check-row" data-testid="adhan-check-next">
+        <div className="row" data-testid="adhan-check-next">
           <span className="adhan-check-text">
             <span>{c.nextRow}</span>
             <span className="adhan-check-sub" data-testid="adhan-check-next-line">
               {next}
             </span>
           </span>
-        </p>
+        </div>
       )}
       {os === 'ios' && (
         <div className="row adhan-check-log" data-testid="adhan-check-log">
