@@ -1,9 +1,12 @@
 // The words over a ready look's picture (coordinator's decision on Talal 16 Dec §1): the picture is the look's ground
-// with no word in it (web/public/looks/<look>-<dir>.webp, one per look and reading direction, drawn when the app is
-// built by web/scripts/looks-pictures.ts), and each word the page writes there is set over it, live, in the reader's
+// with no word in it (web/public/looks/<look>-<dir>-day.webp, one per look and reading direction, and a night's where
+// drawn; made when the app is built by web/scripts/looks-pictures.ts), and each word the page writes there is set over it, live, in the reader's
 // language, with the reader's city, day, Hijri date and next prayer: where the page sets it and as it sets it (the
 // places and the type, measured on the page itself and kept in pictures.json), from the same functions the home's own
-// page calls. A few spans and one small drawing per preview; no copy of the page, nothing fetched.
+// page calls. A few spans and one small drawing per preview; no copy of the page, nothing fetched. The type is the
+// page's own, with the reader's interface fonts after its faces (never the bare system fonts, which draw Bengali and
+// Devanagari as empty boxes in the iOS 26.3 web view), growing with the reader's text size where the page's does, and a
+// line of the page that has one line keeps it: it shrinks to fit, then ends in an ellipsis (CLAUDE.md §8.3).
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { numberLocale } from '../../../i18n'
@@ -21,14 +24,17 @@ import { cardHijri, occasionWhen } from '../occasions'
 import { HOME } from '../strings'
 import { cardName } from '../yourday/names'
 import { mihrabText } from '../mihrab/strings'
-import { KINDS } from '../mihrab/sunpath'
+import { KINDS, phaseOf } from '../mihrab/sunpath'
 import { fitOf } from '../mihrab/fit'
 
 /** What a word of the page is (the generator names each by the page's own classes and test ids). */
 export type Slot = 'lang' | 'city' | 'hday' | 'hmonth' | 'gdate' | 'occ' | 'qlabel' | 'nextTitle' | 'nextName' | 'nextNameAt' | 'nextIn' | 'sunan' | 'now' | `arc:${string}`
 /** A box of a word's frame, with its type as the page computes it (only what differs from its parent's), its word if it
  *  holds one, and the boxes under it that lead to words. `fit`: a text the page shrinks to its room (mihrab/fit.ts). */
-export type WordNode = { st: Record<string, string>; s?: Slot; fit?: 1; bdi?: 1; k?: WordNode[] }
+/** `tx`: its size grows with the reader's text size, as the page's does there (its CSS in rem). */
+export type WordNode = { st: Record<string, string>; s?: Slot; fit?: 1; bdi?: 1; tx?: 1; k?: WordNode[] }
+/** The light of the day the ground is drawn in (the home's own: sunpath.ts phaseOf). */
+export type Phase = 'day' | 'night'
 /** Where a frame stands at the board's 430: its left (l), right (r) or centre (cx) as it grows with a longer word,
  *  its top (t) or middle (cy), its width (w) and height (h) when they do not grow, its room (mw), its scale (k). */
 export type WordFrame = { at: { l?: number; r?: number; cx?: number; t?: number; cy?: number; w?: number; h?: number; mw?: number; k?: number }; n: WordNode }
@@ -49,7 +55,7 @@ export function clockOf(d: Date, lang: string, timeZone: string) {
 }
 
 /** The words of the reader's page now, by slot (as MihrabHome, Codex1Next and Sky1Next write them). */
-export function useThumbWords(lang: string): { words: Partial<Record<Slot, string>> } {
+export function useThumbWords(lang: string): { words: Partial<Record<Slot, string>>; phase: Phase } {
   const line = useDayLine()
   const [saved] = usePlace()
   const place = line.place ?? saved
@@ -88,57 +94,83 @@ export function useThumbWords(lang: string): { words: Partial<Record<Slot, strin
       w.sunan = sunanLine(nk, L, false)?.text
       w.now = nowShortText(state.now, L, place!.timeZone)
     }
-    return { words: w }
+    return { words: w, phase: phaseOf(times, now) }
   }, [lang, minute, place, placeName, offset, line.today, line.prefs]) // eslint-disable-line react-hooks/exhaustive-deps
 }
 
 const slotsOf = (n: WordNode): Slot[] => [...(n.s ? [n.s] : []), ...(n.k ?? []).flatMap(slotsOf)]
 
+/** A box's type: its sizes grow with the reader's text size where the page's do. */
+function typeOf(n: WordNode): CSSProperties {
+  const st = { ...n.st } as Record<string, string>
+  if (n.tx) for (const k of ['fontSize', 'lineHeight']) if (st[k]?.endsWith('px')) st[k] = `calc(${st[k]} * var(--bd-tx, 1))`
+  return st as CSSProperties
+}
+
+/** The page's lines that hold one line: the city and the dates (CLAUDE.md §8.3; a longer one shrinks, then ends in an
+ *  ellipsis, and never runs over the line under it). */
+const ONE_LINE: ReadonlySet<string> = new Set(['city', 'hmonth', 'gdate'])
+
 function Word({ n, words }: { n: WordNode; words: Partial<Record<Slot, string>> }) {
   const Tag = n.bdi ? 'bdi' : 'span'
+  const t = typeOf(n)
+  const one = !!n.s && !n.k && ONE_LINE.has(n.s)
   return (
-    <Tag style={n.st as CSSProperties} data-fit={n.fit}>
+    <Tag className={one ? 'is-one' : undefined} style={t} data-fit={n.fit} data-one={one ? 1 : undefined} data-fs={t.fontSize as string | undefined}>
       {n.s ? words[n.s] : null}
       {n.k?.map((c, i) => <Word key={i} n={c} words={words} />)}
     </Tag>
   )
 }
 
+/** The reader's text size against the page's own 16 px (src/text-size.ts sets the root's size). */
+const textScale = () => (typeof document === 'undefined' ? 1 : parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1)
+const px = (v: string) => parseFloat(v) || 0
+
 /** The words over one picture, at the board's 430 scaled to the preview's width `bw`. */
-export function ThumbWords({ look, bw, lang, dir }: { look: LookWords; bw: number; lang: string; dir: 'rtl' | 'ltr' }) {
-  const { words } = useThumbWords(lang)
+export function ThumbWords({ look, words, bw, lang, dir }: { look: LookWords; words: Partial<Record<Slot, string>>; bw: number; lang: string; dir: 'rtl' | 'ltr' }) {
   const ref = useRef<HTMLSpanElement>(null)
-  // a text the page shrinks to its room is shrunk here the same way (the page's own rule, mihrab/fit.ts)
+  const tx = textScale()
+  // a text the page shrinks to its room is shrunk here the same way (the page's own rule, mihrab/fit.ts); a line of the
+  // page that has one line (a frame of fixed height: the city, the dates) keeps it, shrinks, then ends in an ellipsis
   useLayoutEffect(() => {
-    for (const el of ref.current?.querySelectorAll<HTMLElement>('[data-fit]') ?? []) {
-      el.style.removeProperty('scale')
-      const root = el.parentElement === ref.current
-      const parent = el.parentElement!
-      const cs = getComputedStyle(parent)
-      // its room: its frame's, or its parent's inner width when that box does not shrink to its words
+    for (const el of ref.current?.querySelectorAll<HTMLElement>('[data-fit], [data-one]') ?? []) {
+      // its own size again (the page's, or inherited) before it is measured
+      if (el.dataset.fs) el.style.fontSize = el.dataset.fs
+      else el.style.removeProperty('font-size')
+      const base = px(getComputedStyle(el).fontSize)
       const frame = el.closest<HTMLElement>('.bd-word')!
-      const frameRoom = Number(frame.dataset.room ?? 0)
-      const inner = parent.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
-      const room = root ? frameRoom : Math.max(inner, Math.min(frameRoom, inner + (frameRoom - frame.clientWidth)))
+      const root = el === frame
+      const parent = root ? el : el.parentElement!
+      const cs = getComputedStyle(parent)
+      const pad = px(cs.paddingLeft) + px(cs.paddingRight)
+      // its room: its frame's inner width; a word inside a frame that grows may take the frame's spare room
+      const frameRoom = Number(frame.dataset.room ?? 0) - (root ? pad : 0)
+      const inner = parent.clientWidth - pad
+      const room = root ? (frame.style.width && frame.style.width !== 'max-content' ? inner : frameRoom) : Math.max(inner, Math.min(frameRoom, inner + (frameRoom - frame.clientWidth)))
       const ws = el.style.whiteSpace
       el.style.whiteSpace = 'nowrap'
-      const { scale, wrap } = fitOf(el.scrollWidth, room)
-      el.style.whiteSpace = wrap ? 'normal' : ws
-      if (scale < 1) el.style.fontSize = `${parseFloat(getComputedStyle(el).fontSize) * scale}px`
+      const natural = el.scrollWidth - (root ? pad : 0)
+      const { scale, wrap } = fitOf(natural, room)
+      el.style.whiteSpace = wrap && !el.dataset.one ? 'normal' : ws || (el.dataset.one ? 'nowrap' : '')
+      if (scale < 1) el.style.fontSize = `${base * scale}px`
     }
-  }, [words])
+  }, [words, bw, tx])
   return (
-    <span ref={ref} className="bd-thumb-words" style={{ transform: `scale(${bw / 430})` }} dir={dir} lang={lang}>
+    <span ref={ref} className="bd-thumb-words" style={{ transform: `scale(${bw / 430})`, ['--bd-tx' as string]: tx }} dir={dir} lang={lang}>
       {look.html.map((f, i) => {
         if (!slotsOf(f.n).some((s) => words[s])) return null
         const a = f.at
-        const tx = [a.cx != null ? 'translateX(-50%)' : '', a.cy != null ? 'translateY(-50%)' : '', a.k ? `scale(${a.k})` : ''].join(' ').trim()
-        // a frame that grows takes its words' width, up to its room (not the room the screen's edge leaves it)
-        const at: CSSProperties = { left: a.l ?? a.cx, right: a.r, top: a.t ?? a.cy, width: a.w ?? 'max-content', height: a.h, maxWidth: a.mw, transform: tx || undefined }
         const n = f.n
+        const tf = [a.cx != null ? 'translateX(-50%)' : '', a.cy != null ? 'translateY(-50%)' : '', a.k ? `scale(${a.k})` : ''].join(' ').trim()
+        // a frame that grows takes its words' width, up to its room (not the room the screen's edge leaves it)
+        const at: CSSProperties = { left: a.l ?? a.cx, right: a.r, top: a.t ?? a.cy, width: a.w ?? 'max-content', height: a.h, maxWidth: a.mw, transform: tf || undefined }
+        // one line: a frame of the page's fixed height holding its word itself, or the city or a date
+        const one = !!n.s && !n.k && (a.h != null || ONE_LINE.has(n.s)) && (a.w ?? a.mw) != null
         const Tag = n.bdi ? 'bdi' : 'span'
+        const t = typeOf(n)
         return (
-          <Tag key={i} className="bd-word" style={{ ...(n.st as CSSProperties), ...at }} data-fit={n.fit} data-room={a.w ?? a.mw}>
+          <Tag key={i} className={`bd-word${one ? ' is-one' : ''}`} style={{ ...t, ...at }} data-fs={t.fontSize as string | undefined} data-fit={n.fit} data-one={one ? 1 : undefined} data-room={a.w ?? a.mw}>
             {n.s ? words[n.s] : null}
             {n.k?.map((c, j) => <Word key={j} n={c} words={words} />)}
           </Tag>
@@ -148,7 +180,7 @@ export function ThumbWords({ look, bw, lang, dir }: { look: LookWords; bw: numbe
         <svg className="bd-thumb-arc" width="430" height="645" viewBox="0 0 430 645" aria-hidden="true" focusable="false">
           {look.arc.map((a, i) =>
             words[a.s] ? (
-              <text key={i} x={a.x} y={a.y} textAnchor={a.a} fontFamily="var(--mh-plex, 'IBM Plex Sans Arabic', system-ui, sans-serif)" fontWeight={a.fw} fontSize={a.fs} fill={a.fill} stroke={a.stroke} strokeWidth={a.sw} paintOrder="stroke">
+              <text key={i} x={a.x} y={a.y} textAnchor={a.a} fontFamily="'IBM Plex Sans Arabic', var(--font-ui)" fontWeight={a.fw} fontSize={a.fs} fill={a.fill} stroke={a.stroke} strokeWidth={a.sw} paintOrder="stroke">
                 {words[a.s]}
               </text>
             ) : null,

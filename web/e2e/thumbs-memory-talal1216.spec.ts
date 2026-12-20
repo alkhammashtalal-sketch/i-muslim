@@ -108,7 +108,7 @@ for (const lang of ['ar', 'en']) {
     expect(s.pic, 'a ready look’s preview: its picture and its words').toBeLessThan(MAX_PIC_NODES)
     // the text of a preview in the reader's language (add256 §4): the look's ground, and its words set live in that language
     const dir = lang === 'ar' ? 'rtl' : 'ltr'
-    await expect(page.locator('[data-testid=home-look-mihrab] img.bd-thumb-img')).toHaveAttribute('src', `/looks/mihrab-${dir}.webp`)
+    await expect(page.locator('[data-testid=home-look-mihrab] img.bd-thumb-img')).toHaveAttribute('src', `/looks/mihrab-${dir}-day.webp`)
     await expect(page.locator('[data-testid=home-look-mihrab] .bd-thumb-words')).toContainText(lang === 'ar' ? 'الطائف' : 'Taif')
   })
 }

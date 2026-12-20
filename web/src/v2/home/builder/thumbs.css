@@ -66,6 +66,19 @@
 .bd-word {
   position: absolute;
 }
+/* a line of the page that has one line keeps it (CLAUDE.md §8.3): shrunk to fit by thumb-text.tsx, then an ellipsis */
+.bd-thumb-words .is-one {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+/* the interface stack of the scripts IBM Plex Sans Arabic does not draw, as styles/fonts-add60.css gives the page */
+.bd-thumb-words:is([lang='am'], [lang='gu'], [lang='kn'], [lang='pa']) {
+  --font-ui: 'IBM Plex Sans Arabic', sans-serif;
+}
+.bd-thumb-words[lang='nqo'] {
+  --font-ui: 'Noto Sans NKo', 'IBM Plex Sans Arabic', sans-serif;
+}
 /* what the frames' types leave out (web/scripts/looks-pictures.ts takes these as given) */
 .bd-thumb-words *,
 .bd-thumb-words {

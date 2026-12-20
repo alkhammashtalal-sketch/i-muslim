@@ -99,6 +99,15 @@ describe('page-resume: only the load that follows an ended process resumes, once
     delete g.history
   })
 
+  it('a scroll event only notes its scroller: it is named and read in the save, a quarter second later', () => {
+    const src = fs.readFileSync(path.join(ROOT, 'web/src/native/page-resume.ts'), 'utf8')
+    const listener = src.slice(src.indexOf("'scroll',"), src.indexOf('{ capture: true, passive: true }'))
+    expect(listener).toMatch(/moved\.add\(el\)\n\s+save\(\)/)
+    expect(listener).not.toMatch(/nameOf|scrollTop|Object\.keys/)
+    const saver = src.slice(src.indexOf('const save = () => {'), src.indexOf("/** A scroller's name"))
+    expect(saver).toMatch(/for \(const el of moved\)[\s\S]*nameOf\(el\)[\s\S]*}, 250\)/)
+  })
+
   it('a broken record resumes nothing and throws nothing', async () => {
     ss.setItem('muslim.pageResume', '{not json')
     g.__muslimPageEnded = 1
@@ -147,9 +156,10 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
   const t = read('web/src/v2/home/builder/Thumbs.tsx')
   const tx = read('web/src/v2/home/builder/thumb-text.tsx')
   const css = read('web/src/v2/home/builder/thumbs.css')
-  type Node = { st: Record<string, string>; s?: string; k?: Node[] }
-  type Words = { html: { at: Record<string, number>; n: Node }[]; arc: { s: string }[] }
-  const pics = JSON.parse(read('web/src/v2/home/builder/pictures.json')) as { sources: string; dict: string[]; size: number[]; looks: Record<string, { parts: string; rtl: Words; ltr: Words }> }
+  type Node = { st: Record<string, string>; s?: string; k?: Node[]; tx?: 1 }
+  type Frame = { at: Record<string, number>; n: Node }
+  type Stored = { html: number[]; arc: { s: string }[] }
+  const pics = JSON.parse(read('web/src/v2/home/builder/pictures.json')) as { sources: string; dict: string[]; size: number[]; frames: Frame[]; looks: Record<string, { parts: string } & Record<'rtl' | 'ltr', { day: Stored; night?: Stored }>> }
   const slots = (n: Node): string[] => [...(n.s ? [n.s] : []), ...(n.k ?? []).flatMap(slots)]
   const count = (n: Node): number => 1 + (n.k ?? []).reduce((a, k) => a + count(k), 0)
   it('the pictures were drawn from this code: every file of a look’s ground or of its words’ places (the unit suite’s own check)', async () => {
@@ -161,6 +171,12 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     expect(files).toContain('src/v2/home/mihrab/mihrab.css')
     expect(files).toContain('src/styles/tokens.css')
     expect(files.some((f) => f.startsWith('public/art/'))).toBe(true)
+    // a change to any file the home draws with changes the fingerprint (the second review's list included)
+    const base = sourcesHash()
+    for (const f of ['src/v2/daily/today.css', 'src/v2/daily/icons.tsx', 'src/v2/daily/names/NameOfDay.tsx', 'src/components/Composer.tsx', 'src/v2/cards/cards.css', 'src/v2/home/mihrab/mihrab.css', 'src/styles/tokens.css']) {
+      expect(files, f).toContain(f)
+      expect(sourcesHash((rel: string, b: Buffer) => (rel === f ? Buffer.concat([b, Buffer.from(' ')]) : b)), f).not.toBe(base)
+    }
     // the previews' own files draw nothing of a page
     for (const f of ['src/v2/home/builder/Thumbs.tsx', 'src/v2/home/builder/thumb-text.tsx', 'src/v2/home/builder/pictures.json']) expect(files).not.toContain(f)
   })
@@ -170,10 +186,14 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     const ready = HOME_LOOKS.filter((l) => (NEW_LOOKS as readonly string[]).includes(l))
     expect(Object.keys(pics.looks).sort()).toEqual([...ready].sort())
     const files = fs.readdirSync(path.join(ROOT, 'web/public/looks')).sort()
-    expect(files).toEqual(ready.flatMap((l) => [`${l}-ltr.webp`, `${l}-rtl.webp`]).sort())
+    // the day's grounds; the night's only where pictures.json has its frames (they are over the Android folder's limit
+    // today: looks-pictures.ts LOOK_PHASES)
+    expect(files).toEqual(ready.flatMap((l) => (['ltr', 'rtl'] as const).flatMap((d) => [`${l}-${d}-day.webp`, ...(pics.looks[l][d].night ? [`${l}-${d}-night.webp`] : [])])).sort())
     let bytes = 0
     for (const f of files) bytes += fs.statSync(path.join(ROOT, 'web/public/looks', f)).size
     expect(bytes).toBeLessThan(70_000)
+    // the offline web app keeps them (Workbox precache), and only them of the app's webp
+    expect(read('web/vite.config.ts')).toMatch(/globPatterns: \['\*\*\/\*\.\{js,css,html,woff2,png,jpg,svg,webmanifest\}', 'looks\/\*\.webp'\]/)
     for (const [look, p] of Object.entries(pics.looks)) expect(p.parts, look).toBe(Object.values(lookOf(look as never).skins).join(','))
     expect(pics.size).toEqual([288, 432])
     // the apps carry them: no build drops them, nothing is fetched, no server path
@@ -185,14 +205,35 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
   it('the words: the reader’s city, day, Hijri date and next prayer, a few boxes each (under 60 a preview), no word drawn in the picture', () => {
     const known = /^(lang|city|hday|hmonth|gdate|occ|qlabel|nextTitle|nextName|nextNameAt|nextIn|sunan|now|arc:(fajr|dhuhr|asr|maghrib|isha))$/
     for (const [look, p] of Object.entries(pics.looks))
-      for (const d of ['rtl', 'ltr'] as const) {
-        const all = [...p[d].html.flatMap((f) => slots(f.n)), ...p[d].arc.map((a) => a.s)]
-        for (const s of all) expect(s, `${look} ${d}`).toMatch(known)
-        for (const s of ['city', 'hday', 'hmonth', 'gdate']) expect(all, `${look} ${d}`).toContain(s)
-        // the overlay's boxes: its root, each frame's boxes, the path's drawing and its words
-        const nodes = 1 + p[d].html.reduce((a, f) => a + count(f.n), 0) + (p[d].arc.length ? 1 + p[d].arc.length : 0)
-        expect(nodes, `${look} ${d}`).toBeLessThan(60)
-      }
+      for (const d of ['rtl', 'ltr'] as const)
+        for (const ph of ['day', 'night'] as const) {
+          const st = p[d][ph]
+          if (!st) continue
+          const html = st.html.map((i) => pics.frames[i])
+          const all = [...html.flatMap((f) => slots(f.n)), ...st.arc.map((a) => a.s)]
+          for (const s of all) expect(s, `${look} ${d} ${ph}`).toMatch(known)
+          for (const s of ['city', 'hday', 'hmonth', 'gdate']) expect(all, `${look} ${d} ${ph}`).toContain(s)
+          // the overlay's boxes: its root, each frame's boxes, the path's drawing and its words
+          const nodes = 1 + html.reduce((a, f) => a + count(f.n), 0) + (st.arc.length ? 1 + st.arc.length : 0)
+          expect(nodes, `${look} ${d} ${ph}`).toBeLessThan(60)
+        }
+    // the fonts: the page's faces, then the reader's interface stack; never a bare system font (bn and hi on iOS 26.3)
+    const fams = pics.frames.flatMap((f) => { const o: string[] = []; const w = (n: Node) => { if (n.st.fontFamily) o.push(n.st.fontFamily.startsWith('@') ? pics.dict[Number(n.st.fontFamily.slice(1))] : n.st.fontFamily); n.k?.forEach(w) }; w(f.n); return o })
+    expect(fams.length).toBeGreaterThan(0)
+    for (const f of fams) {
+      expect(f).toMatch(/, var\(--font-ui\)$/)
+      expect(f).not.toMatch(/system-ui|sans-serif/)
+    }
+    expect(tx).toMatch(/fontFamily="'IBM Plex Sans Arabic', var\(--font-ui\)"/)
+    expect(css).toMatch(/\.bd-thumb-words:is\(\[lang='am'\], \[lang='gu'\], \[lang='kn'\], \[lang='pa'\]\) \{\s*--font-ui: 'IBM Plex Sans Arabic', sans-serif;/)
+    // a line that has one line on the page keeps it: shrunk, then an ellipsis
+    expect(css).toMatch(/\.bd-thumb-words \.is-one \{[^}]*white-space: nowrap;[^}]*text-overflow: ellipsis;/)
+    expect(tx).toMatch(/const ONE_LINE: ReadonlySet<string> = new Set\(\['city', 'hmonth', 'gdate'\]\)/)
+    expect(tx).toMatch(/const one = !!n\.s && !n\.k && \(a\.h != null \|\| ONE_LINE\.has\(n\.s\)\)/)
+    expect(tx).toMatch(/const one = !!n\.s && !n\.k && ONE_LINE\.has\(n\.s\)\n/)
+    // the sizes the page sets in rem grow with the reader's text size here too
+    expect(pics.frames.some((f) => { const w = (n: Node): boolean => !!n.tx || (n.k ?? []).some(w); return w(f.n) })).toBe(true)
+    expect(tx).toMatch(/calc\(\$\{st\[k\]\} \* var\(--bd-tx, 1\)\)/)
     expect(tx).toMatch(/cardHijri\(lang, now, offset\)/)
     expect(tx).toMatch(/prayerState\(place, now, line\.prefs, line\.today\)/)
     expect(tx).toMatch(/usePlaceName\(place\)/)
@@ -204,17 +245,22 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     const { pictureOf } = await import('../../web/src/v2/home/builder/Thumbs')
     const { lookOf } = await import('../../web/src/v2/home/sections/registry')
     const [look] = Object.keys(pics.looks)
-    expect(pictureOf(lookOf(look as never), 'page', 'ur')?.src).toBe(`/looks/${look}-rtl.webp`)
-    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.src).toBe(`/looks/${look}-ltr.webp`)
-    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.arc).toEqual(pics.looks[look].ltr.arc)
-    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.html.length).toBe(pics.looks[look].ltr.html.length)
+    expect(pictureOf(lookOf(look as never), 'page', 'ur')?.src).toBe(`/looks/${look}-rtl`)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.src).toBe(`/looks/${look}-ltr`)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.day.arc).toEqual(pics.looks[look].ltr.day.arc)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.day.html.length).toBe(pics.looks[look].ltr.day.html.length)
+    expect(!!pictureOf(lookOf(look as never), 'page', 'fr')?.words.night).toBe(!!pics.looks[look].ltr.night)
+    // the ground by the home's own light of the day (sunpath.ts phaseOf), the night's where one was drawn
+    expect(t).toMatch(/const ph = pic\.words\[phase\] \? phase : 'day'/)
+    expect(t).toMatch(/src=\{`\$\{pic\.src\}-\$\{ph\}\.webp`\}/)
+    expect(tx).toMatch(/phase: phaseOf\(times, now\)/)
     expect(pictureOf(lookOf(look as never), 'hero', 'ur')).toBeNull()
     const other = { ...lookOf(look as never), skins: { ...lookOf(look as never).skins, hero: 'another-hero' } }
     expect(pictureOf(other as never, 'page', 'ur')).toBeNull()
     // the long values kept once are put back
-    const f = pictureOf(lookOf(look as never), 'page', 'ar')!.words.html[0].n.st
+    const f = pictureOf(lookOf(look as never), 'page', 'ar')!.words.day.html[0].n.st
     expect(Object.values(f).some((v) => v.startsWith('@'))).toBe(false)
-    expect(t).toMatch(/return pic \? <PicThumb \{\.\.\.pic\} lang=\{p\.lang\} w=\{p\.w\} h=\{p\.h\} \/> : <LiveThumb \{\.\.\.p\} \/>/)
+    expect(t).toMatch(/return pic \? <PicThumb pic=\{pic\} lang=\{p\.lang\} w=\{p\.w\} h=\{p\.h\} \/> : <LiveThumb \{\.\.\.p\} \/>/)
   })
   it('drawn live: the still is the shown part of the page, let go off screen, its own box with nothing moving inside', () => {
     expect(t).not.toMatch(/html: el\.innerHTML/)
@@ -244,5 +290,14 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     expect(g).not.toMatch(/curl /)
     expect(g).toMatch(/looks-pictures-hash\.mjs" --check/)
     expect(read('web/src/thumbs-probe.ts')).toMatch(/blankAgain/)
+  })
+
+  it('the kill test ends the page twice within a minute: the second reload is the home page, no sheet, sessionStorage kept', () => {
+    const k = read('scripts/ios-page-end-test.sh')
+    expect(k.match(/kill -9 "\$WC2?"/g)?.length).toBe(2)
+    expect(k).toMatch(/\[ "\$WC2" != "\$WC" \]/)
+    expect(k).toMatch(/t2 < 60/)
+    expect(k).toMatch(/back2\.path === "\/" && !back2\.settingsOpen && !back2\.welcome && back2\.kept === String\(held\)/)
+    expect(k).toMatch(/back2\.pageEnded >= 2/)
   })
 })

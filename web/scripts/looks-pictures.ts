@@ -1,7 +1,8 @@
 // The pictures of «التصاميم الجاهزة» (Talal 16 Dec, relay/w1/topics/talal-1216-review.md §1; the coordinator's decision
 // of 16 Dec 18:07: one shared picture per look, no word in it, nothing fetched): each ready look's page from its top,
-// drawn once per reading direction when the app is built, with every word the page writes hidden (its ground, frames
-// and ornaments only), kept small in web/public/looks/<look>-<dir>.webp and shipped in the app. The words are set over
+// drawn once per reading direction (and per light of the day when asked, CLAUDE.md §8 «ضوء الوقت»: by day at 09:10, by
+// night at 22:00; below) when the app is built, with every word the page writes hidden (its ground, frames and ornaments only), kept
+// small in web/public/looks/<look>-<dir>-day.webp (-night.webp) and shipped in the app. The words are set over
 // it live in the reader's language (builder/thumb-text.tsx), where the page sets them and as it sets them: this script
 // measures each word's frame on the page itself (its box, how it grows with a longer text, and its type) and keeps
 // them in web/src/v2/home/builder/pictures.json.
@@ -29,14 +30,22 @@ const H = 645
 const PIC_W = Number(process.env.PIC_W ?? 288)
 const PIC_Q = Number(process.env.PIC_Q ?? 0.62)
 export const DAY = '2026-12-16T09:10:00+03:00'
+/** The night's ground: after Isha in Makkah (the home's sky is «night», its phase night: sunpath.ts skyOf, phaseOf). */
+export const NIGHT = '2026-12-16T22:00:00+03:00'
+// The night's grounds are drawn only when asked (LOOK_PHASES=day,night): with them the Android app's folder is over its
+// limit (worker/test/budget-0072-add160.test.ts FOLDER_LIMIT; 20 Dec: 54,914 bytes more against 35,678 free), so the
+// app ships the day's, and a preview takes the night's ground wherever pictures.json has one (Thumbs.tsx)
+const PHASES = Object.fromEntries(
+  (process.env.LOOK_PHASES ?? 'day').split(',').map((p) => [p, ({ day: DAY, night: NIGHT } as Record<string, string>)[p]]),
+)
 const PLACE = { lat: 21.427, lng: 39.826, timeZone: 'Asia/Riyadh', source: 'city', name: 'مكة المكرمة', nameLang: 'ar' }
 const looks = HOME_LOOKS.filter((l) => (NEW_LOOKS as readonly string[]).includes(l))
 /** Each direction drawn in its reference language. */
 export const DIRS = { rtl: 'ar', ltr: 'en' } as const
 
 /** Opens a look's page at the fixed day, in `lang`, ready and still. */
-export async function openLook(page: Page, base: string, look: string, lang: string, place: object | null = PLACE) {
-  await page.clock.install({ time: new Date(DAY) })
+export async function openLook(page: Page, base: string, look: string, lang: string, place: object | null = PLACE, at: string = DAY) {
+  await page.clock.install({ time: new Date(at) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route('**/api/**', (r) => r.abort())
   await page.addInitScript(
@@ -177,6 +186,8 @@ const RECORD = `(() => {
   const roots = new Map()
   fr.forEach((w, i) => { const g = find(i); roots.set(g, roots.has(g) ? lca(roots.get(g), w.f) : w.f) })
   const frames = []
+  // each box with its size at the page's own text size, to tell which grow with the reader's text size (rem)
+  const sized = []
   for (const [g, root] of roots) {
     const mine = fr.filter((_, i) => find(i) === g)
     const r0 = rect(root)
@@ -216,6 +227,7 @@ const RECORD = `(() => {
     const node = (el, parent) => {
       const { st, m } = styleOf(el, parent)
       const n = { st }
+      sized.push([el, n, parseFloat(m['font-size'])])
       const w = mine.find((m) => m.el === el)
       if (w) n.s = w.slot
       if (/(^|\\s)(mh-fit|[a-z0-9]+-t)(\\s|$)/.test(el.getAttribute('class') || '')) {
@@ -232,6 +244,12 @@ const RECORD = `(() => {
     frames.push({ at: Object.fromEntries(Object.entries(at).map(([a, v]) => [a, Math.round(v * 10) / 10])), n: node(root, null) })
     root.style.visibility = 'hidden'
   }
+  // the words that grow with the reader's text size on the page (its CSS in rem) grow so in the preview; the others
+  // (the hero's numeral, its lines in px) keep their size there as on the page
+  const rootFs = document.documentElement.style.fontSize
+  document.documentElement.style.fontSize = '20px'
+  for (const [el, n, fs] of sized) if (Math.abs(parseFloat(getComputedStyle(el).fontSize) - fs) > 0.5) n.tx = 1
+  document.documentElement.style.fontSize = rootFs
   for (const w of fr) w.el.style.visibility = 'hidden'
   return { html: frames, arc }
 })()`
@@ -240,62 +258,84 @@ async function main() {
   const browser = await chromium.launch({ channel: 'chrome' })
   fs.rmSync(OUT, { recursive: true, force: true })
   fs.mkdirSync(OUT, { recursive: true })
-  const words: Record<string, Record<string, unknown>> = {}
+  type N = { st: Record<string, string>; k?: N[]; tx?: 1 }
+  type Rec = { html: { at: unknown; n: N }[]; arc: unknown[] }
+  const words: Record<string, Record<string, Record<string, Rec>>> = {}
   let bytes = 0
-  for (const [dir, lang] of Object.entries(DIRS)) {
-    const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, locale: lang })
-    for (const look of looks) {
-      const page = await ctx.newPage()
-      await openLook(page, BASE, look, lang)
-      const rec = (await page.evaluate(RECORD)) as { html: unknown[]; arc: unknown[] }
-      ;(words[look] ??= {})[dir] = rec
-      await page.clock.runFor(300)
-      const png = await page.screenshot({ clip: { x: 0, y: 0, width: W, height: H }, animations: 'disabled', caret: 'hide' })
-      const webp = await page.evaluate(
-        async ([b64, w, q]) => {
-          const img = new Image()
-          img.src = `data:image/png;base64,${b64}`
-          await img.decode()
-          const c = document.createElement('canvas')
-          c.width = w
-          c.height = Math.round((img.naturalHeight * w) / img.naturalWidth)
-          const x = c.getContext('2d')!
-          x.imageSmoothingQuality = 'high'
-          x.drawImage(img, 0, 0, c.width, c.height)
-          return c.toDataURL('image/webp', q).split(',')[1]
-        },
-        [png.toString('base64'), PIC_W, PIC_Q] as const,
-      )
-      const buf = Buffer.from(webp, 'base64')
-      fs.writeFileSync(path.join(OUT, `${look}-${dir}.webp`), buf)
-      bytes += buf.length
-      console.log(`looks-pictures: ${look}-${dir} ${buf.length} bytes, ${rec.html.length} frames, ${rec.arc.length} path words`)
-      await page.close()
+  for (const [phase, at] of Object.entries(PHASES))
+    for (const [dir, lang] of Object.entries(DIRS)) {
+      const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, locale: lang })
+      for (const look of looks) {
+        const page = await ctx.newPage()
+        await openLook(page, BASE, look, lang, PLACE, at)
+        const rec = (await page.evaluate(RECORD)) as Rec
+        ;((words[look] ??= {})[dir] ??= {})[phase] = rec
+        await page.clock.runFor(300)
+        const png = await page.screenshot({ clip: { x: 0, y: 0, width: W, height: H }, animations: 'disabled', caret: 'hide' })
+        const webp = await page.evaluate(
+          async ([b64, w, q]) => {
+            const img = new Image()
+            img.src = `data:image/png;base64,${b64}`
+            await img.decode()
+            const c = document.createElement('canvas')
+            c.width = w
+            c.height = Math.round((img.naturalHeight * w) / img.naturalWidth)
+            const x = c.getContext('2d')!
+            x.imageSmoothingQuality = 'high'
+            x.drawImage(img, 0, 0, c.width, c.height)
+            return c.toDataURL('image/webp', q).split(',')[1]
+          },
+          [png.toString('base64'), PIC_W, PIC_Q] as const,
+        )
+        const buf = Buffer.from(webp, 'base64')
+        fs.writeFileSync(path.join(OUT, `${look}-${dir}-${phase}.webp`), buf)
+        bytes += buf.length
+        console.log(`looks-pictures: ${look}-${dir}-${phase} ${buf.length} bytes, ${rec.html.length} frames, ${rec.arc.length} path words`)
+        await page.close()
+      }
+      await ctx.close()
     }
-    await ctx.close()
-  }
   await browser.close()
-  // the long values met more than once (the fonts, the shadows) kept once, by their number
-  const count = new Map<string, number>()
-  type N = { st: Record<string, string>; k?: N[] }
+  const recs = Object.values(words).flatMap((l) => Object.values(l).flatMap((d) => Object.values(d)))
   const each = (f: (n: N) => void) => {
     const walk = (n: N) => (f(n), n.k?.forEach(walk))
-    for (const l of Object.values(words)) for (const d of Object.values(l)) for (const fr of (d as { html: { n: N }[] }).html) walk(fr.n)
+    for (const r of recs) for (const fr of r.html) walk(fr.n)
   }
+  // the fonts: the page's own faces first, then the app's interface stack for the reader's language (tokens.css
+  // --font-ui; fonts-bnhi.css), never the bare system fonts (the iOS 26.3 web view draws Bengali and Devanagari through
+  // system-ui as empty boxes)
+  const GENERIC = /^(system-ui|-apple-system|"?Segoe UI"?|sans-serif|serif)$/
+  each((n) => {
+    if (n.st.fontFamily) n.st.fontFamily = [...n.st.fontFamily.split(',').map((f) => f.trim()).filter((f) => !GENERIC.test(f)), 'var(--font-ui)'].join(', ')
+  })
+  // the long values met more than once (the fonts, the shadows) kept once, by their number
+  const count = new Map<string, number>()
   each((n) => Object.values(n.st).forEach((v) => v.length > 20 && count.set(v, (count.get(v) ?? 0) + 1)))
   const dict = [...count].filter(([, c]) => c > 1).map(([v]) => v)
   each((n) => {
     for (const [k, v] of Object.entries(n.st)) if (dict.includes(v)) n.st[k] = `@${dict.indexOf(v)}`
   })
+  // the frames kept once (most are the same by day and by night), each look's by their number
+  const frames: string[] = []
+  const idx = (f: unknown) => {
+    const k = JSON.stringify(f)
+    const i = frames.indexOf(k)
+    return i >= 0 ? i : frames.push(k) - 1
+  }
+  const lookWords = (l: string) =>
+    Object.fromEntries(Object.entries(words[l]).map(([dir, ph]) => [dir, Object.fromEntries(Object.entries(ph).map(([p, r]) => [p, { html: r.html.map(idx), arc: r.arc }]))]))
+  const looksOut = Object.fromEntries(looks.map((l) => [l, { parts: Object.values(lookOf(l).skins).join(','), ...lookWords(l) }]))
   const manifest = {
-    _about: 'The pictures of «التصاميم الجاهزة» (Talal 16 Dec §1; the coordinator, 16 Dec 18:07): web/public/looks/<look>-<dir>.webp, each look’s ground with no word in it, drawn by web/scripts/looks-pictures.ts from the code whose fingerprint is `sources` (looks-pictures-hash.mjs); `looks`: each look’s parts when drawn (a look with other parts is drawn live) and, per direction, the frames of its words (builder/thumb-text.tsx).',
+    _about: 'The pictures of «التصاميم الجاهزة» (Talal 16 Dec §1; the coordinator, 16 Dec 18:07): web/public/looks/<look>-<dir>-day.webp (and -night where drawn), each look’s ground with no word in it, drawn by web/scripts/looks-pictures.ts from the code whose fingerprint is `sources` (looks-pictures-hash.mjs); `looks`: each look’s parts when drawn (a look with other parts is drawn live) and, per direction and light, the frames of its words (numbers in `frames`; builder/thumb-text.tsx).',
     sources: sourcesHash(),
     day: DAY,
+    ...(PHASES.night ? { night: NIGHT } : {}),
     size: [PIC_W, Math.round((H * PIC_W) / W)],
     dict,
-    looks: Object.fromEntries(looks.map((l) => [l, { parts: Object.values(lookOf(l).skins).join(','), ...words[l] }])),
+    frames: frames.map((f) => JSON.parse(f)),
+    looks: looksOut,
   }
   fs.writeFileSync(MANIFEST, JSON.stringify(manifest) + '\n')
-  console.log(`looks-pictures: ${looks.length} looks × 2 directions, ${bytes} bytes; ${MANIFEST}`)
+  console.log(`looks-pictures: ${looks.length} looks × 2 directions × ${Object.keys(PHASES).join(' and ')}, ${bytes} bytes; ${MANIFEST} ${fs.statSync(MANIFEST).size} bytes`)
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) void main()
