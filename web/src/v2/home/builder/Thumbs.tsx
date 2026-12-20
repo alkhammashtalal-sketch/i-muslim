@@ -11,7 +11,7 @@ import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, typ
 import { usePlace } from '../../daily/place'
 import type { LookDef } from '../sections/registry'
 import { langMeta } from '../../../i18n'
-import { ThumbWords, useWidth, type LookWords, type WordNode } from './thumb-text'
+import { ThumbWords, useThumbWords, useWidth, type LookWords, type WordFrame, type WordNode } from './thumb-text'
 import PICTURES from './pictures.json'
 import './thumbs.css'
 
@@ -50,26 +50,33 @@ const keyOf = (def: LookDef, section: string, lang: string, city: string) => `${
  *  builder's options (with builder/model.ts defOf) and by «مظهر يومك»'s looks and entry card (LookSettings.tsx). */
 export function Thumb(p: { def: LookDef; section: string; lang: string; w: number; h: number }) {
   const pic = pictureOf(p.def, p.section, p.lang)
-  return pic ? <PicThumb {...pic} lang={p.lang} w={p.w} h={p.h} /> : <LiveThumb {...p} />
+  return pic ? <PicThumb pic={pic} lang={p.lang} w={p.w} h={p.h} /> : <LiveThumb {...p} />
 }
 
-/** A ready look: its ground (a picture with no word in it, shipped in the app) and its words set over it, live, in the
- *  reader's language (thumb-text.tsx). Nothing fetched, nothing copied from a page: the same offline and online. */
-function PicThumb({ src, words, dir, lang, w, h }: { src: string; words: LookWords; dir: 'rtl' | 'ltr'; lang: string; w: number; h: number }) {
+/** A ready look: its ground (a picture with no word in it, shipped in the app), by night where a night's ground was drawn
+ *  and the home is at night now (CLAUDE.md §8 «ضوء الوقت», the same engine: sunpath.ts phaseOf), and its words set over it, live, in the reader's
+ *  language (thumb-text.tsx). Nothing fetched, nothing copied from a page: the same offline and online. */
+function PicThumb({ pic, lang, w, h }: { pic: Picture; lang: string; w: number; h: number }) {
   const box = useRef<HTMLSpanElement>(null)
   const [el, setEl] = useState<HTMLSpanElement | null>(null)
   useLayoutEffect(() => setEl(box.current), [])
   const bw = useWidth(el, w)
+  const { words, phase } = useThumbWords(lang)
+  // the night's ground where one was drawn (the app ships the day's alone: looks-pictures.ts LOOK_PHASES)
+  const ph = pic.words[phase] ? phase : 'day'
   return (
-    <span ref={box} className="bd-thumb is-pic is-ready" style={{ width: w, height: h }} data-thumb="ready" aria-hidden="true">
-      <img className="bd-thumb-img" src={src} alt="" draggable={false} decoding="async" />
-      <ThumbWords look={words} bw={bw} lang={lang} dir={dir} />
+    <span ref={box} className="bd-thumb is-pic is-ready" style={{ width: w, height: h }} data-thumb="ready" data-phase={ph} aria-hidden="true">
+      <img className="bd-thumb-img" src={`${pic.src}-${ph}.webp`} alt="" draggable={false} decoding="async" />
+      <ThumbWords look={pic.words[ph]!} words={words} bw={bw} lang={lang} dir={pic.dir} />
     </span>
   )
 }
 
-type Pictures = { dict: string[]; looks: Record<string, { parts: string; rtl: LookWords; ltr: LookWords } | undefined> }
-/** The frames' long values (fonts, shadows) kept once in pictures.json: put back in place once. */
+type Stored = { html: number[]; arc: LookWords['arc'] }
+type Pictures = { dict: string[]; frames: WordFrame[]; looks: Record<string, ({ parts: string } & Record<'rtl' | 'ltr', { day: Stored; night?: Stored }>) | undefined> }
+/** A ready look's ground (without its light: `${src}-day.webp`, and `${src}-night.webp` where drawn) and its words' frames. */
+export type Picture = { src: string; words: { day: LookWords; night?: LookWords }; dir: 'rtl' | 'ltr' }
+/** pictures.json, its long values (fonts, shadows) and its frames kept once: put back in place once. */
 let expanded: Pictures | null = null
 function pictures(): Pictures {
   if (expanded) return expanded
@@ -78,19 +85,22 @@ function pictures(): Pictures {
     for (const [k, v] of Object.entries(n.st)) if (v.startsWith('@')) n.st[k] = p.dict[Number(v.slice(1))]
     n.k?.forEach(walk)
   }
-  for (const l of Object.values(p.looks)) for (const d of [l?.rtl, l?.ltr]) d?.html.forEach((f) => walk(f.n))
+  for (const f of p.frames) walk(f.n)
   return (expanded = p)
 }
-/** A ready look's ground and the frames of its words (web/scripts/looks-pictures.ts, pictures.json; Talal 16 Dec §1,
+/** A ready look's grounds and the frames of its words (web/scripts/looks-pictures.ts, pictures.json; Talal 16 Dec §1,
  *  the coordinator's decision: no copy of the page, nothing drawn while the grid scrolls, nothing fetched), if it was
  *  drawn with these very parts; else null, and the preview is drawn live. */
-export function pictureOf(def: LookDef, section: string, lang: string): { src: string; words: LookWords; dir: 'rtl' | 'ltr' } | null {
+export function pictureOf(def: LookDef, section: string, lang: string): Picture | null {
   // VITE_THUMBS_LIVE=1: a build that draws every preview live, the measure's reference (scripts/looks-pictures-diff.ts)
   if (section !== 'page' || import.meta.env.VITE_THUMBS_LIVE === '1') return null
-  const p = pictures().looks[def.id]
+  const all = pictures()
+  const p = all.looks[def.id]
   if (!p || p.parts !== Object.values(def.skins).join(',')) return null
   const dir = langMeta(lang as never).dir === 'rtl' ? 'rtl' : 'ltr'
-  return { src: `/looks/${def.id}-${dir}.webp`, words: p[dir], dir }
+  const of = (s: Stored): LookWords => ({ html: s.html.map((i) => all.frames[i]), arc: s.arc })
+  const night = p[dir].night
+  return { src: `/looks/${def.id}-${dir}`, words: { day: of(p[dir].day), ...(night ? { night: of(night) } : {}) }, dir }
 }
 
 /** A preview drawn live: a still copy of the part of the page it shows. */

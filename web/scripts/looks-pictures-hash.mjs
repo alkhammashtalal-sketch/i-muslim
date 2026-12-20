@@ -1,4 +1,4 @@
-// The pictures of «التصاميم الجاهزة» (web/public/looks/<look>-<dir>.webp, Talal 16 Dec §1) and the frames of their
+// The pictures of «التصاميم الجاهزة» (web/public/looks/<look>-<dir>-day.webp, Talal 16 Dec §1) and the frames of their
 // words (pictures.json) are drawn from the home's own code. This is the fingerprint of every file that draws a look's
 // ground or places its words: the home's code (web/src/v2/home, but the previews' own files, which show the pictures
 // and draw nothing of the page), the shared parts it draws with (the shell's styles and fonts, the ornaments, the brand
@@ -26,6 +26,12 @@ export const GROUND = [
   'src/components/BrandMarks.tsx',
   'src/components/bleed.ts',
   'src/components/Ornaments.tsx',
+  'src/components/Composer.tsx',
+  // what the home's sections draw from the day's screens and the cards (Screen.tsx brings today.css)
+  'src/v2/daily/today.css',
+  'src/v2/daily/icons.tsx',
+  'src/v2/daily/names',
+  'src/v2/cards/cards.css',
   'src/main.tsx',
   'index.html',
   'public/art',
@@ -55,9 +61,13 @@ export function groundFiles() {
   return files.sort()
 }
 
-export function sourcesHash() {
+/** `alter(rel, bytes)`: for the tests, the bytes a file would have (a change to it must change the fingerprint). */
+export function sourcesHash(alter = (rel, b) => b) {
   const h = crypto.createHash('sha256')
-  for (const f of groundFiles()) h.update(path.relative(WEB, f).split(path.sep).join('/')).update('\0').update(fs.readFileSync(f)).update('\0')
+  for (const f of groundFiles()) {
+    const rel = path.relative(WEB, f).split(path.sep).join('/')
+    h.update(rel).update('\0').update(alter(rel, fs.readFileSync(f))).update('\0')
+  }
   return h.digest('hex').slice(0, 16)
 }
 
