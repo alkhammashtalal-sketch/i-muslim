@@ -37,11 +37,23 @@ const read = (): Kept | null => {
 }
 
 let kept: Kept = { path: '', sheet: null, scroll: {} }
+/** The scrollers moved since the last save: named and read once, in the save, not on every scroll event. */
+const moved = new Set<Element>()
 let timer: ReturnType<typeof setTimeout> | null = null
 const save = () => {
   if (timer) return
   timer = setTimeout(() => {
     timer = null
+    for (const el of moved) {
+      const n = el.isConnected ? nameOf(el) : null
+      if (!n || !(el instanceof HTMLElement)) continue
+      // the latest last: the few last scrollers are enough
+      delete kept.scroll[n]
+      kept.scroll[n] = Math.round(el.scrollTop)
+    }
+    moved.clear()
+    const names = Object.keys(kept.scroll)
+    for (const n of names.slice(0, Math.max(0, names.length - 8))) delete kept.scroll[n]
     kept.path = location.pathname + location.search + location.hash
     try {
       store()?.setItem(KEY, JSON.stringify(kept))
@@ -105,12 +117,8 @@ export function keepScrolls() {
     'scroll',
     (e) => {
       const el = e.target === document ? document.scrollingElement : (e.target as Element)
-      const n = el && nameOf(el)
-      if (!n || !(el instanceof HTMLElement)) return
-      kept.scroll[n] = Math.round(el.scrollTop)
-      // the few last scrollers are enough
-      const names = Object.keys(kept.scroll)
-      if (names.length > 8) delete kept.scroll[names[0]]
+      if (!el) return
+      moved.add(el)
       save()
     },
     { capture: true, passive: true },
@@ -166,5 +174,6 @@ export function sayDrawn(ready: Promise<unknown> = Promise.resolve()) {
 /** For the tests: forget what was kept. */
 export function _resetPageResume() {
   kept = { path: '', sheet: null, scroll: {} }
+  moved.clear()
   decided = null
 }
