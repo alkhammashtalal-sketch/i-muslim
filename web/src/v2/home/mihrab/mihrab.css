@@ -1440,12 +1440,17 @@
 
 /* ---- Talal 16 Dec 11:36 (topics/talal-1216-review.md §2): no strip under the status bar, at rest or moving, in place
  * of add263 §2's veil. At rest the room above the hero (--mh-extra, the hero box's flat colour before) shows the hero
- * itself reflected at its top edge, so its lapis, lattice and sky run on unbroken (no copy of it: the engine's own
- * reflection; the default look's hero is a composited layer already, its clouds moving). «المخطوطة المذهّبة ١» runs
- * its sky on into the room instead (codex.css). Moving, status-ground.ts lays the look's own grounds in a band as high
- * as the status area, over the page, its foot faded over 24 pt down to --f. */
-.is-home :is(.mh-hero-in, .c2-hero-in, .c3-hero-in) {
-  -webkit-box-reflect: above;
+ * run on unbroken: the top of its frame (the lapis spandrel with its lattice, over the whole width there) mirrored at
+ * its top edge, a strip ROOM (40) high in the hero's units (Hero.tsx .mh-room), painted in the hero's own layer. The
+ * engine's reflection (-webkit-box-reflect, 61e442068) drew the same but copied every layer of the hero (its clouds,
+ * its header): 71 MB of layers more on a 13 mini in the memory gate (scripts/ios-memory-gate.sh, 20 December).
+ * «المخطوطة المذهّبة ١» runs its sky on into the room (codex.css). Moving, status-ground.ts lays the look's own grounds
+ * in a band as high as the status area, over the page, its foot faded over 24 pt down to --f. */
+.is-home .mh-hero-in {
+  overflow: clip visible;
+}
+.is-home .mh-hero-in > .mh-frame {
+  overflow: visible;
 }
 /* app.css makes every child of .column position: relative (0,5,0) */
 :root .column > .mh-ground.mh-ground[data-decor] {
