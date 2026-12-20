@@ -68,6 +68,16 @@
 .mh-page.is-paper > .mh-bandrow {
   z-index: 3;
 }
+/* Talal 16 Dec 11:37 (topics/talal-1216-review.md §4, IMG 14): «وحتى الافتراضي أبغى أشيل الخطين الذهبية هذه اللي في
+ * الجنوب، ما أبغى فيه أي حدود». The default look draws no margin rules and no palmette hung on them at a band's end;
+ * nothing takes their place, and nor the rule that closed them under the marks («لا من تحت ولا من الجنبين»); the bands
+ * and the cards' frames stay as they are. The other paper looks keep theirs. */
+.mh-page.is-paper[data-look='mihrab']::before,
+.mh-page.is-paper[data-look='mihrab']::after,
+.mh-page.is-paper[data-look='mihrab'] > .mh-colophon::after,
+.mh-page[data-look='mihrab'] .mh-band-palm {
+  display: none;
+}
 
 /* ---- the home under this look: the hero's own header in place of the app's top bar, the page from the screen's top */
 :root[data-home-mihrab] .column > .topbar.v2,
@@ -1428,50 +1438,37 @@
   transform: translateY(-50%);
 }
 
-/* ---- add-on 0072-add263 §2: the status bar's strip (MihrabHome.tsx StatusVeil). The page runs from the screen's top
- * under this look; once the hero has gone up, the text passing under the clock gets the page's own ground behind it:
- * the paper (its colour and texture, a soft edge under it), or on the sky bases the hero's lapis. Shown only from that
- * moment, so the first screen at rest is unchanged. */
-.mh-page > .mh-sbveil {
+/* ---- Talal 16 Dec 11:36 (topics/talal-1216-review.md §2): no strip under the status bar, at rest or moving, in place
+ * of add263 §2's veil. At rest the room above the hero (--mh-extra, the hero box's flat colour before) shows the hero
+ * itself reflected at its top edge, so its lapis, lattice and sky run on unbroken (no copy of it: the engine's own
+ * reflection; the default look's hero is a composited layer already, its clouds moving). «المخطوطة المذهّبة ١» runs
+ * its sky on into the room instead (codex.css). Moving, status-ground.ts lays the look's own grounds in a band as high
+ * as the status area, over the page, its foot faded over 24 pt down to --f. */
+.is-home :is(.mh-hero-in, .c2-hero-in, .c3-hero-in) {
+  -webkit-box-reflect: above;
+}
+/* app.css makes every child of .column position: relative (0,5,0) */
+:root .column > .mh-ground.mh-ground[data-decor] {
   position: fixed;
-  z-index: 15;
+  z-index: 2;
+  inset: 0 0 auto;
+  direction: ltr;
+  height: env(safe-area-inset-top, 0px);
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(#000 calc(var(--f) - 24px), transparent var(--f));
+  mask-image: linear-gradient(#000 calc(var(--f) - 24px), transparent var(--f));
+}
+/* hidden at rest: not drawn, its box kept (status-ground.ts reads the status area's height from it) */
+:root .column > .mh-ground.mh-ground[hidden] {
+  display: block;
+  visibility: hidden;
+}
+/* the grounds at their places from the band's top left, whatever the page's direction */
+.mh-ground div {
+  position: absolute;
   top: 0;
   left: 0;
-  right: 0;
-  height: env(safe-area-inset-top, 0px);
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 150ms linear;
-}
-.mh-page > .mh-sbveil.is-on {
-  opacity: 1;
-}
-.mh-sbveil.is-paper {
-  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
-}
-.mh-sbveil.is-sky,
-.mh-sbveil.is-hero {
-  background: #16295a url('/art/sky-lapis.png') center top / cover;
-}
-.mh-sbveil::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 100%;
-  height: 8px;
-}
-.mh-sbveil.is-paper::after {
-  background: linear-gradient(to bottom, rgba(241, 230, 204, 0.9), rgba(241, 230, 204, 0));
-}
-.mh-sbveil.is-sky::after,
-.mh-sbveil.is-hero::after {
-  background: linear-gradient(to bottom, rgba(22, 41, 90, 0.85), rgba(22, 41, 90, 0));
-}
-@media (prefers-reduced-motion: reduce) {
-  .mh-page > .mh-sbveil {
-    transition: none;
-  }
 }
 
 /* ---- Add-on 0072-add265 §2 (Talal on IMG_1426: under the floating bar the page was cut, and a white-grey strip ran to

@@ -626,6 +626,44 @@
 .g2-name-in {
   position: relative;
 }
+/* Talal 16 Dec 11:30 (topics/talal-1216-review.md §5, IMG 05 and 08): «كرت اسم الله جوا كرت ثاني … المفترض إن هو كرت
+ * واحد، تصميم موحد للكرت». The panel is the card: one frame (its gold line, drawn over the card's edge), one ground (the
+ * card's own sky over its paper), the medallion, «… من ٩٩ ✦ هو الله» and the witness row with its fold button inside.
+ * The card inside gives up its own box (corners, shadow, the 6 px inner rule) and fills the panel; the panel's padding
+ * goes to the card's sky, so the medallion stands where it stood. Folded and open, by day and at night. */
+.mh-page .g2-name,
+.mh-page[data-look='sky3'] .g2-name {
+  padding: 0;
+}
+.mh-page .g2-name {
+  box-shadow: 0 22px 44px -28px rgba(20, 40, 90, 0.6);
+}
+.mh-page[data-look='sky3'] .g2-name {
+  box-shadow: 0 26px 50px -30px rgba(20, 30, 70, 0.7);
+}
+.mh-page .g2-name::after {
+  content: '';
+  position: absolute;
+  z-index: 7;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 124, 0.8);
+  pointer-events: none;
+}
+.mh-page .g2-name .wc,
+.mh-page .g2-name .wc.yd-kc,
+.mh-page .g2-name .wc.yd-kc.is-top,
+.mh-page .g2-name .wc.is-top,
+.mh-page .g2-name .wc-bottom {
+  border-radius: 0;
+  box-shadow: none;
+}
+.mh-page .g2-name .wc::after {
+  display: none;
+}
+.mh-page .g2-name .wc-namesky {
+  padding-top: calc(4px * var(--s) + 30px);
+}
 
 /* ---- the day's cards: glass with the paper inside, two pages under it */
 .mh-page .g2-stack {
