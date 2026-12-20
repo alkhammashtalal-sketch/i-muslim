@@ -1,0 +1,248 @@
+// Talal 16 Dec (relay/w1/topics/talal-1216-review.md §1, P0): the sudden exit while scrolling «التصاميم الجاهزة».
+// The previews (web/src/v2/home/builder/Thumbs.tsx) each held a whole copy of the home page; now each holds only the part
+// it shows, and none is in the page while off screen. If iOS still ends the page's process, the app covers the reload with
+// the launch screen and puts back the route, the sheet and the scroll (ios/App/App/AppViewController.swift,
+// web/src/native/page-resume.ts), and counts it on the iPhone only. The device gate: scripts/ios-memory-gate.sh; the
+// browser's: web/e2e/thumbs-memory-talal1216.spec.ts.
+import fs from 'node:fs'
+import path from 'node:path'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+
+const ROOT = path.resolve(__dirname, '../..')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+
+class Mem implements Storage {
+  m = new Map<string, string>()
+  get length() {
+    return this.m.size
+  }
+  clear() {
+    this.m.clear()
+  }
+  getItem(k: string) {
+    return this.m.has(k) ? (this.m.get(k) as string) : null
+  }
+  key(i: number) {
+    return [...this.m.keys()][i] ?? null
+  }
+  removeItem(k: string) {
+    this.m.delete(k)
+  }
+  setItem(k: string, v: string) {
+    this.m.set(k, String(v))
+  }
+}
+
+describe('page-resume: only the load that follows an ended process resumes, once', () => {
+  const g = globalThis as Record<string, unknown>
+  let ss: Mem
+  beforeEach(() => {
+    vi.useFakeTimers({ toFake: ['Date'] })
+    ss = new Mem()
+    g.window = g
+    g.sessionStorage = ss
+  })
+  afterEach(() => {
+    vi.useRealTimers()
+    delete g.__muslimPageEnded
+    delete g.sessionStorage
+    delete g.window
+  })
+  const fresh = async () => {
+    const m = await import('../../web/src/native/page-resume')
+    m._resetPageResume()
+    return m
+  }
+
+  it('a load with no ended process: nothing to resume, the welcome as before', async () => {
+    ss.setItem('muslim.pageResume', JSON.stringify({ path: '/', sheet: 'settings', scroll: { '.sheet@0': 900 } }))
+    const m = await fresh()
+    expect(m.followsEnd()).toBe(false)
+    expect(m.resumeAfterEnd()).toBeNull()
+  })
+
+  it('the reload after an ended process gives back the sheet and the scrolls, and a later reload gives nothing', async () => {
+    ss.setItem('muslim.pageResume', JSON.stringify({ path: '/', sheet: 'settings', scroll: { '.sheet@0': 900 } }))
+    g.__muslimPageEnded = 1
+    let m = await fresh()
+    expect(m.followsEnd()).toBe(true)
+    expect(m.resumeAfterEnd()).toEqual({ path: '/', sheet: 'settings', scroll: { '.sheet@0': 900 } })
+    // the same run reloads again (the app's own reload): the count did not move, nothing resumes
+    m = await fresh()
+    expect(m.followsEnd()).toBe(false)
+    expect(m.resumeAfterEnd()).toBeNull()
+    // a second ended process in the same run, a minute later, resumes again
+    vi.setSystemTime(Date.now() + m.LOOP_MS + 1000)
+    g.__muslimPageEnded = 2
+    m = await fresh()
+    expect(m.followsEnd()).toBe(true)
+    expect(m.resumeAfterEnd()?.sheet).toBe('settings')
+  })
+
+  it('a loop is broken: an end within a minute of a resume gives nothing back and goes to the home page, no welcome', async () => {
+    const loc = { pathname: '/today/times', search: '' }
+    g.location = loc
+    g.history = { replaceState: (_a: unknown, _b: unknown, url: string) => void (loc.pathname = url) }
+    ss.setItem('muslim.pageResume', JSON.stringify({ path: '/today/times', sheet: 'settings', scroll: { '.sheet@0': 900 } }))
+    g.__muslimPageEnded = 1
+    let m = await fresh()
+    expect(m.resumeAfterEnd()?.sheet).toBe('settings')
+    // the page given back ends again 20 s later
+    vi.setSystemTime(Date.now() + 20_000)
+    g.__muslimPageEnded = 2
+    m = await fresh()
+    expect(m.followsEnd()).toBe(true)
+    expect(m.resumeAfterEnd()).toBeNull()
+    expect(loc.pathname).toBe('/')
+    expect(ss.getItem('muslim.pageResume')).toBeNull()
+    delete g.location
+    delete g.history
+  })
+
+  it('a broken record resumes nothing and throws nothing', async () => {
+    ss.setItem('muslim.pageResume', '{not json')
+    g.__muslimPageEnded = 1
+    const m = await fresh()
+    expect(m.followsEnd()).toBe(true)
+    expect(m.resumeAfterEnd()).toBeNull()
+  })
+
+  it('App.tsx: the sheet comes back, no welcome over it, and the page says when it has drawn (on the phone only)', () => {
+    const app = read('web/src/App.tsx')
+    expect(app).toMatch(/useState<SheetName>\(\(\) => \(resumeAfterEnd\(\)\?\.sheet as SheetName\) \?\? null\)/)
+    expect(app).toMatch(/return l !== 'first' && followsEnd\(\) \? null : l/)
+    expect(app).toMatch(/if \(!isNative\(\)\) return\n\s+keepScrolls\(\)\n\s+sayDrawn\(pageReady\(\)\.then\(\(\) => restoreScrolls\(resumeAfterEnd\(\)\)\)\)/)
+    // this run's sessionStorage only: no key of the person's data (storage/device.ts) and nothing sent
+    const pr = read('web/src/native/page-resume.ts')
+    expect(pr).not.toMatch(/deviceStorage|localStorage|fetch\(|sendBeacon/)
+  })
+})
+
+describe('AppViewController: the launch screen over the reload, and the count on the iPhone only', () => {
+  const s = read('web/ios/App/App/AppViewController.swift')
+  it('stands in front of Capacitor’s delegate, tells the app first, then lets Capacitor reload', () => {
+    expect(s).toMatch(/webView\.navigationDelegate = watch/)
+    expect(s).toMatch(/func webViewWebContentProcessDidTerminate\(_ webView: WKWebView\) \{\n\s+ended\(\)\n\s+inner\.webViewWebContentProcessDidTerminate\?\(webView\)/)
+    expect(s).toMatch(/override func forwardingTarget\(for aSelector: Selector!\) -> Any\? \{\n\s+inner\.responds\(to: aSelector\) \? inner/)
+  })
+  it('covers with the launch screen until the page has drawn (or 8 s), tells the page, counts locally', () => {
+    expect(s).toMatch(/UIStoryboard\(name: "LaunchScreen", bundle: nil\)/)
+    expect(s).toMatch(/window\.__muslimDrawn === true/)
+    expect(s).toMatch(/pageCoverMax = 8\.0/)
+    expect(s).toMatch(/WKUserScript\(source: "window\.__muslimPageEnded = \\\(pageEnded\)", injectionTime: \.atDocumentStart/)
+    expect(s).toMatch(/UserDefaults\.standard/)
+    expect(s).toMatch(/isReduceMotionEnabled/)
+    // nothing leaves the iPhone
+    expect(s).not.toMatch(/URLSession|URLRequest|Analytics|Crashlytics|Sentry/)
+  })
+  it('the layer count of the memory gate is in debug builds only', () => {
+    const i = s.indexOf('final class LayerCount')
+    expect(i).toBeGreaterThan(0)
+    expect(s.lastIndexOf('#if DEBUG', i)).toBeGreaterThan(s.lastIndexOf('#endif', i))
+    expect(s).toMatch(/#if DEBUG\n\s+\/\/ The memory gate's layer count[^\n]*\n\s+webView\?\.configuration\.userContentController\.add\(LayerCount/)
+  })
+})
+
+describe('Thumbs: a ready look is its ground (one picture with no word, in the app) and its words set live over it; what is drawn live holds only what it shows', () => {
+  const t = read('web/src/v2/home/builder/Thumbs.tsx')
+  const tx = read('web/src/v2/home/builder/thumb-text.tsx')
+  const css = read('web/src/v2/home/builder/thumbs.css')
+  type Node = { st: Record<string, string>; s?: string; k?: Node[] }
+  type Words = { html: { at: Record<string, number>; n: Node }[]; arc: { s: string }[] }
+  const pics = JSON.parse(read('web/src/v2/home/builder/pictures.json')) as { sources: string; dict: string[]; size: number[]; looks: Record<string, { parts: string; rtl: Words; ltr: Words }> }
+  const slots = (n: Node): string[] => [...(n.s ? [n.s] : []), ...(n.k ?? []).flatMap(slots)]
+  const count = (n: Node): number => 1 + (n.k ?? []).reduce((a, k) => a + count(k), 0)
+  it('the pictures were drawn from this code: every file of a look’s ground or of its words’ places (the unit suite’s own check)', async () => {
+    const { sourcesHash, groundFiles, GROUND } = await import('../../web/scripts/looks-pictures-hash.mjs')
+    expect(pics.sources, 'draw them again: BASE_URL=… npx tsx web/scripts/looks-pictures.ts (web/scripts/looks-pictures.ts)').toBe(sourcesHash())
+    // wider than the home's code: the shell's styles, the shared parts, and the art and the sky's pictures
+    for (const g of ['src/v2/home', 'src/styles', 'src/components/BrandMarks.tsx', 'src/components/Ornaments.tsx', 'public/art', 'public/sky']) expect(GROUND).toContain(g)
+    const files = (groundFiles() as string[]).map((f) => path.relative(path.join(ROOT, 'web'), f))
+    expect(files).toContain('src/v2/home/mihrab/mihrab.css')
+    expect(files).toContain('src/styles/tokens.css')
+    expect(files.some((f) => f.startsWith('public/art/'))).toBe(true)
+    // the previews' own files draw nothing of a page
+    for (const f of ['src/v2/home/builder/Thumbs.tsx', 'src/v2/home/builder/thumb-text.tsx', 'src/v2/home/builder/pictures.json']) expect(files).not.toContain(f)
+  })
+  it('one picture per ready look and reading direction, no more, small, in the app; only looks of the app, with their parts', async () => {
+    const { HOME_LOOKS, NEW_LOOKS } = await import('../../web/src/v2/home/sky/look')
+    const { lookOf } = await import('../../web/src/v2/home/sections/registry')
+    const ready = HOME_LOOKS.filter((l) => (NEW_LOOKS as readonly string[]).includes(l))
+    expect(Object.keys(pics.looks).sort()).toEqual([...ready].sort())
+    const files = fs.readdirSync(path.join(ROOT, 'web/public/looks')).sort()
+    expect(files).toEqual(ready.flatMap((l) => [`${l}-ltr.webp`, `${l}-rtl.webp`]).sort())
+    let bytes = 0
+    for (const f of files) bytes += fs.statSync(path.join(ROOT, 'web/public/looks', f)).size
+    expect(bytes).toBeLessThan(70_000)
+    for (const [look, p] of Object.entries(pics.looks)) expect(p.parts, look).toBe(Object.values(lookOf(look as never).skins).join(','))
+    expect(pics.size).toEqual([288, 432])
+    // the apps carry them: no build drops them, nothing is fetched, no server path
+    expect(read('web/vite.config.ts')).not.toMatch(/'looks'/)
+    expect(read('web/public/_headers')).not.toMatch(/\/looks\//)
+    expect(fs.existsSync(path.join(ROOT, 'web/src/v2/home/builder/look-pictures.ts'))).toBe(false)
+    expect(t + tx).not.toMatch(/fetch\(|API_BASE|deviceBlobStore/)
+  })
+  it('the words: the reader’s city, day, Hijri date and next prayer, a few boxes each (under 60 a preview), no word drawn in the picture', () => {
+    const known = /^(lang|city|hday|hmonth|gdate|occ|qlabel|nextTitle|nextName|nextNameAt|nextIn|sunan|now|arc:(fajr|dhuhr|asr|maghrib|isha))$/
+    for (const [look, p] of Object.entries(pics.looks))
+      for (const d of ['rtl', 'ltr'] as const) {
+        const all = [...p[d].html.flatMap((f) => slots(f.n)), ...p[d].arc.map((a) => a.s)]
+        for (const s of all) expect(s, `${look} ${d}`).toMatch(known)
+        for (const s of ['city', 'hday', 'hmonth', 'gdate']) expect(all, `${look} ${d}`).toContain(s)
+        // the overlay's boxes: its root, each frame's boxes, the path's drawing and its words
+        const nodes = 1 + p[d].html.reduce((a, f) => a + count(f.n), 0) + (p[d].arc.length ? 1 + p[d].arc.length : 0)
+        expect(nodes, `${look} ${d}`).toBeLessThan(60)
+      }
+    expect(tx).toMatch(/cardHijri\(lang, now, offset\)/)
+    expect(tx).toMatch(/prayerState\(place, now, line\.prefs, line\.today\)/)
+    expect(tx).toMatch(/usePlaceName\(place\)/)
+    // nothing inherited from the grid (its centred text), and the language kept for the shaping (no `all: initial`)
+    expect(css).toMatch(/\.bd-thumb-words \{[^}]*text-align: start;[^}]*font: 400 16px \/ normal sans-serif;/)
+    expect(css).not.toMatch(/all: initial/)
+  })
+  it('a picture only for a ready look drawn with its very parts, by the reading direction; else drawn live', async () => {
+    const { pictureOf } = await import('../../web/src/v2/home/builder/Thumbs')
+    const { lookOf } = await import('../../web/src/v2/home/sections/registry')
+    const [look] = Object.keys(pics.looks)
+    expect(pictureOf(lookOf(look as never), 'page', 'ur')?.src).toBe(`/looks/${look}-rtl.webp`)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.src).toBe(`/looks/${look}-ltr.webp`)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.arc).toEqual(pics.looks[look].ltr.arc)
+    expect(pictureOf(lookOf(look as never), 'page', 'fr')?.words.html.length).toBe(pics.looks[look].ltr.html.length)
+    expect(pictureOf(lookOf(look as never), 'hero', 'ur')).toBeNull()
+    const other = { ...lookOf(look as never), skins: { ...lookOf(look as never).skins, hero: 'another-hero' } }
+    expect(pictureOf(other as never, 'page', 'ur')).toBeNull()
+    // the long values kept once are put back
+    const f = pictureOf(lookOf(look as never), 'page', 'ar')!.words.html[0].n.st
+    expect(Object.values(f).some((v) => v.startsWith('@'))).toBe(false)
+    expect(t).toMatch(/return pic \? <PicThumb \{\.\.\.pic\} lang=\{p\.lang\} w=\{p\.w\} h=\{p\.h\} \/> : <LiveThumb \{\.\.\.p\} \/>/)
+  })
+  it('drawn live: the still is the shown part of the page, let go off screen, its own box with nothing moving inside', () => {
+    expect(t).not.toMatch(/html: el\.innerHTML/)
+    expect(t).toMatch(/const PAGE_SHOWN = 860/)
+    expect(t).toMatch(/shown\(el, top, to\)/)
+    expect(t).toMatch(/\{shot && seen && <Still/)
+    expect(t).toMatch(/rootMargin: `\$\{h \+ 10\}px \$\{w \+ 10\}px`/)
+    expect(css).toMatch(/\.bd-thumb \{[^}]*contain: strict;/)
+    expect(css).toMatch(/animation: none !important;[^}]*filter: none !important;[^}]*backdrop-filter: none !important;/)
+  })
+  it('the device gate is there, documented, for the three iPhones, and refuses pictures drawn from other code', () => {
+    const g = read('scripts/ios-memory-gate.sh')
+    expect(g).toMatch(/iPhone 17 Pro Max,iPhone 13 mini,iPhone SE \(3rd generation\)/)
+    expect(g).toMatch(/PASSES="\$\{PASSES:-30\}"/)
+    expect(g).toMatch(/LOOKS="\$\{LOOKS:-5\}"/)
+    expect(g).toMatch(/WebView process terminated/)
+    // the caps under the base on every device (c8f3c5830: web content 248, 363, 305 MB; layers 910, 482, 339 MB)
+    const cap = (re: RegExp) => Number(g.match(re)?.[1])
+    expect(cap(/\*"Pro Max"\*\) echo "\$\{CAP_PROMAX:-(\d+)\}"/)).toBeLessThan(248)
+    expect(cap(/\*"13 mini"\*\) echo "\$\{CAP_MINI:-(\d+)\}"/)).toBeLessThan(363)
+    expect(cap(/\*SE\*\) echo "\$\{CAP_SE:-(\d+)\}"/)).toBeLessThan(305)
+    expect(cap(/\*"Pro Max"\*\) echo "\$\{LAYER_CAP_PROMAX:-(\d+)\}"/)).toBeLessThan(910)
+    expect(cap(/\*"13 mini"\*\) echo "\$\{LAYER_CAP_MINI:-(\d+)\}"/)).toBeLessThan(482)
+    expect(cap(/\*SE\*\) echo "\$\{LAYER_CAP_SE:-(\d+)\}"/)).toBeLessThan(339)
+    // the build carries this code's grounds; nothing is fetched
+    expect(g).toMatch(/does not carry this code's/)
+    expect(g).not.toMatch(/curl /)
+    expect(g).toMatch(/looks-pictures-hash\.mjs" --check/)
+    expect(read('web/src/thumbs-probe.ts')).toMatch(/blankAgain/)
+  })
+})

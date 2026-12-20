@@ -4,7 +4,9 @@ import { expect, test, type Page } from '@playwright/test'
 // web content process on his iPhone (Capacitor's «WebView process terminated», the app started again on the home page).
 // Measured cause: every preview held a whole copy of the home page (its full height, thousands of nodes, its moving
 // parts), so a grid of them held a dozen pages at once (on the simulator: 910 MB of layers with a picture, against 166).
-// Now the ready looks are pictures drawn when the app is built, in each language (option (c), the lightest measured).
+// Now a ready look is its ground (one picture per reading direction with no word in it, drawn when the app is built and
+// shipped in it) and its words set over it live in the reader's language (builder/thumb-text.tsx): a few boxes each,
+// nothing fetched (the coordinator's decision of 16 Dec 18:07).
 // This test holds the grid to a measured budget after scrolling it end to end, in Chrome's own measures (its DOM and its
 // compositor's layers, over DevTools): it failed on c8f3c5830.
 // The device's own gate is scripts/ios-memory-gate.sh. Run on the app's own build (vite preview), the mobile project:
@@ -14,10 +16,13 @@ test.skip(({ isMobile }) => !isMobile, 'phone layouts (the mobile project)')
 test.use({ viewport: { width: 390, height: 844 } })
 
 const DAY = '2026-12-16'
-// the budget (measured 16 Dec: see the report). The nodes of every preview together, and the compositor's layers' area
-// in device pixels (each 4 bytes), with the whole grid drawn once.
+// the budget (measured 16 Dec, ar: c8f3c5830 8,067 nodes and 2,670 MB of layers; with the pictures 9 nodes and 91 MB;
+// the cut stills of (a), drawn live where no picture comes, about 1,100 nodes). The nodes of every preview together, and the compositor's layers' area
+// in device pixels (each 4 bytes), with the whole grid drawn once; and a ready look's preview (its picture and its
+// words) under 60 nodes.
 const MAX_THUMB_NODES = 1500
 const MAX_LAYER_MB = 120
+const MAX_PIC_NODES = 60
 
 async function open(page: Page, lang: string) {
   await page.clock.install({ time: new Date(`${DAY}T09:10:00+03:00`) })
@@ -65,7 +70,8 @@ const stats = (page: Page) =>
       nodes += c
       max = Math.max(max, c)
     }
-    return { thumbs: all.length, ready: all.filter((t) => t.dataset.thumb === 'ready').length, nodes, max, doc: document.getElementsByTagName('*').length }
+    const pic = Math.max(0, ...all.filter((t) => t.classList.contains('is-pic')).map((t) => t.getElementsByTagName('*').length))
+    return { thumbs: all.length, ready: all.filter((t) => t.dataset.thumb === 'ready').length, nodes, max, pic, doc: document.getElementsByTagName('*').length }
   })
 
 /** The compositor's layers that draw, their area in device pixels as MB (4 bytes a pixel). */
@@ -95,11 +101,14 @@ for (const lang of ['ar', 'en']) {
     await page.clock.runFor(500)
     const s = await stats(page)
     const l = await layerMB(page)
-    console.log(`thumbs-memory ${lang}: ${n} previews, ${s.ready} drawn, ${s.nodes} nodes in them (largest ${s.max}), ${s.doc} in the page; ${l.count} layers, ${l.mb} MB`)
+    console.log(`thumbs-memory ${lang}: ${n} previews, ${s.ready} drawn, ${s.nodes} nodes in them (largest ${s.max}, largest ready look ${s.pic}), ${s.doc} in the page; ${l.count} layers, ${l.mb} MB`)
     expect(s.ready, 'every preview drawn').toBe(s.thumbs)
     expect(s.nodes, 'the previews’ nodes together').toBeLessThanOrEqual(MAX_THUMB_NODES)
     expect(l.mb, 'the compositor’s layers (MB)').toBeLessThanOrEqual(MAX_LAYER_MB)
-    // the text of a preview in the reader's language (add256 §4): the look's own picture drawn in that language
-    await expect(page.locator('[data-testid=home-look-mihrab] img.bd-thumb-img')).toHaveAttribute('src', `/looks/${lang}/mihrab.webp`)
+    expect(s.pic, 'a ready look’s preview: its picture and its words').toBeLessThan(MAX_PIC_NODES)
+    // the text of a preview in the reader's language (add256 §4): the look's ground, and its words set live in that language
+    const dir = lang === 'ar' ? 'rtl' : 'ltr'
+    await expect(page.locator('[data-testid=home-look-mihrab] img.bd-thumb-img')).toHaveAttribute('src', `/looks/mihrab-${dir}.webp`)
+    await expect(page.locator('[data-testid=home-look-mihrab] .bd-thumb-words')).toContainText(lang === 'ar' ? 'الطائف' : 'Taif')
   })
 }
