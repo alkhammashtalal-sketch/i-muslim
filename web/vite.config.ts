@@ -238,7 +238,9 @@ export default defineConfig(({ mode }) => {
             workbox: {
               // Interface and self-hosted fonts work offline, the reciters' two photos too (jpg, 36 KB; reply 0047 §1).
               // /api/ask is a POST and is never cached.
-              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}'],
+              // The ready looks' grounds (builder/Thumbs.tsx, Talal 16 Dec §1, about 110 KB): the previews hold offline too.
+              // Only these: every webp of the app would add megabytes to the first visit.
+              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp'],
               // The main chunk of 1.2 («سماء», the reader and the cards together) is 2.24 MB, over Workbox's 2 MiB default,
               // which fails the web build; it must stay precached, or the app would not open offline (add-on 0072-add148).
               maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
