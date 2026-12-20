@@ -360,8 +360,9 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
       {/* the room above the hero on the home (talal-1216 §2, mihrab.css): the frame's top strip, ROOM high, mirrored at
           its top edge. There the frame is the spandrel alone over the whole width (the arch's apex is lower, at 130 or
           more): the lapis (the picture itself, as the pattern lays it from 0 0) and the lattice. Clipped by a clip path,
-          which bounds what the engine counts of it, and drawn in the hero's own layer; no copy of the frame (a <use>
-          of it made the web content 20–30 MB larger in the memory gate: its pattern tiles and the crest's mask again) */}
+          which bounds what the engine counts of it (a nested svg's viewport did not: 10 MB more layers on a 13 mini),
+          and drawn in the hero's own layer; no <use> copy of the whole frame (its patterns and the crest's mask drawn
+          twice for a strip that shows only these two) */}
       <clipPath id={`${id}rc`}>
         <rect width="430" height={ROOM} />
       </clipPath>
