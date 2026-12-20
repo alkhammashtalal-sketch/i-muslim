@@ -111,7 +111,7 @@ export async function readNext(lang: string, now = Date.now()): Promise<string |
   const name = place ? await import('../v2/daily/place').then((m) => m.placeNameIn(place, lang as Lang)).catch(() => place.name ?? null) : null
   const s = (TODAY as Record<string, (typeof TODAY)['en']>)[lang] ?? TODAY.en
   const c = checkText(lang)
-  return nextLine({ lang, next, prayerName: (x) => prayerName(lang, x), method: s.methods[p.method], place: name, adjust: p.adjust, words: c, timeZone: place?.timeZone })
+  return nextLine({ lang, next, prayerName: (x) => prayerName(lang, x), method: s.methods[p.method], place: name, adjust: p.adjust, words: c, timeZone: place?.timeZone, phoneZone: Intl.DateTimeFormat().resolvedOptions().timeZone, now })
 }
 
 /** The tap on a row's button. `go`: opens a page of the app (the prayer times). */

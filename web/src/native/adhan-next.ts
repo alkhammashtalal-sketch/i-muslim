@@ -44,17 +44,47 @@ export function signedMinutes(n: number, lang: string): string {
   return `${n < 0 ? '-' : '+'}${new Intl.NumberFormat(numberLocale(lang), { useGrouping: false, maximumFractionDigits: 0 }).format(Math.abs(n))}`
 }
 
-export type NextWords = { nextNone: string; nextAdjust: string }
+/** The zone's offset from UTC at `at`, in minutes (from the wall clock Intl gives there; no `longOffset`, absent in
+ *  iOS before 15.4). */
+export function offsetMinutes(at: number, timeZone: string): number {
+  const p = new Intl.DateTimeFormat('en-US', { timeZone, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric' }).formatToParts(new Date(at))
+  const n = (t: string) => Number(p.find((x) => x.type === t)?.value ?? 0)
+  const wall = Date.UTC(n('year'), n('month') - 1, n('day'), n('hour') % 24, n('minute'), n('second'))
+  return Math.round((wall - Math.floor(at / 1000) * 1000) / 60_000)
+}
 
-/** The line: the prayer and its time, the method, the place, and the prayer's minutes when not zero, joined by « · ». */
-export function nextLine(o: { lang: string; next: Scheduled | null; prayerName: (p: NextPrayer) => string; method: string; place: string | null; adjust: Partial<Record<NextPrayer, number>>; words: NextWords; timeZone?: string }): string {
+/** An offset in the language's digits, «+٣», "+5:30", "-4" (no letters: no «UTC» inside the Arabic). */
+export function offsetText(minutes: number, lang: string): string {
+  const f = (n: number, two = false) => new Intl.NumberFormat(numberLocale(lang), { useGrouping: false, minimumIntegerDigits: two ? 2 : 1 }).format(n)
+  const a = Math.abs(minutes)
+  const h = Math.floor(a / 60)
+  const m = a % 60
+  return `${minutes < 0 ? '-' : '+'}${f(h)}${m ? `:${f(m, true)}` : ''}`
+}
+
+export type NextWords = { nextNone: string; nextAdjust: string; nextPhoneTime: string; nextPhoneZone: string }
+
+/** A word with its value, the value joined to the words by no-break spaces (never alone on a line). */
+const fillJoined = (words: string, key: string, value: string) => words.replace(new RegExp(` ?\\{${key}\\} ?`), (t) => t.replace(/ /g, '\u00a0').replace(`{${key}}`, value))
+
+/** The line: the prayer and its time (in the place's zone, as the times page shows it), the same moment on the phone's
+ *  own clock when the phone's zone is not the place's (the independent review, condition 1: a wrong zone on one phone
+ *  must show), the method, the place, the prayer's minutes when not zero, and the phone's own zone, joined by « · ». */
+export function nextLine(o: { lang: string; next: Scheduled | null; prayerName: (p: NextPrayer) => string; method: string; place: string | null; adjust: Partial<Record<NextPrayer, number>>; words: NextWords; timeZone?: string; phoneZone?: string; now?: number }): string {
   const parts: string[] = []
-  if (o.next) parts.push(`${o.prayerName(o.next.prayer)} ${secondsTime(o.next.at, o.lang, o.timeZone)}`)
-  else parts.push(o.words.nextNone)
+  const when = o.next?.at ?? o.now ?? Date.now()
+  const phoneOffset = o.phoneZone ? offsetMinutes(when, o.phoneZone) : null
+  const placeOffset = o.timeZone ? offsetMinutes(when, o.timeZone) : null
+  if (o.next) {
+    parts.push(`${o.prayerName(o.next.prayer)} ${secondsTime(o.next.at, o.lang, o.timeZone ?? o.phoneZone)}`)
+    if (phoneOffset !== null && placeOffset !== null && phoneOffset !== placeOffset)
+      parts.push(fillJoined(o.words.nextPhoneTime, 't', secondsTime(o.next.at, o.lang, o.phoneZone)))
+  } else parts.push(o.words.nextNone)
   parts.push(o.method)
   if (o.place) parts.push(o.place)
   const m = o.next ? (o.adjust[o.next.prayer] ?? 0) : 0
   // The number never wraps alone onto a line of its own (Urdu on the SE): no-break spaces on either side of it.
-  if (m) parts.push(o.words.nextAdjust.replace(/ ?\{n\} ?/, (t) => t.replace(/ /g, '\u00a0').replace('{n}', signedMinutes(m, o.lang))))
+  if (m) parts.push(fillJoined(o.words.nextAdjust, 'n', signedMinutes(m, o.lang)))
+  if (phoneOffset !== null) parts.push(fillJoined(o.words.nextPhoneZone, 'z', offsetText(phoneOffset, o.lang)))
   return parts.join(' · ')
 }

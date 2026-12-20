@@ -168,10 +168,11 @@ enum AlertPlanCore {
 
     /// The time (ms) a pending request's absolute trigger names, read from the system's own copy of its components
     /// («الأذان القادم» in «فحص الأذان», Talal 20 Dec): their calendar and zone where the system kept them, else the
-    /// Gregorian calendar in UTC as `components` writes them. Never a trigger's «next date».
-    static func fireDate(_ c: DateComponents) -> Double? {
+    /// phone's own zone, as the system reads components without one (the independent review, condition 2). Never a
+    /// trigger's «next date».
+    static func fireDate(_ c: DateComponents, current: TimeZone = .current) -> Double? {
         var cal = c.calendar ?? Calendar(identifier: .gregorian)
-        cal.timeZone = c.timeZone ?? c.calendar?.timeZone ?? TimeZone(identifier: "UTC")!
+        cal.timeZone = c.timeZone ?? c.calendar?.timeZone ?? current
         var bare = c
         bare.calendar = nil
         bare.timeZone = nil

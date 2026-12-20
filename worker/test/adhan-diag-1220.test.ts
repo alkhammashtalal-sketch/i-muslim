@@ -9,7 +9,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { ALL_LANGS } from '../../shared/langs'
-import { nextLine, nextScheduled, secondsTime, signedMinutes } from '../../web/src/native/adhan-next'
+import { nextLine, nextScheduled, offsetMinutes, offsetText, secondsTime, signedMinutes } from '../../web/src/native/adhan-next'
 import { ADHAN_CHECK_TEXT } from '../../web/src/native/adhan-check-strings'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -84,12 +84,59 @@ describe('the line, to the second, in the language’s digits', () => {
     expect(signedMinutes(2, 'ur')).toMatch(/^\+[۰-۹0-9]$/)
     expect(signedMinutes(-1, 'ar')).toBe('-١')
   })
-  it('every language has its three words, `{n}` kept in the minutes', () => {
+  // The independent review, condition 1: two phones in Riyadh with one on a wrong zone must not look alike.
+  const fajrIn = (l: string, phoneZone: string, timeZone = RIYADH) =>
+    nextLine({ lang: l, next: { prayer: 'fajr', at: FAJR, via: 'alarm' }, prayerName: () => 'x', method: 'm', place: 'p', adjust: {}, words: words(l), timeZone, phoneZone })
+  it('the phone’s zone is always on the line, as its offset in the language’s digits', () => {
+    expect(offsetMinutes(FAJR, RIYADH)).toBe(180)
+    expect(offsetMinutes(FAJR, 'Asia/Kolkata')).toBe(330)
+    expect(offsetMinutes(FAJR, 'America/New_York')).toBe(-300)
+    expect(offsetMinutes(FAJR, 'UTC')).toBe(0)
+    expect(offsetText(180, 'ar')).toBe('+٣')
+    expect(offsetText(330, 'en')).toBe('+5:30')
+    expect(offsetText(-300, 'en')).toBe('-5')
+    expect(fajrIn('ar', RIYADH)).toBe('x ٥:٠٩:٠٠ ص · m · p · منطقة الجوال\u00a0+٣')
+    expect(fajrIn('en', RIYADH).replace(/[ \u00a0]/g, ' ')).toBe('x 5:09:00 AM · m · p · phone zone +3')
+  })
+  it('the phone’s zone not the place’s: the same moment on the phone’s clock too, labelled', () => {
+    const en = fajrIn('en', 'UTC').replace(/[ \u00a0]/g, ' ')
+    expect(en).toBe('x 5:09:00 AM · on the phone’s clock 2:09:00 AM · m · p · phone zone +0')
+    const ar = fajrIn('ar', 'Africa/Cairo')
+    expect(ar).toContain('على ساعة الجوال\u00a0٤:٠٩:٠٠ ص')
+    expect(ar).toContain('منطقة الجوال\u00a0+٢')
+    expect(ar.replace(/\b[xmp]\b/g, '')).not.toMatch(/[A-Za-z]/)
+    // another zone name with the same offset is the same clock: nothing added
+    expect(fajrIn('en', 'Asia/Kuwait')).not.toContain('phone’s clock')
+    // no place zone known: the phone's clock is the only one, and its zone still shows
+    const bare = nextLine({ lang: 'en', next: { prayer: 'fajr', at: FAJR, via: 'alarm' }, prayerName: () => 'x', method: 'm', place: null, adjust: {}, words: words('en'), phoneZone: RIYADH })
+    expect(bare.replace(/[ \u00a0]/g, ' ')).toBe('x 5:09:00 AM · m · phone zone +3')
+  })
+  it('in every language: the phone’s time and zone are there, their values never wrap alone, no Latin in the Arabic scripts', () => {
+    for (const l of ALL_LANGS) {
+      const line = fajrIn(l, 'Europe/London')
+      const parts = line.split(' · ')
+      expect(parts.length, l).toBe(5)
+      expect(parts[1], l).toContain(secondsTime(FAJR, l, 'Europe/London'))
+      expect(parts[4], l).toContain(offsetText(0, l))
+      for (const [part, v] of [[parts[1], secondsTime(FAJR, l, 'Europe/London')], [parts[4], offsetText(0, l)]]) {
+        const at = part.indexOf(v)
+        if (at > 0) expect(part[at - 1], `${l} before`).not.toBe(' ')
+        if (at + v.length < part.length) expect(part[at + v.length], `${l} after`).not.toBe(' ')
+      }
+      if (['ar', 'ur', 'fa', 'ps', 'ku'].includes(l)) expect(line.replace(/\b[xmp]\b/g, ''), l).not.toMatch(/[A-Za-z]/)
+    }
+  })
+  it('the device passes the phone’s own zone', () => {
+    expect(read('web/src/native/adhan-check-device.ts')).toContain('phoneZone: Intl.DateTimeFormat().resolvedOptions().timeZone')
+  })
+  it('every language has its five words, `{n}`, `{t}` and `{z}` kept', () => {
     for (const l of ALL_LANGS) {
       const t = ADHAN_CHECK_TEXT[l]
       expect(t, l).toBeTruthy()
       for (const k of ['nextRow', 'nextNone', 'nextAdjust'] as const) expect(t[k].trim().length, `${l}.${k}`).toBeGreaterThan(0)
       expect(t.nextAdjust, l).toContain('{n}')
+      expect(t.nextPhoneTime, l).toContain('{t}')
+      expect(t.nextPhoneZone, l).toContain('{z}')
     }
   })
 })
@@ -135,13 +182,18 @@ describe('PrayerPlan.adhanPrayer and AlertPlanCore.fireDate (the app’s own Swi
         'let at = 1797818940000.0',
         'var kept = AlertPlanCore.components(at)',
         'out.append(AlertPlanCore.fireDate(kept) == at ? "kept" : "bad")',
-        'kept.calendar = nil; kept.timeZone = nil',
-        'out.append(AlertPlanCore.fireDate(kept) == at ? "bare" : "bad")',
+        'kept.calendar = nil',
+        'out.append(AlertPlanCore.fireDate(kept) == at ? "zoned" : "bad")',
+        'kept.timeZone = nil',
+        // no zone kept: read in the phone's own zone (the independent review, condition 2), as the system does
+        'out.append(AlertPlanCore.fireDate(kept, current: TimeZone(identifier: "Asia/Riyadh")!) == at - 10_800_000 ? "riyadh" : "bad")',
+        'out.append(AlertPlanCore.fireDate(kept) == at - Double(TimeZone.current.secondsFromGMT(for: Date(timeIntervalSince1970: at / 1000))) * 1000 ? "current" : "bad")',
         'print(out.joined(separator: ","))',
       ].join('\n'),
     )
     const bin = path.join(dir, 'diag')
     execFileSync('xcrun', ['swiftc', '-o', bin, path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift'), path.join(ROOT, 'web/ios/App/App/AlertPlanCore.swift'), main], { stdio: 'pipe' })
-    expect(execFileSync(bin, { encoding: 'utf8' }).trim()).toBe('fajr,dhuhr,asr,maghrib,isha,nil,kept,bare')
+    expect(execFileSync(bin, { encoding: 'utf8' }).trim()).toBe('fajr,dhuhr,asr,maghrib,isha,nil,kept,zoned,riyadh,current')
+    expect(execFileSync(bin, { encoding: 'utf8', env: { ...process.env, TZ: 'Asia/Kolkata' } }).trim()).toBe('fajr,dhuhr,asr,maghrib,isha,nil,kept,zoned,riyadh,current')
   }, 300_000)
 })
