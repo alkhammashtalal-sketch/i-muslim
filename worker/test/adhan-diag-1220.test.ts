@@ -89,7 +89,7 @@ describe('the row and what it reads', () => {
   it('the device reads the system: each request’s trigger date and the alarms held', () => {
     const device = read('web/src/native/adhan-check-device.ts')
     expect(device).toContain('nextScheduled(d?.items ?? [], held?.alarms ?? [], now)')
-    expect(read('web/ios/App/App/AlertSoundsPlugin.swift')).toContain('(r.trigger as? UNCalendarNotificationTrigger)?.nextTriggerDate()')
+    expect(read('web/ios/App/App/AlertSoundsPlugin.swift')).toContain('(r.trigger as? UNCalendarNotificationTrigger).flatMap { AlertPlanCore.fireDate($0.dateComponents) }')
     const plugin = read('web/ios/App/App/AdhanAlarmPlugin.swift')
     expect(plugin).toContain('"alarms": auth == .authorized ? Self.held() : []')
     expect(plugin).toContain('PrayerPlan.adhanPrayer(a.id)')
@@ -97,14 +97,14 @@ describe('the row and what it reads', () => {
   })
 })
 
-describe('PrayerPlan.adhanPrayer (the app’s own Swift, compiled on the Mac)', () => {
+describe('PrayerPlan.adhanPrayer and AlertPlanCore.fireDate (the app’s own Swift, compiled on the Mac)', () => {
   let swiftc = true
   try {
     execFileSync('xcrun', ['--find', 'swiftc'], { stdio: 'pipe' })
   } catch {
     swiftc = false
   }
-  it.skipIf(!swiftc)('gives back the prayer of every adhan id, and nothing for the Fajr alarm’s id', () => {
+  it.skipIf(!swiftc)('the prayer of every adhan id, none for the Fajr alarm’s; a trigger’s components give back its time to the ms', () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'adhan-diag-1220-'))
     fs.mkdirSync(path.join(dir, 'main'))
     const main = path.join(dir, 'main/main.swift')
@@ -115,11 +115,16 @@ describe('PrayerPlan.adhanPrayer (the app’s own Swift, compiled on the Mac)', 
         'var out: [String] = []',
         'for p in PrayerPlan.adhanPrayers { out.append(PrayerPlan.adhanPrayer(PrayerPlan.adhanID(day: "2026-12-21", prayer: p)!) ?? "nil") }',
         'out.append(PrayerPlan.adhanPrayer(PrayerPlan.alarmID(day: "2026-12-21")!) ?? "nil")',
+        'let at = 1797818940000.0',
+        'var kept = AlertPlanCore.components(at)',
+        'out.append(AlertPlanCore.fireDate(kept) == at ? "kept" : "bad")',
+        'kept.calendar = nil; kept.timeZone = nil',
+        'out.append(AlertPlanCore.fireDate(kept) == at ? "bare" : "bad")',
         'print(out.joined(separator: ","))',
       ].join('\n'),
     )
     const bin = path.join(dir, 'diag')
-    execFileSync('xcrun', ['swiftc', '-o', bin, path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift'), main], { stdio: 'pipe' })
-    expect(execFileSync(bin, { encoding: 'utf8' }).trim()).toBe('fajr,dhuhr,asr,maghrib,isha,nil')
+    execFileSync('xcrun', ['swiftc', '-o', bin, path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift'), path.join(ROOT, 'web/ios/App/App/AlertPlanCore.swift'), main], { stdio: 'pipe' })
+    expect(execFileSync(bin, { encoding: 'utf8' }).trim()).toBe('fajr,dhuhr,asr,maghrib,isha,nil,kept,bare')
   }, 300_000)
 })

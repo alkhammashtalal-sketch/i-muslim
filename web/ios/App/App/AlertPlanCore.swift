@@ -166,6 +166,18 @@ enum AlertPlanCore {
     /// The date components above give back exactly this time (ms), for the tests.
     static func date(_ c: DateComponents) -> Double? { c.calendar?.date(from: c).map { $0.timeIntervalSince1970 * 1000 } }
 
+    /// The time (ms) a pending request's absolute trigger names, read from the system's own copy of its components
+    /// («الأذان القادم» in «فحص الأذان», Talal 20 Dec): their calendar and zone where the system kept them, else the
+    /// Gregorian calendar in UTC as `components` writes them. Never a trigger's «next date».
+    static func fireDate(_ c: DateComponents) -> Double? {
+        var cal = c.calendar ?? Calendar(identifier: .gregorian)
+        cal.timeZone = c.timeZone ?? c.calendar?.timeZone ?? TimeZone(identifier: "UTC")!
+        var bare = c
+        bare.calendar = nil
+        bare.timeZone = nil
+        return cal.date(from: bare).map { $0.timeIntervalSince1970 * 1000 }
+    }
+
     // MARK: - The log (point 7)
 
     struct Record: Codable, Equatable {
