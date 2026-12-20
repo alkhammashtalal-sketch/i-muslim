@@ -523,7 +523,10 @@ public class AlertSoundsPlugin: CAPPlugin, CAPBridgedPlugin {
                         // The name the app gave (notify.ts puts a prayer's sound in its extra, add-on 0072-add284): the
                         // system's UNNotificationSound does not say its file's name.
                         let named = extra?["sound"] as? String
-                        return ["id": r.identifier, "at": at, "sound": named ?? (r.content.sound == nil ? "none" : "set"), "kind": extra?["kind"] as? String ?? ""]
+                        // The date the system itself will deliver it (Talal 20 Dec, «الأذان القادم»): an absolute
+                        // trigger's next date; none for a time-interval trigger, whose «next date» moves with the clock.
+                        let fire = (r.trigger as? UNCalendarNotificationTrigger)?.nextTriggerDate().map { fmt.string(from: $0) } ?? "unknown"
+                        return ["id": r.identifier, "at": at, "fire": fire, "sound": named ?? (r.content.sound == nil ? "none" : "set"), "kind": extra?["kind"] as? String ?? ""]
                     }
                     let out: [String: Any] = ["auth": Self.authName(s.authorizationStatus), "sound": Self.settingName(s.soundSetting),
                                               "alert": Self.settingName(s.alertSetting), "timeSensitive": Self.timeSensitiveName(s.timeSensitiveSetting),

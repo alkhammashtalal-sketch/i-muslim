@@ -70,12 +70,29 @@ public class AdhanAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         if #available(iOS 26.0, *) {
             let auth = AlarmManager.shared.authorizationState
             call.resolve(["supported": true, "auth": FajrAlarmScheduler.authString(auth),
-                          "scheduled": auth == .authorized ? AdhanAlarmScheduler.ours().count : 0])
+                          "scheduled": auth == .authorized ? AdhanAlarmScheduler.ours().count : 0,
+                          "alarms": auth == .authorized ? Self.held() : []])
             return
         }
         #endif
         call.resolve(["supported": false, "auth": "notDetermined", "scheduled": 0])
     }
+
+    #if canImport(AlarmKit)
+    /// «الأذان القادم» in «فحص الأذان» (Talal 20 Dec 16:00, relay/w1/talal-1220-adhan.md): the prayers' alarms as the
+    /// system holds them (each fixed date in ms and its prayer), the adhan's and the Fajr alarm's, the soonest ten.
+    @available(iOS 26.0, *)
+    static func held(now: Date = Date()) -> [[String: Any]] {
+        var out: [(at: Double, prayer: String)] = []
+        for a in AdhanAlarmScheduler.ours() {
+            if case .fixed(let d)? = a.schedule, d > now, let p = PrayerPlan.adhanPrayer(a.id) { out.append((d.timeIntervalSince1970 * 1000, p)) }
+        }
+        for a in FajrAlarmScheduler.ours() {
+            if case .fixed(let d)? = a.schedule, d > now { out.append((d.timeIntervalSince1970 * 1000, "fajr")) }
+        }
+        return out.sorted { $0.at < $1.at }.prefix(10).map { ["at": $0.at, "prayer": $0.prayer] }
+    }
+    #endif
 
     @objc func configure(_ call: CAPPluginCall) {
         #if canImport(AlarmKit)

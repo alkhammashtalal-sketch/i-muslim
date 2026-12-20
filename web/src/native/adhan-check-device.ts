@@ -15,6 +15,7 @@ import { ADHAN_TEXT } from './adhan-strings'
 import { loadPushPrefs } from '../v2/daily/push'
 import { isAndroid, platform } from './platform'
 import { TEST_ID } from './notify'
+import type { Lang } from '../../../shared/api'
 
 const os = (): 'ios' | 'android' | null => {
   const p = platform()
@@ -87,6 +88,30 @@ export async function readCheck(lang: string): Promise<{ rows: CheckRow[]; state
     prayers,
   }
   return { rows: adhanChecks(state), state }
+}
+
+/** «الأذان القادم» (Talal 20 Dec, adhan-next.ts): the next prayer the iPhone itself holds, to the second, with the method,
+ *  the place and the prayer's minutes; null elsewhere (Android's adhan has its own service). Reads only. */
+export async function readNext(lang: string, now = Date.now()): Promise<string | null> {
+  if (platform() !== 'ios') return null
+  const [{ nextScheduled, nextLine }, { checkText }, { prayerName }, { loadPrayerPrefs }, { savedPlace }, { TODAY }] = await Promise.all([
+    import('./adhan-next'),
+    import('./adhan-check-strings'),
+    import('./adhan-strings'),
+    import('../v2/daily/store'),
+    import('../daily/location'),
+    import('../v2/daily/strings-today'),
+  ])
+  const d = await AlertSounds.diagnose().catch(() => null)
+  const { AdhanAlarm } = await import('./adhan-alarm-ios')
+  const held = await AdhanAlarm.available().catch(() => null)
+  const next = nextScheduled(d?.items ?? [], held?.alarms ?? [], now)
+  const place = savedPlace()
+  const p = loadPrayerPrefs(place)
+  const name = place ? await import('../v2/daily/place').then((m) => m.placeNameIn(place, lang as Lang)).catch(() => place.name ?? null) : null
+  const s = (TODAY as Record<string, (typeof TODAY)['en']>)[lang] ?? TODAY.en
+  const c = checkText(lang)
+  return nextLine({ lang, next, prayerName: (x) => prayerName(lang, x), method: s.methods[p.method], place: name, adjust: p.adjust, words: c })
 }
 
 /** The tap on a row's button. `go`: opens a page of the app (the prayer times). */

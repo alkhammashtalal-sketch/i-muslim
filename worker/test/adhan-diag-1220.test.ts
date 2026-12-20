@@ -1,0 +1,125 @@
+// «الأذان القادم» in «فحص الأذان» (Talal 20 Dec 16:00, relay/w1/talal-1220-adhan.md: one phone's adhan «قبل الاذان
+// بشوية», the other's on time): a read-only line with the next prayer the phone itself holds, to the second, the method,
+// the place and the prayer's minutes, so two phones compare by two screenshots. The pure part: web/src/native/adhan-next.ts;
+// what it reads on the iPhone: AlertSoundsPlugin.diagnose (each pending request's own trigger date, `fire`) and
+// AdhanAlarmPlugin.available (the alarms the system holds, `alarms`).
+import { execFileSync } from 'node:child_process'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+import { ALL_LANGS } from '../../shared/langs'
+import { nextLine, nextScheduled, secondsTime, signedMinutes } from '../../web/src/native/adhan-next'
+import { ADHAN_CHECK_TEXT } from '../../web/src/native/adhan-check-strings'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
+const RIYADH = 'Asia/Riyadh'
+// 21 Dec 2026 in Riyadh: Fajr 05:09:00, Dhuhr 11:51:00 (Umm al-Qura, the city's row; relay/w1/talal-1220-adhan.md §3)
+const FAJR = Date.UTC(2026, 11, 21, 2, 9, 0)
+const DHUHR = Date.UTC(2026, 11, 21, 8, 51, 0)
+const NOW = Date.UTC(2026, 11, 20, 21, 0, 0)
+const iso = (ms: number) => new Date(ms).toISOString()
+
+describe('nextScheduled: the soonest prayer the phone holds', () => {
+  it('takes the earliest prayer after now, from the alarms and the notifications together', () => {
+    const n = nextScheduled([{ kind: 'dhuhr', at: iso(DHUHR), fire: iso(DHUHR) }], [{ at: FAJR, prayer: 'fajr' }], NOW)
+    expect(n).toEqual({ prayer: 'fajr', at: FAJR, via: 'alarm' })
+  })
+  it('reads the system’s own trigger date before the time the app gave', () => {
+    const n = nextScheduled([{ kind: 'fajr', at: iso(FAJR), fire: iso(FAJR - 60_000) }], [], NOW)
+    expect(n?.at).toBe(FAJR - 60_000)
+    expect(nextScheduled([{ kind: 'fajr', at: iso(FAJR), fire: 'unknown' }], [], NOW)?.at).toBe(FAJR)
+  })
+  it('leaves out what is not one of the five (the alert before, the iqama, sunrise) and what is past', () => {
+    const pending = [
+      { kind: 'preFajr', at: iso(FAJR - 300_000) },
+      { kind: 'iqamaFajr', at: iso(FAJR + 1_200_000) },
+      { kind: 'sunrise', at: iso(FAJR + 3_600_000) },
+      { kind: 'fajr', at: iso(NOW - 1000) },
+      { kind: 'dhuhr', at: iso(DHUHR) },
+    ]
+    expect(nextScheduled(pending, [{ at: NOW - 5000, prayer: 'isha' }], NOW)).toEqual({ prayer: 'dhuhr', at: DHUHR, via: 'notification' })
+  })
+  it('at the same second says the alarm, which is what rings', () => {
+    expect(nextScheduled([{ kind: 'fajr', fire: iso(FAJR) }], [{ at: FAJR + 200, prayer: 'fajr' }], NOW)?.via).toBe('alarm')
+  })
+  it('nothing held: null', () => {
+    expect(nextScheduled([], [], NOW)).toBeNull()
+  })
+})
+
+describe('the line, to the second, in the language’s digits', () => {
+  const words = (l: string) => ADHAN_CHECK_TEXT[l]
+  it('Arabic: «الفجر ٥:٠٩:٠٠ ص · تقويم أم القرى · الرياض», no Latin letter, and the minutes when not zero', () => {
+    expect(secondsTime(FAJR, 'ar', RIYADH)).toBe('٥:٠٩:٠٠ ص')
+    const base = { lang: 'ar', next: { prayer: 'fajr' as const, at: FAJR, via: 'alarm' as const }, prayerName: () => 'الفجر', method: 'تقويم أم القرى', place: 'الرياض', words: words('ar'), timeZone: RIYADH }
+    expect(nextLine({ ...base, adjust: {} })).toBe('الفجر ٥:٠٩:٠٠ ص · تقويم أم القرى · الرياض')
+    const adjusted = nextLine({ ...base, adjust: { fajr: -1, dhuhr: 2 } })
+    expect(adjusted).toContain(`تعديل الدقائق ${signedMinutes(-1, 'ar')}`)
+    expect(adjusted).toContain('١')
+    expect(adjusted).not.toMatch(/[A-Za-z]/)
+  })
+  it('English: "Fajr 5:09:00 AM · Umm al-Qura · Riyadh · minutes adjusted +2"', () => {
+    const line = nextLine({ lang: 'en', next: { prayer: 'fajr', at: FAJR, via: 'notification' }, prayerName: () => 'Fajr', method: 'Umm al-Qura', place: 'Riyadh', adjust: { fajr: 2 }, words: words('en'), timeZone: RIYADH })
+    expect(line.replace(/ /g, ' ')).toBe('Fajr 5:09:00 AM · Umm al-Qura · Riyadh · minutes adjusted +2')
+  })
+  it('none held: says so, with the method and the place still', () => {
+    const line = nextLine({ lang: 'ar', next: null, prayerName: () => '', method: 'تقويم أم القرى', place: null, adjust: { fajr: -1 }, words: words('ar') })
+    expect(line).toBe(`${ADHAN_CHECK_TEXT.ar.nextNone} · تقويم أم القرى`)
+  })
+  it('every language has its three words, `{n}` kept in the minutes', () => {
+    for (const l of ALL_LANGS) {
+      const t = ADHAN_CHECK_TEXT[l]
+      expect(t, l).toBeTruthy()
+      for (const k of ['nextRow', 'nextNone', 'nextAdjust'] as const) expect(t[k].trim().length, `${l}.${k}`).toBeGreaterThan(0)
+      expect(t.nextAdjust, l).toContain('{n}')
+    }
+  })
+})
+
+describe('the row and what it reads', () => {
+  it('one plain row in «فحص الأذان» on the iPhone, its existing classes only (CLAUDE.md §8 rule 1)', () => {
+    const check = read('web/src/native/AdhanCheck.tsx')
+    expect(check).toContain("{os === 'ios' && next && (")
+    expect(check).toContain('<p className="adhan-check-row" data-testid="adhan-check-next">')
+    expect(check).toContain('setNext(await d.readNext(lang).catch(() => null))')
+    expect(read('web/src/native/adhan-always.css')).not.toContain('adhan-check-next')
+  })
+  it('the device reads the system: each request’s trigger date and the alarms held', () => {
+    const device = read('web/src/native/adhan-check-device.ts')
+    expect(device).toContain('nextScheduled(d?.items ?? [], held?.alarms ?? [], now)')
+    expect(read('web/ios/App/App/AlertSoundsPlugin.swift')).toContain('(r.trigger as? UNCalendarNotificationTrigger)?.nextTriggerDate()')
+    const plugin = read('web/ios/App/App/AdhanAlarmPlugin.swift')
+    expect(plugin).toContain('"alarms": auth == .authorized ? Self.held() : []')
+    expect(plugin).toContain('PrayerPlan.adhanPrayer(a.id)')
+    expect(plugin).toContain('FajrAlarmScheduler.ours()')
+  })
+})
+
+describe('PrayerPlan.adhanPrayer (the app’s own Swift, compiled on the Mac)', () => {
+  let swiftc = true
+  try {
+    execFileSync('xcrun', ['--find', 'swiftc'], { stdio: 'pipe' })
+  } catch {
+    swiftc = false
+  }
+  it.skipIf(!swiftc)('gives back the prayer of every adhan id, and nothing for the Fajr alarm’s id', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'adhan-diag-1220-'))
+    fs.mkdirSync(path.join(dir, 'main'))
+    const main = path.join(dir, 'main/main.swift')
+    fs.writeFileSync(
+      main,
+      [
+        'import Foundation',
+        'var out: [String] = []',
+        'for p in PrayerPlan.adhanPrayers { out.append(PrayerPlan.adhanPrayer(PrayerPlan.adhanID(day: "2026-12-21", prayer: p)!) ?? "nil") }',
+        'out.append(PrayerPlan.adhanPrayer(PrayerPlan.alarmID(day: "2026-12-21")!) ?? "nil")',
+        'print(out.joined(separator: ","))',
+      ].join('\n'),
+    )
+    const bin = path.join(dir, 'diag')
+    execFileSync('xcrun', ['swiftc', '-o', bin, path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift'), main], { stdio: 'pipe' })
+    expect(execFileSync(bin, { encoding: 'utf8' }).trim()).toBe('fajr,dhuhr,asr,maghrib,isha,nil')
+  }, 300_000)
+})
