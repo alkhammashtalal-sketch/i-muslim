@@ -30,6 +30,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
   'welcome-label-140'?: { approval: string; approvedBy: string; relay: string[]; date: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; rendered: string; kept: string }
   'welcome-flower-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; launch: { prepared: Record<'@3x' | '@2x', string>; made: string; shipped: string }; rendered: string; kept: string }
+  'welcome-island-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; diff: Record<string, { changed: number; total: number; where?: string } | string>; launch: { shipped: string; isle: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -361,5 +362,32 @@ describe('the first screens are locked to their approved references', () => {
     for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+  })
+  // The island (relay/w1/topics/welcome-island.md, QUEUE 15 Dec 10:52): the flower arch the default, option A round the
+  // island. The default build is checked against the flower references, which keep B8's hashes: the sky and the frame
+  // need a measured cutout, and the lock's runs have none.
+  it('the flower arch the default with option A (welcome-island-140): the flower references kept, nothing else changed', () => {
+    const a = LOCK['welcome-island-140']!
+    expect(a.approval).toBe('النافذة 1، 15 ديس، من QUEUE 15 ديس 10:52')
+    expect(a.approvedBy).toBe('Talal')
+    expect(a.relay).toContain('relay/w1/topics/welcome-island.md')
+    expect(a.words.map((w) => w.date)).toEqual(['2026-12-15T10:45+03:00', '2026-12-15T10:48+03:00'])
+    expect(a.words[0].words).toBe('هذا الي عجبني لاكن محتاج تشوف حل لتصميم الايلاند الي فوق')
+    expect(a.words[1].words).toBe('هذا')
+    expect(fs.readFileSync(path.join(WEB, 'src/v2/welcome/design.ts'), 'utf8')).toMatch(/DEFAULT_DESIGN: WelcomeDesign = 'flower'/)
+    expect(Object.keys(a.files).sort()).toEqual(['welcome-flower-16promax-mobile-darwin.png', 'welcome-flower-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) {
+      expect(LOCK.files[f], f).toBe(hash)
+      expect(LOCK['welcome-flower-140']!.files[f], f).toBe(hash)
+      expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
+    }
+    expect(a.launch.shipped).toMatch(/web\/ios/)
+    // nothing else changed: the language picker, «يومك» and the garden's welcome as the lines before left them
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+    for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
+    for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['talal-1216']!.files[f])
+    for (const [f, hash] of Object.entries(LOCK['welcome-label-140']!.files)) expect(LOCK.files[f], f).toBe(hash)
   })
 })
