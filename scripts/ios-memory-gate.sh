@@ -28,15 +28,16 @@ PASSES="${PASSES:-30}"
 LOOKS="${LOOKS:-5}"
 LANG_="${GATE_LANG:-ar}"
 IFS=',' read -r -a DEVS <<< "${DEVICES:-iPhone 17 Pro Max,iPhone 13 mini,iPhone SE (3rd generation)}"
-# the caps (MB), re-measured on 1.3.5 for hotfix-1216 (20 Dec): the peaks with each ready look a shipped ground and its
-# live words (Pro Max: web content 192, layers 167; 13 mini: 210, 122; SE: 181, 59) and an eighth more, rounded up to 5;
-# the 1.3.5 base (bb95546b6 with the probe and the net, 688359731) fails every one of them (web content 250, 345, 285;
-# layers 910, 482, 340)
+# the caps (MB), re-measured on 1.3.5 for hotfix-1216 (20 Dec): the highest peak of two runs with each ready look a
+# shipped ground and its live words (Pro Max: web content 192 and 193, layers 167 and 166; 13 mini: 210 and 204, 122
+# and 122; SE: 181 and 221, 59 and 59: the SE's web content moves by 40 MB from run to run) and an eighth more, rounded
+# up to 5; the 1.3.5 base (bb95546b6 with the probe and the net, 688359731) fails every one of them (web content 250,
+# 345, 285; layers 910, 482, 340)
 cap_of() {
   case "$1" in
     *"Pro Max"*) echo "${CAP_PROMAX:-220}" ;;
     *"13 mini"*) echo "${CAP_MINI:-240}" ;;
-    *SE*) echo "${CAP_SE:-205}" ;;
+    *SE*) echo "${CAP_SE:-250}" ;;
     *) echo "${CAP_OTHER:-240}" ;;
   esac
 }
