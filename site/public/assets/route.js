@@ -11,6 +11,7 @@
    *  site says «Macintosh» but has a touch screen (touchPoints > 1): it is an iPad. */
   function storeFor(ua, touchPoints) {
     var s = ua || '';
+    if (/bot|crawl|spider|slurp|preview/i.test(s)) return null; // a crawler (Googlebot's phone says Android) reads the page as it is
     if (/\b(iPhone|iPad|iPod)\b/i.test(s)) return 'app-store';
     if (/\bAndroid\b/i.test(s)) return 'play-store';
     if (/\bMacintosh\b/.test(s) && touchPoints > 1) return 'app-store';

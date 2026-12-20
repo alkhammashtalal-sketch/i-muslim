@@ -155,12 +155,8 @@ describe('the Play Store button (add-on 0072-add81 §2.2, its name add-on 0072-a
     expect(playButton('en', null)).toContain('>Play Store: in testing<')
   })
 
-  it('looks disabled without opacity, so «قيد الاختبار» stays AA (CLAUDE.md §8)', () => {
-    const css = fs.readFileSync(path.join(PUBLIC, 'assets/site.css'), 'utf8')
-    const rule = css.match(/\n\.btn\[aria-disabled='true'\] \{([^}]*)\}/)![1]
-    expect(rule).toMatch(/color: var\(--muted-strong\);/)
-    expect(rule).toMatch(/background: var\(--card\);/)
-    expect(rule).not.toMatch(/opacity/)
+  it('the disabled-pill rule is gone from site.css: no Play Store pill is disabled any more (20 Dec)', () => {
+    expect(fs.readFileSync(path.join(PUBLIC, 'assets/site.css'), 'utf8')).not.toMatch(/aria-disabled/)
   })
 })
 
@@ -238,6 +234,8 @@ describe('the Play Store on the site (20 Dec)', () => {
     expect(route.storeFor(UA.mac, 5)).toBe('app-store')
     for (const ua of [UA.mac, UA.windows, 'curl/8.7.1', '']) expect(route.urlFor(route.storeFor(ua, 0)), ua).toBeNull()
     expect(route.storeFor(undefined as unknown as string)).toBeNull()
+    // crawlers stay on the page, Googlebot's phone (which says Android) included
+    for (const ua of ['Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) AppleWebKit/537.36 Chrome/141.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)', 'facebookexternalhit/1.1', 'Twitterbot/1.0', 'Slackbot-LinkExpanding 1.0', 'Mozilla/5.0 (iPhone) AppleWebKit (compatible; Applebot/0.1)']) expect(route.storeFor(ua), ua).toBeNull()
   })
 
   it('assets/route.js in a browser: location.replace to the store for a phone, nothing for a computer', () => {
@@ -252,6 +250,7 @@ describe('the Play Store on the site (20 Dec)', () => {
     expect(run(UA.ipad)).toEqual([APP_STORE_URL])
     expect(run(UA.mac)).toEqual([])
     expect(run(UA.windows)).toEqual([])
+    expect(run('Mozilla/5.0 (Linux; Android 6.0.1) Mobile Safari/537.36 (compatible; Googlebot/2.1)')).toEqual([])
   })
 
   it('/get and /app load only that script, the file the CSP allows (script-src self, no inline), and it does nothing else', () => {
