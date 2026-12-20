@@ -31,8 +31,8 @@ export function nextScheduled(pending: readonly PendingItem[], alarms: readonly 
   return all[0] ?? null
 }
 
-/** «٥:٠٩:٠٠ ص» / "5:09:00 AM": the time to the second in the language's digits, in the phone's own zone (`timeZone`
- *  for the tests), as its clock shows it. */
+/** «٥:٠٩:٠٠ ص» / "5:09:00 AM": the time to the second in the language's digits, in the place's zone as the times page
+ *  shows it (`timeZone`), else the phone's own. */
 export function secondsTime(at: number, lang: string, timeZone?: string): string {
   const loc = numberLocale(lang)
   return new Intl.DateTimeFormat(loc, { ...(timeZone ? { timeZone } : {}), ...timeOptions(loc), second: '2-digit' }).format(new Date(at))
