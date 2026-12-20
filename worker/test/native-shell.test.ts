@@ -642,10 +642,16 @@ describe('building and running the iOS app with no keychain and no window (reply
     // and the marks is the painting's own), 1320 × 2857 at 3×; since B7 (the cloud mended, first-screen-lock.json
     // «welcome-cloud-140») drawn with the app's CSP in force, the ayah where AyahCloud put it.
     const png = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png'))
-    expect(createHash('sha256').update(png).digest('hex')).toBe('833d72828fce1838ba079f2211528d456c8bc49618cf1791394f94135b190db5')
+    // since welcome-island-140 the flower arch's (first-screen-lock.json): the chain top at 3×, the rosette top at 2×
+    // (the SE, the XR and the 11), its edge strip behind the painting (design/welcome-flower/flip-launch.py)
+    expect(createHash('sha256').update(png).digest('hex')).toBe('8b035d1a0652eac23c514ee8b18aaa9f85b926c5eb6cfae55a8b1383d0e3d2ba')
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1320, 2857])
+    const png2 = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@2x.png'))
+    expect(createHash('sha256').update(png2).digest('hex')).toBe('e05a6b7b88aa5bb0c872ab02727673a0c907a811d091e1bc6276edb242429bb5')
+    expect([png2.readUInt32BE(16), png2.readUInt32BE(20)]).toEqual([1320, 2857])
     const set = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/Contents.json')) as { images: { filename: string; scale: string }[] }
-    expect(set.images).toEqual([{ filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
+    expect(set.images).toEqual([{ filename: 'launch-welcome@2x.png', idiom: 'universal', scale: '2x' }, { filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
+    expect(sb).toMatch(/<imageView [^>]*contentMode="scaleToFill" image="LaunchWelcomeEdge"[^>]*id="Lw0-61-Edg"/)
     expect(read('scripts/launch-image.mjs')).toContain("'.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }'")
     // under the app's own CSP (B7): never bypassed, the hiding stylesheet of the page's own origin, the ayah checked in place
     expect(read('scripts/launch-image.mjs')).not.toMatch(/bypassCSP/)

@@ -20,8 +20,8 @@
 // welcome-premium.webp out of the flower build; welcome-B5.webp stays, the share cards' painting, v2/cards/draw.ts).
 // Step 4: the lock spec names a flower build's references welcome-flower-* (Talal's of 13 December), so the default build
 // is checked against them; welcome-16promax and welcome-se stay the garden's, checked by a premium build. Steps 2 and 3
-// write into web/ios, which this branch does not touch: until they are done the app's launch screen is still the
-// garden's image (first-screen-lock.json «welcome-island-140».launch).
+// done too (the coordinator, 21 Dec): the two launch images drawn again came out byte for byte B8's prepared ones, and
+// flip-launch.py wrote them into web/ios, the garden's kept as `previous` (first-screen-lock.json «welcome-island-140».launch).
 export type WelcomeDesign = 'premium' | 'b5' | 'flower'
 
 /** The design drawn when VITE_WELCOME_DESIGN names none. The flower arch since Talal's word of 15 December 10:45 on it

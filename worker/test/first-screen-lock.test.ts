@@ -30,7 +30,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
   'welcome-label-140'?: { approval: string; approvedBy: string; relay: string[]; date: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; rendered: string; kept: string }
   'welcome-flower-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; launch: { prepared: Record<'@3x' | '@2x', string>; made: string; shipped: string }; rendered: string; kept: string }
-  'welcome-island-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; diff: Record<string, { changed: number; total: number; where?: string } | string>; launch: { shipped: string; isle: string }; rendered: string; kept: string }
+  'welcome-island-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; diff: Record<string, { changed: number; total: number; where?: string } | string>; launch: { file: string; sha256: string; file2x: string; sha256_2x: string; edge: string; previous: string; made: string; shipped: string; isle: string; jump: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -272,7 +272,8 @@ describe('the first screens are locked to their approved references', () => {
     expect(a.previous).toEqual(LOCK['welcome-premium-140']!.files)
     for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
     expect(a.launch.file).toBe(LOCK['welcome-premium-140']!.launch.file)
-    expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', a.launch.file))).digest('hex')).toBe(a.launch.sha256)
+    // its launch image was taken again by the island (welcome-island-140): B7's fingerprint is that entry's previous
+    expect(LOCK['welcome-island-140']!.launch.previous).toBe(a.launch.sha256)
     expect(a.launch.previous).toBe(LOCK['welcome-premium-140']!.launch.sha256)
     // nothing else changed
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
@@ -332,7 +333,10 @@ describe('the first screens are locked to their approved references', () => {
     // the default's welcome references B8's label's (welcome-label-140), its launch image B7's untouched
     const b7 = LOCK['welcome-cloud-140']!
     for (const [f, hash] of Object.entries(LOCK['welcome-label-140']!.files)) expect(LOCK.files[f], f).toBe(hash)
-    expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', b7.launch.file))).digest('hex')).toBe(b7.launch.sha256)
+    // B7's launch image stood until the island shipped B8's prepared ones (welcome-island-140)
+    expect(LOCK['welcome-island-140']!.launch.previous).toBe(b7.launch.sha256)
+    expect(LOCK['welcome-island-140']!.launch.sha256).toBe(a.launch.prepared['@3x'])
+    expect(LOCK['welcome-island-140']!.launch.sha256_2x).toBe(a.launch.prepared['@2x'])
     expect(Object.keys(a.launch.prepared).sort()).toEqual(['@2x', '@3x'])
     expect(a.launch.made).toMatch(/--top chain/)
     expect(a.launch.shipped).toMatch(/DEFAULT_DESIGN = 'flower'/)
@@ -381,7 +385,16 @@ describe('the first screens are locked to their approved references', () => {
       expect(LOCK['welcome-flower-140']!.files[f], f).toBe(hash)
       expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
     }
-    expect(a.launch.shipped).toMatch(/web\/ios/)
+    // the launch image the flower arch's: B8's prepared images, shipped, B7's kept as previous
+    const sha = (f: string) => crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', f))).digest('hex')
+    expect(a.launch.file).toBe(LOCK['welcome-cloud-140']!.launch.file)
+    expect(sha(a.launch.file)).toBe(a.launch.sha256)
+    expect(sha(a.launch.file2x)).toBe(a.launch.sha256_2x)
+    expect(sha('web/ios/App/App/Assets.xcassets/LaunchWelcomeEdge.imageset/launch-edge.png')).toBe(a.launch.edge)
+    expect([a.launch.sha256, a.launch.sha256_2x]).toEqual([LOCK['welcome-flower-140']!.launch.prepared['@3x'], LOCK['welcome-flower-140']!.launch.prepared['@2x']])
+    expect(a.launch.previous).toBe(LOCK['welcome-cloud-140']!.launch.sha256)
+    expect(a.launch.shipped).toMatch(/^Yes/)
+    expect(a.launch.jump).toMatch(/is 0,0 on the 17 Pro Max/)
     // nothing else changed: the language picker, «يومك» and the garden's welcome as the lines before left them
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')

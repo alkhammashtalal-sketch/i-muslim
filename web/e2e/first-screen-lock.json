@@ -440,8 +440,16 @@
       "defaultBefore": "The default welcome against the garden's references, for information: 16 Pro Max 416,676 of 420,640 pixels, SE 248,438 of 250,125 (the whole painting changes)"
     },
     "launch": {
-      "shipped": "Not yet: LaunchWelcomeFull keeps welcome-cloud-140's (premium) image, because flip-launch.py (B8 steps 2-3) writes into web/ios and this branch leaves web/ios untouched; the coordinator's word is awaited.",
-      "isle": "Nothing of the island's sky or frame is in a launch image: .wl-isle is hidden by launch-image.mjs and fades in after .wl-drawn, so B8's prepared images (welcome-flower-140.launch.prepared) stand."
+      "file": "web/ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png",
+      "sha256": "8b035d1a0652eac23c514ee8b18aaa9f85b926c5eb6cfae55a8b1383d0e3d2ba",
+      "file2x": "web/ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@2x.png",
+      "sha256_2x": "e05a6b7b88aa5bb0c872ab02727673a0c907a811d091e1bc6276edb242429bb5",
+      "edge": "a79385656bccd61a77ed16bf4445e3795968fe3b6c746c41a5ab16e98adc812a",
+      "previous": "833d72828fce1838ba079f2211528d456c8bc49618cf1791394f94135b190db5",
+      "made": "web/scripts/launch-image.mjs <https static server of build:native of welcome-island-140 (c1e84c21b)> --top chain (@3x) and --top rosette (@2x), WebKit, the app's CSP in force: both byte for byte B8's prepared images (welcome-flower-140.launch.prepared); then design/welcome-flower/flip-launch.py web <@3x> <@2x> web/public/art/welcome-flower-edge.webp (the coordinator, 21 Dec: «make the change; this is iOS work, where web/ios is allowed»).",
+      "shipped": "Yes: LaunchWelcomeFull is the flower arch (chain @3x, rosette @2x), with LaunchWelcomeEdge behind it; the garden's image (welcome-cloud-140's) is `previous`. web/ios differs from ramadan-148 by the launch assets alone.",
+      "isle": "Nothing of the island's sky or frame is in a launch image: .wl-isle is hidden by launch-image.mjs and fades in after .wl-drawn.",
+      "jump": "Simulator, a clean install in Arabic, screenshots as fast as simctl takes them (after-island/jump/): the last launch frame against the welcome settled, the best shift of the cloud, the ring and the trees found by search over ±6 px is 0,0 on the 17 Pro Max (iOS 26.3) and the SE (iOS 18.1): no jump. What differs is what the launch image leaves out (the sky and frame, the language, the label, «ابدأ») and the ayah's text, which desktop WebKit draws heavier than the phone (as in B7's and B8's images); on the SE the painting's resampling too (mean 4 of 255)."
     },
     "rendered": "build:native (flower, the default) of welcome-island-140 after the merge of ramadan-148 (25f8d2349), vite preview --mode native, CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --workers=1 (Chrome), 15 passed, 21 Dec 2026; then --update-snapshots=all to count the pixels, every reference put back.",
     "kept": "The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) keep their hashes and pass unchanged; the garden's welcome references (welcome-16promax, welcome-se) stay as welcome-label-140 left them."
