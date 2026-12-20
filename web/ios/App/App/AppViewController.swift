@@ -1,5 +1,6 @@
 import UIKit
 import Capacitor
+import WebKit
 
 // The app's view controller: Capacitor's own, through its documented subclass point (capacitorjs.com/docs/ios/viewcontroller;
 // SceneDelegate makes it the window's root). One change: until the first page paints, the web view shows the launch screen's sky
@@ -79,6 +80,85 @@ class AppViewController: CAPBridgeViewController {
         let centre = NotificationCenter.default
         centre.addObserver(self, selector: #selector(pageColourBehind), name: UIScene.willDeactivateNotification, object: nil)
         centre.addObserver(self, selector: #selector(launchSkyBack), name: UIScene.didActivateNotification, object: nil)
+        // When iOS ends the page's process (Talal 16 Dec §1.3, below): Capacitor's own handler still runs, after ours.
+        if let webView, let capacitors = webView.navigationDelegate {
+            let watch = PageProcessWatch(inner: capacitors) { [weak self] in self?.pageProcessEnded() }
+            pageWatch = watch
+            webView.navigationDelegate = watch
+        }
+        #if DEBUG
+        // The memory gate's layer count (scripts/ios-memory-gate.sh, web/src/thumbs-probe.ts): simulator builds only.
+        webView?.configuration.userContentController.add(LayerCount(view: webView), name: "muslimLayers")
+        #endif
+    }
+
+    // MARK: When the page's process ends (Talal 16 Dec, relay/w1/topics/talal-1216-review.md §1.3)
+    // iOS may end WebKit's web content process (its memory, or while the app is away). Capacitor then logs «WebView process
+    // terminated» and loads the page again from nothing: the reader saw a blue frame, a blank paper, the bars alone, and the
+    // home page where the settings had been. Now, as the process ends:
+    //   - the launch screen covers the page until the page says it has drawn again (window.__muslimDrawn, set by
+    //     web/src/native/page-resume.ts once the last screen is back), or pageCoverMax at the most;
+    //   - the page is told that this load follows an ended process (window.__muslimPageEnded, this run's count, by a script
+    //     that runs before the page's own), and it puts back the route, the open sheet and the scroll it had kept;
+    //   - the event is counted on this iPhone only (UserDefaults, pageEndedKey: the count and the last ten times), never
+    //     sent anywhere.
+    private static let pageEndedKey = "muslim.diag.pageProcessEnded"
+    private static let pageCoverMax = 8.0
+    private static let pagePoll = 0.15
+    private var pageWatch: PageProcessWatch?
+    private var pageEnded = 0
+    private var cover: UIView?
+
+    private func pageProcessEnded() {
+        pageEnded += 1
+        let defaults = UserDefaults.standard
+        var diag = defaults.dictionary(forKey: AppViewController.pageEndedKey) ?? [:]
+        let count = (diag["count"] as? Int ?? 0) + 1
+        var times = diag["times"] as? [Double] ?? []
+        times.append(Date().timeIntervalSince1970)
+        diag["count"] = count
+        diag["times"] = Array(times.suffix(10))
+        defaults.set(diag, forKey: AppViewController.pageEndedKey)
+        print("⚡️  muslim: the page's process ended (\(pageEnded) this run, \(count) on this iPhone); the launch screen covers the reload")
+        webView?.configuration.userContentController.addUserScript(
+            WKUserScript(source: "window.__muslimPageEnded = \(pageEnded)", injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        showCover()
+        waitForDrawn(turn: pageEnded, since: Date())
+    }
+
+    private func showCover() {
+        guard cover == nil, let host = webView else { return }
+        let launch = UIStoryboard(name: "LaunchScreen", bundle: nil).instantiateInitialViewController()?.view
+            ?? { let v = UIView(); v.backgroundColor = UIColor(named: "LaunchSky") ?? .systemBackground; return v }()
+        launch.frame = host.bounds
+        launch.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        launch.isUserInteractionEnabled = true // nothing under it is touched while it shows
+        host.addSubview(launch)
+        cover = launch
+    }
+
+    private func waitForDrawn(turn: Int, since: Date) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.pagePoll) { [weak self] in
+            guard let self, self.pageEnded == turn, let webView = self.webView else { return }
+            webView.evaluateJavaScript("window.__muslimDrawn === true") { [weak self] value, _ in
+                guard let self, self.pageEnded == turn else { return }
+                let drawn = (value as? Bool) == true
+                guard drawn || Date().timeIntervalSince(since) >= AppViewController.pageCoverMax else {
+                    return self.waitForDrawn(turn: turn, since: since)
+                }
+                self.hideCover()
+            }
+        }
+    }
+
+    private func hideCover() {
+        guard let launch = cover else { return }
+        cover = nil
+        // the frame drawn reaches the screen first; the cover goes in the motion's 200 ms (none with Reduce Motion)
+        let still = UIAccessibility.isReduceMotionEnabled
+        UIView.animate(withDuration: still ? 0 : 0.2, delay: 0.05, options: [.curveEaseOut], animations: { launch.alpha = 0 }) { _ in
+            launch.removeFromSuperview()
+        }
     }
 
     // The launch sky is for the launch: until the first page paints (above). The soak of add-on 0072-add252 §1 found it
@@ -156,3 +236,52 @@ class AppViewController: CAPBridgeViewController {
         return UIColor(red: r / 255, green: g / 255, blue: b / 255, alpha: a)
     }
 }
+
+/// Capacitor's navigation delegate, in front of which this one stands: every call goes on to it (forwarding), and the end of
+/// the page's process is told to the app first (AppViewController.pageProcessEnded), before Capacitor reloads the page.
+final class PageProcessWatch: NSObject, WKNavigationDelegate {
+    private let inner: WKNavigationDelegate
+    private let ended: () -> Void
+    init(inner: WKNavigationDelegate, ended: @escaping () -> Void) {
+        self.inner = inner
+        self.ended = ended
+    }
+    func webViewWebContentProcessDidTerminate(_ webView: WKWebView) {
+        ended()
+        inner.webViewWebContentProcessDidTerminate?(webView)
+    }
+    override func responds(to aSelector: Selector!) -> Bool {
+        if aSelector == #selector(WKNavigationDelegate.webViewWebContentProcessDidTerminate(_:)) { return true }
+        return super.responds(to: aSelector) || inner.responds(to: aSelector)
+    }
+    override func forwardingTarget(for aSelector: Selector!) -> Any? {
+        inner.responds(to: aSelector) ? inner : super.forwardingTarget(for: aSelector)
+    }
+}
+
+#if DEBUG
+/// The memory gate's measure of the page's layers (debug builds only): the page posts a mark, and every layer under the
+/// web view that holds a picture (its backing store, as UI-side compositing mirrors WebKit's layers here) is counted with
+/// its area in device pixels; printed as «LAYERS <mark> {…}» for scripts/ios-memory-gate.sh.
+final class LayerCount: NSObject, WKScriptMessageHandler {
+    private weak var view: UIView?
+    init(view: UIView?) { self.view = view }
+    func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
+        guard let root = view?.layer else { return }
+        var layers = 0, backed = 0
+        var pixels = 0.0
+        func walk(_ l: CALayer) {
+            layers += 1
+            if l.contents != nil {
+                backed += 1
+                let s = l.contentsScale
+                pixels += Double(l.bounds.width * s) * Double(l.bounds.height * s)
+            }
+            l.sublayers?.forEach(walk)
+        }
+        walk(root)
+        let mb = Int((pixels * 4 / 1_048_576).rounded())
+        print("LAYERS \(message.body) {\"layers\":\(layers),\"backed\":\(backed),\"mb\":\(mb)}")
+    }
+}
+#endif
