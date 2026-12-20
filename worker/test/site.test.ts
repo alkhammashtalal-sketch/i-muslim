@@ -139,8 +139,9 @@ describe('the pages', () => {
     expect(resolve('/privacy.html')).toEqual({ redirect: '/privacy' })
     expect(resolve('/_headers')).toEqual({ notFound: true })
     expect(resolve('/_redirects')).toEqual({ notFound: true })
-    // /get lands on the home page; /en/ is the English home, /en goes there.
-    expect(land('/get')).toEqual({ file: path.join(PUBLIC, 'index.html') })
+    // /get and /app are their own pages, which assets/route.js sends a phone on from (20 Dec); /en/ is the English home, /en goes there.
+    expect(land('/get')).toEqual({ file: path.join(PUBLIC, 'get.html') })
+    expect(land('/app')).toEqual({ file: path.join(PUBLIC, 'app.html') })
     expect(land('/en/')).toEqual({ file: path.join(PUBLIC, 'en/index.html') })
     expect(land('/en')).toEqual({ redirect: '/en/' })
   })
@@ -204,15 +205,16 @@ describe('the pages', () => {
 
   it('the store buttons: App Store first with its link, then the Play Store from site/src/stores.js (add-on 0072-add81 §2.2)', () => {
     expect(SITE_APP_STORE_URL).toBe(APP_STORE_URL)
-    // The home page (add209): the App Store, the web, then the Play Store's pill, «قيد الاختبار» until it opens.
+    // The home page: the App Store, then the Play Store next to it (a link, no «قيد الاختبار» mark since 20 Dec), then the web.
     const home = read(HOME)
     const a = home.indexOf(`<a class="store" href="${APP_STORE_URL}"`)
     const w = home.indexOf('<a class="store web" data-web ')
-    const p = home.indexOf('<span class="store off" id="playPill" aria-disabled="true">')
+    const p = home.indexOf(`<a class="store" href="${SITE_PLAY_STORE_URL}"`)
+    expect(home).not.toMatch(/store off|playPill|playrow|playRow/)
     expect(a).toBeGreaterThan(0)
-    expect(w).toBeGreaterThan(a)
-    expect(p).toBeGreaterThan(w)
-    if (SITE_PLAY_STORE_URL === null) expect(home).not.toMatch(/play\.google\.com/)
+    expect(p).toBeGreaterThan(a)
+    expect(w).toBeGreaterThan(p)
+    expect(SITE_PLAY_STORE_URL).toBe('https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim')
     // The old download pages, left in place.
     for (const file of ['get.html', 'en/get.html']) {
       const html = read(file)
@@ -221,12 +223,11 @@ describe('the pages', () => {
       const tags = html.match(/<(a|span)\b[^>]*data-store="[^"]+"[^>]*>/g) ?? []
       expect(tags.map((t) => t.match(/data-store="([^"]+)"/)![1]), file).toEqual(['app-store', 'google-play'])
       expect(tags[0]).toBe(`<a class="btn btn-primary" data-store="app-store" href="${APP_STORE_URL}" rel="noopener noreferrer">`)
-      // The Play Store (add-on 0072-add179 §3): until PLAY_STORE_URL is set, a pill with no link, «قيد الاختبار»; then a link.
+      // The Play Store (add-on 0072-add179 §3): a link, the site's own pill, with no «قيد الاختبار» mark.
       expect(html, file).toContain(playButton(lang))
-      if (SITE_PLAY_STORE_URL === null) {
-        expect(tags[1]).not.toMatch(/\shref=/)
-        expect(visibleText(html)).toContain(lang === 'ar' ? 'بلاي ستور: قيد الاختبار' : 'Play Store: in testing')
-      } else expect(tags[1]).toMatch(/href="https:\/\/play\.google\.com\//)
+      expect(tags[1]).toMatch(/href="https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.alkhammashtalal\.imuslim"/)
+      expect(visibleText(html)).not.toMatch(/قيد الاختبار|in testing/i)
+      expect(html).toContain('<script src="/assets/route.js" defer></script>')
       // No hidden store button is left on any page.
       expect(html).not.toMatch(/data-store="[^"]+"[^>]*\shidden\b/)
     }
@@ -382,7 +383,7 @@ describe('the home page of add-on 0072-add209 (index.html, tour.css, app.js, i18
     // The only other addresses are links a visitor follows (never loaded): this site, the web app on next, the App
     // Store, and WhatsApp's share link; and the structured data's vocabulary, a name, never fetched.
     const hosts = new Set([...`${html}\n${js}`.matchAll(/https?:\/\/[^/"'\s)<>\\]+/g)].map((m) => m[0]))
-    expect([...hosts].sort()).toEqual([SITE_ORIGIN, NEXT.slice(0, -1), 'https://apps.apple.com', 'https://wa.me', 'https://schema.org'].sort())
+    expect([...hosts].sort()).toEqual([SITE_ORIGIN, NEXT.slice(0, -1), 'https://apps.apple.com', 'https://play.google.com', 'https://wa.me', 'https://schema.org'].sort())
   })
 
   it('no dark mode, the name «مسلم», and the internal identifier never shown as text (CLAUDE.md §8)', () => {
@@ -393,14 +394,13 @@ describe('the home page of add-on 0072-add209 (index.html, tour.css, app.js, i18
 })
 
 describe('public/_redirects (add-on 0072-add209 §3; add-on 0072-add277 ج11)', () => {
-  it('exactly one rule: /get to the home page (every printed QR code), 302; /en/ is the English home again', () => {
-    expect(read('_redirects')).toBe('/get / 302\n')
+  it('no rule at all since 20 Dec: /get and /app are pages (assets/route.js sends a phone to its store); /en/ is the English home', () => {
+    expect(read('_redirects').split('\n').filter((l) => l.trim() && !l.startsWith('#'))).toEqual([])
     const at = (p: string) => redirectOf(REDIRECTS, new URL(p, SITE_ORIGIN))
-    expect(at('/get')).toEqual({ status: 302, location: '/' })
+    expect(at('/get')).toBeNull()
+    expect(at('/app')).toBeNull()
     expect(at('/en/')).toBeNull()
     expect(at('/en')).toBeNull()
-    // A query on /get is carried to the page, as Cloudflare does when the target has none.
-    expect(at('/get?lang=en')).toEqual({ status: 302, location: '/?lang=en' })
     // Nothing else moves: the English privacy and support pages stay where the App Store listing points.
     for (const p of ['/', '/privacy', '/support', '/en/privacy', '/en/support', '/en/get', '/i18n/fr.json']) expect(at(p), p).toBeNull()
   })
@@ -760,13 +760,14 @@ describe('the link preview and the app link (add-on 0072-add285, Talal 4 Dec 23:
     expect(sha('assets/icon-192.png')).toBe('85d4629d22e6c90f43e7c2ee9cb5500fc3f189d77936adf683c45c7fd7b6febb')
     expect(sha('assets/apple-touch-icon.png')).toBe('cc5f5703cb4753be194f26173e5d97a57e447548eeee464fbdd38ac9df788e0a')
   })
-  it('/app goes straight to the App Store by a meta refresh, no script, with a visible button; /get is unchanged', () => {
+  it('/app sends an iPhone to the App Store and a phone with the Play Store to it by assets/route.js, no meta refresh, and shows both buttons to the rest', () => {
     const h = read('app.html')
     expect(h).toContain('<title>حمّل تطبيق مسلم</title>')
-    expect(h).toContain('<meta http-equiv="refresh" content="0; url=https://apps.apple.com/app/id6822315551">')
-    expect(h).not.toMatch(/<script\b/)
+    expect(h).not.toMatch(/http-equiv="refresh"/i)
+    expect(h.match(/<script\b[^>]*>/g)).toEqual(['<script src="/assets/route.js" defer>'])
     expect(h).not.toMatch(/\sstyle=|\son[a-z]+=/)
-    expect(h).toContain('<a class="btn btn-primary" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">افتح في آب ستور</a>')
-    expect(read('_redirects')).toMatch(/^\/get \/ 302$/m)
+    expect(h).toContain('<a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">افتح في آب ستور</a>')
+    expect(h).toContain('<a class="btn" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim" rel="noopener noreferrer">افتح في بلاي ستور</a>')
+    expect(read('_redirects')).not.toMatch(/^\/get /m)
   })
 })

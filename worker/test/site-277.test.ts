@@ -34,9 +34,9 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
     // the site's own list of full languages is the app's
     const js = fs.readFileSync(path.join(PUBLIC, 'app.js'), 'utf8')
     expect(JSON.parse(js.match(/var FULL = (\[[^\]]+\]);/)![1])).toEqual([...INTERFACE_LANGS])
-    // the Play Store: «قيد الاختبار» until its one switch is set
-    expect(facts.play).toBeNull()
-    expect(fs.existsSync(path.join(PUBLIC, 'img/qr-play.svg'))).toBe(false)
+    // the Play Store: its one switch is set (20 Dec), so the facts carry the listing link and its QR code is written
+    expect(facts.play).toBe('https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim')
+    expect(fs.existsSync(path.join(PUBLIC, 'img/qr-play.svg'))).toBe(true)
   })
 
   it('the clips are the app’s files byte for byte, each approved in its manifest, short (under 30 s)', () => {

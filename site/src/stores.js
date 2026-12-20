@@ -9,7 +9,7 @@
 //
 // The store is named «بلاي ستور» / «Play Store», never «Google Play» or «جوجل بلاي», and its button is the site's own
 // pill, as the App Store's, never Google's badge (add-on 0072-add179 §3; worker/test/play-store-0072-add179.test.ts).
-export const PLAY_STORE_URL = null
+export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim'
 
 /** The App Store page of the app (id6822315551), as web/src/native/share-text.ts APP_STORE_URL. */
 export const APP_STORE_URL = 'https://apps.apple.com/app/id6822315551'

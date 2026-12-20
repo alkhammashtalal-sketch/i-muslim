@@ -17,7 +17,7 @@
 //                       description, preview (og:*, img/og/<code>.jpg), hreflang, the fonts it needs first, the
 //                       structured data (SoftwareApplication, no rating and no count), and its texts already written.
 //   sitemap.xml         the 32 pages.
-//   img/qr-play.svg     the Play Store's QR code, only once its link is set.
+//   img/qr-play.svg     the Play Store's QR code, from the link in site/src/site-config.json.
 import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
@@ -77,6 +77,7 @@ function merge(a, b) {
 export async function build() {
   const F = await appFacts()
   const cfg = json('site/src/site-config.json')
+  if (!cfg.playStoreUrl) throw new Error('site/src/site-config.json: playStoreUrl is empty; the home page shows the Play Store button and its QR code beside the App Store (20 Dec)')
   const S = json('site/src/strings-277.json')
   const files = {}
   // audio: the clips, byte for byte
@@ -154,6 +155,7 @@ export async function build() {
     }
     const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
     let html = tpl
+      .replaceAll('{{play_url}}', cfg.playStoreUrl)
       .replace('{{lang}}', code)
       .replace('{{dir}}', RTL.has(code) ? 'rtl' : 'ltr')
       .replaceAll('{{title}}', esc(fmt(v('title'))))
@@ -186,7 +188,7 @@ export async function build() {
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
     F.langs.map((c) => `  <url><loc>${urlOf(c)}</loc>${F.langs.map((o) => `<xhtml:link rel="alternate" hreflang="${o}" href="${urlOf(o)}"/>`).join('')}</url>`).join('\n') +
     '\n</urlset>\n'
-  if (cfg.playStoreUrl) {
+  {
     const { qrSvg } = await import(pathToFileURL(path.join(ROOT, 'scripts/qr/make-site-qr.mjs')).href)
     files['img/qr-play.svg'] = await qrSvg(cfg.playStoreUrl)
   }
