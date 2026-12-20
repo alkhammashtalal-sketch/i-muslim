@@ -22,6 +22,8 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
   // Release safety (ج)4 (Talal 7 Dec 11:29, relay/w1/topics/release-safety.md): a warning when the log holds an alert
   // delivered more than two minutes after its time (iPhone only, read from the log on the phone).
   const [late, setLate] = useState(0)
+  // «الأذان القادم» (Talal 20 Dec 16:00, relay/w1/talal-1220-adhan.md): one read-only line, iPhone only (adhan-next.ts).
+  const [next, setNext] = useState<string | null>(null)
   const os = platform()
 
   const read = useCallback(async () => {
@@ -32,6 +34,7 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
     if (platform() === 'ios') {
       const l = await import('./alert-plan-ios').then((m) => m.lateAlerts()).catch(() => null)
       setLate(l?.count ?? 0)
+      setNext(await d.readNext(lang).catch(() => null))
     }
     setBusy(false)
   }, [lang])
@@ -108,6 +111,16 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
             <span className="adhan-check-sub">{c.lateHint}</span>
           </span>
         </p>
+      )}
+      {os === 'ios' && next && (
+        <div className="row" data-testid="adhan-check-next">
+          <span className="adhan-check-text">
+            <span>{c.nextRow}</span>
+            <span className="adhan-check-sub" data-testid="adhan-check-next-line">
+              {next}
+            </span>
+          </span>
+        </div>
       )}
       {os === 'ios' && (
         <div className="row adhan-check-log" data-testid="adhan-check-log">

@@ -216,7 +216,10 @@ export function AskCard({
     // Its ink in the box's middle, by moving the text within the same height (add-on 0072-add286 §3: on one line, and on
     // two or three as well, where build 40 left the lines low): the first line's letters make the top, the last line's
     // the bottom, each line as the box wraps it (the words laid on the content width, as the browser breaks them).
-    const pt = parseFloat(cs.paddingTop)
+    // A look may keep room above the line for its font's marks (talal-1216: Amiri's hamza and «الله» rose past the box),
+    // pulled up by as much margin (`--ask-ink-room: 1`): that room is not the box's, so the text sits where it did
+    const room = cs.getPropertyValue('--ask-ink-room').trim() === '1' ? Math.max(0, -parseFloat(cs.marginTop)) : 0
+    const pt = parseFloat(cs.paddingTop) - room
     const pb = parseFloat(cs.paddingBottom)
     const lh = parseFloat(cs.lineHeight)
     const n = lh ? Math.max(1, Math.round((Math.min(h, box) - pt - pb) / lh)) : 1
@@ -246,6 +249,10 @@ export function AskCard({
         // capsule is the form's), and WebKit leaves a textarea's placeholder where it was when only its padding changes
         // (the simulator: «Écrivez votre question» stayed 2.7 px high while typed text moved).
         if (Math.abs(k) >= 0.05) el.style.translate = `0 ${-k}px`
+      } else if (room) {
+        // as without the room, where a negative padding is dropped: the room, and what is left of the move above it
+        el.style.paddingTop = `${room + Math.max(0, pt - k)}px`
+        el.style.paddingBottom = `${pb + k}px`
       } else {
         el.style.paddingTop = `${pt - k}px`
         el.style.paddingBottom = `${pb + k}px`

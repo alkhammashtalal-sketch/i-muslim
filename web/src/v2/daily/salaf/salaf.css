@@ -78,6 +78,14 @@
 .sl-share {
   margin: 0 0 6px;
 }
+/* talal-1216 §7 rule 3: «شارك» and the cards button touched (no space between them in the markup, and none between
+ * their lines when they wrap at 320): 8 px apart either way, centred as the line was */
+.sl-share.has-two {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
 .sl-share-btn {
   display: inline-flex;
   align-items: center;

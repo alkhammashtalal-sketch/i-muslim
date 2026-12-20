@@ -1,5 +1,5 @@
-/* «السماء» and «السماء المرسومة» (add-ons 0072-add220 §4, add223, add226 §1): every rule under .sf-*, .sfd-*, .sky-full
- * or :root[data-look='sky'|'drawn'], in the sky's lazy chunk only. Sizes and colours from
+/* «السماء» and «النجوم» (add-ons 0072-add220 §4, add223): every rule under .sf-*, .sky-full
+ * or :root[data-look='sky'], in the sky's lazy chunk only («السماء المرسومة»'s rules removed with it, 16 December). Sizes and colours from
  * relay/w1/home-design/tools/build.py (the date block, .scrim, .scrim-rain, .glass, .sh) and Drawn.dc.html.
  * Motion: transform and opacity only, stepped to 30 frames a second; clouds at most 2.5 px/s; none with reduced motion,
  * none off screen or at rest (.is-paused). */
@@ -288,54 +288,6 @@
   background: linear-gradient(180deg, rgba(10, 16, 32, 0), #0a1020 70%);
 }
 
-/* ---- «السماء المرسومة» (Drawn.dc.html, as drawn) */
-.sfd-sky {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, #2c4a7e 0%, #4a6a9c 30%, #5a78a6 45%, #c9a27a 74%, #ebd3a6 88%, var(--bg, #f1e6cc) 100%);
-}
-.sfd-sun {
-  position: absolute;
-  top: 280px;
-  left: 40px;
-  width: 74px;
-  height: 74px;
-  border-radius: 50%;
-  background: radial-gradient(circle, #fff4d6 0, #f6d58c 45%, #e7b45f 70%, rgba(231, 180, 95, 0) 72%);
-  box-shadow: 0 0 60px 26px rgba(246, 206, 130, 0.45);
-}
-[dir='ltr'] .sfd-sun {
-  left: auto;
-  right: 40px;
-}
-.sfd-cloud {
-  position: absolute;
-  height: 44px;
-  border-radius: 44px;
-  background:
-    radial-gradient(ellipse at 30% 60%, rgba(255, 248, 236, 0.95) 0 32%, transparent 33%),
-    radial-gradient(ellipse at 55% 40%, rgba(255, 248, 236, 0.95) 0 38%, transparent 39%),
-    radial-gradient(ellipse at 78% 62%, rgba(255, 248, 236, 0.9) 0 30%, transparent 31%);
-  filter: drop-shadow(0 6px 8px rgba(120, 90, 60, 0.18));
-}
-.sfd-cloud.c1 {
-  top: 70px;
-  left: 250px;
-  width: 150px;
-}
-.sfd-cloud.c2 {
-  top: 330px;
-  left: 280px;
-  width: 120px;
-  opacity: 0.85;
-}
-.sfd-cloud.c3 {
-  top: 360px;
-  left: -20px;
-  width: 170px;
-  opacity: 0.75;
-}
-
 /* ---- the section in the page's flow: the date block, centred (add220 §4's fonts and sizes) */
 .sky-full {
   position: relative;
@@ -558,8 +510,7 @@
   outline-offset: 3px;
 }
 /* the header's wordmark at the boards' size (build.py: Amiri 700, 34 px, line-height 1; decision 265 (أ) §5) */
-:root[data-look='sky'] .topbar.v2 .v2-brand,
-:root[data-look='drawn'] .topbar.v2 .v2-brand {
+:root[data-look='sky'] .topbar.v2 .v2-brand {
   font-size: 2.125rem;
 }
 /* the occasion named once: in the sky's pill, not again under the ask card (decision 265 (أ) §5) */
@@ -573,13 +524,11 @@
   text-shadow: 0 1px 2px rgba(15, 35, 80, 0.3), 0 2px 14px rgba(15, 35, 80, 0.35);
 }
 /* the next prayer's line under the sky: ivory and opaque (as the instruments' looks, add-on 0072-add138 §8) */
-:root[data-look='sky'] .dt-nextline,
-:root[data-look='drawn'] .dt-nextline {
+:root[data-look='sky'] .dt-nextline {
   background: #f8f2e4;
   border-color: rgba(176, 138, 62, 0.75);
 }
-:root[data-look='sky'] .dt-nextline-sub,
-:root[data-look='drawn'] .dt-nextline-sub {
+:root[data-look='sky'] .dt-nextline-sub {
   color: #5d4f3a;
 }
 /* Latin, Bengali or Devanagari digits fall back to Plex, whose figures stand taller than Amiri's: a lighter weight and
@@ -684,19 +633,12 @@
 
 /* ---- the header over the sky: the glass buttons (build.py .glass), the light ink */
 :root[data-look='sky'][data-look-ink='light'] .topbar.v2 .v2-lang-pill,
-:root[data-look='sky'][data-look-ink='light'] .topbar.v2 .v2-icon-btn,
-:root[data-look='drawn'] .topbar.v2 .v2-lang-pill,
-:root[data-look='drawn'] .topbar.v2 .v2-icon-btn {
+:root[data-look='sky'][data-look-ink='light'] .topbar.v2 .v2-icon-btn {
   background: rgba(20, 36, 70, 0.32);
   border-color: rgba(255, 255, 255, 0.5);
   color: #fff;
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
-}
-:root[data-look='drawn'] .v2-brand,
-:root[data-look='drawn'] .v2-brand .wordmark {
-  color: #f7f1e3;
-  text-shadow: 0 1px 8px rgba(5, 10, 30, 0.5);
 }
 :root[data-look='sky'][data-look-ink='dark'] .v2-brand,
 :root[data-look='sky'][data-look-ink='dark'] .v2-brand .wordmark {
@@ -798,8 +740,7 @@
  *      frame, padding 22 × 26, the label 600 14 #77581c, the note 13 #5f5242, the question Amiri 26 #6b5a45, «اسأل الآن»
  *      48 px navy with its gold edge, the round buttons 48 px with a gold edge on the paper. Under the two sky looks
  *      only; the voice conversation's button and the dots stay (the board has neither: kept, not removed). */
-:root[data-look='sky'] .ask-card,
-:root[data-look='drawn'] .ask-card {
+:root[data-look='sky'] .ask-card {
   --muted: #5f5242;
   --gold-dark: #77581c;
   border: 0;
@@ -807,8 +748,7 @@
   background: #f1e6cc url('/art/paper.png') center / 320px;
   box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18), 0 18px 34px -20px rgba(20, 28, 60, 0.55);
 }
-:root[data-look='sky'] .ask-card::after,
-:root[data-look='drawn'] .ask-card::after {
+:root[data-look='sky'] .ask-card::after {
   content: '';
   position: absolute;
   inset: 6px;
@@ -816,36 +756,37 @@
   border-radius: 22px;
   pointer-events: none;
 }
-:root[data-look='sky'] .ask-card:focus-within,
-:root[data-look='drawn'] .ask-card:focus-within {
+:root[data-look='sky'] .ask-card:focus-within {
   box-shadow: 0 0 0 2px var(--focus), 0 18px 34px -20px rgba(20, 28, 60, 0.55);
 }
-:root[data-look='sky'] .ask-card form,
-:root[data-look='drawn'] .ask-card form {
+:root[data-look='sky'] .ask-card form {
   position: relative;
   z-index: 1;
   padding: 22px 26px;
 }
-:root[data-look='sky'] .ask-label,
-:root[data-look='drawn'] .ask-label {
+:root[data-look='sky'] .ask-label {
   font-size: 0.875rem;
   font-weight: 600;
 }
-:root[data-look='sky'] .ask-card textarea,
-:root[data-look='drawn'] .ask-card textarea {
+:root[data-look='sky'] .ask-card textarea {
   font-family: var(--font-text);
   font-size: 1.625rem;
   font-weight: 400;
   line-height: 1.5;
   color: #2a1e14;
+  /* talal-1216 review: room for Amiri's marks over the line (the hamza +0.4 px and «الله» +2.4 px were cut, a tanwin
+   * over a lam 6 px); the margin and the least height moved by as much, and AskCard's fit leaves that room out
+   * (--ask-ink-room), so the text and the card stay where they were (the first screen is locked) */
+  --ask-ink-room: 1;
+  min-height: calc(2.75rem + 0.4em);
+  margin-top: -0.4em;
+  padding-top: 0.4em;
 }
-:root[data-look='sky'] .ask-card textarea::placeholder,
-:root[data-look='drawn'] .ask-card textarea::placeholder {
+:root[data-look='sky'] .ask-card textarea::placeholder {
   color: #6b5a45;
   opacity: 1;
 }
-:root[data-look='sky'] .ask-card .ask-now.send,
-:root[data-look='drawn'] .ask-card .ask-now.send {
+:root[data-look='sky'] .ask-card .ask-now.send {
   min-height: 48px;
   padding: 0 24px;
   gap: 10px;
@@ -856,9 +797,7 @@
   font-weight: 700;
 }
 :root[data-look='sky'] .ask-actions .voice-toggle,
-:root[data-look='sky'] .ask-actions .mic-btn,
-:root[data-look='drawn'] .ask-actions .voice-toggle,
-:root[data-look='drawn'] .ask-actions .mic-btn {
+:root[data-look='sky'] .ask-actions .mic-btn {
   box-shadow: none;
   width: 48px;
   height: 48px;
@@ -867,30 +806,25 @@
   color: #1b3466;
 }
 /* the dots on the paper: the others in the paper's own muted ink, so they stay seen */
-:root[data-look='sky'] .ask-dots span,
-:root[data-look='drawn'] .ask-dots span {
+:root[data-look='sky'] .ask-dots span {
   background: rgba(107, 90, 69, 0.35);
 }
-:root[data-look='sky'] .ask-dots span.is-on,
-:root[data-look='drawn'] .ask-dots span.is-on {
+:root[data-look='sky'] .ask-dots span.is-on {
   background: #13306b;
 }
-:root[data-look='sky'] .ask-actions .voice-toggle.is-on,
-:root[data-look='drawn'] .ask-actions .voice-toggle.is-on {
+:root[data-look='sky'] .ask-actions .voice-toggle.is-on {
   background: #13306b;
   color: #f3ead6;
 }
 
 /* ---- «يومك»'s head (decision 265 (أ) §7): build.py's gold band (band.webp, the board's file) 16 px high above it,
  *      «يومك» Amiri 700 32 px in navy (gold at night, below), and «رتّب» a button: 44 px, a gold edge, its arrows */
-:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-head,
-:root[data-look='drawn'] .sc-shortcuts.is-ringed .sc-head {
+:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-head {
   position: relative;
   margin: 0;
   padding: 40px 16px 6px;
 }
-:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-head::before,
-:root[data-look='drawn'] .sc-shortcuts.is-ringed .sc-head::before {
+:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-head::before {
   content: '';
   position: absolute;
   /* edge to edge of the page on every width (add-on 0072-add247 §2.3, Talal: «مقصوص من الجوانب»): the head stands
@@ -903,8 +837,7 @@
   height: var(--band-h, 16px);
   background: url('/art/band.webp') 0 0 / auto 100% repeat-x;
 }
-:root[data-bleed][data-look='sky'] .scroll.is-home .sc-shortcuts.is-ringed .sc-head::before,
-:root[data-bleed][data-look='drawn'] .scroll.is-home .sc-shortcuts.is-ringed .sc-head::before {
+:root[data-bleed][data-look='sky'] .scroll.is-home .sc-shortcuts.is-ringed .sc-head::before {
   /* on the iPad, from the screen's edge to its edge (Talal's decision 4, 26 November; components/bleed.ts): out past the
    * column by the gaps beside it, the scroll reaching them (app.css); Shortcuts.tsx fits --band-h to that width */
   left: calc(-1 * (var(--sf-bleed, 24px) + var(--bleed-l, 0px)));
@@ -913,16 +846,14 @@
 :root[data-look-night] .sc-shortcuts.is-ringed .sc-head::before {
   opacity: 0.85;
 }
-:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-head h2,
-:root[data-look='drawn'] .sc-shortcuts.is-ringed .sc-head h2 {
+:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-head h2 {
   font-family: var(--font-text);
   font-weight: 700;
   font-size: 2rem;
   line-height: 1.3;
   color: #1b3466;
 }
-:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-arrange,
-:root[data-look='drawn'] .sc-shortcuts.is-ringed .sc-arrange {
+:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-arrange {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -933,8 +864,7 @@
   color: #77581c;
   font-size: 0.875rem;
 }
-:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-arrange::before,
-:root[data-look='drawn'] .sc-shortcuts.is-ringed .sc-arrange::before {
+:root[data-look='sky'] .sc-shortcuts.is-ringed .sc-arrange::before {
   content: '';
   flex: none;
   width: 15px;
@@ -955,8 +885,7 @@
 /* ---- the bottom bar as the Main board draws it (decision 265 (أ) §9): the paper's ivory at 95 % with its gold inset
  *      line, the page in navy with its icon (700 15 px), the others in words alone (600 15 px navy); at night the
  *      same bar, opaque enough that nothing under it shows through */
-:root[data-look='sky'] .v2-nav,
-:root[data-look='drawn'] .v2-nav {
+:root[data-look='sky'] .v2-nav {
   gap: 4px;
   border: 0;
   /* the paper's ivory as glass (add-on 0072-add286 §1): at 72 % over the blurred page, its navy words at 5.2:1 or more
@@ -965,72 +894,59 @@
   box-shadow: inset 0 0 0 1px rgba(167, 127, 51, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 16px 30px -16px rgba(14, 27, 54, 0.6);
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  :root[data-look='sky'] .v2-nav,
-  :root[data-look='drawn'] .v2-nav {
+  :root[data-look='sky'] .v2-nav {
     background: rgba(243, 234, 214, 0.95);
   }
 }
-:root[data-look='sky'] .v2-nav a,
-:root[data-look='drawn'] .v2-nav a {
+:root[data-look='sky'] .v2-nav a {
   min-height: 48px;
   color: #1b3466;
   font-size: 0.9375rem;
   font-weight: 600;
 }
-:root[data-look='sky'] .v2-nav a[aria-current='page'],
-:root[data-look='drawn'] .v2-nav a[aria-current='page'] {
+:root[data-look='sky'] .v2-nav a[aria-current='page'] {
   gap: 8px;
   padding-inline: 22px;
   background: #13306b;
   color: #f3ead6;
   font-weight: 700;
 }
-:root[data-look='sky'] .v2-nav a svg,
-:root[data-look='drawn'] .v2-nav a svg {
+:root[data-look='sky'] .v2-nav a svg {
   display: none;
 }
-:root[data-look='sky'] .v2-nav a[aria-current='page'] svg,
-:root[data-look='drawn'] .v2-nav a[aria-current='page'] svg {
+:root[data-look='sky'] .v2-nav a[aria-current='page'] svg {
   display: block;
 }
 
 /* ---- the foot (decision 265 (أ) §10): build.py's line, 13 px in #5f5242 on the day's page (the instruments' light ink
  *      is for their night alone), and the «i» and the palm 30 px high under it in one colour, navy by day and the
  *      ivory at night; the same sizes at night */
-:root[data-look='sky']:not([data-look-night]) .v2-home .footer-line.home-footer,
-:root[data-look='drawn'] .v2-home .footer-line.home-footer {
+:root[data-look='sky']:not([data-look-night]) .v2-home .footer-line.home-footer {
   color: #5f5242;
 }
-:root[data-look='sky']:not([data-look-night]) .v2-home .footer-marks,
-:root[data-look='drawn'] .v2-home .footer-marks {
+:root[data-look='sky']:not([data-look-night]) .v2-home .footer-marks {
   color: #1b3466;
 }
-:root[data-look='sky'] .v2-home .footer-line.home-footer,
-:root[data-look='drawn'] .v2-home .footer-line.home-footer {
+:root[data-look='sky'] .v2-home .footer-line.home-footer {
   margin-top: 6px;
   font-size: 0.8125rem;
   line-height: 1.5;
 }
-:root[data-look='sky'] .v2-home .footer-marks.marks-welcome,
-:root[data-look='drawn'] .v2-home .footer-marks.marks-welcome {
+:root[data-look='sky'] .v2-home .footer-marks.marks-welcome {
   display: flex;
   gap: 14px;
   margin-top: 12px;
 }
-:root[data-look='sky'] .v2-home .footer-marks .mark,
-:root[data-look='drawn'] .v2-home .footer-marks .mark {
+:root[data-look='sky'] .v2-home .footer-marks .mark {
   height: 30px;
 }
-:root[data-look='sky'] .v2-home .footer-marks .mark-i,
-:root[data-look='drawn'] .v2-home .footer-marks .mark-i {
+:root[data-look='sky'] .v2-home .footer-marks .mark-i {
   width: 9px;
 }
-:root[data-look='sky'] .v2-home .footer-marks .mark-palm,
-:root[data-look='drawn'] .v2-home .footer-marks .mark-palm {
+:root[data-look='sky'] .v2-home .footer-marks .mark-palm {
   width: 25px;
 }
-:root[data-look='sky'] .v2-home .footer-marks .sep,
-:root[data-look='drawn'] .v2-home .footer-marks .sep {
+:root[data-look='sky'] .v2-home .footer-marks .sep {
   display: none;
 }
 

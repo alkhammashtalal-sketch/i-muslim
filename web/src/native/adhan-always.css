@@ -44,8 +44,10 @@
   flex-direction: column;
   overflow-wrap: anywhere;
 }
+/* the sub-line in the muted ink (the independent review, condition 3): --faint gave 2.65:1 on the card (#fff) and 2.41:1
+ * on the paper, under AA; --muted gives 6.18:1 and 5.62:1. The sheet keeps the day's card by night. */
 .adhan-settings .adhan-check-sub {
-  color: var(--faint);
+  color: var(--muted);
   font-size: 0.92em;
 }
 .adhan-settings .adhan-check-fix {

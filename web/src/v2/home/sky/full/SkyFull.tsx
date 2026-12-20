@@ -1,4 +1,4 @@
-// «السماء» and «السماء المرسومة» at the top of the home (add-ons 0072-add220 §4, add221 §2, add223, add226 §1).
+// «السماء» and «النجوم» at the top of the home (add-ons 0072-add220 §4, add221 §2, add223).
 // - The sky behind everything up to the page's top, under the header (portalled into .column, moved with the scroll);
 //   the date block over it in the page's flow, centred, in add220's fonts and sizes, on the veil (build.py's .scrim).
 // - «السماء»: by day the hour's photographed sky, the real cloud layers drifting at 2.5 px/s at most, the NASA Moon lit
@@ -6,7 +6,7 @@
 //   extinction, the hills), stars and the Moon to tap, pinch to zoom; the qibla on the horizon; the Sun half under the
 //   horizon at Maghrib with its pill; the weather's eight skies from weather.ts; rain's streaks and the drops on the
 //   glass; thunder's flash.
-// - «السماء المرسومة»: the earlier drawn sky (Drawn.dc.html), its CSS sun and clouds, under the same date block and veil.
+// - «السماء المرسومة» (the earlier drawn sky, add226 §1) was removed by Talal's word of 16 December (sky/look.ts).
 // - The scroll (add-on 0072-add247 §2.1, Talal: «فيه رعشة … ما في تحرك سموث»): the sky lives inside the page's scrolling
 //   column, which reaches up under the header, so the web view's own scrolling carries it with the cards, on the
 //   compositor, in the same frame. No script moves it any more (it used to follow the scroll event a frame or two late:
@@ -74,8 +74,10 @@ const tempText = (lang: string, c: number) => {
   return (n < 0 ? '−' : '') + new Intl.NumberFormat(numberLocale(lang), { maximumFractionDigits: 0 }).format(Math.abs(n)) + '°'
 }
 
-/** `viewer`: the look «السماء كلها» (release 1.3.1): the same sky, with the pill that opens the full sky viewer. */
-export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' | 'drawn'; qibla: QiblaStyle; viewer?: boolean }) {
+/** `viewer`: the look «النجوم» (release 1.3.1): the same sky, with the pill that opens the full sky viewer. */
+export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; viewer?: boolean }) {
+  // the one look this draws (data-look, .is-sky): «السماء المرسومة» was its other, removed on 16 December
+  const look = 'sky' as 'sky'
   const { lang } = useI18n()
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const dir = langMeta(lang).dir
@@ -579,15 +581,6 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
         <>
         {look === 'sky' && <div ref={above} className="sf-above" aria-hidden="true" />}
         <div ref={back} className={`sf-back is-${look} t-${time}${wx ? ` wx-${wx}` : ''}${still ? ' is-still' : ''}${moving ? '' : ' is-paused'}`} style={{ height: H, ['--sf-h' as string]: `${H}px` } as CSSProperties} dir={dir} aria-hidden="true" data-testid="sky-full-back">
-          {look === 'drawn' ? (
-            // «السماء المرسومة» as Drawn.dc.html draws it: the gradient, the CSS sun and three drawn clouds
-            <div className="sfd-sky">
-              <div className="sfd-sun" />
-              <div className="sfd-cloud c1" />
-              <div className="sfd-cloud c2" />
-              <div className="sfd-cloud c3" />
-            </div>
-          ) : (
             <div className="sf-layers" style={inner ? { transform: inner, transformOrigin: `${W / 2}px ${hz}px` } : undefined}>
               {!ready && <div className="sf-wait" />}
               <canvas ref={base} className="sf-base" />
@@ -599,7 +592,6 @@ export default function SkyFull({ look, qibla, viewer = false }: { look: 'sky' |
               {wet && <canvas ref={rainNear} className="sf-rain sf-rain-near" />}
               {wx === 'thunder' && <canvas ref={flashEl} className={`sf-flash${flash ? ' is-on' : ''}`} style={{ width: W, height: H }} />}
             </div>
-          )}
           <div className={`sf-veil${wet ? ' is-rain' : ''}${dark ? ' is-light' : ''}`} style={{ top: geo.top + Math.round(geo.date / 2) - (wet ? 250 : 270) - 14 }} />
           {!night && <div className="sf-fade" />}
           {night && <div className="sf-dusk" />}

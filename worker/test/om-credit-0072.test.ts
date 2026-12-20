@@ -16,13 +16,13 @@ describe('in every build (add150 §5; the build switches removed, add158 §2.1)'
     for (const f of ['web/src/v2/home/sky/weather-credit.ts', 'web/src/v2/home/sky/SkyTop.tsx', 'web/src/v2/home/sky/LookSettings.tsx', 'web/vite.config.ts']) expect(read(f), f).not.toMatch(/VITE_OM_CREDIT|creditSwitches/)
     for (const f of fs.readdirSync(path.join(ROOT, 'web')).filter((f) => f.startsWith('.env'))) expect(read(`web/${f}`), f).not.toMatch(/VITE_OM_CREDIT/)
   })
-  it('D6: SkyTop draws the temperature as the button that opens the card, and only so; D7: the line on every look but «الأصلي»', () => {
+  it('D6: SkyTop draws the temperature as the button that opens the card, and only so; D7: the line on every look («الأصلي» removed 16 December)', () => {
     const top = read('web/src/v2/home/sky/SkyTop.tsx')
     expect(top.match(/data-testid="sky-temp"/g)?.length).toBe(1)
     expect(top).toContain('<button ref={el} type="button" className="sky-temp is-credit" style={style} aria-label={label} aria-haspopup="dialog" onClick={onCard} data-testid="sky-temp">')
     expect(top).not.toContain('href={OPEN_METEO_SITE}')
     const look = read('web/src/v2/home/sky/LookSettings.tsx')
-    expect(look).toContain('{changesSkyOnly(value) && <WeatherSource lang={lang} />}')
+    expect(look).toContain('\n      <WeatherSource lang={lang} />\n')
     // the control's own CSS touches only .is-credit: .sky-temp itself is as it was
     const css = read('web/src/v2/home/sky/sky-top.css')
     expect(css).toMatch(/\.sky-temp \{\n  position: absolute;\n  top: 12px;\n  right: 18px;\n  height: 22px;\n  padding: 0 7px;[\s\S]*?pointer-events: none;\n\}/)

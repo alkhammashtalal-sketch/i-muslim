@@ -795,12 +795,10 @@ a.wc {
 }
 
 /* ── Under the looks (add-on 0072-add220 §4, add-on 0072-add226 §1; the root's data-look from the sky, SkyFull.tsx) ──
- * The dates sit in the sky under «السماء» and «السماء المرسومة»: the blue date card and its weekday line are not
- * repeated under it. Under «الأصلي» and the instrument looks the card stays as it is. */
+ * The dates sit in the sky under «السماء» (and «النجوم»): the blue date card and its weekday line are not
+ * repeated under it. Under the instrument looks the card stays as it is. */
 :root[data-look='sky'] .day-date,
-:root[data-look='drawn'] .day-date,
-:root[data-look='sky'] .dd-under,
-:root[data-look='drawn'] .dd-under {
+:root[data-look='sky'] .dd-under {
   display: none;
 }
 /* At night the page turns night under the sky (the sky's own sheet); the cards keep their paper, and the few words of

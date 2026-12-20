@@ -30,7 +30,6 @@ import { duePages } from '../quran/mushaf/hifz-keys'
 import { isPaused, loadPlan, localDay, todayPortion, type Plan, type Pos } from '../v2/wird/model'
 import { WIRD } from '../v2/wird/strings'
 import { deviceStorage } from '../storage/device'
-import { changesSkyOnly, homeLookOf } from '../v2/home/sky/look'
 import { moreStrings, type MoreKind } from './widget-strings-131'
 import { adhkarBlock, timeCats, type WidgetAdhkar } from './widget-adhkar'
 import { getAdhkar } from '../v2/daily/api'
@@ -254,8 +253,10 @@ export function widgetLinks(lang: Lang): WidgetLink[] {
   return links.filter((x): x is WidgetLink => !!x)
 }
 
-/** The widgets' look from «مظهر يومك» (imuslim.settings.v1 `look`; sky/look.ts). Pure on its input. */
-export const widgetLookOf = (stored: unknown): 'sky' | 'classic' => (changesSkyOnly(homeLookOf(stored)) ? 'sky' : 'classic')
+/** The widgets' look from «مظهر يومك» (imuslim.settings.v1 `look`; sky/look.ts). Pure on its input. 'classic' was
+ *  «الأصلي»'s, removed with that look on 16 December (sky/look.ts RETIRED_LOOKS): every look now draws the sky. The
+ *  value keeps its two names for the widgets' native side. */
+export const widgetLookOf = (_stored: unknown): 'sky' | 'classic' => 'sky'
 function storedLook(): unknown {
   try {
     return (JSON.parse(deviceStorage.getItem('imuslim.settings.v1') ?? '{}') as { look?: unknown }).look

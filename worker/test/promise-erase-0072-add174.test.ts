@@ -269,6 +269,9 @@ const ALL_KEYS = (() => {
   const keys = new Set<string>()
   for (const f of files(path.join(ROOT, 'web/src'), /\.(ts|tsx)$/)) for (const m of fs.readFileSync(f, 'utf8').matchAll(/['"`](i?muslim\.[A-Za-z0-9_.-]+|ask\.pending)['"`]/g)) keys.add(m[1])
   keys.delete('muslim.index.by') // the session tab, not the person's data
+  // the crash net's place to come back to (native/page-resume.ts): this run's sessionStorage, gone when the app closes
+  // and the simulator probe's mark (thumbs-probe.ts, a TEST build's sessionStorage)
+  for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
   return [...keys].sort()
 })()
 const SETTINGS = JSON.stringify({ lang: 'ur', fontSize: 'lg', simple: true, content: 'ur', look: 'sky' })

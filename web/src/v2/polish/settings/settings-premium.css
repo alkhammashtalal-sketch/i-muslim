@@ -468,11 +468,6 @@ dialog.sp-dialog.sp-ornate::backdrop {
   line-height: 1.4;
   color: #1d1914;
 }
-.sp-ornate .sp-look-def {
-  font-size: 0.8125rem;
-  font-weight: 700;
-  color: #795d24;
-}
 .sp-ornate .sp-look-sub {
   font-size: 0.8125rem;
   color: #5f574b;

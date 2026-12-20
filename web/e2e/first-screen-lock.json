@@ -26,8 +26,8 @@
     "today-se-mobile-darwin.png": "b5231d7092fb23ae7926283a9eee83fcb387f2c6821dcf878519dabb2290434c",
     "welcome-16promax-mobile-darwin.png": "d4f874a2cb79287a899345efd6356195cf371813e6c4162515ff5e75c5f4ed3f",
     "welcome-se-mobile-darwin.png": "9484337e0dd008e701f857af5cfe74e82d6edffd6ae6a021b7846ed1aed5fbdf",
-    "today-mihrab-16promax-mobile-darwin.png": "be51f2f1dc98daec61bf1367cbf9cfa3232e60dbb4d12e9564f1cf86a5179b5f",
-    "today-mihrab-se-mobile-darwin.png": "d068e118d30b6e962ea79446acef1827c5ef638b617a3709051f0d03fc8176e8",
+    "today-mihrab-16promax-mobile-darwin.png": "c6337ee27db6ba6cf41f1f88a0bd9812c19c4e8553f57cc772376a1ce8b1a325",
+    "today-mihrab-se-mobile-darwin.png": "089c70a75be20656dab6d61d99383242345c7eecc764861c0d3a2944e09c6653",
     "welcome-flower-16promax-mobile-darwin.png": "f7157b433a4fc014569ec23de79a5450eeff0a76cbfc1e6b58c469a118870b81",
     "welcome-flower-se-mobile-darwin.png": "da62d48c5a526366e8d3809ea6efe0b41e052d1bc2bb505be0d16ede6a5513e9"
   },
@@ -345,5 +345,59 @@
     },
     "rendered": "build:native with VITE_WELCOME_DESIGN=flower of welcome-flower-140 after the merge of ramadan-148 (1d9309c28) with the label set by its ink, vite preview, the spec's own devices (16 Pro Max 440x956 @3, SE 375x667 @2), CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"the welcome page as in build 17\" (written, then passed again unchanged), Chrome, 13 Dec 2026. A browser draws the rosette top.",
     "kept": "The default welcome references (welcome-16promax, welcome-se: welcome-cloud-140's), the language picker and every «يومك» reference keep their hashes; the language picker of the flower build passes against the default references unchanged."
+  },
+  "talal-1216": {
+    "approval": "النافذة 1، 16 ديس، من QUEUE 16 ديس 11:58",
+    "approvedBy": "Talal",
+    "confirmed": "I, window 1 the coordinator, confirm the re-take of today-mihrab-{16promax,se} for the side rails, the band bead and the bottom colophon line of the default look (Talal 16 Dec 11:37: «وحتى الافتراضي أبغى أشيل الخطين الذهبية هذه اللي في الجنوب، ما أبغى فيه أي حدود، ما بقدر أوازن هذه الصورة لا من تحت ولا من الجنبين»).",
+    "note": "talal-1216 §4: الافتراضي «السماء في المحراب» بلا الخطين الذهبيين في الجانبين ولا النخلة المعلّقة عليهما عند طرف الشريط؛ و§2 (الشريط أعلى الشاشة) خارج هذه الصور لأن القفل يعمل بلا منطقة آمنة",
+    "relay": [
+      "relay/w1/topics/talal-1216-review.md",
+      "relay/w1/QUEUE.md (16 ديس 11:58)",
+      "relay/w1/0072-review-queue/design-audit/talal-1216/impl/4-side-lines/"
+    ],
+    "date": "2026-12-16T11:37+03:00",
+    "words": [
+      {
+        "date": "2026-12-16T11:36+03:00",
+        "words": "تصميم حاطط دايرة على السما فيه. التصميم كله عاجبني، ما أبغى يتغير، بس فوق في شريط كذا مؤثر مشوه المنظر، حتى لما أجي أنزل يصير أوسع بلون ثاني، المفترض إن هي سما ممسوحة أنا أتحرك فيها، ما يكون في شريط فوق مؤثر."
+      },
+      {
+        "date": "2026-12-16T11:37+03:00",
+        "words": "وحتى الافتراضي أبغى أشيل الخطين الذهبية هذه اللي في الجنوب، ما أبغى فيه أي حدود، ما بقدر أوازن هذه الصورة لا من تحت ولا من الجنبين."
+      }
+    ],
+    "reason": "The default look lost its two gold margin rules and the palmette hung on the right one at the «الصلاة القادمة» band (talal-1216 §4), so its two references no longer describe the app. The status-area change of §2 (the room above the hero, the veil removed) is not in these images: the lock runs with no safe area (env top 0, --mh-extra 0, the page not scrolled).",
+    "from": "talal1216-home",
+    "files": {
+      "today-mihrab-16promax-mobile-darwin.png": "c6337ee27db6ba6cf41f1f88a0bd9812c19c4e8553f57cc772376a1ce8b1a325",
+      "today-mihrab-se-mobile-darwin.png": "089c70a75be20656dab6d61d99383242345c7eecc764861c0d3a2944e09c6653"
+    },
+    "previous": {
+      "today-mihrab-16promax-mobile-darwin.png": "be51f2f1dc98daec61bf1367cbf9cfa3232e60dbb4d12e9564f1cf86a5179b5f",
+      "today-mihrab-se-mobile-darwin.png": "d068e118d30b6e962ea79446acef1827c5ef638b617a3709051f0d03fc8176e8"
+    },
+    "diff": {
+      "today-mihrab-16promax-mobile-darwin.png": {
+        "rails": 2186,
+        "palmette": 61,
+        "colophon": 0,
+        "status": 0,
+        "outside": 0,
+        "sunPathNoise": 21,
+        "total": 420640
+      },
+      "today-mihrab-se-mobile-darwin.png": {
+        "rails": 750,
+        "palmette": 0,
+        "colophon": 0,
+        "status": 0,
+        "outside": 0,
+        "sunPathNoise": 9,
+        "total": 250125
+      }
+    },
+    "rendered": "Both sides rendered the same way under the lock spec (--update-snapshots=all, mobile project, Chrome, CSS scale): c8f3c5830 (build:native, before) against talal1216-home (build:native, after). Every differing pixel by region: rails = the page ::before/::after boxes (x 12-22 and W-20..W-10, from 636.5 px on 16promax and 542.4 px on se) and 2 px around; palmette = the band right end (16promax x 404-440, y 770-802; outside the se frame); status = y < env(safe-area-inset-top) = 0 rows; colophon = the closing gold rule under the page (.mh-colophon::after, 0 in both: it is below the first screen, taken off with the rails for the same words, «لا من تحت ولا من الجنبين»); sunPathNoise = the animated dots of the sun path (16promax x 120-185 y 410-480, se x 115-150 y 350-390), which differ by the same 21 and 9 pixels (max 7) between two runs of the same after build; outside = everything else, 0. Against add265 previous references the floating bar also differs (max 56), and equally between them and the fresh c8f3c5830 render: drift before this change, within the lock tolerance.",
+    "kept": "The welcome, the language picker, «السماء» (today, today-cards) unchanged: their references and hashes as they were."
   }
 }

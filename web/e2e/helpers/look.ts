@@ -5,7 +5,10 @@ import type { Page } from '@playwright/test'
 // or of «السماء»'s full sky names its look, as e2e/v2-0072-home-cards.spec.ts and the add255 band specs do. The look is
 // merged into the stored settings before the page's own scripts, and into every later write of them that names no look
 // (a spec's own seeding, or the app's, which never writes the default), so a spec's other settings stay as they are.
-export async function pinLook(page: Page, look: 'original' | 'sky' | 'mihrab' = 'original') {
+// «الأصلي» was removed by Talal's word of 16 December (sky/look.ts RETIRED_LOOKS): a stored one now opens on the default.
+// A spec written for its date card and «يومك» as they were pins «عنكبوت خليل» instead, the nearest look that keeps both
+// (today's YourDay and `.day-date`, wcard.css), with the instrument's window above them.
+export async function pinLook(page: Page, look: 'khalil' | 'sky' | 'mihrab' = 'khalil') {
   await page.addInitScript((look) => {
     const key = 'imuslim.settings.v1'
     const withLook = (v: string) => {

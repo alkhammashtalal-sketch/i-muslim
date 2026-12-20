@@ -113,8 +113,8 @@ test('step 2, the header: tabs on paper, the Sky heroes on the sky; the frame tu
   expect(heroH).toBeGreaterThan(80)
   await shot(page, '3-hero-ar')
   await page.locator('[data-testid=builder-tab-arch]').click()
-  await page.locator('[data-testid=builder-opt-codex3-hero]').click()
-  await expect(page.locator('[data-testid=builder-preview] [data-testid=mihrab-home]')).toHaveAttribute('data-hero', 'codex3-hero')
+  await page.locator('[data-testid=builder-opt-codex1-hero]').click()
+  await expect(page.locator('[data-testid=builder-preview] [data-testid=mihrab-home]')).toHaveAttribute('data-hero', 'codex1-hero')
   // on the sky: the three Sky heroes and the first forms of ٢ and ٣ (decision 411/5), no tabs
   await page.locator('[data-testid=builder-prev]').click()
   await page.locator('[data-testid=builder-base-sky]').click()
@@ -126,7 +126,7 @@ test('step 2, the header: tabs on paper, the Sky heroes on the sky; the frame tu
 })
 
 const STEPS: { n: number; step: string; pick: string; off: string }[] = [
-  { n: 2, step: 'next', pick: 'next-lattice', off: 'next-glass-strip' },
+  { n: 2, step: 'next', pick: 'next-simple', off: 'next-glass-strip' },
   { n: 3, step: 'ask', pick: 'ask-codex1', off: 'ask-glass-bar' },
   { n: 4, step: 'tiles', pick: 'tiles-shamsa', off: 'tiles-squircle' },
   { n: 5, step: 'name', pick: 'name-panel', off: 'name-lapis' },
@@ -156,7 +156,7 @@ test('the base change: compatible choices kept, the others replaced, one line na
   await open(page)
   await openBuilder(page)
   await toStep(page, 2)
-  await page.locator('[data-testid=builder-opt-next-lattice]').click()
+  await page.locator('[data-testid=builder-opt-next-simple]').click()
   await toStep(page, 1)
   await page.locator('[data-testid=builder-opt-ask-capsule]').click()
   await toStep(page, 1)
@@ -207,7 +207,7 @@ test('the draft: leaving midway keeps it, the card reads «أكمل تصميمك
 async function finish(page: Page) {
   await openBuilder(page)
   await toStep(page, 2)
-  await page.locator('[data-testid=builder-opt-next-lattice]').click()
+  await page.locator('[data-testid=builder-opt-next-simple]').click()
   await toStep(page, 2)
   await page.locator('[data-testid=builder-opt-tiles-shamsa]').click()
   await toStep(page, 3)
@@ -217,7 +217,7 @@ async function finish(page: Page) {
 test('«صفحتك جاهزة»: chips, «عدّل جزء» jumps, «اعتمد تصميمي» makes «تصميمي» the look, after a reload and a language change', async ({ page }) => {
   await open(page)
   await finish(page)
-  await expect(page.locator('[data-testid=builder-chips]')).toContainText('الجدول المذهّب')
+  await expect(page.locator('[data-testid=builder-chips]')).toContainText('الجدول البسيط')
   await expect(page.locator('[data-testid=builder-chips]')).toContainText('شمسات المخطوطة')
   await page.locator('[data-testid=builder-edit]').click()
   await expect(page.locator('[data-testid=builder-edit-list] li')).toHaveCount(7)
@@ -228,21 +228,21 @@ test('«صفحتك جاهزة»: chips, «عدّل جزء» jumps, «اعتمد 
   await expect(page.locator('[data-testid=builder]')).toHaveCount(0)
   const s = await stored(page)
   expect(s.mineOn).toBe(true)
-  expect(s.mine.next).toBe('next-lattice')
+  expect(s.mine.next).toBe('next-simple')
   expect(s.draft).toBeUndefined()
   const home = page.locator('[data-testid=mihrab-home]').first()
-  await expect(home).toHaveAttribute('data-skins', /next-lattice/)
+  await expect(home).toHaveAttribute('data-skins', /next-simple/)
   await expect(home).toHaveAttribute('data-skins', /tiles-shamsa/)
   // an app restart
   await page.reload()
-  await expect(page.locator('[data-testid=mihrab-home]').first()).toHaveAttribute('data-skins', /next-lattice/)
+  await expect(page.locator('[data-testid=mihrab-home]').first()).toHaveAttribute('data-skins', /next-simple/)
   await openSettings(page)
   await expect(page.locator('[data-testid=home-look-mine]')).toHaveAttribute('aria-checked', 'true')
   await expect(page.locator('[data-testid=home-look-mihrab]')).toHaveAttribute('aria-checked', 'false')
   // a language change
   await page.goto('/?lang=en')
   await page.locator('[data-testid=mihrab-home]').first().waitFor()
-  await expect(page.locator('[data-testid=mihrab-home]').first()).toHaveAttribute('data-skins', /next-lattice/)
+  await expect(page.locator('[data-testid=mihrab-home]').first()).toHaveAttribute('data-skins', /next-simple/)
   await openSettings(page)
   await expect(page.locator('[data-testid=home-look-mine]')).toContainText('My design')
 })
@@ -254,7 +254,7 @@ test('«رجوع للتصميم الافتراضي»: the default look, «تصم
   const s = await stored(page)
   expect(s.look ?? 'mihrab').toBe('mihrab')
   expect(s.mineOn).toBeUndefined()
-  expect(s.mine.next).toBe('next-lattice')
+  expect(s.mine.next).toBe('next-simple')
   await expect(page.locator('[data-testid=mihrab-home]').first()).toHaveAttribute('data-skins', /next-glyphs/)
   await openSettings(page)
   await expect(page.locator('[data-testid=home-look-mihrab]')).toHaveAttribute('aria-checked', 'true')
@@ -288,13 +288,14 @@ test('memory stays flat across 50 option changes', async ({ page }) => {
     const m = (await cdp.send('Runtime.getHeapUsage')) as { usedSize: number }
     return m.usedSize
   }
-  const opts = ['next-lattice', 'next-simple', 'next-glyphs']
+  // («الجدول المذهّب», next-lattice, removed with «المخطوطة المذهّبة ٢» on 16 December: the paper's two tables)
+  const opts = ['next-simple', 'next-glyphs']
   // a warm-up round, so every chunk the changes use is in
   for (const o of opts) await page.locator(`[data-testid=builder-opt-${o}]`).click()
   await page.clock.runFor(2000)
   const before = await heap()
   for (let i = 0; i < 50; i++) {
-    await page.locator(`[data-testid=builder-opt-${opts[i % 3]}]`).click()
+    await page.locator(`[data-testid=builder-opt-${opts[i % opts.length]}]`).click()
     await page.clock.runFor(250)
   }
   await page.clock.runFor(2000)

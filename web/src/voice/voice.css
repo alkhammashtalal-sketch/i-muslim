@@ -104,10 +104,11 @@
 }
 
 /* «محادثة صوتية» (command 12): the switch, the reading and countdown bubble, and the quiet «تكلّم» invitation. */
+/* 8 px between the switch and the microphone (talal-1216 §7 rule 3: two buttons never nearer); looks may set their own */
 .voice {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   flex-shrink: 0;
 }
 .voice-toggle {
