@@ -291,4 +291,13 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     expect(g).toMatch(/looks-pictures-hash\.mjs" --check/)
     expect(read('web/src/thumbs-probe.ts')).toMatch(/blankAgain/)
   })
+
+  it('the kill test ends the page twice within a minute: the second reload is the home page, no sheet, sessionStorage kept', () => {
+    const k = read('scripts/ios-page-end-test.sh')
+    expect(k.match(/kill -9 "\$WC2?"/g)?.length).toBe(2)
+    expect(k).toMatch(/\[ "\$WC2" != "\$WC" \]/)
+    expect(k).toMatch(/t2 < 60/)
+    expect(k).toMatch(/back2\.path === "\/" && !back2\.settingsOpen && !back2\.welcome && back2\.kept === String\(held\)/)
+    expect(k).toMatch(/back2\.pageEnded >= 2/)
+  })
 })
