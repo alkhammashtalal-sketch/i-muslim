@@ -17,7 +17,7 @@ const MAKKAH = { lat: 21.427, lng: 39.826, timeZone: 'Asia/Riyadh', source: 'cit
 const LONG = (lang: string) => ({ ...MAKKAH, name: lang === 'ar' || lang === 'ur' ? 'المدينة المنورة، منطقة المدينة المنورة، المملكة العربية السعودية' : 'Saint-Jean-sur-Richelieu, Montérégie, Québec, Canada', nameLang: lang })
 
 async function shot(browser: Browser, lang: string, name: string, place: object, at: string) {
-  const ctx = await browser.newContext({ viewport: { width: 320, height: 1500 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: lang })
+  const ctx = await browser.newContext({ viewport: { width: 320, height: 1500 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true, locale: lang, bypassCSP: true })
   const page = await ctx.newPage()
   await openLook(page, BASE, 'mihrab', lang, place, at)
   await page.locator('[data-testid=mihrab-settings]').first().click()
