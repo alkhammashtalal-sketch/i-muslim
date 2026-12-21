@@ -86,7 +86,15 @@ function statusBar(night: boolean | null) {
  *  first-screen lock): the welcome page wherever it shows, and the home («يومك», the path «/» with no screen in its
  *  hash). There the root carries data-ink-home, and every rule of «حبر» but the bottom bar's stands aside
  *  (tokens-ink.css, ink-components.css); the bars and the meta tags are the home's own. */
-export const atHome = () => !!document.querySelector('.wl') || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))
+export const atHome = () => {
+  if (welcomeLang && location.pathname !== LANGUAGE) welcomeLang = false
+  return !!document.querySelector('.wl') || welcomeLang || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))
+}
+/** The language picker the welcome opens (App.tsx: «/language» in its place, the welcome back after a choice) is one of
+ *  the locked first screens (CLAUDE.md §8: «صفحة الترحيب، واختيار اللغة منها»): the home's look while it shows; opened
+ *  from the settings or the header, it is «حبر»'s like any other screen. */
+const LANGUAGE = '/language'
+let welcomeLang = false
 function markHome(): boolean {
   const root = document.documentElement
   const home = atHome()
@@ -152,6 +160,7 @@ export async function startInk(): Promise<void> {
     const now = !!document.querySelector('.wl')
     if (now === welcome) return
     welcome = now
+    welcomeLang = !now && location.pathname === LANGUAGE
     look('navigate')()
   }).observe(document.body, { childList: true, subtree: true })
   const resume = look('resume')

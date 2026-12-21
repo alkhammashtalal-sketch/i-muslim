@@ -305,7 +305,7 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
       for (const one of sel.split(',').map((x) => x.trim()))
         if (one.startsWith(':root')) expect(one, sel).toMatch(/^:root\[data-style='ink'\](?::not\(\[data-ink-home\]\)|( \.v2-nav)$)/)
     const rt = read('web/src/theme/ink-runtime.ts')
-    expect(rt).toContain("export const atHome = () => !!document.querySelector('.wl') || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))")
+    expect(rt).toContain("return !!document.querySelector('.wl') || welcomeLang || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))")
     // on the home the bars and meta tags are the home's own
     expect(rt).toMatch(/if \(s\.style !== 'ink' \|\| root\.hasAttribute\('data-ink-home'\)\) \{\n\s+meta\('theme-color'\)\?\.setAttribute\('content', ORIGINAL\.theme\)/)
   })
@@ -583,10 +583,12 @@ describe('the welcome over any screen keeps the home’s look while it shows (th
     }
     const store = new Map<string, string>()
     vi.stubGlobal('MutationObserver', MO)
-    vi.stubGlobal('location', { pathname: '/', hash: '#about' })
+    const loc = { pathname: '/', hash: '#about' }
+    const moves: (() => void)[] = []
+    vi.stubGlobal('location', loc)
     vi.stubGlobal('localStorage', { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v), removeItem: (k: string) => void store.delete(k), key: () => null, length: 0 })
     vi.stubGlobal('matchMedia', () => ({ matches: false }))
-    vi.stubGlobal('window', { addEventListener: () => undefined, setTimeout, location: { pathname: '/', hash: '#about' } })
+    vi.stubGlobal('window', { addEventListener: (type: string, f: () => void) => void (type === 'popstate' && moves.push(f)), setTimeout, location: loc })
     vi.stubGlobal('document', {
       documentElement: root,
       body,
@@ -631,6 +633,30 @@ describe('the welcome over any screen keeps the home’s look while it shows (th
       await fire()
       expect(root.hasAttribute('data-ink-home')).toBe(true)
       expect(theme.content).toBe('#9FC0E8')
+      // its «اللغة» opens the picker in its place (a locked first screen, CLAUDE.md §8): still the home's look
+      loc.pathname = '/language'
+      loc.hash = ''
+      page.welcome = false
+      await fire()
+      expect(root.hasAttribute('data-ink-home')).toBe(true)
+      expect(theme.content).toBe('#9FC0E8')
+      // a choice: back to the welcome; then «ابدأ» to the home, and a move to «الكتب» in «حبر»
+      loc.pathname = '/'
+      page.welcome = true
+      await fire()
+      page.welcome = false
+      await fire()
+      expect(root.hasAttribute('data-ink-home')).toBe(true)
+      loc.pathname = '/books'
+      for (const f of moves) f()
+      await settle()
+      expect(root.hasAttribute('data-ink-home')).toBe(false)
+      expect(INK).toContain(theme.content)
+      // the picker opened from «حبر»'s screens (the settings, the header) is «حبر»'s
+      loc.pathname = '/language'
+      for (const f of moves) f()
+      await settle()
+      expect(root.hasAttribute('data-ink-home')).toBe(false)
     } finally {
       vi.unstubAllGlobals()
       vi.resetModules()
