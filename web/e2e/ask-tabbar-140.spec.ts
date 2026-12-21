@@ -38,14 +38,14 @@ const MORE = { ar: ['ما هي أركان الإسلام؟', 'ما أركان ا
 const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const AT = '2026-12-14T14:00:00+03:00'
 
-async function open(page: Page, s: Size, lang: 'ar' | 'en', scale = 1) {
+async function open(page: Page, s: Size, lang: 'ar' | 'en', scale = 1, at: string = AT) {
   await page.setViewportSize({ width: s.w, height: s.h })
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: s.top, bottom: s.bottom, left: 0, right: 0 } } as never)
-  await page.clock.setFixedTime(new Date(AT))
+  await page.clock.setFixedTime(new Date(at))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route('**/api/ask', (r) => r.fulfill({ json: { ...kaaba, answer_lang: lang } }))
-  const now = Date.parse(AT)
+  const now = Date.parse(at)
   const raw = JSON.stringify({ ...kaaba, answer_lang: lang })
   const recent = [Q[lang], ...MORE[lang]].map((q, i) => ({ id: `r${i}`, q, at: now - i * 30 * 3600_000, lang, ...(i === 0 ? { raw } : {}) }))
   const store: Record<string, string> = {
@@ -173,6 +173,64 @@ async function privacy(page: Page, what: string) {
   expect(top, `${what}: the privacy line's first row uncovered`).toBe(true)
 }
 
+/** No panel under the held box (second review of 13fbae6e4 §1): in the screen's side margins, where no text passes,
+ *  the pixels from under the box (and its own shadow) to the screen's foot, past the held part's foot, are the page's own, the same with the held part
+ *  drawn and with it hidden (its paper and time light are the page's, set where the page's stand). */
+async function seamless(page: Page, what: string) {
+  const m = await boxes(page)
+  const w = page.viewportSize()!.width
+  // under the box and its own shadow (0 8px 20px, part of the box as approved): the room over the bar down to the foot
+  const y = Math.ceil(m.box!.y + m.box!.h + 30)
+  const h = Math.floor(m.vh - y)
+  const clips = [
+    { x: 2, y, width: 8, height: h },
+    { x: w - 10, y, width: 8, height: h },
+  ]
+  const take = async () => Promise.all(clips.map((c) => page.screenshot({ clip: c, animations: 'disabled' }).then((b) => b.toString('base64'))))
+  const drawn = await take()
+  await page.getByTestId('ak-composer').evaluate((e) => ((e as HTMLElement).style.visibility = 'hidden'))
+  const bare = await take()
+  await page.getByTestId('ak-composer').evaluate((e) => ((e as HTMLElement).style.visibility = ''))
+  const d = await page.evaluate(
+    async ([a, b]) => {
+      const load = async (src: string) => {
+        const i = new Image()
+        i.src = `data:image/png;base64,${src}`
+        await i.decode()
+        const c = document.createElement('canvas')
+        c.width = i.width
+        c.height = i.height
+        const x = c.getContext('2d')!
+        x.drawImage(i, 0, 0)
+        return x.getImageData(0, 0, c.width, c.height).data
+      }
+      // per pixel (the paper's grain resampled moves a pixel by a few levels) and the strips' average colour (a panel of
+      // its own, lighter or darker than the page, moves it as a whole)
+      let max = 0
+      let sum = 0
+      let n = 0
+      const avg = [0, 0, 0]
+      for (let k = 0; k < a.length; k++) {
+        const [p, q] = [await load(a[k]), await load(b[k])]
+        for (let j = 0; j < p.length; j += 4)
+          for (let c = 0; c < 3; c++) {
+            const v = Math.abs(p[j + c] - q[j + c])
+            max = Math.max(max, v)
+            sum += v
+            avg[c] += p[j + c] - q[j + c]
+            n++
+          }
+      }
+      return { max, mean: sum / n, shift: Math.max(...avg.map((v) => Math.abs(v) / (n / 3))) }
+    },
+    [drawn, bare] as const,
+  )
+  test.info().annotations.push({ type: 'seam', description: `${what}: max ${d.max}, mean ${d.mean.toFixed(2)}, shift ${d.shift.toFixed(2)}` })
+  expect(d.max, `${what}: the page under the held part differs from the page (${JSON.stringify(d)})`).toBeLessThanOrEqual(12)
+  expect(d.mean, `${what}: the page under the held part differs from the page (${JSON.stringify(d)})`).toBeLessThanOrEqual(2)
+  expect(d.shift, `${what}: the page under the held part lighter or darker than the page (${JSON.stringify(d)})`).toBeLessThanOrEqual(0.6)
+}
+
 for (const s of SIZES)
   for (const lang of ['ar', 'en'] as const)
     for (const scale of SCALES) {
@@ -188,11 +246,13 @@ for (const s of SIZES)
         const over = first.nav!.y - first.held!.y
         test.info().annotations.push({ type: 'held', description: `${Math.round(over)} px over the bar, ${Math.round(first.held!.h)} px with the bar's room, of ${first.vh}` })
         expect(over / first.vh, `the held box ${Math.round(over)} px over the bar, of ${first.vh} px`).toBeLessThanOrEqual(0.3)
+        await seamless(page, 'first view')
         // the start screen's end
         await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: e.scrollHeight }))
         await page.waitForTimeout(1300) // the bar comes back after a second with no scrolling
         await shot(page, `tabbar-${tag}-2-end`)
         await end(page, 'the end')
+        await seamless(page, 'the end')
         await privacy(page, 'the privacy line')
         await shot(page, `tabbar-${tag}-2-privacy`)
         await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: 0 }))
@@ -253,3 +313,25 @@ for (const lang of ['fr', 'es', 'ru'] as const)
       expect(meets(m.title, m.pill), `the title over the language's pill (${JSON.stringify(m)})`).toBe(false)
       expect(meets(m.title, m.gear), `the title over the settings button (${JSON.stringify(m)})`).toBe(false)
     })
+
+// The time's light under the held box at dawn, by day, at maghrib and by night (second review of 13fbae6e4 §1): at the
+// page's end and on the first view the page under the held part is the page's own (seamless), in ar and en at 390×844
+// and 320×568.
+const TIMES = [
+  { light: 'fajr', at: '2026-12-14T05:45:00+03:00' },
+  { light: 'morning', at: '2026-12-14T09:00:00+03:00' },
+  { light: 'maghrib', at: '2026-12-14T17:20:00+03:00' },
+  { light: 'night', at: '2026-12-14T21:00:00+03:00' },
+] as const
+for (const t of TIMES)
+  for (const s of [SIZES[0], SIZES[2]])
+    for (const lang of ['ar', 'en'] as const)
+      test(`the page's own paper under the held box: ${t.light} ${s.key}-${lang}`, async ({ page }) => {
+        await open(page, s, lang, 1, t.at)
+        await expect(page.getByTestId('ask-premium')).toHaveAttribute('data-light', t.light)
+        await seamless(page, `${t.light} first view`)
+        await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: e.scrollHeight }))
+        await page.waitForTimeout(1300)
+        await shot(page, `under-${t.light}-${s.key}-${lang}-end`)
+        await seamless(page, `${t.light} the end`)
+      })
