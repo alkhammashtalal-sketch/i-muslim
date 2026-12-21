@@ -144,6 +144,12 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace("import { followsEnd, keepScrolls, keepSheet, pageReady, restoreScrolls, resumeAfterEnd, sayDrawn } from './native/page-resume'\n", '')
       .replace(/ {2}\/\/ After iOS ended the page's process[^\n]*\n {2}const \[sheet, setSheet\] = useState<SheetName>\([^\n]*\n/, '  const [sheet, setSheet] = useState<SheetName>(null)\n')
       .replace(/ {2}\/\/ And the reload that follows an ended process[\s\S]*?sayDrawn\(pageReady\(\)\.then\(\(\) => restoreScrolls\(resumeAfterEnd\(\)\)\)\)\n {2}\}, \[\]\)\n/, '  const [welcome, setWelcome] = useState(launchWelcome)\n')
+      // and «المناسبات» (Talal 21 Dec, QUEUE 08:10ب; occasions-148, occasions/engine.ts): the import and the one block that asks
+      // the engine at the launch, a screen change and the way back, set aside as their own
+      .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
+      .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
+      // (the update prompt now reads the same at-rest value the engine does)
+      .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
     expect(strip).toBe(base)
   })
   it('components/Sheets.tsx is the base file, byte for byte', () => {
@@ -232,7 +238,9 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', 'web/src/trust', 'web/src/v2/answer', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', 'web/src/v2/answer', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    // erase.ts differs from the base by the occasions' kept server offset alone (occasions-148: «muslim.hijri.server.v1» in NOT_ERASED)
+    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-][^+-]/.test(l))).toEqual(["+  'muslim.hijri.server.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })
