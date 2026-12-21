@@ -46,6 +46,22 @@ describe('Android’s suhoor rules on a fake clock', () => {
 })
 
 describe('the server’s offset and the alarm stopped (Android)', () => {
+  it.skipIf(!javac)('occasions-148 (fake-clock F2): an older read never replaces a newer one; a value with no time never replaces one with a time', () => {
+    expect(run('fresher')).toEqual({ fresher: [true, true, false, false, true, true] })
+  })
+  it.skipIf(!javac)('occasions-148 (fake-clock F3): a goal alarm within two minutes of a suhoor alarm (rung, or due under the offset in force) is near; 120 s is not', () => {
+    expect(run('near')).toEqual({ near: [true, true, false, true, false, true, false, true] })
+  })
+  it('occasions-148 (fake-clock F3): GoalStore.arm and GoalReceiver never ring a goal «منبّه» near the suhoor; the service notes its ring', () => {
+    const gs = code(`${PKG}/goals/GoalStore.java`)
+    expect(gs).toContain('boolean clock = "alarm".equals(o.optString("style")) && !SuhoorStore.nearSuhoor(ctx, at);')
+    expect(gs).toContain('if (can && clock) am.setAlarmClock(')
+    const gr = code(`${PKG}/goals/GoalReceiver.java`)
+    expect(gr).toContain('boolean alarm = "alarm".equals(in.getStringExtra("style")) && !SuhoorStore.nearSuhoor(ctx, System.currentTimeMillis());')
+    expect(code(`${PKG}/suhoor/SuhoorService.java`)).toContain('SuhoorStore.noteRing(this, now);')
+    const pl = code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)
+    expect(pl).toContain('Double at = call.getDouble("globalAt");')
+  })
   it.skipIf(!javac)('the days of the server offset in force; a read six hours before the next candidate day; none when off or past', () => {
     expect(run('globals')).toEqual({ zero: '2027-02-08…2027-03-09', zeroN: 30, one: '2027-02-07…2027-03-08', oneN: 30, none: 31, refresh: true, refreshOff: -1, refreshLate: -1 })
   })
@@ -58,8 +74,10 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
     expect(r.indexOf('SuhoorStore.readGlobal(ctx);')).toBeLessThan(r.lastIndexOf('SuhoorStore.rearm(ctx);'))
     const st = code(`${PKG}/suhoor/SuhoorStore.java`)
     expect(st).toContain('c.setConnectTimeout(10_000);')
-    expect(st).toContain('keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()));')
-    expect(st).toContain('if (g != SuhoorRules.NO_GLOBAL) prefs(ctx)')
+    // occasions-148 (fake-clock F2): this side's read at its time; the page's with its time; the fresher kept
+    expect(st).toContain('keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()), System.currentTimeMillis());')
+    expect(st).toContain('if (g == SuhoorRules.NO_GLOBAL) return;')
+    expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1))) return;')
     expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s))')
     const sv = code(`${PKG}/suhoor/SuhoorService.java`)
     expect(sv).toContain('if (ACTION_STOP.equals(a)) SuhoorStore.noteStop(this);')

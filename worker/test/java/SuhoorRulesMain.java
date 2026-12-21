@@ -141,6 +141,35 @@ public class SuhoorRulesMain {
                 o.append("\"values\":").append(v);
                 break;
             }
+            case "fresher": {
+                // occasions-148 (fake-clock F2): an older read never replaces a newer one
+                o.append("\"fresher\":[")
+                 .append(SuhoorRules.fresher(3000, -1)).append(',')
+                 .append(SuhoorRules.fresher(-1, -1)).append(',')
+                 .append(SuhoorRules.fresher(3000, 5000)).append(',')
+                 .append(SuhoorRules.fresher(-1, 5000)).append(',')
+                 .append(SuhoorRules.fresher(5000, 5000)).append(',')
+                 .append(SuhoorRules.fresher(7000, 5000)).append(']');
+                break;
+            }
+            case "near": {
+                // occasions-148 (fake-clock F3): a goal alarm within two minutes of a suhoor alarm (rung, or a day's under
+                // the offset in force) comes as its notification
+                long t0 = BASE - 45 * MIN;
+                java.util.List<SuhoorRules.Slot> sl = new java.util.ArrayList<>();
+                sl.add(new SuhoorRules.Slot("2027-02-08", t0, BASE, "", new int[] {0, 1}));
+                sl.add(new SuhoorRules.Slot("2027-02-07", t0 - DAY, BASE - DAY, "", new int[] {1}));
+                o.append("\"near\":[")
+                 .append(SuhoorRules.nearSuhoor(t0 + MIN, 0, true, sl, 0)).append(',')
+                 .append(SuhoorRules.nearSuhoor(t0 + 119_000, 0, true, sl, 0)).append(',')
+                 .append(SuhoorRules.nearSuhoor(t0 + 120_000, 0, true, sl, 0)).append(',')
+                 .append(SuhoorRules.nearSuhoor(t0 - MIN, 0, true, sl, 0)).append(',')
+                 .append(SuhoorRules.nearSuhoor(t0 - DAY + MIN, 0, true, sl, 0)).append(',')
+                 .append(SuhoorRules.nearSuhoor(t0 - DAY + MIN, 0, true, sl, 1)).append(',')
+                 .append(SuhoorRules.nearSuhoor(t0 + MIN, 0, false, sl, 0)).append(',')
+                 .append(SuhoorRules.nearSuhoor(t0 + 10 * MIN, t0 + 9 * MIN, false, sl, 0)).append(']');
+                break;
+            }
             default:
         }
         System.out.println(o.append("}"));

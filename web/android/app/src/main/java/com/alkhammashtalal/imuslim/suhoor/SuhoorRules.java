@@ -111,6 +111,28 @@ public final class SuhoorRules {
         }
     }
 
+    /** No goal «منبّه» within this of a suhoor alarm (suhoor.ts SUHOOR_GOAL_APART_MS; GoalActionsCore.swift `apart`). */
+    public static final long GOAL_APART_MS = 2 * 60_000L;
+
+    /** Whether a server offset read at `at` (ms; -1: no time, the page never read the server) replaces the one kept,
+     *  read at `had` (-1: none kept with a time). An older read never replaces a newer one (occasions-148, fake-clock F2:
+     *  a page offline at an open sends its last good value, which may be older than this side's own read). */
+    public static boolean fresher(long at, long had) {
+        if (had < 0) return true;
+        return at >= 0 && at >= had;
+    }
+
+    /** Whether a goal's alarm at `t` would come within GOAL_APART_MS of a suhoor alarm: the one that rang last (`lastRing`,
+     *  0: none), or a day's alarm under the server offset in force (its lead not applied: an inexact goal may come early
+     *  or late). Then the goal comes as its notification (fake-clock F3: GoalReceiver and GoalStore.arm on Android, as
+     *  GoalActionsCore.wantedAlarms keeps it on the iPhone). */
+    public static boolean nearSuhoor(long t, long lastRing, boolean on, List<Slot> slots, int global) {
+        if (lastRing > 0 && Math.abs(t - lastRing) < GOAL_APART_MS) return true;
+        if (!on || slots == null) return false;
+        for (Slot s : slots) if (s.under(global) && Math.abs(s.at - t) < GOAL_APART_MS) return true;
+        return false;
+    }
+
     /** When the ringing stops by itself: five minutes, never past Fajr. */
     public static long ringUntil(long start, long fajr) {
         return Math.min(start + RING_MAX_MS, Math.max(start, fajr));
