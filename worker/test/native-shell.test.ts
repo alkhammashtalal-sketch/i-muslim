@@ -292,7 +292,7 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     // and the Apple Watch app with its complications (add-on 0072-add278 §2), the identifiers of watch-0072, at the app's version
     const WATCH = `${APP_ID}.watchkitapp`
     expect(pbx.match(/PRODUCT_BUNDLE_IDENTIFIER = [^;]+;/g)).toEqual([APP_ID, APP_ID, WIDGETS, WIDGETS, WATCH, WATCH, `${WATCH}.widgets`, `${WATCH}.widgets`].map((id) => `PRODUCT_BUNDLE_IDENTIFIER = ${id};`))
-    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.3.4;'))
+    expect(pbx.match(/MARKETING_VERSION = [^;]+;/g)).toEqual(Array(8).fill('MARKETING_VERSION = 1.4.0;'))
     // The build number read from the project itself, so this test does not go stale with each build (build 44, U7): one
     // number in the eight configurations, and no older than 42.
     const build = Number(/CURRENT_PROJECT_VERSION = (\d+);/.exec(pbx)?.[1])
@@ -684,7 +684,7 @@ describe('«عن التطبيق» for the store (reply 0042)', () => {
   const read = (p: string) => fs.readFileSync(path.join(WEB, p), 'utf8')
   it('the version shown is the build\'s: web/package.json equals MARKETING_VERSION, through __APP_VERSION__', () => {
     const v = (JSON.parse(read('package.json')) as { version: string }).version
-    expect(v).toBe('1.3.4')
+    expect(v).toBe('1.4.0')
     for (const m of read('ios/App/App.xcodeproj/project.pbxproj').matchAll(/MARKETING_VERSION = ([^;]+);/g)) expect(m[1]).toBe(v)
     expect(read('vite.config.ts')).toContain('__APP_VERSION__: JSON.stringify(pkg.version)')
     expect(read('src/components/About.tsx')).toContain('fmt(t.versionLine, { v: __APP_VERSION__ })')

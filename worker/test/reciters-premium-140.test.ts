@@ -412,6 +412,7 @@ describe('the images and the look', () => {
     for (const m of css.matchAll(/font-size:\s*([\d.]+)(rem|px)/g)) expect((m[2] === 'rem' ? Number(m[1]) * 16 : Number(m[1])) >= 13, m[0]).toBe(true)
   })
   it('nothing in web/ios nor web/android', () => {
-    expect(git('diff', '--name-only', BASE, '--', 'web/ios', 'web/android').trim()).toBe('')
+    // The branch's own work (its head as merged, bcecc1726^2), not the tree: later iOS work (the adhan check 20 Dec) is not B22's.
+    expect(git('diff', '--name-only', BASE, 'c266f4fa0', '--', 'web/ios', 'web/android').trim()).toBe('')
   })
 })

@@ -197,11 +197,12 @@ describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «�
   it('the default and the stored values: a reader on the old default (nothing stored) moves to «السماء», a chosen look stays', () => {
     // since add-on 0072-add255 §2 the default is «السماء في المحراب»
     expect(HOME_LOOK_DEFAULT).toBe('mihrab')
-    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer'])
+    expect(HOME_LOOKS).toEqual(['mihrab', 'codex1', 'sky1', 'sky2', 'sky3', 'sky', 'khalil', 'zaman', 'maghribi', 'viewer'])
     expect(homeLookOf(undefined)).toBe('mihrab')
     expect(homeLookOf('')).toBe('mihrab')
     expect(homeLookOf('nope')).toBe('mihrab')
-    expect(homeLookOf('original')).toBe('original')
+    // «الأصلي» removed on 16 December: a stored one opens on the default
+    expect(homeLookOf('original')).toBe('mihrab')
     expect(homeLookOf('zaman')).toBe('zaman')
   })
   it('settings.ts: «السماء» when absent, read through homeLookOf, and not written when it is the default', () => {
@@ -218,7 +219,7 @@ describe('«مظهر يومك» (improvement 6; since add-on 0072-add220 §4 «�
     expect(app).toMatch(/const SkyTop = lazy\(whenOnline\(\(\) => import\('\.\/v2\/home\/sky\/HomeSky'\)\)\)/)
     expect(app).toMatch(/const look = homeLookOf\(settings\.look\)/)
     // add255 §3: the looks of add255 (built from section skins) never draw the sky's engine
-    expect(app).toMatch(/look !== 'original' && !isNewLook\(look\) && \(/)
+    expect(app).toMatch(/turns\.length === 0 && !isNewLook\(look\) && \(/)
     expect(app).not.toMatch(/from '\.\/v2\/home\/sky\/(SkyTop|engine)/)
   })
   it('no default-path file imports the engine, the loader or the sky’s CSS', () => {
@@ -432,7 +433,7 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
     const base = { lang: 'ar' as const, fontSize: 'md' as const, simple: false, content: 'ar' }
     // a user who never chose: exactly the settings as before (no `qibla`, no `look`); «الأصلي» chosen is now written
     expect(toStored({ ...base, look: 'mihrab', qibla: 'B' })).toEqual(base)
-    expect(toStored({ ...base, look: 'original', qibla: 'B' })).toEqual({ ...base, look: 'original' })
+    expect(toStored({ ...base, look: 'zaman', qibla: 'B' })).toEqual({ ...base, look: 'zaman' })
     expect(toStored({ ...base, look: 'maghribi', qibla: 'B' })).toEqual({ ...base, look: 'maghribi' })
     expect(toStored({ ...base, look: 'maghribi', qibla: 'A' })).toEqual({ ...base, look: 'maghribi', qibla: 'A' })
     // B → A → B, through the stored JSON as the app reads it back after a restart
@@ -476,8 +477,7 @@ describe('«رمز القبلة» (Talal’s consolidated decision 1.2): B by de
     expect(drawsQibla('maghribi')).toBe(true)
     expect(drawsQibla('sky')).toBe(true)
     expect(drawsQibla('zaman')).toBe(false)
-    expect(drawsQibla('original')).toBe(false)
-    expect(drawsQibla('drawn')).toBe(false)
+    expect(drawsQibla('mihrab')).toBe(false)
     expect(lookSrc).toMatch(/onQibla && drawsQibla\(value\) && \(/)
     expect(lookSrc).toMatch(/role="radiogroup" aria-labelledby="set-qibla-mark" aria-describedby="set-qibla-hint"/)
     expect(lookSrc).toMatch(/<input type="radio" name="qibla-mark"/)

@@ -12,7 +12,9 @@ import { alarmId } from './adhan-sound'
 import { platform } from './platform'
 
 type Plugin = {
-  available(): Promise<{ supported: boolean; auth: 'notDetermined' | 'denied' | 'authorized'; scheduled: number }>
+  /** `alarms` (Talal 20 Dec, «الأذان القادم»): the prayers' alarms the system holds, the soonest ten, each its fixed
+   *  date in ms and its prayer; absent in a build before it. */
+  available(): Promise<{ supported: boolean; auth: 'notDetermined' | 'denied' | 'authorized'; scheduled: number; alarms?: { at: number; prayer: string }[] }>
   /** The person's tap: asks the system once (when not answered yet), then sets the chosen prayers' alarms. */
   /** `keepSound` (add-on 0072-add284): the person heard the alarm's default tone in «جرّب الآن», so the prayers'
    *  notifications keep their adhan beside the alarm; absent: as saved. */

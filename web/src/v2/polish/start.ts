@@ -35,6 +35,11 @@ function fadeBeforeBar() {
     }
     fade.classList.toggle('is-hidden', !n || n.classList.contains('is-hidden'))
     fade.classList.toggle('on-paper', !!document.querySelector('.mh-page.is-paper'))
+    // the fade's two gold rails continue the page's margin rules: none where the page draws none, the default look
+    // (talal-1216 §4, mihrab.css) and «المخطوطة المذهّبة» (codex.css). Read from the look's marks, not the computed
+    // style: sync runs on the page's mutations, and a style read there forced a second style pass in every scrolled
+    // frame (review of 61e442068)
+    fade.classList.toggle('no-rails', !!document.querySelector(".mh-page.is-paper:is([data-look='mihrab'], [data-hero='codex1-hero'])"))
     if (n && n.offsetHeight) fade.style.setProperty('--pg1-bar', `${n.offsetHeight}px`)
     fitDays()
     fitHeads()

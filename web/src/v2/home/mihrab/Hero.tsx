@@ -11,6 +11,9 @@ import { BOX, KINDS, THEMES, U0, U1, alt, labelsOf, pathOf, prayerU, sunOf, uOf,
 import type { PrayerKey } from './geo'
 
 export const HB = 600
+/** The room above the hero mirrored on the home (mihrab.css, talal-1216 §2), in the hero's units: more than the most the
+ *  safe area leaves above it (--mh-extra / --s: about 16 on a 13 mini, 19 on a 17 Pro Max). */
+export const ROOM = 40
 const APEX = 134
 const ARCH = new Arch(215, 316, 176, APEX, HB, 6, 10)
 const CUSPED = ARCH.cuspedD()
@@ -221,7 +224,7 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
   const [mx, my] = MOON_C
   const { spandrel, line } = SHAPES[arch]
   return (
-    <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs" aria-hidden="true" data-arch={arch} data-crest={crest}>
+    <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs mh-frame" aria-hidden="true" data-arch={arch} data-crest={crest}>
       <defs>
         <LapisPattern id={`${id}l`} w={430} h={HB} />
         {arch === 'band' ? (
@@ -354,6 +357,19 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
         SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill="#fff1c8" opacity=".95" />)}
       {crest === 'icon' &&
         ICON_SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill={GL} opacity=".85" />)}
+      {/* the room above the hero on the home (talal-1216 §2, mihrab.css): the frame's top strip, ROOM high, mirrored at
+          its top edge. There the frame is the spandrel alone over the whole width (the arch's apex is lower, at 130 or
+          more): the lapis (the picture itself, as the pattern lays it from 0 0) and the lattice. Clipped by a clip path,
+          which bounds what the engine counts of it (a nested svg's viewport did not: 10 MB more layers on a 13 mini),
+          and drawn in the hero's own layer; no <use> copy of the whole frame (its patterns and the crest's mask drawn
+          twice for a strip that shows only these two) */}
+      <clipPath id={`${id}rc`}>
+        <rect width="430" height={ROOM} />
+      </clipPath>
+      <g className="mh-room" transform="scale(1 -1)" clipPath={`url(#${id}rc)`}>
+        <image href="/art/sky-lapis.png" width="430" height={HB} preserveAspectRatio="xMidYMid slice" />
+        {arch !== 'band' && <rect width="430" height={ROOM} fill={`url(#${id}g)`} />}
+      </g>
     </svg>
   )
 }

@@ -276,14 +276,17 @@ test('English: the page mirrored, the app’s own strings', async ({ page }) => 
   for (const r of results.english as Awaited<ReturnType<typeof contrast>>) expect(r.worst, `english: «${r.t}» ${r.worst} < ${r.need}`).toBeGreaterThanOrEqual(r.need)
 })
 
-test('«السماء المرسومة»: its own sky under the same date block and veil', async ({ page }) => {
-  await setup(page, { at: AT.day, wx: WX.clear, look: 'drawn' })
-  await open(page, 'ar', false)
-  await expect(page.locator('.sfd-sun')).toBeVisible()
-  await page.waitForTimeout(300)
-  await shot(page, 'sky-drawn')
-  results.drawn = await contrast(page)
-  for (const r of results.drawn as Awaited<ReturnType<typeof contrast>>) expect(r.worst, `drawn: «${r.t}» ${r.worst} < ${r.need}`).toBeGreaterThanOrEqual(r.need)
+// «السماء المرسومة» removed by Talal's word of 16 December (talal-1216-review.md §3): a reader who kept it opens on the
+// default, and its sky is not drawn (worker/test/looks-retired-talal1216.test.ts holds the rest)
+test('a kept «السماء المرسومة» opens on the default, silently', async ({ page }) => {
+  await setup(page, { at: AT.day, wx: WX.clear, look: 'drawn', history: ['original', 'sky'] })
+  await page.goto('/?lang=ar')
+  await expect(page.getByTestId('mihrab-settings')).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('[data-testid=sky-full]')).toHaveCount(0)
+  await expect(page.locator('.sfd-sun')).toHaveCount(0)
+  await page.getByTestId('mihrab-settings').click()
+  await expect(page.locator('[data-testid=look-prev]')).toContainText('السماء')
+  await expect(page.locator('[data-testid=look-prev]')).not.toContainText('الأصلي')
 })
 
 test('reduced motion: a still frame (nothing animates, no glass, no flash)', async ({ page }) => {
@@ -316,17 +319,18 @@ test('the buttons of the top are 44 × 44 at least', async ({ page }) => {
   }
 })
 
-test('«مظهر يومك»: seven looks, «الشكل السابق» with «ارجع إليه», and the toast with «تراجع» (8 s, a status)', async ({ page }) => {
-  await setup(page, { at: AT.day, wx: WX.clear, look: 'drawn', history: ['sky', 'original'] })
+test('«مظهر يومك»: ten looks, «الشكل السابق» with «ارجع إليه», and the toast with «تراجع» (8 s, a status)', async ({ page }) => {
+  await setup(page, { at: AT.day, wx: WX.clear, look: 'viewer', history: ['sky', 'khalil'] })
   await open(page, 'ar', false)
   await page.locator('.topbar.v2 .v2-icon-btn').last().click()
   const sheet = page.locator('[data-testid=home-look-settings]')
   await sheet.scrollIntoViewIfNeeded()
-  // the seven of add255 first (web/src/v2/home/sky/look.ts HOME_LOOKS), then these seven as they were
-  await expect(sheet.locator('[role=radio]')).toHaveCount(14)
-  expect((await sheet.locator('.v2-look-name').allTextContents()).slice(7)).toEqual(['السماء', 'الأصلي', 'السماء المرسومة', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي', 'السماء كلها'])
+  // the five of add255 first (web/src/v2/home/sky/look.ts HOME_LOOKS), then the earlier five; four removed and six
+  // renamed by Talal's word of 16 December (talal-1216-review.md §3)
+  await expect(sheet.locator('[role=radio]')).toHaveCount(10)
+  expect(await sheet.locator('.v2-look-name').allTextContents()).toEqual(['الافتراضي', 'المخطوطة المذهّبة', 'السماء الممتدّة', 'مسار الشمس', 'مسار الشمس بألوانها', 'السماء', 'عنكبوت خليل', 'حلقة محمد زمان', 'العنكبوت المغربي', 'النجوم'])
   await expect(page.locator('[data-testid=look-prev]')).toContainText('السماء')
-  await expect(page.locator('[data-testid=look-prev]')).toContainText('وقبله: الأصلي')
+  await expect(page.locator('[data-testid=look-prev]')).toContainText('وقبله: عنكبوت خليل')
   const back = (await page.locator('[data-testid=look-back]').boundingBox())!
   expect(back.height).toBeGreaterThanOrEqual(44)
   expect((await page.locator('[data-testid=look-back-2]').boundingBox())!.height).toBeGreaterThanOrEqual(44)
@@ -337,10 +341,10 @@ test('«مظهر يومك»: seven looks, «الشكل السابق» with «ا�
   expect((await page.locator('[data-testid=look-toast-undo]').boundingBox())!.height).toBeGreaterThanOrEqual(44)
   await shot(page, 'looks-toast', true)
   const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.settings.v1') ?? '{}'))
-  await expect.poll(async () => (await stored()).lookHistory).toEqual(['drawn', 'original'])
+  await expect.poll(async () => (await stored()).lookHistory).toEqual(['viewer', 'khalil'])
   await page.locator('[data-testid=look-toast-undo]').click()
-  await expect.poll(async () => (await stored()).look).toBe('drawn')
-  await expect.poll(async () => (await stored()).lookHistory).toEqual(['sky', 'original'])
+  await expect.poll(async () => (await stored()).look).toBe('viewer')
+  await expect.poll(async () => (await stored()).lookHistory).toEqual(['sky', 'khalil'])
   await expect(toast).toHaveCount(0)
 })
 
