@@ -168,9 +168,19 @@ enum SuhoorPlanCore {
         guard v.isFinite, v == v.rounded() else { return nil }
         return clampGlobal(Int(v))
     }
-    /// Keep a value read (the page's, or the background's); nil keeps the last one.
-    static func keepGlobal(_ n: Int?, _ d: UserDefaults = .standard) {
-        if let n = n { d.set(clampGlobal(n), forKey: globalKey) }
+    /// When the value kept was read from the server (ms, this phone's clock; occasions-148, fake-clock F2).
+    static let globalAtKey = "muslim.hijri.global.at"
+    /// Keep a value read (the page's, or the background's); nil keeps the last one. `at`: when it was read from the
+    /// server. An older read never replaces a newer one (the page offline at an open sends its last good value, which
+    /// may be older than this side's background read), and a value with no time (the page never read the server)
+    /// never replaces one read with a time.
+    static func keepGlobal(_ n: Int?, at: Double? = nil, _ d: UserDefaults = .standard) {
+        guard let n = n else { return }
+        if let had = d.object(forKey: globalAtKey) as? Double {
+            guard let at = at, at >= had else { return }
+        }
+        d.set(clampGlobal(n), forKey: globalKey)
+        if let at = at { d.set(at, forKey: globalAtKey) }
     }
 
     // MARK: an alarm stopped

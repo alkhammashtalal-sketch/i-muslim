@@ -233,7 +233,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
             return
         }
         SuhoorPlanCore.save(s)
-        SuhoorPlanCore.keepGlobal(s.global)
+        SuhoorPlanCore.keepGlobal(s.global, at: call.getDouble("globalAt"))
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             Task {
@@ -265,7 +265,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
                     return
                 }
                 SuhoorPlanCore.save(s)
-                SuhoorPlanCore.keepGlobal(s.global)
+                SuhoorPlanCore.keepGlobal(s.global, at: call.getDouble("globalAt"))
                 let r = await AdhanAlarmScheduler.renew()
                 MuslimBackground.schedule()
                 call.resolve(["ok": true, "scheduled": r.suhoor?.scheduled ?? 0])
@@ -290,7 +290,7 @@ enum SuhoorGlobalOffset {
             return
         }
         if n != SuhoorPlanCore.currentGlobal(s) { AlertLogStore.event("suhoor hijri offset: \(n)") }
-        SuhoorPlanCore.keepGlobal(n)
+        SuhoorPlanCore.keepGlobal(n, at: Date().timeIntervalSince1970 * 1000)
     }
 }
 

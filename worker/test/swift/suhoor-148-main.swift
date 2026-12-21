@@ -220,6 +220,22 @@ case "parse":
     let cases = ["{\"offset\":1}", "{\"offset\":-1}", "{\"offset\":0}", "{\"offset\":5}", "{\"offset\":0.5}", "{}", "nonsense", "{\"offset\":\"1\"}"]
     out(["values": cases.map { SuhoorPlanCore.parseGlobal($0.data(using: .utf8)!).map { "\($0)" } ?? "nil" }])
 
+case "fresher":
+    // occasions-148 (fake-clock F2): the page's value with its read time, the background's with its own; the fresher kept
+    let d = UserDefaults(suiteName: "suhoor-148-fresher")!
+    d.removePersistentDomain(forName: "suhoor-148-fresher")
+    SuhoorPlanCore.keepGlobal(0, d)                 // an old page, no time: kept while nothing with a time is
+    let first = SuhoorPlanCore.currentGlobal(nil, d) ?? 99
+    SuhoorPlanCore.keepGlobal(-1, at: 5000, d)      // the background read −1 at 5000
+    SuhoorPlanCore.keepGlobal(0, at: 3000, d)       // the page, offline at an open, sends its older 0 (read at 3000)
+    let afterOlder = SuhoorPlanCore.currentGlobal(nil, d) ?? 99
+    SuhoorPlanCore.keepGlobal(0, d)                 // a value with no time never replaces one with a time
+    let afterUntimed = SuhoorPlanCore.currentGlobal(nil, d) ?? 99
+    SuhoorPlanCore.keepGlobal(1, at: 7000, d)       // a newer page read wins
+    let afterNewer = SuhoorPlanCore.currentGlobal(nil, d) ?? 99
+    d.removePersistentDomain(forName: "suhoor-148-fresher")
+    out(["first": first, "afterOlder": afterOlder, "afterUntimed": afterUntimed, "afterNewer": afterNewer])
+
 case "stop":
     let d = UserDefaults(suiteName: "suhoor-148-stop")!
     d.removePersistentDomain(forName: "suhoor-148-stop")
