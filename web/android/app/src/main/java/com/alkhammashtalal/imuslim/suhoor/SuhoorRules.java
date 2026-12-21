@@ -17,6 +17,12 @@ import java.util.Set;
  * days of the offset in force are set; a failed read keeps the last value.
  */
 public final class SuhoorRules {
+    /** «ختمة رمضان»'s goal ids (goal-reminders.ts RAMADAN_GOAL_PREFIX, khatma.ts khatmaGoalId; ramadan-rest-1221). */
+    public static final String RAMADAN_GOAL_PREFIX = "ramadan-khatma-";
+    /** A goal of an occasion that is off now: «ختمة رمضان» while the server's «ramadan» is off rings no more. */
+    public static boolean occasionGoalOff(String goal, boolean ramadanOn) {
+        return !ramadanOn && goal != null && goal.startsWith(RAMADAN_GOAL_PREFIX);
+    }
     public static final long LEAD_MS = 60_000L;
     public static final long SNOOZE_MS = 10 * 60_000L;
     public static final long SNOOZE_MARGIN_MS = 60_000L;

@@ -114,6 +114,11 @@ public final class SuhoorStore {
         return saved == null || saved.optBoolean("ramadanOn", true);
     }
 
+    /** The switch in force, for the goals (GoalStore.arm, GoalReceiver; ramadan-rest-1221). */
+    public static boolean ramadanOn(Context ctx) {
+        return ramadanOn(ctx, saved(ctx));
+    }
+
     /** Keep a switch read (1 on, 0 off, -1 nothing), by keepGlobal's rule (SuhoorRules.fresher). */
     static void keepRamadanOn(Context ctx, int on, long at) {
         if (on < 0) return;
