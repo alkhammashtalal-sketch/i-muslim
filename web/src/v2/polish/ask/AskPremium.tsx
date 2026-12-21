@@ -347,13 +347,22 @@ function StartScreen({ onAsk, onOpen, busy }: { onAsk: (q: string) => void; onOp
           {s.clearedRecent}
         </p>
       )}
-      {prefs.keepRecent && (
-        <p className="ak-priv">
-          <IcLock />
-          <span>{s.recentNote}</span>
-        </p>
-      )}
     </section>
+  )
+}
+
+/** The privacy line over the box on the start screen: in the page's flow just before the box (AskPremium's .ak-composer),
+ *  so it scrolls with the page, passes under the held box (never under the bar) and stands over the box at the page's
+ *  end (e2e/ask-tabbar-140.spec.ts). */
+function PrivLine() {
+  const { lang } = useI18n()
+  const prefs = useKept(() => S.loadAskPrefs(), 'prefs')
+  if (!prefs.keepRecent) return null
+  return (
+    <p className="ak-priv">
+      <IcLock />
+      <span>{ASK_PREMIUM_TEXT[lang].recentNote}</span>
+    </p>
   )
 }
 
@@ -429,6 +438,67 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       stop?.()
     }
   }, [])
+  // The start screen's box with the keyboard up: where the keyboard shortens the page (Android, Chrome), the box held at
+  // the screen's foot (ask-premium.css .ak-composer.is-inline) can stay lower, still in the page's flow under the tall
+  // header; then the page is scrolled until it reaches the foot, where the room under it keeps it clear of the bar
+  // (e2e/ask-tabbar-140.spec.ts). Where the keyboard lies over the page and its size stays (iOS), nothing moves.
+  useEffect(() => {
+    const el = root.current
+    if (!start || !el) return
+    let raf = 0
+    const fit = (n: number) => {
+      cancelAnimationFrame(raf)
+      raf = requestAnimationFrame(() => {
+        const box = el.querySelector('.ak-composer')
+        if (!box || !box.contains(document.activeElement)) return
+        const over = box.getBoundingClientRect().bottom - el.getBoundingClientRect().bottom
+        if (over > 0.5 && n < 4) {
+          el.scrollTop += Math.ceil(over)
+          fit(n + 1)
+        }
+      })
+    }
+    const on = () => fit(0)
+    el.addEventListener('focusin', on)
+    window.addEventListener('resize', on)
+    return () => {
+      cancelAnimationFrame(raf)
+      el.removeEventListener('focusin', on)
+      window.removeEventListener('resize', on)
+    }
+  }, [start])
+  // The page under the start screen's held box (ask-premium.css .ak-under): the page's screen-high paper and light, its
+  // foot kept on the screen's foot (--ak-d: how far the box's foot stands above it, 0 while held, more at the page's
+  // end) and its height the page's (--ak-h), set on the box itself, never through React (one rAF per frame of scroll).
+  useEffect(() => {
+    const el = root.current
+    const box = el?.querySelector<HTMLElement>('.ak-composer')
+    if (!start || !el || !box) return
+    let raf = 0
+    const set = () => {
+      raf = 0
+      const d = Math.max(0, el.getBoundingClientRect().bottom - box.getBoundingClientRect().bottom)
+      box.style.setProperty('--ak-d', `${Math.round(d * 100) / 100}px`)
+      box.style.setProperty('--ak-h', `${el.clientHeight}px`)
+    }
+    const on = () => {
+      if (!raf) raf = requestAnimationFrame(set)
+    }
+    set()
+    el.addEventListener('scroll', on, { passive: true })
+    window.addEventListener('resize', on)
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(on) : null
+    ro?.observe(el)
+    ro?.observe(box)
+    return () => {
+      cancelAnimationFrame(raf)
+      el.removeEventListener('scroll', on)
+      window.removeEventListener('resize', on)
+      ro?.disconnect()
+      box.style.removeProperty('--ak-d')
+      box.style.removeProperty('--ak-h')
+    }
+  }, [start])
   // a new question: its turn at the top, under the small header (no glide with «تقليل الحركة»)
   useEffect(() => {
     if (!turns.length) {
@@ -517,10 +587,22 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
             ))}
           </div>
         )}
+        {start && <PrivLine />}
         <div className={`ak-composer${start ? ' is-inline' : ''}`} data-testid="ak-composer">
+          {start && (
+            <span className="ak-under" aria-hidden="true">
+              <span className="ak-under-light">
+                <TimeLayer part="paper" light={light} rtl={rtl} />
+              </span>
+            </span>
+          )}
           {composer}
-          {start && <p className="ak-foot">{t.footer}</p>}
         </div>
+        {start && (
+          <p className="ak-foot" data-testid="ak-foot">
+            {t.footer}
+          </p>
+        )}
       </main>
     </div>
   )

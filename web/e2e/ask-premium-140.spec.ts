@@ -163,8 +163,9 @@ async function inkAll(page: Page, tag: string) {
     ...(await ink(page, tag, '.ak-offbar', 'both')),
   ]
 }
+// the page's own field: ThumbFactory (the home's design thumbnails, v2/home/builder/Thumbs.tsx) portals a second textarea#q
 const ask = async (page: Page, q: string) => {
-  await page.locator('textarea#q').fill(q)
+  await page.locator('.ak textarea#q').fill(q)
   await page.locator('.ak .send').click()
 }
 
