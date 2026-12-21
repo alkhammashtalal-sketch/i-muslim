@@ -351,8 +351,9 @@ function StartScreen({ onAsk, onOpen, busy }: { onAsk: (q: string) => void; onOp
   )
 }
 
-/** The privacy line over the box on the start screen: drawn with the box (AskPremium's .ak-composer), so the two stay in
- *  sight together above the floating bar (the bar never covers them, e2e/ask-tabbar-140.spec.ts). */
+/** The privacy line over the box on the start screen: in the page's flow just before the box (AskPremium's .ak-composer),
+ *  so it scrolls with the page, passes under the held box (never under the bar) and stands over the box at the page's
+ *  end (e2e/ask-tabbar-140.spec.ts). */
 function PrivLine() {
   const { lang } = useI18n()
   const prefs = useKept(() => S.loadAskPrefs(), 'prefs')
@@ -554,11 +555,15 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
             ))}
           </div>
         )}
+        {start && <PrivLine />}
         <div className={`ak-composer${start ? ' is-inline' : ''}`} data-testid="ak-composer">
-          {start && <PrivLine />}
           {composer}
-          {start && <p className="ak-foot">{t.footer}</p>}
         </div>
+        {start && (
+          <p className="ak-foot" data-testid="ak-foot">
+            {t.footer}
+          </p>
+        )}
       </main>
     </div>
   )
