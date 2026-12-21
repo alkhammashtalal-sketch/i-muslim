@@ -29,6 +29,9 @@ final class AskUITests: XCTestCase {
         let kb = app.keyboards.firstMatch
         XCTAssertTrue(kb.waitForExistence(timeout: 6), "the software keyboard up")
         sleep(2)
+        // the keyboard's own first-run card («slide to type») if the simulator's prefs did not keep it away: tapped through
+        for name in ["Continue", "متابعة", "استمرار"] where app.buttons[name].exists { app.buttons[name].tap(); sleep(1) }
+        XCTAssertFalse(app.staticTexts["Slide to Type"].exists, "the keyboard, not its «slide to type» card")
         shot("keyboard")
         let screen = app.frame
         let f = field.frame
