@@ -1,11 +1,15 @@
 // «اسأل» premium (B19, VITE_POLISH_ASK=on): the floating bar of tabs never covers the question box. The simulator's
 // shots of 15 Dec (relay/w1/0072-review-queue/design-audit/ask/impl/sim/01-start-*, 04-offline-*) had the bar over the
 // privacy line above the box and over the box's top, until the page was scrolled; the rule is that the bar never
-// covers the last row or control (add-on 0072-add151 §1.2). Here, in Chrome (Playwright, not the simulator: «ليس محاكي»)
-// at 390×844 (the iPhone's insets) and 320×568 (the SE's), in ar and en, the box with its line over it is wholly on the
-// screen and clear of the bar:
-//   - on the first view of the start screen (a long one: three recent questions), with no scrolling;
-//   - at the start screen's end, scrolled down;
+// covers the last row or control (add-on 0072-add151 §1.2). The box alone is held at the screen's foot; the privacy line
+// over it and the line under it stay in the page's flow (review of 13fbae6e4: the held part was 315 of 568 px on the
+// SE). Here, in Chrome (Playwright, not the simulator: «ليس محاكي») at 390×844 (the iPhone's insets), 360×640 and
+// 320×568 (the SE's), in ar and en, at the phone's text size 100 %, 150 % and 200 % (src/text-size.ts --phone-scale):
+//   - on the first view of the start screen (a long one: three recent questions), with no scrolling: the box wholly on
+//     the screen and clear of the bar, the held box taking at most 30 % of the screen over the bar;
+//   - at the start screen's end, scrolled down: the privacy line, the box and the line under it in that order, each
+//     wholly on the screen, none cut, none over another, all clear of the bar (where the small screen and the large text
+//     keep the privacy line under the header at the end, it is read whole a little higher up, the box still clear);
 //   - with the keyboard open, where the screen gets shorter (the app's shell and Android resize the page);
 //   - after an answer (the bar gone there, the box at the screen's foot).
 //   cd web && VITE_POLISH_ASK=on npx vite build --mode native --outDir <on> && npx vite preview --mode native --outDir <on> --port <p>
@@ -25,14 +29,16 @@ const SHOTS = process.env.SHOTS ?? ''
 type Size = { key: string; w: number; h: number; top: number; bottom: number }
 const SIZES: Size[] = [
   { key: '390x844', w: 390, h: 844, top: 47, bottom: 34 },
+  { key: '360x640', w: 360, h: 640, top: 24, bottom: 0 },
   { key: '320x568', w: 320, h: 568, top: 20, bottom: 0 },
 ]
+const SCALES = [1, 1.5, 2] as const
 const Q = { ar: 'لماذا يعبد المسلمون الكعبة؟', en: 'Why do Muslims worship the Kaaba?' } as const
 const MORE = { ar: ['ما هي أركان الإسلام؟', 'ما أركان الإيمان؟'], en: ['What are the pillars of Islam?', 'What are the pillars of faith?'] } as const
 const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const AT = '2026-12-14T14:00:00+03:00'
 
-async function open(page: Page, s: Size, lang: 'ar' | 'en') {
+async function open(page: Page, s: Size, lang: 'ar' | 'en', scale = 1) {
   await page.setViewportSize({ width: s.w, height: s.h })
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: s.top, bottom: s.bottom, left: 0, right: 0 } } as never)
@@ -55,6 +61,8 @@ async function open(page: Page, s: Size, lang: 'ar' | 'en') {
   }, store)
   await pastWelcome(page)
   await page.goto('/ask')
+  // the phone's Text Size as the app reads it (src/text-size.ts: --phone-scale on the root; 2 is Apple's AX3)
+  if (scale !== 1) await page.addStyleTag({ content: `:root{--phone-scale:${scale} !important}` })
   await expect(page.getByTestId('ak-start')).toBeVisible({ timeout: 90_000 })
   await settle(page)
 }
@@ -69,8 +77,10 @@ async function shot(page: Page, name: string) {
 }
 
 type Box = { x: number; y: number; w: number; h: number }
-/** The privacy line over the box (start screen), the box (the field, the mic, «أرسل»), the bar where it is drawn (moved
- *  under the screen's edge while hidden, it covers nothing), the header's foot and the screen's height. */
+/** The privacy line over the box and the line under it (start screen), the box (the field, the mic, «أرسل»), its held
+ *  part (the box with its room, .ak-composer), the bar where it is drawn (moved under the screen's edge while hidden, it
+ *  covers nothing), the header's foot and the screen's height; and for each line whether its text is cut (wider or
+ *  higher than its own box) or covered (another element on top at its row's middle). */
 async function boxes(page: Page) {
   return page.evaluate(() => {
     const r = (el: Element | null): Box | null => {
@@ -78,88 +88,168 @@ async function boxes(page: Page) {
       const b = el.getBoundingClientRect()
       return { x: b.left, y: b.top, w: b.width, h: b.height }
     }
+    const lineOf = (sel: string) => {
+      const el = document.querySelector(sel) as HTMLElement | null
+      if (!el || !el.getClientRects().length) return null
+      const b = el.getBoundingClientRect()
+      const cut = el.scrollWidth > el.clientWidth + 1 || el.scrollHeight > el.clientHeight + 1
+      // another element on top at the middle of its first and its last row
+      const covered = [0.2, 0.5, 0.8].some((f) => {
+        const top = document.elementFromPoint(b.left + b.width / 2, b.top + b.height * f)
+        return !!top && !el.contains(top)
+      })
+      return { x: b.left, y: b.top, w: b.width, h: b.height, cut, covered }
+    }
     const nav = document.querySelector('.v2-nav')
     const head = document.querySelector('[data-testid="painted-header"]')
     return {
       head: head ? head.getBoundingClientRect().bottom : 0,
-      line: r(document.querySelector('.ak .ak-priv')),
+      line: lineOf('.ak .ak-priv'),
+      foot: lineOf('.ak .ak-foot'),
       box: r(document.querySelector('[data-testid="ak-composer"] .composer form')),
+      held: r(document.querySelector('[data-testid="ak-composer"]')),
       nav: nav && !nav.classList.contains('is-hidden') ? r(nav) : null,
       vh: window.innerHeight,
     }
   })
 }
-const meets = (a: Box, b: Box) => a.x < b.x + b.w && b.x < a.x + a.w && a.y < b.y + b.h && b.y < a.y + a.h
-const union = (a: Box, b: Box): Box => {
-  const x = Math.min(a.x, b.x)
-  const y = Math.min(a.y, b.y)
-  return { x, y, w: Math.max(a.x + a.w, b.x + b.w) - x, h: Math.max(a.y + a.h, b.y + b.h) - y }
-}
-/** The box wholly on the screen (under the header, over the screen's foot) and clear of the bar; the line over it on
- *  the start screen too (`whole`), or only clear of the bar (`clear`: a small phone with the keyboard up, where the
- *  line may pass under the small header), or no line (`none`, a conversation). */
-async function clear(page: Page, what: string, line: 'whole' | 'clear' | 'none') {
+const meets = (a: Box, b: Box) => a.x < b.x + b.w - 0.5 && b.x < a.x + a.w - 0.5 && a.y < b.y + b.h - 0.5 && b.y < a.y + a.h - 0.5
+/** The box wholly on the screen (under the header, over the screen's foot) and clear of the bar. */
+async function clear(page: Page, what: string, start: boolean) {
   const m = await boxes(page)
   expect(m.box, `${what}: the box`).not.toBeNull()
-  if (line === 'none') expect(m.line, `${what}: no start screen`).toBeNull()
-  else expect(m.line, `${what}: the line over the box`).not.toBeNull()
-  const all = line === 'whole' ? union(m.line!, m.box!) : m.box!
-  expect(all.y, `${what}: the top on the screen, under the header`).toBeGreaterThanOrEqual(Math.max(0, m.head) - 0.5)
-  expect(all.y + all.h, `${what}: the foot on the screen (${JSON.stringify(all)}, screen ${m.vh})`).toBeLessThanOrEqual(m.vh + 0.5)
-  if (m.nav) {
-    expect(meets(all, m.nav), `${what}: the bar over the box (box ${JSON.stringify(all)}, bar ${JSON.stringify(m.nav)})`).toBe(false)
-    if (m.line) expect(meets(m.line, m.nav), `${what}: the bar over the line`).toBe(false)
-  }
+  if (!start) expect(m.line ?? m.foot, `${what}: no start screen`).toBeNull()
+  const b = m.box!
+  expect(b.y, `${what}: the box's top on the screen, under the header`).toBeGreaterThanOrEqual(Math.max(0, m.head) - 0.5)
+  expect(b.y + b.h, `${what}: the box's foot on the screen (${JSON.stringify(b)}, screen ${m.vh})`).toBeLessThanOrEqual(m.vh + 0.5)
+  if (m.nav) expect(meets(b, m.nav), `${what}: the bar over the box (box ${JSON.stringify(b)}, bar ${JSON.stringify(m.nav)})`).toBe(false)
   return m
+}
+type Line = Box & { cut: boolean; covered: boolean }
+/** A line of the start screen wholly on the screen, under the header, not cut, not covered, clear of the bar. */
+function whole(m: Awaited<ReturnType<typeof boxes>>, what: string, name: string, l: Line | null) {
+  expect(l, `${what}: ${name}`).not.toBeNull()
+  expect(l!.y, `${what}: ${name} under the header (${JSON.stringify(l)}, header ${m.head})`).toBeGreaterThanOrEqual(m.head - 0.5)
+  expect(l!.y + l!.h, `${what}: ${name} on the screen`).toBeLessThanOrEqual(m.vh + 0.5)
+  expect(l!.cut, `${what}: ${name} cut`).toBe(false)
+  expect(l!.covered, `${what}: ${name} covered`).toBe(false)
+  if (m.nav) expect(meets(l!, m.nav), `${what}: the bar over ${name} (${JSON.stringify(l)}, bar ${JSON.stringify(m.nav)})`).toBe(false)
+}
+/** The start screen's end: the box and the line under it, each wholly on the screen, at least 8 px apart, over the bar;
+ *  the privacy line over the box with them where the screen holds the three. */
+async function end(page: Page, what: string) {
+  const m = await clear(page, what, true)
+  whole(m, what, 'the line under the box', m.foot)
+  expect(m.foot!.y - (m.box!.y + m.box!.h), `${what}: the line under the box, 8 px apart`).toBeGreaterThanOrEqual(8)
+  if (m.nav) expect(m.nav.y - (m.foot!.y + m.foot!.h), `${what}: the line under the box over the bar, 8 px apart`).toBeGreaterThanOrEqual(8)
+  const line = m.line!
+  expect(m.box!.y - (line.y + line.h), `${what}: the privacy line over the box, 8 px apart`).toBeGreaterThanOrEqual(8)
+  if (line.y >= m.head - 0.5) whole(m, what, 'the privacy line', line)
+}
+/** The privacy line read whole: the page scrolled up from its end until the line's top is 8 px under the header (where
+ *  the small screen and the large text keep it under the header at the end); the box still clear of the bar. */
+async function privacy(page: Page, what: string) {
+  await page.getByTestId('ask-premium').evaluate((e) => {
+    const l = e.querySelector('.ak-priv')!.getBoundingClientRect()
+    const h = document.querySelector('[data-testid="painted-header"]')!.getBoundingClientRect()
+    const dy = l.top - (h.bottom + 8)
+    if (dy < 0) e.scrollTop += dy
+  })
+  await page.waitForTimeout(1300)
+  const m = await clear(page, what, true)
+  const room = m.held!.y + 14 - m.head // between the header and the held box's paper
+  if (m.line!.h + 16 <= room) return whole(m, what, 'the privacy line', m.line)
+  // A line higher than the room the screen leaves it (320×568 at 200 %: five rows of English in 187 px) is read as any
+  // long text is, scrolling: its top rows here, under the header, uncut and uncovered, the rest as the page goes down.
+  test.info().annotations.push({ type: 'privacy', description: `${Math.round(m.line!.h)} px of line in ${Math.round(room)} px` })
+  expect(m.line!.cut, `${what}: the privacy line cut`).toBe(false)
+  expect(m.line!.y, `${what}: the privacy line's top under the header`).toBeGreaterThanOrEqual(m.head - 0.5)
+  const top = await page.evaluate(() => {
+    const el = document.querySelector('.ak .ak-priv')!
+    const b = el.getBoundingClientRect()
+    const at = document.elementFromPoint(b.left + b.width / 2, b.top + 20)
+    return !!at && el.contains(at)
+  })
+  expect(top, `${what}: the privacy line's first row uncovered`).toBe(true)
 }
 
 for (const s of SIZES)
-  for (const lang of ['ar', 'en'] as const) {
-    const tag = `${s.key}-${lang}`
-    test(`the bar never covers the box ${tag}: first view, the end, the keyboard, after an answer`, async ({ page }) => {
-      await open(page, s, lang)
-      // first view: nothing scrolled, the bar shown
-      expect(await page.getByTestId('ask-premium').evaluate((e) => e.scrollTop)).toBe(0)
-      await shot(page, `tabbar-${tag}-1-first`)
-      const first = await clear(page, 'first view', 'whole')
-      expect(first.nav, 'the bar is shown on the start screen').not.toBeNull()
-      // the start screen's end
-      await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: e.scrollHeight }))
-      await page.waitForTimeout(1300) // the bar comes back after a second with no scrolling
-      await clear(page, 'the end', 'whole')
-      await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: 0 }))
-      await page.waitForTimeout(1300)
-      // the keyboard as iOS lays it (Safari, the installed app, the shell): over the page, whose size stays; the field
-      // focused, nothing under the bar
-      await page.locator('.ak textarea#q').focus()
-      await settle(page)
-      await clear(page, 'the keyboard (iOS)', 'whole')
-      // the keyboard as Android and Chrome lay it: the page 260 px shorter (on 390×844; on 320×568 only iOS's way)
-      if (s.w >= 390) {
-        await page.setViewportSize({ width: s.w, height: s.h - 260 })
+  for (const lang of ['ar', 'en'] as const)
+    for (const scale of SCALES) {
+      const tag = `${s.key}-${lang}-x${scale}`
+      test(`the bar never covers the box ${tag}: first view, the end, the keyboard, after an answer`, async ({ page }) => {
+        await open(page, s, lang, scale)
+        // first view: nothing scrolled, the bar shown; the held part small
+        expect(await page.getByTestId('ask-premium').evaluate((e) => e.scrollTop)).toBe(0)
+        await shot(page, `tabbar-${tag}-1-first`)
+        const first = await clear(page, 'first view', true)
+        expect(first.nav, 'the bar is shown on the start screen').not.toBeNull()
+        // what the held box takes over the bar (the bar's own place is there on every page): at most 30 % of the screen
+        const over = first.nav!.y - first.held!.y
+        test.info().annotations.push({ type: 'held', description: `${Math.round(over)} px over the bar, ${Math.round(first.held!.h)} px with the bar's room, of ${first.vh}` })
+        expect(over / first.vh, `the held box ${Math.round(over)} px over the bar, of ${first.vh} px`).toBeLessThanOrEqual(0.3)
+        // the start screen's end
+        await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: e.scrollHeight }))
+        await page.waitForTimeout(1300) // the bar comes back after a second with no scrolling
+        await shot(page, `tabbar-${tag}-2-end`)
+        await end(page, 'the end')
+        await privacy(page, 'the privacy line')
+        await shot(page, `tabbar-${tag}-2-privacy`)
+        await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: 0 }))
+        await page.waitForTimeout(1300)
+        // the keyboard as iOS lays it (Safari, the installed app, the shell): over the page, whose size stays; the field
+        // focused, nothing under the bar
+        await page.locator('.ak textarea#q').focus()
         await settle(page)
-        await shot(page, `tabbar-${tag}-2-keyboard`)
-        await clear(page, 'the keyboard (Android)', 'whole')
-        await page.setViewportSize({ width: s.w, height: s.h })
+        await clear(page, 'the keyboard (iOS)', true)
+        // the keyboard as Android and Chrome lay it: the page 260 px shorter (on 320×568 only iOS's way: no such Android)
+        if (scale === 1 && s.w >= 360) {
+          await page.setViewportSize({ width: s.w, height: s.h - 260 })
+          await settle(page)
+          await shot(page, `tabbar-${tag}-3-keyboard`)
+          await clear(page, 'the keyboard (Android)', true)
+          await page.setViewportSize({ width: s.w, height: s.h })
+          await settle(page)
+        }
+        // after an answer
+        await page.locator('.ak textarea#q').fill(Q[lang])
+        await page.locator('.ak .send').click()
+        await expect(page.locator('.ak .card.v2-answer')).toBeVisible({ timeout: 30_000 })
         await settle(page)
-      }
-      // after an answer
-      await page.locator('.ak textarea#q').fill(Q[lang])
-      await page.locator('.ak .send').click()
-      await expect(page.locator('.ak .card.v2-answer')).toBeVisible({ timeout: 30_000 })
-      await settle(page)
-      await shot(page, `tabbar-${tag}-3-answer`)
-      await clear(page, 'after an answer', 'none')
-    })
-  }
+        await shot(page, `tabbar-${tag}-4-answer`)
+        await clear(page, 'after an answer', false)
+      })
+    }
 
-test('the keyboard on a small Android phone (360×640, 380 px left): the box scrolled to the foot, under the header, clear of the bar', async ({ page }) => {
-  const s = { key: '360x640', w: 360, h: 640, top: 24, bottom: 0 }
-  await open(page, s, 'ar')
-  await clear(page, 'first view', 'whole')
-  await page.locator('.ak textarea#q').focus()
-  await page.setViewportSize({ width: s.w, height: s.h - 260 })
-  await settle(page)
-  await shot(page, 'tabbar-360x640-ar-2-keyboard')
-  await clear(page, 'the keyboard (Android)', 'clear')
-})
+// The header's title at the phone's largest text: on one row, clear of the language's pill and the settings button
+// (review of 13fbae6e4 §2: «Demander» broke inside the word and reached the pill at 200 %).
+for (const lang of ['fr', 'es', 'ru'] as const)
+  for (const s of [SIZES[0], SIZES[2]])
+    test(`the header's title on one row at 200 % ${s.key}-${lang}`, async ({ page }) => {
+      await page.setViewportSize({ width: s.w, height: s.h })
+      await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+      await page.addInitScript((l) => {
+        localStorage.setItem('muslim.welcome.v1', '1')
+        localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false }))
+      }, lang)
+      await pastWelcome(page)
+      await page.goto('/ask')
+      await page.addStyleTag({ content: ':root{--phone-scale:2 !important}' })
+      await expect(page.getByTestId('ak-start')).toBeVisible({ timeout: 90_000 })
+      await settle(page)
+      await shot(page, `title-${s.key}-${lang}-x2`)
+      const m = await page.evaluate(() => {
+        const r = (el: Element | null) => {
+          const b = el!.getBoundingClientRect()
+          return { x: b.left, y: b.top, w: b.width, h: b.height }
+        }
+        const t = document.querySelector('.ak .ph-title')!
+        const cs = getComputedStyle(t)
+        const range = document.createRange()
+        range.selectNodeContents(t)
+        return { title: r(t), ink: range.getClientRects().length, line: parseFloat(cs.lineHeight), pill: r(document.querySelector('[data-testid="ak-lang"]')), gear: r(document.querySelector('[data-testid="ak-settings"]')) }
+      })
+      expect(m.title.h, `one row (${JSON.stringify(m)})`).toBeLessThanOrEqual(m.line * 1.05)
+      expect(meets(m.title, m.pill), `the title over the language's pill (${JSON.stringify(m)})`).toBe(false)
+      expect(meets(m.title, m.gear), `the title over the settings button (${JSON.stringify(m)})`).toBe(false)
+    })
