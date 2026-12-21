@@ -42,6 +42,8 @@ const INVENTORY = [
   'muslim.journey.v1',
   // the server's Hijri offset last read well (v2/daily/store.ts GLOBAL_OFFSET_KEY)
   'muslim.hijri.global.v1',
+  // …and when it was read, with the occasions' kill switches (occasions-148, v2/daily/store.ts SERVER_HIJRI_KEY)
+  'muslim.hijri.server.v1',
   'imuslim.downloads.queue.v1',
   'imuslim.downloads.v1',
   'imuslim.hifz.v1',
@@ -241,7 +243,7 @@ describe('1. the inventory: one storage for every file', () => {
     keys.delete('muslim.index.by')
     for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(99) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20)
+    expect(INVENTORY).toHaveLength(100) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

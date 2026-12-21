@@ -83,6 +83,24 @@ describe('the server’s offset and the alarm stopped', () => {
   it.skipIf(!swiftc)('/api/config/hijri read strictly: an integer within −2…2 (clamped), anything else changes nothing', () => {
     expect(run('parse')).toEqual({ values: ['1', '-1', '0', '2', 'nil', 'nil', 'nil', 'nil'] })
   })
+  it.skipIf(!swiftc)('occasions-148 review: the server’s «ramadan» off drops the Ramadan days natively, by the fresher read; before iOS 26 the pending Ramadan suhoor notifications go', () => {
+    const r = run('ramadanOff') as Record<string, unknown>
+    expect(r.onCount).toBe(3)
+    expect(r.parsed).toEqual(['off', 'on', 'on', 'nil'])
+    expect(r.offDays).toEqual([r.third])
+    expect([r.afterOlder, r.afterUntimed, r.afterNewer]).toEqual([false, false, true])
+    expect(r.pageOff).toBe(1)
+    expect(r.drop).toEqual(['a'])
+    expect(r.keep).toEqual([])
+  })
+
+  it.skipIf(!swiftc)('occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago keeps a goal alarm away', () => {
+    expect(run('justRang')).toEqual({ before: 0, at: 1, after30: 1, after120: 0, off: 0 })
+  })
+
+  it.skipIf(!swiftc)('occasions-148 (fake-clock F2): the fresher of the page’s read and the background’s is kept, never an older one', () => {
+    expect(run('fresher')).toEqual({ first: 0, afterOlder: -1, afterUntimed: -1, afterNewer: 1 })
+  })
   it.skipIf(!swiftc)('the last alarm stopped is kept, never moved back', () => {
     expect(run('stop')).toEqual({ none: true, last: 2000 })
   })
@@ -90,7 +108,11 @@ describe('the server’s offset and the alarm stopped', () => {
     for (const f of ['SuhoorAlarm.swift', 'FajrAlarm.swift', 'AdhanAlarm.swift', 'GoalReminders.swift']) expect(code(`${APP}/${f}`), f).toContain('SuhoorPlanCore.noteStop()')
     const c = code(`${APP}/SuhoorAlarm.swift`)
     expect(c).toContain('CAPPluginMethod(name: "lastStop", returnType: CAPPluginReturnPromise)')
-    expect(c).toContain('SuhoorPlanCore.keepGlobal(s.global)')
+    // occasions-148 (fake-clock F2): the page's value with its read time, the fresher kept
+    expect(c).toContain('SuhoorPlanCore.keepGlobal(s.global, at: call.getDouble("globalAt"))')
+    expect(c).toContain('SuhoorPlanCore.keepGlobal(n, at: now)')
+    expect(c).toContain('SuhoorPlanCore.keepRamadanOn(SuhoorPlanCore.parseRamadanOn(data), at: now)')
+    expect(c).toContain('SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: call.getDouble("globalAt"))')
   })
   it('the background refresh reads the offset before the alarms are set again, and only in the background', () => {
     const bg = code(`${APP}/MuslimBackground.swift`)

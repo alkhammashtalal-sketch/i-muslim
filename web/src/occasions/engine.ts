@@ -1,0 +1,223 @@
+// «المناسبات» (Talal 21 Dec 08:01 and 08:03, relay/w1/QUEUE.md «08:10ب»; the evidence of each occasion in
+// relay/w1/topics/occasions.md): the app is ordinary all year and turns by itself when a valid Sunni occasion begins
+// (identity, content, features), then turns back. This is the one engine, pure: no clock, no storage, no React. The
+// device part (occasions/occasion-store.ts) reads the server's announcement and applies what this file decides.
+//
+// The rules:
+//   - The registry is the table in occasions.md §3, nothing else. Two kinds only: «eid» (Eid al-Fitr and Eid al-Adha,
+//     a celebration identity) and «worship-season» (content and reminders, no decoration).
+//   - The forbidden (occasions.md §4: the Mawlid, al-Isra' wal-Mi'raj, mid-Sha'ban, the Hijri new year) never turn the
+//     app: `register` refuses them, and a test sweeps the whole Hijri year (worker/test/occasions-148.test.ts).
+//   - The month's start is the server's announcement: the Umm al-Qura date after the server's offset
+//     (/api/config/hijri, set after the Supreme Court's announcement) and the person's, as the calendar takes it; never a
+//     fixed Gregorian date.
+//   - Each occasion has a kill switch in the same server file (`occasions`): `{ "ramadan": { "on": false } }` turns it
+//     off. A missing or unreadable file is the safe default below (DEFAULT_ON). The server can only turn off: an
+//     occasion this build has not built stays off whatever the file says.
+//   - The hour of the day a switch happens is a value per occasion (`switchAt`), from the server too.
+//     ينتظر المراجع الشرعي: occasions.md §5 question 1 (Maghrib, midnight or Fajr; and Eid's identity on its eve or its
+//     morning). Until his answer: Maghrib for an occasion that begins with a night (Ramadan, the last ten), Fajr for
+//     the others.
+//   - A switch never interrupts a reading or a prayer: occasion-store.ts applies a new state only at a launch, or at a
+//     return or a screen change outside the prayers' quiet windows, the rule «يتوفر إصدار جديد» keeps
+//     (native/update-rules.ts: `atRest` and `quietWindows`).
+import { hijriParts } from '../daily/hijri'
+import { ymdIn, type Ymd } from '../daily/prayer'
+import { addDays } from '../native/add-days'
+import { inQuiet } from '../native/update-rules'
+
+export type OccasionKey = 'ramadan' | 'lastTen' | 'eidFitr' | 'dhulHijjahTen' | 'arafah' | 'eidAdha' | 'tashreeq' | 'tasuaAshura'
+/** «eid»: a celebration identity (the two Eids alone); «worship-season»: content and reminders, no decoration. */
+export type OccasionType = 'eid' | 'worship-season'
+/** The hour a switch happens within the day: at Maghrib (the next Hijri day begins with its night) or at Fajr. */
+export type SwitchAt = 'maghrib' | 'fajr'
+export type HijriDay = { month: number; day: number }
+
+export type Occasion = {
+  key: OccasionKey
+  type: OccasionType
+  /** First and last Hijri day, both inclusive (day 30 is the month's end, whether it has 29 or 30 days). */
+  from: HijriDay
+  to: HijriDay
+  /** Inside another occasion: off whenever that one is off (the last ten inside Ramadan). */
+  within?: OccasionKey
+  /** The default hour of its switch (ينتظر المراجع الشرعي, occasions.md §5 question 1). */
+  switchAt: SwitchAt
+  /** Its section in relay/w1/topics/occasions.md (its verse, hadith and fatwa with their links). */
+  evidence: string
+}
+
+/** The forbidden: never an occasion of this app (occasions.md §4; the calendar and the occasion line already leave them
+ *  out, 0071-market/3-occasion.md). Their key or their day in the registry is refused. */
+export const FORBIDDEN: readonly ({ key: string } & HijriDay)[] = [
+  { key: 'mawlid', month: 3, day: 12 },
+  { key: 'israMiraj', month: 7, day: 27 },
+  { key: 'midShaban', month: 8, day: 15 },
+  { key: 'hijriNewYear', month: 1, day: 1 },
+]
+const FORBIDDEN_WORDS = /mawlid|mawlood|milad|isra|miraj|mi'raj|shaban|sha'ban|newyear|new_year|hijri_?year|muharram_?1\b/i
+
+const inSpan = (h: HijriDay, o: Pick<Occasion, 'from' | 'to'>) => {
+  const n = h.month * 100 + h.day
+  return n >= o.from.month * 100 + o.from.day && n <= o.to.month * 100 + o.to.day
+}
+
+/** The registry's gate: an occasion whose key names a forbidden one, or whose days cover a forbidden day, is refused. */
+export function register(list: readonly Occasion[]): readonly Occasion[] {
+  for (const o of list) {
+    if (FORBIDDEN_WORDS.test(o.key)) throw new Error(`occasions: «${o.key}» is forbidden (occasions.md §4)`)
+    const bad = FORBIDDEN.find((f) => inSpan(f, o))
+    if (bad) throw new Error(`occasions: «${o.key}» covers ${bad.key} (${bad.day}/${bad.month}), forbidden (occasions.md §4)`)
+    if (o.to.month * 100 + o.to.day < o.from.month * 100 + o.from.day) throw new Error(`occasions: «${o.key}» ends before it begins`)
+  }
+  return Object.freeze([...list])
+}
+
+/** The registry: occasions.md §3, its table. */
+export const OCCASIONS = register([
+  { key: 'ramadan', type: 'worship-season', from: { month: 9, day: 1 }, to: { month: 9, day: 30 }, switchAt: 'maghrib', evidence: 'occasions.md §3.1' },
+  { key: 'lastTen', type: 'worship-season', from: { month: 9, day: 21 }, to: { month: 9, day: 30 }, within: 'ramadan', switchAt: 'maghrib', evidence: 'occasions.md §3.2' },
+  { key: 'eidFitr', type: 'eid', from: { month: 10, day: 1 }, to: { month: 10, day: 1 }, switchAt: 'fajr', evidence: 'occasions.md §3.3' },
+  { key: 'dhulHijjahTen', type: 'worship-season', from: { month: 12, day: 1 }, to: { month: 12, day: 9 }, switchAt: 'fajr', evidence: 'occasions.md §3.4' },
+  { key: 'arafah', type: 'worship-season', from: { month: 12, day: 9 }, to: { month: 12, day: 9 }, within: 'dhulHijjahTen', switchAt: 'fajr', evidence: 'occasions.md §3.5' },
+  { key: 'eidAdha', type: 'eid', from: { month: 12, day: 10 }, to: { month: 12, day: 10 }, switchAt: 'fajr', evidence: 'occasions.md §3.6' },
+  { key: 'tashreeq', type: 'worship-season', from: { month: 12, day: 11 }, to: { month: 12, day: 13 }, switchAt: 'fajr', evidence: 'occasions.md §3.7' },
+  { key: 'tasuaAshura', type: 'worship-season', from: { month: 1, day: 9 }, to: { month: 1, day: 10 }, switchAt: 'fajr', evidence: 'occasions.md §3.8' },
+])
+
+/** What this build has built and turns on by default: Ramadan and the last ten. The others are registered and stay off
+ *  until Talal sees their boards (talal-1216 rule 1) and the Sharia reviewer answers occasions.md §5; the server's file
+ *  cannot turn them on. */
+export const DEFAULT_ON: Readonly<Record<OccasionKey, boolean>> = Object.freeze({
+  ramadan: true,
+  lastTen: true,
+  eidFitr: false,
+  dhulHijjahTen: false,
+  arafah: false,
+  eidAdha: false,
+  tashreeq: false,
+  tasuaAshura: false,
+})
+
+/** The server's part (web/public/config/hijri.json `occasions`): per occasion its kill switch and its hour. */
+export type OccasionConfig = Partial<Record<OccasionKey, { on?: boolean; switchAt?: SwitchAt }>>
+
+const KEYS = new Set<string>(OCCASIONS.map((o) => o.key))
+/** What the server sent, as it may be: anything not well formed is dropped (then the default stands), never guessed. */
+export function parseOccasionConfig(raw: unknown): OccasionConfig {
+  const out: OccasionConfig = {}
+  if (!raw || typeof raw !== 'object' || Array.isArray(raw)) return out
+  for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
+    if (!KEYS.has(k) || !v || typeof v !== 'object') continue
+    const x = v as Record<string, unknown>
+    const one: { on?: boolean; switchAt?: SwitchAt } = {}
+    if (typeof x.on === 'boolean') one.on = x.on
+    if (x.switchAt === 'maghrib' || x.switchAt === 'fajr') one.switchAt = x.switchAt
+    out[k as OccasionKey] = one
+  }
+  return out
+}
+
+const byKey = (k: OccasionKey) => OCCASIONS.find((o) => o.key === k)!
+
+/** On in this build with this server file: built (DEFAULT_ON), not turned off by the server, and its parent on. */
+export function occasionOn(key: OccasionKey, cfg: OccasionConfig = {}): boolean {
+  const o = byKey(key)
+  if (!DEFAULT_ON[key] || cfg[key]?.on === false) return false
+  return o.within ? occasionOn(o.within, cfg) : true
+}
+
+export const switchAtOf = (key: OccasionKey, cfg: OccasionConfig = {}): SwitchAt => cfg[key]?.switchAt ?? byKey(key).switchAt
+
+/** A day's Fajr and Maghrib (ms) at the person's place, or null without a place (then the civil day decides). */
+export type DayTimes = (day: Ymd) => { fajr: number; maghrib: number } | null
+
+/** The civil day whose Hijri date governs `now` for an occasion switching at `at`: after Maghrib the next day's (its
+ *  night has begun); before Fajr the day before's (its day has not). Without a place, the civil day. */
+export function governingDay(now: Date, timeZone: string, at: SwitchAt, times: DayTimes | null): Ymd {
+  const today = ymdIn(now, timeZone)
+  const t = times?.(today) ?? null
+  if (!t) return today
+  if (at === 'maghrib' && Number.isFinite(t.maghrib) && now.getTime() >= t.maghrib) return addDays(today, 1)
+  if (at === 'fajr' && Number.isFinite(t.fajr) && now.getTime() < t.fajr) return addDays(today, -1)
+  return today
+}
+
+/** A civil day's Umm al-Qura date after the total offset (read at its noon in UTC, as the calendar and the Ramadan page
+ *  read it). Null where the engine has no Umm al-Qura: then no occasion at all. */
+export const hijriOfDay = (d: Ymd, offset: number) => hijriParts(new Date(Date.UTC(d.y, d.m - 1, d.d, 12)), offset, 'UTC')
+
+export type OccasionState = {
+  key: OccasionKey
+  type: OccasionType
+  /** On now: in its days, and on (built, not killed). */
+  active: boolean
+  /** In its days by the date, whether on or not. */
+  inDays: boolean
+  on: boolean
+  /** The Hijri date that governs it now, and its civil day. */
+  hijri: { day: number; month: number; year: number } | null
+  day: Ymd
+}
+
+export type OccasionContext = {
+  now: Date
+  timeZone: string
+  /** The total Hijri offset (the person's and the server's, hijri.ts totalOffset). */
+  offset: number
+  config: OccasionConfig
+  times: DayTimes | null
+}
+
+/** Every registered occasion's state now. */
+export function occasionsAt(c: OccasionContext): OccasionState[] {
+  return OCCASIONS.map((o) => {
+    const day = governingDay(c.now, c.timeZone, switchAtOf(o.key, c.config), c.times)
+    const hijri = hijriOfDay(day, c.offset)
+    const inDays = !!hijri && inSpan(hijri, o)
+    const on = occasionOn(o.key, c.config)
+    return { key: o.key, type: o.type, active: inDays && on, inDays, on, hijri, day }
+  })
+}
+
+/** The occasions on now, in the registry's order (none: the ordinary app). */
+export const activeKeys = (s: readonly OccasionState[]): OccasionKey[] => s.filter((x) => x.active).map((x) => x.key)
+
+/** Whether a civil day is in an occasion's days by its date (the suhoor's days: the alarm before that day's Fajr is in
+ *  its night, so the civil day's own date is the occasion's), with the occasion on. */
+export function occasionOnDay(key: OccasionKey, d: Ymd, offset: number, cfg: OccasionConfig = {}): boolean {
+  if (!occasionOn(key, cfg)) return false
+  const h = hijriOfDay(d, offset)
+  return !!h && inSpan(h, byKey(key))
+}
+
+// ---------------------------------------------------------------------------------------------------------------------
+// Never mid-reading or mid-prayer
+
+/** What made the app look again: a launch (nothing on the screen yet), a return to the foreground, a screen change. */
+export type Trigger = 'launch' | 'resume' | 'screen'
+export type Moment = {
+  now: number
+  /** The home page at rest (App.tsx, as «يتوفر إصدار جديد» takes it): no reading, no question, no sheet open. */
+  atRest: boolean
+  /** The prayers' quiet windows around now (update-rules.ts quietWindows of review.ts bellTimes). */
+  quiet: readonly [number, number][]
+}
+
+// Any app-wide identity built later (a whole look for Ramadan or an Eid, not just the Ramadan card) must ask for rest
+// on a screen change too, `atRest` and `!inQuiet`, before it switches: a screen change here needs only the quiet
+// window, because the card and the page it governs change no screen the person is on (occasions-148 review).
+/** Whether a new state may show now. A launch: always. A return: only at rest (a reading left open stays as it was) and
+ *  outside a prayer's quiet window. A screen change: outside a prayer's quiet window (the screen left is no reading any
+ *  more). Otherwise the switch waits for the next one of these. */
+export function mayApply(trigger: Trigger, m: Moment): boolean {
+  if (trigger === 'launch') return true
+  if (inQuiet(m.now, m.quiet)) return false
+  return trigger === 'screen' || m.atRest
+}
+
+/** The keys shown after a trigger: the new ones when they may show, else those shown before (none before: the new). */
+export function latch(shown: readonly OccasionKey[] | null, wanted: readonly OccasionKey[], trigger: Trigger, m: Moment): readonly OccasionKey[] {
+  if (shown === null || mayApply(trigger, m)) return wanted
+  return shown
+}

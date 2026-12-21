@@ -5,6 +5,7 @@ import { autoRule, type Adjust } from '../../daily/method-auto'
 import { METHODS, type AsrSchool, type Method } from '../../daily/prayer'
 import { deviceStorage } from '../../storage/device'
 import { afterMs } from '../../anylang/timeout'
+import { parseOccasionConfig, type OccasionConfig } from '../../occasions/engine'
 
 const get = <T,>(key: string, fallback: T): T => {
   try {
@@ -134,28 +135,45 @@ export const GLOBAL_OFFSET_TTL_MS = 5 * 60_000
  *  (anylang/timeout.ts) is a controller and a timer, as iOS 15 has no AbortSignal.timeout; api/client.ts's timeoutSignal
  *  is the same, but that module carries build-time globals and would close a loop store → client → review → store. */
 export const GLOBAL_OFFSET_TIMEOUT_MS = 4_000
-let globalOffset: { read: Promise<number>; at: number } | null = null
+let globalOffset: { read: Promise<ServerHijri>; at: number } | null = null
 /** The last offset read well (Ramadan 1.4.0): a failed read gives it, never 0 over a known +1 (the suhoor's first night
  *  and the native sides take it, suhoor-device.ts). */
 export const GLOBAL_OFFSET_KEY = 'muslim.hijri.global.v1'
 export const lastGlobalOffset = () => Math.max(-2, Math.min(2, Math.trunc(get<number>(GLOBAL_OFFSET_KEY, 0)) || 0))
+/** The rest of the same file's last good read (occasions-148): when it was read (ms, by this device's clock) and the
+ *  occasions' kill switches and hours (occasions/engine.ts). The time goes to the native sides with the offset, so they
+ *  keep the fresher of the page's value and their own background read (fake-clock F2: never a stale offset over a newer
+ *  one); the occasions stand when the server cannot be reached. */
+export const SERVER_HIJRI_KEY = 'muslim.hijri.server.v1'
+/** What the server's /api/config/hijri gave last: the offset, the occasions' part, and when (null: never read well). */
+export type ServerHijri = { offset: number; occasions: OccasionConfig; at: number | null }
+export function lastServerHijri(): ServerHijri {
+  const x = get<{ at?: unknown; occasions?: unknown } | null>(SERVER_HIJRI_KEY, null)
+  const at = typeof x?.at === 'number' && Number.isFinite(x.at) ? x.at : null
+  return { offset: lastGlobalOffset(), occasions: parseOccasionConfig(x?.occasions), at }
+}
 /** The app came back to the foreground (NativeDevice.tsx): the next plan reads the server's offset again. */
 export const forgetGlobalOffset = () => {
   globalOffset = null
 }
-export function loadGlobalOffset(): Promise<number> {
+/** One read of the server's file serves the offset and the occasions alike (the same TTL, the same give-up). */
+export function loadServerHijri(): Promise<ServerHijri> {
   const now = Date.now()
   if (globalOffset && now >= globalOffset.at && now - globalOffset.at < GLOBAL_OFFSET_TTL_MS) return globalOffset.read
   const read = fetch(hijriHref(), { signal: afterMs(GLOBAL_OFFSET_TIMEOUT_MS) })
     .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-    .then((j: { offset?: unknown }) => {
+    .then((j: { offset?: unknown; occasions?: unknown }): ServerHijri => {
       const n = Number(j?.offset)
-      if (!Number.isInteger(n)) return lastGlobalOffset()
+      if (!Number.isInteger(n)) return lastServerHijri()
       const v = Math.max(-2, Math.min(2, n))
+      const occasions = parseOccasionConfig(j?.occasions)
+      const at = Date.now()
       set(GLOBAL_OFFSET_KEY, v)
-      return v
+      set(SERVER_HIJRI_KEY, { at, occasions })
+      return { offset: v, occasions, at }
     })
-    .catch(() => lastGlobalOffset())
+    .catch(() => lastServerHijri())
   globalOffset = { read, at: now }
   return read
 }
+export const loadGlobalOffset = (): Promise<number> => loadServerHijri().then((r) => r.offset)

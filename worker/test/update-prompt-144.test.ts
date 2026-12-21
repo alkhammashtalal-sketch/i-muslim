@@ -263,9 +263,11 @@ describe('the screen’s words in the 32 languages (CLAUDE.md §4), and its plac
   it('mounted in the apps only, at rest only: past the welcome, the home page, no question, sheet or reading', () => {
     const app = read('web/src/App.tsx')
     expect(app).toContain("const UpdatePrompt = lazy(() => import('./v2/update/UpdatePrompt'))")
+    // occasions-148: the same «at rest», named once for the update screen and the occasions' switch
     expect(app).toContain(
-      "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}",
+      "const atRest = !welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null",
     )
+    expect(app).toContain('atRest={atRest}')
     expect(app).toMatch(/\{isNative\(\) && \(\s*<Suspense fallback=\{null\}>\s*\{\/\*[^*]*\*\/\}\s*<UpdatePrompt/)
   })
   it('the store opened with the app’s own launcher; no new plugin, no native code', () => {

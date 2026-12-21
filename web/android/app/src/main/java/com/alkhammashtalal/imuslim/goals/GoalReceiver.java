@@ -10,6 +10,7 @@ import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
 import com.alkhammashtalal.imuslim.MainActivity;
 import com.alkhammashtalal.imuslim.R;
+import com.alkhammashtalal.imuslim.suhoor.SuhoorStore;
 
 /**
  * A goal's reminder (add-on 0072-add280): its alarm arriving shows the notification with «تم» and «ذكّرني بعد ١٠
@@ -78,7 +79,9 @@ public class GoalReceiver extends BroadcastReceiver {
         NotificationManagerCompat nm = NotificationManagerCompat.from(ctx);
         if (!nm.areNotificationsEnabled()) return;
         GoalStore.channels(ctx);
-        boolean alarm = "alarm".equals(in.getStringExtra("style"));
+        // fake-clock F3 (occasions-148): an alarm that comes within two minutes of a suhoor alarm (an inexact delivery
+        // after «Alarms & reminders» was withdrawn, or an announcement read here moving the suhoor) shows as a reminder
+        boolean alarm = "alarm".equals(in.getStringExtra("style")) && !SuhoorStore.nearSuhoor(ctx, System.currentTimeMillis());
         boolean later = in.getBooleanExtra("later", false);
         int id = in.getIntExtra("id", 0);
         NotificationCompat.Builder b = new NotificationCompat.Builder(ctx, GoalStore.channelId(alarm, in.getStringExtra("sound")))

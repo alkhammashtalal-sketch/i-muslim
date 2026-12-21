@@ -38,17 +38,24 @@ public final class SuhoorRules {
         public final String sub;
         /** The server offsets under which this is a fasting day; null: under every one. */
         public final int[] globals;
+        /** A Ramadan day: dropped while the server's «ramadan» is off (occasions-148 review; suhoor.ts SuhoorNative). */
+        public final boolean ramadan;
 
         public Slot(String day, long at, long fajr, String sub) {
             this(day, at, fajr, sub, null);
         }
 
         public Slot(String day, long at, long fajr, String sub, int[] globals) {
+            this(day, at, fajr, sub, globals, false);
+        }
+
+        public Slot(String day, long at, long fajr, String sub, int[] globals, boolean ramadan) {
             this.day = day;
             this.at = at;
             this.fajr = fajr;
             this.sub = sub == null ? "" : sub;
             this.globals = globals;
+            this.ramadan = ramadan;
         }
 
         public boolean under(int global) {
@@ -65,13 +72,18 @@ public final class SuhoorRules {
 
     /** As above, only the days of the server offset `global` (NO_GLOBAL: every day). */
     public static List<Slot> wanted(boolean on, List<Slot> slots, long now, int max, int global) {
+        return wanted(on, slots, now, max, global, true);
+    }
+
+    /** As above, without the Ramadan days while the server's «ramadan» is off (occasions-148 review). */
+    public static List<Slot> wanted(boolean on, List<Slot> slots, long now, int max, int global, boolean ramadanOn) {
         List<Slot> out = new ArrayList<>();
         if (!on || slots == null || max <= 0) return out;
         List<Slot> sorted = new ArrayList<>(slots);
         Collections.sort(sorted, (a, b) -> Long.compare(a.at, b.at));
         Set<String> seen = new HashSet<>();
         for (Slot s : sorted) {
-            if (s.at <= now + LEAD_MS || s.at >= s.fajr || seen.contains(s.day) || !s.under(global)) continue;
+            if (s.at <= now + LEAD_MS || s.at >= s.fajr || seen.contains(s.day) || !s.under(global) || (s.ramadan && !ramadanOn)) continue;
             seen.add(s.day);
             out.add(s);
             if (out.size() >= max) break;
@@ -109,6 +121,38 @@ public final class SuhoorRules {
         } catch (NumberFormatException e) {
             return NO_GLOBAL;
         }
+    }
+
+    /** The server's «ramadan» switch in /api/config/hijri's answer: 0 when `occasions.ramadan.on` is false, 1 for any
+     *  other well-formed answer (no `occasions`: an older server, on), -1 when it is not well formed (nothing changes).
+     *  Plain text, as parseGlobal. */
+    public static int parseRamadanOn(String body) {
+        if (parseGlobal(body) == NO_GLOBAL) return -1;
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"ramadan\"\\s*:\\s*\\{([^{}]*)\\}").matcher(body);
+        if (m.find() && m.group(1).matches("(?s).*\"on\"\\s*:\\s*false.*")) return 0;
+        return 1;
+    }
+
+    /** No goal «منبّه» within this of a suhoor alarm (suhoor.ts SUHOOR_GOAL_APART_MS; GoalActionsCore.swift `apart`). */
+    public static final long GOAL_APART_MS = 2 * 60_000L;
+
+    /** Whether a server offset read at `at` (ms; -1: no time, the page never read the server) replaces the one kept,
+     *  read at `had` (-1: none kept with a time). An older read never replaces a newer one (occasions-148, fake-clock F2:
+     *  a page offline at an open sends its last good value, which may be older than this side's own read). */
+    public static boolean fresher(long at, long had) {
+        if (had < 0) return true;
+        return at >= 0 && at >= had;
+    }
+
+    /** Whether a goal's alarm at `t` would come within GOAL_APART_MS of a suhoor alarm: the one that rang last (`lastRing`,
+     *  0: none), or a day's alarm under the server offset in force (its lead not applied: an inexact goal may come early
+     *  or late). Then the goal comes as its notification (fake-clock F3: GoalReceiver and GoalStore.arm on Android, as
+     *  GoalActionsCore.wantedAlarms keeps it on the iPhone). */
+    public static boolean nearSuhoor(long t, long lastRing, boolean on, List<Slot> slots, int global) {
+        if (lastRing > 0 && Math.abs(t - lastRing) < GOAL_APART_MS) return true;
+        if (!on || slots == null) return false;
+        for (Slot s : slots) if (s.under(global) && Math.abs(s.at - t) < GOAL_APART_MS) return true;
+        return false;
     }
 
     /** When the ringing stops by itself: five minutes, never past Fajr. */

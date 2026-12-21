@@ -24,6 +24,12 @@ public class SuhoorAlarmPlugin extends Plugin {
             for (String k : new String[] {"title", "stop", "snooze", "channel"}) o.put(k, call.getString(k, ""));
             Integer g = call.getInt("global");
             if (g != null) o.put("global", g);
+            // when the page read it from the server (occasions-148): the fresher of it and this side's own read is kept
+            Double at = call.getDouble("globalAt");
+            if (at != null && !at.isNaN() && !at.isInfinite()) o.put("globalAt", at.longValue());
+            // the server's «ramadan» switch the page read with the offset (occasions-148 review); absent: on
+            Boolean ramadanOn = call.getBoolean("ramadanOn");
+            if (ramadanOn != null) o.put("ramadanOn", ramadanOn.booleanValue());
             String url = call.getString("hijriUrl", "");
             if (url.startsWith("https://") || url.startsWith("http://")) o.put("hijriUrl", url);
             JSArray slots = call.getArray("slots");
