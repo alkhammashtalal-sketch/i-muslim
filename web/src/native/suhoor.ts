@@ -114,13 +114,17 @@ export const GLOBAL_OFFSETS = [-2, -1, 0, 1, 2] as const
 /** For the native alarms: the days of every server offset, each with the offsets under which it is a fasting day, so the
  *  phone sets the right ones when the offset changes on a night the app is not opened (SuhoorPlanCore.swift `globals`,
  *  SuhoorRules.java). The day's time does not depend on the offset. */
-export function suhoorSlotsByGlobal(i: Omit<SuhoorInput, 'offset'> & { user: number }): (SuhoorSlot & { globals: number[] })[] {
-  const by = new Map<string, SuhoorSlot & { globals: number[] }>()
+export function suhoorSlotsByGlobal(i: Omit<SuhoorInput, 'offset'> & { user: number }): (SuhoorSlot & { globals: number[]; ramadan: boolean })[] {
+  const by = new Map<string, SuhoorSlot & { globals: number[]; ramadan: boolean }>()
   for (const g of GLOBAL_OFFSETS)
     for (const s of suhoorSlots({ ...i, offset: totalOffset(i.user, g) })) {
       const had = by.get(s.day)
-      if (had) had.globals.push(g)
-      else by.set(s.day, { ...s, globals: [g] })
+      // `ramadan`: a Ramadan day under every offset it is kept for, so the server's kill switch takes it away on the
+      // phone (occasions-148 review); a day that is also the person's own fast (Monday, a white day) under one keeps it.
+      if (had) {
+        had.globals.push(g)
+        had.ramadan = had.ramadan && s.reason === 'ramadan'
+      } else by.set(s.day, { ...s, globals: [g], ramadan: s.reason === 'ramadan' })
     }
   return [...by.values()].sort((a, b) => a.at - b.at)
 }
@@ -199,7 +203,7 @@ export function suhoorPath(platform: 'ios' | 'android' | 'web', alarm: { support
 /** The id of a day's suhoor in the notifications' plan (bells.ts alertId, kind «suhoor»). */
 /** `intended`: a day only the person's intention gives an alarm (B16): calendar-plan.ts places it in the room the adhan
  *  leaves, not in the suhoor's own place of the budget. */
-export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound; intended?: true }
+export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound; intended?: true; ramadan?: true }
 export const SUHOOR_URL = '/today/ramadan'
 
 /** The notifications before iOS 26 (or with AlarmKit refused): one a day, the alarm's words, the Ramadan page. */
@@ -209,7 +213,7 @@ export function suhoorAlerts(slots: readonly SuhoorSlot[], prefs: SuhoorPrefs, l
   return slots.map((s) => {
     const [y, m, dd] = s.day.split('-').map(Number)
     const time = timeOf(new Date(s.fajr), lang as Lang, timeZone)
-    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: t.notifBody.replace('{time}', time).replace('{d}', d), url: SUHOOR_URL, sound: prefs.sound, ...(s.reason === 'intended' ? { intended: true as const } : {}) }
+    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: t.notifBody.replace('{time}', time).replace('{d}', d), url: SUHOOR_URL, sound: prefs.sound, ...(s.reason === 'intended' ? { intended: true as const } : {}), ...(s.reason === 'ramadan' ? { ramadan: true as const } : {}) }
   })
 }
 
@@ -221,7 +225,11 @@ export type SuhoorNative = {
   stop: string
   snooze: string
   channel: string
-  slots: { day: string; at: number; fajr: number; sub: string; globals?: number[] }[]
+  /** `ramadan`: a Ramadan day, which the native sides drop while the server's «ramadan» is off (occasions-148 review). */
+  slots: { day: string; at: number; fajr: number; sub: string; globals?: number[]; ramadan?: true }[]
+  /** The server's «ramadan» switch the page read with the offset (occasions/engine.ts occasionOn), kept by the same
+   *  fresher-read rule; absent: on. */
+  ramadanOn?: boolean
   /** The server's Hijri offset the page read (its last good value), and the address to read it again from. */
   global?: number
   hijriUrl?: string
@@ -230,16 +238,16 @@ export type SuhoorNative = {
    *  newer one. Absent: never read well (the native side's own value stands, if it has one). */
   globalAt?: number
 }
-export function suhoorNative(slots: readonly (SuhoorSlot & { globals?: number[] })[], prefs: SuhoorPrefs, lang: string, timeZone: string, stop: string, server?: { global: number; hijriUrl?: string; globalAt?: number | null }): SuhoorNative {
+export function suhoorNative(slots: readonly (SuhoorSlot & { globals?: number[]; ramadan?: boolean })[], prefs: SuhoorPrefs, lang: string, timeZone: string, stop: string, server?: { global: number; hijriUrl?: string; globalAt?: number | null; ramadanOn?: boolean }): SuhoorNative {
   const t = suhoorText(lang)
   return {
-    ...(server ? { global: server.global, ...(server.hijriUrl && /^https?:\/\//.test(server.hijriUrl) ? { hijriUrl: server.hijriUrl } : {}), ...(typeof server.globalAt === 'number' && Number.isFinite(server.globalAt) ? { globalAt: server.globalAt } : {}) } : {}),
+    ...(server ? { global: server.global, ...(server.hijriUrl && /^https?:\/\//.test(server.hijriUrl) ? { hijriUrl: server.hijriUrl } : {}), ...(typeof server.globalAt === 'number' && Number.isFinite(server.globalAt) ? { globalAt: server.globalAt } : {}), ...(typeof server.ramadanOn === 'boolean' ? { ramadanOn: server.ramadanOn } : {}) } : {}),
     on: suhoorActive(prefs),
     sound: prefs.sound,
     title: t.alarmTitle,
     stop,
     snooze: t.snooze,
     channel: t.name,
-    slots: slots.map((s) => ({ day: s.day, at: s.at, fajr: s.fajr, sub: t.alarmSub.replace('{time}', timeOf(new Date(s.fajr), lang as Lang, timeZone)), ...(s.globals ? { globals: s.globals } : {}) })),
+    slots: slots.map((s) => ({ day: s.day, at: s.at, fajr: s.fajr, sub: t.alarmSub.replace('{time}', timeOf(new Date(s.fajr), lang as Lang, timeZone)), ...(s.globals ? { globals: s.globals } : {}), ...((s.ramadan ?? s.reason === 'ramadan') ? { ramadan: true as const } : {}) })),
   }
 }

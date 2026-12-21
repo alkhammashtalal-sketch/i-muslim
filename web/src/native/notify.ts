@@ -233,6 +233,9 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
   // iPhone (Talal 7 Dec, adhan.md (د)): the alert's own time in its extra, the one time the native side ever reads back
   // (AlertPlan.swift: the sync, «فحص الأذان», the log), never a trigger's «next date». Android is left as it was.
   if (platform === 'ios') n.extra = { ...n.extra, at: a.at }
+  // iPhone, a Ramadan day's suhoor (occasions-148 review): marked, so the background refresh takes it away when the
+  // server's «ramadan» is off while the app is closed (SuhoorPlanCore.swift dropRamadan).
+  if (platform === 'ios' && a.kind === 'suhoor' && (a as Partial<SuhoorAlert>).ramadan) n.extra = { ...n.extra, ramadan: true }
   // iPhone, a prayer's entry (add-on 0072-add284 §1): its sound named in its extra too, so «فحص الأذان» reads the pending
   // ones back against the chosen sound (adhan-always.ts staleSounds), and as `clip`, which the native side
   // (AdhanAlarm.swift syncNotifications) takes off while an adhan alarm rings that minute and gives back when it is gone.

@@ -13,7 +13,7 @@ import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../d
 import { addDays } from '../native/add-days'
 import { quietWindows } from '../native/update-rules'
 import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions, type ServerHijri } from '../v2/daily/store'
-import { activeKeys, latch, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type SwitchAt, type Trigger } from './engine'
+import { activeKeys, mayApply, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type SwitchAt, type Trigger } from './engine'
 
 const zone = () => savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
 
@@ -52,35 +52,53 @@ function bells(now: Date): number[] {
   }
 }
 
+/** The total Hijri offset (the person's and the server's) a server file gives. */
+const offsetOf = (server: ServerHijri) => totalOffset(loadHijriOffset(), server.offset)
+
 /** The occasions the date wants now, with a server file. */
 export function wantedOccasions(server: ServerHijri, now = new Date()): OccasionKey[] {
-  return activeKeys(occasionsAt({ now, timeZone: zone(), offset: totalOffset(loadHijriOffset(), server.offset), config: server.occasions, times: placeTimes() }))
+  return activeKeys(occasionsAt({ now, timeZone: zone(), offset: offsetOf(server), config: server.occasions, times: placeTimes() }))
 }
 
 let shown: readonly OccasionKey[] | null = null
+/** The offset `shown` was decided with, applied with it and only with it (occasions-148 review): the Ramadan card and
+ *  page count their days by this, never by another read (hijri-offset.ts once started at 0), so a true Ramadan day the
+ *  engine shows is never «off» on the card. */
+let shownOffset = 0
 const subs = new Set<() => void>()
 const same = (a: readonly OccasionKey[] | null, b: readonly OccasionKey[] | null) => !!a && !!b && a.length === b.length && a.every((k, i) => k === b[i])
-function show(next: readonly OccasionKey[]) {
-  if (same(shown, next)) return
-  shown = next
+function show(next: readonly OccasionKey[], offset: number) {
+  if (same(shown, next) && offset === shownOffset) return
+  if (!same(shown, next)) shown = next
+  shownOffset = offset
   for (const f of subs) f()
+}
+function first(now: Date) {
+  const server = lastServerHijri()
+  show(wantedOccasions(server, now), offsetOf(server))
 }
 
 /** Look again: the date and the server now, shown if `trigger` allows (engine.ts mayApply), else kept for later. */
 export async function refreshOccasions(trigger: Trigger, atRest: boolean, now = () => new Date()): Promise<readonly OccasionKey[]> {
-  if (shown === null) show(wantedOccasions(lastServerHijri(), now()))
+  if (shown === null) first(now())
   const server = await loadServerHijri().catch(() => lastServerHijri())
   const at = now()
   // A launch's server answer comes after the first screen: from then on it is a return (never over a reading).
   const t: Trigger = trigger === 'launch' ? 'resume' : trigger
-  show(latch(shown, wantedOccasions(server, at), t, { now: at.getTime(), atRest, quiet: quietWindows(bells(at)) }))
+  // engine.ts latch, with the offset applied together with the keys
+  if (mayApply(t, { now: at.getTime(), atRest, quiet: quietWindows(bells(at)) })) show(wantedOccasions(server, at), offsetOf(server))
   return shown!
 }
 
 /** What shows now (the launch's value from the device's copy at the first call). */
 export function shownOccasions(now = new Date()): readonly OccasionKey[] {
-  if (shown === null) show(wantedOccasions(lastServerHijri(), now))
+  if (shown === null) first(now)
   return shown!
+}
+/** The offset the occasions shown were decided with (the Ramadan card and page count their days by it). */
+export function occasionOffset(now = new Date()): number {
+  if (shown === null) first(now)
+  return shownOffset
 }
 const subscribe = (f: () => void) => {
   subs.add(f)
@@ -90,8 +108,12 @@ export function useOccasions(): readonly OccasionKey[] {
   return useSyncExternalStore(subscribe, () => shownOccasions())
 }
 export const useOccasion = (key: OccasionKey): boolean => useOccasions().includes(key)
+export function useOccasionOffset(): number {
+  return useSyncExternalStore(subscribe, () => occasionOffset())
+}
 
 /** For the tests and the fake clock: forget what was shown (a cold launch). */
 export const resetOccasions = () => {
   shown = null
+  shownOffset = 0
 }

@@ -204,6 +204,9 @@ export type Moment = {
   quiet: readonly [number, number][]
 }
 
+// Any app-wide identity built later (a whole look for Ramadan or an Eid, not just the Ramadan card) must ask for rest
+// on a screen change too, `atRest` and `!inQuiet`, before it switches: a screen change here needs only the quiet
+// window, because the card and the page it governs change no screen the person is on (occasions-148 review).
 /** Whether a new state may show now. A launch: always. A return: only at rest (a reading left open stays as it was) and
  *  outside a prayer's quiet window. A screen change: outside a prayer's quiet window (the screen left is no reading any
  *  more). Otherwise the switch waits for the next one of these. */

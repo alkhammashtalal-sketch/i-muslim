@@ -3,11 +3,12 @@
 // native/widget-data.ts since 28a49ed). Shared by the share sheets; open to the cards.
 import { useEffect, useState } from 'react'
 import { totalOffset } from '../../daily/hijri'
-import { loadGlobalOffset, loadHijriOffset } from './store'
+import { lastGlobalOffset, loadGlobalOffset, loadHijriOffset } from './store'
 
 export function useHijriOffset(): number {
   const [user] = useState(loadHijriOffset)
-  const [global, setGlobal] = useState(0)
+  // the last good read kept on the device first (occasions-148 review), never 0 while the server's answer is on its way
+  const [global, setGlobal] = useState(lastGlobalOffset)
   useEffect(() => {
     let alive = true
     loadGlobalOffset().then((n) => alive && setGlobal(n))

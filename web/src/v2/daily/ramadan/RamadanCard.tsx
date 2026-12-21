@@ -7,7 +7,6 @@ import { useI18n } from '../../../i18n'
 import { savedPlace } from '../../../daily/location'
 import { dayTimes, ymdIn } from '../../../daily/prayer'
 import { fill, num, timeOf } from '../format'
-import { useHijriOffset } from '../hijri-offset'
 import { IcCalendar, IcChevron } from '../icons'
 import { useNow } from '../prayer-state'
 import { openToday } from '../Screen'
@@ -15,7 +14,7 @@ import { loadPrayerPrefs, prayerOptions } from '../store'
 import { TODAY } from '../strings-today'
 import { daysText, RAMADAN_PATH } from './days-text'
 import { cardShown, ramadanShownState } from './ramadan-model'
-import { switchHour, timesAt, useOccasion } from '../../../occasions/occasion-store'
+import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
 import { RAMADAN } from './strings-ramadan'
 import { CompactCard, isCompact, SealMoon, useCardView } from '../../home/yourday/Card'
 import './ramadan.css'
@@ -25,7 +24,7 @@ export function RamadanCard() {
   const view = useCardView()
   const R = RAMADAN[lang]
   const s = TODAY[lang]
-  const offset = useHijriOffset()
+  const offset = useOccasionOffset() // the one the engine decided with (occasions-148 review)
   const now = useNow(60_000)
   const place = savedPlace()
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone

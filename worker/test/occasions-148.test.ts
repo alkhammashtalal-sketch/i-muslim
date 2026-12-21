@@ -26,7 +26,8 @@ import {
 import { addDays } from '../../web/src/native/add-days'
 import { dayTimes, type Ymd } from '../../web/src/daily/prayer'
 import { ramadanShownState, ramadanState } from '../../web/src/v2/daily/ramadan/ramadan-model'
-import { suhoorReason, suhoorSlots, SUHOOR_DEFAULTS } from '../../web/src/native/suhoor'
+import { suhoorAlerts, suhoorNative, suhoorReason, suhoorSlots, suhoorSlotsByGlobal, SUHOOR_DEFAULTS } from '../../web/src/native/suhoor'
+import { toNotification } from '../../web/src/native/notify'
 
 const ROOT = path.resolve(__dirname, '../..')
 const TZ = 'Asia/Riyadh'
@@ -153,6 +154,36 @@ describe('the switch hour (ينتظر المراجع الشرعي, occasions.md 
     expect(keysAt(at('2027-02-08', 0, 1), 0, {}, null)).toEqual(['ramadan'])
   })
 
+  it('at Maghrib exactly it turns, a millisecond before it does not (the instant, not the minute)', () => {
+    const m = maghribOf('2027-02-07')
+    expect(keysAt(new Date(m - 1), 0)).toEqual([])
+    expect(keysAt(new Date(m), 0)).toEqual(['ramadan'])
+    expect(governingDay(new Date(m), TZ, 'maghrib', times)).toEqual(ymd('2027-02-08'))
+    expect(governingDay(new Date(m - 1), TZ, 'maghrib', times)).toEqual(ymd('2027-02-07'))
+  })
+
+  it('a clock change (New York, 14 Mar and 7 Nov 2027): the switch is the prayer’s instant, the day the place’s own', () => {
+    const NY = { lat: 40.7128, lng: -74.006, timeZone: 'America/New_York' }
+    const nyTimes: DayTimes = (d) => {
+      const t = dayTimes(NY, d, OPTS)
+      return { fajr: t.fajr.getTime(), maghrib: t.maghrib.getTime() }
+    }
+    for (const day of ['2027-03-14', '2027-11-07']) {
+      const t = nyTimes(ymd(day))!
+      const next = addDays(ymd(day), 1)
+      const prev = addDays(ymd(day), -1)
+      expect(governingDay(new Date(t.maghrib - 1), NY.timeZone, 'maghrib', nyTimes)).toEqual(ymd(day))
+      expect(governingDay(new Date(t.maghrib), NY.timeZone, 'maghrib', nyTimes)).toEqual(next)
+      expect(governingDay(new Date(t.fajr - 1), NY.timeZone, 'fajr', nyTimes)).toEqual(prev)
+      expect(governingDay(new Date(t.fajr), NY.timeZone, 'fajr', nyTimes)).toEqual(ymd(day))
+    }
+    // the hour that does not exist (02:00–03:00 on 14 Mar) and the one that comes twice (01:00–02:00 on 7 Nov): still
+    // that civil day, before Fajr (the day before for a Fajr occasion)
+    expect(governingDay(new Date('2027-03-14T07:30:00Z'), NY.timeZone, 'fajr', nyTimes)).toEqual(ymd('2027-03-13')) // 03:30 EDT
+    expect(governingDay(new Date('2027-11-07T05:30:00Z'), NY.timeZone, 'maghrib', nyTimes)).toEqual(ymd('2027-11-07')) // 01:30 EDT
+    expect(governingDay(new Date('2027-11-07T06:30:00Z'), NY.timeZone, 'maghrib', nyTimes)).toEqual(ymd('2027-11-07')) // 01:30 EST
+  })
+
   it('the suhoor’s days are the civil days by date, under the kill switch', () => {
     expect(occasionOnDay('ramadan', ymd('2027-02-08'), 0)).toBe(true)
     expect(occasionOnDay('ramadan', ymd('2027-02-08'), -1)).toBe(false)
@@ -217,6 +248,33 @@ describe('the suhoor’s Ramadan days follow the kill switch (suhoor.ts)', () =>
   })
 })
 
+describe('the kill switch reaches the phone’s alarms with the app closed (occasions-148 review)', () => {
+  it('the native slots are tagged Ramadan only when Ramadan under every offset kept; the person’s own fast under one keeps it untagged', () => {
+    const prefs = { ...SUHOOR_DEFAULTS, on: true, monThu: true }
+    const by = suhoorSlotsByGlobal({ place: RIYADH, ...OPTS, user: 0, prefs, now: at('2027-03-05', 20), days: 4 })
+    const of = (d: string) => by.find((x) => x.day === d)
+    // 8 Mar is a Monday: Ramadan under −2, −1, 0; Eid under +1; the person’s Monday (2 Shawwal) under +2
+    expect(of('2027-03-08')?.globals).toEqual([-2, -1, 0, 2])
+    expect(of('2027-03-08')?.ramadan).toBe(false)
+    expect(of('2027-03-07')?.ramadan).toBe(true)
+    const n = suhoorNative(by, prefs, 'ar', TZ, 'إيقاف', { global: 0, globalAt: 5, ramadanOn: false })
+    expect(n.ramadanOn).toBe(false)
+    expect(n.slots.find((x) => x.day === '2027-03-08')?.ramadan).toBeUndefined()
+    expect(n.slots.find((x) => x.day === '2027-03-07')?.ramadan).toBe(true)
+    expect(suhoorNative(by, prefs, 'ar', TZ, 'إيقاف', { global: 0 }).ramadanOn).toBeUndefined()
+  })
+  it('before iOS 26 the Ramadan suhoor notification carries the mark the background refresh removes it by', () => {
+    const prefs = { ...SUHOOR_DEFAULTS, on: true }
+    const slots = suhoorSlots({ place: RIYADH, ...OPTS, offset: 0, prefs, now: at('2027-02-07', 20), days: 2 })
+    const [a] = suhoorAlerts(slots, prefs, 'ar', TZ, () => 77)
+    expect(a.ramadan).toBe(true)
+    const ios = toNotification(a as never, true, 'ios') as { extra: Record<string, unknown> }
+    expect(ios.extra.ramadan).toBe(true)
+    const and = toNotification(a as never, true, 'android') as { extra: Record<string, unknown> }
+    expect(and.extra.ramadan).toBeUndefined()
+  })
+})
+
 describe('the server file’s read (v2/daily/store.ts loadServerHijri)', () => {
   const mem = new Map<string, string>()
   beforeEach(() => {
@@ -241,6 +299,30 @@ describe('the server file’s read (v2/daily/store.ts loadServerHijri)', () => {
     answer = new Error('offline')
     const again = await store.loadServerHijri()
     expect(again).toEqual(r)
+  })
+  it('one offset for the engine and the Ramadan card and page (occasions-148 review): the device’s +1 before the server answers, never 0', async () => {
+    // the server said +1 yesterday; today its answer is still on the way (a slow network) when the home draws
+    mem.set('muslim.hijri.global.v1', '1')
+    mem.set('muslim.hijri.server.v1', JSON.stringify({ at: 1, occasions: { ramadan: { on: true }, lastTen: { on: true } } }))
+    vi.stubGlobal('fetch', () => new Promise(() => {}))
+    const occ = await import('../../web/src/occasions/occasion-store')
+    const now = new Date('2027-02-07T09:00:00Z') // 7 Feb, noon in Riyadh: 1 Ramadan under +1, 30 Sha'ban under 0
+    expect(occ.shownOccasions(now)).toEqual(['ramadan'])
+    expect(occ.occasionOffset(now)).toBe(1)
+    // the card and the page count by the engine's offset: Ramadan's first day, not «off»
+    const card = ramadanShownState(now, TZ, occ.occasionOffset(now), true, null)
+    expect([card.phase, card.dayN]).toEqual(['ramadan', 1])
+    // what the card showed before (useHijriOffset at 0 until the fetch): not Ramadan on a true Ramadan day
+    expect(ramadanShownState(now, TZ, 0, true, null).phase).not.toBe('ramadan')
+    // and the hook's first value is now the device's last good read
+    const store = await import('../../web/src/v2/daily/store')
+    expect(store.lastGlobalOffset()).toBe(1)
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/hijri-offset.ts'), 'utf8')).toContain('useState(lastGlobalOffset)')
+    for (const f of ['RamadanCard.tsx', 'RamadanPage.tsx']) {
+      const c = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/ramadan', f), 'utf8')
+      expect(c).toContain('const offset = useOccasionOffset()')
+      expect(c).not.toContain('useHijriOffset')
+    }
   })
   it('a file without `occasions` (a server before this build) keeps the defaults', async () => {
     vi.stubGlobal('fetch', async () => ({ ok: true, json: async () => ({ offset: 1 }) }))

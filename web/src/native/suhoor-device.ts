@@ -7,7 +7,7 @@
 import { registerPlugin } from '@capacitor/core'
 import { deviceStorage } from '../storage/device'
 import type { AsrSchool, LatLng, Method, PrayerOptions, Ymd } from '../daily/prayer'
-import type { OccasionConfig } from '../occasions/engine'
+import { occasionOn, type OccasionConfig } from '../occasions/engine'
 import { loadSuhoorPrefs, suhoorActive, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
 
 export type SuhoorAuth = 'notDetermined' | 'denied' | 'authorized' | 'inexact'
@@ -66,7 +66,7 @@ export async function suhoorSide(i: SuhoorSideInput, deps: SuhoorDeps = appDeps)
   const slots = suhoorActive(prefs) && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now(), occasions: i.server?.occasions }) : []
   // the alarms: every server offset's days, tagged, so the phone follows an announcement made while the app is closed
   const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now(), occasions: i.server.occasions }) : slots
-  const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl, globalAt: i.server.globalAt } : undefined)
+  const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl, globalAt: i.server.globalAt, ramadanOn: occasionOn('ramadan', i.server.occasions) } : undefined)
   if (!suhoorActive(prefs) && !deps.used()) return { path: suhoorPath(i.platform, null), alerts: [], native: null }
   if (suhoorActive(prefs)) deps.markUsed()
   const path = suhoorPath(i.platform, await deps.available())
