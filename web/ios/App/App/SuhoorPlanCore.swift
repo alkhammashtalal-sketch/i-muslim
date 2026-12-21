@@ -27,6 +27,8 @@ enum SuhoorPlanCore {
         var sub: String         // «أذان الفجر ٤:٤٢ ص», as the page writes it
         /// The server offsets (−2…2) under which this is a fasting day; nil: under every one.
         var globals: [Int]? = nil
+        /// A Ramadan day: dropped while the server's «ramadan» is off (occasions-148 review; suhoor.ts SuhoorNative).
+        var ramadan: Bool? = nil
     }
 
     struct Saved: Codable, Equatable {
@@ -40,6 +42,8 @@ enum SuhoorPlanCore {
         /// The server offset the page read (its last good value), and where to read it again.
         var global: Int? = nil
         var hijriUrl: String? = nil
+        /// The server's «ramadan» switch the page read with the offset; nil: on.
+        var ramadanOn: Bool? = nil
     }
 
     static let key = "muslim.suhoor.v1"
@@ -89,10 +93,11 @@ enum SuhoorPlanCore {
     static func wanted(_ s: Saved?, now: Double, max: Int = days, global: Int? = nil, defaults d: UserDefaults = .standard) -> [Slot] {
         guard let s = s, s.on, max > 0 else { return [] }
         let g = global ?? currentGlobal(s, d)
+        let ramadanOn = currentRamadanOn(s, d)
         var seen = Set<String>()
         var out: [Slot] = []
         for slot in s.slots.sorted(by: { $0.at < $1.at }) where slot.at > now + leadMs && slot.at < slot.fajr && !seen.contains(slot.day)
-            && (g == nil || slot.globals == nil || slot.globals!.contains(g!)) {
+            && (g == nil || slot.globals == nil || slot.globals!.contains(g!)) && (ramadanOn || slot.ramadan != true) {
             seen.insert(slot.day)
             out.append(slot)
             if out.count >= max { break }
@@ -181,6 +186,37 @@ enum SuhoorPlanCore {
         }
         d.set(clampGlobal(n), forKey: globalKey)
         if let at = at { d.set(at, forKey: globalAtKey) }
+    }
+
+    // MARK: the server's «ramadan» switch (occasions-148 review: the kill switch reaches the alarms with the app closed)
+
+    static let ramadanOnKey = "muslim.occasions.ramadan.on"
+    static let ramadanOnAtKey = "muslim.occasions.ramadan.on.at"
+    /// The switch in force: the one read here last, else the page's, else on.
+    static func currentRamadanOn(_ s: Saved?, _ d: UserDefaults = .standard) -> Bool {
+        if let b = d.object(forKey: ramadanOnKey) as? Bool { return b }
+        return s?.ramadanOn ?? true
+    }
+    /// /api/config/hijri's answer: false when `occasions.ramadan.on` is false, true for any other well-formed answer
+    /// (no `occasions`: an older server, on), nil when the answer is not well formed (then nothing changes).
+    static func parseRamadanOn(_ data: Data) -> Bool? {
+        guard parseGlobal(data) != nil, let o = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return nil }
+        let r = (o["occasions"] as? [String: Any])?["ramadan"] as? [String: Any]
+        return (r?["on"] as? Bool) != false
+    }
+    /// Keep a switch read, by keepGlobal's rule: an older read never replaces a newer one, one without a time never one with.
+    static func keepRamadanOn(_ b: Bool?, at: Double? = nil, _ d: UserDefaults = .standard) {
+        guard let b = b else { return }
+        if let had = d.object(forKey: ramadanOnAtKey) as? Double {
+            guard let at = at, at >= had else { return }
+        }
+        d.set(b, forKey: ramadanOnKey)
+        if let at = at { d.set(at, forKey: ramadanOnAtKey) }
+    }
+    /// Before iOS 26 (the suhoor as notifications): the pending ones to take away while «ramadan» is off, those the page
+    /// marked a Ramadan day (notify.ts `extra.ramadan`).
+    static func dropRamadan(_ pending: [(id: String, kind: String, ramadan: Bool)], on: Bool) -> [String] {
+        on ? [] : pending.filter { $0.kind == "suhoor" && $0.ramadan }.map(\.id)
     }
 
     // MARK: an alarm stopped

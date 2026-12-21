@@ -236,6 +236,33 @@ case "fresher":
     d.removePersistentDomain(forName: "suhoor-148-fresher")
     out(["first": first, "afterOlder": afterOlder, "afterUntimed": afterUntimed, "afterNewer": afterNewer])
 
+case "ramadanOff":
+    // occasions-148 review: the server's «ramadan» off reaches the alarms with the app closed
+    let d = UserDefaults(suiteName: "suhoor-148-ramadan")!
+    d.removePersistentDomain(forName: "suhoor-148-ramadan")
+    var sl = slots(3)
+    sl[0].ramadan = true; sl[1].ramadan = true    // the third: the person's own fast (no tag)
+    var s = SuhoorPlanCore.Saved(on: true, sound: "default", title: "", stop: "", snooze: "", channel: "", slots: sl)
+    let now = base - 2 * DAY
+    let onCount = SuhoorPlanCore.wanted(s, now: now, defaults: d).count
+    let parsed = [#"{"offset":0,"occasions":{"ramadan":{"on":false}}}"#, #"{"offset":0,"occasions":{"ramadan":{"on":true}}}"#, #"{"offset":0}"#, "oops"]
+        .map { SuhoorPlanCore.parseRamadanOn(Data($0.utf8)).map { $0 ? "on" : "off" } ?? "nil" }
+    SuhoorPlanCore.keepRamadanOn(false, at: 5000, d)           // the background read «off» at 5000
+    let offCount = SuhoorPlanCore.wanted(s, now: now, defaults: d).map(\.day)
+    SuhoorPlanCore.keepRamadanOn(true, at: 3000, d)            // an older page read never turns it back on
+    let afterOlder = SuhoorPlanCore.currentRamadanOn(s, d)
+    SuhoorPlanCore.keepRamadanOn(true, d)                      // nor one with no time
+    let afterUntimed = SuhoorPlanCore.currentRamadanOn(s, d)
+    SuhoorPlanCore.keepRamadanOn(true, at: 7000, d)            // a newer read does
+    let afterNewer = SuhoorPlanCore.currentRamadanOn(s, d)
+    d.removePersistentDomain(forName: "suhoor-148-ramadan")
+    s.ramadanOn = false                                        // the page's own value when nothing is kept here
+    let pageOff = SuhoorPlanCore.wanted(s, now: now, defaults: d).count
+    let drop = SuhoorPlanCore.dropRamadan([("a", "suhoor", true), ("b", "suhoor", false), ("c", "fajr", true)], on: false)
+    let keep = SuhoorPlanCore.dropRamadan([("a", "suhoor", true)], on: true)
+    out(["onCount": onCount, "parsed": parsed, "offDays": offCount, "third": dayKey(2), "afterOlder": afterOlder, "afterUntimed": afterUntimed,
+         "afterNewer": afterNewer, "pageOff": pageOff, "drop": drop, "keep": keep])
+
 case "justRang":
     // occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago still keeps a goal away
     let s = SuhoorPlanCore.Saved(on: true, sound: "default", title: "", stop: "", snooze: "", channel: "", slots: slots(1))

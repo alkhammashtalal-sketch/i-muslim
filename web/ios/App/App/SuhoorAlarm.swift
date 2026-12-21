@@ -1,6 +1,7 @@
 import AppIntents
 import Capacitor
 import Foundation
+import UserNotifications
 import SwiftUI
 #if canImport(AlarmKit)
 import ActivityKit
@@ -199,7 +200,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
             guard let o = v as? [String: Any], let day = o["day"] as? String, let at = (o["at"] as? NSNumber)?.doubleValue,
                   let fajr = (o["fajr"] as? NSNumber)?.doubleValue else { return nil }
             let globals = (o["globals"] as? [Any])?.compactMap { ($0 as? NSNumber)?.intValue }
-            return SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: o["sub"] as? String ?? "", globals: globals)
+            return SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: o["sub"] as? String ?? "", globals: globals, ramadan: (o["ramadan"] as? Bool) == true ? true : nil)
         }
         let url = call.getString("hijriUrl") ?? ""
         let old = SuhoorPlanCore.load()
@@ -210,7 +211,8 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         return SuhoorPlanCore.Saved(on: call.getBool("on") ?? false, sound: call.getString("sound") == "gentle" ? "gentle" : "default",
                                     title: word("title", old?.title ?? "السحور"), stop: word("stop", old?.stop ?? "إيقاف"),
                                     snooze: word("snooze", old?.snooze ?? "غفوة"), channel: word("channel", old?.channel ?? "منبّه السحور"), slots: slots,
-                                    global: call.getInt("global"), hijriUrl: url.hasPrefix("https://") || url.hasPrefix("http://") ? url : old?.hijriUrl)
+                                    global: call.getInt("global"), hijriUrl: url.hasPrefix("https://") || url.hasPrefix("http://") ? url : old?.hijriUrl,
+                                    ramadanOn: call.getBool("ramadanOn"))
     }
 
     @objc func available(_ call: CAPPluginCall) {
@@ -234,6 +236,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         }
         SuhoorPlanCore.save(s)
         SuhoorPlanCore.keepGlobal(s.global, at: call.getDouble("globalAt"))
+        SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: call.getDouble("globalAt"))
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             Task {
@@ -266,6 +269,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
                 }
                 SuhoorPlanCore.save(s)
                 SuhoorPlanCore.keepGlobal(s.global, at: call.getDouble("globalAt"))
+                SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: call.getDouble("globalAt"))
                 let r = await AdhanAlarmScheduler.renew()
                 MuslimBackground.schedule()
                 call.resolve(["ok": true, "scheduled": r.suhoor?.scheduled ?? 0])
@@ -290,7 +294,22 @@ enum SuhoorGlobalOffset {
             return
         }
         if n != SuhoorPlanCore.currentGlobal(s) { AlertLogStore.event("suhoor hijri offset: \(n)") }
-        SuhoorPlanCore.keepGlobal(n, at: Date().timeIntervalSince1970 * 1000)
+        let now = Date().timeIntervalSince1970 * 1000
+        SuhoorPlanCore.keepGlobal(n, at: now)
+        // The server's «ramadan» switch from the same answer (occasions-148 review): the alarms' renewal after this drops
+        // the Ramadan days while it is off; before iOS 26 the pending Ramadan suhoor notifications go now.
+        let was = SuhoorPlanCore.currentRamadanOn(s)
+        SuhoorPlanCore.keepRamadanOn(SuhoorPlanCore.parseRamadanOn(data), at: now)
+        let on = SuhoorPlanCore.currentRamadanOn(s)
+        if on != was { AlertLogStore.event("suhoor ramadan: \(on ? "on" : "off")") }
+        if !on {
+            let pending = await UNUserNotificationCenter.current().pendingNotificationRequests().map { r -> (id: String, kind: String, ramadan: Bool) in
+                let extra = r.content.userInfo["cap_extra"] as? [String: Any] ?? [:]
+                return (r.identifier, extra["kind"] as? String ?? "", (extra["ramadan"] as? Bool) == true)
+            }
+            let ids = SuhoorPlanCore.dropRamadan(pending, on: on)
+            if !ids.isEmpty { UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ids) }
+        }
     }
 }
 
