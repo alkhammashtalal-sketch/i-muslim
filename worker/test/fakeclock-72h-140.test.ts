@@ -206,7 +206,7 @@ function build() {
   const app = (f: string) => path.join(ROOT, 'web/ios/App/App', f)
   execFileSync('xcrun', ['swiftc', '-O', '-o', SWIFT_BIN, path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift'), app('AlertPlanCore.swift'), app('SuhoorPlanCore.swift'), app('GoalActionsCore.swift'), path.join(BUILD, 'main/main.swift')], { stdio: 'pipe' })
   JAVA_DIR = path.join(BUILD, 'java')
-  execFileSync('javac', ['-d', JAVA_DIR, path.join(ROOT, 'web/android/app/src/main/java/com/alkhammashtalal/imuslim/suhoor/SuhoorRules.java'), path.join(import.meta.dirname, 'java/FakeClockSuhoorServer.java')], { stdio: 'pipe' })
+  execFileSync('javac', ['-d', JAVA_DIR, path.join(ROOT, 'web/android/app/src/main/java/com/alkhammashtalal/imuslim/suhoor/SuhoorRules.java'), path.join(ROOT, 'web/android/app/src/main/java/com/alkhammashtalal/imuslim/adhan/AdhanGuardRules.java'), path.join(import.meta.dirname, 'java/FakeClockSuhoorServer.java')], { stdio: 'pipe' })
 }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -254,6 +254,10 @@ class AndroidModel {
   ln = new Map<number, { id: number; at: number; exact: boolean; armed: boolean; kind: string; sound: string; addedAt: number }>()
   adhanSaved: O[] = []
   adhanArmed = new Map<number, { id: number; at: number; prayer: string; file: string }>()
+  /** AdhanAlarmPlugin's guards (AdhanGuardRules, F4): inexact, never cancelled by the grant's withdrawal. */
+  adhanGuards = new Map<number, { item: O; at: number }>()
+  /** A note prayer set exact by the plugin itself once the grant is given back (AdhanReceiver.ACTION_NOTE). */
+  adhanNotes = new Map<number, O>()
   suhoorSaved: O | null = null
   suhoorGlobal: number | null = null
   /** When the kept offset was read from the server (SuhoorStore «globalAt», occasions-148; -1: none with a time). */
@@ -320,17 +324,24 @@ class AndroidModel {
     if (!s.on) this.suhoorSnooze = null
     return this.suhoorSet.size
   }
-  adhanArm() {
+  /** AdhanAlarmPlugin.arm (F4): the adhan's exact alarms with the grant; every kept item's guard; a `note` item kept only
+   *  with the grant (AdhanGuardRules.guarded, the app's own through javac), and set exact here only on a re-grant. */
+  async adhanArm(regrant = false) {
     this.adhanArmed.clear()
+    this.adhanGuards.clear()
+    this.adhanNotes.clear()
     const kept: O[] = []
-    if (this.exact)
-      for (const o of this.adhanSaved) {
-        if (o.at <= this.now() + 1000 || !/^[A-Za-z0-9._-]+\.(m4a|ogg|mp3|wav)$/.test(String(o.file))) continue
-        this.adhanArmed.set(o.id, { id: o.id, at: o.at, prayer: o.prayer, file: o.file })
-        kept.push(o)
-      }
+    for (const o of this.adhanSaved) {
+      const note = !!o.note
+      if (o.at <= this.now() + 1000 || (await this.java.send(`A ${note ? 1 : 0} ${this.exact ? 1 : 0} ${Math.round(o.at)} ${this.now()}`)) !== 'true') continue
+      if (!note && !/^[A-Za-z0-9._-]+\.(m4a|ogg|mp3|wav)$/.test(String(o.file))) continue
+      if (this.exact && !note) this.adhanArmed.set(o.id, { id: o.id, at: o.at, prayer: o.prayer, file: o.file })
+      if (this.exact && note && regrant) this.adhanNotes.set(o.id, o)
+      this.adhanGuards.set(o.id, { item: o, at: o.at })
+      kept.push(o)
+    }
     this.adhanSaved = kept
-    return kept.length
+    return this.adhanArmed.size
   }
   goalItems: O[] = []
   /** SuhoorStore.nearSuhoor (the app's SuhoorRules.nearSuhoor through javac, occasions-148): a goal alarm at `t` within
@@ -356,7 +367,7 @@ class AndroidModel {
   }
   total() {
     const lnArmed = [...this.ln.values()].filter((n) => n.armed).length
-    const parts = { localNotifications: lnArmed, adhanService: this.adhanArmed.size, suhoor: this.suhoorSet.size + (this.suhoorSnooze ? 1 : 0), suhoorRefresh: this.suhoorRefresh ? 1 : 0, goals: this.goalsArmed.size }
+    const parts = { localNotifications: lnArmed, adhanService: this.adhanArmed.size + this.adhanNotes.size, adhanGuards: this.adhanGuards.size, suhoor: this.suhoorSet.size + (this.suhoorSnooze ? 1 : 0), suhoorRefresh: this.suhoorRefresh ? 1 : 0, goals: this.goalsArmed.size }
     return { total: Object.values(parts).reduce((a, b) => a + b, 0), parts }
   }
   count(why: string) {
@@ -397,9 +408,9 @@ class AndroidModel {
       },
       AdhanService: {
         status: () => ({ exact: self.exact, sdk: 34 }),
-        schedule: (o) => {
+        schedule: async (o) => {
           self.adhanSaved = (o.items ?? []).map((i: O) => ({ ...i }))
-          const n = self.adhanArm()
+          const n = await self.adhanArm()
           self.count('AdhanService.schedule')
           return { scheduled: n }
         },
@@ -463,7 +474,8 @@ class AndroidModel {
   }
   /** A system broadcast: BOOT_COMPLETED, MY_PACKAGE_REPLACED, TIMEZONE_CHANGED, TIME_SET, the exact grant given. */
   async broadcast(why: string) {
-    this.adhanArm()
+    // AdhanReceiver: SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED is sent only when the grant is given
+    await this.adhanArm(why === 'exact granted' || why === 'SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED')
     await this.readServer() // SuhoorReceiver: readGlobal (the server, off the main thread), then rearm
     await this.suhoorArm(null)
     await this.goalsArm()
@@ -476,6 +488,7 @@ class AndroidModel {
     this.killed = true
     for (const n of this.ln.values()) if (n.exact) n.armed = false
     this.adhanArmed.clear()
+    this.adhanNotes.clear()
     for (const [d, s] of this.suhoorSet) if (s.exact) this.suhoorSet.delete(d)
     if (this.suhoorSnooze?.exact) this.suhoorSnooze = null
     for (const [id, g] of this.goalsArmed) if (g.exact) this.goalsArmed.delete(id)
@@ -508,6 +521,8 @@ class AndroidModel {
       const cands: { at: number; run: () => Promise<void> | void }[] = []
       for (const n of this.ln.values()) if (n.armed) cands.push({ at: n.at, run: () => this.fireLn(n) })
       for (const a of this.adhanArmed.values()) cands.push({ at: a.at, run: () => this.fireAdhan(a) })
+      for (const n of this.adhanNotes.values()) cands.push({ at: n.at, run: () => this.fireNote(n) })
+      for (const [id, g] of this.adhanGuards) cands.push({ at: g.at, run: () => this.fireGuard(id, g) })
       for (const s of this.suhoorSet.values()) cands.push({ at: s.at, run: () => this.fireSuhoor(s, 'suhoor') })
       if (this.suhoorSnooze) {
         const s = this.suhoorSnooze
@@ -538,10 +553,41 @@ class AndroidModel {
   fireAdhan(a: { id: number; at: number; prayer: string; file: string }) {
     this.adhanArmed.delete(a.id)
     this.adhanSaved = this.adhanSaved.filter((o) => o.id !== a.id)
+    this.adhanGuards.delete(a.id) // dropDone cancels the guard
     // AdhanService: a foreground service on the alarm stream; its notification is hidden without the permission (the
     // sound plays: an assumption to confirm on a device)
     this.deliveries.push({ type: 'alarm', kind: 'adhan', prayer: a.prayer, due: a.at, at: a.at, sound: a.file, shown: this.notif === 'granted', sounded: true, exact: true, id: a.id, source: 'AdhanService' })
   }
+  /** AdhanReceiver.ACTION_NOTE: the prayer's own notification, set exact by the plugin after a re-grant. */
+  fireNote(n: O) {
+    this.adhanNotes.delete(n.id)
+    this.adhanSaved = this.adhanSaved.filter((o) => o.id !== n.id)
+    this.adhanGuards.delete(n.id)
+    const shown = this.notif === 'granted'
+    this.deliveries.push({ type: 'notification', kind: n.prayer, prayer: n.prayer, due: n.at, at: n.at, sound: String(n.chan || 'default'), shown, sounded: shown, exact: true, id: n.id, source: 'AdhanReceiver(note)' })
+  }
+  /** AdhanReceiver.ACTION_GUARD → AdhanAlarmPlugin.guard: AdhanGuardRules.decide (the app's own through javac). A ring
+   *  from the guard is the prayer's notification on its channel: an inexact alarm gives no foreground-service start
+   *  (the app is closed in these runs). */
+  async fireGuard(id: number, g: { item: O; at: number }) {
+    this.adhanGuards.delete(id)
+    const o = g.item
+    const kept = this.adhanSaved.some((x) => x.id === id && x.at === o.at)
+    // AdhanAlarmPlugin.shown: the plugin's own notification of this prayer still shown (it rang)
+    const shown = this.deliveries.some((d) => d.source === 'LocalNotifications' && d.id === id && d.shown)
+    const r = await this.java.send(`G ${o.note ? 1 : 0} ${kept ? 1 : 0} ${this.exact ? 1 : 0} ${Math.round(o.at)} ${this.now()} ${shown ? 1 : 0}`)
+    this.guardActs.push(`${stamp(this.now())} ${o.prayer} ${r}`)
+    if (r.startsWith('RECHECK')) {
+      this.adhanGuards.set(id, { item: o, at: Number(r.split(' ')[1]) })
+      return
+    }
+    if (r === 'RING') {
+      const shown = this.notif === 'granted'
+      this.deliveries.push({ type: 'notification', kind: o.note ? o.prayer : 'adhan', prayer: o.prayer, due: o.at, at: this.now(), sound: String(o.chan || 'default'), shown, sounded: shown, exact: false, id, source: 'AdhanGuard' })
+    }
+    if (kept) this.adhanSaved = this.adhanSaved.filter((x) => x.id !== id)
+  }
+  guardActs: string[] = []
   async fireSuhoor(s: { day: string; at: number; fajr: number; exact: boolean }, kind: string) {
     if (kind === 'suhoor') this.suhoorSet.delete(s.day)
     else this.suhoorSnooze = null
@@ -583,6 +629,8 @@ class AndroidModel {
     return [
       ...[...this.ln.values()].map((n) => `ln ${n.id} ${n.at} ${n.exact} ${n.armed} ${n.sound}`),
       ...[...this.adhanArmed.values()].map((a) => `adhan ${a.id} ${a.at} ${a.file}`),
+      ...[...this.adhanGuards.entries()].map(([id, g]) => `guard ${id} ${g.at}`),
+      ...[...this.adhanNotes.values()].map((n) => `note ${n.id} ${n.at}`),
       ...[...this.suhoorSet.values()].map((s) => `suhoor ${s.day} ${s.at}`),
       ...[...this.goalsArmed.entries()].map(([id, g]) => `goal ${id} ${g.item.at}`),
     ].sort()
@@ -1354,6 +1402,44 @@ SCENARIOS.push(
     ],
   },
   {
+    id: '14b',
+    title: 'Android (F4): «Alarms & reminders» withdrawn at hour 15, given back at hour 17 with no open, the next open at hour 21',
+    os: 'android',
+    noOpens: [[at(15), at(21)]],
+    setup: async (w) => {
+      await baseSetup(w, {})
+      await w.open('open at hour 0')
+    },
+    events: [
+      { m: at(15), name: 'exact grant withdrawn (the app stopped, its exact alarms cancelled)', run: async (w) => w.and!.revokeExact() },
+      {
+        m: at(17),
+        name: 'exact granted back with the app closed (the broadcast)',
+        run: async (w) => {
+          w.and!.exact = true
+          await w.and!.broadcast('SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED')
+          w.marks.grantedAt = w.now()
+        },
+      },
+      { m: at(21), name: 'the next open', run: (w) => w.open('the next open') },
+    ],
+  },
+  {
+    id: '14c',
+    title: 'Android (F4): «Alarms & reminders» withdrawn at hour 15, a restart at 15:30, the next open at hour 21',
+    os: 'android',
+    noOpens: [[at(15), at(21)]],
+    setup: async (w) => {
+      await baseSetup(w, {})
+      await w.open('open at hour 0')
+    },
+    events: [
+      { m: at(15), name: 'exact grant withdrawn (the app stopped, its exact alarms cancelled)', run: async (w) => w.and!.revokeExact() },
+      { m: at(15, 30), name: 'restart (1 min off)', run: async (w) => void (await w.and!.reboot(w.now(), MIN)) },
+      { m: at(21), name: 'the next open', run: (w) => w.open('the next open after the withdrawal') },
+    ],
+  },
+  {
     id: '15',
     title: 'Two fast taps (PrayerTimes.tsx toggleBell, the page\'s own code): two bells within 300 ms, then the same bell twice (iOS 26)',
     os: 'ios',
@@ -2000,7 +2086,9 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
       out.push({ name: 'what the tap set survives the restart; Fajr rings each day with no open (modelled)', pass: fajr.filter((d) => d.at < T0 + 20 * HOUR).length >= 1, detail: fajr.map((d) => `${d.source}@${stamp(d.at)}`).join(', ') })
       break
     }
-    case '14': {
+    case '14':
+    case '14b':
+    case '14c': {
       const gap = [] as string[]
       for (const p of FIVE) {
         for (let t = T0 + 15 * HOUR; t < T0 + 21 * HOUR; t += 24 * HOUR) void t
@@ -2010,6 +2098,14 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
         gap.push(`${p} ${stamp(pt)}: ${got ? `${got.source} at ${stamp(got.at)} (${Math.round((got.at - pt) / 1000)} s)` : 'MISSED'}`)
       }
       out.push({ name: 'every prayer due between hours 15 and 21: delivered or missed, how late', pass: !gap.some((g) => /MISSED/.test(g)), detail: gap.join(' | ') })
+      out.push({ name: 'the guards (AdhanGuardRules) between hours 15 and 21', pass: null, detail: w.and!.guardActs.filter((x) => x >= stamp(T0 + 15 * HOUR) && x < stamp(T0 + 21 * HOUR)).join(' | ') || 'none' })
+      if (r.id === '14b') {
+        const asr = prayerTime(w, 'asr', T0 + 16 * HOUR)!
+        const got = D.filter((d) => d.prayer === 'asr' && Math.abs(d.at - asr) < 3 * HOUR)
+        out.push({ name: 'given back at hour 17 with the app closed: Asr rings exact (the adhan service), once', pass: got.length === 1 && got[0].exact === true && got[0].source === 'AdhanService', detail: got.map((d) => `${d.source} ${stamp(d.at)} exact=${d.exact}`).join(', ') || 'none' })
+        break
+      }
+      if (r.id === '14c') break
       const mid = D.filter((d) => d.prayer && d.at > T0 + 21 * HOUR && d.at < T0 + 50 * HOUR)
       const late = D.filter((d) => d.prayer && d.at > T0 + 58 * HOUR)
       out.push({ name: 'after the open: the inexact fallback; from the first plan after hour 50: exact', pass: mid.every((d) => d.exact === false) && late.length > 0 && late.every((d) => d.exact !== false), detail: `21–50: ${mid.length} (exact ${mid.filter((d) => d.exact).length}); after the first plan past 50: ${late.length} (inexact ${late.filter((d) => d.exact === false).length})` })

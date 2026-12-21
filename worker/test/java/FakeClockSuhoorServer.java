@@ -1,3 +1,4 @@
+import com.alkhammashtalal.imuslim.adhan.AdhanGuardRules;
 import com.alkhammashtalal.imuslim.suhoor.SuhoorRules;
 import java.io.BufferedReader;
 import java.io.FileDescriptor;
@@ -21,6 +22,9 @@ import java.util.List;
 //   X <on 0|1> <now> <max> <global|N> <ramadanOn 0|1> <slot>… → wanted, the Ramadan days dropped while «ramadan» is off
 //                                                  (slot: as W's, with ",r" after for a Ramadan day; occasions-148 review)
 //   P <hijri.json body without spaces>           → parseRamadanOn (1 on, 0 off, -1 not well formed)
+//   G <note 0|1> <kept 0|1> <exact 0|1> <at> <now> <shown 0|1> → the adhan guard's act and recheck time (AdhanGuardRules, F4):
+//                                                  NONE, RING or RECHECK <t>
+//   A <note 0|1> <exact 0|1> <at> <now>          → AdhanGuardRules.guarded (whether arm keeps and guards the item)
 public class FakeClockSuhoorServer {
     static List<SuhoorRules.Slot> slots(String[] p, int from) {
         List<SuhoorRules.Slot> out = new ArrayList<>();
@@ -45,6 +49,15 @@ public class FakeClockSuhoorServer {
         while ((line = in.readLine()) != null) {
             String[] p = line.trim().split(" ");
             switch (p[0]) {
+                case "G": {
+                    long at = Long.parseLong(p[4]), now = Long.parseLong(p[5]);
+                    AdhanGuardRules.Act act = AdhanGuardRules.decide(p[1].equals("1"), p[2].equals("1"), p[3].equals("1"), p.length > 6 && p[6].equals("1"), at, now);
+                    out.println(act == AdhanGuardRules.Act.RECHECK ? "RECHECK " + AdhanGuardRules.recheckAt(at, now) : act.name());
+                    break;
+                }
+                case "A":
+                    out.println(AdhanGuardRules.guarded(p[1].equals("1"), p[2].equals("1"), Long.parseLong(p[3]), Long.parseLong(p[4])));
+                    break;
                 case "P":
                     out.println(SuhoorRules.parseRamadanOn(p.length > 1 ? p[1] : ""));
                     break;

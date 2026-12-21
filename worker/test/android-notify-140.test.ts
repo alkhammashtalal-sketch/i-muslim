@@ -84,7 +84,8 @@ const phone = vi.hoisted(() => {
     AdhanService: {
       status: () => ({ exact: true, sdk: 34 }),
       schedule: (o) => {
-        state.adhan = (o.items ?? []).map((i) => ({ id: i.id, prayer: i.prayer }))
+        // a `note` item is only a guard for a prayer the plugin's notification rings (AdhanGuardRules, F4), no adhan alarm
+        state.adhan = (o.items ?? []).filter((i) => !(i as { note?: boolean }).note).map((i) => ({ id: i.id, prayer: i.prayer }))
         return { scheduled: state.adhan.length }
       },
     },
