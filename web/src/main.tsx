@@ -35,8 +35,14 @@ const start = () =>
       <App />
     </StrictMode>,
   )
-// The iOS simulator's approval shots of the date card's sky, in test builds only (VITE_SKY_TEST=1; sky-test.ts).
-if (import.meta.env.VITE_SKY_TEST) void import('./sky-test').then((m) => m.applySkyTest()).finally(start)
+// The iOS simulator's approval shots of the date card's sky, in test builds only (VITE_SKY_TEST=1; sky-test.ts); with
+// VITE_THEME_INK=on, «حبر» marked after the shot's day and settings are set, as in the app (the simulator's shots of it).
+if (import.meta.env.VITE_SKY_TEST)
+  void (
+    import.meta.env.VITE_THEME_INK === 'on'
+      ? import('./sky-test').then((m) => m.applySkyTest()).then(() => import('./theme/ink-runtime').then((m) => m.startInk(), () => undefined))
+      : import('./sky-test').then((m) => m.applySkyTest())
+  ).finally(start)
 // And the calendar's shots (reply 0062; VITE_CAL_TEST=1; cal-test.ts).
 else if (import.meta.env.VITE_CAL_TEST) void import('./cal-test').then((m) => m.applyCalTest()).finally(start)
 // A later language's strings before the first screen (a file of the app; web/src/i18n/pack-load.ts).

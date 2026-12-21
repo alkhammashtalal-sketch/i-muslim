@@ -212,7 +212,9 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     }
     // main.tsx (the runtime), Sheets.tsx (the settings block), Sources.tsx (the font's line), and B21's page
     // (v2/polish/settings/SettingsPremium.tsx: the same block, and its two rows' words for the search)
-    expect(ways).toBe(5)
+    // main.tsx's TEST build (VITE_SKY_TEST, the simulator's shots) the sixth
+    expect(ways).toBe(6)
+    expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)
   })
   it('off, each place folds to exactly what it was (the same element, the same call)', () => {
@@ -244,7 +246,7 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
       '@fontsource/markazi-text/arabic-400.css',
       '@fontsource/markazi-text/arabic-500.css',
       '@fontsource/markazi-text/arabic-600.css',
-      '../styles/tokens-ink.css',
+      './tokens-ink.css',
       './ink-components.css',
     ])
     for (const f of all) if (f !== `${THEME}/ink-runtime.ts`) expect(read(f), f).not.toMatch(/ink-styles/)
@@ -268,7 +270,7 @@ function rules(css: string): [string, Record<string, string>][] {
 }
 
 describe('2. tokens-ink.css and the shared components: the names of tokens.css, under data-style="ink" alone', () => {
-  const TOK = rules(read('web/src/styles/tokens-ink.css'))
+  const TOK = rules(read('web/src/theme/tokens-ink.css'))
   const COMP = rules(read('web/src/theme/ink-components.css'))
   const vars = (sel: string) => TOK.find(([s]) => s === sel)?.[1] ?? {}
   const DAY = ":root[data-style='ink']:not([data-ink-home])[data-ink='day']"
@@ -284,7 +286,7 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
       for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
         const f = `${d}/${e.name}`
         if (e.isDirectory()) walk(f)
-        else if (f !== 'web/src/theme' && !f.startsWith('web/src/theme/') && !f.startsWith('web/src/styles/tokens-ink') && /\.(tsx?|css)$/.test(f)) others.push(f)
+        else if (f !== 'web/src/theme' && !f.startsWith('web/src/theme/') && /\.(tsx?|css)$/.test(f)) others.push(f)
       }
     }
     walk('web/src')
@@ -327,7 +329,7 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     expect(root['--azure']).toBe(root['--primary'])
     const noBlur = base.filter(([s]) => s === ':root').find(([, d]) => d['--bar'] && d['--bar'] !== root['--bar'])![1]
     expect(reset[1][1]).toEqual({ '--bar': noBlur['--bar'] })
-    expect(read('web/src/styles/tokens-ink.css')).toContain("@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {\n  :root[data-style='ink'] .v2-nav {")
+    expect(read('web/src/theme/tokens-ink.css')).toContain("@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {\n  :root[data-style='ink'] .v2-nav {")
   })
   it('the day and the night as §2 gives them', () => {
     expect(vars(DAY)).toMatchObject({ '--bg': '#f4efe5', '--raised': '#fbf8f1', '--text': '#17202d', '--muted': '#6b655c', '--gold-dark': '#7e6230', '--gold': '#a3824b', '--hair': 'rgba(23, 32, 45, 0.13)', '--surface': 'rgba(23, 32, 45, 0.035)', '--warn': '#a4472d' })
@@ -368,7 +370,7 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     }
     expect(inkStars()).toEqual(stars)
     // nothing of it moves: no animation or transition in «حبر»'s sheets
-    for (const f of ['web/src/styles/tokens-ink.css', 'web/src/theme/ink-components.css', 'web/src/theme/style-settings.css']) expect(read(f), f).not.toMatch(/animation|transition|@keyframes/)
+    for (const f of ['web/src/theme/tokens-ink.css', 'web/src/theme/ink-components.css', 'web/src/theme/style-settings.css']) expect(read(f), f).not.toMatch(/animation|transition|@keyframes/)
   })
 })
 
@@ -405,7 +407,7 @@ function lightAt(g: string, y: number, h: number): RGBA {
 const EDGE = 20
 
 describe('6. contrast in both variants: text ≥ 4.5:1, icons ≥ 3:1 (WCAG)', () => {
-  const TOK = rules(read('web/src/styles/tokens-ink.css'))
+  const TOK = rules(read('web/src/theme/tokens-ink.css'))
   const get = (sel: string) => TOK.find(([s]) => s === sel)?.[1] ?? {}
   const DAY = ":root[data-style='ink']:not([data-ink-home])[data-ink='day']"
   const NIGHT = ":root[data-style='ink']:not([data-ink-home])[data-ink='night']"

@@ -13,7 +13,7 @@ const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true })
 // the reader's choice, never the default. Every other file, and «مزخرف» the default, stay day only
 // (worker/test/ink-foundation-140.test.ts holds the flag's gates and the folds).
 const INK = path.join(WEB, 'src', 'theme') + path.sep
-const src = walk(path.join(WEB, 'src')).filter((f) => !f.startsWith(INK) && !f.endsWith(path.join('styles', 'tokens-ink.css')))
+const src = walk(path.join(WEB, 'src')).filter((f) => !f.startsWith(INK))
 
 describe('day only (0043-add7)', () => {
   it('one place: data-theme="light" on the root and color-scheme light', () => {
