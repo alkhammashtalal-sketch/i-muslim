@@ -8,7 +8,7 @@
 import { hijriParts } from '../../daily/hijri'
 import { occasionOnDay, type OccasionConfig } from '../../occasions/engine'
 import type { Goal } from '../../daily/goals'
-import { dayStr, freeSlot, newReminder, ymdOf, type GoalReminder } from '../../daily/goal-reminders'
+import { dayStr, freeSlot, newReminder, RAMADAN_GOAL_PREFIX, ymdOf, type GoalReminder } from '../../daily/goal-reminders'
 import type { Ymd } from '../../daily/prayer'
 import { KHATMA_MIN_DAYS } from '../wird/model'
 import { portions, PAGES, type Pos } from '../reading/meta'
@@ -31,8 +31,11 @@ export type RamadanSpan = { year: number; first: string; last: string; days: num
  *  no Ramadan is within reach.
  *  The month's days are the occasions engine's (occasions/engine.ts occasionOnDay; ramadan-rest-1221): the server's
  *  announcement through the offset, and its kill switch `occasions.ramadan.on: false` (the server file the device kept,
- *  v2/daily/store.ts lastServerHijri) takes the plan away; never a fixed date. */
-export function ramadanSpan(today: string, offset: number, occasions: OccasionConfig = {}): RamadanSpan | null {
+ *  v2/daily/store.ts lastServerHijri) takes the plan away; never a fixed date. `occasions` is required: a caller
+ *  that passes none (undefined) gets no plan, so the switch cannot be left out by mistake; `{}` is a server file that
+ *  says nothing, the engine's default (on). */
+export function ramadanSpan(today: string, offset: number, occasions: OccasionConfig | undefined): RamadanSpan | null {
+  if (!occasions) return null
   const isRamadan = (x: Ymd) => occasionOnDay('ramadan', x, offset, occasions)
   let d = ymdOf(today)
   for (let i = 0; i < 60 && hijriOf(d, offset) && !isRamadan(d); i++) d = next(d)
@@ -91,9 +94,10 @@ export function todayPortion(w: Pick<Ward, 'days' | 'done'>): { from: Pos; to: P
 }
 
 /** The goal's id, one per Ramadan, so a second «ابدأ الخطة» updates it and never adds another. */
-export const khatmaGoalId = (year: number) => `ramadan-khatma-${year}`
+export const khatmaGoalId = (year: number) => `${RAMADAN_GOAL_PREFIX}${year}`
 
-/** The «ختمة رمضان» goal (title in the person's language), its reminder kept from today to the month's last day; an
+/** The «ختمة رمضان» goal (title in the person's language), its reminder kept from today to the month's last day, and
+ *  ringing only while «ramadan» is on (its id's prefix: goal-reminders.ts occasionGoalOff, and the native sides); an
  *  existing one keeps its marks, its reminder's time and style; `time` for a new reminder (after Isha by default, the
  *  sheet's choice). Returns the goals with it in its place. */
 export function withKhatmaGoal(goals: readonly Goal[], span: RamadanSpan, title: string, today: string, time?: string, now = new Date()): Goal[] {

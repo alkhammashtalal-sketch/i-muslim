@@ -39,7 +39,7 @@ const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
 const ALL = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
 const rem = (p: Partial<GoalReminder> = {}): GoalReminder => ({ ...G.newReminder('2026-12-01', 0, '10:00'), ...p })
 const goal = (id: string, r?: GoalReminder, extra: Partial<Goal> = {}): Goal => ({ id, title: `goal ${id}`, createdAt: '2026-12-01', doneDays: [], ...(r ? { reminder: r } : {}), ...extra })
-const plan = (goals: Goal[], days = 30) => G.planGoalAlerts({ goals, now: NOW, timeZone: 'Asia/Riyadh', days, label: 'أهدافي' })
+const plan = (goals: Goal[], days = 30) => G.planGoalAlerts({ occasions: {}, goals, now: NOW, timeZone: 'Asia/Riyadh', days, label: 'أهدافي' })
 
 describe('the duration in weeks', () => {
   it('two weeks ring 14 days, today counted, and not the 15th', () => {
@@ -117,7 +117,7 @@ describe('the goal’s details in its alerts', () => {
       checkExactNotificationSetting: async () => ({ exact_alarm: 'denied' }),
     } as unknown as NotifyApi
     const goals = [goal('a', rem({ times: ['10:00', '11:00'], message: 'الكهف' }), { note }), goal('b', rem({ slot: 1, span: { kind: 'days', n: 14, weeks: true } }))]
-    const alerts = G.planGoalAlerts({ goals, now: NOW, timeZone: 'Asia/Riyadh', days: 14, label: 'أهدافي' })
+    const alerts = G.planGoalAlerts({ occasions: {}, goals, now: NOW, timeZone: 'Asia/Riyadh', days: 14, label: 'أهدافي' })
     const ctx = { place: { ...RIYADH, name: 'Riyadh' } as never, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', platform: 'ios' as const, adhkarTexts: { title: 'مسلم', morning: 'م', evening: 'م', morningUrl: '/a', eveningUrl: '/b' } }
     await reschedule(api, { bells: ALL, ward: true }, ctx, NOW, undefined, { alerts })
     expect(pending.length).toBeLessThanOrEqual(IOS_PENDING_LIMIT)
