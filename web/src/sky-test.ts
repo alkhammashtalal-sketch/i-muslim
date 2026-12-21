@@ -12,12 +12,15 @@
 //     «هو الله» further down the page, as the reader sees it scrolling);
 //   - with `path`, the app opened on that page (a link's way, so no welcome), and with `focus`, the adhkar's reading
 //     mode's shots and measures (focus-probe.ts; relay/w1/topics/adhkar-focus.md);
-//   - with `thumbs`, the memory gate of the looks' previews (thumbs-probe.ts; scripts/ios-memory-gate.sh).
+//   - with `thumbs`, the memory gate of the looks' previews (thumbs-probe.ts; scripts/ios-memory-gate.sh);
+//   - with `screen`, a screen's shot: its first frame's time, a press (a sheet opened), the texts' contrast, and «shown»
+//     (screen-probe.ts; scripts/ink-sim-shots.sh, «حبر» on the simulator).
 import type { ProbeOpts } from './sky-probe'
 import type { FocusProbeOpts } from './focus-probe'
 import type { ThumbsProbeOpts } from './thumbs-probe'
+import { screenProbe, type ScreenProbeOpts } from './screen-probe'
 import { deviceStorage } from './storage/device'
-type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; path?: string; focus?: FocusProbeOpts; thumbs?: ThumbsProbeOpts }
+type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; path?: string; focus?: FocusProbeOpts; thumbs?: ThumbsProbeOpts; screen?: ScreenProbeOpts }
 
 export async function applySkyTest() {
   let t: SkyTest
@@ -46,6 +49,8 @@ export async function applySkyTest() {
       void import('./sky-probe').then((m) => m.skyProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), probe))
     }, 0)
   }
+  // the observer of the first frame set now, before the page is drawn
+  if (t.screen) void screenProbe((mark, data) => console.log(`SKYPROBE ${mark} ${JSON.stringify(data)}`), t.screen)
   if (t.path) history.replaceState(null, '', t.path)
   if (t.focus) {
     const focus = t.focus

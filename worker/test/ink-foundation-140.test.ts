@@ -637,3 +637,30 @@ describe('the welcome over any screen keeps the home’s look while it shows (th
     }
   })
 })
+
+describe('the simulator shots and the launch measure (review of 21 Dec 2026): TEST builds alone', () => {
+  it('screen-probe.ts is reached only from sky-test.ts, which only VITE_SKY_TEST builds load', () => {
+    const users: string[] = []
+    const walk = (d: string) => {
+      for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
+        const f = `${d}/${e.name}`
+        if (e.isDirectory()) walk(f)
+        else if (/\.tsx?$/.test(e.name) && /['"]\.{1,2}\/(?:[\w-]+\/)*screen-probe['"]/.test(read(f))) users.push(f)
+      }
+    }
+    walk('web/src')
+    expect(users).toEqual(['web/src/sky-test.ts'])
+    expect(read('web/src/main.tsx')).toMatch(/if \(import\.meta\.env\.VITE_SKY_TEST\)\n\s+void \(/)
+  })
+
+  it('the contrast is WCAG AA (4.5:1, a large text 3:1), and the script refuses a build without TEST or without «حبر»', () => {
+    const probe = read('web/src/screen-probe.ts')
+    expect(probe).toMatch(/k < \(large \? 3 : 4\.5\)/)
+    expect(probe).toMatch(/size >= 24 \|\| \(size >= 18\.66 && Number\(s\.fontWeight\) >= 700\)/)
+    const sh = read('web/scripts/ink-sim-shots.sh')
+    expect(sh).toMatch(/grep -rq "sky-test\.json" "\$APP\/public\/assets" \|\| \{/)
+    expect(sh).toMatch(/grep -rq "data-ink-home" "\$APP\/public\/assets" \|\| \{/)
+    // its own devices, never the person's simulators
+    expect(sh).toMatch(/SET="\$WEB\/ios\/App\/build\/simset-ink"/)
+  })
+})
