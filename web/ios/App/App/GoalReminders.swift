@@ -290,10 +290,11 @@ enum GoalAlarmScheduler {
     /// The prayers' alarms' times (the Fajr alarm's and the adhan's), in ms: no goal alarm rings that minute.
     static func prayerTimes() -> [Double] {
         // With «منبّه السحور»'s (Ramadan 1.4.0): no goal within two minutes of it either.
+        // And one that rang a moment ago: its alarm is gone from the list once it rang (occasions-148).
         ((try? AlarmManager.shared.alarms) ?? []).filter { PrayerPlan.isOurs($0.id) || PrayerPlan.isAdhan($0.id) || SuhoorPlanCore.isOurs($0.id) }.compactMap { a in
             if case .fixed(let d)? = a.schedule { return d.timeIntervalSince1970 * 1000 }
             return nil
-        }
+        } + SuhoorPlanCore.justRang(SuhoorPlanCore.load(), now: Date().timeIntervalSince1970 * 1000)
     }
 
     static func sound(_ name: String) -> AlertConfiguration.AlertSound {

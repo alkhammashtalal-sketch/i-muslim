@@ -83,6 +83,10 @@ describe('the server’s offset and the alarm stopped', () => {
   it.skipIf(!swiftc)('/api/config/hijri read strictly: an integer within −2…2 (clamped), anything else changes nothing', () => {
     expect(run('parse')).toEqual({ values: ['1', '-1', '0', '2', 'nil', 'nil', 'nil', 'nil'] })
   })
+  it.skipIf(!swiftc)('occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago keeps a goal alarm away', () => {
+    expect(run('justRang')).toEqual({ before: 0, at: 1, after30: 1, after120: 0, off: 0 })
+  })
+
   it.skipIf(!swiftc)('occasions-148 (fake-clock F2): the fresher of the page’s read and the background’s is kept, never an older one', () => {
     expect(run('fresher')).toEqual({ first: 0, afterOlder: -1, afterUntimed: -1, afterNewer: 1 })
   })

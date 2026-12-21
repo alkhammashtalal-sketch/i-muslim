@@ -236,6 +236,15 @@ case "fresher":
     d.removePersistentDomain(forName: "suhoor-148-fresher")
     out(["first": first, "afterOlder": afterOlder, "afterUntimed": afterUntimed, "afterNewer": afterNewer])
 
+case "justRang":
+    // occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago still keeps a goal away
+    let s = SuhoorPlanCore.Saved(on: true, sound: "default", title: "", stop: "", snooze: "", channel: "", slots: slots(1))
+    let at = s.slots[0].at
+    var off = s; off.on = false
+    out(["before": SuhoorPlanCore.justRang(s, now: at - 1000).count, "at": SuhoorPlanCore.justRang(s, now: at).count,
+         "after30": SuhoorPlanCore.justRang(s, now: at + 30_000).count, "after120": SuhoorPlanCore.justRang(s, now: at + 120_000).count,
+         "off": SuhoorPlanCore.justRang(off, now: at + 30_000).count])
+
 case "stop":
     let d = UserDefaults(suiteName: "suhoor-148-stop")!
     d.removePersistentDomain(forName: "suhoor-148-stop")

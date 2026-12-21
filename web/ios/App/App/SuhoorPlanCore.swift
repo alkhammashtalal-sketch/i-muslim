@@ -192,4 +192,12 @@ enum SuhoorPlanCore {
 
     /// The goals keep away from these times by `apartMs` (with the prayers' alarms').
     static func busy(_ s: Saved?, now: Double) -> [Double] { wanted(s, now: now).map(\.at) }
+
+    /// A suhoor that rang within `apartMs`: its alarm has left AlarmKit's list, and the renewal its stop starts would
+    /// otherwise set a goal's alarm a minute after it (occasions-148, fake-clock run 2, invariant 7). The goals keep away
+    /// from these too.
+    static func justRang(_ s: Saved?, now: Double) -> [Double] {
+        guard let s = s, s.on else { return [] }
+        return s.slots.map(\.at).filter { $0 <= now && $0 > now - apartMs }
+    }
 }
