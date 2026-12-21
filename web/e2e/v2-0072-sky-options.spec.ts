@@ -164,7 +164,7 @@ test('«مظهر يومك» (add-on 0072-add220 §4, add223, add255 §2): «ال
   await expect(radios.nth(0)).toHaveAccessibleName(new RegExp(lookName('ar', 'mihrab')))
   await expect(group.locator('[data-testid=home-look-mihrab]')).toHaveAttribute('aria-checked', 'true')
   await expect(group.locator('[data-testid=home-look-sky]')).toHaveAttribute('aria-checked', 'false')
-  for (const id of ['sky', 'original', 'drawn', ...LOOKS]) await expect(group.locator(`[data-testid=home-look-${id}] img`)).toHaveAttribute('src', `/sky/thumb-${id}.webp`)
+  for (const id of ['sky', ...LOOKS]) await expect(group.locator(`[data-testid=home-look-${id}] img`)).toHaveAttribute('src', `/sky/thumb-${id}.webp`)
   if (SHOTS) await group.screenshot({ path: path.join(SHOTS, 'settings-picker.png') })
   await group.locator('[data-testid=home-look-maghribi]').click()
   await expect(group.locator('[data-testid=home-look-maghribi]')).toHaveAttribute('aria-checked', 'true')
@@ -174,25 +174,20 @@ test('«مظهر يومك» (add-on 0072-add220 §4, add223, add255 §2): «ال
   await page.reload()
   await expect(page.locator('[data-testid=sky-top]')).toBeVisible({ timeout: 30_000 })
   await openSettingsSettled(page)
-  await page.locator('[data-testid=home-look-original]').click()
+  await page.locator('[data-testid=home-look-mihrab]').click()
   await page.keyboard.press('Escape')
   await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
   await expect(page.locator('[data-testid=sky-full]')).toHaveCount(0)
-  // «الأصلي» chosen is kept now (it is no longer the default); the default is never written
-  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!).look).toBe('original')
+  // the default is never written («الأصلي», chosen here before, was removed on 16 December, talal-1216-review.md §3)
+  expect(JSON.parse((await page.evaluate(() => localStorage.getItem('imuslim.settings.v1')))!).look).toBeUndefined()
 })
 
-test('«الأصلي» loads nothing of the sky: no /sky/ file, no sky chunk, no data-look', async ({ page }) => {
-  const asked: string[] = []
-  const hosts: string[] = []
-  page.on('request', (r) => (asked.push(new URL(r.url()).pathname), hosts.push(new URL(r.url()).host)))
+// «الأصلي» removed by Talal's word of 16 December (talal-1216-review.md §3): a reader who kept it opens on the default
+test('a kept «الأصلي» opens on the default, silently', async ({ page }) => {
   await setup(page, 'original', '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=ar')
-  await page.locator('.day-date').waitFor()
-  await page.waitForTimeout(1500)
-  expect(asked.filter((p) => p.startsWith('/sky/') || /\/sky\/(SkyTop|SkyViewer|HomeSky|full\/|engine\/)/.test(p) || /astronomy-engine/.test(p))).toEqual([])
-  expect(hosts.filter((h) => h.includes('open-meteo'))).toEqual([])
-  expect(await page.evaluate(() => document.documentElement.dataset.look ?? null)).toBeNull()
+  await expect(page.getByTestId('mihrab-settings')).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('[data-testid=sky-top]')).toHaveCount(0)
 })
 
 for (const look of LOOKS)
@@ -591,7 +586,7 @@ test('«رمز القبلة» in Arabic (RTL): a named radio group, B chosen; A 
   await expect(page.locator('[data-dir=q]')).toHaveClass(/q-B/, { timeout: 30_000 })
 })
 
-test('«رمز القبلة» in English (LTR): B first on the left, its words in English; hidden on «الأصلي» and on Zaman’s ring', async ({ page }) => {
+test('«رمز القبلة» in English (LTR): B first on the left, its words in English; hidden on Zaman’s ring', async ({ page }) => {
   const E = SKY_TEXT.en
   await setup(page, 'khalil', '2026-11-03T04:00:00+03:00')
   await page.goto('/?lang=en')
@@ -613,11 +608,9 @@ test('«رمز القبلة» in English (LTR): B first on the left, its words i
   // the qibla mark's name in English
   await page.keyboard.press('Escape')
   await expect(page.locator('[data-dir=q]')).toHaveAttribute('aria-label', E.points.q)
-  // Zaman's ring draws no qibla: no picker; «الأصلي»: no picker
+  // Zaman's ring draws no qibla: no picker («الأصلي», the other, removed on 16 December)
   await openSettings(page, 'Settings')
   await page.locator('[data-testid=home-look-zaman]').click()
-  await expect(pick).toHaveCount(0)
-  await page.locator('[data-testid=home-look-original]').click()
   await expect(pick).toHaveCount(0)
   // and the choice is still kept for when a compass look comes back
   await page.locator('[data-testid=home-look-maghribi]').click()

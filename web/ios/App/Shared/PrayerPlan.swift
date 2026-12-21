@@ -249,6 +249,11 @@ enum PrayerPlan {
         return UUID(uuidString: adhanPrefix + digits + String(format: "%04d", i + 1))
     }
     static func isAdhan(_ id: UUID) -> Bool { id.uuidString.hasPrefix(adhanPrefix) }
+    /// The prayer an adhan alarm's id carries (its last four digits), for «الأذان القادم» in «فحص الأذان» (Talal 20 Dec).
+    static func adhanPrayer(_ id: UUID) -> String? {
+        guard isAdhan(id), let i = Int(id.uuidString.suffix(4)), i >= 1, i <= adhanPrayers.count else { return nil }
+        return adhanPrayers[i - 1]
+    }
 
     struct AdhanDiff: Equatable {
         var cancel: [UUID]

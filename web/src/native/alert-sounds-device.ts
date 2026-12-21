@@ -35,7 +35,7 @@ type Plugin = {
    *  where the file is (library, bundle, none: the default sound then); `sound`: the system's sound setting for the app. */
   testAlert(o: { seconds: number; sound: string; title: string; body: string; extra?: Record<string, string> }): Promise<{ ok: boolean; error?: string; found?: string; auth?: string; sound?: string }>
   /** iOS (add-on 0072-add248 §1.3): the system's notification settings for the app and the pending requests, logged. */
-  diagnose(): Promise<{ auth: string; sound: string; alert: string; timeSensitive: string; count: number; items: { id: string; at: string; sound: string; kind?: string }[] }>
+  diagnose(): Promise<{ auth: string; sound: string; alert: string; timeSensitive: string; count: number; items: { id: string; at: string; fire?: string; sound: string; kind?: string }[] }>
   /** iOS (add-on 0072-add284 «فحص الأذان»): the app's page in the system settings, its notifications page when asked. */
   openSettings(o: { notifications: boolean }): Promise<{ ok: boolean }>
 }

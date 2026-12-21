@@ -380,6 +380,6 @@ describe('§1 the new words in all 32 languages (CLAUDE.md §4)', () => {
       expect(t.count, l).toContain('{max}')
       for (const k of keys) expect(t[k], `${l}.${k}`).not.toMatch(/!/)
     }
-    for (const k of keys) expect((ADHAN_CHECK_TEXT.ar as unknown as Record<string, string>)[k].replace(/\{(n|max)\}/g, ''), k).not.toMatch(/[A-Za-z]/)
+    for (const k of keys) expect((ADHAN_CHECK_TEXT.ar as unknown as Record<string, string>)[k].replace(/\{(n|max|t|z)\}/g, ''), k).not.toMatch(/[A-Za-z]/)
   })
 })

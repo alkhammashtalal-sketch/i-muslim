@@ -68,10 +68,13 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
         <rect x="32" y="4" width={W - 64} height={hh - 8} fill="none" stroke={G2} strokeWidth=".6" />
         <path d={cartoucheD(x0, 7, cw, ch)} fill="#f6ecd2" stroke={G} strokeWidth="1.4" data-frame="" />
         <path d={cartoucheD(x0 + 4, 10, cw - 8, ch - 6)} fill="none" stroke={G2} strokeWidth=".6" />
-        <line x1={W - 28} y1={hh / 2} x2={W - 18} y2={hh / 2} stroke={G} strokeWidth="1.2" />
-        <path d={palmetteD(W - 14, hh / 2 + 0.8 - 2 * 0.9, 0.9)} fill={G} stroke={GD} strokeWidth=".6" />
-        <circle cx={W - 14} cy={(hh / 2 + 0.8).toFixed(1)} r="4.7" fill={LAP} stroke={G2} strokeWidth=".8" />
-        <polygon points={starPts(W - 14, hh / 2 + 0.8, 3.1)} fill={G2} />
+        {/* the palmette hung on the right margin rule (mihrab.css hides it with the rules: talal-1216 §4) */}
+        <g className="mh-band-palm">
+          <line x1={W - 28} y1={hh / 2} x2={W - 18} y2={hh / 2} stroke={G} strokeWidth="1.2" />
+          <path d={palmetteD(W - 14, hh / 2 + 0.8 - 2 * 0.9, 0.9)} fill={G} stroke={GD} strokeWidth=".6" />
+          <circle cx={W - 14} cy={(hh / 2 + 0.8).toFixed(1)} r="4.7" fill={LAP} stroke={G2} strokeWidth=".8" />
+          <polygon points={starPts(W - 14, hh / 2 + 0.8, 3.1)} fill={G2} />
+        </g>
       </svg>
       <h2 ref={h} id={id} className={`mh-band-h${geo.wrap ? ' is-wrap' : ''}`} style={{ ['--fit' as string]: geo.fit, ['--cw' as string]: `${cw}px` }}>
         <span>{title}</span>

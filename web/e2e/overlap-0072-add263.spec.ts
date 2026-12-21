@@ -8,7 +8,8 @@ import { namesRoute } from './names-stub'
 // the app, on six devices, at day and at night, in Arabic and in English. Nothing about style: colours, fonts, ornament
 // and card styles are not looked at; the checks are geometry only.
 //   status   no text under the status bar at any scroll position, unless something with a background covers it there
-//            (an element hit there with an opaque or frosted background, or a [data-cover] veil);
+//            (an element hit there with an opaque or frosted background, or a [data-cover] veil: on the home of the
+//            section looks the band of the look's own ground, its foot faded over 24 pt, talal-1216 §2);
 //   nav      at the page's end, with the floating bar shown, no text or control under it (the content's bottom room);
 //   rail     on a page with the mushaf's margin rules (the two gold rails), no painted box crosses a rail: a card or
 //            an ornament drawn over the rail; whole-width bands between the rails' ends are listed in DECOR;
@@ -55,7 +56,7 @@ export const DEVICES: Device[] = [
   { name: 'ipad', w: 375, h: 667, top: 20, bottom: 0, dpr: 2 },
 ]
 const TIMES = { day: '2026-11-25T10:00:00+03:00', night: '2026-11-25T22:00:00+03:00' } as const
-const HOME_LOOKS = ['mihrab', 'codex1', 'codex2', 'codex3', 'sky1', 'sky2', 'sky3', 'sky', 'original', 'drawn', 'khalil', 'zaman', 'maghribi', 'viewer']
+const HOME_LOOKS = ['mihrab', 'codex1', 'sky1', 'sky2', 'sky3', 'sky', 'khalil', 'zaman', 'maghribi', 'viewer']
 const ALL_CARDS = ['wird', 'shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'salaf', 'mawaqif', 'ramadan', 'shareAjr', 'nextPrayer', 'prayerLesson', 'wuduLesson', 'fasting', 'qibla', 'weather']
 
 type Screen = { name: string; url: string; look?: string; allCards?: boolean; open?: (p: Page) => Promise<unknown> }

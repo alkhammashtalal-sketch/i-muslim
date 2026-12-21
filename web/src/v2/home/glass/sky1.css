@@ -320,12 +320,17 @@
   font: 400 0.78125rem var(--mh-plex);
   color: #5a6270;
 }
+/* talal-1216 §6.3 (Talal 16 December, picture 04: «آ ركان») and the review after it: Amiri's marks rise high over the
+ * baseline (the hamza 1.007 em, a tanwin over a lam 1.34 em) while a 1.35 line puts the baseline 0.92 em under the box's
+ * top, so with no padding the textarea cut the hamza's head into a madda («آ ركان»). 0.45 em of room above, with the
+ * margin and the least height moved by as much, so the text and the card stay where they were
+ * (web/e2e/spacing-talal1216.spec.ts measures every question and every mark against the box in every look). */
 .g1-ask textarea {
   display: block;
   width: 100%;
-  min-height: 44px;
-  margin: 8px 0 14px;
-  padding: 0;
+  min-height: calc(44px + 0.45em);
+  margin: calc(8px - 0.45em) 0 14px;
+  padding: 0.45em 0 0;
   border: 0;
   background: transparent;
   box-shadow: none;
@@ -456,6 +461,30 @@
   background: #16295a url('/art/sky-lapis.png') center / cover;
   border-color: rgba(226, 194, 124, 0.55);
   overflow: hidden;
+}
+/* Talal 16 Dec 11:30 (topics/talal-1216-review.md §5, IMG 05 and 08): «كرت اسم الله جوا كرت ثاني … المفترض إن هو كرت
+ * واحد، تصميم موحد للكرت». The panel is the card: one frame (its gold line, drawn over the card's edge), one ground (the
+ * card's own sky over its paper), the medallion, «… من ٩٩ ✦ هو الله» and the witness row with its fold button inside.
+ * The card inside gives up its own box (corners, shadow, the 6 px inner rule) and fills the panel; the panel's padding
+ * goes to the card's sky, so the medallion stands where it stood. Folded and open, by day and at night. */
+.mh-page .g1-name.g1-glass {
+  position: relative;
+  padding: 0;
+  box-shadow: 0 20px 40px -26px rgba(20, 40, 90, 0.45);
+}
+.mh-page .g1-name .wc,
+.mh-page .g1-name .wc.yd-kc,
+.mh-page .g1-name .wc.yd-kc.is-top,
+.mh-page .g1-name .wc.is-top,
+.mh-page .g1-name .wc-bottom {
+  border-radius: 0;
+  box-shadow: none;
+}
+.mh-page .g1-name .wc::after {
+  display: none;
+}
+.mh-page .g1-name .wc-namesky {
+  padding-top: calc(4px * var(--s) + 26px);
 }
 
 /* ---- the day's cards: glass with the paper inside */

@@ -18,7 +18,8 @@ const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'ا�
 const TW = 144, TH = 208, VW = 390
 
 const browser = await chromium.launch({ channel: 'chrome' })
-for (const look of ['original', 'khalil', 'zaman', 'maghribi']) {
+// «الأصلي» removed on 16 December (web/src/v2/home/sky/look.ts): its picture with it
+for (const look of ['khalil', 'zaman', 'maghribi']) {
   const ctx = await browser.newContext({ viewport: { width: VW, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, locale: 'ar', colorScheme: 'light', timezoneId: 'Asia/Riyadh', serviceWorkers: 'block', reducedMotion: 'reduce' })
   const page = await ctx.newPage()
   await page.clock.setFixedTime(new Date('2026-11-03T04:00:00+03:00'))
@@ -26,14 +27,14 @@ for (const look of ['original', 'khalil', 'zaman', 'maghribi']) {
     localStorage.setItem('muslim.welcome.v1', '1')
     localStorage.setItem('muslim.place.v1', JSON.stringify(place))
     const s = { lang: 'ar', content: 'ar', fontSize: 'md', simple: false }
-    if (look !== 'original') s.look = look
+    s.look = look
     localStorage.setItem('imuslim.settings.v1', JSON.stringify(s))
   }, [look, RIYADH])
   // nothing leaves the page (no weather: the approved sky with no temperature)
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.goto(`${BASE}/?lang=ar`)
   await page.locator('.dt-nextline').first().waitFor({ timeout: 30_000 })
-  if (look !== 'original') await page.waitForFunction(() => { const c = document.querySelector('.sky-win'); return !!c && c.width > 300 }, null, { timeout: 30_000 })
+  await page.waitForFunction(() => { const c = document.querySelector('.sky-win'); return !!c && c.width > 300 }, null, { timeout: 30_000 })
   await page.evaluate(() => document.fonts.ready)
   await page.waitForTimeout(1200)
   const png = await page.screenshot({ clip: { x: 0, y: 0, width: VW, height: (VW * TH) / TW }, animations: 'disabled', scale: 'device' })

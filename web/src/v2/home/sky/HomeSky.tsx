@@ -1,5 +1,5 @@
-// The top of the home for every look but «الأصلي» (App.tsx loads this file lazily): «السماء» and «السماء المرسومة»
-// (full/SkyFull.tsx, add-on 0072-add220 §4 and add226 §1), or one of the three instruments (SkyTop.tsx), each in its
+// The top of the home for the looks of today's sky (App.tsx loads this file lazily): «السماء» and «النجوم»
+// (full/SkyFull.tsx, add-on 0072-add220 §4), or one of the three instruments (SkyTop.tsx), each in its
 // own chunk, so the default look never loads the instruments' engine and an instrument never loads the full sky.
 // While a chunk loads, a skeleton of the date block (add223 «States»: loading), still under reduced motion.
 import { lazy, Suspense } from 'react'
@@ -22,10 +22,10 @@ export function SkyFallback() {
   )
 }
 
-export default function HomeSky({ instrument, qibla }: { instrument: Exclude<HomeLook, 'original' | NewLook>; qibla: QiblaStyle }) {
+export default function HomeSky({ instrument, qibla }: { instrument: Exclude<HomeLook, NewLook>; qibla: QiblaStyle }) {
   return (
     <Suspense fallback={<SkyFallback />}>
-      {isInstrument(instrument) ? <Instruments instrument={instrument} qibla={qibla} /> : <Full look={instrument === 'viewer' ? 'sky' : instrument} viewer={instrument === 'viewer'} qibla={qibla} />}
+      {isInstrument(instrument) ? <Instruments instrument={instrument} qibla={qibla} /> : <Full viewer={instrument === 'viewer'} qibla={qibla} />}
     </Suspense>
   )
 }

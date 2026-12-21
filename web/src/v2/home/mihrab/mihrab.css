@@ -68,6 +68,16 @@
 .mh-page.is-paper > .mh-bandrow {
   z-index: 3;
 }
+/* Talal 16 Dec 11:37 (topics/talal-1216-review.md §4, IMG 14): «وحتى الافتراضي أبغى أشيل الخطين الذهبية هذه اللي في
+ * الجنوب، ما أبغى فيه أي حدود». The default look draws no margin rules and no palmette hung on them at a band's end;
+ * nothing takes their place, and nor the rule that closed them under the marks («لا من تحت ولا من الجنبين»); the bands
+ * and the cards' frames stay as they are. The other paper looks keep theirs. */
+.mh-page.is-paper[data-look='mihrab']::before,
+.mh-page.is-paper[data-look='mihrab']::after,
+.mh-page.is-paper[data-look='mihrab'] > .mh-colophon::after,
+.mh-page[data-look='mihrab'] .mh-band-palm {
+  display: none;
+}
 
 /* ---- the home under this look: the hero's own header in place of the app's top bar, the page from the screen's top */
 :root[data-home-mihrab] .column > .topbar.v2,
@@ -1076,8 +1086,19 @@
 .mh-page.is-paper .mh-body .home-sections {
   margin: 14px 24px 0;
 }
-.mh-page.is-paper .mh-body .yd-add {
-  margin-top: 14px;
+/* talal-1216 §6.2 (Talal 16 December, picture 09): «+ أضف كرتًا» sat flush under the Quran and library tiles on the sky
+ * looks, and those tiles with «مسار البداية» ran from the screen's edge to its edge. In every look of this page: 16 px
+ * above the pill, and the three at the side margin of the cards above them (the glass cards' 18 px on the sky, 16 px in
+ * «مسار الشمس بألوانها»; the paper keeps its 24 px inside the margin rules). Their own drawing is unchanged. */
+.mh-page .mh-body .yd-add {
+  margin-top: 16px;
+}
+.mh-page:not(.is-paper) .mh-body .home-sections {
+  margin: 16px 18px 0;
+}
+/* «مسار الشمس بألوانها» sets its cards 16 px in (sky3.css) */
+.mh-page[data-skins~='sky-page3'] .mh-body .home-sections {
+  margin-inline: 16px;
 }
 
 /* ---- the Name in its lobed niche, night inside. Add-on 0072-add263 §2: the card sits wholly inside the niche's night,
@@ -1301,6 +1322,22 @@
 .mh-page .mh-card .wc-sky.wc-linesky + .wc-gold {
   display: none;
 }
+/* talal-1216 §6.1 (Talal 16 December, picture 01): the open card's head in this skin is its count line alone (31 px), and
+ * the fold button (44 px, centred on it by .wc-skyfold) ran past both its edges: clipped at the top, sitting on the
+ * gold line under it, and grey (the lapis sky's own button, drawn here on paper). The head now holds the button whole,
+ * on the count line's row, 10 px clear above and below (the gold line ≥ 8 pt away), in the paper card's colours. */
+.mh-page .mh-card .wc.is-top .wc-sky.wc-linesky {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 64px;
+  padding: 10px 70px;
+}
+.mh-page .mh-card .wc.is-top .wc-skyfold .wc-open.is-sky {
+  border-color: rgba(167, 127, 51, 0.55);
+  background: rgba(255, 255, 255, 0.35);
+  color: var(--wc-head, #7f5318);
+}
 .mh-page .mh-card .wc-sky .wc-skyline {
   background: none;
   box-shadow: none;
@@ -1401,50 +1438,42 @@
   transform: translateY(-50%);
 }
 
-/* ---- add-on 0072-add263 §2: the status bar's strip (MihrabHome.tsx StatusVeil). The page runs from the screen's top
- * under this look; once the hero has gone up, the text passing under the clock gets the page's own ground behind it:
- * the paper (its colour and texture, a soft edge under it), or on the sky bases the hero's lapis. Shown only from that
- * moment, so the first screen at rest is unchanged. */
-.mh-page > .mh-sbveil {
+/* ---- Talal 16 Dec 11:36 (topics/talal-1216-review.md §2): no strip under the status bar, at rest or moving, in place
+ * of add263 §2's veil. At rest the room above the hero (--mh-extra, the hero box's flat colour before) shows the hero
+ * run on unbroken: the top of its frame (the lapis spandrel with its lattice, over the whole width there) mirrored at
+ * its top edge, a strip ROOM (40) high in the hero's units (Hero.tsx .mh-room), painted in the hero's own layer. The
+ * engine's reflection (-webkit-box-reflect, 61e442068) drew the same but copied every layer of the hero (its clouds,
+ * its header): 71 MB of layers more on a 13 mini in the memory gate (scripts/ios-memory-gate.sh, 20 December).
+ * «المخطوطة المذهّبة ١» runs its sky on into the room (codex.css). Moving, status-ground.ts lays the look's own grounds
+ * in a band as high as the status area, over the page, its foot faded over 24 pt down to --f. */
+.is-home .mh-hero-in {
+  overflow: clip visible;
+}
+.is-home .mh-hero-in > .mh-frame {
+  overflow: visible;
+}
+/* app.css makes every child of .column position: relative (0,5,0) */
+:root .column > .mh-ground.mh-ground[data-decor] {
   position: fixed;
-  z-index: 15;
+  z-index: 2;
+  inset: 0 0 auto;
+  direction: ltr;
+  height: env(safe-area-inset-top, 0px);
+  overflow: hidden;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(#000 calc(var(--f) - 24px), transparent var(--f));
+  mask-image: linear-gradient(#000 calc(var(--f) - 24px), transparent var(--f));
+}
+/* hidden at rest: not drawn, its box kept (status-ground.ts reads the status area's height from it) */
+:root .column > .mh-ground.mh-ground[hidden] {
+  display: block;
+  visibility: hidden;
+}
+/* the grounds at their places from the band's top left, whatever the page's direction */
+.mh-ground div {
+  position: absolute;
   top: 0;
   left: 0;
-  right: 0;
-  height: env(safe-area-inset-top, 0px);
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 150ms linear;
-}
-.mh-page > .mh-sbveil.is-on {
-  opacity: 1;
-}
-.mh-sbveil.is-paper {
-  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
-}
-.mh-sbveil.is-sky,
-.mh-sbveil.is-hero {
-  background: #16295a url('/art/sky-lapis.png') center top / cover;
-}
-.mh-sbveil::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 100%;
-  height: 8px;
-}
-.mh-sbveil.is-paper::after {
-  background: linear-gradient(to bottom, rgba(241, 230, 204, 0.9), rgba(241, 230, 204, 0));
-}
-.mh-sbveil.is-sky::after,
-.mh-sbveil.is-hero::after {
-  background: linear-gradient(to bottom, rgba(22, 41, 90, 0.85), rgba(22, 41, 90, 0));
-}
-@media (prefers-reduced-motion: reduce) {
-  .mh-page > .mh-sbveil {
-    transition: none;
-  }
 }
 
 /* ---- Add-on 0072-add265 §2 (Talal on IMG_1426: under the floating bar the page was cut, and a white-grey strip ran to

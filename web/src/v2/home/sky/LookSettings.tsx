@@ -9,7 +9,7 @@
 // (QiblaGlyph.tsx). Native radios: arrows move the choice (in either direction of writing), and the group is named for
 // what the mark shows.
 import type { Lang } from '../../../../../shared/api'
-import { HOME_LOOKS, HOME_LOOK_DEFAULT, MIHRAB_ARCHES, MIHRAB_CRESTS, QIBLA_DEFAULT, QIBLA_STYLES, archOf, changesSkyOnly, crestOf, drawsQibla, isNewLook, lookChange, variantSkins, type HomeLook, type MihrabArch, type MihrabCrest, type QiblaStyle } from './look'
+import { HOME_LOOKS, MIHRAB_ARCHES, MIHRAB_CRESTS, QIBLA_DEFAULT, QIBLA_STYLES, archOf, crestOf, drawsQibla, isNewLook, lookChange, variantSkins, type HomeLook, type MihrabArch, type MihrabCrest, type QiblaStyle } from './look'
 import { looksText, type LooksText } from '../mihrab/strings'
 import { CubeA, SealB } from './QiblaGlyph'
 import { SKY_TEXT, fill, lookName } from './strings'
@@ -106,16 +106,17 @@ export function LookSettings({ lang, value, history = [], onChange, qibla = QIBL
                 {pic(id, 144, 208)}
                 {!on && value === id && <Check />}
               </span>
+              {/* the default's name is «الافتراضي» itself (Talal 16 December): no line under it */}
               <span className="v2-look-name">{lookName(lang, id)}</span>
-              {id === HOME_LOOK_DEFAULT && <span className="v2-look-default">{t.isDefault}</span>}
             </button>
           ))}
         </div>
       </div>
       {/* add255 §3: the default look's sub-options, under it while it is the look */}
       {onVariant && !on && value === 'mihrab' && <MihrabVariants lang={lang} arch={archOf(arch)} crest={crestOf(crest)} onVariant={onVariant} />}
-      {/* D7 (weather-credit.ts, approved: in every build): the weather's source under the sky's looks */}
-      {changesSkyOnly(value) && <WeatherSource lang={lang} />}
+      {/* D7 (weather-credit.ts, approved: in every build): the weather's source (every look draws the sky since «الأصلي»
+          was removed, 16 December) */}
+      <WeatherSource lang={lang} />
       {onQibla && drawsQibla(value) && (
         <div className="v2-qibla-pick" data-testid="qibla-mark-settings">
           <h4 id="set-qibla-mark">{t.qiblaMark}</h4>
