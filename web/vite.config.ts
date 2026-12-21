@@ -106,6 +106,28 @@ export default defineConfig(({ mode }) => {
     },
   }
 
+  // The phone apps' fonts in WOFF2 alone (the coordinator, 21 Dec, the folder budget): every @font-face of @fontsource lists
+  // its .woff2 first and the same font as .woff after it, a fallback only for engines without WOFF2. The apps' engines
+  // all take WOFF2 (WKWebView since iOS 10, the app's target iOS 15; Android WebView since Chrome 36, the app's floor 74),
+  // so they never fetch the .woff: its url() leaves the CSS, and the file the build no longer names leaves the bundle.
+  // A .woff in a src without a .woff2 before it is kept. The web build is unchanged.
+  const WOFF_AFTER_WOFF2 = /(url\([^)]*\.woff2\)\s*format\(["']woff2["']\))\s*,\s*url\(([^)]*\.woff)\)\s*format\(["']woff["']\)/g
+  const woff2Only: Plugin = {
+    name: 'muslim-native-woff2-only',
+    apply: 'build',
+    enforce: 'post',
+    generateBundle(_o, bundle) {
+      for (const a of Object.values(bundle)) {
+        if (a.type !== 'asset' || !a.fileName.endsWith('.css')) continue
+        a.source = String(a.source).replace(WOFF_AFTER_WOFF2, '$1')
+      }
+      const text = Object.values(bundle).map((a) => (a.type === 'chunk' ? a.code : /\.(css|html|js|json)$/.test(a.fileName) ? String(a.source) : '')).join('\n')
+      for (const a of Object.values(bundle)) {
+        if (a.type === 'asset' && a.fileName.endsWith('.woff') && !text.includes(path.basename(a.fileName))) delete bundle[a.fileName]
+      }
+    },
+  }
+
   // The welcome's paintings of a design not built (B8, relay/w1/topics/welcome-flower-arch.md): the flower arch's two
   // paintings, chain, cream and edge strip (about 9.5 MB) only in a build that draws it (VITE_WELCOME_DESIGN=flower, or
   // DEFAULT_DESIGN in src/v2/welcome/design.ts once flipped), so the default app's folder stays inside its budget
@@ -244,6 +266,7 @@ export default defineConfig(({ mode }) => {
       react(),
       noPageFonts,
       welcomeArt,
+      native && woff2Only,
       native && nativeEntry,
       // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The
       // polyfills are those core-js finds the code calling (modernPolyfills: true), in their own chunk run first.
