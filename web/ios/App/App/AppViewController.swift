@@ -32,6 +32,8 @@ class AppViewController: CAPBridgeViewController {
         webView?.backgroundColor = sky
         webView?.scrollView.backgroundColor = sky
         webView?.underPageBackgroundColor = sky
+        // The launch too (21 Dec, relay/w1/0072-review-queue/launch-fade-1221): the launch screen under the splash's own.
+        launchCover()
         // The app's own plugin: the phone's heading for the qibla (reply 0043 د; QiblaHeadingPlugin.swift).
         bridge?.registerPluginInstance(QiblaHeadingPlugin())
         // And mosques around from Apple Maps on the device (reply 0043 ج; MosqueSearchPlugin.swift).
@@ -132,11 +134,42 @@ class AppViewController: CAPBridgeViewController {
         guard cover == nil, let host = webView else { return }
         let launch = UIStoryboard(name: "LaunchScreen", bundle: nil).instantiateInitialViewController()?.view
             ?? { let v = UIView(); v.backgroundColor = UIColor(named: "LaunchSky") ?? .systemBackground; return v }()
-        launch.frame = host.bounds
-        launch.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+        // pinned to the web view's edges: at the launch the web view has no size yet
+        launch.translatesAutoresizingMaskIntoConstraints = false
         launch.isUserInteractionEnabled = true // nothing under it is touched while it shows
         host.addSubview(launch)
+        NSLayoutConstraint.activate([
+            launch.topAnchor.constraint(equalTo: host.topAnchor), launch.bottomAnchor.constraint(equalTo: host.bottomAnchor),
+            launch.leadingAnchor.constraint(equalTo: host.leadingAnchor), launch.trailingAnchor.constraint(equalTo: host.trailingAnchor),
+        ])
         cover = launch
+    }
+
+    // MARK: The launch (21 Dec, relay/w1/0072-review-queue/launch-fade-1221)
+    // @capacitor/splash-screen keeps the launch screen over the page until the page hides it (native/launch.ts: no fade,
+    // once the welcome or the first view is drawn, or LAUNCH_LIMIT_MS after the page's script starts). Its own limit
+    // (capacitor.config.ts launchShowDuration) counts from the app's start, before the page's script runs, and on iOS it
+    // always goes in a 200 ms fade: on a slow first launch it went while the page was still bare, and the painting faded
+    // into the page's empty paper (a pale frame, then the page). So the same launch screen stands under the splash's,
+    // from the start, and goes when the page says it let the launch screen go (window.__muslimLaunched, launch.ts), at
+    // once as the splash's own does; or pageCoverMax at the most. The splash's fade then shows this one, the same picture.
+    private func launchCover() {
+        showCover()
+        waitForLaunch(since: Date())
+    }
+
+    private func waitForLaunch(since: Date) {
+        DispatchQueue.main.asyncAfter(deadline: .now() + AppViewController.pagePoll) { [weak self] in
+            guard let self, self.pageEnded == 0, let webView = self.webView else { return } // an ended process: its own wait
+            webView.evaluateJavaScript("window.__muslimLaunched === true") { [weak self] value, _ in
+                guard let self, self.pageEnded == 0 else { return }
+                let launched = (value as? Bool) == true
+                guard launched || Date().timeIntervalSince(since) >= AppViewController.pageCoverMax else {
+                    return self.waitForLaunch(since: since)
+                }
+                self.hideCover(fade: !launched)
+            }
+        }
     }
 
     private func waitForDrawn(turn: Int, since: Date) {
@@ -153,9 +186,11 @@ class AppViewController: CAPBridgeViewController {
         }
     }
 
-    private func hideCover() {
+    private func hideCover(fade: Bool = true) {
         guard let launch = cover else { return }
         cover = nil
+        // at the launch, once the page let the splash go: at once, as the splash went (launch.ts, fadeOutDuration 0)
+        guard fade else { return launch.removeFromSuperview() }
         // the frame drawn reaches the screen first; the cover goes in the motion's 200 ms (none with Reduce Motion)
         let still = UIAccessibility.isReduceMotionEnabled
         UIView.animate(withDuration: still ? 0 : 0.2, delay: 0.05, options: [.curveEaseOut], animations: { launch.alpha = 0 }) { _ in
