@@ -170,6 +170,21 @@ public class SuhoorRulesMain {
                  .append(SuhoorRules.nearSuhoor(t0 + 10 * MIN, t0 + 9 * MIN, false, sl, 0)).append(']');
                 break;
             }
+            case "ramadanOff": {
+                // occasions-148 review: the server's «ramadan» off drops the tagged Ramadan days, not the person's own fast
+                java.util.List<SuhoorRules.Slot> sl = new java.util.ArrayList<>();
+                for (int k = 0; k < 3; k++) sl.add(new SuhoorRules.Slot("d" + k, BASE + k * DAY - 45 * MIN, BASE + k * DAY, "", null, k < 2));
+                long now = BASE - 2 * DAY;
+                String[] bodies = {"{\"offset\":0,\"occasions\":{\"ramadan\":{\"on\":false,\"switchAt\":\"maghrib\"},\"lastTen\":{\"on\":true}}}",
+                    "{\"offset\":0,\"occasions\":{\"ramadan\":{\"on\":true},\"eidFitr\":{\"on\":false}}}", "{\"offset\":0}", "oops"};
+                o.append("\"on\":").append(SuhoorRules.wanted(true, sl, now, 14, SuhoorRules.NO_GLOBAL, true).size())
+                 .append(",\"off\":\"");
+                for (SuhoorRules.Slot s2 : SuhoorRules.wanted(true, sl, now, 14, SuhoorRules.NO_GLOBAL, false)) o.append(s2.day);
+                o.append("\",\"parsed\":[");
+                for (int k = 0; k < bodies.length; k++) o.append(k > 0 ? "," : "").append(SuhoorRules.parseRamadanOn(bodies[k]));
+                o.append(']');
+                break;
+            }
             default:
         }
         System.out.println(o.append("}"));

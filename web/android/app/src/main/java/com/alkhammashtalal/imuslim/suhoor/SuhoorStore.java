@@ -64,7 +64,7 @@ public final class SuhoorStore {
                 globals = new int[g.length()];
                 for (int k = 0; k < g.length(); k++) globals[k] = g.optInt(k);
             }
-            out.add(new SuhoorRules.Slot(o.optString("day"), o.optLong("at"), o.optLong("fajr"), o.optString("sub"), globals));
+            out.add(new SuhoorRules.Slot(o.optString("day"), o.optLong("at"), o.optLong("fajr"), o.optString("sub"), globals, o.optBoolean("ramadan", false)));
         }
         return out;
     }
@@ -107,6 +107,23 @@ public final class SuhoorStore {
         e.apply();
     }
 
+    /** The server's «ramadan» switch in force (occasions-148 review): the one read here last, else the page's, else on. */
+    static boolean ramadanOn(Context ctx, JSONObject saved) {
+        SharedPreferences sp = prefs(ctx);
+        if (sp.contains("ramadanOn")) return sp.getBoolean("ramadanOn", true);
+        return saved == null || saved.optBoolean("ramadanOn", true);
+    }
+
+    /** Keep a switch read (1 on, 0 off, -1 nothing), by keepGlobal's rule (SuhoorRules.fresher). */
+    static void keepRamadanOn(Context ctx, int on, long at) {
+        if (on < 0) return;
+        SharedPreferences sp = prefs(ctx);
+        if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1))) return;
+        SharedPreferences.Editor e = sp.edit().putBoolean("ramadanOn", on == 1);
+        if (at >= 0) e.putLong("ramadanOnAt", at);
+        e.apply();
+    }
+
     /** The suhoor rang now (SuhoorService): a goal's alarm in the next two minutes comes as its notification. */
     static void noteRing(Context ctx, long now) {
         prefs(ctx).edit().putLong("lastRing", now).apply();
@@ -136,7 +153,10 @@ public final class SuhoorStore {
                 char[] buf = new char[512];
                 for (int n; (n = r.read(buf)) > 0 && b.length() < 4096; ) b.append(buf, 0, n);
             }
-            keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()), System.currentTimeMillis());
+            long now = System.currentTimeMillis();
+            keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()), now);
+            // the server's «ramadan» switch from the same answer: the re-arm after this drops the Ramadan days while off
+            keepRamadanOn(ctx, SuhoorRules.parseRamadanOn(b.toString()), now);
         } catch (Exception ignored) {
             // no network: the last value stands
         } finally {
@@ -187,8 +207,9 @@ public final class SuhoorStore {
         JSONArray set = new JSONArray();
         int n = 0;
         if (saved != null) keepGlobal(ctx, saved.has("global") ? saved.optInt("global") : SuhoorRules.NO_GLOBAL, saved.optLong("globalAt", -1));
+        if (saved != null && saved.has("ramadanOn")) keepRamadanOn(ctx, saved.optBoolean("ramadanOn", true) ? 1 : 0, saved.optLong("globalAt", -1));
         long now = System.currentTimeMillis();
-        for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s))) {
+        for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s))) {
             int code = SuhoorRules.code(slot.day, false);
             if (code == 0) continue;
             try {

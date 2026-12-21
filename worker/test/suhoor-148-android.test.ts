@@ -49,6 +49,9 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
   it.skipIf(!javac)('occasions-148 (fake-clock F2): an older read never replaces a newer one; a value with no time never replaces one with a time', () => {
     expect(run('fresher')).toEqual({ fresher: [true, true, false, false, true, true] })
   })
+  it.skipIf(!javac)('occasions-148 review: the server’s «ramadan» off drops the Ramadan days, never the person’s own fast; read strictly', () => {
+    expect(run('ramadanOff')).toEqual({ on: 3, off: 'd2', parsed: [0, 1, 1, -1] })
+  })
   it.skipIf(!javac)('occasions-148 (fake-clock F3): a goal alarm within two minutes of a suhoor alarm (rung, or due under the offset in force) is near; 120 s is not', () => {
     expect(run('near')).toEqual({ near: [true, true, false, true, false, true, false, true] })
   })
@@ -75,10 +78,15 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
     const st = code(`${PKG}/suhoor/SuhoorStore.java`)
     expect(st).toContain('c.setConnectTimeout(10_000);')
     // occasions-148 (fake-clock F2): this side's read at its time; the page's with its time; the fresher kept
-    expect(st).toContain('keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()), System.currentTimeMillis());')
+    expect(st).toContain('keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()), now);')
+    // occasions-148 review: the server's «ramadan» switch from the same answer and from the page, by the same rule
+    expect(st).toContain('keepRamadanOn(ctx, SuhoorRules.parseRamadanOn(b.toString()), now);')
+    expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1))) return;')
+    expect(st).toContain('keepRamadanOn(ctx, saved.optBoolean("ramadanOn", true) ? 1 : 0, saved.optLong("globalAt", -1));')
+    expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('o.put("ramadanOn", ramadanOn.booleanValue());')
     expect(st).toContain('if (g == SuhoorRules.NO_GLOBAL) return;')
     expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1))) return;')
-    expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s))')
+    expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s))')
     const sv = code(`${PKG}/suhoor/SuhoorService.java`)
     expect(sv).toContain('if (ACTION_STOP.equals(a)) SuhoorStore.noteStop(this);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('public void lastStop(PluginCall call)')
