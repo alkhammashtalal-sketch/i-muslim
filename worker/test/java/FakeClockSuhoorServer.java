@@ -16,6 +16,8 @@ import java.util.List;
 //   S <now> <fajr>                              → snoozeAt
 //   U <start> <fajr>                            → ringUntil
 //   C <day> <snooze 0|1>                        → code
+//   N <t> <lastRing> <on 0|1> <global|N> <slot>… → nearSuhoor (a goal alarm at t within 2 min of a suhoor alarm)
+//   F <at> <had>                                 → fresher (a server offset read at `at` replaces one read at `had`)
 public class FakeClockSuhoorServer {
     static List<SuhoorRules.Slot> slots(String[] p, int from) {
         List<SuhoorRules.Slot> out = new ArrayList<>();
@@ -64,6 +66,14 @@ public class FakeClockSuhoorServer {
                     break;
                 case "C":
                     out.println(SuhoorRules.code(p[1], p[2].equals("1")));
+                    break;
+                case "N": {
+                    int g = p[4].equals("N") ? SuhoorRules.NO_GLOBAL : Integer.parseInt(p[4]);
+                    out.println(SuhoorRules.nearSuhoor(Long.parseLong(p[1]), Long.parseLong(p[2]), p[3].equals("1"), slots(p, 5), g));
+                    break;
+                }
+                case "F":
+                    out.println(SuhoorRules.fresher(Long.parseLong(p[1]), Long.parseLong(p[2])));
                     break;
                 default:
                     out.println("null");

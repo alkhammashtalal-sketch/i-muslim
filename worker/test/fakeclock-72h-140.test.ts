@@ -47,6 +47,10 @@ const phone = vi.hoisted(() => {
     live: false,
     /** The server's /api/config/hijri `offset` now. */
     serverGlobal: 0,
+    /** …and its `occasions` (occasions-148; undefined: a file without it). */
+    serverOccasions: undefined as Record<string, unknown> | undefined,
+    /** The page cannot reach the server (its fetch fails; the native sides' own reads still do). */
+    pageOffline: false,
     hijriReads: 0,
     ua: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X)',
     /** Every call of the one budget (goal-budget.ts budgetPlan), for invariant 8's counterfactuals. */
@@ -55,8 +59,9 @@ const phone = vi.hoisted(() => {
   Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { get userAgent() { return state.ua }, language: 'ar' } })
   g.fetch = (async (url: unknown) => {
     if (String(url).includes('/api/config/hijri')) {
+      if (state.pageOffline) throw new Error('offline')
       state.hijriReads++
-      return { ok: true, status: 200, json: async () => ({ offset: state.serverGlobal }) }
+      return { ok: true, status: 200, json: async () => ({ offset: state.serverGlobal, ...(state.serverOccasions ? { occasions: state.serverOccasions } : {}) }) }
     }
     throw new Error('no network in this run')
   }) as typeof fetch
@@ -140,9 +145,16 @@ const ONLY = (process.env.FAKECLOCK_ONLY ?? '').split(',').filter(Boolean)
 const S = phone.state
 const MIN = 60_000
 const HOUR = 60 * MIN
-// 2027-02-06 20:00 Riyadh (UTC+3), two nights before Ramadan 1448
-const T0 = Date.UTC(2027, 1, 6, 17, 0, 0)
-const END = T0 + 72 * HOUR
+// 2027-02-06 20:00 Riyadh (UTC+3), two nights before Ramadan 1448: run 1's timeline. Run 2 (occasions-148,
+// FAKECLOCK_SET=occasions) gives each scenario its own start and length (Sc.t0, Sc.hours).
+const T0_RUN1 = Date.UTC(2027, 1, 6, 17, 0, 0)
+let T0 = T0_RUN1
+let END = T0 + 72 * HOUR
+const SET = process.env.FAKECLOCK_SET ?? 'run1'
+/** A local Riyadh time (UTC+3). */
+const riyadh = (y: number, mo: number, d: number, h = 0, mi = 0) => Date.UTC(y, mo - 1, d, h - 3, mi)
+/** The app's own server file (web/public/config/hijri.json): its occasions part is the server's unless a scenario changes it. */
+const BUNDLED_OCCASIONS = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../web/public/config/hijri.json'), 'utf8')).occasions as Record<string, unknown>
 const LANG = 'ar'
 const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', nameLang: 'ar', source: 'city' as const }
 const JEDDAH = { lat: 21.5433, lng: 39.1728, timeZone: 'Asia/Riyadh', name: 'جدة', nameLang: 'ar', source: 'city' as const }
@@ -219,6 +231,7 @@ async function loadPage() {
     storage: await import('../../web/src/storage/device'),
     sounds: await import('../../web/src/native/alert-sounds'),
     goalBudget: await import('../../web/src/native/goal-budget'),
+    occasions: await import('../../web/src/occasions/occasion-store'),
   }
 }
 type Page = Awaited<ReturnType<typeof loadPage>>
@@ -243,6 +256,10 @@ class AndroidModel {
   adhanArmed = new Map<number, { id: number; at: number; prayer: string; file: string }>()
   suhoorSaved: O | null = null
   suhoorGlobal: number | null = null
+  /** When the kept offset was read from the server (SuhoorStore «globalAt», occasions-148; -1: none with a time). */
+  suhoorGlobalAt = -1
+  /** The suhoor's last ring (SuhoorStore.noteRing, occasions-148), for the goals' guard. */
+  lastRing = 0
   suhoorSet = new Map<string, { day: string; at: number; fajr: number; exact: boolean }>()
   suhoorSnooze: { day: string; at: number; fajr: number; exact: boolean } | null = null
   suhoorRefresh: number | null = null
@@ -267,7 +284,12 @@ class AndroidModel {
     this.suhoorSet.clear()
     const s = saved ?? this.suhoorSaved ?? {}
     if (saved) {
-      if (typeof saved.global === 'number') this.suhoorGlobal = Math.max(-2, Math.min(2, saved.global))
+      // SuhoorStore.keepGlobal(g, at): the fresher of the page's (its read time) and this side's own read (occasions-148)
+      const at = typeof saved.globalAt === 'number' ? Math.trunc(saved.globalAt) : -1
+      if (typeof saved.global === 'number' && (await this.java.send(`F ${at} ${this.suhoorGlobalAt}`)) === 'true') {
+        this.suhoorGlobal = Math.max(-2, Math.min(2, saved.global))
+        if (at >= 0) this.suhoorGlobalAt = at
+      }
       this.suhoorSaved = saved
     }
     const g = this.suhoorGlobal ?? (typeof s.global === 'number' ? Math.max(-2, Math.min(2, s.global)) : null)
@@ -291,12 +313,22 @@ class AndroidModel {
     return kept.length
   }
   goalItems: O[] = []
-  goalsArm() {
+  /** SuhoorStore.nearSuhoor (the app's SuhoorRules.nearSuhoor through javac, occasions-148): a goal alarm at `t` within
+   *  two minutes of a suhoor alarm (just rung, or a kept day's under the offset in force). */
+  async nearSuhoor(t: number): Promise<boolean> {
+    const s = this.suhoorSaved ?? {}
+    const g = this.suhoorGlobal ?? (typeof s.global === 'number' ? Math.max(-2, Math.min(2, s.global)) : null)
+    const sl = (s.slots ?? []).map((x: O) => `${x.day},${Math.round(x.at)},${Math.round(x.fajr)},${x.globals?.length ? x.globals.join(';') : '-'}`).join(' ')
+    return (await this.java.send(`N ${Math.round(t)} ${this.lastRing} ${s.on ? 1 : 0} ${g === null ? 'N' : g} ${sl}`.trim())) === 'true'
+  }
+  async goalsArm() {
     this.goalsArmed.clear()
     const kept: O[] = []
     for (const o of this.goalItems) {
       if (o.at <= this.now() + 1000) continue
-      this.goalsArmed.set(o.id, { item: o, exact: this.exact, clock: this.exact && o.style === 'alarm' })
+      // GoalStore.arm: an alarm clock only with the grant, and never within two minutes of a suhoor alarm
+      const clock = this.exact && o.style === 'alarm' && !(await this.nearSuhoor(o.at))
+      this.goalsArmed.set(o.id, { item: o, exact: this.exact, clock })
       kept.push(o)
     }
     this.goalItems = kept
@@ -381,9 +413,9 @@ class AndroidModel {
       },
       GoalReminders: {
         configure: () => ({}),
-        store: (o) => {
+        store: async (o) => {
           self.goalItems = (o.items ?? []).map((i: O) => ({ ...i }))
-          return { scheduled: self.goalsArm() }
+          return { scheduled: await self.goalsArm() }
         },
         exactStatus: () => ({ exact: self.exact }),
         takeInbox: () => ({ marks: [] }),
@@ -413,8 +445,9 @@ class AndroidModel {
   async broadcast(why: string) {
     this.adhanArm()
     this.suhoorGlobal = S.serverGlobal // SuhoorReceiver: readGlobal (the server, off the main thread), then rearm
+    this.suhoorGlobalAt = this.now()
     await this.suhoorArm(null)
-    this.goalsArm()
+    await this.goalsArm()
     this.count(`broadcast: ${why}`)
   }
   /** Android withdraws «Alarms & reminders»: the app is stopped and its future exact alarms cancelled (AOSP
@@ -499,6 +532,7 @@ class AndroidModel {
       return
     }
     this.deliveries.push({ type: 'alarm', kind, day: s.day, due: s.at, at: this.now(), sound: 'suhoor-alarm', shown: this.notif === 'granted', sounded: true, exact: s.exact, id: s.day, fajr: s.fajr, source: 'SuhoorService' })
+    this.lastRing = this.now() // SuhoorStore.noteRing
     this.ringing = { at: this.now(), day: s.day, fajr: s.fajr, kind }
     // SuhoorService: the days set again on its own thread
     await this.suhoorArm(null)
@@ -515,13 +549,17 @@ class AndroidModel {
   async refreshAlarm() {
     this.suhoorRefresh = null
     this.suhoorGlobal = S.serverGlobal
+    this.suhoorGlobalAt = this.now()
     await this.suhoorArm(null)
   }
-  fireGoal(id: number, g: { item: O; exact: boolean; clock: boolean }) {
+  async fireGoal(id: number, g: { item: O; exact: boolean; clock: boolean }) {
     this.goalsArmed.delete(id)
     this.goalItems = this.goalItems.filter((o) => o.id !== id)
     const shown = this.notif === 'granted'
-    this.deliveries.push({ type: g.clock ? 'alarm' : 'notification', kind: 'goal', due: g.item.at, at: g.item.at, sound: String(g.item.sound), shown, sounded: shown && g.item.sound !== 'silent', exact: g.exact, id, goal: g.item.goal, day: g.item.day, style: g.item.style, source: 'GoalReceiver' })
+    // GoalReceiver.show: its «منبّه» style rings as an alarm (alarm channel) whether set exact or not, unless a suhoor
+    // alarm is within two minutes now (occasions-148). Run 1 counted an inexact alarm-style goal as a notification.
+    const alarm = g.item.style === 'alarm' && !(await this.nearSuhoor(this.now()))
+    this.deliveries.push({ type: alarm ? 'alarm' : 'notification', kind: 'goal', due: g.item.at, at: g.item.at, sound: String(g.item.sound), shown, sounded: shown && g.item.sound !== 'silent', exact: g.exact, id, goal: g.item.goal, day: g.item.day, style: g.item.style, source: 'GoalReceiver' })
   }
   snapshot() {
     return [
@@ -671,6 +709,9 @@ type Sc = {
   noBg?: [number, number][]
   setup: (w: World) => Promise<void>
   events?: { m: number; name: string; run: (w: World) => Promise<void> }[]
+  /** Run 2 (occasions-148): this scenario's own start and length (default run 1's timeline, 72 h). */
+  t0?: number
+  hours?: number
   checks?: (w: World, r: Result) => Promise<Check[]> | Check[]
 }
 type Result = {
@@ -703,6 +744,12 @@ class World {
   suhoorOnAt: number | null = null
   notes: string[] = []
   marks: O = {}
+  /** occasions-148: the server's occasions part over time, the occasions the page showed at each trigger, the reading. */
+  occAt: { t: number; cfg: Record<string, unknown> | undefined }[] = [{ t: T0, cfg: BUNDLED_OCCASIONS }]
+  occLog: { t: number; trigger: string; atRest: boolean; reading: boolean; quiet: boolean; before: string[] | null; after: string[]; offline: boolean }[] = []
+  shownNow: string[] | null = null
+  reading = false
+  coldPending = true
   constructor(public sc: Sc) {}
   now() {
     return Date.now()
@@ -714,6 +761,8 @@ class World {
     S.store.clear()
     S.listeners.clear()
     S.serverGlobal = 0
+    S.serverOccasions = BUNDLED_OCCASIONS
+    S.pageOffline = false
     S.hijriReads = 0
     S.budget = []
     S.live = !!this.sc.live
@@ -746,6 +795,8 @@ class World {
   async cold() {
     vi.resetModules()
     this.page = await loadPage()
+    this.coldPending = true
+    this.shownNow = null
   }
   /** The person opens the app (NativeDevice: «resume»): the native side's refresh («open»), then the page's plan and
    *  the widgets' file together, then the Fajr alarm's sound check. */
@@ -760,6 +811,41 @@ class World {
     await this.page.fajr.refreshAlarmSoundNow?.(LANG).catch(() => undefined)
     this.and?.count(why)
     this.log(why)
+    // App.tsx: the occasions looked at again (a cold launch: «launch»; a return: «resume», at rest unless a reading is open)
+    await this.occ(this.coldPending ? 'launch' : 'resume', !this.reading)
+    this.coldPending = false
+  }
+  /** One trigger of the occasions (occasions/occasion-store.ts refreshOccasions), recorded for invariants O1–O3. */
+  async occ(trigger: 'launch' | 'resume' | 'screen', atRest: boolean) {
+    const t = this.now()
+    const before = this.shownNow
+    const after = [...(await this.page.occasions.refreshOccasions(trigger, atRest))]
+    const quiet = quietAt(this, t)
+    this.occLog.push({ t, trigger, atRest, reading: this.reading, quiet, before, after, offline: S.pageOffline })
+    if (JSON.stringify(before) !== JSON.stringify(after)) this.log(`occasions shown: ${after.join(', ') || 'none (ordinary)'} (${trigger}${atRest ? ', at rest' : ''})`)
+    this.shownNow = after
+  }
+  /** The person opens a reading (a screen change), or leaves it for the home (a screen change, at rest). */
+  async read(on: boolean) {
+    if (on) {
+      await this.occ('screen', false)
+      this.reading = true
+      this.log('a reading opened (the Mushaf)')
+    } else {
+      this.reading = false
+      this.log('the reading closed (back to the home)')
+      await this.occ('screen', true)
+    }
+  }
+  async setOccasions(cfg: Record<string, unknown> | undefined) {
+    S.serverOccasions = cfg
+    this.occAt.push({ t: this.now(), cfg })
+    this.log(`the server's occasions are now ${JSON.stringify(cfg)}`)
+  }
+  occIn(t: number): Record<string, { on?: boolean }> {
+    let c: Record<string, unknown> | undefined = BUNDLED_OCCASIONS
+    for (const x of this.occAt) if (x.t <= t) c = x.cfg
+    return (c ?? {}) as Record<string, { on?: boolean }>
   }
   async background() {
     if (!this.ios) return
@@ -846,7 +932,7 @@ async function baseSetup(w: World, o: { fajrAlarm?: boolean; everything?: boolea
     p.fajr.saveAlarmPrefs({ on: true, sound: 'default' })
     await w.ios.call({ op: 'setup', fajrOn: true })
   }
-  const first = w.suhoorTime('2027-02-08')
+  const first = w.suhoorTime(ymdOf(T0 + 36 * HOUR)) // run 1: 2027-02-08
   await w.goals([hm(first + MIN), '21:30'])
   w.marks.goalNearSuhoor = hm(first + MIN)
 }
@@ -1358,9 +1444,76 @@ async function freshBoot(w: World) {
 
 // ---------------------------------------------------------------------------------------------------------------------
 // The run
+// ---------------------------------------------------------------------------------------------------------------------
+// Run 2 (occasions-148, FAKECLOCK_SET=occasions): the occasions engine over Ramadan 1448's edges, each window on iOS 26,
+// iOS 18 and Android 14. The person installed 1.4.0 (no update), Riyadh, five bells, two goal alarms (one a minute
+// after the suhoor), the suhoor on at 45 minutes. Ramadan 1448 by Umm al-Qura: 2027-02-08 … 2027-03-08 (29 days).
+type OsK = 'ios26' | 'ios18' | 'android'
+const OSES: OsK[] = ['ios26', 'ios18', 'android']
+/** A reading open across a day's Maghrib, from 15 minutes before it to 75 after (the switch waits for it to close). */
+const readingAcross = (day: string) => async (w: World) => {
+  const [y, m, d] = day.split('-').map(Number)
+  const place = w.place() ?? RIYADH
+  const pp = w.page.store.loadPrayerPrefs(place)
+  const mg = w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust }).maghrib.getTime()
+  const from = Math.round((mg - 15 * MIN - T0) / MIN)
+  const to = Math.round((mg + 75 * MIN - T0) / MIN)
+  w.marks.reading = { from: T0 + from * MIN, to: T0 + to * MIN, maghrib: mg }
+  w.sc.events!.push({ m: from, name: `a reading opened before the Maghrib of ${day}`, run: (x) => x.read(true) })
+  w.sc.events!.push({ m: to, name: 'the reading closed', run: (x) => x.read(false) })
+}
+function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours: number; server?: number; setup?: (w: World) => Promise<void>; events?: Sc['events'] }): Sc {
+  return {
+    id: `${id}-${os === 'ios26' ? '26' : os === 'ios18' ? '18' : 'A'}`,
+    title: `${title} (${os === 'ios26' ? 'iOS 26' : os === 'ios18' ? 'iOS 18' : 'Android 14'})`,
+    os: os === 'android' ? 'android' : 'ios',
+    ios26: os === 'ios26',
+    t0: o.t0,
+    hours: o.hours,
+    setup: async (w) => {
+      if (o.server !== undefined) {
+        S.serverGlobal = o.server
+        w.serverAt = [{ t: T0, g: o.server }]
+      }
+      await baseSetup(w, { fajrAlarm: os === 'ios26' })
+      await w.open('first launch of 1.4.0')
+      await w.suhoorOn()
+      await o.setup?.(w)
+    },
+    events: [...(o.events ?? [])],
+  }
+}
+const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
+  occScenario('O1', os, 'Before Ramadan: 12–15 Sha’ban (mid-Sha’ban among them), nothing turns', { t0: riyadh(2027, 1, 20, 20), hours: 72 }),
+  occScenario('O2', os, 'The first day, the announcement a day early: offset 0 → +1 at hour 10 (Ramadan from the Maghrib of 6 Feb)', { t0: riyadh(2027, 2, 5, 20), hours: 72, events: [{ m: at(10), name: 'server offset +1', run: (w) => w.setServer(1) }] }),
+  occScenario('O3', os, 'The first day, the announcement a day late: offset 0 → −1 at hour 20 (Ramadan from the Maghrib of 8 Feb)', { t0: riyadh(2027, 2, 6, 20), hours: 72, events: [{ m: at(20), name: 'server offset −1', run: (w) => w.setServer(-1) }] }),
+  occScenario('O4', os, 'The last ten: the Maghrib of 27 Feb (the night of the 21st), a reading open across it', { t0: riyadh(2027, 2, 26, 20), hours: 72, setup: readingAcross('2027-02-27') }),
+  occScenario('O5', os, 'The last day (8 Mar), Eid (9 Mar, off: ordinary) and after, a reading open across the last Maghrib', { t0: riyadh(2027, 3, 7, 20), hours: 96, setup: readingAcross('2027-03-08') }),
+]).concat(
+  (['ios26', 'android'] as OsK[]).flatMap((os) => [
+    occScenario('O3g', os, 'As O3, the page offline from hour 19 and an open at 04:00 on 8 Feb: the native side keeps its fresher −1', {
+      t0: riyadh(2027, 2, 6, 20),
+      hours: 72,
+      events: [
+        { m: at(19), name: 'the page offline', run: async () => void (S.pageOffline = true) },
+        { m: at(20), name: 'server offset −1', run: (w) => w.setServer(-1) },
+        { m: at(32), name: 'open at 04:00, offline', run: (w) => w.open('open at 04:00 (the page offline)') },
+      ],
+    }),
+    occScenario('O6', os, 'Ramadan of 30 days (offset −1 announced before): the last day 9 Mar, Eid 10 Mar', { t0: riyadh(2027, 3, 7, 20), hours: 96, server: -1 }),
+    occScenario('O7', os, 'The kill switch mid-Ramadan: «ramadan» off at 20:30 on 16 Feb; ordinary from the next open', {
+      t0: riyadh(2027, 2, 15, 20),
+      hours: 48,
+      events: [{ m: at(24, 30), name: 'server: ramadan off', run: (w) => w.setOccasions({ ...BUNDLED_OCCASIONS, ramadan: { on: false } }) }],
+    }),
+  ]),
+)
+
 async function runScenario(sc: Sc): Promise<Result> {
   const started = Date.now()
   vi.useFakeTimers({ toFake: ['Date'] })
+  T0 = sc.t0 ?? T0_RUN1
+  END = T0 + (sc.hours ?? 72) * HOUR
   const w = new World(sc)
   await w.start()
   await sc.setup(w)
@@ -1384,7 +1537,7 @@ async function runScenario(sc: Sc): Promise<Result> {
   const before = sc.update ? ([[0, at(2)]] as [number, number][]) : []
   const blocked = (ranges: [number, number][] | undefined, m: number) => [...before, ...(ranges ?? [])].some(([a, b]) => m >= a && m < b)
   const snoozeSet = { done: false }
-  for (let m = 0; m <= 72 * 60; m++) {
+  for (let m = 0; m <= (sc.hours ?? 72) * 60; m++) {
     const t = T0 + m * MIN
     await w.tick(t)
     // the first suhoor snoozed twice
@@ -1493,7 +1646,7 @@ function invariants(w: World, r: Result): Result['invariants'] {
     rang.add(day)
     const [y, m, dd] = day.split('-').map(Number)
     const off = w.page.hijri.totalOffset(w.page.store.loadHijriOffset(), w.globalIn(d.at))
-    const why = w.page.suhoor.suhoorReason({ y, m, d: dd }, off, prefs)
+    const why = w.page.suhoor.suhoorReason({ y, m, d: dd }, off, prefs, w.occIn(d.at) as never)
     if (!why) i5.push(`${stamp(d.at)} suhoor rang for ${day}, which is no suhoor day with the server offset ${w.globalIn(d.at)} in force (total ${off})`)
   }
   if (w.suhoorOnAt !== null && prefs.on) {
@@ -1504,7 +1657,7 @@ function invariants(w: World, r: Result): Result['invariants'] {
       const ring = w.suhoorTime(day, prefs.minutes)
       if (ring <= w.suhoorOnAt + MIN || ring > END || !w.placeIn(ring)) continue
       const off = w.page.hijri.totalOffset(w.page.store.loadHijriOffset(), w.globalIn(ring))
-      if (w.page.suhoor.suhoorReason({ y, m, d: dd }, off, prefs) && !rang.has(day) && !D.some((x) => x.kind === 'suhoor' && ymdOf(x.at) === day))
+      if (w.page.suhoor.suhoorReason({ y, m, d: dd }, off, prefs, w.occIn(ring) as never) && !rang.has(day) && !D.some((x) => x.kind === 'suhoor' && ymdOf(x.at) === day))
         i5.push(`${day}: a suhoor day (server offset ${w.globalIn(ring)}) whose suhoor (${hm(ring)}, Riyadh/Jeddah time) never rang`)
     }
   }
@@ -1599,7 +1752,69 @@ function invariants(w: World, r: Result): Result['invariants'] {
     }
     inv['D the 64 hold 7 whole days of the five (defaults)'] = { checked: c9, fails: i9 }
   }
+  // occasions-148 (run 2): O1 the occasion shown is the announced date's, O2 never switched under a reading or a prayer,
+  // O3 nothing but Ramadan and the last ten ever shows (the Eids and the rest stay off in this build)
+  if (w.occLog.length) {
+    const o1: string[] = []
+    const o2: string[] = []
+    const o3: string[] = []
+    let c1o = 0
+    let c2o = 0
+    for (const e of w.occLog) {
+      const may = !e.quiet && (e.trigger === 'launch' || e.trigger === 'screen' || e.atRest)
+      if (may && !e.offline) {
+        c1o++
+        const want = truthAt(w, e.t)
+        if (JSON.stringify(want) !== JSON.stringify(e.after)) o1.push(`${stamp(e.t)} ${e.trigger}${e.atRest ? ' at rest' : ''}: shown ${e.after.join(',') || 'none'}, the announced date (offset ${w.globalIn(e.t)}) says ${want.join(',') || 'none'}`)
+      }
+      if (e.before !== null && JSON.stringify(e.before) !== JSON.stringify(e.after)) {
+        c2o++
+        if (!may || e.reading) o2.push(`${stamp(e.t)} ${e.trigger}${e.atRest ? ' at rest' : ''}${e.quiet ? ' in a prayer’s quiet' : ''}${e.reading ? ' during a reading' : ''}: ${e.before.join(',') || 'none'} → ${e.after.join(',') || 'none'}`)
+      }
+      const odd = e.after.filter((k) => k !== 'ramadan' && k !== 'lastTen')
+      if (odd.length) o3.push(`${stamp(e.t)}: ${odd.join(', ')} shown`)
+    }
+    inv['O1 the occasion shown is the announced date’s (Maghrib, the kill switch)'] = { checked: c1o, fails: o1, note: `${w.occLog.length} triggers; offline ones not checked: ${w.occLog.filter((e) => e.offline).length}` }
+    inv['O2 no switch under a reading or a prayer'] = { checked: c2o, fails: o2, note: `changes: ${w.occLog.filter((e) => e.before !== null && JSON.stringify(e.before) !== JSON.stringify(e.after)).map((e) => `${stamp(e.t)} ${e.trigger} → ${e.after.join(',') || 'none'}`).join(' | ') || 'none'}` }
+    inv['O3 only Ramadan and the last ten (the Eids and the rest off)'] = { checked: w.occLog.length, fails: o3 }
+  }
   return inv
+}
+
+/** The prayers' quiet windows at `t` (the rule of update-rules.ts written again here: each bell −10…+40 min, and the
+ *  70 min before Fajr), at the place in force: the oracle for O1/O2, not the app's code. */
+function quietAt(w: World, t: number): boolean {
+  const place = w.placeIn(t)
+  if (!place) return false
+  const pp = w.page.store.loadPrayerPrefs(place)
+  for (const k of [-1, 0, 1]) {
+    const [y, m, d] = ymdOf(t + k * 24 * HOUR).split('-').map(Number)
+    const tt = w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust })
+    const bells = [tt.fajr, tt.sunrise, tt.dhuhr, tt.asr, tt.maghrib, tt.isha].map((x) => x.getTime())
+    if (bells.some((b) => t >= b - 10 * MIN && t <= b + 40 * MIN) || (t >= bells[0] - 70 * MIN && t <= bells[0])) return true
+  }
+  return false
+}
+
+/** What the announced date says at `t` (the oracle, not the engine): after the place's Maghrib the next civil day's Umm
+ *  al-Qura date under the server's offset in force; Ramadan while its kill switch is not off, the last ten from its 21st. */
+function truthAt(w: World, t: number): string[] {
+  const place = w.placeIn(t)
+  let gov = ymdOf(t)
+  if (place) {
+    const pp = w.page.store.loadPrayerPrefs(place)
+    const [y, m, d] = gov.split('-').map(Number)
+    if (t >= w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust }).maghrib.getTime()) gov = ymdOf(t + 24 * HOUR)
+  }
+  const [y, m, d] = gov.split('-').map(Number)
+  const h = w.page.hijri.hijriParts(new Date(Date.UTC(y, m - 1, d, 12)), w.globalIn(t), 'UTC')
+  const cfg = w.occIn(t)
+  const out: string[] = []
+  if (h?.month === 9 && cfg.ramadan?.on !== false) {
+    out.push('ramadan')
+    if (h.day >= 21 && cfg.lastTen?.on !== false) out.push('lastTen')
+  }
+  return out
 }
 
 function commonChecks(w: World, r: Result): Check[] {
@@ -1616,6 +1831,42 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
   const out: Check[] = []
   const prayersRung = (from: number, to: number) => D.filter((d) => d.prayer && d.sounded && d.at >= from && d.at < to)
   const shownN = (from: number, to: number) => D.filter((d) => d.shown && d.at >= from && d.at < to)
+  if (r.id.startsWith('O')) {
+    const sh = D.filter((d) => d.kind === 'suhoor')
+    const days = [...new Set(sh.map((d) => d.day ?? ymdOf(d.at)))].sort()
+    const base = r.id.split('-')[0]
+    const ring = (day: string) => days.includes(day)
+    const shownAt = (t: number) => {
+      let x: string[] | null = null
+      for (const e of w.occLog) if (e.t <= t) x = e.after
+      return x
+    }
+    const want: Record<string, () => Check> = {
+      O1: () => ({ name: 'no suhoor and no occasion before Ramadan (mid-Sha’ban included)', pass: sh.length === 0 && w.occLog.every((e) => e.after.length === 0), detail: `suhoor days ${days.join(', ') || 'none'}` }),
+      O2: () => ({ name: 'under +1 the first suhoor is 7 Feb; Ramadan shown from the eve of 7 Feb', pass: days[0] === '2027-02-07' && !ring('2027-02-06'), detail: `suhoor days ${days.join(', ')}; shown at 6 Feb 21:00: ${shownAt(riyadh(2027, 2, 6, 21, 1))?.join(',')}` }),
+      O3: () => ({ name: 'under −1 no suhoor on 8 Feb; the first is 9 Feb', pass: !ring('2027-02-08') && days[0] === '2027-02-09', detail: `suhoor days ${days.join(', ')}; shown at 7 Feb 21:00: ${shownAt(riyadh(2027, 2, 7, 21, 1))?.join(',') || 'none'}, 8 Feb 21:00: ${shownAt(riyadh(2027, 2, 8, 21, 1))?.join(',')}` }),
+      O3g: () => ({ name: 'the page offline after −1: the native side keeps its fresher −1, no suhoor on 8 Feb', pass: !ring('2027-02-08') && days[0] === '2027-02-09', detail: `suhoor days ${days.join(', ')}; the page sent global ${[...new Set((w.ios?.configures ?? w.and?.configures ?? []).filter((c) => c.t > T0 + 19 * HOUR).map((c) => c.global))].join('/')} after hour 19` }),
+      O4: () => {
+        const rd = w.marks.reading
+        const during = w.occLog.filter((e) => e.t > rd.from && e.t < rd.to)
+        const atStop = w.occLog.find((e) => e.t === rd.to)
+        return { name: 'the last ten wait for the reading to close, then show', pass: during.every((e) => !e.after.includes('lastTen')) && !!atStop?.after.includes('lastTen'), detail: `reading ${stamp(rd.from)} → ${stamp(rd.to)} (Maghrib ${stamp(rd.maghrib)}); during: ${during.map((e) => e.after.join(',')).join(' | ') || 'no trigger'}; at its close: ${atStop?.after.join(',')}` }
+      },
+      O5: () => {
+        const rd = w.marks.reading
+        const eid = w.occLog.filter((e) => ymdOf(e.t) === '2027-03-09' || e.t > rd.to)
+        return { name: 'no suhoor on Eid or after; ordinary from the reading’s close after the last Maghrib, on Eid and after', pass: !days.some((d) => d >= '2027-03-09') && eid.every((e) => e.after.length === 0) && ring('2027-03-08'), detail: `suhoor days ${days.join(', ')}; at the reading's close ${stamp(rd.to)}: ${w.occLog.find((e) => e.t === rd.to)?.after.join(',') || 'none'}` }
+      },
+      O6: () => ({ name: 'Ramadan of 30: suhoor on 9 Mar (the 30th), none on 10 Mar (Eid)', pass: ring('2027-03-09') && !ring('2027-03-10'), detail: `suhoor days ${days.join(', ')}` }),
+      O7: () => {
+        const kill = T0 + at(24, 30) * MIN
+        const after = sh.filter((d) => d.at > kill)
+        return { name: 'after the kill switch and the next open: no suhoor, ordinary', pass: after.length === 0 && w.occLog.filter((e) => e.t > kill).every((e) => e.after.length === 0), detail: `suhoor after the kill: ${after.map((d) => stamp(d.at)).join(', ') || 'none'}; before: ${sh.filter((d) => d.at <= kill).length}` }
+      },
+    }
+    if (want[base]) out.push(want[base]())
+    return out
+  }
   switch (r.id) {
     case '1':
     case '2':
@@ -1794,14 +2045,14 @@ describe.skipIf(!RUN)('the 72-hour integrated run (Ramadan 1.4.0, defaults140, d
     build()
     S_BUNDLED = (await import('../../web/src/native/alert-sounds')).BUNDLED_SOUNDS as never
     const results: Result[] = []
-    for (const sc of SCENARIOS.filter((x) => !ONLY.length || ONLY.includes(x.id))) {
+    for (const sc of (SET === 'occasions' ? OCC_SCENARIOS : SCENARIOS).filter((x) => !ONLY.length || ONLY.includes(x.id))) {
       const r = await runScenario(sc)
       results.push(r)
       const fails = Object.values(r.invariants).reduce((n, x) => n + x.fails.length, 0) + r.checks.filter((c) => c.pass === false).length
       process.stdout.write(`scenario ${r.id}: ${r.deliveries.length} deliveries, ${fails} failure(s), ${(r.ms / 1000).toFixed(1)} s\n`)
     }
     const out = {
-      plan: 'relay/w1/0072-review-queue/r140/fake-clock-plan.md',
+      plan: SET === 'occasions' ? 'relay/w1/0072-review-queue/r140/fake-clock-run-2.md (occasions-148)' : 'relay/w1/0072-review-queue/r140/fake-clock-plan.md',
       start: new Date(T0).toISOString(),
       end: new Date(END).toISOString(),
       stepMinutes: 1,

@@ -255,6 +255,7 @@ final class Phone {
         let ok = allowed && !prayersFull
         let words = Goal.Words.fallback
         let busy = alarms.filter { PrayerPlan.isOurs($0.key) || PrayerPlan.isAdhan($0.key) || SuhoorPlanCore.isOurs($0.key) }.map(\.value.at)
+            + SuhoorPlanCore.justRang(suhoor, now: now)
         let wanted = ok ? Goal.wantedAlarms(items: items, inbox: [], now: now, busy: busy) : []
         var want: [UUID: Goal.Item] = [:]
         for it in wanted { if let id = Goal.alarmID(it) { want[id] = it } }
@@ -355,7 +356,7 @@ final class Phone {
     /// MuslimBackground.refresh.
     func refresh(_ reason: String, serverGlobal: Int?) {
         if reason == "background", let s = suhoor, s.on, let u = s.hijriUrl, u.hasPrefix("http") {
-            if let g = serverGlobal { SuhoorPlanCore.keepGlobal(g, defaults) } // a failed read keeps the last value
+            if let g = serverGlobal { SuhoorPlanCore.keepGlobal(g, at: now, defaults) } // read now (SuhoorGlobalOffset.refresh); a failed read keeps the last value
         }
         if ios26 {
             if fajrRenew(), goalCancelAll() { fajrRenew() }
@@ -520,7 +521,7 @@ while let line = readLine(strippingNewline: true) {
             emit(["scheduled": 0]); break
         }
         phone.suhoor = s
-        SuhoorPlanCore.keepGlobal(s.global, defaults)
+        SuhoorPlanCore.keepGlobal(s.global, at: num(m["globalAt"]), defaults) // SuhoorAlarm.configure/enable (occasions-148)
         if !phone.ios26 { emit(["scheduled": 0]); break }
         let r = phone.renew()
         emit(["ok": true, "scheduled": r.suhoor])
