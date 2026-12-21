@@ -290,13 +290,16 @@
  * bar never covers the last row or control, add-on 0072-add151 §1.2; the simulator's shots of 15 Dec had it over the
  * privacy line and the box's top until the page was scrolled). Under it the room the page kept for the bar
  * (v2-shell.css, --ak-room): its measured height (--v2-nav-h), the 22 px it floats over the edge and 22 more, and the
- * safe area, in the box's own paper, so nothing passes between the box and the bar. The privacy line over the box and
- * the line under it stay in the page's flow (the held part small on a small screen and at the phone's largest text,
- * review of 13fbae6e4 §1–§2): the line over it passes under the held box; the line under it is drawn over the box's
- * room (.ak-foot below), so at the page's end the three stand in their order above the bar, and while the page is
- * higher up it waits under the screen's edge. The page is .ak's scroller, as high as the screen (.column 100dvh:
- * Safari's toolbar, the app's shell and an open keyboard that shortens the screen all reach it). The box, the bar and
- * their looks unchanged. */
+ * safe area. The privacy line over the box and the line under it stay in the page's flow (the held part small on a
+ * small screen and at the phone's largest text, review of 13fbae6e4 §1–§2): the line over it passes under the held box;
+ * the line under it is drawn over the box's room (.ak-foot below), so at the page's end the three stand in their order
+ * above the bar, and while the page is higher up it waits under the screen's edge. The page is .ak's scroller, as high
+ * as the screen (.column 100dvh: Safari's toolbar, the app's shell and an open keyboard that shortens the screen all
+ * reach it). The box, the bar and their looks unchanged.
+ * What passes under the held part is hidden by the page itself, not by a panel of its own (second review of 13fbae6e4
+ * §1, CLAUDE.md §8 «حتى لا يتكرر» 1): .ak-under is the page's paper (or the night's sky) and its time light (TimeLayers),
+ * as high as the page's screen and set where the page's own stand (its foot on the screen's foot, --ak-d and --ak-h
+ * from AskPremium.tsx), so its grain and light meet the page's with no edge; its top fades in over 14 px as before. */
 .ak {
   --ak-room: calc(48px + env(safe-area-inset-bottom));
 }
@@ -306,10 +309,32 @@
 .ak-composer.is-inline {
   margin: 0 -16px;
   padding: 14px 16px var(--ak-room);
-  background: linear-gradient(180deg, rgba(243, 233, 210, 0), #f3e9d2 14px);
+  background: none;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(180deg, transparent, #000 14px);
+  mask-image: linear-gradient(180deg, transparent, #000 14px);
 }
-.ak[data-light='night'] .ak-composer.is-inline {
-  background: linear-gradient(180deg, rgba(15, 31, 69, 0), #0f1f45 14px);
+.ak-under {
+  position: absolute;
+  z-index: -1;
+  left: 0;
+  right: 0;
+  bottom: calc(-1 * var(--ak-d, 0px));
+  height: var(--ak-h, 100vh);
+  pointer-events: none;
+  background: #f3e9d2 url('../empty/art/paper2.webp') 0 0 / 360px;
+}
+/* the page's light is a screen high (100vh) from the page's top (time-light.css .tl-pl.is-sticky), and it blends with
+ * the paper under it: no stacking of its own here, so its layers meet .ak-under's paper as the page's meet the page's */
+.ak-under-light {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100vh;
+}
+.ak[data-light='night'] .ak-under {
+  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
 }
 /* the line under the box: over the box's room, just under the box, and the page's own room under it for the bar */
 .ak.is-start .pe-main.ak-main {

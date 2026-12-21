@@ -467,6 +467,38 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       window.removeEventListener('resize', on)
     }
   }, [start])
+  // The page under the start screen's held box (ask-premium.css .ak-under): the page's screen-high paper and light, its
+  // foot kept on the screen's foot (--ak-d: how far the box's foot stands above it, 0 while held, more at the page's
+  // end) and its height the page's (--ak-h), set on the box itself, never through React (one rAF per frame of scroll).
+  useEffect(() => {
+    const el = root.current
+    const box = el?.querySelector<HTMLElement>('.ak-composer')
+    if (!start || !el || !box) return
+    let raf = 0
+    const set = () => {
+      raf = 0
+      const d = Math.max(0, el.getBoundingClientRect().bottom - box.getBoundingClientRect().bottom)
+      box.style.setProperty('--ak-d', `${Math.round(d * 100) / 100}px`)
+      box.style.setProperty('--ak-h', `${el.clientHeight}px`)
+    }
+    const on = () => {
+      if (!raf) raf = requestAnimationFrame(set)
+    }
+    set()
+    el.addEventListener('scroll', on, { passive: true })
+    window.addEventListener('resize', on)
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(on) : null
+    ro?.observe(el)
+    ro?.observe(box)
+    return () => {
+      cancelAnimationFrame(raf)
+      el.removeEventListener('scroll', on)
+      window.removeEventListener('resize', on)
+      ro?.disconnect()
+      box.style.removeProperty('--ak-d')
+      box.style.removeProperty('--ak-h')
+    }
+  }, [start])
   // a new question: its turn at the top, under the small header (no glide with «تقليل الحركة»)
   useEffect(() => {
     if (!turns.length) {
@@ -557,6 +589,13 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
         )}
         {start && <PrivLine />}
         <div className={`ak-composer${start ? ' is-inline' : ''}`} data-testid="ak-composer">
+          {start && (
+            <span className="ak-under" aria-hidden="true">
+              <span className="ak-under-light">
+                <TimeLayer part="paper" light={light} rtl={rtl} />
+              </span>
+            </span>
+          )}
           {composer}
         </div>
         {start && (
