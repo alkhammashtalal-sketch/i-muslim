@@ -8,6 +8,8 @@ import { navigate, quranPath } from '../../quran/route'
 import { fill, num } from '../daily/format'
 import { hijriOf } from '../daily/ramadan/ramadan-model'
 import { useHijriOffset } from '../daily/hijri-offset'
+import { lastServerHijri } from '../daily/store'
+import { occasionOn } from '../../occasions/engine'
 import { adjustOwed, FAST_REASONS, fastNotToday, localDay, madeUp, qadaLeft, type FastReason } from './model'
 import { qadaStore, todayStore } from './stores'
 import { WIRD, type WirdStrings } from './strings'
@@ -22,6 +24,11 @@ export function useHijriToday() {
   return hijriOf({ y: d.getFullYear(), m: d.getMonth() + 1, d: d.getDate() }, offset)
 }
 
+/** Today a day of Ramadan for its cards (ramadan-rest-1221): by the date after both offsets (the server's announcement),
+ *  and only while the occasions engine has «ramadan» on (occasions/engine.ts occasionOn, the server's kill switch in the
+ *  file the device kept). Never a fixed date. */
+export const ramadanToday = (h: { month: number } | null): boolean => !!h && h.month === 9 && occasionOn('ramadan', lastServerHijri().occasions)
+
 /** «اليوم في رمضان · أفطرت اليوم؟» (A7), in Ramadan only. */
 export function RamadanFastCard() {
   const { lang } = useI18n()
@@ -29,7 +36,7 @@ export function RamadanFastCard() {
   const h = useHijriToday()
   const ts = todayStore.use()
   const q = qadaStore.use()
-  if (!h || h.month !== 9) return null
+  if (!h || !ramadanToday(h)) return null
   const today = localDay()
   const chosen = ts.fast?.day === today ? ts.fast.reason : null
   const pick = (r: FastReason) => {
@@ -76,7 +83,7 @@ export function QadaCard({ force = false }: { force?: boolean }) {
   const q = qadaStore.use()
   const ts = todayStore.use()
   const h = useHijriToday()
-  const inRamadan = h?.month === 9
+  const inRamadan = ramadanToday(h)
   if (!force && !q.owed && !q.shown && !inRamadan) return null
   const left = qadaLeft(q)
   const today = localDay()

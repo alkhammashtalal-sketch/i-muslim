@@ -7,7 +7,7 @@
 // device, in the app's storage under one key.
 import { savedPlace } from '../daily/location'
 import { dayTimes, type AsrSchool, type Method, type Ymd } from '../daily/prayer'
-import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs, prayerOptions } from '../v2/daily/store'
+import { loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
 import { welcomeSeen } from '../v2/welcome/seen'
 import { addDays } from './add-days'
@@ -102,8 +102,11 @@ async function suhoorTimes(now: Date): Promise<{ at: number; fajr: number }[]> {
     const place = savedPlace()
     if (!prefs.on || !place) return []
     const p = loadPrayerPrefs(place)
-    const offset = totalOffset(loadHijriOffset(), await loadGlobalOffset())
-    return suhoorSlots({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset, prefs, now: new Date(now.getTime() - 86_400_000), days: 2 })
+    // the server's offset and its occasions' kill switch alike (ramadan-rest-1221): Ramadan's quiet follows the
+    // occasions engine, as the alarms themselves do (suhoor.ts suhoorReason)
+    const server = await loadServerHijri()
+    const offset = totalOffset(loadHijriOffset(), server.offset)
+    return suhoorSlots({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset, prefs, now: new Date(now.getTime() - 86_400_000), days: 2, occasions: server.occasions })
   } catch {
     return []
   }

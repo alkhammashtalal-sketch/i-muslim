@@ -6,6 +6,7 @@
 // alarm or a notification), which the 64's order puts after the suhoor (goal-budget.ts). No streak, no blame.
 // Pure: worker/test/khatma-148.test.ts.
 import { hijriParts } from '../../daily/hijri'
+import { occasionOnDay, type OccasionConfig } from '../../occasions/engine'
 import type { Goal } from '../../daily/goals'
 import { dayStr, freeSlot, newReminder, ymdOf, type GoalReminder } from '../../daily/goal-reminders'
 import type { Ymd } from '../../daily/prayer'
@@ -27,19 +28,20 @@ export type RamadanSpan = { year: number; first: string; last: string; days: num
 
 /** This Ramadan (or the next, up to 60 days ahead) after both offsets, from the person's local day `today`: its first
  *  and last day, its length (29 or 30), and the days left counting today (the whole month before it begins). Null when
- *  no Ramadan is within reach. */
-export function ramadanSpan(today: string, offset: number): RamadanSpan | null {
+ *  no Ramadan is within reach.
+ *  The month's days are the occasions engine's (occasions/engine.ts occasionOnDay; ramadan-rest-1221): the server's
+ *  announcement through the offset, and its kill switch `occasions.ramadan.on: false` (the server file the device kept,
+ *  v2/daily/store.ts lastServerHijri) takes the plan away; never a fixed date. */
+export function ramadanSpan(today: string, offset: number, occasions: OccasionConfig = {}): RamadanSpan | null {
+  const isRamadan = (x: Ymd) => occasionOnDay('ramadan', x, offset, occasions)
   let d = ymdOf(today)
-  let h = hijriOf(d, offset)
-  for (let i = 0; i < 60 && h && h.month !== RAMADAN; i++) {
-    d = next(d)
-    h = hijriOf(d, offset)
-  }
-  if (!h || h.month !== RAMADAN) return null
+  for (let i = 0; i < 60 && hijriOf(d, offset) && !isRamadan(d); i++) d = next(d)
+  const h = hijriOf(d, offset)
+  if (!h || h.month !== RAMADAN || !isRamadan(d)) return null
   let first = d
-  for (let p = hijriOf(next(first, -1), offset); p && p.month === RAMADAN; p = hijriOf(next(first, -1), offset)) first = next(first, -1)
+  while (isRamadan(next(first, -1))) first = next(first, -1)
   let last = d
-  for (let n = hijriOf(next(last), offset); n && n.month === RAMADAN; n = hijriOf(next(last), offset)) last = next(last)
+  while (isRamadan(next(last))) last = next(last)
   const num = (x: Ymd) => Math.round(Date.UTC(x.y, x.m - 1, x.d) / DAY_MS)
   const from = today > dayStr(first) ? ymdOf(today) : first
   return { year: h.year, first: dayStr(first), last: dayStr(last), days: num(last) - num(first) + 1, left: num(last) - num(from) + 1 }
