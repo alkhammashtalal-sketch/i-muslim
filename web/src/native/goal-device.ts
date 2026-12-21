@@ -20,7 +20,7 @@ import { goalActionWords } from './goal-actions-strings'
 import { loadAdhkarReminders } from './alert-prefs'
 import { planAlerts, type AdhkarReminders } from './bells'
 import { savedPlace } from '../daily/location'
-import { loadPrayerPrefs } from '../v2/daily/store'
+import { lastServerHijri, loadPrayerPrefs } from '../v2/daily/store'
 import type { AsrSchool, Method } from '../daily/prayer'
 import { TODAY } from '../v2/daily/strings-today'
 import { ALARM_TEXT } from './alarm-strings'
@@ -89,7 +89,7 @@ export function goalAlertsNow(lang: string, now = new Date()): GoalAlert[] {
   if (!goals.some((g) => reminderOf(g)?.on)) return []
   const ad = loadAdhkarReminders()
   const label = (TODAY[lang as Lang] ?? TODAY.ar).goalsTitle
-  return planGoalAlerts({ goals, now, timeZone: deviceZone(), days: STORE_DAYS, label, linked: { morning: ad.morning, evening: ad.evening }, linkedAt: linkedTimes(goals, ad, now) })
+  return planGoalAlerts({ goals, now, timeZone: deviceZone(), days: STORE_DAYS, label, occasions: lastServerHijri().occasions, linked: { morning: ad.morning, evening: ad.evening }, linkedAt: linkedTimes(goals, ad, now) })
 }
 
 let configured = ''

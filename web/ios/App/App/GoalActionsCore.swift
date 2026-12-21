@@ -130,6 +130,20 @@ enum GoalActionsCore {
         return true
     }
 
+    // MARK: - The occasions' goals (ramadan-rest-1221)
+
+    /// «ختمة رمضان»'s goal ids (goal-reminders.ts RAMADAN_GOAL_PREFIX, khatma.ts khatmaGoalId).
+    static let ramadanGoalPrefix = "ramadan-khatma-"
+    /// The kept items without those of an occasion that is off now: while the server's «ramadan» switch is off
+    /// (SuhoorPlanCore.currentRamadanOn, read in the background too), «ختمة رمضان» rings no more, the app closed.
+    static func withoutOffOccasions(_ items: [Item], ramadanOn: Bool) -> [Item] {
+        ramadanOn ? items : items.filter { !$0.goal.hasPrefix(ramadanGoalPrefix) }
+    }
+    /// The ids of the kept items an off occasion takes away (their pending notifications are removed).
+    static func offOccasionIds(_ items: [Item], ramadanOn: Bool) -> [String] {
+        ramadanOn ? [] : items.filter { $0.goal.hasPrefix(ramadanGoalPrefix) }.map { String($0.id) }
+    }
+
     // MARK: - The days ahead
 
     static func items(_ d: UserDefaults, key: String = itemsKey) -> [Item] {

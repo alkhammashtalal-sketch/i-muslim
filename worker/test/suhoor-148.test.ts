@@ -181,7 +181,7 @@ describe('the 64: the prayers first, then the suhoor, then the rest, then the go
   it('a goal never takes a suhoor’s place', () => {
     const b = base()
     const s = suhoor()
-    const goals = G.planGoalAlerts({ goals: [{ id: 'g', title: 'g', createdAt: '2027-02-10', doneDays: [], reminder: { ...G.newReminder('2027-02-10', 0, '10:00'), times: ['03:00', '10:00', '21:00'] } }], now: NOW, timeZone: RIYADH.timeZone, days: 3, label: 'أهدافي', linked: { morning: false, evening: false } })
+    const goals = G.planGoalAlerts({ occasions: {}, goals: [{ id: 'g', title: 'g', createdAt: '2027-02-10', doneDays: [], reminder: { ...G.newReminder('2027-02-10', 0, '10:00'), times: ['03:00', '10:00', '21:00'] } }], now: NOW, timeZone: RIYADH.timeZone, days: 3, label: 'أهدافي', linked: { morning: false, evening: false } })
     const r = budgetPlan([...b, ...s], goals, NOW.getTime())
     const floor = NOW.getTime() + PRAYER_FLOOR_DAYS * DAY
     for (const a of s.filter((x) => x.at <= floor)) expect(r.alerts).toContain(a)

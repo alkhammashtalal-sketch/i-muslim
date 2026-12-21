@@ -5,8 +5,8 @@
 // The moments: a prayer lesson finished (its last step reached), a portion of the khatma marked read («وردي»), a day
 // of a goal marked done, the five prayers of a day marked (Ramadan 1.4.0, relay/w1/topics/rating.md (ب)2), or the
 // seventh day of use with five active days in the last seven. Every moment waits for seven days since the first use
-// and five opens on different days (rating.md (ب)2). At most once in REVIEW_CAP_DAYS (one constant: 120 in the code,
-// 90 in rating.md, Talal's question 4 pending).
+// and five opens on different days (rating.md (ب)2). At most once in REVIEW_CAP_DAYS (one constant: 120; rating.md said
+// 90, and Talal approved 120 with recs-1212 no. 12 on 12 Dec 18:00).
 // Never: in the first run of the app or on the first day of use; around a prayer's time (from 10 minutes before each
 // of the six bells to 40 minutes after: the adhan, the prayer, and the minutes right after its alert); within 30
 // minutes of opening an alert; within 24 hours of an error or a wait in «اسأل»; from a suhoor alarm to 40 minutes
@@ -15,7 +15,8 @@
 
 export const REVIEW_KEY = 'muslim.review.v1'
 const DAY_MS = 86_400_000
-/** Days between two asks from our side (Q4 pending: rating.md says 90; the code keeps 120 until Talal answers). */
+/** Days between two asks from our side (Q4: 120, Talal approved recs-1212 no. 12 on 12 Dec 18:00; one line
+ *  to change). */
 export const REVIEW_CAP_DAYS = 120
 export const REVIEW_CAP_MS = REVIEW_CAP_DAYS * DAY_MS
 /** Every moment waits for the seventh day of use, and this many opens on different days. */
