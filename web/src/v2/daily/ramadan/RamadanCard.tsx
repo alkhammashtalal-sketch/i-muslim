@@ -1,5 +1,6 @@
 // «رمضان» on the home (add-on 0072-add34 §ب8): a card under «يومك» from 1 Sha'ban to the last day of Ramadan, by
 // the Umm al-Qura calendar with the user's and the server's Hijri offset; before Sha'ban and after Ramadan, nothing.
+// In the month only while the occasions engine shows Ramadan (occasions-148, ramadan-model.ts ramadanShownState).
 // In Sha'ban: the days left; in Ramadan: the day of the month and, with a place, today's iftar. Opens /today/ramadan.
 import { useMemo, type MouseEvent } from 'react'
 import { useI18n } from '../../../i18n'
@@ -13,7 +14,8 @@ import { openToday } from '../Screen'
 import { loadPrayerPrefs, prayerOptions } from '../store'
 import { TODAY } from '../strings-today'
 import { daysText, RAMADAN_PATH } from './days-text'
-import { cardShown, ramadanState } from './ramadan-model'
+import { cardShown, ramadanShownState } from './ramadan-model'
+import { switchHour, timesAt, useOccasion } from '../../../occasions/occasion-store'
 import { RAMADAN } from './strings-ramadan'
 import { CompactCard, isCompact, SealMoon, useCardView } from '../../home/yourday/Card'
 import './ramadan.css'
@@ -29,13 +31,16 @@ export function RamadanCard() {
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
   const today = ymdIn(now, tz)
   const key = `${today.y}-${today.m}-${today.d}`
-  const state = useMemo(() => ramadanState(today, offset), [key, offset]) // eslint-disable-line
+  // occasions-148: Ramadan as the occasions engine shows it (its kill switch, its Maghrib, never under a reading)
+  const shown = useOccasion('ramadan')
+  const minute = Math.floor(now.getTime() / 60_000)
+  const state = useMemo(() => ramadanShownState(now, tz, offset, shown, timesAt(place, place ? prayerOptions(loadPrayerPrefs(place)) : null), switchHour('ramadan')), [key, offset, shown, minute]) // eslint-disable-line
   if (!cardShown(state) || !state) return null
   let line: string
   if (state.phase === 'shaban') line = fill(R.untilRamadan, { d: daysText(state.daysLeft ?? 0, lang) })
   else {
     line = fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })
-    if (place) line += ` · ${s.iftar} ${timeOf(dayTimes(place, today, { ...prayerOptions(loadPrayerPrefs(place)), ramadan: true }).maghrib, lang, place.timeZone)}`
+    if (place) line += ` · ${s.iftar} ${timeOf(dayTimes(place, state.today, { ...prayerOptions(loadPrayerPrefs(place)), ramadan: true }).maghrib, lang, place.timeZone)}`
   }
   // «يومك» compact (add-on 0072-add161 §2): the same title and line on the ivory card; it opens its page as before.
   if (isCompact(view)) return <CompactCard seal={<SealMoon />} title={fill(R.yearTitle, { y: num(state.ramadan.year, lang) })} line={line} href={RAMADAN_PATH} testId="home-ramadan" />

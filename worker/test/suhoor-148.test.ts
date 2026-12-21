@@ -401,8 +401,10 @@ describe('the server’s offset and the alarm stopped', () => {
   it('the web’s offset: a failed read gives the last good one, never 0 over it', () => {
     const read = (f: string) => fs.readFileSync(new URL(`../../${f}`, import.meta.url), 'utf8')
     const src = read('web/src/v2/daily/store.ts')
-    expect(src).toContain('.catch(() => lastGlobalOffset())')
-    expect(src).toContain('if (!Number.isInteger(n)) return lastGlobalOffset()')
-    expect(read('web/src/native/device.ts')).toContain('server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref() }')
+    // occasions-148: one read gives the offset, its time and the occasions; a failed read gives the last good ones
+    expect(src).toContain('.catch(() => lastServerHijri())')
+    expect(src).toContain('if (!Number.isInteger(n)) return lastServerHijri()')
+    expect(src).toContain('offset: lastGlobalOffset()')
+    expect(read('web/src/native/device.ts')).toContain('server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }')
   })
 })

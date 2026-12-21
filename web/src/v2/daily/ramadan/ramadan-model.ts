@@ -6,13 +6,16 @@
 // no card. Pure functions: worker/test/ramadan-0072.test.ts.
 import { hijriParts } from '../../../daily/hijri'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../daily/prayer'
+import { governingDay, type DayTimes, type SwitchAt } from '../../../occasions/engine'
 
 const DAY = 86_400_000
 /** Apple's limit for a Live Activity: active for up to eight hours (ActivityKit, «Displaying live data…»). */
 export const LIVE_MAX_MS = 8 * 3600_000
 
 export type Hijri = { day: number; month: number; year: number }
-export type Phase = 'before' | 'shaban' | 'ramadan'
+/** 'off': in the month's days by the date, but the occasions engine does not show Ramadan (the server's kill switch,
+ *  or the switch still waiting for the reading to end): no day, no countdown, no home card. */
+export type Phase = 'before' | 'shaban' | 'ramadan' | 'off'
 
 /** A civil day `n` days after `d`. */
 export const addDays = (d: Ymd, n: number): Ymd => {
@@ -70,6 +73,25 @@ export function ramadanState(today: Ymd, offset = 0): RamadanState | null {
   if (!hijri || !ramadan) return null
   if (hijri.month === 9) return { phase: 'ramadan', today, hijri, ramadan, dayN: hijri.day }
   return { phase: hijri.month === 8 ? 'shaban' : 'before', today, hijri, ramadan, daysLeft: daysBetween(today, ramadan.days[0]) }
+}
+
+/** The state the page and the home's card show (occasions-148): the month by the occasions engine
+ *  (occasions/engine.ts), whose «ramadan» is `shown` (on, and applied when it interrupts nothing). Its days run from
+ *  switch to switch: with `switchAt` Maghrib (ينتظر المراجع الشرعي, relay/w1/topics/occasions.md §5) the eve's night is
+ *  already day 1, and the last day ends at its Maghrib. Not shown yet on the eve: the day as it was (Sha'ban's
+ *  countdown); still shown after the last Maghrib (a reading open): the last day as it was; shown off by the server: 'off'. */
+export function ramadanShownState(now: Date, timeZone: string, offset: number, shown: boolean, times: DayTimes | null, switchAt: SwitchAt = 'maghrib'): RamadanState | null {
+  const civil = ramadanState(ymdIn(now, timeZone), offset)
+  const gov = ramadanState(governingDay(now, timeZone, switchAt, times), offset)
+  if (!civil || !gov) return civil ?? gov
+  const inGov = gov.phase === 'ramadan'
+  const inCivil = civil.phase === 'ramadan'
+  // Outside the month by both: exactly as before the engine (Sha'ban's countdown by the civil day).
+  if (!inGov && !inCivil) return civil
+  if (shown) return inGov ? gov : civil
+  if (!inCivil) return civil
+  if (!inGov) return gov
+  return { ...gov, phase: 'off', dayN: undefined }
 }
 
 /** The home's card shows from 1 Sha'ban to the last day of Ramadan. */

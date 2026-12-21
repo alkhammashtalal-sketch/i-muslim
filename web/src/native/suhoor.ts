@@ -23,6 +23,7 @@ import { timeOf } from '../v2/daily/format'
 import { numberLocale } from '../i18n/digits'
 import { SUHOOR_TEXT } from './suhoor-strings'
 import type { Lang } from '../../../shared/api'
+import { occasionOnDay, type OccasionConfig } from '../occasions/engine'
 
 /** The minutes before the Fajr adhan the settings offer (spec §2; Q2 pending with Talal: one place to change). */
 export const SUHOOR_MINUTES = [15, 30, 45, 60, 90] as const
@@ -90,13 +91,15 @@ export type SuhoorReason = 'ramadan' | 'monThu' | 'white' | 'intended'
 
 /** Why a civil day has a suhoor alarm, or null. `offset` the total Hijri offset (hijri.ts totalOffset). Ramadan by its
  *  Umm al-Qura date; Monday and Thursday by the weekday; the white days the 13th–15th; never a day «لا يُصام». */
-export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'> & Partial<Pick<SuhoorPrefs, 'on' | 'days'>>): SuhoorReason | null {
+/** Ramadan's days are the occasions engine's (occasions-148, occasions/engine.ts occasionOnDay): the month by the date
+ *  after the offsets, while «ramadan» is on (the server's kill switch in `occasions`; none given: on). */
+export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'> & Partial<Pick<SuhoorPrefs, 'on' | 'days'>>, occasions?: OccasionConfig): SuhoorReason | null {
   const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)), offset, 'UTC')
   if (!h) return null
   // a day intended (B16): its alarm whether the switch is on or not, never on a day «لا يُصام»
   const intended = intendedDays(prefs).includes(ymdKey(day))
   if (prefs.on === false) return intended && fastDayYmd(day, offset)?.kind !== 'not' ? 'intended' : null
-  if (h.month === 9) return 'ramadan'
+  if (occasionOnDay('ramadan', day, offset, occasions)) return 'ramadan'
   if (!prefs.monThu && !prefs.white && !intended) return null
   if (fastDayYmd(day, offset)?.kind === 'not') return null
   if (prefs.white && h.day >= 13 && h.day <= 15) return 'white'
@@ -136,6 +139,8 @@ export type SuhoorInput = {
   prefs: SuhoorPrefs
   now: Date
   days?: number
+  /** The server's occasions part (its kill switches; occasions/engine.ts): none given, the defaults. */
+  occasions?: OccasionConfig
 }
 
 /** The alarms of the days ahead, in time order: nothing while it is off; a day whose Fajr the engine cannot give (the
@@ -148,7 +153,7 @@ export function suhoorSlots(i: SuhoorInput): SuhoorSlot[] {
   const out: SuhoorSlot[] = []
   for (let k = 0; k <= days; k++) {
     const day = addDays(today, k)
-    const reason = suhoorReason(day, i.offset, i.prefs)
+    const reason = suhoorReason(day, i.offset, i.prefs, i.occasions)
     if (!reason) continue
     const fajr = dayTimes(i.place, day, { method: i.method, asr: i.asr, adjust: i.adjust }).fajr.getTime()
     if (!Number.isFinite(fajr)) continue
@@ -220,11 +225,15 @@ export type SuhoorNative = {
   /** The server's Hijri offset the page read (its last good value), and the address to read it again from. */
   global?: number
   hijriUrl?: string
+  /** When the page read that value from the server (ms; occasions-148, fake-clock F2): the native sides keep the
+   *  fresher of it and their own background read, so a page offline at an open never sends an older value over a
+   *  newer one. Absent: never read well (the native side's own value stands, if it has one). */
+  globalAt?: number
 }
-export function suhoorNative(slots: readonly (SuhoorSlot & { globals?: number[] })[], prefs: SuhoorPrefs, lang: string, timeZone: string, stop: string, server?: { global: number; hijriUrl?: string }): SuhoorNative {
+export function suhoorNative(slots: readonly (SuhoorSlot & { globals?: number[] })[], prefs: SuhoorPrefs, lang: string, timeZone: string, stop: string, server?: { global: number; hijriUrl?: string; globalAt?: number | null }): SuhoorNative {
   const t = suhoorText(lang)
   return {
-    ...(server ? { global: server.global, ...(server.hijriUrl && /^https?:\/\//.test(server.hijriUrl) ? { hijriUrl: server.hijriUrl } : {}) } : {}),
+    ...(server ? { global: server.global, ...(server.hijriUrl && /^https?:\/\//.test(server.hijriUrl) ? { hijriUrl: server.hijriUrl } : {}), ...(typeof server.globalAt === 'number' && Number.isFinite(server.globalAt) ? { globalAt: server.globalAt } : {}) } : {}),
     on: suhoorActive(prefs),
     sound: prefs.sound,
     title: t.alarmTitle,

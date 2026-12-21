@@ -15,6 +15,7 @@ import { langTag } from '../../shared/langs'
 import { useInstall } from './install'
 import { SUGGESTIONS } from './config/suggestions'
 import { navigate, starterPath, useRoute } from './quran/route'
+import { refreshOccasions } from './occasions/occasion-store'
 import { useSettings } from './settings'
 import { homeLookOf, isNewLook, qiblaOf, variantSkins } from './v2/home/sky/look'
 import { isLegacyLook, lookOf, overridesOf, type LookDef } from './v2/home/sections/registry'
@@ -495,6 +496,28 @@ export default function App() {
     }
     window.addEventListener('muslim:about-source', on)
     return () => window.removeEventListener('muslim:about-source', on)
+  }, [])
+
+  // «المناسبات» (occasions-148, occasions/engine.ts): the app turns by itself when an occasion begins and back after,
+  // never under a reading or a prayer: a new state shows at the launch, at a screen change, or on the way back to the
+  // foreground when the home page is at rest (as «يتوفر إصدار جديد» takes it below), outside the prayers' quiet windows.
+  const atRest = !welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null
+  const atRestRef = useRef(atRest)
+  atRestRef.current = atRest
+  const screenKey = `${view}|${location.pathname}|${sheet ?? ''}|${welcome ? 'w' : ''}`
+  const firstScreen = useRef(true)
+  useEffect(() => {
+    void refreshOccasions(firstScreen.current ? 'launch' : 'screen', atRestRef.current)
+    firstScreen.current = false
+  }, [screenKey])
+  useEffect(() => {
+    const back = () => document.visibilityState === 'visible' && void refreshOccasions('resume', atRestRef.current)
+    document.addEventListener('visibilitychange', back)
+    document.addEventListener('resume', back)
+    return () => {
+      document.removeEventListener('visibilitychange', back)
+      document.removeEventListener('resume', back)
+    }
   }, [])
 
   // The ayah sheet outside the reader (the adhkar's ayat, add-on 0072-add76 §4): «اسأل عن هذه الآية» puts its draft in
@@ -1045,7 +1068,7 @@ export default function App() {
           <UpdatePrompt
             lang={lang}
             online={online}
-            atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}
+            atRest={atRest}
           />
         </Suspense>
       )}
