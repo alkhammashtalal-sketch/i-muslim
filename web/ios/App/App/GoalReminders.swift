@@ -127,9 +127,15 @@ enum GoalActions {
 
     /// The background refresh: the kept reminders of the days ahead into the room left, never more.
     static func topUp(now: Date = Date()) async {
-        let items = GoalActionsCore.items(.standard)
-        guard !items.isEmpty else { return }
+        let kept = GoalActionsCore.items(.standard)
+        guard !kept.isEmpty else { return }
         let center = UNUserNotificationCenter.current()
+        // the server's «ramadan» switch off (ramadan-rest-1221): «ختمة رمضان»'s pending reminders go, none is added
+        let ramadanOn = SuhoorPlanCore.currentRamadanOn(nil)
+        let gone = GoalActionsCore.offOccasionIds(kept, ramadanOn: ramadanOn)
+        if !gone.isEmpty { center.removePendingNotificationRequests(withIdentifiers: gone) }
+        let items = GoalActionsCore.withoutOffOccasions(kept, ramadanOn: ramadanOn)
+        guard !items.isEmpty else { return }
         let settings = await center.notificationSettings()
         guard settings.authorizationStatus == .authorized || settings.authorizationStatus == .provisional else { return }
         let pending = await center.pendingNotificationRequests()
@@ -328,7 +334,9 @@ enum GoalAlarmScheduler {
     /// Called by AdhanAlarmScheduler.renew after the adhan's alarms (and MuslimBackground after the Fajr alarm's).
     /// `prayersFull`: a prayer's alarm met the limit even with the goals' gone: none is set now.
     static func renewNow(now: Date, prayersFull: Bool = false) async -> Result {
-        let items = GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey)
+        // the server's «ramadan» switch off (ramadan-rest-1221): «ختمة رمضان»'s alarms are cancelled below
+        let items = GoalActionsCore.withoutOffOccasions(GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey),
+                                                        ramadanOn: SuhoorPlanCore.currentRamadanOn(nil))
         let d = UserDefaults.standard
         var signatures = (d.dictionary(forKey: signaturesKey) as? [String: String]) ?? [:]
         // Never used: AlarmKit is not touched at all (no list, no prompt).
