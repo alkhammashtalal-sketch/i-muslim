@@ -274,7 +274,29 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
   const DAY = ":root[data-style='ink']:not([data-ink-home])[data-ink='day']"
   const NIGHT = ":root[data-style='ink']:not([data-ink-home])[data-ink='night']"
   it('every rule is scoped under the root’s data-style="ink" (or is a class of «حبر»’s own)', () => {
-    for (const [sel] of [...TOK, ...COMP]) for (const one of sel.split(',')) expect(one.trim(), sel).toMatch(/^(?::root\[data-style='ink'\]|\.ink-)/)
+    for (const [sel] of [...TOK, ...COMP]) for (const one of sel.split(',')) expect(one.trim(), sel).toMatch(/^(?::root\[data-style='ink'\]|\.ink-|body > \.ink-light\b)/)
+  })
+  it('a class of «حبر»’s own is named by no other code; the time’s light is the body’s own child (the home’s sky has a class ink-light)', () => {
+    const own = new Set<string>()
+    for (const [sel] of COMP) for (const m of sel.matchAll(/\.(ink-[a-z0-9-]+)/g)) own.add(m[1])
+    const others: string[] = []
+    const walk = (d: string) => {
+      for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
+        const f = `${d}/${e.name}`
+        if (e.isDirectory()) walk(f)
+        else if (f !== 'web/src/theme' && !f.startsWith('web/src/theme/') && !f.startsWith('web/src/styles/tokens-ink') && /\.(tsx?|css)$/.test(f)) others.push(f)
+      }
+    }
+    walk('web/src')
+    const used = new Map<string, string[]>()
+    for (const f of others) {
+      const src = read(f)
+      for (const c of own) if (new RegExp(`(?<![a-z0-9-])${c}(?![a-z0-9-])`).test(src)) used.set(c, [...(used.get(c) ?? []), f])
+    }
+    // the one shared name: the home's sky («السماء», sky-full.css, 72711a542, older than «حبر»); every rule of «حبر» on
+    // its light names the body's own child, so the home's sky is never hidden (first-screen lock, 21 Dec)
+    expect(Object.fromEntries(used)).toEqual({ 'ink-light': ['web/src/v2/home/sky/full/sky-full.css'] })
+    for (const [sel] of COMP) for (const one of sel.split(',').map((x) => x.trim())) if (/\.ink-light\b/.test(one)) expect(one, sel).toMatch(/body > \.ink-light\b/)
   })
   it('the home and the welcome as they are in both styles: every rule stands aside on data-ink-home (Talal 10:16)', () => {
     for (const [sel] of [...TOK, ...COMP])
