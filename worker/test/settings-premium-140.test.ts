@@ -468,6 +468,9 @@ describe('«حبر»: «نمط التصميم» and «المظهر» in «عام
     expect(src).toMatch(/\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n\s+<div className="sp-ink" data-sp-key="style">\n\s+<div data-sp-key="appearance">/)
   })
   it('in all 32 languages: each row found by its title, its value and each of its words, in «عام»', async () => {
+    // the two rows are built in a build with VITE_THEME_INK=on alone (SettingsPremium.tsx buildRows)
+    vi.stubEnv('VITE_THEME_INK', 'on')
+    try {
     const { INK_TEXT } = await import('../../web/src/theme/strings-ink')
     const { inkSearch } = await import('../../web/src/theme/ink-search')
     const langs = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code) as Lang[]
@@ -494,10 +497,16 @@ describe('«حبر»: «نمط التصميم» and «المظهر» in «عام
     const ar = inkSearch('ar')
     for (const [q, key] of [['النمط', 'style'], ['المظهر', 'appearance'], ['ليلي', 'appearance'], ['نهاري', 'appearance'], ['حبر', 'style'], ['مزخرف', 'style']] as const)
       expect([...ar.style.words, ar.style.title].concat(key === 'appearance' ? [...ar.appearance.words, ar.appearance.title] : []).some((w) => w.includes(q)), q).toBe(true)
+    } finally {
+      vi.unstubAllEnvs()
+    }
   })
-  it('without the flag, no row of them', () => {
-    const rows = SP.buildRows({ lang: 'ar', t: STRINGS.ar, settings: SETTINGS, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn() })
-    expect(rows.style).toBeUndefined()
-    expect(rows.appearance).toBeUndefined()
+  it('without the flag, no row of them, even with the search\'s words given', async () => {
+    const { inkSearch } = await import('../../web/src/theme/ink-search')
+    for (const ink of [undefined, inkSearch('ar')]) {
+      const rows = SP.buildRows({ lang: 'ar', t: STRINGS.ar, settings: SETTINGS, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink })
+      expect(rows.style).toBeUndefined()
+      expect(rows.appearance).toBeUndefined()
+    }
   })
 })

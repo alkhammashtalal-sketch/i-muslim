@@ -870,7 +870,7 @@ export function buildRows(x: RowsInput): Record<string, SpRow> {
     const add = (key: string, row: Omit<SpRow, 'key'>) => (r[key] = { key, ...row })
     add('language', { group: groups.general, icon: 'globe', title: t.language, value: lng, valueLang: lngTag, end: 'chev', act: onLanguage, testid: 'settings-language' })
     // «نمط التصميم» and «المظهر» («حبر»): drawn by StyleSettings in «عام»; a result shows the block in its place
-    if (x.ink) {
+    if (import.meta.env.VITE_THEME_INK === 'on' && x.ink) {
       add('style', { group: groups.general, icon: 'look', title: x.ink.style.title, value: x.ink.style.value, words: x.ink.style.words, end: 'chev', searchOnly: true })
       add('appearance', { group: groups.general, icon: 'moon', title: x.ink.appearance.title, value: x.ink.appearance.value, words: x.ink.appearance.words, end: 'chev', searchOnly: true })
     }
