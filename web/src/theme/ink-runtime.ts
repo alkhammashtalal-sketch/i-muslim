@@ -145,15 +145,15 @@ export async function startInk(): Promise<void> {
     if (loadStylePrefs().style === 'ink') void loadInkStyles().then(() => turn(reason), () => turn(reason))
     else turn(reason)
   }
-  // the welcome over another screen: that screen's look once it has gone
-  if (document.querySelector('.wl')) {
-    const mo = new MutationObserver(() => {
-      if (document.querySelector('.wl')) return
-      mo.disconnect()
-      look('navigate')()
-    })
-    mo.observe(document.body, { childList: true, subtree: true })
-  }
+  // the welcome over any screen (it shows at each opening, over the home, «#about» or a link's page, and comes after the
+  // first render): the root marked home as it appears, that screen's look once it has gone; watched for the whole run
+  let welcome = !!document.querySelector('.wl')
+  new MutationObserver(() => {
+    const now = !!document.querySelector('.wl')
+    if (now === welcome) return
+    welcome = now
+    look('navigate')()
+  }).observe(document.body, { childList: true, subtree: true })
   const resume = look('resume')
   document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && resume())
   document.addEventListener('resume', resume)

@@ -9,7 +9,7 @@
 // Steps 5 and 7 (the shared components, and the screens in both styles) are e2e/ink-foundation-140.spec.ts.
 import fs from 'node:fs'
 import path from 'node:path'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import { dayObject, timesOf, type Ymd } from '../../web/src/daily/prayer'
 import { createInkSwitch, inkStars, inkStateAt, naturalAt, sunTimes, boundsOn, atLocal, themeColorOf, type Appearance, type DayMoments, type InkPlace, type InkStyle } from '../../web/src/theme/ink-engine'
 import { readStylePrefs, STYLE_DEFAULT, STYLE_KEY, writeStylePrefs } from '../../web/src/theme/ink-prefs'
@@ -524,5 +524,114 @@ describe('2. Markazi Text: Arabic 400/500/600, self-hosted, its licence beside i
     expect(read('web/src/theme/fonts/OFL-markazi-text.txt')).toMatch(/SIL Open Font License, Version 1\.1/)
     expect(read('docs/COMPONENTS.csv')).toMatch(/^font,"Markazi Text \(@fontsource\/markazi-text 5\.3\.1[^\n]*SIL Open Font License 1\.1$/m)
     expect(read('web/src/theme/InkCredit.tsx')).toContain("import licenceUrl from './fonts/OFL-markazi-text.txt?url'")
+  })
+})
+
+describe('the welcome over any screen keeps the home’s look while it shows (theme/ink-runtime.ts, review of 21 Dec)', () => {
+  it('over «#about»: marked home as the welcome appears after the first render, that screen’s look once it has gone, and again on a return', async () => {
+    // a small page: the root, the meta tags, the welcome present or not, and the MutationObservers to fire by hand
+    class El {
+      attrs = new Map<string, string>()
+      dataset: Record<string, string> = {}
+      children: El[] = []
+      className = ''
+      content = ''
+      setAttribute(k: string, v: string) {
+        this.attrs.set(k, v)
+        if (k === 'content') this.content = v
+      }
+      getAttribute(k: string) {
+        return this.attrs.get(k) ?? null
+      }
+      hasAttribute(k: string) {
+        return this.attrs.has(k)
+      }
+      toggleAttribute(k: string, on: boolean) {
+        if (on) this.attrs.set(k, '')
+        else this.attrs.delete(k)
+        return on
+      }
+      append(...c: El[]) {
+        this.children.push(...c)
+      }
+      prepend(...c: El[]) {
+        this.children.unshift(...c)
+      }
+    }
+    const root = new El()
+    const body = new El()
+    const theme = new El()
+    theme.setAttribute('content', '#9FC0E8')
+    const scheme = new El()
+    scheme.setAttribute('content', 'light')
+    const page = { welcome: false }
+    const observers: { fire: () => void; on: boolean }[] = []
+    class MO {
+      rec: { fire: () => void; on: boolean }
+      constructor(f: () => void) {
+        this.rec = { fire: f, on: false }
+        observers.push(this.rec)
+      }
+      observe() {
+        this.rec.on = true
+      }
+      disconnect() {
+        this.rec.on = false
+      }
+    }
+    const store = new Map<string, string>()
+    vi.stubGlobal('MutationObserver', MO)
+    vi.stubGlobal('location', { pathname: '/', hash: '#about' })
+    vi.stubGlobal('localStorage', { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, v), removeItem: (k: string) => void store.delete(k), key: () => null, length: 0 })
+    vi.stubGlobal('matchMedia', () => ({ matches: false }))
+    vi.stubGlobal('window', { addEventListener: () => undefined, setTimeout, location: { pathname: '/', hash: '#about' } })
+    vi.stubGlobal('document', {
+      documentElement: root,
+      body,
+      visibilityState: 'visible',
+      addEventListener: () => undefined,
+      createElement: () => new El(),
+      createElementNS: () => new El(),
+      querySelector: (sel: string) =>
+        sel === '.wl' ? (page.welcome ? new El() : null) : sel === 'meta[name="theme-color"]' ? theme : sel === 'meta[name="color-scheme"]' ? scheme : sel === 'body > .ink-light' ? (body.children.find((c) => c.className === 'ink-light') ?? null) : null,
+    })
+    try {
+      vi.resetModules()
+      const { startInk } = await import('../../web/src/theme/ink-runtime')
+      const settle = async () => {
+        for (let i = 0; i < 5; i++) await new Promise((r) => setTimeout(r, 0))
+      }
+      const fire = async () => {
+        for (const o of observers) if (o.on) o.fire()
+        await settle()
+      }
+      const INK = ['#F4EFE5', '#0D1828', '#0A1322']
+      // «#about» before React draws: «حبر» (the default), not the home
+      await startInk()
+      expect(root.dataset.style).toBe('ink')
+      expect(root.hasAttribute('data-ink-home')).toBe(false)
+      expect(INK).toContain(theme.content)
+      // the welcome comes with the first render: the home's look and bars at once
+      page.welcome = true
+      await fire()
+      expect(root.hasAttribute('data-ink-home')).toBe(true)
+      expect(theme.content).toBe('#9FC0E8')
+      expect(scheme.content).toBe('light')
+      // «ابدأ»: «#about» in «حبر»
+      page.welcome = false
+      await fire()
+      expect(root.hasAttribute('data-ink-home')).toBe(false)
+      expect(INK).toContain(theme.content)
+      // the welcome again (a return): the home's look again; other changes of the page move nothing
+      page.welcome = true
+      await fire()
+      expect(root.hasAttribute('data-ink-home')).toBe(true)
+      await fire()
+      expect(root.hasAttribute('data-ink-home')).toBe(true)
+      expect(theme.content).toBe('#9FC0E8')
+    } finally {
+      vi.unstubAllGlobals()
+      vi.resetModules()
+    }
   })
 })
