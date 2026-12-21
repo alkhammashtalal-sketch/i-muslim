@@ -42,6 +42,8 @@ struct Pend {
     var level: String
     var title: String
     var addedAt: Double
+    /// extra.ramadan (notify.ts, occasions-148 review): a Ramadan day's suhoor notification
+    var ramadan: Bool = false
 }
 
 struct Alarm {
@@ -120,7 +122,7 @@ final class Phone {
 
     // MARK: AlertPlan.swift
 
-    struct Wanted { var item: Core.Item; var sound: String; var day: String?; var level: String; var title: String }
+    struct Wanted { var item: Core.Item; var sound: String; var day: String?; var level: String; var title: String; var ramadan: Bool = false }
 
     /// AlertPlanner.wanted: the page's notification as the native side reads it (nil without its id or extra.at).
     func wanted(_ n: [String: Any]) -> Wanted? {
@@ -137,11 +139,11 @@ final class Phone {
         let json = (try? JSONSerialization.data(withJSONObject: e, options: [.sortedKeys])).flatMap { String(data: $0, encoding: .utf8) } ?? ""
         let fp = [title, body, sound, cat, "", level, String(Int(at)), json].joined(separator: "\u{1F}")
         let item = Core.Item(id: id, at: at, version: Core.version, kind: str(extra["kind"]) ?? "", clip: str(extra["clip"]), audible: !sound.isEmpty, fp: fp)
-        return Wanted(item: item, sound: sound, day: str(extra["day"]), level: level, title: title)
+        return Wanted(item: item, sound: sound, day: str(extra["day"]), level: level, title: title, ramadan: (extra["ramadan"] as? Bool) == true)
     }
 
     /// AlertPlanner.request: a prayer's entry rings its clip, or nothing beside an alarm.
-    func add(_ a: Core.Add, item: Core.Item, sound: String, day: String?, level: String, title: String) {
+    func add(_ a: Core.Add, item: Core.Item, sound: String, day: String?, level: String, title: String, ramadan: Bool = false) {
         if a.at <= now + Core.marginMs { violations.append("added at or before now + 5 s: \(a.id) \(item.kind) at \(Int(a.at)) now \(Int(now))") }
         var it = item
         let follows = Core.follows(it)
@@ -150,7 +152,7 @@ final class Phone {
         it.version = Core.version
         it.legacyAt = nil
         it.audible = !s.isEmpty
-        pending[a.id] = Pend(item: it, sound: s, day: day, level: level, title: title, addedAt: now)
+        pending[a.id] = Pend(item: it, sound: s, day: day, level: level, title: title, addedAt: now, ramadan: ramadan)
         Core.planned(&log, id: a.id, kind: it.kind, day: day, at: a.at, audible: it.audible, now: now)
     }
 
@@ -166,7 +168,7 @@ final class Phone {
         let ch = Core.apply(wanted: ws.map(\.item), pending: pending.values.map(\.item), alarms: alarmTimes(), keep: keepSound, now: now)
         for id in ch.remove { pending[id] = nil }
         let byId = Dictionary(ws.map { ($0.item.id, $0) }, uniquingKeysWith: { a, _ in a })
-        for a in ch.add { if let w = byId[a.id] { add(a, item: w.item, sound: w.sound, day: w.day, level: w.level, title: w.title) } }
+        for a in ch.add { if let w = byId[a.id] { add(a, item: w.item, sound: w.sound, day: w.day, level: w.level, title: w.title, ramadan: w.ramadan) } }
         note("apply wanted=\(ws.count) added=\(ch.add.count) removed=\(ch.remove.count) kept=\(ch.kept) dropped=\(ch.dropped.count) migrated=\(ch.migrated)")
         return ["added": ch.add.count, "removed": ch.remove.count, "kept": ch.kept, "dropped": ch.dropped.count, "migrated": ch.migrated, "silenced": ch.silenced, "refused": refused]
     }
@@ -179,7 +181,7 @@ final class Phone {
             var it = p.item
             if it.version < Core.version { it.fp = "migrated" }
             // an older request keeps its own sound name; a prayer's entry follows the alarms
-            add(a, item: it, sound: p.sound, day: p.day, level: p.level, title: p.title)
+            add(a, item: it, sound: p.sound, day: p.day, level: p.level, title: p.title, ramadan: p.ramadan)
         }
         if !ch.isEmpty { note("sync (\(reason)) changed=\(ch.add.count) removed=\(ch.remove.count) migrated=\(ch.migrated)") }
     }
@@ -354,9 +356,16 @@ final class Phone {
     }
 
     /// MuslimBackground.refresh.
-    func refresh(_ reason: String, serverGlobal: Int?) {
+    func refresh(_ reason: String, serverGlobal: Int?, serverRamadanOn: Bool? = nil) {
         if reason == "background", let s = suhoor, s.on, let u = s.hijriUrl, u.hasPrefix("http") {
             if let g = serverGlobal { SuhoorPlanCore.keepGlobal(g, at: now, defaults) } // read now (SuhoorGlobalOffset.refresh); a failed read keeps the last value
+            // the «ramadan» switch from the same answer (occasions-148 review), and before iOS 26 the pending Ramadan
+            // suhoor notifications taken away while it is off
+            if serverGlobal != nil { SuhoorPlanCore.keepRamadanOn(serverRamadanOn ?? true, at: now, defaults) }
+            let on = SuhoorPlanCore.currentRamadanOn(s, defaults)
+            let ids = SuhoorPlanCore.dropRamadan(pending.map { (id: $0.key, kind: $0.value.item.kind, ramadan: $0.value.ramadan) }, on: on)
+            for id in ids { pending[id] = nil }
+            if !ids.isEmpty { note("suhoor ramadan off: \(ids.count) pending suhoor notifications removed") }
         }
         if ios26 {
             if fajrRenew(), goalCancelAll() { fajrRenew() }
@@ -436,14 +445,15 @@ func goalItems(_ v: Any?) -> [Goal.Item] {
 func suhoorSaved(_ o: [String: Any], old: SuhoorPlanCore.Saved?) -> SuhoorPlanCore.Saved {
     let slots: [SuhoorPlanCore.Slot] = ((o["slots"] as? [[String: Any]]) ?? []).compactMap { s in
         guard let day = str(s["day"]), let at = num(s["at"]), let fajr = num(s["fajr"]) else { return nil }
-        return SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: str(s["sub"]) ?? "", globals: (s["globals"] as? [Any])?.compactMap { num($0).map { Int($0) } })
+        return SuhoorPlanCore.Slot(day: day, at: at, fajr: fajr, sub: str(s["sub"]) ?? "", globals: (s["globals"] as? [Any])?.compactMap { num($0).map { Int($0) } },
+                                   ramadan: (s["ramadan"] as? Bool) == true ? true : nil)
     }
     func word(_ k: String, _ f: String) -> String { let w = str(o[k]) ?? ""; return w.isEmpty ? f : w }
     let url = str(o["hijriUrl"]) ?? ""
     return SuhoorPlanCore.Saved(on: (o["on"] as? Bool) ?? false, sound: str(o["sound"]) == "gentle" ? "gentle" : "default",
                                 title: word("title", old?.title ?? "السحور"), stop: word("stop", old?.stop ?? "إيقاف"), snooze: word("snooze", old?.snooze ?? "غفوة"),
                                 channel: word("channel", old?.channel ?? "منبّه السحور"), slots: slots, global: num(o["global"]).map { Int($0) },
-                                hijriUrl: url.hasPrefix("https://") || url.hasPrefix("http://") ? url : old?.hijriUrl)
+                                hijriUrl: url.hasPrefix("https://") || url.hasPrefix("http://") ? url : old?.hijriUrl, ramadanOn: o["ramadanOn"] as? Bool)
 }
 
 let phone = Phone()
@@ -522,6 +532,7 @@ while let line = readLine(strippingNewline: true) {
         }
         phone.suhoor = s
         SuhoorPlanCore.keepGlobal(s.global, at: num(m["globalAt"]), defaults) // SuhoorAlarm.configure/enable (occasions-148)
+        SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: num(m["globalAt"]), defaults)
         if !phone.ios26 { emit(["scheduled": 0]); break }
         let r = phone.renew()
         emit(["ok": true, "scheduled": r.suhoor])
@@ -538,7 +549,7 @@ while let line = readLine(strippingNewline: true) {
         emit(["supported": phone.ios26, "auth": phone.ios26 ? phone.auth : "notDetermined"])
     // the system's and the person's events
     case "refresh":
-        phone.refresh(str(m["reason"]) ?? "open", serverGlobal: num(m["global"]).map { Int($0) })
+        phone.refresh(str(m["reason"]) ?? "open", serverGlobal: num(m["global"]).map { Int($0) }, serverRamadanOn: m["ramadanOn"] as? Bool)
         emit(["ok": true])
     case "launch":
         // MuslimBackground.register: the sync first; a new build's first launch rebuilds (timeChanged → refresh)

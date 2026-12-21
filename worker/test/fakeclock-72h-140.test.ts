@@ -260,6 +260,9 @@ class AndroidModel {
   suhoorGlobalAt = -1
   /** The suhoor's last ring (SuhoorStore.noteRing, occasions-148), for the goals' guard. */
   lastRing = 0
+  /** SuhoorStore «ramadanOn» and its read time (occasions-148 review; null: none kept here). */
+  suhoorRamadanOn: boolean | null = null
+  suhoorRamadanOnAt = -1
   suhoorSet = new Map<string, { day: string; at: number; fajr: number; exact: boolean }>()
   suhoorSnooze: { day: string; at: number; fajr: number; exact: boolean } | null = null
   suhoorRefresh: number | null = null
@@ -276,9 +279,20 @@ class AndroidModel {
     public java: Lines,
     public now: () => number,
   ) {}
-  async wanted(on: boolean, slots: O[], g: number | null): Promise<O[]> {
-    const sl = slots.map((s) => `${s.day},${Math.round(s.at)},${Math.round(s.fajr)},${s.globals?.length ? s.globals.join(';') : '-'}`).join(' ')
-    return JSON.parse(await this.java.send(`W ${on ? 1 : 0} ${this.now()} 14 ${g === null ? 'N' : g} ${sl}`.trim()))
+  async wanted(on: boolean, slots: O[], g: number | null, ramadanOn = true): Promise<O[]> {
+    const sl = slots.map((s) => `${s.day},${Math.round(s.at)},${Math.round(s.fajr)},${s.globals?.length ? s.globals.join(';') : '-'}${s.ramadan ? ',r' : ''}`).join(' ')
+    return JSON.parse(await this.java.send(`X ${on ? 1 : 0} ${this.now()} 14 ${g === null ? 'N' : g} ${ramadanOn ? 1 : 0} ${sl}`.trim()))
+  }
+  /** SuhoorStore.readGlobal's answer (the app's SuhoorRules.parseGlobal and parseRamadanOn on the server's body). */
+  async readServer() {
+    this.suhoorGlobal = S.serverGlobal
+    this.suhoorGlobalAt = this.now()
+    const body = JSON.stringify({ offset: S.serverGlobal, ...(S.serverOccasions ? { occasions: S.serverOccasions } : {}) })
+    const r = Number(await this.java.send(`P ${body}`))
+    if (r >= 0) {
+      this.suhoorRamadanOn = r === 1
+      this.suhoorRamadanOnAt = this.now()
+    }
   }
   async suhoorArm(saved: O | null) {
     this.suhoorSet.clear()
@@ -290,10 +304,16 @@ class AndroidModel {
         this.suhoorGlobal = Math.max(-2, Math.min(2, saved.global))
         if (at >= 0) this.suhoorGlobalAt = at
       }
+      // SuhoorStore.keepRamadanOn: the page's switch by the same rule (occasions-148 review)
+      if (typeof saved.ramadanOn === 'boolean' && (await this.java.send(`F ${at} ${this.suhoorRamadanOnAt}`)) === 'true') {
+        this.suhoorRamadanOn = saved.ramadanOn
+        if (at >= 0) this.suhoorRamadanOnAt = at
+      }
       this.suhoorSaved = saved
     }
     const g = this.suhoorGlobal ?? (typeof s.global === 'number' ? Math.max(-2, Math.min(2, s.global)) : null)
-    for (const w of await this.wanted(!!s.on, s.slots ?? [], g)) this.suhoorSet.set(w.day, { day: w.day, at: w.at, fajr: w.fajr, exact: this.exact })
+    const ramadanOn = this.suhoorRamadanOn ?? (typeof s.ramadanOn === 'boolean' ? s.ramadanOn : true)
+    for (const w of await this.wanted(!!s.on, s.slots ?? [], g, ramadanOn)) this.suhoorSet.set(w.day, { day: w.day, at: w.at, fajr: w.fajr, exact: this.exact })
     const sl = (s.slots ?? []).map((x: O) => `${x.day},${Math.round(x.at)},${Math.round(x.fajr)},-`).join(' ')
     const r = Number(await this.java.send(`R ${s.on ? 1 : 0} ${this.now()} ${sl}`.trim()))
     this.suhoorRefresh = r > 0 ? r : null
@@ -444,8 +464,7 @@ class AndroidModel {
   /** A system broadcast: BOOT_COMPLETED, MY_PACKAGE_REPLACED, TIMEZONE_CHANGED, TIME_SET, the exact grant given. */
   async broadcast(why: string) {
     this.adhanArm()
-    this.suhoorGlobal = S.serverGlobal // SuhoorReceiver: readGlobal (the server, off the main thread), then rearm
-    this.suhoorGlobalAt = this.now()
+    await this.readServer() // SuhoorReceiver: readGlobal (the server, off the main thread), then rearm
     await this.suhoorArm(null)
     await this.goalsArm()
     this.count(`broadcast: ${why}`)
@@ -548,8 +567,7 @@ class AndroidModel {
   }
   async refreshAlarm() {
     this.suhoorRefresh = null
-    this.suhoorGlobal = S.serverGlobal
-    this.suhoorGlobalAt = this.now()
+    await this.readServer()
     await this.suhoorArm(null)
   }
   async fireGoal(id: number, g: { item: O; exact: boolean; clock: boolean }) {
@@ -849,7 +867,7 @@ class World {
   }
   async background() {
     if (!this.ios) return
-    await this.ios.call({ op: 'refresh', reason: 'background', global: S.serverGlobal })
+    await this.ios.call({ op: 'refresh', reason: 'background', global: S.serverGlobal, ramadanOn: (S.serverOccasions as { ramadan?: { on?: boolean } } | undefined)?.ramadan?.on !== false })
   }
   async setServer(g: number) {
     S.serverGlobal = g
@@ -1462,7 +1480,7 @@ const readingAcross = (day: string) => async (w: World) => {
   w.sc.events!.push({ m: from, name: `a reading opened before the Maghrib of ${day}`, run: (x) => x.read(true) })
   w.sc.events!.push({ m: to, name: 'the reading closed', run: (x) => x.read(false) })
 }
-function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours: number; server?: number; setup?: (w: World) => Promise<void>; events?: Sc['events'] }): Sc {
+function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours: number; server?: number; setup?: (w: World) => Promise<void>; events?: Sc['events']; noOpens?: Sc['noOpens'] }): Sc {
   return {
     id: `${id}-${os === 'ios26' ? '26' : os === 'ios18' ? '18' : 'A'}`,
     title: `${title} (${os === 'ios26' ? 'iOS 26' : os === 'ios18' ? 'iOS 18' : 'Android 14'})`,
@@ -1481,6 +1499,7 @@ function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours:
       await o.setup?.(w)
     },
     events: [...(o.events ?? [])],
+    ...(o.noOpens ? { noOpens: o.noOpens } : {}),
   }
 }
 const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
@@ -1489,6 +1508,13 @@ const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
   occScenario('O3', os, 'The first day, the announcement a day late: offset 0 → −1 at hour 20 (Ramadan from the Maghrib of 8 Feb)', { t0: riyadh(2027, 2, 6, 20), hours: 72, events: [{ m: at(20), name: 'server offset −1', run: (w) => w.setServer(-1) }] }),
   occScenario('O4', os, 'The last ten: the Maghrib of 27 Feb (the night of the 21st), a reading open across it', { t0: riyadh(2027, 2, 26, 20), hours: 72, setup: readingAcross('2027-02-27') }),
   occScenario('O5', os, 'The last day (8 Mar), Eid (9 Mar, off: ordinary) and after, a reading open across the last Maghrib', { t0: riyadh(2027, 3, 7, 20), hours: 96, setup: readingAcross('2027-03-08') }),
+  // occasions-148 review: the kill switch reaches the native alarms by their own background read, the app never opened
+  occScenario('O8', os, 'The kill switch with the app closed: «ramadan» off at 20:30 on 15 Feb, no open after it', {
+    t0: riyadh(2027, 2, 15, 20),
+    hours: 48,
+    events: [{ m: 30, name: 'server: ramadan off', run: (w) => w.setOccasions({ ...BUNDLED_OCCASIONS, ramadan: { on: false } }) }],
+    noOpens: [[30, 48 * 60 + 1]],
+  }),
 ]).concat(
   (['ios26', 'android'] as OsK[]).flatMap((os) => [
     occScenario('O3g', os, 'As O3, the page offline from hour 19 and an open at 04:00 on 8 Feb: the native side keeps its fresher −1', {
@@ -1858,6 +1884,12 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
         return { name: 'no suhoor on Eid or after; ordinary from the reading’s close after the last Maghrib, on Eid and after', pass: !days.some((d) => d >= '2027-03-09') && eid.every((e) => e.after.length === 0) && ring('2027-03-08'), detail: `suhoor days ${days.join(', ')}; at the reading's close ${stamp(rd.to)}: ${w.occLog.find((e) => e.t === rd.to)?.after.join(',') || 'none'}` }
       },
       O6: () => ({ name: 'Ramadan of 30: suhoor on 9 Mar (the 30th), none on 10 Mar (Eid)', pass: ring('2027-03-09') && !ring('2027-03-10'), detail: `suhoor days ${days.join(', ')}` }),
+      O8: () => {
+        const kill = T0 + 30 * MIN
+        const after = sh.filter((d) => d.at > kill)
+        const opens = w.events.filter((e) => / open|first launch/.test(e) && !/opened \(the Mushaf\)/.test(e))
+        return { name: 'the app never opened after the kill: no suhoor rings, by the native read alone', pass: after.length === 0, detail: `suhoor after the kill: ${after.map((d) => stamp(d.at)).join(', ') || 'none'}; opens in the run: ${opens.length}` }
+      },
       O7: () => {
         const kill = T0 + at(24, 30) * MIN
         const after = sh.filter((d) => d.at > kill)
