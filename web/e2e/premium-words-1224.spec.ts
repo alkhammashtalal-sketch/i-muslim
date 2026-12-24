@@ -3,7 +3,10 @@
 // in Chrome at the widths of the iPhone 13 mini and of a phone with Display Zoom (Playwright, not the simulator):
 //   words  at 200 % (src/text-size.ts --phone-scale) no word is broken inside itself where it would fit on the screen:
 //          the painted header's title big and small, the library's tiles, the reciter's name, the cards; the library's
-//          search hint whole in its field; ar, en, de;
+//          search hint whole in its field; nothing cut at the screen's edge or its card's; the cartouche's words in its
+//          clear window; the header's tag beside the back button; the small title between the bar and the soft foot;
+//          ar, en, de; every page once whole in the shots (<page>-all);
+//   rows   at the usual text a prayer's time stays beside its name, in every language;
 //   foot   the fade under the floating bar is the page's own ground, by day and by night, at rest and scrolled;
 //   head   «القرّاء» and «التنزيلات»: the painted header alone, to the screen's edges and its top, with its back button;
 //   soft   the small header's foot melts into the page: no row jumps from the sky to the paper;
@@ -14,6 +17,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { INTERFACE_LANGS } from '../../shared/langs'
 import { workerRoutes } from './helpers/worker-data'
 import { pastWelcome } from './past-welcome'
 
@@ -99,6 +103,100 @@ const broken = (page: Page) =>
     return [...new Set(out)]
   })
 
+/** The words cut across: past the screen's edge, or past a box that hides what leaves it (overflow), by more than a pixel.
+ *  Not in a row that scrolls across, nor where the design ends a line with «…». */
+const cut = (page: Page) =>
+  page.evaluate(() => {
+    const out: string[] = []
+    const range = document.createRange()
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      const el = n.parentElement
+      if (!el || !n.nodeValue?.trim() || el.closest('svg, script, style, noscript, select, option, textarea, .sr-only, [aria-hidden="true"]')) continue
+      if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true } as never)) continue
+      range.selectNodeContents(n)
+      const rects = [...range.getClientRects()].filter((r) => r.width > 0.5)
+      if (!rects.length) continue
+      const l = Math.min(...rects.map((r) => r.left))
+      const r = Math.max(...rects.map((r) => r.right))
+      let a = 0
+      let b = innerWidth
+      let free = false
+      for (let up: Element | null = el; up && up !== document.body; up = up.parentElement) {
+        const st = getComputedStyle(up)
+        if (st.textOverflow === 'ellipsis' || (/auto|scroll/.test(st.overflowX) && up.scrollWidth > up.clientWidth + 1 && !up.matches('.dt-screen'))) free = true
+        if (/hidden|clip/.test(st.overflowX)) {
+          const box = up.getBoundingClientRect()
+          a = Math.max(a, box.left)
+          b = Math.min(b, box.right)
+        }
+      }
+      if (!free && (l < a - 1 || r > b + 1)) out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${n.nodeValue.trim().slice(0, 40)}» ${Math.round(l)}–${Math.round(r)} in ${Math.round(a)}–${Math.round(b)}`)
+    }
+    return [...new Set(out)]
+  })
+
+/** A text's ink from its first line's top to its last line's foot, by the font's own measures (px on the screen). */
+const frames = (page: Page) =>
+  page.evaluate(() => {
+    const g = document.createElement('canvas').getContext('2d')!
+    const ink = (el: Element) => {
+      const range = document.createRange()
+      const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+      let top = Infinity
+      let foot = -Infinity
+      const lines = new Set<number>()
+      for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+        const st = getComputedStyle(n.parentElement!)
+        g.font = `${st.fontWeight} ${st.fontSize} ${st.fontFamily}`
+        for (const m of (n.nodeValue ?? '').matchAll(/\S+/g)) {
+          range.setStart(n, m.index)
+          range.setEnd(n, m.index + m[0].length)
+          const t = g.measureText(m[0])
+          for (const r of range.getClientRects()) {
+            const base = r.top + (r.height * t.fontBoundingBoxAscent) / (t.fontBoundingBoxAscent + t.fontBoundingBoxDescent)
+            top = Math.min(top, base - t.actualBoundingBoxAscent)
+            foot = Math.max(foot, base + t.actualBoundingBoxDescent)
+            lines.add(Math.round(r.top))
+          }
+        }
+      }
+      return { top, foot, lines: lines.size }
+    }
+    const seen = (el: Element) => el.checkVisibility({ opacityProperty: true, visibilityProperty: true } as never)
+    const carts = [...document.querySelectorAll<HTMLElement>('.pe-cart')].filter(seen).map((el) => {
+      const b = el.getBoundingClientRect()
+      const i = ink(el)
+      // the clear window of the piece as it is drawn: its bands 54 of 202 at the usual height, or 15.6 px when taller
+      const band = el.classList.contains('is-tall') ? 15.6 : (b.height * 54) / 202
+      return { words: el.innerText.trim(), lines: i.lines, h: Math.round(b.height), above: i.top - b.top - band, under: b.bottom - band - i.foot }
+    })
+    const head = document.querySelector<HTMLElement>('.ph')
+    const title = head?.querySelector('.ph-title')
+    const back = head?.querySelector('.ph-back, .ak-pill')?.getBoundingClientRect()
+    const tags = [...(head?.querySelectorAll<HTMLElement>('.pe-pill, .pe-tag, .ak-pill') ?? [])].map((el) => el.getBoundingClientRect())
+    const h = head?.getBoundingClientRect()
+    const t = title ? ink(title) : null
+    return {
+      carts,
+      small: head?.style.getPropertyValue('--ph-k') === '1',
+      title: h && t ? { above: t.top - (h.top + parseFloat(getComputedStyle(head!).paddingTop) + 56), under: h.bottom - 14 - t.foot, lines: t.lines, size: getComputedStyle(title!).fontSize } : null,
+      tags: tags.map((b) => ({ left: b.left, right: b.right, over: !!back && back.left !== b.left && b.left < back.right && b.right > back.left })),
+    }
+  })
+
+/** The page whole, as long as it is (6000 px at most), for the eye. */
+async function whole(page: Page, name: string, w: number, h: number) {
+  if (!SHOTS) return
+  const long = await page.evaluate(() => Math.max(0, ...[...document.querySelectorAll('.pe, .dt-screen, .fx')].map((el) => el.scrollHeight)))
+  await page.setViewportSize({ width: w, height: Math.max(h, Math.min(6000, long)) })
+  await page.waitForTimeout(400)
+  fs.mkdirSync(SHOTS, { recursive: true })
+  await page.screenshot({ path: path.join(SHOTS, `${name}-all-playwright.png`), animations: 'disabled', scale: 'css' })
+  await page.setViewportSize({ width: w, height: h })
+  await page.waitForTimeout(200)
+}
+
 /** The hint of the library's search as it is drawn, against the room its field has for it. */
 const hint = (page: Page) =>
   page.locator('.reader-search input').evaluate((el) => {
@@ -138,18 +236,29 @@ for (const lang of ['ar', 'en', 'de'])
   for (const w of [375, 320])
     test(`words: none broken inside itself at 200 %, ${lang}, ${w}`, async ({ page }) => {
       const bad: string[] = []
-      await open(page, PAGES[0], { w, h: w === 320 ? 568 : 812, safe: w === 320 ? 20 : 50, bottom: w === 320 ? 0 : 34, lang, scale: 2 })
+      const h = w === 320 ? 568 : 812
+      // what a page shows wrong as it stands: a word broken or cut, the cartouche's words on its pattern, a tag off the
+      // bar, the small title over the bar or the soft foot (2 px: the measure is the font's, not the drawn ink)
+      const look = async (at: string) => {
+        for (const x of await broken(page)) bad.push(`${at} broken: ${x}`)
+        for (const x of await cut(page)) bad.push(`${at} cut: ${x}`)
+        const f = await frames(page)
+        for (const c of f.carts) if (c.above < -2 || c.under < -2) bad.push(`${at} cartouche: ${JSON.stringify(c)}`)
+        for (const t of f.tags) if (t.left < 0 || t.right > w || t.over) bad.push(`${at} tag: ${JSON.stringify(t)}`)
+        if (f.small && f.title && (f.title.above < -2 || f.title.under < -2)) bad.push(`${at} small title: ${JSON.stringify(f.title)}`)
+      }
+      await open(page, PAGES[0], { w, h, safe: w === 320 ? 20 : 50, bottom: w === 320 ? 0 : 34, lang, scale: 2 })
       expect(await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).fontSize)), 'the text at 200 %').toBe(32)
       for (const [i, url] of PAGES.entries()) {
         if (i) await go(page, url)
         const name = `${url.replace(/^\//, '').replace(/[/?=]/g, '-')}-${lang}-${w}`
         await shot(page, `${name}-top`)
-        for (const x of await broken(page)) bad.push(`${url} ${x}`)
+        await look(url)
         if (url === '/quran') {
-          const h = await hint(page)
-          expect(h.w, `the hint whole: ${JSON.stringify(h)}`).toBeLessThanOrEqual(h.room + 0.5)
-          expect(h.size).toBeGreaterThanOrEqual(11)
-          expect(h.size).toBeLessThanOrEqual(h.own)
+          const s = await hint(page)
+          expect(s.w, `the hint whole: ${JSON.stringify(s)}`).toBeLessThanOrEqual(s.room + 0.5)
+          expect(s.size).toBeGreaterThanOrEqual(11)
+          expect(s.size).toBeLessThanOrEqual(s.own)
         }
         // the header small: its title again
         const pe = page.locator('.pe:has(.ph)').first()
@@ -157,8 +266,10 @@ for (const lang of ['ar', 'en', 'de'])
           await pe.evaluate((el) => (el.scrollTop = 400))
           await page.waitForTimeout(250)
           await shot(page, `${name}-small`)
-          for (const x of await broken(page)) bad.push(`${url} (scrolled) ${x}`)
+          await look(`${url} (scrolled)`)
+          await pe.evaluate((el) => (el.scrollTop = 0))
         }
+        await whole(page, name, w, h)
       }
       expect([...new Set(bad)]).toEqual([])
     })
@@ -173,6 +284,29 @@ test('words: at the usual text the header, the tiles, the name and the hint keep
     await go(page, '/quran/reciters')
     expect(await page.locator('.rcp-cur-n').evaluate((el) => (el as HTMLElement).style.fontSize), lang).toBe('')
   }
+})
+
+test('rows: at the usual text a prayer\'s time and its buttons stay beside its name, in every language', async ({ page }) => {
+  const under: string[] = []
+  for (const [i, lang] of INTERFACE_LANGS.entries()) {
+    if (!i) await open(page, '/today/times', { lang })
+    else {
+      await page.addInitScript((lang) => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false })), lang)
+      await go(page, '/today/times')
+    }
+    await expect(page.locator('.tp-pr')).toHaveCount(6, { timeout: 60_000 })
+    for (const x of await page.locator('.tp-pr, .tp-row').evaluateAll((els) =>
+      els.flatMap((el) => {
+        const a = el.querySelector('.tp-pr-name, .tp-row-text')!.getBoundingClientRect()
+        const b = el.querySelector('.tp-pr-end, .tp-row-value')!.getBoundingClientRect()
+        return b.top >= a.bottom - 1 ? [(el as HTMLElement).innerText.replace(/\s+/g, ' ').slice(0, 60)] : []
+      }),
+    ))
+      under.push(`${lang}: ${x}`)
+    for (const x of [...(await broken(page)), ...(await cut(page))]) under.push(`${lang}: ${x}`)
+    if (['ar', 'de', 'ta', 'ml'].includes(lang)) await shot(page, `rows-times-${lang}`)
+  }
+  expect(under).toEqual([])
 })
 
 for (const at of ['day', 'night'] as const)

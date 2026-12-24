@@ -154,6 +154,8 @@
 .ak-sgs {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  /* one under the other where a word does not fit in half the width (the phone's larger text) */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.4rem, calc(50% - 4px))), 1fr));
   gap: 8px;
 }
 .ak-sg {

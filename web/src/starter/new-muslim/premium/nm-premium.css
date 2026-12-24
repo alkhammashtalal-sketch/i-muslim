@@ -380,12 +380,16 @@
   bottom: -10px;
   border-inline-start: 2px dotted rgba(201, 162, 74, 0.75);
 }
+/* (a step's words keep their longest word whole beside the medallion; the tag goes under them, at the row's end, where
+ * the two do not fit side by side: the phone's larger text; the arrow stays at the end of the row) */
 .nmp-st-a {
+  position: relative;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 4px 12px;
   min-height: 60px;
-  padding: 8px 0;
+  padding: 8px 28px 8px 0;
   color: var(--pe-lapis);
   text-decoration: none;
 }
@@ -440,8 +444,10 @@
   }
 }
 .nmp-st-t {
-  flex: 1;
-  min-width: 0;
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: calc(100% - 52px);
+  overflow-wrap: break-word;
   display: flex;
   flex-direction: column;
 }
@@ -459,6 +465,7 @@
 }
 .nmp-tag {
   flex: none;
+  margin-inline-start: auto;
   display: inline-flex;
   align-items: center;
   gap: 3px;
@@ -482,9 +489,18 @@
   background: linear-gradient(180deg, #27498a, #1b3463);
   box-shadow: inset 0 0 0 1px #e2c27a;
 }
+[dir='rtl'] .nmp-st-a {
+  padding: 8px 0 8px 28px;
+}
 .nmp-st-a > svg:last-child {
-  flex: none;
+  position: absolute;
+  right: 0;
+  top: calc(50% - 8px);
   color: var(--pe-gold-d);
+}
+[dir='rtl'] .nmp-st-a > svg:last-child {
+  right: auto;
+  left: 0;
 }
 [dir='ltr'] .nmp-st-a > svg:last-child,
 [dir='ltr'] .nmp-ih-a svg {
@@ -495,6 +511,8 @@
 .nmp-tiles {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  /* one under the other where a word does not fit in half the width (the phone's larger text) */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.4rem, calc(50% - 4px))), 1fr));
   gap: 8px;
 }
 .nmp-tile {
@@ -539,8 +557,9 @@
 /* ── «اسأل» ── */
 .nmp-ask {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px 10px;
   margin-top: 16px;
   padding: 12px;
   border-radius: 16px;
@@ -559,14 +578,18 @@
   background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
 }
 .nmp-ask p {
-  flex: 1;
-  min-width: 0;
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: calc(100% - 48px);
+  overflow-wrap: break-word;
   margin: 0;
   font-size: 0.84375rem;
   line-height: 1.65;
 }
 .nmp-ask-btn {
   flex: none;
+  max-width: 100%;
+  margin-inline-start: auto;
   min-height: 44px;
   padding: 0 18px;
   border: 0;
