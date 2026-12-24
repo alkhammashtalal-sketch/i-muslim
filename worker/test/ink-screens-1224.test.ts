@@ -86,7 +86,7 @@ const { fastDayLocal } = await import('../../web/src/v2/daily/fasting-model')
 const { TASBIH_DEFAULTS, tasbihSteps, tasbihWords } = await import('../../web/src/v2/daily/tasbih/tasbih-model')
 const { countView } = await import('../../web/src/v2/polish/tasbih/tasbih-premium-model')
 const { TASBIH_PREMIUM_TEXT } = await import('../../web/src/v2/polish/tasbih/strings-tasbih-premium')
-const { arcPoint, dayArc, labelAt } = await import('../../web/src/theme/kit/day-arc')
+const { arcPoint, arcRound, dayArc, labelAt, MOON_GAP } = await import('../../web/src/theme/kit/day-arc')
 const { InkChip, InkChips, InkRow, InkSwitch, InkTime } = await import('../../web/src/theme/kit/parts')
 const { KIT_FRAMES } = await import('../../web/src/theme/kit/frames')
 import type { Lang } from '../../shared/api'
@@ -496,6 +496,27 @@ describe('3. «قوس اليوم»', () => {
     expect(labelAt(0.8, 0.66, true).under).toBe(false)
     expect(labelAt(0.55, 0.2, true).under).toBe(true)
     expect(labelAt(0.8, 0.79, true).y).toBeLessThan(labelAt(0.8, 0.5, true).y)
+  // the council of 24 Dec 2026, item 5: the line ran through the open side of the crescent
+  it('by night the line ends 17 from the crescent’s middle, on both sides of it, wherever it stands', () => {
+    expect(MOON_GAP).toBe(17)
+    for (const rtl of [true, false])
+      for (let k = 0; k <= 100; k++) {
+        const now = k / 100
+        const c = arcPoint(now, rtl)
+        const off = (f: number) => Math.hypot(arcPoint(f, rtl).x - c.x, arcPoint(f, rtl).y - c.y)
+        const { gone, rest } = arcRound(now, MOON_GAP, rtl)
+        // a piece is left out only where the arc's own end is nearer than that
+        expect(gone === null, `${k} gone`).toBe(off(0) < MOON_GAP - 0.01)
+        expect(rest === null, `${k} rest`).toBe(off(1) < MOON_GAP - 0.01)
+        for (const p of [gone, rest]) {
+          if (!p) continue
+          expect(Math.min(off(p[0]), off(p[1])), `${k}`).toBeGreaterThanOrEqual(MOON_GAP - 0.01)
+          expect(Math.min(off(p[0]), off(p[1])), `${k}`).toBeLessThan(MOON_GAP + 0.6)
+        }
+      }
+    // by day the Sun covers its own line
+    expect(arcRound(0.4, 0, true)).toEqual({ gone: [0, 0.4], rest: [0.4, 1] })
+  })
   })
 })
 
