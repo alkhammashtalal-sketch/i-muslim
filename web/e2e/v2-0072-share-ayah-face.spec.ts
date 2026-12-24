@@ -20,7 +20,7 @@ import { expect, test, type Page } from '@playwright/test'
 // Then the 6,236 ayat (data/processed/quran.jsonl, source (أ)) laid out as the reader's image lays them out (fitAyah, story
 // and square): each fits, word for word with its number, every line Ver13's own, no mark at a line's head.
 // A hadith as the name's evidence stays in Amiri (not Qur'an). Then the reader's image of Ayat al-Kursi and the name's
-// image against their reference (v2-0072-share-ayah-face.spec.ts-snapshots/).
+// image against their reference (v2-0072-share-ayah-face.spec.ts-snapshots/), taken on the Mac and compared there.
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-share-ayah-face --project=mobile
 // SHARE_IMAGES=<dir> SHARE_TAG=before|after saves the images (share-<tag>-<ayah>[-<form>].png).
 test.use({ serviceWorkers: 'block' })
@@ -286,6 +286,7 @@ test('a hadith as the name’s evidence stays in Amiri (not Qur’an text; add-o
 })
 
 test('against a return: the reader’s and the name’s image of Ayat al-Kursi, story by day, as the reference (add-on 0072-add117)', async ({ page }) => {
+  test.skip(process.platform === 'linux', 'the reference pictures are the Mac\'s, drawn by its font engine: compared on the Mac')
   await page.goto('/?lang=ar&theme=light')
   for (const kind of ['reader', 'name'] as const) {
     const r = (await check(page, kind, AYAT[0], FORMS[0])) as Report & { half: string }

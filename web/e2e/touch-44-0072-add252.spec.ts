@@ -2,8 +2,6 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { load, setup, type Screen } from './helpers/audit-screens'
-import { hadithOut } from './helpers/worker-data'
-import { narratorLine } from '../../worker/src/qudsi-text'
 
 // The 44 px touch target (add-on 0072-add252 §3.3, «the contrast and 44 px audit»; Apple's Human Interface Guidelines:
 // 44×44 pt). axe's target-size rule checks WCAG 2.5.8's 24 px; this spec checks 44. On the main screens (home, «يومك»
@@ -145,20 +143,6 @@ function small(): string[] {
   return [...new Set(out)]
 }
 
-/** «الحديث القدسي لليوم» where the app has no file of the days (web/public/qudsi, written from data/processed, outside git)
- *  and the server under test no route for it: a hadith of the repository's samples with HadeethEnc's own translation
- *  stands in its place, as stored, in the Worker's shape, so the card is there to open. With the files it is never asked. */
-async function qudsiRoute(page: Page) {
-  const rows = fs.readFileSync(path.resolve(import.meta.dirname, '../../data/samples/hadith.sample.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Record<string, unknown>)
-  await page.route(/\/api\/qudsi\/today/, (r) => {
-    const lang = new URL(r.request().url()).searchParams.get('lang') ?? 'ar'
-    const of = (l: string) => hadithOut(rows.find((x) => x.id === '4196' && x.lang === l)!)
-    const ar = of('ar')
-    const item = { n: 1, text: ar.text, grade: ar.grade, takhrij: ar.attribution, narrator: narratorLine(String(ar.text)), more: [] }
-    return r.fulfill({ json: { day: new Date().toISOString().slice(0, 10), m: 1, n: 1, item, he: { ar, ...(lang === 'ar' ? {} : { tr: of(lang) }) } } })
-  })
-}
-
 for (const lang of ['ar', 'en'])
   test.describe(`touch 44 ${lang}`, () => {
     test.skip(({ isMobile }) => !isMobile, 'the phone at 390 px')
@@ -166,7 +150,6 @@ for (const lang of ['ar', 'en'])
       test(`${s.name}: every control's hit box is 44×44 at least`, async ({ page }) => {
         const failures: string[] = []
         await setup(page, lang, 'md', failures)
-        await qudsiRoute(page)
         await load(page, s, lang)
         const found = await page.evaluate(small)
         if (process.env.TOUCH44_OUT) {

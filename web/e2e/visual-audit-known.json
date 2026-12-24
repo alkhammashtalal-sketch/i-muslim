@@ -328,5 +328,40 @@
   "kind": "digits latin-in-ur",
   "has": "span.rd-reciter-name «قرآن,کریم,آڈیو,لائبریری,MP3",
   "why": "One reciter's Urdu name as mp3quran.net serves it (source و): its Urdu field holds a list of keywords with «MP3», not a name. The coordinator's rule (F-reg2 brief): verbatim from the source, left as it is and noted; a fallback to the Arabic or English name when the Urdu one is not a name is not decided. For the coordinator's review."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "p.lib-pub",
+  "why": "«المكتبة»: a book's publisher, edition and year as its record writes them (data/library.json «ط1 1421هـ»), as span.sl-source above: a question for Talal in relay/w1/0072-review-queue/gate-rest-1225."
+ },
+ {
+  "kind": "digits latin-in-ur p.txt",
+  "has": "adhkar ",
+  "why": "The meaning of the last three suras among the morning's adhkar: QuranEnc's translation as its translator wrote it, its footnote marks [1] with it, verbatim (as «p.translation» above)."
+ },
+ {
+  "kind": "digits latin-in-",
+  "has": "a «IslamHouse ",
+  "why": "«المكتبة»: IslamHouse's own number of a book, the end of its address, by which data/library.json names an edition with no title of its own: an identifier."
+ },
+ {
+  "kind": "small",
+  "has": "a «IslamHouse 2828018»",
+  "why": "One of a book's several editions in the reader's language (English: three of the tajweed book, two of Hisn): a line each, 30 px from one to the next, their letters 8 pt apart (16 December, §7.3 rule 3). 44 px each needs 14 px more between them, a change of the page that is not decided: a question for Talal in relay/w1/0072-review-queue/gate-rest-1225. Where the edition is one link it is 44 (library-books.css)."
+ },
+ {
+  "kind": "small",
+  "has": "a «IslamHouse 396784»",
+  "why": "As above."
+ },
+ {
+  "kind": "small",
+  "has": "a «IslamHouse 178975»",
+  "why": "As above."
+ },
+ {
+  "kind": "small",
+  "has": "a «حصن المسلم من أذكار الكتاب والسنة»",
+  "why": "As above."
  }
 ]
