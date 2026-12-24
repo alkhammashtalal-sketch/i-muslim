@@ -177,6 +177,9 @@ test.describe('#3 «كيف تُحسب المواقيت»', () => {
 })
 
 test.describe('#3 the question after a journey', () => {
+  // A phone in Riyadh or Jeddah keeps their clock. On a server's UTC clock every reading is in «another time zone» too, and
+  // the question for a move of 15 km was the right answer (otherCity, daily/location.ts).
+  test.use({ timezoneId: 'Asia/Riyadh' })
   test.beforeEach(async ({ page, context }) => {
     await quiet(page)
     await context.grantPermissions(['geolocation'])
@@ -288,8 +291,10 @@ async function asIosApp(page: Page) {
     w.Capacitor = {
       PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
       nativePromise: async (plugin: string, method: string, options: unknown) => {
+        // kept once it is answered: what the phone would refuse was never set
+        const answer = answers[plugin]?.[method]?.(options) ?? {}
         calls.push({ plugin, method, options })
-        return answers[plugin]?.[method]?.(options) ?? {}
+        return answer
       },
       nativeCallback: () => 'cb',
     }

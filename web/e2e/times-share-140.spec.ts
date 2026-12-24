@@ -16,7 +16,7 @@ type L = keyof typeof NAMES
 
 async function open(page: Page, lang: L, canShareFiles: boolean) {
   const outside: string[] = []
-  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => (outside.push(r.request().url()), r.abort()))
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => (outside.push(r.request().url()), r.abort()))
   await page.clock.setFixedTime(new Date('2026-12-13T09:00:00Z'))
   await page.addInitScript(
     ([l, name, can]) => {

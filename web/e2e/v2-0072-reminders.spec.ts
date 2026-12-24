@@ -68,8 +68,10 @@ async function asIosApp(page: Page, lang = 'ar') {
     w.Capacitor = {
       PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
       nativePromise: async (plugin: string, method: string, options: unknown) => {
+        // kept once it is answered: what the phone would refuse was never set
+        const answer = answers[plugin]?.[method]?.(options) ?? {}
         calls.push({ plugin, method, options } as Call)
-        return answers[plugin]?.[method]?.(options) ?? {}
+        return answer
       },
       nativeCallback: () => 'cb',
     }

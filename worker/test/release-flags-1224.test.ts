@@ -104,6 +104,11 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
       const top = read(`web/${f}`).replace(/^test\.skip\(\n([\s\S]*?)\n\)/gm, (x) => x.replace(/\n/g, ' ')).split('\n').filter((l) => /^test\.skip\(.*(?:data\/|web\/public|the native build|the page fonts|no built data)/.test(l) && !l.includes('review shots only'))
       if (top.length && f !== 'e2e/v2-0072-first-screen-lock.spec.ts') expect([...data.store, ...data.premium], f).toContain(f)
     }
+    // a spec with only some of its tests skipped for that reason is named too, apart
+    const part = [...run('data-part', 'store'), ...run('data-part', 'premium')]
+    expect(part).toEqual(expect.arrayContaining(['e2e/home-top-talal1216.spec.ts', 'e2e/adhkar-merge-1.3.spec.ts', 'e2e/decisions-1.3.spec.ts', 'e2e/v2-0072-nav-prev.spec.ts']))
+    expect(part).not.toContain('e2e/update-prompt-ink-144.spec.ts')
+    expect(part.filter((f) => [...data.store, ...data.premium].includes(f))).toEqual([])
   })
   it('the specs asked for by name alone, and a name that is no spec refused, never the whole list in its place', () => {
     const only = (names: string, kind = 'dev') => spawnSync('node', ['scripts/gate-specs.mjs', kind, 'store'], { cwd: path.join(ROOT, 'web'), encoding: 'utf8', env: { ...process.env, GATE_ONLY: names } })
