@@ -30,17 +30,23 @@ vi.stubGlobal('__ASK_MOCK__', false) // the build's constant (vite.config.ts def
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
-// The reader as it was and as it is, side by side, each with the sura given to it instead of fetched (an effect the
-// server renderer does not run): the one line of its state replaced, the rest of the file as it stands. Written outside
-// web/src, so no other test that reads the source meets them, and removed after.
+// The reader as it was and as it is, side by side, each with the sura, the mushaf's own text and its tajweed given to it
+// instead of fetched (effects the server renderer does not run): those three lines replaced, the rest of the file as it
+// stands. Written outside web/src, so no other test that reads the source meets them, and removed after.
 const BASE = '096841215'
 const TMP = path.join(ROOT, 'web/.reader1224')
 fs.mkdirSync(TMP, { recursive: true })
 const STATE = "useState<{ key: string; s: SuraResponse | null } | 'error' | null>(null)"
+const MUSHAF = "useUthmaniSura(sura, mushaf, mode === 'mushaf')"
+const TAJWEED = 'useSuraTajweed(sura, colors && uthHafs)'
 const copy = (src: string, as: string) => {
-  expect(src.split(STATE)).toHaveLength(2)
+  for (const line of [STATE, MUSHAF, TAJWEED]) expect(src.split(line), line).toHaveLength(2)
   const dir = path.join(ROOT, 'web/src/quran')
-  const out = src.replace(STATE, 'useState<any>((globalThis as any).__SURA)').replace(/(from |import\(|import )'(\.{1,2}\/[^']+)'/g, (_, k, rel) => `${k}'${path.resolve(dir, rel)}'`)
+  const given = src
+    .replace(STATE, 'useState<any>((globalThis as any).__SURA)')
+    .replace(MUSHAF, "(mode === 'mushaf' ? (globalThis as any).__MUSHAF : undefined)")
+    .replace(TAJWEED, '(colors && uthHafs ? (globalThis as any).__TAJWEED : undefined)')
+  const out = given.replace(/(from |import\(|import )'(\.{1,2}\/[^']+)'/g, (_, k, rel) => `${k}'${path.resolve(dir, rel)}'`)
   fs.writeFileSync(path.join(TMP, as), `import React from 'react'\n${out}`)
 }
 // the base's reader reads the bar that is no longer in Listen.tsx: nothing in its place (it is above the ayat)
@@ -59,7 +65,8 @@ const P = await import('../../web/src/quran/read/places')
 const { READ } = await import('../../web/src/quran/read/strings')
 const { OptionsSheet, ModeSheet, AboutReadingSheet } = await import('../../web/src/quran/read/ReaderParts')
 const { loadPrefs, savePrefs } = await import('../../web/src/quran/prefs')
-const { uthmaniSura, setMushaf } = await import('../../web/src/quran/uthmani')
+const { setMushaf } = await import('../../web/src/quran/uthmani')
+const { setTajweedColors } = await import('../../web/src/quran/tajweed')
 const { SURA_AYAT, pageOf, juzOf } = await import('../../web/src/v2/reading/meta')
 const Before = (await import('../../web/.reader1224/Before')).SuraView
 const After = (await import('../../web/.reader1224/After')).SuraView
@@ -70,55 +77,9 @@ const ctx = (lang: Lang) => ({ lang, t: STRINGS[lang], content: lang, world: nul
 const render = (lang: Lang, node: unknown) => renderToStaticMarkup(h(I18nContext.Provider, { value: ctx(lang) }, node as never))
 
 describe('the ayat are the same', () => {
-  // The full text is on a developer's machine only (CLAUDE.md §7: never in the repository). Without it the same is asked
-  // of made-up words, which the same code draws.
-  const SOURCE = path.join(ROOT, 'data/processed/quran.jsonl')
-  const COMPLEX = (k: string) => path.join(ROOT, `web/public/uthmani/${k}.json`)
-  const full = fs.existsSync(SOURCE) && ['hafs', 'warsh'].every((k) => fs.existsSync(COMPLEX(k)))
-  const rows = full
-    ? fs
-        .readFileSync(SOURCE, 'utf8')
-        .split('\n')
-        .filter((l) => /"sura":(1|2|9),/.test(l))
-        .map((l) => JSON.parse(l) as { sura: number; aya: number; page: number; id: string; text: string; text_en: string })
-    : []
-  const sura = (n: number, upTo = 999) => ({
-    n,
-    name: 'السورة',
-    basmala: n === 1 || n === 9 ? null : 'البسملة',
-    ayat: full
-      ? rows.filter((r) => r.sura === n && r.aya <= upTo).map(({ aya, id, text, page, text_en }) => ({ aya, id, text, page, text_en }))
-      : Array.from({ length: 12 }, (_, i) => ({ aya: i + 1, id: `quran:${n}:${i + 1}`, text: `كَلِمَةٌ ${i} أُخْرَى ۖ وَآخِرُ`, page: 1 + (i >> 2), text_en: `words ${i}` })),
-  })
-  // from the first thing of the text to the last of its ayat, the source lines around it apart (they are the table's)
-  const text = (html: string) => {
-    const at = [html.indexOf('<p class="basmala'), html.indexOf('<div class="mushaf'), html.indexOf('<ol class="ayah-list"')].filter((i) => i >= 0)
-    expect(at.length).toBeGreaterThan(0)
-    const list = html.indexOf('<ol class="ayah-list"')
-    const basmala = /<p class="basmala[^>]*>.*?<\/p>/.exec(html)?.[0] ?? ''
-    const start = list >= 0 ? list : html.indexOf('<div class="mushaf')
-    const close = list >= 0 ? '</ol>' : '</section></div>'
-    const own = html.indexOf('</p></div>', start)
-    const end = list >= 0 || html.includes('<section', start) ? html.indexOf(close, start) + close.length : own + 10
-    return basmala + html.slice(start, end)
-  }
-  const both = async (n: number, lang: Lang, mode: 'mushaf' | 'ayah', key: 'hafs' | 'warsh', upTo?: number) => {
-    store.clear()
-    savePrefs({ mode })
-    vi.stubGlobal('fetch', async (url: string) => {
-      const k = /uthmani\/([a-z]+)\.json/.exec(String(url))?.[1]
-      if (!full || !k) return new Response('', { status: 404 })
-      return new Response(fs.readFileSync(COMPLEX(k), 'utf8'), { headers: { 'content-type': 'application/json' } })
-    })
-    await uthmaniSura(n, key).catch(() => undefined)
-    setMushaf(key)
-    const s = sura(n, upTo)
-    vi.stubGlobal('__SURA', { key: `${n}|${mode === 'ayah' && lang !== 'ar'}|${lang}`, s })
-    const props = { sura: n, onOpen: () => undefined }
-    const [was, is] = [render(lang, h(Before, props)), render(lang, h(After, props))].map(text)
-    return { was, is, ayat: s.ayat.length }
-  }
-  const CASES: [name: string, n: number, lang: Lang, mode: 'mushaf' | 'ayah', key: 'hafs' | 'warsh', upTo?: number][] = [
+  type Key = 'hafs' | 'warsh'
+  type Case = [name: string, n: number, lang: Lang, mode: 'mushaf' | 'ayah', key: Key, upTo?: number]
+  const CASES: Case[] = [
     ['al-Fatiha, the page', 1, 'ar', 'mushaf', 'hafs'],
     ['al-Fatiha, the ayat with their meaning', 1, 'en', 'ayah', 'hafs'],
     ['al-Baqara 1–20, the page', 2, 'ar', 'mushaf', 'hafs', 20],
@@ -128,14 +89,104 @@ describe('the ayat are the same', () => {
     ['al-Fatiha in Warsh', 1, 'ar', 'mushaf', 'warsh'],
     ['al-Baqara in Warsh', 2, 'ar', 'mushaf', 'warsh'],
   ]
-  it.each(CASES)('%s: the same markup as before, letter for letter', async (_, n, lang, mode, key, upTo) => {
-    const { was, is, ayat } = await both(n, lang, mode, key, upTo)
+  const basmala = (n: number) => n !== 1 && n !== 9
+  // from the first thing of the text to the last of its ayat, the source lines around it apart (they are the table's)
+  const text = (html: string) => {
+    const at = [html.indexOf('<p class="basmala'), html.indexOf('<div class="mushaf'), html.indexOf('<ol class="ayah-list"')].filter((i) => i >= 0)
+    expect(at.length).toBeGreaterThan(0)
+    const list = html.indexOf('<ol class="ayah-list"')
+    const head = /<p class="basmala[^>]*>.*?<\/p>/.exec(html)?.[0] ?? ''
+    const start = list >= 0 ? list : html.indexOf('<div class="mushaf')
+    const close = list >= 0 ? '</ol>' : '</section></div>'
+    const own = html.indexOf('</p></div>', start)
+    const end = list >= 0 || html.includes('<section', start) ? html.indexOf(close, start) + close.length : own + 10
+    return head + html.slice(start, end)
+  }
+  /** What is read of a markup, its elements taken away. */
+  const plain = (html: string) => html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ')
+  /** The two readers over the same sura (`s`) and the same mushaf's text (`u`; null: its file is not here), coloured by
+   *  the tajweed where `spans` are given. */
+  type Text = { basmala?: string | null; ayat: unknown[] }
+  const same = ([, n, lang, mode, key]: Case, s: Text, u: Text | null, spans?: Record<string, number[][]>) => {
+    store.clear()
+    savePrefs({ mode })
+    setTajweedColors(!!spans)
+    setMushaf(key)
+    vi.stubGlobal('__SURA', { key: `${n}|${mode === 'ayah' && lang !== 'ar'}|${lang}`, s })
+    vi.stubGlobal('__MUSHAF', u)
+    vi.stubGlobal('__TAJWEED', spans)
+    const props = { sura: n, onOpen: () => undefined }
+    const [was, is] = [render(lang, h(Before, props)), render(lang, h(After, props))].map(text)
     expect(is).toBe(was)
     // and it is the text, not nothing beside nothing
-    expect((is.match(/class="(?:ayah|ayah-own)"/g) ?? []).length).toBeGreaterThanOrEqual(Math.min(ayat, 7))
-    if (full && mode === 'mushaf') expect(is).toContain(`data-mushaf="${key}"`)
-    if (n === 9) expect(is).not.toContain('basmala')
+    expect((is.match(/class="(?:ayah|ayah-own)"/g) ?? []).length).toBeGreaterThanOrEqual(Math.min(s.ayat.length, 7))
+    expect(/data-mushaf="(\w+)"/.exec(is)?.[1]).toBe(mode === 'mushaf' && u ? key : undefined)
+    // the basmala over it where its own text has one (in Warsh's count it is over al-Fatiha, no ayah of it)
+    expect(is.includes('basmala')).toBe(!!(mode === 'mushaf' && u ? u : s).basmala)
+    return is
+  }
+
+  // Made-up words in the shapes of both texts, on every machine: the full text is on a developer's alone (CLAUDE.md §7:
+  // never in the repository), and what only ran there would tell nothing on GitHub.
+  const words = (n: number) => ({
+    n,
+    name: 'السورة',
+    basmala: basmala(n) ? 'البسملة' : null,
+    ayat: Array.from({ length: 12 }, (_, i) => ({ aya: i + 1, id: `quran:${n}:${i + 1}`, text: `كَلِمَةٌ ${i} أُخْرَى ۖ وَآخِرُ`, page: 1 + (i >> 2), text_en: `words ${i}` })),
   })
+  const mushafWords = (n: number) => ({
+    sura: n,
+    title: null,
+    ...(basmala(n) && { basmala: 'البَسمَلة' }),
+    ayat: Array.from({ length: 12 }, (_, i) => ({ aya: i + 1, words: [`كَلِمَةٌ${i}`, 'أُخۡرَىٰۖ', 'وَءَاخِرُهَا۩'], ...(i === 4 && { hizb: true }) })),
+  })
+  it.each(CASES)('%s, in made-up words: the same markup as before, letter for letter', (...c) => {
+    const is = same(c, words(c[1]), mushafWords(c[1]))
+    expect(is).toContain(c[3] === 'mushaf' ? 'أُخۡرَىٰۖ' : 'أُخْرَى ۖ')
+    if (c[3] === 'mushaf') expect(is.match(/۞ /g)).toHaveLength(1)
+  })
+  it.each(CASES.filter((c) => c[3] === 'mushaf'))('%s, while its mushaf’s file is not here: the reading text, the same', (...c) => {
+    expect(same(c, words(c[1]), null)).toContain('أُخْرَى ۖ')
+  })
+  // the page coloured by the tajweed: a colour on a letter of the first word and on two of the second, of every ayah
+  const COLOURED = CASES.filter((c) => c[3] === 'mushaf' && c[4] === 'hafs')
+  const spansOf = (ayat: { aya: number }[]) => Object.fromEntries(ayat.map((a) => [a.aya, [[0, 0, 1, 0], [1, 0, 2, 1]]]))
+  const coloured = (c: Case, s: Text & { ayat: { aya: number }[] }, u: Text) => {
+    const is = same(c, s, u, spansOf(s.ayat))
+    expect(is).toContain('class="tj"')
+    expect(plain(is)).toBe(plain(same(c, s, u))) // and no letter of it other than without its colours
+  }
+  it.each(COLOURED)('%s, coloured by the tajweed, in made-up words: the same markup as before, letter for letter', (...c) => coloured(c, words(c[1]), mushafWords(c[1])))
+
+  const SOURCE = path.join(ROOT, 'data/processed/quran.jsonl')
+  const COMPLEX = (k: Key) => path.join(ROOT, `web/public/uthmani/${k}.json`)
+  const full = fs.existsSync(SOURCE) && fs.existsSync(COMPLEX('hafs')) && fs.existsSync(COMPLEX('warsh'))
+  type Row = { sura: number; aya: number; page: number; id: string; text: string; text_en: string }
+  const rows: Row[] = full
+    ? fs
+        .readFileSync(SOURCE, 'utf8')
+        .split('\n')
+        .filter((l) => /"sura":(1|2|9),/.test(l))
+        .map((l) => JSON.parse(l))
+    : []
+  const file = (k: Key) => JSON.parse(fs.readFileSync(COMPLEX(k), 'utf8')) as { suras: { basmala?: string; ayat: { words: string[] }[] }[] }
+  const mushafs = full ? { hafs: file('hafs'), warsh: file('warsh') } : null
+  const fullSura = (n: number, upTo = 999) => ({ ...words(n), ayat: rows.filter((r) => r.sura === n && r.aya <= upTo).map(({ aya, id, text, page, text_en }) => ({ aya, id, text, page, text_en })) })
+  it.skipIf(!full).each(CASES)('%s, the full text: the same markup as before, letter for letter', (...c) => {
+    const [, n, , mode, key, upTo = 999] = c
+    const s = fullSura(n, upTo)
+    const u = mushafs![key].suras[n - 1]
+    expect(!!u.basmala).toBe(n === 2 || (n === 1 && key === 'warsh'))
+    const drawn = plain(same(c, s, u))
+    // every word of it, in its order (each ayah's words follow each other in what is read of the markup)
+    let from = 0
+    for (const t of mode === 'mushaf' ? u.ayat.slice(0, upTo).map((a) => a.words.join(' ')) : s.ayat.map((a) => a.text)) {
+      const at = drawn.indexOf(t.replace(/\s+/g, ' '), from)
+      expect(at, t.slice(0, 40)).toBeGreaterThanOrEqual(from)
+      from = at + t.length
+    }
+  })
+  it.skipIf(!full).each(COLOURED)('%s, coloured by the tajweed, the full text: the same markup as before, letter for letter', (...c) => coloured(c, fullSura(c[1], c[5]), mushafs!.hafs.suras[c[1] - 1]))
 })
 
 describe('the ayah at the top of the screen', () => {
