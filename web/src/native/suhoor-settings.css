@@ -1,0 +1,12 @@
+/* «منبّه السحور»'s controls (SuhoorSettings.tsx): the settings' own rows and chips; only the minutes' wrap and the space
+ * between the groups are here. Loaded with the controls, never at the first screen. */
+.suhoor-controls {
+  display: grid;
+  gap: 12px;
+}
+.suhoor-min {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 0 10px;
+}
