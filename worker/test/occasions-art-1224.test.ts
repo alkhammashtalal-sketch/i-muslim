@@ -449,6 +449,25 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       if (cut === FOOT_MOST) expect([y('isha') - 9 >= BOX.hy, y('isha') - y('maghrib') >= 20]).toEqual([true, true])
     }
   })
+  it('the sun’s path with a short foot: from sunrise to Maghrib, no corner on the horizon; whole, as the board’s', async () => {
+    const { heroFoot } = await import('../../web/src/v2/home/mihrab/Hero')
+    const { BOX, pathOf, U0, U1, xy } = await import('../../web/src/v2/home/mihrab/sunpath')
+    const ends = (d: string) => (d.match(/-?\d+(?:\.\d+)?/g) ?? []).map(Number)
+    const short = ends(pathOf(U0, U1, heroFoot(76)).d)
+    // its two ends on the horizon, at sunrise and at Maghrib, and nothing of it under
+    expect([short[0], short[1]].map((v, i) => Math.abs(v - xy(0.14)[i]) < 0.1)).toEqual([true, true])
+    expect(Math.abs(short.at(-1)! - BOX.hy)).toBeLessThan(0.1)
+    expect(Math.max(...short.filter((_, i) => i % 2))).toBeLessThanOrEqual(BOX.hy + 0.1)
+    // before sunrise nothing is behind the sun
+    expect(pathOf(U0, 0.1, heroFoot(76))).toEqual({ d: '', length: 0 })
+    expect(pathOf(U0, U1, heroFoot(0)).d).toBe(pathOf(U0, U1).d)
+  })
+  it('the Ramadan page’s arch: its two shoulders the same (the right one was straight)', async () => {
+    const { archOf } = await import('../../web/src/v2/occasions-art/RamadanMihrab')
+    const { edgeAt } = await import('../../web/src/v2/occasions-art/model')
+    const edge = edgeAt(archOf(318))
+    for (let x = 8; x <= 171; x += 1) expect(Math.abs(edge(x) - edge(342 - x)), `at ${x}`).toBeLessThan(0.6)
+  })
   it('a day with the next occasion’s line: the next prayer’s line eight points over the bar on every phone; on a short one, where it cannot be, the occasion’s', async () => {
     const { footFor, FOOT_MOST, WHEN_UNDER, whenSize } = await import('../../web/src/v2/home/mihrab/foot')
     // a tall phone: what the line lacks with its eight points; nothing where it has them; never more than the most

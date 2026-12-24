@@ -57,6 +57,13 @@ export const xy = (u: number, b: Box = BOX): [number, number] => {
 
 /** gen4 sp_path: the path from u0 to u1 in 120 steps, and its length. */
 export function pathOf(u0: number, u1: number, b: Box = BOX, n = 120): { d: string; length: number } {
+  // where the hero's foot is short the ends would run flat along the horizon, a corner in the line: it is drawn from sunrise to
+  // Maghrib, Fajr's and Isha's marks where they stand (the art critic, 24 December)
+  if ((b.dip ?? 1) < 0.5) {
+    u0 = Math.max(u0, U_ANCHOR.sunrise)
+    u1 = Math.min(u1, U_ANCHOR.maghrib)
+    if (u1 <= u0) return { d: '', length: 0 }
+  }
   const pts = Array.from({ length: n + 1 }, (_, i) => xy(u0 + ((u1 - u0) * i) / n, b))
   let length = 0
   for (let i = 1; i < pts.length; i++) length += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1])
