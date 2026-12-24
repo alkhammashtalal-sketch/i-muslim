@@ -246,6 +246,24 @@ const apart = (page: Page, a: string, b: string) =>
     },
     [a, b],
   )
+/** The night's sky is painted, its lapis and its stars, which come after the ayat (until then the ground is one colour):
+ *  the colours in the margin beside the text, where nothing is written. */
+async function skyPainted(page: Page) {
+  await expect(page.locator('.rdr-stars svg circle').first()).toBeAttached()
+  await expect
+    .poll(async () => {
+      const b = (await page.screenshot({ clip: { x: 0, y: 200, width: 6, height: 240 }, animations: 'disabled' })).toString('base64')
+      return page.evaluate(async (x) => {
+        const im = new Image()
+        im.src = `data:image/png;base64,${x}`
+        await im.decode()
+        const g = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height }).getContext('2d')!
+        g.drawImage(im, 0, 0)
+        return new Set(new Uint32Array(g.getImageData(0, 0, im.width, im.height).data.buffer)).size
+      }, b)
+    })
+    .toBeGreaterThan(60)
+}
 /** Read down 300 and then 800 px, the ground behind the clock is as it was at rest. */
 async function stillTop(page: Page, what: string) {
   const rest = await strip(page)
@@ -372,7 +390,7 @@ test.describe('the first ayah shows without scrolling', () => {
         await page.clock.setFixedTime(new Date(`2026-12-24T${NIGHT}:00+03:00`))
         await go(page, `/quran/2?lang=${lang}`)
         await expect(page.locator('.sura')).toHaveAttribute('data-light', 'night')
-        await expect(page.locator('.rdr-stars svg circle').first()).toBeAttached()
+        await skyPainted(page)
         await shot(page, `open-${name}-${lang}-night`)
       })
 })
@@ -788,6 +806,7 @@ test.describe('the look', () => {
   test('the ground behind the clock never changes: at rest, after 300 and after 800 px, day and night', async ({ page }) => {
     for (const at of [NOON, '17:20', NIGHT]) {
       await open(page, '/quran/2', { at })
+      if (at === NIGHT) await skyPainted(page)
       await stillTop(page, at)
       await shot(page, `scrolled-${at.replace(':', '')}`)
       await readOn(page, -60)
@@ -848,12 +867,14 @@ test.describe('in WebKit, the iPhone’s engine', () => {
         await open(page, '/quran/2', { lang, size, at: lang === 'en' ? NIGHT : NOON })
         await firstAyahWhole(page)
         await noSideScroll(page)
+        if (lang === 'en') await skyPainted(page)
         await shot(page, `wk-open-${name}-${lang}-${lang === 'en' ? 'night' : 'day'}`)
       }
   })
   inWebKit('the ground behind the clock never changes, day and night; the bars away and back', async (page) => {
     for (const at of [NOON, NIGHT]) {
       await open(page, '/quran/2', { at })
+      if (at === NIGHT) await skyPainted(page)
       await stillTop(page, at)
       expect(await hidden(page)).toBe(true)
       await shot(page, `wk-away-${at === NOON ? 'day' : 'night'}`)
