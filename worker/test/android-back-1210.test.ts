@@ -37,7 +37,7 @@ class Page {
   welcome = false
   answer = false
   /** What covers the page and is no <dialog>, the last on top: its own Esc closes it (the sky, the builder, the focus). */
-  over: { name: string; keys: string[] }[] = []
+  over: { name: string; keys: string[]; back?: string; arrow?: () => void }[] = []
   get url() {
     return this.stack[this.i]
   }
@@ -112,6 +112,8 @@ beforeEach(() => {
         ? page.sheets.filter((s) => s.open)
         : sel === '[data-back]'
           ? page.over.map((o) => ({
+              dataset: { back: o.back ?? 'true' },
+              querySelector: (q: string) => (q === o.back ? { click: () => o.arrow?.() } : null),
               dispatchEvent: (e: KeyboardEvent) => {
                 o.keys.push(e.key)
                 if (e.type === 'keydown' && e.key === 'Escape' && e.bubbles) page.over = page.over.filter((x) => x !== o)
@@ -196,6 +198,23 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     expect(page.url).toBe('/today/tasbih')
     page.back()
     expect(page.url).toBe('/')
+  })
+
+  it('the builder past its first step goes back one step, as its own arrow does, and closes from the first', () => {
+    let step = 2
+    const b: (typeof page.over)[number] = { name: 'builder', keys: [], back: '.bd-back', arrow: () => ((step -= 1), step === 0 && (b.back = 'true')) }
+    page.over = [b]
+    page.back()
+    expect([step, page.over.length]).toEqual([1, 1])
+    page.back()
+    expect([step, page.over.length, b.keys.length]).toEqual([0, 1, 0])
+    page.back()
+    expect(page.over).toEqual([])
+    expect(cap.minimized).toBe(0)
+    // the mark names the arrow only while it means one step: not with one of its two questions open, nor at «صفحتك جاهزة»
+    const src = fs.readFileSync(path.join(WEB, 'src/v2/home/builder/Builder.tsx'), 'utf8')
+    expect(src).toContain("data-back={step > 0 && step < total && !ask && !editing ? '.bd-back' : true}")
+    expect(src).toContain('className="bd-back" onClick={() => (step === 0 || step === total ? onClose() : setStep(step - 1))}')
   })
 
   it('a sheet opened over the builder closes before it', () => {

@@ -113,7 +113,7 @@ export default function Builder({ settings, update, page, onClose, onDone }: Pro
   const id = STEPS[step] as StepId | undefined
   const total = STEPS.length
   return (
-    <div ref={root} className="bd-root" dir={dir} role="dialog" data-back aria-modal="true" aria-labelledby="bd-title" tabIndex={-1} data-testid="builder" data-step={id ?? 'ready'}>
+    <div ref={root} className="bd-root" dir={dir} role="dialog" data-back={step > 0 && step < total && !ask && !editing ? '.bd-back' : true} aria-modal="true" aria-labelledby="bd-title" tabIndex={-1} data-testid="builder" data-step={id ?? 'ready'}>
       <ThumbFactory page={page} />
       <header className="bd-top">
         <div className="bd-bar">

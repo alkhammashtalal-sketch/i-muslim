@@ -31,6 +31,9 @@ export function installAndroidBack(): () => void {
       return
     }
     const over = [...document.querySelectorAll<HTMLElement>('[data-back]')].pop()
+    // a layer of several steps names its own arrow in the mark (the builder past its first step): the button does as it
+    const arrow = over?.dataset?.back?.startsWith('.') ? over.querySelector<HTMLElement>(over.dataset.back) : null
+    if (arrow) return arrow.click()
     if (over) return void over.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }))
     if (document.querySelector('.wl')) return void App.minimizeApp()
     if (location.hash) {
