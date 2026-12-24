@@ -11,11 +11,15 @@ import { SalafCardView } from './SalafCard'
 import { SALAF_TITLE, SalafShareSheet } from './SalafShare'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { salafDeck } from '../../cards/decks'
+import { InStyle } from '../../in-style'
 
 // The premium design (relay/w1/topics/empty-screens-premium.md B9 item 1), in a build with VITE_POLISH_EMPTY=on only:
 // the day's saying and the whole list, also where the path names no saying (polish/empty/SalafPremium.tsx). Off, the
 // branch is dead code and its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts).
 const Premium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/empty/SalafPremium')) : null
+// The same page in «حبر» (theme/salaf/SalafInk.tsx, the approved board all-pages-1224/screens/salaf.png), beside it in a build
+// with VITE_THEME_INK=on as well; in any other it is null (v2/in-style.tsx).
+const SalafInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/salaf/SalafInk')) : null
 
 export const salafOfPath = (path: string) => {
   const m = path.match(/^\/today\/salaf\/(\d{1,3})(?:\/share)?\/?$/)
@@ -23,12 +27,14 @@ export const salafOfPath = (path: string) => {
 }
 
 export function SalafPage() {
-  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Premium) {
+    const page = (
       <Suspense fallback={null}>
         <Premium />
       </Suspense>
     )
+    return SalafInk ? <InStyle ink={<SalafInk />} ornate={page} /> : page
+  }
   return <SalafPageBefore />
 }
 
