@@ -14,6 +14,7 @@ import { openToday, Screen } from '../Screen'
 import { FAST } from '../strings-fasting'
 import { TODAY } from '../strings-today'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
+import { ShareHadith } from '../ShareHadith'
 import '../tools.css'
 import './reminders.css'
 
@@ -23,7 +24,7 @@ const quoteOf = (o: Occasion, id: string) => {
   return f && f.id === id ? [f.quote.ar] : []
 }
 
-function OneHadith({ o, id }: { o: Occasion; id: string }) {
+function OneHadith({ o, id, title }: { o: Occasion; id: string; title: string }) {
   const { content } = useI18n()
   const [h, setH] = useState<ToolHadith | 'loading' | 'error'>('loading')
   const load = useCallback(() => {
@@ -37,6 +38,8 @@ function OneHadith({ o, id }: { o: Occasion; id: string }) {
     <div data-testid={`occasion-hadith-${id}`}>
       <HadithTitle h={h} />
       <HadithBlock h={h} trGrade />
+      {/* «شارك كبطاقة» (all-pages-1224 §3): the page's hadith under the occasion's name */}
+      <ShareHadith h={h} title={title} trGrade />
     </div>
   )
 }
@@ -51,7 +54,7 @@ export function OccasionPage({ id }: { id: OccasionId }) {
       <section className="tool-card pad" data-testid="occasion-page" aria-label={title}>
         <p className="tool-note">{FAST[lang].sighting}</p>
         {o.hadiths.map((x) => (
-          <OneHadith key={x.id} o={o} id={x.id} />
+          <OneHadith key={x.id} o={o} id={x.id} title={title} />
         ))}
         <p className="reminder-go">
           <button type="button" className="tool-btn" onClick={() => openToday('/today/calendar')}>

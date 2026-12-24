@@ -15,6 +15,9 @@ import { namePath } from '../names/name-day-api'
 import { openToday, Screen } from '../Screen'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
 import { NameGloss, useNamesI18n } from '../names/NameGloss'
+import { ShareAsCard } from '../../cards/ShareAsCard'
+import { shareable } from '../../cards/shareable'
+import { ShareHadith } from '../ShareHadith'
 import '../tools.css'
 import './reminders.css'
 
@@ -108,6 +111,10 @@ function OptionalReminderPage() {
                 </p>
               </div>
             </details>
+            {/* «شارك كبطاقة» (all-pages-1224 §3): the hadith whole */}
+            {shareable({ grade: FRIDAY_EVIDENCE.friday.gradeAr }) && (
+              <ShareAsCard testId="friday-cards" make={async () => (await import('../../cards/decks')).fridayDeck(FRIDAY_EVIDENCE!.friday, fridaySource(FRIDAY_EVIDENCE!.friday), lang, title)} />
+            )}
           </div>
         )}
         {id &&
@@ -119,6 +126,8 @@ function OptionalReminderPage() {
             <div data-testid="reminder-hadith">
               <HadithTitle h={h} />
               <HadithBlock h={h} />
+              {/* «شارك كبطاقة» (all-pages-1224 §3) */}
+              <ShareHadith h={h} title={title} />
             </div>
           ))}
         <p className="reminder-go">
