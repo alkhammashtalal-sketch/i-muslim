@@ -44,6 +44,8 @@ enum SuhoorPlanCore {
         var hijriUrl: String? = nil
         /// The server's «ramadan» switch the page read with the offset; nil: on.
         var ramadanOn: Bool? = nil
+        /// The place's time zone (suhoor.ts SuhoorNative): an Eid announced for it takes its day's alarm away.
+        var zone: String? = nil
     }
 
     static let key = "muslim.suhoor.v1"
@@ -94,10 +96,12 @@ enum SuhoorPlanCore {
         guard let s = s, s.on, max > 0 else { return [] }
         let g = global ?? currentGlobal(s, d)
         let ramadanOn = currentRamadanOn(s, d)
+        let eids = currentEids(d)
         var seen = Set<String>()
         var out: [Slot] = []
         for slot in s.slots.sorted(by: { $0.at < $1.at }) where slot.at > now + leadMs && slot.at < slot.fajr && !seen.contains(slot.day)
-            && (g == nil || slot.globals == nil || slot.globals!.contains(g!)) && (ramadanOn || slot.ramadan != true) {
+            && (g == nil || slot.globals == nil || slot.globals!.contains(g!)) && (ramadanOn || slot.ramadan != true)
+            && !offByEid(slot, eids) {
             seen.insert(slot.day)
             out.append(slot)
             if out.count >= max { break }
@@ -198,10 +202,13 @@ enum SuhoorPlanCore {
         return s?.ramadanOn ?? true
     }
     /// /api/config/hijri's answer: false when `occasions.ramadan.on` is false, true for any other well-formed answer
-    /// (no `occasions`: an older server, on), nil when the answer is not well formed (then nothing changes).
+    /// (no `occasions`: an older server, on), nil when the answer is not well formed (then nothing changes). An answer
+    /// whose offset is missing or spoilt still has its `occasions`: a switch turned off always arrives (store.ts).
     static func parseRamadanOn(_ data: Data) -> Bool? {
-        guard parseGlobal(data) != nil, let o = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return nil }
-        let r = (o["occasions"] as? [String: Any])?["ramadan"] as? [String: Any]
+        guard let o = try? JSONSerialization.jsonObject(with: data) as? [String: Any] else { return nil }
+        let occasions = o["occasions"] as? [String: Any]
+        guard occasions != nil || parseGlobal(data) != nil else { return nil }
+        let r = occasions?["ramadan"] as? [String: Any]
         return (r?["on"] as? Bool) != false
     }
     /// Keep a switch read, by keepGlobal's rule: an older read never replaces a newer one, one without a time never one with.
@@ -213,6 +220,59 @@ enum SuhoorPlanCore {
         d.set(b, forKey: ramadanOnKey)
         if let at = at { d.set(at, forKey: ramadanOnAtKey) }
     }
+    // MARK: the two Eids, announced by the server and never computed (occasions/engine.ts, occasions/eid-rule.ts)
+
+    /// The civil days announced to this person, «2027-03-09»; nil: not announced.
+    struct Eids: Codable, Equatable {
+        var fitr: String? = nil
+        var adha: String? = nil
+    }
+    static let eidsKey = "muslim.occasions.eids"
+    static let eidsAtKey = "muslim.occasions.eids.at"
+    static func currentEids(_ d: UserDefaults = .standard) -> Eids {
+        guard let data = d.data(forKey: eidsKey), let e = try? JSONDecoder().decode(Eids.self, from: data) else { return Eids() }
+        return e
+    }
+    /// The zones the person is known by: the place's, as the page gave it, and the phone's own.
+    static func ownZones(_ s: Saved?, phone: String = TimeZone.current.identifier) -> [String] {
+        [s?.zone, phone].compactMap { $0 }
+    }
+    /// /api/config/hijri's answer: an Eid with `on` true, a real day, and every zone of the person among its zones (the
+    /// Kingdom's alone when it names none); nil when the answer has no `occasions` (then nothing changes).
+    static func parseEids(_ data: Data, zones own: [String]) -> Eids? {
+        guard let o = try? JSONSerialization.jsonObject(with: data) as? [String: Any], let all = o["occasions"] as? [String: Any] else { return nil }
+        func day(_ key: String) -> String? {
+            guard let e = all[key] as? [String: Any], (e["on"] as? Bool) == true, let date = e["date"] as? String, addDays(date, 0) == date else { return nil }
+            let zones = e["zones"] == nil ? ["Asia/Riyadh"] : (e["zones"] as? [Any] ?? []).compactMap { $0 as? String }
+            return !own.isEmpty && own.allSatisfy(zones.contains) ? date : nil
+        }
+        return Eids(fitr: day("eidFitr"), adha: day("eidAdha"))
+    }
+    /// Keep the Eids read, by keepGlobal's rule: an older read never replaces a newer one.
+    static func keepEids(_ e: Eids?, at: Double, _ d: UserDefaults = .standard) {
+        guard let e = e, let data = try? JSONEncoder().encode(e) else { return }
+        if let had = d.object(forKey: eidsAtKey) as? Double, at < had { return }
+        d.set(data, forKey: eidsKey)
+        d.set(at, forKey: eidsAtKey)
+    }
+    /// The civil day `k` days after «2027-03-09», or nil for what is no real day.
+    static func addDays(_ day: String, _ k: Int) -> String? {
+        let p = day.split(separator: "-").compactMap { Int($0) }
+        guard day.count == 10, p.count == 3 else { return nil }
+        var c = Calendar(identifier: .gregorian)
+        c.timeZone = TimeZone(secondsFromGMT: 0)!
+        guard let t = c.date(from: DateComponents(year: p[0], month: p[1], day: p[2])), let u = c.date(byAdding: .day, value: k, to: t) else { return nil }
+        let x = c.dateComponents([.year, .month, .day], from: u)
+        return String(format: "%04d-%02d-%02d", x.year!, x.month!, x.day!)
+    }
+    /// No suhoor before the day of an Eid announced or the three days of Tashreeq after the Adha; and no Ramadan day from
+    /// the day of the Fitr on (the calendar may still count one).
+    static func offByEid(_ slot: Slot, _ e: Eids) -> Bool {
+        if let f = e.fitr, slot.day == f || (slot.ramadan == true && slot.day > f && slot.day <= (addDays(f, 40) ?? f)) { return true }
+        if let a = e.adha, let last = addDays(a, 3), slot.day >= a && slot.day <= last { return true }
+        return false
+    }
+
     /// Before iOS 26 (the suhoor as notifications): the pending ones to take away while «ramadan» is off, those the page
     /// marked a Ramadan day (notify.ts `extra.ramadan`).
     static func dropRamadan(_ pending: [(id: String, kind: String, ramadan: Bool)], on: Bool) -> [String] {

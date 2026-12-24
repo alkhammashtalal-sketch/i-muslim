@@ -83,13 +83,18 @@ public final class SuhoorRules {
 
     /** As above, without the Ramadan days while the server's «ramadan» is off (occasions-148 review). */
     public static List<Slot> wanted(boolean on, List<Slot> slots, long now, int max, int global, boolean ramadanOn) {
+        return wanted(on, slots, now, max, global, ramadanOn, Eids.NONE);
+    }
+
+    /** As above, without the day of an Eid the server announced, Tashreeq, or a Ramadan day after the Fitr (offByEid). */
+    public static List<Slot> wanted(boolean on, List<Slot> slots, long now, int max, int global, boolean ramadanOn, Eids eids) {
         List<Slot> out = new ArrayList<>();
         if (!on || slots == null || max <= 0) return out;
         List<Slot> sorted = new ArrayList<>(slots);
         Collections.sort(sorted, (a, b) -> Long.compare(a.at, b.at));
         Set<String> seen = new HashSet<>();
         for (Slot s : sorted) {
-            if (s.at <= now + LEAD_MS || s.at >= s.fajr || seen.contains(s.day) || !s.under(global) || (s.ramadan && !ramadanOn)) continue;
+            if (s.at <= now + LEAD_MS || s.at >= s.fajr || seen.contains(s.day) || !s.under(global) || (s.ramadan && !ramadanOn) || offByEid(s, eids)) continue;
             seen.add(s.day);
             out.add(s);
             if (out.size() >= max) break;
@@ -131,12 +136,85 @@ public final class SuhoorRules {
 
     /** The server's «ramadan» switch in /api/config/hijri's answer: 0 when `occasions.ramadan.on` is false, 1 for any
      *  other well-formed answer (no `occasions`: an older server, on), -1 when it is not well formed (nothing changes).
-     *  Plain text, as parseGlobal. */
+     *  An answer whose offset is missing or spoilt still has its `occasions`: a switch turned off always arrives
+     *  (store.ts). Plain text, as parseGlobal. */
     public static int parseRamadanOn(String body) {
-        if (parseGlobal(body) == NO_GLOBAL) return -1;
+        if (parseGlobal(body) == NO_GLOBAL && !hasOccasions(body)) return -1;
         java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"ramadan\"\\s*:\\s*\\{([^{}]*)\\}").matcher(body);
         if (m.find() && m.group(1).matches("(?s).*\"on\"\\s*:\\s*false.*")) return 0;
         return 1;
+    }
+
+    /** Whether the answer is an object with its `occasions` object, whole (it ends as an object does). */
+    static boolean hasOccasions(String body) {
+        return body != null && body.trim().startsWith("{") && body.trim().endsWith("}")
+            && java.util.regex.Pattern.compile("\"occasions\"\\s*:\\s*\\{").matcher(body).find();
+    }
+
+    /** The two Eids announced to this person by the server, never computed (occasions/engine.ts, occasions/eid-rule.ts):
+     *  civil days «2027-03-09»; null: not announced. */
+    public static final class Eids {
+        public static final Eids NONE = new Eids(null, null);
+        public final String fitr;
+        public final String adha;
+
+        public Eids(String fitr, String adha) {
+            this.fitr = fitr == null || fitr.isEmpty() ? null : fitr;
+            this.adha = adha == null || adha.isEmpty() ? null : adha;
+        }
+    }
+
+    /** /api/config/hijri's answer: an Eid with `on` true, a real day, and every zone of the person among its zones (the
+     *  Kingdom's alone when it names none); null when the answer has no `occasions` (nothing changes). */
+    public static Eids parseEids(String body, String... own) {
+        if (!hasOccasions(body)) return null;
+        return new Eids(eidDay(body, "eidFitr", own), eidDay(body, "eidAdha", own));
+    }
+
+    private static String eidDay(String body, String key, String[] own) {
+        java.util.regex.Matcher m = java.util.regex.Pattern.compile("\"" + key + "\"\\s*:\\s*\\{([^{}]*)\\}").matcher(body);
+        if (!m.find()) return null;
+        String e = m.group(1);
+        if (!e.matches("(?s).*\"on\"\\s*:\\s*true\\b.*")) return null;
+        java.util.regex.Matcher d = java.util.regex.Pattern.compile("\"date\"\\s*:\\s*\"(\\d{4}-\\d{2}-\\d{2})\"").matcher(e);
+        if (!d.find() || !d.group(1).equals(addDays(d.group(1), 0))) return null;
+        Set<String> zones = new HashSet<>();
+        if (e.contains("\"zones\"")) {
+            java.util.regex.Matcher z = java.util.regex.Pattern.compile("\"zones\"\\s*:\\s*\\[([^\\]]*)\\]").matcher(e);
+            if (z.find()) {
+                java.util.regex.Matcher one = java.util.regex.Pattern.compile("\"([^\"]+)\"").matcher(z.group(1));
+                while (one.find()) zones.add(one.group(1));
+            }
+        } else zones.add("Asia/Riyadh");
+        int known = 0;
+        for (String o : own) {
+            if (o == null || o.isEmpty()) continue;
+            known++;
+            if (!zones.contains(o)) return null;
+        }
+        return known == 0 ? null : d.group(1);
+    }
+
+    /** The civil day `k` days after «2027-03-09», or null for what is no real day. */
+    static String addDays(String day, int k) {
+        try {
+            int y = Integer.parseInt(day.substring(0, 4)), m = Integer.parseInt(day.substring(5, 7)), d = Integer.parseInt(day.substring(8, 10));
+            java.util.GregorianCalendar c = new java.util.GregorianCalendar(java.util.TimeZone.getTimeZone("UTC"), java.util.Locale.ROOT);
+            c.clear();
+            c.set(y, m - 1, d);
+            c.add(java.util.Calendar.DAY_OF_MONTH, k);
+            return String.format(java.util.Locale.ROOT, "%04d-%02d-%02d", c.get(java.util.Calendar.YEAR), c.get(java.util.Calendar.MONTH) + 1, c.get(java.util.Calendar.DAY_OF_MONTH));
+        } catch (RuntimeException e) {
+            return null;
+        }
+    }
+
+    /** No suhoor before the day of an Eid announced or the three days of Tashreeq after the Adha; and no Ramadan day from
+     *  the day of the Fitr on (the calendar may still count one). */
+    static boolean offByEid(Slot s, Eids e) {
+        if (e == null || s.day == null) return false;
+        if (e.fitr != null && (s.day.equals(e.fitr) || (s.ramadan && s.day.compareTo(e.fitr) > 0 && s.day.compareTo(String.valueOf(addDays(e.fitr, 40))) <= 0))) return true;
+        return e.adha != null && s.day.compareTo(e.adha) >= 0 && s.day.compareTo(String.valueOf(addDays(e.adha, 3))) <= 0;
     }
 
     /** No goal «منبّه» within this of a suhoor alarm (suhoor.ts SUHOOR_GOAL_APART_MS; GoalActionsCore.swift `apart`). */

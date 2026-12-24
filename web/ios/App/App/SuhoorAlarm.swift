@@ -212,7 +212,13 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
                                     title: word("title", old?.title ?? "السحور"), stop: word("stop", old?.stop ?? "إيقاف"),
                                     snooze: word("snooze", old?.snooze ?? "غفوة"), channel: word("channel", old?.channel ?? "منبّه السحور"), slots: slots,
                                     global: call.getInt("global"), hijriUrl: url.hasPrefix("https://") || url.hasPrefix("http://") ? url : old?.hijriUrl,
-                                    ramadanOn: call.getBool("ramadanOn"))
+                                    ramadanOn: call.getBool("ramadanOn"), zone: call.getString("zone") ?? old?.zone)
+    }
+
+    /// The Eids the page read with the offset (suhoor.ts SuhoorNative `eids`): announced, called off or moved.
+    static func keepEids(from call: CAPPluginCall) {
+        guard let o = call.getObject("eids"), let at = call.getDouble("globalAt") else { return }
+        SuhoorPlanCore.keepEids(SuhoorPlanCore.Eids(fitr: o["fitr"] as? String, adha: o["adha"] as? String), at: at)
     }
 
     @objc func available(_ call: CAPPluginCall) {
@@ -237,6 +243,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
         SuhoorPlanCore.save(s)
         SuhoorPlanCore.keepGlobal(s.global, at: call.getDouble("globalAt"))
         SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: call.getDouble("globalAt"))
+        Self.keepEids(from: call)
         #if canImport(AlarmKit)
         if #available(iOS 26.0, *) {
             Task {
@@ -270,6 +277,7 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
                 SuhoorPlanCore.save(s)
                 SuhoorPlanCore.keepGlobal(s.global, at: call.getDouble("globalAt"))
                 SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: call.getDouble("globalAt"))
+        Self.keepEids(from: call)
                 let r = await AdhanAlarmScheduler.renew()
                 MuslimBackground.schedule()
                 call.resolve(["ok": true, "scheduled": r.suhoor?.scheduled ?? 0])
@@ -288,14 +296,20 @@ enum SuhoorGlobalOffset {
         guard let s = SuhoorPlanCore.load(), s.on, let str = s.hijriUrl, let url = URL(string: str) else { return }
         var r = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 10)
         r.httpMethod = "GET"
-        guard let (data, res) = try? await URLSession.shared.data(for: r), (res as? HTTPURLResponse)?.statusCode == 200,
-              let n = SuhoorPlanCore.parseGlobal(data) else {
+        guard let (data, res) = try? await URLSession.shared.data(for: r), (res as? HTTPURLResponse)?.statusCode == 200 else {
             AlertLogStore.event("suhoor hijri offset: not read, kept \(SuhoorPlanCore.currentGlobal(s).map(String.init) ?? "none")")
             return
         }
-        if n != SuhoorPlanCore.currentGlobal(s) { AlertLogStore.event("suhoor hijri offset: \(n)") }
+        // An answer whose offset is missing or spoilt leaves the offset as it was; its switches and its Eids still stand.
+        let n = SuhoorPlanCore.parseGlobal(data)
+        if n == nil { AlertLogStore.event("suhoor hijri offset: not well formed, kept") }
+        else if n != SuhoorPlanCore.currentGlobal(s) { AlertLogStore.event("suhoor hijri offset: \(n!)") }
         let now = Date().timeIntervalSince1970 * 1000
         SuhoorPlanCore.keepGlobal(n, at: now)
+        // An Eid announced: no suhoor rings before its day (occasions/eid-rule.ts); the renewal after this drops it.
+        let eids = SuhoorPlanCore.parseEids(data, zones: SuhoorPlanCore.ownZones(s))
+        if let e = eids, e != SuhoorPlanCore.currentEids() { AlertLogStore.event("suhoor eids: \(e.fitr ?? "-") \(e.adha ?? "-")") }
+        SuhoorPlanCore.keepEids(eids, at: now)
         // The server's «ramadan» switch from the same answer (occasions-148 review): the alarms' renewal after this drops
         // the Ramadan days while it is off; before iOS 26 the pending Ramadan suhoor notifications go now.
         let was = SuhoorPlanCore.currentRamadanOn(s)
