@@ -887,3 +887,39 @@ test('19. no star of the night within 10 points of a letter, in both looks, on a
   if (!ONLY.length) expect(stars.ornate, 'and in «مزخرف»').toBeGreaterThan(20)
   expect([...new Set(bad)]).toEqual([])
 })
+
+/** The lines of a page where «·» or «✦» stands beside a number, or between two of them (a drawn star read as one). */
+const parted = (page: Page) =>
+  page.evaluate(() => {
+    const out: string[] = []
+    const D = '[\u0660-\u0669\u06f0-\u06f9]'
+    const wrong = new RegExp(`${D}[^\\n]*[·✦][^\\n]*${D}|${D}\\s*[·✦]|[·✦]\\s*${D}`)
+    const seen = new Set<Element>()
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      let e = n.parentElement
+      if (!e || e.closest('script, style, .v2-nav') || !e.checkVisibility()) continue
+      while (e && /^(inline|contents)$/.test(getComputedStyle(e).display)) e = e.parentElement
+      if (!e || seen.has(e)) continue
+      seen.add(e)
+      const copy = e.cloneNode(true) as HTMLElement
+      for (const x of copy.querySelectorAll('svg')) x.replaceWith(/star|sep/.test(x.getAttribute('class') ?? '') ? '✦' : '')
+      const line = (copy.textContent ?? '').replace(/[\s\u00a0\u202f]+/g, ' ').trim()
+      if (line.length < 160 && wrong.test(line)) out.push(line)
+    }
+    return [...new Set(out)]
+  })
+test('20. in the languages of the Arabic letter no «·» and no «✦» beside a number: they read as a zero and a plus', async ({ page }) => {
+  const bad: string[] = []
+  for (const lang of ['ar', 'ur', 'fa'])
+    for (const style of ['ink', 'ornate'] as const)
+      for (const x of shown) {
+        await open(page, x, { style, lang })
+        for (const l of await parted(page)) bad.push(`${x.key} ${lang} ${style}: ${l}`)
+      }
+  if (process.env.INK_SCREENS_OUT) {
+    fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
+    fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'separators.txt'), `${bad.join('\n')}\n`)
+  }
+  expect(bad).toEqual([])
+})

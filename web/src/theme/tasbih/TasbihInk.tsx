@@ -34,6 +34,7 @@ import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkPag
 import { TASBIH_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './tasbih-ink.css'
+import { countSepOf } from '../../v2/daily/arabic-marks'
 
 const DRAW = { tasbih: (v: TasbihView) => <Drawn v={v} /> }
 
@@ -266,7 +267,9 @@ export function Drawn({ v }: { v: TasbihView }) {
                 </section>
               )}
               <p className="sb-total">
-                <span>{s.todayTotal}</span> · <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
+                <span>{s.todayTotal}</span>
+                {countSepOf(lang)}
+                <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
               </p>
               {platform() === 'ios' && (
                 <div className="sb-lock">

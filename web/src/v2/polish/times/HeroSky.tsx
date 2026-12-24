@@ -16,8 +16,8 @@ import { BOARD, crescentD, keepClear, nightStars, openingAt, pathD, pathPoint, s
 import moon from './art/ms-moon.png'
 import sun from './art/ms-sun.png'
 
-/** The card's line: the time, «in …», and whether the separator is the drawn star (Arabic-script digits) or «·». */
-export type HeroLine = { at: string; until: string; star: boolean }
+/** The card's line: the time, «in …», and what parts the two numbers (arabic-marks.ts countSepOf). */
+export type HeroLine = { at: string; until: string; sep: string }
 type Props = { sky: Sky; rtl: boolean; label: string; name: string; line: HeroLine; testId?: string }
 
 const ms = (d: Date) => d.getTime()
@@ -150,16 +150,7 @@ export function HeroSky({ sky, rtl, label, name, line, testId = 'times-hero' }: 
         </p>
         <p className="tp-hero-line" data-testid="times-hero-line">
           {line.at}
-          {line.star ? (
-            <>
-              <svg className="tp-hero-sep" viewBox="0 0 10 10" aria-hidden="true" focusable="false">
-                <path d="M5 0 6.1 3.9 10 5 6.1 6.1 5 10 3.9 6.1 0 5 3.9 3.9Z" fill="currentColor" />
-              </svg>
-              <span className="sr-only">، </span>
-            </>
-          ) : (
-            ' · '
-          )}
+          {line.sep}
           {line.until}
         </p>
       </div>

@@ -37,6 +37,7 @@ import { InkChevron, InkDivider, InkFramed, InkIconButton, InkList, InkPage, Ink
 import { CALENDAR_FRAMES } from './frames'
 import { longDate, upcomingWords, whenOf } from './words'
 import './calendar-ink.css'
+import { countSepOf } from '../../v2/daily/arabic-marks'
 
 const DRAW = { calendar: (p: CalendarPage) => <Drawn p={p} /> }
 
@@ -101,7 +102,9 @@ export function Drawn({ p }: { p: CalendarPage }) {
           <div className="cl-title">
             <h2 data-testid="cl-name">{p.monthName}</h2>
             <p>
-              <bdi>{p.year}</bdi> · <bdi data-testid="cl-range">{p.range}</bdi>
+              <bdi>{p.year}</bdi>
+              {countSepOf(lang)}
+              <bdi data-testid="cl-range">{p.range}</bdi>
             </p>
           </div>
           <InkIconButton ring label={s.nextMonth} onClick={() => p.step('next')} testId="cl-next">

@@ -267,8 +267,9 @@ describe('nothing existing removed', () => {
     // the cards in the order of the prayers they follow (Fajr, Asr, Isha by default)
     expect(html.indexOf('data-testid="part-new"')).toBeLessThan(html.indexOf('data-testid="part-review"'))
     expect(html.indexOf('data-testid="part-review"')).toBeLessThan(html.indexOf('data-testid="part-khatma"'))
-    // «الصفحة ٥٠ · الأسطر …» of the 1439 page
-    expect(html.replace(/<[^>]+>/g, '')).toMatch(/الصفحة ٥٠ · الأسطر [٠-٩]+–[٠-٩]+/)
+    // «الصفحة ٥٠، الأسطر …» of the 1439 page (the comma since the council of 24 Dec 2026, item 2: a dot beside an Arabic
+    // number reads as a zero)
+    expect(html.replace(/<[^>]+>/g, '')).toMatch(/الصفحة ٥٠، الأسطر [٠-٩]+–[٠-٩]+/)
     // without «أظهر ختمتي في وردي», no khatma card
     expect(render('ar', h(PlanBody, { plan: { ...p, withKhatma: false } }))).not.toContain('data-testid="part-khatma"')
   })
@@ -293,7 +294,7 @@ describe('nothing existing removed', () => {
     setWard({ days: 30, done: 3 })
     html = decode(render('ar', h(GoalsBody)))
     const status = (id: string) => (new RegExp(`data-testid="${id}">(.*?)<svg`).exec(html)?.[1] ?? '').replace(/<[^>]+>/g, '')
-    expect(status('row-plan-status')).toMatch(/· يومك ١ من/)
+    expect(status('row-plan-status')).toMatch(/، يومك ١ من/) // the comma, as above
     expect(html).toContain('data-testid="row-test-status"')
     expect(status('row-khatma-status')).toBe('الجزء ٤ من ٣٠')
   })

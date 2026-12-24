@@ -8,6 +8,8 @@ import { Sheet } from '../../../components/Sheet'
 import type { Five } from '../../../daily/prayed'
 import { feel } from '../../daily/adhkar/focus/haptics'
 import { PAGE_ROWS, type Row } from './goals-premium-model'
+import { useI18n } from '../../../i18n'
+import { countSepOf } from '../../daily/arabic-marks'
 
 const Svg = ({ children, size = 18 }: { children: ReactNode; size?: number }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -162,9 +164,12 @@ export const Medallion = ({ children, big }: { children: ReactNode; big?: boolea
   </span>
 )
 
-/** A line with its parts apart: « · » in the gold, so that by Arabic digits it never reads as a zero (٠). */
+/** A line with its parts apart: « · » in the gold; beside the Arabic script's digits, where a dot reads as a zero (٠) even
+ *  in gold, the comma (arabic-marks.ts countSepOf; the council of 24 Dec, item 2). */
 export function Dots({ text }: { text: string }) {
+  const { lang } = useI18n()
   const parts = text.split(' · ')
+  if (countSepOf(lang) !== ' · ') return <>{parts.join(countSepOf(lang))}</>
   return (
     <>
       {parts.map((p, i) => (

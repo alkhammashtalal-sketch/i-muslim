@@ -21,7 +21,7 @@ import { LockCountdown } from '../../native/LockCountdown'
 import { isNative } from '../../native/platform'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { writtenInLatin } from '../../../../shared/langs'
-import { AR_SEP, sepOf } from '../../v2/daily/arabic-marks'
+import { countSepOf } from '../../v2/daily/arabic-marks'
 import { duration, fill, gregorianText, hijriWritten, num } from '../../v2/daily/format'
 import { useHijriOffset } from '../../v2/daily/hijri-offset'
 import { IcPin } from '../../v2/daily/icons'
@@ -65,7 +65,8 @@ export default function TimesInk({ v }: { v: TimesView }) {
         <p className="ti-date">
           {hijri && (
             <>
-              <bdi>{hijri}</bdi> ·{' '}
+              <bdi>{hijri}</bdi>
+              {countSepOf(lang)}
             </>
           )}
           <bdi>{greg}</bdi>
@@ -101,8 +102,8 @@ export default function TimesInk({ v }: { v: TimesView }) {
   )
 }
 
-/** «الصلاة القادمة», its name, and «the time · بعد …» with the app's own separator between them (arabic-marks.ts sepOf; the
- *  star drawn, as on the ornate card, since iOS shows the character as a box in the Arabic font). */
+/** «الصلاة القادمة», its name, and «the time، بعد …», the app's own comma between the two numbers (arabic-marks.ts
+ *  countSepOf). */
 function Next({ v }: { v: TimesView }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
@@ -112,14 +113,8 @@ function Next({ v }: { v: TimesView }) {
       <p className="ti-next-k">{s.nextPrayer}</p>
       <p className="ti-next-n">{sunanRowName(next.name, s.prayers[next.name], lang, v.friday)}</p>
       <p className="ti-next-t">
-        <b>{v.t(next.at)}</b>{' '}
-        {sepOf(lang).trim() === AR_SEP ? (
-          <svg className="ti-star" width="7" height="7" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false">
-            <path d="M0-5L1-1L5 0L1 1L0 5L-1 1L-5 0L-1-1Z" />
-          </svg>
-        ) : (
-          '·'
-        )}{' '}
+        <b>{v.t(next.at)}</b>
+        {countSepOf(lang)}
         <span>{fill(s.inDuration, { d: duration(next.at.getTime() - v.now.getTime(), lang, s) })}</span>
       </p>
     </div>

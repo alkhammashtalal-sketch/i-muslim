@@ -19,6 +19,7 @@ import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
 import { toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
 import { InkDraw } from '../v2/in-style'
+import { countSepOf } from '../v2/daily/arabic-marks'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -169,9 +170,9 @@ export function QuranIndex() {
                     {lastSura.name}
                   </span>
                 )}
-                {' · '}
+                {countSepOf(lang)}
                 {lang === 'ar' ? arabicDigits(last.aya) : fmt(t.ayahButton, { n: num(last.aya) })}
-                {' · '}
+                {countSepOf(lang)}
                 {fmt(r.page, { n: lang === 'ar' ? arabicDigits(pageOf(last.sura, last.aya)) : num(pageOf(last.sura, last.aya)) })}
               </span>
             </span>

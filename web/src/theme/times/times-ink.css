@@ -93,10 +93,6 @@
   color: var(--text);
   white-space: nowrap;
 }
-.ti-star {
-  fill: var(--muted);
-  vertical-align: 0.12em;
-}
 .ti-none {
   display: grid;
   justify-items: center;
@@ -179,10 +175,6 @@
 .ti-rows .dt-sunan-fard,
 .ti-rows .dt-sunan-side {
   color: var(--muted);
-}
-.ti-rows .dt-sunan-sep {
-  font-size: 0.5625rem;
-  vertical-align: 0.12em;
 }
 .ti-row-at {
   display: flex;

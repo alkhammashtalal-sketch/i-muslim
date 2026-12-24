@@ -56,13 +56,14 @@ async function widgetFile(lang: string, at: string) {
 }
 
 describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
-  it('the five Arabic lines are the add-on’s, word for word, with «✦» for «·» beside the Arabic-Indic digits (add23 §4.4)', () => {
+  it('the five Arabic lines are the add-on’s, word for word, with the Arabic comma for «·» beside the Arabic-Indic digits', () => {
+    // «✦» stood there since add23 §4.4, and read as a plus between two numbers: the council of 24 Dec, item 2
     expect(Object.fromEntries(FIVE.map((k) => [k, sunanLine(k, 'ar')!.text]))).toEqual({
-      fajr: '٢ قبلها ✦ الفرض ٢',
-      dhuhr: '٤ قبلها ✦ الفرض ٤ ✦ ٢ بعدها',
+      fajr: '٢ قبلها، الفرض ٢',
+      dhuhr: '٤ قبلها، الفرض ٤، ٢ بعدها',
       asr: 'الفرض ٤',
-      maghrib: 'الفرض ٣ ✦ ٢ بعدها',
-      isha: 'الفرض ٤ ✦ ٢ بعدها',
+      maghrib: 'الفرض ٣، ٢ بعدها',
+      isha: 'الفرض ٤، ٢ بعدها',
     })
     expect(SUNAN).toEqual({
       fajr: { before: 2, fard: 2, after: 0 },
@@ -96,7 +97,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
         ]
         expect(line.parts.map((p) => p.text), `${lang} ${k}`).toEqual(want)
         expect(line.text).toBe(want.join(sunanSep(lang)))
-        expect(line.sep).toBe(lang === 'ar' || lang === 'ur' ? ' ✦ ' : ' · ') // Urdu's own digits too (add-on 0072-add152 §1)
+        expect(line.sep).toBe(lang === 'ar' || lang === 'ur' ? '، ' : ' · ') // Urdu's own digits too (add-on 0072-add152 §1)
         expect(line.spoken, `${lang} ${k}`).not.toMatch(/\{|undefined/)
       }
     }
@@ -134,7 +135,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
       for (const t of day.times) {
         if ((FIVE as readonly string[]).includes(t.key)) {
           expect(t.sunan!.parts).toEqual(sunanLine(t.key, 'ar')!.parts)
-          expect(t.sunan!.sep).toBe(' ✦ ')
+          expect(t.sunan!.sep).toBe('، ')
           expect(t.sunan!.label).toBe(sunanRowLabel(t.key, t.name, t.text, 'ar'))
         } else expect(t.sunan, t.key).toBeUndefined()
       }
@@ -145,7 +146,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
       const fd = fri.days[0].times.find((t) => t.key === 'dhuhr')!
       expect(fd.name).toBe('الظهر')
       expect(fd.sunan!.name).toBe('الجمعة')
-      expect(fd.sunan!.parts.map((p) => p.text).join(fd.sunan!.sep)).toBe('الفرض ٢ ✦ ٤ بعدها')
+      expect(fd.sunan!.parts.map((p) => p.text).join(fd.sunan!.sep)).toBe('الفرض ٢، ٤ بعدها')
       expect(day.times.find((t) => t.key === 'dhuhr')!.sunan!.name).toBeUndefined()
       // The words travel with each time, not in the labels.
       expect('sunan' in sat.labels).toBe(false)
