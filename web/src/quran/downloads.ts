@@ -82,9 +82,15 @@ export const readSizes = (): Promise<void> =>
   ))
 /** Whether a read's sizes are known now: the table's, or Quran Foundation's own list. */
 export const sizesHere = (read: number) => isQfRead(read) || SIZES[String(read)] !== undefined
-/** For a screen that shows sizes: reads them; `useDownloads` draws the screen again once they are here. */
+/** For a screen that shows sizes: reads them, and again when the connection is back if they did not come (the web's first
+ *  visit); `useDownloads` draws the screen again once they are here. */
 export function useSizes() {
-  useEffect(() => void readSizes(), [])
+  useEffect(() => {
+    const read = () => void readSizes()
+    read()
+    window.addEventListener('online', read)
+    return () => window.removeEventListener('online', read)
+  }, [])
 }
 const KEY = 'imuslim.downloads.v1'
 const QUEUE_KEY = 'imuslim.downloads.queue.v1'

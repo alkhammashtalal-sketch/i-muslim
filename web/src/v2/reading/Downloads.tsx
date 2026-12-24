@@ -117,6 +117,7 @@ export function MushafDownload() {
   const [from, setFrom] = useState(1)
   const [to, setTo] = useState(114)
   const [rangeOpen, setRangeOpen] = useState(false)
+  const [noSizes, setNoSizes] = useState(false)
   // B22 only (the switch is a build constant, so the hooks' order never changes)
   const P = import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersSlot ? useContext(RecitersSlot) : null
   const name = reciterLabel(reciter, lang)
@@ -146,7 +147,10 @@ export function MushafDownload() {
   // the confirmation names the size: with the table read, however soon after the page's opening it is asked for
   const ask = async (r?: { from: number; to: number }) => {
     await readSizes()
-    setConfirm({ cellular: (await connection()) === 'cellular', range: r })
+    // the table did not come (the web, a connection that dropped): said plainly, never a question about «0 MB»
+    const known = sizesHere(reciter.read)
+    setNoSizes(!known)
+    if (known) setConfirm({ cellular: (await connection()) === 'cellular', range: r })
   }
   const options = Array.from({ length: 114 }, (_, i) => i + 1).map((n) => (
     <option key={n} value={n}>
@@ -242,6 +246,11 @@ export function MushafDownload() {
           <button type="button" className="rd-secondary dl-range-open" aria-expanded={rangeOpen} aria-controls="dl-range" onClick={() => setRangeOpen((v) => !v)} data-testid="range-open">
             <span id="dl-range-h">{s.rangeTitle}</span>
           </button>
+          {noSizes && !sizesHere(reciter.read) && (
+            <p className="small listen-note" role="status" data-testid="no-sizes">
+              {t.failed}
+            </p>
+          )}
           {rangeOpen && (
             <div id="dl-range">
               <div className="dl-range">
