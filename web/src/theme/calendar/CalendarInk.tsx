@@ -10,7 +10,7 @@
 //     while a reminder is on;
 //   4 today with its true moon, then the line of tomorrow's fast;
 //   5 «القادم», each with its moon or its diamond, and «أضف إلى تقويم الجهاز» where the phone takes it;
-//   6 the Supreme Court's line, «ضبط التاريخ» and «لماذا لا نعرض بعض المناسبات؟»;
+//   6 whose announcement decides (court-line.ts: the Supreme Court's, or the reader's own country's), «ضبط التاريخ» and «لماذا لا نعرض بعض المناسبات؟»;
 //   7 the sheets are the page's own (the day, the reminders, the occasions, «صيامي»), dressed by calendar-ink.css as ink-2, 4, 5,
 //     every hadith in them in the manuscript's frame with its translation outside it.
 import { createElement, Fragment, isValidElement, type ReactElement, type ReactNode } from 'react'
@@ -18,6 +18,7 @@ import { langMeta, useI18n } from '../../i18n'
 import { MY_CALENDAR_TEXT } from '../../native/my-calendar-strings'
 import { SEASON_REMINDER_TEXT } from '../../native/season-reminder-strings'
 import { sameDay, type CalDay } from '../../v2/daily/calendar-model'
+import { courtLine } from '../../v2/daily/court-line'
 import { FastMark } from '../../v2/daily/FastMark'
 import { num } from '../../v2/daily/format'
 import { IcAdjust, IcCalendar, IcQuestion } from '../../v2/daily/icons'
@@ -33,7 +34,7 @@ import type { CalendarPage } from '../../v2/polish/calendar/CalendarPremium'
 import { fastRemindersOn } from '../../v2/polish/calendar/FastRemindSheet'
 import { MoonDisc } from '../../v2/polish/calendar/MoonDisc'
 import { CALENDAR_PREMIUM } from '../../v2/polish/calendar/strings-calendar-premium'
-import { InkChevron, InkDivider, InkFramed, InkIconButton, InkList, InkPage, InkRow, InkSection, InkSub } from '../kit'
+import { InkChevron, InkDivider, InkFramed, InkIconButton, InkList, InkPage, InkPlus, InkRow, InkSection, InkSub } from '../kit'
 import { CALENDAR_FRAMES } from './frames'
 import { longDate, upcomingWords, whenOf } from './words'
 import './calendar-ink.css'
@@ -173,9 +174,7 @@ export function Drawn({ p }: { p: CalendarPage }) {
         )}
         <button type="button" className="cl-act ik-tap" onClick={p.openMine} data-testid="cp-tile-events">
           <span className="cl-act-ic" aria-hidden="true">
-            <Icon>
-              <path d="M12 5v14M5 12h14" />
-            </Icon>
+            <InkPlus size={20} w={1.5} />
           </span>
           <span className="cl-act-t">{M.myEvents}</span>
           <span className="cl-act-v">{p.mine.list.length ? p.mine.list.map((e) => e.name).join('، ') : M.tileEventsNone}</span>
@@ -272,7 +271,7 @@ export function Drawn({ p }: { p: CalendarPage }) {
       )}
 
       <p className="cl-note cl-court" data-testid="cl-court">
-        {s.courtLine}
+        {courtLine(lang)}
       </p>
       <p className="cl-links">
         <button type="button" className="cl-link ik-tap" onClick={v.openAdjust} data-testid="cl-adjust">

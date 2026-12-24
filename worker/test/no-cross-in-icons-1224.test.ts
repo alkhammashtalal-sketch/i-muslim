@@ -8,7 +8,7 @@ import { describe, expect, it } from 'vitest'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 /** «+»: add to the home screen (the browser's own sign), and add an item. */
-const PLUS = ['web/src/components/Icons.tsx M12 8v8M8 12h8', 'web/src/v2/daily/icons.tsx M12 6v12 M6 12h12']
+const PLUS = ['web/src/components/Icons.tsx M12 8v8M8 12h8', 'web/src/v2/daily/icons.tsx M12 6v12 M6 12h12', 'web/src/theme/kit/icons.tsx M12 5.5v13M5.5 12h13']
 
 type Stroke = [x0: number, y0: number, x1: number, y1: number]
 /** A path's straight strokes, in the drawing's own units (a curve only moves the pen). */
@@ -103,7 +103,7 @@ describe('no cross in an icon', () => {
     // written as a string, one shape after another
     expect(drawings(`a: '<path d="M12 9.5v4"/><path d="M10 11.5h4"/>',\n  b: '<path d="M4 4h3"/>',`)).toHaveLength(2)
   })
-  it('none in web/src nor in an Android drawing, the two «+» aside', () => {
+  it('none in web/src nor in an Android drawing, the three «+» that add something aside', () => {
     const found: string[] = []
     let read = 0
     const vectors = [...files('web/android/app/src/main/res')].filter((f) => /\/drawable[^/]*\//.test(f))

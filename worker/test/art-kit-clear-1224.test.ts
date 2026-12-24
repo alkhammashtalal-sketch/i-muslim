@@ -143,7 +143,7 @@ describe('the switch (VITE_ART_KIT)', () => {
   it('the room is the page’s own: the style sheet that comes with the pieces names no word’s box', () => {
     const selectors = [...css.matchAll(/(?:^|[};])\s*([^{};@]+?)\s*\{/g)].map((m) => m[1])
     expect(selectors.length).toBeGreaterThan(15)
-    for (const sel of selectors) for (const c of sel.matchAll(/\.([\w-]+)/g)) expect(c[1], sel).toMatch(/^(?:ilm|ilm-(?:divider|head-art|frame-art|rules|corner|ring-art|star-art|star-mini)|is-[a-z]+)$/)
+    for (const sel of selectors) for (const c of sel.matchAll(/\.([\w-]+)/g)) expect(c[1], sel).toMatch(/^(?:ilm|ilm-(?:divider|head-art|frame-art|rule|corner|ring-art|star-art|star-mini)|is-[a-z]+)$/)
   })
   it('offline with the switch on: the four pictures are in the first visit’s copy, and in no build with it off', () => {
     const vite = read('web/vite.config.ts')
