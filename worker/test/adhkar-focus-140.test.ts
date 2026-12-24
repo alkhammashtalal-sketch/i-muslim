@@ -139,13 +139,14 @@ describe.skipIf(!HAS_DATA)('text identity: the reading mode shows the list’s c
         const m2 = lang === 'ar' ? null : await loadMethod2(lang)
         const notes = notesOf(lang)
         for (const it of items) {
-          // the list's card, its hadith opened (as a link to it opens it); without its counter and the fold's button
+          // the list's card, its hadith opened (as a link to it opens it); without its counter, the fold's button and
+          // «شارك كبطاقة» (all-pages-1224 §3: a button of both, at the card's end in each, no text of the dhikr)
           const list = runs(render(lang, h(PartCard, { h: it, part, say, notes, m2, open: true })), {
-            drop: (t) => cls(t, 'tool-count') || (t.name === 'button' && cls(t, 'dhikr-more')),
+            drop: (t) => cls(t, 'tool-count') || cls(t, 'cd-make-row') || (t.name === 'button' && cls(t, 'dhikr-more')),
           })
           // the reading mode opened on the same dhikr: its card without «فضله وشرحه»; then its sheet, the fold opened
           const focus = render(lang, h(AdhkarFocus, { part, items, error: false, onRetry: () => {}, opened: it.id, say, notes, m2, onList: () => {} }))
-          const card = runs(focus, { within: (t) => attr(t, 'data-testid', 'focus-card'), drop: (t) => cls(t, 'fx-more') })
+          const card = runs(focus, { within: (t) => attr(t, 'data-testid', 'focus-card'), drop: (t) => cls(t, 'fx-more') || cls(t, 'cd-make-row') })
           const sheet = runs(render(lang, h(SheetBody, { h: it, part, notes, fold: true })), {
             drop: (t) => cls(t, 'fx-rule') || (t.name === 'button' && cls(t, 'dhikr-more')),
           })

@@ -24,6 +24,10 @@ import { buzz } from '../../../native/haptics'
 import { QuranBox } from './QuranBox'
 import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
+import { listDeck, situationDeck } from '../mawaqif/share-dhikr'
+import { ShareAsCard } from '../../cards/ShareAsCard'
+import { shareable } from '../../cards/shareable'
+import { ShareHadith } from '../ShareHadith'
 import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
@@ -146,6 +150,7 @@ function DhikrCard({
   tr,
   counter,
   virtue,
+  share,
   open: startOpen,
   children,
 }: {
@@ -161,6 +166,8 @@ function DhikrCard({
   counter?: ReactNode
   /** add-on 0072-add279 §4: «فضله», under the counter, never folded. */
   virtue?: ReactNode
+  /** «شارك كبطاقة» (all-pages-1224 §3), at the card's end; none where the grade is not shared (cards/shareable.ts). */
+  share?: ReactNode
   open: boolean
   children: ReactNode
 }) {
@@ -202,6 +209,7 @@ function DhikrCard({
       <div id={foldId} className="dhikr-fold" hidden={!open} data-testid={`fold-${id}`}>
         {open && children}
       </div>
+      {share}
     </section>
   )
 }
@@ -210,7 +218,7 @@ function DhikrCard({
  *  0049-add2). One component, so the reading mode's identity test (worker/test/adhkar-focus-140.test.ts) reads the
  *  list's own card. */
 export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; part: AdhkarPart; say: SayFiles | null; notes: NotesFile | null; m2: ReturnType<typeof useMethod2>; open: boolean }) {
-  const { s, num, lang } = useTools()
+  const { s, num, lang, t } = useTools()
   const { content } = useI18n()
   return (
     <DhikrCard
@@ -227,6 +235,12 @@ export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; par
       tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
       counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
       virtue={<VirtueBlock h={h} part={part} notes={notes} />}
+      share={
+        shareable({ grade: h.grade, attribution: h.attribution }) &&
+        (h.box.length > 0 || h.quran) && (
+          <ShareAsCard testId={`dhikr-cards-${h.id}`} make={() => listDeck(h, part, { lang, content, say, beside: lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null, mark: t.badgeMT })} />
+        )
+      }
     >
       {h.composed && (
         <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
@@ -267,6 +281,7 @@ export function FoldBody({ h }: { h: ToolHadith }) {
  *  polish/mawaqif/SituationPremium.tsx) shows the sections «المنزل» and «المسجد» in the very card drawn here. */
 export function CatCard({ h, say, notes }: { h: ToolHadith; say: SayFiles | null; notes: NotesFile | null }) {
   const { content } = useI18n()
+  const { s } = useTools()
   return (
     <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
       <HadithTitle h={h} id={`adhkar-${h.id}`} />
@@ -278,6 +293,7 @@ export function CatCard({ h, say, notes }: { h: ToolHadith; say: SayFiles | null
       </HadithBlock>
       {/* add279 §4–§5 (batch 3): «فضله» under a category's hadith too, the same block as the lists' */}
       {batch3Shown() && <DhikrVirtue id={h.id} count={h.count?.n ?? null} when={null} notes={notes} />}
+      <ShareHadith h={h} kicker={s.adhkarTitle} trGrade />
     </section>
   )
 }
@@ -301,7 +317,7 @@ function SectionFold({ hadith, highlights }: { hadith: string; highlights: strin
 }
 
 function SectionCards({ k }: { k: AdhkarSection }) {
-  const { lang } = useTools()
+  const { lang, t } = useTools()
   const { content } = useI18n()
   const trFile = useMawaqifTr(content)
   const m2 = useMethod2(content)
@@ -331,6 +347,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
               tr={withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content)}
               // review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last
               virtue={all[i + 1]?.situation.id === sit.id && all[i + 1]?.step.item.hadith === it.hadith ? undefined : <DhikrVirtue id={it.hadith} at={sit.id} count={it.count ?? null} when={sit.id} notes={notes} />}
+              share={shareable({ grade: it.grade, attribution: it.attribution }) && <ShareAsCard testId={`dhikr-cards-${id}`} make={() => situationDeck(sit, step, { lang, content, say, beside: withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content), mark: t.badgeMT })} />}
               head={
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>
