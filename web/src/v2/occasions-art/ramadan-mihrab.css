@@ -154,7 +154,8 @@
   line-height: 1.5;
 }
 .rmh-fast {
-  margin: 0;
+  /* eight points from the day's letters over it (the type critic, 24 December: five) */
+  margin: 3px 0 0;
   font-size: 0.875rem;
   color: var(--muted);
 }
