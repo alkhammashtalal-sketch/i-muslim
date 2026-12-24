@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { expect, test, webkit, type Page } from '@playwright/test'
+import { expect, test, webkit, type CDPSession, type Page } from '@playwright/test'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { inkCentred } from './helpers/ink'
 import { chooseMode, closeSheet, openOptions, openRow } from './helpers/reader-options'
@@ -10,7 +10,8 @@ import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
 // controls and their places: relay reader-1224-table.md), touch by touch, in the present look:
 //   top bar     back, the name, «الجزء س • صفحة ص» of the ayah at the top as it scrolls, search, «…»; no app header, no
 //               floating bar, in reading alone;
-//   first ayah  whole on the screen with no scroll, on the SE, the 13 mini, the 17 Pro Max and 320, in ar, en, ur, fr;
+//   first ayah  whole on the screen with no scroll, on the SE, the 13 mini, the 17 Pro Max and 320, in ar, en, ur, fr,
+//               each in its own shape: under its clock, and clear of its home indicator;
 //   player      from the ayah at the top; pause, resume, stop; the bookmark; the font; offline;
 //   options     one row to an option with its value; each opens what it always opened, and nothing is lost;
 //   bars        away on reading down; back on scrolling up, a tap on the paper, the keyboard; an ayah's tap is its panel;
@@ -27,6 +28,19 @@ test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true }
 type Lang = 'ar' | 'en' | 'ur' | 'fr'
 const LANGS: Lang[] = ['ar', 'en', 'ur', 'fr']
 const SIZES = { se: [375, 667], mini: [375, 812], max: [440, 956], narrow: [320, 568] } as const
+/** Each phone's status area and home indicator, px (measured in the simulator, relay overlap263/insets.md; the 13 mini's 50
+ *  is its kind's): the page's own env(safe-area-inset-*) are these, by Chrome's own command, as in home-top-talal1216. */
+const SAFE: Record<string, readonly [top: number, bottom: number]> = { '375×667': [20, 0], '375×812': [50, 34], '440×956': [62, 34], '320×568': [20, 0], '390×844': [47, 34] }
+const inChrome = (page: Page) => page.context().browser()?.browserType().name() === 'chromium'
+/** (WebKit has no such command: there the page begins at the screen's edge) */
+const safeOf = (page: Page) => (inChrome(page) ? SAFE[`${page.viewportSize()!.width}×${page.viewportSize()!.height}`] : ([0, 0] as const))
+const cdps = new WeakMap<Page, CDPSession>()
+async function phoneShape(page: Page) {
+  if (!inChrome(page)) return
+  if (!cdps.has(page)) cdps.set(page, await page.context().newCDPSession(page))
+  const [top, bottom] = safeOf(page)
+  await cdps.get(page)!.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top, bottom, left: 0, right: 0 } } as never)
+}
 const SHOTS = process.env.SHOTS ?? ''
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
 const NOON = '12:30'
@@ -99,6 +113,7 @@ const connect = async (page: Page, on: boolean) => {
 async function open(page: Page, url: string, o: { lang?: Lang; at?: string; store?: Record<string, unknown>; size?: readonly [number, number] } = {}) {
   const lang = o.lang ?? 'ar'
   if (o.size) await page.setViewportSize({ width: o.size[0], height: o.size[1] })
+  await phoneShape(page)
   await page.clock.setFixedTime(new Date(`2026-12-24T${o.at ?? NOON}:00+03:00`))
   await page.addInitScript(ownConnection)
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
@@ -194,35 +209,48 @@ const tight = (page: Page, root: string) =>
     return bad
   })
 
-/** The first ayah whole on the screen as the sura opens, between the bar and the player. */
+/** The first ayah whole on the screen as the sura opens, between the bar and the player; the bar under the phone's clock,
+ *  the player clear of its home indicator (its line is 13 px from the edge at most). */
 async function firstAyahWhole(page: Page) {
   const m = await page.evaluate(() => {
     const r = [...document.getElementById('a-1')!.getClientRects()]
-    return { top: r[0].top, bottom: Math.max(...r.map((x) => x.bottom)), bar: document.querySelector('.rdr-top')!.getBoundingClientRect().bottom, pill: document.querySelector('.rdr-pill')!.getBoundingClientRect().top }
+    const box = (s: string) => document.querySelector(s)!.getBoundingClientRect()
+    return { top: r[0].top, bottom: Math.max(...r.map((x) => x.bottom)), column: box('#main').top, bar: box('.rdr-top').bottom, barTop: box('.rdr-top').top, pill: box('.rdr-pill').top, room: innerHeight - box('.rdr-pill').bottom }
   })
   expect(m.top).toBeGreaterThan(m.bar)
   expect(m.bottom).toBeLessThanOrEqual(m.pill - 8)
+  const [top, bottom] = safeOf(page)
+  expect(m.column, 'the phone’s status area reached the page').toBe(top)
+  expect(m.barTop).toBeGreaterThanOrEqual(top)
+  expect(m.room).toBeGreaterThanOrEqual(bottom ? 21 : 8)
 }
-/** The pixels of the screen's first 3 px, behind the phone's clock. */
-async function strip(page: Page) {
-  const b = await page.screenshot({ clip: { x: 0, y: 0, width: page.viewportSize()!.width, height: 3 }, animations: 'disabled' })
-  return page.evaluate(async (src) => {
-    const im = new Image()
-    im.src = src
-    await im.decode()
-    const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
-    const g = c.getContext('2d')!
-    g.drawImage(im, 0, 0)
-    return [...g.getImageData(0, 0, im.width, im.height).data]
-  }, `data:image/png;base64,${b.toString('base64')}`)
-}
+/** The screen behind the phone's clock and the first 3 px under it, where nothing of the text may come. */
+const strip = async (page: Page) => (await page.screenshot({ clip: { x: 0, y: 0, width: page.viewportSize()!.width, height: safeOf(page)[0] + 3 }, animations: 'disabled' })).toString('base64')
+/** The most any pixel of one shot differs from the same pixel of the other, in one of its colours. */
+const apart = (page: Page, a: string, b: string) =>
+  page.evaluate(
+    async (shots) => {
+      const [p, q] = await Promise.all(
+        shots.map(async (x) => {
+          const im = new Image()
+          im.src = `data:image/png;base64,${x}`
+          await im.decode()
+          const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+          const g = c.getContext('2d')!
+          g.drawImage(im, 0, 0)
+          return g.getImageData(0, 0, im.width, im.height).data
+        }),
+      )
+      return p.reduce((most, v, i) => Math.max(most, Math.abs(v - q[i])), p.length === q.length ? 0 : 255)
+    },
+    [a, b],
+  )
 /** Read down 300 and then 800 px, the ground behind the clock is as it was at rest. */
 async function stillTop(page: Page, what: string) {
   const rest = await strip(page)
   for (const px of [300, 500]) {
     await readOn(page, px)
-    const now = await strip(page)
-    expect(Math.max(...now.map((v, i) => Math.abs(v - rest[i]))), `${what} +${px}`).toBeLessThanOrEqual(14)
+    expect(await apart(page, rest, await strip(page)), `${what} +${px}`).toBeLessThanOrEqual(14)
   }
 }
 /** The bar and the player centred by their ink (CLAUDE.md §8). */
