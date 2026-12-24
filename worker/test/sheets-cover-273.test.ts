@@ -100,6 +100,22 @@ describe('every page that turns asks it (add-on 0072-add273 §4, Talal 18:55)', 
       for (const ev of ['onTouchStart', 'onTouchMove', 'onTouchEnd', 'onPointerDown', 'onPointerMove', 'onPointerUp']) expect(s, `${f} ${ev}`).toMatch(new RegExp(`${ev}=\\{stopUp\\}`))
     }
   })
+  // React stops the event itself at its root with them: a listener on the window that waits for it to climb back never
+  // hears a finger that is in a sheet («رتّب يومك»: no card could be dragged by its handle)
+  it('a sheet’s own listeners on the window or the document take those events on their way down', () => {
+    const files = (fs.readdirSync(path.join(__dirname, '../../web/src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.tsx'))
+    const heard: string[] = []
+    for (const f of files) {
+      const s = web(path.join('src', f))
+      if (!/<Sheet\b/.test(s)) continue
+      for (const m of s.matchAll(/(?<![\w)\]]\.)\b(?:window\.|document\.)?(?:add|remove)EventListener\('((?:pointer|touch)\w+)', \w+(.*)\)$/gm)) {
+        heard.push(`${path.basename(f)} ${m[1]}`)
+        expect(m[2], `${f}: ${m[0]}`).toMatch(/^, (?:true|\{[^}]*\bcapture: true\b[^}]*\})$/)
+      }
+    }
+    // the drag of «رتّب يومك», put on and taken off
+    for (const ev of ['pointermove', 'pointerup', 'pointercancel']) expect(heard.filter((x) => x === `ArrangeSheet.tsx ${ev}`)).toHaveLength(2)
+  })
   it('the cards sheet: a portal in <body>, and the set it opened with held while open', () => {
     expect(web('src/v2/cards/LazyCardsSheet.tsx')).toMatch(/document\.body/)
     const s = web('src/v2/cards/CardsSheet.tsx')
