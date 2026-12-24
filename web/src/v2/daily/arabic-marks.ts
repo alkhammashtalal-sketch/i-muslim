@@ -14,13 +14,21 @@ import { digitsIn, numberingSystem } from '../../i18n/digits'
 export const AR_SEP = '✦'
 
 const starred = new Map<string, boolean>()
-/** The separator between two parts of a line, with its spaces: « ✦ » in Arabic and in Urdu (digits in the Arabic
- *  script, whose zero is a dot), « · » elsewhere. */
-export const sepOf = (lang: string) => {
+/** A language whose digits are the Arabic script's, whose zero is a dot (Arabic, Urdu, Persian, Pashto, Kurdish). */
+const dotZero = (lang: string) => {
   let s = starred.get(lang)
   if (s === undefined) starred.set(lang, (s = /^arab/.test(numberingSystem(lang))))
-  return s ? ` ${AR_SEP} ` : ' · '
+  return s
 }
+/** The separator between two parts of a line, with its spaces: « ✦ » in Arabic and in Urdu (digits in the Arabic
+ *  script, whose zero is a dot), « · » elsewhere. */
+export const sepOf = (lang: string) => (dotZero(lang) ? ` ${AR_SEP} ` : ' · ')
+/** The separator beside a number, with its space: the Arabic comma in those languages, where «·» reads as a zero («الفرض ٣ ·
+ *  ٢ بعدها»: ٣٠٢) and «✦» as a plus («٤ ✦ ٤»: four and four more), as the council of 24 Dec settled (item 2: «٤ قبلها، الفرض
+ *  ٤، ٢ بعدها»، «٦ رجب ١٤٤٨ هـ، ١٥ ديسمبر»); « · » elsewhere. */
+export const countSepOf = (lang: string) => (dotZero(lang) ? '، ' : ' · ')
+/** A line whose own text (a string of the app's, filled) parts numbers with «·» or «✦»: with that comma in their place. */
+export const countsApart = (line: string, lang: string) => (dotZero(lang) && /[٠-٩۰-۹]/.test(line) ? line.replace(/ [·✦] /g, '، ') : line)
 
 /** Every Latin digit of an Arabic line as its Arabic-Indic one; nothing else changes. */
 export const arabicIndicIn = (s: string) => digitsIn(s, 'ar')

@@ -22,6 +22,7 @@ import { addDays, DEFAULT_AFTER, finishDay, isPaused, LINE_CHOICES, localDay, ma
 import { planStore } from './stores'
 import { WIRD } from './strings'
 import { WIRD_PLAN, type WirdPlanStrings } from './strings-plan'
+import { countSepOf } from '../daily/arabic-marks'
 import './wird.css'
 
 export const at = (day: string) => new Date(`${day}T12:00:00`)
@@ -132,7 +133,9 @@ function Setup() {
           )}
         </label>
         <p className="dt-row-sub">
-          {range(from, to)} · {fill(P.pagesRange, { a: n(pageOf(...from)), b: n(pageOf(...to)) })}
+          {range(from, to)}
+          {countSepOf(lang)}
+          {fill(P.pagesRange, { a: n(pageOf(...from)), b: n(pageOf(...to)) })}
         </p>
       </section>
 

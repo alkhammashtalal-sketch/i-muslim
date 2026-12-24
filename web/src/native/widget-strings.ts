@@ -51,7 +51,7 @@ export type SunanStrings = {
   after: string
   comma: string
   spoken: { before: Record<2 | 4, string>; fard: Record<2 | 3 | 4, string>; after: Record<2 | 4, string> }
-  /** Add-on 0072-add67 §1: on Friday the Dhuhr row is «الجمعة», «الفرض ٢ ✦ ٤ بعدها» under it (sunan.ts JUMUAH). */
+  /** Add-on 0072-add67 §1: on Friday the Dhuhr row is «الجمعة», «الفرض ٢، ٤ بعدها» under it (sunan.ts JUMUAH). */
   jumuah: string
   title: string
   sources: string

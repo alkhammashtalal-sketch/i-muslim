@@ -22,6 +22,7 @@ import { IcChevron, IcPlus } from '../../daily/icons'
 import { loadPrayerPrefs, prayerOptions } from '../../daily/store'
 import { CpSheet, CpSheetHead } from './DaySheet'
 import { MoonDisc } from './MoonDisc'
+import { countSepOf } from '../../daily/arabic-marks'
 
 const DAY = 86_400_000
 const civilOf = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12)
@@ -182,7 +183,9 @@ export function EventSheet({ event, date, offset, native, onSave, onDelete, onCl
             }}
           />
           <span className="cp-field-v" data-testid="cp-event-both">
-            {hijriWritten(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''} · {gregorianText(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
+            {hijriWritten(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''}
+            {countSepOf(lang)}
+            {gregorianText(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
           </span>
         </label>
         {seg(t.repeat, d.repeat, [['once', t.once], ['monthly', t.monthly], ['yearly', t.yearly]], (repeat) => setD({ ...d, repeat }), 'cp-event-repeat')}

@@ -37,7 +37,7 @@ import { MY_MINUTES_MAX, MY_PRAYERS, loadPrayerChoices, resolvePrayer, savePraye
 import { TODAY } from './strings-today'
 import { PRAYER_NOW } from './strings-prayer-now'
 import { SUNAN_FRIDAY_SOURCES, SUNAN_SOURCES, isFridayYmd, sunanHadithTitle, sunanLine, sunanRowName } from './sunan'
-import { sepOf } from './arabic-marks'
+import { countSepOf, sepOf } from './arabic-marks'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { HOME } from '../home/strings'
 import { hadithPath, navigate } from '../../quran/route'
@@ -349,7 +349,8 @@ export function PrayerTimes() {
         <span className="dt-date">
           {hijri && (
             <>
-              <bdi>{hijri}</bdi> ·{' '}
+              <bdi>{hijri}</bdi>
+              {countSepOf(lang)}
             </>
           )}
           <bdi>{greg}</bdi>

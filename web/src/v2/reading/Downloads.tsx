@@ -29,6 +29,7 @@ import { ReciterAvatar } from './ReciterAvatar'
 import { PageHead } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { DISPLAY } from './display-strings'
+import { countsApart } from '../daily/arabic-marks'
 import './downloads.css'
 import './display.css'
 
@@ -305,7 +306,7 @@ export function DownloadsPage() {
                     <span className="rd-row-title" id={`dl-r-${read}`}>
                       {name}
                     </span>
-                    <span className="rd-row-sub">{fmt(t.suras, { n: num(list.length), size: formatBytes(downloadedBytes(read), lang) })}</span>
+                    <span className="rd-row-sub">{countsApart(fmt(t.suras, { n: num(list.length), size: formatBytes(downloadedBytes(read), lang) }), lang)}</span>
                   </span>
                 </button>
                 {open === read && (

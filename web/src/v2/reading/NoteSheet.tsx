@@ -6,6 +6,7 @@ import { IcLock } from './icons'
 import { firstWords } from './meta'
 import { deleteNote, noteOf, saveNote } from './store'
 import { useReadingStrings } from './ui'
+import { countSepOf } from '../daily/arabic-marks'
 
 /** A note on an ayah (reply 0032 C-3, board NoteAfter): kept on this device only. */
 export function NoteSheet({ open, onClose, sura, aya, suraName, page, text }: { open: boolean; onClose: () => void; sura: number; aya: number; suraName: string; page?: number; text: string }) {
@@ -23,8 +24,10 @@ export function NoteSheet({ open, onClose, sura, aya, suraName, page, text }: { 
     <Sheet open={open} onClose={onClose} title={r.noteTitle}>
       <div className="rd-note-ayah">
         <div>
-          {suraName} · {num(aya)}
-          {page ? ` · ${fmt(r.page, { n: num(page) })}` : ''}
+          {suraName}
+          {countSepOf(lang)}
+          {num(aya)}
+          {page ? `${countSepOf(lang)}${fmt(r.page, { n: num(page) })}` : ''}
         </div>
         <div className="rd-first">
           <span lang="ar" dir="rtl">

@@ -33,6 +33,7 @@ import { Screen } from './Screen'
 import { loadGlobalOffset, loadHijriOffset } from './store'
 import { OffsetChoices } from './HijriAdjust'
 import { TODAY } from './strings-today'
+import { countSepOf } from './arabic-marks'
 import { courtLine } from './court-line'
 
 const DAY = 86_400_000
@@ -309,7 +310,8 @@ function DayCard({ day, hijri, onAdd }: { day: CalDay; hijri: string; onAdd?: ()
       <div className="dt-muted">
         {hijri && (
           <>
-            <bdi>{hijri}</bdi> ·{' '}
+            <bdi>{hijri}</bdi>
+            {countSepOf(lang)}
           </>
         )}
         <bdi>{greg}</bdi>

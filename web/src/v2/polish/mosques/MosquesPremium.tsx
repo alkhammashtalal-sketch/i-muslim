@@ -46,6 +46,7 @@ import jumuaReady from './jumua-ready.json'
 import hero from './art/ms_hero.jpg'
 import heroNight from './art/ms_hero_night.jpg'
 import { MP_FRAMES, MP_WHOLE } from './frames'
+import { countSepOf } from '../../daily/arabic-marks'
 import '../mawaqif/mawaqif-premium.css'
 import './mosques-premium.css'
 
@@ -547,7 +548,7 @@ export default function MosquesPremium() {
         {nameOf(top, s.unnamedMosque)}
       </h2>
       <p className="mp-hero-sub" data-testid="mp-hero-sub">
-        {distanceText(top.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(top.distance), lang) })}
+        {distanceText(top.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(top.distance), lang) })}
         {topIsMine && nearestId ? ` · ${P.nearest}` : ''}
       </p>
       <div className="mp-hero-acts">
@@ -587,7 +588,7 @@ export default function MosquesPremium() {
               {nameOf(jumua, s.unnamedMosque)}
             </span>
             <span className="mp-row-sub">
-              {distanceText(jumua.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(jumua.distance), lang) })}
+              {distanceText(jumua.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(jumua.distance), lang) })}
             </span>
           </span>
           <button type="button" className="pe-btn mp-change" onClick={() => setJumuaSheet(true)} aria-label={P.changeJumua} data-testid="mp-jumua-change">
@@ -748,7 +749,7 @@ export default function MosquesPremium() {
                               {name}
                             </span>
                             <span className="mp-row-sub">
-                              {distanceText(m.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(m.distance), lang) })}
+                              {distanceText(m.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(m.distance), lang) })}
                             </span>
                           </span>
                           <span className="mp-row-acts">
@@ -801,7 +802,7 @@ export default function MosquesPremium() {
                         {nameOf(sel, s.unnamedMosque)}
                       </span>
                       <span className="mp-row-sub">
-                        {distanceText(sel.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(sel.distance), lang) })}
+                        {distanceText(sel.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(sel.distance), lang) })}
                       </span>
                     </span>
                     <span className="mp-row-acts">

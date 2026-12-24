@@ -10,6 +10,7 @@ import { PageHead, Tabs, useReadingStrings, whenLabel } from '../../reading/ui'
 import { isolate, useSuras } from '../../reading/useSuraNames'
 import SavedAnswers, { useAnswersLabel } from './SavedAnswers'
 import { takeSavedAnswers } from './ask-store'
+import { countSepOf } from '../../daily/arabic-marks'
 
 // «محفوظاتي» with a third tab «الإجابات» (relay/w1/topics/ask-premium.md B19 item أ), read only in a build with
 // VITE_POLISH_ASK=on (quran/Quran.tsx loads it lazily behind the switch; off, v2/reading/Saved.tsx as it was). The page is
@@ -27,7 +28,7 @@ export default function SavedWithAnswers() {
   const answersLabel = useAnswersLabel()
   const suras = useSuras()
   const name = (n: number) => isolate(suras?.find((s) => s.n === n)?.name ?? num(n))
-  const head = (sura: number, aya: number) => `${name(sura)} · ${num(aya)} · ${fmt(r.page, { n: num(pageOf(sura, aya)) })}`
+  const head = (sura: number, aya: number) => [name(sura), num(aya), fmt(r.page, { n: num(pageOf(sura, aya)) })].join(countSepOf(lang))
 
   return (
     <div className="rd-page">
@@ -75,7 +76,10 @@ export default function SavedWithAnswers() {
               <p dir="auto">{n.text}</p>
               <ReaderLink to={quranPath(n.sura, n.aya)} label={`${r.openAyah}: ${name(n.sura)} ${num(n.aya)}`}>
                 <span>
-                  {name(n.sura)} · {num(n.aya)} ·{' '}
+                  {name(n.sura)}
+                  {countSepOf(lang)}
+                  {num(n.aya)}
+                  {countSepOf(lang)}
                   <span lang="ar" dir="rtl">
                     {n.first}
                     {n.more ? ' …' : ''}
