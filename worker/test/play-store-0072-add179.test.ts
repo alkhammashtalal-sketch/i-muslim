@@ -148,7 +148,7 @@ describe('the store’s name in each language (share-text.ts PLAY_STORE_NAME)', 
       expect(m.url).toBe(PLAY)
       expect(storeMark(l, false, PLAY).line.endsWith('App Store'), l).toBe(true)
     }
-    expect(storeMark('ar', true, PLAY).line).toBe('«مسلم» ✦ بلاي ستور')
+    expect(storeMark('ar', true, PLAY).line).toBe('«مسلم» · بلاي ستور')
     // the invitation of «شارك تطبيق مسلم» follows the same store
     expect(appInviteText('x', true, PLAY)).toBe(`x\n${PLAY}`)
     expect(appInviteText('x', true, null)).toBe(`x\n${APP_STORE_URL}`)

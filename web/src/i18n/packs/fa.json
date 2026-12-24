@@ -1557,7 +1557,7 @@
   "askThis": "بپرسید: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "دانش را به اشتراک بگذارید",
+  "make": "اشتراک‌گذاری به‌صورت کارت",
   "sheetTitle": "دانش را به اشتراک بگذارید",
   "sheetSub": "نشرش دهید",
   "sections": "بخش‌ها",
@@ -3159,7 +3159,7 @@
   "knew": "می‌دانستم",
   "again": "مرورش می‌کنم",
   "againNote": "وقتی برگردید اینجا می‌ماند.",
-  "ayahRef": "قرآن کریم · {ref}",
+  "ayahRef": "قرآن کریم، {ref}",
   "openAyah": "آن را در مصحف باز کنید",
   "hadithNo": "دانشنامهٔ احادیث نبوی ترجمه‌شده · شمارهٔ {id}",
   "trEnglish": "دانشنامه ترجمه‌ای از این حدیث به زبان شما ندارد؛ این ترجمهٔ انگلیسی آن است.",
@@ -3765,7 +3765,8 @@
   "credit": "عنوان‌ها و متن خواندنی سبک «جوهر» با قلم Markazi Text است، با مجوز SIL Open Font License.",
   "licence": "متن مجوز",
   "searchStyle": "سبک، پوسته، طراحی، ظاهر",
-  "searchAppearance": "ظاهر، تیره، روشن، شب، روز، حالت تیره"
+  "searchAppearance": "ظاهر، تیره، روشن، شب، روز، حالت تیره",
+  "tapDone": "پس از گفتن، «{done}» را بزنید."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "پرسش‌های اخیر شما",

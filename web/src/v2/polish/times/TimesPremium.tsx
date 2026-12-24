@@ -23,7 +23,7 @@ import { isNative } from '../../../native/platform'
 import { LockCountdown } from '../../../native/LockCountdown'
 import { WIDGET_STRINGS } from '../../../native/widget-strings'
 import { writtenInLatin } from '../../../../../shared/langs'
-import { AR_SEP, sepOf } from '../../daily/arabic-marks'
+import { countSepOf } from '../../../i18n/digits'
 import { useDaySky } from '../../daily/day-clock'
 import { duration, fill, gregorianText, hijriWritten, num } from '../../daily/format'
 import { useHijriOffset } from '../../daily/hijri-offset'
@@ -81,7 +81,8 @@ export default function TimesPremium({ v }: { v: TimesView }) {
           <span className="tp-date">
             {hijri && (
               <>
-                <bdi>{hijri}</bdi> ·{' '}
+                <bdi>{hijri}</bdi>
+                {countSepOf(lang)}
               </>
             )}
             <bdi>{greg}</bdi>
@@ -209,9 +210,9 @@ function NextSky({ v, rtl }: { v: TimesView; rtl: boolean }) {
   const tomorrow = useMemo(() => (v.place ? dayTimes(v.place, ymdIn(new Date(state.today.dhuhr.getTime() + DAY), v.tz), opts) : null), [v.place, state.today.dhuhr.getTime(), v.tz, opts])
   const sky = heroSky(v.now, daySky.state, state.today, tomorrow, state.next.name)
   const name = sunanRowName(state.next.name, s.prayers[state.next.name], lang, v.friday)
-  // The time and «in …»: between them the app's separator (arabic-marks.ts sepOf), «·» in Latin digits; where it is
-  // «✦» (Arabic-script digits) a drawn star in its place, since iOS shows the character as a box in the Arabic font.
-  const line = { at: v.t(state.next.at), until: fill(s.inDuration, { d: duration(state.next.at.getTime() - v.now.getTime(), lang, s) }), star: sepOf(lang).trim() === AR_SEP }
+  // The time and «in …», two numbers: between them the Arabic comma beside the Arabic script's digits, «·» beside others
+  // (i18n/digits.ts countSepOf; a drawn star stood there, and read as a plus: the council of 24 Dec, item 2)
+  const line = { at: v.t(state.next.at), until: fill(s.inDuration, { d: duration(state.next.at.getTime() - v.now.getTime(), lang, s) }), sep: countSepOf(lang) }
   return <HeroSky sky={sky} rtl={rtl} label={s.nextPrayer} name={name} line={line} />
 }
 

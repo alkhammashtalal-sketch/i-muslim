@@ -10,7 +10,7 @@ import './lang-ink.css'
 
 export default function LangInk({ title, children }: { title: string; children: ReactNode }) {
   return (
-    <InkPage title={title} testId="lang-ink" className="lgi ik-edge">
+    <InkPage title={title} testId="lang-ink" className="lgi">
       <InkMarks of=".lp-head > h2, .lp-h2" className="lgi-page">
         {children}
       </InkMarks>

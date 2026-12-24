@@ -34,7 +34,7 @@ export default function AboutInk({ title, children }: { title: string; children:
     <InkPage
       title={title}
       testId="about-ink"
-      className="abi ik-edge"
+      className="abi"
       onBack={() => {
         location.hash = ''
       }}

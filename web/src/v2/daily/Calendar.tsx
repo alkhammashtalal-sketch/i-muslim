@@ -18,6 +18,8 @@ import { FastingSheet } from './FastingSheet'
 import { FAST } from './strings-fasting'
 import { fill, gregorianText, hijriWritten, num } from './format'
 import { getHadith, hadeethEncUrl, type HadithView } from './hadith-client'
+import { ShareAsCard } from '../cards/ShareAsCard'
+import { shareable } from '../cards/shareable'
 import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { contentDir } from '../lang/served'
 import { fatwa, mawlidExcerpt } from './fatwas'
@@ -29,6 +31,7 @@ import { Screen } from './Screen'
 import { loadGlobalOffset, loadHijriOffset, saveHijriOffset } from './store'
 import { TODAY } from './strings-today'
 import { InStyle } from '../in-style'
+import { countSepOf } from '../../i18n/digits'
 
 const DAY = 86_400_000
 
@@ -342,7 +345,8 @@ function DayCard({ day, hijri, onAdd }: { day: CalDay; hijri: string; onAdd?: ()
       <div className="dt-muted">
         {hijri && (
           <>
-            <bdi>{hijri}</bdi> ·{' '}
+            <bdi>{hijri}</bdi>
+            {countSepOf(lang)}
           </>
         )}
         <bdi>{greg}</bdi>
@@ -417,6 +421,8 @@ export function EventHadith({ event }: { event: CalEvent }) {
           {s.openSource}
         </a>
       </Sheet>
+      {/* «شارك كبطاقة» (all-pages-1224 §3): the occasion's hadith under its name */}
+      {shareable(h) && <ShareAsCard testId={`event-cards-${event.key}`} make={async () => (await import('../cards/decks')).toolHadithDeck(h, lang, { title: s.events[event.key as keyof typeof s.events] ?? event.name })} />}
     </div>
   )
 }

@@ -31,6 +31,10 @@ import { fill } from '../../strings-tools'
 import { useDaySky } from '../../day-clock'
 import { lightOf } from '../../../home/wcard/wcard-model'
 import { TimeLayer } from '../../names/time-layers-lazy'
+import { MakeCardsButton } from '../../../cards/MakeCardsButton'
+import { ShareFailed, useShareCards } from '../../../cards/ShareAsCard'
+import { shareable } from '../../../cards/shareable'
+import { listDeck } from '../../mawaqif/share-dhikr'
 import { watchInk } from '../../../ink-centre'
 import { countKey, loadCounts, saveCounts, type AdhkarItem, type AdhkarPart } from '../adhkar-model'
 import { FoldBody, SayBox } from '../Adhkar'
@@ -80,6 +84,11 @@ export type FocusView = {
   enter: 'left' | 'right' | 'fade' | null
   sheet: boolean
   setSheet: (open: boolean) => void
+  /** «شارك كبطاقة» of the dhikr on the screen (null: its grade is not shared), whether its set could not be made, and its
+   *  sheet, to stand outside what the swipe turns. */
+  share: (() => void) | null
+  shareFailed: boolean
+  shareSheet: ReactNode
   tap: () => void
   go: (to: number, how: 'next' | 'prev') => void
   back: () => void
@@ -134,16 +143,8 @@ function FullHadith({ h, fold }: { h: AdhkarItem; fold: boolean }) {
         </svg>
       </button>
       <div id={id} className="dhikr-fold" hidden={!open} data-testid={`fold-${h.id}`}>
-        {open && (
-          <>
-            {h.composed && (
-              <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
-                {s.composedLine}
-              </p>
-            )}
-            <FoldBody h={h} />
-          </>
-        )}
+        {/* (3008's morning line is on the screen itself, under the source, as on the list's card: not again in here) */}
+        {open && <FoldBody h={h} />}
       </div>
     </>
   )
@@ -171,6 +172,8 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   const [at, setAt] = useState<number | null>(() => (items ? startAt(items, loadPlace(part), opened) : null))
   const [counts, setCounts] = useState<Record<string, number>>(loadCounts)
   const [sheet, setSheet] = useState(false)
+  // «شارك كبطاقة» (all-pages-1224 §3): its sheet stands outside the stage, whose swipe turns the dhikrs
+  const cards = useShareCards()
   // the CSS entrance where document.startViewTransition is missing (iOS 15–17), or the fade with less motion
   const [enter, setEnter] = useState<'left' | 'right' | 'fade' | null>(null)
   const root = useRef<HTMLDivElement>(null)
@@ -397,7 +400,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   // the arrow keys as the arrows on the screen (the reading's end side is «next»)
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
-      if (sheet || e.defaultPrevented || (e.target as HTMLElement | null)?.closest?.('input, textarea, [contenteditable]')) return
+      if (sheet || cards.open || e.defaultPrevented || (e.target as HTMLElement | null)?.closest?.('input, textarea, [contenteditable]')) return
       const a = atRef.current
       if (a === null) return
       const fwd = rtl ? 'ArrowLeft' : 'ArrowRight'
@@ -407,12 +410,13 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
     }
     window.addEventListener('keydown', k)
     return () => window.removeEventListener('keydown', k)
-  }, [go, n, rtl, sheet])
+  }, [go, n, rtl, sheet, cards.open])
 
   const ended = at !== null && n > 0 && at >= n
   const segs = items && at !== null ? segments(items, part, at, counts, place.said) : []
   const tr = h && lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null
   const labelled = !!h && !!h.box.length && !h.quran
+  const share = h && shareable(h) && (h.box.length > 0 || h.quran) ? () => cards.share(() => listDeck(h, part, { lang, content, say, beside: tr, mark: t.badgeMT })) : null
   const ring = h ? (h.count ? Math.min(1, c / total) : said ? 1 : 0) : 0
   const R = 48
   const C = 2 * Math.PI * R
@@ -420,7 +424,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   // «حبر»: the same state and moves in its own drawing
   if (import.meta.env.VITE_THEME_INK === 'on' && draw) {
     const stageOn = { onPointerDown: onDown, onPointerMove: onMove, onPointerUp: onUp, onPointerCancel: onCancel, onClickCapture }
-    return draw({ root, stageRef: stage, cardRef: card, moreRef: moreBtn, stage: stageOn, h, at, n, c, total, ring, said, ended, segs, tr, labelled, enter, sheet, setSheet, tap, go, back })
+    return draw({ root, stageRef: stage, cardRef: card, moreRef: moreBtn, stage: stageOn, h, at, n, c, total, ring, said, ended, segs, tr, labelled, enter, sheet, setSheet, share, shareFailed: cards.failed, shareSheet: cards.sheet, tap, go, back })
   }
 
   return (
@@ -516,7 +520,19 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
                     </svg>
                   </button>
                 </div>
+                {/* under the source, on the reading screen itself and not in the sheet alone (the council of 24 Dec 2026, item 8) */}
+                {h.composed && (
+                  <p className="dhikr-composed" data-testid="focus-composed">
+                    {s.composedLine}
+                  </p>
+                )}
                 <TrSourceLine tr={tr} tier={h.tier} />
+                {share && (
+                  <div className="cd-make-row">
+                    <MakeCardsButton testId="focus-cards" onClick={share} />
+                    <ShareFailed show={cards.failed} />
+                  </div>
+                )}
               </article>
             )
           )}
@@ -560,6 +576,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
           <SheetBody h={h} part={part} notes={notes} />
         </FocusSheet>
       )}
+      {cards.sheet}
     </div>
   )
 }

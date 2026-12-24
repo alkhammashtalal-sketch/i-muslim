@@ -44,6 +44,7 @@ import { QIBLA_PREMIUM_TEXT } from './strings-qibla-premium'
 import { useQiblaSensor } from './use-qibla-sensor'
 import { QP_FRAMES, QP_WHOLE } from './frames'
 import night from './art/qibla_night.jpg'
+import { countSepOf } from '../../../i18n/digits'
 import '../../motion/motion.css'
 import '../empty/premium-empty.css'
 import './qibla-premium.css'
@@ -377,7 +378,7 @@ function SunRow({ lang, moments, tz, place }: { lang: Lang; moments: ReturnType<
   }
   const when = (i: number) => {
     const t = momentText(moments[i].at, lang, tz)
-    return `${t.date} · ${t.time}${place ? '' : ` ${P.makkahTime}`}`
+    return `${t.date}${countSepOf(lang)}${t.time}${place ? '' : ` ${P.makkahTime}`}`
   }
   const unseen = (i: number) =>
     !!place && !sunSeen(place, moments[i].at) ? (

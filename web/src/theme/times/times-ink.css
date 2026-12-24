@@ -93,10 +93,6 @@
   color: var(--text);
   white-space: nowrap;
 }
-.ti-star {
-  fill: var(--muted);
-  vertical-align: 0.12em;
-}
 .ti-none {
   display: grid;
   justify-items: center;
@@ -148,6 +144,12 @@
   border-radius: 1px;
   background: var(--gold);
 }
+/* two points up: the letters stood 10 from the line over them and 6 from the one under (the council of 24 Dec 2026, item 6) */
+.ti-row-text,
+.ti-row-at {
+  position: relative;
+  top: -2px;
+}
 .ti-row-text {
   flex: 1;
   min-width: 0;
@@ -180,10 +182,6 @@
 .ti-rows .dt-sunan-side {
   color: var(--muted);
 }
-.ti-rows .dt-sunan-sep {
-  font-size: 0.5625rem;
-  vertical-align: 0.12em;
-}
 .ti-row-at {
   display: flex;
   flex: none;
@@ -211,16 +209,13 @@
 }
 .ti-ic svg {
   stroke-width: 1.5;
-  opacity: 0.8;
-}
-.ti-ic.is-on {
-  color: var(--text);
-}
-.ti-ic.is-on svg {
-  opacity: 1;
 }
 .ti-bell {
   margin-inline-end: -8px;
+  color: var(--off);
+}
+.ti-ic.is-on {
+  color: var(--text);
 }
 /* the whole row rings its bell; the adhan's own button stands over it */
 .ti-bell::after {
@@ -246,6 +241,12 @@
   padding: 14px 0 4px;
   font-weight: 500;
   text-wrap: balance;
+}
+.ti-half {
+  display: inline-block;
+}
+.ti-whole {
+  white-space: nowrap;
 }
 .ti-now .ti-now-sub {
   font-size: 0.875rem;

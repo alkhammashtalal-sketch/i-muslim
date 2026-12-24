@@ -1,10 +1,10 @@
 // The fard and the regular sunnahs (السنن الرواتب) under each prayer's name (add-on 0072-add59, Talal's choice of 1
 // November 05:38, «النسخة الواضحة»): one small line, the sunnah before, the fard and the sunnah after, in the large
 // «مواقيت اليوم» widget on iOS and Android and on the times page (PrayerTimes.tsx), the same words in both.
-//   الفجر «٢ قبلها ✦ الفرض ٢»، الظهر «٤ قبلها ✦ الفرض ٤ ✦ ٢ بعدها»، العصر «الفرض ٤»، المغرب «الفرض ٣ ✦ ٢ بعدها»،
-//   العشاء «الفرض ٤ ✦ ٢ بعدها» (the add-on's «·» as «✦» in Arabic, sunanSep below). No line for sunrise, the middle of the night or the last third.
+//   الفجر «٢ قبلها، الفرض ٢»، الظهر «٤ قبلها، الفرض ٤، ٢ بعدها»، العصر «الفرض ٤»، المغرب «الفرض ٣، ٢ بعدها»،
+//   العشاء «الفرض ٤، ٢ بعدها» (the add-on's «·» as a comma in Arabic, sunanSep below). No line for sunrise, the middle of the night or the last third.
 //   No sunnah for Asr, none before Maghrib (11253 is not a ratiba).
-// Friday (add-on 0072-add67 §1, correcting add59's «الجمعة بلا تغيير»): the Dhuhr row becomes «الجمعة» with «الفرض ٢ ✦ ٤
+// Friday (add-on 0072-add67 §1, correcting add59's «الجمعة بلا تغيير»): the Dhuhr row becomes «الجمعة» with «الفرض ٢، ٤
 // بعدها» under it, and no «قبلها»: Abu Huraira's four after the Jumu'ah (HadeethEnc 65764, Muslim), and
 // Ibn Umar's two after the Jumu'ah (3062). The other days keep «الظهر» and its line. Friday is the day's own weekday in
 // the place's time zone (isFridayYmd), as the widgets' file and the times page count the day.
@@ -14,7 +14,7 @@
 // مستحبة، وليست راتبة». The numbers are written in the language's digits (num), the words from widget-strings.ts.
 import type { Lang } from '../../../../shared/api'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
-import { sepOf } from './arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import { fill, num } from './format'
 import fridayData from './sunan-friday.json'
 
@@ -60,9 +60,10 @@ export type SunanPart = { kind: 'before' | 'fard' | 'after'; text: string }
 /** The line as its parts in reading order, the separator between them, the whole as one string, and the spoken words. */
 export type SunanLine = { parts: SunanPart[]; sep: string; text: string; spoken: string }
 
-/** «✦» between the parts in Arabic, «·» elsewhere: «·» beside Arabic-Indic digits reads as a zero («الفرض ٣ · ٢ بعدها»
- *  as «٣٠٢»), the app's rule since add-on 0072-add23 §4.4 (arabic-marks.ts). */
-export const sunanSep = (lang: Lang) => sepOf(lang)
+/** The comma between the counts in the languages of the Arabic script's digits, «·» elsewhere: «·» beside such a digit reads
+ *  as a zero («الفرض ٣ · ٢ بعدها» as «٣٠٢»), and the «✦» that stood there since add-on 0072-add23 §4.4 as a plus
+ *  (i18n/digits.ts countSepOf; the council of 24 Dec, item 2). */
+export const sunanSep = (lang: Lang) => countSepOf(lang)
 
 export const isSunanPrayer = (key: string): key is SunanPrayer => Object.prototype.hasOwnProperty.call(SUNAN, key)
 

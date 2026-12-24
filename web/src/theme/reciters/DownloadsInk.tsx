@@ -8,6 +8,7 @@
 //   4 by reciter: each opens his suras, a sura deleted, and all of his after the same confirmation.
 import { useEffect, useState } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
+import { countSepOf, countsApart } from '../../i18n/digits'
 import {
   cancelAll,
   deleteReciter,
@@ -63,7 +64,7 @@ export default function DownloadsInk() {
   const opened = open !== null ? allReciters().find((x) => x.read === open) : undefined
 
   return (
-    <InkPage title={t.title} testId="downloads-ink" className="dli ik-edge" inMain onBack={back} frames={DOWNLOADS_FRAMES}>
+    <InkPage title={t.title} testId="downloads-ink" className="dli" inMain onBack={back} frames={DOWNLOADS_FRAMES}>
       {reads.length === 0 ? (
         <section className="dli-empty" aria-labelledby="dli-empty-h" data-testid="rcp-empty">
           <span className="dli-none" aria-hidden="true">
@@ -136,7 +137,7 @@ export default function DownloadsInk() {
                   <ReciterAvatar reciter={r} />
                   <span className="ik-row-text">
                     <span className="ik-row-t dli-name">{reciterLabel(r, lang)}</span>
-                    <span className="ik-row-s">{fmt(t.suras, { n: num(downloadedSuras(read).length), size: formatBytes(downloadedBytes(read), lang) })}</span>
+                    <span className="ik-row-s">{countsApart(fmt(t.suras, { n: num(downloadedSuras(read).length), size: formatBytes(downloadedBytes(read), lang) }), lang)}</span>
                   </span>
                   <InkChevron />
                 </button>
@@ -250,7 +251,8 @@ function Active() {
     const all = q.all ? q.all.length : 114
     share = have / all
     const done = q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })
-    line = `${q.paused ? t.paused : fmt(t.downloading, { pct: pct(have, all) })} · ${done}`
+    // «جارٍ التنزيل ٣١٪، نُزّلت ٣٦ …»: no dot beside a number whose zero is a dot (i18n/digits.ts); beside a word, the dot
+    line = q.paused ? `${t.paused} · ${done}` : `${fmt(t.downloading, { pct: pct(have, all) })}${countSepOf(lang)}${done}`
   } else if (job) {
     share = job.total ? Math.min(1, job.bytes / job.total) : 0
     line = fmt(t.downloading, { pct: pct(job.bytes, job.total) })

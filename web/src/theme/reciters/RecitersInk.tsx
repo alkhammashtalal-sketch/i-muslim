@@ -155,7 +155,7 @@ export default function RecitersInk() {
     )
 
   return (
-    <InkPage title={r.recitersTitle} testId="reciters-ink" className="rci ik-edge" inMain onBack={back} frames={RECITERS_FRAMES}>
+    <InkPage title={r.recitersTitle} testId="reciters-ink" className="rci" inMain onBack={back} frames={RECITERS_FRAMES}>
       <section className="rci-now" aria-labelledby="rci-now-n" data-testid="rcp-current">
         <p className="rci-now-k">{P.now}</p>
         <InkRing size="151px">

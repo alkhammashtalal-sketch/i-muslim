@@ -1558,7 +1558,7 @@
   "askThis": "ይጠይቁ፦ {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "እውቀትን አጋራ",
+  "make": "እንደ ካርድ አጋራ",
   "sheetTitle": "እውቀትን አጋራ",
   "sheetSub": "አሰራጨው",
   "sections": "ክፍሎች",
@@ -3766,7 +3766,8 @@
   "credit": "የ«ቀለም» ስልት ርዕሶችና የንባብ ጽሑፍ በ Markazi Text ፊደል ናቸው፣ በ SIL Open Font License ስር።",
   "licence": "የፈቃዱ ጽሑፍ",
   "searchStyle": "ቅጥ, ገጽታ, ንድፍ",
-  "searchAppearance": "ገጽታ, ጨለማ, ብሩህ, ሌሊት, ቀን"
+  "searchAppearance": "ገጽታ, ጨለማ, ብሩህ, ሌሊት, ቀን",
+  "tapDone": "ካሉት በኋላ «{done}» ይንኩ።"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "የቅርብ ጊዜ ጥያቄዎችዎ",

@@ -9,7 +9,7 @@ import './sources-ink.css'
 export default function SourcesInk({ title, children }: { title: string; children: ReactNode }) {
   const all = children as ReactNode[]
   return (
-    <InkPage title={title} testId="sources-ink" className="sri ik-edge">
+    <InkPage title={title} testId="sources-ink" className="sri">
       <InkHeadpiece>{all[0]}</InkHeadpiece>
       <InkDivider />
       <InkMarks of=".sr-group-h > h2, .sr-follow h2, .sr-err > h2" className="sri-page">

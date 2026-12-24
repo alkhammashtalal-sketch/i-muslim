@@ -11,6 +11,7 @@ import { dayEvent, hijriOf, occasionEvents, occasionSpans, YEARLY, type Reminder
 import { fill, gregorianText, plural } from './format'
 import { DEVCAL } from './strings-devcal'
 import { TODAY } from './strings-today'
+import { countSepOf } from '../../i18n/digits'
 
 /** What this phone can add, asked once. */
 export function useDeviceCalendar(): Ability {
@@ -162,7 +163,7 @@ export function AddOccasionsSheet({ open, onClose, offset }: { open: boolean; on
                   <span className="dt-devcal-name">{names[e.key] ?? e.name}</span>
                   {n && (
                     <span className="dt-muted dt-devcal-next">
-                      {fill(d.nextOn, { date: `${hijriOf(n.start, offset, lang)} · ${gregorianText(n.start, lang, { day: 'numeric', month: 'long', year: 'numeric' })}` })}
+                      {fill(d.nextOn, { date: `${hijriOf(n.start, offset, lang)}${countSepOf(lang)}${gregorianText(n.start, lang, { day: 'numeric', month: 'long', year: 'numeric' })}` })}
                     </span>
                   )}
                 </span>

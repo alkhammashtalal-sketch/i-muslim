@@ -31,6 +31,8 @@ const en = {
   /** the search in «الإعدادات» (B21): the other words that find each row, comma-separated */
   searchStyle: 'style, theme, design, look',
   searchAppearance: 'appearance, dark, light, night, day, dark mode',
+  /** under the reading mode's «تمّ» ({done} the button's own word; the council of 24 Dec 2026, item 3) */
+  tapDone: 'Tap “{done}” once you have said it.',
 }
 export type InkStrings = typeof en
 
@@ -52,6 +54,7 @@ const ar: InkStrings = {
   licence: 'نص الرخصة',
   searchStyle: 'النمط، الثيم، التصميم، الشكل',
   searchAppearance: 'المظهر، ليلي، نهاري، داكن، فاتح، الوضع الليلي',
+  tapDone: 'اضغط {done} بعد أن تقوله.',
 }
 
 const ur: InkStrings = {
@@ -72,6 +75,7 @@ const ur: InkStrings = {
   licence: 'لائسنس کا متن',
   searchStyle: 'انداز، تھیم، ڈیزائن، شکل',
   searchAppearance: 'ظاہری شکل، رات، دن، گہرا، ہلکا',
+  tapDone: 'پڑھ لینے کے بعد «{done}» دبائیں۔',
 }
 
 const id: InkStrings = {
@@ -92,6 +96,7 @@ const id: InkStrings = {
   licence: 'Teks lisensi',
   searchStyle: 'gaya, tema, desain, tampilan',
   searchAppearance: 'tampilan, gelap, terang, malam, siang, mode gelap',
+  tapDone: 'Tekan “{done}” setelah Anda mengucapkannya.',
 }
 
 const ms: InkStrings = {
@@ -112,6 +117,7 @@ const ms: InkStrings = {
   licence: 'Teks lesen',
   searchStyle: 'gaya, tema, reka bentuk, rupa',
   searchAppearance: 'penampilan, gelap, cerah, malam, siang, mod gelap',
+  tapDone: 'Tekan “{done}” selepas anda membacanya.',
 }
 
 const tr: InkStrings = {
@@ -132,6 +138,7 @@ const tr: InkStrings = {
   licence: 'Lisans metni',
   searchStyle: 'stil, tema, tasarım, görünüm',
   searchAppearance: 'görünüm, koyu, açık, gece, gündüz, karanlık mod',
+  tapDone: 'Söyledikten sonra “{done}” düğmesine dokunun.',
 }
 
 const fr: InkStrings = {
@@ -152,6 +159,7 @@ const fr: InkStrings = {
   licence: 'Texte de la licence',
   searchStyle: 'style, thème, design, apparence',
   searchAppearance: 'apparence, sombre, clair, nuit, jour, mode sombre',
+  tapDone: 'Touchez « {done} » une fois que vous l’avez dit.',
 }
 
 const es: InkStrings = {
@@ -172,6 +180,7 @@ const es: InkStrings = {
   licence: 'Texto de la licencia',
   searchStyle: 'estilo, tema, diseño, aspecto',
   searchAppearance: 'apariencia, oscuro, claro, noche, día, modo oscuro',
+  tapDone: 'Toca «{done}» cuando lo hayas dicho.',
 }
 
 const bn: InkStrings = {
@@ -192,6 +201,7 @@ const bn: InkStrings = {
   licence: 'লাইসেন্সের লেখা',
   searchStyle: 'স্টাইল, থিম, নকশা, ধরন',
   searchAppearance: 'চেহারা, অন্ধকার, হালকা, রাত, দিন',
+  tapDone: 'বলা হলে “{done}” চাপুন।',
 }
 
 const hi: InkStrings = {
@@ -212,6 +222,7 @@ const hi: InkStrings = {
   licence: 'लाइसेंस का पाठ',
   searchStyle: 'शैली, थीम, डिज़ाइन, रूप',
   searchAppearance: 'रूप-रंग, गहरा, हल्का, रात, दिन, डार्क मोड',
+  tapDone: 'पढ़ लेने के बाद “{done}” दबाएँ।',
 }
 
 export const INK_TEXT: Record<Lang, InkStrings> = withPacks<InkStrings>('web/src/theme/strings-ink.ts#INK_TEXT', { ar, en, ur, id, ms, tr, fr, es, bn, hi })

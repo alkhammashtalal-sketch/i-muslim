@@ -101,7 +101,9 @@
 .li-wudu #main .lsn .stage {
   background-image: url('../../v2/polish/lessons/art/wudu_bg.jpg');
   background-position: center 62%;
-  background-size: cover;
+  /* past the picture's own paper margin and its drawn frame, 4 parts in a hundred on each side, which stood as an empty strip
+   * inside the stage's (the council of 24 Dec 2026, second list, item 13) */
+  background-size: 112% auto;
 }
 .li-prayer #main .lsn .stage {
   background-image: url('../../v2/polish/lessons/art/prayer_court_rug.jpg');
@@ -448,7 +450,7 @@
 }
 .li #main .lsn .src a {
   color: var(--muted);
-  text-decoration-color: var(--hair);
+  text-decoration-color: var(--edge);
   text-underline-offset: 4px;
 }
 .li #main .lsn .grade,
@@ -624,7 +626,7 @@
   position: relative;
   min-height: 44px;
   padding: 6px 16px;
-  border: 1px solid var(--hair);
+  border: 1px solid var(--edge);
   border-radius: 22px;
   background: transparent;
   color: var(--text);
@@ -783,7 +785,7 @@
   text-align: center;
   min-height: 44px;
   padding: 5px 10px;
-  border: 1px solid var(--hair);
+  border: 1px solid var(--edge);
   border-radius: 0;
   color: var(--muted);
 }
@@ -804,9 +806,9 @@
 .li #main .lsn .pm-mode-btn.on::before {
   content: '';
   position: absolute;
-  inset: 2px;
-  border: 1px solid var(--hair);
-  border-radius: 19px;
+  inset: 3px;
+  border: 0;
+  border-radius: 18px;
   background: var(--surface);
   pointer-events: none;
 }

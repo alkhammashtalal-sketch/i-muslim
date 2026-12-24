@@ -1537,7 +1537,7 @@
   "askThis": "提问：{q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "分享知识",
+  "make": "以卡片形式分享",
   "sheetTitle": "分享知识",
   "sheetSub": "传播出去",
   "sections": "板块",
@@ -3732,7 +3732,8 @@
   "credit": "「墨」风格的标题和阅读文字使用 Markazi Text 字体，采用 SIL Open Font License。",
   "licence": "许可证文本",
   "searchStyle": "风格、主题、设计、外观",
-  "searchAppearance": "外观、深色、浅色、夜间、白天、深色模式"
+  "searchAppearance": "外观、深色、浅色、夜间、白天、深色模式",
+  "tapDone": "念完后点按“{done}”。"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "你最近的问题",

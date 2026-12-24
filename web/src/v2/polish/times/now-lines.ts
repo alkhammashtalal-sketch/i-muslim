@@ -31,6 +31,14 @@ export function currentLine(v: TimesView, lang: Lang): string | null {
       : fill(pn.currentLine, { p: nameOf(cur.current), t: v.t(cur.currentEndsAt!), r: ends(cur.endReason!) })
 }
 
+/** «وقت الظهر قائم» alone, for a screen whose row says the end beside the prayer's own name («حتى ٢:٤٧», TimesInk.tsx; the
+ *  council of 24 Dec 2026, item 11: one time stood four times on the screen). The words before the dash: in every language
+ *  they are a sentence of their own (worker/test/ink-screens-1224.test.ts). */
+export function currentNow(v: TimesView, lang: Lang): string | null {
+  const cur = v.state!.now.current
+  return cur ? fill(PRAYER_NOW[lang].currentLine.split(' — ')[0], { p: sunanRowName(cur, TODAY[lang].prayers[cur], lang, v.friday) }) : null
+}
+
 /** The lines beside the rows (PrayerTimes.tsx NextCard): the wait when no prayer is current, or the current line when its
  *  row is not today's; Duha; the forbidden window now; and whether rule 11's question stands. Null when there is none. */
 export function nowLines(v: TimesView, lang: Lang) {

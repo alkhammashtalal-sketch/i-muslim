@@ -144,7 +144,7 @@ describe('method 2 wired: the hadith cards and the reminders', () => {
   it('a German card with no HadeethEnc row: the Arabic line as it is, then ours with its mark', () => {
     const d = hadithDeck({ ar }, 'de', { m2: de, content: 'de', mark: de.mark! })!
     const blocks = d.sections[0].blocks
-    expect(blocks[0]).toMatchObject({ lang: 'ar', by: 'صحيح ✦ متفق عليه' })
+    expect(blocks[0]).toMatchObject({ lang: 'ar', by: 'صحيح · متفق عليه' })
     expect(blocks[1].kind).toBe('quote')
     expect(blocks[1].text).toContain(de.grade['صحيح'])
     expect(blocks[1].text).toContain(de.takhrij['متفق عليه'])

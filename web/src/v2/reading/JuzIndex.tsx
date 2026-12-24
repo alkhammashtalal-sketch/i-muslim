@@ -8,7 +8,7 @@ import { JUZ, quarterInfo } from './meta'
 import { useReadingStrings } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { api } from '../../api/base'
-import { toWesternDigits } from '../../i18n/digits'
+import { countSepOf, toWesternDigits } from '../../i18n/digits'
 
 type Quarter = { q: number; sura: number; aya: number; page: number; first: string; more: boolean }
 
@@ -92,7 +92,7 @@ export function JuzIndex({ query, initialOpen }: { query: string; initialOpen?: 
               <span>
                 {fmt(r.juzN, { n: num(j) })}
                 <small>
-                  {' · '}
+                  {countSepOf(lang)}
                   {name(s)} {num(a)}
                 </small>
               </span>
@@ -128,7 +128,11 @@ export function JuzIndex({ query, initialOpen }: { query: string; initialOpen?: 
                           </span>
                         </span>
                         <span className="rd-row-sub">
-                          {name(x.sura)} · {num(x.aya)} · {fmt(r.page, { n: num(x.page) })}
+                          {name(x.sura)}
+                          {countSepOf(lang)}
+                          {num(x.aya)}
+                          {countSepOf(lang)}
+                          {fmt(r.page, { n: num(x.page) })}
                         </span>
                       </span>
                     </ReaderLink>

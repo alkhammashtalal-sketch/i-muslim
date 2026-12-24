@@ -159,17 +159,3 @@ export const BAR_OF: Record<Variant, { theme: string; scheme: 'light' | 'dark' }
 /** The deeper night's background (late night and «السحر»), as tokens-ink.css draws it. */
 export const LATE_NIGHT_BG = '#0A1322'
 export const themeColorOf = (s: InkState) => (s.variant === 'night' && s.light !== 'early' ? LATE_NIGHT_BG : BAR_OF[s.variant].theme)
-
-/** About 34 still stars in the top 330 points (§5), the same every night: x in % of the width, y in points, radius
- *  0.5–1, opacity 0.18–0.5 (models_dir.py stars(), its own seeded draw). */
-export function inkStars(n = 34, h = 330, seed = 7): { x: number; y: number; r: number; o: number }[] {
-  let s = seed >>> 0
-  const rnd = () => ((s = (Math.imul(s, 1_664_525) + 1_013_904_223) >>> 0) / 4_294_967_296)
-  const R = [0.5, 0.6, 0.7, 0.8, 1.0]
-  return Array.from({ length: n }, () => ({
-    x: Math.round((2 + rnd() * 96) * 10) / 10,
-    y: Math.round(56 + rnd() * (h - 56)),
-    r: R[Math.floor(rnd() * R.length)],
-    o: Math.round((0.18 + rnd() * 0.32) * 100) / 100,
-  }))
-}

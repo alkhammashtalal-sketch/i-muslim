@@ -1725,7 +1725,7 @@
   "askThis": "Perguntar: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Compartilhe conhecimento",
+  "make": "Compartilhar como cartão",
   "sheetTitle": "Compartilhe conhecimento",
   "sheetSub": "Espalhe-o",
   "sections": "Seções",
@@ -3946,7 +3946,8 @@
   "credit": "O estilo Tinta usa Markazi Text nos títulos e no texto de leitura, sob a SIL Open Font License.",
   "licence": "Texto da licença",
   "searchStyle": "estilo, tema, design, visual",
-  "searchAppearance": "aparência, escuro, claro, noite, dia, modo escuro"
+  "searchAppearance": "aparência, escuro, claro, noite, dia, modo escuro",
+  "tapDone": "Toque em “{done}” depois de o dizer."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "As suas perguntas recentes",

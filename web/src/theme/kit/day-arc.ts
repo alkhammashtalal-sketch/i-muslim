@@ -48,6 +48,24 @@ export function arcPath(a: number, b: number, rtl: boolean, g = ARC): string {
   return `M${p.x.toFixed(2)} ${p.y.toFixed(2)}A${g.rx} ${g.ry} 0 0 ${rtl ? 0 : 1} ${q.x.toFixed(2)} ${q.y.toFixed(2)}`
 }
 
+/** By night the line stops this far from the crescent's middle and never runs through it (the council of 24 Dec 2026,
+ *  item 5): the crescent is open, so a line behind it showed. The Sun is a whole disc and covers its own. */
+export const MOON_GAP = 17
+/** What is left of the arc round the place `now` when each piece ends `gap` short of it: the way gone and the way to come
+ *  (null where nothing is left of one). */
+export function arcRound(now: number, gap: number, rtl: boolean, g = ARC): { gone: readonly [number, number] | null; rest: readonly [number, number] | null } {
+  const c = arcPoint(now, rtl, g)
+  const away = (step: number) => {
+    for (let f = now; f >= 0 && f <= 1; f += step) {
+      const p = arcPoint(f, rtl, g)
+      if (Math.hypot(p.x - c.x, p.y - c.y) >= gap) return f
+    }
+    return null
+  }
+  const [a, b] = [away(-0.001), away(0.001)]
+  return { gone: a === null ? null : [0, a], rest: b === null ? null : [b, 1] }
+}
+
 export type LabelAt = { x: number; y: number; under: boolean }
 /** Where the next prayer's name stands by its mark, in parts of the drawing: over it, clear of the Sun's halo when that is
  *  near; or under it, inside the arc, when the mark is so high that a name over it would meet the words above. */

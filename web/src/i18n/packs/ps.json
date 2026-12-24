@@ -1558,7 +1558,7 @@
   "askThis": "وپوښتئ: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "علم شریک کړئ",
+  "make": "د کارت په توګه شریکول",
   "sheetTitle": "علم شریک کړئ",
   "sheetSub": "خپره یې کړئ",
   "sections": "برخې",
@@ -3160,7 +3160,7 @@
   "knew": "پوهېدم",
   "again": "بیا به یې ګورم",
   "againNote": "کله چې بېرته راشئ دلته به وي.",
-  "ayahRef": "قرآن کریم · {ref}",
+  "ayahRef": "قرآن کریم، {ref}",
   "openAyah": "په مصحف کې یې پرانیزئ",
   "hadithNo": "د ژباړل شویو نبوي احادیثو پوهنغونډ · شمېره {id}",
   "trEnglish": "پوهنغونډ ستاسو په ژبه د دې حدیث ژباړه نه لري؛ دا یې انګلیسي ژباړه ده.",
@@ -3766,7 +3766,8 @@
   "credit": "د «رنګ» بڼې سرلیکونه او د لوستلو متن په Markazi Text فونټ دي، د SIL Open Font License لاندې.",
   "licence": "د جواز متن",
   "searchStyle": "سټایل، بڼه، ډیزاین",
-  "searchAppearance": "بڼه، تیاره، روښانه، شپه، ورځ"
+  "searchAppearance": "بڼه، تیاره، روښانه، شپه، ورځ",
+  "tapDone": "له ویلو وروسته «{done}» کېکاږئ."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "ستاسو وروستۍ پوښتنې",

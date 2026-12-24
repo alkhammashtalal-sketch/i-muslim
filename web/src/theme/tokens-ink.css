@@ -19,10 +19,13 @@
   --gold: #a3824b;
   --gold-glow: #a3824b;
   --hair: rgba(23, 32, 45, 0.13);
-  /* the line round a control: 3 to 1 on the page (WCAG 1.4.11); --hair is what parts one thing from another */
-  --edge: #857b68;
-  /* the kit's small star (v2/ornament Star.tsx) as a picture, for a name that CSS alone can mark */
-  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23b8913f' fill-rule='evenodd' d='M50.0 2.0L62.9 19.0L83.9 16.1L81.0 37.1L98.0 50.0L81.0 62.9L83.9 83.9L62.9 81.0L50.0 98.0L37.1 81.0L16.1 83.9L19.0 62.9L2.0 50.0L19.0 37.1L16.1 16.1L37.1 19.0Z M50 37a13 13 0 1 0 0 26a13 13 0 1 0 0-26z'/%3E%3C/svg%3E");
+  /* the edge of a control: 3:1 at least on every ground (the council of 24 Dec 2026, item 7), in the ornament's own gold, so
+   * that a field stands with the page's stars and not against them; and what is off, a switch or a bell, in the quiet grey
+   * alone, at 3:1 too: ringed in gold it looked at work (its second list, item 6) */
+  --edge: #a07c3f;
+  --off: #857b68;
+  /* the kit's small star (v2/ornament/Star.tsx) as a picture, for a name that CSS alone can mark */
+  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23b8913f' d='M50.0 2.0L64.1 16.1L83.9 16.1L83.9 35.9L98.0 50.0L83.9 64.1L83.9 83.9L64.1 83.9L50.0 98.0L35.9 83.9L16.1 83.9L16.1 64.1L2.0 50.0L16.1 35.9L16.1 16.1L35.9 16.1Z'/%3E%3C/svg%3E");
   --surface: rgba(23, 32, 45, 0.035);
   --warn: #a4472d;
   --warn-bg: rgba(164, 71, 45, 0.08);
@@ -54,8 +57,9 @@
   /* the lit arc */
   --gold-glow: #e3c68c;
   --hair: rgba(238, 230, 212, 0.13);
-  --edge: #6b7690;
-  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23cdae72' fill-rule='evenodd' d='M50.0 2.0L62.9 19.0L83.9 16.1L81.0 37.1L98.0 50.0L81.0 62.9L83.9 83.9L62.9 81.0L50.0 98.0L37.1 81.0L16.1 83.9L19.0 62.9L2.0 50.0L19.0 37.1L16.1 16.1L37.1 19.0Z M50 37a13 13 0 1 0 0 26a13 13 0 1 0 0-26z'/%3E%3C/svg%3E");
+  --edge: #8e7a4e;
+  --off: #6b7690;
+  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill='%23cdae72' d='M50.0 2.0L64.1 16.1L83.9 16.1L83.9 35.9L98.0 50.0L83.9 64.1L83.9 83.9L64.1 83.9L50.0 98.0L35.9 83.9L16.1 83.9L16.1 64.1L2.0 50.0L16.1 35.9L16.1 16.1L35.9 16.1Z'/%3E%3C/svg%3E");
   --surface: rgba(238, 230, 212, 0.05);
   --warn: #e08a6e;
   --warn-bg: rgba(224, 138, 110, 0.1);

@@ -50,17 +50,17 @@ export function ToolHead({ title, sub }: { title: string; sub?: string }) {
 }
 
 /** One light line under each part (V2 rule 1); a tap opens «عن المصدر», where the link to the site lives. */
-/** `sep`: between the name and the detail, «·» by default; the name card gives «✦» beside Arabic-Indic digits (add-on 0072-add23 §4.4). */
-export function SourceLine({ name, detail, href, children, sep = '·', book }: { name: string; detail?: string; href?: string; children?: ReactNode; sep?: string; book?: string | null }) {
+/** `detail` begins with a word («الحديث ٣٠٠٨»), so «·» stands between two words (arabic-marks.ts). */
+export function SourceLine({ name, detail, href, children, book }: { name: string; detail?: string; href?: string; children?: ReactNode; book?: string | null }) {
   const { s } = useTools()
   const { lang } = useI18n()
   const [open, setOpen] = useState(false)
   return (
     <>
-      <button type="button" className="tool-source" aria-label={fill(s.sourceAbout, { name: detail ? `${name} ${sep} ${detail}` : name })} aria-haspopup="dialog" onClick={() => setOpen(true)}>
+      <button type="button" className="tool-source" aria-label={fill(s.sourceAbout, { name: detail ? `${name} · ${detail}` : name })} aria-haspopup="dialog" onClick={() => setOpen(true)}>
         <span>
           <b>{name}</b>
-          {detail ? ` ${sep} ${detail}` : ''}
+          {detail ? ` · ${detail}` : ''}
         </span>
       </button>
       <Sheet open={open} onClose={() => setOpen(false)} title={name}>
@@ -133,7 +133,7 @@ export function TrSourceLine({ tr, tier }: { tr: TrSource | null; tier?: string 
 }
 
 /** `trGrade`: the language row's grade and takhrij beside the Arabic (the adhkar, add-on 0072-add160). */
-export function HadithBlock({ h, children, sep, trGrade = false }: { h: ToolHadith; children?: ReactNode; sep?: string; trGrade?: boolean }) {
+export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; children?: ReactNode; trGrade?: boolean }) {
   const { lang, s, num } = useTools()
   const { content } = useI18n()
   const m2 = useMethod2(trGrade && lang !== 'ar' ? content : 'ar')
@@ -166,7 +166,7 @@ export function HadithBlock({ h, children, sep, trGrade = false }: { h: ToolHadi
       </div>
       {trGrade && <TrSourceLine tr={withMethod2(h, trSource(h, tr), m2, content)} tier={h.tier} />}
       {children}
-      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)} sep={sep}>
+      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)}>
         <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>
       </SourceLine>
     </>

@@ -13,12 +13,13 @@ export function hideLookToast() {
   current = null
 }
 
-/** Shows the toast; `onUndo` runs once, on its button, and the toast leaves. `dir` the interface's direction. */
-export function showLookToast(o: { text: string; undo: string; onUndo: () => void; dir: 'rtl' | 'ltr'; lang: string; ms?: number }) {
+/** Shows the toast; `onUndo` runs once, on its button, and the toast leaves. `dir` the interface's direction. `className`: a
+ *  page's own drawing of it, by its own sheet, in place of the settings'. */
+export function showLookToast(o: { text: string; undo: string; onUndo: () => void; dir: 'rtl' | 'ltr'; lang: string; ms?: number; className?: string }) {
   hideLookToast()
   if (typeof document === 'undefined') return
   const el = document.createElement('div')
-  el.className = 'look-toast'
+  el.className = o.className ?? 'look-toast'
   el.dir = o.dir
   el.lang = o.lang
   el.dataset.testid = 'look-toast'

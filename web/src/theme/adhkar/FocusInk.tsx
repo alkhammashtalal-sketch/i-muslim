@@ -7,9 +7,10 @@
 //     (intro.ts introOf, adhkar-model.ts boxText, the Mushaf's ayat by QuranBox), alone in it; under it how to say them and
 //     what they mean outside Arabic, and the narration whose wording they take;
 //   - one line under them: the grade, the takhrij, the encyclopedia and the hadith's number, as the list has them;
-//   - «فضله وشرحه», the sheet with the virtue and the hadith whole;
-//   - at the foot, near the thumb: the previous, «١ من ٩», the counter, «التالي». A press on the words counts too, where the
-//     hadith states a number (all-pages-1224.md §5 «العدّ بلمس الذكر»); the counter is the button that says so to a reader.
+//   - «فضله وشرحه», the sheet with the virtue and the hadith whole; and «شارك كبطاقة» beside it, both in a gold line;
+//   - at the foot, near the thumb: «١ من ٨», then «تمّ» alone filled, with «٢ من ٣» on it where the hadith states a number,
+//     between two quiet arrows (the council of 24 Dec 2026, item 3). A press on the words counts too, where there is a
+//     number (all-pages-1224.md §5 «العدّ بلمس الذكر»); the button is what says so to a reader.
 import { useEffect, type MouseEvent } from 'react'
 import { langDir } from '../../../../shared/langs'
 import AdhkarFocus, { SheetBody, type FocusProps, type FocusView } from '../../v2/daily/adhkar/focus/AdhkarFocus'
@@ -22,8 +23,12 @@ import { DhikrSay } from '../../v2/daily/mawaqif/DhikrSay'
 import { MAWAQIF } from '../../v2/daily/mawaqif/strings-mawaqif'
 import { fill } from '../../v2/daily/strings-tools'
 import { Failed, Loading, TrSourceLine, useTools } from '../../v2/daily/ToolParts'
-import { InkButton, InkChevron, InkChip, InkChips, InkFrame, InkIconButton, InkMark, InkPage, InkStar } from '../kit'
+import { MakeCardsButton } from '../../v2/cards/MakeCardsButton'
+import { ShareFailed } from '../../v2/cards/ShareAsCard'
+import { InkButton, InkChip, InkChips, InkFrame, InkIconButton, InkMark, InkPage, InkStar } from '../kit'
+import { INK_TEXT } from '../strings-ink'
 import { BoxFrames } from './BoxFrames'
+import { DhikrFoot } from './DhikrFoot'
 import { ADHKAR_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './adhkar-ink.css'
@@ -36,8 +41,6 @@ type Props = FocusProps & {
 
 /** What has a press of its own among the words. */
 const PRESSED = '.ayah, a, button, input, summary, dialog, [role="button"], [role="dialog"]'
-const RIGHT = 'M9 5l7 7-7 7'
-const LEFT = 'M15 5l-7 7 7 7'
 
 export default function FocusInk({ onPart, onHome, ...p }: Props) {
   return <AdhkarFocus {...p} draw={(v) => <Drawn v={v} p={p} onPart={onPart} onHome={onHome} />} />
@@ -61,54 +64,42 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
     const t = e.target
     if (h?.count && !v.said && t instanceof Element && e.currentTarget.contains(t) && !t.closest(PRESSED)) v.tap()
   }
-  const arrow = (d: string) => (
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-      <path d={d} />
-    </svg>
-  )
-  const R = 48
-  const C = 2 * Math.PI * R
+  // one filled button (the council of 24 Dec 2026, item 3): «تمّ» counts, and passes on by itself when the count is
+  // whole; the arrow beside it only passes the dhikr over
   const foot = h && at !== null && (
-    <>
-      <div className="af-prog" aria-hidden="true" data-testid="focus-progress">
-        {v.segs.map((x, i) => (
-          <i key={i} className={x || undefined} />
-        ))}
-      </div>
-      <div className="af-row">
-        <InkIconButton label={f.prev} disabled={!at} onClick={() => at && v.go(at - 1, 'prev')} testId="focus-prev">
-          {arrow(rtl ? RIGHT : LEFT)}
-        </InkIconButton>
-        <p className="af-of" aria-live="polite" data-testid="focus-of">
-          {fill(f.ofN, { n: num(at + 1), of: num(n) })}
+    <DhikrFoot
+      rtl={rtl}
+      of={fill(f.ofN, { n: num(at + 1), of: num(n) })}
+      ofId="focus-of"
+      prev={{ label: f.prev, off: !at, onClick: () => at && v.go(at - 1, 'prev'), testId: 'focus-prev' }}
+      next={{ label: f.next, onClick: () => v.go(at + 1, 'next'), testId: 'focus-next' }}
+      hint={
+        <p className="af-hint" id="fx-hint">
+          {fill(INK_TEXT[lang].tapDone, { done: s.done })}
         </p>
-        <button
-          type="button"
-          className={`af-count${v.said ? ' is-said' : ''}`}
-          aria-label={h.count ? fill(s.countAria, { n: num(v.c), of: num(v.total) }) : f.markAria}
-          aria-describedby="fx-hint"
-          onClick={v.tap}
-          data-testid="focus-count"
-          data-n={v.c}
-          data-total={v.total || undefined}
-        >
-          <svg width="60" height="60" viewBox="0 0 104 104" aria-hidden="true" focusable="false">
-            <circle cx="52" cy="52" r={R} className="af-ring" />
-            <circle cx="52" cy="52" r={R} className="af-ring is-full" strokeDasharray={`${(v.ring * C).toFixed(1)} ${C.toFixed(1)}`} transform="rotate(-90 52 52)" />
+      }
+    >
+      <InkButton
+        className="af-done"
+        // its own word first, so it answers to what is written on it (WCAG 2.5.3)
+        aria-label={`${s.done}: ${h.count ? fill(s.countAria, { n: num(v.c), of: num(v.total) }) : f.markAria}`}
+        aria-describedby="fx-hint"
+        onClick={v.tap}
+        testId="focus-count"
+        data-n={v.c}
+        data-total={v.total || undefined}
+      >
+        {v.said && (
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+            <path d="M5.5 12.5l4 4 9-9" />
           </svg>
-          <span className="af-count-in">{h.count && !v.said ? `${num(v.c)}/${num(v.total)}` : s.done}</span>
-        </button>
-        <InkButton className="af-next" aria-label={f.next} onClick={() => v.go(at + 1, 'next')} testId="focus-next">
-          {MAWAQIF[lang].next}
-          <InkChevron size={15} />
-        </InkButton>
-      </div>
-      <p className="af-hint" id="fx-hint">
-        {h.count ? s.tapEach : f.markHint}
-      </p>
-    </>
+        )}
+        <span>{s.done}</span>
+        {h.count && !v.said && <span className="af-n">{fill(f.ofN, { n: num(v.c), of: num(v.total) })}</span>}
+      </InkButton>
+    </DhikrFoot>
   )
-  return (
+  const page = (
     <InkPage
       title={s.adhkarTitle}
       testId="focus-ink"
@@ -219,12 +210,21 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
               {' · '}
               <span>{fill(s.hadithNo, { n: num(Number(h.id)) })}</span>
             </p>
+            {/* the hadith gives this wording for the evening and says to say it so in the morning: our line that says so, here
+                and not in the sheet alone (the council of 24 Dec 2026, item 8) */}
+            {h.composed && (
+              <p className="af-src af-composed" data-testid="focus-composed">
+                {s.composedLine}
+              </p>
+            )}
             <TrSourceLine tr={v.tr} tier={h.tier} />
             <div className="af-acts">
               <InkButton ref={v.moreRef} kind="line" gold aria-haspopup="dialog" aria-expanded={v.sheet} onClick={() => v.setSheet(true)} testId="focus-more">
                 {f.more}
               </InkButton>
+              {v.share && <MakeCardsButton className="ik-btn is-line is-gold" onClick={v.share} testId="focus-cards" />}
             </div>
+            <ShareFailed show={v.shareFailed} />
           </article>
         )
       )}
@@ -235,5 +235,12 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
         </FocusSheet>
       )}
     </InkPage>
+  )
+  // the cards' sheet beside the page, not in it: a finger moved on it is not the page's swipe
+  return (
+    <>
+      {page}
+      {v.shareSheet}
+    </>
   )
 }

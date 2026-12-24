@@ -1648,7 +1648,7 @@
   "askThis": "Ẹ beere: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Ẹ pín ìmọ̀",
+  "make": "Pín gẹ́gẹ́ bí káàdì",
   "sheetTitle": "Ẹ pín ìmọ̀",
   "sheetSub": "Ẹ tàn án kálẹ̀",
   "sections": "Awọn abala",
@@ -3843,7 +3843,8 @@
   "credit": "Ara Táǹdàǹ ń lo Markazi Text fún àkọlé àti ọ̀rọ̀ kíkà, lábẹ́ SIL Open Font License.",
   "licence": "Ọ̀rọ̀ ìwé-àṣẹ",
   "searchStyle": "ara, àkòrí, àwòṣe, ìrísí",
-  "searchAppearance": "ìrísí, òkùnkùn, ìmọ́lẹ̀, òru, ọ̀sán"
+  "searchAppearance": "ìrísí, òkùnkùn, ìmọ́lẹ̀, òru, ọ̀sán",
+  "tapDone": "Tẹ “{done}” lẹ́yìn tí o bá sọ ọ́."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Àwọn ìbéèrè rẹ àìpẹ́",

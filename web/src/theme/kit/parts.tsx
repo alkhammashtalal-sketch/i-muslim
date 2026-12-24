@@ -3,7 +3,7 @@
 // the search box. Drawn with the root's own names (tokens-ink.css), so the day and the night follow; every one is 44
 // points to a finger, 8 apart or more, reads both ways, grows with the phone's text and stays drawn in forced colours
 // (kit.css). None holds a word of its own: the words are the screen's.
-import { createContext, useContext, useId, useLayoutEffect, useRef, type ButtonHTMLAttributes, type CSSProperties, type InputHTMLAttributes, type MouseEvent, type ReactNode, type Ref } from 'react'
+import { createContext, useContext, useId, useLayoutEffect, useRef, type ButtonHTMLAttributes, type CSSProperties, type InputHTMLAttributes, type KeyboardEvent, type MouseEvent, type ReactNode, type Ref } from 'react'
 import { InkMark } from './art'
 import './kit.css'
 
@@ -125,6 +125,29 @@ export function InkSegments<T extends string>({ label, choices, value, onChange,
     <div role="group" aria-label={label} className="ik-seg" data-testid={testId}>
       {choices.map((c) => (
         <button key={c.id} type="button" aria-pressed={c.id === value} onClick={() => onChange(c.id)} data-testid={c.testId}>
+          {c.text}
+        </button>
+      ))}
+    </div>
+  )
+}
+
+/** What a list holds, chosen by words alone over a hairline, a gold line under the one shown (the approved board of the answer,
+ *  all-pages-1224/screens/answer.png): where a split switch or a field stands over it, so that the page has no third pill in a
+ *  row. The arrow keys move between them, as in the app's own tabs (v2/reading/ui.tsx). */
+export function InkTabList<T extends string>({ label, choices, value, onChange, testId }: { label: string; choices: readonly { id: T; text: ReactNode; testId?: string }[]; value: T; onChange: (v: T) => void; testId?: string }) {
+  const move = (e: KeyboardEvent<HTMLButtonElement>, i: number) => {
+    const rtl = document.documentElement.dir === 'rtl'
+    const step = e.key === 'ArrowLeft' ? (rtl ? 1 : -1) : e.key === 'ArrowRight' ? (rtl ? -1 : 1) : 0
+    if (!step) return
+    const to = (i + step + choices.length) % choices.length
+    onChange(choices[to].id)
+    ;(e.currentTarget.parentElement?.children[to] as HTMLElement | undefined)?.focus()
+  }
+  return (
+    <div role="tablist" aria-label={label} className="ik-tabs" data-testid={testId}>
+      {choices.map((c, i) => (
+        <button key={c.id} type="button" role="tab" aria-selected={c.id === value} tabIndex={c.id === value ? 0 : -1} onClick={() => onChange(c.id)} onKeyDown={(e) => move(e, i)} data-testid={c.testId}>
           {c.text}
         </button>
       ))}

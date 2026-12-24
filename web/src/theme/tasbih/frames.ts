@@ -4,5 +4,6 @@
 import type { InkAxes } from '../../v2/ink-centre'
 
 export const TASBIH_FRAMES: Record<string, InkAxes> = {
-  '.sb-sc': 'both',
+  // (its number centres itself: kit/num.tsx)
+  '.sb-step.is-done .sb-sc': 'both',
 }

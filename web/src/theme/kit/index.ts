@@ -7,7 +7,7 @@
 //   pieces' places; <InkFramed of> the frame round texts a part of the page draws by itself, <InkMarks of> the small star
 //   before its sections' names
 //   <InkSection count?>, <InkList>, <InkRow title sub? value? lead? onClick?>, <InkSub>, <InkTime full bare>
-//   <InkSegments>, <InkTabs> (the same, each a page), <InkChips>/<InkChip on>, <InkButton kind? gold?>, <InkIconButton label ring?>, <InkSwitch>, <InkSearch>
+//   <InkSegments>, <InkTabs> (the same, each a page), <InkTabList> (words over a hairline, a gold line under the one shown), <InkChips>/<InkChip on>, <InkButton kind? gold?>, <InkIconButton label ring?>, <InkSwitch>, <InkSearch>
 //   dayArc() and <InkDayArc>   the arc of the day or the night
 //   useInkVariant()   'day' | 'night', as the root shows it now
 //   useWholeShell()   a reader's page given the whole screen, with <InkPage inMain>
@@ -16,7 +16,7 @@
 //   <InkPrayer p>     a prayer's small drawing
 export { InkPage } from './Page'
 export { InkDivider, InkFrame, InkFramed, InkHeadpiece, InkMark, InkMarks, InkRing, InkStar } from './art'
-export { InkButton, InkChevron, InkChip, InkChips, InkIconButton, InkList, InkRow, InkSearch, InkSection, InkSegments, InkSub, InkSwitch, InkTabs, InkTime } from './parts'
+export { InkButton, InkChevron, InkChip, InkChips, InkIconButton, InkList, InkRow, InkSearch, InkSection, InkSegments, InkSub, InkSwitch, InkTabList, InkTabs, InkTime } from './parts'
 export { InkDayArc } from './DayArc'
 export { dayArc, type ArcDay, type ArcKey, type DayArc } from './day-arc'
 export { useInkVariant } from './use-variant'
@@ -24,5 +24,6 @@ export { KIT_FRAMES } from './frames'
 export { useWholeShell } from './shell'
 export { InkBell, InkBook, InkCross, InkLock, InkOut, InkPause, InkPlay, InkPlus, InkTick } from './icons'
 export { InkBar } from './bar'
+export { InkNum } from './num'
 export { InkCheck, InkLink, InkPrivacy } from './links'
 export { InkPrayer } from './prayer-icons'

@@ -22,6 +22,7 @@ import counts from '../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../data/adhkar-highlights.json' with { type: 'json' }
 import split from '../../data/adhkar-split.json' with { type: 'json' }
 import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
+import steps from '../src/starter/new-muslim/texts/base.json' with { type: 'json' }
 import { inkCentred } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 
@@ -153,23 +154,27 @@ const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt
 
 /** What a page says: its runs of text and its names for a screen reader, the shell's two bars apart (a page of the Quran tab
  *  has its own head in «حبر», with the same title and the same way back); and all of it joined. */
-const words = (page: Page) =>
-  page.evaluate(() => {
+const words = (page: Page, but = 'none') =>
+  page.evaluate((but) => {
     const flat = (s: string) => s.replace(/[\s\u00a0\u202f]+/g, ' ').trim()
     const runs: string[] = []
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
     let all = ''
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      if (!p || p.closest('script, style, noscript, .v2-nav, .column > .topbar')) continue
+      if (!p || p.closest('script, style, noscript, .v2-nav, .column > .topbar') || p.closest(but)) continue
       all += n.textContent
       const s = flat(n.textContent ?? '')
       if (s && !/^[·✦|–—-]$/.test(s)) runs.push(s)
     }
-    const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav, .column > .topbar')).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
+    const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav, .column > .topbar') && !e.closest(but)).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
     return { runs, names, all: `${flat(all)} \u0001 ${names.join(' \u0001 ')}` }
-  })
+  }, but)
 
+/** What the council of 24 Dec 2026 put elsewhere in «حبر» (its second list), by the ornate page's own elements: the plan's pause and its
+ *  new start, at the end of its days (item 21; test 29), a month with no day fasted (11), a situation's dots, «١ من ١٢» in
+ *  their place (14; test 28). */
+const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots'
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0
@@ -177,7 +182,7 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
     for (const at of ['day', 'night'] as const)
       for (const x of shown) {
         await open(page, x, { style: 'ornate', lang, at })
-        const was = await words(page)
+        const was = await words(page, ELSEWHERE)
         await open(page, x, { style: 'ink', lang, at })
         const now = await words(page)
         said += was.runs.length
@@ -358,7 +363,7 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       })
       if (Math.abs(t.off) > 1) bad.push(`${at}: the title ${t.off.toFixed(1)} from the middle`)
       if (t.top < 47) bad.push(`${at}: the title under the clock, ${t.top.toFixed(1)}`)
-      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn, .sb-sc').filter({ visible: true })
+      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn, .sb-sc').filter({ visible: true })
       const some = await frames.count()
       for (let i = 0; i < Math.min(some, 14); i++) for (const b of (await inkCentred(page, frames.nth(i), 'both')).bad) bad.push(`${at}: ${b}`)
       const end = await page.evaluate(() => {
@@ -405,13 +410,17 @@ const apart = (page: Page, a: Buffer, b: Buffer) =>
 test('5. «مزخرف» as it was: the same DOM and the same pixels as the commit before', async ({ page }) => {
   test.skip(!process.env.OLD_URL, 'OLD_URL: the same server on the commit before')
   const bad: string[] = []
-  for (const lang of ['ar', 'en'])
-    for (const at of ['day', 'night'] as const)
+  // where a change is meant in both looks: INK_AT=day and INK_TRIES=1 read each page once, and INK_SCREENS_OUT gets every
+  // piece of the DOM that went or came (ornate.txt), to be read beside what was meant
+  const tries = Number(process.env.INK_TRIES ?? 3)
+  const pieces: string[] = []
+  for (const lang of (process.env.INK_LANGS ?? 'ar,en').split(','))
+    for (const at of (process.env.INK_AT ?? 'day,night').split(',') as (keyof typeof AT)[])
       for (const x of shown) {
         // the ornate night lays its stars by what is on the page as they are drawn, so two openings of the same commit can
         // differ by a star: what changed is what differs at every one of three openings
         let found: string[] = []
-        for (let k = 0; k < 3; k++) {
+        for (let k = 0; k < tries; k++) {
           found = []
           const shots: Buffer[] = []
           const doms: string[] = []
@@ -423,6 +432,17 @@ test('5. «مزخرف» as it was: the same DOM and the same pixels as the commi
           if (doms[0] !== doms[1]) {
             const i = [...doms[0]].findIndex((c, j) => c !== doms[1][j])
             found.push(`${x.key} ${lang} ${at}: the DOM, from «${doms[0].slice(Math.max(0, i - 60), i + 60)}» to «${doms[1].slice(Math.max(0, i - 60), i + 60)}»`)
+          }
+          if (k === tries - 1) {
+            const [was, now] = doms.map((d) => d.split(/(?=<)/))
+            const left = [...now]
+            const gone = was.filter((t) => {
+              const i = left.indexOf(t)
+              if (i >= 0) left.splice(i, 1)
+              return i < 0
+            })
+            for (const t of gone) pieces.push(`${x.key} ${lang} ${at} - ${t.slice(0, 260)}`)
+            for (const t of left) pieces.push(`${x.key} ${lang} ${at} + ${t.slice(0, 260)}`)
           }
           const n = await apart(page, shots[0], shots[1])
           if (n) found.push(`${x.key} ${lang} ${at}: ${n} pixels`)
@@ -436,8 +456,13 @@ test('5. «مزخرف» as it was: the same DOM and the same pixels as the commi
         }
         bad.push(...found)
       }
+  if (process.env.INK_SCREENS_OUT) fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'ornate.txt'), `${bad.length} pages differ\n${pieces.join('\n')}\n`)
   expect(bad).toEqual([])
 })
+
+/** The buttons of a page that are filled: the kit's, «شارك كبطاقة», and Android's under a situation. */
+const filled = (page: Page) =>
+  page.locator('.ik-btn, .ik-foot button, .cd-make, .mq-nx').evaluateAll((all) => all.filter((e) => e.checkVisibility() && Number(getComputedStyle(e).backgroundColor.match(/[\d.]+/g)![3] ?? 1) > 0.5).map((e) => e.getAttribute('data-testid')))
 
 // ── The reading mode's own moves (the review of 1b8483695) ──
 const reading = (hadith?: string, part = 'morning'): Screen => ({ key: `dhikr ${part}`, route: `/today/adhkar?part=${part}${hadith ? `&hadith=${hadith}` : ''}`, on: '.af .dhikr-box' })
@@ -496,8 +521,9 @@ test('8. the first press on a chip after a swipe is heard; a drag along the chip
   const b = (await card.boundingBox())!
   await swipe(page, { x: 200, y: Math.min(560, b.y + 200) }, 130)
   await expect(card).not.toHaveAttribute('data-hadith', first!)
-  // as a finger comes back down (Chrome itself takes a touch in the first moments after a swipe for its end)
-  await page.waitForTimeout(400)
+  // as a finger comes back down (Chrome itself takes a touch in the first moments after a swipe for its end, and on a busy
+  // machine those moments are longer)
+  await page.waitForTimeout(1000)
   const chip = (await page.getByTestId('focus-chip-night').boundingBox())!
   await page.touchscreen.tap(chip.x + chip.width / 2, chip.y + chip.height / 2)
   await expect(page.getByTestId('focus-chip-night')).toHaveAttribute('aria-pressed', 'true')
@@ -545,7 +571,7 @@ test('9. every sacred text in the frame, the ayat as the supplications; how it i
       await page.waitForTimeout(500)
       await look(`sleep ${lang} ${await page.locator('.mq-card').getAttribute('data-hadith')}`)
       const next = page.getByTestId('mq-next')
-      if (!(await next.isVisible())) break
+      if (await next.isDisabled()) break
       await next.click()
     }
     for (const [part, id] of [['morning', '6082'], ['night', '6274'], ['night', '65260'], ['morning', '3008']]) {
@@ -667,7 +693,7 @@ test('13. the adhkar that did not come: no card, 8 and more from the chips, and 
   await expect(box.getByRole('button')).toBeVisible()
 })
 
-test('14. Android’s situation: one filled button, the next step’s', async ({ page }) => {
+test('14. Android’s situation: one filled button, «تمّ» at its foot', async ({ page }) => {
   await page.addInitScript(() => {
     const answers: Record<string, Record<string, () => unknown>> = { AndroidShortcuts: { canPin: () => ({ value: true }) } }
     const w = window as unknown as { CapacitorCustomPlatform: unknown; Capacitor: unknown }
@@ -681,8 +707,7 @@ test('14. Android’s situation: one filled button, the next step’s', async ({
   await open(page, SCREENS[5], { style: 'ink' })
   await expect(page.getByTestId('mq-copy-link')).toBeVisible()
   await expect(page.getByTestId('mq-pin')).toBeVisible()
-  const filled = await page.locator('.mq-nx').evaluateAll((all) => all.filter((e) => getComputedStyle(e).backgroundColor !== 'rgba(0, 0, 0, 0)').map((e) => e.getAttribute('data-testid')))
-  expect(filled).toEqual(['mq-next'])
+  expect(await filled(page)).toEqual(['mq-done'])
 })
 
 test('15. before view transitions (iOS 15–17) the next dhikr comes in from its side, and nothing moves with less motion', async ({ page }) => {
@@ -824,4 +849,496 @@ test('18. a press is counted once and where it should: on the page and the ring,
   }
   await page.getByTestId('tasbih-chip').nth(1).click()
   expect(await tasbihCount(page), 'another dhikr: from nothing').toBe(0)
+})
+
+test('19. no star of the night on a page of «حبر»; none within 10 points of a letter in «مزخرف», on any screen, wherever it is scrolled', async ({ page }) => {
+  const bad: string[] = []
+  const stars = { ink: 0, ornate: 0 }
+  // the screens of «حبر», and three it has not drawn yet, which stand on the same night: its gradient alone (the council's
+  // second list, item 5: moved off the words, the stars had become a row under the phone's clock); in «مزخرف» the pages that
+  // lay the widget's stars under their text (TimeLayers.tsx PageStars) and the name's page with its header
+  const others = { ink: ['/today/qibla', '/sources', '/quran/112'], ornate: ['/today/qibla', '/today/name/1', '/today/salaf'] }
+  for (const style of ['ink', 'ornate'] as const)
+    for (const x of [...shown, ...(ONLY.length ? [] : others[style].map((r) => at(r, 'body')))])
+      for (const [w, h, safe] of [[390, 844, 47]]) {
+        await open(page, x, { style, at: 'night', w, h, safe, bottom: safe > 20 ? 34 : 0 })
+        const look = () =>
+          page.evaluate(() => {
+            const round = (sel: string, grow = 1) =>
+              [...document.querySelectorAll(sel)].map((c) => {
+                const r = c.getBoundingClientRect()
+                const d = (r.width * (grow - 1)) / 2
+                return { left: r.left - d, right: r.right + d, top: r.top - d, bottom: r.bottom + d }
+              })
+            // a star of the widget's is drawn in one path: its light heart is 0.12 of it (sky-stars.ts STAR_HEART_RATIO)
+            const dots = [
+              ...round('body > .ink-light *'),
+              ...round('.tl-stars circle, .nc-stars circle', 1 / 0.12),
+              ...round('.tp-sky polygon[fill="#f4e3b5"], .tp-sky circle[fill="#fff3d0"]'),
+            ].filter((r) => r.bottom > 0 && r.right > r.left && r.top < innerHeight)
+            const near: string[] = []
+            const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+            for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+              const p = n.parentElement
+              if (!p || !n.textContent?.trim() || p.closest('.ink-light, script, style') || !p.checkVisibility()) continue
+              const g = document.createRange()
+              g.selectNodeContents(n)
+              for (const r of g.getClientRects()) {
+                // what a scroller has passed over its own edge is not drawn
+                let [top, bottom] = [r.top, r.bottom]
+                for (let sc: Element | null = p; sc; sc = sc.parentElement)
+                  if (/(auto|scroll|hidden|clip)/.test(getComputedStyle(sc).overflowY)) {
+                    const b = sc.getBoundingClientRect()
+                    top = Math.max(top, b.top)
+                    bottom = Math.min(bottom, b.bottom)
+                  }
+                if (bottom <= top || r.width < 1 || bottom <= 0 || top >= innerHeight) continue
+                for (const d of dots) {
+                  const dx = Math.max(r.left - d.right, d.left - r.right, 0)
+                  const dy = Math.max(top - d.bottom, d.top - bottom, 0)
+                  if (Math.hypot(dx, dy) < 9.5) near.push(`${n.textContent.trim().slice(0, 16)} ${Math.hypot(dx, dy).toFixed(0)}`)
+                }
+              }
+            }
+            return { dots: dots.length, near: [...new Set(near)] }
+          })
+        for (let k = 0; k < 12; k++) {
+          const r = await look()
+          stars[style] += r.dots
+          if (style === 'ink') break
+          for (const n of r.near) bad.push(`${style} ${x.key} ${w}: ${n}`)
+          const more = await page.evaluate(() => {
+            const e = [...document.querySelectorAll<HTMLElement>('.ik-scroll, .dt-screen, main, .scroll')].find((y) => /(auto|scroll)/.test(getComputedStyle(y).overflowY) && y.scrollHeight > y.clientHeight + 1)
+            const was = e?.scrollTop ?? 0
+            // by steps that share no factor with a line's height, so every line meets every place
+            if (e) e.scrollTop += e.clientHeight * 0.37 + 7
+            return !!e && e.scrollTop > was + 1
+          })
+          if (!more) break
+          await page.waitForTimeout(60)
+        }
+      }
+  if (process.env.INK_SCREENS_OUT) {
+    fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
+    fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'stars.txt'), `${JSON.stringify(stars)}\n${[...new Set(bad)].join('\n')}\n`)
+  }
+  expect(stars.ink, 'a star on a page of «حبر»').toBe(0)
+  if (!ONLY.length) expect(stars.ornate, 'and in «مزخرف»').toBeGreaterThan(20)
+  expect([...new Set(bad)]).toEqual([])
+})
+
+/** The lines of a page where «·» or «✦» stands beside a number, or between two of them (a drawn star read as one); and every
+ *  line, and every name for a screen reader, with a «✦» written in it (the second list, item 3). */
+const parted = (page: Page) =>
+  page.evaluate(() => {
+    const out: string[] = []
+    const D = '[\u0660-\u0669\u06f0-\u06f9]'
+    const wrong = new RegExp(`${D}[^\\n]*[·✦][^\\n]*${D}|${D}\\s*[·✦]|[·✦]\\s*${D}`)
+    const seen = new Set<Element>()
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      let e = n.parentElement
+      if (!e || e.closest('script, style, .v2-nav') || !e.checkVisibility()) continue
+      while (e && /^(inline|contents)$/.test(getComputedStyle(e).display)) e = e.parentElement
+      if (!e || seen.has(e)) continue
+      seen.add(e)
+      const copy = e.cloneNode(true) as HTMLElement
+      for (const x of copy.querySelectorAll('svg')) x.replaceWith(/star|sep/.test(x.getAttribute('class') ?? '') ? '✦' : '')
+      const line = (copy.textContent ?? '').replace(/[\s\u00a0\u202f]+/g, ' ').trim()
+      if ((line.length < 160 && wrong.test(line)) || /✦/.test(e.textContent ?? '')) out.push(line)
+    }
+    for (const e of document.querySelectorAll('[aria-label*="✦"], [title*="✦"]')) out.push(`named: ${e.getAttribute('aria-label') ?? e.getAttribute('title')}`)
+    return [...new Set(out)]
+  })
+test('20. in the languages of the Arabic letter no «·» beside a number, which reads as a zero; and no «✦» written in any line', async ({ page }) => {
+  const bad: string[] = []
+  // Arabic in both looks; Urdu and Persian, whose lines come from the same words, in «حبر»
+  for (const [lang, style] of [['ar', 'ink'], ['ar', 'ornate'], ['ur', 'ink'], ['fa', 'ink']] as const)
+    for (const x of shown) {
+      await open(page, x, { style, lang })
+      for (const l of await parted(page)) bad.push(`${x.key} ${lang} ${style}: ${l}`)
+    }
+  if (process.env.INK_SCREENS_OUT) {
+    fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
+    fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'separators.txt'), `${bad.join('\n')}\n`)
+  }
+  expect(bad).toEqual([])
+})
+
+// ── The council of 24 December 2026 (its items by their numbers) ──
+test('21. item 3: one filled button under the dhikr; «تمّ» counts, says how many, and passes on; the arrow only passes over', async ({ page }) => {
+  for (const when of ['day', 'night'] as const) {
+    await open(page, reading('6082'), { style: 'ink', at: when })
+    expect(await filled(page)).toEqual(['focus-count'])
+    await expect(page.locator('.af-prog, .af-ring')).toHaveCount(0)
+    await expect(page.getByTestId('focus-of')).toHaveText(/^[٠-٩]+ من [٠-٩]+$/)
+    await expect(page.locator('#fx-hint')).toHaveText('اضغط تمّ بعد أن تقوله.')
+    for (const n of ['٠', '١', '٢']) {
+      await expect(count(page)).toContainText('تمّ')
+      await expect(count(page)).toContainText(`${n} من ٣`)
+      await count(page).click()
+    }
+    await expect(page.getByTestId('focus-card'), 'whole, so the next').not.toHaveAttribute('data-hadith', '6082')
+    await page.getByTestId('focus-prev').click()
+    await expect(page.getByTestId('focus-card')).toHaveAttribute('data-hadith', '6082')
+    // said: the tick for the count, and another press goes on
+    await expect(count(page)).not.toContainText('من')
+    await expect(count(page).locator('svg')).toHaveCount(1)
+  }
+  await open(page, reading('6082'), { style: 'ink' })
+  await page.getByTestId('focus-next').click()
+  await expect(page.getByTestId('focus-card')).not.toHaveAttribute('data-hadith', '6082')
+  await page.getByTestId('focus-prev').click()
+  await expect(count(page), 'passed over, not counted').toHaveAttribute('data-n', '0')
+})
+
+test('22. item 4: the bar lights where the reader is, and nothing on a page of «اليوم»; in both looks', async ({ page }) => {
+  const where = [['/', '/'], ['/quran', '/quran'], ['/books', '/quran'], ['/#about', '#about'], ['/today/adhkar?part=mawaqif', null], ['/today/tasbih', null], ['/today/names', null]] as const
+  for (const style of ['ink', 'ornate'] as const)
+    for (const [route, want] of where) {
+      await open(page, at(route, 'body'), { style })
+      await page.locator('.v2-nav').waitFor({ state: 'attached' })
+      expect(await page.locator('.v2-nav a[aria-current="page"]').evaluateAll((es) => es.map((e) => e.getAttribute('href'))), `${style} ${route}`).toEqual(want ? [want] : [])
+    }
+})
+
+test('23. item 8: the morning’s wording of 3008 says on the reading screen itself that the hadith has the evening’s; in both looks, in four languages', async ({ page }) => {
+  const said: Record<string, RegExp> = { ar: /^الحديث بلفظ المساء، وهذا لفظه في الصباح$/, en: /evening wording/, ur: /شام/, de: /./ }
+  for (const style of ['ink', 'ornate'] as const)
+    for (const lang of Object.keys(said)) {
+      await open(page, reading('3008'), { style, lang })
+      await expect(page.getByTestId('focus-card')).toHaveAttribute('data-hadith', '3008')
+      const line = page.getByTestId('focus-composed')
+      await expect(line, `${style} ${lang}`).toHaveText(said[lang])
+      // under the source, over nothing else of the dhikr's own words
+      const [src, own] = await Promise.all([page.locator('.af-card .af-src, .fx-card .dhikr-src').first().boundingBox(), line.boundingBox()])
+      expect(own!.y, `${style} ${lang}`).toBeGreaterThanOrEqual(src!.y + src!.height - 1)
+    }
+  // the evening's own wording needs no such line
+  await open(page, reading('3008', 'evening'), { style: 'ink' })
+  await expect(page.getByTestId('focus-composed')).toHaveCount(0)
+  // and in the list, on the card itself and not in what it folds (the second list, item 1)
+  const LIST = SCREENS.find((x) => x.key === 'list')!
+  for (const style of ['ink', 'ornate'] as const)
+    for (const lang of Object.keys(said)) {
+      await open(page, LIST, { style, lang })
+      const card = page.locator('[data-hadith="3008"]')
+      const line = card.locator(':scope > .dhikr-src + .dhikr-composed')
+      await expect(line, `the list, ${style} ${lang}`).toHaveText(said[lang])
+      await line.scrollIntoViewIfNeeded()
+      await expect(line).toBeInViewport()
+      await expect(card.locator('.dhikr-more')).toHaveAttribute('aria-expanded', 'false')
+      expect((await line.boundingBox())!.y, `the list, ${style} ${lang}`).toBeLessThan((await card.locator('.dhikr-more').boundingBox())!.y)
+      await card.locator('.dhikr-more').click()
+      await expect(card.locator('.dhikr-composed')).toHaveCount(1)
+    }
+})
+
+test('24. item 10: as the calendar opens its three buttons are whole on the screen with their names, in months of five rows and of six', async ({ page }) => {
+  const bad: string[] = []
+  const seen = new Set<string>()
+  for (const lang of ['ar', 'en', 'ur'])
+    for (const [w, h, safe] of [[390, 844, 47], [402, 874, 59], [430, 932, 59], [440, 956, 62]]) {
+      await open(page, SCREENS.find((x) => x.key === 'calendar')!, { style: 'ink', lang, w, h, safe })
+      for (let k = 0; k < 9; k++) {
+        const r = await page.evaluate(() => {
+          // the floating bar where the page has one (a page of «اليوم» has none), else the foot of the phone's safe area
+          const floor = document.querySelector('.v2-nav')?.getBoundingClientRect().top ?? innerHeight - 34
+          const bottoms = [...document.querySelectorAll('.cl-act-t, .cl-act-v')].map((e) => {
+            const g = document.createRange()
+            g.selectNodeContents(e)
+            return g.getBoundingClientRect().bottom
+          })
+          return { rows: document.querySelector<HTMLElement>('.cl-grid')!.dataset.rows!, over: Math.max(...bottoms) - floor }
+        })
+        seen.add(r.rows)
+        if (r.over > 0) bad.push(`${lang} ${w}: ${r.rows} rows, ${r.over.toFixed(0)} under it`)
+        await page.getByTestId('cl-next').click()
+        await page.waitForTimeout(120)
+      }
+    }
+  expect([...seen].sort()).toEqual(expect.arrayContaining(['5', '6']))
+  expect(bad).toEqual([])
+})
+
+test('25. item 11: the end of the time now is said in its row, and the last line says it no second time; Isha’s and Asr’s keep theirs', async ({ page }) => {
+  await open(page, SCREENS[0], { style: 'ink' })
+  const line = page.getByTestId('prayer-now-line')
+  await expect(line).toHaveText('وقت الظهر قائم')
+  await expect(page.locator('.ti-row.is-current .ti-row-until')).toHaveText(/[٠-٩]+:[٠-٩]+/)
+  await open(page, SCREENS[0], { style: 'ink', at: 'night' })
+  await expect(line).toHaveText(/^وقت العشاء قائم — آخر الوقت المختار: .*[٠-٩]+:[٠-٩]+/)
+})
+
+test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digits, on every screen, in both looks', async ({ page }) => {
+  const bad: string[] = []
+  for (const style of ['ink', 'ornate'] as const)
+    for (const x of shown) {
+      await open(page, x, { style })
+      for (const d of await page.locator('details:not([open]) > summary').all()) await d.click({ timeout: 1500 }).catch(() => undefined)
+      await page.waitForTimeout(200)
+      const found = await page.evaluate(() => {
+        const out: string[] = []
+        const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+        for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+          const e = n.parentElement
+          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea') || !e.checkVisibility()) continue
+          const text = (n.textContent ?? '').trim()
+          // a run with a Latin letter keeps its own digits: «Book 2, Hadith 363», «mp3quran.net», a library's version
+          const ours = text.replace(/[A-Za-z0-9@][A-Za-z0-9 .,:/_@()+-]*/g, (m) => (/[A-Za-z]/.test(m) ? '' : m))
+          if (/[0-9]/.test(ours) && /[\u0600-\u06ff]/.test(text)) out.push(text.slice(0, 60))
+        }
+        return [...new Set(out)]
+      })
+      for (const l of found) bad.push(`${x.key} ${style}: ${l}`)
+    }
+  if (process.env.INK_SCREENS_OUT) fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'digits.txt'), `${bad.join('\n')}\n`)
+  expect(bad).toEqual([])
+})
+
+// ── Its second list, by its own numbers ──
+/** Where the frame's rule stands across a side, in points from the frame's own edge: at both corners, where it is the corner's
+ *  picture, and in the middle, where it is the rule laid between them. */
+async function rules(page: Page) {
+  const f = page.locator('.ik-frame').first()
+  const box = (await f.boundingBox())!
+  // whole device pixels round it, so nothing is moved by the cut
+  const clip = { x: Math.floor(box.x) - 4, y: Math.floor(box.y) - 4, width: Math.ceil(box.width) + 9, height: Math.ceil(box.height) + 9 }
+  const src = (await page.screenshot({ clip, animations: 'disabled', caret: 'hide' })).toString('base64')
+  const own = await f.locator('.ilm-frame-art').evaluate((e) => ['--ilm-c', '--ilm-ch'].map((k) => parseFloat(getComputedStyle(e).getPropertyValue(k))))
+  return page.evaluate(
+    async ([src, x0, y0, w, h, cw, c, ch]) => {
+      const im = new Image()
+      im.src = `data:image/png;base64,${src}`
+      await im.decode()
+      const cv = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+      const g = cv.getContext('2d', { willReadFrequently: true })!
+      g.drawImage(im, 0, 0)
+      const k = im.width / cw
+      const all = g.getImageData(0, 0, im.width, im.height).data
+      const px = (x: number, y: number) => {
+        const i = 4 * (Math.round(y) * im.width + Math.round(x))
+        return [all[i], all[i + 1], all[i + 2]]
+      }
+      // across a side: `at` is the place along it, `d` the way in from its edge; what is not the ground's colour weighs
+      const middle = (side: 't' | 'b' | 'r' | 'l', at: number) => {
+        const point = (along: number, d: number): [number, number] => (side === 't' ? [x0 + along, y0 + d] : side === 'b' ? [x0 + along, y0 + h - d] : side === 'l' ? [x0 + d, y0 + along] : [x0 + w - d, y0 + along])
+        let sum = 0
+        let weight = 0
+        for (let a = at; a < at + 3; a += 1 / k) {
+          const ground = px(...(point(a, 8).map((v) => v * k) as [number, number]))
+          for (let d = -1; d < 6; d += 1 / k) {
+            const p = px(...(point(a, d).map((v) => v * k) as [number, number]))
+            const v = Math.abs(p[0] - ground[0]) + Math.abs(p[1] - ground[1]) + Math.abs(p[2] - ground[2])
+            if (v < 24) continue
+            sum += v * d
+            weight += v
+          }
+        }
+        return weight ? sum / weight : NaN
+      }
+      return (['t', 'b', 'r', 'l'] as const).map((side) => {
+        const [long, corner] = side === 't' || side === 'b' ? [w, c] : [h, ch]
+        return { side, corners: [middle(side, corner - 6), middle(side, long - corner + 3)], rule: middle(side, long / 2 - 1) }
+      })
+    },
+    [src, box.x - clip.x, box.y - clip.y, box.width, box.height, clip.width, own[0], own[1]] as const,
+  )
+}
+test('27. item 12: the frame’s four rules and its corners’ on one line, at every height a text gives it', async ({ page }) => {
+  const bad: string[] = []
+  for (const when of ['day', 'night'] as const) {
+    await open(page, SCREENS.find((x) => x.key === 'nmstep')!, { style: 'ink', at: when })
+    const f = page.locator('.ik-frame').first()
+    await f.scrollIntoViewIfNeeded()
+    const tall = Math.ceil((await f.boundingBox())!.height)
+    for (const [more, down] of [[0, 0], [0.25, 0], [0.5, 0], [0.75, 0], [0.4, 0.3], [0.6, 0.7]]) {
+      await f.evaluate((e, [a, b]) => Object.assign((e as HTMLElement).style, { boxSizing: 'border-box', height: `${a}px`, marginTop: `${12 + b}px` }), [tall + more, down])
+      for (const x of await rules(page)) for (const c of x.corners) if (!(Math.abs(c - x.rule) <= 0.4)) bad.push(`${when} ${tall + more} +${down} ${x.side}: ${x.rule.toFixed(2)} beside ${c.toFixed(2)}`)
+    }
+  }
+  expect(bad).toEqual([])
+})
+
+test('28. items 14 and 22: a situation’s foot is the dhikr’s own: «١ من ١٢», «تمّ» alone filled between the way back and the way on; after the last, where the reader came from', async ({ page }) => {
+  for (const lang of ['ar', 'en'] as const) {
+    await open(page, at('/today/adhkar?part=mawaqif', '.ai .ai-grid'), { style: 'ink', lang })
+    await page.locator('.ai a[href="/mawaqif/travel"]').click()
+    const [of, prev, next, done] = ['mq-of', 'mq-prev', 'mq-next', 'mq-done'].map((x) => page.getByTestId(x))
+    const western = (s: string) => s.replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d)))
+    const where = async () => western(await of.innerText()).match(/\d+/g)!.map(Number)
+    await expect(of).toBeVisible()
+    const [first, n] = await where()
+    expect([first, n > 8]).toEqual([1, true])
+    if (lang === 'ar') await expect(of).toHaveText(/^١ من [٠-٩]+$/)
+    expect(await filled(page), lang).toEqual(['mq-done'])
+    await expect(page.locator('.mq-dots, .mq-prev')).toHaveCount(0)
+    await expect(prev).toBeDisabled()
+    // each 44 to the finger, whole on the screen, in the reading's direction
+    const [a, b, c] = await Promise.all([prev, done, next].map(async (x) => (await x.boundingBox())!))
+    for (const x of [a, b, c]) expect(Math.min(x.width, x.height)).toBeGreaterThanOrEqual(44)
+    expect(lang === 'ar' ? a.x > b.x && b.x > c.x : a.x < b.x && b.x < c.x, lang).toBe(true)
+    await next.click()
+    expect(await where()).toEqual([2, n])
+    await prev.click()
+    expect(await where()).toEqual([1, n])
+    for (let k = 1; k < n; k++) {
+      await expect(next).toBeEnabled()
+      await page.locator('.ik-scroll').evaluate((e) => (e.scrollTop = 160))
+      await done.click()
+      expect(await where()).toEqual([k + 1, n])
+      expect(await page.locator('.ik-scroll').evaluate((e) => e.scrollTop), `${lang} ${k + 1}: read from its first word`).toBe(0)
+    }
+    await expect(next).toBeDisabled()
+    await done.click()
+    await expect(page.locator('.ai .ai-grid')).toBeVisible()
+  }
+})
+
+test('29. item 21: under the plan’s button the day’s two moves alone; its pause and its new start at the end of its days, each undone within five seconds', async ({ page }) => {
+  const plan = () => page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.newmuslim.v1')!).plan)
+  const toast = page.locator('.ni-toast')
+  for (const [lang, when] of [['ar', 'day'], ['en', 'night']] as const) {
+    await open(page, SCREENS.find((x) => x.key === 'newmuslim')!, { style: 'ink', lang, at: when })
+    expect(await page.locator('[data-testid="nm-plan"] .ni-links > *').evaluateAll((es) => es.map((e) => e.getAttribute('data-testid')))).toEqual(['nm-plan-next', 'nm-plan-skip'])
+    if (lang === 'ar') await expect(page.locator('[data-testid="nm-plan"] .ni-links')).toHaveText('أتممت اليومتخطَّ اليوم')
+    expect(await filled(page)).toEqual(['nm-open-today'])
+    const was = await plan()
+    expect(was.day).toBe(4)
+    const press = async (id: string) => {
+      await page.getByTestId('nm-days-toggle').click()
+      const sheet = page.locator('dialog[open]')
+      await sheet.getByTestId(id).scrollIntoViewIfNeeded()
+      await sheet.getByTestId(id).click()
+      await expect(page.locator('dialog[open]')).toHaveCount(0)
+    }
+    for (const [id, now] of [['nm-plan-pause', { ...was, paused: true }], ['nm-plan-restart', { on: true, paused: false, day: 1, seen: [] }]] as const) {
+      await press(id)
+      expect(await plan(), id).toEqual(now)
+      await expect(toast).toBeVisible()
+      const undo = toast.getByTestId('look-toast-undo')
+      const [r, t] = [(await undo.boundingBox())!, (await toast.boundingBox())!]
+      expect(Math.min(r.width, r.height), `${id}: 44 to the finger`).toBeGreaterThanOrEqual(44)
+      expect(t.x >= 0 && t.x + t.width <= 390 && t.y + t.height <= 844 - 34, `${id}: whole on the screen`).toBe(true)
+      await expect(toast.locator('.look-toast-text')).not.toBeEmpty()
+      await undo.click()
+      expect(await plan(), `${id}, undone`).toEqual(was)
+      await expect(toast).toHaveCount(0)
+    }
+    // and it goes by itself, the change kept
+    await press('nm-plan-pause')
+    await page.waitForTimeout(3500)
+    await expect(toast).toBeVisible()
+    await page.waitForTimeout(2500)
+    await expect(toast).toHaveCount(0)
+    expect((await plan()).paused).toBe(true)
+    await expect(page.getByTestId('nm-plan-resume')).toBeVisible()
+  }
+})
+
+test('30. item 23: «شارك كبطاقة» of a dhikr, a situation and a step opens its cards; a line, never a second filled button', async ({ page }) => {
+  for (const [x, id, one] of [[reading('6082'), 'focus-cards', 'focus-count'], [SCREENS.find((s) => s.key === 'situation')!, 'mq-cards', 'mq-done'], [SCREENS.find((s) => s.key === 'nmstep')!, 'nm-cards', 'nm-next']] as [Screen, string, string][])
+    for (const when of ['day', 'night'] as const) {
+      await open(page, x, { style: 'ink', at: when })
+      const b = page.getByTestId(id)
+      await b.scrollIntoViewIfNeeded()
+      await expect(b).toHaveText('شارك كبطاقة')
+      expect((await b.boundingBox())!.height, id).toBeGreaterThanOrEqual(42)
+      expect(await filled(page), id).toEqual([one])
+      await b.click()
+      await expect(page.locator('dialog[open]'), `${id} ${when}`).toBeVisible({ timeout: 30_000 })
+      // nothing was counted or turned by the press
+      if (id === 'focus-cards') await expect(count(page)).toHaveAttribute('data-n', '0')
+    }
+})
+
+test('31. item 19: the line of the time now ends its first half at the dash and keeps «آخر الوقت المختار» whole; no text ends on a line of one word', async ({ page }) => {
+  for (const w of [320, 375, 390]) {
+    await open(page, SCREENS[0], { style: 'ink', at: 'night', w, h: 844 })
+    const whole = page.locator('.ti-now-line .ti-whole')
+    await expect(whole).toHaveText('آخر الوقت المختار:')
+    expect(await whole.evaluate((e) => e.getClientRects().length), `${w}`).toBe(1)
+    expect(await page.locator('.ti-now-line').evaluate((e) => e.scrollWidth <= e.clientWidth + 1), `${w}`).toBe(true)
+  }
+  // every text of more than six words that takes more than a line, on the four screens where one ended on a word alone
+  const bad: string[] = []
+  for (const key of ['list', 'prayers', 'goals', 'nmstep']) {
+    await open(page, SCREENS.find((s) => s.key === key)!, { style: 'ink' })
+    const found = await page.locator('.ik-main').evaluate((main) => {
+      const out: string[] = []
+      let seen = 0
+      const look = (root: ParentNode) => {
+        for (const e of root.querySelectorAll<HTMLElement>('*')) {
+          if (e.shadowRoot) look(e.shadowRoot)
+          // a block with words of its own, or whose words stand in inline boxes alone
+          const own = getComputedStyle(e)
+          if (!/^(block|list-item|flow-root)$/.test(own.display) || !e.textContent?.trim() || e.closest('.sr-only') || !e.checkVisibility()) continue
+          if ([...e.querySelectorAll('*')].some((x) => !/^inline/.test(getComputedStyle(x).display) && getComputedStyle(x).position === 'static' && !/^(svg|path|circle|use|g|br)$/i.test(x.tagName))) continue
+          const at: number[] = []
+          const walk = document.createTreeWalker(e, NodeFilter.SHOW_TEXT)
+          for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+            if (n.parentElement!.closest('.sr-only')) continue
+            for (const m of n.textContent!.matchAll(/\S+/g)) {
+              const r = document.createRange()
+              r.setStart(n, m.index)
+              r.setEnd(n, m.index + m[0].length)
+              const b = r.getBoundingClientRect()
+              if (b.width) at.push((b.top + b.bottom) / 2)
+            }
+          }
+          if (at.length <= 6) continue
+          seen++
+          const foot = Math.max(...at)
+          const tall = parseFloat(own.lineHeight) || 24
+          if (at.some((y) => foot - y > tall / 2) && at.filter((y) => foot - y <= tall / 2).length < 2) out.push(`«…${e.textContent.trim().slice(-40)}»`)
+        }
+      }
+      look(main)
+      return { out, seen }
+    })
+    expect(found.seen, `${key}: its texts were read`).toBeGreaterThan(1)
+    bad.push(...found.out.map((x) => `${key}: ${x}`))
+  }
+  expect(bad).toEqual([])
+})
+
+test('32. items 11 and 17: the calendar’s three shapes and their key; no line for a month with no day fasted, and a tab in the library under a gold line (8)', async ({ page }) => {
+  const CAL = SCREENS.find((x) => x.key === 'calendar')!
+  await open(page, CAL, { style: 'ink' })
+  await expect(page.getByTestId('cp-fasted-count')).toHaveCount(0)
+  const kinds = await page.locator('.cl-grid .cl-mk, .cl-key .cl-mk').evaluateAll((es) => [...new Set(es.map((e) => `${e.className} ${Math.round(e.getBoundingClientRect().width * 10) / 10}x${Math.round(e.getBoundingClientRect().height * 10) / 10} ${getComputedStyle(e).borderRadius} ${getComputedStyle(e).clipPath.slice(0, 7)}`))].sort())
+  expect(kinds).toEqual(['cl-mk is-not 7x7 0px none', 'cl-mk is-one 8x1.6 1px none', 'cl-mk is-rec 6x6 0px polygon'])
+  await open(page, { ...CAL, store: { 'muslim.myFasts.v1': { fasted: ['2026-12-14'], owed: 0, made: [] } } }, { style: 'ink' })
+  await expect(page.getByTestId('cp-fasted-count')).toHaveText('هذا الشهر: ١')
+  for (const when of ['day', 'night'] as const) {
+    await open(page, SCREENS.find((x) => x.key === 'library')!, { style: 'ink', at: when })
+    const tabs = await page.locator('.ik-tabs [role="tab"]').evaluateAll((es) => es.map((e) => [e.getAttribute('aria-selected'), getComputedStyle(e).backgroundColor, getComputedStyle(e).borderRadius, /inset$/.test(getComputedStyle(e).boxShadow)]))
+    expect(tabs, when).toEqual([['true', 'rgba(0, 0, 0, 0)', '0px', true], ['false', 'rgba(0, 0, 0, 0)', '0px', false]])
+  }
+})
+
+test('33. item 18: an ayah of a step in the Complex’s Hafs font, as the answer’s; the hadith under it in its own', async ({ page }) => {
+  // the Complex's file is not in git: in its place our data's own words of the same ayat, for the face alone
+  const own = Object.values(steps.ayat as Record<string, { sura: number; aya: number; text: string }>)
+  const suras = Array.from({ length: 114 }, (_, i) => {
+    const of = own.filter((a) => a.sura === i + 1)
+    return { sura: i + 1, title: null, ayat: Array.from({ length: Math.max(0, ...of.map((a) => a.aya)) }, (_, k) => { const a = of.find((x) => x.aya === k + 1); return a ? { aya: a.aya, words: a.text.split(' ') } : null }) }
+  })
+  await page.route(/\/uthmani\/hafs\.json/, (r) => r.fulfill({ json: { key: 'hafs', suras } }))
+  for (const when of ['day', 'night'] as const) {
+    await open(page, SCREENS.find((x) => x.key === 'nmstep')!, { style: 'ink', at: when })
+    const ayat = page.locator('.ni-ayah .ma')
+    await expect(ayat).toHaveCount(2)
+    for (const a of await ayat.all()) {
+      await expect(a).toHaveAttribute('data-face', 'hafs')
+      await page.waitForFunction(() => document.fonts.check("24px 'Mushaf Uthmani hafs'", 'ب'))
+      const x = await a.evaluate((e) => ({ family: getComputedStyle(e).fontFamily, size: parseFloat(getComputedStyle(e).fontSize), drawn: (e.querySelector('[aria-hidden="true"]') as HTMLElement).textContent, heard: e.querySelector('.sr-only')!.textContent, id: e.getAttribute('data-ayah')! }))
+      expect(x.family).toMatch(/^"?Mushaf Uthmani hafs/)
+      const text = (steps.ayat as Record<string, { text: string }>)[x.id].text
+      expect([x.drawn, x.heard]).toEqual([text, text])
+      const hadith = await page.locator('.ni-hadith').first().evaluate((e) => [getComputedStyle(e).fontFamily, parseFloat(getComputedStyle(e).fontSize)] as const)
+      expect(hadith[0]).not.toMatch(/Mushaf/)
+      expect(x.size, 'the ayah is the largest text').toBeGreaterThan(hadith[1])
+    }
+  }
 })

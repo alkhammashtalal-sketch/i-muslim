@@ -140,7 +140,8 @@ export function useGoalsPage() {
   const qada = qadaStore.use()
   const [editing, setEditing] = useState(false)
   const [title, setTitle] = useState('')
-  const [target, setTarget] = useState(40)
+  // thirty by default, as in daily/Goals.tsx; a goal already kept stays as it is
+  const [target, setTarget] = useState(30)
   const today = localDay()
   const update = (g: Goal[], plan = false) => {
     setGoals(g)

@@ -6,6 +6,7 @@
 // (add-on 0072-add117): Amiri, which drew it before, attached each waqf mark to the space before it, displaced the
 // harakat and dotted the final yeh. Every other text (the sura's title, the name, a hadith, a saying) stays in Amiri.
 import { HAFS, inkSpacing, LINE_GAP, loadHafs } from '../cards/draw'
+import { joinOf } from '../daily/arabic-marks'
 import type { StoreMark } from './store-mark'
 import { drawQr, qrModules } from './store-qr'
 
@@ -390,8 +391,8 @@ export async function drawNameImage(input: NameImageInput): Promise<HTMLCanvasEl
     } else y = areaTop + areaH / 2
     ctx.fillStyle = c.gold
     ctx.font = `600 ${story ? 32 : 26}px ${UI_FONT}`
-    // «✦» between them: the image is Arabic, and a «·» beside Arabic-Indic digits reads as a zero (add-on 0072-add23 §4.4).
-    ctx.fillText([e.grade, e.attribution].filter(Boolean).join(' ✦ '), cx, y + 28)
+    // apart by the app's rule: the image is Arabic, and a «·» beside Arabic-Indic digits reads as a zero (add-on 0072-add23 §4.4)
+    ctx.fillText(joinOf(e.grade, e.attribution), cx, y + 28)
   }
   return canvas
 }
