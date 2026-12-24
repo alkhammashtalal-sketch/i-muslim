@@ -66,6 +66,8 @@ export type ReadingPlace = {
   toStart: () => void
   /** Keeps the ayah at the top of the screen through the page's next drawing (the page for the ayat, a print). */
   hold: () => void
+  /** The top bar grew or shrank by so much: what is being read stays where it is on the screen. */
+  shift: (by: number) => void
 }
 
 /** Follows the reading: which ayah is at the top, the bars, the last place. `shown`: the ayat are on the page; `drawn`
@@ -197,6 +199,12 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     const el = column()
     if (el && el.scrollTop > 0) c.current.next = { aya: live.get().aya, how: 'top' }
   }, [live])
+  const shift = useCallback((by: number) => {
+    const el = column()
+    if (!el || el.scrollTop <= 0) return
+    c.current.quiet = Math.max(c.current.quiet, performance.now() + 100)
+    el.scrollTop += by
+  }, [])
   // The text grows as its font comes in, and as the size is changed in a sheet over it: the same ayah stays at the top.
   useEffect(() => {
     const text = column()?.firstElementChild
@@ -235,7 +243,7 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     c.current.finished = false
     save()
   }, [bars, goTo, save])
-  return { live, bars, goTo, toStart, hold }
+  return { live, bars, goTo, toStart, hold, shift }
 }
 
 /** The top bar's words: the sura's name, and «الجزء س • صفحة ص» of the ayah at the top (another riwaya, whose ayat are
@@ -332,7 +340,6 @@ export function useOptions({ sura, mode, mushaf, otherRiwaya, translit }: { sura
   const { edition: ed } = useMushafPrefs()
   const m = MUSHAF[lang]
   const w = mushafInfo(mushaf).riwaya
-  const list = (a: string[]) => a.join(lang === 'ar' || lang === 'ur' ? '، ' : ', ')
   return optionRows({
     mode,
     recitation: !otherRiwaya,
@@ -351,7 +358,7 @@ export function useOptions({ sura, mode, mushaf, otherRiwaya, translit }: { sura
     },
     subs: {
       // what else the same sheet holds, by its own names
-      repeat: list([p.speed, p.after, p.sleep]),
+      repeat: [p.speed, p.after, p.sleep].join(' · '),
       download: s.downloadSub,
     },
   })

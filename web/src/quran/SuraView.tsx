@@ -255,7 +255,8 @@ export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded,
     if (id === 'masahif') setMasahif('list')
     if (id === 'qiraat') setQiraat(true)
   }
-  const top = <ReadingTop sura={sura} name={s?.name ?? ''} place={place} riwaya={otherRiwaya ? mushaf : null} light={light} onOptions={s ? () => setSheet('options') : undefined} />
+  // (a sura that did not come has no name here: its number, so the bar still says what it is)
+  const top = <ReadingTop sura={sura} name={s?.name ?? ''} num={data === 'error' ? fmt(t.suraNum, { n: num(sura) }) : undefined} place={place} riwaya={otherRiwaya ? mushaf : null} light={light} onOptions={s ? () => setSheet('options') : undefined} />
 
   if (data === 'error')
     return (

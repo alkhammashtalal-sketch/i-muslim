@@ -763,7 +763,8 @@ export default function App() {
           </header>
           )}
 
-          {!online && !premiumAsk && (
+          {/* (in a sura being read it is the reading's own, under its bar: ReaderParts.tsx) */}
+          {!online && !premiumAsk && !inReading && (
             <div className="banner banner-offline" role="status">
               {t.offline}
             </div>

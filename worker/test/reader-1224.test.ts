@@ -411,6 +411,23 @@ describe('the look holds to the rules', () => {
     expect(plays).toHaveLength(2)
     for (const m of plays) expect(contrast(m[1], m[2])).toBeGreaterThanOrEqual(4.5)
   })
+  it('«no connection» stands under the reading’s own bar, never over it at the clock', () => {
+    expect(read('web/src/App.tsx')).toContain('{!online && !premiumAsk && !inReading && (')
+    const parts = read('web/src/quran/read/ReaderParts.tsx')
+    const bar = parts.slice(parts.indexOf('export function ReadingTop('), parts.indexOf('export function ReadingPlayer('))
+    expect(bar.split('className="banner banner-offline" role="status"')).toHaveLength(2)
+    expect(bar.indexOf('banner-offline')).toBeGreaterThan(bar.indexOf('className="rdr-acts"'))
+    expect(css).toMatch(/\.rdr-top > \.banner \{\s*grid-column: 1 \/ -1;/)
+  })
+  it('the fade leaves the bar’s line clear, and the sura’s head is whole at rest', () => {
+    const fades = [...css.matchAll(/transparent calc\(var\(--rdr-over\) \+ (\d+)px\), #000 calc\(var\(--rdr-over\) \+ (\d+)px\)/g)]
+    expect(fades).toHaveLength(2) // the prefixed one and its own
+    const rest = Number(/padding-top: calc\(var\(--rdr-bar, 57px\) \+ (\d+)px\)/.exec(css)![1])
+    for (const [, clear, whole] of fades) {
+      expect(Number(clear)).toBeGreaterThanOrEqual(3)
+      expect(Number(whole)).toBeLessThanOrEqual(rest)
+    }
+  })
   it('a page coloured by the tajweed stays on the paper by night', () => {
     expect(read('web/src/quran/SuraView.tsx')).toContain("const light = sky === 'night' && uthHafs && colors ? 'dhuhr' : sky")
   })

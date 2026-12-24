@@ -18,10 +18,13 @@ import { IcBookmark, IcPause, IcPlay, IcSearch, IcStop } from '../../v2/reading/
 import { PLAYER } from '../../v2/reading/player-strings'
 import { IcTextSize } from '../../v2/reading/ReaderDisplay'
 import { useReadingStrings } from '../../v2/reading/ui'
+import type { InkAxes } from '../../v2/ink-centre'
+import { useInk } from '../../v2/use-ink'
 import { fmt } from '../format'
 import { RecitationCredit } from '../Listen'
 import { MUSHAF } from '../mushaf/strings'
 import type { ReadMode } from '../prefs'
+import { useOnline } from '../recitation'
 import { RECITATION } from '../recitation-strings'
 import { navigate } from '../route'
 import type { MushafKey } from '../uthmani'
@@ -38,6 +41,11 @@ export function useReadingLight() {
   return state ? lightOf(state) : 'dhuhr'
 }
 export type ReadingLight = ReturnType<typeof useReadingLight>
+
+/** What is centred by its ink (CLAUDE.md §8; ink-nudge.ts), for the letters of every language: a row's words together; a
+ *  row with a switch, its words alone (the switch is in the middle already); the player's two lines; the line of «no
+ *  connection». */
+const READ_INK: Record<string, InkAxes> = { '.rdr-row:not(.switch-row)': 'y', '.switch-row > .rdr-row-main': 'y', '.rdr-who': 'y', '.banner': 'y' }
 
 /** App.tsx's places for the ground and the two bars. */
 function useSlot(id: string) {
@@ -79,14 +87,21 @@ export function ReadingGround({ light }: { light: ReadingLight }) {
   )
 }
 
-/** A bar's height, for the column's room under it (read.css): it grows with the phone's text size. */
-function useRoom<T extends HTMLElement>(name: '--rdr-bar' | '--rdr-foot', slot: HTMLElement | null) {
+/** A bar's height, for the column's room under it (read.css): it grows with the phone's text size, and the top bar with
+ *  the line of «no connection» (`moved`: by how much, px). */
+function useRoom<T extends HTMLElement>(name: '--rdr-bar' | '--rdr-foot', slot: HTMLElement | null, moved?: (by: number) => void) {
   const ref = useRef<T>(null)
   useLayoutEffect(() => {
     const el = ref.current
     const col = document.getElementById('main')
     if (!slot || !el || !col) return
-    const put = () => col.style.setProperty(name, `${Math.round(el.offsetHeight)}px`)
+    const put = () => {
+      const was = parseFloat(col.style.getPropertyValue(name))
+      const h = Math.round(el.offsetHeight)
+      if (was === h) return
+      col.style.setProperty(name, `${h}px`)
+      if (was) moved?.(h - was)
+    }
     put()
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(put) : null
     ro?.observe(el)
@@ -94,7 +109,7 @@ function useRoom<T extends HTMLElement>(name: '--rdr-bar' | '--rdr-foot', slot: 
       ro?.disconnect()
       col.style.removeProperty(name)
     }
-  }, [name, slot])
+  }, [moved, name, slot])
   return ref
 }
 
@@ -106,14 +121,17 @@ const IcMore = () => (
   </svg>
 )
 
-export function ReadingTop({ sura, name, place, riwaya, light, onOptions }: { sura: number; name: string; place: ReadingPlace; riwaya: MushafKey | null; light: ReadingLight; onOptions?: () => void }) {
-  const { lang } = useI18n()
+/** `num`: «سورة ٣٦», for a sura that did not come, whose name came with it. */
+export function ReadingTop({ sura, name, num, place, riwaya, light, onOptions }: { sura: number; name: string; num?: string; place: ReadingPlace; riwaya: MushafKey | null; light: ReadingLight; onOptions?: () => void }) {
+  const { t, lang } = useI18n()
   const r = useReadingStrings()
   const m = MUSHAF[lang]
+  const online = useOnline()
+  const ink = useInk(true, READ_INK)
   const slot = useSlot('reading-top')
   const { hidden } = useLive(place.live)
   const at = useReadingTitle({ sura, live: place.live, riwaya })
-  const bar = useRoom<HTMLElement>('--rdr-bar', slot)
+  const bar = useRoom<HTMLElement>('--rdr-bar', slot, place.shift)
   if (!slot) return null
   return createPortal(
     <header ref={bar} className={`rdr-top${hidden ? ' is-hidden' : ''}`} data-light={light} data-testid="reading-top" onFocus={() => place.bars.step({ kind: 'focus' })}>
@@ -121,9 +139,13 @@ export function ReadingTop({ sura, name, place, riwaya, light, onOptions }: { su
         <IconChevronBack size={22} />
       </button>
       <div className="rdr-title">
-        <h1 lang="ar" dir="rtl">
-          {name || ' '}
-        </h1>
+        {num ? (
+          <h1 className="is-num">{num}</h1>
+        ) : (
+          <h1 lang="ar" dir="rtl">
+            {name || ' '}
+          </h1>
+        )}
         <p data-testid="reading-at">
           {at.riwaya ? (
             <bdi lang={lang === 'ar' || lang === 'ur' ? 'ar' : 'en-Latn'}>{at.riwaya}</bdi>
@@ -144,6 +166,12 @@ export function ReadingTop({ sura, name, place, riwaya, light, onOptions }: { su
           <IcMore />
         </button>
       </div>
+      {/* the app's own line, under this bar as it is under the app's header, never behind the clock */}
+      {!online && (
+        <p className="banner banner-offline" role="status" ref={ink}>
+          {t.offline}
+        </p>
+      )}
     </header>,
     slot,
   )
@@ -155,6 +183,7 @@ export function ReadingPlayer({ sura, ayat, place, light, onDisplay }: { sura: n
   const { hidden } = useLive(place.live)
   const p = usePlayer({ sura, ayat, live: place.live })
   const bar = useRoom<HTMLElement>('--rdr-foot', slot)
+  const ink = useInk(false, READ_INK)
   if (!slot) return null
   return createPortal(
     <section ref={bar} className={`rdr-foot listen-bar${hidden ? ' is-hidden' : ''}`} data-light={light} data-testid="reading-player" aria-label={PLAYER[lang].title} onFocus={() => place.bars.step({ kind: 'focus' })}>
@@ -163,7 +192,7 @@ export function ReadingPlayer({ sura, ayat, place, light, onDisplay }: { sura: n
       <p className="sr-only" data-testid="listen-hint">
         {fmt(WORD[lang].listenHint, { listen: RECITATION[lang].listen })}
       </p>
-      <div className={`rdr-pill${p.on ? ' is-on' : ''}`}>
+      <div className={`rdr-pill${p.on ? ' is-on' : ''}`} ref={ink}>
         <button type="button" className="rdr-play listen-main" onClick={p.press} disabled={p.disabled} aria-busy={p.busy} aria-label={p.label} aria-describedby="reading-line">
           {p.action === 'pause' ? <IcPause size={20} /> : <IcPlay size={20} />}
         </button>
@@ -197,6 +226,7 @@ export function ReadingPlayer({ sura, ayat, place, light, onDisplay }: { sura: n
 /** «…»: a row to an option, its name at the start and its present value at the end. */
 export function OptionsSheet({ open, onClose, sura, rows, onPick, onSwitch }: { open: boolean; onClose: () => void; sura: number; rows: OptionRow[]; onPick: (id: OptionId) => void; onSwitch: (id: OptionId, on: boolean) => void }) {
   const r = useReadingStrings()
+  const ink = useInk(false, READ_INK)
   const words = (x: OptionRow) => (
     <span className="rdr-row-main">
       <span className="rdr-row-label">{x.label}</span>
@@ -205,7 +235,7 @@ export function OptionsSheet({ open, onClose, sura, rows, onPick, onSwitch }: { 
   )
   return (
     <Sheet open={open} onClose={onClose} title={r.options}>
-      <div className="rdr-rows" data-testid="reading-options-sheet">
+      <div className="rdr-rows" ref={ink} data-testid="reading-options-sheet">
         {rows.map((x) =>
           x.kind === 'switch' ? (
             <label key={x.id} className="rdr-row switch-row">
@@ -234,9 +264,10 @@ export function OptionsSheet({ open, onClose, sura, rows, onPick, onSwitch }: { 
 /** «طريقة القراءة»: the page, or the ayat. */
 export function ModeSheet({ open, onClose, mode, onChoose }: { open: boolean; onClose: () => void; mode: ReadMode; onChoose: (m: ReadMode) => void }) {
   const { t } = useI18n()
+  const ink = useInk(false, READ_INK)
   return (
     <Sheet open={open} onClose={onClose} title={t.modeLabel}>
-      <div className="rdr-rows" role="radiogroup" aria-label={t.modeLabel}>
+      <div className="rdr-rows" ref={ink} role="radiogroup" aria-label={t.modeLabel}>
         {(
           [
             ['mushaf', t.modeMushaf],
