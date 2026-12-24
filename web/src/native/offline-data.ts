@@ -27,6 +27,7 @@
 import type { Meaning, PassageContext, PassageResponse, SuraAyah, SuraResponse } from '../../../shared/api'
 import { ASBAB_ALL_IDS, asbabIds } from '../../../shared/asbab'
 import { appFileOf } from '../../../shared/app-files'
+import { unitText } from '../i18n/units'
 
 /** One ayah as the app carries it: the fields of /api/sura/:n?en=1 and those of /api/passage/quran:s:a without al-Saadi. */
 export type BundledAyah = { aya: number; id: string; text: string; page: number; text_en?: string; ref: string; url: string; url_en?: string; muyassar?: string }
@@ -138,13 +139,7 @@ export function offlineRoute(url: URL, meaningLangs: readonly string[]): Offline
  *  bytes), one decimal, in the interface's digits; the unit spelled out where Latin letters would stand in another
  *  script (Arabic, Urdu, Bengali, Hindi). */
 export const sizeLabel = (bytes: number, locale: string) =>
-  new Intl.NumberFormat(locale, {
-    style: 'unit',
-    unit: 'megabyte',
-    unitDisplay: /^(ar|ur|bn|hi)\b/.test(locale) ? 'long' : 'short',
-    minimumFractionDigits: 1,
-    maximumFractionDigits: 1,
-  }).format(bytes / 1e6)
+  unitText(bytes / 1e6, 'megabyte', locale, /^(ar|ur|bn|hi)\b/.test(locale) ? 'long' : 'short', { minimumFractionDigits: 1, maximumFractionDigits: 1 })
 
 /** An ayah's panel that came from the app's copy: no al-Saadi entry at all. The Worker always sends one (its text, or
  *  `empty` where the source has none), so this is only ever true without a connection (reply 0037 §3.5). */
