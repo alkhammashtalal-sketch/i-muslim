@@ -26,6 +26,7 @@
 #    makes git fail instead of asking.
 # The build targets the generic simulator, so no simulator boots and no window opens (running it: ios-sim.sh).
 set -euo pipefail
+V=/Users/talal/i-muslim/scripts/heavy/valves.sh; [ -x "$V" ] && { bash "$V" || exit 3; }  # disk, swap and heat valves (Talal 10 Dec)
 
 MODE="${1:-sim}"
 WEB="$(cd "$(dirname "$0")/.." && pwd)"
