@@ -32,8 +32,12 @@ export const COPIES = [
   ['web/node_modules/@fontsource/amiri/LICENSE', 'fonts/LICENSE-amiri.txt'],
   // The live «اسم الله لليوم» (add-on 0072-add89 §2): the name card's paper, sky and shamsa at the app's /art/ paths,
   // and Amiri Regular for its ayah and quotes; loaded only when the card is built near the screen.
+  // (paper3x.webp and lapis3x.webp since all-pages-1224 §2: name-card.css names them, so the next build of live.css asks for
+  // them; the two before them stay while the built live.css still names them)
   ['web/public/art/paper.png', 'art/paper.png'],
   ['web/public/art/sky-lapis.png', 'art/sky-lapis.png'],
+  ['web/public/art/paper3x.webp', 'art/paper3x.webp'],
+  ['web/public/art/lapis3x.webp', 'art/lapis3x.webp'],
   ['web/public/art/medallion.png', 'art/medallion.png'],
   ['web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2', 'fonts/amiri-arabic-400-normal.woff2'],
 ]

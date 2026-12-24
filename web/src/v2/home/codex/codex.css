@@ -179,7 +179,7 @@
   top: 430px;
   width: 430px;
   height: 110px;
-  background: #f1e6cc url('/art/paper.png') 0 -430px / 320px;
+  background: #f1e6cc url('/art/paper3x.webp') 0 -430px / 320px;
   clip-path: path('M0 74 L132 74 C162 74 182 62 196 34 C203 20 209 8 215 0 C221 8 227 20 234 34 C248 62 268 74 298 74 L430 74 L430 110 L0 110 Z');
 }
 .cx1-folio-lines {
@@ -463,7 +463,7 @@
   width: 72px;
   height: 72px;
   border-radius: 50%;
-  background: #16295a url('/art/sky-lapis.png') center / cover;
+  background: #16295a url('/art/lapis3x.webp') center / 384px;
   box-shadow:
     inset 0 0 0 2px #b8913f,
     inset 0 0 0 5px #16295a,
@@ -500,7 +500,7 @@
   overflow: hidden;
   padding: 34px 12px 22px;
   border-radius: 200px 200px 6px 6px;
-  background: #16295a url('/art/sky-lapis.png') center / cover;
+  background: #16295a url('/art/lapis3x.webp') center / 384px;
   box-shadow:
     inset 0 0 0 1.5px #b8913f,
     inset 0 0 0 6px #16295a,

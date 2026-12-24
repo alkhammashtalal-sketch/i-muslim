@@ -1,6 +1,6 @@
 // «الصحراء» (rebuilt, add-on 0072-add196, after the cards' council): a warm sky (#FAF1DF to #ECD1A2) over three layers of
 // dunes, each in its own gradient with fine lines cut along its crest and a light line on its crest (#F7E3BB), the app's
-// paper (art/paper.png) laid over the whole card in overlay with no seam; on the cover a sun of tapering rays, a dot after
+// paper (art/paper3x.webp) laid over the whole card in overlay with no seam; on the cover a sun of tapering rays, a dot after
 // each long one, a dotted ring and an ivory disc, the title in it. The scenes are the round's own vectors (art/cards/
 // desert-cover.svg, desert-plain.svg and the small sun desert-sun.svg, made by its generator), drawn at the card's width,
 // never stretched; a story keeps the post's scene from its top, its sand going on under it; a square from its foot.

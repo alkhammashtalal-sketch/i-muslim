@@ -119,9 +119,9 @@ describe('the sky’s stars (add-on 0072-add53)', () => {
     for (const a of st) for (const b of st) if (a !== b) expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThanOrEqual(26 + a.r + b.r)
     for (const x of st) expect(STAR_SIZES.map(([r]) => r)).toContain(x.r)
   })
-  it('no tiled sky and no hand-placed ✦ is left: the picture is drawn once, as cover', () => {
+  it('no hand-placed ✦ is left: in the app the lapis is its seamless tile (all-pages-1224 §2), in the widgets drawn once', () => {
     const css = read('web/src/v2/daily/names/name-card.css')
-    expect(css).toMatch(/url\('\/art\/sky-lapis\.png'\) center \/ cover no-repeat/)
+    expect(css).toMatch(/url\('\/art\/lapis3x\.webp'\) center \/ 384px;/)
     expect(css).not.toMatch(/sky-stars\.png/)
     const theme = read('web/ios/App/MuslimWidgets/Theme.swift')
     expect(theme).not.toMatch(/TiledImage\(name:\s*"sky"/)

@@ -48,10 +48,23 @@ export function Lattice({ id, line, fill, sw, s = 26 }: { id: string; line: stri
   )
 }
 
+/** The painting's lapis over a box: its seamless tile (public/art/lapis3x.webp, 1152 px) at 384, 3 px a point, as the
+ *  style sheets lay it (all-pages-1224 §2; the 1121 × 253 picture stretched over the hero before it was about 7 times its
+ *  size). Under the tiles their own mean colour, so an edge between two at a scaled size shows no hairline. */
+const TILE = 384
+const LapisTiles = ({ w, h }: { w: number; h: number }) => (
+  <>
+    <rect width={w} height={h} fill="#192e55" />
+    {Array.from({ length: Math.ceil(h / TILE) }, (_, r) =>
+      Array.from({ length: Math.ceil(w / TILE) }, (_, c) => <image key={`${r}.${c}`} href="/art/lapis3x.webp" x={c * TILE} y={r * TILE} width={TILE} height={TILE} />),
+    )}
+  </>
+)
+
 /** The lapis texture as an SVG pattern (gen3.lapis_pattern: the painting's lapis, the app's own file). */
 export const LapisPattern = ({ id, w, h }: { id: string; w: number; h: number }) => (
   <pattern id={id} patternUnits="userSpaceOnUse" width={w} height={h}>
-    <image href="/art/sky-lapis.png" width={w} height={h} preserveAspectRatio="xMidYMid slice" />
+    <LapisTiles w={w} h={h} />
   </pattern>
 )
 
@@ -367,7 +380,7 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
         <rect width="430" height={ROOM} />
       </clipPath>
       <g className="mh-room" transform="scale(1 -1)" clipPath={`url(#${id}rc)`}>
-        <image href="/art/sky-lapis.png" width="430" height={HB} preserveAspectRatio="xMidYMid slice" />
+        <LapisTiles w={430} h={ROOM} />
         {arch !== 'band' && <rect width="430" height={ROOM} fill={`url(#${id}g)`} />}
       </g>
     </svg>

@@ -17,6 +17,7 @@ import '../v2/sources/sources.css'
 import './library-books.css'
 import { LibraryTabs } from './LibraryTabs'
 import { LIB, type LibStrings } from './strings-library'
+import { ArtDivider, ArtStar } from '../v2/ornament/ArtKit'
 
 export type Edition = { lang: string; title: string; by?: string; url: string; file?: string }
 export type Book = { id: string; group: keyof LibStrings['groups']; lang?: string; title: string; titleEn?: string; author?: string; authorEn?: string; publisher?: string; publisherEn?: string; url: string; reader?: string; editions: Edition[]; uses?: string[] }
@@ -144,6 +145,7 @@ export function Library({ entry }: { entry?: string }) {
   const s = LIB[lang]
   return (
     <div className="reader-index lib" data-testid="library">
+      {import.meta.env.VITE_ART_KIT === 'on' && <ArtDivider />}
       <LibraryTabs current="books" />
       <h1 className="lib-h1">{s.title}</h1>
       <p className="sr-intro">{s.intro}</p>
@@ -153,7 +155,10 @@ export function Library({ entry }: { entry?: string }) {
         return (
           <section key={g} className="sr-group" aria-labelledby={`lib-g-${g}`} data-group={g}>
             <div className="sr-group-h">
-              <h2 id={`lib-g-${g}`}>{s.groups[g]}</h2>
+              <h2 id={`lib-g-${g}`}>
+                {import.meta.env.VITE_ART_KIT === 'on' && <ArtStar />}
+                {s.groups[g]}
+              </h2>
             </div>
             <div className="sr-card lib-list">
               {list.map((b) => (

@@ -34,6 +34,7 @@ import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
 import { AutoAndroid, SituationActions } from '../../../native/android/Mawaqif'
+import { ArtFrame, UNBOXED } from '../../ornament/ArtKit'
 import './mawaqif.css'
 
 /** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the page in
@@ -154,6 +155,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextStep = steps[at + 1]
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
+  const words = <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" boxStyle={import.meta.env.VITE_ART_KIT === 'on' ? UNBOXED : undefined} textClass="mq-words" />
   return (
     // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
     <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
@@ -177,7 +179,11 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
         {timesOf(sit.id) && <TimesPanel part={sit.id as TimeKey} notes={notes} />}
         <section className="mq-card" {...(item.kind === 'quran' ? { 'aria-label': item.intro[lang] } : { 'aria-labelledby': 'mq-box' })} data-hadith={item.hadith} data-step={cur.index}>
           <p className="mq-intro">{item.intro[lang]}</p>
-          <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" textClass="mq-words" />
+          {import.meta.env.VITE_ART_KIT === 'on' && item.kind === 'say' ? (
+            <ArtFrame>{words}</ArtFrame>
+          ) : (
+            words
+          )}
           {/* Decision 15 of 1.3 and add-on 0072-add264: how to say the words in the reader's letters, and their meaning
               from Hisn al-Muslim in the reader's language (else its English), where an approved source has them. */}
           {item.kind === 'say' && <DhikrSay files={say} k={`mq:${sit.id}-${cur.index}`} />}

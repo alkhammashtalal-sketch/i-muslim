@@ -22,12 +22,12 @@
   flex-direction: column;
   overflow-y: auto;
   overscroll-behavior: contain;
-  background: #f6f1e4 url('/art/paper.png') 0 0 / 300px 300px repeat;
+  background: #f6f1e4 url('/art/paper3x.webp') 0 0 / 300px 300px repeat;
   color: #1d1914;
   font-family: var(--font-ui);
 }
 .up-page.is-night {
-  background: #0f1f45 url('/art/sky-lapis.png') center / cover no-repeat;
+  background: #0f1f45 url('/art/lapis3x.webp') center / 384px;
   color: #f3ead6;
 }
 .up-medal {

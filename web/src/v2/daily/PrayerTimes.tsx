@@ -50,6 +50,7 @@ import './prayer-now.css'
 import { NameKhilafBox } from './names/NameKhilaf'
 import type { NameView } from './names/name-day-api'
 import disputed from '../../../../data/disputed-views.json'
+import { ArtHeadpiece } from '../ornament/ArtKit'
 // 1.4.0 «كل شيء يعمل من أول فتح»: the gentle permission card (nothing while DEFAULTS_LIVE is off)
 const JourneyCard = lazy(() => import('../journey/JourneyCard'))
 // B12 (relay/w1/topics/times-premium.md): the premium design of this screen, in a build with VITE_POLISH_TIMES=on only.
@@ -59,6 +60,14 @@ const TimesPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => imp
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
+
+/** The headpiece's opening on this page (VITE_ART_KIT=on), as the board: the place over the day, the next prayer's name over
+ *  its time, all in the middle, with no card. Written on the page itself, so it stands so before the art comes. */
+const OPEN = {
+  place: { flexDirection: 'column', alignItems: 'center', gap: 0, padding: 0 },
+  next: { display: 'flex', flexDirection: 'column', alignItems: 'stretch', padding: '6px 0 0' },
+  row: { flexDirection: 'column', alignItems: 'center' },
+} as const
 
 const SIX = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
 const ISHA_DIFFER = (disputed as unknown as { places: { key: string; where: string[]; views: unknown[] }[] }).places.find((p) => p.where.includes('times:isha-after-midnight'))
@@ -322,9 +331,10 @@ export function PrayerTimes() {
       </Suspense>
     )
 
-  return (
-    <Screen title={s.timesTitle}>
-      <div className="dt-placerow">
+  // the place, the day and the next prayer in the rose headpiece (all-pages-1224 §5), in a build with VITE_ART_KIT=on
+  const inHead = import.meta.env.VITE_ART_KIT === 'on' && !!place && !!state
+  const placeRow = (
+      <div className="dt-placerow" style={import.meta.env.VITE_ART_KIT === 'on' && inHead ? OPEN.place : undefined}>
         <button type="button" className="dt-place-btn" onClick={() => setSheet('place')} aria-label={fill(s.changePlace, { place: placeName ?? s.placeTitle })}>
           <IcPin />
           {place ? (
@@ -345,6 +355,19 @@ export function PrayerTimes() {
           <bdi>{greg}</bdi>
         </span>
       </div>
+  )
+  const nextCard = state && <NextCard state={state} now={now} t={t} friday={friday} />
+
+  return (
+    <Screen title={s.timesTitle}>
+      {import.meta.env.VITE_ART_KIT === 'on' ? (
+        <ArtHeadpiece bare={!inHead}>
+          {placeRow}
+          {inHead && <NextCard state={state} now={now} t={t} friday={friday} open />}
+        </ArtHeadpiece>
+      ) : (
+        placeRow
+      )}
 
       <CityPrompt />
       {isNative() && (
@@ -363,7 +386,7 @@ export function PrayerTimes() {
         </section>
       ) : (
         <>
-          <NextCard state={state} now={now} t={t} friday={friday} />
+          {!inHead && nextCard}
           {isNative() && <LockCountdown lang={lang} />}
           <section className="dt-card dt-rows" aria-label={s.timesTitle}>
             {SIX.map((n) => (
@@ -475,7 +498,9 @@ export function PrayerTimes() {
   )
 }
 
-function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerState>; now: Date; t: (d: Date) => string; friday: boolean }) {
+/** `open`: in the headpiece (VITE_ART_KIT=on), with no card round it and the next prayer first, in the page as it is on the
+ *  screen, so a screen reader hears it first too; the card everywhere else keeps its order. */
+function NextCard({ state, now, t, friday, open = false }: { state: ReturnType<typeof prayerState>; now: Date; t: (d: Date) => string; friday: boolean; open?: boolean }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const pn = PRAYER_NOW[lang]
@@ -508,8 +533,9 @@ function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerSt
   const fromName = cur.current ? nameOf(cur.current) : cur.period === 'after_midnight' ? WIDGET_STRINGS[lang].midnight : s.prayers.sunrise
   const toName = cur.current ? ends(cur.endReason!) : nameOf(next.name)
   const pct = Math.round(cur.done * 100)
-  return (
-    <section className="dt-card dt-next" data-period={cur.period} data-current={cur.current ?? undefined}>
+  // the prayer whose time is current, with its bar
+  const current = (
+    <>
       <div className={`dt-now-line${wait ? ' is-wait' : ''}`} data-testid="prayer-now-line">
         {line}
       </div>
@@ -539,18 +565,38 @@ function NextCard({ state, now, t, friday }: { state: ReturnType<typeof prayerSt
           {toName} {t(cur.bar.to)}
         </span>
       </div>
-      <div className="dt-next-sep" />
+    </>
+  )
+  const coming = (
+    <>
       <div className="dt-muted">{s.nextPrayer}</div>
-      <div className="dt-next-row">
+      <div className="dt-next-row" style={import.meta.env.VITE_ART_KIT === 'on' && open ? OPEN.row : undefined}>
         <span className="dt-next-name">{nameOf(next.name)}</span>
         <span className="dt-next-at">{t(next.at)}</span>
       </div>
       <div className="dt-next-in">{fill(s.inDuration, { d: duration(next.at.getTime() - now.getTime(), lang, s) })}</div>
-      {forbidden && (
-        <div className="dt-next-forbidden" data-forbidden={forbidden.key}>
-          {fill(s.forbiddenNowLine, { b: t(forbidden.to) })}
-        </div>
-      )}
+    </>
+  )
+  const warn = forbidden && (
+    <div className="dt-next-forbidden" data-forbidden={forbidden.key}>
+      {fill(s.forbiddenNowLine, { b: t(forbidden.to) })}
+    </div>
+  )
+  if (import.meta.env.VITE_ART_KIT === 'on' && open)
+    return (
+      <section className="dt-next" style={OPEN.next} data-period={cur.period} data-current={cur.current ?? undefined}>
+        {coming}
+        <div className="dt-next-sep" />
+        {current}
+        {warn}
+      </section>
+    )
+  return (
+    <section className="dt-card dt-next" data-period={cur.period} data-current={cur.current ?? undefined}>
+      {current}
+      <div className="dt-next-sep" />
+      {coming}
+      {warn}
     </section>
   )
 }

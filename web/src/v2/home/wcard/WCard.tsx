@@ -2,7 +2,7 @@
 // relay/w1/home-design/, every size and colour from tools/build.py): the lapis sky with the widget's stars (the same
 // seeded steps as Theme.swift SkyStarField, sky-stars.ts) and its SkyLight by the time of day (NameViews.swift), the gold
 // band, the paper with its inset gold frame, the round open button, the grade badge, the share pill and the dots.
-// Ported, not redrawn: the pictures are the app's own files (/art/sky-lapis.png, /art/paper.png, /art/medallion.png),
+// Ported, not redrawn: the pictures are the app's own files (/art/lapis3x.webp, /art/paper3x.webp, /art/medallion.png),
 // drawn whole, never recompressed.
 //
 // How a card of «يومك» is drawn (useWMode): `old` outside «يومك» and at the expanded size (the section as it always
