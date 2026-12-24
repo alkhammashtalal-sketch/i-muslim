@@ -79,7 +79,7 @@
 - **الواجهة:** Vite + React + TypeScript و`vite-plugin-pwa`؛ IBM Plex Sans Arabic وAmiri مستضافان ذاتيًا (`@fontsource`، OFL)، لا من خوادم خارجية.
 - **الخادم:** Cloudflare Worker واحد للواجهة (Static Assets) و`/api/*`؛ وإن تعذّر فPages + Worker مع الإبلاغ.
 - **التضمين:** Workers AI `@cf/baai/bge-m3` (1024 بُعدًا) للفهرسة والسؤال. **الفهرس:** Vectorize `imuslim-passages`، cosine. **القاعدة:** D1 `imuslim` (المقاطع، FTS5، الكاش، الأسئلة الشائعة، الحدود).
-- **النموذج:** DeepSeek V4 Flash على Workers AI (`@cf/deepseek-ai/deepseek-v4-flash-0731`) عبر ربط `AI`، بلا حساب ولا مفتاح. الإعداد `worker/src/config/llm.json`: `provider` = `workers-ai`، `temperature` 0، `maxTokens` 700؛ ومسار `openai` بمفتاح `LLM_API_KEY` بديل.
+- **النموذج:** DeepSeek V4.1 Flash على Workers AI (`@cf/deepseek-ai/deepseek-v4.1-flash-1017`، بدل `deepseek-v4-flash-0731` الذي أوقفته Cloudflare في 20 نوفمبر؛ طلال 19 نوفمبر، `llm.json`) عبر ربط `AI`، بلا حساب ولا مفتاح. الإعداد `worker/src/config/llm.json`: `provider` = `workers-ai`، `temperature` 0، `maxTokens` 700؛ ومسار `openai` بمفتاح `LLM_API_KEY` بديل.
 - **الخطة:** Workers Paid (5 دولارات).
 - **مسار `POST /api/ask`** (`{ q, lang, simple }`) بخطواته الثماني في المهارة `ask-pipeline`: الحد اليومي ببصمة IP بملح يومي لا يُخزَّن معه العنوان، وبوابة المستوى بلا نموذج، والكاش لأ وب، والاسترجاع الهجين، والاستدعاء الواحد، والتحقق، والسقف الشهري.
 
