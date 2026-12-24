@@ -71,18 +71,20 @@ crashes() { local n; n=$(sh_ logcat -d -b crash | grep -c "$ID"); verdict "$([ "
 # ---- «منبّه السحور» without the grant
 # standing now: the system's list of records (its archive below keeps those already gone)
 note() { sh_ dumpsys notification --noredact | grep -cE 'NotificationRecord\(.*channel=suhoor-note-'; }
-service() { sh_ dumpsys activity services "$ID" | grep -c 'SuhoorService'; }
+# ringing in the foreground: a start the system refused leaves the service's name in the list (seen on 17: 3 lines, nothing
+# running), which had the later rounds «ring» minutes before their time
+service() { sh_ dumpsys activity services "$ID" | grep -A40 'SuhoorService' | grep -c 'isForeground=true'; }
 # the players the system has started now: usage and state, whoever holds them (a notification's sound is the system's)
 players() { sh_ dumpsys audio | grep -E 'AudioPlaybackConfiguration.*state:started' | grep -oE 'usage=[A-Z_]+' | sort -u | tr '\n' ' '; }
-# rings <seconds ahead> <seconds to wait after it>: sets LATE (s after its time), or fails
+# rings <seconds ahead> <seconds to wait after it>: sets LATE (s after its time), or fails; LEFT: Fajr so many minutes after
 rings() {
   local at t
-  sh_ am start -n "$ID/.suhoor.SuhoorProbeActivity" -e in "$1" > /dev/null; at=$(($(now) + $1)); sleep 4
+  sh_ am start -n "$ID/.suhoor.SuhoorProbeActivity" -e in "$1" ${LEFT:+-e left "$LEFT"} > /dev/null; at=$(($(now) + $1)); sleep 4
   sh_ dumpsys alarm | grep -B3 -A12 "suhoor.ALARM" | grep -E 'suhoor|window=|whenElapsed|type=' | head -12 >> "$OUT/alarms.txt"
   gone; asleep
   [ "${2:-}" ] && [ "${DOZE:-}" ] && { sh_ dumpsys battery unplug > /dev/null; sh_ dumpsys deviceidle force-idle | tail -1 >> "$RES"; }
   while t=$(now); [ "$t" -lt $((at + $2)) ]; do
-    if [ "$(note)" != 0 ] || [ "$(service)" != 0 ]; then LATE=$((t - at)); return 0; fi
+    if [ "$(note)" != 0 ] || [ "$(service)" != 0 ]; then LATE=$((t - at)); [ "$LATE" -ge -5 ]; return; fi
     sleep 5
   done
   return 1
@@ -108,6 +110,18 @@ exact() {
     verdict $r "and it rings again ($(($(now) - from)) s later)"
     if [ $r = 0 ]; then awake; sh_ cmd statusbar expand-notifications; sleep 3; pic exact-again; press 'إيقاف'; sleep 4
       verdict "$([ "$(note)" = 0 ] && ! players | grep -q USAGE_ALARM && echo 0 || echo 1)" "«إيقاف» ends it"; fi
+  fi
+  # the least choice, a quarter of an hour before Fajr: «غفوة» still rings, a minute before Fajr at the latest (900 s after
+  # the alarm's time), however long the system holds it back (SuhoorRules.snoozeAt)
+  log "== a quarter of an hour before Fajr"
+  sh_ cmd statusbar collapse; LEFT=15; LATE=; rings 180 700; r=$?; LEFT=
+  verdict $r "rings (${LATE:-never} s after its time)"
+  if [ $r = 0 ]; then
+    local at; at=$(($(now) - LATE)); awake; sh_ cmd statusbar expand-notifications; sleep 3
+    press 'غفوة' || BAD=1; sleep 4; asleep; r=1
+    while [ $(($(now) - at)) -lt 1000 ]; do [ "$(note)" != 0 ] && { r=0; break; }; sleep 5; done
+    c=$(($(now) - at)); verdict "$([ $r = 0 ] && [ $c -le 850 ] && echo 0 || echo 1)" "«غفوة» there rings again $([ $r = 0 ] && echo "$c s" || echo "never, $c s") after the alarm's time (Fajr at 900)"
+    [ $r = 0 ] && { awake; sh_ cmd statusbar expand-notifications; sleep 3; pic exact-near-fajr; press 'إيقاف'; sleep 4; }
   fi
   if [ "${DOZE_TOO:-1}" = 1 ]; then
     log "== the phone deep asleep (doze)"
