@@ -1,0 +1,259 @@
+// Android's back button on the emulator, step by step (web/src/native/android/back.ts; DELIVERY-1.4 row 5.2): the real
+// button (keyevent 4, and once the system's own back gesture), the app's page read over the web view's debugging port
+// (a debug build's), and the system's word on what is in front. One case after another, PASS or FAIL for each.
+//   node page.mjs back      (ANDROID_HOME, OUT; the app installed)
+// And two hands for the sound rounds (cloud.sh audio): `seed`, the app past its welcome with a place; `listen`, a sura
+// opened and its recitation started by a touch.
+// Node alone (24: fetch and WebSocket are built in); nothing to install.
+import { execFileSync } from 'node:child_process'
+import fs from 'node:fs'
+import path from 'node:path'
+
+const ADB = path.join(process.env.ANDROID_HOME, 'platform-tools/adb')
+const ID = 'com.alkhammashtalal.imuslim'
+const OUT = process.env.OUT
+const RES = path.join(OUT, 'result.txt')
+const say = (s) => (console.log(s), fs.appendFileSync(RES, `${s}\n`))
+const adb = (...a) => execFileSync(ADB, a, { encoding: 'utf8', maxBuffer: 256e6, timeout: 90_000 }).replace(/\r/g, '').trim()
+const sh = (c) => adb('shell', c)
+const quiet = (f, or = '') => { try { return f() } catch { return or } }
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
+const shot = (name) => fs.writeFileSync(path.join(OUT, `${name}.png`), execFileSync(ADB, ['exec-out', 'screencap', '-p'], { maxBuffer: 256e6 }))
+const pid = () => quiet(() => sh(`pidof ${ID}`)).split(' ')[0]
+/** Is the app in front, by the system's own word? */
+const front = () => /(?:topResumedActivity|mResumedActivity)[^\n]*com\.alkhammashtalal\.imuslim/.test(sh('dumpsys activity activities'))
+
+// ---- the page, over the web view's debugging port
+let ws = null
+let n = 0
+const waiting = new Map()
+async function attach() {
+  quiet(() => ws?.close())
+  for (let i = 0; i < 80; i++, await sleep(500)) {
+    const p = pid()
+    if (!p) continue
+    quiet(() => adb('forward', 'tcp:9223', `localabstract:webview_devtools_remote_${p}`))
+    const list = await fetch('http://127.0.0.1:9223/json').then((r) => r.json()).catch(() => [])
+    const t = list.find((x) => x.type === 'page' && x.webSocketDebuggerUrl)
+    if (!t) continue
+    ws = new WebSocket(t.webSocketDebuggerUrl)
+    const open = await new Promise((r) => ((ws.onopen = () => r(true)), (ws.onerror = () => r(false))))
+    if (!open) continue
+    ws.onmessage = (m) => {
+      const d = JSON.parse(m.data)
+      const w = waiting.get(d.id)
+      if (w) (waiting.delete(d.id), d.error ? w[1](new Error(d.error.message)) : w[0](d.result))
+    }
+    return
+  }
+  throw new Error('the web view did not answer on its debugging port')
+}
+const cdp = (method, params = {}) =>
+  Promise.race([
+    new Promise((ok, no) => (waiting.set(++n, [ok, no]), ws.send(JSON.stringify({ id: n, method, params })))),
+    sleep(30_000).then(() => Promise.reject(new Error(`${method}: no answer in 30 s`))),
+  ])
+async function js(code) {
+  const r = await cdp('Runtime.evaluate', { expression: code, awaitPromise: true, returnByValue: true })
+  if (r.exceptionDetails) throw new Error(r.exceptionDetails.exception?.description ?? r.exceptionDetails.text)
+  return r.result.value
+}
+async function until(what, code, ms = 30_000) {
+  const end = Date.now() + ms
+  for (;;) {
+    if (await js(`!!(${code})`).catch(() => false)) return
+    if (Date.now() > end) throw new Error(`${what}: not in ${ms / 1000} s`)
+    await sleep(300)
+  }
+}
+/** Where the app is: its address, the open sheets, the layers over the page, an answer. */
+const where = async () =>
+  JSON.parse(await js(`JSON.stringify({ at: location.pathname + location.hash, sheets: document.querySelectorAll('dialog[open]').length, over: document.querySelectorAll('[data-back]').length, answer: !!document.querySelector('.shell[data-answer]') })`))
+const tap = (sel) => js(`(() => { const e = [...document.querySelectorAll(${JSON.stringify(sel)})].find((x) => x.getClientRects().length); if (!e) throw new Error('not on the page: ' + ${JSON.stringify(sel)}); e.click() })()`)
+/** As the app's own navigate() does (web/src/quran/route.ts): an entry in the history, and the page told. */
+const go = (to) => js(`(history.pushState(null, '', ${JSON.stringify(to)}), dispatchEvent(new PopStateEvent('popstate')))`)
+
+const SETTINGS = (extra) => ({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...extra })
+const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
+/** The app closed, its kept choices as a user who has been through the welcome would have (Preferences' own file). */
+function seed(settings = {}) {
+  sh(`am force-stop ${ID}`)
+  const keys = { 'muslim.welcome.v1': '1', 'muslim.place.v1': JSON.stringify(PLACE), 'imuslim.settings.v1': JSON.stringify(SETTINGS(settings)), 'storage.moved.v1': '{"at":"2026-12-24","n":0}' }
+  const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
+  const f = path.join(OUT, 'CapacitorStorage.xml')
+  fs.writeFileSync(f, `<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n${Object.entries(keys).map(([k, v]) => `<string name="${x(k)}">${x(v)}</string>`).join('\n')}\n</map>\n`)
+  const uid = sh(`stat -c %u /data/data/${ID}`)
+  sh(`mkdir -p /data/data/${ID}/shared_prefs`)
+  adb('push', f, `/data/data/${ID}/shared_prefs/CapacitorStorage.xml`)
+  sh(`chown -R ${uid}:${uid} /data/data/${ID}/shared_prefs && restorecon -R /data/data/${ID}/shared_prefs`)
+}
+async function start(link) {
+  sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
+  await attach()
+  await until('the app drawn', `document.querySelector('.shell') && document.readyState === 'complete'`, 60_000)
+  await sleep(2500)
+}
+const back = async () => (sh('input keyevent 4'), await sleep(1500))
+
+let bad = 0
+/** One step: the back button, then what is expected. `want.front` false: in the background, its process alive. */
+async function step(name, want, how = back) {
+  const was = pid()
+  await how()
+  let ok = true
+  let got
+  if (want.front === false) {
+    got = { front: front(), alive: pid() === was && !!was }
+    ok = got.front === false && got.alive
+  } else {
+    got = front() ? { front: true, ...(await where()) } : { front: false }
+    ok = got.front === true && Object.entries(want).every(([k, v]) => got[k] === v)
+  }
+  if (!ok) (bad++, quiet(() => shot(`fail-${name.replace(/[^\w]+/g, '-')}`)))
+  say(`${ok ? 'PASS' : 'FAIL'} ${name}${ok ? '' : ` wanted ${JSON.stringify(want)}`} ${JSON.stringify(got)}`)
+}
+async function scene(title, f) {
+  say(`== ${title}`)
+  try {
+    await f()
+  } catch (e) {
+    bad++
+    quiet(() => shot(`stopped-${title.replace(/[^\w]+/g, '-')}`))
+    say(`FAIL ${title}: stopped, ${e.message.split('\n')[0]}`)
+  }
+}
+
+async function backButton() {
+  const premium = process.env.RELEASE_FLAGS === 'premium'
+  seed()
+  await scene('the home page', async () => {
+    await start()
+    shot('home')
+    await step('home: to the background, kept alive', { front: false })
+    await start()
+    await step('home, come back to and back again', { front: false })
+  })
+  await scene('the Quran', async () => {
+    await start()
+    await go('/quran')
+    await go('/quran/36')
+    await until('the sura', `document.querySelector('button.ayah-num')`, 60_000)
+    await tap('button.ayah-num')
+    await until('the ayah’s sheet', `document.querySelector('dialog[open]')`)
+    shot('ayah-sheet')
+    await step('an ayah’s sheet closes, the sura stays', { sheets: 0, front: true })
+    const at = (await where()).at
+    say(`   the sura is at ${at}`)
+    await step('the sura: to the list', { at: '/quran' })
+    await step('the list: to the home page', { at: '/' })
+    await step('and out', { front: false })
+  })
+  await scene('«حول»', async () => {
+    await start()
+    await go('/quran')
+    await js(`location.hash = 'about'`)
+    await sleep(1000)
+    await step('«حول» over the library closes', { at: '/quran' })
+    await step('the library: home', { at: '/' })
+  })
+  await scene('an answer', async () => {
+    seed()
+    await start()
+    await go('/ask')
+    await until('the question’s field', `[...document.querySelectorAll('textarea#q')].some((e) => e.getClientRects().length)`)
+    await js(`(() => { const e = [...document.querySelectorAll('textarea#q')].find((x) => x.getClientRects().length); e.focus(); Object.getOwnPropertyDescriptor(HTMLTextAreaElement.prototype, 'value').set.call(e, 'ما أركان الإسلام؟'); e.dispatchEvent(new Event('input', { bubbles: true })) })()`)
+    await sleep(800)
+    await tap('.send')
+    await until('the answer’s mark', `document.querySelector('.shell[data-answer]')`, 60_000)
+    await sleep(4000)
+    shot('answer')
+    // the keyboard, if it is up, takes the first back for itself, as in every app
+    if (/mInputShown=true/.test(sh('dumpsys input_method'))) (say('   the keyboard is up: its own back first'), await back())
+    await step('an answer is cleared, the app stays', { answer: false, front: true })
+    await step('then the home page', { at: '/' })
+    await step('and out', { front: false })
+  })
+  await scene('a link from outside', async () => {
+    seed()
+    await start('imuslim://today/ramadan')
+    await until('the Ramadan page', `location.pathname === '/today/ramadan'`)
+    await step('a page the app was opened on: the home page', { at: '/' })
+    await step('and out', { front: false })
+  })
+  await scene('the sky opened whole', async () => {
+    seed({ look: 'viewer' })
+    await start()
+    await until('the sky’s own button', `document.querySelector('[data-testid=sky-open-whole]')`, 60_000)
+    await tap('[data-testid=sky-open-whole]')
+    await until('the whole sky', `document.querySelector('[data-testid=sky-whole]')`)
+    await sleep(2500)
+    shot('sky-whole')
+    await step('the whole sky closes, the app stays', { over: 0, at: '/', front: true })
+    await step('and out', { front: false })
+  })
+  await scene('the builder of the look', async () => {
+    seed()
+    await start()
+    await tap('[data-testid=mihrab-settings]')
+    await until('the builder’s entry', `document.querySelector('[data-testid=build-start]')`)
+    await tap('[data-testid=build-start]')
+    await until('the builder', `document.querySelector('[data-testid=builder]')`)
+    await sleep(1500)
+    shot('builder')
+    await step('the builder closes, the app stays', { over: 0, front: true })
+  })
+  if (premium)
+    await scene('the tasbih’s focus', async () => {
+      seed()
+      await start('imuslim://today/tasbih')
+      await until('the focus button', `document.querySelector('[data-testid=tasbih-focus-open]:not(:disabled)')`)
+      await tap('[data-testid=tasbih-focus-open]')
+      await until('the focus', `document.querySelector('[data-testid=tasbih-focus]')`)
+      shot('tasbih-focus')
+      await step('the focus closes, the tasbih stays', { over: 0, at: '/today/tasbih' })
+      await step('then the home page', { at: '/' })
+    })
+  await scene('the system’s back gesture', async () => {
+    seed()
+    sh('cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural')
+    await sleep(4000)
+    await start()
+    await go('/quran')
+    await sleep(1000)
+    const [, w, h] = sh('wm size').match(/(\d+)x(\d+)/)
+    const swipe = async () => (sh(`input swipe 2 ${Math.round(h / 2)} ${Math.round(w / 2)} ${Math.round(h / 2)} 160`), await sleep(1800))
+    await step('from the edge: the page before', { at: '/' }, swipe)
+    await step('from the edge on the home page: out', { front: false }, swipe)
+  })
+  const crash = quiet(() => sh('logcat -d -b crash')).split('\n').filter((l) => /FATAL|imuslim/.test(l))
+  if (crash.length) (bad++, say(`FAIL the app crashed: ${crash.slice(0, 6).join(' | ')}`))
+  else say('PASS no crash in the log')
+}
+
+async function listen() {
+  await start('imuslim://quran/36')
+  const button = `[...document.querySelectorAll('button')].find((b) => b.getClientRects().length && /^(استمع|Listen)/.test((b.innerText || b.getAttribute('aria-label') || '').trim()))`
+  await until('the button «استمع»', button, 60_000)
+  const p = JSON.parse(await js(`(() => { const e = ${button}; e.scrollIntoView({ block: 'center' }); const r = e.getBoundingClientRect(); return JSON.stringify({ x: r.x + r.width / 2, y: r.y + r.height / 2 }) })()`))
+  await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] })
+  await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  await sleep(6000)
+  shot(`listen-${Date.now()}`)
+}
+
+const what = process.argv[2]
+if (what === 'seed') (seed(), process.exit(0))
+if (what === 'listen') {
+  try {
+    await listen()
+    process.exit(0)
+  } catch (e) {
+    quiet(() => shot('listen-stopped'))
+    say(`FAIL the recitation not started: ${e.message.split('\n')[0]}`)
+    process.exit(1)
+  }
+}
+if (what !== 'back') (console.error('page.mjs back | seed | listen'), process.exit(2))
+await backButton()
+say(bad ? `${bad} not as wanted` : 'all as wanted')
+process.exit(bad ? 1 : 0)

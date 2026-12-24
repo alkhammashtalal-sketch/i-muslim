@@ -1,0 +1,105 @@
+# The Android emulator's checks on GitHub's Linux machines (QUEUE 24 Dec 2026 14:12), so they wait neither for the
+# project's one Mac nor for the morning. The standard runners of a public repository are free and have KVM
+# (github.blog/changelog/2024-04-02-github-actions-hardware-accelerated-android-virtualization-now-available), and the
+# emulator's own images are fetched from Google by sdkmanager, as on the Mac.
+# The app is built once without data/ (not in git, CLAUDE.md §7), a debug build with no key of ours and no secret; its APK
+# passes to the emulators' jobs and is kept one day. The steps: scripts/android-emu/cloud.sh.
+#   gh workflow run android-emu.yml --ref ios-sim-1224 -f ref=<branch> -f check=back -f apis='["34","36"]'
+name: android-emu
+run-name: "android ${{ inputs.check || 'back' }} on ${{ inputs.ref || 'android-back-1224' }}"
+on:
+  # the first push registers it; after it, by hand
+  push:
+    branches: ['ios-sim-12[0-9][0-9]']
+    paths: ['.github/workflows/android-emu.yml', 'scripts/android-emu/**']
+  workflow_dispatch:
+    inputs:
+      check:
+        description: 'which check'
+        type: choice
+        options: [back, exact, audio]
+        default: back
+      ref:
+        description: 'the branch or commit under test'
+        type: string
+        default: ''
+      flags:
+        description: 'the build switches (web/release-flags.json)'
+        type: choice
+        options: [store, premium]
+        default: store
+      apis:
+        description: 'the Android versions, as a JSON list'
+        type: string
+        default: '["34", "35", "36", "37.0"]'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      APP: ${{ github.workspace }}/app
+      OUT: ${{ github.workspace }}/out
+      RELEASE_FLAGS: ${{ inputs.flags || 'premium' }}
+    steps:
+      - name: The code under test
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ inputs.ref || 'android-back-1224' }}
+          path: app
+      - name: The checks' own scripts
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          path: ci
+          sparse-checkout: scripts/android-emu
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: '24' }
+      - run: bash ci/scripts/android-emu/cloud.sh build
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: apk
+          path: out/apk/app.apk
+          retention-days: 1
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: failure()
+        with:
+          name: build-logs
+          path: out/*.log
+          retention-days: 7
+  emulator:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        api: ${{ fromJSON(inputs.apis || '["34", "36"]') }}
+    env:
+      API: ${{ matrix.api }}
+      OUT: ${{ github.workspace }}/out
+      APK: ${{ github.workspace }}/apk/app.apk
+      RELEASE_FLAGS: ${{ inputs.flags || 'premium' }}
+      CHECK: ${{ inputs.check || 'back' }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          path: ci
+          sparse-checkout: scripts/android-emu
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: '24' }
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with: { name: apk, path: apk }
+      - name: The machine's own virtualization for the emulator
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Check
+        run: bash ci/scripts/android-emu/cloud.sh "$CHECK"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: android-${{ matrix.api }}
+          path: out/
+          retention-days: 14

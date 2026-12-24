@@ -50,6 +50,8 @@ phone() { # <type> <runtime>
 # what the TEST build reads at its start (web/src/sky-test.ts), in the installed app's own folder
 hook() { local c; c=$(sim get_app_container "$UDID" "$ID" app) && printf '%s' "$1" > "$c/public/sky-test.json"; }
 
+# the status area's height where the test's own rule (20 pt on the SE, 62 on the Pro Max) is not the phone's
+STATUS_PT=; case "${DEVICE:-}" in iPhone-16e | iPhone-14 | iPhone-13) STATUS_PT=47 ;; iPhone-13-mini | iPhone-12-mini) STATUS_PT=50 ;; esac
 UITEST=$APP/scripts/ios-uitest/ask-tabbar-140/AskUITests.xcodeproj
 one() { # <tag> <lang> <path> <field> <app size sm|md> <phone text size>: 0 when it passed
   local try r=1 log
@@ -59,7 +61,7 @@ one() { # <tag> <lang> <path> <field> <app size sm|md> <phone text size>: 0 when
   for try in 1 2; do
     log=$OUT/$1-xcodebuild-$try.log
     sim terminate "$UDID" "$ID" > /dev/null 2>&1
-    TEST_RUNNER_SHOTS_DIR=$OUT TEST_RUNNER_SHOT_TAG=$1 TEST_RUNNER_FIELD=$4 xcodebuild test-without-building -project "$UITEST" -scheme AskUITests \
+    TEST_RUNNER_SHOTS_DIR=$OUT TEST_RUNNER_SHOT_TAG=$1 TEST_RUNNER_FIELD=$4 TEST_RUNNER_STATUS_PT=$STATUS_PT xcodebuild test-without-building -project "$UITEST" -scheme AskUITests \
       -destination "id=$UDID" -derivedDataPath "$WORK/dd" -destination-timeout 180 > "$log" 2>&1; r=$?
     [ $r = 0 ] && break
     grep -qE "on the page|[Tt]imed out|Failed to (launch|get)|not running|Lost connection" "$log" || break

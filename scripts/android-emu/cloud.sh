@@ -1,0 +1,206 @@
+#!/bin/bash
+# The Android emulator's checks on GitHub's Linux machines (.github/workflows/android-emu.yml; QUEUE 24 Dec 2026 14:12:
+# what does not need the project's one Mac runs in the cloud). One check a run, one Android version a job:
+#   back    the back button, step by step (page.mjs)
+#   exact   «منبّه السحور» on a phone that refuses «Alarms & reminders», the default of a new install from Android 14 on:
+#           it must still ring by itself with the app closed and the screen locked, and be stopped and put off from its
+#           notification; then with the notifications refused as well: nothing, and no crash
+#   audio   the adhan, «منبّه السحور» and the recitation with the app closed and the screen locked, after a restart, and with
+#           the exact-alarm grant withdrawn; on 17 again under the background audio hardening «enable» then «throw»
+#           (developer.android.com/about/versions/17/changes/bg-audio)
+#   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 34, 35, 36, 37.0.
+# THE DATA: data/ is not in git (CLAUDE.md §7), so the app is built without the offline copy. No secret, no key of ours (a
+# debug build). A run starts from an empty machine, so nothing is ever deleted here.
+set -uo pipefail
+ID=com.alkhammashtalal.imuslim
+OUT=${OUT:?where the results go}; mkdir -p "$OUT"; RES=$OUT/result.txt
+HERE=$(cd "$(dirname "$0")" && pwd)
+SDK=${ANDROID_HOME:?}; ADB=$SDK/platform-tools/adb; export ANDROID_SERIAL=emulator-5580 ANDROID_AVD_HOME=$HOME/avd OUT
+EPID=; BAD=0
+sh_() { timeout 60 "$ADB" shell "$@"; }
+now() { sh_ date +%s | tr -d '\r'; }
+log() { echo "[phone $(sh_ date +%H:%M:%S 2>/dev/null | tr -d '\r')] $*" | tee -a "$RES"; }
+# verdict <0|1> <what>
+verdict() { [ "$1" = 0 ] && log "PASS $2" || { BAD=1; log "FAIL $2"; }; }
+
+build() {
+  : "${APP:?the checkout under test}"
+  export VITE_SKY_TEST=1 RELEASE_FLAGS=${RELEASE_FLAGS:-store} MUSLIM_NATIVE_PLATFORM=android JAVA_HOME=${JAVA_HOME_21_X64:-${JAVA_HOME:-}}
+  { date; git -C "$APP" log --oneline -1; echo "flags: $RELEASE_FLAGS"; } > "$RES"
+  { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
+  # npm run build:native:android without the steps that read data/ (they skip here) and without the offline copy
+  (cd "$APP/web" && npx tsc -b && npx vite build --mode native && npx cap sync android) > "$OUT/web.log" 2>&1 || { echo "web build failed" >> "$RES"; tail -40 "$OUT/web.log"; return 1; }
+  bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle.log" 2>&1 || { echo "android build failed" >> "$RES"; grep -E 'error:|FAILURE|What went wrong' -A4 "$OUT/gradle.log" | head -60; return 1; }
+  mkdir -p "$OUT/apk" && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app.apk"
+  git -C "$APP" status --short >> "$RES"; echo "built" >> "$RES"
+}
+
+phone() { # the emulator of $API, booted, in Riyadh's time
+  local img="system-images;android-$API;google_apis;x86_64" m=$SDK/cmdline-tools/latest/bin i
+  mkdir -p "$ANDROID_AVD_HOME"
+  yes 2>/dev/null | "$m/sdkmanager" --licenses > /dev/null 2>&1
+  "$m/sdkmanager" --install platform-tools emulator "$img" > "$OUT/sdk.log" 2>&1 || { echo "no image $img" >> "$RES"; tail -5 "$OUT/sdk.log"; return 1; }
+  echo no | "$m/avdmanager" create avd -n check -k "$img" -d pixel_6 --force > "$OUT/avd.log" 2>&1 || { echo "no avd" >> "$RES"; tail -5 "$OUT/avd.log"; return 1; }
+  printf 'hw.ramSize=4096\ndisk.dataPartition.size=4G\nhw.keyboard=no\n' >> "$ANDROID_AVD_HOME/check.avd/config.ini"
+  "$SDK/emulator/emulator" -version 2>/dev/null | head -1 >> "$RES"
+  "$SDK/emulator/emulator" -avd check -port 5580 -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect > "$OUT/emulator.log" 2>&1 &
+  EPID=$!
+  timeout 300 "$ADB" wait-for-device || { echo "the emulator did not come up" >> "$RES"; tail -20 "$OUT/emulator.log"; return 1; }
+  up || return 1
+  sh_ settings put global auto_time_zone 0; sh_ setprop persist.sys.timezone Asia/Riyadh
+  sh_ settings put global window_animation_scale 0; sh_ settings put global transition_animation_scale 0
+  log "Android $(sh_ getprop ro.build.version.release | tr -d '\r') (API $(sh_ getprop ro.build.version.sdk | tr -d '\r')) up"
+}
+up() { # booted and root
+  local i
+  for i in $(seq 1 150); do [ "$(sh_ getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
+  [ "$(sh_ getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] || { echo "not booted" >> "$RES"; return 1; }
+  sleep 10; "$ADB" root > /dev/null; sleep 4; timeout 120 "$ADB" wait-for-device
+}
+inst() { # installed with the permissions asked for at run time, opened once
+  "$ADB" uninstall "$ID" > /dev/null 2>&1; "$ADB" install -r -g "$1" | tail -1 >> "$RES"
+  sh_ am start -W -n "$ID/.MainActivity" > /dev/null; sleep 25; sh_ input keyevent HOME; sleep 4
+}
+# the app as swiped away: its process gone, its alarms kept (a forced stop would drop them)
+gone() { sh_ kill -9 "\$(pidof $ID)" 2> /dev/null; sleep 1; }
+asleep() { sh_ input keyevent HOME; sleep 2; sh_ input keyevent KEYCODE_SLEEP; sleep 1; }
+awake() { sh_ input keyevent KEYCODE_WAKEUP; sleep 1; sh_ wm dismiss-keyguard; sleep 2; }
+pic() { timeout 60 "$ADB" exec-out screencap -p > "$OUT/$1.png"; }
+crashes() { local n; n=$(sh_ logcat -d -b crash | grep -c "$ID"); verdict "$([ "$n" = 0 ] && echo 0 || echo 1)" "no crash of the app in the log ($n lines)"; }
+
+# ---- «منبّه السحور» without the grant
+# standing now: the system's list of records (its archive below keeps those already gone)
+note() { sh_ dumpsys notification --noredact | grep -cE 'NotificationRecord\(.*channel=suhoor-note-'; }
+service() { sh_ dumpsys activity services "$ID" | grep -c 'SuhoorService'; }
+# the players the system has started now: usage and state, whoever holds them (a notification's sound is the system's)
+players() { sh_ dumpsys audio | grep -E 'AudioPlaybackConfiguration.*state:started' | grep -oE 'usage=[A-Z_]+' | sort -u | tr '\n' ' '; }
+# rings <seconds ahead> <seconds to wait after it>: sets LATE (s after its time), or fails
+rings() {
+  local at t
+  sh_ am start -n "$ID/.suhoor.SuhoorProbeActivity" -e in "$1" > /dev/null; at=$(($(now) + $1)); sleep 4
+  sh_ dumpsys alarm | grep -B3 -A12 "suhoor.ALARM" | grep -E 'suhoor|window=|whenElapsed|type=' | head -12 >> "$OUT/alarms.txt"
+  gone; asleep
+  [ "${2:-}" ] && [ "${DOZE:-}" ] && { sh_ dumpsys battery unplug > /dev/null; sh_ dumpsys deviceidle force-idle | tail -1 >> "$RES"; }
+  while t=$(now); [ "$t" -lt $((at + $2)) ]; do
+    if [ "$(note)" != 0 ] || [ "$(service)" != 0 ]; then LATE=$((t - at)); return 0; fi
+    sleep 5
+  done
+  return 1
+}
+exact() {
+  local r c
+  phone && inst "$APK" || return 1
+  sh_ appops set "$ID" SCHEDULE_EXACT_ALARM deny; sleep 2
+  log "exact alarms: $(sh_ appops get "$ID" SCHEDULE_EXACT_ALARM | tr -d '\r' | tail -1); bucket $(sh_ am get-standby-bucket "$ID" | tr -d '\r')"
+  "$ADB" logcat -c
+  rings 420 3900; r=$?
+  verdict $r "rings by itself, the app closed, the screen locked (${LATE:-never} s after its time)"
+  if [ $r = 0 ]; then
+    sleep 4; c=$(players); log "sounds: ${c:-none}; service $(service), notification $(note)"
+    verdict "$(echo "$c" | grep -q USAGE_ALARM && echo 0 || echo 1)" "with the alarm's own sound"
+    awake; sh_ cmd statusbar expand-notifications; sleep 3; pic exact-shade
+    sh_ uiautomator dump /sdcard/u.xml > /dev/null 2>&1; "$ADB" pull /sdcard/u.xml "$OUT/shade.xml" > /dev/null 2>&1
+    verdict "$(grep -q 'غفوة' "$OUT/shade.xml" && grep -q 'إيقاف' "$OUT/shade.xml" && echo 0 || echo 1)" "«غفوة» and «إيقاف» on it"
+    press 'غفوة'; sleep 4; c=$(players)
+    verdict "$([ "$(note)" = 0 ] && ! echo "$c" | grep -q USAGE_ALARM && echo 0 || echo 1)" "«غفوة» silences it at once (${c:-no sound})"
+    asleep; local from; from=$(now); r=1
+    while [ $(($(now) - from)) -lt 4200 ]; do [ "$(note)" != 0 ] && { r=0; break; }; sleep 10; done
+    verdict $r "and it rings again ($(($(now) - from)) s later)"
+    if [ $r = 0 ]; then awake; sh_ cmd statusbar expand-notifications; sleep 3; pic exact-again; press 'إيقاف'; sleep 4
+      verdict "$([ "$(note)" = 0 ] && ! players | grep -q USAGE_ALARM && echo 0 || echo 1)" "«إيقاف» ends it"; fi
+  fi
+  if [ "${DOZE_TOO:-1}" = 1 ]; then
+    log "== the phone deep asleep (doze)"
+    DOZE=1; LATE=; sh_ cmd statusbar collapse; rings 420 3900; r=$?; DOZE=
+    verdict $r "rings in deep sleep (${LATE:-never} s after its time)"
+    sh_ dumpsys deviceidle unforce > /dev/null; sh_ dumpsys battery reset > /dev/null; awake; gone; sh_ am start -n "$ID/.MainActivity" > /dev/null; sleep 6
+  fi
+  log "== the notifications refused as well"
+  sh_ pm revoke "$ID" android.permission.POST_NOTIFICATIONS; sleep 2
+  LATE=; rings 180 900; r=$?
+  log "with neither: $([ $r = 0 ] && echo "shown after $LATE s" || echo "nothing, as the page says")"
+  crashes
+}
+press() { # the button of that word on the screen
+  sh_ uiautomator dump /sdcard/u.xml > /dev/null 2>&1; "$ADB" pull /sdcard/u.xml "$OUT/u.xml" > /dev/null 2>&1
+  local xy; xy=$(python3 -I - "$OUT/u.xml" "$1" <<'Y'
+import re,sys
+for m in re.finditer(r'<node [^>]*>',open(sys.argv[1],encoding='utf-8',errors='ignore').read()):
+    n=m.group(0); t=(re.search(r' text="([^"]*)"',n) or [0,''])[1]+'|'+(re.search(r'content-desc="([^"]*)"',n) or [0,''])[1]; b=re.search(r'bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"',n)
+    if b and re.search(sys.argv[2],t) and int(b[4])>int(b[2]): print((int(b[1])+int(b[3]))//2,(int(b[2])+int(b[4]))//2); break
+Y
+); [ -n "$xy" ] && { sh_ input tap $xy; log "pressed «$1» at $xy"; return 0; }; log "not on the screen: «$1»"; pic "missing-$(date +%s)"; return 1
+}
+
+# ---- the adhan, the suhoor and the recitation (final-review-1224 أ1)
+# plan <id:note:seconds ahead> …: the adhan's kept list written with the app's process gone, then set as after a clock change
+plan() {
+  local n; n=$(now)
+  python3 -I - "$n" "$@" > "$OUT/prefs.xml" <<'Y'
+import sys,json
+from xml.sax.saxutils import escape
+now=int(sys.argv[1]); it=[]
+for a in sys.argv[2:]:
+    i,n,o=a.split(':'); note=n=='1'
+    it.append(dict(id=int(i),at=(now+int(o))*1000,prayer='x',file='' if note else 'muslim-test-000000000000.wav',title='T'+i,body='b',ntitle='N'+i,chan='',note=note))
+s=json.dumps(dict(items=it,stop='stop',volume=1.0,channel='adhan'))
+print("<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n<string name=\"saved\">"+escape(s,{'"':'&quot;'})+"</string>\n</map>")
+Y
+  local U; U=$(sh_ stat -c %u /data/data/$ID | tr -d '\r'); gone
+  sh_ mkdir -p /data/data/$ID/files/sounds /data/data/$ID/shared_prefs
+  "$ADB" push "$OUT/tone.wav" /data/data/$ID/files/sounds/muslim-test-000000000000.wav > /dev/null
+  "$ADB" push "$OUT/prefs.xml" /data/data/$ID/shared_prefs/muslim.adhanAlarms.xml > /dev/null
+  sh_ chown -R $U:$U /data/data/$ID/files /data/data/$ID/shared_prefs; sh_ restorecon -R /data/data/$ID > /dev/null 2>&1
+  sh_ am broadcast -f 32 -n $ID/.adhan.AdhanReceiver -a android.intent.action.TIME_SET > /dev/null; sleep 3
+}
+# heard <round> <usage>: the app's own players by the system's list; muted ones do not count
+heard() {
+  sh_ dumpsys audio > "$OUT/audio-$1.txt"; local u; u=$(sh_ stat -c %u /data/data/$ID | tr -d '\r')
+  local l; l=$(grep -E "AudioPlaybackConfiguration.*u/pid:$u/.*state:started" "$OUT/audio-$1.txt")
+  log "$1: $(echo "$l" | grep -oE 'usage=[A-Z_]+|mutedState:[^ ]+' | sort -u | tr '\n' ' ')| $(sh_ dumpsys activity services $ID | grep -oE '(Adhan|Suhoor|Recitation)Service|isForeground=true' | sort -u | tr '\n' ' ')| $(sh_ dumpsys power | grep -oE 'mWakefulness=[A-Za-z]+' | head -1)"
+  verdict "$(echo "$l" | grep -E "usage=$2" | grep -vqE 'mutedState:[^ ]*(appOps|clientVolume|streamVolume|hardening|portVolume)' && echo 0 || echo 1)" "$1 heard ($2)"
+}
+hard() { [ "${API%%.*}" -ge 37 ] || return 0; sh_ logcat -d | grep -i 'AudioHardening' > "$OUT/hardening-$1.txt"; local n; n=$(grep -c . "$OUT/hardening-$1.txt"); [ "$n" = 0 ] || { log "AudioHardening after $1: $n lines, $(grep -oE 'level: *[a-z]+' "$OUT/hardening-$1.txt" | sort | uniq -c | tr '\n' ' ')"; head -3 "$OUT/hardening-$1.txt" | cut -c1-240 >> "$RES"; }; verdict "$(grep -q 'level: *partial' "$OUT/hardening-$1.txt" && echo 1 || echo 0)" "$1: nothing held by the hardening"; }
+quiet_() { gone; sleep 2; }
+adhan() { log "== the adhan, the app closed, the screen locked ($1)"; "$ADB" logcat -c; plan 40:0:70; asleep; sleep 75; heard "adhan-$1" 'USAGE_[A-Z_]+'; hard "adhan-$1"; quiet_; }
+suhoor() { log "== the suhoor alarm, the app closed, the screen locked ($1)"; "$ADB" logcat -c; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 90 > /dev/null; sleep 4; gone; asleep; sleep 95; heard "suhoor-$1" USAGE_ALARM; awake; pic "suhoor-$1"; hard "suhoor-$1"; quiet_; }
+recite() {
+  log "== the recitation, home, then the screen locked ($1)"; "$ADB" logcat -c; awake
+  node "$HERE/page.mjs" listen || { BAD=1; return; }
+  sleep 14; heard "recite-$1-open" USAGE_MEDIA; asleep; sleep 45; heard "recite-$1-locked" USAGE_MEDIA; hard "recite-$1"; quiet_
+}
+audio() {
+  python3 -I - "$OUT/tone.wav" <<'Y'
+import math,struct,sys,wave
+w=wave.open(sys.argv[1],'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050)
+w.writeframes(b''.join(struct.pack('<h',int(9000*math.sin(2*math.pi*440*i/22050))) for i in range(22050*90))); w.close()
+Y
+  phone && inst "$APK" || return 1
+  # the welcome behind it, as a user who has been through it (page.mjs seeds the same)
+  node "$HERE/page.mjs" seed || true
+  sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
+  adhan default; suhoor default; recite default
+  log "== after a restart of the phone, the app not opened"
+  plan 41:0:300; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 420 > /dev/null; sleep 4; local n; n=$(now)
+  "$ADB" reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s"
+  while [ "$(now)" -lt $((n + 303)) ]; do sleep 2; done; heard restart-adhan 'USAGE_[A-Z_]+'
+  gone; while [ "$(now)" -lt $((n + 426)) ]; do sleep 2; done; heard restart-suhoor USAGE_ALARM; hard restart; quiet_
+  log "== the exact-alarm grant withdrawn: the prayer's notification with its sound"
+  "$ADB" logcat -b events -c; plan 42:1:90; sh_ appops set $ID SCHEDULE_EXACT_ALARM deny; sleep 170; "$ADB" logcat -d -b events > "$OUT/events.txt"
+  verdict "$(grep -q 'notification_enqueue.*,42,adhan-guard,' "$OUT/events.txt" && echo 0 || echo 1)" "the prayer's notification comes ($(grep 'notification_alert:.*|42|adhan-guard|' "$OUT/events.txt" | tail -1 | cut -c1-160))"
+  sh_ appops set $ID SCHEDULE_EXACT_ALARM allow
+  if [ "${API%%.*}" -ge 37 ]; then for m in enable throw; do log "#### hardening $m: $(sh_ cmd audio set-enable-hardening $m 2>&1 | tr -d '\r')"; adhan $m; suhoor $m; recite $m; done; fi
+  crashes
+}
+
+back() {
+  phone && inst "$APK" || return 1
+  node "$HERE/page.mjs" back || BAD=1
+}
+
+case "${1:-}" in build | back | exact | audio) ;; *) echo "cloud.sh build | back | exact | audio" >&2; exit 2 ;; esac
+[ "$1" = build ] || { API=${API:?}; APK=${APK:?}; date > "$RES"; }
+"$1"; r=$?
+[ -n "$EPID" ] && { "$ADB" logcat -d > "$OUT/logcat.txt" 2>/dev/null; "$ADB" emu kill > /dev/null 2>&1; }
+echo; echo "---- $1 ${API:-}"; cat "$RES"
+[ $r = 0 ] && [ $BAD = 0 ]
