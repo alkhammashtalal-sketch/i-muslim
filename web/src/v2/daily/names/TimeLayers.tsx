@@ -55,8 +55,8 @@ export function HeadLight({ light, rtl }: { light: Light; rtl: boolean }) {
   )
 }
 
-/** The sky as a layer: the painting's starless lapis drawn once as cover, never tiled (add-on 0072-add53). */
-export const SKY_GROUND: Layer = { background: "#0f1f45 url('/art/sky-lapis.png') center / cover no-repeat", blend: 'normal' }
+/** The sky as a layer: the painting's starless lapis (add-on 0072-add53) as its seamless tile, 3 px a point (all-pages-1224 §2). */
+export const SKY_GROUND: Layer = { background: "#0f1f45 url('/art/lapis3x.webp') center / 384px", blend: 'normal' }
 
 /** The layers of a page at a time: by night (`ground`: with the sky itself under SkyLight's night), by day the paper's. */
 export function pageLayers(light: Light, k: number, rtl: boolean, ground: boolean): Layer[] {

@@ -1,5 +1,5 @@
 // The painted sky's stars (add-on 0072-add53, Talal's word of 31 October): small sharp gold stars drawn in code over
-// the painting's starless lapis (/art/sky-lapis.png, drawn once as cover), as the date card's sky. The same steps as
+// the painting's starless lapis (/art/lapis3x.webp, its seamless tile), as the date card's sky. The same steps as
 // the widgets' SkyStarField (web/ios/App/MuslimWidgets/Theme.swift) and WidgetPainter.java's skyStars, so one box gets
 // the same stars on every platform: a seeded mulberry32, then darts kept when the star is whole inside the box (12 px
 // in from its edge, past the frame), clear of the text and the shamsa, and apart from the other stars.

@@ -58,7 +58,7 @@ dialog.sp-dialog.sp-ornate::backdrop {
   animation: sp-in var(--motion-slow, 200ms) var(--ease-enter, ease-out);
 }
 .sp-ornate .sp[data-light='night'] {
-  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
+  background: #0f1f45 url('/art/lapis3x.webp') center top / 384px;
 }
 @keyframes sp-in {
   from {

@@ -334,7 +334,7 @@
   height: 100vh;
 }
 .ak[data-light='night'] .ak-under {
-  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
+  background: #0f1f45 url('/art/lapis3x.webp') center top / 384px;
 }
 /* the line under the box: over the box's room, just under the box, and the page's own room under it for the bar */
 .ak.is-start .pe-main.ak-main {

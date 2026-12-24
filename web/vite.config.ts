@@ -24,6 +24,9 @@ function rootsSources(file: string): string[] {
   const sources = (JSON.parse(fs.readFileSync(file, 'utf8')) as { sources?: unknown }).sources
   return Array.isArray(sources) ? sources.filter((x): x is string => typeof x === 'string') : []
 }
+/** The grounds that lapis3x.webp and paper3x.webp replaced: in the repository, in no build. */
+const OLD_GROUNDS = ['art/sky-lapis.png', 'art/paper.png']
+const GROUNDS = ['art/lapis3x.webp', 'art/paper3x.webp']
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
 /** The modules of the player's chunk and the daily lists' chunk as the build made them before the share cards' drawing
  *  code left the first screen (docs/PERFORMANCE.md, «Measurements»). */
@@ -103,6 +106,17 @@ export default defineConfig(({ mode }) => {
     apply: 'build',
     closeBundle() {
       fs.rmSync(path.resolve(outDir, 'qcf'), { recursive: true, force: true })
+    },
+  }
+
+  // The two old grounds (all-pages-1224 §2, 24 Dec 2026): lapis3x.webp and paper3x.webp took their place at 3 px a point.
+  // The pictures stay in the repository (the widgets' own files are checked against them, worker/test/
+  // names-card-0072.test.ts; the site copies them) and leave every build.
+  const noOldGrounds: Plugin = {
+    name: 'muslim-no-old-grounds',
+    apply: 'build',
+    closeBundle() {
+      for (const f of OLD_GROUNDS) fs.rmSync(path.resolve(outDir, f), { force: true })
     },
   }
 
@@ -221,6 +235,7 @@ export default defineConfig(({ mode }) => {
       flagPacks({ ...process.env, ...env }),
       react(),
       noPageFonts,
+      noOldGrounds,
       native && nativeEntry,
       // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The
       // polyfills are those core-js finds the code calling (modernPolyfills: true), in their own chunk run first.
@@ -254,7 +269,7 @@ export default defineConfig(({ mode }) => {
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
               // The Intl polyfill's chunks (intl-*, about 1.6 MB for the four languages): only where the engine lacks the
               // chosen language, so no other reader downloads them (add-on 0072-add159).
-              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*'],
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*', ...OLD_GROUNDS],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -387,7 +402,8 @@ export default defineConfig(({ mode }) => {
                 },
               ],
             },
-            includeAssets: ['icons/icon-192.png', 'icons/apple-touch-icon.png'],
+            // The two grounds under the home and most pages (92 KB, in place of 640 KB of png) hold offline too.
+            includeAssets: ['icons/icon-192.png', 'icons/apple-touch-icon.png', ...GROUNDS],
             includeManifestIcons: false,
             manifest: manifest as Partial<ManifestOptions>,
           }),

@@ -1171,10 +1171,11 @@ function loadImage(src: string): Promise<HTMLImageElement | null> {
 /** `art`: the illuminated design's crop (./illuminated.ts), loaded only for that design. */
 type Pics = { painting: HTMLImageElement | null; shamsa: HTMLImageElement | null; icon: HTMLImageElement | null; art?: HTMLImageElement | null; art2?: HTMLImageElement | null; lapis?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null; extra?: Record<string, HTMLImageElement | null> }
 
-/** The app's lapis paper (add-on 0072-add180 §٤ 9): the welcome painting's starless lapis as the widgets carry it
- *  (public/art/sky-lapis.png, 1121 × 253), at the card's width, every other row mirrored so no seam shows, never
- *  stretched (one scale across and down). */
-const LAPIS_PAPER_SRC = '/art/sky-lapis.png'
+/** The app's lapis paper (add-on 0072-add180 §٤ 9): the welcome painting's starless lapis as its seamless tile
+ *  (public/art/lapis3x.webp, 1152 × 1152, all-pages-1224 §2), at the grain it had when the 1121 px picture lay across the
+ *  card's width, never stretched (one scale across and down). */
+const LAPIS_PAPER_SRC = '/art/lapis3x.webp'
+const LAPIS_PAPER_W = 1121
 /** The designs on the lapis paper. */
 const ON_LAPIS: Style[] = ['manuscript', 'night']
 /** The sky's gold, its rays and lilies (add-on 0072-add193): «الليل». */
@@ -1185,7 +1186,7 @@ const STYLE_PICS: Partial<Record<Style, Record<string, string>>> = {
   madinah: { madinahCoverPost: '/art/cards/madinah-cover-post.svg', madinahCoverStory: '/art/cards/madinah-cover-story.svg', madinahCoverSquare: '/art/cards/madinah-cover-square.svg', madinahPlainPost: '/art/cards/madinah-plain-post.svg', madinahPlainStory: '/art/cards/madinah-plain-story.svg', madinahPlainSquare: '/art/cards/madinah-plain-square.svg', madinahSep: '/art/cards/madinah-sep.svg' },
   andalus: { andalusPost: '/art/cards/andalus-frame-post.svg', andalusStory: '/art/cards/andalus-frame-story.svg', andalusSquare: '/art/cards/andalus-frame-square.svg', andalusSep: '/art/cards/andalus-sep.svg' },
   roshan: { roshanPost: '/art/cards/roshan-frame-post.svg', roshanStory: '/art/cards/roshan-frame-story.svg', roshanSquare: '/art/cards/roshan-frame-square.svg', roshanShutter: '/art/cards/roshan-shutter.svg', roshanSep: '/art/cards/roshan-sep.svg' },
-  desert: { cover: '/art/cards/desert-cover.svg', plain: '/art/cards/desert-plain.svg', sun: '/art/cards/desert-sun.svg', paper: '/art/paper.png' },
+  desert: { cover: '/art/cards/desert-cover.svg', plain: '/art/cards/desert-plain.svg', sun: '/art/cards/desert-sun.svg', paper: '/art/paper3x.webp' },
   oasis: { pond: '/art/cards/oasis-pond.svg' },
   dawn: { dawnCover: '/art/cards/dawn-cover.svg', dawnPlain: '/art/cards/dawn-plain.svg', dawnSun: '/art/cards/dawn-sun.svg' },
 }
@@ -1201,17 +1202,9 @@ function lapisPaper(ctx: CanvasRenderingContext2D, W: number, H: number, img: HT
   ctx.fillStyle = under
   ctx.fillRect(0, 0, W, H)
   if (!img || !img.width) return
-  const k = W / img.width
-  const h = img.height * k
-  for (let y = 0, row = 0; y < H; y += h, row++) {
-    ctx.save()
-    if (row % 2) {
-      ctx.translate(0, y * 2 + h)
-      ctx.scale(1, -1)
-    }
-    ctx.drawImage(img, 0, y, W, h)
-    ctx.restore()
-  }
+  // whole pixels, so no edge between two tiles is blended
+  const t = Math.round((img.width * W) / LAPIS_PAPER_W)
+  for (let y = 0; y < H; y += t) for (let x = 0; x < W; x += t) ctx.drawImage(img, x, y, t, t)
 }
 
 /** The painting's lapis over the card: its plain ground, tiled with every other row mirrored so no seam shows. */

@@ -485,7 +485,7 @@ test('«يومك»: the open card’s pages warm by day and are sky by night (ar
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(300)
     const w = (await pg.boundingBox())!.width
-    const want = light === 'night' ? [{ background: "#0f1f45 url('/art/sky-lapis.png') center / cover no-repeat", blend: 'normal' }, ...skyLightLayers('night', 1, true)] : paperLightLayers(light, w / 328, true)
+    const want = light === 'night' ? [{ background: "#0f1f45 url('/art/lapis3x.webp') center / 384px", blend: 'normal' }, ...skyLightLayers('night', 1, true)] : paperLightLayers(light, w / 328, true)
     await sameLayers(pg, ':scope > .tl-pl', want.length ? want : [{ background: 'none', blend: 'normal' }])
     if (light === 'night') expect(Number(await pg.locator(':scope > .tl-stars').getAttribute('data-count'))).toBeGreaterThan(0)
     await noSideways(page, body)
