@@ -88,7 +88,7 @@ test.describe('reading additions (0032 C)', () => {
     await expect(page.locator('.rd-saved-row')).toHaveCount(1)
     await expect(page.locator('.rd-saved-row')).toContainText('صفحة ٤٢')
     // «on your phone», no longer «only»: on the iPhone the bookmarks also go to the person's iCloud (add-on 0072-add174 §5)
-    await expect(page.locator('.rd-privacy')).toHaveText('علاماتك وملاحظاتك محفوظة على جوالك، ولا تصلنا.')
+    await expect(page.locator('.rd-privacy')).toHaveText('علاماتك وملاحظاتك محفوظة على جهازك، ولا تصلنا.')
     await pageCheck(page)
     await page.locator('.rd-saved-row a').click()
     await expect(page).toHaveURL(/\/quran\/2\/255/)

@@ -127,7 +127,7 @@ test('page view: «صفحة» shows the ayat by page, with the line-division not
   await page.getByRole('radio', { name: 'صفحة' }).click()
   await expect(page.locator('.mushaf section').first()).toBeVisible()
   await expect(page.getByTestId('lines-pending')).toHaveText('تقسيم الأسطر ينتظر مصدره')
-  await page.getByRole('radio', { name: 'آيات' }).click()
+  await page.getByRole('radio', { name: 'آية آية' }).click()
   await expect(page.getByTestId('lines-pending')).toHaveCount(0)
 })
 

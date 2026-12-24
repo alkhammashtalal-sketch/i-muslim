@@ -109,7 +109,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     keepBoth: 'يبقى الاثنان',
     timesNote: 'إذا ضغطت «تم» على أحدها لم يصلك الباقي ذلك اليوم.',
     summary: '{t}، {r}',
-    privacy: 'التذكيرات تُضبط على جوالك وحده، ولا يصلنا منها شيء.',
+    privacy: 'التذكيرات تُضبط على جهازك وحده، ولا يصلنا منها شيء.',
     addReminder: 'أضف تذكيرًا',
     newReminder: 'تذكير جديد',
     remindWhat: 'ما الذي تريد أن تتذكره؟',

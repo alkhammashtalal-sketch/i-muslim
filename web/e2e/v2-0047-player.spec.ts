@@ -79,7 +79,7 @@ test('الشرح: «الآية ١ من ٨», the reciter and his line, the sura,
   // Each step plays from the ayah's start; a pause right after holds it there (the fake sura lasts 7.5 seconds).
   await sheet.getByRole('button', { name: ar.nextAyah }).click()
   await sheet.locator('.np-main').click()
-  await expect(sheet.locator('.np-main')).toHaveAttribute('aria-label', 'متابعة')
+  await expect(sheet.locator('.np-main')).toHaveAttribute('aria-label', 'تابع')
   await expect(sheet.getByTestId('np-ayah-of')).toHaveText('الآية ٢ من ٨')
   await expect(sheet.locator('.np-seg.is-done')).toHaveCount(2)
   expect((await sheet.locator('.np-ayah').textContent())!.startsWith(sura.ayat[1].text.trimEnd())).toBe(true)
@@ -152,7 +152,7 @@ test('the sleep timer: 15 minutes later the recitation pauses, and the timer is 
   await page.clock.fastForward('14:00')
   await expect(sheet.locator('.np-main')).toHaveAttribute('aria-label', 'إيقاف مؤقت')
   await page.clock.fastForward('01:05')
-  await expect(sheet.locator('.np-main')).toHaveAttribute('aria-label', 'متابعة')
+  await expect(sheet.locator('.np-main')).toHaveAttribute('aria-label', 'تابع')
   await expect(sleep.locator('.np-tile-value')).toHaveText(ar.sleepOff)
 })
 

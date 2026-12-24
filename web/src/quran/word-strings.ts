@@ -49,8 +49,8 @@ export type WordStrings = {
 const ar: WordStrings = {
   title: 'الكلمة {n} من {m}',
   wordLabel: 'الكلمة {n} من {m}، اضغط مرتين لمعناها',
-  hint: 'المس أي كلمة لمعناها ونطقها',
-  hintNoAudio: 'المس أي كلمة لمعناها',
+  hint: 'اضغط أي كلمة لمعناها ونطقها',
+  hintNoAudio: 'اضغط أي كلمة لمعناها',
   listen: 'استمع',
   keyRiwaya: 'على رواية حفص عن عاصم من طريق الشاطبية',
   meaning: 'المعنى',

@@ -45,7 +45,7 @@ for (const code of TEN) {
     // the welcome page, then «ابدأ» (its button is the first of the page)
     const start = page.getByTestId('welcome-start')
     if (await start.isVisible().catch(() => false)) await start.click()
-    // «يومك» drawn: its cards folded since add-on 0072-add177 §0 (a body only once one is opened), and «+ أضف كرتًا» at its end
+    // «يومك» drawn: its cards folded since add-on 0072-add177 §0 (a body only once one is opened), and «+ أضف بطاقة» at its end
     await expect(page.locator('.yd-frame').first()).toBeVisible()
     await expect(page.getByTestId('yd-add')).toBeAttached()
     await page.waitForTimeout(1500)
@@ -75,7 +75,7 @@ for (const code of LISTED)
     await page.goto(`/?lang=${code}`)
     const start = page.getByTestId('welcome-start')
     if (await start.isVisible().catch(() => false)) await start.click()
-    // «يومك» drawn: its cards folded since add-on 0072-add177 §0 (a body only once one is opened), and «+ أضف كرتًا» at its end
+    // «يومك» drawn: its cards folded since add-on 0072-add177 §0 (a body only once one is opened), and «+ أضف بطاقة» at its end
     await expect(page.locator('.yd-frame').first()).toBeVisible()
     await expect(page.getByTestId('yd-add')).toBeAttached()
     // the interface's own words in English (no pack served): its settings button

@@ -30,7 +30,7 @@ const ar = {
   disputedEvidence: 'أدلة المسألة',
   disputedViews: 'أقوال أهل العلم في المسألة',
   explainMine: 'اشرح لي بلغتي',
-  copy: 'نسخ مع المصدر',
+  copy: 'انسخ مع المصدر',
   copied: 'نُسخ',
   useful: 'إجابة مفيدة',
   notUseful: 'إجابة غير مفيدة',

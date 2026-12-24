@@ -19,7 +19,7 @@ import { narratorLine, qudsiTakhrij, takhrijSaid } from '../../worker/src/qudsi-
 //      outside Arabic HadeethEnc's own translation under the Arabic
 //   H  «حديث اليوم»: «N من M2», its own set's number, in the language's digits, on its card's head
 //   A  add-on 0072-add219: arranged in «رتّب يومك» by «أعلى / أسفل», kept after a reload; hidden from the long press's
-//      sheet and added back from «+ أضف كرتًا»; a layout saved by an earlier 1.3 build (the card after «حديث اليوم»)
+//      sheet and added back from «+ أضف بطاقة»; a layout saved by an earlier 1.3 build (the card after «حديث اليوم»)
 //      gets it right after «اسم الله لليوم»
 // The day's texts are the Worker's answers for the day, built from the real rows (data/processed/qudsi-1.3.json and
 // data/processed/hadith.jsonl, outside git) by the Worker's own rule (worker/src/config/qudsi-day.json).
@@ -258,7 +258,7 @@ test('A: arranged by «أعلى / أسفل», kept after a reload; hidden and ad
   await page.reload()
   await expect(page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')).toBeVisible({ timeout: 15000 })
   expect(await cardOrder(page)).toEqual(moved)
-  // the long press's sheet hides it; «+ أضف كرتًا» brings it back in its place
+  // the long press's sheet hides it; «+ أضف بطاقة» brings it back in its place
   const head = page.locator('.yd-frame[data-card="qudsi"] > .yd-kc')
   await head.scrollIntoViewIfNeeded()
   const b = (await head.boundingBox())!

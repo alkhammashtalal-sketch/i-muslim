@@ -75,7 +75,7 @@ const ar: MushafStrings = {
   showTools: 'أظهر أدوات المصحف',
   listen: 'استمع',
   pause: 'إيقاف مؤقت',
-  stopListen: 'إيقاف التلاوة',
+  stopListen: 'أوقف التلاوة',
   masahif: 'المصاحف',
   tajweed: 'التجويد',
   teaching: 'المعلّم',
@@ -117,7 +117,7 @@ const ar: MushafStrings = {
   paperNight: 'ليلي',
   fallback: 'تعذّر رسم هذه الصفحة بخطها، فهذا نص المجمع لآياتها.',
   loading: 'تُفتح الصفحة…',
-  hiddenWord: 'كلمة مخفية، المس لكشفها',
+  hiddenWord: 'كلمة مخفية، اضغط لكشفها',
 }
 
 const en: MushafStrings = {
@@ -316,7 +316,7 @@ export type MoreStrings = {
   translitSource: string
 }
 const moreAr: MoreStrings = {
-  levelWord: 'كلمة', levelLine: 'سطر', levelAyah: 'آية', hideBy: 'الكشف', showAll: 'أظهر الكل', done: 'انتهيت', reciteHint: 'سمّع من حفظك، والمس الكلمة لتكشفها',
+  levelWord: 'كلمة', levelLine: 'سطر', levelAyah: 'آية', hideBy: 'الكشف', showAll: 'أظهر الكل', done: 'انتهيت', reciteHint: 'سمّع من حفظك، واضغط الكلمة لتكشفها',
   howWas: 'كيف كان تسميعك؟', howNote: 'اختيارك يحدد موعد مراجعتها القادمة', again: 'أحتاج إعادتها', hard: 'بصعوبة', good: 'حفظتها', easy: 'بسهولة', nextOn: 'المراجعة {date}',
   fsrsNote: 'المواعيد بطريقة التكرار المتباعد، من مكتبة مفتوحة المصدر', plan: 'خطتي', planIntro: 'ما حفظته يعود إليك في وقته، قبل أن يُنسى.', dueToday: 'للمراجعة اليوم', upcoming: 'القادم',
   planEmpty: 'لا شيء في خطتك بعد. افتح صفحة، ثم «الحفظ».', planNote: 'خطتك على جهازك وحده. وموعد المراجعة يظهر هنا وفي أعلى المصحف، بلا إشعارات.', pageItem: 'صفحة {n}، {sura}',

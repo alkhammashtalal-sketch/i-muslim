@@ -159,7 +159,7 @@ const ar: WirdPlanStrings = {
   inReview: 'في مراجعتي',
   dueToday: 'مراجعته اليوم',
   howWent: 'كيف كان؟',
-  privacy: 'خطتك على جوالك وفي نسختك الاحتياطية، ولا تصلنا.',
+  privacy: 'خطتك على جهازك وفي نسختك الاحتياطية، ولا تصلنا.',
 }
 
 const ur: WirdPlanStrings = {

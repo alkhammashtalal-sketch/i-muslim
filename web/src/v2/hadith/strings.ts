@@ -89,11 +89,11 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     gradeSource: 'المصدر',
     gradeFailed: 'تعذّر جلب الحكم من الدرر الآن',
     gradeFailedNote: 'الدرجة في الجزء الأول من موسوعة الأحاديث، وتبقى ظاهرة.',
-    retry: 'حاول مرة ثانية',
+    retry: 'أعد المحاولة',
     dorarName: 'الدرر السنية',
     notFound: 'لم نجد هذا الحديث في المصدر.',
     loading: 'يُحمَّل الحديث…',
-    networkError: 'تعذّر الاتصال. حاول مرة ثانية.',
+    networkError: 'تعذّر الاتصال. حاول مرة أخرى.',
   },
   en: {
     title: 'Hadith',

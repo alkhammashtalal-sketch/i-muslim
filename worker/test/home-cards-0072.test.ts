@@ -76,7 +76,7 @@ describe('the default is the page as it was (add-on 0072-add163 §1.1–§1.2)',
     expect(s.m.has(LAYOUT_KEY)).toBe(false)
   })
 
-  it('Home.tsx draws YourDay where the day’s cards and TodayGrid were, and «أضف كرتًا» at the end before the foot line', () => {
+  it('Home.tsx draws YourDay where the day’s cards and TodayGrid were, and «أضف بطاقة» at the end before the foot line', () => {
     const home = read('web/src/v2/home/Home.tsx')
     expect(home).not.toMatch(/TodayGrid/)
     const at = (s: string) => home.indexOf(s)

@@ -130,7 +130,7 @@ const SKY_TEXT_BASE: Record<BaseLang, SkyText> = {
     undo: 'تراجع',
     wx: { thunder: 'رعد وبرق', fog: 'ضباب', after: 'بعد المطر', dust: 'غبار' },
     qiblaLabel: 'القبلة',
-    offline: 'أنت بلا اتصال، والمعروض محفوظ على جهازك',
+    offline: 'أنت بلا إنترنت، والمعروض محفوظ على جهازك',
     waitNet: 'يظهر وحده حين يعود الاتصال بالإنترنت.',
     v: {
       facing: 'أنظر إلى {dir} {deg}°',

@@ -47,7 +47,7 @@ test.describe('recitation', () => {
     await expect(page.locator('.ayah.is-reciting')).toHaveCount(1)
 
     await listen.click()
-    await expect(listen).toHaveText('متابعة')
+    await expect(listen).toHaveText('تابع')
     await expect(page.locator('.ayah.is-reciting')).toHaveCount(1)
     await listen.click()
     await expect(listen).toHaveText('إيقاف مؤقت')

@@ -28,7 +28,7 @@ const PAGES = [
   { path: '/en/privacy', lang: 'en', other: '/privacy' },
   { path: '/en/support', lang: 'en', other: '/support' },
 ]
-const AR = { send: 'أرسل', sent: 'وصلت رسالتك، شكرًا لك.', failed: 'لم تصل الرسالة. تحقق من الاتصال وحاول مرة ثانية.', limited: 'وصلنا منك اليوم ما يكفي من الرسائل، شكرًا لك. يمكنك أن تكتب غدًا.' }
+const AR = { send: 'أرسل', sent: 'وصلت رسالتك، شكرًا لك.', failed: 'لم تصل الرسالة. تحقق من الاتصال وحاول مرة أخرى.', limited: 'وصلنا منك اليوم ما يكفي من الرسائل، شكرًا لك. يمكنك أن تكتب غدًا.' }
 const EN = { send: 'Send', sent: 'Your message arrived, thank you.' }
 
 /** Every request the page makes, and every CSP violation or console error, while `run` goes. */

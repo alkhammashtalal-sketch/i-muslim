@@ -53,10 +53,10 @@ enum CountdownText {
     }
 
     static let table: [String: Words] = [
-        "ar": Words(now: "حان وقت {p}", control: "عدّاد الصلاة", controlDesc: "العدّ إلى الصلاة القادمة على شاشة القفل",
-                    on: "العدّ إلى {p} على شاشة القفل الآن، {t}", off: "الأنشطة الحية مطفأة لهذا التطبيق في إعدادات الجوال",
-                    noData: "افتح التطبيق لتحديث المواقيت", tooFar: "الصلاة القادمة بعد أكثر من اثنتي عشرة ساعة، فيبدأ العدّ لاحقًا",
-                    failed: "تعذّر بدء العدّ الآن"),
+        "ar": Words(now: "حان وقت {p}", control: "عدّاد الصلاة", controlDesc: "عدّاد الصلاة القادمة على شاشة القفل",
+                    on: "عدّاد {p} على شاشة القفل الآن، {t}", off: "الأنشطة الحية مطفأة لهذا التطبيق في إعدادات الجهاز",
+                    noData: "افتح التطبيق لتحديث المواقيت", tooFar: "الصلاة القادمة بعد أكثر من اثنتي عشرة ساعة، فيبدأ العدّاد لاحقًا",
+                    failed: "تعذّر بدء العدّاد الآن"),
         "en": Words(now: "It’s time for {p}", control: "Prayer countdown", controlDesc: "The countdown to the next prayer on the Lock Screen",
                     on: "The countdown to {p} is on the Lock Screen, {t}", off: "Live Activities are off for this app in Settings",
                     noData: "Open the app to update the prayer times", tooFar: "The next prayer is more than twelve hours away, so the countdown can start later",

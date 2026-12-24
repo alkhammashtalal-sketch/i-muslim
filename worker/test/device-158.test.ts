@@ -2,7 +2,7 @@
 // emulator and the iPhone SE simulator showed, fixed at its root.
 //   1. «اصنع كروت»: while the set's faces load (seconds on Android 10's WebView 74) the sheet said «اختر قسمًا واحدًا
 //      على الأقل.» over an empty list of sections and blank designs, as if the person had to choose something. It now
-//      says «تُصنع الكروت…» until the set and its faces are both there, as it did before the set came.
+//      says «تُصنع البطاقات…» until the set and its faces are both there, as it did before the set came.
 //   2. «الشرح» under a hadith in an answer (HadithBox): a text button as wide as its one word, 28 px in Arabic and 34 px
 //      in Hindi on the devices; touch needs 44.
 //   3. The iPhone's web view gives every button 1em of padding on each side unless the page sets one. The round icon
@@ -25,7 +25,7 @@ describe('the cards sheet shows its set only once its faces are loaded (device p
   it('no set yet: not ready', () => {
     expect(setReady(null, null)).toBe(false)
   })
-  it('the set came, its faces not loaded yet: not ready (the sheet says «تُصنع الكروت…», not «اختر قسمًا…»)', () => {
+  it('the set came, its faces not loaded yet: not ready (the sheet says «تُصنع البطاقات…», not «اختر قسمًا…»)', () => {
     expect(setReady(deck, null)).toBe(false)
   })
   it('the faces loaded for another set (the sheet reopened on a new text): not ready', () => {

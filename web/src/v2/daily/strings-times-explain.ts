@@ -37,7 +37,7 @@ export type TimesExplainText = {
 const TIMES_EXPLAIN_BASE: Record<BaseLang, TimesExplainText> = {
   ar: {
     title: 'كيف تُحسب المواقيت',
-    intro: 'تُحسب المواقيت على جوالك من موقعك ومن موضع الشمس كل يوم، بالطريقة المختارة.',
+    intro: 'تُحسب المواقيت على جهازك من موقعك ومن موضع الشمس كل يوم، بالطريقة المختارة.',
     method: 'الطريقة: {m}',
     fajr: 'الفجر: حين تكون الشمس تحت الأفق بـ{a}',
     ishaAngle: 'العشاء: حين تكون الشمس تحت الأفق بـ{a}',

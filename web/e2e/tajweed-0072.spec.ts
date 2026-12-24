@@ -229,7 +229,7 @@ test('the long press on an ayah that opens with «۞» (2:26, the reading text):
   await expect(wordSheet(page)).toHaveCount(0)
 })
 
-test('copying is in the ayah sheet («نسخ مع المرجع»), now that the reading\'s text is not selected by a drag (add72 §4)', async ({ page, context, browserName }) => {
+test('copying is in the ayah sheet («انسخ مع المصدر»), now that the reading\'s text is not selected by a drag (add72 §4)', async ({ page, context, browserName }) => {
   test.skip(browserName !== 'chromium', 'clipboard permissions')
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
   await readerApi(page)
@@ -237,7 +237,7 @@ test('copying is in the ayah sheet («نسخ مع المرجع»), now that the 
   await page.goto('/quran/2/5?lang=ar')
   await expect(ayahSheet(page)).toBeVisible()
   expect(await page.locator('#a-5').evaluate((el) => getComputedStyle(el).userSelect)).toBe('none')
-  await ayahSheet(page).getByRole('button', { name: 'نسخ مع المرجع' }).click()
+  await ayahSheet(page).getByRole('button', { name: 'انسخ مع المصدر' }).click()
   const copied = await page.evaluate(() => navigator.clipboard.readText())
   expect(copied).toContain(rows.find((r) => r.sura === 2 && r.aya === 5)!.text.split(' ')[0])
   expect(copied).toMatch(/البقرة/)

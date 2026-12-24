@@ -66,7 +66,7 @@ describe('1. nearby mosques in the Android app (add-on 0067-add1): Google Maps, 
     const src = read('web/src/native/android/maps.ts').replace(/^\s*\/\/.*$/gm, '')
     expect(src).not.toMatch(/fetch\(|\bapi\(|\/api\/|Geolocation|getCurrentPosition|usePlace|savedPlace|location/)
     const { ANDROID } = await import('../../web/src/native/android/strings')
-    expect(ANDROID.ar.mapsNote).toBe('يفتح في خرائط Google')
+    expect(ANDROID.ar.mapsNote).toBe('يفتح في خرائط جوجل')
     for (const l of LANGS) expect(ANDROID[l].mapsNote.length).toBeGreaterThan(0)
     const manifest = read('web/android/app/src/main/AndroidManifest.xml')
     expect(manifest).toContain('<package android:name="com.google.android.apps.maps" />')

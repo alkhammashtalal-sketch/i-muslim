@@ -137,7 +137,7 @@ test.describe('«شارك العلم»: the fan (add-on 0072-add169 §١)', () =
       await expect(pager).toHaveAttribute('data-at', '0')
       // the first card: no «السابق», and it does not turn to the last
       await expect(prev).toBeDisabled()
-      await expect(next).toHaveAttribute('aria-label', lang === 'ar' ? `التالي، الكرت ٢ من ${new Intl.NumberFormat('ar-u-nu-arab').format(n)}` : `Next, Card 2 of ${n}`)
+      await expect(next).toHaveAttribute('aria-label', lang === 'ar' ? `التالي، البطاقة ٢ من ${new Intl.NumberFormat('ar-u-nu-arab').format(n)}` : `Next, Card 2 of ${n}`)
       if (n <= 12) await expect(pager.locator('.cd-dots i')).toHaveCount(n)
       await shot(page, `cards-${lang}`, pager)
       // forward then back: the same card

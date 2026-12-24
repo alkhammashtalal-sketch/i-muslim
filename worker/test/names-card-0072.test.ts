@@ -1,6 +1,6 @@
 // The luxury name card (add-on 0072-add11 §1): its model (web/src/v2/daily/names/name-card-model.ts). The sections in
 // order and present-only (a section the server does not send is absent, never filled); what the home shows before
-// «أكمل القراءة»; the quotes' attribution and source lines by the rules of «من أقوال السلف» (add-on 0072-add4); a quote
+// «اقرأ المزيد»; the quotes' attribution and source lines by the rules of «من أقوال السلف» (add-on 0072-add4); a quote
 // short of what the rules ask is left out, never mended; «أثره في قلبك» takes the readings' place only when sent. And the
 // card's strings in the ten languages, with no exclamation mark, and the shamsa the widgets' file byte for byte.
 //
@@ -37,7 +37,7 @@ describe('the sections (add-on 0072-add11 §1)', () => {
     expect(cardPlan({ ...none, evidence: 1, dua: 1, tafsir: 1, heart: 1 }, 'page').present).toEqual(['evidence', 'heart', 'dua', 'tafsir'])
     expect(cardPlan({ ...none, evidence: 1 }, 'page')).toEqual({ present: ['evidence'], lead: ['evidence'], more: false })
   })
-  it('the home: the evidence, the first meaning and one saying, then «أكمل القراءة» for the rest', () => {
+  it('the home: the evidence, the first meaning and one saying, then «اقرأ المزيد» for the rest', () => {
     const p = cardPlan({ evidence: 1, meaning: 3, salaf: 2, heart: 1, dua: 1, tafsir: 1 }, 'home')
     expect(p.lead).toEqual(['evidence', 'meaning', 'salaf'])
     expect(p.more).toBe(true)
@@ -47,7 +47,7 @@ describe('the sections (add-on 0072-add11 §1)', () => {
     expect(shownCount('meaning', 3, true, p)).toBe(3)
     expect(shownCount('tafsir', 1, true, p)).toBe(1)
   })
-  it('the home with nothing more: no «أكمل القراءة», all shown', () => {
+  it('the home with nothing more: no «اقرأ المزيد», all shown', () => {
     const p = cardPlan({ ...none, evidence: 1, meaning: 1 }, 'home')
     expect(p.more).toBe(false)
     expect(shownCount('meaning', 1, false, p)).toBe(1)
@@ -138,7 +138,7 @@ describe('the card’s strings', () => {
       'أثره في قلبك',
       'ادعُ الله به',
       'تفسير الآية',
-      'أكمل القراءة',
+      'اقرأ المزيد',
       'شارك',
     ])
   })

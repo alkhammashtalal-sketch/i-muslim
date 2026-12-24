@@ -54,7 +54,7 @@ export type AdhkarWidgetStrings = {
 
 const ar: AdhkarWidgetStrings = {
   widget: {
-    page: { turn: { title: 'اقلب الصفحة' }, kind: 'الأداة', item: 'المحتوى', step: 'الاتجاه' },
+    page: { turn: { title: 'اقلب الصفحة' }, kind: 'الويدجت', item: 'المحتوى', step: 'الاتجاه' },
     adhkar: { category: 'الأذكار', config: { title: 'أذكار', desc: 'اختر الأذكار التي تظهر، أو لا تختر شيئًا لتظهر كلها. وترتيبها هو الذي تضعه في التطبيق.', cats: 'الأذكار بترتيبها' } },
   },
   adhkarWidget: { countLabel: 'عدد المرات: {n}' },

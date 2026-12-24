@@ -30,7 +30,7 @@ test.afterEach(() => {
 
 async function ask(page: Page, q: string) {
   await page.locator('#q').fill(q)
-  // The question button: «اسأل الآن» on the home page (second version), «إرسال» in a conversation.
+  // The question button: «اسأل الآن» on the home page (second version), «أرسل» in a conversation.
   await page.locator('button.send').click()
   // «اسأل»'s two lines (add-on 0071-add4 §2): the search, then the texts in review when the question waits its turn.
   await expect(page.getByRole('status').filter({ hasText: /نبحث في المصادر الموثوقة|نراجع النصوص المطابقة/ }).first()).toBeVisible()
@@ -114,7 +114,7 @@ test('an answered question shows the source text, its reference, al-Muyassar and
   await card.getByRole('button', { name: 'إجابة غير مفيدة' }).click()
   const report = page.locator('dialog[open]')
   await report.getByText('المرجع خاطئ').click()
-  await report.getByRole('button', { name: 'إرسال' }).click()
+  await report.getByRole('button', { name: 'أرسل' }).click()
   await expect(report).toContainText('شكرًا لك، وصل بلاغك.')
   expect(sent).toEqual({ passageId: 'quran:5:6', reason: 'wrong_ref' })
   await shot(page, 'report')

@@ -10,7 +10,7 @@ import { expandCard } from './helpers/yourday-open'
 // - The sections in order, present-only: الدليل، معنى الاسم عند العلماء، من أقوال السلف في الاسم، أثره في قلبك، ادعُ الله
 //   به، تفسير الآية (folded). The two new sections come from the server (§2, another branch): here they are the
 //   placeholders of e2e/names-stub.ts (their words say so), and without them the sections are absent.
-// - On the home: the header, the evidence, the first meaning quote and one saying, then «أكمل القراءة» opens the rest in
+// - On the home: the header, the evidence, the first meaning quote and one saying, then «اقرأ المزيد» opens the rest in
 //   place, no navigation. The footer: «شارك» (/today/name/<n>/share), previous and next, «كل الأسماء», the book.
 // - Night (Isha to Fajr in Riyadh): the night painting. Outside Arabic: add-on 0071-add5 §2.3.
 // - AA contrast for every text in the card, nothing sideways at 320 with 135% text, motion ≤ 200 ms and none with reduced
@@ -186,7 +186,7 @@ async function contrast(card: Locator) {
 }
 
 test.describe('the home: the card opens in place', () => {
-  test('ar: header, evidence, the first meaning, one saying, then «أكمل القراءة» shows the rest here', async ({ page, request }) => {
+  test('ar: header, evidence, the first meaning, one saying, then «اقرأ المزيد» shows the rest here', async ({ page, request }) => {
     const card = await home(page, 'ar', { n: 2 })
     // The header: the name in the shamsa, the line under it.
     await expect(card.locator('h2.nc-name')).toHaveText('الحفيظ')
@@ -217,7 +217,7 @@ test.describe('the home: the card opens in place', () => {
     await expect(card.locator('[data-listen-slot="name"]')).toBeAttached()
     await expect(card.locator('[data-listen-slot="evidence"]')).toHaveAttribute('data-id', 'quran:11:57')
     const more = card.getByTestId('name-more')
-    await expect(more).toHaveText('أكمل القراءة')
+    await expect(more).toHaveText('اقرأ المزيد')
     await expect(more).toHaveAttribute('aria-expanded', 'false')
     await expect(more).toBeEnabled()
     await shoot(page, card, 'check-home-closed-ar-390.png')

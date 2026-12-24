@@ -196,7 +196,7 @@ describe('the new words, in every finished language (decision 449)', () => {
         if (l !== 'en') expect(f[k], `${l} ${k}`).not.toBe(en[k])
       }
     }
-    expect(fanStrings('ar')).toMatchObject({ saveThis: 'احفظ هذا الكرت', shareThis: 'شارك هذا الكرت', inSet: 'ضمن المجموعة' })
+    expect(fanStrings('ar')).toMatchObject({ saveThis: 'احفظ هذه البطاقة', shareThis: 'شارك هذه البطاقة', inSet: 'ضمن المجموعة' })
   })
 
   it("the world languages: the Worker's source, Korean's ready pack and the six static packs", () => {

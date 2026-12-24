@@ -6,7 +6,7 @@ import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 
 // Add-on 0072-add276: a card of «شارك العلم»'s fan on the whole screen, on a name's page (the page the finger turns, as
 // add-on 0072-add273 §4), with real touch events (CDP), right to left and left to right:
-//   - a tap on a card opens it; what it shows is the very file «احفظ هذا الكرت» and «احفظ الكل» save (the same bytes);
+//   - a tap on a card opens it; what it shows is the very file «احفظ هذه البطاقة» and «احفظ الكل» save (the same bytes);
 //   - a move across turns to the next and the previous card, by the reading's direction; the fan follows underneath;
 //   - two fingers or two taps zoom, and while zoomed a move across turns nothing; two taps again, and it turns;
 //   - a move down closes it on the card shown, and the fan is on that card;
@@ -113,7 +113,7 @@ const shownPng = async (page: Page) => {
   return Buffer.from(src.slice('data:image/png;base64,'.length), 'base64')
 }
 
-test('a tap opens the card on the whole screen: the very file saved, by «احفظ هذا الكرت» and by «احفظ الكل»', async ({ page }) => {
+test('a tap opens the card on the whole screen: the very file saved, by «احفظ هذه البطاقة» and by «احفظ الكل»', async ({ page }) => {
   const fan = await openSheet(page, 'ar')
   if (SHOTS) {
     await page.locator('dialog.sheet[open] .sheet-body').first().evaluate((b) => (b.scrollTop = 0))
@@ -126,17 +126,17 @@ test('a tap opens the card on the whole screen: the very file saved, by «احف
   await expect(v).toHaveAttribute('data-at', String(at))
   // «٣ من ٢١» in the reader's digits, and read aloud
   await expect(page.getByTestId('cards-viewer-count')).toHaveText(`${AR(at + 1)} من ${AR(total)}`)
-  await expect(v.locator('.sr-only[aria-live="polite"]')).toHaveText(`الكرت ${AR(at + 1)} من ${AR(total)}`)
+  await expect(v.locator('.sr-only[aria-live="polite"]')).toHaveText(`البطاقة ${AR(at + 1)} من ${AR(total)}`)
   // every control named
   for (const id of ['cards-viewer-close', 'cards-viewer-prev', 'cards-viewer-next', 'cards-viewer-check']) expect(await page.getByTestId(id).getAttribute('aria-label'), id).toBeTruthy()
   await expect(page.getByTestId('cards-viewer-check')).toHaveAttribute('aria-checked', 'true')
-  await expect(page.getByTestId('cards-viewer-save')).toHaveText('احفظ هذا الكرت')
-  await expect(page.getByTestId('cards-viewer-share')).toHaveText('شارك هذا الكرت')
+  await expect(page.getByTestId('cards-viewer-save')).toHaveText('احفظ هذه البطاقة')
+  await expect(page.getByTestId('cards-viewer-share')).toHaveText('شارك هذه البطاقة')
   const png = await shownPng(page)
   // the full size of a post, 1080 × 1440
   expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1080, 1440])
   await shot(page, 'after-viewer-ar')
-  // «احفظ هذا الكرت»: the same bytes
+  // «احفظ هذه البطاقة»: the same bytes
   const one = page.waitForEvent('download')
   await page.getByTestId('cards-viewer-save').click()
   const d = await one

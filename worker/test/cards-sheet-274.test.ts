@@ -1,5 +1,5 @@
 // Add-on 0072-add273 §4 (1.3.1's «شارك العلم», Talal's recording of 2 December 15:37):
-// - the count by the language's plural rules: «١٠٠ كرت», not «١٠٠ كرتًا»; every finished language its own forms;
+// - the count by the language's plural rules: «١٠٠ بطاقة», not «١٠٠ بطاقات»; every finished language its own forms;
 // - the sheet in <body>, never inside a page the finger turns;
 // - every approved design offered at every size;
 // - the name's page gives its card one data object per page.
@@ -16,19 +16,19 @@ const ar = (n: number) => countLine('ar', n, new Intl.NumberFormat('ar-u-nu-arab
 
 describe('the count of cards (add-on 0072-add273 §4)', () => {
   it('Arabic: the counted noun by the last two digits', () => {
-    expect(ar(1)).toBe('كرت واحد')
-    expect(ar(2)).toBe('كرتان')
-    expect(ar(3)).toBe('٣ كروت')
-    expect(ar(8)).toBe('٨ كروت')
-    expect(ar(10)).toBe('١٠ كروت')
-    expect(ar(11)).toBe('١١ كرتًا')
-    expect(ar(16)).toBe('١٦ كرتًا')
-    expect(ar(99)).toBe('٩٩ كرتًا')
-    expect(ar(100)).toBe('١٠٠ كرت')
-    expect(ar(101)).toBe('١٠١ كرت')
-    expect(ar(103)).toBe('١٠٣ كروت')
-    expect(ar(111)).toBe('١١١ كرتًا')
-    expect(ar(200)).toBe('٢٠٠ كرت')
+    expect(ar(1)).toBe('بطاقة واحدة')
+    expect(ar(2)).toBe('بطاقتان')
+    expect(ar(3)).toBe('٣ بطاقات')
+    expect(ar(8)).toBe('٨ بطاقات')
+    expect(ar(10)).toBe('١٠ بطاقات')
+    expect(ar(11)).toBe('١١ بطاقة')
+    expect(ar(16)).toBe('١٦ بطاقة')
+    expect(ar(99)).toBe('٩٩ بطاقة')
+    expect(ar(100)).toBe('١٠٠ بطاقة')
+    expect(ar(101)).toBe('١٠١ بطاقة')
+    expect(ar(103)).toBe('١٠٣ بطاقات')
+    expect(ar(111)).toBe('١١١ بطاقة')
+    expect(ar(200)).toBe('٢٠٠ بطاقة')
   })
 
   it('English and Russian: their own forms', () => {
@@ -63,7 +63,7 @@ describe('the sheet and the designs (add-on 0072-add273 §4)', () => {
     expect(s).toMatch(/const offered = STYLES\n/)
     expect(s).not.toMatch(/STYLES\.filter\(/)
     expect(s).toMatch(/if \(shape === 'square'\) for \(const st of NOT_SQUARE\) unfitStyles\.add\(st\)/)
-    // never «٠ كرت» while the faces load
+    // never «٠ بطاقة» while the faces load
     // (add-on 0072-add276 §8: the count is of the cards kept, those left out on the whole screen not counted)
     expect(s).toMatch(/!chosen\.length \? s\.none : !pages\.length \? s\.making : final\.length \? countLine\(lang, final\.length, nf\.format\(final\.length\)\) : s\.none/)
   })
