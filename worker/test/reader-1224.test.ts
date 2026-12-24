@@ -258,8 +258,8 @@ describe('the player', () => {
     expect(M.playerState({ ...idle, has: false })).toMatchObject({ disabled: true, line: { kind: 'none' } })
   })
   // The app's own engine (recitation.ts) over an audio element made here. The ayah's start goes to the element in
-  // seconds and is read back in ms: 1.005 s is 1004.9999999999999 ms, before the ayah's own start (one start in a
-  // hundred), and the ayah before it was lit, and scrolled to, for a frame.
+  // seconds and is read back in ms: 1.005 s is 1004.9999999999999 ms, before the ayah's own start (so for 1,423 of the
+  // 585,355 ayat in the reciters' timing files), and the ayah before it was lit, and scrolled to, for a frame.
   it('the ayah a press names is the first lit, and no other before it; so is the next one’s in the sheet', async () => {
     const R = await import('../../web/src/quran/recitation')
     const frames: (() => void)[] = []
