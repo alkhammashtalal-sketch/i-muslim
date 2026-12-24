@@ -419,3 +419,20 @@ body > .ink-light {
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] .sura-head-name {
   color: #17202d;
 }
+
+/* ---------- «منبّه السحور»: when it rings next, the hour large on a line of its own between its two lines (native/SuhoorSettings.tsx
+ * nextParts), in the settings and in the Ramadan page's sheet ---------- */
+:root[data-style='ink']:not([data-ink-home]) .suhoor-controls .v2-set-group > .suhoor-next {
+  font-size: 0.875rem;
+  text-align: center;
+  text-wrap: balance;
+}
+:root[data-style='ink']:not([data-ink-home]) .suhoor-next > * {
+  display: block;
+}
+:root[data-style='ink']:not([data-ink-home]) .suhoor-next > b {
+  font-size: 1.875rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text);
+}

@@ -23,6 +23,7 @@ import { countdownAt, countdownSpan, hoursMinutes, liveFits, monthTable, ramadan
 import { useEids } from '../../../occasions/eid-store'
 import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
 import { ramadanPageOf } from '../../occasions-art/ramadan-page'
+import { InStyle } from '../../in-style'
 import { RAMADAN, type RamadanStrings } from './strings-ramadan'
 import { RamadanParts, type PartsInput } from './parts/RamadanParts'
 import { timeLeft } from './parts/text'
@@ -55,6 +56,10 @@ const RamadanPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => i
 // reader sees is ramadan-page.ts's one decision: the ornate style keeps the premium page.
 const RamadanMihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../occasions-art/RamadanMihrab')) : null
 
+// «حبر» (design-system-ink.md): the same state in the ink style's drawing, in a build with VITE_THEME_INK=on only, over the
+// premium page, and only when the reader's style is «حبر» (in-style.tsx); off, the literal null, as above.
+const RamadanInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../../theme/ramadan/RamadanInk')) : null
+
 /** What the premium page (polish/times/RamadanPremium.tsx) draws: this page's own state and rows. */
 export type RamadanView = {
   state: RamadanState | null
@@ -67,7 +72,8 @@ export type RamadanView = {
   today: { y: number; m: number; d: number }
   now: Date
   tz: string
-  /** The countdown's own span on the mihrab's arc (occasions-art/): from the Fajr to the Maghrib, or the Maghrib to the Fajr. */
+  /** The countdown's own span on the mihrab's arc (occasions-art/) and on «حبر»'s: from the Fajr to the Maghrib, or the Maghrib
+   *  to the Fajr. */
   arc?: { from: Date; to: Date } | null
   openPlace: () => void
   toAdhkar: (e: MouseEvent) => void
@@ -138,6 +144,30 @@ export function RamadanPage() {
         />
       </Suspense>
     )
+  // (the view written here again, and not once for both: without the switch this file's build stays the one before it)
+  if (RamadanInk && RamadanPremium) {
+    const v: RamadanView = {
+      state,
+      hasPlace: !!place,
+      placeName,
+      rows,
+      countdown,
+      methodLine: fill(s.methodLine, { m: s.methods[prefs.method] }),
+      today: row,
+      now,
+      tz,
+      openPlace: () => setSheet(true),
+      toAdhkar,
+      parts,
+      sheets,
+    }
+    const page = (
+      <Suspense fallback={null}>
+        <RamadanPremium v={v} />
+      </Suspense>
+    )
+    return <InStyle ink={<RamadanInk v={{ ...v, arc: place && countdown ? countdownSpan(place, countdown, opts) : null }} />} ornate={page} />
+  }
   if (RamadanPremium)
     return (
       <Suspense fallback={null}>

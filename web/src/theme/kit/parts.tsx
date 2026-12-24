@@ -44,7 +44,7 @@ type RowProps = {
   lead?: ReactNode
   /** The arrow after the value (a row that opens something has it by itself, unless a control stands in `end`). */
   chevron?: boolean
-  onClick?: () => void
+  onClick?: (e: MouseEvent) => void
   /** Where the row goes: the whole of it is then a link, and `onClick` its move inside the app. A press that asks for
    *  another tab (a key held, the middle button) stays the browser's, as on the app's other links (BookLink.tsx). */
   href?: string
@@ -73,7 +73,7 @@ export function InkRow({ title, titleId, sub, value, lead, chevron, onClick, hre
   const go = (e: MouseEvent) => {
     if (!onClick || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
     e.preventDefault()
-    onClick()
+    onClick(e)
   }
   const press = (className: string) =>
     href ? (

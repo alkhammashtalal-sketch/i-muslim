@@ -1,0 +1,662 @@
+/* «رمضان» in «حبر» (the boards final-review-1224/ramadan-ink/: ramadan-day.png, ramadan-night.png, suhoor.png, khatma.png): what is
+ * this page's own over the kit (theme/kit/kit.css), read with it alone. The page's parts that it holds as they are (the iftar's
+ * dhikr, the fatwa, the suhoor's controls, the khatma's sheet) lose their cards here; the root's names, so the day and the night
+ * follow. */
+
+/* ---------- The day, and what is left on its arc ---------- */
+.ri-head {
+  text-align: center;
+}
+.ri-head p {
+  margin: 0;
+}
+.ri-day {
+  margin: 14px 0 0;
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+[dir='ltr'] .ri-day {
+  font-family: var(--font-ui);
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+.ri-year {
+  font-size: 1.75rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+[dir='ltr'] .ri-year {
+  font-size: 1.375rem;
+}
+.ri-head .ri-over {
+  margin-top: 18px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.ri-over + .ri-day {
+  margin-top: 2px;
+}
+.ri-head .ri-sub {
+  margin-top: 8px;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.ri-court {
+  margin: 12px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.ri-head .ri-court {
+  margin-top: 14px;
+  text-wrap: balance;
+}
+.ri-none {
+  margin: 24px 0 0;
+  font-size: 1rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+}
+/* The words under the arc and its two ends; and in it, where the letters are small enough beside it. An older engine, which
+ * knows no such question, has them under it. */
+.ri-arc {
+  margin-top: 34px;
+  container-type: inline-size;
+}
+.ri-arc-in {
+  display: flex;
+  flex-direction: column;
+}
+.ri-arc .ik-arc {
+  margin: 0;
+}
+.ri-arc .ri-left {
+  display: flex;
+  flex-direction: column;
+  order: 3;
+  align-items: center;
+  padding-top: 14px;
+}
+.ri-left-k {
+  max-width: 100%;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.ri-left-n {
+  font-size: 1.8125rem;
+  font-weight: 500;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+[dir='ltr'] .ri-left-n {
+  font-size: 1.5rem;
+}
+/* each end's name and time in the middle under its mark, as long as they are no wider than it is in from the page's side twice */
+.ri-ends {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 6px;
+}
+.ri-ends p {
+  min-width: 12.28%;
+}
+.ri-ends b {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.ri-ends span {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--muted);
+  white-space: nowrap;
+}
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read the words stand under the arc */
+@container (min-width: 17.25rem) {
+  .ri-arc-in {
+    display: grid;
+  }
+  .ri-arc .ik-arc {
+    grid-area: 1 / 1;
+  }
+  .ri-arc .ri-left {
+    grid-area: 1 / 1 / 3 / 2;
+    justify-self: center;
+    max-width: 62%;
+    margin-top: 11%;
+    padding: 0;
+  }
+  .ri-ends {
+    grid-area: 2 / 1;
+  }
+}
+.ri-head .ri-arc + .ri-sub {
+  margin-top: 20px;
+}
+
+/* the Lock Screen's countdown (the iPhone): the second button's look, for the one filled button is the reading's */
+.ri .rm-lock {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.ri .rm-lock .dt-btn-row {
+  justify-content: center;
+}
+.ri .rm-lock .dt-note {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.ri .rm-lock .dt-btn,
+.ri .dt-fatwa .dt-btn {
+  position: relative;
+  min-height: 42px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-size: 0.90625rem;
+  font-weight: 500;
+}
+.ri .rm-lock .dt-btn::after,
+.ri .dt-fatwa .dt-btn::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.ri .rm-lock .dt-btn:disabled {
+  opacity: 0.45;
+}
+
+/* ---------- «عند الإفطار» ---------- */
+.ri-iftar {
+  scroll-margin-top: 24px;
+}
+.ri .ri-iftar .ik-h {
+  margin: 24px 0 0;
+}
+.ri-fold {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.ri-fold > span:not(.ik-mark) {
+  flex: 1;
+  min-width: 0;
+}
+.ri-fold .ik-chev {
+  transform: rotate(-90deg);
+}
+.ri-fold[aria-expanded='true'] .ik-chev {
+  transform: rotate(90deg);
+}
+.ri .ri-words .mq-intro {
+  margin-top: 2px;
+}
+/* the rows come right under it, with a hairline of their own over the first */
+.ri .ri-words .mq-full {
+  border-bottom: 0;
+}
+
+/* ---------- The two rows ---------- */
+.ri-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+}
+.ri-ic svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.5;
+}
+.ri-value {
+  display: block;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: end;
+  text-wrap: balance;
+  color: var(--muted);
+}
+
+/* ---------- «ختمة رمضان» ---------- */
+.ri-khatma .ik-h:focus {
+  outline: none;
+}
+.ri-text,
+.ri-plan,
+.ri-note {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.ri-plan {
+  font-size: 1.0625rem;
+  font-weight: 500;
+}
+.ri-note {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.ri-bar {
+  margin: 14px 0 10px;
+}
+.ri-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 10px;
+  margin-top: 16px;
+}
+.ri-khatma .ri-btns > .ik-btn {
+  flex: 1 1 auto;
+  min-height: 50px;
+  border-radius: 25px;
+  font-size: 1rem;
+}
+.ri-khatma .ri-btns > .ik-btn.is-line {
+  padding-inline: 22px;
+}
+.ri-khatma .ri-btns > .ik-btn:not(.is-line) {
+  flex-grow: 3;
+}
+.ri-khatma > .ik-link {
+  margin-top: 10px;
+}
+
+/* ---------- «مواقيت الشهر» ---------- */
+.ri-views {
+  margin-top: 14px;
+}
+.ri .ri-scroll {
+  margin-top: 16px;
+}
+.ri-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+.ri-table th,
+.ri-table td {
+  padding: 0 3px;
+  border-bottom: 1px solid var(--hair);
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: center;
+  white-space: nowrap;
+}
+.ri-table thead th {
+  padding-bottom: 8px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  vertical-align: top;
+  color: var(--gold-dark);
+}
+.ri-table thead i {
+  display: block;
+  font-style: normal;
+  font-weight: 400;
+  color: var(--muted);
+}
+/* a long name of a column on two lines, its words whole */
+.ri-table thead th:last-child {
+  white-space: normal;
+}
+.ri-table tr > :first-child {
+  position: relative;
+  padding-inline: 8px 4px;
+  text-align: start;
+}
+.ri-table tbody tr > * {
+  height: 2.875rem;
+}
+.ri-table tbody td {
+  color: var(--muted);
+}
+.ri-table tbody b {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.ri-table tbody i {
+  display: block;
+  font-style: normal;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.ri-table tbody i.is-friday {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+/* the two ends of the fast, the day's own */
+.ri-table tbody [data-k='fajr'],
+.ri-table tbody [data-k='maghrib'] {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.ri-table .is-today > *,
+.ri-table .is-today > td {
+  background: var(--surface);
+  color: var(--text);
+}
+.ri-table .is-today b,
+.ri-table .is-today > [data-k='fajr'],
+.ri-table .is-today > [data-k='maghrib'] {
+  font-weight: 600;
+}
+.ri-table .is-today > :first-child::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-start: 0;
+  width: 2px;
+  background: var(--gold);
+}
+.ri-scroll[data-wide] .ri-table th,
+.ri-scroll[data-wide] .ri-table td {
+  padding-inline: 7px;
+}
+.ri-after {
+  margin-top: 14px;
+  font-size: 0.8125rem;
+}
+
+/* ---------- The fatwa on the end of suhoor ---------- */
+.ri-fatwa .dt-card {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ri-fatwa h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 30px 0 8px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.ri-fatwa .dt-fatwa {
+  padding: 0;
+  border: 0;
+}
+.ri-fatwa .dt-fatwa-text {
+  color: var(--text);
+}
+.ri-fatwa .dt-row-sub,
+.ri-fatwa .dt-note {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.ri-fatwa .dt-btn {
+  margin: 8px 0 14px;
+}
+.ri-fatwa .rm-fatwa-rest {
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.ri-fatwa .rm-fatwa-rest > summary {
+  min-height: 52px;
+  font-weight: 500;
+}
+.ri-fatwa .rm-fatwa-rest > summary svg {
+  color: var(--muted);
+}
+.ri-fatwa .dt-label {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+
+/* ---------- «منبّه السحور»'s controls in their sheet (native/SuhoorSettings.tsx; the board suhoor.png) ---------- */
+/* named from the root, over ink-components.css: every row under a hairline of its own, its line under its name, and a group's name
+ * alone in the text gold */
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls > .v2-set-group + .v2-set-group {
+  margin-top: 6px;
+  border-top: 0;
+}
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls > .v2-set-group > .row {
+  flex-wrap: nowrap;
+  min-height: 56px;
+  padding: 6px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 0;
+}
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls > .v2-set-group > .row:first-child {
+  border-top: 0;
+}
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls > .v2-set-group + .v2-set-group > .row:first-child {
+  min-height: 0;
+  padding: 14px 0 8px;
+}
+:root[data-style='ink'] .ri .suhoor-controls .row-label {
+  flex: 1;
+  min-width: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+:root[data-style='ink'] .ri .suhoor-controls > .v2-set-group + .v2-set-group > .row:first-child > .row-label {
+  font-size: 0.875rem;
+  color: var(--gold-dark);
+}
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls .v2-set-hint {
+  padding: 0 0 12px;
+  line-height: 1.7;
+}
+/* a line that describes a switch ends before it */
+:root[data-style='ink'] .ri .suhoor-controls .suhoor-hint > .v2-set-hint,
+:root[data-style='ink'] .ri .suhoor-controls .v2-set-hint[id] {
+  margin-top: -6px;
+  padding-inline-end: 58px;
+}
+/* the two groups of rows end with a hairline, what they say of the days and of the snooze under it */
+:root[data-style='ink'] .ri .suhoor-controls > .v2-set-group:first-child {
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls .v2-set-hint[id] + .v2-set-hint {
+  padding-top: 10px;
+  border-top: 1px solid var(--hair);
+}
+.ri .suhoor-min {
+  gap: 12px 8px;
+}
+.ri .suhoor-min .dt-chip {
+  position: relative;
+  min-height: 36px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.ri .suhoor-min .dt-chip::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.ri .suhoor-min .dt-chip[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  color: var(--text);
+  font-weight: 600;
+}
+/* when it rings next (its hour large: ink-components.css .suhoor-next) */
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls .suhoor-next {
+  padding: 10px 0 14px;
+}
+.ri .suhoor-allow {
+  color: var(--text);
+}
+
+/* ---------- «ختمة رمضان»'s sheet (daily/ramadan/parts/KhatmaSheet.tsx; the board khatma.png) ---------- */
+.ri .rp-sheet .dt-label {
+  margin-top: 6px;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+:root[data-style='ink'] .ri .rp-sheet .segmented,
+:root[data-style='ink'] .ri .rp-sheet .segmented button {
+  min-height: 44px;
+  border-radius: 22px;
+}
+.ri .rp-sheet .rp-plan {
+  margin: 12px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.25;
+  text-align: center;
+  text-wrap: balance;
+}
+[dir='ltr'] .ri .rp-sheet .rp-plan {
+  font-family: var(--font-ui);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.ri .rp-sheet [data-testid='khatma-pages'] {
+  margin-bottom: 6px;
+  font-size: 0.875rem;
+  text-align: center;
+  color: var(--muted);
+}
+.ri .rp-sheet .row {
+  flex-wrap: nowrap;
+  min-height: 52px;
+  margin-top: 8px;
+  border-top: 1px solid var(--hair);
+}
+.ri .rp-sheet .row-label {
+  flex: 1;
+  min-width: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.ri .rp-sheet .v2-set-hint {
+  margin: 0;
+  line-height: 1.7;
+}
+.ri .rp-sheet #rp-remind-sub {
+  margin-top: -10px;
+  padding: 0 0 12px;
+  padding-inline-end: 58px;
+  border-bottom: 1px solid var(--hair);
+}
+.ri .rp-sheet .rp-start {
+  min-height: 50px;
+}
+
+/* a khatma under way: the two choices in one pill, as the counts over them */
+.ri .rp-pick {
+  display: flex;
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+.ri .rp-pick .sound-pick {
+  flex: 1 1 0;
+  justify-content: center;
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 22px;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--muted);
+}
+.ri .rp-pick .sound-pick::before {
+  content: none;
+}
+.ri .rp-pick .sound-pick[aria-checked='true'] {
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* ---------- The suhoor's sound: the chosen one by a tick at its row's end, between hairlines (the board) ---------- */
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls > .v2-set-group > .sound-rows {
+  margin: 0;
+  border-top: 1px solid var(--hair);
+}
+.ri .sound-row {
+  gap: 12px;
+  min-height: 52px;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.ri .sound-row .sound-pick {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.ri .sound-row .sound-pick > span {
+  flex: 1;
+  min-width: 0;
+}
+.ri .sound-row .sound-pick::before {
+  order: 1;
+  width: 9px;
+  height: 15px;
+  margin: -5px 6px 0;
+  border: solid var(--text);
+  border-width: 0 1.8px 1.8px 0;
+  border-radius: 0;
+  box-shadow: none;
+  transform: rotate(42deg);
+}
+.ri .sound-row .sound-pick[aria-checked='false']::before {
+  visibility: hidden;
+}
+:root[data-style='ink'] .ri .sheet-body > .suhoor-controls .sound-rows + .v2-set-hint {
+  padding-top: 10px;
+}
+@media (forced-colors: active) {
+  .ri .rm-lock .dt-btn,
+  .ri .dt-fatwa .dt-btn,
+  .ri .suhoor-min .dt-chip {
+    border: 1px solid ButtonText;
+  }
+  .ri .suhoor-min .dt-chip[aria-pressed='true'] {
+    outline: 2px solid Highlight;
+  }
+  .ri-table .is-today > * {
+    border-bottom: 2px solid Highlight;
+  }
+}

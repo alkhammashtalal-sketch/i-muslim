@@ -24,6 +24,7 @@ import { suhoorChanged, suhoorNextNow, useSuhoorPrefs } from './suhoor-state'
 import { allowSuhoor, suhoorNeedText, useSuhoorWay } from './suhoor-way'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { watchInk } from '../v2/ink-centre'
+import { useInk } from '../v2/in-style'
 import '../v2/daily/today.css'
 import './suhoor-settings.css'
 
@@ -33,6 +34,16 @@ export function nextLine(n: NonNullable<ReturnType<typeof suhoorNextNow>>, lang:
   const day =
     n.inDays === 0 ? occ.today : n.inDays === 1 ? occ.tomorrow : gregorianText(new Date(Date.UTC(n.day.y, n.day.m - 1, n.day.d, 12)), lang, { weekday: 'long', day: 'numeric', month: 'long' }, 'UTC')
   return sentenceStart(fill(RAMADAN_PARTS[lang].next, { day, time: timeOf(n.at, lang, n.timeZone), fajr: timeOf(n.fajr, lang, n.timeZone) }), lang)
+}
+
+/** The same line in «حبر»: its hour, and what comes before it and after it, each on a line of its own. Null where the
+ *  language's words hold to the hour («04:24’te çalar»): the line stays whole. */
+export function nextParts(n: NonNullable<ReturnType<typeof suhoorNextNow>>, lang: Lang): [string, string, string] | null {
+  const line = nextLine(n, lang)
+  const time = timeOf(n.at, lang, n.timeZone)
+  const i = line.indexOf(time)
+  const after = line.slice(i + time.length)
+  return i < 0 || !/^[\s\p{P}]/u.test(after) || /^[’']/.test(after) ? null : [line.slice(0, i).trim(), time, after.replace(/^[\s\p{P}]+/u, '')]
 }
 
 /** «قبل الفجر بـ٤٥ دقيقة», or «مطفأ»: the state under its name on the Ramadan page. */
@@ -97,6 +108,8 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
   }
 
   const next = prefs.on && way && !nothing ? suhoorNextNow(prefs, now) : null
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const parts = import.meta.env.VITE_THEME_INK === 'on' ? useInk() && next && nextParts(next, lang) : null
   const box = useRef<HTMLDivElement>(null)
   useEffect(() => (box.current ? watchInk(box.current, { '.suhoor-min .dt-chip': 'both' }) : undefined), [])
   const row = (key: 'monThu' | 'white', label: string, hint?: string) => (
@@ -177,10 +190,16 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
                 </button>
               ))}
             </div>
-            {next && (
-              <p className="v2-set-hint" data-testid="suhoor-next" data-in={num(next.inDays, 'en')}>
-                {nextLine(next, lang)}
+            {import.meta.env.VITE_THEME_INK === 'on' && next && parts ? (
+              <p className="v2-set-hint suhoor-next" data-testid="suhoor-next" data-in={num(next.inDays, 'en')}>
+                <span>{parts[0]}</span> <b>{parts[1]}</b> <span>{parts[2]}</span>
               </p>
+            ) : (
+              next && (
+                <p className="v2-set-hint" data-testid="suhoor-next" data-in={num(next.inDays, 'en')}>
+                  {nextLine(next, lang)}
+                </p>
+              )
             )}
           </div>
           <div className="v2-set-group">
