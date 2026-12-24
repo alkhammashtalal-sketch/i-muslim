@@ -49,7 +49,7 @@ export function pageItems(lang: Lang): TitleItem[] {
     url,
     title: name(lang),
     // «أذكار الصباح», «أذكار المساء», «أذكار الليل» find the adhkar's page, which opens on the list of the time
-    keywords: words(name('ar'), name('en'), ...(url === link('today/adhkar') ? TIMES.flatMap((k) => (['ar', 'en', lang] as Lang[]).map((l) => VIRTUE_TEXT[l].timeName[k])) : [])),
+    keywords: words(name('ar'), name('en'), ...(url === link('today/adhkar') ? TIMES.flatMap((k) => (['ar', 'en', lang] as Lang[]).map((l) => `${MAWAQIF[l].title} ${VIRTUE_TEXT[l].timeName[k]}`)) : [])),
   }))
 }
 
