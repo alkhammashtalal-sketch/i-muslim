@@ -9,6 +9,7 @@ import { useI18n } from '../../../i18n'
 import { ymdIn } from '../../../daily/prayer'
 import { countdownAvailable, countLocale, FastingCountdown } from '../../../native/fasting-countdown'
 import { cut, fatwa } from '../fatwas'
+import { IcChevron } from '../icons'
 import { fill, gregorianText, num, timeOf, unparted } from '../format'
 import { PlaceSheet, usePlace, usePlaceName } from '../place'
 import { useNow } from '../prayer-state'
@@ -404,7 +405,10 @@ export function Fatwa11916({ lang }: { lang: Lang }) {
           {s.openFatwa}
         </a>
         <details className="rm-fatwa-rest" data-testid="fatwa-rest">
-          <summary>{R.fatwaRest}</summary>
+          <summary>
+            <span>{R.fatwaRest}</span>
+            <IcChevron />
+          </summary>
           <h3 lang="ar" dir="rtl">
             {f.title}
           </h3>

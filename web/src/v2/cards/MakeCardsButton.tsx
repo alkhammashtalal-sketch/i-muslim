@@ -13,12 +13,12 @@ export const IcCards = ({ size = 18 }: { size?: number }) => (
   </svg>
 )
 
-/** The button under a text: «اصنع كروت». */
-export function MakeCardsButton({ onClick, className = 'cd-make', testId = 'make-cards' }: { onClick: () => void; className?: string; testId?: string }) {
+/** The button under a text: «اصنع كروت». `of`: the text it shares, said after its words to a screen reader. */
+export function MakeCardsButton({ onClick, className = 'cd-make', testId = 'make-cards', of }: { onClick: () => void; className?: string; testId?: string; of?: string }) {
   const { lang } = useI18n()
   const s = cardsStrings(lang)
   return (
-    <button type="button" className={className} onClick={onClick} aria-haspopup="dialog" data-testid={testId}>
+    <button type="button" className={className} onClick={onClick} aria-haspopup="dialog" {...(of ? { 'aria-label': `${s.make}: ${of}` } : {})} data-testid={testId}>
       <IcCards />
       <span>{s.make}</span>
     </button>

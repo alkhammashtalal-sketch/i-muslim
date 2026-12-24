@@ -54,8 +54,8 @@ function Hung({ h, i }: { h: Hang; i: number }) {
 
 /** `scene`: the box the ornaments are drawn in, `scale` how much it is scaled on the screen; `edge` its arch's upper edge
  *  and `pairs` where they hang (none: the home's places); `day` the local day, for the Eid's gold once a day; `foot` how
- *  far that gold may fall. */
-export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot = 560, night = false }: { art: OccasionArt; scene: RefObject<HTMLElement | null>; scale?: number; edge: (x: number) => number; pairs?: Pairs; day: string; foot?: number; night?: boolean }) {
+ *  far that gold may fall (`gold`: whether it falls here at all). */
+export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot = 560, night = false, gold: falls = true }: { art: OccasionArt; scene: RefObject<HTMLElement | null>; scale?: number; edge: (x: number) => number; pairs?: Pairs; day: string; foot?: number; night?: boolean; gold?: boolean }) {
   const root = useRef<HTMLDivElement>(null)
   const at = useMemo(() => pairs ?? homePairs(art.set, edge), [pairs, art.set, edge])
   const [hangs, setHangs] = useState<Hang[]>([])
@@ -98,7 +98,7 @@ export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot
     void document.fonts?.ready?.then(() => {
       if (!alive) return
       const keep = lay()
-      if (eid && !stillNow.current && document.visibilityState === 'visible' && firstGlitter(`${art.set}:${day}`)) setGold(sparks(edge, keep, GAP / scale, foot))
+      if (falls && eid && !stillNow.current && document.visibilityState === 'visible' && firstGlitter(`${art.set}:${day}`)) setGold(sparks(edge, keep, GAP / scale, foot))
     })
     return () => {
       alive = false
@@ -106,7 +106,7 @@ export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot
       mo?.disconnect()
       ro?.disconnect()
     }
-  }, [scene, scale, at, eid, art.set, day, edge, foot])
+  }, [scene, scale, at, eid, art.set, day, edge, foot, falls])
 
   useEffect(() => (root.current ? watchPaused(root.current) : undefined), [])
 

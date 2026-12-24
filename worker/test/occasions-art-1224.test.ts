@@ -449,17 +449,37 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       if (cut === FOOT_MOST) expect([y('isha') - 9 >= BOX.hy, y('isha') - y('maghrib') >= 20]).toEqual([true, true])
     }
   })
+  it('the sun’s path with a short foot: from sunrise to Maghrib, no corner on the horizon; whole, as the board’s', async () => {
+    const { heroFoot } = await import('../../web/src/v2/home/mihrab/Hero')
+    const { BOX, pathOf, U0, U1, xy } = await import('../../web/src/v2/home/mihrab/sunpath')
+    const ends = (d: string) => (d.match(/-?\d+(?:\.\d+)?/g) ?? []).map(Number)
+    const short = ends(pathOf(U0, U1, heroFoot(76)).d)
+    // its two ends on the horizon, at sunrise and at Maghrib, and nothing of it under
+    expect([short[0], short[1]].map((v, i) => Math.abs(v - xy(0.14)[i]) < 0.1)).toEqual([true, true])
+    expect(Math.abs(short.at(-1)! - BOX.hy)).toBeLessThan(0.1)
+    expect(Math.max(...short.filter((_, i) => i % 2))).toBeLessThanOrEqual(BOX.hy + 0.1)
+    // before sunrise nothing is behind the sun
+    expect(pathOf(U0, 0.1, heroFoot(76))).toEqual({ d: '', length: 0 })
+    expect(pathOf(U0, U1, heroFoot(0)).d).toBe(pathOf(U0, U1).d)
+  })
+  it('the Ramadan page’s arch: its two shoulders the same (the right one was straight)', async () => {
+    const { archOf } = await import('../../web/src/v2/occasions-art/RamadanMihrab')
+    const { edgeAt } = await import('../../web/src/v2/occasions-art/model')
+    const edge = edgeAt(archOf(318))
+    for (let x = 8; x <= 171; x += 1) expect(Math.abs(edge(x) - edge(342 - x)), `at ${x}`).toBeLessThan(0.6)
+  })
   it('a day with the next occasion’s line: the next prayer’s line eight points over the bar on every phone; on a short one, where it cannot be, the occasion’s', async () => {
     const { footFor, FOOT_MOST, WHEN_UNDER, whenSize } = await import('../../web/src/v2/home/mihrab/foot')
     // a tall phone: what the line lacks with its eight points; nothing where it has them; never more than the most
-    expect(footFor({ line: 600, next: 760 }, 728, 1, false)).toBe(40)
-    expect(footFor({ line: 600, next: 720 }, 728, 1, false)).toBe(0)
-    expect(footFor({ line: 668, next: 806 }, 728, 0.907, false)).toBe(FOOT_MOST)
-    // an SE: out of reach, so the occasion's line with its eight points; and the prayer's where it is in reach
-    expect(footFor({ line: 590, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
-    expect(footFor({ line: 540, next: 600 }, 587, 1, true)).toBe(21)
+    expect(footFor({ line: 600, band: 660, next: 760 }, 728, 1, false)).toBe(40)
+    expect(footFor({ line: 600, band: 660, next: 720 }, 728, 1, false)).toBe(0)
+    expect(footFor({ line: 668, band: 720, next: 806 }, 728, 0.907, false)).toBe(FOOT_MOST)
+    // an SE: the prayer's line where it is in reach; else the band that names it, whole; else the occasion's line
+    expect(footFor({ line: 540, band: 560, next: 600 }, 587, 1, true)).toBe(21)
+    expect(footFor({ line: 586, band: 634, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(55 / 0.872))
+    expect(footFor({ line: 590, band: 700, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
     // no next prayer on the page (a city not chosen yet)
-    expect(footFor({ line: 570, next: null }, 587, 1, true)).toBe(0)
+    expect(footFor({ line: 570, band: null, next: null }, 587, 1, true)).toBe(0)
     // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
     // wider than the row, and never under the least
     expect(whenSize(342, 98, 14, 235)).toBe(0.978)
@@ -469,10 +489,61 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(whenSize(342, 160, 14, 600)).toBe(WHEN_UNDER)
     expect(whenSize(342, 100, 14, 200)).toBe(1)
   })
+  it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
+    const { saidInBand } = await import('../../web/src/v2/home/occasions')
+    const line = (key: string, days: number) => ({ occasion: { key }, days }) as never
+    // 1: the day of the Eid, «عيد الفطر» in the band
+    expect([saidInBand('eidFitr', line('eid_fitr', 0)), saidInBand('eidAdha', line('eid_adha', 0))]).toEqual([true, true])
+    // 2: its night, when the band is the next prayer's: the line stands
+    expect(saidInBand(undefined, line('eid_fitr', 0))).toBe(false)
+    // 3: Ramadan, whose band is the countdown: the line names the Eid to come; and on an Eid's day another occasion's line stands
+    expect([saidInBand(undefined, line('eid_fitr', 22)), saidInBand('eidFitr', line('six_shawwal', 1)), saidInBand('eidFitr', null)]).toEqual([false, false, false])
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/v2/home/mihrab/MihrabHome.tsx'), 'utf8')).toContain('after={occNow && !saidInBand(occNow.eid, occ) ?')
+  })
   it('a number is never parted from its word, and the Arabic of a count stands by itself', async () => {
     const { unparted } = await import('../../web/src/v2/daily/format')
     expect(unparted('٧ ساعات و٤٧ دقيقة')).toBe('٧\u00a0ساعات و٤٧\u00a0دقيقة')
     expect(unparted('7 hours 47 minutes')).toBe('7\u00a0hours 47\u00a0minutes')
+  })
+})
+
+describe('an Eid’s page and a season’s in the premium design (OccasionPremium.tsx)', () => {
+  const src = (f: string) => fs.readFileSync(path.join(ROOT, 'web/src', f), 'utf8')
+  it('its chunk only in a build with it, read lazily; the words are the page’s own component, one card for each hadith', () => {
+    const page = src('v2/daily/reminders/OccasionPage.tsx')
+    expect(page).toContain("const Premium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/OccasionPremium')) : null")
+    expect(page).toContain("if (import.meta.env.VITE_POLISH_TIMES === 'on' && Premium)")
+    const own = src('v2/polish/times/OccasionPremium.tsx')
+    expect(own).toMatch(/<section key=\{x\.id\} className="tp-card op-card">\s*<OneHadith o=\{o\} id=\{x\.id\} title=\{title\} \/>\s*<\/section>/)
+    // the Ramadan premium page's own frame, ground and buttons, and no picture or style sheet of its own
+    expect(own.match(/^import [^\n]*from '([^']+)'/gm)!.filter((l) => /\.(webp|png|jpg|svg)'/.test(l))).toEqual([])
+    expect([...own.matchAll(/^import '([^']+)'/gm)].map((m) => m[1])).toEqual(['./times-premium.css'])
+  })
+  it('a hadith is read once: its title only where its words are not the text’s own, and in the share’s name for a screen reader', async () => {
+    const { titleInText } = await import('../../web/src/v2/daily/reminders/title-in-text')
+    // the marks, the points, the hamza's seat and the tatweel aside; whole words only
+    expect(titleInText('سطر للقياس وحده', 'قال: «سَطْرٌ لِلقِياسِ، وحـدَه» ثم سكت')).toBe(true)
+    expect(titleInText('إن أول السطر', 'ان اول السطر، ثم بقيته')).toBe(true)
+    expect(titleInText('سطر للقيا', 'سطر للقياس')).toBe(false)
+    expect(titleInText('عنوان آخر', 'سطر للقياس وحده')).toBe(false)
+    expect(titleInText('A line, to measure', 'He said: “A line to measure.” Then no more')).toBe(true)
+    expect([titleInText('', 'x'), titleInText(null, 'x')]).toEqual([false, false])
+    const page = src('v2/daily/reminders/OccasionPage.tsx')
+    expect(page.match(/<HadithTitle /g)).toHaveLength(1)
+    expect(page).toContain('if (tr ? titleInText(tr.title, tr.text) : titleInText(h.title, h.text)) return null')
+    expect(page).toContain('<ShareHadith h={h} title={title} trGrade which />')
+    expect(src('v2/polish/times/OccasionPremium.tsx')).toContain('role="region" aria-label={title}')
+  })
+  it('no box in the card: the text’s own frame, ground and padding taken off; nothing cut', () => {
+    const css = src('v2/polish/times/times-premium.css')
+    expect(css).toMatch(/\.op-card \.tool-text \{\s*padding: 0;\s*border: 0;\s*border-radius: 0;\s*background: none;\s*\}/)
+    expect(css.slice(css.indexOf('.op {'))).not.toMatch(/line-clamp|max-height|text-overflow/)
+  })
+  it('the two stars: an Eid’s page alone, in a build with the ornaments, while that Eid is shown; no gold falls there', () => {
+    expect(src('v2/polish/times/OccasionPremium.tsx')).toContain("import.meta.env.VITE_OCC_LANTERNS === 'on' && eid && Stars && (")
+    const stars = src('v2/occasions-art/PremiumStars.tsx')
+    expect(stars).toContain('art?.set === eid')
+    expect(stars).toContain('gold={false}')
   })
 })
 

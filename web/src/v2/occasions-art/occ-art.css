@@ -181,3 +181,14 @@
     animation: none;
   }
 }
+
+/* ---- in the premium pages' painted head, beside an Eid's title (PremiumStars.tsx): the chain comes out of the sky, and the stars
+ * go with the painting as the head shrinks by the scroll */
+.ph > .oa {
+  z-index: 1;
+  opacity: calc(1 - 2 * var(--ph-k, 0));
+}
+.ph > .oa .oa-hang img {
+  -webkit-mask-image: linear-gradient(180deg, transparent 6%, #000 34%);
+  mask-image: linear-gradient(180deg, transparent 6%, #000 34%);
+}

@@ -9,9 +9,7 @@ export const TP_FRAMES: Record<string, InkAxes> = {
   '.tp-month-day': 'both',
   '.tp-hs': 'both',
   '.tp-rn': 'both',
-  '.tp-rf > span': 'y',
-  // and the other hours of its row as it, or they stand under it by the tail of «م» (2.75 points)
-  '.tp-table td[data-k]:not(.tp-rf)': 'y',
+  '.tp-rf > span': 'y', // (the row's other hours go with it: RamadanPremium.tsx)
   '.tp-seg button': 'both',
   '.tp-arrow': 'both',
   '.tp-ic': 'both',

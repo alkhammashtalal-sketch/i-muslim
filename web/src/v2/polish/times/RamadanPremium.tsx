@@ -7,7 +7,7 @@
 //   - the switch «السحور والإفطار / كل المواقيت»: by default the day, the date, the end of suhoor (Fajr), iftar
 //     (Maghrib, marked) and Isha; then the page's whole table with the fast's length;
 //   - the fasting adhkar and Ibn Baz's fatwa 11916, the page's own components, unchanged.
-import { lazy, Suspense, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
 import { clockText, fill, gregorianText, num, timeOf } from '../../daily/format'
 import { daysText } from '../../daily/ramadan/days-text'
@@ -53,6 +53,22 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
   const [table, narrow] = useNarrow(!all && !!v.rows, lang)
   // the page's own times with «ص/م» (the spec drops them in the month's table only), but in the narrow table
   const t = (d: Date) => (narrow ? clockText : timeOf)(d, lang, v.tz)
+  // a row's hours on one line: the iftar's is set in the middle of its box by its ink (frames.ts, the box's paddings), and the
+  // others go with it
+  const hour = (d: string) => <span className="tp-h">{d}</span>
+  useEffect(() => {
+    const box = table.current
+    const first = box?.querySelector<HTMLElement>('.tp-rf > span')
+    if (!box || !first) return
+    const go = () => {
+      const cs = getComputedStyle(first)
+      box.style.setProperty('--tp-row', `${(parseFloat(cs.paddingTop) - parseFloat(cs.paddingBottom)) / 2}px`)
+    }
+    go()
+    const mo = new MutationObserver(go)
+    mo.observe(first, { attributes: true, attributeFilter: ['style'] })
+    return () => mo.disconnect()
+  }, [table, fadeKey, narrow, lang, !v.rows]) // eslint-disable-line react-hooks/exhaustive-deps
   const pick = (on: boolean) => {
     if (on === all) return
     setAll(on)
@@ -181,25 +197,25 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
                                 )}
                                 {all ? (
                                   <>
-                                    <td className="tp-rs" data-k="fajr">{t(r.fajr)}</td>
-                                    <td data-k="sunrise">{t(r.sunrise)}</td>
-                                    <td data-k="dhuhr">{t(r.dhuhr)}</td>
-                                    <td data-k="asr">{t(r.asr)}</td>
+                                    <td className="tp-rs" data-k="fajr">{hour(t(r.fajr))}</td>
+                                    <td data-k="sunrise">{hour(t(r.sunrise))}</td>
+                                    <td data-k="dhuhr">{hour(t(r.dhuhr))}</td>
+                                    <td data-k="asr">{hour(t(r.asr))}</td>
                                     <td className="tp-rf" data-k="maghrib">
                                       <span>{t(r.maghrib)}</span>
                                     </td>
-                                    <td data-k="isha">{t(r.isha)}</td>
+                                    <td data-k="isha">{hour(t(r.isha))}</td>
                                     <td dir="ltr" data-k="fast">
-                                      {hoursMinutes(r.fastMs, numLocale(lang))}
+                                      {hour(hoursMinutes(r.fastMs, numLocale(lang)))}
                                     </td>
                                   </>
                                 ) : (
                                   <>
-                                    <td className="tp-rs" data-k="fajr">{t(r.fajr)}</td>
+                                    <td className="tp-rs" data-k="fajr">{hour(t(r.fajr))}</td>
                                     <td className="tp-rf" data-k="maghrib">
                                       <span>{t(r.maghrib)}</span>
                                     </td>
-                                    <td className="tp-ri" data-k="isha">{t(r.isha)}</td>
+                                    <td className="tp-ri" data-k="isha">{hour(t(r.isha))}</td>
                                   </>
                                 )}
                               </tr>

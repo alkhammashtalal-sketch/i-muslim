@@ -6,6 +6,7 @@ import { useId, useLayoutEffect, useRef, useState } from 'react'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
 import { FIT_MIN, laidOut, watchFit } from './fit'
+import { afterFonts, inkBox } from '../../ink-centre'
 
 /** The cartouche's padding beside the title (the board's «يومك» cartouche is 150 wide for a 45 px title: 105 of ends
  *  and padding). The band runs 28 px in from each side of the page, as on the board's 430. */
@@ -72,6 +73,31 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
     }
     return watchFit(el, measure)
   }, [title, low, H0])
+  // the title in the middle of its cartouche by its ink, as every framed word (CLAUDE.md §8): by its line it stood 3.75 points
+  // high (the luxury critic, 24 December). An occasion's band has its own measure (occ-air.ts)
+  useLayoutEffect(() => {
+    const el = h.current
+    const span = el?.firstElementChild as HTMLElement | null | undefined
+    const frame = el?.parentElement?.querySelector('[data-frame]')
+    if (low || !el || !span || !frame) return
+    const centre = () => {
+      span.style.removeProperty('translate')
+      const ink = inkBox(span)
+      const f = frame.getBoundingClientRect()
+      if (!ink || f.height < 1 || !el.offsetHeight) return
+      // (in a page drawn smaller, its own units)
+      const k = el.getBoundingClientRect().height / el.offsetHeight || 1
+      const y = Math.round(((f.top + f.bottom - ink.top - ink.bottom) / 2 / k) * 4) / 4
+      if (y) span.style.setProperty('translate', `0 ${y}px`)
+    }
+    centre()
+    let alive = true
+    afterFonts(() => alive && centre())
+    return () => {
+      alive = false
+      span.style.removeProperty('translate')
+    }
+  }, [geo, title, low])
   const { cw, hh, W } = geo
   const x0 = W / 2 - cw / 2
   const ch = hh - 14
@@ -80,7 +106,7 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
       <svg className="mh-band-svg" width={W} height={hh + 4} viewBox={`0 -2 ${W} ${hh + 4}`} aria-hidden="true">
         <defs>
           <LapisPattern id={`${uid}l`} w={W} h={hh} />
-          <Lattice id={`${uid}g`} line={G2} fill="rgba(226,194,124,.10)" sw={0.7} s={22} />
+          <Lattice id={`${uid}g`} line={G2} fill="rgba(226,194,124,.10)" sw={0.7} s={22} dy={hh / 2 - 11} />
         </defs>
         <rect x="28" y="0" width={W - 56} height={hh} fill={`url(#${uid}l)`} />
         <rect x="28" y="0" width={W - 56} height={hh} fill={`url(#${uid}g)`} opacity=".85" />

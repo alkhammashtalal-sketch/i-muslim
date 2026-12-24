@@ -420,7 +420,7 @@ test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky unde
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(900)
     // on what is under the letters themselves, their light halo with it: the pixels that change with them
-    const shot = async () => `data:image/png;base64,${(await page.screenshot()).toString('base64')}`
+    const shot = async () => `data:image/png;base64,${(await page.screenshot({ animations: 'disabled' })).toString('base64')}`
     const on = await shot()
     const at = await page.evaluate(() =>
       ['.mh-city', '.mh-gdate'].map((q) => {
@@ -574,5 +574,37 @@ test('the motion: transform and opacity only, over within twenty seconds', async
   for (const x of a) {
     expect(x.end).toBeLessThanOrEqual(20_100)
     for (const p of x.props) expect(['offset', 'computedOffset', 'easing', 'composite', 'transform', 'opacity']).toContain(p)
+  }
+})
+
+test('an Eid’s page in the premium build: each hadith whole in one card with no box in it, its two stars at the title’s sides, clear of every text', async ({ page }) => {
+  test.setTimeout(180_000)
+  // (the server's texts are not in the repository: a stand-in that says what it is, long enough to fill a card)
+  const text = Array.from({ length: 14 }, (_, i) => `نص للقياس وحده، السطر ${i + 1} من أربعة عشر.`).join(' ')
+  for (const [size, lang] of [[PHONES[2], 'ar'], [PHONES[1], 'ar'], [PHONES[2], 'en']] as const) {
+    await phone(page, size)
+    // the first's title is its text's own words, the second's is not
+    await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: r.request().url().includes('65481') ? 'نصّ للقياس وحده السطر 3' : 'عنوان للقياس', text, grade: 'صحيح', attribution: 'سطر التخريج', tier: 'sahih', version: null } }))
+    await open(page, 'fitr', `/today/reminder/eidFitr?lang=${lang}`)
+    await page.waitForSelector('[data-testid=occasion-page]')
+    test.skip(!(await page.locator('[data-testid=occasion-premium]').count()), 'a build without the premium times')
+    const cards = page.locator('.op-card')
+    await expect(cards).toHaveCount(2)
+    await expect(cards.first().locator('.tool-text p')).toHaveText(text)
+    await expect(cards.first().locator('.tool-title')).toHaveCount(0)
+    await expect(cards.nth(1).locator('.occ-title .tool-title')).toHaveText('عنوان للقياس')
+    await expect(cards.first().getByRole('button', { name: /نصّ للقياس وحده السطر 3$/ })).toHaveCount(1)
+    const r = await page.evaluate(() => {
+      const box = (e: Element) => getComputedStyle(e)
+      return {
+        framed: [...document.querySelectorAll('.op-card .tool-text, .op-card .cd-make, .op-card .tool-badge')].filter((e) => parseFloat(box(e).borderTopWidth) > 0 || box(e).backgroundImage !== 'none' || !/rgba\(0, 0, 0, 0\)|transparent/.test(box(e).backgroundColor)).map((e) => e.className),
+        cut: [...document.querySelectorAll<HTMLElement>('.op-card, .op-card *')].filter((e) => e.scrollWidth > e.clientWidth + 1 && e.clientWidth > 0 && getComputedStyle(e).overflowX !== 'visible').map((e) => e.className),
+        wide: document.documentElement.scrollWidth > innerWidth,
+      }
+    })
+    expect(r, `${size} ${lang}`).toEqual({ framed: [], cut: [], wide: false })
+    if (!(await page.locator('.ph [data-testid=occ-hangings]').count())) continue
+    await expect(page.locator('.ph .oa-hang')).toHaveCount(2)
+    expect(await room(page, '.ph'), `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
   }
 })

@@ -19,9 +19,11 @@ html[data-polish='g1'] .polish-fade {
   right: 0;
   bottom: 0;
   z-index: 19;
-  height: calc(var(--pg1-bar, 60px) + 22px + 44px + env(safe-area-inset-bottom));
+  /* --pg1-over: how far over the bar it begins. On the home, on a day whose lines are set over the bar, only 4 px
+   * while nothing is scrolled (start.ts atRest): the next prayer's line ends 8 px from the bar, and the 44 washed it out */
+  height: calc(var(--pg1-bar, 60px) + 22px + var(--pg1-over, 44px) + env(safe-area-inset-bottom));
   pointer-events: none;
-  background: linear-gradient(to bottom, rgba(246, 244, 239, 0), var(--bg) 44px);
+  background: linear-gradient(to bottom, rgba(246, 244, 239, 0), var(--bg) var(--pg1-over, 44px));
   transition: opacity 200ms ease-out;
 }
 /* On the home's paper (mihrab.css .mh-page.is-paper; start.ts marks it .on-paper): the same paper, its two gold rails 6 px in, faded in by a mask. */
@@ -30,8 +32,8 @@ html[data-polish='g1'] .polish-fade.on-paper {
     linear-gradient(to left, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px),
     linear-gradient(to right, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px),
     #f1e6cc url('/art/paper3x.webp') 0 0 / 320px;
-  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 44px);
-  mask-image: linear-gradient(to bottom, transparent, #000 44px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 var(--pg1-over, 44px));
+  mask-image: linear-gradient(to bottom, transparent, #000 var(--pg1-over, 44px));
 }
 /* a paper with no margin rules (the default look, talal-1216 §4; «المخطوطة المذهّبة»): the paper alone */
 html[data-polish='g1'] .polish-fade.on-paper.no-rails {

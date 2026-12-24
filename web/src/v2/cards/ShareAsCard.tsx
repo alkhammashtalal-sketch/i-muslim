@@ -40,13 +40,13 @@ export function ShareFailed({ show }: { show: boolean }) {
   ) : null
 }
 
-/** The button in its row, and its sheet. */
-export function ShareAsCard({ make, testId = 'share-card', className }: { make: () => Promise<Deck | null>; testId?: string; className?: string }) {
+/** The button in its row, and its sheet. `of`: what it shares, for a screen reader (MakeCardsButton.tsx). */
+export function ShareAsCard({ make, testId = 'share-card', className, of }: { make: () => Promise<Deck | null>; testId?: string; className?: string; of?: string }) {
   const { share, failed, sheet } = useShareCards()
   return (
     <>
       <div className="cd-make-row">
-        <MakeCardsButton onClick={() => share(make)} testId={testId} {...(className ? { className } : {})} />
+        <MakeCardsButton onClick={() => share(make)} testId={testId} {...(className ? { className } : {})} {...(of ? { of } : {})} />
         <ShareFailed show={failed} />
       </div>
       {sheet}

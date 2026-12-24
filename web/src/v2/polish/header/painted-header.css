@@ -9,7 +9,8 @@
   height: calc(var(--ph-hb, calc(11rem + env(safe-area-inset-top))) - var(--ph-hd, 0px) * var(--ph-k, 0));
   margin-bottom: calc(var(--ph-hd, 0px) * var(--ph-k, 0));
   padding-top: env(safe-area-inset-top);
-  background: #16305f;
+  /* (to where the painting's foot melts: --ph-melt) */
+  background: linear-gradient(180deg, #16305f calc(100% - var(--ph-melt, 16px)), transparent calc(100% - var(--ph-melt, 16px)));
   overflow: hidden;
 }
 /* the big painting: covering the big header, anchored at its bottom centre; cut from below as the header shrinks */
@@ -19,6 +20,10 @@
   height: var(--ph-hb, 100%);
   background: url('./art/banner2.webp') center bottom / cover no-repeat;
   opacity: calc(1 - var(--ph-k, 0));
+  /* by day its last points melt into the page's paper, whose cream is another: a line was seen there (the art critic, 24 December).
+   * The night's melting, longer, would dim the roses of the day */
+  -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - var(--ph-melt, 16px)), transparent);
+  mask-image: linear-gradient(180deg, #000 calc(100% - var(--ph-melt, 16px)), transparent);
 }
 /* the small one: the painting's middle (header-geometry.ts SKY_COLS, 204.5% of the width), sky only */
 .ph-sky {

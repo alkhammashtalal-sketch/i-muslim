@@ -39,6 +39,12 @@ type HDay = { day: number; month: number }
  *  line under the date card, a countdown by the calendar, carries the calendar's line «… والعبرة … بإعلان …» under it. */
 export const SIGHTED: ReadonlySet<OccasionKey> = new Set<OccasionKey>(['ramadan', 'eid_fitr', 'arafah', 'eid_adha'])
 
+/** Whether the home's band already names this very occasion: an Eid on its own day (`eid`, what the band shows). Its line is not
+ *  said again under the prayers' table. By night, when the band is the next prayer's, the line stands; and in Ramadan, whose band
+ *  is the countdown, it names the occasion after. */
+export const saidInBand = (eid: 'eidFitr' | 'eidAdha' | undefined, occ: { occasion: { key: OccasionKey }; days: number } | null): boolean =>
+  !!eid && occ?.days === 0 && occ.occasion.key === (eid === 'eidFitr' ? 'eid_fitr' : 'eid_adha')
+
 /** The days the calendar never marks (12 Rabi' I, 27 Rajab, 15 Sha'ban, 1 Muharram; the coordinator's decision, even
  *  when a range covers them, as the white days cover the 15th of Sha'ban): never named by the line either. */
 const NOT_MARKED = new Set((calendar.not_marked.days as HDay[]).map((d) => `${d.month}-${d.day}`))

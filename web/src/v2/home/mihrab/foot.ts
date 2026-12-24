@@ -32,12 +32,13 @@ export function scrolled(page: HTMLElement): number {
 export const footOf = (lack: number, s: number, most = FOOT_MOST) => Math.max(0, Math.min(most, Math.ceil(lack / (s || 1))))
 
 /** The foot for a day with a line: what brings `next` (the foot of the next prayer's line, by its letters) eight points over the
- *  bar. On a short screen, where the most would not, what brings the occasion's line itself over it. `y`: their feet on the page
- *  with the hero whole. Pure. */
-export function footFor(y: { line: number; next: number | null }, bar: number, s: number, short: boolean): number {
+ *  bar. On a short screen, where the most would not, what brings the band «الصلاة القادمة» whole over it, else the occasion's line
+ *  itself. `y`: their feet on the page with the hero whole. Pure. */
+export function footFor(y: { line: number; band: number | null; next: number | null }, bar: number, s: number, short: boolean): number {
   const lack = (foot: number) => foot + 8 - bar
-  if (y.next !== null && (!short || lack(y.next) <= FOOT_MOST * s)) return footOf(lack(y.next), s)
-  return footOf(lack(y.line), s)
+  const inReach = (foot: number | null): foot is number => foot !== null && lack(foot) <= FOOT_MOST * s
+  if (!short) return footOf(lack(y.next ?? y.line), s)
+  return footOf(lack(inReach(y.next) ? y.next : inReach(y.band) ? y.band : y.line), s)
 }
 /** The size «when» takes beside the prayer's name so the two stand on one row, of its own; under the least it goes to the next
  *  row, and is there as wide as that row at the most (a Tamil one). Pure. */
@@ -105,7 +106,8 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         k = Math.max(NAME_LEAST, Math.floor((k - Math.max(0.01, (over * k) / next.name)) * 1000) / 1000)
         next = setLine(page, k)
       }
-      set(footFor({ line: foot + y + given, next: next && next.foot + y + given }, bar, s, short))
+      const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom
+      set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: next && next.foot + y + given }, bar, s, short))
     }
     run()
     afterFonts(run)
