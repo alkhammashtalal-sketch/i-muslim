@@ -4,7 +4,7 @@
 // so for a few seconds and goes. A download larger than 20 MB (none today: the largest is under 7 MB) asks first, with
 // «Save» and «Not now»; «Not now» holds until the app is opened again. Mounted by NativeDevice, inside the app only.
 import { useEffect, useState } from 'react'
-import { numberLocale, useI18n } from '../i18n'
+import { useI18n } from '../i18n'
 import { nativeName } from '../v2/lang/served'
 import type { Offline, MeaningsStatus } from './offline'
 import { sizeLabel } from './offline-data'
@@ -39,7 +39,7 @@ export function MeaningsStrip({ offline, content }: { offline: Offline; content:
   }, [st])
 
   if (!st || gone || (st.state === 'ask' && notNow.has(st.lang))) return null
-  const size = st.bytes ? sizeLabel(st.bytes, numberLocale(lang)) : null
+  const size = st.bytes ? sizeLabel(st.bytes, lang) : null
   const text = { ask: t.meaningsAsk, saving: t.meaningsSaving, done: t.meaningsSaved, partial: t.meaningsLater }[st.state]
   const pct = Math.round((100 * st.saved) / st.total)
 
