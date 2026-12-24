@@ -152,6 +152,12 @@
 .is-paused > .mh-hero-in > .oa * {
   animation-play-state: paused;
 }
+/* reduced motion, or low power (Hangings.tsx useStill) */
+.oa.is-still .oa-hang,
+.oa.is-still .oa-glow,
+.oa.is-still[data-set] .oa-hang img {
+  animation: none;
+}
 @media (prefers-reduced-motion: reduce) {
   .oa *,
   .oa[data-set] .oa-hang img {

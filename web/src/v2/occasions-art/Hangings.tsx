@@ -5,9 +5,9 @@
 //     when the texts, the language or the width change. No text moves for an ornament.
 //   - Motion (occ-art.css): transform and opacity alone. The lamps light one after another (1.2 s), then sway 1.7° and
 //     glow; every animation has a finite count and is at rest within 20 s. Paused off the screen and with the app behind
-//     (usePaused); none with reduced motion. No canvas, no timer, no frame loop.
+//     (watchPaused); none with reduced motion or low power (the sky's own useStill). No canvas, no timer, no frame loop.
 import { useEffect, useMemo, useRef, useState, type AnimationEvent, type CSSProperties, type RefObject } from 'react'
-import { reducedMotion } from '../home/sky/full/states'
+import { useStill } from '../home/sky/full/states'
 import { keepOf, safeTop } from './clearance'
 import { firstGlitter } from './look'
 import { GAP, homePairs, place, sparks, type ArtKey, type Hang, type OccasionArt, type Pairs, type Spark } from './model'
@@ -47,6 +47,10 @@ export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot
   const [hangs, setHangs] = useState<Hang[]>([])
   const [gold, setGold] = useState<Spark[] | null>(null)
   const eid = art.set !== 'ramadan'
+  // reduced motion, the data saver, or a battery low and not charging where the web view tells it: hung still, no gold
+  const still = useStill()
+  const stillNow = useRef(still)
+  useEffect(() => void (stillNow.current = still), [still])
 
   // (an effect, not a layout effect: the scene's own ref, an ancestor's, is set after a child's layout effects run)
   useEffect(() => {
@@ -80,7 +84,7 @@ export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot
     void document.fonts?.ready?.then(() => {
       if (!alive) return
       const keep = lay()
-      if (eid && !reducedMotion() && document.visibilityState === 'visible' && firstGlitter(`${art.set}:${day}`)) setGold(sparks(edge, keep, GAP / scale, foot))
+      if (eid && !stillNow.current && document.visibilityState === 'visible' && firstGlitter(`${art.set}:${day}`)) setGold(sparks(edge, keep, GAP / scale, foot))
     })
     return () => {
       alive = false
@@ -94,14 +98,14 @@ export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot
 
   const done = (e: AnimationEvent) => e.animationName === 'oa-life' && setGold(null)
   return (
-    <div ref={root} className={`oa${night ? ' is-night' : ''}${art.lastTen ? ' is-last-ten' : ''}`} data-set={art.set} data-decor="" data-testid="occ-hangings" aria-hidden="true">
+    <div ref={root} className={`oa${still ? ' is-still' : ''}${night ? ' is-night' : ''}${art.lastTen ? ' is-last-ten' : ''}`} data-set={art.set} data-decor="" data-testid="occ-hangings" aria-hidden="true">
       {hangs.map((h, i) => (
         <span key={`${h.art}-${h.side}`} className="oa-hang" data-art={h.art} data-at={h.at} data-side={h.side} style={{ left: px(h.x - h.w / 2), top: px(h.top), width: px(h.w), height: px(h.h), '--i': i, '--glow': px(h.w * 3) } as CSSProperties}>
           <i className="oa-glow" />
           <img src={SRC[h.art]} alt="" width={Math.round(h.w)} height={Math.round(h.h)} loading="lazy" decoding="async" draggable={false} />
         </span>
       ))}
-      {gold && (
+      {gold && !still && (
         <span className="oa-gold" onAnimationEnd={done} data-testid="occ-glitter">
           {gold.map((s, i) => (
             <i key={i} style={{ left: px(s.x - s.s), top: px(s.y - s.s), width: px(s.s * 2), height: px(s.s * 2), animationDelay: `${s.delay}ms`, '--dx': px(s.dx), '--dy': px(s.dy) } as CSSProperties} />
