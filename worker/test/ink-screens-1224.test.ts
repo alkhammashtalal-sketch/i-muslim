@@ -363,7 +363,7 @@ describe('1–2. nothing missing, nothing new: the calendar', () => {
         root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
         const v = at(iso)
         const was = render(lang, h(CalendarPremium as never, { v }))
-        const now = render(lang, h(CalendarInk as never, { v }))
+        const now = render(lang, h(CalendarInk as never, null, h(CalendarPremium as never, { v })))
         expect(says(was).runs.length).toBeGreaterThan(80)
         for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
         for (const a of added(was, now)) bad.push(`${lang}: new «${a}»`)
@@ -374,7 +374,7 @@ describe('1–2. nothing missing, nothing new: the calendar', () => {
       expect(bad).toEqual([])
     })
   it('a phone with no Umm al-Qura calendar: the page says so, in the screen’s own words', () => {
-    for (const lang of ['ar', 'en', 'ur'] as const) expect(says(render(lang, h(CalendarInk as never, { v: null }))).text).toContain(flat(TODAY[lang].noUmmAlQura))
+    for (const lang of ['ar', 'en', 'ur'] as const) expect(says(render(lang, h(CalendarInk as never))).text).toContain(flat(TODAY[lang].noUmmAlQura))
   })
 })
 
@@ -525,7 +525,8 @@ describe('5. the style sheets', () => {
           if (/gradient/.test(v)) expect(/mask/.test(k) || /var\(--surface\), var\(--surface\)/.test(v), at).toBe(true)
           // the tasbih alone moves: the dot just counted and a round's end, 200 ms at most (CLAUDE.md §11), none with less motion
           if (k === 'animation' && /^\.sb-/.test(sel)) expect(v === 'none' || Number(/ (\d+)ms /.exec(v)?.[1]) <= 200, at).toBe(true)
-          else expect(k, at).not.toMatch(/^(animation|transition|letter-spacing)/)
+          // (`transition: none` takes one away that the ornate sheet gave the same element)
+          else if (!(k === 'transition' && v === 'none')) expect(k, at).not.toMatch(/^(animation|transition|letter-spacing)/)
           // (the number in the tasbih's dial is a part of the dial's width)
           if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^\.sb \.sb-n|^\.sb-of$/.test(sel)) {
             // (`min(…rem, …vw)`: a display word that stops growing where it would no longer keep whole; `min(…rem, …px)`: a

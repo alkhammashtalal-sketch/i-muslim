@@ -257,7 +257,9 @@ const narrow = (page: Page, safe: number) =>
         if (r.top < safe - 1 && r.bottom > 0 && p.closest('.ik-head')) out.push(`under the clock: «${s}»`)
         boxes.push({ p, r, s })
       }
-      if ((cs.overflowX === 'hidden' || cs.textOverflow === 'ellipsis') && p.scrollWidth > p.clientWidth + 1) out.push(`cut: «${s}»`)
+      // (a weekday's cell holds its short name unseen too, for the calendar's own measure: only the name shown is judged)
+      const wide = p.querySelector(':scope > .cp-wd-measure') ? range.getBoundingClientRect().width : p.scrollWidth
+      if ((cs.overflowX === 'hidden' || cs.textOverflow === 'ellipsis') && wide > p.clientWidth + 1) out.push(`cut: «${s}»`)
     }
     // a word over another: their boxes share a width, and more than 0.45 of the lower one's height (a font's box is taller
     // than its letters)
@@ -269,7 +271,9 @@ const narrow = (page: Page, safe: number) =>
         const h = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top)
         // the head stands over the scroller, whose words are out of sight there
         if (!!a.p.closest('.ik-scroll') !== !!b.p.closest('.ik-scroll')) continue
-        if (w > 2 && h > 0.45 * Math.min(a.r.height, b.r.height)) out.push(`one over the other: «${a.s}» «${b.s}»`)
+        // (a spine's title runs down its cloth, its lines side by side: there the lines' width is what the height is here)
+        const down = [a, b].every((x) => getComputedStyle(x.p).writingMode.startsWith('vertical'))
+        if (down ? h > 2 && w > 0.45 * Math.min(a.r.width, b.r.width) : w > 2 && h > 0.45 * Math.min(a.r.height, b.r.height)) out.push(`one over the other: «${a.s}» «${b.s}»`)
       }
     return [...new Set(out)]
   }, safe)

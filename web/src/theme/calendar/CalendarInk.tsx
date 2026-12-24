@@ -13,11 +13,10 @@
 //   6 the Supreme Court's line, «ضبط التاريخ» and «لماذا لا نعرض بعض المناسبات؟»;
 //   7 the sheets are the page's own (the day, the reminders, the occasions, «صيامي»), dressed by calendar-ink.css as ink-2, 4, 5,
 //     every hadith in them in the manuscript's frame with its translation outside it.
-import type { ReactNode } from 'react'
+import { createElement, Fragment, isValidElement, type ReactElement, type ReactNode } from 'react'
 import { langMeta, useI18n } from '../../i18n'
 import { MY_CALENDAR_TEXT } from '../../native/my-calendar-strings'
 import { SEASON_REMINDER_TEXT } from '../../native/season-reminder-strings'
-import type { CalendarView } from '../../v2/daily/Calendar'
 import { sameDay, type CalDay } from '../../v2/daily/calendar-model'
 import { FastMark } from '../../v2/daily/FastMark'
 import { num } from '../../v2/daily/format'
@@ -28,30 +27,38 @@ import { TODAY } from '../../v2/daily/strings-today'
 import { HOME } from '../../v2/home/strings'
 import { InkDraw } from '../../v2/in-style'
 import { isWhite } from '../../v2/polish/calendar/cal-premium-model'
-import CalendarPremium, { longDate, upcomingWords, whenOf, type CalendarPage } from '../../v2/polish/calendar/CalendarPremium'
+// the page itself, handed here by Calendar.tsx: it comes with this file, and its sheets' styles before these
+import '../../v2/polish/calendar/CalendarPremium'
+import type { CalendarPage } from '../../v2/polish/calendar/CalendarPremium'
 import { fastRemindersOn } from '../../v2/polish/calendar/FastRemindSheet'
 import { MoonDisc } from '../../v2/polish/calendar/MoonDisc'
 import { CALENDAR_PREMIUM } from '../../v2/polish/calendar/strings-calendar-premium'
 import { InkChevron, InkDivider, InkFramed, InkIconButton, InkList, InkPage, InkRow, InkSection, InkSub } from '../kit'
 import { CALENDAR_FRAMES } from './frames'
+import { longDate, upcomingWords, whenOf } from './words'
 import './calendar-ink.css'
 
 const DRAW = { calendar: (p: CalendarPage) => <Drawn p={p} /> }
 
-export default function CalendarInk({ v }: { v: CalendarView | null }) {
+/** The ornate page within, given this drawing; without it (a phone with no Umm al-Qura calendar) the screen's own word. */
+export default function CalendarInk({ children }: { children?: ReactNode }) {
   const { lang } = useI18n()
-  if (!v)
+  if (!children)
     return (
       <InkPage title={TODAY[lang].calTitle} testId="calendar-ink" className="cl">
         <InkDivider />
         <p className="cl-none">{TODAY[lang].noUmmAlQura}</p>
       </InkPage>
     )
-  return (
-    <InkDraw.Provider value={DRAW}>
-      <CalendarPremium v={v} />
-    </InkDraw.Provider>
-  )
+  return <InkDraw.Provider value={DRAW}>{children}</InkDraw.Provider>
+}
+
+/** The page's own sheets (the day's, «مناسباتي», «صيامي» and the rest): what follows the last of its blocks. */
+function sheetsOf(page: ReactElement): ReactNode {
+  const kids = (page.props as { children: ReactNode[] }).children
+  let k = kids.length
+  while (k && !(isValidElement(kids[k - 1]) && typeof (kids[k - 1] as ReactElement).type === 'string')) k--
+  return createElement(Fragment, null, ...kids.slice(k))
 }
 
 const RIGHT = 'M9 5l7 7-7 7'
@@ -272,7 +279,7 @@ export function Drawn({ p }: { p: CalendarPage }) {
         </button>
       </p>
       {/* a day's evidence and its occasions' hadiths in the manuscript's frame, their translation outside it */}
-      <InkFramed of=".cp-ev-quote, .dt-hadith-text">{p.sheets}</InkFramed>
+      <InkFramed of=".cp-ev-quote, .dt-hadith-text">{sheetsOf(p.page)}</InkFramed>
     </InkPage>
   )
 }

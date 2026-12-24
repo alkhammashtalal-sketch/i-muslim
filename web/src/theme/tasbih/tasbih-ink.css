@@ -215,8 +215,8 @@
   min-width: min-content;
   padding: 6px 17px;
   font-size: 0.875rem;
-  /* whole pixels of leading, so the letters stand where they are measured */
-  line-height: 1.5;
+  /* an even leading in an even pill, so the letters stand on whole pixels, where they are measured */
+  line-height: 1.375rem;
 }
 .sb-gloss {
   margin: 14px 0 0;
