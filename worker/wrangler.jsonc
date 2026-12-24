@@ -7,7 +7,7 @@
     "directory": "../web/dist",
     "binding": "ASSETS",
     "not_found_handling": "single-page-application",
-    "run_worker_first": ["/api/*"]
+    "run_worker_first": ["/api/*", "/config/hijri.json"]
   },
   "ai": { "binding": "AI" },
   "d1_databases": [
@@ -29,7 +29,7 @@
         "directory": "../web/dist",
         "binding": "ASSETS",
         "not_found_handling": "single-page-application",
-        "run_worker_first": ["/api/*"]
+        "run_worker_first": ["/api/*", "/config/hijri.json"]
       },
       "ai": { "binding": "AI" },
       "d1_databases": [
@@ -91,7 +91,7 @@
         "directory": "../web/dist",
         "binding": "ASSETS",
         "not_found_handling": "single-page-application",
-        "run_worker_first": ["/api/*"]
+        "run_worker_first": ["/api/*", "/config/hijri.json"]
       },
       "ai": { "binding": "AI" },
       "d1_databases": [
