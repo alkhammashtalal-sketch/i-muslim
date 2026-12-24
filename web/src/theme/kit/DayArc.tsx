@@ -1,0 +1,46 @@
+// «قوس اليوم» drawn (day-arc.ts): the way gone in the ornament's gold (lit by night), the way to come dotted and faint, the
+// marks between, the Sun or the crescent now, the two ends named under the horizon and the next prayer's name by its mark
+// in the text gold. A picture of what the page says in words beside it, so hidden from readers; still, nothing in it moves.
+import { arcPath, arcPoint, ARC, CRESCENT, labelAt, type ArcKey, type DayArc } from './day-arc'
+import './kit.css'
+
+type Props = { arc: DayArc; rtl: boolean; /** The next prayer, its name in the text gold where the arc has it. */ next: ArcKey; nameOf: (k: ArcKey) => string }
+
+const pct = (v: number) => `${(v * 100).toFixed(2)}%`
+
+export function InkDayArc({ arc, rtl, next, nameOf }: Props) {
+  const g = ARC
+  const now = arcPoint(arc.now, rtl)
+  const mark = arc.marks.find((m) => m.key === next && !m.past)
+  const at = mark && labelAt(mark.f, arc.now, rtl)
+  const end = (f: 0 | 1) => arcPoint(f, rtl)
+  return (
+    <div className={`ik-arc${arc.night ? ' is-night' : ''}`} aria-hidden="true" data-testid="ik-arc" data-night={arc.night ? '' : undefined} data-now={arc.now.toFixed(4)}>
+      <div className="ik-arc-box">
+        <svg viewBox={`0 0 ${g.w} ${g.h}`} focusable="false">
+          <path className="ik-arc-line" d={`M6 ${g.cy}H${g.w - 6}`} />
+          <path className="ik-arc-rest" d={arcPath(arc.now, 1, rtl)} />
+          {arc.night && <path className="ik-arc-glow" d={arcPath(0, arc.now, rtl)} />}
+          <path className="ik-arc-gone" d={arcPath(0, arc.now, rtl)} />
+          {arc.marks.map((m) => {
+            const p = arcPoint(m.f, rtl)
+            return <circle key={m.key} className={m.past ? 'ik-arc-dot is-past' : 'ik-arc-dot'} cx={p.x} cy={p.y} r="3.2" data-mark={m.key} />
+          })}
+          <circle className="ik-arc-dot is-past" cx={end(0).x} cy={end(0).y} r="3.6" />
+          <circle className="ik-arc-dot is-end" cx={end(1).x} cy={end(1).y} r="3.6" />
+          <circle className="ik-arc-halo" cx={now.x} cy={now.y} r={arc.night ? 16 : 15} />
+          {arc.night ? <path className="ik-arc-now" d={CRESCENT} transform={`translate(${now.x.toFixed(2)} ${now.y.toFixed(2)})`} /> : <circle className="ik-arc-now" cx={now.x} cy={now.y} r="7.5" />}
+        </svg>
+        {at && (
+          <span className={`ik-arc-name is-next${at.under ? ' is-under' : ''}`} style={{ left: pct(at.x), top: pct(at.y) }}>
+            {nameOf(mark.key)}
+          </span>
+        )}
+      </div>
+      <div className="ik-arc-ends">
+        <span>{nameOf(arc.from)}</span>
+        <span className={arc.to === next ? 'is-next' : undefined}>{nameOf(arc.to)}</span>
+      </div>
+    </div>
+  )
+}

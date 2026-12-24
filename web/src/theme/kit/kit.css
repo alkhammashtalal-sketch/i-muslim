@@ -1,0 +1,537 @@
+/* «العدّة»: the pieces every screen of «حبر» is made of (relay/w1/topics/design-system-ink.md §4; the approved boards,
+ * all-pages-1224/screens and their code, pages.py over ink.py), drawn with the root's names (tokens-ink.css), so the day
+ * and the night follow. Read only with a screen of «حبر», in its lazy chunk. Every rule names a class of the kit's own
+ * (.ik-…) or a piece of illumination inside one, so nothing outside those screens can meet it.
+ * No card, no shadow, no gold frame, no gradient button and no bar over the page; the hairline parts what a card did.
+ * Sizes in rem, so the phone's text size reaches every word; 13 px the smallest, 44 px the smallest thing to press. */
+
+/* ---------- The page: the head, and the scroller under it ---------- */
+.ik-page {
+  --ik-side: 24px;
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  /* into the status area and under the home indicator: the shell's column keeps both as padding */
+  margin-top: calc(-1 * env(safe-area-inset-top));
+  margin-bottom: calc(-1 * env(safe-area-inset-bottom));
+  color: var(--text);
+  font-family: var(--font-ui);
+  overflow-wrap: break-word;
+}
+/* 52 under the status area; the sides share what the title leaves, so it stands in the middle of the screen */
+.ik-head {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  flex: none;
+  grid-template-columns: minmax(44px, 1fr) minmax(0, auto) minmax(44px, 1fr);
+  align-items: center;
+  column-gap: 8px;
+  min-height: calc(52px + env(safe-area-inset-top));
+  padding: env(safe-area-inset-top) 9px 0;
+}
+.ik-title {
+  margin: 0;
+  padding: 6px 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
+  text-wrap: balance;
+}
+.ik-end {
+  display: flex;
+  justify-content: flex-end;
+}
+.ik-ib {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.ik-ib svg {
+  stroke-width: 1.5;
+}
+[dir='ltr'] .ik-back svg {
+  transform: scaleX(-1);
+}
+.ik-scroll {
+  position: relative;
+  min-height: 0;
+  scroll-padding: 24px 0;
+}
+/* the words melt at the head's foot while the page is scrolled, and stand whole when it is at its top */
+.ik-scroll[data-scrolled] {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20px);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 20px);
+}
+.ik-main {
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--ik-side) calc(48px + env(safe-area-inset-bottom));
+}
+/* where the app's floating bar shows, the page ends above it (as every page under the bar, v2-shell.css) */
+.has-v2-nav .ik-main {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));
+}
+@media (max-width: 340px) {
+  .ik-page {
+    --ik-side: 18px;
+  }
+}
+
+/* ---------- The five pieces' places (art.tsx) ---------- */
+/* the headpiece: 8 from the screen's sides, right under the head; its picture as wide as 430 at most */
+.ik-headpiece {
+  position: relative;
+  margin: 2px calc(8px - var(--ik-side)) 0;
+}
+.ik-headpiece-art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  max-width: 430px;
+  margin: 0 auto;
+}
+.ik-headpiece-in {
+  position: relative;
+  padding: 20px 0 0;
+  text-align: center;
+}
+.ik-divider {
+  display: flex;
+  justify-content: center;
+  height: 49px;
+  margin: 2px 0 8px;
+  pointer-events: none;
+}
+.ik-frame {
+  position: relative;
+  margin: 12px 0 6px;
+}
+/* no letter reaches a corner's rose, and two corners always stand whole one over the other */
+.ik-frame-in {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 220px;
+  box-sizing: border-box;
+  padding: 38px 22px 32px;
+  text-align: center;
+}
+.ik-frame.is-small .ik-frame-in {
+  min-height: 150px;
+  padding: 30px 22px 26px;
+}
+.ik-mark {
+  position: relative;
+  flex: none;
+  width: 13px;
+  height: 13px;
+}
+.ik-star {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  color: var(--text);
+}
+.ik-star-in {
+  position: relative;
+  display: grid;
+  place-items: center;
+  font-size: 0.9375rem;
+  line-height: 1.2;
+}
+/* the filled star's icon: white on the lapis by day, the night's ground on the gold */
+.ik-star.is-now {
+  color: #fff;
+}
+.ik-page[data-light='night'] .ik-star.is-now {
+  color: var(--bg);
+}
+/* the small star's eye is the page's own ground, whatever the night's light (tokens-ink.css) */
+.ik-page .ik-mark .ilm-star-mini circle {
+  fill: var(--bg);
+}
+
+/* ---------- A section's title ---------- */
+.ik-h {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 0 8px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.ik-h-n {
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* ---------- Rows ---------- */
+.ik-list {
+  border-top: 1px solid var(--hair);
+}
+.ik-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 58px;
+  padding: 7px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+}
+.ik-row.is-link {
+  cursor: pointer;
+}
+.ik-row-text {
+  flex: 1;
+  min-width: 0;
+}
+.ik-row-t {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.ik-row-s {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.ik-row-v {
+  flex: none;
+  max-width: 62%;
+}
+.ik-time {
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.45;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.ik-time small {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.ik-chev {
+  flex: none;
+  color: var(--muted);
+}
+[dir='ltr'] .ik-chev {
+  transform: scaleX(-1);
+}
+/* a round place before the words: a number, a day, in the ornament's line */
+.ik-disc {
+  display: grid;
+  flex: none;
+  place-items: center;
+  box-sizing: border-box;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+/* the word for what is current, beside a name */
+.ik-now {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+
+/* ---------- Segments, chips, buttons, search ---------- */
+.ik-seg {
+  display: flex;
+  padding: 3px;
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.ik-seg button {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 38px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 19px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.ik-seg button[aria-pressed='true'] {
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--text);
+  font-weight: 600;
+}
+/* 44 to the finger: the pill's own rim answers too */
+.ik-seg button::after,
+.ik-chip::after,
+.ik-btn::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.ik-chips {
+  display: flex;
+  gap: 8px;
+  margin: 0 calc(-1 * var(--ik-side));
+  padding: 5px var(--ik-side);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.ik-chips::-webkit-scrollbar {
+  display: none;
+}
+.ik-chips.is-wrap {
+  flex-wrap: wrap;
+  gap: 12px 8px;
+}
+.ik-chip {
+  position: relative;
+  flex: none;
+  max-width: 100%;
+  min-height: 36px;
+  padding: 5px 14px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.ik-chip[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  color: var(--text);
+  font-weight: 600;
+}
+.ik-btn {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  max-width: 100%;
+  min-height: 50px;
+  padding: 8px 28px;
+  border: 0;
+  border-radius: 25px;
+  background: var(--text);
+  color: var(--bg);
+  font: inherit;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.ik-btn.is-line {
+  min-height: 42px;
+  padding: 6px 18px;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--text);
+  font-size: 0.90625rem;
+}
+.ik-btn.is-gold {
+  box-shadow: inset 0 0 0 1px var(--gold);
+}
+.ik-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.ik-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  padding: 0 16px;
+  border-radius: 23px;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+}
+.ik-search:focus-within {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+}
+.ik-search svg {
+  flex: none;
+}
+.ik-search input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.ik-search input::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.ik-search input::-webkit-search-cancel-button {
+  display: none;
+}
+
+/* ---------- «قوس اليوم» ---------- */
+.ik-arc {
+  margin-top: 8px;
+}
+.ik-arc-box {
+  position: relative;
+}
+.ik-arc svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.ik-arc path,
+.ik-arc circle {
+  fill: none;
+}
+.ik-arc .ik-arc-line {
+  stroke: var(--hair);
+  stroke-width: 1;
+}
+.ik-arc .ik-arc-rest {
+  stroke: var(--text);
+  stroke-opacity: 0.28;
+  stroke-width: 1.2;
+  stroke-dasharray: 2 5;
+  stroke-linecap: round;
+}
+.ik-arc .ik-arc-gone {
+  stroke: var(--gold-glow);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+/* the lit way of the night, softly round its line */
+.ik-arc .ik-arc-glow {
+  stroke: var(--gold-glow);
+  stroke-opacity: 0.12;
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+.ik-arc .ik-arc-dot {
+  fill: var(--bg);
+  stroke: var(--text);
+  stroke-opacity: 0.5;
+  stroke-width: 1.2;
+}
+.ik-arc .ik-arc-dot.is-past {
+  fill: var(--gold-glow);
+  stroke: var(--gold-glow);
+  stroke-opacity: 1;
+}
+.ik-arc .ik-arc-halo {
+  fill: var(--gold-glow);
+  fill-opacity: 0.14;
+}
+.ik-arc .ik-arc-now {
+  fill: var(--gold-glow);
+}
+.ik-arc-name,
+.ik-arc-ends {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.ik-arc .is-next {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.ik-arc-name {
+  position: absolute;
+  white-space: nowrap;
+  transform: translate(-50%, -100%);
+}
+.ik-arc-name.is-under {
+  transform: translate(-50%, 0);
+}
+/* each end's name begins under its own mark */
+.ik-arc-ends {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 1px 6.14% 0;
+}
+
+/* ---------- Forced colours: what a hairline or a surface said is said by a line ---------- */
+@media (forced-colors: active) {
+  .ik-seg,
+  .ik-chip,
+  .ik-btn,
+  .ik-search,
+  .ik-disc {
+    border: 1px solid ButtonText;
+  }
+  .ik-seg button[aria-pressed='true'],
+  .ik-chip[aria-pressed='true'],
+  .ik-search:focus-within {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  .ik-star {
+    border: 1px solid ButtonText;
+    border-radius: 50%;
+  }
+  .ik-star.is-now {
+    outline: 2px solid Highlight;
+  }
+  .ik-arc path,
+  .ik-arc circle {
+    stroke: CanvasText;
+  }
+  .ik-arc .ik-arc-glow,
+  .ik-arc .ik-arc-halo {
+    stroke: none;
+    fill: none;
+  }
+  .ik-arc .ik-arc-now,
+  .ik-arc .ik-arc-dot.is-past {
+    fill: CanvasText;
+  }
+}

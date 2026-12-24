@@ -1,0 +1,47 @@
+// The five pieces of illumination as «حبر» places them (all-pages-1224.md §1; v2/ornament, drawn there, never here): the
+// one file of the kit that reads them, so a change of their shape is met here alone. Each is the drawing; its room is
+// written in kit.css with the page's first drawing, so the words stand in their place before the picture comes, and stay
+// there if it cannot. Decoration only: hidden from readers, no touch, gone in forced colours.
+import type { ReactNode } from 'react'
+import { Divider, Headpiece, Star, TextFrame } from '../../v2/ornament'
+
+/** (أ) The rose headpiece, right under the page's head, with the opening words in its clear middle; what is longer goes on
+ *  under it. */
+export const InkHeadpiece = ({ children }: { children: ReactNode }) => (
+  <div className="ik-headpiece">
+    <div className="ik-headpiece-art" aria-hidden="true">
+      <Headpiece />
+    </div>
+    <div className="ik-headpiece-in">{children}</div>
+  </div>
+)
+
+/** (ب) The divider under a list page's title. */
+export const InkDivider = () => (
+  <div className="ik-divider" aria-hidden="true">
+    <Divider />
+  </div>
+)
+
+/** (ج) The manuscript's frame round a sacred text; `small` for a short one in a narrow place. It grows with its text. */
+export const InkFrame = ({ children, small = false }: { children: ReactNode; small?: boolean }) => (
+  <div className={`ik-frame${small ? ' is-small' : ''}`}>
+    <TextFrame small={small} />
+    <div className="ik-frame-in">{children}</div>
+  </div>
+)
+
+/** (هـ) The small star before a section's name. */
+export const InkMark = () => (
+  <span className="ik-mark" aria-hidden="true">
+    <Star />
+  </span>
+)
+
+/** (هـ) The eight-pointed star round an icon or a number; `now`: filled, for what is current. */
+export const InkStar = ({ children, size = 52, now = false }: { children: ReactNode; size?: number; now?: boolean }) => (
+  <span className={`ik-star${now ? ' is-now' : ''}`} style={{ width: size, height: size }}>
+    <Star size={size} now={now} />
+    <span className="ik-star-in">{children}</span>
+  </span>
+)
