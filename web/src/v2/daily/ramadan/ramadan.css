@@ -98,8 +98,13 @@
 .rm-fatwa-rest {
   width: 100%;
 }
+/* the page's own arrow at its end, as at «عند الإفطار» (parts.css .rp-fold), no more the browser's triangle */
 .rm-fatwa-rest > summary {
-  display: list-item;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  list-style: none;
   min-height: 44px;
   padding: 11px 0;
   font-weight: 600;
@@ -107,6 +112,22 @@
   line-height: 1.5;
   color: var(--text);
   cursor: pointer;
+}
+.rm-fatwa-rest > summary::-webkit-details-marker {
+  display: none;
+}
+.rm-fatwa-rest > summary > svg {
+  flex: none;
+  transform: rotate(90deg);
+}
+[dir='rtl'] .rm-fatwa-rest > summary > svg {
+  transform: rotate(-90deg);
+}
+.rm-fatwa-rest[open] > summary > svg {
+  transform: rotate(-90deg);
+}
+[dir='rtl'] .rm-fatwa-rest[open] > summary > svg {
+  transform: rotate(90deg);
 }
 /* the date under the day's number, where the table is wider than the phone (narrow.ts) */
 .rm-under {
