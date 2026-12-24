@@ -3900,5 +3900,10 @@
   "answersNote": "Ihre gespeicherten Antworten bleiben auf Ihrem Gerät und erreichen uns nicht.",
   "setKeep": "Meine letzten Fragen auf meinem Gerät behalten",
   "setKeepHint": "Ausschalten löscht Ihre letzten Fragen."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Festliches Aussehen",
+  "lookHint": "Im Ramadan und an den beiden Festen schmücken hängende Laternen oder Sterne die Startseite und die Ramadan-Seite; danach sehen sie wieder aus wie zuvor.",
+  "nextLine": "Nächstes Gebet: {p}, {when}"
  }
 }

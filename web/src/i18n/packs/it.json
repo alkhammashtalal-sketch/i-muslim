@@ -3943,5 +3943,10 @@
   "answersNote": "Le tue risposte salvate restano sul tuo dispositivo e non ci raggiungono.",
   "setKeep": "Conserva le mie domande recenti sul mio dispositivo",
   "setKeepHint": "Disattivarlo cancella le tue domande recenti."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Aspetto delle ricorrenze",
+  "lookHint": "Nel Ramadan e nelle due feste di Eid la pagina iniziale e quella del Ramadan si adornano di lanterne o stelle appese, poi tornano come prima.",
+  "nextLine": "Prossima preghiera: {p}, {when}"
  }
 }

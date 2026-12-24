@@ -3751,5 +3751,10 @@
   "answersNote": "保存した答えは端末だけにあり、私たちには届きません。",
   "setKeep": "最近の質問を端末に保存する",
   "setKeepHint": "オフにすると最近の質問が消去されます。"
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "特別な日の装い",
+  "lookHint": "ラマダーンと二つのイードの間、ホームとラマダーンのページに吊り灯籠や星の飾りが付き、その後は元に戻ります。",
+  "nextLine": "次の礼拝：{p}、{when}"
  }
 }

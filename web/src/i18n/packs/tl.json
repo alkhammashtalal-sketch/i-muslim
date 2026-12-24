@@ -3878,5 +3878,10 @@
   "answersNote": "Ang mga naka-save mong sagot ay nananatili sa iyong device at hindi umaabot sa amin.",
   "setKeep": "Itago ang mga huling tanong ko sa aking device",
   "setKeepHint": "Kapag pinatay ito, mabubura ang mga huling tanong mo."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Anyo sa mga natatanging araw",
+  "lookHint": "Sa Ramaḍān at sa dalawang ʿĪd, ang home at ang pahina ng Ramaḍān ay napapalamutian ng mga nakasabit na parol o bituin, pagkatapos ay bumabalik sa dati.",
+  "nextLine": "Susunod na ṣalāh: {p}, {when}"
  }
 }

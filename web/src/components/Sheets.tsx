@@ -10,6 +10,7 @@ import { isNative } from '../native/platform'
 import { AlertSettings } from '../native/AlertSettings'
 import { AppIconSettings } from '../native/AppIconSettings'
 import { LookSettings } from '../v2/home/sky/LookSettings'
+import { OccasionLookRow } from '../v2/occasions-art/look-entry'
 import type { LookDef } from '../v2/home/sections/registry'
 import { homeLookOf, lookHistoryOf, qiblaOf } from '../v2/home/sky/look'
 import { BackupSettings } from '../storage/BackupSettings'
@@ -161,6 +162,8 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
       </section>
       {/* «مظهر يومك» (add223): the six looks, «الشكل السابق» and the toast's «تراجع» (the history kept in the settings). */}
       <LookSettings lang={lang} value={homeLookOf(settings.look)} history={lookHistoryOf(settings.lookHistory)} onChange={update} qibla={qiblaOf(settings.qibla)} onQibla={(qibla) => update({ qibla })} arch={settings.arch} crest={settings.crest} onVariant={(v) => update(v)} mine={settings.mine ?? null} mineOn={!!settings.mineOn} drafting={!!settings.draft} onBuild={onBuild} onMine={(mineOn) => update({ mineOn })} page={thumbPage} open={open} />
+      {/* «مظهر المناسبات» (islamic-art-1224.md): nothing unless VITE_OCC_LANTERNS=on */}
+      <OccasionLookRow lang={lang} />
       {/* V2 (c13, SettingsAfter): where the explanation comes from first, one choice per type, kept on the device. */}
       <section className="v2-set-section" aria-labelledby="set-sources">
         <h3 id="set-sources">{a.setSources}</h3>

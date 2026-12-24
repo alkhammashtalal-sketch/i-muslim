@@ -3738,5 +3738,10 @@
   "answersNote": "你保存的回答只在你的设备上，不会传给我们。",
   "setKeep": "在我的设备上保留最近的问题",
   "setKeepHint": "关闭后会清除你最近的问题。"
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "节庆外观",
+  "lookHint": "在莱麦丹月和两个尔德节期间，首页和莱麦丹月页面会以悬挂的灯笼或星饰装点，之后恢复原样。",
+  "nextLine": "下一番礼拜：{p}，{when}"
  }
 }

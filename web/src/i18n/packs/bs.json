@@ -3827,5 +3827,10 @@
   "answersNote": "Vaši sačuvani odgovori ostaju na vašem uređaju i ne stižu do nas.",
   "setKeep": "Čuvaj moja nedavna pitanja na mom uređaju",
   "setKeepHint": "Isključivanje briše vaša nedavna pitanja."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Izgled za posebne dane",
+  "lookHint": "U ramazanu i na dva bajrama početna i ramazanska stranica ukrašene su visećim fenjerima ili zvijezdama, a zatim se vraćaju na staro.",
+  "nextLine": "Sljedeći namaz: {p}, {when}"
  }
 }

@@ -3819,5 +3819,10 @@
   "answersNote": "Jawaabahaaga la kaydiyay waxay ku jiraan qalabkaaga, nagumana soo gaaraan.",
   "setKeep": "Ku kaydi su’aalahaygii ugu dambeeyay qalabkayga",
   "setKeepHint": "Damintiisu waxay tirtiraysaa su’aalahaagii ugu dambeeyay."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Muuqaalka munaasabadaha",
+  "lookHint": "Ramadaanta iyo labada Ciid, bogga hore iyo bogga Ramadaanta waxaa lagu qurxiyaa faynuusyo ama xiddigo laalaada, ka dibna sidoodii hore ayay ku noqdaan.",
+  "nextLine": "Salaadda xigta: {p}, {when}"
  }
 }

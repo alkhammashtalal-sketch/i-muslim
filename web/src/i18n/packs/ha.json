@@ -3836,5 +3836,10 @@
   "answersNote": "Amsoshinka da aka adana suna zama a na’urarka, ba sa isowa gare mu.",
   "setKeep": "Adana tambayoyina na kwanan nan a na’urata",
   "setKeepHint": "Kashe shi yana goge tambayoyinka na kwanan nan."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Adon lokuta na musamman",
+  "lookHint": "A watan Ramadan da ranakun Idi biyu, ana ƙawata shafin farko da shafin Ramadan da fitilu ko taurari masu rataye, sannan su koma yadda suke.",
+  "nextLine": "Sallah ta gaba: {p}, {when}"
  }
 }

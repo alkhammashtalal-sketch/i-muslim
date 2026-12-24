@@ -3874,5 +3874,10 @@
   "answersNote": "Các câu trả lời đã lưu nằm trên thiết bị của bạn và không đến với chúng tôi.",
   "setKeep": "Lưu các câu hỏi gần đây trên thiết bị của tôi",
   "setKeepHint": "Tắt đi sẽ xóa các câu hỏi gần đây của bạn."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Giao diện dịp đặc biệt",
+  "lookHint": "Trong tháng Ramadan và hai ngày Eid, trang chính và trang Ramadan được trang trí bằng đèn lồng hoặc ngôi sao treo, rồi trở lại như cũ.",
+  "nextLine": "Lễ nguyện Salah tiếp theo: {p}, {when}"
  }
 }

@@ -3849,5 +3849,10 @@
   "answersNote": "Àwọn ìdáhùn tí o fi pamọ́ wà lórí ẹ̀rọ rẹ, wọn kò dé ọ̀dọ̀ wa.",
   "setKeep": "Fi àwọn ìbéèrè mi àìpẹ́ pamọ́ sórí ẹ̀rọ mi",
   "setKeepHint": "Pípa á yóò pa àwọn ìbéèrè rẹ àìpẹ́ rẹ́."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Irisi awọn ọjọ pataki",
+  "lookHint": "Ni Ramadan ati ni ọdun Eid mejeeji, a maa fi atupa tabi irawọ ti a so rọ ṣe oju-iwe ile ati oju-iwe Ramadan lọṣọ, lẹhinna wọn a pada si bi wọn ti ri.",
+  "nextLine": "Irun to kan: {p}, {when}"
  }
 }
