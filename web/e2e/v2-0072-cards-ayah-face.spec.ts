@@ -18,7 +18,7 @@ import { expect, test } from '@playwright/test'
 //   2. Ayat al-Kursi drawn as it is drawn (the size each card is drawn at) in the ten designs at the three sizes: the
 //      same three checks; in the three first designs, no two of its lines nearer than 10 px of ink (LINE_GAP).
 //   3. Against a return: Ayat al-Kursi's first card in each design, its writing frame, compared with the reference
-//      image kept with this test (v2-0072-cards-ayah-face.spec.ts-snapshots/).
+//      image kept with this test (v2-0072-cards-ayah-face.spec.ts-snapshots/), taken on the Mac and compared there.
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-ayah-face --project=mobile
 test.use({ serviceWorkers: 'block' })
 test.skip(({ isMobile }) => !isMobile, 'drawn on the phone project like the builder')
@@ -386,6 +386,7 @@ test('Ayat al-Kursi as drawn, the ten designs at the three sizes: Ver13, word fo
 })
 
 test('against a return: Ayat al-Kursi’s first card in each design, its writing frame, as the reference (add-on 0072-add114 §4)', async ({ page }) => {
+  test.skip(process.platform === 'linux', 'the reference pictures are the Mac\'s, drawn by its font engine: compared on the Mac')
   await page.goto('/?lang=ar&theme=light')
   for (const style of STYLES) {
     const png = await page.evaluate(
