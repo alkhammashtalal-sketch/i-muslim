@@ -318,9 +318,12 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                 <div className="quote-meta">
                   <span className="ref" lang="ar">{displayRef(q.ref, lang)}</span>
                   <div className="quote-links">
-                    <button type="button" className="text-link" onClick={() => onFullText(q)}>
-                      {t.fullText}
-                    </button>
+                    {/* the sheet has the text without HadeethEnc's explanation: never for one the source has incomplete */}
+                    {!(q.hadith && incompleteHadith(q.hadith.id)) && (
+                      <button type="button" className="text-link" onClick={() => onFullText(q)}>
+                        {t.fullText}
+                      </button>
+                    )}
                     {q.kind === 'ayah' && (() => {
                       const m = q.id.match(/^quran:(\d{1,3}):(\d{1,3})$/)
                       return m ? (

@@ -400,3 +400,32 @@ describe('the switch', () => {
     expect(retrieved).toBe(1)
   })
 })
+
+describe('6406 already kept in the server cache', () => {
+  const make = (ids: string[], used: string[]) => ({
+    retrieve: async () => ({ passages: [], ranked: [], abstain: true, topVectorScore: 0.3, topics: [], rowsRead: 0, hadiths: ids.map((id, i) => ({ id, score: 1 / (i + 61), foundBy: { hadith_vec: i + 1 }, vectorScore: 0.7 })) }) as unknown as RetrieveResult,
+    callLlm: async () => ({ raw: { ids: used } }) as never,
+  }) as unknown as AskDeps
+  const q = 'هل أتى على النبي يوم أشد من يوم أحد'
+  const ask = (deps: AskDeps) => handleAsk(new Request('https://x/api/ask', { method: 'POST', headers: { 'cf-connecting-ip': '203.0.113.14' }, body: JSON.stringify({ q, lang: 'ar' }) }), { ...env, HADITH_RETRIEVAL: 'on', ASK_FIXES: 'hadith-answer' } as Env, deps).then((r) => r.json() as Promise<AnswerResponse & { type: string }>)
+  /** A cached plan as the worker before the rule wrote it: made here for 4560, then its id changed to `id`, whose row
+   *  has 4560's text (so its hash holds, and only the rule can refuse it). */
+  const keptAs = async (id: string) => {
+    db.db.exec(`INSERT INTO hadiths (id, lang, title, text, attribution, grade, explanation, class, tier, version, mawquf) SELECT '${id}', lang, title, text, attribution, grade, explanation, class, tier, version, mawquf FROM hadiths WHERE id = '4560' AND lang = 'ar'`)
+    await handleHadithIndex(post({ ids: [id] }), env)
+    const first = await ask(make(['hadith:4560'], ['hadith:4560']))
+    expect(first.quotes.map((x) => x.id)).toEqual(['hadith:4560'])
+    db.db.exec(`UPDATE cache SET answer = replace(answer, 'hadith:4560', 'hadith:${id}')`)
+    return ask(make([], []))
+  }
+  it('the control: another hadith kept the same way is served from the cache', async () => {
+    const r = await keptAs('6407')
+    expect(r.quotes.map((x) => x.id)).toEqual(['hadith:6407'])
+    expect(r.fromCache).toBe(true)
+  })
+  it('a plan that quotes it is dropped, its row deleted, and the question answered again', async () => {
+    const r = await keptAs('6406')
+    expect(JSON.stringify(r.quotes ?? [])).not.toContain('hadith:6406')
+    expect(db.db.prepare("SELECT count(*) AS n FROM cache WHERE answer LIKE '%hadith:6406%'").get()).toEqual({ n: 0 })
+  })
+})

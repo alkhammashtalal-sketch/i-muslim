@@ -201,6 +201,7 @@ async function guardPlan(env: Env, plan: Plan): Promise<Plan> {
 async function card(env: Env, unguarded: Plan, lang: Lang, fromCache: boolean, reviewed?: { at: string }, ml: string = lang, guarded = false): Promise<AnswerResponse | null> {
   const plan = guarded ? unguarded : await guardPlan(env, unguarded)
   const block = (plan.block ?? []).filter((i) => !plan.ids.includes(i))
+  if ([...plan.ids, ...block].some(incompleteHadith)) return null // a plan kept from before the rule: made again
   const rows = await loadRows(env, [...plan.ids, ...block])
   if ([...plan.ids, ...block].some((i) => !rows.has(i))) return null
   const main = bySourceStrength(await Promise.all(plan.ids.map((i) => quoteOf(rows.get(i)!, plan.hashes[i]))))

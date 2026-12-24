@@ -7,6 +7,7 @@ import { describe, expect, it } from 'vitest'
 import type { AnswerResponse } from '../../shared/api'
 import data from '../../shared/incomplete-hadiths.json'
 import { incompleteHadith } from '../../shared/incomplete-hadiths'
+import { openKept, withoutIncomplete } from '../../web/src/v2/polish/ask/ask-store'
 import { answerDeck, hadithDeck } from '../../web/src/v2/cards/decks'
 import type { Hadith } from '../../web/src/v2/hadith/api'
 
@@ -40,6 +41,24 @@ describe('incomplete hadiths', () => {
     const box = read('web/src/v2/answer/HadithBox.tsx')
     expect(box).toContain('useState(!!q.hadith && incompleteHadith(q.hadith.id))')
     expect(box).toContain('{incompleteHadith(h.id) && <WholeExplanation id={h.id} />}')
+  })
+  it('the full-text sheet, which copies the text alone, is never opened on it: its one way in is the answer\'s link', () => {
+    expect(read('web/src/components/Cards.tsx')).toMatch(/\{!\(q\.hadith && incompleteHadith\(q\.hadith\.id\)\) && \(\n\s*<button type="button" className="text-link" onClick=\{\(\) => onFullText\(q\)\}/)
+    expect(read('web/src/components/Cards.tsx').match(/onFullText\(/g)).toHaveLength(1)
+    expect(read('web/src/App.tsx').match(/setFullQuote\(/g)).toHaveLength(1)
+  })
+  it('an answer kept on the device opens without it and without the sentences that cite it; alone, it is asked again', () => {
+    const q = (id: string) => ({ id, kind: 'hadith', ref: 'ر', text: `نص ${id}`, url: 'https://x.test' })
+    const res = (quotes: unknown[], extra = {}) =>
+      ({ type: 'answer', level: 'A', quotes, explanation: [{ text: 'أ', cites: ['hadith:6406'] }, { text: 'ب', cites: ['hadith:4560'] }], machineTranslated: false, fromCache: false, ...extra }) as unknown as AnswerResponse
+    const both = openKept(JSON.stringify(res([q('hadith:6406'), q('hadith:4560')], { direct: { text: 'ج', cites: ['hadith:6406', 'hadith:4560'] } }))) as AnswerResponse
+    expect(both.quotes.map((x) => x.id)).toEqual(['hadith:4560'])
+    expect(both.explanation.map((x) => x.text)).toEqual(['ب'])
+    expect(both.direct).toBeUndefined()
+    expect(both.fromCache).toBe(true)
+    expect(openKept(JSON.stringify(res([q('hadith:6406')])))).toBeNull()
+    const other = res([q('hadith:4560')])
+    expect(withoutIncomplete(other)).toBe(other)
   })
   // the day's bundle is generated (outside git): checked wherever it is there
   it.skipIf(!fs.existsSync(path.join(ROOT, 'web/public/hadith-day/ar.json')))('it is not among the day\'s hadiths the app carries', () => {
