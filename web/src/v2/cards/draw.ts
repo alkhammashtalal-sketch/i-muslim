@@ -25,6 +25,7 @@ import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, 
 import { faceUp, floorPx, inWell, leastPx, minPx, SAFE, WELL_MARGIN, type TextRole, type Well } from './legible'
 import { cardsStrings } from './strings'
 import { PLAY_STORE_NAME } from '../../native/share-text'
+import { packGeneration } from '../../i18n/pack-core'
 import { ALL_LANGS } from '../../../../shared/langs'
 import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape, type Slot } from './illuminated'
@@ -380,15 +381,18 @@ const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
  *  «Play Store», «Gedung Play»…, share-text.ts PLAY_STORE_NAME, add-on 0072-add179 §3: each word goes with the one
  *  before it; the review of decision 75: «✦ App» kept together left «Store» alone on the closing card's next line). */
 const PAIRS: [RegExp, RegExp][] = [[/^App$/, /^Store\b/]]
-/** Each two words that follow one another in a language's name of the Play Store (read when a text is wrapped: a pack
- *  loaded since gives its own). */
+/** Each two words that follow one another in a language's name of the Play Store (read when a text is wrapped, and again
+ *  once a pack is loaded, which gives its own). */
+let playKept: { gen: number; pairs: [string, string][] } | null = null
 const playPairs = (): [string, string][] => {
+  if (playKept?.gen === packGeneration()) return playKept.pairs
   const out = new Map<string, [string, string]>()
   for (const code of ALL_LANGS) {
     const ws = PLAY_STORE_NAME[code].split(/\s+/)
     for (let i = 0; i + 1 < ws.length; i++) out.set(`${ws[i]} ${ws[i + 1]}`, [ws[i], ws[i + 1]])
   }
-  return [...out.values()]
+  playKept = { gen: packGeneration(), pairs: [...out.values()] }
+  return playKept.pairs
 }
 const storePair = (last: string, w: string, play: [string, string][]) => PAIRS.some(([a, b]) => a.test(last) && b.test(w)) || play.some(([a, b]) => a === last && w.startsWith(b))
 
