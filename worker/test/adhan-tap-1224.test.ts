@@ -55,4 +55,15 @@ describe('the link reaches the page', () => {
     expect(plugin).toContain('"imuslim://today/times" + tap')
     expect(read('web/src/native/NativeDevice.tsx')).toMatch(/isAndroid\(\) \? adhanTap\(to\) : null/)
   })
+  it('over an open page, on both phones: its own query does not follow the tap, and «عن التطبيق» gives way to the page', () => {
+    const src = read('web/src/native/NativeDevice.tsx')
+    expect(src).toMatch(/onAlertTap\(\(path\) => \{\n(?:[^\n]*\n){2}\s+if \(path\.includes\('\?'\)\) history\.replaceState\(history\.state, '', location\.pathname \+ location\.hash\)\n\s+go\(path\)/)
+    // a hash dropped here fires no hashchange, and App.tsx goTo, which closes «عن التطبيق», would find none
+    expect(src).not.toMatch(/replaceState\(history\.state, '', location\.pathname\)/)
+    expect(read('web/src/App.tsx')).toMatch(/function goTo\(path: string\) \{\n\s+if \(location\.hash\) \{/)
+  })
+  it('answered once: the app given back after the system ended it, or from the recent apps, does not open the old link again', () => {
+    const main = read(`${JAVA}/MainActivity.java`)
+    expect(main).toMatch(/if \(savedInstanceState != null \|\| \(getIntent\(\)\.getFlags\(\) & Intent\.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY\) != 0\)\n\s+setIntent\(new Intent\(Intent\.ACTION_MAIN\)\.setClass\(this, MainActivity\.class\)\);\n\s+asLink\(getIntent\(\)\);\n\s+super\.onCreate\(savedInstanceState\);/)
+  })
 })

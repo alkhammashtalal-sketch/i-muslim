@@ -78,7 +78,7 @@ describe('a tap opens exactly what the widget shows (add247 §1.1)', () => {
     expect(cardOfPath('/card/shareAjr?wp=1')).toBe('shareAjr')
     expect(cardOfPath('/card/shareAjr')).toBe('shareAjr')
     const nd = read('web/src/native/NativeDevice.tsx')
-    expect(nd).toContain("if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname)")
+    expect(nd).toContain("if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname + location.hash)")
     expect(read('web/src/v2/daily/names/NamePage.tsx')).toContain('showNamePart(location.search)')
   })
 
