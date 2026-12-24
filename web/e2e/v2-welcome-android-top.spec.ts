@@ -1,10 +1,17 @@
 // CLAUDE.md §8 «حتى لا يتكرر» 4 (the coordinator, 21 Dec, after welcome-island-140's shots): on an Android phone taller
 // than the painting (a Pixel 7's 412 × 915) the welcome's top is the painting's own sky, with no band and no hard edge
 // under the status area. The app is told it is Android (window.androidBridge) and AndroidBars.cutout() answers a centred
-// punch hole, as the welcome-island-140 shots did; the pixels are read from the page's own screenshot.
+// punch hole, as the welcome-island-140 shots did; the pixels are read from the page's own screenshot. And the same with
+// the hole at a corner (the rosette): the system's top inset counts it though the status bar is hidden on this page
+// (Capacitor's SystemBars: the bars and the cutout), so the inset is given in both, as such a phone gives it.
 import { expect, test } from '@playwright/test'
 
-const HOLE = { x: 193, y: 12, w: 26, h: 26 }
+const PHONES = [
+  { where: 'in the middle', hole: { x: 193, y: 12, w: 26, h: 26 }, top: 'chain' },
+  { where: 'at a corner', hole: { x: 16, y: 12, w: 26, h: 26 }, top: 'rosette' },
+] as const
+/** The top inset of a phone with such a hole, the status bar hidden (CSS px). */
+const INSET = 48
 const W = 412
 const H = 915
 /** The page's ground (welcome.css .wl): a band of it above the painting is what this keeps away. */
@@ -17,7 +24,9 @@ const EDGE = 0.3
 
 test.use({ viewport: { width: W, height: H }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, serviceWorkers: 'block' })
 
-test('the flower arch hangs from the top of a taller Android screen: no band, no edge under the status area', async ({ page, browser }) => {
+for (const phone of PHONES) test(`the flower arch hangs from the top of a taller Android screen, its hole ${phone.where}: no band, no edge under the status area`, async ({ page, browser }) => {
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: INSET, bottom: 0, left: 0, right: 0 } } as never)
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.addInitScript(([hole, w, h]) => {
     const names = ['AndroidBars', 'StatusBar', 'SystemBars', 'SplashScreen', 'App', 'Preferences', 'Device', 'Haptics', 'LocalNotifications', 'Geolocation', 'Filesystem', 'Share', 'Keyboard', 'Network', 'CapacitorHttp', 'CapacitorCookies', 'WebView']
@@ -29,10 +38,10 @@ test('the flower arch hangs from the top of a taller Android screen: no band, no
       nativePromise: (p: string, m: string) => Promise.resolve(p === 'AndroidBars' && m === 'cutout' ? { rects: [hole], width: w, height: h } : {}),
       nativeCallback: () => '0',
     }
-  }, [HOLE, W, H] as const)
+  }, [phone.hole, W, H] as const)
   await page.goto('/?lang=ar')
   await page.locator('.wl-drawn').waitFor({ timeout: 30_000 })
-  await expect(page.locator('.wl')).toHaveAttribute('data-top', 'chain')
+  await expect(page.locator('.wl')).toHaveAttribute('data-top', phone.top)
   await page.waitForTimeout(800)
   // the pixels: the top 60 rows of the screenshot, read on a blank page (no CSP there)
   const png = (await page.screenshot({ clip: { x: 0, y: 0, width: W, height: 60 }, animations: 'disabled' })).toString('base64')
@@ -64,7 +73,7 @@ test('the flower arch hangs from the top of a taller Android screen: no band, no
     return { edge, flat: flat / (12 * w) }
   }, [`data:image/png;base64,${png}`, W, GROUND] as const)
   await blank.close()
-  console.log(`android top: hardest row-to-row edge ${m.edge.toFixed(2)}, ground-coloured share of the top 12 rows ${(m.flat * 100).toFixed(1)}%`)
+  console.log(`android top, the hole ${phone.where}: hardest row-to-row edge ${m.edge.toFixed(2)}, ground-coloured share of the top 12 rows ${(m.flat * 100).toFixed(1)}%`)
   expect(m.flat).toBeLessThan(0.05)
   expect(m.edge).toBeLessThan(EDGE)
   // the painting from the screen's top edge

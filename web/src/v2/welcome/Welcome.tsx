@@ -190,12 +190,14 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       // edge, the island or the notch over its top frieze; the SE, the iPad, Android and the web inside the safe area.
       const edge = edgeToEdge(isNative() && !isAndroid(), insets.top)
       setScreen((x) => (x.w === vw && x.h === vh && x.top === insets.top ? x : { w: vw, h: vh, top: insets.top }))
-      // B8: the flower arch's top; on Android under a punch hole in the middle the painting from the screen's top edge
-      // too (the hole over the arch's top, the chain hung from it), the navigation bar's inset kept below.
+      // B8: the flower arch's top; on Android the painting from the screen's top edge too, whatever sits there (a punch hole
+      // in the middle, the chain hung from it, or one at a corner, over the rosette): the status bar is hidden on this page,
+      // yet the system's top inset still counts the hole, and kept it left a flat band over the painting with an edge
+      // under it (CLAUDE.md §8 «حتى لا يتكرر» 4). The navigation bar's inset kept below.
       let android = false
       if (FLOWER && hole.current.known) {
         const ft = flowerTop({ ios: isNative() && !isAndroid(), android: isAndroid(), safeTop: insets.top, hole: hole.current.rect, asked: askedTop() })
-        android = isAndroid() && ft === 'chain'
+        android = isAndroid()
         setTop(ft)
       }
       setBox((b) => {

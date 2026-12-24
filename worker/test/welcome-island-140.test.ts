@@ -191,5 +191,7 @@ describe('items 5 and 6: the frame stays; the rest unchanged', () => {
     const src = fs.readFileSync(path.join(__dirname, '../../web/src/v2/welcome/Welcome.tsx'), 'utf8')
     expect(src).toContain('artBox(window.innerWidth, window.innerHeight, NO_INSETS, FLOWER)')
     expect(src).toContain("artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0 }, FLOWER) : artBox(vw, vh, insets, FLOWER)")
+    // Android whatever its cutout: a hole at a corner is counted in the top inset too, with the status bar hidden
+    expect(src).toContain('        android = isAndroid()\n')
   })
 })
