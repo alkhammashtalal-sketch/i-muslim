@@ -23,6 +23,10 @@ package com.alkhammashtalal.imuslim.adhan;
  *     own notification on its channel (the plan B of add-on 0072-add163 §٣.3), never later than LATE_MAX_MS.
  * When the grant comes back (SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED) everything is set exact again.
  *
+ * The withdrawal also takes the plugin's own alarms, and the plugin sets them again only at a restart or a new plan. That
+ * is kept with the plan (`lost`): until then the notes are this side's to ring, so the clock or the zone changing, or an
+ * update, keeps them and their guards without the grant, and sets their exact alarm again with it, every time.
+ *
  * Plain Java with no Android class, so worker/test/adhan-guard-f4.test.ts compiles and runs it with javac.
  */
 public final class AdhanGuardRules {
@@ -41,7 +45,55 @@ public final class AdhanGuardRules {
         RING
     }
 
+    /** Why the kept alarms are set again. */
+    public enum Cause {
+        /** A new plan from the page: the plugin has just set its own notifications. */
+        PLAN,
+        /** The phone restarted: the plugin sets its own again (LocalNotificationRestoreReceiver). */
+        BOOT,
+        /** The grant given back. */
+        GRANT,
+        /** An update of the app, the clock or the time zone changed: the plugin sets nothing again. */
+        OTHER
+    }
+
     private AdhanGuardRules() {}
+
+    /** Whether the plugin's own alarms of the kept notes are gone (withdrawn), so this side rings them. Notes are kept
+     *  only from a plan made with the grant, so finding no grant later means it was withdrawn. */
+    public static boolean lost(boolean was, Cause cause, boolean exact) {
+        if (cause == Cause.PLAN || cause == Cause.BOOT) return false;
+        return was || cause == Cause.GRANT || !exact;
+    }
+
+    /** Whether an item gets an exact alarm of this side: the adhan always, a note only when the plugin's is gone. */
+    public static boolean setsExact(boolean note, boolean exact, boolean lost) {
+        return exact && (!note || lost);
+    }
+
+    /** One sound per prayer: the prayers that rang here, «id@at» with spaces between, the last RANG_MAX. */
+    public static final int RANG_MAX = 16;
+
+    /** `rang` with this prayer added, or null when it already rang (a late exact alarm after its guard, or the other way). */
+    public static String claim(String rang, int id, long at) {
+        String key = id + "@" + at;
+        StringBuilder o = new StringBuilder();
+        String[] had = rang == null || rang.isEmpty() ? new String[0] : rang.split(" ");
+        for (int i = 0; i < had.length; i++) {
+            if (had[i].equals(key)) return null;
+            if (i >= had.length - (RANG_MAX - 1)) o.append(had[i]).append(' ');
+        }
+        return o.append(key).toString();
+    }
+
+    /** `rang` without this prayer: it is set ahead of now again (the clock went back), so it may ring. */
+    public static String unclaim(String rang, int id, long at) {
+        String key = id + "@" + at;
+        StringBuilder o = new StringBuilder();
+        for (String x : rang == null ? new String[0] : rang.split(" "))
+            if (!x.isEmpty() && !x.equals(key)) o.append(o.length() == 0 ? "" : " ").append(x);
+        return o.toString();
+    }
 
     public static int guardCode(int id) {
         return GUARD_BASE + (id & 0xFFFF);
@@ -52,17 +104,18 @@ public final class AdhanGuardRules {
      *               alarm of this app
      * @param kept   the prayer is still on the kept list (its exact alarm has not rung, the plan still holds it)
      * @param exact  exact alarms are allowed now
+     * @param lost   the plugin's own exact alarms are gone (lost), so a note's exact alarm is this side's, like an adhan's
      * @param shown  the plugin's notification of this prayer is shown now (it rang)
      * @param at     the prayer's time
      * @param now    the time the guard arrived
      */
-    public static Act decide(boolean note, boolean kept, boolean exact, boolean shown, long at, long now) {
+    public static Act decide(boolean note, boolean kept, boolean exact, boolean lost, boolean shown, long at, long now) {
         if (!kept) return Act.NONE;
         if (now < at) return Act.RECHECK;
         if (now - at > LATE_MAX_MS) return Act.NONE;
         if (note && shown) return Act.NONE;
         if (exact) {
-            if (note) return Act.NONE;
+            if (note && !lost) return Act.NONE;
             return now < at + GRACE_MS ? Act.RECHECK : Act.RING;
         }
         return Act.RING;
@@ -92,8 +145,9 @@ public final class AdhanGuardRules {
     }
 
     /** Whether an item is set at all on arming: ahead of now by more than a second; a note only while exact alarms are
-     *  allowed (without the grant the plugin's own notification is inexact already and survives). */
-    public static boolean guarded(boolean note, boolean exact, long at, long now) {
-        return at > now + 1000 && (!note || exact);
+     *  allowed (planned without the grant, the plugin's own notification is inexact already and survives) or once the
+     *  withdrawal took the plugin's (lost). */
+    public static boolean guarded(boolean note, boolean exact, boolean lost, long at, long now) {
+        return at > now + 1000 && (!note || exact || lost);
     }
 }

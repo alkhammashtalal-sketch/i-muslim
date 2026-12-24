@@ -44,6 +44,8 @@ import org.json.JSONObject;
 public class AdhanAlarmPlugin extends Plugin {
 
     static final String PREFS = "muslim.adhanAlarms";
+    /** The prayers that rang here (AdhanGuardRules.claim): one sound each. */
+    static final String RANG = "rang";
     static final Pattern SOUND = Pattern.compile("^muslim-[a-z0-9-]+-[0-9a-f]{12}\\.(m4a|ogg|wav)$");
     /** The request codes of the alarms set, so the next schedule can cancel exactly those. */
     static final int BASE = 0x4144_0000;
@@ -134,7 +136,7 @@ public class AdhanAlarmPlugin extends Plugin {
             saved.put("volume", call.getDouble("volume", 1.0));
             saved.put("channel", call.getString("channel", ctx.getString(R.string.adhan_channel)));
         } catch (Exception ignored) {}
-        int n = arm(ctx, saved);
+        int n = arm(ctx, saved, AdhanGuardRules.Cause.PLAN);
         JSObject r = new JSObject();
         r.put("scheduled", n);
         call.resolve(r);
@@ -149,6 +151,13 @@ public class AdhanAlarmPlugin extends Plugin {
     private static void cancel(Context ctx, AlarmManager am, String action, int code) {
         PendingIntent p = pending(ctx, action, code, null, PendingIntent.FLAG_NO_CREATE);
         if (p != null) am.cancel(p);
+    }
+
+    /** Every alarm of the prayer `id`: the adhan's, the note's and the guard. */
+    private static void cancelAll(Context ctx, AlarmManager am, int id) {
+        cancel(ctx, am, AdhanReceiver.ACTION_ALARM, BASE + (id & 0xFFFF));
+        cancel(ctx, am, AdhanReceiver.ACTION_NOTE, BASE + (id & 0xFFFF));
+        cancel(ctx, am, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id));
     }
 
     /** What an item's alarm and its guard carry: the adhan's file and words, and the prayer's own notification for the
@@ -176,17 +185,14 @@ public class AdhanAlarmPlugin extends Plugin {
         am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, when, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));
     }
 
-    static int arm(Context ctx, JSONObject saved) {
-        return arm(ctx, saved, false);
-    }
-
     /**
      * Cancel what was set before, set `saved`'s alarms still ahead, keep `saved`. Returns how many adhan alarms are set
      * exact. Each item also gets its guard (AdhanGuardRules, F4). An adhan item is kept without the grant too (its guard
-     * rings it); a prayer that rings by the plugin's notification (`note`) only with the grant, and, when the grant has
-     * just come back (`regrant`), an exact alarm of its own here, since the withdrawal cancelled the plugin's.
+     * rings it). A prayer that rings by the plugin's notification (`note`) is the plugin's until the withdrawal takes its
+     * alarm (`lost`, AdhanGuardRules, kept in `saved` until the plugin sets its own again): from then on it is kept
+     * without the grant, and with it has an exact alarm of its own here.
      */
-    static synchronized int arm(Context ctx, JSONObject saved, boolean regrant) {
+    static synchronized int arm(Context ctx, JSONObject saved, AdhanGuardRules.Cause cause) {
         AlarmManager am = ctx.getSystemService(AlarmManager.class);
         SharedPreferences sp = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
         if (am == null) return 0;
@@ -198,9 +204,7 @@ public class AdhanAlarmPlugin extends Plugin {
                     JSONObject o = old.optJSONObject(i);
                     if (o == null) continue;
                     int id = o.optInt("id");
-                    cancel(ctx, am, AdhanReceiver.ACTION_ALARM, BASE + (id & 0xFFFF));
-                    cancel(ctx, am, AdhanReceiver.ACTION_NOTE, BASE + (id & 0xFFFF));
-                    cancel(ctx, am, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id));
+                    cancelAll(ctx, am, id);
                 }
         } catch (Exception ignored) {}
         int n = 0;
@@ -208,6 +212,8 @@ public class AdhanAlarmPlugin extends Plugin {
         JSONArray items = saved.optJSONArray("items");
         long now = System.currentTimeMillis();
         boolean can = exact(ctx);
+        boolean lost = AdhanGuardRules.lost(saved.optBoolean("lost", false), cause, can);
+        String rang = sp.getString(RANG, "");
         if (items != null)
             for (int i = 0; i < items.length(); i++) {
                 JSONObject o = items.optJSONObject(i);
@@ -215,37 +221,59 @@ public class AdhanAlarmPlugin extends Plugin {
                 long at = o.optLong("at");
                 boolean note = o.optBoolean("note", false);
                 String file = o.optString("file", "");
-                if (at <= now + 1000 || !AdhanGuardRules.guarded(note, can, at, now)) continue;
+                if (at <= now + 1000 || !AdhanGuardRules.guarded(note, can, lost, at, now)) continue;
                 if (!note && (!SOUND.matcher(file).matches() || !new File(AdhanService.soundsDir(ctx), file).exists())) continue;
                 Intent extras = extrasOf(ctx, saved, o);
                 int code = BASE + (o.optInt("id") & 0xFFFF);
-                if (can && (!note || regrant))
+                if (AdhanGuardRules.setsExact(note, can, lost))
                     try {
                         am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pending(ctx, note ? AdhanReceiver.ACTION_NOTE : AdhanReceiver.ACTION_ALARM, code, extras, PendingIntent.FLAG_UPDATE_CURRENT));
                         if (!note) n++;
                     } catch (SecurityException e) {
-                        // The grant went between the check and the call: the guards below still ring them.
+                        // The grant went between the check and the call, and took the plugin's own alarms too: this
+                        // item and every one after it is still kept, and its guard rings it.
                         can = false;
+                        lost = true;
                     }
                 try {
                     setGuard(ctx, am, extras, AdhanGuardRules.guardAt(at, now));
                 } catch (RuntimeException ignored) {}
+                rang = AdhanGuardRules.unclaim(rang, o.optInt("id"), at);
                 kept.put(o);
             }
         try {
             JSONObject keep = new JSONObject(saved.toString());
             keep.put("items", kept);
-            sp.edit().putString("saved", keep.toString()).apply();
+            keep.put("lost", lost);
+            sp.edit().putString("saved", keep.toString()).putString(RANG, rang).apply();
         } catch (Exception ignored) {}
         return n;
     }
 
-    /** After a restart, an update, or the grant changing: the kept alarms set again (`regrant`: the grant given back). */
-    static void rearm(Context ctx, boolean regrant) {
+    /** After a restart, an update, or the grant changing: the kept alarms set again (`cause`). */
+    static void rearm(Context ctx, AdhanGuardRules.Cause cause) {
         try {
             JSONObject saved = new JSONObject(ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString("saved", "{}"));
-            arm(ctx, saved, regrant);
+            arm(ctx, saved, cause);
         } catch (Exception ignored) {}
+    }
+
+    /** One sound per prayer: true once for each prayer's time, whichever of its alarms comes first (AdhanGuardRules.claim). */
+    static synchronized boolean claim(Context ctx, int id, long at) {
+        SharedPreferences sp = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
+        String rang = AdhanGuardRules.claim(sp.getString(RANG, ""), id, at);
+        if (rang == null) return false;
+        sp.edit().putString(RANG, rang).apply();
+        return true;
+    }
+
+    /** Whether the kept plan's notes are this side's to ring (AdhanGuardRules.lost). */
+    static boolean lost(Context ctx) {
+        try {
+            return new JSONObject(ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE).getString("saved", "{}")).optBoolean("lost", false);
+        } catch (Exception e) {
+            return false;
+        }
     }
 
     /** The kept item of `id` at `at`, or null (it rang, or the plan no longer holds it). */
@@ -279,7 +307,7 @@ public class AdhanAlarmPlugin extends Plugin {
         boolean note = intent.getBooleanExtra("note", false);
         long now = System.currentTimeMillis();
         boolean isKept = kept(ctx, id, at) != null;
-        AdhanGuardRules.Act act = AdhanGuardRules.decide(note, isKept, exact(ctx), note && shown(ctx, id), at, now);
+        AdhanGuardRules.Act act = AdhanGuardRules.decide(note, isKept, exact(ctx), lost(ctx), note && shown(ctx, id), at, now);
         if (act == AdhanGuardRules.Act.RECHECK) {
             AlarmManager am = ctx.getSystemService(AlarmManager.class);
             if (am != null)
@@ -290,7 +318,7 @@ public class AdhanAlarmPlugin extends Plugin {
                 } catch (RuntimeException ignored) {}
             return;
         }
-        if (act == AdhanGuardRules.Act.RING) ring(ctx, intent, note);
+        if (act == AdhanGuardRules.Act.RING && claim(ctx, id, at)) ring(ctx, intent, note);
         if (isKept) dropDone(ctx, id);
     }
 
@@ -341,11 +369,11 @@ public class AdhanAlarmPlugin extends Plugin {
         } catch (SecurityException ignored) {}
     }
 
-    /** The alarm of `id` has rung: it leaves the kept list. */
+    /** The prayer `id` has rung: it leaves the kept list, and its other alarms (a late exact one too) are cancelled. */
     static synchronized void dropDone(Context ctx, int id) {
         SharedPreferences sp = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
         AlarmManager am = ctx.getSystemService(AlarmManager.class);
-        if (am != null) cancel(ctx, am, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id));
+        if (am != null) cancelAll(ctx, am, id);
         try {
             JSONObject saved = new JSONObject(sp.getString("saved", "{}"));
             JSONArray items = saved.optJSONArray("items");
