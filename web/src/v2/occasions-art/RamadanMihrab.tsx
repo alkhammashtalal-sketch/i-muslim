@@ -44,7 +44,7 @@ const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(
  *  its foot (the arc, the two times, the hills) goes down with it, so no text ever comes over another. */
 const W = 342
 const H = 318
-const archOf = (h: number) => shouldered(new Arch(W / 2, 122, 166, 7, h - 0.8, 6, 4.8).cuspedD(false))
+export const archOf = (h: number) => shouldered(new Arch(W / 2, 122, 166, 7, h - 0.8, 6, 4.8).cuspedD(false))
 /** The arch with its two lower lobes ending along the walls, as on the board: as geo.ts draws them they met the walls at an
  *  angle (the council, 24 December, item 19). From ten units down the wall a curve leaves it straight up and takes the lobe's
  *  own direction where the next begins. */
@@ -66,7 +66,7 @@ function shouldered(d: string): string {
   const line = (p: readonly P[]) => p.map(([x, y]) => `L${x.toFixed(2)} ${y.toFixed(2)}`).join(' ')
   const left = side(at(2), at(4), at(6))
   const right = side(at(end - 2), at(end - 4), at(end - 6)).reverse()
-  const lobes = Array.from({ length: (end - 8 - 8) / 4 }, (_, i) => `Q${n.slice(8 + i * 4, 12 + i * 4).join(' ')}`).join(' ')
+  const lobes = Array.from({ length: (end - 8 - 4) / 4 }, (_, i) => `Q${n.slice(8 + i * 4, 12 + i * 4).join(' ')}`).join(' ')
   return `M${n[0]} ${n[1]} ${line(left)} ${lobes} ${line(right)} L${n[end]} ${n[end + 1]}`
 }
 const EDGE = edgeAt(archOf(H))
