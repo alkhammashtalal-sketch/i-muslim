@@ -8,7 +8,9 @@ import type { Locator, Page } from '@playwright/test'
  *  round the frame at the screen's own scale (a fractional clip is rounded by the browser, which moved the measure by up
  *  to half a pixel on one side), and the frame's edges are placed in it from its box. */
 export type Ink = { label: string; above: number; under: number; start: number; end: number; h: number; off: boolean }
-export async function inkCentred(page: Page, frames: Locator, axes: 'y' | 'both' = 'y') {
+/** `icons`: an icon drawn in a colour of its own (a stroke attribute, not currentColor) is made transparent too, so it is
+ *  measured with the words (the home's settings button). */
+export async function inkCentred(page: Page, frames: Locator, axes: 'y' | 'both' = 'y', o: { icons?: boolean } = {}) {
   const bad: string[] = []
   const all: Ink[] = []
   let n = 0
@@ -21,7 +23,8 @@ export async function inkCentred(page: Page, frames: Locator, axes: 'y' | 'both'
     const clip = { x: Math.floor(bb.x) - 2, y: Math.floor(bb.y) - 2, width: Math.ceil(bb.x + bb.width) - Math.floor(bb.x) + 4, height: Math.ceil(bb.y + bb.height) - Math.floor(bb.y) + 4 }
     const a = await page.screenshot({ clip, animations: 'disabled' })
     await f.evaluate((x) => x.setAttribute('data-ink-off', ''))
-    const tag = await page.addStyleTag({ content: '[data-ink-off], [data-ink-off] * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important }' })
+    const icons = o.icons ? ' [data-ink-off] svg, [data-ink-off] svg * { stroke: transparent !important; fill: transparent !important }' : ''
+    const tag = await page.addStyleTag({ content: `[data-ink-off], [data-ink-off] * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important }${icons}` })
     const b = await page.screenshot({ clip, animations: 'disabled' })
     await tag.evaluate((x) => x.remove())
     await f.evaluate((x) => x.removeAttribute('data-ink-off'))
