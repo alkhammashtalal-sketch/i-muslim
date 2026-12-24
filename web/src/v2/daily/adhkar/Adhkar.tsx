@@ -236,7 +236,7 @@ export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; par
       counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
       virtue={<VirtueBlock h={h} part={part} notes={notes} />}
       share={
-        shareable({ grade: h.grade, attribution: h.attribution }) &&
+        shareable(h) &&
         (h.box.length > 0 || h.quran) && (
           <ShareAsCard testId={`dhikr-cards-${h.id}`} make={() => listDeck(h, part, { lang, content, say, beside: lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null, mark: t.badgeMT })} />
         )
@@ -347,7 +347,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
               tr={withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content)}
               // review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last
               virtue={all[i + 1]?.situation.id === sit.id && all[i + 1]?.step.item.hadith === it.hadith ? undefined : <DhikrVirtue id={it.hadith} at={sit.id} count={it.count ?? null} when={sit.id} notes={notes} />}
-              share={shareable({ grade: it.grade, attribution: it.attribution }) && <ShareAsCard testId={`dhikr-cards-${id}`} make={() => situationDeck(sit, step, { lang, content, say, beside: withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content), mark: t.badgeMT })} />}
+              share={shareable({ id: it.hadith, grade: it.grade, attribution: it.attribution }) && <ShareAsCard testId={`dhikr-cards-${id}`} make={() => situationDeck(sit, step, { lang, content, say, beside: withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content), mark: t.badgeMT })} />}
               head={
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>

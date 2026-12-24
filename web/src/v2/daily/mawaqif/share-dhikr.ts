@@ -24,12 +24,16 @@ import { MAWAQIF } from './strings-mawaqif'
  *  language's row beside the grade, and the interface's «ترجمة آلية». */
 export type ShareCtx = { lang: Lang; content: string; say: SayFiles | null; beside: TrSource | null; mark: string }
 
-/** The meaning under the words, as DhikrSay shows it, with its label and its book's credit; none in Arabic. */
-export function shownMeaning(k: string, say: SayFiles | null, lang: Lang): DhikrCard['meaning'] {
-  const m = say && lang !== 'ar' ? meaningLine(k, say).meaning : null
-  if (!m?.source || !m.edition) return null
+/** The meaning under the words, as DhikrSay shows it, with its label and its book's credit; and the page's line where the
+ *  reader's language has none (the meaning is then the English edition's, or none). Nothing in Arabic. */
+export function shownMeaning(k: string, say: SayFiles | null, lang: Lang): Pick<DhikrCard, 'meaning' | 'none'> {
+  if (!say || lang === 'ar') return { meaning: null, none: null }
+  const { meaning: m, none } = meaningLine(k, say)
   const s = TOOLS[lang]
-  return { text: m.text, lang: m.lang, dir: m.dir, label: `${s.hisnLabel}${sepOf(lang)}${s.humanTr}`, credit: glossCredit(m.source, m.edition, s) }
+  return {
+    meaning: m?.source && m.edition ? { text: m.text, lang: m.lang, dir: m.dir, label: `${s.hisnLabel}${sepOf(lang)}${s.humanTr}`, credit: glossCredit(m.source, m.edition, s) } : null,
+    none: none ? s.noApprovedTr : null,
+  }
 }
 
 /** A dhikr of the three lists. */
@@ -48,7 +52,9 @@ export function listCard(h: AdhkarItem, part: AdhkarPart, c: ShareCtx): DhikrCar
     attribution: h.attribution,
     hadith: h.id,
     version: h.version,
-    meaning: h.quran ? null : shownMeaning(`${part}:${h.id}`, c.say, c.lang),
+    ...(h.quran ? {} : shownMeaning(`${part}:${h.id}`, c.say, c.lang)),
+    // the row's own translation, HadeethEnc's, of the reader's language
+    hadithTr: c.lang !== 'ar' && h.translation?.lang === c.content ? { lang: h.translation.lang, text: h.translation.text } : null,
     beside: c.beside,
     mark: c.mark,
     evidence: h.quran ? h : null,
@@ -70,7 +76,7 @@ export function situationCard(sit: Situation, step: MawaqifStep, c: ShareCtx): D
     grade: it.grade,
     attribution: it.attribution,
     hadith: it.hadith,
-    meaning: it.kind === 'say' ? shownMeaning(`mq:${sit.id}-${step.index}`, c.say, c.lang) : null,
+    ...(it.kind === 'say' ? shownMeaning(`mq:${sit.id}-${step.index}`, c.say, c.lang) : {}),
     beside: c.beside,
     mark: c.mark,
   }
@@ -101,7 +107,11 @@ export async function listDeck(h: AdhkarItem, part: AdhkarPart, ctx: ShareCtx): 
 export async function situationDeck(sit: Situation, step: MawaqifStep, ctx: ShareCtx): Promise<Deck | null> {
   const c = await withSay(ctx)
   const it = step.item
-  // a recitation's own hadith, read as «الحديث كاملًا» reads it
-  const evidence = it.kind === 'quran' ? await getHadith(it.hadith, c.content) : null
-  return deckOf({ ...situationCard(sit, step, c), evidence }, it.quran, it.quranLinks, c)
+  const card = situationCard(sit, step, c)
+  // the hadith read as «الحديث كاملًا» reads it: a recitation's own, and outside Arabic that of a dhikr with no meaning in
+  // the reader's language (or an action, whose page has none), for HadeethEnc's own human translation of it
+  const h = it.kind === 'quran' || (c.lang !== 'ar' && (!card.meaning || card.none)) ? await getHadith(it.hadith, c.content) : null
+  // a recitation whose hadith did not arrive, or came with no grade: no set (its ayat alone would say nothing of it)
+  if (it.kind === 'quran') return h?.grade ? deckOf({ ...card, evidence: h }, it.quran, it.quranLinks, c) : null
+  return deckOf({ ...card, hadithTr: h?.translation ?? null }, it.quran, it.quranLinks, c)
 }

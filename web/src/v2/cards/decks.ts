@@ -386,6 +386,12 @@ export type DhikrCard = {
   version?: string | null
   /** the meaning the page shows under the words, a human translation, and its credit; none in Arabic */
   meaning?: { text: string; lang: string; dir: Dir; label: string; credit: string } | null
+  /** the page's own line where no approved translation of the dhikr is in the reader's language (`meaning` is then the
+   *  English edition's, or none): on the card as on the page, so the Arabic never goes out with nothing said */
+  none?: string | null
+  /** HadeethEnc's own human translation of the dhikr's whole hadith in the reader's language, for a dhikr with no meaning
+   *  of its own there: in place of that line and of the English */
+  hadithTr?: { lang: string; text: string } | null
   beside?: TrSource | null
   mark?: string
   /** a dhikr that is reading the Quran: its ayat, whole suras or a part, as the box shows them */
@@ -396,21 +402,29 @@ export type DhikrCard = {
 
 /** One dhikr as a set: our line with the count at the head of its cards, the words as the box has them, the grade, the
  *  takhrij and HadeethEnc's number under them, then the meaning in the reader's language with its book's credit. A
- *  recitation: its ayat, each with its place, then the hadith that names it. None where its hadith's grade is not shared
- *  (./shareable.ts: sahih alone). */
+ *  recitation: its ayat, each with its place, then the hadith that names it, or no set at all. None where its hadith is
+ *  not shared (./shareable.ts: sahih alone, and neither incomplete nor held back). */
 export function dhikrDeck(d: DhikrCard, lang: string): Deck | null {
-  if (!shareable({ grade: d.grade, attribution: d.attribution })) return null
+  if (!shareable({ id: d.hadith, grade: d.grade, attribution: d.attribution })) return null
+  const evidence = d.evidence?.text.trim() && shareable(d.evidence) ? d.evidence : null
+  // the ayat of a recitation never go out without the hadith that names it (it did not arrive, or its grade)
+  if (!d.words.trim() && !evidence) return null
   const heading = d.intro.replace(/\s*[:：]\s*$/, '')
   const sections: Section[] = []
   const line = lang === 'ar' ? '' : besideLine(d.beside, d.mark)
   const source = hadithNoSource(d.hadith, d.version, lang)
   if (d.words.trim()) {
     const blocks: Block[] = [
-      { kind: 'quote', text: d.words, lang: 'ar', dir: 'rtl', by: [d.wording, d.grade, d.attribution].filter(Boolean).join(AR_SEP), source: d.composed ? `${source}${sepOf(lang)}${d.composed}` : source, label: d.label, big: true, said: true },
+      { kind: 'quote', text: d.words, lang: 'ar', dir: 'rtl', by: [d.wording, d.grade, d.attribution].filter(Boolean).join(AR_SEP), source: d.composed ? `${source}${sepOf(lang)}${d.composed}` : source, label: d.label, big: true, said: true, joined: true },
     ]
-    const m = lang === 'ar' ? null : d.meaning
-    if (m?.text.trim()) blocks.push({ kind: 'quote', text: m.text, lang: m.lang, dir: m.dir, by: line && d.beside!.lang === m.lang ? line : undefined, source: m.credit, label: m.label, speech: true })
-    if (line && !(m?.text.trim() && d.beside!.lang === m.lang)) blocks.push(besideBlock(d.beside!, line, source))
+    // outside Arabic: the dhikr's own meaning in the reader's language; else HadeethEnc's translation of its hadith; else
+    // the page's line that there is none yet, and under it the English edition's where the page shows it
+    const tr = lang === 'ar' || (d.meaning && !d.none) || !d.hadithTr?.text.trim() ? null : d.hadithTr
+    const m = lang === 'ar' || tr || !d.meaning?.text.trim() ? null : d.meaning
+    if (tr) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: contentDir(tr.lang), by: line && d.beside!.lang === tr.lang ? line : undefined, source, label: L(TOOLS, lang).translationLabel, speech: true })
+    else if (lang !== 'ar' && d.none) blocks.push({ kind: 'explain', title: m ? '' : L(TOOLS, lang).hisnLabel, text: d.none, lang, dir: dirOf(lang) })
+    if (m) blocks.push({ kind: 'quote', text: m.text, lang: m.lang, dir: m.dir, by: line && d.beside!.lang === m.lang ? line : undefined, source: m.credit, label: m.label, speech: true })
+    if (line && d.beside!.lang !== (tr ?? m)?.lang) blocks.push(besideBlock(d.beside!, line, source))
     sections.push({ id: 'dhikr', label: heading, heading, blocks, tone: 'hadith', href: hadithPath(d.hadith) })
   }
   for (const { sura, from = 1, to = Infinity } of d.suras ?? []) {
@@ -425,10 +439,9 @@ export function dhikrDeck(d: DhikrCard, lang: string): Deck | null {
       })
     sections.push({ id: `sura-${sura.n}`, label: `${heading}${sepOf(lang)}${name}`, heading, blocks, tone: 'ayah', href: quranPath(sura.n, from) })
   }
-  const e = d.evidence
-  if (e?.text.trim() && shareable({ grade: e.grade, attribution: e.attribution })) {
+  if (evidence) {
     const h = L(HADITH, lang).hadith
-    sections.push({ id: 'hadith', label: h, heading: sections.length ? h : heading, blocks: toolHadithBlocks(e, lang, d.beside, d.mark), tone: 'hadith', href: hadithPath(e.id) })
+    sections.push({ id: 'hadith', label: h, heading: sections.length ? h : heading, blocks: toolHadithBlocks(evidence, lang, d.beside, d.mark), tone: 'hadith', href: hadithPath(evidence.id) })
   }
   if (!sections.length) return null
   return base(lang, d.title, `muslim-cards-dhikr-${d.key}`, sections, { kicker: d.kicker, tone: 'hadith' })
@@ -439,7 +452,7 @@ export function dhikrDeck(d: DhikrCard, lang: string): Deck | null {
 function toolHadithBlocks(h: ShownHadith, lang: string, beside?: TrSource | null, mark?: string): Block[] {
   const source = hadithNoSource(h.id, h.version, lang)
   const line = lang === 'ar' ? '' : besideLine(beside, mark)
-  const blocks: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: [h.grade, h.attribution].filter(Boolean).join(AR_SEP), source, big: true }]
+  const blocks: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: [h.grade, h.attribution].filter(Boolean).join(AR_SEP), source, big: true, joined: true }]
   const tr = lang === 'ar' ? undefined : h.translation
   if (tr?.text?.trim()) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: contentDir(tr.lang), by: line || undefined, source, label: L(TOOLS, lang).translationLabel, speech: true })
   else if (line) blocks.push(besideBlock(beside!, line, source))
@@ -447,9 +460,10 @@ function toolHadithBlocks(h: ShownHadith, lang: string, beside?: TrSource | null
 }
 
 /** The hadith of an occasion's or a reminder's page, or of an adhkar category, as its page shows it; `title`: the page's
- *  (the occasion's name, the hadith's title). None where its grade is not shared (./shareable.ts). */
+ *  (the occasion's name, the hadith's title). None where it is not shared (./shareable.ts: its grade, a text the source
+ *  has incomplete, one held back). */
 export function toolHadithDeck(h: ShownHadith, lang: string, o: { title: string; kicker?: string; beside?: TrSource | null; mark?: string }): Deck | null {
-  if (!h.text.trim() || !shareable({ grade: h.grade, attribution: h.attribution })) return null
+  if (!h.text.trim() || !shareable(h)) return null
   const heading = L(HADITH, lang).hadith
   return base(lang, o.title, `muslim-cards-hadith-${h.id}`, [{ id: 'hadith', label: heading, heading, blocks: toolHadithBlocks(h, lang, o.beside, o.mark), tone: 'hadith' }], {
     kicker: o.kicker,
@@ -461,9 +475,9 @@ export function toolHadithDeck(h: ShownHadith, lang: string, o: { title: string;
 /** Friday's reminder (data/reminder-friday.json, sunnah.com): the hadith whole, as the page opens it, with its grade and
  *  who graded it, the book with its number, and the site. Arabic in every language (CLAUDE.md §4). */
 export function fridayDeck(f: { text: string; gradeAr: string; source: string }, book: string, lang: string, title: string): Deck | null {
-  if (!f.text.trim() || !shareable({ grade: f.gradeAr })) return null
+  if (!f.text.trim() || !shareable({ id: null, grade: f.gradeAr })) return null
   const heading = L(HADITH, lang).hadith
-  return base(lang, title, 'muslim-cards-friday', [{ id: 'hadith', label: heading, heading, blocks: [{ kind: 'quote', text: f.text, lang: 'ar', dir: 'rtl', by: [f.gradeAr, book].join(AR_SEP), source: f.source, big: true }], tone: 'hadith' }], { tone: 'hadith' })
+  return base(lang, title, 'muslim-cards-friday', [{ id: 'hadith', label: heading, heading, blocks: [{ kind: 'quote', text: f.text, lang: 'ar', dir: 'rtl', by: [f.gradeAr, book].join(AR_SEP), source: f.source, big: true, joined: true }], tone: 'hadith' }], { tone: 'hadith' })
 }
 
 /** A text of a new Muslim's step (../../starter/new-muslim/texts.ts), as its page reads it. */
@@ -485,7 +499,7 @@ export function stepDeck(texts: StepText[], lang: string, o: { id: string; title
       if (lang === 'ar' && x.muyassar.trim()) out.push({ id: `m${i}`, label: `${r.srcMuyassar}${AR_SEP}${ref}`, heading: r.srcMuyassar, blocks: [{ kind: 'quote', text: x.muyassar, lang: 'ar', dir: 'rtl', by: ref, source: `${r.srcMuyassar}${AR_SEP}${r.srcKsu}` }], tone: 'ayah', href })
       return out
     }
-    if (!shareable({ grade: x.grade, attribution: x.attribution })) return []
+    if (!shareable(x)) return []
     const h = L(HADITH, lang).hadith
     const tr = x.tr
     const beside = tr && (tr.grade !== x.grade || tr.attribution !== x.attribution) ? { lang: tr.lang, grade: tr.grade, attribution: tr.attribution } : null
@@ -502,8 +516,8 @@ export function qudsiDeck(item: { n: number; text: string; grade: string; takhri
   const takhrij = item.takhrij.trim()
   if (!qudsiShareable(item, he)) return null
   const heading = L(HADITH, lang).hadith
-  const blocks: Block[] = [{ kind: 'quote', text: item.text, lang: 'ar', dir: 'rtl', by: item.grade, source: takhrij, big: true }]
-  for (const x of item.more) if (x.text.trim() && x.takhrij?.trim() && shareable({ grade: x.grade, attribution: x.takhrij })) blocks.push({ kind: 'quote', text: x.text, lang: 'ar', dir: 'rtl', by: x.grade, source: x.takhrij, big: true })
+  const blocks: Block[] = [{ kind: 'quote', text: item.text, lang: 'ar', dir: 'rtl', by: item.grade, source: takhrij, big: true, joined: true }]
+  for (const x of item.more) if (x.text.trim() && x.takhrij?.trim() && shareable({ id: null, grade: x.grade, attribution: x.takhrij })) blocks.push({ kind: 'quote', text: x.text, lang: 'ar', dir: 'rtl', by: x.grade, source: x.takhrij, big: true, joined: true })
   const enc = he ? hadithDeck(he, lang) : null
   const tr = enc?.sections[0].blocks.slice(1) ?? []
   const about = enc?.sections.filter((x) => x.id === 'meaning-tr' || (x.id === 'meaning' && lang === 'ar')) ?? []

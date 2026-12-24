@@ -486,7 +486,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
                   </button>
                 </div>
                 <TrSourceLine tr={tr} tier={h.tier} />
-                {shareable({ grade: h.grade, attribution: h.attribution }) && (h.box.length > 0 || h.quran) && (
+                {shareable(h) && (h.box.length > 0 || h.quran) && (
                   <div className="cd-make-row">
                     <MakeCardsButton testId="focus-cards" onClick={() => cards.share(() => listDeck(h, part, { lang, content, say, beside: tr, mark: t.badgeMT }))} />
                     <ShareFailed show={cards.failed} />

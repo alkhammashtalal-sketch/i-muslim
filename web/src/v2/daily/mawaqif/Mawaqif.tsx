@@ -206,7 +206,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
           {steps[at + 1]?.item.hadith !== item.hadith && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
           <FullHadith key={item.hadith + cur.index} item={item} />
           {/* «شارك كبطاقة» (all-pages-1224 §3), under the text and apart from «التالي» */}
-          {shareable({ grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
+          {shareable({ id: item.hadith, grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
         </section>
         <p className="mq-awake">{s.awake}</p>
         <div className="mq-next">

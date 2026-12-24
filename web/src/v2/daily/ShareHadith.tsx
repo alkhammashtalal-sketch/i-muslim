@@ -13,7 +13,7 @@ import { trSource, withMethod2 } from './tr-source'
 export function ShareHadith({ h, title, kicker, trGrade = false }: { h: ToolHadith; title?: string; kicker?: string; trGrade?: boolean }) {
   const { lang, content, t } = useI18n()
   const m2 = useMethod2(trGrade && lang !== 'ar' ? content : 'ar')
-  if (!shareable({ grade: h.grade, attribution: h.attribution })) return null
+  if (!shareable(h)) return null
   const make = async () => {
     const { toolHadithDeck } = await import('../cards/decks')
     const beside = trGrade && lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null

@@ -410,7 +410,7 @@ export function EventHadith({ event }: { event: CalEvent }) {
         </a>
       </Sheet>
       {/* «شارك كبطاقة» (all-pages-1224 §3): the occasion's hadith under its name */}
-      {shareable({ grade: h.grade, attribution: h.attribution }) && <ShareAsCard testId={`event-cards-${event.key}`} make={async () => (await import('../cards/decks')).toolHadithDeck(h, lang, { title: s.events[event.key as keyof typeof s.events] ?? event.name })} />}
+      {shareable(h) && <ShareAsCard testId={`event-cards-${event.key}`} make={async () => (await import('../cards/decks')).toolHadithDeck(h, lang, { title: s.events[event.key as keyof typeof s.events] ?? event.name })} />}
     </div>
   )
 }

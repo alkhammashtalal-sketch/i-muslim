@@ -112,7 +112,7 @@ function OptionalReminderPage() {
               </div>
             </details>
             {/* «شارك كبطاقة» (all-pages-1224 §3): the hadith whole */}
-            {shareable({ grade: FRIDAY_EVIDENCE.friday.gradeAr }) && (
+            {shareable({ id: null, grade: FRIDAY_EVIDENCE.friday.gradeAr }) && (
               <ShareAsCard testId="friday-cards" make={async () => (await import('../../cards/decks')).fridayDeck(FRIDAY_EVIDENCE!.friday, fridaySource(FRIDAY_EVIDENCE!.friday), lang, title)} />
             )}
           </div>
