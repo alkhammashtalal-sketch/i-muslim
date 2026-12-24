@@ -469,6 +469,17 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(whenSize(342, 160, 14, 600)).toBe(WHEN_UNDER)
     expect(whenSize(342, 100, 14, 200)).toBe(1)
   })
+  it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
+    const { saidInBand } = await import('../../web/src/v2/home/occasions')
+    const line = (key: string, days: number) => ({ occasion: { key }, days }) as never
+    // 1: the day of the Eid, «عيد الفطر» in the band
+    expect([saidInBand('eidFitr', line('eid_fitr', 0)), saidInBand('eidAdha', line('eid_adha', 0))]).toEqual([true, true])
+    // 2: its night, when the band is the next prayer's: the line stands
+    expect(saidInBand(undefined, line('eid_fitr', 0))).toBe(false)
+    // 3: Ramadan, whose band is the countdown: the line names the Eid to come; and on an Eid's day another occasion's line stands
+    expect([saidInBand(undefined, line('eid_fitr', 22)), saidInBand('eidFitr', line('six_shawwal', 1)), saidInBand('eidFitr', null)]).toEqual([false, false, false])
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/v2/home/mihrab/MihrabHome.tsx'), 'utf8')).toContain('after={occNow && !saidInBand(occNow.eid, occ) ?')
+  })
   it('a number is never parted from its word, and the Arabic of a count stands by itself', async () => {
     const { unparted } = await import('../../web/src/v2/daily/format')
     expect(unparted('٧ ساعات و٤٧ دقيقة')).toBe('٧\u00a0ساعات و٤٧\u00a0دقيقة')
