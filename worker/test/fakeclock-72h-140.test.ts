@@ -1461,7 +1461,8 @@ SCENARIOS.push(
       noOpens: [[at(15), at(21)]],
       setup: async (w) => {
         await baseSetup(w, {})
-        S.store.set('muslim.alertSound.v1', JSON.stringify({ prayer: 'system' }))
+        // «تنبيه هادئ» for every prayer: the plugin's notification rings it, not the adhan's service
+        w.page.adhan.saveAdhanPrefs({ ...w.page.adhan.loadAdhanPrefs(), modes: Object.fromEntries(FIVE.map((p) => [p, 'calm'])) } as never)
         await w.open('open at hour 0')
       },
       events: [
