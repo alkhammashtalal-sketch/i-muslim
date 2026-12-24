@@ -34,6 +34,7 @@ import { useReadingStrings } from './ui'
 import { ReciterAvatar } from './ReciterAvatar'
 import { RepeatSheet } from './RepeatSheet'
 import { useRepeat } from './repeat'
+import { ArtRing } from '../ornament/ArtKit'
 import './player.css'
 
 type Ayah = { aya: number; text: string }
@@ -189,7 +190,13 @@ export function NowPlaying({ open, onClose, sura, suraName, ayat, onOpenAyah }: 
   return (
     <Sheet open={open} onClose={onClose} title={mine ? p.nowPlaying : p.title}>
       <div className="np" data-testid="now-playing">
-        <ReciterAvatar reciter={reciter} large />
+        {import.meta.env.VITE_ART_KIT === 'on' ? (
+          <ArtRing size={156}>
+            <ReciterAvatar reciter={reciter} large />
+          </ArtRing>
+        ) : (
+          <ReciterAvatar reciter={reciter} large />
+        )}
         <div className="np-who">
           <div className="np-name">{reciterLabel(reciter, lang)}</div>
           <div className="np-sub">

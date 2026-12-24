@@ -22,6 +22,9 @@ import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { DhikrSay } from './DhikrSay'
+import { situationDeck } from './share-dhikr'
+import { ShareAsCard } from '../../cards/ShareAsCard'
+import { shareable } from '../../cards/shareable'
 import { DhikrVirtue, TimesPanel, timesOf, useNotes, type TimeKey } from '../adhkar/Virtue'
 import { watchInk } from '../../ink-centre'
 
@@ -34,6 +37,7 @@ import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
 import { AutoAndroid, SituationActions } from '../../../native/android/Mawaqif'
+import { ArtFrame, UNBOXED } from '../../ornament/ArtKit'
 import './mawaqif.css'
 
 /** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the page in
@@ -110,7 +114,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
 }
 
 function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: string | null; dhikr?: number | null }) {
-  const { lang, content } = useI18n()
+  const { lang, content, t } = useI18n()
   const s = MAWAQIF[lang]
   // HadeethEnc's grade and takhrij in the reader's language beside the Arabic (add-on 0072-add160)
   const trFile = useMawaqifTr(content)
@@ -154,6 +158,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextStep = steps[at + 1]
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
+  const words = <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" boxStyle={import.meta.env.VITE_ART_KIT === 'on' ? UNBOXED : undefined} textClass="mq-words" />
   return (
     // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
     <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
@@ -177,7 +182,11 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
         {timesOf(sit.id) && <TimesPanel part={sit.id as TimeKey} notes={notes} />}
         <section className="mq-card" {...(item.kind === 'quran' ? { 'aria-label': item.intro[lang] } : { 'aria-labelledby': 'mq-box' })} data-hadith={item.hadith} data-step={cur.index}>
           <p className="mq-intro">{item.intro[lang]}</p>
-          <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" textClass="mq-words" />
+          {import.meta.env.VITE_ART_KIT === 'on' && item.kind === 'say' ? (
+            <ArtFrame>{words}</ArtFrame>
+          ) : (
+            words
+          )}
           {/* Decision 15 of 1.3 and add-on 0072-add264: how to say the words in the reader's letters, and their meaning
               from Hisn al-Muslim in the reader's language (else its English), where an approved source has them. */}
           {item.kind === 'say' && <DhikrSay files={say} k={`mq:${sit.id}-${cur.index}`} />}
@@ -202,6 +211,8 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
           {/* review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last */}
           {steps[at + 1]?.item.hadith !== item.hadith && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
           <FullHadith key={item.hadith + cur.index} item={item} />
+          {/* «شارك كبطاقة» (all-pages-1224 §3), under the text and apart from «التالي» */}
+          {shareable({ id: item.hadith, grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
         </section>
         <p className="mq-awake">{s.awake}</p>
         <div className="mq-next">

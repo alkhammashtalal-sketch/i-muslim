@@ -86,6 +86,70 @@ export function sunOf(t: Times, now: Date, b: Box = BOX): SunMark {
   return { kind: alt(u) < 0 ? 'dim' : 'sun', x, y }
 }
 
+/** The least air between the sun's disc and a label, in the path's own units (CLAUDE.md §8: nothing over a word). */
+export const SUN_CLEAR = 4
+/** The labels clear of the sun (24 Dec 2026). Through the middle of each day its disc passes where the boards write
+ *  «الظهر» and stood on its first letters («D» of «Dhuhr 12:04»), and at Asr on «العصر»'s. A label it would touch steps
+ *  aside by the least that clears it, straight away from the disc, so it gives way little by little as the sun comes and
+ *  goes back as it leaves; never onto another label nor further out than `room`; every other label stays where the boards
+ *  put it. `r`: the disc's radius; `width`: a label as written. */
+export function clearOfSun(labels: Label[], sun: SunMark, r: number, width: (l: Label) => number, size = 13, room: readonly [number, number] = [BOX.x0 - 14, BOX.x1 + 14]): Label[] {
+  if (!sun) return labels
+  type Rect = { x0: number; x1: number; y0: number; y1: number }
+  // the line's ink about its baseline: the digits and the tall letters over it, the tails under it (IBM Plex Sans Arabic)
+  const rect = (l: Label, dx = 0, dy = 0): Rect => {
+    const w = width(l)
+    const x0 = l.x + dx - (l.anchor === 'start' ? 0 : l.anchor === 'end' ? w : w / 2)
+    return { x0, x1: x0 + w, y0: l.y + dy - size * 0.78, y1: l.y + dy + size * 0.26 }
+  }
+  const R = r + SUN_CLEAR
+  const meets = (a: Rect, b: Rect, air: number) => a.x0 < b.x1 + air && b.x0 < a.x1 + air && a.y0 < b.y1 + air / 4 && b.y0 < a.y1 + air / 4
+  const out = [...labels]
+  labels.forEach((l, i) => {
+    const b = rect(l)
+    // from the sun's centre to the nearest of the label's ink
+    const vx = Math.min(Math.max(sun.x, b.x0), b.x1) - sun.x
+    const vy = Math.min(Math.max(sun.y, b.y0), b.y1) - sun.y
+    const gap = Math.hypot(vx, vy)
+    if (gap >= R - 0.01) return
+    const sides = [
+      [sun.x + R - b.x0, 0],
+      [sun.x - R - b.x1, 0],
+      [0, sun.y + R - b.y0],
+      [0, sun.y - R - b.y1],
+    ].sort((p, q) => Math.abs(p[0] + p[1]) - Math.abs(q[0] + q[1]))
+    // the nearest first; never further than half the line's height past the disc, so a name stays by its own mark
+    const ways = (gap > 0 ? [[(vx / gap) * (R - gap), (vy / gap) * (R - gap)], ...sides] : sides).filter(([dx, dy]) => Math.hypot(dx, dy) <= (size * 1.04) / 2 + R)
+    // clear of the other names with the same air; where a far north's winter leaves none that wide, clear of them at least
+    const to = [SUN_CLEAR, 0].flatMap((air) =>
+      ways.filter(([dx, dy]) => {
+        const m = rect(l, dx, dy)
+        return m.x0 >= Math.min(room[0], b.x0) && m.x1 <= Math.max(room[1], b.x1) && !out.some((o, j) => j !== i && meets(m, rect(o), air))
+      }),
+    )[0]
+    if (to) out[i] = { ...l, x: l.x + to[0], y: l.y + to[1] }
+  })
+  return out
+}
+
+/** A label's width as the path writes it (IBM Plex Sans Arabic, its weight and size), on a canvas; where there is none, by
+ *  its letters. Kept by its own words, for the clock asks every minute. */
+const widths = new Map<string, number>()
+let pen: CanvasRenderingContext2D | null | undefined
+export function labelWidth(text: string, weight: number, size: number): number {
+  if (pen === undefined) pen = typeof document === 'undefined' ? null : document.createElement('canvas').getContext('2d')
+  const font = `${weight} ${size}px 'IBM Plex Sans Arabic', system-ui, sans-serif`
+  // measured again once the face is in: until then the device's own letters stand in, and are measured as such
+  const key = `${typeof document !== 'undefined' && document.fonts?.check(font, text) ? 1 : 0}|${font}|${text}`
+  let w = widths.get(key)
+  if (w === undefined) {
+    if (pen) pen.font = font
+    w = pen ? pen.measureText(text).width : [...text].length * size * 0.5
+    widths.set(key, w)
+  }
+  return w
+}
+
 /** The next prayer by the clock (after Isha: tomorrow's Fajr, marked on the Fajr point). */
 export function nextOf(t: Times, now: Date): PrayerKey {
   const x = now.getTime()

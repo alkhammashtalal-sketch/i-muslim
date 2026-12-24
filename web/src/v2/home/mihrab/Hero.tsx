@@ -7,7 +7,7 @@
 import { useEffect, useId, useMemo, useRef, type ReactNode, type RefObject } from 'react'
 import GEO from './geometry.gen.json'
 import { Arch, ArchP, G, G2, GD, GL, bandD, cartoucheD, crescentD, lattice, sparklePts, starPts, sunRays, type LatticeShape } from './geo'
-import { BOX, KINDS, THEMES, U0, U1, alt, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type SkyKey, type Times } from './sunpath'
+import { BOX, KINDS, THEMES, U0, U1, alt, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type SkyKey, type Times } from './sunpath'
 import type { PrayerKey } from './geo'
 import { moonLit, moonPath } from '../../occasions-art/model'
 
@@ -49,10 +49,23 @@ export function Lattice({ id, line, fill, sw, s = 26 }: { id: string; line: stri
   )
 }
 
+/** The painting's lapis over a box: its seamless tile (public/art/lapis3x.webp, 1152 px) at 384, 3 px a point, as the
+ *  style sheets lay it (all-pages-1224 §2; the 1121 × 253 picture stretched over the hero before it was about 7 times its
+ *  size). Under the tiles their own mean colour, so an edge between two at a scaled size shows no hairline. */
+const TILE = 384
+const LapisTiles = ({ w, h }: { w: number; h: number }) => (
+  <>
+    <rect width={w} height={h} fill="#192e55" />
+    {Array.from({ length: Math.ceil(h / TILE) }, (_, r) =>
+      Array.from({ length: Math.ceil(w / TILE) }, (_, c) => <image key={`${r}.${c}`} href="/art/lapis3x.webp" x={c * TILE} y={r * TILE} width={TILE} height={TILE} />),
+    )}
+  </>
+)
+
 /** The lapis texture as an SVG pattern (gen3.lapis_pattern: the painting's lapis, the app's own file). */
 export const LapisPattern = ({ id, w, h }: { id: string; w: number; h: number }) => (
   <pattern id={id} patternUnits="userSpaceOnUse" width={w} height={h}>
-    <image href="/art/sky-lapis.png" width={w} height={h} preserveAspectRatio="xMidYMid slice" />
+    <LapisTiles w={w} h={h} />
   </pattern>
 )
 
@@ -134,7 +147,9 @@ function SunPath({ sky, times, now, next, names, at }: { sky: SkyKey; times: Tim
   const full = useMemo(() => pathOf(U0, U1), [])
   const done = nowU > U0 ? pathOf(U0, Math.min(nowU, U1)) : null
   const sun = night ? null : sunOf(times, now)
-  const labels = labelsOf(times, nowU, next, night)
+  const sunR = sun?.kind === 'dim' ? 8 * 0.75 : sky === 'noon' ? 7 : 8
+  const type = (l: { next: boolean }) => (l.next ? { weight: 700, size: 13 } : { weight: 600, size: 12 })
+  const labels = clearOfSun(labelsOf(times, nowU, next, night), sun, sunR, (l) => labelWidth(`${names[l.k]} ${at[l.k]}`, type(l).weight, type(l).size))
   return (
     <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs mh-path" aria-hidden="true" style={{ overflow: 'visible', direction: 'ltr' }} data-testid="mihrab-sunpath" data-u={nowU.toFixed(3)}>
       <defs>
@@ -156,18 +171,19 @@ function SunPath({ sky, times, now, next, names, at }: { sky: SkyKey; times: Tim
           </g>
         )
       })}
-      {labels.map((l) => (
-        <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight={l.next ? 700 : 600} fontSize={l.next ? 13 : 12} fill={l.next ? T.hi : T.lab} stroke={T.halo} strokeWidth="3.4" paintOrder="stroke" data-label={l.k}>
-          {names[l.k]} {at[l.k]}
-        </text>
-      ))}
-      {sun?.kind === 'dim' && <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={(8 * 0.75).toFixed(1)} fill="#ffd9a0" opacity=".6" data-testid="mihrab-sun" data-sun="dim" />}
+      {/* the sun under the prayers' names, as in the other looks (decision 411/5): its glow never washes a letter */}
+      {sun?.kind === 'dim' && <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={sunR.toFixed(1)} fill="#ffd9a0" opacity=".6" data-testid="mihrab-sun" data-sun="dim" />}
       {sun?.kind === 'sun' && (
         <g className="mh-sun" data-testid="mihrab-sun" data-sun="lit">
           <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={sky === 'noon' ? 24 : 34} fill={`url(#${id}sg)`} />
-          <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={sky === 'noon' ? 7 : 8} fill="#fff7e2" />
+          <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={sunR} fill="#fff7e2" />
         </g>
       )}
+      {labels.map((l) => (
+        <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight={type(l).weight} fontSize={type(l).size} fill={l.next ? T.hi : T.lab} stroke={T.halo} strokeWidth="3.4" paintOrder="stroke" data-label={l.k}>
+          {names[l.k]} {at[l.k]}
+        </text>
+      ))}
     </svg>
   )
 }
@@ -371,7 +387,7 @@ function Frame({ day, arch = 'lobed', crest = 'dawn', occ }: { day: boolean; arc
         <rect width="430" height={ROOM} />
       </clipPath>
       <g className="mh-room" transform="scale(1 -1)" clipPath={`url(#${id}rc)`}>
-        <image href="/art/sky-lapis.png" width="430" height={HB} preserveAspectRatio="xMidYMid slice" />
+        <LapisTiles w={430} h={ROOM} />
         {arch !== 'band' && <rect width="430" height={ROOM} fill={`url(#${id}g)`} />}
       </g>
     </svg>

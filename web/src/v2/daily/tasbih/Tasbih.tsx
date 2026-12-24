@@ -19,6 +19,7 @@ import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
 import { sayLine } from '../mawaqif/say-model'
 import { COVER_RECHECK, coverWatch } from '../../nav/useBarAutoHide'
+import { ArtRing, IN_RING } from '../../ornament/ArtKit'
 
 type Saved = TasbihSaved
 const KEY = TASBIH_KEY
@@ -116,6 +117,30 @@ function TasbihBefore() {
   const p = limit ? Math.min(1, st.n / limit) : 0
   const afterDone = st.after && st.step === steps.length - 1 && st.n >= (steps[st.step]?.count ?? 1)
 
+  const counter = (
+    <button
+      type="button"
+      className="tasbih-ring"
+      style={{ ['--p' as string]: String(p), ...(import.meta.env.VITE_ART_KIT === 'on' ? IN_RING : null) }}
+      onClick={(e) => (e.stopPropagation(), tap())}
+      aria-label={limit ? fill(s.countAria, { n: num(st.n), of: num(limit) }) : num(st.n)}
+      data-testid="tasbih-ring"
+    >
+      {/* the lone Arabic zero is a small dot in the font: drawn larger, so it reads as «٠» (tasbih-premium.md item 4) */}
+      {/* the lone Arabic zero («٠», «۰») is a speck in the font (tasbih-premium.md item 4): drawn at nearly three
+          times the size, on a line no taller than the digits', so it reads as a zero and the ring keeps its
+          layout (inline, not in tools.css: the first screen's style sheet is at its budget, add160 §ب12) */}
+      {isDotZero(num(st.n)) ? (
+        <span className="n is-zero" style={ZERO}>
+          {num(st.n)}
+        </span>
+      ) : (
+        <span className="n">{num(st.n)}</span>
+      )}
+      {limit ? <span className="of">{fill(s.ofN, { n: num(limit) })}</span> : null}
+    </button>
+  )
+
   return (
     <>
       <ToolHead title={s.tasbihTitle} />
@@ -159,27 +184,7 @@ function TasbihBefore() {
               </p>
               {/* the steps after the prayer: their words' meaning is the hadith's translation at the screen's end */}
               {currentKey && <DhikrSay files={say} k={currentKey} meaning={!st.after} />}
-              <button
-                type="button"
-                className="tasbih-ring"
-                style={{ ['--p' as string]: String(p) }}
-                onClick={(e) => (e.stopPropagation(), tap())}
-                aria-label={limit ? fill(s.countAria, { n: num(st.n), of: num(limit) }) : num(st.n)}
-                data-testid="tasbih-ring"
-              >
-                {/* the lone Arabic zero is a small dot in the font: drawn larger, so it reads as «٠» (tasbih-premium.md item 4) */}
-                {/* the lone Arabic zero («٠», «۰») is a speck in the font (tasbih-premium.md item 4): drawn at nearly three
-                    times the size, on a line no taller than the digits', so it reads as a zero and the ring keeps its
-                    layout (inline, not in tools.css: the first screen's style sheet is at its budget, add160 §ب12) */}
-                {isDotZero(num(st.n)) ? (
-                  <span className="n is-zero" style={ZERO}>
-                    {num(st.n)}
-                  </span>
-                ) : (
-                  <span className="n">{num(st.n)}</span>
-                )}
-                {limit ? <span className="of">{fill(s.ofN, { n: num(limit) })}</span> : null}
-              </button>
+              {import.meta.env.VITE_ART_KIT === 'on' ? <ArtRing>{counter}</ArtRing> : counter}
               <p className="tool-note" style={{ textAlign: 'center', margin: '8px 0 12px' }}>
                 {s.tapHint}
               </p>

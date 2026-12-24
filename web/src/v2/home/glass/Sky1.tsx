@@ -21,7 +21,7 @@ import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
 import { roomTo, useFit } from '../mihrab/fit'
-import { KINDS, THEMES, labelsOf, pathOf, prayerU, sunOf, U0, U1, uOf, xy, type Box, type SkyKey, type Times } from '../mihrab/sunpath'
+import { KINDS, THEMES, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, U0, U1, uOf, xy, type Box, type SkyKey, type Times } from '../mihrab/sunpath'
 import { sparklePts, type PrayerKey } from '../mihrab/geo'
 import GEO from '../mihrab/geometry.gen.json'
 import { clockOf, Colophon, Framed, type MihrabHeader } from '../mihrab/MihrabHome'
@@ -177,7 +177,7 @@ export function Sky1Next({ lang, times, now, onCity }: { lang: string; times: Ti
   const nowU = uOf(times, now)
   const done = nowU > U0 ? pathOf(U0, Math.min(nowU, U1), ARC) : null
   const sun = sunOf(times, now, ARC)
-  const labels = labelsOf(times, nowU, next, false, ARC)
+  const labels = clearOfSun(labelsOf(times, nowU, next, false, ARC), sun, sun?.kind === 'dim' ? 6 : 8, (l) => labelWidth(`${tt.prayers[l.k]} ${at(l.k)}`, l.next ? 700 : 600, l.next ? 13 : 12.5), 13, [ARC.x0 - 20, ARC.x1 + 20])
   return (
     <section className="g1-glass g1-next" aria-labelledby="g1-next-h" data-testid="mihrab-next">
       <div className="g1-next-top">
@@ -226,11 +226,7 @@ export function Sky1Next({ lang, times, now, onCity }: { lang: string; times: Ti
             </g>
           )
         })}
-        {labels.map((l) => (
-          <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight={l.next ? 700 : 600} fontSize={l.next ? 13 : 12.5} fill={l.next ? '#9a6a22' : '#1d2433'} stroke="rgba(255,255,255,.75)" strokeWidth="3" paintOrder="stroke" data-label={l.k}>
-            {tt.prayers[l.k]} {at(l.k)}
-          </text>
-        ))}
+        {/* the sun under the prayers' names (decision 411/5) */}
         {sun?.kind === 'sun' && (
           <g data-testid="mihrab-sun" data-sun="lit">
             <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r="22" fill={`url(#${id}sg)`} />
@@ -238,6 +234,11 @@ export function Sky1Next({ lang, times, now, onCity }: { lang: string; times: Ti
           </g>
         )}
         {sun?.kind === 'dim' && <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r="6" fill="#ffd9a0" opacity=".6" data-testid="mihrab-sun" data-sun="dim" />}
+        {labels.map((l) => (
+          <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight={l.next ? 700 : 600} fontSize={l.next ? 13 : 12.5} fill={l.next ? '#9a6a22' : '#1d2433'} stroke="rgba(255,255,255,.75)" strokeWidth="3" paintOrder="stroke" data-label={l.k}>
+            {tt.prayers[l.k]} {at(l.k)}
+          </text>
+        ))}
       </svg>
     </section>
   )

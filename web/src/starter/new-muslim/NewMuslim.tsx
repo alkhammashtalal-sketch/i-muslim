@@ -21,7 +21,10 @@ import { NM_PATH, NM_PLAN, NM_STEPS, nmStepOfPath, nmStepPath, PLAN_DAYS, questi
 import { NEW_MUSLIM_QUESTIONS } from './flag'
 import { goToDay, markStep, nextDay, pausePlan, rate, restartPlan, resumePlan, skipDay, startPlan, useNm } from './store'
 import { NM } from './strings'
+import { ShareAsCard } from '../../v2/cards/ShareAsCard'
+import { makeStepDeck } from './share-step'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from './texts'
+import { ArtHeadpiece, ArtStar } from '../../v2/ornament/ArtKit'
 import '../starter.css'
 import './new-muslim.css'
 
@@ -255,6 +258,7 @@ function StepPage({ step, lang }: { step: NmStep; lang: Lang }) {
           {step.texts.map((id) => (
             <TextCard key={id} id={id} lang={lang} tr={tr} />
           ))}
+          <ShareAsCard testId="nm-cards" make={() => makeStepDeck(step, lang)} />
         </section>
         {links.length > 0 && (
           <section className="dt-card dt-pad" aria-labelledby="nm-more-h">
@@ -382,11 +386,20 @@ function IndexPage({ lang }: { lang: Lang }) {
   return (
     <Screen title={S.title}>
       <div className="nm-screen" data-testid="nm-index">
-        <Ours lang={lang}>
-          <p className="dt-intro">{S.intro}</p>
-        </Ours>
+        {import.meta.env.VITE_ART_KIT === 'on' ? (
+          <ArtHeadpiece>
+            <Ours lang={lang}>
+              <p className="dt-intro">{S.intro}</p>
+            </Ours>
+          </ArtHeadpiece>
+        ) : (
+          <Ours lang={lang}>
+            <p className="dt-intro">{S.intro}</p>
+          </Ours>
+        )}
         <section aria-labelledby="nm-steps-h">
           <h2 id="nm-steps-h" className="nm-h2">
+            {import.meta.env.VITE_ART_KIT === 'on' && <ArtStar />}
             {S.stepsHead}
           </h2>
           <ol className="starter-steps" data-testid="nm-steps">

@@ -1045,7 +1045,7 @@ function PieceText({ block: b, text, last }: { block: Block; text: string; last:
         </p>
         {last && (
           <figcaption className="cd-card-source" dir="auto">
-            {[b.by, b.source].filter(Boolean).join(' ✦ ')}
+            {[b.by, ...b.source.split('\n')].filter(Boolean).join(' ✦ ')}
           </figcaption>
         )}
       </figure>

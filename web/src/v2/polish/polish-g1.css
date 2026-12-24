@@ -29,13 +29,13 @@ html[data-polish='g1'] .polish-fade.on-paper {
   background:
     linear-gradient(to left, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px),
     linear-gradient(to right, transparent 6px, #e2c27c 6px, #e2c27c 6.8px, transparent 6.8px),
-    #f1e6cc url('/art/paper.png') 0 0 / 320px;
+    #f1e6cc url('/art/paper3x.webp') 0 0 / 320px;
   -webkit-mask-image: linear-gradient(to bottom, transparent, #000 44px);
   mask-image: linear-gradient(to bottom, transparent, #000 44px);
 }
 /* a paper with no margin rules (the default look, talal-1216 §4; «المخطوطة المذهّبة»): the paper alone */
 html[data-polish='g1'] .polish-fade.on-paper.no-rails {
-  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
+  background: #f1e6cc url('/art/paper3x.webp') 0 0 / 320px;
 }
 html[data-polish='g1'] .polish-fade.is-hidden {
   opacity: 0;

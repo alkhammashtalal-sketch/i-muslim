@@ -31,6 +31,10 @@ import { fill } from '../../strings-tools'
 import { useDaySky } from '../../day-clock'
 import { lightOf } from '../../../home/wcard/wcard-model'
 import { TimeLayer } from '../../names/time-layers-lazy'
+import { MakeCardsButton } from '../../../cards/MakeCardsButton'
+import { ShareFailed, useShareCards } from '../../../cards/ShareAsCard'
+import { shareable } from '../../../cards/shareable'
+import { listDeck } from '../../mawaqif/share-dhikr'
 import { watchInk } from '../../../ink-centre'
 import { countKey, loadCounts, saveCounts, type AdhkarItem, type AdhkarPart } from '../adhkar-model'
 import { FoldBody, SayBox } from '../Adhkar'
@@ -142,6 +146,8 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   const [at, setAt] = useState<number | null>(() => (items ? startAt(items, loadPlace(part), opened) : null))
   const [counts, setCounts] = useState<Record<string, number>>(loadCounts)
   const [sheet, setSheet] = useState(false)
+  // «شارك كبطاقة» (all-pages-1224 §3): its sheet stands outside the stage, whose swipe turns the dhikrs
+  const cards = useShareCards()
   // the CSS entrance where document.startViewTransition is missing (iOS 15–17), or the fade with less motion
   const [enter, setEnter] = useState<'left' | 'right' | 'fade' | null>(null)
   const root = useRef<HTMLDivElement>(null)
@@ -366,7 +372,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   // the arrow keys as the arrows on the screen (the reading's end side is «next»)
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
-      if (sheet || e.defaultPrevented || (e.target as HTMLElement | null)?.closest?.('input, textarea, [contenteditable]')) return
+      if (sheet || cards.open || e.defaultPrevented || (e.target as HTMLElement | null)?.closest?.('input, textarea, [contenteditable]')) return
       const a = atRef.current
       if (a === null) return
       const fwd = rtl ? 'ArrowLeft' : 'ArrowRight'
@@ -376,7 +382,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
     }
     window.addEventListener('keydown', k)
     return () => window.removeEventListener('keydown', k)
-  }, [go, n, rtl, sheet])
+  }, [go, n, rtl, sheet, cards.open])
 
   const ended = at !== null && n > 0 && at >= n
   const segs = items && at !== null ? segments(items, part, at, counts, place.said) : []
@@ -480,6 +486,12 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
                   </button>
                 </div>
                 <TrSourceLine tr={tr} tier={h.tier} />
+                {shareable(h) && (h.box.length > 0 || h.quran) && (
+                  <div className="cd-make-row">
+                    <MakeCardsButton testId="focus-cards" onClick={() => cards.share(() => listDeck(h, part, { lang, content, say, beside: tr, mark: t.badgeMT }))} />
+                    <ShareFailed show={cards.failed} />
+                  </div>
+                )}
               </article>
             )
           )}
@@ -523,6 +535,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
           <SheetBody h={h} part={part} notes={notes} />
         </FocusSheet>
       )}
+      {cards.sheet}
     </div>
   )
 }

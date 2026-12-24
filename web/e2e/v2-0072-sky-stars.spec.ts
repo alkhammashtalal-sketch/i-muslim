@@ -4,7 +4,7 @@ import { expect, test, type Locator, type Page } from '@playwright/test'
 import { namesRoute } from './names-stub'
 
 // The name card's sky (add-on 0072-add53, Talal's word of 31 October): the painting's starless lapis drawn once as cover
-// (/art/sky-lapis.png, never tiled, so no seam), and over it small sharp gold stars drawn in code (sky-stars.ts), none
+// (/art/lapis3x.webp, a seamless tile at 384 px), and over it small sharp gold stars drawn in code (sky-stars.ts), none
 // cut at an edge, none on the shamsa, the line or the listen button; no hard-edged box behind the text. Increased
 // contrast keeps its behaviour: the sky plain, no stars.
 //   npm run build:native && npx vite preview --port <p> & BASE_URL=http://localhost:<p> npx playwright test v2-0072-sky-stars --project=mobile
@@ -90,16 +90,16 @@ const CASES = [
 ] as const
 
 for (const [label, url] of CASES)
-  test(`${label}: the painting's lapis once as cover, the stars whole and off the text`, async ({ page }) => {
+  test(`${label}: the painting's lapis as its seamless tile, the stars whole and off the text`, async ({ page }) => {
     const card = await open(page, url, 2, '10:00')
     const head = card.locator('.nc-head')
     const bg = await head.evaluate((h) => {
       const s = getComputedStyle(h)
       return { image: s.backgroundImage, size: s.backgroundSize, repeat: s.backgroundRepeat }
     })
-    expect(bg.image).toContain('/art/sky-lapis.png')
-    expect(bg.size).toBe('cover')
-    expect(bg.repeat).toBe('no-repeat')
+    expect(bg.image).toContain('/art/lapis3x.webp')
+    expect(bg.size).toBe('384px')
+    expect(bg.repeat).toBe('repeat')
     checkStars(await geometry(head))
     // No box with a fill of its own behind the line or the listen button: their backgrounds are see-through.
     const fills = await head.locator('.nc-line, .nc-listen, .nc-line *').evaluateAll((xs) => xs.map((x) => getComputedStyle(x).backgroundColor))

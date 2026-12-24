@@ -1,0 +1,142 @@
+/* The five pieces of illumination (relay/w1/topics/all-pages-1224.md §1; pages.py), their drawing alone: it comes with the
+ * pieces' own file, so nothing here places a word or takes room on a page; the room is written in geometry.ts and set by
+ * the page itself (ArtKit.tsx). Decoration: no touch reaches them, no reader names them, and in forced colours they go
+ * and the words stand alone. Physical sides throughout: the pictures are the same in both directions. The golds are the
+ * art's own (its rules' mean). */
+.ilm {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+/* A picture on its way (picture.ts): its piece is not seen until it has come whole. */
+.ilm.is-coming {
+  visibility: hidden;
+}
+.ilm-divider {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* ── the headpiece ── */
+.ilm-head-art {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+/* ── the frame round a text ── */
+.ilm-frame-art {
+  --ilm-c: 96px;
+  --ilm-ch: 106px;
+  /* 22 of the picture's pixels, its two rules and what is between them */
+  --ilm-r: 7.05px;
+}
+.ilm-frame-art.is-small {
+  --ilm-c: 64px;
+  --ilm-ch: 71px;
+  --ilm-r: 4.7px;
+}
+.ilm-frame-art,
+.ilm-rules {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+.ilm-corner {
+  position: absolute;
+  width: var(--ilm-c);
+  height: var(--ilm-ch);
+}
+.ilm-corner.is-tr {
+  top: 0;
+  right: 0;
+}
+.ilm-corner.is-tl {
+  top: 0;
+  left: 0;
+  transform: scaleX(-1);
+}
+.ilm-corner.is-br {
+  bottom: 0;
+  right: 0;
+  transform: scaleY(-1);
+}
+.ilm-corner.is-bl {
+  bottom: 0;
+  left: 0;
+  transform: scale(-1, -1);
+}
+/* The corners' two rules carried from one to the next, 1 px under each corner. Each side is the art's own section, its 22
+ * pixels from the edge inward as the picture has them at the corner's end, so a rule meets its corner with no step. */
+.ilm-rules {
+  --h: rgba(82, 17, 0, 0.29) 2.3%, #cf956c 6.8%, #edc37e 11.4%, #debc69 15.9%, #dfbe6b 20.5%, #f2c883 25%, #d0966e 29.5%, rgba(77, 7, 1, 0.26) 34.1%, rgba(77, 7, 1, 0) 38.6%, rgba(136, 79, 55, 0) 70.5%, rgba(136, 79, 55, 0.63) 75%, #f8bc95 79.5%, #f8c48e 84.1%, #ca9268 88.6%, rgba(75, 4, 4, 0.34) 93.2%, rgba(75, 4, 4, 0) 97.7%;
+  --v: rgba(137, 85, 42, 0.72) 2.3%, #d09d69 6.8%, #bf9149 11.4%, #c29543 15.9%, #c69746 20.5%, #d5a063 25%, rgba(123, 60, 36, 0.66) 29.5%, rgba(123, 60, 36, 0) 34.1%, rgba(26, 1, 0, 0) 65.9%, rgba(26, 1, 0, 0.15) 70.5%, rgba(142, 105, 65, 0.96) 75%, #ca9c65 79.5%, #cb9a63 84.1%, rgba(107, 69, 23, 0.71) 88.6%, rgba(107, 69, 23, 0) 93.2%;
+  background-image: linear-gradient(to bottom, var(--h)), linear-gradient(to top, var(--h)), linear-gradient(to left, var(--v)), linear-gradient(to right, var(--v));
+  background-repeat: no-repeat;
+  background-position:
+    center top,
+    center bottom,
+    right center,
+    left center;
+  background-size:
+    calc(100% - 2 * var(--ilm-c) + 2px) var(--ilm-r),
+    calc(100% - 2 * var(--ilm-c) + 2px) var(--ilm-r),
+    var(--ilm-r) calc(100% - 2 * var(--ilm-ch) + 2px),
+    var(--ilm-r) calc(100% - 2 * var(--ilm-ch) + 2px);
+}
+
+/* ── the ring ── */
+.ilm-ring-art {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── the star ── */
+.ilm-star-art,
+.ilm-star-mini {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.ilm-star-art {
+  fill: rgba(255, 253, 246, 0.6);
+  stroke: #b8913f;
+}
+.ilm-star-art.is-now {
+  fill: #1e3a6b;
+  stroke: #1e3a6b;
+}
+.ilm-star-mini path {
+  fill: #b8913f;
+}
+.ilm-star-mini circle {
+  fill: var(--bg, #f4efe5);
+}
+[data-light='night'] .ilm-star-art {
+  fill: rgba(255, 255, 255, 0.04);
+  stroke: #cdae72;
+}
+[data-light='night'] .ilm-star-art.is-now {
+  fill: #cdae72;
+}
+[data-light='night'] .ilm-star-mini path {
+  fill: #cdae72;
+}
+[data-light='night'] .ilm-star-mini circle {
+  fill: #0f1f45;
+}
+
+@media (forced-colors: active) {
+  .ilm {
+    display: none;
+  }
+}

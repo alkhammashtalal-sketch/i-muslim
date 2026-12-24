@@ -52,7 +52,7 @@ function SalafPageBefore() {
       ) : null}
       {card ? (
         <div lang="ar" dir="rtl" data-testid="salaf-page">
-          <SalafCardView card={card} onShare={() => setSharing(true)} onCards={() => setCards(true)} />
+          <SalafCardView page card={card} onShare={() => setSharing(true)} onCards={() => setCards(true)} />
           <SalafShareSheet open={sharing} onClose={() => setSharing(false)} card={card} day={day} />
           <CardsSheet open={cards} onClose={() => setCards(false)} deck={deck} />
         </div>

@@ -52,11 +52,13 @@ describe('its words, in the 32 languages', () => {
     expect(HOME_CARDS.ar.shareTitle).toBe('شاركهم الأجر')
     expect(HOME_CARDS.ar.shareSub).toBe('شارك الخير مع من تحب')
     expect(HOME_CARDS.ar.shareApp).toBe('شارك تطبيق مسلم')
-    expect(CARDS.ar.make).toBe('شارك العلم')
+    // one name for the button everywhere (all-pages-1224 §3, 24 Dec); the sheet keeps «شارك العلم»
+    expect(CARDS.ar.make).toBe('شارك كبطاقة')
+    expect(CARDS.ar.sheetTitle).toBe('شارك العلم')
     expect(HOME_CARDS.en.shareTitle).toBe('Share the reward')
     expect(HOME_CARDS.en.shareSub).toBe('Share what is good with those you love')
     expect(HOME_CARDS.en.shareApp).toBe('Share the Muslim app')
-    expect(CARDS.en.make).toBe('Share knowledge')
+    expect(CARDS.en.make).toBe('Share as a card')
   })
 
   it('every language has each word, its own, with no exclamation mark, no letter i, and no Latin in a script that is not Latin', () => {

@@ -16,7 +16,7 @@
 .mh-page.is-paper {
   margin: 0 -10px;
   padding-bottom: 8px;
-  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
+  background: #f1e6cc url('/art/paper3x.webp') 0 0 / 320px;
   color: #2a1e14;
 }
 .mh-page .sr-only {
@@ -99,7 +99,7 @@
   position: relative;
   overflow: hidden;
   /* above the board's 50 px for «مسلم»: the lapis, when the safe area asks for more room */
-  background: #16295a url('/art/sky-lapis.png') center top / cover;
+  background: #16295a url('/art/lapis3x.webp') center top / 384px;
 }
 .mh-hero-in {
   position: absolute;
@@ -366,7 +366,7 @@
   height: calc(30px * var(--s, 1));
   margin-top: calc(-8px * var(--s, 1));
   z-index: 2;
-  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
+  background: #f1e6cc url('/art/paper3x.webp') 0 0 / 320px;
 }
 /* Decision 432 (3): the halves' outer frame sides sit 2 px past the screen's edges (off screen by design), which gave
  * the phone page 2 px of sideways scroll. The row now clips them at its own sides: it is 1.5 px taller each way so the
@@ -847,7 +847,7 @@
   padding: 0;
   border-radius: 50%;
   border: 0;
-  background: #16295a url('/art/sky-lapis.png') center / cover;
+  background: #16295a url('/art/lapis3x.webp') center / 384px;
   box-shadow: inset 0 0 0 1.2px #e2c27c;
   color: #f4ead2;
   font-size: 0;
@@ -1495,6 +1495,6 @@
 }
 /* on paper, the paper under the scroll too, for the bounce past the page's ends */
 :root[data-home-base='paper'] .has-v2-nav .scroll.is-home {
-  background: #f1e6cc url('/art/paper.png') 0 0 / 320px;
+  background: #f1e6cc url('/art/paper3x.webp') 0 0 / 320px;
 }
 

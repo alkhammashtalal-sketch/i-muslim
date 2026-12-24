@@ -1566,7 +1566,7 @@
   "askThis": "ചോദിക്കുക: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "അറിവ് പങ്കിടുക",
+  "make": "കാർഡായി പങ്കിടുക",
   "sheetTitle": "അറിവ് പങ്കിടുക",
   "sheetSub": "പ്രചരിപ്പിക്കുക",
   "sections": "ഭാഗങ്ങൾ",

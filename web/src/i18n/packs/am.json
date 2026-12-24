@@ -1558,7 +1558,7 @@
   "askThis": "ይጠይቁ፦ {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "እውቀትን አጋራ",
+  "make": "እንደ ካርድ አጋራ",
   "sheetTitle": "እውቀትን አጋራ",
   "sheetSub": "አሰራጨው",
   "sections": "ክፍሎች",
