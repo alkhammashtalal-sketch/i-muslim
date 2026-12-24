@@ -108,10 +108,14 @@ export async function situationDeck(sit: Situation, step: MawaqifStep, ctx: Shar
   const c = await withSay(ctx)
   const it = step.item
   const card = situationCard(sit, step, c)
-  // the hadith read as «الحديث كاملًا» reads it: a recitation's own, and outside Arabic that of a dhikr with no meaning in
-  // the reader's language (or an action, whose page has none), for HadeethEnc's own human translation of it
-  const h = it.kind === 'quran' || (c.lang !== 'ar' && (!card.meaning || card.none)) ? await getHadith(it.hadith, c.content) : null
-  // a recitation whose hadith did not arrive, or came with no grade: no set (its ayat alone would say nothing of it)
-  if (it.kind === 'quran') return h?.grade ? deckOf({ ...card, evidence: h }, it.quran, it.quranLinks, c) : null
+  // a recitation's own hadith, read as «الحديث كاملًا» reads it; where it did not arrive, or came with no grade, no set (its
+  // ayat alone would say nothing of it)
+  if (it.kind === 'quran') {
+    const evidence = await getHadith(it.hadith, c.content)
+    return evidence?.grade ? deckOf({ ...card, evidence }, it.quran, it.quranLinks, c) : null
+  }
+  // outside Arabic, HadeethEnc's own human translation of the hadith of a dhikr with no meaning in the reader's language
+  // (or of an action, whose page has none); not waited for long: the set is made with the page's line without it
+  const h = c.lang !== 'ar' && (!card.meaning || card.none) ? await Promise.race([getHadith(it.hadith, c.content), new Promise<null>((ok) => setTimeout(() => ok(null), 4000))]) : null
   return deckOf({ ...card, hadithTr: h?.translation ?? null }, it.quran, it.quranLinks, c)
 }
