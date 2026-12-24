@@ -190,6 +190,10 @@
   width: 13px;
   height: 13px;
 }
+/* a number alone in its circle (num.tsx): a box, so that it moves */
+.ik-num {
+  display: block;
+}
 .ik-star {
   position: relative;
   display: inline-flex;

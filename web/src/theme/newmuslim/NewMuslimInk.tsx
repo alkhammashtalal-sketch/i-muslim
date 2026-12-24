@@ -34,7 +34,7 @@ import { openToday } from '../../v2/daily/Screen'
 import { TODAY } from '../../v2/daily/strings-today'
 import { focusAskSoon } from '../../v2/home/focus-ask'
 import { contentDir } from '../../v2/lang/served'
-import { InkBell, InkBook, InkButton, InkChevron, InkChip, InkChips, InkFrame, InkHeadpiece, InkLink, InkList, InkOut, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkSwitch, InkTick } from '../kit'
+import { InkBell, InkBook, InkButton, InkChevron, InkChip, InkChips, InkFrame, InkHeadpiece, InkLink, InkList, InkNum, InkOut, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkSwitch, InkTick } from '../kit'
 import { NM_FRAMES } from './frames'
 import { Listen, ListenNotes } from './listen'
 import '../../v2/daily/today.css'
@@ -303,7 +303,7 @@ function Road({ lang }: { lang: Lang }) {
         <li key={s.id} className={`ni-st is-${states[i]}`}>
           <a className="ni-st-a ik-tap" href={nmStepPath(s.id)} onClick={go(nmStepPath(s.id))} data-step={s.id} data-state={states[i]} aria-current={states[i] === 'here' ? 'step' : undefined}>
             <span className="ni-md" aria-hidden="true">
-              {states[i] === 'open' ? <InkTick size={14} /> : num(i + 1, lang)}
+              {states[i] === 'open' ? <InkTick size={14} /> : <InkNum>{num(i + 1, lang)}</InkNum>}
             </span>
             <span className="ni-st-t">
               <span className="ni-st-h">

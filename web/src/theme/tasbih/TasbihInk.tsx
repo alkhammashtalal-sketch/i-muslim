@@ -30,7 +30,7 @@ import { InkDraw } from '../../v2/in-style'
 import { TASBIH_PREMIUM_TEXT } from '../../v2/polish/tasbih/strings-tasbih-premium'
 import TasbihPremium, { type TasbihView } from '../../v2/polish/tasbih/TasbihPremium'
 import { DOTS, dotCurrent, dotsFilled, focusCounts, nextLimit, stepState } from '../../v2/polish/tasbih/tasbih-premium-model'
-import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, KIT_FRAMES } from '../kit'
+import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkNum, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, KIT_FRAMES } from '../kit'
 import { TASBIH_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './tasbih-ink.css'
@@ -145,7 +145,7 @@ function Steps({ v, mini = false }: { v: TasbihView; mini?: boolean }) {
               <path d="M5.5 12.5l4 4 9-9" strokeWidth="2" />
             </Icon>
           ) : (
-            <span>{num(state === 'cur' ? v.st.n : x.count)}</span>
+            <InkNum>{num(state === 'cur' ? v.st.n : x.count)}</InkNum>
           )}
         </span>
         <span className="sb-sw" lang="ar" dir="rtl">
