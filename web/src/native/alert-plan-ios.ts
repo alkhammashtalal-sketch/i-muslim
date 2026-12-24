@@ -8,10 +8,12 @@
 // and still brings a tap to the page. Android is untouched: its alerts keep the plugin's own path (notify.ts).
 import { registerPlugin } from '@capacitor/core'
 import type { LocalNotificationsPlugin } from '@capacitor/local-notifications'
+import type { MoonNative } from './fasting-moon'
 import type { NotifyApi } from './notify'
 
 type Plugin = {
-  apply(o: { notifications: Record<string, unknown>[] }): Promise<{ added: number; removed: number; kept: number; dropped: number; migrated: number; silenced: number; refused: number }>
+  /** `moon`: the fasting alerts that follow the server's Hijri offset (fasting-moon.ts), kept with the plan. */
+  apply(o: { notifications: Record<string, unknown>[]; moon?: MoonNative }): Promise<{ added: number; removed: number; kept: number; dropped: number; migrated: number; silenced: number; refused: number }>
   /** «انسخ السجل» (the alert log, point 7): its text, on the device only, and how many alerts it holds. */
   log(): Promise<{ text: string; count: number }>
   /** Release safety (ج)4: the alerts the system delivered more than two minutes after their time (numbers only). */

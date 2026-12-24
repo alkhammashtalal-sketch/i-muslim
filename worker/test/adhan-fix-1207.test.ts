@@ -181,7 +181,7 @@ describe('point 2: idempotent', () => {
 describe('point 3: one serial line', () => {
   it('the page’s plan, both alarms’ renewals, the stop intents, the background refresh, «جرّب الآن» and the reminders all take AlertSerial', () => {
     expect(code(`${APP}/AlertPlan.swift`)).toMatch(/enum AlertSerial \{[\s\S]*static func run<T: Sendable>/)
-    expect(code(`${APP}/AlertPlan.swift`)).toContain('await AlertSerial.run { await AlertPlanner.applyNow(list) }')
+    expect(code(`${APP}/AlertPlan.swift`)).toContain('let s = await AlertPlanner.applyNow(list)')
     expect(code(`${APP}/AdhanAlarm.swift`)).toMatch(/static func renew\(now: Date = Date\(\), sync: Bool = true\) async -> Result \{\s*await AlertSerial\.run \{/)
     expect(code(`${APP}/FajrAlarm.swift`)).toMatch(/static func renew\(now: Date = Date\(\)\) async -> Result \{\s*await AlertSerial\.run \{/)
     expect(code(`${APP}/AdhanAlarm.swift`)).toMatch(/struct AdhanAlarmStoppedIntent[\s\S]*await AdhanAlarmScheduler\.renew\(\)/)

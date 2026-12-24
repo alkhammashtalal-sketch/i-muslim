@@ -300,6 +300,46 @@ enum AlertPlanner {
         return Stats(added: added.count, removed: ch.remove.count, kept: ch.kept, migrated: ch.migrated, silenced: ch.silenced, restored: ch.restored)
     }
 
+    /// The fasting alerts by the Hijri offset in force (web/src/native/fasting-moon.ts; SuhoorPlanCore.moonPlan): after the
+    /// page's plan, and after each background read of the offset. Call through AlertSerial only.
+    @MainActor
+    static func moonNow(now: Date = Date()) async {
+        guard let moon = SuhoorPlanCore.loadMoon() else { return }
+        let saved = SuhoorPlanCore.load()
+        let global = SuhoorPlanCore.currentGlobal(saved)
+        let pending = await center.pendingNotificationRequests().map(item)
+        let ch = SuhoorPlanCore.moonPlan(moon, pending: pending.map { SuhoorPlanCore.MoonPending(id: $0.id, at: $0.at, kind: $0.kind) }, global: global,
+                                         readAt: SuhoorPlanCore.currentGlobalAt(), ramadanOn: SuhoorPlanCore.currentRamadanOn(saved), now: now.timeIntervalSince1970 * 1000,
+                                         keep: AlertPlanCore.prayers.union(["sunrise", "suhoor"]))
+        if !ch.remove.isEmpty { center.removePendingNotificationRequests(withIdentifiers: ch.remove) }
+        var added: [(AlertPlanCore.Add, String, String?)] = []
+        for i in ch.add {
+            guard let d = i.json.data(using: .utf8), let o = try? JSONSerialization.jsonObject(with: d) as? [String: Any],
+                  let js = JSTypes.coerceDictionaryToJSObject(o), let w = wanted(js), let at = w.item.at else { continue }
+            do {
+                try await center.add(request(id: w.item.id, content: w.content, at: at, audible: w.item.audible, follows: false, clip: nil))
+                added.append((AlertPlanCore.Add(id: w.item.id, at: at, audible: w.item.audible, wanted: false), w.item.kind, w.day))
+            } catch {
+                AlertLogStore.event("moon add failed id=\(i.id) \(error)")
+            }
+        }
+        logPlanned(added)
+        if !ch.remove.isEmpty || !added.isEmpty { AlertLogStore.event("moon offset=\(global.map(String.init) ?? "none") removed=\(ch.remove.count) added=\(added.count)") }
+    }
+
+    /// The page's list (apply's `moon`), its notifications kept as JSON.
+    static func moon(_ o: JSObject?) -> SuhoorPlanCore.Moon? {
+        guard let o = o, let list = o["items"] as? [Any] else { return nil }
+        let items = list.compactMap { v -> SuhoorPlanCore.MoonItem? in
+            guard let i = v as? [String: Any], let id = number(i["id"]), let at = number(i["at"]), let kind = i["kind"] as? String, let globals = i["globals"] as? [Any],
+                  let n = i["notification"] as? [String: Any], let p = plist(n.filter { $0.key != "schedule" }), JSONSerialization.isValidJSONObject(p),
+                  let d = try? JSONSerialization.data(withJSONObject: p, options: [.sortedKeys]), let json = String(data: d, encoding: .utf8) else { return nil }
+            return SuhoorPlanCore.MoonItem(id: String(Int(id)), at: at, kind: kind, globals: globals.compactMap { number($0).map { Int($0) } }, needs: number(i["needs"]),
+                                           ramadan: (i["ramadan"] as? Bool) == true ? true : nil, json: json)
+        }
+        return SuhoorPlanCore.Moon(hijriUrl: SuhoorPlanCore.webAddress(o["hijriUrl"] as? String), items: items)
+    }
+
     /// One write of the log for everything just added: its time and when it was scheduled.
     static func logPlanned(_ added: [(AlertPlanCore.Add, String, String?)]) {
         guard !added.isEmpty else { return }
@@ -359,8 +399,19 @@ public class AlertPlanPlugin: CAPPlugin, CAPBridgedPlugin {
         let raw = call.getArray("notifications", JSObject.self) ?? []
         let list = raw.compactMap(AlertPlanner.wanted)
         let refused = raw.count - list.count
+        // The fasting alerts that follow the server's Hijri offset (fasting-moon.ts), kept with this plan; the fresher of
+        // the page's offset and this side's own read then decides.
+        let given = call.getObject("moon")
+        let moon = AlertPlanner.moon(given)
         Task { @MainActor in
-            let s = await AlertSerial.run { await AlertPlanner.applyNow(list) }
+            let s = await AlertSerial.run {
+                SuhoorPlanCore.saveMoon(moon)
+                if let m = given { SuhoorPlanCore.keepGlobal(AlertPlanner.number(m["global"]).map { Int($0) }, at: AlertPlanner.number(m["globalAt"])) }
+                let s = await AlertPlanner.applyNow(list)
+                await AlertPlanner.moonNow()
+                return s
+            }
+            if moon != nil { MuslimBackground.schedule() }
             if refused > 0 { AlertLogStore.event("apply refused=\(refused) (no id or extra.at)") }
             call.resolve(["added": s.added, "removed": s.removed, "kept": s.kept, "dropped": s.dropped, "migrated": s.migrated, "silenced": s.silenced, "refused": refused])
         }

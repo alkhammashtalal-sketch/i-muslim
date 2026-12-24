@@ -285,7 +285,9 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
 /// address the page gave, ten seconds at most; kept only when the answer is well formed, else the last value stands.
 enum SuhoorGlobalOffset {
     static func refresh() async {
-        guard let s = SuhoorPlanCore.load(), s.on, let str = s.hijriUrl, let url = URL(string: str) else { return }
+        let s = SuhoorPlanCore.load()
+        // while the suhoor is on, or any fasting alert follows the offset (web/src/native/fasting-moon.ts)
+        guard let str = (s?.on == true ? s?.hijriUrl : nil) ?? SuhoorPlanCore.loadMoon()?.hijriUrl, let url = URL(string: str) else { return }
         var r = URLRequest(url: url, cachePolicy: .reloadIgnoringLocalCacheData, timeoutInterval: 10)
         r.httpMethod = "GET"
         guard let (data, res) = try? await URLSession.shared.data(for: r), (res as? HTTPURLResponse)?.statusCode == 200,
@@ -310,6 +312,7 @@ enum SuhoorGlobalOffset {
             let ids = SuhoorPlanCore.dropRamadan(pending, on: on)
             if !ids.isEmpty { UNUserNotificationCenter.current().removePendingNotificationRequests(withIdentifiers: ids) }
         }
+        await AlertSerial.run { await AlertPlanner.moonNow() }
     }
 }
 

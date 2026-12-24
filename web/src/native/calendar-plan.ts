@@ -13,7 +13,7 @@
 import { addDays, alertId, DAY_SLOTS, IOS_PENDING_LIMIT, planAlerts, type PlanInput, type PlannedAlert } from './bells'
 import { isBell } from './goal-budget'
 import { dayTimes, ymdIn } from '../daily/prayer'
-import { anyExtraOn, intendedReminder, remindersOfDay, seasonsOnly, withoutSeasons, SEASON_KIND } from './reminders'
+import { anyExtraOn, hijriOf, intendedReminder, remindersOfDay, seasonsOnly, withoutSeasons, SEASON_KIND } from './reminders'
 import { anyEventAlert, eventAlertsOfDay, type MyEvents } from './my-calendar'
 import { SEASON_REMINDER_TEXT } from './season-reminder-strings'
 import type { SuhoorAlert } from './suhoor'
@@ -52,7 +52,8 @@ export function calendarAlerts(input: PlanInput, cal: CalendarInput): PlannedAle
         const planned = base && anyExtraOn(base) ? remindersOfDay(day, t, base, input.lang, offset, input.reminderHadiths) : []
         if (![...said, ...planned].some((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === SEASON_KIND)) {
           const r = intendedReminder(day, t, input.extra, input.lang, offset, intended, SEASON_REMINDER_TEXT)
-          if (r && r.at > now) out.push({ id: alertId(day, r.kind), ...r })
+          // never of a day of Ramadan: it was intended before the month was announced (fasting-moon.ts)
+          if (r && r.at > now && hijriOf(addDays(day, 1), offset)?.month !== 9) out.push({ id: alertId(day, r.kind), ...r })
         }
       }
       if (events) for (const a of eventAlertsOfDay(day, input.place.timeZone, events, offset, cal.eventWords!)) if (a.at > now) out.push(a)

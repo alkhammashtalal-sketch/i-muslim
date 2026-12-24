@@ -9,8 +9,9 @@ import WidgetKit
 // launch sequence»). It sets the next days' alarms again and ends a countdown whose prayer has come. Its time is the
 // system's: «the system doesn't guarantee launching the task at the specified date, but only that it won't begin sooner»
 // (BGTaskRequest.earliestBeginDate), so the same work runs at every open and whenever the app writes its widgets' data.
-// No network, no server, but one small read while «منبّه السحور» is on: the server's Hijri offset (/api/config/hijri),
-// so the first and last suhoor follow the Supreme Court's announcement on a night the app is not opened (Ramadan 1.4.0).
+// No network, no server, but one small read while «منبّه السحور» is on or a fasting alert depends on it: the server's
+// Hijri offset (/api/config/hijri), so the first and last suhoor (Ramadan 1.4.0) and the calls to fast (fasting-moon.ts)
+// follow the Supreme Court's announcement on a night the app is not opened.
 
 enum MuslimBackground {
     static let refreshID = "com.alkhammashtalal.imuslim.refresh"
@@ -117,6 +118,12 @@ enum MuslimBackground {
         if FajrAlarmConfig.load().on { needed = true }
         // «منبّه السحور» (Ramadan 1.4.0): its days ahead kept by the same refresh.
         if SuhoorPlanCore.load()?.on == true { needed = true }
+        // A fasting alert that follows the server's Hijri offset (fasting-moon.ts): the offset read again before it comes.
+        if let next = SuhoorPlanCore.moonRefreshAt(SuhoorPlanCore.loadMoon(), now: Date().timeIntervalSince1970 * 1000) {
+            let d = Date(timeIntervalSince1970: next / 1000)
+            earliest = min(earliest ?? Date().addingTimeInterval(12 * 3600), d)
+            needed = true
+        }
         // The goals' reminders kept for the days ahead (add-on 0072-add280 §4).
         if !GoalActionsCore.items(.standard).isEmpty || !GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey).isEmpty { needed = true }
         guard needed else { return }
