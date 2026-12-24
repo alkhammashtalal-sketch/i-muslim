@@ -50,7 +50,7 @@ const en = {
 }
 export type RamadanPartsText = typeof en
 
-const BASE: Record<BaseLang, RamadanPartsText> = {
+const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
   en,
   ar: {
     iftarTitle: 'عند الإفطار',
@@ -395,7 +395,7 @@ const BASE: Record<BaseLang, RamadanPartsText> = {
     globalNote: 'साथ में सुप्रीम कोर्ट की घोषणा के बाद का सामान्य समायोजन: {n}',
   },
 }
-export const RAMADAN_PARTS = withPacks('web/src/v2/daily/ramadan/parts/strings.ts#RAMADAN_PARTS', BASE)
+export const RAMADAN_PARTS = withPacks('web/src/v2/daily/ramadan/parts/strings.ts#RAMADAN_PARTS', RAMADAN_PARTS_BASE)
 
 /** The counts of the khatma sheet as Arabic says them («ختمة»، feminine); the other languages write the number. */
 export const COUNT_AR = ['واحدة', 'اثنتان', 'ثلاث'] as const
