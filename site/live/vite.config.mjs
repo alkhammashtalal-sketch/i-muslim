@@ -8,8 +8,8 @@ const here = path.dirname(fileURLToPath(import.meta.url))
 export default {
   root: here,
   publicDir: false,
-  // corner-fit.ts's hook and the app's interface languages stay out (stubs/, each explained there).
-  resolve: { alias: [{ find: /^react$/, replacement: path.join(here, 'stubs/react.ts') }, { find: /^(\.\.\/)+i18n$/, replacement: path.join(here, 'stubs/i18n.ts') }] },
+  // corner-fit.ts's hook, the app's interface languages and the reciters' list stay out (stubs/, each explained there).
+  resolve: { alias: [{ find: /^react$/, replacement: path.join(here, 'stubs/react.ts') }, { find: /^(\.\.\/)+i18n$/, replacement: path.join(here, 'stubs/i18n.ts') }, { find: /^(\.\.\/)+config\/recitation-more\.json$/, replacement: path.join(here, 'stubs/recitation-more.json') }] },
   logLevel: 'warn',
   build: {
     outDir: path.join(here, '../public/assets'),
