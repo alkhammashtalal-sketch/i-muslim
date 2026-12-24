@@ -24,7 +24,7 @@ import { isNative } from '../../../native/platform'
 import { LockCountdown } from '../../../native/LockCountdown'
 import { WIDGET_STRINGS } from '../../../native/widget-strings'
 import { writtenInLatin } from '../../../../../shared/langs'
-import { countSepOf } from '../../daily/arabic-marks'
+import { countSepOf } from '../../../i18n/digits'
 import { useDaySky } from '../../daily/day-clock'
 import { duration, fill, gregorianText, hijriWritten, num } from '../../daily/format'
 import { useHijriOffset } from '../../daily/hijri-offset'
@@ -212,7 +212,7 @@ function NextSky({ v, rtl }: { v: TimesView; rtl: boolean }) {
   const sky = heroSky(v.now, daySky.state, state.today, tomorrow, state.next.name)
   const name = sunanRowName(state.next.name, s.prayers[state.next.name], lang, v.friday)
   // The time and «in …», two numbers: between them the Arabic comma beside the Arabic script's digits, «·» beside others
-  // (arabic-marks.ts countSepOf; a drawn star stood there, and read as a plus: the council of 24 Dec, item 2)
+  // (i18n/digits.ts countSepOf; a drawn star stood there, and read as a plus: the council of 24 Dec, item 2)
   const line = { at: v.t(state.next.at), until: fill(s.inDuration, { d: duration(state.next.at.getTime() - v.now.getTime(), lang, s) }), sep: countSepOf(lang) }
   return <HeroSky sky={sky} rtl={rtl} label={s.nextPrayer} name={name} line={line} />
 }

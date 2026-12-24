@@ -40,7 +40,7 @@ import { Badge, CardBody, CardButton, FoldButton, HeadRow, OpenMark, Pill, useOn
 import { countLine, foldedHadith, wholeAyah } from './wcard/wcard-model'
 import { glimpse } from './yourday/glimpse'
 import { HOME_CARDS } from './yourday/strings'
-import { countSepOf } from '../daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import { isWeak } from '../hadith/api'
 import './home.css'
 

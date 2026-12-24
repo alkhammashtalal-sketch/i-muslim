@@ -33,8 +33,8 @@ import { Screen } from './Screen'
 import { loadGlobalOffset, loadHijriOffset } from './store'
 import { OffsetChoices } from './HijriAdjust'
 import { TODAY } from './strings-today'
-import { countSepOf } from './arabic-marks'
 import { courtLine } from './court-line'
+import { countSepOf } from '../../i18n/digits'
 
 const DAY = 86_400_000
 

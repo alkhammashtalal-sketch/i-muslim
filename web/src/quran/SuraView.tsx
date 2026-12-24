@@ -37,7 +37,7 @@ import { AboutSheet, MasahifSheet, TajweedSheet } from './mushaf/MushafSheets'
 import { IcMushaf, IcQiraat } from './mushaf/icons'
 import { QIRAAT } from './qiraat-strings'
 import { ayahPopup } from './ayah-popup'
-import { countSepOf } from '../v2/daily/arabic-marks'
+import { countSepOf } from '../i18n/digits'
 
 // «القراءات» (add-on 0072-add160 §ب2): its sheets and data load when the button is first pressed.
 const QiraatSheets = lazy(() => import('./QiraatSheets'))

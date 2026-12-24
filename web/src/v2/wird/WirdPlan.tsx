@@ -22,7 +22,7 @@ import { addDays, DEFAULT_AFTER, finishDay, isPaused, LINE_CHOICES, localDay, ma
 import { planStore } from './stores'
 import { WIRD } from './strings'
 import { WIRD_PLAN, type WirdPlanStrings } from './strings-plan'
-import { countSepOf } from '../daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import './wird.css'
 
 export const at = (day: string) => new Date(`${day}T12:00:00`)

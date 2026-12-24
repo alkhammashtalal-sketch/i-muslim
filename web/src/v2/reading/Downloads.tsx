@@ -29,7 +29,7 @@ import { ReciterAvatar } from './ReciterAvatar'
 import { PageHead } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { DISPLAY } from './display-strings'
-import { countsApart } from '../daily/arabic-marks'
+import { countsApart } from '../../i18n/digits'
 import './downloads.css'
 import './display.css'
 

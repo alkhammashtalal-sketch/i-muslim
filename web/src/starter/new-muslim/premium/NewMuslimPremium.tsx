@@ -46,6 +46,7 @@ import { makeStepDeck } from '../share-step'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from '../texts'
 import { dayDots, dayItems, dayName, hereStep, listenShown, stepLine, stepLinks, stepStates, type NmItem } from './nm-premium-model'
 import { loadRemind, saveRemind, useRemind, type NmRemind } from './nm-remind-prefs'
+import { countsApart } from '../../../i18n/digits'
 import { NM_PREMIUM } from './strings-nm-premium'
 import hero from './art/nm_hero.jpg'
 import '../../starter.css'
@@ -177,7 +178,7 @@ function Remind({ lang, paused }: { lang: Lang; paused: boolean }) {
         </span>
         <span className="nmp-rem-t">
           <b id="nmp-rem-h">{P.remind}</b>
-          <i>{paused ? P.remindPaused : `${when} · ${P.noPaused}`}</i>
+          <i>{paused ? P.remindPaused : countsApart(`${when} · ${P.noPaused}`, lang)}</i>
         </span>
         <button
           type="button"

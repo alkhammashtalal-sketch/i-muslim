@@ -36,7 +36,7 @@ import { stopSample } from './sample'
 import { RECITERS_PREMIUM_TEXT, totalLabel } from './strings-reciters-premium'
 import { setWifiOnly, useWifiPref } from './wifi-only'
 import empty from './art/rc_empty.jpg'
-import { countsApart, countSepOf } from '../../daily/arabic-marks'
+import { countSepOf, countsApart } from '../../../i18n/digits'
 import '../../reading/downloads.css'
 import './reciters-premium.css'
 

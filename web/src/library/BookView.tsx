@@ -7,7 +7,7 @@ import { ReaderLink } from '../quran/QuranIndex'
 import { getBook } from './api'
 import { isShurutPassage } from '../trust/shurut'
 import { ShurutNote } from '../trust/ShurutNote'
-import { countsApart } from '../v2/daily/arabic-marks'
+import { countsApart } from '../i18n/digits'
 
 type Props = {
   book: string

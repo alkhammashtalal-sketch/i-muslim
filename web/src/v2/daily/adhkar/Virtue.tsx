@@ -21,7 +21,7 @@ import type { AdhkarItem, AdhkarPart } from './adhkar-model'
 export type TimeKey = AdhkarPart | 'sleep' | 'waking'
 import { VIRTUE_TEXT } from './strings-virtue'
 import './virtue.css'
-import { countSepOf } from '../arabic-marks'
+import { countSepOf } from '../../../i18n/digits'
 
 type Words = { id: string; words: string[]; grade: string; attribution: string; url: string; version?: string | null }
 export type Virtue = {

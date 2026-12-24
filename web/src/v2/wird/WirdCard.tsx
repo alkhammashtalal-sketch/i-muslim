@@ -18,7 +18,7 @@ import { FIVE, type Five } from '../../daily/prayed'
 import { isPaused, localDay, todayPortion, type Part, type Pos } from './model'
 import { planStore } from './stores'
 import { WIRD } from './strings'
-import { countSepOf } from '../daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import './wird.css'
 
 type Row = { part: Part; after: Five; title: string; line: string; done?: boolean; go: () => void }

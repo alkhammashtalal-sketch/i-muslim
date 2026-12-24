@@ -46,7 +46,7 @@ import jumuaReady from './jumua-ready.json'
 import hero from './art/ms_hero.jpg'
 import heroNight from './art/ms_hero_night.jpg'
 import { MP_FRAMES, MP_WHOLE } from './frames'
-import { countSepOf } from '../../daily/arabic-marks'
+import { countSepOf } from '../../../i18n/digits'
 import '../mawaqif/mawaqif-premium.css'
 import './mosques-premium.css'
 

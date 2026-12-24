@@ -8,7 +8,7 @@ import { pageOf } from './meta'
 import { removeBookmark, useReading } from './store'
 import { PageHead, Tabs, useReadingStrings, whenLabel } from './ui'
 import { isolate, useSuras } from './useSuraNames'
-import { countSepOf } from '../daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 /** «محفوظاتي» (reply 0032 C-2 and C-3, boards SavedAfter and NotesAfter): bookmarks and notes, on this device only;
  *  pressing one returns to its ayah. */

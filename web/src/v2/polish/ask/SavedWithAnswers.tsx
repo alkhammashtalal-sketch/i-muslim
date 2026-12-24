@@ -10,7 +10,7 @@ import { PageHead, Tabs, useReadingStrings, whenLabel } from '../../reading/ui'
 import { isolate, useSuras } from '../../reading/useSuraNames'
 import SavedAnswers, { useAnswersLabel } from './SavedAnswers'
 import { takeSavedAnswers } from './ask-store'
-import { countSepOf } from '../../daily/arabic-marks'
+import { countSepOf } from '../../../i18n/digits'
 
 // «محفوظاتي» with a third tab «الإجابات» (relay/w1/topics/ask-premium.md B19 item أ), read only in a build with
 // VITE_POLISH_ASK=on (quran/Quran.tsx loads it lazily behind the switch; off, v2/reading/Saved.tsx as it was). The page is
