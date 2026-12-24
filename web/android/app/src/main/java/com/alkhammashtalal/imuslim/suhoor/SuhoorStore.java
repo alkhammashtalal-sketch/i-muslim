@@ -4,6 +4,7 @@ import android.app.AlarmManager;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
+import android.app.usage.UsageStatsManager;
 import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
@@ -19,8 +20,9 @@ import org.json.JSONObject;
  * «منبّه السحور» on Android (Ramadan 1.4.0; web/src/native/suhoor-device.ts, plugin «SuhoorAlarm»): what the page gave
  * (the days ahead and the words), kept on the phone so a restart, an update, the clock or the zone changing sets them
  * again (SuhoorReceiver), and the alarms of the next days: setAlarmClock with «Alarms & reminders» granted (the
- * goals' «منبّه», GoalStore.arm), otherwise an inexact alarm allowed while idle and the settings say so. Each alarm
- * starts SuhoorService, which rings on the alarm stream with «إيقاف» and «غفوة». The rules: SuhoorRules.
+ * goals' «منبّه», GoalStore.arm), otherwise an inexact alarm allowed while idle, set again as it comes near
+ * (SuhoorRules.nearAt), and the settings say so. Each alarm starts SuhoorService, which rings on the alarm stream with
+ * «إيقاف» and «غفوة»; an inexact one rings as a notification (SuhoorNote). The rules: SuhoorRules.
  */
 public final class SuhoorStore {
     static final String PREFS = "muslim.suhoor";
@@ -180,6 +182,18 @@ public final class SuhoorStore {
         return PendingIntent.getBroadcast(ctx, 0x53480000, i, flags | PendingIntent.FLAG_IMMUTABLE);
     }
 
+    static PendingIntent nearIntent(Context ctx, long at, int flags) {
+        Intent i = new Intent(ctx, SuhoorReceiver.class).setAction(SuhoorReceiver.ACTION_NEAR).putExtra("at", at);
+        return PendingIntent.getBroadcast(ctx, 0x53480000, i, flags | PendingIntent.FLAG_IMMUTABLE);
+    }
+
+    /** An app opened in the last day may have ten alarms an hour; one left longer, two or one (the system's «App standby
+     *  buckets»), and there the wakes before the alarm would take its own place. */
+    private static boolean mayWake(Context ctx) {
+        UsageStatsManager u = ctx.getSystemService(UsageStatsManager.class);
+        return u == null || u.getAppStandbyBucket() <= UsageStatsManager.STANDBY_BUCKET_WORKING_SET;
+    }
+
     static PendingIntent alarmIntent(Context ctx, int code, SuhoorRules.Slot s, boolean snooze, int flags) {
         Intent i = new Intent(ctx, SuhoorReceiver.class).setAction(SuhoorReceiver.ACTION_ALARM);
         if (s != null) {
@@ -214,23 +228,33 @@ public final class SuhoorStore {
         if (saved != null) keepGlobal(ctx, saved.has("global") ? saved.optInt("global") : SuhoorRules.NO_GLOBAL, saved.optLong("globalAt", -1));
         if (saved != null && saved.has("ramadanOn")) keepRamadanOn(ctx, saved.optBoolean("ramadanOn", true) ? 1 : 0, saved.optLong("globalAt", -1));
         long now = System.currentTimeMillis();
+        long first = -1;
         for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s))) {
             int code = SuhoorRules.code(slot.day, false);
             if (code == 0) continue;
             try {
                 set(ctx, am, slot.at, alarmIntent(ctx, code, slot, false, PendingIntent.FLAG_UPDATE_CURRENT));
                 set.put(code);
-                n++;
+                if (n++ == 0) first = slot.at;
             } catch (SecurityException | IllegalStateException e) {
                 // the grant withdrawn meanwhile, or the system's limit of alarms met: the rest wait for the next open
                 break;
             }
         }
+        // not exact: a wake as the next alarm comes near, which sets it again (SuhoorRules.nearAt)
+        PendingIntent was = nearIntent(ctx, 0, PendingIntent.FLAG_NO_CREATE);
+        if (was != null) am.cancel(was);
+        long near = first > 0 && !exact(ctx) && mayWake(ctx) ? SuhoorRules.nearAt(now, first) : -1;
         // the server's offset read again six hours before the next candidate day (an inexact alarm: no permission)
         PendingIntent old = refreshIntent(ctx, PendingIntent.FLAG_NO_CREATE);
         if (old != null) am.cancel(old);
         long refresh = SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now);
-        if (refresh > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, refresh, refreshIntent(ctx, PendingIntent.FLAG_UPDATE_CURRENT));
+        try {
+            if (near > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, near, nearIntent(ctx, first, PendingIntent.FLAG_UPDATE_CURRENT));
+            if (refresh > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, refresh, refreshIntent(ctx, PendingIntent.FLAG_UPDATE_CURRENT));
+        } catch (IllegalStateException e) {
+            // the system's limit of alarms met: the days above stand, and the next open sets these
+        }
         SharedPreferences.Editor e = sp.edit().putString("set", set.toString());
         if (saved != null) e.putString("saved", saved.toString());
         e.apply();
