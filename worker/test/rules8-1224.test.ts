@@ -118,7 +118,9 @@ describe('«ضوء الوقت» on the prayer times', () => {
 
   it('the backdrop covers the phone screen with its status area; by night the words off the cards in the paper’s colour; nothing moves', () => {
     const css = read('web/src/v2/daily/times-light.css')
-    expect(css).toMatch(/\.dt-light \{\s*position: fixed;\s*inset: 0;/)
+    // the screen under the status area and the home indicator (premium-empty.css .pe), the light held from the very top
+    expect(css).toMatch(/\.dt-screen\[data-light\] \{[^}]*margin-top: calc\(-1 \* env\(safe-area-inset-top\)\);[^}]*padding-top: env\(safe-area-inset-top\);/)
+    expect(css).toMatch(/\.dt-light \{\s*position: sticky;\s*top: calc\(-1 \* env\(safe-area-inset-top\)\);/)
     expect(css).toMatch(/\.dt-screen\[data-light='night'\] \{\s*--text: #f3ead6;/)
     expect(css).not.toMatch(/(transition|animation)[a-z-]*\s*:/)
     expect(css).not.toMatch(/:is\(|:where\(/)
