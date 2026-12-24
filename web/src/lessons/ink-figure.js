@@ -204,12 +204,12 @@ export const INK_LOOK = {
 const VERT = /* glsl */ `
 attribute vec4 aux;
 centroid varying vec3 vN; centroid varying vec3 vP; centroid varying float vW;
-varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
+varying vec3 vL; varying vec3 vM; varying vec4 vA; varying float vO; varying float vD;
 uniform vec4 uA[8]; uniform vec4 uB[8]; uniform float uG[8];
 void main() {
   vec4 w = modelMatrix * vec4(position, 1.0);
   vec3 N = normalize(mat3(modelMatrix) * normal);
-  vN = N; vP = w.xyz; vA = aux; vW = aux.w; vL = position;
+  vN = N; vP = w.xyz; vA = aux; vW = aux.w; vM = N; vL = position;
   float own = aux.z == 1.0 || aux.z == 5.0 ? 1.0 : aux.z == 2.0 || aux.z == 6.0 ? 2.0 : aux.z == 3.0 || aux.z == 7.0 ? 3.0 : 0.0;
   float open = 1.0;
   vD = 1.0;
@@ -230,7 +230,7 @@ void main() {
 const FRAG = /* glsl */ `
 precision highp float;
 centroid varying vec3 vN; centroid varying vec3 vP; centroid varying float vW;
-varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
+varying vec3 vL; varying vec3 vM; varying vec4 vA; varying float vO; varying float vD;
 uniform vec3 uLit, uCloth, uShade, uFold, uSkin, uSkinShade, uHair, uInk, uStone, uStoneShade;
 uniform sampler2D uNoise; uniform float opacity, uIn, uPer, uIhram;
 // a fold: soft on one side, closed on the other, between two places along the cloth
@@ -350,7 +350,7 @@ void main() {
   }
   // where a part turns away from us, its edge: as wide a line on the screen whatever the part's own roundness (metres);
   // on the robe, where a broad fold lies nearly flat to the view, none
-  float c = dot(N, V), turn = length(vec2(dFdx(c), dFdy(c)));
+  float c = dot(N, V), m = dot(normalize(vM), V), turn = length(vec2(dFdx(m), dFdy(m)));
   float round_ = kind < 0.5 || kind > 8.5 ? 0.15 : kind < 2.5 ? 0.056 : kind < 3.5 ? 0.1 : kind < 6.5 ? 0.03 : 0.09;
   float e = 1.0 - clamp(uIn / (round_ * uPer), 0.0, 0.14), c0 = sqrt(1.0 - e * e);
   float inner = (1.0 - smoothstep(c0 * 0.72, c0 * 1.25, c)) * step(vW, 1.5) * step(-0.35, c);
@@ -509,8 +509,10 @@ export function inkFigure(fig, opts = {}) {
     S.pos[i + 1] = y
     S.pos[i + 2] = z
   }
+  // under the cap no more of the head than its rim needs, as inside the robe no more of the legs than its hem: a surface that
+  // is hidden, where it stands edge on to the view, can show through in a point
   for (let r = 0; r < skull.rows; r++) {
-    const f = lerp(-88, 88, r / (skull.rows - 1)) * (Math.PI / 180), sy = Math.sin(f), cr = Math.cos(f), dn = Math.max(0, -sy)
+    const f = lerp(-88, ihram ? 88 : 38, r / (skull.rows - 1)) * (Math.PI / 180), sy = Math.sin(f), cr = Math.cos(f), dn = Math.max(0, -sy)
     const X = HEAD.x * (1 - 0.26 * dn ** 1.3), ZF = HEAD.z * (1 - 0.15 * dn ** 1.3), ZB = HEAD.back * (1 - 0.24 * dn), chin = HEAD.chin * dn * dn
     for (let k = 0; k <= skull.cols; k++) {
       const a = (k / skull.cols) * TAU, sa = Math.sin(a)
@@ -955,8 +957,8 @@ export function inkFigure(fig, opts = {}) {
     tmpA.copy(W).sub(S).normalize()
     tmpB.copy(h.pole).cross(tmpA).normalize()
     const s1 = small.s[1], s2 = small.s[2], from = s1 * 0.42
-    const on = bare ? 0 : (s2 - 0.09 - from) / (s2 + 0.022 - from)
-    tubeOf(g, bare ? from : s2 - 0.09, s2 + 0.022, bare ? 0.07 : 0.05, tmpB.x, tmpB.y, tmpB.z, (t) => { const r = read(ARM, lerp(on, 1, t), 1); return [r, r, r] })
+    const on = bare ? 0 : (s2 - 0.06 - from) / (s2 + 0.022 - from)
+    tubeOf(g, bare ? from : s2 - 0.06, s2 + 0.022, bare ? 0.07 : 0.05, tmpB.x, tmpB.y, tmpB.z, (t) => { const r = read(ARM, lerp(on, 1, t), 1); return [r, r, r] })
     // the palm, from before the wrist to the knuckles
     small.start()
     for (const m of [-0.02, 0.11]) small.add(W.x + d.x * m - h.n.x * 0.002, W.y + d.y * m - h.n.y * 0.002, W.z + d.z * m - h.n.z * 0.002)
@@ -971,7 +973,7 @@ export function inkFigure(fig, opts = {}) {
       tubeOf(digits[n][i], 0, small.s[small.n - 1] - 0.002, 0.013, h.n.x, h.n.y, h.n.z, (t) => { const r = lerp(R[i][0], R[i][1], t); return [r, r, r] }, R[i][1], -9, true)
     })
   }
-  function drawFoot(n, fr) {
+  function drawFoot(n, fr, bare) {
     const g = feetG[n], { A, B, f, s, u, heel } = fr
     const mx = A.x + f.x * 0.085 - u.x * 0.03, my = A.y + f.y * 0.085 - u.y * 0.03, mz = A.z + f.z * 0.085 - u.z * 0.03
     const N = g.body.rows
@@ -990,8 +992,8 @@ export function inkFigure(fig, opts = {}) {
     }
     skin.normals(g.body)
     const sh = fr.shin ?? u
-    small.start().add(A.x + sh.x * 0.27, A.y + sh.y * 0.27, A.z + sh.z * 0.27).add(A.x, A.y, A.z).add(A.x - u.x * 0.045 - f.x * 0.004, A.y - u.y * 0.045 - f.y * 0.004, A.z - u.z * 0.045 - f.z * 0.004)
-    tubeOf(g.shin, 0, small.s[2], 0.03, s.x, s.y, s.z, (t) => { const r = lerp(0.052, 0.0335, sstep(0, 0.78, t)); return [r * 0.95, r * 1.06, r * 1.06] }, 0, 0.0015)
+    small.start().add(A.x + sh.x * bare, A.y + sh.y * bare, A.z + sh.z * bare).add(A.x, A.y, A.z).add(A.x - u.x * 0.045 - f.x * 0.004, A.y - u.y * 0.045 - f.y * 0.004, A.z - u.z * 0.045 - f.z * 0.004)
+    tubeOf(g.shin, 0, small.s[2], 0.03, s.x, s.y, s.z, (t) => { const r = lerp(0.052, 0.0335, 1 - sstep(0.06, 0.27, bare * (1 - t))); return [r * 0.95, r * 1.06, r * 1.06] }, 0, 0.0015)
     fr.tips.forEach((P, i) => {
       const b = fr.bases[i], r = fr.radii[i] / 0.86
       small.start().add(b.x - f.x * 0.014, b.y - f.y * 0.014, b.z - f.z * 0.014).add(b.x, b.y, b.z).add(P.x, P.y, P.z)
@@ -1011,7 +1013,7 @@ export function inkFigure(fig, opts = {}) {
     })
     if (ihram) drawSheet(hands)
     else joinShoulders()
-    ;[['R', 0], ['L', 1]].forEach(([k, n]) => drawFoot(n, { ...feet[k], shin: j.feet[k].shin }))
+    ;[['R', 0], ['L', 1]].forEach(([k, n]) => drawFoot(n, { ...feet[k], shin: j.feet[k].shin }, lerp(clamp((1 - p.hemAt) * 0.42 + 0.07, 0.07, 0.27), 0.27, clamp(p.split ?? 0, 0, 1))))
     // the neck, from inside the collar into the head
     const N = nk.N, t = nk.T
     small.start().add(N.x - t.x * 0.07, N.y - t.y * 0.07, N.z - t.z * 0.07).add(N.x + t.x * 0.012, N.y + t.y * 0.012, N.z + t.z * 0.012)
