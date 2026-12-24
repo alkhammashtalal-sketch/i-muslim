@@ -143,7 +143,8 @@ export function About() {
               {x.pages.map((u, n) => (
                 <span key={u}>
                   {n > 0 && ' · '}
-                  <a className="text-link" href={u} target="_blank" rel="noopener noreferrer">
+                  {/* An address has no spaces: it breaks anywhere, or it is wider than the phone and the page moves sideways. */}
+                  <a className="text-link" style={{ overflowWrap: 'anywhere' }} href={u} target="_blank" rel="noopener noreferrer">
                     {u.replace('https://', '')}
                   </a>
                 </span>
