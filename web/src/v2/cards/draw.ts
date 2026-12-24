@@ -850,7 +850,7 @@ type HeadLines = { lines: string[]; font: string; lh: number }
  *  wide as a post's numbers are. */
 function headRoom(ctx: CanvasRenderingContext2D, d: Spec, lang: string): number {
   if (d.headInFlow) return d.box.x1 - d.box.x0
-  if (d.look?.head === 'col') return d.lay!.x1 - d.lay!.x0 - (d.look.chip ? 80 : 0)
+  if (d.look?.head === 'col') return Math.min(d.look.headW?.(frameOf(d, 'body', 'ayah', true), d.lay!.headY + 62) ?? Infinity, d.lay!.x1 - d.lay!.x0 - (d.look.chip ? 80 : 0))
   const n = digitsOf(lang, POST_LIMIT)
   const num = d.style === 'paper' || d.look?.numSlash ? `${n} / ${n}` : cornerOf(lang, cardsStrings(lang).of, POST_LIMIT, POST_LIMIT)
   ctx.font = metaFont(d, num, cpx(32), lang)
@@ -1901,7 +1901,7 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
     if (heading && !closing) chipText(ctx, d, heading, cx, hy, mf(heading, 34), P.label, 'center', dir, d.headLines)
   } else {
     const head = closing && look.closeHead ? (o.deck.kicker ?? '') : heading
-    if (head && (!closing || look.closeHead)) chipText(ctx, d, head, rtl ? L.x1 : L.x0, L.headY, mf(head, 34), P.label, rtl ? 'right' : 'left', dir, closing ? undefined : d.headLines)
+    if (head && (!closing || look.closeHead)) chipText(ctx, d, head, rtl ? L.x1 : L.x0, L.headY, mf(head, 34), P.label, rtl ? 'right' : 'left', dir, d.headLines)
     text(ctx, num, rtl ? L.x0 : L.x1, headY, mf(num, 32), P.num, rtl ? 'left' : 'right', dir)
   }
   // a round's design: «مسلم» alone in the middle of the foot at 44 (add-on 0072-add199 §1, §3)
@@ -3336,7 +3336,7 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   const hintFont = MF(o.scanHint, hintFit.px)
   const hintLh = clearLh(hintFont, hintFit.lines, hintFit.px * Math.max(1.3, faceLh(hintFont) * 0.7), 'center')
   // a story's, between its app's bands; the others between the head's and the foot's lines of a design of ./styles
-  const lo = d.lay ? d.lay.headY + 40 : ms || d.style === 'paper' ? d.headY + 40 : d.safe.top
+  const lo = d.lay ? d.lay.headY + (d.lay.headMore ?? 0) + 40 : ms || d.style === 'paper' ? d.headY + 40 : d.safe.top
   const hi = d.lay ? d.lay.footY - 20 : ms || d.style === 'paper' ? d.footY - 40 : d.safe.bottom
   const block = icon + 34 + line.lines.length * lineLh + 8 + hintFit.lines.length * hintLh + 40 + qr + 2 * pad
   let y = lo + (hi - lo - block) / 2
@@ -3593,7 +3593,9 @@ function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) 
   pagePics = { lapis: pics.lapis, shamsa: pics.shamsa, gold: pics.gold, marble: pics.marble, extra: pics.extra }
   const d0 = spec(o.style, o.shape, o.opt)
   // the cover and the closing card of a design drawn from the art: in the art's own frame (add-on 0072-add163 §٤)
-  const d = p.kind === 'body' ? headed(d0, o.deck, p.section.heading) : artSpec(d0)
+  // a heading its line does not hold takes more (headed): a text card's, and the closing card's where the design heads it
+  // with the set's small line
+  const d = p.kind === 'body' ? headed(d0, o.deck, p.section.heading) : p.kind === 'closing' && d0.look?.closeHead ? headed(d0, o.deck, o.deck.kicker ?? '') : artSpec(d0)
   const { W, H } = d
   const canvas = document.createElement('canvas')
   canvas.width = Math.round(W * scale)

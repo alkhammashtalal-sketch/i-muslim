@@ -107,6 +107,9 @@ export type Look = {
   head: 'col' | 'row'
   /** the text's place at a size (its default: ../draw.ts lookLayout) */
   layout?: (f: Frame) => Partial<Layout>
+  /** the width its opening has for the heading, at the height of its first line `y` (an arch is narrower there than the
+   *  text's column); none: the column's */
+  headW?: (f: Frame, y: number) => number
   /** the ground and its ornament, drawn by code (no picture) */
   ground: (ctx: CanvasRenderingContext2D, f: Frame, box: Layout) => void
   /** the cover's emblem, `size` square from (x, y); the name's ink and the ground it is written on, and the shape it is
