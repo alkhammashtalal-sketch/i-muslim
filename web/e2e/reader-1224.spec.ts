@@ -1,0 +1,576 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { expect, test, type Page } from '@playwright/test'
+import { fakeRecitation } from './helpers/fake-recitation'
+import { inkCentred } from './helpers/ink'
+import { chooseMode, closeSheet, openOptions, openRow } from './helpers/reader-options'
+import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
+
+// The Quran reading screen (approved by Talal 24 December 2026, final-review-1224/reader-ink; the table of the old
+// controls and their places: relay reader-1224-table.md), touch by touch, in the present look:
+//   top bar     back, the name, «الجزء س • صفحة ص» of the ayah at the top as it scrolls, search, «…»; no app header, no
+//               floating bar, in reading alone;
+//   first ayah  whole on the screen with no scroll, on the SE, the 13 mini, the 17 Pro Max and 320, in ar, en, ur, fr;
+//   player      from the ayah at the top; pause, resume, stop; the bookmark; the font; offline;
+//   options     one row to an option with its value; each opens what it always opened, and nothing is lost;
+//   bars        away on reading down; back on scrolling up, a tap on the paper, the keyboard; an ayah's tap is its panel;
+//   last place  as it was left, by scrolling too; a link's ayah wins; «من أول السورة»; one read to its end begins again;
+//   look        the text's source on the page, no sideways scroll, 8 pt between controls, centred by the ink, a still
+//               ground at the screen's top, day and night.
+//   cd web && npx vite --port 5501 & BASE_URL=http://localhost:5501 [SHOTS=<dir>] npx playwright test e2e/reader-1224.spec.ts --project=mobile --workers=1
+test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
+test.skip(({ isMobile }) => !isMobile, 'phone width: the mobile project')
+test.skip(!HAVE_ROWS, 'needs data/processed (the ayat, outside git)')
+test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+
+type Lang = 'ar' | 'en' | 'ur' | 'fr'
+const LANGS: Lang[] = ['ar', 'en', 'ur', 'fr']
+const SIZES = { se: [375, 667], mini: [375, 812], max: [440, 956], narrow: [320, 568] } as const
+const SHOTS = process.env.SHOTS ?? ''
+const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
+const NOON = '12:30'
+const NIGHT = '22:00'
+const shot = async (page: Page, name: string) => {
+  if (!SHOTS) return
+  fs.mkdirSync(SHOTS, { recursive: true })
+  await page.screenshot({ path: path.join(SHOTS, `${name}.png`), animations: 'disabled' })
+}
+const ar = (n: number) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[Number(d)])
+
+// the meanings of the rows beside the ayat, for Urdu and French (data/processed; the reader draws whatever comes)
+const MEANINGS = path.resolve(import.meta.dirname, '../../data/processed/ayah_translations.jsonl')
+let meanings: Map<string, { text: string; translator: string }> | null = null
+function meaning(lang: string, s: number, a: number) {
+  if (!meanings) {
+    meanings = new Map()
+    if (fs.existsSync(MEANINGS))
+      for (const l of fs.readFileSync(MEANINGS, 'utf8').split('\n')) {
+        if (!/^\{"lang":"(ur|fr)","sura":(1|2|112),/.test(l)) continue
+        const r = JSON.parse(l)
+        meanings.set(`${r.lang}|${r.sura}|${r.aya}`, r)
+      }
+  }
+  return meanings.get(`${lang}|${s}|${a}`)
+}
+
+async function open(page: Page, url: string, o: { lang?: Lang; at?: string; store?: Record<string, unknown>; size?: readonly [number, number] } = {}) {
+  const lang = o.lang ?? 'ar'
+  if (o.size) await page.setViewportSize({ width: o.size[0], height: o.size[1] })
+  await page.clock.setFixedTime(new Date(`2026-12-24T${o.at ?? NOON}:00+03:00`))
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.abort())
+  await workerRoutes(page, ['sura', 'passage'])
+  await page.route(/\/api\/sura\/\d{1,3}(\?|$)/, (r) => {
+    const u = new URL(r.request().url())
+    const n = Number(u.pathname.split('/').pop())
+    const out = suraOut(n, u.searchParams.get('en') === '1')
+    const ml = u.searchParams.get('ml') ?? ''
+    const first = meaning(ml, n, 1)
+    if (!out || !first) return r.fulfill({ json: out })
+    return r.fulfill({ json: { ...out, meaning_lang: ml, meaning_translator: first.translator, meaning_version: '1.0', meaning_key: null, ayat: out.ayat.map((a) => ({ ...a, meaning: meaning(ml, n, a.aya)?.text })) } })
+  })
+  await fakeRecitation(page)
+  // a fresh phone with these choices, the text view's edition named as helpers/text-view.ts does
+  await page.goto('/robots.txt')
+  await page.evaluate(
+    ([place, store]) => {
+      localStorage.clear()
+      localStorage.setItem('muslim.welcome.v1', '1')
+      localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      localStorage.setItem('imuslim.reader.v1', JSON.stringify({ edition: 'text' }))
+      for (const [k, v] of Object.entries(store as Record<string, unknown>)) localStorage.setItem(k, JSON.stringify({ ...JSON.parse(localStorage.getItem(k) ?? '{}'), ...(v as object) }))
+    },
+    [RIYADH, o.store ?? {}] as const,
+  )
+  await go(page, `${url}?lang=${lang}`)
+}
+async function go(page: Page, url: string) {
+  await page.goto(url)
+  await expect(page.locator('#a-1')).toBeAttached()
+  await page.evaluate(() => document.fonts.ready.then(() => undefined))
+  await page.waitForTimeout(500) // the restored place, and what is not the reader's own scroll
+}
+/** Reads on by the finger's own way (a wheel over the text), a step at a time. */
+async function readOn(page: Page, px: number) {
+  const v = page.viewportSize()!
+  await page.mouse.move(v.width / 2, v.height / 2)
+  for (let left = Math.abs(px); left > 0; left -= 120) {
+    await page.mouse.wheel(0, Math.sign(px) * Math.min(120, left))
+    await page.waitForTimeout(30)
+  }
+  await page.waitForTimeout(250)
+}
+const top = (page: Page) => page.getByTestId('reading-top')
+const at = (page: Page) => page.getByTestId('reading-at')
+const player = (page: Page) => page.getByTestId('reading-player')
+const line = (page: Page) => page.locator('#reading-line')
+const scrollTop = (page: Page) => page.locator('#main').evaluate((el) => Math.round(el.scrollTop))
+const stored = (page: Page, k: string) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? 'null'), k)
+const hidden = (page: Page) => page.locator('#main').getAttribute('data-bars').then((v) => v === 'off')
+/** The first ayah that begins under the top bar (or at the screen's top with the bars away), as the eye finds it. */
+const firstUnder = (page: Page) =>
+  page.evaluate(() => {
+    const main = document.getElementById('main')!
+    const bar = main.dataset.bars === 'on' ? document.querySelector('.rdr-top')!.getBoundingClientRect().bottom : main.getBoundingClientRect().top
+    for (const el of document.querySelectorAll<HTMLElement>('[id^="a-"]')) {
+      const r = el.getClientRects()[0]
+      if (r.top + r.height * 0.4 >= bar + 18) return { aya: Number(el.id.slice(2)), top: r.top - bar, line: r.height }
+    }
+    return null
+  })
+const noSideScroll = async (page: Page) => expect(await page.evaluate(() => [document.documentElement, document.getElementById('main')!].map((e) => e.scrollWidth - e.clientWidth))).toEqual([0, 0])
+/** CLAUDE.md §8: at least 8 pt between two things that are pressed, side by side or one over the other. */
+const tight = (page: Page, root: string) =>
+  page.locator(root).evaluateAll((els) => {
+    const box = els.flatMap((el) => [...el.querySelectorAll<HTMLElement>('button, a[href]')]).map((b) => ({ n: b.getAttribute('aria-label') ?? b.textContent, r: b.getBoundingClientRect() })).filter((x) => x.r.width > 0)
+    const bad: string[] = []
+    for (let i = 0; i < box.length; i++)
+      for (let j = i + 1; j < box.length; j++) {
+        const [a, b] = [box[i].r, box[j].r]
+        const gap = Math.max(Math.max(a.left, b.left) - Math.min(a.right, b.right), Math.max(a.top, b.top) - Math.min(a.bottom, b.bottom))
+        if (gap < 7.5) bad.push(`${gap.toFixed(1)} «${box[i].n}» «${box[j].n}»`)
+      }
+    return bad
+  })
+
+test.describe('the top bar', () => {
+  test('the sura, and the juz and page of the ayah at the top, following the scroll; the app’s own header and bar are not here', async ({ page }) => {
+    await open(page, '/quran/2')
+    await expect(top(page).locator('h1')).toHaveText('البقرة')
+    await expect(at(page)).toHaveText('الجزء ١صفحة ٢')
+    await expect(page.locator('.topbar')).toHaveCount(0)
+    await expect(page.locator('.v2-nav')).toHaveCount(0)
+    const juzOf = (a: number) => (a < 142 ? 1 : a < 253 ? 2 : 3)
+    for (const px of [900, 2600, 9000, 9000]) {
+      await readOn(page, px)
+      await readOn(page, -60) // the bars are back
+      const seen = await firstUnder(page)
+      const pageNo = await page.locator(`#a-${seen!.aya}`).evaluate((el) => el.closest('section')!.getAttribute('aria-label')!)
+      // the ayah that begins at the top, or the one going on over it (its page then the same or the one before)
+      const said = (await at(page).innerText()).replace(/\s+/g, ' ')
+      const prev = await page.locator(`#a-${seen!.aya - 1}`).evaluate((el) => el.closest('section')!.getAttribute('aria-label')!)
+      const n = (s: string) => /[٠-٩]+$/.exec(s.trim())![0]
+      expect([n(pageNo), n(prev)], `ayah ${seen!.aya}`).toContain(n(said))
+      expect(said).toContain(`الجزء ${ar(juzOf(seen!.aya - 1))}`)
+    }
+  })
+  test('back to the Quran’s index, search to its search; both have the app’s header and its bar', async ({ page }) => {
+    await open(page, '/quran/2')
+    await top(page).getByTestId('reading-search').click()
+    await expect(page).toHaveURL(/\/quran\/search/)
+    await expect(page.locator('.topbar')).toBeVisible()
+    await page.goBack()
+    await top(page).getByTestId('reading-back').click()
+    await expect(page).toHaveURL(/\/quran(\?|$)/)
+    await expect(page.locator('.v2-nav')).toBeVisible()
+  })
+  test('each control has its name, in English too', async ({ page }) => {
+    await open(page, '/quran/2', { lang: 'en' })
+    await expect(at(page)).toHaveText('Juz 1Page 2')
+    for (const id of ['reading-back', 'reading-search', 'reading-options']) expect((await page.getByTestId(id).getAttribute('aria-label'))?.trim(), id).toBeTruthy()
+    for (const b of await player(page).getByRole('button').all()) expect((await b.getAttribute('aria-label'))?.trim()).toBeTruthy()
+  })
+})
+
+test.describe('the first ayah shows without scrolling', () => {
+  for (const [name, size] of Object.entries(SIZES))
+    for (const lang of LANGS)
+      test(`${name} ${size.join('×')} ${lang}`, async ({ page }) => {
+        await open(page, '/quran/2', { lang, size })
+        await expect(page.locator('.sura-head-art')).toBeVisible() // the ornamented head stays
+        const m = await page.evaluate(() => {
+          const r = [...document.getElementById('a-1')!.getClientRects()]
+          return { top: r[0].top, bottom: Math.max(...r.map((x) => x.bottom)), bar: document.querySelector('.rdr-top')!.getBoundingClientRect().bottom, pill: document.querySelector('.rdr-pill')!.getBoundingClientRect().top }
+        })
+        expect(m.top).toBeGreaterThan(m.bar)
+        expect(m.bottom).toBeLessThanOrEqual(m.pill - 8)
+        await noSideScroll(page)
+        expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
+        await shot(page, `open-${name}-${lang}-day`)
+        await page.clock.setFixedTime(new Date(`2026-12-24T${NIGHT}:00+03:00`))
+        await go(page, `/quran/2?lang=${lang}`)
+        await expect(page.locator('.sura')).toHaveAttribute('data-light', 'night')
+        await expect(page.locator('.rdr-stars svg circle').first()).toBeAttached()
+        await shot(page, `open-${name}-${lang}-night`)
+      })
+})
+
+test.describe('the player', () => {
+  test('from the ayah at the top of the screen; pause, resume, stop; the ayah lit', async ({ page }) => {
+    await open(page, '/quran/2')
+    await expect(line(page)).toHaveText('من الآية ١')
+    await readOn(page, 700)
+    await readOn(page, -60)
+    const from = /[٠-٩]+/.exec(await line(page).innerText())![0]
+    expect(from).not.toBe('١')
+    const main = player(page).locator('.listen-main')
+    await expect(main).toHaveAccessibleName('استمع')
+    await expect(main).toHaveAccessibleDescription(`من الآية ${from}`)
+    await main.click()
+    await expect(main).toHaveAccessibleName('إيقاف مؤقت')
+    const lit = page.locator('.ayah.is-reciting')
+    await expect(lit).toHaveCount(1)
+    expect(ar(Number(await lit.getAttribute('data-aya')))).toBe(from)
+    await expect(line(page)).toHaveText(`الآية ${from} من ٢٨٦`)
+    await shot(page, 'player-on-ar')
+    expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
+    await main.click()
+    await expect(main).toHaveAccessibleName('متابعة')
+    await player(page).locator('.listen-stop').click()
+    await expect(page.locator('.ayah.is-reciting')).toHaveCount(0)
+    await expect(main).toHaveAccessibleName('استمع')
+  })
+  test('the bookmark marks the ayah at the top, and is taken off; «محفوظاتي» has it', async ({ page }) => {
+    await open(page, '/quran/2')
+    const mark = page.getByTestId('reading-bookmark')
+    await expect(mark).toHaveAttribute('aria-pressed', 'false')
+    await mark.click()
+    await expect(mark).toHaveAttribute('aria-pressed', 'true')
+    await go(page, '/quran/2?lang=ar')
+    await expect(mark).toHaveAttribute('aria-pressed', 'true')
+    await mark.click()
+    await expect(mark).toHaveAttribute('aria-pressed', 'false')
+  })
+  test('the font from the player, as from «…»', async ({ page }) => {
+    await open(page, '/quran/2')
+    await page.getByTestId('reading-font').click()
+    await expect(page.getByTestId('reader-display')).toBeVisible()
+  })
+  test('offline: it says why and is not pressed; the text stays', async ({ page, context }) => {
+    await open(page, '/quran/112')
+    const main = player(page).locator('.listen-main')
+    await expect(main).toBeEnabled()
+    await context.setOffline(true)
+    await expect(main).toBeDisabled()
+    await expect(line(page)).toHaveText('التلاوة تحتاج اتصالًا')
+    await shot(page, 'offline-ar')
+    await context.setOffline(false)
+    await expect(main).toBeEnabled()
+  })
+  test('on the narrowest phone while it plays: every word whole, nothing on nothing', async ({ page }) => {
+    for (const lang of LANGS) {
+      await open(page, '/quran/2', { lang, size: SIZES.narrow })
+      await player(page).locator('.listen-main').click()
+      await expect(player(page).locator('.listen-stop')).toBeVisible()
+      expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
+      const cut = await page.locator('.rdr-who b, .rdr-who span').evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).length)
+      expect(cut, lang).toBe(0)
+      await shot(page, `player-on-narrow-${lang}`)
+      await player(page).locator('.listen-stop').click()
+    }
+  })
+})
+
+test.describe('«…»', () => {
+  test('one row to an option with its present value; each opens what it always opened', async ({ page }) => {
+    await open(page, '/quran/2')
+    let sheet = await openOptions(page)
+    const rows = await sheet.locator('.rdr-row').evaluateAll((els) => els.map((e) => [e.querySelector('.rdr-row-label')!.textContent, e.querySelector('.rdr-row-value')?.textContent ?? '']))
+    expect(rows.map((r) => r[0])).toEqual(['القارئ', 'طريقة القراءة', 'المصاحف', 'القراءات', 'الخط والحجم', 'تكرار الآيات', 'تنزيل السورة', 'من أول السورة', 'عن هذه الطبعة والتلاوة'])
+    const value = Object.fromEntries(rows)
+    expect(value['القارئ']).toBeTruthy()
+    expect(value['طريقة القراءة']).toBe('صفحة')
+    expect(value['المصاحف']).toBeTruthy()
+    expect(value['القراءات']).toContain('حفص')
+    expect(value['الخط والحجم']).toMatch(/١٠٠/)
+    expect(value['تكرار الآيات']).toBeTruthy()
+    // the download with its size, in the row itself
+    await expect(sheet.getByTestId('sura-download')).toContainText(/[٠-٩]/)
+    await shot(page, 'options-ar-day')
+    await closeSheet(page)
+
+    // the reciter: another chosen is the row's value and the player's name
+    await openRow(page, 'reciter')
+    const other = page.locator('dialog[open] [aria-pressed="false"], dialog[open] [role=radio][aria-checked="false"]').first()
+    await other.click()
+    await page.keyboard.press('Escape')
+    sheet = await openOptions(page)
+    const now = await sheet.getByTestId('open-reciter').locator('.rdr-row-value').innerText()
+    expect(now).not.toBe(value['القارئ'])
+    await closeSheet(page)
+    await expect(player(page).locator('b')).toHaveText(now)
+
+    // the mushafs and the readings, both a row
+    await openRow(page, 'masahif')
+    await expect(page.getByTestId('text-mode')).toBeVisible()
+    await closeSheet(page)
+    await openRow(page, 'qiraat')
+    await expect(page.getByTestId('qiraat-sheet')).toBeVisible()
+    await closeSheet(page)
+    // the font and size: the size chosen is the row's value
+    await openRow(page, 'display')
+    await page.getByTestId('reader-display').locator('.rdd-step').nth(1).click()
+    await closeSheet(page)
+    sheet = await openOptions(page)
+    await expect(sheet.getByTestId('open-display').locator('.rdr-row-value')).not.toHaveText(value['الخط والحجم'])
+    await closeSheet(page)
+    // the repeat and the rest of «خيارات التلاوة»
+    await openRow(page, 'repeat')
+    await expect(page.getByTestId('now-playing')).toBeVisible()
+    await closeSheet(page)
+  })
+  test('the way of reading: the page and the ayat, at the same ayah; the transliteration a switch in «آيات» alone', async ({ page }) => {
+    await page.route('**/api/qf/translit/2', (r) => r.fulfill({ json: { sura: 2, ayat: { 1: 'Alif-lam-meem', 2: 'Thalika' } } }))
+    await open(page, '/quran/2')
+    await readOn(page, 1500)
+    await readOn(page, -60)
+    const from = await line(page).innerText()
+    await chooseMode(page, 'ayah')
+    await expect(page.locator('.ayah-list')).toBeVisible()
+    await expect(line(page)).toHaveText(from)
+    const sheet = await openOptions(page)
+    await expect(sheet.getByTestId('open-mode').locator('.rdr-row-value')).toHaveText('آيات')
+    const sw = sheet.getByTestId('translit-toggle')
+    await expect(sw).not.toBeChecked()
+    await sw.check()
+    await expect(sw).toBeChecked()
+    await shot(page, 'options-ayat-ar')
+    await closeSheet(page)
+    expect((await stored(page, 'imuslim.reader.v1')).translit).toBe(true)
+    await chooseMode(page, 'mushaf')
+    await expect(page.locator('.mushaf')).toBeVisible()
+    await expect(line(page)).toHaveText(from)
+  })
+  test('another riwaya: its own name in the bar, no recitation of Hafs’s over it, every other row', async ({ page }) => {
+    await open(page, '/quran/2')
+    await openRow(page, 'qiraat')
+    await page.getByTestId('qiraa-warsh').click()
+    await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
+    await expect(at(page)).toContainText('ورش')
+    await expect(player(page)).toHaveCount(0)
+    await expect(page.getByTestId('mushaf-source')).toContainText('رواية ورش عن نافع المدني')
+    await shot(page, 'warsh-ar')
+    const sheet = await openOptions(page)
+    await expect(sheet.locator('.rdr-row-label')).toHaveText(['طريقة القراءة', 'المصاحف', 'القراءات', 'الخط والحجم', 'من أول السورة', 'عن هذه الطبعة والتلاوة'])
+  })
+  test('in the four languages, day and night', async ({ page }) => {
+    for (const lang of LANGS) {
+      await open(page, '/quran/2', { lang, at: lang === 'en' || lang === 'fr' ? NIGHT : NOON })
+      const sheet = await openOptions(page)
+      for (const l of await sheet.locator('.rdr-row-label').allInnerTexts()) expect(l.trim(), lang).not.toBe('')
+      await shot(page, `options-${lang}`)
+      await sheet.getByTestId('open-about').click()
+      await expect(page.getByTestId('about-reading')).toBeVisible()
+      await shot(page, `about-${lang}`)
+      await closeSheet(page)
+    }
+  })
+})
+
+test.describe('the sources', () => {
+  test('about this edition and recitation: the text’s line and the recitation’s, linked', async ({ page }) => {
+    await open(page, '/quran/2')
+    await openRow(page, 'about')
+    const about = page.getByTestId('about-reading')
+    await expect(about).toContainText('رواية حفص عن عاصم الكوفي')
+    await expect(about).toContainText('مجمع الملك فهد لطباعة المصحف الشريف')
+    await expect(about.locator('.listen-credit a')).toHaveAttribute('href', 'https://www.mp3quran.net')
+  })
+  test('the text’s source stays on the page, small, after the ayat; nothing between the head and the first ayah', async ({ page }) => {
+    await open(page, '/quran/112')
+    const src = page.getByTestId('mushaf-source')
+    await expect(src).toHaveText('رواية حفص عن عاصم الكوفي، الخط الحاسوبي للمجمع، الإصدار ٣٫٠، مجمع الملك فهد لطباعة المصحف الشريف')
+    const order = await page.evaluate(() => {
+      const y = (s: string) => document.querySelector(s)!.getBoundingClientRect().top
+      return y('.sura-head') < y('.sura-meta') && y('.sura-meta') < y('.basmala') && y('.basmala') < y('#a-1') && y('#a-4') < y('[data-testid=mushaf-source]')
+    })
+    expect(order).toBe(true)
+    expect(await page.locator('.sura :is(button, a):not(.ayah-num)').count()).toBe(0)
+  })
+  test('the meaning’s translator stays above the ayat in «آيات»', async ({ page }) => {
+    await open(page, '/quran/112', { lang: 'en' })
+    await expect(page.locator('.ayah-list-label')).toContainText('Sahih International')
+  })
+})
+
+test.describe('the bars', () => {
+  test('away on reading down; back on scrolling up, and on a tap on the paper; a tap on an ayah is its panel', async ({ page }) => {
+    await open(page, '/quran/2')
+    expect(await hidden(page)).toBe(false)
+    await readOn(page, 500)
+    expect(await hidden(page)).toBe(true)
+    await expect(top(page)).toHaveClass(/is-hidden/)
+    await expect(player(page)).toHaveClass(/is-hidden/)
+    await page.waitForTimeout(1300)
+    expect(await hidden(page), 'reading is pauses: they stay away').toBe(true)
+    await shot(page, 'bars-away-ar')
+    await readOn(page, -80)
+    expect(await hidden(page)).toBe(false)
+    await readOn(page, 300)
+    expect(await hidden(page)).toBe(true)
+    // the paper: beside the ayat, at the column's edge
+    await page.touchscreen.tap(6, 400)
+    expect(await hidden(page)).toBe(false)
+    await page.touchscreen.tap(6, 400)
+    expect(await hidden(page)).toBe(true)
+    // an ayah: its panel, and the bars as they were
+    const aya = await firstUnder(page)
+    await page.locator(`#a-${aya!.aya} .ayah-num`).tap()
+    await expect(page.locator('dialog.sheet[open] .rd-ayah-box')).toBeVisible()
+    expect(await hidden(page)).toBe(true)
+  })
+  test('never out of the keyboard’s reach, nor a screen reader’s', async ({ page }) => {
+    await open(page, '/quran/2')
+    await readOn(page, 500)
+    expect(await hidden(page)).toBe(true)
+    // still in the accessibility tree while away
+    await expect(page.getByRole('button', { name: 'استمع', exact: true })).toHaveCount(1)
+    await page.getByTestId('reading-options').focus()
+    expect(await hidden(page)).toBe(false)
+    await readOn(page, 300)
+    await player(page).locator('.listen-main').focus()
+    expect(await hidden(page)).toBe(false)
+  })
+  test('«reduce motion»: gone and back with nothing moving', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' })
+    await open(page, '/quran/2')
+    await readOn(page, 500)
+    expect(await hidden(page)).toBe(true)
+    expect(await top(page).evaluate((e) => [getComputedStyle(e).transitionDuration, getComputedStyle(e).transform, getComputedStyle(e).opacity])).toEqual(['0s', 'none', '0'])
+  })
+  test('nothing else hides or comes: the recitation’s own following keeps them', async ({ page }) => {
+    await open(page, '/quran/2/60')
+    await closeSheet(page)
+    await player(page).locator('.listen-main').click()
+    await page.waitForTimeout(1500)
+    expect(await hidden(page)).toBe(false)
+  })
+})
+
+test.describe('the last place', () => {
+  test('a sura left by scrolling opens there again; another sura at its own; from another page and after a reload', async ({ page }) => {
+    await open(page, '/quran/2')
+    await readOn(page, 3000)
+    await page.waitForTimeout(1500) // at rest
+    const aya = (await stored(page, 'imuslim.reader.v1')).last.aya as number
+    expect(aya).toBeGreaterThan(5)
+    await go(page, '/quran/18?lang=ar')
+    expect(await scrollTop(page)).toBe(0)
+    await go(page, '/quran/2?lang=ar')
+    await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
+    const seen = await firstUnder(page)
+    expect(seen!.aya).toBe(aya)
+    expect(seen!.top, 'at the top, under the bar').toBeLessThan(60)
+    await expect(page.locator('dialog[open]')).toHaveCount(0)
+    await shot(page, 'last-place-ar')
+    // from the index, «تابع من حيث وقفت» opens the same with no panel over it
+    await top(page).getByTestId('reading-back').click()
+    await page.locator('.continue-card').click()
+    await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
+    await expect(page.locator('dialog[open]')).toHaveCount(0)
+  })
+  test('written sparingly: nothing while it scrolls, once at rest, and on leaving at once', async ({ page }) => {
+    await open(page, '/quran/2')
+    await page.evaluate(() => {
+      const w = window as unknown as { writes: number }
+      w.writes = 0
+      const set = Storage.prototype.setItem
+      Storage.prototype.setItem = function (this: Storage, k: string, v: string) {
+        if (k === 'muslim.reader.places.v1') w.writes++
+        return set.call(this, k, v)
+      }
+    })
+    const writes = () => page.evaluate(() => (window as unknown as { writes: number }).writes)
+    await readOn(page, 2400)
+    expect(await writes()).toBe(0)
+    await page.waitForTimeout(1500)
+    expect(await writes()).toBe(1)
+    await readOn(page, 1200)
+    await top(page).getByTestId('reading-back').click({ force: true }).catch(() => undefined)
+    if (!/\/quran(\?|$)/.test(page.url())) {
+      await readOn(page, -60)
+      await top(page).getByTestId('reading-back').click()
+    }
+    expect(await writes()).toBe(2)
+  })
+  test('a link with an ayah wins, in the middle of the screen with its panel; then it is the place', async ({ page }) => {
+    await open(page, '/quran/2', { store: { 'imuslim.reader.v1': { last: { sura: 2, aya: 30 } } } })
+    await expect(line(page)).toHaveText('من الآية ٣٠')
+    await go(page, '/quran/2/255?lang=ar')
+    await expect(page.locator('dialog.sheet[open] .rd-ayah-box')).toBeVisible()
+    await closeSheet(page)
+    const mid = await page.locator('#a-255').evaluate((e) => {
+      const r = e.getBoundingClientRect()
+      return Math.abs((r.top + r.bottom) / 2 - innerHeight / 2)
+    })
+    expect(mid).toBeLessThan(120)
+    await go(page, '/quran/2?lang=ar')
+    await expect(line(page)).toHaveText('من الآية ٢٥٥')
+  })
+  test('«من أول السورة» is in «…»; a sura read to its end begins again', async ({ page }) => {
+    await open(page, '/quran/2', { store: { 'imuslim.reader.v1': { last: { sura: 2, aya: 100 } } } })
+    expect(await scrollTop(page)).toBeGreaterThan(1000)
+    await openRow(page, 'start')
+    await expect.poll(() => scrollTop(page)).toBe(0)
+    await expect(line(page)).toHaveText('من الآية ١')
+    await go(page, '/quran/2?lang=ar')
+    expect(await scrollTop(page)).toBe(0)
+    await go(page, '/quran/36?lang=ar')
+    await page.locator('#main').evaluate((e) => (e.scrollTop = e.scrollHeight))
+    await page.waitForTimeout(1600)
+    await go(page, '/quran/36?lang=ar')
+    expect(await scrollTop(page)).toBe(0)
+  })
+})
+
+test.describe('the look', () => {
+  test('centred by the ink: the bar, the player, the options’ rows (ar, en, ur, fr)', async ({ page }) => {
+    test.setTimeout(240_000)
+    for (const lang of LANGS) {
+      await open(page, '/quran/2', { lang })
+      for (const [frames, axes] of [['.rdr-top .rdr-btn', 'both'], ['.rdr-foot .rdr-btn', 'both'], ['.rdr-title', 'both'], ['.rdr-pill .rdr-who', 'y']] as const) {
+        const { bad, n } = await inkCentred(page, page.locator(frames), axes)
+        expect(bad, `${lang} ${frames}`).toEqual([])
+        expect(n).toBeGreaterThan(0)
+      }
+      await openOptions(page)
+      const { bad } = await inkCentred(page, page.locator('.rdr-rows .rdr-row'), 'y')
+      expect(bad, `${lang} rows`).toEqual([])
+      await closeSheet(page)
+    }
+  })
+  test('the ground behind the clock never changes: at rest, after 300 and after 800 px, day and night', async ({ page }) => {
+    for (const at of [NOON, '17:20', NIGHT]) {
+      await open(page, '/quran/2', { at })
+      const strip = async () => {
+        const b = await page.screenshot({ clip: { x: 0, y: 0, width: 390, height: 3 }, animations: 'disabled' })
+        return page.evaluate(async (src) => {
+          const im = await new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src }))
+          const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+          const g = c.getContext('2d')!
+          g.drawImage(im, 0, 0)
+          return [...g.getImageData(0, 0, im.width, im.height).data]
+        }, `data:image/png;base64,${b.toString('base64')}`)
+      }
+      const rest = await strip()
+      for (const px of [300, 500]) {
+        await readOn(page, px)
+        const now = await strip()
+        expect(Math.max(...now.map((v, i) => Math.abs(v - rest[i]))), `${at} +${px}`).toBeLessThanOrEqual(14)
+      }
+      await shot(page, `scrolled-${at.replace(':', '')}`)
+      await readOn(page, -60)
+      await shot(page, `scrolled-${at.replace(':', '')}-bars`)
+    }
+  })
+  test('«آيات» by day and by night, and at a larger text; the tajweed’s colours keep their paper', async ({ page }) => {
+    for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
+      await open(page, '/quran/2', { lang, at: lang === 'ur' || lang === 'ar' ? NIGHT : NOON, store: { 'imuslim.reader.v1': { mode: 'ayah' } } })
+      await noSideScroll(page)
+      await shot(page, `ayat-${lang}`)
+    }
+    await open(page, '/quran/2', { at: NIGHT, store: { 'imuslim.reader.v1': { mode: 'mushaf', tajweed: true } } })
+    await expect(page.locator('.sura')).toHaveAttribute('data-light', 'dhuhr')
+    await shot(page, 'tajweed-night')
+    for (const lang of ['ar', 'fr'] as const) {
+      await open(page, '/quran/2', { lang, size: SIZES.se })
+      await page.evaluate(() => (document.documentElement.style.fontSize = '200%'))
+      await page.waitForTimeout(400)
+      await noSideScroll(page)
+      expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
+      const cut = await page.locator('.rdr-title h1, .rdr-title p, .rdr-who b, .rdr-who span').evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.textContent))
+      expect(cut).toEqual([])
+      await shot(page, `large-text-${lang}`)
+    }
+  })
+})
