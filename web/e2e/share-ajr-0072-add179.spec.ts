@@ -53,14 +53,14 @@ async function setup(page: Page, o: { reduce?: boolean; share?: boolean } = {}) 
     categories: [], class: 'sahih', tier: '', version: h.version ?? null, url: `https://hadeethenc.com/ar/browse/hadith/${h.id}`,
   }
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
     if (u.pathname === '/api/today') return r.fulfill({ json: { day: '2026-10-25', hadith: { ar: hadith, tr: { ...hadith, lang: u.searchParams.get('lang') ?? 'en' } } } })
     return r.fallback()
   })
   await namesRoute(page)
-  await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
   await page.addInitScript(
     ([place, share]) => {
       localStorage.setItem('muslim.welcome.v1', '1')

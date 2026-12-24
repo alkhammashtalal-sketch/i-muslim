@@ -96,7 +96,7 @@ async function stubDay(page: Page) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   // the day's hadith from the sample: a build with data reads its own day-hadith files first (add-on 0072-add236 §2)
   await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
     // outside Arabic the Worker gives only a hadith the reader understands (add-on 0072-add177 §2): with its row in the
@@ -106,7 +106,7 @@ async function stubDay(page: Page) {
     return r.fallback()
   })
   await namesRoute(page)
-  await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
 }
 
 /** `look`: the home's look in the reader's settings (the settings API, as e2e/home-sky-0072-add220.spec.ts): D compares

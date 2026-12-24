@@ -42,7 +42,7 @@ async function setup(page: Page, o: { time?: string } = {}) {
   // The page's /api requests (the tasbih's hadith texts, the name's evidence) answered by next, as the web app on next
   // gets them; anything else leaving the page is refused.
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', async (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, async (r) => {
     const u = new URL(r.request().url())
     if (r.request().method() !== 'GET') return r.abort()
     const res = await r.fetch({ url: API + u.pathname + u.search }).catch(() => null)

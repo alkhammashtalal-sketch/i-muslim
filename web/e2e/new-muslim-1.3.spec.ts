@@ -26,7 +26,7 @@ const HADITH = base.hadith as Record<string, { text: string; grade: string }>
 
 async function quiet(page: Page) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
 }
 async function shot(page: Page, name: string, full = false) {
   if (!SHOTS) return

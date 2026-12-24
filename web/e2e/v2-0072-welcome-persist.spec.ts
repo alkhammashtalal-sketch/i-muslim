@@ -20,7 +20,7 @@ test.skip(({ isMobile }) => !isMobile, 'phone-sized only')
 test.use({ serviceWorkers: 'block', storageState: { cookies: [], origins: [] } })
 
 const SETTINGS = 'imuslim.settings.v1'
-const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
 const welcome = (page: Page) => page.getByTestId('welcome')
 const home = (page: Page) => page.locator('#q')
 

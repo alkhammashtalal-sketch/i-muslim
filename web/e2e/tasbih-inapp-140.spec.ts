@@ -34,7 +34,7 @@ for (const d of [
       await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
       await workerRoutes(page, ['adhkar', 'hadith'])
       let slow = false
-      await page.route(/\/api\//, async (r) => {
+      await page.route(/^https?:\/\/[^/]+\/api\//, async (r) => {
         if (slow) await new Promise((f) => setTimeout(f, 1500))
         await r.fallback()
       })

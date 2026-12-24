@@ -76,6 +76,18 @@ async function asIosApp(page: Page) {
         schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
         checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
       },
+      // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): the whole set in one apply, never the
+      // plugin's schedule. Refused as AlertPlan.swift's `wanted` refuses: no whole, non-negative id or no numeric extra.at.
+      AlertPlan: {
+        apply: (o) => {
+          const ns = (o as { notifications: { id?: unknown; extra?: { at?: unknown } }[] }).notifications
+          const ok = ns.filter((n) => Number.isInteger(n.id) && (n.id as number) >= 0 && Number.isFinite(n.extra?.at))
+          if (ok.length !== ns.length) throw new Error(`AlertPlan would refuse ${ns.length - ok.length}`)
+          return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }
+        },
+        log: () => ({ text: '', count: 0 }),
+        late: () => ({ count: 0, maxSec: 0 }),
+      },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
     const w = window as unknown as Record<string, unknown>
@@ -187,7 +199,7 @@ for (const z of MUEZZINS) {
         }))
         await expect
           .poll(async () => {
-            const last = (await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').pop()
+            const last = (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').pop()
             return Object.fromEntries(PRAYERS.map((q) => {
               const of = (last?.options.notifications ?? []).filter((n) => n.extra.kind === q)
               return [q, { sounds: [...new Set(of.map((n) => n.sound))], named: of.length > 0 && of.every((n) => `${n.title} ${n.body}`.includes(NAME_AR[q])) }]
