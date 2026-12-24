@@ -50,8 +50,14 @@ const DEFAULT_ORDER = () => ['shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'sa
  *  0072-add220 §2); «شاركهم الأجر» hidden. */
 const SAVED_ORDER = () => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf']
 /** The reference build's words renamed since: «كتب العقيدة» → «مكتبة العقيدة» (add-on 0072-add220 §2) → «المكتبة», the
- *  app's own word, once the tile opened every book (library-34; fixes-34, fix 3). */
-const RENAMED = (line: string) => line.replace(/م?كتبة?العقيدة/, 'المكتبة').replace(/(Books|Library) ofcreed/, 'Library')
+ *  app's own word, once the tile opened every book (library-34; fixes-34, fix 3); the cards' button «شارك العلم» →
+ *  «شارك كبطاقة», one name everywhere (all-pages-1224 §3). */
+const RENAMED = (line: string) =>
+  line
+    .replace(/م?كتبة?العقيدة/, 'المكتبة')
+    .replace(/(Books|Library) ofcreed/, 'Library')
+    .replace(/شارك العلم$/, 'شارك كبطاقة')
+    .replace(/Share knowledge$/, 'Share as a card')
 const COMBOS = [
   ['ar', 390],
   ['ar', 360],

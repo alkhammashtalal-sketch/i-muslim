@@ -18,6 +18,8 @@ import { FastingSheet } from './FastingSheet'
 import { FAST } from './strings-fasting'
 import { fill, gregorianText, hijriWritten, num } from './format'
 import { getHadith, hadeethEncUrl, type HadithView } from './hadith-client'
+import { ShareAsCard } from '../cards/ShareAsCard'
+import { shareable } from '../cards/shareable'
 import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { contentDir } from '../lang/served'
 import { fatwa, mawlidExcerpt } from './fatwas'
@@ -407,6 +409,8 @@ export function EventHadith({ event }: { event: CalEvent }) {
           {s.openSource}
         </a>
       </Sheet>
+      {/* «شارك كبطاقة» (all-pages-1224 §3): the occasion's hadith under its name */}
+      {shareable(h) && <ShareAsCard testId={`event-cards-${event.key}`} make={async () => (await import('../cards/decks')).toolHadithDeck(h, lang, { title: s.events[event.key as keyof typeof s.events] ?? event.name })} />}
     </div>
   )
 }

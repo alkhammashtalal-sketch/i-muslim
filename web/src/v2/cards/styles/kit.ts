@@ -93,8 +93,9 @@ export type Frame = { W: number; H: number; shape: Shape; story: boolean; safe: 
 /** The app's pictures a design may draw with (loaded by ../draw.ts for the designs that use them): the welcome
  *  painting's starless lapis (art/lapis3x.webp), the shamsa (art/medallion.png), the sky's gold (art/sky-gold-mask.png). */
 export type LookPics = { lapis?: HTMLImageElement | null; shamsa?: HTMLImageElement | null; gold?: HTMLImageElement | null; marble?: HTMLImageElement | null; extra?: Record<string, HTMLImageElement | null> }
-/** The place of a card's text and its head and foot lines. */
-export type Layout = { x0: number; x1: number; top: number; bottom: number; headY: number; footY: number }
+/** The place of a card's text and its head and foot lines; `headMore`: what a heading of several lines adds under
+ *  `headY`, for a design that draws a rule under its head. */
+export type Layout = { x0: number; x1: number; top: number; bottom: number; headY: number; footY: number; headMore?: number }
 
 /** A design drawn by this folder (the ten of add-on 0072-add162 §٤): its look, beside its faces. */
 export type Look = {
@@ -106,6 +107,9 @@ export type Look = {
   head: 'col' | 'row'
   /** the text's place at a size (its default: ../draw.ts lookLayout) */
   layout?: (f: Frame) => Partial<Layout>
+  /** the width its opening has for the heading, at the height of its first line `y` (an arch is narrower there than the
+   *  text's column); none: the column's */
+  headW?: (f: Frame, y: number) => number
   /** the ground and its ornament, drawn by code (no picture) */
   ground: (ctx: CanvasRenderingContext2D, f: Frame, box: Layout) => void
   /** the cover's emblem, `size` square from (x, y); the name's ink and the ground it is written on, and the shape it is
