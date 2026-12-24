@@ -157,6 +157,10 @@ describe('off: the settings as they were (ramadan-148)', () => {
       // the engine at the launch, a screen change and the way back, set aside as their own
       .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
+      // the bar's language button centred by its ink (rules8-1224, CLAUDE.md §8): two imports, the hook, and its ref
+      .replace("import { useInk } from './v2/use-ink'\nimport { BAR_INK } from './v2/ink-frames-rules8'\n", '')
+      .replace(/ {2}\/\/ the bar's language button centred by its ink[^\n]*\n {2}const barInk = useInk\(true, BAR_INK\)\n/, '')
+      .replace('className="v2-lang-pill" ref={barInk} onClick', 'className="v2-lang-pill" onClick')
       // the name Android's back button finds «سؤال جديد» by (play-back-1210, native/android/back.ts)
       .replace('aria-label={t.newChat} data-testid="new-chat">', 'aria-label={t.newChat}>')
       // and the answer it clears in either design of «اسأل» (24 Dec): the shell's mark, and the event App.tsx hears

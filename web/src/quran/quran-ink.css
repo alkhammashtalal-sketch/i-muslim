@@ -1,0 +1,14 @@
+/* «القرآن»'s shortcut tiles, each an icon over its words, centred together by their ink (CLAUDE.md §8, Talal 3 Dec
+ * 09:43; item rules8-1224): QuranIndex.tsx watchInk (v2/ink-centre.ts) sets --ink-y on a tile whose ink sits off its
+ * middle («المحفوظات» and «القرّاء» in English and French sat 2–2.4 px low); the sum of the two paddings kept, so the
+ * tile keeps its height. Over reading.css's `padding: 8px 4px`, and its 2 px at the sides to 360 px wide, both as they
+ * are there. */
+.rd-shortcuts .rd-shortcut {
+  padding: calc(8px + var(--ink-y, 0px)) 4px calc(8px - var(--ink-y, 0px));
+}
+@media (max-width: 360px) {
+  .rd-shortcuts .rd-shortcut {
+    padding-right: 2px;
+    padding-left: 2px;
+  }
+}

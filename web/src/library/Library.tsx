@@ -13,6 +13,9 @@ import { IconChevronEnd, IconExternalV2 } from '../v2/answer/icons'
 import { openToday } from '../v2/daily/Screen'
 import { SOURCES_PATH } from '../v2/sources/paths'
 import { langName } from '../v2/sources/registry'
+import { LatinRuns } from '../v2/sources/latin-runs'
+import { useInk } from '../v2/use-ink'
+import { LIB_INK } from '../v2/ink-frames-rules8'
 import '../v2/sources/sources.css'
 import './library-books.css'
 import { LibraryTabs } from './LibraryTabs'
@@ -73,12 +76,12 @@ function BookCard({ b, focus }: { b: Book; focus: boolean }) {
       </h3>
       {author && (
         <p className="lib-by" lang={author.lang} dir={dirOf(author.lang)}>
-          {author.text}
+          <LatinRuns text={author.text} />
         </p>
       )}
       {publisher && (
         <p className="lib-pub" lang={publisher.lang} dir={dirOf(publisher.lang)}>
-          {publisher.text}
+          <LatinRuns text={publisher.text} />
         </p>
       )}
       <p className="lib-pub">
@@ -142,8 +145,10 @@ function BookCard({ b, focus }: { b: Book; focus: boolean }) {
 export function Library({ entry }: { entry?: string }) {
   const { lang } = useI18n()
   const s = LIB[lang]
+  // «اقرأ» and «افتح المصدر» centred by their ink (CLAUDE.md §8; ink-frames-rules8.ts)
+  const ink = useInk(false, LIB_INK)
   return (
-    <div className="reader-index lib" data-testid="library">
+    <div className="reader-index lib" data-testid="library" ref={ink}>
       <LibraryTabs current="books" />
       <h1 className="lib-h1">{s.title}</h1>
       <p className="sr-intro">{s.intro}</p>

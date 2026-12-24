@@ -333,5 +333,72 @@
     },
     "rendered": "Both sides rendered the same way under the lock spec (--update-snapshots=all, mobile project, Chrome, CSS scale): c8f3c5830 (build:native, before) against talal1216-home (build:native, after). Every differing pixel by region: rails = the page ::before/::after boxes (x 12-22 and W-20..W-10, from 636.5 px on 16promax and 542.4 px on se) and 2 px around; palmette = the band right end (16promax x 404-440, y 770-802; outside the se frame); status = y < env(safe-area-inset-top) = 0 rows; colophon = the closing gold rule under the page (.mh-colophon::after, 0 in both: it is below the first screen, taken off with the rails for the same words, «لا من تحت ولا من الجنبين»); sunPathNoise = the animated dots of the sun path (16promax x 120-185 y 410-480, se x 115-150 y 350-390), which differ by the same 21 and 9 pixels (max 7) between two runs of the same after build; outside = everything else, 0. Against add265 previous references the floating bar also differs (max 56), and equally between them and the fresh c8f3c5830 render: drift before this change, within the lock tolerance.",
     "kept": "The welcome, the language picker, «السماء» (today, today-cards) unchanged: their references and hashes as they were."
+  },
+  "rules8-1224": {
+    "approval": "القاعدة الثابتة «التوسيط البصري» (طلال 3 ديس 09:43، CLAUDE.md §8)، لا اعتماد من طلال للقطة نفسها",
+    "approvedBy": "Talal (the standing rule, not this image)",
+    "notApproved": "Talal has not approved this image: what he set is the rule. No reference is taken again under this line; a re-take needs the coordinator's own confirmation, as talal-1216's.",
+    "note": "rules8-1224: «العربية» وسطر المناسبة وعنوان «الصلاة القادمة» في أول شاشة من «السماء في المحراب» في وسط إطاراتها بالحبر",
+    "date": "2026-12-24",
+    "rule": {
+      "date": "2026-12-03T09:43+03:00",
+      "where": "CLAUDE.md §8 «التوسيط البصري» (written by def7cf6f5, on next; this branch's copy of the file is older)",
+      "words": "أي كلمة أي حرف أي شيء يكون متوسط المشهد اللي هو فيه أو البرواز اللي هو فيه، ما يكون نازل بزيادة"
+    },
+    "reason": "The language button's words sat low in their pill, the occasion's line low in its own, and the band's title high in its cartouche (Amiri), by their ink. ink-nudge.ts moves the words alone (web/src/v2/ink-frames-rules8.ts HEAD_INK, OCC_INK, BAND_INK; MihrabHome.tsx, TitleBand.tsx, 59ca6e141): no frame, picture or other word moves.",
+    "from": "59ca6e141",
+    "files": {},
+    "moved": {
+      "16promax": {
+        "العربية": {
+          "x": 0.68,
+          "y": -1.17
+        },
+        "المناسبة": {
+          "x": 0.17,
+          "y": -1
+        },
+        "الصلاة القادمة": {
+          "x": 0,
+          "y": 2.17
+        }
+      },
+      "se": {
+        "العربية": {
+          "x": 0,
+          "y": -0.25
+        },
+        "المناسبة": {
+          "x": 0.25,
+          "y": -1
+        },
+        "الصلاة القادمة": {
+          "x": 0,
+          "y": 2.25
+        }
+      }
+    },
+    "diff": {
+      "16promax": {
+        "العربية": 341,
+        "المناسبة": 643,
+        "الصلاة القادمة": 882,
+        "changed": 1866,
+        "outside": 0,
+        "sunPathNoise": 113,
+        "total": 420640
+      },
+      "se": {
+        "العربية": 0,
+        "المناسبة": 0,
+        "الصلاة القادمة": 0,
+        "changed": 0,
+        "outside": 0,
+        "sunPathNoise": 21,
+        "total": 250125
+      }
+    },
+    "rendered": "CSS px, down and right positive, for the day of the lock spec (25 Oct 2026 10:00) in Arabic, on its two devices (16 Pro Max 440x956 @3, SE 375x667 @2): the dev server of rules8-fix-1224 in Chrome on Linux, 24 Dec 2026, the measure (ink-nudge) refused against the measure read, each frame's words read from their own box. The amounts are the measure's own for the letters as that engine draws them; the iPhone's may differ by a fraction. diff: pixels of the CSS-scale picture that differ by more than 1 of 255, by frame; sunPathNoise: the sun path's animated dots, which differ between two runs of the same code (911 pixels on 16 Pro Max); outside: everything else. On the SE the occasion's line is behind the floating bar and the band's title starts under the first screen, so nothing seen there changes.",
+    "kept": "Every reference and its hash as they were (today-mihrab-* are talal-1216's): the move is within the lock's tolerance (1 % of the pixels). The lock spec itself was not run with this line: its references are the Mac's (darwin). The welcome and the language picker do not read these frames."
   }
 }
