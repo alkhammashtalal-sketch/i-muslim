@@ -129,3 +129,9 @@
     --bar: rgba(255, 255, 255, 0.97);
   }
 }
+/* By night «حبر»'s own pages show it in the warm white of the approved board (all-pages-1224/screens/times-night.png,
+ * 24 Dec; the coordinator's decision of that day): white at 64 % over the night's dark ground read as a grey,
+ * (165, 172, 182). Its ground alone: its shape, its size and its words, its day, and the home are as they were. */
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .v2-nav {
+  --bar: #f2f1ed;
+}

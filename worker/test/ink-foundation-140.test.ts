@@ -311,7 +311,7 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     // on the home the bars and meta tags are the home's own
     expect(rt).toMatch(/if \(s\.style !== 'ink' \|\| root\.hasAttribute\('data-ink-home'\)\) \{\n\s+meta\('theme-color'\)\?\.setAttribute\('content', ORIGINAL\.theme\)/)
   })
-  it('the bottom bar keeps its own design in both styles and on every screen (Talal 10:21 «طيب عدل الشريط السفلي»)', () => {
+  it('the bottom bar keeps its own design in both styles and on every screen (Talal 10:21 «طيب عدل الشريط السفلي»), its ground by night in «حبر» the approved board’s', () => {
     // no component rule of «حبر» names the bar
     for (const [sel] of COMP) expect(sel).not.toMatch(/v2-nav/)
     expect(read('web/src/theme/ink-components.css').replace(/\/\*[\s\S]*?\*\//g, '')).not.toMatch(/v2-nav/)
@@ -332,6 +332,10 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     const noBlur = base.filter(([s]) => s === ':root').find(([, d]) => d['--bar'] && d['--bar'] !== root['--bar'])![1]
     expect(reset[1][1]).toEqual({ '--bar': noBlur['--bar'] })
     expect(read('web/src/theme/tokens-ink.css')).toContain("@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {\n  :root[data-style='ink'] .v2-nav {")
+    // and one thing more, by night, off the home: the warm white of the approved board (all-pages-1224/screens/
+    // times-night.png), where the glass over the dark ground read as a grey (165, 172, 182); the coordinator's decision of
+    // 24 Dec. Its ground alone, so neither its shape, its size, its words nor its day is touched
+    expect(TOK.filter(([s]) => /v2-nav/.test(s)).slice(2)).toEqual([[":root[data-style='ink']:not([data-ink-home])[data-ink='night'] .v2-nav", { '--bar': '#f2f1ed' }]])
   })
   it('the day and the night as §2 gives them', () => {
     expect(vars(DAY)).toMatchObject({ '--bg': '#f4efe5', '--raised': '#fbf8f1', '--text': '#17202d', '--muted': '#6b655c', '--gold-dark': '#7e6230', '--gold': '#a3824b', '--hair': 'rgba(23, 32, 45, 0.13)', '--surface': 'rgba(23, 32, 45, 0.035)', '--warn': '#a4472d' })
@@ -491,10 +495,12 @@ describe('6. contrast in both variants: text ≥ 4.5:1, icons ≥ 3:1 (WCAG)', (
     const words = parse(/\.v2-nav a \{[^}]*?color: (#[0-9a-f]{6});/.exec(shell)![1])
     const root = rules(read('web/src/styles/tokens.css')).find(([x]) => x === ':root')![1]
     const glass = parse(root['--bar'])
+    // «حبر»'s night gives it the board's warm white instead (tokens-ink.css), whatever passes under it
+    const board = parse(TOK.find(([s]) => s === ":root[data-style='ink']:not([data-ink-home])[data-ink='night'] .v2-nav")![1]['--bar'])
     const low: string[] = []
     const night = variants().filter((x) => x.name.startsWith('night'))
     for (const { name, grounds } of [...night, { name: 'black under the glass', grounds: { ground: [0, 0, 0, 1] as RGBA } }]) {
-      const pill = over(glass, grounds.ground)
+      const pill = over(name.startsWith('night') ? board : glass, grounds.ground)
       const w = ratio(words, pill)
       const edge = ratio(pill, grounds.ground)
       results.push(`bar ${name}: words ${w.toFixed(2)}, pill on the ground ${edge.toFixed(2)}`)
