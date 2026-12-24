@@ -54,8 +54,8 @@ export function watchAir(page: HTMLElement): () => void {
     const read = () =>
       shown.map(([name, el]): Line => {
         const r = el.getBoundingClientRect()
-        // the band is a frame: its own edges; the others by their letters
-        const i = (name === 'band' ? null : inkBox(el)) ?? r
+        // the band by its drawn edges (its picture stands 2 px under its box's top: TitleBand.tsx); the others by their letters
+        const i = (name === 'band' ? el.querySelector('.mh-band-svg > rect')?.getBoundingClientRect() : inkBox(el)) ?? r
         return { top: i.top - r.top, ink: i.bottom - i.top, foot: r.bottom - i.bottom }
       })
     // the room, with the page at its top: from the medallion's foot to the app's bar
@@ -79,10 +79,11 @@ export function watchAir(page: HTMLElement): () => void {
       else put('k', null)
     }
     marginsOf(airOf(room, lines), lines).forEach((m, i) => put(shown[i][0], quarter(m)))
+    // the title in the middle of the cartouche as drawn
     const title = page.querySelector<HTMLElement>('.mh-next .mh-band-h')
+    const f = page.querySelector('.mh-next .mh-band-svg [data-frame]')?.getBoundingClientRect()
     const ink = title && inkBox(title)
-    if (!ink) return put('title', null)
-    const f = title.getBoundingClientRect()
+    if (!ink || !f) return put('title', null)
     put('title', quarter((parseFloat(page.style.getPropertyValue('--oa-title')) || 0) + (f.top + f.bottom - ink.top - ink.bottom) / 2))
   }
   let raf = 0

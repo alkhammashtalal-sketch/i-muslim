@@ -69,7 +69,7 @@ const lines = (page: Page) =>
       return [base - t.actualBoundingBoxAscent, base + t.actualBoundingBoxDescent] as const
     }
     const id = (x: string) => `[data-testid=${x}]`
-    return { medal: box('.mh-medal-svg')!, label: ink(id('mihrab-kaaba-label'))!, band: box('.mh-next .mh-band-title')!, title: ink('.mh-next .mh-band-h')!, big: ink(id('occ-big'))!, meaning: ink(id('occ-meaning')), next: ink(id('occ-next'))!, bar: box('.v2-nav')! }
+    return { medal: box('.mh-medal-svg')!, label: ink(id('mihrab-kaaba-label'))!, band: box('.mh-next .mh-band-svg > rect')!, frame: box('.mh-next .mh-band-svg [data-frame]')!, title: ink('.mh-next .mh-band-h')!, big: ink(id('occ-big'))!, meaning: ink(id('occ-meaning')), next: ink(id('occ-next'))!, bar: box('.v2-nav')! }
   })
 /** The least room between any ornament drawn, its sway at its widest, and any text's letters or button in its scene. */
 const room = (page: Page, scene: string) =>
@@ -267,7 +267,7 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
       await page.waitForSelector('[data-testid=occ-next]')
       await page.evaluate(() => document.fonts.ready)
       // the title is centred by its ink once its size is set (occ-air.ts); its first line is what `lines` reads
-      const off = (x: Awaited<ReturnType<typeof lines>>) => Math.abs((x.title[0] + x.title[1]) / 2 - (x.band[0] + x.band[1]) / 2)
+      const off = (x: Awaited<ReturnType<typeof lines>>) => Math.abs((x.title[0] + x.title[1]) / 2 - (x.frame[0] + x.frame[1]) / 2)
       await expect.poll(async () => off(await lines(page)), { message: `${lang} ${when}: the title in the middle`, timeout: 8000 }).toBeLessThanOrEqual(1)
       const l = await lines(page)
       const at = `${lang} ${when} ${JSON.stringify(l)}`

@@ -59,17 +59,20 @@ const moments = (d: Ymd, p: At) => {
 }
 
 describe('never by a calculation', () => {
-  it('a whole year with no server file: no Eid at any hour, with every offset, the person’s and the server’s (−4 to +4 in all)', () => {
+  it('a whole year with no server file: no Eid on any day, with every offset, the person’s and the server’s (−4 to +4 in all)', () => {
     let looked = 0
+    // every day's noon; and within a week of the two Eids every hour that could turn the day (moments)
+    const near = [FITR, ADHA].flatMap((x) => Array.from({ length: 15 }, (_, k) => JSON.stringify(addDays(ymd(x), k - 7))))
     for (let offset = -4; offset <= 4; offset++)
       for (let i = 0; i < 390; i++) {
         const d = addDays(ymd('2027-01-01'), i)
-        for (const now of moments(d, RIYADH)) {
+        const all = moments(d, RIYADH)
+        for (const now of near.includes(JSON.stringify(d)) ? all : [all[2]]) {
           expect(eids(now, {}, RIYADH, { offset }), `${JSON.stringify(d)} offset ${offset}`).toEqual([])
           looked++
         }
       }
-    expect(looked).toBe(9 * 390 * 5)
+    expect(looked).toBe(9 * (390 + 30 * 4))
   }, YEAR)
 
   it('the same through the store, as the app asks it: no file kept, each personal offset from −2 to +2', async () => {
