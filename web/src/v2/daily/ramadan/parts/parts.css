@@ -1,6 +1,9 @@
 /* The Ramadan page's sections (Ramadan 1.4.0; RamadanParts.tsx, KhatmaSheet.tsx): the daily screens' own cards, rows and
  * buttons; here only what they lack: the fold of «عند الإفطار», the iftar's words with no box of their own (one frame for
  * a section, CLAUDE.md §8), and the khatma's lines. Loaded with the page, never at the first screen. */
+.rp-iftar {
+  scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 72px);
+}
 .rp-iftar h2 {
   margin: 0;
 }

@@ -307,6 +307,12 @@ describe('the wiring of D4 on the khatma\'s page', () => {
       .filter((f) => /\bsetWard\(/.test(fs.readFileSync(f, 'utf8').replace(/^\s*\/\/.*$/gm, '').replace(/\/\*[\s\S]*?\*\//g, '')))
       .map((f) => path.relative(root, f))
       .sort()
-    expect(writers).toEqual(['web/src/native/ward-default.ts', 'web/src/v2/reading/Ward.tsx'])
+    // «ختمة رمضان» (Ramadan 1.4.0, r140/spec.md §4) writes it too and does not call khatmaBegun: its own sheet asks
+    // «ذكّرني كل يوم» for the plan's goal, so D4's reminder over it would call the same reading twice a night
+    const ramadan = ['web/src/v2/daily/ramadan/parts/KhatmaSheet.tsx', 'web/src/v2/daily/ramadan/parts/RamadanParts.tsx']
+    expect(writers).toEqual(['web/src/native/ward-default.ts', ...ramadan, 'web/src/v2/reading/Ward.tsx'])
+    const sheet = fs.readFileSync(path.join(root, ramadan[0]), 'utf8')
+    expect(sheet).toContain('withKhatmaGoal(')
+    expect(sheet).toContain('const wardRings = native && ward.reminder')
   })
 })

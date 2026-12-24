@@ -6,7 +6,7 @@
 //     takhrij), open from Asr to Isha on a day of Ramadan and folded otherwise; the person's own tap wins;
 //   - «منبّه السحور»: its state, opening its controls (native/SuhoorSettings.tsx); in the app only;
 //   - «ختمة رمضان»: in Ramadan, the plan over «وردي» itself (khatma.ts), its pages today, and its reminder as a goal.
-import { useEffect, useMemo, useState, type MouseEvent } from 'react'
+import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../../../i18n'
 import { Sheet } from '../../../../components/Sheet'
 import { GOALS_EVENT, loadGoals, saveGoals, setDone, type Goal } from '../../../../daily/goals'
@@ -75,14 +75,24 @@ export function RamadanParts({ input, skin, toAdhkar }: { input: PartsInput; ski
 function IftarSection({ open: due, card }: { open: boolean; card: string }) {
   const { lang } = useI18n()
   const notes = useNotes()
-  const [picked, setPicked] = useState<boolean | null>(null)
-  useEffect(() => setPicked(null), [due])
+  // opened from the Maghrib adhan's notification (native/iftar-tap.ts): open, and brought to the top of the screen
+  const [asked] = useState(() => new URLSearchParams(location.search).get('part') === 'iftar')
+  const [picked, setPicked] = useState<boolean | null>(asked ? true : null)
+  const was = useRef(due)
+  useEffect(() => {
+    if (was.current !== due) setPicked(null)
+    was.current = due
+  }, [due])
+  const box = useRef<HTMLElement>(null)
+  useEffect(() => {
+    if (asked) box.current?.scrollIntoView({ block: 'start' })
+  }, [asked])
   const sit = situation('iftar')
   const cur = sit && stepsOf(sit)[0]
   if (!sit || !cur) return null
   const open = picked ?? due
   return (
-    <section className={`${card} rp-iftar`} aria-labelledby="rp-iftar-h" data-testid="ramadan-iftar" data-open={open}>
+    <section ref={box} className={`${card} rp-iftar`} aria-labelledby="rp-iftar-h" data-testid="ramadan-iftar" data-open={open}>
       <h2 id="rp-iftar-h">
         <button type="button" className="rp-fold" aria-expanded={open} aria-controls="rp-iftar-body" onClick={() => setPicked(!open)}>
           <span>{RAMADAN_PARTS[lang].iftarTitle}</span>
