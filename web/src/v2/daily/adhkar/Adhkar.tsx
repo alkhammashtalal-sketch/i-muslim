@@ -150,6 +150,7 @@ function DhikrCard({
   grade,
   tier,
   attribution,
+  composed,
   tr,
   counter,
   virtue,
@@ -163,6 +164,9 @@ function DhikrCard({
   grade: string | null
   tier: string
   attribution: string | null
+  /** 3008's morning (0049-add1 أ): our own line, that the hadith has the evening's words, right under the source and never
+   *  folded (the council of 24 Dec 2026, second list, item 1): who reads the box and the grade reads it too. */
+  composed?: ReactNode
   /** The language row's grade and takhrij beside the Arabic (add-on 0072-add160). */
   tr: TrSource | null
   counter?: ReactNode
@@ -197,6 +201,7 @@ function DhikrCard({
           </span>
         )}
       </div>
+      {composed}
       <TrSourceLine tr={tr} tier={tier} />
       {counter}
       {virtue}
@@ -231,15 +236,17 @@ export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; par
       grade={h.grade}
       tier={h.tier}
       attribution={h.attribution}
+      composed={
+        h.composed && (
+          <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
+            {s.composedLine}
+          </p>
+        )
+      }
       tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
       counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
       virtue={<VirtueBlock h={h} part={part} notes={notes} />}
     >
-      {h.composed && (
-        <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
-          {s.composedLine}
-        </p>
-      )}
       <FoldBody h={h} />
     </DhikrCard>
   )

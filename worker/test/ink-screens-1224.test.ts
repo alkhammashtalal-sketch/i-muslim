@@ -67,7 +67,8 @@ const { PARTS, partItems } = await import('../../web/src/v2/daily/adhkar/adhkar-
 const { default: TimesPremium } = await import('../../web/src/v2/polish/times/TimesPremium')
 const { default: MonthPremium } = await import('../../web/src/v2/polish/times/MonthPremium')
 const { AdhkarHome } = await import('../../web/src/v2/polish/mawaqif/AdhkarPremium')
-const { default: AdhkarFocus } = await import('../../web/src/v2/daily/adhkar/focus/AdhkarFocus')
+const { default: AdhkarFocus, SheetBody } = await import('../../web/src/v2/daily/adhkar/focus/AdhkarFocus')
+const { PartCard } = await import('../../web/src/v2/daily/adhkar/Adhkar')
 const { default: TimesInk } = await import('../../web/src/theme/times/TimesInk')
 const { default: MonthInk } = await import('../../web/src/theme/times/MonthInk')
 const { AdhkarHomeInk } = await import('../../web/src/theme/adhkar/AdhkarInk')
@@ -314,6 +315,35 @@ describe('1–2. nothing missing, nothing new: the adhkar', () => {
         }
       expect(bad).toEqual([])
     })
+  // the council of 24 Dec 2026, second list, item 1: who reads the morning's wording and «رواه مسلم» under it reads, there and
+  // then, that the hadith has the evening's. The list's card is one component in both looks
+  it('3008’s morning wording says so on the list’s card itself, right under the source, folded or open, and once; no other dhikr has the line', () => {
+    const morning = partItems(items, 'morning')
+    expect(morning.filter((x) => x.composed).map((x) => x.id)).toEqual(['3008'])
+    for (const part of PARTS)
+      for (const x of partItems(items, part))
+        for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+          const line = `<p class="dhikr-composed" data-testid="composed-${x.id}">`
+          const own = part === 'morning' && x.id === '3008'
+          for (const open of [false, true]) {
+            const html = render(lang, h(PartCard as never, { h: x, part, say: null, notes: null, m2: null, open }))
+            expect(html.split('dhikr-composed').length - 1, `${lang} ${part} ${x.id} open ${open}`).toBe(own ? 1 : 0)
+            if (!own) continue
+            // the source's own block, then the line, before the button that opens the hadith
+            const src = html.indexOf('<div class="dhikr-src">')
+            expect(html.slice(html.indexOf('</div>', src), html.indexOf('</div>', src) + 6 + line.length)).toBe(`</div>${line}`)
+            expect(html.indexOf(line)).toBeLessThan(html.indexOf('class="dhikr-more"'))
+            expect(flat(says(html).text)).toContain(flat(TOOLS[lang].composedLine))
+          }
+          // and the reading mode's sheet does not say again what its screen says
+          expect(render(lang, h(SheetBody as never, { h: x, part, notes: null, fold: true }))).not.toContain('dhikr-composed')
+        }
+  })
+  // item 2 of that list: forty, for Fajr, was read as the hadith of the forty prayers
+  it('a goal is thirty days as it opens, in both looks; the three choices stay, and a goal already kept keeps its own number', () => {
+    for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/polish/goals/use-goals.tsx']) expect(read(f), f).toMatch(/const \[target, setTarget\] = useState\(30\)/)
+    expect(read('web/src/v2/daily/Goals.tsx')).toContain('export const TARGETS = [30, 40, 100]')
+  })
 })
 
 describe('1–2. the tasbih: the screen’s own state, drawn whole', () => {

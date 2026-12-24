@@ -207,6 +207,12 @@
   font-size: 0.8125rem;
   color: var(--muted);
 }
+/* 3008's morning: our line that the hadith has the evening's words, a line of the source above it */
+.ai .tool-card > .dhikr-composed {
+  margin: 4px 0 0;
+  text-align: center;
+  text-wrap: balance;
+}
 .ai .tool-badge,
 .ai .tool-badge-tr,
 .ai .tool-badge.hasan,

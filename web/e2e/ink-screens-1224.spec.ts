@@ -995,6 +995,21 @@ test('23. item 8: the morning’s wording of 3008 says on the reading screen its
   // the evening's own wording needs no such line
   await open(page, reading('3008', 'evening'), { style: 'ink' })
   await expect(page.getByTestId('focus-composed')).toHaveCount(0)
+  // and in the list, on the card itself and not in what it folds (the second list, item 1)
+  const LIST = SCREENS.find((x) => x.key === 'list')!
+  for (const style of ['ink', 'ornate'] as const)
+    for (const lang of Object.keys(said)) {
+      await open(page, LIST, { style, lang })
+      const card = page.locator('[data-hadith="3008"]')
+      const line = card.locator(':scope > .dhikr-src + .dhikr-composed')
+      await expect(line, `the list, ${style} ${lang}`).toHaveText(said[lang])
+      await line.scrollIntoViewIfNeeded()
+      await expect(line).toBeInViewport()
+      await expect(card.locator('.dhikr-more')).toHaveAttribute('aria-expanded', 'false')
+      expect((await line.boundingBox())!.y, `the list, ${style} ${lang}`).toBeLessThan((await card.locator('.dhikr-more').boundingBox())!.y)
+      await card.locator('.dhikr-more').click()
+      await expect(card.locator('.dhikr-composed')).toHaveCount(1)
+    }
 })
 
 test('24. item 10: as the calendar opens its three buttons are whole on the screen with their names, in months of five rows and of six', async ({ page }) => {

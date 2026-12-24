@@ -134,16 +134,8 @@ function FullHadith({ h, fold }: { h: AdhkarItem; fold: boolean }) {
         </svg>
       </button>
       <div id={id} className="dhikr-fold" hidden={!open} data-testid={`fold-${h.id}`}>
-        {open && (
-          <>
-            {h.composed && (
-              <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
-                {s.composedLine}
-              </p>
-            )}
-            <FoldBody h={h} />
-          </>
-        )}
+        {/* (3008's morning line is on the screen itself, under the source, as on the list's card: not again in here) */}
+        {open && <FoldBody h={h} />}
       </div>
     </>
   )
