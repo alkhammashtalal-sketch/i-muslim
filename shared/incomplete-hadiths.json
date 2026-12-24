@@ -1,0 +1,5 @@
+{
+  "_about": "Hadiths whose text in HadeethEnc itself stops before its end, so that the text alone may be taken for the opposite of its meaning (Talal's project, 24 Dec 2026, topics/legacy-1224.md §6). Never chosen for a reader (an answer, the hadith of the day, the same topic, the suggestions) and never shared or made into cards; their page opens with HadeethEnc's explanation whole. The text is never edited (HadeethEnc's terms).",
+  "ids": [{ "id": "6406", "why": "The text ends at the offer of the angel of the mountains; the Prophet's answer (ﷺ) is in HadeethEnc's explanation only (Arabic v1.7.0, English v1.25.0)" }],
+  "benefits_hidden": [{ "id": "65405", "why": "One of HadeethEnc's benefits states, without its limits, a ruling on blood that the source's own hadith 64637 (al-Bukhari) limits: the whole list is hidden until the project's Sharia reviewer decides (24 Dec 2026). The text and the explanation stay as they are" }]
+}

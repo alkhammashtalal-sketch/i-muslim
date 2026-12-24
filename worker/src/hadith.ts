@@ -10,6 +10,7 @@
 //   GET /api/hadith/:id/quiz?lang=xx   → { id, lang, questions }       (primary key (id, lang); hadith-quiz.ts)
 // Texts are returned as stored, never edited (one encoding fix on the way out for Sinhala, siDisplay; decision 418). Weak, mawdu and mixed rows come back with their class, so the page shows
 // their badge (rule 10, V2 §11); they are never the hadith of the day (tier 1 only).
+import { benefitsHidden, incompleteHadith } from '../../shared/incomplete-hadiths'
 import dayConfig from './config/hadith-day.json'
 import dayExclude from './config/hadith-day-exclude.json'
 import dayLangs from './config/hadith-day-langs.json'
@@ -119,7 +120,7 @@ export function toHadith(r: Row): Hadith {
     attribution: si(r.attribution),
     grade: si(r.grade),
     explanation: si(r.explanation),
-    hints: list<string>(r.hints)
+    hints: (benefitsHidden(r.id) ? [] : list<string>(r.hints))
       .filter((h) => typeof h === 'string' && h.trim())
       .map(si),
     words: list<{ word: string; meaning: string }>(r.words_meanings)
@@ -268,7 +269,7 @@ async function hadithAtSeq(env: Env, seq: number, lang: string): Promise<{ ar: H
   // The card takes a grade of exactly «صحيح» (no partial or multiple grade), never a mawquf report (reply 0031-add14
   // §2), and only a hadith under root 3 or 5 (reply 0031-add16 §1). The loader numbers only such rows; this check holds
   // even before D1's seq is renumbered (the day then shows the ayah alone).
-  if (!row || !dayEligible(row)) return null
+  if (!row || !dayEligible(row) || incompleteHadith(row.id)) return null
   return getHadith(env, row.id, lang)
 }
 
@@ -290,7 +291,7 @@ export async function sameTopic(env: Env, id: string, lang = 'ar'): Promise<Hadi
   const rows = await env.DB.batch(ids.map((x) => env.DB.prepare(`SELECT * FROM hadiths WHERE id = ? AND lang = 'ar'`).bind(x)))
   const items: HadithBrief[] = rows
     .map((r) => (r.results as (Row & HadithBrief)[])[0])
-    .filter((r) => r && r.class === 'sahih' && !isMawquf(r))
+    .filter((r) => r && r.class === 'sahih' && !isMawquf(r) && !incompleteHadith(r.id))
     .map(({ id: i, text, grade, attribution }) => ({ id: i, text, grade, attribution }))
   if (lang === 'ar' || !items.length) return items
   const trs = await env.DB.batch(items.map((x) => env.DB.prepare(`SELECT text FROM hadiths WHERE id = ? AND lang = ?`).bind(x.id, lang)))
