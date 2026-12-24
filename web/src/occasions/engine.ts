@@ -91,10 +91,12 @@ export const OCCASIONS = register([
 export const DEFAULT_ON: Readonly<Record<OccasionKey, boolean>> = Object.freeze({
   ramadan: true,
   lastTen: true,
-  eidFitr: false,
+  // islamic-art-1224.md: the two Eids' identity (the greeting on the home, the hanging stars) is built behind
+  // VITE_OCC_LANTERNS; without it they stay off, whatever the server's file says
+  eidFitr: import.meta.env.VITE_OCC_LANTERNS === 'on',
   dhulHijjahTen: false,
   arafah: false,
-  eidAdha: false,
+  eidAdha: import.meta.env.VITE_OCC_LANTERNS === 'on',
   tashreeq: false,
   tasuaAshura: false,
 })

@@ -4,11 +4,12 @@
 // (time-of-day colour, slow clouds, three ridges), the date block, and the sun path from Fajr to Isha in order B.
 // Drawn at the board's 430 × 600 and scaled as a whole to the screen's width; lowered under the safe area so «مسلم»
 // sits at least 8 pt below its top inset (the Dynamic Island never covers it).
-import { useEffect, useId, useMemo, useRef, type ReactNode } from 'react'
+import { useEffect, useId, useMemo, useRef, type ReactNode, type RefObject } from 'react'
 import GEO from './geometry.gen.json'
 import { Arch, ArchP, G, G2, GD, GL, bandD, cartoucheD, crescentD, lattice, sparklePts, starPts, sunRays, type LatticeShape } from './geo'
 import { BOX, KINDS, THEMES, U0, U1, alt, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type SkyKey, type Times } from './sunpath'
 import type { PrayerKey } from './geo'
+import { moonLit, moonPath } from '../../occasions-art/model'
 
 export const HB = 600
 /** The room above the hero mirrored on the home (mihrab.css, talal-1216 §2), in the hero's units: more than the most the
@@ -218,7 +219,10 @@ const Medallion = ({ cx, cy, R }: { cx: number; cy: number; R: number }) => (
 
 /** The frame over the sky (gen7.crest_svg, swapped; gen6.hero_svg for the iwan and the band): the lapis spandrels with
  *  their lattice, the arch's gold line and its companions, the one glint, then the header's ornament. */
-function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: ArchKind; crest?: CrestKind }) {
+function Frame({ day, arch = 'lobed', crest = 'dawn', occ }: { day: boolean; arch?: ArchKind; crest?: CrestKind; occ?: HeroOccasion }) {
+  // on an Eid the sun is lit whatever the hour; in Ramadan the moon stands as it is on that day (islamic-art-1224.md)
+  const sunLit = day || (import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ?.eid)
+  const moonDay = import.meta.env.VITE_OCC_LANTERNS === 'on' ? occ?.moonDay : undefined
   const id = useId().replace(/:/g, '')
   const [sx, sy] = SUN_C
   const [mx, my] = MOON_C
@@ -325,7 +329,7 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
       {crest === 'crown' ? (
         <>
           <Medallion cx={CROWN.sun[0]} cy={CROWN.sun[1]} R={CROWN.R} />
-          <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
+          <g opacity={sunLit ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={sunLit ? '1' : '0'}>
             {CROWN_RAYS.map((r, i) => (
               <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
             ))}
@@ -334,22 +338,22 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
           </g>
           <Medallion cx={CROWN.moon[0]} cy={CROWN.moon[1]} R={CROWN.R} />
           <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
-            <path d={CROWN_CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
+            {import.meta.env.VITE_OCC_LANTERNS === 'on' && moonDay ? <MoonPhase day={moonDay} cx={CROWN.moon[0]} cy={CROWN.moon[1]} r={13.5} night={!day} /> : <path d={CROWN_CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />}
           </g>
         </>
       ) : (
         <>
-          <g opacity={day ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={day ? '1' : '0'}>
-            {crest === 'dawn' && day && <circle cx={sx} cy={sy} r={(14 * 4.2).toFixed(1)} fill={`url(#${id}sug)`} style={{ mixBlendMode: 'screen' }} />}
+          <g opacity={sunLit ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={sunLit ? '1' : '0'}>
+            {crest === 'dawn' && sunLit && <circle cx={sx} cy={sy} r={(14 * 4.2).toFixed(1)} fill={`url(#${id}sug)`} style={{ mixBlendMode: 'screen' }} />}
             {RAYS.map((r, i) => (
               <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={GL} strokeWidth={r.w} strokeLinecap="round" />
             ))}
             <circle cx={sx} cy={sy} r={14} fill={`url(#${id}su)`} stroke={GD} strokeWidth=".8" />
             <circle cx={sx} cy={sy} r={(14 * 0.72).toFixed(2)} fill="none" stroke={GD} strokeWidth=".5" opacity=".7" />
           </g>
-          <g opacity={day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
+          <g opacity={import.meta.env.VITE_OCC_LANTERNS === 'on' && moonDay && day ? 0.92 : day ? 0.55 : 1} data-testid="mihrab-moon-emblem" data-lit={day ? '0' : '1'}>
             {crest === 'dawn' && !day && <circle cx={mx} cy={my} r={(19 * 3.8).toFixed(1)} fill={`url(#${id}mng)`} style={{ mixBlendMode: 'screen' }} />}
-            <path d={CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />
+            {import.meta.env.VITE_OCC_LANTERNS === 'on' && moonDay ? <MoonPhase day={moonDay} cx={MOON_C[0]} cy={MOON_C[1]} r={20.4} night={!day} /> : <path d={CRESCENT} fill={`url(#${id}mn)`} stroke={GD} strokeWidth=".7" />}
           </g>
         </>
       )}
@@ -374,6 +378,22 @@ function Frame({ day, arch = 'lobed', crest = 'dawn' }: { day: boolean; arch?: A
   )
 }
 
+/** What an occasion changes in the frame's two emblems (none: the frame as it is). */
+export type HeroOccasion = { eid: boolean; moonDay?: number }
+
+/** The moon in Ramadan as it is on the day (the board's disc: its lapis dark part in a gold ring, the lit part gold). */
+function MoonPhase({ day, cx, cy, r, night }: { day: number; cx: number; cy: number; r: number; night: boolean }) {
+  return (
+    <g data-testid="mihrab-moon-phase" data-day={day} data-moon={moonLit(day).toFixed(2)}>
+      <circle cx={cx} cy={cy} r={r + 0.9} fill="#1b2a54" stroke={G} strokeWidth="1" />
+      <path d={moonPath(day, cx, cy, r)} fill={night ? '#f3d68c' : '#cdae72'} />
+    </g>
+  )
+}
+
+/** The arch's own line by its kind, for what hangs from it (occasions-art/). */
+export const archLine = (arch: ArchKind) => SHAPES[arch].line
+
 export type HeroData = {
   sky: SkyKey
   day: boolean
@@ -385,7 +405,7 @@ export type HeroData = {
 }
 
 /** The hero at the board's size, scaled to the width by its parent (MihrabHome sets --s). */
-export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn' }: { data: HeroData; header: ReactNode; date: ReactNode; still: boolean; arch?: ArchKind; crest?: CrestKind }) {
+export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn', occ, hang }: { data: HeroData; header: ReactNode; date: ReactNode; still: boolean; arch?: ArchKind; crest?: CrestKind; occ?: HeroOccasion; hang?: (scene: RefObject<HTMLDivElement | null>) => ReactNode }) {
   const box = useRef<HTMLDivElement>(null)
   // the motion of the board (the glint once, the path's drawing and the sun's coming) only on the first open of the home
   useEffect(() => {
@@ -398,7 +418,8 @@ export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn'
     <div ref={box} className={`mh-hero-in${still ? ' is-still' : ''}`} data-sky={data.sky} data-phase={data.day ? 'day' : 'night'} data-testid="mihrab-hero" data-arch={arch} data-crest={crest}>
       <Sky sky={data.sky} times={data.times} now={data.now} />
       <SunPath sky={data.sky} times={data.times} now={data.now} next={data.next} names={data.names} at={data.at} />
-      <Frame day={data.day} arch={arch} crest={crest} />
+      <Frame day={data.day} arch={arch} crest={crest} occ={occ} />
+      {hang?.(box)}
       {header}
       {date}
     </div>
