@@ -304,16 +304,19 @@ describe('the server file’s read (v2/daily/store.ts loadServerHijri)', () => {
   it('one offset for the engine and the Ramadan card and page (occasions-148 review): the device’s +1 before the server answers, never 0', async () => {
     // the server said +1 yesterday; today its answer is still on the way (a slow network) when the home draws
     mem.set('muslim.hijri.global.v1', '1')
-    mem.set('muslim.hijri.server.v1', JSON.stringify({ at: 1, occasions: { ramadan: { on: true }, lastTen: { on: true } } }))
+    mem.set('muslim.hijri.server.v1', JSON.stringify({ at: Date.parse('2027-02-06T09:00:00Z'), occasions: { ramadan: { on: true }, lastTen: { on: true } } }))
     vi.stubGlobal('fetch', () => new Promise(() => {}))
     const occ = await import('../../web/src/occasions/occasion-store')
     const now = new Date('2027-02-07T09:00:00Z') // 7 Feb, noon in Riyadh: 1 Ramadan under +1, 30 Sha'ban under 0
     expect(occ.shownOccasions(now)).toEqual(['ramadan'])
-    expect(occ.occasionOffset(now)).toBe(1)
+    // the +1 is in the calendar itself, from the file kept, for the month it was said about (24 December 2026,
+    // shared/hijri-months.ts): what is added over it is the person's own, none here
+    expect(occ.occasionOffset(now)).toBe(0)
     // the card and the page count by the engine's offset: Ramadan's first day, not «off»
-    const card = ramadanShownState(now, TZ, occ.occasionOffset(now), true, null)
+    const model = await import('../../web/src/v2/daily/ramadan/ramadan-model')
+    const card = model.ramadanShownState(now, TZ, occ.occasionOffset(now), true, null)
     expect([card.phase, card.dayN]).toEqual(['ramadan', 1])
-    // what the card showed before (useHijriOffset at 0 until the fetch): not Ramadan on a true Ramadan day
+    // what the card showed before (nothing of the server's until the fetch): not Ramadan on a true Ramadan day
     expect(ramadanShownState(now, TZ, 0, true, null).phase).not.toBe('ramadan')
     // and the hook's first value is now the device's last good read
     const store = await import('../../web/src/v2/daily/store')

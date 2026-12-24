@@ -16,8 +16,9 @@ export type Line = { top: number; ink: number; foot: number }
 /** The least air between two lines' ink and the most; and what stays between the last of them and the bar. On a short screen
  *  the first line may stand nearer the medallion, which is no line, and the last nearer the bar. */
 export const AIR = { least: 8, most: 10, end: 4, short: { first: 4, end: 1 } } as const
-/** The least the greeting is drawn at, of its size. */
+/** The least the large line is drawn at, of its size; on a short screen, after the foot has given all it has. */
 export const GIVE = 0.8
+export const GIVE_SHORT = 0.7
 
 const inks = (lines: Line[]) => lines.reduce((n, l) => n + l.ink, 0)
 /** The points `lines` lack in `room`, each with the least air over it (0 or less: they fit). Pure. */
@@ -30,7 +31,7 @@ export function airOf(room: number, lines: Line[]): number {
 /** The size the large line takes for the least air, of its own (1: as it is). Pure. */
 export function giveOf(room: number, lines: Line[], large: number, short = false): number {
   const lack = lackOf(room, lines, short)
-  return lack <= 0 ? 1 : Math.max(GIVE, Math.floor((1 - lack / lines[large].ink) * 1000) / 1000)
+  return lack <= 0 ? 1 : Math.max(short ? GIVE_SHORT : GIVE, Math.floor((1 - lack / lines[large].ink) * 1000) / 1000)
 }
 /** Each line's margin above it, so the air is `gap` from ink to ink (`first`: over the first). Pure. */
 export const marginsOf = (gap: number, lines: Line[], first = gap): number[] => lines.map((l, i) => (i ? gap - lines[i - 1].foot : first) - l.top)
@@ -76,21 +77,27 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
     const give = onFoot ? footOf(lackOf(whole, must(lines), short), s) : 0
     onFoot?.(give)
     const room = whole + give * s
-    // then the greeting gives, by what the drawn letters still lack; where a fifth of its size is not enough it keeps its own,
+    // then the large line gives, by what the drawn letters still lack; where a fifth of its size is not enough it keeps its own,
     // but on a short screen, where every point of it is a point out of the bar
+    const end = short ? GIVE_SHORT : GIVE
     for (let k = giveOf(room, must(lines), big, short); k < 1; ) {
       put('k', String(k))
       const less = read()
       const still = lackOf(room, must(less), short)
-      if (still <= 0.5 || (k <= GIVE && short)) lines = less
-      else if (k <= GIVE) put('k', null)
+      if (still <= 0.5 || (k <= end && short)) lines = less
+      else if (k <= end) put('k', null)
       else {
-        k = Math.max(GIVE, Math.floor((k - Math.max(0.01, still / less[big].ink)) * 1000) / 1000)
+        k = Math.max(end, Math.floor((k - Math.max(0.01, still / less[big].ink)) * 1000) / 1000)
         continue
       }
       break
     }
-    marginsOf(short ? AIR.least : airOf(room, lines), lines, short ? AIR.short.first : undefined).forEach((m, i) => put(shown[i][0], quarter(m)))
+    // on a short screen what is still lacking then comes from the air over the first line, down to a point: the medallion there
+    // is no line
+    const first = short ? Math.max(1, AIR.short.first - Math.max(0, lackOf(room, must(lines), short))) : undefined
+    // the label's own air none where it is not shown (the hint, on a short screen)
+    put('label', '0px')
+    marginsOf(short ? AIR.least : airOf(room, lines), lines, first).forEach((m, i) => put(shown[i][0], quarter(m)))
     // the title in the middle of the cartouche as drawn
     const title = page.querySelector<HTMLElement>('.mh-next .mh-band-h')
     const f = page.querySelector('.mh-next .mh-band-svg [data-frame]')?.getBoundingClientRect()

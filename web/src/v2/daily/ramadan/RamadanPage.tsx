@@ -368,13 +368,12 @@ export function LockCountdown({ countdown, now, lang, tz, placeName }: { countdo
   )
 }
 
-/** Ibn Baz 11916 «حكم الإمساكيات التي توزع في شهر رمضان», as stored from its page (data/fatwas.json): the question,
- *  the answer and its three footnotes, unedited, then its full link. */
 /** The first sentence of 11916's answer, cut from the stored text (fatwas.ts cut): none shown if it is not there. */
 const ANSWER_11916 = 'لا أعلم لهذا التفصيل أصلًا، بل الذي دل عليه الكتاب والسنة أن الإمساك يكون بطلوع الفجر'
 
-/** Ibn Baz's fatwa on the end of suhoor: what it says in its own words, whose it is and its page; the question and the whole
- *  answer with its notes as stored, folded (the council's decision, 24 December: open, it was a third of the page). */
+/** Ibn Baz 11916 «حكم الإمساكيات التي توزع في شهر رمضان», as stored from its page (data/fatwas.json): its first sentence, whose
+ *  it is and its full link; the question, the whole answer and its three footnotes, unedited, folded (the council's decision,
+ *  24 December: open, it was a third of the page). */
 export function Fatwa11916({ lang }: { lang: Lang }) {
   const R = RAMADAN[lang]
   const s = TODAY[lang]
@@ -393,12 +392,12 @@ export function Fatwa11916({ lang }: { lang: Lang }) {
         <p className="dt-row-sub">
           <bdi lang="ar">الشيخ عبد العزيز بن باز رحمه الله</bdi> · {fill(s.fatwaOf, { n: num(Number(f.number), lang) })}
         </p>
+        {lang !== 'ar' && <p className="dt-note">{R.arabicOnly}</p>}
         <a className="dt-btn" href={f.url} target="_blank" rel="noopener noreferrer">
           {s.openFatwa}
         </a>
         <details className="rm-fatwa-rest" data-testid="fatwa-rest">
           <summary>{R.fatwaRest}</summary>
-          {lang !== 'ar' && <p className="dt-note">{R.arabicOnly}</p>}
           <h3 lang="ar" dir="rtl">
             {f.title}
           </h3>

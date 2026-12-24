@@ -114,7 +114,8 @@ describe('the switch (VITE_ART_KIT)', () => {
     for (const f of FILES.filter((x) => /\.tsx?$/.test(x) && !x.includes(`${path.sep}ornament${path.sep}`))) {
       const s = fs.readFileSync(f, 'utf8')
       const where = path.relative(ROOT, f)
-      expect(s, where).not.toMatch(/from '[^']*ornament\/(?!ArtKit')/)
+      // (picture.ts is no piece: the state of a picture as it comes, which the occasions' hangings go by too)
+      expect(s, where).not.toMatch(/from '[^']*ornament\/(?!ArtKit'|picture')/)
       for (const m of s.matchAll(/<Art(?:Divider|Headpiece|Frame|Ring|Star)\b/g)) expect(s.slice(Math.max(0, m.index - 160), m.index), `${where} at ${m.index}`).toContain(gate)
       // what a page sets on its own boxes for a piece, the same
       for (const m of s.matchAll(/(?<!import [^\n]*)\b(?:UNBOXED|IN_RING)\b/g)) expect(s.slice(Math.max(0, m.index - 80), m.index), `${where} at ${m.index}`).toContain(gate)

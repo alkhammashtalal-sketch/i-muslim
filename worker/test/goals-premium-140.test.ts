@@ -112,6 +112,8 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace(/import \{ lazy, Suspense, useId/, 'import { useId')
         .replace(/\n\/\/ «[^\n]*premium design[\s\S]*?\nfunction (WirdPlanBefore|GoalsBefore)\(\) \{/, '\nfunction $1() {')
         .replace(/function (WirdPlanBefore|GoalsBefore)\(/, (_, n) => `function ${n === 'GoalsBefore' ? 'Goals' : 'WirdPlan'}(`)
+        // and by a goal's default days (24 December 2026, the council's item 23: thirty, no more forty)
+        .replace(/(?:  \/\/ [^\n]*\n){2}(  const \[target, setTarget\] = useState\()30\)/, '$140)')
     for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx', 'web/src/v2/daily/Prayed.tsx']) {
       const base = execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' })
       expect(strip(read(f)), f).toBe(strip(base))

@@ -106,7 +106,7 @@ function GoalsBefore() {
   const [editing, setEditing] = useState(false)
   const [title, setTitle] = useState('')
   // thirty days by default (the council, 24 December, item 23): forty, for Fajr, was read as the hadith of the forty prayers,
-  // which Ibn Baz held weak (binbaz.org.sa/fatwas/8698); a goal already kept stays as it is
+  // which Ibn Baz held weak (binbaz.org.sa/fatwas/8698, as the council's sharia critic noted it); a goal already kept stays as it is
   const [target, setTarget] = useState(30)
   const today = localDay()
   const update = (g: Goal[], plan = false) => {

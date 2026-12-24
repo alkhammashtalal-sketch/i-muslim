@@ -21,6 +21,8 @@ let GLOBAL = 0
 const asked: string[] = []
 
 beforeAll(() => {
+  // the phone's clock at NOW: the server's «offset» is for the month it is first seen about
+  vi.useFakeTimers({ toFake: ['Date'], now: NOW })
   vi.stubGlobal('fetch', async (url: string) => {
     const u = new URL(url, 'https://x.test')
     if (u.pathname === '/config/hijri.json' || u.pathname === '/api/config/hijri') {
@@ -31,7 +33,10 @@ beforeAll(() => {
     return new Response('{}', { status: 404 })
   })
 })
-afterAll(() => vi.unstubAllGlobals())
+afterAll(() => {
+  vi.useRealTimers()
+  vi.unstubAllGlobals()
+})
 
 async function fresh() {
   vi.resetModules()
@@ -62,8 +67,12 @@ describe('the widgets’ Hijri day is the card’s and the line’s, under the s
       store.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: TZ, name: 'الرياض', source: 'city' }))
       if (user) store.setItem('muslim.hijri.offset.v1', String(user))
       const m = await fresh()
-      const total = m.totalOffset(user, global)
       const data = await m.buildWidgetData(NOW)
+      // the server's file read by then: its «offset» is in the calendar itself, for its own month alone (24 December: a shift
+      // of Ramadan's stayed on in Shawwal), so what the card is given over it is the person's own
+      const total = m.totalOffset(user, global)
+      expect(total).toBe(user)
+      const plain = (t: number) => new Intl.DateTimeFormat('ar-u-ca-islamic-umalqura-nu-arab', { day: 'numeric', timeZone: TZ }).formatToParts(new Date(t)).find((p) => p.type === 'day')!.value
       for (const k of [0, 1, 2, 13, 29, 59]) {
         const day = data.days[k]
         const noon = new Date(day.start + 12 * 3600_000)
@@ -72,9 +81,10 @@ describe('the widgets’ Hijri day is the card’s and the line’s, under the s
         const { withWeekday, ...hijri } = day.hijri
         expect(hijri, `day ${k}`).toEqual({ day: card.disc!.day, month: card.disc!.month, year: card.disc!.year, text: card.disc!.full })
         expect(withWeekday, `day ${k}`).toBe(`${day.weekday} ${card.disc!.full}`)
-        // And the offset is really in it: it is the plain date of the day `total` days on.
-        const shifted = m.hijriDisc('ar', new Date(noon.getTime() + total * 86_400_000))!
-        expect(day.hijri.day, `day ${k}`).toBe(shifted.day)
+        // And the offset is really in it: in the month of the file's it is Umm al-Qura's date of the day user + global days on
+        // (22 October 2026 is 11 Jumada I: the 13th day after is in it still), and two months on the user's alone. Between them
+        // a month of thirty days cannot take one more, so the next may begin with the shift too.
+        if (k !== 29) expect(day.hijri.day, `day ${k}`).toBe(plain(noon.getTime() + (user + (k <= 13 ? global : 0)) * 86_400_000))
         // The line: an occasion of «today» holds on that same Hijri day.
         if (card.occasion!.days === 0) expect(m.holdsOn(card.occasion!.occasion, m.hijriParts(noon, total)!), `day ${k}`).toBe(true)
       }

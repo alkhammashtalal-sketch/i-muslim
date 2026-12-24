@@ -65,9 +65,20 @@ const lines = (page: Page) =>
       n.parentElement!.insertBefore(m, n)
       const base = m.getBoundingClientRect().bottom
       m.remove()
+      // the rows its letters are drawn on (the canvas's own measure of a Hindi or a Malayalam line is a point more than its ink)
+      const c = g.canvas
+      ;[c.width, c.height] = [4 * 500, 4 * 160]
+      g.scale(4, 4)
       g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
-      const t = g.measureText(n.textContent!)
-      return [base - t.actualBoundingBoxAscent, base + t.actualBoundingBoxDescent] as const
+      g.textAlign = 'center'
+      g.fillText(n.textContent!.trim(), 250, 80)
+      const d = g.getImageData(0, 0, c.width, c.height).data
+      const rows: number[] = []
+      for (let y = 0; y < c.height; y++) for (let x = 0; x < c.width; x++) if (d[(y * c.width + x) * 4 + 3] > 40) {
+        rows.push(y)
+        break
+      }
+      return [base + rows[0] / 4 - 80, base + (rows[rows.length - 1] + 1) / 4 - 80] as const
     }
     const id = (x: string) => `[data-testid=${x}]`
     return { medal: box('.mh-medal-svg')!, label: ink(id('mihrab-kaaba-label'))!, band: box('.mh-next .mh-band-svg > rect')!, frame: box('.mh-next .mh-band-svg [data-frame]')!, title: ink('.mh-next .mh-band-h')!, big: ink(id('occ-big'))!, meaning: ink(id('occ-meaning')), next: ink(id('occ-next'))!, bar: box('.v2-nav')! }
@@ -371,7 +382,8 @@ test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky unde
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(900)
     const small = (await contrasts(page, '[data-testid=mihrab-date]')).filter((x) => /mh-city|mh-gdate/.test(x.cls))
-    expect(small.length, when).toBe(2)
+    // the city, and the date by its parts
+    for (const cls of [/mh-city/, /mh-gdate/]) expect(small.some((x) => cls.test(x.cls)), `${when} ${cls}`).toBe(true)
     expect(small.filter((x) => x.ratio < 4.5).map((x) => `${x.ratio} «${x.t}»`), when).toEqual([])
   }
 })

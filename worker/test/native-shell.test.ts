@@ -345,8 +345,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(users(/watchPosition|requestAlways/)).toEqual([])
   })
 
-  it('Save Image: the ayah’s image and the qudsi card’s image (add-on 0072-add223) are the only images the app shares', () => {
-    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/home/qudsi/QudsiShare.tsx', 'v2/reading/ShareSheet.tsx'])
+  it('Save Image: the ayah’s image, the qudsi card’s (add-on 0072-add223) and a month’s table (24 December: «أرسل جدول رمضان» and «أوقات الشهر» shown in the app too) are the only images the app shares', () => {
+    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/daily/month/MonthShareSheet.tsx', 'v2/home/qudsi/QudsiShare.tsx', 'v2/reading/ShareSheet.tsx'])
     expect(users(/import \{[^}]*\bShareSheet\b[^}]*\} from/)).toEqual(['quran/AyahSheet.tsx'])
   })
 

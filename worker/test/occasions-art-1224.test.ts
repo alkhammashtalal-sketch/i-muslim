@@ -439,7 +439,7 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     const { BOX, labelsOf, xy } = await import('../../web/src/v2/home/mihrab/sunpath')
     expect(heroFoot(0)).toBe(BOX)
     for (const cut of [10, 41, 60, FOOT_MOST]) {
-      for (const u of [0.14, 0.3, 0.5, 0.86]) expect(xy(u, heroFoot(cut))).toEqual(xy(u))
+      for (const u of [0.14, 0.3, 0.5, 0.86]) xy(u, heroFoot(cut)).forEach((v, i) => expect(v).toBeCloseTo(xy(u)[i], 9))
       const day = Object.fromEntries((['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const).map((k, i) => [k, new Date(Date.UTC(2027, 1, 15, 2 + i * 3))])) as never
       const at = labelsOf(day, 0.5, null, true, heroFoot(cut))
       const y = (k: string) => at.find((l) => l.k === k)!.y

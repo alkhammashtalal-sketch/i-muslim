@@ -138,8 +138,9 @@ describe('the events handed to the phone', () => {
     const timed = dayEvent('Visit', d, 0, 'en', { h: 17, min: 30 }, 'dayBefore')
     expect(timed).toMatchObject({ allDay: false, time: { h: 17, min: 30 }, alarms: [-86_400] })
     expect(timed.notes).toMatch(/Saturday.*13.*1448/)
-    // The user's offset moves the Hijri date written, as on the page.
-    expect(dayEvent('x', d, 1, 'ar', null, 'none').notes).toBe(hijriOf(new Date(d.getTime() + DAY), 0, 'ar', true))
+    // The user's offset moves the Hijri date written, as on the page; the weekday stays the event's own (24 December 2026: it
+    // was the next day's, «الأحد» on a Saturday).
+    expect(dayEvent('x', d, 1, 'ar', null, 'none').notes).toBe('السبت، ١٤ جمادى الأولى ١٤٤٨ هـ')
     expect(alarmsFor('none', false)).toEqual([])
     expect(alarmsFor('at', false)).toEqual([0])
   })

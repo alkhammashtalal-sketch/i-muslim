@@ -64,7 +64,9 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
       if (wrap) {
         span.style.fontSize = `${21 * fit}px`
         span.style.whiteSpace = 'normal'
-        hh = Math.max(H0, Math.ceil(span.getBoundingClientRect().height + 20))
+        // an occasion's: by its lines' ink, 3 px clear of the cartouche's edges (a line's box is higher than its letters)
+        const lines = span.getBoundingClientRect().height
+        hh = Math.max(H0, Math.ceil(20 + (low ? lines - 21 * fit * 1.25 + inkHeight(span) * fit : lines)))
       }
       setGeo((g) => (g.cw === cw && g.hh === hh && g.fit === fit && g.wrap === wrap && g.W === W ? g : { cw, hh, fit, wrap, W }))
     }
