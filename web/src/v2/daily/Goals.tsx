@@ -105,7 +105,9 @@ function GoalsBefore() {
   const qada = qadaStore.use()
   const [editing, setEditing] = useState(false)
   const [title, setTitle] = useState('')
-  const [target, setTarget] = useState(40)
+  // thirty days by default (the council, 24 December, item 23): forty, for Fajr, was read as the hadith of the forty prayers,
+  // which Ibn Baz held weak (binbaz.org.sa/fatwas/8698); a goal already kept stays as it is
+  const [target, setTarget] = useState(30)
   const today = localDay()
   const update = (g: Goal[], plan = false) => {
     setGoals(g)
