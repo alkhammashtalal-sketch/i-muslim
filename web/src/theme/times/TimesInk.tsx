@@ -56,15 +56,11 @@ export default function TimesInk({ v }: { v: TimesView }) {
     <InkPage title={s.timesTitle} testId="times-ink" className="ti" frames={TIMES_FRAMES}>
       <InkHeadpiece>
         <button type="button" className="ti-place ik-tap" onClick={() => v.setSheet('place')} aria-label={fill(s.changePlace, { place: placeName ?? s.placeTitle })}>
-          <IcPin />
-          {place ? (
-            <>
-              <span className="ti-city">{placeName ?? s.placeTitle}</span>
-              {place.source === 'gps' && <span className="ti-auto"> · {s.auto}</span>}
-            </>
-          ) : (
-            <span className="ti-city">{s.setCity}</span>
-          )}
+          <span className="ti-at">
+            <IcPin />
+            <span className="ti-city">{place ? (placeName ?? s.placeTitle) : s.setCity}</span>
+          </span>
+          {place?.source === 'gps' && <span className="ti-auto"> · {s.auto}</span>}
         </button>
         <p className="ti-date">
           {hijri && (

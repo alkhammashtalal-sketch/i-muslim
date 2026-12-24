@@ -22,7 +22,14 @@
   font: inherit;
   cursor: pointer;
 }
-.ti-place > svg {
+/* the pin stays by the city when «تلقائي» falls to a line of its own */
+.ti-at {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+.ti-at > svg {
   flex: none;
   width: 16px;
   height: 16px;
@@ -72,6 +79,11 @@
   font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--muted);
+  text-wrap: balance;
+}
+/* how long is left whole on its line, where one line does not hold both */
+.ti-next-t span {
+  display: inline-block;
 }
 .ti-next-t b {
   font-weight: 500;
@@ -431,7 +443,7 @@
   text-align: start;
 }
 .mi-table tbody tr > * {
-  height: 46px;
+  height: 2.875rem;
 }
 .mi-table tbody b {
   display: block;
@@ -478,11 +490,39 @@
   width: 2px;
   background: var(--gold);
 }
-/* wider than the screen: the days stay, the times move under them */
+/* the columns' names while their row is out of view, each over its own column */
+.mi-pin {
+  height: 100%;
+  margin: 0 14px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--hair);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.mi-pin-row {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  height: 100%;
+}
+.mi-pin-row span {
+  flex: none;
+  box-sizing: border-box;
+  padding: 0 3px;
+  text-align: center;
+  white-space: nowrap;
+}
+.mi-pin-row span:first-child {
+  padding-inline: 6px 4px;
+  text-align: start;
+}
+/* wider than the screen: the days stay, the times move under them, up to a hairline */
 .mi-scroll[data-wide] tr > :first-child {
   position: sticky;
   z-index: 1;
   inset-inline-start: 0;
+  border-inline-end: 1px solid var(--hair);
   background: var(--bg);
 }
 .mi-scroll[data-wide] .is-today > :first-child {
