@@ -9,7 +9,7 @@ import { REVIEWED } from '../src/trust/reviewed-strings'
 import flag from '../src/config/voice-mode.json' with { type: 'json' }
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
-import { workerRoutes } from './helpers/worker-data'
+import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 // The answer's first-time tip (V2 c20) is not what these tests are about.
 test.beforeEach(({ page }) => noTip(page))
 
@@ -43,6 +43,19 @@ async function setup(page: Page, lang: L, published: string[]) {
   const asked: string[] = []
   const posted: string[] = []
   await workerRoutes(page, ['passage', 'sura', 'hadith'])
+  // What else stands in the tafsir's place in the reader's language, before the reviewed translation (al-Mukhtasar, al-Saʿdi,
+  // the translators' footnotes: add-on 0072-add160 §أ1, decisions 10 and 11, their order in worker/test/saadi-tr-d10.test.ts),
+  // is answered as for an ayah that has none: the button and the box here are the reviewed translation's alone. The rows
+  // (data/processed) send no footnotes; a server's answer goes on without them (the Urdu meaning of 2:255 has one).
+  await page.route(/\/api\/(mukhtasar|saadi-tr|translator-notes)\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
+  await page.route(/\/api\/passage\//, async (r) => {
+    if (HAVE_ROWS) return r.fallback()
+    const res = await r.fetch()
+    if (!res.ok()) return r.fulfill({ response: res })
+    const body = (await res.json()) as { meaning?: { footnotes?: string | null } }
+    if (body.meaning) delete body.meaning.footnotes
+    return r.fulfill({ response: res, json: body })
+  })
   await page.route('**/explain/**', (r) => {
     const m = new URL(r.request().url()).pathname.match(/^\/explain\/([a-z]{2})\/(\d+)_(\d+)\.json$/)
     if (!m) return r.continue()
