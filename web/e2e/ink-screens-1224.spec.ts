@@ -10,7 +10,8 @@
 //   4 a control 44 to the finger; the head's title in the middle of the screen; the last thing to press above the floating
 //     bar; the framed words centred by their ink;
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
-//   6 the tasbih's number in the middle of its dial at every length; 7 a press counted once, and where it should be.
+//   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
+//     once, and where it should be.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -72,6 +73,7 @@ const SCREENS = [
   { key: 'shelves', route: '/books', on: '.lbi .lbp-shelf' },
   { key: 'mosques', route: '/today/mosques', on: '.mo [data-testid="mo-list"]', store: KEPT_MOSQUES },
   { key: 'around', route: '/today/mosques', on: '.mo .mo-loc', store: KEPT_MOSQUES, press: '[data-testid$="-tab-around"], [data-testid$="-dot-m2"]' },
+  { key: 'qibla', route: '/today/qibla', on: '.qb .qb-dial svg' },
 ] as const
 type Screen = {
   key: string
@@ -85,7 +87,7 @@ type Screen = {
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
 const shown = SCREENS.filter((x) => !ONLY.length || ONLY.includes(x.key))
 /** INK_LANGS=ar,en: the first test in these alone, while one of them is drawn. */
-const SAID = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
+const TONGUES = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
 type Style = 'ink' | 'ornate'
 
 /** The three lists where the tree has no rows: the repository's own reviewed segments and counts, for the look alone. */
@@ -163,7 +165,8 @@ const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt
  *  has its own head in «حبر», with the same title and the same way back); and all of it joined. */
 const words = (page: Page) =>
   page.evaluate(() => {
-    const flat = (s: string) => s.replace(/[\s\u00a0\u202f]+/g, ' ').trim()
+    // («·» between two Arabic numbers is «،» in «حبر»: the council's rule 2; the same words)
+    const flat = (s: string) => s.replace(/[\s\u00a0\u202f]+/g, ' ').replace(/([٠-٩۰-۹]) · (?=[٠-٩۰-۹])/g, '$1، ').trim()
     const runs: string[] = []
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
     let all = ''
@@ -181,7 +184,7 @@ const words = (page: Page) =>
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0
-  for (const lang of SAID)
+  for (const lang of TONGUES)
     for (const at of ['day', 'night'] as const)
       for (const x of shown) {
         await open(page, x, { style: 'ornate', lang, at })
@@ -741,6 +744,7 @@ test('16. the floating bar by night in «حبر» is the approved board’s warm
   // the home has the ornate look in both styles, its bar too
   const [home, old] = [await read('ink', 'night', at('/', '.v2-nav')), await read('ornate', 'night', at('/', '.v2-nav'))]
   expect(home).toEqual(old)
+})
 
 /** The tasbih's saved count, set or read (muslim.tasbih.v1), the page told as the widget tells it. */
 const tasbihCount = (page: Page) => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.tasbih.v1') ?? '{}') as { n: number }).n)
@@ -755,7 +759,7 @@ const setCount = async (page: Page, n: number, limit: number) => {
   await page.waitForTimeout(250)
 }
 const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
-test('6. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
+test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   const bad: string[] = []
   for (const lang of ['ar', 'en'])
@@ -807,7 +811,7 @@ test('6. the tasbih’s number: in the middle of its dial by its letters, inside
     }
   expect(bad).toEqual([])
 })
-test('7. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
+test('18. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   await open(page, TASBIH, { style: 'ink' })
   await setCount(page, 5, 100)

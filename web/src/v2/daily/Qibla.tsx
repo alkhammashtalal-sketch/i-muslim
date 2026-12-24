@@ -15,6 +15,7 @@ import { askCompassPermission, headingFromNative, norm360, qiblaBearing, smoothH
 import { tapLight } from '../../native/haptics'
 import { isAndroid, isNative } from '../../native/platform'
 import { useI18n } from '../../i18n'
+import { InStyle } from '../in-style'
 import { fill, num } from './format'
 import { IcPin } from './icons'
 import { PlaceSheet, usePlace, usePlaceName } from './place'
@@ -29,14 +30,19 @@ type Sensor = 'idle' | 'on' | 'denied' | 'none'
 // place (polish/qibla/QiblaPremium.tsx). Off, the branch is dead code and its chunk is not in the build; the screen below
 // is as it was.
 const Premium = import.meta.env.VITE_POLISH_QIBLA === 'on' ? lazy(() => import('../polish/qibla/QiblaPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; the board qibla.png of all-pages-1224): the same page in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const QiblaInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_QIBLA === 'on' ? lazy(() => import('../../theme/qibla/QiblaInk')) : null
 
 export function Qibla() {
-  if (import.meta.env.VITE_POLISH_QIBLA === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_QIBLA === 'on' && Premium) {
+    const page = (
       <Suspense fallback={null}>
         <Premium />
       </Suspense>
     )
+    return QiblaInk ? <InStyle ink={<QiblaInk>{page}</QiblaInk>} ornate={page} /> : page
+  }
   return <QiblaScreen />
 }
 
