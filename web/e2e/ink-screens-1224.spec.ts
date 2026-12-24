@@ -178,7 +178,7 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
         said += was.runs.length
         for (const r of new Set([...was.runs, ...was.names])) if (!now.all.includes(r)) bad.push(`${x.key} ${lang} ${at}: «${r}»`)
       }
-  expect(said, 'the ornate screens speak').toBeGreaterThan(ONLY.length ? 100 : 4000)
+  expect(said, 'the ornate screens speak').toBeGreaterThan(ONLY.length ? 12 * ONLY.length * SAID.length : 4000)
   expect(bad).toEqual([])
 })
 
