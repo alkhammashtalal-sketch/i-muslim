@@ -76,8 +76,11 @@ export default function SituationInk({ sit, moves, children }: { sit: Situation;
   const stage = useRef<HTMLElement>(null)
   const more = MORE_OF[sit.id]
   const { at, n, go } = moves
-  // the next dhikr is read from its first word, wherever the one before it was left
-  useEffect(() => stage.current?.scrollTo(0, 0), [at])
+  // the next dhikr is read from its first word, wherever the one before it was left (in braces: a newer engine's scrollTo answers
+  // with a promise, which is no way to clean an effect)
+  useEffect(() => {
+    stage.current?.scrollTo(0, 0)
+  }, [at])
   const foot = (
     <DhikrFoot
       rtl={langDir(lang) === 'rtl'}

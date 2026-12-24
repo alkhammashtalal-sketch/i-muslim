@@ -89,6 +89,8 @@ const one = (id: string) => ({ id, title: null, text: (said[id] ?? []).join(' �
 let seeds = 0
 async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string; place?: boolean; moves?: boolean }) {
   const { style, lang = 'ar', at = 'day', w = 390, h = 844, safe = 47, bottom = 34, text = 1, base = '', place = true, moves = false } = o
+  // a press on what is not there says so, and does not wait for the whole test's time
+  page.setDefaultTimeout(30_000)
   await page.setViewportSize({ width: w, height: h })
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: safe, bottom, left: 0, right: 0 } } as never)
@@ -1179,7 +1181,7 @@ test('28. items 14 and 22: a situation’s foot is the dhikr’s own: «١ من 
     }
     await expect(next).toBeDisabled()
     await done.click()
-    await expect(page.locator('.ai .ai-grid')).toBeVisible()
+    await expect(page.locator('.ai .ai-grid').first()).toBeVisible()
   }
 })
 
@@ -1225,7 +1227,8 @@ test('29. item 21: under the plan’s button the day’s two moves alone; its pa
 })
 
 test('30. item 23: «شارك كبطاقة» of a dhikr, a situation and a step opens its cards; a line, never a second filled button', async ({ page }) => {
-  for (const [x, id, one] of [[reading('6082'), 'focus-cards', 'focus-count'], [SCREENS.find((s) => s.key === 'situation')!, 'mq-cards', 'mq-done'], [SCREENS.find((s) => s.key === 'nmstep')!, 'nm-cards', 'nm-next']] as [Screen, string, string][])
+  // (a dhikr of its own words: the ayat of another are not in a tree without the rows, and the button says so)
+  for (const [x, id, one] of [[reading('3008'), 'focus-cards', 'focus-count'], [SCREENS.find((s) => s.key === 'situation')!, 'mq-cards', 'mq-done'], [SCREENS.find((s) => s.key === 'nmstep')!, 'nm-cards', 'nm-next']] as [Screen, string, string][])
     for (const when of ['day', 'night'] as const) {
       await open(page, x, { style: 'ink', at: when })
       const b = page.getByTestId(id)
