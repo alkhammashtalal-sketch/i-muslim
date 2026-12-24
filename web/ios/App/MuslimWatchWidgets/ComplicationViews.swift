@@ -350,6 +350,7 @@ struct IftarCircular: View {
                             Image(systemName: "sunset")
                                 .font(.system(size: 9.5 * s, weight: .semibold))
                                 .foregroundColor(WT.gold2)
+                                .accessibilityLabel(Text(verbatim: i.block.title))
                             CountdownText(target: d.to, now: face.ms, digits: digits, live: face.live)
                                 .font(WT.plex(10.5 * s, .semibold))
                                 .foregroundColor(WT.countdown)
@@ -362,8 +363,9 @@ struct IftarCircular: View {
                         .offset(y: g.bottom / 2)
                     }
                     .frame(width: geo.size.width, height: geo.size.height)
+                    // «يبقى على الإفطار», then the time left as it runs, then when it is
                     .accessibilityElement(children: .combine)
-                    .accessibilityLabel(Text(verbatim: i.block.title + " " + d.at))
+                    .accessibilityHint(Text(verbatim: d.at))
                 case .next(let d):
                     let g = InkCentre.gaps(d.weekday, .bold, 11 * s)
                     VStack(spacing: 0) {

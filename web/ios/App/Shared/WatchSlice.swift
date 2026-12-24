@@ -19,6 +19,8 @@ enum WatchSlice {
     /// The times the watch shows: the five and sunrise (not the middle of the night nor the last third).
     static let keys: Set<String> = ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"]
     static let dayMs: Double = 86_400_000
+    /// The transfer that wakes the watch's face holds 65,536 bytes (WCPayloadSizeLimitUserInfo); under it, its envelope.
+    static let maxBytes = 62_000
 
     // MARK: - On the iPhone: the cut
 
@@ -71,7 +73,14 @@ enum WatchSlice {
         }
         let nameList = nameDays(root["nameDays"] as? [[String: Any]] ?? [], now: now)
         if !nameList.isEmpty { out["names"] = nameList }
-        return try? JSONSerialization.data(withJSONObject: out, options: [.sortedKeys])
+        // In the longest scripts (Malayalam) the names and a whole Ramadan's days pass it, and the face is not woken: the
+        // iftar's last weeks then wait for a later slice, cut again from the app's next file.
+        while true {
+            guard let bytes = try? JSONSerialization.data(withJSONObject: out, options: [.sortedKeys]) else { return nil }
+            guard bytes.count > maxBytes, var i = out["iftar"] as? [String: Any], let fasts = i["days"] as? [[String: Any]], fasts.count > 7 else { return bytes }
+            i["days"] = Array(fasts.dropLast(7))
+            out["iftar"] = i
+        }
     }
 
     // MARK: - «هو الله» on the watch (add-on 0072-add282 §٥)

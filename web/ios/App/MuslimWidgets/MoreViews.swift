@@ -880,7 +880,8 @@ struct FastingDaysView: View {
                     }
                     if coming.isEmpty {
                         Spacer(minLength: 0)
-                        Text(more.labels.fastingNone)
+                        // all of the list behind us: the app was not opened since (its days end where the moon decides)
+                        Text(more.fasting.isEmpty ? more.labels.fastingNone : data.labels.openApp)
                             .font(MWFont.plex(12 * s))
                             .foregroundColor(MW.ink)
                         Spacer(minLength: 0)
@@ -996,6 +997,7 @@ struct IftarCircularView: View {
                     VStack(spacing: 0) {
                         Image(systemName: "sunset")
                             .font(.system(size: 12 * s, weight: .semibold))
+                            .accessibilityLabel(Text(block?.title ?? ""))
                         IftarTimer.text(d, now: date, live: live, digits: digits)
                             .font(MWFont.plex(13 * s, .bold))
                             .monospacedDigit()
@@ -1003,8 +1005,9 @@ struct IftarCircularView: View {
                             .environment(\.locale, MWDigits.locale(digits))
                     }
                     .padding(.horizontal, 12 * s)
+                    // «يبقى على الإفطار», then the time left as it runs, then when it is
                     .accessibilityElement(children: .combine)
-                    .accessibilityLabel(Text((block?.title ?? "") + " " + d.at))
+                    .accessibilityHint(Text(d.at))
                 case .next(let d):
                     VStack(spacing: 1 * s) {
                         Image(systemName: "moon")

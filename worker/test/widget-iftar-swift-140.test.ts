@@ -147,6 +147,22 @@ describe.skipIf(!swiftc)('which is shown, on the iPhone and on the watch', () =>
     const eid = put(await file('2027-03-09T03:00:00'))
     expect(lines(phone, 'state', eid, ms('2027-03-09T12:00:00'))[0].kind).toBe('next')
   })
+  it('the slice that wakes the watch’s face stays under Apple’s 65,536 bytes in the longest script: the iftar’s last weeks give way, not its first days', async () => {
+    const d = await file('2027-02-08T12:00:00', 'ml')
+    const cut = (v: unknown) => execFileSync(slicer, ['slice', put(v), String(ms('2027-02-08T12:00:00'))], { encoding: 'utf8' })
+    const whole = JSON.parse(cut(d))
+    expect(whole.iftar.days.length).toBeGreaterThan(28)
+    // the names of the days add some twenty kilobytes in the app; here longer names of the prayers stand in for them
+    const long = { ...d, days: d.days.map((x) => ({ ...x, times: x.times.map((t) => ({ ...t, name: t.name + 'മ'.repeat(36) })) })) }
+    const kept = cut(long)
+    expect(Buffer.byteLength(kept) + Buffer.byteLength(JSON.stringify(whole.iftar.days.slice(JSON.parse(kept).iftar.days.length)))).toBeGreaterThan(62_000) // it would have passed it
+    expect(Buffer.byteLength(kept)).toBeLessThanOrEqual(62_000)
+    const days = JSON.parse(kept).iftar.days
+    expect(days.length).toBeLessThan(whole.iftar.days.length)
+    expect(days.length).toBeGreaterThanOrEqual(7)
+    expect(days).toEqual(whole.iftar.days.slice(0, days.length))
+    expect(JSON.parse(kept).days).toHaveLength(whole.days.length)
+  })
   it('a file written before 1.4.0 has no such days: the older slice is as it was, and nothing is counted', async () => {
     const d = await file('2027-02-08T12:00:00')
     const { iftar: _i, ...more } = d.more!
