@@ -510,6 +510,7 @@ html[data-fx-move] .af-end {
 /* «٢ من ٣», where the hadith states a number: beside the word, behind a hairline of the button's own words */
 .af-n {
   padding-inline-start: 12px;
+  border-inline-start: 1px solid;
   border-inline-start: 1px solid color-mix(in srgb, currentcolor 40%, transparent);
   font-size: 0.9375rem;
   font-weight: 400;
