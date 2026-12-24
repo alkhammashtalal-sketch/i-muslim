@@ -677,7 +677,7 @@ test.describe('the bars', () => {
     await open(page, '/quran/2', { size: SIZES.narrow })
     await page.route(/cdn\.mp3quran\.net/, async (r) => {
       await new Promise((ok) => setTimeout(ok, 2500)) // a slow connection
-      await r.fallback()
+      await r.fallback().catch(() => undefined) // (the page may be gone by then)
     })
     const main = player(page).locator('.listen-main')
     expect(await scrollTop(page)).toBe(0)
