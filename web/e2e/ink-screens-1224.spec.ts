@@ -1,7 +1,8 @@
 // «حبر»'s first screens on the screen itself (all-pages-1224.md; design-system-ink.md §4), in Chrome on a build with the
 // switches on: the times, the month, the adhkar's home on both of its choices, a list, a situation and the reading mode; the
 // khatma, the goals, «المسلم الجديد» and a step of it, the choice of a prayer, and a step of the prayer, the wudu and the Hajj;
-// the tasbih, the calendar, and the library on both of its tabs.
+// the tasbih, the calendar, and the library on both of its tabs; the hadith and what is read of them, the salaf, the names, the
+// saved, the search, the memorised pages, «خطتي» («رياض الصالحين», whose files a checkout has not, is ink-b6a-1224.spec.ts's).
 //   1 every text and every name for a screen reader that «مزخرف» shows is in «حبر», compared by the machine on the same
 //     screen at the same moment (no list of strings here), in Arabic, English, German and Urdu, by day and by night;
 //   2 the contrast of every text on what is really painted under it (the page shot without its letters): 4.5 and over;
@@ -25,8 +26,10 @@ import split from '../../data/adhkar-split.json' with { type: 'json' }
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import steps from '../src/starter/new-muslim/texts/base.json' with { type: 'json' }
+import qudsi from '../../data/samples/qudsi-1.3.sample.json' with { type: 'json' }
 import { inkCentred } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
+import { fromData } from './names-stub'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
@@ -65,6 +68,23 @@ const MOSQUES = ([['m1', 'مسجد الرحمة', 15, 350], ['m2', 'جامع ا�
   lng: PLACE.lng + (m * Math.sin((deg * Math.PI) / 180)) / (111_320 * Math.cos((PLACE.lat * Math.PI) / 180)),
 }))
 const KEPT_MOSQUES = { 'muslim.mosques.v1': { mine: MOSQUES[0], jumua: MOSQUES[1], leave: { on: false, min: 10, prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] } } }
+/** A plan of a sura, its fifth day today, with the khatma beside it. */
+const PLAN = {
+  'muslim.wird.v1': { v: 1, what: { kind: 'sura', n: 78 }, lines: 5, after: { new: 'fajr', review: 'asr', khatma: 'isha' }, withKhatma: true, from: [78, 1], ends: [[78, 5], [78, 11], [78, 16], [78, 20], [78, 26], [78, 33], [78, 38], [78, 40]], done: 4, start: '2026-12-10' },
+}
+/** Two ayat and a note kept on this phone, and an answer. */
+const KEPT = {
+  'muslim.reading.v1': {
+    bookmarks: [
+      { sura: 2, aya: 255, first: 'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ', more: true, at: '2026-12-14T10:00:00Z' },
+      { sura: 112, aya: 1, first: 'قُلْ هُوَ اللَّهُ أَحَدٌ', more: false, at: '2026-12-01T10:00:00Z' },
+    ],
+    notes: [{ sura: 1, aya: 5, first: 'إِيَّاكَ نَعْبُدُ', more: true, text: 'أراجع التفسير', at: '2026-12-10T10:00:00Z' }],
+    ward: { days: 30, done: 4, reminder: false },
+    favReciters: [],
+  },
+  'muslim.ask.saved.v1': RECENT['muslim.ask.recent.v1'].slice(0, 1),
+}
 const SCREENS = [
   { key: 'times', route: '/today/times', on: '[data-testid="times-ink"]' },
   { key: 'month', route: '/today/month', on: '[data-testid="month-ink"]' },
@@ -106,7 +126,24 @@ const SCREENS = [
   { key: 'answer', route: '/ask', on: '#q', ask: 'answer' },
   { key: 'referral', route: '/ask', on: '#q', ask: 'referral' },
   { key: 'abstain', route: '/ask', on: '#q', ask: 'abstain' },
+  { key: 'hadith', route: '/hadith/4560', on: '.hdi .ik-framed' },
+  { key: 'weak', route: '/hadith/65065', on: '.hdi .hd-frame.is-weak' },
+  { key: 'forty', route: '/today/forty', on: '.fti .wd-forty-item', press: '.wd-forty-item:nth-child(2) > .wd-forty-head' },
+  { key: 'qudsi', route: '/today/qudsi/1', on: '.qdi .ik-framed' },
+  { key: 'salaf', route: '/today/salaf', on: '.sli .sli-row-t' },
+  { key: 'names', route: '/today/names', on: '.nmi .nm-list' },
+  { key: 'name', route: '/today/name/1', on: '.nci .nc-shamsa' },
+  { key: 'saved', route: '/quran/saved', on: '.svi .ik-tabs', store: KEPT },
+  { key: 'find', route: '/quran/search', on: '.sqi .ik-search' },
+  { key: 'hifz', route: '/quran/hifz', on: '.hzi .ik-divider' },
+  { key: 'translations', route: '/today/translations', on: '.tri .at-always' },
+  { key: 'plan', route: '/today/wird', on: '.pli .pli-amounts' },
+  { key: 'planday', route: '/today/wird', on: '.pli .pli-days', store: PLAN },
+  { key: 'five', route: '/today/wirdfive', on: '.fvi .ik-framed', store: PLAN },
 ] as const
+/** The sixth batch's, whose ornate drawing is its base's letter for letter: its own lines not yet through the council's items 2 and 12
+ *  (the parting of two numbers, a source's digits), which «حبر»'s drawing of them is held to. */
+const ORNATE_AS_BASE: readonly string[] = ['hadith', 'weak', 'forty', 'qudsi', 'salaf', 'names', 'name', 'find', 'plan', 'planday', 'five']
 type Screen = {
   key: string
   route: string
@@ -154,6 +191,11 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await workerRoutes(page, undefined, { samples: true })
     await page.route(/\/api\/mosques(\?|$)/, (r) => r.fulfill({ json: { mosques: MOSQUES } }))
+    await page.route(/\/api\/names\//, (r) => {
+      const x = fromData(new URL(r.request().url()))
+      return r.fulfill({ status: x.status, json: x.body })
+    })
+    await page.route(/\/qudsi\/ar\.json$/, (r) => r.fulfill({ json: { v: 1, m: qudsi.m, epoch: '2026-01-01', source: {}, items: qudsi.rows.map((x) => ({ n: x.n, text: x.text, grade: x.grade, takhrij: x.takhrij, narrator: null, more: [] })), he: {} } }))
     await page.route(/\/api\/ask(\?|$)/, (r) => r.fulfill({ json: { ...REPLIES[reply], ...(reply === 'answer' ? { answer_lang: 'ar' } : {}) } }))
     if (!HAVE_ROWS) {
       await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
@@ -208,7 +250,14 @@ const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt
  *  has its own head in «حبر», with the same title and the same way back); and all of it joined. */
 const words = (page: Page, but = 'none') =>
   page.evaluate((but) => {
-    const flat = (s: string) => s.replace(/[\s\u00a0\u202f]+/g, ' ').trim()
+    // (a number's digits and what parts two of them may be «حبر»'s own, tests 20 and 26: here they are read alike)
+    const flat = (s: string) =>
+      s
+        .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660))
+        .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
+        .replace(/[\s\u00a0\u202f]+/g, ' ')
+        .replace(/ [·✦] |، /g, ' · ')
+        .trim()
     const runs: string[] = []
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
     let all = ''
@@ -1007,6 +1056,7 @@ test('20. in the languages of the Arabic letter no «·» beside a number, which
   // Arabic in both looks; Urdu and Persian, whose lines come from the same words, in «حبر»
   for (const [lang, style] of [['ar', 'ink'], ['ar', 'ornate'], ['ur', 'ink'], ['fa', 'ink']] as const)
     for (const x of shown) {
+      if (style === 'ornate' && ORNATE_AS_BASE.includes(x.key)) continue
       await open(page, x, { style, lang })
       for (const l of await parted(page)) bad.push(`${x.key} ${lang} ${style}: ${l}`)
     }
@@ -1126,6 +1176,7 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
   const bad: string[] = []
   for (const style of ['ink', 'ornate'] as const)
     for (const x of shown) {
+      if (style === 'ornate' && ORNATE_AS_BASE.includes(x.key)) continue
       await open(page, x, { style })
       for (const d of await page.locator('details:not([open]) > summary').all()) await d.click({ timeout: 1500 }).catch(() => undefined)
       await page.waitForTimeout(200)
