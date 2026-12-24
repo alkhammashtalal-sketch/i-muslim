@@ -149,7 +149,8 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
       // the Quran's reading screen (reader-1224, approved by Talal 24 December 2026): a sura being read has its own bar and
-      // player in the places given here, instead of the app's header, its short sky and the floating bar
+      // player in the places given here, instead of the app's header, its short sky and the floating bar; and its own line
+      // of «no connection», under that bar (CLAUDE.md §8: nothing but paper or sky behind the clock)
       .replace(/ {2}\/\/ A sura being read \(approved by Talal 24 December[\s\S]*?const inReading = inLibrary && route\.view === 'quran' && !!route\.sura\n/, '')
       .replace('const showNav = !inReading && ', 'const showNav = ')
       .replace("tall on the home page, short elsewhere; the reading's own ground. */}", 'tall on the home page, short elsewhere. */}')
@@ -157,6 +158,8 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace('{!inReading && !inToday && !inLang', '{!inToday && !inLang')
       .replace(/ {10}\{inReading && <div id="reading-(?:top|foot)"[^\n]*\n/g, '')
       .replace("className={`scroll reader${inReading ? ' is-reading' : ''}`}", 'className="scroll reader"')
+      .replace(/ {10}\{\/\* \(in a sura being read it is the reading's own, under its bar[^\n]*\n/, '')
+      .replace('{!online && !premiumAsk && !inReading && (', '{!online && !premiumAsk && (')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
     expect(strip).toBe(base)

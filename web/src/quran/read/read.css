@@ -297,6 +297,8 @@
     text-align: center;
   }
 }
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read (WebView 74, Safari 15) the
+   narrowest phones have the rule above, and at a large text the name stays beside the buttons and wraps: never cut */
 @container rdr-foot (max-width: calc(227px + 6.5rem)) {
   .rdr-pill.is-on {
     flex-wrap: wrap;
@@ -310,6 +312,7 @@
     text-align: center;
   }
 }
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read, as above */
 @container rdr-foot (max-width: calc(176px + 6.5rem)) {
   .rdr-pill {
     flex-wrap: wrap;

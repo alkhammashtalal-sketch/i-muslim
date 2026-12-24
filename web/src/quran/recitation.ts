@@ -233,8 +233,9 @@ function follow() {
   if (!audio || !range || state.status !== 'playing') return
   // The sleep timer, also here: the time updates go on in the background, where a timeout may wait.
   if (options.sleepUntil !== null && Date.now() >= options.sleepUntil) return sleepNow()
-  // Never before the ayah it began from: the start goes to the element in seconds, and what is read back can be a hair
-  // under it (1.005 s is 1004.9999999999999 ms), which lit the ayah before it, and scrolled to it, for a frame.
+  // Never before the ayah it began from. The position can be under the start that was asked for: up to a quarter of a
+  // second where the file was entered early (start() seeks again only past that), and by the rounding alone (1.005 s is
+  // 1004.9999999999999 ms). Taken as it is, it lit the ayah before, and scrolled to it, until the start had passed.
   const now = Math.max(audio.currentTime * 1000, range.start)
   if (now >= range.end) return ended()
   if (state.whole) return // a whole sura with no timing: its end is the audio's own

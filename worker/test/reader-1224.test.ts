@@ -259,13 +259,23 @@ describe('the player', () => {
   })
   // The app's own engine (recitation.ts) over an audio element made here. The ayah's start goes to the element in
   // seconds and is read back in ms: 1.005 s is 1004.9999999999999 ms, before the ayah's own start (so for 1,423 of the
-  // 585,355 ayat in the reciters' timing files), and the ayah before it was lit, and scrolled to, for a frame.
+  // 585,355 ayat in the reciters' timing files), and a file may be entered up to a quarter of a second early (start()
+  // seeks again only past that). In both the ayah before was lit, and scrolled to, until the start had passed.
   it('the ayah a press names is the first lit, and no other before it; so is the next one’s in the sheet', async () => {
     const R = await import('../../web/src/quran/recitation')
     const frames: (() => void)[] = []
     let el: FakeAudio | null = null
+    let early = 0 // how long before the ayah asked for the file is entered, in seconds
     class FakeAudio extends EventTarget {
-      src = ''
+      #src = ''
+      get src() {
+        return this.#src
+      }
+      set src(v: string) {
+        this.#src = v
+        this.readyState = 0
+        this.currentTime = early ? Number(/#t=([\d.]+)/.exec(v)?.[1] ?? 0) - early : 0
+      }
       preload = ''
       currentTime = 0
       readyState = 0
@@ -319,6 +329,13 @@ describe('the player', () => {
       await vi.waitFor(() => expect(R.getRecitation()).toMatchObject({ status: 'playing', aya: 8 }))
       frame()
       expect(lit).toEqual([7, 8, 9, 8])
+      // another recording, entered a fifth of a second early
+      early = 0.2
+      R.play(3, 1, 200, false, 7)
+      await vi.waitFor(() => expect(R.getRecitation()).toMatchObject({ status: 'playing', sura: 3 }))
+      expect(el!.currentTime).toBeCloseTo(0.805)
+      frame()
+      expect(lit).toEqual([7, 8, 9, 8, 7])
     } finally {
       off()
       R.stop()
