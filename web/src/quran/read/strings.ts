@@ -16,7 +16,7 @@ export type ReadStrings = {
   about: string
 }
 
-const BASE: Record<BaseLang, ReadStrings> = {
+const READ_BASE: Record<BaseLang, ReadStrings> = {
   ar: { fromAyah: 'من الآية {n}', repeatAyat: 'تكرار الآيات', downloadSura: 'تنزيل السورة', downloadSub: 'للاستماع بلا إنترنت', fromStart: 'من أول السورة', about: 'عن هذه الطبعة والتلاوة' },
   en: { fromAyah: 'From verse {n}', repeatAyat: 'Repeat verses', downloadSura: 'Download the sura', downloadSub: 'To listen offline', fromStart: 'From the start of the sura', about: 'About this edition and recitation' },
   ur: { fromAyah: 'آیت {n} سے', repeatAyat: 'آیات دہرائیں', downloadSura: 'سورت ڈاؤن لوڈ کریں', downloadSub: 'انٹرنیٹ کے بغیر سننے کے لیے', fromStart: 'سورت کے شروع سے', about: 'اس طباعت اور تلاوت کے بارے میں' },
@@ -28,4 +28,4 @@ const BASE: Record<BaseLang, ReadStrings> = {
   bn: { fromAyah: 'আয়াত {n} থেকে', repeatAyat: 'আয়াতগুলোর পুনরাবৃত্তি', downloadSura: 'সূরা ডাউনলোড', downloadSub: 'ইন্টারনেট ছাড়া শোনার জন্য', fromStart: 'সূরার শুরু থেকে', about: 'এই সংস্করণ ও তিলাওয়াত সম্পর্কে' },
   hi: { fromAyah: 'आयत {n} से', repeatAyat: 'आयतें दोहराएँ', downloadSura: 'सूरह डाउनलोड करें', downloadSub: 'बिना इंटरनेट सुनने के लिए', fromStart: 'सूरह की शुरुआत से', about: 'इस संस्करण और तिलावत के बारे में' },
 }
-export const READ: Record<Lang, ReadStrings> = withPacks<ReadStrings>('web/src/quran/read/strings.ts#READ', BASE)
+export const READ: Record<Lang, ReadStrings> = withPacks<ReadStrings>('web/src/quran/read/strings.ts#READ', READ_BASE)
