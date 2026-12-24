@@ -1,0 +1,100 @@
+// The pieces as the pages take them (relay/w1/topics/all-pages-1224.md §1), in a build with VITE_ART_KIT=on only. Every
+// page asks the switch itself where it draws one (`import.meta.env.VITE_ART_KIT === 'on' && …`, as VITE_POLISH_G1,
+// polish/flag.ts), so off, the branch is dead code, the pieces' file, style sheet and pictures are not in the build, and
+// the page is as it was.
+// The page never waits for a piece and never falls with one: its words stand in the piece's room from the first drawing
+// (geometry.ts, set here as the page's own styles), and the drawing is laid in that room when its file has come. No
+// Suspense, no lazy(): a file that cannot come (no connection; a new release that took the old file away) leaves the
+// words as they stand, in the same place (web/e2e/art-kit-1224.spec.ts cuts it, delays it, and looks).
+import { useEffect, useState, type ReactNode } from 'react'
+import { ART, DIVIDER_ROOM, FRAME_ROOM, frameIn, HEAD_BOX, HEAD_ROOM, headIn, RING_IN, RING_TALL, ringRoom, STAR_MINI, starRoom } from './geometry'
+
+// What a page sets on its own box where a piece takes that box's place.
+export { IN_RING, UNBOXED } from './geometry'
+
+const load = import.meta.env.VITE_ART_KIT === 'on' ? () => import('./index') : null
+type Pieces = typeof import('./index')
+let pieces: Pieces | null = null
+
+/** The pieces once their file has come, at once on every page after the first; null until then, and where it cannot. */
+function usePieces(): Pieces | null {
+  const [got, set] = useState(pieces)
+  useEffect(() => {
+    if (got || !load) return
+    let here = true
+    load().then(
+      (m) => {
+        pieces = m
+        if (here) set(m)
+      },
+      () => undefined,
+    )
+    return () => {
+      here = false
+    }
+  }, [got])
+  return got
+}
+
+/** (ب) Under a list page's title. */
+export function ArtDivider() {
+  const p = usePieces()
+  return (
+    <div aria-hidden="true" style={DIVIDER_ROOM} data-testid="ilm-divider">
+      {p && <p.Divider />}
+    </div>
+  )
+}
+
+/** (أ) Round a page's opening words. */
+export function ArtHeadpiece({ children }: { children: ReactNode }) {
+  const p = usePieces()
+  return (
+    <div style={HEAD_ROOM} data-testid="ilm-headpiece">
+      <div style={HEAD_BOX}>
+        {p && <p.Headpiece />}
+        <div style={headIn()}>{children}</div>
+      </div>
+    </div>
+  )
+}
+
+/** (ج) Round a sacred text. A text with a box of its own gives the frame its place: UNBOXED on that box (geometry.ts). */
+export function ArtFrame({ children, small = false }: { children: ReactNode; small?: boolean }) {
+  const p = usePieces()
+  return (
+    <div style={FRAME_ROOM} data-testid="ilm-frame">
+      {p && <p.TextFrame small={small} />}
+      <div style={frameIn(small)}>{children}</div>
+    </div>
+  )
+}
+
+/** (د) Round the tasbih's count or a reciter's photo. */
+export function ArtRing({ children, size = ART.ring.pt }: { children: ReactNode; size?: number }) {
+  const p = usePieces()
+  return (
+    <div style={ringRoom(size)} data-testid="ilm-ring">
+      <span aria-hidden="true" style={RING_TALL} />
+      <div style={RING_IN}>{children}</div>
+      {p && <p.Ring size={size} />}
+    </div>
+  )
+}
+
+/** (هـ) The star before a section's name, or round a number. */
+export function ArtStar({ children, size = 52, now = false }: { children?: ReactNode; size?: number; now?: boolean }) {
+  const p = usePieces()
+  if (children === undefined)
+    return (
+      <span aria-hidden="true" style={STAR_MINI} data-testid="ilm-star">
+        {p && <p.Star />}
+      </span>
+    )
+  return (
+    <span style={starRoom(size)} data-testid="ilm-star">
+      {p && <p.Star size={size} now={now} />}
+      <span style={{ position: 'relative' }}>{children}</span>
+    </span>
+  )
+}
