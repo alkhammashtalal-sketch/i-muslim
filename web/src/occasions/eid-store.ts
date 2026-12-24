@@ -43,7 +43,7 @@ const subscribe = (f: () => void) => {
 /** What is known of the two Eids now, the server's file read again when it is due (store.ts, five minutes). */
 export function useEids(): Eids {
   useEffect(() => void loadServerHijri(), [])
-  return useSyncExternalStore(subscribe, snapshot)
+  return useSyncExternalStore(subscribe, snapshot, snapshot)
 }
 /** For the tests: forget what was read. */
 export const resetEids = () => {

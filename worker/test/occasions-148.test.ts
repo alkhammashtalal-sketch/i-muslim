@@ -249,17 +249,18 @@ describe('the suhoor’s Ramadan days follow the kill switch (suhoor.ts)', () =>
 })
 
 describe('the kill switch reaches the phone’s alarms with the app closed (occasions-148 review)', () => {
-  it('the native slots are tagged Ramadan only when Ramadan under every offset kept; the person’s own fast under one keeps it untagged', () => {
+  it('the native slots are tagged Ramadan when Ramadan under every offset kept; none is kept under one that makes the day an Eid or the day after it', () => {
     const prefs = { ...SUHOOR_DEFAULTS, on: true, monThu: true }
     const by = suhoorSlotsByGlobal({ place: RIYADH, ...OPTS, user: 0, prefs, now: at('2027-03-05', 20), days: 4 })
     const of = (d: string) => by.find((x) => x.day === d)
-    // 8 Mar is a Monday: Ramadan under −2, −1, 0; Eid under +1; the person’s Monday (2 Shawwal) under +2
-    expect(of('2027-03-08')?.globals).toEqual([-2, -1, 0, 2])
-    expect(of('2027-03-08')?.ramadan).toBe(false)
+    // 8 Mar is a Monday: Ramadan under −2, −1, 0; Eid under +1; and under +2 the 2nd of Shawwal, which unannounced may be
+    // the Eid itself, so no longer the person’s Monday (occasions/eid-rule.ts)
+    expect(of('2027-03-08')?.globals).toEqual([-2, -1, 0])
+    expect(of('2027-03-08')?.ramadan).toBe(true)
     expect(of('2027-03-07')?.ramadan).toBe(true)
     const n = suhoorNative(by, prefs, 'ar', TZ, 'إيقاف', { global: 0, globalAt: 5, ramadanOn: false })
     expect(n.ramadanOn).toBe(false)
-    expect(n.slots.find((x) => x.day === '2027-03-08')?.ramadan).toBeUndefined()
+    expect(n.slots.find((x) => x.day === '2027-03-08')?.ramadan).toBe(true)
     expect(n.slots.find((x) => x.day === '2027-03-07')?.ramadan).toBe(true)
     expect(suhoorNative(by, prefs, 'ar', TZ, 'إيقاف', { global: 0 }).ramadanOn).toBeUndefined()
   })

@@ -403,7 +403,10 @@ describe('the server’s offset and the alarm stopped', () => {
     const src = read('web/src/v2/daily/store.ts')
     // occasions-148: one read gives the offset, its time and the occasions; a failed read gives the last good ones
     expect(src).toContain('.catch(() => lastServerHijri())')
-    expect(src).toContain('if (!Number.isInteger(n)) return lastServerHijri()')
+    // …and a file whose offset is spoilt leaves the offset as it was while its `occasions` still stand: a switch turned
+    // off always arrives (the review of 24 December; worker/test/eid-gate-1224.test.ts reads such files)
+    expect(src).toContain('if (!good && !said) return last')
+    expect(src).toContain('Math.max(-2, Math.min(2, Number(o))) : last.offset')
     expect(src).toContain('offset: lastGlobalOffset()')
     expect(read('web/src/native/device.ts')).toContain('server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }')
   })

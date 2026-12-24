@@ -86,7 +86,7 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('o.put("ramadanOn", ramadanOn.booleanValue());')
     expect(st).toContain('if (g == SuhoorRules.NO_GLOBAL) return;')
     expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1))) return;')
-    expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s))')
+    expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s), eids(ctx))')
     const sv = code(`${PKG}/suhoor/SuhoorService.java`)
     expect(sv).toContain('if (ACTION_STOP.equals(a)) SuhoorStore.noteStop(this);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('public void lastStop(PluginCall call)')

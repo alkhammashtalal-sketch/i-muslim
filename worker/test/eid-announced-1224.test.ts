@@ -280,6 +280,36 @@ describe('off at once (occasion-store.ts): the file, the clock', () => {
     expect(await occ.refreshOccasions('resume', true)).toEqual([])
   })
 
+  it('over by the clock, it is gone before the network answers, not after it', async () => {
+    answer = ON
+    const { occ, read } = await open()
+    await occ.refreshOccasions('resume', true)
+    expect(occ.shownOccasions()).toEqual(['eidFitr'])
+    // the phone slept across the Maghrib (its timers with it), and the server never answers
+    vi.clearAllTimers()
+    vi.setSystemTime(t.maghrib + 60_000)
+    read()
+    vi.stubGlobal('fetch', () => new Promise(() => undefined))
+    void occ.refreshOccasions('resume', true)
+    expect(occ.shownOccasions()).toEqual([])
+  })
+
+  it('while it is shown the file is read again every five minutes, the home lying open: called off, it goes; not shown, no read', async () => {
+    answer = ON
+    const { occ } = await open()
+    await occ.refreshOccasions('resume', true)
+    let reads = 0
+    vi.stubGlobal('fetch', async () => (reads++, { ok: true, json: async () => answer }))
+    await vi.advanceTimersByTimeAsync(occ.EID_WATCH_MS * 2 + 500)
+    expect(reads).toBe(2)
+    expect(occ.shownOccasions()).toEqual(['eidFitr'])
+    answer = { offset: 'spoilt', occasions: { eidFitr: { on: false } } }
+    await vi.advanceTimersByTimeAsync(occ.EID_WATCH_MS)
+    expect(occ.shownOccasions()).toEqual([])
+    await vi.advanceTimersByTimeAsync(occ.EID_WATCH_MS * 4)
+    expect(reads).toBe(3)
+  })
+
   it('kept on the phone it is safe, being dated: the next launch without a connection shows it that day, and never after', async () => {
     answer = ON
     const { occ } = await open()
@@ -305,12 +335,13 @@ describe('off at once (occasion-store.ts): the file, the clock', () => {
 })
 
 describe('without the build’s switch', () => {
-  it('no Eid, announced or not, and the file’s day is not even kept', async () => {
+  it('no Eid’s identity, announced or not; the day announced is kept, for the words every build says (eid-rule.ts)', async () => {
     vi.unstubAllEnvs()
     vi.resetModules()
     e = await import('../../web/src/occasions/engine')
     const cfg = e.parseOccasionConfig({ eidFitr: { on: true, date: FITR, zones: ['Asia/Riyadh'] } })
-    expect(cfg).toEqual({ eidFitr: { on: true } })
+    expect(cfg).toEqual({ eidFitr: { on: true, date: FITR, zones: ['Asia/Riyadh'] } })
+    expect(e.announcedDay('eidFitr', cfg, ['Asia/Riyadh'])).toEqual(ymd(FITR))
     expect(eids(moments(ymd(FITR), RIYADH)[2], { eidFitr: { on: true, date: FITR } })).toEqual([])
   })
 })
