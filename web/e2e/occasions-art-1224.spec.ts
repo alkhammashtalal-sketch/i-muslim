@@ -33,6 +33,8 @@ async function open(page: Page, when: keyof typeof WHEN, path: string, o: { occa
   await page.addInitScript(
     ([p, look]) => {
       localStorage.setItem('muslim.place.v1', JSON.stringify(p))
+      // the welcome seen: the home is at rest, so what the server's file brings shows as it comes
+      localStorage.setItem('muslim.welcome.v1', '1')
       if (look) localStorage.setItem('muslim.occasions.look.v1', look as string)
     },
     [RIYADH, o.look ?? ''] as const,
@@ -221,14 +223,17 @@ test('the ordinary day, the server’s switch, the settings’ switch and the mu
 test('an Eid is the server’s word: with no file, no date, another day’s date or another country, an ordinary day', async ({ page }) => {
   test.setTimeout(180_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
-  await page.evaluate(() => localStorage.clear())
+  await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
   const files = [
     ['no file', null],
     ['no date', { eidFitr: { on: true } }],
+    ['turned off', { eidFitr: { on: false, date: '2027-03-09' } }],
     ['another day', { eidFitr: { on: true, date: '2027-03-10' } }],
     ['another country', { eidFitr: { on: true, date: '2027-03-09', zones: ['Asia/Kuwait'] } }],
   ] as const
   for (const [at, occasions] of files) {
+    // the file of the case before it is kept, and not read again for five minutes: forgotten
+    await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
     await open(page, 'fitr', '/?lang=ar', { occasions })
     await page.waitForSelector('[data-testid=mihrab-next]')
     await page.waitForTimeout(900)
@@ -236,28 +241,39 @@ test('an Eid is the server’s word: with no file, no date, another day’s date
     // nor the calendar's computed «عيد الفطر اليوم»
     await expect(page.locator('[data-testid=mihrab-occasion]'), at).toHaveCount(0)
   }
-  // announced while the page is open, then taken back: gone at once, the page not read again
-  await open(page, 'fitr', '/?lang=ar')
-  await expect(page.locator('[data-testid=occ-big]')).toHaveText('تقبل الله منا ومنك')
+  // announced; then taken back while the page lies open: gone as the file is read, with no launch
+  await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
+  await open(page, 'fitr', '/?lang=ar', { runs: true })
+  const big = page.locator('[data-testid=occ-big]')
+  await expect(big).toHaveText('تقبل الله منا ومنك')
+  await page.evaluate(() => ((window as unknown as { same: boolean }).same = true))
+  await page.unroute('**/config/hijri.json')
+  await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, occasions: { eidFitr: { on: false, date: '2027-03-09' } } } }))
+  await page.clock.fastForward('06:00')
+  await page.evaluate(() => document.dispatchEvent(new Event('visibilitychange')))
+  await expect(big).toHaveCount(0)
+  await expect(page.locator('[data-testid=occ-hangings]')).toHaveCount(0)
+  expect(await page.evaluate(() => (window as unknown as { same?: boolean }).same)).toBe(true)
 })
 
 test('390 by 844: the lines under the belt clear of each other, the title in its cartouche’s middle, the next prayer’s line over the bar', async ({ page: first, context }) => {
   test.setTimeout(420_000)
   test.skip(!(await built(first)), 'a build without VITE_OCC_LANTERNS')
-  for (const lang of ['ar', 'en', 'ur', 'hi', 'th', 'ps', 'ml', 'ru'])
+  for (const lang of ['ar', 'en', 'ur', 'hi', 'th', 'ps', 'ja', 'ru'])
     for (const when of ['night', 'fitr'] as const) {
       const page = await context.newPage()
       await phone(page, [390, 844, 47], 34)
       await open(page, when, `/?lang=${lang}`, { runs: true })
       await page.waitForSelector('[data-testid=occ-next]')
       await page.evaluate(() => document.fonts.ready)
-      await page.waitForTimeout(900)
+      // the title is centred by its ink once its size is set (occ-air.ts); its first line is what `lines` reads
+      const off = (x: Awaited<ReturnType<typeof lines>>) => Math.abs((x.title[0] + x.title[1]) / 2 - (x.band[0] + x.band[1]) / 2)
+      await expect.poll(async () => off(await lines(page)), { message: `${lang} ${when}: the title in the middle`, timeout: 8000 }).toBeLessThanOrEqual(1)
       const l = await lines(page)
       const at = `${lang} ${when} ${JSON.stringify(l)}`
       const down = [l.medal, l.label, l.band, l.big, ...(l.meaning ? [l.meaning] : []), l.next, l.bar]
       for (let i = 1; i < down.length; i++) expect(down[i][0] - down[i - 1][1], `${i} ${at}`).toBeGreaterThanOrEqual(1)
       expect(!!l.meaning, at).toBe(when === 'fitr' && lang !== 'ar')
-      expect(Math.abs((l.title[0] + l.title[1]) / 2 - (l.band[0] + l.band[1]) / 2), at).toBeLessThanOrEqual(1)
       await page.close()
     }
 })

@@ -6,7 +6,6 @@ import { useId, useLayoutEffect, useRef, useState } from 'react'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
 import { FIT_MIN, laidOut, watchFit } from './fit'
-import { useInk } from '../../use-ink'
 
 /** The cartouche's padding beside the title (the board's «يومك» cartouche is 150 wide for a 45 px title: 105 of ends
  *  and padding). The band runs 28 px in from each side of the page, as on the board's 430. */
@@ -26,8 +25,6 @@ function inkHeight(el: HTMLElement): number {
   const m = g.measureText(el.textContent ?? '')
   return m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
 }
-/** The lower band's title in the middle of its cartouche by its ink, whatever its script (CLAUDE.md §8; ink-nudge.ts). */
-const LOW_INK = { '.mh-band-h': 'y' } as const
 
 export function cartoucheWidth(titleW: number) {
   return Math.max(MIN_W, Math.min(MAX_W, Math.ceil(titleW + PAD)))
@@ -37,8 +34,8 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
   const uid = useId().replace(/:/g, '')
   const h = useRef<HTMLHeadingElement>(null)
   // an occasion's band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges
+  // (occasions-art/occ-air.ts sets them in its middle by their ink)
   const low = import.meta.env.VITE_OCC_LANTERNS === 'on' && tight > 0
-  const ink = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useInk(false, LOW_INK) : undefined // eslint-disable-line react-hooks/rules-of-hooks
   const H0 = low ? tight : 50
   const [geo, setGeo] = useState({ cw: MIN_W, hh: H0, fit: 1, wrap: false, W: 430 })
   useLayoutEffect(() => {
@@ -77,7 +74,7 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
   const x0 = W / 2 - cw / 2
   const ch = hh - 14
   return (
-    <div ref={low ? ink : undefined} className="mh-band-title" style={{ height: hh }} data-testid={testId}>
+    <div className="mh-band-title" style={{ height: hh }} data-testid={testId}>
       <svg className="mh-band-svg" width={W} height={hh + 4} viewBox={`0 -2 ${W} ${hh + 4}`} aria-hidden="true">
         <defs>
           <LapisPattern id={`${uid}l`} w={W} h={hh} />

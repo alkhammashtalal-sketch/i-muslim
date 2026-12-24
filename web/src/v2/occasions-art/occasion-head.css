@@ -2,6 +2,10 @@
  * (--s, MihrabHome.tsx). The air between them is what the screen leaves above the app's bar, shared by their ink (occ-air.ts
  * writes --oa-*; --occ-gap until then, home-occasion.ts occGap), so the next prayer's line is seen on a phone without a
  * scroll. */
+/* the band's title in the middle of its cartouche, by its ink */
+.mh-next .mh-band-h > span {
+  transform: translateY(var(--oa-title, 0px));
+}
 .oh-big {
   margin: var(--oa-big, var(--occ-gap, 4px)) 20px 0;
   text-align: center;

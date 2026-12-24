@@ -2,9 +2,10 @@
 // the greeting, its meaning, the next prayer's line), by their ink, in every language (CLAUDE.md §8: two lines never touch).
 // A Hindi or a Thai line, and the mark over «الله», reach further from their line's middle than a Latin one, so no one
 // line-height serves them all. The room from the medallion's foot to the app's bar, less the lines' ink, is shared among them
-// alike; where that is too little the greeting gives up to a fifth of its size. Only margins under the belt are written (on
-// the page, as --oa-*); the mihrab, its texts and the belt stay where they are. Until this has run, and where the page is a
-// scaled copy, the style sheet's own air stands (home-occasion.ts occGap).
+// alike; where that is too little the greeting gives up to a fifth of its size. The band's title is set in the middle of its
+// cartouche by its ink in the same pass. Only what is under the belt is moved (custom properties on the page, --oa-*); the
+// mihrab, its texts and the belt stay where they are. Until this has run, and where the page is a scaled copy, the style
+// sheet's own air stands (home-occasion.ts occGap).
 import { afterFonts, inkBox } from '../ink-centre'
 
 /** A line: its ink's distance from its box's top, the ink's height, its distance from the box's foot (less than 0 where the
@@ -41,7 +42,8 @@ const LINES = [
 /** Sets the page's air now, once its fonts are in, and when its size or the band's changes. Returns the clean-up. */
 export function watchAir(page: HTMLElement): () => void {
   const put = (name: string, v: string | null) => (v == null ? page.style.removeProperty(`--oa-${name}`) : page.style.setProperty(`--oa-${name}`, v))
-  const clear = () => ['k', ...LINES.map(([n]) => n)].forEach((n) => put(n, null))
+  const clear = () => ['k', 'title', ...LINES.map(([n]) => n)].forEach((n) => put(n, null))
+  const quarter = (v: number) => `${Math.round(v * 4) / 4}px`
   const run = () => {
     const medal = page.querySelector('.mh-medal-svg')
     const at = page.getBoundingClientRect()
@@ -76,18 +78,24 @@ export function watchAir(page: HTMLElement): () => void {
       if ((room - inks(less)) / (less.length + 1) >= AIR.least) lines = less
       else put('k', null)
     }
-    marginsOf(airOf(room, lines), lines).forEach((m, i) => put(shown[i][0], `${Math.round(m * 4) / 4}px`))
+    marginsOf(airOf(room, lines), lines).forEach((m, i) => put(shown[i][0], quarter(m)))
+    const title = page.querySelector<HTMLElement>('.mh-next .mh-band-h')
+    const ink = title && inkBox(title)
+    if (!ink) return put('title', null)
+    const f = title.getBoundingClientRect()
+    put('title', quarter((parseFloat(page.style.getPropertyValue('--oa-title')) || 0) + (f.top + f.bottom - ink.top - ink.bottom) / 2))
   }
   let raf = 0
   let alive = true
   const soon = () => {
     if (alive && !raf) raf = requestAnimationFrame(() => ((raf = 0), run()))
   }
+  // now, so nothing is seen to move; and on the next frame, once the band has taken the size its title asked for
   run()
-  afterFonts(() => alive && run())
+  soon()
+  afterFonts(soon)
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(soon) : null
-  const band = page.querySelector('.mh-next .mh-band-title')
-  if (band) ro?.observe(band)
+  for (const el of page.querySelectorAll('.mh-next .mh-band-title, .mh-next .mh-band-h')) ro?.observe(el)
   window.addEventListener('resize', soon)
   return () => {
     alive = false
