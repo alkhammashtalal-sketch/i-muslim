@@ -200,14 +200,16 @@ export const INK_LOOK = {
 }
 
 // ---- the material: washes and drawn lines ------------------------------------------------------------------------
+// (centroid: what turns a part's edge into its line is read inside the part, never past it, where a pixel is cut by its edge)
 const VERT = /* glsl */ `
 attribute vec4 aux;
-varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
+centroid varying vec3 vN; centroid varying vec3 vP; centroid varying float vW;
+varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
 uniform vec4 uA[8]; uniform vec4 uB[8]; uniform float uG[8];
 void main() {
   vec4 w = modelMatrix * vec4(position, 1.0);
   vec3 N = normalize(mat3(modelMatrix) * normal);
-  vN = N; vP = w.xyz; vA = aux; vL = position;
+  vN = N; vP = w.xyz; vA = aux; vW = aux.w; vL = position;
   float own = aux.z == 1.0 || aux.z == 5.0 ? 1.0 : aux.z == 2.0 || aux.z == 6.0 ? 2.0 : aux.z == 3.0 || aux.z == 7.0 ? 3.0 : 0.0;
   float open = 1.0;
   vD = 1.0;
@@ -227,7 +229,8 @@ void main() {
 }`
 const FRAG = /* glsl */ `
 precision highp float;
-varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
+centroid varying vec3 vN; centroid varying vec3 vP; centroid varying float vW;
+varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
 uniform vec3 uLit, uCloth, uShade, uFold, uSkin, uSkinShade, uHair, uInk, uStone, uStoneShade;
 uniform sampler2D uNoise; uniform float opacity, uIn, uPer, uIhram;
 // a fold: soft on one side, closed on the other, between two places along the cloth
@@ -290,7 +293,7 @@ void main() {
       f = max(f, smoothstep(0.255, 0.29, d) * (1.0 - smoothstep(0.29, 0.305, d)) * 0.7 * smoothstep(0.1, 0.3, h));
       f = max(f, smoothstep(-0.16, -0.13, d) * (1.0 - smoothstep(-0.13, -0.115, d)) * 0.6 * smoothstep(0.08, 0.28, h));
     }
-    float crease = vA.w < 1.5 && kind < 8.5 ? clamp(vA.w, 0.0, 1.0) : 0.0;
+    float crease = vW < 1.5 && kind < 8.5 ? clamp(vW, 0.0, 1.0) : 0.0;
     float shade = clamp(dark * 0.78 + vO * 0.62 + rim * 0.2 + f * 0.24 + crease * 0.4 + (kind > 0.5 && kind < 1.5 ? 0.13 : 0.0) + smoothstep(0.4, 0.78, vO) * 0.3, 0.0, 1.0);
     col = mix(uCloth, uFold, clamp(f * 0.85 + smoothstep(0.0, 0.5, shade) * 0.55, 0.0, 1.0));
     col = mix(col, uShade, smoothstep(0.18, 1.0, shade));
@@ -298,7 +301,7 @@ void main() {
     col = mix(uStone, uStoneShade, clamp(dark * 0.9 + rim * 0.2 + (wash.g - 0.5) * 0.3, 0.0, 1.0));
     line = max(line, drawn(q - 0.8, 0.012) * 0.45);
   } else {
-    float shade = kind > 6.5 ? clamp(dark * 0.42 + vO * 0.3 + rim * 0.55, 0.0, 1.0) : clamp(dark * 0.66 + vO * 0.6 + edge * edge * 0.75, 0.0, 1.0);
+    float shade = kind > 6.5 ? clamp(dark * 0.42 + vO * 0.3 + rim * 0.55, 0.0, 1.0) : clamp(dark * 0.66 + vO * 0.6 + edge * edge * (kind < 4.5 ? 0.3 : 0.75), 0.0, 1.0);
     col = mix(uSkin, uSkinShade, shade);
   }
   if (kind > 8.5 && kind < 9.5 && vA.w < 1.5 && a < 0.5) {
@@ -311,7 +314,7 @@ void main() {
     line = max(line, drawn(x + h * 0.62 - 0.121, 0.0019) * step(v, 0.0) * 0.62);
   }
   // inside the cloth's openings
-  col *= mix(1.0, 0.62, step(1.5, vA.w));
+  col *= mix(1.0, 0.62, step(1.5, vW));
   #ifdef HEADMAP
   if (kind > 6.5 && kind < 7.5) {
     // the hair under the cap and beside the ear, on the head's own shape; no feature of the face is drawn
@@ -350,8 +353,9 @@ void main() {
   float c = dot(N, V), turn = length(vec2(dFdx(c), dFdy(c)));
   float round_ = kind < 0.5 || kind > 8.5 ? 0.15 : kind < 2.5 ? 0.056 : kind < 3.5 ? 0.1 : kind < 6.5 ? 0.03 : 0.09;
   float e = 1.0 - clamp(uIn / (round_ * uPer), 0.0, 0.14), c0 = sqrt(1.0 - e * e);
-  float inner = (1.0 - smoothstep(c0 * 0.72, c0 * 1.25, c)) * step(vA.w, 1.5) * step(0.0, c);
+  float inner = (1.0 - smoothstep(c0 * 0.72, c0 * 1.25, c)) * step(vW, 1.5) * step(-0.35, c);
   if (round_ > 0.12 || kind > 7.5) inner *= 1.0 - smoothstep(uIn * 1.6, uIn * 4.0, 0.5 * max(c, 0.0) / max(turn, 1e-4));
+  if (kind < 2.5) inner *= 1.0 - smoothstep(0.06, 0.3, vW); // deep in a bend the cloth lies on itself: its shade alone
   // and where an arm lies against the body, from under the shoulder down
   if (kind < 0.5) inner = max(inner, (1.0 - smoothstep(0.0, max(uIn * 1.3 * fwidth(vD), 0.001), abs(vD - 0.001))) * 0.8);
   // none where a sleeve grows from the shoulder
@@ -547,7 +551,7 @@ export function inkFigure(fig, opts = {}) {
       else if (r === 1) (q = 0.965), (h = -0.0005)
       else {
         const f = v * (Math.PI / 2)
-        q = Math.max(0.002, Math.cos(f)) ** 0.74
+        q = r === rows - 1 ? 0 : Math.max(0, Math.cos(f)) ** 0.74 // closed at the crown
         h = H * Math.sin(f) ** 0.94
       }
       for (let k = 0; k <= capG.cols; k++) {
@@ -560,6 +564,7 @@ export function inkFigure(fig, opts = {}) {
       }
     }
     capS.normals(capG)
+    for (let k = 0, i = (capG.off + (rows - 1) * capG.w) * 3; k <= capG.cols; k++, i += 3) (capS.nor[i] = 0), (capS.nor[i + 1] = ct), (capS.nor[i + 2] = st)
   }
 
   // ---- the materials ----
@@ -1012,7 +1017,8 @@ export function inkFigure(fig, opts = {}) {
     small.start().add(N.x - t.x * 0.07, N.y - t.y * 0.07, N.z - t.z * 0.07).add(N.x + t.x * 0.012, N.y + t.y * 0.012, N.z + t.z * 0.012)
     tmpA.set(0, -0.035, -0.012).applyQuaternion(j.headQ).add(j.head)
     small.add(tmpA.x, tmpA.y, tmpA.z)
-    tubeOf(neck, 0, small.s[2], 0.05, 1, 0, 0, (k) => { const r = lerp(0.056, 0.0545, k); return [r, r, r] })
+    // narrower at its root, clear of the collar however the head is bent
+    tubeOf(neck, 0, small.s[2], 0.05, 1, 0, 0, (k) => { const r = lerp(0.052, 0.0545, k); return [r, r, r] })
     headG.position.copy(j.head)
     headG.quaternion.copy(j.headQ)
     // what stands before what: a soft shade where one part is close over another
