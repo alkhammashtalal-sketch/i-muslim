@@ -1,4 +1,5 @@
 // The HadeethEnc routes of worker/src/hadith.ts (reply 0032 B). Every text is shown as the server returns it.
+import { benefitsHidden } from '../../../../shared/incomplete-hadiths'
 import { api } from '../../api/base'
 import { bundledToday } from './day-bundle'
 export type Hadith = {
@@ -51,16 +52,21 @@ const once = <T,>(key: string, f: () => Promise<T>): Promise<T> => {
   return p
 }
 
+/** Its benefits left out where they are hidden (shared/incomplete-hadiths.json): the Worker leaves them out already; a
+ *  server or an offline copy from before the rule does not. */
+export const shownPair = (id: string, p: HadithPair): HadithPair => (benefitsHidden(id) ? { ...p, ar: { ...p.ar, hints: [] }, ...(p.tr ? { tr: { ...p.tr, hints: [] } } : {}) } : p)
 export const getHadith = (id: string, lang: string) =>
-  once(`h:${id}:${lang}`, () => getJson<HadithPair>(api(`/api/hadith/${encodeURIComponent(id)}?lang=${lang}`)))
+  once(`h:${id}:${lang}`, () => getJson<HadithPair>(api(`/api/hadith/${encodeURIComponent(id)}?lang=${lang}`)).then((p) => shownPair(id, p)))
 export const getSameTopic = (id: string, lang = 'ar') =>
   once(`s:${id}:${lang}`, () => getJson<{ items: HadithBrief[] }>(api(`/api/hadith/${encodeURIComponent(id)}/same-topic${lang !== 'ar' ? `?lang=${lang}` : ''}`)).then((r) => r.items))
 /** The language of the quiz and of the benefits it asks about: the language of the HadeethEnc row the page shows,
  *  the reader's content language (reply 0033 §أ1); a language HadeethEnc lacks has no row, so no quiz. */
 export const quizLang = (contentLang: string) => contentLang
+/** A question with a hidden benefit among its options is not asked. */
+export const shownQuestions = (qs: QuizQuestion[]) => qs.filter((q) => !q.options.some((o) => benefitsHidden(o.id)))
 /** The stored questions of the row in that language (one read by primary key). Nothing about an answer is sent. */
 export const getQuiz = (id: string, lang: string) =>
-  once(`q:${id}:${lang}`, () => getJson<HadithQuiz>(api(`/api/hadith/${encodeURIComponent(id)}/quiz?lang=${lang}`)).then((r) => r.questions ?? []))
+  once(`q:${id}:${lang}`, () => getJson<HadithQuiz>(api(`/api/hadith/${encodeURIComponent(id)}/quiz?lang=${lang}`)).then((r) => shownQuestions(r.questions ?? [])))
 /** `pos`: the day's hadith's place in its own set, «N من M2» (add-on 0072-add217 §2); absent from a server before it. */
 export type DayPos = { n: number; m: number }
 // The day's hadith from the app's own files first (./day-bundle.ts, add-on 0072-add236 §2); the server route only where they are not there.
