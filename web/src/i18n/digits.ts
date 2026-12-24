@@ -170,8 +170,8 @@ export const dotZero = (lang: string): boolean => {
   if (d === undefined) dots.set(lang, (d = /^arab/.test(numberingSystem(lang))))
   return d
 }
-/** What parts two numbers, with its space: the Arabic comma in those languages, where «·» reads as a zero («الفرض ٣ · ٢ بعدها»:
- *  ٣٠٢) and «✦» as a plus («٤ ✦ ٤»: four and four more), as the council of 24 Dec 2026 settled (item 2: «٤ قبلها، الفرض ٤، ٢ بعدها»,
+/** What parts two numbers, with its space: the Arabic comma in those languages, where «·» reads as a zero («الفرض ٣ · بعدها ٢»:
+ *  ٣٠) and «✦» as a plus («٤ ✦ ٤»: four and four more), as the council of 24 Dec 2026 settled (item 2: «قبلها ٤، الفرض ٤، بعدها ٢»,
  *  «٦ رجب ١٤٤٨ هـ، ١٥ ديسمبر»); « · » elsewhere. */
 export const countSepOf = (lang: string): string => (dotZero(lang) ? '، ' : ' · ')
 /** A line whose own text (a string of the app's, filled) parts numbers with «·» or «✦»: with that comma in their place, and

@@ -64,6 +64,7 @@ const { AYAT, HADITH, loadLangTexts } = await import('../../web/src/starter/new-
 const { default: NewMuslimPremium, TextFrame } = await import('../../web/src/starter/new-muslim/premium/NewMuslimPremium')
 const { default: NewMuslimInk, StepText, PlanDays } = await import('../../web/src/theme/newmuslim/NewMuslimInk')
 const { NM } = await import('../../web/src/starter/new-muslim/strings')
+const { pagesPerPrayer } = await import('../../web/src/v2/wird/per-prayer')
 const { stepOf } = await import('../../web/src/theme/lessons/LessonsInk')
 import type { Lang } from '../../shared/api'
 import type { Pack } from '../../web/src/i18n/pack-core'
@@ -150,6 +151,18 @@ describe('1–2. nothing missing, nothing new: «وِردي»', () => {
     setWard({ days: 30, done: 4 })
     const [, now] = both('de', { today: { name: 'x', range: 'y', perPrayer: 0, first: { cut: '۞ وَالْمُحْصَنَاتُ مِنَ', more: true } } })
     expect(decode(now)).toMatch(/<p class="wi-first" lang="ar" dir="rtl" data-testid="ward-first">۞ وَالْمُحْصَنَاتُ مِنَ …<\/p>/)
+  })
+  it('about how many pages after each prayer: in Arabic the noun follows its number; no form of it is a number twice', () => {
+    expect([1, 2, 4, 10, 11, 17, 40].map((n) => pagesPerPrayer(n, 'ar'))).toEqual([
+      'نحو صفحة بعد كل صلاة',
+      'نحو صفحتين بعد كل صلاة',
+      'نحو ٤ صفحات بعد كل صلاة',
+      'نحو ١٠ صفحات بعد كل صلاة',
+      'نحو ١١ صفحة بعد كل صلاة',
+      'نحو ١٧ صفحة بعد كل صلاة',
+      'نحو ٤٠ صفحة بعد كل صلاة',
+    ])
+    for (const lang of LANGS) for (const n of [1, 4, 40]) expect(pagesPerPrayer(n, lang), `${lang} ${n}`).not.toMatch(/\{|undefined/)
   })
   it('a mark for each portion, the read before today’s, up to sixty; one bar past it; the same number for a reader', () => {
     setWard({ days: 30, done: 4 })

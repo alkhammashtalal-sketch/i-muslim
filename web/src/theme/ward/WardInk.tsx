@@ -19,6 +19,7 @@ import type { WardView } from '../../v2/reading/Ward'
 import { useReadingStrings } from '../../v2/reading/ui'
 import { KHATMA_DEFAULT_DAYS, KHATMA_MIN_DAYS, KHATMA_SUGGESTED_DAYS } from '../../v2/wird/model'
 import { PENDING } from '../../v2/wird/pending'
+import { pagesPerPrayer } from '../../v2/wird/per-prayer'
 import { WIRD } from '../../v2/wird/strings'
 import { WIRD_PLAN } from '../../v2/wird/strings-plan'
 import { InkBar, InkBell, InkButton, InkChip, InkChips, InkFrame, InkHeadpiece, InkPage, InkSection, InkSwitch, InkTick, useWholeShell } from '../kit'
@@ -69,7 +70,7 @@ export default function WardInk({ v }: { v: WardView }) {
           <p className="wi-note">{r.wardMissed}</p>
           {today.perPrayer >= 1 && (
             <p className="wi-note" data-testid="per-prayer">
-              {fmt(W.perPrayer, { n: num(today.perPrayer) })}
+              {pagesPerPrayer(today.perPrayer, lang)}
             </p>
           )}
         </div>

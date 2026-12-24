@@ -51,7 +51,7 @@ export type SunanStrings = {
   after: string
   comma: string
   spoken: { before: Record<2 | 4, string>; fard: Record<2 | 3 | 4, string>; after: Record<2 | 4, string> }
-  /** Add-on 0072-add67 §1: on Friday the Dhuhr row is «الجمعة», «الفرض ٢، ٤ بعدها» under it (sunan.ts JUMUAH). */
+  /** Add-on 0072-add67 §1: on Friday the Dhuhr row is «الجمعة», «الفرض ٢، بعدها ٤» under it (sunan.ts JUMUAH). */
   jumuah: string
   title: string
   sources: string
@@ -85,9 +85,9 @@ const WIDGET_STRINGS_BASE: Record<BaseLang, WidgetStrings> = {
     share: 'شارك',
     continueInApp: 'التكملة في التطبيق',
     sunan: {
-      before: '{n} قبلها',
+      before: 'قبلها {n}',
       fard: 'الفرض {n}',
-      after: '{n} بعدها',
+      after: 'بعدها {n}',
       comma: '، ',
       spoken: { before: { 2: 'ركعتان قبلها', 4: 'أربع ركعات قبلها' }, fard: { 2: 'الفرض ركعتان', 3: 'الفرض ثلاث', 4: 'الفرض أربع' }, after: { 2: 'ركعتان بعدها', 4: 'أربع ركعات بعدها' } },
       jumuah: 'الجمعة',
