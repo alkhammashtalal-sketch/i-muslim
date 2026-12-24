@@ -11,6 +11,7 @@
 # The upload key: ~/keys/i-muslim-upload.jks (IMUSLIM_UPLOAD_STORE to use another), its password read from the login
 # Keychain item «i-muslim-upload-keystore» for this build only, never written to a file or printed. Nothing is uploaded.
 set -euo pipefail
+V=/Users/talal/i-muslim/scripts/heavy/valves.sh; [ -x "$V" ] && { bash "$V" || exit 3; }  # disk, swap and heat valves (Talal 10 Dec)
 MODE="${1:-debug}"
 WEB="$(cd "$(dirname "$0")/.." && pwd)"
 ANDROID="$WEB/android"
