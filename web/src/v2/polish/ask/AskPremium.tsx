@@ -400,8 +400,9 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
     (q: string, raw: string) => {
       const res = S.openKept(raw)
       if (res) onOpen(q, raw, res)
+      else onAsk(q) // nothing of it may be shown any more (ask-store.ts withoutIncomplete): asked again
     },
-    [onOpen],
+    [onOpen, onAsk],
   )
   // a kept answer opened from «محفوظاتي» (ask-store.ts openInAsk): once, as the page mounts
   useEffect(() => {
