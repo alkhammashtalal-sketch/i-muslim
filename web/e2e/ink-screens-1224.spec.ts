@@ -322,6 +322,31 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
 /** The page's DOM as it was written: what a server or a build names by itself (the modules' addresses, React's own ids,
  *  the shell's build name) aside. */
 const dom = (page: Page) => page.evaluate(() => document.body.outerHTML.replace(/<script[\s\S]*?<\/script>/g, '').replace(/https?:\/\/(localhost|127\.0\.0\.1):\d+/g, '').replace(/([«_:]r[\w]*[»_:])/g, '#'))
+/** How many pixels of two pictures differ by more than one step of 255: a step is the raster's own rounding of a blend, which
+ *  comes and goes between two openings of one page. */
+const apart = (page: Page, a: Buffer, b: Buffer) =>
+  a.equals(b)
+    ? Promise.resolve(0)
+    : page.evaluate(
+        async (two) => {
+          const [x, y] = await Promise.all(
+            two.map(async (src) => {
+              const im = new Image()
+              im.src = `data:image/png;base64,${src}`
+              await im.decode()
+              const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+              const g = c.getContext('2d', { willReadFrequently: true })!
+              g.drawImage(im, 0, 0)
+              return g.getImageData(0, 0, c.width, c.height).data
+            }),
+          )
+          if (x.length !== y.length) return Infinity
+          let n = 0
+          for (let i = 0; i < x.length; i += 4) if (Math.max(Math.abs(x[i] - y[i]), Math.abs(x[i + 1] - y[i + 1]), Math.abs(x[i + 2] - y[i + 2])) > 1) n++
+          return n
+        },
+        [a.toString('base64'), b.toString('base64')],
+      )
 test('5. «مزخرف» as it was: the same DOM and the same pixels as the commit before', async ({ page }) => {
   test.skip(!process.env.OLD_URL, 'OLD_URL: the same server on the commit before')
   const bad: string[] = []
@@ -344,7 +369,8 @@ test('5. «مزخرف» as it was: the same DOM and the same pixels as the commi
             const i = [...doms[0]].findIndex((c, j) => c !== doms[1][j])
             found.push(`${x.key} ${lang} ${at}: the DOM, from «${doms[0].slice(Math.max(0, i - 60), i + 60)}» to «${doms[1].slice(Math.max(0, i - 60), i + 60)}»`)
           }
-          if (!shots[0].equals(shots[1])) found.push(`${x.key} ${lang} ${at}: the pixels`)
+          const n = await apart(page, shots[0], shots[1])
+          if (n) found.push(`${x.key} ${lang} ${at}: ${n} pixels`)
           // INK_SCREENS_OUT=<dir>: the two pictures of what differed
           if (found.length && process.env.INK_SCREENS_OUT) {
             fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
