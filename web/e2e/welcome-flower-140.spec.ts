@@ -8,6 +8,10 @@ import { expect, test, type Page } from "@playwright/test";
 //   BASE_URL=http://localhost:<p> npx playwright test e2e/welcome-flower-140.spec.ts --project=mobile
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ""), "previews only, never the live link");
 test.use({ serviceWorkers: "block", storageState: { cookies: [], origins: [] }, deviceScaleFactor: 3 });
+// the app's own CSP is only in that build (as welcome-cloud-csp-140.spec.ts): GitHub builds the web app, the Mac this one
+test.beforeEach(async ({ request }) => {
+  test.skip(!/http-equiv="Content-Security-Policy"/.test(await (await request.get("/")).text()), "the native build only (npm run build:native)");
+});
 
 async function open(page: Page, query: string, w = 440, h = 956) {
   const refused: string[] = [];

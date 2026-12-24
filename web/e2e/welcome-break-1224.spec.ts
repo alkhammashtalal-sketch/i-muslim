@@ -60,7 +60,16 @@ for (const c of CASES) test(`the welcome on Android: ${c.name}`, async ({ page }
   }
   await expect(page.getByTestId('welcome-flower-cap')).toHaveCount(c.top === 'chain' ? 1 : 0)
   // nothing wider than the screen, the language's name whole, and «ابدأ» enters
-  expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
+  const wide = await page.evaluate(() => {
+    const doc = document.documentElement
+    const past = [...document.querySelectorAll('body *')].flatMap((el) => {
+      const b = el.getBoundingClientRect()
+      return b.width && (b.right > doc.clientWidth + 0.25 || b.left < -0.25) ? [`${el.tagName.toLowerCase()}.${el.getAttribute('class')} ${b.left.toFixed(2)}–${b.right.toFixed(2)}`] : []
+    })
+    return { over: doc.scrollWidth - doc.clientWidth, page: doc.clientWidth, window: window.innerWidth, past: past.slice(0, 12) }
+  })
+  expect(wide.over, `wider than the page: ${JSON.stringify(wide)}`).toBeLessThanOrEqual(0)
+  expect(wide.page, `the page as wide as the screen: ${JSON.stringify(wide)}`).toBe(c.w)
   expect(await page.locator('.wl-lang-pill').evaluate((e) => e.scrollWidth - e.clientWidth)).toBeLessThanOrEqual(0)
   await page.getByTestId('welcome-start').tap()
   await expect(page.getByTestId('welcome')).toHaveCount(0)
