@@ -595,6 +595,34 @@
   display: grid;
   place-items: center;
 }
+/* the segments that are pages (parts.tsx InkTabs): the segments' own look on links */
+.ik-seg > a {
+  position: relative;
+  display: grid;
+  flex: 1 1 0;
+  place-items: center;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 38px;
+  padding: 6px 10px;
+  border-radius: 19px;
+  color: var(--muted);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+.ik-seg > a::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.ik-seg > a[aria-current] {
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--text);
+  font-weight: 600;
+}
 /* an icon in a hairline's circle */
 .ik-ib.is-ring {
   box-shadow: inset 0 0 0 1px var(--hair);
@@ -603,11 +631,21 @@
   opacity: 0.45;
   cursor: default;
 }
+/* a text the frame is laid round where it stands (art.tsx InkFramed): the small frame's room, as .ik-frame.is-small */
+.ik-page .ik-framed {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 150px;
+  box-sizing: border-box;
+  margin: 12px 0 6px;
+  padding: 32px 24px 28px;
+  text-align: center;
+}
 /* a hadith whole as the tools show it (ToolParts.tsx HadithBlock), its words the page's own, nothing round them: no box,
- * no badge; the grade and the takhrij one quiet line */
+ * no badge; the grade and the takhrij one quiet line, and its translation outside the frame */
 .ik-hadith .tool-text {
-  margin: 0;
-  padding: 0;
   border: 0;
   border-radius: 0;
   background: transparent;
@@ -629,6 +667,7 @@
   color: var(--gold-dark);
 }
 .ik-hadith .tool-meta {
+  justify-content: center;
   gap: 2px 12px;
   margin: 12px 0 0;
   font-size: 0.8125rem;
@@ -650,5 +689,9 @@
 @media (forced-colors: active) {
   .ik-ib.is-ring {
     border: 1px solid ButtonText;
+  }
+  .ik-seg > a[aria-current] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
   }
 }

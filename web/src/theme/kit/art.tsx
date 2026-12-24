@@ -2,7 +2,8 @@
 // one file of the kit that reads them, so a change of their shape is met here alone. Each is the drawing; its room is
 // written in kit.css with the page's first drawing, so the words stand in their place before the picture comes, and stay
 // there if it cannot. Decoration only: hidden from readers, no touch, gone in forced colours.
-import type { CSSProperties, ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
 import { Divider, Headpiece, Ring, Star, TextFrame } from '../../v2/ornament'
 
 /** (أ) The rose headpiece, right under the page's head, with the opening words in its clear middle; what is longer goes on
@@ -55,3 +56,39 @@ export const InkRing = ({ children, size }: { children: ReactNode; size?: string
     <Ring />
   </div>
 )
+
+/** (ج) The manuscript's frame laid round texts that a part of the page draws by itself (the tools' hadith whole, a day's
+ *  evidence): into every `of` under this box, whenever it comes, and into nothing else, so a translation beside it stays
+ *  outside. The frame has a place of its own in the text's box (a span React does not know, put back if the text is written
+ *  again), and the text's room is written in kit.css (`.ik-framed`), before the page is painted, so its words stand where
+ *  they are with or without the picture. */
+export function InkFramed({ of, className, children }: { of: string; className?: string; children: ReactNode }) {
+  const root = useRef<HTMLDivElement>(null)
+  const [places, setPlaces] = useState<Element[]>([])
+  useLayoutEffect(() => {
+    const el = root.current
+    if (!el) return
+    const look = () => {
+      const now = [...el.querySelectorAll(of)].map((b) => {
+        const had = [...b.children].find((c) => c.classList.contains('ik-framed-art'))
+        if (had) return had
+        b.classList.add('ik-framed')
+        const place = document.createElement('span')
+        place.className = 'ik-framed-art'
+        b.prepend(place)
+        return place
+      })
+      setPlaces((was) => (was.length === now.length && was.every((b, i) => b === now[i]) ? was : now))
+    }
+    look()
+    const mo = new MutationObserver(look)
+    mo.observe(el, { childList: true, subtree: true })
+    return () => mo.disconnect()
+  }, [of])
+  return (
+    <div ref={root} className={className}>
+      {children}
+      {places.map((b, i) => createPortal(<TextFrame small />, b, String(i)))}
+    </div>
+  )
+}

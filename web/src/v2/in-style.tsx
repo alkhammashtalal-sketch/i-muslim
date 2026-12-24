@@ -7,6 +7,7 @@
 //   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
 // (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
 import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
+import type { CalendarPage } from './polish/calendar/CalendarPremium'
 import type { TasbihView } from './polish/tasbih/TasbihPremium'
 
 const isInk = () => document.documentElement.dataset.style === 'ink'
@@ -28,5 +29,6 @@ export function InStyle({ ink, ornate }: { ink: ReactNode; ornate: ReactNode }) 
  *  A context, not a prop: without the switch the component keeps no parameter of it, so its build is the one before it. */
 export type InkDrawings = {
   tasbih: (v: TasbihView) => ReactNode
+  calendar: (v: CalendarPage) => ReactNode
 }
 export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})

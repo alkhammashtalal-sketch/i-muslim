@@ -30,7 +30,7 @@ import { InkDraw } from '../../v2/in-style'
 import { TASBIH_PREMIUM_TEXT } from '../../v2/polish/tasbih/strings-tasbih-premium'
 import TasbihPremium, { type TasbihView } from '../../v2/polish/tasbih/TasbihPremium'
 import { DOTS, dotCurrent, dotsFilled, focusCounts, nextLimit, stepState } from '../../v2/polish/tasbih/tasbih-premium-model'
-import { InkButton, InkChip, InkChips, InkIconButton, InkList, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, KIT_FRAMES } from '../kit'
+import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, KIT_FRAMES } from '../kit'
 import { TASBIH_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './tasbih-ink.css'
@@ -184,109 +184,113 @@ export function Drawn({ v }: { v: TasbihView }) {
     </InkIconButton>
   )
   return (
-    <InkPage title={s.tasbihTitle} testId="tasbih-ink" className="sb" frames={TASBIH_FRAMES} end={end} stage={{ onClick: v.onPageTap }}>
-      <div ref={v.root}>
-        {v.error ? (
-          <Failed onRetry={v.retry} />
-        ) : !texts ? (
-          <Loading />
-        ) : (
-          <>
-            {st.after ? (
-              <section className="sb-head" aria-label={s.afterPrayer} data-testid="after-head">
-                <InkSection>{s.afterPrayer}</InkSection>
-                <Steps v={v} />
-              </section>
-            ) : (
-              <div ref={v.chips} className="sb-chips">
-                <InkChips label={s.wordsGroup}>
-                  {words.map((w, i) => {
-                    const say = v.sayOf(`tasbih:w${i}`)
-                    return (
-                      <InkChip key={i} on={st.word === i} className="sb-chip" lang="ar" onClick={() => v.pickWord(i)} testId="tasbih-chip">
-                        <span className="sb-chip-w">{w}</span>
-                        {say && (
-                          <span className="sb-chip-say" lang={say.lang} dir="ltr" data-testid="chip-say">
-                            {say.text}
-                          </span>
-                        )}
-                      </InkChip>
-                    )
-                  })}
-                  <InkChip on={st.word === words.length} className="sb-add" onClick={() => v.pickWord(words.length)}>
-                    <span aria-hidden="true">+ </span>
-                    {s.customDhikr}
-                  </InkChip>
-                </InkChips>
-              </div>
-            )}
-            {!st.after && st.word === words.length && (
-              <input className="sb-field" value={st.custom} maxLength={80} placeholder={s.customPlaceholder} aria-label={s.customDhikr} onChange={(e) => v.change((x) => ({ ...x, custom: e.target.value }))} />
-            )}
-            <p className="sb-word" lang="ar" dir="rtl" data-testid="tasbih-word">
-              {v.current || '\u00a0'}
-            </p>
-            <Dial v={v} still={still} />
-            <p className="sb-hint">{st.after ? s.autoNext : s.tapHint}</p>
-            {st.after ? (
-              <div className="sb-ctl">
-                <InkButton kind="line" aria-pressed={st.after} onClick={v.toggleAfter} testId="after-prayer">
-                  {v.afterDone ? s.done : s.reset}
-                </InkButton>
-              </div>
-            ) : (
-              <div className="sb-ctl">
-                <InkSegments label={P.limit} choices={LIMITS.map((l) => ({ id: String(l), text: l ? num(l) : s.limitNone }))} value={String(st.limit)} onChange={(l) => v.setLimit(Number(l) as Limit)} />
-                <InkIconButton ring label={s.reset} title={s.reset} onClick={v.reset} testId="tasbih-reset">
-                  <ResetIcon />
-                </InkIconButton>
-              </div>
-            )}
-            {/* outside Arabic: how the current words are said and what they mean (add-on 0072-add266) */}
-            {v.currentKey && (
-              <div className="sb-gloss">
-                <DhikrSay files={v.say} k={v.currentKey} meaning={!st.after} />
-              </div>
-            )}
-            {!st.after && (
-              <section className="sb-after" aria-label={s.afterPrayer} data-testid="after-card">
-                {/* tasbih-after: the bar steps aside while this stands in its place (nav/useBarAutoHide.ts COVER_ALWAYS); on a phone
-                    of the board's size it ends above the bar */}
-                <div className="tasbih-after">
-                  <div className="sb-after-row">
-                    <InkSection>{s.afterPrayer}</InkSection>
-                    <InkButton kind="line" aria-pressed={false} onClick={v.toggleAfter} testId="after-prayer">
-                      {P.start}
-                    </InkButton>
-                  </div>
-                  <Steps v={v} mini />
+    <>
+      <InkPage title={s.tasbihTitle} testId="tasbih-ink" className="sb" frames={TASBIH_FRAMES} end={end} stage={{ onClick: v.onPageTap }}>
+        <div ref={v.root}>
+          {v.error ? (
+            <Failed onRetry={v.retry} />
+          ) : !texts ? (
+            <Loading />
+          ) : (
+            <>
+              {st.after ? (
+                <section className="sb-head" aria-label={s.afterPrayer} data-testid="after-head">
+                  <InkSection>{s.afterPrayer}</InkSection>
+                  <Steps v={v} />
+                </section>
+              ) : (
+                <div ref={v.chips} className="sb-chips">
+                  <InkChips label={s.wordsGroup}>
+                    {words.map((w, i) => {
+                      const say = v.sayOf(`tasbih:w${i}`)
+                      return (
+                        <InkChip key={i} on={st.word === i} className="sb-chip" lang="ar" onClick={() => v.pickWord(i)} testId="tasbih-chip">
+                          <span className="sb-chip-w">{w}</span>
+                          {say && (
+                            <span className="sb-chip-say" lang={say.lang} dir="ltr" data-testid="chip-say">
+                              {say.text}
+                            </span>
+                          )}
+                        </InkChip>
+                      )
+                    })}
+                    <InkChip on={st.word === words.length} className="sb-add" onClick={() => v.pickWord(words.length)}>
+                      <span aria-hidden="true">+ </span>
+                      {s.customDhikr}
+                    </InkChip>
+                  </InkChips>
                 </div>
-                <p className="sb-note">{s.autoNext}</p>
-              </section>
-            )}
-            <p className="sb-total">
-              <span>{s.todayTotal}</span> · <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
-            </p>
-            {platform() === 'ios' && (
-              <div className="sb-lock">
-                <TasbihLockSession lang={lang} texts={texts} rtl={rtl} />
-              </div>
-            )}
-            <InkList>
-              <InkRow
-                title={s.vibrate}
-                sub={<InkSub>{canBuzz() ? s.vibrateSub : s.vibrateNone}</InkSub>}
-                value={<InkSwitch label={s.vibrate} on={st.vibrate && canBuzz()} disabled={!canBuzz()} onChange={() => v.change((x) => ({ ...x, vibrate: !x.vibrate }))} />}
-              />
-            </InkList>
-            <section className="sb-hadith ik-hadith">
-              <HadithBlock h={{ ...texts[data.id], highlights: data.steps.map((x) => x.phrase) }} />
-            </section>
-          </>
-        )}
-      </div>
+              )}
+              {!st.after && st.word === words.length && (
+                <input className="sb-field" value={st.custom} maxLength={80} placeholder={s.customPlaceholder} aria-label={s.customDhikr} onChange={(e) => v.change((x) => ({ ...x, custom: e.target.value }))} />
+              )}
+              <p className="sb-word" lang="ar" dir="rtl" data-testid="tasbih-word">
+                {v.current || '\u00a0'}
+              </p>
+              <Dial v={v} still={still} />
+              <p className="sb-hint">{st.after ? s.autoNext : s.tapHint}</p>
+              {st.after ? (
+                <div className="sb-ctl">
+                  <InkButton kind="line" aria-pressed={st.after} onClick={v.toggleAfter} testId="after-prayer">
+                    {v.afterDone ? s.done : s.reset}
+                  </InkButton>
+                </div>
+              ) : (
+                <div className="sb-ctl">
+                  <InkSegments label={P.limit} choices={LIMITS.map((l) => ({ id: String(l), text: l ? num(l) : s.limitNone }))} value={String(st.limit)} onChange={(l) => v.setLimit(Number(l) as Limit)} />
+                  <InkIconButton ring label={s.reset} title={s.reset} onClick={v.reset} testId="tasbih-reset">
+                    <ResetIcon />
+                  </InkIconButton>
+                </div>
+              )}
+              {/* outside Arabic: how the current words are said and what they mean (add-on 0072-add266) */}
+              {v.currentKey && (
+                <div className="sb-gloss">
+                  <DhikrSay files={v.say} k={v.currentKey} meaning={!st.after} />
+                </div>
+              )}
+              {!st.after && (
+                <section className="sb-after" aria-label={s.afterPrayer} data-testid="after-card">
+                  {/* tasbih-after: the bar steps aside while this stands in its place (nav/useBarAutoHide.ts COVER_ALWAYS); on a phone
+                      of the board's size it ends above the bar */}
+                  <div className="tasbih-after">
+                    <div className="sb-after-row">
+                      <InkSection>{s.afterPrayer}</InkSection>
+                      <InkButton kind="line" aria-pressed={false} onClick={v.toggleAfter} testId="after-prayer">
+                        {P.start}
+                      </InkButton>
+                    </div>
+                    <Steps v={v} mini />
+                  </div>
+                  <p className="sb-note">{s.autoNext}</p>
+                </section>
+              )}
+              <p className="sb-total">
+                <span>{s.todayTotal}</span> · <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
+              </p>
+              {platform() === 'ios' && (
+                <div className="sb-lock">
+                  <TasbihLockSession lang={lang} texts={texts} rtl={rtl} />
+                </div>
+              )}
+              <InkList>
+                <InkRow
+                  title={s.vibrate}
+                  sub={<InkSub>{canBuzz() ? s.vibrateSub : s.vibrateNone}</InkSub>}
+                  value={<InkSwitch label={s.vibrate} on={st.vibrate && canBuzz()} disabled={!canBuzz()} onChange={() => v.change((x) => ({ ...x, vibrate: !x.vibrate }))} />}
+                />
+              </InkList>
+              <InkFramed of=".tool-text" className="sb-hadith ik-hadith">
+                <HadithBlock h={{ ...texts[data.id], highlights: data.steps.map((x) => x.phrase) }} />
+              </InkFramed>
+            </>
+          )}
+        </div>
+      </InkPage>
+      {/* beside the page, not in it: through React a press in the focus mode would reach the page's own «anywhere counts» too, and
+          be counted twice */}
       {v.focus && texts && createPortal(<Focus v={v} still={still} rtl={rtl} />, document.body)}
-    </InkPage>
+    </>
   )
 }
 

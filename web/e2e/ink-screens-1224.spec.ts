@@ -8,7 +8,8 @@
 //     page, nothing cut, no word over another, nothing under the clock;
 //   4 a control 44 to the finger; the head's title in the middle of the screen; the last thing to press above the floating
 //     bar; the framed words centred by their ink;
-//   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels.
+//   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
+//   6 the tasbih's number in the middle of its dial at every length; 7 a press counted once, and where it should be.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -39,6 +40,7 @@ const SCREENS = [
   { key: 'situation', route: '/mawaqif/travel', on: '.as .mq-box' },
   { key: 'dhikr', route: '/today/adhkar?part=morning', on: '.af .dhikr-box' },
   { key: 'tasbih', route: '/today/tasbih', on: '.sb .sb-ring' },
+  { key: 'calendar', route: '/today/calendar', on: '.cl .cl-grid' },
 ] as const
 type Screen = (typeof SCREENS)[number]
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
@@ -237,7 +239,8 @@ const narrow = (page: Page, safe: number) =>
     const walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned')) continue
+      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 6's)
+      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n')) continue
       const cs = getComputedStyle(p)
       if (cs.visibility === 'hidden' || !p.checkVisibility()) continue
       const s = n.textContent.trim().replace(/\s+/g, ' ').slice(0, 28)
@@ -393,4 +396,95 @@ test('5. «مزخرف» as it was: the same DOM and the same pixels as the commi
         bad.push(...found)
       }
   expect(bad).toEqual([])
+})
+
+/** The tasbih's saved count, set or read (muslim.tasbih.v1), the page told as the widget tells it. */
+const count = (page: Page) => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.tasbih.v1') ?? '{}') as { n: number }).n)
+const setCount = async (page: Page, n: number, limit: number) => {
+  await page.evaluate(
+    ([n, limit]) => {
+      localStorage.setItem('muslim.tasbih.v1', JSON.stringify({ day: new Date().toLocaleDateString('en-CA'), total: n, word: 0, limit, n, custom: '', vibrate: false, after: false, step: 0 }))
+      window.dispatchEvent(new Event('muslim:tasbih'))
+    },
+    [n, limit] as const,
+  )
+  await page.waitForTimeout(250)
+}
+const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
+test('6. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
+  const bad: string[] = []
+  for (const lang of ['ar', 'en'])
+    for (const [w, h, safe] of [[320, 568, 20], [390, 844, 47]] as const) {
+      await open(page, TASBIH, { style: 'ink', lang, w, h, safe })
+      for (const [n, limit] of [[0, 33], [7, 33], [33, 33], [100, 100], [1234, 0], [12345, 0]] as const) {
+        await setCount(page, n, limit)
+        // the letters' own box, read off the screen: the dial shot with the number and without it
+        const dial = page.locator('.sb-dial')
+        const [a, b] = [await dial.screenshot({ animations: 'disabled' }), (await page.addStyleTag({ content: '.sb-n { visibility: hidden }' }), await dial.screenshot({ animations: 'disabled' }))]
+        await page.evaluate(() => [...document.head.querySelectorAll('style')].at(-1)!.remove())
+        const r = await page.evaluate(
+          async (two) => {
+            const [x, y] = await Promise.all(
+              two.map(async (src) => {
+                const im = new Image()
+                im.src = `data:image/png;base64,${src}`
+                await im.decode()
+                const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+                const g = c.getContext('2d', { willReadFrequently: true })!
+                g.drawImage(im, 0, 0)
+                return g.getImageData(0, 0, c.width, c.height)
+              }),
+            )
+            const k = devicePixelRatio
+            const box = { l: 1e9, r: -1, t: 1e9, b: -1 }
+            for (let i = 0; i < x.data.length; i += 4)
+              if (Math.abs(x.data[i] - y.data[i]) + Math.abs(x.data[i + 1] - y.data[i + 1]) + Math.abs(x.data[i + 2] - y.data[i + 2]) > 200) {
+                const [px, py] = [(i / 4) % x.width, Math.floor(i / 4 / x.width)]
+                box.l = Math.min(box.l, px)
+                box.r = Math.max(box.r, px + 1)
+                box.t = Math.min(box.t, py)
+                box.b = Math.max(box.b, py + 1)
+              }
+            const [mx, my] = [x.width / 2, x.height / 2]
+            const inner = (document.querySelectorAll('.sb-line')[1].getBoundingClientRect().width / 2) * k
+            const of = document.querySelector('.sb-of')
+            const d = document.querySelector('.sb-dial')!.getBoundingClientRect()
+            const o = of && ((of.getBoundingClientRect().top + 4 - d.top) * k - box.b) / k
+            return { x: ((box.l + box.r) / 2 - mx) / k, y: ((box.t + box.b) / 2 - my) / k, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
+          },
+          [a.toString('base64'), b.toString('base64')],
+        )
+        const at = `${lang} ${w} ${n}`
+        if (Math.abs(r.x) > 1.5 || Math.abs(r.y) > 1.5) bad.push(`${at}: ${r.x.toFixed(1)}, ${r.y.toFixed(1)} from the middle`)
+        if (r.far > 1) bad.push(`${at}: past the inner circle, ${r.far.toFixed(2)}`)
+        if (r.gap < 1) bad.push(`${at}: ${r.gap.toFixed(1)} from the words under it`)
+      }
+    }
+  expect(bad).toEqual([])
+})
+test('7. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
+  await open(page, TASBIH, { style: 'ink' })
+  await setCount(page, 5, 100)
+  const presses: [string, () => Promise<unknown>, number][] = [
+    ['the line under the ring', () => page.locator('.sb-hint').click(), 6],
+    ['the ring', () => page.getByTestId('tasbih-ring').click(), 7],
+    ['the words', () => page.getByTestId('tasbih-word').click(), 8],
+    ['the focus mode opened', () => page.getByTestId('tasbih-focus-open').click(), 8],
+    ['anywhere in it', () => page.getByTestId('tasbih-focus').click({ position: { x: 30, y: 200 } }), 9],
+    ['its ring', () => page.locator('.sb-focus .sb-dial').click(), 10],
+    ['closed', () => page.getByTestId('focus-end').click(), 10],
+    ['the hadith’s source', () => page.locator('.sb-hadith .tool-source').click(), 10],
+    ['in its sheet', () => page.locator('dialog[open] p').first().click(), 10],
+    ['the sheet closed', () => page.keyboard.press('Escape'), 10],
+    ['the vibration’s switch', () => page.locator('.sb .switch').click({ force: true }), 10],
+  ]
+  for (const [what, press, n] of presses) {
+    await press()
+    await page.waitForTimeout(250)
+    expect(await count(page), what).toBe(n)
+  }
+  await page.getByTestId('tasbih-chip').nth(1).click()
+  expect(await count(page), 'another dhikr: from nothing').toBe(0)
 })

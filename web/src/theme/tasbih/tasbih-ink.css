@@ -215,6 +215,8 @@
   min-width: min-content;
   padding: 6px 17px;
   font-size: 0.875rem;
+  /* whole pixels of leading, so the letters stand where they are measured */
+  line-height: 1.5;
 }
 .sb-gloss {
   margin: 14px 0 0;
@@ -395,7 +397,7 @@
   box-shadow: none;
 }
 .sb-hadith {
-  padding: 20px 0 0;
+  padding: 12px 0 0;
 }
 
 /* ---------- The focus mode: the page out of sight under it, so the ground is the style's own ---------- */

@@ -11,4 +11,5 @@ export const KIT_FRAMES: Record<string, InkAxes> = {
   '.ik-star': 'y',
   '.ik-disc': 'both',
   '.ik-now': 'y',
+  '.ik-seg > a': 'both',
 }

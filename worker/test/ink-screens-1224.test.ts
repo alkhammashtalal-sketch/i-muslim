@@ -68,6 +68,10 @@ const { default: MonthInk } = await import('../../web/src/theme/times/MonthInk')
 const { AdhkarHomeInk } = await import('../../web/src/theme/adhkar/AdhkarInk')
 const { default: FocusInk } = await import('../../web/src/theme/adhkar/FocusInk')
 const { Drawn: TasbihDrawn } = await import('../../web/src/theme/tasbih/TasbihInk')
+const { default: CalendarInk } = await import('../../web/src/theme/calendar/CalendarInk')
+const { default: CalendarPremium } = await import('../../web/src/v2/polish/calendar/CalendarPremium')
+const { monthAround, noon } = await import('../../web/src/v2/daily/calendar-model')
+const { fastDayLocal } = await import('../../web/src/v2/daily/fasting-model')
 const { TASBIH_DEFAULTS, tasbihSteps, tasbihWords } = await import('../../web/src/v2/daily/tasbih/tasbih-model')
 const { countView } = await import('../../web/src/v2/polish/tasbih/tasbih-premium-model')
 const { TASBIH_PREMIUM_TEXT } = await import('../../web/src/v2/polish/tasbih/strings-tasbih-premium')
@@ -337,6 +341,36 @@ describe('1–2. the tasbih: the screen’s own state, drawn whole', () => {
   })
 })
 
+describe('1–2. nothing missing, nothing new: the calendar', () => {
+  // the 13th of December 2026 is 4 Rajab 1448: a month with the white days, a Friday past and a Monday to come; and 1 Ramadan's
+  // month, with its days owed, the Eid's «لا يُصام» after it
+  const at = (iso: string, more: object = {}) => {
+    const today = noon(new Date(iso))
+    const month = monthAround(today, 0)!
+    return { month, fasts: new Map(month.map((d) => [d.date.getTime(), fastDayLocal(d.date, 0)])), offset: 0, today, selected: today, select: noop, step: noop, device: { day: true, many: true }, openAdjust: noop, openWhy: noop, openOccasions: noop, sheets: null, ...more } as never
+  }
+  for (const [name, iso] of [['Rajab', '2026-12-13T13:05:00+03:00'], ['Ramadan', '2027-02-20T13:05:00+03:00'], ['Shawwal', '2027-03-12T13:05:00+03:00']] as const)
+    it(`${name}: every day with its two numbers and its name for a reader, the marks, the key, the tiles, today, tomorrow and «القادم», in every language`, () => {
+      const bad: string[] = []
+      for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        const v = at(iso)
+        const was = render(lang, h(CalendarPremium as never, { v }))
+        const now = render(lang, h(CalendarInk as never, { v }))
+        expect(says(was).runs.length).toBeGreaterThan(80)
+        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        for (const a of added(was, now)) bad.push(`${lang}: new «${a}»`)
+        // the marks, day by day, and the same day pressed and current
+        const days = (html: string, c: string) => [...html.matchAll(new RegExp(`<button type="button" class="${c}-day([^"]*)"([^>]*)>`, 'g'))].map((m) => [/data-h="(\d+)"/.exec(m[2])![1], /data-fast="(\w+)"/.exec(m[2])?.[1] ?? '', /aria-label="([^"]*)"/.exec(m[2])![1], /aria-pressed="(\w+)"/.exec(m[2])![1], m[2].includes('aria-current="date"'), m[1].includes('is-white')])
+        expect(days(now, 'cl'), lang).toEqual(days(was, 'cp'))
+      }
+      expect(bad).toEqual([])
+    })
+  it('a phone with no Umm al-Qura calendar: the page says so, in the screen’s own words', () => {
+    for (const lang of ['ar', 'en', 'ur'] as const) expect(says(render(lang, h(CalendarInk as never, { v: null }))).text).toContain(flat(TODAY[lang].noUmmAlQura))
+  })
+})
+
 describe('3. «قوس اليوم»', () => {
   const opts = prayerOptions(resolvePrayer(CHOICES as never, RIYADH as never))
   const day = (d: number) => dayTimes(RIYADH, { y: 2026, m: 12, d }, opts)
@@ -400,7 +434,7 @@ describe('4. a time with its day period small beside it keeps every character', 
   })
 })
 
-const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css'].map((f) => `web/src/theme/${f}`)
+const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css', 'calendar/calendar-ink.css'].map((f) => `web/src/theme/${f}`)
 /** The CSS as [selector, declarations] pairs, the conditional groups (@media, @supports) opened. */
 function rules(css: string): { sel: string; decl: [string, string][] }[] {
   const out: { sel: string; decl: [string, string][] }[] = []
@@ -412,7 +446,7 @@ function rules(css: string): { sel: string; decl: [string, string][] }[] {
 
 describe('5. the style sheets', () => {
   it('every rule names a class of the kit or of its screen, or stands under the root’s data-style="ink"', () => {
-    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb)(-[a-z-]+)?)(?![\w-])/
+    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb|cl)(-[a-z-]+)?)(?![\w-])/
     for (const f of SHEETS)
       for (const { sel } of rules(read(f)))
         for (const one of sel.split(',').map((x) => x.trim())) expect(own.test(one) || one.startsWith(":root[data-style='ink']"), `${f}: ${one}`).toBe(true)
@@ -429,7 +463,8 @@ describe('5. the style sheets', () => {
           else expect(k, at).not.toMatch(/^(animation|transition|letter-spacing)/)
           // (the number in the tasbih's dial is a part of the dial's width)
           if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^\.sb \.sb-n|^\.sb-of$/.test(sel)) {
-            const n = /^([\d.]+)rem$/.exec(v)
+            // (`min(…rem, …vw)`: a display word that stops growing where it would no longer keep whole)
+            const n = /^(?:min\()?([\d.]+)rem(?:$|, [\d.]+vw\)$)/.exec(v)
             expect(n, at).not.toBeNull()
             expect(Number(n![1]) * 16, at).toBeGreaterThanOrEqual(13)
           }
@@ -468,11 +503,12 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const HomeInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const ListInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
       ['web/src/v2/daily/tasbih/Tasbih.tsx', /const TasbihInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_TASBIH === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/tasbih\/TasbihInk'\)\) : null/],
+      ['web/src/v2/daily/Calendar.tsx', /const CalendarInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/calendar\/CalendarInk'\)\) : null/],
       ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
     ]
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)
     // a state handed over through the context: asked for behind the switch alone, so nothing of it is left without it
-    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih']])
+    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih'], ['web/src/v2/polish/calendar/CalendarPremium.tsx', 'calendar']])
       expect(read(f), f).toMatch(new RegExp(`const draw = import\\.meta\\.env\\.VITE_THEME_INK === 'on' \\? useContext\\(InkDraw\\)\\.${k} : undefined\\n\\s+if \\(import\\.meta\\.env\\.VITE_THEME_INK === 'on' && draw\\)`))
     // the reading mode's other drawing is folded out of a build without the switch
     expect(read('web/src/v2/daily/adhkar/focus/AdhkarFocus.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && draw) {")
