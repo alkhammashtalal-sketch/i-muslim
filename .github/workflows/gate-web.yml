@@ -23,6 +23,15 @@ on:
         description: 'the cards check on its full matrix (the sizes «كبير» and «أكبر», Urdu in Nastaliq, a name of two words)'
         type: boolean
         default: false
+      flags:
+        description: "the build switches of the browser specs (web/release-flags.json): the store's, or every premium screen on"
+        type: choice
+        options: [store, premium]
+        default: store
+      only:
+        description: 'these browser specs alone, in one job, with their screenshots (e2e/a.spec.ts e2e/b.spec.ts): a branch looked at before its full run'
+        type: string
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -32,6 +41,7 @@ jobs:
   # Its own job so its red is seen apart: a cards change does not merge while it is red. The full matrix (some 15
   # minutes) on a manual run with cards_full, and on every push that touches the cards' drawing.
   cards:
+    if: ${{ !inputs.only }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -51,6 +61,7 @@ jobs:
             echo "the cards' drawing did not change in this commit: the default matrix above is the check"
           fi
   units:
+    if: ${{ !inputs.only }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -64,14 +75,23 @@ jobs:
   # Shards of up to 350 minutes (GitHub's limit is 6 hours a job): a spec file stays in one shard, and the
   # lessons' specs take some 8 minutes a language, so shards 1 and 4 ran past 90 (run 46186222488) and 180 minutes
   # (run 46267668948). Sixteen since 24 Dec: two of the eight still ran to the limit (run 50798036129). 16 + 2 jobs stay
-  # under the Free plan's 20 concurrent jobs.
+  # under the Free plan's 20 concurrent jobs. Playwright's own split put the phone's tests in the first eight and the
+  # desktop's, skipped by most specs, in the last eight: the first ran past three hours while the last ended in minutes
+  # (run 51572378105). So the phone's take fourteen shards and the desktop's two.
   playwright:
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    # both servers below read it through web/vite.config.ts (web/release-flags.ts); a push checks what ships
+    env:
+      RELEASE_FLAGS: ${{ inputs.flags || 'store' }}
+      # web/scripts/gate-specs.mjs keeps the lists to these; a spec's own screenshots go up with the report
+      GATE_ONLY: ${{ inputs.only }}
+      SHOTS: ${{ inputs.only && format('{0}/shots', github.workspace) || '' }}
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+        # the premium run has some twenty specs, its own (web/scripts/gate-specs.mjs)
+        shard: ${{ fromJSON(inputs.only && '[1]' || inputs.flags == 'premium' && '[1, 2, 3, 4]' || '[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]') }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}' }
@@ -83,17 +103,27 @@ jobs:
       - name: Specs on vite with the v11 server
         run: |
           cd web
-          DEVS=$(for f in e2e/*.spec.ts; do if ! head -40 "$f" | grep -q "vite preview"; then echo "$f"; fi; done)
+          DEVS=$(node scripts/gate-specs.mjs dev $RELEASE_FLAGS)
+          # an empty list would run every file there is
+          if [ -z "$DEVS" ]; then echo "no spec of this kind in this run"; exit 0; fi
+          PART=$(node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort &) ; sleep 8
-          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/16 --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8802 npx playwright test $DEVS $PART --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
       - name: Specs on vite preview of the build
         run: |
           cd web
-          # (an if, not a chain of &&: under bash -e a last file that does not match ended the step, run 46186222488)
-          PREV=$(for f in e2e/*.spec.ts; do if head -40 "$f" | grep -q "vite preview" && [ "$f" != e2e/v2-0072-first-screen-lock.spec.ts ]; then echo "$f"; fi; done)
+          PREV=$(node scripts/gate-specs.mjs preview $RELEASE_FLAGS)
+          if [ -z "$PREV" ]; then echo "no spec of this kind in this run"; exit 0; fi
+          PART=$(node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
-          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/16 --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
+          # the premium specs compare with the store's screens (OLD_URL) and tell their half of polish-g1 and adhkar-focus
+          if [ "$RELEASE_FLAGS" = premium ]; then
+            RELEASE_FLAGS=store npx vite build --outDir dist-store > /dev/null
+            (npx vite preview --outDir dist-store --port 8805 --strictPort &) ; sleep 4
+            export OLD_URL=http://localhost:8805 POLISH_G1=1 ADHKAR_FOCUS=1
+          fi
+          BASE_URL=http://localhost:8804 npx playwright test $PREV $PART --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
@@ -101,5 +131,13 @@ jobs:
           path: |
             pw-*.json
             web/test-results/
+            shots/
           retention-days: 14
+      - name: Specs GitHub cannot run (they need files outside git), to run on the Mac
+        if: always() && matrix.shard == 1
+        run: |
+          cd web
+          LIST=$(node scripts/gate-specs.mjs data $RELEASE_FLAGS)
+          echo "::notice title=Not checked here::$(echo "$LIST" | wc -l | tr -d ' ') specs are skipped for want of files outside git; run them on the Mac"
+          { echo "### Skipped here for want of files outside git (run on the Mac)"; echo "$LIST" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
       - run: test ! -f failed.txt

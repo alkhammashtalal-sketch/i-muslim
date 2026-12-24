@@ -7,6 +7,8 @@
 // wrong ones carry the id and title of the hadith they come from, so the page can say where without another request
 // (nothing about the reader's answer ever reaches the server).
 
+import { benefitsHidden } from '../../shared/incomplete-hadiths'
+
 export const QUIZ_MAX = 5
 
 export type QuizOption = {
@@ -57,7 +59,7 @@ export function readQuiz(selfId: string, hints: string[], raw: string | null | u
       (x): x is { id: string; i: number; t: string; ti: string | null } =>
         !!x && typeof x.id === 'string' && ID.test(x.id) && x.id !== selfId && typeof x.t === 'string' && x.t.trim() !== '' && (x.ti == null || typeof x.ti === 'string'),
     )
-    if (wrong.length !== 3 || w.length !== 3) continue
+    if (wrong.length !== 3 || w.length !== 3 || wrong.some((x) => benefitsHidden(x.id))) continue
     const options: QuizOption[] = wrong.map((x) => ({ text: x.t, id: x.id, title: x.ti ?? null }))
     options.splice(a, 0, { text: hints[n], id: selfId, title: null })
     seen.add(n)
