@@ -23,7 +23,7 @@ import { MonthEntryRow } from './month/month-lazy'
 import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../../native/alert-strings'
-import { isNative, platform } from '../../native/platform'
+import { isAndroid, isNative, platform } from '../../native/platform'
 import { isPrayer, loadAdhanPrefs, muezzinFor, type Muezzin } from '../../native/adhan-prefs'
 import { usable } from '../../native/alert-sounds'
 import { shortId } from '../../native/adhan-sound'
@@ -141,8 +141,20 @@ export function PrayerTimes() {
   }, [sheet, toAdjust])
   const now = useNow()
   // «ضوء الوقت» (CLAUDE.md §8, Talal 4 Dec 11:06; item rules8-1224): the widget's own state now (day-clock.ts, the same
-  // engine and SKY_OF table as the widget), the night where there is none
-  const light = lightOf(useDaySky().state)
+  // engine and SKY_OF table as the widget). Where there is none (no city yet, a polar day) the paper plain, as Dhuhr's:
+  // the page does not tell a time it does not know, so no night at noon
+  const sky = useDaySky().state
+  const light = sky ? lightOf(sky) : 'dhuhr'
+  // by night the iPhone's clock and battery in the paper's colour over the lapis, as the journey's page (Journey.tsx);
+  // dark again after. Not in the premium design, which draws its own head
+  const overNight = !TimesPremium && light === 'night'
+  useEffect(() => {
+    if (!isNative() || isAndroid() || !overNight) return
+    void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: Style.Dark })).catch(() => undefined)
+    return () => {
+      void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: Style.Light })).catch(() => undefined)
+    }
+  }, [overNight])
   // Bells (part E): on the web only when the server answers with a key and this browser can receive push; in the app
   // always (local notifications, reply 0033 §ب3).
   const [bells, setBells] = useState(false)
