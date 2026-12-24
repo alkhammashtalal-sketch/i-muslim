@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { inkCentred } from './helpers/ink'
+import { pastWelcome } from './past-welcome'
 import { LIGHTS, skyLightLayers, type Light } from '../src/v2/daily/names/time-light'
 import { paperLightLayers } from '../src/v2/daily/names/paper-light'
 
@@ -15,7 +16,10 @@ import { paperLightLayers } from '../src/v2/daily/names/paper-light'
 //            and source line (each icon measured with its words: e2e/helpers/ink.ts `icons`);
 //   light    «ضوء الوقت» on the prayer times (Talal 4 Dec 11:06): the widget's state on the screen (day-clock.ts), by day
 //            the paper's light of the hour, by night the sky (the lapis, SkyLight's night, the widget's stars) under the
-//            whole screen and its status area, the words off the cards in the paper's colour with AA; nothing moves;
+//            whole screen and its status area, the words off the cards in the paper's colour; every line off the cards,
+//            links and buttons too, AA from the page's top to its foot, wherever it stands as the page scrolls over the
+//            light; as the iPhone app too (the adhan's source link, the countdown's lines, the clock and the battery);
+//            the paper plain with no city; nothing moves;
 //   gap      the library's links at least 8 pt apart (16 Dec §7.3), each by what it paints, its lists open;
 //   latin    no Latin inside an Arabic line of «المصادر» and «المكتبة» (§8): a Latin name stands in its own element.
 //   cd web && npx vite --port <p> & BASE_URL=http://localhost:<p> [SHOTS=<dir>] npx playwright test e2e/rules8-1224.spec.ts --project=mobile --workers=1
@@ -32,7 +36,7 @@ const RTL = new Set(['ar', 'ur'])
 
 const routed = new WeakSet<Page>()
 let seeds = 0
-async function open(page: Page, lang: string, route: string, o: { time?: string; welcome?: boolean } = {}) {
+async function open(page: Page, lang: string, route: string, o: { time?: string; welcome?: boolean; place?: null } = {}) {
   await page.clock.setFixedTime(at(o.time ?? '21:30'))
   if (!routed.has(page)) {
     routed.add(page)
@@ -51,9 +55,9 @@ async function open(page: Page, lang: string, route: string, o: { time?: string;
       localStorage.clear()
       if (!welcome) localStorage.setItem('muslim.welcome.v1', '1')
       localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }))
-      localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      if (place) localStorage.setItem('muslim.place.v1', JSON.stringify(place))
     },
-    [lang, RIYADH, !!o.welcome, n] as const,
+    [lang, o.place === null ? null : RIYADH, !!o.welcome, n] as const,
   )
   await page.goto('about:blank')
   await page.goto(route)
@@ -61,6 +65,31 @@ async function open(page: Page, lang: string, route: string, o: { time?: string;
   await page.evaluate(() => document.fonts.ready)
   // the lazy measure (ink-nudge.ts) after the fonts, and its 120 ms pace
   await page.waitForTimeout(900)
+}
+
+/** The iPhone app as e2e/v2-0072-adhan-player.spec.ts shows it (Capacitor's platform «ios», the app's plugins answered in
+ *  the page): the adhans it carries, so their source line; a phone that can show the Lock Screen's countdown but has it
+ *  off, so its line; and each status-bar style asked for, kept in `__bars`. */
+async function asIosApp(page: Page) {
+  await pastWelcome(page)
+  await page.addInitScript(() => {
+    const w = window as unknown as Record<string, unknown>
+    const bars: string[] = []
+    w.__bars = bars
+    w.CapacitorCustomPlatform = { name: 'ios', plugins: {} }
+    const answers: Record<string, Record<string, (o?: { style?: string }) => unknown>> = {
+      AlertSounds: { status: () => ({ ready: {} }), prepare: () => ({ ok: true }), channels: () => ({ ready: {} }) },
+      LocalNotifications: { checkPermissions: () => ({ display: 'granted' }), getPending: () => ({ notifications: [] }), cancel: () => ({}), schedule: () => ({ notifications: [] }) },
+      WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
+      PrayerCountdown: { available: () => ({ supported: true, enabled: false, active: false }) },
+      StatusBar: { setStyle: (o) => (bars.push(o?.style ?? ''), {}), show: () => ({}), hide: () => ({}) },
+    }
+    w.Capacitor = {
+      PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
+      nativePromise: async (plugin: string, method: string, o?: { style?: string }) => answers[plugin]?.[method]?.(o) ?? {},
+      nativeCallback: () => 'cb',
+    }
+  })
 }
 
 const shot = async (page: Page, name: string) => {
@@ -77,7 +106,7 @@ const FRAMES: { key: string; route: string; welcome?: boolean; sel: string; axes
   { key: 'bar', route: '/quran', sel: '.topbar .v2-lang-pill', axes: 'both', min: 1 },
   { key: 'quran', route: '/quran', sel: '.rd-shortcut', axes: 'y', min: 3 },
   { key: 'library', route: '/books', sel: '.lib-actions .sr-btn', axes: 'both', min: 3 },
-  { key: 'qibla', route: '/today/qibla', sel: '.dt-qibla-card .dt-btn, .dt-btn-primary', axes: 'both', min: 0 },
+  { key: 'qibla', route: '/today/qibla', sel: '.dt-qibla .dt-btn', axes: 'both', min: 1 },
   { key: 'sources', route: '/sources', sel: '.sr-row', axes: 'y', min: 10 },
   { key: 'times', route: '/today/times', sel: '.dt-now-tag, .dt-btn, .dt-chip', axes: 'both', min: 1 },
   { key: 'times-source', route: '/today/times', sel: '.dt-source', axes: 'y', min: 1 },
@@ -91,6 +120,8 @@ for (const lang of ['ar', 'en', 'ur', 'fr'])
     for (const f of FRAMES) {
       await open(page, lang, f.route, { welcome: f.welcome })
       if (f.welcome) await page.locator('.wl-drawn').waitFor({ timeout: 15000 })
+      // the page read (a lazy chunk), so a slow machine never measures an empty one
+      await page.locator(f.sel).first().waitFor({ timeout: 30000 }).catch(() => undefined)
       const r = await inkCentred(page, page.locator(f.sel), f.axes, { icons: true })
       rows.push(...r.all.map((x) => `${f.key} «${x.label}» ${x.above.toFixed(1)}/${x.under.toFixed(1)} ${x.start.toFixed(1)}/${x.end.toFixed(1)} in ${x.h}${x.off ? ' OFF' : ''}`))
       if (r.n < f.min) bad.push(`${f.key}: ${r.n} frames measured, ${f.min} at least`)
@@ -122,61 +153,94 @@ async function sameLayers(page: Page, sel: string, want: { background: string; b
   expect(got.bad).toEqual([])
 }
 
-/** The words of the screen off its cards against their ground: the texts made transparent, the ground under each line
- *  read from the screen, its worst tenth against the text's colour; 4.5, or 3 for large text. In the first screen. */
+/** The words of the screen off its cards against their ground, links and buttons too: each line where it stands from the
+ *  page's top to its foot (the light is held to the screen, so a line's ground changes as the page scrolls under it): the
+ *  texts made transparent, the ground under each line read from the screen, its worst tenth against the text's colour;
+ *  4.5, or 3 for large text. A line never seen clear of what floats over the page is a miss, not a pass. `lines`: the
+ *  lines measured, each with its lowest. */
 async function offCardContrast(page: Page) {
-  const texts = await page.evaluate(() => {
-    const out: { t: string; x: number; y: number; w: number; h: number; big: boolean; color: string }[] = []
-    const root = document.querySelector('.dt-screen')!
-    for (const e of root.querySelectorAll<HTMLElement>('*')) {
-      if (e.closest('.dt-card, dialog, .sr-only, .v2-icon-btn, button, a, svg')) continue
-      const cs = getComputedStyle(e)
-      if (cs.visibility === 'hidden' || cs.display === 'none') continue
-      for (const n of e.childNodes) {
-        if (n.nodeType !== 3 || !n.textContent!.trim()) continue
-        const range = document.createRange()
-        range.selectNodeContents(n)
-        for (const q of range.getClientRects())
-          if (q.width >= 1 && q.bottom > 0 && q.top < innerHeight)
-            out.push({ t: n.textContent!.trim().slice(0, 24), x: q.left, y: q.top, w: q.width, h: q.height, big: parseFloat(cs.fontSize) >= 24 || (parseFloat(cs.fontSize) >= 18.66 && parseInt(cs.fontWeight) >= 700), color: cs.color })
-      }
-    }
-    return out
-  })
-  const tag = await page.addStyleTag({ content: '.dt-screen, .dt-screen * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important }' })
-  const png = await page.screenshot({ animations: 'disabled' })
-  await tag.evaluate((x) => x.remove())
-  return page.evaluate(
-    async ([src, texts]) => {
-      const img = new Image()
-      img.src = src
-      await img.decode()
-      const c = Object.assign(document.createElement('canvas'), { width: img.naturalWidth, height: img.naturalHeight })
-      const g = c.getContext('2d')!
-      g.drawImage(img, 0, 0)
-      const k = img.naturalWidth / innerWidth
-      const lum = (r: number, gg: number, b: number) => {
-        const f = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
-        return 0.2126 * f(r) + 0.7152 * f(gg) + 0.0722 * f(b)
-      }
-      const bad: string[] = []
-      for (const t of texts) {
-        const m = t.color.match(/[\d.]+/g)!.map(Number)
-        const L1 = lum(m[0], m[1], m[2])
-        const d = g.getImageData(Math.max(0, Math.floor(t.x * k)), Math.max(0, Math.floor(t.y * k)), Math.max(1, Math.ceil(t.w * k)), Math.max(1, Math.ceil(t.h * k))).data
-        const r: number[] = []
-        for (let i = 0; i < d.length; i += 4) {
-          const L2 = lum(d[i], d[i + 1], d[i + 2])
-          r.push((Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05))
+  const worst = new Map<string, { t: string; big: boolean; r: number }>()
+  const every = new Map<string, string>()
+  const scr = page.locator('.dt-screen')
+  const end = await scr.evaluate((e) => (e.scrollTo(0, 0), e.scrollHeight - e.clientHeight))
+  const STEP = 260
+  for (let y = 0; ; y = Math.min(end, y + STEP)) {
+    await scr.evaluate((e, y) => e.scrollTo(0, y), y)
+    await page.waitForTimeout(60)
+    const texts = await page.evaluate(() => {
+      const out: { id: string; t: string; x: number; y: number; w: number; h: number; big: boolean; color: string; clear: boolean }[] = []
+      const root = document.querySelector('.dt-screen')!
+      const all = [...root.querySelectorAll<HTMLElement>('*')]
+      all.forEach((e, i) => {
+        if (e.closest('.dt-card, dialog, .sr-only, svg, :disabled')) return
+        const cs = getComputedStyle(e)
+        if (cs.visibility === 'hidden' || cs.display === 'none') return
+        e.childNodes.forEach((n, j) => {
+          if (n.nodeType !== 3 || !n.textContent!.trim()) return
+          const range = document.createRange()
+          range.selectNodeContents(n)
+          ;[...range.getClientRects()].forEach((q, k) => {
+            if (q.width < 1) return
+            // clear: the whole line on the screen, nothing floating over it (the bar at the foot)
+            const on = q.top >= 0 && q.bottom <= innerHeight && [0.1, 0.5, 0.9].every((f) => {
+              const at = document.elementFromPoint(q.left + q.width * f, (q.top + q.bottom) / 2)
+              return !!at && (at === e || e.contains(at) || at.contains(e))
+            })
+            out.push({ id: `${i}.${j}.${k}`, t: n.textContent!.trim().slice(0, 24), x: q.left, y: q.top, w: q.width, h: q.height, big: parseFloat(cs.fontSize) >= 24 || (parseFloat(cs.fontSize) >= 18.66 && parseInt(cs.fontWeight) >= 700), color: cs.color, clear: on })
+          })
+        })
+      })
+      return out
+    })
+    for (const t of texts) every.set(t.id, t.t)
+    const seen = texts.filter((t) => t.clear)
+    const tag = await page.addStyleTag({ content: '.dt-screen, .dt-screen * { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important }' })
+    const png = await page.screenshot({ animations: 'disabled' })
+    await tag.evaluate((x) => x.remove())
+    const ratios = await page.evaluate(
+      async ([src, texts]) => {
+        const img = new Image()
+        img.src = src
+        await img.decode()
+        const c = Object.assign(document.createElement('canvas'), { width: img.naturalWidth, height: img.naturalHeight })
+        const g = c.getContext('2d')!
+        g.drawImage(img, 0, 0)
+        const k = img.naturalWidth / innerWidth
+        const lum = (r: number, gg: number, b: number) => {
+          const f = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
+          return 0.2126 * f(r) + 0.7152 * f(gg) + 0.0722 * f(b)
         }
-        r.sort((a, b) => a - b)
-        const worst = r[Math.floor(r.length / 10)]
-        if (worst < (t.big ? 3 : 4.5)) bad.push(`«${t.t}» ${worst.toFixed(2)}:1`)
-      }
-      return { n: texts.length, bad }
-    },
-    [`data:image/png;base64,${png.toString('base64')}`, texts] as const,
-  )
+        return texts.map((t) => {
+          const m = t.color.match(/[\d.]+/g)!.map(Number)
+          const L1 = lum(m[0], m[1], m[2])
+          const d = g.getImageData(Math.max(0, Math.floor(t.x * k)), Math.max(0, Math.floor(t.y * k)), Math.max(1, Math.ceil(t.w * k)), Math.max(1, Math.ceil(t.h * k))).data
+          const r: number[] = []
+          for (let i = 0; i < d.length; i += 4) {
+            const L2 = lum(d[i], d[i + 1], d[i + 2])
+            r.push((Math.max(L1, L2) + 0.05) / (Math.min(L1, L2) + 0.05))
+          }
+          r.sort((a, b) => a - b)
+          return r[Math.floor(r.length / 10)]
+        })
+      },
+      [`data:image/png;base64,${png.toString('base64')}`, seen] as const,
+    )
+    seen.forEach((t, i) => {
+      const was = worst.get(t.id)
+      if (!was || ratios[i] < was.r) worst.set(t.id, { t: t.t, big: t.big, r: ratios[i] })
+    })
+    if (y >= end) break
+  }
+  await scr.evaluate((e) => e.scrollTo(0, 0))
+  const bad = [...worst.values()].filter((w) => w.r < (w.big ? 3 : 4.5)).map((w) => `«${w.t}» ${w.r.toFixed(2)}:1`)
+  for (const [id, t] of every) if (!worst.has(id)) bad.push(`«${t}» never seen clear`)
+  return { n: worst.size, bad, lines: [...worst.values()].map((w) => `«${w.t}» ${w.r.toFixed(2)}:1`) }
+}
+
+const keep = (name: string, rows: string[]) => {
+  if (!process.env.RULES8_OUT) return
+  fs.mkdirSync(process.env.RULES8_OUT, { recursive: true })
+  fs.writeFileSync(path.join(process.env.RULES8_OUT, name), rows.join('\n') + '\n')
 }
 
 for (const lang of ['ar', 'en'])
@@ -184,6 +248,8 @@ for (const lang of ['ar', 'en'])
     test.setTimeout(300_000)
     const rtl = RTL.has(lang)
     const texts: string[] = []
+    const rows: string[] = []
+    const low: string[] = []
     for (const light of LIGHTS) {
       await open(page, lang, '/today/times', { time: TIMES[light] })
       const scr = page.locator('.dt-screen')
@@ -204,8 +270,12 @@ for (const lang of ['ar', 'en'])
       expect(edge.bottom, 'and the foot').toBeGreaterThanOrEqual(843.5)
       await shot(page, `times-${light}-${lang}`)
       const c = await offCardContrast(page)
-      expect(c.n).toBeGreaterThan(2)
-      expect(c.bad, `${lang} ${light}`).toEqual([])
+      // the title, the place's button, the date and the privacy line at the least
+      expect(c.n).toBeGreaterThan(3)
+      const privacy = (await page.locator('.dt-privacy p').innerText()).trim().slice(0, 24)
+      expect(c.lines.some((x) => x.startsWith(`«${privacy}»`)), 'the privacy line at the foot measured').toBe(true)
+      rows.push(...c.lines.map((x) => `${light} ${x}`))
+      low.push(...c.bad.map((x) => `${light}: ${x}`))
       // the light held to the screen as the reader scrolls
       await page.evaluate(() => document.querySelector('.dt-screen')!.scrollBy(0, 700))
       await page.waitForTimeout(150)
@@ -223,8 +293,65 @@ for (const lang of ['ar', 'en'])
         }),
       )
     }
+    keep(`contrast-${lang}.txt`, rows)
+    expect(low, `${lang}: off the cards under AA`).toEqual([])
     for (const t of texts) expect(t.replace(/[\d٠-٩:]+/g, '#')).toBe(texts[0].replace(/[\d٠-٩:]+/g, '#'))
   })
+
+for (const lang of ['ar', 'en'])
+  test(`light: in the iPhone app the adhan's source and the countdown's line AA in the six lights, the clock light over the lapis, ${lang}`, async ({ page }) => {
+    test.setTimeout(300_000)
+    await asIosApp(page)
+    const rows: string[] = []
+    const low: string[] = []
+    for (const light of LIGHTS) {
+      await open(page, lang, '/today/times', { time: TIMES[light] })
+      await expect(page.locator('.dt-screen')).toHaveAttribute('data-light', light)
+      const link = page.getByTestId('adhan-source').getByRole('link')
+      await expect(link).toBeVisible()
+      await expect(page.locator('.dt-lock-countdown .dt-note')).toBeVisible()
+      await page.waitForTimeout(400)
+      const c = await offCardContrast(page)
+      const name = (await link.innerText()).trim().slice(0, 24)
+      expect(c.lines.some((x) => x.startsWith(`«${name}»`)), 'the source link measured').toBe(true)
+      rows.push(...c.lines.map((x) => `${light} ${x}`))
+      low.push(...c.bad.map((x) => `${light}: ${x}`))
+      await link.evaluate((e) => e.scrollIntoView({ block: 'center' }))
+      await shot(page, `times-app-${light}-${lang}`)
+      // the phone's clock and battery: light over the lapis only, dark again once the page is left
+      const bars = () => page.evaluate(() => (window as unknown as { __bars: string[] }).__bars)
+      if (light === 'night') {
+        await expect.poll(async () => (await bars()).at(-1)).toBe('DARK')
+        await page.evaluate(() => (history.pushState({}, '', '/today/qibla'), window.dispatchEvent(new PopStateEvent('popstate'))))
+        await expect(page.locator('.dt-qibla')).toBeVisible()
+        await expect.poll(async () => (await bars()).at(-1)).toBe('LIGHT')
+      } else expect(await bars()).not.toContain('DARK')
+    }
+    keep(`contrast-app-${lang}.txt`, rows)
+    expect(low, `${lang}: off the cards under AA`).toEqual([])
+  })
+
+for (const time of [TIMES.dhuhr, TIMES.night])
+  test(`light: with no city yet the paper plain, no night, at ${time}`, async ({ page }) => {
+    await open(page, 'ar', '/today/times', { time, place: null })
+    await expect(page.locator('.dt-screen')).toHaveAttribute('data-light', 'dhuhr')
+    await expect(page.locator('.dt-light > .tl-pl')).toHaveCount(1)
+    await expect(page.locator('.dt-screen .tl-stars')).toHaveCount(0)
+    await sameLayers(page, '.dt-light > .tl-pl', [{ background: 'none', blend: 'normal' }])
+    expect((await offCardContrast(page)).bad).toEqual([])
+    await shot(page, `times-no-city-${time.replace(':', '')}`)
+  })
+
+test('quran: the shortcuts keep the 2 px at their sides to 360 px wide, 4 px above', async ({ page }) => {
+  for (const [width, side] of [[320, '2px'], [360, '2px'], [361, '4px'], [390, '4px']] as const) {
+    await page.setViewportSize({ width, height: 844 })
+    await open(page, 'en', '/quran')
+    await page.locator('.rd-shortcut').first().waitFor()
+    const pads = await page.locator('.rd-shortcut').evaluateAll((xs) => xs.map((x) => [getComputedStyle(x).paddingLeft, getComputedStyle(x).paddingRight]))
+    expect(pads.length).toBeGreaterThan(2)
+    for (const p of pads) expect(p, `at ${width}`).toEqual([side, side])
+  }
+})
 
 test('light: with reduced motion nothing on the prayer times moves', async ({ browser }) => {
   const ctx = await browser.newContext({ reducedMotion: 'reduce', viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, timezoneId: 'Asia/Riyadh', serviceWorkers: 'block' })

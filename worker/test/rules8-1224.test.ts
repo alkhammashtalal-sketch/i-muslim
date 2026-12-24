@@ -99,6 +99,9 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     // over reading.css, which stays as it was (reciters-premium-140)
     expect(q).toContain("import './quran-ink.css'")
     expect(read('web/src/quran/quran-ink.css')).toMatch(/\.rd-shortcuts \.rd-shortcut \{\s*padding: calc\(8px \+ var\(--ink-y, 0px\)\) 4px calc\(8px - var\(--ink-y, 0px\)\);/)
+    // and reading.css's 2 px at the tiles' sides to 360 px wide, kept over it
+    expect(read('web/src/v2/reading/reading.css')).toMatch(/@media \(max-width: 360px\) \{\s*\.rd-shortcut \{[^}]*padding: 8px 2px;/)
+    expect(read('web/src/quran/quran-ink.css')).toMatch(/@media \(max-width: 360px\) \{\s*\.rd-shortcuts \.rd-shortcut \{\s*padding-right: 2px;\s*padding-left: 2px;/)
     // the frames module brings no measure of its own: a type only
     expect(read('web/src/v2/ink-frames-rules8.ts')).not.toMatch(/^import (?!type)/m)
   })
@@ -107,13 +110,37 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
 describe('«ضوء الوقت» on the prayer times', () => {
   it('the widget’s state (day-clock.ts useDaySky) on the screen, with the layers of «هو الله» read lazily', () => {
     const pt = read('web/src/v2/daily/PrayerTimes.tsx')
-    expect(pt).toContain('const light = lightOf(useDaySky().state)')
+    expect(pt).toContain('const sky = useDaySky().state')
+    // no state (no city yet): the paper plain, never the night
+    expect(pt).toContain("const light = sky ? lightOf(sky) : 'dhuhr'")
     expect(pt).toContain('<Screen title={s.timesTitle} light={light}>')
     const screen = read('web/src/v2/daily/Screen.tsx')
     expect(screen).toContain("import { TimeLayer } from './names/time-layers-lazy'")
     expect(screen).toContain('<div className="dt-screen" data-light={light}>')
     expect(screen).toContain('<TimeLayer part="paper" light={light} rtl={rtl} ground />')
     expect(screen).toContain("{light === 'night' && <TimeLayer part=\"stars\" whole={STARS_CLEAR} />}")
+  })
+
+  it('by night the iPhone’s clock and battery light over the lapis, dark again after, as the journey’s page (Journey.tsx)', () => {
+    const pt = read('web/src/v2/daily/PrayerTimes.tsx')
+    expect(pt).toContain("const overNight = !TimesPremium && light === 'night'")
+    expect(pt).toMatch(/if \(!isNative\(\) \|\| isAndroid\(\) \|\| !overNight\) return\s*void import\('@capacitor\/status-bar'\)[^\n]*Style\.Dark[^\n]*\s*return \(\) => \{\s*void import\('@capacitor\/status-bar'\)[^\n]*Style\.Light/)
+  })
+
+  it('the links and small lines off the cards in inks of their light, the day’s inks kept on the cards, the sheets and the buttons', () => {
+    const css = read('web/src/v2/daily/times-light.css')
+    // time-light.css's own: the night's link, and the two inks of a lit day time
+    const own = read('web/src/v2/daily/names/time-light.css')
+    for (const v of ['--azure: #bcd0f7;', '--gold-dark: #5a4213;', '--muted: #4e4336;']) expect(own).toContain(v)
+    expect(css).toMatch(/\.dt-screen\[data-light='night'\] \{[^}]*--azure: #bcd0f7;[^}]*--focus: #bcd0f7;/)
+    expect(css).toMatch(/\[data-light='fajr'\],\s*\.dt-screen\[data-light='morning'\],\s*\.dt-screen\[data-light='asr'\],\s*\.dt-screen\[data-light='maghrib'\] \{\s*--gold-dark: #5a4213;\s*--muted: #4e4336;/)
+    const paper = css.match(/\.dt-screen\[data-light\] \.dt-card,\s*\.dt-screen\[data-light\] dialog,\s*\.dt-screen\[data-light\] \.v2-icon-btn,\s*\.dt-screen\[data-light\] \.dt-btn,\s*\.dt-screen\[data-light\] \.dt-chip \{([^}]*)\}/)![1]
+    // every ink a light changes is given back there as tokens.css has it
+    const tokens = read('web/src/styles/tokens.css')
+    for (const v of ['text', 'muted', 'gold-dark', 'primary', 'azure']) {
+      const day = tokens.match(new RegExp(`\\n  --${v}: (#[0-9a-f]{6});`))![1]
+      expect(paper, v).toContain(`--${v}: ${day};`)
+    }
   })
 
   it('the backdrop covers the phone screen with its status area; by night the words off the cards in the paper’s colour; nothing moves', () => {
