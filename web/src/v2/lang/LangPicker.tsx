@@ -139,7 +139,7 @@ export function LangPicker({ content, onPick }: { content: string; onPick: (code
   )
 
   return (
-    <Screen title={s.title}>
+    <Screen title={s.title} still>
       <div role="search" className={`lp-search${q ? ' is-on' : ''}`}>
         <span className="lp-search-ic" aria-hidden="true">
           <IcSearch />
