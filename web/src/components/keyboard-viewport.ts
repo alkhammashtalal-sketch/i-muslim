@@ -40,6 +40,8 @@ export function watchKeyboardViewport(win: Window = window): () => void {
       if (col) off()
       return
     }
+    // zoomed with two fingers, the visual viewport is shorter with no keyboard: nothing is read from it until it is back
+    if (vv.scale > 1.01) return
     const c = el.closest<HTMLElement>('.column')
     if (!col) full = c?.offsetHeight ?? win.innerHeight
     if (c && full - vv.height > KEYBOARD_PX && inColumnFlow(el)) {

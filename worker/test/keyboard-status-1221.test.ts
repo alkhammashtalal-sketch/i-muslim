@@ -117,6 +117,15 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     w.doc.activeElement = b
     w.vv.fire('resize')
     expect(w.attrs.has('data-kb')).toBe(false)
+    // zoomed with two fingers on a focused field, no keyboard: the column stays whole
+    const z = new FakeInput()
+    z.parentElement = w.page
+    w.doc.activeElement = z
+    Object.assign(w.vv, { scale: 2, height: 333 })
+    w.vv.fire('resize')
+    expect(w.attrs.has('data-kb')).toBe(false)
+    expect(w.column.styles.size).toBe(0)
+    Object.assign(w.vv, { scale: 1 })
     // a field focused with a hardware keyboard (the viewport whole): nothing
     const g = new FakeInput()
     g.parentElement = w.page
