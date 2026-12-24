@@ -102,7 +102,7 @@ describe('the switch off: nothing of it is asked for', () => {
     expect(read('web/src/lessons/lesson-host.tsx')).toContain("const ink = import.meta.env.VITE_THEME_INK === 'on' ? (look?.ink ?? null) : null")
     for (const f of [PRAYER, WUDU]) {
       expect(read(f), f).toContain('const P = opts.painted || null')
-      expect(read(f), f).toContain('const K = inkFig ? P.figure(inkFig,')
+      expect(read(f), f).toContain('const K = inkFig ? P.figure(inkFig')
     }
     for (const [id, n] of [['prayer', 2], ['wudu', 1], ['hajj', 1]] as const) expect(read(`web/src/lessons/${id}/lesson.js`).match(/if \(PREM\?\.ink\)/g), id).toHaveLength(n)
   })

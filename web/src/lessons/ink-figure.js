@@ -11,7 +11,8 @@
 //     edge, a ball or a seam; inside a bend the rings are held from crossing, on the ground the cloth lies on it;
 //   - where a sleeve leaves the body the two share one normal, so no shade marks the place;
 //   - the washes (light, folds, what an arm shades on the body) and the drawn lines (placket, collar, cuffs, hem, the
-//     cap's band) are in the material; the ink line is the same surfaces drawn once more, a little larger, behind;
+//     cap's band, a part's own edge before another) are in the material; the line round him is the same surfaces once more,
+//     a little larger, seen only outside him; his shadow is the same surfaces laid on the ground along the light;
 //   - in ihram (opts.ihram) two cloths: a wrap from the waist down and a sheet over the shoulders, the forearms bare and
 //     the head uncovered, as the companion's own figure in ihram.
 // Everything is a few merged meshes with their points written each frame: fewer draws than the figure it stands for.
@@ -174,14 +175,14 @@ const THOBE = [
   [2, 0.181, 0.119, 0.139],
   [2.3, 0.167, 0.119, 0.12],
   [2.55, 0.162, 0.119, 0.114],
-  [2.72, 0.157, 0.109, 0.111],
-  [2.84, 0.128, 0.092, 0.1],
-  [2.92, 0.09, 0.075, 0.083],
+  [2.7, 0.156, 0.11, 0.111],
+  [2.82, 0.124, 0.093, 0.1],
+  [2.91, 0.086, 0.075, 0.083],
   [2.975, 0.064, 0.0625, 0.067],
   [3, 0.062, 0.061, 0.065],
 ]
 // a sleeve by its place from the shoulder (0) to the wrist (1), and inside the body (below 0)
-const SLEEVE = [[-0.24, 0.03], [-0.12, 0.049], [0, 0.0615], [0.25, 0.0615], [0.5, 0.0575], [0.75, 0.0535], [1, 0.0515]]
+const SLEEVE = [[-0.24, 0.03], [-0.12, 0.047], [0, 0.059], [0.25, 0.0595], [0.5, 0.0565], [0.75, 0.053], [1, 0.051]]
 // the arm itself, from the middle of the upper arm (0) to the wrist (1)
 const ARM = [[0, 0.043], [0.28, 0.0402], [0.36, 0.0395], [0.5, 0.0405], [0.76, 0.0305], [0.9, 0.0262], [1, 0.0258]]
 // a foot from the heel to the ball: half its width, half its height, how much its middle is raised
@@ -190,18 +191,18 @@ const FOOT = [[0, 0.029, 0.03, 0], [0.22, 0.033, 0.037, 0.004], [0.45, 0.036, 0.
 const PALM = [[-0.02, 0.005, 0.005], [-0.011, 0.0225, 0.0185], [0.002, 0.0262, 0.0188], [0.016, 0.0312, 0.0174], [0.04, 0.0385, 0.016], [0.07, 0.0415, 0.0142], [0.092, 0.0385, 0.0118], [0.102, 0.028, 0.008]]
 // the head: its height and its forehead the companion's own (it rests on them in the prostration), its sides and its back a
 // man's, its jaw narrower; the ears where the companion has them (the wudu's fingers are at them)
-const HEAD = { x: 0.086, y: 0.105 * 1.04, z: 0.105, back: 0.094, ear: 0.0965 }
+const HEAD = { x: 0.0815, y: 0.105 * 1.04, z: 0.105, back: 0.089, ear: 0.0905, chin: 0.011 }
 const KIND = { robe: 0, sleeveR: 1, sleeveL: 2, cap: 3, skin: 4, armR: 5, armL: 6, head: 7, stone: 8, sheet: 9, wrap: 10 }
 
 /** The boards' own colours, read from the painted man (sRGB as they stand on the screen). */
 export const INK_LOOK = {
-  cloth: 0xfbf6ec, clothShade: 0xbdb2ab, clothFold: 0xd9cfc2, skin: 0xf0cfb0, skinShade: 0xc09070, hair: 0x4a3a30, ink: 0x4d3f36, shadow: 0x4a3524, stone: 0xefe2cb, stoneShade: 0xb59f86,
+  cloth: 0xfbf6ec, clothShade: 0xbdb2ab, clothFold: 0xd9cfc2, skin: 0xf0cfb0, skinShade: 0xc09070, hair: 0x4a3a30, ink: 0x514237, shadow: 0x4a3524, stone: 0xefe2cb, stoneShade: 0xb59f86,
 }
 
 // ---- the material: washes and drawn lines ------------------------------------------------------------------------
 const VERT = /* glsl */ `
 attribute vec4 aux;
-varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO;
+varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
 uniform vec4 uA[8]; uniform vec4 uB[8]; uniform float uG[8];
 void main() {
   vec4 w = modelMatrix * vec4(position, 1.0);
@@ -209,13 +210,16 @@ void main() {
   vN = N; vP = w.xyz; vA = aux; vL = position;
   float own = aux.z == 1.0 || aux.z == 5.0 ? 1.0 : aux.z == 2.0 || aux.z == 6.0 ? 2.0 : aux.z == 3.0 || aux.z == 7.0 ? 3.0 : 0.0;
   float open = 1.0;
+  vD = 1.0;
   for (int i = 0; i < 8; i++) {
     if (uG[i] == own) continue;
     vec3 a = uA[i].xyz, ab = uB[i].xyz - a;
     float t = clamp(dot(w.xyz - a, ab) / max(dot(ab, ab), 1e-6), 0.0, 1.0);
     vec3 d = a + ab * t - w.xyz;
     float l = max(length(d), 1e-4);
-    float f = clamp(1.0 - (l - mix(uA[i].w, uB[i].w, t)) / 0.12, 0.0, 1.0);
+    float gap = l - mix(uA[i].w, uB[i].w, t);
+    if (uG[i] == 1.0 || uG[i] == 2.0) vD = min(vD, gap); // how near an arm is
+    float f = clamp(1.0 - gap / 0.12, 0.0, 1.0);
     open *= 1.0 - 0.8 * f * f * clamp(dot(N, d) / l * 0.9 + 0.1, 0.0, 1.0);
   }
   vO = 1.0 - open;
@@ -223,7 +227,7 @@ void main() {
 }`
 const FRAG = /* glsl */ `
 precision highp float;
-varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO;
+varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
 uniform vec3 uLit, uCloth, uShade, uFold, uSkin, uSkinShade, uHair, uInk, uStone, uStoneShade;
 uniform sampler2D uNoise; uniform float opacity, uIn, uIhram;
 // a fold: soft on one side, closed on the other, between two places along the cloth
@@ -241,25 +245,26 @@ void main() {
   vec2 grain = texture2D(uNoise, gl_FragCoord.xy / 256.0).rg;
   vec2 wash = texture2D(uNoise, vec2(a * 1.3 + kind * 0.31, q * 0.35)).rg;
   float nl = dot(N, uLit) + (wash.r - 0.5) * 0.34;
-  float dark = 1.0 - smoothstep(-0.42, 0.5, nl);
+  float dark = 1.0 - smoothstep(-0.4, 0.56, nl);
   float edge = clamp(1.0 - abs(dot(N, V)), 0.0, 1.0), rim = edge * edge * edge;
   vec3 col; float line = 0.0;
   bool cloth = kind < 3.5 || kind > 8.5;
   if (cloth) {
     float f = 0.0;
     if (kind < 0.5) {
-      f = max(f, fold(a, q, 0.30, 0.042, 0.010, 0.0, 1.95) * 0.95);
-      f = max(f, fold(a, q, 0.375, 0.030, 0.006, 0.0, 1.35) * 0.75);
-      f = max(f, fold(a, q, 0.455, 0.045, -0.008, 0.0, 1.8));
-      f = max(f, fold(a, q, 0.545, 0.034, -0.004, 0.0, 1.45) * 0.8);
-      f = max(f, fold(a, q, 0.63, 0.045, 0.006, 0.0, 1.9));
-      f = max(f, fold(a, q, 0.74, 0.040, 0.004, 0.0, 1.6) * 0.8);
-      f = max(f, fold(a, q, 0.85, 0.045, 0.006, 0.0, 1.9));
-      f = max(f, fold(a, q, 0.96, 0.040, 0.004, 0.0, 1.5) * 0.8);
-      f = max(f, fold(a, q, 0.09, 0.040, -0.006, 0.0, 1.85));
-      f = max(f, fold(a, q, 0.205, 0.034, 0.008, 0.0, 1.5) * 0.85);
+      f = max(f, fold(a, q, 0.305, 0.062, 0.012, 0.0, 2.35));
+      f = max(f, fold(a, q, 0.385, 0.040, 0.006, 0.0, 1.75) * 0.7);
+      f = max(f, fold(a, q, 0.465, 0.058, -0.008, 0.0, 2.2) * 0.9);
+      f = max(f, fold(a, q, 0.55, 0.040, -0.004, 0.0, 1.8) * 0.75);
+      f = max(f, fold(a, q, 0.64, 0.058, 0.006, 0.0, 2.3));
+      f = max(f, fold(a, q, 0.75, 0.050, 0.004, 0.0, 2.0) * 0.8);
+      f = max(f, fold(a, q, 0.86, 0.055, 0.006, 0.0, 2.3));
+      f = max(f, fold(a, q, 0.965, 0.045, 0.004, 0.0, 1.8) * 0.8);
+      f = max(f, fold(a, q, 0.09, 0.052, -0.006, 0.0, 2.25));
+      f = max(f, fold(a, q, 0.205, 0.045, 0.008, 0.0, 1.9) * 0.8);
     }
     else if (kind < 2.5) {
+      // the sleeve's creases, about the elbow
       float e = smoothstep(0.34, 0.5, q) * (1.0 - smoothstep(0.62, 0.86, q));
       f = max(f, fold(a, q, 0.30, 0.055, 0.22, -1.0, 9.0) * e * 0.7);
       f = max(f, fold(a, q, 0.58, 0.05, -0.18, -1.0, 9.0) * e * 0.6);
@@ -286,7 +291,7 @@ void main() {
       f = max(f, smoothstep(-0.16, -0.13, d) * (1.0 - smoothstep(-0.13, -0.115, d)) * 0.6 * smoothstep(0.08, 0.28, h));
     }
     float crease = vA.w < 1.5 && kind < 8.5 ? clamp(vA.w, 0.0, 1.0) : 0.0;
-    float shade = clamp(dark * 0.78 + vO * 0.62 + rim * 0.2 + f * 0.1 + crease * 0.4 + smoothstep(0.4, 0.78, vO) * 0.3, 0.0, 1.0);
+    float shade = clamp(dark * 0.78 + vO * 0.62 + rim * 0.2 + f * 0.16 + crease * 0.4 + (kind > 0.5 && kind < 1.5 ? 0.13 : 0.0) + smoothstep(0.4, 0.78, vO) * 0.3, 0.0, 1.0);
     col = mix(uCloth, uFold, clamp(f * 0.85 + smoothstep(0.0, 0.5, shade) * 0.55, 0.0, 1.0));
     col = mix(col, uShade, smoothstep(0.18, 1.0, shade));
   } else if (kind > 7.5) {
@@ -343,10 +348,12 @@ void main() {
   // where a part turns away from us, its edge: so many of the screen's points from it, as far as the turning tells
   float c = dot(N, V), turn = length(vec2(dFdx(c), dFdy(c)));
   float inner = (1.0 - smoothstep(uIn - 0.55, uIn + 0.55, 0.5 * max(c, 0.0) / max(turn, 1e-4))) * step(vA.w, 1.5) * step(0.0, c) * (1.0 - smoothstep(0.3, 0.46, c));
+  // and where an arm lies against the body, from under the shoulder down
+  if (kind < 0.5) inner = max(inner, (1.0 - smoothstep(0.0, max(uIn * 1.3 * fwidth(vD), 0.001), abs(vD - 0.001))) * 0.8);
   // none where a sleeve grows from the shoulder
   if (kind < 0.5) inner *= 1.0 - smoothstep(2.46, 2.62, q);
   else if (kind < 2.5) inner *= smoothstep(0.1, 0.3, q);
-  line = max(line, inner * (cloth ? 0.72 : 0.6));
+  line = max(line, inner * (cloth ? 0.7 : kind < 4.5 ? 0.42 : 0.55));
   col = mix(col, uInk, line);
   col *= 1.0 + (grain.g - 0.5) * 0.045;
   gl_FragColor = vec4(col, opacity);
@@ -495,12 +502,12 @@ export function inkFigure(fig, opts = {}) {
   }
   for (let r = 0; r < skull.rows; r++) {
     const f = lerp(-88, 88, r / (skull.rows - 1)) * (Math.PI / 180), sy = Math.sin(f), cr = Math.cos(f), dn = Math.max(0, -sy)
-    const X = HEAD.x * (1 - 0.3 * dn ** 1.35), ZF = HEAD.z * (1 - 0.17 * dn ** 1.4), ZB = HEAD.back * (1 - 0.24 * dn)
+    const X = HEAD.x * (1 - 0.26 * dn ** 1.3), ZF = HEAD.z * (1 - 0.15 * dn ** 1.3), ZB = HEAD.back * (1 - 0.24 * dn), chin = HEAD.chin * dn * dn
     for (let k = 0; k <= skull.cols; k++) {
       const a = (k / skull.cols) * TAU, sa = Math.sin(a)
       // the hair a little fuller than the head under it, where the head is uncovered
       const full = ihram ? 1 + 0.035 * sstep(0.02, 0.07, sy * HEAD.y - Math.max(0, sa) * 0.03) + 0.03 * Math.max(0, -sa) * sstep(-0.5, 0, sy) : 1
-      put(headS, skull, r, k, X * cr * Math.cos(a) * full, HEAD.y * sy * full, (sa > 0 ? ZF : ZB) * cr * sa * full)
+      put(headS, skull, r, k, X * cr * Math.cos(a) * full, HEAD.y * sy * full - chin, (sa > 0 ? ZF : ZB) * cr * sa * full)
     }
   }
   headS.normals(skull)
@@ -513,7 +520,7 @@ export function inkFigure(fig, opts = {}) {
       for (let k = 0; k <= g.cols; k++) {
         const a = (k / g.cols) * TAU
         const low = 1 - 0.25 * Math.max(0, -Math.sin(f)) // the lobe narrower than the top
-        v.set(0.0105 * Math.cos(f) * Math.cos(a), 0.0295 * Math.sin(f), 0.0145 * low * Math.cos(f) * Math.sin(a)).applyMatrix4(Q)
+        v.set(0.0165 * Math.cos(f) * Math.cos(a), 0.0295 * Math.sin(f), 0.0145 * low * Math.cos(f) * Math.sin(a)).applyMatrix4(Q)
         put(headS, g, r, k, s * HEAD.ear + v.x, 0.001 + v.y, -0.0105 + v.z)
       }
     }
@@ -568,20 +575,25 @@ export function inkFigure(fig, opts = {}) {
     return m
   }
   const clothM = wash(), headM = wash({ HEADMAP: '' })
-  const lineM = new THREE.ShaderMaterial({ vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, toneMapped: false, side: THREE.DoubleSide, depthFunc: THREE.AlwaysDepth,
-    stencilWrite: true, stencilFunc: THREE.EqualStencilFunc, stencilRef: 0,
-    uniforms: { uInk: U.uInk, uRes: { value: new THREE.Vector2(1, 1) }, uW: { value: 1 }, opacity: { value: 1 } } })
+  // the line round him in two: itself, then a paler edge outside it, as ink in paper
+  const lineM = [0.86, 0.36].map((opacity) => {
+    const m = new THREE.ShaderMaterial({ vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, toneMapped: false, side: THREE.DoubleSide, transparent: true, depthTest: false, depthWrite: false,
+      stencilWrite: true, stencilFunc: THREE.EqualStencilFunc, stencilRef: 0, stencilZPass: THREE.IncrementStencilOp,
+      uniforms: { uInk: U.uInk, uRes: { value: new THREE.Vector2(1, 1) }, uW: { value: 1 }, opacity: { value: opacity } } })
+    m.opacity = opacity
+    return m
+  })
   const res = new THREE.Vector2()
   const at = new THREE.Vector3(0, 0.8, 0) // the figure's middle: how large it is drawn sets the line
-  function lineFor(renderer, _s, camera) {
+  const lineFor = (m, more) => (renderer, _s, camera) => {
     renderer.getDrawingBufferSize(res)
     const d = Math.max(0.05, -tmp.copy(at).applyMatrix4(camera.matrixWorldInverse).z)
     const perM = (camera.projectionMatrix.elements[5] * res.y) / 2 / d // the screen's own points for a metre
     const dpr = renderer.getPixelRatio()
-    lineM.uniforms.uRes.value.copy(res)
-    lineM.uniforms.uW.value = clamp(0.36 + 0.0036 * (perM / dpr), 0.56, 1.15) * dpr
-    lineM.uniforms.opacity.value = lineM.opacity
-    lineM.uniformsNeedUpdate = true
+    m.uniforms.uRes.value.copy(res)
+    m.uniforms.uW.value = (clamp(0.2 + 0.0036 * (perM / dpr), 0.42, 1) + more) * dpr
+    m.uniforms.opacity.value = m.opacity
+    m.uniformsNeedUpdate = true
   }
   // the shadow in two washes: the figure's own shape, then a paler edge round it
   const shadeM = [[0, 1], [0.022, 0.42]].map(([wide, part]) => new THREE.ShaderMaterial({ vertexShader: SHADE_VERT, fragmentShader: SHADE_FRAG, toneMapped: false, transparent: true, depthWrite: false, side: THREE.DoubleSide,
@@ -597,9 +609,17 @@ export function inkFigure(fig, opts = {}) {
     m.uniformsNeedUpdate = true
   }
   const tmp = new THREE.Vector3()
-  const meshes = []
+  // after every part of him (renderOrder), each only where none of him nor of the line before it is (the stencil)
+  const outline = (G, parent) => lineM.forEach((m, i) => {
+    const line = new THREE.Mesh(G, m)
+    line.frustumCulled = false
+    line.renderOrder = 1.2 + i / 10
+    line.onBeforeRender = lineFor(m, i * 0.42)
+    parent.add(line)
+  })
   const show = (S, m, parent) => {
-    const fill = new THREE.Mesh(S.geometry, m), line = new THREE.Mesh(S.geometry, lineM)
+    const fill = new THREE.Mesh(S.geometry, m)
+    outline(S.geometry, parent)
     shadeM.forEach((sm, i) => {
       const m2 = new THREE.Mesh(S.geometry, sm)
       m2.frustumCulled = false
@@ -607,13 +627,9 @@ export function inkFigure(fig, opts = {}) {
       m2.onBeforeRender = washFor(sm)
       parent.add(m2)
     })
-    fill.frustumCulled = line.frustumCulled = false
+    fill.frustumCulled = false
     fill.onBeforeRender = washFor(m)
-    line.onBeforeRender = lineFor
-    line.renderOrder = 1 // after every part of him
-    parent.add(line, fill)
-    meshes.push(fill, line)
-    return { fill, line }
+    parent.add(fill)
   }
   show(cloth, clothM, fig)
   show(skin, clothM, fig)
@@ -751,13 +767,12 @@ export function inkFigure(fig, opts = {}) {
   }
 
   const oRows = Array.from({ length: SLEEVE_ROWS.length }, () => new Float64Array(9))
-  const REACH = 0.54 // from the shoulder to the wrist
   function drawSleeve(n, h, roll) {
     const g = sleeves[n], side = n ? 1 : -1, { S, E, W } = h, sh = shoulder[n]
-    sh.I.copy(nk.N).addScaledVector(nk.T, -0.05)
+    sh.I.copy(nk.N).addScaledVector(nk.T, -0.056)
     sh.I.x += side * 0.042
-    sh.S.copy(S).addScaledVector(nk.T, -0.013)
-    sh.S.x -= side * 0.007
+    sh.S.copy(S).addScaledVector(nk.T, -0.027)
+    sh.S.x -= side * 0.009
     sh.M.copy(sh.S).lerp(E, 0.5)
     arm.start().add(sh.I.x, sh.I.y, sh.I.z).add(sh.S.x, sh.S.y, sh.S.z).add(E.x, E.y, E.z).add(W.x, W.y, W.z)
     const s1 = arm.s[1], s3 = arm.s[3]
@@ -902,10 +917,7 @@ export function inkFigure(fig, opts = {}) {
   // ---- what is bare: the neck, the forearms, the hands, the feet ----
   const O = { x: 0, y: 0, z: 0 }
   const tmpA = new THREE.Vector3(), tmpB = new THREE.Vector3(), f0 = new THREE.Vector3(), f1 = new THREE.Vector3()
-  const still = (a) => (T.kx = T.ky = T.kz = T.shift = a)
-  function hide(g, P) {
-    for (let i = g.off * 3, e = (g.off + g.rows * g.w) * 3; i < e; i += 3) (skin.pos[i] = P.x), (skin.pos[i + 1] = P.y), (skin.pos[i + 2] = P.z)
-  }
+  const straight = () => (T.kx = T.ky = T.kz = T.shift = 0) // the next ring is of a line that does not bend
   /** a round-ended tube along `small`: rows from s0 to s1, radius(t), its last rows closing over the end */
   function tubeOf(g, s0, s1, H, nx, ny, nz, size, tip = 0, floor = -9, shut = false) {
     const N = g.rows, C = tip ? 4 : 0
@@ -918,7 +930,7 @@ export function inkFigure(fig, opts = {}) {
       f0.set(T.nx, T.ny, T.nz)
       T.shift = 0
       const e = shut && !r ? 0.05 : Math.sqrt(Math.max(0.0004, 1 - over * over))
-      if (over) (T.cx += T.tx * tip * over), (T.cy += T.ty * tip * over), (T.cz += T.tz * tip * over), still(0)
+      if (over) (T.cx += T.tx * tip * over), (T.cy += T.ty * tip * over), (T.cz += T.tz * tip * over), straight()
       const [W, F, B] = size(t)
       ring(skin, g, r, W * e, F * e, B * e, null, floor)
     }
@@ -958,7 +970,7 @@ export function inkFigure(fig, opts = {}) {
       o[0] = a * heel.x + b * mx + k * B.x + u.x * up; o[1] = a * heel.y + b * my + k * B.y + u.y * up; o[2] = a * heel.z + b * mz + k * B.z + u.z * up
       o[3] = (1 - t) * (mx - heel.x) + t * (B.x - mx); o[4] = (1 - t) * (my - heel.y) + t * (B.y - my); o[5] = (1 - t) * (mz - heel.z) + t * (B.z - mz)
       frame(o, 3, s.x, s.y, s.z)
-      still(0)
+      straight()
       if (over) (T.cx += T.tx * 0.014 * over), (T.cy += T.ty * 0.014 * over), (T.cz += T.tz * 0.014 * over)
       if (c) (T.cx -= T.tx * 0.03 * c), (T.cy -= T.ty * 0.03 * c), (T.cz -= T.tz * 0.03 * c)
       const W = read(FOOT, t, 1) * e, H = read(FOOT, t, 2) * e
@@ -1000,10 +1012,10 @@ export function inkFigure(fig, opts = {}) {
     const Rh = hands.R, Lh = hands.L
     seg(0, j.pelvis, tmpA.copy(j.pelvis).lerp(j.sh, 0.5), 0.115)
     seg(1, tmpA, j.sh, 0.115, 0.1)
-    seg(2, shoulder[0].S, Rh.E, 0.056)
-    seg(3, Rh.E, Rh.W, 0.05)
-    seg(4, shoulder[1].S, Lh.E, 0.056)
-    seg(5, Lh.E, Lh.W, 0.05)
+    seg(2, shoulder[0].S, Rh.E, 0.0595, 0.0565)
+    seg(3, Rh.E, Rh.W, 0.0565, 0.051)
+    seg(4, shoulder[1].S, Lh.E, 0.0595, 0.0565)
+    seg(5, Lh.E, Lh.W, 0.0565, 0.051)
     seg(6, tmpA.set(0, -0.05, 0).applyQuaternion(j.headQ).add(j.head), j.head, 0.075, 0.09)
     seg(7, tmpA.copy(j.kneeR).add(j.kneeL).multiplyScalar(0.5), j.pelvis, 0.11)
     at.set((j.pelvis.x + j.head.x) / 2, (j.head.y + j.ballR.y) / 2, (j.pelvis.z + j.head.z) / 2)
@@ -1030,11 +1042,7 @@ export function inkFigure(fig, opts = {}) {
     mesh.geometry = S.geometry
     mesh.material = clothM
     mesh.onBeforeRender = washFor(clothM)
-    const line = new THREE.Mesh(S.geometry, lineM)
-    line.onBeforeRender = lineFor
-    line.renderOrder = 1
-    line.frustumCulled = false
-    mesh.add(line)
+    outline(S.geometry, mesh)
     shadeM.forEach((sm, i) => {
       const m2 = new THREE.Mesh(S.geometry, sm)
       m2.renderOrder = 2 + i
@@ -1046,7 +1054,6 @@ export function inkFigure(fig, opts = {}) {
   return {
     update,
     seat,
-    meshes,
     look: U,
     /** the light, from the painting it stands in */
     light(dir, lit) {
@@ -1061,7 +1068,7 @@ export function inkFigure(fig, opts = {}) {
     },
     dispose() {
       for (const S of [cloth, skin, headS, capS]) S.geometry?.dispose()
-      for (const m of [clothM, headM, lineM, ...shadeM]) m.dispose()
+      for (const m of [clothM, headM, ...lineM, ...shadeM]) m.dispose()
     },
   }
 }

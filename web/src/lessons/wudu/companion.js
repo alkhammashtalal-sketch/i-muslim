@@ -603,7 +603,7 @@ export function createCompanion(canvas, opts = {}) {
   const fig = new THREE.Group()
   scene.add(fig)
   const inkFig = P ? new THREE.Group() : null
-  const K = inkFig ? P.figure(inkFig, { roll: true }) : null
+  const K = inkFig ? P.figure(inkFig) : null
   const inkContact = K ? contactShadow(scene) : null
   if (K) {
     scene.add(inkFig)
