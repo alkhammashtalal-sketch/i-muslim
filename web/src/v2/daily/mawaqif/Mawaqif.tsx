@@ -48,8 +48,8 @@ import './mawaqif.css'
 const SitPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/SituationPremium').then((m) => ({ default: m.SituationFrame }))) : null
 
 /** The same page in «حبر» (theme/adhkar/SituationInk.tsx; v2/in-style.tsx), beside it in a build with VITE_THEME_INK=on
- *  only; in any other build, null. */
-const SitInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/SituationInk')) : null
+ *  only (and with VITE_ADHKAR_FOCUS, whose words its foot reads); in any other build, null. */
+const SitInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' && import.meta.env.VITE_ADHKAR_FOCUS === 'on' ? lazy(() => import('../../../theme/adhkar/SituationInk')) : null
 
 /** Where the reader is among a situation's adhkar, and the moves between them, for a frame that draws them itself. */
 export type SitMoves = { at: number; n: number; prev: string; next: string; go: (i: number) => void }
