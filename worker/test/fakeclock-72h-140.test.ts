@@ -1779,7 +1779,13 @@ const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
         { m: at(32), name: 'open at 04:00, offline', run: (w) => w.open('open at 04:00 (the page offline)') },
       ],
     }),
-    occScenario('O6', os, 'Ramadan of 30 days (offset −1 announced before): the last day 9 Mar, Eid 10 Mar', { t0: riyadh(2027, 3, 7, 20), hours: 96, server: -1 }),
+    // (and the Eid with its day at 19:05 on 9 Mar, as the server says it: a number alone announces none)
+    occScenario('O6', os, 'Ramadan of 30 days (offset −1 announced before): the last day 9 Mar, Eid 10 Mar', {
+      t0: riyadh(2027, 3, 7, 20),
+      hours: 96,
+      server: -1,
+      events: [{ m: at(47, 5), name: 'server: Eid al-Fitr on 10 Mar', run: (w) => w.setOccasions({ ...BUNDLED_OCCASIONS, eidFitr: { on: true, date: '2027-03-10' } }) }],
+    }),
     occScenario('O7', os, 'The kill switch mid-Ramadan: «ramadan» off at 20:30 on 16 Feb; ordinary from the next open', {
       t0: riyadh(2027, 2, 15, 20),
       hours: 48,
@@ -1920,7 +1926,8 @@ function invariants(w: World, r: Result): Result['invariants'] {
   const suhoorD = D.filter((d) => d.kind === 'suhoor' || (d.kind === 'suhoorSnooze' && false))
   const prefs = w.page.suhoor.loadSuhoorPrefs()
   const rang = new Set<string>()
-  // the days the page hands over for the number in force (suhoor.ts suhoorSlotsByGlobal), by what it last read of the Eids
+  // the days the page hands over for the number in force (suhoor.ts suhoorSlotsByGlobal), by what it last read of the Eids; with no
+  // network at all, for the last one the phone read
   const pages = (day: string, t: number) => {
     const page = w.page
     const place = page.location.savedPlace()
@@ -1929,7 +1936,7 @@ function invariants(w: World, r: Result): Result['invariants'] {
     const from = new Date(Date.parse(`${day}T00:00:00Z`) - 36 * HOUR)
     return page.suhoor
       .suhoorSlotsByGlobal({ place, method: p.method as never, asr: p.asr as never, adjust: p.adjust, user: page.store.loadHijriOffset(), prefs, now: from, occasions: w.occIn(t) as never, eids: page.eids.knownEids() })
-      .some((s) => s.day === day && s.globals.includes(w.globalIn(t)))
+      .some((s) => s.day === day && (s.globals.includes(w.globalIn(t)) || (S.noNetwork && s.globals.includes(page.store.lastServerHijri().offset))))
   }
   for (const d of D.filter((x) => x.kind === 'suhoor')) {
     const day = d.day ?? ymdOf(d.at)
@@ -2092,7 +2099,8 @@ function truthAt(w: World, t: number): string[] {
     if (t >= w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust }).maghrib.getTime()) gov = ymdOf(t + 24 * HOUR)
   }
   const [y, m, d] = gov.split('-').map(Number)
-  const h = w.page.hijri.hijriParts(new Date(Date.UTC(y, m - 1, d, 12)), w.globalIn(t), 'UTC')
+  // the number in force over Umm al-Qura alone (the page's own calendar has it in its month already, daily/hijri.ts)
+  const h = w.page.hijri.byComputation(() => w.page.hijri.hijriParts(new Date(Date.UTC(y, m - 1, d, 12)), w.globalIn(t), 'UTC'))
   const cfg = w.occIn(t)
   const out: string[] = []
   if (h?.month === 9 && cfg.ramadan?.on !== false) {
@@ -2144,7 +2152,9 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
       O5: () => {
         const rd = w.marks.reading
         const eid = w.occLog.filter((e) => ymdOf(e.t) === '2027-03-09' || e.t > rd.to)
-        return { name: 'no suhoor on Eid or after; ordinary from the reading’s close after the last Maghrib, on Eid and after', pass: !days.some((d) => d >= '2027-03-09') && eid.every((e) => e.after.length === 0) && ring('2027-03-08'), detail: `suhoor days ${days.join(', ')}; at the reading's close ${stamp(rd.to)}: ${w.occLog.find((e) => e.t === rd.to)?.after.join(',') || 'none'}` }
+        // nobody announced the Eid: the suhoor goes to the thirtieth, in doubt, and no farther (the coordinator, 24 December;
+        // native/suhoor.ts ramadanFast)
+        return { name: 'the suhoor to the thirtieth and none after; ordinary from the reading’s close after the last Maghrib, on Eid and after', pass: !days.some((d) => d >= '2027-03-10') && ring('2027-03-09') && eid.every((e) => e.after.length === 0) && ring('2027-03-08'), detail: `suhoor days ${days.join(', ')}; at the reading's close ${stamp(rd.to)}: ${w.occLog.find((e) => e.t === rd.to)?.after.join(',') || 'none'}` }
       },
       O6: () => ({ name: 'Ramadan of 30: suhoor on 9 Mar (the 30th), none on 10 Mar (Eid)', pass: ring('2027-03-09') && !ring('2027-03-10'), detail: `suhoor days ${days.join(', ')}` }),
       O8: () => {
@@ -2164,12 +2174,14 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
     // Mondays and Thursdays and the white days speak (12 Rabi' al-Awwal 1449 is the eve of the 13th).
     const YEAR: Record<string, { calls: string[]; notFasted: string[]; suhoor: string[]; not: string[] }> = {
       // was calls 9 and 10 Mar, «لا يُصام» 8 Mar: by the calendar alone 9 Mar may be 30 Ramadan and 10 Mar the Eid, so no
-      // word on either evening; the first call is on 10 Mar, to the third of Shawwal
-      O9: { calls: ['2027-03-10'], notFasted: [], suhoor: ['2027-03-08'], not: ['2027-03-09', '2027-03-10'] },
+      // word on either evening; the first call is on 10 Mar, to the third of Shawwal. Ramadan's own suhoor rings on the
+      // thirtieth, in doubt (native/suhoor.ts ramadanFast)
+      O9: { calls: ['2027-03-10'], notFasted: [], suhoor: ['2027-03-08', '2027-03-09'], not: ['2027-03-10'] },
       // announced: «غدًا عيد الفطر» on the eve, the six of Shawwal from the evening of the Eid
       O17: { calls: ['2027-03-09', '2027-03-10'], notFasted: ['2027-03-08'], suhoor: ['2027-03-08'], not: ['2027-03-09'] },
-      // announced a day later than the calendar's: nothing on 8 Mar, «غدًا عيد الفطر» on 9 Mar, the first call on the Eid's evening
-      O18: { calls: ['2027-03-10'], notFasted: ['2027-03-09'], suhoor: ['2027-03-08', '2027-03-11'], not: ['2027-03-09', '2027-03-10'] },
+      // announced a day later than the calendar's: nothing on 8 Mar, «غدًا عيد الفطر» on 9 Mar, the first call on the Eid's evening;
+      // the suhoor on the thirtieth
+      O18: { calls: ['2027-03-10'], notFasted: ['2027-03-09'], suhoor: ['2027-03-08', '2027-03-09', '2027-03-11'], not: ['2027-03-10'] },
       // was «لا يُصام» 15 May too, «غدًا عيد الأضحى» by the calendar: an Eid is named by the announcement alone; no call to a
       // fast that evening either. Arafah and Tashreeq follow the server's month as they did
       O10: { calls: ['2027-05-14'], notFasted: ['2027-05-16'], suhoor: [], not: ['2027-05-16', '2027-05-17'] },
