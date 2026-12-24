@@ -87,7 +87,8 @@
   "web_ad_not": "ويبقى للتطبيق المحمّل وحده: الأذان بأصوات المؤذنين، وتذكير الأذكار والصيام، والودجت.",
   "ch": {
    "day": "يومك"
-  }
+  },
+  "play_small": "حمّله من"
  },
  "en": {
   "feats": {
@@ -173,7 +174,8 @@
   "view_open": "View the card full screen",
   "view_close": "Close",
   "view_prev": "Previous",
-  "web_ad_not": "Only in the installed app: the adhan in the muezzins’ voices, adhkar and fasting reminders, and widgets."
+  "web_ad_not": "Only in the installed app: the adhan in the muezzins’ voices, adhkar and fasting reminders, and widgets.",
+  "play_small": "Get it on"
  },
  "ur": {
   "feats": {
@@ -259,7 +261,8 @@
   "view_open": "کارڈ پوری اسکرین پر دیکھیں",
   "view_close": "بند کریں",
   "view_prev": "پچھلا",
-  "web_ad_not": "صرف انسٹال شدہ ایپ میں: مؤذنوں کی آواز میں اذان، اذکار اور روزوں کی یاد دہانی، اور وجیٹس۔"
+  "web_ad_not": "صرف انسٹال شدہ ایپ میں: مؤذنوں کی آواز میں اذان، اذکار اور روزوں کی یاد دہانی، اور وجیٹس۔",
+  "play_small": "ڈاؤن لوڈ کریں"
  },
  "id": {
   "feats": {
@@ -345,7 +348,8 @@
   "view_open": "Lihat kartu layar penuh",
   "view_close": "Tutup",
   "view_prev": "Sebelumnya",
-  "web_ad_not": "Hanya di aplikasi yang terpasang: azan dengan suara para muazin, pengingat zikir dan puasa, serta widget."
+  "web_ad_not": "Hanya di aplikasi yang terpasang: azan dengan suara para muazin, pengingat zikir dan puasa, serta widget.",
+  "play_small": "Unduh di"
  },
  "ms": {
   "feats": {
@@ -431,7 +435,8 @@
   "view_open": "Lihat kad skrin penuh",
   "view_close": "Tutup",
   "view_prev": "Sebelumnya",
-  "web_ad_not": "Hanya dalam aplikasi yang dipasang: azan dengan suara para muazin, peringatan zikir dan puasa, serta widget."
+  "web_ad_not": "Hanya dalam aplikasi yang dipasang: azan dengan suara para muazin, peringatan zikir dan puasa, serta widget.",
+  "play_small": "Muat turun di"
  },
  "tr": {
   "feats": {
@@ -517,7 +522,8 @@
   "view_open": "Kartı tam ekran gör",
   "view_close": "Kapat",
   "view_prev": "Önceki",
-  "web_ad_not": "Yalnızca yüklü uygulamada: müezzinlerin sesiyle ezan, zikir ve oruç hatırlatmaları ve widget’lar."
+  "web_ad_not": "Yalnızca yüklü uygulamada: müezzinlerin sesiyle ezan, zikir ve oruç hatırlatmaları ve widget’lar.",
+  "play_small": "İndirin"
  },
  "fr": {
   "feats": {
@@ -603,7 +609,8 @@
   "view_open": "Voir la carte en plein écran",
   "view_close": "Fermer",
   "view_prev": "Précédent",
-  "web_ad_not": "Seulement dans l’application installée : l’adhan à la voix des muezzins, les rappels des adhkar et du jeûne, et les widgets."
+  "web_ad_not": "Seulement dans l’application installée : l’adhan à la voix des muezzins, les rappels des adhkar et du jeûne, et les widgets.",
+  "play_small": "Télécharger sur le"
  },
  "es": {
   "feats": {
@@ -689,7 +696,8 @@
   "view_open": "Ver la tarjeta a pantalla completa",
   "view_close": "Cerrar",
   "view_prev": "Anterior",
-  "web_ad_not": "Solo en la aplicación instalada: el adhan con la voz de los almuédanos, los recordatorios de adhkar y ayuno, y los widgets."
+  "web_ad_not": "Solo en la aplicación instalada: el adhan con la voz de los almuédanos, los recordatorios de adhkar y ayuno, y los widgets.",
+  "play_small": "Descárgalo en el"
  },
  "bn": {
   "feats": {
@@ -775,7 +783,8 @@
   "view_open": "কার্ডটি পূর্ণ স্ক্রিনে দেখুন",
   "view_close": "বন্ধ করুন",
   "view_prev": "আগের",
-  "web_ad_not": "শুধু ইনস্টল করা অ্যাপে: মুয়াজ্জিনদের কণ্ঠে আজান, যিকির ও রোজার রিমাইন্ডার, আর উইজেট।"
+  "web_ad_not": "শুধু ইনস্টল করা অ্যাপে: মুয়াজ্জিনদের কণ্ঠে আজান, যিকির ও রোজার রিমাইন্ডার, আর উইজেট।",
+  "play_small": "ডাউনলোড করুন"
  },
  "hi": {
   "feats": {
@@ -861,7 +870,8 @@
   "view_open": "कार्ड पूरी स्क्रीन पर देखें",
   "view_close": "बंद करें",
   "view_prev": "पिछला",
-  "web_ad_not": "सिर्फ़ इंस्टॉल किए गए ऐप में: मुअज़्ज़िनों की आवाज़ में अज़ान, अज़कार और रोज़ों की याद, और विजेट।"
+  "web_ad_not": "सिर्फ़ इंस्टॉल किए गए ऐप में: मुअज़्ज़िनों की आवाज़ में अज़ान, अज़कार और रोज़ों की याद, और विजेट।",
+  "play_small": "डाउनलोड करें"
  },
  "fa": {
   "feats": {
@@ -947,7 +957,8 @@
   "view_open": "کارت را در تمام صفحه ببین",
   "view_close": "بستن",
   "view_prev": "قبلی",
-  "web_ad_not": "فقط در برنامهٔ نصب‌شده: اذان با صدای مؤذنان، یادآوری اذکار و روزه، و ویجت‌ها."
+  "web_ad_not": "فقط در برنامهٔ نصب‌شده: اذان با صدای مؤذنان، یادآوری اذکار و روزه، و ویجت‌ها.",
+  "play_small": "دریافت از"
  },
  "ru": {
   "feats": {
@@ -1033,7 +1044,8 @@
   "view_open": "Открыть карточку на весь экран",
   "view_close": "Закрыть",
   "view_prev": "Назад",
-  "web_ad_not": "Только в установленном приложении: азан голосами муэдзинов, напоминания об азкарах и посте и виджеты."
+  "web_ad_not": "Только в установленном приложении: азан голосами муэдзинов, напоминания об азкарах и посте и виджеты.",
+  "play_small": "Загрузите в"
  },
  "zh": {
   "feats": {
@@ -1119,7 +1131,8 @@
   "view_open": "全屏查看卡片",
   "view_close": "关闭",
   "view_prev": "上一张",
-  "web_ad_not": "仅限已安装的应用：宣礼员声音的宣礼、记念词和斋戒提醒，以及小组件。"
+  "web_ad_not": "仅限已安装的应用：宣礼员声音的宣礼、记念词和斋戒提醒，以及小组件。",
+  "play_small": "下载于"
  },
  "sw": {
   "feats": {
@@ -1205,7 +1218,8 @@
   "view_open": "Tazama kadi kwa skrini nzima",
   "view_close": "Funga",
   "view_prev": "Iliyotangulia",
-  "web_ad_not": "Katika programu iliyosakinishwa pekee: adhana kwa sauti za waadhini, vikumbusho vya adhkari na funga, na wijeti."
+  "web_ad_not": "Katika programu iliyosakinishwa pekee: adhana kwa sauti za waadhini, vikumbusho vya adhkari na funga, na wijeti.",
+  "play_small": "Pakua kutoka"
  },
  "ha": {
   "feats": {
@@ -1291,7 +1305,8 @@
   "view_open": "Duba katin a cikakken allo",
   "view_close": "Rufe",
   "view_prev": "Na baya",
-  "web_ad_not": "A manhajar da aka saka kaɗai: kiran sallah da muryoyin ladanai, tunatarwar zikirai da azumi, da widget."
+  "web_ad_not": "A manhajar da aka saka kaɗai: kiran sallah da muryoyin ladanai, tunatarwar zikirai da azumi, da widget.",
+  "play_small": "Sauke daga"
  },
  "de": {
   "feats": {
@@ -1377,7 +1392,8 @@
   "view_open": "Karte im Vollbild ansehen",
   "view_close": "Schließen",
   "view_prev": "Zurück",
-  "web_ad_not": "Nur in der installierten App: der Adhan mit den Stimmen der Muezzine, Erinnerungen an Adhkar und Fasten sowie Widgets."
+  "web_ad_not": "Nur in der installierten App: der Adhan mit den Stimmen der Muezzine, Erinnerungen an Adhkar und Fasten sowie Widgets.",
+  "play_small": "Laden im"
  },
  "ps": {
   "feats": {
@@ -1463,7 +1479,8 @@
   "view_open": "کارت په بشپړه پرده وګورئ",
   "view_close": "بندول",
   "view_prev": "مخکینی",
-  "web_ad_not": "یوازې په نصب شوي اپ کې: د مؤذنانو په غږ اذان، د اذکارو او روژې یادونې، او ویجټونه."
+  "web_ad_not": "یوازې په نصب شوي اپ کې: د مؤذنانو په غږ اذان، د اذکارو او روژې یادونې، او ویجټونه.",
+  "play_small": "ترلاسه یې کړئ له"
  },
  "uz": {
   "feats": {
@@ -1549,7 +1566,8 @@
   "view_open": "Картани тўлиқ экранда кўриш",
   "view_close": "Ёпиш",
   "view_prev": "Олдинги",
-  "web_ad_not": "Фақат ўрнатилган иловада: муаззинлар овозида азон, зикр ва рўза эслатмалари ҳамда виджетлар."
+  "web_ad_not": "Фақат ўрнатилган иловада: муаззинлар овозида азон, зикр ва рўза эслатмалари ҳамда виджетлар.",
+  "play_small": "Юклаб олинг"
  },
  "bs": {
   "feats": {
@@ -1635,7 +1653,8 @@
   "view_open": "Pogledaj karticu preko cijelog ekrana",
   "view_close": "Zatvori",
   "view_prev": "Prethodna",
-  "web_ad_not": "Samo u instaliranoj aplikaciji: ezan glasovima mujezina, podsjetnici za zikrove i post te widgeti."
+  "web_ad_not": "Samo u instaliranoj aplikaciji: ezan glasovima mujezina, podsjetnici za zikrove i post te widgeti.",
+  "play_small": "Preuzmi na"
  },
  "so": {
   "feats": {
@@ -1721,7 +1740,8 @@
   "view_open": "Kaarka ku arag shaashad buuxda",
   "view_close": "Xir",
   "view_prev": "Hore",
-  "web_ad_not": "App-ka la rakibay oo keliya: aadaanka codadka mu’addinnada, xusuusinta adkaarta iyo soonka, iyo widget-yada."
+  "web_ad_not": "App-ka la rakibay oo keliya: aadaanka codadka mu’addinnada, xusuusinta adkaarta iyo soonka, iyo widget-yada.",
+  "play_small": "Kala soo deg"
  },
  "am": {
   "feats": {
@@ -1807,7 +1827,8 @@
   "view_open": "ካርዱን በሙሉ ማያ ይመልከቱ",
   "view_close": "ዝጋ",
   "view_prev": "ቀዳሚ",
-  "web_ad_not": "በተጫነው መተግበሪያ ብቻ፦ በሙአዚኖች ድምፅ አዛን፣ የአዝካርና የጾም ማስታወሻዎች፣ እና ዊጀቶች።"
+  "web_ad_not": "በተጫነው መተግበሪያ ብቻ፦ በሙአዚኖች ድምፅ አዛን፣ የአዝካርና የጾም ማስታወሻዎች፣ እና ዊጀቶች።",
+  "play_small": "ያውርዱ ከ"
  },
  "yo": {
   "feats": {
@@ -1893,7 +1914,8 @@
   "view_open": "Wo káàdì ní ojú-ìbojú kíkún",
   "view_close": "Pa á dé",
   "view_prev": "Ti tẹ́lẹ̀",
-  "web_ad_not": "Nínú áàpù tí a fi sórí ẹ̀rọ nìkan: ìpè irun pẹ̀lú ohùn àwọn ládhaani, ìránnilétí iranti àti ààwẹ̀, àti àwọn widget."
+  "web_ad_not": "Nínú áàpù tí a fi sórí ẹ̀rọ nìkan: ìpè irun pẹ̀lú ohùn àwọn ládhaani, ìránnilétí iranti àti ààwẹ̀, àti àwọn widget.",
+  "play_small": "Gbà á lórí"
  },
  "tl": {
   "feats": {
@@ -1979,7 +2001,8 @@
   "view_open": "Tingnan ang card nang full screen",
   "view_close": "Isara",
   "view_prev": "Nakaraan",
-  "web_ad_not": "Sa naka-install na app lamang: ang adhān sa tinig ng mga muezzin, mga paalala ng adhkār at pag-aayuno, at mga widget."
+  "web_ad_not": "Sa naka-install na app lamang: ang adhān sa tinig ng mga muezzin, mga paalala ng adhkār at pag-aayuno, at mga widget.",
+  "play_small": "I-download sa"
  },
  "ta": {
   "feats": {
@@ -2065,7 +2088,8 @@
   "view_open": "அட்டையை முழுத் திரையில் பாருங்கள்",
   "view_close": "மூடு",
   "view_prev": "முந்தையது",
-  "web_ad_not": "நிறுவிய செயலியில் மட்டும்: முஅத்தின்களின் குரலில் பாங்கு, அத்கார் மற்றும் நோன்பு நினைவூட்டல்கள், விட்ஜெட்கள்."
+  "web_ad_not": "நிறுவிய செயலியில் மட்டும்: முஅத்தின்களின் குரலில் பாங்கு, அத்கார் மற்றும் நோன்பு நினைவூட்டல்கள், விட்ஜெட்கள்.",
+  "play_small": "பதிவிறக்குக"
  },
  "ml": {
   "feats": {
@@ -2151,7 +2175,8 @@
   "view_open": "കാർഡ് പൂർണ സ്ക്രീനിൽ കാണുക",
   "view_close": "അടയ്ക്കുക",
   "view_prev": "മുമ്പത്തേത്",
-  "web_ad_not": "ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പിൽ മാത്രം: മുഅദ്ദിനുകളുടെ ശബ്ദത്തിൽ ബാങ്ക്, അദ്കാറിന്റെയും നോമ്പിന്റെയും ഓർമപ്പെടുത്തലുകൾ, വിജറ്റുകൾ."
+  "web_ad_not": "ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പിൽ മാത്രം: മുഅദ്ദിനുകളുടെ ശബ്ദത്തിൽ ബാങ്ക്, അദ്കാറിന്റെയും നോമ്പിന്റെയും ഓർമപ്പെടുത്തലുകൾ, വിജറ്റുകൾ.",
+  "play_small": "ഡൗൺലോഡ് ചെയ്യുക"
  },
  "ku": {
   "feats": {
@@ -2237,7 +2262,8 @@
   "view_open": "کارتەکە بە پڕی شاشە ببینە",
   "view_close": "داخستن",
   "view_prev": "پێشوو",
-  "web_ad_not": "تەنها لە ئەپی دامەزراودا: بانگ بە دەنگی بانگبێژەکان، بیرخستنەوەی زیکر و ڕۆژوو، و ویجێتەکان."
+  "web_ad_not": "تەنها لە ئەپی دامەزراودا: بانگ بە دەنگی بانگبێژەکان، بیرخستنەوەی زیکر و ڕۆژوو، و ویجێتەکان.",
+  "play_small": "دایبگرە لە"
  },
  "th": {
   "feats": {
@@ -2323,7 +2349,8 @@
   "view_open": "ดูการ์ดแบบเต็มจอ",
   "view_close": "ปิด",
   "view_prev": "ก่อนหน้า",
-  "web_ad_not": "เฉพาะในแอปที่ติดตั้ง: อะซานด้วยเสียงมุอัซซิน การเตือนอัซการและการถือศีลอด และวิดเจ็ต"
+  "web_ad_not": "เฉพาะในแอปที่ติดตั้ง: อะซานด้วยเสียงมุอัซซิน การเตือนอัซการและการถือศีลอด และวิดเจ็ต",
+  "play_small": "ดาวน์โหลดบน"
  },
  "vi": {
   "feats": {
@@ -2409,7 +2436,8 @@
   "view_open": "Xem thẻ toàn màn hình",
   "view_close": "Đóng",
   "view_prev": "Trước",
-  "web_ad_not": "Chỉ trong ứng dụng đã cài đặt: Azan bằng giọng các muezzin, lời nhắc azkar và nhịn chay, cùng tiện ích."
+  "web_ad_not": "Chỉ trong ứng dụng đã cài đặt: Azan bằng giọng các muezzin, lời nhắc azkar và nhịn chay, cùng tiện ích.",
+  "play_small": "Tải về trên"
  },
  "ja": {
   "feats": {
@@ -2495,7 +2523,8 @@
   "view_open": "カードを全画面で見る",
   "view_close": "閉じる",
   "view_prev": "前へ",
-  "web_ad_not": "インストールしたアプリだけで：ムアッズィンの声のアザーン、ズィクルと断食のリマインダー、ウィジェット。"
+  "web_ad_not": "インストールしたアプリだけで：ムアッズィンの声のアザーン、ズィクルと断食のリマインダー、ウィジェット。",
+  "play_small": "ダウンロード"
  },
  "pt": {
   "feats": {
@@ -2581,7 +2610,8 @@
   "view_open": "Ver o cartão em ecrã inteiro",
   "view_close": "Fechar",
   "view_prev": "Anterior",
-  "web_ad_not": "Só na aplicação instalada: o adhan na voz dos muezins, lembretes de adhkar e de jejum, e widgets."
+  "web_ad_not": "Só na aplicação instalada: o adhan na voz dos muezins, lembretes de adhkar e de jejum, e widgets.",
+  "play_small": "Baixar na"
  },
  "it": {
   "feats": {
@@ -2667,7 +2697,8 @@
   "view_open": "Vedi la carta a schermo intero",
   "view_close": "Chiudi",
   "view_prev": "Precedente",
-  "web_ad_not": "Solo nell’app installata: l’adhan con la voce dei muezzin, i promemoria degli adhkar e del digiuno, e i widget."
+  "web_ad_not": "Solo nell’app installata: l’adhan con la voce dei muezzin, i promemoria degli adhkar e del digiuno, e i widget.",
+  "play_small": "Scarica su"
  },
  "az": {
   "feats": {
@@ -2753,7 +2784,8 @@
   "view_open": "Kartı tam ekranda gör",
   "view_close": "Bağla",
   "view_prev": "Əvvəlki",
-  "web_ad_not": "Yalnız quraşdırılmış tətbiqdə: müəzzinlərin səsi ilə azan, zikr və oruc xatırlatmaları və vidjetlər."
+  "web_ad_not": "Yalnız quraşdırılmış tətbiqdə: müəzzinlərin səsi ilə azan, zikr və oruc xatırlatmaları və vidjetlər.",
+  "play_small": "Yükləyin"
  },
  "kk": {
   "feats": {
@@ -2881,7 +2913,8 @@
     "simple": "Қарапайым",
     "iznik2": "Изник"
    }
-  }
+  },
+  "play_small": "Жүктеп алыңыз"
  },
  "kmr": {
   "feats": {
@@ -3009,7 +3042,8 @@
     "simple": "Sade",
     "iznik2": "Îznîk"
    }
-  }
+  },
+  "play_small": "Daxe ji"
  },
  "ky": {
   "feats": {
@@ -3137,7 +3171,8 @@
     "simple": "Жөнөкөй",
     "iznik2": "Изник"
    }
-  }
+  },
+  "play_small": "Жүктөп алыңыз"
  },
  "sq": {
   "feats": {
@@ -3265,7 +3300,8 @@
     "simple": "E thjeshtë",
     "iznik2": "Iznik"
    }
-  }
+  },
+  "play_small": "Shkarko nga"
  },
  "tg": {
   "feats": {
@@ -3393,7 +3429,8 @@
     "simple": "Содда",
     "iznik2": "Изник"
    }
-  }
+  },
+  "play_small": "Боргирӣ аз"
  },
  "tk": {
   "feats": {
@@ -3521,6 +3558,7 @@
     "simple": "Ýönekeý",
     "iznik2": "Iznik"
    }
-  }
+  },
+  "play_small": "Ýükläp alyň"
  }
 }

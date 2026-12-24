@@ -60,7 +60,7 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
       const t = T[l] as { feats: Record<string, string[]>; steps: Record<string, string[]>; app: Record<string, unknown> }
       for (const k of ['muezzins', 'meaning', 'qudsi', 'library', 'widgets', 'look']) expect(t.feats[k], `${l} feats.${k}`).toHaveLength(2)
       for (const k of ['muezzins', 'library', 'widgets', 'look', 'home', 'adhkar', 'calendar', 'end', 'ramadan']) expect(t.steps[k], `${l} steps.${k}`).toHaveLength(3)
-      for (const k of ['listen_h', 'listen_p', 'listen_credit', 'view_open', 'view_close', 'view_prev']) expect(typeof (t as Record<string, unknown>)[k], `${l} ${k}`).toBe('string')
+      for (const k of ['play_small', 'listen_h', 'listen_p', 'listen_credit', 'view_open', 'view_close', 'view_prev']) expect(typeof (t as Record<string, unknown>)[k], `${l} ${k}`).toBe('string')
       for (const k of ['listen', 'opening', 'fajr', 'qudsi', 'look', 'builder']) expect(typeof t.app[k], `${l} app.${k}`).toBe('string')
       expect(Object.keys(t.app.d as object).sort(), l).toEqual([...STYLES].sort())
       // no number typed in the new texts: {books}, {muezzins}, {langs} only

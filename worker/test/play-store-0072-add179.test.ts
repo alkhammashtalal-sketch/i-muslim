@@ -76,7 +76,7 @@ describe('the grep: no «Google Play» or «جوجل بلاي» shown anywhere',
     // The home page: «حمّله من» over the App Store's name and over «بلاي ستور», no «قيد الاختبار» mark since 20 Dec.
     const home = read('site/public/index.html')
     expect(home).toContain('<small data-t="as_small">حمّله من</small><b>App Store</b>')
-    expect(home).toContain('<small data-t="as_small">حمّله من</small><b data-t="play">بلاي ستور</b>')
+    expect(home).toContain('<small data-t="play_small">حمّله من</small><b data-t="play">بلاي ستور</b>')
     expect(home).not.toMatch(/play_state|قيد الاختبار/)
   })
 
