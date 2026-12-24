@@ -2,8 +2,10 @@
 // button (keyevent 4, and once the system's own back gesture), the app's page read over the web view's debugging port
 // (a debug build's), and the system's word on what is in front. One case after another, PASS or FAIL for each.
 //   node page.mjs back      (ANDROID_HOME, OUT; the app installed)
-// And two hands for the sound rounds (cloud.sh audio): `seed`, the app past its welcome with a place; `listen`, a sura
-// opened and its recitation started by a touch.
+// And hands for the other rounds of cloud.sh. For the sound: `seed`, the app past its welcome with a place; `listen`, a sura
+// opened and its recitation started by a touch. For a notification's tap: `open <link> [#hash]`, the app standing open on a
+// page; `at <the page wanted> <what> [what must be in view]`, the page the tap opened; `welcome <what>`, the welcome page
+// shown, as at every launch by the icon (CLAUDE.md §8).
 // Node alone (24: fetch and WebSocket are built in); nothing to install.
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
@@ -254,25 +256,59 @@ if (what === 'listen') {
     process.exit(1)
   }
 }
+if (what === 'open') {
+  const [, , , link, hash] = process.argv
+  try {
+    seed()
+    await start(link)
+    if (hash) (await js(`location.hash = ${JSON.stringify(hash)}`), await sleep(1500))
+    say(`   the app stands open at ${await js('location.pathname + location.search + location.hash')}`)
+    process.exit(0)
+  } catch (e) {
+    quiet(() => shot('open-stopped'))
+    say(`FAIL the app not opened at ${link}: ${e.message.split('\n')[0]}`)
+    process.exit(1)
+  }
+}
 if (what === 'at') {
-  // the page a notification's tap opened: the running app's own address, no start of ours
-  const [, , , want, name] = process.argv
+  // the page a notification's tap opened: the running app's own address, whole (its query and what lies over it too), no
+  // start of ours; and, where one is named, its part of the page on the screen
+  const [, , , want, name, sel] = process.argv
   let got = 'no page'
+  let seen = ''
   try {
     await attach()
     for (const end = Date.now() + 60_000; Date.now() < end; await sleep(500)) {
-      got = await js('location.pathname + location.search').catch(() => got)
-      if (got.split('?')[0] === want) break
+      got = await js('location.pathname + location.search + location.hash').catch(() => got)
+      if (got === want) break
     }
+    await sleep(4000)
+    got = await js('location.pathname + location.search + location.hash')
+    if (sel) seen = await js(`(() => { const e = document.querySelector(${JSON.stringify(sel)}); if (!e) return 'its part is not there'; const r = e.getBoundingClientRect(); return r.height > 0 && r.top > -8 && r.top < innerHeight * 0.6 ? '' : 'its part at ' + Math.round(r.top) + ' of ' + innerHeight })()`)
   } catch (e) {
     got = e.message.split('\n')[0]
   }
-  await sleep(4000)
-  const ok = got.split('?')[0] === want && front()
-  say(`${ok ? 'PASS' : 'FAIL'} ${name}: opens ${got}${ok ? '' : ` (wanted ${want}; in front: ${front()})`}`)
+  const ok = got === want && !seen && front()
+  say(`${ok ? 'PASS' : 'FAIL'} ${name}: opens ${got}${ok ? '' : ` (wanted ${want}; ${seen || 'its part in view or not asked'}; in front: ${front()})`}`)
   process.exit(ok ? 0 : 1)
 }
-if (what !== 'back') (console.error('page.mjs back | seed | listen | at'), process.exit(2))
+if (what === 'welcome') {
+  const name = process.argv[3]
+  let got = 'no page'
+  let ok = false
+  try {
+    await attach()
+    await until('the page drawn', `document.readyState === 'complete' && document.querySelector('[data-testid=welcome], .shell')`, 60_000)
+    await sleep(5000)
+    got = JSON.parse(await js(`JSON.stringify({ at: location.pathname + location.search + location.hash, welcome: [...document.querySelectorAll('[data-testid=welcome]')].some((e) => e.getClientRects().length) })`))
+    ok = got.welcome && got.at === '/' && front()
+  } catch (e) {
+    got = e.message.split('\n')[0]
+  }
+  say(`${ok ? 'PASS' : 'FAIL'} ${name}: ${JSON.stringify(got)}${ok ? '' : ` (wanted the welcome page at /; in front: ${front()})`}`)
+  process.exit(ok ? 0 : 1)
+}
+if (what !== 'back') (console.error('page.mjs back | seed | listen | open | at | welcome'), process.exit(2))
 await backButton()
 say(bad ? `${bad} not as wanted` : 'all as wanted')
 process.exit(bad ? 1 : 0)

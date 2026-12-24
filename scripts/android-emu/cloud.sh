@@ -9,7 +9,8 @@
 #           the exact-alarm grant withdrawn; on 17 again under the background audio hardening «enable» then «throw»
 #           (developer.android.com/about/versions/17/changes/bg-audio)
 #   restart the adhan and «منبّه السحور» after a restart of the phone alone (a part of audio), with what stood set
-#   tap     a tap on the adhan's own notification, on a day of Ramadan and on an ordinary day: the page it opens
+#   tap     a tap on the adhan's own notification, on a day of Ramadan and on an ordinary day: the page it opens; over a page
+#           already open; and the app given back by the system after such a tap, opened by its icon: the welcome again
 #   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 34, 35, 36, 37.0.
 # THE DATA: data/ is not in git (CLAUDE.md §7), so the app is built without the offline copy. No secret, no key of ours (a
 # debug build). A run starts from an empty machine, so nothing is ever deleted here.
@@ -239,21 +240,48 @@ w.writeframes(b''.join(struct.pack('<h',int(9000*math.sin(2*math.pi*440*i/22050)
 Y
 }
 # tapped <what> <the page wanted> <id:note:seconds:prayer> <seconds to wait> <the notification's title>
-tapped() {
+tapped() { # and, last, the part of the page that must be in view
   log "== $1"; plan "$3"; asleep; sleep "$4"; awake; sh_ cmd statusbar expand-notifications; sleep 4; pic "tap-shade-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"
   press "$5" || { verdict 1 "$1: the notification is there"; return; }
-  sleep 3; timeout 300 node "$HERE/page.mjs" at "$2" "$1" || BAD=1; pic "tap-page-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"; quiet_
+  sleep 3; timeout 300 node "$HERE/page.mjs" at "$2" "$1" "${6:-}" || BAD=1; pic "tap-page-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"
+  [ "${STAY:-}" ] || quiet_
+}
+# over <what> <id> <prayer> <the link the app stands open on> <a hash, or nothing> <the page wanted> [its part in view]: the
+# alarm's own broadcast reaches the app as it stands (the kept plan is the app's to rewrite while it is open)
+over() {
+  log "== $1"; awake; timeout 300 node "$HERE/page.mjs" open "$4" "$5" || { BAD=1; return; }
+  sh_ am broadcast -f 32 -n $ID/.adhan.AdhanReceiver -a $ID.adhan.ALARM --ei id "$2" --el at "$(now)000" --es file muslim-test-000000000000.wav --es title "T$2" --es body b --es ntitle "N$2" --es stop stop --es channel adhan --ef volume 0.2 --es prayer "$3" > /dev/null
+  sleep 6; sh_ cmd statusbar expand-notifications; sleep 4; pic "tap-over-shade-$2"
+  press "T$2" || { verdict 1 "$1: the notification is there"; return; }
+  sleep 3; timeout 300 node "$HERE/page.mjs" at "$6" "$1" "${7:-}" || BAD=1; pic "tap-over-page-$2"; quiet_
+}
+# The app opened by the notification, left, then ended by the system for its memory («am kill», which ends only what is in
+# the background; the adhan's own service holds it there until its tone is over): the icon opens it as at every launch
+givenback() {
+  local i how=$1
+  sh_ input keyevent HOME
+  for i in $(seq 40); do sh_ dumpsys activity services $ID | grep -q AdhanService || break; sleep 5; done
+  sleep 5; sh_ am kill $ID; sleep 4
+  [ -z "$(sh_ pidof $ID | tr -d '\r')" ] || { verdict 1 "$how: ended by the system"; return; }
+  if [ "$how" = icon ]; then sh_ am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -f 0x10200000 -n $ID/.MainActivity > /dev/null
+  else sh_ input keyevent KEYCODE_APP_SWITCH; sleep 4; pic tap-recents; sh_ input tap 540 1100; fi
+  sleep 5; timeout 300 node "$HERE/page.mjs" welcome "given back after the tap, opened from the $how" || BAD=1; pic "tap-given-back-$how"
 }
 tap() {
   tone; phone && inst "$APK" || return 1
   timeout 300 node "$HERE/page.mjs" seed || true
   sh_ settings put global auto_time 0; sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
   sh_ date -u 021514002027.00 > /dev/null; sleep 3; log "the phone's day: $(sh_ date | tr -d '\r') (8 Ramadan 1448 on the calendar)"
-  tapped "Ramadan, the Maghrib's adhan" /today/ramadan 50:0:60:maghrib 68 T50
+  local iftar='/today/ramadan?part=iftar' part='[data-testid=ramadan-iftar]'
+  tapped "Ramadan, the Maghrib's adhan" "$iftar" 50:0:60:maghrib 68 T50 "$part"
   tapped "Ramadan, the Isha's adhan" /today/times 51:0:60:isha 68 T51
   sh_ appops set $ID SCHEDULE_EXACT_ALARM deny; sleep 2
-  tapped "Ramadan, the grant withdrawn: the Maghrib's own notification" /today/ramadan 52:1:60:maghrib 170 N52
+  tapped "Ramadan, the grant withdrawn: the Maghrib's own notification" "$iftar" 52:1:60:maghrib 170 N52 "$part"
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
+  over "the Maghrib's adhan over the evening adhkar" 54 maghrib 'imuslim://today/adhkar?part=evening' '' "$iftar" "$part"
+  over "the Isha's adhan over «عن التطبيق»" 55 isha imuslim://quran about /today/times
+  STAY=1 tapped "Ramadan, the Maghrib's adhan, then the app left" "$iftar" 56:0:60:maghrib 68 T56 "$part"
+  givenback icon; givenback recents; quiet_
   sh_ date -u 030914002027.00 > /dev/null; sleep 3; log "the phone's day: $(sh_ date | tr -d '\r') (the day after the 29th of Ramadan)"
   tapped "the day that may be the Eid, the Maghrib's adhan" /today/times 53:0:60:maghrib 68 T53
   crashes
