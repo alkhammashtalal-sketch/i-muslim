@@ -96,7 +96,7 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
                 ) : state.phase === 'off' ? null : (
                   <Until n={state.daysLeft ?? 0} />
                 )}
-                {state.phase !== 'ramadan' && <p className="tp-rfirst">{fill(R.firstDay, { date: dateLong(state.ramadan.days[0], lang) })}</p>}
+                {state.phase !== 'ramadan' && state.phase !== 'off' && <p className="tp-rfirst">{fill(R.firstDay, { date: dateLong(state.ramadan.days[0], lang) })}</p>}
               </div>
               {import.meta.env.VITE_OCC_LANTERNS === 'on' && Lanterns && (
                 <Suspense fallback={null}>

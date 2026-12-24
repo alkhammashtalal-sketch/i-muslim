@@ -6,6 +6,7 @@
 // no card. Pure functions: worker/test/ramadan-0072.test.ts.
 import { hijriParts } from '../../../daily/hijri'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../daily/prayer'
+import { NO_EIDS, dayWord, ramadanDay, type Eids } from '../../../occasions/eid-rule'
 import { governingDay, type DayTimes, type SwitchAt } from '../../../occasions/engine'
 
 const DAY = 86_400_000
@@ -14,7 +15,8 @@ export const LIVE_MAX_MS = 8 * 3600_000
 
 export type Hijri = { day: number; month: number; year: number }
 /** 'off': in the month's days by the date, but the occasions engine does not show Ramadan (the server's kill switch,
- *  or the switch still waiting for the reading to end): no day, no countdown, no home card. */
+ *  or the switch still waiting for the reading to end): no day, no countdown, no home card. The same while nobody has said
+ *  whether a day is Ramadan's thirtieth or the Eid (ramadanShownState). */
 export type Phase = 'before' | 'shaban' | 'ramadan' | 'off'
 
 /** A civil day `n` days after `d`. */
@@ -79,11 +81,23 @@ export function ramadanState(today: Ymd, offset = 0): RamadanState | null {
  *  (occasions/engine.ts), whose «ramadan» is `shown` (on, and applied when it interrupts nothing). Its days run from
  *  switch to switch: with `switchAt` Maghrib (ينتظر المراجع الشرعي, relay/w1/topics/occasions.md §5) the eve's night is
  *  already day 1, and the last day ends at its Maghrib. Not shown yet on the eve: the day as it was (Sha'ban's
- *  countdown); still shown after the last Maghrib (a reading open): the last day as it was; shown off by the server: 'off'. */
-export function ramadanShownState(now: Date, timeZone: string, offset: number, shown: boolean, times: DayTimes | null, switchAt: SwitchAt = 'maghrib'): RamadanState | null {
-  const civil = ramadanState(ymdIn(now, timeZone), offset)
-  const gov = ramadanState(governingDay(now, timeZone, switchAt, times), offset)
+ *  countdown); still shown after the last Maghrib (a reading open): the last day as it was; shown off by the server: 'off'.
+ *  From the Maghrib of the calendar's twenty-ninth, with no Eid announced (`eids`, occasions/eid-rule.ts): 'off' too. The last
+ *  iftar is not said to be the last by a calculation: no countdown to the next Ramadan, and none to an iftar nobody may be
+ *  fasting for, until the Eid or the month's thirty is announced. */
+export function ramadanShownState(now: Date, timeZone: string, offset: number, shown: boolean, times: DayTimes | null, switchAt: SwitchAt = 'maghrib', eids: Eids = NO_EIDS): RamadanState | null {
+  const today = ymdIn(now, timeZone)
+  const day = governingDay(now, timeZone, switchAt, times)
+  const civil = ramadanState(today, offset)
+  const gov = ramadanState(day, offset)
   if (!civil || !gov) return civil ?? gov
+  for (const d of [day, today]) {
+    const w = dayWord(d, offset, eids)
+    const n = ramadanDay(d, eids.kingdom ?? offset)
+    if (!w || w.announced || w.h.month !== 10 || n < 1 || n > 30) continue
+    const last = ramadanState(addDays(d, -w.h.day), offset)
+    if (last?.phase === 'ramadan') return { ...last, today, phase: 'off', dayN: undefined }
+  }
   const inGov = gov.phase === 'ramadan'
   const inCivil = civil.phase === 'ramadan'
   // Outside the month by both: exactly as before the engine (Sha'ban's countdown by the civil day).

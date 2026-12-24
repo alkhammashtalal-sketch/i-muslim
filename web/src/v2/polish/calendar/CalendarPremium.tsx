@@ -22,6 +22,7 @@
 import { useLayoutEffect, useMemo, useRef, useState, type AnimationEvent, type CSSProperties } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
 import { hijriParts } from '../../../daily/hijri'
+import { civilOf, dayWord } from '../../../occasions/eid-rule'
 import type { CalendarView } from '../../daily/Calendar'
 import { eventsOfDate, sameDay, type CalDay } from '../../daily/calendar-model'
 import { AddDaySheet } from '../../daily/DeviceCalendarSheets'
@@ -345,6 +346,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
               date={sheetDay.date}
               today={today}
               fast={sheetDay.fast}
+              word={dayWord(civilOf(sheetDay.date), offset, eids, civilOf(today))}
               inRamadan={hijriParts(sheetDay.date, offset)?.month === 9}
               intended={intended.includes(keyOf(sheetDay.date))}
               fasts={myFasts}

@@ -20,6 +20,7 @@ import { loadPrayerChoices, prayerOptions, resolvePrayer } from '../store'
 import { TODAY } from '../strings-today'
 import { courtLine } from '../court-line'
 import { countdownAt, countdownSpan, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
+import { useEids } from '../../../occasions/eid-store'
 import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
 import { ramadanPageOf } from '../../occasions-art/ramadan-page'
 import { RAMADAN, type RamadanStrings } from './strings-ramadan'
@@ -91,8 +92,9 @@ export function RamadanPage() {
   const opts = useMemo(() => prayerOptions(prefs), [prefs])
   // occasions-148: the month as the occasions engine shows it (its kill switch, its Maghrib, never under a reading)
   const shown = useOccasion('ramadan')
+  const eids = useEids()
   const minute = Math.floor(now.getTime() / 60_000)
-  const state = useMemo(() => ramadanShownState(now, tz, offset, shown, timesAt(place, opts), switchHour('ramadan')), [todayKey, offset, shown, opts, minute]) // eslint-disable-line
+  const state = useMemo(() => ramadanShownState(now, tz, offset, shown, timesAt(place, opts), switchHour('ramadan'), eids), [todayKey, offset, shown, opts, eids, minute]) // eslint-disable-line
   const rows = useMemo(() => (place && state ? monthTable(place, state.ramadan.days, opts) : null), [place, state, opts])
   const countdown = place && state?.phase === 'ramadan' ? countdownAt(place, now, state.ramadan.days, opts) : null
   const y = state ? num(state.ramadan.year, lang) : ''
