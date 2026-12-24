@@ -57,7 +57,10 @@ export const SCREENS: Screen[] = [
   { name: 'starter', url: '/start/salah' },
   { name: 'lesson-tajweed', url: '/today/lesson/tajweed' },
   { name: 'lesson-prayer', url: '/today/lesson/prayer' },
-  { name: 'lesson-wudu', url: '/today/lesson/wudu' },
+  // the figure held still (the lesson's own `still`, its movement drawn once): on a machine with no graphics card each
+  // frame of the movement is seconds of the page's time, and no press is answered in its 6 s (51573848995: none of nine;
+  // 51572378105, the same lesson on a quicker machine: all of them). No check here is of the movement.
+  { name: 'lesson-wudu', url: '/today/lesson/wudu?still=1' },
 ]
 
 /** Findings that are not bugs to fix here: each with the reason (README of add-on 0072-add151). A finding matches when
@@ -105,6 +108,13 @@ export async function setup(page: Page, lang: string, font: 'md' | 'lg', failure
   await page.route('**/api/ask', (r) => r.fulfill({ json: { ...kaaba, answer_lang: lang } }))
   await page.route('**/api/explain', (r) => r.fulfill({ status: 404, json: { error: 'not_found' } }))
   await qudsiRoute(page)
+  // A language outside the 32 is not made by a press of its row (its first choice is a paid translation on the server): the
+  // Worker's own «none» and «capped» (worker/src/anylang/pack.ts, ui.ts), and the app stays in English.
+  await page.route(/\/api\/anylang\/(pack|ui)\?/, (r) => {
+    const q = new URL(r.request().url())
+    const lang = q.searchParams.get('lang')
+    return r.fulfill({ json: q.pathname.endsWith('/pack') ? { lang, status: 'none' } : { lang, version: 'none', part: 0, parts: 1, status: 'capped', strings: {} } })
+  })
   page.on('console', (m) => {
     if (m.type() !== 'error') return
     const t = m.text()
