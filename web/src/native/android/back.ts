@@ -2,10 +2,20 @@
 // Android app only. Capacitor's own handling goes back in the web view's history, and an ayah or a sheet does not add a
 // step there (Quran.tsx replaces the path), so it left the sura with its ayah open. Here, in order:
 //   - an open sheet (a <dialog>) closes, as Esc closes it: its own close handler updates the app (Sheet.tsx, V2Sheet);
-//   - on any page but the home page, the page before, or the home page when the app was opened on this one;
-//   - on the home page and the welcome page, the app goes to the background as Android apps do, kept as it is.
+//   - on the welcome page, the app goes to the background as Android apps do, kept as it is;
+//   - «حول» (the bar's About, a #about over the page under it): the page before, or that page when it is the first;
+//   - an answer, on the home page's address or on /ask («اسأل» in the premium design): the conversation is cleared, as
+//     its own «سؤال جديد» does, and the page under it shows (the home page, or the start screen of «اسأل»). App.tsx marks
+//     it on the shell (data-answer) in both designs and clears it on ANSWER_BACK; before 24 Dec this pressed the first
+//     design's button, which the premium header does not have. Before 10 Dec (Testers Community report) the app went to
+//     the background from an answer and from «حول»;
+//   - on the home page itself, the app goes to the background, with no question asked;
+//   - on any other page, the page before, or the home page when the app was opened on this one.
 import { App } from '@capacitor/app'
 import { navigate } from '../../quran/route'
+
+/** Asks App.tsx to clear the open conversation (its «سؤال جديد»). */
+export const ANSWER_BACK = 'muslim:answer-back'
 
 export function installAndroidBack(): () => void {
   const h = App.addListener('backButton', ({ canGoBack }) => {
@@ -16,8 +26,17 @@ export function installAndroidBack(): () => void {
       if (!ev.defaultPrevented) sheet.close()
       return
     }
-    const home = location.pathname === '/' || !!document.querySelector('.wl')
-    if (home) return void App.minimizeApp()
+    if (document.querySelector('.wl')) return void App.minimizeApp()
+    if (location.hash) {
+      if (canGoBack) return history.back()
+      // the first entry: replaced, not pushed, or the next back would open «حول» again without end
+      navigate(location.pathname, { replace: true })
+      window.dispatchEvent(new Event('hashchange'))
+      return
+    }
+    if (/^\/(ask\/?)?$/.test(location.pathname) && document.querySelector('.shell[data-answer]'))
+      return void window.dispatchEvent(new Event(ANSWER_BACK))
+    if (location.pathname === '/') return void App.minimizeApp()
     if (canGoBack) return history.back()
     navigate('/', { replace: true })
   })

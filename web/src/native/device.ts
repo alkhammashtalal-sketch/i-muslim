@@ -21,7 +21,7 @@ import type { OccasionPrefs } from './occasions'
 import { loadSoundPrefs, loadTimeSensitive, saveSoundPrefs, saveTimeSensitive, type SoundChoice } from './alert-sounds'
 import { prepareSounds, timeSensitiveSetting } from './alert-sounds-device'
 import type { AdhkarReminders, AdhkarTexts } from './bells'
-import { alertQueue, applyLocal, reschedule, type AlertPrefs, type ApplyResult } from './notify'
+import { alertQueue, applyLocal, reschedule, soundOf, type AlertPrefs, type ApplyResult } from './notify'
 import type { ExtraReminders } from './reminders'
 import type { PreAlert } from './pre-prayer'
 import { platform } from './platform'
@@ -114,8 +114,12 @@ type Ctx = Awaited<ReturnType<typeof ctxOf>>
 const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
   const a = ctx.sound.adhan
   if (ctx.platform === 'android') {
-    const { adhanItems, scheduleAdhan } = await import('./android/adhan-alarm')
-    await scheduleAdhan(adhanItems(plan, a.prefs, a.caps, ctx.sound.ready, ctx.lang, ctx.sound.choice), ctx.lang, a.prefs.volume)
+    const { adhanItems, scheduleAdhan, withGuards } = await import('./android/adhan-alarm')
+    // Each prayer also carries its own notification's channel for the native guard (fake-clock F4): the sound it rings
+    // with the service's caps off, which is the plan B the page itself uses without «Alarms & reminders».
+    const planB = { ...ctx.sound, adhan: { ...a, caps: { alarm: {} } } }
+    const items = withGuards(plan, adhanItems(plan, a.prefs, a.caps, ctx.sound.ready, ctx.lang, ctx.sound.choice), (x) => soundOf(x, 'android', planB, ctx.timeSensitive, ctx.lang).channelId)
+    await scheduleAdhan(items, ctx.lang, a.prefs.volume)
   } else if (ctx.platform === 'ios') {
     const { configureAdhanAlarm, configureAlarmItems } = await import('./adhan-alarm-ios')
     const { ADHAN_TEXT } = await import('./adhan-strings')

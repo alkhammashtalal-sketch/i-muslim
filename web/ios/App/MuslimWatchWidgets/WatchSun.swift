@@ -309,13 +309,7 @@ struct WatchNow {
     func spoken() -> String {
         guard let f = focus else { return model.labels.openApp ?? "" }
         if f.stage == .now { return "\(words.itsTime) \(f.time.name)" }
-        let fmt = DateComponentsFormatter()
-        fmt.unitsStyle = .full
-        fmt.allowedUnits = f.time.at - now >= 3_600_000 ? [.hour, .minute] : [.minute]
-        var cal = Calendar(identifier: .gregorian)
-        cal.locale = Locale(identifier: model.lang)
-        fmt.calendar = cal
-        let left = fmt.string(from: max(60, (f.time.at - now) / 1000)) ?? ""
+        let left = SpokenTime.afterWord(SpokenTime.words(minutes: max(1, Int((f.time.at - now) / 60_000)), lang: model.lang), lang: model.lang)
         let (before, after) = WatchSlice.around(model.labels.after)
         return "\(f.time.name)، \(before)\(left)\(after)".replacingOccurrences(of: "، ", with: model.rtl ? "، " : ", ")
     }

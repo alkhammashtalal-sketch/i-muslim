@@ -371,6 +371,15 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     // tables, MonthShareSheet, 24 December): it named two of them before, and the tables' are a third.
     expect(stringsValue(ar, 'NSPhotoLibraryAddUsageDescription')).toBe('يُستعمل فقط حين تختار حفظ صورة صنعتها في التطبيق، لتُضاف إلى صورك.')
     expect(stringsValue(en, 'NSPhotoLibraryAddUsageDescription')).toBe("Used only when you choose to save an image you made in the app, to add it to your Photos.")
+    // …and in every language the app localizes the text in, by its own words and with no closed list between brackets: the
+    // cards (a dhikr, an occasion, a new Muslim's step) are pictures too, and a list would leave them out.
+    const lprojs = fs.readdirSync(path.join(WEB, 'ios/App/App')).filter((d) => d.endsWith('.lproj') && d !== 'Base.lproj')
+    expect(lprojs.length).toBe(32)
+    for (const d of lprojs) {
+      const v = stringsValue(read(`ios/App/App/${d}/InfoPlist.strings`), 'NSPhotoLibraryAddUsageDescription')!
+      if (d !== 'en.lproj') expect(v, d).not.toBe(stringsValue(en, 'NSPhotoLibraryAddUsageDescription'))
+      expect(v, d).not.toMatch(/[(（]/)
+    }
     // The base Info.plist carries the English texts (the development region is en).
     const info = read('ios/App/App/Info.plist')
     for (const k of USAGE) {
@@ -442,8 +451,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const gradle = read('android/app/build.gradle')
     expect(gradle).toContain(`namespace = "${APP_ID}"`)
     expect(gradle).toContain(`applicationId "${APP_ID}"`)
-    expect(gradle).toMatch(/versionCode 9\n/)
-    expect(gradle).toContain('versionName "1.3.1"')
+    expect(gradle).toMatch(/versionCode 12\n/)
+    expect(gradle).toContain('versionName "1.4.0"')
     expect(read('android/app/src/main/res/values/strings.xml')).toContain('<string name="app_name">مسلم</string>')
     const manifest = read('android/app/src/main/AndroidManifest.xml')
     const perms = [...manifest.matchAll(/uses-permission android:name="android\.permission\.([A-Z_]+)"/g)].map((m) => m[1]).sort()

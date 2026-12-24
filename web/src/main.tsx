@@ -11,6 +11,7 @@ import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 import { loadPack } from './i18n/pack-load'
 import { isNative } from './native/platform'
+import { watchKeyboardViewport } from './components/keyboard-viewport'
 import { initialLang, initialWorld } from './settings'
 import { activateWorld } from './anylang/overlay'
 import { loadReadyUi, readyUi } from './anylang/ready-ui'
@@ -36,6 +37,10 @@ else
     () => performance.getEntriesByType('resource').forEach((e) => /\/assets\/lang-[^/]+\.js$/.test(e.name) && void fetch(e.name).catch(() => undefined)),
     { once: true },
   )
+
+// The status area keeps the page's own paper or sky while the keyboard is up (CLAUDE.md §8 «حتى لا يتكرر» 4;
+// components/keyboard-viewport.ts): the column follows the visual viewport, the document is never lifted under the clock.
+watchKeyboardViewport()
 
 const start = () =>
   createRoot(document.getElementById('root')!).render(

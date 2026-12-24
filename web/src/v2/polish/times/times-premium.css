@@ -560,6 +560,12 @@
   color: #1e3a6b;
   cursor: pointer;
 }
+.tp-mnav-tools {
+  display: flex;
+  justify-content: flex-end;
+  /* above the next month's arrow: at least 8 px between the two (rule 8) */
+  margin: 0 0 8px;
+}
 .tp-arrow svg {
   width: 16px;
   height: 16px;

@@ -94,7 +94,13 @@ export function footY(x: number): number | null {
   // the half from (s·387.5, 5) by (s·387.5, 72) and (s·250, 100) to (0, 100)
   const P = [s * FOOT_X, s * FOOT_X, s * 250, 0]
   const Q = [5, 72, FOOT_BOTTOM, FOOT_BOTTOM]
-  const at = (v: number[], t: number) => (1 - t) ** 3 * v[0] + 3 * (1 - t) ** 2 * t * v[1] + 3 * (1 - t) * t ** 2 * v[2] + t ** 3 * v[3]
+  // its very end is the path's own point: x hardly moves there (P's first two are one), so the search would turn a last
+  // digit into 1.6e-6 of y, as it did on Linux; and products, not «**», whose last digit differs between machines
+  if (Math.abs(x) === FOOT_X) return Q[0]
+  const at = (v: number[], t: number) => {
+    const u = 1 - t
+    return u * u * u * v[0] + 3 * u * u * t * v[1] + 3 * u * t * t * v[2] + t * t * t * v[3]
+  }
   let lo = 0
   let hi = 1
   for (let i = 0; i < 60; i++) {

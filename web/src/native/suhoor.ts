@@ -19,10 +19,12 @@ import { dayTimes, ymdIn, type AsrSchool, type LatLng, type Method, type PrayerO
 import { addDays } from './add-days'
 import { byComputation, totalOffset } from '../daily/hijri'
 import { fastDayYmd } from '../v2/daily/fasting-model'
-import { timeOf } from '../v2/daily/format'
+import { plural, timeOf } from '../v2/daily/format'
+import { TODAY } from '../v2/daily/strings-today'
 import { numberLocale } from '../i18n/digits'
 import { SUHOOR_TEXT } from './suhoor-strings'
 import type { Lang } from '../../../shared/api'
+import { langTag } from '../../../shared/langs'
 import { occasionOnDay, type OccasionConfig } from '../occasions/engine'
 import { dayWord, NO_EIDS, type Eids } from '../occasions/eid-rule'
 
@@ -186,15 +188,24 @@ export function snoozeUntil(now: number, fajr: number): number | null {
 /** A goal's alert is not set within two minutes of a suhoor alarm (as with a prayer's alarm). */
 export const clearOfSuhoor = (at: number, slots: readonly { at: number }[]) => !slots.some((s) => Math.abs(s.at - at) < SUHOOR_GOAL_APART_MS)
 
-/** «{d}»: the minutes before Fajr in the language's own words (Intl's unit), an hour and a half as minutes. */
+/** The unit as CLDR's root writes it («٤٥ min», «۲ h»), which Intl gives where the language has no word of its own. */
+const ROOT_UNIT = /(^|[^\p{L}])(h|hr|hrs|min|mins)([^\p{L}]|$)/u
+
+/** «{d}»: the minutes before Fajr in the language's own words, an hour and a half as minutes. Intl's long unit where
+ *  this engine has the language's words; the app's own (TODAY's «hours» and «minutes») where it has not: ICU carries
+ *  no time units for Central Kurdish and only some of Pashto's, and a web view without the language at all answers in
+ *  another one (DELIVERY-1.4 1.24, U4: «٤٥ min» in a Kurdish notification). */
 export function minutesText(min: number, lang: string): string {
-  const loc = numberLocale(lang)
+  const [unit, n] = min % 60 === 0 ? (['hour', min / 60] as const) : (['minute', min] as const)
+  const own = () => plural((TODAY[lang as Lang] ?? TODAY.en)[unit === 'hour' ? 'hours' : 'minutes'], n, lang as Lang)
   try {
-    if (min % 60 === 0) return new Intl.NumberFormat(loc, { style: 'unit', unit: 'hour', unitDisplay: 'long' }).format(min / 60)
-    return new Intl.NumberFormat(loc, { style: 'unit', unit: 'minute', unitDisplay: 'long' }).format(min)
-  } catch {
-    return String(min)
-  }
+    const f = new Intl.NumberFormat(numberLocale(lang), { style: 'unit', unit, unitDisplay: 'long' })
+    // English also speaks for the languages of the any-language layer (numberLocale), whose tag is another's on purpose
+    const spoken = f.resolvedOptions().locale.split('-')[0]
+    const wanted = langTag(lang).split('-')[0]
+    const s = f.format(n)
+    return (lang !== 'en' && spoken !== wanted) || ROOT_UNIT.test(s) ? own() : s
+  } catch { return own() }
 }
 
 export const suhoorText = (lang: string) => SUHOOR_TEXT[lang] ?? SUHOOR_TEXT.ar
