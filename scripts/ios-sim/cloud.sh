@@ -6,7 +6,9 @@
 #           (scripts/ios-uitest/ask-tabbar-140, twelve cases: three screens, Arabic and English, two text sizes)
 #   shots   screens of the app at a moment, a page and a language: LIST, one shot a line or between «;»:
 #           «<name> <hh:mm> <path> <lang> [day, 2026-12-24]»
-# cloud.sh build | cloud.sh kb | cloud.sh shots. APP: the checkout of the code under test. OUT: what is uploaded.
+#   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
+#           the unit suite refuses pictures drawn from other code), for a person to look at and commit
+# cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
 # WORK: the simulator tests' own build, not uploaded. A run starts from an empty machine, so nothing is ever deleted here.
 # THE DATA: data/processed is not in git (CLAUDE.md §7), so the app is built without the offline copy, as in ios-duo.yml:
 # a check that needs it (server down, a year without an update) stays on the Mac. No signing, no secret, no archive.
@@ -115,7 +117,19 @@ shots() {
   [ $n -gt 0 ]
 }
 
-case "${1:-}" in build | kb | shots) ;; *) echo "cloud.sh build | kb | shots" >&2; exit 2 ;; esac
+looks() {
+  { date; git -C "$APP" log --oneline -1; uname -m; "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --version; } > "$RES" 2>&1
+  { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
+  (cd "$APP/web" && npx tsc -b && npx vite build) > "$OUT/web.log" 2>&1 || { echo "web build failed" >> "$RES"; tail -40 "$OUT/web.log"; return 1; }
+  (cd "$APP/web" && exec npx vite preview --port 4190 --strictPort) > "$OUT/preview.log" 2>&1 &
+  local n=0
+  until curl -sf http://localhost:4190/ > /dev/null; do n=$((n + 1)); [ $n -gt 60 ] && { echo "no preview" >> "$RES"; return 1; }; sleep 1; done
+  (cd "$APP/web" && BASE_URL=http://localhost:4190 npx tsx scripts/looks-pictures.ts) > "$OUT/looks.log" 2>&1 || { echo "the drawing failed" >> "$RES"; tail -40 "$OUT/looks.log"; return 1; }
+  mkdir -p "$OUT/looks"; cp "$APP"/web/public/looks/*.webp "$APP/web/src/v2/home/builder/pictures.json" "$OUT/looks/"
+  { node "$APP/web/scripts/looks-pictures-hash.mjs" --check; git -C "$APP" status --short -- web; git -C "$APP" diff --stat -- web; } >> "$RES" 2>&1
+}
+
+case "${1:-}" in build | kb | shots | looks) ;; *) echo "cloud.sh build | kb | shots | looks" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"

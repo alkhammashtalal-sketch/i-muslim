@@ -18,7 +18,7 @@ on:
       check:
         description: 'which check'
         type: choice
-        options: [kb, shots]
+        options: [kb, shots, looks]
         default: kb
       ref:
         description: 'the branch or commit under test'
@@ -77,6 +77,8 @@ jobs:
       - name: Xcode 26.2, as on the project's Mac
         run: sudo xcode-select -s /Applications/Xcode_26.2.app/Contents/Developer && xcodebuild -version
       - name: Build
+        # the ready looks' pictures are drawn from the web build alone, in Chrome
+        if: ${{ inputs.check != 'looks' }}
         run: bash ci/scripts/ios-sim/cloud.sh build
       - name: Check
         run: bash ci/scripts/ios-sim/cloud.sh "$CHECK"
