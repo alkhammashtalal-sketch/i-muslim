@@ -513,12 +513,33 @@ for (const lang of ['ar', 'fr', 'ur', 'ta', 'de'])
     await asPhone(page, { os: 'android', alarm: 'inexact' })
     await open(page, lang, '/today/ramadan', '16:30')
     const found: string[] = []
+    // the month's table moves sideways in a frame of its own at any size (ramadan.css .rm-scroll, a region that takes the
+    // focus), so its columns past the edge are not «off the screen»: looked at on their own instead, each cell whole in its
+    // column, and the last column wholly in sight once the frame is moved to its end
+    const monthTable = () =>
+      page.evaluate(() => {
+        const out: string[] = []
+        for (const box of document.querySelectorAll<HTMLElement>('.rm-scroll')) {
+          if (!/^(auto|scroll)$/.test(getComputedStyle(box).overflowX) || box.tabIndex !== 0) out.push('the table’s frame does not move sideways by touch and by keyboard')
+          for (const cell of box.querySelectorAll<HTMLElement>('th, td')) if (cell.scrollWidth > cell.clientWidth + 1) out.push(`cut in its cell «${cell.textContent}»`)
+          const rtl = getComputedStyle(box).direction === 'rtl'
+          box.scrollLeft = rtl ? -box.scrollWidth : box.scrollWidth
+          const b = box.getBoundingClientRect()
+          const r = box.querySelector('thead th:last-child')!.getBoundingClientRect()
+          if (r.left < b.left - 1 || r.right > b.right + 1) out.push(`the last column is not reached ${Math.round(r.left)}..${Math.round(r.right)} in ${Math.round(b.left)}..${Math.round(b.right)}`)
+          box.scrollLeft = 0
+        }
+        return out
+      })
     const look = async (name: string) => {
       await page.evaluate(() => document.fonts.ready)
       for (const width of [390, 320]) {
         await page.setViewportSize({ width, height: 844 })
         await page.waitForTimeout(200)
+        for (const f of await monthTable()) found.push(`${name} ${width}: ${f}`)
+        await page.evaluate(() => document.querySelectorAll('.rm-scroll').forEach((e) => e.setAttribute('aria-hidden', 'true')))
         for (const f of await page.evaluate(check)) found.push(`${name} ${width}: ${f}`)
+        await page.evaluate(() => document.querySelectorAll('.rm-scroll').forEach((e) => e.removeAttribute('aria-hidden')))
         await noSideScroll(page)
         await shot(page, `200-${lang}-${name}-${width}`, name.startsWith('page'))
       }
