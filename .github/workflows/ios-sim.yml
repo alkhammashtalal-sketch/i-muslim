@@ -1,7 +1,8 @@
 # The iPhone simulator's checks on GitHub's Mac (QUEUE 24 Dec 2026 14:12), so they wait neither for the project's one Mac
 # nor for the morning. The image macos-15 (arm64; github.com/actions/runner-images,
 # images/macos/macos-15-arm64-Readme.md, image 20261215) has the project's own Xcode, 26.2 (17C52), with iOS 18.5 and the
-# iPhone SE, and iOS 26.2 with the iPhone 17 Pro Max; it is free on a public repository's standard runners.
+# iPhone SE, and iOS 26.2 with the iPhone 17 Pro Max; it is free on a public repository's standard runners. macos-15-intel
+# is the same image on x64, for the hours GitHub has no arm64 Mac to give (run 51627167314, never acquired).
 # The app is built without data/ (not in git, CLAUDE.md §7), as in ios-duo.yml; no signing, no secret, no archive, and
 # nothing from data/ in the artifact. The steps: scripts/ios-sim/cloud.sh.
 #   gh workflow run ios-sim.yml --ref ios-sim-1224 -f ref=<branch> -f check=kb -f flags=premium
@@ -36,6 +37,11 @@ on:
         description: "iOS-26-2, iOS-18-5; empty: the check's own"
         type: string
         default: ''
+      runner:
+        description: 'the Mac: arm64, or x64 when GitHub has no arm64 to give'
+        type: choice
+        options: [macos-15, macos-15-intel]
+        default: macos-15
       list:
         description: 'for shots: «name hh:mm path lang [day]», between «;»'
         type: string
@@ -44,7 +50,7 @@ permissions:
   contents: read
 jobs:
   sim:
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
     timeout-minutes: 120
     env:
       APP: ${{ github.workspace }}/app

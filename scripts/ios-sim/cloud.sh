@@ -20,7 +20,7 @@ sim() { xcrun simctl "$@"; }
 
 build() {
   export VITE_SKY_TEST=1 RELEASE_FLAGS=${RELEASE_FLAGS:-store}
-  { date; git -C "$APP" log --oneline -1; xcodebuild -version | tr '\n' ' '; echo; echo "flags: $RELEASE_FLAGS"; } > "$RES"
+  { date; git -C "$APP" log --oneline -1; xcodebuild -version | tr '\n' ' '; uname -m; echo "flags: $RELEASE_FLAGS"; } > "$RES"
   # a branch from before the one file of switches (web/release-flags.json)
   if [ ! -f "$APP/web/release-flags.ts" ] && [ "$RELEASE_FLAGS" = premium ]; then
     for f in ASK CALENDAR EMPTY G1 GOALS LESSONS LIBRARY MOSQUES NEWMUSLIM QIBLA RECITERS SETTINGS TASBIH TIMES; do export "VITE_POLISH_$f=on"; done
@@ -29,7 +29,7 @@ build() {
   # npm run build:native without the steps that read data/ (they skip here) and without the offline copy
   (cd "$APP/web" && npx tsc -b && npx vite build --mode native) > "$OUT/web.log" 2>&1 || { echo "web build failed" >> "$RES"; tail -40 "$OUT/web.log"; return 1; }
   (cd "$APP/web" && npx cap sync ios && git checkout -- ios/App/CapApp-SPM/Package.swift) > "$OUT/cap.log" 2>&1 || { echo "cap sync failed" >> "$RES"; tail -40 "$OUT/cap.log"; return 1; }
-  bash "$APP/web/scripts/ios-build.sh" sim ARCHS=arm64 ONLY_ACTIVE_ARCH=YES > "$OUT/xcode.log" 2>&1 || { echo "ios build failed" >> "$RES"; grep -E 'error:|BUILD' "$OUT/xcode.log" | sort -u | tail -40; return 1; }
+  bash "$APP/web/scripts/ios-build.sh" sim "ARCHS=$(uname -m)" ONLY_ACTIVE_ARCH=YES > "$OUT/xcode.log" 2>&1 || { echo "ios build failed" >> "$RES"; grep -E 'error:|BUILD' "$OUT/xcode.log" | sort -u | tail -40; return 1; }
   git -C "$APP" status --short >> "$RES"
   echo "built" >> "$RES"
 }
