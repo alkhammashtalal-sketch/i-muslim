@@ -1,6 +1,7 @@
 // The browser specs of one gate run (.github/workflows/gate-web.yml), one path a line:
 //   node scripts/gate-specs.mjs <dev|preview> <store|premium>
 //   node scripts/gate-specs.mjs data <store|premium>
+//   node scripts/gate-specs.mjs shard <store|premium> <i> <n>
 // dev or preview: by the spec's own header, «vite preview» in it (its first 40 lines) or not, as the gate always did.
 // store or premium: a spec whose header gives its build a switch (VITE_POLISH_TIMES=on npx vite build …) runs where
 // web/release-flags.json has that switch on. On the store's build it waited a minute for a screen that is not there and
@@ -9,6 +10,7 @@
 // switch goes on for the store, its specs join the store's run by themselves.
 // data: the run's specs that skip themselves whole for want of files outside git (data/processed above all; GitHub never
 // has them): green there says nothing about them, so the gate names them and the Mac runs them.
+// shard: Playwright's arguments for job i of n (shardOf).
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -43,10 +45,25 @@ export const needsData = (file) => /^test\.skip\((?:!HAVE\w*|!HAS_\w+|!have|!her
 
 export const specs = () => fs.readdirSync(path.join(WEB, 'e2e')).filter((f) => f.endsWith('.spec.ts')).sort()
 
+/** Playwright's arguments for job i of n, every test in one job and only one. The premium specs are the phone's alone.
+ *  In the store's run an eighth of the jobs take the desktop's tests (most specs skip there: run 51572378105) and the
+ *  rest the phone's. */
+export function shardOf(set, i, n) {
+  if (!(Number.isInteger(i) && Number.isInteger(n) && i >= 1 && i <= n)) throw new Error(`gate-specs.mjs: shard ${i} of ${n}`)
+  const desktop = set === 'premium' ? 0 : Math.floor(n / 8)
+  if (set !== 'premium' && !desktop) return `--shard=${i}/${n}`
+  const phone = n - desktop
+  return i <= phone ? `--project=mobile --shard=${i}/${phone}` : `--project=desktop --shard=${i - phone}/${desktop}`
+}
+
 if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
-  const [kind, set] = process.argv.slice(2)
+  const [kind, set, i, n] = process.argv.slice(2)
+  if (kind === 'shard' && ['store', 'premium'].includes(set)) {
+    console.log(shardOf(set, Number(i), Number(n)))
+    process.exit(0)
+  }
   if (!['dev', 'preview', 'data'].includes(kind) || !['store', 'premium'].includes(set)) {
-    console.error('gate-specs.mjs <dev|preview|data> <store|premium>')
+    console.error('gate-specs.mjs <dev|preview|data> <store|premium> | shard <store|premium> <i> <n>')
     process.exit(2)
   }
   for (const f of specs()) {

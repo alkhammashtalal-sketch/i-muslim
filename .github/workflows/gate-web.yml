@@ -69,7 +69,9 @@ jobs:
   # Shards of up to 350 minutes (GitHub's limit is 6 hours a job): a spec file stays in one shard, and the
   # lessons' specs take some 8 minutes a language, so shards 1 and 4 ran past 90 (run 46186222488) and 180 minutes
   # (run 46267668948). Sixteen since 24 Dec: two of the eight still ran to the limit (run 50798036129). 16 + 2 jobs stay
-  # under the Free plan's 20 concurrent jobs.
+  # under the Free plan's 20 concurrent jobs. Playwright's own split put the phone's tests in the first eight and the
+  # desktop's, skipped by most specs, in the last eight: the first ran past three hours while the last ended in minutes
+  # (run 51572378105). So the phone's take fourteen shards and the desktop's two.
   playwright:
     runs-on: ubuntu-latest
     timeout-minutes: 350
@@ -95,16 +97,15 @@ jobs:
           DEVS=$(node scripts/gate-specs.mjs dev $RELEASE_FLAGS)
           # an empty list would run every file there is
           if [ -z "$DEVS" ]; then echo "no spec of this kind in this run"; exit 0; fi
-          # the premium specs are the phone's: without the desktop's half every shard has its share
-          [ "$RELEASE_FLAGS" = premium ] && ONLY=--project=mobile || ONLY=
+          PART=$(node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort &) ; sleep 8
-          BASE_URL=http://localhost:8802 npx playwright test $DEVS $ONLY --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8802 npx playwright test $DEVS $PART --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
       - name: Specs on vite preview of the build
         run: |
           cd web
           PREV=$(node scripts/gate-specs.mjs preview $RELEASE_FLAGS)
           if [ -z "$PREV" ]; then echo "no spec of this kind in this run"; exit 0; fi
-          [ "$RELEASE_FLAGS" = premium ] && ONLY=--project=mobile || ONLY=
+          PART=$(node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
           # the premium specs compare with the store's screens (OLD_URL) and tell their half of polish-g1 and adhkar-focus
@@ -113,7 +114,7 @@ jobs:
             (npx vite preview --outDir dist-store --port 8805 --strictPort &) ; sleep 4
             export OLD_URL=http://localhost:8805 POLISH_G1=1 ADHKAR_FOCUS=1
           fi
-          BASE_URL=http://localhost:8804 npx playwright test $PREV $ONLY --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8804 npx playwright test $PREV $PART --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:

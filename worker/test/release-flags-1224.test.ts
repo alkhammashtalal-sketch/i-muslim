@@ -61,6 +61,14 @@ describe('applyReleaseFlags, trialOf', () => {
 })
 
 describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
+  it('every test is in one job and only one: the phone’s and the desktop’s in the store’s run, the phone’s alone in the premium one', () => {
+    const shard = (set: string, i: number, n: number) => execFileSync('node', ['scripts/gate-specs.mjs', 'shard', set, String(i), String(n)], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).trim()
+    const all = (set: string, n: number) => Array.from({ length: n }, (_, k) => shard(set, k + 1, n))
+    const parts = (project: string, of: number) => Array.from({ length: of }, (_, k) => `--project=${project} --shard=${k + 1}/${of}`)
+    expect(all('store', 16)).toEqual([...parts('mobile', 14), ...parts('desktop', 2)])
+    expect(all('premium', 4)).toEqual(parts('mobile', 4))
+    expect(all('store', 4)).toEqual(['--shard=1/4', '--shard=2/4', '--shard=3/4', '--shard=4/4'])
+  })
   const run = (kind: string, set: string) => execFileSync('node', ['scripts/gate-specs.mjs', kind, set], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).trim().split('\n')
   const lists = { store: [...run('dev', 'store'), ...run('preview', 'store')], premium: [...run('dev', 'premium'), ...run('preview', 'premium')] }
   const all = fs.readdirSync(path.join(ROOT, 'web/e2e')).filter((f) => f.endsWith('.spec.ts')).map((f) => `e2e/${f}`)
@@ -102,6 +110,8 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     expect(gate).toContain('node scripts/gate-specs.mjs dev $RELEASE_FLAGS')
     expect(gate).toContain('node scripts/gate-specs.mjs preview $RELEASE_FLAGS')
     expect(gate).toContain('node scripts/gate-specs.mjs data $RELEASE_FLAGS')
+    expect(gate).toContain('node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }}')
+    expect(gate).not.toMatch(/playwright test \$(DEVS|PREV) (?!\$PART)/)
     expect(gate).toMatch(/POLISH_G1=1 ADHKAR_FOCUS=1/)
     // an empty list is never given to Playwright, which would run every file
     expect(gate.match(/if \[ -z "\$(?:DEVS|PREV)" \]; then .*exit 0; fi/g)).toHaveLength(2)
