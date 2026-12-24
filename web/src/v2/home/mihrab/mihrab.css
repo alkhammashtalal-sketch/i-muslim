@@ -353,6 +353,25 @@
   margin-top: 4px !important;
   opacity: 0.95;
 }
+/* by day (sunrise to Maghrib) the small lines over the sky in the navy and the light halo of the prayers' names on the path
+ * (sunpath.ts THEMES lab, halo): white there was 2.1:1 on the date and 3.8:1 on the city (the council, 24 December, item 11).
+ * The day and the month, large, and everything by night stay white. */
+.mh-hero-in[data-phase='day'] .mh-city,
+.mh-hero-in[data-phase='day'] .mh-gdate {
+  font-weight: 600;
+  opacity: 1;
+  color: #10306a;
+  text-shadow:
+    0 0 1.5px #fff,
+    0 0 3px rgba(255, 255, 255, 0.95),
+    0 0 7px rgba(255, 255, 255, 0.85),
+    0 0 14px rgba(255, 255, 255, 0.75),
+    0 0 22px rgba(255, 255, 255, 0.6);
+}
+.mh-hero-in[data-sky='maghrib'] .mh-city,
+.mh-hero-in[data-sky='maghrib'] .mh-gdate {
+  color: #1c2747;
+}
 
 
 /* ---- the band with the golden Kaaba (§2.6). Add-on 0072-add265 §4 (Talal, 30 November: «احذف الأنبوب الذهبي … الشريط
