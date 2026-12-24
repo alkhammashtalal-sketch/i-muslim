@@ -318,7 +318,7 @@ describe('the words and the moon', () => {
 
   it('the lines in every built language, the next prayer’s with its two places', async () => {
     const { OCC_ART } = await import('../../web/src/v2/occasions-art/strings')
-    for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) for (const k of ['look', 'lookHint', 'nextLine', 'suhoorIftar', 'allTimes', 'greetMeaning'] as const) expect(OCC_ART[lang][k], `${lang} ${k}`).toBeTruthy()
+    for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) for (const k of ['look', 'lookHint', 'nextLine', 'suhoorIftar', 'allTimes', 'greetMeaning', 'eidGuidance'] as const) expect(OCC_ART[lang][k], `${lang} ${k}`).toBeTruthy()
     for (const lang of PACK_LANGS) {
       const f = path.join(ROOT, `web/src/i18n/packs/${lang}.json`)
       if (!fs.existsSync(f)) continue

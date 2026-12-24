@@ -36,6 +36,13 @@
   background: radial-gradient(rgba(255, 205, 110, 0.75), rgba(255, 190, 90, 0.28) 38%, rgba(255, 190, 90, 0) 68%);
   opacity: var(--lit, 0.5);
 }
+/* behind the middle of an Eid's star, lower on its chain than a lamp's flame */
+.oa[data-set^='eid'] .oa-glow {
+  bottom: 24.3%;
+}
+.oa[data-set^='eid'] .oa-hang[data-at='outer'] .oa-glow {
+  bottom: 20%;
+}
 .oa.is-night {
   --lit: 0.8;
 }
@@ -115,7 +122,8 @@
 .oa-gold i {
   position: absolute;
   opacity: 0;
-  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cpath d='M0-10Q0 0 10 0Q0 0 0 10Q0 0-10 0Q0 0 0-10Z' fill='%23ffe9a8' stroke='%23ffe9a8' stroke-width='.8'/%3E%3C/svg%3E") center / contain no-repeat;
+  border-radius: 50%;
+  background: #ffe2a0;
   animation: oa-fall 3s ease-in both;
 }
 @keyframes oa-life {

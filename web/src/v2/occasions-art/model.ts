@@ -32,10 +32,12 @@ export const SETS: Record<ArtSet, { inner: ArtKey; outer: ArtKey }> = {
 export const ART: Record<ArtKey, { w: number; h: number; outline: readonly (readonly [number, number, number])[] }> = {
   lamp2: { w: 180, h: 662, outline: [[0, 0.09, 0.13], [0.08, 0.37, 0.09], [0.36, 0.42, 0.4], [0.41, 0.95, 0.5], [0.94, 1, 0.14]] },
   lamp3: { w: 180, h: 548, outline: [[0, 0.09, 0.13], [0.08, 0.6, 0.05], [0.58, 1, 0.5]] },
-  fitr1: { w: 240, h: 511, outline: [[0, 0.09, 0.09], [0.08, 0.41, 0.04], [0.39, 0.54, 0.22], [0.52, 0.92, 0.5], [0.9, 1, 0.1]] },
-  fitr2: { w: 180, h: 477, outline: [[0, 0.09, 0.11], [0.08, 0.59, 0.09], [0.57, 0.93, 0.5], [0.92, 1, 0.09]] },
-  adha1: { w: 240, h: 507, outline: [[0, 0.09, 0.09], [0.08, 0.38, 0.04], [0.36, 0.54, 0.3], [0.52, 0.96, 0.5], [0.95, 1, 0.05]] },
-  adha2: { w: 180, h: 478, outline: [[0, 0.09, 0.11], [0.08, 0.56, 0.05], [0.54, 0.96, 0.5], [0.95, 1, 0.05]] },
+  // the two Eids' stars as the council asked for them (24 December): no flower on the chain and no drop, which made them a
+  // tree's baubles; the middle gold, and the Adha's in lapis
+  fitr1: { w: 240, h: 481, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.57, 0.12], [0.56, 0.97, 0.5], [0.96, 1, 0.12]] },
+  fitr2: { w: 180, h: 448, outline: [[0, 0.08, 0.11], [0.07, 0.58, 0.05], [0.56, 0.65, 0.11], [0.63, 0.97, 0.5], [0.96, 1, 0.14]] },
+  adha1: { w: 240, h: 477, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.61, 0.31], [0.6, 0.93, 0.5], [0.92, 1, 0.31]] },
+  adha2: { w: 180, h: 447, outline: [[0, 0.08, 0.11], [0.07, 0.61, 0.05], [0.59, 0.69, 0.31], [0.67, 0.93, 0.5], [0.92, 1, 0.38]] },
 }
 
 export type Rect = { x0: number; y0: number; x1: number; y1: number }
@@ -148,7 +150,8 @@ export function moonPath(day: number, cx: number, cy: number, r: number): string
 }
 export const moonLit = (day: number) => (1 - Math.cos((2 * Math.PI * (day - 0.5)) / 29.53)) / 2
 
-/** One spark of the Eid's gold (film.html: 44 of them, five seconds): where it starts, how far it falls, when. */
+/** One spark of the Eid's gold (film.html: 44 of them, five seconds): where it starts, how far it falls, when; `s` its
+ *  radius. A round grain of gold, 1 to 2.5 (the council, 24 December: the four-pointed star is the sign of the AI tools now). */
 export type Spark = { x: number; y: number; dx: number; dy: number; s: number; delay: number; dur: number }
 export const GLITTER_MS = 5000
 /** The sparks, the same each time, in the arch's opening: each falls straight down its own column and ends `gap` before
@@ -161,7 +164,7 @@ export function sparks(edge: (x: number) => number, keep: readonly Rect[], gap: 
   for (let i = 0; i < n * 3 && out.length < n; i++) {
     const x = 55 + rnd() * 320
     const y = edge(x) + 9
-    const s = 3.3 + rnd() * 4.9
+    const s = 1 + rnd() * 1.5
     const dx = (rnd() - 0.5) * 14
     const fall = (50 + rnd() * 50) * 3
     const delay = rnd() * 1900
