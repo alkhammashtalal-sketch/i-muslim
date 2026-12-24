@@ -1,7 +1,8 @@
 // «حبر»'s first screens on the screen itself (all-pages-1224.md; design-system-ink.md §4), in Chrome on a build with the
 // switches on: the times, the month, the adhkar's home on both of its choices, a list, a situation and the reading mode; the
 // khatma, the goals, «المسلم الجديد» and a step of it, the choice of a prayer, and a step of the prayer, the wudu and the Hajj;
-// the tasbih, the calendar, and the library on both of its tabs.
+// the tasbih, the calendar, and the library on both of its tabs; «رمضان» in the month and before it, a season's page, an Eid's and
+// Friday's, and «الخط والحجم».
 //   1 every text and every name for a screen reader that «مزخرف» shows is in «حبر», compared by the machine on the same
 //     screen at the same moment (no list of strings here), in Arabic, English, German and Urdu, by day and by night;
 //   2 the contrast of every text on what is really painted under it (the page shot without its letters): 4.5 and over;
@@ -34,6 +35,9 @@ test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true }
 test.setTimeout(900_000)
 
 const AT = { day: '2026-12-15T13:05:00+03:00', night: '2026-12-15T21:38:00+03:00' } as const
+/** The hours of «رمضان»'s own: before an iftar and after it, on the eighth of 1448; and a morning and a night of Sha'ban. */
+const RAMADAN = { day: '2027-02-15T16:06:00+03:00', night: '2027-02-15T21:01:00+03:00' } as const
+const SHABAN = { day: '2027-01-25T10:00:00+03:00', night: '2027-01-25T21:00:00+03:00' } as const
 const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'gps', country: 'SA' }
 const NEW_MUSLIM = { 'imuslim.newmuslim.v1': { steps: ['shahada'], plan: { on: true, paused: false, day: 4, seen: [1, 2, 3] }, q: {} } }
 /** Suras of two reciters on the phone, a third in the favourites, the download of the rest held. */
@@ -106,6 +110,12 @@ const SCREENS = [
   { key: 'answer', route: '/ask', on: '#q', ask: 'answer' },
   { key: 'referral', route: '/ask', on: '#q', ask: 'referral' },
   { key: 'abstain', route: '/ask', on: '#q', ask: 'abstain' },
+  { key: 'ramadan', route: '/today/ramadan', on: '.ri .ri-table', time: RAMADAN },
+  { key: 'shaban', route: '/today/ramadan', on: '.ri .ri-table', time: SHABAN },
+  { key: 'season', route: '/today/reminder/ashura', on: '.oi .tool-text' },
+  { key: 'eid', route: '/today/reminder/eidFitr', on: '.oi .tool-text' },
+  { key: 'friday', route: '/today/reminder/friday', on: '.oi .tool-text' },
+  { key: 'display', route: '/quran/display', on: '.di .rdd-panel' },
 ] as const
 type Screen = {
   key: string
@@ -116,6 +126,8 @@ type Screen = {
   press?: string
   /** A question asked once the page is up, and the kind of reply it gets (REPLIES). */
   ask?: keyof typeof REPLIES
+  /** Its own day and night, where the page is about a time of the year. */
+  time?: Readonly<Record<keyof typeof AT, string>>
 }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
@@ -148,7 +160,7 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: safe, bottom, left: 0, right: 0 } } as never)
   await page.emulateMedia({ reducedMotion: moves ? 'no-preference' : 'reduce' })
-  await page.clock.setFixedTime(new Date(AT[at]))
+  await page.clock.setFixedTime(new Date((x.time ?? AT)[at]))
   if (!seeds) {
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
@@ -225,8 +237,9 @@ const words = (page: Page, but = 'none') =>
 
 /** What the council of 24 Dec 2026 put elsewhere in «حبر» (its second list), by the ornate page's own elements: the plan's pause and its
  *  new start, at the end of its days (item 21; test 29), a month with no day fasted (11), a situation's dots, «١ من ١٢» in
- *  their place (14; test 28); and the app's own name over each reply, which the board of the answer has not (answer.png). */
-const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who'
+ *  their place (14; test 28); and the app's own name over each reply, which the board of the answer has not (answer.png). And the
+ *  hours in Ramadan's table, there without «ص/م», which their columns say (compared one by one in ink-b6b-1224.test.ts). */
+const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who, [data-testid="ramadan-table"] [data-k]'
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0
