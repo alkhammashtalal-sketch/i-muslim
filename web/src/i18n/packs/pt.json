@@ -185,7 +185,8 @@
    "web/src/verify/strings.ts#VERIFY/manual",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan",
-   "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT/suggest.1"
+   "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT/suggest.1",
+   "web/src/native/widget-iftar.ts#IFTAR_WIDGET/name"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2112,6 +2113,12 @@
   "todayAfter": "Hoje após o ajuste: {date}",
   "appliesTo": "Aplica-se ao calendário, ao Ramadan, ao alarme do suhur e aos widgets.",
   "globalNote": "Com um ajuste geral após o anúncio da Suprema Corte: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Iftar",
+  "desc": "O tempo restante até o iftar nos dias de jejum.",
+  "at": "Iftar às {time}",
+  "next": "Próximo jejum"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Ablução",

@@ -2048,6 +2048,12 @@
   "appliesTo": "Umiiral sa kalendaryo, Ramaḍān, alarma sa suhoor at mga widget.",
   "globalNote": "Kasama ang pangkalahatang pagsasaayos pagkatapos ng anunsiyo ng Korte Suprema: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Ifṭār",
+  "desc": "Ang natitirang oras hanggang ifṭār sa mga araw ng pag-aayuno.",
+  "at": "Ifṭār {time}",
+  "next": "Susunod na pag-aayuno"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Wuḍū'",
   "quran": "Qur'ān",

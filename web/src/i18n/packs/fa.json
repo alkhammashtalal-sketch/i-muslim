@@ -1941,6 +1941,12 @@
   "appliesTo": "بر تقویم، رمضان، هشدار سحری و ابزارک‌ها اعمال می‌شود.",
   "globalNote": "همراه با تنظیم عمومی پس از اعلام دیوان عالی: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "افطار",
+  "desc": "زمان باقی‌مانده تا افطار در روزهای روزه.",
+  "at": "افطار {time}",
+  "next": "روزهٔ بعدی"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "وضو",
   "quran": "قرآن",

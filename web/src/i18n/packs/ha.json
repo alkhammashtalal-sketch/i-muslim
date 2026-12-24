@@ -2006,6 +2006,12 @@
   "appliesTo": "Yana aiki a kan kalanda, Ramadan, ƙararrawar sahur da widget.",
   "globalNote": "Tare da daidaitawa ta gaba ɗaya bayan sanarwar Kotun Ƙoli: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Buɗa baki",
+  "desc": "Lokacin da ya rage zuwa buɗa baki a kwanakin azumi.",
+  "at": "Buɗa baki {time}",
+  "next": "Azumi na gaba"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Alwala",
   "quran": "Alƙur'ani",

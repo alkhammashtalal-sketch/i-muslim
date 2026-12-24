@@ -2028,6 +2028,12 @@
   "appliesTo": "O kan kalẹnda, Ramadan, itaniji saari ati awọn widget.",
   "globalNote": "Pẹlu atunṣe gbogbogbo lẹyin ikede Ile-ẹjọ Giga julọ: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Ìṣínu",
+  "desc": "Àkókò tó kù títí di ìṣínu ní àwọn ọjọ́ awẹ.",
+  "at": "Ìṣínu {time}",
+  "next": "Awẹ tó kàn"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Aluwala",
   "quran": "Al-Kuraani",

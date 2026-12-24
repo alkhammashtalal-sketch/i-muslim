@@ -1950,6 +1950,12 @@
   "appliesTo": "நாட்காட்டி, ரமளான், ஸஹர் அலாரம், விட்ஜெட்டுகளுக்குப் பொருந்தும்.",
   "globalNote": "உச்ச நீதிமன்ற அறிவிப்புக்குப் பிறகான பொதுச் சரிசெய்தலுடன்: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "இஃப்தார்",
+  "desc": "நோன்பு நாட்களில் இஃப்தார் வரை மீதமுள்ள நேரம்.",
+  "at": "இஃப்தார் {time}",
+  "next": "அடுத்த நோன்பு"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "உளூ",
   "quran": "குர்ஆன்",
