@@ -10,6 +10,7 @@ import { Sheet } from '../../../components/Sheet'
 import { ymdIn, type DayTimes } from '../../../daily/prayer'
 import { langMeta, useI18n } from '../../../i18n'
 import { isNative } from '../../../native/platform'
+import { InStyle } from '../../in-style'
 import { toBlob } from '../../reading/share-image'
 import { storeMark } from '../../reading/store-mark'
 import { useReadingStrings } from '../../reading/ui'
@@ -32,6 +33,9 @@ const SIX = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const sati
 // B12 (relay/w1/topics/times-premium.md item 3): the premium table, in a build with VITE_POLISH_TIMES=on only; off, the
 // literal null, the branch is dead code and its chunk is not in the build. It draws this page's own rows and words.
 const MonthPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/MonthPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; times/ink/addendum.md 4): the same rows in the reader's other style, in a
+// build with VITE_THEME_INK=on beside it; off, null as above.
+const MonthInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../../theme/times/MonthInk')) : null
 
 /** What the premium table (polish/times/MonthPremium.tsx) draws: this page's own rows, titles and handlers. */
 export type MonthView = {
@@ -127,28 +131,29 @@ export function MonthPage() {
       {image && <MonthShareSheet open={shareOpen} onClose={() => setShareOpen(false)} input={image} fileBase={`prayer-times-${y}-${String(m).padStart(2, '0')}`} />}
     </>
   )
-  if (MonthPremium)
-    return (
+  if (MonthPremium) {
+    const v: MonthView = {
+      rows,
+      hasPlace: !!place,
+      title,
+      hijriTitle,
+      placeLine,
+      shift,
+      setShift,
+      isToday,
+      hijriAt: (r) => hijriAt(r, offset),
+      tz,
+      openPlace: () => setPlaceSheet(true),
+      share: !isNative() && rows ? () => setShareOpen(true) : null,
+      sheets,
+    }
+    const ornate = (
       <Suspense fallback={null}>
-        <MonthPremium
-          v={{
-            rows,
-            hasPlace: !!place,
-            title,
-            hijriTitle,
-            placeLine,
-            shift,
-            setShift,
-            isToday,
-            hijriAt: (r) => hijriAt(r, offset),
-            tz,
-            openPlace: () => setPlaceSheet(true),
-            share: !isNative() && rows ? () => setShareOpen(true) : null,
-            sheets,
-          }}
-        />
+        <MonthPremium v={v} />
       </Suspense>
     )
+    return MonthInk ? <InStyle ink={<MonthInk v={v} />} ornate={ornate} /> : ornate
+  }
 
   return (
     <Screen title={M.title}>

@@ -1,0 +1,146 @@
+// «مواقيت الشهر» in «حبر» (times/ink/ink-4-month.png and addendum.md 4; all-pages-1224.md §5: the divider under the title,
+// opened on today), read only in a build with VITE_THEME_INK=on and only when the reader's style is «حبر». It draws the
+// month page's own rows (MonthPage.tsx MonthView, from month-model.ts monthRows) with its own words, as the ornate table
+// does (MonthPremium.tsx); nothing is computed here.
+//   - the month's name between the previous and the next, the Hijri months it spans, the place and the method;
+//   - the table: the day's number over its weekday (Friday in the text gold), the Hijri day (the first of a month named, in
+//     the text gold), and the six times without «ص/م», the column saying which (times-format.ts); today's row on the light
+//     surface with a gold line at its start; a language whose heads are longer than the screen moves the table sideways,
+//     its days staying in place;
+//   - «شارك الجدول» in the head, wherever the page offers it.
+import { useEffect, useRef, useState } from 'react'
+import { langMeta, useI18n } from '../../i18n'
+import { gregorianText, hijriWritten, num } from '../../v2/daily/format'
+import type { MonthView } from '../../v2/daily/month/MonthPage'
+import { civilNoon, type MonthRow } from '../../v2/daily/month/month-model'
+import { MONTH } from '../../v2/daily/month/strings-month'
+import { RAMADAN } from '../../v2/daily/ramadan/strings-ramadan'
+import { Privacy } from '../../v2/daily/Screen'
+import { TODAY } from '../../v2/daily/strings-today'
+import { bareTime } from '../../v2/polish/times/times-format'
+import { InkButton, InkDivider, InkIconButton, InkPage } from '../kit'
+import { TIMES_FRAMES } from './frames'
+import './times-ink.css'
+
+const SIX = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
+
+const Arrow = ({ d }: { d: string }) => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+    <path d={d} />
+  </svg>
+)
+const RIGHT = 'M9 5l7 7-7 7'
+const LEFT = 'M15 5l-7 7 7 7'
+
+export default function MonthInk({ v }: { v: MonthView }) {
+  const { lang } = useI18n()
+  const M = MONTH[lang]
+  const s = TODAY[lang]
+  const R = RAMADAN[lang]
+  const rtl = langMeta(lang).dir === 'rtl'
+  const todayRef = useRef<HTMLTableRowElement>(null)
+  // today's row in view once, when the month opens on it (as MonthPage.tsx: by its day's cell, which stays in place)
+  useEffect(() => {
+    if (v.shift === 0) todayRef.current?.querySelector('th')?.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'auto' })
+  }, [!!v.rows])
+  // the days' column held in place only where the table is wider than the screen
+  const box = useRef<HTMLDivElement>(null)
+  const [wide, setWide] = useState(false)
+  useEffect(() => {
+    const el = box.current
+    if (!el || typeof ResizeObserver !== 'function') return
+    const ro = new ResizeObserver(() => setWide(el.scrollWidth > el.clientWidth + 1))
+    ro.observe(el)
+    if (el.firstElementChild) ro.observe(el.firstElementChild)
+    return () => ro.disconnect()
+  }, [!!v.rows])
+  const weekday = (r: MonthRow) => gregorianText(civilNoon(r.day), lang, { weekday: 'short' }, 'UTC')
+  const hijriCell = (r: MonthRow) => {
+    if (!r.hijri) return null
+    const at = v.hijriAt(r)
+    return r.hijri.day === 1 ? <span className="mi-first">{hijriWritten(at, lang, { day: 'numeric', month: lang === 'ar' ? 'long' : 'short' }, 'UTC')}</span> : hijriWritten(at, lang, { day: 'numeric' }, 'UTC')
+  }
+  return (
+    <InkPage
+      title={M.title}
+      testId="month-ink"
+      className="ti mi"
+      frames={TIMES_FRAMES}
+      end={
+        v.share && (
+          <InkIconButton label={M.share} onClick={v.share} testId="month-share">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M12 15V4M7.5 8.5L12 4l4.5 4.5" />
+              <path d="M5 12.5V19a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-6.5" />
+            </svg>
+          </InkIconButton>
+        )
+      }
+    >
+      <InkDivider />
+      <div className="mi-nav" data-testid="month-head">
+        {/* the previous month at the start side: the arrow points back, the way the reading came */}
+        <InkIconButton label={M.prev} onClick={() => v.setShift(v.shift - 1)} testId="month-prev">
+          <Arrow d={rtl ? RIGHT : LEFT} />
+        </InkIconButton>
+        <h2 className="mi-title">{v.title}</h2>
+        <InkIconButton label={M.next} onClick={() => v.setShift(v.shift + 1)} testId="month-next">
+          <Arrow d={rtl ? LEFT : RIGHT} />
+        </InkIconButton>
+      </div>
+      <div className="mi-sub">
+        {v.hijriTitle && <p data-testid="month-hijri">{v.hijriTitle}</p>}
+        <p>{v.placeLine}</p>
+      </div>
+      {v.shift !== 0 && (
+        <InkButton kind="line" className="mi-this" onClick={() => v.setShift(0)} testId="month-this">
+          {M.thisMonth}
+        </InkButton>
+      )}
+      {!v.hasPlace || !v.rows ? (
+        <div className="ti-none">
+          <p>{s.setCity}</p>
+          <InkButton onClick={v.openPlace}>{s.placeTitle}</InkButton>
+        </div>
+      ) : (
+        <div ref={box} className="mi-scroll" data-wide={wide ? '' : undefined} tabIndex={wide ? 0 : undefined} role="region" aria-label={v.title}>
+          <table className="mi-table" data-testid="month-table">
+            <thead>
+              <tr>
+                <th scope="col">{R.colDay}</th>
+                <th scope="col">{M.colHijri}</th>
+                {SIX.map((k) => (
+                  <th scope="col" key={k}>
+                    {s.prayers[k]}
+                  </th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {v.rows.map((r) => {
+                const on = v.isToday(r)
+                return (
+                  <tr key={r.day.d} ref={on ? todayRef : undefined} className={on ? 'is-today' : undefined} aria-current={on ? 'date' : undefined} data-day={r.day.d}>
+                    <th scope="row">
+                      <b>{num(r.day.d, lang)}</b>
+                      <i className={r.weekday === 5 ? 'is-friday' : undefined}>{weekday(r)}</i>
+                    </th>
+                    <td className="mi-hijri">{hijriCell(r)}</td>
+                    {SIX.map((k) => (
+                      <td key={k} data-k={k}>
+                        {bareTime(r[k], lang, v.tz)}
+                      </td>
+                    ))}
+                  </tr>
+                )
+              })}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {v.rows && <p className="ti-note">{R.tableNote}</p>}
+      <Privacy>{s.privacyTimes}</Privacy>
+      {v.sheets}
+    </InkPage>
+  )
+}

@@ -1,0 +1,498 @@
+/* «مواقيت الصلاة» and «مواقيت الشهر» in «حبر» (all-pages-1224/screens/times.png and times-night.png; times/ink/ink-4-month.png
+ * and their code, models_tmi.py under pages.py): what is these screens' own over the kit (theme/kit/kit.css), read with
+ * them alone. Names of the text in rem; the names of prayers in Markazi for the Arabic letter, in Plex, a little smaller,
+ * for the others. The daily screens' own pieces shown here (the sources' row, rule 11's box, a prompt) lose their card. */
+
+/* ---------- The head's words ---------- */
+.ti-place {
+  position: relative;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 6px;
+  /* between the two corners, whose vines come in 100 at this height */
+  max-width: 54%;
+  min-height: 44px;
+  margin: 0 auto;
+  padding: 0 4px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.ti-place > svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  stroke: var(--muted);
+}
+.ti-city {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.ti-auto {
+  font-size: 0.84375rem;
+  color: var(--muted);
+}
+.ti-date {
+  /* between the vines: 62 come in on each side at this height */
+  max-width: 68%;
+  margin: -4px auto 0;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+/* each date whole on its line: a longer language breaks between the two, never inside one */
+.ti-date bdi {
+  display: inline-block;
+}
+.ti-next p {
+  margin: 0;
+}
+.ti-next .ti-next-k {
+  margin-top: 6px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.ti-next .ti-next-n {
+  font-family: var(--font-display);
+  font-size: 3.125rem;
+  font-weight: 600;
+  line-height: 1.12;
+}
+.ti-next .ti-next-t {
+  margin-top: 2px;
+  padding: 0 24px;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.ti-next-t b {
+  font-weight: 500;
+  color: var(--text);
+  white-space: nowrap;
+}
+.ti-star {
+  fill: var(--muted);
+  vertical-align: 0.12em;
+}
+.ti-none {
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  padding: 18px 48px 8px;
+}
+.ti-none p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+.ti-none svg {
+  width: 18px;
+  height: 18px;
+}
+/* the letters that are not Arabic: Plex, at the same presence */
+[dir='ltr'] .ti-city {
+  font-family: var(--font-ui);
+  font-size: 1.25rem;
+}
+[dir='ltr'] .ti-next .ti-next-n {
+  font-family: var(--font-ui);
+  font-size: 2.5rem;
+  line-height: 1.3;
+}
+
+/* ---------- The six rows ---------- */
+.ti-rows {
+  margin-top: 18px;
+}
+.ti-row {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0 8px;
+  min-height: 54px;
+  box-sizing: border-box;
+  padding: 2px 0;
+  border-bottom: 1px solid var(--hair);
+}
+/* by night the current prayer has its gold line at the start side, 12 outside the words (times-night.png) */
+.ik-page[data-light='night'] .ti-row.is-current::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  inset-inline-start: -12px;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--gold);
+}
+.ti-row-text {
+  flex: 1;
+  min-width: 0;
+}
+.ti-row-n {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 8px;
+}
+.ti-row-w {
+  font-family: var(--font-display);
+  font-size: 1.4375rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+[dir='ltr'] .ti-row-w {
+  font-family: var(--font-ui);
+  font-size: 1.125rem;
+  line-height: 1.35;
+}
+.ti-rows .dt-sunan {
+  display: block;
+  margin-top: 0;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.ti-rows .dt-sunan-fard,
+.ti-rows .dt-sunan-side {
+  color: var(--muted);
+}
+.ti-rows .dt-sunan-sep {
+  font-size: 0.5625rem;
+  vertical-align: 0.12em;
+}
+.ti-row-at {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.ti-row-until {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--gold-dark);
+  white-space: nowrap;
+}
+/* 44 to the finger; the bell's drawing at the row's own end, as the board */
+.ti-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.ti-ic svg {
+  stroke-width: 1.5;
+  opacity: 0.8;
+}
+.ti-ic.is-on {
+  color: var(--text);
+}
+.ti-ic.is-on svg {
+  opacity: 1;
+}
+.ti-bell {
+  margin-inline-end: -8px;
+}
+/* the whole row rings its bell; the adhan's own button stands over it */
+.ti-bell::after {
+  content: '';
+  position: absolute;
+  inset: 0 -12px;
+}
+.ti-adhan {
+  position: relative;
+  z-index: 1;
+}
+
+/* ---------- Under the rows ---------- */
+.ti-now {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.ti-now p {
+  margin: 0;
+  text-wrap: pretty;
+}
+.ti-now .ti-now-line {
+  padding: 14px 0 4px;
+  font-weight: 500;
+  text-wrap: balance;
+}
+.ti-now .ti-now-sub {
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+.ti-now .ti-now-forbidden {
+  color: var(--gold-dark);
+}
+.ti-now > :last-child:not(details) {
+  padding-bottom: 14px;
+}
+/* rule 11's question: a row that opens, its box between the same hairlines, no card */
+.ti .dt-differ {
+  margin-top: 10px;
+  border-top: 1px solid var(--hair);
+  font-size: 0.875rem;
+}
+.ti .dt-differ summary {
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  list-style: none;
+}
+.ti .dt-differ summary::-webkit-details-marker {
+  display: none;
+}
+.ti .dt-differ summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: -4px 5px 0;
+  border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.ti .dt-differ[open] summary::after {
+  margin-top: 4px;
+  transform: rotate(-135deg);
+}
+.ti .dt-differ .nc-khilaf {
+  padding: 0 0 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+/* the sources of the sunnahs' counts: a row like the others */
+.ti .dt-source {
+  min-height: 52px;
+  margin: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.ti .ti-rows + .dt-source {
+  border-top: 0;
+}
+.ti .dt-source-ic,
+.ti .dt-source > svg {
+  color: var(--muted);
+}
+.ti .dt-source-text b {
+  font-weight: 500;
+}
+.ti-note {
+  margin: 10px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.ti-note p {
+  margin: 0;
+}
+.ti-note .text-link {
+  color: var(--muted);
+}
+.ti .dt-lock-countdown {
+  margin-top: 16px;
+}
+/* a prompt of the daily screens (another city, a permission): between hairlines */
+.ti .dt-card {
+  margin: 14px 0 0;
+  padding: 14px 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ti .dt-privacy {
+  align-items: center;
+  margin-top: 22px;
+  padding: 0;
+}
+.ti .dt-privacy > span {
+  display: grid;
+  padding: 0;
+}
+.ti .dt-privacy p {
+  font-size: 0.8125rem;
+}
+.ti-orn {
+  width: 162px;
+  margin: 30px auto 0;
+}
+/* the forbidden times' sheet: its rows between hairlines on the sheet's own ground */
+.ti-forbidden .dt-card {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ti-forbidden .dt-card > h2 {
+  display: none;
+}
+
+/* ---------- «مواقيت الشهر» ---------- */
+.mi-nav {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  margin: 0 -10px;
+}
+.mi-nav .ik-ib {
+  color: var(--muted);
+}
+.mi-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+}
+[dir='ltr'] .mi-title {
+  font-family: var(--font-ui);
+  font-size: 1.5rem;
+}
+.mi-sub {
+  margin: 2px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+  text-wrap: balance;
+}
+.mi-sub p {
+  margin: 0;
+}
+.mi-this {
+  align-self: center;
+  margin-top: 12px;
+}
+/* 14 from the screen's sides, as the board: eight columns stand whole on a phone */
+.mi-scroll {
+  margin: 14px calc(14px - var(--ik-side)) 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.mi-scroll::-webkit-scrollbar {
+  display: none;
+}
+.mi-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+.mi-table th,
+.mi-table td {
+  padding: 0 3px;
+  border-bottom: 1px solid var(--hair);
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: center;
+  white-space: nowrap;
+}
+.mi-table thead th {
+  width: 12.2%;
+  padding-bottom: 8px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.mi-table thead th:first-child {
+  width: 17%;
+}
+.mi-table thead th:nth-child(2) {
+  width: 9.4%;
+}
+.mi-table tr > :first-child {
+  position: relative;
+  padding-inline: 6px 4px;
+  text-align: start;
+}
+.mi-table tbody tr > * {
+  height: 46px;
+}
+.mi-table tbody b {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+.mi-table tbody i {
+  display: block;
+  font-style: normal;
+  line-height: 1.35;
+  color: var(--muted);
+}
+.mi-table tbody i.is-friday {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.mi-table .mi-hijri {
+  color: var(--muted);
+}
+.mi-first {
+  display: block;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--gold-dark);
+  white-space: normal;
+}
+.mi-table .is-today > * {
+  background: var(--surface);
+}
+.mi-table .is-today > *,
+.mi-table .is-today b {
+  font-weight: 600;
+}
+.mi-table .is-today .mi-hijri {
+  color: var(--text);
+}
+.mi-table .is-today > :first-child::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-start: 0;
+  width: 2px;
+  background: var(--gold);
+}
+/* wider than the screen: the days stay, the times move under them */
+.mi-scroll[data-wide] tr > :first-child {
+  position: sticky;
+  z-index: 1;
+  inset-inline-start: 0;
+  background: var(--bg);
+}
+.mi-scroll[data-wide] .is-today > :first-child {
+  background: linear-gradient(var(--surface), var(--surface)), var(--bg);
+}
+@media (forced-colors: active) {
+  .ti-ic.is-on {
+    border: 1px solid ButtonText;
+  }
+  .mi-table .is-today > * {
+    border-bottom: 2px solid Highlight;
+  }
+}

@@ -1,0 +1,21 @@
+// A screen in the reader's style, «مزخرف» or «حبر» (relay/w1/topics/design-system-ink.md; all-pages-1224.md), used only in
+// a build with VITE_THEME_INK=on: the screen keeps its state, its handlers and its ornate drawing as they are, and gives
+// this the two drawings of the same state. Which one shows is the root's own mark (data-style, theme/ink-runtime.ts), so
+// a choice in the settings turns the open screen at once, and with «مزخرف» the ornate drawing is what is on the page, with
+// nothing round it. In the screen's file, the two lines each screen has:
+//   const TimesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/times/TimesInk')) : null
+//   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
+// (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
+import { Suspense, useSyncExternalStore, type ReactNode } from 'react'
+
+const isInk = () => document.documentElement.dataset.style === 'ink'
+function subscribe(f: () => void) {
+  const mo = new MutationObserver(f)
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style'] })
+  return () => mo.disconnect()
+}
+
+export function InStyle({ ink, ornate }: { ink: ReactNode; ornate: ReactNode }) {
+  // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does
+  return useSyncExternalStore(subscribe, isInk, isInk) ? <Suspense fallback={<div className="dt-screen" />}>{ink}</Suspense> : ornate
+}

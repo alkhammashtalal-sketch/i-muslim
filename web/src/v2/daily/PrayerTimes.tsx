@@ -19,6 +19,7 @@ import { forbiddenQuotes, shownQuote, type Quote } from './fatwas'
 import { duration, fill, hijriWritten, gregorianText, num, timeOf } from './format'
 import { IcBook, IcChevron, IcPin } from './icons'
 import { Privacy, Screen } from './Screen'
+import { InStyle } from '../in-style'
 import { MonthEntryRow } from './month/month-lazy'
 import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
@@ -56,6 +57,9 @@ const JourneyCard = lazy(() => import('../journey/JourneyCard'))
 // Vite writes the value at build time, so off this is the literal null, the branch below is dead code and the premium
 // chunk is not in the build. The premium view draws this component's own state, times and handlers (TimesView).
 const TimesPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../polish/times/TimesPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; the board times.png of all-pages-1224): the same state in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const TimesInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../theme/times/TimesInk')) : null
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
@@ -313,14 +317,15 @@ export function PrayerTimes() {
     </>
   )
 
-  if (TimesPremium)
-    return (
+  if (TimesPremium) {
+    const v: TimesView = { place, placeName, state, now, t, tz, friday, choices, prefs, setSheet, isCurrentRow, bells, push, toggleBell, bellMsg, adhanOf, anyAdhan, playing, playAdhan, sheets }
+    const ornate = (
       <Suspense fallback={null}>
-        <TimesPremium
-          v={{ place, placeName, state, now, t, tz, friday, choices, prefs, setSheet, isCurrentRow, bells, push, toggleBell, bellMsg, adhanOf, anyAdhan, playing, playAdhan, sheets }}
-        />
+        <TimesPremium v={v} />
       </Suspense>
     )
+    return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
+  }
 
   return (
     <Screen title={s.timesTitle}>
