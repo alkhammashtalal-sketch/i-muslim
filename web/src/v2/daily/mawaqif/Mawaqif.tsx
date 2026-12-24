@@ -23,6 +23,7 @@ import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { DhikrSay } from './DhikrSay'
 import { DhikrVirtue, TimesPanel, timesOf, useNotes, type TimeKey } from '../adhkar/Virtue'
+import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
 
 /** The virtue's and the time's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279 batch 2). */
@@ -42,15 +43,21 @@ import './mawaqif.css'
  *  branch is dead code, and the page is as it was. */
 const SitPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/SituationPremium').then((m) => ({ default: m.SituationFrame }))) : null
 
+/** The same page in «حبر» (theme/adhkar/SituationInk.tsx; v2/in-style.tsx), beside it in a build with VITE_THEME_INK=on
+ *  only; in any other build, null. */
+const SitInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/SituationInk')) : null
+
 /** The situation page's frame: the daily screens' (Screen), or the premium one. */
 function SitFrame({ sit, children }: { sit: Situation; children: ReactNode }) {
   const { lang } = useI18n()
-  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium)
-    return (
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium) {
+    const ornate = (
       <Suspense fallback={<div className="dt-screen" />}>
         <SitPremium sit={sit}>{children}</SitPremium>
       </Suspense>
     )
+    return SitInk ? <InStyle ink={<SitInk sit={sit}>{children}</SitInk>} ornate={ornate} /> : ornate
+  }
   return <Screen title={sit.name[lang]}>{children}</Screen>
 }
 

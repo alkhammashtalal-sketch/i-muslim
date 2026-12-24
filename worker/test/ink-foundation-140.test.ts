@@ -214,8 +214,9 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     // (v2/polish/settings/SettingsPremium.tsx: the same block, and its two rows' words for the search)
     // main.tsx's TEST build (VITE_SKY_TEST, the simulator's shots) the sixth
     // then the screens drawn in «حبر» (theme/<screen>/), one way each, from the screen's own file beside its ornate chunk
-    // (v2/in-style.tsx): the times (v2/daily/PrayerTimes.tsx) and the month (v2/daily/month/MonthPage.tsx)
-    const screens = 2
+    // (v2/in-style.tsx): the times (v2/daily/PrayerTimes.tsx), the month (v2/daily/month/MonthPage.tsx), the adhkar's
+    // reading mode, home and lists (v2/daily/adhkar/Adhkar.tsx) and a situation (v2/daily/mawaqif/Mawaqif.tsx)
+    const screens = 6
     expect(ways).toBe(6 + screens)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)
