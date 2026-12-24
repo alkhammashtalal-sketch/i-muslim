@@ -34,7 +34,7 @@ import { CardsSheet } from '../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../cards/MakeCardsButton'
 import { hadithDeck } from '../cards/decks'
 import type { Deck } from '../cards/model'
-import { ArtFrame } from '../ornament/ArtKit'
+import { ArtFrame, UNBOXED } from '../ornament/ArtKit'
 
 // A row's direction from the served languages' data, so Persian, Pashto, Uyghur and Kurdish read right to left too
 // (reply 0033-add2 §2: their HadeethEnc rows).
@@ -299,7 +299,7 @@ export function HadithPage({ id }: { id: string }) {
   }
 
   const matn = (
-    <div className={`hd-frame${weak ? ' is-weak' : ''}`}>
+    <div className={`hd-frame${weak ? ' is-weak' : ''}`} style={import.meta.env.VITE_ART_KIT === 'on' && !weak ? UNBOXED : undefined}>
       {split.intro && (
         <p className="hd-intro" lang="ar" dir="rtl">
           {split.intro}

@@ -1,11 +1,14 @@
-// Clear pictures, a standing check (relay/w1/topics/all-pages-1224.md §2, Talal 24 Dec 2026 12:03: «حتى لو مثلا يحتاج
-// التحسين ممكن بس زيادة بيكسلز يكون أكثر وضوحا»): the illumination's pictures and the app's two grounds have 2.5 of their
-// own pixels or more for each point they are drawn at, on a page 440 wide (the largest iPhone, 3 pixels a point). The
-// sizes are read where they are written: ornament/geometry.ts, ornament.css, and every rule that lays a ground.
+// Clear pictures, the numbers written in the source (relay/w1/topics/all-pages-1224.md §2, Talal 24 Dec 2026 12:03: «حتى لو
+// مثلا يحتاج التحسين ممكن بس زيادة بيكسلز يكون أكثر وضوحا»): the illumination's pictures and the app's two grounds are
+// written with 2.5 of their own pixels or more for each point, on a page 440 wide (the largest iPhone, 3 pixels a point),
+// read where they are written: the files themselves, ornament/geometry.ts, ornament.css, and every rule that lays a ground.
+// THIS TEST SEES NO PAGE: a rule elsewhere, a transform, a wider parent or another file sent in a picture's place passes
+// here. What a page really draws is measured in the browser by web/e2e/art-kit-1224.spec.ts (fails under 2, logs under
+// 2.5), with the pieces' file and pictures cut and delayed.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { ART, heightAt, RING_HOLE, starPath } from '../../web/src/v2/ornament/geometry'
+import { ART, HEAD_BOX, heightAt, IN_RING, RING_HOLE, ringRoom, starPath } from '../../web/src/v2/ornament/geometry'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SRC = path.join(ROOT, 'web/src')
@@ -29,7 +32,7 @@ function webpSize(p: string): [number, number] {
 /** The two grounds and the widest tile each may be laid at. */
 const GROUNDS = { '/art/lapis3x.webp': 384, '/art/paper3x.webp': 320 } as const
 
-describe('the illumination’s pictures (web/src/v2/ornament)', () => {
+describe('the illumination’s pictures, as written (web/src/v2/ornament)', () => {
   it('each file has the pixels written for it, and every raster in the folder is written', () => {
     for (const a of Object.values(ART)) expect(webpSize(a.file), a.file).toEqual([...a.px])
     const inFolder = fs.readdirSync(path.join(SRC, 'v2/ornament/art')).map((f) => `web/src/v2/ornament/art/${f}`)
@@ -51,15 +54,16 @@ describe('the illumination’s pictures (web/src/v2/ornament)', () => {
       // the picture's own ratio, within a point
       expect(Math.abs(h - heightAt('corner', w))).toBeLessThanOrEqual(1)
     }
-    expect(css).toMatch(new RegExp(`\\.ilm-head-box \\{[^}]*max-width: ${ART.headpiece.pt}px`))
+    expect(HEAD_BOX.maxWidth).toBe(ART.headpiece.pt)
+    expect(ringRoom(ART.ring.pt)).toMatchObject({ width: ART.ring.pt, maxWidth: '100%' })
     // no ground or picture of its own beside the five pieces'
     expect(css).not.toMatch(/url\(/)
   })
   it('a ring is never asked for wider than its picture’s own size', () => {
     for (const f of FILES.filter((x) => x.endsWith('.tsx')))
       for (const m of fs.readFileSync(f, 'utf8').matchAll(/<ArtRing size=\{(\d+)\}/g)) expect(+m[1], path.relative(ROOT, f)).toBeLessThanOrEqual(ART.ring.pt)
-    // the tasbih's count (212) sits inside the ring's hole
-    expect(RING_HOLE * ART.ring.pt).toBeGreaterThan(212)
+    // the tasbih's count sits inside the ring's hole
+    expect(RING_HOLE).toBeGreaterThan(parseFloat(String(IN_RING.width)) / 100)
   })
   it('the star is sixteen points of one closed line, inside its box', () => {
     const n = (starPath(47, 0.79).match(/-?\d+\.\d+/g) ?? []).map(Number)
@@ -103,17 +107,49 @@ describe('the app’s two grounds (lapis3x, paper3x)', () => {
 })
 
 describe('the switch (VITE_ART_KIT)', () => {
-  it('off unless on: only ArtKit.tsx reads the pieces, lazily, and every page asks the switch where it draws one', () => {
+  const kit = read('web/src/v2/ornament/ArtKit.tsx')
+  const css = read('web/src/v2/ornament/ornament.css').replace(/\/\*[\s\S]*?\*\//g, '')
+  it('off unless on: only ArtKit.tsx reads the pieces, on demand, and every page asks the switch where it draws one', () => {
     const gate = "import.meta.env.VITE_ART_KIT === 'on'"
     for (const f of FILES.filter((x) => /\.tsx?$/.test(x) && !x.includes(`${path.sep}ornament${path.sep}`))) {
       const s = fs.readFileSync(f, 'utf8')
       const where = path.relative(ROOT, f)
       expect(s, where).not.toMatch(/from '[^']*ornament\/(?!ArtKit')/)
       for (const m of s.matchAll(/<Art(?:Divider|Headpiece|Frame|Ring|Star)\b/g)) expect(s.slice(Math.max(0, m.index - 160), m.index), `${where} at ${m.index}`).toContain(gate)
+      // what a page sets on its own boxes for a piece, the same
+      for (const m of s.matchAll(/(?<!import [^\n]*)\b(?:UNBOXED|IN_RING)\b/g)) expect(s.slice(Math.max(0, m.index - 80), m.index), `${where} at ${m.index}`).toContain(gate)
     }
-    const kit = read('web/src/v2/ornament/ArtKit.tsx')
-    expect([...kit.matchAll(/import\('\.\/index'\)/g)]).toHaveLength(5)
-    for (const l of kit.split('\n').filter((x) => x.includes("import('./index')"))) expect(l).toContain(`= ${gate} ? lazy(`)
+    expect([...kit.matchAll(/=> import\('\.\/index'\)/g)]).toHaveLength(1)
+    expect(kit).toContain(`const load = ${gate} ? () => import('./index') : null`)
+  })
+  it('the page never waits for the pieces and never falls with them', () => {
+    // no Suspense, no lazy(): a file that cannot come would hold the page, or take it down to an empty app
+    for (const f of fs.readdirSync(path.join(SRC, 'v2/ornament')).filter((x) => /\.tsx?$/.test(x))) {
+      const code = read(`web/src/v2/ornament/${f}`).replace(/\/\/[^\n]*|\/\*[\s\S]*?\*\//g, '')
+      expect(code, f).not.toMatch(/\bSuspense\b|\blazy\b|\bthrow\b/)
+    }
+    // one read for the whole app, answered where it fails, and the pieces hold none of the page's words
+    expect(kit).toContain('const read = () => (asked ??= load ? load().then((m) => (pieces = m), () => null) : Promise.resolve(null))')
+    expect([...kit.matchAll(/\bload\(\)/g)]).toHaveLength(1)
+    for (const f of ['Divider', 'Headpiece', 'TextFrame', 'Ring', 'Star']) expect(read(`web/src/v2/ornament/${f}.tsx`), f).not.toMatch(/children/)
+    // every picture answers for its own absence
+    for (const f of ['Divider', 'Headpiece', 'TextFrame', 'Ring']) {
+      const s = read(`web/src/v2/ornament/${f}.tsx`)
+      expect(s, f).toContain('if (pic.gone) return null')
+      for (const m of s.matchAll(/<img [^>]*>/g)) expect(m[0], f).toContain('{...pic.on}')
+    }
+  })
+  it('the room is the page’s own: the style sheet that comes with the pieces names no word’s box', () => {
+    const selectors = [...css.matchAll(/(?:^|[};])\s*([^{};@]+?)\s*\{/g)].map((m) => m[1])
+    expect(selectors.length).toBeGreaterThan(15)
+    for (const sel of selectors) for (const c of sel.matchAll(/\.([\w-]+)/g)) expect(c[1], sel).toMatch(/^(?:ilm|ilm-(?:divider|head-art|frame-art|rules|corner|ring-art|star-art|star-mini)|is-[a-z]+)$/)
+  })
+  it('offline with the switch on: the four pictures are in the first visit’s copy, and in no build with it off', () => {
+    const vite = read('web/vite.config.ts')
+    const names = Object.values(ART).map((a) => path.basename(a.file, '.webp'))
+    const list = vite.match(/^const ART_KIT = \[([^\]]*)\]$/m)?.[1] ?? ''
+    expect([...list.matchAll(/'assets\/([a-z]+)-\*\.webp'/g)].map((m) => m[1]).sort()).toEqual(names.sort())
+    expect(vite).toContain("...(env.VITE_ART_KIT === 'on' ? ART_KIT : [])]")
   })
   it('the pieces are decoration: hidden from readers, no touch, gone in forced colours', () => {
     for (const f of ['Divider', 'Headpiece', 'TextFrame', 'Ring', 'Star']) {
@@ -122,7 +158,6 @@ describe('the switch (VITE_ART_KIT)', () => {
       for (const m of s.matchAll(/<img [^>]*>/g)) expect(m[0], f).toMatch(/alt="".*decoding="async"/)
       for (const m of s.matchAll(/<img [^>]*>/g)) expect(m[0], f).toMatch(/width=\{.*height=\{/)
     }
-    const css = read('web/src/v2/ornament/ornament.css')
     expect(css).toMatch(/\.ilm \{\s+pointer-events: none;/)
     expect(css).toMatch(/@media \(forced-colors: active\) \{\s+\.ilm \{\s+display: none;/)
     expect(css).not.toMatch(/letter-spacing/)

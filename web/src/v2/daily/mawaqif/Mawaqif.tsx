@@ -34,7 +34,7 @@ import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
 import { AutoAndroid, SituationActions } from '../../../native/android/Mawaqif'
-import { ArtFrame } from '../../ornament/ArtKit'
+import { ArtFrame, UNBOXED } from '../../ornament/ArtKit'
 import './mawaqif.css'
 
 /** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the page in
@@ -155,7 +155,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextStep = steps[at + 1]
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
-  const words = <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" textClass="mq-words" />
+  const words = <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" boxStyle={import.meta.env.VITE_ART_KIT === 'on' ? UNBOXED : undefined} textClass="mq-words" />
   return (
     // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
     <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>

@@ -1,64 +1,100 @@
 // The pieces as the pages take them (relay/w1/topics/all-pages-1224.md §1), in a build with VITE_ART_KIT=on only. Every
 // page asks the switch itself where it draws one (`import.meta.env.VITE_ART_KIT === 'on' && …`, as VITE_POLISH_G1,
 // polish/flag.ts), so off, the branch is dead code, the pieces' file, style sheet and pictures are not in the build, and
-// the page is as it was. The pieces are read with the page that shows them; until they come their room is kept and the
-// words inside them stand in it.
-import { lazy, Suspense, type ComponentProps, type ReactNode } from 'react'
-import { ART, frameIn, headIn, heightAt } from './geometry'
-import type { Star as StarPiece } from './Star'
+// the page is as it was.
+// The page never waits for a piece and never falls with one: its words stand in the piece's room from the first drawing
+// (geometry.ts, set here as the page's own styles), and the drawing is laid in that room when its file has come. No
+// Suspense, no lazy(): a file that cannot come (no connection; a new release that took the old file away) leaves the
+// words as they stand, in the same place (web/e2e/art-kit-1224.spec.ts cuts it, delays it, and looks).
+import { useEffect, useState, type ReactNode } from 'react'
+import { ART, DIVIDER_ROOM, FRAME_ROOM, frameIn, HEAD_BOX, HEAD_ROOM, headIn, RING_IN, RING_TALL, ringRoom, STAR_MINI, starRoom } from './geometry'
 
-const Divider = import.meta.env.VITE_ART_KIT === 'on' ? lazy(() => import('./index').then((m) => ({ default: m.Divider }))) : null
-const Headpiece = import.meta.env.VITE_ART_KIT === 'on' ? lazy(() => import('./index').then((m) => ({ default: m.Headpiece }))) : null
-const TextFrame = import.meta.env.VITE_ART_KIT === 'on' ? lazy(() => import('./index').then((m) => ({ default: m.TextFrame }))) : null
-const Ring = import.meta.env.VITE_ART_KIT === 'on' ? lazy(() => import('./index').then((m) => ({ default: m.Ring }))) : null
-const Star = import.meta.env.VITE_ART_KIT === 'on' ? lazy(() => import('./index').then((m) => ({ default: m.Star }))) : null
+// What a page sets on its own box where a piece takes that box's place.
+export { IN_RING, UNBOXED } from './geometry'
+
+const load = import.meta.env.VITE_ART_KIT === 'on' ? () => import('./index') : null
+type Pieces = typeof import('./index')
+let pieces: Pieces | null = null
+let asked: Promise<Pieces | null> | null = null
+
+/** The pieces' file, asked for once while the app is open, by the first page that shows one; null where it cannot come.
+ *  Once, for all of them: the build's loader waits for a file's style sheet the first time alone, so a second asking
+ *  would get the pieces before their style sheet, or without it where it was cut, and lay them among the words. */
+const read = () => (asked ??= load ? load().then((m) => (pieces = m), () => null) : Promise.resolve(null))
+
+/** The pieces, at once on every page after the first that has them; null until they come. */
+function usePieces(): Pieces | null {
+  const [got, set] = useState(pieces)
+  useEffect(() => {
+    if (got) return
+    let here = true
+    void read().then((m) => here && m && set(m))
+    return () => {
+      here = false
+    }
+  }, [got])
+  return got
+}
 
 /** (ب) Under a list page's title. */
-export const ArtDivider = () =>
-  Divider && (
-    <div aria-hidden="true" style={{ flex: 'none', height: heightAt('divider'), margin: '2px 16px 8px', pointerEvents: 'none' }}>
-      <Suspense fallback={null}>
-        <Divider />
-      </Suspense>
+export function ArtDivider() {
+  const p = usePieces()
+  return (
+    <div aria-hidden="true" style={DIVIDER_ROOM} data-testid="ilm-divider">
+      {p && <p.Divider />}
     </div>
   )
+}
 
 /** (أ) Round a page's opening words. */
-export const ArtHeadpiece = ({ children }: { children: ReactNode }) =>
-  Headpiece && (
-    <Suspense
-      fallback={
-        <div style={{ margin: '0 -8px' }}>
-          <div style={{ maxWidth: ART.headpiece.pt, margin: '0 auto' }}>
-            <div style={headIn()}>{children}</div>
-          </div>
-        </div>
-      }
-    >
-      <Headpiece>{children}</Headpiece>
-    </Suspense>
+export function ArtHeadpiece({ children }: { children: ReactNode }) {
+  const p = usePieces()
+  return (
+    <div style={HEAD_ROOM} data-testid="ilm-headpiece">
+      <div style={HEAD_BOX}>
+        {p && <p.Headpiece />}
+        <div style={headIn()}>{children}</div>
+      </div>
+    </div>
   )
+}
 
-/** (ج) Round a sacred text. */
-export const ArtFrame = ({ children, small = false }: { children: ReactNode; small?: boolean }) =>
-  TextFrame && (
-    <Suspense fallback={<div style={{ ...frameIn(small), margin: '10px 0 8px', textAlign: 'center' }}>{children}</div>}>
-      <TextFrame small={small}>{children}</TextFrame>
-    </Suspense>
+/** (ج) Round a sacred text. A text with a box of its own gives the frame its place: UNBOXED on that box (geometry.ts). */
+export function ArtFrame({ children, small = false }: { children: ReactNode; small?: boolean }) {
+  const p = usePieces()
+  return (
+    <div style={FRAME_ROOM} data-testid="ilm-frame">
+      {p && <p.TextFrame small={small} />}
+      <div style={frameIn(small)}>{children}</div>
+    </div>
   )
+}
 
 /** (د) Round the tasbih's count or a reciter's photo. */
-export const ArtRing = ({ children, size = ART.ring.pt }: { children: ReactNode; size?: number }) =>
-  Ring && (
-    <Suspense fallback={<div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: heightAt('ring', size), margin: '10px auto 4px' }}>{children}</div>}>
-      <Ring size={size}>{children}</Ring>
-    </Suspense>
+export function ArtRing({ children, size = ART.ring.pt }: { children: ReactNode; size?: number }) {
+  const p = usePieces()
+  return (
+    <div style={ringRoom(size)} data-testid="ilm-ring">
+      <span aria-hidden="true" style={RING_TALL} />
+      <div style={RING_IN}>{children}</div>
+      {p && <p.Ring size={size} />}
+    </div>
   )
+}
 
 /** (هـ) The star before a section's name, or round a number. */
-export const ArtStar = (p: ComponentProps<typeof StarPiece>) =>
-  Star && (
-    <Suspense fallback={p.children ?? <span aria-hidden="true" style={{ display: 'inline-block', width: 13, height: 13 }} />}>
-      <Star {...p} />
-    </Suspense>
+export function ArtStar({ children, size = 52, now = false }: { children?: ReactNode; size?: number; now?: boolean }) {
+  const p = usePieces()
+  if (children === undefined)
+    return (
+      <span aria-hidden="true" style={STAR_MINI} data-testid="ilm-star">
+        {p && <p.Star />}
+      </span>
+    )
+  return (
+    <span style={starRoom(size)} data-testid="ilm-star">
+      {p && <p.Star size={size} now={now} />}
+      <span style={{ position: 'relative' }}>{children}</span>
+    </span>
   )
+}

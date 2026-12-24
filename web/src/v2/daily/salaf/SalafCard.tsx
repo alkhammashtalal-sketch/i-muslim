@@ -30,7 +30,7 @@ import { useCardView } from '../../home/yourday/Card'
 import { CardButton, OpenMark, wModeOf } from '../../home/wcard/WCard'
 import './salaf.css'
 import { OnceOpened, whenOnline } from '../../../lazy-screens'
-import { ArtFrame } from '../../ornament/ArtKit'
+import { ArtFrame, UNBOXED } from '../../ornament/ArtKit'
 
 // «شارك» as an image loads when first opened (its drawing code; add-on 0072-add160 §ب12).
 const SalafShareSheet = lazy(whenOnline(() => import('./SalafShare').then((m) => ({ default: m.SalafShareSheet }))))
@@ -52,7 +52,7 @@ type CardTr = { lang: string; labels: Method2Salaf['labels']; card: Method2Salaf
 export function SalafCardView({ card, onShare, onCards, tr, page = false }: { card: Card; onShare?: () => void; onCards?: () => void; tr?: CardTr | null; page?: boolean }) {
   if (tr) return <SalafCardTr card={card} onShare={onShare} onCards={onCards} tr={tr} />
   const saying = (
-    <blockquote className="sl-quote" cite={card.url}>
+    <blockquote className="sl-quote" style={import.meta.env.VITE_ART_KIT === 'on' && page ? UNBOXED : undefined} cite={card.url}>
       <p className="sl-text">
         {salafParts(card).map((p, i) =>
           p.gloss ? (

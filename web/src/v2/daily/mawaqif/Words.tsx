@@ -2,13 +2,14 @@
 // 0050-add1): the words to say in the gold box (the box means «this is what you say»), the narrator's words inside it
 // kept in place and set smaller (3293); a hadith's own wording of what to do, with no words to say, as a smaller quote
 // in ink under «بلفظ الحديث» (no gold box); and a recitation's suras from the Mushaf.
+import type { CSSProperties } from 'react'
 import { useI18n } from '../../../i18n'
 import { QuranBox } from '../adhkar/QuranBox'
 import { boxText, type MawaqifItem } from './mawaqif-model'
 import { MAWAQIF } from './strings-mawaqif'
 import './mawaqif.css'
 
-export function Words({ item, id, open, close, boxClass, textClass }: { item: MawaqifItem; id: string; open: string; close: string; boxClass: string; textClass: string }) {
+export function Words({ item, id, open, close, boxClass, boxStyle, textClass }: { item: MawaqifItem; id: string; open: string; close: string; boxClass: string; boxStyle?: CSSProperties; textClass: string }) {
   const { lang } = useI18n()
   const quran = item.quran ? <QuranBox h={{ id: `q-${id}`, quran: item.quran, quranLinks: item.quranLinks }} /> : null
   if (item.kind === 'quran') return <div id={id} data-testid="mq-quran">{quran}</div>
@@ -35,7 +36,7 @@ export function Words({ item, id, open, close, boxClass, textClass }: { item: Ma
     boxText(item.segments)
   )
   return (
-    <div className={boxClass}>
+    <div className={boxClass} style={boxStyle}>
       <p id={id} className={textClass} lang="ar" dir="rtl" data-testid="mq-words">
         {open}
         {said}

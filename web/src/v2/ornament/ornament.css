@@ -1,10 +1,16 @@
-/* The five pieces of illumination (relay/w1/topics/all-pages-1224.md §1; pages.py). Decoration: no touch reaches them, no
- * reader names them, and in forced colours they go and the words stand alone. Physical sides throughout: the pictures are
- * the same in both directions. Their room is written in geometry.ts. The golds are the art's own (its rules' mean). */
+/* The five pieces of illumination (relay/w1/topics/all-pages-1224.md §1; pages.py), their drawing alone: it comes with the
+ * pieces' own file, so nothing here places a word or takes room on a page; the room is written in geometry.ts and set by
+ * the page itself (ArtKit.tsx). Decoration: no touch reaches them, no reader names them, and in forced colours they go
+ * and the words stand alone. Physical sides throughout: the pictures are the same in both directions. The golds are the
+ * art's own (its rules' mean). */
 .ilm {
   pointer-events: none;
   -webkit-user-select: none;
   user-select: none;
+}
+/* A picture on its way (picture.ts): its piece is not seen until it has come whole. */
+.ilm.is-coming {
+  visibility: hidden;
 }
 .ilm-divider {
   display: block;
@@ -14,15 +20,6 @@
 }
 
 /* ── the headpiece ── */
-.ilm-head {
-  /* 8 points from the screen's sides, as the board, inside the pages' own 16 */
-  margin: 0 -8px;
-}
-.ilm-head-box {
-  position: relative;
-  max-width: 430px;
-  margin: 0 auto;
-}
 .ilm-head-art {
   position: absolute;
   top: 0;
@@ -30,55 +27,15 @@
   width: 100%;
   height: auto;
 }
-.ilm-head-in {
-  position: relative;
-  text-wrap: balance;
-}
-/* «المواقيت»: the place, the day and the next prayer stand open in the headpiece, as the board, no card in it; then the
- * time now with its bar. The parts and their reading are the page's own. */
-.ilm-times .dt-placerow {
-  flex-direction: column;
-  align-items: center;
-  gap: 0;
-  padding: 0;
-}
-.ilm-times .dt-next {
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  padding: 6px 0 0;
-  border: 0;
-  background: none;
-  box-shadow: none;
-}
-.ilm-times .dt-next > * {
-  order: 3;
-}
-.ilm-times .dt-next > :is(.dt-muted, .dt-next-row, .dt-next-in) {
-  order: 1;
-}
-.ilm-times .dt-next > .dt-next-sep {
-  order: 2;
-}
-.ilm-times .dt-next > .dt-next-forbidden {
-  order: 4;
-}
-.ilm-times .dt-next-row {
-  flex-direction: column;
-  align-items: center;
-}
 
 /* ── the frame round a text ── */
-.ilm-frame {
-  position: relative;
-  /* clear of the line above it and of the grade under it, as the board */
-  margin: 10px 0 8px;
+.ilm-frame-art {
   --ilm-c: 96px;
   --ilm-ch: 106px;
   /* 22 of the picture's pixels, its two rules and what is between them */
   --ilm-r: 7.05px;
 }
-.ilm-frame.is-small {
+.ilm-frame-art.is-small {
   --ilm-c: 64px;
   --ilm-ch: 71px;
   --ilm-r: 4.7px;
@@ -133,41 +90,8 @@
     var(--ilm-r) calc(100% - 2 * var(--ilm-ch) + 2px),
     var(--ilm-r) calc(100% - 2 * var(--ilm-ch) + 2px);
 }
-.ilm-frame-in {
-  position: relative;
-  text-align: center;
-}
-/* The text's old box gives its place to the frame: no box inside a box. The classes are the texts' own. */
-.ilm-frame-in > :is(.mq-box, .hd-frame, .sl-quote) {
-  margin: 0;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: none;
-  box-shadow: none;
-}
+
 /* ── the ring ── */
-.ilm-ring {
-  position: relative;
-  max-width: 100%;
-  /* its palmettes clear of the words above it */
-  margin: 10px auto 4px;
-}
-.ilm-ring::before {
-  content: '';
-  display: block;
-  padding-top: 99.3%;
-}
-.ilm-ring-in {
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 .ilm-ring-art {
   position: absolute;
   top: 0;
@@ -176,39 +100,20 @@
   height: 100%;
 }
 
-/* The tasbih's button in the ring: as large as the ring's hole leaves it, with a breath of the card round it. */
-.ilm-ring .tasbih-ring {
-  width: 70%;
-  margin: 0;
-}
-
 /* ── the star ── */
-.ilm-star {
-  position: relative;
-  display: inline-flex;
-  flex: none;
-  align-items: center;
-  justify-content: center;
-}
-.ilm-star-art {
+.ilm-star-art,
+.ilm-star-mini {
   position: absolute;
   top: 0;
   left: 0;
+}
+.ilm-star-art {
   fill: rgba(255, 253, 246, 0.6);
   stroke: #b8913f;
 }
-.ilm-star.is-now .ilm-star-art {
+.ilm-star-art.is-now {
   fill: #1e3a6b;
   stroke: #1e3a6b;
-}
-.ilm-star-in {
-  position: relative;
-}
-.ilm-star-mini {
-  display: inline-block;
-  flex: none;
-  margin-inline-end: 7px;
-  vertical-align: -1.5px;
 }
 .ilm-star-mini path {
   fill: #b8913f;
@@ -220,7 +125,7 @@
   fill: rgba(255, 255, 255, 0.04);
   stroke: #cdae72;
 }
-[data-light='night'] .ilm-star.is-now .ilm-star-art {
+[data-light='night'] .ilm-star-art.is-now {
   fill: #cdae72;
 }
 [data-light='night'] .ilm-star-mini path {

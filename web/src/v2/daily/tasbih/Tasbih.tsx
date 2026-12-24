@@ -19,7 +19,7 @@ import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
 import { sayLine } from '../mawaqif/say-model'
 import { COVER_RECHECK, coverWatch } from '../../nav/useBarAutoHide'
-import { ArtRing } from '../../ornament/ArtKit'
+import { ArtRing, IN_RING } from '../../ornament/ArtKit'
 
 type Saved = TasbihSaved
 const KEY = TASBIH_KEY
@@ -121,7 +121,7 @@ function TasbihBefore() {
     <button
       type="button"
       className="tasbih-ring"
-      style={{ ['--p' as string]: String(p) }}
+      style={{ ['--p' as string]: String(p), ...(import.meta.env.VITE_ART_KIT === 'on' ? IN_RING : null) }}
       onClick={(e) => (e.stopPropagation(), tap())}
       aria-label={limit ? fill(s.countAria, { n: num(st.n), of: num(limit) }) : num(st.n)}
       data-testid="tasbih-ring"
