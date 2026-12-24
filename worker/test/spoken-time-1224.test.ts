@@ -15,11 +15,12 @@ const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const canSwift = process.platform === 'darwin' && (() => { try { execFileSync('xcrun', ['--find', 'swiftc'], { stdio: 'pipe' }); return true } catch { return false } })()
 
 const MAIN = `import Foundation
-// spoken <minutes> <lang/numbers…>
+// spoken <minutes> <lang/numbers[/after]…>
 let a = CommandLine.arguments
 for x in a.dropFirst(2) {
     let p = x.split(separator: "/").map(String.init)
-    print(SpokenTime.words(minutes: Int(a[1])!, lang: p[0], numbers: p.count > 1 ? p[1] : nil))
+    let w = SpokenTime.words(minutes: Int(a[1])!, lang: p[0], numbers: p.count > 1 ? p[1] : nil)
+    print(p.count > 2 ? SpokenTime.afterWord(w, lang: p[0]) : w)
 }
 `
 
@@ -65,10 +66,19 @@ describe('the time left in words (SpokenTime)', () => {
     expect(say(165, 'ar/arab', 'en/latn')).toEqual(['ساعتان و٤٥ دقيقة', '2 hours, 45 minutes'])
   })
 
+  it.runIf(canSwift)('after «بعد» the Arabic dual is in the genitive; other words and languages stay', () => {
+    expect(say(165, 'ar/arab/after', 'en/latn/after')).toEqual(['ساعتين و٤٥ دقيقة', '2 hours, 45 minutes'])
+    expect(say(122, 'ar/arab/after')).toEqual(['ساعتين ودقيقتين'])
+    expect(say(60, 'ar/arab/after')).toEqual(say(60, 'ar/arab'))
+  })
+
   it('Siri, the widget and the watch all say it from here', () => {
     for (const f of ['App/SiriAnswers.swift', 'MuslimWidgets/SunPath.swift', 'MuslimWatchWidgets/WatchSun.swift']) {
       const s = read(`web/ios/App/${f}`)
       expect(s, f).toContain('SpokenTime.words(')
+      // each sets it inside the app's «بعد {t}»
+      expect(s, f).toContain('SpokenTime.afterWord(')
+      expect(s, f).not.toContain('ساعتين")')
       expect(s.replace(/\/\/.*$/gm, ''), f).not.toContain('DateComponentsFormatter')
     }
   })

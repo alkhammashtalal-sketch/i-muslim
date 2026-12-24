@@ -114,10 +114,7 @@ enum SunPath {
     static func spokenLeft(seconds: Double, lang: String, digits: String, after: String = "{t}") -> String {
         let minutes = max(1, Int((max(0, seconds) / 60).rounded(.up)))
         var words = SpokenTime.words(minutes: minutes, lang: lang)
-        // Arabic after «بعد»: the dual in the genitive («بعد ساعتين»), where the system writes it as a subject («ساعتان»)
-        if lang == "ar" && after != "{t}" {
-            words = words.replacingOccurrences(of: "ساعتان", with: "ساعتين").replacingOccurrences(of: "دقيقتان", with: "دقيقتين")
-        }
+        if after != "{t}" { words = SpokenTime.afterWord(words, lang: lang) }
         return after.replacingOccurrences(of: "{t}", with: writeDigits(words, digits))
     }
 

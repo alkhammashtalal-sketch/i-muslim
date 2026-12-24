@@ -306,6 +306,13 @@ enum SpokenTime {
         return own[lang].map { mended(said, $0) } ?? said
     }
 
+    /// The words set after «بعد»: Arabic's dual in the genitive («بعد ساعتين»), where the system writes it as a subject
+    /// («ساعتان»). One place for Siri's answer, the widget's label and the watch's.
+    static func afterWord(_ words: String, lang: String) -> String {
+        guard lang == "ar" else { return words }
+        return words.replacingOccurrences(of: "ساعتان", with: "ساعتين").replacingOccurrences(of: "دقيقتان", with: "دقيقتين")
+    }
+
     /// Only the root's «h» and «min» are replaced: a system that has the words keeps its own.
     private static func mended(_ s: String, _ w: (hour: String, minute: String, joined: String?)) -> String {
         var fell = false
