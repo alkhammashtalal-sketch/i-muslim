@@ -48,6 +48,10 @@
 .rp-khatma h2 {
   margin: 0 0 4px;
 }
+/* the buttons' words centred by their ink (CLAUDE.md §8): ink-centre.ts sets --ink-x/--ink-y, the paddings' sums kept */
+.rp-khatma .dt-btn {
+  padding: calc(4px + var(--ink-y, 0px)) calc(18px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(18px + var(--ink-x, 0px));
+}
 .rp-plan {
   margin: 4px 0;
   font-size: 1.125rem;
@@ -85,6 +89,7 @@
 }
 .rp-sheet .segmented button {
   flex: 1;
+  padding: calc(4px + var(--ink-y, 0px)) calc(14px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(14px + var(--ink-x, 0px));
 }
 .rp-pick {
   display: grid;

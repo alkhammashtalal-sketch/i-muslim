@@ -20,6 +20,7 @@ import { SoundRows } from './SoundRows'
 import { minutesText, SUHOOR_MINUTES, suhoorText, type SuhoorPrefs, type SuhoorSound } from './suhoor'
 import { suhoorChanged, suhoorNextNow, useSuhoorPrefs } from './suhoor-state'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
+import { watchInk } from '../v2/ink-centre'
 import '../v2/daily/today.css'
 import './suhoor-settings.css'
 
@@ -104,6 +105,8 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
   }
 
   const next = prefs.on ? suhoorNextNow(prefs, now) : null
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => (box.current ? watchInk(box.current, { '.suhoor-min .dt-chip': 'both' }) : undefined), [])
   const row = (key: 'monThu' | 'white', label: string, hint?: string) => (
     <>
       <div className="row">
@@ -132,7 +135,7 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
     </>
   )
   return (
-    <div className="suhoor-controls" data-testid="suhoor-controls">
+    <div ref={box} className="suhoor-controls" data-testid="suhoor-controls">
       <div className="v2-set-group">
         <div className="row">
           <span className="row-label" id="suhoor-on">

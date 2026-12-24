@@ -4,13 +4,14 @@
 // (khatma.ts withKhatmaGoal), whose reminder the app plans with the others; nothing changes before that tap.
 // The reminder is the app's (the web has none for a goal). Where «وردي»'s own reminder is on already, it stays and the
 // goal is silent, so one reading is never called twice a night.
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { useI18n } from '../../../../i18n'
 import { GOALS_EVENT, saveGoals, type Goal } from '../../../../daily/goals'
 import { reminderOf } from '../../../../daily/goal-reminders'
 import type { PrayerOptions } from '../../../../daily/prayer'
 import { ALARM_TEXT } from '../../../../native/alarm-strings'
 import { isNative } from '../../../../native/platform'
+import { watchInk } from '../../../ink-centre'
 import { READING } from '../../../reading/strings'
 import { setWard, useReading } from '../../../reading/store'
 import { khatmaGoalId, startKhatma, withKhatmaGoal, type RamadanSpan } from '../../../ramadan/khatma'
@@ -28,8 +29,9 @@ export function KhatmaSheet({ span, state, goals, today, place, opts, onDone }: 
   const counts = countsOffered(span.left)
   const had = goals.find((g) => g.id === khatmaGoalId(span.year))
   const hadReminder = had && reminderOf(had)
-  const editing = state.kind !== 'none'
-  const [count, setCount] = useState(editing ? Math.min(state.count, counts[counts.length - 1]) : 1)
+  // as the sheet was opened: the plan saved under it (the page draws it at once) never changes the button being pressed
+  const [editing] = useState(state.kind !== 'none')
+  const [count, setCount] = useState(state.kind !== 'none' ? Math.min(state.count, counts[counts.length - 1]) : 1)
   const [fresh, setFresh] = useState(false)
   // on in the sheet as the board has it, set by the person's «ابدأ الخطة»; as they left it when the plan is edited
   const [remind, setRemind] = useState(hadReminder ? hadReminder.on : true)
@@ -38,6 +40,8 @@ export function KhatmaSheet({ span, state, goals, today, place, opts, onDone }: 
   const plan = planFor(span, count)
   const running = wardRunning(ward)
   const at = useMemo(() => hadReminder?.times[0] ?? remindAt(place, span, today, opts), [hadReminder?.times[0], place, span, today, opts]) // eslint-disable-line
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => (box.current ? watchInk(box.current, { '.segmented button': 'both', '.rp-start': 'both' }) : undefined), [])
   const native = isNative()
   const wardRings = native && ward.reminder
 
@@ -62,7 +66,7 @@ export function KhatmaSheet({ span, state, goals, today, place, opts, onDone }: 
   }
 
   return (
-    <div className="rp-sheet" data-testid="khatma-sheet">
+    <div ref={box} className="rp-sheet" data-testid="khatma-sheet">
       <p className="dt-label" id="rp-count">
         {P.khatmaCount}
       </p>

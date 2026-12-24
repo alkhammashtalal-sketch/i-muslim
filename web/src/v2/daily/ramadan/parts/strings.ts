@@ -274,7 +274,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     fresh: 'Depuis le début du Mushaf',
     remind: 'Me le rappeler chaque jour',
     remindSub: 'Après Isha, à {time}',
-    inGoals: 'Vous la trouverez dans « {goals} » sous le nom « {name} ».',
+    inGoals: 'Vous la trouverez dans «\u202f{goals}\u202f» sous le nom «\u202f{name}\u202f».',
     setHijri: 'Date hégirienne',
     todayAfter: 'Aujourd’hui après l’ajustement : {date}',
     appliesTo: 'S’applique au calendrier, au Ramadan, à l’alarme du suhour et aux widgets.',

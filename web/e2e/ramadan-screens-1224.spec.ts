@@ -97,26 +97,49 @@ const framesInside = (card: Locator) =>
     }
     return out
   })
-/** §8: at least 8 pt between two things that are pressed, side by side or one over the other. */
+/** §8: at least 8 pt between two things that are pressed, side by side or one over the other. A link of words with no
+ *  frame of its own is measured by its words (what is seen), and its room for the finger never lies over another's. */
 const tightControls = (root: Locator) =>
   root.evaluate((el) => {
     const box = [...el.querySelectorAll<HTMLElement>('button, a[href]')]
       .filter((b) => b.offsetParent && !b.closest('[role=radiogroup]'))
-      .map((b) => ({ b, r: b.getBoundingClientRect() }))
+      .map((b) => {
+        const s = getComputedStyle(b)
+        const bare = b.matches('a') && s.borderTopWidth === '0px' && s.boxShadow === 'none' && s.backgroundImage === 'none' && s.backgroundColor === 'rgba(0, 0, 0, 0)' && !b.querySelector('svg, img')
+        const words = document.createRange()
+        words.selectNodeContents(b)
+        return { b, touch: b.getBoundingClientRect(), r: bare ? words.getBoundingClientRect() : b.getBoundingClientRect() }
+      })
       .filter((x) => x.r.width > 0 && x.r.height > 0)
     const bad: string[] = []
     for (let i = 0; i < box.length; i++)
       for (let j = i + 1; j < box.length; j++) {
         const [a, c] = [box[i], box[j]]
         if (a.b.contains(c.b) || c.b.contains(a.b)) continue
-        const dx = Math.max(a.r.left, c.r.left) - Math.min(a.r.right, c.r.right)
-        const dy = Math.max(a.r.top, c.r.top) - Math.min(a.r.bottom, c.r.bottom)
-        const gap = Math.max(dx, dy)
+        const apart = (p: DOMRect, q: DOMRect) => Math.max(Math.max(p.left, q.left) - Math.min(p.right, q.right), Math.max(p.top, q.top) - Math.min(p.bottom, q.bottom))
+        const gap = apart(a.touch, c.touch) < -0.5 ? apart(a.touch, c.touch) : apart(a.r, c.r)
         // rows of one list touch by design (each a full line with its own padding)
+        // …as do the sounds' rows, a line between them; the two buttons of one row are measured
+        const [ra, rc] = [a.b.closest('.sound-row'), c.b.closest('.sound-row')]
+        if (ra && rc && ra !== rc && ra.parentElement === rc.parentElement && gap > -0.5) continue
         if (gap < 7.5 && !(a.b.matches('.dt-mawaqif, .row *, .v2-set-row, .sound-pick') && c.b.matches('.dt-mawaqif, .row *, .v2-set-row, .sound-pick'))) bad.push(`${gap.toFixed(1)} «${a.b.textContent?.trim()}» «${c.b.textContent?.trim()}»`)
       }
     return bad
   })
+/** §8: nothing pressed and no line of words within 8 px of the frame it stands in (its nearest box with a border of its
+ *  own: a group of the settings, the sheet). */
+const atEdge = (root: Locator) =>
+  root.evaluate((b) =>
+    [...b.querySelectorAll<HTMLElement>('button, .row-label, .v2-set-hint')]
+      .filter((e) => e.offsetParent !== null)
+      .flatMap((e) => {
+        let f = e.parentElement!
+        while (f.parentElement && !['Left', 'Right'].every((x) => parseFloat(getComputedStyle(f)[`border${x}Width` as 'borderLeftWidth']) > 0) && !f.matches('dialog')) f = f.parentElement
+        const o = f.getBoundingClientRect()
+        const r = e.getBoundingClientRect()
+        return Math.min(r.left - o.left, o.right - r.right) < 8 ? [`${e.dataset.testid ?? e.className} «${(e.textContent ?? '').slice(0, 20)}» in ${f.className}`] : []
+      }),
+  )
 const noSideScroll = async (page: Page) => expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0)
 
 test.beforeEach(({ page }) => pinLook(page))
@@ -215,19 +238,11 @@ test.describe('«منبّه السحور»', () => {
     await expect.poll(() => stored(page, 'muslim.suhoor.v1')).toMatchObject({ on: true, minutes: 60, monThu: true, white: true, sound: 'gentle' })
     await page.getByTestId('suhoor-white').click()
     await expect.poll(() => stored(page, 'muslim.suhoor.v1')).toMatchObject({ white: false })
-    // nothing pressed and no line of words touches its group's edge (CLAUDE.md §8)
-    const atEdge = await box.evaluate((b) =>
-      [...b.querySelectorAll<HTMLElement>('.v2-set-group')].flatMap((g) => {
-        const o = g.getBoundingClientRect()
-        return [...g.querySelectorAll<HTMLElement>('button, .row-label, .v2-set-hint')].filter((e) => e.offsetParent !== null).flatMap((e) => {
-          const r = e.getBoundingClientRect()
-          return Math.min(r.left - o.left, o.right - r.right) < 8 ? [`${e.dataset.testid ?? e.className} ${(e.textContent ?? '').slice(0, 20)}`] : []
-        })
-      }),
-    )
-    expect(atEdge).toEqual([])
+    expect(await atEdge(box)).toEqual([])
     expect(await framesInside(box)).toEqual([])
     expect(await tightControls(box)).toEqual([])
+    await page.getByTestId('suhoor-sound-gentle').evaluate((e) => e.scrollIntoView({ block: 'center' }))
+    await shot(page, 'suhoor-sheet-ar-end', false)
     await page.keyboard.press('Escape')
     await expect(row).toContainText('قبل الفجر بساعة')
     // and the settings show the same, from the same store
@@ -235,6 +250,10 @@ test.describe('«منبّه السحور»', () => {
     await openSettings(page)
     await expect(page.getByTestId('suhoor-settings').getByTestId('suhoor-switch')).toHaveAttribute('aria-checked', 'true')
     await expect(page.getByTestId('suhoor-settings').getByTestId('suhoor-min-60')).toHaveAttribute('aria-pressed', 'true')
+    expect(await atEdge(page.getByTestId('suhoor-settings'))).toEqual([])
+    expect(await tightControls(page.getByTestId('suhoor-settings'))).toEqual([])
+    await page.getByTestId('suhoor-settings').evaluate((e) => e.scrollIntoView({ block: 'start' }))
+    await shot(page, 'suhoor-settings-ar', false)
   })
   test('alarms refused: it says it comes as a notification, under the silent switch', async ({ page }) => {
     await asIphone(page, 'denied')
@@ -334,6 +353,7 @@ for (const lang of LANGS)
       if ((await iftar(page).getAttribute('data-open')) === 'false') await iftar(page).getByRole('button').first().click()
       await page.getByTestId('khatma-open').click()
       await page.getByTestId('khatma-start').click()
+      await expect(page.getByTestId('khatma-sheet')).toHaveCount(0)
       await expect(page.getByTestId('ramadan-khatma')).toHaveAttribute('data-kind', 'running')
       await page.evaluate(() => document.fonts.ready)
       await shot(page, `page-${lang}-${part}`)
@@ -360,6 +380,7 @@ for (const lang of LANGS)
     await measure(page.locator('[data-testid^=khatma-count-]'), 'both')
     await measure(page.getByTestId('khatma-start'), 'both')
     await page.getByTestId('khatma-start').click()
+    await expect(page.getByTestId('khatma-sheet')).toHaveCount(0)
     await expect(page.getByTestId('ramadan-khatma')).toHaveAttribute('data-kind', 'running')
     await measure(page.locator('[data-testid=khatma-read], [data-testid=khatma-edit]'), 'both')
     await page.getByTestId('ramadan-suhoor').click()

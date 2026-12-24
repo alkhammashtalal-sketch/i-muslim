@@ -18,6 +18,7 @@ import { suhoorText } from '../../../../native/suhoor'
 import { useSuhoorPrefs } from '../../../../native/suhoor-state'
 import { SuhoorControls, suhoorStateText } from '../../../../native/SuhoorSettings'
 import { navigate, quranPath } from '../../../../quran/route'
+import { watchInk } from '../../../ink-centre'
 import { READING } from '../../../reading/strings'
 import { setWard, useReading } from '../../../reading/store'
 import { khatmaGoalId, ramadanSpan, type RamadanSpan } from '../../../ramadan/khatma'
@@ -162,6 +163,8 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
   const r = READING[lang]
   const [sheet, setSheet] = useState(false)
   const { ward } = useReading()
+  const box = useRef<HTMLElement>(null)
+  useEffect(() => (box.current ? watchInk(box.current, { '.dt-btn:not(.rp-start)': 'both' }) : undefined), [])
   // The portion read: «وردي» moves on, and the plan's goal is done for today, so it does not ring tonight.
   const done = () => {
     setWard({ done: ward.done + 1 })
@@ -171,7 +174,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
     if (isNative()) void import('../../../../native/device').then((d) => d.rescheduleAlerts(lang)).catch(() => undefined)
   }
   return (
-    <section className={`${card} rp-khatma`} aria-labelledby="rp-khatma-h" data-testid="ramadan-khatma" data-kind={state.kind}>
+    <section ref={box} className={`${card} rp-khatma`} aria-labelledby="rp-khatma-h" data-testid="ramadan-khatma" data-kind={state.kind}>
       <h2 id="rp-khatma-h">{P.khatmaTitle}</h2>
       {state.kind === 'none' ? (
         <>
