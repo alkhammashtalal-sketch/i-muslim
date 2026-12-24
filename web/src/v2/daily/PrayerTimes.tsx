@@ -360,10 +360,10 @@ export function PrayerTimes() {
 
   return (
     <Screen title={s.timesTitle}>
-      {import.meta.env.VITE_ART_KIT === 'on' && inHead ? (
-        <ArtHeadpiece>
+      {import.meta.env.VITE_ART_KIT === 'on' ? (
+        <ArtHeadpiece bare={!inHead}>
           {placeRow}
-          <NextCard state={state} now={now} t={t} friday={friday} open />
+          {inHead && <NextCard state={state} now={now} t={t} friday={friday} open />}
         </ArtHeadpiece>
       ) : (
         placeRow

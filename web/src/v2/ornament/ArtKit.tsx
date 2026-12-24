@@ -7,7 +7,7 @@
 // Suspense, no lazy(): a file that cannot come (no connection; a new release that took the old file away) leaves the
 // words as they stand, in the same place (web/e2e/art-kit-1224.spec.ts cuts it, delays it, and looks).
 import { useEffect, useState, type ReactNode } from 'react'
-import { ART, DIVIDER_ROOM, FRAME_ROOM, frameIn, HEAD_BOX, HEAD_ROOM, headIn, RING_IN, RING_TALL, ringRoom, STAR_MINI, starRoom } from './geometry'
+import { ART, dividerRoom, FRAME_ROOM, frameIn, headBox, HEAD_ROOM, headIn, RING_IN, ringRoom, ringTall, STAR_MINI, starRoom } from './geometry'
 
 // What a page sets on its own box where a piece takes that box's place.
 export { IN_RING, UNBOXED } from './geometry'
@@ -40,20 +40,22 @@ function usePieces(): Pieces | null {
 export function ArtDivider() {
   const p = usePieces()
   return (
-    <div aria-hidden="true" style={DIVIDER_ROOM} data-testid="ilm-divider">
+    <div aria-hidden="true" style={dividerRoom()} data-testid="ilm-divider">
       {p && <p.Divider />}
     </div>
   )
 }
 
-/** (أ) Round a page's opening words. */
-export function ArtHeadpiece({ children }: { children: ReactNode }) {
+/** (أ) Round a page's opening words. `bare`: the words alone, with no piece and no room of its own, in the same boxes, so
+ *  that a page whose opening words get the piece later (the prayer times, when the first city is set) keeps its own
+ *  buttons as they are, and the focus on the one just pressed. */
+export function ArtHeadpiece({ children, bare = false }: { children: ReactNode; bare?: boolean }) {
   const p = usePieces()
   return (
-    <div style={HEAD_ROOM} data-testid="ilm-headpiece">
-      <div style={HEAD_BOX}>
-        {p && <p.Headpiece />}
-        <div style={headIn()}>{children}</div>
+    <div style={bare ? undefined : HEAD_ROOM} data-testid={bare ? undefined : 'ilm-headpiece'}>
+      <div style={bare ? undefined : headBox()}>
+        {p && !bare && <p.Headpiece />}
+        <div style={bare ? undefined : headIn()}>{children}</div>
       </div>
     </div>
   )
@@ -75,7 +77,7 @@ export function ArtRing({ children, size = ART.ring.pt }: { children: ReactNode;
   const p = usePieces()
   return (
     <div style={ringRoom(size)} data-testid="ilm-ring">
-      <span aria-hidden="true" style={RING_TALL} />
+      <span aria-hidden="true" style={ringTall()} />
       <div style={RING_IN}>{children}</div>
       {p && <p.Ring size={size} />}
     </div>

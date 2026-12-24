@@ -31,11 +31,12 @@ export function starPath(R: number, k: number): string {
 // The room each piece takes: everything that places the page's own words, written here and set on the page itself by
 // ArtKit.tsx from its first drawing, never in ornament.css, which comes with the pieces. So the page has the same measures
 // before the pieces, with them, and without them where they cannot come.
-export const DIVIDER_ROOM: CSSProperties = { flex: 'none', height: heightAt('divider'), margin: '2px 16px 8px', pointerEvents: 'none' }
+// (Functions where a value is read from ART: a build without the switch then keeps none of them.)
+export const dividerRoom = (): CSSProperties => ({ flex: 'none', height: heightAt('divider'), margin: '2px 16px 8px', pointerEvents: 'none' })
 
 /** 8 points from the screen's sides, as the board, inside the pages' own 16; and the picture's box in it. */
 export const HEAD_ROOM: CSSProperties = { margin: '0 -8px' }
-export const HEAD_BOX: CSSProperties = { position: 'relative', maxWidth: ART.headpiece.pt, margin: '0 auto' }
+export const headBox = (): CSSProperties => ({ position: 'relative', maxWidth: ART.headpiece.pt, margin: '0 auto' })
 /** Over the headpiece's words, in parts of the picture's width so they hold at any width: below its rail and clear of
  *  its two corners (their ink reaches 14.5% in at that height, less below it), and as tall as its two branches at
  *  least, so nothing after it stands under them. */
@@ -68,7 +69,7 @@ export const UNBOXED: CSSProperties = { margin: 0, padding: 0, border: 0, border
 /** The ring's room: as wide as asked or as its place, as tall as the picture's ratio, its palmettes clear of the words
  *  above it; and what it goes round, in its middle. */
 export const ringRoom = (size: number): CSSProperties => ({ position: 'relative', width: size, maxWidth: '100%', margin: '10px auto 4px' })
-export const RING_TALL: CSSProperties = { display: 'block', paddingTop: `${(100 * ART.ring.px[1]) / ART.ring.px[0]}%` }
+export const ringTall = (): CSSProperties => ({ display: 'block', paddingTop: `${(100 * ART.ring.px[1]) / ART.ring.px[0]}%` })
 export const RING_IN: CSSProperties = { position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, display: 'flex', alignItems: 'center', justifyContent: 'center' }
 /** The tasbih's button in the ring: as large as the ring's hole leaves it, with a breath of the card round it. */
 export const IN_RING: CSSProperties = { width: '70%', margin: 0 }

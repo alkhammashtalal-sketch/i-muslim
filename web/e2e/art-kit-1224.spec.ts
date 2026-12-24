@@ -13,7 +13,7 @@
 //     box of the page moves when they come, and the layout shift is 0.02 at most: since the first drawing where the page's
 //     words are the app's own; since the pieces came where some come later and push the page as they always did (`comes`),
 //     its whole logged there, beside what the same page moves with the switch off (OFF_URL, a build without it);
-//   4 «المواقيت»: the page is read in the order it is seen;
+//   4 «المواقيت»: the page is read in the order it is seen; the first city set keeps its button and the focus;
 //   5 with no connection, the service worker's own copy draws the four pictures.
 // The home in part 1 is measured on any build; the rest needs the switch (ART_KIT=1). SHOTS=<dir> saves the scenes.
 //   cd web && VITE_ART_KIT=on npx vite build --outDir <on> && npx vite preview --outDir <on> --port <p>
@@ -80,7 +80,7 @@ const PICTURES = /\/assets\/(?:headpiece|divider|corner|ring)-[\w-]+\.webp$/
 const ART = '.ilm-divider, .ilm-head-art, .ilm-frame-art, .ilm-ring-art'
 
 /** Opens a page with every request but the preview's own stopped; `errors` gathers what leaves the page. */
-async function open(page: Page, p: { url: string; words: string; open?: (page: Page) => Promise<void> }, o: { at?: string; look?: string } = {}) {
+async function open(page: Page, p: { url: string; words: string; open?: (page: Page) => Promise<void> }, o: { at?: string; look?: string; noPlace?: boolean } = {}) {
   const errors: string[] = []
   page.on('pageerror', (e) => errors.push(e.message))
   await page.clock.setFixedTime(new Date(o.at ?? NOON))
@@ -97,7 +97,7 @@ async function open(page: Page, p: { url: string; words: string; open?: (page: P
   await page.addInitScript(
     ([place, look]) => {
       localStorage.setItem('muslim.welcome.v1', '1')
-      localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      if (place) localStorage.setItem('muslim.place.v1', JSON.stringify(place))
       localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...(look ? { look } : {}) }))
       const w = window as unknown as { __shift: number; __shifts: string[] }
       w.__shift = 0
@@ -109,7 +109,7 @@ async function open(page: Page, p: { url: string; words: string; open?: (page: P
         }
       }).observe({ type: 'layout-shift', buffered: true })
     },
-    [RIYADH, o.look ?? ''] as const,
+    [o.noPlace ? null : RIYADH, o.look ?? ''] as const,
   )
   await page.goto(p.url)
   if (p.open) await p.open(page)
@@ -536,6 +536,20 @@ for (const [time, at] of [['noon', NOON], ['after midnight', '2026-12-24T01:00:0
     expect(parts[4]).toMatch(/^dt-now-line/)
     await shot(page, `order-${time.replace(/ /g, '-')}`)
   })
+
+test('4 «المواقيت»: the first city keeps the place’s button, and the focus on it', async ({ page }) => {
+  needsKit()
+  await open(page, { url: '/today/times', words: '.dt-place-btn' }, { noPlace: true })
+  await expect(page.getByTestId('ilm-headpiece'), 'no place: no headpiece').toHaveCount(0)
+  const button = page.locator('.dt-place-btn')
+  await button.evaluate((e) => ((e as HTMLElement & { mark?: boolean }).mark = true))
+  await button.focus()
+  await page.keyboard.press('Enter')
+  await page.getByRole('dialog').locator('input[type=search]').fill('الرياض')
+  await page.getByRole('dialog').locator('.dt-city-list button').first().click()
+  await dressed(page, 'ilm-headpiece')
+  expect(await button.evaluate((e) => [(e as HTMLElement & { mark?: boolean }).mark === true, document.activeElement === e]), 'the same button, still focused').toEqual([true, true])
+})
 
 // ── 5 offline ──
 test.describe('5 with no connection', () => {

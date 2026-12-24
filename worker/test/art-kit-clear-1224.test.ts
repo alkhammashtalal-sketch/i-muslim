@@ -8,7 +8,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { ART, HEAD_BOX, heightAt, IN_RING, RING_HOLE, ringRoom, starPath } from '../../web/src/v2/ornament/geometry'
+import { ART, headBox, heightAt, IN_RING, RING_HOLE, ringRoom, starPath } from '../../web/src/v2/ornament/geometry'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SRC = path.join(ROOT, 'web/src')
@@ -54,7 +54,7 @@ describe('the illumination’s pictures, as written (web/src/v2/ornament)', () =
       // the picture's own ratio, within a point
       expect(Math.abs(h - heightAt('corner', w))).toBeLessThanOrEqual(1)
     }
-    expect(HEAD_BOX.maxWidth).toBe(ART.headpiece.pt)
+    expect(headBox().maxWidth).toBe(ART.headpiece.pt)
     expect(ringRoom(ART.ring.pt)).toMatchObject({ width: ART.ring.pt, maxWidth: '100%' })
     // no ground or picture of its own beside the five pieces'
     expect(css).not.toMatch(/url\(/)
