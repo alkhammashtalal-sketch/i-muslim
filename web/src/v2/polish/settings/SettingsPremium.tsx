@@ -68,7 +68,6 @@ import { useDaySky } from '../../daily/day-clock'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { lightOf } from '../../home/wcard/wcard-model'
 import { LookSettings } from '../../home/sky/LookSettings'
-import { OccasionLookRow } from '../../occasions-art/look-entry'
 import { HOME_LOOKS, homeLookOf, isNewLook, lookHistoryOf, qiblaOf, variantSkins, type HomeLook } from '../../home/sky/look'
 import { SKY_TEXT, lookName } from '../../home/sky/strings'
 import { builderText } from '../../home/builder/strings'
@@ -534,15 +533,6 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                   )}
                 </div>
               </section>
-
-              {/* «مظهر المناسبات» (islamic-art-1224.md), in a build with VITE_OCC_LANTERNS=on only */}
-              {import.meta.env.VITE_OCC_LANTERNS === 'on' && (
-                <div className="sp-box">
-                  <div className="sp-dev" data-sp-group={sky.section} data-sp-scan>
-                    <OccasionLookRow lang={lang} />
-                  </div>
-                </div>
-              )}
 
               {/* «أيقونة التطبيق»: AppIconSettings' own grid with its pictures, the iPhone only (nothing elsewhere) */}
               {native && (

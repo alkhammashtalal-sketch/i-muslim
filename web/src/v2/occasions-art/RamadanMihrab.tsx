@@ -54,9 +54,10 @@ const STARS = (() => {
   let seed = 7
   const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
   const out: [number, number, number][] = []
-  while (out.length < 34) {
+  while (out.length < 26) {
     const [x, y, r] = [8 + rnd() * (W - 16), 30 + rnd() * 215, 0.5 + rnd() * 0.9]
-    if (y > EDGE(x) + 9 && !(x > 60 && x < W - 60 && y > 96 && y < 194)) out.push([x, y, r])
+    // no star behind a word: none across the mihrab at the texts' height
+    if (y > EDGE(x) + 9 && !(y > 114 && y < 198)) out.push([x, y, r])
   }
   return out
 })()
