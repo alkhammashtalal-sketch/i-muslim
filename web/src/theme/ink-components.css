@@ -278,17 +278,49 @@ body > .ink-light {
   visibility: hidden;
   height: 8px;
 }
-:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2 {
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-sheet-head h2 {
   display: flex;
   align-items: center;
   gap: 10px;
 }
-:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2::before {
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2::before,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-sheet-head h2::before {
   content: '';
   flex: none;
   width: 13px;
   height: 13px;
   background: var(--star) center / contain no-repeat;
+}
+/* the sheets of a source and of the choice of one (v2/answer/SourceSheets.tsx, v2/sources): its icon in a thin ring and no square
+ * behind it, its choices between hairlines and no box round them, its way out in the edge of a control */
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-icon-btn {
+  border: 0;
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-src-badge {
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-src-open {
+  border-color: var(--edge);
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-list {
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-row {
+  padding-inline: 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-row[aria-checked='true'] {
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-row[aria-checked='true'] .v2-pin-radio {
+  color: var(--text);
 }
 
 /* ---------- The bottom bar keeps its own design in both styles (Talal 15 Dec 10:21 «طيب عدل الشريط السفلي», QUEUE
