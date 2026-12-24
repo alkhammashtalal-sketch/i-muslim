@@ -4,7 +4,7 @@
 // the daily order (round from the last to the first), also by a swipe either way (add-on 0072-add54) that follows the finger (Talal's decision of 26 Nov 23:03,
 // paging/usePageTurn.ts), and «كل الأسماء». The page stays for the widgets and links.
 import { showNamePart } from '../../../native/widget-links'
-import { useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
+import { lazy, useEffect, useMemo, useRef, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../../i18n'
 import { navigate } from '../../../quran/route'
 import { usePageTurn } from '../../../paging/usePageTurn'
@@ -17,7 +17,12 @@ import { NameShareSheet } from './NameShare'
 import { loadMeaningHadith, loadParts, type Loaded } from './NameEntry'
 import type { ToolHadith } from '../api'
 import { NAME_DAY } from './strings-name-day'
+import { InStyle } from '../../in-style'
 import './name-day.css'
+
+// The page in «حبر» (theme/names/NameInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
+// (v2/in-style.tsx).
+const NameInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/names/NameInk')) : null
 
 const goTo = (path: string) => (e: MouseEvent) => {
   e.preventDefault()
@@ -117,7 +122,7 @@ export function NamePage() {
     const h = window.setTimeout(ahead, 400)
     return () => window.clearTimeout(h)
   }, [ready, lang, content])
-  return (
+  const page = (
     <Screen title={s.title}>
       {!cur ? (
         <Loading />
@@ -138,5 +143,17 @@ export function NamePage() {
         </div>
       )}
     </Screen>
+  )
+  return NameInk ? (
+    <InStyle
+      ink={
+        <NameInk title={s.title} at={cur && !('error' in cur) && cur.d ? String(cur.d.entry.n) : ''}>
+          {page.props.children}
+        </NameInk>
+      }
+      ornate={page}
+    />
+  ) : (
+    page
   )
 }
