@@ -1,0 +1,275 @@
+// The reading screen drawn in the present look (approved by Talal 24 December 11:36; board
+// design-audit/final-review-1224/reader-ink): the bar at the top (back, the sura with its juz and page, search, «…»), the
+// player at the foot, the options' sheet and «عن هذه الطبعة والتلاوة». The state and the words are useReader.ts's and
+// model.ts's: another look draws the same over them. The bars stand in App.tsx's places before and after the page's
+// column, so they are first and last for a screen reader and the keyboard, and the column alone fades under them.
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { createPortal } from 'react-dom'
+import { Sheet } from '../../components/Sheet'
+import { IconChevronBack } from '../../components/Icons'
+import { langMeta, useI18n } from '../../i18n'
+import { clockOver } from '../../native/status-bar'
+import { useDaySky } from '../../v2/daily/day-clock'
+import { TimeLayer } from '../../v2/daily/names/time-layers-lazy'
+import { lightOf } from '../../v2/home/wcard/wcard-model'
+import { DISPLAY } from '../../v2/reading/display-strings'
+import { SuraDownload } from '../../v2/reading/Downloads'
+import { IcBookmark, IcPause, IcPlay, IcSearch, IcStop } from '../../v2/reading/icons'
+import { PLAYER } from '../../v2/reading/player-strings'
+import { IcTextSize } from '../../v2/reading/ReaderDisplay'
+import { useReadingStrings } from '../../v2/reading/ui'
+import { fmt } from '../format'
+import { RecitationCredit } from '../Listen'
+import { MUSHAF } from '../mushaf/strings'
+import type { ReadMode } from '../prefs'
+import { RECITATION } from '../recitation-strings'
+import { navigate } from '../route'
+import type { MushafKey } from '../uthmani'
+import { WORD } from '../word-strings'
+import type { OptionId, OptionRow } from './model'
+import { READ } from './strings'
+import { useLive, usePlayer, useReadingTitle, type ReadingPlace } from './useReader'
+import './read.css'
+
+/** The light of the time on the reading (CLAUDE.md §8 «ضوء الوقت»): the home's own state; the plain paper where no place
+ *  is known, for there are no times to follow. */
+export function useReadingLight() {
+  const { state } = useDaySky()
+  return state ? lightOf(state) : 'dhuhr'
+}
+export type ReadingLight = ReturnType<typeof useReadingLight>
+
+/** App.tsx's places for the ground and the two bars. */
+function useSlot(id: string) {
+  const [el, setEl] = useState<HTMLElement | null>(null)
+  useLayoutEffect(() => setEl(document.getElementById(id)), [id])
+  return el
+}
+
+/** The paper by day with the time's light on it, the night's sky by night, behind the whole screen and still, so nothing
+ *  changes behind the clock as the text passes. */
+export function ReadingGround({ light }: { light: ReadingLight }) {
+  const { lang } = useI18n()
+  const slot = useSlot('reading-ground')
+  const night = light === 'night'
+  // the phone's clock in the paper's colour over the night's sky
+  useEffect(() => {
+    if (!night) return
+    clockOver('night')
+    // the welcome over it, as it goes, draws the clock for the paper (Welcome.tsx): once more after it
+    const shell = document.querySelector('.shell')
+    const after = new MutationObserver(() => clockOver('night'))
+    if (shell) after.observe(shell, { attributeFilter: ['inert'] })
+    return () => {
+      after.disconnect()
+      clockOver('paper')
+    }
+  }, [night])
+  if (!slot) return null
+  return createPortal(
+    <div className="rdr-ground" data-light={light}>
+      <TimeLayer part="paper" light={light} rtl={langMeta(lang).dir === 'rtl'} ground={night} />
+      {night && (
+        <div className="rdr-stars">
+          <TimeLayer part="stars" />
+        </div>
+      )}
+    </div>,
+    slot,
+  )
+}
+
+/** A bar's height, for the column's room under it (read.css): it grows with the phone's text size. */
+function useRoom<T extends HTMLElement>(name: '--rdr-bar' | '--rdr-foot', slot: HTMLElement | null) {
+  const ref = useRef<T>(null)
+  useLayoutEffect(() => {
+    const el = ref.current
+    const col = document.getElementById('main')
+    if (!slot || !el || !col) return
+    const put = () => col.style.setProperty(name, `${Math.round(el.offsetHeight)}px`)
+    put()
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(put) : null
+    ro?.observe(el)
+    return () => {
+      ro?.disconnect()
+      col.style.removeProperty(name)
+    }
+  }, [name, slot])
+  return ref
+}
+
+const IcMore = () => (
+  <svg width={22} height={22} viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor">
+    <circle cx="5.5" cy="12" r="1.7" />
+    <circle cx="12" cy="12" r="1.7" />
+    <circle cx="18.5" cy="12" r="1.7" />
+  </svg>
+)
+
+export function ReadingTop({ sura, name, place, riwaya, light, onOptions }: { sura: number; name: string; place: ReadingPlace; riwaya: MushafKey | null; light: ReadingLight; onOptions?: () => void }) {
+  const { lang } = useI18n()
+  const r = useReadingStrings()
+  const m = MUSHAF[lang]
+  const slot = useSlot('reading-top')
+  const { hidden } = useLive(place.live)
+  const at = useReadingTitle({ sura, live: place.live, riwaya })
+  const bar = useRoom<HTMLElement>('--rdr-bar', slot)
+  if (!slot) return null
+  return createPortal(
+    <header ref={bar} className={`rdr-top${hidden ? ' is-hidden' : ''}`} data-light={light} data-testid="reading-top" onFocus={() => place.bars.step({ kind: 'focus' })}>
+      <button type="button" className="rdr-btn" onClick={() => navigate('/quran')} aria-label={m.back} data-testid="reading-back">
+        <IconChevronBack size={22} />
+      </button>
+      <div className="rdr-title">
+        <h1 lang="ar" dir="rtl">
+          {name || ' '}
+        </h1>
+        <p data-testid="reading-at">
+          {at.riwaya ? (
+            <bdi lang={lang === 'ar' || lang === 'ur' ? 'ar' : 'en-Latn'}>{at.riwaya}</bdi>
+          ) : (
+            <>
+              <span>{at.juz}</span>
+              <i className="rdr-dot" aria-hidden="true" />
+              <span>{at.page}</span>
+            </>
+          )}
+        </p>
+      </div>
+      <div className="rdr-acts">
+        <button type="button" className="rdr-btn" onClick={() => navigate('/quran/search')} aria-label={m.search} data-testid="reading-search">
+          <IcSearch size={22} />
+        </button>
+        <button type="button" className="rdr-btn" onClick={onOptions} disabled={!onOptions} aria-label={r.options} aria-haspopup="dialog" data-testid="reading-options">
+          <IcMore />
+        </button>
+      </div>
+    </header>,
+    slot,
+  )
+}
+
+export function ReadingPlayer({ sura, ayat, place, light, onDisplay }: { sura: number; ayat: { aya: number; text: string }[]; place: ReadingPlace; light: ReadingLight; onDisplay: () => void }) {
+  const { lang } = useI18n()
+  const slot = useSlot('reading-foot')
+  const { hidden } = useLive(place.live)
+  const p = usePlayer({ sura, ayat, live: place.live })
+  const bar = useRoom<HTMLElement>('--rdr-foot', slot)
+  if (!slot) return null
+  return createPortal(
+    <section ref={bar} className={`rdr-foot listen-bar${hidden ? ' is-hidden' : ''}`} data-light={light} data-testid="reading-player" aria-label={PLAYER[lang].title} onFocus={() => place.bars.step({ kind: 'focus' })}>
+      {/* For screen readers only (add-on 0072-add150 §3): the Quran's words are not read by the machine voice (CLAUDE.md
+          §11), so the way to hear them, the human recitation, is named first; nothing changes on the screen. */}
+      <p className="sr-only" data-testid="listen-hint">
+        {fmt(WORD[lang].listenHint, { listen: RECITATION[lang].listen })}
+      </p>
+      <div className={`rdr-pill${p.on ? ' is-on' : ''}`}>
+        <button type="button" className="rdr-play listen-main" onClick={p.press} disabled={p.disabled} aria-busy={p.busy} aria-label={p.label} aria-describedby="reading-line">
+          {p.action === 'pause' ? <IcPause size={20} /> : <IcPlay size={20} />}
+        </button>
+        <div className="rdr-who">
+          <b>{p.reciter}</b>
+          {/* said by the play button; on its own only when it says why nothing plays */}
+          <span id="reading-line" className="listen-now" aria-hidden={p.alert ? undefined : true} role={p.alert ? 'status' : undefined} data-testid={p.line.kind === 'whole' ? 'listen-whole' : 'reading-line'}>
+            {p.text}
+          </span>
+        </div>
+        {p.on && (
+          <button type="button" className="rdr-btn listen-stop" onClick={p.stop} aria-label={p.stopLabel}>
+            <IcStop size={20} />
+          </button>
+        )}
+        <button type="button" className="rdr-btn" onClick={p.mark} aria-pressed={p.marked} aria-label={p.markLabel} data-testid="reading-bookmark">
+          <IcBookmark size={22} filled={p.marked} />
+        </button>
+        <button type="button" className="rdr-btn" onClick={onDisplay} aria-label={DISPLAY[lang].open} aria-haspopup="dialog" data-testid="reading-font">
+          <IcTextSize size={22} />
+        </button>
+      </div>
+      <p className="sr-only" role="status">
+        {p.said}
+      </p>
+    </section>,
+    slot,
+  )
+}
+
+/** «…»: a row to an option, its name at the start and its present value at the end. */
+export function OptionsSheet({ open, onClose, sura, rows, onPick, onSwitch }: { open: boolean; onClose: () => void; sura: number; rows: OptionRow[]; onPick: (id: OptionId) => void; onSwitch: (id: OptionId, on: boolean) => void }) {
+  const r = useReadingStrings()
+  const words = (x: OptionRow) => (
+    <span className="rdr-row-main">
+      <span className="rdr-row-label">{x.label}</span>
+      {x.sub && <span className="rdr-row-sub">{x.sub}</span>}
+    </span>
+  )
+  return (
+    <Sheet open={open} onClose={onClose} title={r.options}>
+      <div className="rdr-rows" data-testid="reading-options-sheet">
+        {rows.map((x) =>
+          x.kind === 'switch' ? (
+            <label key={x.id} className="rdr-row switch-row">
+              {words(x)}
+              <input type="checkbox" checked={!!x.on} onChange={(e) => onSwitch(x.id, e.target.checked)} data-testid={`${x.id}-toggle`} />
+            </label>
+          ) : x.kind === 'own' ? (
+            <div key={x.id} className="rdr-row" data-testid={`row-${x.id}`}>
+              {words(x)}
+              <div className="rdr-row-own">
+                <SuraDownload sura={sura} />
+              </div>
+            </div>
+          ) : (
+            <button key={x.id} type="button" className="rdr-row" onClick={() => onPick(x.id)} aria-haspopup={x.kind === 'open' ? 'dialog' : undefined} data-testid={`open-${x.id}`}>
+              {words(x)}
+              {x.value && <span className="rdr-row-value">{x.value}</span>}
+            </button>
+          ),
+        )}
+      </div>
+    </Sheet>
+  )
+}
+
+/** «طريقة القراءة»: the page, or the ayat. */
+export function ModeSheet({ open, onClose, mode, onChoose }: { open: boolean; onClose: () => void; mode: ReadMode; onChoose: (m: ReadMode) => void }) {
+  const { t } = useI18n()
+  return (
+    <Sheet open={open} onClose={onClose} title={t.modeLabel}>
+      <div className="rdr-rows" role="radiogroup" aria-label={t.modeLabel}>
+        {(
+          [
+            ['mushaf', t.modeMushaf],
+            ['ayah', t.modeAyah],
+          ] as const
+        ).map(([v, label]) => (
+          <button key={v} type="button" role="radio" aria-checked={mode === v} className="rdr-row" onClick={() => onChoose(v)} data-testid={`mode-${v}`}>
+            <span className="rdr-row-main">
+              <span className="rdr-row-label">{label}</span>
+            </span>
+            <span className="rdr-row-check" aria-hidden="true">
+              {mode === v ? '✓' : ''}
+            </span>
+          </button>
+        ))}
+      </div>
+    </Sheet>
+  )
+}
+
+/** «عن هذه الطبعة والتلاوة»: the lines of the text on the page (the same as at its end), then the recitation's. */
+export function AboutReadingSheet({ open, onClose, recitation, children }: { open: boolean; onClose: () => void; recitation: boolean; children?: ReactNode }) {
+  const { lang } = useI18n()
+  return (
+    <Sheet open={open} onClose={onClose} title={READ[lang].about}>
+      <div className="rdr-about" data-testid="about-reading">
+        {children}
+        {recitation && (
+          <p className="listen-credit">
+            <RecitationCredit />
+          </p>
+        )}
+      </div>
+    </Sheet>
+  )
+}

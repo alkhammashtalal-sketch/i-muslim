@@ -143,8 +143,9 @@ describe('the whole-sura mode', () => {
     expect(ts).toContain('if (r.from !== 1 || r.to !== suraAyatCount(r.sura)) return set({ ...r, status: \'error\' })')
     // hasRecitation (ayah by ayah: the ayah sheet, the answers, the voice) stays the timed suras only.
     expect(ts).toContain('export const hasRecitation = (sura: number) => reciter.suras.includes(sura)')
-    const bar = read('web/src/quran/Listen.tsx')
-    expect(bar).toContain('data-testid="listen-whole"')
+    // the player at the foot of the reading (24 December 2026, reader-1224) says it in the bar's place
+    const bar = read('web/src/quran/read/ReaderParts.tsx')
+    expect(bar).toContain("data-testid={p.line.kind === 'whole' ? 'listen-whole' : 'reading-line'}")
   })
   it('no download offered for an added reciter yet (no sizes, no timing for a whole sura)', () => {
     const page = read('web/src/v2/reading/Downloads.tsx')

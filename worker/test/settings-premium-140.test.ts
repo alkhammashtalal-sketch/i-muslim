@@ -148,6 +148,15 @@ describe('off: the settings as they were (ramadan-148)', () => {
       // the engine at the launch, a screen change and the way back, set aside as their own
       .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
+      // the Quran's reading screen (reader-1224, approved by Talal 24 December 2026): a sura being read has its own bar and
+      // player in the places given here, instead of the app's header, its short sky and the floating bar
+      .replace(/ {2}\/\/ A sura being read \(approved by Talal 24 December[\s\S]*?const inReading = inLibrary && route\.view === 'quran' && !!route\.sura\n/, '')
+      .replace('const showNav = !inReading && ', 'const showNav = ')
+      .replace("tall on the home page, short elsewhere; the reading's own ground. */}", 'tall on the home page, short elsewhere. */}')
+      .replace(/\{inReading \? <div id="reading-ground"[^\n]*? \/> : (<div className=\{`v2-sky[^\n]*? \/>)\}\n/, '$1\n')
+      .replace('{!inReading && !inToday && !inLang', '{!inToday && !inLang')
+      .replace(/ {10}\{inReading && <div id="reading-(?:top|foot)"[^\n]*\n/g, '')
+      .replace("className={`scroll reader${inReading ? ' is-reading' : ''}`}", 'className="scroll reader"')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
     expect(strip).toBe(base)
@@ -244,8 +253,9 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
     expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-  const [explain, setExplain] = useState(false)'])
     expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
-    // erase.ts differs from the base by the occasions' kept server offset alone (occasions-148: «muslim.hijri.server.v1» in NOT_ERASED)
-    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-][^+-]/.test(l))).toEqual(["+  'muslim.hijri.server.v1',"])
+    // erase.ts differs from the base by the occasions' kept server offset (occasions-148: «muslim.hijri.server.v1» in NOT_ERASED)
+    // and the last ayah read in each sura, an activity erased (the reading screen, reader-1224: in ACTIVITY_KEYS)
+    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-][^+-]/.test(l))).toEqual(["+  'muslim.reader.places.v1', // the last ayah read in each sura (quran/read/places.ts)", "+  'muslim.hijri.server.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })

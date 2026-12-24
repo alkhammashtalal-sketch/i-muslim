@@ -36,8 +36,11 @@ describe('the strings', () => {
 
 describe('the wiring', () => {
   it('«بلا صفحات»: the hint inside the listening bar, first, screen readers only, naming its own button', () => {
-    const src = read('web/src/quran/Listen.tsx')
-    expect(src).toMatch(/<div className="listen listen-bar">[\s\S]*?<p className="sr-only" data-testid="listen-hint">\n\s+\{fmt\(WORD\[lang\]\.listenHint, \{ listen: t\.listen \}\)\}\n\s+<\/p>\n\s+<Buttons r=\{r\} label=\{t\.listen\} \/>/)
+    // the listening bar is the player at the foot of the reading now (24 December 2026, reader-1224: read/ReaderParts.tsx);
+    // the hint is still first in it, and the button after it carries the same word (useReader.ts usePlayer)
+    const src = read('web/src/quran/read/ReaderParts.tsx')
+    expect(src).toMatch(/<section ref=\{bar\} className=\{`rdr-foot listen-bar[\s\S]*?<p className="sr-only" data-testid="listen-hint">\n\s+\{fmt\(WORD\[lang\]\.listenHint, \{ listen: RECITATION\[lang\]\.listen \}\)\}\n\s+<\/p>\n\s+<div className=[^\n]+\n\s+<button type="button" className="rdr-play listen-main"[^>]*aria-label=\{p\.label\}/)
+    expect(read('web/src/quran/read/useReader.ts')).toContain("label: p.action === 'pause' ? t.pause : p.action === 'resume' ? t.resume : t.listen,")
   })
   it('the pages of a print: the hint first in the reader, and «أظهر أدوات المصحف» while the tools are hidden', () => {
     const src = read('web/src/quran/mushaf/MushafReader.tsx')
