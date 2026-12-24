@@ -96,8 +96,8 @@
 .li #main .lsn .stage::before {
   border-radius: 23px;
 }
-/* the painted places as they are: the wudu's court, and the prayer's, which its own lesson places (prayer/court.js); the
-   Hajj's keeps its sky */
+/* the painted places as they are, each placed on its window by the lesson's scene (lessons/ink-scene.js): the wudu's court,
+   the prayer's, and for the Hajj the prayer's with its own marble over the rug's place, for no rug is under a pilgrim */
 .li-wudu #main .lsn .stage {
   background-image: url('../../v2/polish/lessons/art/wudu_bg.jpg');
   background-position: center 62%;
@@ -110,7 +110,11 @@
   background-size: cover;
 }
 .li-hajj #main .lsn .stage {
-  background: var(--sky);
+  background-image: url('../../v2/polish/lessons/art/prayer_court_rug.jpg');
+  background-size: cover;
+}
+.li-hajj #main .lsn .stage[data-court] {
+  background-image: url('./art/court_floor.webp'), url('../../v2/polish/lessons/art/prayer_court_rug.jpg');
 }
 .li #main .lsn .stage-canvas {
   z-index: 1;

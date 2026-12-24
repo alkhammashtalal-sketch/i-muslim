@@ -29,7 +29,7 @@ import { lessonDeck, lessonStepDeck } from '../v2/cards/lesson-deck'
 import type { Deck } from '../v2/cards/model'
 import { cardsStrings } from '../v2/cards/strings'
 import { AnyRich } from '../anylang/AnyRich'
-import { LessonLookContext } from '../v2/polish/lessons/look'
+import { LessonLookContext, type LessonInkScene } from '../v2/polish/lessons/look'
 
 export type MountOptions = {
   data: unknown
@@ -72,7 +72,7 @@ export type MountOptions = {
   /** The premium design (relay/w1/topics/lessons-premium.md B14), given only in a build with VITE_POLISH_LESSONS=on: by
    *  night (the time's light, the widget's SkyLight state) the figure's night light (item 7); with it the lesson asks the
    *  figure's quality and the stage's scene (items 1-3). Absent in a build without the flag: the lesson as it is. */
-  premium?: { night: boolean; painted?: { Outline: unknown } | null }
+  premium?: { night: boolean; painted?: { Outline: unknown } | null; ink?: LessonInkScene | null }
 }
 /** What a listen slot plays: an ayah by its id (the reciter's recording; outside Arabic its meaning beside it), or a
  *  text of the lesson in the device's voice by the rules of listen/guard.ts. */
@@ -271,6 +271,8 @@ export function LessonHost({
   const night = look ? look.light === 'night' : null
   // the painted figure (add-on 00:40ب, awaiting Talal's approval), only in a build with VITE_LESSONS_PAINTED=on as well
   const painted = import.meta.env.VITE_LESSONS_PAINTED === 'on' ? (look?.painted ?? null) : null
+  // the scene and the figure of «حبر», which that style's page alone gives (theme/lessons/LessonsInk.tsx)
+  const ink = import.meta.env.VITE_THEME_INK === 'on' ? (look?.ink ?? null) : null
   const [deck, setDeck] = useState<Deck | Promise<Deck | null> | null>(null)
   const title = LESSONS[id]?.title[lang] ?? ''
   const openStep = (el: HTMLElement) => {
@@ -333,6 +335,7 @@ export function LessonHost({
       rich,
       ...more,
       ...(import.meta.env.VITE_POLISH_LESSONS === 'on' && night !== null ? { premium: { night, ...(painted ? { painted } : {}) } } : {}),
+      ...(import.meta.env.VITE_THEME_INK === 'on' && night !== null && ink ? { premium: { night, ink } } : {}),
     })
     mounted.current = lesson
     let alive = true
@@ -350,7 +353,7 @@ export function LessonHost({
       setMushafSlots([])
       setRichSlots([])
     }
-  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, mushaf, cards, rich, more, onMounted, night, painted])
+  }, [lang, ready, own, readerLang, data, mount, translitSura, listen, mushaf, cards, rich, more, onMounted, night, painted, ink])
   // the page's stylesheet is scoped to #lsn-<id> (scripts/lessons/build.mjs): an id, so the app's classes do not reach in
   return (
     <div className="lsn-frame">

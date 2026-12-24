@@ -797,6 +797,8 @@ function placeTags(v) {
   if (v.seven) v.seven.forEach((p, i) => { const tag = VIEW.seven.tags[i]; tag.style.left = `${p.x * 100}%`; tag.style.top = `${p.y * 100}%` })
 }
 async function makeCompanion(canvas) {
+  // in «حبر» the board's man in the painted court (../ink-scene.js, given by that style's page alone)
+  if (PREM?.ink) return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, rug: false, painted: PREM.ink('wudu', () => canvas.closest('.stage')) })
   return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, rug: false, ...(PREM ? { quality: true, stage: 'painted' } : {}) })
 }
 

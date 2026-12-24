@@ -1152,10 +1152,13 @@ function placeTags(v) {
 async function makeCompanion(canvas) {
   // the painted figure (add-on 00:40ب, awaiting Talal's approval; VITE_LESSONS_PAINTED): the toon figure with its ink line
   // on the same painting, the add-on's camera and zoom; else the approved scene
-  if (PREM?.painted) COURT = makePainted(() => canvas.closest('.stage'), PREM.painted.Outline)
+  // in «حبر» the board's man in the whole court (../ink-scene.js, given by that style's page alone)
+  if (PREM?.ink) COURT = PREM.ink('prayer', () => canvas.closest('.stage'))
+  else if (PREM?.painted) COURT = makePainted(() => canvas.closest('.stage'), PREM.painted.Outline)
   else if (PREM) COURT = makeCourt(() => canvas.closest('.stage'))
   // the scene's checks (web/e2e/lessons-premium-140.spec.ts) read the figure and the camera with ?probe=1, only here
   if (PREM && qs.get('probe') === '1') window.__lessonProbe = { companion: () => companion, court: () => COURT }
+  if (PREM?.ink) return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, painted: COURT })
   return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, ...(PREM?.painted ? { painted: COURT } : PREM ? { quality: true, court: COURT } : {}) })
 }
 
