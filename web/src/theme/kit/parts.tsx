@@ -3,7 +3,7 @@
 // the search box. Drawn with the root's own names (tokens-ink.css), so the day and the night follow; every one is 44
 // points to a finger, 8 apart or more, reads both ways, grows with the phone's text and stays drawn in forced colours
 // (kit.css). None holds a word of its own: the words are the screen's.
-import type { ButtonHTMLAttributes, CSSProperties, InputHTMLAttributes, ReactNode, Ref } from 'react'
+import { createContext, useContext, useId, useLayoutEffect, useRef, type ButtonHTMLAttributes, type CSSProperties, type InputHTMLAttributes, type MouseEvent, type ReactNode, type Ref } from 'react'
 import { InkMark } from './art'
 import './kit.css'
 
@@ -34,37 +34,69 @@ export const InkList = ({ children, testId, label, style }: { children: ReactNod
 
 type RowProps = {
   title: ReactNode
+  /** The title's id, for the name of the control in `end` (<InkSwitch labelledBy>). */
+  titleId?: string
   /** The line (or lines) under the title. */
   sub?: ReactNode
   /** At the row's end: a time, a chosen value. */
   value?: ReactNode
   /** Before the words: a disc, a star. */
   lead?: ReactNode
-  /** The arrow after the value (a row that opens something has it by itself). */
+  /** The arrow after the value (a row that opens something has it by itself, unless a control stands in `end`). */
   chevron?: boolean
   onClick?: () => void
+  /** Where the row goes: the whole of it is then a link, and `onClick` its move inside the app. A press that asks for
+   *  another tab (a key held, the middle button) stays the browser's, as on the app's other links (BookLink.tsx). */
+  href?: string
+  /** A control of its own at the row's end (a switch, a button): beside what the row opens, never inside its press. */
+  end?: ReactNode
+  /** On what is pressed, or on the row where nothing is. */
   testId?: string
 }
-/** A row between hairlines, 58 tall at least; with `onClick` the whole of it is the button. */
-export function InkRow({ title, sub, value, lead, chevron = false, onClick, testId }: RowProps) {
+/** A row between hairlines, 58 tall at least; with `onClick` the whole of it is the button (with `href`, the link), up to
+ *  the control in `end`. */
+export function InkRow({ title, titleId, sub, value, lead, chevron, onClick, href, end, testId }: RowProps) {
+  const opens = !!(onClick || href)
   const body = (
     <>
       {lead}
       <span className="ik-row-text">
-        <span className="ik-row-t">{title}</span>
+        <span className="ik-row-t" id={titleId}>
+          {title}
+        </span>
         {sub}
       </span>
       {value !== undefined && <span className="ik-row-v">{value}</span>}
-      {(chevron || onClick) && <InkChevron />}
+      {(chevron ?? (opens && !end)) && <InkChevron />}
     </>
   )
-  return onClick ? (
-    <button type="button" className="ik-row is-link" onClick={onClick} data-testid={testId}>
-      {body}
-    </button>
-  ) : (
-    <div className="ik-row" data-testid={testId}>
-      {body}
+  const go = (e: MouseEvent) => {
+    if (!onClick || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
+    e.preventDefault()
+    onClick()
+  }
+  const press = (className: string) =>
+    href ? (
+      <a className={className} href={href} onClick={go} data-testid={testId}>
+        {body}
+      </a>
+    ) : (
+      <button type="button" className={className} onClick={onClick} data-testid={testId}>
+        {body}
+      </button>
+    )
+  if (!end)
+    return opens ? (
+      press('ik-row is-link')
+    ) : (
+      <div className="ik-row" data-testid={testId}>
+        {body}
+      </div>
+    )
+  return (
+    <div className="ik-row has-end" data-testid={opens ? undefined : testId}>
+      {opens ? press('ik-row-go') : <span className="ik-row-go">{body}</span>}
+      {end}
     </div>
   )
 }
@@ -101,18 +133,58 @@ export function InkSegments<T extends string>({ label, choices, value, onChange,
 }
 
 type Btn = ButtonHTMLAttributes<HTMLButtonElement> & { testId?: string; ref?: Ref<HTMLButtonElement> }
-/** A chip: a hairline round the words, the chosen one's line in the ink. */
-export const InkChip = ({ on = false, className, testId, children, ...p }: Btn & { on?: boolean }) => (
-  <button type="button" aria-pressed={on} {...p} className={cls('ik-chip', className)} data-testid={testId}>
-    {children}
-  </button>
-)
-/** The row of chips: one line, moved by the finger, or `wrap` on more than one. */
-export const InkChips = ({ label, wrap = false, children }: { label: string; wrap?: boolean; children: ReactNode }) => (
-  <div role="group" aria-label={label} className={cls('ik-chips', wrap && 'is-wrap')}>
-    {children}
-  </div>
-)
+/** The chips' group, whose chosen chip has the id its name ends with (null: a chip alone, or a group of many choices). */
+const ChipsOf = createContext<string | null>(null)
+/** A chip: a hairline round the words, the chosen one's line in the ink. One that chooses nothing (an action, another page)
+ *  takes `aria-pressed={undefined}`. */
+export function InkChip({ on = false, className, testId, children, ...p }: Btn & { on?: boolean }) {
+  const group = useContext(ChipsOf)
+  return (
+    <button type="button" aria-pressed={on} id={on && group ? `${group}-on` : undefined} {...p} className={cls('ik-chip', className)} data-testid={testId}>
+      {children}
+    </button>
+  )
+}
+/** The row of chips: one line, moved by the finger, or `wrap` on more than one. A screen reader hears the group by its label
+ *  and the chosen chip's own words («الأقسام، أذكار الصباح»); `many`, where more than one may be chosen, by its label alone.
+ *  On one line the chosen chip is brought whole into view as the page opens and as the choice changes (a long language, a
+ *  large text): the line alone moves, never the page. */
+export function InkChips({ label, wrap = false, many = false, children }: { label: string; wrap?: boolean; many?: boolean; children: ReactNode }) {
+  const id = useId()
+  const line = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => {
+    const el = line.current
+    if (!el || wrap) return
+    const bring = (behavior: ScrollBehavior) => {
+      const on = el.querySelector('[aria-pressed="true"]')
+      if (!on || el.scrollWidth <= el.clientWidth + 1) return
+      const [a, b, cs] = [el.getBoundingClientRect(), on.getBoundingClientRect(), getComputedStyle(el)]
+      // how far it is out past the page's own side, at the line's left and at its right
+      const left = b.left - (a.left + parseFloat(cs.paddingLeft))
+      const right = b.right - (a.right - parseFloat(cs.paddingRight))
+      // wider than the line itself: its first word
+      const by = left < 0 && right > 0 ? (cs.direction === 'rtl' ? right : left) : left < 0 ? left : right > 0 ? right : 0
+      if (Math.abs(by) > 0.5) el.scrollTo({ left: el.scrollLeft + by, behavior })
+    }
+    bring('auto')
+    let live = true
+    // the letters' own widths, once the fonts are in
+    void document.fonts?.ready.then(() => live && bring('auto'))
+    const mo = new MutationObserver(() => bring(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'))
+    mo.observe(el, { subtree: true, attributes: true, attributeFilter: ['aria-pressed'] })
+    return () => {
+      live = false
+      mo.disconnect()
+    }
+  }, [wrap])
+  return (
+    <ChipsOf.Provider value={many ? null : id}>
+      <div ref={line} role="group" id={id} aria-label={label} aria-labelledby={many ? undefined : `${id} ${id}-on`} className={cls('ik-chips', wrap && 'is-wrap')}>
+        {children}
+      </div>
+    </ChipsOf.Provider>
+  )
+}
 
 /** The filled button (one on a screen at most), or `kind="line"`: the second, in a hairline; `gold`: its line in the
  *  ornament's gold («شارك كبطاقة» on the boards). */
