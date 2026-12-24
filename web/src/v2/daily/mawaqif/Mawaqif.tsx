@@ -31,7 +31,7 @@ import { watchInk } from '../../ink-centre'
 /** The virtue's and the time's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279 batch 2). */
 const INK = { '.adhkar-times summary': 'y', '.dhikr-virtue .src a': 'y', '.adhkar-times .src a': 'y' } as const
 import { useSayFiles } from './say-load'
-import { firstStep, mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type Situation } from './mawaqif-model'
+import { firstStep, mawaqifRoute, situation, situations, stepsOf, type MawaqifItem, type MawaqifStep, type Situation } from './mawaqif-model'
 import { mawaqifTrOf, useMawaqifTr } from './mawaqif-langs'
 import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
@@ -113,15 +113,62 @@ function FullHadith({ item }: { item: MawaqifItem }) {
   )
 }
 
-function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: string | null; dhikr?: number | null }) {
+/** One dhikr of a situation as its page shows it: our line, its words, how to say them and what they mean outside Arabic,
+ *  the takhrij and the grade with HadeethEnc's own in the reader's language, its virtue, and the whole hadith folded.
+ *  The situation's page and the Ramadan page's «عند الإفطار» draw this one (Ramadan 1.4.0, r140/spec.md §3: the same
+ *  component and its data); there the words have no box of their own, the section being the one frame (CLAUDE.md §8).
+ *  `page`: the situation's own page, with the art kit's frame round the words said and «شارك كبطاقة» under the text. */
+export function DhikrBody({ sit, cur, last, notes, boxId = 'mq-box', boxClass = 'mq-box', page = false }: { sit: Situation; cur: MawaqifStep; last: boolean; notes: ReturnType<typeof useNotes>; boxId?: string; boxClass?: string; page?: boolean }) {
   const { lang, content, t } = useI18n()
-  const s = MAWAQIF[lang]
   // HadeethEnc's grade and takhrij in the reader's language beside the Arabic (add-on 0072-add160)
   const trFile = useMawaqifTr(content)
   // and the reviewed method 2 line where HadeethEnc has none (add-on 0072-add163 §ب)
   const m2 = useMethod2(lang !== 'ar' ? content : 'ar')
   // add-on 0072-add264: how to say each dhikr and its meaning, outside Arabic
   const say = useSayFiles()
+  const { item } = cur
+  const words = <Words item={item} id={boxId} open="«" close="»" boxClass={boxClass} boxStyle={import.meta.env.VITE_ART_KIT === 'on' && page ? UNBOXED : undefined} textClass="mq-words" />
+  return (
+    <>
+      <p className="mq-intro">{item.intro[lang]}</p>
+      {import.meta.env.VITE_ART_KIT === 'on' && page && item.kind === 'say' ? (
+        <ArtFrame>{words}</ArtFrame>
+      ) : (
+        words
+      )}
+      {/* Decision 15 of 1.3 and add-on 0072-add264: how to say the words in the reader's letters, and their meaning
+          from Hisn al-Muslim in the reader's language (else its English), where an approved source has them. */}
+      {item.kind === 'say' && <DhikrSay files={say} k={`mq:${sit.id}-${cur.index}`} />}
+      {item.note && (
+        <p className="mq-note" lang="ar" dir="rtl" data-testid="mq-note">
+          {item.note}
+        </p>
+      )}
+      {/* the note in a world language on request (decision 143 of 1.3), the Arabic above it as it is */}
+      {item.note && <AnyRich route="adhkar" id={`mq:${sit.id}-${cur.index}:note`} />}
+      <div className="mq-src">
+        {item.attribution && (
+          <span lang="ar" dir="rtl">
+            {item.attribution}
+          </span>
+        )}
+        <span className={`tool-badge${grade(item.grade)}`} lang="ar" dir="rtl">
+          {item.grade}
+        </span>
+      </div>
+      <TrSourceLine tr={withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content)} tier={grade(item.grade) ? '3' : '1'} />
+      {/* review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last */}
+      {last && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
+      <FullHadith key={item.hadith + cur.index} item={item} />
+      {/* «شارك كبطاقة» (all-pages-1224 §3), under the text and apart from «التالي» */}
+      {page && shareable({ id: item.hadith, grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
+    </>
+  )
+}
+
+function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: string | null; dhikr?: number | null }) {
+  const { lang } = useI18n()
+  const s = MAWAQIF[lang]
   // add-on 0072-add279 batch 2: the dhikr's virtue and the situation's time, in the reader's language where HadeethEnc has it
   const notes = useNotes()
   const page = useRef<HTMLDivElement>(null)
@@ -158,7 +205,6 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextStep = steps[at + 1]
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
-  const words = <Words item={item} id="mq-box" open="«" close="»" boxClass="mq-box" boxStyle={import.meta.env.VITE_ART_KIT === 'on' ? UNBOXED : undefined} textClass="mq-words" />
   return (
     // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
     <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
@@ -181,38 +227,7 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
         )}
         {timesOf(sit.id) && <TimesPanel part={sit.id as TimeKey} notes={notes} />}
         <section className="mq-card" {...(item.kind === 'quran' ? { 'aria-label': item.intro[lang] } : { 'aria-labelledby': 'mq-box' })} data-hadith={item.hadith} data-step={cur.index}>
-          <p className="mq-intro">{item.intro[lang]}</p>
-          {import.meta.env.VITE_ART_KIT === 'on' && item.kind === 'say' ? (
-            <ArtFrame>{words}</ArtFrame>
-          ) : (
-            words
-          )}
-          {/* Decision 15 of 1.3 and add-on 0072-add264: how to say the words in the reader's letters, and their meaning
-              from Hisn al-Muslim in the reader's language (else its English), where an approved source has them. */}
-          {item.kind === 'say' && <DhikrSay files={say} k={`mq:${sit.id}-${cur.index}`} />}
-          {item.note && (
-            <p className="mq-note" lang="ar" dir="rtl" data-testid="mq-note">
-              {item.note}
-            </p>
-          )}
-          {/* the note in a world language on request (decision 143 of 1.3), the Arabic above it as it is */}
-          {item.note && <AnyRich route="adhkar" id={`mq:${sit.id}-${cur.index}:note`} />}
-          <div className="mq-src">
-            {item.attribution && (
-              <span lang="ar" dir="rtl">
-                {item.attribution}
-              </span>
-            )}
-            <span className={`tool-badge${grade(item.grade)}`} lang="ar" dir="rtl">
-              {item.grade}
-            </span>
-          </div>
-          <TrSourceLine tr={withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content)} tier={grade(item.grade) ? '3' : '1'} />
-          {/* review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last */}
-          {steps[at + 1]?.item.hadith !== item.hadith && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
-          <FullHadith key={item.hadith + cur.index} item={item} />
-          {/* «شارك كبطاقة» (all-pages-1224 §3), under the text and apart from «التالي» */}
-          {shareable({ id: item.hadith, grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
+          <DhikrBody sit={sit} cur={cur} last={steps[at + 1]?.item.hadith !== item.hadith} notes={notes} page />
         </section>
         <p className="mq-awake">{s.awake}</p>
         <div className="mq-next">

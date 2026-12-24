@@ -9,12 +9,11 @@ import { useI18n } from '../../../i18n'
 import { ymdIn } from '../../../daily/prayer'
 import { countdownAvailable, countLocale, FastingCountdown } from '../../../native/fasting-countdown'
 import { fatwa } from '../fatwas'
-import { duration, fill, gregorianText, num, timeOf } from '../format'
+import { fill, gregorianText, num, timeOf } from '../format'
 import { PlaceSheet, usePlace, usePlaceName } from '../place'
 import { useNow } from '../prayer-state'
 import { EVENT as NAV_EVENT } from '../../../quran/route'
 import { Screen } from '../Screen'
-import { IcChevron } from '../icons'
 import { StoredText } from '../StoredText'
 import { loadPrayerChoices, prayerOptions, resolvePrayer } from '../store'
 import { TODAY } from '../strings-today'
@@ -22,6 +21,8 @@ import { countdownAt, countdownSpan, hoursMinutes, liveFits, monthTable, ramadan
 import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
 import { ramadanPageOf } from '../../occasions-art/ramadan-page'
 import { RAMADAN } from './strings-ramadan'
+import { RamadanParts, type PartsInput } from './parts/RamadanParts'
+import { timeLeft } from './parts/text'
 import './ramadan.css'
 import { daysText, RAMADAN_PATH } from './days-text'
 
@@ -65,6 +66,8 @@ export type RamadanView = {
   arc?: { from: Date; to: Date } | null
   openPlace: () => void
   toAdhkar: (e: MouseEvent) => void
+  /** What the sections under the head take (parts/RamadanParts.tsx): the same in both designs. */
+  parts: PartsInput
   sheets: ReactNode
 }
 
@@ -89,6 +92,8 @@ export function RamadanPage() {
   const rows = useMemo(() => (place && state ? monthTable(place, state.ramadan.days, opts) : null), [place, state, opts])
   const countdown = place && state?.phase === 'ramadan' ? countdownAt(place, now, state.ramadan.days, opts) : null
   const y = state ? num(state.ramadan.year, lang) : ''
+
+  const parts: PartsInput = { state, place, now, offset, opts }
 
   // The place's sheet: the same in both designs.
   const sheets = (
@@ -118,6 +123,7 @@ export function RamadanPage() {
             arc: place && countdown ? countdownSpan(place, countdown, opts) : null,
             openPlace: () => setSheet(true),
             toAdhkar,
+            parts,
             sheets,
           }}
         />
@@ -139,6 +145,7 @@ export function RamadanPage() {
             tz,
             openPlace: () => setSheet(true),
             toAdhkar,
+            parts,
             sheets,
           }}
         />
@@ -167,6 +174,8 @@ export function RamadanPage() {
             )}
             <p className="dt-note">{s.courtLine}</p>
           </section>
+
+          <RamadanParts input={parts} skin="daily" toAdhkar={toAdhkar} />
 
           {!place ? (
             <section className="dt-card dt-pad">
@@ -230,12 +239,6 @@ export function RamadanPage() {
             )
           )}
 
-          <a className="dt-mawaqif" href="/today/adhkar?part=fasting" onClick={toAdhkar} data-testid="ramadan-adhkar">
-            <span className="dt-mawaqif-text">
-              <b>{R.adhkar}</b>
-            </span>
-            <IcChevron />
-          </a>
           <Fatwa11916 lang={lang} />
         </>
       )}
@@ -277,13 +280,13 @@ export function TodayInRamadan({
       {countdown && (
         <div className="rm-count" data-testid="ramadan-countdown" data-kind={countdown.kind}>
           <span className="dt-muted">{countdown.kind === 'iftar' ? R.leftIftar : R.leftFajr}</span>
-          <span className="rm-count-left">{duration(countdown.at.getTime() - now.getTime(), lang, s)}</span>
+          <span className="rm-count-left">{timeLeft(countdown.at.getTime() - now.getTime(), lang, s)}</span>
           <span className="dt-muted">
             {countdown.kind === 'iftar' ? s.prayers.maghrib : s.prayers.fajr} {timeOf(countdown.at, lang, tz)}
           </span>
         </div>
       )}
-      {rowFast != null && <p className="dt-note">{fill(R.fastToday, { d: duration(rowFast, lang, s) })}</p>}
+      {rowFast != null && <p className="dt-note">{fill(R.fastToday, { d: timeLeft(rowFast, lang, s) })}</p>}
       {countdown && <LockCountdown countdown={countdown} now={now} lang={lang} tz={tz} placeName={placeName} />}
     </>
   )

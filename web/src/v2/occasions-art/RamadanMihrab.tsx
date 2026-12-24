@@ -5,29 +5,22 @@
 //     left); two lanterns hang in it while the occasions engine shows Ramadan and «مظهر المناسبات» is on;
 //   - the month's year, its day and its fast's length, the Lock Screen's countdown (the iPhone), the Supreme Court's line
 //     above the table;
-//   - «عند الإفطار»: the dhikr of the fast's end from the adhkar's own reviewed table (data/mawaqif.json «الصيام»,
-//     HadeethEnc 65511), in a double-ruled frame, with its grade, takhrij and link, and its meaning beside it;
+//   - the page's own sections (daily/ramadan/parts/RamadanParts.tsx, Ramadan 1.4.0): «عند الإفطار» with the dhikr in a
+//     manuscript's double rule, the suhoor's alarm and the fasting's adhkar as rows, «ختمة رمضان»;
 //   - the month's times, each day with its name and Friday marked, with the switch between suhoor and iftar and all the
 //     times; the fatwa on the end of suhoor.
 import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { langMeta, useI18n } from '../../i18n'
 import { useDaySky } from '../daily/day-clock'
-import { duration, fill, gregorianText, num, timeOf } from '../daily/format'
-import { hadeethEncUrl } from '../daily/hadith-client'
-import { IcChevron } from '../daily/icons'
-import { DhikrSay } from '../daily/mawaqif/DhikrSay'
-import { boxText, situation } from '../daily/mawaqif/mawaqif-model'
-import { mawaqifTrOf, useMawaqifTr } from '../daily/mawaqif/mawaqif-langs'
-import { useSayFiles } from '../daily/mawaqif/say-load'
-import { MAWAQIF } from '../daily/mawaqif/strings-mawaqif'
+import { fill, gregorianText, num, timeOf } from '../daily/format'
 import { daysText } from '../daily/ramadan/days-text'
 import { hoursMinutes } from '../daily/ramadan/ramadan-model'
 import { dateLong, Fatwa11916, LockCountdown, numLocale, type RamadanView } from '../daily/ramadan/RamadanPage'
+import { RamadanParts } from '../daily/ramadan/parts/RamadanParts'
+import { timeLeft } from '../daily/ramadan/parts/text'
 import { RAMADAN } from '../daily/ramadan/strings-ramadan'
 import { goBack } from '../daily/Screen'
-import { TrSourceLine } from '../daily/ToolParts'
-import { trSource } from '../daily/tr-source'
 import { TODAY } from '../daily/strings-today'
 import { useFit } from '../home/mihrab/fit'
 import { Arch } from '../home/mihrab/geo'
@@ -122,7 +115,7 @@ function Mihrab({ v }: { v: RamadanView }) {
   // the lead and the large line: the page's own words for where the month is
   const [lead, big] =
     c != null
-      ? [fast ? R.leftIftar : R.leftFajr, duration(c.at.getTime() - v.now.getTime(), lang, s)]
+      ? [fast ? R.leftIftar : R.leftFajr, timeLeft(c.at.getTime() - v.now.getTime(), lang, s)]
       : state.phase === 'ramadan'
         ? ['', fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })]
         : state.phase === 'off'
@@ -187,47 +180,6 @@ function Mihrab({ v }: { v: RamadanView }) {
   )
 }
 
-/** «عند الإفطار»: the stage of the adhkar's «الصيام» as reviewed; nothing where that table is not shown. */
-function AtIftar() {
-  const { lang, content } = useI18n()
-  const s = MAWAQIF[lang]
-  const say = useSayFiles()
-  const trFile = useMawaqifTr(content)
-  const sit = situation('iftar')
-  const stage = situation('fasting')?.stages.find((x) => x.id === 'iftar')
-  const item = sit?.stages[0]?.items[0]
-  if (!item || !stage?.name) return null
-  return (
-    <section aria-labelledby="rmh-iftar" data-testid="ramadan-iftar" data-hadith={item.hadith}>
-      <h2 className="rmh-h" id="rmh-iftar">
-        {stage.name[lang]}
-      </h2>
-      <div className="rmh-frame">
-        <p className="rmh-intro">{item.intro[lang]}</p>
-        <p className="rmh-dhikr" lang="ar" dir="rtl">
-          {boxText(item.segments)}
-        </p>
-      </div>
-      <DhikrSay files={say} k="mq:iftar-0" />
-      <p className="rmh-src">
-        <b lang="ar" dir="rtl">
-          {item.grade}
-        </b>
-        {item.attribution && (
-          <span lang="ar" dir="rtl">
-            {item.attribution}
-          </span>
-        )}
-        <i aria-hidden="true" />
-        <a href={hadeethEncUrl(item.hadith, lang)} target="_blank" rel="noopener">
-          {fill(s.hadithNo, { n: item.hadith })}
-        </a>
-      </p>
-      <TrSourceLine tr={trSource(item, mawaqifTrOf(trFile, item.hadith))} tier="3" />
-    </section>
-  )
-}
-
 export default function RamadanMihrab({ v }: { v: RamadanView }) {
   const { lang } = useI18n()
   const R = RAMADAN[lang]
@@ -263,7 +215,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                       {fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })}
                     </p>
                   )}
-                  {fast != null && <p className="rmh-fast">{fill(R.fastToday, { d: duration(fast, lang, s) })}</p>}
+                  {fast != null && <p className="rmh-fast">{fill(R.fastToday, { d: timeLeft(fast, lang, s) })}</p>}
                   {v.countdown && <LockCountdown countdown={v.countdown} now={v.now} lang={lang} tz={v.tz} placeName={v.placeName} />}
                 </>
               )}
@@ -273,15 +225,9 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
               </p>
             </section>
 
-            <AtIftar />
-            <a className="rmh-row" href="/today/adhkar?part=fasting" onClick={v.toAdhkar} data-testid="ramadan-adhkar">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-                <path d="M12 6.5C10 5 7 4.6 4 5v13c3-.4 6 0 8 1.5 2-1.5 5-1.9 8-1.5V5c-3-.4-6 0-8 1.5Z" />
-                <path d="M12 6.5V19" />
-              </svg>
-              <b>{R.adhkar}</b>
-              <IcChevron />
-            </a>
+            {/* «عند الإفطار», «منبّه السحور» beside «أذكار الصيام», and «ختمة رمضان» (Ramadan 1.4.0): the page's own sections,
+                in this page's hand (ramadan-mihrab.css) */}
+            <RamadanParts input={v.parts} skin="daily" toAdhkar={v.toAdhkar} />
 
             {!v.hasPlace ? (
               <section className="rmh-place">

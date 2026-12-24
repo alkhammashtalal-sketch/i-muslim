@@ -195,81 +195,67 @@
 [dir='rtl'] .rmh .dt-card > h2::after {
   background: linear-gradient(to left, var(--rmh-line), transparent);
 }
-/* the dhikr in a manuscript's double rule */
-.rmh-frame {
-  margin: 0 4px;
+/* «عند الإفطار», in the page's own hand (daily/ramadan/parts/): its title the section's own, folding at its end, and the
+ * dhikr in a manuscript's double rule */
+.rmh .rp-iftar > h2::after {
+  content: none;
+}
+.rmh .rp-iftar > h2 > .rp-fold {
+  flex: 1;
+  width: auto;
+}
+.rmh .rp-words {
+  margin: 10px 4px 0;
   padding: 14px 16px 12px;
   border: 1px solid var(--rmh-line);
   border-radius: 3px;
   outline: 1px solid var(--rmh-line);
   outline-offset: 3px;
-  text-align: center;
 }
-.rmh-intro {
+.rmh .rp-iftar .mq-intro {
   margin: 0;
+  font-weight: 400;
   font-size: 0.9375rem;
+  text-align: center;
   color: var(--muted);
 }
-.rmh-dhikr {
-  margin: 2px 0 0;
-  font-family: var(--font-text);
+.rmh .rp-iftar .mq-words {
   font-size: 1.625rem;
-  line-height: 2;
   text-wrap: balance;
 }
-.rmh .dhikr-hisn {
-  margin-top: 14px;
-}
-.rmh-src {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
+.rmh .rp-iftar .mq-src {
   justify-content: center;
-  gap: 2px 10px;
-  margin: 14px 0 0;
+  gap: 6px 12px;
+  margin-top: 14px;
   font-size: 0.875rem;
-  color: var(--muted);
 }
-.rmh-src b {
-  font-weight: 600;
-  color: var(--rmh-ink);
-}
-.rmh-src i {
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: var(--rmh-gold);
-}
-.rmh-src a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  text-decoration-color: var(--rmh-line);
+.rmh .rp-iftar .mq-full summary {
+  color: var(--gold-dark);
 }
 .rmh .tool-src-tr {
   justify-content: center;
 }
-/* the way to the fasting's adhkar: a row between two hairlines */
-.rmh-row {
-  display: flex;
-  align-items: center;
-  gap: 14px;
+/* the suhoor's alarm and the fasting's adhkar: rows between two hairlines */
+.rmh .dt-mawaqif {
   min-height: 58px;
+  margin: 0;
+  padding: 10px 0;
   border: solid var(--rmh-hair);
   border-width: 1px 0;
+  border-radius: 0;
+  background: none;
   color: var(--rmh-ink);
-  text-decoration: none;
 }
-.rmh-row b {
-  flex: 1;
+.rmh .dt-mawaqif + .dt-mawaqif {
+  margin-top: -28px;
+  border-top: 0;
+}
+.rmh .dt-mawaqif-text b {
   font-weight: 600;
   font-size: 1.0625rem;
 }
-.rmh-row:focus-visible,
-.rmh-src a:focus-visible,
+.rmh .dt-mawaqif:focus-visible,
+.rmh .rp-fold:focus-visible,
 .rmh-seg button:focus-visible {
   outline: 2px solid var(--rmh-gold);
   outline-offset: 2px;

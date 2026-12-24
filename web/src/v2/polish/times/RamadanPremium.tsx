@@ -13,9 +13,9 @@ import { fill, gregorianText, num, timeOf } from '../../daily/format'
 import { daysText } from '../../daily/ramadan/days-text'
 import { hoursMinutes } from '../../daily/ramadan/ramadan-model'
 import { dateLong, Fatwa11916, numLocale, TodayInRamadan, type RamadanView } from '../../daily/ramadan/RamadanPage'
+import { RamadanParts } from '../../daily/ramadan/parts/RamadanParts'
 import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
 import { TODAY } from '../../daily/strings-today'
-import { IcChevron } from '../../daily/icons'
 import { PremiumPage } from '../empty/PremiumPage'
 import { TIMES_PREMIUM } from './strings-times-premium'
 import { useTpInk } from './use-tp-ink'
@@ -87,6 +87,9 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
             <p className="tp-court" data-testid="ramadan-court">
               {s.courtLine}
             </p>
+
+            {/* «عند الإفطار», «منبّه السحور» beside «أذكار الصيام», and «ختمة رمضان» (Ramadan 1.4.0): the page's own sections */}
+            <RamadanParts input={v.parts} skin="premium" toAdhkar={v.toAdhkar} />
 
             {!v.hasPlace ? (
               <section className="tp-card tp-pad">
@@ -201,15 +204,6 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
               )
             )}
 
-            <section className="tp-card tp-list">
-              <a className="tp-link dt-mawaqif" href="/today/adhkar?part=fasting" onClick={v.toAdhkar} data-testid="ramadan-adhkar">
-                <span className="tp-mark" aria-hidden="true" />
-                <span className="tp-link-text">
-                  <span className="tp-row-title">{R.adhkar}</span>
-                </span>
-                <IcChevron />
-              </a>
-            </section>
             <div className="tp-fatwa">
               <Fatwa11916 lang={lang} />
             </div>

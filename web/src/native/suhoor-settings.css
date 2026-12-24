@@ -1,0 +1,54 @@
+/* «منبّه السحور»'s controls (SuhoorSettings.tsx): the settings' own rows and chips; only the minutes' wrap and the space
+ * between the groups are here. Loaded with the controls, never at the first screen. */
+.suhoor-controls {
+  display: grid;
+  gap: 12px;
+}
+.suhoor-min {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  /* the inset of the group's own rows and lines (answer.css .v2-set-group), so no choice touches its edge */
+  padding: 10px 14px 12px;
+}
+/* the words centred by their ink (CLAUDE.md §8): ink-centre.ts sets --ink-x/--ink-y, the paddings' sums kept */
+.suhoor-min .dt-chip {
+  padding: calc(4px + var(--ink-y, 0px)) calc(14px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(14px + var(--ink-x, 0px));
+}
+/* its hint, read by the switch as one block: the same inset as the group's other lines */
+.suhoor-hint > .v2-set-hint {
+  margin: 0 14px;
+  padding: 8px 0 10px;
+}
+/* In the Ramadan page's sheet the groups lie on the sheet's own paper with a rule between them, as the board has them in
+ * one card (r140/boards/suhoor-settings): one frame, the sheet's (CLAUDE.md §8). In the settings they stay its groups. */
+.sheet-body > .suhoor-controls {
+  gap: 0;
+}
+.sheet-body > .suhoor-controls > .v2-set-group {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+.sheet-body > .suhoor-controls > .v2-set-group + .v2-set-group,
+.sheet-body > .suhoor-controls > .v2-set-group > .row + .row {
+  border-top: 1px solid var(--border);
+}
+.sheet-body > .suhoor-controls > .v2-set-group > * + *:not(.row) {
+  border-top: 0;
+}
+.sheet-body > .suhoor-controls > .v2-set-group > .row:not(.row-seg-only) {
+  padding: 8px 0;
+}
+.sheet-body > .suhoor-controls > .v2-set-group > .v2-set-hint,
+.sheet-body > .suhoor-controls > .v2-set-group > .suhoor-hint > .v2-set-hint {
+  margin: 0;
+  padding: 0 0 12px;
+}
+.sheet-body > .suhoor-controls > .v2-set-group > .suhoor-min {
+  padding: 0 0 12px;
+}
+.sheet-body > .suhoor-controls > .v2-set-group > .sound-rows {
+  margin: 0 0 10px;
+}

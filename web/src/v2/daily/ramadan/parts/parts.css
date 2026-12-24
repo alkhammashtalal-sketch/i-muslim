@@ -1,0 +1,105 @@
+/* The Ramadan page's sections (Ramadan 1.4.0; RamadanParts.tsx, KhatmaSheet.tsx): the daily screens' own cards, rows and
+ * buttons; here only what they lack: the fold of «عند الإفطار», the iftar's words with no box of their own (one frame for
+ * a section, CLAUDE.md §8), and the khatma's lines. Loaded with the page, never at the first screen. */
+.rp-iftar {
+  scroll-margin-top: calc(env(safe-area-inset-top, 0px) + 72px);
+}
+.rp-iftar h2 {
+  margin: 0;
+}
+.rp-fold {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.rp-fold > svg {
+  flex: none;
+  transform: rotate(90deg);
+  transition: transform 160ms ease;
+}
+[dir='rtl'] .rp-fold > svg {
+  transform: rotate(-90deg);
+}
+.rp-fold[aria-expanded='true'] > svg {
+  transform: rotate(-90deg);
+}
+[dir='rtl'] .rp-fold[aria-expanded='true'] > svg {
+  transform: rotate(90deg);
+}
+.rp-words {
+  padding: 4px 0 8px;
+}
+.rp-row {
+  width: 100%;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.rp-khatma h2 {
+  margin: 0 0 4px;
+}
+/* the buttons' words centred by their ink (CLAUDE.md §8): ink-centre.ts sets --ink-x/--ink-y, the paddings' sums kept */
+.rp-khatma .dt-btn {
+  padding: calc(4px + var(--ink-y, 0px)) calc(18px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(18px + var(--ink-x, 0px));
+}
+.rp-plan {
+  margin: 4px 0;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--text);
+}
+.rp-khatma .rd-progress {
+  margin: 12px 0;
+}
+.rp-btns {
+  margin-top: 8px;
+}
+.rp-open {
+  margin-top: 12px;
+}
+/* the row under «عند الإفطار»: the page's own gap alone, as between its cards */
+.rp-iftar ~ .dt-mawaqif {
+  margin-top: 0;
+}
+.rp-done {
+  min-height: 44px;
+  margin-top: 8px;
+}
+.rp-sheet {
+  display: grid;
+  gap: 8px;
+}
+.rp-sheet > p {
+  margin: 0;
+}
+/* the three counts share the whole line */
+.rp-sheet .segmented {
+  display: flex;
+}
+.rp-sheet .segmented button {
+  flex: 1;
+  padding: calc(4px + var(--ink-y, 0px)) calc(14px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(14px + var(--ink-x, 0px));
+}
+.rp-pick {
+  display: grid;
+}
+.rp-start {
+  width: 100%;
+  margin-top: 8px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rp-fold > svg {
+    transition: none;
+  }
+}

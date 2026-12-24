@@ -30,7 +30,8 @@ import { IcAdjust, IcBook, IcCalendar, IcCheckBadge, IcChevron, IcChevronPrev, I
 import { AddDaySheet, AddOccasionsSheet, useDeviceCalendar } from './DeviceCalendarSheets'
 import { DEVCAL } from './strings-devcal'
 import { Screen } from './Screen'
-import { loadGlobalOffset, loadHijriOffset, saveHijriOffset } from './store'
+import { loadGlobalOffset, loadHijriOffset } from './store'
+import { OffsetChoices } from './HijriAdjust'
 import { TODAY } from './strings-today'
 
 const DAY = 86_400_000
@@ -293,40 +294,6 @@ export function Calendar() {
         <OffsetChoices userOffset={userOffset} set={setUserOffset} />
       </Sheet>
     </Screen>
-  )
-}
-
-/** «ضبط التاريخ»'s body: the user's offset now and its three choices (−1, none, +1, within ±2). */
-function OffsetChoices({ userOffset, set }: { userOffset: number; set: (v: number) => void }) {
-  const { lang } = useI18n()
-  const s = TODAY[lang]
-  return (
-    <>
-      <p className="dt-body">{fill(s.offsetNow, { n: num(userOffset, lang) })}</p>
-      <div className="dt-chips">
-        {(
-          [
-            [s.minusDay, userOffset - 1],
-            [s.resetOffset, 0],
-            [s.plusDay, userOffset + 1],
-          ] as const
-        ).map(([label, v]) => (
-          <button
-            key={label}
-            type="button"
-            className="dt-chip"
-            disabled={v < -2 || v > 2}
-            aria-pressed={label === s.resetOffset ? userOffset === 0 : undefined}
-            onClick={() => {
-              set(v)
-              saveHijriOffset(v)
-            }}
-          >
-            {label}
-          </button>
-        ))}
-      </div>
-    </>
   )
 }
 

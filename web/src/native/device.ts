@@ -5,7 +5,7 @@
 import { LocalNotifications } from '@capacitor/local-notifications'
 import type { Lang } from '../../../shared/api'
 import { savedPlace, type Place } from '../daily/location'
-import type { AsrSchool, Method } from '../daily/prayer'
+import { ymdIn, type AsrSchool, type Method } from '../daily/prayer'
 import { pushMessage } from '../daily/notify-text'
 import { isLang } from '../i18n'
 import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
@@ -40,6 +40,7 @@ import { suhoorSide, SuhoorAlarm } from './suhoor-device'
 import { loadSuhoorPrefs, saveSuhoorPrefs, suhoorActive, type SuhoorPrefs } from './suhoor'
 import { loadMyEvents, saveMyEvents, type MyEvents } from './my-calendar'
 import { loadMosquePrefs } from '../daily/saved-mosques'
+import { tapUrl } from './iftar-tap'
 
 /** «أذكار الصباح» / «أذكار المساء» (the widgets' own words), each opening its page. */
 export const adhkarTexts = (lang: string): AdhkarTexts => {
@@ -352,12 +353,17 @@ export async function applyAdhanPrefs(next: AdhanPrefs, lang: string, ask = fals
   return { alarm: full.length > 0 && full.every((p) => caps.alarm[p]), denied }
 }
 
-/** Where a tapped alert leads (the url pushMessage gave it: the prayer times, or the reader for the portion). */
+/** Where a tapped alert leads (the url pushMessage gave it: the prayer times, or the reader for the portion; on a day of
+ *  Ramadan the Maghrib adhan's leads to «عند الإفطار», iftar-tap.ts). */
 export function onAlertTap(go: (path: string) => void) {
   const h = LocalNotifications.addListener('localNotificationActionPerformed', (a) => {
     const extra = a.notification.extra as { url?: unknown; kind?: unknown } | undefined
     const url = extra?.url
-    if (typeof url === 'string' && url.startsWith('/')) go(url)
+    if (typeof url === 'string' && url.startsWith('/')) {
+      const server = lastServerHijri()
+      const tz = savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
+      go(tapUrl(url, extra?.kind, ymdIn(new Date(), tz), totalOffset(loadHijriOffset(), server.offset), server.occasions))
+    }
     // «الأذان كاملًا» where no alarm rings it (add-on 0072-add248 §2.2): the tap plays it inside the app (adhan-try.ts).
     if (platform() === 'ios') {
       const at = (a.notification.schedule as { at?: unknown } | undefined)?.at
