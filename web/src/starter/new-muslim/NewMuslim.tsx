@@ -15,6 +15,7 @@ import { contentDir } from '../../v2/lang/served'
 import { fill, num } from '../../v2/daily/format'
 import { IcBook, IcCheckBadge, IcChevron } from '../../v2/daily/icons'
 import { openToday, Screen } from '../../v2/daily/Screen'
+import { InStyle } from '../../v2/in-style'
 import { hasLesson, lessonPath, LESSONS } from '../../lessons/registry'
 import { STEPS as STARTER } from '../progress'
 import { NM_PATH, NM_PLAN, NM_STEPS, nmStepOfPath, nmStepPath, PLAN_DAYS, questionsOf, SCREENS, stepById, type Link, type NmQuestion, type NmStep } from './data'
@@ -444,6 +445,9 @@ function IslamHouseCard({ lang }: { lang: Lang }) {
 // path and a step with every text and button of this page (premium/NewMuslimPremium.tsx). Off, the branch is dead
 // code and its chunk is not in the build (as VITE_POLISH_G1, v2/polish/flag.ts).
 const Premium = import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' ? lazy(() => import('./premium/NewMuslimPremium')) : null
+// The same page in «حبر» (theme/newmuslim/NewMuslimInk.tsx, the board newmuslim.png of all-pages-1224), beside it in a build
+// with VITE_THEME_INK=on as well; in any other build it is null (v2/in-style.tsx).
+const NmInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' ? lazy(() => import('../../theme/newmuslim/NewMuslimInk')) : null
 
 /** /today/newmuslim and /today/newmuslim/<step>. */
 export function NewMuslim() {
@@ -453,12 +457,15 @@ export function NewMuslim() {
   useEffect(() => {
     if (id && !step) navigate(NM_PATH, { replace: true })
   }, [id, step])
-  if (import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && Premium)
-    return id && !step ? null : (
+  if (import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && Premium) {
+    if (id && !step) return null
+    const ornate = (
       <Suspense fallback={null}>
         <Premium step={step} lang={lang} />
       </Suspense>
     )
+    return NmInk ? <InStyle ink={<NmInk step={step} lang={lang} />} ornate={ornate} /> : ornate
+  }
   if (id) return step ? <StepPage key={step.id} step={step} lang={lang} /> : null
   return <IndexPage lang={lang} />
 }
