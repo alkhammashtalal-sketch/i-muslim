@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Download · Muslim</title>
-<meta name="description" content="Download the Muslim app from the App Store, or open it on the web in any browser.">
+<meta name="description" content="Download the Muslim app from the App Store or the Play Store, or open it on the web in any browser.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f4ef">
 <meta name="referrer" content="no-referrer">
@@ -23,18 +23,18 @@
   </header>
 
   <main>
-    <!-- The page of the stable link /get of every QR code (add-on 0072-add81 §2): an iPhone is sent to the App Store
-         before it reaches it; Android and computers see it. The Play Store button comes from site/src/stores.js and
-         becomes a link to the store once the app is published there. -->
+    <!-- The page of the stable link /get of every QR code (add-on 0072-add81 §2, and the update of 20 Dec 17:10):
+         assets/route.js sends a device to its own store (Play Store or App Store); any other device keeps the page with
+         both buttons. The Play Store button comes from site/src/stores.js. -->
     <section class="hero">
       <h1>Get the app</h1>
       <p class="lead">Choose your device’s store, or open Muslim on the web in any browser.</p>
       <div class="stores">
         <a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">Download on the App Store</a>
-        <span class="btn" data-store="google-play" role="link" aria-disabled="true">Play Store: in testing</span>
+        <a class="btn" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim" rel="noopener noreferrer">Download on the Play Store</a>
         <a class="btn" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/?lang=en" rel="noopener noreferrer">Open on the web</a>
       </div>
-      <p class="platforms">The Android app is in Google’s testing before it is published on the store. Until then, you can open Muslim on the web in your phone’s browser.</p>
+      <p class="platforms">Muslim is on the App Store and the Play Store, and you can also open it on the web in your phone’s browser.</p>
     </section>
   </main>
 
@@ -48,5 +48,6 @@
     </nav>
   </footer>
 </div>
+<script src="/assets/route.js" defer></script>
 </body>
 </html>

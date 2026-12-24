@@ -23,6 +23,11 @@ const TYPES = {
   '.svg': 'image/svg+xml',
   '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
+  // the muezzins' clips (add-on 0072-add277 §1.4), as Cloudflare types them
+  '.m4a': 'audio/mp4',
+  '.ogg': 'audio/ogg',
+  '.caf': 'audio/x-caf',
 }
 
 /** public/_headers as [pattern RegExp, [name, value][]][] (Cloudflare's format: a path line, then indented headers). */
@@ -100,6 +105,11 @@ export function createServer() {
     const url = new URL(req.url ?? '/', 'http://localhost')
     const headers = {}
     for (const [re, hs] of rules) if (re.test(url.pathname)) for (const [k, v] of hs) headers[k.toLowerCase()] = v
+    // plain http on this machine: WebKit upgrades even 127.0.0.1 under upgrade-insecure-requests (Chrome spares
+    // localhost), so the page would ask for https://127.0.0.1 and load nothing; the deployed site is https, where the
+    // directive changes nothing. The rest of the policy stays as it is (add-on 0072-add281: the checks run on WebKit).
+    if (headers['content-security-policy']) headers['content-security-policy'] = headers['content-security-policy'].replace(/;\s*upgrade-insecure-requests/, '')
+    delete headers['strict-transport-security']
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       res.writeHead(405, headers).end()
       return

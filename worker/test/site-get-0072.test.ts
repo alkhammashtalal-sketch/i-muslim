@@ -46,13 +46,13 @@ const ASSETS = {
   },
 }
 const get = (headers: Record<string, string>, opts: { path?: string; method?: string; play?: string | null } = {}) =>
-  handle(new Request(`${SITE}${opts.path ?? '/get'}`, { method: opts.method ?? 'GET', headers }), { ASSETS }, opts.play === undefined ? PLAY_STORE_URL : opts.play) as Promise<Response>
+  handle(new Request(`${SITE}${opts.path ?? '/get'}`, { method: opts.method ?? 'GET', headers }), { ASSETS }, opts.play === undefined ? null : opts.play) as Promise<Response>
 
 describe('site/src/get.js, unused since add209: the module still decides as add-on 0072-add81 §2.1 wrote it', () => {
-  it('the deployed site does not run it: no Worker code in site/wrangler.jsonc, and /get is a _redirects rule', () => {
+  it('the deployed site does not run it: no Worker code in site/wrangler.jsonc, and /get is the page get.html (assets/route.js, no _redirects rule)', () => {
     const cfg = fs.readFileSync(path.join(ROOT, 'site/wrangler.jsonc'), 'utf8')
     expect(cfg).not.toMatch(/"main"|"run_worker_first"|"binding"/)
-    expect(fs.readFileSync(path.join(PUBLIC, '_redirects'), 'utf8').split('\n')).toContain('/get / 302')
+    expect(fs.readFileSync(path.join(PUBLIC, '_redirects'), 'utf8').split('\n')).not.toContain('/get / 302')
     expect(fs.readFileSync(path.join(ROOT, 'site/src/get.js'), 'utf8').split('\n')[0]).toMatch(/^\/\/ Unused since add-on 0072-add209/)
   })
 
@@ -65,14 +65,15 @@ describe('site/src/get.js, unused since add209: the module still decides as add-
     }
   })
 
-  it('Android: 200, the download page with the Play Store disabled, «قيد الاختبار», as curl -A Android sees it', async () => {
-    expect(PLAY_STORE_URL).toBeNull()
+  it('Android, with no Play URL passed to the module: 200, the download page, its own Play Store link and no «قيد الاختبار»', async () => {
+    // The module is tested as it decided before the Play Store opened: the Play URL passed in is null (the site's own constant is set since 20 Dec).
+    expect(PLAY_STORE_URL).toBe('https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim')
     for (const ua of [UA.android, UA.samsung, 'Android']) {
       const r = await get({ 'user-agent': ua })
       expect(r.status, ua).toBe(200)
       const html = await r.text()
-      expect(html).toContain('<span class="btn" data-store="google-play" role="link" aria-disabled="true">بلاي ستور: قيد الاختبار</span>')
-      expect(html).not.toMatch(/play\.google\.com/)
+      expect(html).toContain(playButton('ar'))
+      expect(html).not.toContain('قيد الاختبار')
     }
   })
 
@@ -86,7 +87,7 @@ describe('site/src/get.js, unused since add209: the module still decides as add-
       expect(a, ua).toBeGreaterThan(0)
       expect(p, ua).toBeGreaterThan(a)
       expect(html).toContain(`href="${APP_STORE_URL}"`)
-      expect(html).toContain('قيد الاختبار')
+      expect(html).not.toContain('قيد الاختبار')
     }
   })
 
@@ -154,12 +155,8 @@ describe('the Play Store button (add-on 0072-add81 §2.2, its name add-on 0072-a
     expect(playButton('en', null)).toContain('>Play Store: in testing<')
   })
 
-  it('looks disabled without opacity, so «قيد الاختبار» stays AA (CLAUDE.md §8)', () => {
-    const css = fs.readFileSync(path.join(PUBLIC, 'assets/site.css'), 'utf8')
-    const rule = css.match(/\n\.btn\[aria-disabled='true'\] \{([^}]*)\}/)![1]
-    expect(rule).toMatch(/color: var\(--muted-strong\);/)
-    expect(rule).toMatch(/background: var\(--card\);/)
-    expect(rule).not.toMatch(/opacity/)
+  it('the disabled-pill rule is gone from site.css: no Play Store pill is disabled any more (20 Dec)', () => {
+    expect(fs.readFileSync(path.join(PUBLIC, 'assets/site.css'), 'utf8')).not.toMatch(/aria-disabled/)
   })
 })
 
@@ -198,5 +195,101 @@ describe('the QR code of /get (add-on 0072-add81 §2.3)', () => {
     const again = PNG.sync.read(await qrPng())
     expect([again.width, again.height]).toEqual([png.width, png.height])
     expect(Buffer.compare(again.data, png.data)).toBe(0)
+  })
+})
+
+// Talal, 20 Dec 17:07 (relay/w1/QUEUE.md «تحديث 20 ديس 17:10»): the Play Store on the site, beside the App Store.
+describe('the Play Store on the site (20 Dec)', () => {
+  const PLAY_LINK = 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim'
+  const route = require(path.join(PUBLIC, 'assets/route.js')) as { storeFor(ua: string, touch?: number): string | null; urlFor(s: string | null): string | null; APP_STORE: string; PLAY_STORE: string }
+  const read = (f: string) => fs.readFileSync(path.join(PUBLIC, f), 'utf8')
+  const pages = (): string[] => {
+    const out: string[] = []
+    const walk = (d: string) => {
+      for (const e of fs.readdirSync(path.join(PUBLIC, d), { withFileTypes: true })) {
+        if (e.isDirectory()) walk(path.join(d, e.name))
+        else if (e.name === 'index.html' && d !== '') out.push(path.join(d, e.name))
+      }
+    }
+    walk('')
+    return ['index.html', ...out.filter((f) => /^[a-z]{2,3}\/index\.html$/.test(f))]
+  }
+
+  it('the link is the canonical listing with no hl parameter, the same in the site constants, the script, the switch and every page', () => {
+    expect(PLAY_STORE_URL).toBe(PLAY_LINK)
+    expect(route.PLAY_STORE).toBe(PLAY_LINK)
+    expect(route.APP_STORE).toBe(APP_STORE_URL)
+    expect(JSON.parse(fs.readFileSync(path.join(ROOT, 'site/src/site-config.json'), 'utf8')).playStoreUrl).toBe(PLAY_LINK)
+    for (const f of ['get.html', 'en/get.html', 'app.html', ...pages()]) {
+      const links = read(f).match(/https:\/\/play\.google\.com[^"]*/g) ?? []
+      expect(links.length, f).toBeGreaterThan(0)
+      for (const l of links) expect(l, f).toBe(PLAY_LINK)
+    }
+  })
+
+  it('assets/route.js: Android to the Play Store, iPhone and iPad to the App Store, everything else stays', () => {
+    for (const ua of [UA.android, UA.samsung, 'Android']) expect(route.urlFor(route.storeFor(ua)), ua).toBe(PLAY_LINK)
+    for (const ua of [UA.iphone, UA.ipad, UA.iphoneCamera, 'iPhone']) expect(route.urlFor(route.storeFor(ua)), ua).toBe(APP_STORE_URL)
+    // an iPad that asks for the desktop site says Macintosh but has a touch screen; a Mac has none
+    expect(route.storeFor(UA.mac, 5)).toBe('app-store')
+    for (const ua of [UA.mac, UA.windows, 'curl/8.7.1', '']) expect(route.urlFor(route.storeFor(ua, 0)), ua).toBeNull()
+    expect(route.storeFor(undefined as unknown as string)).toBeNull()
+    // crawlers stay on the page, Googlebot's phone (which says Android) included
+    for (const ua of ['Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) AppleWebKit/537.36 Chrome/141.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)', 'facebookexternalhit/1.1', 'Twitterbot/1.0', 'Slackbot-LinkExpanding 1.0', 'Mozilla/5.0 (iPhone) AppleWebKit (compatible; Applebot/0.1)']) expect(route.storeFor(ua), ua).toBeNull()
+  })
+
+  it('assets/route.js in a browser: location.replace to the store for a phone, nothing for a computer', () => {
+    const run = (userAgent: string, maxTouchPoints = 0) => {
+      const calls: string[] = []
+      const win = { location: { replace: (u: string) => calls.push(u) }, navigator: { userAgent, maxTouchPoints } }
+      new Function('window', 'module', read('assets/route.js').replace(/typeof window !== 'undefined' \? window : null/, 'window'))(win, undefined)
+      return calls
+    }
+    expect(run(UA.android)).toEqual([PLAY_LINK])
+    expect(run(UA.iphone)).toEqual([APP_STORE_URL])
+    expect(run(UA.ipad)).toEqual([APP_STORE_URL])
+    expect(run(UA.mac)).toEqual([])
+    expect(run(UA.windows)).toEqual([])
+    expect(run('Mozilla/5.0 (Linux; Android 6.0.1) Mobile Safari/537.36 (compatible; Googlebot/2.1)')).toEqual([])
+  })
+
+  it('/get and /app load only that script, the file the CSP allows (script-src self, no inline), and it does nothing else', () => {
+    for (const f of ['get.html', 'en/get.html', 'app.html']) expect(read(f).match(/<script\b[^>]*>/g), f).toEqual(['<script src="/assets/route.js" defer>'])
+    expect(read('assets/route.js')).not.toMatch(/\beval\(|new Function|document\.write|innerHTML|XMLHttpRequest|fetch\(/)
+  })
+
+  it('no «قيد الاختبار» / testing mark and no «أندرويد» / Android / Google Play wording in what a reader sees, on any page of the site', () => {
+    const files = ['get.html', 'en/get.html', 'app.html', ...pages(), ...fs.readdirSync(path.join(PUBLIC, 'i18n')).filter((f) => f.endsWith('.json')).map((f) => `i18n/${f}`), ...fs.readdirSync(path.join(PUBLIC, 'i18n/ai')).map((f) => `i18n/ai/${f}`)]
+    expect(files.length).toBeGreaterThan(70)
+    for (const f of files) {
+      const t = read(f).replace(/<!--[\s\S]*?-->/g, '')
+      expect(t, f).not.toMatch(/play_state|قيد الاختبار|in testing|أندرويد|اندرويد|Android|Google Play/i)
+    }
+  })
+
+  it('every one of the 32 home pages shows the Play Store button and its QR code beside the App Store’s, in its own words', () => {
+    const langs = pages()
+    expect(langs.length).toBe(32)
+    for (const f of langs) {
+      const h = read(f)
+      const a = h.indexOf(`<a class="store" href="${APP_STORE_URL}"`)
+      const p = h.indexOf(`<a class="store" href="${PLAY_LINK}"`)
+      const w = h.indexOf('<a class="store web" data-web ')
+      expect(a, f).toBeGreaterThan(0)
+      expect(p, f).toBeGreaterThan(a)
+      expect(w, f).toBeGreaterThan(p)
+      expect(h, f).toContain('<img class="qr" src="/img/qr-play.svg"')
+      expect(h, f).toContain('<div class="ways three" id="ways">')
+      expect(h.match(/<b data-t="play">([^<]+)<\/b>/)?.[1], f).toBeTruthy()
+      expect(h, f).not.toMatch(/<b data-t="play">[^<]*(google|جوجل)/i)
+    }
+    expect(read('index.html')).toContain('<b data-t="play">بلاي ستور</b>')
+    expect(read('en/index.html')).toContain('<b data-t="play">Play Store</b>')
+  })
+
+  it('qr-play.svg is the site’s code for the Play link and reads back as exactly that link', async () => {
+    expect(read('img/qr-play.svg')).toBe(await qrSvg(PLAY_LINK))
+    const png = PNG.sync.read(await qrPng(PLAY_LINK, 8))
+    expect(jsQR(new Uint8ClampedArray(png.data), png.width, png.height)?.data).toBe(PLAY_LINK)
   })
 })

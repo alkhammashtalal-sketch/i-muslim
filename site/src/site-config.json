@@ -1,0 +1,4 @@
+{
+  "_about": "The one switch of the Play Store (add-on 0072-add277 §1.5, proposal م9). Open since Talal's word of 20 Dec 17:07: the listing's own address with no `hl`, so it opens in the device's language. `node site/scripts/site-build.mjs` writes img/qr-play.svg and facts.js, and the home page shows the Play Store's button and its QR code beside the App Store's, in every language.",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim"
+}

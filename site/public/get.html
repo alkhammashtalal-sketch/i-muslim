@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>التحميل · مسلم</title>
-<meta name="description" content="حمّل تطبيق «مسلم» من آب ستور، أو افتحه على الويب من أي متصفح.">
+<meta name="description" content="حمّل تطبيق «مسلم» من آب ستور أو بلاي ستور، أو افتحه على الويب من أي متصفح.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f4ef">
 <meta name="referrer" content="no-referrer">
@@ -23,17 +23,17 @@
   </header>
 
   <main>
-    <!-- صفحة الرابط الثابت /get لكل رمز QR (الملحق 0072-add81 §2): الآيفون يُحوَّل إلى آب ستور قبل أن يصلها، وتظهر
-         لأندرويد وللحاسوب. زر بلاي ستور من site/src/stores.js، ويصير رابطًا إلى المتجر حين يُنشر التطبيق فيه. -->
+    <!-- صفحة الرابط الثابت /get لكل رمز QR (الملحق 0072-add81 §2، وتحديث 20 ديس 17:10): assets/route.js يحوّل جهازًا
+         إلى متجره (بلاي ستور أو آب ستور)، وتبقى الصفحة بالزرين لغيره. زر بلاي ستور من site/src/stores.js. -->
     <section class="hero">
       <h1>حمّل التطبيق</h1>
       <p class="lead">اختر متجر جهازك، أو افتح «مسلم» على الويب من أي متصفح.</p>
       <div class="stores">
         <a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">حمّله من آب ستور</a>
-        <span class="btn" data-store="google-play" role="link" aria-disabled="true">بلاي ستور: قيد الاختبار</span>
+        <a class="btn" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim" rel="noopener noreferrer">حمّله من بلاي ستور</a>
         <a class="btn" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/" rel="noopener noreferrer">افتح على الويب</a>
       </div>
-      <p class="platforms">تطبيق أندرويد في اختبار جوجل قبل نشره في المتجر، وتستطيع الآن أن تفتح «مسلم» على الويب من متصفح جوالك.</p>
+      <p class="platforms">«مسلم» في آب ستور وبلاي ستور، وتستطيع أن تفتحه على الويب من متصفح جوالك.</p>
     </section>
   </main>
 
@@ -47,5 +47,6 @@
     </nav>
   </footer>
 </div>
+<script src="/assets/route.js" defer></script>
 </body>
 </html>
