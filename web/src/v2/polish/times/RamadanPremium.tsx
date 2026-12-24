@@ -1,7 +1,7 @@
 // «رمضان» in the premium design (relay/w1/topics/times-premium.md B12 item 4; the board's final-4-ramadan), read only in a
 // build with VITE_POLISH_TIMES=on. It draws the Ramadan page's own state, rows, countdown and words (RamadanPage.tsx
 // RamadanView; ramadan-model.ts monthTable with Umm al-Qura's Ramadan Isha, as it is); nothing is computed here.
-//   - the countdown card with the night painting (t_night.png, as approved): before Ramadan the days left, its number
+//   - the countdown card with the night painting (t_night.webp: the approved t_night.png, 568 KB, at 108 KB, the same to the eye): before Ramadan the days left, its number
 //     large, in the page's own sentence («يبقى على رمضان {d}»); in Ramadan the page's own day, countdown and Lock Screen;
 //   - the Supreme Court's line, as it is;
 //   - the switch «السحور والإفطار / كل المواقيت»: by default the day, the date, the end of suhoor (Fajr), iftar
@@ -22,7 +22,7 @@ import { courtLine } from '../../daily/court-line'
 import { PremiumPage } from '../empty/PremiumPage'
 import { TIMES_PREMIUM } from './strings-times-premium'
 import { useTpInk } from './use-tp-ink'
-import night from './art/t_night.png'
+import night from './art/t_night.webp'
 import '../../daily/ramadan/ramadan.css'
 import './times-premium.css'
 
