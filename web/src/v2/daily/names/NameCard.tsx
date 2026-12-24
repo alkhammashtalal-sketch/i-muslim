@@ -29,7 +29,7 @@ import { bookIdOfShamela, bookIdOfTitle } from '../../../library/library-path'
 import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react'
 import type { PassageResponse, TafsirText } from '../../../../../shared/api'
 import { Mkp } from '../../../components/Ornaments'
-import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type SkyClear, type SkyStar } from './sky-stars'
+import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, STAR_LETTER, type SkyClear, type SkyStar } from './sky-stars'
 import { useI18n } from '../../../i18n'
 import { AyahEnd } from '../../../quran/AyahEnd'
 import { getKatheerEn, type QfTafsir } from '../../../quran/api'
@@ -130,14 +130,15 @@ function SkyStarsLayer() {
       const h = box.height
       if (!(w > 0 && h > 0)) return
       const clear: SkyClear[] = []
-      const add = (sel: string, oval = false) => {
+      const add = (sel: string, oval = false, more = 0) => {
         head.querySelectorAll<HTMLElement>(sel).forEach((el) => {
           const r = el.getBoundingClientRect()
-          if (r.width > 0 && r.height > 0) clear.push({ x: (r.left - box.left) / w, y: (r.top - box.top) / h, w: r.width / w, h: r.height / h, oval })
+          if (r.width > 0 && r.height > 0) clear.push({ x: (r.left - more - box.left) / w, y: (r.top - more - box.top) / h, w: (r.width + 2 * more) / w, h: (r.height + 2 * more) / h, oval })
         })
       }
       add('.nc-shamsa', true)
-      add('.nc-line')
+      // 10 px from its letters with placeStars' own 3 (the council of 24 Dec 2026, item 1)
+      add('.nc-line', false, STAR_LETTER - 3)
       add('.nc-listen')
       const placed = placeStars(w, h, 1, clear, 31)
       setStars({ w, h, d: placed.map(starPath), hearts: placed })

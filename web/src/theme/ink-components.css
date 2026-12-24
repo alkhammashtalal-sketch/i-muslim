@@ -13,7 +13,7 @@
   background: transparent;
 }
 /* The light of the time, behind everything (theme/ink-runtime.ts adds it): a warm glow in the top 300 points by day,
- * the night's gradient over the whole page and its still stars in the top 330 by night, a faint light from below at
+ * the night's gradient over the whole page and its still stars over the title alone by night, a faint light from below at
  * «السحر». It replaces
  * the sky band of «مزخرف» (.v2-sky); it never moves, so «تقليل الحركة» has nothing to stop. Named as the body's own child: the home's sky
  * («السماء», sky-full.css) has its own class ink-light, older than «حبر», which these rules must not reach. */
@@ -41,9 +41,14 @@ body > .ink-light svg {
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] body > .ink-light svg {
   display: block;
   position: absolute;
-  inset: 0 0 auto 0;
+  /* its foot on the status area's foot (ink-engine.ts STARS_H); off the screen where that area is under 44 (a browser, the
+   * SE, Android), whose own signs fill it */
+  top: -400px;
+  top: min(calc(env(safe-area-inset-top) - 60px), calc((env(safe-area-inset-top) - 44px) * 9));
+  right: 0;
+  left: 0;
   width: 100%;
-  height: 330px;
+  height: 60px;
 }
 :root[data-style='ink']:not([data-ink-home]) .v2-sky {
   visibility: hidden;

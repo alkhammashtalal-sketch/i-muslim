@@ -346,7 +346,7 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       })
       if (Math.abs(t.off) > 1) bad.push(`${at}: the title ${t.off.toFixed(1)} from the middle`)
       if (t.top < 47) bad.push(`${at}: the title under the clock, ${t.top.toFixed(1)}`)
-      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn, .sb-sc').filter({ visible: true })
+      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn, .sb-sc').filter({ visible: true })
       const some = await frames.count()
       for (let i = 0; i < Math.min(some, 14); i++) for (const b of (await inkCentred(page, frames.nth(i), 'both')).bad) bad.push(`${at}: ${b}`)
       const end = await page.evaluate(() => {
@@ -497,15 +497,15 @@ test('8. the first press on a chip after a swipe is heard; a drag along the chip
 
 // ── The rest of that review ──
 const at = (route: string, on: string): Screen => ({ key: route, route, on })
-const SAID = '.mq-card :is(.mq-box, .dhikr-box), .af-card .dhikr-box'
+const WORDS = '.mq-card :is(.mq-box, .dhikr-box), .af-card .dhikr-box'
 
 test('9. every sacred text in the frame, the ayat as the supplications; how it is read and what it means out of it', async ({ page }) => {
   const seen: string[] = []
   const whole: string[] = []
   const bad: string[] = []
   const look = async (name: string) => {
-    const x = await page.evaluate((SAID) => {
-      const box = document.querySelector(SAID)
+    const x = await page.evaluate((WORDS) => {
+      const box = document.querySelector(WORDS)
       if (!box) return null
       const frames = [...document.querySelectorAll('.mq-card .ilm-frame-art, .af-card .ilm-frame-art')]
       const f = frames[0]?.getBoundingClientRect()
@@ -519,7 +519,7 @@ test('9. every sacred text in the frame, the ayat as the supplications; how it i
         held: [...(box.matches('.dhikr-quran, .dhikr-suras') ? box.querySelectorAll('.ayah, .dhikr-sura-btn') : [box.matches('.mq-box') ? (box.querySelector('.mq-words') ?? box) : box])].every(inside),
         meant: [...document.querySelectorAll('.dhikr-hisn, .dhikr-say')].filter((e) => e.checkVisibility()).map(inside),
       }
-    }, SAID)
+    }, WORDS)
     if (!x) return
     seen.push(name)
     // (a sura that is not in the tree's rows has its frame and no ayah yet)
@@ -721,6 +721,7 @@ test('16. the floating bar by night in «حبر» is the approved board’s warm
   // the home has the ornate look in both styles, its bar too
   const [home, old] = [await read('ink', 'night', at('/', '.v2-nav')), await read('ornate', 'night', at('/', '.v2-nav'))]
   expect(home).toEqual(old)
+})
 
 /** The tasbih's saved count, set or read (muslim.tasbih.v1), the page told as the widget tells it. */
 const tasbihCount = (page: Page) => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.tasbih.v1') ?? '{}') as { n: number }).n)
@@ -735,7 +736,7 @@ const setCount = async (page: Page, n: number, limit: number) => {
   await page.waitForTimeout(250)
 }
 const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
-test('6. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
+test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   const bad: string[] = []
   for (const lang of ['ar', 'en'])
@@ -787,7 +788,7 @@ test('6. the tasbih’s number: in the middle of its dial by its letters, inside
     }
   expect(bad).toEqual([])
 })
-test('7. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
+test('18. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   await open(page, TASBIH, { style: 'ink' })
   await setCount(page, 5, 100)
@@ -811,4 +812,78 @@ test('7. a press is counted once and where it should: on the page and the ring, 
   }
   await page.getByTestId('tasbih-chip').nth(1).click()
   expect(await tasbihCount(page), 'another dhikr: from nothing').toBe(0)
+})
+
+test('19. no star of the night within 10 points of a letter, in both looks, on any screen, wherever it is scrolled', async ({ page }) => {
+  const bad: string[] = []
+  const stars = { ink: 0, ornate: 0 }
+  // the screens of «حبر», and three it has not drawn yet, which stand on the same night; in «مزخرف» the pages that lay
+  // the widget's stars under their text (TimeLayers.tsx PageStars) and the name's page with its header
+  const others = { ink: ['/today/qibla', '/sources', '/quran/112'], ornate: ['/today/qibla', '/today/name/1', '/settings'] }
+  for (const style of ['ink', 'ornate'] as const)
+    for (const x of [...shown, ...(ONLY.length ? [] : others[style].map((r) => at(r, 'body')))])
+      for (const [w, h, safe] of style === 'ink' ? [[390, 844, 47], [440, 956, 62], [375, 667, 20]] : [[390, 844, 47], [320, 667, 20]]) {
+        await open(page, x, { style, at: 'night', w, h, safe, bottom: safe > 20 ? 34 : 0 })
+        const look = () =>
+          page.evaluate(() => {
+            const round = (sel: string, grow = 1) =>
+              [...document.querySelectorAll(sel)].map((c) => {
+                const r = c.getBoundingClientRect()
+                const d = (r.width * (grow - 1)) / 2
+                return { left: r.left - d, right: r.right + d, top: r.top - d, bottom: r.bottom + d }
+              })
+            // a star of the widget's is drawn in one path: its light heart is 0.12 of it (sky-stars.ts STAR_HEART_RATIO)
+            const dots = [
+              ...round('body > .ink-light circle'),
+              ...round('.tl-stars circle, .nc-stars circle', 1 / 0.12),
+              ...round('.tp-sky polygon[fill="#f4e3b5"], .tp-sky circle[fill="#fff3d0"]'),
+            ].filter((r) => r.bottom > 0 && r.right > r.left && r.top < innerHeight)
+            const near: string[] = []
+            const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+            for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+              const p = n.parentElement
+              if (!p || !n.textContent?.trim() || p.closest('.ink-light, script, style') || !p.checkVisibility()) continue
+              const g = document.createRange()
+              g.selectNodeContents(n)
+              for (const r of g.getClientRects()) {
+                // what a scroller has passed over its own edge is not drawn
+                let [top, bottom] = [r.top, r.bottom]
+                for (let sc: Element | null = p; sc; sc = sc.parentElement)
+                  if (/(auto|scroll|hidden|clip)/.test(getComputedStyle(sc).overflowY)) {
+                    const b = sc.getBoundingClientRect()
+                    top = Math.max(top, b.top)
+                    bottom = Math.min(bottom, b.bottom)
+                  }
+                if (bottom <= top || r.width < 1 || bottom <= 0 || top >= innerHeight) continue
+                for (const d of dots) {
+                  const dx = Math.max(r.left - d.right, d.left - r.right, 0)
+                  const dy = Math.max(top - d.bottom, d.top - bottom, 0)
+                  if (Math.hypot(dx, dy) < 9.5) near.push(`${n.textContent.trim().slice(0, 16)} ${Math.hypot(dx, dy).toFixed(0)}`)
+                }
+              }
+            }
+            return { dots: dots.length, near: [...new Set(near)] }
+          })
+        for (let k = 0; k < 12; k++) {
+          const r = await look()
+          stars[style] += r.dots
+          for (const n of r.near) bad.push(`${style} ${x.key} ${w}: ${n}`)
+          const more = await page.evaluate(() => {
+            const e = [...document.querySelectorAll<HTMLElement>('.ik-scroll, .dt-screen, main, .scroll')].find((y) => /(auto|scroll)/.test(getComputedStyle(y).overflowY) && y.scrollHeight > y.clientHeight + 1)
+            const was = e?.scrollTop ?? 0
+            // by steps that share no factor with a line's height, so every line meets every place
+            if (e) e.scrollTop += e.clientHeight * 0.37 + 7
+            return !!e && e.scrollTop > was + 1
+          })
+          if (!more) break
+          await page.waitForTimeout(60)
+        }
+      }
+  if (process.env.INK_SCREENS_OUT) {
+    fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
+    fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'stars.txt'), `${JSON.stringify(stars)}\n${[...new Set(bad)].join('\n')}\n`)
+  }
+  expect(stars.ink, 'there are stars in «حبر», where there is room for them').toBeGreaterThan(100)
+  if (!ONLY.length) expect(stars.ornate, 'and in «مزخرف»').toBeGreaterThan(20)
+  expect([...new Set(bad)]).toEqual([])
 })

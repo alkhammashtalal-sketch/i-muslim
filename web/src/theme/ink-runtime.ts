@@ -11,7 +11,7 @@ import { savedPlace } from '../daily/location'
 import { isAndroid, isNative } from '../native/platform'
 import { EVENT as NAVIGATE } from '../quran/route'
 import { loadPrayerPrefs, prayerOptions } from '../v2/daily/store'
-import { createInkSwitch, inkStars, themeColorOf, type DayMoments, type InkState, type Reason, type Ymd } from './ink-engine'
+import { createInkSwitch, inkStars, STARS_H, themeColorOf, type DayMoments, type InkState, type Reason, type Ymd } from './ink-engine'
 import { loadStylePrefs, onStylePrefs } from './ink-prefs'
 
 let styles: Promise<unknown> | null = null
@@ -43,7 +43,7 @@ function lightLayer(): HTMLElement {
   for (const s of inkStars()) {
     const c = document.createElementNS(SVG, 'circle')
     c.setAttribute('cx', `${s.x}%`)
-    c.setAttribute('cy', String(s.y))
+    c.setAttribute('cy', String(STARS_H - s.up))
     c.setAttribute('r', String(s.r))
     c.setAttribute('fill', '#EEE6D4')
     c.setAttribute('fill-opacity', String(s.o))
