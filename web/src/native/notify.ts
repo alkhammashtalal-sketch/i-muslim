@@ -32,7 +32,7 @@ import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
 import { budgetPlan } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
-import { moonNative, moonPlan, type MoonItem, type MoonNative, type MoonServer } from './fasting-moon'
+import { MOVE_DAYS, moonNative, moonPlan, type MoonItem, type MoonNative, type MoonServer } from './fasting-moon'
 import type { MosquePrefs } from '../daily/saved-mosques'
 import { nmBudget, type NmAlert } from '../starter/new-muslim/premium/nm-reminder'
 import type { QiblaAlert } from '../v2/polish/qibla/qibla-reminder'
@@ -329,7 +329,7 @@ function moonOf(all: PlannedAlert[], prefs: AlertPrefs, ctx: AlertContext, input
     ...input!,
     ...{ bells: [], ward: false, adhkar: undefined, pre: undefined, iqama: undefined, wird: undefined, stories: undefined, limit: undefined },
     extra: prefs.extra ? { ...prefs.extra, friday: false, nameDay: false } : undefined,
-    days: Math.ceil((end - now) / DAY_MS) + 2,
+    days: Math.ceil((end - now) / DAY_MS) + 2 + MOVE_DAYS,
     hijriOffset,
   })
   const plain = (o: number) => (fasting ? planAlerts(alone(o)) : [])
@@ -356,7 +356,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const nmOn = import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && !!ctx.nm?.length
   // «الشمس فوق الكعبة»'s alerts (B20): only in a build with VITE_POLISH_QIBLA=on; off, this is false.
   const qiblaOn = import.meta.env.VITE_POLISH_QIBLA === 'on' && !!ctx.qibla?.length
-  if ((!settingsOn && !goalAlerts.length && !suhoor.length && !nmOn && !qiblaOn) || (await api.checkPermissions()).display !== 'granted') {
+  if ((!settingsOn && !goalAlerts.length && !suhoor.length && !ctx.suhoorLater?.length && !nmOn && !qiblaOn) || (await api.checkPermissions()).display !== 'granted') {
     if (api.apply) await api.apply({ notifications: [] })
     else {
       await cancelAll(api)

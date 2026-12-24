@@ -18,6 +18,8 @@ import { hijriOf } from './reminders'
 import { GLOBAL_OFFSETS, type SuhoorAlert } from './suhoor'
 
 const DAY_MS = 86_400_000
+/** From the first of the server's offsets to the last. */
+export const MOVE_DAYS = GLOBAL_OFFSETS[GLOBAL_OFFSETS.length - 1] - GLOBAL_OFFSETS[0]
 /** The kinds that name a day of the Hijri calendar or call to a fast. */
 export const MOON_KINDS: ReadonlySet<string> = new Set(['fastBid', 'fastMonThu', 'fastSeason', 'occasion'])
 
@@ -51,7 +53,9 @@ export function settledFrom(a: Pick<PlannedAlert, 'id' | 'kind'>, globals: reado
   if (!h || h.month === 9 || fastDayYmd(day, off)?.kind === 'not') return undefined
   if (!GLOBAL_OFFSETS.some((g) => forbidden(hijriOf(day, totalOffset(user, g))))) return undefined
   const first = new Date(Date.UTC(day.y, day.m - 1, day.d - (h.day - 1)))
-  return atHourIn({ y: first.getUTCFullYear(), m: first.getUTCMonth() + 1, d: first.getUTCDate() }, 0, timeZone)
+  const midnight = (zone: string) => atHourIn({ y: first.getUTCFullYear(), m: first.getUTCMonth() + 1, d: first.getUTCDate() }, 0, zone)
+  // east of Riyadh the place's midnight comes before the announcement, which is made in Riyadh's evening
+  return Math.max(midnight(timeZone), midnight('Asia/Riyadh'))
 }
 
 const keyOf = (a: PlannedAlert) => `${a.id}|${a.at}|${a.title}|${a.body}`
@@ -105,8 +109,9 @@ export function moonPlan(
     items.push({ alert: a, globals, ...(needs !== undefined ? { needs } : {}) })
     if (needs === undefined || read >= needs) kept.push(a)
   }
-  // the other offsets' alerts, no farther than the plan itself goes
-  const end = base.reduce((m, a) => Math.max(m, a.at), i.now)
+  // the other offsets' alerts, no farther than the plan itself goes and the days an offset can move it (the plan's last
+  // alert may be the very one that moves)
+  const end = base.reduce((m, a) => Math.max(m, a.at), i.now) + MOVE_DAYS * DAY_MS
   for (const { alert, globals } of said.values()) {
     if (globals.includes(moon.global) || alert.at <= i.now || alert.at > end) continue
     const needs = settledFrom(alert, globals, moon.user, timeZone)
