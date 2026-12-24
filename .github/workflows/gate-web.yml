@@ -6,7 +6,7 @@
 # tests that need data/processed (not in the repository; they skip here). No secret is used or printed.
 name: gate-web
 # a run of named specs says so in the list, never to be read as the whole gate
-run-name: "${{ inputs.only && format('named specs only, {0}', inputs.only) || '' }}"
+run-name: "${{ inputs.only == 'units' && 'units only' || inputs.only && format('named specs only, {0}', inputs.only) || '' }}"
 on:
   push:
     # the branches of 1.4.0 and of the exploration (QUEUE F2 §3, 12 Dec 18:40) beside the older ones,
@@ -31,7 +31,7 @@ on:
         options: [store, premium]
         default: store
       only:
-        description: 'these browser specs alone, in one job, with their screenshots (e2e/a.spec.ts e2e/b.spec.ts): a branch looked at before its full run'
+        description: 'these browser specs alone, in one job, with their screenshots (e2e/a.spec.ts e2e/b.spec.ts): a branch looked at before its full run; or the word units: the types and the units alone, with the size budget'
         type: string
         default: ''
 permissions:
@@ -63,7 +63,7 @@ jobs:
             echo "the cards' drawing did not change in this commit: the default matrix above is the check"
           fi
   units:
-    if: ${{ !inputs.only }}
+    if: ${{ !inputs.only || inputs.only == 'units' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -81,6 +81,7 @@ jobs:
   # desktop's, skipped by most specs, in the last eight: the first ran past three hours while the last ended in minutes
   # (run 51572378105). So the phone's take fourteen shards and the desktop's two.
   playwright:
+    if: ${{ inputs.only != 'units' }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     # both servers below read it through web/vite.config.ts (web/release-flags.ts); a push checks what ships

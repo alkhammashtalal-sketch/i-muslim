@@ -99,7 +99,9 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     expect(import.meta.env.VITE_POLISH_RECITERS).toBeUndefined()
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
-    it(`${lang}: MushafDownload and «التنزيلات» render as on ramadan-148`, () => {
+    it(`${lang}: MushafDownload and «التنزيلات» render as on ramadan-148`, async () => {
+      // the table of sizes is read by the page now, not before the first screen (boot-sizes-1225.test.ts): once it is here
+      await (await import('../../web/src/quran/downloads')).readSizes()
       expect(render(lang, h(D.MushafDownload))).toBe(render(lang, h(DB.MushafDownload)))
       expect(render(lang, h(D.DownloadsPage))).toBe(render(lang, h(DB.DownloadsPage)))
       expect(render(lang, h(D.SuraDownload, { sura: 1 }))).toBe(render(lang, h(DB.SuraDownload, { sura: 1 })))

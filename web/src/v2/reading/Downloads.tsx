@@ -16,10 +16,13 @@ import {
   isDownloaded,
   pauseAll,
   rangeLeft,
+  readSizes,
   reciterBytes,
   resumeAll,
+  sizesHere,
   suraBytes,
   useDownloads,
+  useSizes,
 } from '../../quran/downloads'
 import { DOWNLOADS } from '../../quran/download-strings'
 import { allReciters, isAddedReciter, reciterLabel, useOnline, useReciter } from '../../quran/recitation'
@@ -41,6 +44,7 @@ export function SuraDownload({ sura }: { sura: number }) {
   const t = DOWNLOADS[lang]
   const reciter = useReciter()
   const d = useDownloads()
+  useSizes()
   const online = useOnline()
   const here = isDownloaded(reciter.read, sura)
   const mine = d.job && d.job.read === reciter.read && d.job.sura === sura ? d.job : null
@@ -106,12 +110,14 @@ export function MushafDownload() {
   const num = numFmt(lang)
   const reciter = useReciter()
   const d = useDownloads()
+  useSizes()
   const online = useOnline()
   const suras = useSuras()
   const [confirm, setConfirm] = useState<null | { cellular: boolean; range?: { from: number; to: number } }>(null)
   const [from, setFrom] = useState(1)
   const [to, setTo] = useState(114)
   const [rangeOpen, setRangeOpen] = useState(false)
+  const [noSizes, setNoSizes] = useState(false)
   // B22 only (the switch is a build constant, so the hooks' order never changes)
   const P = import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersSlot ? useContext(RecitersSlot) : null
   const name = reciterLabel(reciter, lang)
@@ -138,7 +144,14 @@ export function MushafDownload() {
         <p className="dl-done">{t.mushafDone}</p>
       </section>
     )
-  const ask = async (r?: { from: number; to: number }) => setConfirm({ cellular: (await connection()) === 'cellular', range: r })
+  // the confirmation names the size: with the table read, however soon after the page's opening it is asked for
+  const ask = async (r?: { from: number; to: number }) => {
+    await readSizes()
+    // the table did not come (the web, a connection that dropped): said plainly, never a question about «0 MB»
+    const known = sizesHere(reciter.read)
+    setNoSizes(!known)
+    if (known) setConfirm({ cellular: (await connection()) === 'cellular', range: r })
+  }
   const options = Array.from({ length: 114 }, (_, i) => i + 1).map((n) => (
     <option key={n} value={n}>
       {`${num(n)} · ${suraName(n)}`}
@@ -149,7 +162,8 @@ export function MushafDownload() {
       <h2 className="rd-group-title" id="dl-mushaf-h">
         {t.mushafTitle}
       </h2>
-      <p className="rd-row-sub">{fmt(t.mushafSize, { size: formatBytes(total, lang) })}</p>
+      {/* its line kept while the table of sizes is read (a moment after the page's opening) */}
+      <p className="rd-row-sub">{sizesHere(reciter.read) ? fmt(t.mushafSize, { size: formatBytes(total, lang) }) : '\u00a0'}</p>
       {q || (d.job && d.job.read === reciter.read && d.queue) ? (
         <>
           <div className="dl-progress" role="status" data-testid={q?.all ? 'range-progress' : undefined}>
@@ -232,6 +246,11 @@ export function MushafDownload() {
           <button type="button" className="rd-secondary dl-range-open" aria-expanded={rangeOpen} aria-controls="dl-range" onClick={() => setRangeOpen((v) => !v)} data-testid="range-open">
             <span id="dl-range-h">{s.rangeTitle}</span>
           </button>
+          {noSizes && !sizesHere(reciter.read) && (
+            <p className="small listen-note" role="status" data-testid="no-sizes">
+              {t.failed}
+            </p>
+          )}
           {rangeOpen && (
             <div id="dl-range">
               <div className="dl-range">
@@ -251,7 +270,7 @@ export function MushafDownload() {
               {range.suras.length ? (
                 <>
                   <p className="rd-row-sub" data-testid="range-size">
-                    {fmt(s.rangeSize, { n: num(range.suras.length), size: formatBytes(range.bytes, lang) })}
+                    {sizesHere(reciter.read) ? fmt(s.rangeSize, { n: num(range.suras.length), size: formatBytes(range.bytes, lang) }) : '\u00a0'}
                   </p>
                   <button type="button" className="rd-secondary" disabled={busy} onClick={() => void ask({ from, to })} data-testid="range-ask">
                     {s.rangeAsk}
@@ -277,6 +296,7 @@ export function DownloadsPage() {
   const t = DOWNLOADS[lang]
   const num = numFmt(lang)
   useDownloads()
+  useSizes()
   const suras = useSuras()
   const [ask, setAsk] = useState<number | null>(null)
   const [open, setOpen] = useState<number | null>(null)

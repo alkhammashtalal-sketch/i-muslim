@@ -53,7 +53,10 @@ memory in 1.2), research-1.3 idea 14 (a stated size and speed budget). Branch `p
   (`LISTEN_CHUNK`, `DAILY_CHUNK`, initial modules only, no dependencies pulled in) keep both files as they were (same
   hashes). `decks.ts` stays at start: the cards build their deck when «اصنع كروت» is pressed.
 - **The player and the recitation tables** (`Ornaments`/`Listen` chunk, 87 KB gzip; `downloads`, 49 KB gzip) are on
-  the home page itself (the ayah of the day's «استمع») and are read at start.
+  the home page itself (the ayah of the day's «استمع») and are read at start. **Since 25 December 2026** the table of
+  the recordings' sizes (`config/recitation-sizes.json`, 39 KB gzip of those 49) is a file of its own, read by the
+  screens that show a size (`readSizes`, `useSizes` in `quran/downloads.ts`): no size is shown on the home page. The
+  budget below was not raised for it nor lowered; `worker/test/boot-sizes-1225.test.ts` holds it.
 - **The ten interface languages' strings** (`i18n`, 54 KB gzip) are the first screen's strings and stay.
 - **Other large optional data in the apps** (not changed): `qul/wbw` word meanings (11.8 MB), the recitation timings
   (12.6 MB), the art (15.8 MB), the offline copy (15 MB). Each is read offline today («بلا إنترنت» add160 §ب11);

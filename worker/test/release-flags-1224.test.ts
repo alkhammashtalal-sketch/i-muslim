@@ -131,6 +131,12 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     // an empty list is never given to Playwright, which would run every file
     expect(gate.match(/if \[ -z "\$(?:DEVS|PREV)" \]; then .*exit 0; fi/g)).toHaveLength(2)
   })
+  it('a run of the units alone says so in the list, never to be read as the whole gate, and every other run keeps its jobs', () => {
+    const gate = read('.github/workflows/gate-web.yml')
+    expect(gate).toContain("run-name: \"${{ inputs.only == 'units' && 'units only' || inputs.only && format('named specs only, {0}', inputs.only) || '' }}\"")
+    const ifOf = (job: string) => gate.match(new RegExp(`\\n  ${job}:\\n    if: \\$\\{\\{ (.*) \\}\\}\\n`))?.[1]
+    expect([ifOf('cards'), ifOf('units'), ifOf('playwright')]).toEqual(['!inputs.only', "!inputs.only || inputs.only == 'units'", "inputs.only != 'units'"])
+  })
 })
 
 describe('every build reads it', () => {
