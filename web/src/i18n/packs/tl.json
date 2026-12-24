@@ -756,6 +756,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Mula sa talata {n}",
+  "repeatAyat": "Ulitin ang mga talata",
+  "downloadSura": "I-download ang kabanata",
+  "downloadSub": "Para mapakinggan nang walang internet",
+  "fromStart": "Mula sa simula ng kabanata",
+  "about": "Tungkol sa edisyon at pagbigkas na ito"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Makinig",
   "listenAyah": "Pakinggan ang talata",

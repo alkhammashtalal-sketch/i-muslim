@@ -649,6 +649,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "پلی استور"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "از آیهٔ {n}",
+  "repeatAyat": "تکرار آیه‌ها",
+  "downloadSura": "بارگیری سوره",
+  "downloadSub": "برای شنیدن بدون اینترنت",
+  "fromStart": "از آغاز سوره",
+  "about": "دربارهٔ این چاپ و تلاوت"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "گوش دهید",
   "listenAyah": "گوش دادن به آیه",

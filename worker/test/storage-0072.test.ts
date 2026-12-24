@@ -107,6 +107,8 @@ const INVENTORY = [
   'muslim.prayer.minutes.v1',
   'muslim.qada.v1',
   'muslim.push.v1',
+  // the last ayah read in each sura (the reading screen, reader-1224; web/src/quran/read/places.ts)
+  'muslim.reader.places.v1',
   'muslim.reading.v1',
   'muslim.review.v1',
   'muslim.shortcuts.order.v1',
@@ -243,7 +245,7 @@ describe('1. the inventory: one storage for every file', () => {
     keys.delete('muslim.index.by')
     for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(100) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
+    expect(INVENTORY).toHaveLength(101) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148) + the last ayah of each sura (reader-1224)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })
