@@ -117,7 +117,7 @@ describe('2. «أذكار المواقف» opened by itself in Android', () => {
     expect(main).toContain('if (data != null && "imuslim".equals(data.getScheme())) intent.setAction(Intent.ACTION_VIEW);')
     expect(main).toMatch(/asLink\(getIntent\(\)\);\s*super\.onCreate/)
     // …and on both, a widget's link with its own query (add-on 0072-add247 §1.1: ?part=…&wp=…)
-    expect(read('web/src/native/NativeDevice.tsx')).toContain("if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname)")
+    expect(read('web/src/native/NativeDevice.tsx')).toContain("if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname + location.hash)")
     const plugin = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/ShortcutsPlugin.java')
     expect(plugin).toContain('ShortcutManagerCompat.setDynamicShortcuts(getContext(), list);')
     expect(plugin).toContain('ShortcutManagerCompat.requestPinShortcut(getContext(), s, null)')
