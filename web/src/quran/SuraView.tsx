@@ -7,6 +7,7 @@ import { namedTranslator, quranEncUrl } from './meaning-credit'
 import { fmt, numFmt } from './format'
 import { Divider, Mkp, SuraHead } from '../components/Ornaments'
 import { AyahEnd } from './AyahEnd'
+import { AyahNumber } from './AyahNumber'
 import { loadPrefs, savePrefs, type ReadMode } from './prefs'
 import { ReaderLink } from './QuranIndex'
 import { ListenBar } from './Listen'
@@ -36,7 +37,6 @@ import { MORE, MUSHAF } from './mushaf/strings'
 import { AboutSheet, MasahifSheet, TajweedSheet } from './mushaf/MushafSheets'
 import { IcMushaf, IcQiraat } from './mushaf/icons'
 import { QIRAAT } from './qiraat-strings'
-import { ayahPopup } from './ayah-popup'
 
 // «القراءات» (add-on 0072-add160 §ب2): its sheets and data load when the button is first pressed.
 const QiraatSheets = lazy(() => import('./QiraatSheets'))
@@ -49,20 +49,6 @@ type Props = {
   onLoaded?: (s: SuraResponse) => void
   /** A long press on a word: its word sheet at once (add-on 0072-add66 §3). */
   onWordLong?: (aya: number, start: WordStart) => void
-}
-
-/** The ayah's marker, in the digits and at the size the reader chose (add-on 0072-add60 §5; reader-display.ts). With
- *  VoiceOver it is the ayah: «آية ٥ من سورة …، اضغط مرتين للتفسير» (add-on 0072-add66), and the ayah's words are not
- *  read by the machine voice (AyahEnd `hidden`). The adhkar's ayat use it too (add-on 0072-add76 §4, QuranBox). */
-export function AyahNumber({ aya, sura }: { aya: number; sura?: string }) {
-  const { t, lang } = useI18n()
-  const d = useReaderDisplay()
-  const label = sura ? fmt(WORD[lang].ayahLabel, { n: numFmt(lang)(aya), name: sura }) : fmt(t.ayahButton, { n: numFmt(lang)(aya) })
-  return (
-    <button type="button" className="ayah-num" aria-label={label} aria-haspopup={ayahPopup()}>
-      <Mkp n={ayahDigits(aya, d.digits)} size={Math.round(28 * d.quran)} />
-    </button>
-  )
 }
 
 /** The page view in the King Fahd Complex's Uthmanic text (add-on 0072-add65 §1): each ayah's own words in place of the

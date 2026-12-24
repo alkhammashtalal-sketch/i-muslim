@@ -54,8 +54,11 @@ describe('the adhkar\'s ayat: which they are', () => {
 describe('the adhkar\'s ayat open the reader\'s own sheets (add76 §4, add66\'s two levels)', () => {
   const box = read('web/src/v2/daily/adhkar/QuranBox.tsx')
   it('the box uses the reader\'s AyahSheet, AyahNumber and long press, not a copy', () => {
-    expect(box).toMatch(/import \{ AyahSheet, type WordStart \} from '\.\.\/\.\.\/\.\.\/quran\/AyahSheet'/)
-    expect(box).toMatch(/import \{ AyahNumber \} from '\.\.\/\.\.\/\.\.\/quran\/SuraView'/)
+    // the sheet's file is read at the first touch, and the marker is a file of its own that the reader draws too: the adhkar
+    // open without the Mushaf's reader (8-solid.md)
+    expect(box).toMatch(/import\('\.\.\/\.\.\/\.\.\/quran\/AyahSheet'\)/)
+    expect(box).toMatch(/import \{ AyahNumber \} from '\.\.\/\.\.\/\.\.\/quran\/AyahNumber'/)
+    expect(read('web/src/quran/SuraView.tsx')).toMatch(/import \{ AyahNumber \} from '\.\/AyahNumber'/)
     expect(box).toMatch(/import \{ useLongPress, wordAtPoint \} from '\.\.\/\.\.\/\.\.\/quran\/longpress'/)
     expect(box).toMatch(/<AyahSheet\b/)
     // the ayah's tap opens its sheet; a long press its word (the reading's kind of index, as SuraView's text view)

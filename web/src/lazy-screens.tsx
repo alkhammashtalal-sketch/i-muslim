@@ -27,20 +27,31 @@ export function whenOnline<T>(load: () => Promise<T>): () => Promise<T> {
 export const WARM_AFTER_MS = 4000
 
 /** The library and the daily screens, read ahead once the first screen is up and the page idle, so their first opening
- *  is as quick as before. Only the code is read: nothing is drawn and nothing is fetched from the network. */
+ *  is as quick as before. Only the code is read: nothing is drawn and nothing is fetched from the network. One file after
+ *  another, each in an idle moment of its own, the likeliest first: read at once, a slow phone stood still for them all. */
+const WARM: (() => Promise<unknown>)[] = [
+  () => import('./v2/daily/TodayView'),
+  () => import('./v2/daily/mawaqif/Mawaqif'),
+  () => import('./quran/Quran'),
+  // «ضوء الوقت»'s layers on «هو الله» (add-on 0072-add283), drawn by the name's pages
+  () => import('./v2/daily/names/TimeLayers'),
+]
 export function warmScreens(): () => void {
   let idle = 0
-  const go = () => {
-    void import('./quran/Quran').catch(() => undefined)
-    void import('./v2/daily/TodayView').catch(() => undefined)
-    // «ضوء الوقت»'s layers on «هو الله» (add-on 0072-add283), drawn by the name's pages
-    void import('./v2/daily/names/TimeLayers').catch(() => undefined)
-  }
-  const t = window.setTimeout(() => {
+  let t = 0
+  let over = false
+  const next = (i: number) => {
+    if (over || i >= WARM.length) return
+    const go = () =>
+      void WARM[i]()
+        .catch(() => undefined)
+        .then(() => next(i + 1))
     if (typeof window.requestIdleCallback === 'function') idle = window.requestIdleCallback(go, { timeout: 4000 })
-    else go()
-  }, WARM_AFTER_MS)
+    else t = window.setTimeout(go, i ? 200 : 0)
+  }
+  t = window.setTimeout(() => next(0), WARM_AFTER_MS)
   return () => {
+    over = true
     window.clearTimeout(t)
     if (idle && typeof window.cancelIdleCallback === 'function') window.cancelIdleCallback(idle)
   }

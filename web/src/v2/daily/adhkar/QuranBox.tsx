@@ -2,16 +2,16 @@
 // in «أذكار المواقف». Each ayah works as in the reader (add-on 0072-add76 §4, with 0072-add66's two levels): a tap opens
 // the reader's own ayah sheet (the ayah, its recitation and tafsir), a word there its word sheet; a long press on a word
 // opens the word sheet at once. The reader's components themselves (AyahSheet, AyahNumber, useLongPress), no copy.
-import { useCallback, useEffect, useState, type MouseEvent } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useState, type MouseEvent, type PointerEvent } from 'react'
 import { createPortal } from 'react-dom'
 import type { Quote, SuraResponse } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
 import { AyahEnd } from '../../../quran/AyahEnd'
-import { AyahSheet, type WordStart } from '../../../quran/AyahSheet'
+import { AyahNumber } from '../../../quran/AyahNumber'
+import type { WordStart } from '../../../quran/AyahSheet'
 import { getSura } from '../../../quran/api'
 import { arabicDigits, fmt, numFmt } from '../../../quran/format'
 import { useLongPress, wordAtPoint } from '../../../quran/longpress'
-import { AyahNumber } from '../../../quran/SuraView'
 import { useSuras } from '../../reading/useSuraNames'
 import { openToday } from '../Screen'
 import type { QuranRange } from './adhkar-model'
@@ -23,6 +23,11 @@ import { useSayFiles } from '../mawaqif/say-load'
 import { SCRIPT_OF } from '../mawaqif/say-model'
 import { useTools } from '../ToolParts'
 import '../tools.css'
+
+/** The reader's own ayah sheet, its file read as a finger comes down on an ayah: the adhkar open without the Mushaf's reader
+ *  and the cards' drawing code, which the sheet brings (8-solid.md). */
+const readSheet = () => import('../../../quran/AyahSheet')
+const AyahSheet = lazy(() => readSheet().then((m) => ({ default: m.AyahSheet })))
 
 /** A dhikr that is reading the Quran (0049-add1 ب): the ayat from the app's own Mushaf data as the reader shows them (the
  *  basmala before a whole sura, each ayah with its marker), the sura's name opening it in the reader; a long sura is a
@@ -96,7 +101,10 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
                         if (long.swallow(e)) return
                         setSheet({ s: r.s, aya: a.aya, word: null })
                       }}
-                      onPointerDown={long.onPointerDown}
+                      onPointerDown={(e: PointerEvent<HTMLElement>) => {
+                        void readSheet().catch(() => undefined)
+                        long.onPointerDown(e)
+                      }}
                       onPointerMove={long.onPointerMove}
                       onPointerUp={long.onPointerUp}
                       onPointerCancel={long.onPointerCancel}
@@ -123,19 +131,21 @@ export function QuranBox({ h }: { h: { id: string; quran?: QuranRange[]; quranLi
           // React passes the sheet's events up its own tree, portal or not: its swipes stop here, so they never reach a
           // page that turns on a swipe (the steps of «أذكار المواقف»).
           <div style={{ display: 'contents' }} onTouchStart={stop} onTouchEnd={stop}>
-            <AyahSheet
-              open
-              sura={sheet.s}
-              aya={sheet.aya}
-              suraName={suras[sheet.s]!.name}
-              suraAyat={suras[sheet.s]!.ayat.length}
-              onClose={() => setSheet(null)}
-              onNav={(aya) => setSheet({ s: sheet.s, aya, word: null })}
-              onAsk={askDraft}
-              onReport={report}
-              wordStart={sheet.word}
-              onWordStartUsed={clearWord}
-            />
+            <Suspense fallback={null}>
+              <AyahSheet
+                open
+                sura={sheet.s}
+                aya={sheet.aya}
+                suraName={suras[sheet.s]!.name}
+                suraAyat={suras[sheet.s]!.ayat.length}
+                onClose={() => setSheet(null)}
+                onNav={(aya) => setSheet({ s: sheet.s, aya, word: null })}
+                onAsk={askDraft}
+                onReport={report}
+                wordStart={sheet.word}
+                onWordStartUsed={clearWord}
+              />
+            </Suspense>
           </div>,
           document.body,
         )}
