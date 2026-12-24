@@ -127,6 +127,15 @@ public final class SuhoorRules {
         return wait >= SNOOZE_MIN_MS ? now + wait : -1;
     }
 
+    /** What a press on «غفوة» gets. The button is offered as the ring begins and may be pressed to its end, five minutes
+     *  later, when snoozeAt may give nothing any more: then as long as still rings a minute before Fajr, three minutes at
+     *  the least; -1 when not even that fits, and the alarm rings on (it is never silenced with nothing to come). */
+    public static long pressedAt(long now, long fajr, boolean exact) {
+        long at = snoozeAt(now, fajr, exact);
+        long left = fajr - SNOOZE_MARGIN_MS - now;
+        return at >= 0 ? at : exact && left >= SNOOZE_MIN_MS ? now + left : -1;
+    }
+
     /** When to read the server's offset again: REFRESH_BEFORE_MS before the next candidate day's alarm (under any offset)
      *  that is still that far ahead; -1 when none is (or it is off). */
     public static long refreshAt(boolean on, List<Slot> slots, long now) {

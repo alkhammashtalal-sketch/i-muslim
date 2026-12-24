@@ -116,6 +116,31 @@ public class SuhoorRulesMain {
                  .append(",\"silentAtTen\":").append(silentAtTen > 0);
                 break;
             }
+            case "pressed": {
+                // The button is there from the ring's first second to its last (ringUntil): pressed at every one of them, from
+                // every second a ring may begin at. `none`: with the grant, a press that gives nothing; `onHeld`: without it
+                // some give nothing, and the alarm rings on; `lostBefore`: by the rule of the offer alone they were lost.
+                int past = 0, none = 0, on = 0, lost = 0;
+                long shortest = Long.MAX_VALUE;
+                for (boolean exact : new boolean[] {true, false})
+                    for (long ring = BASE - 45 * MIN; ring < BASE; ring += 5000) {
+                        if (SuhoorRules.snoozeAt(ring, BASE, exact) < 0) continue;
+                        for (long t = ring; t < SuhoorRules.ringUntil(ring, BASE); t += 1000) {
+                            long at = SuhoorRules.pressedAt(t, BASE, exact);
+                            if (exact && SuhoorRules.snoozeAt(t, BASE, true) < 0) lost++;
+                            if (at < 0) {
+                                if (exact) none++;
+                                else on++;
+                                continue;
+                            }
+                            if (at + (exact ? 0 : (long) (0.75 * (at - t))) > BASE - SuhoorRules.SNOOZE_MARGIN_MS) past++;
+                            if (exact) shortest = Math.min(shortest, at - t);
+                        }
+                    }
+                o.append("\"past\":").append(past).append(",\"none\":").append(none).append(",\"shortestSec\":").append(shortest / 1000)
+                 .append(",\"onHeld\":").append(on > 0).append(",\"lostBefore\":").append(lost > 0);
+                break;
+            }
             case "codes": {
                 Map<Integer, String> seen = new HashMap<>();
                 int clash = 0;
