@@ -1,7 +1,8 @@
 // «العدّة»: every piece a screen of «حبر» is made of (design-system-ink.md §4; all-pages-1224.md §1), in the style's own lazy
 // chunks alone: a screen under web/src/theme/ imports them from here, and the rest of the app reaches that screen by
 // one lazy import behind VITE_THEME_INK (v2/in-style.tsx). Off the switch, none of it is in the build.
-//   <InkPage title testId end? onBack? frames?>   the head and the page's scroller
+//   <InkPage title testId end? onBack? frames? foot? pinned?>   the head, the page's scroller, and what stays at the
+//   screen's foot or at the scroller's top
 //   <InkHeadpiece>, <InkDivider/>, <InkFrame small?>, <InkStar size? now?>, <InkMark/>   the five pieces' places
 //   <InkSection count?>, <InkList>, <InkRow title sub? value? lead? onClick?>, <InkSub>, <InkTime full bare>
 //   <InkSegments>, <InkChips>/<InkChip on>, <InkButton kind? gold?>, <InkIconButton label>, <InkSwitch>, <InkSearch>

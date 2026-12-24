@@ -359,3 +359,8 @@ body > .ink-light svg {
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rd-avatar.has-photo {
   box-shadow: 0 0 0 1px rgba(205, 174, 114, 0.4);
 }
+
+/* ---------- The ayah's marker: its own light medallion by night too, so its number keeps the day's ink ---------- */
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .mkp-n {
+  color: #17202d;
+}

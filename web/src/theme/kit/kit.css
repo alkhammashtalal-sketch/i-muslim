@@ -349,6 +349,8 @@
   gap: 8px;
   margin: 0 calc(-1 * var(--ik-side));
   padding: 5px var(--ik-side);
+  /* a chip brought into view keeps the page's side from the edge */
+  scroll-padding: 0 var(--ik-side);
   overflow-x: auto;
   scrollbar-width: none;
 }
