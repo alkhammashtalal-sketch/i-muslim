@@ -420,7 +420,7 @@ test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky unde
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(900)
     // on what is under the letters themselves, their light halo with it: the pixels that change with them
-    const shot = async () => `data:image/png;base64,${(await page.screenshot()).toString('base64')}`
+    const shot = async () => `data:image/png;base64,${(await page.screenshot({ animations: 'disabled' })).toString('base64')}`
     const on = await shot()
     const at = await page.evaluate(() =>
       ['.mh-city', '.mh-gdate'].map((q) => {
