@@ -5,7 +5,7 @@
 //           the phone's heading; under it «القبلة ٢٤٤°» (the real bearing);
 //   facing: aligned: the arrow on top and a soft gold glow in the disc; under it «أنت مستقبل القبلة»;
 //   off:    no permission (no place, or location off), no heading, or the compass needs calibrating (or is disturbed):
-//           the Kaaba still, no arrow, no motion; under it «اضغط لتفعيل القبلة».
+//           the Kaaba still, no arrow, no motion; under it «اضغط لترى اتجاه القبلة».
 // A tap opens the Qibla page in every state (it asks for the permission or the calibration).
 import type { GemState } from '../sky/qibla-gem'
 

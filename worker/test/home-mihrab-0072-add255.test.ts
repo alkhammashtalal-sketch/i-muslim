@@ -182,7 +182,7 @@ describe('the new lines: Arabic and English by hand, the eight and the 22 packs 
   it('has every key in both', () => {
     expect(MIHRAB_KEYS).toEqual(['lookName', 'facing', 'tapToEnable', 'qiblaDeg', 'ariaActive', 'ariaFacing', 'ariaOff'])
     expect(mihrabText('ar').facing).toBe('أنت مستقبل القبلة')
-    expect(mihrabText('ar').tapToEnable).toBe('اضغط لتفعيل القبلة')
+    expect(mihrabText('ar').tapToEnable).toBe('اضغط لترى اتجاه القبلة')
     expect(mihrabText('fr').facing).not.toBe(mihrabText('en').facing)
     // a later language's lines live in its pack (web/src/i18n/packs/so.json), registered as the app does on choosing it
     registerPack('so', SO_PACK as never)

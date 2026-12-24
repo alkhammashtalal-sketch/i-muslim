@@ -232,13 +232,13 @@ test.describe('the golden Kaaba (§2.6): three states, the heading source mocked
     await push(page, bearing, 5, -1)
     await expect(k).toHaveAttribute('data-state', 'off')
     await expect(page.getByTestId('mihrab-kaaba-arrow')).toHaveCount(0)
-    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لتفعيل القبلة')
+    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لترى اتجاه القبلة')
   })
-  test('off with no place (no permission): the Kaaba still, «اضغط لتفعيل القبلة»; a tap opens the Qibla page', async ({ page }) => {
+  test('off with no place (no permission): the Kaaba still, «اضغط لترى اتجاه القبلة»; a tap opens the Qibla page', async ({ page }) => {
     await open(page, { heading: true, place: false })
     await expect(page.getByTestId('mihrab-kaaba')).toHaveAttribute('data-state', 'off')
     await expect(page.getByTestId('mihrab-kaaba-arrow')).toHaveCount(0)
-    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لتفعيل القبلة')
+    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لترى اتجاه القبلة')
     await shotKaaba(page, 'kaaba-off.png')
     await page.getByTestId('mihrab-kaaba').click()
     await expect(page).toHaveURL(/\/today\/qibla/)

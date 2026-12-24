@@ -25,7 +25,7 @@ export type MihrabText = {
 const MIHRAB_AR: MihrabText = {
   lookName: 'الافتراضي',
   facing: 'أنت مستقبل القبلة',
-  tapToEnable: 'اضغط لتفعيل القبلة',
+  tapToEnable: 'اضغط لترى اتجاه القبلة',
   qiblaDeg: 'القبلة {deg}°',
   ariaActive: 'القبلة {deg} درجة، اضغط لفتح القبلة',
   ariaFacing: 'أنت مستقبل القبلة، اضغط لفتح القبلة',
