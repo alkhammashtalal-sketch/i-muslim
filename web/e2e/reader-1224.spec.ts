@@ -15,6 +15,7 @@ import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
 //   player      from the ayah at the top; pause, resume, stop; the bookmark; the font; offline;
 //   options     one row to an option with its value; each opens what it always opened, and nothing is lost;
 //   bars        away on reading down; back on scrolling up, a tap on the paper, the keyboard; an ayah's tap is its panel;
+//               there while the recitation moves the page, however late its recording comes;
 //   last place  as it was left, by scrolling too; a link's ayah wins; «من أول السورة»; one read to its end begins again;
 //   look        the text's source on the page, no sideways scroll, 8 pt between controls, centred by the ink, a still
 //               ground at the screen's top, day and night;
@@ -253,9 +254,21 @@ async function stillTop(page: Page, what: string) {
     expect(await apart(page, rest, await strip(page)), `${what} +${px}`).toBeLessThanOrEqual(14)
   }
 }
+/** The bar's two lines centred by their ink, once ink-nudge.ts is read. */
+const titleCentred = (page: Page, what: string) =>
+  expect
+    .poll(
+      async () => {
+        const { bad, n } = await inkCentred(page, page.locator('.rdr-title'), 'both')
+        return n ? bad : ['no title']
+      },
+      { message: `${what} .rdr-title` },
+    )
+    .toEqual([])
 /** The bar and the player centred by their ink (CLAUDE.md §8). */
 async function barsCentred(page: Page, what: string) {
-  for (const [frames, axes] of [['.rdr-top .rdr-btn', 'both'], ['.rdr-foot .rdr-btn', 'both'], ['.rdr-title', 'both'], ['.rdr-pill .rdr-who', 'y']] as const) {
+  await titleCentred(page, what)
+  for (const [frames, axes] of [['.rdr-top .rdr-btn', 'both'], ['.rdr-foot .rdr-btn', 'both'], ['.rdr-pill .rdr-who', 'y']] as const) {
     const { bad, n } = await inkCentred(page, page.locator(frames), axes)
     expect(bad, `${what} ${frames}`).toEqual([])
     expect(n).toBeGreaterThan(0)
@@ -267,6 +280,21 @@ async function rowsCentred(page: Page, what: string) {
   const { bad, n } = await inkCentred(page, page.locator('.rdr-rows .rdr-row'), 'y')
   expect(bad, what).toEqual([])
   expect(n).toBeGreaterThan(0)
+}
+/** The recitation has moved the page to its ayah, from where it stood (`from`), and it has come to rest; the bars are
+ *  where they were. They went with it, from under the finger that had pressed «استمع», where the recording came late or
+ *  the phone was slow. (Its having moved is asked first: at rest too it stands still.) */
+async function followed(page: Page, what: string, from = 0) {
+  await expect(page.locator('.ayah.is-reciting'), what).toHaveCount(1)
+  await expect.poll(() => scrollTop(page), { message: `${what}: the page moved` }).toBeGreaterThan(from + 12)
+  await expect
+    .poll(async () => {
+      const y = await scrollTop(page)
+      await page.waitForTimeout(400)
+      return (await scrollTop(page)) - y
+    })
+    .toBe(0)
+  expect(await hidden(page), `${what}: the bars`).toBe(false)
 }
 /** The bars' words whole: none cut, none broken over two lines, no control on another. */
 async function barsWhole(page: Page, what: string) {
@@ -445,6 +473,7 @@ test.describe('the player', () => {
       await open(page, '/quran/2', { lang, size: SIZES.narrow })
       await player(page).locator('.listen-main').click()
       await expect(player(page).locator('.listen-stop')).toBeVisible()
+      await followed(page, lang)
       await barsWhole(page, lang)
       await shot(page, `player-on-narrow-${lang}`)
       await player(page).locator('.listen-stop').click()
@@ -626,6 +655,26 @@ test.describe('the bars', () => {
     await page.waitForTimeout(1500)
     expect(await hidden(page)).toBe(false)
   })
+  test('nor when its recording is long in coming: the player stays under the finger that pressed it; the reader’s own scroll is still the reader’s', async ({ page }) => {
+    await open(page, '/quran/2', { size: SIZES.narrow })
+    await page.route(/cdn\.mp3quran\.net/, async (r) => {
+      await new Promise((ok) => setTimeout(ok, 2500)) // a slow connection
+      await r.fallback()
+    })
+    const main = player(page).locator('.listen-main')
+    expect(await scrollTop(page)).toBe(0)
+    await main.click()
+    await expect(main).toHaveAttribute('aria-busy', 'true')
+    await expect(page.locator('.ayah.is-reciting')).toHaveCount(0)
+    await expect(page.locator('.ayah.is-reciting')).toHaveCount(1, { timeout: 15_000 })
+    await followed(page, 'the first ayah')
+    const at = await scrollTop(page)
+    await expect(page.locator('#a-3.is-reciting')).toHaveCount(1, { timeout: 15_000 })
+    await followed(page, 'a later one', at)
+    await shot(page, 'player-on-late')
+    await readOn(page, 300)
+    expect(await hidden(page)).toBe(true)
+  })
 })
 
 test.describe('the last place', () => {
@@ -719,6 +768,22 @@ test.describe('the look', () => {
       await closeSheet(page)
     }
   })
+  test('the bar’s two lines, whatever hangs under the lower one: a riwaya’s name, a sura that did not come', async ({ page }) => {
+    for (const lang of ['ar', 'en'] as const) {
+      await open(page, '/quran/2', { lang, store: { 'imuslim.reader.v1': { mode: 'mushaf' } } })
+      await openRow(page, 'qiraat')
+      await page.getByTestId('qiraa-warsh').click()
+      await expect(page.locator('.rdr-title bdi')).toBeVisible()
+      await titleCentred(page, `${lang}, Warsh`)
+      await shot(page, `title-warsh-${lang}`)
+      await open(page, '/quran/2', { lang })
+      await page.route(/\/api\/sura\/\d{1,3}(\?|$)/, (r) => r.abort())
+      await page.goto(`/quran/36?lang=${lang}`)
+      await expect(page.locator('.rdr-title h1.is-num')).toBeVisible()
+      await titleCentred(page, `${lang}, not come`)
+      await shot(page, `title-failed-${lang}`)
+    }
+  })
   test('the ground behind the clock never changes: at rest, after 300 and after 800 px, day and night', async ({ page }) => {
     for (const at of [NOON, '17:20', NIGHT]) {
       await open(page, '/quran/2', { at })
@@ -752,21 +817,22 @@ test.describe('the look', () => {
 test.describe('in WebKit, the iPhone’s engine', () => {
   test.skip(!fs.existsSync(webkit.executablePath()), 'Playwright’s WebKit is not installed here (npx playwright install webkit)')
   test.setTimeout(240_000)
-  /** WebKit reads a recording past page.route: here none is asked for, and «playing» is the app's own word for it. */
+  /** WebKit reads a recording past page.route: here none is asked for, and «playing» is the app's own word for it, a second
+   *  and a half after the press, as a recording comes. */
   const noMedia = () => {
     const P = HTMLMediaElement.prototype
     const src = new WeakMap<HTMLMediaElement, string>()
     Object.defineProperty(P, 'src', { configurable: true, get(this: HTMLMediaElement) { return src.get(this) ?? '' }, set(this: HTMLMediaElement, v: string) { src.set(this, String(v)) } })
     P.load = () => undefined
     P.pause = () => undefined
-    P.play = () => Promise.resolve()
+    P.play = () => new Promise((ok) => setTimeout(ok, 1500))
   }
   const inWebKit = (name: string, run: (page: Page) => Promise<void>) =>
     test(name, async ({ baseURL }) => {
       const browser = await webkit.launch({ channel: undefined }) // not the config's Chrome
       try {
-        // (not `isMobile`: there the reader's own scroll cannot be made, a wheel being refused)
-        const ctx = await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, bypassCSP: true, serviceWorkers: 'block', locale: 'ar', timezoneId: 'Asia/Riyadh' })
+        // (`isMobile` is the project's own unless it is said: there the reader's scroll cannot be made, a wheel being refused)
+        const ctx = await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: false, hasTouch: true, bypassCSP: true, serviceWorkers: 'block', locale: 'ar', timezoneId: 'Asia/Riyadh' })
         await ctx.addInitScript(noMedia)
         await run(await ctx.newPage())
       } finally {
@@ -815,7 +881,7 @@ test.describe('in WebKit, the iPhone’s engine', () => {
         if (name === 'se') await twice(page)
         await player(page).locator('.listen-main').click()
         await expect(player(page).locator('.listen-stop')).toBeVisible()
-        await expect(page.locator('.ayah.is-reciting')).toHaveCount(1)
+        await followed(page, `${name} ${lang}`)
         await barsWhole(page, `${name} ${lang}`)
         await shot(page, `wk-player-${name === 'se' ? 'large-text' : name}-${lang}`)
       }
