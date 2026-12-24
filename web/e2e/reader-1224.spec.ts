@@ -1,6 +1,6 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, webkit, type Page } from '@playwright/test'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { inkCentred } from './helpers/ink'
 import { chooseMode, closeSheet, openOptions, openRow } from './helpers/reader-options'
@@ -16,7 +16,8 @@ import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
 //   bars        away on reading down; back on scrolling up, a tap on the paper, the keyboard; an ayah's tap is its panel;
 //   last place  as it was left, by scrolling too; a link's ayah wins; «من أول السورة»; one read to its end begins again;
 //   look        the text's source on the page, no sideways scroll, 8 pt between controls, centred by the ink, a still
-//               ground at the screen's top, day and night.
+//               ground at the screen's top, day and night;
+//   WebKit      the iPhone's engine: the first ayah, the still ground, the ink, the player and the bars once more in it.
 //   cd web && npx vite --port 5501 & BASE_URL=http://localhost:5501 [SHOTS=<dir>] npx playwright test e2e/reader-1224.spec.ts --project=mobile --workers=1
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.skip(({ isMobile }) => !isMobile, 'phone width: the mobile project')
@@ -193,6 +194,61 @@ const tight = (page: Page, root: string) =>
     return bad
   })
 
+/** The first ayah whole on the screen as the sura opens, between the bar and the player. */
+async function firstAyahWhole(page: Page) {
+  const m = await page.evaluate(() => {
+    const r = [...document.getElementById('a-1')!.getClientRects()]
+    return { top: r[0].top, bottom: Math.max(...r.map((x) => x.bottom)), bar: document.querySelector('.rdr-top')!.getBoundingClientRect().bottom, pill: document.querySelector('.rdr-pill')!.getBoundingClientRect().top }
+  })
+  expect(m.top).toBeGreaterThan(m.bar)
+  expect(m.bottom).toBeLessThanOrEqual(m.pill - 8)
+}
+/** The pixels of the screen's first 3 px, behind the phone's clock. */
+async function strip(page: Page) {
+  const b = await page.screenshot({ clip: { x: 0, y: 0, width: page.viewportSize()!.width, height: 3 }, animations: 'disabled' })
+  return page.evaluate(async (src) => {
+    const im = new Image()
+    im.src = src
+    await im.decode()
+    const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+    const g = c.getContext('2d')!
+    g.drawImage(im, 0, 0)
+    return [...g.getImageData(0, 0, im.width, im.height).data]
+  }, `data:image/png;base64,${b.toString('base64')}`)
+}
+/** Read down 300 and then 800 px, the ground behind the clock is as it was at rest. */
+async function stillTop(page: Page, what: string) {
+  const rest = await strip(page)
+  for (const px of [300, 500]) {
+    await readOn(page, px)
+    const now = await strip(page)
+    expect(Math.max(...now.map((v, i) => Math.abs(v - rest[i]))), `${what} +${px}`).toBeLessThanOrEqual(14)
+  }
+}
+/** The bar and the player centred by their ink (CLAUDE.md §8). */
+async function barsCentred(page: Page, what: string) {
+  for (const [frames, axes] of [['.rdr-top .rdr-btn', 'both'], ['.rdr-foot .rdr-btn', 'both'], ['.rdr-title', 'both'], ['.rdr-pill .rdr-who', 'y']] as const) {
+    const { bad, n } = await inkCentred(page, page.locator(frames), axes)
+    expect(bad, `${what} ${frames}`).toEqual([])
+    expect(n).toBeGreaterThan(0)
+  }
+}
+/** And the rows of the sheet that is up, measured once it is there (ink-nudge.ts, read lazily). */
+async function rowsCentred(page: Page, what: string) {
+  await page.waitForTimeout(400)
+  const { bad, n } = await inkCentred(page, page.locator('.rdr-rows .rdr-row'), 'y')
+  expect(bad, what).toEqual([])
+  expect(n).toBeGreaterThan(0)
+}
+/** The bars' words whole: none cut, none broken over two lines, no control on another. */
+async function barsWhole(page: Page, what: string) {
+  expect(await tight(page, '.rdr-top, .rdr-foot'), what).toEqual([])
+  const cut = await page.locator('.rdr-title h1, .rdr-title p, .rdr-who b, .rdr-who span').evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.textContent))
+  expect(cut, what).toEqual([])
+  expect(await broken(page, '.rdr-title, .rdr-who'), what).toEqual([])
+}
+const twice = (page: Page) => page.evaluate(() => void (document.documentElement.style.fontSize = '200%')).then(() => page.waitForTimeout(400))
+
 test.describe('the top bar', () => {
   test('the sura, and the juz and page of the ayah at the top, following the scroll; the app’s own header and bar are not here', async ({ page }) => {
     await open(page, '/quran/2')
@@ -253,12 +309,7 @@ test.describe('the first ayah shows without scrolling', () => {
       test(`${name} ${size.join('×')} ${lang}`, async ({ page }) => {
         await open(page, '/quran/2', { lang, size })
         await expect(page.locator('.sura-head-art')).toBeVisible() // the ornamented head stays
-        const m = await page.evaluate(() => {
-          const r = [...document.getElementById('a-1')!.getClientRects()]
-          return { top: r[0].top, bottom: Math.max(...r.map((x) => x.bottom)), bar: document.querySelector('.rdr-top')!.getBoundingClientRect().bottom, pill: document.querySelector('.rdr-pill')!.getBoundingClientRect().top }
-        })
-        expect(m.top).toBeGreaterThan(m.bar)
-        expect(m.bottom).toBeLessThanOrEqual(m.pill - 8)
+        await firstAyahWhole(page)
         await noSideScroll(page)
         expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
         await shot(page, `open-${name}-${lang}-day`)
@@ -366,10 +417,7 @@ test.describe('the player', () => {
       await open(page, '/quran/2', { lang, size: SIZES.narrow })
       await player(page).locator('.listen-main').click()
       await expect(player(page).locator('.listen-stop')).toBeVisible()
-      expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
-      const cut = await page.locator('.rdr-who b, .rdr-who span').evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).length)
-      expect(cut, lang).toBe(0)
-      expect(await broken(page, '.rdr-who'), lang).toEqual([])
+      await barsWhole(page, lang)
       await shot(page, `player-on-narrow-${lang}`)
       await player(page).locator('.listen-stop').click()
     }
@@ -633,19 +681,12 @@ test.describe('the look', () => {
     test.setTimeout(240_000)
     for (const lang of LANGS) {
       await open(page, '/quran/2', { lang })
-      for (const [frames, axes] of [['.rdr-top .rdr-btn', 'both'], ['.rdr-foot .rdr-btn', 'both'], ['.rdr-title', 'both'], ['.rdr-pill .rdr-who', 'y']] as const) {
-        const { bad, n } = await inkCentred(page, page.locator(frames), axes)
-        expect(bad, `${lang} ${frames}`).toEqual([])
-        expect(n).toBeGreaterThan(0)
-      }
+      await barsCentred(page, lang)
       await openOptions(page)
-      await page.waitForTimeout(400) // the letters measured once the sheet is there (ink-nudge.ts, read lazily)
-      const { bad } = await inkCentred(page, page.locator('.rdr-rows .rdr-row'), 'y')
-      expect(bad, `${lang} rows`).toEqual([])
+      await rowsCentred(page, `${lang} rows`)
       await closeSheet(page)
       await openRow(page, 'mode')
-      await page.waitForTimeout(400)
-      expect((await inkCentred(page, page.locator('.rdr-rows .rdr-row'), 'y')).bad, `${lang} the way of reading`).toEqual([])
+      await rowsCentred(page, `${lang} the way of reading`)
       await shot(page, `mode-${lang}`)
       await closeSheet(page)
     }
@@ -653,24 +694,7 @@ test.describe('the look', () => {
   test('the ground behind the clock never changes: at rest, after 300 and after 800 px, day and night', async ({ page }) => {
     for (const at of [NOON, '17:20', NIGHT]) {
       await open(page, '/quran/2', { at })
-      const strip = async () => {
-        const b = await page.screenshot({ clip: { x: 0, y: 0, width: 390, height: 3 }, animations: 'disabled' })
-        return page.evaluate(async (src) => {
-          const im = new Image()
-          im.src = src
-          await im.decode()
-          const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
-          const g = c.getContext('2d')!
-          g.drawImage(im, 0, 0)
-          return [...g.getImageData(0, 0, im.width, im.height).data]
-        }, `data:image/png;base64,${b.toString('base64')}`)
-      }
-      const rest = await strip()
-      for (const px of [300, 500]) {
-        await readOn(page, px)
-        const now = await strip()
-        expect(Math.max(...now.map((v, i) => Math.abs(v - rest[i]))), `${at} +${px}`).toBeLessThanOrEqual(14)
-      }
+      await stillTop(page, at)
       await shot(page, `scrolled-${at.replace(':', '')}`)
       await readOn(page, -60)
       await shot(page, `scrolled-${at.replace(':', '')}-bars`)
@@ -687,14 +711,85 @@ test.describe('the look', () => {
     await shot(page, 'tajweed-night')
     for (const lang of ['ar', 'fr'] as const) {
       await open(page, '/quran/2', { lang, size: SIZES.se })
-      await page.evaluate(() => (document.documentElement.style.fontSize = '200%'))
-      await page.waitForTimeout(400)
+      await twice(page)
       await noSideScroll(page)
-      expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
-      const cut = await page.locator('.rdr-title h1, .rdr-title p, .rdr-who b, .rdr-who span').evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.textContent))
-      expect(cut).toEqual([])
-      expect(await broken(page, '.rdr-title, .rdr-who')).toEqual([])
+      await barsWhole(page, lang)
       await shot(page, `large-text-${lang}`)
     }
+  })
+})
+
+// The iPhone draws with WebKit: its masks, its container rules, its measure of the letters. The same checks once more in
+// it, whatever project runs the file (as update-prompt-ink-144.spec.ts does).
+test.describe('in WebKit, the iPhone’s engine', () => {
+  test.skip(!fs.existsSync(webkit.executablePath()), 'Playwright’s WebKit is not installed here (npx playwright install webkit)')
+  test.setTimeout(240_000)
+  /** WebKit reads a recording past page.route: here none is asked for, and «playing» is the app's own word for it. */
+  const noMedia = () => {
+    const P = HTMLMediaElement.prototype
+    const src = new WeakMap<HTMLMediaElement, string>()
+    Object.defineProperty(P, 'src', { configurable: true, get(this: HTMLMediaElement) { return src.get(this) ?? '' }, set(this: HTMLMediaElement, v: string) { src.set(this, String(v)) } })
+    P.load = () => undefined
+    P.pause = () => undefined
+    P.play = () => Promise.resolve()
+  }
+  const inWebKit = (name: string, run: (page: Page) => Promise<void>) =>
+    test(name, async ({ baseURL }) => {
+      const browser = await webkit.launch({ channel: undefined }) // not the config's Chrome
+      try {
+        // (not `isMobile`: there the reader's own scroll cannot be made, a wheel being refused)
+        const ctx = await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, hasTouch: true, bypassCSP: true, serviceWorkers: 'block', locale: 'ar', timezoneId: 'Asia/Riyadh' })
+        await ctx.addInitScript(noMedia)
+        await run(await ctx.newPage())
+      } finally {
+        await browser.close()
+      }
+    })
+
+  inWebKit('the first ayah whole with no scroll, by day and by night, on the three phones', async (page) => {
+    for (const [name, size] of Object.entries(SIZES))
+      for (const lang of ['ar', 'en'] as const) {
+        if (name === 'narrow') continue
+        await open(page, '/quran/2', { lang, size, at: lang === 'en' ? NIGHT : NOON })
+        await firstAyahWhole(page)
+        await noSideScroll(page)
+        await shot(page, `wk-open-${name}-${lang}-${lang === 'en' ? 'night' : 'day'}`)
+      }
+  })
+  inWebKit('the ground behind the clock never changes, day and night; the bars away and back', async (page) => {
+    for (const at of [NOON, NIGHT]) {
+      await open(page, '/quran/2', { at })
+      await stillTop(page, at)
+      expect(await hidden(page)).toBe(true)
+      await shot(page, `wk-away-${at === NOON ? 'day' : 'night'}`)
+      await readOn(page, -60)
+      expect(await hidden(page)).toBe(false)
+      await shot(page, `wk-back-${at === NOON ? 'day' : 'night'}`)
+    }
+  })
+  inWebKit('centred by the ink: the bar, the player, the options’ rows, the line of «no connection» (ar, en, ur, fr)', async (page) => {
+    for (const lang of LANGS) {
+      await open(page, '/quran/2', { lang })
+      await barsCentred(page, lang)
+      await openOptions(page)
+      await rowsCentred(page, `${lang} rows`)
+      await shot(page, `wk-options-${lang}`)
+      await closeSheet(page)
+      await connect(page, false)
+      await expect.poll(async () => (await inkCentred(page, top(page).locator('.banner'), 'y')).bad, { message: lang }).toEqual([])
+      if (lang === 'ar') await shot(page, 'wk-offline-ar')
+    }
+  })
+  inWebKit('the player while it plays, on the narrowest phone, and at twice the text: every word whole, nothing on nothing', async (page) => {
+    for (const [name, size] of [['narrow', SIZES.narrow], ['se', SIZES.se]] as const)
+      for (const lang of LANGS) {
+        await open(page, '/quran/2', { lang, size })
+        if (name === 'se') await twice(page)
+        await player(page).locator('.listen-main').click()
+        await expect(player(page).locator('.listen-stop')).toBeVisible()
+        await expect(page.locator('.ayah.is-reciting')).toHaveCount(1)
+        await barsWhole(page, `${name} ${lang}`)
+        await shot(page, `wk-player-${name === 'se' ? 'large-text' : name}-${lang}`)
+      }
   })
 })
