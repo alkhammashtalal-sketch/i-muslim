@@ -145,5 +145,13 @@ export function countdownAt(at: LatLng & { timeZone: string }, now: Date, days: 
   return null
 }
 
+/** The span a countdown runs over: the day's fast (its Fajr to its Maghrib), or the night before a suhoor's end (the
+ *  evening's Maghrib to that Fajr). */
+export function countdownSpan(at: LatLng & { timeZone: string }, c: Countdown, opts: PrayerOptions): { from: Date; to: Date } {
+  const day = ymdIn(c.at, at.timeZone)
+  const from = c.kind === 'iftar' ? dayTimes(at, day, { ...opts, ramadan: true }).fajr : dayTimes(at, addDays(day, -1), { ...opts, ramadan: true }).maghrib
+  return { from, to: c.at }
+}
+
 /** Whether a countdown can go on the Lock Screen now: Apple keeps a Live Activity for eight hours at most. */
 export const liveFits = (c: Countdown, now: Date) => c.at.getTime() - now.getTime() > 60_000 && c.at.getTime() - now.getTime() <= LIVE_MAX_MS

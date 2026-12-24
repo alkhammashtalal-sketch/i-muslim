@@ -18,7 +18,7 @@ import { IcChevron } from '../icons'
 import { StoredText } from '../StoredText'
 import { loadPrayerChoices, prayerOptions, resolvePrayer } from '../store'
 import { TODAY } from '../strings-today'
-import { countdownAt, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
+import { countdownAt, countdownSpan, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
 import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
 import { RAMADAN } from './strings-ramadan'
 import './ramadan.css'
@@ -44,6 +44,10 @@ const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(
 // countdown and fatwa.
 const RamadanPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/RamadanPremium')) : null
 
+// islamic-art-1224.md: the page in its night mihrab (occasions-art/RamadanMihrab.tsx), in a build with VITE_OCC_LANTERNS=on
+// only; off, the literal null, as above. The same state, rows, words, countdown, dhikr and fatwa.
+const RamadanMihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../occasions-art/RamadanMihrab')) : null
+
 /** What the premium page (polish/times/RamadanPremium.tsx) draws: this page's own state and rows. */
 export type RamadanView = {
   state: RamadanState | null
@@ -55,6 +59,8 @@ export type RamadanView = {
   today: { y: number; m: number; d: number }
   now: Date
   tz: string
+  /** The countdown's own span on the mihrab's arc (occasions-art/): from the Fajr to the Maghrib, or the Maghrib to the Fajr. */
+  arc?: { from: Date; to: Date } | null
   openPlace: () => void
   toAdhkar: (e: MouseEvent) => void
   sheets: ReactNode
@@ -93,6 +99,28 @@ export function RamadanPage() {
       }}
     />
   )
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on' && RamadanMihrab)
+    return (
+      <Suspense fallback={null}>
+        <RamadanMihrab
+          v={{
+            state,
+            hasPlace: !!place,
+            placeName,
+            rows,
+            countdown,
+            methodLine: fill(s.methodLine, { m: s.methods[prefs.method] }),
+            today,
+            now,
+            tz,
+            arc: place && countdown ? countdownSpan(place, countdown, opts) : null,
+            openPlace: () => setSheet(true),
+            toAdhkar,
+            sheets,
+          }}
+        />
+      </Suspense>
+    )
   if (RamadanPremium)
     return (
       <Suspense fallback={null}>
@@ -260,7 +288,7 @@ export function TodayInRamadan({
 }
 
 /** «اعرض العدّاد على شاشة القفل»: on the iPhone, once the time is within Apple's eight hours. */
-function LockCountdown({ countdown, now, lang, tz, placeName }: { countdown: Countdown; now: Date; lang: Lang; tz: string; placeName: string | null }) {
+export function LockCountdown({ countdown, now, lang, tz, placeName }: { countdown: Countdown; now: Date; lang: Lang; tz: string; placeName: string | null }) {
   const R = RAMADAN[lang]
   const s = TODAY[lang]
   const [ok, setOk] = useState<{ supported: boolean; enabled: boolean } | null>(null)
