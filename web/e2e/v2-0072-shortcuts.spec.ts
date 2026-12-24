@@ -259,14 +259,20 @@ const ratio = (a: number[], b: number[]) => {
   return (x + 0.05) / (y + 0.05)
 }
 
-for (const width of [390, 320])
-  for (const lang of ['ar', 'en'] as const)
-    for (const scale of ['100%', '135%'])
-      for (const look of ['emoji', 'line'] as const)
-        test(`${width} px, ${lang}, ${scale}, «${look}»: whole, 44 px targets, AA`, async ({ page }) => {
+// By day at a fixed hour, and the night page too: run at the hour the gate happens to reach it, the same check measured
+// the day's inks before the night came on, or the night's gold against the day's paper (run 51573848995).
+const CASES = [
+  ...[390, 320].flatMap((width) => (['ar', 'en'] as const).flatMap((lang) => ['100%', '135%'].flatMap((scale) => (['emoji', 'line'] as const).map((look) => ({ width, lang, scale, look, night: false }))))),
+  ...(['ar', 'en'] as const).map((lang) => ({ width: 390, lang, scale: '100%', look: 'emoji' as const, night: true })),
+]
+for (const { width, lang, scale, look, night } of CASES)
+        test(`${width} px, ${lang}, ${scale}, «${look}»${night ? ', at night' : ''}: whole, 44 px targets, AA`, async ({ page }) => {
           await page.setViewportSize({ width, height: width === 320 ? 568 : 844 })
+          await page.clock.install({ time: new Date(night ? '2026-10-22T21:00:00+03:00' : '2026-10-22T10:00:00+03:00') })
           await setup(page)
           await open(page, `shortcuts=${look}`, lang)
+          if (night) await expect(page.locator(':root')).toHaveAttribute('data-look-night', /.*/)
+          else await expect(page.locator(':root')).not.toHaveAttribute('data-look-night', /.*/)
           await page.evaluate((s) => document.documentElement.style.setProperty('font-size', s), scale)
           await page.waitForTimeout(200)
           const check = () =>
@@ -295,34 +301,40 @@ for (const width of [390, 320])
             expect(w, String(n)).toBeGreaterThanOrEqual(44)
             expect(h, String(n)).toBeGreaterThanOrEqual(44)
           }
-          // contrast: each text's colour over the colour behind it, alpha composited up the tree
+          // contrast: each text's colour over the colour behind it, alpha composited up the tree; where the ground is an
+          // opaque gradient (the night page's column), over the worse of its stops
           const pairs = await page.evaluate(() => {
             const rgba = (s: string) => (s.match(/[\d.]+/g) ?? []).map(Number)
-            const behind = (el: Element | null): number[] => {
+            const behind = (el: Element | null): number[][] => {
               const stack: number[][] = []
+              let ground = [[246, 244, 239]] // --bg
               for (let e = el; e; e = e.parentElement) {
+                const stops = getComputedStyle(e).backgroundImage.startsWith('linear-gradient(') ? (getComputedStyle(e).backgroundImage.match(/rgba?\([^)]*\)/g) ?? []).map(rgba) : []
+                if (stops.length && stops.every((c) => (c[3] ?? 1) >= 1)) {
+                  ground = stops
+                  break
+                }
                 const c = rgba(getComputedStyle(e).backgroundColor)
                 if (c.length >= 3 && (c[3] ?? 1) > 0) {
                   stack.push(c)
                   if ((c[3] ?? 1) >= 1) break
                 }
               }
-              let out = [246, 244, 239] // --bg
               for (const c of stack.reverse()) {
                 const a = c[3] ?? 1
-                out = out.map((v, k) => v * (1 - a) + c[k] * a)
+                ground = ground.map((g) => g.slice(0, 3).map((v, k) => v * (1 - a) + c[k] * a))
               }
-              return out
+              return ground
             }
             // «ﷲ» is a graphic now (an outline, not text): 3:1, like large text
             return [...document.querySelectorAll<Element>('.sc-label, .sc-head h2, .sc-arrange, .sc-allah')].map((e) => ({
               k: e.getAttribute('class') || e.tagName,
               fg: rgba(getComputedStyle(e).color).slice(0, 3),
-              bg: behind(e),
+              bgs: behind(e),
               large: e.classList.contains('sc-allah') || parseFloat(getComputedStyle(e).fontSize) >= 24,
             }))
           })
-          for (const p of pairs) expect(ratio(p.fg, p.bg), `${p.k} ${p.fg} on ${p.bg.map(Math.round)}`).toBeGreaterThanOrEqual(p.large ? 3 : 4.5)
+          for (const p of pairs) for (const bg of p.bgs) expect(ratio(p.fg, bg), `${p.k} ${p.fg} on ${bg.map(Math.round)}`).toBeGreaterThanOrEqual(p.large ? 3 : 4.5)
           // the arrange list too
           await page.getByTestId('shortcuts-arrange').click()
           await expect(page.locator('.sc-row')).toHaveCount(12)
