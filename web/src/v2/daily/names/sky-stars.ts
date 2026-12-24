@@ -82,7 +82,7 @@ export function pageStars(w: number, h: number, s: number, clear: SkyClear[], le
   const stars = placeStars(w, h, s, clear, seed).filter((o) => o.y + o.r + STAR_LETTER <= top && free(o.x, o.y, o.r))
   const next = mulberry32(seed + 1)
   const step = 150 * s
-  for (let y0 = Math.min(top, h); y0 < h; y0 += step)
+  for (let y0 = Math.max(0, Math.min(top, h)); y0 < h; y0 += step)
     for (const last of [false, true]) {
       const u = next()
       const r = Math.min((STAR_SIZES.find(([, p]) => u < p)?.[0] ?? 3.2) * s, (w * STAR_EDGE) / 3)
@@ -92,7 +92,7 @@ export function pageStars(w: number, h: number, s: number, clear: SkyClear[], le
         const x = r + (0.35 + 0.65 * next()) * room
         const y = y0 + next() * step
         const px = last ? w - x : x
-        if (y + r + 12 * s > h || !free(px, y, r)) continue
+        if (y < r + 2 * s || y + r + 12 * s > h || !free(px, y, r)) continue
         stars.push({ x: px, y, r })
         break
       }

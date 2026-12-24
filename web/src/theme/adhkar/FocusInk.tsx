@@ -80,7 +80,7 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
           {arrow(rtl ? RIGHT : LEFT)}
         </InkIconButton>
         <InkButton
-          className={`af-done${v.said ? ' is-said' : ''}`}
+          className="af-done"
           // its own word first, so it answers to what is written on it (WCAG 2.5.3)
           aria-label={`${s.done}: ${h.count ? fill(s.countAria, { n: num(v.c), of: num(v.total) }) : f.markAria}`}
           aria-describedby="fx-hint"

@@ -15,6 +15,8 @@ export function InkDayArc({ arc, rtl, next, nameOf }: Props) {
   const at = mark && labelAt(mark.f, arc.now, rtl)
   const end = (f: 0 | 1) => arcPoint(f, rtl)
   const { gone, rest } = arcRound(arc.now, arc.night ? MOON_GAP : 0, rtl)
+  // its light ends at the crescent's too: the round end of a 9 wide stroke is 4.5 more
+  const glow = arc.night ? arcRound(arc.now, MOON_GAP + 4.5, rtl).gone : null
   // a mark the crescent stands on is under it, not in its opening
   const clear = (f: number) => {
     const p = arcPoint(f, rtl)
@@ -26,7 +28,7 @@ export function InkDayArc({ arc, rtl, next, nameOf }: Props) {
         <svg viewBox={`0 0 ${g.w} ${g.h}`} focusable="false">
           <path className="ik-arc-line" d={`M6 ${g.cy}H${g.w - 6}`} />
           {rest && <path className="ik-arc-rest" d={arcPath(rest[0], rest[1], rtl)} />}
-          {arc.night && gone && <path className="ik-arc-glow" d={arcPath(gone[0], gone[1], rtl)} />}
+          {glow && <path className="ik-arc-glow" d={arcPath(glow[0], glow[1], rtl)} />}
           {gone && <path className="ik-arc-gone" d={arcPath(gone[0], gone[1], rtl)} />}
           {arc.marks.filter((m) => clear(m.f)).map((m) => {
             const p = arcPoint(m.f, rtl)

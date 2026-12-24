@@ -580,7 +580,8 @@ describe('5. the style sheets', () => {
   })
   // the council of 24 Dec 2026, item 7: a control's edge was 1.3 to 1 (WCAG 1.4.11 asks 3)
   it('every ring round a control is drawn in --edge; the hairline rings that stay are round what is not pressed', () => {
-    const still = ['.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.ni-dots i', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
+    // (the chosen part of a switch stands inside its field's own edge)
+    const still = [".ik-seg button[aria-pressed='true']", '.ik-seg > a[aria-current]', "button[aria-checked='true']", "button[aria-selected='true']", '.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.ni-dots i', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
     const all = [...new Set([...SHEETS, 'web/src/theme/ink-components.css', ...['ward/ward', 'goals/goals', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)])]
     const bad: string[] = []
     for (const f of all)
