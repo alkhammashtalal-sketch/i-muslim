@@ -25,6 +25,15 @@
   height: 100%;
   max-width: none;
 }
+/* on its way (Hangings.tsx Hung): the lamp and its light wait unseen, and the lighting begins when the picture has come */
+.oa-hang.is-coming {
+  visibility: hidden;
+}
+.oa[data-set] .oa-hang.is-coming,
+.oa[data-set] .oa-hang.is-coming .oa-glow,
+.oa[data-set] .oa-hang.is-coming img {
+  animation-play-state: paused;
+}
 .oa-glow {
   position: absolute;
   left: 50%;

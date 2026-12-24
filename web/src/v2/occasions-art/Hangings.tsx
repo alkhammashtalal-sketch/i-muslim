@@ -8,6 +8,7 @@
 //     (watchPaused); none with reduced motion or low power (the sky's own useStill). No canvas, no timer, no frame loop.
 import { useEffect, useMemo, useRef, useState, type AnimationEvent, type CSSProperties, type RefObject } from 'react'
 import { useStill } from '../home/sky/full/states'
+import { usePicture } from '../ornament/picture'
 import { keepOf, safeTop } from './clearance'
 import { firstGlitter } from './look'
 import { GAP, homePairs, place, sparks, type ArtKey, type Hang, type OccasionArt, type Pairs, type Spark } from './model'
@@ -37,6 +38,19 @@ export function watchPaused(el: HTMLElement, doc: Document = document): () => vo
 }
 
 const px = (n: number) => `${n.toFixed(1)}px`
+
+/** One ornament: its picture and its light are seen together once the picture has come whole, and neither where it cannot (no
+ *  connection on the web, a file gone with an old release): never a light in the air with no lamp (ornament/picture.ts). */
+function Hung({ h, i }: { h: Hang; i: number }) {
+  const pic = usePicture()
+  if (pic.gone) return null
+  return (
+    <span className={`oa-hang${pic.seen}`} data-art={h.art} data-at={h.at} data-side={h.side} style={{ left: px(h.x - h.w / 2), top: px(h.top), width: px(h.w), height: px(h.h), '--i': i, '--glow': px(h.w * 3) } as CSSProperties}>
+      <i className="oa-glow" />
+      <img src={SRC[h.art]} alt="" width={Math.round(h.w)} height={Math.round(h.h)} loading="lazy" decoding="async" draggable={false} {...pic.on} />
+    </span>
+  )
+}
 
 /** `scene`: the box the ornaments are drawn in, `scale` how much it is scaled on the screen; `edge` its arch's upper edge
  *  and `pairs` where they hang (none: the home's places); `day` the local day, for the Eid's gold once a day; `foot` how
@@ -100,10 +114,7 @@ export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot
   return (
     <div ref={root} className={`oa${still ? ' is-still' : ''}${night ? ' is-night' : ''}${art.lastTen ? ' is-last-ten' : ''}`} data-set={art.set} data-decor="" data-testid="occ-hangings" aria-hidden="true">
       {hangs.map((h, i) => (
-        <span key={`${h.art}-${h.side}`} className="oa-hang" data-art={h.art} data-at={h.at} data-side={h.side} style={{ left: px(h.x - h.w / 2), top: px(h.top), width: px(h.w), height: px(h.h), '--i': i, '--glow': px(h.w * 3) } as CSSProperties}>
-          <i className="oa-glow" />
-          <img src={SRC[h.art]} alt="" width={Math.round(h.w)} height={Math.round(h.h)} loading="lazy" decoding="async" draggable={false} />
-        </span>
+        <Hung key={`${h.art}-${h.side}`} h={h} i={i} />
       ))}
       {gold && !still && (
         <span className="oa-gold" onAnimationEnd={done} data-testid="occ-glitter">
