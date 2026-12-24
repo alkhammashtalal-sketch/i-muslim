@@ -100,8 +100,9 @@ class Sheets {
     this.list = []
     this.n = 0
   }
-  grid(rows, cols, kind) {
-    const g = { off: this.n, rows, cols, kind, w: cols + 1 }
+  /** turned: its rows run downward, so its outside is on the other hand */
+  grid(rows, cols, kind, turned = false) {
+    const g = { off: this.n, rows, cols, kind, w: cols + 1, turned }
     this.n += rows * g.w
     this.list.push(g)
     return g
@@ -110,7 +111,14 @@ class Sheets {
     this.pos = new Float32Array(this.n * 3)
     this.nor = new Float32Array(this.n * 3)
     this.aux = new Float32Array(this.n * 4)
-    const idx = []
+    const idx = [], few = []
+    // every cloth and limb is closed (its openings run in and are shut inside), so only the side toward the view is drawn
+    const cell = (to, g, r, k, dr, dk) => {
+      const at = (x, y) => g.off + Math.min(g.rows - 1, x) * g.w + y
+      const v = at(r, k), u = at(r + dr, k), v1 = at(r, k + dk), u1 = at(r + dr, k + dk)
+      if (g.turned) to.push(v, v1, u, v1, u1, u)
+      else to.push(v, u, v1, v1, u, u1)
+    }
     for (const g of this.list) {
       for (let r = 0; r < g.rows; r++)
         for (let k = 0; k <= g.cols; k++) {
@@ -118,11 +126,10 @@ class Sheets {
           this.aux[v * 4] = k / g.cols
           this.aux[v * 4 + 1] = r / (g.rows - 1)
           this.aux[v * 4 + 2] = g.kind
-          if (r < g.rows - 1 && k < g.cols) {
-            const u = v + g.w
-            idx.push(v, u, v + 1, v + 1, u, u + 1)
-          }
+          if (r < g.rows - 1 && k < g.cols) cell(idx, g, r, k, 1, 1)
         }
+      const dk = g.cols % 2 ? 3 : 2
+      for (let r = 0; r < g.rows - 1; r += 2) for (let k = 0; k < g.cols; k += dk) cell(few, g, r, k, 2, dk)
     }
     const G = new THREE.BufferGeometry()
     this.aPos = new THREE.BufferAttribute(this.pos, 3).setUsage(THREE.DynamicDrawUsage)
@@ -133,11 +140,13 @@ class Sheets {
     G.setAttribute('aux', this.aAux)
     G.setIndex(idx)
     this.geometry = G
+    // the same points, a quarter of the triangles: enough for his shadow on the ground
+    this.shadow = new THREE.BufferGeometry().setAttribute('position', this.aPos).setAttribute('normal', this.aNor).setIndex(few)
     return this
   }
-  /** the normals of a grid from its own points (rings closed on themselves); out −1 where its rows run downward */
-  normals(g, out = 1) {
-    const { pos, nor } = this, w = g.w * 3
+  /** the normals of a grid from its own points (rings closed on themselves) */
+  normals(g) {
+    const { pos, nor } = this, w = g.w * 3, out = g.turned ? -1 : 1
     for (let r = 0; r < g.rows; r++) {
       const base = (g.off + r * g.w) * 3
       const up = r < g.rows - 1 ? w : 0, dn = r > 0 ? w : 0
@@ -188,7 +197,7 @@ const ARM = [[0, 0.043], [0.28, 0.0402], [0.36, 0.0395], [0.5, 0.0405], [0.76, 0
 // a foot from the heel to the ball: half its width, half its height, how much its middle is raised
 const FOOT = [[0, 0.029, 0.03, 0], [0.22, 0.033, 0.037, 0.004], [0.45, 0.036, 0.035, 0.004], [0.72, 0.042, 0.026, 0], [1, 0.0465, 0.0185, 0]]
 // a hand from before the wrist to the knuckles: metres along, half its width, half its thickness
-const PALM = [[-0.02, 0.005, 0.005], [-0.011, 0.0225, 0.0185], [0.002, 0.0262, 0.0188], [0.016, 0.0312, 0.0174], [0.04, 0.0385, 0.016], [0.07, 0.0415, 0.0142], [0.092, 0.0385, 0.0118], [0.102, 0.028, 0.008]]
+const PALM = [[-0.02, 0.005, 0.005], [-0.011, 0.0225, 0.0185], [0.002, 0.0262, 0.0188], [0.016, 0.0312, 0.0174], [0.04, 0.0385, 0.016], [0.07, 0.0415, 0.0142], [0.092, 0.0385, 0.0118], [0.102, 0.028, 0.008], [0.108, 0.003, 0.002]]
 // the head: its height and its forehead the companion's own (it rests on them in the prostration), its sides and its back a
 // man's, its jaw narrower; the ears where the companion has them (the wudu's fingers are at them)
 const HEAD = { x: 0.0815, y: 0.105 * 1.04, z: 0.105, back: 0.089, ear: 0.0905, chin: 0.011 }
@@ -254,7 +263,7 @@ void main() {
   bool cloth = kind < 3.5 || kind > 8.5;
   if (cloth) {
     float f = 0.0;
-    if (kind < 0.5) {
+    if (kind < 0.5 && q < 2.4) {
       f = max(f, fold(a, q, 0.305, 0.062, 0.012, 0.0, 2.35));
       f = max(f, fold(a, q, 0.385, 0.040, 0.006, 0.0, 1.75) * 0.7);
       f = max(f, fold(a, q, 0.465, 0.058, -0.008, 0.0, 2.2) * 0.9);
@@ -266,7 +275,7 @@ void main() {
       f = max(f, fold(a, q, 0.09, 0.052, -0.006, 0.0, 2.25));
       f = max(f, fold(a, q, 0.205, 0.045, 0.008, 0.0, 1.9) * 0.8);
     }
-    else if (kind < 2.5) {
+    else if (kind > 0.5 && kind < 2.5) {
       // the sleeve's creases, about the elbow
       float e = smoothstep(0.34, 0.5, q) * (1.0 - smoothstep(0.62, 0.86, q));
       f = max(f, fold(a, q, 0.30, 0.055, 0.22, -1.0, 9.0) * e * 0.7);
@@ -303,6 +312,7 @@ void main() {
   } else {
     float shade = kind > 6.5 ? clamp(dark * 0.42 + vO * 0.3 + rim * 0.55, 0.0, 1.0) : clamp(dark * 0.66 + vO * 0.6 + edge * edge * 0.3, 0.0, 1.0);
     col = mix(uSkin, uSkinShade, shade);
+    if (kind < 4.5) col *= mix(vec3(1.0), vec3(0.95, 0.85, 0.79), vA.w); // the ears a shade warmer, so a hand at them reads
   }
   if (kind > 8.5 && kind < 9.5 && vA.w < 1.5 && a < 0.5) {
     // the sheet's opening at the neck, and the edge of its end
@@ -446,7 +456,7 @@ const hex = (h) => new THREE.Vector3(((h >> 16) & 255) / 255, ((h >> 8) & 255) /
 /** The rows of the thobe: its place along (q), how much the ring draws in (its closing at the hem and the collar), how far
  *  along the body it is moved (metres), and whether it is seen from inside. Closer together where the knees and hips bend. */
 function thobeRows() {
-  const out = [[0, 0.5, 0.05, 2], [0, 0.93, 0.03, 2], [0, 0.965, 0.002, 0.99], [0, 1, 0, 0]]
+  const out = [[0, 0.02, 0.07, 2], [0, 0.93, 0.03, 2], [0, 0.965, 0.002, 0.99], [0, 1, 0, 0]]
   const span = (a, b, n) => { for (let i = 1; i <= n; i++) out.push([lerp(a, b, i / n), 1, 0, 0]) }
   span(0, 0.8, 13)
   span(0.8, 1.2, 30)
@@ -455,7 +465,7 @@ function thobeRows() {
   span(2.25, 2.75, 10)
   span(2.75, 2.975, 9)
   // the collar: standing round the neck, its rim, its inside
-  out.push([2.98, 0.985, 0.002, 0], [3, 0.96, 0.0, 0], [3.02, 0.95, 0.0095, 0], [3.03, 0.915, 0.0115, 0], [3.03, 0.885, 0.006, 2], [3.03, 0.82, -0.012, 2])
+  out.push([2.98, 0.985, 0.002, 0], [3, 0.96, 0.0, 0], [3.02, 0.95, 0.0095, 0], [3.03, 0.915, 0.0115, 0], [3.03, 0.885, 0.006, 2], [3.03, 0.82, -0.012, 2], [3.03, 0.05, -0.02, 2])
   return out
 }
 /** The wrap of the ihram: the same rows to the waist, closed under the sheet. */
@@ -483,7 +493,7 @@ export function inkFigure(fig, opts = {}) {
   const ROWS = ihram ? wrapRows() : thobeRows()
   const robe = cloth.grid(ROWS.length, ROUND, ihram ? KIND.wrap : KIND.robe)
   const sleeves = ihram ? [] : [KIND.sleeveR, KIND.sleeveL].map((k) => cloth.grid(SLEEVE_ROWS.length + 5, 32, k))
-  const sheet = ihram ? cloth.grid(34, 60, KIND.sheet) : null
+  const sheet = ihram ? cloth.grid(35, 60, KIND.sheet, true) : null
   const neck = skin.grid(9, 20, KIND.skin)
   const arms = [KIND.armR, KIND.armL].map((k) => skin.grid(24, 16, k))
   const palms = [KIND.armR, KIND.armL].map((k) => skin.grid(13, 16, k))
@@ -535,6 +545,7 @@ export function inkFigure(fig, opts = {}) {
         const low = 1 - 0.25 * Math.max(0, -Math.sin(f)) // the lobe narrower than the top
         v.set(0.0165 * Math.cos(f) * Math.cos(a), 0.0295 * Math.sin(f), 0.0145 * low * Math.cos(f) * Math.sin(a)).applyMatrix4(Q)
         put(headS, g, r, k, s * HEAD.ear + v.x, 0.001 + v.y, -0.0105 + v.z)
+        headS.aux[(g.off + r * g.w + k) * 4 + 3] = 1
       }
     }
     headS.normals(g)
@@ -584,14 +595,14 @@ export function inkFigure(fig, opts = {}) {
     uG: { value: [0, 0, 1, 1, 2, 2, 3, 0] },
   }
   const wash = (defines = {}) => {
-    const m = new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, defines, toneMapped: false, side: THREE.DoubleSide, uniforms: { ...U, opacity: { value: 1 } },
+    const m = new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, defines, toneMapped: false, uniforms: { ...U, opacity: { value: 1 } },
       stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc, stencilRef: 1, stencilZPass: THREE.ReplaceStencilOp })
     return m
   }
   const clothM = wash(), headM = wash({ HEADMAP: '' })
   // the line round him in two: itself, then a paler edge outside it, as ink in paper
   const lineM = [0.85, 0.3].map((opacity) => {
-    const m = new THREE.ShaderMaterial({ vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, toneMapped: false, side: THREE.DoubleSide, transparent: true, depthTest: false, depthWrite: false,
+    const m = new THREE.ShaderMaterial({ vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, toneMapped: false, transparent: true, depthTest: false, depthWrite: false,
       stencilWrite: true, stencilFunc: THREE.EqualStencilFunc, stencilRef: 0, stencilZPass: THREE.IncrementStencilOp,
       uniforms: { uInk: U.uInk, uRes: { value: new THREE.Vector2(1, 1) }, uW: { value: 1 }, opacity: { value: opacity } } })
     m.opacity = opacity
@@ -610,7 +621,7 @@ export function inkFigure(fig, opts = {}) {
     m.uniformsNeedUpdate = true
   }
   // the shadow in two washes: the figure's own shape, then a paler edge round it
-  const shadeM = [[0, 1], [0.022, 0.42]].map(([wide, part]) => new THREE.ShaderMaterial({ vertexShader: SHADE_VERT, fragmentShader: SHADE_FRAG, toneMapped: false, transparent: true, depthWrite: false, side: THREE.DoubleSide,
+  const shadeM = [[0, 1], [0.022, 0.42]].map(([wide, part]) => new THREE.ShaderMaterial({ vertexShader: SHADE_VERT, fragmentShader: SHADE_FRAG, toneMapped: false, transparent: true, depthWrite: false,
     stencilWrite: true, stencilFunc: THREE.EqualStencilFunc, stencilRef: 0, stencilZPass: THREE.IncrementStencilOp,
     uniforms: { uKey: U.uKey, uNoise: U.uNoise, uShadow: { value: hex(look.shadow) }, uWide: { value: wide }, uDark: { value: (opts.shadow ?? 0.26) * part }, opacity: { value: 1 } } }))
   const washFor = (m) => (renderer, _s, camera) => {
@@ -636,7 +647,7 @@ export function inkFigure(fig, opts = {}) {
     const fill = new THREE.Mesh(S.geometry, m)
     outline(S.geometry, parent)
     shadeM.forEach((sm, i) => {
-      const m2 = new THREE.Mesh(S.geometry, sm)
+      const m2 = new THREE.Mesh(S.shadow, sm)
       m2.frustumCulled = false
       m2.renderOrder = 2 + i
       m2.onBeforeRender = washFor(sm)
@@ -846,7 +857,7 @@ export function inkFigure(fig, opts = {}) {
   // in ihram: the sheet over both shoulders and what is under them, its lower edge at the elbows on the sides and over the
   // waist before and behind; the forearms come out under it
   function drawSheet(hands) {
-    const { N, T: t, B: b } = nk, { pos, aux } = cloth, g = sheet, last = g.rows - 4
+    const { N, T: t, B: b } = nk, { pos, aux } = cloth, g = sheet, last = g.rows - 5 // then its edge, turned in and shut
     const side = [hands.R, hands.L].map(({ S, E }, n) => {
       const down = (P) => (N.x - P.x) * t.x + (N.y - P.y) * t.y + (N.z - P.z) * t.z
       const fwd = (P) => (P.x - N.x) * b.x + (P.y - N.y) * b.y + (P.z - N.z) * b.z
@@ -866,10 +877,10 @@ export function inkFigure(fig, opts = {}) {
         const W = lerp(-Math.log(Math.exp(-46 * slope) + Math.exp(-46 * armW)) / 46, 0.196, under)
         const D = read(THOBE, q, sa > 0 ? 2 : 3) + 0.016 * sstep(0, 0.08, h)
         const wave = 1 + 0.03 * w * w * Math.sin(TAU * ((7 * k) / g.cols + 0.2)) + 0.02 * w * w * Math.sin(TAU * ((11 * k) / g.cols + 0.6))
-        const inset = over === 1 ? 0.965 : over === 2 ? 0.94 : over === 3 ? 0.9 : 1
+        const inset = over === 1 ? 0.965 : over === 2 ? 0.94 : over === 3 ? 0.9 : over === 4 ? 0.05 : 1
         const x = W * Math.sign(ca) * Math.abs(ca) ** 0.92 * wave * inset
         const z = D * Math.sign(sa) * Math.abs(sa) ** 0.9 * wave * inset + lerp(s.z0, s.z1, m) * (1 - under) * ca * ca * sstep(0.02, 0.12, h)
-        const y = -h + (over === 2 ? 0.006 : over === 3 ? 0.05 : 0)
+        const y = -h + (over === 2 ? 0.006 : over === 3 ? 0.05 : over === 4 ? 0.09 : 0)
         const i = (g.off + r * g.w + k) * 3, e = (g.off + r * g.w + k) * 4
         pos[i] = N.x + x + b.x * z + t.x * y
         pos[i + 1] = N.y + b.y * z + t.y * y
@@ -879,7 +890,7 @@ export function inkFigure(fig, opts = {}) {
         aux[e + 3] = over >= 2 ? 2 : x
       }
     }
-    cloth.normals(g, -1)
+    cloth.normals(g)
   }
 
   // where a sleeve leaves the body: one normal for the two, so no shade marks it
@@ -963,8 +974,8 @@ export function inkFigure(fig, opts = {}) {
     tubeOf(g, bare ? from : s2 - 0.06, s2 + 0.022, bare ? 0.07 : 0.05, tmpB.x, tmpB.y, tmpB.z, (t) => { const r = read(ARM, lerp(on, 1, t), 1); return [r, r, r] })
     // the palm, from before the wrist to the knuckles
     small.start()
-    for (const m of [-0.02, 0.11]) small.add(W.x + d.x * m - h.n.x * 0.002, W.y + d.y * m - h.n.y * 0.002, W.z + d.z * m - h.n.z * 0.002)
-    tubeOf(palms[n], 0, 0.122, 0.004, sTh.x, sTh.y, sTh.z, (t) => { const m = lerp(-0.02, 0.102, t); return [read(PALM, m, 1), read(PALM, m, 2), read(PALM, m, 2)] })
+    for (const m of [-0.02, 0.112]) small.add(W.x + d.x * m - h.n.x * 0.002, W.y + d.y * m - h.n.y * 0.002, W.z + d.z * m - h.n.z * 0.002)
+    tubeOf(palms[n], 0, 0.128, 0.004, sTh.x, sTh.y, sTh.z, (t) => { const m = lerp(-0.02, 0.108, t); return [read(PALM, m, 1), read(PALM, m, 2), read(PALM, m, 2)] })
     const R = [[0.0091, 0.0066], [0.0092, 0.0067], [0.0089, 0.0064], [0.0081, 0.0058], [0.0122, 0.0084]]
     h.fingers.concat([h.thumb]).forEach((pts, i) => {
       small.start()
@@ -1062,15 +1073,21 @@ export function inkFigure(fig, opts = {}) {
     mesh.onBeforeRender = washFor(clothM)
     outline(S.geometry, mesh)
     shadeM.forEach((sm, i) => {
-      const m2 = new THREE.Mesh(S.geometry, sm)
+      const m2 = new THREE.Mesh(S.shadow, sm)
       m2.renderOrder = 2 + i
       m2.onBeforeRender = washFor(sm)
       mesh.add(m2)
     })
   }
 
+  /** what is drawn over him in a close-up (its dots, its arrow) keeps his line and his shadow off itself */
+  function mark(materials) {
+    for (const m of materials) Object.assign(m, { stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc, stencilRef: 1, stencilZPass: THREE.ReplaceStencilOp })
+  }
+
   return {
     update,
+    mark,
     seat,
     look: U,
     /** the light, from the painting it stands in */
@@ -1085,7 +1102,7 @@ export function inkFigure(fig, opts = {}) {
       return out
     },
     dispose() {
-      for (const S of [cloth, skin, headS, capS]) S.geometry?.dispose()
+      for (const S of [cloth, skin, headS, capS]) (S.geometry?.dispose(), S.shadow?.dispose())
       for (const m of [clothM, headM, ...lineM, ...shadeM]) m.dispose()
     },
   }

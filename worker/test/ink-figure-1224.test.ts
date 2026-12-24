@@ -66,7 +66,7 @@ describe('what was reviewed is untouched', () => {
         let worst = 0
         for (const k of Object.keys(a)) (numbers++, (worst = Math.max(worst, Math.abs(a[k] - b[k]))))
         expect(worst, `${kind} ${pose}`).toBe(0)
-        // and what is drawn round them: whole numbers, nothing under the ground
+        // and what is drawn round them: whole numbers, nothing under the ground, every normal a direction
         let low = 9, bad = 0
         now.scene.traverseVisible((o: THREE.Object3D) => {
           const m = o as THREE.Mesh
@@ -74,7 +74,7 @@ describe('what was reviewed is untouched', () => {
           const P = m.geometry.attributes.position, N = m.geometry.attributes.normal, v = new THREE.Vector3()
           for (let i = 0; i < P.count; i++) {
             v.fromBufferAttribute(P as THREE.BufferAttribute, i).applyMatrix4(m.matrixWorld)
-            if (![v.x, v.y, v.z, N.getX(i), N.getY(i), N.getZ(i)].every(Number.isFinite)) bad++
+            if (![v.x, v.y, v.z].every(Number.isFinite) || !(Math.hypot(N.getX(i), N.getY(i), N.getZ(i)) > 0.5)) bad++
             low = Math.min(low, v.y)
           }
         })

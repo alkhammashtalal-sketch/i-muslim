@@ -707,6 +707,7 @@ export function createCompanion(canvas, opts = {}) {
   arrow.rotation.x = Math.PI / 2 // lies on the floor, pointing +z (the qibla)
   markers.add(...dots, ...rings, arrow)
   markers.traverse((o) => o.layers.set(1))
+  K?.mark([dotM, ringM, arrowM])
   scene.add(markers)
   const feetCam = new THREE.PerspectiveCamera(28, 16 / 10, 0.02, 10)
   feetCam.layers.enable(1)
