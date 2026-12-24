@@ -78,7 +78,8 @@ for (const [w, h] of SIZES)
     // down: hidden, off the screen, still in the accessibility tree
     await scrollTo(page, 600)
     expect(await bar(page)).toMatchObject({ hidden: true, onScreen: false, ariaHidden: false })
-    await expect(page.getByRole('navigation').getByRole('link')).toHaveCount(3)
+    // (the bar's own links, as a screen reader finds them: the library has a second navigation, «وردي» and the rest)
+    await expect(page.locator('nav.v2-nav').getByRole('link')).toHaveCount(3)
     // a pause of a second: back
     await page.waitForTimeout(1100)
     expect(await bar(page)).toMatchObject({ hidden: false, onScreen: true })
