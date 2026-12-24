@@ -10,7 +10,6 @@ import { ymdIn } from '../../../daily/prayer'
 import { countdownAvailable, countLocale, FastingCountdown } from '../../../native/fasting-countdown'
 import { fatwa } from '../fatwas'
 import { duration, fill, gregorianText, num, timeOf } from '../format'
-import { useHijriOffset } from '../hijri-offset'
 import { PlaceSheet, usePlace, usePlaceName } from '../place'
 import { useNow } from '../prayer-state'
 import { EVENT as NAV_EVENT } from '../../../quran/route'
@@ -19,7 +18,8 @@ import { IcChevron } from '../icons'
 import { StoredText } from '../StoredText'
 import { loadPrayerChoices, prayerOptions, resolvePrayer } from '../store'
 import { TODAY } from '../strings-today'
-import { countdownAt, hoursMinutes, liveFits, monthTable, ramadanState, type Countdown, type RamadanState } from './ramadan-model'
+import { countdownAt, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
+import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
 import { RAMADAN } from './strings-ramadan'
 import './ramadan.css'
 import { daysText, RAMADAN_PATH } from './days-text'
@@ -67,14 +67,17 @@ export function RamadanPage() {
   const [place, setPlace] = usePlace()
   const placeName = usePlaceName(place)
   const [sheet, setSheet] = useState(false)
-  const offset = useHijriOffset()
+  const offset = useOccasionOffset() // the one the engine decided with (occasions-148 review)
   const now = useNow(15_000)
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
   const today = ymdIn(now, tz)
   const todayKey = `${today.y}-${today.m}-${today.d}`
-  const state = useMemo(() => ramadanState(today, offset), [todayKey, offset])
   const prefs = useMemo(() => resolvePrayer(loadPrayerChoices(), place), [place])
   const opts = useMemo(() => prayerOptions(prefs), [prefs])
+  // occasions-148: the month as the occasions engine shows it (its kill switch, its Maghrib, never under a reading)
+  const shown = useOccasion('ramadan')
+  const minute = Math.floor(now.getTime() / 60_000)
+  const state = useMemo(() => ramadanShownState(now, tz, offset, shown, timesAt(place, opts), switchHour('ramadan')), [todayKey, offset, shown, opts, minute]) // eslint-disable-line
   const rows = useMemo(() => (place && state ? monthTable(place, state.ramadan.days, opts) : null), [place, state, opts])
   const countdown = place && state?.phase === 'ramadan' ? countdownAt(place, now, state.ramadan.days, opts) : null
   const y = state ? num(state.ramadan.year, lang) : ''
@@ -124,7 +127,7 @@ export function RamadanPage() {
             <h2>{fill(R.yearTitle, { y })}</h2>
             {state.phase === 'ramadan' ? (
               <TodayInRamadan state={state} countdown={countdown} now={now} lang={lang} tz={tz} placeName={placeName} rowFast={rows?.[(state.dayN ?? 1) - 1]?.fastMs ?? null} />
-            ) : (
+            ) : state.phase === 'off' ? null : (
               <>
                 <p className="rm-big" data-testid="ramadan-until">
                   {fill(R.untilRamadan, { d: daysText(state.daysLeft ?? 0, lang) })}

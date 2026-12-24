@@ -9,20 +9,20 @@ import type { Goal } from '../../web/src/daily/goals'
 
 describe('the month', () => {
   it('Ramadan 1448 by Umm al-Qura: 8 Feb – 9 Mar 2027 (30 days), the whole month left before it', () => {
-    const s = K.ramadanSpan('2027-01-20', 0)!
+    const s = K.ramadanSpan('2027-01-20', 0, {})!
     expect(s).toMatchObject({ year: 1448, first: '2027-02-08' })
     expect(s.days === 29 || s.days === 30).toBe(true)
     expect(s.left).toBe(s.days)
   })
   it('the offsets move it by a day; the days left count today', () => {
-    expect(K.ramadanSpan('2027-01-20', 1)!.first).toBe('2027-02-07')
-    expect(K.ramadanSpan('2027-01-20', -1)!.first).toBe('2027-02-09')
-    const s = K.ramadanSpan('2027-02-08', 0)!
-    expect(K.ramadanSpan('2027-02-22', 0)!.left).toBe(s.days - 14)
-    expect(K.ramadanSpan(s.last, 0)!.left).toBe(1)
+    expect(K.ramadanSpan('2027-01-20', 1, {})!.first).toBe('2027-02-07')
+    expect(K.ramadanSpan('2027-01-20', -1, {})!.first).toBe('2027-02-09')
+    const s = K.ramadanSpan('2027-02-08', 0, {})!
+    expect(K.ramadanSpan('2027-02-22', 0, {})!.left).toBe(s.days - 14)
+    expect(K.ramadanSpan(s.last, 0, {})!.left).toBe(1)
   })
   it('none when Ramadan is beyond 60 days', () => {
-    expect(K.ramadanSpan('2026-11-01', 0)).toBeNull()
+    expect(K.ramadanSpan('2026-11-01', 0, {})).toBeNull()
   })
 })
 
@@ -46,7 +46,7 @@ describe('the plan', () => {
     for (let left = 1; left <= 30; left++) for (const n of K.khatmaCounts(left)) expect(K.khatmaPlan(left, n).every).toBeGreaterThanOrEqual(3)
   })
   it('mid-month: 16 days left, two khatmas, eight days each', () => {
-    const left = K.ramadanSpan('2027-02-22', 0)!.left
+    const left = K.ramadanSpan('2027-02-22', 0, {})!.left
     expect(K.khatmaPlan(left, 2).every).toBe(Math.floor(left / 2))
   })
 })
@@ -80,7 +80,7 @@ describe('the place', () => {
 })
 
 describe('the goal «ختمة رمضان»', () => {
-  const span = K.ramadanSpan('2027-02-08', 0)!
+  const span = K.ramadanSpan('2027-02-08', 0, {})!
   it('one goal a Ramadan, its daily reminder from today to the last day, its target the month', () => {
     const g = K.withKhatmaGoal([], span, 'ختمة رمضان', '2027-02-10', '20:30', new Date('2027-02-10T10:00:00Z'))
     expect(g).toHaveLength(1)

@@ -50,7 +50,7 @@ const ALL = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha']
 const rem = ({ time, ...p }: Partial<GoalReminder> & { time?: string } = {}): GoalReminder => ({ ...G.newReminder('2026-12-01', 0, time ?? '10:00'), ...p })
 const goal = (id: string, r?: GoalReminder, extra: Partial<Goal> = {}): Goal => ({ id, title: `goal ${id}`, createdAt: '2026-12-01', doneDays: [], ...(r ? { reminder: r } : {}), ...extra })
 const plan = (goals: Goal[], now: string, tz = 'Asia/Riyadh', days = 14, linked = { morning: false, evening: false }) =>
-  G.planGoalAlerts({ goals, now: new Date(now), timeZone: tz, days, label: 'أهدافي', linked })
+  G.planGoalAlerts({ occasions: {}, goals, now: new Date(now), timeZone: tz, days, label: 'أهدافي', linked })
 const daysOf = (a: { day: string }[]) => a.map((x) => x.day)
 const local = (at: number, tz: string) => new Intl.DateTimeFormat('en-GB', { timeZone: tz, hourCycle: 'h23', hour: '2-digit', minute: '2-digit' }).format(new Date(at))
 
@@ -464,11 +464,11 @@ describe('the adhkar: linked, own times, or both, one alert a moment', () => {
     // one own time 10 minutes after the settings' one, one at 10:00 (hours later)
     const near = local(first.at + 10 * 60_000, 'Asia/Riyadh')
     const g = morning(rem({ link: 'both', times: [near, '10:00'].sort() }))
-    const a = G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
+    const a = G.planGoalAlerts({ occasions: {}, goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
     expect(a.map((x) => local(x.at, 'Asia/Riyadh'))).toEqual(['10:00', '10:00', '10:00'])
     for (const x of a) for (const l of legal) expect(Math.abs(x.at - l.at)).toBeGreaterThanOrEqual(G.FOLD_MS)
     // with the settings' reminder off, «الاثنان» is the own times alone
-    const b = G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: false, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
+    const b = G.planGoalAlerts({ occasions: {}, goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: false, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
     expect(b.length).toBe(6)
     // «الاثنان» is not a conflict to ask about
     expect(G.goalConflicts([g], { morning: true, evening: false })).toEqual([])
@@ -478,7 +478,7 @@ describe('the adhkar: linked, own times, or both, one alert a moment', () => {
     const legal = settingsPlan().filter((a) => a.kind === 'adhkarMorning')
     const times = [-20, -5, 0, 5, 25, 31, 120].map((m) => local(legal[1].at + m * 60_000, 'Asia/Riyadh'))
     const g = morning(rem({ link: 'both', times: [...new Set(times)].sort().slice(0, G.MAX_TIMES) }))
-    const goals = G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
+    const goals = G.planGoalAlerts({ occasions: {}, goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false }, linkedAt: { morning: legal.map((x) => x.at), evening: [] } })
     const { state, api } = fakeSystem()
     await reschedule(api, settings, ctx(), NOW, undefined, { alerts: goals })
     const morningAlerts = state.pending.filter((p) => p.extra.kind === 'adhkarMorning' || p.extra.goal === 'm').map((p) => p.at).sort((x, y) => x - y)
@@ -488,7 +488,7 @@ describe('the adhkar: linked, own times, or both, one alert a moment', () => {
   it('the settings’ own adhkar reminder is planned exactly as before, whatever the goal (Talal: «خليها زي ما هي»)', () => {
     const base = settingsPlan()
     const g = morning(rem({ link: 'both', times: ['10:00'] }))
-    const b = budgetPlan(base, G.planGoalAlerts({ goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false } }), NOW.getTime())
+    const b = budgetPlan(base, G.planGoalAlerts({ occasions: {}, goals: [g], now: NOW, timeZone: 'Asia/Riyadh', days: 3, label: 'أهدافي', linked: { morning: true, evening: false } }), NOW.getTime())
     expect(b.base.filter((a) => a.kind === 'adhkarMorning')).toEqual(base.filter((a) => a.kind === 'adhkarMorning'))
   })
   it('the sheet says the rule in one line, in every language', () => {

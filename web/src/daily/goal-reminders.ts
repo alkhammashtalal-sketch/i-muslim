@@ -13,6 +13,7 @@
 import { NOTE_MAX, type Goal } from './goals'
 import type { Ymd } from './prayer'
 import { addDays } from '../native/add-days'
+import { occasionOn, type OccasionConfig } from '../occasions/engine'
 
 export type Repeat = 'daily' | 'alternate' | 'weekdays'
 export const REPEATS: readonly Repeat[] = ['daily', 'alternate', 'weekdays']
@@ -236,8 +237,20 @@ export type GoalAlert = {
 
 export const GOALS_URL = '/today/goals'
 
+/** The goals that belong to an occasion (ramadan-rest-1221): «ختمة رمضان» (v2/ramadan/khatma.ts khatmaGoalId). The
+ *  native sides keep the same prefix (GoalActionsCore.swift ramadanGoalPrefix, SuhoorRules.java RAMADAN_GOAL_PREFIX). */
+export const RAMADAN_GOAL_PREFIX = 'ramadan-khatma-'
+/** A goal whose occasion is off now: its reminders do not ring. `occasions` the server's part as the device kept it
+ *  (v2/daily/store.ts lastServerHijri); none given (a caller that did not read it) counts as off for such a goal, so
+ *  the kill switch can never be skipped by leaving it out. Every other goal: never. */
+export const occasionGoalOff = (goalId: string, occasions: OccasionConfig | undefined): boolean =>
+  goalId.startsWith(RAMADAN_GOAL_PREFIX) && (!occasions || !occasionOn('ramadan', occasions))
+
 export type GoalPlanInput = {
   goals: readonly Goal[]
+  /** The server's occasions part (its kill switches, occasions/engine.ts), required: a goal of an occasion that is off
+   *  has no alert (occasionGoalOff). */
+  occasions: OccasionConfig | undefined
   now: Date
   /** The phone's time zone (the person's clock: a goal at 10:00 is at 10:00 where the phone is). */
   timeZone: string
@@ -267,6 +280,7 @@ export function planGoalAlerts(input: GoalPlanInput): GoalAlert[] {
     const note = noteOf(g)
     const slot = slots.get(g.id)
     if (!r?.on || slot === undefined) continue
+    if (occasionGoalOff(g.id, input.occasions)) continue
     const part = adhkarOf(g)
     const link = part ? (r.link ?? 'own') : undefined
     if (link === 'shari') continue

@@ -132,6 +132,7 @@ export const NOT_ERASED: readonly string[] = [
   'imuslim.qf.sync.v1',
   'muslim.review.v1',
   'muslim.hijri.global.v1',
+  'muslim.hijri.server.v1',
   // «كل شيء يعمل من أول فتح» (1.4.0, native/first-run-defaults.ts): which alert keys the person has touched, and the
   // install's kind; erasing them would turn a choice back into a default
   'muslim.touched.v1',

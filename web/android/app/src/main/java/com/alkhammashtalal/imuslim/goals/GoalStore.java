@@ -10,6 +10,8 @@ import android.content.SharedPreferences;
 import android.media.AudioAttributes;
 import android.net.Uri;
 import android.os.Build;
+import com.alkhammashtalal.imuslim.suhoor.SuhoorRules;
+import com.alkhammashtalal.imuslim.suhoor.SuhoorStore;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
@@ -137,16 +139,20 @@ public final class GoalStore {
         JSONArray kept = new JSONArray();
         long now = System.currentTimeMillis();
         boolean can = exact(ctx);
+        // the server's «ramadan» switch off (ramadan-rest-1221): «ختمة رمضان»'s reminders are not set, nor kept
+        boolean ramadanOn = SuhoorStore.ramadanOn(ctx);
         int n = 0;
         if (items != null)
             for (int i = 0; i < items.length(); i++) {
                 JSONObject o = items.optJSONObject(i);
                 if (o == null) continue;
                 long at = o.optLong("at");
-                if (at <= now + 1000) continue;
+                if (at <= now + 1000 || SuhoorRules.occasionGoalOff(o.optString("goal"), ramadanOn)) continue;
                 PendingIntent p = alarmIntent(ctx, o.optInt("id"), extrasOf(o, false), PendingIntent.FLAG_UPDATE_CURRENT);
                 try {
-                    if (can && "alarm".equals(o.optString("style"))) am.setAlarmClock(new AlarmManager.AlarmClockInfo(at, GoalReceiver.openIntent(ctx)), p);
+                    // never an alarm clock within two minutes of a suhoor alarm (fake-clock F3): then its notification
+                    boolean clock = "alarm".equals(o.optString("style")) && !SuhoorStore.nearSuhoor(ctx, at);
+                    if (can && clock) am.setAlarmClock(new AlarmManager.AlarmClockInfo(at, GoalReceiver.openIntent(ctx)), p);
                     else if (can) am.setExactAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, p);
                     else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, p);
                     kept.put(o);

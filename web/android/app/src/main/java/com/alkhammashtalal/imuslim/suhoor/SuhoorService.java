@@ -86,6 +86,7 @@ public class SuhoorService extends Service {
             return START_NOT_STICKY;
         }
         long now = System.currentTimeMillis();
+        SuhoorStore.noteRing(this, now);
         SuhoorStore.channel(this);
         int type = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ? ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK : 0;
         ServiceCompat.startForeground(this, NOTIFICATION, notification(now), type);

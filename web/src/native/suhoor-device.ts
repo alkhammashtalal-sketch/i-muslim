@@ -7,6 +7,7 @@
 import { registerPlugin } from '@capacitor/core'
 import { deviceStorage } from '../storage/device'
 import type { AsrSchool, LatLng, Method, PrayerOptions, Ymd } from '../daily/prayer'
+import { occasionOn, type OccasionConfig } from '../occasions/engine'
 import { loadSuhoorPrefs, suhoorActive, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
 
 export type SuhoorAuth = 'notDetermined' | 'denied' | 'authorized' | 'inexact'
@@ -31,7 +32,7 @@ export type SuhoorSideInput = {
   offset: number
   /** The two apart, for the native alarms' days under every server offset (suhoorSlotsByGlobal), and where the phone
    *  reads the server's again in the background. Without them: the days of `offset` alone. */
-  server?: { user: number; global: number; hijriUrl?: string }
+  server?: { user: number; global: number; hijriUrl?: string; globalAt?: number | null; occasions?: OccasionConfig }
   lang: string
   platform: 'ios' | 'android' | 'web'
   /** «إيقاف» in the language (alarm-strings.ts). */
@@ -62,10 +63,10 @@ const appDeps: SuhoorDeps = {
 export async function suhoorSide(i: SuhoorSideInput, deps: SuhoorDeps = appDeps): Promise<{ path: SuhoorPath; alerts: SuhoorAlert[]; native: SuhoorNative | null }> {
   if (i.platform === 'web') return { path: 'none', alerts: [], native: null }
   const prefs = deps.load()
-  const slots = suhoorActive(prefs) && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now() }) : []
+  const slots = suhoorActive(prefs) && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now(), occasions: i.server?.occasions }) : []
   // the alarms: every server offset's days, tagged, so the phone follows an announcement made while the app is closed
-  const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now() }) : slots
-  const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl } : undefined)
+  const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now(), occasions: i.server.occasions }) : slots
+  const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl, globalAt: i.server.globalAt, ramadanOn: occasionOn('ramadan', i.server.occasions) } : undefined)
   if (!suhoorActive(prefs) && !deps.used()) return { path: suhoorPath(i.platform, null), alerts: [], native: null }
   if (suhoorActive(prefs)) deps.markUsed()
   const path = suhoorPath(i.platform, await deps.available())

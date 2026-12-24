@@ -16,6 +16,11 @@ import java.util.List;
 //   S <now> <fajr>                              → snoozeAt
 //   U <start> <fajr>                            → ringUntil
 //   C <day> <snooze 0|1>                        → code
+//   N <t> <lastRing> <on 0|1> <global|N> <slot>… → nearSuhoor (a goal alarm at t within 2 min of a suhoor alarm)
+//   F <at> <had>                                 → fresher (a server offset read at `at` replaces one read at `had`)
+//   X <on 0|1> <now> <max> <global|N> <ramadanOn 0|1> <slot>… → wanted, the Ramadan days dropped while «ramadan» is off
+//                                                  (slot: as W's, with ",r" after for a Ramadan day; occasions-148 review)
+//   P <hijri.json body without spaces>           → parseRamadanOn (1 on, 0 off, -1 not well formed)
 public class FakeClockSuhoorServer {
     static List<SuhoorRules.Slot> slots(String[] p, int from) {
         List<SuhoorRules.Slot> out = new ArrayList<>();
@@ -28,7 +33,7 @@ public class FakeClockSuhoorServer {
                 g = new int[gs.length];
                 for (int k = 0; k < gs.length; k++) g[k] = Integer.parseInt(gs[k]);
             }
-            out.add(new SuhoorRules.Slot(f[0], Long.parseLong(f[1]), Long.parseLong(f[2]), "", g));
+            out.add(new SuhoorRules.Slot(f[0], Long.parseLong(f[1]), Long.parseLong(f[2]), "", g, f.length > 4 && f[4].equals("r")));
         }
         return out;
     }
@@ -40,9 +45,14 @@ public class FakeClockSuhoorServer {
         while ((line = in.readLine()) != null) {
             String[] p = line.trim().split(" ");
             switch (p[0]) {
-                case "W": {
+                case "P":
+                    out.println(SuhoorRules.parseRamadanOn(p.length > 1 ? p[1] : ""));
+                    break;
+                case "W":
+                case "X": {
                     int g = p[4].equals("N") ? SuhoorRules.NO_GLOBAL : Integer.parseInt(p[4]);
-                    List<SuhoorRules.Slot> w = SuhoorRules.wanted(p[1].equals("1"), slots(p, 5), Long.parseLong(p[2]), Integer.parseInt(p[3]), g);
+                    boolean x = p[0].equals("X");
+                    List<SuhoorRules.Slot> w = SuhoorRules.wanted(p[1].equals("1"), slots(p, x ? 6 : 5), Long.parseLong(p[2]), Integer.parseInt(p[3]), g, !x || p[5].equals("1"));
                     StringBuilder o = new StringBuilder("[");
                     for (int i = 0; i < w.size(); i++) {
                         SuhoorRules.Slot s = w.get(i);
@@ -64,6 +74,14 @@ public class FakeClockSuhoorServer {
                     break;
                 case "C":
                     out.println(SuhoorRules.code(p[1], p[2].equals("1")));
+                    break;
+                case "N": {
+                    int g = p[4].equals("N") ? SuhoorRules.NO_GLOBAL : Integer.parseInt(p[4]);
+                    out.println(SuhoorRules.nearSuhoor(Long.parseLong(p[1]), Long.parseLong(p[2]), p[3].equals("1"), slots(p, 5), g));
+                    break;
+                }
+                case "F":
+                    out.println(SuhoorRules.fresher(Long.parseLong(p[1]), Long.parseLong(p[2])));
                     break;
                 default:
                     out.println("null");

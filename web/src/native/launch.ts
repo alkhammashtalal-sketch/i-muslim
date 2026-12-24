@@ -13,5 +13,7 @@ if (isNative() && typeof window !== 'undefined') window.setTimeout(() => launchR
 export function launchReady() {
   if (done || !isNative()) return
   done = true
+  // For the launch screen that stands under the splash's on iOS (AppViewController.swift launchCover): it goes now too.
+  ;(window as unknown as { __muslimLaunched?: boolean }).__muslimLaunched = true
   void import('@capacitor/splash-screen').then(({ SplashScreen }) => SplashScreen.hide({ fadeOutDuration: 0 })).catch(() => undefined)
 }

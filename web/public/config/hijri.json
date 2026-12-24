@@ -1,4 +1,14 @@
 {
- "_about": "The global Hijri date offset for the calendar (reply 0031-add10 §5), -2..2 days, added to the user's own; set after the Supreme Court's announcement. A static file on our server.",
- "offset": 0
+ "_about": "The global Hijri date offset for the calendar (reply 0031-add10 §5), -2..2 days, added to the user's own; set after the Supreme Court's announcement. A static file on our server. `occasions` (occasions-148; web/src/occasions/engine.ts, relay/w1/topics/occasions.md): each occasion's kill switch (`on`: false turns it off; the server cannot turn on one this build has not built) and the hour of its switch (`switchAt`: maghrib or fajr, pending the Sharia reviewer, occasions.md §5 question 1). A missing key keeps the app's default.",
+ "offset": 0,
+ "occasions": {
+  "ramadan": { "on": true, "switchAt": "maghrib" },
+  "lastTen": { "on": true, "switchAt": "maghrib" },
+  "eidFitr": { "on": false },
+  "dhulHijjahTen": { "on": false },
+  "arafah": { "on": false },
+  "eidAdha": { "on": false },
+  "tashreeq": { "on": false },
+  "tasuaAshura": { "on": false }
+ }
 }

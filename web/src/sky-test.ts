@@ -12,12 +12,13 @@
 //     «هو الله» further down the page, as the reader sees it scrolling);
 //   - with `path`, the app opened on that page (a link's way, so no welcome), and with `focus`, the adhkar's reading
 //     mode's shots and measures (focus-probe.ts; relay/w1/topics/adhkar-focus.md);
-//   - with `thumbs`, the memory gate of the looks' previews (thumbs-probe.ts; scripts/ios-memory-gate.sh).
+//   - with `thumbs`, the memory gate of the looks' previews (thumbs-probe.ts; scripts/ios-memory-gate.sh);
+//   - with `store`, those keys saved as they are (the «اسأل» start screen's recent questions, ask-tabbar-140).
 import type { ProbeOpts } from './sky-probe'
 import type { FocusProbeOpts } from './focus-probe'
 import type { ThumbsProbeOpts } from './thumbs-probe'
 import { deviceStorage } from './storage/device'
-type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; path?: string; focus?: FocusProbeOpts; thumbs?: ThumbsProbeOpts }
+type SkyTest = { at: string; lang?: string; place?: unknown; textScale?: string; before?: boolean; settings?: Record<string, unknown>; probe?: ProbeOpts; scroll?: number; path?: string; focus?: FocusProbeOpts; thumbs?: ThumbsProbeOpts; store?: Record<string, string> }
 
 export async function applySkyTest() {
   let t: SkyTest
@@ -37,6 +38,7 @@ export async function applySkyTest() {
       const lang = t.lang ?? 'ar'
       deviceStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false, ...t.settings }))
     }
+    if (t.store) for (const [k, v] of Object.entries(t.store)) deviceStorage.setItem(k, v)
   } catch {
     // no storage: the shot shows the first run
   }

@@ -181,7 +181,7 @@ describe('the 64: the prayers first, then the suhoor, then the rest, then the go
   it('a goal never takes a suhoor’s place', () => {
     const b = base()
     const s = suhoor()
-    const goals = G.planGoalAlerts({ goals: [{ id: 'g', title: 'g', createdAt: '2027-02-10', doneDays: [], reminder: { ...G.newReminder('2027-02-10', 0, '10:00'), times: ['03:00', '10:00', '21:00'] } }], now: NOW, timeZone: RIYADH.timeZone, days: 3, label: 'أهدافي', linked: { morning: false, evening: false } })
+    const goals = G.planGoalAlerts({ occasions: {}, goals: [{ id: 'g', title: 'g', createdAt: '2027-02-10', doneDays: [], reminder: { ...G.newReminder('2027-02-10', 0, '10:00'), times: ['03:00', '10:00', '21:00'] } }], now: NOW, timeZone: RIYADH.timeZone, days: 3, label: 'أهدافي', linked: { morning: false, evening: false } })
     const r = budgetPlan([...b, ...s], goals, NOW.getTime())
     const floor = NOW.getTime() + PRAYER_FLOOR_DAYS * DAY
     for (const a of s.filter((x) => x.at <= floor)) expect(r.alerts).toContain(a)
@@ -401,8 +401,10 @@ describe('the server’s offset and the alarm stopped', () => {
   it('the web’s offset: a failed read gives the last good one, never 0 over it', () => {
     const read = (f: string) => fs.readFileSync(new URL(`../../${f}`, import.meta.url), 'utf8')
     const src = read('web/src/v2/daily/store.ts')
-    expect(src).toContain('.catch(() => lastGlobalOffset())')
-    expect(src).toContain('if (!Number.isInteger(n)) return lastGlobalOffset()')
-    expect(read('web/src/native/device.ts')).toContain('server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref() }')
+    // occasions-148: one read gives the offset, its time and the occasions; a failed read gives the last good ones
+    expect(src).toContain('.catch(() => lastServerHijri())')
+    expect(src).toContain('if (!Number.isInteger(n)) return lastServerHijri()')
+    expect(src).toContain('offset: lastGlobalOffset()')
+    expect(read('web/src/native/device.ts')).toContain('server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }')
   })
 })
