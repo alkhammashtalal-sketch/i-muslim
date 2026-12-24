@@ -27,6 +27,9 @@ function rootsSources(file: string): string[] {
 /** The grounds that lapis3x.webp and paper3x.webp replaced: in the repository, in no build. */
 const OLD_GROUNDS = ['art/sky-lapis.png', 'art/paper.png']
 const GROUNDS = ['art/lapis3x.webp', 'art/paper3x.webp']
+/** The art kit's four pictures as the build names them (web/src/v2/ornament/art, 356 KB): in a build with VITE_ART_KIT=on
+ *  alone, where the pages that show them open offline too. */
+const ART_KIT = ['assets/headpiece-*.webp', 'assets/divider-*.webp', 'assets/corner-*.webp', 'assets/ring-*.webp']
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
 /** The modules of the player's chunk and the daily lists' chunk as the build made them before the share cards' drawing
  *  code left the first screen (docs/PERFORMANCE.md, «Measurements»). */
@@ -257,8 +260,9 @@ export default defineConfig(({ mode }) => {
               // Interface and self-hosted fonts work offline, the reciters' two photos too (jpg, 36 KB; reply 0047 §1).
               // /api/ask is a POST and is never cached.
               // The ready looks' grounds (builder/Thumbs.tsx, Talal 16 Dec §1, about 110 KB): the previews hold offline too.
-              // Only these: every webp of the app would add megabytes to the first visit.
-              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp'],
+              // Only these, and the art kit's four with its switch on: every webp of the app would add megabytes to the
+              // first visit.
+              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp', ...(env.VITE_ART_KIT === 'on' ? ART_KIT : [])],
               // The main chunk of 1.2 («سماء», the reader and the cards together) is 2.24 MB, over Workbox's 2 MiB default,
               // which fails the web build; it must stay precached, or the app would not open offline (add-on 0072-add148).
               maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
