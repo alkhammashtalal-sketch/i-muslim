@@ -24,7 +24,7 @@ async function open(page: Page, lang: L, width: number, big: boolean) {
   // the clock held, so the suggestion shown does not turn between the two pictures
   await page.clock.install({ time: new Date('2026-12-02T09:00:00+03:00') })
   await page.addInitScript((l) => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false })), lang)
-  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await pastWelcome(page)
   await page.goto('/')
   const box = page.locator('.ask-card textarea#q')

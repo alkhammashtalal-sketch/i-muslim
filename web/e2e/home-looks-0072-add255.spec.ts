@@ -24,7 +24,7 @@ async function open(page: Page, o: Open = {}) {
   const lang = o.lang ?? 'ar'
   await page.clock.install({ time: new Date(`${DAY}T${o.at ?? '16:40'}:00+03:00`) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await page.addInitScript(
     ([lang, place, look, arch, crest]) => {
       localStorage.setItem('muslim.welcome.v1', '1')

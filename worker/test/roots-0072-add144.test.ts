@@ -284,7 +284,7 @@ describe('the source in «المصادر والشكر» and what the build carri
     expect(read('web/.gitignore')).toMatch(/^public\/roots\/$/m)
     expect(read('web/vite.config.ts')).toContain("url.pathname === '/roots/roots.json'")
     const pkg = JSON.parse(read('web/package.json')).scripts as Record<string, string>
-    for (const k of ['build', 'build:native', 'build:native:android']) expect(pkg[k]).toContain('node ../scripts/ingest/roots-build.mjs --if-raw && tsc -b')
+    for (const k of ['build', 'build:native', 'build:native:android']) expect(pkg[k], k).toMatch(/&& node \.\.\/scripts\/ingest\/roots-build\.mjs --if-raw &&(?: node [^&]+ &&)* tsc -b &&/) // the prayers' check stands between them since 14 Dec (prayer-sequence-140)
     // Into a temporary file, so the test leaves web/public as it was.
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'roots-'))
     const out = path.join(dir, 'roots.json')

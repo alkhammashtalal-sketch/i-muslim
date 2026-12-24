@@ -32,7 +32,8 @@ async function setup(page: Page, opts: { key: boolean; permission?: 'granted' | 
 test('push: no bells while the server has no key', async ({ page }) => {
   await setup(page, { key: false })
   await page.goto('/today/times?lang=ar')
-  await expect(page.getByText('الفجر').first()).toBeVisible()
+  // the prayer's own row: after Isha a folded saying above it names the Fajr too
+  await expect(page.getByText('الفجر', { exact: true }).first()).toBeVisible()
   await expect(page.getByRole('button', { name: 'تنبيه الفجر' })).toHaveCount(0)
 })
 

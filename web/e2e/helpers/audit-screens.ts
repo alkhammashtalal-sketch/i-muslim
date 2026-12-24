@@ -89,7 +89,7 @@ export async function setup(page: Page, lang: string, font: 'md' | 'lg', failure
   const aborted = new Set<string>()
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => (aborted.add(r.request().url()), r.abort()))
   // (The last route added is asked first: the catch-all goes first.)
-  await page.route('**/api/**', (r) => (r.request().method() === 'GET' ? r.fallback() : r.fulfill({ json: { ok: true } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => (r.request().method() === 'GET' ? r.fallback() : r.fulfill({ json: { ok: true } })))
   await page.route('**/api/ask', (r) => r.fulfill({ json: { ...kaaba, answer_lang: lang } }))
   await page.route('**/api/explain', (r) => r.fulfill({ status: 404, json: { error: 'not_found' } }))
   page.on('console', (m) => {
