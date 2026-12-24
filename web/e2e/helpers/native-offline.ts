@@ -36,6 +36,10 @@ export const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', nam
 /** What left the app for the network while offline: every refused request to another origin, by its path. */
 export type Refused = string[]
 
+/** What a test's own network answers. `cors` false: with no CORS header, as whatever answers in our server's place
+ *  (Cloudflare's own error pages carry none). `silent`: taken and never answered. */
+export type NetAnswer = { status?: number; body: string | Buffer; type?: string; cors?: false; silent?: true }
+
 /**
  * The app's files from web/dist (as the phone has them), everything else refused, then offline. `online`: the network
  * stands (a first use with a connection, before the test goes offline); the other origins are then passed to `net`
@@ -44,7 +48,7 @@ export type Refused = string[]
 export async function nativeApp(
   context: BrowserContext,
   page: Page,
-  o: { lang: string; welcomed?: boolean; online?: boolean; net?: (url: URL) => { status?: number; body: string | Buffer; type?: string } | null } = { lang: 'ar' },
+  o: { lang: string; welcomed?: boolean; online?: boolean; net?: (url: URL) => NetAnswer | null } = { lang: 'ar' },
 ): Promise<{ refused: Refused; offline: () => Promise<void> }> {
   const refused: Refused = []
   let online = !!o.online
@@ -123,7 +127,8 @@ export async function nativeApp(
     }
     if (online && o.net) {
       const a = o.net(url)
-      if (a) return r.fulfill({ status: a.status ?? 200, contentType: a.type ?? 'application/json', headers: { 'access-control-allow-origin': '*' }, body: a.body })
+      if (a?.silent) return
+      if (a) return r.fulfill({ status: a.status ?? 200, contentType: a.type ?? 'application/json', headers: a.cors === false ? {} : { 'access-control-allow-origin': '*' }, body: a.body })
     }
     if (!online) refused.push(`${url.host}${url.pathname}`)
     return r.abort('internetdisconnected')
