@@ -3749,6 +3749,25 @@
   "buildSub": "هره برخه پخپله وټاکئ",
   "preview": "مخکتنه"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "د ډیزاین بڼه",
+  "newBadge": "نوی",
+  "ornate": "ښکلی شوی",
+  "ornateSub": "طلايي چوکاټونه او انځورونه",
+  "ink": "رنګ",
+  "inkSub": "ارام، او لیک په مرکز کې",
+  "appearanceTitle": "بڼه",
+  "auto": "د سهار او ماښام سره خپلکاره",
+  "autoSub": "له سهار څخه ورځ، له ماښام څخه شپه",
+  "system": "د موبایل د تنظیم سره سم",
+  "day": "تل ورځ",
+  "night": "تل شپه",
+  "note": "د لوستلو پر مهال نه بدلیږي؛ کله چې اپلیکیشن پرانیزئ یا له یوې پاڼې بلې ته ځئ، بدلیږي.",
+  "credit": "د «رنګ» بڼې سرلیکونه او د لوستلو متن په Markazi Text فونټ دي، د SIL Open Font License لاندې.",
+  "licence": "د جواز متن",
+  "searchStyle": "سټایل، بڼه، ډیزاین",
+  "searchAppearance": "بڼه، تیاره، روښانه، شپه، ورځ"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "ستاسو وروستۍ پوښتنې",
   "clearRecent": "ټولې یې پاکې کړئ",

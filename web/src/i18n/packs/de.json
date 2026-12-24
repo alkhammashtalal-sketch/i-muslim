@@ -3877,6 +3877,25 @@
   "buildSub": "Wählen Sie jeden Teil selbst",
   "preview": "Vorschau"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Designstil",
+  "newBadge": "Neu",
+  "ornate": "Verziert",
+  "ornateSub": "Goldene Rahmen und Gemälde",
+  "ink": "Tinte",
+  "inkSub": "Ruhig, die Schrift im Mittelpunkt",
+  "appearanceTitle": "Erscheinungsbild",
+  "auto": "Automatisch mit Fadschr und Maghrib",
+  "autoSub": "Tag ab Fadschr, Nacht ab Maghrib",
+  "system": "Wie am Telefon eingestellt",
+  "day": "Immer Tag",
+  "night": "Immer Nacht",
+  "note": "Es wechselt nicht, während Sie lesen; es wechselt, wenn Sie die App öffnen oder zwischen Bildschirmen wechseln.",
+  "credit": "Der Stil Tinte setzt seine Überschriften und Lesetexte in Markazi Text, unter der SIL Open Font License.",
+  "licence": "Lizenztext",
+  "searchStyle": "Stil, Thema, Gestaltung, Aussehen",
+  "searchAppearance": "Erscheinungsbild, dunkel, hell, Nacht, Tag, Dunkelmodus"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ihre letzten Fragen",
   "clearRecent": "Alle löschen",

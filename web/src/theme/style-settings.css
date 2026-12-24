@@ -1,0 +1,244 @@
+/* «نمط التصميم» and «المظهر» (StyleSettings.tsx; boards settings/ink/ink-2 and ink-3): in the settings of either style,
+ * through the page's tokens, so it reads right in «مزخرف» and in both variants of «حبر». Loaded with its block only, in
+ * a build with VITE_THEME_INK=on. Every label centred by its ink (CLAUDE.md §8): flex centring, no fixed line box. */
+.sts-title {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+}
+.sts-new {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.sts-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.sts-card {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  /* 8 between the name and its line (CLAUDE.md §8 «حتى لا يتكرر» 3: no two texts under 8 pt apart) */
+  gap: 8px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.sts-frame {
+  position: relative;
+  display: block;
+  aspect-ratio: 33 / 38;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px var(--border);
+}
+.sts-card[aria-checked='true'] .sts-frame {
+  /* the ring outside the card, on the page's own ground: seen on the light and the navy preview, by day and by night */
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 4px var(--text);
+}
+.sts-card:focus-visible {
+  outline: none;
+}
+.sts-card:focus-visible .sts-frame {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+.sts-check {
+  position: absolute;
+  top: 8px;
+  inset-inline-end: 8px;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* on the preview's picture, never the page's colours: the paper's ink with a paper rim (light and navy previews) */
+  background: #17202d;
+  color: #fbf8f1;
+  box-shadow: 0 0 0 2px #fbf8f1;
+}
+.sts-name {
+  /* 12 under the preview, as before: 4 and the card's gap of 8 */
+  margin-top: 4px;
+  font-family: 'Markazi Text', var(--font-ui);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.sts-sub {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* The two previews: still pictures in each style's own colours, whatever the page's. */
+.sts-prev {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  pointer-events: none;
+}
+.sts-prev-ink {
+  padding: 14% 9% 0;
+  background: radial-gradient(85% 60% at 50% 0%, rgba(236, 221, 190, 0.32), rgba(244, 239, 229, 0) 72%), #f4efe5;
+  color: #17202d;
+}
+.sts-pi-title {
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+.sts-pi-kicker {
+  margin-top: 14%;
+  font-size: 0.5625rem;
+  font-weight: 500;
+  color: #7e6230;
+}
+.sts-pi-name {
+  font-family: 'Markazi Text', var(--font-ui);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.sts-pi-arc {
+  width: 100%;
+  height: 20%;
+  margin-top: 4%;
+}
+.sts-pi-row {
+  align-self: stretch;
+  margin-top: auto;
+  padding: 6px 0 10px;
+  border-top: 1px solid rgba(23, 32, 45, 0.13);
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+.sts-prev-ornate {
+  background: #f6f4ef;
+  color: #1d1914;
+}
+.sts-po-sky {
+  align-self: stretch;
+  height: 36%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle 7px at 82% 62%, #f3cf7a, rgba(243, 207, 122, 0) 100%),
+    linear-gradient(180deg, #13284f 0%, #1e3a6b 60%, #2c4f8a 100%);
+  border-bottom: 2px solid #c9a24a;
+}
+.sts-po-title {
+  font-family: var(--font-text);
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #fbf7ec;
+}
+.sts-po-card {
+  align-self: stretch;
+  margin: 9% 7% 0;
+  padding: 8% 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 12px;
+  background: linear-gradient(160deg, #2c4f8a, #1e3a6b);
+  box-shadow:
+    inset 0 0 0 1.5px #c9a24a,
+    0 4px 10px rgba(40, 30, 15, 0.18);
+  color: #ffffff;
+}
+.sts-po-kicker {
+  font-size: 0.5625rem;
+  opacity: 0.85;
+}
+.sts-po-name {
+  font-family: var(--font-text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.sts-po-row {
+  align-self: stretch;
+  margin: 7% 7% 0;
+  padding: 5% 6%;
+  border: 1px solid #c9a24a;
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 0.6875rem;
+  font-weight: 500;
+}
+
+/* «المظهر»: four rows of a radio, hairlines between them, the line on when it changes under them. */
+.sts-look {
+  margin-top: 22px;
+}
+.sts-look h3 {
+  margin: 0 4px 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.sts-radios {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--border);
+}
+.sts-radio {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 56px;
+  padding: 8px 2px;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.sts-radio-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.sts-radio-label {
+  font-size: 1rem;
+}
+.sts-radio-sub {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.sts-dot {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px var(--muted);
+}
+.sts-radio[aria-checked='true'] .sts-dot {
+  box-shadow: inset 0 0 0 6.5px var(--text);
+}
+.sts-note {
+  margin: 10px 2px 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+/* In B21's «الإعدادات» (v2/polish/settings/SettingsPremium.tsx): the block under «اللغة»'s box in «عام», a section's
+ * breath from it, as the page's groups are spaced */
+.sp-ink {
+  margin-top: 24px;
+}
