@@ -24,6 +24,8 @@ test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true }
 test.setTimeout(1_800_000)
 
 const OUT = process.env.INK_RULES_OUT ?? ''
+/** INK_RULES_ONLY=times,month: these screens alone (while one of them is drawn). */
+const ONLY = (process.env.INK_RULES_ONLY ?? '').split(',').filter(Boolean)
 const DEVICES = [
   { key: 'iphone-17-pro-max', w: 440, h: 956, safe: 62, bottom: 34 },
   { key: 'iphone-se', w: 375, h: 667, safe: 20, bottom: 0 },
@@ -36,8 +38,10 @@ const SCREENS: [string, string][] = [
   ['quran', '/quran'],
   ['sura', '/quran/36'],
   ['times', '/today/times'],
+  ['month', '/today/month'],
   ['qibla', '/today/qibla'],
   ['adhkar', '/today/adhkar'],
+  ['situation', '/mawaqif/travel'],
   ['sources', '/sources'],
   ['about', '/#about'],
 ]
@@ -196,7 +200,7 @@ test('§8 on every screen «حبر» draws: a finding in «حبر» alone fails;
   const rows: string[] = []
   for (const d of DEVICES)
     for (const lang of ['ar', 'en'] as const)
-      for (const [key, route] of SCREENS)
+      for (const [key, route] of SCREENS.filter(([k]) => !ONLY.length || ONLY.includes(k)))
         for (const at of ['day', 'night'] as const) {
           const found: Record<string, Set<string>> = {}
           for (const style of ['ornate', 'ink'] as const) {
