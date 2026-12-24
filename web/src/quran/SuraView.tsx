@@ -11,7 +11,6 @@ import { loadPrefs, savePrefs, type ReadMode } from './prefs'
 import { ReaderLink } from './QuranIndex'
 import { ListenBar } from './Listen'
 import { useRecitation, useRecitationHighlight } from './recitation'
-import { MushafLinesNote } from '../v2/daily/MushafLinesNote'
 import { isSajda } from '../v2/reading/meta'
 import { SajdaBadge } from '../v2/reading/SajdaBadge'
 import { ayahDigits, useReaderDisplay } from './reader-display'
@@ -375,7 +374,6 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
         </div>
       )}
       <ReaderDisplaySheet open={displayOpen} onClose={() => setDisplayOpen(false)} sura={sura} aya={selected ?? scrollTo ?? 1} />
-      <MushafLinesNote pageMode={mode === 'mushaf' && !qcf?.size} />
 
       {!s || !shown ? (
         // «صفحة» waits for the Complex's text (a local file), so the page never shows one text and then another.

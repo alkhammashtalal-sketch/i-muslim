@@ -689,7 +689,7 @@
   font-size: 0.9375rem;
   line-height: 1.9;
 }
-/* The page view's pending note, and the words screen. */
+/* The words screen's pending tag. */
 .lines-pending {
   display: inline-flex;
   align-items: center;

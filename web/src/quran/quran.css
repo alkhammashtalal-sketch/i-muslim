@@ -582,6 +582,12 @@
   padding-block: 9px;
   cursor: pointer;
 }
+/* A tick box beside its words: the app's own ink, as .dt-choice input (today.css), not the browser's blue. */
+.switch-row input[type='checkbox'] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--primary);
+}
 .reader-translit-row .switch-row {
   display: inline-flex;
   align-items: center;

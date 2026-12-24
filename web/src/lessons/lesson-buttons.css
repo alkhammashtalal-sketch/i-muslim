@@ -1,0 +1,150 @@
+/* The app's own buttons inside the «علّمني» lessons: «استمع» (listen/listen.css) and «شارك العلم» (v2/cards/cards.css). The
+ * lessons' stylesheets first revert every element by an id (#lsn-wudu :where(*) { all: revert }), which a class alone
+ * does not outweigh, so these rules are the two files' own, under the lessons' ids. The Hajj lesson had none of them, and
+ * its buttons were the browser's (the atlas of 13 Dec; final-review-1224 أ4.2). Loaded with a lesson, not on the first
+ * screen. worker/test/visible-1224.test.ts holds the copies alike, and every lesson that reverts in the lists. */
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 4px 8px;
+  margin: 4px 0 0;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn {
+  display: inline-block;
+  min-height: 44px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  color: var(--hear-ink, var(--azure, #1e3a6b));
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-in {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+  padding: 0 12px 0 10px;
+  border-radius: 999px;
+  border: 1px solid var(--hear-line, var(--gold-line, rgba(148, 113, 44, 0.42)));
+  background: var(--hear-bg, rgba(255, 255, 255, 0.7));
+  background: var(--hear-bg, color-mix(in srgb, var(--card, #fbf7ec) 70%, transparent));
+  font-family: var(--font-ui, inherit);
+  font-size: 0.8125rem;   font-weight: 500;
+  line-height: 1.2;
+  white-space: nowrap;
+  color: var(--hear-ink, var(--azure, #1e3a6b));
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn.is-on .hear-in {
+  border-color: var(--hear-on, var(--gold, #c9a24a));
+  background: #f7f2e6;
+  background: color-mix(in srgb, var(--hear-on, var(--gold, #c9a24a)) 14%, var(--card, #fbf7ec));
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn:focus-visible {
+  outline: none;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn:focus-visible .hear-in {
+  outline: 2px solid var(--focus, #1e3a6b);
+  outline-offset: 2px;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: var(--hear-icon, var(--gold-dark, #8c6d2a));
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn.is-on .hear-ico {
+  color: var(--hear-ink, var(--azure, #1e3a6b));
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 14px;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave i {
+  display: block;
+  width: 2px;
+  height: 100%;
+  border-radius: 1px;
+  background: currentColor;
+  transform-origin: center;
+  transform: scaleY(0.45);
+  animation: hear-wave 1.2s ease-in-out infinite alternate;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave i:nth-child(2) {
+  animation-delay: -0.3s;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave i:nth-child(3) {
+  animation-delay: -0.6s;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave i:nth-child(4) {
+  animation-delay: -0.9s;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave i {
+    animation: none;
+  }
+  :is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave i:nth-child(odd) {
+    transform: scaleY(0.6);
+  }
+  :is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-wave i:nth-child(even) {
+    transform: scaleY(1);
+  }
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn[aria-busy='true'] .hear-wave i {
+  animation-play-state: paused;
+  opacity: 0.6;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-block {
+  display: block;
+  min-width: 0;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-notes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-note,
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-missing {
+  display: block;
+  margin: 2px 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted, #6b5a45);
+}
+:is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-note .text-link {
+  font-size: 0.8125rem;
+}
+/* The wudu and prayer lessons’ «شارك العلم» is in cards.css itself. */
+#lsn-hajj .cd-make {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+#lsn-hajj .cd-make-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0 4px;
+}
