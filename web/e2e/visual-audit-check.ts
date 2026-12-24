@@ -114,14 +114,16 @@ export function geometry(lang: string): string[] {
     // in a paragraph or an ayah's number in its text.
     const inline = cs.display.startsWith('inline') && !!e.parentElement && (e.parentElement.textContent ?? '').trim().length > (e.textContent ?? '').trim().length + 2
     // The area that answers a touch: the box, or more where an invisible extension (a pseudo-element) reaches past it,
-    // found by asking what is under the points 22 px either side of its centre.
+    // found by asking what is under the points 22 px either side of its centre: the first and the last pixel of the 44, at
+    // −22 and at +21, since Chrome answers for a point with the pixel to its right and below it (at ±21.5 the second was
+    // half a pixel past the 44, in the next button's own).
     const answers = (x: number, y: number) => {
       if (x < 0 || y < 0 || x >= vw || y >= vh) return false
       const h = document.elementFromPoint(x, y)
       return !!h && (h === e || e.contains(h))
     }
-    const tall = r.height >= 43.5 || (answers(cx, cy - 21.5) && answers(cx, cy + 21.5))
-    const wide = r.width >= 43.5 || (answers(cx - 21.5, cy) && answers(cx + 21.5, cy))
+    const tall = r.height >= 43.5 || (answers(cx, cy - 22) && answers(cx, cy + 21))
+    const wide = r.width >= 43.5 || (answers(cx - 22, cy) && answers(cx + 21, cy))
     if (!inline && (!tall || !wide)) out.push(`small ${Math.round(r.width)}×${Math.round(r.height)} ${L}`)
     // Text that runs out of it: an element of its own text, wider than its box (and not a box that scrolls).
     for (const t of [e, ...e.querySelectorAll('*')]) {

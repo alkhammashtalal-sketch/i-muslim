@@ -79,10 +79,12 @@ function lines(): string[] {
         rows.set(k, p ? new DOMRect(Math.min(p.left, r.left), Math.min(p.top, r.top), Math.max(p.right, r.right) - Math.min(p.left, r.left), Math.max(p.bottom, r.bottom) - Math.min(p.top, r.top)) : r)
       }
       for (const [k, r] of rows) all.push({ el, r, key: `${el.className || el.tagName}@${k}` })
-      // the ink of its letters (their tails and marks) within the line's pitch
-      canvas.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+      // the ink of its letters (their tails and marks) within the line's pitch: measured at ten times the size, so the
+      // letters' own outline counts and not the machine's whole pixels (Linux rounds a letter's edges out to them: the
+      // source line at 19 px, 21.5 up and 12.4 down in the font, came out 22 + 13 = 35 over a pitch of 34.2)
+      canvas.font = `${cs.fontStyle} ${cs.fontWeight} ${parseFloat(cs.fontSize) * 10}px ${cs.fontFamily}`
       const m = canvas.measureText(n.textContent)
-      const ink = m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
+      const ink = (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) / 10
       const pitch = cs.lineHeight === 'normal' ? parseFloat(cs.fontSize) * 1.2 : parseFloat(cs.lineHeight)
       if (rows.size > 1 && ink > pitch + 0.5) out.push(`ink ${ink.toFixed(1)} > pitch ${pitch.toFixed(1)}: «${n.textContent.slice(0, 30)}»`)
     }

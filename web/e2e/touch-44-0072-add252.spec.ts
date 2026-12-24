@@ -2,6 +2,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { load, setup, type Screen } from './helpers/audit-screens'
+import { hadithOut } from './helpers/worker-data'
+import { narratorLine } from '../../worker/src/qudsi-text'
 
 // The 44 px touch target (add-on 0072-add252 §3.3, «the contrast and 44 px audit»; Apple's Human Interface Guidelines:
 // 44×44 pt). axe's target-size rule checks WCAG 2.5.8's 24 px; this spec checks 44. On the main screens (home, «يومك»
@@ -9,7 +11,10 @@ import { load, setup, type Screen } from './helpers/audit-screens'
 // the sheets «رتّب يومك» and the source sheet), in Arabic and English, at 390 px: every interactive element is brought to
 // the middle of the screen and its hit box measured. The hit box is what answers a touch: the element's own box, or
 // more where an invisible extension (padding with a negative margin, a pseudo-element) reaches past it, found by asking
-// what is under the points 22 px either side of its centre (the method of e2e/visual-audit-check.ts `geometry`).
+// what is under the points 22 px either side of its centre (the method of e2e/visual-audit-check.ts `geometry`). Chrome
+// answers for a point with the pixel to its right and below it, so the first and the last pixel of the 44 are asked at −22
+// and at +21; at ±21.5 the second reached half a pixel past them, into the next button's own 44 (the question's three in a
+// left-to-right language, each whole).
 // Exempt, as WCAG 2.5.8: an inline control among the words of its sentence (a link in a paragraph).
 //   BASE_URL=http://127.0.0.1:<port> npx playwright test e2e/touch-44-0072-add252.spec.ts --project=mobile
 //   TOUCH44_OUT=<folder> writes each screen's findings as JSON.
@@ -125,16 +130,33 @@ function small(): string[] {
     const c0 = cs.display === 'inline' && rects.length > 1 ? rects[0] : r
     const cx = Math.min(Math.max(c0.left + c0.width / 2, 0), vw - 1)
     const cy = Math.min(Math.max(c0.top + Math.min(c0.height, vh) / 2, 0), vh - 1)
-    const answers = (x: number, y: number) => {
-      if (x < 0 || y < 0 || x >= vw || y >= vh) return false
-      const h = document.elementFromPoint(x, y)
-      return !!h && (h === e || e.contains(h) || (h.tagName === 'LABEL' && h.contains(e)))
+    // what answers in its place, on each side it does not reach, is said beside it
+    const lost: string[] = []
+    const answers = (side: string, x: number, y: number) => {
+      const h = x < 0 || y < 0 || x >= vw || y >= vh ? null : document.elementFromPoint(x, y)
+      const ok = !!h && (h === e || e.contains(h) || (h.tagName === 'LABEL' && h.contains(e)))
+      if (!ok) lost.push(`${side} at ${x.toFixed(1)},${y.toFixed(1)}: ${h ? label(h) : 'off the screen'}`)
+      return ok
     }
-    const tall = r.height >= 43.5 || (answers(cx, cy - 21.5) && answers(cx, cy + 21.5))
-    const wide = r.width >= 43.5 || (answers(cx - 21.5, cy) && answers(cx + 21.5, cy))
-    if (!tall || !wide) out.push(`${Math.round(r.width)}×${Math.round(r.height)} ${label(e)}`)
+    const tall = r.height >= 43.5 || [answers('above', cx, cy - 22), answers('below', cx, cy + 21)].every(Boolean)
+    const wide = r.width >= 43.5 || [answers('left', cx - 22, cy), answers('right', cx + 21, cy)].every(Boolean)
+    if (!tall || !wide) out.push(`${Math.round(r.width)}×${Math.round(r.height)} ${label(e)} (${lost.join('; ')})`)
   }
   return [...new Set(out)]
+}
+
+/** «الحديث القدسي لليوم» where the app has no file of the days (web/public/qudsi, written from data/processed, outside git)
+ *  and the server under test no route for it: a hadith of the repository's samples with HadeethEnc's own translation
+ *  stands in its place, as stored, in the Worker's shape, so the card is there to open. With the files it is never asked. */
+async function qudsiRoute(page: Page) {
+  const rows = fs.readFileSync(path.resolve(import.meta.dirname, '../../data/samples/hadith.sample.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Record<string, unknown>)
+  await page.route(/\/api\/qudsi\/today/, (r) => {
+    const lang = new URL(r.request().url()).searchParams.get('lang') ?? 'ar'
+    const of = (l: string) => hadithOut(rows.find((x) => x.id === '4196' && x.lang === l)!)
+    const ar = of('ar')
+    const item = { n: 1, text: ar.text, grade: ar.grade, takhrij: ar.attribution, narrator: narratorLine(String(ar.text)), more: [] }
+    return r.fulfill({ json: { day: new Date().toISOString().slice(0, 10), m: 1, n: 1, item, he: { ar, ...(lang === 'ar' ? {} : { tr: of(lang) }) } } })
+  })
 }
 
 for (const lang of ['ar', 'en'])
@@ -144,6 +166,7 @@ for (const lang of ['ar', 'en'])
       test(`${s.name}: every control's hit box is 44×44 at least`, async ({ page }) => {
         const failures: string[] = []
         await setup(page, lang, 'md', failures)
+        await qudsiRoute(page)
         await load(page, s, lang)
         const found = await page.evaluate(small)
         if (process.env.TOUCH44_OUT) {
