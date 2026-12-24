@@ -18,6 +18,7 @@ import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
+import { useEids } from '../../../occasions/eid-store'
 import { cardHijri, occasionWhen } from '../occasions'
 import { HOME } from '../strings'
 import { hadithPath, navigate } from '../../../quran/route'
@@ -52,7 +53,6 @@ import { hijriParts } from '../../../daily/hijri'
 import { useOccasionArt } from '../../occasions-art/look'
 import { edgeAt } from '../../occasions-art/model'
 import { occBand, occGap, useHomeOccasion, type HomeOccasion } from '../../occasions-art/home-occasion'
-import { useOccasion } from '../../../occasions/occasion-store'
 import GEO from './geometry.gen.json'
 import './mihrab.css'
 
@@ -525,6 +525,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const where = place ?? STAND_IN
   const placeName = usePlaceName(place)
   const offset = useHijriOffset()
+  const eids = useEids()
   const [sheet, setSheet] = useState(false)
   const now = line.now
   const mihrabSkin = useYourDaySkin(lang, def)
@@ -584,7 +585,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const wxName = wx ? (states[wx] ?? st.wx[wx as keyof typeof st.wx]) : null
   const cityLine = place ? placeName : lang === 'ar' ? STAND_IN.name : null
   const top = [cityLine, wxName && wxNow?.temp != null ? `${wxName} ${tempText(lang, wxNow.temp)}` : wxName].filter(Boolean).join(' ✦ ')
-  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset), [lang, now, offset])
+  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
   const gDate = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const s = HOME[lang]
 
@@ -670,11 +671,8 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     </div>
   )
 
-  // «عيد الفطر اليوم» is the calendar's, computed: said only once the server has announced that Eid for today (engine.ts
-  // eidNow); until then the pill is silent that day (a person may be fasting it)
-  const eids = import.meta.env.VITE_OCC_LANTERNS === 'on' ? [useOccasion('eidFitr'), useOccasion('eidAdha')] : null // eslint-disable-line react-hooks/rules-of-hooks
-  const computedEid = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!eids && !!occ && occ.days <= 0 && ((occ.occasion.key === 'eid_fitr' && !eids[0]) || (occ.occasion.key === 'eid_adha' && !eids[1]))
-  const occEl = occ && !(import.meta.env.VITE_OCC_LANTERNS === 'on' && computedEid) ? (
+  // (an Eid here is the server's word: home/occasions.ts, occasions/eid-rule.ts)
+  const occEl = occ ? (
     <a className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
       <span ref={occRef} className="mh-fit">
         ✦ {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}

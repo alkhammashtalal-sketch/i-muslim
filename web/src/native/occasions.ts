@@ -13,9 +13,11 @@
 // so no evening gets the same reminder twice.
 //
 // The dates are the calendar's: Umm al-Qura after the user's and the server's offset (hijri.ts totalOffset), the Hijri
-// date of the civil day after the evening. Pure, no Capacitor (bells.ts plans them with the other alerts).
-import { hijriParts } from '../daily/hijri'
+// date of the civil day after the evening; near an Eid the server announced they are counted from it (occasions/
+// eid-rule.ts), and with nothing announced the six of Shawwal wait a day more, so no evening calls to a fast on an Eid.
+// Pure, no Capacitor (bells.ts plans them with the other alerts).
 import type { Ymd } from '../daily/prayer'
+import { dayWord, NO_EIDS, type Eids } from '../occasions/eid-rule'
 import { addDays } from './add-days'
 
 export type OccasionId = 'ramadan' | 'lastTen' | 'shawwal' | 'dhulHijjah' | 'arafah' | 'tasua' | 'ashura'
@@ -49,7 +51,8 @@ export const OCCASIONS: readonly Occasion[] = [
     ],
     calendar: 'last_ten',
   },
-  // «من صام رمضان ثم أتبعه ستًّا من شوال كان كصيام الدهر» (مسلم): from the 2nd, the Eid not fasted
+  // «من صام رمضان ثم أتبعه ستًّا من شوال كان كصيام الدهر» (مسلم): from the 2nd, the Eid not fasted (by the calendar
+  // alone from the 3rd: occasionOnEvening)
   { id: 'shawwal', starts: { month: 10, day: 2 }, when: 'tomorrow', hadiths: [{ id: '65523', source: 'muslim' }], calendar: 'six_shawwal', fast: 'six_shawwal' },
   // «ما من أيام العمل الصالح فيها أحب إلى الله من هذه الأيام» (البخاري وأبو داود)
   { id: 'dhulHijjah', starts: { month: 12, day: 1 }, when: 'tomorrow', hadiths: [{ id: '6255', source: 'bukhari' }], calendar: 'dhul_hijjah_ten', fast: 'dhul_hijjah_ten' },
@@ -99,15 +102,19 @@ export function atHourIn(d: Ymd, hour: number, timeZone: string): number {
   return wall - offset(first)
 }
 
-/** The Hijri date of a civil day as the calendar shows it (noon UTC read in UTC, with the offset); null without
- *  Umm al-Qura in the engine (no reminder then, rather than a guessed date). */
-const hijriOfDay = (d: Ymd, offset: number) => hijriParts(new Date(Date.UTC(d.y, d.m - 1, d.d, 12)), offset, 'UTC')
-
-/** The season whose reminder falls on the evening of civil day `day`: the one that begins the day after. */
-export function occasionOnEvening(day: Ymd, offset: number): Occasion | null {
-  const h = hijriOfDay(addDays(day, 1), offset)
-  if (!h) return null
-  return OCCASIONS.find((o) => o.starts.month === h.month && o.starts.day === h.day) ?? null
+/** The season whose reminder falls on the evening of civil day `day`: the one that begins the day after. None where the
+ *  engine has no Umm al-Qura (no reminder then, rather than a guessed date). `eids`: what is known of the two Eids. */
+export function occasionOnEvening(day: Ymd, offset: number, eids: Eids = NO_EIDS): Occasion | null {
+  const w = dayWord(addDays(day, 1), offset, eids, day)
+  if (!w) return null
+  // two of the seasons are a call to fast that day (the six of Shawwal, Arafah): never on a day an Eid may fall on
+  return (
+    OCCASIONS.find((o) => {
+      if (o.starts.month !== w.h.month) return false
+      if (o.id === 'shawwal') return !w.noFast && w.h.day === (w.announced ? 2 : 3)
+      return o.starts.day === w.h.day && !(o.id === 'arafah' && (w.noFast || w.unsure))
+    }) ?? null
+  )
 }
 
 /** The page a reminder opens. */
@@ -126,9 +133,10 @@ export function occasionOfDay(
   p: OccasionPrefs | undefined,
   offset: number,
   text: (o: Occasion) => { name: string; line: string },
+  eids: Eids = NO_EIDS,
 ): OccasionAlert | null {
   if (!anyOccasionOn(p)) return null
-  const o = occasionOnEvening(day, offset)
+  const o = occasionOnEvening(day, offset, eids)
   if (!o || !occasionOn(p, o.id)) return null
   const at = atHourIn(day, OCCASION_HOUR, timeZone)
   if (!Number.isFinite(at)) return null

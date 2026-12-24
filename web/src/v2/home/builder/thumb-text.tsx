@@ -14,6 +14,7 @@ import { shortNativeName } from '../../lang/served'
 import { dayTimes, ymdIn } from '../../../daily/prayer'
 import { useDayLine } from '../../daily/day-clock'
 import { useHijriOffset } from '../../daily/hijri-offset'
+import { useEids } from '../../../occasions/eid-store'
 import { usePlace, usePlaceName } from '../../daily/place'
 import { TODAY } from '../../daily/strings-today'
 import { duration, fill } from '../../daily/format'
@@ -62,6 +63,7 @@ export function useThumbWords(lang: string): { words: Partial<Record<Slot, strin
   const where = place ?? STAND_IN
   const placeName = usePlaceName(place)
   const offset = useHijriOffset()
+  const eids = useEids()
   const now = line.now
   // a word changes with the minute at most
   const minute = Math.floor(now.getTime() / 60_000)
@@ -69,7 +71,7 @@ export function useThumbWords(lang: string): { words: Partial<Record<Slot, strin
     const L = lang as Lang
     const tt = TODAY[L] ?? TODAY.en
     const times = line.today ?? dayTimes(where, ymdIn(now, where.timeZone))
-    const { disc: hijri, occasion: occ } = cardHijri(lang, now, offset)
+    const { disc: hijri, occasion: occ } = cardHijri(lang, now, offset, eids)
     const s = HOME[L] ?? HOME.en
     const w: Partial<Record<Slot, string>> = {
       lang: shortNativeName(lang),
@@ -95,7 +97,7 @@ export function useThumbWords(lang: string): { words: Partial<Record<Slot, strin
       w.now = nowShortText(state.now, L, place!.timeZone)
     }
     return { words: w, phase: phaseOf(times, now) }
-  }, [lang, minute, place, placeName, offset, line.today, line.prefs]) // eslint-disable-line react-hooks/exhaustive-deps
+  }, [lang, minute, place, placeName, offset, eids, line.today, line.prefs]) // eslint-disable-line react-hooks/exhaustive-deps
 }
 
 const slotsOf = (n: WordNode): Slot[] => [...(n.s ? [n.s] : []), ...(n.k ?? []).flatMap(slotsOf)]

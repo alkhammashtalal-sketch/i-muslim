@@ -23,6 +23,7 @@ import { SkyLayers } from './SkyLayers'
 import { totalOffset } from '../../daily/hijri'
 import { IcChevron } from '../daily/icons'
 import { loadGlobalOffset, loadHijriOffset } from '../daily/store'
+import { useEids } from '../../occasions/eid-store'
 import { cardHijri, occasionWhen, SIGHTED } from './occasions'
 import { TODAY } from '../daily/strings-today'
 import { HOME } from './strings'
@@ -104,14 +105,16 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   const [now] = useState(() => new Date())
   // The Umm al-Qura date on the disc (reply 0031-add10 §5) and the occasion under the card, with the same offset.
   const offset = useHijriOffset()
-  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset), [lang, now, offset])
+  // the two Eids by the one rule (occasions/eid-rule.ts): «اليوم» and «غدًا» of an Eid by the server's word alone
+  const eids = useEids()
+  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
   const dateCard = useRef<HTMLElement>(null)
   // The sky with the time of day (add-on 0071-add16): the same clock and adhan object as the next-prayer line.
   const sky = useDaySky()
   // «غدًا الاثنين: يُستحب صيامه» under the card (add-on 0072-add156 §2), behind FAST_TOMORROW_CARD (fast-tomorrow-flag.ts)
   // until the coordinator approves the first screen with it; tomorrow by the same offset as the disc.
   const tomorrow = useMemo(() => new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 12), [now])
-  const fast = useMemo(() => (FAST_TOMORROW_CARD ? fastDayLocal(tomorrow, offset) : null), [tomorrow, offset])
+  const fast = useMemo(() => (FAST_TOMORROW_CARD ? fastDayLocal(tomorrow, offset, eids, now) : null), [tomorrow, offset, eids, now])
   const fastLine = fast ? tomorrowLine(fast, tomorrow.getDay(), lang) : null
   const [fastOpen, setFastOpen] = useState(false)
   // The occasion line says no more than the «غدًا» line when both name tomorrow's same day: then the «غدًا» line alone.

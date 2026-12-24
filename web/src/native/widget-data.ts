@@ -30,7 +30,9 @@ import { hijriDisc } from '../v2/home/hijri-disc'
 import { fill, gregorianText, num, timeOf } from '../v2/daily/format'
 import { placeNameIn } from '../v2/daily/place'
 import { totalOffset } from '../daily/hijri'
-import { loadGlobalOffset, loadHijriOffset, loadPrayerPrefs, prayerOptions } from '../v2/daily/store'
+import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions } from '../v2/daily/store'
+import { knownEids } from '../occasions/eid-store'
+import { NO_EIDS, type Eids } from '../occasions/eid-rule'
 import { TODAY } from '../v2/daily/strings-today'
 import { getAdhkar, getToolHadith } from '../v2/daily/api'
 import { ADHKAR_SPLIT, countKey, loadCounts, MORNING_EVENING, partItems, type AdhkarPart as ListPart } from '../v2/daily/adhkar/adhkar-model'
@@ -217,7 +219,11 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   const popts = prayerOptions(loadPrayerPrefs(place))
   const hadiths = await hadithDays(WIDGET_DAYS, now, content)
   // The card's offset (DayCard.tsx useHijriOffset): the widgets, the card and its line never disagree by a day.
-  const hijriOffset = totalOffset(loadHijriOffset(), await loadGlobalOffset())
+  const server = await loadServerHijri().catch(() => lastServerHijri())
+  const hijriOffset = totalOffset(loadHijriOffset(), server.offset)
+  // The two Eids by the one rule (occasions/eid-rule.ts): sixty days are written ahead and each is read on its own day, so
+  // «عيد الفطر · اليوم» and «غدًا» are written for the day the server announced and for no other.
+  const eids = knownEids(server, place?.timeZone)
   const before = new Map((opts.previous?.days ?? []).map((d) => [d.date, d]))
 
   const days: WidgetDay[] = []
@@ -291,7 +297,7 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
         const h = { day: disc?.day ?? '', month: disc?.month ?? '', year: disc?.year ?? '', text: disc?.full ?? '' }
         return { ...h, withWeekday: hijriWeekdayText(lang, gregorianText(noon, lang, { weekday: 'long' }, tz), h) }
       })(),
-      ...occasionOf(lang, noon, hijriOffset),
+      ...occasionOf(lang, noon, hijriOffset, eids),
       times,
       ayah: before.get(date)?.ayah ?? null,
       hadith: hadiths.has(date) ? (hadiths.get(date) ?? null) : (before.get(date)?.hadith ?? null),
@@ -353,7 +359,7 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   }
 
   const { midnight: _m, lastThird: _l, morning, evening, of: _o, allAdhkar: _a, sunan: _s, names, ...labels } = w
-  const more = await buildMore(now, lang, content, place, days, hijriOffset).catch(() => undefined)
+  const more = await buildMore(now, lang, content, place, days, hijriOffset, eids).catch(() => undefined)
   return {
     v: 1,
     lang,
@@ -407,9 +413,9 @@ export function hijriWeekdayText(lang: string, weekday: string, h: { day: string
   return `${weekday}, ${h.day} ${h.month} ${h.year}${era ? ` ${era}` : ''}`
 }
 
-export function occasionOf(lang: Lang, noon: Date, offset: number): { occasion?: string } {
+export function occasionOf(lang: Lang, noon: Date, offset: number, eids: Eids = NO_EIDS): { occasion?: string } {
   try {
-    const occ = cardHijri(lang, noon, offset).occasion
+    const occ = cardHijri(lang, noon, offset, eids).occasion
     const s = (HOME[lang] ?? HOME.en).occ
     return occ ? { occasion: `${s.names[occ.occasion.key]} · ${occasionWhen(occ.days, s, lang)}` } : {}
   } catch {

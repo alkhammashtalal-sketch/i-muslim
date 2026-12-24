@@ -152,12 +152,10 @@ export function lastServerHijri(): ServerHijri {
   const at = typeof x?.at === 'number' && Number.isFinite(x.at) ? x.at : null
   return { offset: lastGlobalOffset(), occasions: parseOccasionConfig(x?.occasions), at }
 }
-/** Told of each good read of the server's file as it arrives, whoever asked for it (occasions/occasion-store.ts: an Eid
- *  called off, or moved to another day, leaves the screen at once). Set in a build with VITE_OCC_LANTERNS=on only. */
-let onServerHijri: ((s: ServerHijri) => void) | null = null
-export const whenServerHijri = (f: (s: ServerHijri) => void) => {
-  onServerHijri = f
-}
+/** Told of each good read of the server's file as it arrives, whoever asked for it (occasions/occasion-store.ts and
+ *  eid-store.ts: an Eid called off, or moved to another day, leaves the screen and the reminders at once). */
+const onServerHijri = new Set<(s: ServerHijri) => void>()
+export const whenServerHijri = (f: (s: ServerHijri) => void) => void onServerHijri.add(f)
 /** The app came back to the foreground (NativeDevice.tsx): the next plan reads the server's offset again. */
 export const forgetGlobalOffset = () => {
   globalOffset = null
@@ -167,17 +165,29 @@ export function loadServerHijri(): Promise<ServerHijri> {
   const now = Date.now()
   if (globalOffset && now >= globalOffset.at && now - globalOffset.at < GLOBAL_OFFSET_TTL_MS) return globalOffset.read
   const read = fetch(hijriHref(), { signal: afterMs(GLOBAL_OFFSET_TIMEOUT_MS) })
-    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-    .then((j: { offset?: unknown; occasions?: unknown }): ServerHijri => {
-      const n = Number(j?.offset)
-      if (!Number.isInteger(n)) return lastServerHijri()
-      const v = Math.max(-2, Math.min(2, n))
-      const occasions = parseOccasionConfig(j?.occasions)
-      const at = Date.now()
-      set(GLOBAL_OFFSET_KEY, v)
+    .then(async (r) => {
+      if (!r.ok) throw new Error(String(r.status))
+      // an answer the device gave itself (native/offline.ts, no connection) is no fresh word of the server: its time stays
+      const own = !!r.headers?.get?.('x-on-device')
+      return { j: (await r.json()) as { offset?: unknown; occasions?: unknown } | null, own }
+    })
+    .then(({ j, own }): ServerHijri => {
+      const last = lastServerHijri()
+      // «{"offset": n}» with n whole: −2 to 2. A file whose offset is missing or spoilt leaves the offset as it was, and its
+      // `occasions` still stand: an Eid called off, or a switch turned off, always arrives (the review of 24 December)
+      const o = j?.offset
+      const good = (typeof o === 'number' || (typeof o === 'string' && !!o.trim())) && Number.isInteger(Number(o))
+      const said = !!j?.occasions && typeof j.occasions === 'object' && !Array.isArray(j.occasions)
+      if (!good && !said) return last
+      if (own && last.at !== null) return last
+      const v = good ? Math.max(-2, Math.min(2, Number(o))) : last.offset
+      const occasions = parseOccasionConfig(j!.occasions)
+      const at = own ? null : Date.now()
+      if (good) set(GLOBAL_OFFSET_KEY, v)
       set(SERVER_HIJRI_KEY, { at, occasions })
-      if (import.meta.env.VITE_OCC_LANTERNS === 'on') onServerHijri?.({ offset: v, occasions, at })
-      return { offset: v, occasions, at }
+      const s = { offset: v, occasions, at }
+      for (const f of onServerHijri) f(s)
+      return s
     })
     .catch(() => lastServerHijri())
   globalOffset = { read, at: now }

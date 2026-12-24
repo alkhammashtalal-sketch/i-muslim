@@ -23,7 +23,7 @@ import { useLayoutEffect, useMemo, useRef, useState, type AnimationEvent, type C
 import { langMeta, useI18n } from '../../../i18n'
 import { hijriParts } from '../../../daily/hijri'
 import type { CalendarView } from '../../daily/Calendar'
-import { eventsOn, sameDay, type CalDay } from '../../daily/calendar-model'
+import { eventsOfDate, sameDay, type CalDay } from '../../daily/calendar-model'
 import { AddDaySheet } from '../../daily/DeviceCalendarSheets'
 import { tomorrowLine } from '../../daily/fasting-line'
 import { fastDayLocal } from '../../daily/fasting-model'
@@ -70,7 +70,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
   const f = FAST[lang]
   const P = CALENDAR_PREMIUM[lang]
   const occ = HOME[lang].occ
-  const { month, fasts, offset, today } = v
+  const { month, fasts, offset, eids, today } = v
   const shift = (d: Date) => new Date(d.getTime() + offset * DAY)
   const first = month[0]
   const last = month[month.length - 1]
@@ -161,15 +161,15 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
     const h = inMonth?.h ?? hijriParts(open, offset)
     return {
       date: open,
-      fast: inMonth ? (fasts.get(inMonth.date.getTime()) ?? null) : fastDayLocal(open, offset),
-      events: inMonth ? inMonth.events : h ? eventsOn(h, open.getDay()) : [],
+      fast: inMonth ? (fasts.get(inMonth.date.getTime()) ?? null) : fastDayLocal(open, offset, eids, today),
+      events: inMonth ? inMonth.events : h ? eventsOfDate(open, offset, eids, today) : [],
     }
-  }, [open, month, fasts, offset])
+  }, [open, month, fasts, offset, eids, today.getTime()])
 
   const tomorrow = local(today, 1)
-  const tomorrowFast = useMemo(() => fastDayLocal(tomorrow, offset), [tomorrow.getTime(), offset])
+  const tomorrowFast = useMemo(() => fastDayLocal(tomorrow, offset, eids, today), [tomorrow.getTime(), offset, eids])
   const tLine = tomorrowLine(tomorrowFast, tomorrow.getDay(), lang)
-  const next = useMemo(() => upcoming(today, offset), [today.getTime(), offset])
+  const next = useMemo(() => upcoming(today, offset, eids), [today.getTime(), offset, eids])
   const sep = lang === 'ar' || lang === 'ur' ? '، ' : ', '
 
   return (

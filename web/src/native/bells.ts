@@ -15,6 +15,7 @@ import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from '
 import { anyExtraOn, REMINDER_KINDS, remindersOfDay, SEASON_KIND, withoutSeasons, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { anyOccasionOn, occasionOfDay, type OccasionPrefs } from './occasions'
+import type { Eids } from '../occasions/eid-rule'
 import { OCCASION_TEXT } from './occasion-strings'
 import { WIRD_URL, wirdMinutes, type WirdReminder } from './wird-reminder'
 import { WIRD_REMINDER_TEXT } from './wird-reminder-strings'
@@ -100,6 +101,8 @@ export type PlanInput = {
   storyContent?: StoryContent | null
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid and the seasons. */
   hijriOffset?: number
+  /** What is known of the two Eids (occasions/eid-rule.ts): no alert speaks of one, or of the days beside it, but by it. */
+  eids?: Eids
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
   reminderHadiths?: ReminderHadiths
   method: Method
@@ -203,10 +206,10 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
       out.push({ id: alertId(day, kind), at, kind, title: m.title, body: m.body, url: m.url })
     }
     // The optional reminders of the day (each on its own days: Fridays, the evenings before a fast, every morning).
-    if (ex) for (const r of remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths)) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
+    if (ex) for (const r of remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths, undefined, input.eids)) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
     // The calendar's season beginning the day after, the evening before at the fixed hour (add-on 0072-add160 §ب10).
     if (occ) {
-      const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar))
+      const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar), input.eids)
       if (o && o.at > now) out.push({ id: alertId(day, o.kind), ...o })
     }
     // «قصة وفائدة» (add-on 0072-add246 §4): the day's one, if its frequency picks the day, clear of the prayers' windows

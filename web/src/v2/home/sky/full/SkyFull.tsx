@@ -25,6 +25,7 @@ import { PlaceSheet, usePlace, usePlaceName } from '../../../daily/place'
 import { TODAY } from '../../../daily/strings-today'
 import { timeOf } from '../../../daily/format'
 import { PUSH_TEXT } from '../../../../daily/notify-text'
+import { useEids } from '../../../../occasions/eid-store'
 import { cardHijri, occasionWhen } from '../../occasions'
 import { HOME } from '../../strings'
 import { hadithPath, navigate } from '../../../../quran/route'
@@ -93,6 +94,7 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
   const where = place ?? STAND_IN
   const placeName = usePlaceName(place)
   const offset = useHijriOffset()
+  const eids = useEids()
   const online = useOnline()
   const still = useStill()
   const [sheet, setSheet] = useState(false)
@@ -552,7 +554,7 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
 
   // ---- the date block's words
   const s = HOME[lang]
-  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset), [lang, now, offset])
+  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
   const gLocale = numberLocale(lang, { ca: 'gregory' })
   const gDate = new Intl.DateTimeFormat(gLocale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const cityLine = place ? placeName : lang === 'ar' ? STAND_IN.name : null

@@ -7,11 +7,14 @@
 // The line names the occasion that begins today, else the next one to begin: «الأيام البيض · بعد يومين». An occasion
 // longer than a day is named on its first day; on the days after it the line looks ahead to the next one (in Ramadan,
 // to the Eid; in the ten days, to Arafah).
+// The two Eids by the one rule (occasions/eid-rule.ts): «اليوم» and «غدًا» of an Eid by the server's announcement alone;
+// not announced, the line passes over it from the day before its computed day to the day after, to the next occasion.
 import type { Lang } from '../../../../shared/api'
 import calendar from '../../../../data/calendar-events.json'
 import data from '../../../../data/occasions.json'
 import { EVENTS } from '../daily/calendar-model'
 import { hijriParts } from '../../daily/hijri'
+import { civilOf, dayWordOf, NO_EIDS, type Eids } from '../../occasions/eid-rule'
 import { plural } from '../daily/format'
 import { hijriDisc } from './hijri-disc'
 import type { OccasionStrings } from './strings'
@@ -47,13 +50,16 @@ export const beginsOn = (o: Occasion, h: HDay) => o.day === h.day && inMonth(o, 
 export const holdsOn = (o: Occasion, h: HDay) => h.day >= o.day && h.day <= o.to && inMonth(o, h.month) && marked(h)
 
 /** The occasion of today (`days` 0), else the next one to begin, `days` local days from `today`; null when the Hijri
- *  date cannot be computed (no Umm al-Qura in this engine) or nothing begins within `horizon` days. */
-export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, horizon = 400): { occasion: Occasion; days: number } | null {
+ *  date cannot be computed (no Umm al-Qura in this engine) or nothing begins within `horizon` days. `eids`: what is known
+ *  of the two Eids (none given: none announced). */
+export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, horizon = 400, eids: Eids = NO_EIDS): { occasion: Occasion; days: number } | null {
+  const read = civilOf(today)
   for (let i = 0; i <= horizon; i++) {
     // Local noon, stepped by the calendar date (safe across a daylight-saving change).
-    const h = hijriOf(new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12))
-    if (!h) return null
-    const o = OCCASIONS.find((x) => (i === 0 ? holdsOn(x, h) : beginsOn(x, h)))
+    const date = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12)
+    const w = dayWordOf(civilOf(date), hijriOf(date), eids, read)
+    if (!w) return null
+    const o = OCCASIONS.find((x) => (x.key === 'eid_fitr' || x.key === 'eid_adha' ? w.eid === x.key : i === 0 ? holdsOn(x, w.h) : beginsOn(x, w.h)))
     if (o) return { occasion: o, days: i }
   }
   return null
@@ -61,8 +67,8 @@ export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, hor
 
 /** The date card's Hijri date and its occasion line, from one offset (add-on 0071-add15 §3: the disc applies the same
  *  offset as the line, the user's and the global one), so the two never name different days. */
-export function cardHijri(lang: string, now: Date, offset: number) {
-  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, (d) => hijriParts(d, offset)) }
+export function cardHijri(lang: string, now: Date, offset: number, eids: Eids = NO_EIDS) {
+  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, (d) => hijriParts(d, offset), undefined, eids) }
 }
 
 /** How far it is, in the words the line uses: today, tomorrow, in n days (under a month), in about n months. */

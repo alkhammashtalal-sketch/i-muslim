@@ -12,6 +12,7 @@
 import type { Lang } from '../../../shared/api'
 import { getSuras } from '../quran/api'
 import { fastDayYmd } from '../v2/daily/fasting-model'
+import { NO_EIDS, type Eids } from '../occasions/eid-rule'
 import { nameOf, statusOf } from '../v2/daily/fasting-line'
 import { fill, num } from '../v2/daily/format'
 import { FAST } from '../v2/daily/strings-fasting'
@@ -215,12 +216,13 @@ export function khatmaOf(ward: Ward, lang: Lang, sura: (n: number) => string): W
 
 /** The marked days among the widgets' days (their civil dates in the place's zone), as the calendar marks them, with
  *  its words. Pure. */
-export function fastingDays(days: { date: string; start: number }[], offset: number, lang: Lang, limit = 31): WidgetFastDay[] {
+export function fastingDays(days: { date: string; start: number }[], offset: number, lang: Lang, limit = 31, eids: Eids = NO_EIDS): WidgetFastDay[] {
   const s = FAST[lang] ?? FAST.en
   const out: WidgetFastDay[] = []
   for (const d of days.slice(0, limit)) {
     const [y, m, dd] = d.date.split('-').map(Number)
-    const f = fastDayYmd({ y, m, d: dd }, offset)
+    // read on any day up to its own: an Eid only once announced (occasions/eid-rule.ts)
+    const f = fastDayYmd({ y, m, d: dd }, offset, eids)
     if (!f) continue
     const weekday = new Date(Date.UTC(y, m - 1, dd, 12)).getUTCDay()
     const name = nameOf(f, weekday)
@@ -273,6 +275,7 @@ export async function buildMore(
   place: { lat: number; lng: number } | null,
   days: { date: string; start: number }[],
   hijriOffset: number,
+  eids: Eids = NO_EIDS,
 ): Promise<WidgetMore> {
   const m = moreStrings(lang)
   const c = creditText(lang)
@@ -310,7 +313,7 @@ export async function buildMore(
     qudsiDays: await qudsiWidgetDays(lang, content, now.getTime()).catch(() => []),
     wird: wirdOf(plan, localDay(now), plan ? duePages(now) : [], ward, lang, sura),
     khatma: khatmaOf(ward, lang, sura),
-    fasting: fastingDays(days, hijriOffset, lang),
+    fasting: fastingDays(days, hijriOffset, lang, undefined, eids),
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
     // add-on 0072-add264: under each dhikr outside Arabic, how to say it and its meaning (the content language's files)

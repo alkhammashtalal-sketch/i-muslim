@@ -14,6 +14,7 @@
 // Pure: no React, no storage (worker/test/calendar-premium-140.test.ts).
 import { getMoonIllumination } from 'suncalc'
 import { hijriParts } from '../../../daily/hijri'
+import { NO_EIDS, type Eids } from '../../../occasions/eid-rule'
 import type { CalDay } from '../../daily/calendar-model'
 import { ramadanState } from '../../daily/ramadan/ramadan-model'
 import { beginsOn, holdsOn, nextOccasion, OCCASIONS, type Occasion, type OccasionKey } from '../../home/occasions'
@@ -83,15 +84,15 @@ export type Upcoming =
   | { kind: 'occasion'; days: number; first: Date; key: OccasionKey }
 
 /** «القادم»: the home's next occasion first when it is neither of the two (an Eid, Arafah, Ashura, a sacred month), then
- *  the white days and Ramadan, nearest first. */
-export function upcoming(today: Date, offset: number): Upcoming[] {
+ *  the white days and Ramadan, nearest first. `eids`: what is known of the two Eids (home/occasions.ts nextOccasion). */
+export function upcoming(today: Date, offset: number, eids: Eids = NO_EIDS): Upcoming[] {
   const t = at(today, 0)
   const out: Upcoming[] = []
   const w = nextWhiteDays(t, offset)
   if (w) out.push({ kind: 'white', ...w })
   const r = nextRamadan(t, offset)
   if (r) out.push({ kind: 'ramadan', ...r })
-  const n = nextOccasion(t, (d) => hijriParts(d, offset))
+  const n = nextOccasion(t, (d) => hijriParts(d, offset), undefined, eids)
   if (n && n.occasion.key !== 'white_days' && n.occasion.key !== 'ramadan') out.push({ kind: 'occasion', days: n.days, first: at(t, n.days), key: n.occasion.key })
   return out.sort((a, b) => a.days - b.days)
 }

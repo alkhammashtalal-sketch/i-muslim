@@ -45,13 +45,13 @@ export function calendarAlerts(input: PlanInput, cal: CalendarInput): PlannedAle
     for (let k = -1; k < CALENDAR_DAYS; k++) {
       const day = addDays(today, k)
       const t = dayTimes(input.place, day, { method: input.method, asr: input.asr, adjust: input.adjust })
-      const said = seasons ? remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths, SEASON_REMINDER_TEXT) : []
+      const said = seasons ? remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths, SEASON_REMINDER_TEXT, input.eids) : []
       for (const r of said) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
       // the evening before a day intended: when that evening says no other fasting reminder (the plan's or a season's)
       if (intended) {
-        const planned = base && anyExtraOn(base) ? remindersOfDay(day, t, base, input.lang, offset, input.reminderHadiths) : []
+        const planned = base && anyExtraOn(base) ? remindersOfDay(day, t, base, input.lang, offset, input.reminderHadiths, undefined, input.eids) : []
         if (![...said, ...planned].some((r) => r.kind === 'fastBid' || r.kind === 'fastMonThu' || r.kind === SEASON_KIND)) {
-          const r = intendedReminder(day, t, input.extra, input.lang, offset, intended, SEASON_REMINDER_TEXT)
+          const r = intendedReminder(day, t, input.extra, input.lang, offset, intended, SEASON_REMINDER_TEXT, input.eids)
           if (r && r.at > now) out.push({ id: alertId(day, r.kind), ...r })
         }
       }

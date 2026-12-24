@@ -11,6 +11,7 @@ import { isLang } from '../i18n'
 import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
 import { hijriHref, lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
+import { knownEids } from '../occasions/eid-store'
 import { ADHKAR_SPLIT } from '../v2/daily/adhkar/adhkar-model'
 import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, loadStoryPrefs, loadWirdReminder, saveAdhkarReminders, saveExtraReminders, saveOccasions, savePreAlert, saveStoryPrefs, saveWirdReminder } from './alert-prefs'
 import type { StoryPrefs } from './story-notif'
@@ -58,6 +59,8 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const server = await loadServerHijri().catch(() => lastServerHijri())
   const globalOffset = server.offset
   const hijriOffset = totalOffset(userOffset, globalOffset)
+  // the two Eids announced to the person (occasions/eid-rule.ts): no alert speaks of one but by it
+  const eids = knownEids(server, place?.timeZone)
   const timeSensitive = { on: loadTimeSensitive(), setting: await timeSensitiveSetting().catch(() => null) }
   // «لكل صلاة صوتها» (adhan-prefs.ts): each prayer's own choice, and what the phone's alarm can ring for the full adhan.
   const adhanPrefs = loadAdhanPrefs()
@@ -66,7 +69,7 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   const storyContent = stories ? await import('./story-content').then((m) => m.loadStoryContent(lang)).catch(() => null) : null
   // «منبّه السحور» (Ramadan 1.4.0, suhoor-device.ts): the native side told the days ahead; its notifications where it is
   // not an alarm. Off and never used: nothing at all.
-  const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
+  const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }, eids, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
     .then((x) => x.alerts)
     .catch(() => [])
   // B16 «مناسباتي»: the occasions' words, in the premium calendar's build only (the module out of the other)
@@ -83,7 +86,7 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
     import.meta.env.VITE_POLISH_QIBLA === 'on'
       ? await import('../v2/polish/qibla/qibla-remind-device').then((m) => m.qiblaAlertsNow(place, lang)).catch(() => undefined)
       : undefined
-  return { eventWords, nm, qibla, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  return { eventWords, nm, qibla, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, eids, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
 const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => withCalendar({
   bells: push.bells,

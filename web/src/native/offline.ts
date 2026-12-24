@@ -74,7 +74,10 @@ export type MeaningsStatus = {
 }
 export type MeaningsResult = 'none' | 'done' | 'partial' | 'ask'
 
-const ok = (body: string) => new Response(body, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8' } })
+/** On an answer the device gave itself (kept, or the app's own copy), not the server: v2/daily/store.ts reads it, so an
+ *  offline read of the Hijri file is never taken for a fresh word of the server. */
+export const ON_DEVICE = 'x-on-device'
+const ok = (body: string) => new Response(body, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', [ON_DEVICE]: '1' } })
 const sleep = (ms: number) => new Promise<null>((r) => setTimeout(() => r(null), ms))
 
 /** What identifies one edition of a translation (QuranEnc's key and version; the translator for the others). */

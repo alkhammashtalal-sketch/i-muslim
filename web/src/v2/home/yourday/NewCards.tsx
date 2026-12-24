@@ -12,6 +12,7 @@ import { fastDayLocal } from '../../daily/fasting-model'
 import { tomorrowLine } from '../../daily/fasting-line'
 import { duration, fill, timeOf } from '../../daily/format'
 import { useHijriOffset } from '../../daily/hijri-offset'
+import { useEids } from '../../../occasions/eid-store'
 import { IcCalendar, IcClock, IcQibla } from '../../daily/icons'
 import { usePlaceName } from '../../daily/place'
 import { prayerState } from '../../daily/prayer-state'
@@ -89,7 +90,8 @@ export function FastingCard() {
   const offset = useHijriOffset()
   const [now] = useState(() => new Date())
   const tomorrow = useMemo(() => new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 12), [now])
-  const line = useMemo(() => tomorrowLine(fastDayLocal(tomorrow, offset), tomorrow.getDay(), lang), [tomorrow, offset, lang])
+  const eids = useEids()
+  const line = useMemo(() => tomorrowLine(fastDayLocal(tomorrow, offset, eids, now), tomorrow.getDay(), lang), [tomorrow, offset, lang, eids, now])
   return (
     <CompactCard
       seal={<IcCalendar />}

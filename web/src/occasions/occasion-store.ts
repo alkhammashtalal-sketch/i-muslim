@@ -7,14 +7,15 @@
 // At the first render nothing waits for the network: the last server file kept on the device decides (the launch), then
 // the server's answer applies as a return does: at rest, outside the prayers' quiet windows, else at the next screen.
 // One thing never waits: an Eid that is not (any more), called off or moved to another day by the server's file, or over
-// at its Maghrib, leaves the screen at once, over a reading and in a prayer's quiet window alike (leaveEid).
+// at its Maghrib, leaves the screen at once, over a reading and in a prayer's quiet window alike (leaveEid); while one is
+// shown the file is read again every few minutes, so calling it off reaches a home that lies open (watchEid).
 import { useSyncExternalStore } from 'react'
 import { totalOffset } from '../daily/hijri'
 import { deviceZone, PLACE_EVENT, savedPlace } from '../daily/location'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../daily/prayer'
 import { addDays } from '../native/add-days'
 import { quietWindows } from '../native/update-rules'
-import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions, whenServerHijri, type ServerHijri } from '../v2/daily/store'
+import { GLOBAL_OFFSET_TTL_MS, lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions, whenServerHijri, type ServerHijri } from '../v2/daily/store'
 import { activeKeys, isEid, mayApply, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type SwitchAt, type Trigger } from './engine'
 
 const zone = () => savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
@@ -89,15 +90,22 @@ function leaveEid(server: ServerHijri, now = clock()) {
     shownOffset,
   )
 }
-/** While an Eid is shown, one timer to its Maghrib (the home may lie open past it); none otherwise. */
+/** While an Eid is shown, one timer to its Maghrib (the home may lie open past it), and the server's file read again a
+ *  little after each read has served its time (store.ts GLOBAL_OFFSET_TTL_MS; whenServerHijri takes the answer); neither
+ *  otherwise. */
 let eidEnd: ReturnType<typeof setTimeout> | null = null
+let eidWatch: ReturnType<typeof setInterval> | null = null
+export const EID_WATCH_MS = GLOBAL_OFFSET_TTL_MS + 1000
 function armEidEnd() {
   if (eidEnd !== null) clearTimeout(eidEnd)
+  if (eidWatch !== null) clearInterval(eidWatch)
   eidEnd = null
+  eidWatch = null
   if (!shown?.some(isEid)) return
   const now = clock()
   const at = placeTimes()?.(ymdIn(now, zone()))?.maghrib
   if (at && at > now.getTime()) eidEnd = setTimeout(eidAgain, at - now.getTime() + 500)
+  eidWatch = setInterval(() => void loadServerHijri().catch(() => undefined), EID_WATCH_MS)
 }
 const eidAgain = () => leaveEid(lastServerHijri())
 // every good read of the server's file, whoever asked for it
@@ -111,6 +119,8 @@ function first(now: Date) {
 export async function refreshOccasions(trigger: Trigger, atRest: boolean, now = () => new Date()): Promise<readonly OccasionKey[]> {
   if (import.meta.env.VITE_OCC_LANTERNS === 'on') clock = now
   if (shown === null) first(now())
+  // over by the clock or the kept file: gone before the network is asked, not after it answers or gives up
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on') leaveEid(lastServerHijri(), now())
   const server = await loadServerHijri().catch(() => lastServerHijri())
   const at = now()
   if (import.meta.env.VITE_OCC_LANTERNS === 'on') leaveEid(server, at)

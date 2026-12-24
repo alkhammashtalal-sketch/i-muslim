@@ -9,7 +9,8 @@ import { fill, num } from '../daily/format'
 import { hijriOf } from '../daily/ramadan/ramadan-model'
 import { useHijriOffset } from '../daily/hijri-offset'
 import { lastServerHijri } from '../daily/store'
-import { occasionOn } from '../../occasions/engine'
+import { announcedHijri, NO_EID_DAYS, occasionOn, type EidDays } from '../../occasions/engine'
+import { useEids } from '../../occasions/eid-store'
 import { useOccasions } from '../../occasions/occasion-store'
 import { adjustOwed, FAST_REASONS, fastNotToday, localDay, madeUp, qadaLeft, type FastReason } from './model'
 import { qadaStore, todayStore } from './stores'
@@ -28,12 +29,17 @@ export function useHijriToday() {
 /** Today a day of Ramadan for its cards (ramadan-rest-1221): by the date after both offsets (the server's announcement),
  *  and only while the occasions engine has «ramadan» on (occasions/engine.ts occasionOn, the server's kill switch in the
  *  file the device kept). Never a fixed date. */
-export const ramadanToday = (h: { month: number } | null): boolean => !!h && h.month === 9 && occasionOn('ramadan', lastServerHijri().occasions)
+export const ramadanToday = (h: { month: number; day?: number } | null, eids: EidDays = NO_EID_DAYS): boolean => {
+  const d = new Date()
+  // on the day of an Eid announced, and after it, no Ramadan whatever the offsets say (occasions/engine.ts)
+  const x = announcedHijri({ y: d.getFullYear(), m: d.getMonth() + 1, d: d.getDate() }, h && { day: 1, ...h }, eids)
+  return !!x && x.month === 9 && occasionOn('ramadan', lastServerHijri().occasions)
+}
 /** ramadanToday, again whenever the occasions engine's state changes in the session (occasion-store.ts: the server's
  *  answer read at a return or a screen change, the kill switch among it), not only at the next render. */
 function useRamadanToday(h: { month: number } | null): boolean {
   useOccasions()
-  return ramadanToday(h)
+  return ramadanToday(h, useEids())
 }
 
 /** «اليوم في رمضان · أفطرت اليوم؟» (A7), in Ramadan only. */

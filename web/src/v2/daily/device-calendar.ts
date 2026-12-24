@@ -8,9 +8,12 @@
 //     never marks (12 Rabi' I, 27 Rajab, 15 Sha'ban, 1 Muharram) is never covered either: Sha'ban is two events,
 //     the 1st to the 14th and the 16th to the 29th. The phone's calendar repeats yearly by the Gregorian year, so
 //     each year is an event of its own.
+//     The two Eids only once the server has announced them (occasions/eid-rule.ts): an entry of the phone's calendar is
+//     read on its day, with nothing beside it to say that it was computed.
 import type { Lang } from '../../../../shared/api'
 import { hijriParts } from '../../daily/hijri'
-import { EVENTS, eventsOn, noon, type CalEvent } from './calendar-model'
+import { NO_EIDS, type Eids } from '../../occasions/eid-rule'
+import { EVENTS, eventsOfDate, noon, type CalEvent } from './calendar-model'
 import { hijriWritten } from './format'
 
 const DAY = 86_400_000
@@ -45,7 +48,7 @@ export type Span = { key: string; hYear: number; start: Date; end: Date }
 
 /** The runs of the chosen occasions in the next `years` Hijri years, from `today` (a run in progress counts, from its
  *  first day). Ordered by date. */
-export function occasionSpans(keys: string[], today: Date, offset: number, years = 3): Span[] {
+export function occasionSpans(keys: string[], today: Date, offset: number, years = 3, eids: Eids = NO_EIDS): Span[] {
   const want = new Set(keys)
   const t0 = noon(today)
   const out: Span[] = []
@@ -56,7 +59,7 @@ export function occasionSpans(keys: string[], today: Date, offset: number, years
     const date = noon(new Date(t0.getTime() + i * DAY))
     const h = hijriParts(date, offset)
     if (!h) return []
-    const on = new Set(eventsOn(h, date.getDay()).map((e) => e.key))
+    const on = new Set(eventsOfDate(date, offset, eids, date).map((e) => e.key))
     for (const key of want) {
       const run = open.get(key)
       if (on.has(key)) {

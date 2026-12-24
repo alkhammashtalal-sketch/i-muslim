@@ -27,6 +27,7 @@ import { PUSH_TEXT } from '../daily/notify-text'
 import { timeOf } from '../v2/daily/format'
 import type { Lang } from '../../../shared/api'
 import { anyOccasionOn, OCCASION_IDS, occasionOn, type OccasionPrefs } from './occasions'
+import type { Eids } from '../occasions/eid-rule'
 import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
@@ -65,6 +66,8 @@ export type AlertContext = {
   adhkarTexts?: AdhkarTexts
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid. */
   hijriOffset?: number
+  /** What is known of the two Eids (occasions/eid-rule.ts). */
+  eids?: Eids
   /** The prayer alert's sound (add-on 0072-add18 §1) and the downloaded files the phone has verified; and each prayer's
    *  own choice with what the phone's alarm can ring («لكل صلاة صوتها», adhan-prefs.ts, adhan-sound.ts). */
   sound?: { choice: SoundChoice; ready: Ready; adhan?: { prefs: AdhanPrefs; caps: Caps } }
@@ -333,7 +336,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
+  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, eids: ctx.eids, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan. The suhoor's notifications
   // (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's alarms below are set from
   // `plan` alone. This is the plan of every build, the premium switches off.

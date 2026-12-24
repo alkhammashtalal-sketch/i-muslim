@@ -21,6 +21,9 @@
 //     country, which may be fasting), from the day's Fajr to its Maghrib at the person's place. No Hijri date, no offset,
 //     neither the person's nor the server's; no file, a file with no date, or anything unsure: no Eid. The file kept on
 //     the phone is safe, being dated.
+//   - An Eid announced moves everything beside it (the second review of 24 December): the days near it are counted from it
+//     and from no calendar (announcedHijri), so on its day there is no Ramadan, no last ten and no Arafah, whatever the
+//     offsets say. What the app may say of an Eid in words, on a day, is occasions/eid-rule.ts's, everywhere.
 //   - The hour of the day a switch happens is a value per occasion (`switchAt`), from the server too.
 //     ينتظر المراجع الشرعي: occasions.md §5 question 1 (Maghrib, midnight or Fajr; and Eid's identity on its eve or its
 //     morning). Until his answer: Maghrib for an occasion that begins with a night (Ramadan, the last ten), Fajr for
@@ -128,6 +131,44 @@ export function civilDay(s: unknown): Ymd | null {
   const t = new Date(Date.UTC(y, mo - 1, d))
   return t.getUTCFullYear() === y && t.getUTCMonth() === mo - 1 && t.getUTCDate() === d ? { y, m: mo, d } : null
 }
+/** The civil day the server announced an Eid for, to a person known by these time zones (the saved place's, the phone's
+ *  own): `on` is true, the day is a real one, and every zone of theirs is among those it was announced for. Null: not
+ *  announced to them, so nothing may be said or planned of it (eid-rule.ts). No Hijri date is read here. */
+export function announcedDay(key: OccasionKey, cfg: OccasionConfig, zones: readonly (string | null | undefined)[]): Ymd | null {
+  const e = cfg[key]
+  if (!isEid(key) || e?.on !== true) return null
+  const own = zones.filter((z): z is string => !!z)
+  const to = e.zones ?? EID_ZONES
+  return own.length && own.every((z) => to.includes(z)) ? civilDay(e.date) : null
+}
+/** The Eids announced to a person (announcedDay), as civil days; null: not announced to them. */
+export type EidDays = { readonly fitr: Ymd | null; readonly adha: Ymd | null }
+export const eidDays = (cfg: OccasionConfig, zones: readonly (string | null | undefined)[]): EidDays => ({ fitr: announcedDay('eidFitr', cfg, zones), adha: announcedDay('eidAdha', cfg, zones) })
+
+export const NO_EID_DAYS: EidDays = Object.freeze({ fitr: null, adha: null })
+
+const dayNo = (d: Ymd) => Math.round(Date.UTC(d.y, d.m - 1, d.d) / 86_400_000)
+/** Whole days from `a` to `b`. */
+export const daysApart = (a: Ymd, b: Ymd) => dayNo(b) - dayNo(a)
+/** A civil day's Hijri date for the marks, the seasons and the reminders: `h` by the calendar, but near an Eid announced
+ *  the days are counted from it: its day is the 1st of Shawwal or the 10th of Dhul-Hijjah, the day before it the last of
+ *  Ramadan or Arafah, the three after the Adha the days of Tashreeq. The date the calendar and the home write stays theirs. */
+export function announcedHijri<T extends HijriDay>(day: Ymd, h: T | null, eids: EidDays): T | null {
+  if (!h) return h
+  if (eids.fitr) {
+    const n = daysApart(eids.fitr, day)
+    if (n >= 0 && n < 29) return { ...h, month: 10, day: n + 1 }
+    // before it, a day the calendar already gives to Shawwal is still Ramadan's
+    if (n < 0 && n > -6 && h.month === 10) return { ...h, month: 9, day: 30 }
+  }
+  if (eids.adha) {
+    const n = daysApart(eids.adha, day)
+    if (n >= -9 && n < 19) return { ...h, month: 12, day: n + 10 }
+    // and one it already gives to Dhul-Hijjah is still Dhul-Qa'dah's
+    if (n < -9 && n > -15 && h.month === 12) return { ...h, month: 11, day: 30 }
+  }
+  return h
+}
 /** What the server sent, as it may be: anything not well formed is dropped (then the default stands), never guessed. */
 export function parseOccasionConfig(raw: unknown): OccasionConfig {
   const out: OccasionConfig = {}
@@ -138,7 +179,8 @@ export function parseOccasionConfig(raw: unknown): OccasionConfig {
     const one: NonNullable<OccasionConfig[OccasionKey]> = {}
     if (typeof x.on === 'boolean') one.on = x.on
     if (x.switchAt === 'maghrib' || x.switchAt === 'fajr') one.switchAt = x.switchAt
-    if (import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(k as OccasionKey)) {
+    // kept in every build: the Eid's identity is the switched build's, what may be said of an Eid is every build's
+    if (isEid(k as OccasionKey)) {
       if (civilDay(x.date)) one.date = x.date as string
       // a list that is no list of names is nobody's, never everybody's
       if ('zones' in x) one.zones = Array.isArray(x.zones) ? x.zones.filter((z): z is string => typeof z === 'string') : []
@@ -209,21 +251,17 @@ export type OccasionContext = {
  *  among the zones announced; between the day's Fajr and its Maghrib at the place (ينتظر المراجع الشرعي, occasions.md §5
  *  questions 1 and 2). No place, so no Fajr and no Maghrib: no Eid. */
 export function eidNow(key: OccasionKey, c: OccasionContext): boolean {
-  const e = c.config[key]
-  const day = civilDay(e?.date)
-  if (!isEid(key) || !occasionOn(key, c.config) || !day) return false
-  const zones = e?.zones ?? EID_ZONES
-  for (const z of [c.timeZone, c.phoneZone ?? c.timeZone]) {
-    if (!zones.includes(z)) return false
-    const t = ymdIn(c.now, z)
-    if (t.y !== day.y || t.m !== day.m || t.d !== day.d) return false
-  }
+  const zones = [c.timeZone, c.phoneZone ?? c.timeZone]
+  const day = announcedDay(key, c.config, zones)
+  if (!day || !occasionOn(key, c.config)) return false
+  if (zones.some((z) => daysApart(ymdIn(c.now, z), day) !== 0)) return false
   const t = c.times?.(day)
   return !!t && c.now.getTime() >= t.fajr && c.now.getTime() < t.maghrib
 }
 
 /** Every registered occasion's state now. */
 export function occasionsAt(c: OccasionContext): OccasionState[] {
+  const eids = eidDays(c.config, [c.timeZone, c.phoneZone])
   return OCCASIONS.map((o) => {
     // (the build's switch written at each place: a build without it, where no Eid is ever on, carries none of the rule)
     if (import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(o.key)) {
@@ -231,7 +269,7 @@ export function occasionsAt(c: OccasionContext): OccasionState[] {
       return { key: o.key, type: o.type, active: now, inDays: now, on: occasionOn(o.key, c.config), hijri: null, day: ymdIn(c.now, c.timeZone) }
     }
     const day = governingDay(c.now, c.timeZone, switchAtOf(o.key, c.config), c.times)
-    const hijri = hijriOfDay(day, c.offset)
+    const hijri = announcedHijri(day, hijriOfDay(day, c.offset), eids)
     const inDays = !!hijri && inSpan(hijri, o)
     const on = occasionOn(o.key, c.config)
     return { key: o.key, type: o.type, active: inDays && on, inDays, on, hijri, day }
@@ -242,11 +280,12 @@ export function occasionsAt(c: OccasionContext): OccasionState[] {
 export const activeKeys = (s: readonly OccasionState[]): OccasionKey[] => s.filter((x) => x.active).map((x) => x.key)
 
 /** Whether a civil day is in an occasion's days by its date (the suhoor's days: the alarm before that day's Fajr is in
- *  its night, so the civil day's own date is the occasion's), with the occasion on. */
-export function occasionOnDay(key: OccasionKey, d: Ymd, offset: number, cfg: OccasionConfig = {}): boolean {
+ *  its night, so the civil day's own date is the occasion's), with the occasion on. `eids`: the Eids announced, which end
+ *  Ramadan on their day (announcedHijri). */
+export function occasionOnDay(key: OccasionKey, d: Ymd, offset: number, cfg: OccasionConfig = {}, eids: EidDays = NO_EID_DAYS): boolean {
   // never an Eid's: its day is announced, not computed (eidNow)
-  if ((import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(key)) || !occasionOn(key, cfg)) return false
-  const h = hijriOfDay(d, offset)
+  if (isEid(key) || !occasionOn(key, cfg)) return false
+  const h = announcedHijri(d, hijriOfDay(d, offset), eids)
   return !!h && inSpan(h, byKey(key))
 }
 

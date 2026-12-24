@@ -12,6 +12,8 @@ import { lazy, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, 
 import { Sheet } from '../../components/Sheet'
 import { totalOffset } from '../../daily/hijri'
 import { useI18n } from '../../i18n'
+import { useEids } from '../../occasions/eid-store'
+import type { Eids } from '../../occasions/eid-rule'
 import { monthAround, noon, sameDay, type CalDay, type CalEvent } from './calendar-model'
 import { fastDayLocal, type FastDay } from './fasting-model'
 import { FastingSheet } from './FastingSheet'
@@ -42,6 +44,8 @@ export type CalendarView = {
   month: CalDay[]
   fasts: Map<number, FastDay | null>
   offset: number
+  /** What is known of the two Eids (occasions/eid-rule.ts). */
+  eids: Eids
   today: Date
   selected: Date
   select: (d: Date) => void
@@ -73,9 +77,12 @@ export function Calendar() {
   const device = useDeviceCalendar()
   const [addDay, setAddDay] = useState(false)
   const [addOccasions, setAddOccasions] = useState(false)
-  const month = useMemo(() => monthAround(anchor, offset), [anchor, offset])
+  // the two Eids by the one rule, read today (occasions/eid-rule.ts)
+  const eids = useEids()
+  const todayNo = today.getTime()
+  const month = useMemo(() => monthAround(anchor, offset, eids, new Date(todayNo)), [anchor, offset, eids, todayNo])
   // Each day's fasting mark, with the same offset as its Hijri date.
-  const fasts = useMemo(() => new Map((month ?? []).map((d) => [d.date.getTime(), fastDayLocal(d.date, offset)] as const)), [month, offset])
+  const fasts = useMemo(() => new Map((month ?? []).map((d) => [d.date.getTime(), fastDayLocal(d.date, offset, eids, new Date(todayNo))] as const)), [month, offset, eids, todayNo])
   const [fastSheet, setFastSheet] = useState<Date | null>(null)
   const f = FAST[lang]
 
@@ -126,6 +133,7 @@ export function Calendar() {
             month,
             fasts,
             offset,
+            eids,
             today,
             selected,
             select: setSelected,
