@@ -39,11 +39,12 @@ export default function MonthInk({ v }: { v: MonthView }) {
   const s = TODAY[lang]
   const R = RAMADAN[lang]
   const rtl = langMeta(lang).dir === 'rtl'
+  const ready = !!v.rows
   const todayRef = useRef<HTMLTableRowElement>(null)
   // today's row in view once, when the month opens on it (as MonthPage.tsx: by its day's cell, which stays in place)
   useEffect(() => {
     if (v.shift === 0) todayRef.current?.querySelector('th')?.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'auto' })
-  }, [!!v.rows])
+  }, [ready])
   // the days' column held in place only where the table is wider than the screen; and the columns' names, once their row
   // has passed under the head, held at the top as wide as the table has them (null: their row is in view)
   const box = useRef<HTMLDivElement>(null)
@@ -74,7 +75,7 @@ export default function MonthInk({ v }: { v: MonthView }) {
       page.removeEventListener('scroll', look)
       el.removeEventListener('scroll', side)
     }
-  }, [!!v.rows])
+  }, [ready])
   useEffect(() => {
     if (pin.current && box.current) pin.current.scrollLeft = box.current.scrollLeft
   }, [cols])

@@ -5,7 +5,7 @@
 //   - a place on the arc is its share of the time between the two ends, 0 at the reading's start and 1 at its end;
 //   - before Fajr the night is yesterday's Maghrib to today's Fajr, after Maghrib today's to tomorrow's.
 // No time is computed here: every instant is the prayer engine's own (daily/prayer.ts dayTimes) for the three days, as the
-// screen has them. worker/test/ink-kit-1224.test.ts.
+// screen has them. worker/test/ink-screens-1224.test.ts.
 import type { DayTimes } from '../../daily/prayer'
 
 export type ArcDay = Pick<DayTimes, 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | 'isha' | 'midnight' | 'lastThird'>
