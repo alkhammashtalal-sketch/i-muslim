@@ -25,6 +25,16 @@ export function check(): string[] {
   const scrolls = (cs: CSSStyleDeclaration) => cs.overflowX === 'auto' || cs.overflowX === 'scroll'
   const scrollsAny = (cs: CSSStyleDeclaration) => scrolls(cs) || cs.overflowY === 'auto' || cs.overflowY === 'scroll'
   const ON_PURPOSE = '.dc-hadith-text, .hd-ex.is-cut'
+  // The strip the finger drags sideways, by decision: the suggested questions under the box (add-on 0072-add271, 2 December;
+  // its own spec e2e/ask-strip-0072-add271.spec.ts). The strip is asked to be on the screen, and each of its questions to be
+  // where the drag reaches: inside the width it scrolls through.
+  const STRIP = '.mh-strip'
+  const reached = (e: Element, strip: Element) => {
+    const [r, s] = [e.getBoundingClientRect(), strip.getBoundingClientRect()]
+    const rtl = getComputedStyle(strip).direction === 'rtl'
+    const from = rtl ? s.right - r.right - strip.scrollLeft : r.left - s.left + strip.scrollLeft
+    return scrolls(getComputedStyle(strip)) && from >= -1 && from + r.width <= strip.scrollWidth + 1
+  }
   const root = document.querySelector('dialog[open]') ?? document.body
   for (const e of root.querySelectorAll('*')) {
     if (e.closest('svg') && e.tagName.toLowerCase() !== 'svg') continue
@@ -74,8 +84,10 @@ export function check(): string[] {
     if (cs.webkitLineClamp && cs.webkitLineClamp !== 'none' && he.scrollHeight > he.clientHeight + 2 && !e.matches(ON_PURPOSE))
       out.push(`line-clamp ${label(e)}`)
     // 4. Out of the screen (sideways), and out of its card or sheet.
-    if ((ownText(e) || e.matches('button, a, input, select')) && (r.left < -1 || r.right > vw + 1))
-      out.push(`off-screen ${Math.round(r.left)}..${Math.round(r.right)} of ${vw} ${label(e)}`)
+    if ((ownText(e) || e.matches('button, a, input, select') || e.matches(STRIP)) && (r.left < -1 || r.right > vw + 1)) {
+      const strip = e.parentElement?.closest(STRIP)
+      if (!strip || !reached(e, strip)) out.push(`off-screen ${Math.round(r.left)}..${Math.round(r.right)} of ${vw} ${label(e)}`)
+    }
     // The day's cards (reply 0071 §3: the date and its disc, the ayah, the hadith) are frames: a text that spills out of them counts too.
     const card = e.parentElement?.closest('.dc-disc, .day-date, .dc-card, .dt-card, .v2-card, .card, .v2-sheet, dialog, .v2-set-section, .v2-set-group')
     if (card && (ownText(e) || e.matches('button, a, input, select'))) {
