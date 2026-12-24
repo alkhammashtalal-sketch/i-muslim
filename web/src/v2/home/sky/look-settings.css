@@ -76,6 +76,7 @@
   line-height: 1.4;
   text-align: center;
   color: #77581c;
+  overflow-wrap: anywhere;
 }
 
 /* «مظهر يومك» as its own paper sheet in the settings (the Looks board, decision 265 (أ) §8): the paper, its inset gold
