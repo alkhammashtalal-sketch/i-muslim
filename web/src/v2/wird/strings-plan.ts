@@ -111,7 +111,7 @@ const ar: WirdPlanStrings = {
   memorised: 'حفظت ورد اليوم',
   memorisedDone: 'حُفظ اليوم',
   removePlan: 'احذف الخطة',
-  removeAsk: 'تحذف الخطة؟ وتبقى بطاقات مراجعتك.',
+  removeAsk: 'هل تحذف الخطة؟ وتبقى بطاقات مراجعتك.',
   keepIt: 'أبقها',
   pausePlan: 'أوقف الخطة أيامًا',
   pauseHint: 'لا نسألك عن السبب. تنتظرك الخطة حيث وقفت، وتتأخر مواعيد المراجعة معها.',

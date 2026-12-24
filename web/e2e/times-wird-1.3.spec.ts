@@ -2,7 +2,7 @@
 // - The prayer times page (the web build): the row «كيف تُحسب المواقيت» opens its sheet, which reads the method in use
 //   (its name, the Fajr and Isha angles or Isha's minutes, Maghrib, the Asr of the chosen school, the minutes the
 //   method adds), and its button opens the method sheet on each prayer's own minutes.
-// - The question «يبدو أنك في مدينة أخرى، أحدّث المواقيت؟»: a located place (Riyadh) read again at the open with the
+// - The question «يبدو أنك في مدينة أخرى، هل نحدّث المواقيت؟»: a located place (Riyadh) read again at the open with the
 //   browser's emulated position in Jeddah (850 km): the card shows, the saved place and the times stay as they were
 //   until «نعم، حدّثها»; «ليس الآن» is remembered (the same city is not asked about again); a move of 15 km asks nothing.
 // - «التنبيهات» in the app's settings (the web build with Capacitor's platform set to «ios» and the native plugins

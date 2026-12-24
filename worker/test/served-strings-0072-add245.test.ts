@@ -1,5 +1,5 @@
 // Add-on 0072-add245 §1.2 (Talal 23 November 12:17): every language whose interface is served in its own language has the
-// 18 add241/add242 strings (PENDING_TR: the «الترجمة قيد التنفيذ» line, «ما فهمت؟», «راسلنا», «ترجمة فورية» and theirs) in
+// 18 add241/add242 strings (PENDING_TR: the «الترجمة قيد التنفيذ» line, «غير واضح؟», «راسلنا», «ترجمة فورية» and theirs) in
 // that language; only the nine whose whole interface is still English keep them in English.
 //   - served = the eight inline languages, the 22 packs, the world languages whose interface the app carries (ready-ui and
 //     the complete static packs of shared/static-ui.json: om lg ln rn ak ff, ko); Arabic and English are the originals;

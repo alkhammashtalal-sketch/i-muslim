@@ -75,7 +75,7 @@ const GOAL_REMINDER_TEXT_BASE: Record<BaseLang, GoalReminderText> = {
     time: 'الوقت',
     repeat: 'التكرار',
     daily: 'كل يوم',
-    alternate: 'يوم ويوم',
+    alternate: 'كل يومين',
     weekdays: 'أيام أختارها',
     span: 'المدة',
     spanNone: 'بلا نهاية',

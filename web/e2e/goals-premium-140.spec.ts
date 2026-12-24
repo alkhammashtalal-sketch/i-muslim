@@ -9,7 +9,7 @@
 //     the tiles, «أيام الخطة», «عدّل الخطة» and «أوقف الخطة أيامًا» open their sheets;
 //   3 «أهدافي» with goals (one at 12 of 40 days) and twelve full days: the five on the path (Fajr right, Isha left,
 //     Dhuhr on top, the next ringed in gold), a prayer marked lapis, the count, the goal cards and their forty dots, the
-//     presets, «هدف من عندك», «عدّل الأهداف», the memorising rows; by night the night sky and light names;
+//     presets, «هدف خاص بك», «عدّل الأهداف», the memorising rows; by night the night sky and light names;
 //   4 widths 320 and 390 in ar, en, ur and the three longest languages of the new words; nothing wider than the screen;
 //   5 the phone's largest text (--phone-scale 2): nothing wider than the screen, nothing cut.
 // SHOTS=<dir> saves each scene; the ink measures go to <dir>/ink.txt.
