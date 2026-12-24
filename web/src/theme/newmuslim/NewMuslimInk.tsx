@@ -40,7 +40,7 @@ import { Listen, ListenNotes } from './listen'
 import '../../v2/daily/today.css'
 import '../../starter/new-muslim/new-muslim.css'
 import './newmuslim-ink.css'
-import { countSepOf } from '../../v2/daily/arabic-marks'
+import { countsApart } from '../../i18n/digits'
 
 // Shown with the Arabic page alone (the label of al-Muyassar, which is Arabic), as on the ornate page.
 const MUYASSAR_AR = 'التفسير الميسر'
@@ -107,7 +107,7 @@ function Remind({ lang, paused }: { lang: Lang; paused: boolean }) {
           <span className="ik-row-t" id="ni-rem-h">
             {P.remind}
           </span>
-          <InkSub>{paused ? P.remindPaused : `${when}${countSepOf(lang)}${P.noPaused}`}</InkSub>
+          <InkSub>{paused ? P.remindPaused : countsApart(`${when} · ${P.noPaused}`, lang)}</InkSub>
         </span>
         <InkSwitch on={r.on} onChange={(on) => change({ ...r, on }, on)} labelledBy="ni-rem-h" testId="nm-remind-switch" />
       </div>

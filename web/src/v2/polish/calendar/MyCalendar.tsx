@@ -22,7 +22,7 @@ import { IcChevron, IcPlus } from '../../daily/icons'
 import { loadPrayerPrefs, prayerOptions } from '../../daily/store'
 import { CpSheet, CpSheetHead } from './DaySheet'
 import { MoonDisc } from './MoonDisc'
-import { countSepOf } from '../../daily/arabic-marks'
+import { countSepOf } from '../../../i18n/digits'
 
 const DAY = 86_400_000
 const civilOf = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12)

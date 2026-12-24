@@ -34,7 +34,7 @@ import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkNum
 import { TASBIH_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './tasbih-ink.css'
-import { countSepOf } from '../../v2/daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 const DRAW = { tasbih: (v: TasbihView) => <Drawn v={v} /> }
 

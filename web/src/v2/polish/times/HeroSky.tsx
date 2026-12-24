@@ -16,7 +16,7 @@ import { BOARD, crescentD, keepClear, nightStars, openingAt, pathD, pathPoint, s
 import moon from './art/ms-moon.png'
 import sun from './art/ms-sun.png'
 
-/** The card's line: the time, «in …», and what parts the two numbers (arabic-marks.ts countSepOf). */
+/** The card's line: the time, «in …», and what parts the two numbers (i18n/digits.ts countSepOf). */
 export type HeroLine = { at: string; until: string; sep: string }
 type Props = { sky: Sky; rtl: boolean; label: string; name: string; line: HeroLine; testId?: string }
 

@@ -24,7 +24,7 @@ import { WIRD_PLAN } from '../../v2/wird/strings-plan'
 import { InkBar, InkBell, InkButton, InkChip, InkChips, InkFrame, InkHeadpiece, InkPage, InkSection, InkSwitch, InkTick, useWholeShell } from '../kit'
 import { WARD_FRAMES } from './frames'
 import './ward-ink.css'
-import { countSepOf } from '../../v2/daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 export default function WardInk({ v }: { v: WardView }) {
   const { lang } = useI18n()

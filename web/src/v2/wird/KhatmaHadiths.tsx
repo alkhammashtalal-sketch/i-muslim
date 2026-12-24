@@ -10,7 +10,7 @@ import { num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
 import { PENDING } from './pending'
 import { WIRD_PLAN } from './strings-plan'
-import { countSepOf } from '../daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 export function KhatmaHadiths() {
   const { lang } = useI18n()

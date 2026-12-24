@@ -23,7 +23,7 @@ import { IcTextSize } from '../../v2/reading/ReaderDisplay'
 import { useReadingStrings } from '../../v2/reading/ui'
 import { WardReminderLine } from '../../v2/reading/Ward'
 import { InkList, InkRow, InkSearch, InkSegments, InkStar, InkSub } from '../kit'
-import { countSepOf } from '../../v2/daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 /** The star of the boards: 54 for an icon, 42 for a sura's number. */
 const STAR = 54

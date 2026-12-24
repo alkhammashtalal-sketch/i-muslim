@@ -2,7 +2,8 @@
 // (NameShare.tsx, SalafShare.tsx), and open to the name card (add-on 0072-add23 §4.4, §4.5, §4.7):
 //   - the separator: «·» beside Arabic-Indic digits reads as a zero («هود · ٥٧»), so every Arabic line takes «✦», as the
 //     card's header, and so does Urdu since its numbers are in its own Arabic-Indic digits («فرض ۲ · ۴ بعد» read as
-//     «۲ ۴۰», add-on 0072-add152 §1); the other interfaces keep «·»;
+//     «۲ ۴۰», add-on 0072-add152 §1); the other interfaces keep «·». Between two numbers the comma stands instead
+//     (i18n/digits.ts countSepOf: «✦» read as a plus);
 //   - Latin digits inside an Arabic reference line («ج10، ص29») as Arabic-Indic («ج١٠، ص٢٩»);
 //   - «النص بالعربية» in the interface's language, above a quoted text shown in Arabic outside the Arabic interface
 //     (no machine translation). Arabic and English reviewed, the others machine translation like the interface.
@@ -23,12 +24,6 @@ const dotZero = (lang: string) => {
 /** The separator between two parts of a line, with its spaces: « ✦ » in Arabic and in Urdu (digits in the Arabic
  *  script, whose zero is a dot), « · » elsewhere. */
 export const sepOf = (lang: string) => (dotZero(lang) ? ` ${AR_SEP} ` : ' · ')
-/** The separator beside a number, with its space: the Arabic comma in those languages, where «·» reads as a zero («الفرض ٣ ·
- *  ٢ بعدها»: ٣٠٢) and «✦» as a plus («٤ ✦ ٤»: four and four more), as the council of 24 Dec settled (item 2: «٤ قبلها، الفرض
- *  ٤، ٢ بعدها»، «٦ رجب ١٤٤٨ هـ، ١٥ ديسمبر»); « · » elsewhere. */
-export const countSepOf = (lang: string) => (dotZero(lang) ? '، ' : ' · ')
-/** A line whose own text (a string of the app's, filled) parts numbers with «·» or «✦»: with that comma in their place. */
-export const countsApart = (line: string, lang: string) => (dotZero(lang) && /[٠-٩۰-۹]/.test(line) ? line.replace(/ [·✦] /g, '، ') : line)
 
 /** Every Latin digit of an Arabic line as its Arabic-Indic one; nothing else changes. */
 export const arabicIndicIn = (s: string) => digitsIn(s, 'ar')

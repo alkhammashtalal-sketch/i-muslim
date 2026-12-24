@@ -29,7 +29,7 @@ import { Screen } from './Screen'
 import { loadGlobalOffset, loadHijriOffset, saveHijriOffset } from './store'
 import { TODAY } from './strings-today'
 import { InStyle } from '../in-style'
-import { countSepOf } from './arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 const DAY = 86_400_000
 

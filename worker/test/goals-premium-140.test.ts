@@ -115,6 +115,9 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace(/import \{ lazy, Suspense, useId/, 'import { useId')
         // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
         .replace("import { InStyle } from '../in-style'\n", '')
+        // the comma for the dot beside a number, in every build (the council of 24 Dec 2026, item 2)
+        .replace("import { countSepOf } from '../../i18n/digits'\n", '')
+        .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/, '} · {')
         .replace(/\n\/\/ «[^\n]*premium design[\s\S]*?\nfunction (WirdPlanBefore|GoalsBefore)\(\) \{/, '\nfunction $1() {')
         .replace(/function (WirdPlanBefore|GoalsBefore)\(/, (_, n) => `function ${n === 'GoalsBefore' ? 'Goals' : 'WirdPlan'}(`)
     for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx', 'web/src/v2/daily/Prayed.tsx']) {
@@ -123,12 +126,14 @@ describe('off: the two screens as they were (ramadan-148)', () => {
     }
   })
   const plan = () => days.makePlan({ kind: 'sura', n: 3 }, 5, model.DEFAULT_AFTER, true, today)
+  /** A line's separator aside: the comma stands for the dot beside an Arabic number since the council of 24 Dec 2026, item 2. */
+  const apart = (html: string) => html.replace(/ · |، /g, ' | ')
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: «أهدافي» and «خطتي» (setting and the day) render the same markup as on ramadan-148`, () => {
       expect(render(lang, h(Goals))).toBe(render(lang, h(GoalsB)))
-      expect(render(lang, h(WirdPlan))).toBe(render(lang, h(WirdPlanB)))
+      expect(apart(render(lang, h(WirdPlan)))).toBe(apart(render(lang, h(WirdPlanB))))
       planStore.set(plan())
-      expect(render(lang, h(WirdPlan))).toBe(render(lang, h(WirdPlanB)))
+      expect(apart(render(lang, h(WirdPlan)))).toBe(apart(render(lang, h(WirdPlanB))))
       // with goals, the five marked, the five hidden
       goalsLib.saveGoals([{ id: 'g1', title: 'x', createdAt: today, doneDays: [today], target: 40 }])
       prayed.savePrayed({ full: ['2026-12-01'], day: today, prayed: ['fajr'] })

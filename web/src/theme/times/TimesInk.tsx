@@ -21,7 +21,7 @@ import { LockCountdown } from '../../native/LockCountdown'
 import { isNative } from '../../native/platform'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { writtenInLatin } from '../../../../shared/langs'
-import { countSepOf } from '../../v2/daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import { duration, fill, gregorianText, hijriWritten, num } from '../../v2/daily/format'
 import { useHijriOffset } from '../../v2/daily/hijri-offset'
 import { IcPin } from '../../v2/daily/icons'
@@ -102,7 +102,7 @@ export default function TimesInk({ v }: { v: TimesView }) {
   )
 }
 
-/** «الصلاة القادمة», its name, and «the time، بعد …», the app's own comma between the two numbers (arabic-marks.ts
+/** «الصلاة القادمة», its name, and «the time، بعد …», the app's own comma between the two numbers (i18n/digits.ts
  *  countSepOf). */
 function Next({ v }: { v: TimesView }) {
   const { lang } = useI18n()

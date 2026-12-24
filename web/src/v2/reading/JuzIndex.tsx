@@ -8,8 +8,7 @@ import { JUZ, quarterInfo } from './meta'
 import { useReadingStrings } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { api } from '../../api/base'
-import { toWesternDigits } from '../../i18n/digits'
-import { countSepOf } from '../daily/arabic-marks'
+import { countSepOf, toWesternDigits } from '../../i18n/digits'
 
 type Quarter = { q: number; sura: number; aya: number; page: number; first: string; more: boolean }
 

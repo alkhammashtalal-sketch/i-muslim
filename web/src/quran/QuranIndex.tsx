@@ -16,10 +16,9 @@ import { DISPLAY } from '../v2/reading/display-strings'
 import { IcTextSize } from '../v2/reading/ReaderDisplay'
 import '../v2/reading/display.css'
 import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
-import { toWesternDigits } from '../i18n/digits'
+import { countSepOf, toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
 import { InkDraw } from '../v2/in-style'
-import { countSepOf } from '../v2/daily/arabic-marks'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({

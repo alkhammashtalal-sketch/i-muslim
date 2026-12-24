@@ -6,7 +6,7 @@ import { IcLock } from './icons'
 import { firstWords } from './meta'
 import { deleteNote, noteOf, saveNote } from './store'
 import { useReadingStrings } from './ui'
-import { countSepOf } from '../daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 /** A note on an ayah (reply 0032 C-3, board NoteAfter): kept on this device only. */
 export function NoteSheet({ open, onClose, sura, aya, suraName, page, text }: { open: boolean; onClose: () => void; sura: number; aya: number; suraName: string; page?: number; text: string }) {

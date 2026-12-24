@@ -37,7 +37,7 @@ import { InkChevron, InkDivider, InkFramed, InkIconButton, InkList, InkPage, Ink
 import { CALENDAR_FRAMES } from './frames'
 import { longDate, upcomingWords, whenOf } from './words'
 import './calendar-ink.css'
-import { countSepOf } from '../../v2/daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 const DRAW = { calendar: (p: CalendarPage) => <Drawn p={p} /> }
 

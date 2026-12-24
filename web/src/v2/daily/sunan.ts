@@ -14,7 +14,7 @@
 // مستحبة، وليست راتبة». The numbers are written in the language's digits (num), the words from widget-strings.ts.
 import type { Lang } from '../../../../shared/api'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
-import { countSepOf } from './arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import { fill, num } from './format'
 import fridayData from './sunan-friday.json'
 
@@ -62,7 +62,7 @@ export type SunanLine = { parts: SunanPart[]; sep: string; text: string; spoken:
 
 /** The comma between the counts in the languages of the Arabic script's digits, «·» elsewhere: «·» beside such a digit reads
  *  as a zero («الفرض ٣ · ٢ بعدها» as «٣٠٢»), and the «✦» that stood there since add-on 0072-add23 §4.4 as a plus
- *  (arabic-marks.ts countSepOf; the council of 24 Dec, item 2). */
+ *  (i18n/digits.ts countSepOf; the council of 24 Dec, item 2). */
 export const sunanSep = (lang: Lang) => countSepOf(lang)
 
 export const isSunanPrayer = (key: string): key is SunanPrayer => Object.prototype.hasOwnProperty.call(SUNAN, key)

@@ -11,7 +11,7 @@ import { dayEvent, hijriOf, occasionEvents, occasionSpans, YEARLY, type Reminder
 import { fill, gregorianText, plural } from './format'
 import { DEVCAL } from './strings-devcal'
 import { TODAY } from './strings-today'
-import { countSepOf } from './arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 
 /** What this phone can add, asked once. */
 export function useDeviceCalendar(): Ability {
