@@ -165,9 +165,16 @@ export function createOffline(d: OfflineDeps) {
       await d.kv.put('kept/index.json', JSON.stringify(ix)).catch(() => undefined)
     }, 1000)
   }
+  /** Whether an answer is our server's: its /api/ answers are all JSON. A second line: Cloudflare's own answer for a
+   *  Worker that is gone (404, «error code: 1042», read on 24 December 2026) carries no CORS header, so the WebView
+   *  refuses it before this. One that does come through (a proxy, a sign-in page's HTML) says nothing about what was
+   *  asked, so the device answers as with no connection. */
+  const ours = async (r: Response): Promise<boolean> =>
+    /\bjson\b/i.test(r.headers.get('content-type') ?? '') || parse<unknown>(await r.clone().text().catch(() => null)) !== null
   async function keep(pq: string, res: Response) {
     try {
       const b = await res.text()
+      if (parse<unknown>(b) === null) return
       await keepText(pq, b)
       // The widgets' days (B11) are kept by their language alone too, whatever their count: the day's hadith offline.
       const days = pq.match(/^\/api\/today\/days\?(.*)$/)
@@ -186,10 +193,12 @@ export function createOffline(d: OfflineDeps) {
   }
   async function kept(pq: string): Promise<string | null> {
     const k = parse<Kept>(await d.kv.get(`kept/${keptName(pq)}.json`).catch(() => null))
-    return k && k.u === pq && now() - k.t <= KEPT_MAX_AGE_MS ? k.b : null
+    // a page kept as an answer by an older version (a sign-in page's HTML) is no answer
+    return k && k.u === pq && now() - k.t <= KEPT_MAX_AGE_MS && parse<unknown>(k.b) !== null ? k.b : null
   }
 
-  /** The network first; when it fails, answers with an error, or is slow: what was kept, then the app's copy.
+  /** The network first; when it fails, answers with an error or not as our server does, or is slow: what was kept, then
+   *  the app's copy.
    *  `anyKept` false: what was kept for this URL may be out of date (the day's hadith), and `local` alone answers. */
   async function networkFirst(href: string, pq: string, local: () => Promise<string | null>, anyKept = true): Promise<Response> {
     type Got = { r: Response } | { e: unknown }
@@ -198,18 +207,19 @@ export function createOffline(d: OfflineDeps) {
       (e) => ({ e }),
     )
     const first = await Promise.race([netP, sleep(timeoutMs)])
-    if (first && 'r' in first && (first.r.ok || first.r.status === 404)) {
+    if (first && 'r' in first && (first.r.ok || first.r.status === 404) && (await ours(first.r))) {
       if (first.r.ok) void keep(pq, first.r.clone())
       return first.r
     }
     const here = (anyKept ? await kept(pq) : null) ?? (await local().catch(() => null))
     if (here != null) {
       // Too slow: the device answers now, and the network goes on; its answer, if it comes, is kept for the next read.
-      if (!first) void netP.then((g) => (('r' in g && g.r.ok) ? keep(pq, g.r) : undefined))
+      if (!first) void netP.then((g) => ('r' in g && g.r.ok ? keep(pq, g.r) : undefined))
       return ok(here)
     }
     const later = first ?? (await netP)
     if ('r' in later) {
+      if ((later.r.ok || later.r.status === 404) && !(await ours(later.r))) throw new TypeError('not our server')
       if (later.r.ok) void keep(pq, later.r.clone())
       return later.r
     }
