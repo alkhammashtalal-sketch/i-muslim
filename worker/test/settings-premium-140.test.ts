@@ -169,6 +169,9 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace("      window.removeEventListener('muslim:answer-back', answerBack)\n", '')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
+      // the bar's «اسأل» lit on «اسأل» alone (the council of 24 December, item 4: a page of «اليوم» lights none of the three)
+      .replace(/ {14}\{\/\* lit where the reader is and nowhere else[^\n]*\n/, '')
+      .replace("aria-current={view === 'chat' && route.view === 'chat' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())}", "aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())}")
     expect(strip).toBe(base)
   })
   it('components/Sheets.tsx is the base file, byte for byte, but the two rows of Ramadan 1.4.0 and «نمط التصميم»', () => {
@@ -267,7 +270,16 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    // DisputedBadge.tsx and Clarify.tsx differ by the ayah in «حبر»'s own letters alone (24 December 2026, ReplyAyah.tsx), folding to the base without it
+    const folded = read('web/src/trust/DisputedBadge.tsx')
+      .replace("import { ReplyAyah } from '../v2/answer/ReplyAyah'\n", '')
+      .replace(/ {14}\{import\.meta\.env\.VITE_THEME_INK === 'on' && q\.kind === 'ayah' \? \(\n {16}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n {14}\) : \(\n([\s\S]*?) {14}\)\}\n/, (_m, p: string) => p.replace(/^ {2}/gm, ''))
+    expect(folded).toBe(execFileSync('git', ['show', `${BASE}:web/src/trust/DisputedBadge.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+    const near = read('web/src/v2/answer/Clarify.tsx')
+      .replace("import { ReplyAyah } from './ReplyAyah'\n", '')
+      .replace(/ {8}\) : import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\n {10}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n/, '')
+    expect(near).toBe(execFileSync('git', ['show', `${BASE}:web/src/v2/answer/Clarify.tsx`], { cwd: ROOT, encoding: 'utf8' }))
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
     // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')

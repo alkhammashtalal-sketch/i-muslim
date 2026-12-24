@@ -127,7 +127,7 @@
  * السفلي», QUEUE 10:23): the names it reads (v2-shell.css, and app.css's focus ring) are given back to it here with
  * tokens.css's values, so no ink value reaches it. */
 :root[data-style='ink'] .v2-nav {
-  --bar: rgba(255, 255, 255, 0.64);
+  --bar: rgba(255, 255, 255, 0.92);
   --primary: #1e3a6b;
   --on-primary: #ffffff;
   --sh1: rgba(40, 30, 15, 0.04);
