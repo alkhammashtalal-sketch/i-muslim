@@ -471,14 +471,15 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
   it('a day with the next occasion’s line: the next prayer’s line eight points over the bar on every phone; on a short one, where it cannot be, the occasion’s', async () => {
     const { footFor, FOOT_MOST, WHEN_UNDER, whenSize } = await import('../../web/src/v2/home/mihrab/foot')
     // a tall phone: what the line lacks with its eight points; nothing where it has them; never more than the most
-    expect(footFor({ line: 600, next: 760 }, 728, 1, false)).toBe(40)
-    expect(footFor({ line: 600, next: 720 }, 728, 1, false)).toBe(0)
-    expect(footFor({ line: 668, next: 806 }, 728, 0.907, false)).toBe(FOOT_MOST)
-    // an SE: out of reach, so the occasion's line with its eight points; and the prayer's where it is in reach
-    expect(footFor({ line: 590, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
-    expect(footFor({ line: 540, next: 600 }, 587, 1, true)).toBe(21)
+    expect(footFor({ line: 600, band: 660, next: 760 }, 728, 1, false)).toBe(40)
+    expect(footFor({ line: 600, band: 660, next: 720 }, 728, 1, false)).toBe(0)
+    expect(footFor({ line: 668, band: 720, next: 806 }, 728, 0.907, false)).toBe(FOOT_MOST)
+    // an SE: the prayer's line where it is in reach; else the band that names it, whole; else the occasion's line
+    expect(footFor({ line: 540, band: 560, next: 600 }, 587, 1, true)).toBe(21)
+    expect(footFor({ line: 586, band: 634, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(55 / 0.872))
+    expect(footFor({ line: 590, band: 700, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
     // no next prayer on the page (a city not chosen yet)
-    expect(footFor({ line: 570, next: null }, 587, 1, true)).toBe(0)
+    expect(footFor({ line: 570, band: null, next: null }, 587, 1, true)).toBe(0)
     // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
     // wider than the row, and never under the least
     expect(whenSize(342, 98, 14, 235)).toBe(0.978)
