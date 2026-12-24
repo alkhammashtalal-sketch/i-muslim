@@ -41,7 +41,9 @@ export const GROUND = [
 const NOT_DRAWN = new Set(
   [MANIFEST, ...['Thumbs.tsx', 'thumbs.css', 'thumb-text.tsx'].map((f) => path.join(HOME, 'builder', f)), ...['LookSettings.tsx', 'look-settings.css'].map((f) => path.join(HOME, 'sky', f))],
 )
-const isNotDrawn = (p) => NOT_DRAWN.has(p) || /[\\/]sky[\\/]thumb-[^\\/]+\.webp$/.test(p)
+// The welcome's flower arch (its paintings, chain, cream, edge and sky: B8 and welcome-island-140) is drawn by the
+// welcome page alone, never by a look's ground.
+const isNotDrawn = (p) => NOT_DRAWN.has(p) || /[\\/]sky[\\/]thumb-[^\\/]+\.webp$/.test(p) || /[\\/]art[\\/]welcome-flower(-[a-z]+)?\.webp$/.test(p)
 
 export function groundFiles() {
   const files = []

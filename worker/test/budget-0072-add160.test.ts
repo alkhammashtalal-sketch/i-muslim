@@ -66,6 +66,7 @@ type Build = {
   css: { files: string[]; raw: number; gzip: number }
   cssOrder: string[]
   assets: number
+  undrawn: string[]
   offline: boolean
 }
 type Report = { web: Build; ios: Build; android: Build }
@@ -121,6 +122,23 @@ describe('the size budget (add-on 0072-add160 §ب12)', () => {
     },
     600_000,
   )
+
+  it('the two pictures no build draws are in neither app, and nothing built asks for them, on the web either (final-review-1224 أ5); both stay in the repository', async () => {
+    // named here too, or a name dropped from the list would bring its megabytes back unseen (review-size-1224 §1). A build
+    // that draws B5 again, asked for or made the default (welcome/design.ts), keeps its painting, and is seen below
+    const TWO = ['welcome-B5.webp', 'card-art-B4.webp']
+    expect(fs.readFileSync(path.join(WEB, 'vite.config.ts'), 'utf8')).toContain(`const UNDRAWN_ART = ['${TWO.join("', '")}']`)
+    const r = await get()
+    for (const k of ['web', 'ios', 'android'] as const) {
+      // welcome-B5's address is still written twice: in the table of the two welcomes (welcome/design.ts), of which the build
+      // draws the other, and in the share cards, behind the development server's switch, which returns false in a build
+      const files = r[k].undrawn.filter((u) => u.endsWith(': the file itself'))
+      const asked = r[k].undrawn.filter((u) => !files.includes(u)).map((u) => u.replace(/^[^:]+: /, '').replace(/["'`]/g, '`'))
+      expect(asked.sort(), `${k}: ${r[k].undrawn.join(' | ')}`).toEqual(['b5:{src:`/art/', 'never asked for'])
+      expect(files.sort(), k).toEqual(k === 'web' ? TWO.map((f) => `art/${f}: the file itself`).sort() : [])
+    }
+    for (const f of TWO) expect(fs.existsSync(path.join(WEB, 'public/art', f)), f).toBe(true)
+  })
 
   it('the main chunk is the app’s own code, not a lesson’s name (the web precache leaves lesson-* out)', async () => {
     const r = await get()
