@@ -30,6 +30,7 @@ import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { lightOf } from '../../home/wcard/wcard-model'
 import { IcGlobeSmall } from '../../lang/icons'
 import type { InkAxes } from '../../ink-centre'
+import { useWholeWords } from '../../whole-words'
 import { PaintedHeader } from '../header/PaintedHeader'
 import { markBack, pressTap, slideFrom, takeWay } from '../empty/motion-empty'
 import { Medal, PE_FRAMES } from '../empty/PremiumPage'
@@ -395,6 +396,7 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
   const light = lightOf(useDaySky().state)
   const root = useRef<HTMLDivElement>(null)
   const [from] = useState(() => slideFrom(takeWay(), rtl))
+  useWholeWords(root)
   const start = turns.length === 0
   const open = useCallback(
     (q: string, raw: string) => {

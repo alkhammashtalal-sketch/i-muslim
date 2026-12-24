@@ -297,20 +297,32 @@
 .tp-rows {
   padding: 4px 0;
 }
+/* A row's name keeps its longest word whole; its time and buttons go under it, at the row's end, where the two do not
+ * fit side by side (the phone's larger text). */
 .tp-pr {
   position: relative;
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 4px 8px;
   min-height: 62px;
   padding: 8px 14px;
   border-bottom: 1px solid var(--tp-hair);
 }
 .tp-pr-name {
-  flex: 1;
-  min-width: 0;
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: 100%;
+  overflow-wrap: break-word;
   display: flex;
   flex-direction: column;
+}
+.tp-pr-end {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-inline-start: auto;
 }
 .tp-pr-title {
   display: flex;
@@ -339,6 +351,8 @@
 .tp-pr-at {
   flex: none;
   font-size: 1.0625rem;
+  /* on one line with its two buttons on the narrowest phone, at the largest text */
+  font-size: min(1.0625rem, 7.5vw);
   font-weight: 600;
   white-space: nowrap;
   color: var(--tp-ink);
@@ -427,7 +441,7 @@
 .tp-link {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 4px 10px;
   width: 100%;
   min-height: 56px;
   padding: 8px 14px;
@@ -467,6 +481,16 @@
   display: flex;
   flex-direction: column;
 }
+/* the value under its title where the two do not fit side by side, as a prayer's time (.tp-pr) */
+.tp-row {
+  flex-wrap: wrap;
+}
+.tp-row-text {
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: calc(100% - 28px);
+  overflow-wrap: break-word;
+}
 .tp-row-title {
   font-size: 0.9375rem;
   font-weight: 600;
@@ -480,6 +504,7 @@
 }
 .tp-row-value {
   flex: none;
+  margin-inline-start: auto;
   font-size: 1.0625rem;
   font-weight: 600;
   white-space: nowrap;

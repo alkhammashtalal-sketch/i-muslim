@@ -68,14 +68,19 @@
 .gp-preview .pe-cart {
   margin-top: -6px;
 }
+/* (the plan's rows: the words keep their longest word whole, and what stands beside them goes under them where the two
+ * do not fit side by side: the phone's larger text) */
 .gp-pv {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
+  gap: 10px 14px;
 }
 .gp-pv-t {
-  flex: 1 1 auto;
-  min-width: 0;
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 .gp-pv-t p {
   margin: 0;
@@ -112,8 +117,10 @@
   font-weight: 600;
 }
 .gp-pv-page {
+  flex: none;
   width: 78px;
   height: auto;
+  margin-inline: auto;
   filter: drop-shadow(0 2px 4px rgba(90, 60, 10, 0.14));
 }
 .gp-preview .gp-note {
@@ -152,13 +159,16 @@
 }
 .gp-chosen {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 12px;
+  gap: 6px 12px;
   padding: 10px 14px;
 }
 .gp-chosen-t {
-  flex: 1 1 auto;
-  min-width: 0;
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: calc(100% - 50px);
+  overflow-wrap: break-word;
   display: flex;
   flex-direction: column;
 }
@@ -174,6 +184,7 @@
 }
 .gp-change {
   flex: none;
+  margin-inline-start: auto;
   padding: 0 14px;
   font-size: 0.8125rem;
 }
@@ -243,6 +254,8 @@
 .gp-amounts {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  /* two by two where four words do not fit side by side (the phone's larger text), never three and one */
+  grid-template-columns: repeat(auto-fit, minmax(clamp(calc((100% - 24px) / 4), calc((4 * 3.9rem + 24px - 100%) * 999), calc((100% - 8px) / 2)), 1fr));
   gap: 8px;
 }
 .gp-amount {
@@ -285,18 +298,25 @@
 /* «جدولي مع صلواتي»: a row a part, the prayer it follows a button */
 .gp-sched-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 10px;
+  gap: 4px 10px;
   padding: 6px 0;
   border-bottom: 1px solid var(--pe-hair);
 }
 .gp-sched-l {
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: 100%;
+  overflow-wrap: break-word;
   font-weight: 600;
   font-size: 0.9375rem;
 }
 .gp-when {
   flex: none;
+  max-width: 100%;
+  margin-inline-start: auto;
+  overflow-wrap: break-word;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -890,8 +910,8 @@
   font-family: var(--font-text);
   font-weight: 700;
   /* the names grow with the phone's text up to a size the path holds without crowding (the station's own label, read
-     by a screen reader, is the button's) */
-  font-size: min(0.9375rem, 19px);
+     by a screen reader, is the button's), and Fajr's, under its station at the sky's edge, whole within it */
+  font-size: min(0.9375rem, 19px, 4.6vw);
   line-height: 1.4;
   color: #1e3a6b;
   paint-order: stroke;

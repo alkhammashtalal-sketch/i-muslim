@@ -131,29 +131,31 @@ export default function RecitersPremium() {
               </span>
             )}
             {isWhole(x) && (
-              <span className="rd-row-sub" style={{ overflowWrap: 'anywhere' }}>
+              <span className="rd-row-sub">
                 {RECITATION[lang].wholeOnly}
               </span>
             )}
           </span>
         </button>
-        <button
-          type="button"
-          className="rcp-pv"
-          aria-pressed={playing(x)}
-          aria-label={fill(P.sampleOf, { name })}
-          aria-describedby={rowFailed(x) && listNote ? 'rcp-list-note' : undefined}
-          disabled={sampleOff(x)}
-          onClick={() => toggleSample(x)}
-          data-testid="rcp-sample-row"
-        >
-          {playing(x) ? <IcPause size={15} /> : <IcPlay size={15} />}
-        </button>
-        <button type="button" className="rd-star" aria-pressed={fav} aria-label={`${fav ? r.removeFav : r.addFav}: ${name}`} onClick={() => toggleFavReciter(x.read)}>
-          <IcStar filled={fav} />
-        </button>
-        <span className={`rd-check rcp-ck${isChosen ? ' is-on' : ''}`} aria-hidden="true">
-          {isChosen ? <IcCheck /> : ''}
+        <span className="rcp-ctl">
+          <button
+            type="button"
+            className="rcp-pv"
+            aria-pressed={playing(x)}
+            aria-label={fill(P.sampleOf, { name })}
+            aria-describedby={rowFailed(x) && listNote ? 'rcp-list-note' : undefined}
+            disabled={sampleOff(x)}
+            onClick={() => toggleSample(x)}
+            data-testid="rcp-sample-row"
+          >
+            {playing(x) ? <IcPause size={15} /> : <IcPlay size={15} />}
+          </button>
+          <button type="button" className="rd-star" aria-pressed={fav} aria-label={`${fav ? r.removeFav : r.addFav}: ${name}`} onClick={() => toggleFavReciter(x.read)}>
+            <IcStar filled={fav} />
+          </button>
+          <span className={`rd-check rcp-ck${isChosen ? ' is-on' : ''}`} aria-hidden="true">
+            {isChosen ? <IcCheck /> : ''}
+          </span>
         </span>
       </div>
     )

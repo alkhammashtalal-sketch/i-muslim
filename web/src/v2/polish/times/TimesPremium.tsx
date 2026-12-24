@@ -302,34 +302,36 @@ function Rows({ v }: { v: TimesView }) {
                 </span>
               )}
             </span>
-            <span className="tp-pr-at" data-testid={`tp-at-${n}`}>
-              {v.t(state.today[n])}
+            <span className="tp-pr-end">
+              <span className="tp-pr-at" data-testid={`tp-at-${n}`}>
+                {v.t(state.today[n])}
+              </span>
+              {sunan && <span className="sr-only">{`${WIDGET_STRINGS[lang].sunan.comma}${sunan.spoken}`}</span>}
+              {v.anyAdhan && !v.adhanOf(n) && <span className="tp-ic dt-adhan" aria-hidden="true" />}
+              {v.adhanOf(n) && (
+                <button
+                  type="button"
+                  className={`tp-ic dt-adhan${playing ? ' is-on' : ''}`}
+                  aria-label={fill(playing ? al.stopAdhan : al.listenAdhan, { p: s.prayers[n] })}
+                  aria-pressed={playing}
+                  data-testid={`adhan-${n}`}
+                  onClick={() => v.playAdhan(n, v.adhanOf(n)!)}
+                >
+                  <AdhanIcon on={playing} />
+                </button>
+              )}
+              {v.bells && (
+                <button
+                  type="button"
+                  className={`tp-ic dt-bell${v.push.bells.includes(n) ? ' is-on' : ''}`}
+                  aria-label={fill(s.bellOf, { prayer: s.prayers[n] })}
+                  aria-pressed={v.push.bells.includes(n)}
+                  onClick={() => v.toggleBell(n)}
+                >
+                  <BellIcon on={v.push.bells.includes(n)} />
+                </button>
+              )}
             </span>
-            {sunan && <span className="sr-only">{`${WIDGET_STRINGS[lang].sunan.comma}${sunan.spoken}`}</span>}
-            {v.anyAdhan && !v.adhanOf(n) && <span className="tp-ic dt-adhan" aria-hidden="true" />}
-            {v.adhanOf(n) && (
-              <button
-                type="button"
-                className={`tp-ic dt-adhan${playing ? ' is-on' : ''}`}
-                aria-label={fill(playing ? al.stopAdhan : al.listenAdhan, { p: s.prayers[n] })}
-                aria-pressed={playing}
-                data-testid={`adhan-${n}`}
-                onClick={() => v.playAdhan(n, v.adhanOf(n)!)}
-              >
-                <AdhanIcon on={playing} />
-              </button>
-            )}
-            {v.bells && (
-              <button
-                type="button"
-                className={`tp-ic dt-bell${v.push.bells.includes(n) ? ' is-on' : ''}`}
-                aria-label={fill(s.bellOf, { prayer: s.prayers[n] })}
-                aria-pressed={v.push.bells.includes(n)}
-                onClick={() => v.toggleBell(n)}
-              >
-                <BellIcon on={v.push.bells.includes(n)} />
-              </button>
-            )}
           </div>
         )
       })}

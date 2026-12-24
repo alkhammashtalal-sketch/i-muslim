@@ -163,6 +163,8 @@
 .rcp .rcp-cur-dl .dl-card {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  /* (no column wider than the card: the phone's larger text) */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
   gap: 8px;
   margin: 0;
   padding: 12px;
@@ -336,9 +338,18 @@
 
 /* ── 4 a reciter's row: photo, name, riwaya and «منزّلة N»; ▷; the star; the lapis check ── */
 .rcp .rcp-row {
-  /* the ▷, the star and the mark side by side, 44 each, so the name and «منزّلة N» keep the room */
-  gap: 2px;
+  /* the ▷, the star and the mark side by side, 44 each, so the name and «منزّلة N» keep the room; under the name, at the
+     row's end, where its longest word does not fit beside them (a narrow phone, the phone's larger text) */
+  flex-wrap: wrap;
+  gap: 0 2px;
   min-block-size: 68px;
+}
+.rcp .rcp-ctl {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-inline-start: auto;
 }
 .rcp .rd-reciter + .rd-reciter {
   border-top: 1px solid var(--rcp-hair);
@@ -349,8 +360,16 @@
   background: rgba(233, 200, 119, 0.2);
 }
 .rcp .rcp-pick {
+  flex: 1 1 0;
+  min-inline-size: auto;
+  max-inline-size: 100%;
   gap: 8px;
   padding-block: 8px;
+}
+.rcp .rcp-pick .rcp-rt {
+  min-inline-size: auto;
+  max-inline-size: calc(100% - 52px);
+  overflow-wrap: break-word;
 }
 .rcp .rcp-rt {
   flex: 1;
@@ -361,6 +380,7 @@
   text-align: start;
 }
 .rcp .rd-reciter-name {
+  overflow-wrap: break-word;
   font-size: 0.96875rem;
   font-weight: 700;
   line-height: 1.45;
@@ -395,6 +415,8 @@
 }
 .rcp .rcp-dl {
   flex-shrink: 0;
+  /* one piece on its line; in two only where it is wider than the whole of it (the phone's larger text) */
+  white-space: normal;
   display: inline-flex;
   align-items: center;
   gap: 3px;
@@ -431,6 +453,12 @@
   inline-size: 26px;
   block-size: 26px;
   border-radius: 50%;
+}
+/* the narrowest phones: no empty place kept for the mark of a row that is not chosen */
+@media (max-width: 339px) {
+  .rcp .rcp-ck:not(.is-on) {
+    display: none;
+  }
 }
 .rcp .rcp-ck.is-on {
   display: grid;
@@ -579,8 +607,9 @@
 /* ── 7 «التنزيل على الواي فاي فقط» ── */
 .rcp .rcp-wf {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 4px 10px;
   margin-top: 12px;
   padding: 12px;
   border-radius: 16px;
@@ -592,6 +621,12 @@
   display: grid;
   color: #8a6420;
 }
+.rcp .rcp-wf .rcp-rt {
+  flex: 1 1 0;
+  min-inline-size: auto;
+  max-inline-size: calc(100% - 36px);
+  overflow-wrap: break-word;
+}
 .rcp .rcp-wf-t {
   font-size: 0.9375rem;
   font-weight: 700;
@@ -601,6 +636,7 @@
 .rcp .rcp-sw {
   position: relative;
   flex: none;
+  margin-inline-start: auto;
   inline-size: 56px;
   block-size: 44px;
   padding: 0;
