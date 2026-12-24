@@ -346,6 +346,10 @@ test.describe('reply 0071 §3: the day in three cards (the prototype)', () => {
     for (const width of [390, 320]) {
       const ctx = await browser.newContext({ deviceScaleFactor: 4, viewport: { width, height: HEIGHT[width] }, storageState: WELCOMED, serviceWorkers: 'block', locale: 'ar' })
       const page = await ctx.newPage()
+      // a page of its own context: the look, the open cards and the day's hadith from the server, as beforeEach gives them
+      await pinLook(page)
+      await expandCard(page, 'ayah', 'hadith')
+      await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
       await open(page, 'ar', width)
       // A viewport tall enough that the floating tab bar is below the ayah.
       await page.setViewportSize({ width, height: 1800 })
