@@ -7,6 +7,7 @@
 //   GET /api/quarters                 Quarter[] (240)           worker/src/quarters.ts getQuarters (its positions, its cut)
 //   GET /api/adhkar/:category?lang=xx { category, items }       worker/src/adhkar.ts handleAdhkar (its rules and data)
 //   GET /api/starter/:step/stories    StoriesResponse           worker/src/starter.ts (buildStories over the rows)
+//   GET /api/qudsi/today?lang=xx      QudsiDay                  worker/src/qudsi.ts (qudsiRoute, from the samples)
 // Every text is the row's as stored (no text is written here); a route the rows cannot answer gets the Worker's 404.
 // Without data/processed (GitHub's runners) workerRoutes routes nothing and the server under test answers, as before;
 // a spec that reads the rows itself skips there (HAVE_ROWS). PROCESSED_DIR names another folder of the rows (a worktree
@@ -21,6 +22,7 @@ import type { Quarter } from '../../../worker/src/quarters'
 import meta from '../../src/v2/reading/quran-meta.json' with { type: 'json' }
 import { ADHKAR_CATEGORIES, highlightFor, MAX, strip, type HighlightEntry } from '../../../worker/src/adhkar-rules'
 import { buildStories, entryFor, type StoryRow } from '../../../worker/src/starter-rules'
+import { narratorLine } from '../../../worker/src/qudsi-text'
 import categories from '../../../worker/src/config/hadith-categories.json' with { type: 'json' }
 import counts from '../../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../../data/adhkar-highlights.json' with { type: 'json' }
@@ -265,4 +267,23 @@ export async function workerRoutes(page: Page, only: ('hadith' | 'passage' | 'su
       const u = new URL(r.request().url())
       return r.fulfill({ json: starterOut(u.pathname.split('/')[3], u.searchParams.get('lang') ?? 'ar') })
     })
+}
+
+/** GET /api/qudsi/today?lang=xx, «الحديث القدسي لليوم», where neither the app has its files of the days (web/public/qudsi,
+ *  written from data/processed, outside git) nor the server under test the route (the gate's is an older build, and its
+ *  404 is an error in the console of every page with the card): a hadith of the repository's samples with HadeethEnc's own
+ *  translation stands in the book's place, as stored and in the Worker's shape. A language the samples have no translation
+ *  in gets the Worker's «no card today». With the app's own files the route is never asked. */
+export async function qudsiRoute(page: Page) {
+  const rows = fs.readFileSync(path.join(SAMPLES, 'hadith.sample.jsonl'), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Row)
+  const of = (lang: string) => rows.find((r) => r.id === '4196' && r.lang === lang)
+  const ar = hadithOut(of('ar')!)
+  await page.route(/\/api\/qudsi\/today(\?|$)/, (r) => {
+    const lang = new URL(r.request().url()).searchParams.get('lang') ?? 'ar'
+    const tr = lang === 'ar' ? undefined : of(lang)
+    const day = new Date().toISOString().slice(0, 10)
+    if (lang !== 'ar' && !tr) return r.fulfill({ json: { day, m: 1, n: null, item: null, he: null } })
+    const item = { n: 1, text: ar.text, grade: ar.grade, takhrij: ar.attribution, narrator: narratorLine(String(ar.text)), more: [] }
+    return r.fulfill({ json: { day, m: 1, n: 1, item, he: { ar, ...(tr ? { tr: hadithOut(tr) } : {}) } } })
+  })
 }
