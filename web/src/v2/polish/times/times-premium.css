@@ -573,7 +573,8 @@
 .tp-mnav-tools {
   display: flex;
   justify-content: flex-end;
-  margin: 0 0 2px;
+  /* above the next month's arrow: at least 8 px between the two (rule 8) */
+  margin: 0 0 8px;
 }
 .tp-arrow svg {
   width: 16px;
