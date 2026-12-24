@@ -31,14 +31,18 @@ export function scrolled(page: HTMLElement): number {
 /** The units the foot gives for `lack` points at the page's scale. Pure. */
 export const footOf = (lack: number, s: number, most = FOOT_MOST) => Math.max(0, Math.min(most, Math.ceil(lack / (s || 1))))
 
+/** The height of the band «الصلاة القادمة» on such a day on a short screen, an occasion's own there (TitleBand.tsx `tight`), and the
+ *  least it stands over the bar: under an SE's line the most of the foot leaves no eight points for it. */
+export const BAND_SHORT = 42
+const BAND_CLEAR = 3
 /** The foot for a day with a line: what brings `next` (the foot of the next prayer's line, by its letters) eight points over the
  *  bar. On a short screen, where the most would not, what brings the band «الصلاة القادمة» whole over it, else the occasion's line
  *  itself. `y`: their feet on the page with the hero whole. Pure. */
 export function footFor(y: { line: number; band: number | null; next: number | null }, bar: number, s: number, short: boolean): number {
   const lack = (foot: number) => foot + 8 - bar
-  const inReach = (foot: number | null): foot is number => foot !== null && lack(foot) <= FOOT_MOST * s
+  const inReach = (foot: number | null, clear = 8): foot is number => foot !== null && foot + clear - bar <= FOOT_MOST * s
   if (!short) return footOf(lack(y.next ?? y.line), s)
-  return footOf(lack(inReach(y.next) ? y.next : inReach(y.band) ? y.band : y.line), s)
+  return footOf(lack(inReach(y.next) ? y.next : inReach(y.band, BAND_CLEAR) ? y.band : y.line), s)
 }
 /** The size «when» takes beside the prayer's name so the two stand on one row, of its own; under the least it goes to the next
  *  row, and is there as wide as that row at the most (a Tamil one). Pure. */

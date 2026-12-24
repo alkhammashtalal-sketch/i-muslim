@@ -468,7 +468,7 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     const edge = edgeAt(archOf(318))
     for (let x = 8; x <= 171; x += 1) expect(Math.abs(edge(x) - edge(342 - x)), `at ${x}`).toBeLessThan(0.6)
   })
-  it('a day with the next occasion’s line: the next prayer’s line eight points over the bar on every phone; on a short one, where it cannot be, the occasion’s', async () => {
+  it('a day with the next occasion’s line: the next prayer’s line eight points over the bar on every phone; on a short one, where it cannot be, the band that names it', async () => {
     const { footFor, FOOT_MOST, WHEN_UNDER, whenSize } = await import('../../web/src/v2/home/mihrab/foot')
     // a tall phone: what the line lacks with its eight points; nothing where it has them; never more than the most
     expect(footFor({ line: 600, band: 660, next: 760 }, 728, 1, false)).toBe(40)
@@ -477,6 +477,9 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     // an SE: the prayer's line where it is in reach; else the band that names it, whole; else the occasion's line
     expect(footFor({ line: 540, band: 560, next: 600 }, 587, 1, true)).toBe(21)
     expect(footFor({ line: 586, band: 634, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(55 / 0.872))
+    // (the band by three points where the most of the foot leaves it no eight)
+    expect(footFor({ line: 570, band: 649, next: 740 }, 587, 0.872, true)).toBe(FOOT_MOST)
+    expect(footFor({ line: 570, band: 652, next: 740 }, 587, 0.872, true)).toBe(0)
     expect(footFor({ line: 590, band: 700, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
     // no next prayer on the page (a city not chosen yet)
     expect(footFor({ line: 570, band: null, next: null }, 587, 1, true)).toBe(0)

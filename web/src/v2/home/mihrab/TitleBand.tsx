@@ -15,8 +15,9 @@ import type { InkAxes } from '../../ink-centre'
 const PAD = 106
 const MIN_W = 150
 const MAX_W = 340
-/** An occasion's band (occasions-art/home-occasion.ts occBand): its cartouche's padding, and the least its title is drawn
- *  at, 15 px, so a countdown's long title keeps one line and the next prayer's line its place over the app's bar. */
+/** A low band, an occasion's (occasions-art/home-occasion.ts occBand) or a short screen's (foot.ts BAND_SHORT): its cartouche's
+ *  padding, and the least its title is drawn at, 15 px, so a countdown's long title keeps one line and the next prayer's line its
+ *  place over the app's bar. */
 const LOW_PAD = 56
 const LOW_MIN = 0.72
 /** An occasion's title is set in its cartouche by occ-air.ts: nothing is watched here. */
@@ -35,15 +36,15 @@ export function cartoucheWidth(titleW: number) {
   return Math.max(MIN_W, Math.min(MAX_W, Math.ceil(titleW + PAD)))
 }
 
-export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?: string; testId?: string; tight?: number }) {
+export function TitleBand({ title, id, testId, tight = 0, aired = false }: { title: string; id?: string; testId?: string; tight?: number; aired?: boolean }) {
   const uid = useId().replace(/:/g, '')
   const h = useRef<HTMLHeadingElement | null>(null)
-  // an occasion's band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges
-  // (occasions-art/occ-air.ts sets them in its middle by their ink)
-  const low = import.meta.env.VITE_OCC_LANTERNS === 'on' && tight > 0
+  // a low band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges. `aired`: an
+  // occasion's, whose title occasions-art/occ-air.ts sets in the middle by its ink
+  const low = tight > 0
   const H0 = low ? tight : 50
   // the title centred in its cartouche by its ink (CLAUDE.md §8; ink-frames-rules8.ts): the band's own box watched
-  const ink = useInk(true, low ? OCC_BAND_INK : BAND_INK)
+  const ink = useInk(true, aired ? OCC_BAND_INK : BAND_INK)
   const hRef = useCallback(
     (el: HTMLHeadingElement | null) => {
       h.current = el

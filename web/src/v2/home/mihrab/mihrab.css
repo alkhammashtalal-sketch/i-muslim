@@ -527,6 +527,20 @@
 .mh-page[data-line] .mh-next-main + .mh-next-sunan {
   margin-top: 8px;
 }
+/* on a short screen (foot.ts SHORT) all the foot has leaves that band some points behind the app's bar: the line is lower there,
+ * with six points over it and six under it, and the band as low as an occasion's (BAND_SHORT) */
+@media (max-height: 699.98px) {
+  .mh-page[data-line] .mh-occ {
+    min-height: 30px;
+    padding-block: 3px;
+  }
+  .mh-page[data-line] .mh-qlabel.is-off + .mh-occ {
+    margin-top: -3px;
+  }
+  .mh-page[data-line] .mh-next {
+    margin-top: 4px;
+  }
+}
 /* in the line's place on the day the calendar alone gives to an Eid (home/occasions.ts cardHijri), or under it before Ramadan:
  * no frame, no way on */
 .mh-occ + .mh-occ-note {

@@ -83,6 +83,12 @@ const lines = (page: Page) =>
     const id = (x: string) => `[data-testid=${x}]`
     return { medal: box('.mh-medal-svg')!, label: ink(id('mihrab-kaaba-label'))!, band: box('.mh-next .mh-band-svg > rect')!, frame: box('.mh-next .mh-band-svg [data-frame]')!, title: ink('.mh-next .mh-band-h')!, big: ink(id('occ-big'))!, meaning: ink(id('occ-meaning')), next: ink(id('occ-next'))!, bar: box('.v2-nav')! }
   })
+/** How far the band's title stands from the middle of its cartouche, by its ink, or past its edges; a title on two lines is not read. */
+const titleOff = async (page: Page) => {
+  if (await page.locator('.mh-next .mh-band-h.is-wrap').count()) return 0
+  const { title, frame } = await lines(page)
+  return Math.max(Math.abs(title[0] + title[1] - frame[0] - frame[1]) / 2, title[0] < frame[0] || title[1] > frame[1] ? 99 : 0)
+}
 /** The least room between any ornament drawn, its sway at its widest, and any text's letters or button in its scene. */
 const room = (page: Page, scene: string) =>
   page.evaluate(
@@ -351,13 +357,14 @@ test('no star within ten points of a letter in the mihrab, in the 32 languages',
   }
 })
 
-test('a phone under 700 points high, in the 32 languages: the occasion’s name and its first line over the app’s bar, nothing scrolled; on an ordinary day the next occasion’s line', async ({ page }) => {
-  test.setTimeout(600_000)
-  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
-  await phone(page, [375, 667, 20])
-  const low: string[] = []
-  for (const lang of ALL)
-    for (const when of ['night', 'fitr', 'normal'] as const) {
+// (a test for each day: the three in one run past ten minutes on a slow machine)
+for (const [when, what] of [['night', 'the count under its name over the app’s bar'], ['fitr', 'the greeting under the Eid’s name over the app’s bar'], ['normal', 'on a day with the next occasion’s line, the whole band «الصلاة القادمة» over the app’s bar']] as const)
+  test(`a phone under 700 points high, in the 32 languages, nothing scrolled, ${when}: ${what}`, async ({ page }) => {
+    test.setTimeout(600_000)
+    test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+    await phone(page, [375, 667, 20])
+    const low: string[] = []
+    for (const lang of ALL) {
       await open(page, when, `/?lang=${lang}`)
       await page.waitForSelector(when === 'normal' ? '[data-testid=mihrab-occasion]' : '[data-testid=occ-big]')
       await page.evaluate(() => document.fonts.ready)
@@ -365,16 +372,17 @@ test('a phone under 700 points high, in the 32 languages: the occasion’s name 
       const y = await page.evaluate(() => {
         const box = (q: string) => document.querySelector(q)?.getBoundingClientRect()
         const labels = [...document.querySelectorAll('.mh-path text')].map((t) => t.getBoundingClientRect().bottom)
-        return { pill: box('[data-testid=mihrab-occasion]')?.bottom ?? 0, bar: box('.v2-nav')!.top, label: Math.max(...labels), belt: box('.mh-bandrow')!.top, wide: document.documentElement.scrollWidth > innerWidth }
+        return { band: box('.mh-next .mh-band-svg > rect')!.bottom, bar: box('.v2-nav')!.top, label: Math.max(...labels), belt: box('.mh-bandrow')!.top, wide: document.documentElement.scrollWidth > innerWidth }
       })
-      // the count's or the greeting's letters, or the pill, over the bar; the prayers' names over the belt
-      const last = when === 'normal' ? y.pill : (await lines(page)).big[1]
-      if (last > y.bar + 0.5) low.push(`${lang} ${when} ${Math.round(last - y.bar)}`)
-      expect(y.label, `${lang} ${when} ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.belt)
-      expect(y.wide, `${lang} ${when}`).toBe(false)
+      // the count's or the greeting's letters, or the band under the line, over the bar; the prayers' names over the belt
+      const last = when === 'normal' ? y.band : (await lines(page)).big[1]
+      if (last > y.bar + 0.5) low.push(`${lang} ${Math.round(last - y.bar)}`)
+      if (when === 'normal' && (await titleOff(page)) > 1) low.push(`${lang}: the title off its cartouche’s middle`)
+      expect(y.label, `${lang} ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.belt)
+      expect(y.wide, lang).toBe(false)
     }
-  expect(low).toEqual([])
-})
+    expect(low).toEqual([])
+  })
 
 test('a day with the next occasion’s line, 390 by 844: it stands in the hint’s place, and the next prayer’s line by 720, eight points over the app’s bar, in the 32 languages', async ({ page }) => {
   test.setTimeout(600_000)
@@ -408,6 +416,7 @@ test('a day with the next occasion’s line, 390 by 844: it stands in the hint�
       expect(Math.abs(y.pill[0] - y.medal - 8), at).toBeLessThanOrEqual(1)
       expect(Math.abs(y.band - y.pill[1] - 8), at).toBeLessThanOrEqual(0.6)
       if (y.next > y.bar - 7.2) out.push(`${lang} ${when} ${Math.round(y.next - y.bar + 8)}`)
+      if ((await titleOff(page)) > 1) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
     }
   expect(out).toEqual([])
 })
@@ -605,6 +614,8 @@ test('an Eid’s page in the premium build: each hadith whole in one card with n
     expect(r, `${size} ${lang}`).toEqual({ framed: [], cut: [], wide: false })
     if (!(await page.locator('.ph [data-testid=occ-hangings]').count())) continue
     await expect(page.locator('.ph .oa-hang')).toHaveCount(2)
-    expect(await room(page, '.ph'), `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
+    const air = await room(page, '.ph')
+    expect(air.n, `${size} ${lang}`).toBe(2)
+    expect(air.least, `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
   }
 })
