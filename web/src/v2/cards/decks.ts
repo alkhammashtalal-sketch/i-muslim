@@ -414,15 +414,15 @@ export function dhikrDeck(d: DhikrCard, lang: string): Deck | null {
   const line = lang === 'ar' ? '' : besideLine(d.beside, d.mark)
   const source = hadithNoSource(d.hadith, d.version, lang)
   if (d.words.trim()) {
-    const blocks: Block[] = [
-      { kind: 'quote', text: d.words, lang: 'ar', dir: 'rtl', by: [d.wording, d.grade, d.attribution].filter(Boolean).join(AR_SEP), source: d.composed ? `${source}${sepOf(lang)}${d.composed}` : source, label: d.label, big: true, said: true, joined: true },
-    ]
     // outside Arabic: the dhikr's own meaning in the reader's language; else HadeethEnc's translation of its hadith; else
-    // the page's line that there is none yet, and under it the English edition's where the page shows it
+    // the page's line that there is none yet, on every card of the words under their source, and the English edition's
+    // after them where the page shows it
     const tr = lang === 'ar' || (d.meaning && !d.none) || !d.hadithTr?.text.trim() ? null : d.hadithTr
     const m = lang === 'ar' || tr || !d.meaning?.text.trim() ? null : d.meaning
+    const blocks: Block[] = [
+      { kind: 'quote', text: d.words, lang: 'ar', dir: 'rtl', by: [d.wording, d.grade, d.attribution].filter(Boolean).join(AR_SEP), source: [d.composed ? `${source}${sepOf(lang)}${d.composed}` : source, lang !== 'ar' && !tr && d.none].filter(Boolean).join('\n'), label: d.label, big: true, said: true, joined: true },
+    ]
     if (tr) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: contentDir(tr.lang), by: line && d.beside!.lang === tr.lang ? line : undefined, source, label: L(TOOLS, lang).translationLabel, speech: true })
-    else if (lang !== 'ar' && d.none) blocks.push({ kind: 'explain', title: m ? '' : L(TOOLS, lang).hisnLabel, text: d.none, lang, dir: dirOf(lang) })
     if (m) blocks.push({ kind: 'quote', text: m.text, lang: m.lang, dir: m.dir, by: line && d.beside!.lang === m.lang ? line : undefined, source: m.credit, label: m.label, speech: true })
     if (line && d.beside!.lang !== (tr ?? m)?.lang) blocks.push(besideBlock(d.beside!, line, source))
     sections.push({ id: 'dhikr', label: heading, heading, blocks, tone: 'hadith', href: hadithPath(d.hadith) })
