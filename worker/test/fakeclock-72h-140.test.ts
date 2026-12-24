@@ -605,7 +605,9 @@ class AndroidModel {
       this.missed.push(`${stamp(this.now())} suhoor ${s.day} not rung: at or past Fajr`)
       return
     }
-    this.deliveries.push({ type: 'alarm', kind, day: s.day, due: s.at, at: this.now(), sound: 'suhoor-alarm', shown: this.notif === 'granted', sounded: true, exact: s.exact, id: s.day, fajr: s.fajr, source: 'SuhoorService' })
+    // an inexact alarm may start no service: it rings as a notification (SuhoorNote), which the refused permission silences
+    const granted = this.notif === 'granted'
+    this.deliveries.push({ type: 'alarm', kind, day: s.day, due: s.at, at: this.now(), sound: 'suhoor-alarm', shown: granted, sounded: s.exact || granted, exact: s.exact, id: s.day, fajr: s.fajr, source: s.exact ? 'SuhoorService' : 'SuhoorNote' })
     this.lastRing = this.now() // SuhoorStore.noteRing
     this.ringing = { at: this.now(), day: s.day, fajr: s.fajr, kind }
     // SuhoorService: the days set again on its own thread

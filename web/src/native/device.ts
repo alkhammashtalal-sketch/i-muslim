@@ -5,7 +5,7 @@
 import { LocalNotifications } from '@capacitor/local-notifications'
 import type { Lang } from '../../../shared/api'
 import { savedPlace, type Place } from '../daily/location'
-import type { AsrSchool, Method } from '../daily/prayer'
+import { ymdIn, type AsrSchool, type Method } from '../daily/prayer'
 import { pushMessage } from '../daily/notify-text'
 import { isLang } from '../i18n'
 import { loadPushPrefs, savePushPrefs, type PushPrefs } from '../v2/daily/push'
@@ -38,6 +38,7 @@ import { suhoorSide, SuhoorAlarm } from './suhoor-device'
 import { loadSuhoorPrefs, saveSuhoorPrefs, suhoorActive, type SuhoorPrefs } from './suhoor'
 import { loadMyEvents, saveMyEvents, type MyEvents } from './my-calendar'
 import { loadMosquePrefs } from '../daily/saved-mosques'
+import { tapUrl } from './iftar-tap'
 
 /** «أذكار الصباح» / «أذكار المساء» (the widgets' own words), each opening its page. */
 export const adhkarTexts = (lang: string): AdhkarTexts => {
@@ -292,32 +293,34 @@ export async function applySuhoor(next: SuhoorPrefs, lang: string): Promise<Appl
   let alarmDenied = false
   const r = await queue.tap(async () => {
     try {
-      const was = loadSuhoorPrefs()
-      if (suhoorActive(next) && !suhoorActive(was)) {
-        if (!savedPlace()) return 'no_place'
+      let comes = true
+      if (suhoorActive(next)) {
+        const turnedOn = !suhoorActive(loadSuhoorPrefs())
+        if (turnedOn && !savedPlace()) return 'no_place'
         let perm = (await LocalNotifications.checkPermissions()).display
-        if (perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+        if (turnedOn && perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+        let alarm = false
         if (platform() === 'ios') {
           const a = await SuhoorAlarm.available().catch(() => null)
-          if (a?.supported && a.auth === 'notDetermined') {
-            const r = await SuhoorAlarm.enable({ on: true, sound: next.sound, title: '', stop: '', snooze: '', channel: '', slots: [] }).catch(() => null)
-            alarmDenied = r?.error === 'denied'
-          } else alarmDenied = !!a?.supported && a.auth === 'denied'
+          // asked once, from a tap: on a phone restored from a copy it is on already and was never asked
+          const r = a?.supported && a.auth === 'notDetermined' ? await SuhoorAlarm.enable({ on: true, sound: next.sound, title: '', stop: '', snooze: '', channel: '', slots: [] }).catch(() => null) : null
+          alarm = r ? r.ok : !!a?.supported && a.auth === 'authorized'
+          alarmDenied = r ? r.error === 'denied' : !!a?.supported && a.auth === 'denied'
         }
-        if (perm !== 'granted' && (platform() !== 'ios' || alarmDenied)) {
-          saveSuhoorPrefs(next)
-          return 'denied'
-        }
+        // before iOS 26 too, the notifications refused leave nothing to come
+        comes = perm === 'granted' || alarm
       }
       saveSuhoorPrefs(next)
+      // Planned whatever was answered: Android's alarm is set even with its notification refused, at once and not at the
+      // next open, and what is allowed later finds its days there.
       const ctx = await ctxOf(savedPlace(), lang)
       await reschedule(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx), await goalSide(lang).catch(() => undefined))
-      return 'ok'
+      return comes ? 'ok' : 'denied'
     } catch {
       return 'error'
     }
   })
-  // AlarmKit refused: it comes as a notification, and the row says so (suhoorHintOld's line).
+  // AlarmKit refused: it comes as a notification. The screens say so from what the phone answers (suhoor-way.ts).
   return r === 'ok' && alarmDenied ? 'alarm_denied' : r
 }
 
@@ -351,12 +354,17 @@ export async function applyAdhanPrefs(next: AdhanPrefs, lang: string, ask = fals
   return { alarm: full.length > 0 && full.every((p) => caps.alarm[p]), denied }
 }
 
-/** Where a tapped alert leads (the url pushMessage gave it: the prayer times, or the reader for the portion). */
+/** Where a tapped alert leads (the url pushMessage gave it: the prayer times, or the reader for the portion; on a day of
+ *  Ramadan the Maghrib adhan's leads to «عند الإفطار», iftar-tap.ts). */
 export function onAlertTap(go: (path: string) => void) {
   const h = LocalNotifications.addListener('localNotificationActionPerformed', (a) => {
     const extra = a.notification.extra as { url?: unknown; kind?: unknown } | undefined
     const url = extra?.url
-    if (typeof url === 'string' && url.startsWith('/')) go(url)
+    if (typeof url === 'string' && url.startsWith('/')) {
+      const server = lastServerHijri()
+      const tz = savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
+      go(tapUrl(url, extra?.kind, ymdIn(new Date(), tz), totalOffset(loadHijriOffset(), server.offset), server.occasions))
+    }
     // «الأذان كاملًا» where no alarm rings it (add-on 0072-add248 §2.2): the tap plays it inside the app (adhan-try.ts).
     if (platform() === 'ios') {
       const at = (a.notification.schedule as { at?: unknown } | undefined)?.at

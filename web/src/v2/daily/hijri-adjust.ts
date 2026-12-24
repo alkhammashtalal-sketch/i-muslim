@@ -1,6 +1,6 @@
 // «ضبط التاريخ الهجري» (Ramadan 1.4.0; relay/w1/0072-review-queue/r140/spec.md §5): the one model behind the
-// calendar's sheet and the Settings row that opens the same sheet (the row itself comes with the settings' screen,
-// after its board's approval; Q8 settled: ±2 by one day, Talal 12 Dec 18:00 on recs-1212 no. 13). One store, `muslim.hijri.offset.v1`
+// calendar's sheet and the Settings row that opens the same sheet (both drawn by HijriAdjust.tsx; Q8 settled: ±2 by
+// one day, Talal 12 Dec 18:00 on recs-1212 no. 13). One store, `muslim.hijri.offset.v1`
 // (store.ts loadHijriOffset/saveHijriOffset), never a second copy: saving it tells the widgets and the alerts
 // («muslim:hijri», NativeDevice.tsx), so the suhoor's days (suhoor.ts) and the Ramadan page move with it.
 // Pure: worker/test/hijri-adjust-148.test.ts.

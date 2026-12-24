@@ -32,7 +32,7 @@ const WORDS = {
   en: /widget|Fajr alarm|Lock Screen|Siri|Open Shortcuts|in Shortcuts|New Automation|App icon|app’s icon|iCloud|Open it by itself|Open them automatically/i,
 }
 /** The sections and buttons of the six (their data-testid in web/src). */
-const IDS = ['alert-settings', 'alarm-settings', 'app-icon-settings', 'backup-settings', 'lock-countdown', 'lock-countdown-btn', 'tasbih-lock', 'tasbih-lock-start', 'ramadan-lock', 'mawaqif-auto', 'way-voice', 'open-shortcuts']
+const IDS = ['alert-settings', 'alarm-settings', 'app-icon-settings', 'backup-settings', 'lock-countdown', 'lock-countdown-btn', 'tasbih-lock', 'tasbih-lock-start', 'ramadan-lock', 'mawaqif-auto', 'way-voice', 'open-shortcuts', 'suhoor-settings', 'ramadan-suhoor']
 
 /** The app's server for this build's API (a vite preview has none): reads only, never the frozen live link. */
 const API = 'https://i-muslim-next.alkhammashtalal.workers.dev'
@@ -60,6 +60,7 @@ async function asIosApp(page: Page) {
       AlertSounds: { status: { ready: {} }, prepare: { ok: true }, channels: { ready: {} } },
       TasbihSession: { available: { supported: true, enabled: true }, active: { active: false } },
       FajrAlarm: { available: { supported: true, auth: 'notDetermined', on: false, scheduled: 0 } },
+      SuhoorAlarm: { available: { supported: true, auth: 'notDetermined' } },
       PrayerCountdown: { available: { supported: true, enabled: true, active: false, fasting: false } },
       FastingCountdown: { available: { supported: true, enabled: true }, active: { active: false } },
       AppIcon: { get: { supported: true, name: null } },
@@ -168,12 +169,12 @@ for (const lang of ['ar', 'en'] as const) {
 test.describe('in the iPhone app (Capacitor «ios», plugins answered here): all of them still there', () => {
   // the app shows the welcome page on every launch on its home (add-on 0072-add62 §1): «ابدأ» pressed, as the reader does
   test.beforeEach(({ page }) => pastWelcome(page))
-  test('the settings: «التنبيهات», «منبّه الفجر», «أيقونة التطبيق», «بياناتك»', async ({ page }) => {
+  test('the settings: «التنبيهات», «منبّه الفجر», «منبّه السحور», «أيقونة التطبيق», «بياناتك»', async ({ page }) => {
     await asIosApp(page)
     await setup(page)
     await page.goto('/?lang=ar')
     await openSettings(page, 'ar')
-    for (const id of ['alert-settings', 'alarm-settings', 'app-icon-settings', 'backup-settings']) await expect(page.getByTestId(id), id).toBeAttached()
+    for (const id of ['alert-settings', 'alarm-settings', 'suhoor-settings', 'app-icon-settings', 'backup-settings']) await expect(page.getByTestId(id), id).toBeAttached()
   })
 
   test('the Lock Screen: the prayer times, Ramadan and the tasbih', async ({ page }) => {
@@ -183,6 +184,7 @@ test.describe('in the iPhone app (Capacitor «ios», plugins answered here): all
     await expect(page.getByTestId('lock-countdown-btn')).toHaveText('اعرض العدّ على شاشة القفل')
     await page.goto('/today/ramadan?lang=ar')
     await expect(page.getByTestId('ramadan-lock')).toBeVisible()
+    await expect(page.getByTestId('ramadan-suhoor')).toBeVisible()
     await page.goto('/today/tasbih?lang=ar')
     await expect(page.getByTestId('tasbih-lock')).toBeVisible()
   })
