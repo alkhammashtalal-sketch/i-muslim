@@ -11,7 +11,7 @@ export type MonthImageInput = {
   title: string
   hijri: string
   placeLine: string
-  /** The column heads, in reading order: date, Hijri, then the six. */
+  /** The column heads, in reading order: date, Hijri, then the six; two lines where one is parted by a line break. */
   heads: string[]
   /** Each day's cells in the same order. */
   rows: string[][]
@@ -116,8 +116,12 @@ export async function drawMonthImage(input: MonthImageInput): Promise<HTMLCanvas
   const headH = ROW * 1.3
   ctx.fillStyle = C.gold
   input.heads.forEach((h, i) => {
-    fit(ctx, h, 600, 26, widths[i] - 10)
-    ctx.fillText(h, centres[i], HEAD_Y + headH / 2)
+    const [a, b] = h.split('\n')
+    fit(ctx, a, 600, 26, widths[i] - 10)
+    ctx.fillText(a, centres[i], HEAD_Y + headH / 2 - (b ? 13 : 0))
+    if (!b) return
+    fit(ctx, b, 500, 21, widths[i] - 8)
+    ctx.fillText(b, centres[i], HEAD_Y + headH / 2 + 16)
   })
   ctx.strokeStyle = C.line
   ctx.lineWidth = 2

@@ -9,11 +9,13 @@
 //   - the fasting adhkar and Ibn Baz's fatwa 11916, the page's own components, unchanged.
 import { lazy, Suspense, useState } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
-import { fill, gregorianText, num, timeOf } from '../../daily/format'
+import { clockText, fill, gregorianText, num, timeOf } from '../../daily/format'
 import { daysText } from '../../daily/ramadan/days-text'
 import { hoursMinutes } from '../../daily/ramadan/ramadan-model'
 import { dateLong, Fatwa11916, numLocale, TodayInRamadan, type RamadanView } from '../../daily/ramadan/RamadanPage'
 import { RamadanParts } from '../../daily/ramadan/parts/RamadanParts'
+import { useNarrow } from '../../daily/ramadan/narrow'
+import { SendTimetable } from '../../daily/ramadan/SendTimetable'
 import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
 import { TODAY } from '../../daily/strings-today'
 import { courtLine } from '../../daily/court-line'
@@ -48,8 +50,9 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
   const [fadeKey, setFadeKey] = useState(0)
   const state = v.state
   const y = state ? num(state.ramadan.year, lang) : ''
-  // the page's own times with «ص/م» (the spec drops them in the month's table only)
-  const t = (d: Date) => timeOf(d, lang, v.tz)
+  const [table, narrow] = useNarrow(!all && !!v.rows, lang)
+  // the page's own times with «ص/م» (the spec drops them in the month's table only), but in the narrow table
+  const t = (d: Date) => (narrow ? clockText : timeOf)(d, lang, v.tz)
   const pick = (on: boolean) => {
     if (on === all) return
     setAll(on)
@@ -118,14 +121,16 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
                     <h2 id="tp-rm-h" className="sr-only">
                       {R.tableTitle}
                     </h2>
-                    <div key={fadeKey} className={`tp-scroll${fadeKey ? ' tp-fade' : ''}`} tabIndex={0} role="region" aria-labelledby="tp-rm-h">
+                    <div key={fadeKey} ref={table} className={`tp-scroll${fadeKey ? ' tp-fade' : ''}`} tabIndex={0} role="region" aria-labelledby="tp-rm-h">
                       <table className="tp-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'}>
                         <thead>
                           <tr>
                             <th scope="col">{R.colDay}</th>
-                            <th scope="col" className="tp-dd">
-                              {R.colDate}
-                            </th>
+                            {!narrow && (
+                              <th scope="col" className="tp-dd">
+                                {R.colDate}
+                              </th>
+                            )}
                             {all ? (
                               <>
                                 <th scope="col">
@@ -165,11 +170,15 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
                               <tr key={r.n} className={`${on ? 'is-today' : ''}${friday ? ' is-friday' : ''}`.trim() || undefined} aria-current={on ? 'date' : undefined} data-n={r.n}>
                                 <th scope="row">
                                   <span className="tp-rn">{num(r.n, lang)}</span>
+                                  {/* where the table is wider than the phone: the date under the day (narrow.ts) */}
+                                  {narrow && <span className="rm-under">{dateOf(r.day)}</span>}
                                 </th>
-                                <td className="tp-dd">
-                                  <b>{weekday(r.day)}</b>
-                                  <i>{dateOf(r.day)}</i>
-                                </td>
+                                {!narrow && (
+                                  <td className="tp-dd">
+                                    <b>{weekday(r.day)}</b>
+                                    <i>{dateOf(r.day)}</i>
+                                  </td>
+                                )}
                                 {all ? (
                                   <>
                                     <td className="tp-rs" data-k="fajr">{t(r.fajr)}</td>
@@ -201,6 +210,9 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
                     </div>
                   </section>
                   <p className="tp-rnote">{R.tableNote}</p>
+                  <p className="tp-rsend">
+                    <SendTimetable rows={v.rows} year={state.ramadan.year} placeLine={`${v.placeName ? `${v.placeName} · ` : ''}${v.methodLine}`} lang={lang} tz={v.tz} className="tp-btn" />
+                  </p>
                 </>
               )
             )}

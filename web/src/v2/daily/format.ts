@@ -14,6 +14,15 @@ const loc = (lang: Lang) => numberLocale(lang)
  *  in a language not written in them (timeOptions, add-on 0072-add160 §أ10). */
 export const timeOf = (d: Date, lang: Lang, timeZone: string) => new Intl.DateTimeFormat(loc(lang), { timeZone, ...timeOptions(loc(lang)) }).format(d)
 
+/** An hour without its «ص/م», where the head of its column or the prayer's name says which: «٥:٠٨». */
+export const clockText = (d: Date, lang: Lang, timeZone: string) =>
+  new Intl.DateTimeFormat(loc(lang), { timeZone, ...timeOptions(loc(lang)) })
+    .formatToParts(d)
+    .filter((p) => p.type !== 'dayPeriod')
+    .map((p) => p.value)
+    .join('')
+    .trim()
+
 /** A number in the interface language's digits. */
 export const num = (n: number, lang: Lang, digits = 0) =>
   new Intl.NumberFormat(loc(lang), { maximumFractionDigits: digits, useGrouping: false }).format(n)
@@ -42,6 +51,9 @@ export function duration(ms: number, lang: Lang, st: { hours: Plural; minutes: P
   if (!minutes) return plural(st.hours, hours, lang)
   return fill(st.hm, { h: plural(st.hours, hours, lang), m: plural(st.minutes, minutes, lang) })
 }
+
+/** A text whose numbers never part from the word after them at a line's end: «٧ ساعات» / «و٤٧ دقيقة». */
+export const unparted = (s: string) => s.replace(/(\p{Nd}) (?=\p{L})/gu, '$1\u00a0')
 
 /** A distance: metres under 1 km (rounded to 10), else km with one decimal. */
 export const distanceText = (m: number, lang: Lang) =>

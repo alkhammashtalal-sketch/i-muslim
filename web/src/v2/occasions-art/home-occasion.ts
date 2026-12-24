@@ -8,8 +8,9 @@ import type { Lang } from '../../../../shared/api'
 import type { Place } from '../../daily/location'
 import { ymdIn } from '../../daily/prayer'
 import { useOccasionOffset } from '../../occasions/occasion-store'
-import { duration } from '../daily/format'
+import { unparted } from '../daily/format'
 import { countdownAt, ramadanOf } from '../daily/ramadan/ramadan-model'
+import { timeLeft } from '../daily/ramadan/parts/text'
 import { RAMADAN } from '../daily/ramadan/strings-ramadan'
 import { prayerOptions, type PrayerPrefs } from '../daily/store'
 import { TODAY } from '../daily/strings-today'
@@ -51,5 +52,5 @@ export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Plac
   const c = place && month ? countdownAt(place, now, month.days, prayerOptions(prefs)) : null
   if (!c) return null
   const R = RAMADAN[lang]
-  return { title: c.kind === 'iftar' ? R.leftIftar : R.leftFajr, big: duration(c.at.getTime() - now.getTime(), lang, TODAY[lang]), greeting: false }
+  return { title: c.kind === 'iftar' ? R.leftIftar : R.leftFajr, big: unparted(timeLeft(c.at.getTime() - now.getTime(), lang, TODAY[lang])), greeting: false }
 }

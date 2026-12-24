@@ -13,12 +13,14 @@ import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from '
 import { IconChevronBack } from '../../components/Icons'
 import { langMeta, useI18n } from '../../i18n'
 import { useDaySky } from '../daily/day-clock'
-import { fill, gregorianText, num, timeOf } from '../daily/format'
+import { clockText, fill, gregorianText, num, timeOf, unparted } from '../daily/format'
 import { daysText } from '../daily/ramadan/days-text'
 import { hoursMinutes } from '../daily/ramadan/ramadan-model'
 import { dateLong, Fatwa11916, LockCountdown, numLocale, type RamadanView } from '../daily/ramadan/RamadanPage'
 import { RamadanParts } from '../daily/ramadan/parts/RamadanParts'
 import { timeLeft } from '../daily/ramadan/parts/text'
+import { useNarrow } from '../daily/ramadan/narrow'
+import { SendTimetable } from '../daily/ramadan/SendTimetable'
 import { RAMADAN } from '../daily/ramadan/strings-ramadan'
 import { goBack } from '../daily/Screen'
 import { TODAY } from '../daily/strings-today'
@@ -41,7 +43,31 @@ const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(
  *  its foot (the arc, the two times, the hills) goes down with it, so no text ever comes over another. */
 const W = 342
 const H = 318
-const archOf = (h: number) => new Arch(W / 2, 122, 166, 7, h - 0.8, 6, 4.8).cuspedD(false)
+const archOf = (h: number) => shouldered(new Arch(W / 2, 122, 166, 7, h - 0.8, 6, 4.8).cuspedD(false))
+/** The arch with its two lower lobes ending along the walls, as on the board: as geo.ts draws them they met the walls at an
+ *  angle (the council, 24 December, item 19). From ten units down the wall a curve leaves it straight up and takes the lobe's
+ *  own direction where the next begins. */
+function shouldered(d: string): string {
+  const n = (d.match(/-?\d+(?:\.\d+)?/g) ?? []).map(Number)
+  type P = readonly [number, number]
+  const at = (i: number): P => [n[i], n[i + 1]]
+  const end = n.length - 2
+  const side = (wall: P, mid: P, to: P): P[] => {
+    const a: P = [wall[0], wall[1] + 10]
+    const b: P = [a[0], a[1] - 52]
+    const c: P = [to[0] + (mid[0] - to[0]) * 0.62, to[1] + (mid[1] - to[1]) * 0.62]
+    return Array.from({ length: 25 }, (_, i) => {
+      const t = i / 24
+      const u = 1 - t
+      return [0, 1].map((k) => u ** 3 * a[k] + 3 * u * u * t * b[k] + 3 * u * t * t * c[k] + t ** 3 * to[k]) as unknown as P
+    })
+  }
+  const line = (p: readonly P[]) => p.map(([x, y]) => `L${x.toFixed(2)} ${y.toFixed(2)}`).join(' ')
+  const left = side(at(2), at(4), at(6))
+  const right = side(at(end - 2), at(end - 4), at(end - 6)).reverse()
+  const lobes = Array.from({ length: (end - 8 - 8) / 4 }, (_, i) => `Q${n.slice(8 + i * 4, 12 + i * 4).join(' ')}`).join(' ')
+  return `M${n[0]} ${n[1]} ${line(left)} ${lobes} ${line(right)} L${n[end]} ${n[end + 1]}`
+}
 const EDGE = edgeAt(archOf(H))
 /** The two lanterns, at the board's place on each side. */
 const LAMPS: Pairs = { inner: { art: SETS.ramadan.inner, x: [44, W - 44], top: [EDGE(44), EDGE(W - 44)], bottom: 152 }, outer: null }
@@ -116,7 +142,7 @@ function Mihrab({ v }: { v: RamadanView }) {
   // the lead and the large line: the page's own words for where the month is
   const [lead, big] =
     c != null
-      ? [fast ? R.leftIftar : R.leftFajr, timeLeft(c.at.getTime() - v.now.getTime(), lang, s)]
+      ? [fast ? R.leftIftar : R.leftFajr, unparted(timeLeft(c.at.getTime() - v.now.getTime(), lang, s))]
       : state.phase === 'ramadan'
         ? ['', fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })]
         : state.phase === 'off'
@@ -189,7 +215,8 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
   const night = lightOf(useDaySky().state) === 'night'
   const [all, setAll] = useState(false)
   const state = v.state
-  const t = (d: Date) => timeOf(d, lang, v.tz)
+  const [table, narrow] = useNarrow(!all && !!v.rows, lang)
+  const t = (d: Date) => (narrow ? clockText : timeOf)(d, lang, v.tz)
   const fast = v.rows?.[(state?.dayN ?? 1) - 1]?.fastMs ?? null
   const cols = useMemo(() => (all ? (['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const) : (['fajr', 'maghrib', 'isha'] as const)), [all])
   const sub = { fajr: R.fajrSub, maghrib: s.iftar } as Record<string, string>
@@ -254,12 +281,12 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                       </button>
                     ))}
                   </div>
-                  <div className="rm-scroll" tabIndex={0} role="region" aria-labelledby="rm-table-h">
+                  <div ref={table} className="rm-scroll" tabIndex={0} role="region" aria-labelledby="rm-table-h">
                     <table className="rm-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'}>
                       <thead>
                         <tr>
                           <th scope="col">{R.colDay}</th>
-                          <th scope="col">{R.colDate}</th>
+                          {!narrow && <th scope="col">{R.colDate}</th>}
                           {cols.map((k) => (
                             <th key={k} scope="col">
                               {s.prayers[k]}
@@ -275,12 +302,18 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                           const friday = civilNoon(r.day).getUTCDay() === 5
                           return (
                             <tr key={r.n} className={`${today ? 'is-today' : ''}${friday ? ' is-friday' : ''}`.trim() || undefined} aria-current={today ? 'date' : undefined} data-n={r.n}>
-                              <th scope="row">{num(r.n, lang)}</th>
+                              <th scope="row">
+                                {num(r.n, lang)}
+                                {/* where the table is wider than the phone: the date under the day (daily/ramadan/narrow.ts) */}
+                                {narrow && <span className="rm-under">{gregorianText(civilNoon(r.day), lang, { day: 'numeric', month: 'short' }, 'UTC')}</span>}
+                              </th>
                               {/* the day's name over its date, as in the premium table; Friday's in its own colour */}
-                              <td className="rmh-dd">
-                                <b>{gregorianText(civilNoon(r.day), lang, { weekday: 'short' }, 'UTC')}</b>
-                                <i>{gregorianText(civilNoon(r.day), lang, { day: 'numeric', month: 'short' }, 'UTC')}</i>
-                              </td>
+                              {!narrow && (
+                                <td className="rmh-dd">
+                                  <b>{gregorianText(civilNoon(r.day), lang, { weekday: 'short' }, 'UTC')}</b>
+                                  <i>{gregorianText(civilNoon(r.day), lang, { day: 'numeric', month: 'short' }, 'UTC')}</i>
+                                </td>
+                              )}
                               {cols.map((k) => (
                                 <td key={k} className={k === 'fajr' || k === 'maghrib' ? 'rm-strong' : undefined}>
                                   {t(r[k])}
@@ -294,6 +327,9 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                     </table>
                   </div>
                   <p className="dt-note">{R.tableNote}</p>
+                  <p className="rmh-send">
+                    <SendTimetable rows={v.rows} year={state.ramadan.year} placeLine={`${v.placeName ? `${v.placeName} · ` : ''}${v.methodLine}`} lang={lang} tz={v.tz} className="dt-btn" />
+                  </p>
                 </section>
               )
             )}

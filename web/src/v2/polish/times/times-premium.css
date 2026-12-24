@@ -807,6 +807,16 @@
 }
 .tp-rtx .rm-count {
   margin-top: 6px;
+  /* the count in the design's own lapis, by day and by night (the council, 24 December, item 19) */
+  background: #17315f;
+  color: #f6efdc;
+}
+.tp-rtx .rm-count .rm-count-left {
+  color: #fbf5e6;
+}
+.tp-rsend {
+  margin: 4px 0 16px;
+  text-align: center;
 }
 .tp-court {
   position: relative;

@@ -24,6 +24,7 @@ import { ramadanPageOf } from '../../occasions-art/ramadan-page'
 import { RAMADAN } from './strings-ramadan'
 import { RamadanParts, type PartsInput } from './parts/RamadanParts'
 import { timeLeft } from './parts/text'
+import { SendTimetable } from './SendTimetable'
 import './ramadan.css'
 import { daysText, RAMADAN_PATH } from './days-text'
 
@@ -96,6 +97,7 @@ export function RamadanPage() {
   const y = state ? num(state.ramadan.year, lang) : ''
 
   const parts: PartsInput = { state, place, now, offset, opts }
+  const placeLine = `${placeName ? `${placeName} · ` : ''}${fill(s.methodLine, { m: s.methods[prefs.method] })}`
   // the row shaded in the month's table: the day whose Fajr or Maghrib is counted to (after Maghrib, tomorrow's)
   const row = countdown ? ymdIn(countdown.at, tz) : today
 
@@ -239,6 +241,9 @@ export function RamadanPage() {
                   </table>
                 </div>
                 <p className="dt-note">{R.tableNote}</p>
+                <div className="dt-btn-row">
+                  <SendTimetable rows={rows} year={state.ramadan.year} placeLine={placeLine} lang={lang} tz={tz} className="dt-btn" />
+                </div>
               </section>
             )
           )}

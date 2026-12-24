@@ -263,6 +263,10 @@
 .rmh-place {
   text-align: center;
 }
+.rmh-send {
+  margin: 12px 0 0;
+  text-align: center;
+}
 /* the month's times */
 .rmh-seg {
   display: grid;

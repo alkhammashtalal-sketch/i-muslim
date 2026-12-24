@@ -108,3 +108,11 @@
   color: var(--text);
   cursor: pointer;
 }
+/* the date under the day's number, where the table is wider than the phone (narrow.ts) */
+.rm-under {
+  display: block;
+  font-weight: 400;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
