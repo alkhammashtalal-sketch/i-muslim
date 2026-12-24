@@ -70,8 +70,9 @@ export const InkRing = ({ children, size }: { children: ReactNode; size?: string
  *  evidence): into every `of` under this box, whenever it comes, and into nothing else, so a translation beside it stays
  *  outside. The frame has a place of its own in the text's box (a span React does not know, put back if the text is written
  *  again), and the text's room is written in kit.css (`.ik-framed`), before the page is painted, so its words stand where
- *  they are with or without the picture. */
-export function InkFramed({ of, className, children }: { of: string; className?: string; children: ReactNode }) {
+ *  they are with or without the picture. `full`: the page's one text, in the frame and the room of <InkFrame>, not the small
+ *  one of a list's. */
+export function InkFramed({ of, full = false, className, children }: { of: string; full?: boolean; className?: string; children: ReactNode }) {
   const root = useRef<HTMLDivElement>(null)
   const [places, setPlaces] = useState<Element[]>([])
   useLayoutEffect(() => {
@@ -82,6 +83,7 @@ export function InkFramed({ of, className, children }: { of: string; className?:
         const had = [...b.children].find((c) => c.classList.contains('ik-framed-art'))
         if (had) return had
         b.classList.add('ik-framed')
+        if (full) b.classList.add('is-full')
         const place = document.createElement('span')
         place.className = 'ik-framed-art'
         b.prepend(place)
@@ -93,11 +95,11 @@ export function InkFramed({ of, className, children }: { of: string; className?:
     const mo = new MutationObserver(look)
     mo.observe(el, { childList: true, subtree: true })
     return () => mo.disconnect()
-  }, [of])
+  }, [of, full])
   return (
     <div ref={root} className={className}>
       {children}
-      {places.map((b, i) => createPortal(<TextFrame small />, b, String(i)))}
+      {places.map((b, i) => createPortal(<TextFrame small={!full} />, b, String(i)))}
     </div>
   )
 }

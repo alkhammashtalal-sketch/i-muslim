@@ -1,0 +1,373 @@
+/* «الحديث» in «حبر» (all-pages-1224/screens/hadith.png; models_emi.py): the page's own elements (v2/hadith/hadith.css,
+ * understand.css) dressed under `.hdi`, read with this page alone. Nothing round a part; a hairline and a small star part it from
+ * the one before, and only the hadith's own words are in the frame. */
+.hdi .hd-main {
+  display: block;
+}
+.hdi .hd-part,
+.hdi .hd-quiz,
+.hdi .hd-quiz.is-folded {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.hdi .hd-part-h {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 30px 0 8px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+/* the page's name is this part's: heard, not written twice */
+.hdi #hd-text > .hd-part-h {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.hdi .hd-part-sub {
+  margin: 20px 0 4px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.hdi .hd-status {
+  margin: 40px 0 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.hdi .hd-copied {
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+/* ---------- The hadith: its chain, its words, its grade, its source ---------- */
+.hdi #hd-text {
+  display: flex;
+  flex-direction: column;
+}
+.hdi .hd-frame {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.hdi .hd-intro {
+  margin: 14px 0 0;
+  font-family: var(--font-text);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.95;
+  text-align: justify;
+}
+.hdi .hd-text {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+}
+/* a weak hadith: its own warning line round it, its grade before it */
+.hdi .hd-frame.is-weak {
+  margin-top: 14px;
+  padding: 16px 18px 14px;
+  border: 1px solid var(--warn);
+  border-radius: 18px;
+}
+.hdi .hd-frame.is-weak > .hd-intro {
+  margin: 0 0 6px;
+}
+.hdi .hd-frame.is-weak > .hd-text {
+  font-weight: 400;
+}
+.hdi .hd-tr {
+  margin-top: 14px;
+}
+.hdi .hd-tr .hd-part-sub {
+  margin: 0 0 4px;
+  color: var(--gold-dark);
+}
+.hdi .hd-tr-text {
+  line-height: 1.8;
+}
+.hdi .hd-grade-line {
+  justify-content: center;
+  margin: 14px 0 0;
+  text-align: center;
+}
+.hdi .hd-grade-line.is-first {
+  margin: 14px 0 0;
+}
+.hdi .hd-weak-note {
+  margin: 4px 0 0;
+  text-align: center;
+  text-wrap: balance;
+  line-height: 1.7;
+}
+.hdi .grade-badge {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text);
+}
+.hdi .grade-icon {
+  display: none;
+}
+.hdi .grade-badge.is-weak {
+  color: var(--warn);
+}
+.hdi .grade-badge.is-weak > .grade-icon {
+  display: grid;
+}
+.hdi .hd-row {
+  padding: 11px 0;
+  border-top: 1px solid var(--hair);
+}
+.hdi .hd-grade-line + .hd-row {
+  margin-top: 16px;
+}
+.hdi .hd-row-k {
+  font-size: 0.8125rem;
+  line-height: 1.85;
+}
+.hdi .hd-row-v {
+  line-height: 1.7;
+}
+/* the source, then «شارك كبطاقة», as the board */
+.hdi .hd-source {
+  justify-content: center;
+  margin: 0;
+  border: 0;
+  text-align: center;
+}
+.hdi .hd-row ~ .hd-source {
+  border-top: 1px solid var(--hair);
+}
+.hdi .hd-source-icon {
+  display: none;
+}
+.hdi .hd-source-text {
+  flex: 0 1 auto;
+}
+.hdi .hd-source-name {
+  font-weight: 400;
+  color: var(--muted);
+}
+.hdi .hd-source-chev {
+  color: var(--muted);
+}
+/* it opens: its arrow the way the reading goes */
+[dir='rtl'] .hdi .hd-source-chev > svg {
+  transform: scaleX(-1);
+}
+.hdi .cd-make-row {
+  display: flex;
+  order: 1;
+  justify-content: center;
+  margin: 6px 0 0;
+}
+.hdi .cd-make {
+  position: relative;
+  min-height: 42px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.hdi .cd-make::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+
+/* ---------- What opens more of a text ---------- */
+.hdi .hd-fold {
+  justify-content: center;
+  gap: 6px;
+  min-height: 44px;
+  margin: 2px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+/* ---------- The explanation, the benefits, the words ---------- */
+.hdi .hd-ex {
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.hdi .hd-ex[dir='rtl'],
+.hdi .hd-hints[dir='rtl'] li,
+.hdi .hd-benefit-list[dir='rtl'] li {
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.65;
+}
+.hdi .hd-hints {
+  gap: 8px;
+}
+.hdi .hd-num {
+  width: auto;
+  min-width: 14px;
+  height: auto;
+  background: transparent;
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: inherit;
+  color: var(--gold-dark);
+}
+.hdi .hd-hints li {
+  align-items: baseline;
+}
+.hdi .hd-words {
+  margin: 0;
+}
+.hdi .hd-words dt {
+  color: var(--gold-dark);
+  font-weight: 500;
+}
+.hdi .hd-m2 {
+  border-top: 1px solid var(--hair);
+}
+
+/* ---------- The hadiths on the same matter: whole, never cut ---------- */
+.hdi .hd-same {
+  margin: 0;
+  border-top: 1px solid var(--hair);
+}
+.hdi .hd-same li {
+  border-bottom: 1px solid var(--hair);
+}
+.hdi .hd-same li + li {
+  border-top: 0;
+}
+.hdi .hd-same a {
+  padding: 14px 0;
+}
+.hdi .hd-same-text,
+.hdi .hd-same-tr {
+  display: block;
+  overflow: visible;
+}
+.hdi .hd-untr {
+  margin: 0;
+}
+
+/* ---------- «تأكد من فهمك»: each choice a row between hairlines, the one chosen by its mark ---------- */
+.hdi .hd-quiz-head {
+  margin: 30px 0 0;
+}
+.hdi .hd-quiz-h {
+  gap: 10px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.hdi .hd-quiz-icon > svg {
+  width: 17px;
+  height: 17px;
+}
+.hdi .hd-quiz-q {
+  margin: 8px 0 10px;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+[dir='ltr'] .hdi .hd-quiz-q {
+  font-family: var(--font-ui);
+  font-size: 1.0625rem;
+}
+.hdi .hd-quiz-opts {
+  gap: 0;
+  border-top: 1px solid var(--hair);
+}
+.hdi .hd-opt,
+.hdi .hd-opt.is-selected,
+.hdi .hd-opt.is-right,
+.hdi .hd-opt.is-wrong {
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.hdi .hd-opt-btn,
+.hdi .hd-opt.is-selected .hd-opt-btn,
+.hdi .hd-opt.is-right .hd-opt-btn,
+.hdi .hd-opt.is-wrong .hd-opt-btn {
+  padding: 13px 0;
+  border-radius: 0;
+}
+.hdi .hd-opt.is-right .hd-opt-btn,
+.hdi .hd-opt.is-wrong .hd-opt-btn {
+  padding-bottom: 4px;
+}
+.hdi .hd-opt.is-right .hd-opt-text {
+  font-weight: 500;
+}
+.hdi .hd-opt-note {
+  padding-inline: 36px 0;
+}
+.hdi .hd-quiz-primary {
+  min-height: 50px;
+}
+.hdi .hd-quiz-primary:disabled {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+  opacity: 1;
+}
+.hdi .hd-quiz-secondary {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  font-size: 0.90625rem;
+}
+.hdi .hd-quiz-reopen {
+  min-height: 56px;
+  padding: 0;
+  border-radius: 0;
+  font-weight: 500;
+}
+.hdi .hd-benefits .hd-fold {
+  margin: 0;
+}
+
+/* ---------- The page's sheet «عن المصدر» ---------- */
+.hdi .hd-sheet .hd-row:first-of-type {
+  border-top: 0;
+}
+
+@media (forced-colors: active) {
+  .hdi .cd-make,
+  .hdi .hd-quiz-secondary,
+  .hdi .hd-quiz-primary:disabled {
+    border: 1px solid ButtonText;
+  }
+}

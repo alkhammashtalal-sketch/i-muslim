@@ -3,11 +3,16 @@
 // (add-on 0072-add246 §4.3, native/story-notif.ts) from the app's own files, with no connection. /today/qudsi alone
 // shows the day's. Where the language cannot show that hadith (the card's rule), the card is absent as on the home, and
 // the page says why in one line (QudsiOfDay `why`; a notification is planned only where it can, native/story-notif.ts).
-import { useState } from 'react'
+import { lazy, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { Screen } from '../../daily/Screen'
+import { InStyle } from '../../in-style'
 import { QudsiOfDay } from './QudsiOfDay'
 import { QUDSI } from './strings-qudsi'
+
+// The page in «حبر» (theme/hadith/QudsiInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
+// (v2/in-style.tsx).
+const QudsiInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/hadith/QudsiInk')) : null
 
 /** The number in /today/qudsi/<n>, or undefined (the day's). */
 export const qudsiOfPath = (path: string): number | undefined => {
@@ -19,11 +24,12 @@ export const qudsiOfPath = (path: string): number | undefined => {
 export function QudsiPage() {
   const { lang } = useI18n()
   const [n] = useState(() => qudsiOfPath(location.pathname))
-  return (
+  const page = (
     <Screen title={QUDSI[lang].title}>
       <div data-testid="qudsi-page">
         <QudsiOfDay n={n} why />
       </div>
     </Screen>
   )
+  return QudsiInk ? <InStyle ink={<QudsiInk title={QUDSI[lang].title}>{page.props.children}</QudsiInk>} ornate={page} /> : page
 }

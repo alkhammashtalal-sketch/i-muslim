@@ -1,0 +1,195 @@
+/* «أحاديث للحفظ: من الأربعين النووية» in «حبر»: the page's own elements (v2/wird/wird.css, v2/daily/today.css) dressed under
+ * `.fti`, read with this page alone: rows between hairlines, each opened under itself, the hadith in the small frame. */
+.fti .wd-screen {
+  gap: 0;
+}
+.fti .wd-screen > .dt-intro {
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+}
+.fti .wd-card {
+  gap: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.fti .wd-head {
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 0 8px;
+  margin: 28px 0 8px;
+}
+.fti .wd-head > h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.fti .wd-card > .dt-row-sub {
+  margin: 0 0 10px;
+  line-height: 1.7;
+}
+.fti .wd-forty {
+  border-top: 1px solid var(--hair);
+}
+.fti .wd-forty-item,
+.fti .wd-forty-item + .wd-forty-item {
+  border-top: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.fti .wd-forty-head {
+  position: relative;
+  gap: 2px;
+  min-height: 58px;
+  padding: 11px 0;
+  padding-inline-end: 30px;
+}
+.fti .wd-forty-head::after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  inset-inline-end: 4px;
+  box-sizing: border-box;
+  width: 9px;
+  height: 9px;
+  border: solid var(--muted);
+  border-width: 0 0 1.6px 1.6px;
+  transform: rotate(-45deg);
+}
+.fti .wd-forty-head[aria-expanded='true']::after {
+  top: 29px;
+  transform: rotate(135deg);
+}
+.fti .wd-forty-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.75;
+}
+.fti .dt-hadith-meta {
+  gap: 0 12px;
+  line-height: 1.7;
+}
+.fti .dt-grade {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 500;
+  color: var(--text);
+}
+.fti .dt-grade > svg {
+  display: none;
+}
+.fti .wd-forty-body {
+  gap: 0;
+  padding: 0 0 18px;
+}
+.fti .wd-hadith-text {
+  font-size: 1.25rem;
+  line-height: 1.95;
+}
+/* covered: its lines alone, inside the frame */
+.fti .wd-hadith-text.is-hidden {
+  background-origin: content-box;
+  background-clip: content-box;
+}
+.fti .wd-forty-meaning {
+  margin: 10px 0 0;
+}
+.fti .wd-forty-meaning > .lbl {
+  color: var(--gold-dark);
+}
+.fti .wd-forty-meaning > .txt {
+  font-size: 1rem;
+}
+.fti .wd-forty-meaning > .src {
+  color: var(--muted);
+}
+.fti .wd-forty-meaning > .src a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.fti .wd-btn-row {
+  justify-content: center;
+  gap: 10px 14px;
+  margin-top: 14px;
+}
+.fti .wd-btn-row > .dt-btn,
+.fti .wd-grades > .dt-chip {
+  position: relative;
+  min-height: 42px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.fti .wd-btn-row > .dt-btn::after,
+.fti .wd-grades > .dt-chip::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.fti .wd-btn-row > .dt-btn[aria-pressed='true'] {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+}
+.fti .wd-grades {
+  justify-content: center;
+  gap: 10px 8px;
+  margin-top: 18px;
+}
+.fti .wd-grades > .wd-q {
+  text-align: center;
+  font-weight: 500;
+}
+.fti .wd-ibn-rajab {
+  margin: 20px 0 0;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.fti .wd-ibn-rajab > .dt-row-sub {
+  color: var(--gold-dark);
+}
+.fti .wd-ibn-rajab > .dt-hadith-text {
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.65;
+  text-align: start;
+}
+.fti .wd-forty-body .dt-source {
+  justify-content: center;
+  margin-top: 8px;
+  text-align: center;
+}
+.fti .wd-ibn-rajab > .dt-source {
+  justify-content: flex-start;
+  margin: 0;
+  text-align: start;
+}
+.fti .wd-forty-body .dt-source-text {
+  flex: 0 1 auto;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+@media (forced-colors: active) {
+  .fti .wd-btn-row > .dt-btn,
+  .fti .wd-grades > .dt-chip {
+    border: 1px solid ButtonText;
+  }
+}
