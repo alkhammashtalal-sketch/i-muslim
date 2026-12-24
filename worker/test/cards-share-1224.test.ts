@@ -434,7 +434,7 @@ describe('the authentic alone (web/src/v2/cards/shareable.ts)', () => {
   })
 
   it('held back by its number, with the reason: 6177, 3293, 5949; and a text the source has incomplete: no button, no set of any page', () => {
-    expect(unshared.ids.map((x) => x.id)).toEqual(['6177', '3293', '5949'])
+    expect(unshared.ids.map((x) => x.id)).toEqual(['6177', '3293', '5485', '5949'])
     for (const x of [...unshared.ids, ...incomplete.ids]) expect(x.why.length, x.id).toBeGreaterThan(40)
     expect([unsharedHadith('6177'), unsharedHadith('hadith:6177'), unsharedHadith('617'), unsharedHadith('61770'), unsharedHadith('quran:61:7')]).toEqual([true, true, false, false, false])
     // its own takhrij says it: the words of the box's hadith that the sound narrations do not have
