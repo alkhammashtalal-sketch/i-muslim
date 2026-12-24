@@ -269,13 +269,14 @@ describe('the words in every language, and the switch', () => {
     expect(cur).toContain("const Premium = import.meta.env.VITE_POLISH_TASBIH === 'on' ? lazy(() => import('../../polish/tasbih/TasbihPremium')) : null")
     expect(cur).toContain("if (import.meta.env.VITE_POLISH_TASBIH === 'on' && Premium)")
     expect(read('web/src/App.tsx')).toContain("const premiumTasbih = import.meta.env.VITE_POLISH_TASBIH === 'on' && view === 'chat' && route.view === 'tools' && route.tool === 'tasbih'")
-    // nothing else in the app reaches the premium screen's files
+    // nothing else in the app reaches the premium screen's files; «حبر»'s drawing of it (web/src/theme/, out of a build
+    // without VITE_THEME_INK: ink-foundation-140.test.ts) and a type alone, which the build erases, apart
     const hits: string[] = []
     const walk = (d: string) => {
       for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
         const p = `${d}/${e.name}`
         if (e.isDirectory()) walk(p)
-        else if (/\.(tsx?|css)$/.test(e.name) && !p.startsWith('web/src/v2/polish/tasbih/') && /(import\(|from )['"][^'"]*polish\/tasbih\//.test(read(p))) hits.push(p)
+        else if (/\.(tsx?|css)$/.test(e.name) && !p.startsWith('web/src/v2/polish/tasbih/') && !p.startsWith('web/src/theme/') && /(import\(|from )['"][^'"]*polish\/tasbih\//.test(read(p).replace(/^import type .*$/gm, ''))) hits.push(p)
       }
     }
     walk('web/src')

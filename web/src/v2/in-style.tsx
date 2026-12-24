@@ -6,7 +6,8 @@
 //   const TimesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/times/TimesInk')) : null
 //   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
 // (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
-import { Suspense, useSyncExternalStore, type ReactNode } from 'react'
+import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
+import type { TasbihView } from './polish/tasbih/TasbihPremium'
 
 const isInk = () => document.documentElement.dataset.style === 'ink'
 function subscribe(f: () => void) {
@@ -19,3 +20,13 @@ export function InStyle({ ink, ornate }: { ink: ReactNode; ornate: ReactNode }) 
   // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does
   return useSyncExternalStore(subscribe, isInk, isInk) ? <Suspense fallback={<div className="dt-screen" />}>{ink}</Suspense> : ornate
 }
+
+/** For a screen whose state lives in its ornate component: that component stays the one that keeps the state, and where it is
+ *  about to draw it asks for the reader's other drawing of it, which the ink screen (theme/<screen>/) provides:
+ *    const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).tasbih : undefined
+ *    if (import.meta.env.VITE_THEME_INK === 'on' && draw) return draw({ … })
+ *  A context, not a prop: without the switch the component keeps no parameter of it, so its build is the one before it. */
+export type InkDrawings = {
+  tasbih: (v: TasbihView) => ReactNode
+}
+export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})

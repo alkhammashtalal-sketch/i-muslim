@@ -2,8 +2,8 @@
 // one file of the kit that reads them, so a change of their shape is met here alone. Each is the drawing; its room is
 // written in kit.css with the page's first drawing, so the words stand in their place before the picture comes, and stay
 // there if it cannot. Decoration only: hidden from readers, no touch, gone in forced colours.
-import type { ReactNode } from 'react'
-import { Divider, Headpiece, Star, TextFrame } from '../../v2/ornament'
+import type { CSSProperties, ReactNode } from 'react'
+import { Divider, Headpiece, Ring, Star, TextFrame } from '../../v2/ornament'
 
 /** (أ) The rose headpiece, right under the page's head, with the opening words in its clear middle; what is longer goes on
  *  under it. */
@@ -44,4 +44,14 @@ export const InkStar = ({ children, size = 52, now = false }: { children: ReactN
     <Star size={size} now={now} />
     <span className="ik-star-in">{children}</span>
   </span>
+)
+
+/** (د) The lapis ring round what stands in its room (the tasbih's count, a reciter's photo), which keeps its own touches: the
+ *  drawing takes none. `size`: any CSS length, its width (296 points at most by itself, the picture's own); the room is as
+ *  tall as the picture's ratio from the first drawing, so what is in it stands in the ring's middle before it comes. */
+export const InkRing = ({ children, size }: { children: ReactNode; size?: string }) => (
+  <div className="ik-ring" style={size ? ({ '--ik-ring': size } as CSSProperties) : undefined}>
+    <div className="ik-ring-in">{children}</div>
+    <Ring />
+  </div>
 )

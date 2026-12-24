@@ -121,9 +121,10 @@ export const InkButton = ({ kind = 'fill', gold = false, className, testId, chil
     {children}
   </button>
 )
-/** An icon alone, 44 × 44, nothing drawn round it; its name for the reader. */
-export const InkIconButton = ({ label, className, testId, children, ...p }: Btn & { label: string }) => (
-  <button type="button" {...p} className={cls('ik-ib', className)} aria-label={label} data-testid={testId}>
+/** An icon alone, 44 × 44, nothing drawn round it; its name for the reader. `ring`: in a hairline's circle (the months'
+ *  arrows, «صفّر» on the boards). */
+export const InkIconButton = ({ label, ring = false, className, testId, children, ...p }: Btn & { label: string; ring?: boolean }) => (
+  <button type="button" {...p} className={cls('ik-ib', ring && 'is-ring', className)} aria-label={label} data-testid={testId}>
     {children}
   </button>
 )

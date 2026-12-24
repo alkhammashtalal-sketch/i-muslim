@@ -1,5 +1,6 @@
 // «حبر»'s kit and its first screens (relay/w1/topics/design-system-ink.md §4; all-pages-1224.md; the boards times.png,
-// times-night.png, ink-4-month.png, adhkar.png and dhikr.png of 24 Dec), web/src/theme/{kit,times,adhkar}:
+// times-night.png, ink-4-month.png, adhkar.png and dhikr.png of 24 Dec, then tasbih.png, calendar.png, library.png and
+// shelves.png), web/src/theme/{kit,times,adhkar,tasbih,calendar,library}:
 //   1 nothing the ornate screen says is missing from «حبر», found by the machine: both drawings of the same state are
 //     rendered, in every interface language and at seven moments of the day (the times), for a month with a Hijri month's
 //     start in it, for the adhkar's home on both of its choices, and for every dhikr of the three lists in the reading
@@ -10,7 +11,7 @@
 //     their order, mirrored for a left-to-right page, none where the day has no such bounds; the next prayer's name clear;
 //   4 a time split round its day period keeps every character, in every language;
 //   5 the style sheets: every rule under a class of its own, no shadow, no gradient but the scroll's mask, nothing that
-//     moves, no letter-spacing, nothing under 13 px, no colour but the root's names and the few named here;
+//     moves but the tasbih's two moments, no letter-spacing, nothing under 13 px, no colour but the root's names and the few named here;
 //   6 every control of the kit is centred by its ink (the frames), and every screen comes in by one lazy way behind the
 //     switches, beside its ornate chunk.
 // The look itself, the contrast on the screen, 320 points and «مزخرف» untouched are web/e2e/ink-screens-1224.spec.ts.
@@ -66,6 +67,10 @@ const { default: TimesInk } = await import('../../web/src/theme/times/TimesInk')
 const { default: MonthInk } = await import('../../web/src/theme/times/MonthInk')
 const { AdhkarHomeInk } = await import('../../web/src/theme/adhkar/AdhkarInk')
 const { default: FocusInk } = await import('../../web/src/theme/adhkar/FocusInk')
+const { Drawn: TasbihDrawn } = await import('../../web/src/theme/tasbih/TasbihInk')
+const { TASBIH_DEFAULTS, tasbihSteps, tasbihWords } = await import('../../web/src/v2/daily/tasbih/tasbih-model')
+const { countView } = await import('../../web/src/v2/polish/tasbih/tasbih-premium-model')
+const { TASBIH_PREMIUM_TEXT } = await import('../../web/src/v2/polish/tasbih/strings-tasbih-premium')
 const { arcPoint, dayArc, labelAt } = await import('../../web/src/theme/kit/day-arc')
 const { InkTime } = await import('../../web/src/theme/kit/parts')
 const { KIT_FRAMES } = await import('../../web/src/theme/kit/frames')
@@ -282,6 +287,56 @@ describe('1–2. nothing missing, nothing new: the adhkar', () => {
     })
 })
 
+describe('1–2. the tasbih: the screen’s own state, drawn whole', () => {
+  // the phrases the screen cuts from its hadiths (data/tasbih-after-prayer.json), as their stand-in texts
+  const d = JSON.parse(read('data/tasbih-after-prayer.json')) as { id: string; words: { id: string; phrase: string }[]; steps: { phrase: string; label?: string }[] }
+  const parts: Record<string, string[]> = { [d.id]: d.steps.flatMap((x) => [x.phrase, ...(x.label ? [x.label] : [])]) }
+  for (const w of d.words) (parts[w.id] ??= []).push(w.phrase)
+  const texts = Object.fromEntries(Object.entries(parts).map(([id, p]) => [id, { id, title: null, text: p.join(' … '), grade: 'صحيح', attribution: 'رواه مسلم', tier: '1', version: null, highlights: [], count: null }]))
+  const words = tasbihWords(texts)
+  const steps = tasbihSteps(texts)
+  const say = (k: string) => ({ text: `say ${k}`, lang: 'en' })
+  const v = (o: object, lang: Lang, more: object = {}) => {
+    const st = { ...TASBIH_DEFAULTS, total: 243, ...o }
+    return { st, texts, error: false, retry: noop, words, steps, ...countView(st as never, words, steps), say: null, sayOf: (k: string) => (lang === 'ar' ? null : say(k)), currentKey: null, flash: 0, glow: 0, tap: noop, change: noop, reset: noop, pickWord: noop, setLimit: noop, toggleAfter: noop, onPageTap: noop, focus: false, setFocus: noop, root: { current: null }, chips: { current: null }, focusOpen: { current: null }, ...more } as never
+  }
+  it('counting: the words, the count and its limit, the choices, «بعد الصلاة» with its steps, the total, the vibration and the hadith, in every language', () => {
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const s = TOOLS[lang]
+      const P = TASBIH_PREMIUM_TEXT[lang]
+      const html = render(lang, h(TasbihDrawn as never, { v: v({ n: 12 }, lang) }))
+      const { text, names } = says(html)
+      const all = `${text} \u0001 ${names.join(' \u0001 ')}`
+      const want = [s.tasbihTitle, ...words, s.customDhikr, num(12, lang), fill(s.ofN, { n: num(33, lang) }), fill(s.countAria, { n: num(12, lang), of: num(33, lang) }), s.tapHint, num(33, lang), num(100, lang), s.limitNone, s.reset, s.afterPrayer, P.start, P.focus, P.limit, s.wordsGroup, s.autoNext, s.todayTotal, fill(s.tasbihUnit, { n: num(243, lang) }), s.vibrate, s.hadithSource, 'صحيح', 'رواه مسلم', ...steps.map((x) => x.label ?? x.words), ...(lang === 'ar' ? [] : ['say tasbih:w0', 'say tasbih:s3'])]
+      for (const w of want) expect(all, `${lang}: ${w}`).toContain(flat(String(w)))
+      // the 33 dots, the twelve counted gold, one halo; the number shown is the one the state holds and no other is added
+      expect(html.match(/class="sb-dot[ "]/g)).toHaveLength(33)
+      expect(html.match(/class="sb-dot is-on/g)).toHaveLength(12)
+      expect(html.match(/class="sb-halo"/g)).toHaveLength(1)
+    }
+  })
+  it('«بعد الصلاة» running: its steps over the words, the first done and its count kept, the second counted; no chips then', () => {
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const html = render(lang, h(TasbihDrawn as never, { v: v({ after: true, step: 1, n: 21 }, lang) }))
+      expect(html.match(/class="sb-step is-(done|cur|next)"/g)?.map((x) => /is-(\w+)/.exec(x)![1])).toEqual(['done', 'cur', 'next', 'next'])
+      expect(html).toContain('aria-current="step"')
+      expect(html).not.toContain('data-testid="tasbih-chip"')
+      expect(says(html).text).toContain(flat(TOOLS[lang].autoNext))
+      expect(says(html).text).toContain(flat(num(21, lang)))
+    }
+  })
+  it('not come yet, or not to be had: the page’s own words for each, and the way to ask again', () => {
+    expect(says(render('ar', h(TasbihDrawn as never, { v: v({}, 'ar', { texts: null }) }))).text).toContain(TOOLS.ar.loading)
+    const html = render('ar', h(TasbihDrawn as never, { v: v({}, 'ar', { texts: null, error: true }) }))
+    expect(says(html).text).toContain(TOOLS.ar.failed)
+    expect(says(html).text).toContain(TOOLS.ar.retry)
+  })
+  it('the count stays the screen’s own: this drawing keeps none, reads none and writes none', () => {
+    const src = read('web/src/theme/tasbih/TasbihInk.tsx').replace(/\/\/[^\n]*/g, '')
+    expect(src).not.toMatch(/deviceStorage|localStorage|tasbihTap|useState/)
+  })
+})
+
 describe('3. «قوس اليوم»', () => {
   const opts = prayerOptions(resolvePrayer(CHOICES as never, RIYADH as never))
   const day = (d: number) => dayTimes(RIYADH, { y: 2026, m: 12, d }, opts)
@@ -345,11 +400,11 @@ describe('4. a time with its day period small beside it keeps every character', 
   })
 })
 
-const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css'].map((f) => `web/src/theme/${f}`)
+const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css'].map((f) => `web/src/theme/${f}`)
 /** The CSS as [selector, declarations] pairs, the conditional groups (@media, @supports) opened. */
 function rules(css: string): { sel: string; decl: [string, string][] }[] {
   const out: { sel: string; decl: [string, string][] }[] = []
-  const src = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/@(media|supports)[^{]+\{((?:[^{}]*\{[^{}]*\})*)\s*\}/g, '$2')
+  const src = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/@keyframes[^{]+\{(?:[^{}]*\{[^{}]*\})*\s*\}/g, '').replace(/@(media|supports)[^{]+\{((?:[^{}]*\{[^{}]*\})*)\s*\}/g, '$2')
   for (const m of src.matchAll(/([^{}]+)\{([^{}]*)\}/g))
     out.push({ sel: m[1].trim().replace(/\s+/g, ' '), decl: m[2].split(/;(?![^(]*\))/).map((d) => d.trim()).filter(Boolean).map((d) => [d.slice(0, d.indexOf(':')).trim(), d.slice(d.indexOf(':') + 1).trim()]) })
   return out
@@ -357,20 +412,23 @@ function rules(css: string): { sel: string; decl: [string, string][] }[] {
 
 describe('5. the style sheets', () => {
   it('every rule names a class of the kit or of its screen, or stands under the root’s data-style="ink"', () => {
-    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af)(-[a-z-]+)?)(?![\w-])/
+    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb)(-[a-z-]+)?)(?![\w-])/
     for (const f of SHEETS)
       for (const { sel } of rules(read(f)))
         for (const one of sel.split(',').map((x) => x.trim())) expect(own.test(one) || one.startsWith(":root[data-style='ink']"), `${f}: ${one}`).toBe(true)
   })
-  it('no shadow but a hairline drawn inside, no gradient but the scroll’s mask, no motion, no letter-spacing, nothing under 13 px but the drawn «✦»', () => {
+  it('no shadow but a hairline drawn inside, no gradient but the scroll’s mask, no motion but the tasbih’s two, no letter-spacing, nothing under 13 px but the drawn «✦»', () => {
     for (const f of SHEETS)
       for (const { sel, decl } of rules(read(f)))
         for (const [k, v] of decl) {
           const at = `${f} ${sel} { ${k}: ${v} }`
           if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 (0 0 )?[\d.]+(px)? ?(0 )?)/)
           if (/gradient/.test(v)) expect(/mask/.test(k) || /var\(--surface\), var\(--surface\)/.test(v), at).toBe(true)
-          expect(k, at).not.toMatch(/^(animation|transition|letter-spacing)/)
-          if (k === 'font-size' && !/dt-sunan-sep/.test(sel)) {
+          // the tasbih alone moves: the dot just counted and a round's end, 200 ms at most (CLAUDE.md §11), none with less motion
+          if (k === 'animation' && /^\.sb-/.test(sel)) expect(v === 'none' || Number(/ (\d+)ms /.exec(v)?.[1]) <= 200, at).toBe(true)
+          else expect(k, at).not.toMatch(/^(animation|transition|letter-spacing)/)
+          // (the number in the tasbih's dial is a part of the dial's width)
+          if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^\.sb \.sb-n|^\.sb-of$/.test(sel)) {
             const n = /^([\d.]+)rem$/.exec(v)
             expect(n, at).not.toBeNull()
             expect(Number(n![1]) * 16, at).toBeGreaterThanOrEqual(13)
@@ -409,9 +467,13 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const FocusInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_ADHKAR_FOCUS === '1' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/adhkar\/FocusInk'\)\) : null/],
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const HomeInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const ListInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
+      ['web/src/v2/daily/tasbih/Tasbih.tsx', /const TasbihInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_TASBIH === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/tasbih\/TasbihInk'\)\) : null/],
       ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
     ]
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)
+    // a state handed over through the context: asked for behind the switch alone, so nothing of it is left without it
+    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih']])
+      expect(read(f), f).toMatch(new RegExp(`const draw = import\\.meta\\.env\\.VITE_THEME_INK === 'on' \\? useContext\\(InkDraw\\)\\.${k} : undefined\\n\\s+if \\(import\\.meta\\.env\\.VITE_THEME_INK === 'on' && draw\\)`))
     // the reading mode's other drawing is folded out of a build without the switch
     expect(read('web/src/v2/daily/adhkar/focus/AdhkarFocus.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && draw) {")
     // and the file that chooses does nothing by being read, so a build without the switch is the one before it, byte for byte

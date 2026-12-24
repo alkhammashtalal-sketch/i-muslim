@@ -19,6 +19,7 @@ import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
 import { sayLine } from '../mawaqif/say-model'
 import { COVER_RECHECK, coverWatch } from '../../nav/useBarAutoHide'
+import { InStyle } from '../../in-style'
 
 type Saved = TasbihSaved
 const KEY = TASBIH_KEY
@@ -30,16 +31,21 @@ export const canVibrate = canBuzz
 // header, the ring with its 33 dots, the focus mode (polish/tasbih/TasbihPremium.tsx). Off, the branch is dead code and
 // its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the count, its storage and the words are the same.
 const Premium = import.meta.env.VITE_POLISH_TASBIH === 'on' ? lazy(() => import('../../polish/tasbih/TasbihPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; the board tasbih.png of all-pages-1224): the same count in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const TasbihInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TASBIH === 'on' ? lazy(() => import('../../../theme/tasbih/TasbihInk')) : null
 
 const ZERO = { fontSize: '9.5rem', lineHeight: 0.41 } as const
 
 export function Tasbih() {
-  if (import.meta.env.VITE_POLISH_TASBIH === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_TASBIH === 'on' && Premium) {
+    const ornate = (
       <Suspense fallback={null}>
         <Premium />
       </Suspense>
     )
+    return TasbihInk ? <InStyle ink={<TasbihInk />} ornate={ornate} /> : ornate
+  }
   return <TasbihBefore />
 }
 

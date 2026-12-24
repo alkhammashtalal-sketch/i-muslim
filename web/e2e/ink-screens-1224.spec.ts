@@ -1,5 +1,6 @@
 // «حبر»'s first screens on the screen itself (all-pages-1224.md; design-system-ink.md §4), in Chrome on a build with the
-// switches on: the times, the month, the adhkar's home on both of its choices, a list, a situation and the reading mode.
+// switches on: the times, the month, the adhkar's home on both of its choices, a list, a situation and the reading mode, the
+// tasbih, the calendar, and the library on both of its tabs.
 //   1 every text and every name for a screen reader that «مزخرف» shows is in «حبر», compared by the machine on the same
 //     screen at the same moment (no list of strings here), in Arabic, English, German and Urdu, by day and by night;
 //   2 the contrast of every text on what is really painted under it (the page shot without its letters): 4.5 and over;
@@ -18,6 +19,7 @@ import { expect, test, type Page } from '@playwright/test'
 import counts from '../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../data/adhkar-highlights.json' with { type: 'json' }
 import split from '../../data/adhkar-split.json' with { type: 'json' }
+import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import { inkCentred } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 
@@ -36,6 +38,7 @@ const SCREENS = [
   { key: 'list', route: '/today/adhkar?part=morning&view=list', on: '.al .tool-card' },
   { key: 'situation', route: '/mawaqif/travel', on: '.as .mq-box' },
   { key: 'dhikr', route: '/today/adhkar?part=morning', on: '.af .dhikr-box' },
+  { key: 'tasbih', route: '/today/tasbih', on: '.sb .sb-ring' },
 ] as const
 type Screen = (typeof SCREENS)[number]
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
@@ -53,6 +56,11 @@ const list = {
   }),
 }
 
+/** The tasbih's hadiths likewise: the phrases the screen cuts from each (data/tasbih-after-prayer.json), for the look alone. */
+const said: Record<string, string[]> = {}
+for (const [id, phrase] of [...tasbih.words.map((w) => [w.id, w.phrase]), ...tasbih.steps.flatMap((x) => ('label' in x && x.label ? [[tasbih.id, x.phrase], [tasbih.id, x.label]] : [[tasbih.id, x.phrase]])), ...tasbih.alt.steps.map((x) => [tasbih.alt.id, x.phrase])]) (said[id] ??= []).push(phrase)
+const one = (id: string) => ({ id, title: null, text: (said[id] ?? []).join(' … '), grade: 'صحيح', attribution: 'رواه مسلم', tier: '1', version: null, highlights: [], count: null })
+
 let seeds = 0
 async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string }) {
   const { style, lang = 'ar', at = 'day', w = 390, h = 844, safe = 47, bottom = 34, text = 1, base = '' } = o
@@ -65,7 +73,10 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await workerRoutes(page, undefined, { samples: true })
-    if (!HAVE_ROWS) await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
+    if (!HAVE_ROWS) {
+      await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
+      await page.route(/\/api\/adhkar\/hadith\/\d+(\?|$)/, (r) => r.fulfill({ json: one(new URL(r.request().url()).pathname.split('/').pop()!) }))
+    }
   }
   const store: Record<string, string> = {
     'muslim.welcome.v1': '1',
@@ -303,7 +314,7 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       })
       if (Math.abs(t.off) > 1) bad.push(`${at}: the title ${t.off.toFixed(1)} from the middle`)
       if (t.top < 47) bad.push(`${at}: the title under the clock, ${t.top.toFixed(1)}`)
-      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in').filter({ visible: true })
+      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in, .sb-sc').filter({ visible: true })
       const some = await frames.count()
       for (let i = 0; i < Math.min(some, 14); i++) for (const b of (await inkCentred(page, frames.nth(i), 'both')).bad) bad.push(`${at}: ${b}`)
       const end = await page.evaluate(() => {
