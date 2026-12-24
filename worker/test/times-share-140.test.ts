@@ -80,22 +80,24 @@ describe('words: none new, the existing ones in 32 languages', () => {
 })
 
 describe('on the device, no network, no new dependency', () => {
-  it('share is the Web Share API with files, else a download; nothing is fetched', () => {
+  it('share is the system sheet in the apps, the Web Share API with files in a browser, else a download; nothing is fetched', () => {
     const page = read('web/src/v2/daily/month/MonthPage.tsx')
-    // in the apps the table's image is not offered (native-shell.test.ts: only the ayah's and the qudsi card's images use
-    // shareImage, and the iOS Photos purpose text names only them): the premium button is hidden there as the classic one is
-    expect(page).toContain('share: !isNative() && rows ?')
+    // in the apps the same path as the ayah's card: the cache file and the system sheet (native/share.ts), no web download
+    expect(page).toContain('share: rows ?')
+    expect(page).toContain("if (isNative()) return void (await shareImage(await toBlob(got.canvas), fileName, input.title, text))")
+    expect(page).toMatch(/\{!isNative\(\) && \(\s+<button type="button" className="rd-secondary" onClick=\{save\}/)
     const src = [page, read('web/src/v2/daily/month/month-image.ts'), read('web/src/v2/polish/times/MonthPremium.tsx')].join('\n')
     expect(src).not.toMatch(/fetch\(|XMLHttpRequest|sendBeacon|WebSocket/)
     expect(read('web/src/v2/polish/times/MonthPremium.tsx')).toContain("data-testid=\"month-share\"")
   })
-  it('flag off: the premium chunk is not loaded and the classic button is unchanged', () => {
+  it('flag off: the premium chunk is not loaded and the classic button is there, in the apps too', () => {
     const page = read('web/src/v2/daily/month/MonthPage.tsx')
     expect(page).toContain("const MonthPremium = import.meta.env.VITE_POLISH_TIMES === 'on'")
-    expect(page).toMatch(/\{!isNative\(\) && \(\s+<div className="dt-btn-row">/)
+    expect(page).toMatch(/<div className="dt-btn-row">\s+<button[^\n]*data-testid="month-share"/)
+    expect(page).not.toMatch(/!isNative\(\) && \(\s+<div className="dt-btn-row">/)
   })
-  it('web/ios and web/android are untouched', () => {
-    // enforced by git diff --stat in the report; here the package list has no share-file plugin added
+  it('no share-file plugin is added', () => {
+    // the image goes through the plugins the ayah's card already uses
     expect(read('web/package.json')).toContain('@capacitor/filesystem')
   })
 })
