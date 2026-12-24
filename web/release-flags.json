@@ -20,7 +20,8 @@
     "VITE_WELCOME_DESIGN": "off",
     "VITE_QIBLA_DIAL": "off",
     "VITE_FAST_TOMORROW_CARD": "off",
-    "VITE_NEW_MUSLIM_QUESTIONS": "off"
+    "VITE_NEW_MUSLIM_QUESTIONS": "off",
+    "VITE_OCC_LANTERNS": "off"
   },
   "premium": {
     "VITE_POLISH_ASK": "on",
@@ -42,7 +43,8 @@
     "VITE_WELCOME_DESIGN": "off",
     "VITE_QIBLA_DIAL": "off",
     "VITE_FAST_TOMORROW_CARD": "off",
-    "VITE_NEW_MUSLIM_QUESTIONS": "off"
+    "VITE_NEW_MUSLIM_QUESTIONS": "off",
+    "VITE_OCC_LANTERNS": "on"
   },
   "test_only": ["VITE_CAL_TEST", "VITE_DORAR_STATES", "VITE_SKY_TEST", "VITE_THUMBS_LIVE", "VITE_UPDATE_SHOT"],
   "settings": ["VITE_API_BASE", "VITE_API_PROXY", "VITE_ASK_MODE"]
