@@ -33,6 +33,8 @@ type Props = FocusProps & {
   onHome: () => void
 }
 
+/** What has a press of its own among the words. */
+const PRESSED = '.ayah, a, button, input, summary, dialog, [role="button"], [role="dialog"]'
 const RIGHT = 'M9 5l7 7-7 7'
 const LEFT = 'M15 5l-7 7 7 7'
 
@@ -52,8 +54,11 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
     for (const e of under) e.style.visibility = 'hidden'
     return () => under.forEach((e, i) => (e.style.visibility = was[i]))
   }, [])
+  // a press on the words themselves counts: not one on an ayah, which opens its sheet (QuranBox.tsx), nor one inside that
+  // sheet, which React passes up from the page's body
   const onWords = (e: MouseEvent) => {
-    if (h?.count && !v.said && e.target instanceof Element && !e.target.closest('a, button')) v.tap()
+    const t = e.target
+    if (h?.count && !v.said && t instanceof Element && e.currentTarget.contains(t) && !t.closest(PRESSED)) v.tap()
   }
   const arrow = (d: string) => (
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -121,19 +126,17 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
         </InkIconButton>
       }
     >
-      {/* the row moves under the finger on its own: a drag on it is not the page's swipe */}
-      <div onPointerDown={(e) => e.stopPropagation()}>
-        <InkChips label={s.categories}>
-          {PARTS.map((x) => (
-            <InkChip key={x} on={x === p.part} onClick={() => x !== p.part && onPart(x)} testId={`focus-chip-${x}`}>
-              {s.cat[x]}
-            </InkChip>
-          ))}
-          <InkChip onClick={onHome} testId="focus-chip-mawaqif">
-            {MAWAQIF[lang].grid}
+      {/* the row moves under the finger on its own: a drag on it is not the page's swipe (AdhkarFocus.tsx onDown) */}
+      <InkChips label={s.categories}>
+        {PARTS.map((x) => (
+          <InkChip key={x} on={x === p.part} onClick={() => x !== p.part && onPart(x)} testId={`focus-chip-${x}`}>
+            {s.cat[x]}
           </InkChip>
-        </InkChips>
-      </div>
+        ))}
+        <InkChip aria-pressed={undefined} onClick={onHome} testId="focus-chip-mawaqif">
+          {MAWAQIF[lang].grid}
+        </InkChip>
+      </InkChips>
       {p.error ? (
         <Failed onRetry={p.onRetry} />
       ) : !p.items || at === null ? (

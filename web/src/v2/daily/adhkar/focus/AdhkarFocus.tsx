@@ -350,6 +350,8 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
     if (!e.isPrimary || (e.pointerType === 'mouse' && e.button !== 0)) return
     // a touch that panned gives no click after it: the mark is the last drag's only until the next press
     dragged.current = false
+    // «حبر»'s row of chips moves under the finger on its own: no swipe of the page begins on it
+    if (import.meta.env.VITE_THEME_INK === 'on' && e.target instanceof Element && e.target.closest('.ik-chips')) return
     drag.current = { id: e.pointerId, x: e.clientX, y: e.clientY, t: performance.now(), dx: 0, on: false }
   }
   const onMove = (e: RPointerEvent) => {

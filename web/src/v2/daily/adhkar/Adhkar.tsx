@@ -488,6 +488,8 @@ export function Adhkar() {
       q.delete('hadith')
       q.delete('i')
       history.replaceState(history.state, '', `${location.pathname}?${q.toString()}`)
+      // with its dhikrs still to come: the list before it would be measured by this one's place, and that place written over
+      setState({})
       setCatState(c)
     }
     return (

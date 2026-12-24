@@ -37,7 +37,7 @@ const SCREENS = [
   { key: 'situation', route: '/mawaqif/travel', on: '.as .mq-box' },
   { key: 'dhikr', route: '/today/adhkar?part=morning', on: '.af .dhikr-box' },
 ] as const
-type Screen = (typeof SCREENS)[number]
+type Screen = { key: string; route: string; on: string }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
 const shown = SCREENS.filter((x) => !ONLY.length || ONLY.includes(x.key))
@@ -54,12 +54,12 @@ const list = {
 }
 
 let seeds = 0
-async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string }) {
-  const { style, lang = 'ar', at = 'day', w = 390, h = 844, safe = 47, bottom = 34, text = 1, base = '' } = o
+async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string; place?: boolean; moves?: boolean }) {
+  const { style, lang = 'ar', at = 'day', w = 390, h = 844, safe = 47, bottom = 34, text = 1, base = '', place = true, moves = false } = o
   await page.setViewportSize({ width: w, height: h })
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: safe, bottom, left: 0, right: 0 } } as never)
-  await page.emulateMedia({ reducedMotion: 'reduce' })
+  await page.emulateMedia({ reducedMotion: moves ? 'no-preference' : 'reduce' })
   await page.clock.setFixedTime(new Date(AT[at]))
   if (!seeds) {
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
@@ -70,7 +70,7 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
   const store: Record<string, string> = {
     'muslim.welcome.v1': '1',
     'imuslim.settings.v1': JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }),
-    'muslim.place.v1': JSON.stringify(PLACE),
+    ...(place ? { 'muslim.place.v1': JSON.stringify(PLACE) } : {}),
     'muslim.style.v1': JSON.stringify({ style, appearance: 'auto' }),
   }
   const n = ++seeds
@@ -382,4 +382,72 @@ test('5. «مزخرف» as it was: the same DOM and the same pixels as the commi
         bad.push(...found)
       }
   expect(bad).toEqual([])
+})
+
+// ── The reading mode's own moves (the review of 1b8483695) ──
+const reading = (hadith?: string, part = 'morning'): Screen => ({ key: `dhikr ${part}`, route: `/today/adhkar?part=${part}${hadith ? `&hadith=${hadith}` : ''}`, on: '.af .dhikr-box' })
+const count = (page: Page) => page.getByTestId('focus-count')
+/** A finger drawn across the page (no click comes after it, as on a phone). */
+async function swipe(page: Page, from: { x: number; y: number }, dx: number) {
+  const cdp = await page.context().newCDPSession(page)
+  const send = (type: string, x?: number) => cdp.send('Input.dispatchTouchEvent' as never, { type, touchPoints: x === undefined ? [] : [{ x, y: from.y }] } as never)
+  await send('touchStart', from.x)
+  for (let k = 1; k <= 6; k++) await send('touchMove', from.x + (dx * k) / 6)
+  await send('touchEnd')
+}
+
+test('6. a press on an ayah opens its sheet and counts nothing, nor does one inside the sheet; a press on the words counts', async ({ page }) => {
+  await open(page, reading('6082'), { style: 'ink' })
+  await page.locator('.af .ayah').first().waitFor()
+  await expect(count(page)).toHaveAttribute('data-total', '3')
+  await page.locator('.af .ayah').nth(1).click()
+  const sheet = page.locator('dialog[open]').first()
+  await expect(sheet).toBeVisible()
+  await expect(count(page), 'the ayah itself').toHaveAttribute('data-n', '0')
+  // on the sheet's own words, three times: as many as would end the dhikr
+  for (let k = 0; k < 3; k++) await sheet.evaluate((d) => (d.querySelector('h2, p') ?? d).dispatchEvent(new MouseEvent('click', { bubbles: true })))
+  await page.waitForTimeout(900)
+  await expect(count(page), 'inside the sheet').toHaveAttribute('data-n', '0')
+  await expect(page.getByTestId('focus-card')).toHaveAttribute('data-hadith', '6082')
+  await page.keyboard.press('Escape')
+  await expect(page.locator('dialog[open]')).toHaveCount(0)
+  await page.locator('.af .dhikr-basmala').first().click()
+  await expect(count(page), 'the words round the ayat').toHaveAttribute('data-n', '1')
+})
+
+test('7. another list by its chip and back: the place reached in the first, and its end, are kept', async ({ page }) => {
+  await open(page, reading(), { style: 'ink' })
+  const of = page.getByTestId('focus-of')
+  for (let k = 0; k < 5; k++) await page.getByTestId('focus-next').click()
+  const at = await of.innerText()
+  expect(at).toMatch(/٦/)
+  await page.getByTestId('focus-chip-night').click()
+  await expect(page.getByTestId('focus-chip-night')).toHaveAttribute('aria-pressed', 'true')
+  await page.locator('.af .dhikr-box').first().waitFor()
+  await page.getByTestId('focus-chip-morning').click()
+  await expect(of).toHaveText(at)
+  // to the end of it, and the same again
+  while (!(await page.getByTestId('focus-end').isVisible())) await page.getByTestId('focus-next').click()
+  await page.getByTestId('focus-chip-night').click()
+  await page.locator('.af .dhikr-box').first().waitFor()
+  await page.getByTestId('focus-chip-morning').click()
+  await expect(page.getByTestId('focus-end')).toBeVisible()
+})
+
+test('8. the first press on a chip after a swipe is heard; a drag along the chips moves them, not the page', async ({ page }) => {
+  await open(page, reading(), { style: 'ink' })
+  const card = page.getByTestId('focus-card')
+  const first = await card.getAttribute('data-hadith')
+  const b = (await card.boundingBox())!
+  await swipe(page, { x: 200, y: Math.min(560, b.y + 200) }, 130)
+  await expect(card).not.toHaveAttribute('data-hadith', first!)
+  // as a finger comes back down (Chrome itself takes a touch in the first moments after a swipe for its end)
+  await page.waitForTimeout(400)
+  const chip = (await page.getByTestId('focus-chip-night').boundingBox())!
+  await page.touchscreen.tap(chip.x + chip.width / 2, chip.y + chip.height / 2)
+  await expect(page.getByTestId('focus-chip-night')).toHaveAttribute('aria-pressed', 'true')
+  const now = await card.getAttribute('data-hadith')
+  await swipe(page, { x: 200, y: chip.y + chip.height / 2 }, 130)
+  await page.waitForTimeout(300)
+  await expect(card).toHaveAttribute('data-hadith', now!)
 })
