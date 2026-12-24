@@ -376,31 +376,39 @@ test('a phone under 700 points high, in the 32 languages: the occasion’s name 
   expect(low).toEqual([])
 })
 
-test('a day with the next occasion’s line, 390 by 844: the next prayer’s name whole over the app’s bar, eight points round the line, in the 32 languages', async ({ page }) => {
-  test.setTimeout(420_000)
+test('a day with the next occasion’s line, 390 by 844: it stands in the hint’s place, and the next prayer’s line by 720, eight points over the app’s bar, in the 32 languages', async ({ page }) => {
+  test.setTimeout(600_000)
   await phone(page, [390, 844, 47], 34)
   const out: string[] = []
-  for (const lang of ALL) {
-    await open(page, 'normal', `/?lang=${lang}`)
-    await page.waitForSelector('[data-testid=mihrab-occasion]')
-    await page.evaluate(() => document.fonts.ready)
-    await page.waitForTimeout(400)
-    const y = await page.evaluate(() => {
-      const box = (q: string) => document.querySelector(q)!.getBoundingClientRect()
-      const el = document.querySelector('.mh-next-name')!
-      const cs = getComputedStyle(el)
-      const g = document.createElement('canvas').getContext('2d')!
-      g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
-      const m = g.measureText(el.textContent!.trim())
-      const range = document.createRange()
-      range.selectNodeContents(el)
-      const r = [...range.getClientRects()].pop()!
-      const name = r.top + (r.height * m.fontBoundingBoxAscent) / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent) + m.actualBoundingBoxDescent
-      return { name, bar: box('.v2-nav').top, pill: box('[data-testid=mihrab-occasion]').bottom, band: box('.mh-next .mh-band-svg > rect').top }
-    })
-    if (y.name > y.bar) out.push(`${lang} ${Math.round(y.name - y.bar)}`)
-    expect(Math.abs(y.band - y.pill - 8), `${lang} ${JSON.stringify(y)}`).toBeLessThanOrEqual(0.6)
-  }
+  for (const lang of ALL)
+    for (const when of ['normal', 'dark'] as const) {
+      await open(page, when, `/?lang=${lang}`)
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(400)
+      const y = await page.evaluate(() => {
+        const box = (q: string) => document.querySelector(q)!.getBoundingClientRect()
+        const g = document.createElement('canvas').getContext('2d')!
+        // the foot of a text's letters, on its last line
+        const foot = (q: string) => {
+          const el = document.querySelector(q)!
+          const cs = getComputedStyle(el)
+          g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+          const m = g.measureText(el.textContent!.trim())
+          const range = document.createRange()
+          range.selectNodeContents(el)
+          const r = [...range.getClientRects()].pop()!
+          return r.top + (r.height * m.fontBoundingBoxAscent) / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent) + m.actualBoundingBoxDescent
+        }
+        const hint = document.querySelector('[data-testid=mihrab-kaaba-label]')
+        return { next: Math.max(foot('.mh-next-name'), foot('.mh-next-in')), bar: box('.v2-nav').top, hint: hint?.getClientRects().length ?? 0, medal: box('.mh-medal-svg').bottom, pill: [box('[data-testid=mihrab-occasion]').top, box('[data-testid=mihrab-occasion]').bottom], band: box('.mh-next .mh-band-svg > rect').top }
+      })
+      const at = `${lang} ${when} ${JSON.stringify(y)}`
+      expect(y.hint, at).toBe(0)
+      expect(Math.abs(y.pill[0] - y.medal - 8), at).toBeLessThanOrEqual(1)
+      expect(Math.abs(y.band - y.pill[1] - 8), at).toBeLessThanOrEqual(0.6)
+      if (y.next > y.bar - 7.2) out.push(`${lang} ${when} ${Math.round(y.next - y.bar + 8)}`)
+    }
   expect(out).toEqual([])
 })
 

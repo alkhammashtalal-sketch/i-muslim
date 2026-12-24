@@ -520,6 +520,9 @@
   display: none;
 }
 .mh-page[data-line] .mh-occ {
+  margin-top: 0;
+}
+.mh-page[data-line] .mh-qlabel:not(.is-off) + .mh-occ {
   margin-top: 5px;
 }
 /* (the band is drawn 2 px under its box's top: TitleBand.tsx) */
@@ -601,20 +604,21 @@
   align-items: baseline;
   justify-content: center;
   gap: 0 14px;
-  margin: 12px 24px 0;
+  margin: calc(12px + var(--mh-main, 0px)) 24px 0;
   text-decoration: none;
 }
 .mh-next-name {
   font-family: var(--mh-amiri);
   font-weight: 700;
-  font-size: 56px;
+  font-size: calc(56px * var(--mh-name, 1));
   color: #13306b;
   line-height: 1.1;
 }
 .mh-next-in {
+  margin-top: var(--mh-under, 0px);
   font-family: var(--mh-amiri);
   font-weight: 700;
-  font-size: 28px;
+  font-size: calc(28px * var(--mh-when, 1));
   color: #8a5a1c;
 }
 .mh-next-sunan {

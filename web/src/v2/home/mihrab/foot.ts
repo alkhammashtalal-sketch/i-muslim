@@ -1,9 +1,9 @@
 // The hero's foot (the council, 24 December, item 13 and the second round's first). The app's bar covered what the page says
 // first under the belt: on a phone under 700 points high (an SE) the occasion's name with its count or greeting; and on every
-// phone, on a day with the line of the next occasion, that line pushed the next prayer's name under the bar. The sky between the
-// horizon and the belt gives way by what brings it over the bar, FOOT_MOST units at the most (Hero.tsx heroFoot), and nothing
-// else is made smaller. A day with no line keeps the sky whole, and an occasion's lines take only the few points they may lack
-// between them (occasions-art/occ-air.ts).
+// phone, on a day with the line of the next occasion, that line pushed the next prayer under the bar. It stands now in the place
+// of the medallion's hint (mihrab.css data-line), and the sky between the horizon and the belt gives way by what still lacks for
+// the next prayer's line to stand eight points over the bar, FOOT_MOST units at the most (Hero.tsx heroFoot). A day with no line
+// keeps the sky whole, and an occasion's lines take only the few points they may lack between them (occasions-art/occ-air.ts).
 import { useLayoutEffect, useState, type RefObject } from 'react'
 import { afterFonts, inkBox } from '../../ink-centre'
 
@@ -31,12 +31,50 @@ export function scrolled(page: HTMLElement): number {
 /** The units the foot gives for `lack` points at the page's scale. Pure. */
 export const footOf = (lack: number, s: number, most = FOOT_MOST) => Math.max(0, Math.min(most, Math.ceil(lack / (s || 1))))
 
-/** The foot for a day with a line: what brings `name` (the next prayer's name, its letters' foot) over the bar. On a short
- *  screen, where the most would not, what brings the line itself over it. `y`: their feet on the page with the hero whole. Pure. */
-export function footFor(y: { line: number; name: number | null }, bar: number, s: number, short: boolean): number {
-  const lack = (foot: number, air: number) => foot + air - bar
-  if (y.name !== null && (!short || lack(y.name, 4) <= FOOT_MOST * s)) return footOf(lack(y.name, 4), s)
-  return footOf(lack(y.line, 8), s)
+/** The foot for a day with a line: what brings `next` (the foot of the next prayer's line, by its letters) eight points over the
+ *  bar. On a short screen, where the most would not, what brings the occasion's line itself over it. `y`: their feet on the page
+ *  with the hero whole. Pure. */
+export function footFor(y: { line: number; next: number | null }, bar: number, s: number, short: boolean): number {
+  const lack = (foot: number) => foot + 8 - bar
+  if (y.next !== null && (!short || lack(y.next) <= FOOT_MOST * s)) return footOf(lack(y.next), s)
+  return footOf(lack(y.line), s)
+}
+/** The size «when» takes beside the prayer's name so the two stand on one row, of its own; under the least it goes to the next
+ *  row, and is there as wide as that row at the most (a Tamil one). Pure. */
+export const WHEN_LEAST = 0.8
+export const WHEN_UNDER = 0.6
+export function whenSize(room: number, name: number, gap: number, when: number): number {
+  const beside = (room - name - gap) / when
+  const k = beside >= WHEN_LEAST ? beside : Math.max(WHEN_UNDER, room / when)
+  return k >= 1 ? 1 : Math.floor(k * 1000) / 1000
+}
+/** The least the prayer's own name is drawn at, of its size, where the foot has no more to give (a Turkish «Öğle», a Malayalam
+ *  name: their letters reach far up and down). */
+export const NAME_LEAST = 0.76
+
+const LINE_VARS = ['--mh-when', '--mh-main', '--mh-under', '--mh-name'] as const
+const clearLine = (page: HTMLElement) => LINE_VARS.forEach((v) => page.style.removeProperty(v))
+/** The next prayer's line on such a day, its name at `size` of its own: its name and when on one row where they can be, eight
+ *  points by their ink under the band and between two rows. The foot of its letters on the screen, and the name's height. */
+function setLine(page: HTMLElement, size = 1): { foot: number; name: number } | null {
+  const main = page.querySelector<HTMLElement>('.mh-next-main')
+  const name = main?.querySelector<HTMLElement>('.mh-next-name')
+  const when = main?.querySelector<HTMLElement>('.mh-next-in')
+  const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect()
+  clearLine(page)
+  if (!main || !name || !when || !band) return null
+  if (size < 1) page.style.setProperty('--mh-name', String(size))
+  const wide = when.style.whiteSpace
+  when.style.whiteSpace = 'nowrap'
+  const k = whenSize(main.clientWidth, name.getBoundingClientRect().width, parseFloat(getComputedStyle(main).columnGap) || 0, when.getBoundingClientRect().width)
+  when.style.whiteSpace = wide
+  if (k < 1) page.style.setProperty('--mh-when', String(k))
+  const ink = (el: HTMLElement) => inkBox(el) ?? el.getBoundingClientRect()
+  const [n, w] = [ink(name), ink(when)]
+  const under = when.getBoundingClientRect().top > (n.top + n.bottom) / 2
+  page.style.setProperty('--mh-main', `${(8 - (Math.min(n.top, under ? n.top : w.top) - band.bottom)).toFixed(2)}px`)
+  if (under) page.style.setProperty('--mh-under', `${(8 - (w.top - n.bottom)).toFixed(2)}px`)
+  return { foot: Math.max(ink(name).bottom, ink(when).bottom), name: n.bottom - n.top }
 }
 
 /** The foot on a day of no occasion. An occasion's own is told by occ-air.ts (`set`). `on`: the mihrab's hero, on the page
@@ -52,23 +90,32 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
     const run = () => {
       if (!alive) return
       const line = [...page.querySelectorAll('.mh-body-top > .mh-occ, .mh-body-top > .mh-occ-note')].pop()
-      const name = page.querySelector<HTMLElement>('.mh-next-name')
-      const ink = name && (inkBox(name) ?? name.getBoundingClientRect())
-      set((was) => {
-        if (!line) return 0
-        const whole = scrolled(page) + was * s
-        return footFor({ line: line.getBoundingClientRect().bottom + whole, name: ink ? ink.bottom + whole : null }, barTop(page), s, window.innerHeight < SHORT)
-      })
+      // (a page drawn smaller, a look's own card, keeps the style sheet's)
+      const small = Math.abs(page.getBoundingClientRect().width - page.offsetWidth) > 1
+      if (!line || small) return clearLine(page), set(0)
+      const [y, bar, short] = [scrolled(page), barTop(page), window.innerHeight < SHORT]
+      const foot = line.getBoundingClientRect().bottom
+      // (the units given now, as the page draws them)
+      const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
+      let next = setLine(page)
+      // what the most of the foot leaves lacking, the prayer's name gives
+      for (let k = 1; next && !short && k > NAME_LEAST; ) {
+        const over = next.foot + y + given + 8 - bar - FOOT_MOST * s
+        if (over <= 0.25) break
+        k = Math.max(NAME_LEAST, Math.floor((k - Math.max(0.01, (over * k) / next.name)) * 1000) / 1000)
+        next = setLine(page, k)
+      }
+      set(footFor({ line: foot + y + given, next: next && next.foot + y + given }, bar, s, short))
     }
     run()
     afterFonts(run)
     window.addEventListener('resize', run)
-    // the next prayer's name, another at each prayer
+    // the next prayer's name, another at each prayer, and when, another at each minute
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(run) : null
-    const name = page.querySelector('.mh-next-name')
-    if (name) ro?.observe(name)
+    for (const el of page.querySelectorAll('.mh-next-name, .mh-next-in')) ro?.observe(el)
     return () => {
       alive = false
+      clearLine(page)
       ro?.disconnect()
       window.removeEventListener('resize', run)
     }

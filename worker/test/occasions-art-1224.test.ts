@@ -449,17 +449,25 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       if (cut === FOOT_MOST) expect([y('isha') - 9 >= BOX.hy, y('isha') - y('maghrib') >= 20]).toEqual([true, true])
     }
   })
-  it('a day with the next occasion’s line: the next prayer’s name over the bar on every phone; on a short one, where it cannot be, the line itself', async () => {
-    const { footFor, FOOT_MOST } = await import('../../web/src/v2/home/mihrab/foot')
-    // a tall phone: what the name lacks, with four points of air; nothing where it is over the bar; never more than the most
-    expect(footFor({ line: 600, name: 760 }, 728, 1, false)).toBe(36)
-    expect(footFor({ line: 600, name: 700 }, 728, 1, false)).toBe(0)
-    expect(footFor({ line: 668, name: 806 }, 728, 0.907, false)).toBe(FOOT_MOST)
-    // an SE: the name out of reach, so the line with its eight points; and the name where it is in reach
-    expect(footFor({ line: 590, name: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
-    expect(footFor({ line: 540, name: 600 }, 587, 1, true)).toBe(17)
-    // no name on the page (a city not chosen yet)
-    expect(footFor({ line: 570, name: null }, 587, 1, true)).toBe(0)
+  it('a day with the next occasion’s line: the next prayer’s line eight points over the bar on every phone; on a short one, where it cannot be, the occasion’s', async () => {
+    const { footFor, FOOT_MOST, WHEN_UNDER, whenSize } = await import('../../web/src/v2/home/mihrab/foot')
+    // a tall phone: what the line lacks with its eight points; nothing where it has them; never more than the most
+    expect(footFor({ line: 600, next: 760 }, 728, 1, false)).toBe(40)
+    expect(footFor({ line: 600, next: 720 }, 728, 1, false)).toBe(0)
+    expect(footFor({ line: 668, next: 806 }, 728, 0.907, false)).toBe(FOOT_MOST)
+    // an SE: out of reach, so the occasion's line with its eight points; and the prayer's where it is in reach
+    expect(footFor({ line: 590, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
+    expect(footFor({ line: 540, next: 600 }, 587, 1, true)).toBe(21)
+    // no next prayer on the page (a city not chosen yet)
+    expect(footFor({ line: 570, next: null }, 587, 1, true)).toBe(0)
+    // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
+    // wider than the row, and never under the least
+    expect(whenSize(342, 98, 14, 235)).toBe(0.978)
+    expect(whenSize(342, 160, 14, 262)).toBe(1)
+    expect(whenSize(342, 160, 14, 380)).toBe(0.9)
+    expect(whenSize(342, 160, 14, 480)).toBe(0.712)
+    expect(whenSize(342, 160, 14, 600)).toBe(WHEN_UNDER)
+    expect(whenSize(342, 100, 14, 200)).toBe(1)
   })
   it('a number is never parted from its word, and the Arabic of a count stands by itself', async () => {
     const { unparted } = await import('../../web/src/v2/daily/format')
