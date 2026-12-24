@@ -243,7 +243,7 @@ export function PrayerTimes() {
   // prayer's lapis tint; both as add271 has them on the classic screen, one at a time in the premium build.
   const isCurrentRow = (n: string) => isCurrentRowOf(state, n)
   const isNextRow = (n: string) => isNextRowOf(state, n, ONE_MARK)
-  // Friday in the place's own date (add-on 0072-add67 §1): the Dhuhr row is «الجمعة», «الفرض ٢ ✦ ٤ بعدها» under it.
+  // Friday in the place's own date (add-on 0072-add67 §1): the Dhuhr row is «الجمعة», «الفرض ٢، بعدها ٤» under it.
   const friday = isFridayYmd(ymdIn(now, tz))
   const setP = (c: PrayerChoices) => {
     setChoices(c)

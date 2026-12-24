@@ -35,6 +35,9 @@ const root = { dataset: { style: 'ink', ink: 'day' } as Record<string, string>, 
 vi.stubGlobal('document', { documentElement: root, visibilityState: 'visible', addEventListener: () => undefined, removeEventListener: () => undefined })
 vi.mock('../../web/src/v2/daily/day-clock', () => ({ useDaySky: () => ({ state: 'morning' }) }))
 vi.mock('../../web/src/v2/daily/names/time-layers-lazy', () => ({ TimeLayer: () => null }))
+/** What the phone's compass says to the qibla's page here. */
+const phone: { heading: number | null; accuracy: number | null; sensor: string } = { heading: null, accuracy: null, sensor: 'idle' }
+vi.mock('../../web/src/v2/polish/qibla/use-qibla-sensor', () => ({ useQiblaSensor: () => ({ ...phone, start: async () => undefined }) }))
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
@@ -84,6 +87,18 @@ const { InkDraw } = await import('../../web/src/v2/in-style')
 const { default: CalendarInk } = await import('../../web/src/theme/calendar/CalendarInk')
 const { default: CalendarPremium } = await import('../../web/src/v2/polish/calendar/CalendarPremium')
 const { monthAround, noon } = await import('../../web/src/v2/daily/calendar-model')
+const { default: MosquesPremium } = await import('../../web/src/v2/polish/mosques/MosquesPremium')
+const { default: MosquesInk } = await import('../../web/src/theme/mosques/MosquesInk')
+const { QIBLA_PREMIUM_TEXT } = await import('../../web/src/v2/polish/qibla/strings-qibla-premium')
+const { default: QiblaPremium } = await import('../../web/src/v2/polish/qibla/QiblaPremium')
+const { default: QiblaInk } = await import('../../web/src/theme/qibla/QiblaInk')
+const { createContext } = await import('../../web/node_modules/react')
+const { ListenAyah } = await import('../../web/src/listen/Listen')
+// the answer card's context, which listen/Listen.tsx makes behind VITE_POLISH_ASK
+;(ListenAyah as { askCard?: unknown }).askCard ??= createContext(null)
+const { default: AskPremium, AskLoading } = await import('../../web/src/v2/polish/ask/AskPremium')
+const { default: AskInk } = await import('../../web/src/theme/ask/AskInk')
+const { ASK_PREMIUM_TEXT } = await import('../../web/src/v2/polish/ask/strings-ask-premium')
 const { MY_CALENDAR_TEXT } = await import('../../web/src/native/my-calendar-strings')
 const { dayKey, MY_FASTS_KEY, ymdOfDate } = await import('../../web/src/native/my-calendar')
 const { fastDayLocal } = await import('../../web/src/v2/daily/fasting-model')
@@ -518,6 +533,132 @@ describe('1–2. nothing missing, nothing new: the library', () => {
   })
 })
 
+describe('1–2. nothing missing, nothing new: the mosques', () => {
+  const near = (id: string, name: string | null, dLat: number, street: string | null = null) => ({ id, name, street, lat: RIYADH.lat + dLat, lng: RIYADH.lng })
+  const leave = { on: true, min: 10, prayers: ['fajr', 'asr'] }
+  const SAVED: Record<string, unknown> = {
+    'no place yet': null,
+    'nothing kept': {},
+    '«مسجدي» and «جامع الجمعة»': { mine: near('a', 'مسجد الرحمة', 0.003), jumua: near('b', null, 0.006, 'شارع الأمير'), leave },
+    'the kept one far from here': { mine: near('a', 'جامع بعيد', 0.09), jumua: null, leave },
+  }
+  for (const [name, kept] of Object.entries(SAVED))
+    it(`${name}: every text and name of the ornate page, in every language`, () => {
+      vi.useFakeTimers({ now: new Date('2026-12-15T12:31:00+03:00') })
+      const bad: string[] = []
+      for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        localStorage.clear()
+        if (kept) localStorage.setItem('muslim.place.v1', JSON.stringify(RIYADH))
+        if (kept && 'mine' in (kept as object)) localStorage.setItem('muslim.mosques.v1', JSON.stringify(kept))
+        const was = render(lang, h(MosquesPremium as never))
+        const now = render(lang, h(MosquesInk as never, null, h(MosquesPremium as never)))
+        expect(says(was).runs.length, lang).toBeGreaterThan(kept ? 6 : 4)
+        // the way to the prayer has its name for a reader, as its board shows no title over it
+        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        // what it adds: «غيّر المكان», written where the ornate page only names it
+        for (const a of added(was, now)) if (a !== flat(QIBLA_PREMIUM_TEXT[lang].changePlace)) bad.push(`${lang}: new «${a}»`)
+      }
+      vi.useRealTimers()
+      localStorage.clear()
+      expect(bad).toEqual([])
+    })
+})
+
+describe('1–2. nothing missing, nothing new: the qibla', () => {
+  // the qibla of Riyadh is 244° from north
+  const STATES: Record<string, Partial<typeof phone> & { place?: null; app?: boolean }> = {
+    'no place yet': { place: null },
+    'the compass not started, in the app': { app: true },
+    'far to the right': { sensor: 'on', heading: 200, accuracy: 5 },
+    'a little to the left': { sensor: 'on', heading: 254, accuracy: 5 },
+    'facing it, its compass weak': { sensor: 'on', heading: 244, accuracy: 60 },
+    'the compass refused': { sensor: 'denied' },
+    'no compass in this phone': { sensor: 'none' },
+  }
+  for (const [name, o] of Object.entries(STATES))
+    it(`${name}: every text and name of the ornate page, in every language, and the approved dial as it is`, () => {
+      vi.useFakeTimers({ now: new Date('2026-12-15T12:31:00+03:00') })
+      Object.assign(phone, { heading: null, accuracy: null, sensor: 'idle' }, o)
+      Object.assign(globalThis, { __qiblaRemindersHere: !!o.app })
+      const bad: string[] = []
+      for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        localStorage.clear()
+        if (o.place !== null) localStorage.setItem('muslim.place.v1', JSON.stringify(RIYADH))
+        const was = render(lang, h(QiblaPremium as never))
+        const now = render(lang, h(QiblaInk as never, null, h(QiblaPremium as never)))
+        expect(says(was).runs.length, lang).toBeGreaterThan(6)
+        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        // what it adds: the reminder's own words, which the ornate page gives a reader alone
+        const own = [QIBLA_PREMIUM_TEXT[lang].remind, QIBLA_PREMIUM_TEXT[lang].remindSub].map(flat)
+        for (const a of added(was, now)) if (!own.includes(a)) bad.push(`${lang}: new «${a}»`)
+        const dial = (html: string) => /<svg class="dt-compass[\s\S]*?<\/svg>/.exec(html)![0].replace(/qd[A-Za-z0-9]+?(?=bz|gold|pp|gg|gl|")/g, '')
+        expect(dial(now), lang).toBe(dial(was))
+      }
+      vi.useRealTimers()
+      localStorage.clear()
+      delete (globalThis as { __qiblaRemindersHere?: boolean }).__qiblaRemindersHere
+      expect(bad).toEqual([])
+    })
+})
+
+describe('1–2. nothing missing, nothing new: «اسأل»', () => {
+  const kept = JSON.stringify({ type: 'answer' })
+  const RECENT = [
+    { id: 'a', q: 'لماذا يعبد المسلمون الكعبة؟', at: Date.parse('2026-12-15T10:00:00+03:00'), lang: 'ar', raw: kept },
+    { id: 'b', q: 'ما هي أركان الإسلام؟', at: Date.parse('2026-12-14T10:00:00+03:00'), lang: 'ar' },
+    { id: 'c', q: 'What is Islam?', at: Date.parse('2026-12-02T10:00:00+03:00'), lang: 'en' },
+  ]
+  const props = (lang: Lang, o: object = {}) => {
+    const box = h('div', { className: 'composer' }, h('textarea', { 'aria-label': STRINGS[lang].inputLabel }))
+    return { turns: [], online: true, busy: false, onAsk: noop, onOpen: noop, onRetry: noop, onNewChat: noop, onSettings: noop, onLang: noop, langLabel: 'العربية', langAria: 'اللغة: العربية', composer: box, renderRes: () => h('p', { className: 'card' }, 'x'), ...o }
+  }
+  const page = (lang: Lang, o: object = {}) => {
+    const { onOpen, onNewChat, ...p } = props(lang, o)
+    return { ...p, open: onOpen, newChat: onNewChat, reply: (x: { status: string; stage?: 'search' | 'review' }) => (x.status === 'loading' ? h(AskLoading, { stage: x.stage ?? 'search' }) : p.renderRes()) }
+  }
+  const STARTS: Record<string, { store?: Record<string, unknown>; props?: object }> = {
+    'as it first opens': {},
+    'with what was asked before: today, yesterday and a date': { store: { 'muslim.ask.recent.v1': RECENT } },
+    'not keeping what is asked': { store: { 'muslim.ask.recent.v1': RECENT, 'muslim.ask.prefs.v1': { keepRecent: false, autoRetry: true } } },
+    'with no connection': { props: { online: false } },
+  }
+  for (const [name, o] of Object.entries(STARTS))
+    it(`the start, ${name}: every text and name of the ornate page, in every language`, () => {
+      vi.useFakeTimers({ now: new Date('2026-12-15T12:31:00+03:00') })
+      const bad: string[] = []
+      for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        localStorage.clear()
+        for (const [k, v] of Object.entries(o.store ?? {})) localStorage.setItem(k, JSON.stringify(v))
+        const was = render(lang, h(AskPremium as never, props(lang, o.props) as never))
+        const now = render(lang, h(AskInk as never, { p: page(lang, o.props) } as never))
+        expect(says(was).runs.length, lang).toBeGreaterThan(8)
+        expect(was.includes(ASK_PREMIUM_TEXT[lang].recentTitle), `${lang}: the recent list`).toBe(name.startsWith('with what'))
+        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        for (const a of added(was, now)) bad.push(`${lang}: new «${a}»`)
+      }
+      vi.useRealTimers()
+      localStorage.clear()
+      expect(bad).toEqual([])
+    })
+  it('a conversation: the question under «سؤالك», its two honest steps while it waits, the ways out; but the app’s name before each reply, which its board has not', () => {
+    const bad: string[] = []
+    for (const lang of INTERFACE_LANGS as readonly Lang[])
+      for (const [status, stage] of [['loading', 'search'], ['loading', 'review'], ['done']] as const) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        const turns = [{ id: 1, q: 'ما القبلة؟', status: 'done' }, { id: 2, q: 'لماذا يعبد المسلمون الكعبة؟', status, stage }]
+        const was = render(lang, h(AskPremium as never, props(lang, { turns, busy: status === 'loading' }) as never)).replace(/<p class="ak-who"[\s\S]*?<\/p>/g, '')
+        const now = render(lang, h(AskInk as never, { p: page(lang, { turns, busy: status === 'loading' }) } as never))
+        expect(says(was).runs.length, lang).toBeGreaterThan(5)
+        for (const m of missing(was, now)) bad.push(`${lang} ${status}: ${m}`)
+        for (const a of added(was, now)) bad.push(`${lang} ${status}: new «${a}»`)
+      }
+    expect(bad).toEqual([])
+  })
+})
+
 describe('3. «قوس اليوم»', () => {
   const opts = prayerOptions(resolvePrayer(CHOICES as never, RIYADH as never))
   const day = (d: number) => dayTimes(RIYADH, { y: 2026, m: 12, d }, opts)
@@ -602,7 +743,7 @@ describe('4. a time with its day period small beside it keeps every character', 
   })
 })
 
-const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css', 'calendar/calendar-ink.css', 'library/library-ink.css'].map((f) => `web/src/theme/${f}`)
+const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css', 'calendar/calendar-ink.css', 'library/library-ink.css', 'mosques/mosques-ink.css', 'qibla/qibla-ink.css', 'ask/ask-ink.css'].map((f) => `web/src/theme/${f}`)
 /** The CSS as [selector, declarations] pairs, the conditional groups (@media, @supports) opened. */
 function rules(css: string): { sel: string; decl: [string, string][] }[] {
   const out: { sel: string; decl: [string, string][] }[] = []
@@ -614,7 +755,7 @@ function rules(css: string): { sel: string; decl: [string, string][] }[] {
 
 describe('5. the style sheets', () => {
   it('every rule names a class of the kit or of its screen, or stands under the root’s data-style="ink"', () => {
-    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb|cl|lbi)(-[a-z-]+)?)(?![\w-])/
+    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb|cl|lbi|mo|qb|aq)(-[a-z-]+)?)(?![\w-])/
     for (const f of SHEETS)
       for (const { sel } of rules(read(f)))
         for (const one of sel.split(/,(?![^(]*\))/).map((x) => x.trim())) expect(own.test(one) || one.startsWith(":root[data-style='ink']"), `${f}: ${one}`).toBe(true)
@@ -662,7 +803,7 @@ describe('5. the style sheets', () => {
   it('every ring round a control is drawn in --edge; the hairline rings that stay are round what is not pressed', () => {
     // (the chosen part of a split switch has no ring of its own inside its field's edge: the second list, item 7; the days still to
     // come in «المسلم الجديد» are in --edge too, its item 9)
-    const still = ['.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
+    const still = ['.mo-say-ic', '.v2-tip', '.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
     const all = [...new Set([...SHEETS, 'web/src/theme/ink-components.css', ...['ward/ward', 'goals/goals', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)])]
     const bad: string[] = []
     for (const f of all)
@@ -673,7 +814,7 @@ describe('5. the style sheets', () => {
   it('what is off is in the quiet grey alone: the switches and the bell; what is on, and every other edge, is not (the second list, item 6)', () => {
     const off = [...SHEETS, 'web/src/theme/ink-components.css', ...['goals/goals', 'ward/ward', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)]
     const uses = [...new Set(off)].flatMap((f) => rules(read(f)).filter(({ decl }) => decl.some(([, v]) => v.includes('var(--off)'))).map(({ sel }) => sel.replace(":root[data-style='ink']:not([data-ink-home]) ", '')))
-    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.switch::before', '.ti-bell'])
+    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.ik-page.aq .aq-reply .ak-sw::before', '.switch::before', '.ti-bell'])
   })
   // item 11: one time stood four times on the times' screen; the last line keeps its first words, a sentence in every language
   it('«وقت الظهر قائم» is what stands before the dash, in every language, with the prayer and no time', () => {
@@ -685,14 +826,16 @@ describe('5. the style sheets', () => {
       expect(parts[1], lang).toContain('{t}')
     }
   })
-  it('no colour but the root’s names, the white of the filled star, the breath of gold under the words to say, and the books’ cloth', () => {
+  it('no colour but the root’s names, the white of the filled star, the star’s own gold, the breath of gold under the words to say, and the books’ cloth', () => {
     const found = new Set<string>()
     for (const f of SHEETS)
       for (const { decl } of rules(read(f)))
         for (const [k, v] of decl) if (!/mask/.test(k)) for (const c of v.match(/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)/gi) ?? []) found.add(c)
     // library/ink/addendum.md 1, 4: the five cloths, their gold, the title's, the ribbon, and the light at the hinge
     const cloth = ['#24365a', '#5e2629', '#2c4537', '#6e4527', '#202429', '#c9a86a', '#e2c68b', '#9e3a30', 'rgba(255, 255, 255, 0.06)']
-    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth].sort())
+    expect([...found].sort()).toEqual(['#fff', '#b8913f', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth].sort())
+    // the star before a part of an answer (theme/ask) is the one before the page's own sections
+    expect(read('web/src/v2/ornament/ornament.css')).toMatch(/\.ilm-star-mini path \{\s*fill: #b8913f;/)
   })
   it('Markazi’s faces hold no Latin letter: the Arabic files’ «A» is never drawn', () => {
     const css = read('web/src/theme/fonts/markazi.css').replace(/\/\*[\s\S]*?\*\//g, '')
@@ -704,6 +847,43 @@ describe('5. the style sheets', () => {
       for (const ch of 'AZazÁĂ0-') expect(covers(ch.codePointAt(0)!), ch).toBe(false)
       for (const ch of 'العصر٢٠٢٦۲۰ٹڈےگ ') expect(covers(ch.codePointAt(0)!), ch).toBe(true)
     }
+  })
+})
+
+describe('the screens’ effects', () => {
+  it('none hands React what a scroll answers: in newer engines it is a promise, and the page falls when the effect is cleaned', () => {
+    const walk = (d: string): string[] => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []))
+    const files = walk('web/src')
+    expect(files.length).toBeGreaterThan(300)
+    for (const f of files) expect(read(f), f).not.toMatch(/use(?:Layout)?Effect\(\(\) => [^{(\n]*\bscroll(?:To|By|IntoView)?\(/)
+  })
+})
+
+// the council of 24 Dec 2026, its second list's last part: Arabic alone, in both looks
+describe('the council’s words', () => {
+  it('as it wrote them; and the two names it kept', async () => {
+    const { READING } = await import('../../web/src/v2/reading/strings')
+    const { NO_ARABIC_VOICE } = await import('../../web/src/listen/strings')
+    const { CARDS } = await import('../../web/src/v2/cards/strings')
+    const { NM } = await import('../../web/src/starter/new-muslim/strings')
+    const { MQ_PREMIUM_TEXT } = await import('../../web/src/v2/polish/mawaqif/strings-mawaqif-premium')
+    const { pagesPerPrayer } = await import('../../web/src/v2/wird/per-prayer')
+    const { sunanLine } = await import('../../web/src/v2/daily/sunan')
+    expect([READING.ar.wardReminderSub, NO_ARABIC_VOICE, CARDS.ar.makeWhole, pagesPerPrayer(4, 'ar'), LIB.ar.intro, TOOLS.ar.cat['302'], TOOLS.ar.cat['308'], NM.ar.next, NM.ar.skip, sunanLine('dhuhr', 'ar')!.text]).toEqual([
+      'يظهر التذكير عند فتح التطبيق',
+      'لا صوت عربيًّا في جهازك. ثبّته من إعدادات الجهاز',
+      'شارك الدرس كله',
+      'نحو ٤ صفحات بعد كل صلاة',
+      'كل كتاب ينقل منه التطبيق، بعنوانه ومؤلفه ورابطه.',
+      'أذكار في كل وقت',
+      'ما يطرأ عليك',
+      'أتممت اليوم',
+      'تخطَّ اليوم',
+      'قبلها ٤، الفرض ٤، بعدها ٢',
+    ])
+    expect([MQ_PREMIUM_TEXT.ar.tabMawaqif, MQ_PREMIUM_TEXT.ar.tabDuas]).toEqual(['أذكار المواقف', 'أذكار وأدعية'])
+    // the Arabic voice's sentence is said in the Arabic interface of the Arabic voice alone
+    expect(read('web/src/listen/Listen.tsx')).toContain("const line = lang === 'ar' && tag.split('-')[0] === 'ar' ? NO_ARABIC_VOICE : LISTEN[lang].installVoice.replace('{lang}', langName(tag, lang))")
   })
 })
 
@@ -721,13 +901,17 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const ListInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
       ['web/src/v2/daily/tasbih/Tasbih.tsx', /const TasbihInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_TASBIH === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/tasbih\/TasbihInk'\)\) : null/],
       ['web/src/v2/daily/Calendar.tsx', /const CalendarInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/calendar\/CalendarInk'\)\) : null/],
+      ['web/src/v2/daily/Mosques.tsx', /const MosquesInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_QIBLA === 'on' && import\.meta\.env\.VITE_POLISH_MOSQUES === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/mosques\/MosquesInk'\)\) : null/],
+      ['web/src/v2/daily/Qibla.tsx', /const QiblaInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_QIBLA === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/qibla\/QiblaInk'\)\) : null/],
+      // (its file is itself behind VITE_POLISH_ASK, App.tsx)
+      ['web/src/v2/polish/ask/AskPremium.tsx', /const AskInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/ask\/AskInk'\)\) : null/],
       // (its file is itself behind VITE_POLISH_LIBRARY, App.tsx)
       ['web/src/library/premium/LibraryPremium.tsx', /const LibraryInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/library\/LibraryInk'\)\) : null/],
       ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
     ]
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)
     // a state handed over through the context: asked for behind the switch alone, so nothing of it is left without it
-    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih'], ['web/src/v2/polish/calendar/CalendarPremium.tsx', 'calendar'], ['web/src/quran/QuranIndex.tsx', 'suras']])
+    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih'], ['web/src/v2/polish/calendar/CalendarPremium.tsx', 'calendar'], ['web/src/quran/QuranIndex.tsx', 'suras'], ['web/src/v2/polish/mosques/MosquesPremium.tsx', 'mosques'], ['web/src/v2/polish/qibla/QiblaPremium.tsx', 'qibla']])
       expect(read(f), f).toMatch(new RegExp(`const draw = import\\.meta\\.env\\.VITE_THEME_INK === 'on' \\? useContext\\(InkDraw\\)\\.${k} : undefined\\n\\s+if \\(import\\.meta\\.env\\.VITE_THEME_INK === 'on' && draw\\)`))
     // the reading mode's other drawing is folded out of a build without the switch
     expect(read('web/src/v2/daily/adhkar/focus/AdhkarFocus.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && draw) {")

@@ -16,7 +16,7 @@
 //   - with no connection: the calm paper line, then under the connection's card «أعد السؤال تلقائيًا» (on by default; App
 //     asks again once, on the browser's «online» while the app is open) and «إجاباتك المحفوظة».
 // Nothing of the recent list or the saved answers is sent anywhere (ask-store.ts).
-import { Suspense, useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type Context, type CSSProperties, type ReactNode } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type Context, type CSSProperties, type ReactNode } from 'react'
 import type { AskResponse } from '../../../../../shared/api'
 import { IconPen, IconSliders } from '../../../components/Icons'
 import { ListenAyah, type AskCardCtx, type AskCardHost } from '../../../listen/Listen'
@@ -28,6 +28,7 @@ import { reduced } from '../../motion/tokens'
 import { useDaySky } from '../../daily/day-clock'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { lightOf } from '../../home/wcard/wcard-model'
+import { InStyle } from '../../in-style'
 import { IcGlobeSmall } from '../../lang/icons'
 import type { InkAxes } from '../../ink-centre'
 import { PaintedHeader } from '../header/PaintedHeader'
@@ -39,6 +40,10 @@ import { whenOf } from './when'
 import '../../motion/motion.css'
 import '../empty/premium-empty.css'
 import './ask-premium.css'
+
+// «حبر» (relay/w1/topics/design-system-ink.md; the board answer.png of all-pages-1224): the conversation in the reader's other
+// style, in a build with VITE_THEME_INK=on (this file is itself behind VITE_POLISH_ASK, App.tsx). Off, the literal null.
+const AskInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/ask/AskInk')) : null
 
 export type AskTurn = {
   id: number
@@ -114,7 +119,7 @@ const AkStar = () => (
 )
 
 /** A value of the device's store, read again at each change (ask-store.ts ASK_STORE_EVENT). */
-function useKept<T>(read: () => T, key: string): T {
+export function useKept<T>(read: () => T, key: string): T {
   const [v, setV] = useState(read)
   useEffect(() => {
     const on = () => setV(read())
@@ -386,6 +391,17 @@ type Props = {
   composer: ReactNode
 }
 
+/** What this page shows and does, for another drawing of it («حبر», theme/ask/AskInk.tsx): a conversation's questions, each one's
+ *  reply in the app's own cards as they are here (with «احفظ» in its row, the search's steps while it waits, and what stands under
+ *  the connection's card), the page's own ways out; and with no question yet, what the start screen asks and opens (its lists are
+ *  the device's own, ask-store.ts). */
+export type AskPage = Pick<Props, 'turns' | 'online' | 'busy' | 'onAsk' | 'onSettings' | 'onLang' | 'langLabel' | 'langAria' | 'composer'> & {
+  /** A kept reply of the recent list opened with no request. */
+  open: (q: string, raw: string) => void
+  reply: (turn: AskTurn) => ReactNode
+  newChat: () => void
+}
+
 /** The turns asked again by themselves since the app opened (item د: once each; App's ids are unique while it runs). */
 const RETRIED = new Set<number>()
 
@@ -513,7 +529,7 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
     if (turn.status !== 'done' || !S.keepable(turn.res)) return null
     return <SaveButton q={turn.q} raw={turn.raw ?? JSON.stringify(turn.res)} />
   }, [])
-  return (
+  const page = (
     <div
       ref={root}
       className={`dt-screen pe ak pe-enter${start ? ' is-start' : ''}`}
@@ -607,4 +623,33 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       </main>
     </div>
   )
+  // «حبر»: the same page in the reader's other style (in-style.tsx)
+  if (import.meta.env.VITE_THEME_INK === 'on' && AskInk) {
+    const p: AskPage = {
+      turns,
+      online,
+      busy,
+      onAsk,
+      open,
+      onSettings,
+      onLang,
+      langLabel,
+      langAria,
+      composer,
+      newChat: () => {
+        markBack()
+        onNewChat()
+      },
+      reply: (turn) => (
+        <>
+          <AskPremiumCard.Provider value={{ save: save(turn), listenAyah: true }}>
+            {turn.status === 'loading' ? <AskLoading stage={turn.stage ?? 'search'} /> : <Suspense fallback={<AskLoading stage={turn.stage ?? 'search'} />}>{renderRes(turn)}</Suspense>}
+          </AskPremiumCard.Provider>
+          {(turn.status === 'network' || turn.status === 'offline') && !online && <OfflineExtras />}
+        </>
+      ),
+    }
+    return <InStyle ink={<AskInk p={p} />} ornate={page} />
+  }
+  return page
 }

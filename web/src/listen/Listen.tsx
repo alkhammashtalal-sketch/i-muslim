@@ -16,7 +16,7 @@ import { contentDir, nativeName } from '../v2/lang/served'
 import { ensureVoices, releaseKey, reciteNow, recitedKey, speakNow, stopSpeaking, useSpeaking, voiceFor, voicesNow } from './engine'
 import { speakableText, type SpeakGuard, type SpeakRole } from './guard'
 import { nameInAyah } from './name-word'
-import { LISTEN } from './strings'
+import { LISTEN, NO_ARABIC_VOICE } from './strings'
 import './listen.css'
 
 /** «اسأل» in the premium design (B19, v2/polish/ask/AskPremium.tsx provides it per turn): `save` is the turn's «احفظ /
@@ -192,7 +192,8 @@ function MissingVoice({ tag }: { tag: string }) {
     return true
   })
   if (!mine) return null
-  return <p className="hear-missing">{LISTEN[lang].installVoice.replace('{lang}', langName(tag, lang))}</p>
+  const line = lang === 'ar' && tag.split('-')[0] === 'ar' ? NO_ARABIC_VOICE : LISTEN[lang].installVoice.replace('{lang}', langName(tag, lang))
+  return <p className="hear-missing">{line}</p>
 }
 
 type SpeakProps = {

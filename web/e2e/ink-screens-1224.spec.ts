@@ -10,7 +10,8 @@
 //   4 a control 44 to the finger; the head's title in the middle of the screen; the last thing to press above the floating
 //     bar; the framed words centred by their ink;
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
-//   6 the tasbih's number in the middle of its dial at every length; 7 a press counted once, and where it should be.
+//   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
+//     once, and where it should be.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -21,6 +22,7 @@ import { expect, test, type Page } from '@playwright/test'
 import counts from '../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../data/adhkar-highlights.json' with { type: 'json' }
 import split from '../../data/adhkar-split.json' with { type: 'json' }
+import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import steps from '../src/starter/new-muslim/texts/base.json' with { type: 'json' }
 import { inkCentred } from './helpers/ink'
@@ -40,6 +42,29 @@ const RECITERS = {
   'imuslim.downloads.v1': { 54: Object.fromEntries(Array.from({ length: 36 }, (_, i) => [i + 1, 9_000_000])), 92: { 67: 9_000_000, 78: 9_000_000 } },
   'imuslim.downloads.queue.v1': { read: 54, left: Array.from({ length: 78 }, (_, i) => 37 + i), paused: true },
 }
+/** What /api/ask answers, by the kind of reply: the fixture of the answer's own spec, a referral and the apology. */
+const REPLIES = {
+  answer: kaaba,
+  referral: { type: 'referral', level: 'C', message: 'هذا السؤال يحتاج فتوى من جهة مختصة', link: 'https://www.alifta.gov.sa' },
+  abstain: { type: 'abstain', message: 'لم أجد نصًا في المصادر المعتمدة يطابق سؤالك، ولا أُنشئ نصوصًا من عندي.', link: 'https://www.alifta.gov.sa' },
+} as const
+let reply: keyof typeof REPLIES = 'answer'
+/** Two questions asked before on this phone, one with its answer kept. */
+const RECENT = {
+  'muslim.ask.recent.v1': [
+    { id: 'r0', q: 'لماذا يعبد المسلمون الكعبة؟', at: Date.parse('2026-12-15T10:00:00+03:00'), lang: 'ar', raw: JSON.stringify(kaaba) },
+    { id: 'r1', q: 'ما هي أركان الإسلام؟', at: Date.parse('2026-12-10T10:00:00+03:00'), lang: 'ar' },
+  ],
+}
+/** Five mosques round the place, as /api/mosques gives them (their names the board's): two of them kept on the phone. */
+const MOSQUES = ([['m1', 'مسجد الرحمة', 15, 350], ['m2', 'جامع الإحسان', 200, 620], ['m3', 'مسجد التقوى', 300, 980], ['m4', 'مسجد النور', 322, 1400], ['m5', 'جامع الهدى', 72, 2100]] as const).map(([id, name, deg, m]) => ({
+  id,
+  name,
+  street: null,
+  lat: PLACE.lat + (m * Math.cos((deg * Math.PI) / 180)) / 111_320,
+  lng: PLACE.lng + (m * Math.sin((deg * Math.PI) / 180)) / (111_320 * Math.cos((PLACE.lat * Math.PI) / 180)),
+}))
+const KEPT_MOSQUES = { 'muslim.mosques.v1': { mine: MOSQUES[0], jumua: MOSQUES[1], leave: { on: false, min: 10, prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] } } }
 const SCREENS = [
   { key: 'times', route: '/today/times', on: '[data-testid="times-ink"]' },
   { key: 'month', route: '/today/month', on: '[data-testid="month-ink"]' },
@@ -74,13 +99,29 @@ const SCREENS = [
   { key: 'language', route: '/language', on: '.lgi .lp-row' },
   { key: 'about', route: '/#about', on: '.abi .abi-page' },
   { key: 'sources', route: '/sources', on: '.sri .sr-row' },
+  { key: 'mosques', route: '/today/mosques', on: '.mo [data-testid="mo-list"]', store: KEPT_MOSQUES },
+  { key: 'around', route: '/today/mosques', on: '.mo .mo-loc', store: KEPT_MOSQUES, press: '[data-testid$="-tab-around"], [data-testid$="-dot-m2"]' },
+  { key: 'qibla', route: '/today/qibla', on: '.qb .qb-dial svg' },
+  { key: 'ask', route: '/ask', on: '.aq .aq-start', store: RECENT },
+  { key: 'answer', route: '/ask', on: '#q', ask: 'answer' },
+  { key: 'referral', route: '/ask', on: '#q', ask: 'referral' },
+  { key: 'abstain', route: '/ask', on: '#q', ask: 'abstain' },
 ] as const
-type Screen = { key: string; route: string; on: string; store?: Readonly<Record<string, unknown>> }
+type Screen = {
+  key: string
+  route: string
+  on: string
+  store?: Readonly<Record<string, unknown>>
+  /** Pressed one after the other once the page is up, in either style: another part of the screen. */
+  press?: string
+  /** A question asked once the page is up, and the kind of reply it gets (REPLIES). */
+  ask?: keyof typeof REPLIES
+}
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
 const shown = SCREENS.filter((x) => !ONLY.length || ONLY.includes(x.key))
 /** INK_LANGS=ar,en: the first test in these alone, while one of them is drawn. */
-const SAID = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
+const TONGUES = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
 type Style = 'ink' | 'ornate'
 
 /** The three lists where the tree has no rows: the repository's own reviewed segments and counts, for the look alone. */
@@ -110,6 +151,8 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await workerRoutes(page, undefined, { samples: true })
+    await page.route(/\/api\/mosques(\?|$)/, (r) => r.fulfill({ json: { mosques: MOSQUES } }))
+    await page.route(/\/api\/ask(\?|$)/, (r) => r.fulfill({ json: { ...REPLIES[reply], ...(reply === 'answer' ? { answer_lang: 'ar' } : {}) } }))
     if (!HAVE_ROWS) {
       await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
       await page.route(/\/api\/adhkar\/hadith\/\d+(\?|$)/, (r) => r.fulfill({ json: one(new URL(r.request().url()).pathname.split('/').pop()!) }))
@@ -144,6 +187,13 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
   await page.waitForLoadState('networkidle').catch(() => undefined)
   await page.evaluate(() => document.fonts.ready)
   if (style === 'ink') await page.locator(x.on).first().waitFor()
+  for (const sel of x.press?.split(', ') ?? []) await page.locator(sel).first().click()
+  if (x.ask) {
+    reply = x.ask
+    await page.locator('#q').fill('لماذا يعبد المسلمون الكعبة؟')
+    await page.locator('.send').click()
+    await page.locator('.turn .card').first().waitFor()
+  }
   await page.waitForTimeout(600)
   expect(await page.evaluate(() => document.documentElement.dataset.style), `${x.key}: the style`).toBe(style)
 }
@@ -173,12 +223,12 @@ const words = (page: Page, but = 'none') =>
 
 /** What the council of 24 Dec 2026 put elsewhere in «حبر» (its second list), by the ornate page's own elements: the plan's pause and its
  *  new start, at the end of its days (item 21; test 29), a month with no day fasted (11), a situation's dots, «١ من ١٢» in
- *  their place (14; test 28). */
-const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots'
+ *  their place (14; test 28); and the app's own name over each reply, which the board of the answer has not (answer.png). */
+const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who'
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0
-  for (const lang of SAID)
+  for (const lang of TONGUES)
     for (const at of ['day', 'night'] as const)
       for (const x of shown) {
         await open(page, x, { style: 'ornate', lang, at })
@@ -281,7 +331,7 @@ const narrow = (page: Page, safe: number) =>
     const walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 6's)
+      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 17's)
       if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n')) continue
       const cs = getComputedStyle(p)
       if (cs.visibility === 'hidden' || !p.checkVisibility()) continue

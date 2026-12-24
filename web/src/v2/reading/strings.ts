@@ -74,7 +74,7 @@ const ar = {
   khatmaComplete: 'أتممت الختمة، تقبّل الله منك.',
   khatmaAgain: 'ابدأ ختمة جديدة',
   wardReminder: 'تذكير بالورد',
-  wardReminderSub: 'داخل التطبيق، حتى تصل التنبيهات',
+  wardReminderSub: 'يظهر التذكير عند فتح التطبيق',
   wardReminderPush: "كل يوم بعد العشاء بنصف ساعة", // reply 0032 part E: the reminder as a notification; Isha + 30 minutes, said in words (reply 0031-add16 §7)
   wardReminderNoPlace: "حدّد مدينتك في المواقيت أولًا؛ التذكير بعد عشائها بنصف ساعة.",
   wardReminderLine: 'ورد اليوم ينتظرك: {portion}',

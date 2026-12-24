@@ -160,7 +160,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     explanation: 'الشرح',
     footnotes: 'حواشي الترجمة',
     wholeLesson: 'الدرس كله',
-    makeWhole: 'شارك العلم من الدرس كله',
+    makeWhole: 'شارك الدرس كله',
     hadithMeaning: 'المعنى الإجمالي',
     partOf: 'الجزء {i} من {n}',
     postGroup: 'المنشور {k} ({a}–{b})',

@@ -1,11 +1,12 @@
 // The fard and the regular sunnahs (السنن الرواتب) under each prayer's name (add-on 0072-add59, Talal's choice of 1
 // November 05:38, «النسخة الواضحة»): one small line, the sunnah before, the fard and the sunnah after, in the large
 // «مواقيت اليوم» widget on iOS and Android and on the times page (PrayerTimes.tsx), the same words in both.
-//   الفجر «٢ قبلها، الفرض ٢»، الظهر «٤ قبلها، الفرض ٤، ٢ بعدها»، العصر «الفرض ٤»، المغرب «الفرض ٣، ٢ بعدها»،
-//   العشاء «الفرض ٤، ٢ بعدها» (the add-on's «·» as a comma in Arabic, sunanSep below). No line for sunrise, the middle of the night or the last third.
+//   الفجر «قبلها ٢، الفرض ٢»، الظهر «قبلها ٤، الفرض ٤، بعدها ٢»، العصر «الفرض ٤»، المغرب «الفرض ٣، بعدها ٢»،
+//   العشاء «الفرض ٤، بعدها ٢» (the add-on's «·» as a comma in Arabic, sunanSep below; each word before its number, as «الفرض ٤»
+//   has it, since the council of 24 Dec 2026, its second list). No line for sunrise, the middle of the night or the last third.
 //   No sunnah for Asr, none before Maghrib (11253 is not a ratiba).
-// Friday (add-on 0072-add67 §1, correcting add59's «الجمعة بلا تغيير»): the Dhuhr row becomes «الجمعة» with «الفرض ٢، ٤
-// بعدها» under it, and no «قبلها»: Abu Huraira's four after the Jumu'ah (HadeethEnc 65764, Muslim), and
+// Friday (add-on 0072-add67 §1, correcting add59's «الجمعة بلا تغيير»): the Dhuhr row becomes «الجمعة» with «الفرض ٢، بعدها
+// ٤» under it, and no «قبلها»: Abu Huraira's four after the Jumu'ah (HadeethEnc 65764, Muslim), and
 // Ibn Umar's two after the Jumu'ah (3062). The other days keep «الظهر» and its line. Friday is the day's own weekday in
 // the place's time zone (isFridayYmd), as the widgets' file and the times page count the day.
 // The counts and their evidence (docs/SUNAN.md, from our data): Umm Habiba's twelve (HadeethEnc 65715, Muslim, its
@@ -61,7 +62,7 @@ export type SunanPart = { kind: 'before' | 'fard' | 'after'; text: string }
 export type SunanLine = { parts: SunanPart[]; sep: string; text: string; spoken: string }
 
 /** The comma between the counts in the languages of the Arabic script's digits, «·» elsewhere: «·» beside such a digit reads
- *  as a zero («الفرض ٣ · ٢ بعدها» as «٣٠٢»), and the «✦» that stood there since add-on 0072-add23 §4.4 as a plus
+ *  as a zero («الفرض ٣ · بعدها ٢» as «٣٠»), and the «✦» that stood there since add-on 0072-add23 §4.4 as a plus
  *  (i18n/digits.ts countSepOf; the council of 24 Dec, item 2). */
 export const sunanSep = (lang: Lang) => countSepOf(lang)
 

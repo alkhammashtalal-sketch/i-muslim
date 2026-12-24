@@ -1,5 +1,5 @@
 // Add-on 0072-add67 §1–3:
-//   §1 Friday in the sunnahs' line: the Dhuhr row is «الجمعة» with «الفرض ٢، ٤ بعدها» under it and no «قبلها», on the
+//   §1 Friday in the sunnahs' line: the Dhuhr row is «الجمعة» with «الفرض ٢، بعدها ٤» under it and no «قبلها», on the
 //      times page, in the large times widget (iOS and Android, from the widgets' file) and in the spoken label; the
 //      other days keep «الظهر». Its evidence in the sheet: 65764 and 3062 with their text as our data has it.
 //   §2 The next prayer's gold pill in the large times widget: its text reaches 4.5:1 on every gold it sits on.
@@ -58,13 +58,14 @@ async function widgetFile(lang: string, at: string, place = { lat: 24.6877, lng:
 }
 
 describe('§1 Friday in the sunnahs’ line', () => {
-  it('on Friday Dhuhr’s line is the Jumu’ah’s, «الفرض ٢، ٤ بعدها», with no «قبلها»; on the other days «٤ قبلها، الفرض ٤، ٢ بعدها»', () => {
-    // (the comma since the council of 24 Dec, item 2: «✦» between two Arabic numbers read as a plus)
+  it('on Friday Dhuhr’s line is the Jumu’ah’s, «الفرض ٢، بعدها ٤», with no «قبلها»; on the other days «قبلها ٤، الفرض ٤، بعدها ٢»', () => {
+    // (the comma since the council of 24 Dec, item 2: «✦» between two Arabic numbers read as a plus; the word before its number
+    // since its second list)
     expect(JUMUAH).toEqual({ before: 0, fard: 2, after: 4 })
-    expect(sunanLine('dhuhr', 'ar', true)!.text).toBe('الفرض ٢، ٤ بعدها')
+    expect(sunanLine('dhuhr', 'ar', true)!.text).toBe('الفرض ٢، بعدها ٤')
     expect(sunanLine('dhuhr', 'ar', true)!.parts.map((p) => p.kind)).toEqual(['fard', 'after'])
-    expect(sunanLine('dhuhr', 'ar', false)!.text).toBe('٤ قبلها، الفرض ٤، ٢ بعدها')
-    expect(sunanLine('dhuhr', 'ar')!.text).toBe('٤ قبلها، الفرض ٤، ٢ بعدها')
+    expect(sunanLine('dhuhr', 'ar', false)!.text).toBe('قبلها ٤، الفرض ٤، بعدها ٢')
+    expect(sunanLine('dhuhr', 'ar')!.text).toBe('قبلها ٤، الفرض ٤، بعدها ٢')
     expect(sunanLine('dhuhr', 'en', true)!.text).toBe('Fard 2 · 4 after')
     // The other four prayers are the same on a Friday.
     for (const lang of LANGS) for (const k of FIVE.filter((x) => x !== 'dhuhr')) expect(sunanLine(k, lang, true), `${lang} ${k}`).toEqual(sunanLine(k, lang, false))
@@ -119,11 +120,11 @@ describe('§1 Friday in the sunnahs’ line', () => {
       const fd = fri.times.find((t) => t.key === 'dhuhr')!
       expect(fd.name).toBe('الظهر')
       expect(fd.sunan!.name).toBe('الجمعة')
-      expect(fd.sunan!.parts.map((p) => p.text).join(fd.sunan!.sep)).toBe('الفرض ٢، ٤ بعدها')
+      expect(fd.sunan!.parts.map((p) => p.text).join(fd.sunan!.sep)).toBe('الفرض ٢، بعدها ٤')
       expect(fd.sunan!.label).toBe(`الجمعة، ${fd.text}، الفرض ركعتان، أربع ركعات بعدها`)
       const sd = sat.times.find((t) => t.key === 'dhuhr')!
       expect(sd.sunan!.name).toBeUndefined()
-      expect(sd.sunan!.parts.map((p) => p.text).join(sd.sunan!.sep)).toBe('٤ قبلها، الفرض ٤، ٢ بعدها')
+      expect(sd.sunan!.parts.map((p) => p.text).join(sd.sunan!.sep)).toBe('قبلها ٤، الفرض ٤، بعدها ٢')
       expect(sd.sunan!.label).toBe(`الظهر، ${sd.text}، أربع ركعات قبلها، الفرض أربع، ركعتان بعدها`)
       // Every Friday of the sixty days, and only Fridays.
       for (const d of file.days) {

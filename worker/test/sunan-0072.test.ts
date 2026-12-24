@@ -56,14 +56,15 @@ async function widgetFile(lang: string, at: string) {
 }
 
 describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
-  it('the five Arabic lines are the add-on’s, word for word, with the Arabic comma for «·» beside the Arabic-Indic digits', () => {
-    // «✦» stood there since add23 §4.4, and read as a plus between two numbers: the council of 24 Dec, item 2
+  it('the five Arabic lines are the add-on’s, with the Arabic comma for «·» beside the Arabic-Indic digits, and each word before its number', () => {
+    // «✦» stood there since add23 §4.4, and read as a plus between two numbers: the council of 24 Dec, item 2; its second list
+    // put «قبلها» and «بعدها» before their numbers, as «الفرض ٤» has its own
     expect(Object.fromEntries(FIVE.map((k) => [k, sunanLine(k, 'ar')!.text]))).toEqual({
-      fajr: '٢ قبلها، الفرض ٢',
-      dhuhr: '٤ قبلها، الفرض ٤، ٢ بعدها',
+      fajr: 'قبلها ٢، الفرض ٢',
+      dhuhr: 'قبلها ٤، الفرض ٤، بعدها ٢',
       asr: 'الفرض ٤',
-      maghrib: 'الفرض ٣، ٢ بعدها',
-      isha: 'الفرض ٤، ٢ بعدها',
+      maghrib: 'الفرض ٣، بعدها ٢',
+      isha: 'الفرض ٤، بعدها ٢',
     })
     expect(SUNAN).toEqual({
       fajr: { before: 2, fard: 2, after: 0 },
@@ -146,7 +147,7 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
       const fd = fri.days[0].times.find((t) => t.key === 'dhuhr')!
       expect(fd.name).toBe('الظهر')
       expect(fd.sunan!.name).toBe('الجمعة')
-      expect(fd.sunan!.parts.map((p) => p.text).join(fd.sunan!.sep)).toBe('الفرض ٢، ٤ بعدها')
+      expect(fd.sunan!.parts.map((p) => p.text).join(fd.sunan!.sep)).toBe('الفرض ٢، بعدها ٤')
       expect(day.times.find((t) => t.key === 'dhuhr')!.sunan!.name).toBeUndefined()
       // The words travel with each time, not in the labels.
       expect('sunan' in sat.labels).toBe(false)

@@ -10,15 +10,23 @@ import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'r
 import type { fitShelves } from '../library/premium/Shelves'
 import type { QuranIndexView } from '../quran/QuranIndex'
 import type { CalendarPage } from './polish/calendar/CalendarPremium'
+import type { MosquesPage } from './polish/mosques/MosquesPremium'
+import type { QiblaPage } from './polish/qibla/QiblaPremium'
 import type { TasbihView } from './polish/tasbih/TasbihPremium'
 
 const isInk = () => document.documentElement.dataset.style === 'ink'
 function subscribe(f: () => void) {
   const mo = new MutationObserver(f)
-  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style', 'data-ink-home'] })
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style', 'data-ink', 'data-ink-home'] })
   return () => mo.disconnect()
 }
 
+/** Whether a page of «حبر» is up by night: its ground is dark there under what every card of «مزخرف» keeps on light paper. */
+const isInkNight = () => {
+  const d = document.documentElement.dataset
+  return d.style === 'ink' && d.ink === 'night' && d.inkHome === undefined
+}
+export const useInkNight = () => useSyncExternalStore(subscribe, isInkNight, () => false)
 /** Whether the reader's style is «حبر» now: for a page that keeps its elements as the style changes in it (the settings). */
 export const useInk = () => useSyncExternalStore(subscribe, isInk, isInk)
 
@@ -40,6 +48,8 @@ export function InStyle({ ink, ornate, locked }: { ink: ReactNode; ornate: React
 export type InkDrawings = {
   tasbih: (v: TasbihView) => ReactNode
   calendar: (v: CalendarPage) => ReactNode
+  mosques: (v: MosquesPage) => ReactNode
+  qibla: (v: QiblaPage) => ReactNode
   suras: (v: QuranIndexView) => ReactNode
   /** The books' spines sized for their other look (their titles, colours and order the shelves' own). */
   shelves: fitShelves
