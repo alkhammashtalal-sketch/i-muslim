@@ -27,6 +27,7 @@ import { DOWNLOADS } from '../../quran/download-strings'
 import { fmt, numFmt } from '../../quran/format'
 import { allReciters, reciterLabel, useOnline } from '../../quran/recitation'
 import { navigate } from '../../quran/route'
+import { sepOf } from '../../v2/daily/arabic-marks'
 import { openToday } from '../../v2/daily/Screen'
 import { askMushafFocus, IcTrash, IcWifi } from '../../v2/polish/reciters/parts'
 import { stopSample } from '../../v2/polish/reciters/sample'
@@ -252,8 +253,8 @@ function Active() {
     const all = q.all ? q.all.length : 114
     share = have / all
     const done = q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })
-    // «جارٍ التنزيل ٣١٪، نُزّلت ٣٦ …»: no dot beside a number whose zero is a dot (i18n/digits.ts); beside a word, the dot
-    line = q.paused ? `${t.paused} · ${done}` : `${fmt(t.downloading, { pct: pct(have, all) })}${countSepOf(lang)}${done}`
+    // «جارٍ التنزيل ٣١٪، نُزّلت ٣٦ …»: no dot beside a number whose zero is a dot (Urdu's and Persian's held line opens with one)
+    line = q.paused ? `${t.paused}${sepOf(t.paused, done)}${done}` : `${fmt(t.downloading, { pct: pct(have, all) })}${countSepOf(lang)}${done}`
   } else if (job) {
     share = job.total ? Math.min(1, job.bytes / job.total) : 0
     line = fmt(t.downloading, { pct: pct(job.bytes, job.total) })

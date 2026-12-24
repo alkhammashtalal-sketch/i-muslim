@@ -37,6 +37,7 @@ import { RECITERS_PREMIUM_TEXT, totalLabel } from './strings-reciters-premium'
 import { setWifiOnly, useWifiPref } from './wifi-only'
 import empty from './art/rc_empty.jpg'
 import { countSepOf, countsApart } from '../../../i18n/digits'
+import { sepOf } from '../../daily/arabic-marks'
 import '../../reading/downloads.css'
 import './reciters-premium.css'
 
@@ -254,7 +255,10 @@ function Active() {
     const all = q.all ? q.all.length : 114
     share = have / all
     line = `${fmt(t.downloading, { pct: pctOf(have, all) })}${countSepOf(lang)}${q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })}`
-    if (q.paused) line = `${t.paused} · ${q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })}`
+    if (q.paused) {
+      const done = q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })
+      line = `${t.paused}${sepOf(t.paused, done)}${done}`
+    }
   } else if (job) {
     share = job.total ? Math.min(1, job.bytes / job.total) : 0
     line = fmt(t.downloading, { pct: pctOf(job.bytes, job.total) })
