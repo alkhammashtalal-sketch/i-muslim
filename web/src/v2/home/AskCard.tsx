@@ -59,8 +59,11 @@ function baselines(el: HTMLTextAreaElement, text: string, cs: CSSStyleDeclaratio
   copy.setAttribute('aria-hidden', 'true')
   copy.lang = lang
   copy.dir = cs.direction
+  // fixed, so the page never grows by it: an absolute box this far left makes a right-to-left page 10,000 px wide, a
+  // phone's browser then fits its frame to that width, and every row scrolled sideways inside a fixed box (the choices of
+  // «صمّم صفحتك») lost its place each time the field was measured
   Object.assign(copy.style, {
-    position: 'absolute',
+    position: 'fixed',
     visibility: 'hidden',
     left: '-10000px',
     top: '0',
