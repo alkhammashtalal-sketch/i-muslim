@@ -1,0 +1,243 @@
+/* The occasions' pages and the reminders' in «حبر» (OccasionInk.tsx, ReminderInk.tsx): their own over the kit (theme/kit/kit.css, whose
+ * .ik-hadith and .ik-framed dress the hadith and its frame). No card; the hairline parts two hadiths. */
+.oi .tool-card.pad {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+/* the words that are ours: the season's or the reminder's line, over the hadith */
+.oi .oi-by,
+.oi .tool-note {
+  margin: 10px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--muted);
+}
+.oi .reminder-line {
+  margin-top: 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.oi .reminder-line + .tool-note {
+  margin-top: 4px;
+}
+/* a hadith's own name, in the text gold in the middle, as the adhkar's introduction */
+.oi .occ-title .tool-title,
+.oi .tool-title {
+  margin: 14px 0 0;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--gold-dark);
+}
+.oi .occ-hadith + .occ-hadith {
+  margin-top: 18px;
+  padding-top: 8px;
+  border-color: var(--hair);
+}
+.oi .tool-src-tr {
+  justify-content: center;
+  font-size: 0.8125rem;
+  text-align: center;
+  color: var(--muted);
+}
+.oi .tool-badge-tr,
+.oi .tool-badge-tr.hasan {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.oi .tool-source {
+  justify-content: center;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--muted);
+}
+.oi .tool-tr {
+  padding-inline: 0;
+}
+.oi .cd-make-row {
+  margin: 10px 0 0;
+}
+.oi .cd-make {
+  position: relative;
+  min-height: 42px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+  font-size: 0.90625rem;
+  font-weight: 500;
+}
+.oi .cd-make::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+/* the way on: the page's one filled button, and what goes with it under it */
+.oi .reminder-go {
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: 26px 0 0;
+}
+.oi .reminder-go .tool-btn {
+  position: relative;
+  min-height: 50px;
+  padding: 8px 28px;
+  border: 0;
+  border-radius: 25px;
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+  font-size: 1rem;
+  font-weight: 500;
+}
+/* (named from the root, over the shared sheet's text link) */
+:root[data-style='ink'] .oi .reminder-go .reminder-dorar {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin: 0;
+  border: 0;
+  font-size: 0.875rem;
+  text-align: center;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  color: var(--muted);
+}
+/* what could not be read, and «try again»: on the page itself */
+.oi .tool-card .tool-btn {
+  position: relative;
+}
+.oi [role='alert'] {
+  padding: 18px 0;
+  text-align: center;
+}
+.oi [role='alert'] .tool-btn {
+  min-height: 42px;
+  margin-top: 10px;
+  padding: 6px 20px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-weight: 500;
+}
+/* Friday's: the source's link, and the whole hadith on a tap */
+.oi [data-testid='reminder-friday'] > .small {
+  margin: 4px 0 0;
+  text-align: center;
+}
+.oi [data-testid='reminder-friday'] > .small .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border: 0;
+  font-size: 0.8125rem;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  color: var(--muted);
+}
+.oi .reminder-whole {
+  margin-top: 8px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.oi .reminder-whole > summary {
+  justify-content: space-between;
+  min-height: 52px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  list-style: none;
+}
+.oi .reminder-whole > summary::-webkit-details-marker {
+  display: none;
+}
+.oi .reminder-whole > summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: -4px 5px 0;
+  border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.oi .reminder-whole[open] > summary::after {
+  margin-top: 4px;
+  transform: rotate(-135deg);
+}
+/* the day's name, the largest on its page */
+.oi .reminder-name {
+  margin: 18px 0 4px;
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+/* ---------- An Eid's name, its stars at its sides ---------- */
+.oi-eid {
+  position: relative;
+  display: grid;
+  align-items: end;
+  padding: 14px 0 4px;
+  text-align: center;
+}
+.oi-eid.is-hung {
+  min-height: 112px;
+  margin-bottom: 14px;
+}
+/* the stars' light, fainter on a page than in the ornate head's painted sky */
+.oi .oi-eid .oa {
+  --lit: 0.24;
+}
+.oi .oi-eid .oa.is-night {
+  --lit: 0.4;
+}
+.oi-eid p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 2.625rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+[dir='ltr'] .oi-eid p {
+  font-family: var(--font-ui);
+  font-size: 1.75rem;
+}
+.oi-eid b {
+  display: inline-block;
+  font-weight: inherit;
+}
+.oi.is-eid .ik-title {
+  opacity: 0;
+}
+.oi.is-eid[data-past] .ik-title {
+  opacity: 1;
+}
+@media (forced-colors: active) {
+  .oi .cd-make,
+  .oi .tool-btn {
+    border: 1px solid ButtonText;
+  }
+}
