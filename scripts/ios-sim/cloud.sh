@@ -87,17 +87,30 @@ kb() {
   return $bad
 }
 
+# a picture as 24 by 12 dots, and how many of two pictures' colours are far apart (cmp writes them in octal)
+tiny() { sips -s format bmp -z 24 12 "$1" --out "$2" > /dev/null 2>&1; }
+apart() { cmp -l "$1" "$2" 2> /dev/null | awk 'function o(s, i, v) { v = 0; for (i = 1; i <= length(s); i++) v = v * 8 + substr(s, i, 1); return v } { d = o($2) - o($3); if (d > 40 || d < -40) n++ } END { print n + 0 }'; }
+
 shots() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
-  local name time path lang day first=1 n=0
+  local name time path lang day try first=1 n=0
   while read -r name time path lang day; do
     [ -n "$name" ] || continue
     sim status_bar "$UDID" override --time "$time" --batteryState charged --batteryLevel 100
     hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path")"
     # the first start is the slow one (the web view's own first run): the app shown once before the first shot
     [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
-    sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null; sleep 12
-    if sim io "$UDID" screenshot "$OUT/$name.png" > /dev/null 2>&1; then echo "shot $name $time $path $lang ${day:-}" >> "$RES"; n=$((n + 1)); else echo "no shot $name" >> "$RES"; fi
+    sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null; sleep 2
+    # the launch picture, to tell when it has gone: on a slow machine it is still up twelve seconds later (24 December,
+    # one of eight shots). The home's welcome page is that same picture, so there the wait only ends by its count
+    sim io "$UDID" screenshot "$WORK/launch.png" > /dev/null 2>&1; tiny "$WORK/launch.png" "$WORK/launch.bmp"; sleep 10
+    for try in 1 2 3 4 5 6; do
+      sim io "$UDID" screenshot "$WORK/now.png" > /dev/null 2>&1; tiny "$WORK/now.png" "$WORK/now.bmp"
+      [ "$(apart "$WORK/launch.bmp" "$WORK/now.bmp")" -gt 90 ] && break
+      sleep 5
+    done
+    sleep 3
+    if sim io "$UDID" screenshot "$OUT/$name.png" > /dev/null 2>&1; then echo "shot $name $time $path $lang ${day:-} (try $try)" >> "$RES"; n=$((n + 1)); else echo "no shot $name" >> "$RES"; fi
   done < <(printf '%s\n' "${LIST:-}" | tr ';' '\n' | sed 's/^ *//')
   [ $n -gt 0 ]
 }
