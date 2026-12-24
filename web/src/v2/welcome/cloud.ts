@@ -20,10 +20,12 @@ export const CLOUD = { x: 659.6 / 1320, y: 757.8 / 2857, w: 770, h: 262 }
 export const AYAH_SIZE = 42.6 / 3
 export const AYAH_PITCH = 63.9 / 3
 /** «سورة الرعد» under the cloud: its centre 21 cloud units under the cloud's foot (B7 with
- *  the coordinator's ruling of 13 December 18:15: 26 before), Amiri 400, 29
- *  painting px. */
+ *  the coordinator's ruling of 13 December 18:15: 26 before), then put by its ink (AyahCloud.tsx labelInkTop). Amiri
+ *  400, 27 painting px (9 of 440), awaiting the coordinator's decision: the ruling approved the placement and the two
+ *  bounds, not a smaller size, and B7's 29 with the ink placement leaves Chromium at 393 (ar) 1.63 painting px under
+ *  the foot's gold, on both welcomes (B8, after the independent review). */
 export const LABEL_GAP = 21
-export const LABEL_SIZE = 29 / 3
+export const LABEL_SIZE = 27 / 3
 /** The least room kept between the text's ink and the cream's edge (cloud units). The cloud itself never grows: it
  *  already fills the free space between the crescent, the sun and the pill above, the arch on each side, and
  *  «سورة الرعد» and the medallion below (the coordinator's rule, 11 December 2026). */

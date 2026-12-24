@@ -29,6 +29,9 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   'talal-1216'?: { approval: string; approvedBy: string; confirmed: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; diff: Record<string, Record<string, number>>; rendered: string; kept: string }
   'rules8-1224'?: { approval: string; approvedBy: string; notApproved: string; note: string; date: string; rule: { date: string; where: string; words: string }; reason: string; from: string; files: Record<string, string>; moved: Record<string, Record<string, { x: number; y: number }>>; diff: Record<string, { changed: number; outside: number; total: number }>; rendered: string; kept: string }
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
+  'welcome-label-140'?: { approval: string; approvedBy: string; relay: string[]; date: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; rendered: string; kept: string }
+  'welcome-flower-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; launch: { prepared: Record<'@3x' | '@2x', string>; made: string; shipped: string }; rendered: string; kept: string }
+  'welcome-island-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; diff: Record<string, { changed: number; total: number; where?: string } | string>; launch: { file: string; sha256: string; file2x: string; sha256_2x: string; edge: string; previous: string; made: string; shipped: string; isle: string; jump: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -41,10 +44,12 @@ const AFTER_MERGE32 = new Set(Object.keys(LOCK.add254?.files ?? {}))
 const BEFORE_265: Record<string, string> = { ...LOCK.files, ...(LOCK.add265?.previous ?? {}) }
 /** The welcome references as add257 left them (the premium welcome took them again, its `previous`): add257's and
  *  add265's checks are on these, so add257 stays as Talal approved it on 27 November. */
-const BEFORE_PREMIUM: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-cloud-140']?.previous ?? {}), ...(LOCK['welcome-premium-140']?.previous ?? {}) }
+const BEFORE_PREMIUM: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-label-140']?.previous ?? {}), ...(LOCK['welcome-cloud-140']?.previous ?? {}), ...(LOCK['welcome-premium-140']?.previous ?? {}) }
 /** The welcome references as the premium welcome left them (B7 took them again, its `previous`): the premium entry's
  *  checks are on these, so it stays as approved on 12 December. */
-const BEFORE_B7: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-cloud-140']?.previous ?? {}) }
+const BEFORE_B7: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-label-140']?.previous ?? {}), ...(LOCK['welcome-cloud-140']?.previous ?? {}) }
+/** The welcome references as B7 left them (B8's label took them again, its `previous`): B7's checks are on these. */
+const BEFORE_LABEL: Record<string, string> = { ...LOCK.files, ...(LOCK['welcome-label-140']?.previous ?? {}) }
 /** The «السماء في المحراب» references as add265 left them (talal-1216 took them again, its `previous`): add265's and the
  *  welcome entries' checks are on these. */
 const BEFORE_1216: Record<string, string> = { ...LOCK.files, ...(LOCK['talal-1216']?.previous ?? {}) }
@@ -264,11 +269,12 @@ describe('the first screens are locked to their approved references', () => {
     expect(a.words.map((w) => w.date)).toEqual(['2026-12-13T11:32+03:00', '2026-12-13T11:43+03:00'])
     expect(a.words[1].words).toMatch(/لازم تكون ناعمة من الأسفل/)
     expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])
-    for (const [f, hash] of Object.entries(a.files)) expect(LOCK.files[f], f).toBe(hash)
+    for (const [f, hash] of Object.entries(a.files)) expect(BEFORE_LABEL[f], f).toBe(hash)
     expect(a.previous).toEqual(LOCK['welcome-premium-140']!.files)
     for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
     expect(a.launch.file).toBe(LOCK['welcome-premium-140']!.launch.file)
-    expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', a.launch.file))).digest('hex')).toBe(a.launch.sha256)
+    // its launch image was taken again by the island (welcome-island-140): B7's fingerprint is that entry's previous
+    expect(LOCK['welcome-island-140']!.launch.previous).toBe(a.launch.sha256)
     expect(a.launch.previous).toBe(LOCK['welcome-premium-140']!.launch.sha256)
     // nothing else changed
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
@@ -306,7 +312,97 @@ describe('the first screens are locked to their approved references', () => {
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
     for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
-    for (const f of ['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['welcome-cloud-140']!.files[f])
+    // the welcome as talal-1216 found it (B8's label, merged after it, took it again: its `previous`)
+    for (const f of ['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png']) expect(BEFORE_LABEL[f], f).toBe(LOCK['welcome-cloud-140']!.files[f])
+  })
+  // B8 (Talal, 13 December 16:34–17:03, relay/w1/topics/welcome-flower-arch.md item 7): the flower-arch welcome, a third
+  // design behind VITE_WELCOME_DESIGN=flower. Its two references are added beside the default's (named welcome-flower-*),
+  // nothing of the default's taken again; its launch images prepared, not shipped until it is made the default.
+  it('the flower arch (B8): two references of its own beside the default\'s, under Talal\'s words of 16:34–17:03; its launch images prepared', () => {
+    const a = LOCK['welcome-flower-140']!
+    expect(a.approval).toBe('طلال 13 ديس 16:34–17:03، topics/welcome-flower-arch.md')
+    expect(a.approvedBy).toBe('Talal')
+    expect(a.date).toBe('2026-12-13T17:03+03:00')
+    expect(a.relay).toContain('relay/w1/topics/welcome-flower-arch.md')
+    expect(a.words.map((w) => w.date)).toEqual(['2026-12-13T16:34+03:00', '2026-12-13T16:41+03:00', '2026-12-13T16:58+03:00'])
+    expect(a.words[2].words).toMatch(/المفروض يكون التصميم متوافق مع الايلاند/)
+    expect(Object.keys(a.files).sort()).toEqual(['welcome-flower-16promax-mobile-darwin.png', 'welcome-flower-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) {
+      expect(LOCK.files[f], f).toBe(hash)
+      expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
+    }
+    // the default's welcome references B8's label's (welcome-label-140), its launch image B7's untouched
+    const b7 = LOCK['welcome-cloud-140']!
+    for (const [f, hash] of Object.entries(LOCK['welcome-label-140']!.files)) expect(LOCK.files[f], f).toBe(hash)
+    // B7's launch image stood until the island shipped B8's prepared ones (welcome-island-140)
+    expect(LOCK['welcome-island-140']!.launch.previous).toBe(b7.launch.sha256)
+    expect(LOCK['welcome-island-140']!.launch.sha256).toBe(a.launch.prepared['@3x'])
+    expect(LOCK['welcome-island-140']!.launch.sha256_2x).toBe(a.launch.prepared['@2x'])
+    expect(Object.keys(a.launch.prepared).sort()).toEqual(['@2x', '@3x'])
+    expect(a.launch.made).toMatch(/--top chain/)
+    expect(a.launch.shipped).toMatch(/DEFAULT_DESIGN = 'flower'/)
+    // the lock spec names a flower build's references apart
+    expect(fs.readFileSync(path.join(WEB, 'e2e/v2-0072-first-screen-lock.spec.ts'), 'utf8')).toContain("`welcome${flower ? '-flower' : ''}-${name}.png`")
+    // nothing else changed
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+  })
+  // B8 (the coordinator's ruling of 13 December 18:15 and its follow-up): «سورة الرعد» set by its ink between the foot's
+  // gold and the ring in both engines, on the default welcome too. Only its two welcome references are taken again, B7's
+  // kept as `previous`; the launch image (which leaves the label out) is B7's.
+  it('«سورة الرعد» by its ink (B8, the coordinator\'s ruling): only the default\'s two welcome references, B7\'s kept', () => {
+    const a = LOCK['welcome-label-140']!
+    expect(a.approvedBy).toBe('w1-coordinator')
+    // exactly what was approved: the placement by the ink and the two bounds, never a size
+    expect(a.approval).toBe('حكم المنسّق 18:15: الوضع بالحبر، والحدّان ≥2 و≥4')
+    expect(a.date).toBe('2026-12-13T18:15+03:00')
+    expect(a.relay).toContain('relay/w1/QUEUE.md')
+    expect(Object.keys(a.files).sort()).toEqual(['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) {
+      expect(LOCK.files[f], f).toBe(hash)
+      expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
+    }
+    expect(a.previous).toEqual(LOCK['welcome-cloud-140']!.files)
+    for (const f of Object.keys(a.files)) expect(a.files[f], f).not.toBe(a.previous[f])
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+  })
+  // The island (relay/w1/topics/welcome-island.md, QUEUE 15 Dec 10:52): the flower arch the default, option A round the
+  // island. The default build is checked against the flower references, which keep B8's hashes: the sky and the frame
+  // need a measured cutout, and the lock's runs have none.
+  it('the flower arch the default with option A (welcome-island-140): the flower references kept, nothing else changed', () => {
+    const a = LOCK['welcome-island-140']!
+    expect(a.approval).toBe('النافذة 1، 15 ديس، من QUEUE 15 ديس 10:52')
+    expect(a.approvedBy).toBe('Talal')
+    expect(a.relay).toContain('relay/w1/topics/welcome-island.md')
+    expect(a.words.map((w) => w.date)).toEqual(['2026-12-15T10:45+03:00', '2026-12-15T10:48+03:00'])
+    expect(a.words[0].words).toBe('هذا الي عجبني لاكن محتاج تشوف حل لتصميم الايلاند الي فوق')
+    expect(a.words[1].words).toBe('هذا')
+    expect(fs.readFileSync(path.join(WEB, 'src/v2/welcome/design.ts'), 'utf8')).toMatch(/DEFAULT_DESIGN: WelcomeDesign = 'flower'/)
+    expect(Object.keys(a.files).sort()).toEqual(['welcome-flower-16promax-mobile-darwin.png', 'welcome-flower-se-mobile-darwin.png'])
+    for (const [f, hash] of Object.entries(a.files)) {
+      expect(LOCK.files[f], f).toBe(hash)
+      expect(LOCK['welcome-flower-140']!.files[f], f).toBe(hash)
+      expect(crypto.createHash('sha256').update(fs.readFileSync(path.join(DIR, f))).digest('hex'), f).toBe(hash)
+    }
+    // the launch image the flower arch's: B8's prepared images, shipped, B7's kept as previous
+    const sha = (f: string) => crypto.createHash('sha256').update(fs.readFileSync(path.join(WEB, '..', f))).digest('hex')
+    expect(a.launch.file).toBe(LOCK['welcome-cloud-140']!.launch.file)
+    expect(sha(a.launch.file)).toBe(a.launch.sha256)
+    expect(sha(a.launch.file2x)).toBe(a.launch.sha256_2x)
+    expect(sha('web/ios/App/App/Assets.xcassets/LaunchWelcomeEdge.imageset/launch-edge.png')).toBe(a.launch.edge)
+    expect([a.launch.sha256, a.launch.sha256_2x]).toEqual([LOCK['welcome-flower-140']!.launch.prepared['@3x'], LOCK['welcome-flower-140']!.launch.prepared['@2x']])
+    expect(a.launch.previous).toBe(LOCK['welcome-cloud-140']!.launch.sha256)
+    expect(a.launch.shipped).toMatch(/^Yes/)
+    expect(a.launch.jump).toMatch(/is 0,0 on the 17 Pro Max/)
+    // nothing else changed: the language picker, «يومك» and the garden's welcome as the lines before left them
+    expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
+    expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')
+    for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
+    for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
+    for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['talal-1216']!.files[f])
+    for (const [f, hash] of Object.entries(LOCK['welcome-label-140']!.files)) expect(LOCK.files[f], f).toBe(hash)
   })
 
   // Item rules8-1224: two frames of the default look's first screen moved to their middle by their ink («العربية», the

@@ -139,23 +139,33 @@ export default defineConfig(({ mode }) => {
     },
   }
 
-  // Two pictures no build draws (relay/w1/topics/final-review-1224.md أ5; 5,460,436 bytes) stay in public/ and in git, and
-  // leave the two apps: the welcome before the garden (welcome-B5.webp), drawn by a build whose welcome it is (below), and
-  // which the share cards take only behind the dev server's switch (v2/cards/draw.ts useB4), and card-art-B4.webp, the day
-  // card's old frame, which no code reads. worker/test/budget-0072-add160.test.ts reads the three builds: nothing in them
-  // asks for either. The web keeps both: a page fetches only what it draws, and a web app installed from an older build
-  // still asks the server for its own welcome the first time it opens after a deploy (review-size-1224).
+  // The welcome's paintings of a design not built (B8, relay/w1/topics/welcome-flower-arch.md) leave the two apps, so their
+  // folders stay inside their limits (worker/test/budget-0072-add160.test.ts): the flower arch's six files (9.7 MB) but in a
+  // build that draws it (DEFAULT_DESIGN in src/v2/welcome/design.ts, or VITE_WELCOME_DESIGN), the garden's in one that does
+  // not. The web keeps every one of them, and the two pictures below: a page fetches only what it draws, and a web app
+  // installed from an older build still asks the server for its own welcome the first time it opens after a deploy
+  // (review-size-1224, 1004b5720).
+  const asked = env.VITE_WELCOME_DESIGN ?? process.env.VITE_WELCOME_DESIGN
+  const welcomeDefault = /DEFAULT_DESIGN: WelcomeDesign = '(\w+)'/.exec(fs.readFileSync(path.resolve(here, 'src/v2/welcome/design.ts'), 'utf8'))?.[1]
+  if (!welcomeDefault) throw new Error('vite.config.ts: src/v2/welcome/design.ts no longer says its default on the line of DEFAULT_DESIGN')
+  const welcomeDesign = asked === 'b5' || asked === 'flower' || asked === 'premium' ? asked : welcomeDefault
   const UNDRAWN_ART = ['welcome-B5.webp', 'card-art-B4.webp']
-  // the welcome this build draws, as src/v2/welcome/design.ts decides it: the one asked for, else the last name of its line
-  const welcomeDefault = /^export const WELCOME_DESIGN\b[^\n]*'(\w+)'$/m.exec(fs.readFileSync(path.resolve(here, 'src/v2/welcome/design.ts'), 'utf8'))?.[1]
-  if (!welcomeDefault) throw new Error('vite.config.ts: src/v2/welcome/design.ts no longer says its default on the line of WELCOME_DESIGN')
-  const undrawnArt: Plugin = {
-    name: 'muslim-undrawn-art',
+  const welcomeArt: Plugin = {
+    name: 'muslim-welcome-art',
     apply: 'build',
     closeBundle() {
-      const b5 = ((env.VITE_WELCOME_DESIGN ?? process.env.VITE_WELCOME_DESIGN) || welcomeDefault) === 'b5'
       const art = path.resolve(outDir, 'art')
-      for (const f of UNDRAWN_ART) if (!(b5 && f === 'welcome-B5.webp')) fs.rmSync(path.join(art, f), { force: true })
+      // Two pictures no build draws (the coordinator, 24 Dec, relay/w1/topics/final-review-1224.md أ5; 5,460,436 bytes): B5's
+      // painting, drawn by a b5 build alone (the share cards take it only behind the dev server's switch, v2/cards/draw.ts
+      // useB4), and card-art-B4.webp, the day card's old frame, which no code reads. Both stay in public/ and in git.
+      if (welcomeDesign !== 'b5') for (const f of UNDRAWN_ART) fs.rmSync(path.join(art, f), { force: true })
+      // The flower build leaves out the garden's painting (welcome-premium.webp, 4.2 MB), drawn only by a premium build
+      // (design.ts, «خطوات القلب» step 5).
+      if (welcomeDesign === 'flower') {
+        if (fs.existsSync(path.join(art, 'welcome-premium.webp'))) fs.rmSync(path.join(art, 'welcome-premium.webp'))
+        return
+      }
+      for (const f of fs.existsSync(art) ? fs.readdirSync(art) : []) if (/^welcome-flower(-[a-z]+)?\.webp$/.test(f)) fs.rmSync(path.join(art, f))
     },
   }
 
@@ -274,7 +284,7 @@ export default defineConfig(({ mode }) => {
       flagPacks({ ...process.env, ...env }),
       react(),
       noPageFonts,
-      native && undrawnArt,
+      native && welcomeArt,
       native && woff2Only,
       native && nativeEntry,
       // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The

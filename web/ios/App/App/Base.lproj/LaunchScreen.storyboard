@@ -16,6 +16,9 @@
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
+                            <imageView userInteractionEnabled="NO" contentMode="scaleToFill" image="LaunchWelcomeEdge" translatesAutoresizingMaskIntoConstraints="NO" id="Lw0-61-Edg">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                            </imageView>
                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="LaunchWelcomeFull" translatesAutoresizingMaskIntoConstraints="NO" id="snD-IY-ifK">
                                 <rect key="frame" x="33.5" y="0.0" width="308" height="667"/>
                                 <constraints>
@@ -27,6 +30,10 @@
                         <viewLayoutGuide key="safeArea" id="Lw0-61-Saf"/>
                         <color key="backgroundColor" name="LaunchWelcomeSky"/>
                         <constraints>
+                            <constraint firstItem="Lw0-61-Edg" firstAttribute="leading" secondItem="Lw0-61-Sky" secondAttribute="leading" id="Lw0-61-eL0"/>
+                            <constraint firstItem="Lw0-61-Edg" firstAttribute="trailing" secondItem="Lw0-61-Sky" secondAttribute="trailing" id="Lw0-61-eR0"/>
+                            <constraint firstItem="Lw0-61-Edg" firstAttribute="top" secondItem="snD-IY-ifK" secondAttribute="top" id="Lw0-61-eT0"/>
+                            <constraint firstItem="Lw0-61-Edg" firstAttribute="bottom" secondItem="snD-IY-ifK" secondAttribute="bottom" id="Lw0-61-eB0"/>
                             <constraint firstItem="snD-IY-ifK" firstAttribute="centerX" secondItem="Lw0-61-Sky" secondAttribute="centerX" id="Lw0-61-cX0"/>
                             <constraint firstItem="snD-IY-ifK" firstAttribute="centerY" secondItem="Lw0-61-Sky" secondAttribute="centerY" id="Lw0-61-cY0"/>
                             <constraint firstItem="snD-IY-ifK" firstAttribute="width" relation="lessThanOrEqual" secondItem="Lw0-61-Sky" secondAttribute="width" id="Lw0-61-mxW"/>
@@ -42,6 +49,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="LaunchWelcomeEdge" width="2" height="2857"/>
         <image name="LaunchWelcomeFull" width="440" height="952.33333333333337"/>
         <namedColor name="LaunchWelcomeSky">
             <color red="0.094117647058823528" green="0.17254901960784313" blue="0.3411764705882353" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
