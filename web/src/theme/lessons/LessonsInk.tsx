@@ -18,6 +18,7 @@ import { LessonLookContext, type LessonLook, type LessonPainted } from '../../v2
 import { InkButton, InkChevron, InkFrame, InkMark, InkPage, InkPrayer, InkStar } from '../kit'
 import { LI_FRAMES } from './frames'
 import frameCss from './frame-shadow.css?inline'
+import frameUrl from './frame-shadow.css?url'
 import './lessons-ink.css'
 
 type Side = { text: string; off: boolean; press: () => void }
@@ -87,7 +88,10 @@ function arrange(lesson: Element): Drawn {
   }
   const rows = [...lesson.querySelectorAll<HTMLElement>('.pm-card')].map((row) => {
     const [lead, end] = ['li-lead', 'li-end'].map((c) => Object.assign(document.createElement('span'), { className: c }))
-    hold([...row.querySelectorAll('.pm-name, .pm-meta')], 'li-words')
+    // its words and its time side by side, or the time under them where a line cannot hold both (a large text)
+    const time = row.querySelector('.pm-time')
+    const words = hold([...row.querySelectorAll('.pm-name, .pm-meta')], 'li-words')
+    hold(time ? [words, time] : [words], 'li-mid')
     row.prepend(lead)
     row.append(end)
     return { lead, end, p: FIVE.find((x) => x === row.dataset.prayer) ?? null }
@@ -111,17 +115,30 @@ function stepsOf(lesson: Element): Steps | null {
   return { count, ...stepOf(count), prev: side(prev), next: side(next) }
 }
 
+/** The frame's sheet, one for every frame: adopted, for the app's content policy (style-src 'self', public/_headers) refuses a
+ *  <style> a script writes; read by its address where a browser cannot adopt it (before iOS 16.4). */
+let sheet: CSSStyleSheet | null | undefined
+function dressed(root: ShadowRoot): ShadowRoot {
+  if (sheet === undefined) {
+    try {
+      sheet = 'adoptedStyleSheets' in root ? new CSSStyleSheet() : null
+      sheet?.replaceSync(frameCss)
+    } catch {
+      sheet = null
+    }
+  }
+  if (sheet) root.adoptedStyleSheets = [sheet]
+  else root.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: frameUrl }))
+  return root
+}
 /** The kit's frame round a text of the lesson: in a shadow root, for the lesson's sheet gives every element under its root
  *  back to the browser; the text itself stays in the lesson's page, seen through the slot. */
 function Framed({ el, small }: { el: HTMLElement; small: boolean }) {
-  const root = useMemo(() => el.shadowRoot ?? el.attachShadow({ mode: 'open' }), [el])
+  const root = useMemo(() => el.shadowRoot ?? dressed(el.attachShadow({ mode: 'open' })), [el])
   return createPortal(
-    <>
-      <style>{frameCss}</style>
-      <InkFrame small={small}>
-        <slot />
-      </InkFrame>
-    </>,
+    <InkFrame small={small}>
+      <slot />
+    </InkFrame>,
     root,
   )
 }
@@ -146,12 +163,17 @@ function Foot({ s }: { s: Steps }) {
       el.toggleAttribute('data-stack', need > room + 1)
     }
     fit()
-    const seen = typeof ResizeObserver === 'function' ? new ResizeObserver(fit) : null
+    // again as the screen's width or the letters change: in the next frame, never inside the observer's own turn
+    let frame = 0
+    const later = () => {
+      cancelAnimationFrame(frame)
+      frame = requestAnimationFrame(fit)
+    }
+    const seen = typeof ResizeObserver === 'function' ? new ResizeObserver(later) : null
     if (el.parentElement) seen?.observe(el.parentElement)
-    let alive = true
-    void document.fonts?.ready.then(() => alive && fit())
+    void document.fonts?.ready.then(later)
     return () => {
-      alive = false
+      cancelAnimationFrame(frame)
       seen?.disconnect()
     }
   }, [s.count, s.prev.text, s.next.text])

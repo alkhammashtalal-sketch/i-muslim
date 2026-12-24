@@ -162,7 +162,7 @@
   inset-inline: auto 14px;
   bottom: 14px;
 }
-.li:not([data-light='night']) #main .lsn .stage .noface {
+.li[data-light='day'] #main .lsn .stage .noface {
   color: var(--muted);
 }
 .li #main .lsn .stage .replay {
@@ -844,9 +844,19 @@
   display: grid;
   place-items: center;
 }
-.li #main .lsn .li-words {
+.li #main .lsn .li-mid {
+  display: flex;
   flex: 1 1 0;
-  min-width: min-content;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 12px;
+  min-width: 0;
+}
+.li #main .lsn .li-words {
+  flex: 1 1 6rem;
+  min-width: 0;
+  overflow-wrap: break-word;
 }
 .li #main .lsn .pm-card .pm-name {
   display: block;
