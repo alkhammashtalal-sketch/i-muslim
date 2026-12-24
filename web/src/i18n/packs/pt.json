@@ -1725,7 +1725,7 @@
   "askThis": "Perguntar: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Compartilhe como cartão",
+  "make": "Compartilhar como cartão",
   "sheetTitle": "Compartilhe conhecimento",
   "sheetSub": "Espalhe-o",
   "sections": "Seções",

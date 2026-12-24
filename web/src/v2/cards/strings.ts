@@ -262,7 +262,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Naskh',
   },
   ur: {
-    make: 'کارڈ کی صورت میں بانٹیں',
+    make: 'کارڈ کی صورت میں شیئر کریں',
     sheetTitle: 'علم بانٹیں',
     sheetSub: 'اسے پھیلائیں',
     sections: 'حصے',
@@ -546,7 +546,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Nesih',
   },
   fr: {
-    make: 'Partagez en carte',
+    make: 'Partager sous forme de carte',
     sheetTitle: 'Partagez le savoir',
     sheetSub: 'Faites-le connaître',
     sections: 'Sections',
@@ -617,7 +617,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Naskh',
   },
   es: {
-    make: 'Comparte como tarjeta',
+    make: 'Compartir como tarjeta',
     sheetTitle: 'Comparte el conocimiento',
     sheetSub: 'Difúndelo',
     sections: 'Secciones',

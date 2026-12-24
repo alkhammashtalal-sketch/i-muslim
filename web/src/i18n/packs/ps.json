@@ -1558,7 +1558,7 @@
   "askThis": "وپوښتئ: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "د کارت په توګه شریک کړئ",
+  "make": "د کارت په توګه شریکول",
   "sheetTitle": "علم شریک کړئ",
   "sheetSub": "خپره یې کړئ",
   "sections": "برخې",

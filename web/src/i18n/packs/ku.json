@@ -1559,7 +1559,7 @@
   "askThis": "بپرسن: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "وەک کارت هاوبەشی بکە",
+  "make": "هاوبەشکردن وەک کارت",
   "sheetTitle": "زانست هاوبەش بکە",
   "sheetSub": "بڵاوی بکەرەوە",
   "sections": "بەشەکان",
