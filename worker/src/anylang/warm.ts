@@ -52,6 +52,7 @@ import { carriesArabic, d1Reader, fnv, quotesOf, type Reader, type Run } from '.
 import { dropPending, FAIL_LIMIT, failedOut, failures, holdPending, lifetimeReached, lifetimeTotal, paidCall, takePending, WARM_SCOPE, warmRefusal, warmShortDone, warmTotal } from './spend'
 import { placeholders } from './text'
 import { makePart, UI_PARTS, UI_ROWS, UI_VERSION, uiKey } from './ui'
+import { modelNow } from '../model-swap'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8' } })
 const EN = { code: 'en', english: 'English', script: 'Latn' }
@@ -251,7 +252,7 @@ export async function contentUnit(env: Env, lang: string, at: number, call: Call
           if (ayahInside) continue
         }
         await env.DB.prepare('INSERT OR REPLACE INTO anylang_text (kind, id, lang, text, back, score, model, reviewer, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
-          .bind(p.item.kind, p.item.id, lang, text, back, r.score[k], cfg.translateModel, cfg.reviewModel, new Date().toISOString())
+          .bind(p.item.kind, p.item.id, lang, text, back, r.score[k], modelNow(env, cfg.translateModel), modelNow(env, cfg.reviewModel), new Date().toISOString())
           .run()
         finished.add(p)
         made++
@@ -343,7 +344,7 @@ export async function warmDone(env: Env, lang: string, phase: string): Promise<b
 export function warmCaller(env: Env, spent: { usd: number; calls: number; tokens_in: number; tokens_out: number }): Call {
   return async (model, messages) => {
     const r = await paidCall(env, model, messages, WARM_SCOPE)
-    spent.usd += costUsd(model, r.usage)
+    spent.usd += costUsd(r.model, r.usage, env)
     spent.calls++
     spent.tokens_in += r.usage.in
     spent.tokens_out += r.usage.out

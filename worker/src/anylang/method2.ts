@@ -9,6 +9,7 @@
 import cfg from '../config/anylang.json'
 import type { Env } from '../index'
 import type { Usage } from '../llm'
+import { canReview } from '../model-swap'
 import { runModel } from './models'
 import { BASE_TERMS, backMessages, glossaryMessages, itemsOf, sameLang, translateContentMessages, translateUiMessages, type GlossaryTerm, type Target } from './prompts'
 import { paidCall } from './spend'
@@ -126,6 +127,8 @@ export async function glossaryFor(env: Env, t: Target, call: Call = caller(env))
   const terms: GlossaryTerm[] = []
   // nothing usable: kept empty, so the language's next parts do not pay for it again (the translations go on without it)
   if (!forms || !backs) {
+    // a model stopped by Cloudflare says nothing about the language: asked again when there is a reviewer
+    if (!canReview(env)) return terms
     await env.DB.prepare('INSERT OR REPLACE INTO anylang_glossary (lang, terms, created) VALUES (?, ?, ?)').bind(t.code, '[]', new Date().toISOString()).run().catch(() => undefined)
     return terms
   }

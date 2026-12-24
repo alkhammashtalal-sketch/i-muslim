@@ -107,10 +107,22 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     const RULE = ['shared/incomplete-hadiths.json', 'shared/incomplete-hadiths.ts']
     // …and, of the same day, a hadith's benefits hidden (65405), in hadith.ts and hadith-quiz.ts
     const RULE_IN = ['worker/src/ask.ts', 'worker/src/hadith-quiz.ts', 'worker/src/hadith.ts', 'worker/src/retrieve.ts']
+    // …and the model that takes the runtime model's place when Cloudflare stops it (24 December 2026,
+    // topics/final-review-1224.md أ2; model-swap.test.ts): the callers of a model and its prices, never ask.ts (method2: a
+    // glossary with no reviewer left is not kept as «nothing usable»). While the
+    // model is there the request is the one of before (llm.test.ts, «sends one call …»).
+    const SWAP = [
+      ...['anylang/content', 'anylang/method2', 'anylang/models', 'anylang/probe', 'anylang/rich', 'anylang/spend', 'anylang/warm', 'explain', 'index', 'limits', 'llm', 'model-swap'].map((f) => `worker/src/${f}.ts`),
+      ...['anylang', 'limits', 'llm'].map((f) => `worker/src/config/${f}.json`),
+    ]
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
-    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN].includes(f))).toEqual([])
+    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...SWAP].includes(f))).toEqual([])
     const lines = (f: string) => execFileSync('git', ['diff', '-U0', BASE, '--', f], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+])/.test(l))
     expect(lines('worker/src/index.ts')).toEqual([
+      '+  /** Another runtime model, its price, and another reviewer, without a deploy of the code (src/model-swap.ts). */',
+      '+  LLM_MODEL?: string',
+      '+  LLM_MODEL_PRICE?: string',
+      '+  REVIEW_MODEL?: string',
       "+  /** 'off': the QCF pages alone off (QUEUE F1; src/qf-extras.ts), the reciters and their sync as they are. Unset: as before. */",
       '+  QF_PAGES?: string',
     ])

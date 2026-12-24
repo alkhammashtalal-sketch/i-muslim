@@ -5,15 +5,18 @@
 //               (+ reasoning_content) and usage.prompt_tokens / completion_tokens.
 //   openai      an OpenAI-compatible endpoint (baseUrl + LLM_API_KEY), kept as the fallback.
 // LLM_MODE=mock returns a fixed reply built from the first two passages, so every layer runs without the model.
-// No retry; temperature 0; JSON output; 20 s timeout. Any failure returns null and the caller abstains (with the queue of
+// No retry but Workers AI's minute limit and a model gone (src/model-swap.ts); temperature 0; JSON output; 20 s timeout. Any failure returns null and the caller abstains (with the queue of
 // src/queue.ts, a failure with no reply makes the question's turn run again instead).
 //
 // Reasoning (measured, command 15): on Workers AI `reasoning_effort: "none"` still makes the model reason first
 // (the reasoning tokens are billed as output and count against the output limit). Reasoning is switched off only
 // by `chat_template_kwargs: { thinking: false }`, which llm.json "thinking": false sends.
+import { inputFor, jsonIn, replyText, replyUsage } from './anylang/models'
 import llmConfig from './config/llm.json'
 import type { Env } from './index'
 import { riyadhMonth } from './lib/keys.ts'
+import { monthTokens } from './limits'
+import { isGone, modelNow, nextModel, RATE_RETRY_MS } from './model-swap'
 import { QUEUE_NAME, queueOn } from './queue'
 
 export type ChatMessage = { role: 'system' | 'user'; content: string }
@@ -23,9 +26,7 @@ export type LlmResult = { raw: unknown | null; usage: Usage; mode: 'mock' | 'liv
 export type LlmSettings = { model: string; reasoningEffort: string | null; thinking: boolean }
 
 const TIMEOUT_MS = 20_000
-// Workers AI allows 20 requests a minute for this model, for the whole account; a request over it fails at once
-// with "3021: rate limiting". One retry after this pause absorbs a short burst; no other failure is retried.
-export const RATE_RETRY_MS = 3_000
+export { RATE_RETRY_MS }
 
 export const llmMode = (env: Env): 'mock' | 'live' => (env.LLM_MODE === 'live' ? 'live' : 'mock')
 
@@ -64,7 +65,9 @@ export function mockReply(sentIds: string[], uiLang = 'ar'): unknown {
   }
 }
 
-async function recordUsage(env: Env, usage: Usage): Promise<void> {
+/** A call's tokens in the month's row, a dearer model's as the configured one's that cost the same (limits.ts). */
+async function recordUsage(env: Env, used: Usage, model = llmConfig.model): Promise<void> {
+  const usage = monthTokens(model, used, env)
   await env.DB.prepare(
     `INSERT INTO usage_monthly (month, llm_calls, tokens_in, tokens_out) VALUES (?, 1, ?, ?)
      ON CONFLICT(month) DO UPDATE SET llm_calls = llm_calls + 1, tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out`,
@@ -73,7 +76,7 @@ async function recordUsage(env: Env, usage: Usage): Promise<void> {
     .run()
 }
 
-type Completion = { ok: true; content: string; usage: Usage; finish: string | null } | { ok: false; error: string; usage?: Usage }
+type Completion = { ok: true; content: string; usage: Usage; finish: string | null; model?: string } | { ok: false; error: string; usage?: Usage; model?: string }
 type CompletionBody = {
   choices?: { message?: { content?: unknown }; finish_reason?: string }[]
   response?: unknown
@@ -85,6 +88,15 @@ function readBody(body: CompletionBody | null): Completion {
   const content = body?.choices?.[0]?.message?.content ?? body?.response
   if (content === undefined || content === null) return { ok: false, error: 'no_content', usage }
   return { ok: true, content: typeof content === 'string' ? content : JSON.stringify(content), usage, finish: body?.choices?.[0]?.finish_reason ?? null }
+}
+
+/** The reply of a model of another family (LLM_MODEL), in either shape, its JSON out of a fence. */
+function readOther(body: unknown, json: boolean): Completion {
+  const usage = replyUsage(body)
+  const text = replyText(body)
+  if (text === null) return { ok: false, error: 'no_content', usage }
+  const raw = json ? jsonIn(text) : null
+  return { ok: true, content: raw === null ? text : JSON.stringify(raw), usage, finish: (body as CompletionBody).choices?.[0]?.finish_reason ?? null }
 }
 
 /** One chat completion, through the configured provider. */
@@ -99,12 +111,15 @@ async function chatCompletion(
   }: { messages: ChatMessage[]; maxTokens: number; json: boolean; settings?: LlmSettings; timeoutMs?: number },
 ): Promise<Completion> {
   if (llmConfig.provider === 'workers-ai') {
-    const input: Record<string, unknown> = { messages, temperature: llmConfig.temperature, max_completion_tokens: maxTokens }
-    if (json) input.response_format = { type: 'json_object' }
-    if (settings.reasoningEffort) input.reasoning_effort = settings.reasoningEffort
-    if (!settings.thinking) input.chat_template_kwargs = { thinking: false }
+    const deepseek: Record<string, unknown> = { messages, temperature: llmConfig.temperature, max_completion_tokens: maxTokens }
+    if (json) deepseek.response_format = { type: 'json_object' }
+    if (settings.reasoningEffort) deepseek.reasoning_effort = settings.reasoningEffort
+    if (!settings.thinking) deepseek.chat_template_kwargs = { thinking: false }
     const ai = env.AI as unknown as { run: (model: string, input: unknown) => Promise<unknown> }
-    for (let attempt = 0; ; attempt++) {
+    // The model of the settings, or the one that takes its place (src/model-swap.ts).
+    let model = modelNow(env, settings.model)
+    let retried = false
+    for (;;) {
       // A place in the queue's window first, for each try (src/queue.ts), where the environment has the queue.
       await takePlace(env)
       let timer: ReturnType<typeof setTimeout> | undefined
@@ -112,14 +127,22 @@ async function chatCompletion(
         timer = setTimeout(() => reject(new Error('timeout')), timeoutMs)
       })
       try {
-        return readBody((await Promise.race([ai.run(settings.model, input), timeout])) as CompletionBody)
+        const own = model.startsWith('@cf/deepseek-ai/')
+        const body = await Promise.race([ai.run(model, own ? deepseek : inputFor(model, messages, maxTokens)), timeout])
+        return { ...(own ? readBody(body as CompletionBody) : readOther(body, json)), model }
       } catch (e) {
         const message = e instanceof Error ? e.message : String(e)
-        if (attempt === 0 && message.includes('3021')) {
+        if (!retried && message.includes('3021')) {
+          retried = true
           await new Promise((resolve) => setTimeout(resolve, RATE_RETRY_MS))
           continue
         }
-        return { ok: false, error: message === 'timeout' ? 'timeout_or_network' : `ai_error: ${message.slice(0, 120)}` }
+        const next = isGone(message) ? nextModel(env, settings.model, model) : null
+        if (next) {
+          model = next
+          continue
+        }
+        return { ok: false, error: message === 'timeout' ? 'timeout_or_network' : `ai_error: ${message.slice(0, 120)}`, model }
       } finally {
         if (timer !== undefined) clearTimeout(timer)
       }
@@ -164,12 +187,13 @@ export async function callLlm(
   }
   const r = await chatCompletion(env, { messages, maxTokens, json: true, settings, timeoutMs })
   const usage = r.usage ?? { in: 0, out: 0 }
-  if (r.usage) await recordUsage(env, usage)
-  if (!r.ok) return { raw: null, usage, mode, error: r.error, model: settings.model }
+  const model = r.model ?? settings.model
+  if (r.usage) await recordUsage(env, usage, model)
+  if (!r.ok) return { raw: null, usage, mode, error: r.error, model }
   try {
-    return { raw: JSON.parse(r.content), usage, mode, finish: r.finish, model: settings.model }
+    return { raw: JSON.parse(r.content), usage, mode, finish: r.finish, model }
   } catch {
-    return { raw: null, usage, mode, error: r.finish === 'length' ? 'bad_json_length' : 'bad_json', finish: r.finish, model: settings.model }
+    return { raw: null, usage, mode, error: r.finish === 'length' ? 'bad_json_length' : 'bad_json', finish: r.finish, model }
   }
 }
 
@@ -180,8 +204,8 @@ export async function listModels(env: Env): Promise<{ ok: true; models: string[]
     // with the configured settings returns content.
     const t0 = Date.now()
     const r = await chatCompletion(env, { messages: [{ role: 'user', content: 'Reply with the single word: ok' }], maxTokens: 20, json: false })
-    if (r.usage) await recordUsage(env, r.usage)
-    return r.ok && r.content.trim() ? { ok: true, models: [llmConfig.model], ms: Date.now() - t0 } : { ok: false, error: r.ok ? 'empty_reply' : r.error }
+    if (r.usage) await recordUsage(env, r.usage, r.model)
+    return r.ok && r.content.trim() ? { ok: true, models: [r.model ?? llmConfig.model], ms: Date.now() - t0 } : { ok: false, error: r.ok ? 'empty_reply' : r.error }
   }
   if (!env.LLM_API_KEY) return { ok: false, error: 'no_key' }
   try {
@@ -208,6 +232,6 @@ export async function askGeneral(env: Env, q: string): Promise<{ ok: true; text:
     maxTokens: llmConfig.maxTokens,
     json: false,
   })
-  if (r.usage) await recordUsage(env, r.usage)
+  if (r.usage) await recordUsage(env, r.usage, r.model)
   return r.ok ? { ok: true, text: r.content, usage: r.usage } : { ok: false, error: r.error }
 }

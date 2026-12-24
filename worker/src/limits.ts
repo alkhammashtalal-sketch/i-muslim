@@ -10,6 +10,7 @@ import limits from './config/limits.json'
 import llmConfig from './config/llm.json'
 import type { Env } from './index'
 import { deviceKey, riyadhDay, riyadhMonth } from './lib/keys.ts'
+import { priceOf, type ModelEnv } from './model-swap'
 
 /** Why a new model call is not made: the monthly budget is spent (503), a burst (429), or the day's 60 (429). */
 export type NewCallRefusal = 'monthly_cap' | 'burst' | 'answers_limited'
@@ -26,12 +27,26 @@ export async function bump(env: Env, salt: string, ip: string, scope: string): P
   return row?.count ?? 1
 }
 
-const PRICES = limits.llmPriceUsdPerMTokens as Record<string, { input: number; output: number }>
-
-/** Dollars the recorded tokens cost at the configured model's published price (limits.json, with its source). */
-export function spentUsd(tokensIn: number, tokensOut: number): number {
-  const p = PRICES[llmConfig.model]
+/** The configured model's published price: the unit the month's tokens are kept in. */
+function basePrice() {
+  const p = priceOf(llmConfig.model)
   if (!p) throw new Error(`no price for ${llmConfig.model} in limits.json`)
+  return p
+}
+
+/** A call's tokens as the month's row keeps them. The row does not say which model took a token, so a dearer model's
+ *  (src/model-swap.ts, LLM_MODEL_PRICE) are written as the tokens of the configured model that cost the same, when the
+ *  call is made: what was paid stays counted after the model changes back. A cheaper model's count as they are: above
+ *  what was paid, never below. */
+export function monthTokens(model: string, usage: { in: number; out: number }, env: ModelEnv = {}): { in: number; out: number } {
+  const base = basePrice()
+  const p = priceOf(model, env) ?? base
+  return { in: Math.ceil(usage.in * Math.max(1, p.input / base.input)), out: Math.ceil(usage.out * Math.max(1, p.output / base.output)) }
+}
+
+/** Dollars of the month's row (monthTokens) at the configured model's published price (limits.json, with its source). */
+export function spentUsd(tokensIn: number, tokensOut: number): number {
+  const p = basePrice()
   return (tokensIn * p.input + tokensOut * p.output) / 1_000_000
 }
 

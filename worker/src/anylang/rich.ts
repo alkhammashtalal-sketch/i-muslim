@@ -34,6 +34,7 @@ import { glossaryFor, translateReviewed } from './method2'
 import { refEnglish } from './ref'
 import { dropPending, failedOut, holdPending, isLongText, noteFailed, refusal, takePending } from './spend'
 import { fnv, placeholders } from './text'
+import { modelNow } from '../model-swap'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
 
@@ -245,7 +246,7 @@ export async function handleRich(request: Request, env: Env, url: URL, read: Rea
     // no ayah's meaning written into the sentence around its slot (as «اشرح لي بلغتي» checks, explain.ts)
     for (const run of src.runs) if (run.k === 'ayah' && run.src && carriesAyah(back, (await read.ayah('en', run.src))?.text ?? null)) return failed()
     await env.DB.prepare('INSERT OR REPLACE INTO anylang_text (kind, id, lang, text, back, score, model, reviewer, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
-      .bind(kind, id, lang, out, back, r.score[0], cfg.translateModel, cfg.reviewModel, new Date().toISOString())
+      .bind(kind, id, lang, out, back, r.score[0], modelNow(env, cfg.translateModel), modelNow(env, cfg.reviewModel), new Date().toISOString())
       .run()
     return json({ ...head, status: 'made', tr: fillRich(out, quotes), quotes, ...MARK })
   } finally {
