@@ -614,10 +614,14 @@ export function useOnline() {
   )
 }
 
+/** The ayah of a sura that is lit on its page and brought to its middle; 0 while none is: nothing of it recited, or its
+ *  recording still on its way. Whoever must know that the page is about to move asks the same (read/useReader.ts). */
+export const litAyah = (s: RecitationState, sura: number): number => ((s.status === 'playing' || s.status === 'paused') && s.sura === sura ? s.aya : 0)
+
 /** Lights the ayah being recited on a sura page (a class on its span) and follows it with a calm scroll. */
 export function useRecitationHighlight(sura: number, ready: boolean) {
   const s = useRecitation()
-  const aya = ready && (s.status === 'playing' || s.status === 'paused') && s.sura === sura ? s.aya : 0
+  const aya = ready ? litAyah(s, sura) : 0
   useEffect(() => {
     if (!aya) return
     const el = document.getElementById(`a-${aya}`)

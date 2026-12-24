@@ -6,7 +6,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
-import { hasSuraRecitation, isAddedReciter, pause, play, playableOffline, prime, reciterLabel, resume, stop, useOnline, useRecitation, useReciter, wholeOnly } from '../recitation'
+import { hasSuraRecitation, isAddedReciter, litAyah, pause, play, playableOffline, prime, reciterLabel, resume, stop, useOnline, useRecitation, useReciter, wholeOnly } from '../recitation'
 import { useDownloads } from '../downloads'
 import { RECITATION } from '../recitation-strings'
 import { useReaderDisplay } from '../reader-display'
@@ -23,7 +23,7 @@ import { useRepeat } from '../../v2/reading/repeat'
 import { firstWords } from '../../v2/reading/meta'
 import { isBookmarked, toggleBookmark, useReading } from '../../v2/reading/store'
 import type { ReadMode } from '../prefs'
-import { optionRows, playerState, readBars, topAyah, whereOf, type OptionRow, type PlayerState } from './model'
+import { optionRows, OWN, ownMoves, playerState, readBars, topAyah, whereOf, type OptionRow, type PlayerState } from './model'
 import { rememberPlace } from './places'
 import { READ } from './strings'
 
@@ -76,9 +76,10 @@ export type ReadingPlace = {
 export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last, selected }: { sura: number; ayat: number; shown: boolean; drawn: string; tracked: boolean; link?: number; last: number; selected?: number }): ReadingPlace {
   const [live] = useState(() => createLive({ aya: link ?? last, hidden: false }))
   const [bars] = useState(() => readBars((hidden) => live.set({ hidden })))
+  const [own] = useState(() => ownMoves(() => performance.now()))
   const rec = useRecitation()
-  // `quiet`: until when a move is not the reader's own; `held`: the aim kept while nothing has been scrolled since.
-  const c = useRef({ quiet: 0, dirty: false, finished: false, held: null as Aim | null, next: null as Aim | null })
+  // `held`: the aim kept while nothing has been scrolled since.
+  const c = useRef({ dirty: false, finished: false, held: null as Aim | null, next: null as Aim | null })
   const now = useRef({ ayat, tracked })
   now.current = { ayat, tracked }
 
@@ -105,14 +106,14 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     (aim: Aim) => {
       const el = column()
       if (!el) return
-      c.current.quiet = performance.now() + 400
+      own.begin(400)
       if (aim.how === 'top' && aim.aya <= 1) el.scrollTop = 0
       else document.getElementById(`a-${aim.aya}`)?.scrollIntoView({ block: aim.how === 'top' ? 'start' : 'center' })
       bars.step({ kind: 'jump', y: el.scrollTop })
       c.current.held = aim
       track()
     },
-    [bars, track],
+    [bars, own, track],
   )
 
   // The scrolling column's own events: the bars, the ayah at the top, the place at rest; a tap on the paper.
@@ -122,9 +123,8 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     let frame = 0
     let rest = 0
     const onScroll = () => {
-      const quiet = performance.now() < c.current.quiet
       const y = el.scrollTop
-      if (quiet) bars.step({ kind: 'jump', y })
+      if (own.step()) bars.step({ kind: 'jump', y })
       else {
         c.current.held = null
         c.current.dirty = true
@@ -137,9 +137,6 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       clearTimeout(rest)
       rest = window.setTimeout(save, REST_MS)
     }
-    const mine = () => {
-      c.current.quiet = 0
-    }
     // The paper: anywhere that is not an ayah (its panel), a control or a sheet.
     const onTap = (e: MouseEvent) => {
       const t = e.target as Element | null
@@ -148,8 +145,8 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     }
     const away = () => document.visibilityState === 'hidden' && (track(), save())
     el.addEventListener('scroll', onScroll, { passive: true })
-    el.addEventListener('touchmove', mine, { passive: true })
-    el.addEventListener('wheel', mine, { passive: true })
+    el.addEventListener('touchmove', own.end, { passive: true })
+    el.addEventListener('wheel', own.end, { passive: true })
     el.addEventListener('click', onTap)
     document.addEventListener('visibilitychange', away)
     window.addEventListener('pagehide', save)
@@ -157,14 +154,14 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       cancelAnimationFrame(frame)
       clearTimeout(rest)
       el.removeEventListener('scroll', onScroll)
-      el.removeEventListener('touchmove', mine)
-      el.removeEventListener('wheel', mine)
+      el.removeEventListener('touchmove', own.end)
+      el.removeEventListener('wheel', own.end)
       el.removeEventListener('click', onTap)
       document.removeEventListener('visibilitychange', away)
       window.removeEventListener('pagehide', save)
       save()
     }
-  }, [bars, save, track])
+  }, [bars, own, save, track])
   // For the style sheet: what fades under the top bar and before the player, while they are there.
   useEffect(() => {
     const el = column()
@@ -199,12 +196,15 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     const el = column()
     if (el && el.scrollTop > 0) c.current.next = { aya: live.get().aya, how: 'top' }
   }, [live])
-  const shift = useCallback((by: number) => {
-    const el = column()
-    if (!el || el.scrollTop <= 0) return
-    c.current.quiet = Math.max(c.current.quiet, performance.now() + 100)
-    el.scrollTop += by
-  }, [])
+  const shift = useCallback(
+    (by: number) => {
+      const el = column()
+      if (!el || el.scrollTop <= 0) return
+      own.begin(100)
+      el.scrollTop += by
+    },
+    [own],
+  )
   // The text grows as its font comes in, and as the size is changed in a sheet over it: the same ayah stays at the top.
   useEffect(() => {
     const text = column()?.firstElementChild
@@ -222,19 +222,20 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     return () => ro.disconnect()
   }, [shown, drawn, goTo, live, track])
 
-  // The recitation brings its ayah to the middle, and the ayah's panel its next one: the page moves, the bars stay.
-  const aya = rec.status !== 'idle' && rec.status !== 'error' && rec.sura === sura ? rec.aya : 0
+  // The recitation brings its ayah to the middle, and the ayah's panel its next one: the page moves, the bars stay. Told
+  // as the ayah is lit, which is when the page moves (useRecitationHighlight): the recording can be seconds in coming.
+  const aya = tracked ? litAyah(rec, sura) : 0
   useLayoutEffect(() => {
     if (!aya) return
-    c.current.quiet = performance.now() + 1000
+    own.begin(OWN.late)
     c.current.held = null
     c.current.dirty = true
-  }, [aya])
+  }, [aya, own])
   useLayoutEffect(() => {
     if (!selected) return
-    c.current.quiet = performance.now() + 400
+    own.begin(400)
     if (c.current.held?.aya !== selected) c.current.held = null
-  }, [selected])
+  }, [selected, own])
 
   const toStart = useCallback(() => {
     goTo({ aya: 1, how: 'top' })

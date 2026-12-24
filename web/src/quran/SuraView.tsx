@@ -9,7 +9,7 @@ import { Divider, Mkp, SuraHead } from '../components/Ornaments'
 import { AyahEnd } from './AyahEnd'
 import { loadPrefs, savePrefs, type ReadMode } from './prefs'
 import { ReaderLink } from './QuranIndex'
-import { useReciter, useRecitation, useRecitationHighlight } from './recitation'
+import { litAyah, useReciter, useRecitation, useRecitationHighlight } from './recitation'
 import { isSajda } from '../v2/reading/meta'
 import { SajdaBadge } from '../v2/reading/SajdaBadge'
 import { ayahDigits, useReaderDisplay } from './reader-display'
@@ -94,8 +94,7 @@ function QcfLines({ sura, suraLabel, page, selected, onOpen, press }: { sura: nu
     if (press.swallow(e)) return
     onOpen(aya)
   }
-  const rec = useRecitation()
-  const reciting = (rec.status === 'playing' || rec.status === 'paused') && rec.sura === sura ? rec.aya : 0
+  const reciting = litAyah(useRecitation(), sura)
   // The ayah's id on its first word (p = 1), wherever that is: a tail on the next page carries none.
   const starts = new Set(page.words.filter((w) => w.s === sura && w.t === 'word' && w.p === 1).map((w) => w.a))
   const seen = new Set<number>()

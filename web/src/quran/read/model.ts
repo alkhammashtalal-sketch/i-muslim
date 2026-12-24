@@ -97,6 +97,31 @@ export function readBars(onHidden: (hidden: boolean) => void) {
   }
 }
 
+// ── Whose a move is ──
+
+/** ms: how late the recitation's move may begin (a slow phone, a page still being drawn), and how far apart two steps of
+ *  one move may be. */
+export const OWN = { late: 3000, step: 500 } as const
+/** The page moves itself: the recitation brings its ayah to the middle, a link and the last place open it at theirs. Such
+ *  a move is told before it is made (`begin`: for so long at least), and it is the page's until it comes to rest, however
+ *  late its steps come. Counted as one second from the press, as it was, a recording slow to come or a busy page outlasted
+ *  it (in Chrome and in WebKit, 24 December): the player went away from under the finger that had pressed it. The reader's
+ *  finger or wheel ends it at once (`end`): what follows is theirs. */
+export function ownMoves(now: () => number) {
+  let until = 0
+  return {
+    begin: (ms: number) => void (until = Math.max(until, now() + ms)),
+    end: () => void (until = 0),
+    /** Asked at each step of a scroll: is it the page's own? */
+    step(): boolean {
+      const t = now()
+      if (t >= until) return false
+      until = Math.max(until, t + OWN.step)
+      return true
+    },
+  }
+}
+
 // ── The player ──
 
 /** What the recitation is doing for this sura, from the app's one recitation (recitation.ts). */

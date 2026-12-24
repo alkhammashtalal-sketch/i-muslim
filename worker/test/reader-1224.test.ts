@@ -227,6 +227,37 @@ describe('the bars', () => {
     expect(run(down, { kind: 'jump', y: 3000 }).hidden).toBe(true)
     expect(run({ kind: 'jump', y: 3000 }, { kind: 'scroll', y: 3005, max: 5000 }).hidden).toBe(false)
   })
+  it('a move of the page’s own is its own until it comes to rest, however late it begins and however slow it goes', () => {
+    // a smooth scroll of 150 px as an old phone takes it: begun 1.4 s after it was told, a step each 0.3 s
+    const steps = Array.from({ length: 11 }, (_, i) => ({ at: 1400 + i * 300, y: 15 * i }))
+    const run = (ownAt: (t: number) => boolean) => {
+      const b = M.readBars(() => undefined)
+      for (const s of steps) b.step(ownAt(s.at) ? { kind: 'jump', y: s.y } : { kind: 'scroll', y: s.y, max: 5000 })
+      return b.hidden
+    }
+    let t = 0
+    const own = M.ownMoves(() => t)
+    own.begin(M.OWN.late)
+    expect(run((at) => ((t = at), own.step())), 'the bars stay').toBe(false)
+    expect(run((at) => at < 1000), 'counted by one second, as it was, they went').toBe(true)
+    // at rest: what comes after is the reader's, as a screen reader's scroll, which no finger tells of
+    t += M.OWN.step + 1
+    expect(own.step()).toBe(false)
+  })
+  it('the reader’s finger or wheel ends it at once; a shorter one never cuts a longer', () => {
+    let t = 0
+    const own = M.ownMoves(() => t)
+    expect(own.step()).toBe(false)
+    own.begin(M.OWN.late)
+    own.begin(100)
+    t = 2000
+    expect(own.step()).toBe(true)
+    own.end()
+    expect(own.step()).toBe(false)
+    own.begin(100)
+    t += 101
+    expect(own.step(), 'one that never came').toBe(false)
+  })
   it('only a change is told', () => {
     const told: boolean[] = []
     const b = M.readBars((x) => told.push(x))
@@ -256,6 +287,23 @@ describe('the player', () => {
     expect(M.playerState({ ...idle, rec: { status: 'error', sura: 2 } })).toMatchObject({ action: 'play', on: false, line: { kind: 'failed' } })
     expect(M.playerState({ ...idle, whole: true })).toMatchObject({ at: 1, line: { kind: 'whole' } })
     expect(M.playerState({ ...idle, has: false })).toMatchObject({ disabled: true, line: { kind: 'none' } })
+  })
+  // The page's move is told when the ayah is lit, not when it is pressed: a recording two seconds in coming moved the page
+  // after the time that was counted from the press, as if the reader had, and the player went away.
+  it('no ayah is lit while its recording is on its way; the one who moves the page and the one who is told ask the same', async () => {
+    const { litAyah } = await import('../../web/src/quran/recitation')
+    const s = { sura: 2, from: 1, to: 286, aya: 7 }
+    expect(litAyah({ ...s, status: 'loading' }, 2)).toBe(0)
+    expect(litAyah({ ...s, status: 'playing' }, 2)).toBe(7)
+    expect(litAyah({ ...s, status: 'paused' }, 2)).toBe(7)
+    expect(litAyah({ ...s, status: 'playing' }, 3)).toBe(0)
+    expect(litAyah({ sura: 2, from: 1, to: 286, status: 'error' }, 2)).toBe(0)
+    expect(litAyah({ status: 'idle' }, 2)).toBe(0)
+    expect(read('web/src/quran/recitation.ts')).toContain('const aya = ready ? litAyah(s, sura) : 0')
+    expect(read('web/src/quran/read/useReader.ts')).toContain('const aya = tracked ? litAyah(rec, sura) : 0')
+    const view = read('web/src/quran/SuraView.tsx') // and both of the same ayat
+    expect(view).toContain('useRecitationHighlight(sura, shown && !otherRiwaya)')
+    expect(view).toContain('tracked: shown && !otherRiwaya,')
   })
   // The app's own engine (recitation.ts) over an audio element made here. The ayah's start goes to the element in
   // seconds and is read back in ms: 1.005 s is 1004.9999999999999 ms, before the ayah's own start (so for 1,423 of the
