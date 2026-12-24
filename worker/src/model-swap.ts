@@ -10,7 +10,9 @@
 //      and this isolate then goes straight to it for an hour before trying the first again.
 // The reviewer (anylang.json reviewModel) has no successor of its own accord: it is the check on what the runtime model
 // writes, and a model nobody measured does not become that check by itself. REVIEW_MODEL (a priced model other than the
-// runtime one) names another. Until then nothing new is stored, and the reader sees what is stored, else the English.
+// runtime one) names another, and when that one is gone the configured reviewer is asked again. No path lets a model
+// review itself: where the runtime model is the reviewer too, there is no reviewer (reviewerNow null). Until there is one
+// nothing new is made or stored, nothing is paid for, and the reader sees what is stored, else the English.
 // The embeddings (bge-m3) have no successor either: another model's vectors do not match the index (docs/REMOTE-SWITCHES.md).
 import anylang from './config/anylang.json'
 import limits from './config/limits.json'
@@ -49,6 +51,16 @@ function runtimeChain(env: ModelEnv): string[] {
   return [...new Set([...(asked && priceOf(asked, env) ? [asked] : []), llm.model, ...llm.successors])]
 }
 
+/** The model that reviews what the runtime model writes, or null: none that is up, priced and other than the runtime one. */
+export function reviewerNow(env: ModelEnv): string | null {
+  const writer = modelNow(env, llm.model)
+  const asked = env.REVIEW_MODEL?.trim()
+  return [...(asked && priceOf(asked, env) ? [asked] : []), anylang.reviewModel].find((m) => m !== writer && isUp(m)) ?? null
+}
+
+/** True while a text can be written and reviewed: both models up. A failure while this is false is not the text's own. */
+export const canReview = (env: ModelEnv): boolean => isUp(modelNow(env, llm.model)) && reviewerNow(env) !== null
+
 /** The model a call for `model` goes to now. A name that is neither the runtime model nor the reviewer (the evaluation
  *  runner's, a probe's) is used as it is. */
 export function modelNow(env: ModelEnv, model: string): string {
@@ -56,10 +68,8 @@ export function modelNow(env: ModelEnv, model: string): string {
     const chain = runtimeChain(env)
     return chain.find(isUp) ?? chain[0]
   }
-  if (model === anylang.reviewModel) {
-    const asked = env.REVIEW_MODEL?.trim()
-    if (asked && priceOf(asked, env) && asked !== modelNow(env, llm.model)) return asked
-  }
+  // with no reviewer the name stays, and models.ts runModel makes no call
+  if (model === anylang.reviewModel) return reviewerNow(env) ?? model
   return model
 }
 

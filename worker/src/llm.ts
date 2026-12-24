@@ -15,6 +15,7 @@ import { inputFor, jsonIn, replyText, replyUsage } from './anylang/models'
 import llmConfig from './config/llm.json'
 import type { Env } from './index'
 import { riyadhMonth } from './lib/keys.ts'
+import { monthTokens } from './limits'
 import { isGone, modelNow, nextModel, RATE_RETRY_MS } from './model-swap'
 import { QUEUE_NAME, queueOn } from './queue'
 
@@ -64,7 +65,9 @@ export function mockReply(sentIds: string[], uiLang = 'ar'): unknown {
   }
 }
 
-async function recordUsage(env: Env, usage: Usage): Promise<void> {
+/** A call's tokens in the month's row, a dearer model's as the configured one's that cost the same (limits.ts). */
+async function recordUsage(env: Env, used: Usage, model = llmConfig.model): Promise<void> {
+  const usage = monthTokens(model, used, env)
   await env.DB.prepare(
     `INSERT INTO usage_monthly (month, llm_calls, tokens_in, tokens_out) VALUES (?, 1, ?, ?)
      ON CONFLICT(month) DO UPDATE SET llm_calls = llm_calls + 1, tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out`,
@@ -184,8 +187,8 @@ export async function callLlm(
   }
   const r = await chatCompletion(env, { messages, maxTokens, json: true, settings, timeoutMs })
   const usage = r.usage ?? { in: 0, out: 0 }
-  if (r.usage) await recordUsage(env, usage)
   const model = r.model ?? settings.model
+  if (r.usage) await recordUsage(env, usage, model)
   if (!r.ok) return { raw: null, usage, mode, error: r.error, model }
   try {
     return { raw: JSON.parse(r.content), usage, mode, finish: r.finish, model }
@@ -201,7 +204,7 @@ export async function listModels(env: Env): Promise<{ ok: true; models: string[]
     // with the configured settings returns content.
     const t0 = Date.now()
     const r = await chatCompletion(env, { messages: [{ role: 'user', content: 'Reply with the single word: ok' }], maxTokens: 20, json: false })
-    if (r.usage) await recordUsage(env, r.usage)
+    if (r.usage) await recordUsage(env, r.usage, r.model)
     return r.ok && r.content.trim() ? { ok: true, models: [r.model ?? llmConfig.model], ms: Date.now() - t0 } : { ok: false, error: r.ok ? 'empty_reply' : r.error }
   }
   if (!env.LLM_API_KEY) return { ok: false, error: 'no_key' }
@@ -229,6 +232,6 @@ export async function askGeneral(env: Env, q: string): Promise<{ ok: true; text:
     maxTokens: llmConfig.maxTokens,
     json: false,
   })
-  if (r.usage) await recordUsage(env, r.usage)
+  if (r.usage) await recordUsage(env, r.usage, r.model)
   return r.ok ? { ok: true, text: r.content, usage: r.usage } : { ok: false, error: r.error }
 }

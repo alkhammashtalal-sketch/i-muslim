@@ -3,13 +3,14 @@
 import { DatabaseSync } from 'node:sqlite'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 import { runModel } from '../src/anylang/models'
+import { noteFailed, refusal, warmRefusal } from '../src/anylang/spend'
 import anylang from '../src/config/anylang.json'
 import limits from '../src/config/limits.json'
 import llm from '../src/config/llm.json'
 import type { Env } from '../src/index'
-import { spentUsd } from '../src/limits'
+import { monthTokens, overBudget, spentUsd } from '../src/limits'
 import { callLlm, listModels } from '../src/llm'
-import { forgetGone, GONE_MS, isGone, modelNow, priceOf } from '../src/model-swap'
+import { canReview, forgetGone, GONE_MS, isGone, modelNow, nextModel, priceOf, reviewerNow } from '../src/model-swap'
 import { SqliteD1 } from './d1-sqlite'
 
 const FIRST = llm.model
@@ -113,10 +114,25 @@ describe('another model named from the server, without a deploy of the code', ()
     for (const bad of ['', '0/0', '0.3', 'free', '-1/2']) expect(modelNow({ LLM_MODEL: name, LLM_MODEL_PRICE: bad }, FIRST), bad).toBe(FIRST)
     const env = { LLM_MODEL: name, LLM_MODEL_PRICE: '0.60 / 2.40' }
     expect(modelNow(env, FIRST)).toBe(name)
-    expect(spentUsd(1_000_000, 1_000_000, env)).toBeCloseTo(3)
+    const dear = monthTokens(name, { in: 1_000_000, out: 1_000_000 }, env)
+    expect(spentUsd(dear.in, dear.out)).toBeCloseTo(3)
     expect(spentUsd(1_000_000, 1_000_000)).toBeCloseTo(1.5)
     // a cheaper one never makes the month look cheaper than the configured price
-    expect(spentUsd(1_000_000, 1_000_000, { LLM_MODEL: name, LLM_MODEL_PRICE: '0.01/0.01' })).toBeCloseTo(1.5)
+    const cheap = monthTokens(name, { in: 1_000_000, out: 1_000_000 }, { LLM_MODEL: name, LLM_MODEL_PRICE: '0.01/0.01' })
+    expect(spentUsd(cheap.in, cheap.out)).toBeCloseTo(1.5)
+  })
+
+  it('what a dearer model cost stays counted after the model changes back, or is stopped', async () => {
+    const dear = '@cf/x/dear'
+    const env = envWith({}, { LLM_MODEL: dear, LLM_MODEL_PRICE: '3/12' })
+    const big = env.AI as unknown as { run: (m: string, i: unknown) => Promise<unknown> }
+    // one call of 10 million tokens in and 2.5 million out: $30 + $30 at 3/12, past the month's $50
+    big.run = async () => ({ choices: [{ finish_reason: 'stop', message: { content: '{"level":"A"}' } }], usage: { prompt_tokens: 10_000_000, completion_tokens: 2_500_000 } })
+    expect((await ask(env)).model).toBe(dear)
+    expect(await overBudget(env)).toBe(true)
+    expect(await overBudget({ ...env, LLM_MODEL: undefined, LLM_MODEL_PRICE: undefined })).toBe(true)
+    nextModel(env, FIRST, dear)
+    expect(await overBudget(env)).toBe(true)
   })
 
   it('the reviewer changes only by REVIEW_MODEL, never to the model it reviews', () => {
@@ -125,6 +141,52 @@ describe('another model named from the server, without a deploy of the code', ()
     expect(modelNow({ REVIEW_MODEL: '@cf/google/gemma-4-26b-a4b-it' }, reviewer)).toBe('@cf/google/gemma-4-26b-a4b-it')
     expect(modelNow({ REVIEW_MODEL: FIRST }, reviewer)).toBe(reviewer)
     expect(modelNow({ REVIEW_MODEL: '@cf/x/unpriced' }, reviewer)).toBe(reviewer)
+  })
+
+  it('no model reviews its own words, whichever way it was named: no review, no call, and nothing to keep', async () => {
+    const reviewer = anylang.reviewModel
+    const gemma = '@cf/google/gemma-4-26b-a4b-it'
+    const calls: Call[] = []
+    const env = envWith({}, { LLM_MODEL: reviewer }, calls)
+    expect(reviewerNow(env)).toBeNull()
+    expect(canReview(env)).toBe(false)
+    expect(await runModel(env, reviewer, [{ role: 'user', content: 'q' }])).toMatchObject({ ok: false, error: 'no_reviewer', usage: { in: 0, out: 0 } })
+    expect(calls).toEqual([])
+    // the same name in both variables, and the successor named as the reviewer once it is the one that writes
+    expect(reviewerNow({ LLM_MODEL: reviewer, REVIEW_MODEL: reviewer })).toBeNull()
+    expect(reviewerNow({ REVIEW_MODEL: NEXT })).toBe(NEXT)
+    nextModel({}, FIRST, FIRST)
+    expect(reviewerNow({ REVIEW_MODEL: NEXT })).toBe(reviewer)
+    // another reviewer named: it reviews
+    const two = envWith({}, { LLM_MODEL: reviewer, REVIEW_MODEL: gemma }, calls)
+    expect(await runModel(two, reviewer, [{ role: 'user', content: 'q' }])).toMatchObject({ ok: true, model: gemma })
+  })
+
+  it('a named reviewer that is stopped gives way to the configured one; with both stopped there is none for an hour', async () => {
+    const reviewer = anylang.reviewModel
+    const gemma = '@cf/google/gemma-4-26b-a4b-it'
+    const calls: Call[] = []
+    const env = envWith({ [gemma]: `5028: ${gemma} was deprecated` }, { REVIEW_MODEL: gemma }, calls)
+    expect(await runModel(env, reviewer, [{ role: 'user', content: 'q' }])).toMatchObject({ ok: true, model: reviewer })
+    expect(calls.map((c) => c.model)).toEqual([gemma, reviewer])
+    nextModel(env, reviewer, reviewer)
+    expect(canReview(env)).toBe(false)
+    vi.useFakeTimers({ now: Date.now() + GONE_MS + 1, toFake: ['Date'] })
+    expect(canReview(env)).toBe(true)
+  })
+
+  it('a text whose reviewer is stopped is not counted as failed, and nothing is paid for until there is one', async () => {
+    const env = envWith({}, {})
+    const run = vi.fn(() => ({ bind: () => ({ run: async () => ({}) }) }))
+    const spy = { ...env, DB: { prepare: run } } as unknown as Env
+    await noteFailed(spy, 'text:x')
+    expect(run).toHaveBeenCalledTimes(1)
+    nextModel(env, anylang.reviewModel, anylang.reviewModel)
+    await noteFailed(spy, 'text:x')
+    expect(run).toHaveBeenCalledTimes(1)
+    const db = { prepare: () => ({ bind: () => ({ first: async () => null }) }) }
+    expect(await refusal({ ...env, DB: db } as unknown as Env, new Request('https://x/'), 'anytext')).toBe('no_reviewer')
+    expect(await warmRefusal({ ...env, DB: db } as unknown as Env)).toBe('no_reviewer')
   })
 })
 

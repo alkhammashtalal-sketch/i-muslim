@@ -6,7 +6,7 @@
 // model when Workers AI says this one is gone (src/model-swap.ts). The reply names the model that answered.
 import type { ChatMessage, Usage } from '../llm'
 import cfg from '../config/anylang.json'
-import { isGone, modelNow, nextModel, priceOf, RATE_RETRY_MS, type ModelEnv } from '../model-swap'
+import { isGone, modelNow, nextModel, priceOf, RATE_RETRY_MS, reviewerNow, type ModelEnv } from '../model-swap'
 
 export type ModelReply = { ok: true; raw: unknown; text: string; usage: Usage; ms: number; model: string } | { ok: false; error: string; usage: Usage; ms: number; model: string }
 
@@ -69,6 +69,8 @@ export function inputFor(model: string, messages: ChatMessage[], maxTokens: numb
 export async function runModel(env: ModelEnv & { AI: Ai | AiLike }, asked: string, messages: ChatMessage[], maxTokens = cfg.maxTokensPart, timeoutMs = cfg.timeoutMs): Promise<ModelReply> {
   const t0 = Date.now()
   let model = modelNow(env, asked)
+  // no model reviews its own words (model-swap.ts): with no other one there is no review, no call and nothing kept
+  if (asked === cfg.reviewModel && !reviewerNow(env)) return { ok: false, error: 'no_reviewer', usage: { in: 0, out: 0 }, ms: 0, model }
   let retried = false
   for (;;) {
     let timer: ReturnType<typeof setTimeout> | undefined
