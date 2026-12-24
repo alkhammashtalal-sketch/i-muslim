@@ -21,6 +21,8 @@ import java.util.List;
 //   F <at> <had>                                 → fresher (a server offset read at `at` replaces one read at `had`)
 //   X <on 0|1> <now> <max> <global|N> <ramadanOn 0|1> <slot>… → wanted, the Ramadan days dropped while «ramadan» is off
 //                                                  (slot: as W's, with ",r" after for a Ramadan day; occasions-148 review)
+//   M <id> <at> <g1;g2> <needs|0> <pending 0|1> <global|N> <readAt> <now> → moonStep (a fasting notification by the offset)
+//   Q <now> <at>…                                → moonRefreshAt
 //   P <hijri.json body without spaces>           → parseRamadanOn (1 on, 0 off, -1 not well formed)
 //   G <note 0|1> <kept 0|1> <exact 0|1> <at> <now> <shown 0|1> → the adhan guard's act and recheck time (AdhanGuardRules, F4):
 //                                                  NONE, RING or RECHECK <t>
@@ -106,6 +108,20 @@ public class FakeClockSuhoorServer {
                 case "N": {
                     int g = p[4].equals("N") ? SuhoorRules.NO_GLOBAL : Integer.parseInt(p[4]);
                     out.println(SuhoorRules.nearSuhoor(Long.parseLong(p[1]), Long.parseLong(p[2]), p[3].equals("1"), slots(p, 5), g));
+                    break;
+                }
+                case "M": {
+                    String[] gs = p[3].split(";");
+                    int[] mg = new int[gs.length];
+                    for (int k = 0; k < gs.length; k++) mg[k] = Integer.parseInt(gs[k]);
+                    out.println(SuhoorRules.moonStep(new SuhoorRules.Moon(Integer.parseInt(p[1]), Long.parseLong(p[2]), mg, Long.parseLong(p[4])), p[5].equals("1"),
+                        p[6].equals("N") ? SuhoorRules.NO_GLOBAL : Integer.parseInt(p[6]), Long.parseLong(p[7]), Long.parseLong(p[8])));
+                    break;
+                }
+                case "Q": {
+                    List<SuhoorRules.Moon> ms = new ArrayList<>();
+                    for (int i = 2; i < p.length; i++) ms.add(new SuhoorRules.Moon(i, Long.parseLong(p[i]), new int[0], 0));
+                    out.println(SuhoorRules.moonRefreshAt(ms, Long.parseLong(p[1])));
                     break;
                 }
                 case "F":

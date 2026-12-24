@@ -1,0 +1,28 @@
+// The framed texts and icons the audits on ramadan-148 found off their frame's middle (CLAUDE.md §8 «التوسيط البصري»,
+// Talal 3 Dec 09:43; item rules8-1224: relay/w1/0072-review-queue/occasions-boards/README.md and
+// design-audit/design-system/impl/after-merge/ink-rules.txt), centred by their ink with the app's own measure
+// (ink-nudge.ts watchNudge through use-ink.ts, read lazily, so nothing of it is read before the first screen). Each
+// frame by its letters as drawn in the reader's language, so no constant in a style sheet is needed for any of the 32.
+// The e2e is web/e2e/rules8-1224.spec.ts (ar, en, ur, fr).
+import type { InkAxes } from './ink-centre'
+
+/** «يومك»'s header over the lapis: «العربية» (its words, 2.5 px low), both ways. The settings' icon is in its circle's
+ *  middle already (13.7 / 13.7 px by the e2e's measure), so the first screen moves no more than it must. */
+export const HEAD_INK: Record<string, InkAxes> = { '.mh-lang': 'both' }
+/** The occasion's line under the date («✦ عيد الفطر بعد ٢٢ يومًا», 2–3 px low), both ways. */
+export const OCC_INK: Record<string, InkAxes> = { '.mh-occ': 'both' }
+/** A section's title in its band's cartouche («الصلاة القادمة», 4.4 px high in Amiri), up and down. */
+export const BAND_INK: Record<string, InkAxes> = { '.mh-band-h': 'y' }
+/** The bar's language button on every page under the short sky (the globe and «العربية», 2 px low). */
+export const BAR_INK: Record<string, InkAxes> = { '.v2-lang-pill': 'both' }
+/** «المكتبة»: «اقرأ» and «افتح المصدر» with their icons (3.5 px off, low in Arabic and high in Latin letters). */
+export const LIB_INK: Record<string, InkAxes> = { '.lib-actions .sr-btn': 'both' }
+/** «المصادر»: each row's name and line together in the row (3 to 6 px low), up and down (their start kept). */
+export const SOURCES_INK: Record<string, InkAxes> = { '.sr-row': 'y' }
+/** The day's screens (Screen.tsx: the prayer times, the qibla, the calendar, the goals, the mosques…): every button
+ *  both ways («شغّل البوصلة» 1.3 to 1.5 px low in Urdu and French), «الآن» in its tag (French 0.9 px low) and the
+ *  sources' lines under the prayer times, up and down («سنتِ مؤکدہ» 1.5 px low). */
+export const DAILY_INK: Record<string, InkAxes> = { '.dt-btn': 'both', '.dt-now-tag': 'both', '.dt-source': 'y' }
+/** «المصحف»'s shortcuts, each an icon over its words: the two moved together (ink-centre.ts watchInk, the tile's padding
+ *  reading --ink-y in quran/quran-ink.css), so the icon stays over its words («Saved», «Reciters» 2 to 4 px high). */
+export const QURAN_INK: Record<string, InkAxes> = { '.rd-shortcut': 'y' }

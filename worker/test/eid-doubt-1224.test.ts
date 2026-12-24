@@ -140,7 +140,7 @@ function says(m: Phone) {
     suhoor: slots.map((s) => `${s.day.slice(5)} ${s.reason}${s.doubt ? '?' : ''}`),
     notes: m.suhoor.suhoorAlerts(slots, PREFS as never, 'ar', m.place.timeZone, () => 1).map((a) => a.body),
     widgets: [0, 1, 2].map((k) => m.widget.occasionOf('ar', new Date(today.y, today.m - 1, today.d + k, 12), offset, eids).occasion ?? null),
-    list: m.more.fastingDays(Array.from({ length: 7 }, (_, k) => ({ date: iso(plus(today, k)), start: 0 })), offset, 'ar', 31, eids).map((x) => `${x.date.slice(5)} ${x.name}: ${x.status}`),
+    list: m.more.fastingDays(Array.from({ length: 7 }, (_, k) => ({ date: iso(plus(today, k)), start: 0 })), offset, 'ar', server.at, 31, eids).map((x) => `${x.date.slice(5)} ${x.name}: ${x.status}`),
     /** What the native sides were handed (suhoor-device.ts). */
     native: m.suhoor.suhoorNative(m.suhoor.suhoorSlotsByGlobal({ ...plan, user }), PREFS as never, 'ar', m.place.timeZone, 'إيقاف', { global: server.offset, globalAt: server.at, eids }),
   }

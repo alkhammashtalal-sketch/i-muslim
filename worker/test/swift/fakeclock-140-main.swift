@@ -11,6 +11,7 @@ import Foundation
 //   FajrAlarm.swift          FajrAlarmScheduler.renewNow
 //   SuhoorAlarm.swift        SuhoorAlarmScheduler.renewNow / cancelAll / snooze, SuhoorAlarmPlugin.configure
 //   GoalReminders.swift      GoalAlarmScheduler.renewNow / cancelAll, GoalActions.topUp / request
+//   AlertPlan.swift          AlertPlanner.moonNow (the fasting alerts by the offset in force; SuhoorPlanCore.moonPlan)
 //   MuslimBackground.swift   refresh(reason): the server's offset (background only), Fajr ×2, adhan, top-up
 // The fake system keeps what the system keeps: a request fires at its absolute date; an AlarmKit alarm rings at its fixed
 // date and stays listed (alerting) until stopped; AlarmKit refuses a new alarm once `limit` are listed.
@@ -44,6 +45,7 @@ struct Pend {
     var addedAt: Double
     /// extra.ramadan (notify.ts, occasions-148 review): a Ramadan day's suhoor notification
     var ramadan: Bool = false
+    var body: String = ""
 }
 
 struct Alarm {
@@ -122,7 +124,7 @@ final class Phone {
 
     // MARK: AlertPlan.swift
 
-    struct Wanted { var item: Core.Item; var sound: String; var day: String?; var level: String; var title: String; var ramadan: Bool = false }
+    struct Wanted { var item: Core.Item; var sound: String; var day: String?; var level: String; var title: String; var ramadan: Bool = false; var body: String = "" }
 
     /// AlertPlanner.wanted: the page's notification as the native side reads it (nil without its id or extra.at).
     func wanted(_ n: [String: Any]) -> Wanted? {
@@ -139,11 +141,11 @@ final class Phone {
         let json = (try? JSONSerialization.data(withJSONObject: e, options: [.sortedKeys])).flatMap { String(data: $0, encoding: .utf8) } ?? ""
         let fp = [title, body, sound, cat, "", level, String(Int(at)), json].joined(separator: "\u{1F}")
         let item = Core.Item(id: id, at: at, version: Core.version, kind: str(extra["kind"]) ?? "", clip: str(extra["clip"]), audible: !sound.isEmpty, fp: fp)
-        return Wanted(item: item, sound: sound, day: str(extra["day"]), level: level, title: title, ramadan: (extra["ramadan"] as? Bool) == true)
+        return Wanted(item: item, sound: sound, day: str(extra["day"]), level: level, title: title, ramadan: (extra["ramadan"] as? Bool) == true, body: body)
     }
 
     /// AlertPlanner.request: a prayer's entry rings its clip, or nothing beside an alarm.
-    func add(_ a: Core.Add, item: Core.Item, sound: String, day: String?, level: String, title: String, ramadan: Bool = false) {
+    func add(_ a: Core.Add, item: Core.Item, sound: String, day: String?, level: String, title: String, ramadan: Bool = false, body: String = "") {
         if a.at <= now + Core.marginMs { violations.append("added at or before now + 5 s: \(a.id) \(item.kind) at \(Int(a.at)) now \(Int(now))") }
         var it = item
         let follows = Core.follows(it)
@@ -152,7 +154,7 @@ final class Phone {
         it.version = Core.version
         it.legacyAt = nil
         it.audible = !s.isEmpty
-        pending[a.id] = Pend(item: it, sound: s, day: day, level: level, title: title, addedAt: now, ramadan: ramadan)
+        pending[a.id] = Pend(item: it, sound: s, day: day, level: level, title: title, addedAt: now, ramadan: ramadan, body: body)
         Core.planned(&log, id: a.id, kind: it.kind, day: day, at: a.at, audible: it.audible, now: now)
     }
 
@@ -168,9 +170,25 @@ final class Phone {
         let ch = Core.apply(wanted: ws.map(\.item), pending: pending.values.map(\.item), alarms: alarmTimes(), keep: keepSound, now: now)
         for id in ch.remove { pending[id] = nil }
         let byId = Dictionary(ws.map { ($0.item.id, $0) }, uniquingKeysWith: { a, _ in a })
-        for a in ch.add { if let w = byId[a.id] { add(a, item: w.item, sound: w.sound, day: w.day, level: w.level, title: w.title, ramadan: w.ramadan) } }
+        for a in ch.add { if let w = byId[a.id] { add(a, item: w.item, sound: w.sound, day: w.day, level: w.level, title: w.title, ramadan: w.ramadan, body: w.body) } }
         note("apply wanted=\(ws.count) added=\(ch.add.count) removed=\(ch.remove.count) kept=\(ch.kept) dropped=\(ch.dropped.count) migrated=\(ch.migrated)")
         return ["added": ch.add.count, "removed": ch.remove.count, "kept": ch.kept, "dropped": ch.dropped.count, "migrated": ch.migrated, "silenced": ch.silenced, "refused": refused]
+    }
+
+    /// AlertPlanner.moonNow: the page's list by the offset in force.
+    func moonNow() {
+        guard let moon = SuhoorPlanCore.loadMoon(defaults) else { return }
+        let g = SuhoorPlanCore.currentGlobal(suhoor, defaults)
+        let ch = SuhoorPlanCore.moonPlan(moon, pending: pending.values.map { SuhoorPlanCore.MoonPending(id: $0.item.id, at: $0.item.at, kind: $0.item.kind) }, global: g,
+                                         readAt: SuhoorPlanCore.currentGlobalAt(defaults), ramadanOn: SuhoorPlanCore.currentRamadanOn(suhoor, defaults), now: now,
+                                         keep: Core.prayers.union(["sunrise", "suhoor"]))
+        for id in ch.remove { pending[id] = nil }
+        for i in ch.add {
+            guard let d = i.json.data(using: .utf8), let o = try? JSONSerialization.jsonObject(with: d) as? [String: Any], let w = wanted(o), let at = w.item.at else { continue }
+            add(Core.Add(id: w.item.id, at: at, audible: w.item.audible, wanted: false), item: w.item, sound: w.sound, day: w.day, level: w.level, title: w.title, ramadan: w.ramadan, body: w.body)
+        }
+        if pending.count > 64 { violations.append("more than 64 pending after moonNow: \(pending.count)") }
+        if !ch.remove.isEmpty || !ch.add.isEmpty { note("moon offset=\(g ?? -99) removed=\(ch.remove.count) added=\(ch.add.count)") }
     }
 
     func syncNow(_ reason: String) {
@@ -181,7 +199,7 @@ final class Phone {
             var it = p.item
             if it.version < Core.version { it.fp = "migrated" }
             // an older request keeps its own sound name; a prayer's entry follows the alarms
-            add(a, item: it, sound: p.sound, day: p.day, level: p.level, title: p.title, ramadan: p.ramadan)
+            add(a, item: it, sound: p.sound, day: p.day, level: p.level, title: p.title, ramadan: p.ramadan, body: p.body)
         }
         if !ch.isEmpty { note("sync (\(reason)) changed=\(ch.add.count) removed=\(ch.remove.count) migrated=\(ch.migrated)") }
     }
@@ -357,7 +375,10 @@ final class Phone {
 
     /// MuslimBackground.refresh.
     func refresh(_ reason: String, serverGlobal: Int?, serverRamadanOn: Bool? = nil) {
-        if reason == "background", let s = suhoor, s.on, let u = s.hijriUrl, u.hasPrefix("http") {
+        // SuhoorGlobalOffset.refresh: the suhoor's address while it is on, else the fasting alerts' (SuhoorPlanCore.Moon)
+        let url = (suhoor?.on == true ? suhoor?.hijriUrl : nil) ?? SuhoorPlanCore.loadMoon(defaults)?.hijriUrl
+        if reason == "background", let u = url, u.hasPrefix("http"), serverGlobal != nil {
+            let s = suhoor
             if let g = serverGlobal { SuhoorPlanCore.keepGlobal(g, at: now, defaults) } // read now (SuhoorGlobalOffset.refresh); a failed read keeps the last value
             // the «ramadan» switch from the same answer (occasions-148 review), and before iOS 26 the pending Ramadan
             // suhoor notifications taken away while it is off
@@ -366,6 +387,7 @@ final class Phone {
             let ids = SuhoorPlanCore.dropRamadan(pending.map { (id: $0.key, kind: $0.value.item.kind, ramadan: $0.value.ramadan) }, on: on)
             for id in ids { pending[id] = nil }
             if !ids.isEmpty { note("suhoor ramadan off: \(ids.count) pending suhoor notifications removed") }
+            moonNow()
         }
         if ios26 {
             if fajrRenew(), goalCancelAll() { fajrRenew() }
@@ -393,7 +415,7 @@ final class Phone {
                 pending[id] = nil
                 let due = p.item.at ?? p.item.legacyAt ?? n
                 deliveries.append(["id": id, "kind": p.item.kind, "type": "notification", "due": due, "at": n, "sound": p.sound, "shown": notifAllowed,
-                                   "day": p.day ?? "", "level": p.level, "addedAt": p.addedAt, "version": p.item.version])
+                                   "day": p.day ?? "", "level": p.level, "text": p.title + "\n" + p.body, "addedAt": p.addedAt, "version": p.item.version])
                 Core.delivered(&log, id: id, at: p.item.at, when: n, via: "fake")
             } else if n == nextRing, let (id, a) = alarms.first(where: { !$0.value.alerting && $0.value.at == n }) {
                 alarms[id]!.alerting = true
@@ -484,7 +506,19 @@ while let line = readLine(strippingNewline: true) {
         // WidgetBridge.write → MuslimBackground.dataChanged (a refresh)
         if m["refresh"] as? Bool ?? false { phone.refresh("data changed", serverGlobal: nil) }
     case "apply":
-        emit(phone.applyNow((m["notifications"] as? [[String: Any]]) ?? []))
+        // AlertPlanPlugin.apply: the list kept, the page's offset by the fresher read, the plan, then moonNow
+        let mo = m["moon"] as? [String: Any]
+        let items = ((mo?["items"] as? [[String: Any]]) ?? []).compactMap { i -> SuhoorPlanCore.MoonItem? in
+            guard let id = num(i["id"]), let at = num(i["at"]), let kind = str(i["kind"]), let globals = i["globals"] as? [Any], let n = i["notification"],
+                  let d = try? JSONSerialization.data(withJSONObject: n, options: [.sortedKeys]) else { return nil }
+            return SuhoorPlanCore.MoonItem(id: String(Int(id)), at: at, kind: kind, globals: globals.compactMap { num($0).map { Int($0) } }, needs: num(i["needs"]),
+                                           ramadan: (i["ramadan"] as? Bool) == true ? true : nil, json: String(data: d, encoding: .utf8) ?? "")
+        }
+        SuhoorPlanCore.saveMoon(mo == nil ? nil : SuhoorPlanCore.Moon(hijriUrl: str(mo?["hijriUrl"]), items: items), defaults)
+        if let mo = mo { SuhoorPlanCore.keepGlobal(num(mo["global"]).map { Int($0) }, at: num(mo["globalAt"]), defaults) }
+        let applied = phone.applyNow((m["notifications"] as? [[String: Any]]) ?? [])
+        phone.moonNow()
+        emit(applied)
     case "adhanConfigure":
         if !phone.ios26 { emit(["ok": false, "error": "unsupported", "scheduled": 0]); break }
         var sounds: [String: String] = [:]

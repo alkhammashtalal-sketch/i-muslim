@@ -1891,6 +1891,7 @@
   "suhoorHint": "在莱麦丹月的日子里，于晨礼宣礼前您所选的时间响铃，即使手机处于静音或专注模式。",
   "suhoorDays": "在莱麦丹月的日子里，于晨礼宣礼前响铃。",
   "suhoorOld": "在此版本的手机系统上，它以通知形式出现，声音随静音模式而定。",
+  "suhoorNote": "它以通知形式出现，声音随静音模式而定。",
   "suhoorAndroid": "以手机的闹钟音量响铃。",
   "before": "晨礼宣礼前",
   "next": "{day}{time}响铃；晨礼宣礼为{fajr}。",
@@ -1921,6 +1922,12 @@
   "todayAfter": "调整后的今天：{date}",
   "appliesTo": "适用于日历、莱麦丹月、封斋饭闹钟和小组件。",
   "globalNote": "另有最高法院公告后的统一调整：{n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "开斋",
+  "desc": "斋戒日距开斋的倒计时。",
+  "at": "{time} 开斋",
+  "next": "下一个斋戒日"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "小净",

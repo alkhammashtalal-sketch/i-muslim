@@ -10,17 +10,17 @@ import { knownEids } from '../occasions/eid-store'
 import { lastServerHijri, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
 import { loadSuhoorPrefs, suhoorSlots, type SuhoorPrefs } from './suhoor'
 
-const EVENT = 'muslim:suhoor'
+export const SUHOOR_EVENT = 'muslim:suhoor'
 /** Told after every change, so what one screen turns on the other shows. */
-export const suhoorChanged = () => window.dispatchEvent(new Event(EVENT))
+export const suhoorChanged = () => window.dispatchEvent(new Event(SUHOOR_EVENT))
 
 /** The saved choice, read again when it changes. */
 export function useSuhoorPrefs(): SuhoorPrefs {
   const [p, set] = useState(loadSuhoorPrefs)
   useEffect(() => {
     const again = () => set(loadSuhoorPrefs())
-    window.addEventListener(EVENT, again)
-    return () => window.removeEventListener(EVENT, again)
+    window.addEventListener(SUHOOR_EVENT, again)
+    return () => window.removeEventListener(SUHOOR_EVENT, again)
   }, [])
   return p
 }

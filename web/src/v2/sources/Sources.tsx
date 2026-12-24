@@ -19,6 +19,9 @@ import { RIYAD } from '../riyad/strings-riyad'
 import { ReportErrorSheet } from './ReportError'
 import { SourceInfoSheet } from './SourceInfoSheet'
 import { SOURCES_UI, type SourcesStrings } from './strings'
+import { LatinRuns } from './latin-runs'
+import { useInk } from '../use-ink'
+import { SOURCES_INK } from '../ink-frames-rules8'
 import './sources.css'
 
 /** What the row shows at its end: an update waiting, else the version, else the fetch date (no version API). */
@@ -52,12 +55,12 @@ function Row({ src, onOpen, status }: { src: Source; onOpen: (s: Source) => void
             isProper(src.credit) ? (
               <bdi dir="ltr">{text(src.credit, lang)}</bdi>
             ) : (
-              text(src.credit, lang)
+              <LatinRuns text={text(src.credit, lang)} />
             )
           ) : (
             <>
-              {src.by && `${text(src.by, lang)}: `}
-              {takeText(src, lang)}
+              {src.by && <LatinRuns text={`${text(src.by, lang)}: `} />}
+              <LatinRuns text={takeText(src, lang)} />
               {src.tail && (
                 <>
                   {' · '}
@@ -92,6 +95,9 @@ export function Sources() {
   // Quran Foundation's row (add-on 0072-add71) only while its reciters and pages, or its word meanings in Persian and
   // Tamil (worker/src/qf-wbw.ts), are on; the page is otherwise as it was.
   const qf = useQfExtras()
+  // each row's name and line centred together in the row by their ink (CLAUDE.md §8; ink-frames-rules8.ts): the page's
+  // main watched, from its first paragraph
+  const ink = useInk(true, SOURCES_INK)
   // Search by root's sources (add-on 0072-add144 §2, add-on 0072-add147 §2) only in a build whose data comes from them.
   const shownSource = (x: Source) => (x.flag === 'calendar' ? import.meta.env.VITE_POLISH_CALENDAR === 'on' : x.flag === 'roots' || x.flag === 'roots-qac' ? rootsFrom(x.flag === 'roots' ? 'qul' : 'qac-0.4') : x.flag !== 'qf' || qf.reciters || qf.pages || qf.wbw)
 
@@ -108,7 +114,9 @@ export function Sources() {
 
   return (
     <Screen title={s.title}>
-      <p className="sr-intro">{s.intro}</p>
+      <p className="sr-intro" ref={ink}>
+        {s.intro}
+      </p>
       {/* «عن الترجمات» (add-on 0072-add160 §ج5): which texts people translated and who, which a machine did, and
           what is still in Arabic, in the reader's language. */}
       <div className="sr-card sr-list">

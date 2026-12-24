@@ -1978,6 +1978,7 @@
   "suhoorHint": "Tana ƙara kafin kiran sallar Asuba da lokacin da kuka zaɓa, a ranakun Ramadan, ko da wayar tana shiru ko a yanayin Focus.",
   "suhoorDays": "Tana ƙara kafin kiran sallar Asuba a ranakun Ramadan.",
   "suhoorOld": "A wannan sigar tsarin wayar tana zuwa a matsayin sanarwa, kuma sautinta yana bin yanayin shiru.",
+  "suhoorNote": "Tana zuwa a matsayin sanarwa, kuma sautinta yana bin yanayin shiru.",
   "suhoorAndroid": "Tana ƙara da ƙarfin sautin ƙararrawar wayar.",
   "before": "Kafin kiran sallar Asuba",
   "next": "Za ta yi ƙara {day} da ƙarfe {time}; kiran sallar Asuba da ƙarfe {fajr}.",
@@ -2010,6 +2011,12 @@
   "todayAfter": "Yau bayan daidaitawa: {date}",
   "appliesTo": "Yana aiki a kan kalanda, Ramadan, ƙararrawar sahur da widget.",
   "globalNote": "Tare da daidaitawa ta gaba ɗaya bayan sanarwar Kotun Ƙoli: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Buɗa baki",
+  "desc": "Lokacin da ya rage zuwa buɗa baki a kwanakin azumi.",
+  "at": "Buɗa baki {time}",
+  "next": "Azumi na gaba"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Alwala",

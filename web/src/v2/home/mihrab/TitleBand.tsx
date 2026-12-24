@@ -2,11 +2,13 @@
 // lattice, a cream cartouche whose width comes from the measured title (never a fixed width), and the marginal
 // palmette at the band's end. The text-in-frame rule (§5): the title shrinks to 85 % at most, then wraps, and the
 // cartouche grows with it; never clipped.
-import { useId, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useId, useLayoutEffect, useRef, useState } from 'react'
+import { useInk } from '../../use-ink'
+import { BAND_INK } from '../../ink-frames-rules8'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
 import { FIT_MIN, laidOut, watchFit } from './fit'
-import { afterFonts, inkBox } from '../../ink-centre'
+import type { InkAxes } from '../../ink-centre'
 
 /** The cartouche's padding beside the title (the board's «يومك» cartouche is 150 wide for a 45 px title: 105 of ends
  *  and padding). The band runs 28 px in from each side of the page, as on the board's 430. */
@@ -17,6 +19,8 @@ const MAX_W = 340
  *  at, 15 px, so a countdown's long title keeps one line and the next prayer's line its place over the app's bar. */
 const LOW_PAD = 56
 const LOW_MIN = 0.72
+/** An occasion's title is set in its cartouche by occ-air.ts: nothing is watched here. */
+const OCC_BAND_INK: Record<string, InkAxes> = {}
 /** The height of a title's letters at the board's 21 px. */
 function inkHeight(el: HTMLElement): number {
   const g = document.createElement('canvas').getContext('2d')
@@ -33,11 +37,20 @@ export function cartoucheWidth(titleW: number) {
 
 export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?: string; testId?: string; tight?: number }) {
   const uid = useId().replace(/:/g, '')
-  const h = useRef<HTMLHeadingElement>(null)
+  const h = useRef<HTMLHeadingElement | null>(null)
   // an occasion's band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges
   // (occasions-art/occ-air.ts sets them in its middle by their ink)
   const low = import.meta.env.VITE_OCC_LANTERNS === 'on' && tight > 0
   const H0 = low ? tight : 50
+  // the title centred in its cartouche by its ink (CLAUDE.md §8; ink-frames-rules8.ts): the band's own box watched
+  const ink = useInk(true, low ? OCC_BAND_INK : BAND_INK)
+  const hRef = useCallback(
+    (el: HTMLHeadingElement | null) => {
+      h.current = el
+      ink(el)
+    },
+    [ink],
+  )
   const [geo, setGeo] = useState({ cw: MIN_W, hh: H0, fit: 1, wrap: false, W: 430 })
   useLayoutEffect(() => {
     const el = h.current
@@ -73,31 +86,6 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
     }
     return watchFit(el, measure)
   }, [title, low, H0])
-  // the title in the middle of its cartouche by its ink, as every framed word (CLAUDE.md §8): by its line it stood 3.75 points
-  // high (the luxury critic, 24 December). An occasion's band has its own measure (occ-air.ts)
-  useLayoutEffect(() => {
-    const el = h.current
-    const span = el?.firstElementChild as HTMLElement | null | undefined
-    const frame = el?.parentElement?.querySelector('[data-frame]')
-    if (low || !el || !span || !frame) return
-    const centre = () => {
-      span.style.removeProperty('translate')
-      const ink = inkBox(span)
-      const f = frame.getBoundingClientRect()
-      if (!ink || f.height < 1 || !el.offsetHeight) return
-      // (in a page drawn smaller, its own units)
-      const k = el.getBoundingClientRect().height / el.offsetHeight || 1
-      const y = Math.round(((f.top + f.bottom - ink.top - ink.bottom) / 2 / k) * 4) / 4
-      if (y) span.style.setProperty('translate', `0 ${y}px`)
-    }
-    centre()
-    let alive = true
-    afterFonts(() => alive && centre())
-    return () => {
-      alive = false
-      span.style.removeProperty('translate')
-    }
-  }, [geo, title, low])
   const { cw, hh, W } = geo
   const x0 = W / 2 - cw / 2
   const ch = hh - 14
@@ -122,7 +110,7 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
           <polygon points={starPts(W - 14, hh / 2 + 0.8, 3.1)} fill={G2} />
         </g>
       </svg>
-      <h2 ref={h} id={id} className={`mh-band-h${geo.wrap ? ' is-wrap' : ''}`} style={{ ['--fit' as string]: geo.fit, ['--cw' as string]: `${cw}px` }}>
+      <h2 ref={hRef} id={id} className={`mh-band-h${geo.wrap ? ' is-wrap' : ''}`} style={{ ['--fit' as string]: geo.fit, ['--cw' as string]: `${cw}px` }}>
         <span>{title}</span>
       </h2>
     </div>

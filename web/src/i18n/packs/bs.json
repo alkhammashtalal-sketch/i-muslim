@@ -60,7 +60,8 @@
    "web/src/v2/reading/strings.ts#READING/filterLabel",
    "web/src/v2/reading/strings.ts#READING/hizbN",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/widget-iftar.ts#IFTAR_WIDGET/name"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1958,6 +1959,7 @@
   "suhoorHint": "Zvoni prije sabah-ezana onoliko ranije koliko odaberete, u danima ramazana, čak i kada je telefon utišan ili u fokusu.",
   "suhoorDays": "Zvoni prije sabah-ezana u danima ramazana.",
   "suhoorOld": "Na ovoj verziji sistema telefona dolazi kao obavijest, a njen zvuk prati utišani način.",
+  "suhoorNote": "Dolazi kao obavijest, a njen zvuk prati utišani način.",
   "suhoorAndroid": "Zvoni jačinom alarma na telefonu.",
   "before": "Prije sabah-ezana",
   "next": "Zvoni {day} u {time}; sabah-ezan je u {fajr}.",
@@ -1992,6 +1994,12 @@
   "todayAfter": "Danas nakon podešavanja: {date}",
   "appliesTo": "Primjenjuje se na kalendar, ramazan, alarm za sehur i widgete.",
   "globalNote": "Uz opće podešavanje nakon objave Vrhovnog suda: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Iftar",
+  "desc": "Preostalo vrijeme do iftara u danima posta.",
+  "at": "Iftar u {time}",
+  "next": "Sljedeći post"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Abdest",

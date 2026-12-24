@@ -1968,6 +1968,7 @@
   "suhoorHint": "Inalia kabla ya adhana ya Alfajiri kwa muda unaochagua, katika siku za Ramadhani, hata simu ikiwa kimya au katika hali ya Umakini.",
   "suhoorDays": "Inalia kabla ya adhana ya Alfajiri katika siku za Ramadhani.",
   "suhoorOld": "Katika toleo hili la mfumo wa simu inakuja kama arifa, na sauti yake hufuata hali ya kimya.",
+  "suhoorNote": "Inakuja kama arifa, na sauti yake hufuata hali ya kimya.",
   "suhoorAndroid": "Inalia kwa sauti ya kengele ya simu.",
   "before": "Kabla ya adhana ya Alfajiri",
   "next": "Italia {day} saa {time}; adhana ya Alfajiri ni saa {fajr}.",
@@ -2000,6 +2001,12 @@
   "todayAfter": "Leo baada ya marekebisho: {date}",
   "appliesTo": "Inatumika kwa kalenda, Ramadhani, kengele ya daku na wijeti.",
   "globalNote": "Pamoja na marekebisho ya jumla baada ya tangazo la Mahakama Kuu: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Futari",
+  "desc": "Muda uliobaki hadi futari siku za funga.",
+  "at": "Futari saa {time}",
+  "next": "Funga inayofuata"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Udhu",

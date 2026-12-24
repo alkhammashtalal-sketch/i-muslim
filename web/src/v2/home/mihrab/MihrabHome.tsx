@@ -57,6 +57,7 @@ import { hijriParts } from '../../../daily/hijri'
 import { useOccasionArt } from '../../occasions-art/look'
 import { edgeAt } from '../../occasions-art/model'
 import { occBand, occGap, useHomeOccasion, type HomeOccasion } from '../../occasions-art/home-occasion'
+import { HEAD_INK, OCC_INK } from '../../ink-frames-rules8'
 import GEO from './geometry.gen.json'
 import './mihrab.css'
 
@@ -117,8 +118,10 @@ export const tempText = (lang: string, c: number) => {
 function Header({ h, lang }: { h: MihrabHeader; lang: string }) {
   const btnRef = useRef<HTMLSpanElement>(null)
   useFit(btnRef, undefined, [lang])
+  // «العربية» and the settings' icon centred by their ink (CLAUDE.md §8; ink-frames-rules8.ts)
+  const ink = useInk(false, HEAD_INK)
   return (
-    <header className="mh-head">
+    <header className="mh-head" ref={ink}>
       <h1 className="mh-brand">
         <span className="wordmark" lang="ar" aria-hidden={lang !== 'ar' || undefined}>
           مسلم
@@ -666,6 +669,8 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const [cut, setCut] = useFoot(outer, home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba', import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''}`)
   const occRef = useRef<HTMLSpanElement>(null)
   useFit(occRef, undefined, [occ?.occasion.key, lang])
+  // the occasion's words centred in their pill by their ink (CLAUDE.md §8; ink-frames-rules8.ts)
+  const occInk = useInk(true, OCC_INK)
 
   const date = (
     <div className="mh-date" data-testid="mihrab-date">
@@ -690,7 +695,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     </p>
   ) : occ ? (
     <>
-      <a className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
+      <a ref={occInk} className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
         <span ref={occRef} className="mh-fit">
           <Star8 />
           {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}

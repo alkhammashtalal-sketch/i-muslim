@@ -87,7 +87,7 @@ describe('on the phone: a spoilt offset never keeps a switch-off from arriving',
       expect(await store.loadServerHijri()).toEqual(first)
     }
     store.forgetGlobalOffset()
-    answer({ offset: 0, occasions: { eidFitr: { on: false } } }, { 'x-on-device': '1' })
+    answer({ offset: 0, occasions: { eidFitr: { on: false } } }, { 'x-read-at': '0' })
     expect(await store.loadServerHijri()).toEqual(first)
   })
 })

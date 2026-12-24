@@ -80,6 +80,9 @@ for (const sc of SCREENS)
         const head = (await rectOf(page, '[data-testid=painted-header]'))!
         const back = (await rectOf(page, '[data-testid=ph-back]'))!
         const pill = await rectOf(page, '.ph-bar .pe-tag, .ph-bar .pe-pill')
+        // its sky from the very top of the screen, under the clock: never a band of plain paper there (24 December: the
+        // sheet of another screen gave these pages a second status area, seen on the simulator)
+        expect(Math.abs(head[1]), `${where}: the head begins at the very top`).toBeLessThanOrEqual(0.5)
         const painted = paintedOn(big[2] - big[0], big[3] - big[1])
           .map((p) => ({ ...p, r: [p.r[0] + big[0], p.r[1] + big[1], p.r[2] + big[0], Math.min(p.r[3] + big[1], head[3])] as Rect }))
           .filter((p) => p.r[3] > p.r[1])
@@ -95,10 +98,16 @@ for (const sc of SCREENS)
       }
       await check('words')
       await shot(page, `${sc.key}-${lang}-big-playwright`)
+      // the prayer times bring the sheet of their own light with them (times-light.css); then «من أقوال السلف» after them,
+      // in the same visit, so that sheet is still there
+      await page.goto('/today/times')
+      await expect(page.getByTestId('painted-header')).toHaveAttribute('data-hb', /\d/, { timeout: 90_000 })
+      await page.waitForTimeout(500)
+      await check('times')
 
       // the small header, on a page long enough to scroll it away: «من أقوال السلف»
-      await page.goto('/today/salaf')
-      await expect(page.getByTestId('painted-header')).toHaveAttribute('data-hb', /\d/, { timeout: 90_000 })
+      await page.evaluate(() => (history.pushState({}, '', '/today/salaf'), window.dispatchEvent(new PopStateEvent('popstate'))))
+      await expect(page.getByTestId('salaf-premium').getByTestId('painted-header')).toHaveAttribute('data-hb', /\d/, { timeout: 90_000 })
       await page.waitForTimeout(500)
       await check('salaf big')
       await page.evaluate(() => {

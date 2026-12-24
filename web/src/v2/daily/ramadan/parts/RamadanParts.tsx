@@ -17,6 +17,7 @@ import { isNative } from '../../../../native/platform'
 import { suhoorText } from '../../../../native/suhoor'
 import { useSuhoorPrefs } from '../../../../native/suhoor-state'
 import { SuhoorControls, suhoorStateText } from '../../../../native/SuhoorSettings'
+import { suhoorNeedText, useSuhoorWay } from '../../../../native/suhoor-way'
 import { navigate, quranPath } from '../../../../quran/route'
 import { watchInk } from '../../../ink-centre'
 import { READING } from '../../../reading/strings'
@@ -32,7 +33,7 @@ import { daysText } from '../days-text'
 import { RAMADAN } from '../strings-ramadan'
 import type { RamadanState } from '../ramadan-model'
 import { KhatmaSheet } from './KhatmaSheet'
-import { fastPassed, fastToday, iftarOpen, khatmaCard, type KhatmaCard, type Place } from './model'
+import { fastPassed, fastToday, iftarOpen, khatmaCard, khatmaOffered, type KhatmaCard, type Place } from './model'
 import { RAMADAN_PARTS } from './strings'
 import { hourText } from './text'
 import './parts.css'
@@ -67,7 +68,7 @@ export function RamadanParts({ input, skin, toAdhkar }: { input: PartsInput; ski
     <>
       <IftarSection open={p.iftar} card={card} />
       <Rows skin={skin} toAdhkar={toAdhkar} />
-      {p.span && <KhatmaSection card={card} span={p.span} state={p.khatma} goals={p.goals} today={p.today} place={input.place} opts={input.opts} />}
+      {p.span && khatmaOffered(p.span, p.khatma) && <KhatmaSection card={card} span={p.span} state={p.khatma} goals={p.goals} today={p.today} place={input.place} opts={input.opts} />}
     </>
   )
 }
@@ -110,6 +111,8 @@ function IftarSection({ open: due, card }: { open: boolean; card: string }) {
 function Rows({ skin, toAdhkar }: { skin: 'daily' | 'premium'; toAdhkar: (e: MouseEvent) => void }) {
   const { lang } = useI18n()
   const prefs = useSuhoorPrefs()
+  // on, and nothing would come of it on this phone: the row says what to allow, not «before Fajr»
+  const way = useSuhoorWay(isNative() && prefs.on)
   const [open, setOpen] = useState(false)
   const name = suhoorText(lang).name
   const premium = skin === 'premium'
@@ -137,7 +140,7 @@ function Rows({ skin, toAdhkar }: { skin: 'daily' | 'premium'; toAdhkar: (e: Mou
     <>
       {isNative() && (
         <button type="button" className={`${row} rp-row`} onClick={() => setOpen(true)} aria-haspopup="dialog" data-testid="ramadan-suhoor" data-on={prefs.on}>
-          {text(name, suhoorStateText(prefs, lang))}
+          {text(name, way?.as === 'none' && way.needs ? suhoorNeedText(way.needs, lang) : suhoorStateText(prefs, lang))}
         </button>
       )}
       <a className={row} href="/today/adhkar?part=fasting" onClick={toAdhkar} data-testid="ramadan-adhkar">
@@ -165,6 +168,16 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
   const { ward } = useReading()
   const box = useRef<HTMLElement>(null)
   useEffect(() => (box.current ? watchInk(box.current, { '.dt-btn:not(.rp-start)': 'both' }) : undefined), [])
+  // «ابدأ الخطة» takes away the button that opened the sheet: a screen reader goes on from the section's name
+  const head = useRef<HTMLHeadingElement>(null)
+  const [from, setFrom] = useState(state.kind)
+  useEffect(() => {
+    if (!sheet && from === 'none' && state.kind !== 'none') head.current?.focus({ preventScroll: true })
+  }, [sheet]) // eslint-disable-line
+  const openSheet = () => {
+    setFrom(state.kind)
+    setSheet(true)
+  }
   // The portion read: «وردي» moves on, and the plan's goal is done for today, so it does not ring tonight.
   const done = () => {
     setWard({ done: ward.done + 1 })
@@ -175,11 +188,13 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
   }
   return (
     <section ref={box} className={`${card} rp-khatma`} aria-labelledby="rp-khatma-h" data-testid="ramadan-khatma" data-kind={state.kind}>
-      <h2 id="rp-khatma-h">{P.khatmaTitle}</h2>
+      <h2 id="rp-khatma-h" ref={head} tabIndex={-1}>
+        {P.khatmaTitle}
+      </h2>
       {state.kind === 'none' ? (
         <>
           <p className="dt-body">{P.khatmaIntro}</p>
-          <button type="button" className="dt-btn dt-btn-primary rp-open" onClick={() => setSheet(true)} data-testid="khatma-open">
+          <button type="button" className="dt-btn dt-btn-primary rp-open" onClick={openSheet} data-testid="khatma-open">
             {P.start}
           </button>
         </>
@@ -209,7 +224,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
                 <button type="button" className="dt-btn dt-btn-primary" onClick={() => state.portion && navigate(quranPath(state.portion.from[0], state.portion.from[1]))} data-testid="khatma-read">
                   {P.read}
                 </button>
-                <button type="button" className="dt-btn" onClick={() => setSheet(true)} data-testid="khatma-edit">
+                <button type="button" className="dt-btn" onClick={openSheet} data-testid="khatma-edit">
                   {P.edit}
                 </button>
               </div>
@@ -224,7 +239,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
                 <button type="button" className="dt-btn dt-btn-primary" onClick={() => setWard({ done: 0 })} data-testid="khatma-again">
                   {r.khatmaAgain}
                 </button>
-                <button type="button" className="dt-btn" onClick={() => setSheet(true)} data-testid="khatma-edit">
+                <button type="button" className="dt-btn" onClick={openSheet} data-testid="khatma-edit">
                   {P.edit}
                 </button>
               </div>

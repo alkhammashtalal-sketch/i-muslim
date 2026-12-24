@@ -52,6 +52,13 @@ public class SuhoorAlarmPlugin extends Plugin {
         call.resolve(r);
     }
 
+    /** The fasting notifications that follow the server's Hijri offset, with each plan (FastingMoon); none: forgotten. */
+    @PluginMethod
+    public void moon(PluginCall call) {
+        FastingMoon.keep(getContext(), call.getData());
+        call.resolve();
+    }
+
     @PluginMethod
     public void available(PluginCall call) {
         JSObject r = new JSObject();

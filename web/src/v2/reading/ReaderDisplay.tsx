@@ -106,7 +106,7 @@ function MushafChoice() {
               {arabic ? m.riwaya.ar : m.riwaya.latn}
             </span>
             <span className="rdd-mushaf-sub small">
-              {fmt(s.mushafEdition, { v: arabic ? m.edition.ar.replace(/.*الإصدار /, '') : m.version })} · {fmt(s.mushafSize, { size: formatBytes(m.bytes, numberLocale(lang)) })}
+              {fmt(s.mushafEdition, { v: arabic ? m.edition.ar.replace(/.*الإصدار /, '') : m.version })} · {fmt(s.mushafSize, { size: formatBytes(m.bytes, lang) })}
             </span>
           </button>
         ))}

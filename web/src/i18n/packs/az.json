@@ -1938,6 +1938,7 @@
   "suhoorHint": "Ramazan günlərində sübh azanından seçdiyiniz vaxt qədər əvvəl çalır, telefon səssiz rejimdə və ya Fokus rejimində olsa belə.",
   "suhoorDays": "Ramazan günlərində sübh azanından əvvəl çalır.",
   "suhoorOld": "Telefon sisteminin bu versiyasında bildiriş kimi gəlir və səsi səssiz rejimə tabedir.",
+  "suhoorNote": "Bildiriş kimi gəlir və səsi səssiz rejimə tabedir.",
   "suhoorAndroid": "Telefonun zəngli saat səsi səviyyəsində çalır.",
   "before": "Sübh azanından əvvəl",
   "next": "{day} saat {time} çalacaq; sübh azanı saat {fajr}.",
@@ -1970,6 +1971,12 @@
   "todayAfter": "Tənzimləmədən sonra bu gün: {date}",
   "appliesTo": "Təqvimə, Ramazana, sahur zəngli saatına və vidcetlərə tətbiq olunur.",
   "globalNote": "Ali Məhkəmənin elanından sonrakı ümumi tənzimləmə ilə birlikdə: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "İftar",
+  "desc": "Oruc günlərində iftara qalan vaxt.",
+  "at": "İftar {time}",
+  "next": "Növbəti oruc"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Dəstəmaz",

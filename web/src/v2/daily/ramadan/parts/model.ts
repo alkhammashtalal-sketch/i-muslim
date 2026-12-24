@@ -11,9 +11,10 @@ import { reminderOf, ymdOf } from '../../../../daily/goal-reminders'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../../daily/prayer'
 import { occasionOnDay, type OccasionConfig } from '../../../../occasions/engine'
 import type { SuhoorSlot } from '../../../../native/suhoor'
-import { KHATMA_COUNTS, khatmaCounts, khatmaGoalId, khatmaPlan, todayPortion, type KhatmaPlan, type RamadanSpan } from '../../../ramadan/khatma'
+import { KHATMA_COUNTS, khatmaCounts, khatmaGoalId, khatmaPlan, startKhatma, todayPortion, withKhatmaGoal, type KhatmaPlan, type RamadanSpan } from '../../../ramadan/khatma'
 import { pageOf, portions } from '../../../reading/meta'
 import type { Ward } from '../../../reading/store'
+import { KHATMA_MIN_DAYS } from '../../../wird/model'
 import { daysBetween } from '../ramadan-model'
 
 export type Place = LatLng & { timeZone: string }
@@ -68,13 +69,19 @@ export type KhatmaCard =
       remind: string[] | null
     }
 
+/** The day the plan began: its goal's own range, or the month's first day. */
+const begunOn = (goal: Goal, span: RamadanSpan) => {
+  const r = reminderOf(goal)
+  return r?.span.kind === 'range' ? r.span.from : span.first
+}
+
 /** «ختمة رمضان» as the page shows it: the plan is the goal of this Ramadan (khatma.ts khatmaGoalId) and «وردي» itself
  *  is its reading, so a length changed in «وردي» shows here too. */
 export function khatmaCard(span: RamadanSpan | null, goals: readonly Goal[], ward: Ward): KhatmaCard {
   const goal = span && goals.find((g) => g.id === khatmaGoalId(span.year))
   if (!span || !goal) return { kind: 'none' }
   const r = reminderOf(goal)
-  const from = r?.span.kind === 'range' ? r.span.from : span.first
+  const from = begunOn(goal, span)
   // the days the plan had when it was begun: ⌊days ÷ length⌋ gives back the count chosen (one to three)
   const days = daysBetween(ymdOf(from), ymdOf(span.last)) + 1
   const p = todayPortion(ward)
@@ -90,18 +97,53 @@ export function khatmaCard(span: RamadanSpan | null, goals: readonly Goal[], war
   }
 }
 
+/** A plan is offered while the days left hold a khatma of its shortest length: on the last two it would run past the
+ *  month. One begun already stays to its end. */
+export const khatmaOffered = (span: RamadanSpan, state: KhatmaCard) => state.kind !== 'none' || span.left >= KHATMA_MIN_DAYS
+
 /** The plan the sheet offers for a count now. */
 export const planFor = (span: RamadanSpan, count: number): KhatmaPlan => khatmaPlan(span.left, count)
+
+/** What the sheet has chosen: how many khatmas, and «من أول المصحف». */
+export type KhatmaChoice = { count: number; fresh: boolean }
+/** The count the sheet opens on: one, or the plan's own (none of the three where «وردي»'s length makes it more). */
+export const countOf = (state: KhatmaCard) => (state.kind === 'none' ? 1 : state.count)
+/** The counts in the sheet: those the days left allow, and the running plan's own, which stands though it could not be
+ *  begun now. */
+export const sheetCounts = (state: KhatmaCard, left: number): number[] => {
+  const can = countsOffered(left)
+  return KHATMA_COUNTS.filter((n) => can.includes(n) || (state.kind !== 'none' && state.count === n))
+}
+/** An edit that changes neither the count nor the place: the plan stands as it is. */
+export const planStands = (state: KhatmaCard, c: KhatmaChoice) => state.kind !== 'none' && !c.fresh && c.count === state.count
+/** The days of one khatma and its pages a day, as the sheet's choice would have them. */
+export function planShown(state: KhatmaCard, span: RamadanSpan, c: KhatmaChoice): { every: number; pages: number } {
+  if (state.kind !== 'none' && planStands(state, c)) return { every: state.every, pages: state.pages }
+  const p = planFor(span, c.count)
+  return { every: p.every, pages: p.pagesPerDay }
+}
+/** What «ابدأ الخطة» and «احفظ الخطة» write: «وردي» (null: not touched) and the goals. An edit that leaves the plan as it
+ *  stands changes its reminder alone: «وردي» keeps its days and its place, and the goal the day it began. Before this,
+ *  turning the reminder off on the 21st made 21 pages a day 68 and went 14 pages back (review-ramadan-screens-1224 §2). */
+export function khatmaSaved(i: { ward: Ward; goals: readonly Goal[]; span: RamadanSpan; state: KhatmaCard; choice: KhatmaChoice; title: string; today: string; at: string; rings: boolean; now?: Date }): { ward: Pick<Ward, 'days' | 'done'> | null; goals: Goal[] } {
+  const stands = planStands(i.state, i.choice)
+  const had = i.goals.find((g) => g.id === khatmaGoalId(i.span.year))
+  const next = withKhatmaGoal(i.goals, i.span, i.title, i.today, i.at, i.now, stands && had ? begunOn(had, i.span) : undefined)
+  return {
+    ward: stands ? null : startKhatma(i.ward, planFor(i.span, i.choice.count), wardRunning(i.ward) ? i.choice.fresh : true),
+    goals: i.rings ? next : quietKhatmaGoal(next, i.span.year),
+  }
+}
 
 /** A khatma is under way in «وردي»: some of it read, not all. */
 export const wardRunning = (w: Ward) => w.done > 0 && w.done < portions(w.days).length
 
 const REMIND_AFTER_MIN = 30
 const LATEST = 23 * 60 + 30
-/** The hour a new reminder takes, on the phone's clock: half an hour after the latest Isha of the days left (Ramadan's
- *  Isha), up to the next five minutes, so it is after Isha on every one of them; never past 23:30, and 21:30 where
- *  there is no place yet. */
-export function remindAt(place: Place | null, span: RamadanSpan, today: string, opts: PrayerOptions): string {
+/** The hour a new reminder takes, on the phone's clock (`phoneZone`: the reminders ring by it, whatever the place's):
+ *  half an hour after the latest Isha of the days left (Ramadan's Isha), up to the next five minutes, so it is after
+ *  Isha on every one of them; never past 23:30, and 21:30 where there is no place yet. */
+export function remindAt(place: Place | null, span: RamadanSpan, today: string, opts: PrayerOptions, phoneZone = Intl.DateTimeFormat().resolvedOptions().timeZone): string {
   let min = 21 * 60 + 30
   if (place) {
     let latest = -1
@@ -111,7 +153,7 @@ export function remindAt(place: Place | null, span: RamadanSpan, today: string, 
       const day = { y: at.getUTCFullYear(), m: at.getUTCMonth() + 1, d: at.getUTCDate() }
       const isha = dayTimes(place, day, { ...opts, ramadan: true }).isha
       if (!Number.isFinite(isha.getTime())) continue
-      const [h, m] = new Intl.DateTimeFormat('en-GB', { timeZone: place.timeZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(isha).split(':').map(Number)
+      const [h, m] = new Intl.DateTimeFormat('en-GB', { timeZone: phoneZone, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(isha).split(':').map(Number)
       // an Isha after midnight (the far north) counts as the latest there is
       latest = Math.max(latest, h < 12 ? 24 * 60 : h * 60 + m)
     }

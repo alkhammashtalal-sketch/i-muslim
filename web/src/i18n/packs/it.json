@@ -176,7 +176,8 @@
    "web/src/v2/wird/strings.ts#WIRD/bukhariN",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan",
-   "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT/suggest.1"
+   "web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT/suggest.1",
+   "web/src/native/widget-iftar.ts#IFTAR_WIDGET/name"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2074,6 +2075,7 @@
   "suhoorHint": "Suona prima dell’adhan del Fajr con l’anticipo che scegli, nei giorni del Ramadan, anche quando il telefono è in silenzioso o in una modalità Full immersion.",
   "suhoorDays": "Suona prima dell’adhan del Fajr nei giorni del Ramadan.",
   "suhoorOld": "Su questa versione del sistema del telefono arriva come notifica, e il suo suono segue la modalità silenziosa.",
+  "suhoorNote": "Arriva come notifica, e il suo suono segue la modalità silenziosa.",
   "suhoorAndroid": "Suona al volume della sveglia del telefono.",
   "before": "Prima dell’adhan del Fajr",
   "next": "Suona {day} alle {time}; l’adhan del Fajr è alle {fajr}.",
@@ -2108,6 +2110,12 @@
   "todayAfter": "Oggi dopo la regolazione: {date}",
   "appliesTo": "Si applica al calendario, al Ramadan, alla sveglia del suhur e ai widget.",
   "globalNote": "Con una regolazione generale dopo l’annuncio della Corte Suprema: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Iftar",
+  "desc": "Il tempo rimanente all’iftar nei giorni di digiuno.",
+  "at": "Iftar alle {time}",
+  "next": "Prossimo digiuno"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Abluzione",

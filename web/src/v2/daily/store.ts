@@ -186,11 +186,12 @@ export function loadServerHijri(): Promise<ServerHijri> {
   const read = fetch(hijriHref(), { signal: afterMs(GLOBAL_OFFSET_TIMEOUT_MS) })
     .then(async (r) => {
       if (!r.ok) throw new Error(String(r.status))
-      // an answer the device gave itself (native/offline.ts, no connection) is no fresh word of the server: its time stays
-      const own = !!r.headers?.get?.('x-on-device')
-      return { j: (await r.json()) as { offset?: unknown; occasions?: unknown; months?: unknown } | null, own }
+      // with no network the app's offline layer answers (native/offline.ts), status 200, and says when it was read (0: the
+      // app's own copy): never a fresh word of the server
+      const from = r.headers?.get?.('x-read-at') ?? null
+      return { j: (await r.json()) as { offset?: unknown; occasions?: unknown; months?: unknown } | null, from: from === null ? null : Number(from) || 0 }
     })
-    .then(({ j, own }): ServerHijri => {
+    .then(({ j, from }): ServerHijri => {
       const last = lastServerHijri()
       // «{"offset": n}» with n whole: −2 to 2. A file whose offset is missing or spoilt leaves the offset as it was, and its
       // `occasions` still stand: an Eid called off, or a switch turned off, always arrives (the review of 24 December)
@@ -198,13 +199,15 @@ export function loadServerHijri(): Promise<ServerHijri> {
       const good = (typeof o === 'number' || (typeof o === 'string' && !!o.trim())) && Number.isInteger(Number(o))
       const said = !!j?.occasions && typeof j.occasions === 'object' && !Array.isArray(j.occasions)
       if (!good && !said) return last
-      if (own && last.at !== null) return last
+      // what the phone kept is taken only where it is the later word (a slow answer that came after the page had given up),
+      // and with the time it came
+      if (from !== null && last.at !== null && from < last.at) return last
       const v = good ? Math.max(-2, Math.min(2, Number(o))) : last.offset
       const occasions = parseOccasionConfig(j!.occasions)
-      const at = own ? null : Date.now()
+      const at = from === null ? Date.now() : from || null
       const months = parseMonths(j!.months)
       // the older number is for its own month alone: the one it was first seen about
-      const of = months || !v ? null : v === last.offset && last.of != null ? last.of : monthAbout(null, today())
+      const of = months || !v ? null : v === last.offset && last.of != null ? last.of : monthAbout(null, today(at ?? undefined))
       if (good) set(GLOBAL_OFFSET_KEY, v)
       set(SERVER_HIJRI_KEY, { at, occasions, ...(months ? { months } : {}), ...(of === null ? {} : { of }) })
       const s: ServerHijri = { offset: v, occasions, at, months, of }

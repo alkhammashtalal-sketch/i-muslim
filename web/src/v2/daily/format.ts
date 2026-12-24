@@ -4,6 +4,7 @@ import type { Lang } from '../../../../shared/api'
 import { numberLocale } from '../../i18n'
 import { hijriFormat } from '../../daily/hijri'
 import { timeOptions } from '../../i18n/digits'
+import { unitText } from '../../i18n/units'
 import type { Plural } from './strings-today'
 
 export const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? `{${k}}`))
@@ -58,8 +59,8 @@ export const unparted = (s: string) => s.replace(/(\p{Nd}) (?=\p{L})/gu, '$1\u00
 /** A distance: metres under 1 km (rounded to 10), else km with one decimal. */
 export const distanceText = (m: number, lang: Lang) =>
   m < 1000
-    ? new Intl.NumberFormat(loc(lang), { style: 'unit', unit: 'meter', unitDisplay: 'short' }).format(Math.round(m / 10) * 10)
-    : new Intl.NumberFormat(loc(lang), { style: 'unit', unit: 'kilometer', unitDisplay: 'short', maximumFractionDigits: 1 }).format(m / 1000)
+    ? unitText(Math.round(m / 10) * 10, 'meter', lang)
+    : unitText(m / 1000, 'kilometer', lang, 'short', { maximumFractionDigits: 1 })
 
 const gregTag = (lang: Lang) => numberLocale(lang, { ca: 'gregory' })
 

@@ -2020,6 +2020,7 @@
   "suhoorHint": "Tumutunog bago ang adhan ng Fajr ayon sa oras na pinili mo, sa mga araw ng Ramaḍān, kahit naka-silent ang telepono o nasa Focus.",
   "suhoorDays": "Tumutunog bago ang adhan ng Fajr sa mga araw ng Ramaḍān.",
   "suhoorOld": "Sa bersiyong ito ng sistema ng telepono, dumarating ito bilang abiso, at ang tunog nito ay sumusunod sa silent mode.",
+  "suhoorNote": "Dumarating ito bilang abiso, at ang tunog nito ay sumusunod sa silent mode.",
   "suhoorAndroid": "Tumutunog sa lakas ng alarma ng telepono.",
   "before": "Bago ang adhan ng Fajr",
   "next": "Tutunog {day} sa {time}; ang adhan ng Fajr ay sa {fajr}.",
@@ -2052,6 +2053,12 @@
   "todayAfter": "Ngayon pagkatapos ng pagsasaayos: {date}",
   "appliesTo": "Umiiral sa kalendaryo, Ramaḍān, alarma sa suhoor at mga widget.",
   "globalNote": "Kasama ang pangkalahatang pagsasaayos pagkatapos ng anunsiyo ng Korte Suprema: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Ifṭār",
+  "desc": "Ang natitirang oras hanggang ifṭār sa mga araw ng pag-aayuno.",
+  "at": "Ifṭār {time}",
+  "next": "Susunod na pag-aayuno"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Wuḍū'",

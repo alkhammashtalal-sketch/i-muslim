@@ -30,6 +30,14 @@ public final class SuhoorRules {
     public static final int DAYS = 14;
     /** The ringing stops by itself after this, or at Fajr, whichever is first. */
     public static final long RING_MAX_MS = 5 * 60_000L;
+    /** Without «Alarms & reminders» the system may hold an alarm back an hour («within one hour of the supplied trigger
+     *  time», developer.android.com «Schedule alarms»), and no more than three quarters of the time left to it when it was
+     *  set (AlarmManagerService.maxTriggerTime): one set in the evening may come after Fajr, and then nothing rings. */
+    static final long HELD_MAX_MS = 60 * 60_000L;
+    /** An alarm due this soon is held back five minutes at the most: it is not set again. */
+    static final long NEAR_ENOUGH_MS = 7 * 60_000L;
+    /** The wakes before it end this long ahead of it. */
+    static final long NEAR_END_MS = 2 * 60_000L;
     /** The server's offset read again this long before each candidate day's alarm. */
     public static final long REFRESH_BEFORE_MS = 6 * 3_600_000L;
     /** No server offset known. */
@@ -100,6 +108,15 @@ public final class SuhoorRules {
             if (out.size() >= max) break;
         }
         return out;
+    }
+
+    /** Where the alarms are not exact: when to wake and set the alarm of `at` again, so near it that it is held back a few
+     *  minutes at the most; however long this wake is itself held back, it still comes before the alarm. -1 once the alarm
+     *  is near enough. Four wakes in its last hour at the most (seven are allowed while the phone sleeps). */
+    public static long nearAt(long now, long at) {
+        if (at - now <= NEAR_ENOUGH_MS) return -1;
+        long end = at - NEAR_END_MS;
+        return Math.max(now + (end - now) * 4 / 7, end - HELD_MAX_MS);
     }
 
     /** «غفوة» pressed at `now`: the alarm again ten minutes later, or -1 when that would not ring a minute before Fajr. */
@@ -237,6 +254,54 @@ public final class SuhoorRules {
         if (!on || slots == null) return false;
         for (Slot s : slots) if (s.under(global) && Math.abs(s.at - t) < GOAL_APART_MS) return true;
         return false;
+    }
+
+    /** A fasting notification that is right only under some of the server's offsets (web/src/native/fasting-moon.ts; the
+     *  review of 24 Dec): `needs`, a call to fast on an evening that could be the eve of an Eid or of a day of Tashreeq
+     *  waits for an offset read at or after this (ms; 0: no wait). */
+    public static final class Moon {
+        public final int id;
+        public final long at;
+        public final int[] globals;
+        public final long needs;
+
+        public Moon(int id, long at, int[] globals, long needs) {
+            this.id = id;
+            this.at = at;
+            this.globals = globals;
+            this.needs = needs;
+        }
+
+        /** Whether it may be shown under the offset in force, read at `readAt` (-1: never read). */
+        public boolean right(int global, long readAt) {
+            if (needs > 0 && readAt < needs) return false;
+            for (int g : globals) if (g == global) return true;
+            return false;
+        }
+    }
+
+    /** The server's offset is read again this long before each fasting notification that follows it: six hours, for a
+     *  phone offline then two hours, and once more in the last half hour. */
+    public static final long[] MOON_BEFORE_MS = {6 * 3_600_000L, 2 * 3_600_000L, 30 * 60_000L};
+
+    /** The next time to read the offset for them, or -1. */
+    public static long moonRefreshAt(List<Moon> items, long now) {
+        long best = -1;
+        for (Moon m : items)
+            for (long before : MOON_BEFORE_MS) {
+                long t = m.at - before;
+                if (t > now && (best < 0 || t < best)) best = t;
+            }
+        return best;
+    }
+
+    /** What to do with one of the list by the offset in force: 1 set it, -1 take it away, 0 nothing. `pending`: it is set
+     *  now at its own time. No offset known: nothing changes; nothing is set within `now` + 5 s. */
+    public static int moonStep(Moon m, boolean pending, int global, long readAt, long now) {
+        if (global == NO_GLOBAL || m.at <= now) return 0;
+        boolean right = m.right(global, readAt);
+        if (pending) return right ? 0 : -1;
+        return right && m.at > now + 5_000L ? 1 : 0;
     }
 
     /** When the ringing stops by itself: five minutes, never past Fajr. */

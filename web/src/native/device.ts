@@ -37,6 +37,7 @@ import { androidNotifyApi, androidTapPlan } from './android/notify-android'
 import { alertId } from './bells'
 import { ALARM_TEXT } from './alarm-strings'
 import { suhoorSide, SuhoorAlarm } from './suhoor-device'
+import type { MoonNative } from './fasting-moon'
 import { loadSuhoorPrefs, saveSuhoorPrefs, suhoorActive, type SuhoorPrefs } from './suhoor'
 import { loadMyEvents, saveMyEvents, type MyEvents } from './my-calendar'
 import { loadMosquePrefs } from '../daily/saved-mosques'
@@ -73,8 +74,11 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   // «منبّه السحور» (Ramadan 1.4.0, suhoor-device.ts): the native side told the days ahead; its notifications where it is
   // not an alarm. Off and never used: nothing at all.
   const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }, eids, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
-    .then((x) => x.alerts)
-    .catch(() => [])
+    .then((x) => ({ suhoor: x.alerts, suhoorLater: x.later }))
+    .catch(() => ({ suhoor: [], suhoorLater: [] }))
+  // The fasting alerts follow an announcement made while the app is closed (fasting-moon.ts); Android's native side is
+  // told by its own call, the iPhone's with the plan (alert-plan-ios.ts).
+  const moon = { user: userOffset, global: globalOffset, globalAt: server.at, hijriUrl: hijriHref(), ...(platform() === 'android' ? { tell: (o: MoonNative | null) => SuhoorAlarm.moon(o ?? { items: [] }) } : {}) }
   // B16 «مناسباتي»: the occasions' words, in the premium calendar's build only (the module out of the other)
   const eventWords = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? await import('./my-calendar-strings').then((m) => m.eventWords(lang)).catch(() => undefined) : undefined
   // «ذكّرني كل يوم» of «المسلم الجديد»'s plan (B17), only in a build with VITE_POLISH_NEWMUSLIM=on: its next days, in
@@ -89,7 +93,7 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
     import.meta.env.VITE_POLISH_QIBLA === 'on'
       ? await import('../v2/polish/qibla/qibla-remind-device').then((m) => m.qiblaAlertsNow(place, lang)).catch(() => undefined)
       : undefined
-  return { eventWords, nm, qibla, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, eids, eidLate, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  return { eventWords, nm, qibla, ...suhoor, moon, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, eids, eidLate, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
 const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => withCalendar({
   bells: push.bells,
@@ -298,32 +302,34 @@ export async function applySuhoor(next: SuhoorPrefs, lang: string): Promise<Appl
   let alarmDenied = false
   const r = await queue.tap(async () => {
     try {
-      const was = loadSuhoorPrefs()
-      if (suhoorActive(next) && !suhoorActive(was)) {
-        if (!savedPlace()) return 'no_place'
+      let comes = true
+      if (suhoorActive(next)) {
+        const turnedOn = !suhoorActive(loadSuhoorPrefs())
+        if (turnedOn && !savedPlace()) return 'no_place'
         let perm = (await LocalNotifications.checkPermissions()).display
-        if (perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+        if (turnedOn && perm !== 'granted' && perm !== 'denied') perm = (await LocalNotifications.requestPermissions()).display
+        let alarm = false
         if (platform() === 'ios') {
           const a = await SuhoorAlarm.available().catch(() => null)
-          if (a?.supported && a.auth === 'notDetermined') {
-            const r = await SuhoorAlarm.enable({ on: true, sound: next.sound, title: '', stop: '', snooze: '', channel: '', slots: [] }).catch(() => null)
-            alarmDenied = r?.error === 'denied'
-          } else alarmDenied = !!a?.supported && a.auth === 'denied'
+          // asked once, from a tap: on a phone restored from a copy it is on already and was never asked
+          const r = a?.supported && a.auth === 'notDetermined' ? await SuhoorAlarm.enable({ on: true, sound: next.sound, title: '', stop: '', snooze: '', channel: '', slots: [] }).catch(() => null) : null
+          alarm = r ? r.ok : !!a?.supported && a.auth === 'authorized'
+          alarmDenied = r ? r.error === 'denied' : !!a?.supported && a.auth === 'denied'
         }
-        if (perm !== 'granted' && (platform() !== 'ios' || alarmDenied)) {
-          saveSuhoorPrefs(next)
-          return 'denied'
-        }
+        // before iOS 26 too, the notifications refused leave nothing to come
+        comes = perm === 'granted' || alarm
       }
       saveSuhoorPrefs(next)
+      // Planned whatever was answered: Android's alarm is set even with its notification refused, at once and not at the
+      // next open, and what is allowed later finds its days there.
       const ctx = await ctxOf(savedPlace(), lang)
       await reschedule(notifyApi(), prefsOf(loadPushPrefs(), loadAdhkarReminders()), ctx, new Date(), alarmsAfter(ctx), await goalSide(lang).catch(() => undefined))
-      return 'ok'
+      return comes ? 'ok' : 'denied'
     } catch {
       return 'error'
     }
   })
-  // AlarmKit refused: it comes as a notification, and the row says so (suhoorHintOld's line).
+  // AlarmKit refused: it comes as a notification. The screens say so from what the phone answers (suhoor-way.ts).
   return r === 'ok' && alarmDenied ? 'alarm_denied' : r
 }
 

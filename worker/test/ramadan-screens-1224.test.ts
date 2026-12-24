@@ -138,6 +138,12 @@ describe('«ختمة رمضان»', () => {
     const end = M.khatmaCard(b.span, b.goals, { ...b.ward, done: portions(b.ward.days).length - 1 } as Ward)
     expect(end.kind === 'running' && end.portion!.last).toBe(604)
   })
+  it('no new plan on the month’s last two days, when even the shortest would run past it; a plan begun stays', () => {
+    const at = (d: string) => K.ramadanSpan(d, 0, {})!
+    expect(['2027-03-05', '2027-03-06', '2027-03-07', '2027-03-08'].map((d) => [at(d).left, M.khatmaOffered(at(d), { kind: 'none' })])).toEqual([[4, true], [3, true], [2, false], [1, false]])
+    const b = begin(1)
+    expect(M.khatmaOffered(at('2027-03-08'), M.khatmaCard(at('2027-03-08'), b.goals, b.ward))).toBe(true)
+  })
   it('read to its end: finished, with no portion', () => {
     const b = begin(3)
     const c = M.khatmaCard(b.span, b.goals, { ...b.ward, done: 99 } as Ward)
@@ -152,7 +158,7 @@ describe('«ختمة رمضان»', () => {
     expect(begin(1, '2027-02-08', ward(30, 12), true).ward.done).toBe(0)
   })
   it('the reminder: after Isha on every day left, in five-minute steps, and 21:30 without a place', () => {
-    const at = M.remindAt(RIYADH, span, '2027-02-08', OPTS)
+    const at = M.remindAt(RIYADH, span, '2027-02-08', OPTS, RIYADH.timeZone)
     expect(at).toMatch(/^2[0-3]:[0-5][05]$/)
     for (let i = 0; i < span.days; i++) {
       const t = fast(new Date(riyadh('2027-02-08', '12:00').getTime() + i * 86_400_000))!
@@ -160,8 +166,74 @@ describe('«ختمة رمضان»', () => {
       expect(at > isha, `${i}: ${isha}`).toBe(true)
     }
     expect(M.remindAt(null, span, '2027-02-08', OPTS)).toBe('21:30')
+    // on the phone's clock, by which it rings: the place in London and the phone still on Riyadh's (three hours ahead)
+    const LONDON = { lat: 51.5074, lng: -0.1278, timeZone: 'Europe/London' }
+    const mwl = { method: 'MuslimWorldLeague', asr: 'shafi' } as const
+    const [there, here] = [M.remindAt(LONDON, span, '2027-02-08', mwl, 'Europe/London'), M.remindAt(LONDON, span, '2027-02-08', mwl, 'Asia/Riyadh')]
+    expect([there, here]).toEqual([expect.stringMatching(/^(19|20):/), expect.stringMatching(/^(22|23):/)])
     // the far north: never past half past eleven
-    expect(M.remindAt({ lat: 64.1466, lng: -21.9426, timeZone: 'Atlantic/Reykjavik' }, span, '2027-02-08', { method: 'MuslimWorldLeague', asr: 'shafi' }) <= '23:30').toBe(true)
+    expect(M.remindAt({ lat: 64.1466, lng: -21.9426, timeZone: 'Atlantic/Reykjavik' }, span, '2027-02-08', mwl, 'Atlantic/Reykjavik') <= '23:30').toBe(true)
+  })
+  describe('«عدّل الخطة» then «احفظ الخطة»', () => {
+    // the review's own case: a khatma in 29 days begun on the first, a portion a day, and on the 21st only the reminder changes
+    const begun = begin(1)
+    const at21 = { ...begun.ward, done: 20 } as Ward
+    const s21 = K.ramadanSpan('2027-02-28', 0, {})!
+    const state = M.khatmaCard(s21, begun.goals, at21)
+    const save = (choice: { count: number; fresh: boolean }, rings: boolean, w = at21, goals = begun.goals, st = state) =>
+      M.khatmaSaved({ ward: w, goals, span: s21, state: st, choice, title: 'ختمة رمضان', today: '2027-02-28', at: '21:30', rings })
+    it('as it was found: 21 pages a day, page 418', () => {
+      expect(state).toMatchObject({ kind: 'running', count: 1, every: 29, pages: 21, done: 20, portion: { first: 418 } })
+      expect(M.countOf(state)).toBe(1)
+      expect(M.planShown(state, s21, { count: 1, fresh: false })).toEqual({ every: 29, pages: 21 })
+    })
+    it('the reminder alone changed: «وردي» is not touched, and the plan goes on from the day it began', () => {
+      for (const rings of [true, false]) {
+        const saved = save({ count: 1, fresh: false }, rings)
+        expect(saved.ward).toBeNull()
+        expect(reminderOf(saved.goals[0])).toMatchObject({ on: rings, start: '2027-02-08', span: { kind: 'range', from: '2027-02-08', to: '2027-03-08' } })
+        // and the page draws it as it stood
+        const after = M.khatmaCard(s21, saved.goals, at21)
+        expect(after).toMatchObject({ kind: 'running', count: 1, every: 29, pages: 21, done: 20, portion: { first: 418 } })
+        expect(after.kind !== 'none' && after.remind).toEqual(rings ? ['21:30'] : null)
+      }
+    })
+    it('another count, or «من أول المصحف»: the plan of the days left, from today', () => {
+      const two = save({ count: 2, fresh: false }, true)
+      expect(two.ward).toMatchObject({ days: 4 })
+      expect(two.ward!.done).toBeGreaterThan(0)
+      expect(reminderOf(two.goals[0])!.span).toMatchObject({ from: '2027-02-28' })
+      expect(M.khatmaCard(s21, two.goals, { ...at21, ...two.ward } as Ward)).toMatchObject({ count: 2, every: 4 })
+      expect(save({ count: 1, fresh: true }, true).ward).toEqual({ days: 9, done: 0 })
+      expect(M.planShown(state, s21, { count: 1, fresh: true })).toEqual({ every: 9, pages: 68 })
+    })
+    it('a khatma read to its end stays read when the reminder alone changes', () => {
+      const end = { ...at21, done: 29 } as Ward
+      const st = M.khatmaCard(s21, begun.goals, end)
+      expect(st.kind).toBe('finished')
+      expect(save({ count: 1, fresh: false }, false, end, begun.goals, st).ward).toBeNull()
+      expect(save({ count: 2, fresh: false }, false, end, begun.goals, st).ward).toEqual({ days: 4, done: 0 })
+    })
+    it('the plan’s own count stays in the sheet though it could no longer be begun; «وردي» made shorter elsewhere: none of the three is marked, and nothing changes unless one is chosen', () => {
+      const three = begin(3)
+      const last = K.ramadanSpan('2027-03-05', 0, {})!
+      const st = M.khatmaCard(last, three.goals, { ...three.ward, done: 4 } as Ward)
+      expect(M.countsOffered(last.left)).toEqual([1])
+      expect(M.sheetCounts(st, last.left)).toEqual([1, 3])
+      expect(M.countOf(st)).toBe(3)
+      const short = M.khatmaCard(s21, begun.goals, ward(5, 2))
+      expect(short).toMatchObject({ count: 5, every: 5 })
+      expect(M.sheetCounts(short, s21.left)).toEqual([1, 2, 3])
+      expect(save({ count: M.countOf(short), fresh: false }, true, ward(5, 2), begun.goals, short).ward).toBeNull()
+    })
+    it('the first plan: as before', () => {
+      const s = K.ramadanSpan('2027-02-20', 0, {})!
+      const none = M.khatmaCard(s, [], ward(30, 0))
+      const first = M.khatmaSaved({ ward: ward(30, 0), goals: [], span: s, state: none, choice: { count: M.countOf(none), fresh: false }, title: 'ختمة رمضان', today: '2027-02-20', at: '21:30', rings: true })
+      expect(first.ward).toEqual({ days: 17, done: 0 })
+      expect(first.goals).toHaveLength(1)
+      expect(reminderOf(first.goals[0])).toMatchObject({ on: true, start: '2027-02-20' })
+    })
   })
   it('its hour shows only while it rings; turned off, the goal and its marks stay', () => {
     const b = begin(1)

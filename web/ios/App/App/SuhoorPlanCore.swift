@@ -279,6 +279,81 @@ enum SuhoorPlanCore {
         on ? [] : pending.filter { $0.kind == "suhoor" && $0.ramadan }.map(\.id)
     }
 
+    // MARK: the fasting alerts that follow the announcement (web/src/native/fasting-moon.ts; the review of 24 Dec)
+
+    /// One notification that is right only under some of the server's offsets, as the page made it (`json`: the plugin's
+    /// notification). `needs`: a call to fast on an evening that could be the eve of an Eid or of a day of Tashreeq waits
+    /// for an offset read at or after this (ms). `ramadan`: a Ramadan day's suhoor (before iOS 26).
+    struct MoonItem: Codable, Equatable {
+        var id: String
+        var at: Double
+        var kind: String
+        var globals: [Int]
+        var needs: Double? = nil
+        var ramadan: Bool? = nil
+        var json: String = ""
+    }
+    struct Moon: Codable, Equatable {
+        var hijriUrl: String? = nil
+        var items: [MoonItem]
+    }
+    static let moonKey = "muslim.moon.v1"
+    /// The address the page gave, when it is one of the web.
+    static func webAddress(_ s: String?) -> String? { s.flatMap { $0.hasPrefix("https://") || $0.hasPrefix("http://") ? $0 : nil } }
+    static func loadMoon(_ d: UserDefaults = .standard) -> Moon? {
+        d.data(forKey: moonKey).flatMap { try? JSONDecoder().decode(Moon.self, from: $0) }
+    }
+    /// The page's list with each plan; nil (nothing depends on the offset): nothing kept.
+    static func saveMoon(_ m: Moon?, _ d: UserDefaults = .standard) {
+        if let m = m, !m.items.isEmpty, let data = try? JSONEncoder().encode(m) { d.set(data, forKey: moonKey) } else { d.removeObject(forKey: moonKey) }
+    }
+    /// The next one ahead, for the time of the background refresh; nil when none is.
+    static func moonNext(_ m: Moon?, now: Double) -> Double? { m?.items.map(\.at).filter { $0 > now }.min() }
+    /// The refresh asked for this long before the next one, never sooner than half an hour from now.
+    static let moonBeforeMs: Double = 3 * 3_600_000
+    static func moonRefreshAt(_ m: Moon?, now: Double) -> Double? { moonNext(m, now: now).map { Swift.max($0 - moonBeforeMs, now + 1_800_000) } }
+
+    struct MoonPending: Equatable {
+        var id: String
+        var at: Double?
+        var kind: String
+    }
+    struct MoonChange: Equatable {
+        var remove: [String] = []
+        var add: [MoonItem] = []
+    }
+    /// What the offset in force changes among the pending notifications: one of the list not right under it goes; one that
+    /// is right and not pending is added, when its wait is over (`readAt`: when the offset was read from the server), never
+    /// a Ramadan suhoor while «ramadan» is off, never within `marginMs`. The system keeps `cap` pending: with no room a call
+    /// to fast is not added, and a suhoor takes the place of the farthest alert after it that is not of `keep` (the
+    /// prayers' and the suhoor's). No offset known: nothing changes.
+    static func moonPlan(_ m: Moon?, pending: [MoonPending], global: Int?, readAt: Double?, ramadanOn: Bool, now: Double, keep: Set<String>, cap: Int = 64, marginMs: Double = 5_000) -> MoonChange {
+        var c = MoonChange()
+        guard let m = m, let g = global else { return c }
+        var left = pending
+        func right(_ i: MoonItem) -> Bool { i.globals.contains(g) }
+        for i in m.items where !right(i) && left.contains(where: { $0.id == i.id && $0.at == i.at }) {
+            left.removeAll { $0.id == i.id }
+            c.remove.append(i.id)
+        }
+        for i in m.items.sorted(by: { $0.at < $1.at }) where right(i) && i.at > now + marginMs {
+            if i.ramadan == true && !ramadanOn { continue }
+            if let needs = i.needs, (readAt ?? -.infinity) < needs { continue }
+            if left.contains(where: { $0.id == i.id }) { continue }
+            if left.count >= cap {
+                guard i.kind == "suhoor", let far = left.filter({ !keep.contains($0.kind) && ($0.at ?? 0) > i.at }).max(by: { ($0.at ?? 0) < ($1.at ?? 0) }) else { continue }
+                left.removeAll { $0.id == far.id }
+                c.remove.append(far.id)
+            }
+            left.append(MoonPending(id: i.id, at: i.at, kind: i.kind))
+            c.add.append(i)
+        }
+        // one replaced under its own id is only added: the system replaces it
+        c.remove.removeAll { id in c.add.contains { $0.id == id } }
+        return c
+    }
+    static func currentGlobalAt(_ d: UserDefaults = .standard) -> Double? { d.object(forKey: globalAtKey) as? Double }
+
     // MARK: an alarm stopped
 
     static func noteStop(now: Double = Date().timeIntervalSince1970 * 1000, _ d: UserDefaults = .standard) {

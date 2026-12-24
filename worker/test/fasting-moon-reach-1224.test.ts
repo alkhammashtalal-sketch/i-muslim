@@ -1,0 +1,68 @@
+// Two calls the list of the moon could lose or give too early (review-fasting-moon-1224 §2; MOVE_DAYS and Riyadh's
+// midnight in web/src/native/fasting-moon.ts):
+//   the plan's last alert may be the very one a new offset moves: before iOS 26 the suhoor of 30 Ramadan 1448 (9 March
+//   2027, by a server's −1) never came to a person whose only alert is the suhoor;
+//   east of Riyadh the place's midnight comes before the announcement: a read there on the first of the month by the
+//   calculation, before the evening in Riyadh, is not a read after it.
+import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
+import { totalOffset } from '../../web/src/daily/hijri'
+import { alertId } from '../../web/src/native/bells'
+import type { MoonNative } from '../../web/src/native/fasting-moon'
+import { reschedule } from '../../web/src/native/notify'
+import { EXTRA_DEFAULTS } from '../../web/src/native/reminders'
+import { normalizeSuhoor } from '../../web/src/native/suhoor'
+import { suhoorSide } from '../../web/src/native/suhoor-device'
+
+const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض' }
+const AUCKLAND = { lat: -36.85, lng: 174.76, timeZone: 'Pacific/Auckland', name: 'Auckland' }
+const riyadh = (y: number, m: number, d: number, h = 12) => Date.UTC(y, m - 1, d, h - 3)
+const show = (t: number) => new Date(t + 3 * 3_600_000).toISOString().slice(0, 16)
+beforeAll(() => {
+  vi.stubEnv('VITE_POLISH_CALENDAR', 'on')
+  vi.useFakeTimers({ toFake: ['Date'] })
+})
+afterAll(() => {
+  vi.unstubAllEnvs()
+  vi.useRealTimers()
+})
+type Sent = { notifications: { title: string; body: string; extra: { at: number } }[]; moon?: MoonNative }
+/** One open of the page on an iPhone before iOS 26 (device.ts ctxOf, then reschedule): what the native side is given. */
+async function open(now: number, o: { place?: typeof RIYADH; suhoor?: boolean; extra?: Record<string, boolean>; global: number }) {
+  vi.setSystemTime(now)
+  const place = o.place ?? RIYADH
+  const offset = totalOffset(0, o.global)
+  const prefs = normalizeSuhoor({ on: !!o.suhoor } as never)
+  const side = await suhoorSide(
+    { place, method: 'UmmAlQura' as never, asr: 'standard' as never, adjust: undefined, offset, server: { user: 0, global: o.global, hijriUrl: 'https://api.test/api/config/hijri', globalAt: now, occasions: undefined }, lang: 'ar', platform: 'ios', stop: 'إيقاف', idOf: (d: Parameters<typeof alertId>[0]) => alertId(d, 'suhoor') } as never,
+    { load: () => prefs, now: () => new Date(now), used: () => true, markUsed: () => undefined, available: async () => ({ supported: false, auth: 'denied' }), configure: async () => undefined } as never,
+  )
+  let got: Sent = { notifications: [] }
+  const api = { checkPermissions: async () => ({ display: 'granted' }), apply: async (x: Sent) => void (got = x) }
+  const alerts = { bells: [], ward: false, extra: { ...EXTRA_DEFAULTS, ...o.extra }, ...(o.extra ? { occasions: { on: true, off: [] } } : {}) }
+  const moon = { user: 0, global: o.global, globalAt: now, hijriUrl: 'https://api.test/api/config/hijri' }
+  await reschedule(api as never, alerts as never, { place, method: 'UmmAlQura', asr: 'standard', lang: 'ar', platform: 'ios', hijriOffset: offset, suhoor: side.alerts, suhoorLater: side.later, moon } as never, new Date(now))
+  return got
+}
+describe('the suhoor of 30 Ramadan, for whoever turned on the suhoor alone (before iOS 26)', () => {
+  it('the list has it for the server’s −1 from the last days of the month’s plan on', async () => {
+    const opened: string[] = []
+    for (const d of [23, 25, 27]) {
+      const x = await open(riyadh(2027, 2, d), { suhoor: true, global: 0 })
+      const row = (x.moon?.items ?? []).filter((i) => i.kind === 'suhoor' && show(i.at).startsWith('2027-03-09'))
+      if (row.length && row.every((i) => !i.globals.includes(0))) opened.push(`${d} Feb`)
+      // and by the calculation alone the thirtieth is no fast: nothing set for it now
+      expect(x.notifications.filter((n) => show(n.extra.at).startsWith('2027-03-09'))).toEqual([])
+    }
+    expect(opened).toEqual(['23 Feb', '25 Feb', '27 Feb'])
+  })
+})
+describe('east of Riyadh', () => {
+  it('Auckland, read at dawn on 9 March, before the evening of the announcement in Riyadh: the calls next to the Eid wait for Riyadh’s midnight', async () => {
+    const dawn = Date.UTC(2027, 2, 8, 17) // 06:00 on the 9th in Auckland, 20:00 on the 8th in Riyadh
+    const x = await open(dawn, { place: AUCKLAND, extra: { fastShawwal: true, fastMonThu: true }, global: 0 })
+    const shawwal = (x.moon?.items ?? []).filter((i) => i.globals.includes(0) && /شوال/.test(String(i.notification.title)))
+    expect(shawwal.length).toBeGreaterThan(0)
+    for (const i of shawwal) expect(i.needs).toBe(riyadh(2027, 3, 9, 0))
+    expect(x.notifications.filter((n) => /شوال/.test(n.title) && n.extra.at < Date.UTC(2027, 2, 9, 11))).toEqual([])
+  })
+})

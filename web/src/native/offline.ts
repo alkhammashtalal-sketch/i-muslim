@@ -74,10 +74,9 @@ export type MeaningsStatus = {
 }
 export type MeaningsResult = 'none' | 'done' | 'partial' | 'ask'
 
-/** On an answer the device gave itself (kept, or the app's own copy), not the server: v2/daily/store.ts reads it, so an
- *  offline read of the Hijri file is never taken for a fresh word of the server. */
-export const ON_DEVICE = 'x-on-device'
-const ok = (body: string) => new Response(body, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', [ON_DEVICE]: '1' } })
+/** «x-read-at»: when the device's answer was read from the server (ms; 0: the app's own copy), so it is never taken for a
+ *  read made now (v2/daily/store.ts loadServerHijri: the time of the read settles the suhoor and the calls to fast). */
+const ok = (body: string, readAt = 0) => new Response(body, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'x-read-at': String(readAt) } })
 const sleep = (ms: number) => new Promise<null>((r) => setTimeout(() => r(null), ms))
 
 /** What identifies one edition of a translation (QuranEnc's key and version; the translator for the others). */
@@ -187,10 +186,11 @@ export function createOffline(d: OfflineDeps) {
     ;(await loadIndex())[name] = now()
     saveIndex()
   }
-  async function kept(pq: string): Promise<string | null> {
+  async function keptRow(pq: string): Promise<Kept | null> {
     const k = parse<Kept>(await d.kv.get(`kept/${keptName(pq)}.json`).catch(() => null))
-    return k && k.u === pq && now() - k.t <= KEPT_MAX_AGE_MS ? k.b : null
+    return k && k.u === pq && now() - k.t <= KEPT_MAX_AGE_MS ? k : null
   }
+  const kept = async (pq: string): Promise<string | null> => (await keptRow(pq))?.b ?? null
 
   /** The network first; when it fails, answers with an error, or is slow: what was kept, then the app's copy.
    *  `anyKept` false: what was kept for this URL may be out of date (the day's hadith), and `local` alone answers. */
@@ -205,11 +205,12 @@ export function createOffline(d: OfflineDeps) {
       if (first.r.ok) void keep(pq, first.r.clone())
       return first.r
     }
-    const here = (anyKept ? await kept(pq) : null) ?? (await local().catch(() => null))
+    const row = anyKept ? await keptRow(pq) : null
+    const here = row?.b ?? (await local().catch(() => null))
     if (here != null) {
       // Too slow: the device answers now, and the network goes on; its answer, if it comes, is kept for the next read.
       if (!first) void netP.then((g) => (('r' in g && g.r.ok) ? keep(pq, g.r) : undefined))
-      return ok(here)
+      return ok(here, row?.t)
     }
     const later = first ?? (await netP)
     if ('r' in later) {

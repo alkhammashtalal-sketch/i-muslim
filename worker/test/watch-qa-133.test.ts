@@ -133,8 +133,9 @@ describe('1 one look on the iPhone and the watch', () => {
     }
     // the watch's text is Plex (the system font only on the inline line, where the face sets its own)
     const views = release(read('web/ios/App/MuslimWatchWidgets/ComplicationViews.swift')) + release(read('web/ios/App/MuslimWatch/TimesScreen.swift'))
-    expect(views.match(/\.font\(\.system/g) ?? []).toHaveLength(1)
-    expect(views).toMatch(/Image\(systemName: "moon\.stars"\)\s*\.font\(\.system/)
+    // the quiet moon, and the sunset and the moon of «الإفطار» (Ramadan 1.4.0): each on a drawing, never on a text
+    expect(views.match(/\.font\(\.system/g) ?? []).toHaveLength(3)
+    expect(views.match(/Image\(systemName: "(?:moon\.stars|sunset|moon)"\)\s*\.font\(\.system/g) ?? []).toHaveLength(3)
   })
   it('the same icon picture and the same name «مسلم» under it (CLAUDE.md §8)', () => {
     expect(fs.readFileSync(path.join(IOS, 'MuslimWatch/Assets.xcassets/AppIcon.appiconset/AppIcon-watch.png')).equals(fs.readFileSync(path.join(IOS, 'App/Assets.xcassets/AppIcon.appiconset/AppIcon.png')))).toBe(true)
