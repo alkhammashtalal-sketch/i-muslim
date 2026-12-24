@@ -152,12 +152,39 @@ struct InsetFrame: View {
     var s: CGFloat
     var inset: CGFloat = 6
     var width: CGFloat = 1
+    /// The middle of a shamsa that fills the box: the line is then open 18 points where each of its finials (the top's and
+    /// the two sides') stands on it. Whole, the line and the finial made a cross over a dome (the art critic, 24 December
+    /// 2026); the shamsa itself is untouched. nil: the line whole.
+    var shamsa: CGPoint? = nil
 
-    var body: some View {
+    @ViewBuilder var body: some View {
+        if let c = shamsa {
+            line.mask(OpenAtFinials(shamsa: c, inset: inset * s, half: 9 * s).fill(style: FillStyle(eoFill: true)))
+                .allowsHitTesting(false)
+        } else {
+            line.allowsHitTesting(false)
+        }
+    }
+
+    private var line: some View {
         ContainerRelativeShape()
             .inset(by: inset * s)
             .strokeBorder(color, lineWidth: max(0.75, width * s))
-            .allowsHitTesting(false)
+    }
+}
+
+/// The whole box but the three squares round a shamsa's finials (filled even-odd: InsetFrame's mask).
+struct OpenAtFinials: Shape {
+    var shamsa: CGPoint
+    var inset: CGFloat
+    var half: CGFloat
+
+    func path(in rect: CGRect) -> Path {
+        var p = Path(rect)
+        for at in [CGPoint(x: shamsa.x, y: rect.minY + inset), CGPoint(x: rect.minX + inset, y: shamsa.y), CGPoint(x: rect.maxX - inset, y: shamsa.y)] {
+            p.addRect(CGRect(x: at.x - half, y: at.y - half, width: 2 * half, height: 2 * half).intersection(rect))
+        }
+        return p
     }
 }
 
@@ -374,6 +401,8 @@ struct PaperBackground: View {
 
 /// The shamsa: medallion.png at 208/179 of the box, placed as CSS `center 44%` (its 44% on the box's 44%), on #163a7c.
 struct MedallionBackground: View {
+    /// Where its middle stands in a box of this size (InsetFrame's `shamsa`).
+    static func middle(_ size: CGSize, s: CGFloat) -> CGPoint { CGPoint(x: size.width / 2, y: (size.height - 208 * s) * 0.44 + 104 * s) }
     var s: CGFloat
     @Environment(\.mwImages) private var images
 

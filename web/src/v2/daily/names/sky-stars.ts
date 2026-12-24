@@ -69,12 +69,13 @@ export function placeStars(w: number, h: number, s: number, clear: SkyClear[], s
   return stars
 }
 
-/** One star's outline: eight sharp rays, the four on the axes long, the four between half as long, a fine waist. */
+/** One star's outline: eight sharp rays, the four on the axes a little the longer, a full waist: with the four between half as
+ *  long and a fine waist, a small star was seen as a «+» (the art critic, 24 December 2026). */
 export function starPath({ x, y, r }: SkyStar): string {
   const pts: string[] = []
   for (let i = 0; i < 16; i++) {
     const a = (i * Math.PI) / 8 - Math.PI / 2
-    const len = i % 4 === 0 ? r : i % 2 === 0 ? r * 0.5 : r * 0.15
+    const len = i % 4 === 0 ? r : i % 2 === 0 ? r * 0.72 : r * 0.24
     pts.push(`${(x + len * Math.cos(a)).toFixed(2)} ${(y + len * Math.sin(a)).toFixed(2)}`)
   }
   return `M${pts.join('L')}Z`

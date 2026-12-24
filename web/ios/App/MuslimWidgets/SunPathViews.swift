@@ -248,10 +248,14 @@ struct SunCurve: View {
 
 /// The board's small shapes, at the board's numbers.
 enum SunShapes {
-    /// gen5.sparkle: the four-pointed star (r · .28).
+    /// The app's small eight-pointed star, two squares crossed (inner radius r · .7654). gen5.sparkle had four points
+    /// (r · .28), which reads as a «+» this small (the art critic, 24 December 2026).
     static func sparkle(_ x: Double, _ y: Double, _ r: Double, _ s: CGFloat) -> Path {
-        let k = 0.28
-        let pts = [(x, y - r), (x + r * k, y - r * k), (x + r, y), (x + r * k, y + r * k), (x, y + r), (x - r * k, y + r * k), (x - r, y), (x - r * k, y - r * k)]
+        let pts: [(Double, Double)] = (0..<16).map { i in
+            let rr = i % 2 == 0 ? r : r * 0.7654
+            let a = Double.pi * Double(i) / 8 - Double.pi / 2
+            return (x + rr * cos(a), y + rr * sin(a))
+        }
         var p = Path()
         for (i, q) in pts.enumerated() {
             let c = CGPoint(x: q.0 * Double(s), y: q.1 * Double(s))

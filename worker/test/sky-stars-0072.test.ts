@@ -70,8 +70,9 @@ describe('the sky’s stars (add-on 0072-add53)', () => {
     const pairs = (t: string) => [...t.matchAll(/[({]\s*([\d.]+)f?,\s*([\d.]+)f?\s*[)}]/g)].map((m) => [Number(m[1]), Number(m[2])])
     expect(pairs(between(swift, 'static let sizes', '\n'))).toEqual(STAR_SIZES)
     expect(pairs(between(java, 'STAR_SIZES = ', ';'))).toEqual(STAR_SIZES)
-    // The star's shape: the rays on the axes r long, those between half, the waist 0.15 r; the same 16 points.
-    const shape = /i % 4 ===? 0 \? (\w+\.)?r{1,2} : \(?i % 2 ===? 0 \? (\w+\.)?r{1,2} \* 0\.5f? : (\w+\.)?r{1,2} \* 0\.15f?\)?/
+    // The star's shape: the rays on the axes r long, those between 0.72 r, the waist 0.24 r; the same 16 points (half and
+    // 0.15 before 24 December 2026: a small star was seen as a «+», no-cross-1224.test.ts).
+    const shape = /i % 4 ===? 0 \? (\w+\.)?r{1,2} : \(?i % 2 ===? 0 \? (\w+\.)?r{1,2} \* 0\.72f? : (\w+\.)?r{1,2} \* 0\.24f?\)?/
     expect(between(ts, 'export function starPath', '\n}')).toMatch(shape)
     expect(between(swift, 'struct SkyStarShape', 'struct SkyStars')).toMatch(shape)
     expect(between(java, 'Paint gold', 'private static double mulberry')).toMatch(shape)

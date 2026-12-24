@@ -352,7 +352,8 @@ R7.mamluk = (shape, W, H) => {
         for (let i = -1; i <= Math.ceil(W / p) + 1; i++) {
           const x = C[0] + (i - Math.round(C[0] / p)) * p
           const y = C[1] + (j - Math.round(C[1] / p)) * p
-          G.poly(ctx, G.khatam(x, y, p * 0.5))
+          // apart from each other: touching, they closed a cross in every gap (24 December 2026)
+          G.poly(ctx, G.khatam(x, y, p * 0.4))
           ctx.stroke()
           G.poly(ctx, G.khatam(x, y, p * 0.2))
           ctx.stroke()

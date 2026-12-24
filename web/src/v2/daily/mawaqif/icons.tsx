@@ -126,10 +126,11 @@ const PATHS: Record<string, ReactNode> = {
   cloud: <path d="M7 17.5a3.5 3.5 0 0 1 .5-7 5 5 0 0 1 9.6 1.4A3 3 0 0 1 17 17.5z" />,
   sound: <path d="M4 10v4h3l4 3.5v-11L7 10zM15 9a4 4 0 0 1 0 6M17.5 6.5a7.5 7.5 0 0 1 0 11" />,
   shirt: <path d="M9 4.5 4 7l1.5 4L8 10v9.5h8V10l2.5 1L20 7l-5-2.5a3 3 0 0 1-6 0z" />,
+  // a plain stone: never a mark on it (it had two strokes that crossed; the art critic, 24 December 2026)
   stone: (
     <>
       <path d="M7 20V9a5 5 0 0 1 10 0v11" />
-      <path d="M5 20h14M12 9.5v4M10 11.5h4" />
+      <path d="M5 20h14" />
     </>
   ),
   rings: (
