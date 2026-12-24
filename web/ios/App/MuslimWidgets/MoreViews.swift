@@ -28,7 +28,7 @@ enum MoreNow {
     /// A clock time in the app's language and digits («١٠:٣٠ ص»), for «آخر قراءة {t}».
     static func clock(_ ms: Double, data: WidgetData) -> String {
         let f = DateFormatter()
-        f.locale = Locale(identifier: data.lang)
+        f.locale = Locale(identifier: SpokenTime.tag(data.lang))
         f.timeZone = data.timeZone
         f.dateStyle = .none
         f.timeStyle = .short
