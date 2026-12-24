@@ -497,7 +497,20 @@
   color: #13306b;
   text-decoration: none;
 }
-/* in the line's place on the day the calendar alone gives to an Eid (home/occasions.ts cardHijri): no frame, no way on */
+/* on a day with that line, eight points over it by the letters' ink and eight under it, so the next prayer's name stands over
+ * the app's bar (the sky's foot gives the rest: foot.ts); a day without it keeps its own air */
+.mh-page[data-line] .mh-occ {
+  margin-top: 5px;
+}
+/* (the band is drawn 2 px under its box's top: TitleBand.tsx) */
+.mh-page[data-line] .mh-next {
+  margin-top: 6px;
+}
+/* in the line's place on the day the calendar alone gives to an Eid (home/occasions.ts cardHijri), or under it before Ramadan:
+ * no frame, no way on */
+.mh-occ + .mh-occ-note {
+  margin-top: 6px;
+}
 .mh-occ-note {
   max-width: 320px;
   margin: 12px auto 0;

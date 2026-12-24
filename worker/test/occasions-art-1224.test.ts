@@ -449,6 +449,18 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       if (cut === FOOT_MOST) expect([y('isha') - 9 >= BOX.hy, y('isha') - y('maghrib') >= 20]).toEqual([true, true])
     }
   })
+  it('a day with the next occasion’s line: the next prayer’s name over the bar on every phone; on a short one, where it cannot be, the line itself', async () => {
+    const { footFor, FOOT_MOST } = await import('../../web/src/v2/home/mihrab/foot')
+    // a tall phone: what the name lacks, with four points of air; nothing where it is over the bar; never more than the most
+    expect(footFor({ line: 600, name: 760 }, 728, 1, false)).toBe(36)
+    expect(footFor({ line: 600, name: 700 }, 728, 1, false)).toBe(0)
+    expect(footFor({ line: 668, name: 806 }, 728, 0.907, false)).toBe(FOOT_MOST)
+    // an SE: the name out of reach, so the line with its eight points; and the name where it is in reach
+    expect(footFor({ line: 590, name: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
+    expect(footFor({ line: 540, name: 600 }, 587, 1, true)).toBe(17)
+    // no name on the page (a city not chosen yet)
+    expect(footFor({ line: 570, name: null }, 587, 1, true)).toBe(0)
+  })
   it('a number is never parted from its word, and the Arabic of a count stands by itself', async () => {
     const { unparted } = await import('../../web/src/v2/daily/format')
     expect(unparted('٧ ساعات و٤٧ دقيقة')).toBe('٧\u00a0ساعات و٤٧\u00a0دقيقة')

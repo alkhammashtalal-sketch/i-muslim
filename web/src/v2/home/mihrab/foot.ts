@@ -1,10 +1,11 @@
-// The hero's foot on a short screen (the council, 24 December, item 13). On a phone under 700 points high (an SE) the app's bar
-// covered what the page says first under the belt: the occasion's name with its count or greeting, and on an ordinary day the
-// line of the next occasion. The sky between the horizon and the belt gives way by what brings it over the bar, FOOT_MOST
-// units at the most (Hero.tsx heroFoot), and nothing else is made smaller. Where the screen is taller nothing changes, but for
-// the few points an occasion's lines may lack between them (occasions-art/occ-air.ts).
+// The hero's foot (the council, 24 December, item 13 and the second round's first). The app's bar covered what the page says
+// first under the belt: on a phone under 700 points high (an SE) the occasion's name with its count or greeting; and on every
+// phone, on a day with the line of the next occasion, that line pushed the next prayer's name under the bar. The sky between the
+// horizon and the belt gives way by what brings it over the bar, FOOT_MOST units at the most (Hero.tsx heroFoot), and nothing
+// else is made smaller. A day with no line keeps the sky whole, and an occasion's lines take only the few points they may lack
+// between them (occasions-art/occ-air.ts).
 import { useLayoutEffect, useState, type RefObject } from 'react'
-import { afterFonts } from '../../ink-centre'
+import { afterFonts, inkBox } from '../../ink-centre'
 
 /** A screen under this height is short. */
 export const SHORT = 700
@@ -30,8 +31,16 @@ export function scrolled(page: HTMLElement): number {
 /** The units the foot gives for `lack` points at the page's scale. Pure. */
 export const footOf = (lack: number, s: number, most = FOOT_MOST) => Math.max(0, Math.min(most, Math.ceil(lack / (s || 1))))
 
-/** The foot on an ordinary day: the next occasion's line over the bar on a short screen. An occasion's own is told by
- *  occ-air.ts (`set`). `on`: the mihrab's hero, on the page itself and not in a preview. */
+/** The foot for a day with a line: what brings `name` (the next prayer's name, its letters' foot) over the bar. On a short
+ *  screen, where the most would not, what brings the line itself over it. `y`: their feet on the page with the hero whole. Pure. */
+export function footFor(y: { line: number; name: number | null }, bar: number, s: number, short: boolean): number {
+  const lack = (foot: number, air: number) => foot + air - bar
+  if (y.name !== null && (!short || lack(y.name, 4) <= FOOT_MOST * s)) return footOf(lack(y.name, 4), s)
+  return footOf(lack(y.line, 8), s)
+}
+
+/** The foot on a day of no occasion. An occasion's own is told by occ-air.ts (`set`). `on`: the mihrab's hero, on the page
+ *  itself and not in a preview. */
 export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string): [number, (n: number) => void] {
   const [cut, set] = useState(0)
   useLayoutEffect(() => {
@@ -42,14 +51,25 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
     let alive = true
     const run = () => {
       if (!alive) return
-      const line = window.innerHeight < SHORT ? page.querySelector('.mh-body-top > .mh-occ, .mh-body-top > .mh-occ-note') : null
-      set((was) => (line ? footOf(line.getBoundingClientRect().bottom + scrolled(page) + was * s + 8 - barTop(page), s) : 0))
+      const line = [...page.querySelectorAll('.mh-body-top > .mh-occ, .mh-body-top > .mh-occ-note')].pop()
+      const name = page.querySelector<HTMLElement>('.mh-next-name')
+      const ink = name && (inkBox(name) ?? name.getBoundingClientRect())
+      set((was) => {
+        if (!line) return 0
+        const whole = scrolled(page) + was * s
+        return footFor({ line: line.getBoundingClientRect().bottom + whole, name: ink ? ink.bottom + whole : null }, barTop(page), s, window.innerHeight < SHORT)
+      })
     }
     run()
     afterFonts(run)
     window.addEventListener('resize', run)
+    // the next prayer's name, another at each prayer
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(run) : null
+    const name = page.querySelector('.mh-next-name')
+    if (name) ro?.observe(name)
     return () => {
       alive = false
+      ro?.disconnect()
       window.removeEventListener('resize', run)
     }
   }, [hero, on, occasion, s, key])
