@@ -339,6 +339,21 @@
   background: transparent;
   box-shadow: none;
 }
+/* the gentle card of a permission (v2/journey/JourneyCard.tsx): its icon a line with nothing behind it */
+.ti .jc-row {
+  align-items: center;
+}
+.ti .jc-pic {
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  color: var(--text);
+}
+.ti .jc-text {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
 .ti .dt-privacy {
   align-items: center;
   margin-top: 22px;

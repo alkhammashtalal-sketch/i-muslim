@@ -1,0 +1,122 @@
+/* The first opening in «حبر» (JourneyInk.tsx): its own over the kit (theme/kit/kit.css). A whole screen over the app, on the page's
+ * own ground with the time's light, its words between the status area and the buttons at its foot. */
+.ik-page.ji {
+  position: fixed;
+  z-index: 60;
+  inset: 0;
+  margin: 0;
+  padding-top: env(safe-area-inset-top);
+  background: var(--sky) center top / 100% 300px no-repeat, var(--bg);
+}
+.ik-page.ji[data-light='night'] {
+  background: var(--sky) center top / 100% 100% no-repeat, var(--bg);
+}
+.ji .ji-scroll {
+  flex: 1;
+  overflow-x: clip;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.ji .ik-main,
+.ji .ji-foot {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+}
+/* between the vines: 62 come in on each side */
+.ji-head {
+  padding: 26px 66px 0;
+}
+.ji-head h1 {
+  margin: 0 -12px;
+  font-family: var(--font-display);
+  font-size: 1.9375rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+[dir='ltr'] .ji-head h1,
+[dir='ltr'].ji .ji-head h1 {
+  font-family: var(--font-ui);
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+/* it takes the focus as the page opens, for a screen reader's start; not a control, so no ring */
+.ji-head h1:focus {
+  outline: none;
+}
+.ji-head p {
+  margin: 6px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  text-wrap: balance;
+  color: var(--muted);
+}
+.ji-on {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.ji-on li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 36px;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+.ji-on svg,
+.ji-ic {
+  flex: none;
+  width: 24px;
+}
+.ji-on svg {
+  color: var(--gold-dark);
+}
+.ji-ic {
+  display: grid;
+  place-items: center;
+}
+.ji-ic svg {
+  width: 22px;
+  height: 22px;
+  stroke-width: 1.5;
+}
+.ji-note {
+  margin: 16px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--muted);
+}
+.ji .ji-foot {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+.ji-step {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--muted);
+}
+.ji-step:empty {
+  display: none;
+}
+.ji-later {
+  min-height: 48px;
+  margin-top: 6px;
+  padding: 6px 18px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+.ji-later:disabled {
+  opacity: 0.45;
+}
