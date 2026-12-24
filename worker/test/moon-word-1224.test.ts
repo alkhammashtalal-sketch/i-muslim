@@ -238,7 +238,7 @@ describe('5. the ten places that name an Eid or end Ramadan', () => {
     expect(page(p)).toEqual(['ramadan', 1448, null, true, 'iftar'])
     for (const [day, hour] of [['2027-03-08', '18:45'], ['2027-03-09', '04:00'], ['2027-03-09', '15:00']] as const) {
       await p.open(day, hour)
-      // it was «يبقى على رمضان ٣٥٥ يومًا», of the next one
+      // it counted the days left to the next one
       expect([day, hour, ...page(p)]).toEqual([day, hour, 'off', 1448, null, false, null])
     }
     // announced: the month is over, and the next is counted to; completed: its thirtieth is a day like the others
