@@ -307,6 +307,72 @@ test('text at 200 % on a 375-point phone: the Ramadan mihrab grows; the count, t
     }
 })
 
+/** Each text's contrast with what is painted under it: its own colour over the page's pixels with every letter clear. */
+async function contrasts(page: Page) {
+  const texts = await page.evaluate(() => {
+    const out: { t: string; c: string; r: [number, number, number, number]; cls: string }[] = []
+    const walk = document.createTreeWalker(document.querySelector('main')!, NodeFilter.SHOW_TEXT)
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      const p = n.parentElement!
+      if (!n.textContent?.trim() || p.closest('.sr-only, style, defs, [hidden]') || p instanceof SVGElement) continue
+      const cs = getComputedStyle(p)
+      if (cs.visibility !== 'visible' || Number(cs.opacity) < 0.05) continue
+      const range = document.createRange()
+      range.selectNodeContents(n)
+      for (const r of range.getClientRects()) if (r.width > 2 && r.height > 2) out.push({ t: n.textContent.trim().slice(0, 30), c: cs.color, r: [r.left + scrollX, r.top + scrollY, r.width, r.height], cls: p.className })
+    }
+    return out
+  })
+  await page.addStyleTag({ content: '*, *::before, *::after { color: transparent !important; transition: none !important; animation: none !important; } .oa { visibility: hidden !important; }' })
+  await page.waitForTimeout(150)
+  const shot = `data:image/png;base64,${(await page.screenshot({ fullPage: true })).toString('base64')}`
+  return page.evaluate(
+    async ([texts, shot]) => {
+      const img = new Image()
+      img.src = shot as string
+      await img.decode()
+      const c = document.createElement('canvas')
+      c.width = img.naturalWidth
+      c.height = img.naturalHeight
+      const g = c.getContext('2d', { willReadFrequently: true })!
+      g.drawImage(img, 0, 0)
+      const k = img.naturalWidth / document.documentElement.clientWidth
+      const lin = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
+      const lum = (r: number, gg: number, b: number) => 0.2126 * lin(r) + 0.7152 * lin(gg) + 0.0722 * lin(b)
+      return (texts as { t: string; c: string; r: number[]; cls: string }[]).flatMap(({ t, c: col, r, cls }) => {
+        const [x, y, w, h] = [Math.max(0, Math.round(r[0] * k)), Math.round(r[1] * k), Math.round(r[2] * k), Math.round(r[3] * k)]
+        if (x + 2 >= c.width || y + 2 >= c.height) return []
+        const d = g.getImageData(x, y, Math.min(w, c.width - x), Math.min(h, c.height - y)).data
+        const m = col.match(/[\d.]+/g)!.map(Number)
+        const text = lum(m[0], m[1], m[2])
+        const all: number[] = []
+        for (let i = 0; i < d.length; i += 4 * 7) {
+          const b = lum(d[i], d[i + 1], d[i + 2])
+          all.push((Math.max(text, b) + 0.05) / (Math.min(text, b) + 0.05))
+        }
+        all.sort((a, b) => a - b)
+        // the ground most of it stands on (a hairline or a star under one letter is no ground)
+        return [{ t, cls, ratio: Math.round(all[Math.floor(all.length * 0.1)] * 100) / 100 }]
+      })
+    },
+    [texts, shot] as const,
+  )
+}
+test('the Ramadan page, whichever is built: every text at 4.5 to 1 or more on what is under it, by day and by night', async ({ page }) => {
+  test.setTimeout(240_000)
+  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  await phone(page, [390, 844, 47], 34)
+  for (const when of ['day', 'night'] as const) {
+    await open(page, when, '/today/ramadan?lang=ar')
+    await page.waitForSelector('[data-testid=ramadan-countdown]')
+    await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(900)
+    const all = await contrasts(page)
+    expect(all.length, when).toBeGreaterThan(60)
+    expect(all.filter((x) => x.ratio < 4.5).map((x) => `${x.ratio} «${x.t}» ${x.cls}`), when).toEqual([])
+  }
+})
+
 test('the motion: transform and opacity only, over within twenty seconds', async ({ page }) => {
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   await open(page, 'night', '/?lang=ar')
