@@ -164,6 +164,20 @@ test.describe('the top bar', () => {
     await expect(page).toHaveURL(/\/quran(\?|$)/)
     await expect(page.locator('.v2-nav')).toBeVisible()
   })
+  test('a sura that did not come: it says so under the bar, with «أعد المحاولة» and the way back', async ({ page }) => {
+    await open(page, '/quran/2')
+    await page.route(/\/api\/sura\/\d{1,3}(\?|$)/, (r) => r.abort())
+    await page.goto('/quran/36?lang=ar')
+    const said = page.locator('.reader-state [role=alert]')
+    await expect(said).toBeVisible()
+    await expect(page.locator('.reader-state .btn')).toBeVisible()
+    await expect(page.getByTestId('reading-options')).toBeDisabled()
+    const gap = await said.evaluate((e) => e.getBoundingClientRect().top - document.querySelector('.rdr-top')!.getBoundingClientRect().bottom)
+    expect(gap).toBeGreaterThanOrEqual(0)
+    await shot(page, 'failed-ar')
+    await top(page).getByTestId('reading-back').click()
+    await expect(page).toHaveURL(/\/quran(\?|$)/)
+  })
   test('each control has its name, in English too', async ({ page }) => {
     await open(page, '/quran/2', { lang: 'en' })
     await expect(at(page)).toHaveText('Juz 1Page 2')
@@ -535,7 +549,9 @@ test.describe('the look', () => {
       const strip = async () => {
         const b = await page.screenshot({ clip: { x: 0, y: 0, width: 390, height: 3 }, animations: 'disabled' })
         return page.evaluate(async (src) => {
-          const im = await new Promise<HTMLImageElement>((ok) => Object.assign(new Image(), { onload() { ok(this as HTMLImageElement) }, src }))
+          const im = new Image()
+          im.src = src
+          await im.decode()
           const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
           const g = c.getContext('2d')!
           g.drawImage(im, 0, 0)

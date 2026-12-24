@@ -328,6 +328,21 @@ describe('the look holds to the rules', () => {
     expect(night).toContain(".sura[data-light='night']")
     expect(night).not.toContain(':is(')
   })
+  it('AA for every word it draws by night, on the sky and on the player; and the play button’s own', () => {
+    const hex = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+    const lum = (h: string) => hex(h).reduce((a, v, i) => a + v * [0.2126, 0.7152, 0.0722][i], 0)
+    const contrast = (a: string, b: string) => (Math.max(lum(a), lum(b)) + 0.05) / (Math.min(lum(a), lum(b)) + 0.05)
+    const night = /\{\s*(--text: #f3ead6;[^}]*)\}/.exec(css)![1]
+    const sky = /\.rdr-ground\[data-light='night'\] \{\s*background: (#[0-9a-f]{6})/.exec(css)![1]
+    const pill = /\[data-light='night'\] \.rdr-pill \{[^}]*?background: (#[0-9a-f]{6})/.exec(css)![1]
+    for (const k of ['text', 'muted', 'gold-dark', 'primary', 'azure']) {
+      const c = new RegExp(`--${k}: (#[0-9a-f]{6})`).exec(night)![1]
+      for (const ground of [sky, pill]) expect(contrast(c, ground), `${k} on ${ground}`).toBeGreaterThanOrEqual(4.5)
+    }
+    const plays = [...css.matchAll(/\.rdr-play \{[^}]*?background: (#[0-9a-f]{6});\s*color: (#[0-9a-f]{6})/g)]
+    expect(plays).toHaveLength(2)
+    for (const m of plays) expect(contrast(m[1], m[2])).toBeGreaterThanOrEqual(4.5)
+  })
   it('a page coloured by the tajweed stays on the paper by night', () => {
     expect(read('web/src/quran/SuraView.tsx')).toContain("const light = sky === 'night' && uthHafs && colors ? 'dhuhr' : sky")
   })
