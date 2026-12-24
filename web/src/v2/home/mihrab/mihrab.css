@@ -529,6 +529,10 @@
 .mh-page[data-line] .mh-next {
   margin-top: 6px;
 }
+/* and the sunnahs' line under it whole below the bar's edge, not cut by it */
+.mh-page[data-line] .mh-next-main + .mh-next-sunan {
+  margin-top: 8px;
+}
 /* in the line's place on the day the calendar alone gives to an Eid (home/occasions.ts cardHijri), or under it before Ramadan:
  * no frame, no way on */
 .mh-occ + .mh-occ-note {
