@@ -50,7 +50,7 @@ public class SuhoorRulesMain {
                     long t = BASE - m * MIN;
                     int n = 1;
                     long at;
-                    while ((at = SuhoorRules.snoozeAt(t, BASE)) >= 0) {
+                    while ((at = SuhoorRules.snoozeAt(t, BASE, true)) >= 0) {
                         if (at > BASE - SuhoorRules.SNOOZE_MARGIN_MS) past++;
                         t = at;
                         n++;
@@ -58,7 +58,7 @@ public class SuhoorRulesMain {
                     rings.append(n).append(m == 90 ? "]" : ",");
                 }
                 o.append("\"past\":").append(past).append(",\"rings\":").append(rings)
-                 .append(",\"refused\":").append(SuhoorRules.snoozeAt(BASE - 10 * MIN - 30_000, BASE) < 0)
+                 .append(",\"refused\":").append(SuhoorRules.snoozeAt(BASE - 10 * MIN - 30_000, BASE, true) < 0)
                  .append(",\"ringUntil\":").append(SuhoorRules.ringUntil(BASE - 3 * MIN, BASE) == BASE)
                  .append(",\"ringFive\":").append(SuhoorRules.ringUntil(BASE - 45 * MIN, BASE) == BASE - 40 * MIN);
                 break;
@@ -91,6 +91,54 @@ public class SuhoorRulesMain {
                     }
                 o.append("\"runs\":").append(runs).append(",\"lateSec\":").append(late / 1000).append(",\"wakes\":").append(wakes)
                  .append(",\"past\":").append(past).append(",\"backwards\":").append(backwards).append(",\"onceMin\":").append(once / MIN);
+                break;
+            }
+            case "snoozeHeld": {
+                // «غفوة» without «Alarms & reminders», pressed at every second of the last three quarters of an hour, the
+                // system holding it back as long as it may (three quarters of the wait): it still rings a minute before
+                // Fajr; the shortest wait, and from when on none is offered. And what ten minutes always would have done.
+                int past = 0, silentAtTen = 0;
+                long shortest = Long.MAX_VALUE, lastOffer = 0, full = 0;
+                for (long t = BASE - 45 * MIN; t < BASE; t += 1000) {
+                    long at = SuhoorRules.snoozeAt(t, BASE, false);
+                    if (at >= 0) {
+                        long rung = at + (long) (0.75 * (at - t));
+                        if (at <= t || rung > BASE - SuhoorRules.SNOOZE_MARGIN_MS) past++;
+                        shortest = Math.min(shortest, at - t);
+                        lastOffer = BASE - t;
+                        if (at - t == SuhoorRules.SNOOZE_MS) full = BASE - t;
+                    }
+                    long ten = SuhoorRules.snoozeAt(t, BASE, true);
+                    if (ten >= 0 && ten + (long) (0.75 * (ten - t)) >= BASE) silentAtTen++;
+                }
+                o.append("\"past\":").append(past).append(",\"shortestSec\":").append(shortest / 1000)
+                 .append(",\"lastOfferSec\":").append(lastOffer / 1000).append(",\"fullSec\":").append(full / 1000)
+                 .append(",\"silentAtTen\":").append(silentAtTen > 0);
+                break;
+            }
+            case "pressed": {
+                // The button is there from the ring's first second to its last (ringUntil): pressed at every one of them, from
+                // every second a ring may begin at. `none`: with the grant, a press that gives nothing; `onHeld`: without it
+                // some give nothing, and the alarm rings on; `lostBefore`: by the rule of the offer alone they were lost.
+                int past = 0, none = 0, on = 0, lost = 0;
+                long shortest = Long.MAX_VALUE;
+                for (boolean exact : new boolean[] {true, false})
+                    for (long ring = BASE - 45 * MIN; ring < BASE; ring += 5000) {
+                        if (SuhoorRules.snoozeAt(ring, BASE, exact) < 0) continue;
+                        for (long t = ring; t < SuhoorRules.ringUntil(ring, BASE); t += 1000) {
+                            long at = SuhoorRules.pressedAt(t, BASE, exact);
+                            if (exact && SuhoorRules.snoozeAt(t, BASE, true) < 0) lost++;
+                            if (at < 0) {
+                                if (exact) none++;
+                                else on++;
+                                continue;
+                            }
+                            if (at + (exact ? 0 : (long) (0.75 * (at - t))) > BASE - SuhoorRules.SNOOZE_MARGIN_MS) past++;
+                            if (exact) shortest = Math.min(shortest, at - t);
+                        }
+                    }
+                o.append("\"past\":").append(past).append(",\"none\":").append(none).append(",\"shortestSec\":").append(shortest / 1000)
+                 .append(",\"onHeld\":").append(on > 0).append(",\"lostBefore\":").append(lost > 0);
                 break;
             }
             case "codes": {
@@ -133,7 +181,7 @@ public class SuhoorRulesMain {
                         if (t - at > MIN) late++;
                         if (t >= fajr) pastFajr++;
                         if (day.equals("2027-02-08") && snoozes < 2) {
-                            long n = SuhoorRules.snoozeAt(t, fajr);
+                            long n = SuhoorRules.snoozeAt(t, fajr, true);
                             if (n >= 0) { set.put(day + "+s", n); snoozes++; }
                         }
                         arm[0].run();

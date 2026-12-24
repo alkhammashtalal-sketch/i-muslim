@@ -26,6 +26,8 @@ public final class SuhoorRules {
     public static final long LEAD_MS = 60_000L;
     public static final long SNOOZE_MS = 10 * 60_000L;
     public static final long SNOOZE_MARGIN_MS = 60_000L;
+    /** The shortest «غفوة» offered where the alarms are not exact (snoozeAt). */
+    static final long SNOOZE_MIN_MS = 3 * 60_000L;
     /** The alarms set at once; the page keeps 60 days and every open sets them again. */
     public static final int DAYS = 14;
     /** The ringing stops by itself after this, or at Fajr, whichever is first. */
@@ -114,10 +116,24 @@ public final class SuhoorRules {
         return Math.max(now + (end - now) * 4 / 7, end - HELD_MAX_MS);
     }
 
-    /** «غفوة» pressed at `now`: the alarm again ten minutes later, or -1 when that would not ring a minute before Fajr. */
-    public static long snoozeAt(long now, long fajr) {
-        long at = now + SNOOZE_MS;
-        return at <= fajr - SNOOZE_MARGIN_MS ? at : -1;
+    /** «غفوة» pressed at `now`: the alarm again ten minutes later, or -1 when that would not ring a minute before Fajr. Not
+     *  `exact`, the system may hold it back three quarters of the time to it (HELD_MAX_MS above), and ten minutes pressed a
+     *  quarter of an hour before Fajr would come after it, where nothing rings: the wait is then as long as still rings a
+     *  minute before Fajr held back the longest, and under three minutes there is no «غفوة». */
+    public static long snoozeAt(long now, long fajr, boolean exact) {
+        long left = fajr - SNOOZE_MARGIN_MS - now;
+        if (exact) return left >= SNOOZE_MS ? now + SNOOZE_MS : -1;
+        long wait = Math.min(SNOOZE_MS, left * 4 / 7);
+        return wait >= SNOOZE_MIN_MS ? now + wait : -1;
+    }
+
+    /** What a press on «غفوة» gets. The button is offered as the ring begins and may be pressed to its end, five minutes
+     *  later, when snoozeAt may give nothing any more: then as long as still rings a minute before Fajr, three minutes at
+     *  the least; -1 when not even that fits, and the alarm rings on (it is never silenced with nothing to come). */
+    public static long pressedAt(long now, long fajr, boolean exact) {
+        long at = snoozeAt(now, fajr, exact);
+        long left = fajr - SNOOZE_MARGIN_MS - now;
+        return at >= 0 ? at : exact && left >= SNOOZE_MIN_MS ? now + left : -1;
     }
 
     /** When to read the server's offset again: REFRESH_BEFORE_MS before the next candidate day's alarm (under any offset)
