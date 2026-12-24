@@ -27,6 +27,7 @@ import { TODAY } from '../daily/strings-today'
 import { courtLine } from '../daily/court-line'
 import { useFit } from '../home/mihrab/fit'
 import { Arch } from '../home/mihrab/geo'
+import { hideStars } from '../home/mihrab/stars'
 import { lightOf } from '../home/wcard/wcard-model'
 import Hangings from './Hangings'
 import { useOccasionArt } from './look'
@@ -132,6 +133,8 @@ function Mihrab({ v }: { v: RamadanView }) {
     for (const x of [el, text.current, ends.current]) if (x) ro.observe(x)
     return () => ro.disconnect()
   }, [hasSpan])
+  // no star beside a letter, at any text size (home/mihrab/stars.ts)
+  useLayoutEffect(() => (box.current ? hideStars(box.current, '.rmh-stars circle') : undefined))
   const arch = useMemo(() => archOf(h), [h])
   const dy = h - H
   const t = span ? Math.min(0.985, Math.max(0.015, (v.now.getTime() - span.from.getTime()) / (span.to.getTime() - span.from.getTime()))) : 0
@@ -164,9 +167,11 @@ function Mihrab({ v }: { v: RamadanView }) {
         </defs>
         <path d={`${arch}Z`} fill="url(#rmh-n)" />
         <g clipPath="url(#rmh-c)">
-          {STARS.map(([sx, sy, r], i) => (
-            <circle key={i} cx={sx.toFixed(0)} cy={(sy + (sy > 114 ? dy : 0)).toFixed(0)} r={r.toFixed(1)} fill="#fff" opacity=".7" />
-          ))}
+          <g className="rmh-stars">
+            {STARS.map(([sx, sy, r], i) => (
+              <circle key={i} cx={sx.toFixed(0)} cy={(sy + (sy > 114 ? dy : 0)).toFixed(0)} r={r.toFixed(1)} fill="#fff" opacity=".7" />
+            ))}
+          </g>
           <path transform={`translate(0 ${dy})`} d={`M0 ${H} V292 Q40 276 80 288 T170 284 T260 288 T${W} 280 V${H}Z`} fill="#0f1d44" opacity=".75" />
         </g>
         {span && (

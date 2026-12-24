@@ -76,13 +76,19 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
     const give = onFoot ? footOf(lackOf(whole, must(lines), short), s) : 0
     onFoot?.(give)
     const room = whole + give * s
-    const k = giveOf(room, must(lines), big, short)
-    if (k < 1) {
+    // then the greeting gives, by what the drawn letters still lack; where a fifth of its size is not enough it keeps its own,
+    // but on a short screen, where every point of it is a point out of the bar
+    for (let k = giveOf(room, must(lines), big, short); k < 1; ) {
       put('k', String(k))
       const less = read()
-      // smaller only where that brings the lines over the bar
-      if (lackOf(room, must(less), short) <= 1) lines = less
-      else put('k', null)
+      const still = lackOf(room, must(less), short)
+      if (still <= 0.5 || (k <= GIVE && short)) lines = less
+      else if (k <= GIVE) put('k', null)
+      else {
+        k = Math.max(GIVE, Math.floor((k - Math.max(0.01, still / less[big].ink)) * 1000) / 1000)
+        continue
+      }
+      break
     }
     marginsOf(short ? AIR.least : airOf(room, lines), lines, short ? AIR.short.first : undefined).forEach((m, i) => put(shown[i][0], quarter(m)))
     // the title in the middle of the cartouche as drawn

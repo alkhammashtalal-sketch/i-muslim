@@ -875,8 +875,9 @@
 .tp-rn {
   display: inline-grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
+  /* as large as its digits at a larger text */
+  width: max(30px, 1.9em);
+  height: max(30px, 1.9em);
   border-radius: 50%;
   box-shadow: inset 0 0 0 1px #c9a24a;
   color: var(--tp-gold-d);
@@ -908,7 +909,12 @@
   color: var(--tp-muted);
 }
 .tp .rm-count .dt-muted {
-  color: var(--tp-muted);
+  color: #e6dcc3;
+}
+/* today's row in lapis: its day, and the date under it in the narrow table */
+.tp-table tr.is-today .tp-rn,
+.tp-table tr.is-today .rm-under {
+  color: #fbf0d2;
 }
 
 /* the switch's content fades between its two choices; with «تقليل الحركة» nothing moves */

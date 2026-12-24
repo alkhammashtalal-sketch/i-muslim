@@ -10,6 +10,7 @@ import { Arch, ArchP, G, G2, GD, GL, LAP, bandD, cartoucheD, crescentD, lattice,
 import { BOX, KINDS, THEMES, U0, U1, alt, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type Box, type SkyKey, type Times } from './sunpath'
 import type { PrayerKey } from './geo'
 import { moonLit, moonPath } from '../../occasions-art/model'
+import { hideStars } from './stars'
 
 export const HB = 600
 /** The room above the hero mirrored on the home (mihrab.css, talal-1216 §2), in the hero's units: more than the most the
@@ -446,28 +447,6 @@ export type HeroData = {
   at: Record<PrayerKey, string>
 }
 
-/** The least air between a star and a letter in the mihrab, in points: nearer it is read as a dot of the letter («الأحد» as
- *  «الأحذ») or as a nought among digits (the council, 24 December). */
-export const STAR_AIR = 10
-/** Puts out the stars that stand within STAR_AIR of any text of the hero, in whatever language it is written. */
-export function hideStars(el: HTMLElement) {
-  const stars = el.querySelectorAll<SVGCircleElement>('.mh-stars circle')
-  if (!stars.length) return
-  const texts: DOMRect[] = []
-  const range = document.createRange()
-  const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
-  for (let n = walk.nextNode(); n; n = walk.nextNode()) {
-    if (!n.textContent?.trim() || n.parentElement?.closest('.sr-only, .oa, defs, style')) continue
-    range.selectNodeContents(n)
-    texts.push(...range.getClientRects())
-  }
-  for (const c of stars) {
-    const r = c.getBoundingClientRect()
-    const near = texts.some((t) => Math.hypot(Math.max(t.left - r.right, r.left - t.right, 0), Math.max(t.top - r.bottom, r.top - t.bottom, 0)) < STAR_AIR)
-    if ((c.style.visibility === 'hidden') !== near) c.style.visibility = near ? 'hidden' : ''
-  }
-}
-
 /** The hero at the board's size, scaled to the width by its parent (MihrabHome sets --s). */
 export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn', occ, hang, cut = 0 }: { data: HeroData; header: ReactNode; date: ReactNode; still: boolean; arch?: ArchKind; crest?: CrestKind; occ?: HeroOccasion; hang?: (scene: RefObject<HTMLDivElement | null>) => ReactNode; cut?: number }) {
   const box = useRef<HTMLDivElement>(null)
@@ -479,10 +458,10 @@ export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn'
     return () => window.clearTimeout(t)
   }, [])
   // no star beside a letter (hideStars): with each drawing of the hero, and once its faces are in
-  useLayoutEffect(() => (box.current ? hideStars(box.current) : undefined))
+  useLayoutEffect(() => (box.current ? hideStars(box.current, '.mh-stars circle') : undefined))
   useEffect(() => {
     let on = true
-    void document.fonts?.ready?.then(() => on && box.current && hideStars(box.current))
+    void document.fonts?.ready?.then(() => on && box.current && hideStars(box.current, '.mh-stars circle'))
     return () => void (on = false)
   }, [])
   return (

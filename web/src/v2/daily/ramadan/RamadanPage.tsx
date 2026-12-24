@@ -9,7 +9,7 @@ import { useI18n } from '../../../i18n'
 import { ymdIn } from '../../../daily/prayer'
 import { countdownAvailable, countLocale, FastingCountdown } from '../../../native/fasting-countdown'
 import { cut, fatwa } from '../fatwas'
-import { fill, gregorianText, num, timeOf } from '../format'
+import { fill, gregorianText, num, timeOf, unparted } from '../format'
 import { PlaceSheet, usePlace, usePlaceName } from '../place'
 import { useNow } from '../prayer-state'
 import { EVENT as NAV_EVENT } from '../../../quran/route'
@@ -290,13 +290,13 @@ export function TodayInRamadan({
       {countdown && (
         <div className="rm-count" data-testid="ramadan-countdown" data-kind={countdown.kind}>
           <span className="dt-muted">{countdown.kind === 'iftar' ? R.leftIftar : R.leftFajr}</span>
-          <span className="rm-count-left">{timeLeft(countdown.at.getTime() - now.getTime(), lang, s)}</span>
+          <span className="rm-count-left">{unparted(timeLeft(countdown.at.getTime() - now.getTime(), lang, s))}</span>
           <span className="dt-muted">
             {countdown.kind === 'iftar' ? s.prayers.maghrib : s.prayers.fajr} {timeOf(countdown.at, lang, tz)}
           </span>
         </div>
       )}
-      {rowFast != null && <p className="dt-note">{fill(R.fastToday, { d: timeLeft(rowFast, lang, s) })}</p>}
+      {rowFast != null && <p className="dt-note">{unparted(fill(R.fastToday, { d: timeLeft(rowFast, lang, s) }))}</p>}
       {countdown && <LockCountdown countdown={countdown} now={now} lang={lang} tz={tz} placeName={placeName} />}
     </>
   )
