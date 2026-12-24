@@ -183,15 +183,17 @@ async function check(year: number, moved: number | null, offsets: number[]) {
 }
 
 /** Nothing announced to the person: by a phone cut off since before each month, or by one in Karachi, connected, the Eids
- *  announced for the Kingdom alone. The days either Eid and Tashreeq may be are kept clear of every call to a voluntary fast (the
- *  calendar's marks two days off or more stand as they were), and Ramadan's suhoor goes to its thirtieth day and not past it. */
+ *  announced for the Kingdom alone. The days either Eid and Tashreeq may be are kept clear of every call to a voluntary fast: a
+ *  month not read may have begun two days from the calendar's (the calendar's marks two days off or more stand as they were);
+ *  and Ramadan's suhoor goes to its thirtieth day and not past it. */
 async function doubted(year: number, who: 'cut off' | 'elsewhere', offsets: number[]) {
   const { fitr, adha, days } = walk(year)
   const long = hijri(addDays(fitr, -1)).day === 30
-  const may = (day: Ymd) => {
+  const may = (day: Ymd, far: boolean) => {
     const [a, b] = [m.engine.daysApart(fitr, day), m.engine.daysApart(adha, day)]
     // (elsewhere the file read this month vouches for the Kingdom's Arafah, and the month there may begin a day later)
-    return (a >= (long ? -1 : 0) && a <= 1) || (b >= (who === 'cut off' ? -1 : 0) && b <= 4)
+    const two = who === 'cut off' && !far
+    return (a >= (long ? -1 : 0) && a <= (two ? 2 : 1)) || (b >= (two ? -2 : 0) && b <= (two ? 5 : 4))
   }
   const thirtieth = addDays(fitr, long ? -1 : 0)
   let heard = 0
@@ -215,7 +217,7 @@ async function doubted(year: number, who: 'cut off' | 'elsewhere', offsets: numb
           continue
         }
         const far = s.what.startsWith('calendar') && Math.abs(m.engine.daysApart(today, s.fast)) > 1
-        if (may(s.fast) && !(far && m.engine.daysApart(adha, s.fast) === -1)) expect.unreachable(`a fast on ${iso(s.fast)}: ${at}`)
+        if (may(s.fast, far)) expect.unreachable(`a fast on ${iso(s.fast)}: ${at}`)
       }
     }
   return heard

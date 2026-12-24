@@ -11,9 +11,10 @@
 // And for the readers of one number (the versions before `months`, and the native alarms, which know `offset` alone): where the
 // file has `months`, `offset` is the shift of the month it is about now, with the Eid the Kingdom announced; so Ramadan's never
 // stands in Shawwal, with nobody to set it back. Read once at night it serves the next day: from 19:00 of a 29th it is the
-// month's to come. Pure: the clock is given (worker/test/eid-gate-1224.test.ts, hijri-months-1224.test.ts,
-// eid-doubt-1224.test.ts).
-import { calendarOf, computedDate, dayNumber, eidMonth, monthAbout, monthKey, parseMonths, shiftOf, shiftsOf } from '../../shared/hijri-months'
+// month's to come; but where nobody has spoken of that month, the one under way goes on to its thirtieth, and its number with it
+// (the Mac window's reviewer, 24 December: at −1 it went back to 0, and 1.3.4 called the thirtieth «عيد الفطر»). Pure: the clock
+// is given (worker/test/eid-gate-1224.test.ts, hijri-months-1224.test.ts, eid-doubt-1224.test.ts, moon-word-1224.test.ts).
+import { calendarOf, computedDate, dayNumber, eidMonth, monthAbout, monthKey, monthNumber, parseMonths, shiftOf, shiftsOf, startIn } from '../../shared/hijri-months'
 
 /** Nineteen o'clock in Riyadh (UTC+3, no summer time), in milliseconds of the UTC day: sixteen. */
 export const ANNOUNCED_AT_MS = 16 * 3_600_000
@@ -81,7 +82,8 @@ export function hijriFileAt(text: string, now: number): string {
 }
 
 /** The one number the file's `months` come to at `now`: the shift of the month Riyadh's day is in, and from 19:00 on its
- *  29th of the month to come. Null where the file has no `months`, or the engine no Umm al-Qura: then `offset` as typed. */
+ *  29th of the month to come, or on its thirtieth day still its own while the month to come has no word. Null where the file has
+ *  no `months`, or the engine no Umm al-Qura: then `offset` as typed. */
 function offsetNow(file: HijriFile | null, now: number): number | null {
   const months = parseMonths(file?.months)
   if (!months) return null
@@ -90,9 +92,22 @@ function offsetNow(file: HijriFile | null, now: number): number | null {
     const e = file?.occasions?.[key]
     return e?.on === true && kingdoms(e) ? civil(e.date) : null
   }
-  const cal = calendarOf(shiftsOf(months), { fitr: day('eidFitr'), adha: day('eidAdha') })
+  const [shifts, fitr, adha] = [shiftsOf(months), day('eidFitr'), day('eidAdha')]
+  const cal = calendarOf(shifts, { fitr, adha })
   const local = now + RIYADH_MS
   const n = Math.floor(local / DAY_MS)
-  const about = monthAbout(cal, n, local - n * DAY_MS >= ANNOUNCED_AT_MS + RIYADH_MS)
-  return about === null ? null : Math.max(-2, Math.min(2, shiftOf(cal, about)))
+  const evening = local - n * DAY_MS >= ANNOUNCED_AT_MS + RIYADH_MS
+  const about = monthAbout(cal, n, evening)
+  if (about === null) return null
+  const within = (s: number) => Math.max(-2, Math.min(2, s))
+  // the day the number is for is the thirtieth of the month before, and nobody has said that the next has begun: the number stays
+  // while a phone that adds it still finds that day in the month (one begun early, of twenty-nine by Umm al-Qura, has none)
+  const said = shifts.has(about) || (fitr && eidMonth(fitr, 'fitr')?.month === about) || (adha && eidMonth(adha, 'adha')?.month === about)
+  const [first, own] = [startIn(cal, about - 1), within(shiftOf(cal, about - 1))]
+  const on = n + (evening ? 1 : 0)
+  if (!said && first !== null && on === first + 29) {
+    const h = computedDate(on + own)
+    if (h && monthNumber(h.year, h.month) === about - 1) return own
+  }
+  return within(shiftOf(cal, about))
 }

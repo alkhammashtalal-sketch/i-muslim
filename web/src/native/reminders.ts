@@ -12,7 +12,7 @@ import { hadiths, names } from '../../../data/reminders.json'
 import fridayData from '../../../data/reminder-friday.json'
 import { hijriParts } from '../daily/hijri'
 import type { DayTimes, Ymd } from '../daily/prayer'
-import { dayWord, NO_EIDS, type Eids } from '../occasions/eid-rule'
+import { dayWord, forbidden, NO_EIDS, type Eids } from '../occasions/eid-rule'
 import { FAST_HADITHS, fastDayYmd, type FastReason } from '../v2/daily/fasting-model'
 import { tomorrowLine } from '../v2/daily/fasting-line'
 import { FAST } from '../v2/daily/strings-fasting'
@@ -122,12 +122,7 @@ export const hijriOf = (d: Ymd, offset: number) => hijriParts(new Date(Date.UTC(
 /** A day on which no voluntary fast is reminded: Ramadan (its fast is the obligation), the two Eids (1 Shawwal,
  *  10 Dhu al-Hijjah; HadeethEnc 10603, agreed upon: «ولا صوم في يومين: الفطر والأضحى») and the days of Tashreeq (11–13
  *  Dhu al-Hijjah; HadeethEnc 65519, Muslim: «أيام التشريق أيام أكل وشرب»). */
-export function noVoluntaryFast(h: { day: number; month: number }) {
-  if (h.month === 9) return true
-  if (h.month === 10 && h.day === 1) return true
-  if (h.month === 12 && h.day >= 10 && h.day <= 13) return true
-  return false
-}
+export const noVoluntaryFast = (h: { day: number; month: number }) => h.month === 9 || forbidden(h)
 
 /** The day of Shawwal the six are first reminded of: the second, after the Eid announced; with nothing announced the third
  *  by the calendar, for the second may be the Eid (occasions/eid-rule.ts). */
@@ -260,6 +255,8 @@ export function intendedReminder(day: Ymd, t: Pick<DayTimes, 'maghrib'>, r: Extr
   if (!intended.includes(key)) return null
   const w = dayWord(tomorrow, offset, eids, day)
   if (w?.noFast || w?.unsure) return null
+  // never of a day of Ramadan: it was intended before the month was announced (fasting-moon.ts)
+  if (w?.h.month === 9) return null
   const fd = fastDayYmd(tomorrow, offset, eids, day)
   if (fd?.kind === 'not') return null
   const L = text[lang] ? lang : 'ar'

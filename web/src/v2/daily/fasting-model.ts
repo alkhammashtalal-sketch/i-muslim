@@ -36,7 +36,7 @@ export type FastDay = {
   /** Why, the first naming the day: the recommended reasons by how particular they are, then «friday». */
   reasons: FastReason[]
   /** «بحسب التقويم، والعبرة بإعلان الرؤية»: the first and last day of Ramadan, the Eids, the days before Ramadan, and an Arafah
-   *  nobody has vouched for (no mark, its name the one reason). */
+   *  nobody has vouched for, or the thirtieth of Sha'ban while it may be Ramadan's first (no mark, its name the one reason). */
   sighting: boolean
   ramadan?: 'first' | 'last'
   /** 1 the day before 1 Ramadan, 2 the day before that. */
@@ -51,7 +51,7 @@ const isRamadan1 = (h: HDay | null) => !!h && h.month === 9 && h.day === 1
 
 /** What `fastDay` is given of a day: its word by the rule, or (a table's day, in a test) its Hijri date alone. */
 type Of = DayWord | HDay
-const wordOf = (x: Of | null): DayWord | null => (!x ? null : 'h' in x ? x : { h: x, eid: x.month === 10 && x.day === 1 ? 'eid_fitr' : x.month === 12 && x.day === 10 ? 'eid_adha' : null, hidden: false, announced: false, noFast: false, unsure: false })
+const wordOf = (x: Of | null): DayWord | null => (!x ? null : 'h' in x ? x : { h: x, eid: x.month === 10 && x.day === 1 ? 'eid_fitr' : x.month === 12 && x.day === 10 ? 'eid_adha' : null, hidden: false, announced: false, noFast: false, unsure: false, maybeRamadan: false })
 
 /** A day without the Friday rule: `of(k)` the day k days from it (null without Umm al-Qura). */
 function base(of: (k: number) => Of | null, weekday: number): FastDay | null {
@@ -61,6 +61,8 @@ function base(of: (k: number) => Of | null, weekday: number): FastDay | null {
   const at = (k: number) => wordOf(of(k))?.h ?? null
   if (neverMarked(h) || w.hidden) return NONE
   if (w.unsure) return { kind: null, reasons: ['arafah'], sighting: true }
+  // the thirtieth of Sha'ban with no word yet of Ramadan: its name, and that the announcement decides
+  if (w.maybeRamadan) return h.day === 30 ? { kind: null, reasons: ['doubt'], sighting: true } : NONE
   if (h.month === 9) {
     const next = at(1)
     const ramadan = h.day === 1 ? 'first' : next && next.month !== 9 ? 'last' : undefined
@@ -110,8 +112,8 @@ export const fastDayLocal = (date: Date, offset: number, eids: Eids = NO_EIDS, r
 export const fastDayYmd = (d: Ymd, offset: number, eids: Eids = NO_EIDS, read: Ymd = d): FastDay | null =>
   fastDay((k) => dayWord(addDays(d, k), offset, eids, read), new Date(Date.UTC(d.y, d.m - 1, d.d, 12)).getUTCDay())
 
-/** The hadiths of a day, one per distinct id, in the order of its reasons; the Ramadan edges, and an Arafah nobody has vouched
- *  for, show the sighting hadith. */
+/** The hadiths of a day, one per distinct id, in the order of its reasons; the Ramadan edges, and a day named with no mark, show
+ *  the sighting hadith. */
 export function hadithsOf(d: FastDay): { reason: FastReason; h: FastHadith }[] {
   const keys: FastReason[] = d.ramadan || (!d.kind && d.sighting) ? ['sighting'] : d.reasons
   const seen = new Set<string>()

@@ -8,16 +8,17 @@ type Check = { name: string; pass: boolean; detail: string }
 
 const EID_FITR = 'تقويم الصيام / غدًا عيد الفطر: لا يُصام'
 const TASHREEQ = 'تقويم الصيام / غدًا من أيام التشريق: لا يُصام'
-const SIX = 'غدًا من شوال: يُستحب صيام ستة أيام منه'
-const SIX_SEASON = 'ست من شوال / من غد يبدأ وقت صيام الست من شوال بحسب التقويم'
 /** `calls`: every fasting word but «لا يُصام», exactly; `notices`: the «لا يُصام» lines that may come; `suhoor`: its days,
  *  exactly; `not`: the days no call may name, by the announcement in force. */
 export const MOON: Record<string, { calls: string[]; notices: string[]; suhoor: string[]; not: string[] }> = {
-  // the evening of 8 Mar is before the announcement (21:00)
-  M1: { calls: [`2027-03-10 صيام ست من شوال / ${SIX}`, `2027-03-10 ${SIX_SEASON}`], notices: [`2027-03-08 ${EID_FITR}`, `2027-03-09 ${EID_FITR}`], suhoor: ['2027-03-08', '2027-03-09'], not: ['2027-03-09', '2027-03-10'] },
+  // the evening of 8 Mar is before the announcement (21:00). A number is no announcement of an Eid (occasions/eid-rule.ts; the
+  // coordinator, 24 Dec 23:35): the day after the first of Shawwal may be the Eid, so the six are called to from the third,
+  // the evening of 11 Mar, past this run
+  M1: { calls: [], notices: [`2027-03-08 ${EID_FITR}`, `2027-03-09 ${EID_FITR}`], suhoor: ['2027-03-08', '2027-03-09'], not: ['2027-03-09', '2027-03-10'] },
   M2: { calls: ['2027-05-20 صيام الأيام البيض / غدًا الرابع عشر من الشهر الهجري: يُستحب صيامه'], notices: [`2027-05-19 ${TASHREEQ}`], suhoor: [], not: ['2027-05-18', '2027-05-19', '2027-05-20'] },
   M3: { calls: [], notices: ['2027-05-14 تقويم الصيام / غدًا عيد الأضحى: لا يُصام', `2027-05-16 ${TASHREEQ}`], suhoor: [], not: ['2027-05-15', '2027-05-16', '2027-05-17', '2027-05-18'] },
-  M4: { calls: [`2027-03-10 صيام نويتَه / ${SIX}`, `2027-03-10 ${SIX_SEASON}`], notices: [], suhoor: ['2027-03-08', '2027-03-09'], not: ['2027-03-09', '2027-03-10'] },
+  // …and a day the person intended there is left in silence too
+  M4: { calls: [], notices: [], suhoor: ['2027-03-08', '2027-03-09'], not: ['2027-03-09', '2027-03-10'] },
   // the month's other calls still come; Arafah's waits for a read that never comes
   M5: {
     calls: ['2027-05-06 عشر ذي الحجة / غدًا من عشر ذي الحجة: يُستحب صيامه', '2027-05-06 عشر ذي الحجة / غدًا أول عشر ذي الحجة بحسب التقويم', '2027-05-09 صيام الاثنين / غدًا الاثنين: يُستحب صيامه', '2027-05-12 صيام الخميس / غدًا الخميس: يُستحب صيامه'],

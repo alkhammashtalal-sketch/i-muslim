@@ -257,6 +257,7 @@ async function loadPage() {
     sounds: await import('../../web/src/native/alert-sounds'),
     goalBudget: await import('../../web/src/native/goal-budget'),
     occasions: await import('../../web/src/occasions/occasion-store'),
+    eids: await import('../../web/src/occasions/eid-store'),
   }
 }
 type Page = Awaited<ReturnType<typeof loadPage>>
@@ -1919,23 +1920,29 @@ function invariants(w: World, r: Result): Result['invariants'] {
   const suhoorD = D.filter((d) => d.kind === 'suhoor' || (d.kind === 'suhoorSnooze' && false))
   const prefs = w.page.suhoor.loadSuhoorPrefs()
   const rang = new Set<string>()
+  // the days the page hands over for the number in force (suhoor.ts suhoorSlotsByGlobal), by what it last read of the Eids
+  const pages = (day: string, t: number) => {
+    const page = w.page
+    const place = page.location.savedPlace()
+    if (!place) return false
+    const p = page.store.loadPrayerPrefs(place)
+    const from = new Date(Date.parse(`${day}T00:00:00Z`) - 36 * HOUR)
+    return page.suhoor
+      .suhoorSlotsByGlobal({ place, method: p.method as never, asr: p.asr as never, adjust: p.adjust, user: page.store.loadHijriOffset(), prefs, now: from, occasions: w.occIn(t) as never, eids: page.eids.knownEids() })
+      .some((s) => s.day === day && s.globals.includes(w.globalIn(t)))
+  }
   for (const d of D.filter((x) => x.kind === 'suhoor')) {
     const day = d.day ?? ymdOf(d.at)
     rang.add(day)
-    const [y, m, dd] = day.split('-').map(Number)
-    const off = w.page.hijri.totalOffset(w.page.store.loadHijriOffset(), w.globalIn(d.at))
-    const why = w.page.suhoor.suhoorReason({ y, m, d: dd }, off, prefs, w.occIn(d.at) as never)
-    if (!why) i5.push(`${stamp(d.at)} suhoor rang for ${day}, which is no suhoor day with the server offset ${w.globalIn(d.at)} in force (total ${off})`)
+    if (!pages(day, d.at)) i5.push(`${stamp(d.at)} suhoor rang for ${day}, which is no suhoor day with the server offset ${w.globalIn(d.at)} in force`)
   }
   if (w.suhoorOnAt !== null && prefs.on) {
     for (let k = 0; k <= 4; k++) {
       const t = T0 + k * 24 * HOUR
       const day = ymdOf(t)
-      const [y, m, dd] = day.split('-').map(Number)
       const ring = w.suhoorTime(day, prefs.minutes)
       if (ring <= w.suhoorOnAt + MIN || ring > END || !w.placeIn(ring)) continue
-      const off = w.page.hijri.totalOffset(w.page.store.loadHijriOffset(), w.globalIn(ring))
-      if (w.page.suhoor.suhoorReason({ y, m, d: dd }, off, prefs, w.occIn(ring) as never) && !rang.has(day) && !D.some((x) => x.kind === 'suhoor' && ymdOf(x.at) === day))
+      if (pages(day, ring) && !rang.has(day) && !D.some((x) => x.kind === 'suhoor' && ymdOf(x.at) === day))
         i5.push(`${day}: a suhoor day (server offset ${w.globalIn(ring)}) whose suhoor (${hm(ring)}, Riyadh/Jeddah time) never rang`)
     }
   }

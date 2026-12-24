@@ -12,11 +12,11 @@
 import type { Lang } from '../../../shared/api'
 import { getSuras } from '../quran/api'
 import { fastDayYmd } from '../v2/daily/fasting-model'
-import { NO_EIDS, type Eids } from '../occasions/eid-rule'
+import { NO_EIDS, undecided, type Eids } from '../occasions/eid-rule'
 import { lastServerHijri } from '../v2/daily/store'
 import { loadSuhoorPrefs } from './suhoor'
 import type { WidgetDay } from './widget-data'
-import { IFTAR_WIDGET, waits, widgetIftar, type WidgetIftar } from './widget-iftar'
+import { IFTAR_WIDGET, widgetIftar, type WidgetIftar } from './widget-iftar'
 import { nameOf, statusOf } from '../v2/daily/fasting-line'
 import { fill, num } from '../v2/daily/format'
 import { FAST } from '../v2/daily/strings-fasting'
@@ -221,21 +221,23 @@ export function khatmaOf(ward: Ward, lang: Lang, sura: (n: number) => string): W
 }
 
 /** The marked days among the widgets' days (their civil dates in the place's zone), as the calendar marks them, with
- *  its words. The app may stay closed for weeks, so the first day the moon still decides (widget-iftar.ts waits; `readAt`:
- *  when the server's calendar was last read) is said to be the calendar's word alone, never «لا يُصام» nor «يُستحب», and
- *  ends the list: what comes after it is not known yet either. Pure. */
-export function fastingDays(days: { date: string; start: number }[], offset: number, lang: Lang, readAt: number | null, limit = 31, eids: Eids = NO_EIDS): WidgetFastDay[] {
+ *  its words. The app may stay closed for weeks, so the first day the moon still decides (occasions/eid-rule.ts undecided;
+ *  `readAt`: when the server's calendar was last read) is said to be the calendar's word alone, never «لا يُصام» nor «يُستحب»,
+ *  and ends the list: what comes after it is not known yet either. An Eid is named there by its announcement alone (`eids`;
+ *  none given: none announced); till then its day is «رؤية الهلال». Pure. */
+export function fastingDays(days: { date: string; start: number }[], offset: number, lang: Lang, readAt: number | null, limit = 31, eids: Eids = { ...NO_EIDS, at: readAt }): WidgetFastDay[] {
   const s = FAST[lang] ?? FAST.en
   const out: WidgetFastDay[] = []
   for (const d of days.slice(0, limit)) {
     const [y, m, dd] = d.date.split('-').map(Number)
     const day = { y, m, d: dd }
-    // read on any day up to its own: an Eid only once announced (occasions/eid-rule.ts)
-    const f = fastDayYmd(day, offset, eids)
-    const waiting = waits(day, offset, readAt)
-    const name = f && nameOf(f, new Date(Date.UTC(y, m - 1, dd, 12)).getUTCDay())
+    const waiting = undecided(day, offset, eids)
+    // (one that waits has its name by the calendar)
+    const f = fastDayYmd(day, offset, waiting ? { ...eids, at: undefined } : eids)
+    const key = f && nameOf(f, new Date(Date.UTC(y, m - 1, dd, 12)).getUTCDay())
+    const name = key ? s.names[key] : waiting ? s.heads.sighting : null
     const st = f && !waiting ? statusOf(f) : null
-    if (f && name) out.push({ date: d.date, start: d.start, kind: (!waiting && f.kind) || 'sighting', name: s.names[name], status: st ? s.status[st] : s.sighting })
+    if (name) out.push({ date: d.date, start: d.start, kind: (!waiting && f?.kind) || 'sighting', name, status: st ? s.status[st] : s.sighting })
     if (waiting) break
   }
   return out
@@ -322,8 +324,8 @@ export async function buildMore(
     qudsiDays: await qudsiWidgetDays(lang, content, now.getTime()).catch(() => []),
     wird: wirdOf(plan, localDay(now), plan ? duePages(now) : [], ward, lang, sura),
     khatma: khatmaOf(ward, lang, sura),
-    fasting: fastingDays(days, hijriOffset, lang, lastServerHijri().at, undefined, eids),
-    iftar: widgetIftar(days, hijriOffset, loadSuhoorPrefs(), lang, lastServerHijri()),
+    fasting: fastingDays(days, hijriOffset, lang, eids.at ?? null, undefined, eids),
+    iftar: widgetIftar(days, hijriOffset, loadSuhoorPrefs(), lang, { ...lastServerHijri(), eids }),
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
     // add-on 0072-add264: under each dhikr outside Arabic, how to say it and its meaning (the content language's files)

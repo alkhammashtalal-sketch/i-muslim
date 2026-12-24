@@ -13,7 +13,9 @@ const net = vi.hoisted(() => {
   return { online: true, offset: 0 }
 })
 import { createOffline } from '../../web/src/native/offline'
+import { totalOffset } from '../../web/src/daily/hijri'
 import { widgetIftar } from '../../web/src/native/widget-iftar'
+import { eidsOf } from '../../web/src/occasions/eid-rule'
 import { fastingDays } from '../../web/src/native/widget-more'
 import * as store from '../../web/src/v2/daily/store'
 
@@ -47,10 +49,12 @@ async function open(t: number) {
   await new Promise((r) => setTimeout(r, 20)) // what came is kept a turn later
   const s = store.lastServerHijri()
   type Row = { date: string; name?: string; status?: string; fast?: boolean; wait?: boolean }
+  // (as widget-data.ts: the calendar's offset, and what is known of the Eids by a person of the Kingdom)
+  const [offset, eids] = [totalOffset(0, s.offset), eidsOf(s, ['Asia/Riyadh'])]
   return {
     read: s.at,
-    home: fastingDays(days as never, s.offset, 'ar', s.at) as unknown as Row[],
-    iftar: (widgetIftar(days as never, s.offset, NO_FASTS as never, 'ar', s as never) as unknown as { days: Row[] }).days,
+    home: fastingDays(days as never, offset, 'ar', s.at, undefined, eids) as unknown as Row[],
+    iftar: (widgetIftar(days as never, offset, NO_FASTS as never, 'ar', { ...s, eids } as never) as unknown as { days: Row[] }).days,
   }
 }
 const day = (rows: { date: string }[], date: string) => rows.find((r) => r.date === date)
