@@ -10,11 +10,15 @@ export const TP_FRAMES: Record<string, InkAxes> = {
   '.tp-hs': 'both',
   '.tp-rn': 'both',
   '.tp-rf > span': 'y',
+  // and the other hours of its row as it, or they stand under it by the tail of «م» (2.75 points)
+  '.tp-table td[data-k]:not(.tp-rf)': 'y',
   '.tp-seg button': 'both',
   '.tp-arrow': 'both',
   '.tp-ic': 'both',
   '.tp-btn': 'both',
 }
 
-/** The same frames as one selector, for the e2e's measure. */
-export const TP_FRAME_SELECTOR = Object.keys(TP_FRAMES).join(', ')
+/** The frames centred both ways as one selector, for the e2e's measure (which reads both). */
+export const TP_FRAME_SELECTOR = Object.keys(TP_FRAMES)
+  .filter((k) => TP_FRAMES[k] === 'both')
+  .join(', ')
