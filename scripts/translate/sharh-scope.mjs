@@ -25,7 +25,7 @@
 // never in scope. Only an accepted hadith (CLAUDE.md §3.10): class sahih or hasan, or «accepted» (HadeethEnc's class
 // for «إسناده صحيح/حسن», which §3.10 names); never weak, mawdu or mixed (hadith_weak.jsonl is not read), and never a
 // mawquf (a Companion's saying: listed apart, for Talal). Fields: `sharh` when the Arabic row has an explanation,
-// `benefits` when it has hints.
+// `benefits` when it has hints and they are shown (shared/incomplete-hadiths.json `benefits_hidden`: never translated).
 import fs from 'node:fs'
 import path from 'node:path'
 import readline from 'node:readline'
@@ -38,6 +38,8 @@ const nonEmpty = (v) => typeof v === 'string' && v.trim() !== '' && v !== 'None'
 const nonEmptyList = (v) => Array.isArray(v) && v.some((x) => nonEmpty(x))
 
 export const HADITH_FILE = 'data/processed/hadith.jsonl'
+/** The hadiths whose benefits the app hides (24 Dec 2026, 65405): read here as having none. */
+const BENEFITS_HIDDEN = new Set(readJson('shared/incomplete-hadiths.json').benefits_hidden.map((x) => x.id))
 /** The classes explained (§3.10): sahih and hasan, and «accepted» (إسناده صحيح/حسن). */
 export const CLASSES = new Set(['sahih', 'hasan', 'accepted'])
 /** The set names, in the order the table prints them. */
@@ -65,7 +67,7 @@ export async function hadithRows() {
     if (!l.trim()) continue
     const r = JSON.parse(l)
     const id = String(r.id)
-    if (r.lang === 'ar') ar.set(id, r)
+    if (r.lang === 'ar') ar.set(id, BENEFITS_HIDDEN.has(id) ? { ...r, hints: [] } : r)
     else {
       if (!tr.has(r.lang)) tr.set(r.lang, new Map())
       tr.get(r.lang).set(id, { text: nonEmpty(r.hadeeth), explanation: nonEmpty(r.explanation), hints: nonEmptyList(r.hints) })
