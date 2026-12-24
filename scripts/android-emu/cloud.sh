@@ -215,11 +215,11 @@ Y
 tapped() {
   log "== $1"; plan "$3"; asleep; sleep "$4"; awake; sh_ cmd statusbar expand-notifications; sleep 4; pic "tap-shade-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"
   press "$5" || { verdict 1 "$1: the notification is there"; return; }
-  sleep 3; node "$HERE/page.mjs" at "$2" "$1" || BAD=1; pic "tap-page-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"; quiet_
+  sleep 3; timeout 300 node "$HERE/page.mjs" at "$2" "$1" || BAD=1; pic "tap-page-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"; quiet_
 }
 tap() {
   tone; phone && inst "$APK" || return 1
-  node "$HERE/page.mjs" seed || true
+  timeout 300 node "$HERE/page.mjs" seed || true
   sh_ settings put global auto_time 0; sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
   sh_ date -u 021514002027.00 > /dev/null; sleep 3; log "the phone's day: $(sh_ date | tr -d '\r') (8 Ramadan 1448 on the calendar)"
   tapped "Ramadan, the Maghrib's adhan" /today/ramadan 50:0:60:maghrib 68 T50
@@ -234,7 +234,7 @@ tap() {
 
 back() {
   phone && inst "$APK" || return 1
-  node "$HERE/page.mjs" back || BAD=1
+  timeout 3000 node "$HERE/page.mjs" back || { [ $? = 124 ] && log "FAIL the back round: not done in 50 minutes, stopped after the line above"; BAD=1; }
 }
 
 case "${1:-}" in build | back | exact | audio | tap) ;; *) echo "cloud.sh build | back | exact | audio | tap" >&2; exit 2 ;; esac

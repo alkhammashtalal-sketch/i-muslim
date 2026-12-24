@@ -18,7 +18,7 @@ const adb = (...a) => execFileSync(ADB, a, { encoding: 'utf8', maxBuffer: 256e6,
 const sh = (c) => adb('shell', c)
 const quiet = (f, or = '') => { try { return f() } catch { return or } }
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
-const shot = (name) => fs.writeFileSync(path.join(OUT, `${name}.png`), execFileSync(ADB, ['exec-out', 'screencap', '-p'], { maxBuffer: 256e6 }))
+const shot = (name) => fs.writeFileSync(path.join(OUT, `${name}.png`), execFileSync(ADB, ['exec-out', 'screencap', '-p'], { maxBuffer: 256e6, timeout: 60_000 }))
 const pid = () => quiet(() => sh(`pidof ${ID}`)).split(' ')[0]
 /** Is the app in front, by the system's own word? */
 const front = () => /(?:topResumedActivity|mResumedActivity)[^\n]*com\.alkhammashtalal\.imuslim/.test(sh('dumpsys activity activities'))
@@ -27,17 +27,18 @@ const front = () => /(?:topResumedActivity|mResumedActivity)[^\n]*com\.alkhammas
 let ws = null
 let n = 0
 const waiting = new Map()
+/** Every wait here has its own end: a port that takes the connection and never answers would hold the round for hours. */
 async function attach() {
   quiet(() => ws?.close())
-  for (let i = 0; i < 80; i++, await sleep(500)) {
+  for (const end = Date.now() + 90_000; Date.now() < end; await sleep(500)) {
     const p = pid()
     if (!p) continue
     quiet(() => adb('forward', 'tcp:9223', `localabstract:webview_devtools_remote_${p}`))
-    const list = await fetch('http://127.0.0.1:9223/json').then((r) => r.json()).catch(() => [])
+    const list = await fetch('http://127.0.0.1:9223/json', { signal: AbortSignal.timeout(5000) }).then((r) => r.json()).catch(() => [])
     const t = list.find((x) => x.type === 'page' && x.webSocketDebuggerUrl)
     if (!t) continue
     ws = new WebSocket(t.webSocketDebuggerUrl)
-    const open = await new Promise((r) => ((ws.onopen = () => r(true)), (ws.onerror = () => r(false))))
+    const open = await Promise.race([new Promise((r) => ((ws.onopen = () => r(true)), (ws.onerror = () => r(false)))), sleep(5000).then(() => false)])
     if (!open) continue
     ws.onmessage = (m) => {
       const d = JSON.parse(m.data)
