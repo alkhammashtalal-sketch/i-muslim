@@ -947,3 +947,82 @@
 .tp-fatwa .dt-card h3 {
   color: var(--tp-lapis);
 }
+
+/* ── A season's page, and an Eid's (OccasionPremium.tsx): the page's own hadith block (daily/ToolParts.tsx, tools.css) laid in one of
+ * these cards, with no box of its own in it ── */
+.op {
+  --text: var(--tp-ink);
+  --muted: var(--tp-muted);
+  --gold-dark: var(--tp-gold-d);
+}
+.op-by {
+  margin-top: 0;
+}
+.op-card {
+  padding: 18px 18px 8px;
+}
+.op-card .occ-hadith .tool-title {
+  margin: 0 0 6px;
+  font-family: var(--font-text);
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.7;
+  color: var(--tp-lapis);
+}
+.op-card .tool-text {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+}
+.op-card .tool-text mark {
+  background: rgba(201, 162, 74, 0.22);
+}
+/* the grade and the takhrij as one quiet line, the source another under it */
+.op-card .tool-meta,
+.op-card .tool-src-tr {
+  gap: 0 6px;
+  margin: 10px 0 0;
+}
+.op-card .tool-badge,
+.op-card .tool-badge-tr {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--tp-gold-d);
+}
+.op-card .tool-source {
+  min-height: 44px;
+  margin-top: -4px;
+}
+.op-card .tool-source b {
+  font-weight: 500;
+  color: var(--tp-muted);
+}
+/* «شارك كبطاقة»: a line to tap, no button */
+.op-card .cd-make-row {
+  justify-content: flex-start;
+  margin: -6px 0 0;
+}
+.op-card .cd-make {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: var(--tp-lapis);
+  text-decoration: underline;
+  text-decoration-color: rgba(201, 162, 74, 0.8);
+  text-underline-offset: 5px;
+}
+.op-card .cd-make svg {
+  display: none;
+}
+/* what stands in a card while its hadith comes, or where it could not: in the card itself too */
+.op-card .tool-card {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
