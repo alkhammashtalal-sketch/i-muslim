@@ -393,7 +393,7 @@
   cursor: pointer;
 }
 .cl-link span {
-  border-bottom: 1px solid var(--hair);
+  border-bottom: 1px solid var(--edge);
 }
 .cl-link svg {
   flex: none;
@@ -532,7 +532,7 @@
   font-size: 0.875rem;
   font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: var(--hair);
+  text-decoration-color: var(--edge);
   text-underline-offset: 5px;
   color: var(--text);
 }

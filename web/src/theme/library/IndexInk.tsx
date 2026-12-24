@@ -1,7 +1,8 @@
 // The Quran's index in «حبر» (all-pages-1224/screens/library.png), drawn from the index's own state (quran/QuranIndex.tsx):
 //   1 «أكمل القراءة» first on the page where there is a place to go on from (all-pages-1224.md §5), then the ward's reminder;
 //   2 the reader's four, each in the eight-pointed star; «دروس التجويد»;
-//   3 the search, and «السور | الأجزاء والأرباع»;
+//   3 the search, and «السور | الأجزاء والأرباع» as two words over a hairline, the gold line under the one shown: with the page's
+//     own switch and the search over them, a pill would be the third in a row;
 //   4 the suras, each number in its star, the name in the display face, its ayat at the row's end; or the thirty juz with their
 //     quarters (v2/reading/JuzIndex.tsx, dressed by library-ink.css); and what each of them says while it comes, when it cannot,
 //     and when the search finds nothing.
@@ -22,7 +23,7 @@ import { juzOf, pageOf } from '../../v2/reading/meta'
 import { IcTextSize } from '../../v2/reading/ReaderDisplay'
 import { useReadingStrings } from '../../v2/reading/ui'
 import { WardReminderLine } from '../../v2/reading/Ward'
-import { InkList, InkRow, InkSearch, InkSegments, InkStar, InkSub } from '../kit'
+import { InkList, InkRow, InkSearch, InkStar, InkSub, InkTabList } from '../kit'
 import { countSepOf } from '../../i18n/digits'
 
 /** The star of the boards: 54 for an icon, 42 for a sura's number. */
@@ -123,7 +124,7 @@ function Index({ v }: { v: QuranIndexView }) {
       >
         <InkSearch label={t.suraSearchLabel} value={v.q} onChange={v.setQ} placeholder={v.by === 'juz' ? r.searchSuraJuz : t.suraSearchPlaceholder} enterKeyHint="go" testId="lbi-q" />
       </form>
-      <InkSegments
+      <InkTabList
         label={t.quranIndexTitle}
         value={v.by}
         onChange={v.setBy}

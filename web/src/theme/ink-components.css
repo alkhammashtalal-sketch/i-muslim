@@ -114,7 +114,7 @@ body > .ink-light {
   top: 8px;
   height: 28px;
   border-radius: 14px;
-  border: 1px solid var(--edge);
+  border: 1px solid var(--off);
   background: transparent;
 }
 :root[data-style='ink']:not([data-ink-home]) .switch::after {
@@ -151,7 +151,7 @@ body > .ink-light {
 :root[data-style='ink']:not([data-ink-home]) .segmented button[aria-checked='true'] {
   background: var(--surface);
   color: var(--text);
-  box-shadow: inset 0 0 0 1px var(--hair);
+  box-shadow: none;
   font-weight: 500;
 }
 

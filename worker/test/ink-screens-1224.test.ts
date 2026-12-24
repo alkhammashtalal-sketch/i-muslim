@@ -627,14 +627,20 @@ describe('5. the style sheets', () => {
     }
   })
   it('every ring round a control is drawn in --edge; the hairline rings that stay are round what is not pressed', () => {
-    // (the chosen part of a switch stands inside its field's own edge)
-    const still = [".ik-seg button[aria-pressed='true']", '.ik-seg > a[aria-current]', "button[aria-checked='true']", "button[aria-selected='true']", '.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.ni-dots i', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
+    // (the chosen part of a split switch has no ring of its own inside its field's edge: the second list, item 7; the days still to
+    // come in «المسلم الجديد» are in --edge too, its item 9)
+    const still = ['.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
     const all = [...new Set([...SHEETS, 'web/src/theme/ink-components.css', ...['ward/ward', 'goals/goals', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)])]
     const bad: string[] = []
     for (const f of all)
       for (const { sel, decl } of rules(read(f)))
         for (const [, v] of decl) if (/inset 0 0 0 1px var\(--hair\)|^1px solid var\(--hair\)$/.test(v) && !decl.some(([k]) => /^border-(top|bottom|block|inline)/.test(k)) && !still.some((x) => sel.includes(x))) bad.push(`${f} ${sel}`)
     expect(bad).toEqual([])
+  })
+  it('what is off is in the quiet grey alone: the switches and the bell; what is on, and every other edge, is not (the second list, item 6)', () => {
+    const off = [...SHEETS, 'web/src/theme/ink-components.css', ...['goals/goals', 'ward/ward', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)]
+    const uses = [...new Set(off)].flatMap((f) => rules(read(f)).filter(({ decl }) => decl.some(([, v]) => v.includes('var(--off)'))).map(({ sel }) => sel.replace(":root[data-style='ink']:not([data-ink-home]) ", '')))
+    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.switch::before', '.ti-bell'])
   })
   // item 11: one time stood four times on the times' screen; the last line keeps its first words, a sentence in every language
   it('«وقت الظهر قائم» is what stands before the dash, in every language, with the prayer and no time', () => {

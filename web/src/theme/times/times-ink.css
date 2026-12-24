@@ -212,7 +212,7 @@
 }
 .ti-bell {
   margin-inline-end: -8px;
-  color: var(--edge);
+  color: var(--off);
 }
 .ti-ic.is-on {
   color: var(--text);

@@ -356,7 +356,7 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     expect(map['--font-display']).toBe("'Markazi Text', var(--font-ui)")
     // every name it sets is one tokens.css already has, or one of «حبر»'s own
     const base = new Set([...read('web/src/styles/tokens.css').matchAll(/(--[a-z0-9-]+):/g)].map((m) => m[1]))
-    const own = new Set(['--raised', '--hair', '--edge', '--surface', '--gold-glow', '--sky-low', '--font-display'])
+    const own = new Set(['--raised', '--hair', '--edge', '--off', '--surface', '--gold-glow', '--sky-low', '--font-display'])
     for (const [, d] of TOK) for (const k of Object.keys(d)) if (k.startsWith('--')) expect(base.has(k) || own.has(k), k).toBe(true)
   })
   it('4. the time’s light: a warm glow by phase by day, the night’s gradients, and no star', () => {
@@ -475,12 +475,14 @@ describe('6. contrast in both variants: text ≥ 4.5:1, icons ≥ 3:1 (WCAG)', (
           results.push(`${name} icon ${t} on ${g}: ${r.toFixed(2)}`)
           if (r < 3) low.push(`${name}: ${t} on ${g} ${r.toFixed(2)}:1`)
         }
-      // a control's edge and the bell that is off (the council of 24 Dec 2026, item 7), on every ground
-      for (const [g, rgb] of Object.entries(grounds)) {
-        const r = ratio(parse(v['--edge']), rgb)
-        results.push(`${name} edge on ${g}: ${r.toFixed(2)}`)
-        if (r < 3) low.push(`${name}: --edge on ${g} ${r.toFixed(2)}:1`)
-      }
+      // a control's edge (the council of 24 Dec 2026, item 7), and what is off, a switch or a bell, in its quiet grey (the
+      // second list, item 6), on every ground
+      for (const t of ['--edge', '--off'])
+        for (const [g, rgb] of Object.entries(grounds)) {
+          const r = ratio(parse(v[t]), rgb)
+          results.push(`${name} ${t} on ${g}: ${r.toFixed(2)}`)
+          if (r < 3) low.push(`${name}: ${t} on ${g} ${r.toFixed(2)}:1`)
+        }
       // the one mark (a hairline, an arc, a point) stands on the ground or the raised layer, never on a tint
       for (const t of ['--gold', ...(v['--gold-glow'] ? ['--gold-glow'] : [])])
         for (const g of ['ground', 'raised'] as const) {

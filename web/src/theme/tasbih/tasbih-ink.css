@@ -381,7 +381,6 @@
 }
 .sb .tool-seg button[aria-selected='true'] {
   background: var(--surface);
-  box-shadow: inset 0 0 0 1px var(--hair);
   font-weight: 600;
 }
 .sb .tool-btn {

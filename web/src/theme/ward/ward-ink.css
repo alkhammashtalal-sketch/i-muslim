@@ -276,7 +276,7 @@
 }
 .wi-src span {
   text-decoration: underline;
-  text-decoration-color: var(--hair);
+  text-decoration-color: var(--edge);
   text-underline-offset: 4px;
 }
 .wi-words {

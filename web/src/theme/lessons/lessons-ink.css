@@ -448,7 +448,7 @@
 }
 .li #main .lsn .src a {
   color: var(--muted);
-  text-decoration-color: var(--hair);
+  text-decoration-color: var(--edge);
   text-underline-offset: 4px;
 }
 .li #main .lsn .grade,
@@ -804,9 +804,9 @@
 .li #main .lsn .pm-mode-btn.on::before {
   content: '';
   position: absolute;
-  inset: 2px;
-  border: 1px solid var(--hair);
-  border-radius: 19px;
+  inset: 3px;
+  border: 0;
+  border-radius: 18px;
   background: var(--surface);
   pointer-events: none;
 }

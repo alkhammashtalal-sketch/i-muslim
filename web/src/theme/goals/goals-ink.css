@@ -365,7 +365,7 @@
   font-weight: 500;
 }
 .gi .wd-switch::before {
-  border: 1px solid var(--edge);
+  border: 1px solid var(--off);
   background: transparent;
 }
 .gi .wd-switch::after {

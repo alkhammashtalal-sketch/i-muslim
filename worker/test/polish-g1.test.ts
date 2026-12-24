@@ -113,13 +113,19 @@ describe('1 · the bar covers no text', () => {
     // the bar floats 22 px over the edge (v2-shell.css), which this counts
     expect(read('web/src/styles/v2-shell.css')).toMatch(/bottom: calc\(22px \+ env\(safe-area-inset-bottom\)\)/)
   })
-  it('the fade: fixed under the bar (z 19 < the bar’s 20), opaque 44 px over the bar, gone with the bar', () => {
+  it('the fade: fixed under the bar (z 19 < the bar’s 20), opaque 16 px over the bar (44 on the home, as it was), gone with the bar', () => {
     const fade = rules(CSS).find(([s]) => s === `${P} .polish-fade`)![1]
     expect(fade).toMatch(/position: fixed/)
     expect(fade).toMatch(/z-index: 19/)
     expect(fade).toMatch(/pointer-events: none/)
-    expect(fade).toMatch(/height: calc\(var\(--pg1-bar, 60px\) \+ 22px \+ 44px/)
-    expect(fade).toMatch(/linear-gradient\(to bottom, rgba\(246, 244, 239, 0\), var\(--bg\) 44px\)/)
+    // 16, not 44, on every page but the home: names at rest over the bar were washed out (the council of 24 Dec 2026, second
+    // list, item 10); the home's own look is locked
+    expect(fade).toMatch(/height: calc\(var\(--pg1-bar, 60px\) \+ 22px \+ 16px/)
+    expect(fade).toMatch(/linear-gradient\(to bottom, rgba\(246, 244, 239, 0\), var\(--bg\) 16px\)/)
+    const home = rules(CSS).find(([s]) => s === `${P} .polish-fade.at-home`)![1]
+    expect(home).toMatch(/height: calc\(var\(--pg1-bar, 60px\) \+ 22px \+ 44px/)
+    expect(home).toMatch(/linear-gradient\(to bottom, rgba\(246, 244, 239, 0\), var\(--bg\) 44px\)/)
+    expect(read('web/src/v2/polish/start.ts')).toContain("fade.classList.toggle('at-home', !!document.querySelector('.v2-home, .mh-page'))")
     expect(fade).toMatch(/transition: opacity 200ms/)
     expect(read('web/src/styles/v2-shell.css')).toMatch(/\.column > \.v2-nav \{\s*position: fixed;\s*z-index: 20;/)
     expect(CSS).toMatch(/\.polish-fade\.is-hidden \{\s*opacity: 0;/)
