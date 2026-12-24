@@ -229,7 +229,7 @@ const FRAG = /* glsl */ `
 precision highp float;
 varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO; varying float vD;
 uniform vec3 uLit, uCloth, uShade, uFold, uSkin, uSkinShade, uHair, uInk, uStone, uStoneShade;
-uniform sampler2D uNoise; uniform float opacity, uIn, uIhram;
+uniform sampler2D uNoise; uniform float opacity, uIn, uPer, uIhram;
 // a fold: soft on one side, closed on the other, between two places along the cloth
 float fold(float a, float q, float at, float w, float lean, float q0, float q1) {
   float x = a - at - lean * (1.0 - q);
@@ -345,9 +345,13 @@ void main() {
   } else if (kind > 8.5) {
     line = max(line, smoothstep(9.3, 9.37, kind) * 0.7 * step(vA.w, 1.5)); // the sheet's lower edge
   }
-  // where a part turns away from us, its edge: so many of the screen's points from it, as far as the turning tells
+  // where a part turns away from us, its edge: as wide a line on the screen whatever the part's own roundness (metres);
+  // on the robe, where a broad fold lies nearly flat to the view, none
   float c = dot(N, V), turn = length(vec2(dFdx(c), dFdy(c)));
-  float inner = (1.0 - smoothstep(uIn - 0.55, uIn + 0.55, 0.5 * max(c, 0.0) / max(turn, 1e-4))) * step(vA.w, 1.5) * step(0.0, c) * (1.0 - smoothstep(0.3, 0.46, c));
+  float round_ = kind < 0.5 || kind > 8.5 ? 0.15 : kind < 2.5 ? 0.056 : kind < 3.5 ? 0.1 : kind < 6.5 ? 0.03 : 0.09;
+  float e = 1.0 - clamp(uIn / (round_ * uPer), 0.0, 0.14), c0 = sqrt(1.0 - e * e);
+  float inner = (1.0 - smoothstep(c0 * 0.72, c0 * 1.25, c)) * step(vA.w, 1.5) * step(0.0, c);
+  if (round_ > 0.12 || kind > 7.5) inner *= 1.0 - smoothstep(uIn * 1.6, uIn * 4.0, 0.5 * max(c, 0.0) / max(turn, 1e-4));
   // and where an arm lies against the body, from under the shoulder down
   if (kind < 0.5) inner = max(inner, (1.0 - smoothstep(0.0, max(uIn * 1.3 * fwidth(vD), 0.001), abs(vD - 0.001))) * 0.8);
   // none where a sleeve grows from the shoulder
@@ -469,9 +473,10 @@ export function inkFigure(fig, opts = {}) {
   const cloth = new Sheets(), skin = new Sheets()
 
   // ---- the surfaces ----
+  const ROUND = 56 // points round the robe
   const ROWS = ihram ? wrapRows() : thobeRows()
-  const robe = cloth.grid(ROWS.length, 48, ihram ? KIND.wrap : KIND.robe)
-  const sleeves = ihram ? [] : [KIND.sleeveR, KIND.sleeveL].map((k) => cloth.grid(SLEEVE_ROWS.length + 5, 24, k))
+  const robe = cloth.grid(ROWS.length, ROUND, ihram ? KIND.wrap : KIND.robe)
+  const sleeves = ihram ? [] : [KIND.sleeveR, KIND.sleeveL].map((k) => cloth.grid(SLEEVE_ROWS.length + 5, 32, k))
   const sheet = ihram ? cloth.grid(34, 60, KIND.sheet) : null
   const neck = skin.grid(9, 20, KIND.skin)
   const arms = [KIND.armR, KIND.armL].map((k) => skin.grid(24, 16, k))
@@ -481,7 +486,7 @@ export function inkFigure(fig, opts = {}) {
   cloth.build()
   skin.build()
   for (let r = 0; r < ROWS.length; r++)
-    for (let k = 0; k <= 48; k++) {
+    for (let k = 0; k <= ROUND; k++) {
       const v = (robe.off + r * robe.w + k) * 4
       cloth.aux[v + 1] = ROWS[r][0]
       cloth.aux[v + 3] = ROWS[r][3]
@@ -564,7 +569,7 @@ export function inkFigure(fig, opts = {}) {
     uCloth: { value: hex(look.cloth) }, uShade: { value: hex(look.clothShade) }, uFold: { value: hex(look.clothFold) },
     uSkin: { value: hex(look.skin) }, uSkinShade: { value: hex(look.skinShade) }, uHair: { value: hex(look.hair) }, uInk: { value: hex(look.ink) },
     uStone: { value: hex(look.stone) }, uStoneShade: { value: hex(look.stoneShade) },
-    uNoise: { value: noise() }, uIhram: { value: ihram ? 1 : 0 }, uIn: { value: 1 },
+    uNoise: { value: noise() }, uIhram: { value: ihram ? 1 : 0 }, uIn: { value: 1 }, uPer: { value: 100 },
     uA: { value: Array.from({ length: 8 }, () => new THREE.Vector4(0, -9, 0, 0.01)) },
     uB: { value: Array.from({ length: 8 }, () => new THREE.Vector4(0, -9, 0, 0.01)) },
     uG: { value: [0, 0, 1, 1, 2, 2, 3, 0] },
@@ -576,7 +581,7 @@ export function inkFigure(fig, opts = {}) {
   }
   const clothM = wash(), headM = wash({ HEADMAP: '' })
   // the line round him in two: itself, then a paler edge outside it, as ink in paper
-  const lineM = [0.86, 0.36].map((opacity) => {
+  const lineM = [0.85, 0.3].map((opacity) => {
     const m = new THREE.ShaderMaterial({ vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, toneMapped: false, side: THREE.DoubleSide, transparent: true, depthTest: false, depthWrite: false,
       stencilWrite: true, stencilFunc: THREE.EqualStencilFunc, stencilRef: 0, stencilZPass: THREE.IncrementStencilOp,
       uniforms: { uInk: U.uInk, uRes: { value: new THREE.Vector2(1, 1) }, uW: { value: 1 }, opacity: { value: opacity } } })
@@ -591,7 +596,7 @@ export function inkFigure(fig, opts = {}) {
     const perM = (camera.projectionMatrix.elements[5] * res.y) / 2 / d // the screen's own points for a metre
     const dpr = renderer.getPixelRatio()
     m.uniforms.uRes.value.copy(res)
-    m.uniforms.uW.value = (clamp(0.2 + 0.0036 * (perM / dpr), 0.42, 1) + more) * dpr
+    m.uniforms.uW.value = (clamp(0.17 + 0.0036 * (perM / dpr), 0.38, 0.95) + more) * dpr
     m.uniforms.opacity.value = m.opacity
     m.uniformsNeedUpdate = true
   }
@@ -603,7 +608,8 @@ export function inkFigure(fig, opts = {}) {
     if (m.uniforms.uIn) {
       renderer.getDrawingBufferSize(res)
       const d = Math.max(0.05, -tmp.copy(at).applyMatrix4(camera.matrixWorldInverse).z), dpr = renderer.getPixelRatio()
-      U.uIn.value = clamp(0.3 + 0.0026 * ((camera.projectionMatrix.elements[5] * res.y) / 2 / d / dpr), 0.42, 0.9) * dpr
+      U.uPer.value = (camera.projectionMatrix.elements[5] * res.y) / 2 / d
+      U.uIn.value = clamp(0.3 + 0.0026 * (U.uPer.value / dpr), 0.42, 0.9) * dpr
     }
     m.uniforms.opacity.value = m.opacity
     m.uniformsNeedUpdate = true
