@@ -1931,6 +1931,12 @@
   "appliesTo": "暦、ラマダーン、スフールのアラーム、ウィジェットに適用されます。",
   "globalNote": "最高裁判所の発表後の全体の調整を含む：{n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "イフタール",
+  "desc": "斎戒の日のイフタールまでの残り時間。",
+  "at": "イフタール {time}",
+  "next": "次の斎戒"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "ウドゥー",
   "quran": "クルアーン",

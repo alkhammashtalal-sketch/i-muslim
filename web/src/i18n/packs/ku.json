@@ -1944,6 +1944,12 @@
   "appliesTo": "بۆ ڕۆژژمێر و ڕەمەزان و ئاگادارکەرەوەی پارشێو و ویجێتەکان جێبەجێ دەبێت.",
   "globalNote": "لەگەڵ ڕێکخستنی گشتی دوای ڕاگەیاندنی دادگای باڵا: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "بەربانگ",
+  "desc": "کاتی ماوە تا بەربانگ لە ڕۆژانی ڕۆژوودا.",
+  "at": "بەربانگ {time}",
+  "next": "ڕۆژووی داهاتوو"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "دەستنوێژ",
   "quran": "قورئان",

@@ -1997,6 +1997,12 @@
   "appliesTo": "Inatumika kwa kalenda, Ramadhani, kengele ya daku na wijeti.",
   "globalNote": "Pamoja na marekebisho ya jumla baada ya tangazo la Mahakama Kuu: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Futari",
+  "desc": "Muda uliobaki hadi futari siku za funga.",
+  "at": "Futari saa {time}",
+  "next": "Funga inayofuata"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Udhu",
   "quran": "Qur'ani",

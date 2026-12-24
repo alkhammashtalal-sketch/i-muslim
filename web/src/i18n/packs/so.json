@@ -1990,6 +1990,12 @@
   "appliesTo": "Wuxuu khuseeyaa jadwalka, Ramadaanka, saacadda suxuurka iyo widget-yada.",
   "globalNote": "Oo ay weheliso hagaajin guud ka dib ku dhawaaqista Maxkamadda Sare: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Afurka",
+  "desc": "Waqtiga u haray afurka maalmaha soonka.",
+  "at": "Afurka {time}",
+  "next": "Soonka xiga"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Weysada",
   "quran": "Quraanka",

@@ -60,7 +60,8 @@
    "web/src/v2/reading/strings.ts#READING/filterLabel",
    "web/src/v2/reading/strings.ts#READING/hizbN",
    "web/src/v2/sources/strings.ts#SOURCES_UI/langValue",
-   "web/src/verify/strings.ts#VERIFY/ours"
+   "web/src/verify/strings.ts#VERIFY/ours",
+   "web/src/native/widget-iftar.ts#IFTAR_WIDGET/name"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -1988,6 +1989,12 @@
   "todayAfter": "Danas nakon podešavanja: {date}",
   "appliesTo": "Primjenjuje se na kalendar, ramazan, alarm za sehur i widgete.",
   "globalNote": "Uz opće podešavanje nakon objave Vrhovnog suda: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Iftar",
+  "desc": "Preostalo vrijeme do iftara u danima posta.",
+  "at": "Iftar u {time}",
+  "next": "Sljedeći post"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Abdest",

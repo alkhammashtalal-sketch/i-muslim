@@ -139,8 +139,10 @@ describe('the black adhkar widget (add279 §1): the Swift compiled on the Mac', 
     if (!canSwift) return
     fs.mkdirSync(path.join(dir, 'src'))
     for (const f of ['AdhkarNav.swift', 'WidgetData.swift']) fs.copyFileSync(path.join(ROOT, W, f), path.join(dir, 'src', f))
+    // the iftar's days in the widgets' file are the plan's own type (Shared/PrayerPlan.swift IftarPlan, Ramadan 1.4.0)
+    fs.copyFileSync(path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift'), path.join(dir, 'src', 'PrayerPlan.swift'))
     fs.writeFileSync(path.join(dir, 'src/main.swift'), MAIN)
-    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, ...['main.swift', 'AdhkarNav.swift', 'WidgetData.swift'].map((f) => path.join(dir, 'src', f))], { stdio: 'pipe' })
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, ...['main.swift', 'AdhkarNav.swift', 'WidgetData.swift', 'PrayerPlan.swift'].map((f) => path.join(dir, 'src', f))], { stdio: 'pipe' })
   }, 240_000)
 
   it.runIf(canSwift)('the app’s file decodes with every section (Arabic and English); a 1.3 file with no 1.3.1 block decodes too', async () => {

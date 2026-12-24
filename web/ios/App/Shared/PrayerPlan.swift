@@ -1,5 +1,53 @@
 import Foundation
 
+/// «العدّ إلى الإفطار» (Ramadan 1.4.0; relay/w1/0072-review-queue/r140/spec.md §3) in the widgets, on the Lock Screen and on
+/// the watch: from the Fajr to the Maghrib of a fasting day the time left, on any other moment the next fasting day.
+/// The days, their two times and every word are the app's (web/src/native/widget-iftar.ts); only «which of them now» is
+/// decided here, the same for the iPhone and the watch.
+enum IftarPlan {
+    struct Day: Codable, Equatable {
+        var date: String
+        var from: Double            // ms: its Fajr
+        var to: Double              // ms: its Maghrib
+        var at: String              // «الإفطار ٥:٤٣ م»
+        var day: String             // «الاثنين ٨ فبراير»
+        var weekday: String         // «الاثنين», in the small circles
+        var fast: Bool              // the count runs on it; else it is only named as the next one
+        var wait: Bool? = nil       // the moon decides it and its announcement was not read yet: neither
+        var url: String             // the Ramadan page, or the fasting calendar
+    }
+    struct Block: Codable {
+        var title: String           // «يبقى على الإفطار»
+        var next: String            // «الصيام القادم»
+        var days: [Day]
+    }
+    enum State: Equatable {
+        case counting(Day)
+        case next(Day)
+        case none                   // nothing in the days the app wrote (they are behind us), or a day that waits: open the app
+    }
+
+    static func state(_ b: Block?, now: Double) -> State {
+        guard let b = b else { return .none }
+        if let d = b.days.first(where: { $0.fast && $0.from <= now && now < $0.to }) { return .counting(d) }
+        // the thirtieth day of Ramadan or the Eid, as the sighting says: from the evening before to its Maghrib neither a
+        // fast nor the one after it is named (web/src/native/widget-iftar.ts waits)
+        if let d = b.days.first(where: { ($0.wait == true ? $0.to : $0.from) > now }) { return d.wait == true ? .none : .next(d) }
+        return .none
+    }
+
+    /// When what is shown changes after `now`: the Fajr of each day (the next one moves on, or the count starts) and the
+    /// Maghrib of a counted one or of one that waits, in order, at most `max`.
+    static func moments(_ b: Block?, now: Double, max: Int = 6) -> [Double] {
+        var out = Set<Double>()
+        for d in b?.days ?? [] {
+            if d.from > now { out.insert(d.from) }
+            if (d.fast || d.wait == true) && d.to > now { out.insert(d.to) }
+        }
+        return Array(out.sorted().prefix(max))
+    }
+}
+
 // The plans of «منبّه الفجر» (add-on 0072-add34 §ب6) and «عدّاد الصلاة القادمة» (§ب7), from the times the app already
 // writes for its widgets into the App Group (widgets.json: web/src/native/widget-data.ts, 60 days ahead, every time
 // ready to show in the app's language). Nothing is computed here that the app has not computed: the next of the five

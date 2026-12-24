@@ -12,6 +12,10 @@
 import type { Lang } from '../../../shared/api'
 import { getSuras } from '../quran/api'
 import { fastDayYmd } from '../v2/daily/fasting-model'
+import { lastServerHijri } from '../v2/daily/store'
+import { loadSuhoorPrefs } from './suhoor'
+import type { WidgetDay } from './widget-data'
+import { IFTAR_WIDGET, waits, widgetIftar, type WidgetIftar } from './widget-iftar'
 import { nameOf, statusOf } from '../v2/daily/fasting-line'
 import { fill, num } from '../v2/daily/format'
 import { FAST } from '../v2/daily/strings-fasting'
@@ -67,7 +71,7 @@ export type WidgetMore = {
   /** The widgets' look (add-on 0072-add246 §2.4; Talal's rule: no design is discarded): «السماء» under every look of
    *  «مظهر يومك» but «الأصلي», the widgets' first look («classic») under «الأصلي». */
   look: 'sky' | 'classic'
-  names: Record<MoreKind, { name: string; desc: string }>
+  names: Record<MoreKind | 'iftar', { name: string; desc: string }>
   labels: {
     lastReading: string
     fastingNext: string
@@ -93,6 +97,8 @@ export type WidgetMore = {
   wird: WidgetWird | null
   khatma: WidgetKhatma | null
   fasting: WidgetFastDay[]
+  /** «العدّ إلى الإفطار» (Ramadan 1.4.0; widget-iftar.ts): the fasting days' Fajr and Maghrib, and the next one's day. */
+  iftar: WidgetIftar
   links: WidgetLink[]
   share: { url: string }
   /** The adhkar widget's pages and the categories' order (add-on 0072-add247 §1.4; widget-adhkar.ts). */
@@ -214,19 +220,20 @@ export function khatmaOf(ward: Ward, lang: Lang, sura: (n: number) => string): W
 }
 
 /** The marked days among the widgets' days (their civil dates in the place's zone), as the calendar marks them, with
- *  its words. Pure. */
-export function fastingDays(days: { date: string; start: number }[], offset: number, lang: Lang, limit = 31): WidgetFastDay[] {
+ *  its words. The app may stay closed for weeks, so the first day the moon still decides (widget-iftar.ts waits; `readAt`:
+ *  when the server's calendar was last read) is said to be the calendar's word alone, never «لا يُصام» nor «يُستحب», and
+ *  ends the list: what comes after it is not known yet either. Pure. */
+export function fastingDays(days: { date: string; start: number }[], offset: number, lang: Lang, readAt: number | null, limit = 31): WidgetFastDay[] {
   const s = FAST[lang] ?? FAST.en
   const out: WidgetFastDay[] = []
   for (const d of days.slice(0, limit)) {
     const [y, m, dd] = d.date.split('-').map(Number)
     const f = fastDayYmd({ y, m, d: dd }, offset)
-    if (!f) continue
-    const weekday = new Date(Date.UTC(y, m - 1, dd, 12)).getUTCDay()
-    const name = nameOf(f, weekday)
-    if (!name) continue
-    const st = statusOf(f)
-    out.push({ date: d.date, start: d.start, kind: f.kind ?? 'sighting', name: s.names[name], status: st ? s.status[st] : s.sighting })
+    const waiting = waits({ y, m, d: dd }, offset, readAt)
+    const name = f && nameOf(f, new Date(Date.UTC(y, m - 1, dd, 12)).getUTCDay())
+    const st = f && !waiting ? statusOf(f) : null
+    if (f && name) out.push({ date: d.date, start: d.start, kind: (!waiting && f.kind) || 'sighting', name: s.names[name], status: st ? s.status[st] : s.sighting })
+    if (waiting) break
   }
   return out
 }
@@ -271,7 +278,7 @@ export async function buildMore(
   lang: Lang,
   content: string,
   place: { lat: number; lng: number } | null,
-  days: { date: string; start: number }[],
+  days: Pick<WidgetDay, 'date' | 'start' | 'weekday' | 'gregorianShort' | 'times'>[],
   hijriOffset: number,
 ): Promise<WidgetMore> {
   const m = moreStrings(lang)
@@ -284,10 +291,11 @@ export async function buildMore(
   // The sura names as the card has them (Arabic, from the app's copy); the number when they cannot be read.
   const suras = plan || ward ? await getSuras().catch(() => null) : null
   const sura = (n: number) => `⁨${suras?.find((x) => x.n === n)?.name ?? num(n, lang)}⁩`
+  const iftarWords = IFTAR_WIDGET[lang] ?? IFTAR_WIDGET.en
   return {
     v: 1,
     look: widgetLookOf(storedLook()),
-    names: m.names,
+    names: { ...m.names, iftar: { name: iftarWords.name, desc: iftarWords.desc } },
     labels: {
       lastReading: m.lastReading,
       fastingNext: m.fastingNext,
@@ -310,7 +318,8 @@ export async function buildMore(
     qudsiDays: await qudsiWidgetDays(lang, content, now.getTime()).catch(() => []),
     wird: wirdOf(plan, localDay(now), plan ? duePages(now) : [], ward, lang, sura),
     khatma: khatmaOf(ward, lang, sura),
-    fasting: fastingDays(days, hijriOffset, lang),
+    fasting: fastingDays(days, hijriOffset, lang, lastServerHijri().at),
+    iftar: widgetIftar(days, hijriOffset, loadSuhoorPrefs(), lang, lastServerHijri()),
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
     // add-on 0072-add264: under each dhikr outside Arabic, how to say it and its meaning (the content language's files)

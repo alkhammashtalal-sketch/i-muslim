@@ -1943,6 +1943,12 @@
   "appliesTo": "پر جنترۍ، رمضان، د پېشمني پر الارم او ویجټونو پلي کېږي.",
   "globalNote": "ورسره د سترې محکمې له اعلان وروسته عمومي برابرول: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "روژه ماتی",
+  "desc": "د روژې په ورځو کې روژه ماتي ته پاتې وخت.",
+  "at": "روژه ماتی {time}",
+  "next": "راتلونکې روژه"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "اودس",
   "quran": "قرآن",

@@ -1970,6 +1970,12 @@
   "appliesTo": "Применяется к календарю, Рамадану, будильнику сухура и виджетам.",
   "globalNote": "Вместе с общей поправкой после объявления Верховного суда: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Ифтар",
+  "desc": "Сколько осталось до ифтара в дни поста.",
+  "at": "Ифтар в {time}",
+  "next": "Следующий пост"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Омовение",
   "quran": "Коран",

@@ -1918,6 +1918,12 @@
   "appliesTo": "适用于日历、莱麦丹月、封斋饭闹钟和小组件。",
   "globalNote": "另有最高法院公告后的统一调整：{n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "开斋",
+  "desc": "斋戒日距开斋的倒计时。",
+  "at": "{time} 开斋",
+  "next": "下一个斋戒日"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "小净",
   "quran": "《古兰经》",

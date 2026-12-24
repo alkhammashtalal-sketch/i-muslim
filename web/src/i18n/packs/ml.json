@@ -1951,6 +1951,12 @@
   "appliesTo": "കലണ്ടർ, റമദാൻ, അത്താഴ അലാറം, വിജറ്റുകൾ എന്നിവയ്ക്ക് ബാധകമാണ്.",
   "globalNote": "സുപ്രീം കോടതിയുടെ പ്രഖ്യാപനത്തിന് ശേഷമുള്ള പൊതു ക്രമീകരണത്തോടൊപ്പം: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "നോമ്പുതുറ",
+  "desc": "നോമ്പ് ദിവസങ്ങളിൽ നോമ്പുതുറ വരെ ബാക്കിയുള്ള സമയം.",
+  "at": "നോമ്പുതുറ {time}",
+  "next": "അടുത്ത നോമ്പ്"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "വുദു",
   "quran": "ഖുർആൻ",

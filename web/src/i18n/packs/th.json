@@ -1936,6 +1936,12 @@
   "appliesTo": "มีผลกับปฏิทิน รอมฎอน นาฬิกาปลุกสุหูร และวิดเจ็ต",
   "globalNote": "พร้อมการปรับทั่วไปหลังประกาศของศาลสูงสุด: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "ละศีลอด",
+  "desc": "เวลาที่เหลือจนถึงเวลาละศีลอดในวันถือศีลอด",
+  "at": "ละศีลอด {time}",
+  "next": "การถือศีลอดครั้งถัดไป"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "อาบน้ำ​ละหมาด",
   "quran": "อัลกุรอาน",

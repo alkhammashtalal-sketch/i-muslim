@@ -2054,6 +2054,12 @@
   "appliesTo": "Áp dụng cho lịch, Ramadan, báo thức suhoor và tiện ích.",
   "globalNote": "Cùng điều chỉnh chung sau thông báo của Tòa án Tối cao: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Xả chay",
+  "desc": "Thời gian còn lại đến Iftar trong những ngày nhịn chay.",
+  "at": "Xả chay lúc {time}",
+  "next": "Ngày nhịn chay tiếp theo"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Wudu'",
   "quran": "Kinh Qur'an",

@@ -1967,6 +1967,12 @@
   "appliesTo": "Təqvimə, Ramazana, sahur zəngli saatına və vidcetlərə tətbiq olunur.",
   "globalNote": "Ali Məhkəmənin elanından sonrakı ümumi tənzimləmə ilə birlikdə: {n}"
  },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "İftar",
+  "desc": "Oruc günlərində iftara qalan vaxt.",
+  "at": "İftar {time}",
+  "next": "Növbəti oruc"
+ },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Dəstəmaz",
   "quran": "Quran",

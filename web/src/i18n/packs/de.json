@@ -153,7 +153,8 @@
    "web/src/v2/wird/strings.ts#WIRD/rHayd",
    "web/src/verify/strings.ts#VERIFY/ours",
    "web/src/v2/update/update-strings.ts#UPDATE_TEXT/version",
-   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan"
+   "web/src/v2/polish/mosques/strings-mosques-premium.ts#MOSQUES_PREMIUM_TEXT/stopAdhan",
+   "web/src/native/widget-iftar.ts#IFTAR_WIDGET/name"
   ]
  },
  "web/src/components/about-strings.ts#ABOUT": {
@@ -2070,6 +2071,12 @@
   "todayAfter": "Heute nach der Anpassung: {date}",
   "appliesTo": "Gilt für den Kalender, den Ramadan, den Suhur-Wecker und die Widgets.",
   "globalNote": "Mit einer allgemeinen Anpassung nach der Bekanntgabe des Obersten Gerichts: {n}"
+ },
+ "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
+  "name": "Iftar",
+  "desc": "Die Zeit bis zum Iftar an Fastentagen.",
+  "at": "Iftar um {time}",
+  "next": "Nächstes Fasten"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
   "wuduLesson": "Gebetswaschung",
