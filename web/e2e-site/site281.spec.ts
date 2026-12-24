@@ -279,7 +279,8 @@ test.describe('§4 the app’s screens whole, at their own shape', () => {
     test.setTimeout(180_000)
     const { ctx, page } = await fresh(browser, baseURL, 390, { reduce: true })
     await ready(page, 'ar')
-    const steps = 17
+    const steps = await page.locator('#prog i').count() // 17, and «رمضان» where its picture is
+    expect(steps).toBeGreaterThanOrEqual(17)
     const bad: string[] = []
     for (let k = 0; k < steps; k++) {
       await page.waitForTimeout(250)

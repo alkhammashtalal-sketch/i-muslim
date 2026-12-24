@@ -17,7 +17,10 @@ const AFTER = process.env.AFTER
 const APP = fs.readFileSync(path.join(PUBLIC, 'app.js'), 'utf8')
 const META: Record<string, { h: number; cards?: number[][] }> = JSON.parse(APP.match(/^var META = (.*);$/m)![1])
 const STEP_IDS = [...APP.match(/^var STEPS = \[([\s\S]*?)\n\];/m)![1].matchAll(/\{id:'([a-z]+)'/g)].map((m) => m[1])
-const LANGS: string[] = JSON.parse(fs.readFileSync(path.join(PUBLIC, 'facts.js'), 'utf8').replace(/^[\s\S]*?window\.MUSLIM_FACTS = /, '').replace(/;\s*$/, '')).langs
+const FACTS: { langs: string[]; ramadan: string[] } = JSON.parse(fs.readFileSync(path.join(PUBLIC, 'facts.js'), 'utf8').replace(/^[\s\S]*?window\.MUSLIM_FACTS = /, '').replace(/;\s*$/, ''))
+const LANGS = FACTS.langs
+/** The tour's steps in a language: «رمضان» only where its picture is (app.js stepsHere). */
+const stepsIn = (l: string) => STEP_IDS.filter((id) => id !== 'ramadan' || FACTS.ramadan.includes(l))
 
 /** A slow phone network: each response of this site held back 300 ms and then by its size at 150 KB/s; nothing else. */
 async function slow(ctx: BrowserContext) {
@@ -142,25 +145,26 @@ test.describe('add281 (5 Dec 06:23): no blank picture, no look card without its 
   })
 
   for (const [l, reduce] of [['ar', false], ['ar', true], ['en', true], ['ur', true], ['fr', true]] as const) {
-    test(`the tour’s ${STEP_IDS.length} steps in ${l}${reduce ? ' (reduced motion)' : ''}: every picture on screen loaded, the look step’s cards drawn`, async ({ browser, baseURL }) => {
-      expect(STEP_IDS).toHaveLength(17)
+    const ids = stepsIn(l)
+    test(`the tour’s ${ids.length} steps in ${l}${reduce ? ' (reduced motion)' : ''}: every picture on screen loaded, the look step’s cards drawn`, async ({ browser, baseURL }) => {
+      expect(STEP_IDS).toHaveLength(18)
       const { ctx, page } = await phone(browser, baseURL, reduce)
       await page.goto(l === 'ar' ? '/?lang=ar' : `/${l}/`)
       await expect(page.locator('#pTitle')).not.toBeEmpty({ timeout: 60_000 })
       await page.evaluate(() => document.fonts.ready)
       await toPhone(page)
       const bad: string[] = []
-      for (let i = 0; i < STEP_IDS.length; i++) {
+      for (let i = 0; i < ids.length; i++) {
         if (i) {
           await page.locator('#next').click()
-          await expect.poll(() => layerStep(page), { timeout: 30_000 }).toBe(STEP_IDS[i])
+          await expect.poll(() => layerStep(page), { timeout: 30_000 }).toBe(ids[i])
           await page.waitForTimeout(reduce ? 300 : 900) // the turn of the screen (0.5 s), and the step's own scroll start
         }
         await toPhone(page)
         await page.waitForTimeout(150)
-        for (const b of await blankShown(page)) bad.push(`${STEP_IDS[i]}: ${b}`)
+        for (const b of await blankShown(page)) bad.push(`${ids[i]}: ${b}`)
         const scr = await page.locator('#page .layer').last().getAttribute('data-scr')
-        if (STEP_IDS[i] === 'look') {
+        if (ids[i] === 'look') {
           expect(scr, 'the look step shows a look picture').toMatch(/^[a-z]+-look$/)
           const cards = META[scr!].cards ?? []
           expect(cards.length, `${scr}: card boxes`).toBeGreaterThanOrEqual(6)
@@ -168,9 +172,9 @@ test.describe('add281 (5 Dec 06:23): no blank picture, no look card without its 
           ink.forEach((v, k) => v < 0.01 && bad.push(`look: ${scr} card ${k + 1} blank`))
         }
         if (AFTER && (!reduce || l !== 'ar')) {
-          if (l === 'ar' || STEP_IDS[i] === 'look') {
+          if (l === 'ar' || ids[i] === 'look') {
             fs.mkdirSync(AFTER, { recursive: true })
-            await page.locator('#phone').screenshot({ path: path.join(AFTER, `${l}-${String(i + 1).padStart(2, '0')}-${STEP_IDS[i]}.png`) })
+            await page.locator('#phone').screenshot({ path: path.join(AFTER, `${l}-${String(i + 1).padStart(2, '0')}-${ids[i]}.png`) })
           }
         }
       }
