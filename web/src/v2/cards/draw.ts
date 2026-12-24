@@ -45,7 +45,7 @@ import reemKufiUrl from './fonts/ReemKufi-Regular.ttf?url'
 import bouazziUrl from './fonts/BouazziMaghribi-Regular.ttf?url'
 // The five of r7 register their drawings and sizes (./designs-r7.ts).
 import { BOUAZZI, MP, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
-import { sepOf } from '../daily/arabic-marks'
+import { joinOf } from '../daily/arabic-marks'
 /** For the review's measures (e2e/cards-ill-check.ts): the designs' frames as this module sees them. */
 export { illShape } from './illuminated'
 export { textShape } from './templates'
@@ -374,12 +374,12 @@ const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
 
 /** A separator between the parts of a source line never ends a line: it goes down with the word after it; and a
  *  version («1.7.0») never starts one: it stays with the word before it (decision 75: «موسوعة الأحاديث النبوية المترجمة
- *  ✦» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
+ *  ·» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
 const SEPARATOR = /^[✦·•|]$/
 const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
 /** The words of a store's name never part («App Store», and the Play Store by its name in each language, «بلاي ستور»,
  *  «Play Store», «Gedung Play»…, share-text.ts PLAY_STORE_NAME, add-on 0072-add179 §3: each word goes with the one
- *  before it; the review of decision 75: «✦ App» kept together left «Store» alone on the closing card's next line). */
+ *  before it; the review of decision 75: «· App» kept together left «Store» alone on the closing card's next line). */
 const PAIRS: [RegExp, RegExp][] = [[/^App$/, /^Store\b/]]
 /** Each two words that follow one another in a language's name of the Play Store (read when a text is wrapped, and again
  *  once a pack is loaded, which gives its own). */
@@ -789,7 +789,7 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     if (g) add('lines', g.text, `400 ${ap}px '${g.family}'`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${ap}px ${HAFS}`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
-    const place = p.parts > 1 ? `${b.ref}${sepOf(deck.lang)}${partTag(deck.lang, b.ref, p.part, p.parts)}` : b.ref
+    const place = p.parts > 1 ? joinOf(b.ref, partTag(deck.lang, b.ref, p.part, p.parts)) : b.ref
     if (d.style === 'geometry') add('chip', place, line(place, d.ref * 0.93, 'source', true), px(d.ref * 0.93, 'source') + 20 * s, 'rtl', c.ink, 34 * s)
     else add('ref', place, line(place, d.ref, 'source'), refLh, 'rtl', c.ref, d.refGap * s)
     add('source', d.style === 'paper' ? `— ${b.source}` : b.source, line(b.source, d.ref * 0.9, 'source'), px(d.ref * 0.9, 'source') * 1.5, uiDir, c.ref, 6 * s)
@@ -2373,12 +2373,12 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
 }
 
 /** The closing card in the cartouche: the code on a tile of the gold's own light at the end of the reading, and at its
- *  start the icon, «مسلم ✦ App Store» and the line under it. */
+ *  start the icon, «مسلم · App Store» and the line under it. */
 function drawClosingIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: Pics, i: number) {
   const deck = o.deck
   const b = d.box
   const rtl = deck.dir === 'rtl'
-  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut); in the design's naskh where the frame
+  // «مسلم · App Store» whole, on two lines where one is too narrow (never cut); in the design's naskh where the frame
   // does not hold the words in its decorative face at their legible least (decision 63: «زليج» on the square, in Urdu)
   let sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
   let hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
@@ -2511,7 +2511,7 @@ function between(ctx: CanvasRenderingContext2D, d: Spec, y: number, s: number, d
 // MARK: - A short saying alone on its card, large (add-ons 0072-add180 to 0072-add204)
 // The rounds of Talal's card designs: a saying of the Salaf or a hadith whose section is one card is drawn larger, in
 // lines of even length, over a separator, its by-line on a line of its own and its source on its own lines (the parts
-// of the source line, «الكتاب ✦ المكتبة الشاملة», one under the other, without the star). Only where the card holds it
+// of the source line, the book then «المكتبة الشاملة», one under the other: Block `lines`). Only where the card holds it
 // at its base size already (the layout is unchanged: ./model.ts measures the base sizes), and never under a role's
 // least (add-on 0072-add170). Each design gives its sizes, its inks and its separator (HeroCfg).
 
@@ -2635,7 +2635,7 @@ function heroPlan(ctx: CanvasRenderingContext2D, d: Spec, b: Extract<Block, { ki
   // hadith's): the round's three lines at 1.5 of the size need the room (add-ons 0072-add184 to 0072-add204)
   const byLh = clearLh(byFont, by, pxIn(byFont) * 1.5, 'center', LINE_GAP)
   ctx.font = srcFont
-  const src = b.source.split(/\s*✦\s*/).filter(Boolean).flatMap((x) => wrapText(ctx, x, width))
+  const src = (b.lines ?? [b.source]).filter(Boolean).flatMap((x) => wrapText(ctx, x, width))
   const srcLh = clearLh(srcFont, src, pxIn(srcFont) * 1.45, 'center', LINE_GAP)
   const gapBy = (cfg.gapBy ?? 18) * k
   const gapSrc = (cfg.gapSrc ?? 6) * k

@@ -3908,6 +3908,26 @@
   "buildSub": "Ikaw ang pumili ng bawat bahagi",
   "preview": "Silip"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Istilo ng disenyo",
+  "newBadge": "Bago",
+  "ornate": "Mapalamuti",
+  "ornateSub": "Mga gintong kuwadro at larawan",
+  "ink": "Tinta",
+  "inkSub": "Payapa, ang sulat ang pinakapuso",
+  "appearanceTitle": "Hitsura",
+  "auto": "Awtomatiko kasabay ng Fajr at Maghrib",
+  "autoSub": "Araw mula Fajr, gabi mula Maghrib",
+  "system": "Ayon sa setting ng telepono",
+  "day": "Laging araw",
+  "night": "Laging gabi",
+  "note": "Hindi ito nagbabago habang nagbabasa ka; nagbabago ito kapag binuksan mo ang app o lumipat ka ng screen.",
+  "credit": "Gumagamit ang istilong Tinta ng Markazi Text sa mga pamagat at tekstong babasahin, sa ilalim ng SIL Open Font License.",
+  "licence": "Teksto ng lisensya",
+  "searchStyle": "estilo, tema, disenyo, itsura",
+  "searchAppearance": "itsura, madilim, maliwanag, gabi, araw",
+  "tapDone": "I-tap ang “{done}” kapag nasabi mo na."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Anyo sa mga natatanging araw",
   "lookHint": "Sa Ramaḍān at sa dalawang ʿĪd, ang home at ang pahina ng Ramaḍān ay napapalamutian ng mga nakasabit na parol o bituin, pagkatapos ay bumabalik sa dati.",

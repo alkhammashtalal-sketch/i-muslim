@@ -3826,6 +3826,26 @@
   "buildSub": "Hər hissəni özünüz seçin",
   "preview": "Önizləmə"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Dizayn üslubu",
+  "newBadge": "Yeni",
+  "ornate": "Naxışlı",
+  "ornateSub": "Qızıl çərçivələr və lövhələr",
+  "ink": "Mürəkkəb",
+  "inkSub": "Sakit, yazı ön planda",
+  "appearanceTitle": "Görünüş",
+  "auto": "Sübh və Məğrib ilə avtomatik",
+  "autoSub": "Sübhdən gündüz, Məğribdən gecə",
+  "system": "Telefonun ayarına görə",
+  "day": "Həmişə gündüz",
+  "night": "Həmişə gecə",
+  "note": "Oxuyarkən dəyişmir; tətbiqi açanda və ya ekranlar arasında keçəndə dəyişir.",
+  "credit": "Mürəkkəb üslubunun başlıqları və oxu mətni Markazi Text şrifti ilədir, SIL Open Font License ilə.",
+  "licence": "Lisenziya mətni",
+  "searchStyle": "üslub, mövzu, dizayn, görünüş",
+  "searchAppearance": "görünüş, tünd, açıq, gecə, gündüz",
+  "tapDone": "Dedikdən sonra “{done}” düyməsinə toxunun."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Mübarək günlərin görünüşü",
   "lookHint": "Ramazanda və iki bayramda ana səhifə ilə Ramazan səhifəsi asılı fənərlər və ya ulduzlarla bəzənir, sonra əvvəlki halına qayıdır.",

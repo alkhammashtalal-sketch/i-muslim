@@ -3860,6 +3860,26 @@
   "buildSub": "Sami izaberite svaki dio",
   "preview": "Pregled"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Stil dizajna",
+  "newBadge": "Novo",
+  "ornate": "Ukrašeni",
+  "ornateSub": "Zlatni okviri i slike",
+  "ink": "Mastilo",
+  "inkSub": "Smiren, pismo u središtu",
+  "appearanceTitle": "Izgled",
+  "auto": "Automatski sa sabahom i akšamom",
+  "autoSub": "Dan od sabaha, noć od akšama",
+  "system": "Prema postavci telefona",
+  "day": "Uvijek dan",
+  "night": "Uvijek noć",
+  "note": "Ne mijenja se dok čitate; mijenja se kad otvorite aplikaciju ili pređete na drugi ekran.",
+  "credit": "Stil Mastilo piše naslove i tekst za čitanje fontom Markazi Text, pod licencom SIL Open Font License.",
+  "licence": "Tekst licence",
+  "searchStyle": "stil, tema, dizajn, izgled",
+  "searchAppearance": "izgled, tamno, svijetlo, noć, dan, tamni način",
+  "tapDone": "Dodirnite „{done}“ kada ga izgovorite."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Izgled za posebne dane",
   "lookHint": "U ramazanu i na dva bajrama početna i ramazanska stranica ukrašene su visećim fenjerima ili zvijezdama, a zatim se vraćaju na staro.",

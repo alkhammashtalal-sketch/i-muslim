@@ -1,0 +1,47 @@
+// A screen in the reader's style, «مزخرف» or «حبر» (relay/w1/topics/design-system-ink.md; all-pages-1224.md), used only in
+// a build with VITE_THEME_INK=on: the screen keeps its state, its handlers and its ornate drawing as they are, and gives
+// this the two drawings of the same state. Which one shows is the root's own mark (data-style, theme/ink-runtime.ts), so
+// a choice in the settings turns the open screen at once, and with «مزخرف» the ornate drawing is what is on the page, with
+// nothing round it. In the screen's file, the two lines each screen has:
+//   const TimesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/times/TimesInk')) : null
+//   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
+// (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
+import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
+import type { fitShelves } from '../library/premium/Shelves'
+import type { QuranIndexView } from '../quran/QuranIndex'
+import type { CalendarPage } from './polish/calendar/CalendarPremium'
+import type { TasbihView } from './polish/tasbih/TasbihPremium'
+
+const isInk = () => document.documentElement.dataset.style === 'ink'
+function subscribe(f: () => void) {
+  const mo = new MutationObserver(f)
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style', 'data-ink-home'] })
+  return () => mo.disconnect()
+}
+
+/** Whether the reader's style is «حبر» now: for a page that keeps its elements as the style changes in it (the settings). */
+export const useInk = () => useSyncExternalStore(subscribe, isInk, isInk)
+
+const isInkPage = () => isInk() && !document.documentElement.hasAttribute('data-ink-home')
+
+/** `locked`: a screen that is also one of the locked first screens (CLAUDE.md §8), the language picker the welcome opens: it
+ *  keeps its look there, where the root carries the home's mark (theme/ink-runtime.ts). */
+export function InStyle({ ink, ornate, locked }: { ink: ReactNode; ornate: ReactNode; locked?: boolean }) {
+  const shown = locked ? isInkPage : isInk
+  // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does
+  return useSyncExternalStore(subscribe, shown, shown) ? <Suspense fallback={<div className="dt-screen" />}>{ink}</Suspense> : ornate
+}
+
+/** For a screen whose state lives in its ornate component: that component stays the one that keeps the state, and where it is
+ *  about to draw it asks for the reader's other drawing of it, which the ink screen (theme/<screen>/) provides:
+ *    const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).tasbih : undefined
+ *    if (import.meta.env.VITE_THEME_INK === 'on' && draw) return draw({ … })
+ *  A context, not a prop: without the switch the component keeps no parameter of it, so its build is the one before it. */
+export type InkDrawings = {
+  tasbih: (v: TasbihView) => ReactNode
+  calendar: (v: CalendarPage) => ReactNode
+  suras: (v: QuranIndexView) => ReactNode
+  /** The books' spines sized for their other look (their titles, colours and order the shelves' own). */
+  shelves: fitShelves
+}
+export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})

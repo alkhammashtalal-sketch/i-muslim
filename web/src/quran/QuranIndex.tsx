@@ -21,6 +21,7 @@ import { countSepOf, toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
 import { ArtDivider } from '../v2/ornament/ArtKit'
 import { QURAN_INK } from '../v2/ink-frames-rules8'
+import { InkDraw } from '../v2/in-style'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -59,6 +60,24 @@ function parseRef(q: string): { sura: number; aya?: number } | null {
   const m = western.trim().match(/^(\d{1,3})(?:\s*[:：.\s]\s*(\d{1,3}))?$/)
   if (!m) return null
   return { sura: Number(m[1]), aya: m[2] ? Number(m[2]) : undefined }
+}
+
+/** What the index holds and does, for another drawing of it («حبر», theme/library/IndexInk.tsx): its state and its moves, every
+ *  one the index's own. */
+export type QuranIndexView = {
+  suras: SuraSummary[] | null
+  failed: boolean
+  /** The suras that the search leaves, in their order; the ayah a reference names («٢:٢٥٥»), with its sura. */
+  shown: SuraSummary[]
+  jump: { sura: SuraSummary; aya: number } | null
+  q: string
+  setQ: (q: string) => void
+  submit: () => void
+  by: 'suras' | 'juz'
+  setBy: (by: 'suras' | 'juz') => void
+  last: { sura: number; aya: number } | null
+  lastSura: SuraSummary | null
+  badLink: boolean
 }
 
 export function QuranIndex() {
@@ -120,6 +139,34 @@ export function QuranIndex() {
   const lastSura = last && suras?.find((s) => s.n === last.sura)
   // The router sends /quran/<n> with an n outside 1–114 here; say so instead of showing the index silently.
   const badLink = /^\/quran\/\d/.test(location.pathname)
+
+  // «حبر»: the same index in its own drawing (v2/in-style.tsx)
+  const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).suras : undefined
+  if (import.meta.env.VITE_THEME_INK === 'on' && draw)
+    return draw({
+      suras,
+      failed,
+      shown,
+      jump: jump && ref?.aya ? { sura: jump, aya: ref.aya } : null,
+      q,
+      setQ,
+      submit: () => {
+        if (jump) navigate(quranPath(jump.n, ref?.aya))
+        else if (shown.length === 1) navigate(quranPath(shown[0].n))
+      },
+      by,
+      setBy: (v) => {
+        setBy(v)
+        try {
+          sessionStorage.setItem('muslim.index.by', v)
+        } catch {
+          // storage unavailable
+        }
+      },
+      last: last ?? null,
+      lastSura: lastSura || null,
+      badLink,
+    })
 
   return (
     <div className="reader-index">

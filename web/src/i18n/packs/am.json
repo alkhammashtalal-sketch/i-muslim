@@ -3802,6 +3802,26 @@
   "buildSub": "እያንዳንዱን ክፍል ራስዎ ይምረጡ",
   "preview": "ቅድመ እይታ"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "የዲዛይን ስልት",
+  "newBadge": "አዲስ",
+  "ornate": "ያጌጠ",
+  "ornateSub": "የወርቅ ክፈፎችና ስዕሎች",
+  "ink": "ቀለም",
+  "inkSub": "ጸጥ ያለ፣ ጽሑፉ ዋና ነው",
+  "appearanceTitle": "መልክ",
+  "auto": "ከፈጅርና ከመግሪብ ጋር በራስ-ሰር",
+  "autoSub": "ከፈጅር ጀምሮ ቀን፣ ከመግሪብ ጀምሮ ሌሊት",
+  "system": "በስልኩ ቅንብር መሰረት",
+  "day": "ሁልጊዜ ቀን",
+  "night": "ሁልጊዜ ሌሊት",
+  "note": "እያነበቡ አይለወጥም፤ መተግበሪያውን ሲከፍቱ ወይም ከአንድ ማያ ገጽ ወደ ሌላ ሲሄዱ ይለወጣል።",
+  "credit": "የ«ቀለም» ስልት ርዕሶችና የንባብ ጽሑፍ በ Markazi Text ፊደል ናቸው፣ በ SIL Open Font License ስር።",
+  "licence": "የፈቃዱ ጽሑፍ",
+  "searchStyle": "ቅጥ, ገጽታ, ንድፍ",
+  "searchAppearance": "ገጽታ, ጨለማ, ብሩህ, ሌሊት, ቀን",
+  "tapDone": "ካሉት በኋላ «{done}» ይንኩ።"
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "የልዩ ወቅቶች ገጽታ",
   "lookHint": "በረመዳን እና በሁለቱ ዒዶች መነሻ ገጹ እና የረመዳን ገጽ በተንጠለጠሉ ፋኖሶች ወይም ከዋክብት ያጌጣሉ፣ ከዚያም ወደነበሩበት ይመለሳሉ።",

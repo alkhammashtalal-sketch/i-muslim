@@ -44,6 +44,7 @@ vi.mock('../../web/src/v2/daily/day-clock', () => ({ useDaySky: () => ({ state: 
 vi.mock('../../web/src/v2/daily/names/time-layers-lazy', () => ({ TimeLayer: () => null }))
 const { isnadEnd, layoutSectionX, MIN_SCALE, partsCondition, spansOf } = await import('../../web/src/v2/cards/model')
 const { dhikrDeck, fridayDeck, qudsiDeck, stepDeck, toolHadithDeck } = await import('../../web/src/v2/cards/decks')
+const { joinOf } = await import('../../web/src/v2/daily/arabic-marks')
 const { SHARED_GRADES, qudsiShareable, shareable } = await import('../../web/src/v2/cards/shareable')
 const { CARDS } = await import('../../web/src/v2/cards/strings')
 const { listCard, situationCard, situationDeck } = await import('../../web/src/v2/daily/mawaqif/share-dhikr')
@@ -135,7 +136,7 @@ describe('the situations’ adhkar («أذكار المواقف» and the iftar 
         expect(b.text).toBe(boxText(raw.segments))
         for (const seg of raw.segments) expect(b.text).toContain(seg)
         expect(b.lang).toBe('ar')
-        expect(b.by).toBe([raw.grade, raw.attribution].filter(Boolean).join(' ✦ '))
+        expect(b.by).toBe(joinOf(raw.grade, raw.attribution))
         expect(b.source).toContain(TOOLS[lang].hadithSource)
         expect(latin(b.source)).toContain(it.hadith)
         expect(d.title).toBe(sit.name[lang])
@@ -327,7 +328,7 @@ describe('the situations’ adhkar («أذكار المواقف» and the iftar 
     const h = HADITH['65000']
     const d = sound(dhikrDeck({ ...situationCard(sit, step, ctx('en')), suras: [{ sura }], evidence: { id: '65000', text: h.text, grade: h.grade, attribution: h.attribution } }, 'en')!)
     const ayah = d.sections[0].blocks[0]
-    expect(ayah.kind === 'ayah' && [ayah.text, ayah.ref, ayah.at, ayah.meaning?.text]).toEqual([a.text, 'سورة البقرة ✦ ١٨٣', [2, 183], a.text_en])
+    expect(ayah.kind === 'ayah' && [ayah.text, ayah.ref, ayah.at, ayah.meaning?.text]).toEqual([a.text, 'سورة البقرة، ١٨٣', [2, 183], a.text_en])
     expect(JSON.stringify(d.sections[0])).not.toContain(h.grade)
     expect(quote(d, 'hadith').text).toBe(h.text)
     // a long sura is named by its hadith alone; with neither, nothing to make
@@ -368,7 +369,7 @@ describe('the morning, the evening and the night', () => {
           const d = sound(dhikrDeck(card, lang)!)
           const b = quote(d, 'dhikr')
           expect(b.text).toBe(listBox(h.box))
-          expect(b.by).toContain(`${h.grade} ✦ ${h.attribution}`)
+          expect(b.by).toContain(joinOf(h.grade, h.attribution))
           expect(latin(b.source)).toContain(h.id)
           if (h.wording) expect(latin(b.by!)).toContain(String(h.wording.n))
           if (h.composed) expect(b.source).toContain(TOOLS[lang].composedLine)
@@ -585,7 +586,7 @@ describe('the authentic alone (web/src/v2/cards/shareable.ts)', () => {
       expect(!!d, `${r.id} ${r.grade}`).toBe(r.grade === 'صحيح')
       if (!d) continue
       expect(quote(sound(d), 'hadith').text).toBe(r.hadeeth)
-      expect(quote(d, 'hadith').by).toBe([r.grade, r.attribution].filter(Boolean).join(' ✦ '))
+      expect(quote(d, 'hadith').by).toBe(joinOf(r.grade, r.attribution))
     }
     expect(sample.some((r) => r.class === 'weak') && sample.some((r) => r.class === 'hasan')).toBe(true)
   })
@@ -603,7 +604,7 @@ describe('the authentic alone (web/src/v2/cards/shareable.ts)', () => {
   it('Friday: the hadith whole, its grade with who graded it, the book and its number, the site', () => {
     const f = FRIDAY_EVIDENCE!.friday
     const b = quote(sound(fridayDeck(f, fridaySource(f), 'ar', 'الجمعة')!), 'hadith')
-    expect([b.text, b.by, b.source]).toEqual([f.text, 'صحيح (الألباني) ✦ سنن أبي داود ١٠٤٧', 'sunnah.com'])
+    expect([b.text, b.by, b.source]).toEqual([f.text, 'صحيح (الألباني) · سنن أبي داود ١٠٤٧', 'sunnah.com'])
   })
 })
 
@@ -623,7 +624,7 @@ describe('the new Muslim’s steps', () => {
           } else {
             const h = HADITH[id.slice(7)]
             expect(b[0].text).toBe(h.text)
-            expect(b[0].kind === 'quote' && b[0].by).toBe(`${h.grade} ✦ ${h.attribution}`)
+            expect(b[0].kind === 'quote' && b[0].by).toBe(joinOf(h.grade, h.attribution))
             if (tr?.hadith[id.slice(7)]) expect(b[1].text).toBe(tr.hadith[id.slice(7)].text)
           }
         })

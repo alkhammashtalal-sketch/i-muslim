@@ -215,6 +215,11 @@
 .fx-under .dhikr-src {
   margin: 0;
 }
+/* under the source (the council of 24 Dec 2026, item 8): the wording is the hadith's own for the morning */
+.fx-card > .dhikr-composed {
+  margin: 4px 2px 0;
+  opacity: 1;
+}
 .fx-more {
   display: inline-flex;
   align-items: center;

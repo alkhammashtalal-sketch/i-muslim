@@ -9,7 +9,7 @@
 import { notMine } from '../../../paging/covered'
 import { AnyRich } from '../../../anylang/AnyRich'
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
-import { useI18n } from '../../../i18n'
+import { digitsIn, useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
 import { getHadith, hadeethEncUrl, type HadithView } from '../hadith-client'
@@ -26,6 +26,7 @@ import { situationDeck } from './share-dhikr'
 import { ShareAsCard } from '../../cards/ShareAsCard'
 import { shareable } from '../../cards/shareable'
 import { DhikrVirtue, TimesPanel, timesOf, useNotes, type TimeKey } from '../adhkar/Virtue'
+import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
 
 /** The virtue's and the time's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279 batch 2). */
@@ -46,16 +47,48 @@ import './mawaqif.css'
  *  branch is dead code, and the page is as it was. */
 const SitPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/SituationPremium').then((m) => ({ default: m.SituationFrame }))) : null
 
-/** The situation page's frame: the daily screens' (Screen), or the premium one. */
-function SitFrame({ sit, children }: { sit: Situation; children: ReactNode }) {
+/** The same page in «حبر» (theme/adhkar/SituationInk.tsx; v2/in-style.tsx), beside it in a build with VITE_THEME_INK=on
+ *  only; in any other build, null. */
+const SitInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/SituationInk')) : null
+
+/** Where the reader is among a situation's adhkar, and the moves between them, for a frame that draws them itself. */
+export type SitMoves = { at: number; n: number; prev: string; next: string; go: (i: number) => void }
+
+/** The situation page's frame: the daily screens' (Screen), or the premium one. `steps`: the moves as the page draws them, under
+ *  the dhikr; «حبر» draws its own at the screen's foot from `moves`. `after`: what follows them. */
+function SitFrame({ sit, moves, steps, after, children }: { sit: Situation; moves: SitMoves; steps: ReactNode; after: ReactNode; children: ReactNode }) {
   const { lang } = useI18n()
-  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium)
-    return (
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium) {
+    const ornate = (
       <Suspense fallback={<div className="dt-screen" />}>
-        <SitPremium sit={sit}>{children}</SitPremium>
+        <SitPremium sit={sit}>
+          {children}
+          {steps}
+          {after}
+        </SitPremium>
       </Suspense>
     )
-  return <Screen title={sit.name[lang]}>{children}</Screen>
+    return SitInk ? (
+      <InStyle
+        ink={
+          <SitInk sit={sit} moves={moves}>
+            {children}
+            {after}
+          </SitInk>
+        }
+        ornate={ornate}
+      />
+    ) : (
+      ornate
+    )
+  }
+  return (
+    <Screen title={sit.name[lang]}>
+      {children}
+      {steps}
+      {after}
+    </Screen>
+  )
 }
 
 const grade = (g: string) => (/حسن/.test(g) && !/صحيح/.test(g) ? ' hasan' : '')
@@ -205,10 +238,35 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextStep = steps[at + 1]
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
+  const next = (
+    <div className="mq-next">
+      <span className="mq-dots" aria-label={fill(s.of, { n: String(at + 1), t: String(steps.length) })}>
+        {steps.map((x) => (
+          <i key={x.index} className={x.index === at ? 'on' : undefined} />
+        ))}
+      </span>
+      {at > 0 && (
+        <button type="button" className="mq-nx mq-prev" onClick={() => go(at - 1)}>
+          {s.prev}
+        </button>
+      )}
+      {nextLabel && (
+        <button type="button" className="mq-nx" onClick={() => go(at + 1)} data-testid="mq-next">
+          {nextLabel}
+        </button>
+      )}
+    </div>
+  )
   return (
     // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
     <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
-      <SitFrame sit={sit}>
+      <SitFrame
+        sit={sit}
+        moves={{ at, n: steps.length, prev: s.prev, next: nextLabel ?? s.next, go }}
+        steps={next}
+        // Android: the dhikr on the home screen, and its link for an NFC tag (reply 0067).
+        after={isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}
+      >
         {stages.length > 1 && (
           <div role="group" aria-label={s.stages} className="mq-stages">
             {stages.map((st) => (
@@ -230,25 +288,6 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
           <DhikrBody sit={sit} cur={cur} last={steps[at + 1]?.item.hadith !== item.hadith} notes={notes} page />
         </section>
         <p className="mq-awake">{s.awake}</p>
-        <div className="mq-next">
-          <span className="mq-dots" aria-label={fill(s.of, { n: String(at + 1), t: String(steps.length) })}>
-            {steps.map((x) => (
-              <i key={x.index} className={x.index === at ? 'on' : undefined} />
-            ))}
-          </span>
-          {at > 0 && (
-            <button type="button" className="mq-nx mq-prev" onClick={() => go(at - 1)}>
-              {s.prev}
-            </button>
-          )}
-          {nextLabel && (
-            <button type="button" className="mq-nx" onClick={() => go(at + 1)} data-testid="mq-next">
-              {nextLabel}
-            </button>
-          )}
-        </div>
-        {/* Android: the dhikr on the home screen, and its link for an NFC tag (reply 0067). */}
-        {isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}
       </SitFrame>
     </div>
   )

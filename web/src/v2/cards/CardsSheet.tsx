@@ -27,6 +27,7 @@ import { deviceStorage } from '../../storage/device'
 import { saveImages, shareImages } from '../../native/photos'
 import { isCurrentPath, navigate } from '../../quran/route'
 import { APP_NAME_ON_IMAGE } from '../reading/store-mark'
+import { joinOf } from '../daily/arabic-marks'
 import { closingLines } from './closing'
 import { IcDownload, IcShare } from '../reading/icons'
 import { Tabs, useToast } from '../reading/ui'
@@ -1028,7 +1029,7 @@ function PieceText({ block: b, text, last }: { block: Block; text: string; last:
           </p>
         )}
         <figcaption className="cd-card-source" dir="auto">
-          {[b.ref, b.source].filter(Boolean).join(' ✦ ')}
+          {joinOf(b.ref, b.source)}
         </figcaption>
       </figure>
     )
@@ -1045,7 +1046,7 @@ function PieceText({ block: b, text, last }: { block: Block; text: string; last:
         </p>
         {last && (
           <figcaption className="cd-card-source" dir="auto">
-            {[b.by, ...b.source.split('\n')].filter(Boolean).join(' ✦ ')}
+            {joinOf(b.by, ...b.source.split('\n'))}
           </figcaption>
         )}
       </figure>

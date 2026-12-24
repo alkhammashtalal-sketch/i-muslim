@@ -51,7 +51,7 @@ test('folded at each opening: the box, the grade and the attribution shown, the 
   await shoot(page, 'morning-folded-ar.png')
 })
 
-test('the button opens the hadith in place, under it, and closes it; the card\'s head stays put; the morning line in the fold', async ({ page }) => {
+test('the button opens the hadith in place, under it, and closes it; the card\'s head stays put; the morning line on the card, over the fold', async ({ page }) => {
   await open(page, 'lang=ar&part=morning')
   const c = page.locator('[data-hadith="3008"]')
   // Pressed where it is (a test's click would first scroll the button into view).
@@ -60,8 +60,10 @@ test('the button opens the hadith in place, under it, and closes it; the card\'s
   await c.locator('.dhikr-more').evaluate((b) => (b as HTMLButtonElement).click())
   await expect(c.locator('.dhikr-more')).toHaveAttribute('aria-expanded', 'true')
   await expect(c.locator('.dhikr-fold')).toBeVisible()
-  // In the fold, first the line of 0049-add1, then the hadith with its three highlights.
-  await expect(c.locator('.dhikr-fold > :first-child')).toHaveText(TOOLS.ar.composedLine)
+  // The line of 0049-add1 is on the card, right under the source, whether the fold is open or not (the council of 24 Dec 2026,
+  // second list, item 1); in the fold, the hadith with its three highlights.
+  await expect(c.locator(':scope > .dhikr-src + .dhikr-composed')).toHaveText(TOOLS.ar.composedLine)
+  await expect(c.locator('.dhikr-fold .dhikr-composed')).toHaveCount(0)
   await expect(c.locator('.dhikr-fold .tool-text mark')).toHaveCount(3)
   expect((await c.boundingBox())!.y).toBe(before)
   await shoot(page, 'card-3008-open-ar.png', '[data-hadith="3008"]')

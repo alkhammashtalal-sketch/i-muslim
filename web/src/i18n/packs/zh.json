@@ -3766,6 +3766,26 @@
   "buildSub": "每个部分由你自己选择",
   "preview": "预览"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "设计风格",
+  "newBadge": "新",
+  "ornate": "装饰",
+  "ornateSub": "金色边框与画作",
+  "ink": "墨",
+  "inkSub": "安静，以文字为主",
+  "appearanceTitle": "外观",
+  "auto": "随晨礼和昏礼自动切换",
+  "autoSub": "晨礼起为白天，昏礼起为夜晚",
+  "system": "跟随手机设置",
+  "day": "始终白天",
+  "night": "始终夜晚",
+  "note": "阅读时不会切换；在打开应用或切换页面时切换。",
+  "credit": "「墨」风格的标题和阅读文字使用 Markazi Text 字体，采用 SIL Open Font License。",
+  "licence": "许可证文本",
+  "searchStyle": "风格、主题、设计、外观",
+  "searchAppearance": "外观、深色、浅色、夜间、白天、深色模式",
+  "tapDone": "念完后点按“{done}”。"
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "节庆外观",
   "lookHint": "在莱麦丹月和两个尔德节期间，首页和莱麦丹月页面会以悬挂的灯笼或星饰装点，之后恢复原样。",

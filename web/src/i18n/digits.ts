@@ -165,7 +165,7 @@ export const namedHijriFormat: Namer['format'] = (f, at, month) => (namer ? name
 
 const dots = new Map<string, boolean>()
 /** A language whose digits are the Arabic script's, whose zero is a dot (Arabic, Urdu, Persian, Pashto, Kurdish). */
-const dotZero = (lang: string): boolean => {
+export const dotZero = (lang: string): boolean => {
   let d = dots.get(lang)
   if (d === undefined) dots.set(lang, (d = /^arab/.test(numberingSystem(lang))))
   return d

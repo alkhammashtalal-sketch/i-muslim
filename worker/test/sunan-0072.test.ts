@@ -249,10 +249,11 @@ describe('the sunnahs under each prayer (add-on 0072-add59)', () => {
     expect(sunanHadithTitle(h11249, 'fr')).toEqual({ text: h11249.title.ar, lang: 'ar' })
     expect(sunanHadithTitle(h3062, 'fr')).toEqual({ text: h3062.title.fr, lang: 'fr' })
     expect(sunanHadithTitle(h3062, 'ms')).toEqual({ text: h3062.title.ar, lang: 'ar' })
-    // The separators by the app's rule (add23 §4.4): sepOf, never a bare «·», in the sheet and its line.
+    // The separators by the app's rule (arabic-marks.ts), never a bare «·», in the sheet and its line; «السنن الرواتب، الأحاديث
+    // والفتوى» with the comma of the numbers over it («✦» stood there: the council of 24 Dec 2026, second list, item 20).
     expect(sheet).not.toMatch(/ · /)
-    expect(sheet).toMatch(/<b>\{su\.title\}<\/b>\s*\{sepOf\(lang\)\}\s*\{su\.sources\}/)
-    expect(sheet).toMatch(/\{h\.attribution\}\s*\{sepOf\('ar'\)\}\s*\{h\.grade\}/)
+    expect(sheet).toMatch(/<b>\{su\.title\}<\/b>\s*\{countSepOf\(lang\)\}\s*\{su\.sources\}/)
+    expect(sheet.match(/\{joinOf\(h\.attribution, h\.grade\)\}/g)).toHaveLength(2)
   })
 
   const PROCESSED = path.join(ROOT, 'data/processed')

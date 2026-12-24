@@ -70,7 +70,7 @@ const T = {
     howH: 'الدليل', sayH: 'ماذا تقول', doH: 'ماذا تفعل', rulingH: 'حكمه',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
-    hadithSrc: (x) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${x.ar.version} · رقم ${ar(x.id)}`,
+    hadithSrc: (x) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${arVersion(x.ar.version)}، رقم ${ar(x.id)}`,
     openHadith: 'افتحه في الموسوعة',
     quranSrc: 'نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود',
     openQuran: 'افتح الآية في موقعها',
@@ -142,6 +142,10 @@ if (TR) {
 }
 const quranRef = (ref) => (TR ? TR.fill('Quran {ref}', { ref }) : `Quran ${ref}`)
 const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
+// an edition's number in Arabic («١٫٧٫٠»), as Virtue.tsx writes the encyclopedia's (the council of 24 Dec 2026, item 12)
+const arVersion = (v) => ar(String(v).replace(/^v/, '')).replace(/\./g, '٫')
+// between two of the lesson's numbers: the comma in Arabic, where «·» reads as a zero (the council of 24 Dec 2026, item 2)
+const apart = () => (state.lang === 'ar' ? '، ' : ' · ')
 
 // ---- state ----
 const qs = new URLSearchParams(location.search)
@@ -325,7 +329,7 @@ function lessonMap() {
     // hadith numbers, and the ayah by its sura and number
     const ids = [...new Set([...s.how.filter((x) => x.src !== 'quran' && x.src !== 'binbaz').map((x) => x.id), ...(s.say?.id ? [s.say.id] : [])])]
     const qs = s.how.filter((x) => x.src === 'quran').map((x) => { const A = DATA.quran[x.id]; return state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`) })
-    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), ...qs].filter(Boolean).join(' · ')
+    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), ...qs].filter(Boolean).join(apart())
     return h('li', {}, h('span', { class: 'n', text: state.lang === 'ar' ? ar(s.n + 1) : String(s.n + 1) }),
       h('span', {}, h('button', { type: 'button', onclick: () => go(s.n), text: s.title[state.lang] }), h('br'), h('span', { class: 'ids', text: idText })))
   }))]

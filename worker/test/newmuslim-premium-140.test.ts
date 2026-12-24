@@ -144,7 +144,8 @@ describe('off by default: nothing changes without VITE_POLISH_NEWMUSLIM=on', () 
       }
     }
     walk('web/src')
-    expect(hits.sort()).toEqual(['web/src/native/device.ts', 'web/src/native/notify.ts'])
+    // and the same page in «حبر», in a chunk of its own behind the same switch and VITE_THEME_INK
+    expect(hits.sort()).toEqual(['web/src/native/device.ts', 'web/src/native/notify.ts', 'web/src/theme/newmuslim/NewMuslimInk.tsx', 'web/src/theme/newmuslim/listen.tsx'])
     expect(code(`${DIR}/NewMuslim.tsx`)).toMatch(/import\('\.\/premium\/NewMuslimPremium'\)/)
   })
   it('the phone’s plan is the same with the reminder’s alerts given and the switch off; on, they are added', async () => {

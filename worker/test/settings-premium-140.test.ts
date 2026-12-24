@@ -171,11 +171,15 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
     expect(strip).toBe(base)
   })
-  it('components/Sheets.tsx is the base file, byte for byte, but the two rows of Ramadan 1.4.0', () => {
+  it('components/Sheets.tsx is the base file, byte for byte, but the two rows of Ramadan 1.4.0 and «نمط التصميم»', () => {
     // «منبّه السحور» and «ضبط التاريخ الهجري» (r140/spec.md §2 and §5, approved 24 December 11:36), after «المنبّه»
+    // «حبر» (ink-foundation-140) adds «نمط التصميم» above «مظهر يومك» behind VITE_THEME_INK, folding to the element it
+    // was without the flag (worker/test/ink-foundation-140.test.ts); with that fold undone the file is the base's
     const strip = read('web/src/components/Sheets.tsx')
       .replace(/\/\/ «منبّه السحور» and «ضبط التاريخ الهجري» \(Ramadan 1\.4\.0\)[^\n]*\nconst SuhoorSettings = [^\n]*\nconst HijriSettings = [^\n]*\n/, '')
       .replace(/ {6}\{\/\* «منبّه السحور» and «ضبط التاريخ الهجري»[\s\S]*?<\/Suspense>\n/, '')
+      .replace(/\/\/ «نمط التصميم».*\n\/\/ VITE_THEME_INK=on only.*\nconst StyleSettings = .*\n/, '')
+      .replace(/ {6}\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n[\s\S]*?\n {6}\) : \(\n {8}(.*)\n {6}\)\}\n/, '      $1\n')
     expect(strip).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
@@ -271,9 +275,10 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
     // erase.ts differs from the base by the occasions' keys alone, each named in its group: the server's file kept
     // (occasions-148, NOT_ERASED), and «مظهر المناسبات» with the day the Eid's gold last fell (islamic-art-1224.md, 24
-    // December 2026: a setting, and a mark of this device), and the evening «غدًا عيد الفطر» was said late (eid-late.ts)
+    // December 2026: a setting, and a mark of this device), the evening «غدًا عيد الفطر» was said late (eid-late.ts), and «حبر»'s one
+    // kept setting (ink-foundation-140: «muslim.style.v1»)
     const erase = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' })
-    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.occasions.look.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
+    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.occasions.look.v1',", "+  'muslim.style.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })
@@ -479,5 +484,65 @@ describe('the words', () => {
   })
   it('no exclamation mark in any of them (CLAUDE.md §11)', () => {
     for (const l of ALL) expect(JSON.stringify(SETTINGS_PREMIUM_TEXT[l]), l).not.toMatch(/[!！¡]/)
+  })
+})
+
+// «نمط التصميم» and «المظهر» («حبر», relay/w1/topics/settings-premium.md addendum 15 Dec 07:05 §3, ink-foundation-140):
+// in «عام» after the language and before the three cards, behind VITE_THEME_INK, and found by the search in every
+// language by their titles, their values and their other words («النمط», «المظهر», «ليلي», «نهاري»).
+describe('«حبر»: «نمط التصميم» and «المظهر» in «عام», and the search finds them', () => {
+  const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
+  it('placed after the language and before the three cards, only with VITE_THEME_INK, lazily', () => {
+    const general = src.indexOf('<Group id="general"')
+    const block = src.indexOf('data-sp-key="style"')
+    const cards = src.indexOf('data-sp-key="look" data-testid="sp-look-card"')
+    expect(general).toBeGreaterThan(0)
+    expect(block).toBeGreaterThan(src.indexOf("{row('language')}", general))
+    expect(block).toBeLessThan(src.indexOf('</Group>', general))
+    expect(cards).toBeGreaterThan(block)
+    expect(src).toContain("const StyleSettings = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/StyleSettings')) : null")
+    expect(src).toMatch(/\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n\s+<div className="sp-ink" data-sp-key="style">\n\s+<div data-sp-key="appearance">/)
+  })
+  it('in all 32 languages: each row found by its title, its value and each of its words, in «عام»', async () => {
+    // the two rows are built in a build with VITE_THEME_INK=on alone (SettingsPremium.tsx buildRows)
+    vi.stubEnv('VITE_THEME_INK', 'on')
+    try {
+    const { INK_TEXT } = await import('../../web/src/theme/strings-ink')
+    const { inkSearch } = await import('../../web/src/theme/ink-search')
+    const langs = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code) as Lang[]
+    expect(langs).toHaveLength(32)
+    for (const lang of langs) {
+      const ink = inkSearch(lang)
+      const s = INK_TEXT[lang]
+      expect(s?.searchStyle && s.searchAppearance, lang).toBeTruthy()
+      const rows = SP.buildRows({ lang, t: STRINGS[lang], settings: { ...(SETTINGS as object), lang, content: lang } as never, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink })
+      const all = Object.values(rows)
+      const general = rows.language.group
+      for (const [key, part] of [['style', ink.style], ['appearance', ink.appearance]] as const) {
+        expect(rows[key].group, `${lang} ${key}`).toBe(general)
+        expect(rows[key].searchOnly, `${lang} ${key}`).toBe(true)
+        for (const q of [part.title, ...(part.value ? [part.value] : []), ...part.words])
+          expect(Q.searchRows(all, q).map((h) => h.row.key), `${lang} ${key} «${q}»`).toContain(key)
+      }
+      // B21's suggestions lead to their own rows: never to these two by their words (the automatic choice's value, «تلقائي مع
+      // الفجر والمغرب», is found by «الفجر» as any value is)
+      const bare = SP.buildRows({ lang, t: STRINGS[lang], settings: { ...(SETTINGS as object), lang, content: lang } as never, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink: { style: { ...ink.style, value: '' }, appearance: { ...ink.appearance, value: undefined } } })
+      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(Object.values(bare), w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('style')
+      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(Object.values(bare), w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('appearance')
+    }
+    const ar = inkSearch('ar')
+    for (const [q, key] of [['النمط', 'style'], ['المظهر', 'appearance'], ['ليلي', 'appearance'], ['نهاري', 'appearance'], ['حبر', 'style'], ['مزخرف', 'style']] as const)
+      expect([...ar.style.words, ar.style.title].concat(key === 'appearance' ? [...ar.appearance.words, ar.appearance.title] : []).some((w) => w.includes(q)), q).toBe(true)
+    } finally {
+      vi.unstubAllEnvs()
+    }
+  })
+  it('without the flag, no row of them, even with the search\'s words given', async () => {
+    const { inkSearch } = await import('../../web/src/theme/ink-search')
+    for (const ink of [undefined, inkSearch('ar')]) {
+      const rows = SP.buildRows({ lang: 'ar', t: STRINGS.ar, settings: SETTINGS, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink })
+      expect(rows.style).toBeUndefined()
+      expect(rows.appearance).toBeUndefined()
+    }
   })
 })

@@ -3849,6 +3849,26 @@
   "buildSub": "Adigu dooro qayb kasta",
   "preview": "Horudhac"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Qaabka naqshadda",
+  "newBadge": "Cusub",
+  "ornate": "La qurxiyey",
+  "ornateSub": "Looxyo dahab ah iyo sawirro",
+  "ink": "Khad",
+  "inkSub": "Deggan, qoraalka ayaa udub dhexaad ah",
+  "appearanceTitle": "Muuqaal",
+  "auto": "Si toos ah oo la socota Subax iyo Maqrib",
+  "autoSub": "Maalin laga bilaabo Subax, habeen laga bilaabo Maqrib",
+  "system": "Sida taleefanka loo dejiyey",
+  "day": "Had iyo jeer maalin",
+  "night": "Had iyo jeer habeen",
+  "note": "Isma beddelo inta aad akhrinayso; wuu is beddelaa marka aad furto app-ka ama aad u gudubto shaashad kale.",
+  "credit": "Qaabka Khadku wuxuu cinwaannada iyo qoraalka akhriska ku qoraa Markazi Text, hoos yimaada SIL Open Font License.",
+  "licence": "Qoraalka shatiga",
+  "searchStyle": "qaab, mawduuc, naqshad, muuqaal",
+  "searchAppearance": "muuqaal, mugdi, iftiin, habeen, maalin",
+  "tapDone": "Taabo “{done}” kadib markaad tidhaahdo."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Muuqaalka munaasabadaha",
   "lookHint": "Ramadaanta iyo labada Ciid, bogga hore iyo bogga Ramadaanta waxaa lagu qurxiyaa faynuusyo ama xiddigo laalaada, ka dibna sidoodii hore ayay ku noqdaan.",

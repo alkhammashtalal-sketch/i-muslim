@@ -3931,6 +3931,26 @@
   "buildSub": "Wählen Sie jeden Teil selbst",
   "preview": "Vorschau"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Designstil",
+  "newBadge": "Neu",
+  "ornate": "Verziert",
+  "ornateSub": "Goldene Rahmen und Gemälde",
+  "ink": "Tinte",
+  "inkSub": "Ruhig, die Schrift im Mittelpunkt",
+  "appearanceTitle": "Erscheinungsbild",
+  "auto": "Automatisch mit Fadschr und Maghrib",
+  "autoSub": "Tag ab Fadschr, Nacht ab Maghrib",
+  "system": "Wie am Telefon eingestellt",
+  "day": "Immer Tag",
+  "night": "Immer Nacht",
+  "note": "Es wechselt nicht, während Sie lesen; es wechselt, wenn Sie die App öffnen oder zwischen Bildschirmen wechseln.",
+  "credit": "Der Stil Tinte setzt seine Überschriften und Lesetexte in Markazi Text, unter der SIL Open Font License.",
+  "licence": "Lizenztext",
+  "searchStyle": "Stil, Thema, Gestaltung, Aussehen",
+  "searchAppearance": "Erscheinungsbild, dunkel, hell, Nacht, Tag, Dunkelmodus",
+  "tapDone": "Tippen Sie auf „{done}“, wenn Sie ihn gesprochen haben."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Festliches Aussehen",
   "lookHint": "Im Ramadan und an den beiden Festen schmücken hängende Laternen oder Sterne die Startseite und die Ramadan-Seite; danach sehen sie wieder aus wie zuvor.",

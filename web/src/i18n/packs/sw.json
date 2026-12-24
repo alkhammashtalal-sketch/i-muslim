@@ -3856,6 +3856,26 @@
   "buildSub": "Chagua kila sehemu mwenyewe",
   "preview": "Onyesho la awali"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Mtindo wa muundo",
+  "newBadge": "Mpya",
+  "ornate": "Uliopambwa",
+  "ornateSub": "Fremu za dhahabu na michoro",
+  "ink": "Wino",
+  "inkSub": "Utulivu, maandishi ndiyo kiini",
+  "appearanceTitle": "Mwonekano",
+  "auto": "Kiotomatiki pamoja na Alfajiri na Magharibi",
+  "autoSub": "Mchana kuanzia Alfajiri, usiku kuanzia Magharibi",
+  "system": "Kulingana na mpangilio wa simu",
+  "day": "Mchana daima",
+  "night": "Usiku daima",
+  "note": "Haubadiliki unaposoma; hubadilika unapofungua programu au kuhamia skrini nyingine.",
+  "credit": "Mtindo wa Wino huandika vichwa na maandishi ya kusoma kwa Markazi Text, chini ya SIL Open Font License.",
+  "licence": "Maandishi ya leseni",
+  "searchStyle": "mtindo, mandhari, muundo, mwonekano",
+  "searchAppearance": "mwonekano, giza, angavu, usiku, mchana",
+  "tapDone": "Gusa “{done}” baada ya kuisema."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Mwonekano wa siku maalumu",
   "lookHint": "Katika Ramadhani na Idi mbili, ukurasa wa mwanzo na ukurasa wa Ramadhani hupambwa kwa taa au nyota zinazoning’inia, kisha hurudi kama ulivyokuwa.",

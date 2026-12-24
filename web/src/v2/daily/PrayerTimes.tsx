@@ -19,6 +19,7 @@ import { forbiddenQuotes, shownQuote, type Quote } from './fatwas'
 import { duration, fill, hijriWritten, gregorianText, num, timeOf } from './format'
 import { IcBook, IcChevron, IcPin } from './icons'
 import { Privacy, Screen } from './Screen'
+import { InStyle } from '../in-style'
 import { MonthEntryRow } from './month/month-lazy'
 import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
@@ -37,7 +38,7 @@ import { MY_MINUTES_MAX, MY_PRAYERS, loadPrayerChoices, resolvePrayer, savePraye
 import { TODAY } from './strings-today'
 import { PRAYER_NOW } from './strings-prayer-now'
 import { SUNAN_FRIDAY_SOURCES, SUNAN_SOURCES, isFridayYmd, sunanHadithTitle, sunanLine, sunanRowName } from './sunan'
-import { sepOf } from './arabic-marks'
+import { joinOf } from './arabic-marks'
 import { countSepOf } from '../../i18n/digits'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { HOME } from '../home/strings'
@@ -61,6 +62,9 @@ const JourneyCard = lazy(() => import('../journey/JourneyCard'))
 // Vite writes the value at build time, so off this is the literal null, the branch below is dead code and the premium
 // chunk is not in the build. The premium view draws this component's own state, times and handlers (TimesView).
 const TimesPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../polish/times/TimesPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; the board times.png of all-pages-1224): the same state in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const TimesInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../theme/times/TimesInk')) : null
 
 // The home page's line and cards read these without this screen's code (add-on 0072-add160 §ب12).
 export { prayerState, useNow }
@@ -341,14 +345,15 @@ export function PrayerTimes() {
     </>
   )
 
-  if (TimesPremium)
-    return (
+  if (TimesPremium) {
+    const v: TimesView = { place, placeName, state, now, t, tz, friday, choices, prefs, setSheet, isCurrentRow, bells, push, toggleBell, bellMsg, adhanOf, anyAdhan, playing, playAdhan, sheets }
+    const ornate = (
       <Suspense fallback={null}>
-        <TimesPremium
-          v={{ place, placeName, state, now, t, tz, friday, choices, prefs, setSheet, isCurrentRow, bells, push, toggleBell, bellMsg, adhanOf, anyAdhan, playing, playAdhan, sheets }}
-        />
+        <TimesPremium v={v} />
       </Suspense>
     )
+    return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
+  }
 
   // the place, the day and the next prayer in the rose headpiece (all-pages-1224 §5), in a build with VITE_ART_KIT=on
   const inHead = import.meta.env.VITE_ART_KIT === 'on' && !!place && !!state
@@ -658,7 +663,8 @@ export function SunanLineView({ prayer, friday }: { prayer: string; friday: bool
 /** Where the sunnahs' counts come from (docs/SUNAN.md): the three hadiths, each opening its page in the app, and Ibn
  *  Baz's fatwa 1432 on its site. Each hadith by its HadeethEnc title (the interface's language where our data has it,
  *  else the Arabic one), with its attribution and grade in HadeethEnc's own words; the fatwa by its number and series,
- *  not its title (sunan.ts SUNAN_SOURCES). The separators by the app's rule: «✦» in an Arabic line (arabic-marks.ts). */
+ *  not its title (sunan.ts SUNAN_SOURCES). «السنن الرواتب، الأحاديث والفتوى»: the comma of the two of the row above it, in the
+ *  languages of the Arabic letter (the council of 24 December 2026, second list, item 20). */
 export function SunanSources() {
   const { lang } = useI18n()
   const s = TODAY[lang]
@@ -667,13 +673,13 @@ export function SunanSources() {
   const { hadiths, fatwa } = SUNAN_SOURCES
   return (
     <>
-      <button type="button" className="dt-source dt-sunan-source" onClick={() => setOpen(true)} aria-label={fill(s.aboutSource, { name: `${su.title}${sepOf(lang)}${su.sources}` })} data-testid="sunan-source">
+      <button type="button" className="dt-source dt-sunan-source" onClick={() => setOpen(true)} aria-label={fill(s.aboutSource, { name: `${su.title}${countSepOf(lang)}${su.sources}` })} data-testid="sunan-source">
         <span className="dt-source-ic">
           <IcBook size={15} />
         </span>
         <span className="dt-source-text">
           <b>{su.title}</b>
-          {sepOf(lang)}
+          {countSepOf(lang)}
           {su.sources}
         </span>
         <IcChevron />
@@ -688,9 +694,7 @@ export function SunanSources() {
                   {title.text}
                 </span>
                 <span className="dt-row-sub" lang="ar" dir="rtl">
-                  {h.attribution}
-                  {sepOf('ar')}
-                  {h.grade}
+                  {joinOf(h.attribution, h.grade)}
                 </span>
                 <a
                   className="dt-btn"
@@ -733,9 +737,7 @@ export function SunanSources() {
                   </p>
                 )}
                 <span className="dt-row-sub" lang="ar" dir="rtl">
-                  {h.attribution}
-                  {sepOf('ar')}
-                  {h.grade}
+                  {joinOf(h.attribution, h.grade)}
                 </span>
                 <a
                   className="dt-btn"

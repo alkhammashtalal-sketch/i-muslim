@@ -3779,6 +3779,26 @@
   "buildSub": "すべての部分を自分で選ぶ",
   "preview": "プレビュー"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "デザインのスタイル",
+  "newBadge": "新しい",
+  "ornate": "装飾",
+  "ornateSub": "金の枠と絵画",
+  "ink": "インク",
+  "inkSub": "静かで、文字が主役",
+  "appearanceTitle": "表示",
+  "auto": "ファジュルとマグリブで自動",
+  "autoSub": "ファジュルから昼、マグリブから夜",
+  "system": "スマートフォンの設定に合わせる",
+  "day": "常に昼",
+  "night": "常に夜",
+  "note": "読んでいる間は切り替わりません。アプリを開いたときや画面を移動したときに切り替わります。",
+  "credit": "「インク」スタイルの見出しと本文は Markazi Text フォントを使用しています（SIL Open Font License）。",
+  "licence": "ライセンス本文",
+  "searchStyle": "スタイル、テーマ、デザイン、見た目",
+  "searchAppearance": "外観、ダーク、ライト、夜、昼、ダークモード",
+  "tapDone": "唱えたら「{done}」をタップしてください。"
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "特別な日の装い",
   "lookHint": "ラマダーンと二つのイードの間、ホームとラマダーンのページに吊り灯籠や星の飾りが付き、その後は元に戻ります。",

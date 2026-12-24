@@ -32,8 +32,8 @@ const DAY = 86_400_000
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
 
 describe('§3 the foot of the share images', () => {
-  it('the line in the ten languages: «مسلم» ✦ App Store in Arabic, «·» elsewhere, never the letter i before the name', () => {
-    expect(storeMark('ar', false)).toEqual({ line: '«مسلم» ✦ App Store', rtl: true, url: 'https://apps.apple.com/app/id6822315551' })
+  it('the line in the ten languages: «مسلم» · App Store, «·» in every language, never the letter i before the name', () => {
+    expect(storeMark('ar', false)).toEqual({ line: '«مسلم» · App Store', rtl: true, url: 'https://apps.apple.com/app/id6822315551' })
     expect(storeMark('en', false).line).toBe('Muslim · App Store')
     expect(storeMark('ur', false)).toMatchObject({ line: 'مسلم · App Store', rtl: true })
     expect(storeMark('hi', false).line).toBe('मुस्लिम · App Store')
@@ -46,17 +46,17 @@ describe('§3 the foot of the share images', () => {
       expect(m.url).toBe(APP_STORE_URL)
     }
     // an unknown language: the Arabic line
-    expect(storeMark('xx', false).line).toBe('«مسلم» ✦ App Store')
+    expect(storeMark('xx', false).line).toBe('«مسلم» · App Store')
   })
 
   it('Android: the App Store link until a Play Store link exists, then the Play Store by its name (add-on 0072-add179 §3)', () => {
     expect(PLAY_STORE_URL).toBeNull()
     expect(storeLink(true)).toEqual({ url: APP_STORE_URL, store: 'App Store' })
-    expect(storeMark('ar', true).line).toBe('«مسلم» ✦ App Store')
+    expect(storeMark('ar', true).line).toBe('«مسلم» · App Store')
     const play = 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim'
     expect(storeLink(true, play)).toEqual({ url: play, store: 'Play Store' })
     expect(storeLink(false, play)).toEqual({ url: APP_STORE_URL, store: 'App Store' })
-    expect(storeMark('ar', true, play)).toEqual({ line: '«مسلم» ✦ بلاي ستور', rtl: true, url: play })
+    expect(storeMark('ar', true, play)).toEqual({ line: '«مسلم» · بلاي ستور', rtl: true, url: play })
     expect(storeMark('en', true, play).line).toBe('Muslim · Play Store')
     expect(storeMark('ur', true, play).line).toBe('مسلم · پلے اسٹور')
   })

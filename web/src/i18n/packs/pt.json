@@ -3985,6 +3985,26 @@
   "buildSub": "Escolha cada parte você mesmo",
   "preview": "Pré-visualização"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Estilo do design",
+  "newBadge": "Novo",
+  "ornate": "Ornamentado",
+  "ornateSub": "Molduras douradas e pinturas",
+  "ink": "Tinta",
+  "inkSub": "Sereno, com a escrita em destaque",
+  "appearanceTitle": "Aparência",
+  "auto": "Automático com Fajr e Maghrib",
+  "autoSub": "Dia a partir do Fajr, noite a partir do Maghrib",
+  "system": "Conforme o ajuste do telemóvel",
+  "day": "Sempre dia",
+  "night": "Sempre noite",
+  "note": "Não muda enquanto lê; muda quando abre a aplicação ou passa de um ecrã para outro.",
+  "credit": "O estilo Tinta usa Markazi Text nos títulos e no texto de leitura, sob a SIL Open Font License.",
+  "licence": "Texto da licença",
+  "searchStyle": "estilo, tema, design, visual",
+  "searchAppearance": "aparência, escuro, claro, noite, dia, modo escuro",
+  "tapDone": "Toque em “{done}” depois de o dizer."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Aparência das ocasiões",
   "lookHint": "No Ramadan e nos dois Eids, a página inicial e a do Ramadan são enfeitadas com lanternas ou estrelas suspensas e depois voltam a ser como antes.",

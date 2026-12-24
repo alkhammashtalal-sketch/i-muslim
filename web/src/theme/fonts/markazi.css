@@ -1,0 +1,28 @@
+/* Markazi Text 400/500/600, the Arabic subset's own files (@fontsource/markazi-text 5.3.1, SIL OFL 1.1; the licence's text
+ * beside this file), held to the Arabic script. The package's per-subset sheets (arabic-600.css) name no unicode-range, and
+ * those files hold a Latin «A» (with «Á», «Ă» and a hyphen) as their accents' base: «Asr» and «Ankara» were drawn with a
+ * small Markazi A before Plex's letters. The space stays Markazi's, as the boards set their headings. */
+@font-face {
+  font-family: 'Markazi Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('@fontsource/markazi-text/files/markazi-text-arabic-400-normal.woff2') format('woff2');
+  unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Markazi Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('@fontsource/markazi-text/files/markazi-text-arabic-500-normal.woff2') format('woff2');
+  unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}
+@font-face {
+  font-family: 'Markazi Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('@fontsource/markazi-text/files/markazi-text-arabic-600-normal.woff2') format('woff2');
+  unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
+}

@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from 'react'
+import { lazy, useEffect, useId, useState, type FormEvent } from 'react'
 import { useI18n } from '../../i18n'
 import { getAyah } from '../../quran/api'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
@@ -19,12 +19,40 @@ import { clampKhatmaDays, KHATMA_DEFAULT_DAYS, KHATMA_MIN_DAYS, KHATMA_SUGGESTED
 import { WIRD } from '../wird/strings'
 import { KhatmaHadiths } from '../wird/KhatmaHadiths'
 import { ArtHeadpiece } from '../ornament/ArtKit'
+import { InStyle } from '../in-style'
 
 // «ختمتي» (add-ons 0072-add154 §٢, 0072-add163 §٢.2; board E1): a month by default, seven days shown as suggested, any
 // length from three days up; three days at the least in every plan the app makes (../wird/model.ts KHATMA_MIN_DAYS). The
 // hadiths of the khatma's length (from Talal's file of sunnah.com pages, add-on 0072-add165 §١) and Ibn Rajab's words on
 // the virtuous times are under the field: ../wird/KhatmaHadiths.tsx.
 const PRESETS = [KHATMA_DEFAULT_DAYS, KHATMA_SUGGESTED_DAYS, 15, 60]
+
+/** The same page in «حبر» (theme/ward/WardInk.tsx, the board wird.png of all-pages-1224), beside this one in a build with
+ *  VITE_THEME_INK=on only; in any other build it is null and its branch is dead code (v2/in-style.tsx). */
+const WardInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/ward/WardInk')) : null
+
+/** What this page says and does now, for its other drawing: every word, number and move the page's own. */
+export type WardView = {
+  back: () => void
+  /** Today's portion: its name, «من … إلى …», about how many pages after each prayer (0: not said), its first words. */
+  today: { name: string; range: string; perPrayer: number; first: { cut: string; more: boolean } | null } | null
+  start: () => void
+  finish: () => void
+  again: () => void
+  /** The khatma's name, how many portions are read and of how many; `parts`: a mark for each, or one bar past sixty. */
+  title: string
+  done: number
+  total: number
+  parts: boolean
+  reminder: { on: boolean; push: boolean; msg: string | null; toggle: () => void }
+  presets: readonly number[]
+  days: number
+  /** «مدة أختارها» chosen: its stepper and its field show. */
+  own: boolean
+  pick: (d: number | 'custom') => void
+  step: (days: number) => void
+  field: { value: string; set: (v: string) => void; submit: (e: FormEvent) => void }
+}
 
 /** «وردي» (reply 0032 C-5, boards WardAfter and WardAfterN): a khatma in a chosen number of days, today's portion,
  *  and how much is read. No day counter, no streak and no reproach: the next portion waits where the reader stopped
@@ -129,7 +157,7 @@ export function Ward() {
     </>
   )
 
-  return (
+  const ornate = (
     <div className="rd-page">
       <PageHead title={r.wardTitle} onBack={() => navigate('/quran')} />
       <section className="rd-card" style={{ padding: '14px 16px 12px' }} aria-labelledby="ward-today">
@@ -260,6 +288,43 @@ export function Ward() {
       </section>
     </div>
   )
+  if (!WardInk) return ornate
+  const own = custom || !PRESETS.includes(ward.days)
+  const setDays = (n: number) => (changeDays(n), setCustomValue(String(clampKhatmaDays(n))))
+  const v: WardView = {
+    back: () => navigate('/quran'),
+    today: today ? { name: fmt(r[portionTitle], { n: num(done + 1) }), range: fmt(r.wardFromTo, { from: label(today.from), to: label(today.to) }), perPrayer, first: first?.key === key ? first : null } : null,
+    start: () => today && navigate(quranPath(today.from[0], today.from[1])),
+    finish: () => {
+      change({ done: done + 1 })
+      reviewMoment('ward')
+    },
+    again: () => change({ done: 0 }),
+    title: khatmaTitle,
+    done,
+    total: list.length,
+    parts: segments,
+    reminder: { on: ward.reminder, push: pushOn, msg: pushMsg, toggle: () => void toggleReminder() },
+    presets: PRESETS,
+    days: ward.days,
+    own,
+    pick: (d) => {
+      if (d === 'custom') return setCustom(true)
+      setCustom(false)
+      changeDays(d)
+    },
+    step: setDays,
+    field: {
+      value: customValue,
+      set: setCustomValue,
+      submit: (e) => {
+        e.preventDefault()
+        const n = Number(toWesternDigits(customValue))
+        if (Number.isFinite(n) && n >= 1) setDays(n)
+      },
+    },
+  }
+  return <InStyle ink={<WardInk v={v} />} ornate={ornate} />
 }
 
 /** The in-app reminder (until part E): a line on the reader's index while today's portion waits. */

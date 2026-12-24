@@ -34,6 +34,7 @@ import { HifzLinks } from '../wird/HifzLinks'
 import { qadaStore } from '../wird/stores'
 import { WIRD } from '../wird/strings'
 import { useInk } from '../use-ink'
+import { InStyle } from '../in-style'
 
 export const GoalRemind = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemind })))
 export const GoalRemindNew = lazy(() => import('./GoalReminderSheet').then((m) => ({ default: m.GoalRemindNew })))
@@ -58,14 +59,19 @@ export const replan = (lang: string) => {
 // branch is dead code and its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the goals and their storage
 // are the same.
 const Premium = import.meta.env.VITE_POLISH_GOALS === 'on' ? lazy(() => import('../polish/goals/GoalsPremium')) : null
+// The same page in «حبر» (theme/goals/GoalsInk.tsx, the board goals.png of all-pages-1224), beside it in a build with
+// VITE_THEME_INK=on as well; in any other build it is null (v2/in-style.tsx).
+const GoalsInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_GOALS === 'on' ? lazy(() => import('../../theme/goals/GoalsInk')) : null
 
 export function Goals() {
-  if (import.meta.env.VITE_POLISH_GOALS === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_GOALS === 'on' && Premium) {
+    const ornate = (
       <Suspense fallback={null}>
         <Premium />
       </Suspense>
     )
+    return GoalsInk ? <InStyle ink={<GoalsInk />} ornate={ornate} /> : ornate
+  }
   return <GoalsBefore />
 }
 

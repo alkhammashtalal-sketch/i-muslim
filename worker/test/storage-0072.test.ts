@@ -85,6 +85,7 @@ const INVENTORY = [
   'muslim.ask.saved.v1', // «احفظ الإجابة» (B19)
   'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19)
   'imuslim.downloads.wifiOnly.v1', // «التنزيل على الواي فاي فقط» and the queue that waits for Wi-Fi (B22, web/src/v2/polish/reciters/wifi-only.ts)
+  'muslim.style.v1', // «نمط التصميم» and «المظهر», the «حبر» style's choice on this device (VITE_THEME_INK, web/src/theme/ink-prefs.ts), a setting kept by «احذف نشاطي»
   'muslim.home.cards.v1',
   // B16 (VITE_POLISH_CALENDAR): «مناسباتي» and «صيامي», on the phone and in the iCloud copy (native/my-calendar.ts)
   'muslim.myEvents.v1',
@@ -247,7 +248,7 @@ describe('1. the inventory: one storage for every file', () => {
     keys.delete('muslim.index.by')
     for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(103) // the Eid's word said late, once (eid-late.ts) + the occasions' look and gold (islamic-art-1224) + 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
+    expect(INVENTORY).toHaveLength(104) // «نمط التصميم» (ink-foundation-140) + the Eid's word said late, once (eid-late.ts) + the occasions' look and gold (islamic-art-1224) + 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

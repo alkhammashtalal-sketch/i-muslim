@@ -20,7 +20,7 @@ import { namePath, numLabel, type NameDay } from './name-day-api'
 import { SHAMSA_SRC } from './NameCard'
 import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
-import { countSepOf } from '../../../i18n/digits'
+import { joinOf } from '../arabic-marks'
 import { useDaySky } from '../day-clock'
 import { langDir } from '../../../../../shared/langs'
 import { lightOf } from '../../home/wcard/wcard-model'
@@ -104,7 +104,7 @@ function NameSky({ d, open }: { d: NameDay; open: boolean }) {
   const c = NAME_CARD[lang] ?? NAME_CARD.ar
   const num = numFmt(lang)
   const place = numLabel(d.entry, num)
-  const line = [place && fmt(c.ofCount, { n: place, count: num(d.count) }), (NAME_DAY[lang] ?? NAME_DAY.ar).title].filter(Boolean).join(countSepOf(lang))
+  const line = joinOf(place && fmt(c.ofCount, { n: place, count: num(d.count) }), (NAME_DAY[lang] ?? NAME_DAY.ar).title)
   return (
     <WSky as="span" seed={21} clear={NAME_CLEAR} className={`wc-namesky${open ? ' is-open' : ''}`} testId="wc-name-sky">
       <span className="wc-shamsa" aria-hidden="true">
@@ -292,9 +292,7 @@ export function NamePagesBody({ d }: { d: NameDay }) {
         </span>
       </span>
       <span className="sr-only" aria-live="polite">
-        {pages[at].label}
-        {countSepOf(lang)}
-        {fmt(w.navPage, { b: '', n: num(at + 1), t: num(pages.length) }).replace(/^[\s،,]+/, '')}
+        {joinOf(pages[at].label, fmt(w.navPage, { b: '', n: num(at + 1), t: num(pages.length) }).replace(/^[\s،,]+/, ''))}
       </span>
     </CardBody>
   )

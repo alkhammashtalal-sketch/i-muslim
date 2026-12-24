@@ -10,9 +10,9 @@
 //     time · بعد …» (15); the path keeps to the lower third, never under them.
 // The opening's one motion (motion-premium.md): the sun runs along the path to now once, the gold past growing with it,
 // in the tokens' slow duration (200 ms, CLAUDE.md §11); with «تقليل الحركة» it is in its place at once.
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { MOTION, reduced } from '../../motion/tokens'
-import { BOARD, crescentD, keepClear, nightStars, openingAt, pathD, pathPoint, sparkPoints, star8Points, type HeroSky as Sky } from './hero-model'
+import { BOARD, crescentD, keepClear, nightStars, openingAt, pathD, pathPoint, sparkPoints, star8Points, type Box4, type HeroSky as Sky } from './hero-model'
 import moon from './art/ms-moon.png'
 import sun from './art/ms-sun.png'
 
@@ -42,6 +42,41 @@ function useOpening(run: boolean): number {
   return u
 }
 
+/** The words' lines as they stand in this language and at this size, 10 px wider on every side, in the board's units: the
+ *  night's stars keep out of them (the council of 24 Dec 2026, item 1; the board's own heading is narrower than «٥:٠٧ ص،
+ *  بعد ٧ ساعات و٢٩ دقيقة»). */
+function useWords(night: boolean, text: string) {
+  const card = useRef<HTMLElement>(null)
+  const [lines, setLines] = useState<Box4[]>([])
+  useLayoutEffect(() => {
+    const el = card.current
+    const svg = el?.querySelector('.tp-sky')
+    if (!night || !el || !svg) return
+    const measure = () => {
+      const s = svg.getBoundingClientRect()
+      if (!(s.width > 0)) return
+      const k = BOARD.w / s.width
+      const line = document.createRange()
+      setLines(
+        [...el.querySelectorAll('.tp-hero-words p')].flatMap((p) => {
+          line.selectNodeContents(p)
+          return [...line.getClientRects()].map((b): Box4 => [(b.left - s.left - 10) * k, (b.top - s.top - 10) * k, (b.right - s.left + 10) * k, (b.bottom - s.top + 10) * k])
+        }),
+      )
+    }
+    measure()
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(measure) : null
+    ro?.observe(el)
+    let alive = true
+    void document.fonts?.ready.then(() => alive && measure())
+    return () => {
+      alive = false
+      ro?.disconnect()
+    }
+  }, [night, text])
+  return { card, clear: (o: { x: number; y: number; r: number }) => !lines.some(([a, b, c, d]) => o.x + o.r > a && o.x - o.r < c && o.y + o.r > b && o.y - o.r < d) }
+}
+
 export function HeroSky({ sky, rtl, label, name, line, testId = 'times-hero' }: Props) {
   const u = useOpening(!sky.night)
   const { pastTo, sunAt } = openingAt(sky, u)
@@ -49,13 +84,14 @@ export function HeroSky({ sky, rtl, label, name, line, testId = 'times-hero' }: 
   const g = BOARD
   const keep = keepClear(rtl)
   const stars = useMemo(() => (sky.night ? nightStars(rtl) : null), [sky.night, rtl])
+  const { card, clear } = useWords(sky.night, `${label}${name}${line.at}${line.until}`)
   const five = [T.fajr, T.dhuhr, T.asr, T.maghrib, T.isha].map(ms)
   const dot = sky.night ? '#f4e3b5' : '#fff8e6'
   const ring = '#f1d391'
   const sunP = sunAt != null ? pathPoint(sunAt, T, rtl) : null
   const id = sky.night ? 'n' : 'd'
   return (
-    <section className={`tp-hero${sky.night ? ' is-night' : ' is-day'}`} data-testid={testId} data-night={sky.night ? '' : undefined} data-next={sky.next} data-open={u < 1 ? '' : undefined}>
+    <section ref={card} className={`tp-hero${sky.night ? ' is-night' : ' is-day'}`} data-testid={testId} data-night={sky.night ? '' : undefined} data-next={sky.next} data-open={u < 1 ? '' : undefined}>
       <svg className="tp-sky" viewBox={`0 0 ${g.w} ${g.h}`} aria-hidden="true" focusable="false" preserveAspectRatio="xMidYMax meet">
         <defs>
           <radialGradient id={`tp-haze-${id}`} cx=".5" cy=".5" r=".5">
@@ -96,13 +132,13 @@ export function HeroSky({ sky, rtl, label, name, line, testId = 'times-hero' }: 
         {sky.night && stars ? (
           <>
             <ellipse cx="300" cy="110" rx="330" ry="80" fill={`url(#tp-haze-${id})`} transform="rotate(-12 300 110)" />
-            {stars.sparks.map((s, i) => (
+            {stars.sparks.filter(clear).map((s, i) => (
               <g key={`s${i}`}>
                 <polygon points={sparkPoints(s.x, s.y, s.r)} fill="#f4e3b5" opacity={s.op} />
                 {s.r > 5 && <circle cx={s.x.toFixed(1)} cy={s.y.toFixed(1)} r={(s.r * 2).toFixed(1)} fill={`url(#tp-mglow-${id})`} opacity=".5" />}
               </g>
             ))}
-            {stars.dots.map((d, i) => (
+            {stars.dots.filter(clear).map((d, i) => (
               <circle key={`d${i}`} cx={d.x.toFixed(1)} cy={d.y.toFixed(1)} r={d.r} fill="#fff3d0" opacity={d.op} />
             ))}
             <circle cx={keep.moonAt.x} cy={keep.moonAt.y} r="62" fill={`url(#tp-mglow2-${id})`} />

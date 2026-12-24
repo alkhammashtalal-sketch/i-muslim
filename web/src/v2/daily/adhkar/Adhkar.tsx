@@ -32,6 +32,7 @@ import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
 import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type NotesFile, type TimeKey } from './Virtue'
+import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
 import { ADHKAR_FOCUS } from './focus/flag'
 import { adhkarHaptics } from './focus/haptics'
@@ -56,6 +57,12 @@ const AdhkarFocus = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => impor
  *  build both are null, the branches are dead code, and the page is as it was. */
 const PremiumHome = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/AdhkarPremium').then((m) => ({ default: m.AdhkarHome }))) : null
 const PremiumList = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/AdhkarPremium').then((m) => ({ default: m.ListFrame }))) : null
+/** «حبر» (relay/w1/topics/design-system-ink.md; the boards adhkar.png and dhikr.png of all-pages-1224): the reading mode, the
+ *  home and a list in the reader's other style, each beside its ornate chunk, in a build with VITE_THEME_INK=on only; in any
+ *  other build they are null and the branches are dead code (v2/in-style.tsx). */
+const FocusInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('../../../theme/adhkar/FocusInk')) : null
+const HomeInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/AdhkarInk').then((m) => ({ default: m.AdhkarHomeInk }))) : null
+const ListInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/AdhkarInk').then((m) => ({ default: m.ListInk }))) : null
 /** The premium home's second choice in ?part=, «أذكار وأدعية» (its first is the situations', MAWAQIF_TAB). */
 const DUAS_TAB = 'duas'
 
@@ -148,6 +155,7 @@ function DhikrCard({
   grade,
   tier,
   attribution,
+  composed,
   tr,
   counter,
   virtue,
@@ -162,6 +170,9 @@ function DhikrCard({
   grade: string | null
   tier: string
   attribution: string | null
+  /** 3008's morning (0049-add1 أ): our own line, that the hadith has the evening's words, right under the source and never
+   *  folded (the council of 24 Dec 2026, second list, item 1): who reads the box and the grade reads it too. */
+  composed?: ReactNode
   /** The language row's grade and takhrij beside the Arabic (add-on 0072-add160). */
   tr: TrSource | null
   counter?: ReactNode
@@ -198,6 +209,7 @@ function DhikrCard({
           </span>
         )}
       </div>
+      {composed}
       <TrSourceLine tr={tr} tier={tier} />
       {counter}
       {virtue}
@@ -233,6 +245,13 @@ export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; par
       grade={h.grade}
       tier={h.tier}
       attribution={h.attribution}
+      composed={
+        h.composed && (
+          <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
+            {s.composedLine}
+          </p>
+        )
+      }
       tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
       counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
       virtue={<VirtueBlock h={h} part={part} notes={notes} />}
@@ -243,11 +262,6 @@ export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; par
         )
       }
     >
-      {h.composed && (
-        <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
-          {s.composedLine}
-        </p>
-      )}
       <FoldBody h={h} />
     </DhikrCard>
   )
@@ -485,12 +499,41 @@ export function Adhkar() {
           : (situation(ADHKAR_SECTIONS[c][0])?.name[lang] ?? c)
         : s.cat[c]
 
-  if (AdhkarFocus && part && view === 'focus')
-    return (
+  if (AdhkarFocus && part && view === 'focus') {
+    const ornate = (
       <Suspense fallback={<Loading />}>
         <AdhkarFocus key={part} part={part} items={state.items as AdhkarItem[] | undefined} error={!!state.error} onRetry={load} opened={opened} say={say} notes={notes} m2={m2} onList={showList} />
       </Suspense>
     )
+    if (!FocusInk) return ornate
+    // «حبر»'s chips over the dhikr: another list in place of this one, so «back» still comes home
+    const swap = (c: AdhkarPart) => {
+      const q = new URLSearchParams(location.search)
+      q.set('part', c)
+      q.delete('hadith')
+      q.delete('i')
+      history.replaceState(history.state, '', `${location.pathname}?${q.toString()}`)
+      // with its dhikrs still to come: the list before it would be measured by this one's place, and that place written over
+      setState({})
+      setCatState(c)
+    }
+    // and «المواقف» over it: «back» from them comes back to the dhikr
+    const toHome = () => {
+      const q = new URLSearchParams(location.search)
+      q.set('part', MAWAQIF_TAB)
+      q.delete('hadith')
+      q.delete('i')
+      // (openToday's own mark: there is a page of the app to go back to, also where the reading was opened by a link)
+      history.pushState({ ...(history.state ?? {}), muslimToday: true }, '', `${location.pathname}?${q.toString()}`)
+      setCatState(MAWAQIF_TAB)
+    }
+    return (
+      <InStyle
+        ink={<FocusInk key={part} part={part} items={state.items as AdhkarItem[] | undefined} error={!!state.error} onRetry={load} opened={opened} say={say} notes={notes} m2={m2} onList={showList} onPart={swap} onHome={toHome} />}
+        ornate={ornate}
+      />
+    )
+  }
 
   // The page's lists under the chips (and, in the premium design, under its painted header in place of them).
   const body = (
@@ -522,18 +565,32 @@ export function Adhkar() {
   )
 
   if (PremiumHome && PremiumList) {
-    if (cat === MAWAQIF_TAB || cat === DUAS_TAB)
-      return (
+    if (cat === MAWAQIF_TAB || cat === DUAS_TAB) {
+      const choice = cat === DUAS_TAB ? 'duas' : 'mawaqif'
+      const ornate = (
         <Suspense fallback={<div className="dt-screen" />}>
-          <PremiumHome choice={cat === DUAS_TAB ? 'duas' : 'mawaqif'} onChoice={setCat} onOpen={setCat} />
+          <PremiumHome choice={choice} onChoice={setCat} onOpen={setCat} />
         </Suspense>
       )
-    return (
+      return HomeInk ? <InStyle ink={<HomeInk choice={choice} onChoice={setCat} onOpen={setCat} />} ornate={ornate} /> : ornate
+    }
+    const ornate = (
       <Suspense fallback={<div className="dt-screen" />}>
         <PremiumList title={chipName(cat)} ink={INK}>
           {body}
         </PremiumList>
       </Suspense>
+    )
+    if (!ListInk) return ornate
+    return (
+      <InStyle
+        ink={
+          <ListInk title={chipName(cat)} ink={INK}>
+            {body}
+          </ListInk>
+        }
+        ornate={ornate}
+      />
     )
   }
 

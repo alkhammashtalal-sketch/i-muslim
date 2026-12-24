@@ -1,7 +1,10 @@
 // Reply 0032 C: the Mushaf positions (web/src/v2/reading/meta.ts, numbers from QuranData) and GET /api/quarters (the
 // quarters' opening words cut from D1's own text).
+import fs from 'node:fs'
+import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
-import { firstWords, isSajda, juzOf, pageOf, portions, quarterInfo, SAJDA, SURA_AYAT, SURA_TYPE } from '../../web/src/v2/reading/meta'
+import { firstWords, isSajda, JUZ, juzOf, pageOf, portions, quarterInfo, SAJDA, SURA_AYAT, SURA_TYPE } from '../../web/src/v2/reading/meta'
+import mushaf from '../../web/src/v2/reading/quran-meta.json'
 import type { Env } from '../src/index'
 import { handleReader } from '../src/reader'
 import { buildDb, hasFullData, rawRecord } from './d1-sqlite'
@@ -41,9 +44,26 @@ describe('Mushaf positions', () => {
     expect(portions(30)).toHaveLength(30)
     expect(portions(30)[0]).toEqual({ from: [1, 1], to: [2, 141] })
   })
-  it('first words: four, the quarter sign counted apart, «more» only when the ayah goes on', () => {
-    expect(firstWords('۞ a b c d e f')).toEqual({ cut: '۞ a b c d', more: true })
-    expect(firstWords('a b c d')).toEqual({ cut: 'a b c d', more: false })
+  // the council of 24 Dec, item 9: four words made ayat say what they do not («ولا تجادلوا أهل الكتاب …», 29:46)
+  it('first words: to the first mark a reader may stop at, with it; not at ۙ, nor after a number of words; else the ayah whole', () => {
+    for (const mark of ['ۖ', 'ۗ', 'ۘ', 'ۚ', 'ۛ']) {
+      expect(firstWords(`۞ a b c d e ${mark} f g`)).toEqual({ cut: `۞ a b c d e ${mark}`, more: true })
+      expect(firstWords(`a b${mark} c`), 'the mark on the word itself').toEqual({ cut: `a b${mark}`, more: true })
+    }
+    expect(firstWords('a ۙ b ۚ c')).toEqual({ cut: 'a ۙ b ۚ', more: true })
+    expect(firstWords('a b c d e f g h')).toEqual({ cut: 'a b c d e f g h', more: false })
+    expect(firstWords('')).toEqual({ cut: '', more: false })
+  })
+  it('the repository’s own ayat (data/samples): each opening is the ayah’s letters from its start, ending at a stop or at its end', () => {
+    const rows = fs.readFileSync(path.resolve(import.meta.dirname, '../../data/samples/quran.sample.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l) as { text: string })
+    let cut = 0
+    for (const { text } of rows) {
+      const w = firstWords(text)
+      expect(text.startsWith(w.cut)).toBe(true)
+      expect(w.more ? /[ۖۗۘۚۛ]$/.test(w.cut) : w.cut === text, text).toBe(true)
+      cut += w.more ? 1 : 0
+    }
+    expect(cut).toBeGreaterThan(0)
   })
 })
 
@@ -64,6 +84,16 @@ describe.skipIf(!hasFullData)('GET /api/quarters on the full data', () => {
       expect(x.page).toBe(pageOf(x.sura, x.aya))
     }
     expect(q[1]).toMatchObject({ sura: 2, aya: 26, page: 5, more: true })
-    expect(q[1].first.split(' ')).toHaveLength(5) // ۞ and four words
+    expect(q[1].first).toMatch(/^۞ .* ۚ$/) // to its first stop
+  })
+  it('no opening is cut but at a stop: the thirty juz, the 240 quarters, and every start of every plan of a khatma', () => {
+    const starts = new Set([...JUZ, ...(mushaf.quarters as [number, number][]), ...Array.from({ length: 602 }, (_, i) => portions(i + 3).map((p) => p.from)).flat()].map((p) => p.join(':')))
+    expect(starts.size).toBeGreaterThan(700)
+    for (const k of starts) {
+      const { text } = rawRecord(`quran:${k}`)!
+      const w = firstWords(text)
+      expect(text.startsWith(w.cut), k).toBe(true)
+      expect(w.more ? /[ۖۗۘۚۛ]$/.test(w.cut) : w.cut === text, `${k}: ${w.cut}`).toBe(true)
+    }
   })
 })

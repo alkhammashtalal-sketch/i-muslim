@@ -18,7 +18,7 @@ const REST = 4
 
 /** The fade before the floating bar (G1 #1): an element of its own on the body, fixed under the bar (z-index 19, the bar
  *  20, the page 1; the welcome, the journey and the sheets above all), as tall as the bar's top from the screen's foot and
- *  44 px more (polish-g1.css). It is there while the bar is shown and goes when the bar hides (bar-hide.ts) or the page
+ *  16 px more, 44 on the home (polish-g1.css). It is there while the bar is shown and goes when the bar hides (bar-hide.ts) or the page
  *  has none, so App.tsx draws nothing for it. */
 function fadeBeforeBar() {
   const fade = document.createElement('div')
@@ -39,6 +39,7 @@ function fadeBeforeBar() {
     }
     fade.classList.toggle('is-hidden', !n || n.classList.contains('is-hidden'))
     fade.classList.toggle('on-paper', !!document.querySelector('.mh-page.is-paper'))
+    fade.classList.toggle('at-home', !!document.querySelector('.v2-home, .mh-page'))
     // the fade's two gold rails continue the page's margin rules: none where the page draws none, the default look
     // (talal-1216 §4, mihrab.css) and «المخطوطة المذهّبة» (codex.css). Read from the look's marks, not the computed
     // style: sync runs on the page's mutations, and a style read there forced a second style pass in every scrolled

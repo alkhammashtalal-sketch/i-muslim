@@ -37,6 +37,8 @@ const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome
 const LISTEN_CHUNK =
   /[\\/]src[\\/](?:components[\\/](?:Ornaments|Sheet)\.tsx|config[\\/](?:reciter-names|voice-guard|voice-mode)\.json|listen[\\/]|quran[\\/](?:AyahEnd\.tsx|Listen\.tsx|(?:download|qf|recitation|word)-strings\.ts|recitation\.ts)|trust[\\/]sacred\.ts|v2[\\/]reading[\\/](?:Downloads|NowPlaying|ReciterAvatar|RepeatSheet)\.tsx|v2[\\/]reading[\\/](?:display-strings|player-strings|repeat|store|strings)\.ts|v2[\\/]reading[\\/](?:icons|ui)\.tsx|v2[\\/]reading[\\/]photos[\\/]|voice[\\/](?:session|speaker)\.ts)/
 const DAILY_CHUNK = /[\\/]data[\\/](?:daily-ayat|salaf-daily)\.json$|[\\/]src[\\/](?:v2[\\/]daily[\\/]names[\\/]strings-name-day|v2[\\/]daily[\\/]salaf[\\/]salaf-model|v2[\\/]home[\\/]daily-ayah)\.ts$/
+/** The file that gives a screen its drawing in the reader's style, «حبر» or «مزخرف». */
+const IN_STYLE = /[\\/]src[\\/]v2[\\/]in-style\.tsx$/
 // The FormatJS polyfill and its four languages' data (web/src/i18n/intl-polyfill.ts, add-on 0072-add159): named intl-*.
 const INTL_CHUNK = /[\\/]node_modules[\\/]@formatjs[\\/]|[\\/]src[\\/]i18n[\\/]intl-(?:polyfill-load|hijri-cldr)\./
 /** One language's data: a JSON file named by its code (web/src/i18n/packs/fa.json, data/names-i18n/tr.json, …), named lang-* in
@@ -69,6 +71,14 @@ export default defineConfig(({ mode }) => {
     configResolved(c) {
       outDir = path.resolve(c.root, c.build.outDir)
     },
+  }
+
+  // src/v2/in-style.tsx (a screen in the reader's style, «حبر» or «مزخرف») does nothing by being read: said to the bundler,
+  // so a build without VITE_THEME_INK, where no screen uses it, keeps no edge from a screen's file to the file it stands in
+  // (the month asked for the adhkar's 115 KB when it opened).
+  const inStylePure: Plugin = {
+    name: 'muslim-in-style-pure',
+    transform: { filter: { id: IN_STYLE }, handler: () => ({ moduleSideEffects: false }) },
   }
 
   // The native build's entry (add-on 0072-add25): src/main-native.tsx loads the device's storage, then main.tsx.
@@ -271,6 +281,10 @@ export default defineConfig(({ mode }) => {
               // modules named (no dependencies pulled in), and only those read at start: nothing else loads for it.
               { name: 'Listen', test: LISTEN_CHUNK, tags: ['$initial'], priority: 50, includeDependenciesRecursively: false },
               { name: 'salaf-model', test: DAILY_CHUNK, tags: ['$initial'], priority: 50, includeDependenciesRecursively: false },
+              // «حبر»: the file that chooses a screen's drawing (src/v2/in-style.tsx), read by every screen that has two, in
+              // a file of its own: the bundler stood it in the adhkar's words (Words.tsx, 116 KB), and the month, which
+              // reads nothing else there, asked for them all. In a build without VITE_THEME_INK no screen reads it.
+              { name: 'in-style', test: IN_STYLE, priority: 60, includeDependenciesRecursively: false },
             ],
           },
           chunkFileNames: (chunk: { name: string; moduleIds: readonly string[] }) =>
@@ -296,6 +310,7 @@ export default defineConfig(({ mode }) => {
       outDirOf,
       // the premium switches' own strings only in a build with the switch on (flag-packs.ts)
       flagPacks({ ...process.env, ...env }),
+      inStylePure,
       react(),
       noPageFonts,
       noOldGrounds,

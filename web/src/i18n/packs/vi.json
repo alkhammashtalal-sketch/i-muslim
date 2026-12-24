@@ -3902,6 +3902,26 @@
   "buildSub": "Tự chọn từng phần",
   "preview": "Xem trước"
  },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Phong cách thiết kế",
+  "newBadge": "Mới",
+  "ornate": "Trang trí",
+  "ornateSub": "Khung vàng và tranh vẽ",
+  "ink": "Mực",
+  "inkSub": "Tĩnh lặng, chữ viết là trọng tâm",
+  "appearanceTitle": "Giao diện",
+  "auto": "Tự động theo Fajr và Maghrib",
+  "autoSub": "Ngày từ Fajr, đêm từ Maghrib",
+  "system": "Theo cài đặt của điện thoại",
+  "day": "Luôn là ngày",
+  "night": "Luôn là đêm",
+  "note": "Không đổi khi bạn đang đọc; đổi khi bạn mở ứng dụng hoặc chuyển giữa các màn hình.",
+  "credit": "Phong cách Mực dùng phông Markazi Text cho tiêu đề và văn bản đọc, theo SIL Open Font License.",
+  "licence": "Văn bản giấy phép",
+  "searchStyle": "phong cách, chủ đề, thiết kế, giao diện",
+  "searchAppearance": "giao diện, tối, sáng, đêm, ngày, chế độ tối",
+  "tapDone": "Nhấn “{done}” sau khi bạn đã đọc."
+ },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Giao diện dịp đặc biệt",
   "lookHint": "Trong tháng Ramadan và hai ngày Eid, trang chính và trang Ramadan được trang trí bằng đèn lồng hoặc ngôi sao treo, rồi trở lại như cũ.",
