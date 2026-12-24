@@ -6,8 +6,10 @@
 // The finger's places (BOX in app.js) are the real buttons' boxes read from the page.
 //   node site/scripts/tour-shots.mjs <web/dist> [lang,lang…] [--only look,…] [--debug <dir>]
 // Playwright's Chrome runs: it takes a web slot (CLAUDE.md §12, skill heavy-locks).
-// Writes site/public/img/s/<lang>-{welcome,home,nav,muezzins,library,look,adhkar}.webp and the BOX and META lines of
-// site/public/app.js (entries of other screens kept).
+// Writes site/public/img/s/<lang>-{welcome,home,nav,muezzins,library,look,adhkar,ramadan}.webp and the BOX and META
+// lines of site/public/app.js (entries of other screens kept). «رمضان» (/today/ramadan) is taken at its own clock, an
+// evening of Ramadan 1448 before Maghrib; `--only ramadan` takes it alone. Run site-build.mjs after it: the tour shows
+// that step only in the languages whose picture facts.js lists.
 import fs from 'node:fs'
 import path from 'node:path'
 import { createRequire } from 'node:module'
@@ -47,7 +49,7 @@ function iosInit({ lang, welcome }) {
     WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     Network: { getStatus: () => ({ connected: true, connectionType: 'wifi' }) },
     Preferences: { get: () => ({ value: null }), set: () => ({}), remove: () => ({}), keys: () => ({ keys: [] }) },
-    App: { getInfo: () => ({ name: 'مسلم', id: 'app', build: '37', version: '1.3.2' }), getState: () => ({ isActive: true }), getLaunchUrl: () => ({}) },
+    App: { getInfo: () => ({ name: 'مسلم', id: 'app', build: '46', version: '1.4.0' }), getState: () => ({ isActive: true }), getLaunchUrl: () => ({}) },
     Device: { getLanguageCode: () => ({ value: lang }), getInfo: () => ({ platform: 'ios', operatingSystem: 'ios', osVersion: '26.1' }) },
   }
   window.CapacitorCustomPlatform = { name: 'ios', plugins: {} }
@@ -361,6 +363,39 @@ async function extraScreens(lang) {
   await ctx.close()
 }
 
+/** «رمضان» (/today/ramadan) on 15 February 2027 at 17:20 in Riyadh: a day of Ramadan 1448 between Asr and Maghrib, so
+ *  the head counts to iftar and «عند الإفطار» is open; the default look, as the other steps. A page that is not in
+ *  Ramadan, or whose iftar section is shut, is not pictured. */
+const RAMADAN_AT = '2027-02-15T17:20:00+03:00'
+async function ramadanScreen(lang) {
+  const ctx = await browser.newContext({ viewport: { width: W, height: VIEW_H }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, locale: lang, timezoneId: 'Asia/Riyadh', serviceWorkers: 'block', colorScheme: 'light', reducedMotion: 'reduce', bypassCSP: true })
+  await ctx.route(`${NEXT}/**`, async (r) => {
+    if (r.request().method() !== 'GET') return r.abort()
+    try {
+      const resp = await r.fetch({ timeout: 20_000 })
+      await r.fulfill({ response: resp, headers: { ...resp.headers(), 'access-control-allow-origin': ORIGIN } })
+    } catch {
+      await r.abort()
+    }
+  })
+  await ctx.route(/open-meteo\.com/, (r) => r.abort())
+  const page = await ctx.newPage()
+  await page.clock.install({ time: new Date(RAMADAN_AT) })
+  await page.addInitScript(iosInit, { lang, welcome: true })
+  await page.goto(`${ORIGIN}/`)
+  await page.getByTestId('welcome-start').click({ timeout: 30_000 })
+  await page.locator('.mh-set').first().waitFor({ timeout: 30_000 })
+  await page.evaluate(() => (history.pushState(null, '', '/today/ramadan'), dispatchEvent(new PopStateEvent('popstate'))))
+  await page.locator('[data-testid=ramadan-head][data-phase=ramadan]').waitFor({ timeout: 20_000 })
+  await page.locator('[data-testid=ramadan-iftar][data-open=true]').waitFor({ timeout: 20_000 })
+  await settle(page, 2500)
+  await page.addStyleTag({ content: 'nav.v2-nav{visibility:hidden!important}' })
+  const png = await page.screenshot({ animations: 'disabled', caret: 'hide' })
+  out(lang, 'ramadan', await webp(png), VIEW_H, await topColour(png))
+  if (dbg) fs.writeFileSync(path.join(dbg, `${lang}-ramadan.png`), png)
+  await ctx.close()
+}
+
 /** app.js's BOX and META lines, this run's entries over the old ones. */
 function writeApp() {
   const p = path.join(PUBLIC, 'app.js')
@@ -381,7 +416,11 @@ try {
   for (const lang of LANGS) {
     const t0 = Date.now()
     try {
-      await (args.includes('--extra') ? extraScreens(lang) : oneLanguage(lang))
+      if (args.includes('--extra')) await extraScreens(lang)
+      else {
+        if (!ONLY || ONLY.some((n) => n !== 'ramadan')) await oneLanguage(lang)
+        if (!ONLY || ONLY.includes('ramadan')) await ramadanScreen(lang)
+      }
       console.log(`${lang}: ${Object.keys(BOX[lang] ?? {}).join(' ')} (${Math.round((Date.now() - t0) / 1000)} s)`)
     } catch (e) {
       console.log(`${lang}: FAILED ${String(e).split('\n')[0]}`)
