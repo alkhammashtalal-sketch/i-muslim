@@ -355,10 +355,19 @@
   margin-top: 4px !important;
   opacity: 0.95;
 }
-/* by day (sunrise to Maghrib) the small lines over the sky in the navy and the light halo of the prayers' names on the path
- * (sunpath.ts THEMES lab, halo): white there was 2.1:1 on the date and 3.8:1 on the city (the council, 24 December, item 11).
- * The day and the month, large, and everything by night stay white. */
-.mh-hero-in[data-phase='day'] .mh-city,
+/* by day (sunrise to Maghrib) the small lines at 4.5:1 or more (the council, 24 December, item 11: white was 2.1 on the date and
+ * 3.8 on the city). The date, over the pale of the sky, in the navy and the light halo of the prayers' names on the path
+ * (sunpath.ts THEMES lab, halo). The city is over its deep blue, where that navy is 1.9 to 3.4: white as the day under it, in a
+ * soft navy shade. The day and the month, large, and everything by night stay white. */
+.mh-hero-in[data-phase='day'] .mh-city {
+  font-weight: 600;
+  opacity: 1;
+  text-shadow:
+    0 0 2px rgba(12, 34, 84, 0.8),
+    0 0 5px rgba(12, 34, 84, 0.7),
+    0 0 12px rgba(12, 34, 84, 0.6),
+    0 1px 20px rgba(12, 34, 84, 0.5);
+}
 .mh-hero-in[data-phase='day'] .mh-gdate {
   font-weight: 600;
   opacity: 1;
@@ -370,7 +379,6 @@
     0 0 14px rgba(255, 255, 255, 0.75),
     0 0 22px rgba(255, 255, 255, 0.6);
 }
-.mh-hero-in[data-sky='maghrib'] .mh-city,
 .mh-hero-in[data-sky='maghrib'] .mh-gdate {
   color: #1c2747;
 }
