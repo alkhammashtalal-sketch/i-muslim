@@ -1,8 +1,9 @@
 import { useEffect, useState, type RefObject } from 'react'
 import { BAR, barTracker } from './bar-hide'
 
-/** Whether the floating bar is hidden now (./bar-hide.ts): the page's own scrolling column (main#main.scroll, heard on
- *  the document, so a new page's column needs no new listener; a sheet's or a list's own scrolling is not the page's),
+/** Whether the floating bar is hidden now (./bar-hide.ts): the page's own scrolling column (main#main.scroll, or in the
+ *  premium design the page itself, .pe: «المكتبة», «القرّاء»; not «اسأل»'s start screen, whose box keeps the bar's room;
+ *  heard on the document, so a new page's column needs no new listener; a sheet's or a list's own scrolling is not the page's),
  *  a pause in it, a tap in the top strip or on the header away from its buttons, the focus moving into the bar.
  *  `pageKey` changes with the page: every page starts with the bar shown. `on` false (no bar on this page): nothing is
  *  listened to. The scrolling's bookkeeping stays out of React (bar-hide.ts barTracker): the app renders again only
@@ -17,7 +18,8 @@ export function useBarAutoHide(navRef: RefObject<HTMLElement | null>, on: boolea
     let idle = 0
     const onScroll = (e: Event) => {
       const el = e.target as HTMLElement | null
-      if (!el || el.id !== 'main' || !el.classList?.contains('scroll')) return
+      const of = el?.classList
+      if (!el || !of || !((el.id === 'main' && of.contains('scroll')) || (of.contains('pe') && !of.contains('ak')))) return
       dispatch({ kind: 'scroll', y: el.scrollTop, max: el.scrollHeight - el.clientHeight })
       clearTimeout(idle)
       idle = window.setTimeout(() => dispatch({ kind: 'idle' }), BAR.idleMs)

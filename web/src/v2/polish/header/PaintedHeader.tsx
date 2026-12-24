@@ -16,6 +16,7 @@ import { IconChevronBack } from '../../../components/Icons'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import type { Light } from '../../home/wcard/wcard-model'
 import { reduced } from '../../motion/tokens'
+import { longestWord } from '../../longest-word'
 import { BAR, bigHeight, SMALL, titleCentre } from './header-geometry'
 import moon from './art/moon.png'
 import sun from './art/sun.png'
@@ -50,9 +51,15 @@ export function PaintedHeader({ title, titleLang, pill, icon, lead, onBack, back
       const k = !scroller || hd <= 0 || reduced() ? 0 : Math.round(Math.min(1, Math.max(0, scroller.scrollTop / hd)) * 100) / 100
       if (k !== last) el.style.setProperty('--ph-k', String((last = k)))
     }
+    // what the measures come from: the width, the status area and the text's size. The header's own height changes at each
+    // frame of the shrink and is none of them, so the observer below measures nothing then.
+    let was = ''
     const measure = () => {
       const w = el.clientWidth
       const safe = parseFloat(getComputedStyle(el).paddingTop) || 0
+      const now = `${w} ${safe} ${getComputedStyle(document.documentElement).fontSize}`
+      if (now === was) return
+      was = now
       const hb = bigHeight(w, safe)
       hd = Math.max(0, hb - (safe + SMALL))
       el.style.setProperty('--ph-safe', `${safe}px`)
@@ -62,24 +69,54 @@ export function PaintedHeader({ title, titleLang, pill, icon, lead, onBack, back
       el.style.setProperty('--ph-ts', `${safe + BAR + (SMALL - BAR) / 2}px`)
       el.dataset.hb = String(hb)
       el.dataset.safe = String(safe)
+      fitTitle(titleCentre(w, hb) - safe - BAR)
       last = -1
       shrink()
+    }
+    // The title whole at both ends of the shrink (the phone's largest text on a small screen; a long title): its longest
+    // word never broken, and its lines within its row: big, no higher over the painted crescent's line than the bar's
+    // foot and the air of its own first line; small, the 62 under the bar, two lines of the title's usual size. Its own
+    // size where that holds, else less, in steps of a twentieth (--ph-f0, --ph-f1; painted-header.css).
+    const fitTitle = (over: number) => {
+      const title = el.querySelector<HTMLElement>('.ph-title')
+      if (!title) return
+      const ends: [k: string, name: string, tall: number][] = [
+        ['0', '--ph-f0', Math.max(96, 2 * (over + 8))],
+        ['1', '--ph-f1', SMALL - BAR + 12],
+      ]
+      for (const [k, name, tall] of ends) {
+        el.style.setProperty('--ph-k', k)
+        for (let f = 20; f >= 8; f--) {
+          el.style.setProperty(name, String(f / 20))
+          if (longestWord(title) <= title.clientWidth + 0.5 && title.offsetHeight <= tall) break
+        }
+      }
     }
     const onScroll = () => {
       if (!raf) raf = requestAnimationFrame(shrink)
     }
     measure()
+    let alive = true
+    // the title again in its own font, once it is there
+    void document.fonts?.ready.then(() => {
+      if (!alive) return
+      was = ''
+      measure()
+    })
     const ro = new ResizeObserver(measure)
     ro.observe(el)
+    const words = el.querySelector('.ph-title')
+    if (words) ro.observe(words)
     window.addEventListener('orientationchange', measure)
     scroller?.addEventListener('scroll', onScroll, { passive: true })
     return () => {
+      alive = false
       ro.disconnect()
       window.removeEventListener('orientationchange', measure)
       scroller?.removeEventListener('scroll', onScroll)
       cancelAnimationFrame(raf)
     }
-  }, [])
+  }, [title])
   return (
     <header ref={ref} className="ph" data-light={light} data-testid="painted-header" style={{ '--ph-k': 0 } as CSSProperties}>
       <div className="ph-big" aria-hidden="true" data-testid="ph-big" />

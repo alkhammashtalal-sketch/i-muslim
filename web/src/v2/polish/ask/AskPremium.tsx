@@ -471,6 +471,8 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
   // The page under the start screen's held box (ask-premium.css .ak-under): the page's screen-high paper and light, its
   // foot kept on the screen's foot (--ak-d: how far the box's foot stands above it, 0 while held, more at the page's
   // end) and its height the page's (--ak-h), set on the box itself, never through React (one rAF per frame of scroll).
+  // With the keyboard up the box stands over the start screen's head: its ornament, half under the box's edge, goes whole
+  // (.is-under); the words there are covered whole, or read whole over the box.
   useEffect(() => {
     const el = root.current
     const box = el?.querySelector<HTMLElement>('.ak-composer')
@@ -481,6 +483,12 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       const d = Math.max(0, el.getBoundingClientRect().bottom - box.getBoundingClientRect().bottom)
       box.style.setProperty('--ak-d', `${Math.round(d * 100) / 100}px`)
       box.style.setProperty('--ak-h', `${el.clientHeight}px`)
+      const orn = el.querySelector('.ak-orn')
+      if (orn) {
+        const o = orn.getBoundingClientRect()
+        const b = box.getBoundingClientRect()
+        orn.classList.toggle('is-under', o.bottom > b.top && o.top < b.bottom)
+      }
     }
     const on = () => {
       if (!raf) raf = requestAnimationFrame(set)

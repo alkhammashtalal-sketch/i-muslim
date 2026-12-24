@@ -21,8 +21,38 @@ function fadeBeforeBar() {
   fade.className = 'polish-fade is-hidden'
   fade.setAttribute('aria-hidden', 'true')
   fade.dataset.testid = 'polish-fade'
+  const ground = document.createElement('span')
+  ground.className = 'polish-ground'
+  fade.append(ground)
   document.body.append(fade)
   let nav: HTMLElement | null = null
+  /** Over a premium page (`.pe`: «المكتبة», «القرّاء», «اسأل») the fade is that page's own ground: its paper with the light
+   *  of the time, or the night's sky (premium-empty.css), as tall as the page and standing on its foot, so the grain and
+   *  the light go on under the bar. In the app's pale paper it was a band of another colour there, near white by night.
+   *  The light's layers are the page's (TimeLayers.tsx, their style inline), copied when they change; nothing is measured
+   *  in a scrolled frame. */
+  let laid = ''
+  function layGround() {
+    const pe = document.querySelector<HTMLElement>('.pe')
+    const lights = pe ? [...pe.querySelectorAll<HTMLElement>(':scope > .tl-pl')] : []
+    const key = pe ? [innerWidth, pe.dataset.light, ...lights.map((l) => l.getAttribute('style'))].join('|') : ''
+    if (key === laid) return
+    laid = key
+    fade.classList.toggle('on-pe', !!pe)
+    if (!pe) return
+    // its place in the window without the page's own entrance (a transform): offsets leave it out
+    ground.style.left = `${(pe.offsetParent?.getBoundingClientRect().left ?? 0) + pe.offsetLeft}px`
+    ground.style.width = `${pe.offsetWidth}px`
+    ground.dataset.light = pe.dataset.light ?? ''
+    ground.replaceChildren(
+      ...lights.map((l) => {
+        const c = l.cloneNode() as HTMLElement
+        c.className = 'tl-pl'
+        c.removeAttribute('data-testid')
+        return c
+      }),
+    )
+  }
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => sync()) : null
   // one watch for the page's changes: the bar (its fade), a reminder's days (fitDays) and the tools' header (fitHeads)
   // when they come, go or resize
@@ -40,13 +70,14 @@ function fadeBeforeBar() {
     // style: sync runs on the page's mutations, and a style read there forced a second style pass in every scrolled
     // frame (review of 61e442068)
     fade.classList.toggle('no-rails', !!document.querySelector(".mh-page.is-paper:is([data-look='mihrab'], [data-hero='codex1-hero'])"))
+    layGround()
     if (n && n.offsetHeight) fade.style.setProperty('--pg1-bar', `${n.offsetHeight}px`)
     fitDays()
     fitHeads()
   }
   void document.fonts?.ready.then(sync)
   addEventListener('resize', sync)
-  new MutationObserver(sync).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'aria-pressed'] })
+  new MutationObserver(sync).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'aria-pressed', 'data-light'] })
   sync()
 }
 

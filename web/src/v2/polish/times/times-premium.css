@@ -255,6 +255,29 @@
 .tp-note p {
   margin: 0;
 }
+/* «اعرض العدّ على شاشة القفل» (native/LockCountdown.tsx, the same piece in both looks, its classes the ordinary
+ * screen's): here the page's own button and note, a card's gap from the six rows under it. In the ordinary look's
+ * colours the night's cream words stood on a white pill, unread, and the pill touched the rows. */
+.tp .dt-lock-countdown {
+  position: relative;
+  margin: 0 4px 12px;
+}
+.tp .dt-lock-countdown .dt-btn {
+  min-height: 44px;
+  border: 0;
+  border-radius: 22px;
+  background: linear-gradient(180deg, #27498a, #1b3463);
+  box-shadow: inset 0 0 0 1px #e2c27a;
+  color: #fbf0d2;
+  font-size: 1rem;
+  font-weight: 600;
+}
+.tp .dt-lock-countdown .dt-note {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--tp-muted);
+}
 .tp-sec {
   position: relative;
   display: flex;

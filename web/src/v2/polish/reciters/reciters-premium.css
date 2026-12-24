@@ -108,7 +108,9 @@
   line-height: 1.45;
   color: #fbf0d2;
   text-shadow: 0 2px 10px rgba(10, 20, 50, 0.6);
-  overflow-wrap: anywhere;
+  /* as wide as the card's head, its words whole (longest-word.ts wholeWords) */
+  align-self: stretch;
+  overflow-wrap: normal;
 }
 .rcp .rcp-cur-w {
   margin: 0;
