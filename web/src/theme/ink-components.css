@@ -50,6 +50,10 @@ body > .ink-light svg {
   width: 100%;
   height: 60px;
 }
+/* only over a page of the kit's (kit/Page.tsx), whose words melt under its title before they reach them */
+:root[data-style='ink']:not([data-ink-home]):not([data-ik-page]) body > .ink-light svg {
+  display: none;
+}
 :root[data-style='ink']:not([data-ink-home]) .v2-sky {
   visibility: hidden;
 }

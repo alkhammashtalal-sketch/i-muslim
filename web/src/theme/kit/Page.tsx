@@ -94,6 +94,17 @@ export function InkPage({ title, titleLang, testId, end, onBack = goBack, classN
     el.addEventListener('scroll', look, { passive: true })
     return () => el.removeEventListener('scroll', look)
   }, [])
+  // the night's stars stand over this page's title alone (ink-components.css): a page not drawn in «حبر» yet lets its words
+  // up to the glass's edge, under them, and shows none (the council of 24 Dec 2026, item 1)
+  useLayoutEffect(() => {
+    const d = document.documentElement.dataset
+    d.ikPage = String(Number(d.ikPage ?? 0) + 1)
+    return () => {
+      const left = Number(d.ikPage ?? 1) - 1
+      if (left > 0) d.ikPage = String(left)
+      else delete d.ikPage
+    }
+  }, [])
   // under a foot, the fade that melts the words before the floating bar (polish/start.ts) would lie over its controls: gone
   // while the page is open (kit.css); and the foot told where the bar is out of sight
   const footed = !!foot
