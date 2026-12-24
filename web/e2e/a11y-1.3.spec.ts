@@ -182,7 +182,7 @@ async function load(page: Page, s: Screen, lang: string) {
   if (s.app) await asIosApp(page)
   // Nothing leaves the page but /api (vite's proxy, read-only); a question is answered here, never sent.
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => (r.request().method() === 'GET' ? r.fallback() : r.fulfill({ json: { ok: true } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => (r.request().method() === 'GET' ? r.fallback() : r.fulfill({ json: { ok: true } })))
   await page.route('**/api/ask', (r) => r.fulfill({ json: { ...kaaba, answer_lang: lang } }))
   await page.route('**/api/explain', (r) => r.fulfill({ status: 404, json: { error: 'not_found' } }))
   const q = `lang=${lang}&theme=light`

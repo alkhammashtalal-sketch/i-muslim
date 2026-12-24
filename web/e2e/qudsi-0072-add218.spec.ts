@@ -84,7 +84,7 @@ async function stub(page: Page) {
   const passage = { id: q.id, kind: 'ayah', text: q.text, text_en: q.text_en, ref: q.ref, url: q.url, verified: true, ayah: { sura: q.sura, aya: q.aya, page: q.page, suraName: q.sura_name, suraAyat: 7 } }
   const dayHadith = { ...toHadith({ ...h, lang: 'ar' }), url: `https://hadeethenc.com/ar/browse/hadith/${h.id}` }
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     const lang = u.searchParams.get('lang') ?? 'ar'
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
@@ -105,7 +105,7 @@ async function stub(page: Page) {
     return r.fallback()
   })
   await namesRoute(page)
-  await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names|qudsi)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r, req) => (/\/api\/(passage|today|names|qudsi)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
 }
 
 const norm = (t: string) => t.replace(/\s+/g, ' ').trim()
