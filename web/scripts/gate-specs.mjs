@@ -11,6 +11,7 @@
 // data: the run's specs that skip themselves whole for want of files outside git (data/processed above all; GitHub never
 // has them): green there says nothing about them, so the gate names them and the Mac runs them.
 // shard: Playwright's arguments for job i of n (shardOf).
+// GATE_ONLY=«e2e/a.spec.ts e2e/b.spec.ts»: the lists hold these alone; a name that is no spec here is refused.
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -66,7 +67,14 @@ if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
     console.error('gate-specs.mjs <dev|preview|data> <store|premium> | shard <store|premium> <i> <n>')
     process.exit(2)
   }
+  const only = (process.env.GATE_ONLY ?? '').split(/\s+/).filter(Boolean).map((f) => f.replace(/^(web\/)?e2e\//, ''))
+  const unknown = only.filter((f) => !specs().includes(f))
+  if (unknown.length) {
+    console.error(`gate-specs.mjs: no such spec: ${unknown.join(' ')}`)
+    process.exit(2)
+  }
   for (const f of specs()) {
+    if (only.length && !only.includes(f)) continue
     // the first-screen lock has its own references, taken on the phone's build
     if (kind !== 'dev' && f === 'v2-0072-first-screen-lock.spec.ts') continue
     if ((kind === 'data' ? needsData(f) : kindOf(f) === kind) && setsOf(f).includes(set)) console.log(`e2e/${f}`)

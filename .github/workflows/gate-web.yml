@@ -28,6 +28,10 @@ on:
         type: choice
         options: [store, premium]
         default: store
+      only:
+        description: 'these browser specs alone, in one job, with their screenshots (e2e/a.spec.ts e2e/b.spec.ts): a branch looked at before its full run'
+        type: string
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -37,6 +41,7 @@ jobs:
   # Its own job so its red is seen apart: a cards change does not merge while it is red. The full matrix (some 15
   # minutes) on a manual run with cards_full, and on every push that touches the cards' drawing.
   cards:
+    if: ${{ !inputs.only }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -56,6 +61,7 @@ jobs:
             echo "the cards' drawing did not change in this commit: the default matrix above is the check"
           fi
   units:
+    if: ${{ !inputs.only }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
@@ -78,11 +84,14 @@ jobs:
     # both servers below read it through web/vite.config.ts (web/release-flags.ts); a push checks what ships
     env:
       RELEASE_FLAGS: ${{ inputs.flags || 'store' }}
+      # web/scripts/gate-specs.mjs keeps the lists to these; a spec's own screenshots go up with the report
+      GATE_ONLY: ${{ inputs.only }}
+      SHOTS: ${{ inputs.only && format('{0}/shots', github.workspace) || '' }}
     strategy:
       fail-fast: false
       matrix:
         # the premium run has some twenty specs, its own (web/scripts/gate-specs.mjs)
-        shard: ${{ fromJSON(inputs.flags == 'premium' && '[1, 2, 3, 4]' || '[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]') }}
+        shard: ${{ fromJSON(inputs.only && '[1]' || inputs.flags == 'premium' && '[1, 2, 3, 4]' || '[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]') }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}' }
@@ -122,6 +131,7 @@ jobs:
           path: |
             pw-*.json
             web/test-results/
+            shots/
           retention-days: 14
       - name: Specs GitHub cannot run (they need files outside git), to run on the Mac
         if: always() && matrix.shard == 1

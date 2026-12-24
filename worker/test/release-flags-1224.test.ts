@@ -105,6 +105,13 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
       if (top.length && f !== 'e2e/v2-0072-first-screen-lock.spec.ts') expect([...data.store, ...data.premium], f).toContain(f)
     }
   })
+  it('the specs asked for by name alone, and a name that is no spec refused, never the whole list in its place', () => {
+    const only = (names: string, kind = 'dev') => spawnSync('node', ['scripts/gate-specs.mjs', kind, 'store'], { cwd: path.join(ROOT, 'web'), encoding: 'utf8', env: { ...process.env, GATE_ONLY: names } })
+    expect(only('e2e/v2-0072-ramadan.spec.ts e2e/v2-0050-mawaqif.spec.ts').stdout).toBe('e2e/v2-0050-mawaqif.spec.ts\ne2e/v2-0072-ramadan.spec.ts\n')
+    expect(only('e2e/v2-0072-ramadan.spec.ts', 'preview').stdout).toBe('')
+    expect([only('e2e/no-such.spec.ts').status, only('e2e/no-such.spec.ts').stdout]).toEqual([2, ''])
+    expect(only('').stdout.split('\n').length).toBeGreaterThan(100)
+  })
   it('the workflow takes both lists from it, for the set it was asked for', () => {
     const gate = read('.github/workflows/gate-web.yml')
     expect(gate).toContain('node scripts/gate-specs.mjs dev $RELEASE_FLAGS')
