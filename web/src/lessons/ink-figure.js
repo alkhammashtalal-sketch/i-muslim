@@ -301,7 +301,7 @@ void main() {
     col = mix(uStone, uStoneShade, clamp(dark * 0.9 + rim * 0.2 + (wash.g - 0.5) * 0.3, 0.0, 1.0));
     line = max(line, drawn(q - 0.8, 0.012) * 0.45);
   } else {
-    float shade = kind > 6.5 ? clamp(dark * 0.42 + vO * 0.3 + rim * 0.55, 0.0, 1.0) : clamp(dark * 0.66 + vO * 0.6 + edge * edge * (kind < 4.5 ? 0.3 : 0.75), 0.0, 1.0);
+    float shade = kind > 6.5 ? clamp(dark * 0.42 + vO * 0.3 + rim * 0.55, 0.0, 1.0) : clamp(dark * 0.66 + vO * 0.6 + edge * edge * 0.3, 0.0, 1.0);
     col = mix(uSkin, uSkinShade, shade);
   }
   if (kind > 8.5 && kind < 9.5 && vA.w < 1.5 && a < 0.5) {
@@ -354,7 +354,9 @@ void main() {
   float round_ = kind < 0.5 || kind > 8.5 ? 0.15 : kind < 2.5 ? 0.056 : kind < 3.5 ? 0.1 : kind < 6.5 ? 0.03 : 0.09;
   float e = 1.0 - clamp(uIn / (round_ * uPer), 0.0, 0.14), c0 = sqrt(1.0 - e * e);
   float inner = (1.0 - smoothstep(c0 * 0.72, c0 * 1.25, c)) * step(vW, 1.5) * step(-0.35, c);
-  if (round_ > 0.12 || kind > 7.5) inner *= 1.0 - smoothstep(uIn * 1.6, uIn * 4.0, 0.5 * max(c, 0.0) / max(turn, 1e-4));
+  // and no wider than a line where a whole side is seen aslant (an instep, an arm held toward us): so many points from the edge
+  float far = 0.5 * max(c, 0.0) / max(turn, 1e-4);
+  inner *= round_ > 0.12 || kind > 7.5 ? 1.0 - smoothstep(uIn * 1.6, uIn * 4.0, far) : 1.0 - smoothstep(uIn * 2.2, uIn * 5.0, far);
   if (kind < 2.5) inner *= 1.0 - smoothstep(0.06, 0.3, vW); // deep in a bend the cloth lies on itself: its shade alone
   // and where an arm lies against the body, from under the shoulder down
   if (kind < 0.5) inner = max(inner, (1.0 - smoothstep(0.0, max(uIn * 1.3 * fwidth(vD), 0.001), abs(vD - 0.001))) * 0.8);
@@ -1027,10 +1029,11 @@ export function inkFigure(fig, opts = {}) {
     const Rh = hands.R, Lh = hands.L
     seg(0, j.pelvis, tmpA.copy(j.pelvis).lerp(j.sh, 0.5), 0.115)
     seg(1, tmpA, j.sh, 0.115, 0.1)
-    seg(2, shoulder[0].S, Rh.E, 0.0595, 0.0565)
-    seg(3, Rh.E, Rh.W, 0.0565, 0.051)
-    seg(4, shoulder[1].S, Lh.E, 0.0595, 0.0565)
-    seg(5, Lh.E, Lh.W, 0.0565, 0.051)
+    const rolled = ihram ? 1 : roll, elbow = lerp(0.0565, 0.04, rolled), wrist = lerp(0.051, 0.027, rolled) // the sleeve, or the arm itself
+    seg(2, shoulder[0].S, Rh.E, 0.0595, elbow)
+    seg(3, Rh.E, Rh.W, elbow, wrist)
+    seg(4, shoulder[1].S, Lh.E, 0.0595, elbow)
+    seg(5, Lh.E, Lh.W, elbow, wrist)
     seg(6, tmpA.set(0, -0.05, 0).applyQuaternion(j.headQ).add(j.head), j.head, 0.075, 0.09)
     seg(7, tmpA.copy(j.kneeR).add(j.kneeL).multiplyScalar(0.5), j.pelvis, 0.11)
     at.set((j.pelvis.x + j.head.x) / 2, (j.head.y + j.ballR.y) / 2, (j.pelvis.z + j.head.z) / 2)
