@@ -1,0 +1,211 @@
+// The build switches in one file (QUEUE 24 Dec 2026 15:55): web/release-flags.json, read by web/vite.config.ts for every
+// build, dev server and gate run, so what is checked is what ships.
+import { execFileSync, spawnSync } from 'node:child_process'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+import FLAGS from '../../web/release-flags.json'
+import { FLAG_TABLES } from '../../web/flag-packs'
+import { applyReleaseFlags, FLAGS_META, flagsMark, trialOf } from '../../web/release-flags'
+import { NATIVE_API_DEFAULT } from '../../web/native-build'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+const store = FLAGS.store as Record<string, string>
+const premium = FLAGS.premium as Record<string, string>
+
+describe('web/release-flags.json', () => {
+  it('names every switch the code reads, each once, and no other', () => {
+    const said = execFileSync('git', ['grep', '-hoE', '(import\\.meta\\.env|process\\.env|env)\\.VITE_[A-Z0-9_]+', '--', 'web/src', 'web/vite.config.ts', 'web/native-build.ts', 'shared'], { cwd: ROOT, encoding: 'utf8' })
+    const read_ = [...new Set(said.trim().split('\n').map((x) => x.replace(/^.*\.VITE_/, 'VITE_')))].sort()
+    const named = [...Object.keys(store), ...FLAGS.test_only, ...FLAGS.settings]
+    expect(new Set(named).size).toBe(named.length)
+    expect([...named].sort()).toEqual(read_)
+    expect(Object.keys(premium)).toEqual(Object.keys(store))
+  })
+  it('premium: every premium screen on, by the value its own code asks for; what waits for a word stays off', () => {
+    for (const [k, v] of Object.entries(premium)) {
+      if (/^VITE_POLISH_/.test(k)) expect(v, k).toBe('on')
+      if (v === 'off') continue
+      const asked = execFileSync('git', ['grep', '-hF', `import.meta.env.${k} === '${v}'`, '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' })
+      expect(asked, k).not.toBe('')
+    }
+    for (const [env, on] of Object.values(FLAG_TABLES)) expect(premium[env], env).toBe(on)
+    for (const k of ['VITE_LESSONS_PAINTED', 'VITE_NEW_MUSLIM_QUESTIONS', 'VITE_FAST_TOMORROW_CARD']) expect([store[k], premium[k]], k).toEqual(['off', 'off'])
+  })
+})
+
+describe('applyReleaseFlags, trialOf', () => {
+  it('the store’s set when none is named; «off» is not set at all, so such a build is the one without the switch', () => {
+    const env: Record<string, string | undefined> = {}
+    expect(applyReleaseFlags(env)).toBe('store')
+    expect(env).toEqual(Object.fromEntries(Object.entries(store).filter(([, v]) => v !== 'off')))
+    expect(trialOf(env)).toBe('')
+  })
+  it('premium by name; a native build of it is a trial while the store’s differs', () => {
+    const env: Record<string, string | undefined> = { RELEASE_FLAGS: 'premium' }
+    applyReleaseFlags(env)
+    for (const [k, v] of Object.entries(premium)) expect(env[k], k).toBe(v === 'off' ? undefined : v)
+    const differs = Object.keys(store).filter((k) => store[k] !== premium[k])
+    expect(trialOf(env)).toBe(differs.map((k) => `${k}=${premium[k]}`).join(' '))
+  })
+  it('a switch set by hand wins and is told; a test hook too; a name not in the file stops the build', () => {
+    const env: Record<string, string | undefined> = { RELEASE_FLAGS: 'premium', VITE_POLISH_ASK: 'off' }
+    applyReleaseFlags(env)
+    expect(env.VITE_POLISH_ASK).toBe('off')
+    expect(trialOf({ VITE_SKY_TEST: '1' })).toContain('VITE_SKY_TEST=1')
+    expect(trialOf({ VITE_POLISH_ASK: store.VITE_POLISH_ASK === 'on' ? 'off' : 'on' })).toMatch(/^VITE_POLISH_ASK=/)
+    expect(() => applyReleaseFlags({ RELEASE_FLAGS: 'stores' })).toThrow(/store or premium/)
+  })
+})
+
+describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
+  it('every test is in one job and only one: the phone’s and the desktop’s in the store’s run, the phone’s alone in the premium one', () => {
+    const shard = (set: string, i: number, n: number) => execFileSync('node', ['scripts/gate-specs.mjs', 'shard', set, String(i), String(n)], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).trim()
+    const all = (set: string, n: number) => Array.from({ length: n }, (_, k) => shard(set, k + 1, n))
+    const parts = (project: string, of: number) => Array.from({ length: of }, (_, k) => `--project=${project} --shard=${k + 1}/${of}`)
+    expect(all('store', 16)).toEqual([...parts('mobile', 14), ...parts('desktop', 2)])
+    expect(all('premium', 4)).toEqual(parts('mobile', 4))
+    expect(all('store', 4)).toEqual(['--shard=1/4', '--shard=2/4', '--shard=3/4', '--shard=4/4'])
+  })
+  const run = (kind: string, set: string) => execFileSync('node', ['scripts/gate-specs.mjs', kind, set], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).trim().split('\n')
+  const lists = { store: [...run('dev', 'store'), ...run('preview', 'store')], premium: [...run('dev', 'premium'), ...run('preview', 'premium')] }
+  const all = fs.readdirSync(path.join(ROOT, 'web/e2e')).filter((f) => f.endsWith('.spec.ts')).map((f) => `e2e/${f}`)
+
+  it('no spec is left out of both, but the first-screen lock, which runs on the phone’s build', () => {
+    expect(all.filter((f) => !lists.store.includes(f) && !lists.premium.includes(f))).toEqual(['e2e/v2-0072-first-screen-lock.spec.ts'])
+    expect(all.length).toBeGreaterThan(200)
+    for (const l of Object.values(lists)) expect(new Set(l).size).toBe(l.length)
+  })
+  it('what leaves the store’s run is a premium screen’s own spec: its header builds with a switch that is on in premium and off in the store', () => {
+    const left = all.filter((f) => lists.premium.includes(f) && !lists.store.includes(f))
+    expect(left).toContain('e2e/times-premium-140.spec.ts')
+    for (const f of left) {
+      const h = read(`web/${f}`).split('\n').slice(0, 40).join('\n')
+      const own = [...h.matchAll(/\b(VITE_[A-Z0-9_]+)=(\w+)/g)].filter((m) => m[1] in store)
+      expect(own.some((m) => premium[m[1]] === m[2] && store[m[1]] === 'off'), f).toBe(true)
+    }
+  })
+  it('a spec that also checks what the store ships stays in the store’s run (review of 24 December)', () => {
+    // the default build's half of the adhkar's reading mode, told by ADHKAR_FOCUS; the old screens' ink in WebKit
+    expect(lists.store).toContain('e2e/adhkar-focus-140.spec.ts')
+    expect(lists.premium).toContain('e2e/adhkar-focus-140.spec.ts')
+    expect(lists.store).toContain('e2e/ink-webkit-140.spec.ts')
+    expect(lists.premium).not.toContain('e2e/ink-webkit-140.spec.ts')
+    // any other that says «the default build only» in a skip is in both runs
+    for (const f of all) if (/test\.skip\([A-Z_0-9]+, '[^']*default build/.test(read(`web/${f}`))) expect(lists.store, f).toContain(f)
+  })
+  it('the specs GitHub skips for want of files outside git are named, every file whose skip at its top speaks of them', () => {
+    const data = { store: run('data', 'store'), premium: run('data', 'premium') }
+    expect(data.premium.sort()).toEqual(['adhkar-focus-140', 'lessons-istiraha-140', 'lessons-premium-140', 'polish-g1', 'tasbih-premium-140'].map((f) => `e2e/${f}.spec.ts`))
+    expect(data.store).toContain('e2e/ink-webkit-140.spec.ts')
+    for (const f of all) {
+      const top = read(`web/${f}`).replace(/^test\.skip\(\n([\s\S]*?)\n\)/gm, (x) => x.replace(/\n/g, ' ')).split('\n').filter((l) => /^test\.skip\(.*(?:data\/|web\/public|the native build|the page fonts|no built data)/.test(l) && !l.includes('review shots only'))
+      if (top.length && f !== 'e2e/v2-0072-first-screen-lock.spec.ts') expect([...data.store, ...data.premium], f).toContain(f)
+    }
+    // a spec with only some of its tests skipped for that reason is named too, apart
+    const part = [...run('data-part', 'store'), ...run('data-part', 'premium')]
+    expect(part).toEqual(expect.arrayContaining(['e2e/home-top-talal1216.spec.ts', 'e2e/adhkar-merge-1.3.spec.ts', 'e2e/decisions-1.3.spec.ts', 'e2e/v2-0072-nav-prev.spec.ts']))
+    expect(part).not.toContain('e2e/update-prompt-ink-144.spec.ts')
+    expect(part.filter((f) => [...data.store, ...data.premium].includes(f))).toEqual([])
+  })
+  it('the specs asked for by name alone, and a name that is no spec refused, never the whole list in its place', () => {
+    const only = (names: string, kind = 'dev') => spawnSync('node', ['scripts/gate-specs.mjs', kind, 'store'], { cwd: path.join(ROOT, 'web'), encoding: 'utf8', env: { ...process.env, GATE_ONLY: names } })
+    expect(only('e2e/v2-0072-ramadan.spec.ts e2e/v2-0050-mawaqif.spec.ts').stdout).toBe('e2e/v2-0050-mawaqif.spec.ts\ne2e/v2-0072-ramadan.spec.ts\n')
+    expect(only('e2e/v2-0072-ramadan.spec.ts', 'preview').stdout).toBe('')
+    expect([only('e2e/no-such.spec.ts').status, only('e2e/no-such.spec.ts').stdout]).toEqual([2, ''])
+    // one of the other run's, the lock on the build, or nothing but spaces: refused, never green with nothing run
+    for (const names of ['e2e/times-premium-140.spec.ts', 'e2e/v2-0072-ramadan.spec.ts e2e/times-premium-140.spec.ts', '  ']) expect([only(names).status, only(names).stdout], names).toEqual([2, ''])
+    expect(only('e2e/times-premium-140.spec.ts').stderr).toContain('not in the store run')
+    expect(only('').stdout.split('\n').length).toBeGreaterThan(100)
+  })
+  it('the workflow takes both lists from it, for the set it was asked for', () => {
+    const gate = read('.github/workflows/gate-web.yml')
+    expect(gate).toContain('node scripts/gate-specs.mjs dev $RELEASE_FLAGS')
+    expect(gate).toContain('node scripts/gate-specs.mjs preview $RELEASE_FLAGS')
+    expect(gate).toContain('node scripts/gate-specs.mjs data $RELEASE_FLAGS')
+    expect(gate).toContain('node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }}')
+    expect(gate).not.toMatch(/playwright test \$(DEVS|PREV) (?!\$PART)/)
+    expect(gate).toMatch(/POLISH_G1=1 ADHKAR_FOCUS=1/)
+    // an empty list is never given to Playwright, which would run every file
+    expect(gate.match(/if \[ -z "\$(?:DEVS|PREV)" \]; then .*exit 0; fi/g)).toHaveLength(2)
+  })
+})
+
+describe('every build reads it', () => {
+  it('vite.config.ts before anything reads the environment; the gate names its set; no script or workflow sets a switch of its own', () => {
+    const v = read('web/vite.config.ts')
+    expect(v.indexOf('applyReleaseFlags(process.env)')).toBeGreaterThan(0)
+    expect(v.indexOf('applyReleaseFlags(process.env)')).toBeLessThan(v.indexOf("loadEnv(mode, here, 'VITE_')"))
+    const gate = read('.github/workflows/gate-web.yml')
+    expect(gate).toMatch(/RELEASE_FLAGS: \$\{\{ inputs\.flags \|\| 'store' \}\}/)
+    expect(gate).toContain('options: [store, premium]')
+    const own = new RegExp(`(${Object.keys(store).join('|')})=`)
+    for (const f of ['.github/workflows/gate-web.yml', '.github/workflows/ios-duo.yml', 'web/scripts/ios-build.sh', 'web/scripts/android-build.sh']) expect(read(f), f).not.toMatch(own)
+    expect(read('web/package.json')).not.toMatch(own)
+  })
+  it('test answers, another server, a switch or a hook make a native build a trial; the store’s own is marked «store»', () => {
+    expect(trialOf({}, NATIVE_API_DEFAULT)).toBe('')
+    expect(flagsMark('')).toBe('<meta name="muslim-flags" content="store" />')
+    expect(trialOf({ VITE_ASK_MODE: 'mock' }, NATIVE_API_DEFAULT)).toBe('VITE_ASK_MODE=mock')
+    expect(trialOf({}, 'http://localhost:8787')).toBe('VITE_API_BASE=http://localhost:8787')
+    expect(trialOf({ VITE_POLISH_ASK: 'on', VITE_SKY_TEST: '1' }, 'https://i-muslim-v11.example')).toBe('VITE_POLISH_ASK=on VITE_SKY_TEST=1 VITE_API_BASE=https://i-muslim-v11.example')
+    // whatever a switch holds, the mark stays one attribute and never reads «store»
+    expect(flagsMark('VITE_SKY_TEST="store" />')).toBe('<meta name="muslim-flags" content="trial: VITE_SKY_TEST=store /" />')
+    expect(read('web/vite.config.ts')).toContain('flagsMark(trialOf({ ...env, ...process.env }, apiBase))')
+    expect(read('web/vite.config.ts')).toMatch(/\n\s+native && buildMark,/)
+  })
+
+  // The scripts' own check, run on an index.html: the lines are cut from the script, not rewritten here.
+  const checkOf = (f: string) => read(f).match(new RegExp(`if ! grep -q 'name="${FLAGS_META}" content="store"' "\\$INDEX"; then[\\s\\S]*?\\n\\s*fi`))![0]
+  it.each(['web/scripts/ios-build.sh', 'web/scripts/android-build.sh'])('%s ships the store’s mark alone: a trial and a copy with no mark are refused', (f) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'flags-'))
+    const index = path.join(dir, 'index.html')
+    const run = (head: string) => {
+      fs.writeFileSync(index, `<html><head>${head}</head></html>`)
+      return spawnSync('bash', ['-euo', 'pipefail', '-c', `INDEX='${index}'\n${checkOf(f)}\necho shipped`], { encoding: 'utf8' })
+    }
+    expect(run(flagsMark('')).stdout).toBe('shipped\n')
+    for (const head of [flagsMark('VITE_POLISH_ASK=on'), flagsMark('VITE_ASK_MODE=mock'), '']) {
+      const r = run(head)
+      expect([r.status, r.stdout], head).toEqual([1, ''])
+      expect(r.stderr).toContain('not the store')
+    }
+    fs.rmSync(dir, { recursive: true })
+  })
+  it('an upload checks the archive itself; a deploy refuses a shell with a switch left in it', () => {
+    expect(read('web/scripts/ios-build.sh')).toContain('[ "$MODE" != upload ] || INDEX="$ARCHIVE/Products/Applications/App.app/public/index.html"')
+    const run = (env: Record<string, string>) => spawnSync('bash', ['scripts/deploy.sh', '--env', 'v11', '--rev', 'no-such-commit'], { cwd: ROOT, encoding: 'utf8', env: { PATH: process.env.PATH!, HOME: process.env.HOME!, ...env } })
+    for (const env of [{ VITE_ASK_MODE: 'mock' }, { RELEASE_FLAGS: 'premium' }, { NODE_ENV: 'development' }]) expect(run(env).stderr).toMatch(/this shell sets/)
+    expect(run({ NODE_ENV: 'production' }).stderr).not.toMatch(/this shell sets/)
+    expect(trialOf({ NODE_ENV: 'development' })).toBe('NODE_ENV=development')
+    expect(trialOf({ NODE_ENV: 'production' })).toBe('')
+    expect(run({}).stderr).not.toMatch(/this shell sets/) // it goes on, and stops at the commit that is not there
+  })
+})
+
+describe('the browser specs', () => {
+  // On vite dev the app's own modules are files: /src/api/base.ts holds «/api/», so a guard on that word anywhere in the
+  // address stopped the module too and the page opened empty (times-wird-1.3, 15 tests, seen on the Mac 24 Dec 18:15).
+  // The first-screen lock's file is not touched here: it runs on the built app, where no such file is asked for.
+  it('no request guard catches the app’s own src/api, only the server’s /api/ at the root', () => {
+    const own = 'http://localhost:5173/src/api/base.ts'
+    const server = 'http://localhost:5173/api/hadith/65093?lang=ar'
+    const dir = path.join(ROOT, 'web/e2e')
+    const files = (fs.readdirSync(dir, { recursive: true }) as string[]).filter((f) => f.endsWith('.ts') && !f.endsWith('v2-0072-first-screen-lock.spec.ts'))
+    const bad: string[] = []
+    let guards = 0
+    for (const f of files) {
+      const text = fs.readFileSync(path.join(dir, f), 'utf8')
+      if (/\.route\(\s*['"`]\*\*\/api\/\*\*['"`]/.test(text)) bad.push(`${f}: '**/api/**'`)
+      for (const [, body] of text.matchAll(/\.route\(\s*\/((?:\\.|\[(?:\\.|[^\]])*\]|[^/\n\\[])+)\//g)) {
+        const re = new RegExp(body)
+        if (re.test(own)) bad.push(`${f}: /${body}/`)
+        if (re.test(server)) guards++
+      }
+    }
+    expect(guards).toBeGreaterThan(40)
+    expect(bad).toEqual([])
+  })
+})

@@ -347,6 +347,8 @@ struct WidgetData: Codable {
         /// show, each dhikr in Arabic with its count, and the categories' order shared with the app. Absent in a file
         /// written before 1.3.1 build 32.
         var adhkar: AdhkarPages?
+        /// «العدّ إلى الإفطار» (Ramadan 1.4.0; Shared/PrayerPlan.swift). Absent in a file written before 1.4.0.
+        var iftar: IftarPlan.Block?
     }
     struct AdhkarPages: Codable {
         /// The categories in the app's order: the order the reader last chose in the widget, else the app's own.

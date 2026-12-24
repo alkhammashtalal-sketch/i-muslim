@@ -25,7 +25,7 @@ SRC="$WEB/ios/App/build/alerts-render-src"
 mkdir -p "$SRC"
 cp "$HERE/alerts-render.swift" "$SRC/main.swift"
 xcrun --sdk iphonesimulator swiftc -O -target "$(uname -m)-apple-ios17.0-simulator" -sdk "$SDK" -o "$BIN" \
-  "$W/Theme.swift" "$W/../Shared/SkyArt.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$W/LockViews.swift" "$SRC/main.swift"
+  "$W/Theme.swift" "$W/../Shared/SkyArt.swift" "$W/../Shared/PrayerPlan.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$W/LockViews.swift" "$SRC/main.swift"
 [ -x "$BIN" ] || { echo "alerts-render: the build failed" >&2; exit 1; }
 
 u="$(sim list devices | grep -F "AL iPhone 16 Pro Max (" | grep -oE '[0-9A-F-]{36}' | head -1 || true)"

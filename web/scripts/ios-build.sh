@@ -73,6 +73,14 @@ case "$MODE" in
         echo "ios-build: App/public is a TEST build (a shot hook is inside); run npm run build:native && npm run cap:sync" >&2; exit 1
       fi
     fi
+    # Only the store's own build is archived, and only an archive of it uploaded: vite writes in index.html which one it
+    # is (web/release-flags.ts).
+    INDEX="$APP_DIR/App/public/index.html"
+    if [ "$MODE" = upload ] && [ ! -d "$ARCHIVE" ]; then echo "ios-build: no archive at $ARCHIVE; run archive or archive-signed first" >&2; exit 1; fi
+    [ "$MODE" != upload ] || INDEX="$ARCHIVE/Products/Applications/App.app/public/index.html"
+    if ! grep -q 'name="muslim-flags" content="store"' "$INDEX"; then
+      echo "ios-build: not the store's build ($(grep -o 'name="muslim-flags"[^>]*' "$INDEX" || echo 'no mark: built before it')); run npm run build:native && npm run cap:sync" >&2; exit 1
+    fi
     TEAM=Z5XP77C6S7
     AUTH=()
     if [ "$MODE" != archive ]; then
@@ -104,7 +112,6 @@ case "$MODE" in
           -derivedDataPath "$OUT/DerivedData-archive" -archivePath "$ARCHIVE" "${AUTH[@]}" \
           DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Automatic "${@:2}" archive ;;
       upload)
-        [ -d "$ARCHIVE" ] || { echo "ios-build: no archive at $ARCHIVE; run archive or archive-signed first" >&2; exit 1; }
         xcodebuild -exportArchive -archivePath "$ARCHIVE" -exportOptionsPlist "$WEB/ios/ExportOptions.plist" \
           -exportPath "$OUT/export" "${AUTH[@]}" "${@:2}" ;;
     esac

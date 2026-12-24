@@ -62,5 +62,11 @@ MainActor.assumeIsolated {
                     TimeRow(time: t, next: t.key == r.next.key, band: false).environment(\.layoutDirection, r.model.rtl ? .rightToLeft : .leftToRight))
         }
     }
+    if face.iftar != nil {
+        // «الإفطار» (Ramadan 1.4.0): the count or the next fasting day, as the moment has it
+        measure("iftar-circular", circle, start: false, IftarCircular(face: face, ring: false))
+        measure("iftar-rectangular", rect, start: true, IftarRectangular(face: face))
+        measure("iftar-shown", circle, start: false, IftarCircular(face: face))
+    }
     measure("quiet-rectangular", rect, start: false, NextRectangular(face: WatchFace(state: .noData, date: date, live: false)))
 }
