@@ -254,6 +254,12 @@ describe('the Maghrib notification opens the iftar in Ramadan', () => {
     expect(tapUrl('/today/times', 'maghrib', day(8, 3), 0, {})).toBe(IFTAR_URL)
     for (const [d, offset, occ] of [[day(7), 0, {}], [day(9, 3), 0, {}], [day(8), -1, {}], [day(20), 0, { ramadan: { on: false } }]] as const) expect(tapUrl('/today/times', 'maghrib', d, offset, occ)).toBe('/today/times')
   })
+  it('the thirtieth, which may be the Eid until it is announced: the prayer times', () => {
+    const y30 = (d: number, m: number) => ({ y: 2030, m, d })
+    expect(tapUrl('/today/times', 'maghrib', y30(5, 1), 0, {})).toBe(IFTAR_URL)
+    expect(tapUrl('/today/times', 'maghrib', y30(2, 2), 0, {})).toBe(IFTAR_URL)
+    expect(tapUrl('/today/times', 'maghrib', y30(3, 2), 0, {})).toBe('/today/times')
+  })
   it('no other alert', () => {
     for (const k of ['isha', 'asr', 'fajr', 'preMaghrib', 'iqamaMaghrib', 'goal', undefined]) expect(tapUrl('/today/times', k, day(20), 0, {})).toBe('/today/times')
   })

@@ -35,6 +35,7 @@ import { noteAlertTap, noteLaunch, reviewMoment } from './review'
 import { MeaningsStrip } from './MeaningsStrip'
 import { requestWidgetSync, syncWidgets } from './widget-data'
 import { watchTime } from './time-watch'
+import { adhanTap } from './android/adhan-tap'
 import { installAndroidBack } from './android/back'
 import { installAndroidMedia } from './android/media'
 import { setIconShortcuts } from './android/shortcuts'
@@ -201,8 +202,12 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
     })
     // A widget's link opens its page.
     const link = CapApp.addListener('appUrlOpen', ({ url }) => {
-      const path = widgetPath(url)
-      if (!path) return
+      const to = widgetPath(url)
+      if (!to) return
+      // Android: the adhan's own notification, its link carrying the prayer (android/adhan-tap.ts).
+      const tapped = isAndroid() ? adhanTap(to) : null
+      if (tapped) noteAlertTap()
+      const path = tapped ?? to
       // Android: a link is a whole address, so the open page's own query does not follow it (navigate keeps
       // location.search; reply 0067: the icon's shortcuts and NFC tags arrive while any page is open).
       // A widget's link carries its item's part and page (…?part=meaning&wp=3, add-on 0072-add247 §1.1; widget-links.ts):

@@ -167,6 +167,7 @@ public class AdhanAlarmPlugin extends Plugin {
         extras.putExtra("id", o.optInt("id"));
         extras.putExtra("at", o.optLong("at"));
         extras.putExtra("note", o.optBoolean("note", false));
+        extras.putExtra("prayer", o.optString("prayer", ""));
         extras.putExtra("file", o.optString("file", ""));
         extras.putExtra("title", o.optString("title"));
         extras.putExtra("body", o.optString("body"));
@@ -338,6 +339,15 @@ public class AdhanAlarmPlugin extends Plugin {
         notifyPrayer(ctx, intent);
     }
 
+    /** What a tap on a prayer's notification opens: the app at the prayer times, the link carrying the prayer, so the
+     *  page leads the Maghrib's to «عند الإفطار» on a day of Ramadan (web/src/native/android/adhan-tap.ts). ACTION_VIEW:
+     *  Capacitor hands the page the link of no other intent (AppPlugin.handleOnNewIntent). */
+    static Intent openIntent(Context ctx, String prayer) {
+        String tap = prayer != null && prayer.matches("[a-z]{3,12}") ? "?tap=" + prayer : "";
+        return new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/times" + tap), ctx, MainActivity.class)
+            .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+    }
+
     /** The prayer's notification, as the page's plan B would have posted it: its channel (the short adhan, or the
      *  prayer's own sound), else the plugin's default channel. */
     static void notifyPrayer(Context ctx, Intent intent) {
@@ -350,9 +360,7 @@ public class AdhanAlarmPlugin extends Plugin {
         String title = intent.getStringExtra("ntitle");
         if (title == null || title.isEmpty()) title = intent.getStringExtra("title");
         String body = intent.getStringExtra("body");
-        Intent open = new Intent(ctx, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-        open.setData(Uri.parse("imuslim://today/times"));
-        PendingIntent tap = PendingIntent.getActivity(ctx, 0, open, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+        PendingIntent tap = PendingIntent.getActivity(ctx, 0, openIntent(ctx, intent.getStringExtra("prayer")), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         Notification n = new NotificationCompat.Builder(ctx, chan)
             .setSmallIcon(R.drawable.ic_stat_muslim)
             .setColor(0xFF1E3A6B)
