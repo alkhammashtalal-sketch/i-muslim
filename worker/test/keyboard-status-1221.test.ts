@@ -117,15 +117,6 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     w.doc.activeElement = b
     w.vv.fire('resize')
     expect(w.attrs.has('data-kb')).toBe(false)
-    // zoomed with two fingers on a focused field, no keyboard: the column stays whole
-    const z = new FakeInput()
-    z.parentElement = w.page
-    w.doc.activeElement = z
-    Object.assign(w.vv, { scale: 2, height: 333 })
-    w.vv.fire('resize')
-    expect(w.attrs.has('data-kb')).toBe(false)
-    expect(w.column.styles.size).toBe(0)
-    Object.assign(w.vv, { scale: 1 })
     // a field focused with a hardware keyboard (the viewport whole): nothing
     const g = new FakeInput()
     g.parentElement = w.page
@@ -133,6 +124,36 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     w.vv.height = 667
     w.vv.fire('resize')
     expect(w.attrs.has('data-kb')).toBe(false)
+  })
+  it('a 15px field: WebKit zooms the page to it by itself (16/15) with the keyboard up, and the column is still held', () => {
+    const w = world()
+    watch(w.win as never)
+    const f = new FakeInput()
+    f.parentElement = w.page
+    w.doc.activeElement = f
+    // 363 pt left by the keyboard, in the zoomed page's own px
+    const scale = 16 / 15
+    Object.assign(w.vv, { scale, height: 363 / scale })
+    w.win.innerHeight = 363
+    w.win.scrollY = 304
+    w.vv.fire('resize')
+    expect(w.attrs.has('data-kb')).toBe(true)
+    expect(w.column.styles.get('height')).toBe('340px')
+    expect(w.win.scrollY).toBe(0)
+  })
+  it('a two-finger zoom (1.3 and 2) on a focused field with no keyboard: the column stays whole', () => {
+    for (const scale of [1.3, 2]) {
+      const w = world()
+      watch(w.win as never)
+      const f = new FakeInput()
+      f.parentElement = w.page
+      w.doc.activeElement = f
+      Object.assign(w.vv, { scale, height: 667 / scale })
+      w.vv.fire('resize')
+      expect(w.attrs.has('data-kb')).toBe(false)
+      expect(w.column.styles.size).toBe(0)
+      expect(w.win.scrolls).toBe(0)
+    }
   })
   it('no style sheet touched (the first screen\u2019s CSS as it was, budget-0072-add160); the watcher installed once at the start', () => {
     expect(read('web/src/styles/app.css')).not.toContain('data-kb')

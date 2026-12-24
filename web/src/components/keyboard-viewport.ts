@@ -40,11 +40,11 @@ export function watchKeyboardViewport(win: Window = window): () => void {
       if (col) off()
       return
     }
-    // zoomed with two fingers, the visual viewport is shorter with no keyboard: nothing is read from it until it is back
-    if (vv.scale > 1.01) return
     const c = el.closest<HTMLElement>('.column')
     if (!col) full = c?.offsetHeight ?? win.innerHeight
-    if (c && full - vv.height > KEYBOARD_PX && inColumnFlow(el)) {
+    // measured at the page's own scale: WebKit zooms in by itself on a focused field under 16px (16/its size), and a zoom,
+    // its own or two fingers', shortens the visual viewport with no keyboard
+    if (c && full - vv.height * (vv.scale || 1) > KEYBOARD_PX && inColumnFlow(el)) {
       const nh = Math.round(vv.height)
       if (col !== c) {
         if (col) off()
