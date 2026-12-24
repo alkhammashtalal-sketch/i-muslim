@@ -11,6 +11,7 @@ import type { GradeResponse, Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { MushafFrame } from '../../components/Ornaments'
 import { hadithPath, navigate } from '../../quran/route'
+import { incompleteHadith } from '../../../../shared/incomplete-hadiths'
 import { getHadith, type HadithPair } from '../hadith/api'
 import { GradeBadge } from '../hadith/GradeBadge'
 import { HADITH } from '../hadith/strings'
@@ -51,7 +52,8 @@ export function HadithBox({ q }: { q: Quote }) {
   const s = HADITH[lang]
   const a = ANSWER[lang]
   const [pair, setPair] = useState<HadithPair | null>(null)
-  const [explain, setExplain] = useState(false)
+  // the source has this text incomplete (shared/incomplete-hadiths.json): its explanation is open with it
+  const [explain, setExplain] = useState(!!q.hadith && incompleteHadith(q.hadith.id))
   const h = q.hadith
   useEffect(() => {
     if (!h) return
@@ -111,6 +113,34 @@ export function HadithBox({ q }: { q: Quote }) {
   )
 }
 
+/** HadeethEnc's explanation, whole, under a text the source has incomplete (shared/incomplete-hadiths.json). */
+function WholeExplanation({ id }: { id: string }) {
+  const { lang, content } = useI18n()
+  const [pair, setPair] = useState<HadithPair | null>(null)
+  useEffect(() => {
+    let alive = true
+    getHadith(id, content).then(
+      (p) => alive && setPair(p),
+      () => undefined,
+    )
+    return () => {
+      alive = false
+    }
+  }, [id, content])
+  const own = content !== 'ar' ? pair?.tr?.explanation : undefined
+  const text = own ?? pair?.ar.explanation
+  if (!text) return null
+  const exLang = own ? content : 'ar'
+  return (
+    <div className="hd-ans-ex" data-testid="whole-explanation">
+      <p className="section-label">{HADITH[lang].explanation}</p>
+      <p className="hd-ans-ex-text" lang={exLang} dir={contentDir(exLang)}>
+        {text}
+      </p>
+    </div>
+  )
+}
+
 export function GradeCard({ res }: { res: GradeResponse }) {
   const { lang } = useI18n()
   const s = HADITH[lang]
@@ -129,6 +159,7 @@ export function GradeCard({ res }: { res: GradeResponse }) {
       <MushafFrame>
         <HadithText text={h.text} />
       </MushafFrame>
+      {incompleteHadith(h.id) && <WholeExplanation id={h.id} />}
       <div className="hd-ans-grade">
         <GradeBadge h={{ grade: h.grade, class: h.class }} />
         {h.attribution && (

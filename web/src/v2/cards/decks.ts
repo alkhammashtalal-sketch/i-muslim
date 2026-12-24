@@ -3,6 +3,7 @@
 // checked slices), never rewritten; the meaning of an ayah in the reader's language only from our sources (QuranEnc,
 // the Ayat archive, Sahih International), and the hadith's translation only HadeethEnc's: no machine translation of a
 // religious text (CLAUDE.md §4). The headings, the labels and the numbering are the interface's own words.
+import { incompleteHadith } from '../../../../shared/incomplete-hadiths'
 import type { AnswerResponse, Lang, PassageResponse, Quote, TafsirText } from '../../../../shared/api'
 import { arabicDigits, displayRef, fmt } from '../../quran/format'
 import { ANSWER } from '../answer/strings'
@@ -143,6 +144,8 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
   const s = cardsStrings(lang)
   const sections: Section[] = []
   res.quotes.forEach((q, i) => {
+    // an answer kept from before may still quote a hadith whose text the source has incomplete: not passed on
+    if (q.hadith && incompleteHadith(q.hadith.id)) return
     const label = displayRef(q.ref, lang as Lang)
     const blocks: Block[] = []
     if (q.kind === 'ayah') {
@@ -268,10 +271,11 @@ function hadeethEncSource(row: Pick<Hadith, 'version'>, lang: string): string {
  *  translation come first when it has them (as the page shows them), the Arabic after them; with no translation, the
  *  Arabic alone. Nothing is machine translated, rewritten or shortened: a long text is cut over cards after complete
  *  sentences by the layout. `pair.tr`: the row of the page's content language, when the page shows it. A weak,
- *  fabricated or mixed hadith has no set (rule 10: shown on its page with its warning, never passed on alone). */
+ *  fabricated or mixed hadith has no set (rule 10: shown on its page with its warning, never passed on alone), nor one
+ *  whose text the source has incomplete (shared/incomplete-hadiths.json). */
 export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boolean; m2?: Method2File | null; content?: string; mark?: string } = {}): Deck | null {
   const { ar } = pair
-  if (isWeak(ar) || !ar.text?.trim()) return null
+  if (isWeak(ar) || incompleteHadith(ar.id) || !ar.text?.trim()) return null
   const tr = lang !== 'ar' && pair.tr && pair.tr.lang !== 'ar' ? pair.tr : undefined
   const h = L(HADITH, lang)
   const c = cardsStrings(lang)

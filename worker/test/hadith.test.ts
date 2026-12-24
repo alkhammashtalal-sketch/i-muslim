@@ -129,6 +129,13 @@ describe('GET /api/hadith/:id/same-topic', () => {
     expect(r.body.items.map((x: { id: string }) => x.id).sort()).toEqual(['100', '200'])
     expect(r.body.items[0]).toHaveProperty('grade')
   })
+  it('never a hadith whose text HadeethEnc has incomplete (shared/incomplete-hadiths.json), nor as the day\'s', async () => {
+    const rows = ROWS.map((x) => (x.id === '100' ? { ...x, id: '6406' } : x))
+    expect((await get(envWith(rows), '/api/hadith/300/same-topic')).body.items.map((x: { id: string }) => x.id)).toEqual(['200'])
+    expect((await get(envWith(rows), '/api/today')).body.hadith).toBeNull()
+    // its own page still has it, as stored
+    expect((await get(envWith(rows), '/api/hadith/6406')).body.ar.text).toBe('نص عربي')
+  })
   it('no category: nothing', async () => {
     const rows = ROWS.map((x) => ({ ...x, cats: [] }))
     expect((await get(envWith(rows), '/api/hadith/300/same-topic')).body.items).toEqual([])

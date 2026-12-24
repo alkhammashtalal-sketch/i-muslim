@@ -40,6 +40,7 @@ import { CardsSheet } from '../v2/cards/LazyCardsSheet'
 import { MakeCardsButton } from '../v2/cards/MakeCardsButton'
 import { answerDeck } from '../v2/cards/decks'
 import type { Deck } from '../v2/cards/model'
+import { incompleteHadith } from '../../../shared/incomplete-hadiths'
 import { getHadith } from '../v2/hadith/api'
 import { MoreHelp } from '../v2/answer/MoreHelp'
 import { ClarifyParts, type ClarifyAsk } from '../v2/answer/Clarify'
@@ -177,7 +178,7 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
 
   const plain = [
     ...(res.direct?.text ? [res.direct.text] : []),
-    ...res.quotes.map((q) => `${q.text}\n${displayRef(q.ref, lang)}\n${q.url}`),
+    ...res.quotes.filter((q) => !(q.hadith && incompleteHadith(q.hadith.id))).map((q) => `${q.text}\n${displayRef(q.ref, lang)}\n${q.url}`),
     `— ${t.appName}`,
   ].join('\n\n')
 

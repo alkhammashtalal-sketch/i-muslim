@@ -241,6 +241,12 @@ describe('the switch', () => {
     expect(r.hadiths![0].foundBy.hadith_vec).toBe(1)
     expect(ids.some((i) => i.startsWith('hadithex:'))).toBe(false)
   })
+  it('never offers a hadith whose text HadeethEnc has incomplete, by its vector or its explanation\'s (shared/incomplete-hadiths.json)', async () => {
+    const e = { ...env, VECTORIZE: fakeIndex([{ id: 'quran:1:1', score: 0.6 }]), VECTORIZE_HADITH: fakeIndex([{ id: 'hadith:6406', score: 0.9 }, { id: 'hadithex:6406:1', score: 0.8 }, { id: 'hadith:4560', score: 0.7 }]), HADITH_RETRIEVAL: 'on' } as unknown as Env
+    const r = await retrieve(e, 'زززز', 'ar')
+    expect(r.hadiths!.map((x) => x.id)).toEqual(['hadith:4560'])
+    expect(r.nearHadiths).toEqual(['hadith:4560'])
+  })
   it('the block offered only from its threshold (minTopHadithScore), and never for a question that asks for an ayah', async () => {
     const at = (score: number) => ({ ...env, VECTORIZE: fakeIndex([{ id: 'quran:1:1', score: 0.6 }]), VECTORIZE_HADITH: fakeIndex([{ id: 'hadith:4560', score }]), HADITH_RETRIEVAL: 'on' }) as unknown as Env
     expect((await retrieve(at(0.54), 'زززز', 'ar')).hadiths).toEqual([])

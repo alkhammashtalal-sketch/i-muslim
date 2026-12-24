@@ -1,5 +1,6 @@
 // POST /api/ask — CLAUDE.md §5 «مسار السؤال», §3 rules 1–12.
 // Religious text in a reply always comes from D1 by id. Neither the question nor the IP is stored or logged.
+import { incompleteHadith } from '../../shared/incomplete-hadiths'
 import type {
   AbstainResponse,
   Clarify,
@@ -764,7 +765,7 @@ async function askOnce(env: Env, body: AskBody | null, ctx: AskCtx, deps: AskDep
   })
   // The hadiths' block (0048-add8): its own small call, made beside this one and blind to it, on the hadiths retrieval
   // offered; this call and its instructions are as they were.
-  const offered = [...(r.hadiths ?? []).map((h) => h.id), ...prevIds.filter((i) => i.startsWith('hadith:') && !(r.hadiths ?? []).some((h) => h.id === i))]
+  const offered = [...(r.hadiths ?? []).map((h) => h.id), ...prevIds.filter((i) => i.startsWith('hadith:') && !incompleteHadith(i) && !(r.hadiths ?? []).some((h) => h.id === i))]
   const hrows = offered.length ? await loadRows(env, offered) : new Map<string, Row>()
   const candidates = offered.filter((i) => hrows.get(i)?.kind === 'hadith')
   const blockCall = candidates.length
