@@ -17,6 +17,8 @@
 //   - Where the server's announcements are the person's (the Kingdom's zone), the days are kept clear by its calendar as
 //     well as by the person's own «±», which may be a day off it. Elsewhere its word of Dhul-Hijjah is not theirs: where the
 //     month began a day after the Kingdom's, the calendar's fourteenth is still a day of Tashreeq, so it is left with them.
+//   - «عيد الفطر اليوم» in the home's line and the widgets goes by the civil day, midnight to midnight, as the date beside it
+//     does; the ornaments and the greeting go from the day's Fajr to its Maghrib (engine.ts eidNow).
 // Pure: no clock, no storage. Nothing passed is nothing announced, so a place that forgets to ask says nothing.
 import { hijriParts, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
