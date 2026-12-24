@@ -54,10 +54,10 @@ function EidName({ eid, title }: { eid: EidPage; title: string }) {
     return () => ro.disconnect()
   }, [eid, hung])
   return (
-    <div ref={scene} className={`oi-eid${hung ? ' is-hung' : ''}`} aria-hidden="true">
-      <p>
+    <div ref={scene} className={`oi-eid${hung ? ' is-hung' : ''}`}>
+      <h2>
         <b ref={name}>{title}</b>
-      </p>
+      </h2>
       {import.meta.env.VITE_OCC_LANTERNS === 'on' && Hangings && art && hung && pairs && (
         <Suspense fallback={null}>
           <Hangings art={art} scene={scene} edge={top} pairs={pairs} day="" night={night} gold={false} />

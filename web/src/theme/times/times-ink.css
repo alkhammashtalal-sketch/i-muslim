@@ -339,7 +339,18 @@
   background: transparent;
   box-shadow: none;
 }
-/* the gentle card of a permission (v2/journey/JourneyCard.tsx): its icon a line with nothing behind it */
+/* the second buttons of the daily screens' own parts here (the Lock Screen's count, a prompt's): the edge of a control */
+.ti .dt-btn:not(.dt-btn-primary) {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+/* the gentle card of a permission (v2/journey/JourneyCard.tsx): its icon a line with nothing behind it; the rows under it begin with
+ * a hairline of their own */
+.ti .jc {
+  padding-bottom: 0;
+  border-bottom: 0;
+}
 .ti .jc-row {
   align-items: center;
 }

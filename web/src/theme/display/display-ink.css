@@ -168,32 +168,35 @@
   box-shadow: inset 0 0 0 1px var(--edge);
   color: var(--text);
 }
-/* the kit's own plus and minus (kit/icons.tsx InkPlus) for the letters of them, in the middle of the ring by their lines */
+/* the kit's own plus (kit/icons.tsx InkPlus) and its lying half for the minus, in the place of the letters of them */
 .di .rdd-step > span {
   visibility: hidden;
 }
-.di .rdd-step::before,
-.di .rdd-step[data-testid$='-plus']::after {
+.di .rdd-step::before {
   content: '';
   position: absolute;
-  top: calc(50% - 0.75px);
-  left: calc(50% - 6.5px);
-  width: 13px;
-  height: 1.5px;
-  border-radius: 1px;
+  inset: 0;
   background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M5.5 12h13'/%3E%3C/svg%3E") center / 22px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M5.5 12h13'/%3E%3C/svg%3E") center / 22px no-repeat;
 }
-.di .rdd-step[data-testid$='-plus']::after {
-  transform: rotate(90deg);
+.di .rdd-step[data-testid$='-plus']::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5.5v13M5.5 12h13'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5.5v13M5.5 12h13'/%3E%3C/svg%3E");
 }
 .di .rdd-step[aria-disabled='true'] {
+  box-shadow: inset 0 0 0 1px var(--hair);
   color: var(--off);
-  opacity: 0.6;
+  opacity: 1;
 }
 
 /* ---------- The ayah as it will be, and the way back to the app's own ---------- */
+/* (the ayah is the framed element itself: a block, for as a column its last word, held to its marker, went under the others) */
 .ik-page.di .rdd-preview-ayah.ik-framed {
+  display: block;
+  min-height: 0;
   margin-top: 10px;
+  padding: 44px 24px 38px;
 }
 .di .rdd-preview .translation,
 .di .rdd-preview-tafsir {
@@ -217,9 +220,10 @@
   position: absolute;
   inset: -4px 0;
 }
+/* nothing to put back: quiet, and read all the same */
 .di .rdd-reset[aria-disabled='true'] {
+  box-shadow: inset 0 0 0 1px var(--hair);
   color: var(--muted);
-  opacity: 0.6;
 }
 @media (forced-colors: active) {
   .di .rdd-panel .rd-chip,

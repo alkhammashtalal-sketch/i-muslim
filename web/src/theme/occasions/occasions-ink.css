@@ -194,6 +194,22 @@
   line-height: 1.7;
   color: var(--text);
 }
+/* and outside Arabic how it is said and what it means (names/NameGloss.tsx), in the middle under it */
+.oi .ng {
+  text-align: center;
+  text-wrap: balance;
+}
+.oi .ng p {
+  margin: 4px 0 0;
+}
+.oi .ng-pron {
+  font-size: 1rem;
+  color: var(--muted);
+}
+.oi .ng-mean {
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
 
 /* ---------- An Eid's name, its stars at its sides ---------- */
 .oi-eid {
@@ -214,14 +230,14 @@
 .oi .oi-eid .oa.is-night {
   --lit: 0.4;
 }
-.oi-eid p {
+.oi-eid h2 {
   margin: 0;
   font-family: var(--font-display);
   font-size: 2.625rem;
   font-weight: 600;
   line-height: 1.25;
 }
-[dir='ltr'] .oi-eid p {
+[dir='ltr'] .oi-eid h2 {
   font-family: var(--font-ui);
   font-size: 1.75rem;
 }
@@ -229,11 +245,9 @@
   display: inline-block;
   font-weight: inherit;
 }
-.oi.is-eid .ik-title {
-  opacity: 0;
-}
-.oi.is-eid[data-past] .ik-title {
-  opacity: 1;
+/* (its name is said once: by the large one, then by the bar's when that has gone up) */
+.oi.is-eid:not([data-past]) .ik-title {
+  visibility: hidden;
 }
 @media (forced-colors: active) {
   .oi .cd-make,

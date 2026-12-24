@@ -129,18 +129,24 @@
   .ri-arc-in {
     display: grid;
   }
-  .ri-arc .ik-arc {
-    grid-area: 1 / 1;
-  }
+  .ri-arc .ik-arc,
   .ri-arc .ri-left {
-    grid-area: 1 / 1 / 3 / 2;
+    grid-area: 1 / 1;
+    align-self: start;
+  }
+  /* as wide as the arc is there, the line over it a little less; the two ends come under the last of them */
+  .ri-arc .ri-left {
     justify-self: center;
-    max-width: 62%;
+    width: 80%;
     margin-top: 11%;
     padding: 0;
   }
+  .ri-left-k {
+    max-width: 74%;
+  }
   .ri-ends {
     grid-area: 2 / 1;
+    margin-top: 0;
   }
 }
 .ri-head .ri-arc + .ri-sub {
@@ -182,8 +188,11 @@
   position: absolute;
   inset: -4px 0;
 }
+/* not yet (its line under it says when): quiet, and read all the same */
 .ri .rm-lock .dt-btn:disabled {
-  opacity: 0.45;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+  opacity: 1;
 }
 
 /* ---------- «عند الإفطار» ---------- */
@@ -290,6 +299,11 @@
 }
 .ri-khatma > .ik-link {
   margin-top: 10px;
+}
+
+/* no place yet: its line and its button, clear of what is over them */
+.ri .ri-place {
+  margin-top: 14px;
 }
 
 /* ---------- «مواقيت الشهر» ---------- */
@@ -496,32 +510,7 @@
   padding-top: 10px;
   border-top: 1px solid var(--hair);
 }
-.ri .suhoor-min {
-  gap: 12px 8px;
-}
-.ri .suhoor-min .dt-chip {
-  position: relative;
-  min-height: 36px;
-  border: 0;
-  border-radius: 18px;
-  background: transparent;
-  box-shadow: inset 0 0 0 1px var(--edge);
-  color: var(--muted);
-  font-size: 0.875rem;
-  font-weight: 400;
-  line-height: 1.5;
-}
-.ri .suhoor-min .dt-chip::after {
-  content: '';
-  position: absolute;
-  inset: -4px 0;
-}
-.ri .suhoor-min .dt-chip[aria-pressed='true'] {
-  box-shadow: inset 0 0 0 1.5px var(--text);
-  color: var(--text);
-  font-weight: 600;
-}
-/* when it rings next (its hour large: ink-components.css .suhoor-next) */
+/* when it rings next (its hour large, and the minutes' chips: ink-components.css .suhoor-next, .suhoor-min) */
 :root[data-style='ink'] .ri .sheet-body > .suhoor-controls .suhoor-next {
   padding: 10px 0 14px;
 }
@@ -649,12 +638,8 @@
 }
 @media (forced-colors: active) {
   .ri .rm-lock .dt-btn,
-  .ri .dt-fatwa .dt-btn,
-  .ri .suhoor-min .dt-chip {
+  .ri .dt-fatwa .dt-btn {
     border: 1px solid ButtonText;
-  }
-  .ri .suhoor-min .dt-chip[aria-pressed='true'] {
-    outline: 2px solid Highlight;
   }
   .ri-table .is-today > * {
     border-bottom: 2px solid Highlight;
