@@ -769,6 +769,7 @@ test.describe('the look', () => {
     }
   })
   test('the bar’s two lines, whatever hangs under the lower one: a riwaya’s name, a sura that did not come', async ({ page }) => {
+    test.setTimeout(150_000) // the ink is read from two shots a time, as in the test above
     for (const lang of ['ar', 'en'] as const) {
       await open(page, '/quran/2', { lang, store: { 'imuslim.reader.v1': { mode: 'mushaf' } } })
       await openRow(page, 'qiraat')
