@@ -879,3 +879,29 @@
   display: inline-flex;
   flex: none;
 }
+
+/* ---------- The headpiece's words, clear of its vines whatever their language or size (art.tsx InkHeadpiece `clear`) ---------- */
+/* each side is a float as tall as the picture, whose shape is the outline of its garland and its leaves, measured on the
+ * picture itself (v2/ornament/art/headpiece.webp, 1290 × 616) in parts of its half: a line is as wide as the two leave it at
+ * its height, less 8 points on each side */
+.ik-headpiece.is-clear .ik-headpiece-in {
+  display: flow-root;
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 0;
+}
+.ik-vine {
+  width: 50%;
+  height: 0;
+  padding-top: 47.75%;
+  shape-margin: 8px;
+  pointer-events: none;
+}
+.ik-vine.is-l {
+  float: left;
+  shape-outside: polygon(0 0, 100% 0, 100% 12%, 71% 12%, 71% 16%, 53.2% 16%, 53.2% 24%, 40.8% 24%, 40.8% 27%, 33.2% 27%, 33.2% 33%, 29.4% 33%, 26.3% 42%, 21.4% 42%, 21.4% 55.5%, 18.9% 58%, 13.6% 58%, 13.6% 66%, 11.5% 66%, 11.5% 82%, 6.7% 82%, 6.7% 100%, 0 100%);
+}
+.ik-vine.is-r {
+  float: right;
+  shape-outside: polygon(100% 0, 0 0, 0 12%, 29% 12%, 29% 16%, 46.8% 16%, 46.8% 24%, 59.2% 24%, 59.2% 27%, 66.8% 27%, 66.8% 33%, 70.6% 33%, 73.7% 42%, 78.6% 42%, 78.6% 55.5%, 81.1% 58%, 86.4% 58%, 86.4% 66%, 88.5% 66%, 88.5% 82%, 93.3% 82%, 93.3% 100%, 100% 100%);
+}
