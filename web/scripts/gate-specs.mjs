@@ -1,0 +1,82 @@
+// The browser specs of one gate run (.github/workflows/gate-web.yml), one path a line:
+//   node scripts/gate-specs.mjs <dev|preview> <store|premium>
+//   node scripts/gate-specs.mjs data <store|premium>
+//   node scripts/gate-specs.mjs shard <store|premium> <i> <n>
+// dev or preview: by the spec's own header, «vite preview» in it (its first 40 lines) or not, as the gate always did.
+// store or premium: a spec whose header gives its build a switch (VITE_POLISH_TIMES=on npx vite build …) runs where
+// web/release-flags.json has that switch on. On the store's build it waited a minute for a screen that is not there and
+// failed (run 51572378105: 20 of times-premium-140's). Every other spec runs on the store's build, and so does one whose
+// switch is on in neither set, so no spec is ever left out of both (worker/test/release-flags-1224.test.ts). When a
+// switch goes on for the store, its specs join the store's run by themselves.
+// data: the run's specs that skip themselves whole for want of files outside git (data/processed above all; GitHub never
+// has them): green there says nothing about them, so the gate names them and the Mac runs them.
+// shard: Playwright's arguments for job i of n (shardOf).
+// GATE_ONLY=«e2e/a.spec.ts e2e/b.spec.ts»: the lists hold these alone; a name that is no spec here is refused.
+import fs from 'node:fs'
+import path from 'node:path'
+
+const WEB = path.resolve(import.meta.dirname, '..')
+const FLAGS = JSON.parse(fs.readFileSync(path.join(WEB, 'release-flags.json'), 'utf8'))
+/** Specs with one half for each build, told by an environment variable the gate gives in the premium run. */
+export const BOTH = ['polish-g1.spec.ts', 'adhkar-focus-140.spec.ts']
+/** Specs that measure the store's screens though their header's build has a switch of its own: ink-webkit-140 opens the
+ *  adhkar list, the times, the goals and the settings as they ship, and the reading mode only where the build has it. */
+export const STORE = ['ink-webkit-140.spec.ts']
+
+const header = (file) => fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8').split('\n').slice(0, 40)
+export const kindOf = (file) => (header(file).some((l) => l.includes('vite preview')) ? 'preview' : 'dev')
+
+/** The builds a spec's header names: each command's switches, those of release-flags.json only. */
+export const buildsOf = (file) =>
+  header(file)
+    .map((l) => [...l.matchAll(/\b(VITE_[A-Z0-9_]+)=(\w+)/g)].filter((m) => m[1] in FLAGS.store).map((m) => [m[1], m[2]]))
+    .filter((b) => b.length > 0)
+
+/** The runs a spec belongs to. */
+export function setsOf(file) {
+  if (BOTH.includes(file)) return ['store', 'premium']
+  if (STORE.includes(file)) return ['store']
+  const on = (set) => buildsOf(file).some((b) => b.every(([k, v]) => FLAGS[set][k] === v))
+  return on('store') || !on('premium') ? ['store'] : ['premium']
+}
+
+/** True where the whole file is skipped for want of files that are not in git: data/processed, the page fonts and layers
+ *  built from data/raw, or the native build. A test.skip at the top of the file on what it looked for. */
+export const needsData = (file) => /^test\.skip\((?:!HAVE\w*|!HAS_\w+|!have|!here|!fontsHere|!fs\.existsSync\()/m.test(fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8'))
+
+export const specs = () => fs.readdirSync(path.join(WEB, 'e2e')).filter((f) => f.endsWith('.spec.ts')).sort()
+
+/** Playwright's arguments for job i of n, every test in one job and only one. The premium specs are the phone's alone.
+ *  In the store's run an eighth of the jobs take the desktop's tests (most specs skip there: run 51572378105) and the
+ *  rest the phone's. */
+export function shardOf(set, i, n) {
+  if (!(Number.isInteger(i) && Number.isInteger(n) && i >= 1 && i <= n)) throw new Error(`gate-specs.mjs: shard ${i} of ${n}`)
+  const desktop = set === 'premium' ? 0 : Math.floor(n / 8)
+  if (set !== 'premium' && !desktop) return `--shard=${i}/${n}`
+  const phone = n - desktop
+  return i <= phone ? `--project=mobile --shard=${i}/${phone}` : `--project=desktop --shard=${i - phone}/${desktop}`
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
+  const [kind, set, i, n] = process.argv.slice(2)
+  if (kind === 'shard' && ['store', 'premium'].includes(set)) {
+    console.log(shardOf(set, Number(i), Number(n)))
+    process.exit(0)
+  }
+  if (!['dev', 'preview', 'data'].includes(kind) || !['store', 'premium'].includes(set)) {
+    console.error('gate-specs.mjs <dev|preview|data> <store|premium> | shard <store|premium> <i> <n>')
+    process.exit(2)
+  }
+  const only = (process.env.GATE_ONLY ?? '').split(/\s+/).filter(Boolean).map((f) => f.replace(/^(web\/)?e2e\//, ''))
+  const unknown = only.filter((f) => !specs().includes(f))
+  if (unknown.length) {
+    console.error(`gate-specs.mjs: no such spec: ${unknown.join(' ')}`)
+    process.exit(2)
+  }
+  for (const f of specs()) {
+    if (only.length && !only.includes(f)) continue
+    // the first-screen lock has its own references, taken on the phone's build
+    if (kind !== 'dev' && f === 'v2-0072-first-screen-lock.spec.ts') continue
+    if ((kind === 'data' ? needsData(f) : kindOf(f) === kind) && setsOf(f).includes(set)) console.log(`e2e/${f}`)
+  }
+}
