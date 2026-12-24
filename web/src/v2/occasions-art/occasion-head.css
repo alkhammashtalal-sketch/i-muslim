@@ -42,6 +42,37 @@
 .oh-meaning + .oh-next {
   font-size: 0.8125rem;
 }
+.oh-count {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+/* a finger's height on the count, over the air round it */
+.oh-count::before {
+  content: '';
+  position: absolute;
+  inset: calc((100% - 48px) / 2) -12px;
+}
+.oh-guide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  max-width: calc(100% - 48px);
+  min-height: 44px;
+  margin: 0 auto;
+  padding: 0 12px;
+  text-align: center;
+  font: 600 0.875rem/1.4 var(--mh-plex);
+  color: #7a4e14;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-color: #c9a562;
+}
+.oh-count:focus-visible,
+.oh-guide:focus-visible,
 .oh-next:focus-visible {
   outline: 2px solid #f0d58f;
   outline-offset: 2px;

@@ -1153,6 +1153,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Mga araw na itinatagubilin ang pag-aayuno",
   "courtLine": "Ayon sa kalendaryong Umm al-Qura; para sa Ramaḍān at sa dalawang ʿĪd, ang anunsiyo ng Korte Suprema ang batayan.",
+  "countryLine": "Ayon sa kalendaryong Umm al-Qura; para sa Ramaḍān at sa dalawang ʿĪd, ang anunsiyo ng inyong bansa ang batayan.",
   "adjustDate": "Ayusin ang petsa ±",
   "offsetTitle": "Ayusin ang petsang Hijri",
   "offsetNow": "Ang pag-aayos mo: {n} araw",
@@ -1988,6 +1989,7 @@
   "untilRamadan": "Magsisimula ang Ramaḍān sa loob ng {d}",
   "firstDay": "Ang unang araw nito: {date}",
   "dayOf": "Ika-{n} araw ng Ramaḍān",
+  "nightOf": "Ika-{n} gabi ng Ramaḍān",
   "leftIftar": "Natitirang oras hanggang ifṭār",
   "leftFajr": "Natitirang oras hanggang adhān ng Fajr",
   "fastToday": "Ang pag-aayuno ngayong araw: {d}",
@@ -2000,6 +2002,8 @@
   "tableNote": "Ang mga oras ay sariling pagkalkula ng app para sa lugar mo, gamit ang paraang itinakda sa screen ng mga oras ng ṣalāh.",
   "aboutSuhoor": "Tungkol sa pagtatapos ng suḥūr",
   "arabicOnly": "Ang fatwā sa Arabe, gaya ng nasa site ng Shaykh.",
+  "fatwaRest": "Ang natitirang bahagi ng fatwā",
+  "sendTable": "Ipadala ang talaorasan ng Ramaḍān",
   "lockStart": "Ipakita ang countdown sa Lock Screen",
   "lockEnd": "Ihinto ang countdown",
   "lockOn": "Nasa Lock Screen na ngayon ang countdown.",
@@ -3925,6 +3929,7 @@
   "nextLine": "Susunod na ṣalāh: {p}, {when}",
   "suhoorIftar": "Suḥūr at ifṭār",
   "allTimes": "Lahat ng oras",
-  "greetMeaning": "Tanggapin nawa ni Allāh mula sa amin at mula sa iyo"
+  "greetMeaning": "Tanggapin nawa ni Allāh mula sa amin at mula sa iyo",
+  "eidGuidance": "Ang kanyang patnubay ﷺ sa ʿĪd"
  }
 }

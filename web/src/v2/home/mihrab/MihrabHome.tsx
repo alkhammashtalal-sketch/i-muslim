@@ -13,6 +13,7 @@ import { useHijriOffset } from '../../daily/hijri-offset'
 import { useDayLine } from '../../daily/day-clock'
 import { PlaceSheet, usePlace, usePlaceName } from '../../daily/place'
 import { TODAY } from '../../daily/strings-today'
+import { courtLine } from '../../daily/court-line'
 import { duration, fill } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
@@ -218,23 +219,28 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after }: { lang: str
   const next = state.next.name as PrayerKey
   const when = fill(tt.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang as never, tt) })
   const sunan = sunanLine(next, lang as never, false)
+  // the morning of an Eid announced, from sunrise to Dhuhr: neither «لا صلاة مفروضة الآن», when the Eid's own prayer is
+  // prayed, nor Dhuhr's sunnahs; his guidance ﷺ on the day stands there (OccasionHead.tsx)
+  const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ?.eid && !state.now.current && next === 'dhuhr'
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
       <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : 0} />
       {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ ? (
         <Suspense fallback={headRoom}>
-          <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when }} onOpen={() => openToday('/today/times')} />
+          <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when }} onOpen={openToday} />
         </Suspense>
       ) : (
         <a className="mh-next-main" href="/today/times" onClick={(e) => (e.preventDefault(), openToday('/today/times'))}>
           <span className="mh-next-name">{tt.prayers[next]}</span> <span className="mh-next-in">{when}</span>
         </a>
       )}
-      {sunan && <p className="mh-next-sunan">{sunan.text}</p>}
+      {sunan && !eidMorning && <p className="mh-next-sunan">{sunan.text}</p>}
       {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
-      <p className="mh-next-sunan" data-testid="home-prayer-now">
-        {nowShortText(state.now, lang as never, place.timeZone)}
-      </p>
+      {!eidMorning && (
+        <p className="mh-next-sunan" data-testid="home-prayer-now">
+          {nowShortText(state.now, lang as never, place.timeZone)}
+        </p>
+      )}
       <div className="mh-table" data-testid="mihrab-table">
         {/* order B in every language: Fajr on the left, Isha the last on the right */}
         <div className="mh-cells" dir="ltr">
@@ -585,7 +591,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const wxName = wx ? (states[wx] ?? st.wx[wx as keyof typeof st.wx]) : null
   const cityLine = place ? placeName : lang === 'ar' ? STAND_IN.name : null
   const top = [cityLine, wxName && wxNow?.temp != null ? `${wxName} ${tempText(lang, wxNow.temp)}` : wxName].filter(Boolean).join(' ✦ ')
-  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
+  const { disc: hijri, occasion: occ, unsaid } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
   const gDate = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const s = HOME[lang]
 
@@ -672,7 +678,12 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   )
 
   // (an Eid here is the server's word: home/occasions.ts, occasions/eid-rule.ts)
-  const occEl = occ ? (
+  const occEl = unsaid ? (
+    // «١ شوال» by the calendar alone: in the line's place, that the announcement decides (home/occasions.ts cardHijri)
+    <p className="mh-occ-note" data-testid="mihrab-eid-note">
+      {courtLine(lang)}
+    </p>
+  ) : occ ? (
     <a className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
       <span ref={occRef} className="mh-fit">
         ✦ {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}

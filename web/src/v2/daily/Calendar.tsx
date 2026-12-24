@@ -33,6 +33,7 @@ import { Screen } from './Screen'
 import { loadGlobalOffset, loadHijriOffset } from './store'
 import { OffsetChoices } from './HijriAdjust'
 import { TODAY } from './strings-today'
+import { courtLine } from './court-line'
 
 const DAY = 86_400_000
 
@@ -100,8 +101,7 @@ export function Calendar() {
 
   const first = month[0]
   const last = month[month.length - 1]
-  const shift = (d: Date) => new Date(d.getTime() + offset * DAY)
-  const title = hijriWritten(shift(first.date), lang, { month: 'long', year: 'numeric' })
+  const title = hijriWritten(first.date, lang, { month: 'long', year: 'numeric' }, undefined, offset)
   const range = `${gregorianText(first.date, lang, { day: 'numeric', month: 'long' })} – ${gregorianText(last.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}`
   const weekdayIn = (weekday: 'short' | 'narrow' | 'long') => Array.from({ length: 7 }, (_, i) => gregorianText(new Date(2026, 9, 11 + i, 12), lang, { weekday }))
   const weekdays = weekdayIn('short')
@@ -126,7 +126,7 @@ export function Calendar() {
     return () => ro.disconnect()
   }, [lang])
   const sel = month.find((d) => sameDay(d.date, selected)) ?? null
-  const hijriName = (d: CalDay) => hijriWritten(shift(d.date), lang, { day: 'numeric', month: 'long' }) ?? ''
+  const hijriName = (d: CalDay) => hijriWritten(d.date, lang, { day: 'numeric', month: 'long' }, undefined, offset) ?? ''
 
   if (CalendarPremium)
     return (
@@ -251,13 +251,13 @@ export function Calendar() {
       {sel && (
         <DayCard
           day={sel}
-          hijri={hijriWritten(shift(sel.date), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+          hijri={hijriWritten(sel.date, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? ''}
           onAdd={device.day ? () => setAddDay(true) : undefined}
         />
       )}
 
       <section className="dt-card dt-pad">
-        <p className="dt-body">{s.courtLine}</p>
+        <p className="dt-body">{courtLine(lang)}</p>
         <div className="dt-chips">
           <button type="button" className="dt-chip" onClick={() => setSheet(true)}>
             <IcAdjust />
@@ -284,7 +284,7 @@ export function Calendar() {
       <FastingSheet
         open={!!fastSheet}
         onClose={() => setFastSheet(null)}
-        title={fastSheet ? (hijriWritten(shift(fastSheet), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? '') : ''}
+        title={fastSheet ? (hijriWritten(fastSheet, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? '') : ''}
         day={fastSheet ? (fasts.get(fastSheet.getTime()) ?? null) : null}
       />
       <Sheet open={why} onClose={() => setWhy(false)} title={s.whyButton}>

@@ -2,9 +2,10 @@
 // the count, or the Eid's greeting with its meaning under it in the reader's language outside Arabic, and the next
 // prayer's line, always. The air among them by their ink (occ-air.ts). Read lazily in a build with VITE_OCC_LANTERNS=on
 // only (MihrabHome.tsx), so its words and its styles are in no other build.
-import { useLayoutEffect, useRef } from 'react'
+import { useLayoutEffect, useRef, type MouseEvent } from 'react'
 import type { Lang } from '../../../../shared/api'
 import { fill } from '../daily/format'
+import { RAMADAN_PATH } from '../daily/ramadan/days-text'
 import { useFit } from '../home/mihrab/fit'
 import { watchAir } from './occ-air'
 import type { HomeOccasion } from './home-occasion'
@@ -23,7 +24,10 @@ function Line({ children }: { children: string }) {
 }
 
 /** `next`: the next prayer's name and when. */
-export default function OccasionHead({ o, lang, next, onOpen }: { o: HomeOccasion; lang: Lang; next: { prayer: string; when: string }; onOpen: () => void }) {
+/** The way to a page of the app. */
+const to = (path: string, open: (p: string) => void) => ({ href: path, onClick: (e: MouseEvent) => (e.preventDefault(), open(path)) })
+
+export default function OccasionHead({ o, lang, next, onOpen }: { o: HomeOccasion; lang: Lang; next: { prayer: string; when: string }; onOpen: (path: string) => void }) {
   const big = useRef<HTMLParagraphElement>(null)
   // a layout effect after the lines' own (a child's come first): their sizes are set
   useLayoutEffect(() => {
@@ -34,16 +38,29 @@ export default function OccasionHead({ o, lang, next, onOpen }: { o: HomeOccasio
   return (
     <>
       <p ref={big} className={`oh-big${o.greeting ? ' is-greeting' : ''}${meaning ? ' has-meaning' : ''}`} data-testid="occ-big" data-kind={o.greeting ? 'greeting' : 'count'} {...(o.greeting ? { lang: 'ar', dir: 'rtl' } : {})}>
-        <Line>{o.big}</Line>
+        {o.greeting ? (
+          <Line>{o.big}</Line>
+        ) : (
+          // the count opens the Ramadan page
+          <a className="oh-count" {...to(RAMADAN_PATH, onOpen)}>
+            <Line>{o.big}</Line>
+          </a>
+        )}
       </p>
       {meaning && (
         <p className="oh-meaning" data-testid="occ-meaning">
           <Line>{meaning}</Line>
         </p>
       )}
-      <a className="oh-next" href="/today/times" onClick={(e) => (e.preventDefault(), onOpen())} data-testid="occ-next">
+      <a className="oh-next" {...to('/today/times', onOpen)} data-testid="occ-next">
         <Line>{fill(OCC_ART[lang].nextLine, { p: next.prayer, when: next.when })}</Line>
       </a>
+      {/* his guidance ﷺ on the day, from the two Sahihs alone (the council's seventh decision, 24 December) */}
+      {o.eid && (
+        <a className="oh-guide" {...to(`/today/reminder/${o.eid}`, onOpen)} data-testid="occ-guidance">
+          <Line>{OCC_ART[lang].eidGuidance}</Line>
+        </a>
+      )}
     </>
   )
 }

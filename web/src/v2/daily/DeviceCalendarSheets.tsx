@@ -12,6 +12,7 @@ import { dayEvent, hijriOf, occasionEvents, occasionSpans, YEARLY, type Reminder
 import { fill, gregorianText, plural } from './format'
 import { DEVCAL } from './strings-devcal'
 import { TODAY } from './strings-today'
+import { courtLine } from './court-line'
 
 /** What this phone can add, asked once. */
 export function useDeviceCalendar(): Ability {
@@ -141,7 +142,7 @@ export function AddOccasionsSheet({ open, onClose, offset }: { open: boolean; on
   async function add() {
     if (!spans.length || busy) return
     setBusy(true)
-    setResult(await addToDeviceCalendar(occasionEvents(spans, offset, lang, names, s.courtLine, reminder)))
+    setResult(await addToDeviceCalendar(occasionEvents(spans, offset, lang, names, courtLine(lang), reminder)))
     setBusy(false)
   }
 

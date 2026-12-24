@@ -26,6 +26,7 @@ import { loadGlobalOffset, loadHijriOffset } from '../daily/store'
 import { useEids } from '../../occasions/eid-store'
 import { cardHijri, occasionWhen, SIGHTED } from './occasions'
 import { TODAY } from '../daily/strings-today'
+import { courtLine } from '../daily/court-line'
 import { HOME } from './strings'
 import { FAST_TOMORROW_CARD } from './fast-tomorrow-flag'
 import { fastDayLocal, type FastDay } from '../daily/fasting-model'
@@ -107,7 +108,8 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   const offset = useHijriOffset()
   // the two Eids by the one rule (occasions/eid-rule.ts): «اليوم» and «غدًا» of an Eid by the server's word alone
   const eids = useEids()
-  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
+  const { disc: hijri, occasion: next, unsaid } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
+  const occ = unsaid ? null : next
   const dateCard = useRef<HTMLElement>(null)
   // The sky with the time of day (add-on 0071-add16): the same clock and adhan object as the next-prayer line.
   const sky = useDaySky()
@@ -179,9 +181,9 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
       )}
       {/* The Sharia review (add-on 0072-add155 §3.4): a countdown to Ramadan, an Eid or Arafah is the calendar's; the
           sighting's announcement decides, in the calendar page's own words (courtLine). */}
-      {occ && SIGHTED.has(occ.occasion.key) && (
+      {(unsaid || (occ && SIGHTED.has(occ.occasion.key))) && (
         <p className="dc-occ-note" data-testid="occasion-sighting">
-          {TODAY[lang].courtLine}
+          {courtLine(lang)}
         </p>
       )}
       {fast && fastLine && (
@@ -199,7 +201,7 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
             <FastingSheet
               open={fastOpen}
               onClose={() => setFastOpen(false)}
-              title={hijriWritten(new Date(tomorrow.getTime() + offset * 86_400_000), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+              title={hijriWritten(tomorrow, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? ''}
               day={fast}
             />
           </OnceOpened>

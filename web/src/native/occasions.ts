@@ -73,6 +73,30 @@ export const OCCASIONS: readonly Occasion[] = [
     fast: 'ashura',
   },
 ]
+/** The two Eids' pages (the council's seventh decision, 24 December): his guidance ﷺ on the day, from the two Sahihs alone, by
+ *  HadeethEnc id: no season of the reminders, so nothing of them is planned nor offered in the settings; the home's line opens
+ *  them on an Eid announced (occasions-art/OccasionHead.tsx). */
+export type EidPage = 'eidFitr' | 'eidAdha'
+export const EID_PAGES: Readonly<Record<EidPage, { calendar: 'eid_fitr' | 'eid_adha'; hadiths: Occasion['hadiths'] }>> = {
+  // «لا يغدو يوم الفطر حتى يأكل تمرات» (البخاري)، و«فرض رسول الله ﷺ زكاة الفطر» (متفق عليه)
+  eidFitr: {
+    calendar: 'eid_fitr',
+    hadiths: [
+      { id: '65481', source: 'bukhari' },
+      { id: '4520', source: 'agreed' },
+    ],
+  },
+  // «من صلى صلاتنا ونسك نسكنا فقد أصاب النسك» (متفق عليه)، و«أيام التشريق أيام أكل وشرب» (مسلم)
+  eidAdha: {
+    calendar: 'eid_adha',
+    hadiths: [
+      { id: '5401', source: 'agreed' },
+      { id: '65519', source: 'muslim' },
+    ],
+  },
+}
+export const isEidPage = (k: unknown): k is EidPage => k === 'eidFitr' || k === 'eidAdha'
+
 export const OCCASION_IDS: readonly OccasionId[] = OCCASIONS.map((o) => o.id)
 export const isOccasionId = (k: unknown): k is OccasionId => (OCCASION_IDS as readonly unknown[]).includes(k)
 export const occasionOf = (id: OccasionId) => OCCASIONS.find((o) => o.id === id)!
@@ -121,7 +145,7 @@ export function occasionOnEvening(day: Ymd, offset: number, eids: Eids = NO_EIDS
 export const occasionPath = (id: OccasionId) => `/today/reminder/${id}`
 
 /** The hadiths the pages read by id: they go into the app's offline copy (web/scripts/native-offline-gen.ts). */
-export const occasionHadithIds = () => [...new Set(OCCASIONS.flatMap((o) => o.hadiths.map((h) => h.id)))]
+export const occasionHadithIds = () => [...new Set([...OCCASIONS, ...Object.values(EID_PAGES)].flatMap((o) => o.hadiths.map((h) => h.id)))]
 
 export type OccasionAlert = { kind: 'occasion'; at: number; title: string; body: string; url: string }
 

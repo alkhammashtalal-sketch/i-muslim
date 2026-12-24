@@ -1094,6 +1094,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Maalmaha la jecel yahay in la soomo",
   "courtLine": "Iyadoo la raacayo kalandarka Ummul Qura; Ramadaanka iyo labada Ciid, ku dhawaaqista Maxkamadda Sare ayaa la tixgeliyaa.",
+  "countryLine": "Iyadoo la raacayo kalandarka Ummul Qura; Ramadaanka iyo labada Ciid, ku dhawaaqista dalkaaga ayaa la tixgeliyaa.",
   "adjustDate": "Hagaaji taariikhda ±",
   "offsetTitle": "Hagaaji taariikhda Hijriga",
   "offsetNow": "Hagaajintaada: {n} maalmood",
@@ -1929,6 +1930,7 @@
   "untilRamadan": "Ramadaan wuxuu bilaabmayaa {d} kadib",
   "firstDay": "Maalintiisa koowaad: {date}",
   "dayOf": "Maalinta {n} ee Ramadaanka",
+  "nightOf": "Habeenka {n} ee Ramadaanka",
   "leftIftar": "Waqtiga u haray afurka",
   "leftFajr": "Waqtiga u haray aadaanka Subaxa",
   "fastToday": "Soonka maanta: {d}",
@@ -1941,6 +1943,8 @@
   "tableNote": "Waqtiyadu waa xisaabinta barnaamijka ee meeshaada, habka lagu dejiyay shaashadda waqtiyada salaadda.",
   "aboutSuhoor": "Ku saabsan dhammaadka suxuurka",
   "arabicOnly": "Fatwada oo Carabi ah, sida ay ugu jirto bogga Sheekha.",
+  "fatwaRest": "Inta kale ee fatwada",
+  "sendTable": "Dir jadwalka Ramadaanka",
   "lockStart": "Ku muuji tirinta Shaashadda Quful",
   "lockEnd": "Jooji tirinta",
   "lockOn": "Tirintu hadda waxay ku jirtaa Shaashadda Quful.",
@@ -3866,6 +3870,7 @@
   "nextLine": "Salaadda xigta: {p}, {when}",
   "suhoorIftar": "Suxuurka iyo afurka",
   "allTimes": "Dhammaan waqtiyada",
-  "greetMeaning": "Alle ha naga aqbalo annaga iyo adigaba"
+  "greetMeaning": "Alle ha naga aqbalo annaga iyo adigaba",
+  "eidGuidance": "Hanuunkiisa ﷺ ee maalinta Ciidda"
  }
 }

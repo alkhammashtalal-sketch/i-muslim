@@ -17,7 +17,7 @@
 import { deviceStorage } from '../storage/device'
 import { dayTimes, ymdIn, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd } from '../daily/prayer'
 import { addDays } from './add-days'
-import { totalOffset } from '../daily/hijri'
+import { byComputation, totalOffset } from '../daily/hijri'
 import { fastDayYmd } from '../v2/daily/fasting-model'
 import { timeOf } from '../v2/daily/format'
 import { numberLocale } from '../i18n/digits'
@@ -118,11 +118,12 @@ export const GLOBAL_OFFSETS = [-2, -1, 0, 1, 2] as const
 
 /** For the native alarms: the days of every server offset, each with the offsets under which it is a fasting day, so the
  *  phone sets the right ones when the offset changes on a night the app is not opened (SuhoorPlanCore.swift `globals`,
- *  SuhoorRules.java). The day's time does not depend on the offset. */
+ *  SuhoorRules.java). The day's time does not depend on the offset. The server's number is about the month the day is in
+ *  (worker/src/hijri-file.ts), so each day is read by Umm al-Qura moved by it, whatever the page's calendar says now. */
 export function suhoorSlotsByGlobal(i: Omit<SuhoorInput, 'offset'> & { user: number }): (SuhoorSlot & { globals: number[]; ramadan: boolean })[] {
   const by = new Map<string, SuhoorSlot & { globals: number[]; ramadan: boolean }>()
   for (const g of GLOBAL_OFFSETS)
-    for (const s of suhoorSlots({ ...i, offset: totalOffset(i.user, g) })) {
+    for (const s of byComputation(() => suhoorSlots({ ...i, offset: totalOffset(i.user, g), ...(i.eids?.kingdom === undefined ? {} : { eids: { ...i.eids, kingdom: g } }) }))) {
       const had = by.get(s.day)
       // `ramadan`: a Ramadan day under every offset it is kept for, so the server's kill switch takes it away on the
       // phone (occasions-148 review); a day that is also the person's own fast (Monday, a white day) under one keeps it.

@@ -16,6 +16,7 @@ import { dateLong, Fatwa11916, numLocale, TodayInRamadan, type RamadanView } fro
 import { RamadanParts } from '../../daily/ramadan/parts/RamadanParts'
 import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
 import { TODAY } from '../../daily/strings-today'
+import { courtLine } from '../../daily/court-line'
 import { PremiumPage } from '../empty/PremiumPage'
 import { TIMES_PREMIUM } from './strings-times-premium'
 import { useTpInk } from './use-tp-ink'
@@ -85,7 +86,7 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
               )}
             </section>
             <p className="tp-court" data-testid="ramadan-court">
-              {s.courtLine}
+              {courtLine(lang, v.tz)}
             </p>
 
             {/* «عند الإفطار», «منبّه السحور» beside «أذكار الصيام», and «ختمة رمضان» (Ramadan 1.4.0): the page's own sections */}

@@ -1029,6 +1029,7 @@
   "dayLabel": "{hijri}，{greg}",
   "fastingLegend": "值得封斋的日子",
   "courtLine": "依据乌姆古拉历；莱麦丹月和两个节日以最高法院的公告为准。",
+  "countryLine": "依据乌姆古拉历；莱麦丹月和两个节日以您所在国家的公告为准。",
   "adjustDate": "调整日期 ±",
   "offsetTitle": "调整伊斯兰历日期",
   "offsetNow": "您的调整：{n} 天",
@@ -1859,6 +1860,7 @@
   "untilRamadan": "距莱麦丹月还有{d}",
   "firstDay": "第一天：{date}",
   "dayOf": "莱麦丹月第 {n} 天",
+  "nightOf": "莱麦丹月第 {n} 夜",
   "leftIftar": "距开斋还剩",
   "leftFajr": "距晨礼宣礼还剩",
   "fastToday": "今天的封斋时长：{d}",
@@ -1871,6 +1873,8 @@
   "tableNote": "时间由应用根据您所在地计算，采用礼拜时间页面中设定的方法。",
   "aboutSuhoor": "关于封斋饭结束时间",
   "arabicOnly": "教法裁决为阿拉伯语原文，与谢赫网站上的一致。",
+  "fatwaRest": "教法裁决的其余部分",
+  "sendTable": "发送莱麦丹月时间表",
   "lockStart": "在锁定屏幕上显示倒计时",
   "lockEnd": "停止倒计时",
   "lockOn": "倒计时现已显示在锁定屏幕上。",
@@ -3783,6 +3787,7 @@
   "nextLine": "下一番礼拜：{p}，{when}",
   "suhoorIftar": "封斋饭与开斋",
   "allTimes": "全部时间",
-  "greetMeaning": "愿安拉接受我们和您的功修"
+  "greetMeaning": "愿安拉接受我们和您的功修",
+  "eidGuidance": "他 ﷺ 在节日的引导"
  }
 }

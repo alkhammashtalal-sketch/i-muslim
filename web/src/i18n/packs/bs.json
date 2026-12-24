@@ -1086,6 +1086,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Dani u kojima je preporučen post",
   "courtLine": "Po kalendaru Ummul-Kura; za ramazan i dva bajrama mjerodavna je objava Vrhovnog suda.",
+  "countryLine": "Po kalendaru Ummul-Kura; za ramazan i dva bajrama mjerodavna je objava vaše zemlje.",
   "adjustDate": "Podesi datum ±",
   "offsetTitle": "Podesi hidžretski datum",
   "offsetNow": "Vaše podešavanje: {n} dana",
@@ -1926,6 +1927,7 @@
   "untilRamadan": "Ramazan počinje za {d}",
   "firstDay": "Njegov prvi dan: {date}",
   "dayOf": "{n}. dan ramazana",
+  "nightOf": "{n}. noć ramazana",
   "leftIftar": "Preostalo do iftara",
   "leftFajr": "Preostalo do sabahskog ezana",
   "fastToday": "Današnji post: {d}",
@@ -1938,6 +1940,8 @@
   "tableNote": "Vremena su vlastito računanje aplikacije za vaše mjesto, metodom postavljenom na ekranu namaskih vremena.",
   "aboutSuhoor": "O kraju sehura",
   "arabicOnly": "Fetva na arapskom, kako je na šejhovoj stranici.",
+  "fatwaRest": "Nastavak fetve",
+  "sendTable": "Pošalji ramazanski raspored",
   "lockStart": "Prikaži odbrojavanje na zaključanom ekranu",
   "lockEnd": "Zaustavi odbrojavanje",
   "lockOn": "Odbrojavanje je sada na zaključanom ekranu.",
@@ -3876,6 +3880,7 @@
   "nextLine": "Sljedeći namaz: {p}, {when}",
   "suhoorIftar": "Sehur i iftar",
   "allTimes": "Sva vremena",
-  "greetMeaning": "Neka Allah primi od nas i od vas"
+  "greetMeaning": "Neka Allah primi od nas i od vas",
+  "eidGuidance": "Njegova uputa ﷺ za bajram"
  }
 }

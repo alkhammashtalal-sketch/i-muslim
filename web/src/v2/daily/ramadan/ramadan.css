@@ -94,3 +94,17 @@
   line-height: 1.6;
   color: var(--muted, var(--text));
 }
+/* the fatwa's question and whole answer, folded under its first sentence */
+.rm-fatwa-rest {
+  width: 100%;
+}
+.rm-fatwa-rest > summary {
+  display: list-item;
+  min-height: 44px;
+  padding: 11px 0;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--text);
+  cursor: pointer;
+}

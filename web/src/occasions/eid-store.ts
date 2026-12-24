@@ -2,6 +2,7 @@
 // last read, kept on the device, and the zones the person is known by (the saved place's, the phone's own). The screens
 // read it through useEids, again whenever the file is read or the place changes; the planners through knownEids.
 import { useEffect, useSyncExternalStore } from 'react'
+import { hijriCalendarKey } from '../daily/hijri'
 import { deviceZone, PLACE_EVENT, savedPlace } from '../daily/location'
 import { lastServerHijri, loadServerHijri, whenServerHijri, type ServerHijri } from '../v2/daily/store'
 import { eidsOf, type Eids } from './eid-rule'
@@ -12,16 +13,19 @@ export const knownEids = (server: ServerHijri = lastServerHijri(), zone: string 
 
 let now: Eids | null = null
 let key = ''
-const keyOf = (e: Eids) => JSON.stringify([e.fitr, e.adha, e.kingdom, e.at === null])
+const keyOf = (e: Eids) => JSON.stringify([e.fitr, e.adha, e.kingdom, e.at === null, hijriCalendarKey()])
 const subs = new Set<() => void>()
-const word = (e: Eids) => JSON.stringify([e.fitr, e.adha])
+const wordOf = (e: Eids) => JSON.stringify([e.fitr, e.adha, hijriCalendarKey()])
+let word = ''
 function look() {
   const e = knownEids()
   if (keyOf(e) === key) return
-  // an Eid announced, called off or moved: the reminders and the widgets are written again by it (NativeDevice.tsx)
-  const moved = !!now && word(now) !== word(e)
+  // an Eid announced, called off or moved, or a month begun on another day: the reminders and the widgets are written again
+  // by it (NativeDevice.tsx), and what is on the screen reads its dates again
+  const moved = !!now && word !== wordOf(e)
   now = e
   key = keyOf(e)
+  word = wordOf(e)
   for (const f of subs) f()
   if (moved && typeof window !== 'undefined') for (const x of ['muslim:hijri', 'muslim:widgets']) window.dispatchEvent(new Event(x))
 }
@@ -49,4 +53,5 @@ export function useEids(): Eids {
 export const resetEids = () => {
   now = null
   key = ''
+  word = ''
 }

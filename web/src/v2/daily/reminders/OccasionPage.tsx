@@ -7,7 +7,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { REMINDER_TEXT } from '../../../native/reminder-strings'
-import { occasionOf, type Occasion, type OccasionId } from '../../../native/occasions'
+import { EID_PAGES, isEidPage, occasionOf, type EidPage, type Occasion, type OccasionId } from '../../../native/occasions'
 import { getToolHadith, type ToolHadith } from '../api'
 import { FAST_HADITHS } from '../fasting-model'
 import { openToday, Screen } from '../Screen'
@@ -19,12 +19,12 @@ import '../tools.css'
 import './reminders.css'
 
 /** The fasting calendar's verbatim quote of this hadith for the season, if it quotes the same one. */
-const quoteOf = (o: Occasion, id: string) => {
+const quoteOf = (o: Pick<Occasion, 'fast'>, id: string) => {
   const f = o.fast ? FAST_HADITHS[o.fast] : undefined
   return f && f.id === id ? [f.quote.ar] : []
 }
 
-function OneHadith({ o, id, title }: { o: Occasion; id: string; title: string }) {
+function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: string; title: string }) {
   const { content } = useI18n()
   const [h, setH] = useState<ToolHadith | 'loading' | 'error'>('loading')
   const load = useCallback(() => {
@@ -44,15 +44,17 @@ function OneHadith({ o, id, title }: { o: Occasion; id: string; title: string })
   )
 }
 
-export function OccasionPage({ id }: { id: OccasionId }) {
+export function OccasionPage({ id }: { id: OccasionId | EidPage }) {
   const { lang } = useI18n()
-  const o = occasionOf(id)
+  const eid = isEidPage(id)
+  const o: Pick<Occasion, 'hadiths' | 'fast'> & { calendar: Occasion['calendar'] | 'eid_fitr' | 'eid_adha' } = eid ? EID_PAGES[id] : occasionOf(id)
   const title = TODAY[lang].events[o.calendar]
   const rt = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
   return (
     <Screen title={title}>
       <section className="tool-card pad" data-testid="occasion-page" aria-label={title}>
-        <p className="tool-note">{FAST[lang].sighting}</p>
+        {/* (an Eid's page is opened from its own day, announced: no «بحسب التقويم») */}
+        {!eid && <p className="tool-note">{FAST[lang].sighting}</p>}
         {o.hadiths.map((x) => (
           <OneHadith key={x.id} o={o} id={x.id} title={title} />
         ))}

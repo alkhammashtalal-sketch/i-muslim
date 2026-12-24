@@ -66,9 +66,13 @@ export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, hor
 }
 
 /** The date card's Hijri date and its occasion line, from one offset (add-on 0071-add15 §3: the disc applies the same
- *  offset as the line, the user's and the global one), so the two never name different days. */
+ *  offset as the line, the user's and the global one), so the two never name different days. `unsaid`: the calendar writes
+ *  «١ شوال» or «١٠ ذو الحجة» and nobody announced an Eid, so in the line's place stands that the announcement decides
+ *  (daily/court-line.ts), and the date is not taken for the Eid. */
 export function cardHijri(lang: string, now: Date, offset: number, eids: Eids = NO_EIDS) {
-  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, (d) => hijriParts(d, offset), undefined, eids) }
+  const of = (d: Date) => hijriParts(d, offset)
+  const noon = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12)
+  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, of, undefined, eids), unsaid: !!dayWordOf(civilOf(now), of(noon), eids)?.hidden }
 }
 
 /** How far it is, in the words the line uses: today, tomorrow, in n days (under a month), in about n months. */

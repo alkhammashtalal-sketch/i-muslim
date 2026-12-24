@@ -2,7 +2,8 @@
 // Eastern Arabic digits, like the rest of the interface), plural forms through Intl.PluralRules.
 import type { Lang } from '../../../../shared/api'
 import { numberLocale } from '../../i18n'
-import { namedHijriFormat, timeOptions } from '../../i18n/digits'
+import { hijriFormat } from '../../daily/hijri'
+import { timeOptions } from '../../i18n/digits'
 import type { Plural } from './strings-today'
 
 export const fill = (s: string, vars: Record<string, string | number>) => s.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? `{${k}}`))
@@ -54,14 +55,15 @@ const gregTag = (lang: Lang) => numberLocale(lang, { ca: 'gregory' })
 export const gregorianText = (d: Date, lang: Lang, opts: Intl.DateTimeFormatOptions, timeZone?: string) =>
   new Intl.DateTimeFormat(gregTag(lang), { ...opts, ...(timeZone ? { timeZone } : {}) }).format(d)
 
-/** The Hijri date (Umm al-Qura, named explicitly) written in the interface language, or null without the calendar. */
-export function hijriWritten(d: Date, lang: Lang, opts: Intl.DateTimeFormatOptions, timeZone?: string): string | null {
+/** The Hijri date (Umm al-Qura, named explicitly, with the months announced: daily/hijri.ts) written in the interface
+ *  language, or null without the calendar. `offset`: the days added to `d` before its date is read; the weekday stays d's. */
+export function hijriWritten(d: Date, lang: Lang, opts: Intl.DateTimeFormatOptions, timeZone?: string, offset = 0): string | null {
   try {
     const f = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'islamic-umalqura', region: lang === 'ar' ? 'SA' : undefined }), {
       ...opts,
       ...(timeZone ? { timeZone } : {}),
     })
-    return f.resolvedOptions().calendar === 'islamic-umalqura' ? namedHijriFormat(f, d, opts.month) : null
+    return f.resolvedOptions().calendar === 'islamic-umalqura' ? hijriFormat(f, d, opts.month, offset) : null
   } catch {
     return null
   }

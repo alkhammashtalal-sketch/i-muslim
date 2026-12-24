@@ -20,7 +20,8 @@ import type { OccasionArt } from './model'
  *  never translated here. */
 export const EID_GREETING = 'تقبل الله منا ومنك'
 
-export type HomeOccasion = { title: string; big: string; greeting: boolean }
+/** `eid`: which of the two, for its page (native/occasions.ts EID_PAGES). */
+export type HomeOccasion = { title: string; big: string; greeting: boolean; eid?: 'eidFitr' | 'eidAdha' }
 
 const can = (prop: string, value: string) => typeof CSS !== 'undefined' && !!CSS.supports?.(prop, value)
 /** The air between the lines under the belt while an occasion is shown (the medallion, its label, the band, the count or
@@ -46,7 +47,7 @@ export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Plac
   const ramadan = art?.set === 'ramadan'
   const month = useMemo(() => (ramadan && day ? ramadanOf(day, offset) : null), [ramadan, key, offset]) // eslint-disable-line react-hooks/exhaustive-deps
   if (!art) return null
-  if (art.set !== 'ramadan') return { title: HOME[lang].occ.names[art.set === 'eidFitr' ? 'eid_fitr' : 'eid_adha'], big: EID_GREETING, greeting: true }
+  if (art.set !== 'ramadan') return { title: HOME[lang].occ.names[art.set === 'eidFitr' ? 'eid_fitr' : 'eid_adha'], big: EID_GREETING, greeting: true, eid: art.set }
   const c = place && month ? countdownAt(place, now, month.days, prayerOptions(prefs)) : null
   if (!c) return null
   const R = RAMADAN[lang]

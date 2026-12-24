@@ -1071,6 +1071,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Orucu tutmaq tövsiyə olunan günlər",
   "courtLine": "Ümmül-Qura təqviminə görə; Ramazan və iki bayram üçün Ali Məhkəmənin elanı əsasdır.",
+  "countryLine": "Ümmül-Qura təqviminə görə; Ramazan və iki bayram üçün ölkənizin elanı əsasdır.",
   "adjustDate": "Tarixi tənzimlə ±",
   "offsetTitle": "Hicri tarixi tənzimlə",
   "offsetNow": "Tənzimləməniz: {n} gün",
@@ -1906,6 +1907,7 @@
   "untilRamadan": "Ramazanın başlamasına {d} qalıb",
   "firstDay": "İlk günü: {date}",
   "dayOf": "Ramazanın {n}. günü",
+  "nightOf": "Ramazanın {n}. gecəsi",
   "leftIftar": "İftara qalan vaxt",
   "leftFajr": "Sübh azanına qalan vaxt",
   "fastToday": "Bugünkü orucun müddəti: {d}",
@@ -1918,6 +1920,8 @@
   "tableNote": "Vaxtlar tətbiqin yeriniz üçün öz hesablamasıdır, namaz vaxtları ekranında seçilmiş üsulla.",
   "aboutSuhoor": "Səhurun sonu barədə",
   "arabicOnly": "Fətva ərəbcə, Şeyxin saytında olduğu kimi.",
+  "fatwaRest": "Fətvanın davamı",
+  "sendTable": "Ramazan cədvəlini göndər",
   "lockStart": "Geri sayımı Kilid ekranında göstər",
   "lockEnd": "Geri sayımı dayandır",
   "lockOn": "Geri sayım indi Kilid ekranındadır.",
@@ -3843,6 +3847,7 @@
   "nextLine": "Növbəti namaz: {p}, {when}",
   "suhoorIftar": "Səhur və iftar",
   "allTimes": "Bütün vaxtlar",
-  "greetMeaning": "Allah bizdən də, sizdən də qəbul etsin"
+  "greetMeaning": "Allah bizdən də, sizdən də qəbul etsin",
+  "eidGuidance": "Bayramda onun ﷺ yolu"
  }
 }

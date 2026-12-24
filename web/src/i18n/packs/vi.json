@@ -1165,6 +1165,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Những ngày được khuyến khích nhịn chay",
   "courtLine": "Theo lịch Umm al-Qura; với Ramadan và hai ngày Eid, thông báo của Tòa án Tối cao là căn cứ.",
+  "countryLine": "Theo lịch Umm al-Qura; với Ramadan và hai ngày Eid, thông báo của nước bạn là căn cứ.",
   "adjustDate": "Điều chỉnh ngày ±",
   "offsetTitle": "Điều chỉnh ngày Hijri",
   "offsetNow": "Điều chỉnh của bạn: {n} ngày",
@@ -1995,6 +1996,7 @@
   "untilRamadan": "Ramadan bắt đầu sau {d}",
   "firstDay": "Ngày đầu tiên: {date}",
   "dayOf": "Ngày {n} của Ramadan",
+  "nightOf": "Đêm thứ {n} của Ramadan",
   "leftIftar": "Thời gian còn lại đến Iftar",
   "leftFajr": "Thời gian còn lại đến Adhan giờ Fajr",
   "fastToday": "Thời gian nhịn chay hôm nay: {d}",
@@ -2007,6 +2009,8 @@
   "tableNote": "Giờ giấc do chính ứng dụng tính cho nơi bạn ở, theo phương pháp đã chọn trên màn hình giờ lễ nguyện.",
   "aboutSuhoor": "Về giờ kết thúc Suhur",
   "arabicOnly": "Fatwa bằng tiếng Ả Rập, như trên trang của Sheikh.",
+  "fatwaRest": "Phần còn lại của fatwa",
+  "sendTable": "Gửi lịch Ramadan",
   "lockStart": "Hiển thị đếm ngược trên Màn hình khóa",
   "lockEnd": "Dừng đếm ngược",
   "lockOn": "Đếm ngược hiện có trên Màn hình khóa.",
@@ -3919,6 +3923,7 @@
   "nextLine": "Lễ nguyện Salah tiếp theo: {p}, {when}",
   "suhoorIftar": "Suhur và iftar",
   "allTimes": "Tất cả giờ",
-  "greetMeaning": "Cầu xin Allah chấp nhận từ chúng tôi và từ bạn"
+  "greetMeaning": "Cầu xin Allah chấp nhận từ chúng tôi và từ bạn",
+  "eidGuidance": "Chỉ dẫn của Người ﷺ trong ngày Eid"
  }
 }

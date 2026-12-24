@@ -34,6 +34,7 @@ import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
 import { DEVCAL } from '../../daily/strings-devcal'
 import { FAST } from '../../daily/strings-fasting'
 import { TODAY } from '../../daily/strings-today'
+import { courtLine } from '../../daily/court-line'
 import { HOME } from '../../home/strings'
 import { Medal, PremiumPage } from '../empty/PremiumPage'
 import { isWhite, slideOf, upcoming, type Upcoming } from './cal-premium-model'
@@ -51,7 +52,6 @@ import { MoonDisc } from './MoonDisc'
 import { CALENDAR_PREMIUM } from './strings-calendar-premium'
 import './calendar-premium.css'
 
-const DAY = 86_400_000
 const local = (d: Date, k: number) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + k, 12)
 const capital = (x: string) => x.charAt(0).toLocaleUpperCase() + x.slice(1)
 
@@ -71,18 +71,17 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
   const P = CALENDAR_PREMIUM[lang]
   const occ = HOME[lang].occ
   const { month, fasts, offset, eids, today } = v
-  const shift = (d: Date) => new Date(d.getTime() + offset * DAY)
   const first = month[0]
   const last = month[month.length - 1]
-  const monthName = hijriWritten(shift(first.date), lang, { month: 'long' }) ?? ''
-  const year = hijriWritten(shift(first.date), lang, { year: 'numeric' }) ?? ''
+  const monthName = hijriWritten(first.date, lang, { month: 'long' }, undefined, offset) ?? ''
+  const year = hijriWritten(first.date, lang, { year: 'numeric' }, undefined, offset) ?? ''
   const twoYears = first.date.getFullYear() !== last.date.getFullYear()
   const range = `${gregorianText(first.date, lang, { day: 'numeric', month: 'long', ...(twoYears ? { year: 'numeric' } : {}) })} – ${gregorianText(last.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}`
   const weekdayIn = (weekday: 'short' | 'narrow' | 'long') => Array.from({ length: 7 }, (_, i) => gregorianText(new Date(2026, 9, 11 + i, 12), lang, { weekday }))
   const weekdays = weekdayIn('short')
   const narrowDays = weekdayIn('narrow')
   const longDays = weekdayIn('long')
-  const hijriName = (d: Date) => hijriWritten(shift(d), lang, { day: 'numeric', month: 'long' }) ?? ''
+  const hijriName = (d: Date) => hijriWritten(d, lang, { day: 'numeric', month: 'long' }, undefined, offset) ?? ''
 
   // The weekday names: the short ones where each fits its column, else the narrow («ح»), the whole name for screen readers.
   const headRef = useRef<HTMLDivElement>(null)
@@ -280,7 +279,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
         </span>
         <span className="cp-today-text">
           <span className="cp-today-k">{P.today}</span>
-          <span className="cp-today-h">{hijriWritten(shift(today), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) ?? ''}</span>
+          <span className="cp-today-h">{hijriWritten(today, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''}</span>
           <span className="cp-today-g">{gregorianText(today, lang, { day: 'numeric', month: 'long', year: 'numeric' })}</span>
         </span>
       </section>
@@ -320,7 +319,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
       )}
 
       <p className="cp-court" data-testid="cp-court">
-        {s.courtLine}
+        {courtLine(lang)}
       </p>
       <div className="cp-foot">
         <button type="button" className="cp-btn" onClick={v.openAdjust} data-testid="cp-adjust">
@@ -336,7 +335,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
       {sheetDay && (
         <DaySheet
           date={sheetDay.date}
-          title={hijriWritten(shift(sheetDay.date), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+          title={hijriWritten(sheetDay.date, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? ''}
           sub={gregorianText(sheetDay.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
           fast={sheetDay.fast}
           events={sheetDay.events}
@@ -485,7 +484,7 @@ function UpcomingRow({ u, offset }: { u: Upcoming; offset: number }) {
   const name = u.kind === 'white' ? occ.names.white_days : u.kind === 'ramadan' ? fill(RAMADAN[lang].yearTitle, { y: num(u.year, lang) }) : occ.names[u.key]
   const sub =
     u.kind === 'white'
-      ? fill(P.dayRange, { from: num(13, lang), to: num(15, lang), month: hijriWritten(new Date(u.from.getTime() + offset * DAY), lang, { month: 'long' }) ?? '' })
+      ? fill(P.dayRange, { from: num(13, lang), to: num(15, lang), month: hijriWritten(u.from, lang, { month: 'long' }, undefined, offset) ?? '' })
       : longDate(u.first)
   return (
     <div className="cp-row" data-testid={`cp-up-${u.kind}`} data-days={u.days}>

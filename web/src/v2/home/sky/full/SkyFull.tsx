@@ -23,6 +23,7 @@ import { useHijriOffset } from '../../../daily/hijri-offset'
 import { useDayLine, useDaySky } from '../../../daily/day-clock'
 import { PlaceSheet, usePlace, usePlaceName } from '../../../daily/place'
 import { TODAY } from '../../../daily/strings-today'
+import { courtLine } from '../../../daily/court-line'
 import { timeOf } from '../../../daily/format'
 import { PUSH_TEXT } from '../../../../daily/notify-text'
 import { useEids } from '../../../../occasions/eid-store'
@@ -554,7 +555,7 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
 
   // ---- the date block's words
   const s = HOME[lang]
-  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
+  const { disc: hijri, occasion: occ, unsaid } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
   const gLocale = numberLocale(lang, { ca: 'gregory' })
   const gDate = new Intl.DateTimeFormat(gLocale, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const cityLine = place ? placeName : lang === 'ar' ? STAND_IN.name : null
@@ -640,6 +641,11 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
           ) : pill && maghrib ? (
             <p className="sf-pill sf-maghrib" data-testid="sky-maghrib-pill">
               {fill(push.now, { p: push.prayer.maghrib })} ✦ <bdi>{timeOf(maghrib, lang, place.timeZone)}</bdi>
+            </p>
+          ) : unsaid ? (
+            // «١ شوال» by the calendar alone: the announcement decides (home/occasions.ts cardHijri)
+            <p className="sf-wx" data-testid="sky-eid-note">
+              {courtLine(lang)}
             </p>
           ) : occ && !wet ? (
             // the Rain board has no pill: the rain's line takes its place (decision 265 (أ) §4)

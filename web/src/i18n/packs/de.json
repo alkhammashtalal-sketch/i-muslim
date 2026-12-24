@@ -1175,6 +1175,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Tage, an denen Fasten empfohlen ist",
   "courtLine": "Nach dem Umm-al-Qura-Kalender; für Ramadan und die beiden Feste zählt die Bekanntgabe des Obersten Gerichts.",
+  "countryLine": "Nach dem Umm-al-Qura-Kalender; für Ramadan und die beiden Feste zählt die Bekanntgabe Ihres Landes.",
   "adjustDate": "Datum anpassen ±",
   "offsetTitle": "Das Hidschra-Datum anpassen",
   "offsetNow": "Ihre Anpassung: {n} Tage",
@@ -2010,6 +2011,7 @@
   "untilRamadan": "Ramadan beginnt in {d}",
   "firstDay": "Sein erster Tag: {date}",
   "dayOf": "Tag {n} des Ramadan",
+  "nightOf": "Nacht {n} des Ramadan",
   "leftIftar": "Zeit bis zum Iftar",
   "leftFajr": "Zeit bis zum Fadschr-Adhan",
   "fastToday": "Heutiges Fasten: {d}",
@@ -2022,6 +2024,8 @@
   "tableNote": "Die Zeiten sind die eigene Berechnung der App für Ihren Ort, mit der Methode aus dem Bildschirm der Gebetszeiten.",
   "aboutSuhoor": "Zum Ende des Suhur",
   "arabicOnly": "Die Fatwa auf Arabisch, wie auf der Website des Scheichs.",
+  "fatwaRest": "Der Rest der Fatwa",
+  "sendTable": "Ramadan-Zeiten senden",
   "lockStart": "Countdown auf dem Sperrbildschirm zeigen",
   "lockEnd": "Countdown beenden",
   "lockOn": "Der Countdown ist jetzt auf dem Sperrbildschirm.",
@@ -3947,6 +3951,7 @@
   "nextLine": "Nächstes Gebet: {p}, {when}",
   "suhoorIftar": "Suhur und Iftar",
   "allTimes": "Alle Zeiten",
-  "greetMeaning": "Möge Allah es von uns und von Ihnen annehmen"
+  "greetMeaning": "Möge Allah es von uns und von Ihnen annehmen",
+  "eidGuidance": "Seine Rechtleitung ﷺ am Fest"
  }
 }

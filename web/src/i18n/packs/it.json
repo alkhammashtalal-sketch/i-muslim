@@ -1202,6 +1202,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Giorni in cui il digiuno è raccomandato",
   "courtLine": "Secondo il calendario Umm al-Qura; per il Ramadan e i due Eid, vale l’annuncio della Corte Suprema.",
+  "countryLine": "Secondo il calendario Umm al-Qura; per il Ramadan e i due Eid, vale l’annuncio del tuo Paese.",
   "adjustDate": "Regola la data ±",
   "offsetTitle": "Regola la data hijri",
   "offsetNow": "La tua regolazione: {n} giorni",
@@ -2042,6 +2043,7 @@
   "untilRamadan": "Il Ramadan inizia tra {d}",
   "firstDay": "Il suo primo giorno: {date}",
   "dayOf": "Giorno {n} del Ramadan",
+  "nightOf": "Notte {n} del Ramadan",
   "leftIftar": "Tempo rimanente all’iftar",
   "leftFajr": "Tempo rimanente all’adhan del Fajr",
   "fastToday": "Il digiuno di oggi: {d}",
@@ -2054,6 +2056,8 @@
   "tableNote": "Gli orari sono il calcolo dell’app stessa per il tuo luogo, con il metodo impostato nella schermata degli orari di preghiera.",
   "aboutSuhoor": "Sulla fine del suhur",
   "arabicOnly": "La fatwa in arabo, come sul sito dello Sheikh.",
+  "fatwaRest": "Il resto della fatwa",
+  "sendTable": "Invia gli orari del Ramadan",
   "lockStart": "Mostra il conto alla rovescia nella schermata di blocco",
   "lockEnd": "Ferma il conto alla rovescia",
   "lockOn": "Il conto alla rovescia è ora nella schermata di blocco.",
@@ -3992,6 +3996,7 @@
   "nextLine": "Prossima preghiera: {p}, {when}",
   "suhoorIftar": "Suhur e iftar",
   "allTimes": "Tutti gli orari",
-  "greetMeaning": "Che Allah accetti da noi e da te"
+  "greetMeaning": "Che Allah accetti da noi e da te",
+  "eidGuidance": "La sua guida ﷺ nel giorno di Eid"
  }
 }

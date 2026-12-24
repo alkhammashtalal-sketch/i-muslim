@@ -8,7 +8,7 @@ import { useI18n } from '../../../i18n'
 import { quranPath } from '../../../quran/route'
 import { REMINDER_TEXT } from '../../../native/reminder-strings'
 import { FRIDAY_EVIDENCE, fridaySource, isReminderKind, nameOfRiyadhDay, REMINDER_HADITHS, riyadhDay, type ReminderKind } from '../../../native/reminders'
-import { isOccasionId, type OccasionId } from '../../../native/occasions'
+import { isEidPage, isOccasionId, type EidPage, type OccasionId } from '../../../native/occasions'
 import { OccasionPage } from './OccasionPage'
 import { getToolHadith, type ToolHadith } from '../api'
 import { namePath } from '../names/name-day-api'
@@ -26,10 +26,11 @@ export const reminderOfPath = (path: string): ReminderKind | null => {
   return isReminderKind(k) ? k : null
 }
 
-/** A season of the calendar's gentle reminders (add-on 0072-add160 §ب10), at the same /today/reminder/<id>. */
-export const occasionOfPath = (path: string): OccasionId | null => {
+/** A season of the calendar's gentle reminders (add-on 0072-add160 §ب10), or one of the two Eids, at the same
+ *  /today/reminder/<id>. */
+export const occasionOfPath = (path: string): OccasionId | EidPage | null => {
   const k = path.match(/^\/today\/reminder\/([a-zA-Z]{3,12})\/?$/)?.[1]
-  return isOccasionId(k) ? k : null
+  return isOccasionId(k) || isEidPage(k) ? k : null
 }
 
 export function ReminderPage() {

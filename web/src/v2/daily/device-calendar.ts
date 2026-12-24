@@ -37,7 +37,7 @@ export const calDate = (d: Date): CalDate => ({ y: d.getFullYear(), m: d.getMont
 
 /** The Hijri date of a local day after the offset, written in the language, with its year («٣ جمادى الأولى ١٤٤٨ هـ»). */
 export const hijriOf = (date: Date, offset: number, lang: Lang, weekday = false) =>
-  hijriWritten(new Date(noon(date).getTime() + offset * DAY), lang, { ...(weekday ? { weekday: 'long' } : {}), day: 'numeric', month: 'long', year: 'numeric' }) ?? ''
+  hijriWritten(noon(date), lang, { ...(weekday ? { weekday: 'long' } : {}), day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''
 
 /** The occasions offered: those of the calendar page that come once a Hijri year on fixed days (not the odd nights,
  *  which are nights, and not Monday and Thursday or the white days, which are weekly and monthly). */

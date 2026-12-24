@@ -1111,6 +1111,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Ranakun da ake son yin azumi",
   "courtLine": "Bisa kalandar Ummul Ƙura; don Ramadan da Idi biyu, sanarwar Kotun Ƙoli ce abin dogaro.",
+  "countryLine": "Bisa kalandar Ummul Ƙura; don Ramadan da Idi biyu, sanarwar ƙasarku ce abin dogaro.",
   "adjustDate": "Daidaita kwanan wata ±",
   "offsetTitle": "Daidaita kwanan watan Hijira",
   "offsetNow": "Daidaitawarka: kwanaki {n}",
@@ -1946,6 +1947,7 @@
   "untilRamadan": "Ramadan zai fara cikin {d}",
   "firstDay": "Ranarsa ta farko: {date}",
   "dayOf": "Rana ta {n} ta Ramadan",
+  "nightOf": "Dare na {n} na Ramadan",
   "leftIftar": "Lokacin da ya rage zuwa buɗa baki",
   "leftFajr": "Lokacin da ya rage zuwa kiran sallar Asuba",
   "fastToday": "Azumin yau: {d}",
@@ -1958,6 +1960,8 @@
   "tableNote": "Lokutan lissafin manhajar ne na wurinka, da hanyar da aka saita a allon lokutan sallah.",
   "aboutSuhoor": "Game da ƙarshen sahur",
   "arabicOnly": "Fatawar da Larabci, kamar yadda take a shafin Shaikh.",
+  "fatwaRest": "Sauran fatawar",
+  "sendTable": "Aika jadawalin Ramadan",
   "lockStart": "Nuna ƙirgar lokaci a Allon Kulle",
   "lockEnd": "Dakatar da ƙirgar lokaci",
   "lockOn": "Ƙirgar lokaci tana a Allon Kulle yanzu.",
@@ -3883,6 +3887,7 @@
   "nextLine": "Sallah ta gaba: {p}, {when}",
   "suhoorIftar": "Sahur da buda baki",
   "allTimes": "Duk lokuta",
-  "greetMeaning": "Allah Ya karɓa daga gare mu da kuma daga gare ka"
+  "greetMeaning": "Allah Ya karɓa daga gare mu da kuma daga gare ka",
+  "eidGuidance": "Shiriyarsa ﷺ a ranar Idi"
  }
 }

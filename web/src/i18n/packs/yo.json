@@ -1140,6 +1140,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Awọn ọjọ ti a ṣe ni ẹni ire lati gba awẹ",
   "courtLine": "Ni ibamu pẹlu kalẹnda Umm al-Qura; fun Ramadan ati Ọdun mejeeji, ikede Ile-ẹjọ Giga julọ ni o ṣe pataki.",
+  "countryLine": "Ni ibamu pẹlu kalẹnda Umm al-Qura; fun Ramadan ati Ọdun mejeeji, ikede orilẹ-ede rẹ ni o ṣe pataki.",
   "adjustDate": "Ṣatunṣe ọjọ ±",
   "offsetTitle": "Ṣatunṣe ọjọ Hijrah",
   "offsetNow": "Atunṣe yin: ọjọ {n}",
@@ -1970,6 +1971,7 @@
   "untilRamadan": "Ramadan yoo bẹrẹ lẹyin {d}",
   "firstDay": "Ọjọ akọkọ rẹ: {date}",
   "dayOf": "Ọjọ {n} ninu Ramadan",
+  "nightOf": "Oru {n} ninu Ramadan",
   "leftIftar": "Akoko to ku titi di isinu",
   "leftFajr": "Akoko to ku titi di adhan Subhi",
   "fastToday": "Gigun awẹ oni: {d}",
@@ -1982,6 +1984,8 @@
   "tableNote": "Awọn akoko naa jẹ iṣiro ohun elo naa funra rẹ fun ibi ti ẹ wa, pẹlu ọna ti a ṣeto loju iboju awọn akoko irun.",
   "aboutSuhoor": "Nipa opin saari",
   "arabicOnly": "Fatwa naa ni ede Larubawa, gẹgẹ bi o ṣe wa lori oju opo Sheikh naa.",
+  "fatwaRest": "Iyoku fatwa naa",
+  "sendTable": "Fi atẹ akoko Ramadan ranṣẹ",
   "lockStart": "Fi kika iṣẹju to ku han lori Iboju Titiipa",
   "lockEnd": "Da kika naa duro",
   "lockOn": "Kika naa wa lori Iboju Titiipa nisinsinyi.",
@@ -3894,6 +3898,7 @@
   "nextLine": "Irun to kan: {p}, {when}",
   "suhoorIftar": "Saari àti ìṣínu",
   "allTimes": "Gbogbo àkókò",
-  "greetMeaning": "Ki Allahu gba a lọwọ wa ati lọwọ yin"
+  "greetMeaning": "Ki Allahu gba a lọwọ wa ati lọwọ yin",
+  "eidGuidance": "Itọsọna rẹ ﷺ ni ọjọ Ọdun"
  }
 }

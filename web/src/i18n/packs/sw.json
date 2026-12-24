@@ -1101,6 +1101,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Siku ambazo kufunga kunapendekezwa",
   "courtLine": "Kwa kalenda ya Ummul-Qura; kwa Ramadhani na Idi mbili, tangazo la Mahakama Kuu ndilo linalozingatiwa.",
+  "countryLine": "Kwa kalenda ya Ummul-Qura; kwa Ramadhani na Idi mbili, tangazo la nchi yako ndilo linalozingatiwa.",
   "adjustDate": "Rekebisha tarehe ±",
   "offsetTitle": "Rekebisha tarehe ya Hijria",
   "offsetNow": "Marekebisho yako: siku {n}",
@@ -1936,6 +1937,7 @@
   "untilRamadan": "Ramadhani itaanza baada ya {d}",
   "firstDay": "Siku yake ya kwanza: {date}",
   "dayOf": "Siku ya {n} ya Ramadhani",
+  "nightOf": "Usiku wa {n} wa Ramadhani",
   "leftIftar": "Muda uliobaki hadi futari",
   "leftFajr": "Muda uliobaki hadi adhana ya Alfajiri",
   "fastToday": "Funga ya leo: {d}",
@@ -1948,6 +1950,8 @@
   "tableNote": "Nyakati ni hesabu ya programu yenyewe kwa mahali ulipo, kwa njia iliyowekwa kwenye skrini ya nyakati za Swala.",
   "aboutSuhoor": "Kuhusu mwisho wa daku",
   "arabicOnly": "Fatwa kwa Kiarabu, kama ilivyo kwenye tovuti ya Sheikh.",
+  "fatwaRest": "Sehemu iliyobaki ya fatwa",
+  "sendTable": "Tuma ratiba ya Ramadhani",
   "lockStart": "Onyesha muda unaohesabiwa kwenye Skrini iliyofungwa",
   "lockEnd": "Simamisha muda unaohesabiwa",
   "lockOn": "Muda unaohesabiwa sasa uko kwenye Skrini iliyofungwa.",
@@ -3873,6 +3877,7 @@
   "nextLine": "Swala inayofuata: {p}, {when}",
   "suhoorIftar": "Daku na futari",
   "allTimes": "Nyakati zote",
-  "greetMeaning": "Allah akubali kutoka kwetu na kwako"
+  "greetMeaning": "Allah akubali kutoka kwetu na kwako",
+  "eidGuidance": "Mwongozo wake ﷺ siku ya Idi"
  }
 }

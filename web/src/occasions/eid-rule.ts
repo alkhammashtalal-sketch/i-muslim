@@ -16,7 +16,7 @@
 //   - Where the server's announcements are the person's (the Kingdom's zone), the days are kept clear by its calendar as
 //     well as by the person's own «±», which may be a day off it.
 // Pure: no clock, no storage. Nothing passed is nothing announced, so a place that forgets to ask says nothing.
-import { hijriParts } from '../daily/hijri'
+import { hijriParts, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
 import { announcedHijri, daysApart, eidDays, NO_EID_DAYS, type EidDays, type HijriDay, type OccasionConfig } from './engine'
 
@@ -24,7 +24,8 @@ import { announcedHijri, daysApart, eidDays, NO_EID_DAYS, type EidDays, type Hij
 export type Eids = EidDays & {
   /** When the server's file was last read from the server (ms); null: never; absent: not judged. */
   readonly at?: number | null
-  /** The server's own Hijri offset, where its announcements are the person's; absent elsewhere. */
+  /** The server's own Hijri offset, where its announcements are the person's (0 where its word is in the calendar itself,
+   *  daily/hijri.ts); absent elsewhere. */
   readonly kingdom?: number
 }
 export const NO_EIDS: Eids = NO_EID_DAYS
@@ -35,7 +36,7 @@ const announcing = (cfg: OccasionConfig) => new Set(['Asia/Riyadh', ...(cfg.eidF
 export function eidsOf(server: { offset: number; occasions: OccasionConfig; at?: number | null }, zones: readonly (string | null | undefined)[]): Eids {
   const own = zones.filter((z): z is string => !!z)
   const here = announcing(server.occasions)
-  return { ...eidDays(server.occasions, own), at: server.at ?? null, ...(own.some((z) => here.has(z)) ? { kingdom: server.offset } : {}) }
+  return { ...eidDays(server.occasions, own), at: server.at ?? null, ...(own.some((z) => here.has(z)) ? { kingdom: totalOffset(0, server.offset) } : {}) }
 }
 
 export type EidName = 'eid_fitr' | 'eid_adha'

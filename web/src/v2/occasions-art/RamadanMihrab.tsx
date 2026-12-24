@@ -22,6 +22,7 @@ import { timeLeft } from '../daily/ramadan/parts/text'
 import { RAMADAN } from '../daily/ramadan/strings-ramadan'
 import { goBack } from '../daily/Screen'
 import { TODAY } from '../daily/strings-today'
+import { courtLine } from '../daily/court-line'
 import { useFit } from '../home/mihrab/fit'
 import { Arch } from '../home/mihrab/geo'
 import { lightOf } from '../home/wcard/wcard-model'
@@ -212,7 +213,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                   <p className="rmh-year">{fill(R.yearTitle, { y: num(state.ramadan.year, lang) })}</p>
                   {v.countdown && (
                     <p className="rmh-day" data-testid="ramadan-day">
-                      {fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })}
+                      {fill(v.countdown.kind === 'suhoor' ? R.nightOf : R.dayOf, { n: num(state.dayN ?? 1, lang) })}
                     </p>
                   )}
                   {fast != null && <p className="rmh-fast">{fill(R.fastToday, { d: timeLeft(fast, lang, s) })}</p>}
@@ -221,7 +222,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
               )}
               {/* the sighting decides, not the calendar: under the count, and above the table */}
               <p className="dt-note rmh-court" data-testid="ramadan-court">
-                {s.courtLine}
+                {courtLine(lang, v.tz)}
               </p>
             </section>
 

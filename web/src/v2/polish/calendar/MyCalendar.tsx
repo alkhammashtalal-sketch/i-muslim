@@ -182,7 +182,7 @@ export function EventSheet({ event, date, offset, native, onSave, onDelete, onCl
             }}
           />
           <span className="cp-field-v" data-testid="cp-event-both">
-            {hijriWritten(new Date(d.date.getTime() + offset * DAY), lang, { day: 'numeric', month: 'long', year: 'numeric' }) ?? ''} · {gregorianText(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
+            {hijriWritten(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''} · {gregorianText(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
           </span>
         </label>
         {seg(t.repeat, d.repeat, [['once', t.once], ['monthly', t.monthly], ['yearly', t.yearly]], (repeat) => setD({ ...d, repeat }), 'cp-event-repeat')}
