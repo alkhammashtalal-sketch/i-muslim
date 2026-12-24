@@ -158,7 +158,7 @@ export const NM = withPacks<NewMuslimStrings>('web/src/starter/new-muslim/string
     knew: "مجھے معلوم تھا",
     again: "میں اسے دہراؤں گا",
     againNote: "یہ یہیں رہے گا جب آپ واپس آئیں۔",
-    ayahRef: "قرآن کریم · {ref}",
+    ayahRef: "قرآن کریم، {ref}", // the comma: «·» before a number reads as a zero (the council of 24 Dec 2026, item 2)
     openAyah: "اسے مصحف میں کھولیں",
     hadithNo: "ترجمہ شدہ احادیثِ نبویہ کا انسائیکلوپیڈیا · نمبر {id}",
     trEnglish: "انسائیکلوپیڈیا میں اس حدیث کا آپ کی زبان میں ترجمہ نہیں، یہ اس کا انگریزی ترجمہ ہے۔",

@@ -41,7 +41,8 @@ const AR = (n: number) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'
 const posOf = (p: Def, s: Step, lang: 'ar' | 'en') => {
   const name = SET.words[s.at.pos][lang]
   if (!s.at.r) return name
-  return lang === 'ar' ? `الركعة ${AR(s.at.r)} من ${AR(p.rakat)} · ${name}` : `Rakah ${s.at.r} of ${p.rakat} · ${name}`
+  // (in Arabic the comma, not «·», which reads as a zero beside a number: the council of 24 Dec 2026, item 2)
+  return lang === 'ar' ? `الركعة ${AR(s.at.r)} من ${AR(p.rakat)}، ${name}` : `Rakah ${s.at.r} of ${p.rakat} · ${name}`
 }
 
 test('the lesson opens with «أي صلاة تريد أن تتعلم؟»: a card for each prayer, its rakahs, recitation and time today', async ({ page }) => {
@@ -184,7 +185,7 @@ test('«أصلّي: منفردًا أو إمامًا / مأمومًا»: one cho
 test('the map: a dot opens its rakah, a mark its tashahhud; the sittings said in the step', async ({ page }) => {
   await openLesson(page, { prayer: 'isha' })
   await page.locator('#lsn-prayer .pm-r').nth(2).click()
-  await expect(page.locator('#lsn-prayer .pm-pos')).toHaveText('الركعة ٣ من ٤ · القيام')
+  await expect(page.locator('#lsn-prayer .pm-pos')).toHaveText('الركعة ٣ من ٤، القيام')
   await expect(page.locator('#lsn-prayer .pm-r[aria-current="step"]')).toHaveAttribute('aria-label', 'الركعة ٣')
   await expect(page.locator('#lsn-prayer .pm-cue-text')).toHaveText('قم إلى الثالثة مكبّرًا رافعًا يديك')
   if (SHOTS) await shotWhole(page, path.join(SHOTS, 'prayers-isha-stand3-ar.png'))
@@ -195,7 +196,7 @@ test('the map: a dot opens its rakah, a mark its tashahhud; the sittings said in
   await expect(page.locator('#lsn-prayer .pm-cue-text')).toContainText('اجلس للتشهد الأخير متورّكًا')
   await go(page, 'isha', step('isha', 'fatiha', 4))
   await expect(page.locator('#lsn-prayer[data-ready="1"] .pm-cue-text')).toHaveText('الفاتحة وحدها، سرًّا')
-  await expect(page.locator('#lsn-prayer .pm-pos')).toHaveText('الركعة ٤ من ٤ · الفاتحة')
+  await expect(page.locator('#lsn-prayer .pm-pos')).toHaveText('الركعة ٤ من ٤، الفاتحة')
   if (SHOTS) await shotWhole(page, path.join(SHOTS, 'prayers-isha-fatiha4-ar.png'))
 })
 
@@ -207,7 +208,7 @@ test('«تدرّب معي», «للتدرّب قبل الصلاة»: what is sai
   await expect(page.locator('#lsn-prayer')).not.toContainText('صلِّ معي')
   await btn.click()
   await expect(page.locator('#lsn-prayer .pm-pr-label')).toHaveText('للتدرّب قبل الصلاة')
-  await expect(page.locator('#lsn-prayer .pm-pos')).toHaveText('الركعة ١ من ٣ · تكبيرة الإحرام')
+  await expect(page.locator('#lsn-prayer .pm-pos')).toHaveText('الركعة ١ من ٣، تكبيرة الإحرام')
   const big = page.locator('#lsn-prayer .pm-big')
   await expect(big).toBeVisible()
   expect(parseFloat(await big.evaluate((e) => getComputedStyle(e).fontSize))).toBeGreaterThanOrEqual(28)

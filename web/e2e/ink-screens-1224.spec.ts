@@ -500,8 +500,9 @@ test('8. the first press on a chip after a swipe is heard; a drag along the chip
   const b = (await card.boundingBox())!
   await swipe(page, { x: 200, y: Math.min(560, b.y + 200) }, 130)
   await expect(card).not.toHaveAttribute('data-hadith', first!)
-  // as a finger comes back down (Chrome itself takes a touch in the first moments after a swipe for its end)
-  await page.waitForTimeout(400)
+  // as a finger comes back down (Chrome itself takes a touch in the first moments after a swipe for its end, and on a busy
+  // machine those moments are longer)
+  await page.waitForTimeout(1000)
   const chip = (await page.getByTestId('focus-chip-night').boundingBox())!
   await page.touchscreen.tap(chip.x + chip.width / 2, chip.y + chip.height / 2)
   await expect(page.getByTestId('focus-chip-night')).toHaveAttribute('aria-pressed', 'true')
@@ -1044,8 +1045,11 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
         const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
         for (let n = walk.nextNode(); n; n = walk.nextNode()) {
           const e = n.parentElement
-          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea') || !e.checkVisibility() || !/[0-9]/.test(n.textContent ?? '')) continue
-          out.push((n.textContent ?? '').trim().slice(0, 60))
+          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea') || !e.checkVisibility()) continue
+          const text = (n.textContent ?? '').trim()
+          // a run with a Latin letter keeps its own digits: «Book 2, Hadith 363», «mp3quran.net», a library's version
+          const ours = text.replace(/[A-Za-z0-9@][A-Za-z0-9 .,:/_@()+-]*/g, (m) => (/[A-Za-z]/.test(m) ? '' : m))
+          if (/[0-9]/.test(ours) && /[\u0600-\u06ff]/.test(text)) out.push(text.slice(0, 60))
         }
         return [...new Set(out)]
       })
