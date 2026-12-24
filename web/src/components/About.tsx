@@ -137,7 +137,7 @@ export function About() {
         {/* The Two Holy Mosques' muezzins (decision 425): by name and mosque, with the pages their recordings came from. */}
         <p data-testid="about-adhan-permission">{(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).sourcesPermission}</p>
         {MUEZZIN_CREDITS.map((x) => (
-          <p key={x.key}>
+          <p key={x.key} className="about-pages">
             <span>{`${muezzinName(x.key, lang)} (${(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).mosques[x.mosque]}): `}</span>
             <span dir="ltr" lang="en">
               {x.pages.map((u, n) => (
