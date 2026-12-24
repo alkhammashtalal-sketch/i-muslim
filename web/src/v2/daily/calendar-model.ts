@@ -45,9 +45,10 @@ export function eventsOn(h: { month: number; day: number }, weekday: number): Ca
 const EIDS = new Set(['eid_fitr', 'eid_adha'])
 /** The events of a civil day, by the one rule on the Eids (occasions/eid-rule.ts): the table above by the day's date,
  *  counted from an Eid announced near it; an Eid named only where it may be said; no voluntary fast on a day that is an
- *  Eid's or Tashreeq's, or may be. Every screen, reminder, widget and export takes a day's events from here, never from
- *  the table itself (worker/test/eid-guard-1224.test.ts). */
-export const eventsOf = (w: DayWord, weekday: number): CalEvent[] => eventsOn(w.h, weekday).filter((e) => (EIDS.has(e.key) ? e.key === w.eid : !(w.noFast && FASTING.has(e.key))))
+ *  Eid's or Tashreeq's, or may be, an Arafah nobody has vouched for among them (`unsure`: its name stands in the «غدًا» line,
+ *  fasting-model.ts). Every screen, reminder, widget and export takes a day's events from here, never from the table itself
+ *  (worker/test/eid-guard-1224.test.ts). */
+export const eventsOf = (w: DayWord, weekday: number): CalEvent[] => eventsOn(w.h, weekday).filter((e) => (EIDS.has(e.key) ? e.key === w.eid : !((w.noFast || w.unsure) && FASTING.has(e.key))))
 /** The same for a local date after the offset; `read` the day its words are read on (today, on a screen). */
 export function eventsOfDate(date: Date, offset: number, eids: Eids = NO_EIDS, read: Date = new Date()): CalEvent[] {
   const w = dayWord(civilOf(date), offset, eids, civilOf(read))

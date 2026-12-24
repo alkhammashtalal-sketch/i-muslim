@@ -15,7 +15,8 @@
 // not even with the Friday hint.
 // The two Eids by the one rule (occasions/eid-rule.ts): said, with «لا يُصام», when announced, or by the calendar from two days
 // away; the day before an Eid not announced to the day after it, nothing at all is said of its day (it may be the
-// thirtieth of Ramadan), and no voluntary fast on a day an Eid or Tashreeq may fall on.
+// thirtieth of Ramadan), and no voluntary fast on a day an Eid or Tashreeq may fall on. An Arafah nobody has vouched for keeps
+// its name, with «بحسب التقويم، والعبرة بإعلان الرؤية» in the place of «يُستحب صيامه» (`unsure`).
 // Nothing here is about travellers, the sick or women in their periods. Pure: no React, no storage.
 import data from '../../../../data/fasting-days.json'
 import type { Ymd } from '../../daily/prayer'
@@ -34,7 +35,8 @@ export type FastDay = {
   kind: FastKind | null
   /** Why, the first naming the day: the recommended reasons by how particular they are, then «friday». */
   reasons: FastReason[]
-  /** «بحسب التقويم، والعبرة بإعلان الرؤية»: the first and last day of Ramadan, the Eids, and the days before Ramadan. */
+  /** «بحسب التقويم، والعبرة بإعلان الرؤية»: the first and last day of Ramadan, the Eids, the days before Ramadan, and an Arafah
+   *  nobody has vouched for (no mark, its name the one reason). */
   sighting: boolean
   ramadan?: 'first' | 'last'
   /** 1 the day before 1 Ramadan, 2 the day before that. */
@@ -58,6 +60,7 @@ function base(of: (k: number) => Of | null, weekday: number): FastDay | null {
   const h = w.h
   const at = (k: number) => wordOf(of(k))?.h ?? null
   if (neverMarked(h) || w.hidden) return NONE
+  if (w.unsure) return { kind: null, reasons: ['arafah'], sighting: true }
   if (h.month === 9) {
     const next = at(1)
     const ramadan = h.day === 1 ? 'first' : next && next.month !== 9 ? 'last' : undefined
@@ -88,7 +91,7 @@ export function fastDay(at: (k: number) => Of | null, weekday: number): FastDay 
   const w = wordOf(at(0))
   // Ramadan (its fast is the obligation), the days not fasted or that may be an Eid's, and the four never marked: no
   // Friday hint.
-  if (!d || !w || weekday !== 5 || d.kind === 'not' || w.h.month === 9 || w.noFast || neverMarked(w.h)) return d
+  if (!d || !w || weekday !== 5 || d.kind === 'not' || w.h.month === 9 || w.noFast || w.unsure || neverMarked(w.h)) return d
   if (d.kind === 'recommended') {
     // Fasted with Thursday or Saturday of the same season: no flag.
     const thu = base((k) => at(k - 1), 4)
@@ -107,9 +110,10 @@ export const fastDayLocal = (date: Date, offset: number, eids: Eids = NO_EIDS, r
 export const fastDayYmd = (d: Ymd, offset: number, eids: Eids = NO_EIDS, read: Ymd = d): FastDay | null =>
   fastDay((k) => dayWord(addDays(d, k), offset, eids, read), new Date(Date.UTC(d.y, d.m - 1, d.d, 12)).getUTCDay())
 
-/** The hadiths of a day, one per distinct id, in the order of its reasons; the Ramadan edges show the sighting hadith. */
+/** The hadiths of a day, one per distinct id, in the order of its reasons; the Ramadan edges, and an Arafah nobody has vouched
+ *  for, show the sighting hadith. */
 export function hadithsOf(d: FastDay): { reason: FastReason; h: FastHadith }[] {
-  const keys: FastReason[] = d.ramadan ? ['sighting'] : d.reasons
+  const keys: FastReason[] = d.ramadan || (!d.kind && d.sighting) ? ['sighting'] : d.reasons
   const seen = new Set<string>()
   const out: { reason: FastReason; h: FastHadith }[] = []
   for (const r of keys) {

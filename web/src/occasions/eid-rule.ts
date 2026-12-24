@@ -13,6 +13,7 @@
 //   - Arafah, the Adha and Tashreeq follow the server's offset of the month, for the court announces Dhul-Hijjah days
 //     before them (the coordinator, 24 December); the offset is that word only when the file was read since the month
 //     began (`told`). Where it was not, Arafah is not reminded of and the fourteenth is left with Tashreeq.
+//     Words read on the day itself or the day before it alone: further off, «يوم عرفة» stands in the calendar as before.
 //   - Where the server's announcements are the person's (the Kingdom's zone), the days are kept clear by its calendar as
 //     well as by the person's own «±», which may be a day off it. Elsewhere its word of Dhul-Hijjah is not theirs: where the
 //     month began a day after the Kingdom's, the calendar's fourteenth is still a day of Tashreeq, so it is left with them.
@@ -53,7 +54,8 @@ export type DayWord = {
   announced: boolean
   /** No voluntary fast on it: the Eids, Tashreeq, and while nothing is announced the days either may fall on. */
   noFast: boolean
-  /** By the calendar the day of Arafah, which the server's file has not been read late enough to vouch for. */
+  /** By the calendar the day of Arafah, which the server's file has not been read late enough to vouch for (it may be the Adha
+   *  itself), in words read on it or the day before: named, and that the announcement decides, with no call to its fast. */
   unsure: boolean
 }
 
@@ -86,7 +88,7 @@ export function dayWordOf(day: Ymd, h: HijriDay | null, eids: Eids = NO_EIDS, re
     announced,
     // (the server's word of the month is that of its own zones: `kingdom`)
     noFast: announced ? settled(at) : mayBe(at, told && (eids.at === undefined || eids.kingdom !== undefined)) || (!!theirs && mayBe(theirs, told)),
-    unsure: !announced && !told && at.month === 12 && at.day === 9,
+    unsure: !announced && !told && at.month === 12 && at.day === 9 && Math.abs(daysApart(read, day)) <= 1,
   }
 }
 /** The same by the offset (the person's and the server's, hijri.ts totalOffset). */
