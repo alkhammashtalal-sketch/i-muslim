@@ -8,7 +8,12 @@ package com.alkhammashtalal.imuslim.adhan;
  * 7 Feb in scenario 14.
  *
  * So each prayer the plan holds also has a guard: an inexact alarm allowed while idle (setAndAllowWhileIdle), which
- * needs no grant and is never cancelled with the exact ones, at the prayer's own time. When it arrives:
+ * needs no grant and is never cancelled with the exact ones. An inexact alarm never comes early but may come as late as
+ * three quarters of its lead (AOSP maxTriggerTime; measured on the Android 14 emulator on 24 Dec: a guard set 4 min 57 s
+ * ahead had a window of 3 min 42 s, one set 39 min 58 s ahead 29 min 57 s), so a guard set at the prayer's own time
+ * hours ahead could come past LATE_MAX_MS and ring nothing. A guard is therefore set at half its lead (guardAt): it
+ * always comes before the prayer, and is set again closer, until the lead is STEP_MS or less and it is set at the prayer's
+ * time itself, never more than three quarters of STEP_MS late; a day ahead is ten hops of the receiver. When it arrives:
  *   - the prayer already rang (its exact alarm took it off the kept list), or the plan changed: nothing;
  *   - an adhan whose exact alarm is still allowed and not yet past its grace: it looks again at the grace's end (the two
  *     alarms share the instant and either may come first);
@@ -63,9 +68,27 @@ public final class AdhanGuardRules {
         return Act.RING;
     }
 
-    /** When a RECHECK looks again: the grace's end, or the prayer's time for a guard that came early. */
+    /** The lead at or under which a guard is set at the prayer's own time (its window then at most 1 min 30 s). */
+    public static final long STEP_MS = 2 * 60_000L;
+    /** The share of its lead an inexact alarm may come late (AOSP AlarmManagerService.maxTriggerTime, before its cap of
+     *  an hour, which is not relied on). */
+    public static final double WINDOW = 0.75;
+
+    /** Where a guard of the prayer at `at` is set now: half its lead ahead (it comes before the prayer however late the
+     *  system's window lets it), or the prayer's time once the lead is STEP_MS or less. */
+    public static long guardAt(long at, long now) {
+        long lead = at - now;
+        return lead <= STEP_MS ? at : now + lead / 2;
+    }
+
+    /** The latest the system may deliver an inexact alarm set now for `when`. */
+    public static long latest(long when, long now) {
+        return when + (long) (WINDOW * Math.max(0, when - now));
+    }
+
+    /** When a RECHECK looks again: the grace's end, or for a guard that came before its prayer the next hop (guardAt). */
     public static long recheckAt(long at, long now) {
-        return now < at ? at : at + GRACE_MS;
+        return now < at ? guardAt(at, now) : at + GRACE_MS;
     }
 
     /** Whether an item is set at all on arming: ahead of now by more than a second; a note only while exact alarms are

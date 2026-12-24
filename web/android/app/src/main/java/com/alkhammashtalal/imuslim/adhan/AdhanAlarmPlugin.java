@@ -169,10 +169,11 @@ public class AdhanAlarmPlugin extends Plugin {
         return extras;
     }
 
-    /** The guard of an item (AdhanGuardRules): inexact, allowed while idle, so the grant withdrawn never cancels it. */
-    static void setGuard(Context ctx, AlarmManager am, Intent extras, long at) {
+    /** The guard of an item (AdhanGuardRules), at `when` (AdhanGuardRules.guardAt or recheckAt): inexact, allowed while
+     *  idle, so the grant withdrawn never cancels it. */
+    static void setGuard(Context ctx, AlarmManager am, Intent extras, long when) {
         int id = extras.getIntExtra("id", 0);
-        am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));
+        am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, when, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));
     }
 
     static int arm(Context ctx, JSONObject saved) {
@@ -227,7 +228,7 @@ public class AdhanAlarmPlugin extends Plugin {
                         can = false;
                     }
                 try {
-                    setGuard(ctx, am, extras, at);
+                    setGuard(ctx, am, extras, AdhanGuardRules.guardAt(at, now));
                 } catch (RuntimeException ignored) {}
                 kept.put(o);
             }
