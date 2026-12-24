@@ -927,7 +927,9 @@ struct NameSmallView: View {
                             .padding(.bottom, 11 * s)
                     }
                     if showsBackground {
-                        InsetFrame(color: fullColor ? MW.frameOnSky : Color.white.opacity(0.35), s: s)
+                        // (the shamsa above: 172 points across, from 6 over the box's top)
+                        InsetFrame(color: fullColor ? MW.frameOnSky : Color.white.opacity(0.35), s: s,
+                                   shamsa: CGPoint(x: size.width / 2, y: 80 * s))
                     }
                 }
                 .accessibilityElement(children: .combine)

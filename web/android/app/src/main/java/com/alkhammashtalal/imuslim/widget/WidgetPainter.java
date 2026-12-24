@@ -408,6 +408,12 @@ final class WidgetPainter {
         c.drawRect(r, p);
     }
 
+    /** Where the middle of the shamsa of medallion() stands on a box it fills. */
+    private float medallionY() {
+        float d = 208 * u;
+        return (H - d) * 0.44f + d / 2;
+    }
+
     /** The shamsa at 208/179 of the board, its 44% on the box's 44%, on the sky's middle blue. */
     private void medallion(RectF r) {
         c.save();
@@ -435,6 +441,19 @@ final class WidgetPainter {
         Bitmap b = BitmapFactory.decodeResource(res, id, o);
         images.put(id, b);
         return b;
+    }
+
+    /** The frame round a shamsa that fills the box: its line is open 18 points where each of the shamsa's finials (the top's
+     *  and the two sides') stands on it. Whole, the line and the finial made a cross over a dome (the art critic, 24 December
+     *  2026); the shamsa itself is untouched. */
+    private void insetFrame(int color, float cx, float cy) {
+        float in = 6 * u, half = 9 * u;
+        c.save();
+        c.clipOutRect(cx - half, in - half, cx + half, in + half);
+        c.clipOutRect(in - half, cy - half, in + half, cy + half);
+        c.clipOutRect(W - in - half, cy - half, W - in + half, cy + half);
+        insetFrame(color);
+        c.restore();
     }
 
     /** The inner gold frame: 1 point at inset 6, concentric with the widget's corner. */
@@ -467,7 +486,7 @@ final class WidgetPainter {
     static final int SKY_FIELD = 0xFF1A2E55;
     private static final float[][] STAR_SIZES = { { 3.2f, 0.4f }, { 4.2f, 0.75f }, { 5.2f, 0.93f }, { 6.4f, 1f } };
     /** The heart's radius over the star's, one number on the three platforms (worker/test/sky-stars-0072.test.ts): 0.12,
-     * inside the waist (0.15), so the star reads gold as the date card's, not cream (add-on 0072-add55). */
+     * inside the waist (0.24), so the star reads gold as the date card's, not cream (add-on 0072-add55). */
     static final float STAR_HEART_RATIO = 0.12f;
 
     /** Stars over r. `clear`: {x, y, w, h, oval (0/1)} in r's unit square, x from the reading's start. */
@@ -508,7 +527,7 @@ final class WidgetPainter {
             Path p = new Path();
             for (int i = 0; i < 16; i++) {
                 double ang = i * Math.PI / 8 - Math.PI / 2;
-                float len = i % 4 == 0 ? rr : (i % 2 == 0 ? rr * 0.5f : rr * 0.15f);
+                float len = i % 4 == 0 ? rr : (i % 2 == 0 ? rr * 0.72f : rr * 0.24f);
                 float x = cx + len * (float) Math.cos(ang), y = cy + len * (float) Math.sin(ang);
                 if (i == 0) p.moveTo(x, y);
                 else p.lineTo(x, y);
@@ -562,7 +581,8 @@ final class WidgetPainter {
             StaticLayout l = block(text, plexSB, size, "paper".equals(ground) ? INK : PAPER, 0.6f, w, 3, H - 36 * u, CENTER, dir(), 1);
             draw(l, 22 * u, (H - l.getHeight()) / 2f, text);
         }
-        insetFrame("paper".equals(ground) ? FRAME_ON_PAPER : FRAME_ON_SKY);
+        if ("medallion".equals(ground)) insetFrame(FRAME_ON_SKY, W / 2, medallionY());
+        else insetFrame("paper".equals(ground) ? FRAME_ON_PAPER : FRAME_ON_SKY);
     }
 
     private String openApp(JSONObject data) {
@@ -855,7 +875,7 @@ final class WidgetPainter {
         g.setShader(new LinearGradient(0, H - stripH, 0, H, new int[] { 0x00091634, 0xEB091634, 0xEB091634 }, new float[] { 0, 0.45f, 1 }, Shader.TileMode.CLAMP));
         c.drawRect(0, H - stripH, W, H, g);
         line(day.optString("gregorianShort"), plexSB, 12.5f * u, PAPER, 0.6f, 12 * u, W - 12 * u, H - 13 * u - tH, CENTER);
-        insetFrame(FRAME_ON_SKY);
+        insetFrame(FRAME_ON_SKY, W / 2, medallionY());
     }
 
     /** The app's sura cartouche (the answers' «خرطوشة»: lapis, a gold line, light ink; add-on 0072-add167), centred at
@@ -1608,17 +1628,20 @@ final class WidgetPainter {
         c.restore();
     }
 
-    /** One ✦ of the board's stars, centred on (cx, cy), `d` across. */
+    /** The app's small eight-pointed star, two squares crossed (inner radius r · 0.7654), centred on (cx, cy), `d` across.
+     *  The board's «✦» had four points, which read as a «+» this small (the art critic, 24 December 2026). */
     private void star(float cx, float cy, float d, int color) {
         Paint p = new Paint(Paint.ANTI_ALIAS_FLAG);
         p.setColor(color);
-        float rr = d / 2, k = 0.18f;
+        float rr = d / 2;
         Path st = new Path();
-        st.moveTo(cx, cy - rr);
-        st.quadTo(cx + rr * k, cy - rr * k, cx + rr, cy);
-        st.quadTo(cx + rr * k, cy + rr * k, cx, cy + rr);
-        st.quadTo(cx - rr * k, cy + rr * k, cx - rr, cy);
-        st.quadTo(cx - rr * k, cy - rr * k, cx, cy - rr);
+        for (int i = 0; i < 16; i++) {
+            float len = i % 2 == 0 ? rr : rr * 0.7654f;
+            double a = i * Math.PI / 8 - Math.PI / 2;
+            float x = cx + len * (float) Math.cos(a), y = cy + len * (float) Math.sin(a);
+            if (i == 0) st.moveTo(x, y);
+            else st.lineTo(x, y);
+        }
         st.close();
         c.drawPath(st, p);
     }
@@ -2120,7 +2143,7 @@ final class WidgetPainter {
         g.setShader(new LinearGradient(0, H - duskH, 0, H, new int[] { 0x00091634, 0x5E091634, 0xB8091634 }, new float[] { 0, 0.45f, 1 }, Shader.TileMode.CLAMP));
         c.drawRect(0, H - duskH, W, H, g);
         line(d.of, plexSB, 12.5f * u, PAPER, 0.6f, 12 * u, W - 12 * u, H - 13 * u - tH, CENTER);
-        insetFrame(FRAME_ON_SKY);
+        insetFrame(FRAME_ON_SKY, W / 2, (H - stripH) / 2 + 6 * u);
     }
 
     /** The pages of a size: the large's all, the medium's the first two (add-on 0072-add10 §1). */

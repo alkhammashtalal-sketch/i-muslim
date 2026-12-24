@@ -216,10 +216,11 @@ function ShamsaName({ name }: { name: string }) {
   )
 }
 
-/** A small four-pointed star of the board (✦), drawn in gold beside the section heads. Decoration only. */
+/** The app's small eight-pointed star, drawn in gold beside the section heads. Decoration only. (The board's was the
+ *  four-pointed «✦», which reads as a «+» this small; the art critic, 24 December 2026.) */
 const Star = () => (
   <svg className="nc-star" width="10" height="10" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false">
-    <path d="M0-5Q.9-.9 5 0Q.9.9 0 5Q-.9.9-5 0Q-.9-.9 0-5Z" />
+    <path d="M0 -5L1.46 -3.54L3.54 -3.54L3.54 -1.46L5 0L3.54 1.46L3.54 3.54L1.46 3.54L0 5L-1.46 3.54L-3.54 3.54L-3.54 1.46L-5 0L-3.54 -1.46L-3.54 -3.54L-1.46 -3.54Z" />
   </svg>
 )
 
