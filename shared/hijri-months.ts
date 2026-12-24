@@ -64,6 +64,20 @@ const clamp = (n: number, lo: number, hi: number) => Math.min(hi, Math.max(lo, n
 /** No announcement is further than this from the calendar: a date typed for another month moves nothing. */
 const FAR = 3
 
+/** The month an Eid's day names, its first day, and how far that is from Umm al-Qura's (+1 a day earlier): the Fitr is the first
+ *  of Shawwal, the Adha the tenth of Dhul-Hijjah. Null for a day further than FAR from the computed Eid (typed for another month;
+ *  the server then says no Eid of it, worker/src/hijri-file.ts), and where the engine has no such calendar. */
+export function eidMonth(day: Civil, eid: 'fitr' | 'adha'): { month: number; start: number; shift: number } | null {
+  const start = dayNumber(day) - (eid === 'fitr' ? 0 : 9)
+  const h = computedDate(start + 14)
+  if (!h) return null
+  const month = monthNumber(h.year, eid === 'fitr' ? 10 : 12)
+  const at = computedStart(month)
+  return at === null || Math.abs(at - start) > FAR ? null : { month, start, shift: at - start }
+}
+/** A month's name in the server's file: «1448-09». */
+export const monthKey = (month: number) => `${Math.floor(month / 12)}-${String((month % 12) + 1).padStart(2, '0')}`
+
 /** The calendar with what was announced: `shifts`, days for a month (+1 a day earlier, −1 a day later, as the server's
  *  offset always was); `fitr`, `adha`, the Eids' own days. Null where the calendar stands as computed. */
 export function calendarOf(shifts: ReadonlyMap<number, number>, eids: { fitr?: Civil | null; adha?: Civil | null } = {}): HijriCalendar | null {
@@ -73,20 +87,12 @@ export function calendarOf(shifts: ReadonlyMap<number, number>, eids: { fitr?: C
     if (at !== null) known.set(m, at - s)
   }
   const said: number[] = []
-  // an Eid's month: the Shawwal or the Dhul-Hijjah whose computed start is by it
-  const eid = (day: Civil | null | undefined, month: number, nth: number) => {
-    if (!day) return
-    const start = dayNumber(day) - nth + 1
-    const h = computedDate(start + 14)
-    if (!h) return
-    const m = monthNumber(h.year, month)
-    const at = computedStart(m)
-    if (at === null || Math.abs(at - start) > FAR) return
-    known.set(m, start)
-    said.push(m)
+  for (const eid of ['fitr', 'adha'] as const) {
+    const m = eids[eid] ? eidMonth(eids[eid]!, eid) : null
+    if (!m) continue
+    known.set(m.month, m.start)
+    said.push(m.month)
   }
-  eid(eids.fitr, 10, 1)
-  eid(eids.adha, 12, 10)
   if (!known.size) return null
   const [lo, hi] = [Math.min(...known.keys()), Math.max(...known.keys())]
   const starts = new Map(known)
