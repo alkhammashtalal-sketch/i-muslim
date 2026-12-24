@@ -40,9 +40,11 @@
   -webkit-mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
   mask-image: linear-gradient(180deg, #000 78%, transparent 100%);
 }
+/* the time's light over it melts with the painting's foot: whole to the edge, it drew that line on the paper again. Small, the
+ * header keeps it whole */
 .ph .nc-hl {
-  -webkit-mask-image: none;
-  mask-image: none;
+  -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - var(--ph-melt, 16px) * (1 - var(--ph-k, 0))), transparent);
+  mask-image: linear-gradient(180deg, #000 calc(100% - var(--ph-melt, 16px) * (1 - var(--ph-k, 0))), transparent);
 }
 .ph-bar {
   position: relative;
