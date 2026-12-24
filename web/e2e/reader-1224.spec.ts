@@ -53,10 +53,53 @@ function meaning(lang: string, s: number, a: number) {
   return meanings.get(`${lang}|${s}|${a}`)
 }
 
+// The recitation: four seconds of silence to an ayah, as long as the reading needs (the shared fake gives every ayah the
+// same half second of an eight-second file, so the ayah begun from could not be told from the first, and the sura ended
+// at once). Eighty ayat so, the rest a hundredth of a second each; 8-bit silence at 8 kHz, written here.
+const AYAH_MS = 4000
+const startOf = (i: number) => Math.min(i, 80) * AYAH_MS + Math.max(0, i - 80) * 10
+const TIMING = Array.from({ length: 300 }, (_, i): [number, number, number] => [i + 1, startOf(i), startOf(i + 1)])
+const RECORDING = (() => {
+  const n = 8 * (startOf(300) + 1000)
+  const b = Buffer.alloc(44 + n, 128)
+  b.write('RIFF', 0, 'latin1')
+  b.writeUInt32LE(36 + n, 4)
+  b.write('WAVEfmt ', 8, 'latin1')
+  b.writeUInt32LE(16, 16)
+  b.writeUInt16LE(1, 20) // PCM
+  b.writeUInt16LE(1, 22) // one channel
+  b.writeUInt32LE(8000, 24)
+  b.writeUInt32LE(8000, 28)
+  b.writeUInt16LE(1, 32)
+  b.writeUInt16LE(8, 34)
+  b.write('data', 36, 'latin1')
+  b.writeUInt32LE(n, 40)
+  return { body: b, type: 'audio/wav' }
+})()
+
+/** The phone's connection is the test's own, there until `connect(page, false)`: the Mac's went for two minutes in a run
+ *  (24 December, 19:29 to 19:31), and every page of them said «أنت غير متصل بالإنترنت». */
+function ownConnection() {
+  const w = window as unknown as { __connect?: (on: boolean) => void }
+  if (w.__connect) return
+  let on = true
+  Object.defineProperty(navigator, 'onLine', { configurable: true, get: () => on })
+  for (const k of ['online', 'offline']) window.addEventListener(k, (e) => e.isTrusted && e.stopImmediatePropagation(), true)
+  w.__connect = (v) => {
+    on = v
+    window.dispatchEvent(new Event(v ? 'online' : 'offline'))
+  }
+}
+const connect = async (page: Page, on: boolean) => {
+  await page.evaluate((v) => (window as unknown as { __connect: (on: boolean) => void }).__connect(v), on)
+  await page.waitForTimeout(300)
+}
+
 async function open(page: Page, url: string, o: { lang?: Lang; at?: string; store?: Record<string, unknown>; size?: readonly [number, number] } = {}) {
   const lang = o.lang ?? 'ar'
   if (o.size) await page.setViewportSize({ width: o.size[0], height: o.size[1] })
   await page.clock.setFixedTime(new Date(`2026-12-24T${o.at ?? NOON}:00+03:00`))
+  await page.addInitScript(ownConnection)
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.abort())
   await workerRoutes(page, ['sura', 'passage'])
@@ -69,7 +112,7 @@ async function open(page: Page, url: string, o: { lang?: Lang; at?: string; stor
     if (!out || !first) return r.fulfill({ json: out })
     return r.fulfill({ json: { ...out, meaning_lang: ml, meaning_translator: first.translator, meaning_version: '1.0', meaning_key: null, ayat: out.ayat.map((a) => ({ ...a, meaning: meaning(ml, n, a.aya)?.text })) } })
   })
-  await fakeRecitation(page)
+  await fakeRecitation(page, { timing: () => TIMING, recording: RECORDING })
   // a fresh phone with these choices, the text view's edition named as helpers/text-view.ts does
   await page.goto('/robots.txt')
   await page.evaluate(
@@ -119,6 +162,23 @@ const firstUnder = (page: Page) =>
     return null
   })
 const noSideScroll = async (page: Page) => expect(await page.evaluate(() => [document.documentElement, document.getElementById('main')!].map((e) => e.scrollWidth - e.clientWidth))).toEqual([0, 0])
+/** The words drawn on more than one line (a name broken in its middle), of the elements `sel` names. */
+const broken = (page: Page, sel: string) =>
+  page.locator(sel).evaluateAll((els) =>
+    els.flatMap((el) => {
+      const out: string[] = []
+      const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+      for (let n = walk.nextNode(); n; n = walk.nextNode())
+        for (const m of (n.textContent ?? '').matchAll(/\S+/g)) {
+          const r = document.createRange()
+          r.setStart(n, m.index)
+          r.setEnd(n, m.index + m[0].length)
+          const tops = [...r.getClientRects()].filter((x) => x.width > 0).map((x) => x.top)
+          if (Math.max(...tops) - Math.min(...tops) > 8) out.push(m[0])
+        }
+      return out
+    }),
+  )
 /** CLAUDE.md §8: at least 8 pt between two things that are pressed, side by side or one over the other. */
 const tight = (page: Page, root: string) =>
   page.locator(root).evaluateAll((els) => {
@@ -171,6 +231,7 @@ test.describe('the top bar', () => {
     const said = page.locator('.reader-state [role=alert]')
     await expect(said).toBeVisible()
     await expect(page.locator('.reader-state .btn')).toBeVisible()
+    await expect(top(page).locator('h1')).toHaveText('سورة ٣٦') // its name came with the sura
     await expect(page.getByTestId('reading-options')).toBeDisabled()
     const gap = await said.evaluate((e) => e.getBoundingClientRect().top - document.querySelector('.rdr-top')!.getBoundingClientRect().bottom)
     expect(gap).toBeGreaterThanOrEqual(0)
@@ -180,7 +241,7 @@ test.describe('the top bar', () => {
   })
   test('each control has its name, in English too', async ({ page }) => {
     await open(page, '/quran/2', { lang: 'en' })
-    await expect(at(page)).toHaveText('Juz 1Page 2')
+    await expect(at(page)).toHaveText('Juz 1page 2') // the app's own words («page {n}»), with a dot drawn between them
     for (const id of ['reading-back', 'reading-search', 'reading-options']) expect((await page.getByTestId(id).getAttribute('aria-label'))?.trim(), id).toBeTruthy()
     for (const b of await player(page).getByRole('button').all()) expect((await b.getAttribute('aria-label'))?.trim()).toBeTruthy()
   })
@@ -220,11 +281,23 @@ test.describe('the player', () => {
     const main = player(page).locator('.listen-main')
     await expect(main).toHaveAccessibleName('استمع')
     await expect(main).toHaveAccessibleDescription(`من الآية ${from}`)
+    // every ayah lit from the press on: the one it names is the first, never the one before it for a frame
+    await page.evaluate(() => {
+      const seen: string[] = ((window as unknown as { __lit: string[] }).__lit = [])
+      new MutationObserver((ms) => {
+        for (const m of ms) {
+          const el = m.target as HTMLElement
+          if (el.classList.contains('is-reciting') && seen.at(-1) !== el.dataset.aya) seen.push(el.dataset.aya ?? '')
+        }
+      }).observe(document.querySelector('.sura')!, { subtree: true, attributes: true, attributeFilter: ['class'] })
+    })
     await main.click()
     await expect(main).toHaveAccessibleName('إيقاف مؤقت')
     const lit = page.locator('.ayah.is-reciting')
     await expect(lit).toHaveCount(1)
     expect(ar(Number(await lit.getAttribute('data-aya')))).toBe(from)
+    await page.waitForTimeout(600)
+    expect((await page.evaluate(() => (window as unknown as { __lit: string[] }).__lit)).map((n) => ar(Number(n)))).toEqual([from])
     await expect(line(page)).toHaveText(`الآية ${from} من ٢٨٦`)
     await shot(page, 'player-on-ar')
     expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
@@ -250,16 +323,43 @@ test.describe('the player', () => {
     await page.getByTestId('reading-font').click()
     await expect(page.getByTestId('reader-display')).toBeVisible()
   })
-  test('offline: it says why and is not pressed; the text stays', async ({ page, context }) => {
-    await open(page, '/quran/112')
-    const main = player(page).locator('.listen-main')
-    await expect(main).toBeEnabled()
-    await context.setOffline(true)
-    await expect(main).toBeDisabled()
-    await expect(line(page)).toHaveText('التلاوة تحتاج اتصالًا')
-    await shot(page, 'offline-ar')
-    await context.setOffline(false)
-    await expect(main).toBeEnabled()
+  test('offline: it says why and is not pressed; the text stays; the app’s line under the bar, never at the clock', async ({ page }) => {
+    for (const [at, name] of [[NOON, 'day'], [NIGHT, 'night']] as const) {
+      await open(page, '/quran/112', { at })
+      const main = player(page).locator('.listen-main')
+      await expect(main).toBeEnabled()
+      await expect(page.locator('.banner')).toHaveCount(0)
+      await connect(page, false)
+      await expect(main).toBeDisabled()
+      await expect(line(page)).toHaveText('التلاوة تحتاج اتصالًا')
+      await expect(page.locator('.banner')).toHaveCount(1)
+      await expect(top(page).locator('.banner')).toHaveText('أنت غير متصل بالإنترنت')
+      const y = await page.evaluate(() => {
+        const box = (s: string) => document.querySelector(s)!.getBoundingClientRect()
+        return { title: box('.rdr-title').bottom, line: box('.rdr-top .banner').top, under: box('.rdr-top .banner').bottom, head: box('.sura-head-art').top }
+      })
+      expect(y.line).toBeGreaterThanOrEqual(y.title)
+      expect(y.head).toBeGreaterThanOrEqual(y.under)
+      await expect.poll(async () => (await inkCentred(page, top(page).locator('.banner'), 'y')).bad).toEqual([]) // once ink-nudge.ts is read
+      await shot(page, `offline-${name}`)
+      await connect(page, true)
+      await expect(main).toBeEnabled()
+      await expect(page.locator('.banner')).toHaveCount(0)
+    }
+  })
+  test('the connection goes and comes while the page is read: the text stays where it is, the bars as they were', async ({ page }) => {
+    await open(page, '/quran/2')
+    const where = () => page.locator('#a-14').evaluate((e) => Math.round(e.getClientRects()[0].top))
+    for (const bars of ['off', 'on'] as const) {
+      await readOn(page, bars === 'off' ? 700 : -60)
+      await expect(page.locator('#main')).toHaveAttribute('data-bars', bars)
+      const before = await where()
+      await connect(page, false)
+      expect(Math.abs((await where()) - before), `${bars}, gone`).toBeLessThanOrEqual(1)
+      await connect(page, true)
+      expect(Math.abs((await where()) - before), `${bars}, back`).toBeLessThanOrEqual(1)
+      await expect(page.locator('#main')).toHaveAttribute('data-bars', bars)
+    }
   })
   test('on the narrowest phone while it plays: every word whole, nothing on nothing', async ({ page }) => {
     for (const lang of LANGS) {
@@ -269,6 +369,7 @@ test.describe('the player', () => {
       expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
       const cut = await page.locator('.rdr-who b, .rdr-who span').evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).length)
       expect(cut, lang).toBe(0)
+      expect(await broken(page, '.rdr-who'), lang).toEqual([])
       await shot(page, `player-on-narrow-${lang}`)
       await player(page).locator('.listen-stop').click()
     }
@@ -538,8 +639,14 @@ test.describe('the look', () => {
         expect(n).toBeGreaterThan(0)
       }
       await openOptions(page)
+      await page.waitForTimeout(400) // the letters measured once the sheet is there (ink-nudge.ts, read lazily)
       const { bad } = await inkCentred(page, page.locator('.rdr-rows .rdr-row'), 'y')
       expect(bad, `${lang} rows`).toEqual([])
+      await closeSheet(page)
+      await openRow(page, 'mode')
+      await page.waitForTimeout(400)
+      expect((await inkCentred(page, page.locator('.rdr-rows .rdr-row'), 'y')).bad, `${lang} the way of reading`).toEqual([])
+      await shot(page, `mode-${lang}`)
       await closeSheet(page)
     }
   })
@@ -586,6 +693,7 @@ test.describe('the look', () => {
       expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
       const cut = await page.locator('.rdr-title h1, .rdr-title p, .rdr-who b, .rdr-who span').evaluateAll((els) => els.filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.textContent))
       expect(cut).toEqual([])
+      expect(await broken(page, '.rdr-title, .rdr-who')).toEqual([])
       await shot(page, `large-text-${lang}`)
     }
   })
