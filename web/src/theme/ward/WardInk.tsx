@@ -24,6 +24,7 @@ import { WIRD_PLAN } from '../../v2/wird/strings-plan'
 import { InkBar, InkBell, InkButton, InkChip, InkChips, InkFrame, InkHeadpiece, InkPage, InkSection, InkSwitch, InkTick, useWholeShell } from '../kit'
 import { WARD_FRAMES } from './frames'
 import './ward-ink.css'
+import { countSepOf } from '../../i18n/digits'
 
 export default function WardInk({ v }: { v: WardView }) {
   const { lang } = useI18n()
@@ -189,7 +190,9 @@ function Hadiths() {
               {x.grade}
             </b>
             <span lang="ar" dir="rtl">
-              {x.rawi} · {x.book} {num(x.number, 'ar')}
+              {x.rawi}
+              {countSepOf('ar')}
+              {x.book} {num(x.number, 'ar')}
             </span>
           </figcaption>
           <a className="wi-src" href={x.source} target="_blank" rel="noopener noreferrer">
@@ -205,7 +208,7 @@ function Hadiths() {
           </blockquote>
           <a className="wi-src" href={r.url} target="_blank" rel="noopener noreferrer">
             <span lang="ar" dir="rtl">
-              {r.author} · {r.book} · {num(r.page, 'ar')}
+              {[r.author, r.book, num(r.page, 'ar')].join(countSepOf('ar'))}
             </span>
           </a>
         </figure>

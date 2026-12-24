@@ -265,7 +265,7 @@ export function SalafCard() {
   const inLang = trLang && card ? salafIn(m2, trLang, card.n) : null
   const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
   if (!card || !(salafShown(lang) || inLang)) return null
-  // «يومك» (add-on 0072-add220 §3): the paper card folded, «من أقوال السلف ✦ <who said it>» and its topic line, in the
+  // «يومك» (add-on 0072-add220 §3): the paper card folded, «من أقوال السلف · <who said it>» and its topic line, in the
   // reader's words where reviewed, else the card's Arabic; open, its top over the card as it always was.
   const mode = wModeOf(view)
   if (mode === 'folded' || mode === 'preview' || mode === 'head') {
@@ -276,7 +276,7 @@ export function SalafCard() {
         <span className="wc-row">
           <span className="wc-headrow" style={{ flex: 1, minWidth: 0, justifyContent: 'flex-start', display: 'block' }}>
             <span className="wc-h">{inLang ? inLang.labels.title : TITLE}</span>
-            <span className="wc-h" aria-hidden="true">{' ✦ '}</span>
+            <span className="wc-h" aria-hidden="true">{' · '}</span>
             <span className="wc-meta" lang={sayer ? trLang! : 'ar'} dir={sayer ? undefined : 'rtl'}>
               {sayer ?? card.sayer}
             </span>

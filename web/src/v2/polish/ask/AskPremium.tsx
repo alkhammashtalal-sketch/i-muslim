@@ -119,7 +119,7 @@ const AkStar = () => (
 )
 
 /** A value of the device's store, read again at each change (ask-store.ts ASK_STORE_EVENT). */
-function useKept<T>(read: () => T, key: string): T {
+export function useKept<T>(read: () => T, key: string): T {
   const [v, setV] = useState(read)
   useEffect(() => {
     const on = () => setV(read())
@@ -391,10 +391,13 @@ type Props = {
   composer: ReactNode
 }
 
-/** What a conversation shows and does, for another drawing of it («حبر», theme/ask/AskInk.tsx): its questions, each one's reply
- *  in the app's own cards as they are here (with «احفظ» in its row, the search's steps while it waits, and what stands under the
- *  connection's card), and the page's own ways out. The start screen has no other drawing: it stays as it was approved. */
-export type AskPage = Pick<Props, 'turns' | 'online' | 'onSettings' | 'onLang' | 'langLabel' | 'langAria' | 'composer'> & {
+/** What this page shows and does, for another drawing of it («حبر», theme/ask/AskInk.tsx): a conversation's questions, each one's
+ *  reply in the app's own cards as they are here (with «احفظ» in its row, the search's steps while it waits, and what stands under
+ *  the connection's card), the page's own ways out; and with no question yet, what the start screen asks and opens (its lists are
+ *  the device's own, ask-store.ts). */
+export type AskPage = Pick<Props, 'turns' | 'online' | 'busy' | 'onAsk' | 'onSettings' | 'onLang' | 'langLabel' | 'langAria' | 'composer'> & {
+  /** A kept reply of the recent list opened with no request. */
+  open: (q: string, raw: string) => void
   reply: (turn: AskTurn) => ReactNode
   newChat: () => void
 }
@@ -620,11 +623,14 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       </main>
     </div>
   )
-  // «حبر»: a conversation in the reader's other style (in-style.tsx); the start screen as it was approved, in both
-  if (import.meta.env.VITE_THEME_INK === 'on' && AskInk && !start) {
+  // «حبر»: the same page in the reader's other style (in-style.tsx)
+  if (import.meta.env.VITE_THEME_INK === 'on' && AskInk) {
     const p: AskPage = {
       turns,
       online,
+      busy,
+      onAsk,
+      open,
       onSettings,
       onLang,
       langLabel,

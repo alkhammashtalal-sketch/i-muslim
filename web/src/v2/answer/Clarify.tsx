@@ -12,6 +12,7 @@ import { useId, useState, type FormEvent } from 'react'
 import type { Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { MushafFrame } from '../../components/Ornaments'
+import { ReplyAyah } from './ReplyAyah'
 import { MeaningBlock } from '../../quran/Meaning'
 import { ReaderLink } from '../../quran/QuranIndex'
 import { displayRef, fmt } from '../../quran/format'
@@ -139,6 +140,8 @@ function NearText({ q }: { q: Quote }) {
       <MushafFrame>
         {q.kind === 'hadith' ? (
           <HadithText text={q.text} />
+        ) : import.meta.env.VITE_THEME_INK === 'on' ? (
+          <ReplyAyah id={q.id} text={q.text} />
         ) : (
           <p className="sacred" lang="ar" dir="rtl">
             {q.text}

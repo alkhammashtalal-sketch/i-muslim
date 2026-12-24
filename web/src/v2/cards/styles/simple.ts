@@ -28,9 +28,10 @@ export const simple: Kit = {
     ground(ctx, f, box) {
       rect(ctx, 0, 0, f.W, f.H, C.white)
       if (f.kind === 'cover') return
-      // the head's black rule (2 px) and the emerald bar under it at the reading side
-      rect(ctx, box.x0, box.headY + 48, box.x1 - box.x0, 2, C.black)
-      rect(ctx, f.rtl ? box.x1 - 120 : box.x0, box.headY + 58, 120, 10, C.emerald)
+      // the head's black rule (2 px) and the emerald bar under it at the reading side, under the heading's last line
+      const y = box.headY + (box.headMore ?? 0)
+      rect(ctx, box.x0, y + 48, box.x1 - box.x0, 2, C.black)
+      rect(ctx, f.rtl ? box.x1 - 120 : box.x0, y + 58, 120, 10, C.emerald)
     },
     emblem(ctx, x, y, s) {
       // no shape: an emerald bar over the title, the title one line as large as fits (add-on 0072-add197 §1)

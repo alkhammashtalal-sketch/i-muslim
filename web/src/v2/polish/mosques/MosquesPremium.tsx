@@ -47,6 +47,7 @@ import jumuaReady from './jumua-ready.json'
 import hero from './art/ms_hero.jpg'
 import heroNight from './art/ms_hero_night.jpg'
 import { MP_FRAMES, MP_WHOLE } from './frames'
+import { countsApart, countSepOf } from '../../../i18n/digits'
 import '../mawaqif/mawaqif-premium.css'
 import './mosques-premium.css'
 
@@ -574,6 +575,7 @@ export default function MosquesPremium() {
       </a>
     ) : null
   const prayersText = prefs.leave.prayers.length === FIVE_PRAYERS.length ? P.allPrayers : prefs.leave.prayers.map((p) => s.prayers[p]).join(lang === 'ar' || lang === 'ur' || lang === 'fa' ? '، ' : ', ')
+  const leaveSub = countsApart(fill(P.leaveSub, { prayers: prayersText, d: plural(s.minutes, prefs.leave.min, lang) }), lang)
   const far = !!mine && mine.distance > LEAVE_FAR_M
   const failed = state.kind === 'error' || state.kind === 'busy'
   const ready = jumuaReady.texts[lang as keyof typeof jumuaReady.texts] ?? jumuaReady.texts.en
@@ -592,7 +594,7 @@ export default function MosquesPremium() {
         {nameOf(top, s.unnamedMosque)}
       </h2>
       <p className="mp-hero-sub" data-testid="mp-hero-sub">
-        {distanceText(top.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(top.distance), lang) })}
+        {distanceText(top.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(top.distance), lang) })}
         {topIsMine && nearestId ? ` · ${P.nearest}` : ''}
       </p>
       <div className="mp-hero-acts">
@@ -609,7 +611,7 @@ export default function MosquesPremium() {
       </span>
       <button type="button" className="mp-leave-t" onClick={() => setLeaveSheet(true)} aria-haspopup="dialog" data-testid="mp-leave-options">
         <span className="mp-leave-title">{P.leaveAlert}</span>
-        <span className="mp-leave-sub">{fill(P.leaveSub, { prayers: prayersText, d: plural(s.minutes, prefs.leave.min, lang) })}</span>
+        <span className="mp-leave-sub">{leaveSub}</span>
       </button>
       <button type="button" role="switch" aria-checked={prefs.leave.on} aria-label={P.leaveAlert} className="mp-switch" onClick={() => void toggleLeave()} data-testid="mp-leave-switch">
         <span className="mp-switch-knob" aria-hidden="true" />
@@ -632,7 +634,7 @@ export default function MosquesPremium() {
               {nameOf(jumua, s.unnamedMosque)}
             </span>
             <span className="mp-row-sub">
-              {distanceText(jumua.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(jumua.distance), lang) })}
+              {distanceText(jumua.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(jumua.distance), lang) })}
             </span>
           </span>
           <button type="button" className="pe-btn mp-change" onClick={() => setJumuaSheet(true)} aria-label={P.changeJumua} data-testid="mp-jumua-change">
@@ -793,7 +795,7 @@ export default function MosquesPremium() {
                               {name}
                             </span>
                             <span className="mp-row-sub">
-                              {distanceText(m.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(m.distance), lang) })}
+                              {distanceText(m.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(m.distance), lang) })}
                             </span>
                           </span>
                           <span className="mp-row-acts">
@@ -846,7 +848,7 @@ export default function MosquesPremium() {
                         {nameOf(sel, s.unnamedMosque)}
                       </span>
                       <span className="mp-row-sub">
-                        {distanceText(sel.distance, lang)} · {fill(P.walk, { d: plural(s.minutes, walkMinutes(sel.distance), lang) })}
+                        {distanceText(sel.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(sel.distance), lang) })}
                       </span>
                     </span>
                     <span className="mp-row-acts">
@@ -917,7 +919,7 @@ export default function MosquesPremium() {
       setMine,
       trip,
       now,
-      leave: { on: prefs.leave.on, sub: fill(P.leaveSub, { prayers: prayersText, d: plural(s.minutes, prefs.leave.min, lang) }), toggle: () => void toggleLeave(), open: () => setLeaveSheet(true) },
+      leave: { on: prefs.leave.on, sub: leaveSub, toggle: () => void toggleLeave(), open: () => setLeaveSheet(true) },
       far,
       denied,
       canPickJumua: jumuaChoices.length > 0,

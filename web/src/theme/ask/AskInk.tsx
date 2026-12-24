@@ -1,22 +1,29 @@
-// A conversation of «اسأل» in «حبر» (the approved board all-pages-1224/screens/answer.png over design-system/final-ask-day and -night),
+// «اسأل» in «حبر» (the approved board all-pages-1224/screens/answer.png over design-system/final-ask-day and -night; its start screen has
+// no board of its own in this style: the approved one's parts in their order, ask/final-start-D, in the kit's pieces),
 // read only in a build with VITE_THEME_INK=on and VITE_POLISH_ASK=on, and only when the reader's style is «حبر». What is asked,
 // what comes back and what may be done with it are the app's own: the replies are its own cards (components/Cards.tsx, as
 // AskPremium.tsx gives them), every text, grade, source, button, sheet and rule in them as it is; this draws the page round them
 // and dresses them (ask-ink.css): no card, no badge, the hairline and the text gold in their place, the ayah and the hadith in the
 // manuscript's frame with what they mean outside it.
+//   0 with no question yet: the divider, «اسأل عن الإسلام» and its line, «أسئلة مقترحة», «أسئلتك الأخيرة» with «امسحها» and the line
+//     that says where they are kept, the app's own line;
 //   1 the head: the language, «اسأل», a new conversation and the settings;
 //   2 «سؤالك» and the question; the level and «مطابق»; the texts' names, the shown one over a gold line; its text in the frame;
 //     where it is from; «استمع»; the tafsir and what follows it; the cards, «احفظ», «كيف وجدنا الإجابة؟», copy and the two thumbs;
 //   3 while it is looked for, its two honest steps; the referral, the apology, a matter with more than one view, no connection
 //     and the errors: their words and their buttons, one of them filled;
 //   4 the question's box, held at the foot.
-import { useEffect, useRef } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { IconPen, IconSliders } from '../../components/Icons'
+import { SUGGESTIONS } from '../../config/suggestions'
 import { useI18n } from '../../i18n'
 import { IcGlobeSmall } from '../../v2/lang/icons'
 import { reduced } from '../../v2/motion/tokens'
-import type { AskPage, AskTurn } from '../../v2/polish/ask/AskPremium'
-import { InkFramed, InkIconButton, InkPage, InkSection } from '../kit'
+import { useKept, type AskPage, type AskTurn } from '../../v2/polish/ask/AskPremium'
+import * as S from '../../v2/polish/ask/ask-store'
+import { ASK_PREMIUM_TEXT } from '../../v2/polish/ask/strings-ask-premium'
+import { whenOf } from '../../v2/polish/ask/when'
+import { InkDivider, InkFramed, InkIconButton, InkLink, InkList, InkPage, InkPrivacy, InkRow, InkSection, InkSub } from '../kit'
 import { ASK_FRAMES } from './frames'
 import './ask-ink.css'
 
@@ -28,18 +35,18 @@ export default function AskInk({ p }: { p: AskPage }) {
   const { t } = useI18n()
   const stage = useRef<HTMLElement>(null)
   const { turns, online } = p
-  const last = turns[turns.length - 1]
+  const last: AskTurn | undefined = turns[turns.length - 1]
   // a new question: its turn at the top, under the head (no glide with «تقليل الحركة»); a conversation of one opens at its top
   useEffect(() => {
     const el = stage.current
     if (turns.length > 1) el?.querySelector('.aq-turn:last-child')?.scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' })
     else if (el) el.scrollTop = 0
-  }, [turns.length, last.id])
+  }, [turns.length, last?.id])
   return (
     <InkPage
       title={t.navAsk}
       testId="ask-ink"
-      className={`aq${leads(last) ? ' is-led' : ''}`}
+      className={`aq${last && leads(last) ? ' is-led' : ''}`}
       frames={ASK_FRAMES}
       stageRef={stage}
       lead={
@@ -50,9 +57,11 @@ export default function AskInk({ p }: { p: AskPage }) {
       }
       end={
         <>
-          <InkIconButton label={t.newChat} onClick={p.newChat} testId="aq-new">
-            <IconPen />
-          </InkIconButton>
+          {last && (
+            <InkIconButton label={t.newChat} onClick={p.newChat} testId="aq-new">
+              <IconPen />
+            </InkIconButton>
+          )}
           <InkIconButton label={t.settings} aria-haspopup="dialog" onClick={p.onSettings} testId="aq-settings">
             <IconSliders />
           </InkIconButton>
@@ -69,20 +78,86 @@ export default function AskInk({ p }: { p: AskPage }) {
           <span>{t.offline}</span>
         </p>
       )}
-      <div className="turns aq-turns" role="log" aria-live="polite" aria-relevant="additions">
-        {turns.map((turn) => (
-          <div key={turn.id} className="turn aq-turn" data-testid="aq-turn">
-            <InkSection>{t.inputLabel}</InkSection>
-            <p className="aq-q" dir="auto">
-              <span className="sr-only">{t.you}: </span>
-              {turn.q}
-            </p>
-            <InkFramed of=".frame" className="aq-reply">
-              {p.reply(turn)}
-            </InkFramed>
-          </div>
-        ))}
-      </div>
+      {!last && <Start p={p} />}
+      {last && (
+        <div className="turns aq-turns" role="log" aria-live="polite" aria-relevant="additions">
+          {turns.map((turn) => (
+            <div key={turn.id} className="turn aq-turn" data-testid="aq-turn">
+              <InkSection>{t.inputLabel}</InkSection>
+              <p className="aq-q" dir="auto">
+                <span className="sr-only">{t.you}: </span>
+                {turn.q}
+              </p>
+              <InkFramed of=".frame" className="aq-reply">
+                {p.reply(turn)}
+              </InkFramed>
+            </div>
+          ))}
+        </div>
+      )}
     </InkPage>
+  )
+}
+
+/** With no question yet: what to ask, and what was asked before on this device. */
+function Start({ p }: { p: AskPage }) {
+  const { t, lang } = useI18n()
+  const s = ASK_PREMIUM_TEXT[lang]
+  const prefs = useKept(() => S.loadAskPrefs(), 'prefs')
+  const recent = useKept(() => S.loadRecent(), 'recent')
+  const [cleared, setCleared] = useState(false)
+  const now = Date.now()
+  const ask = (q: string) => {
+    if (!p.busy) p.onAsk(q)
+  }
+  return (
+    <section className="aq-start" data-testid="aq-start">
+      <InkDivider />
+      <h2 className="aq-hero">{t.welcomeTitle}</h2>
+      <p className="aq-hero-s">{t.welcomeSub}</p>
+      <InkSection>{t.suggestionsTitle}</InkSection>
+      <InkList>
+        {SUGGESTIONS[lang].map((q) => (
+          <InkRow key={q} title={q} onClick={() => ask(q)} />
+        ))}
+      </InkList>
+      {prefs.keepRecent && recent.length > 0 && (
+        <>
+          <div className="aq-recent">
+            <InkSection>{s.recentTitle}</InkSection>
+            <InkLink
+              onClick={() => {
+                S.clearRecent()
+                setCleared(true)
+              }}
+              testId="aq-clear"
+            >
+              {s.clearRecent}
+            </InkLink>
+          </div>
+          <InkList testId="aq-recent" label={s.recentTitle}>
+            {recent.map((r) => (
+              <InkRow
+                key={r.id}
+                title={<span dir="auto">{r.q}</span>}
+                sub={
+                  <InkSub>
+                    {whenOf(r.at, now, lang, s)} · {r.raw ? s.answerKept : s.askAgain}
+                  </InkSub>
+                }
+                onClick={() => (r.raw ? p.open(r.q, r.raw) : ask(r.q))}
+              />
+            ))}
+          </InkList>
+        </>
+      )}
+      {cleared && (
+        <p className="sr-only" role="status">
+          {s.clearedRecent}
+        </p>
+      )}
+      {prefs.keepRecent && <InkPrivacy>{s.recentNote}</InkPrivacy>}
+      <p className="aq-foot">{t.footer}</p>
+    </section>
   )
 }

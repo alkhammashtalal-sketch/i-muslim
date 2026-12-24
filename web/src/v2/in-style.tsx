@@ -17,9 +17,18 @@ import type { TasbihView } from './polish/tasbih/TasbihPremium'
 const isInk = () => document.documentElement.dataset.style === 'ink'
 function subscribe(f: () => void) {
   const mo = new MutationObserver(f)
-  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style'] })
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style', 'data-ink', 'data-ink-home'] })
   return () => mo.disconnect()
 }
+
+/** Whether a page of «حبر» is up by night: its ground is dark there under what every card of «مزخرف» keeps on light paper. */
+const isInkNight = () => {
+  const d = document.documentElement.dataset
+  return d.style === 'ink' && d.ink === 'night' && d.inkHome === undefined
+}
+export const useInkNight = () => useSyncExternalStore(subscribe, isInkNight, () => false)
+/** Whether the style is «حبر» now, for a part drawn anew with it (InStyle). */
+export const useInk = () => useSyncExternalStore(subscribe, isInk, isInk)
 
 export function InStyle({ ink, ornate }: { ink: ReactNode; ornate: ReactNode }) {
   // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does

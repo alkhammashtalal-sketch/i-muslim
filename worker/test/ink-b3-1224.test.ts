@@ -62,7 +62,8 @@ const nmRemind = await import('../../web/src/starter/new-muslim/premium/nm-remin
 const { NM_STEPS, stepById } = await import('../../web/src/starter/new-muslim/data')
 const { AYAT, HADITH, loadLangTexts } = await import('../../web/src/starter/new-muslim/texts')
 const { default: NewMuslimPremium, TextFrame } = await import('../../web/src/starter/new-muslim/premium/NewMuslimPremium')
-const { default: NewMuslimInk, StepText } = await import('../../web/src/theme/newmuslim/NewMuslimInk')
+const { default: NewMuslimInk, StepText, PlanDays } = await import('../../web/src/theme/newmuslim/NewMuslimInk')
+const { NM } = await import('../../web/src/starter/new-muslim/strings')
 const { stepOf } = await import('../../web/src/theme/lessons/LessonsInk')
 import type { Lang } from '../../shared/api'
 import type { Pack } from '../../web/src/i18n/pack-core'
@@ -233,8 +234,28 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
   for (const [name, f] of Object.entries(states))
     it(`${name}: every text and name of the ornate page, in every language`, () => {
       f()
-      expect(compare(name, (lang) => [page(NewMuslimPremium, lang), page(NewMuslimInk, lang)], 20)).toEqual([])
+      // but the two at the end of «أيام الخطة», a sheet not open here (the council's second list, item 21; the test after these)
+      const inSheet = LANGS.flatMap((l) => [NM[l].pause, NM[l].restart].map((w) => `${name} ${l}: «${flat(w)}» 1 → 0`))
+      expect(compare(name, (lang) => [page(NewMuslimPremium, lang), page(NewMuslimInk, lang)], 20).filter((x) => !inSheet.includes(x))).toEqual([])
     })
+  it('under the button the day’s two moves alone; the plan’s own two at the end of its days, in every language, and no pause of a plan at rest', () => {
+    for (const lang of LANGS) {
+      states['the plan’s fourth day, a step opened, the reminder on']()
+      const html = page(NewMuslimInk, lang)
+      const links = [.../<div class="ni-links">(.*?)<\/div>/.exec(html)![1].matchAll(/data-testid="([^"]+)"/g)].map((m) => m[1])
+      expect(links, lang).toEqual(['nm-plan-next', 'nm-plan-skip'])
+      expect(html, lang).not.toMatch(/nm-plan-(pause|restart)/)
+      for (const paused of [false, true]) {
+        at(12, { paused })
+        const sheet = render(lang, h(PlanDays, { lang, plan: nm.getState().plan, onDay: () => undefined, onPause: () => undefined, onRestart: () => undefined }))
+        expect(sheet.match(/data-day="/g), lang).toHaveLength(30)
+        const end = /<\/ol><div class="ni-links ni-plan-end">(.*)<\/div>$/.exec(sheet)![1]
+        expect(says(end).runs, `${lang} ${paused ? 'at rest' : 'under way'}`).toEqual((paused ? [NM[lang].restart] : [NM[lang].pause, NM[lang].restart]).map(flat))
+      }
+    }
+    // the words of the day's two moves, the council's own
+    expect([NM.ar.next, NM.ar.skip]).toEqual(['أتممت اليوم', 'تخطَّ اليوم'])
+  })
   it('each of the six steps: every text and name of the ornate page, in every language', () => {
     at(4, { steps: ['shahada'] })
     for (const s of NM_STEPS) expect(compare(s.id, (lang) => [page(NewMuslimPremium, lang, s.id), page(NewMuslimInk, lang, s.id)], 8), s.id).toEqual([])
@@ -253,6 +274,17 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
       }
     }
   })
+  // item 18 of the second list: an ayah in the mushaf's own face, as the answer's and the home's, and not the hadith's
+  // (the Complex's file is not in git: its face on the screen is web/e2e/ink-screens-1224.spec.ts's)
+  it('an ayah of a step: our data’s text alone until the Complex’s file comes; then its words in its Hafs font, and our data’s text for a reader', async () => {
+    const { HafsAyah } = await import('../../web/src/theme/newmuslim/HafsAyah')
+    const a = AYAT['quran:47:19' as keyof typeof AYAT]
+    expect(render('ar', h(HafsAyah, { sura: 47, aya: 19, text: a.text }))).toBe(`<p class="ma ma-text" data-face="text" data-ayah="quran:47:19">${a.text}</p>`)
+    const src = read('web/src/theme/newmuslim/HafsAyah.tsx')
+    expect(src).toContain('<span aria-hidden="true">{complexText(own)}</span>')
+    expect(src).toContain('<span className="sr-only">{text}</span>')
+    expect(src).toContain("addMushafFont('hafs')")
+  })
   it('thirty days marked and none counted; one filled button, whatever the state', () => {
     for (const f of Object.values(states)) {
       f()
@@ -260,7 +292,12 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
       expect(html.match(/class="ik-btn(?![^"]*is-line)[^"]*"/g)?.length ?? 0).toBeLessThanOrEqual(1)
       expect(says(html).text).not.toMatch(/[%٪]|متتالي|سلسلة|نقاط/)
     }
-    for (const s of NM_STEPS) expect(page(NewMuslimInk, 'ar', s.id).match(/class="ik-btn(?![^"]*is-line)[^"]*"/g), s.id).toHaveLength(1)
+    for (const s of NM_STEPS) {
+      const html = page(NewMuslimInk, 'ar', s.id)
+      expect(html.match(/class="ik-btn(?![^"]*is-line)[^"]*"/g), s.id).toHaveLength(1)
+      // «شارك كبطاقة» of the step's texts, in the gold line (item 23)
+      expect(html, s.id).toMatch(/<button[^>]*class="ik-btn is-line is-gold"[^>]*data-testid="nm-cards"/)
+    }
   })
 })
 

@@ -69,6 +69,37 @@ export function placeStars(w: number, h: number, s: number, clear: SkyClear[], s
   return stars
 }
 
+/** The first and the last 5 % of a page's width: the one place a star may stand beside text that scrolls. */
+export const STAR_EDGE = 0.05
+/** How far such a star stays from a letter: one on the rāʾ of «ربِّ» read as a zāy (the council of 24 Dec 2026, item 1). */
+export const STAR_LETTER = 10
+
+/** The stars of a page whose text scrolls: those placed over its first text (`top`, px) as they were, and under it one at
+ *  most in each 150 px of the two edges, whole in the edge; none within STAR_LETTER of a line of `letters`. */
+export function pageStars(w: number, h: number, s: number, clear: SkyClear[], letters: SkyClear[], top: number, seed: number): SkyStar[] {
+  if (!(w > 0 && h > 0 && s > 0)) return []
+  const free = (x: number, y: number, r: number) => !letters.some((c) => hits(c, x, y, r, w, h, STAR_LETTER)) && !clear.some((c) => hits(c, x, y, r, w, h, 3 * s))
+  const stars = placeStars(w, h, s, clear, seed).filter((o) => o.y + o.r + STAR_LETTER <= top && free(o.x, o.y, o.r))
+  const next = mulberry32(seed + 1)
+  const step = 150 * s
+  for (let y0 = Math.max(0, Math.min(top, h)); y0 < h; y0 += step)
+    for (const last of [false, true]) {
+      const u = next()
+      const r = Math.min((STAR_SIZES.find(([, p]) => u < p)?.[0] ?? 3.2) * s, (w * STAR_EDGE) / 3)
+      const room = w * STAR_EDGE - 2 * r
+      // a few tries in its own length of the edge: beside a gap in the text there is room, beside a full line none
+      for (let k = 0; k < 8; k++) {
+        const x = r + (0.35 + 0.65 * next()) * room
+        const y = y0 + next() * step
+        const px = last ? w - x : x
+        if (y < r + 2 * s || y + r + 12 * s > h || !free(px, y, r)) continue
+        stars.push({ x: px, y, r })
+        break
+      }
+    }
+  return stars
+}
+
 /** One star's outline: eight sharp rays, the four on the axes long, the four between half as long, a fine waist. */
 export function starPath({ x, y, r }: SkyStar): string {
   const pts: string[] = []

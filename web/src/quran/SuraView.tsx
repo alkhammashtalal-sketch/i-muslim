@@ -37,6 +37,7 @@ import { AboutSheet, MasahifSheet, TajweedSheet } from './mushaf/MushafSheets'
 import { IcMushaf, IcQiraat } from './mushaf/icons'
 import { QIRAAT } from './qiraat-strings'
 import { ayahPopup } from './ayah-popup'
+import { countSepOf } from '../i18n/digits'
 
 // «القراءات» (add-on 0072-add160 §ب2): its sheets and data load when the button is first pressed.
 const QiraatSheets = lazy(() => import('./QiraatSheets'))
@@ -289,7 +290,7 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
       </SuraHead>
       <p className="sura-meta small">
         {fmt(t.suraNum, { n: num(sura) })}
-        {s && ` · ${fmt(t.ayatCount, { n: num(otherRiwaya && uth ? uth.ayat.length : s.ayat.length) })}`}
+        {s && `${countSepOf(lang)}${fmt(t.ayatCount, { n: num(otherRiwaya && uth ? uth.ayat.length : s.ayat.length) })}`}
       </p>
       {/* The recitation is Hafs's: not over another riwaya's text (add-on 0072-add65; a question for Talal). */}
       {s && !otherRiwaya && <ListenBar sura={sura} ayat={s.ayat} name={s.name} onOpenAyah={onOpen} />}

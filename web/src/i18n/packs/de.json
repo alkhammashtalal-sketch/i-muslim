@@ -1686,7 +1686,7 @@
   "askThis": "Fragen: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Teilen Sie Wissen",
+  "make": "Als Karte teilen",
   "sheetTitle": "Teilen Sie Wissen",
   "sheetSub": "Verbreiten Sie es",
   "sections": "Abschnitte",
@@ -3894,7 +3894,8 @@
   "credit": "Der Stil Tinte setzt seine Überschriften und Lesetexte in Markazi Text, unter der SIL Open Font License.",
   "licence": "Lizenztext",
   "searchStyle": "Stil, Thema, Gestaltung, Aussehen",
-  "searchAppearance": "Erscheinungsbild, dunkel, hell, Nacht, Tag, Dunkelmodus"
+  "searchAppearance": "Erscheinungsbild, dunkel, hell, Nacht, Tag, Dunkelmodus",
+  "tapDone": "Tippen Sie auf „{done}“, wenn Sie ihn gesprochen haben."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ihre letzten Fragen",

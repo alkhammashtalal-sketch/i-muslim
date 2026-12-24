@@ -95,13 +95,18 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     expect(dn).toMatch(/const P = import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && RecitersSlot \? useContext\(RecitersSlot\) : null/)
     expect(dn.match(/import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && P\?\.(waiting|cellular)/g)).toEqual(['import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.waiting', 'import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.cellular'])
     // the base page itself is untouched
-    expect(git('diff', '--name-only', BASE, '--', 'web/src/v2/reading/Reciters.tsx', 'web/src/v2/reading/ReciterAvatar.tsx', 'web/src/v2/reading/ReciterAvatar.css', 'web/src/v2/reading/downloads.css', 'web/src/v2/reading/reading.css').trim()).toBe('')
+    expect(git('diff', '--name-only', BASE, '--', 'web/src/v2/reading/Reciters.tsx', 'web/src/v2/reading/ReciterAvatar.tsx', 'web/src/v2/reading/ReciterAvatar.css', 'web/src/v2/reading/downloads.css').trim()).toBe('')
+    // (reading.css but for the opening words of an ayah, which wrap since the council of 24 Dec 2026, item 9)
+    const css = (s: string) => s.replace(/\/\*(?:(?!\*\/)[\s\S])*\*\/\s*\.rd-first \{[^}]*\}/, '')
+    expect(css(read('web/src/v2/reading/reading.css'))).toBe(css(git('show', `${BASE}:web/src/v2/reading/reading.css`)))
     expect(import.meta.env.VITE_POLISH_RECITERS).toBeUndefined()
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: MushafDownload and «التنزيلات» render as on ramadan-148`, () => {
       expect(render(lang, h(D.MushafDownload))).toBe(render(lang, h(DB.MushafDownload)))
-      expect(render(lang, h(D.DownloadsPage))).toBe(render(lang, h(DB.DownloadsPage)))
+      // «١١٤ سورة، ١٫٢ غ.ب»: the comma for the dot beside a number (the council of 24 Dec 2026, item 2)
+      const apart = (html: string) => html.replace(/ · |، /g, ' | ')
+      expect(apart(render(lang, h(D.DownloadsPage)))).toBe(apart(render(lang, h(DB.DownloadsPage))))
       expect(render(lang, h(D.SuraDownload, { sura: 1 }))).toBe(render(lang, h(DB.SuraDownload, { sura: 1 })))
       // the page still lists what is downloaded, with its delete
       expect(render(lang, h(D.DownloadsPage))).toContain(DOWNLOADS[lang].removeReciter)

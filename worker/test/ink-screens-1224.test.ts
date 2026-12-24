@@ -61,13 +61,19 @@ const { MONTH } = await import('../../web/src/v2/daily/month/strings-month')
 const { MAWAQIF } = await import('../../web/src/v2/daily/mawaqif/strings-mawaqif')
 const { situations } = await import('../../web/src/v2/daily/mawaqif/mawaqif-model')
 const { TOOLS } = await import('../../web/src/v2/daily/strings-tools')
+const { currentLine, currentNow } = await import('../../web/src/v2/polish/times/now-lines')
+const { FOCUS_TEXT } = await import('../../web/src/v2/daily/adhkar/focus/strings-focus')
+const { INK_TEXT } = await import('../../web/src/theme/strings-ink')
+const { PRAYER_NOW } = await import('../../web/src/v2/daily/strings-prayer-now')
 const { groupsOf } = await import('../../web/src/v2/polish/mawaqif/mawaqif-premium')
 const { PARTS, partItems } = await import('../../web/src/v2/daily/adhkar/adhkar-model')
 const { default: TimesPremium } = await import('../../web/src/v2/polish/times/TimesPremium')
 const { default: MonthPremium } = await import('../../web/src/v2/polish/times/MonthPremium')
 const { AdhkarHome } = await import('../../web/src/v2/polish/mawaqif/AdhkarPremium')
-const { default: AdhkarFocus } = await import('../../web/src/v2/daily/adhkar/focus/AdhkarFocus')
+const { default: AdhkarFocus, SheetBody } = await import('../../web/src/v2/daily/adhkar/focus/AdhkarFocus')
+const { PartCard } = await import('../../web/src/v2/daily/adhkar/Adhkar')
 const { default: TimesInk } = await import('../../web/src/theme/times/TimesInk')
+const { Star: OrnamentStar } = await import('../../web/src/v2/ornament/Star')
 const { default: MonthInk } = await import('../../web/src/theme/times/MonthInk')
 const { AdhkarHomeInk } = await import('../../web/src/theme/adhkar/AdhkarInk')
 const { default: FocusInk } = await import('../../web/src/theme/adhkar/FocusInk')
@@ -86,11 +92,13 @@ const { default: MosquesInk } = await import('../../web/src/theme/mosques/Mosque
 const { QIBLA_PREMIUM_TEXT } = await import('../../web/src/v2/polish/qibla/strings-qibla-premium')
 const { default: QiblaPremium } = await import('../../web/src/v2/polish/qibla/QiblaPremium')
 const { default: QiblaInk } = await import('../../web/src/theme/qibla/QiblaInk')
+const { MY_CALENDAR_TEXT } = await import('../../web/src/native/my-calendar-strings')
+const { dayKey, MY_FASTS_KEY, ymdOfDate } = await import('../../web/src/native/my-calendar')
 const { fastDayLocal } = await import('../../web/src/v2/daily/fasting-model')
 const { TASBIH_DEFAULTS, tasbihSteps, tasbihWords } = await import('../../web/src/v2/daily/tasbih/tasbih-model')
 const { countView } = await import('../../web/src/v2/polish/tasbih/tasbih-premium-model')
 const { TASBIH_PREMIUM_TEXT } = await import('../../web/src/v2/polish/tasbih/strings-tasbih-premium')
-const { arcPoint, dayArc, labelAt } = await import('../../web/src/theme/kit/day-arc')
+const { arcPoint, arcRound, dayArc, labelAt, MOON_GAP } = await import('../../web/src/theme/kit/day-arc')
 const { InkChip, InkChips, InkRow, InkSwitch, InkTime } = await import('../../web/src/theme/kit/parts')
 const { KIT_FRAMES } = await import('../../web/src/theme/kit/frames')
 import type { Lang } from '../../shared/api'
@@ -134,6 +142,8 @@ function missing(was: string, now: string): string[] {
   }
   return out
 }
+/** The text itself of a line of `missing` («…» 1 → 0). */
+const wordOf = (m: string) => /^«(.*)» \d+ → \d+$/s.exec(m)?.[1] ?? m
 /** The runs of `now` that are nowhere in `was`. */
 const added = (was: string, now: string) => {
   const a = says(was)
@@ -192,9 +202,13 @@ describe('1–2. nothing missing, nothing new: the times', () => {
           const was = render(lang, h(TimesPremium as never, { v }))
           const now = render(lang, h(TimesInk as never, { v }))
           expect(says(was).runs.length, `${lang}: the ornate screen speaks`).toBeGreaterThan(40)
-          for (const m of missing(was, now)) bad.push(`${lang} ${app ? 'app' : 'web'}: ${m}`)
-          // what it adds: «حتى …» under the current time (TODAY.until), and the arc's ends and next mark, the prayers' own names
           const cur = (v as { state: ReturnType<typeof prayerState> }).state.now
+          // where the current row says the end itself («حتى ٢:٤٧»), the last line keeps its first words alone (the council of
+          // 24 Dec 2026, item 11: one time stood four times on the screen)
+          const whole = says(now).runs.some((t) => t === flat(fill(TODAY[lang].until, { b: timeOf(cur.currentEndsAt!, lang, RIYADH.timeZone) }))) ? flat(currentLine(v as never, lang)!) : null
+          if (whole) expect(says(now).runs, lang).toContain(flat(currentNow(v as never, lang)!))
+          for (const m of missing(was, now)) if (wordOf(m) !== whole) bad.push(`${lang} ${app ? 'app' : 'web'}: ${m}`)
+          // what it adds: «حتى …» under the current time (TODAY.until), and the arc's ends and next mark, the prayers' own names
           const own = new Set([...Object.values(TODAY[lang].prayers), ...(cur.currentEndsAt ? [fill(TODAY[lang].until, { b: timeOf(cur.currentEndsAt, lang, RIYADH.timeZone) })] : [])].map(flat))
           for (const a of added(was, now)) if (!own.has(a)) bad.push(`${lang}: new «${a}»`)
         }
@@ -296,14 +310,51 @@ describe('1–2. nothing missing, nothing new: the adhkar', () => {
           const now = render(lang, h(FocusInk as never, p))
           expect(was, `${lang} ${x.id}`).toContain(`data-hadith="${x.id}"`)
           expect(now, `${lang} ${x.id}`).toContain(`data-hadith="${x.id}"`)
-          for (const m of missing(was, now)) bad.push(`${lang} ${x.id}: ${m}`)
-          // what it adds: the page's name, the other lists' names, «المواقف», «التالي», and the source line the list has
           const s = TOOLS[lang]
-          const own = new Set([s.adhkarTitle, s.cat.morning, s.cat.evening, s.cat.night, MAWAQIF[lang].grid, MAWAQIF[lang].next, s.hadithSource].map(flat))
+          const f = FOCUS_TEXT[lang]
+          const total = x.count?.n
+          // one filled button (the council of 24 Dec 2026, item 3): the circle's «٠/٣» stands on it as «٠ من ٣», and the line
+          // under it names the button for the counted and the uncounted alike
+          const counted = total ? fill(f.ofN, { n: num(0, lang), of: num(total, lang) }) : null
+          const under = fill(INK_TEXT[lang].tapDone, { done: s.done })
+          const inPlace = new Set([...(total ? [`${num(0, lang)}/${num(total, lang)}`] : []), total ? s.tapEach : f.markHint].map(flat))
+          for (const m of missing(was, now)) if (!inPlace.has(wordOf(m))) bad.push(`${lang} ${x.id}: ${m}`)
+          for (const t of [s.done, under, ...(counted ? [counted] : [])]) if (!says(now).runs.includes(flat(t))) bad.push(`${lang} ${x.id}: no «${t}»`)
+          // what it adds: the page's name, the other lists' names, «المواقف», and the source line the list has
+          const own = new Set([s.adhkarTitle, s.cat.morning, s.cat.evening, s.cat.night, MAWAQIF[lang].grid, s.hadithSource, s.done, under, ...(counted ? [counted] : [])].map(flat))
           for (const a of added(was, now)) if (!own.has(a) && !flat(s.hadithNo).split('{n}').every((w) => a.includes(w.trim()))) bad.push(`${lang} ${x.id}: new «${a}»`)
         }
       expect(bad).toEqual([])
     })
+  // the council of 24 Dec 2026, second list, item 1: who reads the morning's wording and «رواه مسلم» under it reads, there and
+  // then, that the hadith has the evening's. The list's card is one component in both looks
+  it('3008’s morning wording says so on the list’s card itself, right under the source, folded or open, and once; no other dhikr has the line', () => {
+    const morning = partItems(items, 'morning')
+    expect(morning.filter((x) => x.composed).map((x) => x.id)).toEqual(['3008'])
+    for (const part of PARTS)
+      for (const x of partItems(items, part))
+        for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+          const line = `<p class="dhikr-composed" data-testid="composed-${x.id}">`
+          const own = part === 'morning' && x.id === '3008'
+          for (const open of [false, true]) {
+            const html = render(lang, h(PartCard as never, { h: x, part, say: null, notes: null, m2: null, open }))
+            expect(html.split('dhikr-composed').length - 1, `${lang} ${part} ${x.id} open ${open}`).toBe(own ? 1 : 0)
+            if (!own) continue
+            // the source's own block, then the line, before the button that opens the hadith
+            const src = html.indexOf('<div class="dhikr-src">')
+            expect(html.slice(html.indexOf('</div>', src), html.indexOf('</div>', src) + 6 + line.length)).toBe(`</div>${line}`)
+            expect(html.indexOf(line)).toBeLessThan(html.indexOf('class="dhikr-more"'))
+            expect(flat(says(html).text)).toContain(flat(TOOLS[lang].composedLine))
+          }
+          // and the reading mode's sheet does not say again what its screen says
+          expect(render(lang, h(SheetBody as never, { h: x, part, notes: null, fold: true }))).not.toContain('dhikr-composed')
+        }
+  })
+  // item 2 of that list: forty, for Fajr, was read as the hadith of the forty prayers
+  it('a goal is thirty days as it opens, in both looks; the three choices stay, and a goal already kept keeps its own number', () => {
+    for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/polish/goals/use-goals.tsx']) expect(read(f), f).toMatch(/const \[target, setTarget\] = useState\(30\)/)
+    expect(read('web/src/v2/daily/Goals.tsx')).toContain('export const TARGETS = [30, 40, 100]')
+  })
 })
 
 describe('1–2. the tasbih: the screen’s own state, drawn whole', () => {
@@ -373,7 +424,9 @@ describe('1–2. nothing missing, nothing new: the calendar', () => {
         const was = render(lang, h(CalendarPremium as never, { v }))
         const now = render(lang, h(CalendarInk as never, null, h(CalendarPremium as never, { v })))
         expect(says(was).runs.length).toBeGreaterThan(80)
-        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        // (no day fasted yet: «هذا الشهر: ٠» is not said in «حبر», the second list, item 11; the test after these)
+        const none = flat(MY_CALENDAR_TEXT[lang].monthCount.replace('{n}', num(0, lang)))
+        for (const m of missing(was, now)) if (wordOf(m) !== none) bad.push(`${lang}: ${m}`)
         for (const a of added(was, now)) bad.push(`${lang}: new «${a}»`)
         // the marks, day by day, and the same day pressed and current
         const days = (html: string, c: string) => [...html.matchAll(new RegExp(`<button type="button" class="${c}-day([^"]*)"([^>]*)>`, 'g'))].map((m) => [/data-h="(\d+)"/.exec(m[2])![1], /data-fast="(\w+)"/.exec(m[2])?.[1] ?? '', /aria-label="([^"]*)"/.exec(m[2])![1], /aria-pressed="(\w+)"/.exec(m[2])![1], m[2].includes('aria-current="date"'), m[1].includes('is-white')])
@@ -381,6 +434,35 @@ describe('1–2. nothing missing, nothing new: the calendar', () => {
       }
       expect(bad).toEqual([])
     })
+  // the council of 24 Dec 2026, second list, item 11: a zero alone beside a word was read as a stray dot
+  it('the days fasted this month: their number where there is one, and no line for none', () => {
+    const v = at('2026-12-13T13:05:00+03:00') as unknown as { month: { date: Date }[] }
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const line = (n: number) => flat(MY_CALENDAR_TEXT[lang].monthCount.replace('{n}', num(n, lang)))
+      const said = () => /data-testid="cp-fasted-count">([^<]*)</.exec(render(lang, h(CalendarInk as never, null, h(CalendarPremium as never, { v }))))?.[1]
+      expect(said(), lang).toBeUndefined()
+      localStorage.setItem(MY_FASTS_KEY, JSON.stringify({ fasted: v.month.slice(2, 5).map((d) => dayKey(ymdOfDate(d.date))), made: [], owed: 0 }))
+      expect(flat(decode(said() ?? '')), lang).toBe(line(3))
+      localStorage.removeItem(MY_FASTS_KEY)
+    }
+  })
+  // item 17: under «٨» a hollow circle read as «٨٥», a dot as a zero
+  it('a day’s fasting in three shapes that are no digit, the key’s the very same: a gold star, a dash, a cross; no circle, no dot', () => {
+    const css = rules(read('web/src/theme/calendar/calendar-ink.css'))
+    const of = (sel: string) => Object.fromEntries(css.filter((r) => r.sel.split(', ').includes(sel)).flatMap((r) => r.decl))
+    const star = of('.cl-mk.is-rec')
+    expect([star.width, star.height, star.background]).toEqual(['6px', '6px', 'var(--gold)'])
+    expect(star['clip-path'].match(/%\s[\d.]+%/g)).toHaveLength(16)
+    const dash = of('.cl-mk.is-one')
+    expect([dash.width, dash.height]).toEqual(['8px', '1.6px'])
+    const bars = [of('.cl-mk.is-not::before'), of('.cl-mk.is-not::after')]
+    expect(bars.map((b) => b.transform)).toEqual(['rotate(45deg)', 'rotate(-45deg)'])
+    for (const s of ['.cl-mk', '.cl-mk.is-rec', '.cl-mk.is-one', '.cl-mk.is-not', '.cl .cl-lead .dt-cal-dot', '.cl .cl-lead .dt-cal-mark.is-not', '.cl .cl-lead .dt-cal-mark.is-single']) expect(of(s)['border-radius'] ?? '0', s).not.toBe('50%')
+    // the key names the three by the same shapes its days have
+    const html = render('ar', h(CalendarInk as never, null, h(CalendarPremium as never, { v: at('2027-02-20T13:05:00+03:00') })))
+    const key = /<div class="cl-key">([\s\S]*?)<\/div>/.exec(html)![1]
+    expect([...key.matchAll(/<i class="cl-mk is-(\w+)" aria-hidden="true"><\/i>([^<]+)/g)].map((m) => m[1])).toEqual(['rec', 'not', 'one'])
+  })
   it('a phone with no Umm al-Qura calendar: the page says so, in the screen’s own words', () => {
     for (const lang of ['ar', 'en', 'ur'] as const) expect(says(render(lang, h(CalendarInk as never))).text).toContain(flat(TODAY[lang].noUmmAlQura))
   })
@@ -497,8 +579,7 @@ describe('1–2. nothing missing, nothing new: the qibla', () => {
         root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
         localStorage.clear()
         if (o.place !== null) localStorage.setItem('muslim.place.v1', JSON.stringify(RIYADH))
-        // (council rule 2: «·» between two Arabic numbers is «،» in «حبر»)
-        const was = render(lang, h(QiblaPremium as never)).replace(/([٠-٩۰-۹]) · (?=[٠-٩۰-۹])/g, '$1، ')
+        const was = render(lang, h(QiblaPremium as never))
         const now = render(lang, h(QiblaInk as never, null, h(QiblaPremium as never)))
         expect(says(was).runs.length, lang).toBeGreaterThan(6)
         for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
@@ -556,6 +637,27 @@ describe('3. «قوس اليوم»', () => {
       expect(a.x + b.x).toBeCloseTo(342, 6)
       expect(a.y).toBeCloseTo(b.y, 9)
     }
+  })
+  // the council of 24 Dec 2026, item 5: the line ran through the open side of the crescent
+  it('by night the line ends 17 from the crescent’s middle, on both sides of it, wherever it stands', () => {
+    expect(MOON_GAP).toBe(17)
+    for (const rtl of [true, false])
+      for (let k = 0; k <= 100; k++) {
+        const now = k / 100
+        const c = arcPoint(now, rtl)
+        const off = (f: number) => Math.hypot(arcPoint(f, rtl).x - c.x, arcPoint(f, rtl).y - c.y)
+        const { gone, rest } = arcRound(now, MOON_GAP, rtl)
+        // a piece is left out only where the arc's own end is nearer than that
+        expect(gone === null, `${k} gone`).toBe(off(0) < MOON_GAP - 0.01)
+        expect(rest === null, `${k} rest`).toBe(off(1) < MOON_GAP - 0.01)
+        for (const p of [gone, rest]) {
+          if (!p) continue
+          expect(Math.min(off(p[0]), off(p[1])), `${k}`).toBeGreaterThanOrEqual(MOON_GAP - 0.01)
+          expect(Math.min(off(p[0]), off(p[1])), `${k}`).toBeLessThan(MOON_GAP + 0.6)
+        }
+      }
+    // by day the Sun covers its own line
+    expect(arcRound(0.4, 0, true)).toEqual({ gone: [0, 0.4], rest: [0.4, 1] })
   })
   it('the next prayer’s name: over its mark, under it only where the mark is high, never on the Sun', () => {
     expect(labelAt(0.8, 0.66, true).under).toBe(false)
@@ -618,6 +720,49 @@ describe('5. the style sheets', () => {
           }
         }
   })
+  // the council of 24 Dec 2026, item 7: a control's edge was 1.3 to 1 (WCAG 1.4.11 asks 3)
+  it('the eight-pointed star is two squares, one turned on the other: every point a right angle, large, filled and small, and no hole in it', () => {
+    // (the council of 24 Dec 2026, second list, item 4: sharp-pointed and pierced, the small one was read as the settings' cog)
+    for (const p of [{ size: 52 }, { size: 52, now: true }, {}]) {
+      const html = renderToStaticMarkup(h(OrnamentStar as never, p as never))
+      expect(html).not.toContain('<circle')
+      const at = /<path d="M([^"]+)Z"/.exec(html)![1].split('L').map((x) => x.split(' ').map(Number))
+      expect(at).toHaveLength(16)
+      for (let i = 0; i < 16; i += 2) {
+        const [a, b, c] = [at[(i + 15) % 16], at[i], at[(i + 1) % 16]]
+        const [u, v] = [Math.atan2(a[1] - b[1], a[0] - b[0]), Math.atan2(c[1] - b[1], c[0] - b[0])]
+        const turn = Math.abs(((((u - v) * 180) / Math.PI + 540) % 360) - 180)
+        expect(turn, `point ${i / 2}`).toBeGreaterThan(89.7)
+        expect(turn, `point ${i / 2}`).toBeLessThan(90.3)
+      }
+    }
+  })
+  it('every ring round a control is drawn in --edge; the hairline rings that stay are round what is not pressed', () => {
+    // (the chosen part of a split switch has no ring of its own inside its field's edge: the second list, item 7; the days still to
+    // come in «المسلم الجديد» are in --edge too, its item 9)
+    const still = ['.mo-say-ic', '.v2-tip', '.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
+    const all = [...new Set([...SHEETS, 'web/src/theme/ink-components.css', ...['ward/ward', 'goals/goals', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)])]
+    const bad: string[] = []
+    for (const f of all)
+      for (const { sel, decl } of rules(read(f)))
+        for (const [, v] of decl) if (/inset 0 0 0 1px var\(--hair\)|^1px solid var\(--hair\)$/.test(v) && !decl.some(([k]) => /^border-(top|bottom|block|inline)/.test(k)) && !still.some((x) => sel.includes(x))) bad.push(`${f} ${sel}`)
+    expect(bad).toEqual([])
+  })
+  it('what is off is in the quiet grey alone: the switches and the bell; what is on, and every other edge, is not (the second list, item 6)', () => {
+    const off = [...SHEETS, 'web/src/theme/ink-components.css', ...['goals/goals', 'ward/ward', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)]
+    const uses = [...new Set(off)].flatMap((f) => rules(read(f)).filter(({ decl }) => decl.some(([, v]) => v.includes('var(--off)'))).map(({ sel }) => sel.replace(":root[data-style='ink']:not([data-ink-home]) ", '')))
+    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.ik-page.aq .aq-reply .ak-sw::before', '.switch::before', '.ti-bell'])
+  })
+  // item 11: one time stood four times on the times' screen; the last line keeps its first words, a sentence in every language
+  it('«وقت الظهر قائم» is what stands before the dash, in every language, with the prayer and no time', () => {
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const parts = PRAYER_NOW[lang].currentLine.split(' — ')
+      expect(parts.length, lang).toBe(2)
+      expect(parts[0], lang).toContain('{p}')
+      expect(parts[0], lang).not.toMatch(/\{[tr]\}/)
+      expect(parts[1], lang).toContain('{t}')
+    }
+  })
   it('no colour but the root’s names, the white of the filled star, the breath of gold under the words to say, and the books’ cloth', () => {
     const found = new Set<string>()
     for (const f of SHEETS)
@@ -625,9 +770,7 @@ describe('5. the style sheets', () => {
         for (const [k, v] of decl) if (!/mask/.test(k)) for (const c of v.match(/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)/gi) ?? []) found.add(c)
     // library/ink/addendum.md 1, 4: the five cloths, their gold, the title's, the ribbon, and the light at the hinge
     const cloth = ['#24365a', '#5e2629', '#2c4537', '#6e4527', '#202429', '#c9a86a', '#e2c68b', '#9e3a30', 'rgba(255, 255, 255, 0.06)']
-    // spec/council INK-FIXES 7: a button's line, 3 to 1 on the page by day and by night
-    const lines = ['#857b68', '#6b7690']
-    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth, ...lines].sort())
+    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth].sort())
   })
   it('Markazi’s faces hold no Latin letter: the Arabic files’ «A» is never drawn', () => {
     const css = read('web/src/theme/fonts/markazi.css').replace(/\/\*[\s\S]*?\*\//g, '')

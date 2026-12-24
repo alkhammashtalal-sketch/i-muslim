@@ -3,6 +3,7 @@
 import type { InkAxes } from '../../v2/ink-centre'
 
 export const NM_FRAMES: Record<string, InkAxes> = {
-  '.ni-md': 'both',
+  // (a step's number centres itself: kit/num.tsx)
+  '.ni-st.is-open .ni-md': 'both',
   'input.ni-time': 'y',
 }

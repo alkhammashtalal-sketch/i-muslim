@@ -3,6 +3,7 @@ import { MushafFrame } from '../components/Ornaments'
 import { useI18n } from '../i18n'
 import { displayRef } from '../quran/format'
 import { MeaningBlock } from '../quran/Meaning'
+import { ReplyAyah } from '../v2/answer/ReplyAyah'
 import './trust.css'
 
 /**
@@ -29,9 +30,13 @@ export function DisputedQuotes({ quotes }: { quotes: Quote[] }) {
         <section key={q.id} className="section" aria-label={q.ref}>
           {q.kind === 'ayah' || q.kind === 'hadith' ? (
             <MushafFrame>
-              <p className="sacred" lang="ar" dir="rtl">
-                {q.text}
-              </p>
+              {import.meta.env.VITE_THEME_INK === 'on' && q.kind === 'ayah' ? (
+                <ReplyAyah id={q.id} text={q.text} />
+              ) : (
+                <p className="sacred" lang="ar" dir="rtl">
+                  {q.text}
+                </p>
+              )}
             </MushafFrame>
           ) : (
             <div className="segment-box">

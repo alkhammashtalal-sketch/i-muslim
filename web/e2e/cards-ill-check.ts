@@ -130,9 +130,9 @@ export async function illCheck(arg: IllArg): Promise<IllResult> {
   const amissOf = (p: { kind: string; pieces?: { block: any; text: string; last: boolean; parts: number }[] }, log: Log[], style: string) => {
     if (p.kind !== 'body' || !p.pieces) return []
     const out: string[] = []
-    // a source or a by-line set on lines of their own at its stars (add-on 0072-add180, «the by-line and the source on
-    // lines of their own»; draw.ts heroPlan): the words compared, the star between two parts being the line's end
-    const words = (t: string) => flat(t.replace(/\s*✦\s*/g, ' '))
+    // a source set on lines of its own, one for each of its parts (add-on 0072-add180, «the by-line and the source on lines
+    // of their own»; model.ts Block `lines`, draw.ts heroPlan): the words compared, what parts them being the line's end
+    const words = (t: string) => flat(t.replace(/\s*[✦·،]\s*/g, ' '))
     const all = words(log.map((e) => e.text).join(' '))
     const need = (what: string, t: string | undefined) => {
       if (t && t.trim() && !all.includes(words(t))) out.push(`${what} «${flat(t).slice(0, 40)}» not on the card`)

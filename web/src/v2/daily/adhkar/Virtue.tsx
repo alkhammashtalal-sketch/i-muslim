@@ -21,6 +21,7 @@ import type { AdhkarItem, AdhkarPart } from './adhkar-model'
 export type TimeKey = AdhkarPart | 'sleep' | 'waking'
 import { VIRTUE_TEXT } from './strings-virtue'
 import './virtue.css'
+import { countSepOf } from '../../../i18n/digits'
 
 type Words = { id: string; words: string[]; grade: string; attribution: string; url: string; version?: string | null }
 export type Virtue = {
@@ -162,16 +163,16 @@ function Quote({ w, n, grade, attribution, url, version }: { w: string[]; n: str
             Version 1.7.0», never a separator carried to the far end of the Arabic run (fix verification, 10 Dec 2026) */}
         {grade && (
           <>
-            {' · '}
+            {countSepOf(lang)}
             <bdi lang="ar" dir="rtl">
               {grade}
-              {attribution ? ` · ${attribution}` : ''}
+              {attribution ? `${countSepOf(lang)}${attribution}` : ''}
             </bdi>
           </>
         )}
         {version && (
           <>
-            {' · '}
+            {countSepOf(lang)}
             <span className="ver">{versionText(version, lang)}</span>
           </>
         )}
@@ -261,7 +262,7 @@ export function TimesPanel({ part, notes }: { part: TimeKey; notes: NotesFile | 
               </a>
               {x.version && (
                 <>
-                  {' · '}
+                  {countSepOf(lang)}
                   <span className="ver">{versionText(x.version, lang)}</span>
                 </>
               )}

@@ -1566,7 +1566,7 @@
   "askThis": "கேளுங்கள்: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "அறிவைப் பகிர்",
+  "make": "அட்டையாகப் பகிர்",
   "sheetTitle": "அறிவைப் பகிர்",
   "sheetSub": "பரப்பு",
   "sections": "பகுதிகள்",
@@ -3774,7 +3774,8 @@
   "credit": "«மை» பாணியின் தலைப்புகளும் வாசிப்பு உரையும் Markazi Text எழுத்துருவில், SIL Open Font License-இன் கீழ்.",
   "licence": "உரிம உரை",
   "searchStyle": "பாணி, தீம், வடிவமைப்பு, தோற்றம்",
-  "searchAppearance": "தோற்றம், இருள், ஒளி, இரவு, பகல்"
+  "searchAppearance": "தோற்றம், இருள், ஒளி, இரவு, பகல்",
+  "tapDone": "சொல்லி முடித்ததும் “{done}” என்பதைத் தட்டுங்கள்."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "உங்கள் சமீபத்திய கேள்விகள்",

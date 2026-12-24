@@ -7,7 +7,7 @@ import { ImageShareSheet } from '../../reading/ShareSheet'
 import { storeMark } from '../../reading/store-mark'
 import { drawSalafImage, type Look, type Shape } from '../../reading/share-image'
 import { langMeta, useI18n } from '../../../i18n'
-import { arabicIndicIn, quoteNote, sepOf } from '../arabic-marks'
+import { arabicIndicIn, joinOf, quoteNote } from '../arabic-marks'
 import { useHijriOffset } from '../hijri-offset'
 import { riyadhHijri } from '../names/NameShare'
 import { salafAttribution, salafParts, salafSource, type SalafCard } from './salaf-model'
@@ -26,8 +26,8 @@ export function SalafShareSheet({ open, onClose, card, day }: { open: boolean; o
         title: SALAF_TITLE,
         parts: salafParts(card),
         attribution: salafAttribution(card),
-        // The image is Arabic: its reference in Arabic-Indic digits and «✦» between its parts (add-on 0072-add23 §4.4–§4.5).
-        sourceLine: `${arabicIndicIn(salafSource(card))}${sepOf('ar')}${SHAMELA}`,
+        // The image is Arabic: its reference in Arabic-Indic digits, its parts apart by the app's rule (add-on 0072-add23 §4.4–§4.5).
+        sourceLine: joinOf(arabicIndicIn(salafSource(card)), SHAMELA),
         // Outside Arabic, «النص بالعربية» above the saying, which stays Arabic (§4.7).
         quoteNote: note ? { text: note, rtl: langMeta(lang).dir === 'rtl' } : null,
         hijri: day ? riyadhHijri(day, offset) : '',
@@ -44,7 +44,7 @@ export function SalafShareSheet({ open, onClose, card, day }: { open: boolean; o
       onClose={onClose}
       title="شارك القول صورة"
       alt={`صورة قول ${card.sayer} مع مصدره`}
-      label={`${SALAF_TITLE}${sepOf('ar')}${salafAttribution(card)}`}
+      label={joinOf(SALAF_TITLE, salafAttribution(card))}
       fileBase={`muslim-salaf-${card.n}`}
       draw={draw}
       testId="salaf-share-image"

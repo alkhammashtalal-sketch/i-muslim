@@ -38,7 +38,8 @@ import { MY_MINUTES_MAX, MY_PRAYERS, loadPrayerChoices, resolvePrayer, savePraye
 import { TODAY } from './strings-today'
 import { PRAYER_NOW } from './strings-prayer-now'
 import { SUNAN_FRIDAY_SOURCES, SUNAN_SOURCES, isFridayYmd, sunanHadithTitle, sunanLine, sunanRowName } from './sunan'
-import { sepOf } from './arabic-marks'
+import { joinOf } from './arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { HOME } from '../home/strings'
 import { hadithPath, navigate } from '../../quran/route'
@@ -344,7 +345,8 @@ export function PrayerTimes() {
         <span className="dt-date">
           {hijri && (
             <>
-              <bdi>{hijri}</bdi> ·{' '}
+              <bdi>{hijri}</bdi>
+              {countSepOf(lang)}
             </>
           )}
           <bdi>{greg}</bdi>
@@ -597,7 +599,8 @@ export function SunanLineView({ prayer, friday }: { prayer: string; friday: bool
 /** Where the sunnahs' counts come from (docs/SUNAN.md): the three hadiths, each opening its page in the app, and Ibn
  *  Baz's fatwa 1432 on its site. Each hadith by its HadeethEnc title (the interface's language where our data has it,
  *  else the Arabic one), with its attribution and grade in HadeethEnc's own words; the fatwa by its number and series,
- *  not its title (sunan.ts SUNAN_SOURCES). The separators by the app's rule: «✦» in an Arabic line (arabic-marks.ts). */
+ *  not its title (sunan.ts SUNAN_SOURCES). «السنن الرواتب، الأحاديث والفتوى»: the comma of the two of the row above it, in the
+ *  languages of the Arabic letter (the council of 24 December 2026, second list, item 20). */
 export function SunanSources() {
   const { lang } = useI18n()
   const s = TODAY[lang]
@@ -606,13 +609,13 @@ export function SunanSources() {
   const { hadiths, fatwa } = SUNAN_SOURCES
   return (
     <>
-      <button type="button" className="dt-source dt-sunan-source" onClick={() => setOpen(true)} aria-label={fill(s.aboutSource, { name: `${su.title}${sepOf(lang)}${su.sources}` })} data-testid="sunan-source">
+      <button type="button" className="dt-source dt-sunan-source" onClick={() => setOpen(true)} aria-label={fill(s.aboutSource, { name: `${su.title}${countSepOf(lang)}${su.sources}` })} data-testid="sunan-source">
         <span className="dt-source-ic">
           <IcBook size={15} />
         </span>
         <span className="dt-source-text">
           <b>{su.title}</b>
-          {sepOf(lang)}
+          {countSepOf(lang)}
           {su.sources}
         </span>
         <IcChevron />
@@ -627,9 +630,7 @@ export function SunanSources() {
                   {title.text}
                 </span>
                 <span className="dt-row-sub" lang="ar" dir="rtl">
-                  {h.attribution}
-                  {sepOf('ar')}
-                  {h.grade}
+                  {joinOf(h.attribution, h.grade)}
                 </span>
                 <a
                   className="dt-btn"
@@ -672,9 +673,7 @@ export function SunanSources() {
                   </p>
                 )}
                 <span className="dt-row-sub" lang="ar" dir="rtl">
-                  {h.attribution}
-                  {sepOf('ar')}
-                  {h.grade}
+                  {joinOf(h.attribution, h.grade)}
                 </span>
                 <a
                   className="dt-btn"

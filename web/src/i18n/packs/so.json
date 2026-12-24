@@ -1605,7 +1605,7 @@
   "askThis": "Weydii: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "La wadaag aqoonta",
+  "make": "La wadaag kaar ahaan",
   "sheetTitle": "La wadaag aqoonta",
   "sheetSub": "Faafi",
   "sections": "Qaybaha",
@@ -3813,7 +3813,8 @@
   "credit": "Qaabka Khadku wuxuu cinwaannada iyo qoraalka akhriska ku qoraa Markazi Text, hoos yimaada SIL Open Font License.",
   "licence": "Qoraalka shatiga",
   "searchStyle": "qaab, mawduuc, naqshad, muuqaal",
-  "searchAppearance": "muuqaal, mugdi, iftiin, habeen, maalin"
+  "searchAppearance": "muuqaal, mugdi, iftiin, habeen, maalin",
+  "tapDone": "Taabo “{done}” kadib markaad tidhaahdo."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Su’aalahaagii ugu dambeeyay",

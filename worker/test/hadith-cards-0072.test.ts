@@ -78,14 +78,14 @@ describe('hadithDeck: HadeethEnc’s fields, each as stored', () => {
     expect(h.text).toBe(AR.text)
     expect(h.big).toBe(true)
     // The grade and the takhrij exactly as stored, nothing added to them.
-    expect(h.by).toBe(`${AR.grade} ✦ ${AR.attribution}`)
+    expect(h.by).toBe(`${AR.grade} · ${AR.attribution}`)
     expect(d.sections[0].blocks).toHaveLength(1)
     expect(quotes(d.sections[1].blocks)[0].text).toBe(AR.explanation)
     // The benefits as stored, one paragraph each, none numbered: the paragraphs are the stored benefits.
     const b = quotes(d.sections[2].blocks)[0]
     expect(b.text.split('\n')).toEqual(AR.hints)
     // HadeethEnc named with its version on every text (its terms).
-    for (const s of d.sections) for (const q of quotes(s.blocks)) expect(q.source).toBe('موسوعة الأحاديث النبوية المترجمة ✦ الإصدار 1.7.0')
+    for (const s of d.sections) for (const q of quotes(s.blocks)) expect(q.source).toBe('موسوعة الأحاديث النبوية المترجمة · الإصدار 1.7.0')
     expect(d.title).toBe(AR.title)
     expect(d.kicker).toBe(HADITH_UI.ar.sourceName)
     expect(d.tone).toBe('hadith')
@@ -99,7 +99,7 @@ describe('hadithDeck: HadeethEnc’s fields, each as stored', () => {
     const [ar, en] = quotes(d.sections[0].blocks)
     expect(ar.text).toBe(AR.text)
     expect(ar.lang).toBe('ar')
-    expect(ar.by).toBe(`${AR.grade} ✦ ${AR.attribution}`)
+    expect(ar.by).toBe(`${AR.grade} · ${AR.attribution}`)
     expect(en.text).toBe(EN.text)
     expect(en.lang).toBe('en')
     expect(en.dir).toBe('ltr')

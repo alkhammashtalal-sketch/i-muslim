@@ -944,7 +944,8 @@ export default function App() {
           )}
           {showNav && (
             <nav className={`v2-nav${barHidden ? ' is-hidden' : ''}`} aria-label={t.navLabel} ref={navRef}>
-              <a href="/" aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())} data-testid="nav-ask">
+              {/* lit where the reader is and nowhere else: a page of «اليوم» lights none of the three (the council of 24 Dec 2026, item 4) */}
+              <a href="/" aria-current={view === 'chat' && route.view === 'chat' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())} data-testid="nav-ask">
                 <IconChat />
                 {t.navAsk}
               </a>

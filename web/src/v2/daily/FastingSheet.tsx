@@ -13,7 +13,7 @@ import { hadithsOf, type FastDay, type FastReason } from './fasting-model'
 import { FAST } from './strings-fasting'
 import { TODAY } from './strings-today'
 import './today.css'
-import { sepOf } from './arabic-marks'
+import { joinOf } from './arabic-marks'
 import { lineBeside, type Method2File } from '../method2/m2-model'
 import { useMethod2 } from '../method2/m2-load'
 import { M2Mark } from '../method2/M2Mark'
@@ -31,7 +31,7 @@ export function BesideLine({ ar, m2, lang }: { ar: { grade: string; attribution:
   if (!b) return null
   return (
     <p className="dt-fast-meta m2-line" lang={lang} dir={contentDir(lang)} data-machine="" data-testid="fast-m2">
-      {[b.grade, b.attribution].filter(Boolean).join(sepOf(lang))}
+      {joinOf(b.grade, b.attribution)}
       <M2Mark />
     </p>
   )

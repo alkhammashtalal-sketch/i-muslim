@@ -21,10 +21,11 @@
 // app's bands; «حجم الخط في الكروت» (the body 52, 60 or 68 px) and Urdu in Nastaliq or the kit's naskh; the seven drawn
 // from the art with their cover and closing card the art's own composition, and their text cards the cover's own shape
 // grown, the ornament a band round it at its own scale (add-on 0072-add171, ./templates.ts).
-import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, layoutDeck, numberIn, SIZES, type Block, type CardOpts, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
+import { BODY_PX, byLine, continues, cornerOf, DEFAULT_OPTS, digitsOf, isStory, layoutDeck, numberIn, POST_LIMIT, SIZES, type Block, type CardOpts, type Deck, type Measure, type Page, type Piece, type Section, type Shape, type Style, type Tone } from './model'
 import { faceUp, floorPx, inWell, leastPx, minPx, SAFE, WELL_MARGIN, type TextRole, type Well } from './legible'
 import { cardsStrings } from './strings'
 import { PLAY_STORE_NAME } from '../../native/share-text'
+import { packGeneration } from '../../i18n/pack-core'
 import { ALL_LANGS } from '../../../../shared/langs'
 import { drawStoreQr, qrCount } from './qr'
 import { ILL_GOLD, ILL_INK, ILL_SHADOW, illSizes, illShape, isIlluminated, katibehFor, type IllShape, type Slot } from './illuminated'
@@ -44,7 +45,7 @@ import reemKufiUrl from './fonts/ReemKufi-Regular.ttf?url'
 import bouazziUrl from './fonts/BouazziMaghribi-Regular.ttf?url'
 // The five of r7 register their drawings and sizes (./designs-r7.ts).
 import { BOUAZZI, MP, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
-import { sepOf } from '../daily/arabic-marks'
+import { joinOf } from '../daily/arabic-marks'
 /** For the review's measures (e2e/cards-ill-check.ts): the designs' frames as this module sees them. */
 export { illShape } from './illuminated'
 export { textShape } from './templates'
@@ -116,6 +117,8 @@ type Spec = {
   center: boolean
   /** The heading drawn in the text's flow, over it (A), or in the card's head (B, C). */
   headInFlow: boolean
+  /** The section's heading where one line of the head does not hold it (headed): its lines, and the box under it lower. */
+  headLines?: HeadLines
   big: number
   bigLh: number
   bigQuote: number
@@ -371,22 +374,25 @@ const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
 
 /** A separator between the parts of a source line never ends a line: it goes down with the word after it; and a
  *  version («1.7.0») never starts one: it stays with the word before it (decision 75: «موسوعة الأحاديث النبوية المترجمة
- *  ✦» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
+ *  ·» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
 const SEPARATOR = /^[✦·•|]$/
 const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
 /** The words of a store's name never part («App Store», and the Play Store by its name in each language, «بلاي ستور»,
  *  «Play Store», «Gedung Play»…, share-text.ts PLAY_STORE_NAME, add-on 0072-add179 §3: each word goes with the one
- *  before it; the review of decision 75: «✦ App» kept together left «Store» alone on the closing card's next line). */
+ *  before it; the review of decision 75: «· App» kept together left «Store» alone on the closing card's next line). */
 const PAIRS: [RegExp, RegExp][] = [[/^App$/, /^Store\b/]]
-/** Each two words that follow one another in a language's name of the Play Store (read when a text is wrapped: a pack
- *  loaded since gives its own). */
+/** Each two words that follow one another in a language's name of the Play Store (read when a text is wrapped, and again
+ *  once a pack is loaded, which gives its own). */
+let playKept: { gen: number; pairs: [string, string][] } | null = null
 const playPairs = (): [string, string][] => {
+  if (playKept?.gen === packGeneration()) return playKept.pairs
   const out = new Map<string, [string, string]>()
   for (const code of ALL_LANGS) {
     const ws = PLAY_STORE_NAME[code].split(/\s+/)
     for (let i = 0; i + 1 < ws.length; i++) out.set(`${ws[i]} ${ws[i + 1]}`, [ws[i], ws[i + 1]])
   }
-  return [...out.values()]
+  playKept = { gen: packGeneration(), pairs: [...out.values()] }
+  return playKept.pairs
 }
 const storePair = (last: string, w: string, play: [string, string][]) => PAIRS.some(([a, b]) => a.test(last) && b.test(w)) || play.some(([a, b]) => a === last && w.startsWith(b))
 
@@ -783,7 +789,7 @@ function rowsOf(ctx: CanvasRenderingContext2D, deck: Deck, p: Piece, d: Spec, s:
     if (g) add('lines', g.text, `400 ${ap}px '${g.family}'`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     else add('lines', `${p.text.trim()}${p.last ? ayahEnd(b.num) : ''}`, `400 ${ap}px ${HAFS}`, ap * d.bigLh, 'rtl', c.big, first, { cling: true })
     // a cut ayah's part beside its place (cut after its waqf marks, ./model.ts spansOf)
-    const place = p.parts > 1 ? `${b.ref}${sepOf(deck.lang)}${partTag(deck.lang, b.ref, p.part, p.parts)}` : b.ref
+    const place = p.parts > 1 ? joinOf(b.ref, partTag(deck.lang, b.ref, p.part, p.parts)) : b.ref
     if (d.style === 'geometry') add('chip', place, line(place, d.ref * 0.93, 'source', true), px(d.ref * 0.93, 'source') + 20 * s, 'rtl', c.ink, 34 * s)
     else add('ref', place, line(place, d.ref, 'source'), refLh, 'rtl', c.ref, d.refGap * s)
     add('source', d.style === 'paper' ? `— ${b.source}` : b.source, line(b.source, d.ref * 0.9, 'source'), px(d.ref * 0.9, 'source') * 1.5, uiDir, c.ref, 6 * s)
@@ -837,9 +843,75 @@ export const LINE_GAP = 10
 const CLASSIC_GAP = 4
 /** The space between two pieces on a card: the design's gap, and the ink the one lets fall and the next lets rise. */
 const pieceGap = (d: Spec, s: number, prev: Row[], next: Row[]) => d.gap * s + (prev.at(-1)?.inkBot ?? 0) + (next[0]?.inkTop ?? 0)
-const headHeight = (d: Spec) => (d.headInFlow ? floorPx('chrome', d.label) * 1.4 + 34 : 0)
+const headHeight = (d: Spec) => (d.headInFlow ? floorPx('chrome', d.label) * 1.4 + 34 + headMore(d) : 0)
 
 const toneOf = (deck: Deck, sectionTone: Tone | undefined) => sectionTone ?? deck.tone
+
+/** A heading of several lines: its lines, their font, the distance between their middles. */
+type HeadLines = { lines: string[]; font: string; lh: number }
+/** The room across the head has for a heading (all-pages-1224 §3: an occasion's line, «When you intend a matter, pray two
+ *  rak‘ahs…», was drawn past both edges of the card): the text's column under the card's number, or beside the number, as
+ *  wide as a post's numbers are. */
+function headRoom(ctx: CanvasRenderingContext2D, d: Spec, lang: string): number {
+  if (d.headInFlow) return d.box.x1 - d.box.x0
+  if (d.look?.head === 'col') return Math.min(d.look.headW?.(frameOf(d, 'body', 'ayah', true), d.lay!.headY + 62) ?? Infinity, d.lay!.x1 - d.lay!.x0 - (d.look.chip ? 80 : 0))
+  const n = digitsOf(lang, POST_LIMIT)
+  const num = d.style === 'paper' || d.look?.numSlash ? `${n} / ${n}` : cornerOf(lang, cardsStrings(lang).of, POST_LIMIT, POST_LIMIT)
+  ctx.font = metaFont(d, num, cpx(32), lang)
+  const beside = widthOf(ctx, num) + 40
+  if (d.look) return d.lay!.x1 - d.lay!.x0 - beside
+  if (d.style === 'paper') return d.W - 192 - beside
+  return d.W - d.band - 60 - Math.max(90, d.safe.side + 10) - beside
+}
+/** The design for a section whose heading one line of its head does not hold: the heading on two lines, its words spread
+ *  over them, smaller down to the labels' least where that keeps it to two; on more only where no size does; never cut
+ *  at the card's edge. The text begins lower by the lines added, in the measures and on the card alike. Every other
+ *  heading, and the seven designs drawn from the art, which write it in the text's flow (rowsIll): as they were. */
+function headed(d: Spec, deck: Deck, heading: string): Spec {
+  if (d.ill || !heading.trim()) return d
+  const ctx = measureCtx()
+  const from = d.headInFlow ? cpx(d.label) : cpx(34)
+  const room = headRoom(ctx, d, deck.lang)
+  const at = (px: number) => {
+    const font = metaFont(d, heading, px, deck.lang)
+    ctx.font = font
+    ctx.direction = deck.dir
+    return { font, one: widthOf(ctx, heading) <= room, lines: balancedWrap(ctx, heading, room) }
+  }
+  let got = at(from)
+  if (got.one) return d
+  for (let px = from - 1; got.lines.length > 2 && px >= CHROME; px--) {
+    const x = at(px)
+    if (x.lines.length < got.lines.length) got = x
+  }
+  const align: Align = d.headInFlow || d.look?.head === 'col' ? 'center' : deck.dir === 'rtl' ? 'right' : 'left'
+  const lh = clearLh(got.font, got.lines, pxIn(got.font) * Math.max(1.35, faceLh(got.font)), align)
+  const more = (got.lines.length - 1) * lh
+  const headLines = { lines: got.lines, font: got.font, lh }
+  // in the text's flow the head itself is taller (headHeight); in the card's head the text's box begins lower
+  return d.headInFlow ? { ...d, headLines } : { ...d, headLines, box: { ...d.box, top: d.box.top + more }, ...(d.lay ? { lay: { ...d.lay, headMore: more } } : {}) }
+}
+/** What a heading of several lines adds under its first. */
+const headMore = (d: Spec) => (d.headLines ? (d.headLines.lines.length - 1) * d.headLines.lh : 0)
+/** The heading in the text's flow («المخطوطة»), over the text from `y`. */
+function flowHead(ctx: CanvasRenderingContext2D, d: Spec, deck: Deck, heading: string, y: number) {
+  const h = d.headLines
+  const font = h?.font ?? metaFont(d, heading, cpx(d.label), deck.lang)
+  textLines(ctx, h?.lines ?? [heading], d.W / 2, y + cpx(d.label) * 0.7, h?.lh ?? 0, font, '#e8c97c', 'center', deck.dir)
+}
+/** For the checks: a heading as a design writes it at a size (its lines, or the one), the room across it has. */
+export function headOf(deck: Deck, heading: string, shape: Shape, style: Style, opt: CardOpts = DEFAULT_OPTS): { lines: string[]; widths: number[]; room: number; px: number; more: number } | null {
+  const d0 = spec(style, shape, opt)
+  if (d0.ill || !heading.trim()) return null
+  const d = headed(d0, deck, heading)
+  const ctx = measureCtx()
+  const font = d.headLines?.font ?? metaFont(d0, heading, d0.headInFlow ? cpx(d0.label) : cpx(34), deck.lang)
+  const lines = d.headLines?.lines ?? [heading]
+  const room = headRoom(ctx, d0, deck.lang)
+  ctx.font = font
+  ctx.direction = deck.dir
+  return { lines, widths: lines.map((l) => widthOf(ctx, l)), room, px: pxIn(font), more: headMore(d) }
+}
 
 /** The canvas the measures are taken on. */
 let scratch: CanvasRenderingContext2D | null = null
@@ -889,8 +961,21 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     return v
   }
   const keyOf = (text: string, first: boolean, section: Section) => `${first ? 1 : 0}|${section.tone ?? ''}|${section.heading}|${text}`
+  // a section whose heading takes more than a line of the head: its texts in the room under it (headed)
+  const heads = new Map<string, { d: Spec; dp: Spec | null }>()
+  const of = (section: Section) => {
+    let got = heads.get(section.heading)
+    if (!got) {
+      const h = headed(d, deck, section.heading)
+      heads.set(section.heading, (got = { d: h, dp: dp && (h === d ? dp : plainOf(h)) }))
+    }
+    return got
+  }
+  const roomIn = (x: Spec) => x.box.bottom - x.box.top - headHeight(x)
+  const roomOf = (section: Section) => roomIn(of(section).d)
   const m: Measure = {
-    room: d.box.bottom - d.box.top - headHeight(d),
+    room: roomIn(d),
+    roomOf,
     gap: d.gap,
     // every design cuts a long ayah after its waqf marks only (add-on 0072-add114: the three first too)
     splitAyah: true,
@@ -906,19 +991,20 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
       LAST_RESORT.some((st) => {
         if (st === style) return false
         const x = measureFor(deck, shape, st, opt)
-        return x.piece(block, text, true, section) <= x.room || (x.fitsWhole ?? x.fits)(block, text, true, section)
+        return x.piece(block, text, true, section) <= (x.roomOf?.(section) ?? x.room) || (x.fitsWhole ?? x.fits)(block, text, true, section)
       }),
     // and the last resorts themselves hold every text (add-on 0072-add158 §2.3): cut where another holds it whole
     lastResort: LAST_RESORT.includes(style),
     piece: (block, text, first, section) =>
       once(heights, block, keyOf(text, first, section), () => {
+        const { d, dp } = of(section)
         const h = (dd: Spec) => {
           const rows = rowsOf(ctx, deck, pieceOf(block, text, first), dd, 1, section.heading, toneOf(deck, section.tone))
           const [top, bot] = inkOver([rows])
           return rowsHeight(rows) + top + bot
         }
         const at64 = dp ? Math.min(h(d), h(dp)) : h(d)
-        if (block.kind !== 'ayah' || at64 <= m.room || m.fits(block, text, first, section)) return at64
+        if (block.kind !== 'ayah' || at64 <= roomOf(section) || m.fits(block, text, first, section)) return at64
         return Math.min(at64, h(low(d)), ...(dp ? [h(low(dp))] : []))
       }),
     // Drawn smaller, as drawPage would, down to the design's scale floor (every text at its least size there, add-on
@@ -926,11 +1012,12 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     // leaf's specks), else as scaleFor finds (add-on 0072-add134: one measure, not twenty, for a text that fits drawn smaller).
     fits: (block, text, first, section) =>
       once(fitting, block, keyOf(text, first, section), () => {
+        const { d, dp } = of(section)
         const piece = pieceOf(block, text, first)
         const tone = toneOf(deck, section.tone)
         const fitsIn = (dd: Spec) => {
           const rows = [rowsOf(ctx, deck, piece, dd, smallestOf(dd), section.heading, tone, true)]
-          if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
+          if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= roomIn(d)) return true
           return scaleFor(ctx, deck, [piece], dd, section.heading, tone).fits
         }
         const at64 = fitsIn(d) || (!!dp && fitsIn(dp))
@@ -942,11 +1029,12 @@ export function measureFor(deck: Deck, shape: Shape, style: Style = 'manuscript'
     fitsWhole: (block, text, first, section) => {
       if (block.kind !== 'ayah' || !dp) return m.fits(block, text, first, section)
       return once(fittingWhole, block, keyOf(text, first, section), () => {
+        const { d, dp } = of(section)
         const piece = pieceOf(block, text, first)
         const tone = toneOf(deck, section.tone)
         const fitsIn = (dd: Spec) => {
           const rows = [rowsOf(ctx, deck, piece, dd, smallestOf(dd), section.heading, tone, true)]
-          if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= m.room) return true
+          if (rowsHeight(rows[0]) + inkOver(rows)[0] + inkOver(rows)[1] <= roomIn(d)) return true
           return scaleFor(ctx, deck, [piece], dd, section.heading, tone).fits
         }
         return fitsIn(d) || (!!dp && fitsIn(dp))
@@ -1069,7 +1157,7 @@ function sectionFit(o: Pick<DrawOpts, 'deck' | 'shape' | 'style' | 'pages' | 'op
   if (!m) byForm.set(form, (m = new Map()))
   const got = m.get(p)
   if (got) return got
-  const d0 = spec(o.style, o.shape, opt)
+  const d0 = headed(spec(o.style, o.shape, opt), o.deck, p.section.heading)
   const ctx = measureCtx()
   const tone = toneOf(o.deck, p.section.tone)
   const mine = o.pages.filter((x): x is Extract<Page, { kind: 'body' }> => x.kind === 'body' && x.section === p.section)
@@ -1635,8 +1723,9 @@ function splitsOf(t: string, n: number): string[][] {
  *  measureText's actualBoundingBox*), never by its baseline or its face's line box, across and down; its ink 8% of the
  *  shape's diameter inside its ring (./legible.ts inWell). From `from` px down to its least (`font` floors it there:
  *  the labels' 31 px, larger for a decorative face with small letters), on one line; then on two, again from `from`;
- *  where none fits, at its least on as many lines as the shape's width takes, never cut. */
-function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (px: number) => string, from: number, color: string, dir: 'rtl' | 'ltr', role: string, dry = false, largest = false, two2 = false): { px: number; lines: string[]; fits: boolean } {
+ *  where none fits, at its least on as many lines as the shape's width takes, never cut. `given`: its lines already
+ *  (a heading's of several, headed). */
+function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (px: number) => string, from: number, color: string, dir: 'rtl' | 'ltr', role: string, dry = false, largest = false, two2 = false, given?: HeadLines): { px: number; lines: string[]; fits: boolean } {
   type At = { lines: string[]; xs: number[]; ys: number[]; box: Box }
   const place = (px: number, lines: string[]): At => {
     const f0 = font(px)
@@ -1649,7 +1738,7 @@ function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (p
     // each line under the one before by their ink and LINE_GAP, and never nearer than its face's own least line height
     // (./styles/kit.ts Face.lh)
     const ys = [0]
-    for (let k = 1; k < lines.length; k++) ys.push(ys[k - 1] + Math.max(ms[k - 1].actualBoundingBoxDescent + ms[k].actualBoundingBoxAscent + LINE_GAP, real * Math.max(1.15, faceLh(f0))))
+    for (let k = 1; k < lines.length; k++) ys.push(ys[k - 1] + (given?.lh ?? Math.max(ms[k - 1].actualBoundingBoxDescent + ms[k].actualBoundingBoxAscent + LINE_GAP, real * Math.max(1.15, faceLh(f0)))))
     const top = -ms[0].actualBoundingBoxAscent
     const bottom = ys[ys.length - 1] + ms[ms.length - 1].actualBoundingBoxDescent
     const off = well.cy - (top + bottom) / 2
@@ -1658,7 +1747,7 @@ function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (p
     return { lines, xs, ys: ys.map((y) => y + off), box }
   }
   const least = pxIn(font(0))
-  let got: At | null = null
+  let got: At | null = given ? place(least, given.lines) : null
   let px = Math.max(from, least)
   // `largest`: a title of several words in a shamsa's disc (add-on 0072-add180 §١ 2) on two lines where they are drawn
   // nearly as large as one line or larger (85%), else on one
@@ -1682,7 +1771,7 @@ function wellText(ctx: CanvasRenderingContext2D, t: string, well: Well, font: (p
       px = pick.px
     }
   }
-  for (const n of largest ? [] : [1, 2]) {
+  for (const n of largest || given ? [] : [1, 2]) {
     for (px = Math.max(from, least); !got && px >= least; px -= 2) {
       // the most even cut into n lines at this size (the narrowest widest line)
       let best: At | null = null
@@ -1772,17 +1861,21 @@ function chrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: number, 
     // mockup M2: the heading and the number at 32–34 (they were 26)
     const num = `${digitsOf(lang, at)} / ${digitsOf(lang, n)}`
     const head = closing ? o.appName : heading
-    text(ctx, head, start, d.headY, mf(head, 34), PAPER_GOLD, rtl ? 'right' : 'left', dir)
+    // a heading of several lines (headed): the first on the number's line, the rule under the last
+    const hl = closing ? undefined : d.headLines
+    if (hl) textLines(ctx, hl.lines, start, d.headY, hl.lh, hl.font, PAPER_GOLD, rtl ? 'right' : 'left', dir)
+    else text(ctx, head, start, d.headY, mf(head, 34), PAPER_GOLD, rtl ? 'right' : 'left', dir)
     text(ctx, num, end, d.headY, mf(num, 32), PAPER_GOLD, rtl ? 'left' : 'right', dir)
     ctx.fillStyle = '#b08d3c'
-    ctx.fillRect(96, d.headY + 35, W - 192, 1.5)
+    ctx.fillRect(96, d.headY + 35 + (hl ? headMore(d) : 0), W - 192, 1.5)
     text(ctx, o.appName, W / 2, d.footY, mf(o.appName, SIGN_PX), '#1e3a6b', 'center', dir)
     return
   }
   // «الهندسة» (mockup M3): the heading at the reading side and «٢ من ٦» at the other end of the head, at 32–34 (the
   // number was in the band, at the card's edge, where a story's buttons lie); the band stays, an ornament.
   const num = cornerOf(lang, o.corner, at, n)
-  text(ctx, heading, rtl ? W - d.band - 60 : d.band + 60, d.headY, mf(heading, 34), '#ffffff', rtl ? 'right' : 'left', dir)
+  if (d.headLines) textLines(ctx, d.headLines.lines, rtl ? W - d.band - 60 : d.band + 60, d.headY, d.headLines.lh, d.headLines.font, '#ffffff', rtl ? 'right' : 'left', dir)
+  else text(ctx, heading, rtl ? W - d.band - 60 : d.band + 60, d.headY, mf(heading, 34), '#ffffff', rtl ? 'right' : 'left', dir)
   text(ctx, num, rtl ? Math.max(90, d.safe.side + 10) : W - Math.max(90, d.safe.side + 10), d.headY, mf(num, 32), '#ffffff', rtl ? 'left' : 'right', dir)
   // «مسلم» in the middle of the text's field, beside the band (add-on 0072-add199 §3)
   text(ctx, o.appName, rtl ? (W - d.band) / 2 : (W + d.band) / 2, d.footY, mf(o.appName, SIGN_PX), '#ffffff', 'center', dir)
@@ -1809,10 +1902,10 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
     text(ctx, num, cx, headY, mf(num, 32), P.num, 'center', dir)
     // the heading under the number, their lines apart by both faces' half line (./styles/kit.ts Face.lh)
     const hy = headY + Math.max(62, (faceLh(mf(num, 32)) * pxIn(mf(num, 32)) + faceLh(mf(heading, 34)) * pxIn(mf(heading, 34))) / 2)
-    if (heading && !closing) chipText(ctx, d, heading, cx, hy, mf(heading, 34), P.label, 'center', dir)
+    if (heading && !closing) chipText(ctx, d, heading, cx, hy, mf(heading, 34), P.label, 'center', dir, d.headLines)
   } else {
     const head = closing && look.closeHead ? (o.deck.kicker ?? '') : heading
-    if (head && (!closing || look.closeHead)) chipText(ctx, d, head, rtl ? L.x1 : L.x0, L.headY, mf(head, 34), P.label, rtl ? 'right' : 'left', dir)
+    if (head && (!closing || look.closeHead)) chipText(ctx, d, head, rtl ? L.x1 : L.x0, L.headY, mf(head, 34), P.label, rtl ? 'right' : 'left', dir, d.headLines)
     text(ctx, num, rtl ? L.x0 : L.x1, headY, mf(num, 32), P.num, rtl ? 'left' : 'right', dir)
   }
   // a round's design: «مسلم» alone in the middle of the foot at 44 (add-on 0072-add199 §1, §3)
@@ -1825,25 +1918,29 @@ function lookChrome(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, i: numb
 /** A heading on the look's chip (a lapis cartouche in «النستعليق»), or as a plain line. The chip as large as the
  *  heading's ink and 40 px each side, 14 px over and under it at the least, the heading centred in it by its ink
  *  (add-on 0072-add170 §١: by the face's line box, a Nastaliq heading rose out of its cartouche's middle). */
-function chipText(ctx: CanvasRenderingContext2D, d: Spec, t: string, x: number, y: number, font: string, color: string, align: CanvasTextAlign, dir: 'rtl' | 'ltr') {
+function chipText(ctx: CanvasRenderingContext2D, d: Spec, t: string, x: number, y: number, font: string, color: string, align: CanvasTextAlign, dir: 'rtl' | 'ltr', hl?: HeadLines) {
   const chip = d.look?.chip
+  // a heading of several lines (headed): the first where the one line lies, the others under it; the chip round them all
+  if (hl && !chip) return textLines(ctx, hl.lines, x, y, hl.lh, hl.font, color, align, dir)
   if (!chip) return text(ctx, t, x, y, font, color, align, dir)
+  if (hl) font = hl.font
   ctx.save()
   ctx.font = font
   ctx.direction = dir
   ctx.textAlign = 'center'
   ctx.textBaseline = 'alphabetic'
-  const m = ctx.measureText(t)
-  const ink = m.actualBoundingBoxLeft + m.actualBoundingBoxRight
-  const w = Math.max(m.width, ink) + 80
+  const ms = (hl?.lines ?? [t]).map((l) => ctx.measureText(l))
+  const ink = Math.max(...ms.map((m) => Math.max(m.width, m.actualBoundingBoxLeft + m.actualBoundingBoxRight)))
+  const w = ink + 80
   const px = pxIn(font)
-  const h = Math.max(px * Math.max(1.5, faceLh(font) * 0.75), m.actualBoundingBoxAscent + m.actualBoundingBoxDescent + 28)
+  const h = Math.max(px * Math.max(1.5, faceLh(font) * 0.75), Math.max(...ms.map((m) => m.actualBoundingBoxAscent + m.actualBoundingBoxDescent)) + 28) + (hl ? headMore(d) : 0)
   const x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x
+  const cy = y + (hl ? headMore(d) / 2 : 0)
   ctx.fillStyle = chip.fill
-  roundRect(ctx, x0, y - h / 2, w, h, 14)
+  roundRect(ctx, x0, cy - h / 2, w, h, 14)
   ctx.fill()
   ctx.restore()
-  wellText(ctx, t, { kind: 'rect', cx: x0 + w / 2, cy: y, r: 0, w, h }, () => font, 0, chip.ink, dir, 'chip')
+  wellText(ctx, t, { kind: 'rect', cx: x0 + w / 2, cy, r: 0, w, h }, () => font, 0, chip.ink, dir, 'chip', false, false, false, hl)
 }
 
 // MARK: - The illuminated designs
@@ -2283,12 +2380,12 @@ const COVER_ILL: Partial<Record<Style, CoverIll>> = {
 }
 
 /** The closing card in the cartouche: the code on a tile of the gold's own light at the end of the reading, and at its
- *  start the icon, «مسلم ✦ App Store» and the line under it. */
+ *  start the icon, «مسلم · App Store» and the line under it. */
 function drawClosingIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: Pics, i: number) {
   const deck = o.deck
   const b = d.box
   const rtl = deck.dir === 'rtl'
-  // «مسلم ✦ App Store» whole, on two lines where one is too narrow (never cut); in the design's naskh where the frame
+  // «مسلم · App Store» whole, on two lines where one is too narrow (never cut); in the design's naskh where the frame
   // does not hold the words in its decorative face at their legible least (decision 63: «زليج» on the square, in Urdu)
   let sf = (px: number) => metaFont(d, o.storeLine, px, deck.lang)
   let hf = (px: number) => metaFont(d, o.scanHint, px, deck.lang)
@@ -2421,7 +2518,7 @@ function between(ctx: CanvasRenderingContext2D, d: Spec, y: number, s: number, d
 // MARK: - A short saying alone on its card, large (add-ons 0072-add180 to 0072-add204)
 // The rounds of Talal's card designs: a saying of the Salaf or a hadith whose section is one card is drawn larger, in
 // lines of even length, over a separator, its by-line on a line of its own and its source on its own lines (the parts
-// of the source line, «الكتاب ✦ المكتبة الشاملة», one under the other, without the star). Only where the card holds it
+// of the source line, the book then «المكتبة الشاملة», one under the other: Block `lines`). Only where the card holds it
 // at its base size already (the layout is unchanged: ./model.ts measures the base sizes), and never under a role's
 // least (add-on 0072-add170). Each design gives its sizes, its inks and its separator (HeroCfg).
 
@@ -2545,7 +2642,7 @@ function heroPlan(ctx: CanvasRenderingContext2D, d: Spec, b: Extract<Block, { ki
   // hadith's): the round's three lines at 1.5 of the size need the room (add-ons 0072-add184 to 0072-add204)
   const byLh = clearLh(byFont, by, pxIn(byFont) * 1.5, 'center', LINE_GAP)
   ctx.font = srcFont
-  const src = b.source.split(/\s*✦\s*/).filter(Boolean).flatMap((x) => wrapText(ctx, x, width))
+  const src = (b.lines ?? [b.source]).filter(Boolean).flatMap((x) => wrapText(ctx, x, width))
   const srcLh = clearLh(srcFont, src, pxIn(srcFont) * 1.45, 'center', LINE_GAP)
   const gapBy = (cfg.gapBy ?? 18) * k
   const gapSrc = (cfg.gapSrc ?? 6) * k
@@ -2702,7 +2799,11 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
   const k = d.shape === 'square' ? 0.92 : 1
   const heading = headingShown(b, p.section.heading) ? p.section.heading : ''
   const hFont = cfg.head && heading ? fontIn(katibehFor(heading) ? cfg.head.face : faceFor(d, 'meta', heading), cfg.head.px * k, 'chrome') : ''
-  const hLh = hFont ? pxIn(hFont) * 1.45 + cfg.head!.gap * k : 0
+  // the heading on as many lines as the window takes (an occasion's long line, all-pages-1224 §3)
+  ctx.font = hFont || ctx.font
+  const hLines = hFont ? balancedWrap(ctx, heading, width) : []
+  const hStep = hLines.length > 1 ? clearLh(hFont, hLines, pxIn(hFont) * 1.45, 'center') : 0
+  const hLh = hFont ? pxIn(hFont) * 1.45 + cfg.head!.gap * k + (hLines.length - 1) * hStep : 0
   // the foot right under the source, in the block (add-ons 0072-add184 §2, 0072-add185 §2: under the by-line and the
   // source, not in the crown)
   const foot = cfg.foot
@@ -2717,7 +2818,7 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
     ctx.font = hFont
     ctx.direction = 'rtl'
     ctx.textBaseline = 'middle'
-    headUp = Math.max(0, Math.ceil(ctx.measureText(heading).actualBoundingBoxAscent - (hLh - cfg.head!.gap * k) / 2))
+    headUp = Math.max(0, Math.ceil(ctx.measureText(hLines[0]).actualBoundingBoxAscent - (pxIn(hFont) * 1.45) / 2))
   }
   const plan = heroPlan(ctx, d, b, width, room, room, cfg, hLh + footH + headUp)
   if (!plan) return false
@@ -2731,7 +2832,7 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
     inkShadow = null
   }
   if (hFont) {
-    draw(ctx, 'head', [heading], cx, y + (hLh - cfg.head!.gap * k) / 2, hLh, hFont, cfg.head!.ink, 'center')
+    draw(ctx, 'head', hLines, cx, y + (pxIn(hFont) * 1.45) / 2, hStep, hFont, cfg.head!.ink, 'center')
     y += hLh
   }
   const end = drawHero(ctx, plan, cx, y, 'center', cx, k, draw)
@@ -2806,7 +2907,7 @@ function heroCard(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Extrac
   if (!plan) return false
   let y = cfg.atTop ? box.top : box.top + (room - plan.h) / 2
   if (d.headInFlow) {
-    text(ctx, p.section.heading, d.W / 2, y + cpx(d.label) * 0.7, metaFont(d, p.section.heading, cpx(d.label), o.deck.lang), '#e8c97c', 'center', o.deck.dir)
+    flowHead(ctx, d, o.deck, p.section.heading, y)
     y += head
   }
   // the saying is Arabic: from the right
@@ -3239,7 +3340,7 @@ function drawClosing(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, pics: 
   const hintFont = MF(o.scanHint, hintFit.px)
   const hintLh = clearLh(hintFont, hintFit.lines, hintFit.px * Math.max(1.3, faceLh(hintFont) * 0.7), 'center')
   // a story's, between its app's bands; the others between the head's and the foot's lines of a design of ./styles
-  const lo = d.lay ? d.lay.headY + 40 : ms || d.style === 'paper' ? d.headY + 40 : d.safe.top
+  const lo = d.lay ? d.lay.headY + (d.lay.headMore ?? 0) + 40 : ms || d.style === 'paper' ? d.headY + 40 : d.safe.top
   const hi = d.lay ? d.lay.footY - 20 : ms || d.style === 'paper' ? d.footY - 40 : d.safe.bottom
   const block = icon + 34 + line.lines.length * lineLh + 8 + hintFit.lines.length * hintLh + 40 + qr + 2 * pad
   let y = lo + (hi - lo - block) / 2
@@ -3496,7 +3597,9 @@ function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) 
   pagePics = { lapis: pics.lapis, shamsa: pics.shamsa, gold: pics.gold, marble: pics.marble, extra: pics.extra }
   const d0 = spec(o.style, o.shape, o.opt)
   // the cover and the closing card of a design drawn from the art: in the art's own frame (add-on 0072-add163 §٤)
-  const d = p.kind === 'body' ? d0 : artSpec(d0)
+  // a heading its line does not hold takes more (headed): a text card's, and the closing card's where the design heads it
+  // with the set's small line
+  const d = p.kind === 'body' ? headed(d0, o.deck, p.section.heading) : p.kind === 'closing' && d0.look?.closeHead ? headed(d0, o.deck, o.deck.kicker ?? '') : artSpec(d0)
   const { W, H } = d
   const canvas = document.createElement('canvas')
   canvas.width = Math.round(W * scale)
@@ -3580,7 +3683,7 @@ function drawPageOn(o: DrawOpts, p: Page, i: number, scale: number, pics: Pics) 
   if (d.ill) chromeIll(ctx, o, d, i)
   let y = (d.ill?.specks.length ? clearOfSpecks(ctx, d, rows, s, room, total) : null) ?? d.box.top + Math.max(0, (room + head - total - head) / 2) + inkOver(rows)[0]
   if (d.headInFlow) {
-    text(ctx, p.section.heading, W / 2, y + cpx(d.label) * 0.7, metaFont(d, p.section.heading, cpx(d.label), o.deck.lang), '#e8c97c', 'center', o.deck.dir)
+    flowHead(ctx, d, o.deck, p.section.heading, y)
     y += head
   }
   rows.forEach((r, k) => {

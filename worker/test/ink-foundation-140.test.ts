@@ -11,7 +11,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
 import { dayObject, timesOf, type Ymd } from '../../web/src/daily/prayer'
-import { createInkSwitch, inkStars, inkStateAt, naturalAt, sunTimes, boundsOn, atLocal, themeColorOf, type Appearance, type DayMoments, type InkPlace, type InkStyle } from '../../web/src/theme/ink-engine'
+import { createInkSwitch, inkStateAt, naturalAt, sunTimes, boundsOn, atLocal, themeColorOf, type Appearance, type DayMoments, type InkPlace, type InkStyle } from '../../web/src/theme/ink-engine'
 import { readStylePrefs, STYLE_DEFAULT, STYLE_KEY, writeStylePrefs } from '../../web/src/theme/ink-prefs'
 import { SETTINGS_KEYS } from '../../web/src/storage/erase'
 import { inBackup } from '../../web/src/storage/backup'
@@ -245,7 +245,8 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     expect(FLAG_TABLES[id]).toEqual(['VITE_THEME_INK', 'on'])
     for (const f of fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => f.endsWith('.json'))) {
       const src = read(`web/src/i18n/packs/${f}`)
-      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(17)
+      // the settings' and the font's line 17, and the reading mode's «اضغط تمّ …» (the council of 24 Dec 2026, item 3)
+      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(18)
       expect(JSON.parse(dropFlagTables(src, {})!)[id], f).toBeUndefined()
     }
   })
@@ -357,10 +358,10 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     expect(map['--font-display']).toBe("'Markazi Text', var(--font-ui)")
     // every name it sets is one tokens.css already has, or one of «حبر»'s own
     const base = new Set([...read('web/src/styles/tokens.css').matchAll(/(--[a-z0-9-]+):/g)].map((m) => m[1]))
-    const own = new Set(['--raised', '--hair', '--surface', '--gold-glow', '--sky-low', '--font-display'])
+    const own = new Set(['--raised', '--hair', '--edge', '--off', '--surface', '--gold-glow', '--sky-low', '--font-display'])
     for (const [, d] of TOK) for (const k of Object.keys(d)) if (k.startsWith('--')) expect(base.has(k) || own.has(k), k).toBe(true)
   })
-  it('4. the time’s light: a warm glow by phase by day, the night’s gradients, about 34 still stars in the top 330', () => {
+  it('4. the time’s light: a warm glow by phase by day, the night’s gradients, and no star', () => {
     expect(vars(DAY)['--sky']).toContain('rgba(236, 221, 190, 0.32)')
     expect(vars(`${DAY}[data-ink-light='fajr']`)['--sky']).toContain('rgba(214, 222, 226, 0.45)')
     expect(vars(`${DAY}[data-ink-light='asr']`)['--sky']).toContain('rgba(232, 206, 160, 0.38)')
@@ -369,17 +370,11 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     expect(TOK.find(([s]) => s.includes("[data-ink-light='late']"))![1]['--sky']).toContain('#14213b')
     expect(TOK.find(([s]) => s.includes("[data-ink-light='late']"))![1]['--bg']).toBe('#0a1322')
     expect(vars(`${NIGHT}[data-ink-light='sahar']`)['--sky-low']).toMatch(/at 50% 100%/)
-    const stars = inkStars()
-    expect(stars).toHaveLength(34)
-    for (const s of stars) {
-      expect(s.y).toBeGreaterThanOrEqual(56)
-      expect(s.y).toBeLessThanOrEqual(330)
-      expect(s.r).toBeGreaterThanOrEqual(0.5)
-      expect(s.r).toBeLessThanOrEqual(1)
-      expect(s.o).toBeGreaterThanOrEqual(0.18)
-      expect(s.o).toBeLessThanOrEqual(0.5)
-    }
-    expect(inkStars()).toEqual(stars)
+    // eighteen still stars stood over it by night: on the ra of «ربِّ» one made it a zay, among a month's digits one was a zero,
+    // and moved off the words they were a row under the phone's own clock (the council of 24 Dec 2026, first list, item 1;
+    // second list, item 5). The layer is one empty box, and its sheet draws nothing in it
+    expect(read('web/src/theme/ink-runtime.ts')).not.toMatch(/circle|createElementNS/)
+    expect(COMP.filter(([x]) => /\.ink-light\s*[^\s,{]/.test(x)).map(([x]) => x)).toEqual([])
     // nothing of it moves: no animation or transition in «حبر»'s sheets
     for (const f of ['web/src/theme/tokens-ink.css', 'web/src/theme/ink-components.css', 'web/src/theme/style-settings.css']) expect(read(f), f).not.toMatch(/animation|transition|@keyframes/)
   })
@@ -480,6 +475,14 @@ describe('6. contrast in both variants: text ≥ 4.5:1, icons ≥ 3:1 (WCAG)', (
         for (const [g, rgb] of Object.entries(grounds)) {
           const r = ratio(parse(v[t]), rgb)
           results.push(`${name} icon ${t} on ${g}: ${r.toFixed(2)}`)
+          if (r < 3) low.push(`${name}: ${t} on ${g} ${r.toFixed(2)}:1`)
+        }
+      // a control's edge (the council of 24 Dec 2026, item 7), and what is off, a switch or a bell, in its quiet grey (the
+      // second list, item 6), on every ground
+      for (const t of ['--edge', '--off'])
+        for (const [g, rgb] of Object.entries(grounds)) {
+          const r = ratio(parse(v[t]), rgb)
+          results.push(`${name} ${t} on ${g}: ${r.toFixed(2)}`)
           if (r < 3) low.push(`${name}: ${t} on ${g} ${r.toFixed(2)}:1`)
         }
       // the one mark (a hairline, an arc, a point) stands on the ground or the raised layer, never on a tint

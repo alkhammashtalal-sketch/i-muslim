@@ -1550,7 +1550,7 @@
   "askThis": "質問する：{q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "知識を分かち合う",
+  "make": "カードとして共有",
   "sheetTitle": "知識を分かち合う",
   "sheetSub": "広めよう",
   "sections": "セクション",
@@ -3745,7 +3745,8 @@
   "credit": "「インク」スタイルの見出しと本文は Markazi Text フォントを使用しています（SIL Open Font License）。",
   "licence": "ライセンス本文",
   "searchStyle": "スタイル、テーマ、デザイン、見た目",
-  "searchAppearance": "外観、ダーク、ライト、夜、昼、ダークモード"
+  "searchAppearance": "外観、ダーク、ライト、夜、昼、ダークモード",
+  "tapDone": "唱えたら「{done}」をタップしてください。"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "最近の質問",

@@ -27,7 +27,7 @@ import { fill, num } from '../v2/daily/format'
 import { arabicDigits } from '../quran/format'
 import { STRINGS } from '../i18n'
 import { READING } from '../v2/reading/strings'
-import { arabicIndicIn, quoteNote, sepOf } from '../v2/daily/arabic-marks'
+import { arabicIndicIn, joinOf, quoteNote } from '../v2/daily/arabic-marks'
 import { complexOf } from './widget-complex'
 import { isAndroid } from './platform'
 
@@ -158,7 +158,7 @@ function hadithMeaning(h: ToolHadith, lang: Lang): WidgetMeaning | null {
 }
 
 const ayahRef = (a: { sura: number; aya: number; suraName: string }, lang: Lang) =>
-  `${lang === 'ar' ? a.suraName : fill(STRINGS[lang].suraNum, { n: num(a.sura, lang) })}${sepOf(lang)}${lang === 'ar' ? arabicDigits(a.aya) : num(a.aya, lang)}`
+  joinOf(lang === 'ar' ? a.suraName : fill(STRINGS[lang].suraNum, { n: num(a.sura, lang) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya, lang))
 
 const quranId = (id: string) => id.match(/^quran:(\d{1,3}):(\d{1,3})$/)
 
@@ -195,7 +195,7 @@ export async function namePages(d: NameDay, lang: Lang, content: string): Promis
         label: ayahPart.label,
         text: p.text,
         ref: ayahRef(p.ayah, lang),
-        source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`,
+        source: joinOf(r.srcMushaf, r.srcKsu),
         url: `imuslim://quran/${m[1]}/${m[2]}`,
         meaning,
         inArabic: meaning ? null : note,
@@ -208,7 +208,7 @@ export async function namePages(d: NameDay, lang: Lang, content: string): Promis
           kind: 'meaning',
           label: r.srcSaadi,
           paragraphs: saadi.paragraphs?.length ? saadi.paragraphs : [saadi.text],
-          source: `${r.srcSaadi}${sepOf(lang)}${r.srcKsu}`,
+          source: joinOf(r.srcSaadi, r.srcKsu),
           url: `imuslim://quran/${m[1]}/${m[2]}`,
           inArabic: note,
         })
@@ -278,7 +278,7 @@ export async function nameDua(d: NameDay, lang: Lang, content: string): Promise<
       label,
       text: p.text,
       ref: ayahRef(p.ayah, lang),
-      source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`,
+      source: joinOf(r.srcMushaf, r.srcKsu),
       url: `imuslim://quran/${m[1]}/${m[2]}`,
       meaning,
       inArabic: meaning ? null : note,

@@ -14,6 +14,7 @@ import { createElement, Fragment, useLayoutEffect, useRef, type ReactElement, ty
 import { directions, OSM_ATTRIBUTION, OSM_COPYRIGHT_URL, type Mosque } from '../../daily/mosques'
 import { qiblaBearing } from '../../daily/qibla'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { openAppleDirections, openGoogleDirections } from '../../native/maps'
 import { ANSWER } from '../../v2/answer/strings'
 import { distanceText, duration, fill, num, plural, timeOf } from '../../v2/daily/format'
@@ -84,7 +85,9 @@ function Far({ metres, nearest = false }: { metres: number; nearest?: boolean })
   const P = MOSQUES_PREMIUM_TEXT[lang]
   return (
     <>
-      {distanceText(metres, lang)} · {fill(P.walk, { d: plural(TODAY[lang].minutes, walkMinutes(metres), lang) })}
+      {distanceText(metres, lang)}
+      {countSepOf(lang)}
+      {fill(P.walk, { d: plural(TODAY[lang].minutes, walkMinutes(metres), lang) })}
       {nearest ? ` · ${P.nearest}` : ''}
     </>
   )

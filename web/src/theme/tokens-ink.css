@@ -19,6 +19,11 @@
   --gold: #a3824b;
   --gold-glow: #a3824b;
   --hair: rgba(23, 32, 45, 0.13);
+  /* the edge of a control: 3:1 at least on every ground (the council of 24 Dec 2026, item 7), in the ornament's own gold, so
+   * that a field stands with the page's stars and not against them; and what is off, a switch or a bell, in the quiet grey
+   * alone, at 3:1 too: ringed in gold it looked at work (its second list, item 6) */
+  --edge: #a07c3f;
+  --off: #857b68;
   --surface: rgba(23, 32, 45, 0.035);
   --warn: #a4472d;
   --warn-bg: rgba(164, 71, 45, 0.08);
@@ -50,6 +55,8 @@
   /* the lit arc */
   --gold-glow: #e3c68c;
   --hair: rgba(238, 230, 212, 0.13);
+  --edge: #8e7a4e;
+  --off: #6b7690;
   --surface: rgba(238, 230, 212, 0.05);
   --warn: #e08a6e;
   --warn-bg: rgba(224, 138, 110, 0.1);

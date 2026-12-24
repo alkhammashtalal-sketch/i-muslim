@@ -12,6 +12,7 @@
 import { useState, type ReactElement, type ReactNode } from 'react'
 import { locate } from '../../daily/location'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { fill } from '../../v2/daily/format'
 import { TODAY } from '../../v2/daily/strings-today'
 import { InkDraw } from '../../v2/in-style'
@@ -32,9 +33,6 @@ export default function QiblaInk({ children }: { children: ReactNode }) {
 
 /** The places' sheet: the last piece of the page as it stands. */
 const sheetOf = (page: ReactElement): ReactNode => (page.props as { children: ReactNode[] }).children.at(-1)
-
-/** A date and its time: «،» between two Arabic numbers («·» there reads as a zero), «·» elsewhere. */
-const dateAndTime = (date: string, time: string) => `${date}${/[٠-٩۰-۹]$/.test(date) && /^[٠-٩۰-۹]/.test(time) ? '، ' : ' · '}${time}`
 
 const Down = () => (
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -202,7 +200,7 @@ function Sun({ p }: { p: QiblaPage }) {
     saveQiblaRemind({ on })
     void p.replan(on).then((x) => setDenied(on && x === 'denied'))
   }
-  const when = (i: number) => `${dateAndTime(p.moments[i].date, p.moments[i].time)}${p.place ? '' : ` ${P.makkahTime}`}`
+  const when = (i: number) => `${p.moments[i].date}${countSepOf(lang)}${p.moments[i].time}${p.place ? '' : ` ${P.makkahTime}`}`
   return (
     <Opens
       title={P.sunTitle}

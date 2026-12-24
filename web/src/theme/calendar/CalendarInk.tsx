@@ -37,6 +37,7 @@ import { InkChevron, InkDivider, InkFramed, InkIconButton, InkList, InkPage, Ink
 import { CALENDAR_FRAMES } from './frames'
 import { longDate, upcomingWords, whenOf } from './words'
 import './calendar-ink.css'
+import { countSepOf } from '../../i18n/digits'
 
 const DRAW = { calendar: (p: CalendarPage) => <Drawn p={p} /> }
 
@@ -101,7 +102,9 @@ export function Drawn({ p }: { p: CalendarPage }) {
           <div className="cl-title">
             <h2 data-testid="cl-name">{p.monthName}</h2>
             <p>
-              <bdi>{p.year}</bdi> · <bdi data-testid="cl-range">{p.range}</bdi>
+              <bdi>{p.year}</bdi>
+              {countSepOf(lang)}
+              <bdi data-testid="cl-range">{p.range}</bdi>
             </p>
           </div>
           <InkIconButton ring label={s.nextMonth} onClick={() => p.step('next')} testId="cl-next">
@@ -119,7 +122,7 @@ export function Drawn({ p }: { p: CalendarPage }) {
             </span>
           ))}
         </div>
-        <div className="cl-grid" data-testid="cl-grid" data-days={month.length}>
+        <div className="cl-grid" data-testid="cl-grid" data-days={month.length} data-rows={Math.ceil((month[0].weekday + month.length) / 7)}>
           {Array.from({ length: month[0].weekday }, (_, i) => (
             <span key={`b${i}`} aria-hidden="true" />
           ))}
@@ -185,9 +188,12 @@ export function Drawn({ p }: { p: CalendarPage }) {
             </Icon>
           </span>
           <span className="cl-act-t">{M.tileFasts}</span>
-          <span className="cl-act-v" data-testid="cp-fasted-count">
-            {M.monthCount.replace('{n}', num(p.fastedThisMonth, lang))}
-          </span>
+          {/* none yet: no line, its «٠» read as a stray dot (the council of 24 Dec 2026, second list, item 11) */}
+          {p.fastedThisMonth > 0 && (
+            <span className="cl-act-v" data-testid="cp-fasted-count">
+              {M.monthCount.replace('{n}', num(p.fastedThisMonth, lang))}
+            </span>
+          )}
         </button>
       </div>
 

@@ -102,7 +102,8 @@ test('web bells: a tap while the page is still sending keeps the tap’s bells (
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('muslim.push.v1')!).bells.sort())).toEqual(['fajr', 'maghrib'])
 })
 
-// Add-on 0072-add67 §1: on Friday (the place's own date) the Dhuhr row is «الجمعة» with «الفرض ٢ ✦ ٤ بعدها» under it,
+// Add-on 0072-add67 §1: on Friday (the place's own date) the Dhuhr row is «الجمعة» with «الفرض ٢، ٤ بعدها» under it (the comma since the
+// council of 24 Dec 2026, item 2: «✦» between two Arabic numbers read as a plus),
 // read «الجمعة، …، الفرض ركعتان، أربع ركعات بعدها»; the other days keep «الظهر» and its line. The sheet of sources
 // has «الجمعة» with 65764 and 3062 in their text. SHOTS=dir saves the four shots of relay/w1/0072-review-queue/add67.html.
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', source: 'city', country: 'SA', name: 'الرياض' }
@@ -118,7 +119,7 @@ for (const [day, iso, friday] of [
       const name = page.locator('[data-row-name="dhuhr"]')
       const line = page.locator('[data-sunan="dhuhr"]')
       const want = {
-        ar: friday ? ['الجمعة', 'الفرض ٢ ✦ ٤ بعدها'] : ['الظهر', '٤ قبلها ✦ الفرض ٤ ✦ ٢ بعدها'],
+        ar: friday ? ['الجمعة', 'الفرض ٢، ٤ بعدها'] : ['الظهر', '٤ قبلها، الفرض ٤، ٢ بعدها'],
         en: friday ? ['Jumuah', 'Fard 2 · 4 after'] : ['Dhuhr', '4 before · Fard 4 · 2 after'],
       }[lang]
       await expect(line).toHaveText(want[1])
@@ -137,7 +138,7 @@ for (const [day, iso, friday] of [
           : friday ? ', fard two, four rakahs after' : ', four rakahs before, fard four, two rakahs after',
       )
       // The other rows as any day.
-      await expect(page.locator('[data-sunan="fajr"]')).toHaveText(lang === 'ar' ? '٢ قبلها ✦ الفرض ٢' : '2 before · Fard 2')
+      await expect(page.locator('[data-sunan="fajr"]')).toHaveText(lang === 'ar' ? '٢ قبلها، الفرض ٢' : '2 before · Fard 2')
       if (process.env.SHOTS) await row.screenshot({ path: `${process.env.SHOTS}/times-${lang}-${friday ? 'fri' : 'sat'}.png` })
       if (process.env.SHOTS) await page.locator('.dt-rows').screenshot({ path: `${process.env.SHOTS}/times-rows-${lang}-${friday ? 'fri' : 'sat'}.png` })
       // The sheet: «الجمعة» and its two hadiths, the Arabic text always.

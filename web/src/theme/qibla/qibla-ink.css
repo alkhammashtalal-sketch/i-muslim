@@ -1,15 +1,5 @@
 /* «القبلة» in «حبر», over the kit (kit.css): the board all-pages-1224/screens/qibla.png. Prefix .qb. The dial's own drawing has no
- * rule here but its width: it is the approved one, with nothing round it.
- * A button's line is 3 to 1 on the page (the council's rule 7): --qb-line, in both lights. */
-.qb {
-  --qb-line: #857b68;
-}
-.qb[data-light='night'] {
-  --qb-line: #6b7690;
-}
-.qb .ik-btn.is-line {
-  box-shadow: inset 0 0 0 1px var(--qb-line);
-}
+ * rule here but its width: it is the approved one, with nothing round it. */
 .qb-city {
   display: flex;
   flex-wrap: wrap;

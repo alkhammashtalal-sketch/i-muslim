@@ -10,7 +10,7 @@
 //   GET /api/hadith/:id/quiz?lang=xx   → { id, lang, questions }       (primary key (id, lang); hadith-quiz.ts)
 // Texts are returned as stored, never edited (one encoding fix on the way out for Sinhala, siDisplay; decision 418). Weak, mawdu and mixed rows come back with their class, so the page shows
 // their badge (rule 10, V2 §11); they are never the hadith of the day (tier 1 only).
-import { incompleteHadith } from '../../shared/incomplete-hadiths'
+import { benefitsHidden, incompleteHadith } from '../../shared/incomplete-hadiths'
 import dayConfig from './config/hadith-day.json'
 import dayExclude from './config/hadith-day-exclude.json'
 import dayLangs from './config/hadith-day-langs.json'
@@ -120,7 +120,7 @@ export function toHadith(r: Row): Hadith {
     attribution: si(r.attribution),
     grade: si(r.grade),
     explanation: si(r.explanation),
-    hints: list<string>(r.hints)
+    hints: (benefitsHidden(r.id) ? [] : list<string>(r.hints))
       .filter((h) => typeof h === 'string' && h.trim())
       .map(si),
     words: list<{ word: string; meaning: string }>(r.words_meanings)

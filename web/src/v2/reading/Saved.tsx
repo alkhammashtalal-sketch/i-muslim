@@ -8,6 +8,7 @@ import { pageOf } from './meta'
 import { removeBookmark, useReading } from './store'
 import { PageHead, Tabs, useReadingStrings, whenLabel } from './ui'
 import { isolate, useSuras } from './useSuraNames'
+import { countSepOf } from '../../i18n/digits'
 
 /** «محفوظاتي» (reply 0032 C-2 and C-3, boards SavedAfter and NotesAfter): bookmarks and notes, on this device only;
  *  pressing one returns to its ayah. */
@@ -19,7 +20,7 @@ export function Saved() {
   const [tab, setTab] = useState<'bookmarks' | 'notes'>('bookmarks')
   const suras = useSuras()
   const name = (n: number) => isolate(suras?.find((s) => s.n === n)?.name ?? num(n))
-  const head = (sura: number, aya: number) => `${name(sura)} · ${num(aya)} · ${fmt(r.page, { n: num(pageOf(sura, aya)) })}`
+  const head = (sura: number, aya: number) => [name(sura), num(aya), fmt(r.page, { n: num(pageOf(sura, aya)) })].join(countSepOf(lang))
 
   return (
     <div className="rd-page">
@@ -64,7 +65,10 @@ export function Saved() {
               <p dir="auto">{n.text}</p>
               <ReaderLink to={quranPath(n.sura, n.aya)} label={`${r.openAyah}: ${name(n.sura)} ${num(n.aya)}`}>
                 <span>
-                  {name(n.sura)} · {num(n.aya)} ·{' '}
+                  {name(n.sura)}
+                  {countSepOf(lang)}
+                  {num(n.aya)}
+                  {countSepOf(lang)}
                   <span lang="ar" dir="rtl">
                     {n.first}
                     {n.more ? ' …' : ''}

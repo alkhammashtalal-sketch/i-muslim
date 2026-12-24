@@ -1577,7 +1577,7 @@
   "askThis": "Спросить: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Поделитесь знанием",
+  "make": "Поделиться в виде карточки",
   "sheetTitle": "Поделитесь знанием",
   "sheetSub": "Расскажите другим",
   "sections": "Разделы",
@@ -3811,7 +3811,8 @@
   "credit": "Заголовки и текст для чтения в стиле «Чернила» набраны шрифтом Markazi Text по лицензии SIL Open Font License.",
   "licence": "Текст лицензии",
   "searchStyle": "стиль, тема, оформление, вид",
-  "searchAppearance": "внешний вид, тёмная, светлая, ночь, день, тёмная тема"
+  "searchAppearance": "внешний вид, тёмная, светлая, ночь, день, тёмная тема",
+  "tapDone": "Нажмите «{done}», когда произнесёте."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ваши недавние вопросы",

@@ -104,7 +104,8 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     // and one text-safety rule (24 December 2026, topics/legacy-1224.md §6): a hadith whose text HadeethEnc has
     // incomplete is never chosen. Its own files, and in these three only the lines of that rule.
     const RULE = ['shared/incomplete-hadiths.json', 'shared/incomplete-hadiths.ts']
-    const RULE_IN = ['worker/src/ask.ts', 'worker/src/hadith.ts', 'worker/src/retrieve.ts']
+    // …and, of the same day, a hadith's benefits hidden (65405), in hadith.ts and hadith-quiz.ts
+    const RULE_IN = ['worker/src/ask.ts', 'worker/src/hadith-quiz.ts', 'worker/src/hadith.ts', 'worker/src/retrieve.ts']
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
     expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN].includes(f))).toEqual([])
     const lines = execFileSync('git', ['diff', '-U0', BASE, '--', ...RULE_IN], { cwd: ROOT, encoding: 'utf8' }).split('\n')
@@ -114,8 +115,13 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
       "import { incompleteHadith } from '../../shared/incomplete-hadiths'",
       'if ([...plan.ids, ...block].some(incompleteHadith)) return null // a plan kept from before the rule: made again',
       "const offered = [...(r.hadiths ?? []).map((h) => h.id), ...prevIds.filter((i) => i.startsWith('hadith:') && !incompleteHadith(i) && !(r.hadiths ?? []).some((h) => h.id === i))]",
+      // hadith-quiz.ts
+      "import { benefitsHidden } from '../../shared/incomplete-hadiths'",
+      '',
+      'if (wrong.length !== 3 || w.length !== 3 || wrong.some((x) => benefitsHidden(x.id))) continue',
       // hadith.ts
-      "import { incompleteHadith } from '../../shared/incomplete-hadiths'",
+      "import { benefitsHidden, incompleteHadith } from '../../shared/incomplete-hadiths'",
+      'hints: (benefitsHidden(r.id) ? [] : list<string>(r.hints))',
       'if (!row || !dayEligible(row) || incompleteHadith(row.id)) return null',
       ".filter((r) => r && r.class === 'sahih' && !isMawquf(r) && !incompleteHadith(r.id))",
       // retrieve.ts
@@ -133,8 +139,8 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
       '}',
       'const ul: UnderstoodLists = { ...ul0, hadithTerms: whole(ul0.hadithTerms), hadithPhrase: whole(ul0.hadithPhrase) }',
     ])
-    // the four lines the rule is written into, and no other, are replaced
-    expect(lines.filter((l) => /^-(?!--)/.test(l))).toHaveLength(4)
+    // the six lines the rules are written into, and no other, are replaced
+    expect(lines.filter((l) => /^-(?!--)/.test(l))).toHaveLength(6)
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: the answer, the referral, the disputed matter, the apology and the ayah's recitation render as on ramadan-148`, () => {

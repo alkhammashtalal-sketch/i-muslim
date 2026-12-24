@@ -21,7 +21,7 @@ import { LockCountdown } from '../../native/LockCountdown'
 import { isNative } from '../../native/platform'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { writtenInLatin } from '../../../../shared/langs'
-import { AR_SEP, sepOf } from '../../v2/daily/arabic-marks'
+import { countSepOf } from '../../i18n/digits'
 import { duration, fill, gregorianText, hijriWritten, num } from '../../v2/daily/format'
 import { useHijriOffset } from '../../v2/daily/hijri-offset'
 import { IcPin } from '../../v2/daily/icons'
@@ -35,7 +35,7 @@ import { TIMES_EXPLAIN } from '../../v2/daily/strings-times-explain'
 import { TODAY } from '../../v2/daily/strings-today'
 import { sunanLine, sunanRowName } from '../../v2/daily/sunan'
 import { CityPrompt } from '../../v2/daily/TimesExplain'
-import { currentLine, monthWords, nowLines } from '../../v2/polish/times/now-lines'
+import { currentLine, currentNow, monthWords, nowLines } from '../../v2/polish/times/now-lines'
 import { TIMES_PREMIUM } from '../../v2/polish/times/strings-times-premium'
 import { bareTime } from '../../v2/polish/times/times-format'
 import { dayArc, InkButton, InkDayArc, InkHeadpiece, InkList, InkPage, InkRow, InkSection, InkSub, InkTime, type ArcKey } from '../kit'
@@ -65,7 +65,8 @@ export default function TimesInk({ v }: { v: TimesView }) {
         <p className="ti-date">
           {hijri && (
             <>
-              <bdi>{hijri}</bdi> ·{' '}
+              <bdi>{hijri}</bdi>
+              {countSepOf(lang)}
             </>
           )}
           <bdi>{greg}</bdi>
@@ -101,8 +102,8 @@ export default function TimesInk({ v }: { v: TimesView }) {
   )
 }
 
-/** «الصلاة القادمة», its name, and «the time · بعد …» with the app's own separator between them (arabic-marks.ts sepOf; the
- *  star drawn, as on the ornate card, since iOS shows the character as a box in the Arabic font). */
+/** «الصلاة القادمة», its name, and «the time، بعد …», the app's own comma between the two numbers (i18n/digits.ts
+ *  countSepOf). */
 function Next({ v }: { v: TimesView }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
@@ -112,14 +113,8 @@ function Next({ v }: { v: TimesView }) {
       <p className="ti-next-k">{s.nextPrayer}</p>
       <p className="ti-next-n">{sunanRowName(next.name, s.prayers[next.name], lang, v.friday)}</p>
       <p className="ti-next-t">
-        <b>{v.t(next.at)}</b>{' '}
-        {sepOf(lang).trim() === AR_SEP ? (
-          <svg className="ti-star" width="7" height="7" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false">
-            <path d="M0-5L1-1L5 0L1 1L0 5L-1 1L-5 0L-1-1Z" />
-          </svg>
-        ) : (
-          '·'
-        )}{' '}
+        <b>{v.t(next.at)}</b>
+        {countSepOf(lang)}
         <span>{fill(s.inDuration, { d: duration(next.at.getTime() - v.now.getTime(), lang, s) })}</span>
       </p>
     </div>
@@ -253,7 +248,7 @@ function Rows({ v, at }: { v: TimesView; at: (d: Date) => ReactNode }) {
   const cur = state.now
   // «حتى …» under the current time, for the prayers whose time is said to end: Asr and Isha are said by their chosen time,
   // never by an end (now-lines.ts currentLine), and their line stands whole under the rows
-  const until = cur.current && cur.current !== 'asr' && cur.current !== 'isha' ? fill(s.until, { b: v.t(cur.currentEndsAt!) }) : null
+  const until = endInRow(v) ? fill(s.until, { b: v.t(cur.currentEndsAt!) }) : null
   return (
     <section className="ti-rows ik-list" aria-label={s.timesTitle} data-testid="ti-rows">
       {SIX.map((n) => {
@@ -287,8 +282,8 @@ function Rows({ v, at }: { v: TimesView; at: (d: Date) => ReactNode }) {
             )}
             {v.bells && (
               <button type="button" className={`ti-ic ti-bell${bell ? ' is-on' : ''}`} aria-label={fill(s.bellOf, { prayer: s.prayers[n] })} aria-pressed={bell} data-testid={`bell-${n}`} onClick={() => void v.toggleBell(n)}>
-                {/* the same bell, in the ink or faint, as the board (its state is said by aria-pressed) */}
-                <BellIcon on />
+                {/* the ink's bell, or the one struck through (its state is said by aria-pressed too) */}
+                <BellIcon on={bell} />
               </button>
             )}
           </div>
@@ -298,18 +293,43 @@ function Rows({ v, at }: { v: TimesView; at: (d: Date) => ReactNode }) {
   )
 }
 
+/** Whether the current prayer's own row says when its time ends («حتى ٢:٤٧»): not Asr's nor Isha's (above). */
+const endInRow = (v: TimesView) => {
+  const cur = v.state!.now.current
+  return !!cur && cur !== 'asr' && cur !== 'isha' && v.isCurrentRow(cur)
+}
+
+/** «وقت العشاء قائم — آخر الوقت المختار: منتصف الليل ١١:٠٧ م» in its two halves, so that a narrow line ends at the dash, and what
+ *  the second says before its colon stays whole on a line (the council of 24 Dec 2026, second list, item 19). No letter of it is
+ *  changed. */
+function Halves({ line }: { line: string }) {
+  const at = line.indexOf(' — ')
+  if (at < 0) return <>{line}</>
+  const second = line.slice(at + 3)
+  const c = second.search(/:\s/) + 1
+  return (
+    <>
+      <span className="ti-half">{line.slice(0, at + 2)}</span>{' '}
+      <span className="ti-half">
+        {c > 0 && <span className="ti-whole">{second.slice(0, c)}</span>}
+        {second.slice(c)}
+      </span>
+    </>
+  )
+}
+
 /** Under the rows: the line of the time now (the current prayer's with its end, or the wait), Duha's, the forbidden window
  *  now, and rule 11's question with the two sheikhs' sayings folded in it. */
 function NowWords({ v }: { v: TimesView }) {
   const { lang } = useI18n()
   const x = nowLines(v, lang)
-  const line = x?.line ?? currentLine(v, lang)
+  const line = x?.line ?? (endInRow(v) ? currentNow(v, lang) : currentLine(v, lang))
   if (!line && !x) return null
   return (
     <section className="ti-now" data-testid="ti-strip" data-period={v.state!.now.period} data-current={v.state!.now.current ?? undefined}>
       {line && (
         <p className="ti-now-line" data-testid="prayer-now-line">
-          {line}
+          <Halves line={line} />
         </p>
       )}
       {x?.duha && (

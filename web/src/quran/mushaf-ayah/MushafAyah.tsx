@@ -5,6 +5,8 @@ import { Mkp } from '../../components/Ornaments'
 import { AyahEnd } from '../AyahEnd'
 import { arabicDigits } from '../format'
 import { addMushafFont, mushafFamily, useUthmaniSura } from '../uthmani'
+import { paletteName } from '../mushaf/palettes'
+import { useInkNight } from '../../v2/in-style'
 import { complexText, copyText } from './glyphs'
 import type { QcfFace } from './face'
 import type { HeadName } from './head'
@@ -194,12 +196,15 @@ type QcfProps = {
 /** The ayah in its page's font (face 1 of MushafAyah), drawn from the face's words alone. */
 export function QcfAyah({ face, text, srText, aya, className = '', srHidden, id, onWord, wordLabel, testId, as: Tag = 'p' }: QcfProps) {
   const n = arabicDigits(aya)
+  // «حبر» by night: the 1439 print's letters are drawn for light paper (its plain palette); on the page's dark ground, the
+  // print's own palette for it
+  const night = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : false
   const words = face.parts.flatMap((p) => p.words.map((w, i) => ({ w, i, p })))
   // The last word and the end mark never wrap apart (as AyahEnd keeps the ornament on the last word's line).
   const tail = words.slice(-2)
   const head = words.slice(0, -2)
   const glyph = (x: (typeof words)[number]) => {
-    const style = { fontFamily: `'${x.p.family}'`, fontPalette: x.p.palette } as CSSProperties
+    const style = { fontFamily: `'${x.p.family}'`, fontPalette: import.meta.env.VITE_THEME_INK === 'on' && night && x.p.palette ? paletteName(x.p.family, 'off', 'night') : x.p.palette } as CSSProperties
     if (x.w.t !== 'word' || !onWord)
       return (
         <span key={`${x.p.page}:${x.i}`} className={x.w.t === 'end' ? 'ma-end' : 'ma-w'} style={style} aria-hidden="true">

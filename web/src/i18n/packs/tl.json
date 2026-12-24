@@ -1664,7 +1664,7 @@
   "askThis": "Itanong: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Ibahagi ang kaalaman",
+  "make": "Ibahagi bilang kard",
   "sheetTitle": "Ibahagi ang kaalaman",
   "sheetSub": "Ipalaganap ito",
   "sections": "Mga bahagi",
@@ -3872,7 +3872,8 @@
   "credit": "Gumagamit ang istilong Tinta ng Markazi Text sa mga pamagat at tekstong babasahin, sa ilalim ng SIL Open Font License.",
   "licence": "Teksto ng lisensya",
   "searchStyle": "estilo, tema, disenyo, itsura",
-  "searchAppearance": "itsura, madilim, maliwanag, gabi, araw"
+  "searchAppearance": "itsura, madilim, maliwanag, gabi, araw",
+  "tapDone": "I-tap ang “{done}” kapag nasabi mo na."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ang mga huling tanong mo",

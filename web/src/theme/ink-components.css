@@ -13,10 +13,10 @@
   background: transparent;
 }
 /* The light of the time, behind everything (theme/ink-runtime.ts adds it): a warm glow in the top 300 points by day,
- * the night's gradient over the whole page and its still stars in the top 330 by night, a faint light from below at
- * «السحر». It replaces
- * the sky band of «مزخرف» (.v2-sky); it never moves, so «تقليل الحركة» has nothing to stop. Named as the body's own child: the home's sky
- * («السماء», sky-full.css) has its own class ink-light, older than «حبر», which these rules must not reach. */
+ * the night's gradient over the whole page by night, with no star in it (the council of 24 Dec 2026, second list, item 5),
+ * a faint light from below at «السحر». It replaces the sky band of «مزخرف» (.v2-sky); it never moves, so «تقليل الحركة» has
+ * nothing to stop. Named as the body's own child: the home's sky («السماء», sky-full.css) has its own class ink-light, older
+ * than «حبر», which these rules must not reach. */
 body > .ink-light {
   display: none;
 }
@@ -34,16 +34,6 @@ body > .ink-light {
   background:
     var(--sky-low, none) bottom / 100% 300px no-repeat,
     var(--sky) 0 0 / 100% 100% no-repeat;
-}
-body > .ink-light svg {
-  display: none;
-}
-:root[data-style='ink']:not([data-ink-home])[data-ink='night'] body > .ink-light svg {
-  display: block;
-  position: absolute;
-  inset: 0 0 auto 0;
-  width: 100%;
-  height: 330px;
 }
 :root[data-style='ink']:not([data-ink-home]) .v2-sky {
   visibility: hidden;
@@ -63,7 +53,7 @@ body > .ink-light svg {
 :root[data-style='ink']:not([data-ink-home]) {
   --bar-line: var(--hair);
   --bar-ink: var(--text);
-  --bar-btn-edge: var(--hair);
+  --bar-btn-edge: var(--edge);
 }
 :root[data-style='ink']:not([data-ink-home]) .topbar,
 :root[data-style='ink']:not([data-ink-home]) .sheet-head {
@@ -124,7 +114,7 @@ body > .ink-light svg {
   top: 8px;
   height: 28px;
   border-radius: 14px;
-  border: 1px solid var(--hair);
+  border: 1px solid var(--off);
   background: transparent;
 }
 :root[data-style='ink']:not([data-ink-home]) .switch::after {
@@ -149,7 +139,7 @@ body > .ink-light svg {
 :root[data-style='ink']:not([data-ink-home]) .segmented {
   border: 0;
   background: transparent;
-  box-shadow: inset 0 0 0 1px var(--hair);
+  box-shadow: inset 0 0 0 1px var(--edge);
   border-radius: 16px;
   padding: 0;
 }
@@ -161,7 +151,7 @@ body > .ink-light svg {
 :root[data-style='ink']:not([data-ink-home]) .segmented button[aria-checked='true'] {
   background: var(--surface);
   color: var(--text);
-  box-shadow: inset 0 0 0 1px var(--hair);
+  box-shadow: none;
   font-weight: 500;
 }
 
@@ -195,7 +185,7 @@ body > .ink-light svg {
   border: 0;
   border-radius: 17px;
   background: transparent;
-  box-shadow: inset 0 0 0 1px var(--hair);
+  box-shadow: inset 0 0 0 1px var(--edge);
   color: var(--muted);
   font-weight: 400;
 }
@@ -219,10 +209,13 @@ body > .ink-light svg {
 :root[data-style='ink']:not([data-ink-home]) .btn {
   border: 0;
   background: transparent;
-  box-shadow: inset 0 0 0 1px var(--hair);
+  box-shadow: inset 0 0 0 1px var(--edge);
   border-radius: 999px;
   color: var(--text);
   font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) .rdd-open {
+  border-color: var(--edge);
 }
 :root[data-style='ink']:not([data-ink-home]) .btn-primary {
   min-height: 48px;
@@ -360,7 +353,8 @@ body > .ink-light svg {
   box-shadow: 0 0 0 1px rgba(205, 174, 114, 0.4);
 }
 
-/* ---------- The ayah's marker: its own light medallion by night too, so its number keeps the day's ink ---------- */
-:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .mkp-n {
+/* ---------- The ayah's marker and the sura's name plate: light by night too, so the number and the name keep the day's ink ---------- */
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .mkp-n,
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .sura-head-name {
   color: #17202d;
 }

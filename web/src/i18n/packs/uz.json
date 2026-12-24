@@ -1564,7 +1564,7 @@
   "askThis": "Сўраш: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Илмни улашинг",
+  "make": "Карта кўринишида улашиш",
   "sheetTitle": "Илмни улашинг",
   "sheetSub": "Тарқатинг",
   "sections": "Бўлимлар",
@@ -3772,7 +3772,8 @@
   "credit": "«Сиёҳ» услубининг сарлавҳалари ва ўқиш матни Markazi Text шрифтида, SIL Open Font License асосида.",
   "licence": "Лицензия матни",
   "searchStyle": "услуб, мавзу, дизайн, кўриниш",
-  "searchAppearance": "кўриниш, қоронғи, ёруғ, тун, кун"
+  "searchAppearance": "кўриниш, қоронғи, ёруғ, тун, кун",
+  "tapDone": "Айтиб бўлгач, «{done}»ни босинг."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Сўнгги саволларингиз",

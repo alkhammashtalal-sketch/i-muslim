@@ -1622,7 +1622,7 @@
   "askThis": "Tambayi: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Raba ilimi",
+  "make": "Raba a matsayin kati",
   "sheetTitle": "Raba ilimi",
   "sheetSub": "Yaɗa shi",
   "sections": "Sassa",
@@ -3830,7 +3830,8 @@
   "credit": "Salon Tawada yana rubuta kanun labarai da rubutun karatu da Markazi Text, ƙarƙashin SIL Open Font License.",
   "licence": "Rubutun lasisi",
   "searchStyle": "salo, jigo, zane, kama",
-  "searchAppearance": "kamanni, duhu, haske, dare, rana"
+  "searchAppearance": "kamanni, duhu, haske, dare, rana",
+  "tapDone": "Taɓa “{done}” bayan ka faɗe shi."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Tambayoyinka na kwanan nan",

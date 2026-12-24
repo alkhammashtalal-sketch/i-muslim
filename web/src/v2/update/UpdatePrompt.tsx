@@ -24,16 +24,17 @@ export type Shown = { kind: 'normal' | 'mandatory'; version: string; store: stri
 const ASK_EVERY_MS = 6 * 3_600_000
 const INK_FRAMES = { '.up-btn': 'both', '.up-later': 'both' } as const
 
-/** The night's stars, clear of the words (the board's seeded scatter, in the margins and the gap above the button). */
+/** The night's stars, in the first and the last 5 % of the width alone: the notes' text scrolls, and no star stands
+ *  behind a letter (the council of 24 Dec 2026, item 1; the board had three of them across the gap above the button). */
 const STARS: [number, number, number, number][] = [
   [4, 22, 1.6, 0.7],
   [95, 30, 1.2, 0.55],
   [3, 58, 2.2, 0.9],
   [96, 64, 1.6, 0.7],
-  [22, 71, 1.2, 0.55],
-  [70, 69, 1.6, 0.9],
-  [48, 73, 1.2, 0.7],
-  [94, 86, 2.2, 0.7],
+  [4, 76, 1.2, 0.55],
+  [96, 47, 1.6, 0.9],
+  [3, 41, 1.2, 0.7],
+  [96, 86, 2.2, 0.7],
 ]
 
 /** `light`: the hour's light for the approval shots only (update-shot.tsx, TEST builds); the app passes none, and the
