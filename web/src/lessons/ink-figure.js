@@ -728,7 +728,7 @@ export function inkFigure(fig, opts = {}) {
   const off = (P) => { const { s, P: A, D, dim } = body; let k = 0; while (k < body.n - 2 && P > s[k + 1]) k++; const i = k * dim, t = P - s[k]; return Math.hypot(A[i + 1] + D[i + 1] * t - T.cy, A[i + 2] + D[i + 2] * t - T.cz) }
 
   function drawRobe(j, p) {
-    const ha = p.hemAt, L = (a, b, t) => a + (b - a) * t
+    const ha = p.hemAt
     const mid = (a, b, c) => (a[c] + b[c]) / 2, dif = (a, b, c) => (b[c] - a[c]) / 2
     body.start()
     const lift = 0.016
