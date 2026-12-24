@@ -4,6 +4,7 @@ import type { ReactNode } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { navigate } from '../../quran/route'
 import { useI18n } from '../../i18n'
+import { ArtDivider } from '../ornament/ArtKit'
 import { IcLock } from './icons'
 import { TODAY } from './strings-today'
 import './today.css'
@@ -14,7 +15,8 @@ export function goBack() {
   else navigate('/')
 }
 
-export function Screen({ title, children }: { title: string; children: ReactNode }) {
+/** `list`: a list page, the illuminated divider under its title in a build with VITE_ART_KIT=on (ornament/ArtKit.tsx). */
+export function Screen({ title, list = false, children }: { title: string; list?: boolean; children: ReactNode }) {
   const { lang } = useI18n()
   return (
     <div className="dt-screen">
@@ -24,6 +26,7 @@ export function Screen({ title, children }: { title: string; children: ReactNode
         </button>
         <h1>{title}</h1>
       </header>
+      {import.meta.env.VITE_ART_KIT === 'on' && list && <ArtDivider />}
       <main id="main" className="dt-main">
         {children}
       </main>

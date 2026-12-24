@@ -18,6 +18,7 @@ import '../v2/reading/display.css'
 import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
 import { toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
+import { ArtDivider } from '../v2/ornament/ArtKit'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -102,6 +103,7 @@ export function QuranIndex() {
 
   return (
     <div className="reader-index">
+      {import.meta.env.VITE_ART_KIT === 'on' && !P && <ArtDivider />}
       {!P && <LibraryTabs current="quran" />}
       {badLink && (
         <p className="card-body" role="status">

@@ -50,6 +50,7 @@ import './prayer-now.css'
 import { NameKhilafBox } from './names/NameKhilaf'
 import type { NameView } from './names/name-day-api'
 import disputed from '../../../../data/disputed-views.json'
+import { ArtHeadpiece } from '../ornament/ArtKit'
 // 1.4.0 «كل شيء يعمل من أول فتح»: the gentle permission card (nothing while DEFAULTS_LIVE is off)
 const JourneyCard = lazy(() => import('../journey/JourneyCard'))
 // B12 (relay/w1/topics/times-premium.md): the premium design of this screen, in a build with VITE_POLISH_TIMES=on only.
@@ -322,8 +323,7 @@ export function PrayerTimes() {
       </Suspense>
     )
 
-  return (
-    <Screen title={s.timesTitle}>
+  const placeRow = (
       <div className="dt-placerow">
         <button type="button" className="dt-place-btn" onClick={() => setSheet('place')} aria-label={fill(s.changePlace, { place: placeName ?? s.placeTitle })}>
           <IcPin />
@@ -345,6 +345,23 @@ export function PrayerTimes() {
           <bdi>{greg}</bdi>
         </span>
       </div>
+  )
+  const nextCard = state && <NextCard state={state} now={now} t={t} friday={friday} />
+  // the place, the day and the next prayer in the rose headpiece (all-pages-1224 §5), in a build with VITE_ART_KIT=on
+  const inHead = import.meta.env.VITE_ART_KIT === 'on' && !!place && !!state
+
+  return (
+    <Screen title={s.timesTitle}>
+      {import.meta.env.VITE_ART_KIT === 'on' && inHead ? (
+        <ArtHeadpiece>
+          <div className="ilm-times">
+            {placeRow}
+            {nextCard}
+          </div>
+        </ArtHeadpiece>
+      ) : (
+        placeRow
+      )}
 
       <CityPrompt />
       {isNative() && (
@@ -363,7 +380,7 @@ export function PrayerTimes() {
         </section>
       ) : (
         <>
-          <NextCard state={state} now={now} t={t} friday={friday} />
+          {!inHead && nextCard}
           {isNative() && <LockCountdown lang={lang} />}
           <section className="dt-card dt-rows" aria-label={s.timesTitle}>
             {SIX.map((n) => (

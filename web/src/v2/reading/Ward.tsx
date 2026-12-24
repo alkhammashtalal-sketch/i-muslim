@@ -18,6 +18,7 @@ import { toWesternDigits } from '../../i18n/digits'
 import { clampKhatmaDays, KHATMA_DEFAULT_DAYS, KHATMA_MIN_DAYS, KHATMA_SUGGESTED_DAYS } from '../wird/model'
 import { WIRD } from '../wird/strings'
 import { KhatmaHadiths } from '../wird/KhatmaHadiths'
+import { ArtHeadpiece } from '../ornament/ArtKit'
 
 // «ختمتي» (add-ons 0072-add154 §٢, 0072-add163 §٢.2; board E1): a month by default, seven days shown as suggested, any
 // length from three days up; three days at the least in every plan the app makes (../wird/model.ts KHATMA_MIN_DAYS). The
@@ -105,30 +106,36 @@ export function Ward() {
   const khatmaTitle = fmt(r.khatmaIn, { n: num(ward.days) }).replace('يومًا', lang === 'ar' && ward.days >= 3 && ward.days <= 10 ? 'أيام' : 'يومًا')
   const segments = list.length <= 60
 
+  const portion = today && (
+    <>
+      <div className="rd-row-label" id="ward-today">
+        {r.wardToday}
+      </div>
+      <div className="rd-ward-big">{fmt(r[portionTitle], { n: num(done + 1) })}</div>
+      <div style={{ fontSize: '0.9375rem', marginTop: 2 }}>{fmt(r.wardFromTo, { from: label(today.from), to: label(today.to) })}</div>
+      {perPrayer >= 1 && (
+        <div className="rd-row-sub" data-testid="per-prayer">
+          {fmt(W.perPrayer, { n: num(perPrayer) })}
+        </div>
+      )}
+      {first?.key === key && (
+        <div className="rd-first rd-muted" style={{ margin: '10px 0 12px' }}>
+          <span lang="ar" dir="rtl">
+            {first.cut}
+            {first.more ? ' …' : ''}
+          </span>
+        </div>
+      )}
+    </>
+  )
+
   return (
     <div className="rd-page">
       <PageHead title={r.wardTitle} onBack={() => navigate('/quran')} />
       <section className="rd-card" style={{ padding: '14px 16px 12px' }} aria-labelledby="ward-today">
         {today ? (
           <>
-            <div className="rd-row-label" id="ward-today">
-              {r.wardToday}
-            </div>
-            <div className="rd-ward-big">{fmt(r[portionTitle], { n: num(done + 1) })}</div>
-            <div style={{ fontSize: '0.9375rem', marginTop: 2 }}>{fmt(r.wardFromTo, { from: label(today.from), to: label(today.to) })}</div>
-            {perPrayer >= 1 && (
-              <div className="rd-row-sub" data-testid="per-prayer">
-                {fmt(W.perPrayer, { n: num(perPrayer) })}
-              </div>
-            )}
-            {first?.key === key && (
-              <div className="rd-first rd-muted" style={{ margin: '10px 0 12px' }}>
-                <span lang="ar" dir="rtl">
-                  {first.cut}
-                  {first.more ? ' …' : ''}
-                </span>
-              </div>
-            )}
+            {import.meta.env.VITE_ART_KIT === 'on' ? <ArtHeadpiece>{portion}</ArtHeadpiece> : portion}
             <button type="button" className="rd-primary" onClick={() => navigate(quranPath(today.from[0], today.from[1]))}>
               <IcBook />
               {r.wardStart}

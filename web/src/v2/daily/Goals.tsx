@@ -134,7 +134,7 @@ function GoalsBefore() {
   }
 
   return (
-    <Screen title={s.goalsTitle}>
+    <Screen title={s.goalsTitle} list>
       <p className="dt-intro" ref={ink}>
         {s.goalsIntro} <b>{s.goalsIntroBold}</b>
       </p>

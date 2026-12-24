@@ -31,6 +31,7 @@ import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, t
 import { watchInk } from '../../ink-centre'
 import { ADHKAR_FOCUS } from './focus/flag'
 import { adhkarHaptics } from './focus/haptics'
+import { ArtDivider } from '../../ornament/ArtKit'
 
 /** The page's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279): the chips both ways, «متى تقال» and
  *  the sources' links up and down (their start kept). tools.css reads --ink-x/--ink-y in their padding. */
@@ -522,6 +523,7 @@ export function Adhkar() {
   return (
     <>
       <ToolHead title={s.adhkarTitle} />
+      {import.meta.env.VITE_ART_KIT === 'on' && <ArtDivider />}
       <main id="main" className={ADHKAR_FOCUS ? 'tool scroll adhkar-motion' : 'tool scroll'} ref={mainRef}>
         <div role="group" aria-label={s.categories} className="tool-chips">
           {allChips.map((c) => (
