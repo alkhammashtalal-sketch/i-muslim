@@ -777,8 +777,10 @@
 /* the two choices in one hairline pill, the chosen one on the light surface */
 .li #main .lsn .pm-mode-btn {
   position: relative;
-  flex: 1 1 7rem;
+  /* the two always side by side, under «أصلّي:» where the line cannot hold the three */
+  flex: 1 1 min(5.5rem, 40vw);
   justify-content: center;
+  text-align: center;
   min-height: 44px;
   padding: 5px 10px;
   border: 1px solid var(--hair);
