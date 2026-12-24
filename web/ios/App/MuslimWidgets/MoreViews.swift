@@ -884,9 +884,11 @@ struct FastingDaysView: View {
                         Text(more.fasting.isEmpty ? more.labels.fastingNone : data.labels.openApp)
                             .font(MWFont.plex(12 * s))
                             .foregroundColor(MW.ink)
+                            .lineLimit(4)
                         Spacer(minLength: 0)
                     } else {
-                        ForEach(Array(coming.prefix(medium ? 3 : 2).enumerated()), id: \.offset) { _, f in
+                        // the calendar's word alone needs its whole sentence: on the small one it stands by itself
+                        ForEach(Array(coming.prefix(medium ? 3 : coming.first?.kind == "sighting" ? 1 : 2).enumerated()), id: \.offset) { _, f in
                             VStack(alignment: .leading, spacing: 0) {
                                 Text(dayText(data, f))
                                     .font(MWFont.plex(10.5 * s, .medium))
@@ -898,6 +900,7 @@ struct FastingDaysView: View {
                                     Text(f.status)
                                         .font(MWFont.plex(10.5 * s))
                                         .foregroundColor(MW.muted)
+                                        .lineLimit(f.kind == "sighting" ? 4 : 1)
                                 }
                             }
                         }
