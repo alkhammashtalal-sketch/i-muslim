@@ -15,4 +15,4 @@
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Used only when you choose to add an event or the occasions to your calendar. The app can add events but cannot read your calendar.";
 
 /* The Fajr alarm (0072-add34 §ب6): AlarmKit, asked only from your tap on its switch. */
-"NSAlarmKitUsageDescription" = "So each prayer’s adhan is heard at its time in the voice of the muezzin you chose, even when the phone is on silent or in a Focus, and for the Fajr alarm if you turn it on. You can turn it off in the adhan settings at any time.";
+"NSAlarmKitUsageDescription" = "So each prayer’s adhan is heard at its time in the voice of the muezzin you chose, even when the phone is on silent or in a Focus, and for the Fajr alarm, the suhoor alarm and your goals’ alarms if you turn them on. You can turn any of them off in the app at any time.";

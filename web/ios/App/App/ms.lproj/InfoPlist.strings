@@ -14,4 +14,4 @@
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Digunakan hanya apabila anda memilih untuk menambah acara atau peristiwa ke kalendar anda. Aplikasi boleh menambah acara tetapi tidak boleh membaca kalendar anda.";
 
 /* Penggera Subuh (0072-add34 §ب6) */
-"NSAlarmKitUsageDescription" = "Supaya azan setiap solat kedengaran pada waktunya dengan suara muazin pilihan anda, walaupun telefon senyap atau dalam Fokus, dan untuk penggera Subuh jika anda menghidupkannya. Anda boleh mematikannya dalam tetapan azan pada bila-bila masa.";
+"NSAlarmKitUsageDescription" = "Supaya azan setiap solat kedengaran pada waktunya dengan suara muazin pilihan anda, walaupun telefon senyap atau dalam Fokus, dan untuk penggera Subuh, penggera sahur dan penggera matlamat anda jika anda menghidupkannya. Anda boleh mematikan mana-mana daripadanya dalam aplikasi pada bila-bila masa.";

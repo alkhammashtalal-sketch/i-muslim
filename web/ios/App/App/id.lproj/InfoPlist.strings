@@ -14,4 +14,4 @@
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Hanya digunakan saat Anda memilih menambahkan acara atau momen ke kalender Anda. Aplikasi dapat menambahkan acara, tetapi tidak dapat membaca kalender Anda.";
 
 /* Alarm Subuh (0072-add34 §ب6) */
-"NSAlarmKitUsageDescription" = "Agar azan setiap salat terdengar pada waktunya dengan suara muazin pilihan Anda, meski ponsel senyap atau dalam Fokus, dan untuk alarm Subuh jika Anda menyalakannya. Anda dapat mematikannya di pengaturan azan kapan saja.";
+"NSAlarmKitUsageDescription" = "Agar azan setiap salat terdengar pada waktunya dengan suara muazin pilihan Anda, meski ponsel senyap atau dalam Fokus, dan untuk alarm Subuh, alarm sahur, dan alarm target Anda jika Anda menyalakannya. Anda dapat mematikan yang mana pun di aplikasi kapan saja.";
