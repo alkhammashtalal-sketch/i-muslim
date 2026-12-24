@@ -33,7 +33,7 @@ export function Screen({ title, children, light }: { title: string; children: Re
   // read lazily, use-ink.ts): the header's parent, the whole screen, watched
   const ink = useInk(true, DAILY_INK)
   return (
-    <div className="dt-screen" data-light={light}>
+    <div className={light ? 'dt-screen dt-lit' : 'dt-screen'} data-light={light}>
       {light && (
         <div className="dt-light" aria-hidden="true" data-testid="screen-light">
           <TimeLayer part="paper" light={light} rtl={rtl} ground />

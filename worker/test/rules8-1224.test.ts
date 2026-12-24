@@ -116,7 +116,7 @@ describe('«ضوء الوقت» on the prayer times', () => {
     expect(pt).toContain('<Screen title={s.timesTitle} light={light}>')
     const screen = read('web/src/v2/daily/Screen.tsx')
     expect(screen).toContain("import { TimeLayer } from './names/time-layers-lazy'")
-    expect(screen).toContain('<div className="dt-screen" data-light={light}>')
+    expect(screen).toContain("<div className={light ? 'dt-screen dt-lit' : 'dt-screen'} data-light={light}>")
     expect(screen).toContain('<TimeLayer part="paper" light={light} rtl={rtl} ground />')
     expect(screen).toContain("{light === 'night' && <TimeLayer part=\"stars\" whole={STARS_CLEAR} />}")
   })
@@ -132,9 +132,9 @@ describe('«ضوء الوقت» on the prayer times', () => {
     // time-light.css's own: the night's link, and the two inks of a lit day time
     const own = read('web/src/v2/daily/names/time-light.css')
     for (const v of ['--azure: #bcd0f7;', '--gold-dark: #5a4213;', '--muted: #4e4336;']) expect(own).toContain(v)
-    expect(css).toMatch(/\.dt-screen\[data-light='night'\] \{[^}]*--azure: #bcd0f7;[^}]*--focus: #bcd0f7;/)
-    expect(css).toMatch(/\[data-light='fajr'\],\s*\.dt-screen\[data-light='morning'\],\s*\.dt-screen\[data-light='asr'\],\s*\.dt-screen\[data-light='maghrib'\] \{\s*--gold-dark: #5a4213;\s*--muted: #4e4336;/)
-    const paper = css.match(/\.dt-screen\[data-light\] \.dt-card,\s*\.dt-screen\[data-light\] dialog,\s*\.dt-screen\[data-light\] \.v2-icon-btn,\s*\.dt-screen\[data-light\] \.dt-btn,\s*\.dt-screen\[data-light\] \.dt-chip \{([^}]*)\}/)![1]
+    expect(css).toMatch(/\.dt-lit\[data-light='night'\] \{[^}]*--azure: #bcd0f7;[^}]*--focus: #bcd0f7;/)
+    expect(css).toMatch(/\[data-light='fajr'\],\s*\.dt-lit\[data-light='morning'\],\s*\.dt-lit\[data-light='asr'\],\s*\.dt-lit\[data-light='maghrib'\] \{\s*--gold-dark: #5a4213;\s*--muted: #4e4336;/)
+    const paper = css.match(/\.dt-lit\[data-light\] \.dt-card,\s*\.dt-lit\[data-light\] dialog,\s*\.dt-lit\[data-light\] \.v2-icon-btn,\s*\.dt-lit\[data-light\] \.dt-btn,\s*\.dt-lit\[data-light\] \.dt-chip \{([^}]*)\}/)![1]
     // every ink a light changes is given back there as tokens.css has it
     const tokens = read('web/src/styles/tokens.css')
     for (const v of ['text', 'muted', 'gold-dark', 'primary', 'azure']) {
@@ -143,12 +143,23 @@ describe('«ضوء الوقت» on the prayer times', () => {
     }
   })
 
+  it('its sheet reaches this frame alone: the premium pages carry `.dt-screen` and `data-light` too, and must not get its status area', () => {
+    const css = read('web/src/v2/daily/times-light.css').replace(/\/\*[^]*?\*\//g, '')
+    const selectors = [...css.matchAll(/(?:^|[}{])\s*([^{}@]+)\{/g)].flatMap((m) => m[1].split(',').map((x) => x.trim()))
+    expect(selectors.length).toBeGreaterThan(15) // the sheet is read, not an empty list
+    for (const sel of selectors) expect(sel).toMatch(/^\.dt-(lit\[data-light|light$)/)
+    // the class is this frame's and nobody else's
+    const page = read('web/src/v2/polish/empty/PremiumPage.tsx')
+    expect(page).toContain('`dt-screen pe pe-enter')
+    expect(page).not.toContain('dt-lit')
+  })
+
   it('the backdrop covers the phone screen with its status area; by night the words off the cards in the paper’s colour; nothing moves', () => {
     const css = read('web/src/v2/daily/times-light.css')
     // the screen under the status area and the home indicator (premium-empty.css .pe), the light held from the very top
-    expect(css).toMatch(/\.dt-screen\[data-light\] \{[^}]*margin-top: calc\(-1 \* env\(safe-area-inset-top\)\);[^}]*padding-top: env\(safe-area-inset-top\);/)
+    expect(css).toMatch(/\.dt-lit\[data-light\] \{[^}]*margin-top: calc\(-1 \* env\(safe-area-inset-top\)\);[^}]*padding-top: env\(safe-area-inset-top\);/)
     expect(css).toMatch(/\.dt-light \{\s*position: sticky;\s*top: calc\(-1 \* env\(safe-area-inset-top\)\);/)
-    expect(css).toMatch(/\.dt-screen\[data-light='night'\] \{\s*--text: #f3ead6;/)
+    expect(css).toMatch(/\.dt-lit\[data-light='night'\] \{\s*--text: #f3ead6;/)
     expect(css).not.toMatch(/(transition|animation)[a-z-]*\s*:/)
     expect(css).not.toMatch(/:is\(|:where\(/)
   })

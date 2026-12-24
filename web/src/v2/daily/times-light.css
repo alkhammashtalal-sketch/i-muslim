@@ -9,8 +9,11 @@
  *  - By night: the lapis drawn once as cover with SkyLight's night (PaperLight `ground`), the widget's stars clear of
  *    every text and box (PageStars), the words off the cards in the paper's colour; the cards, the buttons and the sheets
  *    keep the day's paper and ink (a lit page on the lapis, as the premium pages, polish/empty/premium-empty.css).
- *  Nothing moves: no transition, so none with reduced motion either. */
-.dt-screen[data-light] {
+ *  Nothing moves: no transition, so none with reduced motion either.
+ *  `.dt-lit` is this frame's own class, never `.dt-screen[data-light]`: the premium pages (polish/empty/PremiumPage.tsx)
+ *  are `.dt-screen` with `data-light` too, and this sheet, once read, gave them a second status area over their painted
+ *  head: a band of plain paper under the clock (seen on the simulator, 24 December). */
+.dt-lit[data-light] {
   /* the screen under the status area and the home indicator, as the premium pages (premium-empty.css .pe): the shell's
    * column keeps both insets as padding, and a fixed layer stops at them in the phone's web view */
   position: relative;
@@ -35,11 +38,11 @@
     var(--sky) 0 0 / 100% 150px no-repeat,
     var(--bg);
 }
-.dt-screen[data-light='night'],
-.dt-screen[data-light='night'] .dt-light {
+.dt-lit[data-light='night'],
+.dt-lit[data-light='night'] .dt-light {
   background: #0f1f45;
 }
-.dt-screen[data-light='night'] {
+.dt-lit[data-light='night'] {
   --text: #f3ead6;
   --muted: #c9cfe0;
   --gold-dark: #e2c27c;
@@ -51,19 +54,19 @@
 }
 /* In a lit day time the small lines off the cards a shade deeper, time-light.css's own two inks: the warm light deepens
  * the paper most at the foot of the screen (the privacy line, #696053 there: 4.1:1 at Asr, 3.6:1 at Maghrib). */
-.dt-screen[data-light='fajr'],
-.dt-screen[data-light='morning'],
-.dt-screen[data-light='asr'],
-.dt-screen[data-light='maghrib'] {
+.dt-lit[data-light='fajr'],
+.dt-lit[data-light='morning'],
+.dt-lit[data-light='asr'],
+.dt-lit[data-light='maghrib'] {
   --gold-dark: #5a4213;
   --muted: #4e4336;
 }
 /* what is drawn on its own paper or glass keeps the day's ink, in every light */
-.dt-screen[data-light] .dt-card,
-.dt-screen[data-light] dialog,
-.dt-screen[data-light] .v2-icon-btn,
-.dt-screen[data-light] .dt-btn,
-.dt-screen[data-light] .dt-chip {
+.dt-lit[data-light] .dt-card,
+.dt-lit[data-light] dialog,
+.dt-lit[data-light] .v2-icon-btn,
+.dt-lit[data-light] .dt-btn,
+.dt-lit[data-light] .dt-chip {
   --text: #1d1914;
   --muted: #696053;
   --gold-dark: #795d24;
@@ -71,12 +74,12 @@
   --azure: #1e3a6b;
 }
 /* the ring round a control on the paper; a button on the lapis itself keeps the light one, drawn outside it */
-.dt-screen[data-light] .dt-card,
-.dt-screen[data-light] dialog {
+.dt-lit[data-light] .dt-card,
+.dt-lit[data-light] dialog {
   --focus: #1e3a6b;
 }
-.dt-screen[data-light='night'] .dt-card,
-.dt-screen[data-light='night'] dialog {
+.dt-lit[data-light='night'] .dt-card,
+.dt-lit[data-light='night'] dialog {
   color: var(--text);
 }
 /* Increased contrast or inverted colours: the night keeps its sky, the day its plain paper (time-light.css). */
