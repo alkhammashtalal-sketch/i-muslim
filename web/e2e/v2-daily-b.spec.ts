@@ -1,6 +1,9 @@
 import { openFolds } from './fold'
 import { expect, test, type Page } from '@playwright/test'
 import { DATA, namesRoute } from './names-stub'
+import { chooseMode } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // The daily tools of reply 0032 D-5, D-6, D-8, D-10 and D-11 (adhkar, tasbih, the Beautiful Names, the page view and
 // word meanings) on a preview of next. Never against the live link:
@@ -124,10 +127,10 @@ test('names: one page (add-on 0072-add1): the book’s words and sheets kept, th
 
 test('page view: «صفحة» shows the ayat by page, with no note of ours about a source (final-review-1224 أ4.4)', async ({ page }) => {
   await page.goto('/quran/2?lang=ar')
-  await page.getByRole('radio', { name: 'صفحة' }).click()
+  await chooseMode(page, 'mushaf')
   await expect(page.locator('.mushaf section').first()).toBeVisible()
   await expect(page.getByText('تقسيم الأسطر ينتظر مصدره')).toHaveCount(0)
-  await page.getByRole('radio', { name: 'آيات' }).click()
+  await chooseMode(page, 'ayah')
   await expect(page.getByText('تقسيم الأسطر ينتظر مصدره')).toHaveCount(0)
 })
 

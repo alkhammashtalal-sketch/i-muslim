@@ -5,6 +5,9 @@ import { DIST, nativeApp } from './helpers/native-offline'
 import { OFFLINE_LINE } from '../src/offline-line/strings'
 import { DOWNLOADS } from '../src/quran/download-strings'
 import { openSettings } from './helpers/look'
+import { closeSheet, openOptions } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // «بلا إنترنت» (B11 of release 1.3, add-on 0072-add160 §ب11): the native build run as the iPhone app (and once as the
 // Android app) with no connection, one test per group of screens (the audit: relay/w1/0072-review-queue/offline-1.3/
@@ -193,16 +196,18 @@ for (const os of ['ios', 'android'] as const)
     if (os === 'android') await page.addInitScript(() => ((window as unknown as { CapacitorCustomPlatform: { name: string } }).CapacitorCustomPlatform = { name: 'android' }))
     await open(page, '/quran/112?lang=ar')
     expect(asked).toEqual([])
-    const dl = page.getByTestId('sura-download')
+    const options = await openOptions(page)
+    const dl = options.getByTestId('sura-download')
     await expect(dl).toContainText('تنزيل (')
     await dl.click()
-    await expect(page.getByTestId('sura-downloaded')).toHaveText(DOWNLOADS.ar.downloaded)
+    await expect(options.getByTestId('sura-downloaded')).toHaveText(DOWNLOADS.ar.downloaded)
+    await closeSheet(page)
     expect(asked).toHaveLength(1)
     await offline()
     await page.evaluate(() => window.dispatchEvent(new Event('offline')))
     const listen = page.locator('.listen-bar .listen-main')
     await expect(listen).toBeEnabled()
-    await expect(page.locator('.listen-bar .listen-note')).toHaveCount(0)
+    await expect(page.locator('#reading-line')).not.toHaveText('التلاوة تحتاج اتصالًا')
     await listen.click()
     await expect(page.locator('.listen-bar .listen-stop')).toBeVisible()
     // It plays the phone's own file (capacitor://localhost/_capacitor_file_… on iOS), never mp3quran's.

@@ -30,3 +30,9 @@ export async function closeSheet(page: Page) {
   await page.keyboard.press('Escape')
   await expect(page.locator('dialog[open]')).toHaveCount(0)
 }
+
+/** «عن هذه الطبعة والتلاوة»: the recitation's source, a link with the reciter's name (it stood under «استمع»). */
+export async function openCredit(page: Page): Promise<Locator> {
+  await openRow(page, 'about')
+  return page.getByTestId('about-reading').locator('.listen-credit a')
+}

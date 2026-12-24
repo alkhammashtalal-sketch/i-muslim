@@ -7,6 +7,9 @@ import { RECITATION } from '../src/quran/recitation-strings'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
 import { textView } from './helpers/text-view'
+import { closeSheet, openCredit, openOptions } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // The reciters the reader lacked (add-on 0072-add160 §ب3): al-Shuraim and al-Minshawi heard ayah by ayah like the
 // reciters before them, at 390 in Arabic and English; a sura mp3quran has in a voice with no timing that passed the
@@ -67,7 +70,8 @@ for (const lang of ['ar', 'en'] as const)
       await page.goto(`/quran/1?lang=${lang}`)
       const t = RECITATION[lang]
       const credit = lang === 'ar' ? `التلاوة بصوت ${nameIn(r, lang)} · موقع إم بي ثري قرآن` : `Recited by ${nameIn(r, lang)} · mp3quran.net`
-      await expect(page.locator('.listen-bar .listen-credit a')).toHaveText(credit)
+      await expect(await openCredit(page)).toHaveText(credit)
+      await closeSheet(page)
       await expect(page.getByTestId('listen-whole')).toHaveCount(0)
       await page.locator('.listen-bar .listen-main').click()
       // The ayat lit one after another as the timing says, as for the reciters before.
@@ -75,7 +79,7 @@ for (const lang of ['ar', 'en'] as const)
       await expect(page.locator('#a-3.is-reciting')).toBeVisible({ timeout: 10_000 })
       expect(timings).toContain(`/recitation/${r.read}/1.json`)
       expect(mp3.some((u) => u.includes(`${folder(r.server)}001.mp3`))).toBe(true)
-      await expect(page.locator('.listen-bar .listen-main')).toHaveText(t.pause)
+      await expect(page.locator('.listen-bar .listen-main')).toHaveAccessibleName(t.pause)
       if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `ayah-${r.read}-${lang}.png`) })
       await page.locator('.listen-bar .listen-stop').click()
       await expect(page.locator('.is-reciting')).toHaveCount(0)
@@ -92,9 +96,10 @@ for (const lang of ['ar', 'en'] as const)
     await page.goto(`/quran/${WHOLE}?lang=${lang}`)
     await expect(page.getByTestId('listen-whole')).toHaveText(RECITATION[lang].wholeOnly)
     // The ayah options are not offered for it.
-    await expect(page.locator('.listen-bar .listen-player')).toHaveCount(0)
+    await expect((await openOptions(page)).getByTestId('open-repeat')).toHaveCount(0)
+    await closeSheet(page)
     await page.locator('.listen-bar .listen-main').click()
-    await expect(page.locator('.listen-bar .listen-main')).toHaveText(RECITATION[lang].pause)
+    await expect(page.locator('.listen-bar .listen-main')).toHaveAccessibleName(RECITATION[lang].pause)
     await expect.poll(() => mp3.some((u) => u.includes(`${folder(minshawi.server)}${String(WHOLE).padStart(3, '0')}.mp3`))).toBe(true)
     await expect(page.locator('.is-reciting')).toHaveCount(0)
     // No timing is asked for a sura heard whole (none is made up).
@@ -106,7 +111,7 @@ for (const lang of ['ar', 'en'] as const)
 test('the default is al-Sudais for whoever changes nothing', async ({ page }) => {
   await fakeRecitation(page)
   await page.goto('/quran/1?lang=ar')
-  await expect(page.locator('.listen-bar .listen-credit a')).toHaveText('التلاوة بصوت عبدالرحمن السديس · موقع إم بي ثري قرآن')
+  await expect(await openCredit(page)).toHaveText('التلاوة بصوت عبدالرحمن السديس · موقع إم بي ثري قرآن')
 })
 
 for (const lang of ['ar', 'en'] as const)

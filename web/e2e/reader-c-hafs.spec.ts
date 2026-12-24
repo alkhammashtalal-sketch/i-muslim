@@ -3,6 +3,9 @@ import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { expect, test, type Page } from '@playwright/test'
 import { DISPLAY } from '../src/v2/reading/display-strings'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Add-on 0072-add62 §4, agent (ج): «حفص العثماني» (the King Fahd Complex's «KFGQPC HAFS Uthmanic Script» 0.13) as a
 // third face in «الخط والحجم»: one option, one tap, the text unchanged. And in WebKit, the iPhone's engine, every one
@@ -50,7 +53,7 @@ test('«حفص العثماني»: one tap in «الخط والحجم»; the sur
   await page.goto('/quran/2?lang=ar')
   await expect(page.locator('#a-4')).toBeVisible()
   const text = (await page.locator('.ayah-line').allInnerTexts()).join('\n')
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   const sheet = page.locator('dialog.sheet[open]')
   const chip = sheet.getByRole('button', { name: DISPLAY.ar.hafs })
   await expect(chip).toBeVisible()

@@ -5,6 +5,9 @@ import config from '../src/config/recitation.json' with { type: 'json' }
 import { ALL_RECITERS } from './helpers/all-reciters'
 import { PLAYER } from '../src/v2/reading/player-strings'
 import { fakeRecitation } from './helpers/fake-recitation'
+import { closeSheet, openOptions, openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 const PHOTO_IDS = new Set(
   [...fs.readFileSync(path.resolve(import.meta.dirname, '../src/v2/reading/ReciterAvatar.tsx'), 'utf8').match(/RECITER_PHOTOS[^{]*\{([^}]*)\}/)![1].matchAll(/(\d+):/g)].map((m) => Number(m[1])),
@@ -12,7 +15,7 @@ const PHOTO_IDS = new Set(
 const WITH_PHOTO = ALL_RECITERS.filter((r) => PHOTO_IDS.has(r.read) || (r.like !== undefined && PHOTO_IDS.has(r.like))).length
 
 // «تُتلى الآن» (reply 0047 §4, board RepeatAfter) on a preview of next (never the live link): from the sura page,
-// «خيارات التلاوة» and «تغيير القارئ» under «استمع»; in the sheet the reciter and «تغيير القارئ», the sura, the ayah
+// «تكرار الآيات» and «القارئ» in «…»; in the sheet the reciter and «تغيير القارئ», the sura, the ayah
 // being recited as stored, «الآية ٥ من ٨» over a bar, the previous and next ayah, and the four options: the repeat,
 // the speed, what follows the sura, the sleep timer. Nothing real is fetched from mp3quran (fake-recitation.ts).
 //   cd web && BASE_URL=http://localhost:8796 npx playwright test e2e/v2-0047-player.spec.ts --project=mobile --workers=2
@@ -46,8 +49,8 @@ const watchRates = (page: Page) =>
       },
     })
   })
-const openPlayer = async (page: Page, label = ar.open) => {
-  await page.locator('.listen-bar').getByRole('button', { name: label }).click()
+const openPlayer = async (page: Page) => {
+  await openRow(page, 'repeat')
   const sheet = page.getByTestId('now-playing')
   await expect(sheet).toBeVisible()
   return sheet
@@ -58,8 +61,10 @@ test('الشرح: «الآية ١ من ٨», the reciter and his line, the sura,
   await page.goto('/quran/94?lang=ar')
   const sura = await (await page.request.get('/api/sura/94')).json()
   const bar = page.locator('.listen-bar')
-  await expect(bar.getByRole('button', { name: ar.open })).toBeVisible()
-  await expect(bar.getByRole('button', { name: ar.changeReciter })).toBeVisible()
+  const options = await openOptions(page)
+  await expect(options.getByTestId('open-repeat')).toContainText(ar.repeatOff)
+  await expect(options.getByTestId('open-reciter')).toContainText(first.name.ar)
+  await closeSheet(page)
   // Idle: the sheet's own title, the first ayah, «الآية ١ من ٨».
   let sheet = await openPlayer(page)
   await expect(page.locator('dialog.sheet[open] h2, dialog.sheet[open] .sheet-title').first()).toHaveText(ar.title)
@@ -99,7 +104,7 @@ test('الشرح: «الآية ١ من ٨», the reciter and his line, the sura,
     await sheet.locator('.rd-avatar').scrollIntoViewIfNeeded()
     await page.screenshot({ path: path.join(SHOTS, 'player-ar-390.png'), animations: 'disabled' })
   }
-  // The bar under «استمع» says it too.
+  // The player at the foot says it too.
   await page.keyboard.press('Escape')
   await expect(bar.locator('.listen-now')).toHaveText('الآية ١ من ٨')
   // A press on the ayah opens its tafsir (the ayah sheet), and the player closes.
@@ -173,7 +178,7 @@ test('after the sura: «التالية تلقائيًا» goes on to the next su
   await expect(again.getByTestId('np-after').locator('.np-tile-value')).toHaveText(ar.afterStop)
   await page.keyboard.press('Escape')
   await page.locator('.listen-bar .listen-main').click()
-  await expect(page.locator('.listen-bar .listen-main')).toHaveText('استمع', { timeout: 10_000 })
+  await expect(page.locator('.listen-bar .listen-main')).toHaveAccessibleName('استمع', { timeout: 10_000 })
   await expect(page).toHaveURL(/\/quran\/112(\?|$)/)
   // Kept on the device.
   await page.reload()
@@ -211,7 +216,7 @@ test('English, and at 135% text: nothing wider than the sheet, every control 44 
   await fakeRecitation(page, { timing: () => steps(8, 20_000) })
   await page.setViewportSize({ width: 375, height: 812 })
   await page.goto('/quran/94?lang=en')
-  let sheet = await openPlayer(page, en.open)
+  let sheet = await openPlayer(page)
   await expect(sheet.getByTestId('np-ayah-of')).toHaveText('Verse 1 of 8')
   await expect(sheet.getByTestId('np-speed').locator('.np-tile-value')).toHaveText(en.speedNormal)
   if (SHOTS) await page.locator('dialog.sheet[open]').screenshot({ path: path.join(SHOTS, 'player-en.png'), animations: 'disabled' })
@@ -219,7 +224,7 @@ test('English, and at 135% text: nothing wider than the sheet, every control 44 
   for (const lang of ['ar', 'en'] as const) {
     await page.goto(`/quran/94?lang=${lang}`)
     await page.evaluate(() => (document.documentElement.style.fontSize = '135%'))
-    sheet = await openPlayer(page, PLAYER[lang].open)
+    sheet = await openPlayer(page)
     const bad = await sheet.evaluate((root) => {
       const box = root.getBoundingClientRect()
       const out: string[] = []
