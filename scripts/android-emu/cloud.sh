@@ -8,6 +8,7 @@
 #   audio   the adhan, «منبّه السحور» and the recitation with the app closed and the screen locked, after a restart, and with
 #           the exact-alarm grant withdrawn; on 17 again under the background audio hardening «enable» then «throw»
 #           (developer.android.com/about/versions/17/changes/bg-audio)
+#   tap     a tap on the adhan's own notification, on a day of Ramadan and on an ordinary day: the page it opens
 #   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 34, 35, 36, 37.0.
 # THE DATA: data/ is not in git (CLAUDE.md §7), so the app is built without the offline copy. No secret, no key of ours (a
 # debug build). A run starts from an empty machine, so nothing is ever deleted here.
@@ -147,7 +148,7 @@ Y
 }
 
 # ---- the adhan, the suhoor and the recitation (final-review-1224 أ1)
-# plan <id:note:seconds ahead> …: the adhan's kept list written with the app's process gone, then set as after a clock change
+# plan <id:note:seconds ahead[:prayer]> …: the adhan's kept list written with the app's process gone, then set as after a clock change
 plan() {
   local n; n=$(now)
   python3 -I - "$n" "$@" > "$OUT/prefs.xml" <<'Y'
@@ -155,8 +156,8 @@ import sys,json
 from xml.sax.saxutils import escape
 now=int(sys.argv[1]); it=[]
 for a in sys.argv[2:]:
-    i,n,o=a.split(':'); note=n=='1'
-    it.append(dict(id=int(i),at=(now+int(o))*1000,prayer='x',file='' if note else 'muslim-test-000000000000.wav',title='T'+i,body='b',ntitle='N'+i,chan='',note=note))
+    i,n,o,p=(a+':x').split(':')[:4]; note=n=='1'
+    it.append(dict(id=int(i),at=(now+int(o))*1000,prayer=p,file='' if note else 'muslim-test-000000000000.wav',title='T'+i,body='b',ntitle='N'+i,chan='',note=note))
 s=json.dumps(dict(items=it,stop='stop',volume=1.0,channel='adhan'))
 print("<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n<string name=\"saved\">"+escape(s,{'"':'&quot;'})+"</string>\n</map>")
 Y
@@ -184,12 +185,7 @@ recite() {
   sleep 14; heard "recite-$1-open" USAGE_MEDIA; asleep; sleep 45; heard "recite-$1-locked" USAGE_MEDIA; hard "recite-$1"; quiet_
 }
 audio() {
-  python3 -I - "$OUT/tone.wav" <<'Y'
-import math,struct,sys,wave
-w=wave.open(sys.argv[1],'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050)
-w.writeframes(b''.join(struct.pack('<h',int(9000*math.sin(2*math.pi*440*i/22050))) for i in range(22050*90))); w.close()
-Y
-  phone && inst "$APK" || return 1
+  tone; phone && inst "$APK" || return 1
   # the welcome behind it, as a user who has been through it (page.mjs seeds the same)
   node "$HERE/page.mjs" seed || true
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
@@ -207,12 +203,41 @@ Y
   crashes
 }
 
+# ---- a tap on the adhan's own notification (QUEUE 24 Dec 23:42 item 12)
+tone() {
+  python3 -I - "$OUT/tone.wav" <<'Y'
+import math,struct,sys,wave
+w=wave.open(sys.argv[1],'wb'); w.setnchannels(1); w.setsampwidth(2); w.setframerate(22050)
+w.writeframes(b''.join(struct.pack('<h',int(9000*math.sin(2*math.pi*440*i/22050))) for i in range(22050*90))); w.close()
+Y
+}
+# tapped <what> <the page wanted> <id:note:seconds:prayer> <seconds to wait> <the notification's title>
+tapped() {
+  log "== $1"; plan "$3"; asleep; sleep "$4"; awake; sh_ cmd statusbar expand-notifications; sleep 4; pic "tap-shade-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"
+  press "$5" || { verdict 1 "$1: the notification is there"; return; }
+  sleep 3; node "$HERE/page.mjs" at "$2" "$1" || BAD=1; pic "tap-page-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"; quiet_
+}
+tap() {
+  tone; phone && inst "$APK" || return 1
+  node "$HERE/page.mjs" seed || true
+  sh_ settings put global auto_time 0; sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
+  sh_ date -u 021514002027.00 > /dev/null; sleep 3; log "the phone's day: $(sh_ date | tr -d '\r') (8 Ramadan 1448 on the calendar)"
+  tapped "Ramadan, the Maghrib's adhan" /today/ramadan 50:0:60:maghrib 68 T50
+  tapped "Ramadan, the Isha's adhan" /today/times 51:0:60:isha 68 T51
+  sh_ appops set $ID SCHEDULE_EXACT_ALARM deny; sleep 2
+  tapped "Ramadan, the grant withdrawn: the Maghrib's own notification" /today/ramadan 52:1:60:maghrib 170 N52
+  sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
+  sh_ date -u 030914002027.00 > /dev/null; sleep 3; log "the phone's day: $(sh_ date | tr -d '\r') (the day after the 29th of Ramadan)"
+  tapped "the day that may be the Eid, the Maghrib's adhan" /today/times 53:0:60:maghrib 68 T53
+  crashes
+}
+
 back() {
   phone && inst "$APK" || return 1
   node "$HERE/page.mjs" back || BAD=1
 }
 
-case "${1:-}" in build | back | exact | audio) ;; *) echo "cloud.sh build | back | exact | audio" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | exact | audio | tap) ;; *) echo "cloud.sh build | back | exact | audio | tap" >&2; exit 2 ;; esac
 [ "$1" = build ] || { API=${API:?}; APK=${APK:?}; date > "$RES"; }
 "$1"; r=$?
 [ -n "$EPID" ] && { "$ADB" logcat -d > "$OUT/logcat.txt" 2>/dev/null; "$ADB" emu kill > /dev/null 2>&1; }

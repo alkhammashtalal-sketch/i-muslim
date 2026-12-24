@@ -253,7 +253,25 @@ if (what === 'listen') {
     process.exit(1)
   }
 }
-if (what !== 'back') (console.error('page.mjs back | seed | listen'), process.exit(2))
+if (what === 'at') {
+  // the page a notification's tap opened: the running app's own address, no start of ours
+  const [, , , want, name] = process.argv
+  let got = 'no page'
+  try {
+    await attach()
+    for (const end = Date.now() + 60_000; Date.now() < end; await sleep(500)) {
+      got = await js('location.pathname + location.search').catch(() => got)
+      if (got.split('?')[0] === want) break
+    }
+  } catch (e) {
+    got = e.message.split('\n')[0]
+  }
+  await sleep(4000)
+  const ok = got.split('?')[0] === want && front()
+  say(`${ok ? 'PASS' : 'FAIL'} ${name}: opens ${got}${ok ? '' : ` (wanted ${want}; in front: ${front()})`}`)
+  process.exit(ok ? 0 : 1)
+}
+if (what !== 'back') (console.error('page.mjs back | seed | listen | at'), process.exit(2))
 await backButton()
 say(bad ? `${bad} not as wanted` : 'all as wanted')
 process.exit(bad ? 1 : 0)

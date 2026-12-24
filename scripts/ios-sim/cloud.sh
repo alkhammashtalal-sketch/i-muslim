@@ -35,6 +35,9 @@ build() {
     perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  { const p = (t as { path?: string }).path; if (p) history.replaceState(null, "", p) }\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
     grep -q 'path?: string }).path' "$APP/web/src/sky-test.ts" && echo "the test hook's path added to this older line" >> "$RES" || { echo "no path in the test hook" >> "$RES"; return 1; }
   fi
+  # «points down» on any page, not the reading screens (.dt-screen) alone, as far as it goes: the same test hook's own line
+  perl -0pi -e 's/if \(sc && sc\.scrollHeight > sc\.clientHeight \+ y\) sc\.scrollTop = y\n\s*else if \(\+\+tries < 40\) setTimeout\(go, 150\)/const long = (e: Element | null): e is HTMLElement => !!e && e.scrollHeight > e.clientHeight + 60 && (e === document.scrollingElement || \/auto|scroll\/.test(getComputedStyle(e).overflowY))\n      const on = long(sc) ? sc : [document.scrollingElement, ...document.querySelectorAll("main, main *")].find(long)\n      if (on) on.scrollTop = y\n      if (++tries < 40) setTimeout(go, 150)/' "$APP/web/src/sky-test.ts"
+  grep -q 'const on = long(sc)' "$APP/web/src/sky-test.ts" && echo "the test hook scrolls any page" >> "$RES"
   # npm run build:native without the steps that read data/ (they skip here) and without the offline copy
   (cd "$APP/web" && npx tsc -b && npx vite build --mode native) > "$OUT/web.log" 2>&1 || { echo "web build failed" >> "$RES"; tail -40 "$OUT/web.log"; return 1; }
   (cd "$APP/web" && npx cap sync ios && git checkout -- ios/App/CapApp-SPM/Package.swift) > "$OUT/cap.log" 2>&1 || { echo "cap sync failed" >> "$RES"; tail -40 "$OUT/cap.log"; return 1; }
