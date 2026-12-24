@@ -17,7 +17,7 @@
 // (Safari 18+) and the same slide in CSS before it, every button pressed visibly, the sheet following the finger, and
 // with «تقليل الحركة» a fade or nothing. Time light (CLAUDE.md §8): the paper of the time by day, the sky and its stars
 // by night, as «هو الله» (names/TimeLayers.tsx).
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type MouseEvent as RMouseEvent, type PointerEvent as RPointerEvent } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type HTMLAttributes, type MouseEvent as RMouseEvent, type PointerEvent as RPointerEvent, type ReactNode, type RefObject } from 'react'
 import { flushSync } from 'react-dom'
 import { useI18n } from '../../../../i18n'
 import { langDir } from '../../../../../../shared/langs'
@@ -43,7 +43,7 @@ import { FOCUS_TEXT } from './strings-focus'
 import '../../../motion/motion.css'
 import './focus.css'
 
-type Props = {
+export type FocusProps = {
   part: AdhkarPart
   items: AdhkarItem[] | undefined
   error: boolean
@@ -54,6 +54,35 @@ type Props = {
   notes: NotesFile | null
   m2: ReturnType<typeof useMethod2>
   onList: () => void
+}
+
+/** What this page is and does, for another drawing of it («حبر», theme/adhkar/FocusInk.tsx): its state and its moves, every
+ *  one the page's own, and the places its swipe and its slide work on. */
+export type FocusView = {
+  root: RefObject<HTMLDivElement | null>
+  stageRef: RefObject<HTMLElement | null>
+  cardRef: RefObject<HTMLElement | null>
+  moreRef: RefObject<HTMLButtonElement | null>
+  /** The swipe's handlers, for the scroller. */
+  stage: HTMLAttributes<HTMLDivElement>
+  h: AdhkarItem | null
+  at: number | null
+  n: number
+  /** The count said and the number the hadith states (0: none); how full its ring is; whether the dhikr is said. */
+  c: number
+  total: number
+  ring: number
+  said: boolean
+  ended: boolean
+  segs: ReturnType<typeof segments>
+  tr: ReturnType<typeof withMethod2>
+  labelled: boolean
+  enter: 'left' | 'right' | 'fade' | null
+  sheet: boolean
+  setSheet: (open: boolean) => void
+  tap: () => void
+  go: (to: number, how: 'next' | 'prev') => void
+  back: () => void
 }
 
 /** The framed texts centred by their ink (CLAUDE.md §8, Talal 3 Dec 09:43): focus.css reads --ink-x/--ink-y in their padding. */
@@ -131,7 +160,7 @@ export function SheetBody({ h, part, notes, fold = false }: { h: AdhkarItem; par
   )
 }
 
-export default function AdhkarFocus({ part, items, error, onRetry, opened, say, notes, m2, onList }: Props) {
+export default function AdhkarFocus({ part, items, error, onRetry, opened, say, notes, m2, onList, draw }: FocusProps & { draw?: (v: FocusView) => ReactNode }) {
   const { lang, s, num, t } = useTools()
   const { content } = useI18n()
   const f = FOCUS_TEXT[lang] ?? FOCUS_TEXT.ar
@@ -385,6 +414,12 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   const ring = h ? (h.count ? Math.min(1, c / total) : said ? 1 : 0) : 0
   const R = 48
   const C = 2 * Math.PI * R
+
+  // «حبر»: the same state and moves in its own drawing
+  if (import.meta.env.VITE_THEME_INK === 'on' && draw) {
+    const stageOn = { onPointerDown: onDown, onPointerMove: onMove, onPointerUp: onUp, onPointerCancel: onCancel, onClickCapture }
+    return draw({ root, stageRef: stage, cardRef: card, moreRef: moreBtn, stage: stageOn, h, at, n, c, total, ring, said, ended, segs, tr, labelled, enter, sheet, setSheet, tap, go, back })
+  }
 
   return (
     <div ref={root} className="fx adhkar-motion" dir={rtl ? 'rtl' : 'ltr'} data-light={light} data-part={part} data-testid="adhkar-focus">
