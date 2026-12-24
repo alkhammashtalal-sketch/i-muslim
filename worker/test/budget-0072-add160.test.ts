@@ -66,6 +66,7 @@ type Build = {
   css: { files: string[]; raw: number; gzip: number }
   cssOrder: string[]
   assets: number
+  undrawn: string[]
   offline: boolean
 }
 type Report = { web: Build; ios: Build; android: Build }
@@ -121,6 +122,16 @@ describe('the size budget (add-on 0072-add160 §ب12)', () => {
     },
     600_000,
   )
+
+  it('the two pictures no build draws are in none of the three, and nothing built asks for them (final-review-1224 أ5); both stay in the repository', async () => {
+    const r = await get()
+    for (const k of ['web', 'ios', 'android'] as const) {
+      // welcome-B5's address is still written twice: in the table of the two welcomes (welcome/design.ts), of which the build
+      // draws the other, and in the share cards, behind the development server's switch, which returns false in a build
+      expect(r[k].undrawn.map((u) => u.replace(/^[^:]+: /, '').replace(/["'`]/g, '`')).sort(), `${k}: ${r[k].undrawn.join(' | ')}`).toEqual(['b5:{src:`/art/', 'never asked for'])
+    }
+    for (const f of ['welcome-B5.webp', 'card-art-B4.webp']) expect(fs.existsSync(path.join(WEB, 'public/art', f)), f).toBe(true)
+  })
 
   it('the main chunk is the app’s own code, not a lesson’s name (the web precache leaves lesson-* out)', async () => {
     const r = await get()

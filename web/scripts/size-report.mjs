@@ -8,7 +8,10 @@
 //     --offline   and the app's offline copy (scripts/native-offline-gen.ts; needs data/processed)
 // For each build: `main` the app's own code before the first screen (the web entry, or the native main chunk), `boot`
 // every script read before the first screen, `css` the first screen's style sheet (raw and gzip bytes), `cssOrder` its
-// style sheets' modules in their order, and `assets` the bytes of the whole folder.
+// style sheets' modules in their order, `assets` the bytes of the whole folder, and `undrawn` where the build still has
+// or names a picture that leaves it (vite.config.ts UNDRAWN_ART): «file: the words before the name», and for a name kept in
+// a constant whether anything that runs asks for it: «never asked for» when its one use stands behind a function that
+// returns false in this build.
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -30,6 +33,32 @@ function folderBytes(dir) {
     n += e.isDirectory() ? folderBytes(p) : fs.statSync(p).size
   }
   return n
+}
+
+const UNDRAWN = JSON.parse(fs.readFileSync(path.join(web, 'vite.config.ts'), 'utf8').match(/const UNDRAWN_ART = (\[[^\]]*\])/)[1].replaceAll("'", '"'))
+/** The address at `i` of the built script `s` is a constant whose every use is «off() ? load(it) : …», `off` returning
+ *  false there (the share cards' switch of the development server, v2/cards/draw.ts useB4). */
+function neverAsked(s, i) {
+  const name = s.slice(Math.max(0, i - 60), i).match(/[\s,;]([\w$]+)=["'`]\/art\/$/)?.[1]?.replace(/\$/g, '\\$')
+  if (!name) return false
+  // as code reads it, never the same letters in a text of the chunk (a table of code points has «ya 116»)
+  const uses = [...s.matchAll(new RegExp(`(?:[(=:[?&|!{+]|return |typeof |,(?=${name}[,)\\]}]))${name}(?![\\w$])`, 'g'))]
+  const held = [...s.matchAll(new RegExp(`(?<![\\w$.])([\\w$]+)\\(\\)\\?[\\w$]+\\(${name}\\):`, 'g'))].map((m) => m[1])
+  return uses.length === 1 && held.length === 1 && s.includes(`function ${held[0]}(){return!1}`)
+}
+function undrawnIn(dir, rel = '') {
+  const found = []
+  for (const e of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
+    const p = path.posix.join(rel, e.name)
+    if (e.isDirectory()) found.push(...undrawnIn(dir, p))
+    else if (UNDRAWN.includes(e.name)) found.push(`${p}: the file itself`)
+    else if (/\.(m?js|css|html|json|webmanifest|svg)$/.test(e.name)) {
+      const s = fs.readFileSync(path.join(dir, p), 'utf8')
+      for (const u of UNDRAWN)
+        for (let i = s.indexOf(u); i >= 0; i = s.indexOf(u, i + 1)) found.push(`${p.replace(/-[\w-]{8}(\.\w+)$/, '$1')}: ${neverAsked(s, i) ? 'never asked for' : s.slice(Math.max(0, i - 14), i)}`)
+    }
+  }
+  return found
 }
 
 /** What loads before the first screen: index.html's script, style sheets and preloads, the native entry's preload list
@@ -95,7 +124,7 @@ async function one(name, mode, env) {
       await module.generate(path.join(out, 'offline'))
     }
     const b = bootSet(out)
-    return { ...b, cssOrder: b.css.files.flatMap((f) => cssOf.get(f) ?? []), assets: folderBytes(out), offline: fs.existsSync(path.join(out, 'offline')) }
+    return { ...b, cssOrder: b.css.files.flatMap((f) => cssOf.get(f) ?? []), assets: folderBytes(out), undrawn: undrawnIn(out), offline: fs.existsSync(path.join(out, 'offline')) }
   } finally {
     for (const k of Object.keys(env)) if (k in before) process.env[k] = before[k]
     else delete process.env[k]
