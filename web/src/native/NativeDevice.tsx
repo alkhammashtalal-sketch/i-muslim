@@ -146,6 +146,13 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
     return () => clearTimeout(t)
   }, [content])
 
+  // iPhone: the suras', the adhkar's and the pages' titles in the phone's own search (title-index.ts), after the start.
+  useEffect(() => {
+    if (platform() !== 'ios' || !isLang(lang)) return
+    const t = setTimeout(() => void import('./title-index').then((m) => m.indexTitles(lang)).catch(() => undefined), WARM_AFTER_MS)
+    return () => clearTimeout(t)
+  }, [lang])
+
   useEffect(() => {
     requestWidgetSync()
   }, [lang, content])
