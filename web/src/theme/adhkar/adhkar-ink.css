@@ -472,91 +472,46 @@ html[data-fx-move] .af-end {
   box-shadow: none;
   text-align: center;
 }
-.af-prog {
-  display: flex;
-  gap: 5px;
-  margin-bottom: 10px;
-}
-.af-prog i {
-  flex: 1 1 0;
-  height: 2px;
-  border-radius: 1px;
-  background: var(--hair);
-}
-.af-prog i.done {
-  background: var(--text);
-}
-.af-prog i.cur {
-  background: var(--gold);
+.af-of {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--muted);
 }
 .af-row {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
 }
-.af-row > .ik-ib {
+/* the two quiet arrows, at the page's sides, and between them the one filled button */
+.af-row > .ik-ib:first-child {
   margin-inline-start: -12px;
 }
 .af-row > .ik-ib:disabled {
   opacity: 0.35;
 }
-.af-of {
-  flex: 1000 1 auto;
-  margin: 0;
-  font-size: 0.8125rem;
-  white-space: nowrap;
-  color: var(--muted);
+.af-row > .ik-ib:last-child {
+  margin-inline-end: -12px;
 }
-.af-count {
-  position: relative;
-  flex: none;
-  margin-inline-end: 6px;
-  width: 3.75rem;
-  height: 3.75rem;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: var(--text);
-  font: inherit;
-  cursor: pointer;
+.af-done {
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  min-width: 0;
+  min-height: 56px;
+  padding: 8px 20px;
+  border-radius: 28px;
+  font-size: 1.125rem;
 }
-.af-count svg {
-  display: block;
-  width: 100%;
-  height: 100%;
-}
-.af-ring {
-  fill: none;
-  stroke: var(--hair);
-  stroke-width: 2;
-}
-.af-ring.is-full {
-  stroke: var(--gold);
-  stroke-width: 4;
-  stroke-linecap: round;
-}
-.af-ring.is-full[stroke-dasharray^='0.0 '] {
-  stroke: none;
-}
-.af-count-in {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  place-items: center;
-  box-sizing: border-box;
-  font-weight: 500;
+/* «٢ من ٣», where the hadith states a number: beside the word, behind a hairline of the button's own words */
+.af-n {
+  padding-inline-start: 12px;
+  border-inline-start: 1px solid color-mix(in srgb, currentcolor 40%, transparent);
+  font-size: 0.9375rem;
+  font-weight: 400;
   line-height: 1.4;
   font-variant-numeric: tabular-nums;
-}
-/* on a line of its own when the words are large, as wide as the foot */
-.af-next {
-  flex: 1 0 auto;
-  padding-inline: 26px 20px;
-}
-.af-next .ik-chev {
-  color: inherit;
 }
 .af-hint {
   margin: 8px 0 0;
@@ -614,13 +569,5 @@ html[data-fx-move] .af-end {
   }
   .as .mq-stage[aria-pressed='true'] {
     outline: 2px solid Highlight;
-  }
-  .af-ring {
-    stroke: GrayText;
-  }
-  .af-ring.is-full,
-  .af-prog i {
-    stroke: CanvasText;
-    border-top: 2px solid GrayText;
   }
 }

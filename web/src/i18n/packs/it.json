@@ -3937,7 +3937,8 @@
   "credit": "Lo stile Inchiostro usa Markazi Text per titoli e testo di lettura, con la SIL Open Font License.",
   "licence": "Testo della licenza",
   "searchStyle": "stile, tema, grafica, aspetto",
-  "searchAppearance": "aspetto, scuro, chiaro, notte, giorno, modalità scura"
+  "searchAppearance": "aspetto, scuro, chiaro, notte, giorno, modalità scura",
+  "tapDone": "Tocca «{done}» quando l’hai detto."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Le tue domande recenti",

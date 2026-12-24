@@ -3774,7 +3774,8 @@
   "credit": "«മഷി» ശൈലിയുടെ തലക്കെട്ടുകളും വായനാ പാഠവും Markazi Text ഫോണ്ടിൽ, SIL Open Font License പ്രകാരം.",
   "licence": "ലൈസൻസ് പാഠം",
   "searchStyle": "ശൈലി, തീം, ഡിസൈൻ, രൂപം",
-  "searchAppearance": "രൂപം, ഇരുണ്ട, തെളിഞ്ഞ, രാത്രി, പകൽ"
+  "searchAppearance": "രൂപം, ഇരുണ്ട, തെളിഞ്ഞ, രാത്രി, പകൽ",
+  "tapDone": "ചൊല്ലിയ ശേഷം “{done}” ടാപ്പ് ചെയ്യുക."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "നിങ്ങളുടെ സമീപകാല ചോദ്യങ്ങൾ",

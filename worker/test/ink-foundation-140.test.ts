@@ -243,7 +243,8 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     expect(FLAG_TABLES[id]).toEqual(['VITE_THEME_INK', 'on'])
     for (const f of fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => f.endsWith('.json'))) {
       const src = read(`web/src/i18n/packs/${f}`)
-      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(17)
+      // the settings' and the font's line 17, and the reading mode's «اضغط تمّ …» (the council of 24 Dec 2026, item 3)
+      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(18)
       expect(JSON.parse(dropFlagTables(src, {})!)[id], f).toBeUndefined()
     }
   })

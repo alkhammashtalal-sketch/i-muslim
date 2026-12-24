@@ -8,8 +8,9 @@
 //     what they mean outside Arabic, and the narration whose wording they take;
 //   - one line under them: the grade, the takhrij, the encyclopedia and the hadith's number, as the list has them;
 //   - «فضله وشرحه», the sheet with the virtue and the hadith whole;
-//   - at the foot, near the thumb: the previous, «١ من ٩», the counter, «التالي». A press on the words counts too, where the
-//     hadith states a number (all-pages-1224.md §5 «العدّ بلمس الذكر»); the counter is the button that says so to a reader.
+//   - at the foot, near the thumb: «١ من ٨», then «تمّ» alone filled, with «٢ من ٣» on it where the hadith states a number,
+//     between two quiet arrows (the council of 24 Dec 2026, item 3). A press on the words counts too, where there is a
+//     number (all-pages-1224.md §5 «العدّ بلمس الذكر»); the button is what says so to a reader.
 import { useEffect, type MouseEvent } from 'react'
 import { langDir } from '../../../../shared/langs'
 import AdhkarFocus, { SheetBody, type FocusProps, type FocusView } from '../../v2/daily/adhkar/focus/AdhkarFocus'
@@ -22,7 +23,8 @@ import { DhikrSay } from '../../v2/daily/mawaqif/DhikrSay'
 import { MAWAQIF } from '../../v2/daily/mawaqif/strings-mawaqif'
 import { fill } from '../../v2/daily/strings-tools'
 import { Failed, Loading, TrSourceLine, useTools } from '../../v2/daily/ToolParts'
-import { InkButton, InkChevron, InkChip, InkChips, InkFrame, InkIconButton, InkMark, InkPage, InkStar } from '../kit'
+import { InkButton, InkChip, InkChips, InkFrame, InkIconButton, InkMark, InkPage, InkStar } from '../kit'
+import { INK_TEXT } from '../strings-ink'
 import { BoxFrames } from './BoxFrames'
 import { ADHKAR_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
@@ -66,45 +68,41 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
       <path d={d} />
     </svg>
   )
-  const R = 48
-  const C = 2 * Math.PI * R
+  // one filled button (the council of 24 Dec 2026, item 3): «تمّ» counts, and passes on by itself when the count is
+  // whole; the arrow beside it only passes the dhikr over
   const foot = h && at !== null && (
     <>
-      <div className="af-prog" aria-hidden="true" data-testid="focus-progress">
-        {v.segs.map((x, i) => (
-          <i key={i} className={x || undefined} />
-        ))}
-      </div>
+      <p className="af-of" aria-live="polite" data-testid="focus-of">
+        {fill(f.ofN, { n: num(at + 1), of: num(n) })}
+      </p>
       <div className="af-row">
         <InkIconButton label={f.prev} disabled={!at} onClick={() => at && v.go(at - 1, 'prev')} testId="focus-prev">
           {arrow(rtl ? RIGHT : LEFT)}
         </InkIconButton>
-        <p className="af-of" aria-live="polite" data-testid="focus-of">
-          {fill(f.ofN, { n: num(at + 1), of: num(n) })}
-        </p>
-        <button
-          type="button"
-          className={`af-count${v.said ? ' is-said' : ''}`}
-          aria-label={h.count ? fill(s.countAria, { n: num(v.c), of: num(v.total) }) : f.markAria}
+        <InkButton
+          className={`af-done${v.said ? ' is-said' : ''}`}
+          // its own word first, so it answers to what is written on it (WCAG 2.5.3)
+          aria-label={`${s.done}: ${h.count ? fill(s.countAria, { n: num(v.c), of: num(v.total) }) : f.markAria}`}
           aria-describedby="fx-hint"
           onClick={v.tap}
-          data-testid="focus-count"
+          testId="focus-count"
           data-n={v.c}
           data-total={v.total || undefined}
         >
-          <svg width="60" height="60" viewBox="0 0 104 104" aria-hidden="true" focusable="false">
-            <circle cx="52" cy="52" r={R} className="af-ring" />
-            <circle cx="52" cy="52" r={R} className="af-ring is-full" strokeDasharray={`${(v.ring * C).toFixed(1)} ${C.toFixed(1)}`} transform="rotate(-90 52 52)" />
-          </svg>
-          <span className="af-count-in">{h.count && !v.said ? `${num(v.c)}/${num(v.total)}` : s.done}</span>
-        </button>
-        <InkButton className="af-next" aria-label={f.next} onClick={() => v.go(at + 1, 'next')} testId="focus-next">
-          {MAWAQIF[lang].next}
-          <InkChevron size={15} />
+          {v.said && (
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+              <path d="M5.5 12.5l4 4 9-9" />
+            </svg>
+          )}
+          <span>{s.done}</span>
+          {h.count && !v.said && <span className="af-n">{fill(f.ofN, { n: num(v.c), of: num(v.total) })}</span>}
         </InkButton>
+        <InkIconButton label={f.next} onClick={() => v.go(at + 1, 'next')} testId="focus-next">
+          {arrow(rtl ? LEFT : RIGHT)}
+        </InkIconButton>
       </div>
       <p className="af-hint" id="fx-hint">
-        {h.count ? s.tapEach : f.markHint}
+        {fill(INK_TEXT[lang].tapDone, { done: s.done })}
       </p>
     </>
   )

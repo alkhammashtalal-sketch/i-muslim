@@ -3767,7 +3767,8 @@
   "credit": "سەردێڕ و دەقی خوێندنەوەی شێوازی «مەرەکەب» بە فۆنتی Markazi Text نووسراون، بە مۆڵەتی SIL Open Font License.",
   "licence": "دەقی مۆڵەت",
   "searchStyle": "شێواز، ڕووکار، دیزاین",
-  "searchAppearance": "دیمەن، تاریک، ڕووناک، شەو، ڕۆژ"
+  "searchAppearance": "دیمەن، تاریک، ڕووناک، شەو، ڕۆژ",
+  "tapDone": "دوای وتنی، لە «{done}» بدە."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "پرسیارە دواییەکانت",

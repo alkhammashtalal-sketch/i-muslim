@@ -58,6 +58,10 @@ const { MONTH } = await import('../../web/src/v2/daily/month/strings-month')
 const { MAWAQIF } = await import('../../web/src/v2/daily/mawaqif/strings-mawaqif')
 const { situations } = await import('../../web/src/v2/daily/mawaqif/mawaqif-model')
 const { TOOLS } = await import('../../web/src/v2/daily/strings-tools')
+const { currentLine, currentNow } = await import('../../web/src/v2/polish/times/now-lines')
+const { FOCUS_TEXT } = await import('../../web/src/v2/daily/adhkar/focus/strings-focus')
+const { INK_TEXT } = await import('../../web/src/theme/strings-ink')
+const { PRAYER_NOW } = await import('../../web/src/v2/daily/strings-prayer-now')
 const { groupsOf } = await import('../../web/src/v2/polish/mawaqif/mawaqif-premium')
 const { PARTS, partItems } = await import('../../web/src/v2/daily/adhkar/adhkar-model')
 const { default: TimesPremium } = await import('../../web/src/v2/polish/times/TimesPremium')
@@ -126,6 +130,8 @@ function missing(was: string, now: string): string[] {
   }
   return out
 }
+/** The text itself of a line of `missing` («…» 1 → 0). */
+const wordOf = (m: string) => /^«(.*)» \d+ → \d+$/s.exec(m)?.[1] ?? m
 /** The runs of `now` that are nowhere in `was`. */
 const added = (was: string, now: string) => {
   const a = says(was)
@@ -288,10 +294,18 @@ describe('1–2. nothing missing, nothing new: the adhkar', () => {
           const now = render(lang, h(FocusInk as never, p))
           expect(was, `${lang} ${x.id}`).toContain(`data-hadith="${x.id}"`)
           expect(now, `${lang} ${x.id}`).toContain(`data-hadith="${x.id}"`)
-          for (const m of missing(was, now)) bad.push(`${lang} ${x.id}: ${m}`)
-          // what it adds: the page's name, the other lists' names, «المواقف», «التالي», and the source line the list has
           const s = TOOLS[lang]
-          const own = new Set([s.adhkarTitle, s.cat.morning, s.cat.evening, s.cat.night, MAWAQIF[lang].grid, MAWAQIF[lang].next, s.hadithSource].map(flat))
+          const f = FOCUS_TEXT[lang]
+          const total = x.count?.n
+          // one filled button (the council of 24 Dec 2026, item 3): the circle's «٠/٣» stands on it as «٠ من ٣», and the line
+          // under it names the button for the counted and the uncounted alike
+          const counted = total ? fill(f.ofN, { n: num(0, lang), of: num(total, lang) }) : null
+          const under = fill(INK_TEXT[lang].tapDone, { done: s.done })
+          const inPlace = new Set([...(total ? [`${num(0, lang)}/${num(total, lang)}`] : []), total ? s.tapEach : f.markHint].map(flat))
+          for (const m of missing(was, now)) if (!inPlace.has(wordOf(m))) bad.push(`${lang} ${x.id}: ${m}`)
+          for (const t of [s.done, under, ...(counted ? [counted] : [])]) if (!says(now).runs.includes(flat(t))) bad.push(`${lang} ${x.id}: no «${t}»`)
+          // what it adds: the page's name, the other lists' names, «المواقف», and the source line the list has
+          const own = new Set([s.adhkarTitle, s.cat.morning, s.cat.evening, s.cat.night, MAWAQIF[lang].grid, s.hadithSource, s.done, under, ...(counted ? [counted] : [])].map(flat))
           for (const a of added(was, now)) if (!own.has(a) && !flat(s.hadithNo).split('{n}').every((w) => a.includes(w.trim()))) bad.push(`${lang} ${x.id}: new «${a}»`)
         }
       expect(bad).toEqual([])

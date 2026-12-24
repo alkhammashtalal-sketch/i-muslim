@@ -3868,7 +3868,8 @@
   "credit": "Phong cách Mực dùng phông Markazi Text cho tiêu đề và văn bản đọc, theo SIL Open Font License.",
   "licence": "Văn bản giấy phép",
   "searchStyle": "phong cách, chủ đề, thiết kế, giao diện",
-  "searchAppearance": "giao diện, tối, sáng, đêm, ngày, chế độ tối"
+  "searchAppearance": "giao diện, tối, sáng, đêm, ngày, chế độ tối",
+  "tapDone": "Nhấn “{done}” sau khi bạn đã đọc."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Câu hỏi gần đây của bạn",

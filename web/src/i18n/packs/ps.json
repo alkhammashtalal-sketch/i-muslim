@@ -3766,7 +3766,8 @@
   "credit": "د «رنګ» بڼې سرلیکونه او د لوستلو متن په Markazi Text فونټ دي، د SIL Open Font License لاندې.",
   "licence": "د جواز متن",
   "searchStyle": "سټایل، بڼه، ډیزاین",
-  "searchAppearance": "بڼه، تیاره، روښانه، شپه، ورځ"
+  "searchAppearance": "بڼه، تیاره، روښانه، شپه، ورځ",
+  "tapDone": "له ویلو وروسته «{done}» کېکاږئ."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "ستاسو وروستۍ پوښتنې",

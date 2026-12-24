@@ -3821,7 +3821,8 @@
   "credit": "Stil Mastilo piše naslove i tekst za čitanje fontom Markazi Text, pod licencom SIL Open Font License.",
   "licence": "Tekst licence",
   "searchStyle": "stil, tema, dizajn, izgled",
-  "searchAppearance": "izgled, tamno, svijetlo, noć, dan, tamni način"
+  "searchAppearance": "izgled, tamno, svijetlo, noć, dan, tamni način",
+  "tapDone": "Dodirnite „{done}“ kada ga izgovorite."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Vaša nedavna pitanja",

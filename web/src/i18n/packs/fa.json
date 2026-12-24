@@ -3765,7 +3765,8 @@
   "credit": "عنوان‌ها و متن خواندنی سبک «جوهر» با قلم Markazi Text است، با مجوز SIL Open Font License.",
   "licence": "متن مجوز",
   "searchStyle": "سبک، پوسته، طراحی، ظاهر",
-  "searchAppearance": "ظاهر، تیره، روشن، شب، روز، حالت تیره"
+  "searchAppearance": "ظاهر، تیره، روشن، شب، روز، حالت تیره",
+  "tapDone": "پس از گفتن، «{done}» را بزنید."
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "پرسش‌های اخیر شما",

@@ -3750,7 +3750,8 @@
   "credit": "หัวเรื่องและข้อความสำหรับอ่านในรูปแบบ «หมึก» ใช้ฟอนต์ Markazi Text ภายใต้ SIL Open Font License",
   "licence": "ข้อความสัญญาอนุญาต",
   "searchStyle": "สไตล์, ธีม, การออกแบบ, รูปลักษณ์",
-  "searchAppearance": "รูปลักษณ์, มืด, สว่าง, กลางคืน, กลางวัน, โหมดมืด"
+  "searchAppearance": "รูปลักษณ์, มืด, สว่าง, กลางคืน, กลางวัน, โหมดมืด",
+  "tapDone": "แตะ “{done}” เมื่อกล่าวแล้ว"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "คำถามล่าสุดของคุณ",

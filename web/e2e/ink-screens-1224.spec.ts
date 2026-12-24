@@ -923,3 +923,31 @@ test('20. in the languages of the Arabic letter no «·» and no «✦» beside 
   }
   expect(bad).toEqual([])
 })
+
+// ── The council of 24 December 2026 (its items by their numbers) ──
+test('21. item 3: one filled button under the dhikr; «تمّ» counts, says how many, and passes on; the arrow only passes over', async ({ page }) => {
+  for (const when of ['day', 'night'] as const) {
+    await open(page, reading('6082'), { style: 'ink', at: when })
+    const filled = await page.locator('.ik-foot button').evaluateAll((es) => es.filter((b) => Number(getComputedStyle(b).backgroundColor.match(/[\d.]+/g)![3] ?? 1) > 0.5).map((b) => b.getAttribute('data-testid')))
+    expect(filled).toEqual(['focus-count'])
+    await expect(page.locator('.af-prog, .af-ring')).toHaveCount(0)
+    await expect(page.getByTestId('focus-of')).toHaveText(/^[٠-٩]+ من [٠-٩]+$/)
+    await expect(page.locator('#fx-hint')).toHaveText('اضغط تمّ بعد أن تقوله.')
+    for (const n of ['٠', '١', '٢']) {
+      await expect(count(page)).toContainText('تمّ')
+      await expect(count(page)).toContainText(`${n} من ٣`)
+      await count(page).click()
+    }
+    await expect(page.getByTestId('focus-card'), 'whole, so the next').not.toHaveAttribute('data-hadith', '6082')
+    await page.getByTestId('focus-prev').click()
+    await expect(page.getByTestId('focus-card')).toHaveAttribute('data-hadith', '6082')
+    // said: the tick for the count, and another press goes on
+    await expect(count(page)).not.toContainText('من')
+    await expect(count(page).locator('svg')).toHaveCount(1)
+  }
+  await open(page, reading('6082'), { style: 'ink' })
+  await page.getByTestId('focus-next').click()
+  await expect(page.getByTestId('focus-card')).not.toHaveAttribute('data-hadith', '6082')
+  await page.getByTestId('focus-prev').click()
+  await expect(count(page), 'passed over, not counted').toHaveAttribute('data-n', '0')
+})
