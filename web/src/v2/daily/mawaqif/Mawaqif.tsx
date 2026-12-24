@@ -9,7 +9,7 @@
 import { notMine } from '../../../paging/covered'
 import { AnyRich } from '../../../anylang/AnyRich'
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
-import { useI18n } from '../../../i18n'
+import { digitsIn, useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
 import { getHadith, hadeethEncUrl, type HadithView } from '../hadith-client'
@@ -108,7 +108,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
             </p>
           )}
           <a className="mq-src-link" href={hadeethEncUrl(item.hadith, lang)} target="_blank" rel="noopener">
-            {fill(s.hadithNo, { n: item.hadith })}
+            {fill(s.hadithNo, { n: digitsIn(item.hadith, lang) })}
           </a>
         </>
       )}

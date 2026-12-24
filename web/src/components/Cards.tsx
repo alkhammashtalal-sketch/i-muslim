@@ -2,7 +2,7 @@ import { useContext, useState } from 'react'
 import { worldLang } from '../../../shared/world-langs'
 import type { AbstainResponse, AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
 import { ALIFTA_URL, USE_MOCK } from '../api/client'
-import { LANGS, levelLabel, numberLocale, useI18n } from '../i18n'
+import { digitsIn, LANGS, levelLabel, numberLocale, useI18n } from '../i18n'
 import { IconExternal, IconLock } from './Icons'
 import { DisputedBadge, DisputedQuotes } from '../trust/DisputedBadge'
 import { ExplainBox } from '../trust/ExplainBox'
@@ -571,7 +571,7 @@ function FatwaBlock({ fatwa, titled = false }: { fatwa: FatwaQuote; titled?: boo
       <div className="quote-meta">
         <span className="ref">
           {scholar}
-          {fatwa.number ? ` · ${t.referralFatwaNumber.replace('{n}', fatwa.number)}` : ''}
+          {fatwa.number ? ` · ${t.referralFatwaNumber.replace('{n}', digitsIn(fatwa.number, lang))}` : ''}
         </span>
         <a className="text-link" href={fatwa.url} target="_blank" rel="noopener noreferrer">
           {t.referralFatwaLink}

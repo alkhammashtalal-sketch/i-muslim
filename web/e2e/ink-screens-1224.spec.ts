@@ -1014,3 +1014,26 @@ test('25. item 11: the end of the time now is said in its row, and the last line
   await open(page, SCREENS[0], { style: 'ink', at: 'night' })
   await expect(line).toHaveText(/^وقت العشاء قائم — آخر الوقت المختار: .*[٠-٩]+:[٠-٩]+/)
 })
+
+test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digits, on every screen, in both looks', async ({ page }) => {
+  const bad: string[] = []
+  for (const style of ['ink', 'ornate'] as const)
+    for (const x of shown) {
+      await open(page, x, { style })
+      for (const d of await page.locator('details:not([open]) > summary').all()) await d.click({ timeout: 1500 }).catch(() => undefined)
+      await page.waitForTimeout(200)
+      const found = await page.evaluate(() => {
+        const out: string[] = []
+        const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+        for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+          const e = n.parentElement
+          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea') || !e.checkVisibility() || !/[0-9]/.test(n.textContent ?? '')) continue
+          out.push((n.textContent ?? '').trim().slice(0, 60))
+        }
+        return [...new Set(out)]
+      })
+      for (const l of found) bad.push(`${x.key} ${style}: ${l}`)
+    }
+  if (process.env.INK_SCREENS_OUT) fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'digits.txt'), `${bad.join('\n')}\n`)
+  expect(bad).toEqual([])
+})
