@@ -125,3 +125,14 @@
   padding: 0;
   vertical-align: -0.2em;
 }
+/* the font's line and its licence: a link in a line of text, its line under its own words (over ink-components.css .text-link) */
+:root[data-style='ink'] .sri .text-link {
+  border-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 5px;
+}
+/* (its margins are written on it, theme/InkCredit.tsx: here the page's own, clear of the button above) */
+.sri [data-testid='sources-markazi'] {
+  margin: 20px 0 0 !important;
+}
