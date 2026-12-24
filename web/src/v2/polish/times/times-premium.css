@@ -899,6 +899,11 @@
 .tp-table .tp-ri {
   color: var(--tp-muted);
 }
+/* on one line with the iftar's (RamadanPremium.tsx) */
+.tp-h {
+  display: inline-block;
+  translate: 0 var(--tp-row, 0px);
+}
 .tp-rnote {
   position: relative;
   margin: 0 4px 12px;
