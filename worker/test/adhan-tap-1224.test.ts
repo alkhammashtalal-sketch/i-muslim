@@ -62,4 +62,8 @@ describe('the link reaches the page', () => {
     expect(src).not.toMatch(/replaceState\(history\.state, '', location\.pathname\)/)
     expect(read('web/src/App.tsx')).toMatch(/function goTo\(path: string\) \{\n\s+if \(location\.hash\) \{/)
   })
+  it('answered once: the app given back after the system ended it, or from the recent apps, does not open the old link again', () => {
+    const main = read(`${JAVA}/MainActivity.java`)
+    expect(main).toMatch(/if \(savedInstanceState != null \|\| \(getIntent\(\)\.getFlags\(\) & Intent\.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY\) != 0\)\n\s+setIntent\(new Intent\(Intent\.ACTION_MAIN\)\.setClass\(this, MainActivity\.class\)\);\n\s+asLink\(getIntent\(\)\);\n\s+super\.onCreate\(savedInstanceState\);/)
+  })
 })
