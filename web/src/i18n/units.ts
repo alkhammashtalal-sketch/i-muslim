@@ -13,10 +13,10 @@ export const OWN_WORDS: Record<string, Partial<Record<Unit, string>>> = {
 
 /** `lang` is the interface language, or a number locale of it (numberLocale's own answer). Throws where Intl does. */
 export function unitText(n: number, unit: Unit, lang: string, unitDisplay: 'short' | 'long' = 'short', opts: Intl.NumberFormatOptions = {}): string {
+  // the words written here first: on Android the engine writes such a language in a nearby one's (digits.ts NEAREST: «٣٫٤ كم»)
+  const own = OWN_WORDS[/^ckb\b/.test(lang) ? 'ku' : lang.split('-')[0]]?.[unit]
+  if (own) return `${new Intl.NumberFormat(numberLocale(lang), opts).format(n)}\u00a0${own}`
   const write = (d: 'short' | 'long') => new Intl.NumberFormat(numberLocale(lang), { ...opts, style: 'unit', unit, unitDisplay: d }).format(n)
   const s = write(unitDisplay)
-  if (!ARABIC_SCRIPT.test(lang) || !/[A-Za-z]/.test(s)) return s
-  const long = write('long')
-  const own = OWN_WORDS[/^ckb\b/.test(lang) ? 'ku' : lang.split('-')[0]]?.[unit]
-  return own ? long.replace(/[A-Za-z]+/, own) : long
+  return ARABIC_SCRIPT.test(lang) && /[A-Za-z]/.test(s) ? write('long') : s
 }
