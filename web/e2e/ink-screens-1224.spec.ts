@@ -33,6 +33,15 @@ test.setTimeout(900_000)
 const AT = { day: '2026-12-15T13:05:00+03:00', night: '2026-12-15T21:38:00+03:00' } as const
 const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'gps', country: 'SA' }
 const NEW_MUSLIM = { 'imuslim.newmuslim.v1': { steps: ['shahada'], plan: { on: true, paused: false, day: 4, seen: [1, 2, 3] }, q: {} } }
+/** Five mosques round the place, as /api/mosques gives them (their names the board's): two of them kept on the phone. */
+const MOSQUES = ([['m1', 'مسجد الرحمة', 15, 350], ['m2', 'جامع الإحسان', 200, 620], ['m3', 'مسجد التقوى', 300, 980], ['m4', 'مسجد النور', 322, 1400], ['m5', 'جامع الهدى', 72, 2100]] as const).map(([id, name, deg, m]) => ({
+  id,
+  name,
+  street: null,
+  lat: PLACE.lat + (m * Math.cos((deg * Math.PI) / 180)) / 111_320,
+  lng: PLACE.lng + (m * Math.sin((deg * Math.PI) / 180)) / (111_320 * Math.cos((PLACE.lat * Math.PI) / 180)),
+}))
+const KEPT_MOSQUES = { 'muslim.mosques.v1': { mine: MOSQUES[0], jumua: MOSQUES[1], leave: { on: false, min: 10, prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] } } }
 const SCREENS = [
   { key: 'times', route: '/today/times', on: '[data-testid="times-ink"]' },
   { key: 'month', route: '/today/month', on: '[data-testid="month-ink"]' },
@@ -61,8 +70,17 @@ const SCREENS = [
   { key: 'calendar', route: '/today/calendar', on: '.cl .cl-grid' },
   { key: 'library', route: '/quran', on: '.lbi .lbi-suras' },
   { key: 'shelves', route: '/books', on: '.lbi .lbp-shelf' },
+  { key: 'mosques', route: '/today/mosques', on: '.mo [data-testid="mo-list"]', store: KEPT_MOSQUES },
+  { key: 'around', route: '/today/mosques', on: '.mo .mo-loc', store: KEPT_MOSQUES, press: '[data-testid$="-tab-around"], [data-testid$="-dot-m2"]' },
 ] as const
-type Screen = { key: string; route: string; on: string; store?: Readonly<Record<string, unknown>> }
+type Screen = {
+  key: string
+  route: string
+  on: string
+  store?: Readonly<Record<string, unknown>>
+  /** Pressed one after the other once the page is up, in either style: another part of the screen. */
+  press?: string
+}
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
 const shown = SCREENS.filter((x) => !ONLY.length || ONLY.includes(x.key))
@@ -97,6 +115,7 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await workerRoutes(page, undefined, { samples: true })
+    await page.route(/\/api\/mosques(\?|$)/, (r) => r.fulfill({ json: { mosques: MOSQUES } }))
     if (!HAVE_ROWS) {
       await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
       await page.route(/\/api\/adhkar\/hadith\/\d+(\?|$)/, (r) => r.fulfill({ json: one(new URL(r.request().url()).pathname.split('/').pop()!) }))
@@ -131,6 +150,7 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
   await page.waitForLoadState('networkidle').catch(() => undefined)
   await page.evaluate(() => document.fonts.ready)
   if (style === 'ink') await page.locator(x.on).first().waitFor()
+  for (const sel of x.press?.split(', ') ?? []) await page.locator(sel).first().click()
   await page.waitForTimeout(600)
   expect(await page.evaluate(() => document.documentElement.dataset.style), `${x.key}: the style`).toBe(style)
 }

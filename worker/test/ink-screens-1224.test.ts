@@ -78,6 +78,9 @@ const { InkDraw } = await import('../../web/src/v2/in-style')
 const { default: CalendarInk } = await import('../../web/src/theme/calendar/CalendarInk')
 const { default: CalendarPremium } = await import('../../web/src/v2/polish/calendar/CalendarPremium')
 const { monthAround, noon } = await import('../../web/src/v2/daily/calendar-model')
+const { default: MosquesPremium } = await import('../../web/src/v2/polish/mosques/MosquesPremium')
+const { default: MosquesInk } = await import('../../web/src/theme/mosques/MosquesInk')
+const { QIBLA_PREMIUM_TEXT } = await import('../../web/src/v2/polish/qibla/strings-qibla-premium')
 const { fastDayLocal } = await import('../../web/src/v2/daily/fasting-model')
 const { TASBIH_DEFAULTS, tasbihSteps, tasbihWords } = await import('../../web/src/v2/daily/tasbih/tasbih-model')
 const { countView } = await import('../../web/src/v2/polish/tasbih/tasbih-premium-model')
@@ -436,6 +439,38 @@ describe('1–2. nothing missing, nothing new: the library', () => {
   })
 })
 
+describe('1–2. nothing missing, nothing new: the mosques', () => {
+  const near = (id: string, name: string | null, dLat: number, street: string | null = null) => ({ id, name, street, lat: RIYADH.lat + dLat, lng: RIYADH.lng })
+  const leave = { on: true, min: 10, prayers: ['fajr', 'asr'] }
+  const SAVED: Record<string, unknown> = {
+    'no place yet': null,
+    'nothing kept': {},
+    '«مسجدي» and «جامع الجمعة»': { mine: near('a', 'مسجد الرحمة', 0.003), jumua: near('b', null, 0.006, 'شارع الأمير'), leave },
+    'the kept one far from here': { mine: near('a', 'جامع بعيد', 0.09), jumua: null, leave },
+  }
+  for (const [name, kept] of Object.entries(SAVED))
+    it(`${name}: every text and name of the ornate page, in every language`, () => {
+      vi.useFakeTimers({ now: new Date('2026-12-15T12:31:00+03:00') })
+      const bad: string[] = []
+      for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        localStorage.clear()
+        if (kept) localStorage.setItem('muslim.place.v1', JSON.stringify(RIYADH))
+        if (kept && 'mine' in (kept as object)) localStorage.setItem('muslim.mosques.v1', JSON.stringify(kept))
+        const was = render(lang, h(MosquesPremium as never))
+        const now = render(lang, h(MosquesInk as never, null, h(MosquesPremium as never)))
+        expect(says(was).runs.length, lang).toBeGreaterThan(kept ? 6 : 4)
+        // the way to the prayer has its name for a reader, as its board shows no title over it
+        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        // what it adds: «غيّر المكان», written where the ornate page only names it
+        for (const a of added(was, now)) if (a !== flat(QIBLA_PREMIUM_TEXT[lang].changePlace)) bad.push(`${lang}: new «${a}»`)
+      }
+      vi.useRealTimers()
+      localStorage.clear()
+      expect(bad).toEqual([])
+    })
+})
+
 describe('3. «قوس اليوم»', () => {
   const opts = prayerOptions(resolvePrayer(CHOICES as never, RIYADH as never))
   const day = (d: number) => dayTimes(RIYADH, { y: 2026, m: 12, d }, opts)
@@ -499,7 +534,7 @@ describe('4. a time with its day period small beside it keeps every character', 
   })
 })
 
-const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css', 'calendar/calendar-ink.css', 'library/library-ink.css'].map((f) => `web/src/theme/${f}`)
+const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css', 'calendar/calendar-ink.css', 'library/library-ink.css', 'mosques/mosques-ink.css'].map((f) => `web/src/theme/${f}`)
 /** The CSS as [selector, declarations] pairs, the conditional groups (@media, @supports) opened. */
 function rules(css: string): { sel: string; decl: [string, string][] }[] {
   const out: { sel: string; decl: [string, string][] }[] = []
@@ -511,7 +546,7 @@ function rules(css: string): { sel: string; decl: [string, string][] }[] {
 
 describe('5. the style sheets', () => {
   it('every rule names a class of the kit or of its screen, or stands under the root’s data-style="ink"', () => {
-    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb|cl|lbi)(-[a-z-]+)?)(?![\w-])/
+    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb|cl|lbi|mo)(-[a-z-]+)?)(?![\w-])/
     for (const f of SHEETS)
       for (const { sel } of rules(read(f)))
         for (const one of sel.split(/,(?![^(]*\))/).map((x) => x.trim())) expect(own.test(one) || one.startsWith(":root[data-style='ink']"), `${f}: ${one}`).toBe(true)
@@ -546,7 +581,9 @@ describe('5. the style sheets', () => {
         for (const [k, v] of decl) if (!/mask/.test(k)) for (const c of v.match(/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)/gi) ?? []) found.add(c)
     // library/ink/addendum.md 1, 4: the five cloths, their gold, the title's, the ribbon, and the light at the hinge
     const cloth = ['#24365a', '#5e2629', '#2c4537', '#6e4527', '#202429', '#c9a86a', '#e2c68b', '#9e3a30', 'rgba(255, 255, 255, 0.06)']
-    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth].sort())
+    // spec/council INK-FIXES 7: a button's line, 3 to 1 on the page by day and by night
+    const lines = ['#857b68', '#6b7690']
+    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth, ...lines].sort())
   })
   it('Markazi’s faces hold no Latin letter: the Arabic files’ «A» is never drawn', () => {
     const css = read('web/src/theme/fonts/markazi.css').replace(/\/\*[\s\S]*?\*\//g, '')
@@ -575,13 +612,14 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const ListInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
       ['web/src/v2/daily/tasbih/Tasbih.tsx', /const TasbihInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_TASBIH === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/tasbih\/TasbihInk'\)\) : null/],
       ['web/src/v2/daily/Calendar.tsx', /const CalendarInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/calendar\/CalendarInk'\)\) : null/],
+      ['web/src/v2/daily/Mosques.tsx', /const MosquesInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_MOSQUES === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/mosques\/MosquesInk'\)\) : null/],
       // (its file is itself behind VITE_POLISH_LIBRARY, App.tsx)
       ['web/src/library/premium/LibraryPremium.tsx', /const LibraryInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/library\/LibraryInk'\)\) : null/],
       ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
     ]
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)
     // a state handed over through the context: asked for behind the switch alone, so nothing of it is left without it
-    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih'], ['web/src/v2/polish/calendar/CalendarPremium.tsx', 'calendar'], ['web/src/quran/QuranIndex.tsx', 'suras']])
+    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih'], ['web/src/v2/polish/calendar/CalendarPremium.tsx', 'calendar'], ['web/src/quran/QuranIndex.tsx', 'suras'], ['web/src/v2/polish/mosques/MosquesPremium.tsx', 'mosques']])
       expect(read(f), f).toMatch(new RegExp(`const draw = import\\.meta\\.env\\.VITE_THEME_INK === 'on' \\? useContext\\(InkDraw\\)\\.${k} : undefined\\n\\s+if \\(import\\.meta\\.env\\.VITE_THEME_INK === 'on' && draw\\)`))
     // the reading mode's other drawing is folded out of a build without the switch
     expect(read('web/src/v2/daily/adhkar/focus/AdhkarFocus.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && draw) {")

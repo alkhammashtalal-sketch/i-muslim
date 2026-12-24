@@ -22,6 +22,7 @@ import { api } from '../../api/base'
 import { isNative, platform } from '../../native/platform'
 import { openAppleDirections, openGoogleDirections } from '../../native/maps'
 import { appleMapsSearch, searchNativeMosques } from '../../native/mosques'
+import { InStyle } from '../in-style'
 
 /** The server's search radius (worker/src/mosques.ts RADIUS_M). */
 const RADIUS_M = 3000
@@ -59,14 +60,19 @@ function askOnce(url: string): Promise<Answer> {
 // and the virtue of the mosque (polish/mosques/MosquesPremium.tsx). Off, the branch is dead code and its chunk is not in
 // the build; the screen below is as it was.
 const Premium = import.meta.env.VITE_POLISH_MOSQUES === 'on' ? lazy(() => import('../polish/mosques/MosquesPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; the board mosques.png of all-pages-1224): the same page in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const MosquesInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_MOSQUES === 'on' ? lazy(() => import('../../theme/mosques/MosquesInk')) : null
 
 export function Mosques() {
-  if (import.meta.env.VITE_POLISH_MOSQUES === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_MOSQUES === 'on' && Premium) {
+    const page = (
       <Suspense fallback={null}>
         <Premium />
       </Suspense>
     )
+    return MosquesInk ? <InStyle ink={<MosquesInk>{page}</MosquesInk>} ornate={page} /> : page
+  }
   return <MosquesScreen />
 }
 

@@ -12,7 +12,7 @@
 //   - «فضل الذهاب إلى المسجد», HadeethEnc 5436 as its API gives it (virtue.ts), and «قبل الجمعة», the prayer lesson's own
 //     step (jumua-ready.json) with its link.
 import { AppLauncher } from '@capacitor/app-launcher'
-import { useCallback, useEffect, useId, useMemo, useState, type ReactNode } from 'react'
+import { useCallback, useContext, useEffect, useId, useMemo, useState, type MouseEvent, type ReactElement, type ReactNode } from 'react'
 import { Sheet } from '../../../components/Sheet'
 import { byDistance, cellOf, directions, distanceM, OSM_ATTRIBUTION, OSM_COPYRIGHT_URL, type Mosque } from '../../../daily/mosques'
 import { dayTimes, ymdIn } from '../../../daily/prayer'
@@ -36,6 +36,7 @@ import { loadPrayerPrefs, prayerOptions } from '../../daily/store'
 import { TODAY } from '../../daily/strings-today'
 import { feel } from '../../daily/adhkar/focus/haptics'
 import { lightOf } from '../../home/wcard/wcard-model'
+import { InkDraw } from '../../in-style'
 import { Divider, Medal, PremiumPage } from '../empty/PremiumPage'
 import { PrayerIcon } from '../goals/parts'
 import { bearingDeg, DISC_M, LEAVE_FAR_M, nextTrip, onDisc, RINGS, ringScale, sameMosque, screenDeg, walkMinutes, type Trip } from './mosques-model'
@@ -313,7 +314,7 @@ function JumuaSheet({ open, onClose, choices, value, onPick }: { open: boolean; 
   )
 }
 
-type Dot = SavedMosque & { distance: number; mine: boolean; jumua: boolean }
+export type Dot = SavedMosque & { distance: number; mine: boolean; jumua: boolean }
 
 /** «حولك»: the mosques on a disc of 3 km, rings on a square-root scale, turned with the compass when it is on. */
 function AroundDisc({ place, dots, selected, onSelect, heading }: { place: { lat: number; lng: number }; dots: Dot[]; selected: string | null; onSelect: (id: string) => void; heading: number | null }) {
@@ -418,6 +419,50 @@ function AroundDisc({ place, dots, selected, onSelect, heading }: { place: { lat
         })}
     </div>
   )
+}
+
+/** What this page shows and does, for another drawing of it («حبر», theme/mosques/MosquesInk.tsx): its list, its saved
+ *  mosques, its trip, its alert, its compass and its sheets, every one the page's own. */
+export type MosquesPage = {
+  /** The place chosen, or none yet. */
+  place: { lat: number; lng: number; timeZone: string } | null
+  openPlace: () => void
+  within: string
+  ios: boolean
+  /** «خرائط أبل» beside Google's: on Apple devices. */
+  appleLink: boolean
+  native: boolean
+  kind: State['kind']
+  load: () => void
+  found: number
+  tab: 'list' | 'around'
+  setTab: (t: 'list' | 'around') => void
+  /** The first mosque: «مسجدي» where one is kept, else the nearest found. */
+  top: Found | null
+  topIsMine: boolean
+  topNearest: boolean
+  nearby: Found[]
+  jumua: Dot | null
+  jumuaOf: (m: Found) => boolean
+  setMine: (m: SavedMosque | null) => void
+  trip: Trip | null
+  now: number
+  leave: { on: boolean; sub: string; toggle: () => void; open: () => void }
+  far: boolean
+  denied: boolean
+  canPickJumua: boolean
+  openJumua: () => void
+  ready: { title: string; do: string }
+  /** The Friday prayer's own lesson. */
+  lesson: { href: string; go: (e: MouseEvent) => void }
+  dots: Dot[]
+  selected: Dot | null
+  select: (id: string) => void
+  compass: ReturnType<typeof useCompass>
+  /** «مسجد» searched in Apple Maps; null elsewhere. */
+  search: { href: string; go?: (e: MouseEvent) => void } | null
+  /** The page as it stands here, for its sheets: the same ones, whichever drawing is up. */
+  page: ReactElement
 }
 
 export default function MosquesPremium() {
@@ -673,7 +718,7 @@ export default function MosquesPremium() {
     </section>
   ) : null
 
-  return (
+  const page = (
     <PremiumPage title={s.mosquesTitle} testId="mp-page" className="mp" whole={MP_WHOLE} frames={MP_FRAMES}>
       <div className="mp-placerow">
         <button type="button" className="mp-place" onClick={() => setSheet(true)} aria-label={fill(s.changePlace, { place: s.around })} data-testid="mp-place">
@@ -848,4 +893,62 @@ export default function MosquesPremium() {
       <JumuaSheet open={jumuaSheet} onClose={() => setJumuaSheet(false)} choices={jumuaChoices} value={jumua?.id ?? null} onPick={(m) => savePrefs({ ...prefs, jumua: keepMosque(m) })} />
     </PremiumPage>
   )
+  // «حبر»: the same page in its own drawing (in-style.tsx)
+  const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).mosques : undefined
+  if (import.meta.env.VITE_THEME_INK === 'on' && draw)
+    return draw({
+      place,
+      openPlace: () => setSheet(true),
+      within,
+      ios,
+      appleLink,
+      native,
+      kind: state.kind,
+      load: () => void load(),
+      found: list.length,
+      tab,
+      setTab,
+      top,
+      topIsMine,
+      topNearest: topIsMine && !!nearestId,
+      nearby,
+      jumua: jumua && { ...jumua, mine: sameMosque(jumua, mine), jumua: true },
+      jumuaOf: (m) => sameMosque(m, jumua),
+      setMine,
+      trip,
+      now,
+      leave: { on: prefs.leave.on, sub: fill(P.leaveSub, { prayers: prayersText, d: plural(s.minutes, prefs.leave.min, lang) }), toggle: () => void toggleLeave(), open: () => setLeaveSheet(true) },
+      far,
+      denied,
+      canPickJumua: jumuaChoices.length > 0,
+      openJumua: () => setJumuaSheet(true),
+      ready,
+      lesson: {
+        href: LESSON_HREF,
+        go: (e) => {
+          e.preventDefault()
+          history.pushState(null, '', LESSON_HREF)
+          window.dispatchEvent(new Event(EVENT))
+          history.replaceState({ ...(history.state ?? {}), muslimToday: true }, '', location.href)
+        },
+      },
+      dots,
+      selected: sel,
+      select: setSelected,
+      compass,
+      search:
+        appleLink && place
+          ? {
+              href: mapsSearch,
+              go: native
+                ? (e) => {
+                    e.preventDefault()
+                    void AppLauncher.openUrl({ url: mapsSearch })
+                  }
+                : undefined,
+            }
+          : null,
+      page,
+    })
+  return page
 }

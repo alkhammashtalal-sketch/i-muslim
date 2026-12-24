@@ -1,0 +1,616 @@
+/* «المساجد» in «حبر», over the kit (kit.css): the board all-pages-1224/screens/mosques.png and mosques/ink/ink-1..3. Prefix .mo.
+ * A button's line is 3 to 1 on the page (the council's rule 7): --mo-line, in both lights. */
+.mo {
+  --mo-line: #857b68;
+}
+.mo[data-light='night'] {
+  --mo-line: #6b7690;
+}
+.mo .ik-btn.is-line,
+.mo .ik-ib.is-ring {
+  box-shadow: inset 0 0 0 1px var(--mo-line);
+}
+.mo a.ik-btn {
+  text-decoration: none;
+}
+.mo .ik-btn svg {
+  flex: none;
+}
+
+/* ---------- The place, the segments ---------- */
+.mo-loc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 16px;
+  margin-bottom: 3px;
+}
+.mo-loc-at {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.84375rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.mo-loc-at svg {
+  flex: none;
+}
+.mo .mo-loc-go {
+  flex: none;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ---------- A message: no place, nothing found, not loaded ---------- */
+.mo-say {
+  margin-top: 16px;
+  padding: 22px 0;
+  text-align: center;
+}
+.mo-say.is-lined {
+  margin-top: 22px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.mo-say-ic {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin: 0 auto;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+}
+.mo-say-t {
+  margin: 14px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.6875rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.mo-say-s {
+  margin: 6px 0 0;
+  font-size: 0.84375rem;
+  line-height: 1.75;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.mo-acts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+}
+.mo-acts .ik-btn {
+  flex: 1 1 auto;
+  min-height: 50px;
+  padding: 8px 20px;
+  border-radius: 25px;
+  font-size: 1rem;
+}
+.mo-wait {
+  margin: 28px 0;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- «مسجدي» ---------- */
+.mo-top {
+  margin-top: 24px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--hair);
+  text-align: center;
+}
+.mo-top-k {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.mo-top-n {
+  margin: 2px 0 0;
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.mo-top-s {
+  margin: 4px 0 0;
+  font-size: 0.84375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.mo-top-acts {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 14px;
+}
+.mo-dir {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: stretch;
+}
+.mo-dir.is-wide {
+  flex: 1;
+  min-width: 0;
+}
+.mo-dir.is-wide .mo-go {
+  min-height: 50px;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-size: 1rem;
+}
+.mo-dir.is-small .mo-go {
+  min-height: 40px;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-size: 0.84375rem;
+}
+.mo-dir .ik-link {
+  font-size: 0.8125rem;
+}
+.mo .mo-star {
+  color: var(--muted);
+}
+.mo .mo-star.is-wide {
+  width: 50px;
+  height: 50px;
+}
+.mo .mo-star[aria-pressed='true'] {
+  color: var(--gold-dark);
+}
+.mo .mo-star[aria-pressed='true'] svg {
+  fill: currentColor;
+}
+
+/* ---------- The way to the prayer ---------- */
+.mo-trip {
+  padding-top: 18px;
+}
+.mo-trip-h {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 7px;
+}
+.mo-trip-p {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.mo-trip-at .ik-time {
+  font-size: 0.9375rem;
+}
+.mo-trip-in {
+  margin-inline-start: auto;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+/* the three times on one line, the way between two of them written over it; the words grow upwards when they wrap */
+.mo-line {
+  display: flex;
+  align-items: flex-end;
+  margin: 3px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.mo-stop {
+  display: grid;
+  flex: none;
+  justify-items: center;
+  min-width: 52px;
+}
+.mo-stop::before {
+  content: '';
+  box-sizing: border-box;
+  width: 12px;
+  height: 12px;
+  margin-bottom: 6px;
+  border: 1.75px solid var(--text);
+  border-radius: 50%;
+}
+.mo-stop.is-adhan::before {
+  border-color: var(--gold);
+  background: var(--gold);
+}
+.mo-stop-t {
+  height: 1.5rem;
+  line-height: 1.5rem;
+  white-space: nowrap;
+}
+.mo-stop-t .ik-time {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: inherit;
+}
+.mo-stop-l {
+  height: 1.375rem;
+  font-size: 0.84375rem;
+  line-height: 1.375rem;
+  white-space: nowrap;
+  color: var(--muted);
+}
+/* its line at the middle of the marks: over the name, the time and half a mark */
+.mo-gap {
+  flex: 1 1 0;
+  min-width: 0;
+  margin: 0 4px calc(2.875rem + 11px);
+  padding-bottom: 3px;
+  border-bottom: 1.5px solid var(--text);
+  text-align: center;
+}
+.mo-gap.is-walk {
+  border-bottom: 1.5px dashed var(--muted);
+}
+.mo-gap-t {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--gold-dark);
+}
+.mo-gap-t svg {
+  flex: none;
+}
+/* a text too large for one line: the same marks one under the other, the way between them beside its line */
+.mo-line.is-tall {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  margin-top: 14px;
+}
+.is-tall .mo-stop {
+  grid-template-columns: 12px auto 1fr;
+  gap: 0 12px;
+  align-items: center;
+  justify-items: start;
+}
+.is-tall .mo-stop::before {
+  margin: 0;
+}
+.is-tall .mo-gap {
+  flex: none;
+  margin: 0;
+  margin-inline-start: 5px;
+  padding: 2px 0;
+  padding-inline-start: 17px;
+  border-bottom: 0;
+  border-inline-start: 1.5px solid var(--text);
+}
+.is-tall .mo-gap.is-walk {
+  border-bottom: 0;
+  border-inline-start: 1.5px dashed var(--muted);
+}
+.is-tall .mo-gap-t {
+  justify-content: flex-start;
+}
+
+/* ---------- The alert ---------- */
+.mo-leave {
+  margin-top: 16px;
+  border-top: 1px solid var(--hair);
+}
+.mo-lead {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+}
+.mo-note {
+  margin: 10px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* ---------- «جامع الجمعة» ---------- */
+.mo-jumua {
+  margin-top: 24px;
+  padding: 10px 0 8px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.mo-jumua-h {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px 12px;
+  min-height: 58px;
+}
+/* the words keep a line's worth of room: at a large text the controls go under them */
+.mo-jumua-h .ik-row-text,
+.mo-row .ik-row-text {
+  flex: 1 1 7.5rem;
+}
+.mo-kick {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.mo .mo-small {
+  min-height: 40px;
+  padding: 5px 16px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+}
+.mo-ready {
+  margin: 6px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.75;
+}
+.mo-ready b {
+  font-weight: 600;
+}
+.mo-jumua .ik-link {
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ---------- The mosques near ---------- */
+.mo-row {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px 10px;
+}
+
+/* ---------- The hadith ---------- */
+.mo-virtue {
+  display: block;
+  margin-top: 30px;
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+.mo-virtue-h {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.mo-virtue-ar {
+  display: block;
+  font-family: var(--font-text);
+  font-size: 1.375rem;
+  line-height: 1.95;
+  text-wrap: balance;
+}
+.mo-virtue-tr {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.mo-virtue-src {
+  display: block;
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.mo .mo-search {
+  margin-top: 0;
+}
+.mo-src {
+  margin: 28px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+  text-align: center;
+}
+.mo-src a {
+  display: inline-block;
+  padding: 11px 0;
+  color: inherit;
+  text-decoration-color: var(--hair);
+  text-underline-offset: 4px;
+}
+
+/* ---------- «حولك» ---------- */
+.mo-disc {
+  position: relative;
+  width: 100%;
+  max-width: 342px;
+  margin: 14px auto 0;
+}
+.mo-disc svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.mo-ring {
+  fill: none;
+  stroke: var(--text);
+  stroke-opacity: 0.16;
+}
+.mo-tick {
+  stroke: var(--text);
+  stroke-opacity: 0.4;
+}
+.mo-ahead {
+  fill: var(--text);
+  fill-opacity: 0.06;
+}
+.mo-qline {
+  stroke: var(--gold-glow);
+  stroke-width: 1.2;
+  stroke-dasharray: 2 4;
+}
+.mo-q {
+  fill: var(--gold-glow);
+}
+.mo-q-k {
+  fill: var(--text);
+}
+.mo[data-light='night'] .mo-q-k {
+  fill: var(--bg);
+}
+.mo-me {
+  fill: var(--gold);
+}
+.mo-me-o {
+  fill: none;
+  stroke: var(--gold);
+  stroke-opacity: 0.5;
+}
+.mo-ring-l,
+.mo-card,
+.mo-dot-l {
+  position: absolute;
+  white-space: nowrap;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.mo-ring-l {
+  font-size: 0.8125rem;
+  line-height: 1.2;
+  color: var(--muted);
+}
+.mo-card {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.mo-card.is-n {
+  color: var(--gold-dark);
+}
+.mo-dot-l {
+  max-width: 44%;
+  overflow: hidden;
+  margin-top: 21px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-overflow: ellipsis;
+}
+.mo-dot-l.is-named {
+  font-weight: 600;
+}
+.mo-dot {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
+}
+.mo-dot-in,
+.mo-k {
+  display: block;
+  box-sizing: border-box;
+  width: 11px;
+  height: 11px;
+  border: 1.4px solid var(--text);
+  border-radius: 50%;
+  background: var(--bg);
+}
+.mo-dot.is-mine .mo-dot-in,
+.mo-k.is-mine {
+  background: var(--text);
+}
+.mo-dot.is-mine .mo-dot-in {
+  width: 14px;
+  height: 14px;
+}
+/* the Friday mosque: a ring round a point */
+.mo-dot.is-jumua:not(.is-mine) .mo-dot-in,
+.mo-k.is-jumua {
+  background: var(--text);
+  box-shadow: inset 0 0 0 2.4px var(--bg);
+}
+.mo-dot.is-jumua:not(.is-mine) .mo-dot-in {
+  width: 14px;
+  height: 14px;
+}
+.mo-dot.is-on .mo-dot-in {
+  position: relative;
+  width: 14px;
+  height: 14px;
+  border: 2px solid var(--gold-glow);
+}
+.mo-dot.is-on::before {
+  content: '';
+  position: absolute;
+  inset: 9px;
+  border-radius: 50%;
+  background: rgba(163, 130, 75, 0.14);
+}
+.mo[data-light='night'] .mo-dot.is-on::before {
+  background: rgba(205, 174, 114, 0.16);
+}
+.mo-key {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+  margin: 10px 0 0;
+  padding: 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+  list-style: none;
+}
+.mo-key li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.mo-k.is-q {
+  border: 0;
+  border-radius: 2px;
+  background: var(--gold);
+  transform: rotate(45deg) scale(0.8);
+}
+.mo-k.is-ahead {
+  border: 0;
+  border-radius: 2px;
+  background: var(--text);
+  opacity: 0.16;
+}
+.mo-sel {
+  margin-top: 16px;
+}
+@media (forced-colors: active) {
+  .mo-ring,
+  .mo-tick,
+  .mo-qline,
+  .mo-me-o {
+    stroke: CanvasText;
+  }
+  .mo-dot.is-on .mo-dot-in {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+  .mo-stop::before {
+    border-color: CanvasText;
+  }
+}
