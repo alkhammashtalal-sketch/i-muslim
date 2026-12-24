@@ -10,7 +10,7 @@
 //   4 «أهداف أضفتها»: a row each, its check, its words, its days, its reminder;
 //   5 «أضف هدفًا»: what is left to add, «هدف من عندك», «عدّل الأهداف»;
 //   6 «الحفظ»: the four rows with their state; the privacy line.
-import { Suspense, useId, type ReactNode } from 'react'
+import { Suspense, useId } from 'react'
 import { FIVE, type PrayedLog } from '../../daily/prayed'
 import { daysDone } from '../../daily/goals'
 import { useI18n } from '../../i18n'
@@ -24,31 +24,11 @@ import { prayersAsked } from '../../v2/wird/model'
 import { QadaCard, RamadanFastCard } from '../../v2/wird/Qada'
 import { WIRD } from '../../v2/wird/strings'
 import { HowChips, StateIcon, stateName } from '../../v2/wird/TodayState'
-import { InkBar, InkCheck, InkChevron, InkChip, InkChips, InkCross, InkDivider, InkIconButton, InkLink, InkList, InkPage, InkPlus, InkPrayer, InkPrivacy, InkSection, InkStar, InkSub, InkTick } from '../kit'
+import { InkBar, InkCheck, InkChevron, InkChip, InkChips, InkCross, InkDivider, InkIconButton, InkLink, InkList, InkPage, InkPlus, InkPrayer, InkPrivacy, InkRow, InkSection, InkStar, InkSub, InkTick } from '../kit'
 import { GOALS_FRAMES } from './frames'
 import '../../v2/daily/today.css'
 import '../../v2/wird/wird.css'
 import './goals-ink.css'
-
-/** The kit's row as a link (`href`, `end`, `titleId`: the names the kit's own row is about to take): here until it does. */
-const InkRow = ({ title, sub, lead, href, onClick, testId }: { title: ReactNode; sub?: ReactNode; lead?: ReactNode; href: string; onClick: () => void; testId?: string }) => (
-  <a
-    className="ik-row is-link gi-row"
-    href={href}
-    onClick={(e) => {
-      e.preventDefault()
-      onClick()
-    }}
-    data-testid={testId}
-  >
-    {lead}
-    <span className="ik-row-text">
-      <span className="ik-row-t">{title}</span>
-      {sub}
-    </span>
-    <InkChevron />
-  </a>
-)
 
 /** The board's star: its drawing 41 across. */
 const STAR = 43

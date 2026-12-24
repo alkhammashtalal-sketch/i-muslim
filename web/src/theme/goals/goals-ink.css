@@ -409,9 +409,6 @@
 .gi .dt-choice input:checked {
   border: 7px solid var(--text);
 }
-.gi-row {
-  text-decoration: none;
-}
 @media (forced-colors: active) {
   .gi .dt-chip,
   .gi .dt-btn,
