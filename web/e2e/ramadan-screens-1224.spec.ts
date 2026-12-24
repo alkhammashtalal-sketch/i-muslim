@@ -7,8 +7,14 @@ import { openSettings, pinLook } from './helpers/look'
 import { pastWelcome } from './past-welcome'
 import { RAMADAN_PARTS } from '../src/v2/daily/ramadan/parts/strings'
 import { SUHOOR_TEXT } from '../src/native/suhoor-strings'
-import { suhoorNeedText } from '../src/native/suhoor-way'
+import { ALARM_TEXT } from '../src/native/alarm-strings'
+import { GOAL_REMINDER_TEXT } from '../src/v2/daily/goal-reminder-strings'
 import { TODAY } from '../src/v2/daily/strings-today'
+
+/** What to allow, in the app's own words (src/native/suhoor-way.ts suhoorNeedText). Written here and not imported: that
+ *  module reads the Quran's table of parts, a JSON Playwright's loader refuses, and the whole file then ran no test. */
+const suhoorNeedText = (need: 'notifications' | 'alarms' | 'exact', lang: 'ar') =>
+  need === 'exact' ? GOAL_REMINDER_TEXT[lang].exactWhy : need === 'alarms' ? ALARM_TEXT[lang].denied : TODAY[lang].bellDeniedApp
 
 // The Ramadan page's sections (Ramadan 1.4.0; QUEUE 24 December 11:43 item 4, r140/spec.md §2–§5; the boards approved by
 // Talal 24 December 11:36), touch by touch, in the current look:
