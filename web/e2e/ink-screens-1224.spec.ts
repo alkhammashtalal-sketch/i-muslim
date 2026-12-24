@@ -215,6 +215,9 @@ async function contrasts(page: Page) {
       // whole on the screen, and clear of the edges where the words melt
       const held = !!p.closest('.ik-head, .ik-foot')
       if (r.width < 4 || r.left < 0 || r.right > innerWidth || (held ? r.bottom > innerHeight : r.top < head + 24 || r.bottom > foot - 24)) continue
+      // nor in the 34 points at a shelf's far side, where the books melt while there are more that way (library-ink.css .lbp-scroll)
+      const row = p.closest('.lbp-scroll')?.getBoundingClientRect()
+      if (row && (document.documentElement.dir === 'rtl' ? r.left < row.left + 34 : r.right > row.right - 34)) continue
       const [x, y, w, h] = [r.left * k, r.top * k, Math.max(1, r.width * k), Math.max(1, r.height * k)].map(Math.round)
       const d = g.getImageData(x, y, w, h).data
       const px: number[][] = []
