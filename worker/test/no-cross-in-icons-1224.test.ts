@@ -75,10 +75,12 @@ export function crosses(all: Stroke[]): [Stroke, Stroke][] {
     }
   return found
 }
-/** The drawings of a file: each <svg>, <Svg>, <vector> or fragment of shapes with what it holds; a lone shape alone. */
+/** The drawings of a file: each <svg>, <Svg>, <vector> or fragment with what it holds; elsewhere (an icon kept as a
+ *  string, or a shape alone) the shapes that follow one another. */
 const drawings = (s: string) => {
-  const whole = [...s.matchAll(/<(svg|Svg|vector)\b[\s\S]*?<\/\1>|<>[\s\S]*?<\/>/g)].map((m) => m[0])
-  return [...whole, ...[...s.replace(/<(svg|Svg|vector)\b[\s\S]*?<\/\1>|<>[\s\S]*?<\/>/g, '').matchAll(/<path\b[^>]*>/g)].map((m) => m[0])]
+  const block = /<(svg|Svg|vector)\b[\s\S]*?<\/\1>|<>[\s\S]*?<\/>/g
+  const run = /(?:<(?:path|line|rect|circle|ellipse|polyline|polygon)\b[^>]*>\s*)+/g
+  return [...(s.match(block) ?? []), ...(s.replace(block, '\n;\n').match(run) ?? [])]
 }
 function* files(dir: string): Generator<string> {
   for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
@@ -97,6 +99,8 @@ describe('no cross in an icon', () => {
     expect(cross('<path d="M10 4h4M12 4v6" />')).toBe(false)
     expect(cross('<path d="M7 20V9a5 5 0 0 1 10 0v11" /><path d="M5 20h14" />')).toBe(false)
     expect(cross('<path d="M6 6l12 12M18 6 6 18" />')).toBe(false)
+    // written as a string, one shape after another
+    expect(drawings(`a: '<path d="M12 9.5v4"/><path d="M10 11.5h4"/>',\n  b: '<path d="M4 4h3"/>',`)).toHaveLength(2)
   })
   it('none in web/src, the two «+» aside', () => {
     const found: string[] = []
