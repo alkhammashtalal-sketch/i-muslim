@@ -346,6 +346,9 @@ export default function App() {
   const goNative = useCallback(
     (path: string) => {
       noBrief()
+      // From outside the app (a title in the phone's search, a widget, an alert) a path is a whole address: the open
+      // page's own ?step= or ?i= does not follow it (navigate keeps location.search). The hash stays for goTo to leave.
+      if (location.search) history.replaceState(history.state, '', location.pathname + location.hash)
       goTo(path)
     },
     [noBrief],

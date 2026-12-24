@@ -13,6 +13,7 @@ import { langDir } from '../../../../shared/langs'
 import { useInk } from '../use-ink'
 import { DAILY_INK } from '../ink-frames-rules8'
 import { IconChevronBack } from '../../components/Icons'
+import { isNative } from '../../native/platform'
 import { navigate } from '../../quran/route'
 import { useI18n } from '../../i18n'
 import { IcLock } from './icons'
@@ -23,8 +24,11 @@ import './page-edges.css'
 
 /** Back to where the user came from inside the app, else home. */
 export function goBack() {
-  if (history.state?.muslimToday) history.back()
-  else navigate('/')
+  if (history.state?.muslimToday) return history.back()
+  // Opened from outside the app (a title, a widget): home without this page's own ?step= or ?i=, which navigate would
+  // carry to the next page. In the apps alone: a browser's address may hold ?lang=.
+  if (isNative() && location.search) history.replaceState(history.state, '', location.pathname)
+  navigate('/')
 }
 
 /** What the night's stars keep clear of entire, beside every text and control (TimeLayers.tsx PageStars). */

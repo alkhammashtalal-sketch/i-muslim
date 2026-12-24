@@ -34,7 +34,12 @@ describe('the titles handed to the phone’s search', () => {
       for (const q of ['القبلة', 'qibla']) expect(finds(lang, q), `${lang} ${q}`).toContain('imuslim://today/qibla')
     }
   })
+  it('as people type them, the index’s own words not folded here: ه for ة with «ال», no hamza', () => {
+    const typed = (q: string) => all('ar').filter((x) => q.split(' ').every((p) => [x.title, ...x.keywords].some((s) => s.split(/[^\p{L}\p{N}]+/u).some((y) => y.startsWith(p))))).map((x) => x.url)
+    for (const [q, url] of [['القبله', 'today/qibla'], ['القبلة', 'today/qibla'], ['المكتبه', 'books'], ['المسبحه', 'today/tasbih'], ['اذكار النوم', 'mawaqif/sleep'], ['الاذكار', 'today/adhkar']]) expect(typed(q), q).toContain(`imuslim://${url}`)
+  })
   it('in all 32 languages: every title said, one item to a place, and every link a page of the app', () => {
+    const screens = [...read('web/src/v2/daily/TodayView.tsx').matchAll(/^  (\w+): \w+,/gm)].map((m) => m[1])
     for (const lang of ALL_LANGS as Lang[]) {
       const items = all(lang)
       expect(new Set(items.map((x) => x.url)).size, lang).toBe(items.length)
@@ -43,7 +48,9 @@ describe('the titles handed to the phone’s search', () => {
         expect(x.title.length, `${lang} ${x.url} ${x.title}`).toBeGreaterThan(1)
         expect(x.title, `${lang} ${x.url}`).not.toMatch(/undefined|\{\w+\}/)
         if (x.url === 'imuslim://ask') continue
-        expect(parseRoute(widgetPath(x.url)!).view, x.url).not.toBe('chat')
+        const r = parseRoute(widgetPath(x.url)!)
+        expect(r.view, x.url).not.toBe('chat')
+        if (r.view === 'today') expect(screens, x.url).toContain(r.tool) // a page of its own, not a blank one
       }
     }
   })
@@ -55,6 +62,16 @@ describe('the titles handed to the phone’s search', () => {
     )
     // of the situations' file, their names; of the reader's server, the suras' list
     expect(read('web/src/native/title-index.ts')).not.toMatch(/segments|getSura\(|hadeeth|\.text\b/)
+  })
+  it('whole, what a sura, a situation and a page hand over: a name and the words to find it by; to the system the same two', () => {
+    const at = (lang: Lang, url: string) => all(lang).find((x) => x.url === `imuslim://${url}`)
+    expect(at('ar', 'quran/18')).toEqual({ url: 'imuslim://quran/18', title: 'سورة الكَهْف', keywords: ['الكَهْف', 'كهف', 'الكهف', 'سورة الكَهْف', 'سوره الكهف', 'Surah 18', 'Al-Kahf', 'Kahf', 'AlKahf'] })
+    expect(at('ar', 'mawaqif/sleep')).toEqual({ url: 'imuslim://mawaqif/sleep', title: 'أذكار • النوم', keywords: ['أذكار النوم', 'اذكار النوم', 'Sleep Adhkar'] })
+    expect(at('ar', 'today/qibla')).toEqual({ url: 'imuslim://today/qibla', title: 'القبلة', keywords: ['القبلة', 'قبله', 'القبله', 'Qibla'] })
+    expect(['prayer', 'wudu', 'hajj'].map((x) => at('en', `today/lesson/${x}`)?.title)).toEqual(['Teach me the prayer', 'Teach me ablution', 'Teach me Hajj and Umrah'])
+    const swift = read('web/ios/App/App/TitleIndexPlugin.swift').replace(/\/\/.*$/gm, '')
+    expect([...swift.matchAll(/^\s*\w+\.(\w+) = /gm)].map((m) => m[1])).toEqual(['title', 'keywords', 'expirationDate'])
+    expect(swift).toMatch(/activity\.activityType == CSSearchableItemActionType,[\s\S]*?url\.scheme == "imuslim" else \{ return nil \}/)
   })
   it('the mark changes with the language or any word, and only then', () => {
     const ar = T.pageItems('ar')
@@ -80,6 +97,14 @@ describe('the iPhone’s side', () => {
     const scene = read('web/ios/App/App/SceneDelegate.swift')
     expect(scene).toContain('connectionOptions.userActivities.compactMap(TitleIndex.url).first { QuickActions.deliver(url) }')
     expect(scene).toContain('if let url = TitleIndex.url(userActivity) { return QuickActions.deliver(url) }')
+  })
+  it('a title tapped over an open lesson or dhikr opens its page at its start; the list emptied with its mark', () => {
+    const go = /const goNative = useCallback\(\n([\s\S]*?)\[noBrief\]/.exec(read('web/src/App.tsx'))![1]
+    expect(go).toMatch(/if \(location\.search\) history\.replaceState\(history\.state, '', location\.pathname \+ location\.hash\)\n\s+goTo\(path\)/)
+    // …and leaving it, home does not carry its ?step= to the next page opened (in the apps; a browser's ?lang= stays)
+    expect(read('web/src/v2/daily/Screen.tsx')).toMatch(/if \(isNative\(\) && location\.search\) history\.replaceState\(history\.state, '', location\.pathname\)\n\s+navigate\('\/'\)/)
+    expect(read('web/src/v2/daily/TodayView.tsx')).toMatch(/if \(none\) navigate\('\/'\)/)
+    expect(swift).toContain('index.deleteAllSearchableItems { error in')
   })
   it('the titles do not expire in a month, and the mark lives with the index, not in the backup', () => {
     expect(swift).toContain('item.expirationDate = .distantFuture')

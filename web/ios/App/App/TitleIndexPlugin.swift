@@ -38,7 +38,9 @@ enum TitleIndex {
         let state = Data(mark.utf8)
         index.fetchLastClientState { had, _ in
             if had == state { return done(false, nil) }
-            index.deleteSearchableItems(withDomainIdentifiers: [domain]) { error in
+            // All of it, not by the domain: only so is the mark forgotten too (CSSearchableIndex.h). Stopped between the
+            // two, the index would keep the old list's mark with nothing in it, and that list never be written again.
+            index.deleteAllSearchableItems { error in
                 if let error { return done(false, error) }
                 index.beginBatch()
                 index.indexSearchableItems(items)

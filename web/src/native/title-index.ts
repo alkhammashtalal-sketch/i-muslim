@@ -30,7 +30,9 @@ const TitleIndex = registerPlugin<Plugin>('TitleIndex')
 
 const DOT = ' • '
 const TIMES = ['morning', 'evening', 'night'] as const
-const words = (...w: string[]) => [...new Set(w.flatMap((x) => [x.trim(), foldArabic(x.trim())]))].filter(Boolean)
+/** Each word as written, and folded with its «ال» and without: «القبلة», «القبله», «قبله». */
+const words = (...w: string[]) =>
+  [...new Set(w.map((x) => x.trim()).flatMap((x) => [x, foldArabic(x), ...(/^[اأإآٱ]ل/.test(x) ? [`ال${foldArabic(x)}`] : [])]))].filter(Boolean)
 const link = (path: string) => `imuslim://${path}`
 
 /** The app's pages, by the names their own buttons and heads carry. */

@@ -52,10 +52,11 @@ export const TODAY_SCREENS: Record<string, ComponentType> = {
 const hiddenHere = (tool: string) => tool === 'mosques' && isAndroid()
 
 export function TodayView({ tool }: { tool: string }) {
-  const hidden = hiddenHere(tool)
+  // an address kept outside the app (a title in the phone's search) may name a page a later version no longer has
+  const S = hiddenHere(tool) ? undefined : TODAY_SCREENS[tool]
+  const none = !S
   useEffect(() => {
-    if (hidden) navigate('/')
-  }, [hidden])
-  const S = hidden ? undefined : TODAY_SCREENS[tool]
+    if (none) navigate('/')
+  }, [none])
   return S ? <S /> : null
 }

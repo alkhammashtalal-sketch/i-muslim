@@ -179,6 +179,8 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace(' data-answer={turns.length > 0 || undefined}>', '>')
       .replace(/ {4}\/\/ Android's back button on an answer[^\n]*\n {4}const answerBack = [^\n]*\n {4}window\.addEventListener\('muslim:answer-back', answerBack\)\n/, '')
       .replace("      window.removeEventListener('muslim:answer-back', answerBack)\n", '')
+      // and a path opened from outside the app without the open page's own query (spotlight-1224: a title in the phone's search)
+      .replace(/ {6}\/\/ From outside the app \(a title in the phone's search[^\n]*\n[^\n]*\n {6}if \(location\.search\) history\.replaceState\([^\n]*\n/, '')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
     expect(strip).toBe(base)
