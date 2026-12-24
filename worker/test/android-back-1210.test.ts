@@ -96,21 +96,20 @@ beforeEach(() => {
     replaceState: (_s: unknown, _t: string, url: string) => void (page.stack[page.i] = url),
     back: () => void (page.i > 0 && page.i--),
   })
-  vi.stubGlobal('window', { dispatchEvent: () => true })
+  vi.stubGlobal('window', {
+    dispatchEvent: (e: Event) => {
+      if (e.type === 'muslim:answer-back') page.answer = false // App.tsx: setTurns([]), the page under it again
+      return true
+    },
+  })
   vi.stubGlobal('confirm', confirmSpy)
   vi.stubGlobal('alert', confirmSpy)
   vi.stubGlobal('document', {
     querySelectorAll: (sel: string) => (sel === 'dialog[open]' ? page.sheets.filter((s) => s.open) : []),
     querySelector: (sel: string) => {
       if (sel === '.wl') return page.welcome ? {} : null
-      if (sel === '[data-testid="new-chat"]')
-        return page.answer && loc.pathname === '/'
-          ? {
-              click: () => {
-                page.answer = false // App.tsx: setTurns([]), the home page again
-              },
-            }
-          : null
+      // the shell's mark, in both designs of «اسأل»: the premium header has no «new-chat» button of App.tsx's
+      if (sel === '.shell[data-answer]') return page.answer ? {} : null
       return null
     },
   })
@@ -199,6 +198,15 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     expect(cap.minimized).toBe(1)
   })
 
+  it('About as the first page, on another page: closed once, and the next back leaves that page, not into About again', () => {
+    page.stack[0] = '/quran#about'
+    page.back()
+    expect(page.url).toBe('/quran')
+    page.back()
+    expect(page.url).toBe('/')
+    expect(cap.minimized).toBe(0)
+  })
+
   it('About as the first page (no entry before it) closes itself', () => {
     page.stack = ['/#about']
     page.i = 0
@@ -212,6 +220,19 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     page.answer = true
     page.back()
     expect(page.answer).toBe(false)
+    expect(cap.minimized).toBe(0)
+    page.back()
+    expect(cap.minimized).toBe(1)
+  })
+
+  it('an answer on /ask goes back to the start screen of «اسأل», then the home page, then the background', () => {
+    page.push('/ask')
+    page.answer = true
+    page.back()
+    expect(page.answer).toBe(false)
+    expect(page.url).toBe('/ask')
+    page.back()
+    expect(page.url).toBe('/')
     expect(cap.minimized).toBe(0)
     page.back()
     expect(cap.minimized).toBe(1)
@@ -241,6 +262,10 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     expect(back).not.toMatch(/confirm\(|exitApp|alert\(/)
     const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
     expect(app).toMatch(/onClick=\{\(\) => setTurns\(\[\]\)\} aria-label=\{t\.newChat\} data-testid="new-chat"/)
+    // the shell carries the mark whichever design draws the answer (VITE_POLISH_ASK hides App.tsx's header), and hears it
+    expect(app).toMatch(/<div className=\{`shell[^\n]+data-answer=\{turns\.length > 0 \|\| undefined\}>/)
+    expect(app).toContain('const answerBack = () => setTurns([])')
+    expect(app).toContain(`addEventListener('${back.match(/ANSWER_BACK = '([^']+)'/)![1]}', answerBack)`)
     // Android only: mounted behind isAndroid() (iOS has no back button and keeps its path)
     expect(fs.readFileSync(path.join(WEB, 'src/native/NativeDevice.tsx'), 'utf8')).toContain('useEffect(() => (isAndroid() ? installAndroidBack() : undefined), [])')
   })
