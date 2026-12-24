@@ -4,10 +4,11 @@ import { expect, test, type Page } from '@playwright/test'
 import { namesRoute } from './names-stub'
 import { workerRoutes } from './helpers/worker-data'
 
-// Two pictures no build draws left what is built (vite.config.ts UNDRAWN_ART; relay/w1/topics/final-review-1224.md أ5).
-// The share cards must be what they were, pixel by pixel: every approved design at every size, drawn by the built app
-// («vite preview») once as it is now, without the two files, and once with both given back to it. Nothing asks for them
-// either time, and no picture of /art/ is missing. (It stays: a picture taken out of the builds later is caught here.)
+// Two pictures no build draws left the two apps (vite.config.ts UNDRAWN_ART; relay/w1/topics/final-review-1224.md أ5): the
+// share cards must draw without them. Every approved design at every size, drawn by the built app («vite preview»): nothing
+// asks for either picture, no picture of /art/ is missing, and each design draws a card of its own. (The cards' pixels are
+// what they were: the build's scripts, styles and fonts are the same bytes before and after, review-size-1224. The test
+// stays: a picture taken out of the apps later while a card still draws it is caught here.)
 //   npx vite preview --port 8804 ; BASE_URL=http://localhost:8804 npx playwright test cards-art-built-1224 --project=mobile
 test.use({ serviceWorkers: 'block' })
 test.skip(({ isMobile }) => !isMobile, 'the builder is checked on the phone')
@@ -81,19 +82,15 @@ test.beforeEach(async ({ page }) => {
 })
 
 for (const shape of SHAPES)
-  test(`the share cards without the two pictures are the cards with them, pixel by pixel, and nothing asks for them (${shape})`, async ({ page }) => {
+  test(`every approved share card is drawn without the two pictures that left the apps: nothing asks for them, nothing is missing (${shape})`, async ({ page }) => {
     expect(UNDRAWN).toEqual(['welcome-B5.webp', 'card-art-B4.webp'])
     expect(STYLES.length).toBeGreaterThanOrEqual(23)
-    // the build under test has neither (the preview answers an address it does not have with the app's own page)
-    for (const f of UNDRAWN) expect((await page.request.get(`/art/${f}`)).headers()['content-type'] ?? '', f).not.toContain('image/')
     const now = await round(page, shape)
-    for (const f of UNDRAWN) await page.route(`**/art/${f}`, (r) => r.fulfill({ path: path.join(web, 'public/art', f), contentType: 'image/webp' }))
-    const before = await round(page, shape)
     expect(now.asked, 'asked for').toEqual([])
-    expect(before.asked, 'asked for, where they are given').toEqual([])
     expect(now.missing, 'missing').toEqual([])
     expect(Object.keys(now.drawn)).toEqual(STYLES)
-    expect(now.drawn).toEqual(before.drawn)
-    // the digests are of real cards: a design's own, never one picture for all
-    expect(new Set(Object.values(now.drawn)).size).toBeGreaterThan(STYLES.length / 2)
+    // real cards, a design's own pixels each: the digests alone, without the design's name before them
+    const pixels = Object.values(now.drawn).map((d) => d.split(' ').slice(1).join(' '))
+    expect(pixels.filter((d) => !/^\d{3,}x\d{3,}:[0-9a-f]{64}/.test(d))).toEqual([])
+    expect(new Set(pixels).size).toBe(STYLES.length)
   })

@@ -21,7 +21,9 @@ test.beforeEach(({ page }) => page.route('**/hadith-day/**', (r) => r.fulfill({ 
 // at 390 and 320 px, from either layout (SHOT=before on the unchanged build, SHOT=after on this one); then the checks
 // of the three cards (the new layout only). The clock is noon in Riyadh on 22 October 2026: the ayah of the day is
 // 2:255 (data/daily-ayat.json), the hadith of the day comes from the API the preview reads (v11, never next or live).
-//   VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite preview --port 4182
+// On vite with that server, as the gate's first pass runs its specs (web/scripts/gate-specs.mjs); on a build alone, with no
+// server behind it, the hadith of the day never came and all of them failed (runs 51572378105, 51651348969).
+//   VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 4182
 //   BASE_URL=http://127.0.0.1:4182 SHOTS=<dir> SHOT=after npx playwright test e2e/v2-0071-cards.spec.ts --project=mobile
 test.use({ serviceWorkers: 'block' })
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')

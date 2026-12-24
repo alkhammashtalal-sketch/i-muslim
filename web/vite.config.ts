@@ -140,18 +140,22 @@ export default defineConfig(({ mode }) => {
   }
 
   // Two pictures no build draws (relay/w1/topics/final-review-1224.md أ5; 5,460,436 bytes) stay in public/ and in git, and
-  // leave what is built, on the iPhone, Android and the web: the welcome before the garden (welcome-B5.webp), which a
-  // VITE_WELCOME_DESIGN=b5 build alone draws and the share cards take only behind the dev server's switch (v2/cards/draw.ts
-  // useB4), and card-art-B4.webp, the day card's old frame, which no code reads. worker/test/budget-0072-add160.test.ts
-  // reads the three builds: nothing in them asks for either.
+  // leave the two apps: the welcome before the garden (welcome-B5.webp), drawn by a build whose welcome it is (below), and
+  // which the share cards take only behind the dev server's switch (v2/cards/draw.ts useB4), and card-art-B4.webp, the day
+  // card's old frame, which no code reads. worker/test/budget-0072-add160.test.ts reads the three builds: nothing in them
+  // asks for either. The web keeps both: a page fetches only what it draws, and a web app installed from an older build
+  // still asks the server for its own welcome the first time it opens after a deploy (review-size-1224).
   const UNDRAWN_ART = ['welcome-B5.webp', 'card-art-B4.webp']
+  // the welcome this build draws, as src/v2/welcome/design.ts decides it: the one asked for, else the last name of its line
+  const welcomeDefault = /^export const WELCOME_DESIGN\b[^\n]*'(\w+)'$/m.exec(fs.readFileSync(path.resolve(here, 'src/v2/welcome/design.ts'), 'utf8'))?.[1]
+  if (!welcomeDefault) throw new Error('vite.config.ts: src/v2/welcome/design.ts no longer says its default on the line of WELCOME_DESIGN')
   const undrawnArt: Plugin = {
     name: 'muslim-undrawn-art',
     apply: 'build',
     closeBundle() {
-      if ((env.VITE_WELCOME_DESIGN ?? process.env.VITE_WELCOME_DESIGN) === 'b5') return
+      const b5 = ((env.VITE_WELCOME_DESIGN ?? process.env.VITE_WELCOME_DESIGN) || welcomeDefault) === 'b5'
       const art = path.resolve(outDir, 'art')
-      for (const f of UNDRAWN_ART) fs.rmSync(path.join(art, f), { force: true })
+      for (const f of UNDRAWN_ART) if (!(b5 && f === 'welcome-B5.webp')) fs.rmSync(path.join(art, f), { force: true })
     },
   }
 
@@ -270,7 +274,7 @@ export default defineConfig(({ mode }) => {
       flagPacks({ ...process.env, ...env }),
       react(),
       noPageFonts,
-      undrawnArt,
+      native && undrawnArt,
       native && woff2Only,
       native && nativeEntry,
       // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The

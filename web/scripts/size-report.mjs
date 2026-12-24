@@ -9,7 +9,7 @@
 // For each build: `main` the app's own code before the first screen (the web entry, or the native main chunk), `boot`
 // every script read before the first screen, `css` the first screen's style sheet (raw and gzip bytes), `cssOrder` its
 // style sheets' modules in their order, `assets` the bytes of the whole folder, and `undrawn` where the build still has
-// or names a picture that leaves it (vite.config.ts UNDRAWN_ART): «file: the words before the name», and for a name kept in
+// or names a picture that leaves the two apps (vite.config.ts UNDRAWN_ART): «file: the words before the name», and for a name kept in
 // a constant whether anything that runs asks for it: «never asked for» when its one use stands behind a function that
 // returns false in this build.
 import fs from 'node:fs'
