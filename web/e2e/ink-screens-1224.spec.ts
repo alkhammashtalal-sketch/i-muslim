@@ -22,6 +22,7 @@ import { expect, test, type Page } from '@playwright/test'
 import counts from '../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../data/adhkar-highlights.json' with { type: 'json' }
 import split from '../../data/adhkar-split.json' with { type: 'json' }
+import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import { inkCentred } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
@@ -34,6 +35,13 @@ test.setTimeout(900_000)
 const AT = { day: '2026-12-15T13:05:00+03:00', night: '2026-12-15T21:38:00+03:00' } as const
 const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'gps', country: 'SA' }
 const NEW_MUSLIM = { 'imuslim.newmuslim.v1': { steps: ['shahada'], plan: { on: true, paused: false, day: 4, seen: [1, 2, 3] }, q: {} } }
+/** What /api/ask answers, by the kind of reply: the fixture of the answer's own spec, a referral and the apology. */
+const REPLIES = {
+  answer: kaaba,
+  referral: { type: 'referral', level: 'C', message: 'هذا السؤال يحتاج فتوى من جهة مختصة', link: 'https://www.alifta.gov.sa' },
+  abstain: { type: 'abstain', message: 'لم أجد نصًا في المصادر المعتمدة يطابق سؤالك، ولا أُنشئ نصوصًا من عندي.', link: 'https://www.alifta.gov.sa' },
+} as const
+let reply: keyof typeof REPLIES = 'answer'
 /** Five mosques round the place, as /api/mosques gives them (their names the board's): two of them kept on the phone. */
 const MOSQUES = ([['m1', 'مسجد الرحمة', 15, 350], ['m2', 'جامع الإحسان', 200, 620], ['m3', 'مسجد التقوى', 300, 980], ['m4', 'مسجد النور', 322, 1400], ['m5', 'جامع الهدى', 72, 2100]] as const).map(([id, name, deg, m]) => ({
   id,
@@ -74,6 +82,9 @@ const SCREENS = [
   { key: 'mosques', route: '/today/mosques', on: '.mo [data-testid="mo-list"]', store: KEPT_MOSQUES },
   { key: 'around', route: '/today/mosques', on: '.mo .mo-loc', store: KEPT_MOSQUES, press: '[data-testid$="-tab-around"], [data-testid$="-dot-m2"]' },
   { key: 'qibla', route: '/today/qibla', on: '.qb .qb-dial svg' },
+  { key: 'answer', route: '/ask', on: '#q', ask: 'answer' },
+  { key: 'referral', route: '/ask', on: '#q', ask: 'referral' },
+  { key: 'abstain', route: '/ask', on: '#q', ask: 'abstain' },
 ] as const
 type Screen = {
   key: string
@@ -82,6 +93,8 @@ type Screen = {
   store?: Readonly<Record<string, unknown>>
   /** Pressed one after the other once the page is up, in either style: another part of the screen. */
   press?: string
+  /** A question asked once the page is up, and the kind of reply it gets (REPLIES). */
+  ask?: keyof typeof REPLIES
 }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
@@ -118,6 +131,7 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await workerRoutes(page, undefined, { samples: true })
     await page.route(/\/api\/mosques(\?|$)/, (r) => r.fulfill({ json: { mosques: MOSQUES } }))
+    await page.route(/\/api\/ask(\?|$)/, (r) => r.fulfill({ json: { ...REPLIES[reply], ...(reply === 'answer' ? { answer_lang: 'ar' } : {}) } }))
     if (!HAVE_ROWS) {
       await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
       await page.route(/\/api\/adhkar\/hadith\/\d+(\?|$)/, (r) => r.fulfill({ json: one(new URL(r.request().url()).pathname.split('/').pop()!) }))
@@ -153,6 +167,12 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
   await page.evaluate(() => document.fonts.ready)
   if (style === 'ink') await page.locator(x.on).first().waitFor()
   for (const sel of x.press?.split(', ') ?? []) await page.locator(sel).first().click()
+  if (x.ask) {
+    reply = x.ask
+    await page.locator('#q').fill('لماذا يعبد المسلمون الكعبة؟')
+    await page.locator('.send').click()
+    await page.locator('.turn .card').first().waitFor()
+  }
   await page.waitForTimeout(600)
   expect(await page.evaluate(() => document.documentElement.dataset.style), `${x.key}: the style`).toBe(style)
 }
@@ -287,7 +307,7 @@ const narrow = (page: Page, safe: number) =>
     const walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 6's)
+      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 17's)
       if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n')) continue
       const cs = getComputedStyle(p)
       if (cs.visibility === 'hidden' || !p.checkVisibility()) continue

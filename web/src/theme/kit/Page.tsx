@@ -33,6 +33,8 @@ type Props = {
   testId: string
   /** At the head's other end: an icon button (`.ik-ib`) or a short text button. */
   end?: ReactNode
+  /** At the head's start in the place of the way back, for a page that goes back to none («اسأل»: its language). */
+  lead?: ReactNode
   /** Where «back» goes; none: where the reader came from inside the app, else the home (Screen.tsx goBack). */
   onBack?: () => void
   className?: string
@@ -51,7 +53,7 @@ type Props = {
   children: ReactNode
 }
 
-export function InkPage({ title, titleLang, testId, end, onBack = goBack, className, frames, foot, pinned, pageRef, stageRef, stage, inMain = false, children }: Props) {
+export function InkPage({ title, titleLang, testId, end, lead, onBack = goBack, className, frames, foot, pinned, pageRef, stageRef, stage, inMain = false, children }: Props) {
   const { lang } = useI18n()
   const variant = useInkVariant()
   const page = useRef<HTMLDivElement>(null)
@@ -115,9 +117,11 @@ export function InkPage({ title, titleLang, testId, end, onBack = goBack, classN
   return (
     <div ref={setPage} className={`ik-page${className ? ` ${className}` : ''}`} data-light={variant} data-testid={testId} onClick={(e) => e.target instanceof Element && e.target.closest(TAP) && feel('tap')}>
       <header className="ik-head" data-testid="ik-head">
-        <button type="button" className="ik-ib ik-back" onClick={onBack} aria-label={TODAY[lang].back} data-testid="ik-back">
-          <IconChevronBack size={22} />
-        </button>
+        {lead ?? (
+          <button type="button" className="ik-ib ik-back" onClick={onBack} aria-label={TODAY[lang].back} data-testid="ik-back">
+            <IconChevronBack size={22} />
+          </button>
+        )}
         <h1 className="ik-title" lang={titleLang} dir={titleLang === 'ar' ? 'rtl' : undefined}>
           {title}
         </h1>

@@ -219,8 +219,9 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     // second batch: the tasbih (v2/daily/tasbih/Tasbih.tsx), the calendar (v2/daily/Calendar.tsx) and the library
     // (library/premium/LibraryPremium.tsx)
     // third batch: «وِردي» (v2/reading/Ward.tsx), «أهدافي» (v2/daily/Goals.tsx), «المسلم الجديد» (starter/new-muslim/NewMuslim.tsx)
-    // fourth batch: the mosques (v2/daily/Mosques.tsx), the qibla (v2/daily/Qibla.tsx)
-    const screens = 6 + 3 + 4 + 2
+    // fourth batch: the mosques (v2/daily/Mosques.tsx), the qibla (v2/daily/Qibla.tsx), a conversation of
+    // «اسأل» (v2/polish/ask/AskPremium.tsx)
+    const screens = 6 + 3 + 4 + 3
     expect(ways).toBe(6 + screens)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)

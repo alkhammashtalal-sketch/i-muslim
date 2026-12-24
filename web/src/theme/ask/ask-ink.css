@@ -1,0 +1,910 @@
+/* A conversation of «اسأل» in «حبر», over the kit (kit.css): the board all-pages-1224/screens/answer.png. Prefix .aq.
+ * The replies are the app's own cards with their own class names (components/Cards.tsx, v2/answer, trust, listen), dressed here and
+ * nowhere else: every rule stands under the page's own .aq. Their sheets come with the reply, after this one, so each rule names
+ * the page twice; three times where the shared ink sheet (ink-components.css) has a rule of its own.
+ * A button's line is 3 to 1 on the page (the council's rule 7): --aq-line, in both lights. */
+.aq {
+  --aq-line: #857b68;
+}
+.aq[data-light='night'] {
+  --aq-line: #6b7690;
+}
+
+/* ---------- The head ---------- */
+.aq-lang {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 11px;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.84375rem;
+  line-height: 1.4;
+  text-align: start;
+  cursor: pointer;
+}
+.aq-lang svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------- The question ---------- */
+.aq-off {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px 0 0;
+  font-size: 0.84375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.aq-off svg {
+  flex: none;
+}
+.aq-turns {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.aq-turn {
+  display: block;
+  min-width: 0;
+}
+.aq-turn + .aq-turn {
+  border-top: 1px solid var(--hair);
+}
+.aq-turn > .ik-h {
+  margin: 22px 0 0;
+}
+.aq-q {
+  margin: 2px 0 0;
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- The reply: no card; its level, its texts' names, the shown one ---------- */
+.ik-page.aq .aq-reply .card {
+  gap: 0;
+  margin-top: 12px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .card-center {
+  align-items: stretch;
+  text-align: start;
+}
+.ik-page.aq .aq-reply .v2-ans-card {
+  display: contents;
+}
+.ik-page.aq .aq-reply .v2-ans-card > * {
+  order: 3;
+}
+.ik-page.aq .aq-reply .v2-ans-card > .v2-ans-head,
+.ik-page.aq .aq-reply .v2-ans-card > .direct,
+.ik-page.aq .aq-reply .v2-ans-card > .direct + * {
+  order: 1;
+}
+.ik-page.aq .aq-turn .aq-reply .v2-ayat-seg {
+  order: 2;
+}
+.ik-page.aq .aq-reply .v2-ans-head,
+.ik-page.aq .aq-reply .badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2px 14px;
+}
+.ik-page.aq .aq-reply .v2-pill,
+.ik-page.aq .aq-reply .badge {
+  gap: 7px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.6;
+  white-space: normal;
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .v2-dot {
+  flex: none;
+  background: var(--gold);
+}
+.ik-page.aq .aq-reply .v2-pill.badge-verified {
+  margin-inline-start: auto;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .badge-verified,
+.ik-page.aq .aq-reply .badge-reviewed {
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .badge.badge-disputed {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.ik-page.aq .aq-reply .direct {
+  margin: 14px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.ik-page.aq .aq-turn .aq-reply .v2-ayat-seg {
+  align-self: stretch;
+  gap: 0 22px;
+  margin-top: 8px;
+  padding: 0;
+}
+.ik-page.aq .aq-turn .aq-reply .v2-ayat-seg [role='tab'] {
+  min-width: 44px;
+  padding: 0;
+  font-size: 0.875rem;
+}
+.ik-page.aq .aq-turn .aq-reply .v2-ayat-seg [role='tab'][aria-selected='true'] {
+  box-shadow: inset 0 -2px 0 var(--gold);
+}
+
+/* ---------- The text in the manuscript's frame, and under it what it is, where it is from and what may be done with it ---------- */
+.ik-page.aq .aq-reply .v2-quote {
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 20px;
+}
+.ik-page.aq .aq-reply .v2-quote > * {
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  order: 5;
+  min-width: 0;
+}
+.ik-page.aq .aq-reply .v2-quote > .frame {
+  order: 1;
+}
+.ik-page.aq .aq-reply .frame.ik-framed {
+  min-height: 170px;
+  margin: 14px 0 0;
+  padding: 38px 20px 34px;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .frame > .jadwal-art {
+  display: none;
+}
+.ik-page.aq .aq-reply .frame-inner {
+  margin: 0;
+  padding: 0;
+  background: transparent;
+}
+.ik-page.aq .aq-reply .sacred {
+  font-size: 1.625rem;
+  line-height: 2.05;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .sacred.ma-qcf {
+  font-size: 1.75rem;
+  line-height: 2.1;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .sacred.ma-hafs {
+  font-size: 1.75rem;
+  color: var(--text);
+}
+/* the sura's head as one quiet line: its name, its order, its ayat */
+.ik-page.aq .aq-reply .frame .ma-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 14px;
+  margin: 0 0 8px;
+  font-size: 0.84375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .ma-cartouche,
+.ik-page.aq .aq-reply .ma-frame {
+  display: block;
+  width: auto;
+  min-height: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  aspect-ratio: auto;
+}
+.ik-page.aq .aq-reply .ma-head .ma-name {
+  font-family: var(--font-ui);
+  font-size: 0.84375rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .ma-head .ma-fields {
+  display: contents;
+  font-weight: 400;
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .ma-source {
+  margin: 8px 0 0;
+}
+.ik-page.aq .aq-reply .v2-quote > .quote-meta {
+  display: contents;
+}
+.ik-page.aq .aq-reply .v2-quote > .quote-meta > .ref {
+  flex: 0 0 100%;
+  order: 2;
+  margin-top: 14px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-align: center;
+}
+.ik-page.aq .aq-reply .v2-quote > .v2-srcline {
+  order: 3;
+}
+/* «استمع» and the ways to the text itself on one line where they fit it, as the board's row */
+.ik-page.aq .aq-reply .v2-quote > .frame-listen-row {
+  flex: 0 1 auto;
+  order: 4;
+}
+.ik-page.aq .aq-reply .v2-quote > .quote-meta > .quote-links {
+  flex: 0 1 auto;
+  order: 4;
+  justify-content: center;
+  gap: 0 20px;
+}
+.ik-page.aq .aq-reply .v2-srcline {
+  justify-content: center;
+  width: auto;
+  font-size: 0.8125rem;
+}
+.ik-page.aq .aq-reply .v2-srcline-lead {
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .v2-srcline-text {
+  flex: 0 1 auto;
+}
+.ik-page.aq .aq-reply .v2-srcline-name {
+  font-weight: 500;
+}
+.ik-page.aq .aq-reply .v2-srcline-end {
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .hear-row {
+  justify-content: center;
+  margin: 0;
+}
+.ik-page.aq .aq-reply .hear-notes {
+  align-items: center;
+}
+.ik-page.aq .aq-reply .hear-btn {
+  --hear-ink: var(--text);
+  --hear-icon: var(--text);
+  --hear-line: var(--aq-line);
+  --hear-bg: transparent;
+}
+.ik-page.aq .aq-reply .hear-in {
+  min-height: 38px;
+  padding: 0 18px 0 16px;
+  font-size: 0.875rem;
+}
+.ik-page.aq .aq-turn .aq-reply .text-link {
+  padding: 0;
+  border: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-decoration: underline;
+  text-decoration-color: var(--aq-line);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+
+/* ---------- A part's name: the small star and the text gold, as the kit's sections ---------- */
+.ik-page.aq .aq-reply .v2-tbox-title,
+.ik-page.aq .aq-reply .section-label,
+.ik-page.aq .aq-reply .ref-fatwa-label,
+.ik-page.aq .aq-reply .explain-title,
+.ik-page.aq .aq-reply .v2-from-sunnah,
+.ik-page.aq .aq-reply .tool-tr .lbl {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin: 28px 0 6px;
+  font-family: var(--font-ui);
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.ik-page.aq .aq-reply .v2-tbox-title::before,
+.ik-page.aq .aq-reply .section-label::before,
+.ik-page.aq .aq-reply .v2-from-sunnah::before {
+  content: '';
+  flex: none;
+  width: 13px;
+  height: 13px;
+  background: var(--gold);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill-rule='evenodd' d='M50.0 2.0L62.8 18.9L83.9 16.0L81.0 37.1L98.0 50.0L81.0 62.8L83.9 83.9L62.8 81.0L50.0 98.0L37.1 81.0L16.0 83.9L18.9 62.8L2.0 50.0L18.9 37.1L16.0 16.0L37.1 18.9ZM63 50a13 13 0 1 0-26 0a13 13 0 1 0 26 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath fill-rule='evenodd' d='M50.0 2.0L62.8 18.9L83.9 16.0L81.0 37.1L98.0 50.0L81.0 62.8L83.9 83.9L62.8 81.0L50.0 98.0L37.1 81.0L16.0 83.9L18.9 62.8L2.0 50.0L18.9 37.1L16.0 16.0L37.1 18.9ZM63 50a13 13 0 1 0-26 0a13 13 0 1 0 26 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.ik-page.aq .aq-reply .ref-fatwa-label {
+  margin: 14px 0 2px;
+}
+.ik-page.aq .aq-reply .section {
+  gap: 0;
+}
+
+/* ---------- The tafsir: its sources by name, its text large ---------- */
+.ik-page.aq .aq-reply .v2-tbox,
+.ik-page.aq .aq-reply .explain-box,
+.ik-page.aq .aq-reply .segment-box {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.ik-page.aq .aq-reply .v2-chips {
+  gap: 0 20px;
+  margin: 0;
+}
+.ik-page.aq .aq-turn .aq-reply .v2-chip {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  font-size: 0.875rem;
+}
+.ik-page.aq .aq-turn .aq-reply .v2-chip::after {
+  content: none;
+}
+.ik-page.aq .aq-turn .aq-reply .v2-chip.is-on {
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .v2-chip-icon svg,
+.ik-page.aq .aq-reply .v2-best svg {
+  display: none;
+}
+.ik-page.aq .aq-reply .v2-best {
+  font-weight: 500;
+}
+.ik-page.aq .aq-reply .v2-tafsir-text {
+  margin-top: 4px;
+}
+.ik-page.aq .aq-reply .v2-tafsir-text p {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.65;
+}
+.ik-page.aq .aq-reply .v2-tafsir-ayah {
+  font-size: 1.25rem;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .v2-tbox-listen {
+  justify-content: flex-start;
+  margin-top: 4px;
+}
+.ik-page.aq .aq-reply .v2-tbox .v2-srcline {
+  justify-content: flex-start;
+}
+.ik-page.aq .aq-reply .v2-readmore {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--aq-line);
+  text-underline-offset: 6px;
+}
+.ik-page.aq .aq-reply .v2-all-item + .v2-all-item {
+  margin-top: 8px;
+  border-top: 1px solid var(--hair);
+}
+.ik-page.aq .aq-reply .v2-all-num,
+.ik-page.aq .aq-reply .v2-all-num.is-first {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .v2-suggest {
+  padding: 6px 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.ik-page.aq .aq-reply .v2-suggest-yes {
+  border: 1px solid var(--aq-line);
+  background: transparent;
+  color: var(--text);
+  font-weight: 500;
+}
+/* the first time's word on the sources stands on the sheets' layer over a page left as light as it was (its dim would stop
+ * at the head, which is no part of the scroller) */
+.ik-page.aq .aq-reply .v2-tip-backdrop {
+  background: transparent;
+}
+.ik-page.aq .aq-reply .v2-chips.is-spot {
+  margin-inline: -10px;
+  padding: 0 10px;
+  border-radius: 14px;
+  background: var(--raised);
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .v2-tip {
+  border-radius: 20px;
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.ik-page.aq .aq-reply .v2-tip::before {
+  background: var(--raised);
+}
+
+/* ---------- The meaning, the explanation, the translation ---------- */
+.ik-page.aq .aq-reply .explanation,
+.ik-page.aq .aq-reply .translation,
+.ik-page.aq .aq-reply .hd-ans-ex-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .small {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.ik-page.aq .aq-reply .small a {
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .cite {
+  font-size: 0.8125rem;
+  color: var(--gold-dark);
+}
+.ik-page.aq .aq-reply .explain-btn {
+  align-self: center;
+  min-height: 42px;
+  margin-top: 16px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .shurut-note,
+.ik-page.aq .aq-reply .hadith-human {
+  border-color: var(--hair);
+}
+.ik-page.aq .aq-reply .hd-ans {
+  flex-flow: row wrap;
+  justify-content: center;
+  gap: 0 24px;
+  margin-top: 0;
+}
+.ik-page.aq .aq-reply .hd-ans > .hd-ans-grade,
+.ik-page.aq .aq-reply .hd-ans > .section {
+  flex: 0 0 100%;
+}
+.ik-page.aq .aq-reply .hd-ans-ex {
+  flex: 0 1 auto;
+}
+.ik-page.aq .aq-reply .hd-ans-grade {
+  justify-content: center;
+  gap: 2px 12px;
+  margin-top: 12px;
+}
+.ik-page.aq .aq-reply .hd-ans-attr {
+  font-size: 0.84375rem;
+}
+.ik-page.aq .aq-reply .grade-badge {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.84375rem;
+  font-weight: 500;
+  color: var(--text);
+}
+/* a hadith stands whole in its frame, with nothing cut from its words */
+.ik-page.aq .aq-reply .hd-ans-text.is-folded {
+  display: block;
+  overflow: visible;
+}
+.ik-page.aq .aq-reply .hd-ans-more {
+  display: none;
+}
+.ik-page.aq .aq-reply .hd-grade-line {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.ik-page.aq .aq-reply .hd-grade-src {
+  margin-top: 12px;
+}
+
+/* ---------- What the question may have meant (Clarify.tsx) ---------- */
+.ik-page.aq .aq-reply .clr {
+  gap: 4px;
+  margin-top: 22px;
+  padding-top: 4px;
+  border-top: 1px solid var(--hair);
+}
+.ik-page.aq .aq-reply .clr-badge {
+  color: var(--gold-dark);
+}
+.ik-page.aq .aq-turn .aq-reply .chip.clr-chip {
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+  color: var(--text);
+  text-align: start;
+}
+.ik-page.aq .aq-turn .aq-reply .chip.clr-chip::after {
+  content: none;
+}
+.ik-page.aq .aq-reply .clr-input {
+  border: 0;
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+}
+.ik-page.aq .aq-reply .clr-send {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+  color: var(--text);
+}
+
+/* ---------- The way on, the cards, and the row of what may be done ---------- */
+.ik-page.aq .aq-reply .v2-more {
+  margin: 28px 0 0;
+  padding: 16px 0 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+}
+.ik-page.aq .aq-reply .v2-more-text {
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.ik-page.aq .aq-reply .v2-more-lead {
+  padding-top: 2px;
+}
+.ik-page.aq .aq-reply .v2-more-list li + li {
+  border-top: 1px solid var(--hair);
+}
+.ik-page.aq .aq-reply .v2-more-end {
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .cd-make-row {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.ik-page.aq .aq-reply .cd-make {
+  min-height: 42px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+.ik-page.aq .aq-reply .v2-actions-row {
+  gap: 2px 4px;
+  margin-top: 18px;
+  padding-top: 8px;
+  border-top: 1px solid var(--hair);
+}
+.ik-page.aq .aq-reply .ak-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0;
+  margin-inline-end: 14px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.ik-page.aq .aq-reply .ak-save.is-on {
+  color: var(--gold-dark);
+}
+.ik-page.aq .aq-turn .aq-reply .v2-act[aria-pressed='true'] {
+  color: var(--gold-dark);
+}
+.ik-page.aq .aq-reply .disclaimer {
+  margin: 12px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+
+/* ---------- The referral, the apology, a matter with more than one view, the errors ---------- */
+.ik-page.aq .aq-reply .card-title {
+  margin: 12px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.6875rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+.ik-page.aq .aq-reply .card-body-strong {
+  margin: 10px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.ik-page.aq .aq-reply .card-body {
+  margin: 10px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+.ik-page.aq .aq-reply .card > svg {
+  width: 24px;
+  height: 24px;
+  margin-top: 16px;
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .card > .text-link {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+.ik-page.aq .aq-turn .aq-reply .btn {
+  align-self: stretch;
+  min-height: 50px;
+  margin-top: 20px;
+  padding: 8px 22px;
+  border-radius: 25px;
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.ik-page.aq .aq-turn .aq-reply .btn-primary,
+.ik-page.aq .aq-turn .aq-reply .card > .btn:only-of-type {
+  width: auto;
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+}
+.ik-page.aq .aq-reply .disputed {
+  margin-top: 4px;
+}
+.ik-page.aq .aq-reply .disputed-text {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.ik-page.aq .aq-reply .disputed-quotes {
+  gap: 24px;
+}
+.ik-page.aq .aq-reply .disputed-quotes .quote-meta,
+.ik-page.aq .aq-reply .clr .quote-meta,
+.ik-page.aq .aq-reply .ref-fatwa .quote-meta {
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 14px;
+  margin-top: 8px;
+}
+.ik-page.aq .aq-reply .ref-fatwa .segment-box {
+  padding: 2px 0 10px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.ik-page.aq .aq-reply .ref-fatwa-name {
+  margin: 20px 0 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.ik-page.aq .aq-reply .ref-fatwa-text,
+.ik-page.aq .aq-reply .trust-plain-text {
+  font-size: 1.1875rem;
+  line-height: 1.95;
+}
+.ik-page.aq .aq-reply .ref-fatwa-label {
+  margin-bottom: 0;
+}
+
+/* ---------- While it is looked for: its two steps between the hairlines, still ---------- */
+.ik-page.aq .aq-reply .ak-lod {
+  margin: 22px 0 0;
+  padding: 24px 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-image: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .ak-star g {
+  stroke: var(--gold);
+}
+.ik-page.aq .aq-reply .ak-star circle {
+  fill: var(--text);
+}
+.ik-page.aq .aq-reply .ak-steps {
+  align-items: stretch;
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+}
+.ik-page.aq .aq-reply .ak-steps li {
+  font-weight: 400;
+  color: var(--muted);
+  text-align: start;
+}
+.ik-page.aq .aq-reply .ak-steps li.is-on {
+  font-weight: 500;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .ak-steps li i {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.2px var(--muted);
+}
+.ik-page.aq .aq-reply .ak-steps li.is-on i {
+  background: var(--text);
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .ak-steps li.is-done i {
+  background: var(--gold);
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .ak-steps .ak-stl {
+  width: 1px;
+  margin: 3px 6.5px;
+  background: var(--hair);
+}
+.ik-page.aq .aq-reply .ak-skel {
+  display: none;
+}
+
+/* ---------- With no connection: under the card, between hairlines ---------- */
+.ik-page.aq .aq-reply .ak-offx {
+  gap: 0;
+  margin-top: 26px;
+  border-top: 1px solid var(--hair);
+}
+.ik-page.aq .aq-reply .ak-auto,
+.ik-page.aq .aq-reply .ak-svd {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 58px;
+  padding: 7px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+}
+.ik-page.aq .aq-reply .ak-bi,
+.ik-page.aq .aq-reply .ak-rci {
+  width: 26px;
+  height: 26px;
+  background: none;
+  box-shadow: none;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .ak-autt b,
+.ik-page.aq .aq-reply .ak-rct b {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .ak-autt i,
+.ik-page.aq .aq-reply .ak-rct i,
+.ik-page.aq .aq-reply .ak-chev {
+  color: var(--muted);
+}
+.ik-page.aq .aq-reply .ak-sw::before {
+  inset: 8px 3px;
+  border-radius: 14px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+  transition: none;
+}
+.ik-page.aq .aq-reply .ak-sw i {
+  top: 11px;
+  inset-inline-start: 6px;
+  width: 22px;
+  height: 22px;
+  background: var(--muted);
+  box-shadow: none;
+  transition: none;
+}
+.ik-page.aq .aq-reply .ak-sw[aria-checked='true']::before {
+  background: var(--text);
+  box-shadow: none;
+}
+.ik-page.aq .aq-reply .ak-sw[aria-checked='true'] i {
+  background: var(--bg);
+  transform: translateX(18px);
+}
+[dir='rtl'] .ik-page.aq .aq-reply .ak-sw[aria-checked='true'] i {
+  transform: translateX(-18px);
+}
+
+/* ---------- The question's box, held at the foot ---------- */
+.ik-page.aq .ik-foot {
+  padding: 8px 18px calc(10px + env(safe-area-inset-bottom));
+  padding-bottom: max(14px, calc(env(safe-area-inset-bottom) - 3px));
+}
+.ik-page.aq .ik-foot .composer {
+  padding: 0;
+  background: none;
+}
+.ik-page.aq .ik-foot .composer form {
+  gap: 0;
+  min-height: 54px;
+  padding: 5px 6px;
+  border: 0;
+  border-radius: 27px;
+  background: var(--raised);
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+}
+.ik-page.aq .ik-foot .composer form:focus-within {
+  outline: 0;
+  box-shadow: inset 0 0 0 1.5px var(--text);
+}
+.ik-page.aq .ik-foot .composer textarea {
+  background: transparent;
+  color: var(--text);
+}
+.ik-page.aq .ik-foot .composer textarea::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.ik-page.aq .ik-foot .composer .send,
+.ik-page.aq .ik-foot .composer .send:disabled {
+  background: var(--text);
+  color: var(--bg);
+  opacity: 1;
+}
+/* beside a reply with a filled button of its own, the empty box's arrow is quiet */
+.ik-page.aq.is-led .ik-foot .composer .send:disabled {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--aq-line);
+  color: var(--muted);
+}
+.ik-page.aq .ik-foot .composer .counter {
+  color: var(--muted);
+}
+@media (forced-colors: active) {
+  .ik-page.aq .ik-foot .composer form,
+  .ik-page.aq .aq-reply .cd-make,
+  .ik-page.aq .aq-turn .aq-reply .btn {
+    border: 1px solid ButtonText;
+  }
+}
