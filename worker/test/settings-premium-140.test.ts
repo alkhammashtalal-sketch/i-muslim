@@ -157,6 +157,11 @@ describe('off: the settings as they were (ramadan-148)', () => {
       // the engine at the launch, a screen change and the way back, set aside as their own
       .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
+      // «القرّاء» and «التنزيلات» in the premium design (premium-night-1224): their switch, the app's header kept off them, and
+      // the two pages with no margin round them
+      .replace(/ {2}\/\/ «القرّاء» and «التنزيلات» in the premium design[\s\S]*?const premiumReciters = [^\n]*\n/, '')
+      .replace('!premiumLibrary && !premiumReciters && !premiumAsk', '!premiumLibrary && !premiumAsk')
+      .replace(/ {10}\) : premiumReciters \? \(\n {12}<Suspense fallback=\{null\}>\n[\s\S]*? {12}<\/Suspense>\n/, '')
       // the bar's language button centred by its ink (rules8-1224, CLAUDE.md §8): two imports, the hook, and its ref
       .replace("import { useInk } from './v2/use-ink'\nimport { BAR_INK } from './v2/ink-frames-rules8'\n", '')
       .replace(/ {2}\/\/ the bar's language button centred by its ink[^\n]*\n {2}const barInk = useInk\(true, BAR_INK\)\n/, '')
