@@ -55,7 +55,7 @@ const QURAN = (() => {
 async function setup(page: Page, o: { at?: Date; seed?: Record<string, unknown> } = {}) {
   await page.clock.install({ time: o.at ?? DAY })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     const m = u.pathname.match(/^\/api\/passage\/(quran:\d+:\d+)$/)
     if (m && QURAN.has(m[1])) {
@@ -66,7 +66,7 @@ async function setup(page: Page, o: { at?: Date; seed?: Record<string, unknown> 
     return r.fallback()
   })
   await namesRoute(page)
-  await page.route('**/api/**', (r, req) => (/\/api\/(passage|suras|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r, req) => (/\/api\/(passage|suras|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
   await page.addInitScript(
     ([place, seed]) => {
       if (sessionStorage.getItem('wd-seeded')) return

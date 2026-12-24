@@ -11,7 +11,8 @@
 // data: the run's specs that skip themselves whole for want of files outside git (data/processed above all; GitHub never
 // has them): green there says nothing about them, so the gate names them and the Mac runs them.
 // shard: Playwright's arguments for job i of n (shardOf).
-// GATE_ONLY=«e2e/a.spec.ts e2e/b.spec.ts»: the lists hold these alone; a name that is no spec here is refused.
+// GATE_ONLY=«e2e/a.spec.ts e2e/b.spec.ts»: the lists hold these alone; a name that is no spec
+// here, or one of the other run's, is refused, so a run of named specs is never green for having run nothing.
 import fs from 'node:fs'
 import path from 'node:path'
 
@@ -42,7 +43,7 @@ export function setsOf(file) {
 
 /** True where the whole file is skipped for want of files that are not in git: data/processed, the page fonts and layers
  *  built from data/raw, or the native build. A test.skip at the top of the file on what it looked for. */
-export const needsData = (file) => /^test\.skip\((?:!HAVE\w*|!HAS_\w+|!have|!here|!fontsHere|!fs\.existsSync\()/m.test(fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8'))
+export const needsData = (file) => /^test\.skip\(\s*(?:!HAVE\w*|!HAS_\w+|!have|!here|!fontsHere|!fs\.existsSync\()/m.test(fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8'))
 
 export const specs = () => fs.readdirSync(path.join(WEB, 'e2e')).filter((f) => f.endsWith('.spec.ts')).sort()
 
@@ -68,15 +69,17 @@ if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
     process.exit(2)
   }
   const only = (process.env.GATE_ONLY ?? '').split(/\s+/).filter(Boolean).map((f) => f.replace(/^(web\/)?e2e\//, ''))
+  // the first-screen lock has its own references, taken on the phone's build
+  const LOCK = 'v2-0072-first-screen-lock.spec.ts'
   const unknown = only.filter((f) => !specs().includes(f))
-  if (unknown.length) {
-    console.error(`gate-specs.mjs: no such spec: ${unknown.join(' ')}`)
+  const other = only.filter((f) => !unknown.includes(f) && (f === LOCK ? kindOf(f) !== 'dev' : !setsOf(f).includes(set)))
+  if (unknown.length || other.length || (process.env.GATE_ONLY && !only.length)) {
+    console.error(`gate-specs.mjs: ${[unknown.length ? `no such spec: ${unknown.join(' ')}` : '', other.length ? `not in the ${set} run: ${other.join(' ')}` : ''].filter(Boolean).join('; ') || 'GATE_ONLY names no spec'}`)
     process.exit(2)
   }
   for (const f of specs()) {
     if (only.length && !only.includes(f)) continue
-    // the first-screen lock has its own references, taken on the phone's build
-    if (kind !== 'dev' && f === 'v2-0072-first-screen-lock.spec.ts') continue
+    if (kind !== 'dev' && f === LOCK) continue
     if ((kind === 'data' ? needsData(f) : kindOf(f) === kind) && setsOf(f).includes(set)) console.log(`e2e/${f}`)
   }
 }

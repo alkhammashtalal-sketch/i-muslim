@@ -48,7 +48,7 @@ const asHadith = (r: Row) => ({
 /** Nothing leaves the page; the hadith and the adhkar list answer as the Worker would, from data/processed. */
 async function quiet(page: Page) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     const lang = u.searchParams.get('lang') ?? 'ar'
     const ar = ROWS.get('ar')!

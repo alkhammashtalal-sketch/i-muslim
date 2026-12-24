@@ -34,7 +34,7 @@ async function open(page: Page, lang: L, opts: { width?: number; clock?: boolean
   await page.setViewportSize({ width: opts.width ?? 390, height: 844 })
   if (opts.clock !== false) await page.clock.install({ time: new Date('2026-12-05T09:00:00+03:00') })
   await page.addInitScript((l) => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false })), lang)
-  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await pastWelcome(page)
   await page.goto(opts.path ?? '/')
 }

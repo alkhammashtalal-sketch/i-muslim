@@ -21,7 +21,7 @@ async function open(page: Page, lang: L, width: number, big: boolean, day = '202
   await page.setViewportSize({ width, height: 844 })
   await page.clock.install({ time: new Date(day) })
   await page.addInitScript((l) => localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false })), lang)
-  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await pastWelcome(page)
   await page.goto('/')
   await page.locator('.ask-card textarea#q').waitFor()
