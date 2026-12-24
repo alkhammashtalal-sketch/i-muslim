@@ -3,7 +3,8 @@
 # the project's own Mac runs in the cloud). The same steps as the Mac's own turns, on the same Xcode (26.2) and the same
 # runtimes, one check a run:
 #   kb      the software keyboard on the iPhone SE: the box wholly over it, nothing of the page under the clock
-#           (scripts/ios-uitest/ask-tabbar-140, twelve cases: three screens, Arabic and English, two text sizes)
+#           (scripts/ios-uitest/ask-tabbar-140, twelve cases: three screens, Arabic and English, two text sizes;
+#           LIST: some of them alone, by name, e.g. «library-largest-ar ask-largest-ar»)
 #   shots   screens of the app at a moment, a page and a language: LIST, one shot a line or between «;»:
 #           «<name> <hh:mm> <path> <lang> [day, 2026-12-24] [points scrolled down]»
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
@@ -63,6 +64,8 @@ STATUS_PT=; case "${DEVICE:-}" in iPhone-16e | iPhone-14 | iPhone-13) STATUS_PT=
 UITEST=$APP/scripts/ios-uitest/ask-tabbar-140/AskUITests.xcodeproj
 one() { # <tag> <lang> <path> <field> <app size sm|md> <phone text size>: 0 when it passed
   local try r=1 log
+  # LIST: these cases alone, by name (an Intel Mac takes most of an hour over three)
+  if [ -n "${LIST:-}" ] && ! printf ' %s ' "$LIST" | grep -q " $1 "; then return 0; fi
   sim ui "$UDID" content_size "$6"
   hook "$(printf '{"at":"2026-12-21T10:00:00+03:00","lang":"%s","settings":{"fontSize":"%s"},"place":%s,"path":"%s"}' "$2" "$5" "$PLACE" "$3")"
   # a simulator that did not answer in time is neither a pass nor a failure: asked once more, and the log says so

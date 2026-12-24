@@ -43,7 +43,7 @@ on:
         options: [macos-15, macos-15-intel]
         default: macos-15
       list:
-        description: 'for shots: «name hh:mm path lang [day]», between «;»'
+        description: 'for shots: «name hh:mm path lang [day] [points down]», between «;»; for kb: some of its cases alone, by name'
         type: string
         default: ''
 permissions:
