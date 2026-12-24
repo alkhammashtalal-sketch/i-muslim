@@ -67,6 +67,22 @@
   color: var(--primary);
   overflow-wrap: anywhere;
 }
+/* the reader's edition where it is one link (it was touched on its line alone, 24 px): 44 px, by an invisible box centred on
+ * it as the home's controls have (add-on 0072-add252 §3.3); nothing drawn changes. Several links stand 30 px apart and stay
+ * as they are: 44 each would move the page (relay/w1/0072-review-queue/gate-rest-1225). */
+.lib-mine a:only-of-type {
+  position: relative;
+}
+.lib-mine a:only-of-type::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 100%;
+  min-height: 44px;
+  transform: translateY(-50%);
+}
 .lib-k {
   font-weight: 600;
   color: var(--gold-dark);
