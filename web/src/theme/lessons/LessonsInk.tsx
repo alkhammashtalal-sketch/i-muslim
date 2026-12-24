@@ -14,8 +14,7 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { createPortal, flushSync } from 'react-dom'
 import { FIVE, type Five } from '../../daily/prayed'
-import { LessonLookContext, type LessonLook, type LessonPainted } from '../../v2/polish/lessons/look'
-import { inkScene } from '../../lessons/ink-scene.js'
+import { LessonLookContext, type LessonInkScene, type LessonLook, type LessonPainted } from '../../v2/polish/lessons/look'
 import { InkButton, InkChevron, InkFrame, InkMark, InkPage, InkPrayer, InkStar } from '../kit'
 import { LI_FRAMES } from './frames'
 import frameCss from './frame-shadow.css?inline'
@@ -235,10 +234,22 @@ export default function LessonsInk({ id, title, children }: { id: string; title:
       live = false
     }
   }, [])
+  // the man of the board in the painted courts (../../lessons/ink-scene.js, ink-figure.js): brought beside this page, for it
+  // comes with three.js and the page's own frame need not wait for it; without it the lesson keeps the figure it had
+  const [man, setMan] = useState<{ scene: LessonInkScene | null } | null>(null)
+  useEffect(() => {
+    let live = true
+    import('../../lessons/ink-scene.js').then(
+      (m) => live && setMan({ scene: m.inkScene }),
+      () => live && setMan({ scene: null }),
+    )
+    return () => {
+      live = false
+    }
+  }, [])
   // the stage is lit as by day in both of the style's lights: by night the page dims the whole picture a little (lessons-ink.css)
-  // and drawn by its own hand (../../lessons/ink-scene.js, ink-figure.js): the man of the board in the painted courts
-  const look = useMemo<LessonLook>(() => ({ light: 'dhuhr', painted, ink: inkScene }), [painted])
-  const waiting = import.meta.env.VITE_LESSONS_PAINTED === 'on' && !painted
+  const look = useMemo<LessonLook>(() => ({ light: 'dhuhr', painted, ink: man?.scene }), [painted, man])
+  const waiting = !man || (import.meta.env.VITE_LESSONS_PAINTED === 'on' && !painted)
   return (
     <InkPage title={title} testId="lessons-ink" className={`li li-${id}`} frames={LI_FRAMES} foot={d.steps ? <Foot s={d.steps} /> : undefined}>
       {d.choose && <div className="li-court" aria-hidden="true" />}
