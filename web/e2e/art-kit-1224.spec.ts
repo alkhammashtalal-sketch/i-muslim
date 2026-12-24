@@ -31,9 +31,10 @@ test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone w
 test.use({ viewport: { width: 440, height: 956 }, deviceScaleFactor: 3, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(180_000)
 
-const KIT = process.env.ART_KIT === '1'
+// the gate's premium run builds with the switch on, and the store's build beside it (gate-web.yml, release-flags.json)
+const KIT = process.env.ART_KIT === '1' || process.env.RELEASE_FLAGS === 'premium'
 const needsKit = () => test.skip(!KIT, 'a build with VITE_ART_KIT=on (ART_KIT=1)')
-const OFF = process.env.OFF_URL ?? ''
+const OFF = process.env.OFF_URL ?? (process.env.RELEASE_FLAGS === 'premium' ? (process.env.OLD_URL ?? '') : '')
 const SHOTS = process.env.SHOTS ?? ''
 const NOON = '2026-12-24T12:00:00+03:00'
 const NIGHT = '2026-12-24T21:30:00+03:00'
