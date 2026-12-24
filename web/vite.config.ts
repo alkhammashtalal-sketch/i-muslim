@@ -39,6 +39,11 @@ const LISTEN_CHUNK =
 const DAILY_CHUNK = /[\\/]data[\\/](?:daily-ayat|salaf-daily)\.json$|[\\/]src[\\/](?:v2[\\/]daily[\\/]names[\\/]strings-name-day|v2[\\/]daily[\\/]salaf[\\/]salaf-model|v2[\\/]home[\\/]daily-ayah)\.ts$/
 // The FormatJS polyfill and its four languages' data (web/src/i18n/intl-polyfill.ts, add-on 0072-add159): named intl-*.
 const INTL_CHUNK = /[\\/]node_modules[\\/]@formatjs[\\/]|[\\/]src[\\/]i18n[\\/]intl-(?:polyfill-load|hijri-cldr)\./
+/** One language's data: a JSON file named by its code (web/src/i18n/packs/fa.json, data/names-i18n/tr.json, …), named lang-* in
+ *  the build. Arabic's own stay with the interface. */
+const LANG_FILE = /[\\/](?!ar\.)[a-z]{2,3}\.json$/
+/** The heaviest picture of a page that the web's first visit downloads by itself; a heavier one is kept once seen. */
+const PRECACHE_PICTURE_MAX = 60 * 1024
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
@@ -231,7 +236,9 @@ export default defineConfig(({ mode }) => {
               ? 'assets/lesson-[name]-[hash].js'
               : !chunk.name.startsWith('intl-') && chunk.moduleIds.some((m) => INTL_CHUNK.test(m))
                 ? 'assets/intl-[name]-[hash].js'
-                : 'assets/[name]-[hash].js',
+                : chunk.moduleIds.length > 0 && chunk.moduleIds.every((m) => LANG_FILE.test(m))
+                  ? 'assets/lang-[name]-[hash].js'
+                  : 'assets/[name]-[hash].js',
         },
       },
     },
@@ -285,7 +292,10 @@ export default defineConfig(({ mode }) => {
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
               // The Intl polyfill's chunks (intl-*, about 1.6 MB for the four languages): only where the engine lacks the
               // chosen language, so no other reader downloads them (add-on 0072-add159).
-              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*', ...OLD_GROUNDS],
+              // The languages' own files (lang-*, 421 files, 22 MB) and the pages' heavy pictures (20, 8 MB): the first visit had
+              // grown from 13.4 MB (1.3) to 42.3 with them; each is kept once read or seen («langs» and «pictures» below).
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/assets/lang-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*', ...OLD_GROUNDS],
+              manifestTransforms: [(entries) => ({ manifest: entries.filter((e) => !(/^\/?assets\/.+\.(?:png|jpe?g|webp)$/.test(e.url) && e.size > PRECACHE_PICTURE_MAX)) })],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -399,6 +409,29 @@ export default defineConfig(({ mode }) => {
                   urlPattern: ({ url }) => /^\/assets\/intl-[^/]+\.js$/.test(url.pathname),
                   handler: 'CacheFirst',
                   options: { cacheName: 'intl-polyfill', expiration: { maxEntries: 20 }, cacheableResponse: { statuses: [200] } },
+                },
+                {
+                  // A language's files read once (lang-* above; main.tsx reads the first visit's again) stand offline.
+                  urlPattern: ({ url }) => /^\/assets\/lang-[^/]+\.js$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: {
+                    cacheName: 'langs',
+                    expiration: { maxEntries: 60 },
+                    cacheableResponse: { statuses: [200] },
+                    // a file gone with an old release is answered with the app's page, which must not stay
+                    plugins: [{ cacheWillUpdate: async ({ response }) => (response && /javascript/.test(response.headers.get('content-type') ?? '') ? response : null) }],
+                  },
+                },
+                {
+                  // The pages' pictures and the occasions' ornaments, kept once seen: the first visit leaves the heavy ones out.
+                  urlPattern: ({ url }) => /^\/assets\/[^/]+\.(?:webp|png|jpe?g)$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: {
+                    cacheName: 'pictures',
+                    expiration: { maxEntries: 80 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [{ cacheWillUpdate: async ({ response }) => (response && /^image\//.test(response.headers.get('content-type') ?? '') ? response : null) }],
+                  },
                 },
                 {
                   // A lesson opened once (its chunks, named lesson-* above) opens again offline.

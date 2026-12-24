@@ -28,6 +28,14 @@ import './styles/larger-text.css'
 // No service worker in the iOS/Android app (reply 0033 §ب2): the native build has none (vite.config.ts), and any
 // registration the web view might hold is removed.
 if (isNative()) void navigator.serviceWorker?.getRegistrations().then((rs) => rs.forEach((r) => void r.unregister()), () => {})
+// On the web, a first visit reads the reader's language before the service worker holds anything: its files are read once more
+// through it, so the next opening without a connection has them (vite.config.ts, lang-*).
+else
+  navigator.serviceWorker?.addEventListener(
+    'controllerchange',
+    () => performance.getEntriesByType('resource').forEach((e) => /\/assets\/lang-[^/]+\.js$/.test(e.name) && void fetch(e.name).catch(() => undefined)),
+    { once: true },
+  )
 
 const start = () =>
   createRoot(document.getElementById('root')!).render(
