@@ -1,7 +1,8 @@
 // «منبّه السحور» (Ramadan 1.4.0; relay/w1/0072-review-queue/r140/spec.md §2, topics/ramadan-1448.md (ج)1): an alarm
 // before the Fajr adhan by the minutes the person picks, on the days of Ramadan by the Umm al-Qura calendar after the
-// Hijri offsets (the person's and the server's, as the calendar and the Ramadan page take them), and on the other
-// fasting days the person adds (Monday and Thursday, the white days), never on a day the calendar marks «لا يُصام».
+// Hijri offsets (the person's and the server's, as the calendar and the Ramadan page take them; in the Kingdom from its first to
+// its last by the server's alone, ramadanFast), and on the other fasting days the person adds (Monday and Thursday, the white
+// days), never on a day the calendar marks «لا يُصام».
 // Off until the person's own tap turns it on (spec §13 Q3, pending: the value is SUHOOR_DEFAULTS.on).
 //
 // The ways it rings (each platform's code in its own folder, CLAUDE.md §14):
@@ -100,6 +101,8 @@ export type SuhoorReason = 'ramadan' | 'monThu' | 'white' | 'intended'
  *  beginning is in doubt Ramadan is completed to thirty days and that day is not left unfasted (IslamQA 405523,
  *  islamqa.info/ar/answers/405523). Who leaned on this alarm the whole month is not left asleep on a day of the
  *  obligation because the word has not reached the phone. So where the server announces for the person (`kingdom`):
+ *    - the month begins by the Kingdom's calendar too, not by the person's own «±» (the coordinator, 25 December): at −1 nobody
+ *      misses the suhoor of its first day, and at +1 nobody is woken on the thirtieth of Sha'ban;
  *    - the thirtieth day from the month's first by the Kingdom's calendar rings until an Eid is announced for it, whether the
  *      calendar calls it «٣٠ رمضان» or «١ شوال», and whatever the person's own «±» makes of it. The Eid announced takes it away:
  *      here, and with the app closed on the native sides (SuhoorPlanCore.swift, SuhoorRules.java `offByEid`);
@@ -111,27 +114,31 @@ function ramadanFast(day: Ymd, w: DayWord, eids: Eids): { fast: boolean; doubt: 
   if (w.announced) return { fast: mine, doubt: false }
   if (eids.kingdom === undefined) return { fast: mine, doubt: mine && w.h.day === 30 }
   const n = ramadanDay(day, eids.kingdom)
-  if (n > 30) return { fast: false, doubt: false }
+  if (n < 1 || n > 30) return { fast: false, doubt: false }
   // (before its thirtieth, a day the person's «±» already gives to Shawwal is still Ramadan's)
   const over = w.h.month === 10
   const k = hijriOfDay(day, eids.kingdom)
   const told = k?.month === 9 && !!eids.named?.includes(monthNumber(k.year, 10))
-  return { fast: mine || n === 30 || (n > 0 && over), doubt: !told && (n === 30 || (n > 0 && (over || (mine && w.h.day === 30)))) }
+  return { fast: true, doubt: !told && (n === 30 || over || (mine && w.h.day === 30)) }
 }
 
 /** Why a civil day has a suhoor alarm, or null. `offset` the total Hijri offset (hijri.ts totalOffset). Ramadan by its
  *  Umm al-Qura date; Monday and Thursday by the weekday; the white days the 13th–15th; never a day «لا يُصام». */
 /** Ramadan's days are as the occasions engine's (occasions-148, occasions/engine.ts occasionOnDay): the month by the date
- *  after the offsets, while «ramadan» is on (the server's kill switch in `occasions`; none given: on), no more from the day of
- *  an Eid announced (`eids`), and to its thirtieth while none is (ramadanFast). Never a voluntary suhoor before a day that is an
- *  Eid or of Tashreeq, nor before one either may fall on (occasions/eid-rule.ts). */
+ *  after the offsets (in the Kingdom by its own calendar, ramadanFast), while «ramadan» is on (the server's kill switch in
+ *  `occasions`; none given: on), no more from the day of an Eid announced (`eids`), and to its thirtieth while none is. Never a
+ *  voluntary suhoor before a day that is an Eid or of Tashreeq, nor before one either may fall on (occasions/eid-rule.ts). */
 export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'> & Partial<Pick<SuhoorPrefs, 'on' | 'days'>>, occasions?: OccasionConfig, eids: Eids = NO_EIDS): SuhoorReason | null {
   const w = dayWord(day, offset, eids)
   if (!w) return null
   const h = w.h
+  // in the Kingdom no suhoor of any kind on its thirtieth of Sha'ban, nor on a day before Ramadan that the person's own «±» alone
+  // calls Ramadan
+  const k = eids.kingdom === undefined ? null : hijriOfDay(day, eids.kingdom)
+  const early = k?.month === 8 && (k.day === 30 || h.month === 9)
   // a day intended (B16): its alarm whether the switch is on or not, never on a day «لا يُصام»
   const intended = intendedDays(prefs).includes(ymdKey(day))
-  const fasted = !w.noFast && !w.unsure && fastDayYmd(day, offset, eids)?.kind !== 'not'
+  const fasted = !w.noFast && !w.unsure && !early && fastDayYmd(day, offset, eids)?.kind !== 'not'
   if (prefs.on === false) return intended && fasted ? 'intended' : null
   if (occasionOn('ramadan', occasions) && ramadanFast(day, w, eids).fast) return 'ramadan'
   if (!prefs.monThu && !prefs.white && !intended) return null

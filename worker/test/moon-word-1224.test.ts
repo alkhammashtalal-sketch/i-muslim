@@ -188,7 +188,8 @@ describe('4. the thirtieth of Sha’ban, before Ramadan is announced', () => {
     // whose own «±» is −1: the 8th, the first of Ramadan by the Kingdom's calendar, is the thirtieth of theirs, and a Monday
     const late = await phone('riyadh', -1)
     await late.open('2027-02-07', '15:00')
-    expect(look(late, '2027-02-08', '2027-02-07')).toEqual({ tomorrow: { text: `غدًا الثلاثون من شعبان: ${SIGHTING}` }, widget: [`الثلاثون من شعبان: ${SIGHTING}`], notice: null, call: {}, suhoor: null })
+    // (its suhoor is Ramadan's: the alarm goes by the Kingdom's calendar at the month's beginning too, the coordinator, 25 December)
+    expect(look(late, '2027-02-08', '2027-02-07')).toEqual({ tomorrow: { text: `غدًا الثلاثون من شعبان: ${SIGHTING}` }, widget: [`الثلاثون من شعبان: ${SIGHTING}`], notice: null, call: {}, suhoor: 'ramadan' })
   }, LONG)
   it('Ramadan named by the server as the 8th: the 7th is the thirtieth without a doubt, and «لا يُصام» stands; the 29th always', async () => {
     const p = await phone()
