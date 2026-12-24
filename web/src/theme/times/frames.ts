@@ -4,4 +4,5 @@ import type { InkAxes } from '../../v2/ink-centre'
 
 export const TIMES_FRAMES: Record<string, InkAxes> = {
   '.ti-ic': 'both',
+  '.dt-source': 'y',
 }

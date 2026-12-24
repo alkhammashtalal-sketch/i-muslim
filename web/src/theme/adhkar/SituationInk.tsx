@@ -31,7 +31,11 @@ function BoxFrame({ root }: { root: RefObject<HTMLDivElement | null> }) {
   useEffect(() => {
     const el = root.current
     if (!el) return
-    const look = () => setBox(el.querySelector('.mq-box'))
+    // (in a build with VITE_ART_KIT=on the page has a frame of its own round the box, ornament/ArtKit.tsx: one is enough)
+    const look = () => {
+      const b = el.querySelector('.mq-box')
+      setBox(b && !b.closest('[data-testid="ilm-frame"]') ? b : null)
+    }
     look()
     const mo = new MutationObserver(look)
     mo.observe(el, { childList: true, subtree: true })
