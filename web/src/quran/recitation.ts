@@ -190,6 +190,7 @@ const set = (s: RecitationState) => {
 const loaded = new Map<string, Timing>() // by read:sura
 const pending = new Map<string, Promise<Timing>>()
 let audio: HTMLAudioElement | null = null
+/** What plays: its start and its end in ms, as the timing file gives them. */
 let range: { start: number; end: number; ayat: [number, number, number][]; words?: Timing['words'] } | null = null
 let frame = 0
 
@@ -232,7 +233,9 @@ function follow() {
   if (!audio || !range || state.status !== 'playing') return
   // The sleep timer, also here: the time updates go on in the background, where a timeout may wait.
   if (options.sleepUntil !== null && Date.now() >= options.sleepUntil) return sleepNow()
-  const now = audio.currentTime * 1000
+  // Never before the ayah it began from: the start goes to the element in seconds, and what is read back can be a hair
+  // under it (1.005 s is 1004.9999999999999 ms), which lit the ayah before it, and scrolled to it, for a frame.
+  const now = Math.max(audio.currentTime * 1000, range.start)
   if (now >= range.end) return ended()
   if (state.whole) return // a whole sura with no timing: its end is the audio's own
   let aya = state.from
@@ -327,13 +330,13 @@ function start(t: Timing, r: Range, quiet = false, at = r.from) {
     const first = t.ayat[at - 1]
     const last = t.ayat[Math.min(r.to, t.ayat.length) - 1]
     if (!first || !last) return set({ ...r, status: 'error' })
-    range = { start: first[1] / 1000, end: last[2], ayat: t.ayat, words: t.words }
+    range = { start: first[1], end: last[2], ayat: t.ayat, words: t.words }
   }
   const a = element()
   const url = audioUrl(r.sura, t)
   // Same recording with its length known: seek. Otherwise a media fragment starts the download at the ayah, and the
   // seek is made again once the length is known (not every browser or server honours the fragment).
-  const sec = range.start
+  const sec = range.start / 1000
   if (a.src.split('#')[0] === url && a.readyState >= 1) a.currentTime = sec
   else {
     a.src = `${url}#t=${sec}`

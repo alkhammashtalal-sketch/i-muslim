@@ -257,6 +257,74 @@ describe('the player', () => {
     expect(M.playerState({ ...idle, whole: true })).toMatchObject({ at: 1, line: { kind: 'whole' } })
     expect(M.playerState({ ...idle, has: false })).toMatchObject({ disabled: true, line: { kind: 'none' } })
   })
+  // The app's own engine (recitation.ts) over an audio element made here. The ayah's start goes to the element in
+  // seconds and is read back in ms: 1.005 s is 1004.9999999999999 ms, before the ayah's own start (one start in a
+  // hundred), and the ayah before it was lit, and scrolled to, for a frame.
+  it('the ayah a press names is the first lit, and no other before it; so is the next one’s in the sheet', async () => {
+    const R = await import('../../web/src/quran/recitation')
+    const frames: (() => void)[] = []
+    let el: FakeAudio | null = null
+    class FakeAudio extends EventTarget {
+      src = ''
+      preload = ''
+      currentTime = 0
+      readyState = 0
+      playbackRate = 1
+      defaultPlaybackRate = 1
+      constructor() {
+        super()
+        el = this
+      }
+      play() {
+        this.readyState = 1
+        this.dispatchEvent(new Event('loadedmetadata'))
+        return Promise.resolve()
+      }
+      pause() {}
+    }
+    const starts = [0, 0, 150, 300, 450, 600, 800, 1005, 2006, 2600, 3000]
+    expect((1005 / 1000) * 1000).toBeLessThan(1005) // what the test is about
+    expect((2006 / 1000) * 1000).toBeLessThan(2006)
+    const g = globalThis as Record<string, unknown>
+    const was = Object.fromEntries(['window', 'Audio', 'requestAnimationFrame', 'cancelAnimationFrame', 'fetch'].map((k) => [k, g[k]]))
+    Object.assign(g, {
+      window: Object.assign(new EventTarget(), { clearTimeout, setTimeout }),
+      Audio: FakeAudio,
+      requestAnimationFrame: (f: () => void) => frames.push(f),
+      cancelAnimationFrame: () => void (frames.length = 0),
+      fetch: async () => ({ ok: true, json: async () => ({ sura: 2, read: 1, audio: '', ayat: Array.from({ length: 286 }, (_, i) => [i + 1, starts[i + 1] ?? 4000 + i * 100, starts[i + 2] ?? 4100 + i * 100]) }) }),
+    })
+    const lit: number[] = []
+    const off = R.onRecitation(() => {
+      const s = R.getRecitation()
+      if (s.status === 'playing' && lit.at(-1) !== s.aya) lit.push(s.aya)
+    })
+    const frame = () => frames.splice(0).forEach((f) => f())
+    try {
+      R.play(2, 1, 286, false, 7)
+      await vi.waitFor(() => expect(R.getRecitation().status).toBe('playing'))
+      expect(el!.currentTime).toBe(1.005)
+      frame()
+      expect(lit).toEqual([7])
+      R.stepAyah(1)
+      await vi.waitFor(() => expect(R.getRecitation()).toMatchObject({ status: 'playing', aya: 8 }))
+      expect(el!.currentTime).toBe(2.006)
+      frame()
+      expect(lit).toEqual([7, 8])
+      // on it goes with the voice, and back to the ayah before when it is asked for
+      el!.currentTime = 2.7
+      frame()
+      expect(R.getRecitation()).toMatchObject({ aya: 9 })
+      R.stepAyah(-1)
+      await vi.waitFor(() => expect(R.getRecitation()).toMatchObject({ status: 'playing', aya: 8 }))
+      frame()
+      expect(lit).toEqual([7, 8, 9, 8])
+    } finally {
+      off()
+      R.stop()
+      Object.assign(g, was)
+    }
+  })
 })
 
 describe('the options', () => {
