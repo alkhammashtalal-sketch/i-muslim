@@ -228,7 +228,7 @@
   {
    "k": "a2f534a1",
    "en": "Ibn Baz’s fatwas · fatwa {number} · {title}",
-   "ar": "فتاوى ابن باز · الفتوى {number} · {title}",
+   "ar": "فتاوى ابن باز · الفتوى {number}، {title}",
    "ids": [
     "template"
    ]

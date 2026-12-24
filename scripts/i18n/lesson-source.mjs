@@ -28,7 +28,7 @@ export const keyOf = (en) => crypto.createHash('sha1').update(en).digest('hex').
 // outside T («Quran 2:255»), and the line under a translated lesson.
 export const TEMPLATES = [
   { en: 'Step {n} of {total}', ar: 'الخطوة {n} من {total}' },
-  { en: 'HadeethEnc · version {v} · no. {id}', ar: 'موسوعة الأحاديث النبوية المترجمة · الإصدار {v} · رقم {id}' },
+  { en: 'HadeethEnc · version {v} · no. {id}', ar: 'موسوعة الأحاديث النبوية المترجمة · الإصدار {v}، رقم {id}' },
   { en: 'Al-Muyassar tafsir (Arabic) · {ref}', ar: 'التفسير الميسر · {ref}' },
   { en: 'Recited by {n} · mp3quran.net. The audio is requested only when you press.', ar: 'التلاوة بصوت {n} · موقع إم بي ثري قرآن. ولا يُطلب الصوت إلا عند الضغط.' },
   { en: 'The lesson companion in the posture: {t}', ar: 'رفيق الدرس في هيئة: {t}' },
@@ -43,7 +43,7 @@ export const TEMPLATES = [
   { en: '{i} of {n}', ar: '{i} من {n}' },
   { en: 'Quran {ref}', ar: 'القرآن {ref}' },
   // the «more than one view» box's views (../views.js, add-on 0072-add157 §2): its source lines
-  { en: 'Ibn Baz’s fatwas · fatwa {number} · {title}', ar: 'فتاوى ابن باز · الفتوى {number} · {title}' },
+  { en: 'Ibn Baz’s fatwas · fatwa {number} · {title}', ar: 'فتاوى ابن باز · الفتوى {number}، {title}' },
   { en: 'Ibn Uthaymeen’s site · {series} · {title}', ar: 'موقع ابن عثيمين · {series} · {title}' },
   {
     en: 'This lesson’s own words are a machine translation. Each hadith is shown in Arabic with the English translation HadeethEnc publishes.',

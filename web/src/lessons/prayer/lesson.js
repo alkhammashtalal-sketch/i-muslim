@@ -754,7 +754,7 @@ function lessonMap() {
     }
     const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), q].filter(Boolean).join(apart())
     // in a prayer, each step with its rakah (add-on 0072-add13)
-    const title = PRAYER && s.at?.r ? `${t.rakahN(s.at.r)} · ${s.title[state.lang]}` : s.title[state.lang]
+    const title = PRAYER && s.at?.r ? `${t.rakahN(s.at.r)}${apart()}${s.title[state.lang]}` : s.title[state.lang]
     return h('li', {}, h('span', { class: 'n', text: state.lang === 'ar' ? ar(s.n + 1) : String(s.n + 1) }),
       h('span', {}, h('button', { type: 'button', onclick: () => go(s.n), text: title }), h('br'), h('span', { class: 'ids', text: idText })))
   }))]
@@ -933,7 +933,7 @@ function prayerBar() {
 function stepCard(st) {
   const t = T[state.lang]
   RV?.resetStep() // each hadith's translation once in the step
-  const stepBtn = (k) => { const s = STEPS.find((x) => x.key === k); return h('button', { type: 'button', onclick: () => go(s.n), text: `${state.lang === 'ar' ? ar(s.n + 1) : s.n + 1} · ${s.title[state.lang]}` }) }
+  const stepBtn = (k) => { const s = STEPS.find((x) => x.key === k); return h('button', { type: 'button', onclick: () => go(s.n), text: `${state.lang === 'ar' ? ar(s.n + 1) : s.n + 1}${apart()}${s.title[state.lang]}` }) }
   const intro = PRAYER ? fillWords((SET.words[PRAYER.intro] ?? SET.words.intro)[state.lang], { name: PRAYER.name[state.lang] }) : t.intro
   // the four fixed fields of every step (add-on 0071-add8 §أ): what to do (our sentence), what to say, the evidence, its
   // ruling; the close-ups after «what to do»; under «the evidence» our data first, then sunnah.com (add-on 0071-add10).
@@ -1089,7 +1089,7 @@ function renderPractice() {
     const line = state.lang === 'en' && RV ? RV.ayahLine(A, 'p', 'pm-mean') : FALLBACK
     if (line !== FALLBACK) meaning = line
     else if (state.lang === 'en') meaning = ayahPart(A, 'text_en', 'p', { class: 'en-text pm-mean', lang: 'en', dir: 'ltr' })
-    src = h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`)} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran }))
+    src = h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`)}${apart()}${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran }))
   } else if (b.kind === 'binbaz') {
     big = h('p', { class: 'ar pm-big', lang: 'ar', dir: 'rtl', 'data-ref': `binbaz:${b.r.id}`, 'data-kind': 'excerpt', 'data-start': b.r.start, 'data-end': b.r.end, text: b.r.text })
     // its meaning in English as HadeethEnc's translation words it, where the step names one

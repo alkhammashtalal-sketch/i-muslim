@@ -270,7 +270,7 @@ function quranEvidence(ex) {
   const enMeaning = state.lang === 'en' ? (rlBlock !== FALLBACK ? RV.ayahText(A) : okText(TX.ayah(A.id, 'text_en'))) : null
   if (ayahText) kids.push(listen({ kind: 'ayah', id: A.id, meaning: enMeaning ? { text: enMeaning, lang: rlBlock !== FALLBACK ? RL.lang : 'en', ayah: ayahText } : null }))
   if (state.lang === 'en') kids.push(rlBlock !== FALLBACK ? rlBlock : ayahPart(A, 'text_en', 'p', { class: 'en-text', lang: 'en', dir: 'ltr' }))
-  kids.push(h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? A.ref : quranRef(`${A.sura}:${A.aya}`)} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran })))
+  kids.push(h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? A.ref : quranRef(`${A.sura}:${A.aya}`)}${apart()}${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran })))
   kids.push(h('details', { class: 'full' }, h('summary', { text: t.tafsirH(state.lang === 'ar' ? A.ref : `${A.sura}:${A.aya}`) }),
     ayahPart(A, 'muyassar', 'p', { class: 'ar', lang: 'ar', dir: 'rtl' }),
     okText(TX.ayah(A.id, 'muyassar')) ? listen({ kind: 'speak', text: okText(TX.ayah(A.id, 'muyassar')), lang: 'ar', role: 'tafsir', guard: { ayat: [ayahText || ''], muyassarOf: A.id } }) : null,
