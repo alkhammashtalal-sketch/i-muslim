@@ -951,3 +951,20 @@ test('21. item 3: one filled button under the dhikr; «تمّ» counts, says how
   await page.getByTestId('focus-prev').click()
   await expect(count(page), 'passed over, not counted').toHaveAttribute('data-n', '0')
 })
+
+test('23. item 8: the morning’s wording of 3008 says on the reading screen itself that the hadith has the evening’s; in both looks, in four languages', async ({ page }) => {
+  const said: Record<string, RegExp> = { ar: /^الحديث بلفظ المساء، وهذا لفظه في الصباح$/, en: /evening wording/, ur: /شام/, de: /./ }
+  for (const style of ['ink', 'ornate'] as const)
+    for (const lang of Object.keys(said)) {
+      await open(page, reading('3008'), { style, lang })
+      await expect(page.getByTestId('focus-card')).toHaveAttribute('data-hadith', '3008')
+      const line = page.getByTestId('focus-composed')
+      await expect(line, `${style} ${lang}`).toHaveText(said[lang])
+      // under the source, over nothing else of the dhikr's own words
+      const [src, own] = await Promise.all([page.locator('.af-card .af-src, .fx-card .dhikr-src').first().boundingBox(), line.boundingBox()])
+      expect(own!.y, `${style} ${lang}`).toBeGreaterThanOrEqual(src!.y + src!.height - 1)
+    }
+  // the evening's own wording needs no such line
+  await open(page, reading('3008', 'evening'), { style: 'ink' })
+  await expect(page.getByTestId('focus-composed')).toHaveCount(0)
+})

@@ -217,6 +217,13 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
               {' · '}
               <span>{fill(s.hadithNo, { n: num(Number(h.id)) })}</span>
             </p>
+            {/* the hadith gives this wording for the evening and says to say it so in the morning: our line that says so, here
+                and not in the sheet alone (the council of 24 Dec 2026, item 8) */}
+            {h.composed && (
+              <p className="af-src af-composed" data-testid="focus-composed">
+                {s.composedLine}
+              </p>
+            )}
             <TrSourceLine tr={v.tr} tier={h.tier} />
             <div className="af-acts">
               <InkButton ref={v.moreRef} kind="line" gold aria-haspopup="dialog" aria-expanded={v.sheet} onClick={() => v.setSheet(true)} testId="focus-more">

@@ -434,6 +434,9 @@
   text-wrap: balance;
   color: var(--muted);
 }
+.af .af-composed {
+  margin-top: 4px;
+}
 .af-acts {
   display: flex;
   flex-wrap: wrap;

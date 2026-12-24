@@ -516,6 +516,12 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
                     </svg>
                   </button>
                 </div>
+                {/* under the source, on the reading screen itself and not in the sheet alone (the council of 24 Dec 2026, item 8) */}
+                {h.composed && (
+                  <p className="dhikr-composed" data-testid="focus-composed">
+                    {s.composedLine}
+                  </p>
+                )}
                 <TrSourceLine tr={tr} tier={h.tier} />
               </article>
             )
