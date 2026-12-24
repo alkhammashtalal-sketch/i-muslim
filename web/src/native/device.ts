@@ -35,6 +35,7 @@ import { androidNotifyApi, androidTapPlan } from './android/notify-android'
 import { alertId } from './bells'
 import { ALARM_TEXT } from './alarm-strings'
 import { suhoorSide, SuhoorAlarm } from './suhoor-device'
+import type { MoonNative } from './fasting-moon'
 import { loadSuhoorPrefs, saveSuhoorPrefs, suhoorActive, type SuhoorPrefs } from './suhoor'
 import { loadMyEvents, saveMyEvents, type MyEvents } from './my-calendar'
 import { loadMosquePrefs } from '../daily/saved-mosques'
@@ -67,8 +68,11 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   // «منبّه السحور» (Ramadan 1.4.0, suhoor-device.ts): the native side told the days ahead; its notifications where it is
   // not an alarm. Off and never used: nothing at all.
   const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset, server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }, lang, platform: platform(), stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop, idOf: (d) => alertId(d, 'suhoor') })
-    .then((x) => x.alerts)
-    .catch(() => [])
+    .then((x) => ({ suhoor: x.alerts, suhoorLater: x.later }))
+    .catch(() => ({ suhoor: [], suhoorLater: [] }))
+  // The fasting alerts follow an announcement made while the app is closed (fasting-moon.ts); Android's native side is
+  // told by its own call, the iPhone's with the plan (alert-plan-ios.ts).
+  const moon = { user: userOffset, global: globalOffset, globalAt: server.at, hijriUrl: hijriHref(), ...(platform() === 'android' ? { tell: (o: MoonNative | null) => SuhoorAlarm.moon(o ?? { items: [] }) } : {}) }
   // B16 «مناسباتي»: the occasions' words, in the premium calendar's build only (the module out of the other)
   const eventWords = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? await import('./my-calendar-strings').then((m) => m.eventWords(lang)).catch(() => undefined) : undefined
   // «ذكّرني كل يوم» of «المسلم الجديد»'s plan (B17), only in a build with VITE_POLISH_NEWMUSLIM=on: its next days, in
@@ -83,7 +87,7 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
     import.meta.env.VITE_POLISH_QIBLA === 'on'
       ? await import('../v2/polish/qibla/qibla-remind-device').then((m) => m.qiblaAlertsNow(place, lang)).catch(() => undefined)
       : undefined
-  return { eventWords, nm, qibla, suhoor, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
+  return { eventWords, nm, qibla, ...suhoor, moon, storyContent, place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, lang, platform: platform(), adhkarTexts: adhkarTexts(lang), hijriOffset, sound: { choice, ready, adhan: { prefs: adhanPrefs, caps } }, timeSensitive }
 }
 const prefsOf = (push: PushPrefs, adhkar: AdhkarReminders, extra: ExtraReminders = loadExtraReminders(), pre: PreAlert = loadPreAlert(), occasions: OccasionPrefs = loadOccasions(), wird: WirdReminder = loadWirdReminder(), stories: StoryPrefs = loadStoryPrefs()): AlertPrefs => withCalendar({
   bells: push.bells,
