@@ -6,4 +6,4 @@
 "NSMicrophoneUsageDescription" = "Micrô chỉ được dùng khi bạn nhấn nút của nó để hỏi bằng giọng nói. Bản ghi âm được gửi đi để chuyển thành văn bản, hiện trong ô câu hỏi để bạn xem lại và tự gửi. Âm thanh không được lưu trữ.";
 "NSPhotoLibraryAddUsageDescription" = "Chỉ được dùng khi bạn chọn lưu một hình ảnh bạn tạo trong ứng dụng (hình một câu Kinh, giờ lễ nguyện Salah trong tháng hoặc “Chia sẻ kiến thức”), để thêm vào Ảnh của bạn.";
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Chỉ được dùng khi bạn chọn thêm một sự kiện hoặc các dịp vào lịch của bạn. Ứng dụng có thể thêm sự kiện nhưng không thể đọc lịch của bạn.";
-"NSAlarmKitUsageDescription" = "Để Adhan của mỗi giờ Salah vang đúng giờ bằng giọng muezzin bạn chọn, kể cả khi điện thoại im lặng hay ở chế độ Tập trung, và cho báo thức Fajr nếu bạn bật. Bạn có thể tắt trong cài đặt Adhan bất cứ lúc nào.";
+"NSAlarmKitUsageDescription" = "Để Adhan của mỗi giờ Salah vang đúng giờ bằng giọng muezzin bạn chọn, kể cả khi điện thoại im lặng hay ở chế độ Tập trung, và cho báo thức Fajr, báo thức suhoor cùng báo thức của các mục tiêu nếu bạn bật. Bạn có thể tắt từng mục trong ứng dụng bất cứ lúc nào.";
