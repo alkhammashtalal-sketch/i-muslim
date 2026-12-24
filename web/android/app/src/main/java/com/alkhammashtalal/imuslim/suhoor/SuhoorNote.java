@@ -77,7 +77,7 @@ final class SuhoorNote {
             .setAutoCancel(true)
             .setTimeoutAfter(Math.max(1000, SuhoorRules.ringUntil(now, fajr) - now))
             .addAction(R.drawable.ic_media_stop, SuhoorStore.word(ctx, "stop", "إيقاف"), stop);
-        if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction(0, SuhoorStore.word(ctx, "snooze", "غفوة"), button(ctx, ACTION_SNOOZE, alarm, 2));
+        if (SuhoorRules.snoozeAt(now, fajr, SuhoorStore.exact(ctx)) >= 0) b.addAction(0, SuhoorStore.word(ctx, "snooze", "غفوة"), button(ctx, ACTION_SNOOZE, alarm, 2));
         Notification n = b.build();
         n.flags |= Notification.FLAG_INSISTENT;
         try {

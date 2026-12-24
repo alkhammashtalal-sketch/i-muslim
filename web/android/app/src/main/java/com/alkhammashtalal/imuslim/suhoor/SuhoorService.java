@@ -54,7 +54,7 @@ public class SuhoorService extends Service {
             .setDeleteIntent(self(ACTION_STOP, 1))
             .setOngoing(true)
             .addAction(R.drawable.ic_media_stop, SuhoorStore.word(this, "stop", "إيقاف"), self(ACTION_STOP, 1));
-        if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction(0, SuhoorStore.word(this, "snooze", "غفوة"), self(ACTION_SNOOZE, 2));
+        if (SuhoorRules.snoozeAt(now, fajr, SuhoorStore.exact(this)) >= 0) b.addAction(0, SuhoorStore.word(this, "snooze", "غفوة"), self(ACTION_SNOOZE, 2));
         return b.build();
     }
 

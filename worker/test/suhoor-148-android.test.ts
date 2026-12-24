@@ -43,6 +43,14 @@ describe('Android’s suhoor rules on a fake clock', () => {
     expect(r.lateSec).toBeLessThanOrEqual(315)
     expect(r.wakes).toBeLessThanOrEqual(4)
   })
+  it.skipIf(!javac)('«غفوة» without that grant: pressed at any second, and held back by the system as long as it may, it still rings a minute before Fajr; three minutes the shortest; ten minutes always would have come after Fajr, where nothing rings', () => {
+    const r = run('snoozeHeld')
+    expect(r).toMatchObject({ past: 0, silentAtTen: true })
+    expect(r.shortestSec).toBeGreaterThanOrEqual(180)
+    // the whole ten minutes until 18.5 minutes before Fajr, and none under 6.25
+    expect(r.fullSec).toBeLessThanOrEqual(18.5 * 60 + 1)
+    expect(r.lastOfferSec).toBeLessThanOrEqual(6.25 * 60 + 1)
+  })
   it.skipIf(!javac)('request codes: one a day and its snooze, no clash over two years, apart from the adhan’s and the goals’ ids', () => {
     expect(run('codes')).toEqual({ clash: 0, bad: 0, high: true })
   })
@@ -115,7 +123,7 @@ describe('the Android guards', () => {
     expect(n).toContain('n.flags |= Notification.FLAG_INSISTENT;')
     expect(n).toContain('.setTimeoutAfter(Math.max(1000, SuhoorRules.ringUntil(now, fajr) - now))')
     expect(n).toContain('.setDeleteIntent(stop)')
-    expect(n).toContain('if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction(')
+    expect(n).toContain('if (SuhoorRules.snoozeAt(now, fajr, SuhoorStore.exact(ctx)) >= 0) b.addAction(')
     expect(n).toContain('SuhoorStore.noteRing(ctx, now);')
     expect(n.indexOf('.cancel(SuhoorService.NOTIFICATION);')).toBeLessThan(n.indexOf('SuhoorStore.snooze(ctx, '))
     // both ways of ringing say the same words
@@ -132,7 +140,9 @@ describe('the Android guards', () => {
   })
   it('«غفوة» only while it fits before Fajr; the sound the phone’s alarm or the calm tone, never an adhan', () => {
     const s = code(`${PKG}/suhoor/SuhoorService.java`)
-    expect(s).toContain('if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction')
+    expect(s).toContain('if (SuhoorRules.snoozeAt(now, fajr, SuhoorStore.exact(this)) >= 0) b.addAction')
+    // and the alarm set again is the one offered, by the same rule
+    expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('long at = SuhoorRules.snoozeAt(System.currentTimeMillis(), fajr, exact(ctx));')
     expect(s).toContain('RingtoneManager.TYPE_ALARM')
     expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('"muslim_calm"')
     for (const f of ['SuhoorService.java', 'SuhoorStore.java', 'SuhoorReceiver.java', 'SuhoorNote.java']) expect(code(`${PKG}/suhoor/${f}`)).not.toMatch(/adhan/i)
