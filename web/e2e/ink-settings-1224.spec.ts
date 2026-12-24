@@ -229,7 +229,8 @@ test('5. at 320 points, at the phone’s text size and at 1.5 of it: nothing pas
         const walk = document.createTreeWalker(box, NodeFilter.SHOW_TEXT)
         for (let n = walk.nextNode(); n; n = walk.nextNode()) {
           const p = n.parentElement!
-          if (!n.textContent?.trim() || p.closest('.sts-prev, .bd-thumb') || !p.checkVisibility()) continue
+          // (what a screen reader alone is told, «تُفتح في المتصفح», is cut by its own way of being hidden)
+          if (!n.textContent?.trim() || p.closest('.sts-prev, .bd-thumb, .sr-only') || !p.checkVisibility()) continue
           const cs = getComputedStyle(p)
           const s = n.textContent.trim().slice(0, 28)
           const range = document.createRange()
@@ -289,11 +290,12 @@ test('7. «اللغة» from the settings in «حبر»; from the welcome as it 
   expect(await isHome(page)).toBe(false)
   await page.getByTestId('lang-ink').locator('.ik-back').click()
   await expect(page.getByTestId('lang-ink')).toHaveCount(0)
-  // the welcome, not passed this time: its own button to the picker
+  // the welcome as on a first run, not passed this time: its own button to the picker
   await page.removeLocatorHandler(page.getByTestId('welcome-start'))
+  await page.evaluate(() => localStorage.removeItem('muslim.welcome.v1'))
   await page.goto('about:blank')
   await page.goto('/')
-  await page.getByTestId('welcome-lang').click()
+  await page.getByTestId('welcome-lang').click({ timeout: 30_000 })
   await expect(page.locator('.lp-row').first()).toBeVisible({ timeout: 30_000 })
   await page.waitForTimeout(600)
   expect(await isHome(page)).toBe(true)

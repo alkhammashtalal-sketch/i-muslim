@@ -580,20 +580,28 @@ dialog.sp-inked::backdrop {
 }
 .sp-inked .sp-seg button,
 :root[data-style='ink'] .sp-inked .sp-main .segmented button {
+  position: relative;
   flex: 1 1 0;
   min-width: min-content;
-  min-height: 42px;
-  padding: 5px 10px;
+  min-height: 40px;
+  padding: 6px 10px;
   border: 0;
-  border-radius: 21px;
+  border-radius: 20px;
   background: transparent;
   color: var(--muted);
   font: inherit;
   font-size: 0.9375rem;
   font-weight: 400;
-  line-height: 1.35;
+  line-height: 1.4;
   white-space: normal;
   cursor: pointer;
+}
+/* 44 to the finger: the pill's own rim answers too, as in the kit's (kit.css .ik-seg) */
+.sp-inked .sp-seg button::after,
+:root[data-style='ink'] .sp-inked .sp-main .segmented button::after {
+  content: '';
+  position: absolute;
+  inset: -3px 0;
 }
 .sp-inked .sp-seg button.is-mid {
   flex-grow: 1.45;
