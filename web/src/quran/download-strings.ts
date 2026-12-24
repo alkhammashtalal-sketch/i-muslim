@@ -51,11 +51,11 @@ const ar: DownloadStrings = {
   title: 'التنزيلات',
   empty: 'لا تلاوة منزّلة بعد. نزّل سورة من «استمع» في صفحتها، أو المصحف كاملًا من صفحة القرّاء.',
   total: 'المجموع: {size}',
-  suras: '{n} سورة · {size}',
+  suras: 'السور: {n} · {size}',
   remove: 'حذف',
   removeSura: 'حذف {name}',
   removeReciter: 'حذف تلاواته كلها',
-  removeReciterConfirm: 'تُحذف من جهازك {n} سورة بصوت {name} ({size}).',
+  removeReciterConfirm: 'تُحذف من جهازك السور بصوت {name}: {n} ({size}).',
   playsHere: 'تُسمع من جهازك بلا اتصال',
 }
 

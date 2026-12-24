@@ -97,7 +97,7 @@ const AR: BuilderText = {
   changed: 'تغيّر مع الأساس: {list}',
   readyTitle: 'صفحتك جاهزة',
   apply: 'اعتمد تصميمي',
-  edit: 'عدّل جزء',
+  edit: 'عدّل جزءًا',
   revert: 'رجوع للتصميم الافتراضي',
   mine: 'تصميمي',
   preview: 'معاينة صفحتك',

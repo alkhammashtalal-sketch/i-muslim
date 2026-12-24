@@ -87,7 +87,7 @@ const MY_CALENDAR_TEXT_BASE: Record<BaseLang, MyCalendarText> = {
     qadaTitle: 'قضاء رمضان',
     qadaOwed: 'عليك',
     qadaMade: 'قضيت',
-    qadaHint: 'علّم ما قضيته منها من ورقة اليوم',
+    qadaHint: 'سجّل ما قضيته منها من صفحة اليوم',
     less: 'أنقص',
     more: 'زد',
 

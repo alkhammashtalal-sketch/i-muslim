@@ -39,7 +39,7 @@ test('search by word is as it was', async ({ page }) => {
   await routeRoots(page)
   await page.goto('/quran/search?lang=ar')
   await page.getByTestId('quran-search').fill('الكتاب')
-  await expect(page.getByTestId('search-count')).toContainText('موضعًا')
+  await expect(page.getByTestId('search-count')).toContainText('المواضع')
   await expect(page.locator('.ms-result mark').first()).toBeVisible()
   await expect(page.getByTestId('root-source')).toHaveCount(0)
 })

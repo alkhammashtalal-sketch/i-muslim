@@ -74,7 +74,6 @@ const rlHadith = (id, o = {}) => (RV ? RV.hadith(id, T[state.lang], DATA.hadith[
 const T = {
   ar: {
     name: 'مسلم', sub: 'علّمني الوضوء', dir: 'rtl',
-    review: 'صفحة مراجعة لاعتماد طلال، وليست في التطبيق بعد.',
     langBtn: 'English', langAria: 'اعرض الصفحة بالإنجليزية',
     themeDay: 'نهار', themeNight: 'ليل', themeAria: 'بدّل بين النهار والليل',
     kicker: ['تمهيد', 'قبل الغسل', 'أعضاء الوضوء', 'الختام', 'ملحق'],
@@ -134,7 +133,6 @@ const T = {
   },
   en: {
     name: 'Muslim', sub: 'Teach me ablution', dir: 'ltr',
-    review: 'A review page for Talal’s approval, not in the app yet.',
     langBtn: 'العربية', langAria: 'Show the page in Arabic',
     themeDay: 'Day', themeNight: 'Night', themeAria: 'Switch between day and night',
     kicker: ['Introduction', 'Before washing', 'The parts of ablution', 'Finishing', 'Appendix'],
@@ -830,7 +828,7 @@ function footer() {
   // the tools whose code or files are in this page in the app, each licence copied from the file that came with it
   // (the review page's list, without esbuild and Playwright, which built and photographed the review page only)
   const tools = sec('tools', L === 'ar' ? 'الأدوات ورخصها' : 'Tools and their licences',
-    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله هنا بالكود في three.js: جسمه وثوبه وطاقيته وقدماه ويداه وهيئاته، ورأسه أملس بلا ملامح وجه، وأذناه شكل أملس بلا تفاصيل. لا شيء من PrayAlong: لا كود ولا نموذج ولا أصول. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
+    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله بالكود في three.js، ورأسه أملس بلا ملامح وجه. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
     ...(DATA.licenses || []).map((l) => h('details', { class: 'full' }, h('summary', { text: `${l.name} ${l.version} · ${l.license} · ${L === 'ar' ? l.use.ar : l.use.en}` }),
       h('p', { class: 'src' }, h('a', { href: l.repo, target: '_blank', rel: 'noopener', text: l.repo })),
       h('pre', { text: l.text }))))

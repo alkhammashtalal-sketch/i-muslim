@@ -42,7 +42,7 @@ const ar: InkStrings = {
   ornate: 'مزخرف',
   ornateSub: 'إطارات ذهبية ولوحات',
   ink: 'حبر',
-  inkSub: 'هادئ، والخط هو البطل',
+  inkSub: 'هادئ، والخط أساسه',
   appearanceTitle: 'المظهر',
   auto: 'تلقائي مع الفجر والمغرب',
   autoSub: 'نهاري من الفجر، وليلي من المغرب',

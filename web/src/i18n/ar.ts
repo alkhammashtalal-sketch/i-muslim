@@ -74,7 +74,7 @@ const ar: Strings = {
   errMonthlyCap: "الإجابات الجديدة متوقفة مؤقتًا حتى أول الشهر القادم. وبقية التطبيق متاحة، ومعها الأسئلة الشائعة والإجابات السابقة.", // the month's model budget (reply 0037 §5): only new answers stop
   errAnswersLimited: "اكتمل عدد الإجابات الجديدة المتاح لهذا اليوم، ويسعدنا سؤالك غدًا. وبقية التطبيق متاحة، ومعها الأسئلة الشائعة والإجابات السابقة.", // the day's 60 new answers per device
   errBurst: "وصلت أسئلة كثيرة في وقت قصير. أعد سؤالك بعد دقيقة من فضلك.", // 6 new answers in a minute per device
-  errBadInput: "يتسع السؤال لـ ٥٠٠ حرف؛ يمكنك اختصاره قليلًا.",
+  errBadInput: "يتسع السؤال لـ٥٠٠ حرف؛ يمكنك اختصاره قليلًا.",
   errServer: 'حدث خطأ من جهتنا. حاول مرة أخرى.',
 
   sourcesTitle: 'من أين تأتي الإجابات؟',
@@ -229,7 +229,7 @@ const ar: Strings = {
   starterPrev: "الخطوة السابقة: {title}",
   starterLast: "هذه آخر خطوة في المسار.",
   storiesTitle: "قصص من السنة",
-  storiesIntro: "مواقف حقيقية من حياة النبي ﷺ وأصحابه {topic}، كل قصة بنصها ودرجتها وشرحها. اضغط أي قصة تقرأها.",
+  storiesIntro: "مواقف حقيقية من حياة النبي ﷺ وأصحابه {topic}، كل قصة بنصها ودرجتها وشرحها. اضغط أي قصة لتقرأها.",
   storiesChapter: "باب: {name}",
   storiesChapters: "أبواب: {names}",
 

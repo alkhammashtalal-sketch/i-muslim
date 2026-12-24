@@ -68,7 +68,7 @@ export const NM_PREMIUM = withPacks<NmPremiumStrings>("web/src/starter/new-musli
     askBtn: "اسأل",
     inStarter: "في مسار البداية",
     nextStep: "التالي: {title}",
-    backToPath: "العودة إلى الطريق",
+    backToPath: "العودة إلى الخطوات",
     privacy: "ما فتحته محفوظ على جوالك، ولا يصلنا.",
   },
   en: {

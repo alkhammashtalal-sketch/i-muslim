@@ -279,7 +279,7 @@ test('memorisation: words hidden in place, a tap reveals one, a line or an ayah;
 test('search by word in the Complex\'s text: everyday spelling finds the Uthmani word; a result opens its page with it lit', async ({ page }) => {
   await page.goto('/quran/search')
   await page.getByTestId('quran-search').fill('الكتاب')
-  await expect(page.getByTestId('search-count')).toContainText('موضعًا')
+  await expect(page.getByTestId('search-count')).toContainText('المواضع')
   await expect(page.locator('.ms-result mark').first()).toBeVisible()
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/search-word-ar-${page.viewportSize()!.width}.png` })
   await page.getByRole('radio', { name: 'الجذر' }).click()

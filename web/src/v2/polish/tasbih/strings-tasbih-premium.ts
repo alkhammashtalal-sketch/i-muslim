@@ -7,8 +7,8 @@ import type { Lang } from '../../../../../shared/api'
 import { withPacks } from '../../../i18n/pack-core'
 
 const ar = {
-  focus: 'وضع التركيز',
-  endFocus: 'إنهاء التركيز',
+  focus: 'ملء الشاشة',
+  endFocus: 'إنهاء ملء الشاشة',
   focusHint: 'اضغط في أي مكان في الشاشة',
   start: 'ابدأ',
   limit: 'الحد',
