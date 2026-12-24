@@ -10,7 +10,9 @@
 //     «الإجابات» → the saved answer opened with no connection, «إجابة محفوظة» on it; back online the question left
 //     without a reply is asked again once;
 //   5 «أسئلتك الأخيرة»: the questions asked, an answer opened from the list with no request, «امسحها»;
-//   6 widths 320 and 390 in ar, en and ur: nothing wider than the screen; ink; text ≥ 13 px; targets ≥ 44.
+//   6 widths 320 and 390 in ar, en and ur: nothing wider than the screen; ink; text ≥ 13 px; targets ≥ 44;
+//   7 Android's back button on an answer (native/android/back.ts, 24 Dec): the answer is cleared and the page under it
+//     shows, the start screen on /ask and the home page on /, never the app closed from an answer.
 // SHOTS=<dir> saves each scene; the ink measures go to <dir>/ink.txt.
 //   cd web && VITE_POLISH_ASK=on npx vite build --mode native --outDir <on> && npx vite preview --mode native --outDir <on> --port 5429
 //   BASE_URL=http://localhost:5429 SHOTS=<dir> npx playwright test e2e/ask-premium-140.spec.ts --project=mobile
@@ -348,3 +350,34 @@ for (const w of [320, 390])
       await sizes(page)
       await shot(page, `width-${w}-${lang}-answer`)
     })
+
+test('7 Android’s back button on an answer: the start screen on /ask, the home page on /', async ({ page }) => {
+  await open(page, DEVICES[0], 'ar', 'day')
+  // what back.ts does when the shell carries the mark (its own rules: worker/test/android-back-1210.test.ts)
+  const back = () =>
+    page.evaluate(() => {
+      const answer = document.querySelector('.shell[data-answer]') !== null
+      if (answer) window.dispatchEvent(new Event('muslim:answer-back'))
+      return answer
+    })
+  const ask = async () => {
+    await page.locator('textarea#q:visible').fill(Q.ar)
+    await page.keyboard.press('Enter')
+    await expect(page.locator('.ak-turn')).toHaveCount(1)
+    await expect(page.locator('.shell')).toHaveAttribute('data-answer', 'true')
+  }
+  expect(await back(), 'the start screen carries no mark').toBe(false)
+  await ask()
+  expect(await back()).toBe(true)
+  await expect(page.locator('.ak-turn')).toHaveCount(0)
+  await expect(page.getByTestId('ask-premium')).toHaveClass(/is-start/)
+  expect(await back(), 'the next press leaves the page').toBe(false)
+  await page.goto('/')
+  await expect(page.locator('textarea#q:visible')).toBeVisible({ timeout: 30_000 })
+  await ask()
+  expect(new URL(page.url()).pathname).toBe('/')
+  expect(await back()).toBe(true)
+  await expect(page.getByTestId('ask-premium')).toHaveCount(0)
+  await expect(page.locator('main.is-home')).toBeVisible()
+  expect(await back(), 'the home page: the app may go to the background').toBe(false)
+})

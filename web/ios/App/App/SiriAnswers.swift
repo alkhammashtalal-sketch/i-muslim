@@ -49,7 +49,7 @@ enum SiriAnswers {
         let t = now.timeIntervalSince1970 * 1000
         guard let next = f.days.lazy.flatMap({ $0.times }).first(where: { $0.prayer && $0.at > t }) else { return f.labels.openApp }
         let digits = numbering(of: next.text)
-        let after = f.labels.after.replacingOccurrences(of: "{t}", with: countdown(ms: next.at - t, lang: f.lang, numbers: digits))
+        let after = f.labels.after.replacingOccurrences(of: "{t}", with: SpokenTime.afterWord(countdown(ms: next.at - t, lang: f.lang, numbers: digits), lang: f.lang))
         let s = separator(f.lang)
         return "\(f.labels.nextPrayer): \(next.name)\(s)\(next.text)\(s)\(after)"
     }

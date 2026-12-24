@@ -150,6 +150,10 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
       // the name Android's back button finds «سؤال جديد» by (play-back-1210, native/android/back.ts)
       .replace('aria-label={t.newChat} data-testid="new-chat">', 'aria-label={t.newChat}>')
+      // and the answer it clears in either design of «اسأل» (24 Dec): the shell's mark, and the event App.tsx hears
+      .replace(' data-answer={turns.length > 0 || undefined}>', '>')
+      .replace(/ {4}\/\/ Android's back button on an answer[^\n]*\n {4}const answerBack = [^\n]*\n {4}window\.addEventListener\('muslim:answer-back', answerBack\)\n/, '')
+      .replace("      window.removeEventListener('muslim:answer-back', answerBack)\n", '')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
     expect(strip).toBe(base)

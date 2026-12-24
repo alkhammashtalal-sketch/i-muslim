@@ -6,5 +6,5 @@ ROOT="$(cd "$HERE/../.." && pwd)"
 TMP="$(mktemp -d)"
 trap 'rm -rf "$TMP"' EXIT
 cp "$HERE/sunpath-swift-check.swift" "$TMP/main.swift"
-nice -n 15 xcrun swiftc -O "$ROOT/web/ios/App/MuslimWidgets/SunPath.swift" "$TMP/main.swift" -o "$TMP/check"
+nice -n 15 xcrun swiftc -O "$ROOT/web/ios/App/Shared/PrayerPlan.swift" "$ROOT/web/ios/App/MuslimWidgets/SunPath.swift" "$TMP/main.swift" -o "$TMP/check"
 "$TMP/check" "$ROOT/worker/test/fixtures/sunpath-add255.json"
