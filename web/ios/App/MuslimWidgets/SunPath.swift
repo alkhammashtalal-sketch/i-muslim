@@ -120,12 +120,22 @@ enum SunPath {
         f.unitsStyle = .full
         f.allowedUnits = minutes >= 60 ? [.hour, .minute] : [.minute]
         f.zeroFormattingBehavior = .dropAll
-        var words = f.string(from: TimeInterval(minutes * 60)) ?? String(minutes)
+        var words = ownUnits(f.string(from: TimeInterval(minutes * 60)) ?? String(minutes), lang)
         // Arabic after «بعد»: the dual in the genitive («بعد ساعتين»), where the system writes it as a subject («ساعتان»)
         if lang == "ar" && after != "{t}" {
             words = words.replacingOccurrences(of: "ساعتان", with: "ساعتين").replacingOccurrences(of: "دقيقتان", with: "دقيقتين")
         }
         return after.replacingOccurrences(of: "{t}", with: writeDigits(words, digits))
+    }
+
+    /// The system has no Central Kurdish hour or minute («١ h, ٤٢ min»), nor Pashto's hour in the plural: the app's own
+    /// words (TODAY.hours, TODAY.minutes; web/src/i18n/units.ts). The same lines in SiriAnswers and WatchSun.
+    static func ownUnits(_ s: String, _ lang: String) -> String {
+        switch lang {
+        case "ku", "ckb": return s.replacingOccurrences(of: " min", with: " خولەک").replacingOccurrences(of: " h", with: " کاتژمێر").replacingOccurrences(of: ", ", with: "، ")
+        case "ps": return s.replacingOccurrences(of: " h", with: " ساعته")
+        default: return s
+        }
     }
 
     /// The app's language code as the system's (shared/langs.ts `tag`): the four the app names otherwise.

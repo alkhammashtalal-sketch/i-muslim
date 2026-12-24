@@ -372,6 +372,23 @@ describe.skipIf(!swiftc)('«هو الله» in the slice: the app’s own texts'
     expect(said).toMatch(/٥٥|55/)
     expect(run('spoken', sf, fajr + MIN)).toBe('حان وقت الفجر')
   })
+
+  it('the screen reader in Kurdish and Pashto: the app’s own hour and minute (U4: the system wrote «٣ h, ٥٥ min»)', async () => {
+    const { registerPack } = await import('../../web/src/i18n/pack-core')
+    const at = async (lang: string, left: number) => {
+      registerPack(lang as never, JSON.parse(fs.readFileSync(path.join(__dirname, `../../web/src/i18n/packs/${lang}.json`), 'utf8')) as never)
+      const data = await widgets('2026-12-10T01:00:00Z', lang)
+      const sf = put(execFileSync(bin, ['slice', put(data), String(Date.parse('2026-12-10T01:00:00Z'))], { encoding: 'utf8' }))
+      return run('spoken', sf, data.days[0].times.find((x: { key: string }) => x.key === 'fajr').at - left * MIN) as string
+    }
+    const ku = await at('ku', 235)
+    expect(ku).toContain('٣ کاتژمێر، ٥٥ خولەک')
+    expect(ku).not.toMatch(/[A-Za-z]/)
+    const ps = await at('ps', 235)
+    expect(ps).toContain('۳ ساعته')
+    expect(ps).not.toMatch(/[A-Za-z]/)
+    expect(await at('uz', 235)).toMatch(/3 соат,? 55 дақиқа/) // the app's Uzbek is Cyrillic
+  })
 })
 
 describe('«الدعاء» in the app’s file (web/src/native/widget-names.ts nameDua): read by its id, iOS only', () => {

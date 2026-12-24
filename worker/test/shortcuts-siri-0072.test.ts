@@ -363,6 +363,19 @@ describe.runIf(canSwift)('§4 the answers, by the app’s Swift', () => {
     expect(run(file('ur', sample('ur')), BASE + 17 * H, 'next')).toMatch(/^اگلی نماز: مغرب، ۵:۲۷، ۲۷ منٹ بعد$/)
   })
 
+  it('the wait in Kurdish, Pashto and Uzbek: the app’s language and script, its own hour and minute (U4)', () => {
+    const wait = (lang: string, digits: string) => {
+      const s = sample('en') as { lang: string; labels: { after: string }; days: { times: { text: string }[] }[] }
+      s.lang = lang
+      s.labels = { ...s.labels, after: '[{t}]' }
+      for (const d of s.days) for (const t of d.times) t.text = t.text.replace(/\d/g, (c) => digits[+c])
+      return /\[(.*)\]/.exec(run(file(`wait-${lang}`, s), BASE + 2 * H + 32 * 60_000, 'next'))![1]
+    }
+    expect(wait('ku', '٠١٢٣٤٥٦٧٨٩')).toBe('٢ کاتژمێر، ٥ خولەک')
+    expect(wait('ps', '۰۱۲۳۴۵۶۷۸۹')).toBe('۲ ساعته او ۵ دقیقې')
+    expect(wait('uz', '0123456789')).toBe('2 соат, 5 дақиқа')
+  })
+
   it('without the data: the app’s own lines, never a guess', () => {
     expect(run('-', BASE, 'next')).toBe('NO-DATA')
     expect(run(file('noplace', sample('ar', false)), BASE, 'next')).toBe('حدّد مدينتك في التطبيق')

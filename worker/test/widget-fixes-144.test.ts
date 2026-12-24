@@ -13,6 +13,7 @@ import os from 'node:os'
 import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
 import { INTERFACE_LANGS, langEntry } from '../../shared/langs'
+import { WIDGET_STRINGS } from '../../web/src/native/widget-strings'
 
 const ROOT = path.resolve(__dirname, '../..')
 const W = 'web/ios/App/MuslimWidgets'
@@ -64,6 +65,7 @@ const DAY22 = ['04:53', '11:40', '14:43', '17:04', '18:34'].map((t) => at('22', 
 /** The app's digits for a language (widget-data.ts digitsOf, by shared/langs.ts `numbering`). */
 const DIGITS: Record<string, string> = { latn: '0123456789', arab: '٠١٢٣٤٥٦٧٨٩', arabext: '۰۱۲۳۴۵۶۷۸۹', beng: '০১২৩৪৫৬৭৮৯', deva: '०१२३४५६७८९' }
 const ANY_DIGIT = /\p{Nd}/gu
+const LATIN_SCRIPT = new Set(INTERFACE_LANGS.filter((l) => /[a-z]/i.test(WIDGET_STRINGS[l].nextPrayer)))
 
 describe('build 44 widget fixes, SunPath.swift compiled on the Mac', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'widget-144-'))
@@ -140,6 +142,8 @@ describe('build 44 widget fixes, SunPath.swift compiled on the Mac', () => {
       expect(ds.length, `${lang}: ${s}`).toBeGreaterThan(0)
       for (const d of ds) expect(digits, `${lang}: ${s}`).toContain(d)
       expect(s.replace(ANY_DIGIT, '').trim().length, `${lang}: ${s}`).toBeGreaterThan(2)
+      // no Latin letter in a language of another script (U4: «٢ h, ٥ min» in Kurdish; Pashto's «۲ h»)
+      if (!LATIN_SCRIPT.has(lang)) expect(s, lang).not.toMatch(/[A-Za-z]/)
     }
   })
 })

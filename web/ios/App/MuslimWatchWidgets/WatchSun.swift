@@ -313,10 +313,32 @@ struct WatchNow {
         fmt.unitsStyle = .full
         fmt.allowedUnits = f.time.at - now >= 3_600_000 ? [.hour, .minute] : [.minute]
         var cal = Calendar(identifier: .gregorian)
-        cal.locale = Locale(identifier: model.lang)
+        cal.locale = Locale(identifier: Self.tag(model.lang))
         fmt.calendar = cal
-        let left = fmt.string(from: max(60, (f.time.at - now) / 1000)) ?? ""
+        let left = Self.ownUnits(fmt.string(from: max(60, (f.time.at - now) / 1000)) ?? "", model.lang)
         let (before, after) = WatchSlice.around(model.labels.after)
         return "\(f.time.name)، \(before)\(left)\(after)".replacingOccurrences(of: "، ", with: model.rtl ? "، " : ", ")
+    }
+
+    /// The app's language code as the system's (shared/langs.ts `tag`): by «ku» the system writes Kurmanji and by «uz»
+    /// Uzbek in Latin letters, not the app's Sorani and Cyrillic. The same lines as SunPath's.
+    static func tag(_ lang: String) -> String {
+        switch lang {
+        case "zh": return "zh-Hans"
+        case "uz": return "uz-Cyrl"
+        case "ku": return "ckb"
+        case "tl": return "fil"
+        default: return lang
+        }
+    }
+
+    /// The system has no Central Kurdish hour or minute («١ h, ٤٢ min»), nor Pashto's hour in the plural: the app's own
+    /// words (TODAY.hours, TODAY.minutes; web/src/i18n/units.ts). The same lines in SiriAnswers and SunPath.
+    static func ownUnits(_ s: String, _ lang: String) -> String {
+        switch lang {
+        case "ku", "ckb": return s.replacingOccurrences(of: " min", with: " خولەک").replacingOccurrences(of: " h", with: " کاتژمێر").replacingOccurrences(of: ", ", with: "، ")
+        case "ps": return s.replacingOccurrences(of: " h", with: " ساعته")
+        default: return s
+        }
     }
 }
