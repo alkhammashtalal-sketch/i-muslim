@@ -345,8 +345,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(users(/watchPosition|requestAlways/)).toEqual([])
   })
 
-  it('Save Image: the ayah’s image and the qudsi card’s image (add-on 0072-add223) are the only images the app shares', () => {
-    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/home/qudsi/QudsiShare.tsx', 'v2/reading/ShareSheet.tsx'])
+  it('Save Image: the ayah’s image, the qudsi card’s image (add-on 0072-add223) and the month’s timetable (times-premium.md item 5) are the only images the app shares', () => {
+    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/daily/month/MonthPage.tsx', 'v2/home/qudsi/QudsiShare.tsx', 'v2/reading/ShareSheet.tsx'])
     expect(users(/import \{[^}]*\bShareSheet\b[^}]*\} from/)).toEqual(['quran/AyahSheet.tsx'])
   })
 
@@ -367,9 +367,22 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     // The «Always» key (required by Apple, never shown) says exactly the same in both languages.
     expect(stringsValue(ar, 'NSLocationAlwaysAndWhenInUseUsageDescription')).toBe(LOCATION_AR)
     expect(stringsValue(en, 'NSLocationAlwaysAndWhenInUseUsageDescription')).toBe(stringsValue(en, 'NSLocationWhenInUseUsageDescription'))
-    // Save Image: the images the app makes (the ayah's, ShareSheet; and «اصنع كروت», add-on 0072-add30 §1, saved add-only).
-    expect(stringsValue(ar, 'NSPhotoLibraryAddUsageDescription')).toBe('يُستعمل فقط حين تختار حفظ صورة صنعتها في التطبيق (صورة آية أو «شارك العلم»)، لتُضاف إلى صورك.')
-    expect(stringsValue(en, 'NSPhotoLibraryAddUsageDescription')).toBe("Used only when you choose to save an image you made in the app (an ayah's image or «Share knowledge»), to add it to your Photos.")
+    // Save Image: the images the app makes (the ayah's, ShareSheet; the month's timetable, MonthPage, times-premium.md item 5;
+    // and «اصنع كروت», add-on 0072-add30 §1, saved add-only).
+    expect(stringsValue(ar, 'NSPhotoLibraryAddUsageDescription')).toBe('يُستعمل فقط حين تختار حفظ صورة صنعتها في التطبيق (صورة آية أو جدول مواقيت الشهر أو «شارك العلم»)، لتُضاف إلى صورك.')
+    expect(stringsValue(en, 'NSPhotoLibraryAddUsageDescription')).toBe("Used only when you choose to save an image you made in the app (an ayah's image, the month's prayer times or «Share knowledge»), to add it to your Photos.")
+    // every language the app localizes the text in names the month's table by its own words: the text differs from the
+    // English and lists three kinds of image, so none kept the older two (the count is the separators inside the brackets).
+    const lprojs = fs.readdirSync(path.join(WEB, 'ios/App/App')).filter((d) => d.endsWith('.lproj') && d !== 'Base.lproj')
+    expect(lprojs.length).toBe(32)
+    for (const d of lprojs) {
+      const v = stringsValue(read(`ios/App/App/${d}/InfoPlist.strings`), 'NSPhotoLibraryAddUsageDescription')!
+      if (d !== 'en.lproj') expect(v, d).not.toBe(stringsValue(en, 'NSPhotoLibraryAddUsageDescription'))
+      const list = v.match(/[(（]([^)）]*)[)）]/)![1]
+      if (d === 'ar.lproj') expect(list.split(' أو '), d).toHaveLength(3)
+      else if (d === 'th.lproj') expect(list, d).toContain('ตารางเวลาละหมาดประจำเดือน')
+      else expect(list, d).toMatch(/[,،、፣]/)
+    }
     // The base Info.plist carries the English texts (the development region is en).
     const info = read('ios/App/App/Info.plist')
     for (const k of USAGE) {
@@ -441,8 +454,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     const gradle = read('android/app/build.gradle')
     expect(gradle).toContain(`namespace = "${APP_ID}"`)
     expect(gradle).toContain(`applicationId "${APP_ID}"`)
-    expect(gradle).toMatch(/versionCode 9\n/)
-    expect(gradle).toContain('versionName "1.3.1"')
+    expect(gradle).toMatch(/versionCode 12\n/)
+    expect(gradle).toContain('versionName "1.4.0"')
     expect(read('android/app/src/main/res/values/strings.xml')).toContain('<string name="app_name">مسلم</string>')
     const manifest = read('android/app/src/main/AndroidManifest.xml')
     const perms = [...manifest.matchAll(/uses-permission android:name="android\.permission\.([A-Z_]+)"/g)].map((m) => m[1]).sort()

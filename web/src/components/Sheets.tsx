@@ -98,6 +98,9 @@ type SettingsProps = Base & {
 // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19 «اسأل», relay/w1/topics/ask-premium.md), in a build with
 // VITE_POLISH_ASK=on only: off, the row below is dead code and its chunk is not in the build.
 const AskSettings = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../v2/polish/ask/AskSettings')) : null
+// «منبّه السحور» and «ضبط التاريخ الهجري» (Ramadan 1.4.0): their own chunks, asked for when the settings open.
+const SuhoorSettings = lazy(() => import('../native/SuhoorSettings'))
+const HijriSettings = lazy(() => import('../v2/daily/HijriAdjust'))
 
 export function SettingsSheet({ open, onClose, settings, update, onClear, onSources, onAbout, onInstall, onLanguage, onReciters, onDownloads, onDemo, onBuild, thumbPage }: SettingsProps) {
   const { t, lang } = useI18n()
@@ -174,6 +177,11 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
       {/* «التنبيهات» (add-on 0072-add18): the prayer alert's sound and the adhkar reminders, in the app only. */}
       {isNative() && <AlertSettings lang={lang} />}
       {isNative() && <FajrAlarmSettings lang={lang} />}
+      {/* «منبّه السحور» and «ضبط التاريخ الهجري» (Ramadan 1.4.0, r140/spec.md §2, §5): read when the settings open. */}
+      <Suspense fallback={null}>
+        {open && isNative() && <SuhoorSettings lang={lang} />}
+        {open && <HijriSettings lang={lang} />}
+      </Suspense>
 
       {/* «أيقونة التطبيق» (add-on 0072-add31 §2): the Home Screen icon, on the iPhone only (it renders nothing elsewhere). */}
       {isNative() && <AppIconSettings lang={lang} />}

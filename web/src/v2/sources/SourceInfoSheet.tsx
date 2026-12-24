@@ -9,6 +9,7 @@ import { fmt } from '../../quran/format'
 import { IconExternalV2 } from '../answer/icons'
 import { V2Sheet } from '../answer/SourceSheets'
 import { GroupIconOf } from './icons'
+import { LatinRuns } from './latin-runs'
 import { dateText, GROUPS, isProper, langName, takeText, text, type Source } from './registry'
 import { SOURCES_UI, type SourcesStrings } from './strings'
 
@@ -86,12 +87,13 @@ export function SourceInfoSheet({ source, onClose, status }: { source: Source | 
   const group = source ? GROUPS.find((g) => g.id === source.group) : undefined
   const rows: [string, ReactNode][] = []
   if (source) {
-    const prop = (v: Source['prepared']) => (isProper(v) ? <bdi dir="ltr">{text(v, lang)}</bdi> : text(v, lang))
+    // a Latin name inside an Arabic-script line in its own isolate (latin-runs.tsx; CLAUDE.md §8)
+    const prop = (v: Source['prepared']) => (isProper(v) ? <bdi dir="ltr">{text(v, lang)}</bdi> : <LatinRuns text={text(v, lang)} />)
     if (source.versionFrom === 'meanings' && status?.meaning) {
       rows.push([s.rowPrepared, <LangValue key="p" tpl={s.langValue} code={content} value={<bdi dir="auto">{status.meaning.translator}</bdi>} lang={lang} />])
     } else if (source.prepared) rows.push([s.rowPrepared, prop(source.prepared)])
     if (source.published) rows.push([s.rowPublished, prop(source.published)])
-    rows.push([s.rowTake, takeText(source, lang)])
+    rows.push([s.rowTake, <LatinRuns key="take" text={takeText(source, lang)} />])
     if (source.via)
       rows.push([
         s.rowVia,
@@ -109,7 +111,7 @@ export function SourceInfoSheet({ source, onClose, status }: { source: Source | 
     const version = versionOf(source, lang, s, status)
     if (version) rows.push([s.rowVersion, version])
     if (source.fetched?.length) rows.push([s.rowFetched, source.fetched.map((d) => dateText(d, lang)).join(' · ')])
-    else if (source.fetchedNote) rows.push([s.rowFetched, text(source.fetchedNote, lang)])
+    else if (source.fetchedNote) rows.push([s.rowFetched, <LatinRuns key="note" text={text(source.fetchedNote, lang)} />])
     if (source.check && status?.checked_at) rows.push([s.rowChecked, dateText(status.checked_at, lang)])
     if (source.licence)
       rows.push([
@@ -127,7 +129,7 @@ export function SourceInfoSheet({ source, onClose, status }: { source: Source | 
       rows.push([
         source.termsLabel === 'licence' ? s.rowLicence : s.rowTerms,
         <>
-          {text(source.terms, lang)}
+          <LatinRuns text={text(source.terms, lang)} />
           {source.termsUrl && (
             <OutLink className="sr-inline-link" href={source.termsUrl}>
               {source.termsLabel === 'licence' ? s.licenceLink : s.termsLink}

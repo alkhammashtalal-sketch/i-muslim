@@ -14,6 +14,7 @@ enum MoreKind {
     static let wird = "MuslimWird"
     static let khatma = "MuslimKhatma"
     static let fasting = "MuslimFasting"
+    static let iftar = "MuslimIftar"
     static let shareAjr = "MuslimShareAjr"
     static let links = "MuslimLinks"
 }
@@ -33,6 +34,7 @@ enum MoreGallery {
             "wird": ["وِردي اليوم", "حفظك ومراجعتك اليوم، وتقدّم خطتك."],
             "khatma": ["ختمتي", "ورد الختمة اليوم، وكم مضى منها."],
             "fasting": ["أيام الصيام", "الأيام القادمة في تقويم الصيام، بحكم كل يوم."],
+            "iftar": ["الإفطار", "العدّ إلى الإفطار في أيام الصيام."],
             "shareAjr": ["شاركهم الأجر", "شارك تطبيق مسلم ومحتواه مع من تحب."],
             "links": ["اختصارات", "القبلة، ودروس الصلاة والوضوء، والقرآن، واسأل، بلمسة."],
         ],
@@ -42,6 +44,7 @@ enum MoreGallery {
             "wird": ["My portion today", "Today’s memorisation and review, and how far your plan has come."],
             "khatma": ["My khatma", "Today’s reading portion of your khatma, and how much is done."],
             "fasting": ["Fasting days", "The coming days of the fasting calendar, with what each one is."],
+            "iftar": ["Iftar", "The countdown to iftar on fasting days."],
             "shareAjr": ["Share the reward", "Share the Muslim app and what it holds with those you love."],
             "links": ["Shortcuts", "The qibla, the prayer and ablution lessons, the Quran and Ask, in one tap."],
         ],
@@ -87,7 +90,7 @@ struct Looked<Content: View>: View {
 
 // MARK: - Timelines
 
-enum MoreSchedule { case day, qudsi, daily }
+enum MoreSchedule { case day, qudsi, daily, fasting }
 
 struct MoreProvider: TimelineProvider {
     let schedule: MoreSchedule
@@ -118,7 +121,8 @@ struct MoreProvider: TimelineProvider {
     }
 
     /// When the widget changes on its own. «اليوم»: every half hour for six hours (the forecast's hours), each prayer,
-    /// each light of the sky and each day's start; the qudsi: each Riyadh day; the others: each day's start.
+    /// each light of the sky and each day's start; the qudsi: each Riyadh day; the fasting days: each day's start, and the
+    /// Fajr and Maghrib of a fasting day (the count to iftar starts and ends); the others: each day's start.
     static func dates(_ schedule: MoreSchedule, data: WidgetData?, now: Date) -> [Date] {
         var out: [Double] = [now.ms]
         guard let data = data else { return [now] }
@@ -135,11 +139,12 @@ struct MoreProvider: TimelineProvider {
             }
         case .qudsi:
             for q in data.more?.qudsiDays ?? [] where q.start > t0 { out.append(q.start) }
-        case .daily:
+        case .daily, .fasting:
             for day in data.days where day.start > t0 {
                 out.append(day.start)
                 if out.count > 3 { break }
             }
+            if schedule == .fasting { out += IftarPlan.moments(data.more?.iftar, now: t0) }
         }
         return Array(Set(out)).sorted().prefix(120).map { Date(ms: $0) }
     }
@@ -311,7 +316,7 @@ struct KhatmaEntryView: View {
 
 struct FastingDaysWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: MoreKind.fasting, provider: MoreProvider(schedule: .daily)) { entry in
+        StaticConfiguration(kind: MoreKind.fasting, provider: MoreProvider(schedule: .fasting)) { entry in
             FastingEntryView(entry: entry).muslimLook(entry)
         }
         .configurationDisplayName(MoreGallery.name("fasting"))
@@ -328,7 +333,53 @@ struct FastingEntryView: View {
     var body: some View {
         ModeReader { FastingDaysView(data: entry.data, date: entry.date, medium: family == .systemMedium) }
             .muslimBackground(MW.paperBase)
-            .muslimURL("imuslim://today/calendar")
+            .muslimURL(url)
+    }
+
+    /// The Ramadan page while the count runs on one of its days; the calendar as before.
+    private var url: String {
+        if case .counting(let d) = IftarPlan.state(entry.data?.more?.iftar, now: entry.date.ms) { return d.url }
+        return "imuslim://today/calendar"
+    }
+}
+
+/// «الإفطار» on the Lock Screen (Ramadan 1.4.0, r140/spec.md §3): the same count in a rectangle and a circle; on a day with
+/// no fast, the next fasting day.
+@available(iOS 16.0, *)
+struct IftarWidget: Widget {
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: MoreKind.iftar, provider: MoreProvider(schedule: .fasting)) { entry in
+            IftarEntryView(entry: entry).muslimLook(entry)
+        }
+        .configurationDisplayName(MoreGallery.name("iftar"))
+        .description(MoreGallery.desc("iftar"))
+        .supportedFamilies([.accessoryRectangular, .accessoryCircular])
+        .muslimNoMargins()
+    }
+}
+
+@available(iOS 16.0, *)
+struct IftarEntryView: View {
+    var entry: MuslimEntry
+    @Environment(\.widgetFamily) private var family
+
+    var body: some View {
+        content.muslimURL(url)
+    }
+
+    private var url: String {
+        switch IftarPlan.state(entry.data?.more?.iftar, now: entry.date.ms) {
+        case .counting(let d), .next(let d): return d.url
+        case .none: return "imuslim://today/calendar"
+        }
+    }
+
+    @ViewBuilder private var content: some View {
+        if family == .accessoryCircular {
+            IftarCircularView(data: entry.data, date: entry.date).lockCircleBackground()
+        } else {
+            IftarRectangularView(data: entry.data, date: entry.date).muslimBackground(.clear)
+        }
     }
 }
 
@@ -388,6 +439,7 @@ struct MuslimMoreWidgets: WidgetBundle {
         FastingDaysWidget()
         ShareAjrWidget()
         LinksWidget()
+        if #available(iOS 16.0, *) { IftarWidget() }    // the Lock Screen's «الإفطار» (Ramadan 1.4.0)
         // «مسار الشمس» follows in each bundle (Widgets.swift): on iOS 17+ with its looks (SunPathLook.swift)
     }
 }

@@ -11,6 +11,7 @@ import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 import { loadPack } from './i18n/pack-load'
 import { isNative } from './native/platform'
+import { watchKeyboardViewport } from './components/keyboard-viewport'
 import { initialLang, initialWorld } from './settings'
 import { activateWorld } from './anylang/overlay'
 import { loadReadyUi, readyUi } from './anylang/ready-ui'
@@ -28,6 +29,10 @@ import './styles/larger-text.css'
 // No service worker in the iOS/Android app (reply 0033 §ب2): the native build has none (vite.config.ts), and any
 // registration the web view might hold is removed.
 if (isNative()) void navigator.serviceWorker?.getRegistrations().then((rs) => rs.forEach((r) => void r.unregister()), () => {})
+
+// The status area keeps the page's own paper or sky while the keyboard is up (CLAUDE.md §8 «حتى لا يتكرر» 4;
+// components/keyboard-viewport.ts): the column follows the visual viewport, the document is never lifted under the clock.
+watchKeyboardViewport()
 
 const start = () =>
   createRoot(document.getElementById('root')!).render(

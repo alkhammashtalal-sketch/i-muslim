@@ -29,6 +29,13 @@ export const Chevron = ({ back }: { back?: boolean }) => (
   </svg>
 )
 
+/** The share glyph: a tray with an arrow leaving it (the month table's image goes to the phone's share sheet). */
+const ShareIcon = () => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+    <path d="M12 15V4M8 8l4-4 4 4M5 13v6h14v-6" />
+  </svg>
+)
+
 export default function MonthPremium({ v }: { v: MonthView }) {
   const { lang } = useI18n()
   const M = MONTH[lang]
@@ -56,6 +63,13 @@ export default function MonthPremium({ v }: { v: MonthView }) {
   return (
     <PremiumPage title={v.title} testId="month-premium">
       <div ref={ink} className="tp" data-testid="tp-root">
+        {v.share && (
+          <div className="tp-mnav-tools">
+            <button type="button" className="tp-arrow tp-share" onClick={v.share} aria-label={M.share} title={M.share} data-testid="month-share">
+              <ShareIcon />
+            </button>
+          </div>
+        )}
         <div className="tp-mnav" data-testid="month-head">
           {/* the previous month at the start side: the chevron points back, the way the reading came */}
           <button type="button" className="tp-arrow" onClick={() => v.setShift(v.shift - 1)} aria-label={M.prev} data-testid="month-prev">
@@ -134,11 +148,6 @@ export default function MonthPremium({ v }: { v: MonthView }) {
           </section>
         )}
         {v.rows && <p className="tp-rnote">{R.tableNote}</p>}
-        {v.share && (
-          <button type="button" className="tp-btn" onClick={v.share} data-testid="month-share" style={{ alignSelf: 'center', marginBottom: 12 }}>
-            {M.share}
-          </button>
-        )}
         <Privacy>{s.privacyTimes}</Privacy>
       </div>
       {v.sheets}

@@ -2,7 +2,9 @@
 // lattice, a cream cartouche whose width comes from the measured title (never a fixed width), and the marginal
 // palmette at the band's end. The text-in-frame rule (§5): the title shrinks to 85 % at most, then wraps, and the
 // cartouche grows with it; never clipped.
-import { useId, useLayoutEffect, useRef, useState } from 'react'
+import { useCallback, useId, useLayoutEffect, useRef, useState } from 'react'
+import { useInk } from '../../use-ink'
+import { BAND_INK } from '../../ink-frames-rules8'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
 import { FIT_MIN, laidOut, watchFit } from './fit'
@@ -19,7 +21,16 @@ export function cartoucheWidth(titleW: number) {
 
 export function TitleBand({ title, id, testId }: { title: string; id?: string; testId?: string }) {
   const uid = useId().replace(/:/g, '')
-  const h = useRef<HTMLHeadingElement>(null)
+  const h = useRef<HTMLHeadingElement | null>(null)
+  // the title centred in its cartouche by its ink (CLAUDE.md §8; ink-frames-rules8.ts): the band's own box watched
+  const ink = useInk(true, BAND_INK)
+  const hRef = useCallback(
+    (el: HTMLHeadingElement | null) => {
+      h.current = el
+      ink(el)
+    },
+    [ink],
+  )
   const [geo, setGeo] = useState({ cw: MIN_W, hh: 50, fit: 1, wrap: false, W: 430 })
   useLayoutEffect(() => {
     const el = h.current
@@ -76,7 +87,7 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
           <polygon points={starPts(W - 14, hh / 2 + 0.8, 3.1)} fill={G2} />
         </g>
       </svg>
-      <h2 ref={h} id={id} className={`mh-band-h${geo.wrap ? ' is-wrap' : ''}`} style={{ ['--fit' as string]: geo.fit, ['--cw' as string]: `${cw}px` }}>
+      <h2 ref={hRef} id={id} className={`mh-band-h${geo.wrap ? ' is-wrap' : ''}`} style={{ ['--fit' as string]: geo.fit, ['--cw' as string]: `${cw}px` }}>
         <span>{title}</span>
       </h2>
     </div>

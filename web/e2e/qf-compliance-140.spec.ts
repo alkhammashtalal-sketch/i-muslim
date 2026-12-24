@@ -9,7 +9,8 @@ import { routeCdn } from './helpers/packages'
 // `vite build --mode native` with VITE_API_BASE on localhost) with /api mocked: QF is never asked, and no QF content is
 // used. The page-1 words are MOCK data as in qf-0072-add71.spec.ts: the Complex's own words of al-Fatiha with page 1's
 // glyph codes in the font's order. The 1422 print's fonts come from web/public/qcf (helpers/packages.ts).
-//   cd web && BASE_URL=http://localhost:5241 npx playwright test e2e/qf-compliance-140.spec.ts --project=mobile
+//   cd web && npm run build && npx vite preview --port 5241 --strictPort &
+//   BASE_URL=http://localhost:5241 npx playwright test e2e/qf-compliance-140.spec.ts --project=mobile
 // «A later visit with no way to QF's content» is a reload with every /api/qf request and QF's CDN failing; our own
 // routes (the Complex's text) still answer, since a browser has no offline copy of the suras (that is the native app's).
 // A built app with no service worker cannot reload under context.setOffline.
@@ -130,7 +131,7 @@ test.describe('a downloaded 1422 print', () => {
 
 test('the «mushaf-pages» copies an earlier build kept are deleted at start; the downloads\' store stays', async ({ page }) => {
   // No fonts and no Quran data: every /api answer is a 404 of ours, QF's extras off.
-  await page.route(/\/api\//, (r) =>
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) =>
     new URL(r.request().url()).pathname === '/api/qf/extras' ? r.fulfill({ json: { reciters: false, pages: false, sync: false } }) : r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }),
   )
   await page.goto('/quran?lang=ar')

@@ -76,7 +76,7 @@ describe('the wird, the khatma and the fasting days (add246 §2.3)', () => {
       const d = new Date(Date.UTC(2026, 10, 23 + k))
       return { date: d.toISOString().slice(0, 10), start: d.getTime() }
     })
-    const f = more.fastingDays(days, 0, 'en')
+    const f = more.fastingDays(days, 0, 'en', null)
     // 23 November 2026 is a Monday
     expect(f[0].date).toBe('2026-11-23')
     expect(f.every((x) => x.name && x.status)).toBe(true)

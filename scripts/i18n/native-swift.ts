@@ -44,6 +44,7 @@ export async function swiftTables() {
     if (p) registerPack(c, p)
   }
   const { WIDGET_STRINGS } = await import('../../web/src/native/widget-strings')
+  const { IFTAR_WIDGET } = await import('../../web/src/native/widget-iftar')
   const { mawaqifButtons } = await import('../../web/src/native/widget-data')
   const codes = LANG_REGISTRY.map((l) => l.code)
   const controls = codes.map((l) => {
@@ -91,11 +92,12 @@ export async function swiftTables() {
     `    static let openApp: [String: String] = [`,
     ...codes.map((l) => `        ${q(l)}: ${q(WIDGET_STRINGS[l as keyof typeof WIDGET_STRINGS].openApp)},`),
     `    ]`,
-    `    /// The complications' names in the face's editor: «الصلاة القادمة» with its description, and «التاريخ».`,
+    `    /// The complications' names in the face's editor: «الصلاة القادمة» with its description, «التاريخ», and «الإفطار» with its own.`,
     `    static let names: [String: [String]] = [`,
     ...codes.map((l) => {
       const n = WIDGET_STRINGS[l as keyof typeof WIDGET_STRINGS].names
-      return `        ${q(l)}: [${q(n.next.name)}, ${q(n.next.desc)}, ${q(n.date.name)}],`
+      const i = IFTAR_WIDGET[l as keyof typeof IFTAR_WIDGET]
+      return `        ${q(l)}: [${q(n.next.name)}, ${q(n.next.desc)}, ${q(n.date.name)}, ${q(i.name)}, ${q(i.desc)}],`
     }),
     `    ]`,
     `    ${END}`,

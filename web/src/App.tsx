@@ -54,6 +54,8 @@ import { fitBar } from './v2/nav/bar-fit'
 import { watchBleed } from './components/bleed'
 import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 import { WORD_MEANINGS_SOURCE } from './v2/daily/flags'
+import { useInk } from './v2/use-ink'
+import { BAR_INK } from './v2/ink-frames-rules8'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
 // Everything not on the welcome or the first screen of «يومك» is loaded when first opened (add-on 0072-add160 §ب12;
@@ -535,9 +537,13 @@ export default function App() {
       setReportQuotes([q])
       setSheet('report')
     }
+    // Android's back button on an answer (native/android/back.ts ANSWER_BACK): cleared, as «سؤال جديد»
+    const answerBack = () => setTurns([])
+    window.addEventListener('muslim:answer-back', answerBack)
     window.addEventListener('muslim:ask-draft', ask)
     window.addEventListener('muslim:report', report)
     return () => {
+      window.removeEventListener('muslim:answer-back', answerBack)
       window.removeEventListener('muslim:ask-draft', ask)
       window.removeEventListener('muslim:report', report)
     }
@@ -585,6 +591,8 @@ export default function App() {
     setSheet(null)
     openToday('/language')
   }, [])
+  // the bar's language button centred by its ink (CLAUDE.md §8; ink-frames-rules8.ts): its header watched
+  const barInk = useInk(true, BAR_INK)
 
   const suggestionChips = (
     <div className="suggestions">
@@ -712,7 +720,7 @@ export default function App() {
   return (
     <I18nContext.Provider value={i18n}>
       {/* While the welcome is up (a modal over everything), the page behind it takes no focus nor touch (0055 ب). */}
-      <div className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang) || journey}>
+      <div className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang) || journey} data-answer={turns.length > 0 || undefined}>
         <aside className="aside" aria-hidden="true">
           <p className="aside-name wordmark" lang="ar">
             مسلم
@@ -743,13 +751,13 @@ export default function App() {
             )}
             {/* The language button between «مسلم» and the settings (reply 0045 ب, Talal: «شيله من تحت وحطه فوق»): the
                 globe and the content language by its own name; it opens the same picker as the settings' «اللغة» row. */}
-            <button type="button" className="v2-lang-pill" onClick={openLang} aria-label={`${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`}>
+            <button type="button" className="v2-lang-pill" ref={barInk} onClick={openLang} aria-label={`${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`}>
               <IcGlobeSmall />
               {world ? <bdi lang={layout?.tag ?? world}>{worldLang(world)?.native ?? world}</bdi> : <bdi lang={content}>{shortNativeName(content)}</bdi>}
             </button>
             <div className="v2-actions">
               {view === 'chat' && !inLibrary && !inVerify && turns.length > 0 && (
-                <button type="button" className="v2-icon-btn" onClick={() => setTurns([])} aria-label={t.newChat}>
+                <button type="button" className="v2-icon-btn" onClick={() => setTurns([])} aria-label={t.newChat} data-testid="new-chat">
                   <IconPen />
                 </button>
               )}

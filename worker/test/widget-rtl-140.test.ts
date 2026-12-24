@@ -111,7 +111,7 @@ describe('the sun path widget from the right (widget-rtl-140), SunPath.swift com
     if (!canSwift) return
     fs.copyFileSync(path.join(ROOT, W, 'SunPath.swift'), path.join(dir, 'SunPath.swift'))
     fs.writeFileSync(path.join(dir, 'main.swift'), MAIN)
-    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift')], { stdio: 'pipe' })
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift'), path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift')], { stdio: 'pipe' })
   }, 240_000)
   const run = (args: string[], input?: string) => execFileSync(bin, args, { encoding: 'utf8', input }).trim().split('\n')
 

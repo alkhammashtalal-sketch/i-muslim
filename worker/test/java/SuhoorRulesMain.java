@@ -63,6 +63,36 @@ public class SuhoorRulesMain {
                  .append(",\"ringFive\":").append(SuhoorRules.ringUntil(BASE - 45 * MIN, BASE) == BASE - 40 * MIN);
                 break;
             }
+            case "held": {
+                // No «Alarms & reminders»: the system delivers an alarm anywhere from its time to three quarters of the time
+                // it was set ahead, an hour at the most. From 20:00, for every choice of minutes, delivered at once, in the
+                // middle, at the end, or anywhere (seeded): how late it rings, and how many wakes its last hour takes.
+                java.util.Random rnd = new java.util.Random(1448);
+                long late = 0, once = 0;
+                int wakes = 0, past = 0, runs = 0, backwards = 0;
+                for (long m : new long[] {15, 30, 45, 60, 90})
+                    for (int k = 0; k < 400; k++) {
+                        long at = BASE - m * MIN, now = BASE - 9 * 60 * MIN, set = now;
+                        double part = k == 0 ? 0 : k == 1 ? 0.5 : k == 2 ? 1 : -1;
+                        int n = 0;
+                        for (long t; (t = SuhoorRules.nearAt(now, at)) > 0; set = now) {
+                            if (t <= now) backwards++;
+                            now = t + (long) ((part < 0 ? rnd.nextDouble() : part) * Math.min(0.75 * (t - now), 60 * MIN));
+                            if (now > at - SuhoorRules.LEAD_MS) backwards++;
+                            n++;
+                        }
+                        long rung = at + (long) ((part < 0 ? rnd.nextDouble() : part) * Math.min(0.75 * (at - set), 60 * MIN));
+                        late = Math.max(late, rung - at);
+                        wakes = Math.max(wakes, n);
+                        if (rung >= BASE) past++;
+                        runs++;
+                        // the same alarm set once in the evening
+                        once = Math.max(once, (long) Math.min(0.75 * (at - (BASE - 9 * 60 * MIN)), 60 * MIN));
+                    }
+                o.append("\"runs\":").append(runs).append(",\"lateSec\":").append(late / 1000).append(",\"wakes\":").append(wakes)
+                 .append(",\"past\":").append(past).append(",\"backwards\":").append(backwards).append(",\"onceMin\":").append(once / MIN);
+                break;
+            }
             case "codes": {
                 Map<Integer, String> seen = new HashMap<>();
                 int clash = 0;

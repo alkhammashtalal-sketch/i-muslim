@@ -77,7 +77,7 @@ describe('«مسار الشمس»’s timeline (add279 §1-ب), SunPath.swift co
     fs.mkdirSync(path.join(dir, 'src'))
     fs.copyFileSync(path.join(ROOT, W, 'SunPath.swift'), path.join(dir, 'src/SunPath.swift'))
     fs.writeFileSync(path.join(dir, 'src/main.swift'), MAIN)
-    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'src/main.swift'), path.join(dir, 'src/SunPath.swift')], { stdio: 'pipe' })
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'src/main.swift'), path.join(dir, 'src/SunPath.swift'), path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift')], { stdio: 'pipe' })
   }, 240_000)
 
   /** The next of the five after a moment, over all the days (as WidgetData.nextPrayer). */

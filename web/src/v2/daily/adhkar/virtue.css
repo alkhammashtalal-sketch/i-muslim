@@ -13,6 +13,14 @@
   padding: 10px 14px 6px;
   border-inline-start: 3px solid var(--gold);
   border-radius: 4px;
+  /* at the phone's largest text on the smallest screens a long word (Tamil, German) is wider than its line: it goes on to
+     the next one, never past the frame (200 %, 24 December 2026) */
+  overflow-wrap: break-word;
+}
+/* and the «machine translation» mark there: whole on one line wherever it fits, as before, and on two where it does not */
+.tool-src-tr .m2-mark {
+  max-width: calc(100% - 6px);
+  white-space: normal;
 }
 .dhikr-virtue .lbl {
   margin: 0 0 4px;

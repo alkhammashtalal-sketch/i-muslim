@@ -161,13 +161,20 @@ export function loadServerHijri(): Promise<ServerHijri> {
   const now = Date.now()
   if (globalOffset && now >= globalOffset.at && now - globalOffset.at < GLOBAL_OFFSET_TTL_MS) return globalOffset.read
   const read = fetch(hijriHref(), { signal: afterMs(GLOBAL_OFFSET_TIMEOUT_MS) })
-    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-    .then((j: { offset?: unknown; occasions?: unknown }): ServerHijri => {
+    .then(async (r) => {
+      if (!r.ok) throw new Error(String(r.status))
+      // with no network the app's offline layer answers (native/offline.ts), status 200, and says when it was read
+      const from = r.headers?.get('x-read-at') ?? null
+      return { j: (await r.json()) as { offset?: unknown; occasions?: unknown }, from: from === null ? null : Number(from) || 0 }
+    })
+    .then(({ j, from }): ServerHijri => {
       const n = Number(j?.offset)
       if (!Number.isInteger(n)) return lastServerHijri()
+      const last = lastServerHijri()
+      if (from !== null && last.at !== null && from < last.at) return last
       const v = Math.max(-2, Math.min(2, n))
       const occasions = parseOccasionConfig(j?.occasions)
-      const at = Date.now()
+      const at = from === null ? Date.now() : from || null
       set(GLOBAL_OFFSET_KEY, v)
       set(SERVER_HIJRI_KEY, { at, occasions })
       return { offset: v, occasions, at }

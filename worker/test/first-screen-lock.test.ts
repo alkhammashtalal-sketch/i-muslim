@@ -27,6 +27,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
   'welcome-premium-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; recommendation: string; steps: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; where: string; rendered: string; kept: string }
   'talal-1216'?: { approval: string; approvedBy: string; confirmed: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; diff: Record<string, Record<string, number>>; rendered: string; kept: string }
+  'rules8-1224'?: { approval: string; approvedBy: string; notApproved: string; note: string; date: string; rule: { date: string; where: string; words: string }; reason: string; from: string; files: Record<string, string>; moved: Record<string, Record<string, { x: number; y: number }>>; diff: Record<string, { changed: number; outside: number; total: number }>; rendered: string; kept: string }
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
@@ -306,5 +307,26 @@ describe('the first screens are locked to their approved references', () => {
     for (const f of ['today-16promax-mobile-darwin.png', 'today-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['home-1.3']!.files[f])
     for (const f of ['today-cards-16promax-mobile-darwin.png', 'today-cards-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK.add254!.files[f])
     for (const f of ['welcome-16promax-mobile-darwin.png', 'welcome-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['welcome-cloud-140']!.files[f])
+  })
+
+  // Item rules8-1224: two frames of the default look's first screen moved to their middle by their ink («العربية», the
+  // «الصلاة القادمة» title), under Talal's standing rule of 3 December 09:43 (CLAUDE.md §8 «التوسيط البصري»). The line says
+  // what was approved, the rule, and what was not, the image; no reference is taken again, and the move is within the
+  // lock's own tolerance (1 %).
+  it('the first screen’s two frames centred by their ink (rules8-1224): under the standing rule, the image not claimed as approved, no reference changed', () => {
+    const a = LOCK['rules8-1224']!
+    expect(a.rule.date).toMatch(/^2026-12-03T09:43/)
+    expect(a.rule.where).toMatch(/^CLAUDE\.md §8/)
+    expect(a.rule.words).toMatch(/ما يكون نازل بزيادة/)
+    expect(a.approvedBy).toBe('Talal (the standing rule, not this image)')
+    expect(a.notApproved).toMatch(/^Talal has not approved this image/)
+    expect(a.files).toEqual({})
+    for (const size of ['16promax', 'se']) {
+      expect(Object.keys(a.moved[size]), size).toContain('العربية')
+      for (const [k, m] of Object.entries(a.moved[size])) expect(Math.max(Math.abs(m.x), Math.abs(m.y)), `${size} ${k}`).toBeLessThanOrEqual(5)
+      expect(a.diff[size].outside, size).toBe(0)
+      expect(a.diff[size].changed / a.diff[size].total, size).toBeLessThan(0.01)
+    }
+    for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['talal-1216']!.files[f])
   })
 })

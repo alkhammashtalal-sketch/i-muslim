@@ -23,7 +23,8 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNod
 import type { Lang } from '../../../../../shared/api'
 import { declination, qiblaBearing, turnBy, weakCalibration } from '../../../daily/qibla'
 import { locate } from '../../../daily/location'
-import { langMeta, numberLocale, useI18n } from '../../../i18n'
+import { langMeta, useI18n } from '../../../i18n'
+import { unitText } from '../../../i18n/units'
 import { tapLight } from '../../../native/haptics'
 import { platform } from '../../../native/platform'
 import { Compass } from '../../daily/Qibla'
@@ -110,7 +111,7 @@ const IcSun = () => (
 )
 
 /** «٧٩٠ كم» in the language's digits and unit. */
-const kmText = (km: number, lang: Lang) => new Intl.NumberFormat(numberLocale(lang), { style: 'unit', unit: 'kilometer', unitDisplay: 'short', maximumFractionDigits: 0, useGrouping: true }).format(km)
+const kmText = (km: number, lang: Lang) => unitText(km, 'kilometer', lang, 'short', { maximumFractionDigits: 0, useGrouping: true })
 
 /** «الجمعة ٢٨ مايو ٢٠٢٧» and «١٢:١٨ م», to the nearest minute, in a time zone. */
 function momentText(at: number, lang: Lang, tz: string) {

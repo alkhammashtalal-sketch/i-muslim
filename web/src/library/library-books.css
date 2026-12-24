@@ -56,7 +56,9 @@
   margin-top: 8px;
   display: flex;
   flex-wrap: wrap;
-  gap: 4px 8px;
+  /* two links' letters at least 8 pt apart when they wrap (16 Dec §7.3; item rules8-1224): 6 px of gap and the line's
+   * own 3 px of leading above and under the words */
+  gap: 6px 8px;
   font-size: 0.875rem;
   line-height: 1.7;
 }
@@ -95,6 +97,11 @@
 .lib-others ul {
   margin: 0;
   padding-inline-start: 18px;
+}
+/* each language's edition on its own line, its link at least 8 pt from the next (16 Dec §7.3; item rules8-1224): they
+ * were 2.8 px apart, the line's leading alone */
+.lib-others li + li {
+  margin-top: 6px;
 }
 .lib-n {
   color: var(--muted);

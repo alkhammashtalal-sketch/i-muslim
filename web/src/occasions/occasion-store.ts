@@ -105,11 +105,11 @@ const subscribe = (f: () => void) => {
   return () => void subs.delete(f)
 }
 export function useOccasions(): readonly OccasionKey[] {
-  return useSyncExternalStore(subscribe, () => shownOccasions())
+  return useSyncExternalStore(subscribe, () => shownOccasions(), () => shownOccasions())
 }
 export const useOccasion = (key: OccasionKey): boolean => useOccasions().includes(key)
 export function useOccasionOffset(): number {
-  return useSyncExternalStore(subscribe, () => occasionOffset())
+  return useSyncExternalStore(subscribe, () => occasionOffset(), () => occasionOffset())
 }
 
 /** For the tests and the fake clock: forget what was shown (a cold launch). */
