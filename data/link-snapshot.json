@@ -1,6 +1,6 @@
 {
  "about": "The app-wide link check (add-on 0072-add157 §2.4; scripts/links/check-links.mjs): each link the app shows, its HTTP status after redirects, the final URL when it moved, and for each quote attached to it (by the first 16 hex digits of the SHA-256 of its folded letters) whether the page holds it. Written by --live --write; read by worker/test/links-157.test.ts.",
- "checked": "2026-12-14",
+ "checked": "2026-12-24",
  "held": {
   "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal in relay/w1/0072-review-queue/disputed-157/links.md. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/nastaleeq-reading, which answers 404.",
   "https://fonts.qurancomplex.gov.sa/ten-readings": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503; read on 1 Nov. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to https://qurancomplex.gov.sa/ten-readings, which answers 404.",
@@ -681,6 +681,13 @@
    "ok": true,
    "quotes": {
     "2378d37a5240cc70": true
+   }
+  },
+  "https://binbaz.org.sa/fatwas/6988/%D9%87%D9%84-%D8%AC%D9%84%D8%B3%D8%A9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AD%D8%A9-%D9%85%D8%B3%D8%AA%D8%AD%D8%A8%D8%A9": {
+   "status": 200,
+   "ok": true,
+   "quotes": {
+    "9fade0ad5bee0998": true
    }
   },
   "https://binbaz.org.sa/fatwas/7225/%D8%A7%D8%B3%D8%AA%D8%AD%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D9%88%D9%8A%D8%AD-%D9%88%D8%AA%D9%84%D8%A7%D9%88%D8%A9-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D9%86-%D9%81%D9%8A-%D8%B1%D9%85%D8%B6%D8%A7%D9%86": {
@@ -2366,6 +2373,16 @@
    "ok": false,
    "blocked": true,
    "error": "the site answers automated clients with 403: opened by hand"
+  },
+  "https://fonts.qurancomplex.gov.sa/fonts/KFGQPC-Hafs-V30.zip": {
+   "status": 404,
+   "ok": false,
+   "final": "https://qurancomplex.gov.sa/fonts/KFGQPC-Hafs-V30.zip"
+  },
+  "https://fonts.qurancomplex.gov.sa/hafs-reading": {
+   "status": 404,
+   "ok": false,
+   "final": "https://qurancomplex.gov.sa/hafs-reading"
   },
   "https://fonts.qurancomplex.gov.sa/nastaleeq-reading": {
    "status": 404,
