@@ -5,7 +5,7 @@
 #   kb      the software keyboard on the iPhone SE: the box wholly over it, nothing of the page under the clock
 #           (scripts/ios-uitest/ask-tabbar-140, twelve cases: three screens, Arabic and English, two text sizes)
 #   shots   screens of the app at a moment, a page and a language: LIST, one shot a line or between «;»:
-#           «<name> <hh:mm> <path> <lang> [day, 2026-12-24]»
+#           «<name> <hh:mm> <path> <lang> [day, 2026-12-24] [points scrolled down]»
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 # cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
@@ -28,6 +28,12 @@ build() {
     for f in ASK CALENDAR EMPTY G1 GOALS LESSONS LIBRARY MOSQUES NEWMUSLIM QIBLA RECITERS SETTINGS TASBIH TIMES; do export "VITE_POLISH_$f=on"; done
   fi
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
+  # a branch from before the test hook's «path» (the store's line of 1.3.5): that one line, in the test hook alone, which
+  # no other build holds (main.tsx, VITE_SKY_TEST)
+  if ! grep -q 't\.path' "$APP/web/src/sky-test.ts"; then
+    perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  { const p = (t as { path?: string }).path; if (p) history.replaceState(null, "", p) }\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
+    grep -q 'path?: string }).path' "$APP/web/src/sky-test.ts" && echo "the test hook's path added to this older line" >> "$RES" || { echo "no path in the test hook" >> "$RES"; return 1; }
+  fi
   # npm run build:native without the steps that read data/ (they skip here) and without the offline copy
   (cd "$APP/web" && npx tsc -b && npx vite build --mode native) > "$OUT/web.log" 2>&1 || { echo "web build failed" >> "$RES"; tail -40 "$OUT/web.log"; return 1; }
   (cd "$APP/web" && npx cap sync ios && git checkout -- ios/App/CapApp-SPM/Package.swift) > "$OUT/cap.log" 2>&1 || { echo "cap sync failed" >> "$RES"; tail -40 "$OUT/cap.log"; return 1; }
@@ -95,11 +101,11 @@ apart() { cmp -l "$1" "$2" 2> /dev/null | awk 'function o(s, i, v) { v = 0; for 
 
 shots() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
-  local name time path lang day try first=1 n=0
-  while read -r name time path lang day; do
+  local name time path lang day down try first=1 n=0
+  while read -r name time path lang day down; do
     [ -n "$name" ] || continue
     sim status_bar "$UDID" override --time "$time" --batteryState charged --batteryLevel 100
-    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path")"
+    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"%s}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "${down:+,\"scroll\":$down}")"
     # the first start is the slow one (the web view's own first run): the app shown once before the first shot
     [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
     sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null; sleep 2
@@ -112,7 +118,7 @@ shots() {
       sleep 5
     done
     sleep 3
-    if sim io "$UDID" screenshot "$OUT/$name.png" > /dev/null 2>&1; then echo "shot $name $time $path $lang ${day:-} (try $try)" >> "$RES"; n=$((n + 1)); else echo "no shot $name" >> "$RES"; fi
+    if sim io "$UDID" screenshot "$OUT/$name.png" > /dev/null 2>&1; then echo "shot $name $time $path $lang ${day:-} ${down:-} (try $try)" >> "$RES"; n=$((n + 1)); else echo "no shot $name" >> "$RES"; fi
   done < <(printf '%s\n' "${LIST:-}" | tr ';' '\n' | sed 's/^ *//')
   [ $n -gt 0 ]
 }
