@@ -3822,8 +3822,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Sasa",
   "times": "Adhkari za wakati",
-  "tabMawaqif": "Adhkari za hali",
-  "tabDuas": "Adhkari na dua",
+  "tabMawaqif": "Adhkari",
+  "tabDuas": "Dua",
   "groupDay": "Siku yako",
   "groupSky": "Safari na anga",
   "groupFasting": "Saumu",

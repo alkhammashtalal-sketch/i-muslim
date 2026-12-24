@@ -3774,8 +3774,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Ҳозир",
   "times": "Вақт зикрлари",
-  "tabMawaqif": "Ҳолатлар зикрлари",
-  "tabDuas": "Зикрлар ва дуолар",
+  "tabMawaqif": "Зикрлар",
+  "tabDuas": "Дуолар",
   "groupDay": "Кунингиз",
   "groupSky": "Сафар ва осмон",
   "groupFasting": "Рўза",

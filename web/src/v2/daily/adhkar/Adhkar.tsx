@@ -52,7 +52,7 @@ export { CATS }
 const AdhkarFocus = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('./focus/AdhkarFocus')) : null
 
 /** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the home of
- *  the time cards, the switch «أذكار المواقف» / «أذكار وأدعية» and the situations by group or the sections, in place of
+ *  the time cards, the switch «أذكار» / «أدعية» and the situations by group or the sections, in place of
  *  the rows of chips; a list opened from it in the same painted frame (polish/mawaqif/AdhkarPremium.tsx). In any other
  *  build both are null, the branches are dead code, and the page is as it was. */
 const PremiumHome = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/AdhkarPremium').then((m) => ({ default: m.AdhkarHome }))) : null
@@ -63,7 +63,7 @@ const PremiumList = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => impo
 const FocusInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('../../../theme/adhkar/FocusInk')) : null
 const HomeInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/AdhkarInk').then((m) => ({ default: m.AdhkarHomeInk }))) : null
 const ListInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/AdhkarInk').then((m) => ({ default: m.ListInk }))) : null
-/** The premium home's second choice in ?part=, «أذكار وأدعية» (its first is the situations', MAWAQIF_TAB). */
+/** The premium home's second choice in ?part=, «أدعية» (its first is the situations', MAWAQIF_TAB). */
 const DUAS_TAB = 'duas'
 
 /** B10: what the address names in the premium design: a list (a time, a section, a category, an old link's) or else the

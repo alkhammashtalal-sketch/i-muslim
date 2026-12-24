@@ -23,7 +23,7 @@ export function groupsOf(list: Situation[]): { key: GroupKey; wide: boolean; ite
   return MQ_GROUPS.map((g) => ({ key: g.key, wide: 'wide' in g && !!g.wide, items: g.ids.map((id) => by.get(id)).filter((s): s is Situation => !!s) })).filter((g) => g.items.length > 0)
 }
 
-/** Item 4: «أذكار وأدعية», HadeethEnc's sections by their current names, in the topic's order. */
+/** Item 4: «أدعية», HadeethEnc's sections by their current names, in the topic's order. */
 export const DUAS_CATS = ['465', '313', '302', '307', '308'] as const
 export type DuasCat = (typeof DUAS_CATS)[number]
 export const isDuasCat = (c: string): c is DuasCat => (DUAS_CATS as readonly string[]).includes(c)

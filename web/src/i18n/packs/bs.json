@@ -3825,8 +3825,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Sada",
   "times": "Zikrovi doba dana",
-  "tabMawaqif": "Zikrovi trenutaka",
-  "tabDuas": "Zikrovi i dove",
+  "tabMawaqif": "Zikrovi",
+  "tabDuas": "Dove",
   "groupDay": "Vaš dan",
   "groupSky": "Putovanje i nebo",
   "groupFasting": "Post",
