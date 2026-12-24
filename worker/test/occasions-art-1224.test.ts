@@ -499,6 +499,21 @@ describe('an Eid’s page and a season’s in the premium design (OccasionPremiu
     expect(own.match(/^import [^\n]*from '([^']+)'/gm)!.filter((l) => /\.(webp|png|jpg|svg)'/.test(l))).toEqual([])
     expect([...own.matchAll(/^import '([^']+)'/gm)].map((m) => m[1])).toEqual(['./times-premium.css'])
   })
+  it('a hadith is read once: its title only where its words are not the text’s own, and in the share’s name for a screen reader', async () => {
+    const { titleInText } = await import('../../web/src/v2/daily/reminders/title-in-text')
+    // the marks, the points, the hamza's seat and the tatweel aside; whole words only
+    expect(titleInText('سطر للقياس وحده', 'قال: «سَطْرٌ لِلقِياسِ، وحـدَه» ثم سكت')).toBe(true)
+    expect(titleInText('إن أول السطر', 'ان اول السطر، ثم بقيته')).toBe(true)
+    expect(titleInText('سطر للقيا', 'سطر للقياس')).toBe(false)
+    expect(titleInText('عنوان آخر', 'سطر للقياس وحده')).toBe(false)
+    expect(titleInText('A line, to measure', 'He said: “A line to measure.” Then no more')).toBe(true)
+    expect([titleInText('', 'x'), titleInText(null, 'x')]).toEqual([false, false])
+    const page = src('v2/daily/reminders/OccasionPage.tsx')
+    expect(page.match(/<HadithTitle /g)).toHaveLength(1)
+    expect(page).toContain('if (tr ? titleInText(tr.title, tr.text) : titleInText(h.title, h.text)) return null')
+    expect(page).toContain('<ShareHadith h={h} title={title} trGrade which />')
+    expect(src('v2/polish/times/OccasionPremium.tsx')).toContain('role="region" aria-label={title}')
+  })
   it('no box in the card: the text’s own frame, ground and padding taken off; nothing cut', () => {
     const css = src('v2/polish/times/times-premium.css')
     expect(css).toMatch(/\.op-card \.tool-text \{\s*padding: 0;\s*border: 0;\s*border-radius: 0;\s*background: none;\s*\}/)

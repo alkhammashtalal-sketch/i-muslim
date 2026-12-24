@@ -21,7 +21,7 @@ export default function OccasionPremium({ id }: { id: OccasionId | EidPage }) {
   const ink = useTpInk()
   return (
     <PremiumPage title={title} testId="occasion-premium">
-      <div ref={ink} className="tp op" data-testid="occasion-page">
+      <div ref={ink} className="tp op" role="region" aria-label={title} data-testid="occasion-page">
         {!eid && <p className="tp-court op-by">{FAST[lang].sighting}</p>}
         {o.hadiths.map((x) => (
           <section key={x.id} className="tp-card op-card">

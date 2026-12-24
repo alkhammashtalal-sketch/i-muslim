@@ -15,6 +15,7 @@ import { FAST } from '../strings-fasting'
 import { TODAY } from '../strings-today'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
 import { ShareHadith } from '../ShareHadith'
+import { titleInText } from './title-in-text'
 import '../tools.css'
 import './reminders.css'
 
@@ -36,10 +37,23 @@ export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: str
   if (h === 'error') return <Failed onRetry={load} />
   return (
     <div className="occ-hadith" data-testid={`occasion-hadith-${id}`}>
-      <HadithTitle h={h} />
+      <OwnTitle h={h} />
       <HadithBlock h={h} trGrade />
-      {/* «شارك كبطاقة» (all-pages-1224 §3): the page's hadith under the occasion's name */}
-      <ShareHadith h={h} title={title} trGrade />
+      {/* «شارك كبطاقة» (all-pages-1224 §3): the page's hadith under the occasion's name; to a screen reader, which hadith */}
+      <ShareHadith h={h} title={title} trGrade which />
+    </div>
+  )
+}
+
+/** The hadith's title, a quiet line, only where its words are not the text's own (title-in-text.ts): the title as it is shown, in
+ *  the reader's language with the translation under the Arabic, or in Arabic. */
+function OwnTitle({ h }: { h: ToolHadith }) {
+  const { lang } = useI18n()
+  const tr = lang !== 'ar' && h.translation?.title ? h.translation : undefined
+  if (tr ? titleInText(tr.title, tr.text) : titleInText(h.title, h.text)) return null
+  return (
+    <div className="occ-title">
+      <HadithTitle h={h} />
     </div>
   )
 }

@@ -966,16 +966,6 @@
 .op-card {
   padding: 18px 18px 8px;
 }
-.op-card .occ-hadith .tool-title {
-  margin: 0 0 6px;
-  font-family: var(--font-text);
-  font-size: 1.1875rem;
-  font-weight: 700;
-  line-height: 1.7;
-  /* no word alone on its last line («له» on a small phone) */
-  text-wrap: pretty;
-  color: var(--tp-lapis);
-}
 .op-card .tool-text {
   padding: 0;
   border: 0;

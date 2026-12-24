@@ -583,13 +583,17 @@ test('an Eid’s page in the premium build: each hadith whole in one card with n
   const text = Array.from({ length: 14 }, (_, i) => `نص للقياس وحده، السطر ${i + 1} من أربعة عشر.`).join(' ')
   for (const [size, lang] of [[PHONES[2], 'ar'], [PHONES[1], 'ar'], [PHONES[2], 'en']] as const) {
     await phone(page, size)
-    await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text, grade: 'صحيح', attribution: 'سطر التخريج', tier: 'sahih', version: null } }))
+    // the first's title is its text's own words, the second's is not
+    await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: r.request().url().includes('65481') ? 'نصّ للقياس وحده السطر 3' : 'عنوان للقياس', text, grade: 'صحيح', attribution: 'سطر التخريج', tier: 'sahih', version: null } }))
     await open(page, 'fitr', `/today/reminder/eidFitr?lang=${lang}`)
     await page.waitForSelector('[data-testid=occasion-page]')
     test.skip(!(await page.locator('[data-testid=occasion-premium]').count()), 'a build without the premium times')
     const cards = page.locator('.op-card')
     await expect(cards).toHaveCount(2)
     await expect(cards.first().locator('.tool-text p')).toHaveText(text)
+    await expect(cards.first().locator('.tool-title')).toHaveCount(0)
+    await expect(cards.nth(1).locator('.occ-title .tool-title')).toHaveText('عنوان للقياس')
+    await expect(cards.first().getByRole('button', { name: /نصّ للقياس وحده السطر 3$/ })).toHaveCount(1)
     const r = await page.evaluate(() => {
       const box = (e: Element) => getComputedStyle(e)
       return {
