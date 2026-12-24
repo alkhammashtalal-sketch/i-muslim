@@ -347,6 +347,8 @@
   font-family: var(--mh-amiri);
   font-weight: 700;
   font-size: 30px;
+  /* the year's digits each by its own width: in Amiri's columns the air in «١٤٤٨» was 10, 8 and 5.5 */
+  font-variant-numeric: proportional-nums;
 }
 .mh-gdate {
   font: 400 14.5px var(--mh-plex);
