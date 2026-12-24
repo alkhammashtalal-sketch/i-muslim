@@ -292,7 +292,16 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
   it('an ayah of a step: our data’s text alone until the Complex’s file comes; then its words in its Hafs font, and our data’s text for a reader', async () => {
     const { HafsAyah } = await import('../../web/src/theme/newmuslim/HafsAyah')
     const a = AYAT['quran:47:19' as keyof typeof AYAT]
-    expect(render('ar', h(HafsAyah, { sura: 47, aya: 19, text: a.text }))).toBe(`<p class="ma ma-text" data-face="text" data-ayah="quran:47:19">${a.text}</p>`)
+    const until = render('ar', h(HafsAyah, { sura: 47, aya: 19, text: a.text }))
+    expect(until.replace(/<\/?span[^>]*>/g, '')).toBe(`<p class="ma ma-text" data-face="text" data-ayah="quran:47:19">${a.text}</p>`)
+    // a pause mark, written apart from its word in our data, never begins a line: in every ayah of the steps
+    for (const id of Object.keys(AYAT)) {
+      const x = AYAT[id as keyof typeof AYAT]
+      const html = render('ar', h(HafsAyah, { sura: x.sura, aya: x.aya, text: x.text }))
+      const marks = x.text.match(/ [\u06D6-\u06DC]+(?=\s|$)/g)?.length ?? 0
+      expect(html.match(/<span class="ni-one">\S+ [\u06D6-\u06DC]+<\/span>/g)?.length ?? 0, id).toBe(marks)
+      expect(decode(html.replace(/<[^>]+>/g, '')), id).toBe(x.text)
+    }
     const src = read('web/src/theme/newmuslim/HafsAyah.tsx')
     expect(src).toContain('<span aria-hidden="true">{complexText(own)}</span>')
     expect(src).toContain('<span className="sr-only">{text}</span>')

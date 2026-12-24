@@ -464,6 +464,10 @@
   line-height: 2.1;
   color: var(--text);
 }
+/* a word of the ayah with the pause mark after it (HafsAyah.tsx) */
+.ni-one {
+  white-space: nowrap;
+}
 .ni-hadith {
   margin: 0;
   font-family: var(--font-text);
