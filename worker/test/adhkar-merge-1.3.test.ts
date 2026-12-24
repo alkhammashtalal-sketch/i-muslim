@@ -16,6 +16,7 @@ import { HAS_HADITH, hadithLinesOf } from './hadith-data'
 import { planAlerts, type PlanInput } from '../../web/src/native/bells'
 import { anyOccasionOn, atHourIn, OCCASION_DEFAULTS, OCCASION_HOUR, OCCASION_IDS, occasionHadithIds, occasionOnEvening, OCCASIONS, readOccasions, type OccasionId } from '../../web/src/native/occasions'
 import { OCCASION_TEXT } from '../../web/src/native/occasion-strings'
+import { eidsOf } from '../../web/src/occasions/eid-rule'
 import { mawaqifTabPath } from '../../web/src/v2/daily/mawaqif/mawaqif-tab'
 import { parseRoute } from '../../web/src/quran/route'
 import { toolHadithIds } from '../../web/scripts/native-offline-gen'
@@ -81,7 +82,8 @@ const EVENINGS: [OccasionId, string, string][] = [
   ['ashura', '2026-06-24', '10 Muharram 1448 on 25 June 2026'],
   ['ramadan', '2027-02-07', '1 Ramadan 1448 on 8 February 2027'],
   ['lastTen', '2027-02-27', '21 Ramadan 1448 on 28 February 2027'],
-  ['shawwal', '2027-03-09', '2 Shawwal 1448 on 10 March 2027'],
+  // not announced (24 Dec 2026): an evening later than 2 Shawwal's, since the Eid itself may be the day after its computed one
+  ['shawwal', '2027-03-10', '3 Shawwal 1448 on 11 March 2027'],
   ['dhulHijjah', '2027-05-06', '1 Dhul-Hijjah 1448 on 7 May 2027'],
   ['arafah', '2027-05-14', '9 Dhul-Hijjah 1448 on 15 May 2027'],
   // 1449
@@ -89,7 +91,7 @@ const EVENINGS: [OccasionId, string, string][] = [
   ['ashura', '2027-06-14', '10 Muharram 1449 on 15 June 2027'],
   ['ramadan', '2028-01-27', '1 Ramadan 1449 on 28 January 2028'],
   ['lastTen', '2028-02-16', '21 Ramadan 1449 on 17 February 2028'],
-  ['shawwal', '2028-02-26', '2 Shawwal 1449 on 27 February 2028'],
+  ['shawwal', '2028-02-27', '3 Shawwal 1449 on 28 February 2028'],
   ['dhulHijjah', '2028-04-25', '1 Dhul-Hijjah 1449 on 26 April 2028'],
   ['arafah', '2028-05-03', '9 Dhul-Hijjah 1449 on 4 May 2028'],
 ]
@@ -100,6 +102,14 @@ describe('2. the dates: the evening before, by the calendar and its offset, at t
     for (let t = Date.UTC(2026, 5, 1); t < Date.UTC(2028, 4, 31); t += 86_400_000) {
       const d = new Date(t).toISOString().slice(0, 10)
       expect(occasionOnEvening(ymd(d), 0)?.id ?? null, d).toBe(want.get(d) ?? null)
+    }
+  })
+
+  it('the Eid announced by the server: the six of Shawwal are called to on its own evening, for the day after it, and never sooner', () => {
+    for (const eid of ['2027-03-08', '2027-03-09', '2027-03-10']) {
+      const eids = eidsOf({ offset: 0, occasions: { eidFitr: { on: true, date: eid } } as never }, ['Asia/Riyadh'])
+      const said = [6, 7, 8, 9, 10, 11, 12].map((d) => `2027-03-${String(d).padStart(2, '0')}`).filter((d) => occasionOnEvening(ymd(d), 0, eids)?.id === 'shawwal')
+      expect(said, eid).toEqual([eid])
     }
   })
 
