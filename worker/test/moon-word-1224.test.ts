@@ -218,7 +218,7 @@ describe('5. the ten places that name an Eid or end Ramadan', () => {
       ['v2/polish/calendar/CalendarPremium.tsx', /fastDayLocal\(tomorrow, offset, eids, today\)[\s\S]*upcoming\(today, offset, eids\)[\s\S]*word=\{dayWord\(civilOf\(sheetDay\.date\), offset, eids, civilOf\(today\)\)\}/],
       ['v2/polish/calendar/MyCalendar.tsx', /!word\?\.noFast && !word\?\.unsure[\s\S]*canIntend\(date, today, fast, inRamadan, word\)/],
       ['native/widget-data.ts', /const eids = knownEids\(server, place\?\.timeZone\)[\s\S]*occasionOf\(lang, noon, hijriOffset, eids\)[\s\S]*cardHijri\(lang, noon, offset, eids\)/],
-      ['v2/daily/ramadan/ramadan-model.ts', /dayWord\(d, offset, eids\)[\s\S]*ramadanDay\(d, eids\.kingdom \?\? offset\)/],
+      ['v2/daily/ramadan/ramadan-model.ts', /ramadanMayGoOn\(d, offset, eids\)/],
       ['v2/daily/ramadan/RamadanCard.tsx', /const eids = useEids\(\)[\s\S]*switchHour\('ramadan'\), eids\)/],
     ]
     for (const [f, how] of asks) expect(src(f), f).toMatch(how)

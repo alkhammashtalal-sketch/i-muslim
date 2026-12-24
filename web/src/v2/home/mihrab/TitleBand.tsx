@@ -8,7 +8,6 @@ import { BAND_INK } from '../../ink-frames-rules8'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
 import { FIT_MIN, laidOut, watchFit } from './fit'
-import type { InkAxes } from '../../ink-centre'
 
 /** The cartouche's padding beside the title (the board's «يومك» cartouche is 150 wide for a 45 px title: 105 of ends
  *  and padding). The band runs 28 px in from each side of the page, as on the board's 430. */
@@ -19,8 +18,6 @@ const MAX_W = 340
  *  at, 15 px, so a countdown's long title keeps one line and the next prayer's line its place over the app's bar. */
 const LOW_PAD = 56
 const LOW_MIN = 0.72
-/** An occasion's title is set in its cartouche by occ-air.ts: nothing is watched here. */
-const OCC_BAND_INK: Record<string, InkAxes> = {}
 /** The height of a title's letters at the board's 21 px. */
 function inkHeight(el: HTMLElement): number {
   const g = document.createElement('canvas').getContext('2d')
@@ -42,14 +39,15 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
   // (occasions-art/occ-air.ts sets them in its middle by their ink)
   const low = import.meta.env.VITE_OCC_LANTERNS === 'on' && tight > 0
   const H0 = low ? tight : 50
-  // the title centred in its cartouche by its ink (CLAUDE.md §8; ink-frames-rules8.ts): the band's own box watched
-  const ink = useInk(true, low ? OCC_BAND_INK : BAND_INK)
+  // the title centred in its cartouche by its ink (CLAUDE.md §8; ink-frames-rules8.ts): the band's own box watched, but an
+  // occasion's, whose title occ-air.ts sets
+  const ink = useInk(true, BAND_INK)
   const hRef = useCallback(
     (el: HTMLHeadingElement | null) => {
       h.current = el
-      ink(el)
+      ink(low ? null : el)
     },
-    [ink],
+    [ink, low],
   )
   const [geo, setGeo] = useState({ cw: MIN_W, hh: H0, fit: 1, wrap: false, W: 430 })
   useLayoutEffect(() => {
