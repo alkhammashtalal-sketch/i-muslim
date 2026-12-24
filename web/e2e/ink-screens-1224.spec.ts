@@ -831,16 +831,16 @@ test('18. a press is counted once and where it should: on the page and the ring,
   expect(await tasbihCount(page), 'another dhikr: from nothing').toBe(0)
 })
 
-test('19. no star of the night within 10 points of a letter, in both looks, on any screen, wherever it is scrolled', async ({ page }) => {
+test('19. no star of the night on a page of «حبر»; none within 10 points of a letter in «مزخرف», on any screen, wherever it is scrolled', async ({ page }) => {
   const bad: string[] = []
   const stars = { ink: 0, ornate: 0 }
-  // the screens of «حبر», and three it has not drawn yet, which stand on the same night; in «مزخرف» the pages that lay
-  // the widget's stars under their text (TimeLayers.tsx PageStars) and the name's page with its header
+  // the screens of «حبر», and three it has not drawn yet, which stand on the same night: its gradient alone (the council's
+  // second list, item 5: moved off the words, the stars had become a row under the phone's clock); in «مزخرف» the pages that
+  // lay the widget's stars under their text (TimeLayers.tsx PageStars) and the name's page with its header
   const others = { ink: ['/today/qibla', '/sources', '/quran/112'], ornate: ['/today/qibla', '/today/name/1', '/today/salaf'] }
   for (const style of ['ink', 'ornate'] as const)
     for (const x of [...shown, ...(ONLY.length ? [] : others[style].map((r) => at(r, 'body')))])
-      // («حبر» draws none where the status area is under 44, as on the SE: ink-components.css)
-      for (const [w, h, safe] of style === 'ink' ? [[390, 844, 47], [440, 956, 62]] : [[390, 844, 47]]) {
+      for (const [w, h, safe] of [[390, 844, 47]]) {
         await open(page, x, { style, at: 'night', w, h, safe, bottom: safe > 20 ? 34 : 0 })
         const look = () =>
           page.evaluate(() => {
@@ -852,7 +852,7 @@ test('19. no star of the night within 10 points of a letter, in both looks, on a
               })
             // a star of the widget's is drawn in one path: its light heart is 0.12 of it (sky-stars.ts STAR_HEART_RATIO)
             const dots = [
-              ...round('body > .ink-light circle'),
+              ...round('body > .ink-light *'),
               ...round('.tl-stars circle, .nc-stars circle', 1 / 0.12),
               ...round('.tp-sky polygon[fill="#f4e3b5"], .tp-sky circle[fill="#fff3d0"]'),
             ].filter((r) => r.bottom > 0 && r.right > r.left && r.top < innerHeight)
@@ -885,6 +885,7 @@ test('19. no star of the night within 10 points of a letter, in both looks, on a
         for (let k = 0; k < 12; k++) {
           const r = await look()
           stars[style] += r.dots
+          if (style === 'ink') break
           for (const n of r.near) bad.push(`${style} ${x.key} ${w}: ${n}`)
           const more = await page.evaluate(() => {
             const e = [...document.querySelectorAll<HTMLElement>('.ik-scroll, .dt-screen, main, .scroll')].find((y) => /(auto|scroll)/.test(getComputedStyle(y).overflowY) && y.scrollHeight > y.clientHeight + 1)
@@ -901,12 +902,13 @@ test('19. no star of the night within 10 points of a letter, in both looks, on a
     fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
     fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'stars.txt'), `${JSON.stringify(stars)}\n${[...new Set(bad)].join('\n')}\n`)
   }
-  expect(stars.ink, 'there are stars in «حبر», where there is room for them').toBeGreaterThan(100)
+  expect(stars.ink, 'a star on a page of «حبر»').toBe(0)
   if (!ONLY.length) expect(stars.ornate, 'and in «مزخرف»').toBeGreaterThan(20)
   expect([...new Set(bad)]).toEqual([])
 })
 
-/** The lines of a page where «·» or «✦» stands beside a number, or between two of them (a drawn star read as one). */
+/** The lines of a page where «·» or «✦» stands beside a number, or between two of them (a drawn star read as one); and every
+ *  line, and every name for a screen reader, with a «✦» written in it (the second list, item 3). */
 const parted = (page: Page) =>
   page.evaluate(() => {
     const out: string[] = []
@@ -923,11 +925,12 @@ const parted = (page: Page) =>
       const copy = e.cloneNode(true) as HTMLElement
       for (const x of copy.querySelectorAll('svg')) x.replaceWith(/star|sep/.test(x.getAttribute('class') ?? '') ? '✦' : '')
       const line = (copy.textContent ?? '').replace(/[\s\u00a0\u202f]+/g, ' ').trim()
-      if (line.length < 160 && wrong.test(line)) out.push(line)
+      if ((line.length < 160 && wrong.test(line)) || /✦/.test(e.textContent ?? '')) out.push(line)
     }
+    for (const e of document.querySelectorAll('[aria-label*="✦"], [title*="✦"]')) out.push(`named: ${e.getAttribute('aria-label') ?? e.getAttribute('title')}`)
     return [...new Set(out)]
   })
-test('20. in the languages of the Arabic letter no «·» and no «✦» beside a number: they read as a zero and a plus', async ({ page }) => {
+test('20. in the languages of the Arabic letter no «·» beside a number, which reads as a zero; and no «✦» written in any line', async ({ page }) => {
   const bad: string[] = []
   // Arabic in both looks; Urdu and Persian, whose lines come from the same words, in «حبر»
   for (const [lang, style] of [['ar', 'ink'], ['ar', 'ornate'], ['ur', 'ink'], ['fa', 'ink']] as const)

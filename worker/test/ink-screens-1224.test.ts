@@ -70,6 +70,7 @@ const { AdhkarHome } = await import('../../web/src/v2/polish/mawaqif/AdhkarPremi
 const { default: AdhkarFocus, SheetBody } = await import('../../web/src/v2/daily/adhkar/focus/AdhkarFocus')
 const { PartCard } = await import('../../web/src/v2/daily/adhkar/Adhkar')
 const { default: TimesInk } = await import('../../web/src/theme/times/TimesInk')
+const { Star: OrnamentStar } = await import('../../web/src/v2/ornament/Star')
 const { default: MonthInk } = await import('../../web/src/theme/times/MonthInk')
 const { AdhkarHomeInk } = await import('../../web/src/theme/adhkar/AdhkarInk')
 const { default: FocusInk } = await import('../../web/src/theme/adhkar/FocusInk')
@@ -609,6 +610,22 @@ describe('5. the style sheets', () => {
         }
   })
   // the council of 24 Dec 2026, item 7: a control's edge was 1.3 to 1 (WCAG 1.4.11 asks 3)
+  it('the eight-pointed star is two squares, one turned on the other: every point a right angle, large, filled and small, and no hole in it', () => {
+    // (the council of 24 Dec 2026, second list, item 4: sharp-pointed and pierced, the small one was read as the settings' cog)
+    for (const p of [{ size: 52 }, { size: 52, now: true }, {}]) {
+      const html = renderToStaticMarkup(h(OrnamentStar as never, p as never))
+      expect(html).not.toContain('<circle')
+      const at = /<path d="M([^"]+)Z"/.exec(html)![1].split('L').map((x) => x.split(' ').map(Number))
+      expect(at).toHaveLength(16)
+      for (let i = 0; i < 16; i += 2) {
+        const [a, b, c] = [at[(i + 15) % 16], at[i], at[(i + 1) % 16]]
+        const [u, v] = [Math.atan2(a[1] - b[1], a[0] - b[0]), Math.atan2(c[1] - b[1], c[0] - b[0])]
+        const turn = Math.abs(((((u - v) * 180) / Math.PI + 540) % 360) - 180)
+        expect(turn, `point ${i / 2}`).toBeGreaterThan(89.7)
+        expect(turn, `point ${i / 2}`).toBeLessThan(90.3)
+      }
+    }
+  })
   it('every ring round a control is drawn in --edge; the hairline rings that stay are round what is not pressed', () => {
     // (the chosen part of a switch stands inside its field's own edge)
     const still = [".ik-seg button[aria-pressed='true']", '.ik-seg > a[aria-current]', "button[aria-checked='true']", "button[aria-selected='true']", '.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.ni-dots i', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']

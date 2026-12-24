@@ -8,7 +8,7 @@ import { getSura } from '../../../quran/api'
 import { numFmt } from '../../../quran/format'
 import { introOf } from '../adhkar/intro'
 import { boxText as listBox, type AdhkarItem, type AdhkarPart, type QuranRange } from '../adhkar/adhkar-model'
-import { arabicIndicIn, sepOf } from '../arabic-marks'
+import { arabicIndicIn, joinOf } from '../arabic-marks'
 import { getHadith } from '../hadith-client'
 import { fill, TOOLS } from '../strings-tools'
 import type { TrSource } from '../tr-source'
@@ -31,7 +31,7 @@ export function shownMeaning(k: string, say: SayFiles | null, lang: Lang): Pick<
   const { meaning: m, none } = meaningLine(k, say)
   const s = TOOLS[lang]
   return {
-    meaning: m?.source && m.edition ? { text: m.text, lang: m.lang, dir: m.dir, label: `${s.hisnLabel}${sepOf(lang)}${s.humanTr}`, credit: glossCredit(m.source, m.edition, s) } : null,
+    meaning: m?.source && m.edition ? { text: m.text, lang: m.lang, dir: m.dir, label: joinOf(s.hisnLabel, s.humanTr), credit: glossCredit(m.source, m.edition, s) } : null,
     none: none ? s.noApprovedTr : null,
   }
 }

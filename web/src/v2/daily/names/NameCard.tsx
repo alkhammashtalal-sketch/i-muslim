@@ -330,11 +330,10 @@ function AyahQuote({ part, label }: { part: Extract<Loaded, { kind: 'ayah' }>; l
 }
 
 function HadithQuote({ part, label }: { part: Extract<Loaded, { kind: 'hadith' }>; label?: string }) {
-  const eastern = useEasternDigits()
   return (
     <div className="nd-part nc-item" data-part="hadith" data-id={part.h.id}>
       {label && <p className="nd-label nc-label">{label}</p>}
-      <HadithBlock h={part.h} sep={eastern ? '✦' : '·'} />
+      <HadithBlock h={part.h} />
     </div>
   )
 }
@@ -679,7 +678,6 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   // «ضوء الوقت» (add-on 0072-add283): the widget's state now, the night where there is none (NameNow.sky)
   const light = lightOf(sky.state)
   const rtl = langDir(lang) === 'rtl'
-  const eastern = useEasternDigits()
   const offset = useHijriOffset()
   const e = data.entry
   const home = mode === 'home'
@@ -839,7 +837,7 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
               x.kind === 'hadith' ? (
                 <div key={`h${x.h.id}`} className="nd-part nc-item nc-sunnah" data-part="meaning-hadith" data-id={x.h.id}>
                   <p className="nd-label nc-label">{c.meaningSunnah}</p>
-                  <HadithBlock h={x.h} sep={eastern ? '✦' : '·'} />
+                  <HadithBlock h={x.h} />
                 </div>
               ) : x.kind === 'qpart' ? (
                 <QuotedPart key={`q${x.part}`} part={x.part} items={x.items} n={e.n} name={e.name} sharh={sharh} label={x.part === 'meaning' ? d.meaningLabel : x.part === 'easy' ? d.easyLabel : d.deepLabel} />

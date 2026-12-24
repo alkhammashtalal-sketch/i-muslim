@@ -7,14 +7,12 @@
 import type { Lang } from '../../../../shared/api'
 import { arabicDigits } from '../../quran/format'
 import { READING } from '../reading/strings'
-import { sepOf } from '../daily/arabic-marks'
-import { quoteNote } from '../daily/arabic-marks'
+import { joinOf, quoteNote } from '../daily/arabic-marks'
 import type { Block, Deck, Section } from './model'
-import { dirOf } from './decks'
+import { dirOf, sourceIn } from './decks'
 import { numberLocale } from '../../i18n/digits'
 
 type LessonData = { quran?: Record<string, { sura: number; aya: number; sura_name: string }> }
-const AR_SEP = sepOf('ar')
 
 /** What is never put on a card: folded texts, controls, maps, drawings, and the notes about the page itself. */
 const SKIP = 'details, nav, button:not(.ayah), .repeat, .links, .map, .pm-mode, .pm-bar, .listen, .lsn-listen, .lsn-cards, .slot, canvas, svg, .feet-view, table, .table-wrap, .none, .content-note, .kicker, .mark, .translit, a.btn'
@@ -120,7 +118,7 @@ function stepSections(card: Element, lang: string, data: LessonData, key: string
     if (k.t === 'src') {
       for (const b of open) {
         if (b.kind === 'quote') {
-          if (k.by.length) b.by = [b.by, ...k.by].filter(Boolean).join(AR_SEP)
+          if (k.by.length) b.by = joinOf(b.by, ...k.by)
           if (k.source && !b.source) b.source = k.source
         } else if (b.kind === 'ayah' && k.source) b.source = k.source
       }
@@ -129,27 +127,29 @@ function stepSections(card: Element, lang: string, data: LessonData, key: string
       continue
     }
     // A quoted text.
-    const label = labels.length ? labels.join(sepOf(lang)) : undefined
+    const over = labels
+    const label = joinOf(...over) || undefined
     labels = []
     const q = k.ref.match(/^quran:(\d{1,3}):(\d{1,3})$/)
     if (q) {
       const A = data.quran?.[k.ref]
-      const place = A ? `سورة ${A.sura_name}${AR_SEP}${arabicDigits(A.aya)}` : ''
+      const place = A ? joinOf(`سورة ${A.sura_name}`, arabicDigits(A.aya)) : ''
       if (k.field === 'text') {
-        push({ kind: 'ayah', text: k.text, num: arabicDigits(Number(q[2])), ref: place, source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`, label })
+        push({ kind: 'ayah', text: k.text, num: arabicDigits(Number(q[2])), ref: place, source: joinOf(r.srcMushaf, r.srcKsu), label })
       } else if (k.field === 'text_en') {
         const b = last as Block | null
         if (b && b.kind === 'ayah') b.meaning = { text: k.text, lang: 'en', dir: 'ltr', by: 'Sahih International' }
       } else if (k.field === 'muyassar') {
-        push({ kind: 'quote', text: k.text, lang: 'ar', dir: 'rtl', by: place, source: `${r.srcMuyassar}${sepOf(lang)}${r.srcKsu}`, label })
+        push({ kind: 'quote', text: k.text, lang: 'ar', dir: 'rtl', by: place, ...sourceIn(lang, r.srcMuyassar, r.srcKsu), label })
       }
       continue
     }
     const kl = (k.lang || 'ar').split('-')[0]
     if (k.ref.startsWith('evidence:')) {
       // A row of sunnah.com or the Dorar: its site is the label over it («sunnah.com»), its source line.
-      const site = label ? label.split(sepOf(lang)).pop()! : 'sunnah.com'
-      const rest = label ? label.split(sepOf(lang)).slice(0, -1).join(sepOf(lang)) : ''
+      const bits = over.flatMap((x) => x.split(' · '))
+      const site = bits.at(-1) ?? 'sunnah.com'
+      const rest = joinOf(...bits.slice(0, -1))
       open = []
       push({ kind: 'quote', text: k.text, lang: kl, dir: dirOf(kl), source: site, label: rest || undefined })
       continue
@@ -163,7 +163,7 @@ function stepSections(card: Element, lang: string, data: LessonData, key: string
 /** The set of one step. */
 export function lessonStepDeck(card: Element, lang: string, data: unknown, lesson: string, fileBase: string): Deck {
   const { title, kicker, sections } = stepSections(card, lang, data as LessonData, 's')
-  return finish({ tone: 'lesson', title: title || lesson, kicker: [lesson, kicker].filter(Boolean).join(sepOf(lang)), lang, dir: dirOf(lang), quoteNote: quoteNote(lang), sections, fileBase })
+  return finish({ tone: 'lesson', title: title || lesson, kicker: joinOf(lesson, kicker), lang, dir: dirOf(lang), quoteNote: quoteNote(lang), sections, fileBase })
 }
 
 /** «الدرس كله»: one section a step, its title as the heading, every field of it in order. */
@@ -174,7 +174,7 @@ export function lessonDeck(cards: Element[], lang: string, data: unknown, lesson
     // The field's heading («الدليل», «ماذا تقول») over the first quoted text of it, as the step shows it; our own words
     // carry it as their title (./draw.ts draws it when it is not the card's heading).
     const blocks = sections.flatMap((x) =>
-      x.blocks.map((b, k): Block => (k === 0 && b.kind !== 'explain' && x.heading !== title ? { ...b, label: [x.heading, b.label].filter(Boolean).join(sepOf(lang)) } : b)),
+      x.blocks.map((b, k): Block => (k === 0 && b.kind !== 'explain' && x.heading !== title ? { ...b, label: joinOf(x.heading, b.label) } : b)),
     )
     return { id: `step${i}`, label: `${n}. ${title}`, heading: title, blocks }
   })

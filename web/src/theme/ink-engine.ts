@@ -159,21 +159,3 @@ export const BAR_OF: Record<Variant, { theme: string; scheme: 'light' | 'dark' }
 /** The deeper night's background (late night and «السحر»), as tokens-ink.css draws it. */
 export const LATE_NIGHT_BG = '#0A1322'
 export const themeColorOf = (s: InkState) => (s.variant === 'night' && s.light !== 'early' ? LATE_NIGHT_BG : BAR_OF[s.variant].theme)
-
-/** The night's still stars, eighteen, the same every night, and none behind a word: they stand over the page's title alone,
- *  in the phone's status area (a star on the ra of «ربِّ» made it a zay, one among the month's digits a zero; the council of
- *  24 Dec, item 1). Clear of that area's own clock and battery too: along its foot, under them, and at its two edges beside
- *  them. x in % of the width, `up` in points from the area's foot, radius 0.5–1, opacity 0.18–0.5. */
-export const STARS_H = 60
-export function inkStars(seed = 7): { x: number; up: number; r: number; o: number }[] {
-  let s = seed >>> 0
-  const rnd = () => ((s = (Math.imul(s, 1_664_525) + 1_013_904_223) >>> 0) / 4_294_967_296)
-  const R = [0.5, 0.6, 0.7, 0.8, 1.0]
-  return Array.from({ length: 18 }, (_, i) => {
-    const foot = i < 12
-    // along the foot one in each twelfth of the width, so they neither crowd nor stand in a row; at the edges, by turns
-    const x = foot ? 2 + ((i + rnd()) * 96) / 12 : i % 2 ? 1 + rnd() * 4 : 95 + rnd() * 4
-    const up = foot ? 1.5 + rnd() * 9.5 : 13 + rnd() * (STARS_H - 15)
-    return { x: Math.round(x * 10) / 10, up: Math.round(up * 10) / 10, r: R[Math.floor(rnd() * R.length)], o: Math.round((0.18 + rnd() * 0.32) * 100) / 100 }
-  })
-}

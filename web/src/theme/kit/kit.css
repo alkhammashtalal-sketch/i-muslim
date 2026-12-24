@@ -222,10 +222,6 @@
 .ik-page[data-light='night'] .ik-star.is-now {
   color: var(--bg);
 }
-/* the small star's eye is the page's own ground, whatever the night's light (tokens-ink.css) */
-.ik-page .ik-mark .ilm-star-mini circle {
-  fill: var(--bg);
-}
 
 /* ---------- A section's title ---------- */
 .ik-h {

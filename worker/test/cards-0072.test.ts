@@ -241,7 +241,7 @@ describe('the sets: the texts as the screens show them, each with its source', (
   } as unknown as PassageResponse
   it('the ayah with its meaning in English from Sahih International, al-Muyassar as stored; no empty tafsir', () => {
     const ar = ayahDeck(p, 'ar')!
-    expect(ar.title).toBe('سورة البقرة ✦ ٢٥٥')
+    expect(ar.title).toBe('سورة البقرة، ٢٥٥')
     expect(ar.sections.map((s) => s.id)).toEqual(['ayah', 'muyassar'])
     const ay = ar.sections[0].blocks[0]
     expect(ay.kind === 'ayah' && ay.text).toBe(p.text)
@@ -273,7 +273,7 @@ describe('the sets: the texts as the screens show them, each with its source', (
     expect(d.title).toBe('ما آية الكرسي؟')
     expect(d.sections.map((s) => s.id)).toEqual(['q0', 't0', 'q1', 'explain'])
     const h = d.sections[2].blocks[0]
-    expect(h.kind === 'quote' && h.by).toBe('صحيح ✦ متفق عليه')
+    expect(h.kind === 'quote' && h.by).toBe('صحيح · متفق عليه')
     const ex = d.sections[3].blocks[0]
     expect(ex.kind === 'explain' && [ex.title, ex.note]).toEqual(['شرح مبسّط', 'شرح مولّد من النصوص أعلاه'])
     for (const s of d.sections) for (const b of s.blocks) if (b.kind !== 'explain') expect(b.source).toBeTruthy()

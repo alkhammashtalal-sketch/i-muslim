@@ -14,7 +14,7 @@
 //     drawn in «المخطوطة», «الورق» or «الهندسة» (./CardsSheet.tsx, the last resort only): no section is ever left out;
 //   - every card carries the source of every text on it, and the app's explanation carries its title on every card
 //     it appears on;
-//   - the first card is the cover, the last the closing card («مسلم» ✦ App Store, the QR code, the icon);
+//   - the first card is the cover, the last the closing card («مسلم» · App Store, the QR code, the icon);
 //   - no limit to the cards of a set (add-on 0072-add162 §2): over Instagram's 20 photos a post, a set made for a post
 //     or a square is laid out as several posts, each with its own cover and closing card (postsOf); a story, posted
 //     card by card on Instagram and Snapchat, is one run.
@@ -72,7 +72,7 @@ export type Block =
   | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string; at?: [number, number]; glyphs?: { family: string; text: string } }
   /** A quoted text (a hadith, a saying of the Salaf, a scholar's words, a tafsir, a fatwa): Arabic in the text face
    *  unless `lang` says otherwise; `by` is «قال فلان» or the grade with the takhrij; `source` the book or site. */
-  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean; /** the words to say of a dhikr (all-pages-1224 §3), in the large face with no isnad before them: a «قال:» inside them is the narrator's («أَوْ قَالَ:», HadeethEnc 3293), never an isnad's end the first card must reach; and they are cut at their own pauses alone, never between two words: a design that cannot hold them so leaves the set to a last resort */ said?: boolean; /** an Arabic text of «شارك كبطاقة» (all-pages-1224 §3): no card ends between a condition and its answer, nor beside «أو قال» (partsCondition) */ joined?: boolean }
+  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; /** the parts of that line, where it has more than one: a saying alone on its card has them one under the other (./draw.ts heroPlan) */ lines?: string[]; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean; /** the words to say of a dhikr (all-pages-1224 §3), in the large face with no isnad before them: a «قال:» inside them is the narrator's («أَوْ قَالَ:», HadeethEnc 3293), never an isnad's end the first card must reach; and they are cut at their own pauses alone, never between two words: a design that cannot hold them so leaves the set to a last resort */ said?: boolean; /** an Arabic text of «شارك كبطاقة» (all-pages-1224 §3): no card ends between a condition and its answer, nor beside «أو قال» (partsCondition) */ joined?: boolean }
   /** The app's own words (a lesson's «ماذا تفعل», the name's «أثره في قلبك», the answer's generated explanation): under
    *  their `title` on every card (the section's heading when it is the same, else a line of its own over the text), with
    *  `note` («شرح أعدّه التطبيق») where the screen shows one. */
@@ -83,7 +83,7 @@ export type Block =
 export type Section = { id: string; label: string; heading: string; blocks: Block[]; tone?: Tone; href?: string }
 
 export type Deck = {
-  /** The cover's title: «اسم الله الحفيظ», «سورة البقرة ✦ ٢٥٥», the lesson's step. */
+  /** The cover's title: «اسم الله الحفيظ», «سورة البقرة، ٢٥٥», the lesson's step. */
   title: string
   /** A small line over the title on the cover («اسم الله لليوم», the lesson's name). */
   kicker?: string

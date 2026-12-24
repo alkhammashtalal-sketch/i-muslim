@@ -39,7 +39,7 @@ import { Badge, CardBody, CardButton, FoldButton, HeadRow, OpenMark, Pill, useOn
 import { countLine, foldedHadith, wholeAyah } from './wcard/wcard-model'
 import { glimpse } from './yourday/glimpse'
 import { HOME_CARDS } from './yourday/strings'
-import { sepOf } from '../daily/arabic-marks'
+import { joinOf } from '../daily/arabic-marks'
 import { isWeak } from '../hadith/api'
 import './home.css'
 
@@ -257,7 +257,7 @@ export function AyahOfDay() {
   // ayah's reference, never its words (CLAUDE.md §11).
   const mode = wModeOf(view)
   if (mode !== 'old') {
-    const meta = `${lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) })}${sepOf(lang)}${lang === 'ar' ? arabicDigits(a.aya) : num(a.aya)}`
+    const meta = joinOf(lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya))
     if (mode === 'body') return <AyahBody ayah={ayah} refLine={refLine} meta={meta} meaning={meaning} />
     const whole = mode === 'head' ? null : wholeAyah(ayah.text)
     return (
@@ -505,7 +505,7 @@ function AyahBody({ ayah, refLine, meta, meaning }: { ayah: PassageResponse; ref
               {p}
             </span>
           ))}
-          <span className="wc-src">{`${r.srcMuyassar}${sepOf(lang)}${r.srcKsu}`}</span>
+          <span className="wc-src">{joinOf(r.srcMuyassar, r.srcKsu)}</span>
         </>
       )}
       <span className="wc-actions">

@@ -2,7 +2,8 @@
 //   §4.1 the page dots: the first page on the right in Arabic in every mode, laid out by hand from the data's direction;
 //   §4.2 the large widget's shamsa: a radial mask clear before the square's sides, so no edge shows on the sky;
 //   §4.3 the medium's «٢ من ٩٦» under the shamsa, not over its rays;
-//   §4.4 «✦», not «·», in every Arabic line of the widgets and the images; §4.5 Arabic-Indic digits in the salaf's
+//   §4.4 the comma, not «·», beside a number in every Arabic line of the widgets and the images («✦» stood there, and between
+//   two words, until the council of 24 December 2026, second list, item 3); §4.5 Arabic-Indic digits in the salaf's
 //   reference; §4.6 the images' Hijri date takes the user's and the global offset, and a new offset writes the widgets'
 //   file again; §4.7 «النص بالعربية» in the interface's language above a quoted text in Arabic, never a translation;
 //   §4.8 the salaf widget Arabic in every interface, «in Arabic» in its gallery.
@@ -71,21 +72,28 @@ const dayOf = (n: number) => new Date(Date.parse(`${NAMES.epoch}T00:00:00Z`) + (
 const withTafsir = NAMES.entries.find((e) => e.tafsirOf && e.tafsirOf === (e.ayah ?? e.meaningAyah))!
 
 describe('§4.4–§4.5 the marks of the Arabic lines', () => {
-  it('«✦» in Arabic, «·» elsewhere; Latin digits as Arabic-Indic', () => {
-    expect(M.sepOf('ar')).toBe(' ✦ ')
-    expect(M.sepOf('en')).toBe(' · ')
-    expect(M.sepOf('ur')).toBe(' ✦ ') // Urdu's own digits are Arabic-Indic too (add-on 0072-add152 §1)
-    expect(M.sepOf('bn')).toBe(' · ')
+  it('«·» between two words, the comma beside a number of the Arabic script, no «✦» in a line; Latin digits as Arabic-Indic', () => {
+    expect(M.sepOf()).toBe(' · ')
+    expect(M.sepOf('هود', '٥٧')).toBe('، ')
+    expect(M.sepOf('البقرة ۲۵۵', 'فرض')).toBe('، ') // Urdu's own digits are Arabic-Indic too (add-on 0072-add152 §1)
+    expect(M.sepOf('Hud', '57')).toBe(' · ')
+    expect(M.sepOf('হুদ', '৫৭')).toBe(' · ')
+    expect(M.joinOf('هود', '٥٧', 'مكية')).toBe('هود، ٥٧، مكية')
+    expect(M.joinOf('رياض الصالحين', null, 'كتاب الصلاة', '', 'باب', '١٢')).toBe('رياض الصالحين · كتاب الصلاة · باب، ١٢')
+    expect(M.joinOf('صحيح', 'رواه مسلم')).toBe('صحيح · رواه مسلم')
+    // a number on each side of it in the line, though neither touches it: the dot would read as one more
+    expect(M.joinOf('الجزء ١ من المصحف', 'صفحة ٣')).toBe('الجزء ١ من المصحف، صفحة ٣')
+    expect(M.joinOf('', undefined, false)).toBe('')
     expect(M.arabicIndicIn('ج10، ص29')).toBe('ج١٠، ص٢٩')
     expect(M.arabicIndicIn('«الزهد» ص99')).toBe('«الزهد» ص٩٩')
   })
-  it('no «·» in any Arabic line of the name widget; the ayah’s place «هود ✦ ٥٧»', async () => {
+  it('no «·» beside a number and no «✦» in any Arabic line of the name widget; the ayah’s place «هود، ٥٧»', async () => {
     for (const e of NAMES.entries) {
       const d = (await W.nameWidgetDay(dayOf(e.n), 'ar', 'ar', WIDGET_STRINGS.ar.of))!
       for (const p of d.pages) {
         const lines = [p.label, 'ref' in p ? p.ref : '', 'source' in p ? p.source : '']
-        for (const l of lines) expect(l, `${e.n} ${p.kind}`).not.toContain('·')
-        if (p.kind === 'ayah') expect(p.ref).toMatch(/^هود ✦ [٠-٩]+$/)
+        for (const l of lines) expect(l, `${e.n} ${p.kind}`).not.toMatch(/✦|[٠-٩]\s*·|·\s*[٠-٩]/)
+        if (p.kind === 'ayah') expect(p.ref).toMatch(/^هود، [٠-٩]+$/)
       }
     }
     // Outside Arabic the line keeps «·» with the reader's digits.
@@ -102,21 +110,22 @@ describe('§4.4–§4.5 the marks of the Arabic lines', () => {
     }
     expect(days.some((d) => /[٠-٩]/.test(d.place))).toBe(true)
   })
+  // (the iPhone's own views, web/ios, are not in this change: its board's star between the title and the day's count)
   it('the widget’s title line takes «✦» in Arabic (NameViews.swift)', () => {
     expect(SWIFT).toMatch(/data\.lang == "ar" \? "✦" : "·"/)
     expect(SWIFT).not.toMatch(/"هو الله"\) · \\\(day\.of\)/)
   })
-  it('the name image’s Arabic lines take «✦»', () => {
+  it('the name image’s Arabic lines take the app’s separators', () => {
     const ev = nameEvidence(
       { n: 2, name: 'الحفيظ', ayah: 'quran:11:57' } as never,
       [{ kind: 'ayah', id: 'quran:11:57', p: { text: 'نص', ayah: { sura: 11, aya: 57, suraName: 'هود' } } } as never],
     )!
-    expect(ev.evidence.kind === 'ayah' && ev.evidence.refLine).toBe('سورة هود ✦ ٥٧')
-    expect(ev.sourceLine).toBe('نص المصحف ✦ المصحف الإلكتروني')
+    expect(ev.evidence.kind === 'ayah' && ev.evidence.refLine).toBe('سورة هود، ٥٧')
+    expect(ev.sourceLine).toBe('نص المصحف · المصحف الإلكتروني')
     const img = fs.readFileSync(path.join(ROOT, 'web/src/v2/reading/share-image.ts'), 'utf8')
-    expect(img).toContain(".join(' ✦ ')")
+    expect(img).toContain('joinOf(e.grade, e.attribution)')
     const salaf = fs.readFileSync(path.join(ROOT, 'web/src/v2/daily/salaf/SalafShare.tsx'), 'utf8')
-    expect(salaf).toMatch(/arabicIndicIn\(salafSource\(card\)\)\}\$\{sepOf\('ar'\)\}\$\{SHAMELA\}/)
+    expect(salaf).toMatch(/joinOf\(arabicIndicIn\(salafSource\(card\)\), SHAMELA\)/)
   })
 })
 

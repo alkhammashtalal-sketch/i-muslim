@@ -9,7 +9,7 @@ import { useCallback, useMemo } from 'react'
 import { arabicDigits, fmt } from '../../../quran/format'
 import { langMeta, useI18n } from '../../../i18n'
 import { hijriDisc } from '../../home/hijri-disc'
-import { quoteNote, sepOf } from '../arabic-marks'
+import { joinOf, quoteNote } from '../arabic-marks'
 import { useHijriOffset } from '../hijri-offset'
 import { ImageShareSheet } from '../../reading/ShareSheet'
 import { storeMark } from '../../reading/store-mark'
@@ -33,8 +33,8 @@ export function nameEvidence(e: NameEntry, parts: Loaded[]): { evidence: NameEvi
   const a = first?.kind === 'ayah' ? parts.find((p): p is Extract<Loaded, { kind: 'ayah' }> => p.kind === 'ayah' && p.id === first.id) : undefined
   if (a?.p.ayah) {
     const n = arabicDigits(a.p.ayah.aya)
-    // «✦», not «·», beside the Arabic-Indic digits (add-on 0072-add23 §4.4).
-    return { evidence: { kind: 'ayah', text: a.p.text, ayaLabel: n, refLine: `سورة ${a.p.ayah.suraName}${sepOf('ar')}${n}` }, sourceLine: `نص المصحف${sepOf('ar')}المصحف الإلكتروني` }
+    // the comma, not «·», beside the Arabic-Indic digits (add-on 0072-add23 §4.4; arabic-marks.ts)
+    return { evidence: { kind: 'ayah', text: a.p.text, ayaLabel: n, refLine: joinOf(`سورة ${a.p.ayah.suraName}`, n) }, sourceLine: joinOf('نص المصحف', 'المصحف الإلكتروني') }
   }
   const h = first?.kind === 'hadith' ? parts.find((p): p is Extract<Loaded, { kind: 'hadith' }> => p.kind === 'hadith' && p.id === first.id) : undefined
   if (h) return { evidence: { kind: 'hadith', text: h.h.text, grade: h.h.grade ?? '', attribution: h.h.attribution ?? '' }, sourceLine: 'موسوعة الأحاديث النبوية' }
@@ -74,7 +74,7 @@ export function NameShareSheet({ open, onClose, entry, parts, day }: Props) {
       onClose={onClose}
       title={s.shareTitle}
       alt={fmt(s.shareAlt, { name: entry.name })}
-      label={`${entry.name}${sepOf('ar')}${day ? NAME_IMAGE_TITLE : OTHER_TITLE}`}
+      label={joinOf(entry.name, day ? NAME_IMAGE_TITLE : OTHER_TITLE)}
       fileBase={`muslim-name-${entry.n}`}
       draw={draw}
       testId="name-share-image"

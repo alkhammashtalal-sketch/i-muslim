@@ -118,9 +118,6 @@
 .ilm-star-mini path {
   fill: #b8913f;
 }
-.ilm-star-mini circle {
-  fill: var(--bg, #f4efe5);
-}
 [data-light='night'] .ilm-star-art {
   fill: rgba(255, 255, 255, 0.04);
   stroke: #cdae72;
@@ -130,9 +127,6 @@
 }
 [data-light='night'] .ilm-star-mini path {
   fill: #cdae72;
-}
-[data-light='night'] .ilm-star-mini circle {
-  fill: #0f1f45;
 }
 
 @media (forced-colors: active) {

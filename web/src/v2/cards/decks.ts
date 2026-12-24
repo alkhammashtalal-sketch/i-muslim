@@ -4,12 +4,13 @@
 // the Ayat archive, Sahih International), and the hadith's translation only HadeethEnc's: no machine translation of a
 // religious text (CLAUDE.md §4). The headings, the labels and the numbering are the interface's own words.
 import { incompleteHadith } from '../../../../shared/incomplete-hadiths'
+import { dotZero } from '../../i18n/digits'
 import type { AnswerResponse, Lang, PassageResponse, Quote, SuraResponse, TafsirText } from '../../../../shared/api'
 import { arabicDigits, displayRef, fmt, numFmt } from '../../quran/format'
 import { ANSWER } from '../answer/strings'
 import { bookTitle, sourceOfQuote } from '../answer/sources'
 import { READING } from '../reading/strings'
-import { quoteNote, sepOf } from '../daily/arabic-marks'
+import { arabicIndicIn, joinOf, quoteNote } from '../daily/arabic-marks'
 import type { ToolHadith } from '../daily/api'
 import type { TrSource } from '../daily/tr-source'
 import { TOOLS } from '../daily/strings-tools'
@@ -20,7 +21,6 @@ import { readingPieces, type NameEnriched, type NameEntry, type NameReadings } f
 import type { Loaded } from '../daily/names/NameEntry'
 import type { NameGlossData } from '../daily/names/name-i18n'
 import { salafAttribution, salafSource, type SalafCard } from '../daily/salaf/salaf-model'
-import { arabicIndicIn } from '../daily/arabic-marks'
 import { isWeak, type Hadith, type HadithPair } from '../hadith/api'
 import { HADITH } from '../hadith/strings'
 import { HOME } from '../home/strings'
@@ -33,7 +33,13 @@ import { cardsStrings } from './strings'
 const RTL = new Set(['ar', 'ur', 'fa', 'he'])
 export const dirOf = (lang: string): Dir => (RTL.has(lang.split('-')[0]) ? 'rtl' : 'ltr')
 const L = <T>(table: Record<Lang, T>, lang: string): T => table[lang as Lang] ?? table.ar
-const AR_SEP = sepOf('ar')
+/** A quoted text's source line from its parts; and in the languages of the Arabic letter those parts themselves, which a
+ *  saying alone on its card has one under the other (./draw.ts heroPlan). */
+type Sourced = { source: string; lines?: string[] }
+export const sourceIn = (lang: string, ...parts: (string | null | undefined | false)[]): Sourced => {
+  const lines = parts.filter((x): x is string => !!x)
+  return { source: joinOf(...lines), ...(lines.length > 1 && dotZero(lang) ? { lines } : {}) }
+}
 /** The places «افتحه في التطبيق» opens (add-on 0072-add169 §١), as ../../quran/route.ts writes them (not imported: the
  *  worker's tests read this file without the router). */
 const quranPath = (sura: number, aya: number) => `/quran/${sura}/${aya}`
@@ -86,27 +92,27 @@ function footnotesSection(ayah: Block, lang: string, id: string, tone: Section['
   return n ? [{ id, label, heading: label, blocks: [n], tone }] : []
 }
 
-/** The ayah's place in Arabic, as on its image: «سورة البقرة ✦ ٢٥٥». */
-const ayahRef = (suraName: string, aya: number) => `سورة ${suraName}${AR_SEP}${arabicDigits(aya)}`
+/** The ayah's place in Arabic, as on its image: «سورة البقرة، ٢٥٥». */
+const ayahRef = (suraName: string, aya: number) => joinOf(`سورة ${suraName}`, arabicDigits(aya))
 
 function ayahBlock(p: PassageResponse, lang: string, label?: string): Block | null {
   const a = p.ayah
   if (!a) return null
   const r = L(READING, lang)
-  return { kind: 'ayah', text: p.text, num: arabicDigits(a.aya), ref: ayahRef(a.suraName, a.aya), source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`, meaning: meaningOf(p, lang), label, at: [a.sura, a.aya] }
+  return { kind: 'ayah', text: p.text, num: arabicDigits(a.aya), ref: ayahRef(a.suraName, a.aya), source: joinOf(r.srcMushaf, r.srcKsu), meaning: meaningOf(p, lang), label, at: [a.sura, a.aya] }
 }
 
 /** A tafsir's text as stored, its name and the electronic Mushaf as its source line. */
 function tafsirBlock(x: TafsirText, name: string, lang: string): Block | null {
   if (x.empty || !x.text?.trim()) return null
   const r = L(READING, lang)
-  return { kind: 'quote', text: (x.paragraphs?.length ? x.paragraphs : [x.text]).join('\n'), lang: 'ar', dir: 'rtl', source: `${name}${sepOf(lang)}${r.srcKsu}` }
+  return { kind: 'quote', text: (x.paragraphs?.length ? x.paragraphs : [x.text]).join('\n'), lang: 'ar', dir: 'rtl', ...sourceIn(lang, name, r.srcKsu) }
 }
 
 /** A HadeethEnc hadith (the tools' form): the Arabic with its grade and takhrij, then HadeethEnc's own translation. */
 function hadithBlocks(h: ToolHadith, lang: string, label?: string): Block[] {
   const t = L(TOOLS, lang)
-  const by = [h.grade, h.attribution].filter(Boolean).join(AR_SEP)
+  const by = joinOf(h.grade, h.attribution)
   const out: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: by || undefined, source: t.hadithSource, label, big: true }]
   const tr = lang !== 'ar' ? h.translation : undefined
   if (tr?.text) out.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: t.hadithSource, label: t.translationLabel, speech: true })
@@ -153,9 +159,9 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
     if (q.kind === 'ayah') {
       const m = q.id.match(/^quran:(\d{1,3}):(\d{1,3})$/)
       const aya = m ? Number(m[2]) : 0
-      blocks.push({ kind: 'ayah', text: q.text, num: arabicDigits(aya), ref: label, source: `${a.srcMushaf}${sepOf(lang)}${a.viaKsuShort}`, meaning: meaningOf(q, lang), ...(m ? { at: [Number(m[1]), aya] as [number, number] } : {}) })
+      blocks.push({ kind: 'ayah', text: q.text, num: arabicDigits(aya), ref: label, source: joinOf(a.srcMushaf, a.viaKsuShort), meaning: meaningOf(q, lang), ...(m ? { at: [Number(m[1]), aya] as [number, number] } : {}) })
     } else if (q.hadith) {
-      const by = [q.grade, q.hadith.attribution && q.hadith.attribution.trim() !== q.ref.trim() ? q.hadith.attribution : q.ref].filter(Boolean).join(AR_SEP)
+      const by = joinOf(q.grade, q.hadith.attribution && q.hadith.attribution.trim() !== q.ref.trim() ? q.hadith.attribution : q.ref)
       blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by, source: a.srcHadith, big: true })
       const tr = lang !== 'ar' ? translations[q.hadith.id] : undefined
       if (tr?.text) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: dirOf(tr.lang), source: a.srcHadith, label: L(TOOLS, lang).translationLabel, speech: true })
@@ -164,7 +170,7 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
       const book = src === 'book239' || src === 'tawhid' || src === 'riyad' ? bookTitle(q.ref) : ''
       // a hadith of Riyad al-Salihin (decision 420): HadeethEnc's attribution where it has one, the book and IslamHouse's edition
       const via = src === 'riyad' ? a.viaIslamHouse : a.viaShamela
-      blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.riyad?.attribution || q.grade || (book ? undefined : label), source: book ? `${label}${sepOf(lang)}${via}` : a.srcHadith })
+      blocks.push({ kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: q.riyad?.attribution || q.grade || (book ? undefined : label), ...(book ? sourceIn(lang, label, via) : { source: a.srcHadith }) })
     }
     // its place in the app (add-on 0072-add169 §١): the ayah in the Mushaf, the hadith on its page
     const at = blocks[0]?.kind === 'ayah' ? blocks[0].at : undefined
@@ -173,14 +179,14 @@ export function answerDeck(res: AnswerResponse, question: string, lang: string, 
     if (q.kind === 'ayah') sections.push(...footnotesSection(blocks[0], lang, `n${i}`, 'ayah'))
     if (q.kind === 'ayah' && q.tafsirExcerpt?.trim()) {
       const name = r.srcMuyassar
-      sections.push({ id: `t${i}`, label: `${name}${sepOf(lang)}${label}`, heading: name, blocks: [{ kind: 'quote', text: q.tafsirExcerpt, lang: 'ar', dir: 'rtl', by: label, source: `${name}${sepOf(lang)}${r.srcKsu}` }], tone: 'ayah' })
+      sections.push({ id: `t${i}`, label: joinOf(name, label), heading: name, blocks: [{ kind: 'quote', text: q.tafsirExcerpt, lang: 'ar', dir: 'rtl', by: label, ...sourceIn(lang, name, r.srcKsu) }], tone: 'ayah' })
     }
   })
   // The generated explanation, when the answer shows one: the app's words, under its title and tag on every card.
   const ansLang = (res.answer_lang ?? lang).split('-')[0].toLowerCase()
   const gen = [res.direct?.text, ...res.explanation.map((x) => x.text)].filter((x): x is string => !!x?.trim())
   if (gen.length) {
-    const note = [t.generatedTag, res.machineTranslated ? t.badgeMT : ''].filter(Boolean).join(sepOf(lang))
+    const note = joinOf(t.generatedTag, res.machineTranslated && t.badgeMT)
     sections.push({ id: 'explain', label: t.plainExplanation, heading: t.plainExplanation, blocks: [{ kind: 'explain', title: t.plainExplanation, text: gen.join('\n'), lang: ansLang, dir: dirOf(ansLang), note }], tone: 'hadith' })
   }
   const title = question.trim() || s.fromSources
@@ -205,8 +211,7 @@ export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: 
   const evLabel = (x: Loaded) => (x.kind === 'ayah' && x.id === e.meaningAyah && x.id !== e.ayah ? nd.meaningAyah : undefined)
   const quoteBlock = (q: ReturnType<typeof shownQuotes>[number]): Block => {
     const site = quoteSite(q.url)
-    const src = `${quoteSource(q, lang === 'ar')}${site ? `${AR_SEP}${site}` : ''}`
-    return { kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: [quoteAttribution(q), q.via].filter(Boolean).join(AR_SEP), source: src, context: q.context }
+    return { kind: 'quote', text: q.text, lang: 'ar', dir: 'rtl', by: joinOf(quoteAttribution(q), q.via), ...sourceIn('ar', quoteSource(q, lang === 'ar'), site), context: q.context }
   }
   const sections: Section[] = []
   const sec = (id: string, heading: string, blocks: Block[], tone: Section['tone']) => sections.push({ id, label: heading, heading, blocks, tone })
@@ -237,15 +242,15 @@ export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: 
     const by = taf.p.ayah ? ayahRef(taf.p.ayah.suraName, taf.p.ayah.aya) : undefined
     const sb = saadi && tafsirBlock(saadi, r.srcSaadi, lang)
     const kb = katheer && tafsirBlock(katheer, r.srcKatheer, lang)
-    if (sb && sb.kind === 'quote') sec('tafsir', `${c.tafsir}${sepOf(lang)}${r.srcSaadi}`, [{ ...sb, by }], 'ayah')
-    if (kb && kb.kind === 'quote') sec('katheer', `${c.tafsir}${sepOf(lang)}${r.srcKatheer}`, [{ ...kb, by }], 'ayah')
+    if (sb && sb.kind === 'quote') sec('tafsir', joinOf(c.tafsir, r.srcSaadi), [{ ...sb, by }], 'ayah')
+    if (kb && kb.kind === 'quote') sec('katheer', joinOf(c.tafsir, r.srcKatheer), [{ ...kb, by }], 'ayah')
   }
   // Outside Arabic, under the name: its pronunciation on the cover (in the title's place under the name), and its
   // meaning the set's first card, its pronunciation over it, marked «ترجمة آلية» when it is ours or credited to its book
   const g = lang !== 'ar' ? gloss : null
   if (g?.meaning) {
     const head = g.pron ?? e.name
-    const note = g.machine ? g.mark : g.human ? [g.human.book, g.human.translator].filter(Boolean).join(sepOf(lang)) : undefined
+    const note = g.machine ? g.mark : g.human ? joinOf(g.human.book, g.human.translator) : undefined
     sections.unshift({ id: 'gloss', label: head, heading: head, blocks: [{ kind: 'explain', title: head, text: g.meaning, lang, dir: dirOf(lang), ...(note ? { note } : {}) }], tone: 'name' })
   }
   return base(lang, g?.pron ?? `اسم الله ${e.name}`, `muslim-cards-name-${e.n}`, sections, { kicker: today ? c.today : c.other, shamsaName: e.name, tone: 'name', href: `/today/name/${e.n}` })
@@ -254,17 +259,16 @@ export function nameDeck(d: NameDeckData, parts: Loaded[], lang: string, today: 
 // MARK: - «من أقوال السلف»
 
 export function salafDeck(card: SalafCard, lang: string, title: string): Deck {
-  const block: Block = { kind: 'quote', big: true, text: card.text, lang: 'ar', dir: 'rtl', by: salafAttribution(card), source: `${arabicIndicIn(salafSource(card))}${AR_SEP}المكتبة الشاملة` }
+  const block: Block = { kind: 'quote', big: true, text: card.text, lang: 'ar', dir: 'rtl', by: salafAttribution(card), ...sourceIn('ar', arabicIndicIn(salafSource(card)), 'المكتبة الشاملة') }
   return base(lang, card.topic, `muslim-cards-salaf-${card.n}`, [{ id: 'saying', label: title, heading: title, blocks: [block], tone: 'hadith' }], { kicker: title, tone: 'hadith' })
 }
 
 // MARK: - The hadith page (add-on 0072-add104 §2)
 
 /** HadeethEnc's name and the row's version, as its terms ask (the source named, with its version number). */
-function hadeethEncSource(row: Pick<Hadith, 'version'>, lang: string): string {
-  const name = L(TOOLS, lang).hadithSource
+function hadeethEncSource(row: Pick<Hadith, 'version'>, lang: string): Sourced {
   const v = row.version?.replace(/^v/, '')
-  return v ? `${name}${sepOf(lang)}${fmt(L(HADITH, lang).sourceVersion, { v })}` : name
+  return sourceIn(lang, L(TOOLS, lang).hadithSource, v && fmt(L(HADITH, lang).sourceVersion, { v }))
 }
 
 /** A hadith's set, from HadeethEnc's fields only, each as stored: the hadith with its grade and takhrij (and, outside
@@ -283,27 +287,27 @@ export function hadithDeck(pair: HadithPair, lang: string, opts: { today?: boole
   const c = cardsStrings(lang)
   const trLabel = L(TOOLS, lang).translationLabel
   const trDir = tr ? contentDir(tr.lang) : 'ltr'
-  const by = [ar.grade, ar.attribution].filter(Boolean).join(AR_SEP)
-  const hadith: Block[] = [{ kind: 'quote', text: ar.text, lang: 'ar', dir: 'rtl', by: by || undefined, source: hadeethEncSource(ar, lang), big: true }]
+  const by = joinOf(ar.grade, ar.attribution)
+  const hadith: Block[] = [{ kind: 'quote', text: ar.text, lang: 'ar', dir: 'rtl', by: by || undefined, ...hadeethEncSource(ar, lang), big: true }]
   // The «grade · takhrij» line in the reader's language under the Arabic one (add-on 0072-add163 §ب): HadeethEnc's
   // row's own wording, else the reviewed method 2 line with its mark «ترجمة آلية»; the Arabic line stays as it is.
   const content = opts.content ?? lang
   const beside = lang !== 'ar' && content !== 'ar' ? lineBeside(ar, tr && tr.lang === content ? tr : null, opts.m2 ?? null, content) : null
-  const besideText = beside ? [beside.grade, beside.attribution].filter(Boolean).join(sepOf(content)) + (anyMachine(beside) && opts.mark ? ` (${opts.mark})` : '') : ''
+  const besideText = beside ? joinOf(beside.grade, beside.attribution) + (anyMachine(beside) && opts.mark ? ` (${opts.mark})` : '') : ''
   // HadeethEnc's translation: its quoted speech cut only when a card could not hold it otherwise (model.ts Block speech)
-  if (tr?.text?.trim()) hadith.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: trDir, by: besideText || undefined, source: hadeethEncSource(tr, lang), label: trLabel, speech: true })
+  if (tr?.text?.trim()) hadith.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: trDir, by: besideText || undefined, ...hadeethEncSource(tr, lang), label: trLabel, speech: true })
   else if (besideText)
-    hadith.push({ kind: 'quote', text: besideText, lang: content, dir: contentDir(content), source: anyMachine(beside) ? (opts.mark ?? hadeethEncSource(ar, lang)) : hadeethEncSource(ar, lang) })
+    hadith.push({ kind: 'quote', text: besideText, lang: content, dir: contentDir(content), ...(anyMachine(beside) && opts.mark !== undefined ? { source: opts.mark } : hadeethEncSource(ar, lang)) })
   const sections: Section[] = [{ id: 'hadith', label: h.hadith, heading: h.hadith, blocks: hadith, tone: 'hadith' }]
   const meaning = (row: Hadith, translated: boolean): Block[] =>
-    row.explanation?.trim() ? [{ kind: 'quote', text: row.explanation, lang: row.lang, dir: translated ? trDir : 'rtl', source: hadeethEncSource(row, lang), label: translated ? trLabel : undefined }] : []
+    row.explanation?.trim() ? [{ kind: 'quote', text: row.explanation, lang: row.lang, dir: translated ? trDir : 'rtl', ...hadeethEncSource(row, lang), label: translated ? trLabel : undefined }] : []
   // The benefits as stored, each its own paragraph (the layout cuts between them first): none joined, none numbered.
   const benefits = (row: Hadith, translated: boolean): Block[] => {
     const hints = row.hints.filter((x) => x.trim())
-    return hints.length ? [{ kind: 'quote', text: hints.join('\n'), lang: row.lang, dir: translated ? trDir : 'rtl', source: hadeethEncSource(row, lang), label: translated ? trLabel : undefined }] : []
+    return hints.length ? [{ kind: 'quote', text: hints.join('\n'), lang: row.lang, dir: translated ? trDir : 'rtl', ...hadeethEncSource(row, lang), label: translated ? trLabel : undefined }] : []
   }
   // The Arabic sections are named so in the list beside a translated one («المعنى الإجمالي · النص بالعربية»).
-  const arTag = (label: string, has: boolean) => (has && quoteNote(lang) ? `${label}${sepOf(lang)}${quoteNote(lang)}` : label)
+  const arTag = (label: string, has: boolean) => (has ? joinOf(label, quoteNote(lang)) : label)
   const sec = (id: string, heading: string, blocks: Block[], label = heading) => sections.push({ id, label, heading, blocks, tone: 'hadith' })
   const trMeaning = tr ? meaning(tr, true) : []
   const trBenefits = tr ? benefits(tr, true) : []
@@ -330,9 +334,9 @@ export function riyadDeck(
   opts: { title: string; hadithN: string; tr?: { text: string; lang: string; credit: string; label: string } | null; href?: string },
 ): Deck | null {
   if (h.weak || !h.text.trim()) return null
-  const source = `${['رياض الصالحين', where.kitab, where.bab].filter(Boolean).join(AR_SEP)}${AR_SEP}${arabicIndicIn(String(h.n))}`
-  const by = [h.grade, h.attribution].filter(Boolean).join(AR_SEP)
-  const blocks: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: by || undefined, source, big: true }]
+  const source = sourceIn('ar', 'رياض الصالحين', where.kitab, where.bab, arabicIndicIn(String(h.n)))
+  const by = joinOf(h.grade, h.attribution)
+  const blocks: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: by || undefined, ...source, big: true }]
   if (opts.tr?.text.trim()) blocks.push({ kind: 'quote', text: opts.tr.text, lang: opts.tr.lang, dir: contentDir(opts.tr.lang), source: opts.tr.credit, label: opts.tr.label, speech: true })
   return base(lang, where.bab, `muslim-cards-riyad-${h.n}`, [{ id: 'hadith', label: opts.hadithN, heading: opts.hadithN, blocks, tone: 'hadith' }], {
     kicker: opts.title,
@@ -347,16 +351,16 @@ export function riyadDeck(
  *  `mark`: the interface's «ترجمة آلية», where a part of it is a reviewed method 2 line. */
 const besideLine = (b: TrSource | null | undefined, mark?: string): string => {
   if (!b) return ''
-  const line = [b.grade, b.attribution].filter(Boolean).join(sepOf(b.lang))
+  const line = joinOf(b.grade, b.attribution)
   return line && mark && (b.machine?.grade || b.machine?.attribution) ? `${line} (${mark})` : line
 }
-const besideBlock = (b: TrSource, line: string, source: string): Block => ({ kind: 'quote', text: line, lang: b.lang, dir: contentDir(b.lang), source })
+const besideBlock = (b: TrSource, line: string, source: Sourced): Block => ({ kind: 'quote', text: line, lang: b.lang, dir: contentDir(b.lang), ...source })
 
 /** The hadith's number, the version where the page has it, and HadeethEnc's name: the page's source line, its name last,
  *  so a narrow frame breaks the line inside the name and not before a separator. */
 const hadithNoSource = (id: string, version: string | null | undefined, lang: string) => {
   const v = version?.replace(/^v/, '')
-  return [fmt(L(TOOLS, lang).hadithNo, { n: numFmt(lang as Lang)(Number(id)) }), v ? fmt(L(HADITH, lang).sourceVersion, { v }) : '', L(TOOLS, lang).hadithSource].filter(Boolean).join(sepOf(lang))
+  return sourceIn(lang, fmt(L(TOOLS, lang).hadithNo, { n: numFmt(lang as Lang)(Number(id)) }), v && fmt(L(HADITH, lang).sourceVersion, { v }), L(TOOLS, lang).hadithSource)
 }
 
 /** A hadith as a tool's page shows it (../daily/api.ts ToolHadith, ../daily/hadith-client.ts HadithView). */
@@ -419,10 +423,12 @@ export function dhikrDeck(d: DhikrCard, lang: string): Deck | null {
     // after them where the page shows it
     const tr = lang === 'ar' || (d.meaning && !d.none) || !d.hadithTr?.text.trim() ? null : d.hadithTr
     const m = lang === 'ar' || tr || !d.meaning?.text.trim() ? null : d.meaning
+    const own = sourceIn(lang, ...(source.lines ?? [source.source]), d.composed)
+    const none = lang !== 'ar' && !tr && d.none
     const blocks: Block[] = [
-      { kind: 'quote', text: d.words, lang: 'ar', dir: 'rtl', by: [d.wording, d.grade, d.attribution].filter(Boolean).join(AR_SEP), source: [d.composed ? `${source}${sepOf(lang)}${d.composed}` : source, lang !== 'ar' && !tr && d.none].filter(Boolean).join('\n'), label: d.label, big: true, said: true, joined: true },
+      { kind: 'quote', text: d.words, lang: 'ar', dir: 'rtl', by: joinOf(d.wording, d.grade, d.attribution), ...(none ? { source: `${own.source}\n${none}`, ...(own.lines ? { lines: [...own.lines, none] } : {}) } : own), label: d.label, big: true, said: true, joined: true },
     ]
-    if (tr) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: contentDir(tr.lang), by: line && d.beside!.lang === tr.lang ? line : undefined, source, label: L(TOOLS, lang).translationLabel, speech: true })
+    if (tr) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: contentDir(tr.lang), by: line && d.beside!.lang === tr.lang ? line : undefined, ...source, label: L(TOOLS, lang).translationLabel, speech: true })
     if (m) blocks.push({ kind: 'quote', text: m.text, lang: m.lang, dir: m.dir, by: line && d.beside!.lang === m.lang ? line : undefined, source: m.credit, label: m.label, speech: true })
     if (line && d.beside!.lang !== (tr ?? m)?.lang) blocks.push(besideBlock(d.beside!, line, source))
     sections.push({ id: 'dhikr', label: heading, heading, blocks, tone: 'hadith', href: hadithPath(d.hadith) })
@@ -435,9 +441,9 @@ export function dhikrDeck(d: DhikrCard, lang: string): Deck | null {
       .flatMap((a, i): Block[] => {
         const meaning = meaningOf({ meaning: a.meaning ? { lang: sura.meaning_lang ?? lang, text: a.meaning, translator: sura.meaning_translator ?? '' } : undefined, text_en: a.text_en }, lang)
         // the basmala before a whole sura, as the page and the reader write it, over its first ayah
-        return withFootnotes({ kind: 'ayah', text: a.text, num: arabicDigits(a.aya), ref: ayahRef(sura.name, a.aya), source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`, meaning, label: i === 0 && from === 1 ? (sura.basmala ?? undefined) : undefined, at: [sura.n, a.aya] }, lang)
+        return withFootnotes({ kind: 'ayah', text: a.text, num: arabicDigits(a.aya), ref: ayahRef(sura.name, a.aya), source: joinOf(r.srcMushaf, r.srcKsu), meaning, label: i === 0 && from === 1 ? (sura.basmala ?? undefined) : undefined, at: [sura.n, a.aya] }, lang)
       })
-    sections.push({ id: `sura-${sura.n}`, label: `${heading}${sepOf(lang)}${name}`, heading, blocks, tone: 'ayah', href: quranPath(sura.n, from) })
+    sections.push({ id: `sura-${sura.n}`, label: joinOf(heading, name), heading, blocks, tone: 'ayah', href: quranPath(sura.n, from) })
   }
   if (evidence) {
     const h = L(HADITH, lang).hadith
@@ -452,9 +458,9 @@ export function dhikrDeck(d: DhikrCard, lang: string): Deck | null {
 function toolHadithBlocks(h: ShownHadith, lang: string, beside?: TrSource | null, mark?: string): Block[] {
   const source = hadithNoSource(h.id, h.version, lang)
   const line = lang === 'ar' ? '' : besideLine(beside, mark)
-  const blocks: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: [h.grade, h.attribution].filter(Boolean).join(AR_SEP), source, big: true, joined: true }]
+  const blocks: Block[] = [{ kind: 'quote', text: h.text, lang: 'ar', dir: 'rtl', by: joinOf(h.grade, h.attribution), ...source, big: true, joined: true }]
   const tr = lang === 'ar' ? undefined : h.translation
-  if (tr?.text?.trim()) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: contentDir(tr.lang), by: line || undefined, source, label: L(TOOLS, lang).translationLabel, speech: true })
+  if (tr?.text?.trim()) blocks.push({ kind: 'quote', text: tr.text, lang: tr.lang, dir: contentDir(tr.lang), by: line || undefined, ...source, label: L(TOOLS, lang).translationLabel, speech: true })
   else if (line) blocks.push(besideBlock(beside!, line, source))
   return blocks
 }
@@ -477,7 +483,7 @@ export function toolHadithDeck(h: ShownHadith, lang: string, o: { title: string;
 export function fridayDeck(f: { text: string; gradeAr: string; source: string }, book: string, lang: string, title: string): Deck | null {
   if (!f.text.trim() || !shareable({ id: null, grade: f.gradeAr })) return null
   const heading = L(HADITH, lang).hadith
-  return base(lang, title, 'muslim-cards-friday', [{ id: 'hadith', label: heading, heading, blocks: [{ kind: 'quote', text: f.text, lang: 'ar', dir: 'rtl', by: [f.gradeAr, book].join(AR_SEP), source: f.source, big: true, joined: true }], tone: 'hadith' }], { tone: 'hadith' })
+  return base(lang, title, 'muslim-cards-friday', [{ id: 'hadith', label: heading, heading, blocks: [{ kind: 'quote', text: f.text, lang: 'ar', dir: 'rtl', by: joinOf(f.gradeAr, book), source: f.source, big: true, joined: true }], tone: 'hadith' }], { tone: 'hadith' })
 }
 
 /** A text of a new Muslim's step (../../starter/new-muslim/texts.ts), as its page reads it. */
@@ -494,9 +500,9 @@ export function stepDeck(texts: StepText[], lang: string, o: { id: string; title
     if (x.kind === 'ayah') {
       const ref = ayahRef(x.name, x.aya)
       const href = quranPath(x.sura, x.aya)
-      const ayah: Block = { kind: 'ayah', text: x.text, num: arabicDigits(x.aya), ref, source: `${r.srcMushaf}${sepOf(lang)}${r.srcKsu}`, meaning: meaningOf({ meaning: x.meaning ?? undefined, text_en: x.textEn }, lang), at: [x.sura, x.aya] }
+      const ayah: Block = { kind: 'ayah', text: x.text, num: arabicDigits(x.aya), ref, source: joinOf(r.srcMushaf, r.srcKsu), meaning: meaningOf({ meaning: x.meaning ?? undefined, text_en: x.textEn }, lang), at: [x.sura, x.aya] }
       const out: Section[] = [{ id: `t${i}`, label: ref, heading: r.ayahHeading, blocks: [ayah], tone: 'ayah', href }, ...footnotesSection(ayah, lang, `n${i}`, 'ayah')]
-      if (lang === 'ar' && x.muyassar.trim()) out.push({ id: `m${i}`, label: `${r.srcMuyassar}${AR_SEP}${ref}`, heading: r.srcMuyassar, blocks: [{ kind: 'quote', text: x.muyassar, lang: 'ar', dir: 'rtl', by: ref, source: `${r.srcMuyassar}${AR_SEP}${r.srcKsu}` }], tone: 'ayah', href })
+      if (lang === 'ar' && x.muyassar.trim()) out.push({ id: `m${i}`, label: joinOf(r.srcMuyassar, ref), heading: r.srcMuyassar, blocks: [{ kind: 'quote', text: x.muyassar, lang: 'ar', dir: 'rtl', by: ref, ...sourceIn(lang, r.srcMuyassar, r.srcKsu) }], tone: 'ayah', href })
       return out
     }
     if (!shareable(x)) return []

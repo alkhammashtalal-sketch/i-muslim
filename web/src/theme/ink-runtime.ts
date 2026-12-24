@@ -11,7 +11,7 @@ import { savedPlace } from '../daily/location'
 import { isAndroid, isNative } from '../native/platform'
 import { EVENT as NAVIGATE } from '../quran/route'
 import { loadPrayerPrefs, prayerOptions } from '../v2/daily/store'
-import { createInkSwitch, inkStars, STARS_H, themeColorOf, type DayMoments, type InkState, type Reason, type Ymd } from './ink-engine'
+import { createInkSwitch, themeColorOf, type DayMoments, type InkState, type Reason, type Ymd } from './ink-engine'
 import { loadStylePrefs, onStylePrefs } from './ink-prefs'
 
 let styles: Promise<unknown> | null = null
@@ -30,28 +30,15 @@ export function momentsOn(day: Ymd): DayMoments | null {
   }
 }
 
-const SVG = 'http://www.w3.org/2000/svg'
-/** The time's light behind every page, with its still stars (ink-components.css .ink-light). */
-function lightLayer(): HTMLElement {
-  const had = document.querySelector<HTMLElement>('body > .ink-light')
-  if (had) return had
+/** The time's light behind every page (ink-components.css .ink-light): by night its gradient alone. The eighteen still stars
+ *  that stood over it read as a letter's dot and as a zero among digits, and once moved off the words as a row under the
+ *  phone's own clock: gone (the council of 24 December 2026, second list, item 5). */
+function lightLayer() {
+  if (document.querySelector('body > .ink-light')) return
   const el = document.createElement('div')
   el.className = 'ink-light'
   el.setAttribute('aria-hidden', 'true')
-  const svg = document.createElementNS(SVG, 'svg')
-  svg.setAttribute('focusable', 'false')
-  for (const s of inkStars()) {
-    const c = document.createElementNS(SVG, 'circle')
-    c.setAttribute('cx', `${s.x}%`)
-    c.setAttribute('cy', String(STARS_H - s.up))
-    c.setAttribute('r', String(s.r))
-    c.setAttribute('fill', '#EEE6D4')
-    c.setAttribute('fill-opacity', String(s.o))
-    svg.append(c)
-  }
-  el.append(svg)
   document.body.prepend(el)
-  return el
 }
 
 /** The page's own meta tags (index.html), as they were, to put back on «مزخرف». */
