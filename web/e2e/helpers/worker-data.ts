@@ -107,11 +107,13 @@ export function suraOut(n: number, withEn = false) {
   }
 }
 // web/src/v2/reading/meta.ts firstWords, which the Worker's quarters use: that module imports its JSON without the
-// attribute Node asks for, so the specs cannot load it; the same four lines here (four words, ۞ counted apart).
-function firstWords(text: string, words = 4): { cut: string; more: boolean } {
+// attribute Node asks for, so the specs cannot load it; the same lines here (up to the first mark a reader may stop at, else
+// the whole ayah).
+function firstWords(text: string): { cut: string; more: boolean } {
   const tokens = text.trim().split(/\s+/)
-  const n = tokens[0] === '۞' ? words + 1 : words
-  return { cut: tokens.slice(0, n).join(' '), more: tokens.length > n }
+  const stop = tokens.findIndex((t) => /[\u06d6\u06d7\u06d8\u06da\u06db]/.test(t))
+  const n = stop < 0 ? tokens.length : stop + 1
+  return { cut: tokens.slice(0, n).join(' '), more: n < tokens.length }
 }
 /** GET /api/quarters: each quarter's opening words cut from its ayah's row, as worker/src/quarters.ts cuts them. */
 export function quartersOut(): Quarter[] {

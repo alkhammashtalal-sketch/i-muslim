@@ -355,7 +355,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
                   const [fs, fa] = firstOf(p)
                   const on = isBookmarked(fs, fa)
                   return (
-                    <button key={i} type="button" className="icon-btn plain mr-bm" aria-pressed={on} aria-label={fmt(on ? s.unbookmarkPage : s.bookmarkPage, { n: num(p) })} onClick={() => toggleBookmark(fs, fa, firstWords('', 4))} data-testid={`bookmark-${p}`}>
+                    <button key={i} type="button" className="icon-btn plain mr-bm" aria-pressed={on} aria-label={fmt(on ? s.unbookmarkPage : s.bookmarkPage, { n: num(p) })} onClick={() => toggleBookmark(fs, fa, firstWords(''))} data-testid={`bookmark-${p}`}>
                       <IcBookmark filled={on} />
                       <span className="mr-bm-n" aria-hidden="true">
                         {num(p)}
@@ -365,7 +365,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
                 })}
               </span>
             ) : (
-              <button type="button" className="icon-btn plain" aria-pressed={marked} aria-label={fmt(marked ? s.unbookmarkPage : s.bookmarkPage, { n: num(page) })} onClick={() => toggleBookmark(first[0], first[1], firstWords('', 4))}>
+              <button type="button" className="icon-btn plain" aria-pressed={marked} aria-label={fmt(marked ? s.unbookmarkPage : s.bookmarkPage, { n: num(page) })} onClick={() => toggleBookmark(first[0], first[1], firstWords(''))}>
                 <IcBookmark filled={marked} />
               </button>
             )}

@@ -18,7 +18,7 @@ export function NoteSheet({ open, onClose, sura, aya, suraName, page, text }: { 
   useEffect(() => {
     if (open) setValue(noteOf(sura, aya)?.text ?? '')
   }, [open, sura, aya])
-  const w = firstWords(text, 6)
+  const w = firstWords(text)
   return (
     <Sheet open={open} onClose={onClose} title={r.noteTitle}>
       <div className="rd-note-ayah">

@@ -36,12 +36,16 @@ export const isSajda = (sura: number, aya: number) => SAJDA.some(([s, a]) => s =
 /** The quarter at index q (0–239): its hizb (1–60) and its place in the hizb (0 = the hizb's start, 1–3 quarters). */
 export const quarterInfo = (q: number) => ({ hizb: Math.floor(q / 4) + 1, part: q % 4, juz: Math.floor(q / 8) + 1 })
 
-/** The first words of an ayah's text, cut from the text itself (never typed): four words, the quarter sign ۞ when it
- *  opens the ayah counted apart; «…» only when the ayah goes on. */
-export function firstWords(text: string, words = 4): { cut: string; more: boolean } {
+/** The Mushaf's marks at which a reader may stop: ۖ ۗ ۘ ۚ, and the first of the pair ۛ … ۛ. Not ۙ, where one does not. */
+const STOP = /[\u06d6\u06d7\u06d8\u06da\u06db]/
+/** The opening words of an ayah, cut from its text itself (never typed), up to the first place the Mushaf lets a reader
+ *  stop, its mark with them; an ayah with no such mark, whole. Cut after a number of words, an ayah said what it does not
+ *  («ولا تجادلوا أهل الكتاب …», 29:46; the council of 24 Dec, item 9). «…» only when the ayah goes on. */
+export function firstWords(text: string): { cut: string; more: boolean } {
   const tokens = text.trim().split(/\s+/)
-  const n = tokens[0] === '۞' ? words + 1 : words
-  return { cut: tokens.slice(0, n).join(' '), more: tokens.length > n }
+  const stop = tokens.findIndex((t) => STOP.test(t))
+  const n = stop < 0 ? tokens.length : stop + 1
+  return { cut: tokens.slice(0, n).join(' '), more: n < tokens.length }
 }
 
 export const SURA_AYAT = meta.suraAyat as number[]
