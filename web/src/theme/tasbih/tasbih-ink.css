@@ -1,0 +1,461 @@
+/* «المسبحة» in «حبر» (all-pages-1224/screens/tasbih.png and its code, models_tbi.py under pages.py): what is this screen's own
+ * over the kit (theme/kit/kit.css), read with it alone. The ring's art and its room are the kit's (InkRing); the dial in it is
+ * drawn with the root's names, so the day and the night follow. The number is bounded by the dial (it stands in a circle);
+ * every other word grows with the phone's text. */
+.sb .ik-scroll {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* ---------- The words ---------- */
+.sb-chips {
+  margin-top: 4px;
+}
+.sb-chip {
+  min-height: 38px;
+  padding: 4px 15px;
+  border-radius: 19px;
+}
+.sb-chip-w {
+  display: block;
+  font-family: var(--font-text);
+  font-size: 1.0625rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.sb-chip-say {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.35;
+}
+.sb-field {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  margin: 8px 0 0;
+  padding: 6px 16px;
+  border: 0;
+  border-radius: 23px;
+  outline: none;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+}
+.sb-field:focus {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+}
+.sb-field::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+.sb-word {
+  margin: 0.4375rem 0 0;
+  font-family: var(--font-text);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- The ring and its dial ---------- */
+.sb-ring {
+  /* the board's 296; smaller where the screen is, so the controls under it stay on the first screen (never under 240: the
+   * 33 dots keep their air) */
+  --sb-w: max(240px, min(296px, 78vw, calc(100vh - 25rem)));
+  margin: 8px 0 0;
+}
+.sb-focus .sb-ring {
+  --sb-w: max(240px, min(330px, 86vw, calc(100vh - 21rem)));
+  margin: 30px 0 14px;
+}
+.sb-dial {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.sb-ring .ik-ring-in {
+  display: block;
+}
+.sb-dots {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 71.6%;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
+.sb-dots .sb-line {
+  fill: none;
+  stroke: var(--hair);
+  stroke-width: 1.2;
+}
+.sb-dots .sb-dot {
+  fill: none;
+  stroke: var(--text);
+  stroke-opacity: 0.32;
+  stroke-width: 1.2;
+}
+.sb-dots .sb-dot.is-on {
+  fill: var(--gold-glow);
+  stroke: none;
+}
+.sb-dots .sb-halo {
+  fill: var(--gold-glow);
+  fill-opacity: 0.18;
+}
+/* the dot just counted: a breath of its size, 120 ms */
+.sb-dots .sb-dot.is-new {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sb-new 120ms cubic-bezier(0.2, 0, 0, 1);
+}
+@keyframes sb-new {
+  from {
+    transform: scale(2);
+    fill-opacity: 0.5;
+  }
+}
+/* a round's end: the dial's two circles lit once, 200 ms */
+.sb-round {
+  fill: none;
+  stroke: var(--gold-glow);
+  stroke-width: 3;
+  stroke-opacity: 0;
+  animation: sb-round 200ms cubic-bezier(0.3, 0, 1, 1);
+}
+@keyframes sb-round {
+  from {
+    stroke-opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sb-dots .sb-dot.is-new,
+  .sb-round {
+    animation: none;
+  }
+}
+/* the number's frame is the whole dial; its content is moved by its own ink (ring-ink.ts writes --ink-x and --ink-y) */
+.sb .sb-face {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sb .sb-n {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: calc(var(--sb-w) * 0.211);
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--text);
+  font-variant-numeric: tabular-nums;
+}
+.sb .sb-n[data-len='3'] {
+  font-size: calc(var(--sb-w) * 0.185);
+}
+.sb .sb-n[data-len='4'] {
+  font-size: calc(var(--sb-w) * 0.15);
+}
+.sb .sb-n[data-len='5'] {
+  font-size: calc(var(--sb-w) * 0.12);
+}
+/* the lone Arabic zero is a speck in the font: drawn at nearly three times the size it reads as «٠» */
+.sb .sb-n.is-zero {
+  font-size: calc(var(--sb-w) * 0.8);
+  line-height: 0.6;
+}
+.sb-of {
+  position: absolute;
+  top: 60.5%;
+  right: 0;
+  left: 0;
+  font-size: max(13px, min(0.8125rem, calc(var(--sb-w) * 0.065)));
+  line-height: 1.5;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- Under it ---------- */
+.sb-hint {
+  margin: 5px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--muted);
+}
+.sb-ctl {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 7px;
+}
+.sb-ctl .ik-seg {
+  max-width: 100%;
+}
+.sb-ctl .ik-seg button {
+  flex: 1 1 auto;
+  min-width: min-content;
+  padding: 6px 17px;
+  font-size: 0.875rem;
+  /* an even leading in an even pill, so the letters stand on whole pixels, where they are measured */
+  line-height: 1.375rem;
+}
+.sb-gloss {
+  margin: 14px 0 0;
+  text-align: center;
+}
+.sb-gloss .dhikr-hisn {
+  margin: 0;
+}
+.sb-gloss .dhikr-hisn .lbl {
+  color: var(--gold-dark);
+}
+.sb-gloss .dhikr-hisn .src a {
+  color: var(--text);
+}
+
+/* ---------- «بعد الصلاة» ---------- */
+/* its first part ends above the floating bar on a phone of the board's size (390 × 844) */
+.sb-after {
+  margin: 8px 0 0;
+  padding: 4px 0 0;
+  border-top: 1px solid var(--hair);
+}
+.sb-after-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.sb-after-row .ik-h {
+  margin: 0;
+}
+.sb-after-row .ik-btn.is-line {
+  min-height: 36px;
+  padding: 4px 18px;
+  font-size: 0.875rem;
+}
+.sb-note {
+  margin: 12px 0 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.sb-head .ik-h {
+  justify-content: center;
+  margin: 8px 0 8px;
+}
+.sb-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 6px;
+}
+.sb-pair {
+  display: grid;
+  flex: 1 1 8.5rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 6px;
+  align-items: start;
+}
+.sb-steps.is-mini {
+  margin-top: 4px;
+}
+.sb-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  min-width: 0;
+}
+.sb-sc {
+  display: grid;
+  flex: none;
+  place-items: center;
+  box-sizing: border-box;
+  min-width: 2.375rem;
+  height: 2.375rem;
+  margin: 2px 0;
+  border-radius: 1.1875rem;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--muted);
+}
+.is-mini .sb-sc {
+  min-width: 1.875rem;
+  height: 1.875rem;
+  margin: 0;
+  border-radius: 0.9375rem;
+  font-size: 0.8125rem;
+}
+.sb-step.is-done .sb-sc {
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+}
+.sb-step.is-cur .sb-sc {
+  min-width: 2.625rem;
+  height: 2.625rem;
+  margin: 0;
+  border-radius: 1.3125rem;
+  box-shadow: inset 0 0 0 1.5px var(--gold);
+  font-size: 0.9375rem;
+  color: var(--gold-dark);
+}
+.sb-sw {
+  max-width: 100%;
+  font-family: var(--font-text);
+  font-size: 1rem;
+  line-height: 1.4;
+  text-align: center;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.sb-step.is-done .sb-sw,
+.sb-step.is-cur .sb-sw {
+  color: var(--text);
+}
+.sb-step.is-cur .sb-sw {
+  font-weight: 700;
+}
+.sb-say,
+.sb-sn {
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  text-align: center;
+  color: var(--muted);
+}
+.sb-say {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.sb-sn {
+  min-height: 1.35em;
+}
+
+/* ---------- The rest of the page ---------- */
+.sb-total {
+  margin: 20px 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--muted);
+}
+.sb-total b {
+  font-weight: 500;
+  color: var(--text);
+}
+.sb-lock {
+  margin: 0 0 20px;
+}
+.sb .tool-seg {
+  gap: 0;
+  padding: 3px;
+  border-radius: 25px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.sb .tool-seg button[aria-selected] {
+  border-radius: 22px;
+  box-shadow: none;
+}
+.sb .tool-seg button[aria-selected='true'] {
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--hair);
+  font-weight: 600;
+}
+.sb .tool-btn {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.sb .tool-card {
+  padding: 24px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.sb-hadith {
+  padding: 12px 0 0;
+}
+
+/* ---------- The focus mode: the page out of sight under it, so the ground is the style's own ---------- */
+.sb-focus {
+  position: fixed;
+  z-index: 40;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  overflow-y: auto;
+  outline: none;
+  color: var(--text);
+  font-family: var(--font-ui);
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.sb-fm {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column;
+  justify-content: center;
+  padding: 16px 24px 0;
+}
+.sb-focus .sb-word {
+  margin: 0;
+  font-size: 2.625rem;
+}
+.sb-fbar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px 22px;
+}
+.sb-fbar .ik-btn.is-line {
+  flex: 0 1 auto;
+  min-width: min-content;
+  min-height: 44px;
+}
+@media (forced-colors: active) {
+  .sb-dots .sb-line,
+  .sb-dots .sb-dot {
+    stroke: CanvasText;
+    stroke-opacity: 1;
+  }
+  .sb-dots .sb-dot.is-on {
+    fill: CanvasText;
+  }
+  .sb-field,
+  .sb-sc {
+    border: 1px solid ButtonText;
+  }
+  .sb-step.is-cur .sb-sc {
+    outline: 2px solid Highlight;
+  }
+}

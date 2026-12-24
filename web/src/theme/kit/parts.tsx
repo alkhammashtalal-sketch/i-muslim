@@ -193,9 +193,10 @@ export const InkButton = ({ kind = 'fill', gold = false, className, testId, chil
     {children}
   </button>
 )
-/** An icon alone, 44 × 44, nothing drawn round it; its name for the reader. */
-export const InkIconButton = ({ label, className, testId, children, ...p }: Btn & { label: string }) => (
-  <button type="button" {...p} className={cls('ik-ib', className)} aria-label={label} data-testid={testId}>
+/** An icon alone, 44 × 44, nothing drawn round it; its name for the reader. `ring`: in a hairline's circle (the months'
+ *  arrows, «صفّر» on the boards). */
+export const InkIconButton = ({ label, ring = false, className, testId, children, ...p }: Btn & { label: string; ring?: boolean }) => (
+  <button type="button" {...p} className={cls('ik-ib', ring && 'is-ring', className)} aria-label={label} data-testid={testId}>
     {children}
   </button>
 )
@@ -215,4 +216,26 @@ export const InkSearch = ({ label, value, onChange, testId, ...p }: { label: str
     </svg>
     <input type="search" enterKeyHint="search" autoComplete="off" spellCheck={false} {...p} aria-label={label} value={value} onChange={(e) => onChange(e.target.value)} data-testid={testId} />
   </div>
+)
+
+/** The segments when each is a page of its own («القرآن الكريم | الكتب»): links, the one shown marked for a reader. */
+export const InkTabs = ({ label, tabs, testId }: { label: string; tabs: readonly { href: string; text: ReactNode; on: boolean; onGo: () => void; testId?: string }[]; testId?: string }) => (
+  <nav className="ik-seg" aria-label={label} data-testid={testId}>
+    {tabs.map((x) => (
+      <a
+        key={x.href}
+        href={x.href}
+        className="ik-tap"
+        aria-current={x.on ? 'page' : undefined}
+        onClick={(e) => {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
+          e.preventDefault()
+          x.onGo()
+        }}
+        data-testid={x.testId}
+      >
+        {x.text}
+      </a>
+    ))}
+  </nav>
 )

@@ -1,0 +1,455 @@
+/* «المكتبة» in «حبر» (all-pages-1224/screens/library.png and shelves.png, and their code, models_lbi.py under pages.py): what is
+ * these two pages' own over the kit (theme/kit/kit.css), read with them alone.
+ *   .lbi-…            the Quran's index (IndexInk.tsx), and the juz' list it holds (v2/reading, .rd-…) between hairlines;
+ *   .lbi .lbp-…       the shelves and a book's sheet (library/premium), their markup and their sizes as they are, drawn as flat
+ *                    cloth: five quiet colours, two gold lines at each end, the title in Amiri, one line for the shelf. */
+
+/* the two pages' switch in one place whichever of them is up */
+.lbi .ik-divider + .ik-seg {
+  margin-top: 9px;
+}
+
+/* ---------- The index ---------- */
+.lbi-lead {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+}
+.lbi-last-k {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.lbi-last-v {
+  display: block;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.lbi-four {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(4.6rem, 22%), 1fr));
+  gap: 14px 4px;
+  margin: 18px 0 20px;
+}
+.lbi-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  color: var(--text);
+  font-size: 0.84375rem;
+  line-height: 1.4;
+  text-align: center;
+  text-decoration: none;
+}
+.lbi-tile > span:last-child {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.lbi-search {
+  margin: 16px 0 14px;
+}
+.lbi-search .ik-search {
+  min-height: 48px;
+  border-radius: 24px;
+}
+.lbi-say {
+  margin: 20px 0 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.lbi-suras {
+  margin: 11px 0 0;
+  padding: 0;
+  border-top: 1px solid var(--hair);
+  list-style: none;
+}
+.lbi-suras .ik-row {
+  gap: 16px;
+}
+/* the star grows with its number, as far as the row has room for the name beside it (over the kit's own size, set inline) */
+.lbi-suras .ik-star {
+  width: min(2.625rem, 64px) !important;
+  height: min(2.625rem, 64px) !important;
+}
+.lbi-suras .ik-star > svg {
+  width: 100%;
+  height: 100%;
+}
+.lbi-n {
+  font-size: min(0.9375rem, 23px);
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.lbi-name {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.4375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+[dir='ltr'] .lbi-name {
+  text-align: left;
+}
+.lbi-ayat {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.lbi-note {
+  margin: 20px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+/* the ward's reminder: a quiet row */
+.lbi .rd-reminder {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  margin: 0;
+  padding: 7px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  text-decoration: none;
+}
+.lbi .rd-reminder svg {
+  flex: none;
+  width: 26px;
+}
+/* the juz: each folding between hairlines, its quarters under it */
+.lbi-juz {
+  margin-top: 11px;
+  border-top: 1px solid var(--hair);
+}
+.lbi-juz .rd-card {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.lbi-juz .rd-juz-toggle {
+  min-height: 58px;
+  padding: 7px 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 500;
+}
+.lbi-juz .rd-juz-toggle small {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.lbi-juz .rd-juz-toggle svg {
+  color: var(--muted);
+}
+.lbi-juz .rd-quarter {
+  padding-inline: 0;
+  border-top: 1px solid var(--hair);
+  color: var(--text);
+}
+.lbi-juz .rd-qmark {
+  color: var(--gold);
+}
+.lbi-juz .rd-qmark b {
+  color: var(--gold-dark);
+}
+.lbi-juz .rd-first {
+  color: var(--text);
+}
+.lbi-juz .rd-row-sub,
+.lbi-juz .rd-note,
+.lbi-juz .small {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* ---------- The shelves ---------- */
+.lbi .lbp-bti {
+  margin: 22px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+}
+[dir='ltr'] .lbi .lbp-bti {
+  font-family: var(--font-ui);
+  font-size: 1.375rem;
+  line-height: 1.4;
+}
+.lbi .lbp-bin {
+  margin: 6px 0 0;
+  font-size: 0.84375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.lbi .lbp-lgd {
+  gap: 8px;
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+.lbi .lbp-rbx {
+  width: 6px;
+  height: 16px;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.lbi .lbp-rib {
+  top: -7px;
+  left: 9px;
+  width: 6px;
+  height: 16px;
+  background: #9e3a30;
+}
+.lbi .lbp-rib.is-small {
+  top: 0;
+  left: 0;
+  width: 6px;
+  height: 16px;
+}
+/* a shelf: the page itself, one line under the books; as wide as the screen, and at its far side the books melt while there
+ * are more that way (the last one has the room of the melt after it) */
+.lbi .lbp-shelf {
+  margin: 14px calc(-1 * var(--ik-side)) 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+.lbi .lbp-shelf::before {
+  content: none;
+}
+[dir='rtl'] .lbi .lbp-scroll {
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 34px);
+  mask-image: linear-gradient(to right, transparent 0, #000 34px);
+}
+[dir='ltr'] .lbi .lbp-scroll {
+  -webkit-mask-image: linear-gradient(to left, transparent 0, #000 34px);
+  mask-image: linear-gradient(to left, transparent 0, #000 34px);
+}
+.lbi .lbp-inner {
+  position: relative;
+  padding-bottom: 34px;
+}
+.lbi .lbp-row {
+  min-height: 0;
+  padding: 18px 0 0;
+  padding-inline: calc(var(--ik-side) + 3px) 36px;
+}
+.lbi .lbp-seg-books {
+  gap: 3px;
+}
+.lbi .lbp-plank {
+  height: 1px;
+  margin-inline: calc(var(--ik-side) - 3px) 0;
+  background: var(--text);
+  box-shadow: none;
+  opacity: 0.35;
+}
+.lbi .lbp-bookend {
+  width: 1.5px;
+  height: 120px;
+  margin: 0 13px;
+  border-radius: 0;
+  background: var(--gold);
+  box-shadow: none;
+  opacity: 0.7;
+}
+/* the group's name under the line, at its first book */
+.lbi .lbp-seg {
+  justify-items: start;
+}
+.lbi .lbp-plate {
+  padding: 0;
+  justify-content: flex-start;
+}
+.lbi .lbp-plate-in {
+  min-height: 0;
+  margin-top: 7px;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+/* a spine: flat cloth, a breath of light at its hinge */
+.lbi .lbp-sp {
+  border-radius: 3px 3px 1px 1px;
+  box-shadow: inset 2px 0 0 rgba(255, 255, 255, 0.06);
+  transition: none;
+}
+.lbi .lbp-sp[data-leather='lapis'] {
+  background: #24365a;
+}
+.lbi .lbp-sp[data-leather='oxblood'] {
+  background: #5e2629;
+}
+.lbi .lbp-sp[data-leather='green'] {
+  background: #2c4537;
+}
+.lbi .lbp-sp[data-leather='cognac'] {
+  background: #6e4527;
+}
+.lbi .lbp-sp[data-leather='black'] {
+  background: #202429;
+}
+.ik-page[data-light='night'].lbi .lbp-sp {
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.lbi .lbp-sp[aria-expanded='true'] {
+  transform: translateY(-10px);
+}
+.lbi .lbp-sp:focus-visible {
+  outline-color: var(--text);
+}
+/* the two gold lines at each end, where the leather had its ornaments; the title has the rest (spines.ts CLOTH_END) */
+.lbi .lbp-sp[data-leather] .lbp-cap {
+  position: relative;
+  height: calc(22px * var(--k));
+  border-radius: 0;
+  background-image: none;
+}
+.lbi .lbp-sp .lbp-cap::after {
+  content: '';
+  position: absolute;
+  right: 5px;
+  left: 5px;
+  box-sizing: border-box;
+  height: 3px;
+  border-top: 1px solid #c9a86a;
+  border-bottom: 1px solid #c9a86a;
+  opacity: 0.85;
+}
+.lbi .lbp-sp .lbp-cap-t::after {
+  top: calc(14px * var(--k));
+}
+.lbi .lbp-sp .lbp-cap-b::after {
+  bottom: calc(14px * var(--k));
+}
+.lbi .lbp-sp[data-leather] .lbp-pn {
+  border: 0;
+  border-image: none;
+}
+.lbi .lbp-spt {
+  inset: 0;
+}
+.lbi .lbp-spt > span {
+  background: none;
+  color: #e2c68b;
+  -webkit-text-fill-color: #e2c68b;
+  filter: none;
+}
+.lbi .lbp-link {
+  min-height: 58px;
+  margin-top: 26px;
+  padding: 7px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+  font-size: 1rem;
+  font-weight: 500;
+}
+.lbi .lbp-link svg {
+  flex: none;
+  color: var(--muted);
+}
+
+/* ---------- A book's sheet: the raised layer ---------- */
+.lbi .lbp-sheet {
+  border-radius: 28px 28px 0 0;
+  background: var(--raised);
+  box-shadow: inset 0 1px 0 var(--hair);
+  color: var(--text);
+}
+.lbi .lbp-sh-in {
+  padding-inline: 24px;
+}
+.lbi .lbp-grab {
+  width: 38px;
+  background: var(--hair);
+}
+.lbi .lbp-close {
+  color: var(--muted);
+}
+.lbi .lbp-sh-head {
+  gap: 20px;
+}
+.lbi .lbp-sp.is-big {
+  border-radius: 5px;
+}
+.lbi .lbp-sh-k {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.lbi .lbp-sh-title {
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+}
+[dir='ltr'] .lbi .lbp-sh-title {
+  font-size: 1.625rem;
+}
+.lbi .lbp-sh-title2 {
+  color: var(--text);
+}
+.lbi .lbp-sh-by {
+  font-size: 0.9375rem;
+  color: var(--text);
+}
+.lbi .lbp-sh-pub {
+  color: var(--muted);
+}
+.lbi .lbp-sh-mine a,
+.lbi .lbp-sh-eds a {
+  text-decoration-color: var(--hair);
+  text-underline-offset: 5px;
+  color: var(--text);
+}
+.lbi .lbp-cta {
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+  font-weight: 500;
+}
+.lbi .lbp-cta2 {
+  min-height: 50px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--text);
+  font-weight: 500;
+}
+@media (forced-colors: active) {
+  .lbi .lbp-sp {
+    border: 1px solid ButtonText;
+  }
+  .lbi .lbp-spt > span {
+    color: ButtonText;
+    -webkit-text-fill-color: ButtonText;
+  }
+}

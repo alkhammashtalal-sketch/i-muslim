@@ -1,6 +1,7 @@
 // «حبر»'s first screens on the screen itself (all-pages-1224.md; design-system-ink.md §4), in Chrome on a build with the
 // switches on: the times, the month, the adhkar's home on both of its choices, a list, a situation and the reading mode; the
-// khatma, the goals, «المسلم الجديد» and a step of it, the choice of a prayer, and a step of the prayer, the wudu and the Hajj.
+// khatma, the goals, «المسلم الجديد» and a step of it, the choice of a prayer, and a step of the prayer, the wudu and the Hajj;
+// the tasbih, the calendar, and the library on both of its tabs.
 //   1 every text and every name for a screen reader that «مزخرف» shows is in «حبر», compared by the machine on the same
 //     screen at the same moment (no list of strings here), in Arabic, English, German and Urdu, by day and by night;
 //   2 the contrast of every text on what is really painted under it (the page shot without its letters): 4.5 and over;
@@ -8,7 +9,8 @@
 //     page, nothing cut, no word over another, nothing under the clock;
 //   4 a control 44 to the finger; the head's title in the middle of the screen; the last thing to press above the floating
 //     bar; the framed words centred by their ink;
-//   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels.
+//   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
+//   6 the tasbih's number in the middle of its dial at every length; 7 a press counted once, and where it should be.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -19,6 +21,7 @@ import { expect, test, type Page } from '@playwright/test'
 import counts from '../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../data/adhkar-highlights.json' with { type: 'json' }
 import split from '../../data/adhkar-split.json' with { type: 'json' }
+import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import { inkCentred } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 
@@ -54,6 +57,10 @@ const SCREENS = [
   { key: 'prayer', route: '/today/lesson/prayer?prayer=fajr&step=2', on: '[data-testid="li-foot"]' },
   { key: 'wudu', route: '/today/lesson/wudu?step=2', on: '[data-testid="li-foot"]' },
   { key: 'hajj', route: '/today/lesson/hajj?step=2', on: '[data-testid="li-foot"]' },
+  { key: 'tasbih', route: '/today/tasbih', on: '.sb .sb-ring' },
+  { key: 'calendar', route: '/today/calendar', on: '.cl .cl-grid' },
+  { key: 'library', route: '/quran', on: '.lbi .lbi-suras' },
+  { key: 'shelves', route: '/books', on: '.lbi .lbp-shelf' },
 ] as const
 type Screen = { key: string; route: string; on: string; store?: Readonly<Record<string, unknown>> }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
@@ -73,6 +80,11 @@ const list = {
   }),
 }
 
+/** The tasbih's hadiths likewise: the phrases the screen cuts from each (data/tasbih-after-prayer.json), for the look alone. */
+const said: Record<string, string[]> = {}
+for (const [id, phrase] of [...tasbih.words.map((w) => [w.id, w.phrase]), ...tasbih.steps.flatMap((x) => ('label' in x && x.label ? [[tasbih.id, x.phrase], [tasbih.id, x.label]] : [[tasbih.id, x.phrase]])), ...tasbih.alt.steps.map((x) => [tasbih.alt.id, x.phrase])]) (said[id] ??= []).push(phrase)
+const one = (id: string) => ({ id, title: null, text: (said[id] ?? []).join(' … '), grade: 'صحيح', attribution: 'رواه مسلم', tier: '1', version: null, highlights: [], count: null })
+
 let seeds = 0
 async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string; place?: boolean; moves?: boolean }) {
   const { style, lang = 'ar', at = 'day', w = 390, h = 844, safe = 47, bottom = 34, text = 1, base = '', place = true, moves = false } = o
@@ -85,7 +97,10 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await workerRoutes(page, undefined, { samples: true })
-    if (!HAVE_ROWS) await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
+    if (!HAVE_ROWS) {
+      await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
+      await page.route(/\/api\/adhkar\/hadith\/\d+(\?|$)/, (r) => r.fulfill({ json: one(new URL(r.request().url()).pathname.split('/').pop()!) }))
+    }
   }
   const store: Record<string, string> = {
     'muslim.welcome.v1': '1',
@@ -249,7 +264,8 @@ const narrow = (page: Page, safe: number) =>
     const walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned')) continue
+      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 6's)
+      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n')) continue
       const cs = getComputedStyle(p)
       if (cs.visibility === 'hidden' || !p.checkVisibility()) continue
       const s = n.textContent.trim().replace(/\s+/g, ' ').slice(0, 28)
@@ -264,7 +280,9 @@ const narrow = (page: Page, safe: number) =>
         if (r.top < safe - 1 && r.bottom > 0 && p.closest('.ik-head')) out.push(`under the clock: «${s}»`)
         boxes.push({ p, r, s })
       }
-      if ((cs.overflowX === 'hidden' || cs.textOverflow === 'ellipsis') && p.scrollWidth > p.clientWidth + 1) out.push(`cut: «${s}»`)
+      // (a weekday's cell holds its short name unseen too, for the calendar's own measure: only the name shown is judged)
+      const wide = p.querySelector(':scope > .cp-wd-measure') ? range.getBoundingClientRect().width : p.scrollWidth
+      if ((cs.overflowX === 'hidden' || cs.textOverflow === 'ellipsis') && wide > p.clientWidth + 1) out.push(`cut: «${s}»`)
     }
     // a word over another: their boxes share a width, and more than 0.45 of the lower one's height (a font's box is taller
     // than its letters)
@@ -276,7 +294,9 @@ const narrow = (page: Page, safe: number) =>
         const h = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top)
         // the head stands over the scroller, whose words are out of sight there
         if (!!a.p.closest('.ik-scroll') !== !!b.p.closest('.ik-scroll')) continue
-        if (w > 2 && h > 0.45 * Math.min(a.r.height, b.r.height)) out.push(`one over the other: «${a.s}» «${b.s}»`)
+        // (a spine's title runs down its cloth, its lines side by side: there the lines' width is what the height is here)
+        const down = [a, b].every((x) => getComputedStyle(x.p).writingMode.startsWith('vertical'))
+        if (down ? h > 2 && w > 0.45 * Math.min(a.r.width, b.r.width) : w > 2 && h > 0.45 * Math.min(a.r.height, b.r.height)) out.push(`one over the other: «${a.s}» «${b.s}»`)
       }
     return [...new Set(out)]
   }, safe)
@@ -326,7 +346,7 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       })
       if (Math.abs(t.off) > 1) bad.push(`${at}: the title ${t.off.toFixed(1)} from the middle`)
       if (t.top < 47) bad.push(`${at}: the title under the clock, ${t.top.toFixed(1)}`)
-      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn').filter({ visible: true })
+      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn, .sb-sc').filter({ visible: true })
       const some = await frames.count()
       for (let i = 0; i < Math.min(some, 14); i++) for (const b of (await inkCentred(page, frames.nth(i), 'both')).bad) bad.push(`${at}: ${b}`)
       const end = await page.evaluate(() => {
@@ -701,4 +721,94 @@ test('16. the floating bar by night in «حبر» is the approved board’s warm
   // the home has the ornate look in both styles, its bar too
   const [home, old] = [await read('ink', 'night', at('/', '.v2-nav')), await read('ornate', 'night', at('/', '.v2-nav'))]
   expect(home).toEqual(old)
+
+/** The tasbih's saved count, set or read (muslim.tasbih.v1), the page told as the widget tells it. */
+const tasbihCount = (page: Page) => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.tasbih.v1') ?? '{}') as { n: number }).n)
+const setCount = async (page: Page, n: number, limit: number) => {
+  await page.evaluate(
+    ([n, limit]) => {
+      localStorage.setItem('muslim.tasbih.v1', JSON.stringify({ day: new Date().toLocaleDateString('en-CA'), total: n, word: 0, limit, n, custom: '', vibrate: false, after: false, step: 0 }))
+      window.dispatchEvent(new Event('muslim:tasbih'))
+    },
+    [n, limit] as const,
+  )
+  await page.waitForTimeout(250)
+}
+const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
+test('6. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
+  const bad: string[] = []
+  for (const lang of ['ar', 'en'])
+    for (const [w, h, safe] of [[320, 568, 20], [390, 844, 47]] as const) {
+      await open(page, TASBIH, { style: 'ink', lang, w, h, safe })
+      for (const [n, limit] of [[0, 33], [7, 33], [33, 33], [100, 100], [1234, 0], [12345, 0]] as const) {
+        await setCount(page, n, limit)
+        // the letters' own box, read off the screen: the dial shot with the number and without it
+        const dial = page.locator('.sb-dial')
+        const [a, b] = [await dial.screenshot({ animations: 'disabled' }), (await page.addStyleTag({ content: '.sb-n { visibility: hidden }' }), await dial.screenshot({ animations: 'disabled' }))]
+        await page.evaluate(() => [...document.head.querySelectorAll('style')].at(-1)!.remove())
+        const r = await page.evaluate(
+          async (two) => {
+            const [x, y] = await Promise.all(
+              two.map(async (src) => {
+                const im = new Image()
+                im.src = `data:image/png;base64,${src}`
+                await im.decode()
+                const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+                const g = c.getContext('2d', { willReadFrequently: true })!
+                g.drawImage(im, 0, 0)
+                return g.getImageData(0, 0, c.width, c.height)
+              }),
+            )
+            const k = devicePixelRatio
+            const box = { l: 1e9, r: -1, t: 1e9, b: -1 }
+            for (let i = 0; i < x.data.length; i += 4)
+              if (Math.abs(x.data[i] - y.data[i]) + Math.abs(x.data[i + 1] - y.data[i + 1]) + Math.abs(x.data[i + 2] - y.data[i + 2]) > 200) {
+                const [px, py] = [(i / 4) % x.width, Math.floor(i / 4 / x.width)]
+                box.l = Math.min(box.l, px)
+                box.r = Math.max(box.r, px + 1)
+                box.t = Math.min(box.t, py)
+                box.b = Math.max(box.b, py + 1)
+              }
+            const [mx, my] = [x.width / 2, x.height / 2]
+            const inner = (document.querySelectorAll('.sb-line')[1].getBoundingClientRect().width / 2) * k
+            const of = document.querySelector('.sb-of')
+            const d = document.querySelector('.sb-dial')!.getBoundingClientRect()
+            const o = of && ((of.getBoundingClientRect().top + 4 - d.top) * k - box.b) / k
+            return { x: ((box.l + box.r) / 2 - mx) / k, y: ((box.t + box.b) / 2 - my) / k, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
+          },
+          [a.toString('base64'), b.toString('base64')],
+        )
+        const at = `${lang} ${w} ${n}`
+        if (Math.abs(r.x) > 1.5 || Math.abs(r.y) > 1.5) bad.push(`${at}: ${r.x.toFixed(1)}, ${r.y.toFixed(1)} from the middle`)
+        if (r.far > 1) bad.push(`${at}: past the inner circle, ${r.far.toFixed(2)}`)
+        if (r.gap < 1) bad.push(`${at}: ${r.gap.toFixed(1)} from the words under it`)
+      }
+    }
+  expect(bad).toEqual([])
+})
+test('7. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
+  await open(page, TASBIH, { style: 'ink' })
+  await setCount(page, 5, 100)
+  const presses: [string, () => Promise<unknown>, number][] = [
+    ['the line under the ring', () => page.locator('.sb-hint').click(), 6],
+    ['the ring', () => page.getByTestId('tasbih-ring').click(), 7],
+    ['the words', () => page.getByTestId('tasbih-word').click(), 8],
+    ['the focus mode opened', () => page.getByTestId('tasbih-focus-open').click(), 8],
+    ['anywhere in it', () => page.getByTestId('tasbih-focus').click({ position: { x: 30, y: 200 } }), 9],
+    ['its ring', () => page.locator('.sb-focus .sb-dial').click(), 10],
+    ['closed', () => page.getByTestId('focus-end').click(), 10],
+    ['the hadith’s source', () => page.locator('.sb-hadith .tool-source').click(), 10],
+    ['in its sheet', () => page.locator('dialog[open] p').first().click(), 10],
+    ['the sheet closed', () => page.keyboard.press('Escape'), 10],
+    ['the vibration’s switch', () => page.locator('.sb .switch').click({ force: true }), 10],
+  ]
+  for (const [what, press, n] of presses) {
+    await press()
+    await page.waitForTimeout(250)
+    expect(await tasbihCount(page), what).toBe(n)
+  }
+  await page.getByTestId('tasbih-chip').nth(1).click()
+  expect(await tasbihCount(page), 'another dhikr: from nothing').toBe(0)
 })

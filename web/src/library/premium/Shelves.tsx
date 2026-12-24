@@ -5,13 +5,15 @@
 // sideways when its books are wider than the screen. Pressing a spine lifts it from the shelf with a gold edge and opens
 // the book's sheet (BookSheet.tsx); the bar steps away while it is open. The title, the introduction and «المواقع
 // والخدمات والشكر» stay as «الكتب» has them (strings-library.ts); the shelf model is shelf-model.ts.
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useContext, useEffect, useMemo, useRef, useState } from 'react'
 import data from '../../../../data/library.json'
+import type { Lang } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { feel } from '../../v2/daily/adhkar/focus/haptics'
 import { openToday } from '../../v2/daily/Screen'
 import { SOURCES_PATH } from '../../v2/sources/paths'
 import { IconChevronEnd } from '../../v2/answer/icons'
+import { InkDraw } from '../../v2/in-style'
 import { LIB } from '../strings-library'
 import { BookSheet, type SheetBook } from './BookSheet'
 import { shelfModel, type Group, type Measure } from './shelf-model'
@@ -20,6 +22,8 @@ import { LBP_TEXT } from './strings-library-premium'
 
 const BOOKS = data.books as unknown as SheetBook[]
 const GROUPS = data.groups as Group[]
+/** The shelves with their spines' sizes, as «حبر» sizes them (theme/library/spines.ts): the same books, titles, colours and order. */
+export type fitShelves = (books: readonly SheetBook[], groups: readonly Group[], lang: Lang, measure?: Measure) => ReturnType<typeof shelfModel<SheetBook>>
 
 /** The browser's own measure of the titles in the spines' font (library-premium.css .lbp-spt), once its two subsets are
  *  in (and the Bengali face): before that (and in the tests) the model's estimate, which is never short. 6% to spare for the tooled edge. */
@@ -62,7 +66,8 @@ export function Shelves({ entry }: { entry?: string }) {
   const comma = dirOf(lang) === 'rtl' ? '، ' : ', '
   const root = useRef<HTMLDivElement>(null)
   const measure = useMeasure()
-  const shelves = useMemo(() => shelfModel(BOOKS, GROUPS, lang, measure), [lang, measure])
+  const fit = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).shelves : undefined
+  const shelves = useMemo(() => (import.meta.env.VITE_THEME_INK === 'on' && fit ? fit(BOOKS, GROUPS, lang, measure) : shelfModel(BOOKS, GROUPS, lang, measure)), [lang, measure])
   const [open, setOpen] = useState<string | null>(entry && BOOKS.some((b) => b.id === entry) ? entry : null)
   // a book's entry (/books/<id>, every source line's link): its spine brought into view, lifted, and its sheet open
   useEffect(() => {

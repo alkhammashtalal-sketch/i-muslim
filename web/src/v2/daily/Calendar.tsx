@@ -28,6 +28,7 @@ import { DEVCAL } from './strings-devcal'
 import { Screen } from './Screen'
 import { loadGlobalOffset, loadHijriOffset, saveHijriOffset } from './store'
 import { TODAY } from './strings-today'
+import { InStyle } from '../in-style'
 
 const DAY = 86_400_000
 
@@ -36,6 +37,10 @@ const DAY = 86_400_000
 // premium chunk is not in the build. The premium view draws this component's own month, marks, offset and sheets
 // (CalendarView); nothing is computed there in a new way.
 const CalendarPremium = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? lazy(() => import('../polish/calendar/CalendarPremium')) : null
+
+// «حبر» (relay/w1/topics/design-system-ink.md; the board calendar.png of all-pages-1224): the same month in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const CalendarInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_CALENDAR === 'on' ? lazy(() => import('../../theme/calendar/CalendarInk')) : null
 
 /** What the premium design (polish/calendar/CalendarPremium.tsx, VITE_POLISH_CALENDAR) draws: this screen's own state. */
 export type CalendarView = {
@@ -79,14 +84,16 @@ export function Calendar() {
   const [fastSheet, setFastSheet] = useState<Date | null>(null)
   const f = FAST[lang]
 
-  if (!month)
-    return (
+  if (!month) {
+    const none = (
       <Screen title={s.calTitle}>
         <section className="dt-card dt-pad">
           <p className="dt-body">{s.noUmmAlQura}</p>
         </section>
       </Screen>
     )
+    return CalendarInk ? <InStyle ink={<CalendarInk />} ornate={none} /> : none
+  }
 
   const first = month[0]
   const last = month[month.length - 1]
@@ -118,8 +125,8 @@ export function Calendar() {
   const sel = month.find((d) => sameDay(d.date, selected)) ?? null
   const hijriName = (d: CalDay) => hijriWritten(shift(d.date), lang, { day: 'numeric', month: 'long' }) ?? ''
 
-  if (CalendarPremium)
-    return (
+  if (CalendarPremium) {
+    const page = (
       <Suspense fallback={null}>
         <CalendarPremium
           v={{
@@ -149,6 +156,9 @@ export function Calendar() {
         />
       </Suspense>
     )
+    // «حبر»: the same page, given its own drawing by the one round it
+    return CalendarInk ? <InStyle ink={<CalendarInk>{page}</CalendarInk>} ornate={page} /> : page
+  }
 
   return (
     <Screen title={s.calTitle}>
