@@ -10,12 +10,13 @@ import { workerRoutes } from './helpers/worker-data'
 //     (the closing card last), and with no audio track (CLAUDE.md §11);
 //   - «تقليل الحركة»: the same length (plain cuts);
 //   - then «حُفظ…»'s line for a browser («نُزِّل الفيديو إلى جهازك») and «شارك» to pass the file on.
-// VIDEO_OUT=<dir> keeps the sample video and the screenshots of the progress for the review.
+// VIDEO_OUT=<dir>, or SHOTS (a run of named specs on GitHub), keeps the sample video and the screenshots of the progress
+// for the review.
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-video --project=mobile
 test.use({ serviceWorkers: 'block' })
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.beforeEach(({ page }) => workerRoutes(page, ['passage', 'sura']))
-const OUT = process.env.VIDEO_OUT ?? ''
+const OUT = process.env.VIDEO_OUT || process.env.SHOTS || ''
 
 async function open(page: Page, lang: string, still: boolean) {
   if (still) await page.emulateMedia({ reducedMotion: 'reduce' })
