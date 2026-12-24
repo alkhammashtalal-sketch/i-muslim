@@ -234,7 +234,8 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     // the sizes the page sets in rem grow with the reader's text size here too
     expect(pics.frames.some((f) => { const w = (n: Node): boolean => !!n.tx || (n.k ?? []).some(w); return w(f.n) })).toBe(true)
     expect(tx).toMatch(/calc\(\$\{st\[k\]\} \* var\(--bd-tx, 1\)\)/)
-    expect(tx).toMatch(/cardHijri\(lang, now, offset\)/)
+    // with what the server announced of the two Eids (24 Dec 2026), as the page's own card reads it
+    expect(tx).toMatch(/cardHijri\(lang, now, offset, eids\)/)
     expect(tx).toMatch(/prayerState\(place, now, line\.prefs, line\.today\)/)
     expect(tx).toMatch(/usePlaceName\(place\)/)
     // nothing inherited from the grid (its centred text), and the language kept for the shaping (no `all: initial`)
