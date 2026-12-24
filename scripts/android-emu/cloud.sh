@@ -19,8 +19,17 @@ ID=com.alkhammashtalal.imuslim
 OUT=${OUT:?where the results go}; mkdir -p "$OUT"; RES=$OUT/result.txt
 HERE=$(cd "$(dirname "$0")" && pwd)
 SDK=${ANDROID_HOME:?}; ADB=$SDK/platform-tools/adb; export ANDROID_SERIAL=emulator-5580 ANDROID_AVD_HOME=$HOME/avd OUT
-EPID=; BAD=0
-sh_() { timeout 60 "$ADB" shell "$@"; }
+EPID=; WPID=; BAD=0
+# THE EMULATOR'S OWN CRASH (25 Dec 2026): with «-gpu swiftshader_indirect» the emulator program ended («Segmentation
+# fault») within a minute of the app being opened on Android 14, 15 and 16, eight jobs of eight, and never on 17, whose
+# image draws through ANGLE; `adb logcat` then waits for ever for a phone that is gone, and a job sat to its limit of four
+# hours with nothing checked. So on 14 to 16 the drawing goes through ANGLE on the machine's side («swangle»); a round
+# whose phone ends begins again with the next of these; and every word to the phone has an end of its own.
+#   GPUS: the drawing modes to try, in order (emulator -help-gpu). GPU: the one of this round (set below, not by hand)
+A=${API:-0}; if [ "${A%%.*}" -ge 37 ]; then GPUS=${GPUS:-swiftshader_indirect swangle lavapipe}; else GPUS=${GPUS:-swangle lavapipe swiftshader}; fi
+adb_() { timeout "${T:-60}" "$ADB" "$@"; }
+sh_() { adb_ shell "$@"; }
+living() { case "$(ps -o stat= -p "$EPID" 2>/dev/null)" in '' | Z*) return 1 ;; esac; }
 now() { sh_ date +%s | tr -d '\r'; }
 log() { echo "[phone $(sh_ date +%H:%M:%S 2>/dev/null | tr -d '\r')] $*" | tee -a "$RES"; }
 # verdict <0|1> <what>
@@ -43,12 +52,14 @@ phone() { # the emulator of $API, booted, in Riyadh's time
   mkdir -p "$ANDROID_AVD_HOME"
   yes 2>/dev/null | "$m/sdkmanager" --licenses > /dev/null 2>&1
   "$m/sdkmanager" --install platform-tools emulator "$img" > "$OUT/sdk.log" 2>&1 || { echo "no image $img" >> "$RES"; tail -5 "$OUT/sdk.log"; return 1; }
-  echo no | "$m/avdmanager" create avd -n check -k "$img" -d pixel_6 --force > "$OUT/avd.log" 2>&1 || { echo "no avd" >> "$RES"; tail -5 "$OUT/avd.log"; return 1; }
-  printf 'hw.ramSize=4096\ndisk.dataPartition.size=4G\nhw.keyboard=no\n' >> "$ANDROID_AVD_HOME/check.avd/config.ini"
-  "$SDK/emulator/emulator" -version 2>/dev/null | head -1 >> "$RES"
-  "$SDK/emulator/emulator" -avd check -port 5580 -no-window -no-audio -no-snapshot -no-boot-anim -gpu swiftshader_indirect > "$OUT/emulator.log" 2>&1 &
+  echo no | "$m/avdmanager" create avd -n "check-$GPU" -k "$img" -d pixel_6 --force > "$OUT/avd.log" 2>&1 || { echo "no avd" >> "$RES"; tail -5 "$OUT/avd.log"; return 1; }
+  printf 'hw.ramSize=4096\ndisk.dataPartition.size=4G\nhw.keyboard=no\n' >> "$ANDROID_AVD_HOME/check-$GPU.avd/config.ini"
+  "$SDK/emulator/emulator" -version 2>/dev/null | head -1 >> "$RES"; ulimit -c 0
+  "$SDK/emulator/emulator" -avd "check-$GPU" -port 5580 -no-window -no-audio -no-snapshot -no-boot-anim -gpu "$GPU" > "$OUT/emulator-$GPU.log" 2>&1 &
   EPID=$!
-  timeout 300 "$ADB" wait-for-device || { echo "the emulator did not come up" >> "$RES"; tail -20 "$OUT/emulator.log"; return 1; }
+  # the round ends with the phone: nothing after that moment says anything about the app
+  ( while living; do sleep 3; done; kill -TERM $$ ) & WPID=$!
+  timeout 300 "$ADB" wait-for-device || { echo "the emulator did not come up" >> "$RES"; tail -20 "$OUT/emulator-$GPU.log"; return 1; }
   up || return 1
   sh_ settings put global auto_time_zone 0; sh_ setprop persist.sys.timezone Asia/Riyadh
   sh_ settings put global window_animation_scale 0; sh_ settings put global transition_animation_scale 0
@@ -58,17 +69,19 @@ up() { # booted and root
   local i
   for i in $(seq 1 150); do [ "$(sh_ getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 3; done
   [ "$(sh_ getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] || { echo "not booted" >> "$RES"; return 1; }
-  sleep 10; "$ADB" root > /dev/null; sleep 4; timeout 120 "$ADB" wait-for-device
+  sleep 10; adb_ root > /dev/null; sleep 4; timeout 120 "$ADB" wait-for-device
 }
-inst() { # installed with the permissions asked for at run time, opened once
-  "$ADB" uninstall "$ID" > /dev/null 2>&1; "$ADB" install -r -g "$1" | tail -1 >> "$RES"
-  sh_ am start -W -n "$ID/.MainActivity" > /dev/null; sleep 25; sh_ input keyevent HOME; sleep 4
+inst() { # installed with the permissions asked for at run time, opened once, and the phone still there after it
+  adb_ uninstall "$ID" > /dev/null 2>&1; T=300 adb_ install -r -g "$1" | tail -1 >> "$RES"
+  sh_ am start -W -n "$ID/.MainActivity" > /dev/null; sleep 45; pic first-open; sh_ input keyevent HOME; sleep 15
+  [ -n "$(now)" ] || { echo "the phone no longer answers after the app was opened" >> "$RES"; return 1; }
 }
+ready() { phone && inst "$APK" && return; kill "$WPID" 2>/dev/null; kill -9 "$EPID" 2>/dev/null; exit 99; } # another mode, then
 # the app as swiped away: its process gone, its alarms kept (a forced stop would drop them)
 gone() { sh_ kill -9 "\$(pidof $ID)" 2> /dev/null; sleep 1; }
 asleep() { sh_ input keyevent HOME; sleep 2; sh_ input keyevent KEYCODE_SLEEP; sleep 1; }
 awake() { sh_ input keyevent KEYCODE_WAKEUP; sleep 1; sh_ wm dismiss-keyguard; sleep 2; }
-pic() { timeout 60 "$ADB" exec-out screencap -p > "$OUT/$1.png"; }
+pic() { adb_ exec-out screencap -p > "$OUT/$1.png"; }
 crashes() { local n; n=$(sh_ logcat -d -b crash | grep -c "$ID"); verdict "$([ "$n" = 0 ] && echo 0 || echo 1)" "no crash of the app in the log ($n lines)"; }
 
 # ---- «منبّه السحور» without the grant
@@ -94,17 +107,17 @@ rings() {
 }
 exact() {
   local r c
-  phone && inst "$APK" || return 1
+  ready
   sh_ appops set "$ID" SCHEDULE_EXACT_ALARM deny; sleep 2
   log "exact alarms: $(sh_ appops get "$ID" SCHEDULE_EXACT_ALARM | tr -d '\r' | tail -1); bucket $(sh_ am get-standby-bucket "$ID" | tr -d '\r')"
-  "$ADB" logcat -c
+  adb_ logcat -c
   rings 420 3900; r=$?
   verdict $r "rings by itself, the app closed, the screen locked (${LATE:-never} s after its time)"
   if [ $r = 0 ]; then
     sleep 4; c=$(players); log "sounds: ${c:-none}; service $(service), notification $(note)"
     verdict "$(echo "$c" | grep -q USAGE_ALARM && echo 0 || echo 1)" "with the alarm's own sound"
     awake; sh_ cmd statusbar expand-notifications; sleep 3; pic exact-shade
-    sh_ uiautomator dump /sdcard/u.xml > /dev/null 2>&1; "$ADB" pull /sdcard/u.xml "$OUT/shade.xml" > /dev/null 2>&1
+    sh_ uiautomator dump /sdcard/u.xml > /dev/null 2>&1; adb_ pull /sdcard/u.xml "$OUT/shade.xml" > /dev/null 2>&1
     verdict "$(grep -q 'غفوة' "$OUT/shade.xml" && grep -q 'إيقاف' "$OUT/shade.xml" && echo 0 || echo 1)" "«غفوة» and «إيقاف» on it"
     press 'غفوة'; sleep 4; c=$(players)
     verdict "$([ "$(note)" = 0 ] && ! echo "$c" | grep -q USAGE_ALARM && echo 0 || echo 1)" "«غفوة» silences it at once (${c:-no sound})"
@@ -139,7 +152,7 @@ exact() {
   crashes
 }
 press() { # the button of that word on the screen
-  sh_ uiautomator dump /sdcard/u.xml > /dev/null 2>&1; "$ADB" pull /sdcard/u.xml "$OUT/u.xml" > /dev/null 2>&1
+  sh_ uiautomator dump /sdcard/u.xml > /dev/null 2>&1; adb_ pull /sdcard/u.xml "$OUT/u.xml" > /dev/null 2>&1
   local xy; xy=$(python3 -I - "$OUT/u.xml" "$1" <<'Y'
 import re,sys
 for m in re.finditer(r'<node [^>]*>',open(sys.argv[1],encoding='utf-8',errors='ignore').read()):
@@ -165,8 +178,8 @@ print("<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n<string 
 Y
   local U; U=$(sh_ stat -c %u /data/data/$ID | tr -d '\r'); gone
   sh_ mkdir -p /data/data/$ID/files/sounds /data/data/$ID/shared_prefs
-  "$ADB" push "$OUT/tone.wav" /data/data/$ID/files/sounds/muslim-test-000000000000.wav > /dev/null
-  "$ADB" push "$OUT/prefs.xml" /data/data/$ID/shared_prefs/muslim.adhanAlarms.xml > /dev/null
+  adb_ push "$OUT/tone.wav" /data/data/$ID/files/sounds/muslim-test-000000000000.wav > /dev/null
+  adb_ push "$OUT/prefs.xml" /data/data/$ID/shared_prefs/muslim.adhanAlarms.xml > /dev/null
   sh_ chown -R $U:$U /data/data/$ID/files /data/data/$ID/shared_prefs; sh_ restorecon -R /data/data/$ID > /dev/null 2>&1
   sh_ am broadcast -f 32 -n $ID/.adhan.AdhanReceiver -a android.intent.action.TIME_SET > /dev/null; sleep 3
 }
@@ -195,7 +208,7 @@ restarted() {
   sh_ setprop persist.logd.size 16M
   plan 41:0:600; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 720 > /dev/null; sleep 4; n=$(now)
   sh_ dumpsys alarm > "$OUT/alarm-before.txt"; log "set before it: $(setnow alarm-before.txt)"
-  "$ADB" reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s"
+  adb_ reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s"
   while b=$(sh_ logcat -d -b events | grep am_proc_start | grep -m1 "$ID" | tr -d '\r'); [ -z "$b" ] && [ "$(now)" -lt $((n + 560)) ]; do sleep 5; done
   log "the app first woken: ${b:-not in 560 s}"
   sleep 8; sh_ dumpsys alarm > "$OUT/alarm-after.txt"; log "set $(($(now) - n)) s after: $(setnow alarm-after.txt)"
@@ -203,22 +216,22 @@ restarted() {
   sh_ logcat -d -b all > "$OUT/restart-log.txt"
   gone; while [ "$(now)" -lt $((n + 716)) ]; do sleep 2; done; sounding 45; heard restart-suhoor USAGE_ALARM; hard restart; quiet_
 }
-adhan() { log "== the adhan, the app closed, the screen locked ($1)"; "$ADB" logcat -c; plan 40:0:70; asleep; sleep 75; heard "adhan-$1" 'USAGE_[A-Z_]+'; hard "adhan-$1"; quiet_; }
-suhoor() { log "== the suhoor alarm, the app closed, the screen locked ($1)"; "$ADB" logcat -c; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 90 > /dev/null; sleep 4; gone; asleep; sleep 95; heard "suhoor-$1" USAGE_ALARM; awake; pic "suhoor-$1"; hard "suhoor-$1"; quiet_; }
+adhan() { log "== the adhan, the app closed, the screen locked ($1)"; adb_ logcat -c; plan 40:0:70; asleep; sleep 75; heard "adhan-$1" 'USAGE_[A-Z_]+'; hard "adhan-$1"; quiet_; }
+suhoor() { log "== the suhoor alarm, the app closed, the screen locked ($1)"; adb_ logcat -c; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 90 > /dev/null; sleep 4; gone; asleep; sleep 95; heard "suhoor-$1" USAGE_ALARM; awake; pic "suhoor-$1"; hard "suhoor-$1"; quiet_; }
 recite() {
-  log "== the recitation, home, then the screen locked ($1)"; "$ADB" logcat -c; awake
+  log "== the recitation, home, then the screen locked ($1)"; adb_ logcat -c; awake
   node "$HERE/page.mjs" listen || { BAD=1; return; }
   sleep 14; heard "recite-$1-open" USAGE_MEDIA; asleep; sleep 45; heard "recite-$1-locked" USAGE_MEDIA; hard "recite-$1"; quiet_
 }
 audio() {
-  tone; phone && inst "$APK" || return 1
+  tone; ready
   # the welcome behind it, as a user who has been through it (page.mjs seeds the same)
   node "$HERE/page.mjs" seed || true
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
   adhan default; suhoor default; recite default
   restarted
   log "== the exact-alarm grant withdrawn: the prayer's notification with its sound"
-  "$ADB" logcat -b events -c; plan 42:1:90; sh_ appops set $ID SCHEDULE_EXACT_ALARM deny; sleep 170; "$ADB" logcat -d -b events > "$OUT/events.txt"
+  adb_ logcat -b events -c; plan 42:1:90; sh_ appops set $ID SCHEDULE_EXACT_ALARM deny; sleep 170; adb_ logcat -d -b events > "$OUT/events.txt"
   verdict "$(grep -q 'notification_enqueue.*,42,adhan-guard,' "$OUT/events.txt" && echo 0 || echo 1)" "the prayer's notification comes ($(grep 'notification_alert:.*|42|adhan-guard|' "$OUT/events.txt" | tail -1 | cut -c1-160))"
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow
   if [ "${API%%.*}" -ge 37 ]; then for m in enable throw; do log "#### hardening $m: $(sh_ cmd audio set-enable-hardening $m 2>&1 | tr -d '\r')"; adhan $m; suhoor $m; recite $m; done; fi
@@ -226,7 +239,7 @@ audio() {
 }
 
 restart() {
-  tone; phone && inst "$APK" || return 1
+  tone; ready
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
   restarted; crashes
 }
@@ -268,7 +281,7 @@ givenback() {
   sleep 5; timeout 300 node "$HERE/page.mjs" welcome "given back after the tap, opened from the $how" || BAD=1; pic "tap-given-back-$how"
 }
 tap() {
-  tone; phone && inst "$APK" || return 1
+  tone; ready
   timeout 300 node "$HERE/page.mjs" seed || true
   sh_ settings put global auto_time 0; sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
   sh_ date -u 021514002027.00 > /dev/null; sleep 3; log "the phone's day: $(sh_ date | tr -d '\r') (8 Ramadan 1448 on the calendar)"
@@ -288,13 +301,24 @@ tap() {
 }
 
 back() {
-  phone && inst "$APK" || return 1
+  ready
   timeout 3000 node "$HERE/page.mjs" back || { [ $? = 124 ] && log "FAIL the back round: not done in 50 minutes, stopped after the line above"; BAD=1; }
 }
 
 case "${1:-}" in build | back | exact | audio | restart | tap) ;; *) echo "cloud.sh build | back | exact | audio | restart | tap" >&2; exit 2 ;; esac
-[ "$1" = build ] || { API=${API:?}; APK=${APK:?}; date > "$RES"; }
+if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
+  : "${API:?}" "${APK:?}"; date > "$RES"; r=99
+  for g in $GPUS; do
+    echo "---- $1 on $API, drawn with -gpu $g" >> "$RES"; GPU=$g bash "$0" "$1"; r=$?; [ $r = 99 ] || break
+    echo "---- no phone with -gpu $g: the emulator program itself ended, or did not come up (nothing about the app; what failed after the phone's last answer does not count)" | tee -a "$RES"; adb_ kill-server
+  done
+  echo; cat "$RES"; exit $r
+fi
+trap 'exit 99' TERM
 "$1"; r=$?
-[ -n "$EPID" ] && { "$ADB" logcat -d > "$OUT/logcat.txt" 2>/dev/null; "$ADB" emu kill > /dev/null 2>&1; }
-echo; echo "---- $1 ${API:-}"; cat "$RES"
+if [ -n "$EPID" ]; then
+  living || exit 99
+  kill "$WPID" 2>/dev/null; T=120 adb_ logcat -d > "$OUT/logcat.txt" 2>/dev/null; adb_ emu kill > /dev/null 2>&1
+fi
+[ "$1" = build ] && { echo; cat "$RES"; }
 [ $r = 0 ] && [ $BAD = 0 ]
