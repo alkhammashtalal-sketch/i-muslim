@@ -22,7 +22,7 @@ import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
 import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS, THEMES, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, U0, U1, uOf, xy, type Box, type SkyKey, type Times } from '../mihrab/sunpath'
-import { sparklePts, type PrayerKey } from '../mihrab/geo'
+import { starPts, type PrayerKey } from '../mihrab/geo'
 import GEO from '../mihrab/geometry.gen.json'
 import { clockOf, Colophon, Framed, type MihrabHeader } from '../mihrab/MihrabHome'
 import type { HeroInfo, LookChunk } from '../sections/parts'
@@ -215,7 +215,7 @@ export function Sky1Next({ lang, times, now, onCity }: { lang: string; times: Ti
           return (
             <g key={k} data-prayer={k}>
               {k === 'fajr' ? (
-                <polygon points={sparklePts(x, y, isNext ? 7 : 6, 0.28)} fill={isNext ? '#f0b464' : '#fff'} stroke="#b8913f" strokeWidth="1" />
+                <polygon points={starPts(x, y, isNext ? 6.4 : 5.4)} fill={isNext ? '#f0b464' : '#fff'} stroke="#b8913f" strokeWidth="1" />
               ) : k === 'isha' ? (
                 <g transform={`translate(${(x - 6.5).toFixed(1)} ${(y - 6.5).toFixed(1)}) scale(1.3)`}>
                   <path d="M6.2 .6a4.6 4.6 0 1 0 3.4 7.8A3.7 3.7 0 0 1 6.2 .6z" fill={isNext ? '#f0b464' : '#fff'} stroke="#b8913f" strokeWidth=".8" />

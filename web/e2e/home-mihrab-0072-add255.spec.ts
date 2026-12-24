@@ -269,17 +269,17 @@ test.describe('stage C fixes: the hero’s weather, and one title per card', () 
         JSON.stringify({ lat: 24.7, lng: 46.7, fetched: Date.parse('2026-11-20T10:05:00Z'), time, cloud: Array(n).fill(5), precip: Array(n).fill(0), code: Array(n).fill(0), temp: Array(n).fill(27.2) }),
       )
     })
-  test('with weather: «الرياض ✦ صحو ٢٧°», the «°» after the number as on the board', async ({ page }) => {
+  test('with weather: «الرياض، صحو ٢٧°» (no «✦» on the home: 24 December, round 2, item 2), the «°» after the number as on the board', async ({ page }) => {
     await seedWeather(page)
     await open(page, { at: '13:00' })
     const city = page.locator('[data-testid=mihrab-date] .mh-city')
-    await expect(city).toHaveText(/^الرياض ✦ \S+ \u2067٢٧°\u2069$/)
+    await expect(city).toHaveText(/^الرياض، \S+ \u2067٢٧°\u2069$/)
     expect(await degreeSide(page, '[data-testid=mihrab-date] .mh-city')).toBe('left')
   })
-  test('with weather, in English: «Riyadh ✦ … 27°», the «°» right of the number', async ({ page }) => {
+  test('with weather, in English: «Riyadh · … 27°», the «°» right of the number', async ({ page }) => {
     await seedWeather(page)
     await open(page, { lang: 'en', at: '13:00' })
-    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText(/ ✦ .+ \u206627°\u2069$/)
+    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText(/ · .+ \u206627°\u2069$/)
     expect(await degreeSide(page, '[data-testid=mihrab-date] .mh-city')).toBe('right')
   })
   test('without weather: the city alone', async ({ page }) => {

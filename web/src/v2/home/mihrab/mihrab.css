@@ -497,8 +497,18 @@
   color: #13306b;
   text-decoration: none;
 }
-/* on a day with that line, eight points over it by the letters' ink and eight under it, so the next prayer's name stands over
- * the app's bar (the sky's foot gives the rest: foot.ts); a day without it keeps its own air */
+/* (its star, and the full sky's pill's: Star8.tsx) */
+.mh-star8 {
+  display: inline-block;
+  vertical-align: -1px;
+  margin-inline-end: 6px;
+}
+/* on a day with that line it stands in the place of the hint «اضغط لترى اتجاه القبلة» (the medallion is tapped as ever, and the
+ * compass, once it is on, says its word there), eight points under the medallion and over the band, so the next prayer's line
+ * stands over the app's bar (the sky's foot gives the rest, and its own air: foot.ts); a day without it keeps its own */
+.mh-page[data-line] .mh-qlabel.is-off {
+  display: none;
+}
 .mh-page[data-line] .mh-occ {
   margin-top: 5px;
 }

@@ -23,11 +23,13 @@ import { useHijriOffset } from '../../../daily/hijri-offset'
 import { useDayLine, useDaySky } from '../../../daily/day-clock'
 import { PlaceSheet, usePlace, usePlaceName } from '../../../daily/place'
 import { TODAY } from '../../../daily/strings-today'
+import { countSepOf } from '../../../daily/arabic-marks'
 import { courtLine } from '../../../daily/court-line'
 import { timeOf } from '../../../daily/format'
 import { PUSH_TEXT } from '../../../../daily/notify-text'
 import { useEids } from '../../../../occasions/eid-store'
 import { cardHijri, occasionWhen } from '../../occasions'
+import { Star8 } from '../../mihrab/Star8'
 import { HOME } from '../../strings'
 import { hadithPath, navigate } from '../../../../quran/route'
 import { bodies } from '../engine/astro'
@@ -561,7 +563,7 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
   const cityLine = place ? placeName : lang === 'ar' ? STAND_IN.name : null
   const states = creditText(lang).states as Record<string, string>
   const wxName = wx ? (states[wx] ?? t.wx[wx as keyof typeof t.wx]) : null
-  const wxLine = place && wxNow ? [wxName, wxNow.temp != null ? tempText(lang, wxNow.temp) : null].filter(Boolean).join(' ✦ ') : null
+  const wxLine = place && wxNow ? [wxName, wxNow.temp != null ? tempText(lang, wxNow.temp) : null].filter(Boolean).join(countSepOf(lang)) : null
   const maghrib = line.today?.maghrib
   const pill = !!place && maghribPill(now.getTime(), maghrib?.getTime() ?? null, still)
   // the occasion's pill in the sky: then the line under the ask card does not say it again (decision 265 (أ) §5)
@@ -640,7 +642,9 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
             </button>
           ) : pill && maghrib ? (
             <p className="sf-pill sf-maghrib" data-testid="sky-maghrib-pill">
-              {fill(push.now, { p: push.prayer.maghrib })} ✦ <bdi>{timeOf(maghrib, lang, place.timeZone)}</bdi>
+              {fill(push.now, { p: push.prayer.maghrib })}
+              {countSepOf(lang)}
+              <bdi>{timeOf(maghrib, lang, place.timeZone)}</bdi>
             </p>
           ) : unsaid ? (
             // «١ شوال» by the calendar alone: the announcement decides (home/occasions.ts cardHijri)
@@ -650,7 +654,7 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
           ) : occ && !wet ? (
             // the Rain board has no pill: the rain's line takes its place (decision 265 (أ) §4)
             <a className="sf-pill sf-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="sky-occasion">
-              <span aria-hidden="true">✦ </span>
+              <Star8 />
               {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
               <svg className="sf-chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
                 <path d="m15 6-6 6 6 6" />
@@ -683,14 +687,14 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
           <a className="sky-rain-line sf-line" href={`/hadith/${RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${RAIN.id}`))} data-testid="sky-rain-line" lang="ar" dir="rtl">
             <span className="sky-rain-text">{RAIN.hadeeth}</span>
             <span className="sky-rain-ref">
-              {RAIN.grade} ✦ {RAIN.attribution}
+              {RAIN.grade}، {RAIN.attribution}
             </span>
           </a>
         ) : wx === 'after' ? (
           <a className="sky-rain-line sf-line" href={`/hadith/${AFTER_RAIN.id}`} onClick={(e) => (e.preventDefault(), navigate(`/hadith/${AFTER_RAIN.id}`))} data-testid="sky-after-rain-line" lang="ar" dir="rtl">
             <span className="sky-rain-text">«{AFTER_RAIN.words}»</span>
             <span className="sky-rain-ref">
-              {AFTER_RAIN.grade} ✦ {AFTER_RAIN.attribution}
+              {AFTER_RAIN.grade}، {AFTER_RAIN.attribution}
             </span>
           </a>
         ) : null}

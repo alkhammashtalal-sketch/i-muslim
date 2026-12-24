@@ -1,6 +1,6 @@
 // The geometry of the approved home «السماء في المحراب» (add-on 0072-add255 §2, board HomeFinal2), ported from the board's
 // own generators (relay/w1/0072-review-queue/home-final/src: gen3 Arch, star_pts, geo_pattern, cartouche_d, palmette,
-// glyph; gen7 sun_emblem, crescent_emblem, sparkle; gen8 kaaba, medal_svg). The maths as it is, not redrawn: the same
+// glyph; gen7 sun_emblem, crescent_emblem; gen8 kaaba, medal_svg). The maths as it is, not redrawn: the same
 // numbers, the same rounding, so the paths equal the board's (worker/test/home-mihrab-0072-add255.test.ts compares them
 // with the board's own output, web/src/v2/home/mihrab/geometry.gen.json). Coordinates are the board's, for 430 wide.
 // No React here.
@@ -194,23 +194,6 @@ export function palmetteD(cx: number, cy: number, s = 1): string {
     `C${f1(cx - 2 * s)} ${f1(cy + 14 * s)} ${f1(cx - 6 * s)} ${f1(cy + 13 * s)} ${f1(cx - 9 * s)} ${f1(cy + 8 * s)} ` +
     `C${f1(cx - 12 * s)} ${f1(cy + 2 * s)} ${f1(cx - 9 * s)} ${f1(cy - 8 * s)} ${f1(cx)} ${f1(cy - 15 * s)} Z`
   )
-}
-
-/** gen7.sparkle (r·.26) and gen5.sparkle (r·.28): the four-pointed star's points. */
-export function sparklePts(x: number, y: number, r: number, k = 0.26): string {
-  const q = (v: number) => +v.toFixed(6)
-  return [
-    [x, y - r],
-    [x + r * k, y - r * k],
-    [x + r, y],
-    [x + r * k, y + r * k],
-    [x, y + r],
-    [x - r * k, y + r * k],
-    [x - r, y],
-    [x - r * k, y - r * k],
-  ]
-    .map(([a, b]) => `${q(a)},${q(b)}`)
-    .join(' ')
 }
 
 /** gen7.sun_emblem's 40 rays. */

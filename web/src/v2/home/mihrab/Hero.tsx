@@ -6,7 +6,7 @@
 // sits at least 8 pt below its top inset (the Dynamic Island never covers it).
 import { useEffect, useId, useLayoutEffect, useMemo, useRef, type ReactNode, type RefObject } from 'react'
 import GEO from './geometry.gen.json'
-import { Arch, ArchP, G, G2, GD, GL, LAP, bandD, cartoucheD, crescentD, lattice, sparklePts, starPts, sunRays, type LatticeShape } from './geo'
+import { Arch, ArchP, G, G2, GD, GL, LAP, bandD, cartoucheD, crescentD, lattice, starPts, sunRays, type LatticeShape } from './geo'
 import { BOX, KINDS, THEMES, U0, U1, alt, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type Box, type SkyKey, type Times } from './sunpath'
 import type { PrayerKey } from './geo'
 import { moonLit, moonPath } from '../../occasions-art/model'
@@ -179,7 +179,7 @@ function SunPath({ sky, times, now, next, names, at, cut }: { sky: SkyKey; times
         return (
           <g key={k} data-prayer={k}>
             {k === next && <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r={k === 'isha' || k === 'fajr' ? 7 : 5.2} fill="none" stroke="#ffd98f" strokeWidth="1.8" />}
-            {k === 'isha' ? <Crescent x={x} y={y} s={1.15} color={T.dot} /> : k === 'fajr' ? <polygon points={sparklePts(x, y, 5.2, 0.28)} fill={T.dot} /> : k !== next ? <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="2.8" fill={T.dot} /> : null}
+            {k === 'isha' ? <Crescent x={x} y={y} s={1.15} color={T.dot} /> : k === 'fajr' ? <polygon points={starPts(x, y, 5.2)} fill={T.dot} /> : k !== next ? <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r="2.8" fill={T.dot} /> : null}
           </g>
         )
       })}
@@ -224,7 +224,7 @@ const IWAN_INNER = IWAN.offsetD(6)
 const BAND_RING = bandD(BAND, 0, 15)
 const BAND_O15 = BAND.offsetD(15)
 const BAND_O19 = BAND.offsetD(19)
-/** gen7 'icon': the gold sparkles scattered in the spandrels. */
+/** gen7 'icon': the gold scattered in the spandrels: round grains (24 December, round 2, item 2), no more four-pointed sparkles. */
 const ICON_SPARKLES: [number, number, number][] = [
   [22, 124, 2.6], [96, 138, 2.4], [30, 232, 2.2], [60, 268, 2], [408, 124, 2.6], [334, 138, 2.4], [402, 232, 2.2], [372, 268, 2], [150, 112, 2.2], [280, 112, 2.2],
 ]
@@ -401,9 +401,9 @@ function Frame({ day, arch = 'lobed', crest = 'dawn', occ }: { day: boolean; arc
         </>
       )}
       {crest === 'dawn' &&
-        SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill="#fff1c8" opacity=".95" />)}
+        SPARKLES.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={(r * 0.42).toFixed(2)} fill="#fff1c8" opacity=".95" />)}
       {crest === 'icon' &&
-        ICON_SPARKLES.map(([x, y, r], i) => <polygon key={i} points={sparklePts(x, y, r)} fill={GL} opacity=".85" />)}
+        ICON_SPARKLES.map(([x, y, r], i) => <circle key={i} cx={x} cy={y} r={(r * 0.42).toFixed(2)} fill={GL} opacity=".85" />)}
       {/* the room above the hero on the home (talal-1216 §2, mihrab.css): the frame's top strip, ROOM high, mirrored at
           its top edge. There the frame is the spandrel alone over the whole width (the arch's apex is lower, at 130 or
           more): the lapis (the picture itself, as the pattern lays it from 0 0) and the lattice. Clipped by a clip path,

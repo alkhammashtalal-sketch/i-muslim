@@ -20,6 +20,7 @@ import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
 import { useEids } from '../../../occasions/eid-store'
+import { countSepOf } from '../../daily/arabic-marks'
 import { cardHijri, occasionWhen, SIGHTED } from '../occasions'
 import { HOME } from '../strings'
 import { hadithPath, navigate } from '../../../quran/route'
@@ -42,6 +43,7 @@ import { watchStatusGround } from './status-ground'
 import { useFoot } from './foot'
 import { HB, Hero, LapisPattern, archLine, type ArchKind, type CrestKind, type HeroData, type HeroOccasion } from './Hero'
 import { KaabaMedal } from './Kaaba'
+import { Star8 } from './Star8'
 import { TitleBand } from './TitleBand'
 import { NameDome } from './NameDome'
 import { useFit } from './fit'
@@ -591,7 +593,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const states = creditText(lang).states as Record<string, string>
   const wxName = wx ? (states[wx] ?? st.wx[wx as keyof typeof st.wx]) : null
   const cityLine = place ? placeName : lang === 'ar' ? STAND_IN.name : null
-  const top = [cityLine, wxName && wxNow?.temp != null ? `${wxName} ${tempText(lang, wxNow.temp)}` : wxName].filter(Boolean).join(' ✦ ')
+  const top = [cityLine, wxName && wxNow?.temp != null ? `${wxName} ${tempText(lang, wxNow.temp)}` : wxName].filter(Boolean).join(countSepOf(lang))
   const { disc: hijri, occasion: occ, unsaid } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
   const gDate = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const s = HOME[lang]
@@ -690,7 +692,8 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     <>
       <a className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
         <span ref={occRef} className="mh-fit">
-          ✦ {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
+          <Star8 />
+          {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
         </span>
       </a>
       {/* the day before Ramadan or Arafah by the calendar, and its first: that the announcement decides, as on the day's card

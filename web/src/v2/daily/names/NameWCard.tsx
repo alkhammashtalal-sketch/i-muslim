@@ -3,7 +3,7 @@
 // - folded: the widget's first page through the card's sky: the shamsa at 146 × s (the widgets' medallion.png, whole,
 //   melting into the sky by the widget's mask), the name in its disc shrunk as NameInDisc does (never cut), the stars
 //   of seed 21 off the widget's clear places (the oval round the shamsa, the rect of its line), SkyLight by the time of
-//   day, the gold band; under it one paper row «الشاهد ✦ <سورة آية>» and the open mark;
+//   day, the gold band; under it one paper row «الشاهد، <سورة آية>» and the open mark;
 // - open: the same sky (its arrow turned), then the widget's large pages one at a time (native/widget-names.ts
 //   namePages, the texts the widget shows, read by their ids): «الشاهد» and the whole ayah first, «شارك» (the name's
 //   share image), the dots, and «التالي» with its chevron to the reading's end; «المزيد عن هذا الاسم» opens the
@@ -20,7 +20,7 @@ import { namePath, numLabel, type NameDay } from './name-day-api'
 import { SHAMSA_SRC } from './NameCard'
 import { NAME_CARD } from './strings-name-card'
 import { NAME_DAY } from './strings-name-day'
-import { sepOf } from '../arabic-marks'
+import { countSepOf } from '../arabic-marks'
 import { useDaySky } from '../day-clock'
 import { langDir } from '../../../../../shared/langs'
 import { lightOf } from '../../home/wcard/wcard-model'
@@ -104,7 +104,7 @@ function NameSky({ d, open }: { d: NameDay; open: boolean }) {
   const c = NAME_CARD[lang] ?? NAME_CARD.ar
   const num = numFmt(lang)
   const place = numLabel(d.entry, num)
-  const line = [place && fmt(c.ofCount, { n: place, count: num(d.count) }), (NAME_DAY[lang] ?? NAME_DAY.ar).title].filter(Boolean).join(' ✦ ')
+  const line = [place && fmt(c.ofCount, { n: place, count: num(d.count) }), (NAME_DAY[lang] ?? NAME_DAY.ar).title].filter(Boolean).join(countSepOf(lang))
   return (
     <WSky as="span" seed={21} clear={NAME_CLEAR} className={`wc-namesky${open ? ' is-open' : ''}`} testId="wc-name-sky">
       <span className="wc-shamsa" aria-hidden="true">
@@ -293,7 +293,7 @@ export function NamePagesBody({ d }: { d: NameDay }) {
       </span>
       <span className="sr-only" aria-live="polite">
         {pages[at].label}
-        {sepOf(lang)}
+        {countSepOf(lang)}
         {fmt(w.navPage, { b: '', n: num(at + 1), t: num(pages.length) }).replace(/^[\s،,]+/, '')}
       </span>
     </CardBody>
