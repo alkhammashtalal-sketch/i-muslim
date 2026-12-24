@@ -3899,6 +3899,15 @@
   "buildSub": "Ikaw ang pumili ng bawat bahagi",
   "preview": "Silip"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Anyo sa mga natatanging araw",
+  "lookHint": "Sa Ramaḍān at sa dalawang ʿĪd, ang home at ang pahina ng Ramaḍān ay napapalamutian ng mga nakasabit na parol o bituin, pagkatapos ay bumabalik sa dati.",
+  "nextLine": "Susunod na ṣalāh: {p}, {when}",
+  "suhoorIftar": "Suḥūr at ifṭār",
+  "allTimes": "Lahat ng oras",
+  "greetMeaning": "Tanggapin nawa ni Allāh mula sa amin at mula sa iyo",
+  "eidGuidance": "Ang kanyang patnubay ﷺ sa ʿĪd"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ang mga huling tanong mo",
   "clearRecent": "Burahin ang mga ito",
@@ -3922,14 +3931,5 @@
   "answersNote": "Ang mga naka-save mong sagot ay nananatili sa iyong device at hindi umaabot sa amin.",
   "setKeep": "Itago ang mga huling tanong ko sa aking device",
   "setKeepHint": "Kapag pinatay ito, mabubura ang mga huling tanong mo."
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "Anyo sa mga natatanging araw",
-  "lookHint": "Sa Ramaḍān at sa dalawang ʿĪd, ang home at ang pahina ng Ramaḍān ay napapalamutian ng mga nakasabit na parol o bituin, pagkatapos ay bumabalik sa dati.",
-  "nextLine": "Susunod na ṣalāh: {p}, {when}",
-  "suhoorIftar": "Suḥūr at ifṭār",
-  "allTimes": "Lahat ng oras",
-  "greetMeaning": "Tanggapin nawa ni Allāh mula sa amin at mula sa iyo",
-  "eidGuidance": "Ang kanyang patnubay ﷺ sa ʿĪd"
  }
 }

@@ -3966,6 +3966,15 @@
   "buildSub": "Scegli tu ogni parte",
   "preview": "Anteprima"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Aspetto delle ricorrenze",
+  "lookHint": "Nel Ramadan e nelle due feste di Eid la pagina iniziale e quella del Ramadan si adornano di lanterne o stelle appese, poi tornano come prima.",
+  "nextLine": "Prossima preghiera: {p}, {when}",
+  "suhoorIftar": "Suhur e iftar",
+  "allTimes": "Tutti gli orari",
+  "greetMeaning": "Che Allah accetti da noi e da te",
+  "eidGuidance": "La sua guida ﷺ nel giorno di Eid"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Le tue domande recenti",
   "clearRecent": "Cancellale",
@@ -3989,14 +3998,5 @@
   "answersNote": "Le tue risposte salvate restano sul tuo dispositivo e non ci raggiungono.",
   "setKeep": "Conserva le mie domande recenti sul mio dispositivo",
   "setKeepHint": "Disattivarlo cancella le tue domande recenti."
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "Aspetto delle ricorrenze",
-  "lookHint": "Nel Ramadan e nelle due feste di Eid la pagina iniziale e quella del Ramadan si adornano di lanterne o stelle appese, poi tornano come prima.",
-  "nextLine": "Prossima preghiera: {p}, {when}",
-  "suhoorIftar": "Suhur e iftar",
-  "allTimes": "Tutti gli orari",
-  "greetMeaning": "Che Allah accetti da noi e da te",
-  "eidGuidance": "La sua guida ﷺ nel giorno di Eid"
  }
 }

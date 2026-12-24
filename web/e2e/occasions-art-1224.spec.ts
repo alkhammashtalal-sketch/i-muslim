@@ -12,7 +12,7 @@ import { expect, test, type Page } from '@playwright/test'
 
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00' }
+const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -183,8 +183,9 @@ test('the Ramadan page: the mihrab’s two lanterns clear of its texts; the dhik
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
       }
   }
-  await open(page, 'day', '/today/ramadan?lang=ar')
-  await expect(page.locator('[data-testid=ramadan-iftar] .rmh-dhikr')).toHaveText('ذهب الظمأُ، وابتلت العروق، وثبت الأجر إن شاء الله')
+  // the page's own section of the iftar (Ramadan 1.4.0: open from Asr to Isha, or when its notification asks for it)
+  await open(page, 'day', '/today/ramadan?part=iftar&lang=ar')
+  await expect(page.locator('[data-testid=ramadan-iftar] [data-testid=mq-words]')).toHaveText('«ذهب الظمأُ، وابتلت العروق، وثبت الأجر إن شاء الله»')
   await expect(page.locator('[data-testid=ramadan-table] tbody tr')).toHaveCount(29)
   await expect(page.locator('[data-testid=ramadan-fatwa] h3')).toHaveText('حكم الإمساكيات التي توزع في شهر رمضان')
 })
@@ -279,10 +280,100 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
       const l = await lines(page)
       const at = `${lang} ${when} ${JSON.stringify(l)}`
       const down = [l.medal, l.label, l.band, l.big, ...(l.meaning ? [l.meaning] : []), l.next, l.bar]
-      for (let i = 1; i < down.length; i++) expect(down[i][0] - down[i - 1][1], `${i} ${at}`).toBeGreaterThanOrEqual(1)
+      // eight points of ink between every two of them (the council, item 14); the last over the app's bar
+      for (let i = 1; i < down.length; i++) expect(down[i][0] - down[i - 1][1], `${i} ${at}`).toBeGreaterThanOrEqual(i < down.length - 1 ? 7.5 : 1)
       expect(!!l.meaning, at).toBe(when === 'fitr' && lang !== 'ar')
       await page.close()
     }
+})
+
+// every language of the app (shared/langs.ts), for what a longer word or taller letters could break
+const ALL = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'am', 'az', 'bs', 'de', 'fa', 'ha', 'it', 'ja', 'ku', 'ml', 'ps', 'pt', 'ru', 'so', 'sw', 'ta', 'th', 'tl', 'uz', 'vi', 'yo', 'zh']
+
+test('no star within ten points of a letter in the mihrab, in the 32 languages', async ({ page }) => {
+  test.setTimeout(420_000)
+  await phone(page, [390, 844, 47], 34)
+  for (const lang of ALL) {
+    await open(page, 'dark', `/?lang=${lang}`)
+    await page.waitForSelector('.mh-stars circle', { state: 'attached' })
+    await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(300)
+    const r = await page.evaluate(() => {
+      const hero = document.querySelector('.mh-hero-in')!
+      const texts: { t: string; r: DOMRect }[] = []
+      const g = document.createElement('canvas').getContext('2d')!
+      const walk = document.createTreeWalker(hero, NodeFilter.SHOW_TEXT)
+      for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+        const p = n.parentElement!
+        if (!n.textContent?.trim() || p.closest('.sr-only, .oa, defs, style')) continue
+        const range = document.createRange()
+        range.selectNodeContents(n)
+        const cs = getComputedStyle(p)
+        g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+        const m = g.measureText(n.textContent.trim())
+        for (const b of range.getClientRects()) {
+          // the letters themselves, about their baseline
+          const k = b.height / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent)
+          const base = b.top + m.fontBoundingBoxAscent * k
+          if (b.width > 1) texts.push({ t: n.textContent.trim(), r: new DOMRect(b.left, base - m.actualBoundingBoxAscent * k, b.width, (m.actualBoundingBoxAscent + m.actualBoundingBoxDescent) * k) })
+        }
+      }
+      let least = 1e3
+      let by = ''
+      let shown = 0
+      for (const c of hero.querySelectorAll<SVGCircleElement>('.mh-stars circle')) {
+        if (getComputedStyle(c).visibility !== 'visible') continue
+        shown++
+        const s = c.getBoundingClientRect()
+        for (const { t, r } of texts) {
+          const d = Math.hypot(Math.max(r.left - s.right, s.left - r.right, 0), Math.max(r.top - s.bottom, s.top - r.bottom, 0))
+          if (d < least) [least, by] = [d, t]
+        }
+      }
+      return { least, by, shown, texts: texts.length }
+    })
+    expect(r.texts, lang).toBeGreaterThan(8)
+    expect(r.shown, lang).toBeGreaterThan(40)
+    expect(r.least, `${lang} ${JSON.stringify(r)}`).toBeGreaterThanOrEqual(9.9)
+  }
+})
+
+test('a phone under 700 points high, in the 32 languages: the occasion’s name and its first line over the app’s bar, nothing scrolled; on an ordinary day the next occasion’s line', async ({ page }) => {
+  test.setTimeout(600_000)
+  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  await phone(page, [375, 667, 20])
+  const low: string[] = []
+  for (const lang of ALL)
+    for (const when of ['night', 'fitr', 'normal'] as const) {
+      await open(page, when, `/?lang=${lang}`)
+      await page.waitForSelector(when === 'normal' ? '[data-testid=mihrab-occasion]' : '[data-testid=occ-big]')
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(500)
+      const y = await page.evaluate((normal) => {
+        const box = (q: string) => document.querySelector(q)?.getBoundingClientRect()
+        const last = box(normal ? '[data-testid=mihrab-occasion]' : '[data-testid=occ-big] .mh-fit')!
+        const labels = [...document.querySelectorAll('.mh-path text')].map((t) => t.getBoundingClientRect().bottom)
+        return { last: last.bottom, bar: box('.v2-nav')!.top, label: Math.max(...labels), belt: box('.mh-bandrow')!.top, wide: document.documentElement.scrollWidth > innerWidth }
+      }, when === 'normal')
+      // the letters' box reaches a little under their ink; the prayers' names stay over the belt
+      if (y.last > y.bar + 4) low.push(`${lang} ${when} ${Math.round(y.last - y.bar)}`)
+      expect(y.label, `${lang} ${when} ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.belt)
+      expect(y.wide, `${lang} ${when}`).toBe(false)
+    }
+  expect(low).toEqual([])
+})
+
+test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky under them', async ({ page }) => {
+  await phone(page, [390, 844, 47], 34)
+  for (const when of ['normal', 'dusk'] as const) {
+    await open(page, when, '/?lang=ar')
+    await page.waitForSelector('[data-testid=mihrab-date]')
+    await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(900)
+    const small = (await contrasts(page, '[data-testid=mihrab-date]')).filter((x) => /mh-city|mh-gdate/.test(x.cls))
+    expect(small.length, when).toBe(2)
+    expect(small.filter((x) => x.ratio < 4.5).map((x) => `${x.ratio} «${x.t}»`), when).toEqual([])
+  }
 })
 
 test('text at 200 % on a 375-point phone: the Ramadan mihrab grows; the count, the arc and the two times one under the other', async ({ page }) => {
@@ -315,10 +406,10 @@ test('text at 200 % on a 375-point phone: the Ramadan mihrab grows; the count, t
 })
 
 /** Each text's contrast with what is painted under it: its own colour over the page's pixels with every letter clear. */
-async function contrasts(page: Page) {
-  const texts = await page.evaluate(() => {
+async function contrasts(page: Page, under = 'main') {
+  const texts = await page.evaluate((under) => {
     const out: { t: string; c: string; r: [number, number, number, number]; cls: string }[] = []
-    const walk = document.createTreeWalker(document.querySelector('main')!, NodeFilter.SHOW_TEXT)
+    const walk = document.createTreeWalker(document.querySelector(under)!, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement!
       if (!n.textContent?.trim() || p.closest('.sr-only, style, defs, [hidden]') || p instanceof SVGElement) continue
@@ -329,7 +420,7 @@ async function contrasts(page: Page) {
       for (const r of range.getClientRects()) if (r.width > 2 && r.height > 2) out.push({ t: n.textContent.trim().slice(0, 30), c: cs.color, r: [r.left + scrollX, r.top + scrollY, r.width, r.height], cls: p.className })
     }
     return out
-  })
+  }, under)
   await page.addStyleTag({ content: '*, *::before, *::after { color: transparent !important; transition: none !important; animation: none !important; } .oa { visibility: hidden !important; }' })
   await page.waitForTimeout(150)
   const shot = `data:image/png;base64,${(await page.screenshot({ fullPage: true })).toString('base64')}`

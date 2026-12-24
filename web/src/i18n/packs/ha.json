@@ -3857,6 +3857,15 @@
   "buildSub": "Zaɓi kowane sashe da kanka",
   "preview": "Samfoti"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Adon lokuta na musamman",
+  "lookHint": "A watan Ramadan da ranakun Idi biyu, ana ƙawata shafin farko da shafin Ramadan da fitilu ko taurari masu rataye, sannan su koma yadda suke.",
+  "nextLine": "Sallah ta gaba: {p}, {when}",
+  "suhoorIftar": "Sahur da buda baki",
+  "allTimes": "Duk lokuta",
+  "greetMeaning": "Allah Ya karɓa daga gare mu da kuma daga gare ka",
+  "eidGuidance": "Shiriyarsa ﷺ a ranar Idi"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Tambayoyinka na kwanan nan",
   "clearRecent": "Goge su",
@@ -3880,14 +3889,5 @@
   "answersNote": "Amsoshinka da aka adana suna zama a na’urarka, ba sa isowa gare mu.",
   "setKeep": "Adana tambayoyina na kwanan nan a na’urata",
   "setKeepHint": "Kashe shi yana goge tambayoyinka na kwanan nan."
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "Adon lokuta na musamman",
-  "lookHint": "A watan Ramadan da ranakun Idi biyu, ana ƙawata shafin farko da shafin Ramadan da fitilu ko taurari masu rataye, sannan su koma yadda suke.",
-  "nextLine": "Sallah ta gaba: {p}, {when}",
-  "suhoorIftar": "Sahur da buda baki",
-  "allTimes": "Duk lokuta",
-  "greetMeaning": "Allah Ya karɓa daga gare mu da kuma daga gare ka",
-  "eidGuidance": "Shiriyarsa ﷺ a ranar Idi"
  }
 }

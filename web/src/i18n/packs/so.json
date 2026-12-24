@@ -3840,6 +3840,15 @@
   "buildSub": "Adigu dooro qayb kasta",
   "preview": "Horudhac"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Muuqaalka munaasabadaha",
+  "lookHint": "Ramadaanta iyo labada Ciid, bogga hore iyo bogga Ramadaanta waxaa lagu qurxiyaa faynuusyo ama xiddigo laalaada, ka dibna sidoodii hore ayay ku noqdaan.",
+  "nextLine": "Salaadda xigta: {p}, {when}",
+  "suhoorIftar": "Suxuurka iyo afurka",
+  "allTimes": "Dhammaan waqtiyada",
+  "greetMeaning": "Alle ha naga aqbalo annaga iyo adigaba",
+  "eidGuidance": "Hanuunkiisa ﷺ ee maalinta Ciidda"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Su’aalahaagii ugu dambeeyay",
   "clearRecent": "Tirtir dhammaan",
@@ -3863,14 +3872,5 @@
   "answersNote": "Jawaabahaaga la kaydiyay waxay ku jiraan qalabkaaga, nagumana soo gaaraan.",
   "setKeep": "Ku kaydi su’aalahaygii ugu dambeeyay qalabkayga",
   "setKeepHint": "Damintiisu waxay tirtiraysaa su’aalahaagii ugu dambeeyay."
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "Muuqaalka munaasabadaha",
-  "lookHint": "Ramadaanta iyo labada Ciid, bogga hore iyo bogga Ramadaanta waxaa lagu qurxiyaa faynuusyo ama xiddigo laalaada, ka dibna sidoodii hore ayay ku noqdaan.",
-  "nextLine": "Salaadda xigta: {p}, {when}",
-  "suhoorIftar": "Suxuurka iyo afurka",
-  "allTimes": "Dhammaan waqtiyada",
-  "greetMeaning": "Alle ha naga aqbalo annaga iyo adigaba",
-  "eidGuidance": "Hanuunkiisa ﷺ ee maalinta Ciidda"
  }
 }

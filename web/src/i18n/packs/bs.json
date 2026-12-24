@@ -3850,6 +3850,15 @@
   "buildSub": "Sami izaberite svaki dio",
   "preview": "Pregled"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Izgled za posebne dane",
+  "lookHint": "U ramazanu i na dva bajrama početna i ramazanska stranica ukrašene su visećim fenjerima ili zvijezdama, a zatim se vraćaju na staro.",
+  "nextLine": "Sljedeći namaz: {p}, {when}",
+  "suhoorIftar": "Sehur i iftar",
+  "allTimes": "Sva vremena",
+  "greetMeaning": "Neka Allah primi od nas i od vas",
+  "eidGuidance": "Njegova uputa ﷺ za bajram"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Vaša nedavna pitanja",
   "clearRecent": "Obriši ih",
@@ -3873,14 +3882,5 @@
   "answersNote": "Vaši sačuvani odgovori ostaju na vašem uređaju i ne stižu do nas.",
   "setKeep": "Čuvaj moja nedavna pitanja na mom uređaju",
   "setKeepHint": "Isključivanje briše vaša nedavna pitanja."
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "Izgled za posebne dane",
-  "lookHint": "U ramazanu i na dva bajrama početna i ramazanska stranica ukrašene su visećim fenjerima ili zvijezdama, a zatim se vraćaju na staro.",
-  "nextLine": "Sljedeći namaz: {p}, {when}",
-  "suhoorIftar": "Sehur i iftar",
-  "allTimes": "Sva vremena",
-  "greetMeaning": "Neka Allah primi od nas i od vas",
-  "eidGuidance": "Njegova uputa ﷺ za bajram"
  }
 }

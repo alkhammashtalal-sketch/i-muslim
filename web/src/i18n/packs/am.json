@@ -3793,6 +3793,15 @@
   "buildSub": "እያንዳንዱን ክፍል ራስዎ ይምረጡ",
   "preview": "ቅድመ እይታ"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "የልዩ ወቅቶች ገጽታ",
+  "lookHint": "በረመዳን እና በሁለቱ ዒዶች መነሻ ገጹ እና የረመዳን ገጽ በተንጠለጠሉ ፋኖሶች ወይም ከዋክብት ያጌጣሉ፣ ከዚያም ወደነበሩበት ይመለሳሉ።",
+  "nextLine": "የሚቀጥለው ሶላት፦ {p}፣ {when}",
+  "suhoorIftar": "ሱሑር እና ኢፍጣር",
+  "allTimes": "ሁሉም ሰዓቶች",
+  "greetMeaning": "አላህ ከእኛም ከእርስዎም ይቀበል",
+  "eidGuidance": "በዒድ የእርሳቸው ﷺ መመሪያ"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "የቅርብ ጊዜ ጥያቄዎችዎ",
   "clearRecent": "ሁሉንም አጥፋ",
@@ -3816,14 +3825,5 @@
   "answersNote": "የተቀመጡ መልሶችዎ በመሣሪያዎ ላይ ብቻ ይቆያሉ፣ ወደ እኛ አይደርሱም።",
   "setKeep": "የቅርብ ጊዜ ጥያቄዎቼን በመሣሪያዬ ላይ አስቀምጥ",
   "setKeepHint": "ማጥፋቱ የቅርብ ጊዜ ጥያቄዎችዎን ይሰርዛል።"
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "የልዩ ወቅቶች ገጽታ",
-  "lookHint": "በረመዳን እና በሁለቱ ዒዶች መነሻ ገጹ እና የረመዳን ገጽ በተንጠለጠሉ ፋኖሶች ወይም ከዋክብት ያጌጣሉ፣ ከዚያም ወደነበሩበት ይመለሳሉ።",
-  "nextLine": "የሚቀጥለው ሶላት፦ {p}፣ {when}",
-  "suhoorIftar": "ሱሑር እና ኢፍጣር",
-  "allTimes": "ሁሉም ሰዓቶች",
-  "greetMeaning": "አላህ ከእኛም ከእርስዎም ይቀበል",
-  "eidGuidance": "በዒድ የእርሳቸው ﷺ መመሪያ"
  }
 }

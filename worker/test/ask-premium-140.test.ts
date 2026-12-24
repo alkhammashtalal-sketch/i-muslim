@@ -107,7 +107,11 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     // …and, of the same day, a hadith's benefits hidden (65405), in hadith.ts and hadith-quiz.ts
     const RULE_IN = ['worker/src/ask.ts', 'worker/src/hadith-quiz.ts', 'worker/src/hadith.ts', 'worker/src/retrieve.ts']
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
-    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN].includes(f))).toEqual([])
+    // …and what the ask path never reads (24 December 2026): the Hijri file as the server sends it, and the hadiths no new
+    // «شارك كبطاقة» offers
+    const APART = ['shared/hijri-months.ts', 'worker/src/app-files.ts', 'worker/src/hijri-file.ts', 'shared/unshared-hadiths.json', 'shared/unshared-hadiths.ts']
+    for (const f of ['ask', 'retrieve', 'hadith', 'hadith-quiz']) expect(read(`worker/src/${f}.ts`), f).not.toMatch(/hijri-months|hijri-file|app-files|unshared-hadiths/)
+    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...APART].includes(f))).toEqual([])
     const lines = execFileSync('git', ['diff', '-U0', BASE, '--', ...RULE_IN], { cwd: ROOT, encoding: 'utf8' }).split('\n')
     const added = lines.filter((l) => /^\+(?!\+\+)/.test(l)).map((l) => l.slice(1).trim())
     expect(added).toEqual([

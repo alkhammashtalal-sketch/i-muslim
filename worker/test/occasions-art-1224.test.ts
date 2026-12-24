@@ -362,10 +362,10 @@ describe('the air under the belt, by the lines’ ink (occ-air.ts)', () => {
   // a label, the band, a greeting whose mark reaches out of its box, the next prayer's line
   const lines = [L(2, 12, 2), L(0, 46, 0), L(-4, 44, 1), L(2, 13, 2)]
 
-  it('one air from ink to ink, before the first and after the last', async () => {
-    const { airOf, marginsOf } = await import('../../web/src/v2/occasions-art/occ-air')
-    const gap = airOf(139, lines)
-    expect(gap).toBeCloseTo((139 - 115) / 5)
+  it('one air from ink to ink, over each line, the last of them over the bar', async () => {
+    const { AIR, airOf, marginsOf } = await import('../../web/src/v2/occasions-art/occ-air')
+    const gap = airOf(155, lines)
+    expect(gap).toBeCloseTo((155 - AIR.end - 115) / 4)
     let [box, ink] = [0, 0]
     marginsOf(gap, lines).forEach((m, i) => {
       const l = lines[i]
@@ -373,21 +373,79 @@ describe('the air under the belt, by the lines’ ink (occ-air.ts)', () => {
       ink = box + m + l.top + l.ink
       box = ink + l.foot
     })
-    expect(139 - ink).toBeCloseTo(gap)
+    expect(155 - ink).toBeCloseTo(AIR.end)
   })
 
-  it('never more than 9; where the phone has no room for them over its bar, the usual 6', async () => {
+  it('never under 8 (the council, 24 December: 3, 4.5 and 3.5 were found), never more than 10, whatever the room', async () => {
     const { AIR, airOf } = await import('../../web/src/v2/occasions-art/occ-air')
+    expect([AIR.least, AIR.most]).toEqual([8, 10])
     expect(airOf(400, lines)).toBe(AIR.most)
-    expect(airOf(115 + 5 * AIR.least, lines)).toBeCloseTo(AIR.least)
-    for (const room of [115, 90, -40]) expect(airOf(room, lines)).toBe(AIR.usual)
+    for (const room of [115 + 4 * AIR.least + AIR.end, 115, 90, -40]) expect(airOf(room, lines)).toBe(AIR.least)
   })
 
-  it('the large line gives what is short of the air asked for, a fifth of its size at most', async () => {
+  it('what the lines lack is asked of the hero’s foot, in its own units and as much as it has', async () => {
+    const { AIR, lackOf } = await import('../../web/src/v2/occasions-art/occ-air')
+    const { FOOT_MOST, footOf } = await import('../../web/src/v2/home/mihrab/foot')
+    expect(lackOf(115 + 4 * AIR.least + AIR.end, lines)).toBe(0)
+    expect(lackOf(130, lines)).toBe(4 * AIR.least + AIR.end - 15)
+    expect([footOf(-3, 0.9), footOf(0, 0.9), footOf(9, 0.9), footOf(500, 0.9)]).toEqual([0, 0, 10, FOOT_MOST])
+  })
+
+  it('then the large line gives what is still short, a fifth of its size at most', async () => {
     const { AIR, GIVE, giveOf } = await import('../../web/src/v2/occasions-art/occ-air')
-    expect(giveOf(115 + 5 * AIR.want, lines, 2)).toBe(1)
-    expect(giveOf(115 + 5 * AIR.want - 4.4, lines, 2)).toBeCloseTo(0.9)
+    const full = 115 + 4 * AIR.least + AIR.end
+    expect(giveOf(full, lines, 2)).toBe(1)
+    expect(giveOf(full - 4.4, lines, 2)).toBeCloseTo(0.9)
     expect(giveOf(60, lines, 2)).toBe(GIVE)
+  })
+})
+
+describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', () => {
+  type P = [number, number]
+  const points = (d: string): P[] => {
+    const out: P[] = []
+    let c: P = [0, 0]
+    for (const m of d.matchAll(/([MLQ])([^MLQZ]*)/g)) {
+      const n = (m[2].match(/-?\d+(?:\.\d+)?/g) ?? []).map(Number)
+      if (m[1] === 'Q')
+        for (let i = 1; i <= 24; i++) {
+          const t = i / 24
+          const u = 1 - t
+          out.push([u * u * c[0] + 2 * u * t * n[0] + t * t * n[2], u * u * c[1] + 2 * u * t * n[1] + t * t * n[3]])
+        }
+      else for (let i = 0; i + 1 < n.length; i += 2) out.push([n[i], n[i + 1]])
+      c = out[out.length - 1]
+    }
+    return out
+  }
+  const crossings = (a: P[], b: P[]) => {
+    const side = (p: P, q: P, r: P) => (q[0] - p[0]) * (r[1] - p[1]) - (q[1] - p[1]) * (r[0] - p[0])
+    let n = 0
+    for (let i = 1; i < a.length; i++) for (let j = 1; j < b.length; j++) if (side(a[i - 1], a[i], b[j - 1]) * side(a[i - 1], a[i], b[j]) < 0 && side(b[j - 1], b[j], a[i - 1]) * side(b[j - 1], b[j], a[i]) < 0) n++
+    return n
+  }
+  it('the thin line never cuts the broad one (it did four times)', async () => {
+    const { Arch } = await import('../../web/src/v2/home/mihrab/geo')
+    const broad = new Arch(215, 316, 176, 134, 600, 6, 10)
+    expect(crossings(points(broad.cuspedD(false)), points(broad.offsetD(broad.depth + 6)))).toBe(4)
+    expect(crossings(points(broad.cuspedD(false)), points(new Arch(215, 316, 182, 126, 600, 6, 10).cuspedD(false)))).toBe(0)
+    expect(read('web/src/v2/home/mihrab/Hero.tsx')).toContain('const ARCH_INNER = new Arch(215, 316, 182, APEX - 8, HB, 6, 10).cuspedD(false)')
+  })
+  it('a short foot moves nothing over the horizon, and keeps Fajr’s and Isha’s names over the belt', async () => {
+    const { heroFoot } = await import('../../web/src/v2/home/mihrab/Hero')
+    const { FOOT_MOST } = await import('../../web/src/v2/home/mihrab/foot')
+    const { BOX, xy } = await import('../../web/src/v2/home/mihrab/sunpath')
+    expect(heroFoot(0)).toBe(BOX)
+    for (const cut of [10, 41, 60, FOOT_MOST]) {
+      for (const u of [0.14, 0.3, 0.5, 0.86]) expect(xy(u, heroFoot(cut))).toEqual(xy(u))
+      // the letters' foot, 7 under their mark, 8 over the belt, which covers the hero's last 8 units
+      for (const u of [0.06, 0.95]) expect(xy(u, heroFoot(cut))[1] + 7, `${cut}`).toBeLessThanOrEqual(600 - 8 - cut - 8 + 1)
+    }
+  })
+  it('a number is never parted from its word, and the Arabic of a count stands by itself', async () => {
+    const { unparted } = await import('../../web/src/v2/daily/format')
+    expect(unparted('٧ ساعات و٤٧ دقيقة')).toBe('٧\u00a0ساعات و٤٧\u00a0دقيقة')
+    expect(unparted('7 hours 47 minutes')).toBe('7\u00a0hours 47\u00a0minutes')
   })
 })
 

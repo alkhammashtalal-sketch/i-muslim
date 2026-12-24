@@ -3770,6 +3770,15 @@
   "buildSub": "すべての部分を自分で選ぶ",
   "preview": "プレビュー"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "特別な日の装い",
+  "lookHint": "ラマダーンと二つのイードの間、ホームとラマダーンのページに吊り灯籠や星の飾りが付き、その後は元に戻ります。",
+  "nextLine": "次の礼拝：{p}、{when}",
+  "suhoorIftar": "スフールとイフタール",
+  "allTimes": "すべての時刻",
+  "greetMeaning": "アッラーが私たちとあなたから受け入れてくださいますように",
+  "eidGuidance": "イードでの預言者 ﷺ の導き"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "最近の質問",
   "clearRecent": "すべて消去",
@@ -3793,14 +3802,5 @@
   "answersNote": "保存した答えは端末だけにあり、私たちには届きません。",
   "setKeep": "最近の質問を端末に保存する",
   "setKeepHint": "オフにすると最近の質問が消去されます。"
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "特別な日の装い",
-  "lookHint": "ラマダーンと二つのイードの間、ホームとラマダーンのページに吊り灯籠や星の飾りが付き、その後は元に戻ります。",
-  "nextLine": "次の礼拝：{p}、{when}",
-  "suhoorIftar": "スフールとイフタール",
-  "allTimes": "すべての時刻",
-  "greetMeaning": "アッラーが私たちとあなたから受け入れてくださいますように",
-  "eidGuidance": "イードでの預言者 ﷺ の導き"
  }
 }

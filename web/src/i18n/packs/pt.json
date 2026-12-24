@@ -3975,6 +3975,15 @@
   "buildSub": "Escolha cada parte você mesmo",
   "preview": "Pré-visualização"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Aparência das ocasiões",
+  "lookHint": "No Ramadan e nos dois Eids, a página inicial e a do Ramadan são enfeitadas com lanternas ou estrelas suspensas e depois voltam a ser como antes.",
+  "nextLine": "Próxima oração: {p}, {when}",
+  "suhoorIftar": "Suhur e iftar",
+  "allTimes": "Todos os horários",
+  "greetMeaning": "Que Allah aceite de nós e de você",
+  "eidGuidance": "A orientação dele ﷺ no Eid"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "As suas perguntas recentes",
   "clearRecent": "Apagá-las",
@@ -3998,14 +4007,5 @@
   "answersNote": "As suas respostas guardadas ficam no seu dispositivo e não nos chegam.",
   "setKeep": "Guardar as minhas perguntas recentes no meu dispositivo",
   "setKeepHint": "Desligar apaga as suas perguntas recentes."
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "Aparência das ocasiões",
-  "lookHint": "No Ramadan e nos dois Eids, a página inicial e a do Ramadan são enfeitadas com lanternas ou estrelas suspensas e depois voltam a ser como antes.",
-  "nextLine": "Próxima oração: {p}, {when}",
-  "suhoorIftar": "Suhur e iftar",
-  "allTimes": "Todos os horários",
-  "greetMeaning": "Que Allah aceite de nós e de você",
-  "eidGuidance": "A orientação dele ﷺ no Eid"
  }
 }

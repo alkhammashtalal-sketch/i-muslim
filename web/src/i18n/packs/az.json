@@ -3817,6 +3817,15 @@
   "buildSub": "Hər hissəni özünüz seçin",
   "preview": "Önizləmə"
  },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Mübarək günlərin görünüşü",
+  "lookHint": "Ramazanda və iki bayramda ana səhifə ilə Ramazan səhifəsi asılı fənərlər və ya ulduzlarla bəzənir, sonra əvvəlki halına qayıdır.",
+  "nextLine": "Növbəti namaz: {p}, {when}",
+  "suhoorIftar": "Səhur və iftar",
+  "allTimes": "Bütün vaxtlar",
+  "greetMeaning": "Allah bizdən də, sizdən də qəbul etsin",
+  "eidGuidance": "Bayramda onun ﷺ yolu"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Son suallarınız",
   "clearRecent": "Hamısını sil",
@@ -3840,14 +3849,5 @@
   "answersNote": "Saxlanılmış cavablarınız yalnız cihazınızda qalır və bizə çatmır.",
   "setKeep": "Son suallarımı cihazımda saxla",
   "setKeepHint": "Söndürmək son suallarınızı silir."
- },
- "web/src/v2/occasions-art/strings.ts#OCC_ART": {
-  "look": "Mübarək günlərin görünüşü",
-  "lookHint": "Ramazanda və iki bayramda ana səhifə ilə Ramazan səhifəsi asılı fənərlər və ya ulduzlarla bəzənir, sonra əvvəlki halına qayıdır.",
-  "nextLine": "Növbəti namaz: {p}, {when}",
-  "suhoorIftar": "Səhur və iftar",
-  "allTimes": "Bütün vaxtlar",
-  "greetMeaning": "Allah bizdən də, sizdən də qəbul etsin",
-  "eidGuidance": "Bayramda onun ﷺ yolu"
  }
 }
