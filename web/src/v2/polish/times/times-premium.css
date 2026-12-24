@@ -725,7 +725,10 @@
 .tp-rhero {
   position: relative;
   display: flex;
+  /* a text twice its size takes the card's whole width, under the painting: «و٤٧ دقيقة» was cut in its word beside it */
+  flex-wrap: wrap;
   align-items: center;
+  justify-content: center;
   gap: 14px;
   margin: 0 0 8px;
   padding: 12px;
@@ -761,7 +764,7 @@
   filter: drop-shadow(0 2px 4px rgba(60, 40, 10, 0.25));
 }
 .tp-rtx {
-  flex: 1;
+  flex: 1 1 10.5rem;
   min-width: 0;
   text-align: center;
 }
@@ -825,6 +828,11 @@
   line-height: 1.7;
   color: var(--tp-muted);
   text-align: center;
+}
+/* the app's plain button on the page's lapis by night: cream on the app's own white it could not be read */
+.pe[data-light='night'] .tp > :not(.tp-rhero) .dt-btn:not(.dt-btn-primary) {
+  border-color: rgba(226, 194, 122, 0.55);
+  background: rgba(251, 240, 210, 0.07);
 }
 /* the switch: the lapis pill slides between its two choices (motion-premium.md §4, the tokens' base) */
 .tp-seg {

@@ -32,3 +32,9 @@
 .reminder-dorar {
   margin-inline-start: 12px;
 }
+/* a season's or an Eid's page: a hadith's title stands clear of the button of the one before it */
+.occ-hadith + .occ-hadith {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}

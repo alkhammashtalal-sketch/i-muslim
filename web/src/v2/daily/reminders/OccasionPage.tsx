@@ -35,7 +35,7 @@ function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: string; ti
   if (h === 'loading') return <Loading />
   if (h === 'error') return <Failed onRetry={load} />
   return (
-    <div data-testid={`occasion-hadith-${id}`}>
+    <div className="occ-hadith" data-testid={`occasion-hadith-${id}`}>
       <HadithTitle h={h} />
       <HadithBlock h={h} trGrade />
       {/* «شارك كبطاقة» (all-pages-1224 §3): the page's hadith under the occasion's name */}
