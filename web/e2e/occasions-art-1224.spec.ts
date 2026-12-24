@@ -351,7 +351,7 @@ test('no star within ten points of a letter in the mihrab, in the 32 languages',
   }
 })
 
-test('a phone under 700 points high, in the 32 languages: the occasion’s name and its first line over the app’s bar, nothing scrolled; on an ordinary day the next occasion’s line', async ({ page }) => {
+test('a phone under 700 points high, in the 32 languages: the occasion’s name and its first line over the app’s bar, nothing scrolled; on an ordinary day the next occasion’s line and the whole band «الصلاة القادمة»', async ({ page }) => {
   test.setTimeout(600_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   await phone(page, [375, 667, 20])
@@ -365,10 +365,10 @@ test('a phone under 700 points high, in the 32 languages: the occasion’s name 
       const y = await page.evaluate(() => {
         const box = (q: string) => document.querySelector(q)?.getBoundingClientRect()
         const labels = [...document.querySelectorAll('.mh-path text')].map((t) => t.getBoundingClientRect().bottom)
-        return { pill: box('[data-testid=mihrab-occasion]')?.bottom ?? 0, bar: box('.v2-nav')!.top, label: Math.max(...labels), belt: box('.mh-bandrow')!.top, wide: document.documentElement.scrollWidth > innerWidth }
+        return { band: box('.mh-next .mh-band-svg > rect')!.bottom, bar: box('.v2-nav')!.top, label: Math.max(...labels), belt: box('.mh-bandrow')!.top, wide: document.documentElement.scrollWidth > innerWidth }
       })
-      // the count's or the greeting's letters, or the pill, over the bar; the prayers' names over the belt
-      const last = when === 'normal' ? y.pill : (await lines(page)).big[1]
+      // the count's or the greeting's letters, or the band under the line, over the bar; the prayers' names over the belt
+      const last = when === 'normal' ? y.band : (await lines(page)).big[1]
       if (last > y.bar + 0.5) low.push(`${lang} ${when} ${Math.round(last - y.bar)}`)
       expect(y.label, `${lang} ${when} ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.belt)
       expect(y.wide, `${lang} ${when}`).toBe(false)
@@ -605,6 +605,8 @@ test('an Eid’s page in the premium build: each hadith whole in one card with n
     expect(r, `${size} ${lang}`).toEqual({ framed: [], cut: [], wide: false })
     if (!(await page.locator('.ph [data-testid=occ-hangings]').count())) continue
     await expect(page.locator('.ph .oa-hang')).toHaveCount(2)
-    expect(await room(page, '.ph'), `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
+    const air = await room(page, '.ph')
+    expect(air.n, `${size} ${lang}`).toBe(2)
+    expect(air.least, `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
   }
 })
