@@ -46,3 +46,14 @@ export const InkCross = (p: P) => (
     <path d="M7 7l10 10M17 7L7 17" />
   </Ic>
 )
+/** What plays, and what holds it (the boards' own outline). */
+export const InkPlay = (p: P) => (
+  <Ic size={16} {...p}>
+    <path d="M8 5.6l9.6 6.4L8 18.4z" />
+  </Ic>
+)
+export const InkPause = (p: P) => (
+  <Ic size={16} w={1.8} {...p}>
+    <path d="M9 6.5v11M15 6.5v11" />
+  </Ic>
+)

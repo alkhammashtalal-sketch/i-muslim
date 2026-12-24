@@ -1,0 +1,337 @@
+/* «القرّاء» in «حبر» (all-pages-1224/screens/reciters.png and its code, models_rci.py under pages.py): what is this page's own
+ * over the kit (theme/kit/kit.css), read with it alone; and the card of the whole Mushaf's download (v2/reading/Downloads.tsx,
+ * downloads.css) with no card round it. */
+
+/* ---------- The reciter now ---------- */
+.rci-now {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 8px;
+  text-align: center;
+}
+.rci-now-k {
+  margin: 0 0 9px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+/* the photo as it is, in the ring's middle; its own thin ring the ornament's gold */
+.rci-now .rd-avatar {
+  width: 114px;
+  height: 114px;
+  border-color: var(--gold);
+}
+.rci-now-n {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: min(2.25rem, 11.5vw);
+  font-weight: 600;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+[dir='ltr'] .rci-now-n {
+  font-family: var(--font-ui);
+  font-size: min(1.75rem, 8.6vw);
+}
+.rci-now-w {
+  margin: 3px 0 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.rci .rci-sample {
+  min-height: 42px;
+  margin-top: 14px;
+  padding: 6px 22px;
+  border-radius: 21px;
+}
+.rci-note,
+.rci-wait {
+  margin: 10px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- «تنزيل المصحف كاملًا بصوته» ---------- */
+.rci-dl {
+  margin-top: 22px;
+  padding: 14px 0 18px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+/* nothing to download from this reciter: no two lines with nothing between them */
+.rci-dl:empty {
+  display: none;
+}
+.rci-dl .dl-card {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.rci-dl .rd-group-title {
+  flex: 1 1 auto;
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--text);
+}
+.rci-dl .rd-row-sub {
+  flex: 1 1 100%;
+  order: 2;
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+/* how much is here beside the name, its line under both */
+.rci-dl .dl-progress {
+  display: contents;
+}
+.rci-dl .dl-progress > span {
+  order: 1;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.rci-dl .dl-progress > .dl-bar {
+  order: 3;
+  flex: 1 1 100%;
+  block-size: 3px;
+  margin-top: 4px;
+  border-radius: 2px;
+  background: var(--hair);
+}
+.rci-dl .dl-bar > span {
+  background: var(--gold);
+}
+.rci-dl .dl-progress > .small {
+  order: 4;
+  flex: 1 1 auto;
+  margin-top: 2px;
+}
+.rci-dl .dl-actions,
+.rci-dl .dl-confirm,
+.rci-dl .dl-range,
+.rci-dl .dl-card > div {
+  flex: 1 1 100%;
+}
+.rci-dl .dl-card > div,
+.rci-dl .dl-card > button {
+  order: 5;
+}
+.rci-dl .dl-actions {
+  gap: 10px;
+  margin-top: 8px;
+}
+.rci-dl .dl-confirm {
+  margin-top: 8px;
+}
+.rci-dl .dl-confirm p {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+.rci-dl .dl-warn {
+  color: var(--warn);
+}
+.rci-dl .dl-done {
+  color: var(--text);
+}
+/* the card's buttons: the one that begins, holds or goes on is the page's filled one; the rest in a hairline */
+.rci-dl .dl-card button {
+  position: relative;
+  flex: 1 1 9.5rem;
+  box-sizing: border-box;
+  min-height: 46px;
+  margin: 8px 0 0;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 23px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  cursor: pointer;
+}
+.rci-dl .dl-actions > button {
+  margin: 0;
+}
+.rci-dl .dl-card [data-testid='mushaf-ask'],
+.rci-dl .dl-card [data-testid='mushaf-start'],
+.rci-dl .dl-card [data-testid='mushaf-pause'],
+.rci-dl .dl-card [data-testid='mushaf-resume'],
+.rci-dl .dl-card [data-testid='range-start'] {
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+}
+.rci-dl .dl-card button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.rci-dl .dl-range {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 12px;
+}
+.rci-dl .dl-range label {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.rci-dl .dl-range select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 46px;
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 23px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9375rem;
+}
+
+/* ---------- The search and the rows ---------- */
+.rci-find {
+  margin: 20px 0 7px;
+}
+.rci-fav {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.rci-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-height: 61px;
+  border-bottom: 1px solid var(--hair);
+}
+.rci-pick {
+  display: flex;
+  flex: 1 1 0;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+  min-height: 60px;
+  padding: 5px 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.rci-row.is-on .rd-avatar {
+  border-color: var(--gold);
+  outline: 1px solid var(--gold);
+  outline-offset: 2px;
+}
+.rci .rci-n {
+  overflow-wrap: anywhere;
+}
+.rci-s {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 10px;
+}
+.rci-here {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--gold-dark);
+}
+.rci-star {
+  color: var(--muted);
+}
+.rci-star.is-fav {
+  color: var(--gold-dark);
+}
+.rci-play {
+  position: relative;
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  cursor: pointer;
+}
+.rci-play::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+}
+.rci-play:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.rci-tick {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 32px;
+  height: 24px;
+}
+.rci-on {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--text);
+  color: var(--bg);
+}
+.rci-nothing {
+  margin: 28px 0 8px;
+  text-align: center;
+  color: var(--muted);
+}
+.rci-foot {
+  margin: 18px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.rci-foot a {
+  color: var(--text);
+  text-decoration-color: var(--hair);
+  text-underline-offset: 4px;
+}
+@media (forced-colors: active) {
+  .rci-play,
+  .rci-dl .dl-card button,
+  .rci-dl .dl-range select {
+    border: 1px solid ButtonText;
+  }
+  .rci-on {
+    background: Highlight;
+    color: HighlightText;
+  }
+}

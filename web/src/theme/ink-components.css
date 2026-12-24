@@ -279,6 +279,24 @@ body > .ink-light svg {
 :root[data-style='ink']:not([data-ink-home]) .v2-sheet-handle {
   background: var(--hair);
 }
+/* no gilded band across a sheet (components/Ornaments.tsx Tashjir, whose rope and vine are drawn in the ornate inks alone): the
+ * kit's small star before its name (all-pages-1224.md §2: a sheet takes the small star) */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet > .tashjir {
+  visibility: hidden;
+  height: 8px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2::before {
+  content: '';
+  flex: none;
+  width: 13px;
+  height: 13px;
+  background: var(--star) center / contain no-repeat;
+}
 
 /* ---------- The bottom bar keeps its own design in both styles (Talal 15 Dec 10:21 «طيب عدل الشريط السفلي», QUEUE
  * 10:23): the floating glass pill, its words and the chosen one on its blue, as in v2-shell.css. No ink rule reaches it;

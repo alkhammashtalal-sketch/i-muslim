@@ -18,6 +18,7 @@ import { indopak, useIndopakPackage } from './mushaf/indopak'
 import { SearchPage } from './mushaf/SearchPage'
 import { HifzPlan } from './mushaf/HifzViews'
 import { useI18n } from '../i18n'
+import { InStyle } from '../v2/in-style'
 import './quran.css'
 
 // «محفوظاتي» with its third tab «الإجابات» (B19 «اسأل» item أ, relay/w1/topics/ask-premium.md), in a build with
@@ -28,6 +29,10 @@ const SavedWithAnswers = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => i
 // are the ones below as they were.
 const RecitersPremium = import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../v2/polish/reciters/RecitersPremium')) : null
 const DownloadsPremium = import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../v2/polish/reciters/DownloadsPremium')) : null
+// The two pages in «حبر» (theme/reciters/, the boards of all-pages-1224), beside them in a build with VITE_THEME_INK=on as
+// well; in any other build each is null (v2/in-style.tsx).
+const RecitersInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../theme/reciters/RecitersInk')) : null
+const DownloadsInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../theme/reciters/DownloadsInk')) : null
 
 type Props = {
   sura?: number
@@ -113,22 +118,28 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         <Saved />
       )
     if (page === 'ward') return <Ward />
-    if (page === 'reciters')
-      return import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersPremium ? (
-        <Suspense fallback={null}>
-          <RecitersPremium />
-        </Suspense>
-      ) : (
-        <Reciters />
-      )
-    if (page === 'downloads')
-      return import.meta.env.VITE_POLISH_RECITERS === 'on' && DownloadsPremium ? (
-        <Suspense fallback={null}>
-          <DownloadsPremium />
-        </Suspense>
-      ) : (
-        <DownloadsPage />
-      )
+    if (page === 'reciters') {
+      const ornate =
+        import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersPremium ? (
+          <Suspense fallback={null}>
+            <RecitersPremium />
+          </Suspense>
+        ) : (
+          <Reciters />
+        )
+      return RecitersInk ? <InStyle ink={<RecitersInk />} ornate={ornate} /> : ornate
+    }
+    if (page === 'downloads') {
+      const ornate =
+        import.meta.env.VITE_POLISH_RECITERS === 'on' && DownloadsPremium ? (
+          <Suspense fallback={null}>
+            <DownloadsPremium />
+          </Suspense>
+        ) : (
+          <DownloadsPage />
+        )
+      return DownloadsInk ? <InStyle ink={<DownloadsInk />} ornate={ornate} /> : ornate
+    }
     if (page === 'display') return <ReaderDisplayPage />
     return <QuranIndex />
   }

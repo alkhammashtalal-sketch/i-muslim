@@ -92,3 +92,35 @@ export function InkFramed({ of, className, children }: { of: string; className?:
     </div>
   )
 }
+
+/** (هـ) The small star before the names of sections a page draws by itself (`of`, under this box), as <InkSection> has it: a
+ *  place of its own at each name's start (a span React does not know, put back if the name is written again). */
+export function InkMarks({ of, className, children }: { of: string; className?: string; children: ReactNode }) {
+  const root = useRef<HTMLDivElement>(null)
+  const [places, setPlaces] = useState<Element[]>([])
+  useLayoutEffect(() => {
+    const el = root.current
+    if (!el) return
+    const look = () => {
+      const now = [...el.querySelectorAll(of)].map((name) => {
+        const had = [...name.children].find((c) => c.classList.contains('ik-mark-at'))
+        if (had) return had
+        const place = document.createElement('span')
+        place.className = 'ik-mark-at'
+        name.prepend(place)
+        return place
+      })
+      setPlaces((was) => (was.length === now.length && was.every((x, i) => x === now[i]) ? was : now))
+    }
+    look()
+    const mo = new MutationObserver(look)
+    mo.observe(el, { childList: true, subtree: true })
+    return () => mo.disconnect()
+  }, [of])
+  return (
+    <div ref={root} className={className}>
+      {children}
+      {places.map((x, i) => createPortal(<InkMark />, x, String(i)))}
+    </div>
+  )
+}

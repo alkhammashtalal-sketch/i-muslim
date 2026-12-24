@@ -74,7 +74,10 @@ const SWITCH = /import\.meta\.env\.VITE_POLISH_RECITERS === 'on'/
 describe('off: «القرّاء» and «التنزيلات» as they were (ramadan-148)', () => {
   it('the premium modules are reached only lazily, behind the switch, from two files', () => {
     const hits = git('grep', '-lE', '--untracked', "(from |import\\()'[./]+(v2/)?polish/reciters/", '--', 'web/src').trim().split('\n')
-    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/reciters/')).sort()).toEqual(['web/src/quran/Quran.tsx', 'web/src/quran/downloads.ts'])
+    // and the same pages in «حبر», a lazy chunk of their own behind this switch and VITE_THEME_INK (quran/Quran.tsx)
+    const INK = ['web/src/theme/reciters/DownloadsInk.tsx', 'web/src/theme/reciters/RecitersInk.tsx']
+    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/reciters/')).sort()).toEqual(['web/src/quran/Quran.tsx', 'web/src/quran/downloads.ts', ...INK])
+    for (const f of INK) expect(read('web/src/quran/Quran.tsx')).toContain(`import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../theme/reciters/${path.basename(f, '.tsx')}')) : null`)
     for (const f of ['web/src/quran/Quran.tsx', 'web/src/quran/downloads.ts']) {
       const src = read(f)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/reciters/m)
@@ -83,8 +86,8 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     const q = read('web/src/quran/Quran.tsx')
     expect(q).toMatch(/const RecitersPremium = import\.meta\.env\.VITE_POLISH_RECITERS === 'on' \? lazy\(\(\) => import\('\.\.\/v2\/polish\/reciters\/RecitersPremium'\)\) : null/)
     expect(q).toMatch(/const DownloadsPremium = import\.meta\.env\.VITE_POLISH_RECITERS === 'on' \? lazy\(\(\) => import\('\.\.\/v2\/polish\/reciters\/DownloadsPremium'\)\) : null/)
-    expect(q).toMatch(/return import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && RecitersPremium \? \(/)
-    expect(q).toMatch(/return import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && DownloadsPremium \? \(/)
+    expect(q).toMatch(/const ornate =\n\s+import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && RecitersPremium \? \(/)
+    expect(q).toMatch(/const ornate =\n\s+import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && DownloadsPremium \? \(/)
     // downloads.ts: the gate in the queue and the module's start, each behind the switch
     const dl = read('web/src/quran/downloads.ts')
     expect(dl).toMatch(/if \(import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && wifiHold && \(await wifiHold\(\)\)\) break/)
@@ -371,7 +374,7 @@ describe('the words: 32 languages, in the premium chunk only, no exclamation mar
   it('no block in the 22 packs (a build with the switch off carries none of them); read only by the premium modules', () => {
     for (const l of PACK_LANGS) expect(read(`web/src/i18n/packs/${l}.json`), l).not.toContain('reciters-premium')
     const readers = git('grep', '-l', '--untracked', 'strings-reciters-premium', '--', 'web/src').trim().split('\n').sort()
-    expect(readers.every((f) => f.startsWith('web/src/v2/polish/reciters/'))).toBe(true)
+    expect(readers.every((f) => f.startsWith('web/src/v2/polish/reciters/') || /^web\/src\/theme\/reciters\/(Reciters|Downloads)Ink\.tsx$/.test(f))).toBe(true)
   })
 })
 
