@@ -31,7 +31,7 @@ async function asIosApp(page: Page, lang = 'ar') {
   await page.clock.install({ time: DAY })
   // Nothing leaves the page: the hadiths come from the app's own copy (dist/offline), as on a phone with no network.
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await page.addInitScript(() => {
     localStorage.setItem('muslim.welcome.v1', '1')
     localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'city', name: 'الرياض' }))

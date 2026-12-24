@@ -41,7 +41,7 @@ const shot = async (el: Locator, name: string) => {
   await page.setViewportSize(vp)
   await page.waitForTimeout(200)
 }
-const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
 async function axe(page: Page, selector: string) {
   const r = await new AxeBuilder({ page }).include(selector).withTags(['wcag2a', 'wcag2aa', 'wcag21aa', 'wcag22aa']).analyze()
   return r.violations.filter((v) => v.impact === 'serious' || v.impact === 'critical').flatMap((v) => v.nodes.map((n) => `${v.id}: ${n.target.join(' ')}`))

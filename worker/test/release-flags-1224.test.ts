@@ -179,3 +179,28 @@ describe('every build reads it', () => {
     expect(run({}).stderr).not.toMatch(/this shell sets/) // it goes on, and stops at the commit that is not there
   })
 })
+
+describe('the browser specs', () => {
+  // On vite dev the app's own modules are files: /src/api/base.ts holds «/api/», so a guard on that word anywhere in the
+  // address stopped the module too and the page opened empty (times-wird-1.3, 15 tests, seen on the Mac 24 Dec 18:15).
+  // The first-screen lock's file is not touched here: it runs on the built app, where no such file is asked for.
+  it('no request guard catches the app’s own src/api, only the server’s /api/ at the root', () => {
+    const own = 'http://localhost:5173/src/api/base.ts'
+    const server = 'http://localhost:5173/api/hadith/65093?lang=ar'
+    const dir = path.join(ROOT, 'web/e2e')
+    const files = (fs.readdirSync(dir, { recursive: true }) as string[]).filter((f) => f.endsWith('.ts') && !f.endsWith('v2-0072-first-screen-lock.spec.ts'))
+    const bad: string[] = []
+    let guards = 0
+    for (const f of files) {
+      const text = fs.readFileSync(path.join(dir, f), 'utf8')
+      if (/\.route\(\s*['"`]\*\*\/api\/\*\*['"`]/.test(text)) bad.push(`${f}: '**/api/**'`)
+      for (const [, body] of text.matchAll(/\.route\(\s*\/((?:\\.|\[(?:\\.|[^\]])*\]|[^/\n\\[])+)\//g)) {
+        const re = new RegExp(body)
+        if (re.test(own)) bad.push(`${f}: /${body}/`)
+        if (re.test(server)) guards++
+      }
+    }
+    expect(guards).toBeGreaterThan(40)
+    expect(bad).toEqual([])
+  })
+})

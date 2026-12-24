@@ -27,7 +27,7 @@ const MAX_PIC_NODES = 60
 async function open(page: Page, lang: string) {
   await page.clock.install({ time: new Date(`${DAY}T09:10:00+03:00`) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   const place = { lat: 21.27, lng: 40.42, timeZone: 'Asia/Riyadh', source: 'city', name: lang === 'ar' ? 'الطائف' : 'Taif' }
   await page.addInitScript(
     ([lang, place]) => {

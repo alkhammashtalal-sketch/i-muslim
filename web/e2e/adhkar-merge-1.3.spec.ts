@@ -25,7 +25,7 @@ const shot = async (page: Page, name: string) => {
 }
 const SITS = (data as unknown as { situations: { id: string; name: Record<string, string> }[] }).situations
 // No request leaves the page: the adhkar and the hadiths come from the build's offline copy.
-const offline = (page: Page) => Promise.all([page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort()), page.route('**/api/**', (r) => r.abort())])
+const offline = (page: Page) => Promise.all([page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort()), page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())])
 
 for (const lang of ['ar', 'en', 'fr'] as const) {
   test(`${lang}: one adhkar page, «${MAWAQIF[lang].grid}» a tab of it; a situation opens whole and back returns to the tab`, async ({ page }) => {

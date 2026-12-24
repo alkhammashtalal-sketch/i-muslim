@@ -67,7 +67,7 @@ async function newPage(browser: Browser, d: Device, reduced = false) {
 
 async function open(page: Page, lang: L, at: string) {
   await page.clock.setFixedTime(new Date(at))
-  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await page.addInitScript(
     ([l, c]) => {
       localStorage.setItem('muslim.welcome.v1', '1')
