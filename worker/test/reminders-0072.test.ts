@@ -530,7 +530,11 @@ describe('the words: ten languages, our tone', () => {
     const ids = toolHadithIds()
     expect(reminderHadithIds()).toEqual(['10108', '5908', '64673'])
     for (const id of reminderHadithIds()) expect(ids).toContain(id)
-    for (const id of ['10603', '65519']) expect(ids).not.toContain(id)
+    expect(ids).not.toContain('10603')
+    // 65519 (Muslim: «أيام التشريق…») is no reminder's evidence still; it is on the Eid al-Adha's own page, with 5401 (the
+    // council, 24 December 2026, item 7: native/occasions.ts EID_PAGES), so in the offline copy
+    expect(reminderHadithIds()).not.toContain('65519')
+    expect(ids).toContain('65519')
     // Off, none (the source given empty).
     expect(reminderHadithIds({})).toEqual([])
   })

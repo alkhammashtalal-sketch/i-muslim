@@ -131,7 +131,8 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
   })
   it('daily/qibla.ts and native/heading.ts byte for byte as on ramadan-148', () => {
     for (const f of ['web/src/daily/qibla.ts', 'web/src/native/heading.ts', 'web/src/native/haptics.ts', 'web/src/v2/daily/place.tsx', 'web/src/v2/daily/strings-today.ts'])
-      expect(read(f), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
+      // (strings-today.ts but for one line more, the calendar's note outside the Kingdom: 24 December 2026, item 5)
+      expect(read(f).replace(/^  countryLine: .*\n/gm, ''), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[])
     it(`${lang}: the screen renders the same markup as on ramadan-148, with and without a place, the switch saved on`, () => {
