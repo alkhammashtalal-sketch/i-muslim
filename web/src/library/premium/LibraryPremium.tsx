@@ -10,17 +10,22 @@
 //     medallion and its name in Amiri), its behaviour unchanged;
 //   - item 3 (add-ons 23:00 and 23:25): the books on leather shelves (Shelves.tsx).
 // Off, none of this is in the build: App.tsx imports this module lazily behind the switch, and the old pages stay.
-import type { MouseEvent } from 'react'
+import { lazy, type MouseEvent } from 'react'
 import { useI18n } from '../../i18n'
 import { navigate } from '../../quran/route'
 import { QuranIndex } from '../../quran/QuranIndex'
 import { PremiumPage } from '../../v2/polish/empty/PremiumPage'
 import type { InkAxes } from '../../v2/ink-centre'
 import { feel } from '../../v2/daily/adhkar/focus/haptics'
+import { InStyle } from '../../v2/in-style'
 import { LIB } from '../strings-library'
 import { Shelves } from './Shelves'
 import { PremiumIndex } from './premium-index'
 import './library-premium.css'
+
+// «حبر» (relay/w1/topics/design-system-ink.md; the boards library.png and shelves.png of all-pages-1224): the same two pages in
+// the reader's other style, in a build with VITE_THEME_INK=on; off, the literal null.
+const LibraryInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/library/LibraryInk')) : null
 
 /** The frames centred by their ink (ink-nudge.ts), beside the premium frame's own: the switch's two words, the sheet's
  *  two buttons, the brass plates, the shortcuts' circles and the index's own switch. */
@@ -61,7 +66,7 @@ export function LibraryTabsPremium({ current }: { current: 'quran' | 'books' }) 
 
 export function LibraryPremium({ tab, entry }: { tab: 'quran' | 'books'; entry?: string }) {
   const { t, lang } = useI18n()
-  return (
+  const ornate = (
     <PremiumPage title={t.navLibrary} titleLang={lang} testId="library-premium" className="lbp" frames={LBP_FRAMES} whole={LBP_WHOLE}>
       <LibraryTabsPremium current={tab} />
       <div key={tab} className="lbp-pane" data-testid={`lbp-pane-${tab}`}>
@@ -75,4 +80,5 @@ export function LibraryPremium({ tab, entry }: { tab: 'quran' | 'books'; entry?:
       </div>
     </PremiumPage>
   )
+  return LibraryInk ? <InStyle ink={<LibraryInk tab={tab} entry={entry} />} ornate={ornate} /> : ornate
 }

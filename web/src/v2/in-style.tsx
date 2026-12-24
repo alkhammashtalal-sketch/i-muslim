@@ -7,6 +7,8 @@
 //   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
 // (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
 import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
+import type { fitShelves } from '../library/premium/Shelves'
+import type { QuranIndexView } from '../quran/QuranIndex'
 import type { CalendarPage } from './polish/calendar/CalendarPremium'
 import type { TasbihView } from './polish/tasbih/TasbihPremium'
 
@@ -30,5 +32,8 @@ export function InStyle({ ink, ornate }: { ink: ReactNode; ornate: ReactNode }) 
 export type InkDrawings = {
   tasbih: (v: TasbihView) => ReactNode
   calendar: (v: CalendarPage) => ReactNode
+  suras: (v: QuranIndexView) => ReactNode
+  /** The books' spines sized for their other look (their titles, colours and order the shelves' own). */
+  shelves: fitShelves
 }
 export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})
