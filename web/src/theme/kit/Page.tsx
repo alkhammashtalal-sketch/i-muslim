@@ -8,10 +8,12 @@
 //   - The scroller is a daily screen's own (.dt-screen), so the bar, the back gesture and the lessons' «to the top» stay as
 //     they are; the page ends above the floating bar where one shows.
 //   - `foot`: what stays at the foot of the screen whatever the page's length (all-pages-1224.md §4 1: the steps' previous
-//     and next, near the thumb): a row of its own under the scroller, clear of the home indicator, never over the words.
+//     and next, near the thumb): a row of its own under the scroller, clear of the home indicator, never over the words;
+//     and over the app's floating bar where one shows (kit.css .ik-foot). A page that puts that bar out of sight itself
+//     (`visibility: hidden`, the reading mode) has its foot at the screen's own end.
 //   - Every framed word and icon is centred by its ink with the app's own measure (ink-nudge.ts), read once the page is
 //     drawn (frames.ts, and the screen's own `frames`).
-import { useCallback, useEffect, useRef, type HTMLAttributes, type ReactNode, type RefObject } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, type HTMLAttributes, type ReactNode, type RefObject } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { useI18n } from '../../i18n'
 import { feel } from '../../v2/daily/adhkar/focus/haptics'
@@ -23,7 +25,7 @@ import { useInkVariant } from './use-variant'
 import './kit.css'
 
 /** What answers a press with the phone's light tap (the reader's own switch for vibration, as the adhkar's). */
-const TAP = '.ik-ib, .ik-btn, .ik-chip, .ik-seg button, .ik-row.is-link, .ik-tap'
+const TAP = '.ik-ib, .ik-btn, .ik-chip, .ik-seg button, .ik-row.is-link, .ik-row-go:is(a, button), .ik-tap'
 
 type Props = {
   title: string
@@ -90,6 +92,24 @@ export function InkPage({ title, titleLang, testId, end, onBack = goBack, classN
     el.addEventListener('scroll', look, { passive: true })
     return () => el.removeEventListener('scroll', look)
   }, [])
+  // under a foot, the fade that melts the words before the floating bar (polish/start.ts) would lie over its controls: gone
+  // while the page is open (kit.css); and the foot told where the bar is out of sight
+  const footed = !!foot
+  useLayoutEffect(() => {
+    const el = page.current
+    if (!el || !footed) return
+    const root = document.documentElement
+    root.setAttribute('data-ik-foot', '')
+    const nav = document.querySelector<HTMLElement>('.v2-nav')
+    const look = () => el.toggleAttribute('data-bar-away', nav?.style.visibility === 'hidden')
+    look()
+    const mo = nav ? new MutationObserver(look) : null
+    if (nav) mo?.observe(nav, { attributes: true, attributeFilter: ['style'] })
+    return () => {
+      mo?.disconnect()
+      root.removeAttribute('data-ik-foot')
+    }
+  }, [footed])
   return (
     <div ref={setPage} className={`ik-page${className ? ` ${className}` : ''}`} data-light={variant} data-testid={testId} onClick={(e) => e.target instanceof Element && e.target.closest(TAP) && feel('tap')}>
       <header className="ik-head" data-testid="ik-head">

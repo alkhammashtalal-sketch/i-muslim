@@ -114,12 +114,24 @@
 .has-v2-nav .ik-main {
   padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));
 }
-/* the foot: the page's own controls, held at the bottom; the words end at its hairline-free edge */
+/* the foot: the page's own controls, held at the bottom; the words end at its hairline-free edge, a little room under the
+ * last of them */
 .ik-foot {
   position: relative;
   z-index: 2;
   flex: none;
   padding: 10px var(--ik-side) calc(14px + env(safe-area-inset-bottom));
+}
+.ik-scroll[data-foot] .ik-main {
+  padding-bottom: 28px;
+}
+/* over the app's floating bar where it shows: the bar's own height, the 22 it floats over the edge, and 14 between; the
+ * fade before that bar, which would lie over the controls, goes meanwhile (Page.tsx) */
+.has-v2-nav .ik-page:not([data-bar-away]) .ik-foot {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 36px + env(safe-area-inset-bottom));
+}
+:root[data-style='ink'][data-ik-foot] .polish-fade {
+  visibility: hidden;
 }
 @media (max-width: 340px) {
   .ik-page {
@@ -247,6 +259,9 @@
 .ik-row.is-link {
   cursor: pointer;
 }
+.ik-row[href] {
+  text-decoration: none;
+}
 .ik-row-text {
   flex: 1;
   min-width: 0;
@@ -285,6 +300,32 @@
 }
 [dir='ltr'] .ik-chev {
   transform: scaleX(-1);
+}
+/* a row with a control of its own at its end: what opens is the row up to it, as tall as the row; 12 between the two */
+.ik-row.has-end {
+  padding: 0;
+}
+.ik-row-go {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 57px;
+  padding: 7px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+}
+.ik-row-go:is(a, button) {
+  cursor: pointer;
+}
+.ik-row.has-end > :last-child {
+  flex: none;
 }
 /* a round place before the words: a number, a day, in the ornament's line */
 .ik-disc {
