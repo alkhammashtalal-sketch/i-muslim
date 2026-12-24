@@ -42,14 +42,14 @@ async function stubDay(page: Page) {
   // the day's hadith from these samples: a build with data carries its own day-hadith files (add-on 0072-add236 §2,
   // web/src/v2/hadith/day-bundle.ts), which come before /api/today; without them the app asks the route stubbed here
   await page.route('**/hadith-day/**', (r) => r.fulfill({ status: 404, body: '' }))
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
     if (u.pathname === '/api/today') return r.fulfill({ json: { day: '2026-10-25', hadith: u.searchParams.get('lang') === 'ar' ? { ar: hadith } : { ar: hadith, tr: en } } })
     return r.fallback()
   })
   await namesRoute(page)
-  await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r, req) => (/\/api\/(passage|today|names)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
 }
 
 async function setup(page: Page, o: { layout?: unknown; reduce?: boolean } = {}) {

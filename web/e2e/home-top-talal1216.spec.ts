@@ -63,7 +63,7 @@ const H = { 'access-control-allow-origin': '*', 'content-type': 'application/jso
 /** The texts the cards read, from this branch's rows (data/processed) and data/names-daily.json; nothing leaves. */
 async function data(page: Page) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route(/\/api\//, (r: Route) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r: Route) => {
     const u = new URL(r.request().url())
     const json = (status: number, body: unknown) => r.fulfill({ status, headers: H, body: JSON.stringify(body) })
     if (u.pathname.startsWith('/api/names/')) {

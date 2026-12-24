@@ -130,7 +130,7 @@ test.describe('a downloaded 1422 print', () => {
 
 test('the «mushaf-pages» copies an earlier build kept are deleted at start; the downloads\' store stays', async ({ page }) => {
   // No fonts and no Quran data: every /api answer is a 404 of ours, QF's extras off.
-  await page.route(/\/api\//, (r) =>
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) =>
     new URL(r.request().url()).pathname === '/api/qf/extras' ? r.fulfill({ json: { reciters: false, pages: false, sync: false } }) : r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }),
   )
   await page.goto('/quran?lang=ar')

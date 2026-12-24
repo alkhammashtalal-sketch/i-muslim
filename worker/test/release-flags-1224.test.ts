@@ -101,7 +101,7 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     expect(data.premium.sort()).toEqual(['adhkar-focus-140', 'lessons-istiraha-140', 'lessons-premium-140', 'polish-g1', 'tasbih-premium-140'].map((f) => `e2e/${f}.spec.ts`))
     expect(data.store).toContain('e2e/ink-webkit-140.spec.ts')
     for (const f of all) {
-      const top = read(`web/${f}`).split('\n').filter((l) => /^test\.skip\(.*(?:data\/|web\/public|the native build|the page fonts|no built data)/.test(l) && !l.includes('review shots only'))
+      const top = read(`web/${f}`).replace(/^test\.skip\(\n([\s\S]*?)\n\)/gm, (x) => x.replace(/\n/g, ' ')).split('\n').filter((l) => /^test\.skip\(.*(?:data\/|web\/public|the native build|the page fonts|no built data)/.test(l) && !l.includes('review shots only'))
       if (top.length && f !== 'e2e/v2-0072-first-screen-lock.spec.ts') expect([...data.store, ...data.premium], f).toContain(f)
     }
   })
@@ -110,6 +110,9 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     expect(only('e2e/v2-0072-ramadan.spec.ts e2e/v2-0050-mawaqif.spec.ts').stdout).toBe('e2e/v2-0050-mawaqif.spec.ts\ne2e/v2-0072-ramadan.spec.ts\n')
     expect(only('e2e/v2-0072-ramadan.spec.ts', 'preview').stdout).toBe('')
     expect([only('e2e/no-such.spec.ts').status, only('e2e/no-such.spec.ts').stdout]).toEqual([2, ''])
+    // one of the other run's, the lock on the build, or nothing but spaces: refused, never green with nothing run
+    for (const names of ['e2e/times-premium-140.spec.ts', 'e2e/v2-0072-ramadan.spec.ts e2e/times-premium-140.spec.ts', '  ']) expect([only(names).status, only(names).stdout], names).toEqual([2, ''])
+    expect(only('e2e/times-premium-140.spec.ts').stderr).toContain('not in the store run')
     expect(only('').stdout.split('\n').length).toBeGreaterThan(100)
   })
   it('the workflow takes both lists from it, for the set it was asked for', () => {
@@ -174,5 +177,30 @@ describe('every build reads it', () => {
     expect(trialOf({ NODE_ENV: 'development' })).toBe('NODE_ENV=development')
     expect(trialOf({ NODE_ENV: 'production' })).toBe('')
     expect(run({}).stderr).not.toMatch(/this shell sets/) // it goes on, and stops at the commit that is not there
+  })
+})
+
+describe('the browser specs', () => {
+  // On vite dev the app's own modules are files: /src/api/base.ts holds «/api/», so a guard on that word anywhere in the
+  // address stopped the module too and the page opened empty (times-wird-1.3, 15 tests, seen on the Mac 24 Dec 18:15).
+  // The first-screen lock's file is not touched here: it runs on the built app, where no such file is asked for.
+  it('no request guard catches the app’s own src/api, only the server’s /api/ at the root', () => {
+    const own = 'http://localhost:5173/src/api/base.ts'
+    const server = 'http://localhost:5173/api/hadith/65093?lang=ar'
+    const dir = path.join(ROOT, 'web/e2e')
+    const files = (fs.readdirSync(dir, { recursive: true }) as string[]).filter((f) => f.endsWith('.ts') && !f.endsWith('v2-0072-first-screen-lock.spec.ts'))
+    const bad: string[] = []
+    let guards = 0
+    for (const f of files) {
+      const text = fs.readFileSync(path.join(dir, f), 'utf8')
+      if (/\.route\(\s*['"`]\*\*\/api\/\*\*['"`]/.test(text)) bad.push(`${f}: '**/api/**'`)
+      for (const [, body] of text.matchAll(/\.route\(\s*\/((?:\\.|\[(?:\\.|[^\]])*\]|[^/\n\\[])+)\//g)) {
+        const re = new RegExp(body)
+        if (re.test(own)) bad.push(`${f}: /${body}/`)
+        if (re.test(server)) guards++
+      }
+    }
+    expect(guards).toBeGreaterThan(40)
+    expect(bad).toEqual([])
   })
 })
