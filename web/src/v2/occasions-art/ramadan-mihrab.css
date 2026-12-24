@@ -46,11 +46,17 @@
   font-size: 1.1875rem;
   font-weight: 600;
 }
-.rmh[data-light='night'] .v2-icon-btn {
-  background: rgba(255, 255, 255, 0.06);
-  border-color: rgba(255, 255, 255, 0.18);
+/* the way back an arrow alone, as on the approved board: no white disc on the paper */
+.rmh .v2-icon-btn {
+  border-color: transparent;
+  background: none;
   box-shadow: none;
-  color: #f4ecda;
+  color: var(--rmh-ink);
+}
+/* the page's plain buttons on its paper, not the app's white: a thin gold line */
+.rmh[data-light='day'] .dt-btn:not(.dt-btn-primary) {
+  border: 1.4px solid #a3824b;
+  background: #fbf8f1;
 }
 .rmh .dt-main {
   gap: 28px;

@@ -943,7 +943,15 @@
   }
 }
 
-/* Ibn Baz's fatwa 11916, the page's own component, on the premium card */
+/* Ibn Baz's fatwa 11916, the page's own component, on the premium card: its line the page's faint gold, and its button by day on
+ * the page's paper with a thin gold line */
+.tp-fatwa {
+  --border: var(--tp-hair);
+}
+.pe:not([data-light='night']) .tp-fatwa .dt-btn:not(.dt-btn-primary) {
+  border: 1.4px solid #a3824b;
+  background: #fbf8f1;
+}
 .tp-fatwa .dt-card {
   position: relative;
   border: 0;
