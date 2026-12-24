@@ -52,6 +52,7 @@ dialog.sp-inked::backdrop {
   padding: 0 var(--ik-side) calc(40px + env(safe-area-inset-bottom));
   overflow-y: auto;
   overscroll-behavior: contain;
+  text-wrap: pretty;
 }
 
 /* ---------- The search and what it finds ---------- */
@@ -151,7 +152,6 @@ dialog.sp-inked::backdrop {
 .sp-inked .sp-card-t,
 .sp-inked .sp-look-t,
 :root[data-style='ink'] .sp-inked .sp-main .sts-title,
-:root[data-style='ink'] .sp-inked .sp-main .sts-look > h3,
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-set-section > h3,
 :root[data-style='ink'] .sp-inked .sp-main .sp-promise .v2-set-section > h3 {
   display: flex;
@@ -168,7 +168,6 @@ dialog.sp-inked::backdrop {
 .sp-inked .sp-card-t::before,
 .sp-inked .sp-look-t::before,
 :root[data-style='ink'] .sp-inked .sp-main .sts-title::before,
-:root[data-style='ink'] .sp-inked .sp-main .sts-look > h3::before,
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-set-section > h3::before,
 :root[data-style='ink'] .sp-inked .sp-main .sp-promise .v2-set-section > h3::before {
   content: '';
@@ -276,8 +275,14 @@ dialog.sp-inked::backdrop {
 .sp-inked .sts {
   margin: 28px 0 0;
 }
-:root[data-style='ink'] .sp-inked .sp-main .sts-look {
-  margin-top: 26px;
+:root[data-style='ink'] .sp-inked .sp-main .sts-look-h {
+  margin: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-radio {
+  padding-inline: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-note {
+  margin-inline: 0;
 }
 :root[data-style='ink'] .sp-inked .sp-main .sts-cards {
   margin-top: 4px;
@@ -295,6 +300,57 @@ dialog.sp-inked::backdrop {
 }
 :root[data-style='ink'] .sp-inked .sp-main .sts-sub {
   line-height: 1.6;
+}
+/* the two styles by a picture of the times page itself in each, as the board has them (art/; read with this page alone): in
+ * Arabic where the page reads from the right, in English elsewhere, and «حبر»'s by day or by night as the page is now */
+:root[data-style='ink'] .sp-inked .sp-main .sts-prev {
+  padding: 0;
+  background: center top / cover no-repeat;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-prev > * {
+  display: none;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-prev-ink {
+  background-image: url('./art/style-day-en.webp');
+}
+:root[data-style='ink'][data-ink='night'] .sp-inked .sp-main .sts-prev-ink {
+  background-image: url('./art/style-night-en.webp');
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-prev-ornate {
+  background-image: url('./art/style-ornate-en.webp');
+}
+:root[data-style='ink'][dir='rtl'] .sp-inked .sp-main .sts-prev-ink {
+  background-image: url('./art/style-day-ar.webp');
+}
+:root[data-style='ink'][data-ink='night'][dir='rtl'] .sp-inked .sp-main .sts-prev-ink {
+  background-image: url('./art/style-night-ar.webp');
+}
+:root[data-style='ink'][dir='rtl'] .sp-inked .sp-main .sts-prev-ornate {
+  background-image: url('./art/style-ornate-ar.webp');
+}
+/* the line round it inside its own edge, as round the looks below: the chosen one's in ink */
+:root[data-style='ink'] .sp-inked .sp-main .sts-frame,
+:root[data-style='ink'] .sp-inked .sp-main .sts-card[aria-checked='true'] .sts-frame {
+  box-shadow: none;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-frame::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  pointer-events: none;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-card[aria-checked='true'] .sts-frame::after {
+  box-shadow: inset 0 0 0 2px var(--text);
+}
+/* the tick of the chosen one at the picture's start, in the page's ink */
+:root[data-style='ink'] .sp-inked .sp-main .sts-check {
+  inset-inline-start: 9px;
+  inset-inline-end: auto;
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
 }
 
 /* ---------- «مظهر يومك» ---------- */
@@ -363,12 +419,19 @@ dialog.sp-inked::backdrop {
   margin-bottom: 10px;
   overflow: hidden;
   border-radius: 22px;
-  box-shadow: inset 0 0 0 1px var(--edge);
 }
-.sp-inked .sp-look-th.is-on .sp-look-pic {
-  outline: 2px solid var(--text);
-  outline-offset: 2px;
-  box-shadow: none;
+/* the line round a picture is drawn over it, inside its own edge, so the two pictures keep the page's two margins: the chosen
+ * one's in ink, as on the board */
+.sp-inked .sp-look-pic::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  pointer-events: none;
+}
+.sp-inked .sp-look-th.is-on .sp-look-pic::after {
+  box-shadow: inset 0 0 0 2px var(--text);
 }
 .sp-inked .sp-look-pic > .bd-thumb,
 .sp-inked .sp-look-pic > img {
@@ -380,8 +443,8 @@ dialog.sp-inked::backdrop {
 }
 .sp-inked .sp-ck {
   position: absolute;
-  top: 10px;
-  inset-inline-end: 10px;
+  top: 9px;
+  inset-inline-start: 9px;
   display: grid;
   place-items: center;
   width: 28px;

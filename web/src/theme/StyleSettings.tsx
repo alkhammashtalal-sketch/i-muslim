@@ -1,10 +1,11 @@
 // «نمط التصميم» and «المظهر» (QUEUE 15 Dec 03:45 §2; relay/w1/topics/settings-premium.md, addendum 15 Dec 07:05;
 // boards settings/ink/ink-2-style-appearance-day.png and ink-3-…-night.png), one self-contained block of the settings,
 // so B21's sheet takes it with one import. Two cards with a real preview of the prayer-times screen in each style, the
-// chosen one framed in ink with ✓; under them, while «حبر» is the style, «المظهر»'s four choices and the line on when
+// chosen one framed in ink with ✓; under them, while «حبر» is the style, «المظهر»: one row with the choice now, as the approved
+// board has it (all-pages-1224/screens/settings.png), and under it, once it is opened, its four choices and the line on when
 // it changes. A change writes muslim.style.v1 alone (ink-prefs.ts) and nothing else of the reader's. Loaded lazily by
 // components/Sheets.tsx only in a build with VITE_THEME_INK=on.
-import { useId } from 'react'
+import { useId, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { TODAY } from '../v2/daily/strings-today'
@@ -61,6 +62,7 @@ export default function StyleSettings() {
   const prefs = useStylePrefs()
   const titleId = useId()
   const lookId = useId()
+  const [open, setOpen] = useState(false)
   const choose = (style: InkStyle) => style !== prefs.style && saveStylePrefs({ style })
   const pick = (appearance: Appearance) => appearance !== prefs.appearance && saveStylePrefs({ appearance })
   const label: Record<Appearance, string> = { auto: s.auto, system: s.system, day: s.day, night: s.night }
@@ -88,19 +90,31 @@ export default function StyleSettings() {
       </div>
       {prefs.style === 'ink' && (
         <div className="sts-look">
-          <h3 id={lookId}>{s.appearanceTitle}</h3>
-          <div className="sts-radios" role="radiogroup" aria-labelledby={lookId}>
-            {APPEARANCES.map((a) => (
-              <button key={a} type="button" role="radio" aria-checked={prefs.appearance === a} className="sts-radio" data-appearance={a} onClick={() => pick(a)}>
-                <span className="sts-radio-text">
-                  <span className="sts-radio-label">{label[a]}</span>
-                  {a === 'auto' && <span className="sts-radio-sub">{s.autoSub}</span>}
-                </span>
-                <span className="sts-dot" aria-hidden="true" />
-              </button>
-            ))}
+          <h3 className="sts-look-h">
+            <button type="button" className="sts-look-row" aria-expanded={open} aria-controls={`${lookId}-four`} onClick={() => setOpen(!open)} data-testid="style-appearance">
+              <span className="sts-look-name" id={lookId}>
+                {s.appearanceTitle}
+              </span>
+              <span className="sts-look-v">{label[prefs.appearance]}</span>
+              <svg className="sts-look-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+                <path d="M14.5 6.5 9 12l5.5 5.5" />
+              </svg>
+            </button>
+          </h3>
+          <div id={`${lookId}-four`} hidden={!open}>
+            <div className="sts-radios" role="radiogroup" aria-labelledby={lookId}>
+              {APPEARANCES.map((a) => (
+                <button key={a} type="button" role="radio" aria-checked={prefs.appearance === a} className="sts-radio" data-appearance={a} onClick={() => pick(a)}>
+                  <span className="sts-radio-text">
+                    <span className="sts-radio-label">{label[a]}</span>
+                    {a === 'auto' && <span className="sts-radio-sub">{s.autoSub}</span>}
+                  </span>
+                  <span className="sts-dot" aria-hidden="true" />
+                </button>
+              ))}
+            </div>
+            <p className="sts-note">{s.note}</p>
           </div>
-          <p className="sts-note">{s.note}</p>
         </div>
       )}
     </section>

@@ -309,6 +309,12 @@ test('3. «نمط التصميم» and «المظهر»: «حبر» the default,
       const before = await page.evaluate(() => Object.fromEntries(Object.keys(localStorage).map((k) => [k, localStorage.getItem(k)])))
       await page.waitForTimeout(400)
       await shot(page, `${d.key}-${lang}-style-settings-ink-day`)
+      // «المظهر» is one row, as the approved board has it: its four choices once it is opened
+      const row = block.getByTestId('style-appearance')
+      await expect(row).toHaveAttribute('aria-expanded', 'false')
+      await expect(block.locator('[data-appearance="night"]')).toBeHidden()
+      await row.click()
+      await expect(row).toHaveAttribute('aria-expanded', 'true')
       await block.locator('[data-appearance="night"]').click()
       await expect.poll(() => page.evaluate(() => document.documentElement.dataset.ink)).toBe('night')
       await page.waitForTimeout(400)

@@ -159,6 +159,10 @@ describe('1. nothing missing, nothing new', () => {
   it('«المصادر»: the same', () => {
     expect(compare('sources', both(Sources, SourcesInk), 40)).toEqual([])
   })
+  it('no «·» nor «✦» between two numbers whose zero is a dot (the council of 24 December, item 2)', () => {
+    for (const lang of ['ar', 'ur', 'fa', 'ps', 'ku'] as Lang[])
+      for (const C of [RecitersInk, DownloadsInk]) expect(says(render(lang, h(C))).text, lang).not.toMatch(/[٠-٩۰-۹][^·✦،.\u0001]{0,24} [·✦] [^·✦،.\u0001]{0,3}[٠-٩۰-۹]/)
+  })
   it('one filled button on a page, whatever the state', () => {
     const filled = (html: string) => html.match(/class="(ik-btn(?![^"]*is-line)|btn btn-primary|dl-btn is-primary)[^"]*"/g)?.length ?? 0
     for (const C of [RecitersInk, DownloadsInk]) expect(filled(render('ar', h(C)))).toBeLessThanOrEqual(1)
@@ -175,6 +179,21 @@ describe('2. the settings: one page, two dresses', () => {
   it('it is read where the switch is written, and the page of the build without it has its one class', () => {
     expect(page).toContain("import.meta.env.VITE_THEME_INK === 'on'")
     expect(page).toMatch(/className=\{skin === null \? 'sp-dialog sp-ornate' : 'sp-dialog sp-inked'\}/)
+  })
+  it('«نمط التصميم» by a picture of the times page itself in each style: six, small, recorded, asked for by the page’s sheet alone', () => {
+    const css = read('web/src/theme/settings/settings-ink.css')
+    const list = ['day', 'night', 'ornate'].flatMap((k) => ['ar', 'en'].map((l) => `style-${k}-${l}.webp`))
+    expect([...new Set([...css.matchAll(/url\('\.\/art\/([^']+)'\)/g)].map((m) => m[1]))].sort()).toEqual(list.sort())
+    expect(fs.readdirSync(path.join(ROOT, 'web/src/theme/settings/art')).sort()).toEqual(list.sort())
+    for (const f of list) expect(fs.statSync(path.join(ROOT, 'web/src/theme/settings/art', f)).size, f).toBeLessThan(32_000)
+    expect(read('docs/COMPONENTS.csv')).toContain('web/src/theme/settings/art/style-{day,night,ornate}-{ar,en}.webp')
+  })
+  it('«المظهر» is one row that opens to its four choices, folded at first, with every word it had', () => {
+    const src = read('web/src/theme/StyleSettings.tsx')
+    expect(src).toMatch(/const \[open, setOpen\] = useState\(false\)/)
+    expect(src).toMatch(/aria-expanded=\{open\} aria-controls=\{`\$\{lookId\}-four`\}/)
+    expect(src).toMatch(/<div id=\{`\$\{lookId\}-four`\} hidden=\{!open\}>/)
+    for (const w of ['s.appearanceTitle', 'label[prefs.appearance]', 's.autoSub', 's.note']) expect(src, w).toContain(w)
   })
   it('the home’s mark is lifted while it is open and put back as it closes, and by nothing else', () => {
     expect(skin).toMatch(/coverHome\(true\)[\s\S]*return \(\) => \{\n\s+coverHome\(false\)/)

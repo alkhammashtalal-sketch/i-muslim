@@ -6,6 +6,7 @@
 import { IconChevronBack } from '../../components/Icons'
 import type { InkAxes } from '../../v2/ink-centre'
 import { coverHome } from '../ink-runtime'
+import { placeInitials } from '../kit/initials'
 import '../kit/kit.css'
 import './settings-ink.css'
 
@@ -36,6 +37,7 @@ export const Head = ({ title, backLabel, onBack }: { title: string; backLabel: s
 export function follow(main: HTMLElement): () => void {
   const look = () => main.toggleAttribute('data-scrolled', main.scrollTop > 1)
   coverHome(true)
+  placeInitials(main)
   main.classList.add('ik-scroll')
   look()
   main.addEventListener('scroll', look, { passive: true })

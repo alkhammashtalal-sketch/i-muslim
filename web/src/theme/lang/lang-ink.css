@@ -180,6 +180,7 @@
   padding: 18px 0 0;
   border-top: 1px solid var(--hair);
   text-align: center;
+  text-wrap: balance;
 }
 .lgi .lp-nf-icon {
   width: 64px;

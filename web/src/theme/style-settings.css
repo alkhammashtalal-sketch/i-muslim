@@ -178,20 +178,64 @@
   font-weight: 500;
 }
 
-/* «المظهر»: four rows of a radio, hairlines between them, the line on when it changes under them. */
+/* «المظهر»: one row, its name and the choice now; opened, four rows of a radio under it, hairlines between them, and the line
+ * on when it changes. */
 .sts-look {
-  margin-top: 22px;
+  margin-top: 18px;
 }
-.sts-look h3 {
-  margin: 0 4px 6px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--gold-dark);
+.sts-look-h {
+  margin: 0;
+  font: inherit;
+}
+.sts-look-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  width: 100%;
+  min-height: 58px;
+  padding: 7px 0;
+  border: 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.sts-look-name {
+  flex: 1 1 0;
+  min-width: min-content;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.sts-look-v {
+  flex: 0 1 auto;
+  min-width: min-content;
+  max-width: 66%;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  text-align: end;
+  color: var(--muted);
+}
+.sts-look-chev {
+  flex: none;
+  color: var(--muted);
+}
+[dir='ltr'] .sts-look-chev {
+  transform: scaleX(-1);
+}
+.sts-look-row[aria-expanded='true'] .sts-look-chev {
+  transform: rotate(-90deg);
+}
+.sts-look [hidden] {
+  display: none;
 }
 .sts-radios {
   display: flex;
   flex-direction: column;
-  border-top: 1px solid var(--border);
 }
 .sts-radio {
   display: flex;
