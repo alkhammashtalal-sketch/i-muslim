@@ -84,6 +84,8 @@ const { InkDraw } = await import('../../web/src/v2/in-style')
 const { default: CalendarInk } = await import('../../web/src/theme/calendar/CalendarInk')
 const { default: CalendarPremium } = await import('../../web/src/v2/polish/calendar/CalendarPremium')
 const { monthAround, noon } = await import('../../web/src/v2/daily/calendar-model')
+const { MY_CALENDAR_TEXT } = await import('../../web/src/native/my-calendar-strings')
+const { dayKey, MY_FASTS_KEY, ymdOfDate } = await import('../../web/src/native/my-calendar')
 const { fastDayLocal } = await import('../../web/src/v2/daily/fasting-model')
 const { TASBIH_DEFAULTS, tasbihSteps, tasbihWords } = await import('../../web/src/v2/daily/tasbih/tasbih-model')
 const { countView } = await import('../../web/src/v2/polish/tasbih/tasbih-premium-model')
@@ -414,7 +416,9 @@ describe('1–2. nothing missing, nothing new: the calendar', () => {
         const was = render(lang, h(CalendarPremium as never, { v }))
         const now = render(lang, h(CalendarInk as never, null, h(CalendarPremium as never, { v })))
         expect(says(was).runs.length).toBeGreaterThan(80)
-        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        // (no day fasted yet: «هذا الشهر: ٠» is not said in «حبر», the second list, item 11; the test after these)
+        const none = flat(MY_CALENDAR_TEXT[lang].monthCount.replace('{n}', num(0, lang)))
+        for (const m of missing(was, now)) if (wordOf(m) !== none) bad.push(`${lang}: ${m}`)
         for (const a of added(was, now)) bad.push(`${lang}: new «${a}»`)
         // the marks, day by day, and the same day pressed and current
         const days = (html: string, c: string) => [...html.matchAll(new RegExp(`<button type="button" class="${c}-day([^"]*)"([^>]*)>`, 'g'))].map((m) => [/data-h="(\d+)"/.exec(m[2])![1], /data-fast="(\w+)"/.exec(m[2])?.[1] ?? '', /aria-label="([^"]*)"/.exec(m[2])![1], /aria-pressed="(\w+)"/.exec(m[2])![1], m[2].includes('aria-current="date"'), m[1].includes('is-white')])
@@ -422,6 +426,35 @@ describe('1–2. nothing missing, nothing new: the calendar', () => {
       }
       expect(bad).toEqual([])
     })
+  // the council of 24 Dec 2026, second list, item 11: a zero alone beside a word was read as a stray dot
+  it('the days fasted this month: their number where there is one, and no line for none', () => {
+    const v = at('2026-12-13T13:05:00+03:00') as unknown as { month: { date: Date }[] }
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const line = (n: number) => flat(MY_CALENDAR_TEXT[lang].monthCount.replace('{n}', num(n, lang)))
+      const said = () => /data-testid="cp-fasted-count">([^<]*)</.exec(render(lang, h(CalendarInk as never, null, h(CalendarPremium as never, { v }))))?.[1]
+      expect(said(), lang).toBeUndefined()
+      localStorage.setItem(MY_FASTS_KEY, JSON.stringify({ fasted: v.month.slice(2, 5).map((d) => dayKey(ymdOfDate(d.date))), made: [], owed: 0 }))
+      expect(flat(decode(said() ?? '')), lang).toBe(line(3))
+      localStorage.removeItem(MY_FASTS_KEY)
+    }
+  })
+  // item 17: under «٨» a hollow circle read as «٨٥», a dot as a zero
+  it('a day’s fasting in three shapes that are no digit, the key’s the very same: a gold star, a dash, a cross; no circle, no dot', () => {
+    const css = rules(read('web/src/theme/calendar/calendar-ink.css'))
+    const of = (sel: string) => Object.fromEntries(css.filter((r) => r.sel.split(', ').includes(sel)).flatMap((r) => r.decl))
+    const star = of('.cl-mk.is-rec')
+    expect([star.width, star.height, star.background]).toEqual(['6px', '6px', 'var(--gold)'])
+    expect(star['clip-path'].match(/%\s[\d.]+%/g)).toHaveLength(16)
+    const dash = of('.cl-mk.is-one')
+    expect([dash.width, dash.height]).toEqual(['8px', '1.6px'])
+    const bars = [of('.cl-mk.is-not::before'), of('.cl-mk.is-not::after')]
+    expect(bars.map((b) => b.transform)).toEqual(['rotate(45deg)', 'rotate(-45deg)'])
+    for (const s of ['.cl-mk', '.cl-mk.is-rec', '.cl-mk.is-one', '.cl-mk.is-not', '.cl .cl-lead .dt-cal-dot', '.cl .cl-lead .dt-cal-mark.is-not', '.cl .cl-lead .dt-cal-mark.is-single']) expect(of(s)['border-radius'] ?? '0', s).not.toBe('50%')
+    // the key names the three by the same shapes its days have
+    const html = render('ar', h(CalendarInk as never, null, h(CalendarPremium as never, { v: at('2027-02-20T13:05:00+03:00') })))
+    const key = /<div class="cl-key">([\s\S]*?)<\/div>/.exec(html)![1]
+    expect([...key.matchAll(/<i class="cl-mk is-(\w+)" aria-hidden="true"><\/i>([^<]+)/g)].map((m) => m[1])).toEqual(['rec', 'not', 'one'])
+  })
   it('a phone with no Umm al-Qura calendar: the page says so, in the screen’s own words', () => {
     for (const lang of ['ar', 'en', 'ur'] as const) expect(says(render(lang, h(CalendarInk as never))).text).toContain(flat(TODAY[lang].noUmmAlQura))
   })

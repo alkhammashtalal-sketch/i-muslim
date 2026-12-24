@@ -100,7 +100,7 @@
   padding: 1px 0 7px;
 }
 .cl-grid[data-rows='6'] .cl-marks {
-  bottom: 3px;
+  bottom: 2px;
 }
 .cl-g {
   font-size: 0.8125rem;
@@ -134,35 +134,58 @@
 .cl-marks {
   position: absolute;
   right: 0;
-  bottom: 4px;
+  bottom: 3px;
   left: 0;
   display: flex;
+  align-items: center;
   justify-content: center;
   gap: 3px;
+  height: 7px;
 }
+/* a day's fasting in three shapes that are no digit (the council of 24 Dec 2026, second list, item 17: under «٨» a hollow circle
+ * read as «٨٥», and a dot as a zero): recommended, the small eight-pointed star in gold; disliked alone, a dash; not fasted, a
+ * small cross. The key under the table has the very same, and the rows under it (.cl-lead, .cp-status) a size up */
 .cl-mk {
+  position: relative;
   display: block;
   flex: none;
   box-sizing: border-box;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
+  color: var(--muted);
 }
 .cl-mk.is-rec {
+  width: 6px;
+  height: 6px;
   background: var(--gold);
-}
-.cl-mk.is-not {
-  background: var(--muted);
-  opacity: 0.75;
+  clip-path: polygon(50% 0%, 64.6% 14.6%, 85.4% 14.6%, 85.4% 35.4%, 100% 50%, 85.4% 64.6%, 85.4% 85.4%, 64.6% 85.4%, 50% 100%, 35.4% 85.4%, 14.6% 85.4%, 14.6% 64.6%, 0% 50%, 14.6% 35.4%, 14.6% 14.6%, 35.4% 14.6%);
 }
 .cl-mk.is-one {
-  border: 1px solid var(--muted);
+  width: 8px;
+  height: 1.6px;
+  border-radius: 1px;
+  background: currentcolor;
 }
-.cl-day.is-today .cl-mk.is-not {
-  background: var(--bg);
+.cl-mk.is-not {
+  width: 7px;
+  height: 7px;
 }
-.cl-day.is-today .cl-mk.is-one {
-  border-color: var(--bg);
+.cl-mk.is-not::before,
+.cl-mk.is-not::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 1.5px;
+  margin: -0.75px 0 0 -4px;
+  border-radius: 1px;
+  background: currentcolor;
+  transform: rotate(45deg);
+}
+.cl-mk.is-not::after {
+  transform: rotate(-45deg);
+}
+.cl-day.is-today .cl-mk {
+  color: var(--bg);
 }
 /* the person's own marks: an occasion's diamond at the end's corner, a day fasted's tick at the start's */
 .cl-diamond {
@@ -343,26 +366,49 @@
   place-items: center;
   width: 26px;
 }
+/* the same three before a row's words, a size up */
 .cl .cl-lead .dt-cal-dot,
-.cl .cl-lead .dt-cal-mark,
-.cl .cp-status .dt-cal-dot,
-.cl .cp-status .dt-cal-mark {
-  box-sizing: border-box;
-  width: 7px;
-  height: 7px;
-  border: 0;
-  border-radius: 50%;
+.cl .cp-status .dt-cal-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 0;
   background: var(--gold);
-  box-shadow: none;
-}
-.cl .cl-lead .dt-cal-mark.is-not,
-.cl .cp-status .dt-cal-mark.is-not {
-  background: var(--muted);
+  clip-path: polygon(50% 0%, 64.6% 14.6%, 85.4% 14.6%, 85.4% 35.4%, 100% 50%, 85.4% 64.6%, 85.4% 85.4%, 64.6% 85.4%, 50% 100%, 35.4% 85.4%, 14.6% 85.4%, 14.6% 64.6%, 0% 50%, 14.6% 35.4%, 14.6% 14.6%, 35.4% 14.6%);
 }
 .cl .cl-lead .dt-cal-mark.is-single,
 .cl .cp-status .dt-cal-mark.is-single {
-  border: 1.4px solid var(--muted);
+  width: 11px;
+  height: 2px;
+  border: 0;
+  border-radius: 1px;
+  background: var(--muted);
+}
+.cl .cl-lead .dt-cal-mark.is-not,
+.cl .cp-status .dt-cal-mark.is-not {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  border-radius: 0;
   background: transparent;
+}
+.cl .cl-lead .dt-cal-mark.is-not::before,
+.cl .cl-lead .dt-cal-mark.is-not::after,
+.cl .cp-status .dt-cal-mark.is-not::before,
+.cl .cp-status .dt-cal-mark.is-not::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 11px;
+  height: 2px;
+  margin: -1px 0 0 -5.5px;
+  border-radius: 1px;
+  background: var(--muted);
+  transform: rotate(45deg);
+}
+.cl .cl-lead .dt-cal-mark.is-not::after,
+.cl .cp-status .dt-cal-mark.is-not::after {
+  transform: rotate(-45deg);
 }
 .cl-when {
   font-size: 0.875rem;

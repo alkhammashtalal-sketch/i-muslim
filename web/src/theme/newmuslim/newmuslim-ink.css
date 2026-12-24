@@ -363,16 +363,19 @@
 .ni-segs {
   display: flex;
   flex: 1;
+  align-items: center;
   gap: 5px;
   max-width: 190px;
 }
+/* the six steps: a thin line each, the one read a thick one */
 .ni-segs i {
   flex: 1;
   height: 1.5px;
   border-radius: 2px;
-  background: var(--hair);
+  background: var(--edge);
 }
 .ni-segs i.is-on {
+  height: 4px;
   background: var(--gold);
 }
 .ni-body {
@@ -397,13 +400,14 @@
 .ni-text + .ni-text {
   padding-top: 14px;
 }
-/* the ayah the largest text of the page (CLAUDE.md §11 «التعظيم») */
+/* the ayah the largest text of the page (CLAUDE.md §11 «التعظيم»), in the mushaf's own face (HafsAyah.tsx), which draws its
+ * letters larger than the hadith's at the same size; until that face comes, in the hadith's */
 .ni-ayah {
   margin: 0;
   font-family: var(--font-text);
   font-size: 1.5rem;
-  line-height: 2.05;
-  text-wrap: pretty;
+  line-height: 2.1;
+  color: var(--text);
 }
 .ni-hadith {
   margin: 0;
@@ -418,11 +422,9 @@
   line-height: 1.7;
   text-align: center;
   text-wrap: balance;
-  align-items: center;
   color: var(--muted);
 }
 .ni-grade {
-/* the six steps: a thin line each, the one read a thick one */
   font-weight: 500;
   color: var(--text);
 }
@@ -430,7 +432,6 @@
   display: block;
 }
 .ni-acts {
-  height: 4px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;

@@ -253,6 +253,17 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
       }
     }
   })
+  // item 18 of the second list: an ayah in the mushaf's own face, as the answer's and the home's, and not the hadith's
+  // (the Complex's file is not in git: its face on the screen is web/e2e/ink-screens-1224.spec.ts's)
+  it('an ayah of a step: our data’s text alone until the Complex’s file comes; then its words in its Hafs font, and our data’s text for a reader', async () => {
+    const { HafsAyah } = await import('../../web/src/theme/newmuslim/HafsAyah')
+    const a = AYAT['quran:47:19' as keyof typeof AYAT]
+    expect(render('ar', h(HafsAyah, { sura: 47, aya: 19, text: a.text }))).toBe(`<p class="ma ma-text" data-face="text" data-ayah="quran:47:19">${a.text}</p>`)
+    const src = read('web/src/theme/newmuslim/HafsAyah.tsx')
+    expect(src).toContain('<span aria-hidden="true">{complexText(own)}</span>')
+    expect(src).toContain('<span className="sr-only">{text}</span>')
+    expect(src).toContain("addMushafFont('hafs')")
+  })
   it('thirty days marked and none counted; one filled button, whatever the state', () => {
     for (const f of Object.values(states)) {
       f()

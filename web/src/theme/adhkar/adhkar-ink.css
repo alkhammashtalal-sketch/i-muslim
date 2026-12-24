@@ -169,7 +169,18 @@
   font-weight: 700;
   line-height: 1.95;
   text-align: center;
+  text-wrap: balance;
   color: var(--text);
+}
+.as .mq-words {
+  text-wrap: balance;
+}
+/* its lines even; and where the engine can keep a long one's last line from one word («القبر)»), that */
+@supports (text-wrap: pretty) {
+  .ai .dhikr-box,
+  .as .mq-words {
+    text-wrap: pretty;
+  }
 }
 .ai .tool-text {
   margin: 0;

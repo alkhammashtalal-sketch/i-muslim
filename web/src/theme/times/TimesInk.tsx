@@ -299,6 +299,25 @@ const endInRow = (v: TimesView) => {
   return !!cur && cur !== 'asr' && cur !== 'isha' && v.isCurrentRow(cur)
 }
 
+/** «وقت العشاء قائم — آخر الوقت المختار: منتصف الليل ١١:٠٧ م» in its two halves, so that a narrow line ends at the dash, and what
+ *  the second says before its colon stays whole on a line (the council of 24 Dec 2026, second list, item 19). No letter of it is
+ *  changed. */
+function Halves({ line }: { line: string }) {
+  const at = line.indexOf(' — ')
+  if (at < 0) return <>{line}</>
+  const second = line.slice(at + 3)
+  const c = second.search(/:\s/) + 1
+  return (
+    <>
+      <span className="ti-half">{line.slice(0, at + 2)}</span>{' '}
+      <span className="ti-half">
+        {c > 0 && <span className="ti-whole">{second.slice(0, c)}</span>}
+        {second.slice(c)}
+      </span>
+    </>
+  )
+}
+
 /** Under the rows: the line of the time now (the current prayer's with its end, or the wait), Duha's, the forbidden window
  *  now, and rule 11's question with the two sheikhs' sayings folded in it. */
 function NowWords({ v }: { v: TimesView }) {
@@ -310,7 +329,7 @@ function NowWords({ v }: { v: TimesView }) {
     <section className="ti-now" data-testid="ti-strip" data-period={v.state!.now.period} data-current={v.state!.now.current ?? undefined}>
       {line && (
         <p className="ti-now-line" data-testid="prayer-now-line">
-          {line}
+          <Halves line={line} />
         </p>
       )}
       {x?.duha && (

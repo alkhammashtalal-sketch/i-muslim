@@ -242,6 +242,12 @@
   font-weight: 500;
   text-wrap: balance;
 }
+.ti-half {
+  display: inline-block;
+}
+.ti-whole {
+  white-space: nowrap;
+}
 .ti-now .ti-now-sub {
   font-size: 0.875rem;
   color: var(--muted);

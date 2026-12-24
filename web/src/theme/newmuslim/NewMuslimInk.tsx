@@ -36,6 +36,7 @@ import { focusAskSoon } from '../../v2/home/focus-ask'
 import { contentDir } from '../../v2/lang/served'
 import { InkBell, InkBook, InkButton, InkChevron, InkChip, InkChips, InkFrame, InkHeadpiece, InkLink, InkList, InkNum, InkOut, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkSwitch, InkTick } from '../kit'
 import { NM_FRAMES } from './frames'
+import { HafsAyah } from './HafsAyah'
 import { Listen, ListenNotes } from './listen'
 import '../../v2/daily/today.css'
 import '../../starter/new-muslim/new-muslim.css'
@@ -417,7 +418,8 @@ function IndexInk({ lang }: { lang: Lang }) {
 
 /* ───────────────────────────── a step ───────────────────────────── */
 
-/** An ayah or a hadith of our data by its id, as our data has it (starter/new-muslim/texts.ts), in the manuscript's frame. */
+/** An ayah or a hadith of our data by its id, as our data has it (starter/new-muslim/texts.ts), in the manuscript's frame; the
+ *  ayah in the mushaf's own script and face (HafsAyah.tsx). */
 export function StepText({ id, lang, tr }: { id: string; lang: Lang; tr: LangTexts | null }) {
   const { t } = useI18n()
   const S = NM[lang]
@@ -431,7 +433,7 @@ export function StepText({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
         {/* a short ayah in the small frame, so its words are not lost in it */}
         <InkFrame small={a.text.length < 60}>
           <blockquote className="ni-ayah" lang="ar" dir="rtl" data-testid="nm-ayah">
-            {a.text}
+            <HafsAyah sura={a.sura} aya={a.aya} text={a.text} />
           </blockquote>
         </InkFrame>
         <figcaption className="ni-ref">{fill(S.ayahRef, { ref })}</figcaption>

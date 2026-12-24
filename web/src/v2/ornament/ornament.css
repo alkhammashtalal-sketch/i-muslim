@@ -40,8 +40,7 @@
   --ilm-ch: 71px;
   --ilm-r: 4.7px;
 }
-.ilm-frame-art,
-.ilm-rules {
+.ilm-frame-art {
   position: absolute;
   top: 0;
   right: 0;
@@ -73,22 +72,41 @@
   transform: scale(-1, -1);
 }
 /* The corners' two rules carried from one to the next, 1 px under each corner. Each side is the art's own section, its 22
- * pixels from the edge inward as the picture has them at the corner's end, so a rule meets its corner with no step. */
-.ilm-rules {
+ * pixels from the edge inward as the picture has them at the corner's end, so a rule meets its corner with no step. Four boxes
+ * of their own, each held to its side as the corners are: as four grounds of one box they were placed inside it, and in a frame
+ * of a broken height the lower one stood a point above its corners (the council of 24 Dec 2026, second list, item 12). */
+.ilm-rule {
   --h: rgba(82, 17, 0, 0.29) 2.3%, #cf956c 6.8%, #edc37e 11.4%, #debc69 15.9%, #dfbe6b 20.5%, #f2c883 25%, #d0966e 29.5%, rgba(77, 7, 1, 0.26) 34.1%, rgba(77, 7, 1, 0) 38.6%, rgba(136, 79, 55, 0) 70.5%, rgba(136, 79, 55, 0.63) 75%, #f8bc95 79.5%, #f8c48e 84.1%, #ca9268 88.6%, rgba(75, 4, 4, 0.34) 93.2%, rgba(75, 4, 4, 0) 97.7%;
   --v: rgba(137, 85, 42, 0.72) 2.3%, #d09d69 6.8%, #bf9149 11.4%, #c29543 15.9%, #c69746 20.5%, #d5a063 25%, rgba(123, 60, 36, 0.66) 29.5%, rgba(123, 60, 36, 0) 34.1%, rgba(26, 1, 0, 0) 65.9%, rgba(26, 1, 0, 0.15) 70.5%, rgba(142, 105, 65, 0.96) 75%, #ca9c65 79.5%, #cb9a63 84.1%, rgba(107, 69, 23, 0.71) 88.6%, rgba(107, 69, 23, 0) 93.2%;
-  background-image: linear-gradient(to bottom, var(--h)), linear-gradient(to top, var(--h)), linear-gradient(to left, var(--v)), linear-gradient(to right, var(--v));
-  background-repeat: no-repeat;
-  background-position:
-    center top,
-    center bottom,
-    right center,
-    left center;
-  background-size:
-    calc(100% - 2 * var(--ilm-c) + 2px) var(--ilm-r),
-    calc(100% - 2 * var(--ilm-c) + 2px) var(--ilm-r),
-    var(--ilm-r) calc(100% - 2 * var(--ilm-ch) + 2px),
-    var(--ilm-r) calc(100% - 2 * var(--ilm-ch) + 2px);
+  position: absolute;
+}
+.ilm-rule.is-t,
+.ilm-rule.is-b {
+  right: calc(var(--ilm-c) - 1px);
+  left: calc(var(--ilm-c) - 1px);
+  height: var(--ilm-r);
+}
+.ilm-rule.is-r,
+.ilm-rule.is-l {
+  top: calc(var(--ilm-ch) - 1px);
+  bottom: calc(var(--ilm-ch) - 1px);
+  width: var(--ilm-r);
+}
+.ilm-rule.is-t {
+  top: 0;
+  background: linear-gradient(to bottom, var(--h));
+}
+.ilm-rule.is-b {
+  bottom: 0;
+  background: linear-gradient(to top, var(--h));
+}
+.ilm-rule.is-r {
+  right: 0;
+  background: linear-gradient(to left, var(--v));
+}
+.ilm-rule.is-l {
+  left: 0;
+  background: linear-gradient(to right, var(--v));
 }
 
 /* ── the ring ── */

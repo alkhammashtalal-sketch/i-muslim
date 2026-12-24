@@ -29,6 +29,7 @@ import { ML } from '../../web/src/quran/api'
 import { nowPlayingArtist, nowPlayingTitle } from '../../web/src/quran/media-session'
 import { registerPack } from '../../web/src/i18n/pack-core'
 import { RECITERS, SHOW_RECITER_NAME } from '../../web/src/quran/recitation'
+import { TASBIH_ALT_ID, TASBIH_HADITHS } from '../../web/src/v2/daily/tasbih/tasbih-model'
 import { ADHKAR_LANGS as BUILT_ADHKAR_LANGS, bundledSura, toolHadithIds } from '../../web/scripts/native-offline-gen'
 import { ADHKAR_TRANSLATIONS, handleAdhkar } from '../src/adhkar'
 import type { Env } from '../src/index'
@@ -359,6 +360,10 @@ describe.skipIf(!hasFullData)('offline: the app’s copy answers as the Worker d
     const ids = toolHadithIds()
     expect(ids).toContain('10948')
     expect(ids.length).toBeGreaterThanOrEqual(10)
+    // every text the tasbih's page reads by id, so in the app it opens with no connection (the council of 24 Dec 2026, second list,
+    // item 15)
+    expect([...TASBIH_HADITHS, TASBIH_ALT_ID].map(String).filter((id) => !ids.includes(id))).toEqual([])
+    expect(TASBIH_HADITHS.length).toBeGreaterThanOrEqual(3)
   })
 })
 

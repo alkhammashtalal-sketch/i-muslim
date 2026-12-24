@@ -188,9 +188,12 @@ export function Drawn({ p }: { p: CalendarPage }) {
             </Icon>
           </span>
           <span className="cl-act-t">{M.tileFasts}</span>
-          <span className="cl-act-v" data-testid="cp-fasted-count">
-            {M.monthCount.replace('{n}', num(p.fastedThisMonth, lang))}
-          </span>
+          {/* none yet: no line, its «٠» read as a stray dot (the council of 24 Dec 2026, second list, item 11) */}
+          {p.fastedThisMonth > 0 && (
+            <span className="cl-act-v" data-testid="cp-fasted-count">
+              {M.monthCount.replace('{n}', num(p.fastedThisMonth, lang))}
+            </span>
+          )}
         </button>
       </div>
 
