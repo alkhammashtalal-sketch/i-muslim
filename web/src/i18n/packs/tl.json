@@ -1664,7 +1664,7 @@
   "askThis": "Itanong: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Ibahagi ang kaalaman",
+  "make": "Ibahagi bilang kard",
   "sheetTitle": "Ibahagi ang kaalaman",
   "sheetSub": "Ipalaganap ito",
   "sections": "Mga bahagi",

@@ -1686,7 +1686,7 @@
   "askThis": "Fragen: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Teilen Sie Wissen",
+  "make": "Als Karte teilen",
   "sheetTitle": "Teilen Sie Wissen",
   "sheetSub": "Verbreiten Sie es",
   "sections": "Abschnitte",

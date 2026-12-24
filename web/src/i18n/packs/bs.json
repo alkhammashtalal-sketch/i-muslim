@@ -1600,7 +1600,7 @@
   "askThis": "Pitajte: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Podijeli znanje",
+  "make": "Podijeli kao karticu",
   "sheetTitle": "Podijeli znanje",
   "sheetSub": "Proširi dalje",
   "sections": "Dijelovi",

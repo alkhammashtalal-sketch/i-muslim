@@ -42,6 +42,8 @@ export const andalus: Kit = {
     head: 'col',
     numFace: FACES.amiri,
     qrRim: C.red,
+    // between the intrados' lobes at the heading's height
+    headW: () => 520,
     layout: (f): Partial<Layout> => {
       // the text in the arch's opening (its jambs at 237 and 843), the round's 620 of the saying's width
       const x = { x0: 240, x1: 840 }

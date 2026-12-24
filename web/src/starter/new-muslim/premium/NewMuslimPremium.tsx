@@ -41,6 +41,8 @@ import { islamHouseLinks } from '../islamhouse'
 import { Question } from '../NewMuslim'
 import { goToDay, markStep, nextDay, pausePlan, restartPlan, resumePlan, skipDay, startPlan, useNm } from '../store'
 import { NM } from '../strings'
+import { ShareAsCard } from '../../../v2/cards/ShareAsCard'
+import { makeStepDeck } from '../share-step'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from '../texts'
 import { dayDots, dayItems, dayName, hereStep, listenShown, stepLine, stepLinks, stepStates, type NmItem } from './nm-premium-model'
 import { loadRemind, saveRemind, useRemind, type NmRemind } from './nm-remind-prefs'
@@ -698,6 +700,7 @@ function StepPremium({ step, lang }: { step: NmStep; lang: Lang }) {
               <TextFrame key={id} id={id} lang={lang} tr={tr} />
             ))}
           </div>
+          <ShareAsCard className="pe-btn" testId="nm-cards" make={() => makeStepDeck(step, lang)} />
         </section>
         {links.more.length > 0 && (
           <section aria-labelledby="nm-more-h">

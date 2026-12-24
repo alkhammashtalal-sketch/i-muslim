@@ -1555,7 +1555,7 @@
   "askThis": "ถาม: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "แบ่งปันความรู้",
+  "make": "แชร์เป็นการ์ด",
   "sheetTitle": "แบ่งปันความรู้",
   "sheetSub": "ส่งต่อ",
   "sections": "หมวด",

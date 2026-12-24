@@ -1550,7 +1550,7 @@
   "askThis": "質問する：{q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "知識を分かち合う",
+  "make": "カードとして共有",
   "sheetTitle": "知識を分かち合う",
   "sheetSub": "広めよう",
   "sections": "セクション",

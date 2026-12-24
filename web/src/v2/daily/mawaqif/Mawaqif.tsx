@@ -22,6 +22,9 @@ import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { DhikrSay } from './DhikrSay'
+import { situationDeck } from './share-dhikr'
+import { ShareAsCard } from '../../cards/ShareAsCard'
+import { shareable } from '../../cards/shareable'
 import { DhikrVirtue, TimesPanel, timesOf, useNotes, type TimeKey } from '../adhkar/Virtue'
 import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
@@ -117,7 +120,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
 }
 
 function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: string | null; dhikr?: number | null }) {
-  const { lang, content } = useI18n()
+  const { lang, content, t } = useI18n()
   const s = MAWAQIF[lang]
   // HadeethEnc's grade and takhrij in the reader's language beside the Arabic (add-on 0072-add160)
   const trFile = useMawaqifTr(content)
@@ -209,6 +212,8 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
           {/* review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last */}
           {steps[at + 1]?.item.hadith !== item.hadith && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
           <FullHadith key={item.hadith + cur.index} item={item} />
+          {/* «شارك كبطاقة» (all-pages-1224 §3), under the text and apart from «التالي» */}
+          {shareable({ id: item.hadith, grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
         </section>
         <p className="mq-awake">{s.awake}</p>
         <div className="mq-next">
