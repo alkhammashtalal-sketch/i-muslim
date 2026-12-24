@@ -1,11 +1,13 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
+import { check } from './fit-check'
 import { inkCentred } from './helpers/ink'
 import { openSettings, pinLook } from './helpers/look'
 import { pastWelcome } from './past-welcome'
 import { RAMADAN_PARTS } from '../src/v2/daily/ramadan/parts/strings'
 import { SUHOOR_TEXT } from '../src/native/suhoor-strings'
+import { suhoorNeedText } from '../src/native/suhoor-way'
 import { TODAY } from '../src/v2/daily/strings-today'
 
 // The Ramadan page's sections (Ramadan 1.4.0; QUEUE 24 December 11:43 item 4, r140/spec.md §2–§5; the boards approved by
@@ -14,12 +16,16 @@ import { TODAY } from '../src/v2/daily/strings-today'
 //            HadeethEnc 65511 with its grade, takhrij and link; from the Maghrib notification's address it is open and at
 //            the top; the count says «ساعتان», never «ساعتين»;
 //   suhoor   in the app only: the row's state, its sheet, the switch (the alarm is asked for on that tap alone), the
-//            minutes, the next ring, the other days, the sound; the settings show the same;
+//            minutes, the next ring, the other days, the sound; the settings show the same. What the phone refuses is
+//            said for as long as it is refused, with its button, and nothing says «يرنّ» where nothing would come: iOS 26,
+//            iOS 18 and Android, the grant given and seen on the return;
 //   khatma   one, two or three; the plan's days and pages; «ابدأ الخطة» writes «وردي» and the goal; today's portion; done;
-//            the edit; a khatma under way goes on or begins again;
+//            the edit (of the reminder alone: the plan and «وردي» as they were); a khatma under way goes on or begins
+//            again; the focus on the section's name after «ابدأ الخطة»;
 //   hijri    the settings' row opens the calendar's sheet and moves the same store;
 //   look     no frame inside a frame, 8 pt between what is pressed, no sideways scroll at 320, words centred by their ink,
-//            day and night, in ar, en, ur and fr.
+//            day and night, in ar, en, ur and fr; at 200 % text nothing cut or off the screen at 320 and 390, the page and
+//            both sheets, in ar, fr, ur, ta and de.
 //   cd web && npx vite --port <p> & BASE_URL=http://localhost:<p> [SHOTS=<dir>] npx playwright test e2e/ramadan-screens-1224.spec.ts --project=mobile --workers=1
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.skip(({ isMobile }) => !isMobile, 'phone width: the mobile project')
@@ -37,31 +43,45 @@ const shot = async (page: Page, name: string, full = true) => {
 }
 
 type Rec = { plugin: string; method: string; options: Record<string, unknown> }
-/** The iPhone app's bridge stood in for (as v2-0072-ramadan.spec.ts): iOS 26 with its alarm, allowed or refused. */
-async function asIphone(page: Page, auth: 'authorized' | 'denied' = 'authorized') {
-  await page.addInitScript((auth) => {
+/** What the phone answers, read at each call from window.__phone, so a case can change it: the person back from the
+ *  phone's settings (back). `alarm`: AlarmKit's word on iOS 26 and «Alarms & reminders» on Android (`inexact` without it);
+ *  `supported` false: an iPhone before iOS 26. */
+type Phone = { os: 'ios' | 'android'; supported: boolean; alarm: 'authorized' | 'denied' | 'notDetermined' | 'inexact'; notifications: 'granted' | 'denied' }
+/** The app's bridge stood in for (as v2-0072-ramadan.spec.ts). */
+async function asPhone(page: Page, o: Partial<Phone> = {}) {
+  await page.addInitScript((phone) => {
     const w = window as unknown as Record<string, unknown>
     const calls: Rec[] = []
     w.__calls = calls
-    w.CapacitorCustomPlatform = { name: 'ios' }
+    w.__phone = phone
+    w.CapacitorCustomPlatform = { name: phone.os }
     const method = { name: '*', rtype: 'promise' }
     w.Capacitor = {
       PluginHeaders: { find: () => ({ name: '*', methods: { find: () => method } }) },
       nativePromise: async (plugin: string, m: string, options: Record<string, unknown>) => {
         calls.push({ plugin, method: m, options })
-        if (plugin === 'SuhoorAlarm' && m === 'available') return { supported: true, auth }
-        if (plugin === 'SuhoorAlarm') return { ok: auth === 'authorized', scheduled: 3 }
-        if (plugin === 'LocalNotifications' && /Permissions$/.test(m)) return { display: 'granted' }
+        if (plugin === 'SuhoorAlarm' && m === 'available') return { supported: phone.supported, auth: phone.alarm }
+        if (plugin === 'SuhoorAlarm') return { ok: phone.alarm === 'authorized', scheduled: 3 }
+        if (plugin === 'AdhanService' && m === 'status') return { exact: phone.alarm === 'authorized', sdk: 36 }
+        if (plugin === 'LocalNotifications' && /Permissions$/.test(m)) return { display: phone.notifications }
         if (plugin === 'LocalNotifications' && m === 'getPending') return { notifications: [] }
+        if (plugin === 'LocalNotifications' && m === 'listChannels') return { channels: [] }
         if (m === 'addListener') return 'cb'
         return {}
       },
       nativeCallback: () => 'cb',
     }
-  }, auth)
+  }, { os: 'ios', supported: true, alarm: 'authorized', notifications: 'granted', ...o } satisfies Phone)
 }
+/** The person back in the app from the phone's settings, where they allowed something. */
+const back = (page: Page, o: Partial<Phone>) =>
+  page.evaluate((o) => {
+    Object.assign((window as unknown as { __phone: Phone }).__phone, o)
+    document.dispatchEvent(new Event('visibilitychange'))
+  }, o)
+const called = (page: Page, plugin: string, method: string) => page.evaluate(([p, m]) => (window as unknown as { __calls: Rec[] }).__calls.filter((c) => c.plugin === p && c.method === m).length, [plugin, method] as const)
 
-async function open(page: Page, lang: Lang, route: string, hhmm: string, o: { day?: string; store?: Record<string, unknown> } = {}) {
+async function open(page: Page, lang: string, route: string, hhmm: string, o: { day?: string; store?: Record<string, unknown> } = {}) {
   await pastWelcome(page)
   await page.clock.setFixedTime(new Date(`${o.day ?? DAY}T${hhmm}:00+03:00`))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
@@ -207,7 +227,7 @@ test.describe('«منبّه السحور»', () => {
     await expect(page.getByTestId('suhoor-settings')).toHaveCount(0)
   })
   test('in the app: off, turned on by a tap (the alarm asked for then alone), its minutes, days and sound; the row follows', async ({ page }) => {
-    await asIphone(page)
+    await asPhone(page)
     await open(page, 'ar', '/today/ramadan', '21:00')
     const row = page.getByTestId('ramadan-suhoor')
     await expect(row).toContainText(SUHOOR_TEXT.ar.name)
@@ -255,13 +275,83 @@ test.describe('«منبّه السحور»', () => {
     await page.getByTestId('suhoor-settings').evaluate((e) => e.scrollIntoView({ block: 'start' }))
     await shot(page, 'suhoor-settings-ar', false)
   })
-  test('alarms refused: it says it comes as a notification, under the silent switch', async ({ page }) => {
-    await asIphone(page, 'denied')
+  test('iOS 26, alarms refused: it says it comes as a notification, under the silent switch, and what to allow', async ({ page }) => {
+    await asPhone(page, { alarm: 'denied' })
+    await open(page, 'ar', '/today/ramadan', '21:00')
+    const row = page.getByTestId('ramadan-suhoor')
+    await row.click()
+    const hint = page.getByTestId('suhoor-hint')
+    await expect(hint).toHaveAttribute('data-as', 'notification')
+    await expect(hint).toContainText(RAMADAN_PARTS.ar.suhoorNote)
+    // not «in this version of the system»: this one has alarms, they are refused
+    await expect(hint).not.toContainText(RAMADAN_PARTS.ar.suhoorOld)
+    await expect(hint).not.toContainText('ولو كان الجوال صامتًا')
+    await expect(page.getByTestId('suhoor-need')).toHaveCount(0) // off: nothing is asked for
+    await page.getByTestId('suhoor-switch').click()
+    await expect(page.getByTestId('suhoor-need')).toHaveAttribute('data-needs', 'alarms')
+    await expect(page.getByTestId('suhoor-next')).toBeVisible()
+    await shot(page, 'suhoor-refused-ios26-ar', false)
+    expect(await atEdge(page.getByTestId('suhoor-controls'))).toEqual([])
+    expect(await tightControls(page.getByTestId('suhoor-controls'))).toEqual([])
+    await page.getByTestId('suhoor-allow').click()
+    await expect.poll(() => called(page, 'AlertSounds', 'openSettings')).toBe(1)
+    await back(page, { alarm: 'authorized' })
+    await expect(page.getByTestId('suhoor-need')).toHaveCount(0)
+    await expect(hint).toHaveAttribute('data-as', 'alarm')
+  })
+  for (const [name, phone, opens] of [
+    ['iOS 18', { supported: false, alarm: 'notDetermined', notifications: 'denied' }, ['AlertSounds', 'openSettings']],
+    ['iOS 26 with its alarm refused too', { alarm: 'denied', notifications: 'denied' }, null],
+    ['Android', { os: 'android', alarm: 'authorized', notifications: 'denied' }, ['AdhanService', 'openAppSettings']],
+  ] as const)
+    test(`${name}, notifications refused: no ring is promised, on the sheet or the row, now or at the next opening; allowed, it is`, async ({ page }) => {
+      await asPhone(page, phone)
+      await open(page, 'ar', '/today/ramadan', '21:00')
+      const row = page.getByTestId('ramadan-suhoor')
+      const needs = 'alarm' in phone && phone.alarm === 'denied' ? 'alarms' : 'notifications'
+      const refused = async () => {
+        await expect(page.getByTestId('suhoor-switch')).toHaveAttribute('aria-checked', 'true')
+        await expect(page.getByTestId('suhoor-need')).toHaveAttribute('data-needs', needs)
+        await expect(page.getByTestId('suhoor-hint')).toHaveAttribute('data-as', 'none')
+        await expect(page.getByTestId('suhoor-next')).toHaveCount(0)
+        await expect(page.getByTestId('suhoor-controls')).not.toContainText('يرنّ غدًا')
+      }
+      await row.click()
+      await page.getByTestId('suhoor-switch').click()
+      await refused()
+      // the choice is kept all the same: allowed later, it comes
+      await expect.poll(async () => (await stored(page, 'muslim.suhoor.v1'))?.on).toBe(true)
+      await shot(page, `suhoor-refused-${name.split(' ').slice(0, 2).join('')}-ar`, false)
+      await page.keyboard.press('Escape')
+      await expect(row).toContainText(suhoorNeedText(needs, 'ar'))
+      await expect(row).not.toContainText('قبل الفجر')
+      await row.click()
+      await refused()
+      if (opens) {
+        await page.getByTestId('suhoor-allow').click()
+        await expect.poll(() => called(page, opens[0], opens[1])).toBe(1)
+      }
+      await back(page, { notifications: 'granted', ...('alarm' in phone && phone.alarm === 'denied' ? { alarm: 'authorized' } : {}) })
+      await expect(page.getByTestId('suhoor-need')).toHaveCount(0)
+      await expect(page.getByTestId('suhoor-next')).toContainText('يرنّ غدًا')
+      await page.keyboard.press('Escape')
+      await expect(row).toContainText('قبل الفجر')
+    })
+  test('Android without «المنبّهات والتذكيرات»: it rings, and the line says what makes it exact, until it is allowed', async ({ page }) => {
+    await asPhone(page, { os: 'android', alarm: 'inexact' })
     await open(page, 'ar', '/today/ramadan', '21:00')
     await page.getByTestId('ramadan-suhoor').click()
-    await expect(page.getByTestId('suhoor-hint')).toHaveAttribute('data-as', 'notification')
-    await expect(page.getByTestId('suhoor-hint')).toContainText(RAMADAN_PARTS.ar.suhoorOld)
-    await expect(page.getByTestId('suhoor-hint')).not.toContainText('ولو كان الجوال صامتًا')
+    await page.getByTestId('suhoor-switch').click()
+    await expect(page.getByTestId('suhoor-hint')).toHaveAttribute('data-as', 'alarm')
+    await expect(page.getByTestId('suhoor-need')).toHaveAttribute('data-needs', 'exact')
+    await expect(page.getByTestId('suhoor-need')).toHaveText(suhoorNeedText('exact', 'ar'))
+    await expect(page.getByTestId('suhoor-next')).toContainText('يرنّ غدًا')
+    await shot(page, 'suhoor-inexact-android-ar', false)
+    await page.getByTestId('suhoor-allow').click()
+    await expect.poll(() => called(page, 'AdhanService', 'openExactSettings')).toBe(1)
+    await back(page, { alarm: 'authorized' })
+    await expect(page.getByTestId('suhoor-need')).toHaveCount(0)
+    await expect(page.getByTestId('suhoor-allow')).toHaveCount(0)
   })
 })
 
@@ -285,6 +375,8 @@ test.describe('«ختمة رمضان»', () => {
     await expect(page.getByTestId('khatma-sheet')).toHaveCount(0)
     await expect(card(page)).toHaveAttribute('data-kind', 'running')
     await expect(card(page)).toContainText('ختمتان')
+    // the button that opened the sheet is gone: a screen reader goes on from the section's name
+    await expect(card(page).getByRole('heading')).toBeFocused()
     const goals = (await stored(page, 'muslim.goals.v1')) as { id: string; title: string; reminder?: { on: boolean } }[]
     expect(goals).toHaveLength(1)
     expect(goals[0]).toMatchObject({ id: 'ramadan-khatma-1448', title: 'ختمة رمضان', reminder: { on: false } })
@@ -298,7 +390,7 @@ test.describe('«ختمة رمضان»', () => {
     await expect(page.getByText('ختمة رمضان').first()).toBeVisible()
   })
   test('in the app the reminder is offered, on in the sheet, after Isha; saved with the plan', async ({ page }) => {
-    await asIphone(page)
+    await asPhone(page)
     await open(page, 'ar', '/today/ramadan', '12:00')
     await page.getByTestId('khatma-open').click()
     await expect(page.getByTestId('khatma-remind')).toHaveAttribute('aria-checked', 'true')
@@ -306,6 +398,38 @@ test.describe('«ختمة رمضان»', () => {
     await expect(card(page)).toHaveAttribute('data-kind', 'running')
     await expect(card(page)).toContainText('التذكير')
     expect(((await stored(page, 'muslim.goals.v1')) as { reminder: { on: boolean } }[])[0].reminder.on).toBe(true)
+  })
+  test('«عدّل الخطة», the reminder alone: the days, the pages, today’s portion and «وردي» as they were', async ({ page }) => {
+    await asPhone(page)
+    await open(page, 'ar', '/today/ramadan', '12:00')
+    await page.getByTestId('khatma-open').click()
+    await page.getByTestId('khatma-start').click()
+    for (let i = 0; i < 3; i++) {
+      const at = await page.getByTestId('khatma-portion').innerText()
+      await page.getByTestId('khatma-done').click()
+      await expect(page.getByTestId('khatma-portion')).not.toHaveText(at)
+    }
+    const seen = async () => ({ plan: await card(page).locator('.rp-plan').innerText(), portion: await page.getByTestId('khatma-portion').innerText(), done: await card(page).getByRole('progressbar').getAttribute('aria-valuenow') })
+    const was = await seen()
+    const ward = (await stored(page, 'muslim.reading.v1')).ward
+    expect(was.done).toBe('3')
+    // five days later, five portions behind: an edit of the reminder still touches nothing of the plan
+    await page.clock.setFixedTime(new Date('2027-02-25T12:00:00+03:00'))
+    await page.reload()
+    await page.getByTestId('khatma-edit').click()
+    await page.getByTestId('khatma-remind').click()
+    await expect(page.getByTestId('khatma-remind')).toHaveAttribute('aria-checked', 'false')
+    await page.getByTestId('khatma-start').click()
+    await expect(page.getByTestId('khatma-sheet')).toHaveCount(0)
+    await expect(card(page)).not.toContainText('التذكير')
+    expect(await seen()).toEqual(was)
+    expect((await stored(page, 'muslim.reading.v1')).ward).toEqual(ward)
+    expect(((await stored(page, 'muslim.goals.v1')) as { reminder: { on: boolean } }[])[0].reminder.on).toBe(false)
+  })
+  test('the last two days of the month: a plan under way stays, a new one is not offered', async ({ page }) => {
+    await open(page, 'ar', '/today/ramadan', '12:00', { day: '2027-03-07' }) // 28 Ramadan of 29
+    await iftar(page).waitFor()
+    await expect(card(page)).toHaveCount(0)
   })
   test('a khatma under way in «وردي»: it goes on from its place, or from the first page when asked', async ({ page }) => {
     await open(page, 'ar', '/today/ramadan', '12:00', { store: { 'muslim.reading.v1': { ward: { days: 30, done: 12, reminder: false } } } })
@@ -348,7 +472,7 @@ for (const lang of LANGS)
   for (const [part, hhmm, scheme] of [['day', '16:30', 'light'], ['night', '20:30', 'dark']] as const)
     test(`the look, ${lang}, ${part}: one frame to a section, 8 pt, no sideways scroll at 320, no word cut`, async ({ page }) => {
       await page.emulateMedia({ colorScheme: scheme })
-      await asIphone(page)
+      await asPhone(page)
       await open(page, lang, '/today/ramadan', hhmm)
       if ((await iftar(page).getAttribute('data-open')) === 'false') await iftar(page).getByRole('button').first().click()
       await page.getByTestId('khatma-open').click()
@@ -367,11 +491,52 @@ for (const lang of LANGS)
       if (part === 'day') await shot(page, `page-${lang}-320`)
     })
 
+// Apple's «Larger Text» at 200 % (CLAUDE.md §8; the checks of the fit sweep, as v2-0072-a11y.spec.ts): the languages with
+// the longest words of these sections (Tamil, German), Nastaliq, and the page's own Arabic and French.
+for (const lang of ['ar', 'fr', 'ur', 'ta', 'de'])
+  test(`at 200 % text, ${lang}: nothing cut or off the screen at 320 and 390, the page, the plan and both sheets`, async ({ page }) => {
+    test.setTimeout(240_000)
+    await page.addInitScript(() => {
+      const apply = () => (document.documentElement ? (document.documentElement.style.setProperty('font-size', '200%', 'important'), true) : false)
+      if (!apply()) {
+        const mo = new MutationObserver(() => apply() && mo.disconnect())
+        mo.observe(document, { childList: true, subtree: true })
+      }
+    })
+    // Android without its exact grant: the sheet with everything it can hold
+    await asPhone(page, { os: 'android', alarm: 'inexact' })
+    await open(page, lang, '/today/ramadan', '16:30')
+    const found: string[] = []
+    const look = async (name: string) => {
+      await page.evaluate(() => document.fonts.ready)
+      for (const width of [390, 320]) {
+        await page.setViewportSize({ width, height: 844 })
+        await page.waitForTimeout(200)
+        for (const f of await page.evaluate(check)) found.push(`${name} ${width}: ${f}`)
+        await noSideScroll(page)
+        await shot(page, `200-${lang}-${name}-${width}`, name.startsWith('page'))
+      }
+    }
+    await page.getByTestId('khatma-open').waitFor()
+    await look('page')
+    await page.getByTestId('khatma-open').click()
+    await page.getByTestId('khatma-start').waitFor()
+    await look('khatma')
+    await page.getByTestId('khatma-start').click()
+    await expect(page.getByTestId('ramadan-khatma')).toHaveAttribute('data-kind', 'running')
+    await look('page-plan')
+    await page.getByTestId('ramadan-suhoor').click()
+    await page.getByTestId('suhoor-switch').click()
+    await page.getByTestId('suhoor-need').waitFor()
+    await look('suhoor')
+    expect(found, found.slice(0, 30).join('\n')).toEqual([])
+  })
+
 // The fonts of a Linux runner set the glyphs a pixel or two off: the ink is measured on the Mac, the limit unchanged.
 for (const lang of LANGS)
   test(`centred by the ink, ${lang}: the sections' buttons and the sheets' choices`, async ({ page }) => {
     test.skip(process.platform === 'linux', 'the ink is measured on the Mac, with the phone’s fonts')
-    await asIphone(page)
+    await asPhone(page)
     await open(page, lang, '/today/ramadan', '16:30')
     await page.evaluate(() => document.fonts.ready)
     const bad: string[] = []
