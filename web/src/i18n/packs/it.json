@@ -2069,6 +2069,7 @@
   "suhoorHint": "Suona prima dell’adhan del Fajr con l’anticipo che scegli, nei giorni del Ramadan, anche quando il telefono è in silenzioso o in una modalità Full immersion.",
   "suhoorDays": "Suona prima dell’adhan del Fajr nei giorni del Ramadan.",
   "suhoorOld": "Su questa versione del sistema del telefono arriva come notifica, e il suo suono segue la modalità silenziosa.",
+  "suhoorNote": "Arriva come notifica, e il suo suono segue la modalità silenziosa.",
   "suhoorAndroid": "Suona al volume della sveglia del telefono.",
   "before": "Prima dell’adhan del Fajr",
   "next": "Suona {day} alle {time}; l’adhan del Fajr è alle {fajr}.",

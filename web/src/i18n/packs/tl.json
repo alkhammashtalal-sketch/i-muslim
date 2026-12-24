@@ -2015,6 +2015,7 @@
   "suhoorHint": "Tumutunog bago ang adhan ng Fajr ayon sa oras na pinili mo, sa mga araw ng Ramaḍān, kahit naka-silent ang telepono o nasa Focus.",
   "suhoorDays": "Tumutunog bago ang adhan ng Fajr sa mga araw ng Ramaḍān.",
   "suhoorOld": "Sa bersiyong ito ng sistema ng telepono, dumarating ito bilang abiso, at ang tunog nito ay sumusunod sa silent mode.",
+  "suhoorNote": "Dumarating ito bilang abiso, at ang tunog nito ay sumusunod sa silent mode.",
   "suhoorAndroid": "Tumutunog sa lakas ng alarma ng telepono.",
   "before": "Bago ang adhan ng Fajr",
   "next": "Tutunog {day} sa {time}; ang adhan ng Fajr ay sa {fajr}.",

@@ -20,6 +20,15 @@
   margin: 0 14px;
   padding: 8px 0 10px;
 }
+/* what to allow on the phone, and its button under it: the group's own inset, 8 px from the line above and 10 px from the
+ * group's edge */
+.suhoor-hint > .v2-set-hint + .v2-set-hint {
+  padding-top: 0;
+}
+.suhoor-allow {
+  justify-self: start;
+  margin: 0 14px 10px;
+}
 /* In the Ramadan page's sheet the groups lie on the sheet's own paper with a rule between them, as the board has them in
  * one card (r140/boards/suhoor-settings): one frame, the sheet's (CLAUDE.md §8). In the settings they stay its groups. */
 .sheet-body > .suhoor-controls {
@@ -48,6 +57,9 @@
 }
 .sheet-body > .suhoor-controls > .v2-set-group > .suhoor-min {
   padding: 0 0 12px;
+}
+.sheet-body > .suhoor-controls > .v2-set-group > .suhoor-allow {
+  margin: 0 0 12px;
 }
 .sheet-body > .suhoor-controls > .v2-set-group > .sound-rows {
   margin: 0 0 10px;

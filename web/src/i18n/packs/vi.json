@@ -2022,6 +2022,7 @@
   "suhoorHint": "Đổ chuông trước adhan Fajr theo khoảng thời gian bạn chọn, trong những ngày Ramadan, kể cả khi điện thoại ở chế độ im lặng hoặc Tập trung.",
   "suhoorDays": "Đổ chuông trước adhan Fajr trong những ngày Ramadan.",
   "suhoorOld": "Trên phiên bản hệ thống này của điện thoại, báo thức đến dưới dạng thông báo và âm thanh theo chế độ im lặng.",
+  "suhoorNote": "Báo thức đến dưới dạng thông báo và âm thanh theo chế độ im lặng.",
   "suhoorAndroid": "Đổ chuông theo âm lượng báo thức của điện thoại.",
   "before": "Trước adhan Fajr",
   "next": "Đổ chuông {day} lúc {time}; adhan Fajr lúc {fajr}.",

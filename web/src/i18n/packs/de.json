@@ -2037,6 +2037,7 @@
   "suhoorHint": "Klingelt an den Tagen des Ramadan vor dem Fadschr-Adhan, so viel früher, wie du wählst, auch wenn das Handy stumm oder in einem Fokus ist.",
   "suhoorDays": "Klingelt an den Tagen des Ramadan vor dem Fadschr-Adhan.",
   "suhoorOld": "Auf dieser Version des Handysystems kommt er als Mitteilung, und sein Ton folgt dem Stummmodus.",
+  "suhoorNote": "Er kommt als Mitteilung, und sein Ton folgt dem Stummmodus.",
   "suhoorAndroid": "Klingelt in der Weckerlautstärke des Handys.",
   "before": "Vor dem Fadschr-Adhan",
   "next": "Klingelt {day} um {time}; der Fadschr-Adhan ist um {fajr}.",

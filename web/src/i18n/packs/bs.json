@@ -1953,6 +1953,7 @@
   "suhoorHint": "Zvoni prije sabah-ezana onoliko ranije koliko odaberete, u danima ramazana, čak i kada je telefon utišan ili u fokusu.",
   "suhoorDays": "Zvoni prije sabah-ezana u danima ramazana.",
   "suhoorOld": "Na ovoj verziji sistema telefona dolazi kao obavijest, a njen zvuk prati utišani način.",
+  "suhoorNote": "Dolazi kao obavijest, a njen zvuk prati utišani način.",
   "suhoorAndroid": "Zvoni jačinom alarma na telefonu.",
   "before": "Prije sabah-ezana",
   "next": "Zvoni {day} u {time}; sabah-ezan je u {fajr}.",

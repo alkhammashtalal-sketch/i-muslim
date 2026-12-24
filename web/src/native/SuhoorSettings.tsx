@@ -3,8 +3,10 @@
 // sound. One set of controls (SuhoorControls) for both places and for both styles of the interface; the settings' own
 // controls (.row, .switch, .dt-chip, SoundRows), so their ink sits as theirs does (CLAUDE.md §8).
 // Off until the person's own tap, which is the only moment a permission is asked (device.ts applySuhoor). In the app
-// only: the web has no alarm, so nothing of it shows there. What it says of its sound is what this phone does: an alarm
-// through the silent switch on iOS 26, a notification before it or with alarms refused, the alarm's volume on Android.
+// only: the web has no alarm, so nothing of it shows there. What it says of its sound is what this phone does now
+// (suhoor-way.ts, read at every opening and every return to the app): an alarm through the silent switch on iOS 26, a
+// notification before it or with alarms refused, the alarm's volume on Android; what is not allowed has its line and its
+// button for as long as it is not, and no ring is promised where none would come.
 import { useEffect, useRef, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { fill, gregorianText, num, timeOf } from '../v2/daily/format'
@@ -19,6 +21,7 @@ import { REMINDER_TEXT } from './reminder-strings'
 import { SoundRows } from './SoundRows'
 import { minutesText, SUHOOR_MINUTES, suhoorText, type SuhoorPrefs, type SuhoorSound } from './suhoor'
 import { suhoorChanged, suhoorNextNow, useSuhoorPrefs } from './suhoor-state'
+import { allowSuhoor, suhoorNeedText, useSuhoorWay } from './suhoor-way'
 import { stopAdhan, useAdhan } from '../v2/daily/adhan-player'
 import { watchInk } from '../v2/ink-centre'
 import '../v2/daily/today.css'
@@ -49,21 +52,11 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
   const prefs = tapped ?? saved
   const busy = tapped !== null
   const [msg, setMsg] = useState<string | null>(null)
-  // On the iPhone: whether it rings as an alarm here (iOS 26, not refused). Asked of the system without a prompt.
-  const [alarm, setAlarm] = useState<boolean | null>(os === 'ios' ? null : true)
-  useEffect(() => {
-    if (os !== 'ios') return
-    let alive = true
-    void import('./suhoor-device')
-      .then((d) => d.SuhoorAlarm.available())
-      .then(
-        (r) => alive && setAlarm(r.supported && r.auth !== 'denied'),
-        () => alive && setAlarm(false),
-      )
-    return () => {
-      alive = false
-    }
-  }, [os, prefs.on])
+  // How it comes on this phone as it stands, asked of the system without a prompt; null until it has answered.
+  const way = useSuhoorWay(true)
+  // on an iPhone never asked, off, it is described as the alarm it becomes at the tap
+  const alarm = os === 'android' || !way || way.as === 'alarm' || (!!way.unasked && !prefs.on)
+  const nothing = prefs.on && way?.as === 'none'
 
   /** A tap while an earlier one is still being set is kept over it and set after it: no tap is lost. */
   const apply = async (change: (p: SuhoorPrefs) => Partial<SuhoorPrefs>) => {
@@ -79,9 +72,8 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
         const r = await (await import('./device')).applySuhoor(at, lang)
         // nothing could be set: what was tapped over it goes with it
         if (r === 'no_place' || r === 'error') want.current = at
+        // what was refused is said by its own line, from what the phone answers (way)
         if (r === 'no_place') setMsg(t.noPlace)
-        else if (r === 'denied') setMsg(t.denied)
-        else if (r === 'alarm_denied') setAlarm(false)
         else if (r === 'error') setMsg(t.error)
       } catch {
         want.current = at
@@ -104,7 +96,7 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
     if (!(await sl.listen(KEY, { kind: 'calm' }, loadAdhanPrefs().volume))) setMsg(a.previewFailed)
   }
 
-  const next = prefs.on ? suhoorNextNow(prefs, now) : null
+  const next = prefs.on && way && !nothing ? suhoorNextNow(prefs, now) : null
   const box = useRef<HTMLDivElement>(null)
   useEffect(() => (box.current ? watchInk(box.current, { '.suhoor-min .dt-chip': 'both' }) : undefined), [])
   const row = (key: 'monThu' | 'white', label: string, hint?: string) => (
@@ -145,15 +137,25 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
             <button type="button" role="switch" className="switch" aria-checked={prefs.on} aria-labelledby="suhoor-on" aria-describedby="suhoor-hint" aria-busy={busy} data-testid="suhoor-switch" onClick={() => void apply((p) => ({ on: !p.on }))} />
           </span>
         </div>
-        <div id="suhoor-hint" className="suhoor-hint" data-testid="suhoor-hint" data-as={os === 'android' ? 'android' : alarm === false ? 'notification' : 'alarm'}>
-          {os === 'ios' && alarm !== false ? (
+        <div id="suhoor-hint" className="suhoor-hint" data-testid="suhoor-hint" data-as={nothing ? 'none' : alarm ? 'alarm' : 'notification'}>
+          {nothing ? null : os === 'ios' && alarm ? (
             <p className="v2-set-hint">{P.suhoorHint}</p>
           ) : (
             <p className="v2-set-hint">
-              {P.suhoorDays} {os === 'android' ? P.suhoorAndroid : P.suhoorOld}
+              {P.suhoorDays} {os === 'android' ? P.suhoorAndroid : way?.old ? P.suhoorOld : P.suhoorNote}
+            </p>
+          )}
+          {prefs.on && way?.needs && (
+            <p className="v2-set-hint" role="status" data-testid="suhoor-need" data-needs={way.needs}>
+              {suhoorNeedText(way.needs, lang)}
             </p>
           )}
         </div>
+        {prefs.on && way?.needs && (
+          <button type="button" className="dt-textbtn suhoor-allow" onClick={() => way.needs && void allowSuhoor(way.needs, lang)} data-testid="suhoor-allow">
+            {a.exactOpen}
+          </button>
+        )}
         {msg && (
           <p className="v2-set-hint" role="status">
             {msg}
@@ -208,7 +210,7 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
                 { value: 'gentle', label: P.gentle, testid: 'suhoor-sound-gentle', hearing, listen: () => void hear() },
               ]}
             />
-            {(os === 'android' || alarm !== false) && <p className="v2-set-hint">{P.snoozeNote}</p>}
+            {alarm && !nothing && <p className="v2-set-hint">{P.snoozeNote}</p>}
           </div>
         </>
       )}

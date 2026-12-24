@@ -1933,6 +1933,7 @@
   "suhoorHint": "Ramazan günlərində sübh azanından seçdiyiniz vaxt qədər əvvəl çalır, telefon səssiz rejimdə və ya Fokus rejimində olsa belə.",
   "suhoorDays": "Ramazan günlərində sübh azanından əvvəl çalır.",
   "suhoorOld": "Telefon sisteminin bu versiyasında bildiriş kimi gəlir və səsi səssiz rejimə tabedir.",
+  "suhoorNote": "Bildiriş kimi gəlir və səsi səssiz rejimə tabedir.",
   "suhoorAndroid": "Telefonun zəngli saat səsi səviyyəsində çalır.",
   "before": "Sübh azanından əvvəl",
   "next": "{day} saat {time} çalacaq; sübh azanı saat {fajr}.",

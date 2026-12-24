@@ -2078,6 +2078,7 @@
   "suhoorHint": "Toca antes do adhan do Fajr com a antecedência que você escolher, nos dias do Ramadan, mesmo com o celular no silencioso ou em um Foco.",
   "suhoorDays": "Toca antes do adhan do Fajr nos dias do Ramadan.",
   "suhoorOld": "Nesta versão do sistema do celular, ele chega como notificação, e o som segue o modo silencioso.",
+  "suhoorNote": "Ele chega como notificação, e o som segue o modo silencioso.",
   "suhoorAndroid": "Toca no volume do alarme do celular.",
   "before": "Antes do adhan do Fajr",
   "next": "Toca {day} às {time}; o adhan do Fajr é às {fajr}.",

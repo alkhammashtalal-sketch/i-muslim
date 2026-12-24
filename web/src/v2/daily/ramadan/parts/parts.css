@@ -49,6 +49,10 @@
   margin: 0 0 4px;
 }
 /* the buttons' words centred by their ink (CLAUDE.md §8): ink-centre.ts sets --ink-x/--ink-y, the paddings' sums kept */
+/* takes the focus after «ابدأ الخطة», for a screen reader alone */
+.rp-khatma h2:focus {
+  outline: none;
+}
 .rp-khatma .dt-btn {
   padding: calc(4px + var(--ink-y, 0px)) calc(18px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(18px + var(--ink-x, 0px));
 }
