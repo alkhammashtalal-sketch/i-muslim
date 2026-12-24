@@ -321,7 +321,7 @@
 }
 .rci-foot a {
   color: var(--text);
-  text-decoration-color: var(--hair);
+  text-decoration-color: var(--edge);
   text-underline-offset: 4px;
 }
 @media (forced-colors: active) {

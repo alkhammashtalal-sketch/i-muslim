@@ -28,7 +28,7 @@ import { RIWAYA } from '../../v2/reading/meta'
 import { ReciterAvatar } from '../../v2/reading/ReciterAvatar'
 import { toggleFavReciter, useReading } from '../../v2/reading/store'
 import { useReadingStrings } from '../../v2/reading/ui'
-import { InkButton, InkChip, InkChips, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRing, InkSearch, InkSection, InkTick, useWholeShell } from '../kit'
+import { InkButton, InkChip, InkChips, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRing, InkSearch, InkSection, InkTick, useInitials, useWholeShell } from '../kit'
 import { RECITERS_FRAMES } from './frames'
 import './reciters-ink.css'
 
@@ -52,6 +52,7 @@ export default function RecitersInk() {
   const [filter, setFilter] = useState('all')
   const card = useRef<HTMLDivElement>(null)
   useWholeShell()
+  useInitials()
 
   // the sample stops when the page is left; a downloaded one is made ready before a press (iOS plays only inside the press)
   useEffect(() => () => stopSample(), [])

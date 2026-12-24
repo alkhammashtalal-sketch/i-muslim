@@ -230,7 +230,7 @@
   margin: 0 0 10px;
   font-size: 0.875rem;
   line-height: 1.8;
-  text-wrap: pretty;
+  text-wrap: balance;
   color: var(--muted);
 }
 .dli-empty .ik-btn.is-line {

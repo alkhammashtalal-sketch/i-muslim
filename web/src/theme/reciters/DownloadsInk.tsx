@@ -36,7 +36,7 @@ import { DISPLAY } from '../../v2/reading/display-strings'
 import { IcDownload } from '../../v2/reading/icons'
 import { ReciterAvatar } from '../../v2/reading/ReciterAvatar'
 import { isolate, useSuras } from '../../v2/reading/useSuraNames'
-import { InkBar, InkButton, InkChevron, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRow, InkSection, InkSub, InkSwitch, useWholeShell } from '../kit'
+import { InkBar, InkButton, InkChevron, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRow, InkSection, InkSub, InkSwitch, useInitials, useWholeShell } from '../kit'
 import { DOWNLOADS_FRAMES } from './frames'
 import './downloads-ink.css'
 
@@ -49,6 +49,7 @@ export default function DownloadsInk() {
   const num = numFmt(lang)
   useDownloads()
   useWholeShell()
+  useInitials()
   const suras = useSuras()
   const wifi = useWifiPref()
   const [ask, setAsk] = useState<number | null>(null)

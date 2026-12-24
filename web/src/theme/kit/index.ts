@@ -14,6 +14,7 @@
 //   <InkBar value>    a thin bar, how much of something is done; <InkTick>, <InkBell>, <InkLock> …   the line icons
 //   <InkLink href?>, <InkCheck on>, <InkPrivacy>   a text link, a row's round check, the privacy line
 //   <InkPrayer p>     a prayer's small drawing
+//   useInitials()     the first letters of the reciters with no photo, each in the middle of its circle by its ink
 export { InkPage } from './Page'
 export { InkDivider, InkFrame, InkFramed, InkHeadpiece, InkMark, InkMarks, InkRing, InkStar } from './art'
 export { InkButton, InkChevron, InkChip, InkChips, InkIconButton, InkList, InkRow, InkSearch, InkSection, InkSegments, InkSub, InkSwitch, InkTabList, InkTabs, InkTime } from './parts'
@@ -25,5 +26,6 @@ export { useWholeShell } from './shell'
 export { InkBell, InkBook, InkCross, InkLock, InkOut, InkPause, InkPlay, InkPlus, InkTick } from './icons'
 export { InkBar } from './bar'
 export { InkNum } from './num'
+export { placeInitials, useInitials } from './initials'
 export { InkCheck, InkLink, InkPrivacy } from './links'
 export { InkPrayer } from './prayer-icons'

@@ -371,6 +371,17 @@ body > .ink-light {
   box-shadow: 0 0 0 1px rgba(205, 174, 114, 0.4);
 }
 
+/* ---------- A reciter with no photo: his first letter in a gold line, on the page's own ground (white by night too, the gold on
+ * it read at 2 to 1), in its middle by its ink (kit/initials.ts) ---------- */
+:root[data-style='ink']:not([data-ink-home]) .rd-avatar[data-initial] {
+  border-color: var(--edge);
+  background: transparent;
+  color: var(--gold-dark);
+}
+:root[data-style='ink']:not([data-ink-home]) .rd-avatar[data-initial]::before {
+  transform: translate(var(--ini-x, 0), var(--ini-y, 0));
+}
+
 /* ---------- The ayah's marker and the sura's name plate: light by night too, so the number and the name keep the day's ink ---------- */
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] .mkp-n,
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] .sura-head-name {
