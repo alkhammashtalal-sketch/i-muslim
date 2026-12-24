@@ -390,6 +390,10 @@
 .tp-list {
   padding: 2px 0;
 }
+/* «أذكار الصيام» in the middle of its card: its room above is for where it stands under another section */
+.tp-list > .dt-mawaqif {
+  margin-top: 0;
+}
 .tp-row,
 .tp-link {
   display: flex;
