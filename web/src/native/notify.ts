@@ -155,7 +155,7 @@ const soundKind = (k: PlannedAlert['kind']): AlertSoundKind =>
   k === 'fajr' ? 'fajr' : k === 'sunrise' ? 'sunrise' : k === 'ward' ? 'ward' : k === 'adhkarMorning' || k === 'adhkarEvening' || isReminderKind(k) || k === SEASON_KIND || k === 'myEvent' || isPreKind(k) || isIqamaKind(k) || k === 'occasion' || k === 'wird' || k === 'story' || (import.meta.env.VITE_POLISH_MOSQUES === 'on' && k.startsWith('leave')) ? 'adhkar' : 'prayer'
 
 /** The alert's sound; on Android, with the switch on, the five entries' own high-importance channel for that sound. */
-const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang = 'ar') => {
+export const soundOf = (a: PlannedAlert, platform?: AlertContext['platform'], sound?: AlertContext['sound'], ts?: AlertContext['timeSensitive'], lang = 'ar') => {
   if (!platform) return {}
   // «منبّه السحور» (suhoor.ts): the phone's sound or the calm tone, never the adhan, whatever the prayers ring.
   if (a.kind === 'suhoor') return platform === 'ios' ? { sound: (a as Partial<SuhoorAlert>).sound === 'gentle' ? CALM_TONE.ios : 'default' } : {}

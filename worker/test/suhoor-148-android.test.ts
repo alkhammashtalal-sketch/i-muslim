@@ -119,10 +119,10 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/MainActivity.java`)).toContain('registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('@CapacitorPlugin(name = "SuhoorAlarm")')
   })
-  it('the adhan’s service and receiver are as they were (b1a9715b4)', () => {
-    for (const f of ['adhan/AdhanService.java', 'adhan/AdhanReceiver.java', 'adhan/AdhanAlarmPlugin.java']) {
-      const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/${f}`], { cwd: ROOT, encoding: 'utf8' })
-      expect(read(`${PKG}/${f}`), f).toBe(was)
-    }
+  it('the adhan’s service is as it was (b1a9715b4); its receiver and plugin changed only for the guards (fix-f4-kb-1221)', () => {
+    const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/adhan/AdhanService.java`], { cwd: ROOT, encoding: 'utf8' })
+    expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(was)
+    // the suhoor never reaches the adhan's code (adhan-guard-f4.test.ts pins the guards themselves)
+    for (const f of ['adhan/AdhanReceiver.java', 'adhan/AdhanAlarmPlugin.java', 'adhan/AdhanGuardRules.java']) expect(code(`${PKG}/${f}`), f).not.toMatch(/[Ss]uhoor/)
   })
 })
