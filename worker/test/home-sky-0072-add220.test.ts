@@ -255,7 +255,7 @@ describe('the new strings: in every built language, short', () => {
     expect(SKY_TEXT.ar.names.sky).toBe('السماء')
     expect(SKY_TEXT.ar.names.viewer).toBe('النجوم')
     expect(SKY_TEXT.ar.changed).toBe('تغيّر المظهر إلى «{name}»')
-    expect(SKY_TEXT.ar.offline).toBe('أنت بلا اتصال، والمعروض محفوظ على جهازك')
+    expect(SKY_TEXT.ar.offline).toBe('أنت بلا إنترنت، والمعروض محفوظ على جهازك')
     expect(SKY_TEXT.ar.waitNet).toBe('يظهر وحده حين يعود الاتصال بالإنترنت.')
   })
 })

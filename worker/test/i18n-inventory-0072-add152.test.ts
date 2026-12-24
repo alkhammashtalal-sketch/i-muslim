@@ -48,7 +48,7 @@ describe('the inventory of the repository', () => {
     expect(e.machine_call).toBe(true)
     expect(e.machine_marked).toBe(true)
     const i = inv.tr.strings.find((x) => x.id === 'web/src/i18n/*.ts#send')!
-    expect(i.ar).toBe('إرسال')
+    expect(i.ar).toBe('أرسل')
     expect(i.en).toBe('Send')
     expect(inv.ur.strings.find((x) => x.id.startsWith('ios:InfoPlist.strings#'))!.read_only).toBe(true)
   })

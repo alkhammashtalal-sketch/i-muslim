@@ -113,6 +113,7 @@
    "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
+   "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT/tabMawaqif",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/yearTitle",
@@ -3950,8 +3951,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Agora",
   "times": "Adhkar do momento do dia",
-  "tabMawaqif": "Adhkar dos momentos",
-  "tabDuas": "Adhkar e súplicas",
+  "tabMawaqif": "Adhkar",
+  "tabDuas": "Súplicas",
   "groupDay": "O seu dia",
   "groupSky": "A viagem e o céu",
   "groupFasting": "O jejum",

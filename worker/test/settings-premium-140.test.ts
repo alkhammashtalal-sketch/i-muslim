@@ -13,6 +13,7 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { afterAll, describe, expect, it, vi } from 'vitest'
+import { beforeArList } from './ar-list-1225'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -49,6 +50,8 @@ vi.mock('../../web/src/v2/home/builder/Thumbs', () => ({
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const BASE = 'c574a026e'
+// three tables of words that differ from it by the reading critic's list alone (25 December 2026, ar-list-1225.ts)
+const WORDS = ['web/src/storage/sync-strings.ts', 'web/src/v2/answer/strings.ts', 'web/src/anylang/strings.ts']
 
 // the base's SettingsSheet and AlertSettings, their imports pointed at the branch's files (but AlertSettings, the base's)
 const TMP = path.join(ROOT, 'web/.settings140-base')
@@ -270,7 +273,8 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
     // DisputedBadge.tsx and Clarify.tsx differ by the ayah in «حبر»'s own letters alone (24 December 2026, ReplyAyah.tsx), folding to the base without it
     const folded = read('web/src/trust/DisputedBadge.tsx')
       .replace("import { ReplyAyah } from '../v2/answer/ReplyAyah'\n", '')

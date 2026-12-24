@@ -189,9 +189,9 @@ describe('#1 «وعدنا»: each claim’s guard', () => {
 
   it('«on your phone», never «only»: the bookmarks, the notes and the goals lines in 32 languages (decision 117: the notes skip iCloud but are in the phone’s own backup when it is on)', () => {
     loadPacks()
-    expect(READING_TEXT.ar.notePrivacy).toBe('تبقى على جوالك، ولا تصلنا.')
-    expect(READING_TEXT.ar.savedPrivacy).toBe('علاماتك وملاحظاتك محفوظة على جوالك، ولا تصلنا.')
-    expect(TODAY_TEXT.ar.privacyGoals).toBe('أهدافك محفوظة على جوالك، ولا تصلنا.')
+    expect(READING_TEXT.ar.notePrivacy).toBe('تبقى على جهازك، ولا تصلنا.')
+    expect(READING_TEXT.ar.savedPrivacy).toBe('علاماتك وملاحظاتك محفوظة على جهازك، ولا تصلنا.')
+    expect(TODAY_TEXT.ar.privacyGoals).toBe('أهدافك محفوظة على جهازك، ولا تصلنا.')
     // the notes stay off iCloud (what «تبقى على جوالك» rests on), but go into the phone's backup like the rest
     expect(JSON.parse(toCloud('muslim.reading.v1', READING) ?? 'null').notes).toBeUndefined()
     // each language's word for «only» / «alone» (strings-review-7.md)

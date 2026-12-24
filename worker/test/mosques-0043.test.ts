@@ -114,7 +114,7 @@ describe('the iOS app: Apple Maps on the phone', () => {
       expect(s.privacyMosquesApple, lang).not.toBe(s.privacyMosques)
     }
     expect([TODAY.ar.openAppleMaps, TODAY.ar.sourceAppleMaps]).toEqual(['افتح خرائط أبل', 'المصدر: خرائط أبل'])
-    expect(TODAY.ar.privacyMosquesApple).toBe('يذهب موقع تقريبي، بدقة كيلو تقريبًا، إلى خرائط أبل عند البحث، ولا يصل إلينا. ونرتّب المساجد حسب المسافة على جوالك، والاتجاهات تفتح في خرائط جوجل أو أبل.')
+    expect(TODAY.ar.privacyMosquesApple).toBe('يذهب موقع تقريبي، بدقة كيلومتر تقريبًا، إلى خرائط أبل عند البحث، ولا يصل إلينا. ونرتّب المساجد حسب المسافة على جهازك، والاتجاهات تفتح في خرائط جوجل أو أبل.')
     expect(view).toContain('{ios ? s.privacyMosquesApple : s.privacyMosques}')
   })
 })

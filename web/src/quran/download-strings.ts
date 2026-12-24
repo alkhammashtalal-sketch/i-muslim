@@ -32,9 +32,9 @@ export type DownloadStrings = {
 }
 
 const ar: DownloadStrings = {
-  download: 'تنزيل',
-  downloadSize: 'تنزيل ({size})',
-  downloading: 'جارٍ التنزيل {pct}',
+  download: 'نزّل',
+  downloadSize: 'نزّل ({size})',
+  downloading: 'يُنزَّل… {pct}',
   downloaded: 'منزّلة ✓',
   failed: 'تعذّر التنزيل. حاول مرة أخرى حين يعود الاتصال.',
   mushafTitle: 'تنزيل المصحف كاملًا بصوته',
@@ -45,18 +45,18 @@ const ar: DownloadStrings = {
   cancel: 'إلغاء',
   progress: 'نُزّلت {n} من {m} سورة',
   pause: 'إيقاف مؤقت',
-  resume: 'استئناف',
+  resume: 'تابع',
   paused: 'التنزيل موقوف',
   mushafDone: 'المصحف كاملًا منزّل بصوته ✓',
   title: 'التنزيلات',
   empty: 'لا تلاوة منزّلة بعد. نزّل سورة من «استمع» في صفحتها، أو المصحف كاملًا من صفحة القرّاء.',
   total: 'المجموع: {size}',
-  suras: '{n} سورة · {size}',
-  remove: 'حذف',
-  removeSura: 'حذف {name}',
-  removeReciter: 'حذف تلاواته كلها',
-  removeReciterConfirm: 'تُحذف من جهازك {n} سورة بصوت {name} ({size}).',
-  playsHere: 'تُسمع من جهازك بلا اتصال',
+  suras: 'السور: {n} · {size}',
+  remove: 'احذف',
+  removeSura: 'احذف {name}',
+  removeReciter: 'احذف تلاواته كلها',
+  removeReciterConfirm: 'تُحذف من جهازك السور بصوت {name}: {n} ({size}).',
+  playsHere: 'تُسمع من جهازك بلا إنترنت',
 }
 
 const en: DownloadStrings = {

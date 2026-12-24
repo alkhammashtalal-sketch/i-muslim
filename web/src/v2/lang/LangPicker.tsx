@@ -4,8 +4,8 @@
 // what is missing, «كامل» when nothing is, and a line under the list explains each badge shown); «لغة جهازك» and «آخر ما اخترت»
 // above it; a search on the device; and, for a language not served, a request that carries only its normalised name.
 // The board's last note («أزرار التطبيق بالعربية والإنجليزية مراجَعة، وبقية اللغات مترجمة آليًا…») is not true of the
-// 21 languages that have no interface; a true version of it stands in its place: the two reviewed interface languages,
-// the eight machine-translated ones (CLAUDE.md §4: marked as such), English for the rest, and the ayat and hadiths
+// languages that have no interface; a true version of it stands in its place: the two reviewed interface languages, the others
+// machine-translated (CLAUDE.md §4: marked as such), English where there is no translation yet, and the ayat and hadiths
 // never machine-translated.
 import { DraftMtNote } from '../../anylang/DraftMtNote'
 import { loadNkoFont } from '../../styles/load-nko'

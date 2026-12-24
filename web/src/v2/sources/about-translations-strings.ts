@@ -47,7 +47,7 @@ const ar = {
     fatwas: 'الفتاوى',
     ask: 'مقاطع الإجابات',
     cards: 'البطاقات',
-    extras: 'التنبيهات والودجت',
+    extras: 'التنبيهات والويدجت',
   },
 }
 export type AboutTrStrings = typeof ar

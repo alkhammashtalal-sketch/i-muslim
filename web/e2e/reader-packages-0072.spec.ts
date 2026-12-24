@@ -143,7 +143,7 @@ test('a file that does not match its fingerprint: not kept, the download stops, 
   const row = card.getByTestId('pkg-v1')
   await expect(row).toHaveAttribute('data-status', 'failed', { timeout: 60_000 })
   await expect(row).toHaveAttribute('data-error', 'integrity')
-  await expect(row.getByRole('alert')).toHaveText('وصل ملف لا يطابق بصمته المحفوظة في التطبيق، فلم يُحفظ وتوقف التنزيل.')
+  await expect(row.getByRole('alert')).toHaveText('وصل ملف لا يطابق أصله، فلم يُحفظ وتوقف التنزيل.')
   const has30 = await page.evaluate(async () => !!(await (await caches.open('mushaf-packages')).match(`${location.origin}/__mushaf-packages__/v1/p30.woff2`)))
   expect(has30).toBe(false)
   await expect(card.locator('.ms-pick')).toBeDisabled()

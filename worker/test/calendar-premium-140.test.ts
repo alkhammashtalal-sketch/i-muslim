@@ -550,7 +550,7 @@ describe('item 5: «مناسباتي»', () => {
     expect(isCloudKey(C.MY_EVENTS_KEY)).toBe(true)
     expect(isCloudKey(C.MY_FASTS_KEY)).toBe(true)
     expect([CLOUD_KEYS['muslim.myEvents.v1'], CLOUD_KEYS['muslim.myFasts.v1']]).toEqual(['newest', 'newest'])
-    expect(read('web/src/native/my-calendar-strings.ts')).toContain("'مناسباتك على جوالك، ولا تصلنا.'")
+    expect(read('web/src/native/my-calendar-strings.ts')).toContain("'مناسباتك على جهازك، ولا تصلنا.'")
     const { ACTIVITY_KEYS, partKept } = await import('../../web/src/storage/erase')
     expect(ACTIVITY_KEYS).toEqual(expect.arrayContaining([C.MY_EVENTS_KEY, C.MY_FASTS_KEY]))
     // «احذف نشاطي»: the days intended go, the suhoor alarm's own choices stay

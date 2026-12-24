@@ -439,7 +439,7 @@ describe('the privacy policy', () => {
       ['لا إعلانات', 'No ads'],
       ['أدوات تحليل أو تتبع', 'analytics or tracking'],
       ['تنبيهات محلية', 'local notifications'],
-      ['«استخدم موقعي»', '«Use my location»'],
+      ['«استعمل موقعي»', '«Use my location»'],
       ['٠٫٠١°', '0.01°'],
       ['سؤالك', 'Your question'],
       ['السؤال بالصوت', 'Asking by voice'],

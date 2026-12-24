@@ -15,6 +15,7 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { afterAll, beforeEach, describe, expect, it, vi } from 'vitest'
+import { beforeArList } from './ar-list-1225'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -136,8 +137,9 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
   })
   it('daily/qibla.ts and native/heading.ts byte for byte as on ramadan-148', () => {
     for (const f of ['web/src/daily/qibla.ts', 'web/src/native/heading.ts', 'web/src/native/haptics.ts', 'web/src/v2/daily/place.tsx', 'web/src/v2/daily/strings-today.ts'])
-      // (strings-today.ts but for one line more, the calendar's note outside the Kingdom: 24 December 2026, item 5)
-      expect(read(f).replace(/^  countryLine: .*\n/gm, ''), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
+      // (strings-today.ts but for one line more, the calendar's note outside the Kingdom: 24 December 2026, item 5; and the words of the
+      // reading critic's list, ar-list-1225.ts)
+      expect(beforeArList(f, read(f)).replace(/^  countryLine: .*\n/gm, ''), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[])
     it(`${lang}: the screen renders the same markup as on ramadan-148, with and without a place, the switch saved on`, () => {
@@ -316,11 +318,11 @@ describe('«بلا بوصلة: الشمس فوق الكعبة»', () => {
     savePlace({ ...RIYADH, source: 'city', name: 'الرياض' })
     expect(render('ar', h(QiblaPremium))).not.toContain('qp-unseen')
   })
-  it('no place: the place card with «استخدم موقعي» and «ابحث عن مدينة», the Sun\'s card in Makkah time', () => {
+  it('no place: the place card with «استعمل موقعي» and «ابحث عن مدينة», the Sun\'s card in Makkah time', () => {
     const out = decode(render('ar', h(QiblaPremium)))
     expect(out).toContain('data-testid="qp-noplace"')
     expect(out).toContain('حدّد مكانك لنحسب القبلة')
-    expect(out).toContain('استخدم موقعي')
+    expect(out).toContain('استعمل موقعي')
     expect(out).toContain('ابحث عن مدينة')
     expect(out).toContain('data-testid="qp-sun"')
     expect(out).toContain('بتوقيت مكة')
@@ -330,7 +332,7 @@ describe('«بلا بوصلة: الشمس فوق الكعبة»', () => {
     // the sheet: the Sun's row only (addendum 15 Dec 01:55 §5), and the privacy line
     expect(out).not.toContain('qp-distance')
     expect(out).not.toContain('لدقة أكثر')
-    expect(out).toContain('اتجاه القبلة يُحسب على جوالك من موقعك، ولا يصلنا.')
+    expect(out).toContain('اتجاه القبلة يُحسب على جهازك من موقعك، ولا يصلنا.')
   })
 })
 const a0 = (x: number) => x

@@ -3746,8 +3746,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "今",
   "times": "時間帯のズィクル",
-  "tabMawaqif": "場面のズィクル",
-  "tabDuas": "ズィクルとドゥアー",
+  "tabMawaqif": "ズィクル",
+  "tabDuas": "ドゥアー",
   "groupDay": "あなたの一日",
   "groupSky": "旅と空",
   "groupFasting": "断食",

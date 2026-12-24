@@ -3768,8 +3768,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "اوس",
   "times": "د وخت اذکار",
-  "tabMawaqif": "د شېبو اذکار",
-  "tabDuas": "اذکار او دعاګانې",
+  "tabMawaqif": "اذکار",
+  "tabDuas": "دعاګانې",
   "groupDay": "ستاسې ورځ",
   "groupSky": "سفر او اسمان",
   "groupFasting": "روژه",

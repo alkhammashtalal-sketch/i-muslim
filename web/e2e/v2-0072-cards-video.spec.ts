@@ -3,7 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { workerRoutes } from './helpers/worker-data'
 
-// Add-on 0072-add169 §٢, «حفظ فيديو» in a browser (web/src/v2/cards/video/export.ts): the fan recorded from a canvas by
+// Add-on 0072-add169 §٢, «احفظ فيديو» in a browser (web/src/v2/cards/video/export.ts): the fan recorded from a canvas by
 // MediaRecorder, in a type the browser records (isTypeSupported), with no server.
 //   - the progress bar and its line «يُصنع الفيديو: …» while it is made, the fan still;
 //   - the file downloaded: a video type (MP4 first, else WebM), 1080 × 1920, as long as the set's cards at 3 s each
@@ -55,7 +55,7 @@ async function played(page: Page, bytes: Buffer, type: string) {
 }
 
 for (const still of [false, true])
-  test(`«حفظ فيديو»: the fan recorded, a video 1080 × 1920, 3 s a card, no sound${still ? ' («تقليل الحركة»: plain cuts)' : ''}`, async ({ page }, info) => {
+  test(`«احفظ فيديو»: the fan recorded, a video 1080 × 1920, 3 s a card, no sound${still ? ' («تقليل الحركة»: plain cuts)' : ''}`, async ({ page }, info) => {
     test.skip(info.project.name !== 'mobile', 'one run is enough: the recording is the same')
     test.setTimeout(120_000)
     const fan = await open(page, 'ar', still)
@@ -66,7 +66,7 @@ for (const still of [false, true])
     const type = await page.evaluate(() => ['video/mp4;codecs=avc1.640028', 'video/mp4;codecs=avc1', 'video/mp4', 'video/webm;codecs=vp9', 'video/webm;codecs=vp8', 'video/webm'].find((t) => MediaRecorder.isTypeSupported(t)) ?? '')
     expect(type).not.toBe('')
     const btn = page.getByTestId('cards-video')
-    await expect(btn).toHaveText('حفظ فيديو')
+    await expect(btn).toHaveText('احفظ فيديو')
     const download = page.waitForEvent('download', { timeout: 90_000 })
     await btn.click()
     const making = page.getByTestId('cards-making')
@@ -121,7 +121,7 @@ for (const still of [false, true])
     }
   })
 
-// Decision 103: «احفظ الكل»، «حفظ فيديو»، «شارك» in one row under the fan, as the approved board, «شارك» the filled one;
+// Decision 103: «احفظ الكل»، «احفظ فيديو»، «شارك» in one row under the fan, as the approved board, «شارك» the filled one;
 // the row holds in the longer languages down to 320 px, no label cut or out of its button.
 for (const [w, h] of [
   [390, 844],

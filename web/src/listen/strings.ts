@@ -28,7 +28,7 @@ export const NO_ARABIC_VOICE = 'لا صوت عربيًّا في جهازك. ثب
 const LISTEN_BASE: Record<BaseLang, S> = {
   ar: {
     listen: 'استمع',
-    stop: 'إيقاف',
+    stop: 'أوقف',
     listenAyah: 'استمع للآية',
     listenMeaning: 'استمع للمعنى',
     listenName: 'استمع',

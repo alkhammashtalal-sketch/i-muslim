@@ -283,7 +283,7 @@ describe('nothing existing removed', () => {
     // without «أظهر ختمتي في وردي», no khatma card
     expect(render('ar', h(PlanBody, { plan: { ...p, withKhatma: false } }))).not.toContain('data-testid="part-khatma"')
   })
-  it('«أهدافي»: the intro, the five, the state, the count, the goals, the presets, «هدف من عندك», «عدّل الأهداف», the four rows, privacy', () => {
+  it('«أهدافي»: the intro, the five, the state, the count, the goals, the presets, «هدف خاص بك», «عدّل الأهداف», the four rows, privacy', () => {
     goalsLib.saveGoals([{ id: 'g1', title: 'x', createdAt: today, doneDays: [], target: 40 }])
     const html = decode(render('ar', h(GoalsBody)))
     for (const p of prayed.FIVE) expect(html, p).toContain(`data-testid="five-${p}"`)

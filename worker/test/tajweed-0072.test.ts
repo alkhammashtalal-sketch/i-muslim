@@ -280,9 +280,9 @@ describe('the reading words laid on the Complex\'s words (align.ts)', () => {
 
 describe('the word sheet\'s strings (add66)', () => {
   it('say Talal\'s lines in Arabic as he wrote them, in the ten languages', () => {
-    expect(WORD.ar.hint).toBe('المس أي كلمة لمعناها ونطقها')
+    expect(WORD.ar.hint).toBe('اضغط أي كلمة لمعناها ونطقها')
     // while the word's audio is hidden the line promises no pronunciation (add72 §3)
-    expect(WORD.ar.hintNoAudio).toBe('المس أي كلمة لمعناها')
+    expect(WORD.ar.hintNoAudio).toBe('اضغط أي كلمة لمعناها')
     expect(WORD.ar.keyRiwaya).toBe('على رواية حفص عن عاصم من طريق الشاطبية')
     expect(WORD.ar.sameReading).toBe('الفرق بين الرسمين في الكتابة فقط، والقراءة واحدة')
     expect(WORD.ar.source).toBe('من مصحف المدينة النبوية، رواية حفص، مجمع الملك فهد')

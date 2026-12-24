@@ -51,7 +51,7 @@ describe('the duration in weeks', () => {
     expect(G.ended(r, G.ymdOf('2026-12-15'))).toBe(true)
     expect(G.ended(r, G.ymdOf('2026-12-14'))).toBe(false)
   })
-  it('weeks with «يوم ويوم» and chosen days keep their rule inside the weeks', () => {
+  it('weeks with «كل يومين» and chosen days keep their rule inside the weeks', () => {
     expect(plan([goal('a', rem({ repeat: 'alternate', span: { kind: 'days', n: 21, weeks: true } }))]).map((a) => a.day)).toHaveLength(11)
     // Fridays (5) of three weeks from Tuesday 1 December: 4, 11, 18
     expect(plan([goal('a', rem({ repeat: 'weekdays', weekdays: [5], span: { kind: 'days', n: 21, weeks: true } }))]).map((a) => a.day)).toEqual(['2026-12-04', '2026-12-11', '2026-12-18'])

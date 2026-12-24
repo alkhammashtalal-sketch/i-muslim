@@ -1,4 +1,4 @@
-// Add-on 0072-add163 §٤ الخطوط 7: «حجم الخط في الكروت: كبير / أكبر» (the body 60 and 68 px), every design × kind ×
+// Add-on 0072-add163 §٤ الخطوط 7: «حجم الخط في البطاقات: كبير / أكبر» (the body 60 and 68 px), every design × kind ×
 // shape × ar, en, ur (Nastaliq and naskh), bn, ru: the same checks as at «عادي» (cards-legible-0072-add162.test.ts),
 // here in a file of their own so the matrix runs in two workers.
 import { beforeAll, describe, expect, it } from 'vitest'

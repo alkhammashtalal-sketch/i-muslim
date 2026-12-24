@@ -95,7 +95,7 @@ test.describe('the fields present (the reviewed batch)', () => {
     })
   }
 
-  test('الأول on its day at home: the hadith is the first meaning shown before «أكمل القراءة»', async ({ page }) => {
+  test('الأول on its day at home: the hadith is the first meaning shown before «اقرأ المزيد»', async ({ page }) => {
     await setup(page, 15)
     // the whole card on the home is the expanded size's since add-on 0072-add220 §3 (helpers/yourday-open.ts)
     await expandCard(page, 'name')

@@ -16,7 +16,7 @@ import { workerRoutes } from './helpers/worker-data'
 //   - «اختر تصميمك»: the twenty-two designs (add-ons 0072-add203/add204), each a small fan of three cards (the middle one an <img> drawn by drawSwatch,
 //     the two beside it CSS backgrounds), its name and its line; «لا يسع هذه المجموعة» where its frame does not hold the
 //     set; no «زليج» or «إزنيق» in the square;
-//   - «احفظ الكل» and «شارك» as they were; «حفظ فيديو» between them (add-on 0072-add169 §٢, its own spec).
+//   - «احفظ الكل» and «شارك» as they were; «احفظ فيديو» between them (add-on 0072-add169 §٢, its own spec).
 // FAN_SHOTS=<dir> saves the review's screenshots (the fan at rest in ar, en, ur at 390 and on the desktop, the flip
 // half-way, the card's sheet, the strip with a «لا يسع» swatch, «تقليل الحركة»).
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-fan --workers=2
@@ -95,10 +95,10 @@ test.describe('the fan (add-on 0072-add169 §١)', () => {
       const head = page.locator('dialog.sheet[open] .sheet-title').last()
       await expect(head.locator('h2')).toHaveText(lang === 'ar' ? 'شارك العلم' : lang === 'en' ? 'Share knowledge' : 'علم بانٹیں')
       await expect(head.locator('.sheet-sub')).toHaveText(lang === 'ar' ? 'انشرها' : lang === 'en' ? 'Spread it' : 'اسے پھیلائیں')
-      // «احفظ الكل» and «شارك» as they were; «حفظ فيديو» between them (add-on 0072-add169 §٢, v2-0072-cards-video.spec.ts)
+      // «احفظ الكل» and «شارك» as they were; «احفظ فيديو» between them (add-on 0072-add169 §٢, v2-0072-cards-video.spec.ts)
       await expect(page.getByTestId('cards-save')).toHaveText(lang === 'ar' ? 'احفظ الكل' : lang === 'en' ? 'Save all' : 'سب محفوظ کریں')
       await expect(page.getByTestId('cards-share')).toBeVisible()
-      await expect(page.getByTestId('cards-video')).toHaveText(lang === 'ar' ? 'حفظ فيديو' : lang === 'en' ? 'Save video' : 'ویڈیو محفوظ کریں')
+      await expect(page.getByTestId('cards-video')).toHaveText(lang === 'ar' ? 'احفظ فيديو' : lang === 'en' ? 'Save video' : 'ویڈیو محفوظ کریں')
       await expect(page.getByTestId('cards-video')).toBeEnabled()
       // the page never wider than the screen
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth + 1)).toBe(true)

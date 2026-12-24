@@ -134,7 +134,7 @@ describe('the count: one tap for both designs, the storage unchanged', () => {
 describe('6 the focus mode', () => {
   // a tap's target: inside one of the focus mode's buttons, or anywhere else on its screen
   const at = (inButton: boolean) => ({ closest: (sel: string) => (inButton && sel === FOCUS_CONTROLS ? {} : null) })
-  it('a tap anywhere counts; on its buttons (the limit, «إنهاء التركيز», «صفّر») it does not', () => {
+  it('a tap anywhere counts; on its buttons (the limit, «إنهاء ملء الشاشة», «صفّر») it does not', () => {
     expect(FOCUS_CONTROLS).toContain('button')
     const taps = [at(false), at(false), at(true), at(false), at(true), at(false), null]
     let v = st({ n: 27 })

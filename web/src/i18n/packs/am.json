@@ -3768,8 +3768,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "አሁን",
   "times": "የሰዓቱ አዝካር",
-  "tabMawaqif": "የአጋጣሚዎች አዝካር",
-  "tabDuas": "አዝካርና ዱዓዎች",
+  "tabMawaqif": "አዝካር",
+  "tabDuas": "ዱዓዎች",
   "groupDay": "ቀንዎ",
   "groupSky": "ጉዞና ሰማይ",
   "groupFasting": "ጾም",

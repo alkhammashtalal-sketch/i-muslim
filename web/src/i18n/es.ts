@@ -265,7 +265,7 @@ const es: Strings = {
   explainSource: "Fuente: Tafsir al-Muyassar ↗",
   explainUnavailable: "No se pudo preparar la explicación ahora. El Tafsir al-Muyassar de arriba sigue siendo la referencia.",
   badgeMTUntested: "Traducción automática — idioma no probado",
-  aboutLanguages: "La interfaz está en diez idiomas: el árabe y el inglés están revisados, y los otros ocho son traducción automática. El significado de las aleyas está en {m} además del árabe, de la Enciclopedia del Noble Corán y del proyecto Ayat de la Universidad Rey Saúd. El tafsir al-Mujtasar está traducido a {x}. Los hadices con su explicación están en {h}, en la medida en que los ha traducido la Enciclopedia de hadices proféticos traducidos. Todas son traducciones publicadas; nunca traducimos automáticamente una aleya ni un hadiz. En algunas aleyas hay una traducción automática revisada de al-Tafsir al-Muyassar, claramente señalada.",
+  aboutLanguages: "La interfaz está en 128 idiomas: el árabe y el inglés están revisados por personas, los demás son traducción automática, y lo que aún no está traducido se muestra en inglés. El significado de las aleyas está en {m} además del árabe, de la Enciclopedia del Noble Corán y del proyecto Ayat de la Universidad Rey Saúd. El tafsir al-Mujtasar está traducido a {x}. Los hadices con su explicación están en {h}, en la medida en que los ha traducido la Enciclopedia de hadices proféticos traducidos. Todas son traducciones publicadas; nunca traducimos automáticamente una aleya ni un hadiz. En algunas aleyas hay una traducción automática revisada de al-Tafsir al-Muyassar, claramente señalada.",
   langCount: {"one": "{n} idioma", "other": "{n} idiomas"},
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage

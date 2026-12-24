@@ -70,7 +70,7 @@ const WIDGET_STRINGS_BASE: Record<BaseLang, WidgetStrings> = {
     adhkarNow: 'حان وقتها',
     cont: 'تابع ←',
     openApp: 'افتح التطبيق لتحديث المواقيت',
-    noPlace: 'حدّد مدينتك في التطبيق',
+    noPlace: 'اختر مدينتك في التطبيق',
     readAyah: 'اضغط لقراءتها',
     midnight: 'منتصف الليل',
     lastThird: 'الثلث الأخير',

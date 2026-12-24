@@ -265,7 +265,7 @@ const tr: Strings = {
   explainSource: "Kaynak: et-Tefsîru'l-Müyesser ↗",
   explainUnavailable: "Açıklama şu anda hazırlanamadı. Yukarıdaki et-Tefsîru'l-Müyesser esas kaynaktır.",
   badgeMTUntested: "Makine çevirisi — test edilmemiş dil",
-  aboutLanguages: "Arayüz on dilde: Arapça ve İngilizce gözden geçirilmiştir, diğer sekizi makine çevirisidir. Ayetlerin mealleri Arapça dışında {m} dilde; Kur'an-ı Kerim Ansiklopedisi'nden ve Kral Suud Üniversitesi'nin Ayat projesinden. El-Muhtasar tefsiri {x} dile çevrilmiştir. Hadisler şerhleriyle birlikte {h} dilde, Tercümeli Nebevî Hadisler Ansiklopedisi'nin çevirdiği kadarıyla. Hepsi yayımlanmış çevirilerdir; hiçbir ayeti veya hadisi makineyle çevirmeyiz. Bazı ayetlerde et-Tefsîru'l-Müyesser'in gözden geçirilmiş makine çevirisi vardır, açıkça işaretlenmiştir.",
+  aboutLanguages: "Arayüz 128 dilde: Arapça ve İngilizce insanlar tarafından gözden geçirilmiştir, diğerleri makine çevirisidir; henüz çevrilmeyenler İngilizce görünür. Ayetlerin mealleri Arapça dışında {m} dilde; Kur'an-ı Kerim Ansiklopedisi'nden ve Kral Suud Üniversitesi'nin Ayat projesinden. El-Muhtasar tefsiri {x} dile çevrilmiştir. Hadisler şerhleriyle birlikte {h} dilde, Tercümeli Nebevî Hadisler Ansiklopedisi'nin çevirdiği kadarıyla. Hepsi yayımlanmış çevirilerdir; hiçbir ayeti veya hadisi makineyle çevirmeyiz. Bazı ayetlerde et-Tefsîru'l-Müyesser'in gözden geçirilmiş makine çevirisi vardır, açıkça işaretlenmiştir.",
   langCount: {"other": "{n}"},
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage

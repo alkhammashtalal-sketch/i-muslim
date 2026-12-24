@@ -50,7 +50,7 @@ export function Saved() {
                   </span>
                 </span>
               </ReaderLink>
-              <span className="rd-saved-when">{whenLabel(b.at, r, num)}</span>
+              <span className="rd-saved-when">{whenLabel(b.at, r, num, lang)}</span>
               <button type="button" className="rd-star" aria-label={`${r.removeBookmark}: ${name(b.sura)} ${num(b.aya)}`} onClick={() => removeBookmark(b.sura, b.aya)}>
                 ✕
               </button>

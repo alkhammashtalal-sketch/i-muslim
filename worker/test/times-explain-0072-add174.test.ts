@@ -1,5 +1,5 @@
 // Add-on 0072-add174 §2 (idea #3 of research-1.3): «كيف تُحسب المواقيت» read from the calculation's own parameters
-// (web/src/daily/method-explain.ts, prayer.ts methodParams), and «يبدو أنك في مدينة أخرى، أحدّث المواقيت؟» after a
+// (web/src/daily/method-explain.ts, prayer.ts methodParams), and «يبدو أنك في مدينة أخرى، هل نحدّث المواقيت؟» after a
 // journey (web/src/daily/location.ts): asked for another city, never applied by itself, never for a move within the
 // city. Strings in the 32 languages (strings-times-explain.ts and the packs).
 import fs from 'node:fs'
@@ -238,6 +238,6 @@ describe('3. the words in the 32 languages', () => {
         expect(t.cityAsk, code).not.toBe(TIMES_EXPLAIN.en.cityAsk)
       }
     }
-    expect(TIMES_EXPLAIN.ar.cityAsk).toBe('يبدو أنك في مدينة أخرى، أحدّث المواقيت؟')
+    expect(TIMES_EXPLAIN.ar.cityAsk).toBe('يبدو أنك في مدينة أخرى، هل نحدّث المواقيت؟')
   })
 })

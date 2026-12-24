@@ -1,4 +1,4 @@
-// Add-on 0072-add169 §٢, «حفظ فيديو»: the video's timeline (web/src/v2/cards/video/timeline.ts) and the fan's places in
+// Add-on 0072-add169 §٢, «احفظ فيديو»: the video's timeline (web/src/v2/cards/video/timeline.ts) and the fan's places in
 // its frame (video/paint.ts).
 //   - 1080 × 1920 at 30 frames a second; each card about 3 s, the fan's turn to the next one in its last 0.6 s; the last
 //     card of a clip held its whole 3 s; the set's closing card last;

@@ -59,8 +59,8 @@ export type PendingStrings = {
 
 const AR: PendingStrings = {
   note: 'ترجمة هذا النص إلى لغتك قيد التنفيذ',
-  unclear: 'ما فهمت؟',
-  unclearLabel: 'ما فهمت؟ اسأل عن معنى هذا النص',
+  unclear: 'غير واضح؟',
+  unclearLabel: 'غير واضح؟ اسأل عن معنى هذا النص',
   mail: 'راسلنا',
   mailLabel: 'راسلنا، يفتح تطبيق البريد',
   mailBody: 'اكتب هنا سؤالك عن معنى هذا النص.',

@@ -23,8 +23,11 @@ const T = {
       B: 'معاني القرآن بترجمة بشرية، والباقي بترجمة آلية.',
       C: 'الواجهة والشروح بترجمة آلية، والآية والحديث بالعربية بجانب ترجمة بشرية بلغة مساندة.',
     },
-    count: (n) => `${n.toLocaleString('ar-u-nu-arab')} لغة`,
-    total: (n) => `في التطبيق ${n.toLocaleString('ar-u-nu-arab')} لغة غير العربية.`,
+    // «لغة واحدة», «لغتان», «٣ لغات», «١١ لغة»
+    count: (n) => (n === 1 ? 'لغة واحدة' : n === 2 ? 'لغتان' : `${n.toLocaleString('ar-u-nu-arab')} ${new Intl.PluralRules('ar').select(n) === 'few' ? 'لغات' : 'لغة'}`),
+    // the first sentence of the app's «عن التطبيق» on its languages, word for word (web/src/i18n/ar.ts aboutLanguages;
+    // worker/test/ar-strings-1225.test.ts compares them): every language a reader may choose, Arabic with them
+    total: (n) => `واجهة التطبيق بـ${T.ar.count(n + 1)}: العربية والإنجليزية بمراجعة بشرية، والباقي ترجمة آلية، وما لم يُترجم منه بعد يظهر بالإنجليزية.`,
     home: 'الرئيسية',
     privacy: 'سياسة الخصوصية',
     support: 'الدعم',
@@ -44,7 +47,7 @@ const T = {
       C: 'The interface and the explanations by machine translation; the ayah and the hadith in Arabic beside a human translation in a support language.',
     },
     count: (n) => `${n.toLocaleString('en')} ${n === 1 ? 'language' : 'languages'}`,
-    total: (n) => `${n.toLocaleString('en')} languages besides Arabic in the app.`,
+    total: (n) => `The interface is in ${T.en.count(n + 1)}: Arabic and English are reviewed by people, the others are machine translations, and what is not translated yet shows in English.`,
     home: 'Home',
     privacy: 'Privacy policy',
     support: 'Support',

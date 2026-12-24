@@ -51,7 +51,7 @@ export const PRAYER_T = {
     rakat: (n) => (n === 2 ? 'ركعتان' : n === 3 ? 'ثلاث ركعات' : n === 4 ? 'أربع ركعات' : `${AR(n)} ركعات`),
     today: 'اليوم',
     timesNote: 'الأوقات من شاشة المواقيت، لمكانك.',
-    noPlace: 'حدّد مكانك في شاشة المواقيت، فيظهر هنا وقت كل صلاة.',
+    noPlace: 'اختر مدينتك في شاشة المواقيت، فيظهر هنا وقت كل صلاة.',
     timesOpen: 'شاشة المواقيت',
     other: 'اختر صلاة أخرى',
     prayerOf: (name) => `صلاة ${name}`,
@@ -169,7 +169,6 @@ useSet(opts.prayers)
 const T = {
   ar: {
     name: 'مسلم', sub: 'علّمني الصلاة', dir: 'rtl',
-    review: 'صفحة مراجعة لاعتماد طلال، وليست في التطبيق بعد. المثال ركعتا الفجر.',
     langBtn: 'English', langAria: 'اعرض الصفحة بالإنجليزية',
     themeDay: 'نهار', themeNight: 'ليل', themeAria: 'بدّل بين النهار والليل',
     kicker: ['تمهيد', 'الركعة الأولى', 'الركعة الثانية', 'ملحق: مثال من صلاة الظهر', 'بعد الصلاة', 'ملحق'],
@@ -184,7 +183,7 @@ const T = {
     quranSrc: 'نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود',
     openQuran: 'افتح الآية في موقعها',
     tafsirH: (ref) => `التفسير الميسر · ${ref}`,
-    tapAyah: 'المس أي آية لترى تفسيرها.',
+    tapAyah: 'اضغط أي آية لترى تفسيرها.',
     example: 'مثال: سورة الإخلاص',
     listen: 'استمع للفاتحة', pause: 'إيقاف مؤقت', resume: 'أكمل الاستماع',
     reciter: (n) => `التلاوة بصوت ${n} · موقع إم بي ثري قرآن. ولا يُطلب الصوت إلا عند الضغط.`, site: 'افتح الموقع',
@@ -232,7 +231,6 @@ const T = {
   },
   en: {
     name: 'Muslim', sub: 'Teach me the prayer', dir: 'ltr',
-    review: 'A review page for Talal’s approval, not in the app yet. The worked example is the two rakahs of Fajr.',
     langBtn: 'العربية', langAria: 'Show the page in Arabic',
     themeDay: 'Day', themeNight: 'Night', themeAria: 'Switch between day and night',
     kicker: ['Introduction', 'First rakah', 'Second rakah', 'Appendix: an example from Dhuhr', 'After the prayer', 'Appendix'],
@@ -1241,7 +1239,7 @@ function footer() {
   // the tools whose code or files are in this page in the app, each licence copied from the file that came with it
   // (the review page's list, without esbuild and Playwright, which built and photographed the review page only)
   const tools = sec('tools', L === 'ar' ? 'الأدوات ورخصها' : 'Tools and their licences',
-    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله هنا بالكود في three.js: جسمه وثوبه وطاقيته وقدماه ويداه وهيئاته، ورأسه أملس بلا ملامح وجه، وأذناه شكل أملس بلا تفاصيل. لا شيء من PrayAlong: لا كود ولا نموذج ولا أصول. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
+    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله بالكود في three.js، ورأسه أملس بلا ملامح وجه. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
     ...(DATA.licenses || []).map((l) => h('details', { class: 'full' }, h('summary', { text: `${l.name} ${l.version} · ${l.license} · ${L === 'ar' ? l.use.ar : l.use.en}` }),
       h('p', { class: 'src' }, h('a', { href: l.repo, target: '_blank', rel: 'noopener', text: l.repo })),
       h('pre', { text: l.text }))))

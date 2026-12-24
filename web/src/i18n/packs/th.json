@@ -3751,8 +3751,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "ตอนนี้",
   "times": "อัซการตามช่วงเวลา",
-  "tabMawaqif": "อัซการตามสถานการณ์",
-  "tabDuas": "อัซการและดุอาอ์",
+  "tabMawaqif": "อัซการ",
+  "tabDuas": "ดุอาอ์",
   "groupDay": "วันของคุณ",
   "groupSky": "การเดินทางและท้องฟ้า",
   "groupFasting": "การถือศีลอด",

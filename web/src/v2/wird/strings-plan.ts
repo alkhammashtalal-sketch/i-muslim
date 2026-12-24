@@ -87,7 +87,7 @@ export type WirdPlanStrings = typeof en
 
 const ar: WirdPlanStrings = {
   planTitle: 'خطتي',
-  planIntro: 'اختر ماذا تحفظ، وكم كل يوم. والأيام مقطوعة عند نهايات الآيات.',
+  planIntro: 'اختر ماذا تحفظ، وكم كل يوم. والأيام مقسّمة عند نهايات الآيات.',
   whatQ: 'ماذا تحفظ؟',
   suraChoice: 'سورة',
   juzChoice: 'جزء',
@@ -111,20 +111,20 @@ const ar: WirdPlanStrings = {
   memorised: 'حفظت ورد اليوم',
   memorisedDone: 'حُفظ اليوم',
   removePlan: 'احذف الخطة',
-  removeAsk: 'تحذف الخطة؟ وتبقى بطاقات مراجعتك.',
+  removeAsk: 'هل تحذف الخطة؟ وتبقى بطاقات مراجعتك.',
   keepIt: 'أبقها',
   pausePlan: 'أوقف الخطة أيامًا',
   pauseHint: 'لا نسألك عن السبب. تنتظرك الخطة حيث وقفت، وتتأخر مواعيد المراجعة معها.',
   aDay: 'يوم',
   threeDays: 'ثلاثة أيام',
   aWeek: 'أسبوع',
-  untilResume: 'حتى أعيدها',
+  untilResume: 'حتى أتابعها',
   keepKhatma: 'ويبقى ورد التلاوة',
   keepKhatmaSub: 'ختمتي تستمر إن شئت',
   pauseIt: 'أوقفها',
   pausedUntil: 'موقوفة حتى {date}',
-  pausedOpen: 'موقوفة حتى تعيدها',
-  resume: 'أعد الخطة',
+  pausedOpen: 'موقوفة حتى تتابعها',
+  resume: 'تابع الخطة',
   hadeethEncNo: 'موسوعة الأحاديث النبوية المترجمة · رقم {id}',
   noTranslation: 'لا ترجمة لهذا الحديث بلغتك في الموسوعة بعد، فيظهر بالعربية.',
   fiveIntro: 'ثلاث خطوات من وردك نفسه، والوقت تقريبي.',
@@ -159,7 +159,7 @@ const ar: WirdPlanStrings = {
   inReview: 'في مراجعتي',
   dueToday: 'مراجعته اليوم',
   howWent: 'كيف كان؟',
-  privacy: 'خطتك على جوالك وفي نسختك الاحتياطية، ولا تصلنا.',
+  privacy: 'خطتك على جهازك وفي نسختك الاحتياطية، ولا تصلنا.',
 }
 
 const ur: WirdPlanStrings = {

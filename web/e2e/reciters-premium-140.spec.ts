@@ -384,7 +384,7 @@ for (const d of DEVICES)
         await fits(page)
         await aa(page, tag, ['.rcp-emp-t', '.rcp-emp-s', '.rcp-btn', '.rcp-wf-t'])
         expect(await inkAll(page, tag), `${tag}: centred by ink`).toEqual([])
-        // «تنزيل المصحف كاملًا» opens the reciters on MushafDownload
+        // «نزّل المصحف كاملًا» opens the reciters on MushafDownload
         await page.getByTestId('rcp-empty-mushaf').click()
         await expect(page.getByTestId('reciters-premium')).toBeVisible()
         await expect(page.getByTestId('mushaf-download')).toBeInViewport()

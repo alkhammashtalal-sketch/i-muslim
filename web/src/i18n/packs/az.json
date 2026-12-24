@@ -3792,8 +3792,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "İndi",
   "times": "Vaxtın zikrləri",
-  "tabMawaqif": "Anların zikrləri",
-  "tabDuas": "Zikrlər və dualar",
+  "tabMawaqif": "Zikrlər",
+  "tabDuas": "Dualar",
   "groupDay": "Gününüz",
   "groupSky": "Səfər və səma",
   "groupFasting": "Oruc",

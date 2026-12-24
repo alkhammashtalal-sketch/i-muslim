@@ -1,4 +1,4 @@
-// Add-on 0072-add34 §ب6 «منبّه الفجر» and §ب7 «اعرض العدّ على شاشة القفل», in the app's own page as the iPhone app shows
+// Add-on 0072-add34 §ب6 «منبّه الفجر» and §ب7 «اعرض العدّاد على شاشة القفل», in the app's own page as the iPhone app shows
 // it: the web app with Capacitor's platform set to «ios» (CapacitorCustomPlatform) and the app's native plugins
 // answered here (as e2e/v2-0072-alerts.spec.ts does), so the settings and the times page show as in the app. The native
 // sides are the Xcode build's (FajrAlarm.swift, PrayerCountdown.swift). Shots in ALARM_SHOTS when it is given.
@@ -132,7 +132,7 @@ test.describe('0072-add34 §ب6: «منبّه الفجر» in the app’s settin
     await page.route('**/sounds/manifest.json', (r) => r.fulfill({ json: { v: 1, sounds: [] } }))
     const sec = await settings(page)
     await sec.getByRole('switch', { name: 'منبّه الفجر' }).click()
-    await expect(sec.getByRole('status')).toHaveText('لم يُسمح للتطبيق بالمنبّهات. يمكنك السماح بها من إعدادات الجوال.')
+    await expect(sec.getByRole('status')).toHaveText('لم يُسمح للتطبيق بالمنبّهات. يمكنك السماح بها من إعدادات الجهاز.')
     await expect(sec.getByRole('switch', { name: 'منبّه الفجر' })).toHaveAttribute('aria-checked', 'false')
     await sec.scrollIntoViewIfNeeded()
     await shot('settings-alarm-denied-ar', sec)
@@ -147,7 +147,7 @@ test.describe('0072-add34 §ب6: «منبّه الفجر» in the app’s settin
   })
 })
 
-test.describe('0072-add34 §ب7: «اعرض العدّ على شاشة القفل» on the times page', () => {
+test.describe('0072-add34 §ب7: «اعرض العدّاد على شاشة القفل» on the times page', () => {
   test('writes the widgets’ times, then starts the countdown; the button then hides it', async ({ page }) => {
     await asIosApp(page)
     await page.goto('/today/times')
@@ -155,9 +155,9 @@ test.describe('0072-add34 §ب7: «اعرض العدّ على شاشة القف�
     await expect(box).toBeVisible({ timeout: 30_000 })
     if (SHOTS) await page.screenshot({ path: `${SHOTS}/times-countdown-ar.png` })
     const before = (await calls(page)).length
-    await box.getByRole('button', { name: 'اعرض العدّ على شاشة القفل' }).click()
-    await expect(box.getByRole('status')).toHaveText('العدّ إلى العصر على شاشة القفل الآن.')
-    await expect(box.getByRole('button', { name: 'أخفِ العدّ' })).toBeVisible()
+    await box.getByRole('button', { name: 'اعرض العدّاد على شاشة القفل' }).click()
+    await expect(box.getByRole('status')).toHaveText('عدّاد العصر على شاشة القفل الآن.')
+    await expect(box.getByRole('button', { name: 'أخفِ العدّاد' })).toBeVisible()
     // After the tap: the widgets' times are written first, then the countdown starts from them (other writes of the
     // app's own may come later).
     const c = (await calls(page)).slice(before).filter((x) => (x.plugin === 'WidgetBridge' && x.method === 'write') || (x.plugin === 'PrayerCountdown' && x.method === 'start'))
@@ -165,16 +165,16 @@ test.describe('0072-add34 §ب7: «اعرض العدّ على شاشة القف�
     expect(first).toBeGreaterThan(0)
     expect(c.slice(0, first).some((x) => x.plugin === 'WidgetBridge')).toBe(true)
     await shot('times-countdown-on-ar', box)
-    await box.getByRole('button', { name: 'أخفِ العدّ' }).click()
-    await expect(box.getByRole('button', { name: 'اعرض العدّ على شاشة القفل' })).toBeVisible()
+    await box.getByRole('button', { name: 'أخفِ العدّاد' }).click()
+    await expect(box.getByRole('button', { name: 'اعرض العدّاد على شاشة القفل' })).toBeVisible()
   })
 
   test('more than twelve hours to the next prayer: says so, and starts nothing', async ({ page }) => {
     await asIosApp(page, { countdown: { ok: false, error: 'tooFar', prayer: 'الفجر' } })
     await page.goto('/today/times')
     const box = page.getByTestId('lock-countdown')
-    await box.getByRole('button', { name: 'اعرض العدّ على شاشة القفل' }).click()
-    await expect(box.getByRole('status')).toHaveText('الصلاة القادمة بعد أكثر من اثنتي عشرة ساعة، فاعرض العدّ لاحقًا.')
+    await box.getByRole('button', { name: 'اعرض العدّاد على شاشة القفل' }).click()
+    await expect(box.getByRole('status')).toHaveText('الصلاة القادمة بعد أكثر من اثنتي عشرة ساعة، فاعرض العدّاد لاحقًا.')
   })
 
   test('Ramadan’s countdown on the Lock Screen: one countdown at a time, the page says this one takes its place', async ({ page }) => {
@@ -182,10 +182,10 @@ test.describe('0072-add34 §ب7: «اعرض العدّ على شاشة القف�
     await page.goto('/today/times')
     const box = page.getByTestId('lock-countdown')
     await expect(box).toBeVisible({ timeout: 30_000 })
-    await expect(box.getByTestId('lock-countdown-ramadan')).toHaveText('عدّاد رمضان على شاشة القفل الآن، وعدّ الصلاة يحلّ محلّه إن عرضته.')
+    await expect(box.getByTestId('lock-countdown-ramadan')).toHaveText('عدّاد رمضان على شاشة القفل الآن، وعدّاد الصلاة يحلّ محلّه إن عرضته.')
     await shot('times-countdown-ramadan-ar', box)
-    await box.getByRole('button', { name: 'اعرض العدّ على شاشة القفل' }).click()
-    await expect(box.getByRole('status')).toHaveText('العدّ إلى العصر على شاشة القفل الآن.')
+    await box.getByRole('button', { name: 'اعرض العدّاد على شاشة القفل' }).click()
+    await expect(box.getByRole('status')).toHaveText('عدّاد العصر على شاشة القفل الآن.')
     await expect(box.getByTestId('lock-countdown-ramadan')).toHaveCount(0)
     // The page never ends Ramadan's itself: the native start does, once this one is shown (PrayerPlan.endAfterStart).
     expect((await calls(page)).some((c) => c.plugin === 'FastingCountdown' && c.method === 'end')).toBe(false)

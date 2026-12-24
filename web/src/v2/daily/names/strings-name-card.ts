@@ -60,7 +60,7 @@ const ar: NameCardStrings = {
   heart: 'أثره في قلبك',
   dua: 'ادعُ الله به',
   tafsir: 'تفسير الآية',
-  readMore: 'أكمل القراءة',
+  readMore: 'اقرأ المزيد',
   quoteInArabic: 'النص بالعربية كما في مصدره',
   sharhInArabic: 'الشرح بالعربية',
   meaningSunnah: 'من السنة في معنى الاسم',

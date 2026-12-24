@@ -400,7 +400,7 @@ const PLACE_BTN = 'مكانك'
 async function openPlaceSheet(page: Page) {
   await page.goto('/today/times?lang=ar')
   await page.getByRole('button', { name: PLACE_BTN }).first().click()
-  await expect(page.getByRole('button', { name: 'استخدم موقعي' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'استعمل موقعي' })).toBeVisible()
 }
 
 test('automatic place (GPS, the app’s own flow, granted): the sky and its weather follow it, rounded to 0.1°', async ({ page, context }) => {
@@ -410,7 +410,7 @@ test('automatic place (GPS, the app’s own flow, granted): the sky and its weat
   await weather(page, WX.partly, '2026-11-03T08:30:00+03:00')
   await openPlaceSheet(page)
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-sheet.png'), animations: 'disabled' })
-  await page.getByRole('button', { name: 'استخدم موقعي' }).click()
+  await page.getByRole('button', { name: 'استعمل موقعي' }).click()
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('muslim.place.v1') ?? 'null')?.source)).toBe('gps')
   await page.goto('/?lang=ar')
   await page.locator('[data-testid=sky-top]').waitFor()
@@ -425,7 +425,7 @@ test('automatic place refused: the message, and the manual city list still there
   await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00', null)
   await weather(page, WX.clear, '2026-11-03T08:30:00+03:00')
   await openPlaceSheet(page)
-  await page.getByRole('button', { name: 'استخدم موقعي' }).click()
+  await page.getByRole('button', { name: 'استعمل موقعي' }).click()
   await expect(page.getByText('لم يُسمح بالموقع. اختر مدينة من القائمة.')).toBeVisible()
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-denied.png'), animations: 'disabled' })
   await page.getByPlaceholder('ابحث عن مدينة').fill('الرياض')

@@ -63,7 +63,7 @@ test.describe('(أ) a downloaded recitation', () => {
     await page.goto('/quran/downloads?lang=ar')
     await expect(page.getByTestId('downloads-total')).toContainText('المجموع:')
     const card = page.locator('[data-testid^="downloads-"]').filter({ has: page.locator('.rd-row') }).first()
-    await expect(card).toContainText('١ سورة')
+    await expect(card).toContainText('السور: ١')
     if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'downloads-ar.png'), fullPage: true })
     await card.getByRole('button', { name: t.removeReciter }).click()
     await card.locator('[data-testid^="downloads-delete-"]').click()

@@ -4,7 +4,7 @@
 //   1 the home: three time cards, one marked «الآن» (partNow), the switch, the 28 situations in five groups in order;
 //     no chip, so no button for the duplicate sections (item 6); every framed word and icon centred by its ink (helpers/
 //     ink.ts: ≤ 1.5 px or 4% of the frame), the cards' names and the switch AA in either light; by night the lapis;
-//   2 the switch: «أذكار وأدعية» shows the five sections by their names; a section opens in the frame, and back comes home;
+//   2 the switch: «أدعية» shows the five sections by their names; a section opens in the frame, and back comes home;
 //   3 the scroll (item 7): the header shrinks to the small one, the switch stays in view under it, and at the end the
 //     last card stands wholly above the floating bar;
 //   4 a situation (the home's): its page in the frame with its icon in the header, and «أذكار أخرى في الموضوع» with
@@ -161,7 +161,7 @@ for (const d of DEVICES)
         expect(bad, `${tag}: centred by ink`).toEqual([])
       })
 
-      test(`2 switch ${tag}: «أذكار وأدعية» lists the five sections; one opens in the frame and back comes home`, async ({ page }) => {
+      test(`2 switch ${tag}: «أدعية» lists the five sections; one opens in the frame and back comes home`, async ({ page }) => {
         await open(page, d, lang, at, '/today/adhkar')
         await expect(page.getByTestId('adhkar-premium')).toBeVisible({ timeout: 90_000 })
         await page.getByTestId('mq-tab-duas').click()

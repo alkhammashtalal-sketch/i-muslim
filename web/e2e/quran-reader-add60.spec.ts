@@ -170,7 +170,7 @@ test('§6 «من سورة … إلى سورة …»: the size first, asked, then
   await page.getByTestId('range-start').click()
   await expect(page.getByTestId('range-done')).toBeVisible({ timeout: 20_000 })
   await page.goto('/quran/downloads?lang=ar')
-  await expect(page.locator('[data-testid^="downloads-"]').filter({ has: page.locator('.rd-row') }).first()).toContainText('٢ سورة')
+  await expect(page.locator('[data-testid^="downloads-"]').filter({ has: page.locator('.rd-row') }).first()).toContainText('السور: ٢')
 })
 
 // The fit check of reply 0045 ج (e2e/fit-check.ts) on what this add-on adds, in the ten languages, at 375 and 440 wide,

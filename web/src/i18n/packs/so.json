@@ -3815,8 +3815,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Hadda",
   "times": "Adkaarta waqtiga",
-  "tabMawaqif": "Adkaarta xilliyada",
-  "tabDuas": "Adkaar iyo ducooyin",
+  "tabMawaqif": "Adkaarta",
+  "tabDuas": "Ducooyin",
   "groupDay": "Maalintaada",
   "groupSky": "Safarka iyo cirka",
   "groupFasting": "Soonka",

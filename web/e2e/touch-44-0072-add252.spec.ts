@@ -32,7 +32,7 @@ const SCREENS: Screen[] = [
     name: 'arrange-sheet',
     url: '/',
     open: async (p) => {
-      // «رتّب يومك» from «أضف كرتًا» (as e2e/qudsi-0072-add218.spec.ts opens it)
+      // «رتّب يومك» from «أضف بطاقة» (as e2e/qudsi-0072-add218.spec.ts opens it)
       const add = p.getByTestId('yd-add')
       await add.scrollIntoViewIfNeeded()
       await add.click()

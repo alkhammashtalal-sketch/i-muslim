@@ -3815,8 +3815,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Сейчас",
   "times": "Азкары времени суток",
-  "tabMawaqif": "Азкары ситуаций",
-  "tabDuas": "Азкары и мольбы",
+  "tabMawaqif": "Азкары",
+  "tabDuas": "Мольбы",
   "groupDay": "Ваш день",
   "groupSky": "Путь и небо",
   "groupFasting": "Пост",

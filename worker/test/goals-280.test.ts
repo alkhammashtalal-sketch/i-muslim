@@ -70,7 +70,7 @@ describe('every kind of repeat and span', () => {
     const r = rem({ repeat: 'weekdays', weekdays: [1, 4] }) // Monday, Thursday
     expect(daysOf(plan([goal('a', r)], now, 'Asia/Riyadh', 14))).toEqual(['2026-12-03', '2026-12-07', '2026-12-10', '2026-12-14'])
   })
-  it('from one date to another, both included; «يوم ويوم» counted from the span’s first day', () => {
+  it('from one date to another, both included; «كل يومين» counted from the span’s first day', () => {
     expect(daysOf(plan([goal('a', rem({ span: { kind: 'range', from: '2026-12-03', to: '2026-12-05' } }))], now))).toEqual(['2026-12-03', '2026-12-04', '2026-12-05'])
     expect(daysOf(plan([goal('a', rem({ repeat: 'alternate', span: { kind: 'range', from: '2026-12-03', to: '2026-12-09' } }))], now))).toEqual(['2026-12-03', '2026-12-05', '2026-12-07', '2026-12-09'])
   })
@@ -115,7 +115,7 @@ describe('midnight, the time zone, the clock', () => {
     // the ids are the day's and the slot's: the same day keeps its id after a flight (the plan replaces it in place)
     expect(ry[0].id).toBe(ld[0].id)
   })
-  it('a clock change: the hour stays the wall-clock hour; a time the clock skips rings the hour after; «يوم ويوم» keeps its rhythm', () => {
+  it('a clock change: the hour stays the wall-clock hour; a time the clock skips rings the hour after; «كل يومين» keeps its rhythm', () => {
     const r = rem({ time: '09:00', repeat: 'alternate', start: '2027-03-26' })
     const a = plan([goal('a', r)], '2027-03-26T00:00:00Z', 'Europe/London', 6)
     expect(daysOf(a)).toEqual(['2027-03-26', '2027-03-28', '2027-03-30'])

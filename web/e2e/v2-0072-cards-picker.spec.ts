@@ -6,7 +6,7 @@ import { workerRoutes } from './helpers/worker-data'
 // Add-on 0072-add107 §1, add-on 0072-add163 §٤, add-on 0072-add169 §١: the builder's design picker «اختر تصميمك» with the
 // twenty designs in one row that scrolls sideways, each a small fan of its cards (drawSwatch) with its name and its line
 // under it; the chosen design is the fan's (no larger copy of it any more: the fan is the preview); a radio group the
-// keyboard moves through; the names at AA contrast; the four shapes and «حجم الخط في الكروت».
+// keyboard moves through; the names at AA contrast; the four shapes and «حجم الخط في البطاقات».
 // CARDS_PICKER_SHOT=<file> saves a screenshot of the picker.
 //   BASE_URL=http://localhost:5241 npx playwright test v2-0072-cards-picker --project=mobile
 test.use({ serviceWorkers: 'block' })
