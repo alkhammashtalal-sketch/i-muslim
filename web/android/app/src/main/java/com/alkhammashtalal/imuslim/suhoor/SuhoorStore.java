@@ -287,10 +287,11 @@ public final class SuhoorStore {
         arm(ctx, null);
     }
 
-    /** «غفوة»: the day's alarm again in ten minutes, if that still rings a minute before Fajr. */
+    /** «غفوة»: the day's alarm again in ten minutes (less near Fajr without the exact grant), if that still rings a minute
+     *  before Fajr (SuhoorRules.pressedAt). False: none fits any more, and the caller lets it ring on. */
     static boolean snooze(Context ctx, String day, long fajr, String sub) {
         AlarmManager am = ctx.getSystemService(AlarmManager.class);
-        long at = SuhoorRules.snoozeAt(System.currentTimeMillis(), fajr);
+        long at = SuhoorRules.pressedAt(System.currentTimeMillis(), fajr, exact(ctx));
         if (am == null || at < 0 || day == null) return false;
         int code = SuhoorRules.code(day, true);
         try {

@@ -1,6 +1,7 @@
 package com.alkhammashtalal.imuslim.suhoor;
 
 import android.app.Notification;
+import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.app.Service;
 import android.content.Intent;
@@ -54,7 +55,7 @@ public class SuhoorService extends Service {
             .setDeleteIntent(self(ACTION_STOP, 1))
             .setOngoing(true)
             .addAction(R.drawable.ic_media_stop, SuhoorStore.word(this, "stop", "إيقاف"), self(ACTION_STOP, 1));
-        if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction(0, SuhoorStore.word(this, "snooze", "غفوة"), self(ACTION_SNOOZE, 2));
+        if (SuhoorRules.snoozeAt(now, fajr, SuhoorStore.exact(this)) >= 0) b.addAction(0, SuhoorStore.word(this, "snooze", "غفوة"), self(ACTION_SNOOZE, 2));
         return b.build();
     }
 
@@ -67,8 +68,11 @@ public class SuhoorService extends Service {
             sub = intent.getStringExtra("sub");
         }
         if (ACTION_SNOOZE.equals(a)) {
-            SuhoorStore.snooze(this, day, fajr, sub);
-            stopNow();
+            boolean set = SuhoorStore.snooze(this, day, fajr, sub);
+            NotificationManager nm = getSystemService(NotificationManager.class);
+            // too near Fajr by now for another: it rings on, without the button, never silenced with nothing to come
+            if (!set && player != null && nm != null) nm.notify(NOTIFICATION, notification(System.currentTimeMillis()));
+            else stopNow();
             return START_NOT_STICKY;
         }
         if (!ACTION_RING.equals(a)) {

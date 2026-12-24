@@ -14,7 +14,7 @@ import java.util.List;
 // AlarmManager side (SuhoorStore.arm, rearm, snooze; SuhoorReceiver) is modelled in the test around these answers.
 //   W <on 0|1> <now> <max> <global|N> <slot>…   → the wanted days      (slot: day,at,fajr,g1;g2 or day,at,fajr,-)
 //   R <on 0|1> <now> <slot>…                    → refreshAt
-//   S <now> <fajr>                              → snoozeAt
+//   S <now> <fajr>                              → snoozeAt (the exact alarms allowed)
 //   U <start> <fajr>                            → ringUntil
 //   C <day> <snooze 0|1>                        → code
 //   N <t> <lastRing> <on 0|1> <global|N> <slot>… → nearSuhoor (a goal alarm at t within 2 min of a suhoor alarm)
@@ -97,7 +97,7 @@ public class FakeClockSuhoorServer {
                     out.println(SuhoorRules.refreshAt(p[1].equals("1"), slots(p, 3), Long.parseLong(p[2])));
                     break;
                 case "S":
-                    out.println(SuhoorRules.snoozeAt(Long.parseLong(p[1]), Long.parseLong(p[2])));
+                    out.println(SuhoorRules.snoozeAt(Long.parseLong(p[1]), Long.parseLong(p[2]), true));
                     break;
                 case "U":
                     out.println(SuhoorRules.ringUntil(Long.parseLong(p[1]), Long.parseLong(p[2])));

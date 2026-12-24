@@ -139,6 +139,48 @@ export default defineConfig(({ mode }) => {
     },
   }
 
+  // The phone apps' fonts in WOFF2 alone (the coordinator, 21 Dec, the folder budget): every @font-face of @fontsource lists
+  // its .woff2 first and the same font as .woff after it, a fallback only for engines without WOFF2. The apps' engines
+  // all take WOFF2 (WKWebView since iOS 10, the app's target iOS 15; Android WebView since Chrome 36, the app's floor 74),
+  // so they never fetch the .woff: its url() leaves the CSS, and the file the build no longer names leaves the bundle.
+  // A .woff in a src without a .woff2 before it is kept. The web build is unchanged.
+  const WOFF_AFTER_WOFF2 = /(url\([^)]*\.woff2\)\s*format\(["']woff2["']\))\s*,\s*url\(([^)]*\.woff)\)\s*format\(["']woff["']\)/g
+  const woff2Only: Plugin = {
+    name: 'muslim-native-woff2-only',
+    apply: 'build',
+    enforce: 'post',
+    generateBundle(_o, bundle) {
+      for (const a of Object.values(bundle)) {
+        if (a.type !== 'asset' || !a.fileName.endsWith('.css')) continue
+        a.source = String(a.source).replace(WOFF_AFTER_WOFF2, '$1')
+      }
+      const text = Object.values(bundle).map((a) => (a.type === 'chunk' ? a.code : /\.(css|html|js|json)$/.test(a.fileName) ? String(a.source) : '')).join('\n')
+      for (const a of Object.values(bundle)) {
+        if (a.type === 'asset' && a.fileName.endsWith('.woff') && !text.includes(path.basename(a.fileName))) delete bundle[a.fileName]
+      }
+    },
+  }
+
+  // Two pictures no build draws (relay/w1/topics/final-review-1224.md أ5; 5,460,436 bytes) stay in public/ and in git, and
+  // leave the two apps: the welcome before the garden (welcome-B5.webp), drawn by a build whose welcome it is (below), and
+  // which the share cards take only behind the dev server's switch (v2/cards/draw.ts useB4), and card-art-B4.webp, the day
+  // card's old frame, which no code reads. worker/test/budget-0072-add160.test.ts reads the three builds: nothing in them
+  // asks for either. The web keeps both: a page fetches only what it draws, and a web app installed from an older build
+  // still asks the server for its own welcome the first time it opens after a deploy (review-size-1224).
+  const UNDRAWN_ART = ['welcome-B5.webp', 'card-art-B4.webp']
+  // the welcome this build draws, as src/v2/welcome/design.ts decides it: the one asked for, else the last name of its line
+  const welcomeDefault = /^export const WELCOME_DESIGN\b[^\n]*'(\w+)'$/m.exec(fs.readFileSync(path.resolve(here, 'src/v2/welcome/design.ts'), 'utf8'))?.[1]
+  if (!welcomeDefault) throw new Error('vite.config.ts: src/v2/welcome/design.ts no longer says its default on the line of WELCOME_DESIGN')
+  const undrawnArt: Plugin = {
+    name: 'muslim-undrawn-art',
+    apply: 'build',
+    closeBundle() {
+      const b5 = ((env.VITE_WELCOME_DESIGN ?? process.env.VITE_WELCOME_DESIGN) || welcomeDefault) === 'b5'
+      const art = path.resolve(outDir, 'art')
+      for (const f of UNDRAWN_ART) if (!(b5 && f === 'welcome-B5.webp')) fs.rmSync(path.join(art, f), { force: true })
+    },
+  }
+
   const nativeShell: Plugin = {
     name: 'muslim-native-shell',
     transformIndexHtml: {
@@ -257,6 +299,8 @@ export default defineConfig(({ mode }) => {
       react(),
       noPageFonts,
       noOldGrounds,
+      native && undrawnArt,
+      native && woff2Only,
       native && nativeEntry,
       // build.target and cssTarget become chrome74; no legacy (SystemJS) chunks, so no inline script for the CSP. The
       // polyfills are those core-js finds the code calling (modernPolyfills: true), in their own chunk run first.

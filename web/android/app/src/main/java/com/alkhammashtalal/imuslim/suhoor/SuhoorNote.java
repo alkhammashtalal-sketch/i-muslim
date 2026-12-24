@@ -77,7 +77,7 @@ final class SuhoorNote {
             .setAutoCancel(true)
             .setTimeoutAfter(Math.max(1000, SuhoorRules.ringUntil(now, fajr) - now))
             .addAction(R.drawable.ic_media_stop, SuhoorStore.word(ctx, "stop", "إيقاف"), stop);
-        if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction(0, SuhoorStore.word(ctx, "snooze", "غفوة"), button(ctx, ACTION_SNOOZE, alarm, 2));
+        if (SuhoorRules.snoozeAt(now, fajr, SuhoorStore.exact(ctx)) >= 0) b.addAction(0, SuhoorStore.word(ctx, "snooze", "غفوة"), button(ctx, ACTION_SNOOZE, alarm, 2));
         Notification n = b.build();
         n.flags |= Notification.FLAG_INSISTENT;
         try {
@@ -91,7 +91,9 @@ final class SuhoorNote {
     /** «إيقاف», «غفوة», or the notification swiped away: silent at once; then as SuhoorService does. */
     static void answered(Context ctx, Intent intent) {
         NotificationManagerCompat.from(ctx).cancel(SuhoorService.NOTIFICATION);
-        if (ACTION_SNOOZE.equals(intent.getAction())) SuhoorStore.snooze(ctx, intent.getStringExtra("day"), intent.getLongExtra("fajr", 0), intent.getStringExtra("sub"));
-        else SuhoorStore.noteStop(ctx);
+        long fajr = intent.getLongExtra("fajr", 0);
+        if (!ACTION_SNOOZE.equals(intent.getAction())) SuhoorStore.noteStop(ctx);
+        // too near Fajr by now for another: it rings on, without the button, never silenced with nothing to come
+        else if (!SuhoorStore.snooze(ctx, intent.getStringExtra("day"), fajr, intent.getStringExtra("sub")) && System.currentTimeMillis() < fajr) ring(ctx, intent);
     }
 }
