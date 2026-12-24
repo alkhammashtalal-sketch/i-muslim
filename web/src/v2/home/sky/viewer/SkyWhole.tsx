@@ -412,7 +412,7 @@ export default function SkyWhole({ lang, where, placeName, hijriOffset, onClose 
   const edge = east === 1 ? 'rtl' : 'ltr'
 
   return createPortal(
-    <div ref={root} className={`sv3 ${isDay ? 'is-day' : 'is-night'}${still ? ' is-still' : ''}`} dir={dir} lang={lang} role="dialog" aria-modal="true" aria-label={t.wholeSky} data-testid="sky-whole" data-az={heading} data-fov={Math.round(vs.fov)} data-moving={moving ? '1' : undefined} onKeyDown={onKey}>
+    <div ref={root} className={`sv3 ${isDay ? 'is-day' : 'is-night'}${still ? ' is-still' : ''}`} dir={dir} lang={lang} role="dialog" data-back aria-modal="true" aria-label={t.wholeSky} data-testid="sky-whole" data-az={heading} data-fov={Math.round(vs.fov)} data-moving={moving ? '1' : undefined} onKeyDown={onKey}>
       <canvas ref={cv} className="sv3-canvas" aria-hidden="true" />
       <div ref={pad} className="sv3-pad" tabIndex={0} role="application" aria-label={t.wholeSky} aria-describedby="sv3-hint" data-testid="sky-whole-pad" />
       <div className="sv3-top" data-avoid>

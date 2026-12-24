@@ -133,7 +133,7 @@ export default function SkyViewer({ data, deep, time, place, lang, offset, onClo
 
   // on the page itself (a portal): the home's sky block contains its paint, which would hold a fixed overlay inside it
   return createPortal(
-    <div className={`sky-viewer t-${time}`} role="dialog" aria-modal="true" aria-label={t.wholeSky} data-testid="sky-viewer" style={{ background: L.page.length ? `linear-gradient(180deg, ${L.page.map(([a, c]) => `${c} ${Math.round(a * 100)}%`).join(', ')})` : undefined }}>
+    <div className={`sky-viewer t-${time}`} role="dialog" data-back aria-modal="true" aria-label={t.wholeSky} data-testid="sky-viewer" style={{ background: L.page.length ? `linear-gradient(180deg, ${L.page.map(([a, c]) => `${c} ${Math.round(a * 100)}%`).join(', ')})` : undefined }}>
       <div className="sky-viewer-head">
         <h2>{t.wholeSky}</h2>
         <button ref={closeBtn} type="button" className="sky-btn" onClick={onClose} data-testid="sky-viewer-close">
