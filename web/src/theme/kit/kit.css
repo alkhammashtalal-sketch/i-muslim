@@ -321,7 +321,8 @@
   text-align: start;
   text-decoration: none;
 }
-.ik-row-go:is(a, button) {
+.ik-row-go[href],
+.ik-row-go[type] {
   cursor: pointer;
 }
 .ik-row.has-end > :last-child {
