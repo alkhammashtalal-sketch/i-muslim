@@ -14,7 +14,8 @@
 //     before them (the coordinator, 24 December); the offset is that word only when the file was read since the month
 //     began (`told`). Where it was not, Arafah is not reminded of and the fourteenth is left with Tashreeq.
 //   - Where the server's announcements are the person's (the Kingdom's zone), the days are kept clear by its calendar as
-//     well as by the person's own «±», which may be a day off it.
+//     well as by the person's own «±», which may be a day off it. Elsewhere its word of Dhul-Hijjah is not theirs: where the
+//     month began a day after the Kingdom's, the calendar's fourteenth is still a day of Tashreeq, so it is left with them.
 // Pure: no clock, no storage. Nothing passed is nothing announced, so a place that forgets to ask says nothing.
 import { hijriParts, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
@@ -83,7 +84,8 @@ export function dayWordOf(day: Ymd, h: HijriDay | null, eids: Eids = NO_EIDS, re
     eid: said ? key : null,
     hidden: !!key && !said,
     announced,
-    noFast: announced ? settled(at) : mayBe(at, told) || (!!theirs && mayBe(theirs, told)),
+    // (the server's word of the month is that of its own zones: `kingdom`)
+    noFast: announced ? settled(at) : mayBe(at, told && (eids.at === undefined || eids.kingdom !== undefined)) || (!!theirs && mayBe(theirs, told)),
     unsure: !announced && !told && at.month === 12 && at.day === 9,
   }
 }
