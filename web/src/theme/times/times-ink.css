@@ -144,6 +144,12 @@
   border-radius: 1px;
   background: var(--gold);
 }
+/* two points up: the letters stood 10 from the line over them and 6 from the one under (the council of 24 Dec 2026, item 6) */
+.ti-row-text,
+.ti-row-at {
+  position: relative;
+  top: -2px;
+}
 .ti-row-text {
   flex: 1;
   min-width: 0;
@@ -203,16 +209,13 @@
 }
 .ti-ic svg {
   stroke-width: 1.5;
-  opacity: 0.8;
-}
-.ti-ic.is-on {
-  color: var(--text);
-}
-.ti-ic.is-on svg {
-  opacity: 1;
 }
 .ti-bell {
   margin-inline-end: -8px;
+  color: var(--edge);
+}
+.ti-ic.is-on {
+  color: var(--text);
 }
 /* the whole row rings its bell; the adhan's own button stands over it */
 .ti-bell::after {

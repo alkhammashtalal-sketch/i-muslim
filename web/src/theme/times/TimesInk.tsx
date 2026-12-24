@@ -282,8 +282,8 @@ function Rows({ v, at }: { v: TimesView; at: (d: Date) => ReactNode }) {
             )}
             {v.bells && (
               <button type="button" className={`ti-ic ti-bell${bell ? ' is-on' : ''}`} aria-label={fill(s.bellOf, { prayer: s.prayers[n] })} aria-pressed={bell} data-testid={`bell-${n}`} onClick={() => void v.toggleBell(n)}>
-                {/* the same bell, in the ink or faint, as the board (its state is said by aria-pressed) */}
-                <BellIcon on />
+                {/* the ink's bell, or the one struck through (its state is said by aria-pressed too) */}
+                <BellIcon on={bell} />
               </button>
             )}
           </div>

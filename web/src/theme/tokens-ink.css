@@ -19,6 +19,8 @@
   --gold: #a3824b;
   --gold-glow: #a3824b;
   --hair: rgba(23, 32, 45, 0.13);
+  /* the edge of a control, and the bell that is off: 3:1 at least on every ground (the council of 24 Dec 2026, item 7) */
+  --edge: #857b68;
   --surface: rgba(23, 32, 45, 0.035);
   --warn: #a4472d;
   --warn-bg: rgba(164, 71, 45, 0.08);
@@ -50,6 +52,7 @@
   /* the lit arc */
   --gold-glow: #e3c68c;
   --hair: rgba(238, 230, 212, 0.13);
+  --edge: #6b7690;
   --surface: rgba(238, 230, 212, 0.05);
   --warn: #e08a6e;
   --warn-bg: rgba(224, 138, 110, 0.1);

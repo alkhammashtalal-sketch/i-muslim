@@ -624,7 +624,7 @@
   position: relative;
   min-height: 44px;
   padding: 6px 16px;
-  border: 1px solid var(--hair);
+  border: 1px solid var(--edge);
   border-radius: 22px;
   background: transparent;
   color: var(--text);
@@ -783,7 +783,7 @@
   text-align: center;
   min-height: 44px;
   padding: 5px 10px;
-  border: 1px solid var(--hair);
+  border: 1px solid var(--edge);
   border-radius: 0;
   color: var(--muted);
 }

@@ -578,6 +578,26 @@ describe('5. the style sheets', () => {
     const found = new Set<string>()
     for (const f of SHEETS)
       for (const { decl } of rules(read(f)))
+  // the council of 24 Dec 2026, item 7: a control's edge was 1.3 to 1 (WCAG 1.4.11 asks 3)
+  it('every ring round a control is drawn in --edge; the hairline rings that stay are round what is not pressed', () => {
+    const still = ['.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.ni-dots i', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
+    const all = [...new Set([...SHEETS, 'web/src/theme/ink-components.css', ...['ward/ward', 'goals/goals', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)])]
+    const bad: string[] = []
+    for (const f of all)
+      for (const { sel, decl } of rules(read(f)))
+        for (const [, v] of decl) if (/inset 0 0 0 1px var\(--hair\)|^1px solid var\(--hair\)$/.test(v) && !decl.some(([k]) => /^border-(top|bottom|block|inline)/.test(k)) && !still.some((x) => sel.includes(x))) bad.push(`${f} ${sel}`)
+    expect(bad).toEqual([])
+  })
+  // item 11: one time stood four times on the times' screen; the last line keeps its first words, a sentence in every language
+  it('«وقت الظهر قائم» is what stands before the dash, in every language, with the prayer and no time', () => {
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const parts = PRAYER_NOW[lang].currentLine.split(' — ')
+      expect(parts.length, lang).toBe(2)
+      expect(parts[0], lang).toContain('{p}')
+      expect(parts[0], lang).not.toMatch(/\{[tr]\}/)
+      expect(parts[1], lang).toContain('{t}')
+    }
+  })
         for (const [k, v] of decl) if (!/mask/.test(k)) for (const c of v.match(/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)/gi) ?? []) found.add(c)
     // library/ink/addendum.md 1, 4: the five cloths, their gold, the title's, the ribbon, and the light at the hinge
     const cloth = ['#24365a', '#5e2629', '#2c4537', '#6e4527', '#202429', '#c9a86a', '#e2c68b', '#9e3a30', 'rgba(255, 255, 255, 0.06)']
