@@ -41,7 +41,7 @@ public class SuhoorReceiver extends BroadcastReceiver {
             }
             return;
         }
-        // ACTION_REFRESH (six hours before a candidate day), BOOT_COMPLETED, MY_PACKAGE_REPLACED,
+        // ACTION_REFRESH (six hours before a candidate day, or before a fasting notification: FastingMoon), BOOT_COMPLETED, MY_PACKAGE_REPLACED,
         // SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED, TIME_SET, TIMEZONE_CHANGED: the server's offset read again off the
         // main thread (Ramadan 1.4.0: the Supreme Court's announcement on a night the app is not opened), then the days set.
         final PendingResult pending = goAsync();
@@ -49,6 +49,8 @@ public class SuhoorReceiver extends BroadcastReceiver {
             try {
                 SuhoorStore.readGlobal(ctx);
                 SuhoorStore.rearm(ctx);
+                // the calls to fast by the offset in force now (web/src/native/fasting-moon.ts)
+                FastingMoon.settle(ctx);
             } finally {
                 pending.finish();
             }

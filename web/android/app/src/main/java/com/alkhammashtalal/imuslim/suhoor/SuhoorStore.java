@@ -144,8 +144,10 @@ public final class SuhoorStore {
     /** /api/config/hijri at the address the page gave, ten seconds at most, off the main thread (the receiver's goAsync
      *  or the service's thread); kept only when well formed, else the last value stands. */
     static void readGlobal(Context ctx) {
-        String url = saved(ctx).optString("hijriUrl", "");
-        if (!saved(ctx).optBoolean("on") || !(url.startsWith("https://") || url.startsWith("http://"))) return;
+        // while the suhoor is on, or a fasting notification follows the offset (FastingMoon)
+        String url = saved(ctx).optBoolean("on") ? saved(ctx).optString("hijriUrl", "") : "";
+        if (url.isEmpty()) url = FastingMoon.url(ctx);
+        if (!(url.startsWith("https://") || url.startsWith("http://"))) return;
         java.net.HttpURLConnection c = null;
         try {
             c = (java.net.HttpURLConnection) new java.net.URL(url).openConnection();

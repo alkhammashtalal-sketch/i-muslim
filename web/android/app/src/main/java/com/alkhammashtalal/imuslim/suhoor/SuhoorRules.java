@@ -161,6 +161,54 @@ public final class SuhoorRules {
         return false;
     }
 
+    /** A fasting notification that is right only under some of the server's offsets (web/src/native/fasting-moon.ts; the
+     *  review of 24 Dec): `needs`, a call to fast on an evening that could be the eve of an Eid or of a day of Tashreeq
+     *  waits for an offset read at or after this (ms; 0: no wait). */
+    public static final class Moon {
+        public final int id;
+        public final long at;
+        public final int[] globals;
+        public final long needs;
+
+        public Moon(int id, long at, int[] globals, long needs) {
+            this.id = id;
+            this.at = at;
+            this.globals = globals;
+            this.needs = needs;
+        }
+
+        /** Whether it may be shown under the offset in force, read at `readAt` (-1: never read). */
+        public boolean right(int global, long readAt) {
+            if (needs > 0 && readAt < needs) return false;
+            for (int g : globals) if (g == global) return true;
+            return false;
+        }
+    }
+
+    /** The server's offset is read again this long before each fasting notification that follows it: six hours, for a
+     *  phone offline then two hours, and once more in the last half hour. */
+    public static final long[] MOON_BEFORE_MS = {6 * 3_600_000L, 2 * 3_600_000L, 30 * 60_000L};
+
+    /** The next time to read the offset for them, or -1. */
+    public static long moonRefreshAt(List<Moon> items, long now) {
+        long best = -1;
+        for (Moon m : items)
+            for (long before : MOON_BEFORE_MS) {
+                long t = m.at - before;
+                if (t > now && (best < 0 || t < best)) best = t;
+            }
+        return best;
+    }
+
+    /** What to do with one of the list by the offset in force: 1 set it, -1 take it away, 0 nothing. `pending`: it is set
+     *  now at its own time. No offset known: nothing changes; nothing is set within `now` + 5 s. */
+    public static int moonStep(Moon m, boolean pending, int global, long readAt, long now) {
+        if (global == NO_GLOBAL || m.at <= now) return 0;
+        boolean right = m.right(global, readAt);
+        if (pending) return right ? 0 : -1;
+        return right && m.at > now + 5_000L ? 1 : 0;
+    }
+
     /** When the ringing stops by itself: five minutes, never past Fajr. */
     public static long ringUntil(long start, long fajr) {
         return Math.min(start + RING_MAX_MS, Math.max(start, fajr));
