@@ -1089,8 +1089,8 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
 // ── Its second list, by its own numbers ──
 /** Where the frame's rule stands across a side, in points from the frame's own edge: at both corners, where it is the corner's
  *  picture, and in the middle, where it is the rule laid between them. */
-async function rules(page: Page) {
-  const f = page.locator('.ik-frame').first()
+async function rules(page: Page, of: string) {
+  const f = page.locator(of).first()
   const box = (await f.boundingBox())!
   // whole device pixels round it, so nothing is moved by the cut
   const clip = { x: Math.floor(box.x) - 4, y: Math.floor(box.y) - 4, width: Math.ceil(box.width) + 9, height: Math.ceil(box.height) + 9 }
@@ -1135,17 +1135,19 @@ async function rules(page: Page) {
     [src, box.x - clip.x, box.y - clip.y, box.width, box.height, clip.width, own[0], own[1]] as const,
   )
 }
-test('27. item 12: the frame’s four rules and its corners’ on one line, at every height a text gives it', async ({ page }) => {
+test('27. item 12: the frame’s four rules and its corners’ on one line, at every height a text gives it and wherever it stands', async ({ page }) => {
   const bad: string[] = []
-  for (const when of ['day', 'night'] as const) {
-    await open(page, SCREENS.find((x) => x.key === 'nmstep')!, { style: 'ink', at: when })
-    const f = page.locator('.ik-frame').first()
+  // the frame of a text, and the small one of a short ayah
+  for (const [when, step, of] of [['day', 'shahada', '.ik-frame:not(.is-small)'], ['night', 'shahada', '.ik-frame:not(.is-small)'], ['day', 'taharah', '.ik-frame.is-small']] as const) {
+    await open(page, { ...SCREENS.find((x) => x.key === 'nmstep')!, route: `/today/newmuslim/${step}` }, { style: 'ink', at: when })
+    const f = page.locator(of).first()
     await f.scrollIntoViewIfNeeded()
     const tall = Math.ceil((await f.boundingBox())!.height)
-    for (const [more, down] of [[0, 0], [0.25, 0], [0.5, 0], [0.75, 0], [0.4, 0.3], [0.6, 0.7]]) {
-      await f.evaluate((e, [a, b]) => Object.assign((e as HTMLElement).style, { boxSizing: 'border-box', height: `${a}px`, marginTop: `${12 + b}px` }), [tall + more, down])
-      for (const x of await rules(page)) for (const c of x.corners) if (!(Math.abs(c - x.rule) <= 0.4)) bad.push(`${when} ${tall + more} +${down} ${x.side}: ${x.rule.toFixed(2)} beside ${c.toFixed(2)}`)
-    }
+    for (const more of [0, 0.25, 0.5, 0.75])
+      for (const down of [0, 0.25, 0.6]) {
+        await f.evaluate((e, [a, b]) => Object.assign((e as HTMLElement).style, { boxSizing: 'border-box', height: `${a}px`, marginTop: `${12 + b}px` }), [tall + more, down])
+        for (const x of await rules(page, of)) for (const c of x.corners) if (!(Math.abs(c - x.rule) <= 0.4)) bad.push(`${step} ${when} ${tall + more} +${down} ${x.side}: ${x.rule.toFixed(2)} beside ${c.toFixed(2)}`)
+      }
   }
   expect(bad).toEqual([])
 })
