@@ -744,9 +744,13 @@ for (const [width, height] of [[360, 640], [375, 667], [360, 568]] as const)
         expect(g.next.top, 'below the top').toBeGreaterThanOrEqual(0)
         expect(g.next.bottom, 'above the tab bar').toBeLessThanOrEqual(g.nav.top)
         expect(g.own, 'nothing over the card').toBe(true)
-        expect(g.fit).toBeGreaterThanOrEqual(0.6)
+        // The least the sky is drawn at. In the rain on the smallest one it gives up a little more than anywhere else since
+        // the next prayer's line says the current prayer too and has a second row at 360 px (add-on 0072-add271 §4).
+        expect(g.fit).toBeGreaterThanOrEqual(rain && height === 568 ? 0.55 : 0.6)
         expect(g.fit).toBeLessThanOrEqual(1)
         if (rain) {
+          // the hadith in the app's own Naskh (CLAUDE.md §8), not in the system's: it named a face the app does not have
+          expect(await page.locator('.sky-rain-text').evaluate((e) => getComputedStyle(e).fontFamily)).toMatch(/^"Amiri Arabic"/)
           const rb = (await page.locator('[data-testid=sky-rain-line]').boundingBox())!
           expect(rb.y + rb.height).toBeLessThanOrEqual(g.next.top + 0.5)
         }
