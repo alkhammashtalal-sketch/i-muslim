@@ -15,6 +15,7 @@ class FakeEl {
   parentElement: FakeEl | null = null
   classList: { contains: (c: string) => boolean }
   position = 'static'
+  paddingBottom = '0px'
   scrolled = 0
   offsetHeight = 667
   styles = new Map<string, string>()
@@ -49,7 +50,7 @@ const target = () => {
 
 let watch: (win: Window) => () => void
 beforeAll(async () => {
-  Object.assign(globalThis, { HTMLElement: FakeEl, HTMLInputElement: FakeInput, HTMLTextAreaElement: FakeArea, getComputedStyle: (e: FakeEl) => ({ position: e.position }) })
+  Object.assign(globalThis, { HTMLElement: FakeEl, HTMLInputElement: FakeInput, HTMLTextAreaElement: FakeArea, getComputedStyle: (e: FakeEl) => ({ position: e.position, paddingBottom: e.paddingBottom }) })
   watch = (await import('../../web/src/components/keyboard-viewport')).watchKeyboardViewport as never
 })
 
@@ -140,6 +141,29 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     expect(w.attrs.has('data-kb')).toBe(true)
     expect(w.column.styles.get('height')).toBe('340px')
     expect(w.win.scrollY).toBe(0)
+  })
+  it('the bar\u2019s room at the page\u2019s end goes while typing and comes back; the field shown again at the zoomed height', () => {
+    const w = world()
+    watch(w.win as never)
+    const scroll = new FakeEl(['scroll'])
+    scroll.parentElement = w.column
+    scroll.paddingBottom = '104px'
+    w.page.parentElement = scroll
+    const f = new FakeInput()
+    f.parentElement = w.page
+    w.doc.activeElement = f
+    w.vv.height = 363
+    w.vv.fire('resize')
+    expect(scroll.styles.get('padding-bottom')).toBe('12px')
+    expect(f.scrolled).toBe(1)
+    Object.assign(w.vv, { scale: 16 / 15, height: 363 / (16 / 15) })
+    w.vv.fire('resize')
+    expect(f.scrolled).toBe(2)
+    expect(f.styles.size).toBe(0)
+    Object.assign(w.vv, { scale: 1, height: 667 })
+    w.vv.fire('resize')
+    expect(scroll.styles.size).toBe(0)
+    expect(w.column.styles.size).toBe(0)
   })
   it('a two-finger zoom (1.3 and 2) on a focused field with no keyboard: the column stays whole', () => {
     for (const scale of [1.3, 2]) {

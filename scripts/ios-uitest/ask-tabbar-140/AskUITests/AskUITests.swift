@@ -99,6 +99,12 @@ final class AskUITests: XCTestCase {
         sleep(1)
         shot("typed")
         XCTAssertLessThanOrEqual(field.frame.maxY, kb.frame.minY + 0.5, "still above the keyboard after typing")
+        // the field whole over the keyboard's own bar too (the «Done» row, not in the keyboard's frame), and not covered by
+        // the page's sticky head (the reciters' search on the SE, fix-f4-kb-1221)
+        let bar = app.toolbars.firstMatch
+        let top = bar.exists ? min(bar.frame.minY, kb.frame.minY) : kb.frame.minY
+        XCTAssertLessThanOrEqual(field.frame.maxY, top + 0.5, "the field whole over the keyboard's bar (top \(top))")
+        XCTAssertTrue(field.isHittable, "the field not covered: \(field.frame)")
         // §8 «حتى لا يتكرر» 4: the status area with the keyboard up is the page's own, as at rest
         let typed = XCUIScreen.main.screenshot()
         let pt = statusPt(screen)
