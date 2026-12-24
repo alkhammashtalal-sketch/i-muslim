@@ -149,7 +149,8 @@ describe('the switch (VITE_ART_KIT)', () => {
     const names = Object.values(ART).map((a) => path.basename(a.file, '.webp'))
     const list = vite.match(/^const ART_KIT = \[([^\]]*)\]$/m)?.[1] ?? ''
     expect([...list.matchAll(/'assets\/([a-z]+)-\*\.webp'/g)].map((m) => m[1]).sort()).toEqual(names.sort())
-    expect(vite).toContain("...(env.VITE_ART_KIT === 'on' ? ART_KIT : [])]")
+    // added to the default build's list, which keeps no webp but the looks' (crash-talal1216.test.ts)
+    expect(vite).toContain("'looks/*.webp'].concat(env.VITE_ART_KIT === 'on' ? ART_KIT : [])")
   })
   it('the pieces are decoration: hidden from readers, no touch, gone in forced colours', () => {
     for (const f of ['Divider', 'Headpiece', 'TextFrame', 'Ring', 'Star']) {

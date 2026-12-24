@@ -262,7 +262,7 @@ export default defineConfig(({ mode }) => {
               // The ready looks' grounds (builder/Thumbs.tsx, Talal 16 Dec §1, about 110 KB): the previews hold offline too.
               // Only these, and the art kit's four with its switch on: every webp of the app would add megabytes to the
               // first visit.
-              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp', ...(env.VITE_ART_KIT === 'on' ? ART_KIT : [])],
+              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp'].concat(env.VITE_ART_KIT === 'on' ? ART_KIT : []),
               // The main chunk of 1.2 («سماء», the reader and the cards together) is 2.24 MB, over Workbox's 2 MiB default,
               // which fails the web build; it must stay precached, or the app would not open offline (add-on 0072-add148).
               maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
