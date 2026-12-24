@@ -15,20 +15,20 @@ export { IN_RING, UNBOXED } from './geometry'
 const load = import.meta.env.VITE_ART_KIT === 'on' ? () => import('./index') : null
 type Pieces = typeof import('./index')
 let pieces: Pieces | null = null
+let asked: Promise<Pieces | null> | null = null
 
-/** The pieces once their file has come, at once on every page after the first; null until then, and where it cannot. */
+/** The pieces' file, asked for once while the app is open, by the first page that shows one; null where it cannot come.
+ *  Once, for all of them: the build's loader waits for a file's style sheet the first time alone, so a second asking
+ *  would get the pieces before their style sheet, or without it where it was cut, and lay them among the words. */
+const read = () => (asked ??= load ? load().then((m) => (pieces = m), () => null) : Promise.resolve(null))
+
+/** The pieces, at once on every page after the first that has them; null until they come. */
 function usePieces(): Pieces | null {
   const [got, set] = useState(pieces)
   useEffect(() => {
-    if (got || !load) return
+    if (got) return
     let here = true
-    load().then(
-      (m) => {
-        pieces = m
-        if (here) set(m)
-      },
-      () => undefined,
-    )
+    void read().then((m) => here && m && set(m))
     return () => {
       here = false
     }
