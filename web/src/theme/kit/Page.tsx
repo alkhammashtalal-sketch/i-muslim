@@ -7,9 +7,11 @@
 //     scrolled (kit.css [data-scrolled]), and none passes under the clock or the title. No bar is drawn.
 //   - The scroller is a daily screen's own (.dt-screen), so the bar, the back gesture and the lessons' «to the top» stay as
 //     they are; the page ends above the floating bar where one shows.
+//   - `foot`: what stays at the foot of the screen whatever the page's length (all-pages-1224.md §4 1: the steps' previous
+//     and next, near the thumb): a row of its own under the scroller, clear of the home indicator, never over the words.
 //   - Every framed word and icon is centred by its ink with the app's own measure (ink-nudge.ts), read once the page is
 //     drawn (frames.ts, and the screen's own `frames`).
-import { useEffect, useRef, type ReactNode } from 'react'
+import { useCallback, useEffect, useRef, type HTMLAttributes, type ReactNode, type RefObject } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { useI18n } from '../../i18n'
 import { feel } from '../../v2/daily/adhkar/focus/haptics'
@@ -34,14 +36,36 @@ type Props = {
   className?: string
   /** More frames centred by their ink: the screen's own constant, the same object at every render. */
   frames?: Record<string, InkAxes>
+  foot?: ReactNode
+  /** Held at the scroller's top edge while the page is scrolled past where it stands in the page (a table's heads): the
+   *  words pass under it unseen (kit.css [data-pinned]), so it needs no ground of its own. */
+  pinned?: ReactNode
+  /** The page's root and its scroller, for a screen with moves of its own (a swipe), and that scroller's handlers. */
+  pageRef?: RefObject<HTMLDivElement | null>
+  stageRef?: RefObject<HTMLElement | null>
+  stage?: HTMLAttributes<HTMLDivElement>
   children: ReactNode
 }
 
-export function InkPage({ title, titleLang, testId, end, onBack = goBack, className, frames, children }: Props) {
+export function InkPage({ title, titleLang, testId, end, onBack = goBack, className, frames, foot, pinned, pageRef, stageRef, stage, children }: Props) {
   const { lang } = useI18n()
   const variant = useInkVariant()
   const page = useRef<HTMLDivElement>(null)
   const scroller = useRef<HTMLDivElement>(null)
+  const setPage = useCallback(
+    (el: HTMLDivElement | null) => {
+      page.current = el
+      if (pageRef) pageRef.current = el
+    },
+    [pageRef],
+  )
+  const setScroller = useCallback(
+    (el: HTMLDivElement | null) => {
+      scroller.current = el
+      if (stageRef) stageRef.current = el
+    },
+    [stageRef],
+  )
   useEffect(() => {
     const el = page.current
     if (!el) return
@@ -67,7 +91,7 @@ export function InkPage({ title, titleLang, testId, end, onBack = goBack, classN
     return () => el.removeEventListener('scroll', look)
   }, [])
   return (
-    <div ref={page} className={`ik-page${className ? ` ${className}` : ''}`} data-light={variant} data-testid={testId} onClick={(e) => e.target instanceof Element && e.target.closest(TAP) && feel('tap')}>
+    <div ref={setPage} className={`ik-page${className ? ` ${className}` : ''}`} data-light={variant} data-testid={testId} onClick={(e) => e.target instanceof Element && e.target.closest(TAP) && feel('tap')}>
       <header className="ik-head" data-testid="ik-head">
         <button type="button" className="ik-ib ik-back" onClick={onBack} aria-label={TODAY[lang].back} data-testid="ik-back">
           <IconChevronBack size={22} />
@@ -77,11 +101,15 @@ export function InkPage({ title, titleLang, testId, end, onBack = goBack, classN
         </h1>
         <div className="ik-end">{end}</div>
       </header>
-      <div ref={scroller} className="dt-screen ik-scroll">
-        <main id="main" className="ik-main">
-          {children}
-        </main>
+      <div className="ik-body">
+        <div {...stage} ref={setScroller} className="dt-screen ik-scroll" data-pinned={pinned ? '' : undefined} data-foot={foot ? '' : undefined}>
+          <main id="main" className="ik-main">
+            {children}
+          </main>
+        </div>
+        {pinned && <div className="ik-pinned">{pinned}</div>}
       </div>
+      {foot && <footer className="ik-foot">{foot}</footer>}
     </div>
   )
 }

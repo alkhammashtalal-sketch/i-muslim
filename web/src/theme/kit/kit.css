@@ -65,6 +65,13 @@
 [dir='ltr'] .ik-back svg {
   transform: scaleX(-1);
 }
+.ik-body {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
 .ik-scroll {
   position: relative;
   min-height: 0;
@@ -75,6 +82,29 @@
   -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20px);
   mask-image: linear-gradient(to bottom, transparent 0, #000 20px);
 }
+/* and at the foot's edge, where the page has one */
+.ik-scroll[data-foot] {
+  -webkit-mask-image: linear-gradient(to bottom, #000 calc(100% - 20px), transparent);
+  mask-image: linear-gradient(to bottom, #000 calc(100% - 20px), transparent);
+}
+.ik-scroll[data-foot][data-scrolled] {
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 20px, #000 calc(100% - 20px), transparent);
+  mask-image: linear-gradient(to bottom, transparent 0, #000 20px, #000 calc(100% - 20px), transparent);
+}
+/* what is held at the scroller's top: the words are gone under it and whole a little below it */
+.ik-pinned {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 2rem;
+}
+.ik-scroll[data-scrolled][data-pinned] {
+  scroll-padding-top: calc(2rem + 16px);
+  -webkit-mask-image: linear-gradient(to bottom, transparent 2rem, #000 calc(2rem + 14px));
+  mask-image: linear-gradient(to bottom, transparent 2rem, #000 calc(2rem + 14px));
+}
 .ik-main {
   display: flex;
   flex-direction: column;
@@ -83,6 +113,13 @@
 /* where the app's floating bar shows, the page ends above it (as every page under the bar, v2-shell.css) */
 .has-v2-nav .ik-main {
   padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));
+}
+/* the foot: the page's own controls, held at the bottom; the words end at its hairline-free edge */
+.ik-foot {
+  position: relative;
+  z-index: 2;
+  flex: none;
+  padding: 10px var(--ik-side) calc(14px + env(safe-area-inset-bottom));
 }
 @media (max-width: 340px) {
   .ik-page {
@@ -181,6 +218,7 @@
   color: var(--gold-dark);
 }
 .ik-h-n {
+  margin-inline-start: -4px;
   font-weight: 400;
   color: var(--muted);
 }

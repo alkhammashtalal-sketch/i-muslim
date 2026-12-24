@@ -3,7 +3,7 @@
 // the search box. Drawn with the root's own names (tokens-ink.css), so the day and the night follow; every one is 44
 // points to a finger, 8 apart or more, reads both ways, grows with the phone's text and stays drawn in forced colours
 // (kit.css). None holds a word of its own: the words are the screen's.
-import type { ButtonHTMLAttributes, CSSProperties, InputHTMLAttributes, ReactNode } from 'react'
+import type { ButtonHTMLAttributes, CSSProperties, InputHTMLAttributes, ReactNode, Ref } from 'react'
 import { InkMark } from './art'
 import './kit.css'
 
@@ -100,7 +100,7 @@ export function InkSegments<T extends string>({ label, choices, value, onChange,
   )
 }
 
-type Btn = ButtonHTMLAttributes<HTMLButtonElement> & { testId?: string }
+type Btn = ButtonHTMLAttributes<HTMLButtonElement> & { testId?: string; ref?: Ref<HTMLButtonElement> }
 /** A chip: a hairline round the words, the chosen one's line in the ink. */
 export const InkChip = ({ on = false, className, testId, children, ...p }: Btn & { on?: boolean }) => (
   <button type="button" aria-pressed={on} {...p} className={cls('ik-chip', className)} data-testid={testId}>
