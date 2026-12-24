@@ -5,7 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { createElement as h } from '../../web/node_modules/react'
 import { renderToStaticMarkup } from '../../web/node_modules/react-dom/server'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
@@ -79,5 +79,23 @@ describe('the recitations\u2019 sizes, after the first screen', () => {
     const now = dl.downloadsNow()
     await dl.readSizes()
     expect(dl.downloadsNow()).toBe(now)
+  })
+  it('a read that failed (the web, a connection that dropped): no question about «0», and asked for again when it is back', async () => {
+    let fail = true
+    vi.resetModules()
+    vi.doMock('../../web/src/config/recitation-sizes.json', () => {
+      if (fail) throw new Error('Failed to fetch dynamically imported module')
+      return { default: DATA }
+    })
+    const web = await import('../../web/src/quran/downloads')
+    await web.readSizes()
+    expect(web.sizesHere(54)).toBe(false)
+    fail = false
+    await web.readSizes()
+    expect(web.reciterBytes(54)).toBe(DATA['54'].reduce((a, b) => a + b, 0))
+    vi.doUnmock('../../web/src/config/recitation-sizes.json')
+    // the hook asks on «online», and the question opens on a known size alone
+    expect(read('web/src/quran/downloads.ts')).toMatch(/window\.addEventListener\('online', read\)\n\s+return \(\) => window\.removeEventListener\('online', read\)/)
+    expect(read('web/src/v2/reading/Downloads.tsx')).toMatch(/const known = sizesHere\(reciter\.read\)\n\s+setNoSizes\(!known\)\n\s+if \(known\) setConfirm\(/)
   })
 })
