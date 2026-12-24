@@ -100,9 +100,17 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
   it('nothing on the /api/ask path of the Worker changes (client only)', () => {
     // the one file outside the ask path that may change: the interface strings the Worker translates for the world
     // languages (the looks removed and renamed by Talal's word of 16 December, talal-1216-review.md §3)
-    const ALLOWED = ['worker/src/config/anylang-ui-source.json']
+    // and the QF_PAGES switch of 13 Dec (/api/qf/* alone, next's; qf-pages-next.test.ts), held to its own lines below
+    const ALLOWED = ['worker/src/config/anylang-ui-source.json', 'worker/src/index.ts', 'worker/src/qf-extras.ts']
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
     expect(changed.filter((f) => !ALLOWED.includes(f))).toEqual([])
+    const lines = (f: string) => execFileSync('git', ['diff', '-U0', BASE, '--', f], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+])/.test(l))
+    expect(lines('worker/src/index.ts')).toEqual([
+      "+  /** 'off': the QCF pages alone off (QUEUE F1; src/qf-extras.ts), the reciters and their sync as they are. Unset: as before. */",
+      '+  QF_PAGES?: string',
+    ])
+    for (const l of lines('worker/src/qf-extras.ts')) expect(l).toMatch(/^[-+]\/\/|pagesOff\(env\)|const pagesOff|\/\/ QF_PAGES|^-  if \(p === '\/api\/qf\/extras'\)/)
+    expect(read('worker/src/ask.ts')).not.toMatch(/qf-extras|QF_PAGES/)
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: the answer, the referral, the disputed matter, the apology and the ayah's recitation render as on ramadan-148`, () => {
