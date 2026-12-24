@@ -347,7 +347,7 @@ describe.runIf(canSwift)('§4 the answers, by the app’s Swift', () => {
   beforeAll(() => {
     fs.mkdirSync(path.join(dir, 'main'))
     fs.copyFileSync(path.join(__dirname, 'swift/siri-answers-main.swift'), path.join(dir, 'main/main.swift'))
-    execFileSync('xcrun', ['swiftc', '-o', bin, path.join(IOS, 'App/SiriAnswers.swift'), path.join(dir, 'main/main.swift')], { stdio: 'pipe' })
+    execFileSync('xcrun', ['swiftc', '-o', bin, path.join(IOS, 'App/SiriAnswers.swift'), path.join(IOS, 'Shared/PrayerPlan.swift'), path.join(dir, 'main/main.swift')], { stdio: 'pipe' })
   }, 120_000)
 
   it('«متى الصلاة القادمة؟»: the next of the five, its time as the app wrote it, and how long until it', () => {

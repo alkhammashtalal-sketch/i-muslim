@@ -362,6 +362,39 @@ describe('the words in every language', () => {
     expect(S.minutesText(45, 'ar')).toBe('٤٥ دقيقة')
     expect(S.minutesText(60, 'en')).toBe('1 hour')
   })
+  // DELIVERY-1.4 1.24 (U4): ICU has no time units for Central Kurdish («٤٥ min», «١ h») and not all of Pashto's («۲ h»)
+  const MINUTES = [1, 5, 15, 30, 45, 60, 90, 120, 180]
+  const foreign = (s: string) => /(^|[^\p{L}])(h|hrs?|mins?|hours?|minutes?)([^\p{L}]|$)/u.test(s)
+  it('«{d}» in each of the 32 languages: the language’s own words and digits, never «h» or «min»', async () => {
+    const { langEntry } = await import('../../shared/langs')
+    const { DIGITS } = await import('../../web/src/i18n/digits')
+    for (const l of langs) for (const m of MINUTES) {
+      const s = S.minutesText(m, l)
+      const at = `${l} ${m}: ${s}`
+      expect(s.replace(/[\p{Nd}\s]/gu, '').length, at).toBeGreaterThan(0)
+      // «minute» and «minutes» are French words too
+      if (l !== 'en' && !(l === 'fr' && /\d minutes?$/.test(s))) expect(foreign(s), at).toBe(false)
+      if (langEntry(l)!.dir === 'rtl') expect(s, at).not.toMatch(/[A-Za-z]/)
+      for (const d of s.match(/\p{Nd}/gu) ?? []) expect(DIGITS[langEntry(l)!.numbering as keyof typeof DIGITS] ?? DIGITS.latn, at).toContain(d)
+    }
+    expect(S.minutesText(45, 'ku')).toBe('٤٥ خولەک')
+    expect(S.minutesText(60, 'ku')).toBe('١ کاتژمێر')
+    expect(S.minutesText(120, 'ps')).toBe('۲ ساعته')
+  })
+  it('an engine without the language’s units (it answers in English, or in another language): the app’s own words', async () => {
+    const { TODAY } = await import('../../web/src/v2/daily/strings-today')
+    const { plural } = await import('../../web/src/v2/daily/format')
+    const real = Intl.NumberFormat
+    try {
+      for (const tag of ['en', 'ar-IQ']) {
+        Intl.NumberFormat = function (loc: string, o?: Intl.NumberFormatOptions) { return new real(o?.style === 'unit' ? tag : loc, o) } as unknown as typeof Intl.NumberFormat
+        for (const l of langs) for (const m of MINUTES) {
+          if (l === 'en' || l === tag.slice(0, 2)) continue
+          expect(S.minutesText(m, l), `${tag} for ${l} ${m}`).toBe(m % 60 ? plural(TODAY[l].minutes, m, l) : plural(TODAY[l].hours, m / 60, l))
+        }
+      }
+    } finally { Intl.NumberFormat = real }
+  })
 })
 
 // ————————————————————————— the server's offset on a closed night, and the alarm stopped (coordinator 10 Dec, risks 1–2)

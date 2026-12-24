@@ -5,7 +5,7 @@ import Foundation
 // Group (widgets.json, web/src/native/widget-data.ts; WidgetData.swift is the whole contract). Only the few fields
 // read here are decoded, so a field added to the widgets' data never breaks an answer. Every word comes from that data,
 // in the app's language: the names of the prayers, their times as the app writes them («٣:٢٥ م»), «الصلاة القادمة»,
-// «بعد {t}» and «اسم الله لليوم». The countdown alone is the system's (DateComponentsFormatter) in the app's language
+// «بعد {t}» and «اسم الله لليوم». The countdown alone is the system's (SpokenTime, PrayerPlan.swift) in the app's language
 // and digits. No ayah or hadith is ever in an answer: Siri reads its answer aloud (CLAUDE.md §11).
 // Pure Foundation, so worker/test/shortcuts-siri-0072.test.ts compiles and runs it on the Mac.
 
@@ -49,7 +49,7 @@ enum SiriAnswers {
         let t = now.timeIntervalSince1970 * 1000
         guard let next = f.days.lazy.flatMap({ $0.times }).first(where: { $0.prayer && $0.at > t }) else { return f.labels.openApp }
         let digits = numbering(of: next.text)
-        let after = f.labels.after.replacingOccurrences(of: "{t}", with: countdown(ms: next.at - t, lang: f.lang, numbers: digits))
+        let after = f.labels.after.replacingOccurrences(of: "{t}", with: SpokenTime.afterWord(countdown(ms: next.at - t, lang: f.lang, numbers: digits), lang: f.lang))
         let s = separator(f.lang)
         return "\(f.labels.nextPrayer): \(next.name)\(s)\(next.text)\(s)\(after)"
     }
@@ -92,13 +92,6 @@ enum SiriAnswers {
     /// «ساعة و٢٠ دقيقة»: hours and minutes, the minutes rounded up (never «0 minutes»), in the app's language.
     static func countdown(ms: Double, lang: String, numbers: String) -> String {
         let minutes = max(1, Int((ms / 60_000).rounded(.up)))
-        let f = DateComponentsFormatter()
-        f.allowedUnits = minutes >= 60 ? [.hour, .minute] : [.minute]
-        f.unitsStyle = .full
-        f.zeroFormattingBehavior = .dropAll
-        var cal = Calendar(identifier: .gregorian)
-        cal.locale = Locale(identifier: "\(lang)@numbers=\(numbers)")
-        f.calendar = cal
-        return f.string(from: TimeInterval(minutes * 60)) ?? "\(minutes)"
+        return SpokenTime.words(minutes: minutes, lang: lang, numbers: numbers)
     }
 }

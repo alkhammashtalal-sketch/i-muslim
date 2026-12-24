@@ -535,9 +535,13 @@ export default function App() {
       setReportQuotes([q])
       setSheet('report')
     }
+    // Android's back button on an answer (native/android/back.ts ANSWER_BACK): cleared, as «سؤال جديد»
+    const answerBack = () => setTurns([])
+    window.addEventListener('muslim:answer-back', answerBack)
     window.addEventListener('muslim:ask-draft', ask)
     window.addEventListener('muslim:report', report)
     return () => {
+      window.removeEventListener('muslim:answer-back', answerBack)
       window.removeEventListener('muslim:ask-draft', ask)
       window.removeEventListener('muslim:report', report)
     }
@@ -712,7 +716,7 @@ export default function App() {
   return (
     <I18nContext.Provider value={i18n}>
       {/* While the welcome is up (a modal over everything), the page behind it takes no focus nor touch (0055 ب). */}
-      <div className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang) || journey}>
+      <div className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang) || journey} data-answer={turns.length > 0 || undefined}>
         <aside className="aside" aria-hidden="true">
           <p className="aside-name wordmark" lang="ar">
             مسلم
@@ -749,7 +753,7 @@ export default function App() {
             </button>
             <div className="v2-actions">
               {view === 'chat' && !inLibrary && !inVerify && turns.length > 0 && (
-                <button type="button" className="v2-icon-btn" onClick={() => setTurns([])} aria-label={t.newChat}>
+                <button type="button" className="v2-icon-btn" onClick={() => setTurns([])} aria-label={t.newChat} data-testid="new-chat">
                   <IconPen />
                 </button>
               )}
