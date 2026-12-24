@@ -196,7 +196,7 @@ const KIND = { robe: 0, sleeveR: 1, sleeveL: 2, cap: 3, skin: 4, armR: 5, armL: 
 
 /** The boards' own colours, read from the painted man (sRGB as they stand on the screen). */
 export const INK_LOOK = {
-  cloth: 0xfbf6ec, clothShade: 0xbdb2ab, clothFold: 0xd9cfc2, skin: 0xf0cfb0, skinShade: 0xc09070, hair: 0x4a3a30, ink: 0x514237, shadow: 0x4a3524, stone: 0xefe2cb, stoneShade: 0xb59f86,
+  cloth: 0xfbf6ec, clothShade: 0xbdb2ab, clothFold: 0xd3c9bd, skin: 0xf0cfb0, skinShade: 0xc09070, hair: 0x4a3a30, ink: 0x514237, shadow: 0x4a3524, stone: 0xefe2cb, stoneShade: 0xb59f86,
 }
 
 // ---- the material: washes and drawn lines ------------------------------------------------------------------------
@@ -291,7 +291,7 @@ void main() {
       f = max(f, smoothstep(-0.16, -0.13, d) * (1.0 - smoothstep(-0.13, -0.115, d)) * 0.6 * smoothstep(0.08, 0.28, h));
     }
     float crease = vA.w < 1.5 && kind < 8.5 ? clamp(vA.w, 0.0, 1.0) : 0.0;
-    float shade = clamp(dark * 0.78 + vO * 0.62 + rim * 0.2 + f * 0.16 + crease * 0.4 + (kind > 0.5 && kind < 1.5 ? 0.13 : 0.0) + smoothstep(0.4, 0.78, vO) * 0.3, 0.0, 1.0);
+    float shade = clamp(dark * 0.78 + vO * 0.62 + rim * 0.2 + f * 0.24 + crease * 0.4 + (kind > 0.5 && kind < 1.5 ? 0.13 : 0.0) + smoothstep(0.4, 0.78, vO) * 0.3, 0.0, 1.0);
     col = mix(uCloth, uFold, clamp(f * 0.85 + smoothstep(0.0, 0.5, shade) * 0.55, 0.0, 1.0));
     col = mix(col, uShade, smoothstep(0.18, 1.0, shade));
   } else if (kind > 7.5) {
@@ -321,7 +321,7 @@ void main() {
     if (uIhram > 0.5) h = max(h, vL.y - 0.066 + abs(vL.x) * 0.22 - max(-vL.z, 0.0) * 0.6);
     float hw = max(fwidth(h), 0.0006);
     float hair = smoothstep(-hw, hw, h);
-    col = mix(col, uHair * (1.0 + 0.45 * (1.0 - dark)) , hair * 0.94);
+    col = mix(col, uHair * (1.0 + 0.2 * (1.0 - dark)) , hair * 0.94);
   }
   #endif
   if (kind < 0.5) {
@@ -744,7 +744,7 @@ export function inkFigure(fig, opts = {}) {
       // seated to wash the feet, the cloth is gathered in between the arm and the shin; in the tawarruk, close round the shins
       W -= legs * (0.056 * seat * (1 - sstep(1, 1.6, q)) + 0.02 * seat + 0.05 * split * (1 - sstep(0.2, 0.9, q)))
       Fd = Fd * (1 - lerp(0.06, 0.2, shin) * flat * legs) * near
-      Bd = Bd * (1 - lerp(0.12, 0.36, shin) * flat * legs)
+      Bd = Bd * (1 - lerp(0.12, 0.36, shin) * flat * legs) * (1 - 0.42 * flat * (1 - sstep(0.05, 0.5, q)) * (1 - seat)) // its end lies on the shin
       // leaning forward, the cloth hangs a little from the chest and the belly
       Fd += 0.03 * sstep(0.35, 1, flat) * sstep(2, 2.2, q) * (1 - sstep(2.55, 2.85, q)) * (T.by < 0 ? 1 : 0)
       const k = 1 + br * (q > 2.5 ? 1 : 0.3)
@@ -847,7 +847,7 @@ export function inkFigure(fig, opts = {}) {
         const h = low * w ** 1.15, q = 3 - h / 0.5
         const m = sstep(-0.15, 1.15, (h - s.h0) / Math.max(0.02, s.h1 - s.h0))
         const slope = 0.062 + h * 2.05, armW = lerp(s.x0, s.x1, m) + 0.06
-        const under = sstep(-0.05, 0.3, h - s.h1)
+        const under = sstep(-0.05, 0.19, h - s.h1)
         const W = lerp(-Math.log(Math.exp(-46 * slope) + Math.exp(-46 * armW)) / 46, 0.196, under)
         const D = read(THOBE, q, sa > 0 ? 2 : 3) + 0.016 * sstep(0, 0.08, h)
         const wave = 1 + 0.03 * w * w * Math.sin(TAU * ((7 * k) / g.cols + 0.2)) + 0.02 * w * w * Math.sin(TAU * ((11 * k) / g.cols + 0.6))
@@ -939,7 +939,8 @@ export function inkFigure(fig, opts = {}) {
   function drawHand(n, h, bare) {
     const g = arms[n], { S, E, W, d, sTh } = h
     // the arm, bare from under the sleeve, bent round into the hand; under a whole sleeve its last part alone
-    small.start().add(S.x, S.y, S.z).add(E.x, E.y, E.z).add(W.x, W.y, W.z).add(W.x + d.x * 0.05, W.y + d.y * 0.05, W.z + d.z * 0.05)
+    const top = ihram ? S : shoulder[n].S // from where its sleeve comes, so it stays inside it
+    small.start().add(top.x, top.y, top.z).add(E.x, E.y, E.z).add(W.x, W.y, W.z).add(W.x + d.x * 0.05, W.y + d.y * 0.05, W.z + d.z * 0.05)
     tmpA.copy(W).sub(S).normalize()
     tmpB.copy(h.pole).cross(tmpA).normalize()
     const s1 = small.s[1], s2 = small.s[2], from = s1 * 0.42

@@ -29,10 +29,10 @@ const WUDU = (() => {
 /** The scenes: the painting and its camera; the figure's share of the picture's height standing (tall), his widest share of
  *  its width (wide), the nearest window (px of the painting), where he stands in it, and how near each step of the hands is. */
 export const SCENES = {
-  prayer: { cam: { ...COURT, C: cameraOf(SCENE.S, SCENE.DZ) }, tall: 0.345, wide: 0.5, least: 800, x: [0.43, 0.5], y: [0.775, 0.74], key: KEY_DIR, near: { raise: 1.12, chest: 1.12 } },
+  prayer: { cam: { ...COURT, C: cameraOf(SCENE.S, SCENE.DZ) }, tall: 0.345, wide: 0.5, least: 700, x: [0.43, 0.5], y: [0.775, 0.74], key: KEY_DIR, near: { raise: 1.12, chest: 1.12 } },
   hajj: { cam: { ...COURT, C: cameraOf(SCENE.S, SCENE.DZ) }, tall: 0.345, wide: 0.5, least: 800, x: [0.45, 0.5], y: [0.775, 0.74], key: KEY_DIR, near: { chest: 1.12 },
     over: { x: 776, y: 1264, w: 832, h: 232 } },
-  wudu: { cam: WUDU, tall: 0.345, wide: 0.5, least: 330, x: [0.48, 0.5], y: [0.78, 0.8], key: [0.62, 0.68, 0.38], lit: [0.55, 0.5, 0.67], inside: [62, 0, 814, 1168],
+  wudu: { cam: WUDU, tall: 0.345, wide: 0.5, least: 290, x: [0.48, 0.5], y: [0.78, 0.8], key: [0.62, 0.68, 0.38], lit: [0.55, 0.5, 0.67], inside: [62, 0, 814, 1168],
     near: { wash: 1.55, mouth: 1.6, face: 1.6, armR: 1.55, head: 1.6, ears: 1.6, heel: 1.25 } },
 }
 
