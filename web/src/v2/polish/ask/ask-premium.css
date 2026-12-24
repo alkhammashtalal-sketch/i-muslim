@@ -111,6 +111,11 @@
   align-items: center;
   gap: 10px;
   margin: 0 40px;
+  transition: opacity var(--motion-base) var(--ease-enter);
+}
+/* reached by the box (AskPremium.tsx: the keyboard up): gone whole, never a half star at the box's edge */
+.ak-orn.is-under {
+  opacity: 0;
 }
 .ak-orn i {
   flex: 1;

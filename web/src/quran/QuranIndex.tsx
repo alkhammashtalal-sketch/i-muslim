@@ -1,4 +1,4 @@
-import { useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { SuraSummary } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { getSuras } from './api'
@@ -20,6 +20,7 @@ import './quran-ink.css'
 import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
 import { toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
+import { fitIndex } from './index-fit'
 import { QURAN_INK } from '../v2/ink-frames-rules8'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
@@ -94,6 +95,9 @@ export function QuranIndex() {
   // Suras or juz and quarters (reply 0032 C-1); the choice lasts for the visit.
   const [by, setBy] = useState<'suras' | 'juz'>(() => (sessionStorage.getItem('muslim.index.by') === 'juz' ? 'juz' : 'suras'))
   const last = loadPrefs().last
+  // at a large text: the search's hint whole in its field, the premium tiles' words whole (index-fit.ts)
+  const root = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => (root.current ? fitIndex(root.current) : undefined), [by, lang, P])
 
   useEffect(() => {
     let alive = true
@@ -122,7 +126,7 @@ export function QuranIndex() {
   const badLink = /^\/quran\/\d/.test(location.pathname)
 
   return (
-    <div className="reader-index">
+    <div className="reader-index" ref={root}>
       {!P && <LibraryTabs current="quran" />}
       {badLink && (
         <p className="card-body" role="status">

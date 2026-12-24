@@ -10,7 +10,7 @@
 //   2 «استمع لنموذج: الفاتحة»: his own recitation of al-Fatiha (sample.ts), stopped when the page is left;
 //   4 in each row «منزّلة N» in green when he has suras on the device, and ▷ for his al-Fatiha.
 // The look is all under one root class, .rcp (reciters-premium.css), so a sibling style can sit beside it later.
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { downloadedSuras, useDownloads } from '../../../quran/downloads'
 import { DOWNLOADS } from '../../../quran/download-strings'
@@ -25,6 +25,7 @@ import { RIWAYA } from '../../reading/meta'
 import { ReciterAvatar } from '../../reading/ReciterAvatar'
 import { toggleFavReciter, useReading } from '../../reading/store'
 import { Chips, useReadingStrings } from '../../reading/ui'
+import { wholeWords } from '../../longest-word'
 import { PremiumPage } from '../empty/PremiumPage'
 import { IcCheck, RCP_FRAMES, RCP_WHOLE, takeMushafFocus } from './parts'
 import { canSample, prepareSample, sampleHere, stopSample, toggleSample, useSample } from './sample'
@@ -83,6 +84,9 @@ export default function RecitersPremium() {
   const wholes = others.filter(isWhole)
 
   const chosenName = reciterLabel(chosen, lang)
+  // his name's words whole on a small screen at the phone's largest text («Abdulrahman», longest-word.ts)
+  const nameRef = useRef<HTMLHeadingElement>(null)
+  useLayoutEffect(() => (nameRef.current ? wholeWords(nameRef.current) : undefined), [chosenName])
   const playing = (x: Reciter) => !!sample && sample.read === x.read && sample.status !== 'failed'
   // with no connection, only a downloaded al-Fatiha plays
   const sampleOff = (x: Reciter) => !canSample(x) || (!online && !sampleHere(x))
@@ -162,7 +166,7 @@ export default function RecitersPremium() {
           <div className="rcp-cur-bg" aria-hidden="true" />
           <ReciterAvatar reciter={chosen} large />
           <p className="rcp-cur-k">{P.now}</p>
-          <h2 className="rcp-cur-n" id="rcp-cur-name">
+          <h2 className="rcp-cur-n" id="rcp-cur-name" ref={nameRef}>
             {chosenName}
           </h2>
           {RIWAYA[chosen.read] && (

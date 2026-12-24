@@ -376,6 +376,10 @@ export default function App() {
     import.meta.env.VITE_POLISH_LIBRARY === 'on' &&
     inLibrary &&
     ((route.view === 'quran' && !route.sura && !route.page && !route.mushafPage) || (route.view === 'books' && !route.book))
+  // «القرّاء» and «التنزيلات» in the premium design (B22; VITE_POLISH_RECITERS=on only): the painted header with the back
+  // button alone at the top, to the screen's edges, as their board has it (final-v2-reciters.png), so no app bar over it
+  // and no margin round it
+  const premiumReciters = import.meta.env.VITE_POLISH_RECITERS === 'on' && view === 'chat' && route.view === 'quran' && (route.page === 'reciters' || route.page === 'downloads')
   const inHadith = view === 'chat' && route.view === 'hadith'
   // The language picker (reply 0033 §أ1): a full screen with its own back button and title, like the daily screens.
   const inLang = view === 'chat' && route.view === 'lang'
@@ -736,7 +740,7 @@ export default function App() {
           {/* The sky behind the header (V2): tall on the home page, short elsewhere; the reading's own ground. */}
           {inReading ? <div id="reading-ground" style={{ position: 'absolute', inset: 0, zIndex: 0, pointerEvents: 'none' }} aria-hidden="true" /> : <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />}
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
-          {!inReading && !inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !premiumAsk && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
+          {!inReading && !inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !premiumReciters && !premiumAsk && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>
@@ -828,6 +832,11 @@ export default function App() {
           ) : premiumLibrary && LibraryPremium ? (
             <Suspense fallback={null}>
               <LibraryPremium tab={route.view === 'books' ? 'books' : 'quran'} entry={route.view === 'books' ? route.entry : undefined} />
+            </Suspense>
+          ) : premiumReciters ? (
+            <Suspense fallback={null}>
+              {/* the two pages ask and report nothing: those are a sura's */}
+              <Quran onAsk={() => undefined} onReport={() => undefined} />
             </Suspense>
           ) : inLibrary ? (
             <main id="main" className={`scroll reader${inReading ? ' is-reading' : ''}`}>
