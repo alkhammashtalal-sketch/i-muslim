@@ -44,7 +44,7 @@ function meaningOf(lang: string, sura: number, aya: number): M | null {
 const CORS = { 'access-control-allow-origin': '*' }
 
 async function readerApi(page: Page, lang: string) {
-  await page.route(/\/api\//, (r) => r.fulfill({ status: 404, json: {}, headers: CORS }))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: {}, headers: CORS }))
   await page.route(/\/api\/suras$/, (r) =>
     r.fulfill({ headers: CORS, json: [1, 2].map((n) => ({ n, name: rows.find((x) => x.sura === n)!.sura_name, ayat: rows.filter((x) => x.sura === n).length, page: rows.find((x) => x.sura === n)!.page })) }),
   )

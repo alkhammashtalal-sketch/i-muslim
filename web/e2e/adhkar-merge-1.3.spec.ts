@@ -25,7 +25,7 @@ const shot = async (page: Page, name: string) => {
 }
 const SITS = (data as unknown as { situations: { id: string; name: Record<string, string> }[] }).situations
 // No request leaves the page: the adhkar and the hadiths come from the build's offline copy.
-const offline = (page: Page) => Promise.all([page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort()), page.route('**/api/**', (r) => r.abort())])
+const offline = (page: Page) => Promise.all([page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort()), page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())])
 
 for (const lang of ['ar', 'en', 'fr'] as const) {
   test(`${lang}: one adhkar page, «${MAWAQIF[lang].grid}» a tab of it; a situation opens whole and back returns to the tab`, async ({ page }) => {
@@ -104,6 +104,18 @@ async function asIosApp(page: Page) {
         schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
         checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
       },
+      // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): the whole set in one apply, never the
+      // plugin's schedule. Refused as AlertPlan.swift's `wanted` refuses: no whole, non-negative id or no numeric extra.at.
+      AlertPlan: {
+        apply: (o) => {
+          const ns = (o as { notifications: { id?: unknown; extra?: { at?: unknown } }[] }).notifications
+          const ok = ns.filter((n) => Number.isInteger(n.id) && (n.id as number) >= 0 && Number.isFinite(n.extra?.at))
+          if (ok.length !== ns.length) throw new Error(`AlertPlan would refuse ${ns.length - ok.length}`)
+          return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }
+        },
+        log: () => ({ text: '', count: 0 }),
+        late: () => ({ count: 0, maxSec: 0 }),
+      },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
     const w = window as unknown as Record<string, unknown>
@@ -119,7 +131,7 @@ async function asIosApp(page: Page) {
   })
 }
 const calls = (page: Page) => page.evaluate(() => (window as unknown as { __calls: Call[] }).__calls)
-const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').pop()?.options.notifications ?? []
+const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').pop()?.options.notifications ?? []
 
 test('settings: the calendar’s seasons off by default, on from one tap, a season off by its own switch', async ({ page }) => {
   await asIosApp(page)

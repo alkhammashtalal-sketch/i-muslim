@@ -31,7 +31,7 @@ async function asIosApp(page: Page, lang = 'ar') {
   await page.clock.install({ time: DAY })
   // Nothing leaves the page: the hadiths come from the app's own copy (dist/offline), as on a phone with no network.
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await page.addInitScript(() => {
     localStorage.setItem('muslim.welcome.v1', '1')
     localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'city', name: 'الرياض' }))
@@ -48,6 +48,18 @@ async function asIosApp(page: Page, lang = 'ar') {
         cancel: () => ({}),
         schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
         checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
+      },
+      // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): the whole set in one apply, never the
+      // plugin's schedule. Refused as AlertPlan.swift's `wanted` refuses: no whole, non-negative id or no numeric extra.at.
+      AlertPlan: {
+        apply: (o) => {
+          const ns = (o as { notifications: { id?: unknown; extra?: { at?: unknown } }[] }).notifications
+          const ok = ns.filter((n) => Number.isInteger(n.id) && (n.id as number) >= 0 && Number.isFinite(n.extra?.at))
+          if (ok.length !== ns.length) throw new Error(`AlertPlan would refuse ${ns.length - ok.length}`)
+          return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }
+        },
+        log: () => ({ text: '', count: 0 }),
+        late: () => ({ count: 0, maxSec: 0 }),
       },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
@@ -66,7 +78,7 @@ async function asIosApp(page: Page, lang = 'ar') {
 }
 
 const calls = (page: Page) => page.evaluate(() => (window as unknown as { __calls: Call[] }).__calls)
-const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').pop()?.options.notifications ?? []
+const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').pop()?.options.notifications ?? []
 
 async function openSettings(page: Page, lang: 'ar' | 'en') {
   // the settings from the page as it stands (the default look draws its own button, helpers/look.ts); the welcome page
