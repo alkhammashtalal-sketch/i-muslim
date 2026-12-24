@@ -135,13 +135,18 @@ export default defineConfig(({ mode }) => {
   const asked = env.VITE_WELCOME_DESIGN ?? process.env.VITE_WELCOME_DESIGN
   const welcomeDefault = /DEFAULT_DESIGN: WelcomeDesign = '(\w+)'/.exec(fs.readFileSync(path.resolve(here, 'src/v2/welcome/design.ts'), 'utf8'))?.[1]
   const welcomeDesign = asked === 'b5' || asked === 'flower' || asked === 'premium' ? asked : welcomeDefault
+  const UNDRAWN_ART = ['welcome-B5.webp', 'card-art-B4.webp']
   const welcomeArt: Plugin = {
     name: 'muslim-welcome-art',
     apply: 'build',
     closeBundle() {
       const art = path.resolve(outDir, 'art')
+      // Two pictures no build draws (the coordinator, 24 Dec, relay/w1/topics/final-review-1224.md أ5; 5,460,436 bytes): B5's
+      // painting, drawn by a b5 build alone (the share cards take it only behind the dev server's switch, v2/cards/draw.ts
+      // useB4), and card-art-B4.webp, the day card's old frame, which no code reads. Both stay in public/ and in git.
+      if (welcomeDesign !== 'b5') for (const f of UNDRAWN_ART) fs.rmSync(path.join(art, f), { force: true })
       // The flower build leaves out the garden's painting (welcome-premium.webp, 4.2 MB), drawn only by a premium build
-      // (design.ts, «خطوات القلب» step 5); welcome-B5.webp stays, the share cards' painting (v2/cards/draw.ts).
+      // (design.ts, «خطوات القلب» step 5).
       if (welcomeDesign === 'flower') {
         if (fs.existsSync(path.join(art, 'welcome-premium.webp'))) fs.rmSync(path.join(art, 'welcome-premium.webp'))
         return

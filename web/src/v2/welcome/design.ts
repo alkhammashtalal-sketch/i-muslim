@@ -17,7 +17,7 @@
 //      is 167.4 MB against its 160 MB limit (Android 152.2 against 143) while premium and B5 still ship; welcomeArt must
 //      leave welcome-premium.webp and welcome-B5.webp out of the flower build (about 7.5 MB) before the flip.
 // The flip (welcome-island-140, relay/w1/topics/welcome-island.md item 1): steps 1 and 5 done (welcomeArt leaves
-// welcome-premium.webp out of the flower build; welcome-B5.webp stays, the share cards' painting, v2/cards/draw.ts).
+// welcome-premium.webp out of the flower build, and since 24 Dec welcome-B5.webp out of every build but a b5 one).
 // Step 4: the lock spec names a flower build's references welcome-flower-* (Talal's of 13 December), so the default build
 // is checked against them; welcome-16promax and welcome-se stay the garden's, checked by a premium build. Steps 2 and 3
 // done too (the coordinator, 21 Dec): the two launch images drawn again came out byte for byte B8's prepared ones, and

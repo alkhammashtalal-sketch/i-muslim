@@ -51,8 +51,26 @@ describe('the flower arch\'s files only in a build that draws it (the apps\' fol
   it('a build of another design leaves out welcome-flower*.webp; the flower build keeps them and leaves out the garden\'s painting', () => {
     const vite = read('web/vite.config.ts')
     expect(vite).toMatch(/if \(welcomeDesign === 'flower'\) \{\n\s+if \(fs\.existsSync\(path\.join\(art, 'welcome-premium\.webp'\)\)\) fs\.rmSync\(path\.join\(art, 'welcome-premium\.webp'\)\)\n\s+return\n/)
-    // the share cards' painting stays in every build
-    expect(vite).not.toMatch(/rmSync\([^)]*welcome-B5/)
+    // B5's painting and the day card's old frame (24 Dec, final-review-1224 أ5): out of every build but a b5 one, kept in
+    // public/ and git. No code of a build reads them: card-art-B4 is named in comments alone, and the share cards take
+    // B5's painting only behind the dev server's switch.
+    expect(vite).toContain("const UNDRAWN_ART = ['welcome-B5.webp', 'card-art-B4.webp']")
+    expect(vite).toContain("if (welcomeDesign !== 'b5') for (const f of UNDRAWN_ART) fs.rmSync(path.join(art, f), { force: true })")
+    for (const f of ['welcome-B5.webp', 'card-art-B4.webp']) expect(fs.existsSync(path.join(ROOT, 'web/public/art', f)), f).toBe(true)
+    const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))
+    const named = (f: string) =>
+      walk(path.join(ROOT, 'web/src'))
+        .filter((p) => /\.(tsx?|css)$/.test(p))
+        .filter((p) => fs.readFileSync(p, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').split('\n').some((l) => !/^\s*\/\//.test(l) && l.includes(f)))
+        .map((p) => path.relative(ROOT, p))
+        .sort()
+    expect(named('card-art-B4')).toEqual([])
+    expect(named('welcome-B5.webp')).toEqual(['web/src/v2/cards/draw.ts', 'web/src/v2/welcome/design.ts'])
+    const draw = read('web/src/v2/cards/draw.ts')
+    expect(draw).toContain('export const CARDS_USE_B4_PARTS = false')
+    expect(draw).toContain('return !!import.meta.env.DEV && ')
+    expect(draw.match(/PAINTING_SRC/g)).toHaveLength(2)
+    expect(draw).toContain('useB4() ? loadImage(PAINTING_SRC) : Promise.resolve(null)')
     expect(vite).toMatch(/welcomeDefault = \/DEFAULT_DESIGN: WelcomeDesign = '\(\\w\+\)'\//)
     expect(vite).toContain('/^welcome-flower(-[a-z]+)?\\.webp$/')
     expect(vite).toContain('      welcomeArt,\n')

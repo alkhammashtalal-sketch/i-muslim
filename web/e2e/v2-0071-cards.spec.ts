@@ -43,8 +43,8 @@ async function open(page: Page, lang: string, width: number) {
   await expect(page.locator('.dc-hadith')).toBeVisible()
   await page.evaluate(async () => {
     await document.fonts.ready
-    // The paintings, so that a screenshot does not catch them on their way.
-    for (const u of ['/art/card-art-B4.webp', '/art/card-date-B4.webp']) {
+    // The painting, so that a screenshot does not catch it on its way (card-art-B4.webp is no longer drawn nor built in).
+    for (const u of ['/art/card-date-B4.webp']) {
       const i = new Image()
       i.src = u
       await i.decode().catch(() => undefined)
