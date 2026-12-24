@@ -21,6 +21,8 @@ import { NM_PATH, NM_PLAN, NM_STEPS, nmStepOfPath, nmStepPath, PLAN_DAYS, questi
 import { NEW_MUSLIM_QUESTIONS } from './flag'
 import { goToDay, markStep, nextDay, pausePlan, rate, restartPlan, resumePlan, skipDay, startPlan, useNm } from './store'
 import { NM } from './strings'
+import { ShareAsCard } from '../../v2/cards/ShareAsCard'
+import { makeStepDeck } from './share-step'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from './texts'
 import '../starter.css'
 import './new-muslim.css'
@@ -255,6 +257,7 @@ function StepPage({ step, lang }: { step: NmStep; lang: Lang }) {
           {step.texts.map((id) => (
             <TextCard key={id} id={id} lang={lang} tr={tr} />
           ))}
+          <ShareAsCard testId="nm-cards" make={() => makeStepDeck(step, lang)} />
         </section>
         {links.length > 0 && (
           <section className="dt-card dt-pad" aria-labelledby="nm-more-h">
