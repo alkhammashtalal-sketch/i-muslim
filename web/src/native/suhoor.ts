@@ -25,7 +25,7 @@ import { numberLocale } from '../i18n/digits'
 import { SUHOOR_TEXT } from './suhoor-strings'
 import type { Lang } from '../../../shared/api'
 import { langTag } from '../../../shared/langs'
-import { hijriOfDay, occasionOn, occasionOnDay, type OccasionConfig } from '../occasions/engine'
+import { hijriOfDay, occasionOn, type OccasionConfig } from '../occasions/engine'
 import { dayWord, NO_EIDS, type DayWord, type Eids } from '../occasions/eid-rule'
 import { monthNumber } from '../../../shared/hijri-months'
 
@@ -130,7 +130,7 @@ function ramadanFast(day: Ymd, w: DayWord, eids: Eids): { fast: boolean; doubt: 
 
 /** Why a civil day has a suhoor alarm, or null. `offset` the total Hijri offset (hijri.ts totalOffset). Ramadan by its
  *  Umm al-Qura date; Monday and Thursday by the weekday; the white days the 13th–15th; never a day «لا يُصام». */
-/** Ramadan's days are the occasions engine's (occasions-148, occasions/engine.ts occasionOnDay): the month by the date
+/** Ramadan's days are as the occasions engine's (occasions-148, occasions/engine.ts occasionOnDay): the month by the date
  *  after the offsets, while «ramadan» is on (the server's kill switch in `occasions`; none given: on), no more from the day of
  *  an Eid announced (`eids`), and to its thirtieth while none is (ramadanFast). Never a voluntary suhoor before a day that is an
  *  Eid or of Tashreeq, nor before one either may fall on (occasions/eid-rule.ts). */
