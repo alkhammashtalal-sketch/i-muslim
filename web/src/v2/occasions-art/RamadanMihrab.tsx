@@ -3,11 +3,13 @@
 // words and fatwa; nothing is computed or worded here:
 //   - the mihrab, a night in both lights of the page: the countdown and its two ends on the arc (before Ramadan the days
 //     left); two lanterns hang in it while the occasions engine shows Ramadan and «مظهر المناسبات» is on;
-//   - the day of the month and its fast's length, the Lock Screen's countdown (the iPhone), the Supreme Court's line;
+//   - the month's year, its day and its fast's length, the Lock Screen's countdown (the iPhone), the Supreme Court's line
+//     above the table;
 //   - «عند الإفطار»: the dhikr of the fast's end from the adhkar's own reviewed table (data/mawaqif.json «الصيام»,
 //     HadeethEnc 65511), in a double-ruled frame, with its grade, takhrij and link, and its meaning beside it;
-//   - the month's times, with the switch between suhoor and iftar and all the times; the fatwa on the end of suhoor.
-import { useEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
+//   - the month's times, each day with its name and Friday marked, with the switch between suhoor and iftar and all the
+//     times; the fatwa on the end of suhoor.
+import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { langMeta, useI18n } from '../../i18n'
 import { useDaySky } from '../daily/day-clock'
@@ -40,16 +42,22 @@ import './ramadan-mihrab.css'
 
 const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(d.y, d.m - 1, d.d, 12))
 
-/** The mihrab, 342 wide and 318 high as on the board: the home's own lobed arch (home/mihrab/geo.ts), so its line is one. */
+/** The mihrab, 342 wide as on the board, by the home's own lobed arch (home/mihrab/geo.ts), so its line is one. Its height
+ *  is the board's 318 at the phone's usual text size and grows with a larger one: its sides run longer, and what stands at
+ *  its foot (the arc, the two times, the hills) goes down with it, so no text ever comes over another. */
 const W = 342
 const H = 318
-const ARCH = new Arch(W / 2, 122, 166, 7, H - 0.8, 6, 4.8).cuspedD(false)
-const EDGE = edgeAt(ARCH)
+const archOf = (h: number) => new Arch(W / 2, 122, 166, 7, h - 0.8, 6, 4.8).cuspedD(false)
+const EDGE = edgeAt(archOf(H))
 /** The two lanterns, at the board's place on each side. */
 const LAMPS: Pairs = { inner: { art: SETS.ramadan.inner, x: [44, W - 44], top: [EDGE(44), EDGE(W - 44)], bottom: 152 }, outer: null }
 /** The arc between the countdown's two times (a quadratic, as the board's), its first end on the reading's start. */
 const ARC = { a: [286, 262], c: [171, 150], b: [56, 262] } as const
 const on = (t: number, i: 0 | 1) => (1 - t) ** 2 * ARC.a[i] + 2 * t * (1 - t) * ARC.c[i] + t * t * ARC.b[i]
+/** Where the texts begin, the arc's own height and the air about it: the height the texts need (`text` the countdown's
+ *  block, `ends` the two times', in the mihrab's units). */
+const TOP = 120
+const needed = (text: number, ends: number) => (ends > 0 ? TOP + text + 18 + 56 + 8 + ends + 9 : TOP + text + 60)
 const STARS = (() => {
   let seed = 7
   const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
@@ -79,21 +87,37 @@ function Mihrab({ v }: { v: RamadanView }) {
   const s = TODAY[lang]
   const art = useOccasionArt()
   const box = useRef<HTMLDivElement>(null)
-  // the board's units to the column's width; the texts keep the phone's own size
-  const [k, setK] = useState(1)
-  useEffect(() => {
-    const el = box.current
-    if (!el || typeof ResizeObserver !== 'function') return
-    const ro = new ResizeObserver(() => setK(Math.round((el.clientWidth / W) * 1000) / 1000 || 1))
-    ro.observe(el)
-    return () => ro.disconnect()
-  }, [])
+  const text = useRef<HTMLDivElement>(null)
+  const ends = useRef<HTMLDivElement>(null)
   const state = v.state!
   const c = state.phase === 'ramadan' ? v.countdown : null
   const span = c ? v.arc : null
+  // the board's units to the column's width (k), the height the texts ask for (h), and how far the arc goes down with it,
+  // its two ends always over the two times (ay); the texts keep the phone's size
+  const [{ k, h, ay }, setGeo] = useState({ k: 1, h: H, ay: 0 })
+  const hasSpan = !!span
+  useLayoutEffect(() => {
+    const el = box.current
+    if (!el) return
+    const lay = () => {
+      const k1 = Math.round((el.clientWidth / W) * 1000) / 1000 || 1
+      const under = (ends.current?.offsetHeight ?? 0) / k1
+      const h1 = Math.max(H, Math.ceil(needed((text.current?.offsetHeight ?? 0) / k1, under)))
+      const ay1 = Math.round(Math.min(h1 - H, h1 - 9 - under - 8 - ARC.a[1]))
+      setGeo((g) => (g.k === k1 && g.h === h1 && g.ay === ay1 ? g : { k: k1, h: h1, ay: ay1 }))
+    }
+    lay()
+    if (typeof ResizeObserver !== 'function') return
+    const ro = new ResizeObserver(lay)
+    for (const x of [el, text.current, ends.current]) if (x) ro.observe(x)
+    return () => ro.disconnect()
+  }, [hasSpan])
+  const arch = useMemo(() => archOf(h), [h])
+  const dy = h - H
   const t = span ? Math.min(0.985, Math.max(0.015, (v.now.getTime() - span.from.getTime()) / (span.to.getTime() - span.from.getTime()))) : 0
   const x = (u: number) => (rtl ? on(u, 0) : W - on(u, 0))
-  const line = (a: number, b: number) => 'M' + Array.from({ length: 41 }, (_, i) => a + ((b - a) * i) / 40).map((u) => `${x(u).toFixed(1)} ${on(u, 1).toFixed(1)}`).join(' L')
+  const y = (u: number) => on(u, 1) + ay
+  const line = (from: number, to: number) => 'M' + Array.from({ length: 41 }, (_, i) => from + ((to - from) * i) / 40).map((u) => `${x(u).toFixed(1)} ${y(u).toFixed(1)}`).join(' L')
   const fast = c?.kind === 'iftar'
   // the lead and the large line: the page's own words for where the month is
   const [lead, big] =
@@ -106,8 +130,8 @@ function Mihrab({ v }: { v: RamadanView }) {
           : [fill(R.yearTitle, { y: num(state.ramadan.year, lang) }), fill(R.untilRamadan, { d: daysText(state.daysLeft ?? 0, lang) })]
   const lamps = state.phase === 'ramadan' && art?.set === 'ramadan'
   return (
-    <div ref={box} className="rmh-arch" style={{ '--k': k } as CSSProperties} data-testid="ramadan-mihrab">
-      <svg className="rmh-svg" viewBox={`0 0 ${W} ${H}`} aria-hidden="true" focusable="false">
+    <div ref={box} className="rmh-arch" style={{ '--k': k, height: `${(h * k).toFixed(1)}px` } as CSSProperties} data-testid="ramadan-mihrab">
+      <svg className="rmh-svg" viewBox={`0 0 ${W} ${h}`} aria-hidden="true" focusable="false">
         <defs>
           <linearGradient id="rmh-n" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stopColor="#0c1838" />
@@ -115,32 +139,32 @@ function Mihrab({ v }: { v: RamadanView }) {
             <stop offset="1" stopColor="#33457e" />
           </linearGradient>
           <clipPath id="rmh-c">
-            <path d={`${ARCH}Z`} />
+            <path d={`${arch}Z`} />
           </clipPath>
         </defs>
-        <path d={`${ARCH}Z`} fill="url(#rmh-n)" />
+        <path d={`${arch}Z`} fill="url(#rmh-n)" />
         <g clipPath="url(#rmh-c)">
           {STARS.map(([sx, sy, r], i) => (
-            <circle key={i} cx={sx.toFixed(0)} cy={sy.toFixed(0)} r={r.toFixed(1)} fill="#fff" opacity=".7" />
+            <circle key={i} cx={sx.toFixed(0)} cy={(sy + (sy > 114 ? dy : 0)).toFixed(0)} r={r.toFixed(1)} fill="#fff" opacity=".7" />
           ))}
-          <path d={`M0 ${H} V292 Q40 276 80 288 T170 284 T260 288 T${W} 280 V${H}Z`} fill="#0f1d44" opacity=".75" />
+          <path transform={`translate(0 ${dy})`} d={`M0 ${H} V292 Q40 276 80 288 T170 284 T260 288 T${W} 280 V${H}Z`} fill="#0f1d44" opacity=".75" />
         </g>
         {span && (
           <g data-testid="ramadan-arc" data-t={t.toFixed(3)}>
             <path d={line(t, 1)} fill="none" stroke="#fff" strokeOpacity=".4" strokeWidth="1.4" strokeDasharray="1 5" strokeLinecap="round" />
             <path d={line(0, t)} fill="none" stroke="#f0cf86" strokeWidth="2" strokeLinecap="round" />
-            <circle cx={x(t).toFixed(1)} cy={on(t, 1).toFixed(1)} r="13" fill="#f0cf86" opacity=".25" />
-            <circle cx={x(t).toFixed(1)} cy={on(t, 1).toFixed(1)} r="6" fill="#ffe9b0" />
+            <circle cx={x(t).toFixed(1)} cy={y(t).toFixed(1)} r="13" fill="#f0cf86" opacity=".25" />
+            <circle cx={x(t).toFixed(1)} cy={y(t).toFixed(1)} r="6" fill="#ffe9b0" />
           </g>
         )}
-        <path d={`${ARCH}Z`} fill="none" stroke="#b8913f" strokeWidth="1.6" />
+        <path d={`${arch}Z`} fill="none" stroke="#b8913f" strokeWidth="1.6" />
       </svg>
       {lamps && (
         <div className="rmh-scene">
           <Hangings art={art} scene={box} scale={k} edge={EDGE} pairs={LAMPS} day="" night />
         </div>
       )}
-      <div className={`rmh-text${span ? '' : ' is-alone'}`} {...(c ? { 'data-testid': 'ramadan-countdown', 'data-kind': c.kind } : state.phase === 'ramadan' || state.phase === 'off' ? {} : { 'data-testid': 'ramadan-until' })}>
+      <div ref={text} className={`rmh-text${span ? '' : ' is-alone'}`} {...(c ? { 'data-testid': 'ramadan-countdown', 'data-kind': c.kind } : state.phase === 'ramadan' || state.phase === 'off' ? {} : { 'data-testid': 'ramadan-until' })}>
         {lead && <span className="rmh-lead">{lead}</span>}
         <b className="rmh-big">
           <Fitted>{big}</Fitted>
@@ -148,7 +172,7 @@ function Mihrab({ v }: { v: RamadanView }) {
         {!span && state.phase !== 'ramadan' && state.phase !== 'off' && <span className="rmh-lead">{fill(R.firstDay, { date: dateLong(state.ramadan.days[0], lang) })}</span>}
       </div>
       {span && (
-        <div className="rmh-ends">
+        <div ref={ends} className="rmh-ends">
           <p>
             <b>{fast ? s.prayers.fajr : s.prayers.maghrib}</b>
             {timeOf(span.from, lang, v.tz)}
@@ -233,6 +257,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
               <Mihrab v={v} />
               {state.phase === 'ramadan' && (
                 <>
+                  <p className="rmh-year">{fill(R.yearTitle, { y: num(state.ramadan.year, lang) })}</p>
                   {(v.countdown || !v.hasPlace) && (
                     <p className="rmh-day" data-testid="ramadan-day">
                       {fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })}
@@ -242,6 +267,10 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                   {v.countdown && <LockCountdown countdown={v.countdown} now={v.now} lang={lang} tz={v.tz} placeName={v.placeName} />}
                 </>
               )}
+              {/* the sighting decides, not the calendar: under the count, and above the table */}
+              <p className="dt-note rmh-court" data-testid="ramadan-court">
+                {s.courtLine}
+              </p>
             </section>
 
             <AtIftar />
@@ -296,10 +325,15 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                       <tbody>
                         {v.rows.map((r) => {
                           const today = r.day.y === v.today.y && r.day.m === v.today.m && r.day.d === v.today.d
+                          const friday = civilNoon(r.day).getUTCDay() === 5
                           return (
-                            <tr key={r.n} className={today ? 'is-today' : undefined} aria-current={today ? 'date' : undefined}>
+                            <tr key={r.n} className={`${today ? 'is-today' : ''}${friday ? ' is-friday' : ''}`.trim() || undefined} aria-current={today ? 'date' : undefined} data-n={r.n}>
                               <th scope="row">{num(r.n, lang)}</th>
-                              <td>{gregorianText(civilNoon(r.day), lang, { day: 'numeric', month: 'short' }, 'UTC')}</td>
+                              {/* the day's name over its date, as in the premium table; Friday's in its own colour */}
+                              <td className="rmh-dd">
+                                <b>{gregorianText(civilNoon(r.day), lang, { weekday: 'short' }, 'UTC')}</b>
+                                <i>{gregorianText(civilNoon(r.day), lang, { day: 'numeric', month: 'short' }, 'UTC')}</i>
+                              </td>
                               {cols.map((k) => (
                                 <td key={k} className={k === 'fajr' || k === 'maghrib' ? 'rm-strong' : undefined}>
                                   {t(r[k])}
@@ -316,7 +350,6 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                 </section>
               )
             )}
-            <p className="dt-note rmh-court">{s.courtLine}</p>
             <Fatwa11916 lang={lang} />
           </>
         )}

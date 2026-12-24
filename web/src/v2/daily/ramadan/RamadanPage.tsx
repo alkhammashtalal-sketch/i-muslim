@@ -20,6 +20,7 @@ import { loadPrayerChoices, prayerOptions, resolvePrayer } from '../store'
 import { TODAY } from '../strings-today'
 import { countdownAt, countdownSpan, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
 import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
+import { ramadanPageOf } from '../../occasions-art/ramadan-page'
 import { RAMADAN } from './strings-ramadan'
 import './ramadan.css'
 import { daysText, RAMADAN_PATH } from './days-text'
@@ -45,7 +46,8 @@ const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(
 const RamadanPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/RamadanPremium')) : null
 
 // islamic-art-1224.md: the page in its night mihrab (occasions-art/RamadanMihrab.tsx), in a build with VITE_OCC_LANTERNS=on
-// only; off, the literal null, as above. The same state, rows, words, countdown, dhikr and fatwa.
+// only; off, the literal null, as above. The same state, rows, words, countdown, dhikr and fatwa. Which of the two a
+// reader sees is ramadan-page.ts's one decision: the ornate style keeps the premium page.
 const RamadanMihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../occasions-art/RamadanMihrab')) : null
 
 /** What the premium page (polish/times/RamadanPremium.tsx) draws: this page's own state and rows. */
@@ -99,7 +101,7 @@ export function RamadanPage() {
       }}
     />
   )
-  if (import.meta.env.VITE_OCC_LANTERNS === 'on' && RamadanMihrab)
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on' && RamadanMihrab && ramadanPageOf({ premium: !!RamadanPremium, mihrab: true }) === 'mihrab')
     return (
       <Suspense fallback={null}>
         <RamadanMihrab

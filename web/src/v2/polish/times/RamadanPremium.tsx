@@ -7,7 +7,7 @@
 //   - the switch «السحور والإفطار / كل المواقيت»: by default the day, the date, the end of suhoor (Fajr), iftar
 //     (Maghrib, marked) and Isha; then the page's whole table with the fast's length;
 //   - the fasting adhkar and Ibn Baz's fatwa 11916, the page's own components, unchanged.
-import { useState } from 'react'
+import { lazy, Suspense, useState } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
 import { fill, gregorianText, num, timeOf } from '../../daily/format'
 import { daysText } from '../../daily/ramadan/days-text'
@@ -22,6 +22,9 @@ import { useTpInk } from './use-tp-ink'
 import night from './art/t_night.png'
 import '../../daily/ramadan/ramadan.css'
 import './times-premium.css'
+
+// islamic-art-1224.md: the page as it is, and the two lanterns alone, in a build with VITE_OCC_LANTERNS=on only
+const Lanterns = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../occasions-art/PremiumLanterns')) : null
 
 const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(d.y, d.m - 1, d.d, 12))
 
@@ -75,6 +78,11 @@ export default function RamadanPremium({ v }: { v: RamadanView }) {
                 )}
                 {state.phase !== 'ramadan' && <p className="tp-rfirst">{fill(R.firstDay, { date: dateLong(state.ramadan.days[0], lang) })}</p>}
               </div>
+              {import.meta.env.VITE_OCC_LANTERNS === 'on' && Lanterns && (
+                <Suspense fallback={null}>
+                  <Lanterns />
+                </Suspense>
+              )}
             </section>
             <p className="tp-court" data-testid="ramadan-court">
               {s.courtLine}

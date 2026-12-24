@@ -7,6 +7,7 @@
   --rmh-gold: #a9824a;
   --rmh-line: #a9824a;
   --rmh-hair: rgba(60, 45, 20, 0.16);
+  --rmh-friday: #1e5b8a;
   --rmh-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cpath d='M0-9 2.6-6.3 6.4-6.4 6.3-2.6 9 0 6.3 2.6 6.4 6.4 2.6 6.3 0 9-2.6 6.3-6.4 6.4-6.3 2.6-9 0-6.3-2.6-6.4-6.4-2.6-6.3Z' fill='%23a9824a'/%3E%3Ccircle r='2.4' fill='%23f4efe3'/%3E%3C/svg%3E");
   --text: var(--rmh-ink);
   --muted: #625847;
@@ -24,6 +25,7 @@
   --rmh-gold: #d9b56c;
   --rmh-line: #c9a562;
   --rmh-hair: rgba(255, 255, 255, 0.15);
+  --rmh-friday: #9cc8ee;
   --rmh-star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-10 -10 20 20'%3E%3Cpath d='M0-9 2.6-6.3 6.4-6.4 6.3-2.6 9 0 6.3 2.6 6.4 6.4 2.6 6.3 0 9-2.6 6.3-6.4 6.4-6.3 2.6-9 0-6.3-2.6-6.4-6.4-2.6-6.3Z' fill='%23d9b56c'/%3E%3Ccircle r='2.4' fill='%230f1c36'/%3E%3C/svg%3E");
   --muted: #b6bfd2;
   --gold-dark: #e2c27c;
@@ -58,15 +60,13 @@
   margin-inline: 0;
 }
 
-/* ---- the mihrab: drawn at 342 × 318 and scaled to the column; its texts at the phone's own size */
+/* ---- the mihrab: drawn 342 wide and scaled to the column, its height by its texts (RamadanMihrab.tsx needed); the texts
+ * at the phone's own size */
 .rmh-head {
   text-align: center;
 }
 .rmh-arch {
   position: relative;
-  height: 0;
-  /* 318 / 342 (aspect-ratio is not in Android 10's web view) */
-  padding-bottom: 92.983%;
   color: #f7f1e3;
 }
 .rmh-svg {
@@ -125,8 +125,10 @@
   display: flex;
   justify-content: space-between;
 }
+/* each under its end of the arc; at a larger text no wider than its half */
 .rmh-ends p {
-  min-width: 5.5rem;
+  min-width: 28%;
+  max-width: 49%;
   margin: 0;
   font-size: 0.8125rem;
   line-height: 1.45;
@@ -137,8 +139,15 @@
   font-weight: 600;
   color: #fff;
 }
-.rmh-day {
+.rmh-year {
   margin: 18px 0 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.rmh-day {
+  margin: 0;
   font-family: var(--font-text);
   font-weight: 700;
   font-size: 1.75rem;
@@ -304,6 +313,22 @@
 .rmh .rm-table td {
   padding: 10px 5px;
 }
+.rmh-dd b,
+.rmh-dd i {
+  display: block;
+  font-style: normal;
+  line-height: 1.4;
+}
+.rmh-dd b {
+  font-weight: 600;
+}
+.rmh-dd i {
+  color: var(--muted);
+}
+.rmh .rm-table tr.is-friday > th,
+.rmh .rm-table tr.is-friday .rmh-dd b {
+  color: var(--rmh-friday);
+}
 .rmh .rm-table tr.is-today > * {
   background: rgba(190, 150, 85, 0.24);
 }
@@ -311,7 +336,9 @@
   background: rgba(226, 194, 124, 0.2);
 }
 .rmh .rmh-court {
+  margin: 12px 0 0;
   text-align: center;
+  text-wrap: balance;
 }
 /* the fatwa on the page itself, no card */
 .rmh .dt-card {
