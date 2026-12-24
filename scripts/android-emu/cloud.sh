@@ -8,6 +8,7 @@
 #   audio   the adhan, «منبّه السحور» and the recitation with the app closed and the screen locked, after a restart, and with
 #           the exact-alarm grant withdrawn; on 17 again under the background audio hardening «enable» then «throw»
 #           (developer.android.com/about/versions/17/changes/bg-audio)
+#   restart the adhan and «منبّه السحور» after a restart of the phone alone (a part of audio), with what stood set
 #   tap     a tap on the adhan's own notification, on a day of Ramadan and on an ordinary day: the page it opens
 #   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 34, 35, 36, 37.0.
 # THE DATA: data/ is not in git (CLAUDE.md §7), so the app is built without the offline copy. No secret, no key of ours (a
@@ -177,6 +178,30 @@ heard() {
 }
 hard() { [ "${API%%.*}" -ge 37 ] || return 0; sh_ logcat -d | grep -i 'AudioHardening' > "$OUT/hardening-$1.txt"; local n; n=$(grep -c . "$OUT/hardening-$1.txt"); [ "$n" = 0 ] || { log "AudioHardening after $1: $n lines, $(grep -oE 'level: *[a-z]+' "$OUT/hardening-$1.txt" | sort | uniq -c | tr '\n' ' ')"; head -3 "$OUT/hardening-$1.txt" | cut -c1-240 >> "$RES"; }; verdict "$(grep -q 'level: *partial' "$OUT/hardening-$1.txt" && echo 1 || echo 0)" "$1: nothing held by the hardening"; }
 quiet_() { gone; sleep 2; }
+# The adhan and the suhoor alarm after a restart, the app not opened. The system tells an app of the restart
+# (BOOT_COMPLETED) when it gets to it, on a slow machine minutes after the boot, and a prayer whose time passed before that
+# word is dropped by design (AdhanAlarmPlugin.arm: never rung late). So the adhan is set well ahead, and when the word came
+# and what stood set before and after it are written: a silent adhan then says why.
+setnow() { grep -oE "$ID\.(adhan|suhoor)\.[A-Z_]+" "$OUT/$1" | sort | uniq -c | tr -s ' \n' ' '; }
+sounding() { # sounding <seconds>: waits that long at the most for a player of the app, and says how long it took
+  local f u; f=$(now); u=$(sh_ stat -c %u /data/data/$ID | tr -d '\r')
+  while [ $(($(now) - f)) -lt "$1" ]; do sh_ dumpsys audio | grep -qE "AudioPlaybackConfiguration.*u/pid:$u/.*state:started" && { log "sounding after $(($(now) - f)) s"; return; }; sleep 2; done
+  log "nothing sounding in $1 s"
+}
+restarted() {
+  local n b
+  log "== after a restart of the phone, the app not opened"
+  sh_ setprop persist.logd.size 16M
+  plan 41:0:600; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 720 > /dev/null; sleep 4; n=$(now)
+  sh_ dumpsys alarm > "$OUT/alarm-before.txt"; log "set before it: $(setnow alarm-before.txt)"
+  "$ADB" reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s"
+  while b=$(sh_ logcat -d -b events | grep am_proc_start | grep -m1 "$ID" | tr -d '\r'); [ -z "$b" ] && [ "$(now)" -lt $((n + 560)) ]; do sleep 5; done
+  log "the app first woken: ${b:-not in 560 s}"
+  sleep 8; sh_ dumpsys alarm > "$OUT/alarm-after.txt"; log "set $(($(now) - n)) s after: $(setnow alarm-after.txt)"
+  while [ "$(now)" -lt $((n + 594)) ]; do sleep 2; done; sounding 45; heard restart-adhan 'USAGE_[A-Z_]+'
+  sh_ logcat -d -b all > "$OUT/restart-log.txt"
+  gone; while [ "$(now)" -lt $((n + 716)) ]; do sleep 2; done; sounding 45; heard restart-suhoor USAGE_ALARM; hard restart; quiet_
+}
 adhan() { log "== the adhan, the app closed, the screen locked ($1)"; "$ADB" logcat -c; plan 40:0:70; asleep; sleep 75; heard "adhan-$1" 'USAGE_[A-Z_]+'; hard "adhan-$1"; quiet_; }
 suhoor() { log "== the suhoor alarm, the app closed, the screen locked ($1)"; "$ADB" logcat -c; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 90 > /dev/null; sleep 4; gone; asleep; sleep 95; heard "suhoor-$1" USAGE_ALARM; awake; pic "suhoor-$1"; hard "suhoor-$1"; quiet_; }
 recite() {
@@ -190,17 +215,19 @@ audio() {
   node "$HERE/page.mjs" seed || true
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
   adhan default; suhoor default; recite default
-  log "== after a restart of the phone, the app not opened"
-  plan 41:0:300; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 420 > /dev/null; sleep 4; local n; n=$(now)
-  "$ADB" reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s"
-  while [ "$(now)" -lt $((n + 303)) ]; do sleep 2; done; heard restart-adhan 'USAGE_[A-Z_]+'
-  gone; while [ "$(now)" -lt $((n + 426)) ]; do sleep 2; done; heard restart-suhoor USAGE_ALARM; hard restart; quiet_
+  restarted
   log "== the exact-alarm grant withdrawn: the prayer's notification with its sound"
   "$ADB" logcat -b events -c; plan 42:1:90; sh_ appops set $ID SCHEDULE_EXACT_ALARM deny; sleep 170; "$ADB" logcat -d -b events > "$OUT/events.txt"
   verdict "$(grep -q 'notification_enqueue.*,42,adhan-guard,' "$OUT/events.txt" && echo 0 || echo 1)" "the prayer's notification comes ($(grep 'notification_alert:.*|42|adhan-guard|' "$OUT/events.txt" | tail -1 | cut -c1-160))"
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow
   if [ "${API%%.*}" -ge 37 ]; then for m in enable throw; do log "#### hardening $m: $(sh_ cmd audio set-enable-hardening $m 2>&1 | tr -d '\r')"; adhan $m; suhoor $m; recite $m; done; fi
   crashes
+}
+
+restart() {
+  tone; phone && inst "$APK" || return 1
+  sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
+  restarted; crashes
 }
 
 # ---- a tap on the adhan's own notification (QUEUE 24 Dec 23:42 item 12)
@@ -237,7 +264,7 @@ back() {
   timeout 3000 node "$HERE/page.mjs" back || { [ $? = 124 ] && log "FAIL the back round: not done in 50 minutes, stopped after the line above"; BAD=1; }
 }
 
-case "${1:-}" in build | back | exact | audio | tap) ;; *) echo "cloud.sh build | back | exact | audio | tap" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | exact | audio | restart | tap) ;; *) echo "cloud.sh build | back | exact | audio | restart | tap" >&2; exit 2 ;; esac
 [ "$1" = build ] || { API=${API:?}; APK=${APK:?}; date > "$RES"; }
 "$1"; r=$?
 [ -n "$EPID" ] && { "$ADB" logcat -d > "$OUT/logcat.txt" 2>/dev/null; "$ADB" emu kill > /dev/null 2>&1; }
