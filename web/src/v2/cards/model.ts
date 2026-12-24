@@ -72,7 +72,7 @@ export type Block =
   | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string; at?: [number, number]; glyphs?: { family: string; text: string } }
   /** A quoted text (a hadith, a saying of the Salaf, a scholar's words, a tafsir, a fatwa): Arabic in the text face
    *  unless `lang` says otherwise; `by` is «قال فلان» or the grade with the takhrij; `source` the book or site. */
-  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean }
+  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean; /** the words to say of a dhikr (all-pages-1224 §3), in the large face with no isnad before them: a «قال:» inside them is the narrator's («أَوْ قَالَ:», HadeethEnc 3293), never an isnad's end the first card must reach */ said?: boolean }
   /** The app's own words (a lesson's «ماذا تفعل», the name's «أثره في قلبك», the answer's generated explanation): under
    *  their `title` on every card (the section's heading when it is the same, else a line of its own over the text), with
    *  `note` («شرح أعدّه التطبيق») where the screen shows one. */
@@ -304,7 +304,7 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   // (no cut before the matn), and a long matn may be cut inside its own «…» like any text (add-on 0072-add111 §1;
   // decision 81: Talal's rule over decision 75's «cut before «»).
   const hadith = block.kind === 'quote' && !!block.big
-  const lock = hadith ? isnadEnd(t) : 0
+  const lock = hadith && !block.said ? isnadEnd(t) : 0
   const inside = guarded(hadith ? openMatn(t) : t)
   const after = (cs: number[]) => cs.filter((c) => c > lock)
   // a cut between words (decisions 75 and 81): only where it reads, and never before the matn starts
@@ -527,7 +527,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
     // first card in «الهندسة» and «الورق»). Only a text no card holds whole is cut inside its matn, at its stops
     // (decision 75), the isnad on its first card (decision 81). The three last resorts never leave it out for that: they
     // cut it as well and say so (Measure `lastResort`, add-on 0072-add158 §2.3).
-    const matnAt = block.kind === 'ayah' ? 0 : block.kind === 'quote' && block.big ? isnadEnd(block.text) : -1
+    const matnAt = block.kind === 'ayah' ? 0 : block.kind === 'quote' && block.big ? (block.said ? 0 : isnadEnd(block.text)) : -1
     let whole: string[] | null = null
     if (sound && fits && matnAt >= 0) {
       const t = block.text
