@@ -107,8 +107,9 @@ for (const aya of [5, 255])
     await expect(box.locator('p.sacred[data-ayah]')).toBeVisible()
     await shot(page, `frame-2-${aya}`)
     const { gaps } = await inkGaps(page, box)
-    const under = gaps.filter((g) => /^(ترتيبها|آياتها)/.test(g.upper.trim()))
-    expect(under.length, JSON.stringify(gaps)).toBeGreaterThan(0)
+    // a block is named «<its class>: <its text>» (ink-gaps.ts), these two with no class
+    const under = gaps.filter((g) => /^[^:]*: *(ترتيبها|آياتها)/.test(g.upper))
+    expect(new Set(under.map((g) => g.upper)).size, JSON.stringify(gaps)).toBe(2)
     for (const g of under) expect(g.gap, `«${g.upper}» over «${g.lower.slice(0, 30)}»`).toBeGreaterThanOrEqual(8)
   })
 
