@@ -94,7 +94,7 @@ export default function MonthInk({ v }: { v: MonthView }) {
       frames={TIMES_FRAMES}
       pinned={
         cols && (
-          <div ref={pin} className="mi-pin" aria-hidden="true" data-testid="month-pin">
+          <div ref={pin} className="mi-pin" data-wide={wide ? '' : undefined} aria-hidden="true" data-testid="month-pin">
             <div className="mi-pin-row">
               {cols.split(' ').map((w, i) => (
                 <span key={i} style={{ width: `${w}px` }}>

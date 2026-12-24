@@ -4,8 +4,8 @@
 // its sheet are untouched; this draws them:
 //   - the lists as chips over the dhikr, the one read framed in the ink, and «المواقف» beside them;
 //   - our line with the small star, and the words to say in the manuscript's frame: the list's own, letter for letter
-//     (intro.ts introOf, adhkar-model.ts boxText, the Mushaf's ayat by QuranBox), with how to say them and what they mean
-//     outside Arabic, and the narration whose wording they take;
+//     (intro.ts introOf, adhkar-model.ts boxText, the Mushaf's ayat by QuranBox), alone in it; under it how to say them and
+//     what they mean outside Arabic, and the narration whose wording they take;
 //   - one line under them: the grade, the takhrij, the encyclopedia and the hadith's number, as the list has them;
 //   - «فضله وشرحه», the sheet with the virtue and the hadith whole;
 //   - at the foot, near the thumb: the previous, «١ من ٩», the counter, «التالي». A press on the words counts too, where the
@@ -23,6 +23,7 @@ import { MAWAQIF } from '../../v2/daily/mawaqif/strings-mawaqif'
 import { fill } from '../../v2/daily/strings-tools'
 import { Failed, Loading, TrSourceLine, useTools } from '../../v2/daily/ToolParts'
 import { InkButton, InkChevron, InkChip, InkChips, InkFrame, InkIconButton, InkMark, InkPage, InkStar } from '../kit'
+import { BoxFrames } from './BoxFrames'
 import { ADHKAR_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './adhkar-ink.css'
@@ -144,7 +145,7 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
       ) : n === 0 ? (
         <p className="tool-note">{s.empty}</p>
       ) : v.ended ? (
-        <section ref={v.cardRef} className="af-end" data-testid="focus-end">
+        <section ref={v.cardRef} className="af-end" data-enter={v.enter ?? undefined} data-testid="focus-end">
           <InkStar size={60} now>
             <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
               <path d="M5.5 12.5l4 4 9-9" />
@@ -166,6 +167,7 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
             key={`${p.part}:${h.id}`}
             className="af-card"
             data-hadith={h.id}
+            data-enter={v.enter ?? undefined}
             data-testid="focus-card"
             {...(v.labelled ? { 'aria-labelledby': `adhkar-${h.id}` } : { 'aria-label': fill(s.hadithNo, { n: num(Number(h.id)) }) })}
           >
@@ -176,15 +178,15 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
                   <span>{introOf(h, p.part, s, num)}</span>
                 </p>
                 <div onClick={onWords}>
-                  <InkFrame>
-                    {h.quran ? (
-                      <QuranBox h={h} />
-                    ) : (
+                  {h.quran ? (
+                    <QuranBox h={h} />
+                  ) : (
+                    <InkFrame>
                       <p className="dhikr-box" id={`adhkar-${h.id}`} lang="ar" dir="rtl" data-testid={`box-${h.id}`}>
                         ({boxText(h.box)})
                       </p>
-                    )}
-                  </InkFrame>
+                    </InkFrame>
+                  )}
                 </div>
                 {!h.quran && <DhikrSay files={p.say} k={`${p.part}:${h.id}`} />}
                 {h.wording && (
@@ -226,6 +228,7 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
           </article>
         )
       )}
+      <BoxFrames root={v.root} of=".af-card :is(.dhikr-quran, .dhikr-suras)" />
       {h && (
         <FocusSheet open={v.sheet} onClose={() => v.setSheet(false)} label={f.more} returnTo={v.moreRef}>
           <SheetBody h={h} part={p.part} notes={p.notes} />

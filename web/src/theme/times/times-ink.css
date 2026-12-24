@@ -11,11 +11,14 @@
   align-items: center;
   justify-content: center;
   gap: 0 6px;
-  /* between the two corners, whose vines come in 100 at this height */
-  max-width: 54%;
+  /* between the two corners: 176 of the piece's 374 are clear where its first line stands (measured on the picture), so 8
+   * and more to the vines on each side; what is longer (a city's whole name, «حدّد مدينتك …») goes to a second line, where
+   * they are farther */
+  max-width: 43%;
   min-height: 44px;
   margin: 0 auto;
-  padding: 0 4px;
+  /* and off the garland over them, where they take more than one line */
+  padding: 7px 4px;
   border: 0;
   background: transparent;
   color: var(--text);
@@ -516,6 +519,17 @@
 .mi-pin-row span:first-child {
   padding-inline: 6px 4px;
   text-align: start;
+}
+/* the days' name stays over the days, as they do while the times move under them */
+.mi-pin[data-wide] .mi-pin-row span:first-child {
+  position: sticky;
+  z-index: 1;
+  inset-inline-start: 0;
+  display: flex;
+  align-self: stretch;
+  align-items: center;
+  border-inline-end: 1px solid var(--hair);
+  background: var(--bg);
 }
 /* wider than the screen: the days stay, the times move under them, up to a hairline */
 .mi-scroll[data-wide] tr > :first-child {

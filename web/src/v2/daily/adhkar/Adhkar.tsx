@@ -492,9 +492,19 @@ export function Adhkar() {
       setState({})
       setCatState(c)
     }
+    // and «المواقف» over it: «back» from them comes back to the dhikr
+    const toHome = () => {
+      const q = new URLSearchParams(location.search)
+      q.set('part', MAWAQIF_TAB)
+      q.delete('hadith')
+      q.delete('i')
+      // (openToday's own mark: there is a page of the app to go back to, also where the reading was opened by a link)
+      history.pushState({ ...(history.state ?? {}), muslimToday: true }, '', `${location.pathname}?${q.toString()}`)
+      setCatState(MAWAQIF_TAB)
+    }
     return (
       <InStyle
-        ink={<FocusInk key={part} part={part} items={state.items as AdhkarItem[] | undefined} error={!!state.error} onRetry={load} opened={opened} say={say} notes={notes} m2={m2} onList={showList} onPart={swap} onHome={() => setCat(MAWAQIF_TAB)} />}
+        ink={<FocusInk key={part} part={part} items={state.items as AdhkarItem[] | undefined} error={!!state.error} onRetry={load} opened={opened} say={say} notes={notes} m2={m2} onList={showList} onPart={swap} onHome={toHome} />}
         ornate={ornate}
       />
     )

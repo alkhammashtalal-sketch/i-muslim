@@ -4,8 +4,7 @@
 // whole, the steps), drawn between hairlines by adhkar-ink.css, the words to say in the manuscript's frame; then, at the
 // home's and the mosque's, HadeethEnc's section that lives there (MORE_OF), every hadith of it in the adhkar page's own card,
 // in the answer's order, as the ornate page has it (SituationPremium.tsx MoreInTopic).
-import { useCallback, useEffect, useRef, useState, type ReactNode, type RefObject } from 'react'
-import { createPortal } from 'react-dom'
+import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
 import { CatCard, INK } from '../../v2/daily/adhkar/Adhkar'
 import { useNotes } from '../../v2/daily/adhkar/Virtue'
@@ -16,33 +15,13 @@ import { useSayFiles } from '../../v2/daily/mawaqif/say-load'
 import { TOOLS } from '../../v2/daily/strings-tools'
 import { Failed, Loading } from '../../v2/daily/ToolParts'
 import { watchInk } from '../../v2/ink-centre'
-import { TextFrame } from '../../v2/ornament'
 import { MORE_OF } from '../../v2/polish/mawaqif/mawaqif-premium'
 import { MQ_PREMIUM_TEXT } from '../../v2/polish/mawaqif/strings-mawaqif-premium'
 import { InkPage, InkSection, InkStar } from '../kit'
+import { BoxFrames } from './BoxFrames'
 import { ADHKAR_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './adhkar-ink.css'
-
-/** The manuscript's frame laid round the page's box of the words to say (Words.tsx .mq-box), whichever step shows: the box
- *  is the page's, and its room is kept by the style sheet, so the words stand where they are with or without the picture. */
-function BoxFrame({ root }: { root: RefObject<HTMLDivElement | null> }) {
-  const [box, setBox] = useState<Element | null>(null)
-  useEffect(() => {
-    const el = root.current
-    if (!el) return
-    // (in a build with VITE_ART_KIT=on the page has a frame of its own round the box, ornament/ArtKit.tsx: one is enough)
-    const look = () => {
-      const b = el.querySelector('.mq-box')
-      setBox(b && !b.closest('[data-testid="ilm-frame"]') ? b : null)
-    }
-    look()
-    const mo = new MutationObserver(look)
-    mo.observe(el, { childList: true, subtree: true })
-    return () => mo.disconnect()
-  }, [root])
-  return box ? createPortal(<TextFrame />, box) : null
-}
 
 function MoreInTopic({ cat }: { cat: '303' | '306' }) {
   const { lang, content } = useI18n()
@@ -96,7 +75,7 @@ export default function SituationInk({ sit, children }: { sit: Situation; childr
       </div>
       {children}
       {more && <MoreInTopic cat={more} />}
-      <BoxFrame root={page} />
+      <BoxFrames root={page} of=".mq-card :is(.mq-box, .dhikr-quran, .dhikr-suras)" />
     </InkPage>
   )
 }

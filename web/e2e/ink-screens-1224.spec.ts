@@ -451,3 +451,231 @@ test('8. the first press on a chip after a swipe is heard; a drag along the chip
   await page.waitForTimeout(300)
   await expect(card).toHaveAttribute('data-hadith', now!)
 })
+
+// ── The rest of that review ──
+const at = (route: string, on: string): Screen => ({ key: route, route, on })
+const SAID = '.mq-card :is(.mq-box, .dhikr-box), .af-card .dhikr-box'
+
+test('9. every sacred text in the frame, the ayat as the supplications; how it is read and what it means out of it', async ({ page }) => {
+  const seen: string[] = []
+  const whole: string[] = []
+  const bad: string[] = []
+  const look = async (name: string) => {
+    const x = await page.evaluate((SAID) => {
+      const box = document.querySelector(SAID)
+      if (!box) return null
+      const frames = [...document.querySelectorAll('.mq-card .ilm-frame-art, .af-card .ilm-frame-art')]
+      const f = frames[0]?.getBoundingClientRect()
+      const inside = (e: Element) => {
+        const r = e.getBoundingClientRect()
+        return !!f && r.width > 0 && r.left >= f.left && r.right <= f.right && r.top >= f.top && r.bottom <= f.bottom + 0.5
+      }
+      return {
+        frames: frames.length,
+        words: [...box.querySelectorAll('.ayah, .dhikr-sura-btn')].length + (box.matches('.dhikr-quran, .dhikr-suras') ? 0 : 1),
+        held: [...(box.matches('.dhikr-quran, .dhikr-suras') ? box.querySelectorAll('.ayah, .dhikr-sura-btn') : [box.matches('.mq-box') ? (box.querySelector('.mq-words') ?? box) : box])].every(inside),
+        meant: [...document.querySelectorAll('.dhikr-hisn, .dhikr-say')].filter((e) => e.checkVisibility()).map(inside),
+      }
+    }, SAID)
+    if (!x) return
+    seen.push(name)
+    // (a sura that is not in the tree's rows has its frame and no ayah yet)
+    if (x.words) whole.push(name)
+    if (x.frames !== 1 || !x.held) bad.push(`${name}: ${JSON.stringify(x)}`)
+    if (x.meant.some(Boolean)) bad.push(`${name}: its meaning in the frame`)
+  }
+  for (const lang of ['ar', 'en']) {
+    await open(page, at('/mawaqif/sleep', '.as .mq-box'), { style: 'ink', lang })
+    for (let k = 0; k < 14; k++) {
+      await page.waitForTimeout(500)
+      await look(`sleep ${lang} ${await page.locator('.mq-card').getAttribute('data-hadith')}`)
+      const next = page.getByTestId('mq-next')
+      if (!(await next.isVisible())) break
+      await next.click()
+    }
+    for (const [part, id] of [['morning', '6082'], ['night', '6274'], ['night', '65260'], ['morning', '3008']]) {
+      await open(page, reading(id, part), { style: 'ink', lang })
+      await page.waitForTimeout(500)
+      await look(`${part} ${lang} ${id}`)
+    }
+  }
+  expect(seen.filter((x) => /6274|65260|6082/.test(x)).length, 'the ayat were looked at').toBeGreaterThanOrEqual(8)
+  expect(whole.filter((x) => /65260|6082/.test(x)).length, 'with their words').toBeGreaterThanOrEqual(6)
+  expect(bad).toEqual([])
+})
+
+test('10. the month wider than the screen: the days’ name stays over the days while the times move sideways', async ({ page }) => {
+  for (const lang of ['de', 'ar']) {
+    await open(page, SCREENS[1], { style: 'ink', lang, w: 375, h: 667, safe: 20, bottom: 0, text: lang === 'ar' ? 1.5 : 1 })
+    const pin = page.getByTestId('month-pin')
+    await expect(pin).toBeVisible()
+    const read = () =>
+      page.evaluate(() => {
+        const name = document.querySelector('.mi-pin-row span')!.getBoundingClientRect()
+        const day = [...document.querySelectorAll('.mi-table tbody th')].map((e) => e.getBoundingClientRect()).find((r) => r.top > 200)!
+        return { name: [name.left, name.right].map(Math.round), day: [day.left, day.right].map(Math.round), moved: Math.abs(document.querySelector('.mi-scroll')!.scrollLeft) }
+      })
+    const before = await read()
+    await page.locator('.mi-scroll').evaluate((e) => e.scrollBy({ left: getComputedStyle(e).direction === 'rtl' ? -150 : 150, behavior: 'instant' as ScrollBehavior }))
+    await page.waitForTimeout(200)
+    const after = await read()
+    expect(after.moved, `${lang}: the times moved`).toBeGreaterThan(40)
+    expect(after.name, lang).toEqual(before.name)
+    expect(Math.abs(after.name[0] - after.day[0]) + Math.abs(after.name[1] - after.day[1]), `${lang}: over the days`).toBeLessThanOrEqual(2)
+  }
+})
+
+test('11. «المواقف» from the reading mode, then back: the same list at the same dhikr', async ({ page }) => {
+  await open(page, reading(undefined, 'evening'), { style: 'ink' })
+  for (let k = 0; k < 2; k++) await page.getByTestId('focus-next').click()
+  const was = await page.getByTestId('focus-of').innerText()
+  await page.getByTestId('focus-chip-mawaqif').click()
+  await expect(page.getByTestId('adhkar-ink')).toBeVisible()
+  await page.getByTestId('ik-back').click()
+  await expect(page.getByTestId('focus-chip-evening')).toHaveAttribute('aria-pressed', 'true')
+  await expect(page.getByTestId('focus-of')).toHaveText(was)
+})
+
+test('12. the head’s words 8 and more from the vines, by the ink: with no city yet, and with a long one', async ({ page }) => {
+  const bad: string[] = []
+  for (const lang of ['ar', 'en', 'de', 'ur', 'bn'])
+    for (const place of [false, true]) {
+      await open(page, SCREENS[0], { style: 'ink', lang, place })
+      if (place) await page.locator('.ti-city').evaluate((e) => (e.textContent = 'المدينة المنورة'))
+      const clip = (await page.locator('.ik-headpiece').boundingBox())!
+      // the art alone, the words alone, and neither: what differs from the last is each one's ink
+      const shot = async (css: string) => {
+        const tag = await page.addStyleTag({ content: `.ink-light { display: none !important } ${css}` })
+        const b = await page.screenshot({ clip, animations: 'disabled', caret: 'hide' })
+        await tag.evaluate((e) => e.remove())
+        return b.toString('base64')
+      }
+      const NO_ART = '.ik-headpiece-art { visibility: hidden !important }'
+      const NO_WORDS = '.ik-headpiece-in { visibility: hidden !important }'
+      const near = await page.evaluate(
+        async (shots) => {
+          const [art, words, none] = await Promise.all(
+            shots.map(async (src) => {
+              const im = new Image()
+              im.src = `data:image/png;base64,${src}`
+              await im.decode()
+              const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+              const g = c.getContext('2d', { willReadFrequently: true })!
+              g.drawImage(im, 0, 0)
+              return g.getImageData(0, 0, c.width, c.height)
+            }),
+          )
+          const { width: W, height: H } = none
+          const k = devicePixelRatio
+          const ink = (d: ImageData, i: number) => Math.abs(d.data[i] - none.data[i]) + Math.abs(d.data[i + 1] - none.data[i + 1]) + Math.abs(d.data[i + 2] - none.data[i + 2]) > 60
+          // each row's words: their outermost ink on the left and on the right of the middle; and the art nearest to them
+          let least = Infinity
+          for (let y = 0; y < H; y++) {
+            let l = -1
+            let r = -1
+            for (let x = 0; x < W; x++)
+              if (ink(words, (y * W + x) * 4)) {
+                if (l < 0) l = x
+                r = x
+              }
+            if (l < 0) continue
+            for (let v = Math.max(0, y - 8 * k); v < Math.min(H, y + 8 * k); v++)
+              for (let d = 0; d < 16 * k; d++) {
+                const met = (l - d >= 0 && ink(art, (v * W + l - d) * 4)) || (r + d < W && ink(art, (v * W + r + d) * 4))
+                if (!met) continue
+                least = Math.min(least, Math.hypot(d, v - y) / k)
+                break
+              }
+          }
+          return least
+        },
+        [await shot(NO_WORDS), await shot(NO_ART), await shot(`${NO_WORDS} ${NO_ART}`)],
+      )
+      if (near < 8) bad.push(`${lang} ${place ? 'a long name' : 'no city'}: ${near.toFixed(1)}`)
+    }
+  expect(bad).toEqual([])
+})
+
+test('13. the adhkar that did not come: no card, 8 and more from the chips, and «try again»', async ({ page }) => {
+  await open(page, reading(), { style: 'ink' })
+  await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ status: 500, body: '' }))
+  await page.reload()
+  const box = page.locator('.af .tool-card')
+  await expect(box).toBeVisible()
+  const x = await box.evaluate((e) => {
+    const s = getComputedStyle(e)
+    const chips = document.querySelector('.ik-chips .ik-chip')!.getBoundingClientRect()
+    return { ground: s.backgroundColor, line: s.borderTopWidth, shadow: s.boxShadow, gap: e.querySelector('.tool-note')!.getBoundingClientRect().top - chips.bottom }
+  })
+  expect(x).toMatchObject({ ground: 'rgba(0, 0, 0, 0)', line: '0px', shadow: 'none' })
+  expect(x.gap).toBeGreaterThanOrEqual(8)
+  await expect(box.getByRole('button')).toBeVisible()
+})
+
+test('14. Android’s situation: one filled button, the next step’s', async ({ page }) => {
+  await page.addInitScript(() => {
+    const answers: Record<string, Record<string, () => unknown>> = { AndroidShortcuts: { canPin: () => ({ value: true }) } }
+    const w = window as unknown as { CapacitorCustomPlatform: unknown; Capacitor: unknown }
+    w.CapacitorCustomPlatform = { name: 'android', plugins: {} }
+    w.Capacitor = {
+      PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })) })),
+      nativePromise: async (p: string, m: string) => answers[p]?.[m]?.() ?? {},
+      nativeCallback: () => 'cb',
+    }
+  })
+  await open(page, SCREENS[5], { style: 'ink' })
+  await expect(page.getByTestId('mq-copy-link')).toBeVisible()
+  await expect(page.getByTestId('mq-pin')).toBeVisible()
+  const filled = await page.locator('.mq-nx').evaluateAll((all) => all.filter((e) => getComputedStyle(e).backgroundColor !== 'rgba(0, 0, 0, 0)').map((e) => e.getAttribute('data-testid')))
+  expect(filled).toEqual(['mq-next'])
+})
+
+test('15. before view transitions (iOS 15–17) the next dhikr comes in from its side, and nothing moves with less motion', async ({ page }) => {
+  await page.addInitScript(() => Object.defineProperty(Document.prototype, 'startViewTransition', { configurable: true, value: undefined }))
+  for (const moves of [true, false]) {
+    await open(page, reading(), { style: 'ink', moves })
+    await page.getByTestId('focus-next').click()
+    const card = page.getByTestId('focus-card')
+    await expect(card).toHaveAttribute('data-enter', moves ? 'left' : 'fade')
+    expect(await card.evaluate((e) => getComputedStyle(e).animationName)).toBe(moves ? 'fx-in-left' : 'fx-fade')
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'no sideways scroll').toBe(true)
+  }
+})
+
+test('16. the floating bar by night in «حبر» is the approved board’s warm white, its shape and its day as they were', async ({ page }) => {
+  const read = async (style: Style, at: keyof typeof AT, x: Screen) => {
+    await open(page, x, { style, at })
+    const nav = page.locator('.v2-nav')
+    const b = (await nav.boundingBox())!
+    const png = await page.screenshot({ clip: b, animations: 'disabled' })
+    // its ground: the colour most of it shows, the chosen word's pill apart
+    const ground = await page.evaluate(async (src) => {
+      const im = new Image()
+      im.src = `data:image/png;base64,${src}`
+      await im.decode()
+      const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+      const g = c.getContext('2d')!
+      g.drawImage(im, 0, 0)
+      const d = g.getImageData(0, 0, c.width, c.height).data
+      const n = new Map<string, number>()
+      for (let i = 0; i < d.length; i += 4) if (d[i] > 120) n.set(`${d[i]},${d[i + 1]},${d[i + 2]}`, (n.get(`${d[i]},${d[i + 1]},${d[i + 2]}`) ?? 0) + 1)
+      return [...n].sort((x, y) => y[1] - x[1])[0][0].split(',').map(Number)
+    }, png.toString('base64'))
+    const s = await nav.evaluate((e) => {
+      const c = getComputedStyle(e)
+      return [c.borderRadius, c.padding, c.borderWidth, c.boxShadow, getComputedStyle(e.querySelector('a')!).fontSize, getComputedStyle(e.querySelector('a:not([aria-current])')!).color].join(' | ')
+    })
+    return { ground, box: [b.x, b.y, b.width, b.height].map(Math.round), s }
+  }
+  for (const x of [SCREENS[2], at('/books', '.v2-nav'), at('/quran/112', '.v2-nav')]) {
+    const [night, was] = [await read('ink', 'night', x), await read('ornate', 'night', x)]
+    for (const [i, v] of [242, 241, 237].entries()) expect(Math.abs(night.ground[i] - v), `${x.route}: ${night.ground}`).toBeLessThanOrEqual(2)
+    expect({ box: night.box, s: night.s }, x.route).toEqual({ box: was.box, s: was.s })
+  }
+  const [day, was] = [await read('ink', 'day', SCREENS[2]), await read('ornate', 'day', SCREENS[2])]
+  expect({ box: day.box, s: day.s }).toEqual({ box: was.box, s: was.s })
+  expect(await page.locator('.v2-nav').evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgba(255, 255, 255, 0.64)')
+  // the home has the ornate look in both styles, its bar too
+  const [home, old] = [await read('ink', 'night', at('/', '.v2-nav')), await read('ornate', 'night', at('/', '.v2-nav'))]
+  expect(home).toEqual(old)
+})
