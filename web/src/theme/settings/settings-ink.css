@@ -1,0 +1,747 @@
+/* «الإعدادات» in «حبر» (the boards all-pages-1224/screens/settings.png and settings/ink/ink-1-settings.png, their code
+ * models_sti.py): the page's own elements (v2/polish/settings/SettingsPremium.tsx) and the device components' in it, dressed
+ * under `.sp-inked`, the page's root in this style; the ornate sheet is all under .sp-ornate and meets nothing here. Read with
+ * skin.tsx alone. Rows between hairlines, no box, no icon in a square; the root's names, so the day and the night follow.
+ * What the page shares with every screen (.v2-set-*, .row, .segmented, .btn) is named from the root, over ink-components.css. */
+
+/* ---------- The page: a full-screen dialog on the page's own ground, its head, and its main the scroller ---------- */
+dialog.sp-inked {
+  --ik-side: 24px;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--sky) center top / 100% 100% no-repeat, var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+dialog.sp-inked[open] {
+  display: flex;
+  flex-direction: column;
+}
+dialog.sp-inked:focus {
+  outline: none;
+}
+dialog.sp-inked::backdrop {
+  background: var(--bg);
+}
+.sp-inked .sp {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: 100%;
+  max-width: 640px;
+  min-height: 0;
+  margin: 0 auto;
+  overflow: hidden;
+  font-family: var(--font-ui);
+  overflow-wrap: break-word;
+}
+.sp-inked .sp[hidden],
+.sp-inked [hidden] {
+  display: none;
+}
+.sp-inked .sp-main {
+  flex: 1;
+  min-height: 0;
+  padding: 0 var(--ik-side) calc(40px + env(safe-area-inset-bottom));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* ---------- The search and what it finds ---------- */
+.sp-inked .sp-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 46px;
+  margin-top: 18px;
+  padding-inline: 16px 2px;
+  border-radius: 23px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+}
+.sp-inked .sp-search:focus-within {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+}
+.sp-inked .sp-search-ic {
+  flex: none;
+}
+.sp-inked .sp-q {
+  flex: 1;
+  min-width: 0;
+  min-height: 46px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 1rem;
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.sp-inked .sp-q::placeholder {
+  color: var(--muted);
+  font-size: 0.9375rem;
+  opacity: 1;
+}
+.sp-inked .sp-q::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+.sp-inked .sp-clear {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  cursor: pointer;
+}
+.sp-inked .sp-count,
+.sp-inked .sp-try {
+  margin: 18px 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.sp-inked .sp-try {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 14px;
+}
+.sp-inked .sp-sug {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+.sp-inked .sp-path {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.sp-inked .sp-mark {
+  background: transparent;
+  color: var(--gold-dark);
+  font-weight: 600;
+}
+
+/* ---------- A section's name: the small star, the words in the text gold ---------- */
+.sp-inked .sp-group,
+.sp-inked .sp-card,
+.sp-inked .sp-icons {
+  margin-top: 28px;
+}
+.sp-inked .sp-gt,
+.sp-inked .sp-card-t,
+.sp-inked .sp-look-t,
+:root[data-style='ink'] .sp-inked .sp-main .sts-title,
+:root[data-style='ink'] .sp-inked .sp-main .sts-look > h3,
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-set-section > h3,
+:root[data-style='ink'] .sp-inked .sp-main .sp-promise .v2-set-section > h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
+  font-family: var(--font-ui);
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.sp-inked .sp-gt::before,
+.sp-inked .sp-card-t::before,
+.sp-inked .sp-look-t::before,
+:root[data-style='ink'] .sp-inked .sp-main .sts-title::before,
+:root[data-style='ink'] .sp-inked .sp-main .sts-look > h3::before,
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-set-section > h3::before,
+:root[data-style='ink'] .sp-inked .sp-main .sp-promise .v2-set-section > h3::before {
+  content: '';
+  flex: none;
+  width: 13px;
+  height: 13px;
+  background: var(--star) center / contain no-repeat;
+}
+.sp-inked .sp-gh {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ---------- The rows ---------- */
+.sp-inked .sp-box {
+  border-top: 1px solid var(--hair);
+}
+.sp-inked .sp-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 58px;
+  padding: 7px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  text-decoration: none;
+  cursor: pointer;
+}
+.sp-inked .sp-row.is-switch {
+  cursor: default;
+}
+.sp-inked .sp-row:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+/* the words alone name a row here (the addendum: thin rows with no coloured icons) */
+.sp-inked .sp-ic {
+  display: none;
+}
+/* neither the name nor its value is ever cut inside a word: at the largest text the value goes under */
+.sp-inked .sp-tx {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  min-width: min-content;
+}
+.sp-inked .sp-t {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+}
+.sp-inked .sp-sb {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.sp-inked .sp-v {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: center;
+  gap: 8px;
+  min-width: min-content;
+  max-width: 56%;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  text-align: end;
+  color: var(--muted);
+}
+.sp-inked .sp-e {
+  display: grid;
+  flex: none;
+  color: var(--muted);
+}
+.sp-inked .sp-row.is-danger .sp-t {
+  color: var(--warn);
+}
+.sp-inked .sp-row[aria-expanded='true'] .sp-e {
+  transform: rotate(-90deg);
+}
+[dir='ltr'] .sp-inked .sp-row[aria-expanded='true'] .sp-e {
+  transform: rotate(90deg);
+}
+/* a row a result has brought into view */
+.sp-inked .sp-flash {
+  outline: 1.5px solid var(--gold);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+/* ---------- «نمط التصميم» and «المظهر» (theme/StyleSettings.tsx, its own sheet style-settings.css) ---------- */
+.sp-inked .sp-ink {
+  margin-top: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ink .v2-set-section,
+.sp-inked .sts {
+  margin: 28px 0 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-look {
+  margin-top: 26px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-cards {
+  margin-top: 4px;
+}
+/* the names as every row of the page is named (the board) */
+:root[data-style='ink'] .sp-inked .sp-main .sts-card {
+  gap: 1px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-name {
+  margin-top: 9px;
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sts-sub {
+  line-height: 1.6;
+}
+
+/* ---------- «مظهر يومك» ---------- */
+.sp-inked .sp-look {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0 8px;
+}
+.sp-inked .sp-look-h,
+.sp-inked .sp-look-hx {
+  display: contents;
+}
+.sp-inked .sp-look-t {
+  order: 0;
+  flex: 1 1 100%;
+}
+.sp-inked .sp-look-row {
+  order: 1;
+  display: grid;
+  flex: 1 1 100%;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 14px;
+}
+.sp-inked .sp-look-s {
+  order: 2;
+  flex: 0 1 auto;
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.sp-inked .sp-link {
+  order: 3;
+  flex: none;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 4px;
+  cursor: pointer;
+}
+.sp-inked .sp-look-th {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+.sp-inked .sp-look-pic {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 33 / 28;
+  margin-bottom: 10px;
+  overflow: hidden;
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+.sp-inked .sp-look-th.is-on .sp-look-pic {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+.sp-inked .sp-look-pic > .bd-thumb,
+.sp-inked .sp-look-pic > img {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  object-position: center top;
+}
+.sp-inked .sp-ck {
+  position: absolute;
+  top: 10px;
+  inset-inline-end: 10px;
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--text);
+  color: var(--bg);
+}
+.sp-inked .sp-look-name {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.sp-inked .sp-look-sub {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.sp-inked .sp-build-pics {
+  background: var(--surface);
+}
+.sp-inked .sp-build-pic {
+  position: absolute;
+  top: 50%;
+  width: 42%;
+  height: 84%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.sp-inked .sp-build-pic > .bd-thumb {
+  width: 100% !important;
+  height: 100% !important;
+}
+.sp-inked .sp-build-pic.is-a {
+  inset-inline-start: 14%;
+  transform: translateY(-46%) rotate(6deg);
+}
+.sp-inked .sp-build-pic.is-b {
+  inset-inline-end: 14%;
+  transform: translateY(-54%) rotate(-6deg);
+}
+
+/* ---------- «أيقونة التطبيق» ---------- */
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-set-section {
+  margin: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-set-group {
+  border: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons {
+  padding: 4px 0 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon {
+  min-height: 44px;
+  color: var(--text);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon img {
+  width: 62px;
+  height: 62px;
+  border-radius: 15px;
+  box-shadow: none;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon[aria-checked='true'] img {
+  outline: 2px solid var(--text);
+  outline-offset: 2px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon-name {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon-default {
+  font-size: 0.8125rem;
+  color: var(--gold-dark);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-set-hint {
+  margin: 8px 0 0;
+  padding: 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* ---------- «حجم الخط»: the sample between two hairlines, the three steps in a hairline pill ---------- */
+.sp-inked .sp-font-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+.sp-inked .sp-font-h .sp-card-t {
+  margin: 0;
+}
+.sp-inked .sp-pill {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.sp-inked .sp-font-prev {
+  margin: 0 0 14px;
+  padding: 16px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.65;
+}
+[dir='ltr'] .sp-inked .sp-font-prev {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.sp-inked .sp-seg,
+:root[data-style='ink'] .sp-inked .sp-main .segmented {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  padding: 3px;
+  border: 0;
+  border-radius: 24px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+.sp-inked .sp-seg button,
+:root[data-style='ink'] .sp-inked .sp-main .segmented button {
+  flex: 1 1 0;
+  min-width: min-content;
+  min-height: 42px;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.35;
+  white-space: normal;
+  cursor: pointer;
+}
+.sp-inked .sp-seg button.is-mid {
+  flex-grow: 1.45;
+}
+.sp-inked .sp-seg button[aria-checked='true'],
+:root[data-style='ink'] .sp-inked .sp-main .segmented button[aria-checked='true'] {
+  background: var(--surface);
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* ---------- The device components' rows (the alerts, the reminders, the data, a world language, the last questions) ---------- */
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-section,
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub .v2-set-section {
+  position: relative;
+  margin: 0;
+}
+/* the group's own name stands over them: theirs is for a screen reader */
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-section > h3,
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub .v2-set-section > h3 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev [data-testid='backup-settings'] > h3 + .v2-set-hint {
+  display: none;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group,
+:root[data-style='ink'] .sp-inked .sp-main .sp-box > [data-sp-scan] .v2-set-group {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: visible;
+}
+/* one hairline between two rows: each row's own, under it */
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group > * + *,
+:root[data-style='ink'] .sp-inked .sp-main .sp-box > [data-sp-scan] .v2-set-group > * + * {
+  border-top: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .row,
+:root[data-style='ink'] .sp-inked .sp-main .sp-box > [data-sp-scan] .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  min-height: 58px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .row .row-label,
+:root[data-style='ink'] .sp-inked .sp-main .sp-box > [data-sp-scan] .row .row-label {
+  flex: 1 1 0;
+  min-width: min-content;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-row,
+:root[data-style='ink'] .sp-inked .sp-main .sp-box > [data-sp-scan] .v2-set-row {
+  min-height: 58px;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-row .v2-set-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-row[data-testid='erase-open'] .v2-set-label {
+  color: var(--warn);
+}
+/* «جديد» beside a name: a quiet word, as beside «نمط التصميم» */
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-new {
+  margin-inline-start: 6px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--gold-dark);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+/* a row and the line under it are one row: the hairline goes under both */
+:root[data-style='ink'] .sp-inked .sp-main .sp-box > .sp-sub .v2-set-group,
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-pair] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 12px;
+  align-items: center;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub .v2-set-group > .row,
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-pair] > .row:first-child {
+  display: contents;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub .v2-set-group > .row > .row-label,
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-pair] > .row:first-child > .row-label {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  min-width: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub .v2-set-group > .row > .switch-wrap,
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-pair] > .row:first-child > :not(.row-label) {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub .v2-set-group > .v2-set-hint,
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-pair] > .row:first-child + .v2-set-hint {
+  grid-column: 1;
+  grid-row: 2;
+  align-self: start;
+  margin: 0;
+  padding: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-pair] > :nth-child(n + 3) {
+  grid-column: 1 / -1;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-hint,
+:root[data-style='ink'] .sp-inked .sp-main .sp-box > [data-sp-scan] .v2-set-hint,
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask p.small {
+  margin: 0;
+  padding: 6px 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .segmented {
+  margin: 8px 0 10px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .section,
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .erase-confirm {
+  margin: 0 0 12px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .btn {
+  min-height: 46px;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .btn-primary {
+  box-shadow: none;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-fold > .v2-set-section > .v2-set-group:first-child > .row:first-child,
+:root[data-style='ink'] .sp-inked .sp-main .sp-fold [data-testid='alert-adhan-note'] {
+  display: none;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .adhan-settings .adhan-now,
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .adhan-settings .adhan-check-sub {
+  color: var(--muted);
+}
+/* the last questions' two rows: each the switch at its end, its line under its words, its hairline under both */
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row {
+  display: contents;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row > .row-label {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  min-width: 0;
+  padding-top: 8px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row > .switch-wrap {
+  z-index: 1;
+  grid-column: 2;
+  grid-row: 1 / span 2;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > p.small {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  align-self: stretch;
+  padding: 0 0 9px;
+  padding-inline-end: 62px;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row:nth-child(3) > .row-label {
+  grid-row: 3;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row:nth-child(3) > .switch-wrap {
+  grid-row: 3 / span 2;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > p.small:nth-child(4) {
+  grid-row: 4;
+}
+
+/* ---------- «وعدنا» and the version ---------- */
+:root[data-style='ink'] .sp-inked .sp-main .sp-promise .v2-set-section {
+  margin: 26px 0 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-promise .our-promise > li {
+  padding: 11px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+.sp-inked .sp-ver {
+  margin: 24px 0 8px;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+@media (forced-colors: active) {
+  .sp-inked .sp-search,
+  .sp-inked .sp-seg,
+  :root[data-style='ink'] .sp-inked .sp-main .segmented {
+    border: 1px solid ButtonText;
+  }
+  .sp-inked .sp-seg button[aria-checked='true'],
+  :root[data-style='ink'] .sp-inked .sp-main .segmented button[aria-checked='true'] {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+}

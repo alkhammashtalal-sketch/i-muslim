@@ -15,13 +15,21 @@ import type { TasbihView } from './polish/tasbih/TasbihPremium'
 const isInk = () => document.documentElement.dataset.style === 'ink'
 function subscribe(f: () => void) {
   const mo = new MutationObserver(f)
-  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style'] })
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-style', 'data-ink-home'] })
   return () => mo.disconnect()
 }
 
-export function InStyle({ ink, ornate }: { ink: ReactNode; ornate: ReactNode }) {
+/** Whether the reader's style is «حبر» now: for a page that keeps its elements as the style changes in it (the settings). */
+export const useInk = () => useSyncExternalStore(subscribe, isInk, isInk)
+
+const isInkPage = () => isInk() && !document.documentElement.hasAttribute('data-ink-home')
+
+/** `locked`: a screen that is also one of the locked first screens (CLAUDE.md §8), the language picker the welcome opens: it
+ *  keeps its look there, where the root carries the home's mark (theme/ink-runtime.ts). */
+export function InStyle({ ink, ornate, locked }: { ink: ReactNode; ornate: ReactNode; locked?: boolean }) {
+  const shown = locked ? isInkPage : isInk
   // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does
-  return useSyncExternalStore(subscribe, isInk, isInk) ? <Suspense fallback={<div className="dt-screen" />}>{ink}</Suspense> : ornate
+  return useSyncExternalStore(subscribe, shown, shown) ? <Suspense fallback={<div className="dt-screen" />}>{ink}</Suspense> : ornate
 }
 
 /** For a screen whose state lives in its ornate component: that component stays the one that keeps the state, and where it is

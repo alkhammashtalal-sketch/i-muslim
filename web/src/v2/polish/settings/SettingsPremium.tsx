@@ -79,9 +79,11 @@ import { reduced } from '../../motion/tokens'
 import type { InkAxes } from '../../ink-centre'
 import { PaintedHeader } from '../header/PaintedHeader'
 import { stopUp } from '../../../components/Sheet'
+import { useInk } from '../../in-style'
 import { Ico, type SpIcon } from './icons'
 import { pieces, searchRows, type Hit, type Ranges, type SearchRow } from './settings-search'
 import type { InkSearch } from '../../../theme/ink-search'
+import type * as SettingsSkin from '../../../theme/settings/skin'
 import { SETTINGS_PREMIUM_TEXT } from './strings-settings-premium'
 import '../../motion/motion.css'
 import './settings-premium.css'
@@ -162,6 +164,28 @@ function useInkSearchOn(lang: Lang) {
 }
 const useInkSearch: (lang: Lang) => InkSearch | null = import.meta.env.VITE_THEME_INK === 'on' ? useInkSearchOn : () => null
 
+// The page's dress in «حبر» (theme/settings/skin.tsx, the board settings.png), in a build with VITE_THEME_INK=on only: read
+// while the style is «حبر» (undefined till it comes), null in «مزخرف», and where it could not be read. The page keeps its
+// elements as the style is changed in it, so nothing opened, written or searched is lost.
+type Skin = typeof SettingsSkin
+function useSkinOn(): Skin | null | undefined {
+  const inked = useInk()
+  const [skin, setSkin] = useState<Skin | null>()
+  useEffect(() => {
+    if (!inked || skin) return
+    let live = true
+    void (import.meta.env.VITE_THEME_INK === 'on' ? import('../../../theme/settings/skin') : Promise.reject(new Error())).then(
+      (m) => live && setSkin(m),
+      () => live && setSkin(null),
+    )
+    return () => {
+      live = false
+    }
+  }, [inked, skin])
+  return inked ? skin : null
+}
+const useSkin: () => Skin | null | undefined = import.meta.env.VITE_THEME_INK === 'on' ? useSkinOn : () => null
+
 const SCAN_ICONS: Record<string, SpIcon> = {
   'ak-set-keep': 'save',
   'ak-set-retry': 'restore',
@@ -207,6 +231,27 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
 
   const dialog = useRef<HTMLDialogElement>(null)
   const scroller = useRef<HTMLDivElement>(null)
+  // the page opens once its dress is in; «حبر» chosen in the open page: the dress it has stays till the other has come
+  const dress = useSkin()
+  const shown = useRef(false)
+  const skin = dress === undefined && shown.current ? null : dress
+  const ready = skin !== undefined
+  // in «حبر» what scrolls is the page's main, under its head; the place is kept as the style changes, the card just pressed
+  // still under the finger
+  const place = useRef(0)
+  const held = useRef<{ card: Element; top: number } | null>(null)
+  const scrolls = useCallback(() => (skin === null ? scroller.current : (scroller.current?.querySelector<HTMLElement>('.sp-main') ?? null)), [skin])
+  const scrollsNow = useRef(scrolls)
+  useLayoutEffect(() => {
+    scrollsNow.current = scrolls
+    if (!open) place.current = 0
+    const el = scrolls()
+    if (!open || !el) return
+    el.scrollTop = place.current
+    if (held.current?.card.isConnected) el.scrollTop += held.current.card.getBoundingClientRect().top - held.current.top
+    held.current = null
+    return skin?.follow(el)
+  }, [open, scrolls, skin])
   const list = useRef<HTMLDivElement>(null)
   const openRef = useRef(open)
   // the dialog, as Sheet.tsx opens and closes its own: the page takes the focus, Esc closes it, a nested sheet's close
@@ -215,17 +260,18 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     openRef.current = open
     const d = dialog.current
     if (!d) return
-    if (open && !d.open) {
+    if (open && ready && !d.open) {
       d.showModal()
       d.focus({ preventScroll: true })
     }
     if (!open && d.open) d.close()
+    shown.current = d.open
     if (!open) {
       setQ('')
       setLookOpen(false)
       setSoundOpen(false)
     }
-  }, [open])
+  }, [open, ready])
 
   // every framed word and icon centred by its ink, read lazily once the page is drawn (PremiumPage.tsx's way)
   useEffect(() => {
@@ -234,13 +280,13 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     let alive = true
     let stop: (() => void) | undefined
     void import('../../ink-nudge').then((m) => {
-      if (alive) stop = m.watchNudge(el, SP_FRAMES)
+      if (alive) stop = m.watchNudge(el, skin ? skin.SETTINGS_FRAMES : SP_FRAMES)
     })
     return () => {
       alive = false
       stop?.()
     }
-  }, [open])
+  }, [open, skin])
 
   const look = homeLookOf(settings.look)
   const mineOn = !!settings.mineOn && !!settings.mine
@@ -296,11 +342,11 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     window.setTimeout(() => {
       if (!(el instanceof HTMLElement)) return
       const behavior: ScrollBehavior = reduced() ? 'auto' : 'smooth'
-      const sc = scroller.current
+      const sc = scrollsNow.current()
       if (opened && sc) {
         const ctl = el.matches('[aria-controls]') ? el : el.querySelector('[aria-controls]')
         const box = ctl ? document.getElementById(ctl.getAttribute('aria-controls')!) : null
-        const head = sc.querySelector('.ph')?.getBoundingClientRect().bottom ?? 0
+        const head = sc.querySelector('.ph')?.getBoundingClientRect().bottom ?? (sc === scroller.current ? 0 : sc.getBoundingClientRect().top)
         const r = el.getBoundingClientRect()
         const top = r.top
         const bottom = Math.max(r.bottom, box?.getBoundingClientRect().bottom ?? 0)
@@ -428,7 +474,7 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     <dialog
       ref={dialog}
       // the ornate style's root (settings-premium.css, every rule under it): a sibling style takes its own root here
-      className="sp-dialog sp-ornate"
+      className={skin === null ? 'sp-dialog sp-ornate' : 'sp-dialog sp-inked'}
       tabIndex={-1}
       aria-label={t.settings}
       data-testid="settings-premium"
@@ -448,6 +494,13 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
           className="sp"
           data-light={light}
           style={{ '--sp-in': `${rtl ? -24 : 24}px` } as CSSProperties}
+          onScrollCapture={(e) => {
+            if (e.target === scrolls()) place.current = (e.target as HTMLElement).scrollTop
+          }}
+          onClickCapture={(e) => {
+            const card = e.target instanceof Element ? e.target.closest('[data-style-choice]') : null
+            held.current = card && { card, top: card.getBoundingClientRect().top }
+          }}
           onClick={(e: SyntheticEvent) => {
             if (e.target instanceof Element && e.target.closest('.sp-row, .sp-press, .ph-back, .sp-seg button, .v2-appicon')) feel('tap')
           }}
@@ -455,10 +508,10 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
           {/* the drawings of the live previews, made outside the page, one at a time (Thumbs.tsx); the look's whole page
               draws its own while it is open */}
           {thumbPage && !lookOpen && createPortal(<ThumbFactory page={thumbPage} />, document.body)}
-          <TimeLayer part="paper" light={light} rtl={rtl} sticky />
-          <PaintedHeader title={t.settings} light={light} rtl={rtl} backLabel={t.close} onBack={close} />
+          {skin === null && <TimeLayer part="paper" light={light} rtl={rtl} sticky />}
+          {skin === null ? <PaintedHeader title={t.settings} light={light} rtl={rtl} backLabel={t.close} onBack={close} /> : skin && <skin.Head title={t.settings} backLabel={t.close} onBack={close} />}
           <main className="sp-main">
-            {light === 'night' && <TimeLayer part="stars" whole={WHOLE} />}
+            {skin === null && light === 'night' && <TimeLayer part="stars" whole={WHOLE} />}
             <div className="sp-search" role="search">
               <Ico name="search" size={18} className="sp-search-ic" />
               <input

@@ -87,6 +87,7 @@ function statusBar(night: boolean | null) {
  *  hash). There the root carries data-ink-home, and every rule of «حبر» but the bottom bar's stands aside
  *  (tokens-ink.css, ink-components.css); the bars and the meta tags are the home's own. */
 export const atHome = () => {
+  if (covered) return false
   if (welcomeLang && location.pathname !== LANGUAGE) welcomeLang = false
   return !!document.querySelector('.wl') || welcomeLang || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))
 }
@@ -95,6 +96,15 @@ export const atHome = () => {
  *  from the settings or the header, it is «حبر»'s like any other screen. */
 const LANGUAGE = '/language'
 let welcomeLang = false
+/** «الإعدادات» in «حبر» (theme/settings/skin.tsx) covers the whole screen, the home under it too: what shows is a page of the
+ *  style, and the root says so while it is open; the home's mark is back as it closes. */
+let covered = false
+export function coverHome(on: boolean) {
+  covered = on
+  const moved = markHome()
+  const shown = started?.shown()
+  if (moved && shown) applyInk(shown)
+}
 function markHome(): boolean {
   const root = document.documentElement
   const home = atHome()
