@@ -15,8 +15,11 @@ export function goBack() {
   else navigate('/')
 }
 
-/** `list`: a list page, the illuminated divider under its title in a build with VITE_ART_KIT=on (ornament/ArtKit.tsx). */
-export function Screen({ title, list = false, children }: { title: string; list?: boolean; children: ReactNode }) {
+/** The list pages in this frame, by their address (their own files stay as they are): the illuminated divider stands
+ *  under their title in a build with VITE_ART_KIT=on (ornament/ArtKit.tsx). */
+const LIST_PAGE = /^\/today\/(?:calendar|goals|mosques)\/?$/
+
+export function Screen({ title, children }: { title: string; children: ReactNode }) {
   const { lang } = useI18n()
   return (
     <div className="dt-screen">
@@ -26,7 +29,7 @@ export function Screen({ title, list = false, children }: { title: string; list?
         </button>
         <h1>{title}</h1>
       </header>
-      {import.meta.env.VITE_ART_KIT === 'on' && list && <ArtDivider />}
+      {import.meta.env.VITE_ART_KIT === 'on' && LIST_PAGE.test(location.pathname) && <ArtDivider />}
       <main id="main" className="dt-main">
         {children}
       </main>

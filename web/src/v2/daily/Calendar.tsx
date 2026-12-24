@@ -81,7 +81,7 @@ export function Calendar() {
 
   if (!month)
     return (
-      <Screen title={s.calTitle} list>
+      <Screen title={s.calTitle}>
         <section className="dt-card dt-pad">
           <p className="dt-body">{s.noUmmAlQura}</p>
         </section>
@@ -151,7 +151,7 @@ export function Calendar() {
     )
 
   return (
-    <Screen title={s.calTitle} list>
+    <Screen title={s.calTitle}>
       <section className="dt-card dt-cal">
         <div className="dt-cal-head">
           <button type="button" className="v2-icon-btn" aria-label={s.prevMonth} onClick={() => setAnchor(new Date(first.date.getTime() - DAY))}>

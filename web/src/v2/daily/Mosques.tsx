@@ -119,7 +119,7 @@ function MosquesScreen() {
     </a>
   ) : null
   return (
-    <Screen title={s.mosquesTitle} list>
+    <Screen title={s.mosquesTitle}>
       <div className="dt-placerow">
         <button type="button" className="dt-place-btn" onClick={() => setSheet(true)} aria-label={fill(s.changePlace, { place: s.around })}>
           <IcPin />
