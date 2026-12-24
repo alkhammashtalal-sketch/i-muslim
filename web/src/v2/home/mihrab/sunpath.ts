@@ -45,10 +45,15 @@ export function prayerU(t: Times, k: PrayerKey): number {
 
 /** The hero's path box (gen5 merged_sky2 at HB 600: x0 66, x1 364, horizon 496, height 104). */
 export const BOX = { x0: 66, x1: 364, hy: 496, ah: 104 } as const
-export type Box = { x0: number; x1: number; hy: number; ah: number }
+/** `dip`: how much of its depth the path keeps under the horizon (1: all of it, the board's), where the hero's foot is short
+ *  (Hero.tsx heroFoot). */
+export type Box = { x0: number; x1: number; hy: number; ah: number; dip?: number }
 
 /** gen4 sp_xy with ltr = True (order B). */
-export const xy = (u: number, b: Box = BOX): [number, number] => [b.x0 + u * (b.x1 - b.x0), b.hy - alt(u) * b.ah]
+export const xy = (u: number, b: Box = BOX): [number, number] => {
+  const a = alt(u)
+  return [b.x0 + u * (b.x1 - b.x0), b.hy - a * b.ah * (a < 0 ? (b.dip ?? 1) : 1)]
+}
 
 /** gen4 sp_path: the path from u0 to u1 in 120 steps, and its length. */
 export function pathOf(u0: number, u1: number, b: Box = BOX, n = 120): { d: string; length: number } {

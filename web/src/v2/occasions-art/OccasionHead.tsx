@@ -27,13 +27,13 @@ function Line({ children }: { children: string }) {
 /** The way to a page of the app. */
 const to = (path: string, open: (p: string) => void) => ({ href: path, onClick: (e: MouseEvent) => (e.preventDefault(), open(path)) })
 
-export default function OccasionHead({ o, lang, next, onOpen }: { o: HomeOccasion; lang: Lang; next: { prayer: string; when: string }; onOpen: (path: string) => void }) {
+export default function OccasionHead({ o, lang, next, onOpen, onFoot }: { o: HomeOccasion; lang: Lang; next: { prayer: string; when: string }; onOpen: (path: string) => void; onFoot?: (cut: number) => void }) {
   const big = useRef<HTMLParagraphElement>(null)
   // a layout effect after the lines' own (a child's come first): their sizes are set
   useLayoutEffect(() => {
     const page = big.current?.closest<HTMLElement>('.mh-page')
-    return page ? watchAir(page) : undefined
-  }, [lang, o.title, o.greeting])
+    return page ? watchAir(page, onFoot) : undefined
+  }, [lang, o.title, o.greeting, onFoot])
   const meaning = o.greeting && lang !== 'ar' ? OCC_ART[lang].greetMeaning : null
   return (
     <>

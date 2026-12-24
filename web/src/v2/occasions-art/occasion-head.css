@@ -2,6 +2,13 @@
  * (--s, MihrabHome.tsx). The air between them is what the screen leaves above the app's bar, shared by their ink (occ-air.ts
  * writes --oa-*; --occ-gap until then, home-occasion.ts occGap), so the next prayer's line is seen on a phone without a
  * scroll. */
+/* on a short screen the hint under the medallion gives its line to the occasion's name and its first line, over the app's bar;
+ * the compass, once it is on, says its word there as ever */
+@media (max-height: 699px) {
+  .mh-page[data-occ] .mh-qlabel.is-off {
+    display: none;
+  }
+}
 /* the band's title in the middle of its cartouche, by its ink */
 .mh-next .mh-band-h > span {
   transform: translateY(var(--oa-title, 0px));

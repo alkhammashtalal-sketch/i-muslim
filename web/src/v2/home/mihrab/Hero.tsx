@@ -4,10 +4,10 @@
 // (time-of-day colour, slow clouds, three ridges), the date block, and the sun path from Fajr to Isha in order B.
 // Drawn at the board's 430 × 600 and scaled as a whole to the screen's width; lowered under the safe area so «مسلم»
 // sits at least 8 pt below its top inset (the Dynamic Island never covers it).
-import { useEffect, useId, useMemo, useRef, type ReactNode, type RefObject } from 'react'
+import { useEffect, useId, useLayoutEffect, useMemo, useRef, type ReactNode, type RefObject } from 'react'
 import GEO from './geometry.gen.json'
-import { Arch, ArchP, G, G2, GD, GL, bandD, cartoucheD, crescentD, lattice, sparklePts, starPts, sunRays, type LatticeShape } from './geo'
-import { BOX, KINDS, THEMES, U0, U1, alt, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type SkyKey, type Times } from './sunpath'
+import { Arch, ArchP, G, G2, GD, GL, LAP, bandD, cartoucheD, crescentD, lattice, sparklePts, starPts, sunRays, type LatticeShape } from './geo'
+import { BOX, KINDS, THEMES, U0, U1, alt, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type Box, type SkyKey, type Times } from './sunpath'
 import type { PrayerKey } from './geo'
 import { moonLit, moonPath } from '../../occasions-art/model'
 
@@ -19,7 +19,9 @@ const APEX = 134
 const ARCH = new Arch(215, 316, 176, APEX, HB, 6, 10)
 const CUSPED = ARCH.cuspedD()
 const ARCH_LINE = ARCH.cuspedD(false)
-const ARCH_INNER = ARCH.offsetD(ARCH.depth + 6)
+/** The thin companion, a lobed arch of its own six units out: the old one, the smooth arch moved out, was cut four times by the
+ *  lobes (the council, 24 December). */
+const ARCH_INNER = new Arch(215, 316, 182, APEX - 8, HB, 6, 10).cuspedD(false)
 const SPANDREL = `M0 0 L430 0 L430 ${HB} L0 ${HB} Z ${CUSPED}`
 const SUN_C = [44, 166] as const
 const MOON_C = [386, 166] as const
@@ -69,12 +71,18 @@ export const LapisPattern = ({ id, w, h }: { id: string; w: number; h: number })
   </pattern>
 )
 
+/** The hero's foot on a short screen (the council, 24 December, item 13): `cut` units less between the horizon and the belt,
+ *  so what stands under the belt comes over the app's bar; everything above the horizon where it was. The hills and their haze
+ *  come up with the foot, and the path under the horizon, with Fajr's and Isha's names on it, keeps as much of its depth as
+ *  leaves their letters 8 over the belt. */
+export const heroFoot = (cut: number): Box => (cut > 0 ? { ...BOX, dip: Math.max(0, Math.min(1, (81 - cut) / 40)) } : BOX)
+
 /** The sky inside the arch (gen5.merged_sky2 at HB 600): the gradient, the stars, the warm glow, three drifting clouds,
  *  the soft lapis veil behind the text, the three ridges and the haze into the paper. */
-function Sky({ sky, times, now }: { sky: SkyKey; times: Times; now: Date }) {
+function Sky({ sky, times, now, cut }: { sky: SkyKey; times: Times; now: Date; cut: number }) {
   const T = THEMES[sky]
   const u = uOf(times, now)
-  const [sx, sy] = xy(u)
+  const [sx, sy] = xy(u, heroFoot(cut))
   const [gx, gy] = sky === 'dusk' ? [xy(prayerU(times, 'maghrib'))[0], BOX.hy + 10] : [sx, sy]
   const r = T.ridges
   const id = useId().replace(/:/g, '')
@@ -83,7 +91,7 @@ function Sky({ sky, times, now }: { sky: SkyKey; times: Times; now: Date }) {
   return (
     <div className="mh-sky" aria-hidden="true" style={{ background: `linear-gradient(180deg,${T.sky})` }}>
       {stars.length > 0 && (
-        <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs">
+        <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs mh-stars">
           {stars.map(([x, y, rr, o], i) => (
             <circle key={i} cx={x} cy={y} r={rr} fill="#fff" opacity={o} />
           ))}
@@ -122,10 +130,12 @@ function Sky({ sky, times, now }: { sky: SkyKey; times: Times; now: Date }) {
             <stop offset="1" stopColor={T.haze} stopOpacity=".9" />
           </linearGradient>
         </defs>
-        <path d={GEO.ridges[0]} fill={`url(#${id}a)`} opacity=".85" />
-        <path d={GEO.ridges[1]} fill={`url(#${id}b)`} opacity=".8" />
-        <path d={GEO.ridges[2]} fill={`url(#${id}c)`} opacity=".75" />
-        <rect x="0" y={HB - 40} width="430" height="40" fill={`url(#${id}h)`} />
+        <g transform={cut ? `translate(0 ${-cut})` : undefined}>
+          <path d={GEO.ridges[0]} fill={`url(#${id}a)`} opacity=".85" />
+          <path d={GEO.ridges[1]} fill={`url(#${id}b)`} opacity=".8" />
+          <path d={GEO.ridges[2]} fill={`url(#${id}c)`} opacity=".75" />
+          <rect x="0" y={HB - 40} width="430" height="40" fill={`url(#${id}h)`} />
+        </g>
       </svg>
     </div>
   )
@@ -139,17 +149,18 @@ const Crescent = ({ x, y, s, color }: { x: number; y: number; s: number; color: 
 )
 
 /** The sun path (gen5.sunpath2 with labels, ltr: order B in every language). `names` and `times` are the language's. */
-function SunPath({ sky, times, now, next, names, at }: { sky: SkyKey; times: Times; now: Date; next: PrayerKey | null; names: Record<PrayerKey, string>; at: Record<PrayerKey, string> }) {
+function SunPath({ sky, times, now, next, names, at, cut }: { sky: SkyKey; times: Times; now: Date; next: PrayerKey | null; names: Record<PrayerKey, string>; at: Record<PrayerKey, string>; cut: number }) {
   const T = THEMES[sky]
   const night = sky === 'night'
   const id = useId().replace(/:/g, '')
   const nowU = uOf(times, now)
-  const full = useMemo(() => pathOf(U0, U1), [])
-  const done = nowU > U0 ? pathOf(U0, Math.min(nowU, U1)) : null
-  const sun = night ? null : sunOf(times, now)
+  const b = useMemo(() => heroFoot(cut), [cut])
+  const full = useMemo(() => pathOf(U0, U1, b), [b])
+  const done = nowU > U0 ? pathOf(U0, Math.min(nowU, U1), b) : null
+  const sun = night ? null : sunOf(times, now, b)
   const sunR = sun?.kind === 'dim' ? 8 * 0.75 : sky === 'noon' ? 7 : 8
   const type = (l: { next: boolean }) => (l.next ? { weight: 700, size: 13 } : { weight: 600, size: 12 })
-  const labels = clearOfSun(labelsOf(times, nowU, next, night), sun, sunR, (l) => labelWidth(`${names[l.k]} ${at[l.k]}`, type(l).weight, type(l).size))
+  const labels = clearOfSun(labelsOf(times, nowU, next, night, b), sun, sunR, (l) => labelWidth(`${names[l.k]} ${at[l.k]}`, type(l).weight, type(l).size))
   return (
     <svg width="430" height={HB} viewBox={`0 0 430 ${HB}`} className="mh-abs mh-path" aria-hidden="true" style={{ overflow: 'visible', direction: 'ltr' }} data-testid="mihrab-sunpath" data-u={nowU.toFixed(3)}>
       <defs>
@@ -163,7 +174,7 @@ function SunPath({ sky, times, now, next, names, at }: { sky: SkyKey; times: Tim
       <path d={full.d} fill="none" stroke={T.fut} strokeWidth="1.3" strokeDasharray="2.5 4.5" strokeLinecap="round" />
       {done && <path className="mh-done" d={done.d} fill="none" stroke={T.past} strokeWidth="2" strokeLinecap="round" style={{ strokeDasharray: Math.round(done.length), ['--L' as string]: Math.round(done.length) }} />}
       {KINDS.map((k) => {
-        const [x, y] = xy(prayerU(times, k))
+        const [x, y] = xy(prayerU(times, k), b)
         return (
           <g key={k} data-prayer={k}>
             {k === next && <circle cx={x.toFixed(1)} cy={y.toFixed(1)} r={k === 'isha' || k === 'fajr' ? 7 : 5.2} fill="none" stroke="#ffd98f" strokeWidth="1.8" />}
@@ -359,6 +370,21 @@ function Frame({ day, arch = 'lobed', crest = 'dawn', occ }: { day: boolean; arc
         </>
       ) : (
         <>
+          {/* the one not lit is seen through: under it its own shape in the lapis, so the lattice does not show in it */}
+          {!sunLit && (
+            <g data-testid="mihrab-sun-ground">
+              {RAYS.map((r, i) => (
+                <line key={i} x1={r.x1} y1={r.y1} x2={r.x2} y2={r.y2} stroke={LAP} strokeWidth={r.w} strokeLinecap="round" />
+              ))}
+              <circle cx={sx} cy={sy} r={14} fill={LAP} stroke={LAP} strokeWidth=".8" />
+            </g>
+          )}
+          {day &&
+            (import.meta.env.VITE_OCC_LANTERNS === 'on' && moonDay ? (
+              <circle cx={mx} cy={my} r={21.8} fill={LAP} data-testid="mihrab-moon-ground" />
+            ) : (
+              <path d={CRESCENT} fill={LAP} stroke={LAP} strokeWidth=".7" data-testid="mihrab-moon-ground" />
+            ))}
           <g opacity={sunLit ? 1 : 0.55} data-testid="mihrab-sun-emblem" data-lit={sunLit ? '1' : '0'}>
             {crest === 'dawn' && sunLit && <circle cx={sx} cy={sy} r={(14 * 4.2).toFixed(1)} fill={`url(#${id}sug)`} style={{ mixBlendMode: 'screen' }} />}
             {RAYS.map((r, i) => (
@@ -420,8 +446,30 @@ export type HeroData = {
   at: Record<PrayerKey, string>
 }
 
+/** The least air between a star and a letter in the mihrab, in points: nearer it is read as a dot of the letter («الأحد» as
+ *  «الأحذ») or as a nought among digits (the council, 24 December). */
+export const STAR_AIR = 10
+/** Puts out the stars that stand within STAR_AIR of any text of the hero, in whatever language it is written. */
+export function hideStars(el: HTMLElement) {
+  const stars = el.querySelectorAll<SVGCircleElement>('.mh-stars circle')
+  if (!stars.length) return
+  const texts: DOMRect[] = []
+  const range = document.createRange()
+  const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+  for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+    if (!n.textContent?.trim() || n.parentElement?.closest('.sr-only, .oa, defs, style')) continue
+    range.selectNodeContents(n)
+    texts.push(...range.getClientRects())
+  }
+  for (const c of stars) {
+    const r = c.getBoundingClientRect()
+    const near = texts.some((t) => Math.hypot(Math.max(t.left - r.right, r.left - t.right, 0), Math.max(t.top - r.bottom, r.top - t.bottom, 0)) < STAR_AIR)
+    if ((c.style.visibility === 'hidden') !== near) c.style.visibility = near ? 'hidden' : ''
+  }
+}
+
 /** The hero at the board's size, scaled to the width by its parent (MihrabHome sets --s). */
-export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn', occ, hang }: { data: HeroData; header: ReactNode; date: ReactNode; still: boolean; arch?: ArchKind; crest?: CrestKind; occ?: HeroOccasion; hang?: (scene: RefObject<HTMLDivElement | null>) => ReactNode }) {
+export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn', occ, hang, cut = 0 }: { data: HeroData; header: ReactNode; date: ReactNode; still: boolean; arch?: ArchKind; crest?: CrestKind; occ?: HeroOccasion; hang?: (scene: RefObject<HTMLDivElement | null>) => ReactNode; cut?: number }) {
   const box = useRef<HTMLDivElement>(null)
   // the motion of the board (the glint once, the path's drawing and the sun's coming) only on the first open of the home
   useEffect(() => {
@@ -430,10 +478,17 @@ export function Hero({ data, header, date, still, arch = 'lobed', crest = 'dawn'
     const t = window.setTimeout(() => el.classList.add('is-drawn'), 4200)
     return () => window.clearTimeout(t)
   }, [])
+  // no star beside a letter (hideStars): with each drawing of the hero, and once its faces are in
+  useLayoutEffect(() => (box.current ? hideStars(box.current) : undefined))
+  useEffect(() => {
+    let on = true
+    void document.fonts?.ready?.then(() => on && box.current && hideStars(box.current))
+    return () => void (on = false)
+  }, [])
   return (
     <div ref={box} className={`mh-hero-in${still ? ' is-still' : ''}`} data-sky={data.sky} data-phase={data.day ? 'day' : 'night'} data-testid="mihrab-hero" data-arch={arch} data-crest={crest}>
-      <Sky sky={data.sky} times={data.times} now={data.now} />
-      <SunPath sky={data.sky} times={data.times} now={data.now} next={data.next} names={data.names} at={data.at} />
+      <Sky sky={data.sky} times={data.times} now={data.now} cut={cut} />
+      <SunPath sky={data.sky} times={data.times} now={data.now} next={data.next} names={data.names} at={data.at} cut={cut} />
       <Frame day={data.day} arch={arch} crest={crest} occ={occ} />
       {hang?.(box)}
       {header}
