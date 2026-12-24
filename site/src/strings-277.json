@@ -59,7 +59,7 @@
    ],
    "widgets": [
     "ودجت على شاشتك",
-    "على الآيفون: الصلاة القادمة، ومسار الشمس، والإفطار في أيام الصيام، والأذكار، والحديث القدسي، وآية اليوم، ومنها ما يظهر على شاشة القفل والساعة. وعلى أندرويد: الصلاة القادمة، ومواقيت اليوم، والتاريخ، وآية اليوم، وحديث اليوم، والمسبحة، والأذكار.",
+    "الصلاة القادمة، ومواقيت اليوم، والتاريخ، وآية اليوم، وحديث اليوم، والمسبحة، والأذكار. وعلى الآيفون أيضًا: مسار الشمس، والإفطار في أيام الصيام، والحديث القدسي، ومن الودجتات ما يظهر على شاشة القفل والساعة.",
     "يومك على الشاشة الرئيسية دون أن تفتح التطبيق."
    ],
    "look": [
@@ -148,7 +148,7 @@
    ],
    "widgets": [
     "Widgets on your screen",
-    "On iPhone: Next prayer, Sun path, Iftar on fasting days, Adhkar, the Qudsi hadith of the day and the Ayah of the day, some of them on the Lock Screen and the watch too. On Android: Next prayer, Today’s times, Date, Ayah of the day, Hadith of the day, Tasbih and Adhkar.",
+    "Next prayer, Today’s times, Date, Ayah of the day, Hadith of the day, Tasbih and Adhkar. On iPhone also: Sun path, Iftar on fasting days and the Qudsi hadith of the day, with some widgets on the Lock Screen and the watch too.",
     "Your day on the Home Screen, without opening the app."
    ],
    "look": [
@@ -234,7 +234,7 @@
    ],
    "widgets": [
     "آپ کی اسکرین پر وجیٹس",
-    "آئی فون پر: اگلی نماز، سورج کا راستہ، روزے کے دنوں میں افطار، اذکار، آج کی حدیثِ قدسی اور آج کی آیت، ان میں سے کچھ لاک اسکرین اور گھڑی پر بھی۔ اور اینڈرائیڈ پر: اگلی نماز، آج کے اوقات، تاریخ، آج کی آیت، آج کی حدیث، تسبیح اور اذکار۔",
+    "اگلی نماز، آج کے اوقات، تاریخ، آج کی آیت، آج کی حدیث، تسبیح اور اذکار۔ اور آئی فون پر مزید: سورج کا راستہ، روزے کے دنوں میں افطار اور آج کی حدیثِ قدسی، اور کچھ وجیٹس لاک اسکرین اور گھڑی پر بھی دکھائی دیتے ہیں۔",
     "ایپ کھولے بغیر آپ کا دن ہوم اسکرین پر۔"
    ],
    "look": [
@@ -320,7 +320,7 @@
    ],
    "widgets": [
     "Widget di layarmu",
-    "Di iPhone: Salat berikutnya, Jalur matahari, Berbuka pada hari puasa, Zikir, Hadis qudsi hari ini, dan Ayat hari ini, sebagian juga di layar kunci dan jam. Di Android: Salat berikutnya, Waktu salat hari ini, Tanggal, Ayat hari ini, Hadis hari ini, Tasbih, dan Zikir.",
+    "Salat berikutnya, Waktu salat hari ini, Tanggal, Ayat hari ini, Hadis hari ini, Tasbih, dan Zikir. Di iPhone juga: Jalur matahari, Berbuka pada hari puasa, dan Hadis qudsi hari ini, dan sebagian widget tampil juga di layar kunci dan jam.",
     "Harimu di layar utama tanpa membuka aplikasi."
    ],
    "look": [
@@ -406,7 +406,7 @@
    ],
    "widgets": [
     "Widget pada skrin anda",
-    "Pada iPhone: Solat seterusnya, Laluan matahari, Berbuka pada hari puasa, Zikir, Hadis qudsi hari ini dan Ayat hari ini, sebahagiannya juga pada skrin kunci dan jam. Pada Android: Solat seterusnya, Waktu solat hari ini, Tarikh, Ayat hari ini, Hadis hari ini, Tasbih dan Zikir.",
+    "Solat seterusnya, Waktu solat hari ini, Tarikh, Ayat hari ini, Hadis hari ini, Tasbih dan Zikir. Pada iPhone juga: Laluan matahari, Berbuka pada hari puasa dan Hadis qudsi hari ini, dan sebahagian widget turut muncul pada skrin kunci dan jam.",
     "Hari anda di skrin utama tanpa membuka aplikasi."
    ],
    "look": [
@@ -492,7 +492,7 @@
    ],
    "widgets": [
     "Ekranında widget’lar",
-    "iPhone’da: Sıradaki namaz, Güneşin yolu, oruç günlerinde İftar, Zikirler, Günün kutsî hadisi ve Günün ayeti; bunlardan bazıları kilit ekranında ve saatte de görünür. Android’de: Sıradaki namaz, Bugünün vakitleri, Tarih, Günün ayeti, Günün hadisi, Tesbih ve Zikirler.",
+    "Sıradaki namaz, Bugünün vakitleri, Tarih, Günün ayeti, Günün hadisi, Tesbih ve Zikirler. iPhone’da ayrıca: Güneşin yolu, oruç günlerinde İftar ve Günün kutsî hadisi; bazı widget’lar kilit ekranında ve saatte de görünür.",
     "Uygulamayı açmadan günün ana ekranda."
    ],
    "look": [
@@ -578,7 +578,7 @@
    ],
    "widgets": [
     "Des widgets sur votre écran",
-    "Sur iPhone : Prochaine prière, Trajectoire du soleil, Iftar les jours de jeûne, Invocations, Hadith qudsi du jour et Verset du jour, certains aussi sur l’écran verrouillé et sur la montre. Sur Android : Prochaine prière, Horaires du jour, Date, Verset du jour, Hadith du jour, Tasbih et Invocations.",
+    "Prochaine prière, Horaires du jour, Date, Verset du jour, Hadith du jour, Tasbih et Invocations. Sur iPhone aussi : Trajectoire du soleil, Iftar les jours de jeûne et Hadith qudsi du jour, et certains widgets s’affichent aussi sur l’écran verrouillé et sur la montre.",
     "Votre journée sur l’écran d’accueil, sans ouvrir l’application."
    ],
    "look": [
@@ -664,7 +664,7 @@
    ],
    "widgets": [
     "Widgets en tu pantalla",
-    "En iPhone: Próxima oración, Trayectoria del sol, Iftar en los días de ayuno, Adhkar, Hadiz qudsi del día y Aleya del día, algunos también en la pantalla de bloqueo y en el reloj. En Android: Próxima oración, Horarios de hoy, Fecha, Aleya del día, Hadiz del día, Tasbih y Adhkar.",
+    "Próxima oración, Horarios de hoy, Fecha, Aleya del día, Hadiz del día, Tasbih y Adhkar. En iPhone, además: Trayectoria del sol, Iftar en los días de ayuno y Hadiz qudsi del día, y algunos widgets aparecen también en la pantalla de bloqueo y en el reloj.",
     "Tu día en la pantalla de inicio, sin abrir la aplicación."
    ],
    "look": [
@@ -750,7 +750,7 @@
    ],
    "widgets": [
     "আপনার স্ক্রিনে উইজেট",
-    "আইফোনে: পরবর্তী নামাজ, সূর্যের পথ, রোজার দিনে ইফতার, যিকির, আজকের হাদীসে কুদসী ও আজকের আয়াত; এর কিছু লক স্ক্রিন ও ঘড়িতেও দেখা যায়। অ্যান্ড্রয়েডে: পরবর্তী নামাজ, আজকের সময়সূচি, তারিখ, আজকের আয়াত, আজকের হাদীস, তাসবিহ ও যিকির।",
+    "পরবর্তী নামাজ, আজকের সময়সূচি, তারিখ, আজকের আয়াত, আজকের হাদীস, তাসবিহ ও যিকির। আইফোনে আরও: সূর্যের পথ, রোজার দিনে ইফতার ও আজকের হাদীসে কুদসী, আর কিছু উইজেট লক স্ক্রিন ও ঘড়িতেও দেখা যায়।",
     "অ্যাপ না খুলেই আপনার দিন হোম স্ক্রিনে।"
    ],
    "look": [
@@ -836,7 +836,7 @@
    ],
    "widgets": [
     "आपकी स्क्रीन पर विजेट",
-    "आईफ़ोन पर: अगली नमाज़, सूर्य-पथ, रोज़े के दिनों में इफ़्तार, अज़कार, आज की हदीस-ए-क़ुदसी और आज की आयत; इनमें से कुछ लॉक स्क्रीन और घड़ी पर भी। एंड्रॉइड पर: अगली नमाज़, आज के समय, तारीख़, आज की आयत, आज की हदीस, तस्बीह और अज़कार।",
+    "अगली नमाज़, आज के समय, तारीख़, आज की आयत, आज की हदीस, तस्बीह और अज़कार। आईफ़ोन पर यह भी: सूर्य-पथ, रोज़े के दिनों में इफ़्तार और आज की हदीस-ए-क़ुदसी, और कुछ विजेट लॉक स्क्रीन और घड़ी पर भी दिखते हैं।",
     "ऐप खोले बिना आपका दिन होम स्क्रीन पर।"
    ],
    "look": [
@@ -922,7 +922,7 @@
    ],
    "widgets": [
     "ویجت روی صفحه‌ات",
-    "در آیفون: نماز بعدی، مسیر خورشید، افطار در روزهای روزه، اذکار، حدیث قدسی روز و آیهٔ روز؛ برخی از آن‌ها روی صفحهٔ قفل و ساعت هم دیده می‌شوند. در اندروید: نماز بعدی، اوقات امروز، تاریخ، آیهٔ روز، حدیث روز، تسبیح و اذکار.",
+    "نماز بعدی، اوقات امروز، تاریخ، آیهٔ روز، حدیث روز، تسبیح و اذکار. در آیفون همچنین: مسیر خورشید، افطار در روزهای روزه و حدیث قدسی روز، و برخی ویجت‌ها روی صفحهٔ قفل و ساعت هم دیده می‌شوند.",
     "روزت روی صفحهٔ اصلی، بی‌آنکه برنامه را باز کنی."
    ],
    "look": [
@@ -1008,7 +1008,7 @@
    ],
    "widgets": [
     "Виджеты на вашем экране",
-    "На iPhone: «Следующая молитва», «Путь солнца», «Ифтар» в дни поста, «Азкары», «Хадис кудси дня» и «Аят дня»; часть из них — и на экране блокировки и на часах. На Android: «Следующая молитва», «Время на сегодня», «Дата», «Аят дня», «Хадис дня», «Тасбих» и «Азкары».",
+    "«Следующая молитва», «Время на сегодня», «Дата», «Аят дня», «Хадис дня», «Тасбих» и «Азкары». На iPhone ещё: «Путь солнца», «Ифтар» в дни поста и «Хадис кудси дня», а некоторые виджеты видны и на экране блокировки и на часах.",
     "Ваш день на главном экране, не открывая приложение."
    ],
    "look": [
@@ -1094,7 +1094,7 @@
    ],
    "widgets": [
     "屏幕上的小组件",
-    "iPhone 上有：下一番礼拜、太阳轨迹、斋戒日的开斋、记念词、每日神圣圣训和每日经文，其中一些还显示在锁定屏幕和手表上。Android 上有：下一番礼拜、今日时间、日期、每日经文、每日圣训、赞念和记念词。",
+    "下一番礼拜、今日时间、日期、每日经文、每日圣训、赞念和记念词。iPhone 上还有：太阳轨迹、斋戒日的开斋和每日神圣圣训，其中一些小组件还显示在锁定屏幕和手表上。",
     "不打开应用，主屏幕上就有你的一天。"
    ],
    "look": [
@@ -1180,7 +1180,7 @@
    ],
    "widgets": [
     "Wijeti kwenye skrini yako",
-    "Kwenye iPhone: Swala inayofuata, Njia ya jua, Futari siku za funga, Adhkari, Hadithi Qudsi ya siku na Aya ya siku, na baadhi yake huonekana pia kwenye skrini iliyofungwa na kwenye saa. Kwenye Android: Swala inayofuata, Nyakati za leo, Tarehe, Aya ya siku, Hadithi ya siku, Tasbihi na Adhkari.",
+    "Swala inayofuata, Nyakati za leo, Tarehe, Aya ya siku, Hadithi ya siku, Tasbihi na Adhkari. Kwenye iPhone pia: Njia ya jua, Futari siku za funga na Hadithi Qudsi ya siku, na baadhi ya wijeti huonekana pia kwenye skrini iliyofungwa na kwenye saa.",
     "Siku yako kwenye skrini ya nyumbani bila kufungua programu."
    ],
    "look": [
@@ -1266,7 +1266,7 @@
    ],
    "widgets": [
     "Widget a allonka",
-    "A iPhone: Sallah ta gaba, Hanyar rana, Buɗa baki a ranakun azumi, Zikirai, Hadisin Ƙudusi na yini da Ayar yini, wasu daga cikinsu kuma a allon kulle da agogo. A Android: Sallah ta gaba, Lokutan yau, Kwanan wata, Ayar yini, Hadisin yini, Tasbihi da Zikirai.",
+    "Sallah ta gaba, Lokutan yau, Kwanan wata, Ayar yini, Hadisin yini, Tasbihi da Zikirai. A iPhone kuma: Hanyar rana, Buɗa baki a ranakun azumi da Hadisin Ƙudusi na yini, kuma wasu widget suna bayyana a allon kulle da agogo.",
     "Ranarka a allon gida ba tare da buɗe manhajar ba."
    ],
    "look": [
@@ -1352,7 +1352,7 @@
    ],
    "widgets": [
     "Widgets auf deinem Bildschirm",
-    "Auf dem iPhone: Nächstes Gebet, Sonnenbahn, Iftar an Fastentagen, Adhkar, Hadith Qudsi des Tages und Vers des Tages, einige davon auch auf dem Sperrbildschirm und auf der Uhr. Auf Android: Nächstes Gebet, Heutige Zeiten, Datum, Vers des Tages, Hadith des Tages, Tasbih und Adhkar.",
+    "Nächstes Gebet, Heutige Zeiten, Datum, Vers des Tages, Hadith des Tages, Tasbih und Adhkar. Auf dem iPhone außerdem: Sonnenbahn, Iftar an Fastentagen und Hadith Qudsi des Tages, und einige Widgets erscheinen auch auf dem Sperrbildschirm und auf der Uhr.",
     "Dein Tag auf dem Home-Bildschirm, ohne die App zu öffnen."
    ],
    "look": [
@@ -1438,7 +1438,7 @@
    ],
    "widgets": [
     "ستاسو په پرده ویجټونه",
-    "په آیفون کې: راتلونکی لمونځ، د لمر لار، د روژې په ورځو کې روژه ماتی، اذکار، د ورځې قدسي حدیث او د ورځې آیت، ځینې یې د قلف په پاڼه او ساعت کې هم. په انډرایډ کې: راتلونکی لمونځ، د نن وختونه، نېټه، د ورځې آیت، د ورځې حدیث، تسبیح او اذکار.",
+    "راتلونکی لمونځ، د نن وختونه، نېټه، د ورځې آیت، د ورځې حدیث، تسبیح او اذکار. په آیفون کې سربېره: د لمر لار، د روژې په ورځو کې روژه ماتی او د ورځې قدسي حدیث، او ځینې ویجټونه د قلف په پاڼه او ساعت کې هم ښکاري.",
     "ستاسو ورځ د کور په پرده، پرته له دې چې اپ پرانیزئ."
    ],
    "look": [
@@ -1524,7 +1524,7 @@
    ],
    "widgets": [
     "Экранингизда виджетлар",
-    "iPhone’да: Навбатдаги намоз, Қуёш йўли, рўза кунларида Ифтор, Зикрлар, Кун қудсий ҳадиси ва Кун ояти; улардан айримлари қулф экрани ва соатда ҳам кўринади. Android’да: Навбатдаги намоз, Бугунги вақтлар, Сана, Кун ояти, Кун ҳадиси, Тасбеҳ ва Зикрлар.",
+    "Навбатдаги намоз, Бугунги вақтлар, Сана, Кун ояти, Кун ҳадиси, Тасбеҳ ва Зикрлар. iPhone’да яна: Қуёш йўли, рўза кунларида Ифтор ва Кун қудсий ҳадиси; айрим виджетлар қулф экрани ва соатда ҳам кўринади.",
     "Иловани очмасдан кунингиз бош экранда."
    ],
    "look": [
@@ -1610,7 +1610,7 @@
    ],
    "widgets": [
     "Widgeti na tvom ekranu",
-    "Na iPhoneu: Sljedeći namaz, Putanja sunca, Iftar u danima posta, Zikrovi, Hadis kudsi dana i Ajet dana, neki od njih i na zaključanom ekranu i satu. Na Androidu: Sljedeći namaz, Današnja vremena, Datum, Ajet dana, Hadis dana, Tespih i Zikrovi.",
+    "Sljedeći namaz, Današnja vremena, Datum, Ajet dana, Hadis dana, Tespih i Zikrovi. Na iPhoneu još: Putanja sunca, Iftar u danima posta i Hadis kudsi dana, a neki se widgeti prikazuju i na zaključanom ekranu i satu.",
     "Tvoj dan na početnom ekranu, bez otvaranja aplikacije."
    ],
    "look": [
@@ -1696,7 +1696,7 @@
    ],
    "widgets": [
     "Widget-yo shaashaddaada",
-    "iPhone-ka: Salaadda xigta, Jidka qorraxda, Afurka maalmaha soonka, Adkaarta, Xadiiska Qudsiga ee maalinta iyo Aayadda maalinta, qaarkoodna waxay sidoo kale ka muuqdaan shaashadda quful iyo saacadda. Android-ka: Salaadda xigta, Waqtiyada maanta, Taariikhda, Aayadda maalinta, Xadiiska maalinta, Tasbiix iyo Adkaarta.",
+    "Salaadda xigta, Waqtiyada maanta, Taariikhda, Aayadda maalinta, Xadiiska maalinta, Tasbiix iyo Adkaarta. iPhone-ka sidoo kale: Jidka qorraxda, Afurka maalmaha soonka iyo Xadiiska Qudsiga ee maalinta, qaar ka mid ah widget-yaduna waxay ka muuqdaan shaashadda quful iyo saacadda.",
     "Maalintaada shaashadda hore adigoon furin app-ka."
    ],
    "look": [
@@ -1782,7 +1782,7 @@
    ],
    "widgets": [
     "በማያዎ ላይ ዊጀቶች",
-    "በአይፎን ላይ፦ የሚቀጥለው ሶላት፣ የፀሐይ መንገድ፣ በጾም ቀናት ኢፍጣር፣ አዝካር፣ የዕለቱ ቁድሲ ሐዲሥና የዕለቱ አንቀጽ፤ ከእነዚህ የተወሰኑት በመቆለፊያ ማያና በሰዓትም ይታያሉ። በአንድሮይድ ላይ፦ የሚቀጥለው ሶላት፣ የዛሬ ሰዓታት፣ ቀን፣ የዕለቱ አንቀጽ፣ የዕለቱ ሐዲሥ፣ ተስቢሕና አዝካር።",
+    "የሚቀጥለው ሶላት፣ የዛሬ ሰዓታት፣ ቀን፣ የዕለቱ አንቀጽ፣ የዕለቱ ሐዲሥ፣ ተስቢሕና አዝካር። በአይፎን ላይ ደግሞ፦ የፀሐይ መንገድ፣ በጾም ቀናት ኢፍጣርና የዕለቱ ቁድሲ ሐዲሥ፤ አንዳንድ ዊጀቶች በመቆለፊያ ማያና በሰዓትም ይታያሉ።",
     "መተግበሪያውን ሳይከፍቱ ቀንዎ በመነሻ ማያ ላይ።"
    ],
    "look": [
@@ -1868,7 +1868,7 @@
    ],
    "widgets": [
     "Àwọn widget lórí ojú-ìbojú rẹ",
-    "Lórí iPhone: Irun to kan, Ọ̀nà òòrùn, Ìṣínu ní àwọn ọjọ́ ààwẹ̀, Awọn iranti, Hadiisi Qudsi ti oni àti Aaya ti oni, àwọn kan nínú wọn tún máa ń hàn lórí ojú-ìbojú títìpa àti aago ọwọ́. Lórí Android: Irun to kan, Awọn akoko oni, Ọjọ, Aaya ti oni, Hadiisi ti oni, Tasbiih àti Awọn iranti.",
+    "Irun to kan, Awọn akoko oni, Ọjọ, Aaya ti oni, Hadiisi ti oni, Tasbiih àti Awọn iranti. Lórí iPhone bákan náà: Ọ̀nà òòrùn, Ìṣínu ní àwọn ọjọ́ ààwẹ̀ àti Hadiisi Qudsi ti oni, àwọn widget kan sì tún máa ń hàn lórí ojú-ìbojú títìpa àti aago ọwọ́.",
     "Ọjọ́ rẹ lórí ojú-ìbojú ilé láìṣí áàpù."
    ],
    "look": [
@@ -1954,7 +1954,7 @@
    ],
    "widgets": [
     "Mga widget sa iyong screen",
-    "Sa iPhone: Susunod na ṣalāh, Landas ng araw sa langit, Ifṭār sa mga araw ng pag-aayuno, Adhkār, Ḥadīth Qudsī ng araw at Talata ng araw; ang ilan sa mga ito ay nasa Lock Screen at sa relo rin. Sa Android: Susunod na ṣalāh, Mga oras ngayong araw, Petsa, Talata ng araw, Ḥadīth ng araw, Tasbīḥ at Adhkār.",
+    "Susunod na ṣalāh, Mga oras ngayong araw, Petsa, Talata ng araw, Ḥadīth ng araw, Tasbīḥ at Adhkār. Sa iPhone mayroon ding: Landas ng araw sa langit, Ifṭār sa mga araw ng pag-aayuno at Ḥadīth Qudsī ng araw, at ang ilang widget ay nasa Lock Screen at sa relo rin.",
     "Ang araw mo sa Home Screen nang hindi binubuksan ang app."
    ],
    "look": [
@@ -2040,7 +2040,7 @@
    ],
    "widgets": [
     "உங்கள் திரையில் விட்ஜெட்கள்",
-    "ஐஃபோனில்: அடுத்த தொழுகை, சூரியனின் பாதை, நோன்பு நாட்களில் இஃப்தார், அத்கார், இன்றைய ஹதீஸ் குத்ஸீ, இன்றைய வசனம்; இவற்றில் சில பூட்டுத் திரையிலும் கடிகாரத்திலும் தோன்றும். ஆண்ட்ராய்டில்: அடுத்த தொழுகை, இன்றைய நேரங்கள், தேதி, இன்றைய வசனம், இன்றைய ஹதீஸ், தஸ்பீஹ், அத்கார்.",
+    "அடுத்த தொழுகை, இன்றைய நேரங்கள், தேதி, இன்றைய வசனம், இன்றைய ஹதீஸ், தஸ்பீஹ், அத்கார். ஐஃபோனில் கூடுதலாக: சூரியனின் பாதை, நோன்பு நாட்களில் இஃப்தார், இன்றைய ஹதீஸ் குத்ஸீ; சில விட்ஜெட்கள் பூட்டுத் திரையிலும் கடிகாரத்திலும் தோன்றும்.",
     "செயலியைத் திறக்காமலே உங்கள் நாள் முகப்புத் திரையில்."
    ],
    "look": [
@@ -2126,7 +2126,7 @@
    ],
    "widgets": [
     "നിങ്ങളുടെ സ്ക്രീനിൽ വിജറ്റുകൾ",
-    "ഐഫോണിൽ: അടുത്ത നമസ്കാരം, സൂര്യന്റെ പാത, നോമ്പുള്ള ദിവസങ്ങളിൽ നോമ്പുതുറ, അദ്കാർ, ഇന്നത്തെ ഹദീസ് ഖുദ്സി, ഇന്നത്തെ ആയത്ത്; ഇവയിൽ ചിലത് ലോക്ക് സ്ക്രീനിലും വാച്ചിലും കാണാം. ആൻഡ്രോയിഡിൽ: അടുത്ത നമസ്കാരം, ഇന്നത്തെ സമയങ്ങൾ, തീയതി, ഇന്നത്തെ ആയത്ത്, ഇന്നത്തെ ഹദീസ്, തസ്ബീഹ്, അദ്കാർ.",
+    "അടുത്ത നമസ്കാരം, ഇന്നത്തെ സമയങ്ങൾ, തീയതി, ഇന്നത്തെ ആയത്ത്, ഇന്നത്തെ ഹദീസ്, തസ്ബീഹ്, അദ്കാർ. ഐഫോണിൽ കൂടാതെ: സൂര്യന്റെ പാത, നോമ്പുള്ള ദിവസങ്ങളിൽ നോമ്പുതുറ, ഇന്നത്തെ ഹദീസ് ഖുദ്സി; ചില വിജറ്റുകൾ ലോക്ക് സ്ക്രീനിലും വാച്ചിലും കാണാം.",
     "ആപ്പ് തുറക്കാതെ തന്നെ നിങ്ങളുടെ ദിവസം ഹോം സ്ക്രീനിൽ."
    ],
    "look": [
@@ -2212,7 +2212,7 @@
    ],
    "widgets": [
     "ویجێت لەسەر شاشەکەت",
-    "لە ئایفۆن: نوێژی داهاتوو، ڕێڕەوی خۆر، بەربانگ لە ڕۆژانی ڕۆژوودا، زیکرەکان، فەرموودەی قودسیی ڕۆژ و ئایەتی ڕۆژ، هەندێکیان لەسەر شاشەی قوفڵ و کاتژمێریش دەردەکەون. لە ئەندرۆید: نوێژی داهاتوو، کاتەکانی ئەمڕۆ، ڕێکەوت، ئایەتی ڕۆژ، فەرموودەی ڕۆژ، تەسبیح و زیکرەکان.",
+    "نوێژی داهاتوو، کاتەکانی ئەمڕۆ، ڕێکەوت، ئایەتی ڕۆژ، فەرموودەی ڕۆژ، تەسبیح و زیکرەکان. لە ئایفۆن هەروەها: ڕێڕەوی خۆر، بەربانگ لە ڕۆژانی ڕۆژوودا و فەرموودەی قودسیی ڕۆژ، و هەندێک ویجێت لەسەر شاشەی قوفڵ و کاتژمێریش دەردەکەون.",
     "ڕۆژەکەت لەسەر شاشەی سەرەکی بێ ئەوەی ئەپەکە بکەیتەوە."
    ],
    "look": [
@@ -2298,7 +2298,7 @@
    ],
    "widgets": [
     "วิดเจ็ตบนหน้าจอของคุณ",
-    "บน iPhone: ละหมาดเวลาถัดไป เส้นทางดวงอาทิตย์ ละศีลอดในวันถือศีลอด อัซการ หะดีษกุดสีย์ประจำวัน และอายะฮ์ประจำวัน บางรายการแสดงบนหน้าจอล็อกและนาฬิกาด้วย บน Android: ละหมาดเวลาถัดไป เวลาละหมาดวันนี้ วันที่ อายะฮ์ประจำวัน หะดีษประจำวัน ตัสเบียะห์ และอัซการ",
+    "ละหมาดเวลาถัดไป เวลาละหมาดวันนี้ วันที่ อายะฮ์ประจำวัน หะดีษประจำวัน ตัสเบียะห์ และอัซการ บน iPhone ยังมี: เส้นทางดวงอาทิตย์ ละศีลอดในวันถือศีลอด และหะดีษกุดสีย์ประจำวัน โดยวิดเจ็ตบางรายการแสดงบนหน้าจอล็อกและนาฬิกาด้วย",
     "วันของคุณบนหน้าจอโฮมโดยไม่ต้องเปิดแอป"
    ],
    "look": [
@@ -2384,7 +2384,7 @@
    ],
    "widgets": [
     "Tiện ích trên màn hình",
-    "Trên iPhone: Lễ nguyện Salah tiếp theo, Đường đi của mặt trời, Xả chay vào ngày nhịn chay, Azkar, Hadith Qudsi trong ngày và Câu Kinh trong ngày, một số còn hiện trên màn hình khóa và đồng hồ. Trên Android: Lễ nguyện Salah tiếp theo, Giờ lễ nguyện hôm nay, Ngày, Câu Kinh trong ngày, Hadith trong ngày, Tasbih và Azkar.",
+    "Lễ nguyện Salah tiếp theo, Giờ lễ nguyện hôm nay, Ngày, Câu Kinh trong ngày, Hadith trong ngày, Tasbih và Azkar. Trên iPhone còn có: Đường đi của mặt trời, Xả chay vào ngày nhịn chay và Hadith Qudsi trong ngày, một số tiện ích còn hiện trên màn hình khóa và đồng hồ.",
     "Ngày của bạn trên màn hình chính mà không cần mở ứng dụng."
    ],
    "look": [
@@ -2470,7 +2470,7 @@
    ],
    "widgets": [
     "画面にウィジェットを",
-    "iPhoneでは：次の礼拝、太陽の軌道、断食の日のイフタール、ズィクル、今日のハディース・クドスィー、今日のアーヤ。一部はロック画面や時計にも表示されます。Androidでは：次の礼拝、今日の時刻、日付、今日のアーヤ、今日のハディース、タスビーフ、ズィクル。",
+    "次の礼拝、今日の時刻、日付、今日のアーヤ、今日のハディース、タスビーフ、ズィクル。iPhoneではさらに：太陽の軌道、断食の日のイフタール、今日のハディース・クドスィー。一部のウィジェットはロック画面や時計にも表示されます。",
     "アプリを開かずに、ホーム画面であなたの一日を。"
    ],
    "look": [
@@ -2556,7 +2556,7 @@
    ],
    "widgets": [
     "Widgets no seu ecrã",
-    "No iPhone: Próxima oração, Trajetória do sol, Iftar nos dias de jejum, Adhkar, Hadith qudsi do dia e Versículo do dia, alguns também no ecrã bloqueado e no relógio. No Android: Próxima oração, Horários de hoje, Data, Versículo do dia, Hadith do dia, Tasbih e Adhkar.",
+    "Próxima oração, Horários de hoje, Data, Versículo do dia, Hadith do dia, Tasbih e Adhkar. No iPhone também: Trajetória do sol, Iftar nos dias de jejum e Hadith qudsi do dia, e alguns widgets aparecem também no ecrã bloqueado e no relógio.",
     "O seu dia no ecrã principal, sem abrir a aplicação."
    ],
    "look": [
@@ -2642,7 +2642,7 @@
    ],
    "widgets": [
     "Widget sul tuo schermo",
-    "Su iPhone: Prossima preghiera, Percorso del sole, Iftar nei giorni di digiuno, Adhkar, Hadith qudsi del giorno e Versetto del giorno, alcuni anche sulla schermata di blocco e sull’orologio. Su Android: Prossima preghiera, Orari di oggi, Data, Versetto del giorno, Hadith del giorno, Tasbih e Adhkar.",
+    "Prossima preghiera, Orari di oggi, Data, Versetto del giorno, Hadith del giorno, Tasbih e Adhkar. Su iPhone anche: Percorso del sole, Iftar nei giorni di digiuno e Hadith qudsi del giorno, e alcuni widget compaiono anche sulla schermata di blocco e sull’orologio.",
     "La tua giornata sulla schermata Home, senza aprire l’app."
    ],
    "look": [
@@ -2728,7 +2728,7 @@
    ],
    "widgets": [
     "Ekranında vidjetlər",
-    "iPhone-da: Növbəti namaz, Günəşin yolu, oruc günlərində İftar, Zikrlər, Günün qüdsi hədisi və Günün ayəsi; bəziləri kilid ekranında və saatda da görünür. Android-də: Növbəti namaz, Bugünkü vaxtlar, Tarix, Günün ayəsi, Günün hədisi, Təsbeh və Zikrlər.",
+    "Növbəti namaz, Bugünkü vaxtlar, Tarix, Günün ayəsi, Günün hədisi, Təsbeh və Zikrlər. iPhone-da həmçinin: Günəşin yolu, oruc günlərində İftar və Günün qüdsi hədisi; bəzi vidjetlər kilid ekranında və saatda da görünür.",
     "Tətbiqi açmadan günün ana ekranda."
    ],
    "look": [
@@ -2814,7 +2814,7 @@
    ],
    "widgets": [
     "Экраныңыздағы виджеттер",
-    "iPhone-да: келесі намаз, күннің жолы, ораза күндеріндегі ауызашар, зікірлер, күннің құдси хадисі және күннің аяты; олардың кейбірі құлып экраны мен сағатта да көрінеді. Android-та: келесі намаз, бүгінгі уақыттар, күн-ай, күннің аяты, күннің хадисі, тәспі және зікірлер.",
+    "Келесі намаз, бүгінгі уақыттар, күн-ай, күннің аяты, күннің хадисі, тәспі және зікірлер. iPhone-да тағы: күннің жолы, ораза күндеріндегі ауызашар және күннің құдси хадисі; кейбір виджеттер құлып экраны мен сағатта да көрінеді.",
     "Қолданбаны ашпай-ақ күніңіз басты экранда."
    ],
    "look": [
@@ -2942,7 +2942,7 @@
    ],
    "widgets": [
     "Wîdget li ser ekrana te",
-    "Li ser iPhone: nimêja din, rêya rojê, fitar di rojên rojiyê de, zikir, hedîsa qudsî ya rojê û ayeta rojê; hin ji wan li ser ekrana kilîtkirî û li ser saetê jî xuya dibin. Li ser Android: nimêja din, demên îro, dîrok, ayeta rojê, hedîsa rojê, tizbî û zikir.",
+    "Nimêja din, demên îro, dîrok, ayeta rojê, hedîsa rojê, tizbî û zikir. Li ser iPhone herwiha: rêya rojê, fitar di rojên rojiyê de û hedîsa qudsî ya rojê, û hin wîdget li ser ekrana kilîtkirî û li ser saetê jî xuya dibin.",
     "Roja te li ser ekrana sereke bêyî vekirina sepanê."
    ],
    "look": [
@@ -3070,7 +3070,7 @@
    ],
    "widgets": [
     "Экраныңыздагы виджеттер",
-    "iPhone’до: кийинки намаз, күндүн жолу, орозо күндөрүндөгү ооз ачуу, зикирлер, күндүн кудси хадиси жана күндүн аяты; алардын айрымдары кулпу экранында жана саатта да көрүнөт. Android’де: кийинки намаз, бүгүнкү убакыттар, дата, күндүн аяты, күндүн хадиси, тасбих жана зикирлер.",
+    "Кийинки намаз, бүгүнкү убакыттар, дата, күндүн аяты, күндүн хадиси, тасбих жана зикирлер. iPhone’до дагы: күндүн жолу, орозо күндөрүндөгү ооз ачуу жана күндүн кудси хадиси; айрым виджеттер кулпу экранында жана саатта да көрүнөт.",
     "Тиркемени ачпай эле күнүңүз башкы экранда."
    ],
    "look": [
@@ -3198,7 +3198,7 @@
    ],
    "widgets": [
     "Widget-e në ekranin tënd",
-    "Në iPhone: namazi i radhës, rruga e diellit, iftari në ditët e agjërimit, dhikret, hadithi kudsij i ditës dhe ajeti i ditës; disa prej tyre shfaqen edhe në ekranin e kyçjes dhe në orë. Në Android: namazi i radhës, kohët e sotme, data, ajeti i ditës, hadithi i ditës, tesbihu dhe dhikret.",
+    "Namazi i radhës, kohët e sotme, data, ajeti i ditës, hadithi i ditës, tesbihu dhe dhikret. Në iPhone edhe: rruga e diellit, iftari në ditët e agjërimit dhe hadithi kudsij i ditës, dhe disa widget-e shfaqen edhe në ekranin e kyçjes dhe në orë.",
     "Dita jote në ekranin kryesor pa hapur aplikacionin."
    ],
    "look": [
@@ -3326,7 +3326,7 @@
    ],
    "widgets": [
     "Виҷетҳо дар экрани шумо",
-    "Дар iPhone: намози навбатӣ, роҳи офтоб, ифтор дар рӯзҳои рӯза, зикрҳо, ҳадиси қудсии рӯз ва ояти рӯз; баъзеи онҳо дар экрани қулф ва соат низ намоён мешаванд. Дар Android: намози навбатӣ, вақтҳои имрӯз, сана, ояти рӯз, ҳадиси рӯз, тасбеҳ ва зикрҳо.",
+    "Намози навбатӣ, вақтҳои имрӯз, сана, ояти рӯз, ҳадиси рӯз, тасбеҳ ва зикрҳо. Дар iPhone боз: роҳи офтоб, ифтор дар рӯзҳои рӯза ва ҳадиси қудсии рӯз; баъзе виҷетҳо дар экрани қулф ва соат низ намоён мешаванд.",
     "Рӯзи шумо дар экрани асосӣ бе кушодани барнома."
    ],
    "look": [
@@ -3454,7 +3454,7 @@
    ],
    "widgets": [
     "Ekranyňyzda widgetler",
-    "iPhone-da: indiki namaz, günüň ýoly, oraza günlerinde agzaçar, zikirler, günüň kudsy hadysy we günüň aýaty; olaryň käbiri gulp ekranynda we sagatda hem görünýär. Android-de: indiki namaz, şu günki wagtlar, sene, günüň aýaty, günüň hadysy, tesbih we zikirler.",
+    "Indiki namaz, şu günki wagtlar, sene, günüň aýaty, günüň hadysy, tesbih we zikirler. iPhone-da ýene: günüň ýoly, oraza günlerinde agzaçar we günüň kudsy hadysy; käbir widgetler gulp ekranynda we sagatda hem görünýär.",
     "Programmany açmazdan günüňiz baş ekranda."
    ],
    "look": [
