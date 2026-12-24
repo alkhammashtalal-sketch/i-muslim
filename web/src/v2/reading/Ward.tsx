@@ -18,6 +18,7 @@ import { toWesternDigits } from '../../i18n/digits'
 import { clampKhatmaDays, KHATMA_DEFAULT_DAYS, KHATMA_MIN_DAYS, KHATMA_SUGGESTED_DAYS } from '../wird/model'
 import { WIRD } from '../wird/strings'
 import { KhatmaHadiths } from '../wird/KhatmaHadiths'
+import { pagesPerPrayer } from '../wird/per-prayer'
 import { InStyle } from '../in-style'
 
 // «ختمتي» (add-ons 0072-add154 §٢, 0072-add163 §٢.2; board E1): a month by default, seven days shown as suggested, any
@@ -146,7 +147,7 @@ export function Ward() {
             <div style={{ fontSize: '0.9375rem', marginTop: 2 }}>{fmt(r.wardFromTo, { from: label(today.from), to: label(today.to) })}</div>
             {perPrayer >= 1 && (
               <div className="rd-row-sub" data-testid="per-prayer">
-                {fmt(W.perPrayer, { n: num(perPrayer) })}
+                {pagesPerPrayer(perPrayer, lang)}
               </div>
             )}
             {first?.key === key && (

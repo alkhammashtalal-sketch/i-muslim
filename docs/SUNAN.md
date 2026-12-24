@@ -8,18 +8,20 @@ Arabic and English reviewed, the eight others machine translation like the rest 
 
 | Prayer | The line in Arabic |
 |---|---|
-| الفجر | «٢ قبلها ✦ الفرض ٢» |
-| الظهر | «٤ قبلها ✦ الفرض ٤ ✦ ٢ بعدها» |
+| الفجر | «قبلها ٢، الفرض ٢» |
+| الظهر | «قبلها ٤، الفرض ٤، بعدها ٢» |
 | العصر | «الفرض ٤» |
-| المغرب | «الفرض ٣ ✦ ٢ بعدها» |
-| العشاء | «الفرض ٤ ✦ ٢ بعدها» |
+| المغرب | «الفرض ٣، بعدها ٢» |
+| العشاء | «الفرض ٤، بعدها ٢» |
 
-The add-on wrote «·» between the parts; in Arabic the app writes «✦» (add-on 0072-add23 §4.4, `arabic-marks.ts`
-`sepOf`), since «·» beside Arabic-Indic digits reads as a zero: «الفرض ٣ · ٢ بعدها» as «٣٠٢». Other languages keep «·».
+The add-on wrote «·» between the parts; in Arabic the app writes the Arabic comma (`web/src/i18n/digits.ts`
+`countSepOf`), since «·» beside Arabic-Indic digits reads as a zero («الفرض ٣ · بعدها ٢» as «٣٠»), and «✦», which
+stood there by add-on 0072-add23 §4.4, as a plus (the council of 24 December 2026). Its second list put «قبلها» and
+«بعدها» before their numbers, as «الفرض ٤» has its own. Other languages keep «·» and their own order.
 
 - Sunrise, the middle of the night and the last third have no line.
 - Friday (add-on 0072-add67 §1, correcting add59's «nothing changes»): the Dhuhr row becomes «الجمعة», with
-  «الفرض ٢ ✦ ٤ بعدها» under it («Fard 2 · 4 after» in English) and no «قبلها»; the other days keep «الظهر» and its
+  «الفرض ٢، بعدها ٤» under it («Fard 2 · 4 after» in English) and no «قبلها»; the other days keep «الظهر» and its
   line. Read aloud: «الجمعة، ١٢:٠٢ م، الفرض ركعتان، أربع ركعات بعدها». Friday is the day's own weekday in the place's
   time zone. In the large widget the row's name, and the header's when Dhuhr is next, come from the file's
   `sunan.name`, and the times page's next-prayer card says «الجمعة» too; the time's `name` stays «الظهر», so the small
@@ -103,7 +105,7 @@ and begins «أما الظهر فالرواتب…», as above. The full answer:
 
 ## Where the sources are shown in the app
 
-The prayer times page has a line under the times, «السنن الرواتب ✦ الأحاديث والفتوى», that opens a sheet with
+The prayer times page has a line under the times, «السنن الرواتب، الأحاديث والفتوى», that opens a sheet with
 the three hadiths, each by its HadeethEnc `title` (in the interface's language where our data has it, else the Arabic
 one marked as Arabic; 65715 is in Arabic only; the later interface languages' titles are HadeethEnc's own in each, taken
 as they are by add-on 0072-add158 §1.6), its attribution and grade as HadeethEnc gives them, and a button to its

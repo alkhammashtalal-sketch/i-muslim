@@ -158,7 +158,7 @@ const ar: WirdStrings = {
   daysValue: 'الأيام: {n}',
   fewer: 'أيام أقل',
   more: 'أيام أكثر',
-  perPrayer: 'الصفحات بعد كل صلاة من الخمس: نحو {n}',
+  perPrayer: 'نحو {n} صفحات بعد كل صلاة',
   khatmaDaysLabel: 'عدد الأيام (من ٣ إلى ٦٠٤)',
 }
 

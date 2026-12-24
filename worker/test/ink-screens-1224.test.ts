@@ -707,6 +707,43 @@ describe('5. the style sheets', () => {
   })
 })
 
+describe('the screens’ effects', () => {
+  it('none hands React what a scroll answers: in newer engines it is a promise, and the page falls when the effect is cleaned', () => {
+    const walk = (d: string): string[] => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []))
+    const files = walk('web/src')
+    expect(files.length).toBeGreaterThan(300)
+    for (const f of files) expect(read(f), f).not.toMatch(/use(?:Layout)?Effect\(\(\) => [^{(\n]*\bscroll(?:To|By|IntoView)?\(/)
+  })
+})
+
+// the council of 24 Dec 2026, its second list's last part: Arabic alone, in both looks
+describe('the council’s words', () => {
+  it('as it wrote them; and the two names it kept', async () => {
+    const { READING } = await import('../../web/src/v2/reading/strings')
+    const { NO_ARABIC_VOICE } = await import('../../web/src/listen/strings')
+    const { CARDS } = await import('../../web/src/v2/cards/strings')
+    const { NM } = await import('../../web/src/starter/new-muslim/strings')
+    const { MQ_PREMIUM_TEXT } = await import('../../web/src/v2/polish/mawaqif/strings-mawaqif-premium')
+    const { pagesPerPrayer } = await import('../../web/src/v2/wird/per-prayer')
+    const { sunanLine } = await import('../../web/src/v2/daily/sunan')
+    expect([READING.ar.wardReminderSub, NO_ARABIC_VOICE, CARDS.ar.makeWhole, pagesPerPrayer(4, 'ar'), LIB.ar.intro, TOOLS.ar.cat['302'], TOOLS.ar.cat['308'], NM.ar.next, NM.ar.skip, sunanLine('dhuhr', 'ar')!.text]).toEqual([
+      'يظهر التذكير عند فتح التطبيق',
+      'لا صوت عربيًّا في جهازك. ثبّته من إعدادات الجهاز',
+      'شارك الدرس كله',
+      'نحو ٤ صفحات بعد كل صلاة',
+      'كل كتاب ينقل منه التطبيق، بعنوانه ومؤلفه ورابطه.',
+      'أذكار في كل وقت',
+      'ما يطرأ عليك',
+      'أتممت اليوم',
+      'تخطَّ اليوم',
+      'قبلها ٤، الفرض ٤، بعدها ٢',
+    ])
+    expect([MQ_PREMIUM_TEXT.ar.tabMawaqif, MQ_PREMIUM_TEXT.ar.tabDuas]).toEqual(['أذكار المواقف', 'أذكار وأدعية'])
+    // the Arabic voice's sentence is said in the Arabic interface of the Arabic voice alone
+    expect(read('web/src/listen/Listen.tsx')).toContain("const line = lang === 'ar' && tag.split('-')[0] === 'ar' ? NO_ARABIC_VOICE : LISTEN[lang].installVoice.replace('{lang}', langName(tag, lang))")
+  })
+})
+
 describe('6. the frames, and the one way in', () => {
   it('every control of the kit is centred by its ink', () => {
     for (const k of ['.ik-btn', '.ik-chip', '.ik-seg button', '.ik-ib', '.ik-star', '.ik-disc']) expect(Object.keys(KIT_FRAMES)).toContain(k)
