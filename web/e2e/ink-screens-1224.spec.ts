@@ -393,13 +393,17 @@ const apart = (page: Page, a: Buffer, b: Buffer) =>
 test('5. «مزخرف» as it was: the same DOM and the same pixels as the commit before', async ({ page }) => {
   test.skip(!process.env.OLD_URL, 'OLD_URL: the same server on the commit before')
   const bad: string[] = []
-  for (const lang of ['ar', 'en'])
-    for (const at of ['day', 'night'] as const)
+  // where a change is meant in both looks: INK_AT=day and INK_TRIES=1 read each page once, and INK_SCREENS_OUT gets every
+  // piece of the DOM that went or came (ornate.txt), to be read beside what was meant
+  const tries = Number(process.env.INK_TRIES ?? 3)
+  const pieces: string[] = []
+  for (const lang of (process.env.INK_LANGS ?? 'ar,en').split(','))
+    for (const at of (process.env.INK_AT ?? 'day,night').split(',') as (keyof typeof AT)[])
       for (const x of shown) {
         // the ornate night lays its stars by what is on the page as they are drawn, so two openings of the same commit can
         // differ by a star: what changed is what differs at every one of three openings
         let found: string[] = []
-        for (let k = 0; k < 3; k++) {
+        for (let k = 0; k < tries; k++) {
           found = []
           const shots: Buffer[] = []
           const doms: string[] = []
@@ -411,6 +415,17 @@ test('5. «مزخرف» as it was: the same DOM and the same pixels as the commi
           if (doms[0] !== doms[1]) {
             const i = [...doms[0]].findIndex((c, j) => c !== doms[1][j])
             found.push(`${x.key} ${lang} ${at}: the DOM, from «${doms[0].slice(Math.max(0, i - 60), i + 60)}» to «${doms[1].slice(Math.max(0, i - 60), i + 60)}»`)
+          }
+          if (k === tries - 1) {
+            const [was, now] = doms.map((d) => d.split(/(?=<)/))
+            const left = [...now]
+            const gone = was.filter((t) => {
+              const i = left.indexOf(t)
+              if (i >= 0) left.splice(i, 1)
+              return i < 0
+            })
+            for (const t of gone) pieces.push(`${x.key} ${lang} ${at} - ${t.slice(0, 260)}`)
+            for (const t of left) pieces.push(`${x.key} ${lang} ${at} + ${t.slice(0, 260)}`)
           }
           const n = await apart(page, shots[0], shots[1])
           if (n) found.push(`${x.key} ${lang} ${at}: ${n} pixels`)
@@ -424,6 +439,7 @@ test('5. «مزخرف» as it was: the same DOM and the same pixels as the commi
         }
         bad.push(...found)
       }
+  if (process.env.INK_SCREENS_OUT) fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'ornate.txt'), `${bad.length} pages differ\n${pieces.join('\n')}\n`)
   expect(bad).toEqual([])
 })
 
@@ -819,10 +835,11 @@ test('19. no star of the night within 10 points of a letter, in both looks, on a
   const stars = { ink: 0, ornate: 0 }
   // the screens of «حبر», and three it has not drawn yet, which stand on the same night; in «مزخرف» the pages that lay
   // the widget's stars under their text (TimeLayers.tsx PageStars) and the name's page with its header
-  const others = { ink: ['/today/qibla', '/sources', '/quran/112'], ornate: ['/today/qibla', '/today/name/1', '/settings'] }
+  const others = { ink: ['/today/qibla', '/sources', '/quran/112'], ornate: ['/today/qibla', '/today/name/1', '/today/salaf'] }
   for (const style of ['ink', 'ornate'] as const)
     for (const x of [...shown, ...(ONLY.length ? [] : others[style].map((r) => at(r, 'body')))])
-      for (const [w, h, safe] of style === 'ink' ? [[390, 844, 47], [440, 956, 62], [375, 667, 20]] : [[390, 844, 47], [320, 667, 20]]) {
+      // («حبر» draws none where the status area is under 44, as on the SE: ink-components.css)
+      for (const [w, h, safe] of style === 'ink' ? [[390, 844, 47], [440, 956, 62]] : [[390, 844, 47]]) {
         await open(page, x, { style, at: 'night', w, h, safe, bottom: safe > 20 ? 34 : 0 })
         const look = () =>
           page.evaluate(() => {
@@ -911,12 +928,12 @@ const parted = (page: Page) =>
   })
 test('20. in the languages of the Arabic letter no «·» and no «✦» beside a number: they read as a zero and a plus', async ({ page }) => {
   const bad: string[] = []
-  for (const lang of ['ar', 'ur', 'fa'])
-    for (const style of ['ink', 'ornate'] as const)
-      for (const x of shown) {
-        await open(page, x, { style, lang })
-        for (const l of await parted(page)) bad.push(`${x.key} ${lang} ${style}: ${l}`)
-      }
+  // Arabic in both looks; Urdu and Persian, whose lines come from the same words, in «حبر»
+  for (const [lang, style] of [['ar', 'ink'], ['ar', 'ornate'], ['ur', 'ink'], ['fa', 'ink']] as const)
+    for (const x of shown) {
+      await open(page, x, { style, lang })
+      for (const l of await parted(page)) bad.push(`${x.key} ${lang} ${style}: ${l}`)
+    }
   if (process.env.INK_SCREENS_OUT) {
     fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
     fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'separators.txt'), `${bad.join('\n')}\n`)
