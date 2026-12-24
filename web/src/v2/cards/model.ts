@@ -439,6 +439,8 @@ export type Measure = {
   fits: (block: Block, text: string, first: boolean, section: Section) => boolean
   /** The room on a card for the pieces: under the heading, above the foot. */
   room: number
+  /** The room for a section whose heading takes more than one line of the head (./draw.ts headed); else `room`. */
+  roomOf?: (section: Section) => number
   /** The space between two pieces on one card. */
   gap: number
   /** The illuminated designs (add-on 0072-add104 §1): an ayah longer than the cartouche holds at its size is cut after
@@ -497,6 +499,7 @@ export function layoutSectionX(section: Section, m: Measure): Layout {
 /** A section's layout, not kept (layoutSectionX keeps it); `sound` false lays it out as before decisions 75, 81 and
  *  83 (add-on 0072-add172 §٤), for the tests that compare the two. */
 export function layoutOf(section: Section, m: Measure, sound = true): Layout {
+  const room = m.roomOf?.(section) ?? m.room
   const cards: Piece[][] = []
   let cur: Piece[] = []
   let used = 0
@@ -510,7 +513,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
   // An ayah with its meaning that one card cannot hold at its size: the ayah alone, then its meaning on the next card,
   // under the ayah's place and with its translator as its source (the meaning is never cut from its ayah's reference).
   const blocks = section.blocks.flatMap((b): Block[] =>
-    b.kind === 'ayah' && b.meaning && m.piece(b, b.text, true, section) > m.room
+    b.kind === 'ayah' && b.meaning && m.piece(b, b.text, true, section) > room
       ? [
           { ...b, meaning: null },
           { kind: 'quote', text: b.meaning.text, lang: b.meaning.lang, dir: b.meaning.dir, by: b.ref, source: b.meaning.by },
@@ -518,10 +521,10 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
       : [b],
   )
   for (const block of blocks) {
-    const cut = (speech: boolean, words = false, sound = false) => spansOf(block, (text, first) => m.piece(block, text, first, section) <= m.room, m.splitAyah, speech, words, sound).map(([a, b]) => block.text.slice(a, b))
+    const cut = (speech: boolean, words = false, sound = false) => spansOf(block, (text, first) => m.piece(block, text, first, section) <= room, m.splitAyah, speech, words, sound).map(([a, b]) => block.text.slice(a, b))
     /** Whether a card holds each unit, drawn smaller if it must. Once one is found that none does, the others are not
      *  tried at every smaller size (add-on 0072-add134). */
-    const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= m.room || m.fits(block, u, k === 0, section))
+    const held = (us: string[]) => us.every((u, k) => m.piece(block, u, k === 0, section) <= room || m.fits(block, u, k === 0, section))
     // A short matn is never cut (add-on 0072-add172 §٤, decision 83): a hadith's or a saying's (a quote in the large face)
     // or an ayah that one card holds, at the least sizes if it must (45 px), goes whole on one card, its isnad with it:
     // the whole text on one card; else, where another last resort holds it so, this design does not hold the section
@@ -534,7 +537,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
     let whole: string[] | null = null
     if (sound && fits && matnAt >= 0) {
       const t = block.text
-      const holds = (x: string, first: boolean) => m.piece(block, x, first, section) <= m.room || (m.fitsWhole ?? m.fits)(block, x, first, section)
+      const holds = (x: string, first: boolean) => m.piece(block, x, first, section) <= room || (m.fitsWhole ?? m.fits)(block, x, first, section)
       if (holds(t, true)) whole = [t]
       else if (m.wholeElsewhere?.(block, t, section)) {
         if (!m.lastResort) return { cards: [], fits: false }
@@ -554,7 +557,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
         // a window design (decision 72): where not even a card of its least words holds, the section is not held, and
         // no cut between words is measured (on a long tafsir it is thousands of measures)
         const head = block.text.trim().split(/\s+/).slice(0, m.minWords ?? 0).join(' ')
-        if (m.minWords && m.piece(block, head, true, section) > m.room && !m.fits(block, head, true, section)) return { cards: [], fits: false }
+        if (m.minWords && m.piece(block, head, true, section) > room && !m.fits(block, head, true, section)) return { cards: [], fits: false }
         units = cut(true, true)
         byWords = true
       }
@@ -589,7 +592,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
       // On a card that already holds a text: as much as its room left holds, the rest on fresh cards.
       if (cur.length) {
         let n = 0
-        while (n < units.length && used + m.gap + h(0, n + 1) <= m.room) n++
+        while (n < units.length && used + m.gap + h(0, n + 1) <= room) n++
         if (n) runs.push([0, n])
         else fresh = true
         i = n
@@ -597,12 +600,12 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
       // On fresh cards: as few as the greedy fill needs, the units spread evenly over them (no full card and a near-empty
       // one after it).
       if (i < units.length) {
-        const fill = greedy(i, m.room)
+        const fill = greedy(i, room)
         let best = fill
         // spread evenly over the cards, but not a window design's cut between words (its cards hold their least words)
         if (fill.length > 1 && !(byWords && m.minWords)) {
           const total = h(i, units.length - i)
-          for (let cap = Math.ceil(total / fill.length); cap < m.room; cap += Math.max(8, Math.round(m.room * 0.02))) {
+          for (let cap = Math.ceil(total / fill.length); cap < room; cap += Math.max(8, Math.round(room * 0.02))) {
             const g = greedy(i, cap)
             if (g.length <= fill.length) {
               best = g
@@ -612,7 +615,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
         }
         // An ayah cut at its waqf marks (the illuminated designs): the fewest cards, the parts as even as the marks allow
         // (r3: Ayat al-Kursi in two, after «بِإِذْنِهِ ۚ»), not full cards and a short last one.
-        if (block.kind === 'ayah' && m.splitAyah && fill.length > 1) best = evenRuns(i, fill.length, h, (from, n) => units.slice(from, from + n).join('').length, units.length, m.room) ?? best
+        if (block.kind === 'ayah' && m.splitAyah && fill.length > 1) best = evenRuns(i, fill.length, h, (from, n) => units.slice(from, from + n).join('').length, units.length, room) ?? best
         runs.push(...best)
       }
       return { runs, fresh, h }
