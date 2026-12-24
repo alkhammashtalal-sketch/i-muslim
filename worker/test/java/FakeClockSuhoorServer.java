@@ -52,7 +52,16 @@ public class FakeClockSuhoorServer {
                 case "G": {
                     long at = Long.parseLong(p[4]), now = Long.parseLong(p[5]);
                     AdhanGuardRules.Act act = AdhanGuardRules.decide(p[1].equals("1"), p[2].equals("1"), p[3].equals("1"), p.length > 6 && p[6].equals("1"), at, now);
-                    out.println(act == AdhanGuardRules.Act.RECHECK ? "RECHECK " + AdhanGuardRules.recheckAt(at, now) : act.name());
+                    long next = AdhanGuardRules.recheckAt(at, now);
+                    // RECHECK <its target> <the latest the system delivers it>
+                    out.println(act == AdhanGuardRules.Act.RECHECK ? "RECHECK " + next + " " + AdhanGuardRules.latest(next, now) : act.name());
+                    break;
+                }
+                case "T": {
+                    // a guard set on arming: its target (the first hop) and the latest the system delivers it
+                    long at = Long.parseLong(p[1]), now = Long.parseLong(p[2]);
+                    long g = AdhanGuardRules.guardAt(at, now);
+                    out.println(g + " " + AdhanGuardRules.latest(g, now));
                     break;
                 }
                 case "A":

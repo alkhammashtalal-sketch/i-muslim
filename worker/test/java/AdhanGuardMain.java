@@ -24,7 +24,8 @@ public class AdhanGuardMain {
         final long at;
         final boolean note;
         boolean exactSet, kept = true, guardSet;
-        long guardAt;
+        /** When the system delivers the guard (its target plus the delay or the window). */
+        long guardDue;
 
         Item(int id, long at, boolean note) {
             this.id = id;
@@ -35,8 +36,14 @@ public class AdhanGuardMain {
 
     /** A 72-hour run, a prayer every 4 h 48 min (five a day), the adhan's service for four of five and one by
      *  notification. `revoke`, `back`: the withdrawal and the grant given back (-1: never). `delay`: how late the
-     *  system delivers an inexact guard. The plugin's notification for a note prayer rings while it is exact. */
+     *  system delivers an inexact guard; `window`: delivered instead as late as the system's window allows
+     *  (AdhanGuardRules.latest, the worst case); `atOnly`: the guard set at the prayer's own time, as before the hops
+     *  (to show the gap they close). The plugin's notification for a note prayer rings while it is exact. */
     static Map<String, Object> run(long revoke, long back, long delay) {
+        return run(revoke, back, delay, false, false);
+    }
+
+    static Map<String, Object> run(long revoke, long back, long delay, boolean window, boolean atOnly) {
         List<Item> items = new ArrayList<>();
         for (int k = 0; k < 15; k++) items.add(new Item(k + 1, T0 + 30 * MIN + k * (DAY / 5), k % 5 == 3));
         boolean exact = true;
@@ -47,11 +54,12 @@ public class AdhanGuardMain {
             if (!AdhanGuardRules.guarded(it.note, true, it.at, T0)) continue;
             it.exactSet = !it.note;
             it.guardSet = true;
-            it.guardAt = it.at;
+            it.guardDue = due(atOnly ? it.at : AdhanGuardRules.guardAt(it.at, T0), T0, delay, window);
             if (it.note) lnArmed.put(it.id, true);
         }
         Map<Integer, Integer> rings = new HashMap<>();
         int late = 0, inexact = 0, rechecks = 0, tooLate = 0;
+        long maxLate = 0;
         for (long t = T0; t <= T0 + 72 * HOUR; t += 15_000L) {
             if (revoke >= 0 && t == revoke) {
                 exact = false;
@@ -65,7 +73,7 @@ public class AdhanGuardMain {
                     if (!it.kept || !AdhanGuardRules.guarded(it.note, true, it.at, t)) continue;
                     it.exactSet = true;
                     it.guardSet = true;
-                    it.guardAt = it.at;
+                    it.guardDue = due(atOnly ? it.at : AdhanGuardRules.guardAt(it.at, t), t, delay, window);
                 }
             }
             for (Item it : items) {
@@ -82,19 +90,21 @@ public class AdhanGuardMain {
                     lnShown.add(it.id);
                     rings.merge(it.id, 1, Integer::sum);
                 }
-                if (it.guardSet && t >= it.guardAt + delay && t < it.guardAt + delay + 15_000L) {
+                if (it.guardSet && t >= it.guardDue && t < it.guardDue + 15_000L) {
                     it.guardSet = false;
                     Act a = AdhanGuardRules.decide(it.note, it.kept, exact, lnShown.contains(it.id), it.at, t);
                     if (a == Act.RECHECK) {
                         rechecks++;
                         it.guardSet = true;
-                        it.guardAt = AdhanGuardRules.recheckAt(it.at, t) - delay;
+                        long next = AdhanGuardRules.recheckAt(it.at, t);
+                        it.guardDue = Math.max(t + 15_000L, due(atOnly && t < it.at ? it.at : next, t, delay, window));
                         continue;
                     }
                     if (a == Act.RING) {
                         rings.merge(it.id, 1, Integer::sum);
                         inexact++;
                         if (t - it.at > 2 * MIN) late++;
+                        maxLate = Math.max(maxLate, t - it.at);
                     } else if (it.kept && t - it.at > AdhanGuardRules.LATE_MAX_MS) tooLate++;
                     it.kept = false;
                 }
@@ -113,7 +123,14 @@ public class AdhanGuardMain {
         o.put("inexact", inexact);
         o.put("rechecks", rechecks > 0);
         o.put("tooLate", tooLate);
+        o.put("maxLateS", maxLate / 1000);
+        o.put("hops", rechecks);
         return o;
+    }
+
+    /** When the system delivers a guard set now for `when`: `delay` after it, or at the window's end. */
+    static long due(long when, long now, long delay, boolean window) {
+        return window ? AdhanGuardRules.latest(when, now) : when + delay;
     }
 
     static String json(Map<String, Object> m) {
@@ -147,6 +164,16 @@ public class AdhanGuardMain {
                 o.put("tooLate", act(AdhanGuardRules.decide(false, true, false, false, at, at + AdhanGuardRules.LATE_MAX_MS + 1)));
                 o.put("early", act(AdhanGuardRules.decide(false, true, false, false, at, at - 1)));
                 o.put("recheckAt", AdhanGuardRules.recheckAt(at, at) - at);
+                // the hops: half the lead ahead, the prayer's time once the lead is two minutes or less; and however late
+                // the system's window lets a hop come, it is before the prayer
+                o.put("hopDay", AdhanGuardRules.guardAt(at, at - DAY) - (at - DAY));
+                o.put("hopShort", AdhanGuardRules.guardAt(at, at - AdhanGuardRules.STEP_MS) - at);
+                o.put("recheckEarly", AdhanGuardRules.recheckAt(at, at - 10 * MIN) - (at - 10 * MIN));
+                boolean before = true;
+                for (long lead = AdhanGuardRules.STEP_MS + 1; lead < 3 * DAY; lead += 61_013L)
+                    before &= AdhanGuardRules.latest(AdhanGuardRules.guardAt(at, at - lead), at - lead) < at;
+                o.put("hopBefore", before);
+                o.put("lastLateS", (AdhanGuardRules.latest(at, at - AdhanGuardRules.STEP_MS) - at) / 1000);
                 o.put("noteKeptWithout", AdhanGuardRules.guarded(true, false, at, T0));
                 o.put("adhanKeptWithout", AdhanGuardRules.guarded(false, false, at, T0));
                 o.put("pastKept", AdhanGuardRules.guarded(false, true, T0 + 1000, T0));
@@ -177,6 +204,17 @@ public class AdhanGuardMain {
             case "back":
                 // withdrawn at hour 15, given back at hour 21 with the app closed (the prayer at 19:42 in the gap)
                 o.putAll(run(T0 + 15 * HOUR, T0 + 21 * HOUR, 0));
+                break;
+            case "withdrawnWindow":
+                // scenario 14's shape with every guard delivered as late as the system allows (measured on Android 14)
+                o.putAll(run(T0 + 15 * HOUR, -1, 0, true, false));
+                break;
+            case "backWindow":
+                o.putAll(run(T0 + 15 * HOUR, T0 + 21 * HOUR, 0, true, false));
+                break;
+            case "atOnlyWindow":
+                // the guard at the prayer's own time, as first written: the window lets it come past LATE_MAX_MS
+                o.putAll(run(T0 + 15 * HOUR, -1, 0, true, true));
                 break;
             case "guardFirst":
                 // the guard delivered a few seconds before the exact alarm at the same instant (no withdrawal)

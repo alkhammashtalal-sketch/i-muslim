@@ -337,7 +337,8 @@ class AndroidModel {
       if (!note && !/^[A-Za-z0-9._-]+\.(m4a|ogg|mp3|wav)$/.test(String(o.file))) continue
       if (this.exact && !note) this.adhanArmed.set(o.id, { id: o.id, at: o.at, prayer: o.prayer, file: o.file })
       if (this.exact && note && regrant) this.adhanNotes.set(o.id, o)
-      this.adhanGuards.set(o.id, { item: o, at: o.at })
+      // the guard at its first hop (AdhanGuardRules.guardAt), delivered as late as the system's window allows (latest)
+      this.adhanGuards.set(o.id, { item: o, at: Number((await this.java.send(`T ${Math.round(o.at)} ${this.now()}`)).split(' ')[1]) })
       kept.push(o)
     }
     this.adhanSaved = kept
@@ -578,7 +579,7 @@ class AndroidModel {
     const r = await this.java.send(`G ${o.note ? 1 : 0} ${kept ? 1 : 0} ${this.exact ? 1 : 0} ${Math.round(o.at)} ${this.now()} ${shown ? 1 : 0}`)
     this.guardActs.push(`${stamp(this.now())} ${o.prayer} ${r}`)
     if (r.startsWith('RECHECK')) {
-      this.adhanGuards.set(id, { item: o, at: Number(r.split(' ')[1]) })
+      this.adhanGuards.set(id, { item: o, at: Math.max(this.now() + 1000, Number(r.split(' ')[2])) })
       return
     }
     if (r === 'RING') {
@@ -2090,15 +2091,19 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
     case '14b':
     case '14c': {
       const gap = [] as string[]
+      let worst = 0
       for (const p of FIVE) {
         for (let t = T0 + 15 * HOUR; t < T0 + 21 * HOUR; t += 24 * HOUR) void t
         const pt = prayerTime(w, p, T0 + 16 * HOUR)
         if (!pt || pt < T0 + 15 * HOUR || pt >= T0 + 21 * HOUR) continue
         const got = D.find((d) => d.prayer === p && Math.abs(d.at - pt) < 3 * HOUR && d.at >= T0 + 15 * HOUR)
+        if (got) worst = Math.max(worst, got.at - pt)
         gap.push(`${p} ${stamp(pt)}: ${got ? `${got.source} at ${stamp(got.at)} (${Math.round((got.at - pt) / 1000)} s)` : 'MISSED'}`)
       }
-      out.push({ name: 'every prayer due between hours 15 and 21: delivered or missed, how late', pass: !gap.some((g) => /MISSED/.test(g)), detail: gap.join(' | ') })
-      out.push({ name: 'the guards (AdhanGuardRules) between hours 15 and 21', pass: null, detail: w.and!.guardActs.filter((x) => x >= stamp(T0 + 15 * HOUR) && x < stamp(T0 + 21 * HOUR)).join(' | ') || 'none' })
+      // the guards are delivered as late as the system's window allows (AdhanGuardRules.latest): still within 2 minutes
+      out.push({ name: 'every prayer due between hours 15 and 21 rings, within 120 s, the guards as late as the system allows', pass: !gap.some((g) => /MISSED/.test(g)) && worst <= 120_000, detail: gap.join(' | ') })
+      const acts = w.and!.guardActs.filter((x) => x >= stamp(T0 + 15 * HOUR) && x < stamp(T0 + 21 * HOUR))
+      out.push({ name: 'the guards (AdhanGuardRules) between hours 15 and 21', pass: null, detail: `${acts.filter((x) => /RECHECK/.test(x)).length} hops; ${acts.filter((x) => !/RECHECK/.test(x)).join(' | ') || 'none'}` })
       if (r.id === '14b') {
         const asr = prayerTime(w, 'asr', T0 + 16 * HOUR)!
         const got = D.filter((d) => d.prayer === 'asr' && Math.abs(d.at - asr) < 3 * HOUR)

@@ -47,6 +47,12 @@ describe('Android’s adhan guards on a fake clock (F4)', () => {
       tooLate: 'NONE',
       early: 'RECHECK',
       recheckAt: 120_000,
+      // the hops: a day ahead, set half way; at two minutes, the prayer's time; ten minutes early, five more
+      hopDay: 43_200_000,
+      hopShort: 0,
+      recheckEarly: 300_000,
+      hopBefore: true,
+      lastLateS: 90,
       noteKeptWithout: false,
       adhanKeptWithout: true,
       pastKept: false,
@@ -56,16 +62,28 @@ describe('Android’s adhan guards on a fake clock (F4)', () => {
     expect(run('codes')).toEqual({ clash: 0 })
   })
   it.skipIf(!javac)('72 hours with the grant: every prayer once, exact, the guards silent', () => {
-    expect(run('never')).toEqual({ missed: 0, twice: 0, late: 0, inexact: 0, rechecks: false, tooLate: 0 })
-    expect(run('guardFirst')).toEqual({ missed: 0, twice: 0, late: 0, inexact: 0, rechecks: true, tooLate: 0 })
+    expect(run('never')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
+    expect(run('guardFirst')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
   })
   it.skipIf(!javac)('withdrawn at hour 15 with the app closed: every prayer after it still rings once, by its guard', () => {
-    expect(run('withdrawn')).toEqual({ missed: 0, twice: 0, late: 0, inexact: 11, rechecks: false, tooLate: 0 })
+    expect(run('withdrawn')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 11, tooLate: 0, maxLateS: 0 })
     // an idle phone delays the guards 9 minutes: late, but once each, and the notification already shown is not rung again
-    expect(run('withdrawnDoze')).toEqual({ missed: 0, twice: 0, late: 11, inexact: 11, rechecks: false, tooLate: 0 })
+    expect(run('withdrawnDoze')).toMatchObject({ missed: 0, twice: 0, inexact: 11, tooLate: 0 })
+    expect(run('withdrawnDoze').maxLateS).toBeLessThanOrEqual(9 * 60)
+  })
+  it.skipIf(!javac)('the system’s window (an inexact alarm up to three quarters of its lead late, measured on Android 14): every prayer still rings once, within 90 s, by the hops', () => {
+    // each guard as late as the system allows: the hops keep every prayer, never more than the last hop's window late
+    const w = run('withdrawnWindow')
+    expect(w).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 11, tooLate: 0 })
+    expect(w.maxLateS).toBeLessThanOrEqual(90)
+    // about ten hops a prayer, never hundreds (the receiver only, no screen, no sound)
+    expect(w.hops).toBeLessThan(15 * 12)
+    expect(run('backWindow')).toMatchObject({ missed: 0, twice: 0, inexact: 1, tooLate: 0 })
+    // the guard at the prayer's own time, as first written: the window let it come past 30 minutes and ring nothing
+    expect(run('atOnlyWindow').missed).toBeGreaterThan(0)
   })
   it.skipIf(!javac)('given back at hour 21 with the app closed: the prayer in the gap by its guard, then exact again', () => {
-    expect(run('back')).toEqual({ missed: 0, twice: 0, late: 0, inexact: 1, rechecks: false, tooLate: 0 })
+    expect(run('back')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 1, tooLate: 0 })
   })
 })
 
@@ -73,9 +91,11 @@ describe('the native side (F4)', () => {
   const plugin = code(`${PKG}/adhan/AdhanAlarmPlugin.java`)
   const receiver = code(`${PKG}/adhan/AdhanReceiver.java`)
   it('each kept prayer gets an inexact guard allowed while idle; the adhan kept without the grant too', () => {
-    expect(plugin).toContain('am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));')
+    expect(plugin).toContain('am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, when, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));')
     expect(plugin).toContain('if (at <= now + 1000 || !AdhanGuardRules.guarded(note, can, at, now)) continue;')
-    expect(plugin).toContain('setGuard(ctx, am, extras, at);')
+    // at half its lead (the hops), never at the prayer's own time hours ahead
+    expect(plugin).toContain('setGuard(ctx, am, extras, AdhanGuardRules.guardAt(at, now));')
+    expect(plugin).not.toContain('setGuard(ctx, am, extras, at);')
     // the old `if (items != null && can)` dropped every kept adhan when re-armed without the grant (a restart in the gap)
     expect(plugin).not.toContain('if (items != null && can)')
   })
