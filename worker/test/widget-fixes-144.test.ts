@@ -72,7 +72,7 @@ describe('build 44 widget fixes, SunPath.swift compiled on the Mac', () => {
     if (!canSwift) return
     fs.copyFileSync(path.join(ROOT, W, 'SunPath.swift'), path.join(dir, 'SunPath.swift'))
     fs.writeFileSync(path.join(dir, 'main.swift'), MAIN)
-    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift')], { stdio: 'pipe' })
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift'), path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift')], { stdio: 'pipe' })
   }, 240_000)
   const cells = (isha: number, today: number[], next: number[] | null, nows: number[]) =>
     execFileSync(bin, ['cells', String(isha), today.join(','), next ? next.join(',') : '-', ...nows.map(String)], { encoding: 'utf8' })
@@ -152,7 +152,7 @@ describe('build 44 widget fix 4 (U6), the footer’s separator never read as a z
     const bin = path.join(dir, 'w144c')
     fs.copyFileSync(path.join(ROOT, W, 'SunPath.swift'), path.join(dir, 'SunPath.swift'))
     fs.writeFileSync(path.join(dir, 'main.swift'), MAIN)
-    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift')], { stdio: 'pipe' })
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift'), path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift')], { stdio: 'pipe' })
     const sep = (digits: string, langs: readonly string[]) =>
       execFileSync(bin, ['sep', digits, ...langs], { encoding: 'utf8' }).trim().split('\n').map((l) => l.slice(1, -1))
     expect(INTERFACE_LANGS.length).toBe(32)
@@ -189,7 +189,7 @@ describe('build 44 widget fix 2, the small sky widget’s third line clear of th
     const bin = path.join(dir, 'w144b')
     fs.copyFileSync(path.join(ROOT, W, 'SunPath.swift'), path.join(dir, 'SunPath.swift'))
     fs.writeFileSync(path.join(dir, 'main.swift'), MAIN)
-    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift')], { stdio: 'pipe' })
+    execFileSync('xcrun', ['swiftc', '-O', '-o', bin, path.join(dir, 'main.swift'), path.join(dir, 'SunPath.swift'), path.join(ROOT, 'web/ios/App/Shared/PrayerPlan.swift')], { stdio: 'pipe' })
     const [hy, ah, top, bottom] = execFileSync(bin, ['box', '1'], { encoding: 'utf8' }).trim().split(',').map(Number)
     expect([hy, ah]).toEqual([124, 24])
     expect(top - 5.5).toBeGreaterThanOrEqual(84 + 6)

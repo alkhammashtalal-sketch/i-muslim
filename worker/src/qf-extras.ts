@@ -18,8 +18,12 @@
 // answers 404 to every route here, so the app is exactly as it was. QF_SYNC = 'on' also opens Content Sync for offline
 // listening; off, the app says plainly that these reciters do not download. Both are read per request: set them with
 // `scripts/wr.sh secret put … --env next` and they take effect with no deploy and no app update (relay/w1/0072-qf-keys.md).
+// QF_PAGES = 'off' (QUEUE F1, Talal 12 Dec 2026) turns the Mushaf pages alone off: /api/qf/extras says `pages: false`,
+// and /api/qf/page, /api/qf/mushaf and /api/qf/mushaf-probe answer 404 «off» before the edge cache, so no page cached
+// while they were on is served; the reciters and their Content Sync stay as they are. Unset or any other value: the
+// pages as before. Read per request too, set the same way.
 //
-//   GET /api/qf/extras                 → { reciters: true, pages: true, sync: bool }
+//   GET /api/qf/extras                 → { reciters: true, pages: bool, sync: bool }
 //   GET /api/qf/reciters               → { reciters: [{ read, qf, mp3quran, name: { ar, en }, suras }], muallim, candidates,
 //                                        muallimCandidate, source } (muallim: «المعلّم»'s reciter once passed, else null)
 //                                        (whether they download is /api/qf/extras's `sync`, never cached)
@@ -47,6 +51,7 @@ const SYNC_CACHE_S = 6 * 3600
 
 export const extrasOn = (env: Env) => env.QF_EXTRAS === 'on' && !!env.QF_CLIENT_ID && !!env.QF_CLIENT_SECRET
 export const syncOn = (env: Env) => extrasOn(env) && env.QF_SYNC === 'on'
+const pagesOff = (env: Env) => env.QF_PAGES === 'off'
 
 type Ayat = [number, number, number][]
 type Words = Record<string, [number, number, number][]>
@@ -131,6 +136,8 @@ const off = () => json({ ok: false, error: 'off' }, 404, false)
 export async function handleQfExtras(request: Request, env: Env, url: URL, fetcher: typeof fetch = fetch, cfg: ExtrasConfig = CONFIG): Promise<Response | null> {
   const p = url.pathname
   if (request.method !== 'GET' || !/^\/api\/qf\/(extras|reciters|recitation|sync|page|mushaf|mushaf-probe)(\/|$)/.test(p)) return null
+  // QF_PAGES 'off' (QUEUE F1): the pages' routes are off at once, before the edge cache, whatever was cached.
+  if (pagesOff(env) && /^\/api\/qf\/(page|mushaf|mushaf-probe)(\/|$)/.test(p)) return off()
   // The flag first, before the edge cache: off is off at once, whatever was cached while it was on. On but without
   // the keys is a fault, not «off» (503): the app keeps what it has downloaded (the Opus review of add71 #9).
   if (env.QF_EXTRAS === 'on' && !extrasOn(env)) return json({ ok: false, error: 'not_configured' }, 503, false)
@@ -139,7 +146,7 @@ export async function handleQfExtras(request: Request, env: Env, url: URL, fetch
   const wbw = wbwOn(env) ? { wbw: true } : {}
   if (p === '/api/qf/extras' && !extrasOn(env) && wbwOn(env)) return json({ reciters: false, pages: false, sync: false, ...wbw }, 200, false)
   if (!extrasOn(env)) return off()
-  if (p === '/api/qf/extras') return json({ reciters: true, pages: true, sync: syncOn(env), ...wbw }, 200, false)
+  if (p === '/api/qf/extras') return json({ reciters: true, pages: !pagesOff(env), sync: syncOn(env), ...wbw }, 200, false)
 
   if (p === '/api/qf/reciters')
     // Kept at the edge under the `passed` list too: a reciter or «المعلّم» passing is served at once, not after the

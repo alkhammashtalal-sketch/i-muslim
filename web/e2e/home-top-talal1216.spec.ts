@@ -63,7 +63,7 @@ const H = { 'access-control-allow-origin': '*', 'content-type': 'application/jso
 /** The texts the cards read, from this branch's rows (data/processed) and data/names-daily.json; nothing leaves. */
 async function data(page: Page) {
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route(/\/api\//, (r: Route) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r: Route) => {
     const u = new URL(r.request().url())
     const json = (status: number, body: unknown) => r.fulfill({ status, headers: H, body: JSON.stringify(body) })
     if (u.pathname.startsWith('/api/names/')) {
@@ -335,6 +335,7 @@ async function cardInCard(page: Page, look: string, state: string): Promise<Pair
 
 for (const time of Object.keys(TIMES) as (keyof typeof TIMES)[])
   test(`rule 2: no card in a card, every look, ${time} (the Name folded and open)`, async ({ browser }) => {
+    test.skip(!HAVE_ROWS, 'the Name’s card draws an ayah and a hadith of data/processed (outside git)')
     test.setTimeout(60_000 + HOME_LOOKS.length * 40_000)
     const found: Pair[] = []
     for (const look of HOME_LOOKS) {

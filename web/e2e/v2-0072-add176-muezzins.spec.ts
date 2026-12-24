@@ -6,7 +6,11 @@
 //   - its fingerprint is the manifest's (the SHA-256 handed to AlertSounds.prepare, and the hash in the local name), and
 //     the file the app serves at that path has that SHA-256;
 //   - the prayer's notification carries that file and the prayer's own name;
+//   - and every other prayer's carries its own: Fajr never the four's file, the four never Fajr's;
 //   - Egypt stays hidden (`approved: false`, add-on 0072-add178 §١): never offered, never fetched.
+// Since (read again 24 Dec 2026, the gate's run 51572378105): decision 425 (Talal 1 Dec) offers the muezzins of the Two
+// Holy Mosques by name; add-on 0072-add275 (2 Dec) makes Fajr's clip «الصلاة خير من النوم» alone, its own file; add-on
+// 0072-add284 (4 Dec) rings the adhan for a prayer with no choice of its own, so the five fetch their clips together.
 // A complete muezzin is read from the server's manifest: approved clips and full files for all five prayers. Heavy (one
 // app load per pair): runs in the heavy slot, not by the light agents.
 //   BASE_URL=http://localhost:4141 npx playwright test e2e/v2-0072-add176-muezzins.spec.ts --project mobile
@@ -14,6 +18,8 @@ import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { MUEZZIN_INFO } from '../src/native/muezzins'
+import type { Muezzin } from '../src/native/adhan-prefs'
 import { pastWelcome } from './past-welcome'
 import { openSettings } from './helpers/look'
 
@@ -25,6 +31,7 @@ const PRAYERS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
 type Prayer = (typeof PRAYERS)[number]
 const NAME_AR: Record<Prayer, string> = { fajr: 'الفجر', dhuhr: 'الظهر', asr: 'العصر', maghrib: 'المغرب', isha: 'العشاء' }
 const PLACE_AR: Record<string, string> = { doha: 'الدوحة', egypt: 'مصر' }
+const nameOf = (z: string) => PLACE_AR[z] ?? MUEZZIN_INFO[z as Muezzin]!.ar
 
 // The ids as web/src/native/adhan-sound.ts names them (Doha's those of 1.1–1.2; another muezzin's after two hyphens).
 const fajrPart = (p: Prayer) => (p === 'fajr' ? 'fajr-' : '')
@@ -69,6 +76,18 @@ async function asIosApp(page: Page) {
         schedule: (o) => ({ notifications: (o as { notifications: { id: number }[] }).notifications.map((n) => ({ id: n.id })) }),
         checkExactNotificationSetting: () => ({ exact_alarm: 'denied' }),
       },
+      // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, 7 Dec): the whole set in one apply, never the
+      // plugin's schedule. Refused as AlertPlan.swift's `wanted` refuses: no whole, non-negative id or no numeric extra.at.
+      AlertPlan: {
+        apply: (o) => {
+          const ns = (o as { notifications: { id?: unknown; extra?: { at?: unknown } }[] }).notifications
+          const ok = ns.filter((n) => Number.isInteger(n.id) && (n.id as number) >= 0 && Number.isFinite(n.extra?.at))
+          if (ok.length !== ns.length) throw new Error(`AlertPlan would refuse ${ns.length - ok.length}`)
+          return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }
+        },
+        log: () => ({ text: '', count: 0 }),
+        late: () => ({ count: 0, maxSec: 0 }),
+      },
       WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
     }
     const w = window as unknown as Record<string, unknown>
@@ -76,8 +95,10 @@ async function asIosApp(page: Page) {
     w.Capacitor = {
       PluginHeaders: Object.entries(answers).map(([name, m]) => ({ name, methods: [...Object.keys(m).map((x) => ({ name: x, rtype: 'promise' })), { name: 'addListener', rtype: 'callback' }] })),
       nativePromise: async (plugin: string, method: string, options: unknown) => {
+        // kept once it is answered: what the phone would refuse was never set
+        const answer = answers[plugin]?.[method]?.(options) ?? {}
         calls.push({ plugin, method, options })
-        return answers[plugin]?.[method]?.(options) ?? {}
+        return answer
       },
       nativeCallback: () => 'cb',
     }
@@ -95,9 +116,9 @@ test('one complete muezzin at least, Doha (add-on 0072-add178 §١)', () => {
 
 // Doha's Fajr: its own recording with «الصلاة خير من النوم» twice after the second «حي على الفلاح» (117.9–140.4 s,
 // relay/w1/0072-review-queue/adhan-voices-1.3/report.md), the joined file kept as it is (add-on 0072-add178 §١): never
-// one of the four's files, and longer than each by the tathwib's two sentences. The clip («مطلع الأذان», the opening
-// takbirs before any of it) is the same recording for the five.
-test("Doha's Fajr full adhan and alarm are Fajr's own file, with the tathwib's length; the clip is the shared opening", () => {
+// one of the four's files, and longer than each by the tathwib's two sentences. Fajr's clip is that tathwib alone, cut
+// from it (add-on 0072-add275), so never the opening takbirs the four share.
+test("Doha's Fajr full adhan and alarm are Fajr's own file, with the tathwib's length; its clip its own, the four's one opening", () => {
   for (const kind of [fullId, alarmId]) {
     const fajr = entry(kind('fajr', 'doha'))!.files.ios!
     for (const p of PRAYERS.filter((x) => x !== 'fajr')) {
@@ -106,7 +127,16 @@ test("Doha's Fajr full adhan and alarm are Fajr's own file, with the tathwib's l
       expect(fajr.seconds - other.seconds, `${kind('fajr', 'doha')} − ${kind(p, 'doha')}`).toBeGreaterThan(20)
     }
   }
-  expect(entry(shortId('fajr', 'doha'))!.files.ios!.sha256).toBe(entry(shortId('dhuhr', 'doha'))!.files.ios!.sha256)
+  expect(new Set(PRAYERS.filter((x) => x !== 'fajr').map((p) => entry(shortId(p, 'doha'))!.files.ios!.sha256)).size).toBe(1)
+})
+
+test('every complete muezzin: his Fajr clip, full adhan and alarm are his Fajr recording’s own, under 30 s the clip', () => {
+  for (const z of MUEZZINS)
+    for (const kind of [shortId, fullId, alarmId]) {
+      const fajr = entry(kind('fajr', z))!.files.ios!
+      for (const p of PRAYERS.filter((x) => x !== 'fajr')) expect(fajr.sha256, `${kind('fajr', z)} ≠ ${kind(p, z)}`).not.toBe(entry(kind(p, z))!.files.ios!.sha256)
+      if (kind === shortId) for (const p of PRAYERS) expect(entry(kind(p, z))!.files.ios!.seconds, kind(p, z)).toBeLessThan(30)
+    }
 })
 
 test('Egypt stays hidden: every one of its files unapproved, so it is no complete muezzin (add-on 0072-add178 §١)', () => {
@@ -146,7 +176,7 @@ for (const z of MUEZZINS) {
         const panel = sec.getByTestId(`adhan-${p}-panel`)
         await panel.getByTestId(`adhan-${p}-mode-${mode}`).click()
         const pick = panel.getByTestId(`adhan-${p}-muezzin-${z}`)
-        await expect(pick).toHaveText(PLACE_AR[z] ?? z)
+        await expect(z === 'doha' ? pick : pick.locator('.muezzin-name')).toHaveText(nameOf(z))
         await pick.click()
         await expect(pick).toHaveAttribute('aria-checked', 'true')
 
@@ -162,21 +192,28 @@ for (const z of MUEZZINS) {
           expect(served.ok(), f.path).toBe(true)
           expect(createHash('sha256').update(await served.body()).digest('hex'), f.path).toBe(f.sha256)
         }
-        // Never another muezzin's file, and never the other kind (Fajr ↔ the four) for this prayer.
-        const other = (await calls(page)).filter((c) => c.plugin === 'AlertSounds' && c.method === 'prepare').map((c) => c.options.id ?? '')
-        const wrongKind = p === 'fajr' ? other.filter((id) => id === shortId('dhuhr', z) || id === alarmId('dhuhr', z)) : other.filter((id) => id === shortId('fajr', z) || id === alarmId('fajr', z))
-        expect(wrongKind).toEqual([])
-
-        // The notification of this prayer rings the clip (no alarm here: AlarmKit answers unsupported, so the full adhan
-        // falls back to its clip in the notification), titled with the prayer's name.
-        const clip = entry(shortId(p, z))!.files.ios!
+        // The notifications ring the clips (no alarm here: AlarmKit answers unsupported, so the full adhan falls back to its
+        // clip), each titled with its prayer's name: this prayer the chosen muezzin's, the other four Doha's (the default),
+        // and Fajr's always a Fajr clip, the four's never one.
+        const wanted = Object.fromEntries(PRAYERS.map((q) => {
+          const id = shortId(q, q === p ? z : 'doha')
+          return [q, { sounds: [localName(id, entry(id)!.files.ios!)], named: true }]
+        }))
         await expect
           .poll(async () => {
-            const s = (await calls(page)).filter((c) => c.plugin === 'LocalNotifications' && c.method === 'schedule').pop()
-            const n = s?.options.notifications?.find((x) => x.extra.kind === p)
-            return n ? { sound: n.sound, named: `${n.title} ${n.body}`.includes(NAME_AR[p]) } : null
+            const last = (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').pop()
+            return Object.fromEntries(PRAYERS.map((q) => {
+              const of = (last?.options.notifications ?? []).filter((n) => n.extra.kind === q)
+              return [q, { sounds: [...new Set(of.map((n) => n.sound))], named: of.length > 0 && of.every((n) => `${n.title} ${n.body}`.includes(NAME_AR[q])) }]
+            }))
           })
-          .toEqual({ sound: localName(shortId(p, z), clip), named: true })
+          .toEqual(wanted)
+        // Fetched: nothing but these clips and this prayer's alarm file (Fajr's never for the four, theirs never for Fajr)
+        const allowed = new Set([...PRAYERS.map((q) => shortId(q, 'doha')), ...want])
+        const fetched = (await calls(page)).filter((c) => c.plugin === 'AlertSounds' && c.method === 'prepare').map((c) => c.options.id ?? '')
+        // the full adhan chosen before the muezzin, Doha's alarm file for this prayer may have been asked for first
+        if (mode === 'full') allowed.add(alarmId(p, 'doha'))
+        expect([...new Set(fetched)].filter((id) => !allowed.has(id))).toEqual([])
       })
     }
   }

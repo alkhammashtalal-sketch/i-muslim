@@ -132,7 +132,7 @@ async function stub(page: Page) {
     categories: [], class: r.class, tier: r.tier, version: r.version ?? null, url: `https://hadeethenc.com/${r.lang}/browse/hadith/${r.id}`,
   })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
     if (u.pathname === '/api/today') {
@@ -161,7 +161,7 @@ async function stub(page: Page) {
     return r.fallback()
   })
   await namesRoute(page)
-  await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names|sharh|adhkar\/hadith)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r, req) => (/\/api\/(passage|today|names|sharh|adhkar\/hadith)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
 }
 
 for (const lang of LANGS)

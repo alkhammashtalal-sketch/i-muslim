@@ -24,7 +24,7 @@ const ARABIC_ONLY = /[ء-غف-ي]/
 async function open(page: Page, lang: string, extra: Record<string, unknown> = {}) {
   await page.clock.install({ time: new Date(`${DAY}T16:40:00+03:00`) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   const place = { lat: 24.688, lng: 46.722, timeZone: 'Asia/Riyadh', source: 'city', name: NAMES[lang] }
   await page.addInitScript(
     ([lang, place, extra]) => {

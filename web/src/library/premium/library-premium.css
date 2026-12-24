@@ -221,6 +221,8 @@
 }
 .lbp .reader-search input {
   min-height: 48px;
+  /* room under it over the keyboard (components/keyboard-viewport.ts scrolls it into sight) */
+  scroll-margin-block: 12px;
   border: 0;
   border-radius: 24px;
   padding-inline: 46px 16px;

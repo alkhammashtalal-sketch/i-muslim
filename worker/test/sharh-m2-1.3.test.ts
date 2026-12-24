@@ -19,7 +19,7 @@ import { withoutHumanQuotes } from '../../scripts/translate/check.mjs'
 // @ts-expect-error a plain .mjs script
 import { analyse, applyKeptMore, conjunctionForms, declaredProblems, DECLARED_MAX, DECLARED_MIN, glossaryWords, holdsRun, checkSharh, checkSharhRow, keptShare, KEPT_SHARE_MAX, NEAR_STRICT, OTHER_MIN, QUOTED_RUN, rebuildText, sentencesOf, sharhEntries, sharhGlossaryTerms, skeleton, UNQUOTED_RUN } from '../../scripts/translate/sharh-check.mjs'
 // @ts-expect-error a plain .mjs script
-import { hadithRows, scopeOf, scopeSets, sharhLangs } from '../../scripts/translate/sharh-scope.mjs'
+import { arabicOf, hadithRows, scopeOf, scopeSets, sharhLangs } from '../../scripts/translate/sharh-scope.mjs'
 // @ts-expect-error a plain .mjs script
 import { buildRow } from '../../scripts/translate/sharh-m2.mjs'
 
@@ -63,6 +63,16 @@ const errorsOf = async (r: Any, lang: string, ctx = ctxFor(lang)) => ((await che
 const joined = async (r: Any, lang: string, ctx = ctxFor(lang)) => (await errorsOf(r, lang, ctx)).join('\n')
 
 describe.skipIf(!DATA)('A2: the scope, read from the app’s own files', () => {
+  it('a hadith whose benefits the app hides (shared/incomplete-hadiths.json) has none to translate; its explanation stays', { timeout: T }, async () => {
+    const { ar } = await hadithRows()
+    const hidden = read('shared/incomplete-hadiths.json').benefits_hidden.map((x: Any) => x.id)
+    expect(hidden).toEqual(['65405'])
+    for (const id of hidden) {
+      expect(arabicOf(ar.get(id), 'benefits'), id).toBeNull()
+      expect(arabicOf(ar.get(id), 'sharh'), id).toBeTruthy()
+    }
+    expect(arabicOf(ar.get('66320'), 'benefits').length).toBeGreaterThan(0)
+  })
   it('reads each set from its file, never typed', { timeout: T }, async () => {
     const sets = await scopeSets()
     expect(sets.wird.ids).toEqual(expect.arrayContaining(read('web/src/v2/wird/forty.json').forty.map((x: Any) => x.id)))

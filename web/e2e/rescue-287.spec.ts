@@ -24,7 +24,7 @@ async function at(page: Page, place: object | null = RIYADH_EN) {
   await page.clock.setFixedTime(new Date('2026-12-05T10:00:00+03:00'))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0 } }))
-  await page.route(/\/api\//, (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   if (place) await page.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), place)
 }
 const shot = async (page: Page, name: string) => {

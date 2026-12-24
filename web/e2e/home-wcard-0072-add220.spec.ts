@@ -65,7 +65,7 @@ async function stub(page: Page) {
   const h = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/samples/hadith.sample.jsonl'), 'utf8').split('\n')[0])
   const dayHadith = { ...toHadith({ ...h, lang: 'ar' }), url: `https://hadeethenc.com/ar/browse/hadith/${h.id}` }
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const u = new URL(r.request().url())
     const lang = u.searchParams.get('lang') ?? 'ar'
     if (u.pathname.startsWith('/api/passage/quran:')) return r.fulfill({ json: passage })
@@ -84,7 +84,7 @@ async function stub(page: Page) {
     return r.fallback()
   })
   await namesRoute(page)
-  await page.route('**/api/**', (r, req) => (/\/api\/(passage|today|names|qudsi)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r, req) => (/\/api\/(passage|today|names|qudsi)/.test(req.url()) ? r.fallback() : r.fulfill({ status: 404, json: { ok: false } })))
 }
 
 async function setup(page: Page, scale: string) {
