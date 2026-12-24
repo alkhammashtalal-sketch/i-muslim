@@ -148,43 +148,45 @@ describe('the set through the year, by the engine alone', () => {
     return import('../../web/src/occasions/engine')
   }
 
-  it('Ramadan at its eve’s Maghrib, the last ten, Eid al-Fitr at its Fajr, back the next Fajr; Eid al-Adha the same', async () => {
+  /** The two Eids as the server announces them (eid-announced-1224.test.ts holds their own rules). */
+  const EIDS: OccasionConfig = { eidFitr: { on: true, date: '2027-03-09' }, eidAdha: { on: true, date: '2027-05-16' } }
+
+  it('Ramadan at its eve’s Maghrib, the last ten, each Eid announced from its Fajr to its Maghrib, and back', async () => {
     const e = await withFlag()
     const maghrib = (d: string) => times(ymd(d))!.maghrib
     const fajr = (d: string) => times(ymd(d))!.fajr
-    expect(setAt(e, noon('2027-01-25'))).toBeNull()
-    expect(setAt(e, new Date(maghrib('2027-02-07') - 60_000))).toBeNull()
-    expect(setAt(e, new Date(maghrib('2027-02-07')))).toEqual({ set: 'ramadan', lastTen: false })
-    expect(setAt(e, noon('2027-02-15'))).toEqual({ set: 'ramadan', lastTen: false })
-    expect(setAt(e, noon('2027-03-02'))).toEqual({ set: 'ramadan', lastTen: true })
+    expect(setAt(e, noon('2027-01-25'), EIDS)).toBeNull()
+    expect(setAt(e, new Date(maghrib('2027-02-07') - 60_000), EIDS)).toBeNull()
+    expect(setAt(e, new Date(maghrib('2027-02-07')), EIDS)).toEqual({ set: 'ramadan', lastTen: false })
+    expect(setAt(e, noon('2027-02-15'), EIDS)).toEqual({ set: 'ramadan', lastTen: false })
+    expect(setAt(e, noon('2027-03-02'), EIDS)).toEqual({ set: 'ramadan', lastTen: true })
     // the eve of the Eid: Ramadan has ended at its Maghrib, the Eid begins at its Fajr (occasions.md §5 question 1)
-    expect(setAt(e, new Date(maghrib('2027-03-08') + 60_000))).toBeNull()
-    expect(setAt(e, new Date(fajr('2027-03-09')))).toEqual({ set: 'eidFitr', lastTen: false })
-    expect(setAt(e, new Date(fajr('2027-03-10') - 60_000))).toEqual({ set: 'eidFitr', lastTen: false })
-    expect(setAt(e, new Date(fajr('2027-03-10')))).toBeNull()
+    expect(setAt(e, new Date(maghrib('2027-03-08') + 60_000), EIDS)).toBeNull()
+    expect(setAt(e, new Date(fajr('2027-03-09')), EIDS)).toEqual({ set: 'eidFitr', lastTen: false })
+    expect(setAt(e, new Date(maghrib('2027-03-09') - 60_000), EIDS)).toEqual({ set: 'eidFitr', lastTen: false })
+    expect(setAt(e, new Date(maghrib('2027-03-09')), EIDS)).toBeNull()
     // the ten, Arafah, the Tashreeq days: no ornament
-    expect(setAt(e, noon('2027-05-10'))).toBeNull()
-    expect(setAt(e, noon('2027-05-15'))).toBeNull()
-    expect(setAt(e, noon('2027-05-16'))).toEqual({ set: 'eidAdha', lastTen: false })
-    expect(setAt(e, noon('2027-05-17'))).toBeNull()
+    expect(setAt(e, noon('2027-05-10'), EIDS)).toBeNull()
+    expect(setAt(e, noon('2027-05-15'), EIDS)).toBeNull()
+    expect(setAt(e, noon('2027-05-16'), EIDS)).toEqual({ set: 'eidAdha', lastTen: false })
+    expect(setAt(e, noon('2027-05-17'), EIDS)).toBeNull()
   })
 
   it('the server’s switch turns each off, «مظهر المناسبات» all of them', async () => {
     const e = await withFlag()
     expect(setAt(e, noon('2027-02-15'), { ramadan: { on: false } })).toBeNull()
     expect(setAt(e, noon('2027-03-02'), { lastTen: { on: false } })).toEqual({ set: 'ramadan', lastTen: false })
-    expect(setAt(e, noon('2027-03-09'), { eidFitr: { on: false } })).toBeNull()
-    expect(setAt(e, noon('2027-05-16'), { eidAdha: { on: false } })).toBeNull()
-    for (const d of ['2027-02-15', '2027-03-02', '2027-03-09', '2027-05-16']) expect(setAt(e, noon(d), {}, false)).toBeNull()
-    // the file the app carries keeps the two Eids off until the review: the server turns them on
+    expect(setAt(e, noon('2027-03-09'), { eidFitr: { on: false, date: '2027-03-09' } })).toBeNull()
+    expect(setAt(e, noon('2027-05-16'), { eidAdha: { on: false, date: '2027-05-16' } })).toBeNull()
+    for (const d of ['2027-02-15', '2027-03-02', '2027-03-09', '2027-05-16']) expect(setAt(e, noon(d), EIDS, false)).toBeNull()
+    // the file the app carries announces no Eid: the server does, on the day
     const file = e.parseOccasionConfig(JSON.parse(read('web/public/config/hijri.json')).occasions)
     expect(setAt(e, noon('2027-03-09'), file)).toBeNull()
     expect(setAt(e, noon('2027-02-15'), file)).toEqual({ set: 'ramadan', lastTen: false })
   })
 
   it('without the build’s switch the Eids are off whatever the server says', () => {
-    const on: OccasionConfig = { eidFitr: { on: true }, eidAdha: { on: true } }
-    for (const d of ['2027-03-09', '2027-05-16']) expect(activeKeys(occasionsAt({ now: noon(d), timeZone: TZ, offset: 0, config: on, times }))).toEqual([])
+    for (const d of ['2027-03-09', '2027-05-16']) expect(activeKeys(occasionsAt({ now: noon(d), timeZone: TZ, offset: 0, config: EIDS, times }))).toEqual([])
   })
 
   it('no season but Ramadan and the two Eids has an ornament', () => {
@@ -247,7 +249,10 @@ describe('the motion', () => {
     expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.oa \*,[\s\S]*?animation: none;/)
     expect(css).toMatch(/\.oa\.is-paused \*[\s\S]*?animation-play-state: paused;/)
     const src = fs.readFileSync(path.join(DIR, 'Hangings.tsx'), 'utf8')
-    expect(src).toContain('!reducedMotion()')
+    // reduced motion, or low power: the sky's own useStill (home/sky/full/states.tsx)
+    expect(src).toContain('const still = useStill()')
+    expect(css).toMatch(/\.oa\.is-still \.oa-hang,[\s\S]*?animation: none;/)
+    expect(src).toContain('eid && !stillNow.current')
     expect(src.replace(/\/\/.*$/gm, '')).not.toMatch(/<canvas|setInterval|setTimeout/)
     expect(src).toContain('aria-hidden="true"')
     expect(css).toMatch(/\.oa \{[^}]*pointer-events: none/)
@@ -295,18 +300,32 @@ describe('the words and the moon', () => {
     const { EID_GREETING } = await import('../../web/src/v2/occasions-art/home-occasion')
     // occasions.md §3.3, fatwa 2433: «… فإذا قابله، وصافحه، وقال: تقبل الله منا ومنك، وعيدك مبارك؛ فلا نعلم به بأسًا»
     expect(EID_GREETING).toBe('تقبل الله منا ومنك')
+    // its meaning under it outside Arabic: Arabic's own entry is the same words, never drawn (OccasionHead.tsx)
+    const { OCC_ART } = await import('../../web/src/v2/occasions-art/strings')
+    expect(OCC_ART.ar.greetMeaning).toBe(EID_GREETING)
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { default: Head } = await import('../../web/src/v2/occasions-art/OccasionHead')
+    const eid = { title: 'x', big: EID_GREETING, greeting: true }
+    const draw = (lang: 'ar' | 'en' | 'ur', o = eid) => renderToStaticMarkup(h(Head, { o, lang, next: { prayer: 'P', when: 'W' }, onOpen: () => undefined }))
+    for (const lang of ['ar', 'en', 'ur'] as const) expect(draw(lang)).toMatch(/lang="ar" dir="rtl"[^>]*><span class="mh-fit">تقبل الله منا ومنك<\/span>/)
+    expect(draw('ar')).not.toContain('occ-meaning')
+    expect(draw('en')).toContain('May Allah accept from us and from you')
+    expect(draw('ur')).toContain(OCC_ART.ur.greetMeaning)
+    // the count of Ramadan has no such line
+    expect(draw('en', { ...eid, big: '7 hours', greeting: false })).not.toContain('occ-meaning')
   })
 
   it('the lines in every built language, the next prayer’s with its two places', async () => {
     const { OCC_ART } = await import('../../web/src/v2/occasions-art/strings')
-    for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) for (const k of ['look', 'lookHint', 'nextLine', 'suhoorIftar', 'allTimes'] as const) expect(OCC_ART[lang][k], `${lang} ${k}`).toBeTruthy()
+    for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) for (const k of ['look', 'lookHint', 'nextLine', 'suhoorIftar', 'allTimes', 'greetMeaning'] as const) expect(OCC_ART[lang][k], `${lang} ${k}`).toBeTruthy()
     for (const lang of PACK_LANGS) {
       const f = path.join(ROOT, `web/src/i18n/packs/${lang}.json`)
       if (!fs.existsSync(f)) continue
       const t = JSON.parse(fs.readFileSync(f, 'utf8'))['web/src/v2/occasions-art/strings.ts#OCC_ART']
       expect(t, lang).toBeTruthy()
       expect(t.nextLine).toMatch(/\{p\}.*\{when\}/)
-      expect(t.look && t.lookHint && t.suhoorIftar && t.allTimes).toBeTruthy()
+      expect(t.look && t.lookHint && t.suhoorIftar && t.allTimes && t.greetMeaning).toBeTruthy()
     }
   })
 
@@ -335,6 +354,58 @@ describe('the words and the moon', () => {
     // the outer limb: the right (sweep 1) while it waxes, the left (sweep 0) while it wanes
     expect(moonPath(8, 0, 0, 10)).toMatch(/A10 10 0 0 1 /)
     expect(moonPath(22, 0, 0, 10)).toMatch(/A10 10 0 0 0 /)
+  })
+})
+
+describe('the air under the belt, by the lines’ ink (occ-air.ts)', () => {
+  const L = (top: number, ink: number, foot: number) => ({ top, ink, foot })
+  // a label, the band, a greeting whose mark reaches out of its box, the next prayer's line
+  const lines = [L(2, 12, 2), L(0, 46, 0), L(-4, 44, 1), L(2, 13, 2)]
+
+  it('one air from ink to ink, before the first and after the last', async () => {
+    const { airOf, marginsOf } = await import('../../web/src/v2/occasions-art/occ-air')
+    const gap = airOf(139, lines)
+    expect(gap).toBeCloseTo((139 - 115) / 5)
+    let [box, ink] = [0, 0]
+    marginsOf(gap, lines).forEach((m, i) => {
+      const l = lines[i]
+      expect(box + m + l.top - ink).toBeCloseTo(gap)
+      ink = box + m + l.top + l.ink
+      box = ink + l.foot
+    })
+    expect(139 - ink).toBeCloseTo(gap)
+  })
+
+  it('never more than 9; where the phone has no room for them over its bar, the usual 6', async () => {
+    const { AIR, airOf } = await import('../../web/src/v2/occasions-art/occ-air')
+    expect(airOf(400, lines)).toBe(AIR.most)
+    expect(airOf(115 + 5 * AIR.least, lines)).toBeCloseTo(AIR.least)
+    for (const room of [115, 90, -40]) expect(airOf(room, lines)).toBe(AIR.usual)
+  })
+
+  it('the large line gives what is short of the air asked for, a fifth of its size at most', async () => {
+    const { AIR, GIVE, giveOf } = await import('../../web/src/v2/occasions-art/occ-air')
+    expect(giveOf(115 + 5 * AIR.want, lines, 2)).toBe(1)
+    expect(giveOf(115 + 5 * AIR.want - 4.4, lines, 2)).toBeCloseTo(0.9)
+    expect(giveOf(60, lines, 2)).toBe(GIVE)
+  })
+})
+
+describe('which page «رمضان» is (ramadan-page.ts)', () => {
+  it('the ornate style keeps the premium page; every other case the mihrab; one function, read by the page alone', async () => {
+    const { ramadanPageOf } = await import('../../web/src/v2/occasions-art/ramadan-page')
+    expect(ramadanPageOf({ premium: true, mihrab: true })).toBe('premium')
+    expect(ramadanPageOf({ premium: true, mihrab: true }, 'ornate')).toBe('premium')
+    expect(ramadanPageOf({ premium: true, mihrab: true }, 'ink')).toBe('mihrab')
+    for (const style of ['ornate', 'ink'] as const) {
+      expect(ramadanPageOf({ premium: false, mihrab: true }, style)).toBe('mihrab')
+      expect(ramadanPageOf({ premium: true, mihrab: false }, style)).toBe('premium')
+      expect(ramadanPageOf({ premium: false, mihrab: false }, style)).toBe('plain')
+    }
+    expect(read('web/src/v2/daily/ramadan/RamadanPage.tsx')).toMatch(/RamadanMihrab && ramadanPageOf\(\{ premium: !!RamadanPremium, mihrab: true \}\) === 'mihrab'/)
+    // the premium page takes the two lanterns and nothing else of the occasions' layer
+    const p = read('web/src/v2/polish/times/RamadanPremium.tsx')
+    expect([...p.matchAll(/occasions-art\/([\w-]+)/g)].map((m) => m[1])).toEqual(['PremiumLanterns'])
   })
 })
 
