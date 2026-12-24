@@ -47,6 +47,9 @@ import type { EndReason } from '../../daily/prayer-window'
 import { CityPrompt, TimesExplainBody } from './TimesExplain'
 import { TIMES_EXPLAIN } from './strings-times-explain'
 import './prayer-now.css'
+import './times-light.css'
+import { useDaySky } from './day-clock'
+import { lightOf } from './names/time-light'
 import { NameKhilafBox } from './names/NameKhilaf'
 import type { NameView } from './names/name-day-api'
 import disputed from '../../../../data/disputed-views.json'
@@ -137,6 +140,9 @@ export function PrayerTimes() {
     return () => clearTimeout(id)
   }, [sheet, toAdjust])
   const now = useNow()
+  // «ضوء الوقت» (CLAUDE.md §8, Talal 4 Dec 11:06; item rules8-1224): the widget's own state now (day-clock.ts, the same
+  // engine and SKY_OF table as the widget), the night where there is none
+  const light = lightOf(useDaySky().state)
   // Bells (part E): on the web only when the server answers with a key and this browser can receive push; in the app
   // always (local notifications, reply 0033 §ب3).
   const [bells, setBells] = useState(false)
@@ -323,7 +329,7 @@ export function PrayerTimes() {
     )
 
   return (
-    <Screen title={s.timesTitle}>
+    <Screen title={s.timesTitle} light={light}>
       <div className="dt-placerow">
         <button type="button" className="dt-place-btn" onClick={() => setSheet('place')} aria-label={fill(s.changePlace, { place: placeName ?? s.placeTitle })}>
           <IcPin />

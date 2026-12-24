@@ -1,0 +1,52 @@
+/* «ضوء الوقت» on the prayer times (CLAUDE.md §8, Talal 4 Dec 11:06; item rules8-1224): Screen.tsx's `light`, the
+ * widget's own state (day-clock.ts useDaySky) on `data-light`: fajr, morning, dhuhr, asr, maghrib, night. Read with the
+ * screen (PrayerTimes.tsx, a lazy chunk), never with the first screen.
+ *  - The backdrop is held to the whole phone screen, its status area too (16 Dec §7.4: no hard edge at the top), under
+ *    the header and the cards, which scroll over it as before; the shell's short day sky under it is covered.
+ *  - By day: the page as it was (the shell's paper and its short sky, the same colours and the same 150 px), with the
+ *    paper's light of the hour over it (TimeLayers.tsx PaperLight; Dhuhr leaves it plain, as the board).
+ *  - By night: the lapis drawn once as cover with SkyLight's night (PaperLight `ground`), the widget's stars clear of
+ *    every text and box (PageStars), the words off the cards in the paper's colour; the cards, the buttons and the sheets
+ *    keep the day's paper and ink (a lit page on the lapis, as the premium pages, polish/empty/premium-empty.css).
+ *  Nothing moves: no transition, so none with reduced motion either. */
+.dt-light {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  isolation: isolate;
+  pointer-events: none;
+  background:
+    var(--sky) 0 0 / 100% 150px no-repeat,
+    var(--bg);
+}
+.dt-screen[data-light='night'] .dt-light {
+  background: #0f1f45;
+}
+.dt-screen[data-light='night'] {
+  --text: #f3ead6;
+  --muted: #c9cfe0;
+  --gold-dark: #e2c27c;
+  --primary: #c9d6f2;
+  color: var(--text);
+}
+/* what is drawn on its own paper or glass keeps the day's ink */
+.dt-screen[data-light='night'] .dt-card,
+.dt-screen[data-light='night'] dialog,
+.dt-screen[data-light='night'] .v2-icon-btn,
+.dt-screen[data-light='night'] .dt-btn,
+.dt-screen[data-light='night'] .dt-chip {
+  --text: #1d1914;
+  --muted: #696053;
+  --gold-dark: #795d24;
+  --primary: #1e3a6b;
+}
+.dt-screen[data-light='night'] .dt-card,
+.dt-screen[data-light='night'] dialog {
+  color: var(--text);
+}
+/* Increased contrast or inverted colours: the night keeps its sky, the day its plain paper (time-light.css). */
+@media (prefers-contrast: more), (inverted-colors: inverted) {
+  .dt-light {
+    background: var(--bg);
+  }
+}
