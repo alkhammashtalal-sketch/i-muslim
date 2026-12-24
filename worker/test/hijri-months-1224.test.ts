@@ -170,8 +170,20 @@ describe('the app: every date read and written by it', () => {
       const t = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/i18n/packs', f), 'utf8'))['web/src/v2/daily/strings-today.ts#TODAY'] as Record<string, string>
       expect(t.countryLine && t.countryLine !== t.courtLine, f).toBeTruthy()
     }
-    // every place that writes it asks where the reader is (HijriAdjust.tsx is ramadan-screens-1224's)
+    // every place that writes it asks where the reader is
     const src = (await import('node:child_process')).execFileSync('git', ['grep', '-lE', '\\.courtLine\\b', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').sort()
-    expect(src).toEqual(['web/src/v2/daily/HijriAdjust.tsx', 'web/src/v2/daily/court-line.ts'])
+    expect(src).toEqual(['web/src/v2/daily/court-line.ts'])
+  })
+  it('the home says it too: under the line the day before Ramadan or Arafah by the calendar and on the day itself; never under an Eid’s, which is announced', () => {
+    const home = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/mihrab/MihrabHome.tsx'), 'utf8')
+    expect(home).toMatch(/\{occ\.days <= 1 && SIGHTED\.has\(occ\.occasion\.key\) && !occ\.occasion\.key\.startsWith\('eid_'\) && \(\s*<p className="mh-occ-note" data-testid="mihrab-sighting">\s*\{courtLine\(lang\)\}/)
+  })
+  it('the fast by its own day: from Maghrib to midnight tomorrow’s, after midnight and by day the day’s (item 13)', async () => {
+    const { fastName } = await import('../../web/src/v2/daily/ramadan/RamadanPage')
+    const R = { fastToday: 'today', fastTomorrow: 'tomorrow' } as never
+    const suhoor = { kind: 'suhoor', at: new Date('2027-02-16T05:08:00+03:00') } as never
+    expect(fastName(R, suhoor, new Date('2027-02-15T21:01:00+03:00'), 'Asia/Riyadh')).toBe('tomorrow')
+    expect(fastName(R, suhoor, new Date('2027-02-16T03:00:00+03:00'), 'Asia/Riyadh')).toBe('today')
+    expect(fastName(R, { kind: 'iftar', at: new Date('2027-02-15T17:47:00+03:00') } as never, new Date('2027-02-15T10:00:00+03:00'), 'Asia/Riyadh')).toBe('today')
   })
 })
