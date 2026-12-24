@@ -19,7 +19,7 @@ import { trSource, withMethod2 } from '../tr-source'
 import { useMethod2 } from '../../method2/m2-load'
 import { Screen } from '../Screen'
 import { mawaqifTabPath } from './mawaqif-tab'
-import { fill } from '../format'
+import { fill, num } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { DhikrSay } from './DhikrSay'
 import { situationDeck } from './share-dhikr'
@@ -105,7 +105,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
             </p>
           )}
           <a className="mq-src-link" href={hadeethEncUrl(item.hadith, lang)} target="_blank" rel="noopener">
-            {fill(s.hadithNo, { n: item.hadith })}
+            {fill(s.hadithNo, { n: num(Number(item.hadith), lang) })}
           </a>
         </>
       )}
