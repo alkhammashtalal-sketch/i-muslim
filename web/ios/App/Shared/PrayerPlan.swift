@@ -279,3 +279,56 @@ enum PrayerPlan {
         adhanPrayers.map { p in "\(p)=\(sounds[p] ?? "")/\(present[p] == true ? "file" : "-")" }.joined(separator: ";") + "|\(stop)"
     }
 }
+
+/// A time left in words («ساعتان و٤٥ دقيقة», "2 hours, 45 minutes"), one place for Siri's answer (SiriAnswers), the
+/// widget's label (SunPath) and the watch's (WatchSun). The system's own formatter in the app's language, and the
+/// app's words where the system has none: it carries no time units for Central Kurdish («٢ h, ٤٥ min») nor Pashto's
+/// plural hours («۲ h») (DELIVERY-1.4 1.24, U4). Here and not in a file of its own: PrayerPlan is in the app, the
+/// widgets, the watch's app and its complications alike.
+enum SpokenTime {
+    /// The words of the web's TODAY «hours.other» and «minutes.other» (web/src/i18n/packs/ku.json, ps.json), and how
+    /// two are joined where the system's own joining is a Latin comma. worker/test/spoken-time-1224.test.ts holds them.
+    static let own: [String: (hour: String, minute: String, joined: String?)] = [
+        "ku": (hour: "کاتژمێر", minute: "خولەک", joined: " و "),
+        "ps": (hour: "ساعته", minute: "دقیقې", joined: nil),
+    ]
+
+    /// The hours and minutes, a zero part left out; `numbers` a CLDR numbering system, or the language's default.
+    static func words(minutes: Int, lang: String, numbers: String? = nil) -> String {
+        let f = DateComponentsFormatter()
+        f.allowedUnits = minutes >= 60 ? [.hour, .minute] : [.minute]
+        f.unitsStyle = .full
+        f.zeroFormattingBehavior = .dropAll
+        var cal = Calendar(identifier: .gregorian)
+        cal.locale = Locale(identifier: tag(lang) + (numbers.map { "@numbers=\($0)" } ?? ""))
+        f.calendar = cal
+        guard let said = f.string(from: TimeInterval(minutes * 60)) else { return String(minutes) }
+        return own[lang].map { mended(said, $0) } ?? said
+    }
+
+    /// Only the root's «h» and «min» are replaced: a system that has the words keeps its own.
+    private static func mended(_ s: String, _ w: (hour: String, minute: String, joined: String?)) -> String {
+        var fell = false
+        let parts = s.split(separator: " ", omittingEmptySubsequences: false).map { p -> String in
+            let comma = p.hasSuffix(",") ? "," : ""
+            switch p.dropLast(comma.count) {
+            case "h": fell = true; return w.hour + comma
+            case "min": fell = true; return w.minute + comma
+            default: return String(p)
+            }
+        }
+        let out = parts.joined(separator: " ")
+        return fell ? (w.joined.map { out.replacingOccurrences(of: ", ", with: $0) } ?? out) : out
+    }
+
+    /// The app's language code as the system's (shared/langs.ts `tag`): the four the app names otherwise.
+    static func tag(_ lang: String) -> String {
+        switch lang {
+        case "zh": return "zh-Hans"
+        case "uz": return "uz-Cyrl"
+        case "tl": return "fil"
+        case "ku": return "ckb"
+        default: return lang
+        }
+    }
+}
