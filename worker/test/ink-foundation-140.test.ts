@@ -219,7 +219,9 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     // second batch: the tasbih (v2/daily/tasbih/Tasbih.tsx), the calendar (v2/daily/Calendar.tsx) and the library
     // (library/premium/LibraryPremium.tsx)
     // third batch: «وِردي» (v2/reading/Ward.tsx), «أهدافي» (v2/daily/Goals.tsx), «المسلم الجديد» (starter/new-muslim/NewMuslim.tsx)
-    const screens = 6 + 3 + 4
+    // fifth batch: «القرّاء» and «التنزيلات» (quran/Quran.tsx), «اللغة» (v2/lang/LangPicker.tsx), «عن التطبيق»
+    // (components/About.tsx), «المصادر» (v2/sources/Sources.tsx), and the settings' dress (B21's page)
+    const screens = 6 + 3 + 4 + 6
     expect(ways).toBe(6 + screens)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)
@@ -233,8 +235,11 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     const dua = src.match(/<\/Suspense>\n((?: {10}[^\n]*\n)+?) {8}<\/>\n {6}\) : \(\n((?: {8}[^\n]*\n)+?) {6}\)\}/)
     expect(dua).not.toBeNull()
     expect(dua![1].replace(/^ {2}/gm, '')).toBe(dua![2])
-    // About, where the other fonts are named, is as it was
-    expect(read('web/src/components/About.tsx')).not.toMatch(/THEME_INK|InkCredit/)
+    // About, where the other fonts are named, names no font of «حبر»; its page is the element it was, whole
+    const about = read('web/src/components/About.tsx')
+    expect(about).not.toMatch(/InkCredit/)
+    expect(about.match(/THEME_INK/g)).toHaveLength(2) // the line above the lazy way, and that way
+    expect(about).toMatch(/\n {2}const page = \(\n {4}<main id="main" className="page" tabIndex=\{-1\}>/)
     const main = read('web/src/main.tsx')
     expect(main).toContain(': Promise.all([loadPack(initialLang()), w0 && readyUi(w0) ? loadReadyUi(w0) : null])\n  ).finally(start)')
   })
@@ -355,7 +360,8 @@ describe('2. tokens-ink.css and the shared components: the names of tokens.css, 
     expect(map['--font-display']).toBe("'Markazi Text', var(--font-ui)")
     // every name it sets is one tokens.css already has, or one of «حبر»'s own
     const base = new Set([...read('web/src/styles/tokens.css').matchAll(/(--[a-z0-9-]+):/g)].map((m) => m[1]))
-    const own = new Set(['--raised', '--hair', '--surface', '--gold-glow', '--sky-low', '--font-display'])
+    // (--edge: the line round a button, 3:1 on the ground; --star: the kit's small star, for the sheets' head)
+    const own = new Set(['--raised', '--hair', '--surface', '--gold-glow', '--sky-low', '--font-display', '--edge', '--star'])
     for (const [, d] of TOK) for (const k of Object.keys(d)) if (k.startsWith('--')) expect(base.has(k) || own.has(k), k).toBe(true)
   })
   it('4. the time’s light: a warm glow by phase by day, the night’s gradients, about 34 still stars in the top 330', () => {

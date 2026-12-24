@@ -1,0 +1,127 @@
+/* «المصادر والشكر» in «حبر» (rest-ink.md; the look of ink-about.png): the page's own elements (v2/sources/sources.css) dressed
+ * under `.sri`, read with this page alone. */
+.sri .ik-headpiece-in {
+  padding: 62px 44px 0;
+}
+.sri .sr-intro {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+[dir='ltr'] .sri .sr-intro {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.sri .sr-card {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* ---------- The rows ---------- */
+.sri .sr-list {
+  border-top: 1px solid var(--hair);
+}
+.sri .sr-list + .sr-list {
+  border-top: 0;
+}
+.sri-page > .sr-list:first-child {
+  margin-top: 14px;
+}
+.sri .sr-row {
+  min-height: 58px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.sri .sr-row-name {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.sri .sr-row-sub {
+  font-size: 0.8125rem;
+}
+.sri .sr-row-chev {
+  color: var(--muted);
+}
+/* the arrow at the line's end in every row, with a date before it or without */
+@media (min-width: 360px) {
+  .sri .sr-row-chev {
+    grid-column: 3;
+  }
+}
+.sri .sr-badge {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--gold-dark);
+}
+
+/* ---------- The groups' names ---------- */
+.sri .sr-group-h {
+  margin: 28px 0 8px;
+}
+/* the star is the group's mark here */
+.sri .sr-group-h > span {
+  display: none;
+}
+.sri .sr-group-h h2,
+.sri .sr-follow h2,
+.sri .sr-err h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+
+/* ---------- What the page follows, «وجدت خطأ؟», the du'a ---------- */
+.sri .sr-follow {
+  display: block;
+  margin-top: 28px;
+}
+.sri .sr-follow-icon {
+  display: none;
+}
+.sri .sr-follow p,
+.sri .sr-err p {
+  margin: 6px 0 0;
+  font-size: 0.90625rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.sri .sr-err {
+  margin-top: 26px;
+}
+.sri .sr-btn {
+  min-height: 48px;
+  margin-top: 12px;
+  border-radius: 24px;
+}
+.sri .sr-btn-primary {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+}
+.sri .sr-dua {
+  display: block;
+  margin: 18px 0 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--hair);
+  text-align: center;
+  text-wrap: pretty;
+}
+.sri .sr-dua > span:first-child {
+  display: inline-flex;
+  margin-inline-end: 6px;
+  padding: 0;
+  vertical-align: -0.2em;
+}

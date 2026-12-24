@@ -1,0 +1,150 @@
+/* «عن التطبيق» in «حبر» (rest/ink/ink-about.png and its code, models_rest.py): the page's own elements (components/about.css,
+ * trust/promise.css) dressed under `.abi`, read with this page alone. */
+.abi .ik-headpiece-in {
+  padding: 58px 46px 0;
+}
+.abi-top > h1 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: min(2.25rem, 10.6vw);
+  font-weight: 600;
+  line-height: 1.25;
+  text-wrap: balance;
+  color: var(--text);
+}
+[dir='ltr'] .abi-top > h1 {
+  font-family: var(--font-ui);
+  font-size: min(1.625rem, 7.8vw);
+  line-height: 1.35;
+}
+/* as wide as the page: under the headpiece's two tips */
+.abi-top > .about-lead {
+  margin: 10px -24px 0;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+[dir='ltr'] .abi-top > .about-lead {
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.abi-top > .about-mt {
+  margin: 4px 0 0;
+}
+.abi .badge {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.abi .badge-mt {
+  color: var(--muted);
+}
+
+/* ---------- The sections ---------- */
+.abi-page h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 0 0;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.abi-page section > :not(h2) {
+  font-size: 0.90625rem;
+  line-height: 1.85;
+  color: var(--text);
+}
+.abi-page section > p {
+  margin: 8px 0 0;
+}
+.abi-page .about-features {
+  gap: 0;
+  margin-top: 8px;
+  border-top: 1px solid var(--hair);
+}
+.abi-page .about-features > div {
+  gap: 1px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.abi-page .about-features dt {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.abi-page .about-features dd {
+  font-size: 0.90625rem;
+  color: var(--muted);
+}
+.abi-page ol,
+.abi-page ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  padding-inline-start: 1.5em;
+}
+/* the steps' numbers as every number of the page is written in Arabic */
+[lang='ar'] .abi-page ol {
+  list-style-type: arabic-indic;
+}
+.abi-page .levels,
+.abi-page .our-promise {
+  gap: 0;
+  padding: 0;
+  border-top: 1px solid var(--hair);
+  list-style: none;
+}
+.abi-page .levels > li,
+.abi-page .our-promise > li {
+  gap: 1px;
+  padding: 11px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.abi-page a {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 5px;
+  overflow-wrap: anywhere;
+}
+/* a line under the words themselves: these are links in a text, not rows (over ink-components.css .text-link) */
+:root[data-style='ink'] .abi .abi-page .text-link {
+  border-bottom: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 5px;
+}
+.abi-page > p {
+  margin: 22px 0 0;
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.abi-page > p.small {
+  margin-top: 6px;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.abi-share {
+  margin: 14px 0 0;
+  text-align: center;
+}
+.abi-said {
+  min-height: 1.7em;
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  text-align: center;
+  color: var(--muted);
+}

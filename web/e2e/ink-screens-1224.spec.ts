@@ -33,6 +33,12 @@ test.setTimeout(900_000)
 const AT = { day: '2026-12-15T13:05:00+03:00', night: '2026-12-15T21:38:00+03:00' } as const
 const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'gps', country: 'SA' }
 const NEW_MUSLIM = { 'imuslim.newmuslim.v1': { steps: ['shahada'], plan: { on: true, paused: false, day: 4, seen: [1, 2, 3] }, q: {} } }
+/** Suras of two reciters on the phone, a third in the favourites, the download of the rest held. */
+const RECITERS = {
+  'muslim.reading.v1': { bookmarks: [], notes: [], ward: { days: 30, done: 4, reminder: false }, favReciters: [54, 123] },
+  'imuslim.downloads.v1': { 54: Object.fromEntries(Array.from({ length: 36 }, (_, i) => [i + 1, 9_000_000])), 92: { 67: 9_000_000, 78: 9_000_000 } },
+  'imuslim.downloads.queue.v1': { read: 54, left: Array.from({ length: 78 }, (_, i) => 37 + i), paused: true },
+}
 const SCREENS = [
   { key: 'times', route: '/today/times', on: '[data-testid="times-ink"]' },
   { key: 'month', route: '/today/month', on: '[data-testid="month-ink"]' },
@@ -61,6 +67,12 @@ const SCREENS = [
   { key: 'calendar', route: '/today/calendar', on: '.cl .cl-grid' },
   { key: 'library', route: '/quran', on: '.lbi .lbi-suras' },
   { key: 'shelves', route: '/books', on: '.lbi .lbp-shelf' },
+  { key: 'reciters', route: '/quran/reciters', on: '.rci .rci-row', store: RECITERS },
+  { key: 'downloads', route: '/quran/downloads', on: '[data-testid="downloads-ink"]', store: RECITERS },
+  { key: 'downloads0', route: '/quran/downloads', on: '.dli .dli-empty' },
+  { key: 'language', route: '/language', on: '.lgi .lp-row' },
+  { key: 'about', route: '/#about', on: '.abi .abi-page' },
+  { key: 'sources', route: '/sources', on: '.sri .sr-row' },
 ] as const
 type Screen = { key: string; route: string; on: string; store?: Readonly<Record<string, unknown>> }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
@@ -497,15 +509,15 @@ test('8. the first press on a chip after a swipe is heard; a drag along the chip
 
 // ── The rest of that review ──
 const at = (route: string, on: string): Screen => ({ key: route, route, on })
-const SAID = '.mq-card :is(.mq-box, .dhikr-box), .af-card .dhikr-box'
+const WORDS = '.mq-card :is(.mq-box, .dhikr-box), .af-card .dhikr-box'
 
 test('9. every sacred text in the frame, the ayat as the supplications; how it is read and what it means out of it', async ({ page }) => {
   const seen: string[] = []
   const whole: string[] = []
   const bad: string[] = []
   const look = async (name: string) => {
-    const x = await page.evaluate((SAID) => {
-      const box = document.querySelector(SAID)
+    const x = await page.evaluate((WORDS) => {
+      const box = document.querySelector(WORDS)
       if (!box) return null
       const frames = [...document.querySelectorAll('.mq-card .ilm-frame-art, .af-card .ilm-frame-art')]
       const f = frames[0]?.getBoundingClientRect()
@@ -519,7 +531,7 @@ test('9. every sacred text in the frame, the ayat as the supplications; how it i
         held: [...(box.matches('.dhikr-quran, .dhikr-suras') ? box.querySelectorAll('.ayah, .dhikr-sura-btn') : [box.matches('.mq-box') ? (box.querySelector('.mq-words') ?? box) : box])].every(inside),
         meant: [...document.querySelectorAll('.dhikr-hisn, .dhikr-say')].filter((e) => e.checkVisibility()).map(inside),
       }
-    }, SAID)
+    }, WORDS)
     if (!x) return
     seen.push(name)
     // (a sura that is not in the tree's rows has its frame and no ayah yet)
@@ -721,6 +733,7 @@ test('16. the floating bar by night in «حبر» is the approved board’s warm
   // the home has the ornate look in both styles, its bar too
   const [home, old] = [await read('ink', 'night', at('/', '.v2-nav')), await read('ornate', 'night', at('/', '.v2-nav'))]
   expect(home).toEqual(old)
+})
 
 /** The tasbih's saved count, set or read (muslim.tasbih.v1), the page told as the widget tells it. */
 const tasbihCount = (page: Page) => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.tasbih.v1') ?? '{}') as { n: number }).n)
@@ -735,7 +748,7 @@ const setCount = async (page: Page, n: number, limit: number) => {
   await page.waitForTimeout(250)
 }
 const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
-test('6. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
+test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   const bad: string[] = []
   for (const lang of ['ar', 'en'])
@@ -787,7 +800,7 @@ test('6. the tasbih’s number: in the middle of its dial by its letters, inside
     }
   expect(bad).toEqual([])
 })
-test('7. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
+test('18. a press is counted once and where it should: on the page and the ring, in the focus mode anywhere but its buttons; never on a control, nor in a sheet', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   await open(page, TASBIH, { style: 'ink' })
   await setCount(page, 5, 100)
