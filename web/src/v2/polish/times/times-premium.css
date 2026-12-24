@@ -570,6 +570,11 @@
   color: #1e3a6b;
   cursor: pointer;
 }
+.tp-mnav-tools {
+  display: flex;
+  justify-content: flex-end;
+  margin: 0 0 2px;
+}
 .tp-arrow svg {
   width: 16px;
   height: 16px;
