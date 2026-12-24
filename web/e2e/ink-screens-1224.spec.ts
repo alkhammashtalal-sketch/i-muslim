@@ -1005,3 +1005,12 @@ test('24. item 10: as the calendar opens its three buttons are whole on the scre
   expect([...seen].sort()).toEqual(expect.arrayContaining(['5', '6']))
   expect(bad).toEqual([])
 })
+
+test('25. item 11: the end of the time now is said in its row, and the last line says it no second time; Isha’s and Asr’s keep theirs', async ({ page }) => {
+  await open(page, SCREENS[0], { style: 'ink' })
+  const line = page.getByTestId('prayer-now-line')
+  await expect(line).toHaveText('وقت الظهر قائم')
+  await expect(page.locator('.ti-row.is-current .ti-row-until')).toHaveText(/[٠-٩]+:[٠-٩]+/)
+  await open(page, SCREENS[0], { style: 'ink', at: 'night' })
+  await expect(line).toHaveText(/^وقت العشاء قائم — آخر الوقت المختار: .*[٠-٩]+:[٠-٩]+/)
+})

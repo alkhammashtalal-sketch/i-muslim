@@ -190,9 +190,13 @@ describe('1–2. nothing missing, nothing new: the times', () => {
           const was = render(lang, h(TimesPremium as never, { v }))
           const now = render(lang, h(TimesInk as never, { v }))
           expect(says(was).runs.length, `${lang}: the ornate screen speaks`).toBeGreaterThan(40)
-          for (const m of missing(was, now)) bad.push(`${lang} ${app ? 'app' : 'web'}: ${m}`)
-          // what it adds: «حتى …» under the current time (TODAY.until), and the arc's ends and next mark, the prayers' own names
           const cur = (v as { state: ReturnType<typeof prayerState> }).state.now
+          // where the current row says the end itself («حتى ٢:٤٧»), the last line keeps its first words alone (the council of
+          // 24 Dec 2026, item 11: one time stood four times on the screen)
+          const whole = says(now).runs.some((t) => t === flat(fill(TODAY[lang].until, { b: timeOf(cur.currentEndsAt!, lang, RIYADH.timeZone) }))) ? flat(currentLine(v as never, lang)!) : null
+          if (whole) expect(says(now).runs, lang).toContain(flat(currentNow(v as never, lang)!))
+          for (const m of missing(was, now)) if (wordOf(m) !== whole) bad.push(`${lang} ${app ? 'app' : 'web'}: ${m}`)
+          // what it adds: «حتى …» under the current time (TODAY.until), and the arc's ends and next mark, the prayers' own names
           const own = new Set([...Object.values(TODAY[lang].prayers), ...(cur.currentEndsAt ? [fill(TODAY[lang].until, { b: timeOf(cur.currentEndsAt, lang, RIYADH.timeZone) })] : [])].map(flat))
           for (const a of added(was, now)) if (!own.has(a)) bad.push(`${lang}: new «${a}»`)
         }
@@ -492,10 +496,6 @@ describe('3. «قوس اليوم»', () => {
       expect(a.y).toBeCloseTo(b.y, 9)
     }
   })
-  it('the next prayer’s name: over its mark, under it only where the mark is high, never on the Sun', () => {
-    expect(labelAt(0.8, 0.66, true).under).toBe(false)
-    expect(labelAt(0.55, 0.2, true).under).toBe(true)
-    expect(labelAt(0.8, 0.79, true).y).toBeLessThan(labelAt(0.8, 0.5, true).y)
   // the council of 24 Dec 2026, item 5: the line ran through the open side of the crescent
   it('by night the line ends 17 from the crescent’s middle, on both sides of it, wherever it stands', () => {
     expect(MOON_GAP).toBe(17)
@@ -517,6 +517,10 @@ describe('3. «قوس اليوم»', () => {
     // by day the Sun covers its own line
     expect(arcRound(0.4, 0, true)).toEqual({ gone: [0, 0.4], rest: [0.4, 1] })
   })
+  it('the next prayer’s name: over its mark, under it only where the mark is high, never on the Sun', () => {
+    expect(labelAt(0.8, 0.66, true).under).toBe(false)
+    expect(labelAt(0.55, 0.2, true).under).toBe(true)
+    expect(labelAt(0.8, 0.79, true).y).toBeLessThan(labelAt(0.8, 0.5, true).y)
   })
 })
 
@@ -574,10 +578,6 @@ describe('5. the style sheets', () => {
           }
         }
   })
-  it('no colour but the root’s names, the white of the filled star, the breath of gold under the words to say, and the books’ cloth', () => {
-    const found = new Set<string>()
-    for (const f of SHEETS)
-      for (const { decl } of rules(read(f)))
   // the council of 24 Dec 2026, item 7: a control's edge was 1.3 to 1 (WCAG 1.4.11 asks 3)
   it('every ring round a control is drawn in --edge; the hairline rings that stay are round what is not pressed', () => {
     const still = ['.cl-white-key', '.cl .cp-medal-sheet', '.cl .cp-moon circle', '.ni-dots i', '.lbp-sp', '.pill', '.ik-arc-line', '.sb-line', '.lsn']
@@ -598,6 +598,10 @@ describe('5. the style sheets', () => {
       expect(parts[1], lang).toContain('{t}')
     }
   })
+  it('no colour but the root’s names, the white of the filled star, the breath of gold under the words to say, and the books’ cloth', () => {
+    const found = new Set<string>()
+    for (const f of SHEETS)
+      for (const { decl } of rules(read(f)))
         for (const [k, v] of decl) if (!/mask/.test(k)) for (const c of v.match(/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)/gi) ?? []) found.add(c)
     // library/ink/addendum.md 1, 4: the five cloths, their gold, the title's, the ribbon, and the light at the hinge
     const cloth = ['#24365a', '#5e2629', '#2c4537', '#6e4527', '#202429', '#c9a86a', '#e2c68b', '#9e3a30', 'rgba(255, 255, 255, 0.06)']

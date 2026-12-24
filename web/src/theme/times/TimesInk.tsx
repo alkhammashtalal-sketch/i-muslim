@@ -35,7 +35,7 @@ import { TIMES_EXPLAIN } from '../../v2/daily/strings-times-explain'
 import { TODAY } from '../../v2/daily/strings-today'
 import { sunanLine, sunanRowName } from '../../v2/daily/sunan'
 import { CityPrompt } from '../../v2/daily/TimesExplain'
-import { currentLine, monthWords, nowLines } from '../../v2/polish/times/now-lines'
+import { currentLine, currentNow, monthWords, nowLines } from '../../v2/polish/times/now-lines'
 import { TIMES_PREMIUM } from '../../v2/polish/times/strings-times-premium'
 import { bareTime } from '../../v2/polish/times/times-format'
 import { dayArc, InkButton, InkDayArc, InkHeadpiece, InkList, InkPage, InkRow, InkSection, InkSub, InkTime, type ArcKey } from '../kit'
@@ -248,7 +248,7 @@ function Rows({ v, at }: { v: TimesView; at: (d: Date) => ReactNode }) {
   const cur = state.now
   // «حتى …» under the current time, for the prayers whose time is said to end: Asr and Isha are said by their chosen time,
   // never by an end (now-lines.ts currentLine), and their line stands whole under the rows
-  const until = cur.current && cur.current !== 'asr' && cur.current !== 'isha' ? fill(s.until, { b: v.t(cur.currentEndsAt!) }) : null
+  const until = endInRow(v) ? fill(s.until, { b: v.t(cur.currentEndsAt!) }) : null
   return (
     <section className="ti-rows ik-list" aria-label={s.timesTitle} data-testid="ti-rows">
       {SIX.map((n) => {
@@ -293,12 +293,18 @@ function Rows({ v, at }: { v: TimesView; at: (d: Date) => ReactNode }) {
   )
 }
 
+/** Whether the current prayer's own row says when its time ends («حتى ٢:٤٧»): not Asr's nor Isha's (above). */
+const endInRow = (v: TimesView) => {
+  const cur = v.state!.now.current
+  return !!cur && cur !== 'asr' && cur !== 'isha' && v.isCurrentRow(cur)
+}
+
 /** Under the rows: the line of the time now (the current prayer's with its end, or the wait), Duha's, the forbidden window
  *  now, and rule 11's question with the two sheikhs' sayings folded in it. */
 function NowWords({ v }: { v: TimesView }) {
   const { lang } = useI18n()
   const x = nowLines(v, lang)
-  const line = x?.line ?? currentLine(v, lang)
+  const line = x?.line ?? (endInRow(v) ? currentNow(v, lang) : currentLine(v, lang))
   if (!line && !x) return null
   return (
     <section className="ti-now" data-testid="ti-strip" data-period={v.state!.now.period} data-current={v.state!.now.current ?? undefined}>
