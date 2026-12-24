@@ -36,6 +36,8 @@ class Page {
   sheets: { name: string; open: boolean; keep?: boolean; cancels: number; close(): void; dispatchEvent(e: Event): boolean }[] = []
   welcome = false
   answer = false
+  /** What covers the page and is no <dialog>, the last on top: its own Esc closes it (the sky, the builder, the focus). */
+  over: { name: string; keys: string[] }[] = []
   get url() {
     return this.stack[this.i]
   }
@@ -105,7 +107,18 @@ beforeEach(() => {
   vi.stubGlobal('confirm', confirmSpy)
   vi.stubGlobal('alert', confirmSpy)
   vi.stubGlobal('document', {
-    querySelectorAll: (sel: string) => (sel === 'dialog[open]' ? page.sheets.filter((s) => s.open) : []),
+    querySelectorAll: (sel: string) =>
+      sel === 'dialog[open]'
+        ? page.sheets.filter((s) => s.open)
+        : sel === '[data-back]'
+          ? page.over.map((o) => ({
+              dispatchEvent: (e: KeyboardEvent) => {
+                o.keys.push(e.key)
+                if (e.type === 'keydown' && e.key === 'Escape' && e.bubbles) page.over = page.over.filter((x) => x !== o)
+                return true
+              },
+            }))
+          : [],
     querySelector: (sel: string) => {
       if (sel === '.wl') return page.welcome ? {} : null
       // the shell's mark, in both designs of «اسأل»: the premium header has no «new-chat» button of App.tsx's
@@ -113,6 +126,16 @@ beforeEach(() => {
       return null
     },
   })
+  vi.stubGlobal(
+    'KeyboardEvent',
+    class extends Event {
+      key: string
+      constructor(type: string, init: KeyboardEventInit) {
+        super(type, init)
+        this.key = init.key!
+      }
+    },
+  )
   installAndroidBack()
 })
 
@@ -152,6 +175,54 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     page.back()
     expect(settings.open).toBe(false)
     expect(cap.minimized).toBe(0)
+  })
+
+  it('the sky opened whole over the home page: a star’s card closes, then the sky, and only then the app goes to the background', () => {
+    page.over = [{ name: 'sky', keys: [] }, { name: 'card', keys: [] }]
+    page.back()
+    expect(page.over.map((o) => o.name)).toEqual(['sky'])
+    page.back()
+    expect(page.over).toEqual([])
+    expect(cap.minimized).toBe(0)
+    page.back()
+    expect(cap.minimized).toBe(1)
+  })
+
+  it('the tasbih’s focus closes and its page stays', () => {
+    page.push('/today/tasbih')
+    page.over = [{ name: 'focus', keys: [] }]
+    page.back()
+    expect(page.over).toEqual([])
+    expect(page.url).toBe('/today/tasbih')
+    page.back()
+    expect(page.url).toBe('/')
+  })
+
+  it('a sheet opened over the builder closes before it', () => {
+    page.over = [{ name: 'builder', keys: [] }]
+    const s = page.sheet('place')
+    page.back()
+    expect(s.open).toBe(false)
+    expect(page.over).toHaveLength(1)
+  })
+
+  it('every covering layer that closes with Esc and is no <dialog> carries the mark, and those with no Esc do not', () => {
+    const src = path.join(WEB, 'src')
+    const files = (fs.readdirSync(src, { recursive: true }) as string[]).filter((f) => f.endsWith('.tsx'))
+    const marked: string[] = []
+    const unmarked: string[] = []
+    for (const f of files) {
+      const s = fs.readFileSync(path.join(src, f), 'utf8')
+      // the element's own tag, from «<» to the attributes around role=
+      for (const m of s.matchAll(/<(\w+)\s(?:(?!<\w)[\s\S])*?role="(?:dialog|alertdialog)"[^\n]*/g)) {
+        if (m[1] === 'dialog') continue
+        ;(/data-back/.test(m[0]) ? marked : unmarked).push(path.basename(f, '.tsx'))
+      }
+    }
+    expect([...new Set(marked)].sort()).toEqual(['Builder', 'SkyCard', 'SkyViewer', 'SkyWhole', 'TafsirBox', 'TasbihPremium'])
+    // the builder's own two questions are inside it, and its Esc answers them; the rest are left as the welcome is
+    expect([...new Set(unmarked)].sort()).toEqual(['Builder', 'Journey', 'UpdatePrompt', 'Welcome'])
+    for (const f of new Set(marked)) expect(fs.readFileSync(path.join(src, files.find((x) => x.endsWith(`/${f}.tsx`))!), 'utf8'), f).toContain("'Escape'")
   })
 
   it('a sub-page goes back to the page it was opened from', () => {

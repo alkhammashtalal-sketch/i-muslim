@@ -201,7 +201,7 @@ export function TafsirBox({ q, answerId, onSource }: { q: Quote; answerId: strin
       {tip && (
         <>
           <div className="v2-tip-backdrop" aria-hidden="true" onClick={done} />
-          <div className="v2-tip" role="dialog" aria-modal="true" aria-labelledby={`${answerId}-tip`}>
+          <div className="v2-tip" role="dialog" data-back aria-modal="true" aria-labelledby={`${answerId}-tip`}>
             <p className="v2-tip-title" id={`${answerId}-tip`}>
               {a.tipTitle}
             </p>
