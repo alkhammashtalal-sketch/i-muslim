@@ -7,6 +7,8 @@ import { LANG_REGISTRY, PACK_LANGS } from '../../shared/langs'
 import { registerPack } from '../../web/src/i18n/pack-core'
 import { hijriOfDay } from '../../web/src/occasions/engine'
 import { IFTAR_DAYS, IFTAR_WIDGET, waits, widgetIftar } from '../../web/src/native/widget-iftar'
+import { fastingDays } from '../../web/src/native/widget-more'
+import { FAST } from '../../web/src/v2/daily/strings-fasting'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 for (const c of PACK_LANGS) registerPack(c, JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/i18n/packs/${c}.json`), 'utf8')))
@@ -128,6 +130,27 @@ describe('a day the moon decides waits for its announcement', () => {
     expect(waiting(seen)).toEqual([])
     for (const d of ['2027-05-15', '2027-05-20']) expect(named(seen), d).not.toContain(d)
     expect(named(widgetIftar(days('2027-05-08', 20), 0, OFF, 'ar', since))).toContain('2027-05-15')
+  })
+  it('the home widget «أيام الصيام» (the same waits): the day is the calendar’s word alone, never «لا يُصام», and nothing after it', () => {
+    const list = (first: string, n: number, offset: number, at: number | null) => fastingDays(days(first, n).map((d) => ({ date: d.date, start: 0 })), offset, 'ar', at)
+    const A = FAST.ar
+    // read on 8 March after the sunset, seen on the 9th: it may be the thirtieth, and the 10th the Eid
+    expect(list('2027-03-09', 30, 0, read('2027-03-08T19:00:00').at)).toEqual([{ date: '2027-03-09', start: 0, kind: 'sighting', name: A.names.eid_fitr, status: A.sighting }])
+    // the Eid announced: it is not fasted, and Shawwal's days follow
+    const eid = list('2027-03-09', 30, 0, EID.at)
+    expect(eid[0]).toMatchObject({ date: '2027-03-09', kind: 'not', status: A.status.not })
+    expect(eid[1]).toMatchObject({ date: '2027-03-10', kind: 'recommended' })
+    // the month completed: Ramadan's last day, then the Eid
+    expect(list('2027-03-09', 30, -1, EID.at).slice(0, 2).map((d) => [d.date, d.name])).toEqual([['2027-03-09', A.names.ramadanLast], ['2027-03-10', A.names.eid_fitr]])
+    // in Ramadan the list ends at the Eid the calendar has, without saying it is not fasted
+    const month = list('2027-02-08', 31, 0, read('2027-02-10T12:00:00').at)
+    expect(month.map((d) => d.date)).toEqual(['2027-02-08', '2027-03-08', '2027-03-09'])
+    expect(month.every((d) => d.status === A.sighting)).toBe(true)
+    // Dhul-Hijjah not read since it began: neither Arafah nor the Eid is said for sure
+    const hajj = list('2027-05-08', 20, 0, read('2027-05-01T12:00:00').at)
+    expect(hajj.at(-1)).toMatchObject({ status: A.sighting })
+    expect(hajj.some((d) => d.kind === 'not')).toBe(false)
+    expect(list('2027-05-08', 20, 0, read('2027-05-08T12:00:00').at).filter((d) => d.kind === 'not').map((d) => d.date)).toEqual(['2027-05-16', '2027-05-17', '2027-05-18', '2027-05-19'])
   })
   it('through ten years, however the months are announced: no Eid and no day of Tashreeq is counted or named before its own announcement is read', () => {
     const DAY = 24 * HOUR
