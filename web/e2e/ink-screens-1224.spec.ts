@@ -41,6 +41,8 @@ const SCREENS = [
   { key: 'dhikr', route: '/today/adhkar?part=morning', on: '.af .dhikr-box' },
   { key: 'tasbih', route: '/today/tasbih', on: '.sb .sb-ring' },
   { key: 'calendar', route: '/today/calendar', on: '.cl .cl-grid' },
+  { key: 'library', route: '/quran', on: '.li .li-suras' },
+  { key: 'shelves', route: '/books', on: '.li .lbp-shelf' },
 ] as const
 type Screen = (typeof SCREENS)[number]
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */

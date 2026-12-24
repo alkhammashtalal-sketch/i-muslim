@@ -53,6 +53,7 @@ const { fill, gregorianText, hijriWritten, num, timeOf } = await import('../../w
 const { TODAY } = await import('../../web/src/v2/daily/strings-today')
 const { bareTime } = await import('../../web/src/v2/polish/times/times-format')
 const { civilNoon, monthRows } = await import('../../web/src/v2/daily/month/month-model')
+const { LIB } = await import('../../web/src/library/strings-library')
 const { MONTH } = await import('../../web/src/v2/daily/month/strings-month')
 const { MAWAQIF } = await import('../../web/src/v2/daily/mawaqif/strings-mawaqif')
 const { situations } = await import('../../web/src/v2/daily/mawaqif/mawaqif-model')
@@ -68,6 +69,12 @@ const { default: MonthInk } = await import('../../web/src/theme/times/MonthInk')
 const { AdhkarHomeInk } = await import('../../web/src/theme/adhkar/AdhkarInk')
 const { default: FocusInk } = await import('../../web/src/theme/adhkar/FocusInk')
 const { Drawn: TasbihDrawn } = await import('../../web/src/theme/tasbih/TasbihInk')
+const { IndexInk } = await import('../../web/src/theme/library/IndexInk')
+const { clothRoom, clothShelves } = await import('../../web/src/theme/library/spines')
+const { linesIn, shelfModel, spineTitle, textLength } = await import('../../web/src/library/premium/shelf-model')
+const { Shelves } = await import('../../web/src/library/premium/Shelves')
+const { QuranIndex } = await import('../../web/src/quran/QuranIndex')
+const { InkDraw } = await import('../../web/src/v2/in-style')
 const { default: CalendarInk } = await import('../../web/src/theme/calendar/CalendarInk')
 const { default: CalendarPremium } = await import('../../web/src/v2/polish/calendar/CalendarPremium')
 const { monthAround, noon } = await import('../../web/src/v2/daily/calendar-model')
@@ -371,6 +378,64 @@ describe('1–2. nothing missing, nothing new: the calendar', () => {
   })
 })
 
+describe('1–2. nothing missing, nothing new: the library', () => {
+  const suras = [
+    { n: 1, name: 'الفاتحة', ayat: 7 },
+    { n: 2, name: 'البقرة', ayat: 286 },
+    { n: 114, name: 'الناس', ayat: 6 },
+  ]
+  const view = (o: object = {}) => ({ suras, failed: false, shown: suras, jump: null, q: '', setQ: noop, submit: noop, by: 'suras', setBy: noop, last: null, lastSura: null, badLink: false, ...o })
+  it('the index as it opens, in every language: its four, the lessons, the search, the two orders, the note', () => {
+    vi.stubGlobal('location', { pathname: '/quran', href: 'http://localhost/quran' })
+    vi.stubGlobal('sessionStorage', new MemStorage())
+    const bad: string[] = []
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const was = render(lang, h(QuranIndex as never))
+      const now = render(lang, h(InkDraw.Provider, { value: { suras: IndexInk } } as never, h(QuranIndex as never)))
+      expect(now, `${lang}: «حبر»'s drawing`).toContain('class="li-index"')
+      // (the page's switch of the two tabs, over the index in both looks, is the page's: LibraryInk.tsx)
+      const own = new Set([STRINGS[lang].tabQuran, STRINGS[lang].navLibrary, LIB[lang].tab].map(flat))
+      for (const m of missing(was, now)) if (![...own].some((x) => m.startsWith(`«${x}»`))) bad.push(`${lang}: ${m}`)
+      for (const a of added(was, now)) bad.push(`${lang}: new «${a}»`)
+    }
+    expect(bad).toEqual([])
+  })
+  it('the suras, where to go on from, a reference found, nothing found, not to be had, still coming', () => {
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const t = STRINGS[lang]
+      const say = (o?: object) => says(render(lang, h(IndexInk as never, view(o)))).text
+      const all = say()
+      for (const s of suras) for (const w of [s.name, num(s.n, lang)]) expect(all, `${lang} ${s.n}`).toContain(flat(w))
+      const last = say({ last: { sura: 2, aya: 255 }, lastSura: suras[1] })
+      expect(last.indexOf('البقرة'), `${lang}: first on the page`).toBeLessThan(last.indexOf('الفاتحة'))
+      expect(say({ jump: { sura: suras[1], aya: 255 }, shown: [suras[1]] })).toContain('البقرة')
+      expect(say({ q: 'x', shown: [] })).toContain(flat(t.suraNoResults))
+      expect(say({ suras: null, shown: [], failed: true })).toContain(flat(t.errConnection))
+      expect(say({ suras: null, shown: [] })).toContain(flat(t.readerLoading))
+      expect(say({ badLink: true })).toContain(flat(t.readerNotFound))
+    }
+  })
+  it('the shelves: the same component and so the same words; the cloth’s spines the same books, titles, colours, ribbons and order, none cut and none out of the row', () => {
+    const books = (JSON.parse(read('data/library.json')) as { books: { id: string; group: string; title: string }[]; groups: string[] })
+    for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+      const was = shelfModel(books.books as never, books.groups as never, lang)
+      const now = clothShelves(books.books as never, books.groups as never, lang)
+      const flatten = (x: typeof was) => x.map((shelf) => shelf.map((g) => [g.group, g.books.map((b) => [b.book.id, b.spine.leather, b.spine.ribbon, b.spine.text, b.spine.textLang])]))
+      expect(flatten(now as never), lang).toEqual(flatten(was))
+      for (const b of now.flat().flatMap((g) => g.books)) {
+        const { text } = spineTitle(b.book as never, lang)
+        expect(b.spine.text).toBe(text)
+        expect(linesIn(text, b.spine.size, clothRoom(b.spine.h), textLength), `${lang}: ${text}`).toBeLessThanOrEqual(b.spine.lines)
+        expect(b.spine.w).toBeGreaterThanOrEqual(44)
+        expect(b.spine.h, `${lang}: ${text}`).toBeLessThanOrEqual(230)
+      }
+      const [a, c] = [render(lang, h(Shelves as never)), render(lang, h(InkDraw.Provider, { value: { shelves: clothShelves } } as never, h(Shelves as never)))]
+      expect(missing(a, c), lang).toEqual([])
+      expect(added(a, c), lang).toEqual([])
+    }
+  })
+})
+
 describe('3. «قوس اليوم»', () => {
   const opts = prayerOptions(resolvePrayer(CHOICES as never, RIYADH as never))
   const day = (d: number) => dayTimes(RIYADH, { y: 2026, m: 12, d }, opts)
@@ -434,7 +499,7 @@ describe('4. a time with its day period small beside it keeps every character', 
   })
 })
 
-const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css', 'calendar/calendar-ink.css'].map((f) => `web/src/theme/${f}`)
+const SHEETS = ['kit/kit.css', 'times/times-ink.css', 'adhkar/adhkar-ink.css', 'tasbih/tasbih-ink.css', 'calendar/calendar-ink.css', 'library/library-ink.css'].map((f) => `web/src/theme/${f}`)
 /** The CSS as [selector, declarations] pairs, the conditional groups (@media, @supports) opened. */
 function rules(css: string): { sel: string; decl: [string, string][] }[] {
   const out: { sel: string; decl: [string, string][] }[] = []
@@ -446,36 +511,39 @@ function rules(css: string): { sel: string; decl: [string, string][] }[] {
 
 describe('5. the style sheets', () => {
   it('every rule names a class of the kit or of its screen, or stands under the root’s data-style="ink"', () => {
-    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb|cl)(-[a-z-]+)?)(?![\w-])/
+    const own = /(^|[\s>+~(])(\.(ik|ti|mi|ai|al|as|af|sb|cl|li)(-[a-z-]+)?)(?![\w-])/
     for (const f of SHEETS)
       for (const { sel } of rules(read(f)))
-        for (const one of sel.split(',').map((x) => x.trim())) expect(own.test(one) || one.startsWith(":root[data-style='ink']"), `${f}: ${one}`).toBe(true)
+        for (const one of sel.split(/,(?![^(]*\))/).map((x) => x.trim())) expect(own.test(one) || one.startsWith(":root[data-style='ink']"), `${f}: ${one}`).toBe(true)
   })
   it('no shadow but a hairline drawn inside, no gradient but the scroll’s mask, no motion but the tasbih’s two, no letter-spacing, nothing under 13 px but the drawn «✦»', () => {
     for (const f of SHEETS)
       for (const { sel, decl } of rules(read(f)))
         for (const [k, v] of decl) {
           const at = `${f} ${sel} { ${k}: ${v} }`
-          if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 (0 0 )?[\d.]+(px)? ?(0 )?)/)
+          if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 (0 0 )?[\d.]+(px)? ?(0 )?|inset 2px 0 0 rgba)/)
           if (/gradient/.test(v)) expect(/mask/.test(k) || /var\(--surface\), var\(--surface\)/.test(v), at).toBe(true)
           // the tasbih alone moves: the dot just counted and a round's end, 200 ms at most (CLAUDE.md §11), none with less motion
           if (k === 'animation' && /^\.sb-/.test(sel)) expect(v === 'none' || Number(/ (\d+)ms /.exec(v)?.[1]) <= 200, at).toBe(true)
           else expect(k, at).not.toMatch(/^(animation|transition|letter-spacing)/)
           // (the number in the tasbih's dial is a part of the dial's width)
           if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^\.sb \.sb-n|^\.sb-of$/.test(sel)) {
-            // (`min(…rem, …vw)`: a display word that stops growing where it would no longer keep whole)
-            const n = /^(?:min\()?([\d.]+)rem(?:$|, [\d.]+vw\)$)/.exec(v)
+            // (`min(…rem, …vw)`: a display word that stops growing where it would no longer keep whole; `min(…rem, …px)`: a
+            // number in its star)
+            const n = /^(?:min\()?([\d.]+)rem(?:$|, [\d.]+(?:vw|px)\)$)/.exec(v)
             expect(n, at).not.toBeNull()
             expect(Number(n![1]) * 16, at).toBeGreaterThanOrEqual(13)
           }
         }
   })
-  it('no colour but the root’s names, the white of the filled star and the breath of gold under the words to say', () => {
+  it('no colour but the root’s names, the white of the filled star, the breath of gold under the words to say, and the books’ cloth', () => {
     const found = new Set<string>()
     for (const f of SHEETS)
       for (const { decl } of rules(read(f)))
         for (const [k, v] of decl) if (!/mask/.test(k)) for (const c of v.match(/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)/gi) ?? []) found.add(c)
-    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)'])
+    // library/ink/addendum.md 1, 4: the five cloths, their gold, the title's, the ribbon, and the light at the hinge
+    const cloth = ['#24365a', '#5e2629', '#2c4537', '#6e4527', '#202429', '#c9a86a', '#e2c68b', '#9e3a30', 'rgba(255, 255, 255, 0.06)']
+    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth].sort())
   })
   it('Markazi’s faces hold no Latin letter: the Arabic files’ «A» is never drawn', () => {
     const css = read('web/src/theme/fonts/markazi.css').replace(/\/\*[\s\S]*?\*\//g, '')
@@ -504,11 +572,13 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const ListInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
       ['web/src/v2/daily/tasbih/Tasbih.tsx', /const TasbihInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_TASBIH === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/tasbih\/TasbihInk'\)\) : null/],
       ['web/src/v2/daily/Calendar.tsx', /const CalendarInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/calendar\/CalendarInk'\)\) : null/],
+      // (its file is itself behind VITE_POLISH_LIBRARY, App.tsx)
+      ['web/src/library/premium/LibraryPremium.tsx', /const LibraryInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/library\/LibraryInk'\)\) : null/],
       ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
     ]
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)
     // a state handed over through the context: asked for behind the switch alone, so nothing of it is left without it
-    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih'], ['web/src/v2/polish/calendar/CalendarPremium.tsx', 'calendar']])
+    for (const [f, k] of [['web/src/v2/polish/tasbih/TasbihPremium.tsx', 'tasbih'], ['web/src/v2/polish/calendar/CalendarPremium.tsx', 'calendar'], ['web/src/quran/QuranIndex.tsx', 'suras']])
       expect(read(f), f).toMatch(new RegExp(`const draw = import\\.meta\\.env\\.VITE_THEME_INK === 'on' \\? useContext\\(InkDraw\\)\\.${k} : undefined\\n\\s+if \\(import\\.meta\\.env\\.VITE_THEME_INK === 'on' && draw\\)`))
     // the reading mode's other drawing is folded out of a build without the switch
     expect(read('web/src/v2/daily/adhkar/focus/AdhkarFocus.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && draw) {")

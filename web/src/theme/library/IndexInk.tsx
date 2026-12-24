@@ -22,31 +22,12 @@ import { juzOf, pageOf } from '../../v2/reading/meta'
 import { IcTextSize } from '../../v2/reading/ReaderDisplay'
 import { useReadingStrings } from '../../v2/reading/ui'
 import { WardReminderLine } from '../../v2/reading/Ward'
-import { InkChevron, InkList, InkSearch, InkSegments, InkStar } from '../kit'
+import { InkList, InkRow, InkSearch, InkSegments, InkStar, InkSub } from '../kit'
 
 /** The star of the boards: 54 for an icon, 42 for a sura's number. */
 const STAR = 54
 const STAR_N = 42
 
-/** A row that is a link (the kit's InkRow with `href`, once it has one: the same names). */
-function LinkRow({ href, lead, title, onClick, testId }: { href: string; lead: ReactNode; title: ReactNode; onClick: () => void; testId?: string }) {
-  return (
-    <a
-      className="ik-row is-link li-row"
-      href={href}
-      onClick={(e: MouseEvent) => {
-        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
-        e.preventDefault()
-        onClick()
-      }}
-      data-testid={testId}
-    >
-      {lead}
-      <span className="ik-row-text">{title}</span>
-      <InkChevron />
-    </a>
-  )
-}
 const go = (to: string) => (e: MouseEvent) => {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
   e.preventDefault()
@@ -78,7 +59,7 @@ function Index({ v }: { v: QuranIndexView }) {
       )}
       {last && (
         <InkList testId="li-last" style={{ marginTop: 18 }}>
-          <LinkRow
+          <InkRow
             href={quranPath(last.sura, last.aya)}
             onClick={() => navigate(quranPath(last.sura, last.aya))}
             lead={
@@ -116,7 +97,7 @@ function Index({ v }: { v: QuranIndexView }) {
       </nav>
       {TAJWEED_LESSONS && (
         <InkList>
-          <LinkRow
+          <InkRow
             href={lessonPath('tajweed')}
             onClick={() => openToday(lessonPath('tajweed'))}
             testId="tajweed-lessons-link"
@@ -127,7 +108,7 @@ function Index({ v }: { v: QuranIndexView }) {
                 </svg>
               </span>
             }
-            title={<span className="ik-row-t">{TAJWEED_META.title[lang] ?? TAJWEED_META.title.en}</span>}
+            title={TAJWEED_META.title[lang] ?? TAJWEED_META.title.en}
           />
         </InkList>
       )}
@@ -152,13 +133,7 @@ function Index({ v }: { v: QuranIndexView }) {
       />
       {v.jump && (
         <InkList style={{ marginTop: 11 }}>
-          <LinkRow
-            href={quranPath(v.jump.sura.n, v.jump.aya)}
-            onClick={() => navigate(quranPath(v.jump!.sura.n, v.jump!.aya))}
-            testId="li-jump"
-            lead={null}
-            title={<span className="ik-row-t">{fmt(t.goToAyah, { ref: `${v.jump.sura.name}: ${digits(v.jump.aya)}` })}</span>}
-          />
+          <InkRow href={quranPath(v.jump.sura.n, v.jump.aya)} onClick={() => navigate(quranPath(v.jump!.sura.n, v.jump!.aya))} testId="li-jump" title={fmt(t.goToAyah, { ref: `${v.jump.sura.name}: ${digits(v.jump.aya)}` })} />
         </InkList>
       )}
       {v.by === 'juz' ? (
@@ -183,18 +158,23 @@ function Index({ v }: { v: QuranIndexView }) {
             <ol className="li-suras">
               {v.shown.map((s) => (
                 <li key={s.n}>
-                  <a href={quranPath(s.n)} className="ik-row is-link li-sura" onClick={go(quranPath(s.n))}>
-                    <InkStar size={STAR_N}>
-                      <span className="li-n">{num(s.n)}</span>
-                    </InkStar>
-                    <span className="ik-row-text">
+                  <InkRow
+                    href={quranPath(s.n)}
+                    onClick={() => navigate(quranPath(s.n))}
+                    chevron={false}
+                    lead={
+                      <InkStar size={STAR_N}>
+                        <span className="li-n">{num(s.n)}</span>
+                      </InkStar>
+                    }
+                    title={
                       <span className="li-name" lang="ar">
                         {s.name}
                       </span>
-                      {lang !== 'ar' && <span className="ik-row-s">{fmt(t.suraNum, { n: num(s.n) })}</span>}
-                    </span>
-                    <span className="li-ayat">{fmt(t.ayatCount, { n: num(s.ayat) })}</span>
-                  </a>
+                    }
+                    sub={lang !== 'ar' && <InkSub>{fmt(t.suraNum, { n: num(s.n) })}</InkSub>}
+                    value={<span className="li-ayat">{fmt(t.ayatCount, { n: num(s.ayat) })}</span>}
+                  />
                 </li>
               ))}
             </ol>

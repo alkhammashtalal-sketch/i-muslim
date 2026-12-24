@@ -276,8 +276,9 @@ export function Drawn({ v }: { v: TasbihView }) {
               <InkList>
                 <InkRow
                   title={s.vibrate}
+                  titleId="sb-vib"
                   sub={<InkSub>{canBuzz() ? s.vibrateSub : s.vibrateNone}</InkSub>}
-                  value={<InkSwitch label={s.vibrate} on={st.vibrate && canBuzz()} disabled={!canBuzz()} onChange={() => v.change((x) => ({ ...x, vibrate: !x.vibrate }))} />}
+                  end={<InkSwitch labelledBy="sb-vib" on={st.vibrate && canBuzz()} disabled={!canBuzz()} onChange={() => v.change((x) => ({ ...x, vibrate: !x.vibrate }))} />}
                 />
               </InkList>
               <InkFramed of=".tool-text" className="sb-hadith ik-hadith">
