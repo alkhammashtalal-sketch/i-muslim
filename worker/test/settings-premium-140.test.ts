@@ -244,7 +244,12 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', 'web/src/v2/answer', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
+    // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
+    const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
+    expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-  const [explain, setExplain] = useState(false)'])
+    expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
     // erase.ts differs from the base by the occasions' kept server offset alone (occasions-148: «muslim.hijri.server.v1» in NOT_ERASED)
     expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-][^+-]/.test(l))).toEqual(["+  'muslim.hijri.server.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four

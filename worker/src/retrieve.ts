@@ -1,5 +1,6 @@
 // Unified retrieval (command 05). No language model is called here: only normalization, lexicon
 // expansion, bge-m3 vectors and FTS5 keyword search, fused with Reciprocal Rank Fusion.
+import { incompleteHadith } from '../../shared/incomplete-hadiths'
 import type { Lang } from '../../shared/api'
 import commonTerms from './config/common-terms.ar.json'
 import cfg from './config/retrieval.json'
@@ -274,7 +275,18 @@ async function understoodLists(env: Env, u: Understood, withHadith: boolean): Pr
 }
 
 /** The fusion of retrieve(): the base lists and, with the fix «understand», its lists; the threshold; the block. */
-function fuse(b: SearchBase, ul: UnderstoodLists, opts: RetrieveOptions): RetrieveResult {
+function fuse(b0: SearchBase, ul0: UnderstoodLists, opts: RetrieveOptions): RetrieveResult {
+  // A hadith whose text the source has incomplete is never chosen (shared/incomplete-hadiths.json).
+  const whole = (ids: string[]) => ids.filter((id) => !incompleteHadith(id))
+  const b: SearchBase = {
+    ...b0,
+    hbest: b0.hbest.filter(([id]) => !incompleteHadith(id)),
+    hadith: whole(b0.hadith),
+    hadithEn: whole(b0.hadithEn),
+    hadithPhrase: whole(b0.hadithPhrase),
+    ...(b0.hadithLex ? { hadithLex: whole(b0.hadithLex) } : {}),
+  }
+  const ul: UnderstoodLists = { ...ul0, hadithTerms: whole(ul0.hadithTerms), hadithPhrase: whole(ul0.hadithPhrase) }
   const weights = cfg.weights as Record<Source, number>
   const isAr = b.isAr
   const withHadith = b.withHadith
