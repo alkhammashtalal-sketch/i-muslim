@@ -972,6 +972,8 @@
   font-size: 1.1875rem;
   font-weight: 700;
   line-height: 1.7;
+  /* no word alone on its last line («له» on a small phone) */
+  text-wrap: pretty;
   color: var(--tp-lapis);
 }
 .op-card .tool-text {
