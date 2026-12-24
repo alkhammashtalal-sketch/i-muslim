@@ -188,6 +188,7 @@
   font: inherit;
 }
 .sts-look-row {
+  position: relative;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -195,6 +196,8 @@
   width: 100%;
   min-height: 58px;
   padding: 7px 0;
+  /* its arrow's room: whatever the words do, the arrow stands at the row's end */
+  padding-inline-end: 30px;
   border: 0;
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
@@ -221,7 +224,10 @@
   color: var(--muted);
 }
 .sts-look-chev {
-  flex: none;
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
+  margin-block: auto;
   color: var(--muted);
 }
 [dir='ltr'] .sts-look-chev {

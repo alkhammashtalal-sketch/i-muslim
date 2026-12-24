@@ -246,9 +246,20 @@ dialog.sp-inked::backdrop {
   text-align: end;
   color: var(--muted);
 }
+/* its arrow stands at the row's end whatever the words do: one that wrapped with them stood alone under a long value */
+.sp-inked .sp-row:not(.is-switch) {
+  position: relative;
+  padding-inline-end: 30px;
+}
 .sp-inked .sp-e {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-end: 0;
   display: grid;
-  flex: none;
+  place-items: center;
+  width: 18px;
+  height: 24px;
+  margin-block: auto;
   color: var(--muted);
 }
 .sp-inked .sp-row.is-danger .sp-t {
