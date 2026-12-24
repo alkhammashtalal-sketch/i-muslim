@@ -250,8 +250,10 @@ test('an Eid is the server’s word: with no file, no date, another day’s date
     await open(page, 'fitr', '/?lang=ar', { occasions })
     await page.waitForSelector('[data-testid=mihrab-next]')
     await page.waitForTimeout(900)
-    await expect(page.locator('[data-testid=occ-big]'), at).toHaveCount(0)
-    // announced for tomorrow, today is the thirtieth of Ramadan: its lanterns still hang; else nothing does
+    // announced for tomorrow, today is the thirtieth of Ramadan (the month itself goes by the announcement): its count and
+    // its lanterns still, and no greeting; else nothing does
+    await expect(page.locator('[data-testid=occ-big]'), at).toHaveCount(at === 'another day' ? 1 : 0)
+    await expect(page.locator('[data-testid=occ-big][data-kind=greeting]'), at).toHaveCount(0)
     const sets = await page.locator('[data-testid=occ-hangings]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.set))
     expect(sets, at).toEqual(at === 'another day' ? ['ramadan'] : [])
     // nor the calendar's computed «عيد الفطر اليوم»: the line is the next occasion's («الأيام البيض بعد …»), and names
@@ -381,10 +383,48 @@ test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky unde
     await page.waitForSelector('[data-testid=mihrab-date]')
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(900)
-    const small = (await contrasts(page, '[data-testid=mihrab-date]')).filter((x) => /mh-city|mh-gdate/.test(x.cls))
-    // the city, and the date by its parts
-    for (const cls of [/mh-city/, /mh-gdate/]) expect(small.some((x) => cls.test(x.cls)), `${when} ${cls}`).toBe(true)
-    expect(small.filter((x) => x.ratio < 4.5).map((x) => `${x.ratio} «${x.t}»`), when).toEqual([])
+    // on what is under the letters themselves, their light halo with it: the pixels that change with them
+    const shot = async () => `data:image/png;base64,${(await page.screenshot()).toString('base64')}`
+    const on = await shot()
+    const at = await page.evaluate(() =>
+      ['.mh-city', '.mh-gdate'].map((q) => {
+        const el = document.querySelector(q)!
+        const r = el.getBoundingClientRect()
+        return { q, c: getComputedStyle(el).color.match(/[\d.]+/g)!.map(Number), r: [r.left, r.top, r.width, r.height].map(Math.round) }
+      }),
+    )
+    await page.addStyleTag({ content: '.mh-city, .mh-gdate { color: transparent !important; }' })
+    await page.waitForTimeout(150)
+    const small = await page.evaluate(
+      async ([on, off, at]) => {
+        const read = async (src: string) => {
+          const i = new Image()
+          i.src = src
+          await i.decode()
+          const c = document.createElement('canvas')
+          ;[c.width, c.height] = [i.naturalWidth, i.naturalHeight]
+          const g = c.getContext('2d', { willReadFrequently: true })!
+          g.drawImage(i, 0, 0)
+          return { g, k: i.naturalWidth / innerWidth }
+        }
+        const [a, b] = [await read(on), await read(off)]
+        const lin = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4)
+        const lum = (x: ArrayLike<number>, i = 0) => 0.2126 * lin(x[i]) + 0.7152 * lin(x[i + 1]) + 0.0722 * lin(x[i + 2])
+        return at.map(({ q, c, r }) => {
+          const box = r.map((v) => Math.round(v * a.k)) as [number, number, number, number]
+          const [x, y] = [a.g.getImageData(...box).data, b.g.getImageData(...box).data]
+          const all: number[] = []
+          for (let i = 0; i < x.length; i += 4) if (Math.abs(x[i] - y[i]) + Math.abs(x[i + 1] - y[i + 1]) + Math.abs(x[i + 2] - y[i + 2]) > 150) all.push((Math.max(lum(c), lum(y, i)) + 0.05) / (Math.min(lum(c), lum(y, i)) + 0.05))
+          all.sort((m, n) => m - n)
+          return { q, letters: all.length, ratio: Math.round((all[Math.floor(all.length * 0.05)] ?? 0) * 100) / 100 }
+        })
+      },
+      [on, await shot(), at] as const,
+    )
+    for (const x of small) {
+      expect(x.letters, `${when} ${JSON.stringify(x)}`).toBeGreaterThan(80)
+      expect(x.ratio, `${when} ${JSON.stringify(x)}`).toBeGreaterThanOrEqual(4.5)
+    }
   }
 })
 
