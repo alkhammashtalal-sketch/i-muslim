@@ -73,6 +73,9 @@ class AppViewController: CAPBridgeViewController {
         // And the plan of every notification with its absolute time, one serial line and the alert log (Talal 7 Dec,
         // relay/w1/topics/adhan.md (د); AlertPlan.swift).
         bridge?.registerPluginInstance(AlertPlanPlugin())
+        // And the suras', the adhkar's and the pages' titles in the phone's search (QUEUE 24 Dec 11:43 item 3;
+        // TitleIndexPlugin.swift).
+        bridge?.registerPluginInstance(TitleIndexPlugin())
         // And «ترجمة فورية», Apple's on-device translation (iOS 18; add-ons 0072-add242 §2, add243 §2;
         // OnDeviceTranslationPlugin.swift).
         bridge?.registerPluginInstance(OnDeviceTranslationPlugin())
