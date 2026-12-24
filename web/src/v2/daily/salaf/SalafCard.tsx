@@ -30,6 +30,7 @@ import { useCardView } from '../../home/yourday/Card'
 import { CardButton, OpenMark, wModeOf } from '../../home/wcard/WCard'
 import './salaf.css'
 import { OnceOpened, whenOnline } from '../../../lazy-screens'
+import { Star8 } from '../../home/mihrab/Star8'
 import { ArtFrame, UNBOXED } from '../../ornament/ArtKit'
 
 // «شارك» as an image loads when first opened (its drawing code; add-on 0072-add160 §ب12).
@@ -270,8 +271,8 @@ export function SalafCard() {
   const inLang = trLang && card ? salafIn(m2, trLang, card.n) : null
   const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
   if (!card || !(salafShown(lang) || inLang)) return null
-  // «يومك» (add-on 0072-add220 §3): the paper card folded, «من أقوال السلف ✦ <who said it>» and its topic line, in the
-  // reader's words where reviewed, else the card's Arabic; open, its top over the card as it always was.
+  // «يومك» (add-on 0072-add220 §3): the paper card folded, «من أقوال السلف», the small star (Star8.tsx) and who said it, then its
+  // topic line, in the reader's words where reviewed, else the card's Arabic; open, its top over the card as it always was.
   const mode = wModeOf(view)
   if (mode === 'folded' || mode === 'preview' || mode === 'head') {
     const topic = inLang?.card?.topic
@@ -281,7 +282,10 @@ export function SalafCard() {
         <span className="wc-row">
           <span className="wc-headrow" style={{ flex: 1, minWidth: 0, justifyContent: 'flex-start', display: 'block' }}>
             <span className="wc-h">{inLang ? inLang.labels.title : TITLE}</span>
-            <span className="wc-h" aria-hidden="true">{' ✦ '}</span>
+            <span className="wc-h" aria-hidden="true">
+              {' '}
+              <Star8 />
+            </span>
             <span className="wc-meta" lang={sayer ? trLang! : 'ar'} dir={sayer ? undefined : 'rtl'}>
               {sayer ?? card.sayer}
             </span>
