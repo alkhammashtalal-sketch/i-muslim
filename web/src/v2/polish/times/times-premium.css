@@ -715,11 +715,7 @@
 .tp-rhero {
   position: relative;
   display: flex;
-  /* a text twice its size takes the card's whole width, under the painting: «و٤٧ دقيقة» was cut in its word beside it */
-  flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
-  gap: 14px;
   margin: 0 0 8px;
   padding: 12px;
   border-radius: 18px;
@@ -746,15 +742,19 @@
   box-shadow: inset 0 0 0 1px #c9a24a, inset 0 0 0 3px rgba(255, 252, 243, 0.9), inset 0 0 0 3.6px rgba(30, 58, 107, 0.3);
   color: var(--tp-ink);
 }
+/* the painting gives its place to a text of 130 % and more, beside which «و٤٧ دقيقة» was cut in its word (the council's second
+ * round, item 6): all of it while 1rem is under 20.5 px, none of it over */
 .tp-rart {
+  --whole: calc((20.5px - 1rem) * 999);
   flex: none;
-  width: 118px;
-  height: 121px;
+  width: clamp(0px, var(--whole), 118px);
+  height: clamp(0px, var(--whole), 121px);
+  margin-inline-end: clamp(0px, var(--whole), 14px);
   object-fit: fill;
   filter: drop-shadow(0 2px 4px rgba(60, 40, 10, 0.25));
 }
 .tp-rtx {
-  flex: 1 1 10.5rem;
+  flex: 1;
   min-width: 0;
   text-align: center;
 }
