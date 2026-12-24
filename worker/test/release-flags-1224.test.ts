@@ -108,6 +108,10 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     const part = [...run('data-part', 'store'), ...run('data-part', 'premium')]
     expect(part).toEqual(expect.arrayContaining(['e2e/home-top-talal1216.spec.ts', 'e2e/adhkar-merge-1.3.spec.ts', 'e2e/decisions-1.3.spec.ts', 'e2e/v2-0072-nav-prev.spec.ts']))
     expect(part).not.toContain('e2e/update-prompt-ink-144.spec.ts')
+    // the native build's own (its copy of the texts, its CSP), the Complex's words, and the ink (the Mac's font engine):
+    // left to the Mac, so named
+    for (const f of ['qf-compliance-140', 'v2-0072-reminders', 'v2-0072-welcome-persist', 'welcome-cloud-csp-140', 'a11y-1.3', 'rules8-1224', 'ramadan-screens-1224', 'ask-286', 'qa134-ink']) expect(part, f).toContain(`e2e/${f}.spec.ts`)
+    for (const f of all) if (/process\.platform (?:===|!==) 'linux'/.test(read(`web/${f}`))) expect(part, f).toContain(f)
     expect(part.filter((f) => [...data.store, ...data.premium].includes(f))).toEqual([])
   })
   it('the specs asked for by name alone, and a name that is no spec refused, never the whole list in its place', () => {

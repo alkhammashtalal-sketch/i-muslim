@@ -1,3 +1,5 @@
+import fs from 'node:fs'
+import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { WORD } from '../src/quran/word-strings'
 import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/packages'
@@ -102,6 +104,8 @@ test('«بلا صفحات» ayah by ayah: the same hint, and each ayah end with 
 })
 
 test('another riwaya (Warsh), with no recitation over it: its words hidden from the machine voice, each ayah end says its number and sura; no hint where there is no «استمع»', async ({ page }) => {
+  const HAVE_WARSH = fs.existsSync(path.resolve(import.meta.dirname, '../public/uthmani/warsh.json'))
+  test.skip(!HAVE_WARSH, 'the Complex\'s Warsh (public/uthmani, built from files outside git) is not here: checked on the Mac')
   await prefs(page, { mode: 'mushaf', edition: 'text', mushaf: 'warsh' })
   await page.goto('/quran/1?lang=ar')
   const ends = page.getByTestId('ayah-own-num')

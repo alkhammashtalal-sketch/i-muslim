@@ -20,7 +20,8 @@ test.beforeEach(async ({ page }) => {
   offline = false
   page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`))
   page.on('console', (m) => {
-    if (m.type() === 'error') problems.push(`console: ${m.text()}`)
+    // with its address: «Failed to load resource» alone does not say which
+    if (m.type() === 'error') problems.push(`console: ${m.text()} (${m.location().url})`)
   })
 })
 test.afterEach(() => {

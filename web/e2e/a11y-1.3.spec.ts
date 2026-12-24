@@ -20,6 +20,8 @@ test.use({ serviceWorkers: 'block' })
 test.beforeEach(({ page }) => workerRoutes(page))
 
 const REPORT = process.env.A11Y_REPORT ?? ''
+/** The King Fahd Complex's words, each a button that opens the word's sheet: built before a build, never in git. */
+const HAVE_WORDS = fs.existsSync(path.resolve(import.meta.dirname, '../public/uthmani/hafs.json'))
 const ONLY = process.env.A11Y_ONLY ? new Set(process.env.A11Y_ONLY.split(',')) : null
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
@@ -228,6 +230,7 @@ for (const lang of LANGS)
   for (const s of SCREENS) {
     if (ONLY && !ONLY.has(s.name)) continue
     test(`${lang} ${s.name}: no serious or critical axe violation (390 px)`, async ({ page }) => {
+      test.skip(!HAVE_WORDS && s.name === 'word-sheet', 'the Complex\'s words (public/uthmani, built from files outside git) are not here: this sheet is checked on the Mac')
       test.setTimeout(90_000)
       await load(page, s, lang)
       // A sheet is checked alone: the page under it is inert while it is open.
