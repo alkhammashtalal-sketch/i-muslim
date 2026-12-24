@@ -1910,6 +1910,7 @@
   "leftIftar": "Осталось до ифтара",
   "leftFajr": "Осталось до азана Фаджра",
   "fastToday": "Пост сегодня: {d}",
+  "fastTomorrow": "Пост завтра: {d}",
   "tableTitle": "Время на месяц",
   "colDay": "День",
   "colDate": "Дата",

@@ -21,7 +21,7 @@ import { courtLine } from '../court-line'
 import { countdownAt, countdownSpan, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
 import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
 import { ramadanPageOf } from '../../occasions-art/ramadan-page'
-import { RAMADAN } from './strings-ramadan'
+import { RAMADAN, type RamadanStrings } from './strings-ramadan'
 import { RamadanParts, type PartsInput } from './parts/RamadanParts'
 import { timeLeft } from './parts/text'
 import { SendTimetable } from './SendTimetable'
@@ -262,6 +262,13 @@ export const numLocale = (lang: Lang) => numberLocale(lang)
 export const dateLong = (d: { y: number; m: number; d: number }, lang: Lang) =>
   gregorianText(civilNoon(d), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, 'UTC')
 
+/** What the fast's length is called: the fast shown is the one whose Fajr or Maghrib is counted to, so from Maghrib to midnight
+ *  it is tomorrow's («مدة صوم الغد»); after midnight it is the day's own. */
+export const fastName = (R: RamadanStrings, countdown: Countdown | null, now: Date, tz: string) => {
+  const at = (d: Date) => Object.values(ymdIn(d, tz)).join('-')
+  return countdown?.kind === 'suhoor' && at(countdown.at) !== at(now) ? R.fastTomorrow : R.fastToday
+}
+
 export function TodayInRamadan({
   state,
   countdown,
@@ -296,7 +303,7 @@ export function TodayInRamadan({
           </span>
         </div>
       )}
-      {rowFast != null && <p className="dt-note">{unparted(fill(R.fastToday, { d: timeLeft(rowFast, lang, s) }))}</p>}
+      {rowFast != null && <p className="dt-note">{unparted(fill(fastName(R, countdown, now, tz), { d: timeLeft(rowFast, lang, s) }))}</p>}
       {countdown && <LockCountdown countdown={countdown} now={now} lang={lang} tz={tz} placeName={placeName} />}
     </>
   )

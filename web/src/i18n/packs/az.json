@@ -1911,6 +1911,7 @@
   "leftIftar": "İftara qalan vaxt",
   "leftFajr": "Sübh azanına qalan vaxt",
   "fastToday": "Bugünkü orucun müddəti: {d}",
+  "fastTomorrow": "Sabahkı orucun müddəti: {d}",
   "tableTitle": "Ayın vaxtları",
   "colDay": "Gün",
   "colDate": "Tarix",

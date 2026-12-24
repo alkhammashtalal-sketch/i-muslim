@@ -2056,6 +2056,7 @@
   "leftIftar": "Tempo restante até o iftar",
   "leftFajr": "Tempo restante até o adhan do Fajr",
   "fastToday": "O jejum de hoje: {d}",
+  "fastTomorrow": "O jejum de amanhã: {d}",
   "tableTitle": "Os horários do mês",
   "colDay": "Dia",
   "colDate": "Data",

@@ -2015,6 +2015,7 @@
   "leftIftar": "Zeit bis zum Iftar",
   "leftFajr": "Zeit bis zum Fadschr-Adhan",
   "fastToday": "Heutiges Fasten: {d}",
+  "fastTomorrow": "Morgiges Fasten: {d}",
   "tableTitle": "Die Zeiten des Monats",
   "colDay": "Tag",
   "colDate": "Datum",

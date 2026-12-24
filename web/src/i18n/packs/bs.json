@@ -1931,6 +1931,7 @@
   "leftIftar": "Preostalo do iftara",
   "leftFajr": "Preostalo do sabahskog ezana",
   "fastToday": "Današnji post: {d}",
+  "fastTomorrow": "Sutrašnji post: {d}",
   "tableTitle": "Vremena mjeseca",
   "colDay": "Dan",
   "colDate": "Datum",

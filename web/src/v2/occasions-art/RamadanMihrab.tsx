@@ -16,7 +16,7 @@ import { useDaySky } from '../daily/day-clock'
 import { clockText, fill, gregorianText, num, timeOf, unparted } from '../daily/format'
 import { daysText } from '../daily/ramadan/days-text'
 import { hoursMinutes } from '../daily/ramadan/ramadan-model'
-import { dateLong, Fatwa11916, LockCountdown, numLocale, type RamadanView } from '../daily/ramadan/RamadanPage'
+import { dateLong, fastName, Fatwa11916, LockCountdown, numLocale, type RamadanView } from '../daily/ramadan/RamadanPage'
 import { RamadanParts } from '../daily/ramadan/parts/RamadanParts'
 import { timeLeft } from '../daily/ramadan/parts/text'
 import { useNarrow } from '../daily/ramadan/narrow'
@@ -248,7 +248,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                       {fill(v.countdown.kind === 'suhoor' ? R.nightOf : R.dayOf, { n: num(state.dayN ?? 1, lang) })}
                     </p>
                   )}
-                  {fast != null && <p className="rmh-fast">{fill(R.fastToday, { d: timeLeft(fast, lang, s) })}</p>}
+                  {fast != null && <p className="rmh-fast">{fill(fastName(R, v.countdown, v.now, v.tz), { d: timeLeft(fast, lang, s) })}</p>}
                   {v.countdown && <LockCountdown countdown={v.countdown} now={v.now} lang={lang} tz={v.tz} placeName={v.placeName} />}
                 </>
               )}

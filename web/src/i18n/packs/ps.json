@@ -1887,6 +1887,7 @@
   "leftIftar": "روژه ماتي ته پاتې وخت",
   "leftFajr": "د سهار اذان ته پاتې وخت",
   "fastToday": "د نن روژه: {d}",
+  "fastTomorrow": "د سبا روژه: {d}",
   "tableTitle": "د میاشتې وختونه",
   "colDay": "ورځ",
   "colDate": "نېټه",

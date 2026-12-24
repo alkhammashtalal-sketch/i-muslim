@@ -1864,6 +1864,7 @@
   "leftIftar": "距开斋还剩",
   "leftFajr": "距晨礼宣礼还剩",
   "fastToday": "今天的封斋时长：{d}",
+  "fastTomorrow": "明天的封斋时长：{d}",
   "tableTitle": "本月时间",
   "colDay": "日",
   "colDate": "日期",

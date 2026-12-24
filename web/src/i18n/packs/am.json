@@ -1887,6 +1887,7 @@
   "leftIftar": "እስከ ኢፍጣር የቀረው ጊዜ",
   "leftFajr": "እስከ ፈጅር አዛን የቀረው ጊዜ",
   "fastToday": "የዛሬው ጾም፦ {d}",
+  "fastTomorrow": "የነገው ጾም፦ {d}",
   "tableTitle": "የወሩ ሰዓታት",
   "colDay": "ቀን",
   "colDate": "ቀን",

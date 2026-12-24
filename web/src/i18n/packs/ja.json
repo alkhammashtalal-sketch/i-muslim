@@ -1877,6 +1877,7 @@
   "leftIftar": "イフタールまでの残り時間",
   "leftFajr": "ファジュルのアザーンまでの残り時間",
   "fastToday": "今日の斎戒の長さ：{d}",
+  "fastTomorrow": "明日の斎戒の長さ：{d}",
   "tableTitle": "今月の時刻",
   "colDay": "日",
   "colDate": "日付",

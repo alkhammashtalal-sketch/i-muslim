@@ -1993,6 +1993,7 @@
   "leftIftar": "Natitirang oras hanggang ifṭār",
   "leftFajr": "Natitirang oras hanggang adhān ng Fajr",
   "fastToday": "Ang pag-aayuno ngayong araw: {d}",
+  "fastTomorrow": "Ang pag-aayuno bukas: {d}",
   "tableTitle": "Ang mga oras ng buwan",
   "colDay": "Araw",
   "colDate": "Petsa",
