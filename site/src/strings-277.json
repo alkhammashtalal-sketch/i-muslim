@@ -477,7 +477,7 @@
    ],
    "ramadan": [
     "Ramazan tek sayfada",
-    "İftara kalan süre, iftarda söylenen sözler kaynağıyla birlikte, bütün ayın namaz vakitleri ve sayfaları ayın kalan günlerine paylaştırılan bir hatim. “Sahur alarmı” sabah ezanından, seçtiğiniz süre kadar önce çalar; siz açana kadar kapalıdır.",
+    "İftara kalan süre, iftarda söylenen sözler (kaynağıyla birlikte), bütün ayın namaz vakitleri ve sayfaları ayın kalan günlerine paylaştırılan bir hatim. “Sahur alarmı” sabah ezanından, seçtiğin süre kadar önce çalar; sen açana kadar kapalıdır.",
     "İftara ne kadar kaldığını ilk bakışta görürsün."
    ],
    "muezzins": [
@@ -999,7 +999,7 @@
    ],
    "ramadan": [
     "Рамадан на одной странице",
-    "Время, оставшееся до ифтара; слова, которые говорят при ифтаре, со ссылкой на источник; времена молитв на весь месяц и хатм, страницы которого распределены по оставшимся дням месяца. «Будильник сухура» звонит до азана фаджра за выбранное вами время и выключен, пока вы его не включите.",
+    "Время, оставшееся до ифтара; слова, которые говорят при ифтаре, со ссылкой на источник; время молитв на весь месяц и хатм, страницы которого распределены по оставшимся дням месяца. «Будильник сухура» звонит до азана фаджра за выбранное вами время и выключен, пока вы его не включите.",
     "С первого взгляда видно, сколько осталось до ифтара."
    ],
    "muezzins": [
@@ -1019,7 +1019,7 @@
    ],
    "widgets": [
     "Виджеты на вашем экране",
-    "«Следующая молитва», «Время на сегодня», «Дата», «Аят дня», «Хадис дня», «Тасбих» и «Азкары». На iPhone ещё: «Путь солнца», «Ифтар» в дни поста и «Хадис кудси дня», а некоторые виджеты видны и на экране блокировки и на часах.",
+    "«Следующая молитва», «Время на сегодня», «Дата», «Аят дня», «Хадис дня», «Тасбих» и «Азкары». На iPhone ещё: «Путь солнца», «Ифтар» в дни поста и «Хадис кудси дня», а некоторые виджеты видны и на экране блокировки, и на часах.",
     "Ваш день на главном экране, не открывая приложение."
    ],
    "look": [
@@ -1173,7 +1173,7 @@
    ],
    "ramadan": [
     "Ramadhani katika ukurasa mmoja",
-    "Muda uliobaki hadi futari, yanayosemwa wakati wa kufuturu pamoja na rejea yake, nyakati za Swala za mwezi mzima, na khitma ambayo kurasa zake zinagawanywa kwa siku zilizobaki za mwezi. “Kengele ya daku” hulia kabla ya adhana ya Alfajiri, kwa muda unaouchagua, na imezimwa hadi uiwashe.",
+    "Muda uliobaki hadi futari, yanayosemwa wakati wa kufuturu pamoja na rejea yake, nyakati za Swala za mwezi mzima, na khitma ambayo kurasa zake zinagawanywa kwa siku zilizobaki za mwezi. “Kengele ya daku” hulia kabla ya adhana ya Alfajiri, mapema kadiri unavyochagua, na imezimwa hadi uiwashe.",
     "Kwa mtazamo mmoja unajua muda uliobaki hadi futari."
    ],
    "muezzins": [
@@ -1260,8 +1260,8 @@
    ],
    "ramadan": [
     "Ramadan a shafi ɗaya",
-    "Lokacin da ya rage zuwa buɗa baki, abin da ake faɗa a lokacin buɗa baki tare da madogararsa, lokutan sallah na watan gaba ɗaya, da saukar Alƙur’ani wadda aka raba shafukanta a kan sauran kwanakin watan. “Ƙararrawar sahur” tana ƙara kafin kiran sallar Asuba, da tazarar da kuka zaɓa, kuma a kashe take har sai kun kunna ta.",
-    "Daga kallo ɗaya za ku san saura nawa a yi buɗa baki."
+    "Lokacin da ya rage zuwa buɗa baki, abin da ake faɗa a lokacin buɗa baki tare da madogararsa, lokutan sallah na watan gaba ɗaya, da saukar Alƙur’ani wadda aka raba shafukanta a kan sauran kwanakin watan. “Ƙararrawar sahur” tana ƙara kafin kiran sallar Asuba, da tazarar da ka zaɓa, kuma a kashe take har sai ka kunna ta.",
+    "Daga kallo ɗaya za ka san saura nawa a yi buɗa baki."
    ],
    "muezzins": [
     "Kiran sallah da muryar da ka zaɓa",
@@ -1434,7 +1434,7 @@
    ],
    "ramadan": [
     "رمضان په یوه پاڼه کې",
-    "تر روژه ماتي پاتې وخت، د روژه ماتي پر مهال ویل کېدونکي الفاظ له حوالې سره، د ټولې میاشتې د لمانځه وختونه، او یو ختم چې پاڼې یې د میاشتې پر پاتې ورځو وېشل کېږي. «د پېشمني الارم» د سهار له اذان مخکې په هغه وخت غږېږي چې تاسو یې ټاکئ، او تر هغه بند وي چې تاسو یې چالان کړئ.",
+    "تر روژه ماتي پاتې وخت، د روژه ماتي پر مهال ویل کېدونکي الفاظ له حوالې سره، د ټولې میاشتې د لمانځه وختونه، او یو ختم چې پاڼې یې د میاشتې پر پاتې ورځو وېشل کېږي. «د پېشمني الارم» د سهار له اذان دومره مخکې غږېږي څومره چې تاسو یې وټاکئ، او تر هغه بند وي چې تاسو یې چالان کړئ.",
     "په لومړي نظر پوهېږئ چې روژه ماتي ته څومره وخت پاتې دی."
    ],
    "muezzins": [
@@ -1782,7 +1782,7 @@
    ],
    "ramadan": [
     "ረመዳን በአንድ ገጽ",
-    "እስከ ኢፍጣር የቀረው ጊዜ፣ በኢፍጣር ጊዜ የሚባለው ከነማስረጃው፣ የወሩ ሙሉ የሶላት ሰዓታት፣ እና ገጾቹ በወሩ ቀሪ ቀናት የሚከፋፈሉ ኸትም። «የሱሑር ማንቂያ» ከፈጅር አዛን በፊት እርስዎ በሚመርጡት ያህል ቀድሞ ይደውላል፤ እርስዎ እስኪያበሩት ድረስም ጠፍቶ ይቆያል።",
+    "እስከ ኢፍጣር የቀረው ጊዜ፣ በኢፍጣር ጊዜ የሚባለው ከነምንጩ፣ የወሩ ሙሉ የሶላት ሰዓታት፣ እና ገጾቹ በወሩ ቀሪ ቀናት የሚከፋፈሉ ኸትም። «የሱሑር ማንቂያ» ከፈጅር አዛን በፊት እርስዎ በሚመርጡት ያህል ቀድሞ ይደውላል፤ እርስዎ እስኪያበሩት ድረስም ጠፍቶ ይቆያል።",
     "እስከ ኢፍጣር ምን ያህል እንደቀረ በመጀመሪያ እይታ ያውቃሉ።"
    ],
    "muezzins": [
@@ -2043,7 +2043,7 @@
    ],
    "ramadan": [
     "ஒரே பக்கத்தில் ரமளான்",
-    "இஃப்தார் வரை மீதமுள்ள நேரம், இஃப்தார் நேரத்தில் சொல்லப்படுவது அதன் ஆதாரத்துடன், மாதம் முழுவதற்கான தொழுகை நேரங்கள், மாதத்தின் மீதமுள்ள நாட்களுக்குப் பக்கங்கள் பிரிக்கப்படும் ஒரு கத்தம். «ஸஹர் அலாரம்» ஃபஜ்ர் பாங்குக்கு முன், நீங்கள் தேர்ந்தெடுக்கும் நேரத்தில் ஒலிக்கும்; நீங்கள் இயக்கும் வரை அணைந்தே இருக்கும்.",
+    "இஃப்தார் வரை மீதமுள்ள நேரம், இஃப்தார் நேரத்தில் சொல்லப்படுவது அதன் ஆதாரத்துடன், மாதம் முழுவதற்கான தொழுகை நேரங்கள், மாதத்தின் மீதமுள்ள நாட்களுக்குப் பக்கங்கள் பிரிக்கப்படும் ஒரு கத்தம். «ஸஹர் அலாரம்» ஃபஜ்ர் பாங்குக்கு முன், நீங்கள் தேர்ந்தெடுக்கும் அளவு முன்னதாக ஒலிக்கும்; நீங்கள் இயக்கும் வரை அணைந்தே இருக்கும்.",
     "இஃப்தாருக்கு இன்னும் எவ்வளவு நேரம் உள்ளது என்பதை முதல் பார்வையிலேயே அறிவீர்கள்."
    ],
    "muezzins": [
@@ -2130,7 +2130,7 @@
    ],
    "ramadan": [
     "റമദാൻ ഒരൊറ്റ പേജിൽ",
-    "നോമ്പുതുറ വരെ ബാക്കിയുള്ള സമയം, നോമ്പ് തുറക്കുമ്പോൾ ചൊല്ലുന്നത് അതിന്റെ അവലംബത്തോടെ, മാസം മുഴുവനുമുള്ള നമസ്കാര സമയങ്ങൾ, മാസത്തിലെ ബാക്കി ദിവസങ്ങളിലേക്ക് പേജുകൾ വീതിക്കുന്ന ഒരു ഖത്മ്. «അത്താഴ അലാറം» സുബ്ഹ് ബാങ്കിന് മുമ്പ്, നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന സമയത്ത് മുഴങ്ങുന്നു; നിങ്ങൾ ഓൺ ചെയ്യുന്നതുവരെ അത് ഓഫ് ആയിരിക്കും.",
+    "നോമ്പുതുറ വരെ ബാക്കിയുള്ള സമയം, നോമ്പ് തുറക്കുമ്പോൾ ചൊല്ലുന്നത് അതിന്റെ അവലംബത്തോടെ, മാസം മുഴുവനുമുള്ള നമസ്കാര സമയങ്ങൾ, മാസത്തിലെ ബാക്കി ദിവസങ്ങളിലേക്ക് പേജുകൾ വീതിക്കുന്ന ഒരു ഖത്മ്. «അത്താഴ അലാറം» സുബ്ഹ് ബാങ്കിന് മുമ്പ്, നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നത്ര നേരത്തെ മുഴങ്ങുന്നു; നിങ്ങൾ ഓൺ ചെയ്യുന്നതുവരെ അത് ഓഫ് ആയിരിക്കും.",
     "നോമ്പുതുറയ്ക്ക് ഇനി എത്ര സമയമുണ്ടെന്ന് ആദ്യ നോട്ടത്തിൽ അറിയാം."
    ],
    "muezzins": [
@@ -3471,7 +3471,7 @@
    ],
    "ramadan": [
     "Remezan bir sahypada",
-    "Agzaçara çenli galan wagt, agzaçarda aýdylýan sözler çeşmesi bilen, tutuş aýyň namaz wagtlary we sahypalary aýyň galan günlerine paýlanýan hatym. “Säherlik jaňly sagady” ertir azanyndan öň, özüňiziň saýlan wagtyňyzda jyrlaýar we ony özüňiz açýançaňyz öçük durýar.",
+    "Agzaçara çenli galan wagt, agzaçarda aýdylýan sözler çeşmesi bilen, tutuş aýyň namaz wagtlary we sahypalary aýyň galan günlerine paýlanýan hatym. “Säherlik jaňly sagady” ertir azanyndan öň, özüňiziň saýlan wagtyňyzça öň jyrlaýar we ony özüňiz açýançaňyz öçük durýar.",
     "Agzaçara näçe wagt galanyny bir seredişde bilýärsiňiz."
    ],
    "muezzins": [
