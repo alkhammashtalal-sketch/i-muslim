@@ -54,6 +54,8 @@ import { fitBar } from './v2/nav/bar-fit'
 import { watchBleed } from './components/bleed'
 import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 import { WORD_MEANINGS_SOURCE } from './v2/daily/flags'
+import { useInk } from './v2/use-ink'
+import { BAR_INK } from './v2/ink-frames-rules8'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
 // Everything not on the welcome or the first screen of «يومك» is loaded when first opened (add-on 0072-add160 §ب12;
@@ -585,6 +587,8 @@ export default function App() {
     setSheet(null)
     openToday('/language')
   }, [])
+  // the bar's language button centred by its ink (CLAUDE.md §8; ink-frames-rules8.ts): its header watched
+  const barInk = useInk(true, BAR_INK)
 
   const suggestionChips = (
     <div className="suggestions">
@@ -743,7 +747,7 @@ export default function App() {
             )}
             {/* The language button between «مسلم» and the settings (reply 0045 ب, Talal: «شيله من تحت وحطه فوق»): the
                 globe and the content language by its own name; it opens the same picker as the settings' «اللغة» row. */}
-            <button type="button" className="v2-lang-pill" onClick={openLang} aria-label={`${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`}>
+            <button type="button" className="v2-lang-pill" ref={barInk} onClick={openLang} aria-label={`${t.language}: ${world ? (worldLang(world)?.native ?? world) : shortNativeName(content)}`}>
               <IcGlobeSmall />
               {world ? <bdi lang={layout?.tag ?? world}>{worldLang(world)?.native ?? world}</bdi> : <bdi lang={content}>{shortNativeName(content)}</bdi>}
             </button>

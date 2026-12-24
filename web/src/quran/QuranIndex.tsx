@@ -15,9 +15,11 @@ import { WardReminderLine } from '../v2/reading/Ward'
 import { DISPLAY } from '../v2/reading/display-strings'
 import { IcTextSize } from '../v2/reading/ReaderDisplay'
 import '../v2/reading/display.css'
+import './quran-ink.css'
 import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
 import { toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
+import { QURAN_INK } from '../v2/ink-frames-rules8'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -70,6 +72,24 @@ export function QuranIndex() {
   const [failed, setFailed] = useState(false)
   const [q, setQ] = useState('')
   const r = useReadingStrings()
+  // the shortcuts' icon and words centred together in each tile by their ink (CLAUDE.md §8; ink-frames-rules8.ts), the
+  // measure read lazily once the row is there
+  const [tiles, setTiles] = useState<HTMLElement | null>(null)
+  useEffect(() => {
+    if (!tiles) return
+    let off: (() => void) | undefined
+    let alive = true
+    import('../v2/ink-centre').then(
+      (m) => {
+        if (alive) off = m.watchInk(tiles, QURAN_INK)
+      },
+      () => undefined,
+    )
+    return () => {
+      alive = false
+      off?.()
+    }
+  }, [tiles])
   // Suras or juz and quarters (reply 0032 C-1); the choice lasts for the visit.
   const [by, setBy] = useState<'suras' | 'juz'>(() => (sessionStorage.getItem('muslim.index.by') === 'juz' ? 'juz' : 'suras'))
   const last = loadPrefs().last
@@ -135,7 +155,7 @@ export function QuranIndex() {
         </section>
       )}
       <WardReminderLine />
-      <nav className="rd-shortcuts" aria-label={r.myReading}>
+      <nav className="rd-shortcuts" aria-label={r.myReading} ref={setTiles}>
         <ReaderLink to="/quran/saved" className="rd-shortcut">
           {P ? (
             <span className="lbp-rd">
