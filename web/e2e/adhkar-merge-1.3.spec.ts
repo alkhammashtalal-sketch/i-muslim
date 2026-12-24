@@ -15,6 +15,8 @@ import { MAWAQIF } from '../src/v2/daily/mawaqif/strings-mawaqif'
 import { pastWelcome } from './past-welcome'
 import { openSettings } from './helpers/look'
 
+/** The build whose copy answers the hadiths, told by its own policy tag (as icloud7-1.3.spec.ts). */
+const isNativeBuild = async (request: import('@playwright/test').APIRequestContext) => /http-equiv="Content-Security-Policy"/.test(await (await request.get('/')).text())
 // At 390 px (item ب10): the phone project, as the run line above says.
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 const SHOTS = process.env.SHOTS ?? ''
@@ -178,7 +180,8 @@ test('settings: the calendar’s seasons off by default, on from one tap, a seas
 })
 
 for (const lang of ['ar', 'en', 'fr'] as const) {
-  test(`${lang}: the page a season's reminder opens: its hadiths whole, their grade and link, the calendar's sighting line`, async ({ page }) => {
+  test(`${lang}: the page a season's reminder opens: its hadiths whole, their grade and link, the calendar's sighting line`, async ({ page, request }) => {
+    test.skip(!(await isNativeBuild(request)), 'the app’s own build only (npm run build:native): its copy of the hadiths is made from data/processed, outside git')
     // the app, as a tapped notification opens it: its hadiths from the app's own copy, no network
     await asIosApp(page)
     await page.goto(`/today/reminder/ashura?lang=${lang}`)

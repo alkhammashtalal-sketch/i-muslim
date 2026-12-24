@@ -142,5 +142,5 @@ jobs:
           LIST=$(node scripts/gate-specs.mjs data $RELEASE_FLAGS)
           [ -n "$LIST" ] || exit 0
           echo "::notice title=Not checked here::$(echo "$LIST" | wc -l | tr -d ' ') specs are skipped for want of files outside git; run them on the Mac"
-          { echo "### Skipped here for want of files outside git (run on the Mac)"; echo "$LIST" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+          { echo "### Skipped here for want of files outside git (run on the Mac)"; echo "$LIST" | sed 's/^/- /'; echo "### Some of their tests skipped here for the same reason"; node scripts/gate-specs.mjs data-part $RELEASE_FLAGS | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
       - run: test ! -f failed.txt

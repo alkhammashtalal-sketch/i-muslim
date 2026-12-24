@@ -177,6 +177,9 @@ test.describe('#3 «كيف تُحسب المواقيت»', () => {
 })
 
 test.describe('#3 the question after a journey', () => {
+  // A phone in Riyadh or Jeddah keeps their clock. On a server's UTC clock every reading is in «another time zone» too, and
+  // the question for a move of 15 km was the right answer (otherCity, daily/location.ts).
+  test.use({ timezoneId: 'Asia/Riyadh' })
   test.beforeEach(async ({ page, context }) => {
     await quiet(page)
     await context.grantPermissions(['geolocation'])

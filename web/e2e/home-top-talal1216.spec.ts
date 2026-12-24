@@ -335,6 +335,7 @@ async function cardInCard(page: Page, look: string, state: string): Promise<Pair
 
 for (const time of Object.keys(TIMES) as (keyof typeof TIMES)[])
   test(`rule 2: no card in a card, every look, ${time} (the Name folded and open)`, async ({ browser }) => {
+    test.skip(!HAVE_ROWS, 'the Name’s card draws an ayah and a hadith of data/processed (outside git)')
     test.setTimeout(60_000 + HOME_LOOKS.length * 40_000)
     const found: Pair[] = []
     for (const look of HOME_LOOKS) {
