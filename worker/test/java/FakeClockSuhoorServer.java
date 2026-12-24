@@ -51,7 +51,7 @@ public class FakeClockSuhoorServer {
             switch (p[0]) {
                 case "G": {
                     long at = Long.parseLong(p[4]), now = Long.parseLong(p[5]);
-                    AdhanGuardRules.Act act = AdhanGuardRules.decide(p[1].equals("1"), p[2].equals("1"), p[3].equals("1"), p.length > 6 && p[6].equals("1"), at, now);
+                    AdhanGuardRules.Act act = AdhanGuardRules.decide(p[1].equals("1"), p[2].equals("1"), p[3].equals("1"), p.length > 7 && p[7].equals("1"), p.length > 6 && p[6].equals("1"), at, now);
                     long next = AdhanGuardRules.recheckAt(at, now);
                     // RECHECK <its target> <the latest the system delivers it>
                     out.println(act == AdhanGuardRules.Act.RECHECK ? "RECHECK " + next + " " + AdhanGuardRules.latest(next, now) : act.name());
@@ -64,8 +64,14 @@ public class FakeClockSuhoorServer {
                     out.println(g + " " + AdhanGuardRules.latest(g, now));
                     break;
                 }
-                case "A":
-                    out.println(AdhanGuardRules.guarded(p[1].equals("1"), p[2].equals("1"), Long.parseLong(p[3]), Long.parseLong(p[4])));
+                case "A": {
+                    // guarded, and whether this side sets it exact: note, exact, at, now, lost
+                    boolean note = p[1].equals("1"), exact = p[2].equals("1"), lost = p[5].equals("1");
+                    out.println(AdhanGuardRules.guarded(note, exact, lost, Long.parseLong(p[3]), Long.parseLong(p[4])) + " " + AdhanGuardRules.setsExact(note, exact, lost));
+                    break;
+                }
+                case "L":
+                    out.println(AdhanGuardRules.lost(p[1].equals("1"), AdhanGuardRules.Cause.valueOf(p[2]), p[3].equals("1")));
                     break;
                 case "P":
                     out.println(SuhoorRules.parseRamadanOn(p.length > 1 ? p[1] : ""));

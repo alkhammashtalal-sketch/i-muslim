@@ -58,6 +58,25 @@ describe('Android’s adhan guards on a fake clock (F4)', () => {
       pastKept: false,
     })
   })
+  it.skipIf(!javac)('the plugin’s alarms lost (review أ and ب): the notes kept without the grant and exact with it, until a new plan or a restart', () => {
+    // was false: with the grant, without; was true: with, without
+    expect(run('lost')).toEqual({
+      PLAN: 'false false false false',
+      BOOT: 'false false false false',
+      GRANT: 'true true true true',
+      OTHER: 'false true true true',
+      noteKeptLost: true,
+      noteExact: false,
+      noteExactLost: true,
+      noteNoGrant: false,
+      adhanExact: true,
+      guard: 'RECHECK',
+      guardPastGrace: 'RING',
+    })
+  })
+  it.skipIf(!javac)('one sound per prayer (review ج): an exact alarm that comes after its guard rang is refused; the clock set back may ring it again', () => {
+    expect(run('claim')).toEqual({ first: true, late: false, otherDay: true, otherId: true, again: true, kept: 16, lastKept: true })
+  })
   it.skipIf(!javac)('request codes: no clash over two years, apart from the adhan’s and the suhoor’s', () => {
     expect(run('codes')).toEqual({ clash: 0 })
   })
@@ -92,7 +111,7 @@ describe('the native side (F4)', () => {
   const receiver = code(`${PKG}/adhan/AdhanReceiver.java`)
   it('each kept prayer gets an inexact guard allowed while idle; the adhan kept without the grant too', () => {
     expect(plugin).toContain('am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, when, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));')
-    expect(plugin).toContain('if (at <= now + 1000 || !AdhanGuardRules.guarded(note, can, at, now)) continue;')
+    expect(plugin).toContain('if (at <= now + 1000 || !AdhanGuardRules.guarded(note, can, lost, at, now)) continue;')
     // at half its lead (the hops), never at the prayer's own time hours ahead
     expect(plugin).toContain('setGuard(ctx, am, extras, AdhanGuardRules.guardAt(at, now));')
     expect(plugin).not.toContain('setGuard(ctx, am, extras, at);')
@@ -101,16 +120,27 @@ describe('the native side (F4)', () => {
   })
   it('the receiver takes the guard and the re-granted notes; the grant given back re-arms as a re-grant', () => {
     expect(receiver).toContain('AdhanAlarmPlugin.guard(ctx, intent);')
-    expect(receiver).toContain('AdhanAlarmPlugin.rearm(ctx, AlarmManager.ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED.equals(a));')
+    expect(receiver).toMatch(/ACTION_SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED\.equals\(a\) \? AdhanGuardRules\.Cause\.GRANT\s*: Intent\.ACTION_BOOT_COMPLETED\.equals\(a\) \? AdhanGuardRules\.Cause\.BOOT\s*: AdhanGuardRules\.Cause\.OTHER/)
     // an exact alarm whose service may not start rings the prayer's notification, never silence
     expect(receiver).toContain('AdhanAlarmPlugin.notifyPrayer(ctx, intent);')
   })
   it('a ring from the guard: the service if the system lets it start, else the prayer’s notification on its own channel; rung once', () => {
     expect(plugin).toContain('ContextCompat.startForegroundService(ctx, s);')
     expect(plugin).toMatch(/if \(chan == null \|\| chan\.isEmpty\(\) \|\| nm\.getNotificationChannel\(chan\) == null\) chan = "default";/)
-    expect(plugin).toContain('if (am != null) cancel(ctx, am, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id));')
+    expect(plugin).toContain('if (am != null) cancelAll(ctx, am, id);')
     // no words in the code (they come from the page): CLAUDE.md §4, native-langs-0072-add160
     expect(plugin).not.toMatch(/"(Dhuhr|Asr|Prayer|الظهر|العصر)"/)
+  })
+  it('one sound per prayer: a ring by any of the three alarms takes the prayer first; once rung, all three are cancelled', () => {
+    expect(receiver.match(/if \(!AdhanAlarmPlugin\.claim\(ctx, id, at\)\) return;/g)).toHaveLength(2)
+    expect(plugin).toContain('if (act == AdhanGuardRules.Act.RING && claim(ctx, id, at)) ring(ctx, intent, note);')
+    for (const a of ['ALARM', 'NOTE', 'GUARD']) expect(plugin.split('private static void cancelAll')[1].split('}')[0]).toContain(`AdhanReceiver.ACTION_${a}`)
+  })
+  it('the plugin’s alarms lost: kept with the plan; a grant that goes while arming leaves the later notes their guards', () => {
+    expect(plugin).toContain('keep.put("lost", lost);')
+    expect(plugin).toMatch(/catch \(SecurityException e\) \{\s*can = false;\s*lost = true;\s*\}/)
+    // a new plan carries no flag of the old one
+    expect(plugin).toContain('arm(ctx, saved, AdhanGuardRules.Cause.PLAN)')
   })
   it('the manifest’s receiver is unchanged: explicit actions need no filter', () => {
     const m = read('web/android/app/src/main/AndroidManifest.xml')

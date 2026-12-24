@@ -47,11 +47,12 @@ public class AdhanGuardMain {
         List<Item> items = new ArrayList<>();
         for (int k = 0; k < 15; k++) items.add(new Item(k + 1, T0 + 30 * MIN + k * (DAY / 5), k % 5 == 3));
         boolean exact = true;
+        boolean lost = false;
         // the plugin's notifications (note prayers): exact alarms of their own, cancelled by the withdrawal
         Map<Integer, Boolean> lnArmed = new HashMap<>();
         java.util.Set<Integer> lnShown = new java.util.HashSet<>();
         for (Item it : items) {
-            if (!AdhanGuardRules.guarded(it.note, true, it.at, T0)) continue;
+            if (!AdhanGuardRules.guarded(it.note, true, false, it.at, T0)) continue;
             it.exactSet = !it.note;
             it.guardSet = true;
             it.guardDue = due(atOnly ? it.at : AdhanGuardRules.guardAt(it.at, T0), T0, delay, window);
@@ -68,9 +69,10 @@ public class AdhanGuardMain {
             }
             if (back >= 0 && t == back) {
                 exact = true;
+                lost = AdhanGuardRules.lost(lost, AdhanGuardRules.Cause.GRANT, true);
                 // AdhanAlarmPlugin.arm(regrant): the kept items ahead set exact again (a note one by the plugin itself)
                 for (Item it : items) {
-                    if (!it.kept || !AdhanGuardRules.guarded(it.note, true, it.at, t)) continue;
+                    if (!it.kept || !AdhanGuardRules.guarded(it.note, true, false, it.at, t)) continue;
                     it.exactSet = true;
                     it.guardSet = true;
                     it.guardDue = due(atOnly ? it.at : AdhanGuardRules.guardAt(it.at, t), t, delay, window);
@@ -92,7 +94,7 @@ public class AdhanGuardMain {
                 }
                 if (it.guardSet && t >= it.guardDue && t < it.guardDue + 15_000L) {
                     it.guardSet = false;
-                    Act a = AdhanGuardRules.decide(it.note, it.kept, exact, lnShown.contains(it.id), it.at, t);
+                    Act a = AdhanGuardRules.decide(it.note, it.kept, exact, lost, lnShown.contains(it.id), it.at, t);
                     if (a == Act.RECHECK) {
                         rechecks++;
                         it.guardSet = true;
@@ -154,15 +156,15 @@ public class AdhanGuardMain {
         switch (s) {
             case "decide":
                 // already rang (not kept), the grant there: an adhan looks again, a note is done; withdrawn: rings
-                o.put("rang", act(AdhanGuardRules.decide(false, false, false, false, at, at)));
-                o.put("adhanExact", act(AdhanGuardRules.decide(false, true, true, false, at, at)));
-                o.put("adhanExactPastGrace", act(AdhanGuardRules.decide(false, true, true, false, at, at + AdhanGuardRules.GRACE_MS)));
-                o.put("noteExact", act(AdhanGuardRules.decide(true, true, true, false, at, at)));
-                o.put("adhanWithdrawn", act(AdhanGuardRules.decide(false, true, false, false, at, at + 5 * MIN)));
-                o.put("noteWithdrawn", act(AdhanGuardRules.decide(true, true, false, false, at, at)));
-                o.put("noteWithdrawnShown", act(AdhanGuardRules.decide(true, true, false, true, at, at + 9 * MIN)));
-                o.put("tooLate", act(AdhanGuardRules.decide(false, true, false, false, at, at + AdhanGuardRules.LATE_MAX_MS + 1)));
-                o.put("early", act(AdhanGuardRules.decide(false, true, false, false, at, at - 1)));
+                o.put("rang", act(AdhanGuardRules.decide(false, false, false, false, false, at, at)));
+                o.put("adhanExact", act(AdhanGuardRules.decide(false, true, true, false, false, at, at)));
+                o.put("adhanExactPastGrace", act(AdhanGuardRules.decide(false, true, true, false, false, at, at + AdhanGuardRules.GRACE_MS)));
+                o.put("noteExact", act(AdhanGuardRules.decide(true, true, true, false, false, at, at)));
+                o.put("adhanWithdrawn", act(AdhanGuardRules.decide(false, true, false, false, false, at, at + 5 * MIN)));
+                o.put("noteWithdrawn", act(AdhanGuardRules.decide(true, true, false, false, false, at, at)));
+                o.put("noteWithdrawnShown", act(AdhanGuardRules.decide(true, true, false, false, true, at, at + 9 * MIN)));
+                o.put("tooLate", act(AdhanGuardRules.decide(false, true, false, false, false, at, at + AdhanGuardRules.LATE_MAX_MS + 1)));
+                o.put("early", act(AdhanGuardRules.decide(false, true, false, false, false, at, at - 1)));
                 o.put("recheckAt", AdhanGuardRules.recheckAt(at, at) - at);
                 // the hops: half the lead ahead, the prayer's time once the lead is two minutes or less; and however late
                 // the system's window lets a hop come, it is before the prayer
@@ -174,10 +176,37 @@ public class AdhanGuardMain {
                     before &= AdhanGuardRules.latest(AdhanGuardRules.guardAt(at, at - lead), at - lead) < at;
                 o.put("hopBefore", before);
                 o.put("lastLateS", (AdhanGuardRules.latest(at, at - AdhanGuardRules.STEP_MS) - at) / 1000);
-                o.put("noteKeptWithout", AdhanGuardRules.guarded(true, false, at, T0));
-                o.put("adhanKeptWithout", AdhanGuardRules.guarded(false, false, at, T0));
-                o.put("pastKept", AdhanGuardRules.guarded(false, true, T0 + 1000, T0));
+                o.put("noteKeptWithout", AdhanGuardRules.guarded(true, false, false, at, T0));
+                o.put("adhanKeptWithout", AdhanGuardRules.guarded(false, false, false, at, T0));
+                o.put("pastKept", AdhanGuardRules.guarded(false, true, false, T0 + 1000, T0));
                 break;
+            case "lost":
+                // the plugin's alarms gone: from the withdrawal seen later or the grant given back, until a plan or a restart
+                for (AdhanGuardRules.Cause c : AdhanGuardRules.Cause.values())
+                    o.put(c.name(), "" + AdhanGuardRules.lost(false, c, true) + " " + AdhanGuardRules.lost(false, c, false) + " " + AdhanGuardRules.lost(true, c, true) + " " + AdhanGuardRules.lost(true, c, false));
+                o.put("noteKeptLost", AdhanGuardRules.guarded(true, false, true, at, T0));
+                o.put("noteExact", AdhanGuardRules.setsExact(true, true, false));
+                o.put("noteExactLost", AdhanGuardRules.setsExact(true, true, true));
+                o.put("noteNoGrant", AdhanGuardRules.setsExact(true, false, true));
+                o.put("adhanExact", AdhanGuardRules.setsExact(false, true, false));
+                // the note's exact alarm is this side's: the guard waits its grace, then rings
+                o.put("guard", act(AdhanGuardRules.decide(true, true, true, true, false, at, at)));
+                o.put("guardPastGrace", act(AdhanGuardRules.decide(true, true, true, true, false, at, at + AdhanGuardRules.GRACE_MS)));
+                break;
+            case "claim": {
+                // the guard rings at the grace's end, the exact alarm comes later: the second claim is refused
+                String r1 = AdhanGuardRules.claim("", 7, at);
+                o.put("first", r1 != null);
+                o.put("late", AdhanGuardRules.claim(r1, 7, at) != null);
+                o.put("otherDay", AdhanGuardRules.claim(r1, 7, at + DAY) != null);
+                o.put("otherId", AdhanGuardRules.claim(r1, 8, at) != null);
+                o.put("again", AdhanGuardRules.claim(AdhanGuardRules.unclaim(r1, 7, at), 7, at) != null);
+                String many = r1;
+                for (int k = 0; k < 40; k++) many = AdhanGuardRules.claim(many, 100 + k, at);
+                o.put("kept", many.split(" ").length);
+                o.put("lastKept", AdhanGuardRules.claim(many, 139, at) == null);
+                break;
+            }
             case "codes": {
                 // a guard's request code never clashes with the adhan's (0x4144), the suhoor's (0x5348), or another day's
                 java.util.Set<Integer> seen = new java.util.HashSet<>();
