@@ -180,7 +180,15 @@ export function PageStars({ seed = PAGE_STAR_SEED, scale, whole }: { seed?: numb
   )
 }
 
+/** In «حبر» the night of an inner page is its gradient alone (the council of 24 Dec 2026, second list, item 5), so a page that style has
+ *  not drawn yet lays no star either; the home and the welcome keep theirs (theme/ink-runtime.ts, `data-ink-home`). */
+const gradientAlone = () => {
+  const root = document.documentElement
+  return root.dataset.style === 'ink' && !root.hasAttribute('data-ink-home')
+}
+
 /** The one entry the pages read lazily (time-layers-lazy.tsx): the header's sky light, the page's light, or its stars. */
 export default function TimeLayer(p: ({ part: 'head' } & Parameters<typeof HeadLight>[0]) | ({ part: 'paper' } & Parameters<typeof PaperLight>[0]) | ({ part: 'stars' } & Parameters<typeof PageStars>[0])) {
+  if (import.meta.env.VITE_THEME_INK === 'on' && p.part === 'stars' && gradientAlone()) return null
   return p.part === 'head' ? <HeadLight {...p} /> : p.part === 'paper' ? <PaperLight {...p} /> : <PageStars {...p} />
 }
