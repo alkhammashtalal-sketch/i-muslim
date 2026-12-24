@@ -440,6 +440,8 @@ function render() {
 
 let loading = null
 async function makeCompanion(canvas) {
+  // in «حبر» the board's man, in ihram, in the painted court without its rug (../ink-scene.js, given by that style's page alone)
+  if (PREM?.ink) return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, rug: false, ihram: true, painted: PREM.ink('hajj', () => canvas.closest('.stage')) })
   return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, rug: false, ihram: true, ...(PREM ? { quality: true } : {}) })
 }
 

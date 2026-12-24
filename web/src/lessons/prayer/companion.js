@@ -473,8 +473,8 @@ function floorTexture(rgb) {
   return t
 }
 
-function newRenderer(canvas) {
-  const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true })
+function newRenderer(canvas, stencil = false) {
+  const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true, ...(stencil ? { stencil } : {}) })
   r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
   r.outputColorSpace = THREE.SRGBColorSpace
   r.toneMapping = THREE.NeutralToneMapping
@@ -487,7 +487,7 @@ export function createCompanion(canvas, opts = {}) {
   // the premium design's quality (B14 item 2; ../companion-quality.js): given by the app only with VITE_POLISH_LESSONS=on
   const Q = opts.quality || null
   const P = opts.painted || null
-  const renderer = newRenderer(canvas)
+  const renderer = newRenderer(canvas, !!P?.figure)
   if (P) renderer.toneMapping = THREE.NoToneMapping
   const RAMP = P ? toonRamp() : null
   const outline = P ? new P.Outline(renderer, { defaultThickness: P.line ?? 0.007, defaultColor: P.lineColor ?? [0.36, 0.28, 0.21], defaultAlpha: 0.9 }) : null
@@ -556,6 +556,16 @@ export function createCompanion(canvas, opts = {}) {
     key.shadow.bias = -0.0005
     key.shadow.mapSize.set(2048, 2048)
   }
+  // «حبر»: our own rug and floor kept for the close-ups (layer 3); the figure lays its own shadow on the ground
+  const inkContact = P?.figure ? contactShadow(scene) : null
+  if (inkContact) {
+    rug.visible = opts.rug !== false
+    floor.visible = true
+    rug.layers.set(3)
+    floor.layers.set(3)
+    key.castShadow = shadowCatch.visible = false
+    inkContact.mesh.material.opacity = P.look.contact ?? 0.4
+  }
   // B14 (add-on 00:40, approved in 00:15): the painted courtyard with its rug behind the figure, through a fixed camera
   // calibrated on the painting (./court.js, opts.court): our own rug and floor glow left to the close-ups (layer 3), the
   // shadow on the ground warm brown, long enough for the light from the qibla's side
@@ -570,6 +580,12 @@ export function createCompanion(canvas, opts = {}) {
 
   const fig = new THREE.Group()
   scene.add(fig)
+  // «حبر» (opts.painted.figure, ../ink-figure.js; the lessons' page of that style alone gives it): the same joints, hands and
+  // feet, solved below as ever, seen as the approved board draws the man. Its surfaces stand in a group of their own, and
+  // the shapes made below are then neither drawn nor written
+  const inkFig = P?.figure ? new THREE.Group() : null
+  const K = inkFig ? P.figure(inkFig, { ihram: opts.ihram }) : null
+  if (K) (scene.add(inkFig), scene.remove(fig))
   // B14 item 2: the same shapes with more segments (smooth), when the quality is asked
   const tube = (m, rings, seg) => (Q ? new Tube(m, ...smoothTube(rings, seg)) : new Tube(m, rings, seg))
   const torso = tube(robeM, 26, 32)
@@ -589,6 +605,7 @@ export function createCompanion(canvas, opts = {}) {
   const sph = (r, w = 24, h = 16) => (Q ? new THREE.SphereGeometry(r, smoothRound(w), smoothRound(h)) : new THREE.SphereGeometry(r, w, h))
   const limb = (r0, r1, m, seg) => ({ cyl: mk(unitCyl(r0, r1), m), a: mk(sph(r0, seg, seg ? seg * 0.66 : 16), m), b: mk(sph(r1, seg, seg ? seg * 0.66 : 16), m), r0, r1 })
   const place = (l, A, B) => {
+    if (K) return
     const d = B.clone().sub(A)
     const len = d.length()
     l.cyl.position.copy(A).addScaledVector(d, 0.5)
@@ -613,6 +630,7 @@ export function createCompanion(canvas, opts = {}) {
   const feet = { R: makeFoot(), L: makeFoot() }
   fig.add(feet.R.body.mesh, feet.L.body.mesh)
   const neck = limb(0.046, 0.046, skinM)
+  if (K) for (const t of [torso, robeUp, robeLow, robeLow2, feet.R.body, feet.L.body]) t.update = () => {}
   // the painted look: the robe's placket, a thin line down the chest (00:40ب §2)
   const seamM = P ? new THREE.MeshBasicMaterial({ color: 0xa08b74 }) : null
   if (seamM) seamM.userData.outlineParameters = { visible: false }
@@ -695,12 +713,13 @@ export function createCompanion(canvas, opts = {}) {
   sevenCam.layers.enable(2)
   const handCam = new THREE.PerspectiveCamera(28, 16 / 10, 0.01, 10)
   // the close-ups keep the rug and the floor glow of our own in the painted court (B14: layer 3, out of the main view)
-  if (CT) for (const c of [feetCam, sevenCam, handCam]) c.layers.enable(3)
+  if (CT || K) for (const c of [feetCam, sevenCam, handCam]) c.layers.enable(3)
   // the close-ups, each with its own canvas, renderer, camera and mode: 'feet' (sit, sujud, tawarruk), 'seven' (sujud),
   // 'hand' (the right hand in the tashahhud)
   const views = { feet: { cam: feetCam }, seven: { cam: sevenCam }, hand: { cam: handCam } }
 
   let theme = opts.theme || 'day'
+  const inkLight = K?.light
   function setTheme(name) {
     theme = name
     const T = THEMES[name]
@@ -735,6 +754,7 @@ export function createCompanion(canvas, opts = {}) {
       rim.intensity = K.rimI
       shadowCatch.material.opacity = K.shadow
       renderer.toneMappingExposure = 1
+      inkLight?.(K.keyDir, K.lit)
     }
     requestRender()
   }
@@ -773,6 +793,7 @@ export function createCompanion(canvas, opts = {}) {
   function build(p, time) {
     const breathe = reduced() || opts.still ? 0 : Math.sin(time / 760) * 0.006
     const j = joints(p, breathe)
+    if (K) j.arms = p // where the hands are going, for the camera of «حبر» (../ink-scene.js)
     placeCamera(j)
     // torso along the curved spine
     torso.update((u) => ({ c: j.spine.getPoint(u), t: j.spine.getTangent(u).normalize() }),
@@ -818,9 +839,10 @@ export function createCompanion(canvas, opts = {}) {
       const { E, W } = ik(S, w, L.upper, L.fore, pole)
       place(arm.upper, S, E)
       place(arm.fore, E, W)
-      handPts[arm.side === RIGHT ? 'R' : 'L'] = { S, E, W, ...buildHand(arm.hand, arm.side, W, d, n, lerpF(A.f, B.f, p.e)) }
+      handPts[arm.side === RIGHT ? 'R' : 'L'] = { S, E, W, pole, ...buildHand(arm.hand, arm.side, W, d, n, lerpF(A.f, B.f, p.e)) }
     }
     last = { j, p, hands: handPts, feet: feetPts, headLowest: headLowest(j), headLow: headLowestPoint(j) }
+    if (K) (K.update(j, p, handPts, feetPts), inkContact.update(j, [handPts.R?.palmC, handPts.L?.palmC]))
     if (contact) contact.update(j, [handPts.R?.palmC, handPts.L?.palmC])
   }
 
@@ -981,7 +1003,7 @@ export function createCompanion(canvas, opts = {}) {
     const a = SEVEN_AZ * D, e = SEVEN_EL * D
     const dir = V(Math.cos(e) * Math.sin(a), Math.sin(e), Math.cos(e) * Math.cos(a))
     const tubePts = (t) => { const p = t.pos, out = []; for (let i = 0; i < p.length; i += 9) out.push(V(p[i], p[i + 1], p[i + 2])); return out }
-    const pts = [...tubePts(torso), ...tubePts(robeUp), ...tubePts(robeLow), ...sevenContacts(),
+    const pts = [...(K ? K.points() : [...tubePts(torso), ...tubePts(robeUp), ...tubePts(robeLow)]), ...sevenContacts(),
       j.head.clone().add(V(0, L.headR, 0)), j.head.clone().add(V(0, 0, L.headR)), j.head.clone().add(V(0, 0, -L.headR)),
       ...[hands.R, hands.L].flatMap((h) => h.fingers.map((f) => f[3])), ...[Fp.R, Fp.L].flatMap((f) => [f.B, ...f.tips])]
     let tgt = V(j.pelvis.x, 0.2, (j.pelvis.z + j.head.z) / 2), dist = 1.5
@@ -1001,7 +1023,7 @@ export function createCompanion(canvas, opts = {}) {
   }
   // the figure's materials and how they were, to put back after the see-through render
   const ghostMats = new Map()
-  fig.traverse((o) => { if (o.isMesh) [].concat(o.material).forEach((m) => ghostMats.set(m, { transparent: m.transparent, opacity: m.opacity, depthWrite: m.depthWrite })) })
+  ;(inkFig ?? fig).traverse((o) => { if (o.isMesh) [].concat(o.material).forEach((m) => ghostMats.set(m, { transparent: m.transparent, opacity: m.opacity, depthWrite: m.depthWrite })) })
   function ghost(on) {
     for (const [m, was] of ghostMats) {
       m.transparent = on ? true : was.transparent
@@ -1189,6 +1211,8 @@ export function createCompanion(canvas, opts = {}) {
       raf = 0
       ro.disconnect()
       contact?.dispose()
+      K?.dispose()
+      inkContact?.dispose()
       for (const r of [renderer, ...Object.values(views).map((v) => v.renderer)]) {
         if (!r) continue
         r.dispose()
@@ -1206,7 +1230,7 @@ export function createCompanion(canvas, opts = {}) {
       const v = views[name]
       if (c2 && c2 !== v.canvas) {
         v.canvas = c2
-        v.renderer = newRenderer(c2)
+        v.renderer = newRenderer(c2, !!K)
         v.renderer.toneMappingExposure = THEMES[theme].exposure
       }
       v.mode = mode

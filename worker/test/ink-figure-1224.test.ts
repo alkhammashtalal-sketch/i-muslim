@@ -1,0 +1,221 @@
+// The lessons' figure in «حبر» (web/src/lessons/ink-figure.js, ink-scene.js; the approved board all-pages-1224/screens/
+// prayer-step.png), what is pure in it:
+//   - what was reviewed is untouched: the postures and their angles, the joints solved from them, where each hand goes and its
+//     fingers, the feet, and the motion with its durations stand in the two companions byte for byte as on c962c267f, and the
+//     steps keep their postures; the figure reads the joints and writes none;
+//   - the switch off: the scene is reached from the lessons' page of «حبر» alone, itself behind VITE_THEME_INK, and each
+//     companion asks for it by one option;
+//   - the scene: standing, he is 28–36% of the picture's height as the board has him; the window stays in the painting, of the
+//     stage's shape, and moves with the joints alone; the Hajj's marble lies exactly over the rug's place in the painting;
+//   - the surfaces: whole numbers everywhere in every posture, nothing under the ground, the robe one surface from the hem to
+//     the collar and each sleeve one to the cuff.
+import crypto from 'node:crypto'
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+import * as THREE from '../../web/node_modules/three/build/three.module.js'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+const cut = (src: string, from: string, to: string) => {
+  const a = src.indexOf(from), b = src.indexOf(to, a)
+  expect(a, from).toBeGreaterThan(-1)
+  expect(b, to).toBeGreaterThan(a)
+  return crypto.createHash('sha256').update(src.slice(a, b)).digest('hex').slice(0, 16)
+}
+
+const PRAYER = 'web/src/lessons/prayer/companion.js', WUDU = 'web/src/lessons/wudu/companion.js'
+
+describe('what was reviewed is untouched', () => {
+  it('the postures, the joints, the hands, the feet and the motion are the companions’ of c962c267f, byte for byte', () => {
+    const p = read(PRAYER), w = read(WUDU)
+    // the postures and their angles, the joints solved from them, the hands' places, palms and fingers, the elbows
+    expect(cut(p, 'const L = { thigh', '// ---- tubes: rings around')).toBe('095c3e16e58f36ae')
+    expect(cut(w, 'const L = { thigh', '// ---- tubes: rings around')).toBe('660928cb310f5357')
+    // the easing between two postures, and the robe under a hand laid on it
+    for (const src of [p, w]) {
+      expect(cut(src, '  function poseAt(k) {', '  // the robe over the knees and thighs')).toBe('d7b5304135972e9c')
+      // a foot, a hand and its fingers
+      expect(cut(src, '  function buildFoot(parts, Fr, side) {', '  // camera: three-quarters from')).toBe('7e134d39c53c7858')
+    }
+    expect(cut(p, '  const robeInfo = (j) => {', '  let last = null // the last built posture')).toBe('990e8dc858f47485')
+    expect(cut(w, '  const robeInfo = (j) => {', '  // an arm: the sleeve from the shoulder')).toBe('990e8dc858f47485')
+    // each movement, its order and its length; the washing's own cycles
+    expect(cut(p, '  function go(target, ms, hold = 0) {', '  // the measurements')).toBe('e9b97fb4140362f0')
+    expect(cut(w, '  function go(target, ms, hold = 0) {', '  // the measurements')).toBe('63cadc6d37da830e')
+    expect(cut(w, '  function cycleK(time) {', '  let last = null // the last built posture')).toBe('33a0521ab5013144')
+  })
+
+  it('every joint, hand, finger and foot of every posture where it was: the difference is zero', async () => {
+    const canvas = stage()
+    const { createCompanion: prayer, POSES: PP } = await import('../../web/src/lessons/prayer/companion.js')
+    const { createCompanion: wudu, POSES: WP } = await import('../../web/src/lessons/wudu/companion.js')
+    const { inkScene } = await import('../../web/src/lessons/ink-scene.js')
+    const lessons = [
+      ['prayer', prayer, Object.keys(PP), {}],
+      ['hajj', prayer, ['ready', 'stand'], { rug: false, ihram: true }],
+      ['wudu', wudu, Object.keys(WP).filter((k) => /^w|^ready$/.test(k)), { rug: false }],
+    ] as const
+    let numbers = 0
+    for (const [kind, make, poses, more] of lessons) {
+      const was = make(canvas(), { still: true, ...more }), now = make(canvas(), { still: true, ...more, painted: inkScene(kind, () => null) })
+      for (const pose of poses) {
+        for (const c of [was, now]) (c.setPose(pose, { instant: true }), c.renderNow())
+        const a = figures(was.measure()), b = figures(now.measure())
+        expect(Object.keys(b).length, `${kind} ${pose}`).toBe(Object.keys(a).length)
+        let worst = 0
+        for (const k of Object.keys(a)) (numbers++, (worst = Math.max(worst, Math.abs(a[k] - b[k]))))
+        expect(worst, `${kind} ${pose}`).toBe(0)
+        // and what is drawn round them: whole numbers, nothing under the ground
+        let low = 9, bad = 0
+        now.scene.traverseVisible((o: THREE.Object3D) => {
+          const m = o as THREE.Mesh
+          if (!m.isMesh || !m.geometry.attributes.aux) return
+          const P = m.geometry.attributes.position, N = m.geometry.attributes.normal, v = new THREE.Vector3()
+          for (let i = 0; i < P.count; i++) {
+            v.fromBufferAttribute(P as THREE.BufferAttribute, i).applyMatrix4(m.matrixWorld)
+            if (![v.x, v.y, v.z, N.getX(i), N.getY(i), N.getZ(i)].every(Number.isFinite)) bad++
+            low = Math.min(low, v.y)
+          }
+        })
+        expect(bad, `${kind} ${pose}`).toBe(0)
+        expect(low, `${kind} ${pose}`).toBeGreaterThan(-0.02)
+      }
+    }
+    expect(numbers).toBeGreaterThan(9000)
+  })
+})
+
+describe('the switch off: nothing of it is asked for', () => {
+  it('the scene is reached from the lessons’ page of «حبر» alone, and the companions take it from their option', () => {
+    const hits: string[] = []
+    const walk = (d: string) => {
+      for (const e of fs.readdirSync(path.join(ROOT, d), { withFileTypes: true })) {
+        const p = `${d}/${e.name}`
+        if (e.isDirectory()) walk(p)
+        else if (/\.(tsx?|js)$/.test(e.name) && /(import\(|from )['"][^'"]*ink-(scene|figure)\.js['"]/.test(read(p))) hits.push(p)
+      }
+    }
+    walk('web/src')
+    expect(hits.sort()).toEqual(['web/src/lessons/ink-scene.js', 'web/src/theme/lessons/LessonsInk.tsx'])
+    expect(read('web/src/lessons/LessonScreen.tsx')).toContain("import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_LESSONS === 'on' ? lazy(() => import('../theme/lessons/LessonsInk')) : null")
+    expect(read('web/src/lessons/lesson-host.tsx')).toContain("const ink = import.meta.env.VITE_THEME_INK === 'on' ? (look?.ink ?? null) : null")
+    for (const f of [PRAYER, WUDU]) {
+      expect(read(f), f).toContain('const P = opts.painted || null')
+      expect(read(f), f).toContain('const K = inkFig ? P.figure(inkFig,')
+    }
+    for (const [id, n] of [['prayer', 2], ['wudu', 1], ['hajj', 1]] as const) expect(read(`web/src/lessons/${id}/lesson.js`).match(/if \(PREM\?\.ink\)/g), id).toHaveLength(n)
+  })
+})
+
+describe('the scene', () => {
+  const V = (x: number, y: number, z: number) => ({ x, y, z })
+  // the companion's standing joints (metres), and those of the prostration, as measured
+  const stand = { head: V(0, 1.572, 0.01), pelvis: V(0, 0.93, -0.185), ballR: V(-0.095, 0.02, -0.05), ballL: V(0.095, 0.02, -0.05), ankleR: V(-0.095, 0.08, -0.185), ankleL: V(0.095, 0.08, -0.185), kneeR: V(-0.095, 0.5, -0.185), kneeL: V(0.095, 0.5, -0.185), shoulderR: V(-0.165, 1.36, -0.185), shoulderL: V(0.165, 1.36, -0.185) }
+  const prone = { ...stand, head: V(0, 0.11, 0.86), pelvis: V(0, 0.473, 0.26), ankleR: V(-0.095, 0.168, -0.055), ankleL: V(0.095, 0.168, -0.055), kneeR: V(-0.095, 0.052, 0.349), kneeL: V(0.095, 0.052, 0.349), shoulderR: V(-0.165, 0.25, 0.62), shoulderL: V(0.165, 0.25, 0.62) }
+  it('standing he is 28–36% of the picture, as on the board; prostrate the picture comes nearer; always inside the painting', async () => {
+    const { inkWindow, onPainting, SCENES } = await import('../../web/src/lessons/ink-scene.js')
+    for (const kind of ['prayer', 'hajj', 'wudu'] as const)
+      for (const [w, h] of [[358, 300], [343, 300], [408, 300], [288, 300], [736, 300]]) {
+        const win = inkWindow(kind, stand, w / h), { image } = SCENES[kind].cam
+        const top = onPainting(SCENES[kind].cam, [0, 1.572 + 0.125, 0.01])[1], foot = onPainting(SCENES[kind].cam, [-0.095, 0, -0.05])[1]
+        if (w < 500) {
+          expect((foot - top) / win.h, `${kind} ${w}`).toBeGreaterThan(0.28)
+          expect((foot - top) / win.h, `${kind} ${w}`).toBeLessThan(0.36)
+        }
+        expect(win.w / win.h).toBeCloseTo(w / h, 6)
+        for (const x of [win, inkWindow(kind, prone, w / h)]) {
+          expect(x.x0).toBeGreaterThanOrEqual(-1e-9)
+          expect(x.y0).toBeGreaterThanOrEqual(-1e-9)
+          expect(x.x0 + x.w).toBeLessThanOrEqual(image.w + 1e-6)
+          expect(x.y0 + x.h).toBeLessThanOrEqual(image.h + 1e-6)
+        }
+      }
+    expect(inkWindow('prayer', prone, 358 / 300).h).toBeLessThan(inkWindow('prayer', stand, 358 / 300).h * 0.65)
+  })
+  it('the prayer’s court keeps its calibration and its approved scale: three.js’s camera puts the rug on the painted rug', async () => {
+    const { inkWindow, setCamera, SCENES } = await import('../../web/src/lessons/ink-scene.js')
+    const { COURT, rugWorld } = await import('../../web/src/lessons/prayer/court.js')
+    for (const j of [stand, prone]) {
+      const win = inkWindow('prayer', j, 358 / 300), cam = new THREE.PerspectiveCamera()
+      setCamera(cam, SCENES.prayer.cam, win)
+      cam.updateMatrixWorld(true)
+      rugWorld().forEach((P: number[], i: number) => {
+        const v = new THREE.Vector3(...(P as [number, number, number])).project(cam)
+        const px = [win.x0 + ((v.x + 1) / 2) * win.w, win.y0 + ((1 - v.y) / 2) * win.h]
+        expect(Math.hypot(px[0] - COURT.rugPx[i][0], px[1] - COURT.rugPx[i][1])).toBeLessThan(3)
+      })
+    }
+  })
+  it('the Hajj’s marble over the rug’s place, on the same window, and registered', async () => {
+    const { inkBackground, inkWindow, SCENES } = await import('../../web/src/lessons/ink-scene.js')
+    const { COURT } = await import('../../web/src/lessons/prayer/court.js')
+    const o = SCENES.hajj.over
+    for (const [x, y] of COURT.rugPx) {
+      expect(x).toBeGreaterThan(o.x)
+      expect(x).toBeLessThan(o.x + o.w)
+      expect(y).toBeGreaterThan(o.y)
+      expect(y).toBeLessThan(o.y + o.h)
+    }
+    const win = inkWindow('hajj', stand, 358 / 300), b = inkBackground('hajj', win, 358), k = 358 / win.w
+    const [floor, court] = [b.position.split(', '), b.size.split(', ')].map((l) => l.map((x) => x.split(' ').map(parseFloat)))
+    expect(floor[0][0] - floor[1][0]).toBeCloseTo(o.x * k, 1)
+    expect(floor[0][1] - floor[1][1]).toBeCloseTo(o.y * k, 1)
+    expect(court[1][0] / court[1][1]).toBeCloseTo(2336 / 1752, 3)
+    const css = read('web/src/theme/lessons/lessons-ink.css')
+    expect(css).toContain(".li-hajj #main .lsn .stage[data-court] {\n  background-image: url('./art/court_floor.webp'), url('../../v2/polish/lessons/art/prayer_court_rug.jpg');")
+    expect(read('docs/COMPONENTS.csv')).toContain('(court_floor.webp)')
+  })
+  it('no sacred site, no other person, no feature of a face: the figure’s own words say none is drawn', () => {
+    const src = read('web/src/lessons/ink-figure.js')
+    expect(src).not.toMatch(/\b(eye|nose|mouth|lip|brow|beard)s?\b/i)
+    expect(read('web/src/lessons/hajj/lesson.js')).toContain("h('span', { class: 'noface', text: t.noface })")
+  })
+})
+
+/** Every number the companion gives of its joints, hands and feet, by its name. */
+function figures(m: Record<string, unknown>) {
+  const out: Record<string, number> = {}
+  const go = (o: unknown, name: string) => {
+    if (typeof o === 'number') out[name] = o
+    else if (Array.isArray(o)) o.forEach((v, i) => go(v, `${name}[${i}]`))
+    else if (o && typeof o === 'object') {
+      const q = o as Record<string, unknown>
+      if (q.isVector3 || q.isQuaternion) for (const k of ['x', 'y', 'z', 'w']) typeof q[k] === 'number' && (out[`${name}.${k}`] = q[k] as number)
+      else for (const [k, v] of Object.entries(q)) if (!['spine', 'arms', 'pole'].includes(k) && typeof v !== 'function') go(v, `${name}.${k}`)
+    }
+  }
+  for (const k of ['j', 'hands', 'feet', 'headLowest', 'headLow']) go(m[k], k)
+  return out
+}
+
+/** A page with nothing behind it, enough for three.js's renderer to run its course: canvases whose WebGL answers and draws
+ *  nothing. Returns the maker of a canvas. */
+function stage() {
+  const g = globalThis as Record<string, unknown>
+  let n = 1
+  const gl = (c: { width: number; height: number }) => {
+    const t: Record<string, unknown> = {
+      canvas: c, VERSION: 7938, SCISSOR_BOX: 3088, VIEWPORT: 2978,
+      getContextAttributes: () => ({ alpha: true, antialias: true, stencil: true, depth: true }),
+      getParameter: (p: number) => (p === 7938 ? 'WebGL 2.0' : p === 3088 || p === 2978 ? [0, 0, c.width, c.height] : 16),
+      getShaderPrecisionFormat: () => ({ precision: 23, rangeMin: 127, rangeMax: 127 }),
+      getExtension: () => null, getSupportedExtensions: () => [], isContextLost: () => false, getProgramParameter: () => 0, getShaderParameter: () => 1,
+      getProgramInfoLog: () => '', getShaderInfoLog: () => '', checkFramebufferStatus: () => 36053, getError: () => 0,
+    }
+    return new Proxy(t, { get: (o, k: string) => (k in o ? o[k] : /^[A-Z0-9_]+$/.test(String(k)) ? (o[k] = 100000 + n++) : /^create|^getUniformLocation/.test(String(k)) ? () => ({ id: n++ }) : () => undefined) })
+  }
+  const flat = () => new Proxy({} as Record<string, unknown>, { get: (t, k: string) => (k in t ? t[k] : /Gradient/.test(String(k)) ? () => ({ addColorStop() {} }) : () => {}) })
+  const canvas = () => {
+    const c: Record<string, unknown> = { width: 358, height: 300, clientWidth: 358, clientHeight: 300, style: {}, dataset: {}, addEventListener() {}, removeEventListener() {}, closest: () => null, setAttribute() {}, getRootNode: () => ({}) }
+    let made: unknown
+    c.getContext = (kind: string) => (kind === '2d' ? flat() : (made ??= gl(c as never)))
+    return c as unknown as HTMLCanvasElement
+  }
+  g.window ??= g
+  g.requestAnimationFrame ??= () => 0
+  g.cancelAnimationFrame ??= () => {}
+  g.ResizeObserver ??= class { observe() {} disconnect() {} }
+  g.document ??= { createElement: canvas, createElementNS: canvas }
+  return canvas
+}

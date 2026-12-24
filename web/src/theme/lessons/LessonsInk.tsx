@@ -15,6 +15,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode }
 import { createPortal, flushSync } from 'react-dom'
 import { FIVE, type Five } from '../../daily/prayed'
 import { LessonLookContext, type LessonLook, type LessonPainted } from '../../v2/polish/lessons/look'
+import { inkScene } from '../../lessons/ink-scene.js'
 import { InkButton, InkChevron, InkFrame, InkMark, InkPage, InkPrayer, InkStar } from '../kit'
 import { LI_FRAMES } from './frames'
 import frameCss from './frame-shadow.css?inline'
@@ -235,7 +236,8 @@ export default function LessonsInk({ id, title, children }: { id: string; title:
     }
   }, [])
   // the stage is lit as by day in both of the style's lights: by night the page dims the whole picture a little (lessons-ink.css)
-  const look = useMemo<LessonLook>(() => ({ light: 'dhuhr', painted }), [painted])
+  // and drawn by its own hand (../../lessons/ink-scene.js, ink-figure.js): the man of the board in the painted courts
+  const look = useMemo<LessonLook>(() => ({ light: 'dhuhr', painted, ink: inkScene }), [painted])
   const waiting = import.meta.env.VITE_LESSONS_PAINTED === 'on' && !painted
   return (
     <InkPage title={title} testId="lessons-ink" className={`li li-${id}`} frames={LI_FRAMES} foot={d.steps ? <Foot s={d.steps} /> : undefined}>
