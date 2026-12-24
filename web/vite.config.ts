@@ -225,9 +225,9 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [
       outDirOf,
-      inStylePure,
       // the premium switches' own strings only in a build with the switch on (flag-packs.ts)
       flagPacks({ ...process.env, ...env }),
+      inStylePure,
       react(),
       noPageFonts,
       native && nativeEntry,
