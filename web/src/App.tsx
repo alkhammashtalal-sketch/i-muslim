@@ -749,7 +749,7 @@ export default function App() {
             </button>
             <div className="v2-actions">
               {view === 'chat' && !inLibrary && !inVerify && turns.length > 0 && (
-                <button type="button" className="v2-icon-btn" onClick={() => setTurns([])} aria-label={t.newChat}>
+                <button type="button" className="v2-icon-btn" onClick={() => setTurns([])} aria-label={t.newChat} data-testid="new-chat">
                   <IconPen />
                 </button>
               )}
