@@ -6,6 +6,7 @@ import { expect, test, type Page } from '@playwright/test'
 // the phone's clock; the next prayer's line always there; the page no wider than the phone; nothing on the mushaf, off
 // by the settings' switch and by the server's; still with reduced motion. An Eid is announced by the server's file, with
 // its date (web/src/occasions/engine.ts eidNow): with no file, or another date, the day is an ordinary one.
+//   (in web/) VITE_OCC_LANTERNS=on npx vite build && npx vite preview --port 5291 &   then
 //   BASE_URL=http://localhost:5291 npx playwright test e2e/occasions-art-1224.spec.ts --project=mobile
 // Against a build without the switch it is skipped.
 
@@ -220,7 +221,7 @@ test('the ordinary day, the server’s switch, the settings’ switch and the mu
   await none()
 })
 
-test('an Eid is the server’s word: with no file, no date, another day’s date or another country, an ordinary day', async ({ page }) => {
+test('an Eid is the server’s word: with no file, no date, another day’s date or another country, no Eid that day', async ({ page }) => {
   test.setTimeout(180_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
@@ -237,9 +238,15 @@ test('an Eid is the server’s word: with no file, no date, another day’s date
     await open(page, 'fitr', '/?lang=ar', { occasions })
     await page.waitForSelector('[data-testid=mihrab-next]')
     await page.waitForTimeout(900)
-    await expect(page.locator('[data-testid=occ-hangings], [data-testid=occ-big]'), at).toHaveCount(0)
-    // nor the calendar's computed «عيد الفطر اليوم»
-    await expect(page.locator('[data-testid=mihrab-occasion]'), at).toHaveCount(0)
+    await expect(page.locator('[data-testid=occ-big]'), at).toHaveCount(0)
+    // announced for tomorrow, today is the thirtieth of Ramadan: its lanterns still hang; else nothing does
+    const sets = await page.locator('[data-testid=occ-hangings]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.set))
+    expect(sets, at).toEqual(at === 'another day' ? ['ramadan'] : [])
+    // nor the calendar's computed «عيد الفطر اليوم»: the line is the next occasion's («الأيام البيض بعد …»), and names
+    // the Eid only where the server announced it for tomorrow
+    const line = (await page.locator('[data-testid=mihrab-occasion]').allTextContents()).join(' ')
+    if (at === 'another day') expect(line, at).toContain('عيد الفطر غدًا')
+    else expect(line, at).not.toContain('عيد')
   }
   // announced; then taken back while the page lies open: gone as the file is read, with no launch
   await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
@@ -368,7 +375,8 @@ test('the Ramadan page, whichever is built: every text at 4.5 to 1 or more on wh
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(900)
     const all = await contrasts(page)
-    expect(all.length, when).toBeGreaterThan(60)
+    // the page was read whole: the mihrab page writes some 27 lines at its top, the premium page over 60
+    expect(all.length, when).toBeGreaterThan(20)
     expect(all.filter((x) => x.ratio < 4.5).map((x) => `${x.ratio} «${x.t}» ${x.cls}`), when).toEqual([])
   }
 })
