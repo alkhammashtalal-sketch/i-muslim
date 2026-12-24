@@ -1,18 +1,24 @@
 // The browser specs of one gate run (.github/workflows/gate-web.yml), one path a line:
 //   node scripts/gate-specs.mjs <dev|preview> <store|premium>
+//   node scripts/gate-specs.mjs data <store|premium>
 // dev or preview: by the spec's own header, «vite preview» in it (its first 40 lines) or not, as the gate always did.
 // store or premium: a spec whose header gives its build a switch (VITE_POLISH_TIMES=on npx vite build …) runs where
 // web/release-flags.json has that switch on. On the store's build it waited a minute for a screen that is not there and
 // failed (run 51572378105: 20 of times-premium-140's). Every other spec runs on the store's build, and so does one whose
 // switch is on in neither set, so no spec is ever left out of both (worker/test/release-flags-1224.test.ts). When a
 // switch goes on for the store, its specs join the store's run by themselves.
+// data: the run's specs that skip themselves whole for want of files outside git (data/processed above all; GitHub never
+// has them): green there says nothing about them, so the gate names them and the Mac runs them.
 import fs from 'node:fs'
 import path from 'node:path'
 
 const WEB = path.resolve(import.meta.dirname, '..')
 const FLAGS = JSON.parse(fs.readFileSync(path.join(WEB, 'release-flags.json'), 'utf8'))
 /** Specs with one half for each build, told by an environment variable the gate gives in the premium run. */
-export const BOTH = ['polish-g1.spec.ts']
+export const BOTH = ['polish-g1.spec.ts', 'adhkar-focus-140.spec.ts']
+/** Specs that measure the store's screens though their header's build has a switch of its own: ink-webkit-140 opens the
+ *  adhkar list, the times, the goals and the settings as they ship, and the reading mode only where the build has it. */
+export const STORE = ['ink-webkit-140.spec.ts']
 
 const header = (file) => fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8').split('\n').slice(0, 40)
 export const kindOf = (file) => (header(file).some((l) => l.includes('vite preview')) ? 'preview' : 'dev')
@@ -26,21 +32,26 @@ export const buildsOf = (file) =>
 /** The runs a spec belongs to. */
 export function setsOf(file) {
   if (BOTH.includes(file)) return ['store', 'premium']
+  if (STORE.includes(file)) return ['store']
   const on = (set) => buildsOf(file).some((b) => b.every(([k, v]) => FLAGS[set][k] === v))
   return on('store') || !on('premium') ? ['store'] : ['premium']
 }
+
+/** True where the whole file is skipped for want of files that are not in git: data/processed, the page fonts and layers
+ *  built from data/raw, or the native build. A test.skip at the top of the file on what it looked for. */
+export const needsData = (file) => /^test\.skip\((?:!HAVE\w*|!HAS_\w+|!have|!here|!fontsHere|!fs\.existsSync\()/m.test(fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8'))
 
 export const specs = () => fs.readdirSync(path.join(WEB, 'e2e')).filter((f) => f.endsWith('.spec.ts')).sort()
 
 if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
   const [kind, set] = process.argv.slice(2)
-  if (!['dev', 'preview'].includes(kind) || !['store', 'premium'].includes(set)) {
-    console.error('gate-specs.mjs <dev|preview> <store|premium>')
+  if (!['dev', 'preview', 'data'].includes(kind) || !['store', 'premium'].includes(set)) {
+    console.error('gate-specs.mjs <dev|preview|data> <store|premium>')
     process.exit(2)
   }
   for (const f of specs()) {
     // the first-screen lock has its own references, taken on the phone's build
-    if (kind === 'preview' && f === 'v2-0072-first-screen-lock.spec.ts') continue
-    if (kindOf(f) === kind && setsOf(f).includes(set)) console.log(`e2e/${f}`)
+    if (kind !== 'dev' && f === 'v2-0072-first-screen-lock.spec.ts') continue
+    if ((kind === 'data' ? needsData(f) : kindOf(f) === kind) && setsOf(f).includes(set)) console.log(`e2e/${f}`)
   }
 }

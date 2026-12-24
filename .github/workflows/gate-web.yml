@@ -93,21 +93,27 @@ jobs:
         run: |
           cd web
           DEVS=$(node scripts/gate-specs.mjs dev $RELEASE_FLAGS)
+          # an empty list would run every file there is
+          if [ -z "$DEVS" ]; then echo "no spec of this kind in this run"; exit 0; fi
+          # the premium specs are the phone's: without the desktop's half every shard has its share
+          [ "$RELEASE_FLAGS" = premium ] && ONLY=--project=mobile || ONLY=
           (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort &) ; sleep 8
-          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8802 npx playwright test $DEVS $ONLY --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
       - name: Specs on vite preview of the build
         run: |
           cd web
           PREV=$(node scripts/gate-specs.mjs preview $RELEASE_FLAGS)
+          if [ -z "$PREV" ]; then echo "no spec of this kind in this run"; exit 0; fi
+          [ "$RELEASE_FLAGS" = premium ] && ONLY=--project=mobile || ONLY=
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
-          # the premium specs compare with the store's screens (OLD_URL) and tell their half of polish-g1 by POLISH_G1
+          # the premium specs compare with the store's screens (OLD_URL) and tell their half of polish-g1 and adhkar-focus
           if [ "$RELEASE_FLAGS" = premium ]; then
             RELEASE_FLAGS=store npx vite build --outDir dist-store > /dev/null
             (npx vite preview --outDir dist-store --port 8805 --strictPort &) ; sleep 4
-            export OLD_URL=http://localhost:8805 POLISH_G1=1
+            export OLD_URL=http://localhost:8805 POLISH_G1=1 ADHKAR_FOCUS=1
           fi
-          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8804 npx playwright test $PREV $ONLY --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
@@ -116,4 +122,11 @@ jobs:
             pw-*.json
             web/test-results/
           retention-days: 14
+      - name: Specs GitHub cannot run (they need files outside git), to run on the Mac
+        if: always() && matrix.shard == 1
+        run: |
+          cd web
+          LIST=$(node scripts/gate-specs.mjs data $RELEASE_FLAGS)
+          echo "::notice title=Not checked here::$(echo "$LIST" | wc -l | tr -d ' ') specs are skipped for want of files outside git; run them on the Mac"
+          { echo "### Skipped here for want of files outside git (run on the Mac)"; echo "$LIST" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
       - run: test ! -f failed.txt

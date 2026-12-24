@@ -23,6 +23,8 @@ export function trialOf(env: Env, apiBase?: string): string {
   const off = (v: string | undefined) => (!v || v === 'off' ? 'off' : v)
   const changed = Object.entries(SETS.store).filter(([k, v]) => off(env[k]) !== v).map(([k]) => `${k}=${off(env[k])}`)
   const settings = [
+    // vite keeps a NODE_ENV the shell brings: another than production is React's development copy and the DEV hooks
+    ...(env.NODE_ENV && env.NODE_ENV !== 'production' ? [`NODE_ENV=${env.NODE_ENV}`] : []),
     ...(env.VITE_ASK_MODE ? [`VITE_ASK_MODE=${env.VITE_ASK_MODE}`] : []),
     ...(apiBase !== undefined && apiBase !== NATIVE_API_DEFAULT ? [`VITE_API_BASE=${apiBase}`] : []),
   ]

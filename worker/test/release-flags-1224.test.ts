@@ -79,10 +79,32 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
       expect(own.some((m) => premium[m[1]] === m[2] && store[m[1]] === 'off'), f).toBe(true)
     }
   })
+  it('a spec that also checks what the store ships stays in the store’s run (review of 24 December)', () => {
+    // the default build's half of the adhkar's reading mode, told by ADHKAR_FOCUS; the old screens' ink in WebKit
+    expect(lists.store).toContain('e2e/adhkar-focus-140.spec.ts')
+    expect(lists.premium).toContain('e2e/adhkar-focus-140.spec.ts')
+    expect(lists.store).toContain('e2e/ink-webkit-140.spec.ts')
+    expect(lists.premium).not.toContain('e2e/ink-webkit-140.spec.ts')
+    // any other that says «the default build only» in a skip is in both runs
+    for (const f of all) if (/test\.skip\([A-Z_0-9]+, '[^']*default build/.test(read(`web/${f}`))) expect(lists.store, f).toContain(f)
+  })
+  it('the specs GitHub skips for want of files outside git are named, every file whose skip at its top speaks of them', () => {
+    const data = { store: run('data', 'store'), premium: run('data', 'premium') }
+    expect(data.premium.sort()).toEqual(['adhkar-focus-140', 'lessons-istiraha-140', 'lessons-premium-140', 'polish-g1', 'tasbih-premium-140'].map((f) => `e2e/${f}.spec.ts`))
+    expect(data.store).toContain('e2e/ink-webkit-140.spec.ts')
+    for (const f of all) {
+      const top = read(`web/${f}`).split('\n').filter((l) => /^test\.skip\(.*(?:data\/|web\/public|the native build|the page fonts|no built data)/.test(l) && !l.includes('review shots only'))
+      if (top.length && f !== 'e2e/v2-0072-first-screen-lock.spec.ts') expect([...data.store, ...data.premium], f).toContain(f)
+    }
+  })
   it('the workflow takes both lists from it, for the set it was asked for', () => {
     const gate = read('.github/workflows/gate-web.yml')
     expect(gate).toContain('node scripts/gate-specs.mjs dev $RELEASE_FLAGS')
     expect(gate).toContain('node scripts/gate-specs.mjs preview $RELEASE_FLAGS')
+    expect(gate).toContain('node scripts/gate-specs.mjs data $RELEASE_FLAGS')
+    expect(gate).toMatch(/POLISH_G1=1 ADHKAR_FOCUS=1/)
+    // an empty list is never given to Playwright, which would run every file
+    expect(gate.match(/if \[ -z "\$(?:DEVS|PREV)" \]; then .*exit 0; fi/g)).toHaveLength(2)
   })
 })
 
@@ -130,7 +152,10 @@ describe('every build reads it', () => {
   it('an upload checks the archive itself; a deploy refuses a shell with a switch left in it', () => {
     expect(read('web/scripts/ios-build.sh')).toContain('[ "$MODE" != upload ] || INDEX="$ARCHIVE/Products/Applications/App.app/public/index.html"')
     const run = (env: Record<string, string>) => spawnSync('bash', ['scripts/deploy.sh', '--env', 'v11', '--rev', 'no-such-commit'], { cwd: ROOT, encoding: 'utf8', env: { PATH: process.env.PATH!, HOME: process.env.HOME!, ...env } })
-    for (const env of [{ VITE_ASK_MODE: 'mock' }, { RELEASE_FLAGS: 'premium' }]) expect(run(env).stderr).toMatch(/this shell sets/)
+    for (const env of [{ VITE_ASK_MODE: 'mock' }, { RELEASE_FLAGS: 'premium' }, { NODE_ENV: 'development' }]) expect(run(env).stderr).toMatch(/this shell sets/)
+    expect(run({ NODE_ENV: 'production' }).stderr).not.toMatch(/this shell sets/)
+    expect(trialOf({ NODE_ENV: 'development' })).toBe('NODE_ENV=development')
+    expect(trialOf({ NODE_ENV: 'production' })).toBe('')
     expect(run({}).stderr).not.toMatch(/this shell sets/) // it goes on, and stops at the commit that is not there
   })
 })
