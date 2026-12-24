@@ -225,7 +225,7 @@ const FRAG = /* glsl */ `
 precision highp float;
 varying vec3 vN; varying vec3 vP; varying vec3 vL; varying vec4 vA; varying float vO;
 uniform vec3 uLit, uCloth, uShade, uFold, uSkin, uSkinShade, uHair, uInk, uStone, uStoneShade;
-uniform sampler2D uNoise; uniform float opacity, uPx, uIhram;
+uniform sampler2D uNoise; uniform float opacity, uIn, uIhram;
 // a fold: soft on one side, closed on the other, between two places along the cloth
 float fold(float a, float q, float at, float w, float lean, float q0, float q1) {
   float x = a - at - lean * (1.0 - q);
@@ -329,46 +329,48 @@ void main() {
     line = max(line, drawn(q - 2.978, 0.0032) * 0.55);
     line = max(line, drawn(x, 0.0016) * step(2.978, q) * 0.6);
     line = max(line, drawn(q - 0.055, 0.004) * 0.16);
+    line = max(line, (1.0 - smoothstep(0.01, 0.024, q)) * 0.55 * step(vA.w, 1.0));
   } else if (kind < 2.5) {
     line = max(line, drawn(q - 0.95, 0.0045) * 0.2);
+    line = max(line, smoothstep(0.982, 0.994, q) * 0.5 * step(vA.w, 1.5));
   } else if (kind < 3.5) {
     line = max(line, drawn(q - 0.3, 0.008) * 0.3);
+  } else if (kind > 9.5) {
+    line = max(line, (1.0 - smoothstep(0.01, 0.024, q)) * 0.55 * step(vA.w, 1.0));
+  } else if (kind > 8.5) {
+    line = max(line, smoothstep(9.3, 9.37, kind) * 0.7 * step(vA.w, 1.5)); // the sheet's lower edge
   }
+  // where a part turns away from us, its edge: so many of the screen's points from it, as far as the turning tells
+  float c = dot(N, V), turn = length(vec2(dFdx(c), dFdy(c)));
+  float inner = (1.0 - smoothstep(uIn - 0.55, uIn + 0.55, 0.5 * max(c, 0.0) / max(turn, 1e-4))) * step(vA.w, 1.5) * step(0.0, c) * (1.0 - smoothstep(0.3, 0.46, c));
+  // none where a sleeve grows from the shoulder
+  if (kind < 0.5) inner *= 1.0 - smoothstep(2.46, 2.62, q);
+  else if (kind < 2.5) inner *= smoothstep(0.1, 0.3, q);
+  line = max(line, inner * (cloth ? 0.72 : 0.6));
   col = mix(col, uInk, line);
   col *= 1.0 + (grain.g - 0.5) * 0.045;
   gl_FragColor = vec4(col, opacity);
 }`
-// the ink line: the same points once more, pushed out by the line's width on the screen, only where they face away; set back
-// a little, so a finger beside a finger or a fold of the same cloth draws none and an arm before the body does
+// the ink line round him: the same points once more, pushed out by the line's width on the screen, and seen only where nothing
+// of him is (the stencil), so it is his outline and never a mark within it; the lines within, an arm before the body, a hand
+// on the robe, a knee before the other, are drawn by the part in front at its own edge (inner, above)
 const LINE_VERT = /* glsl */ `
 attribute vec4 aux;
-uniform vec2 uRes; uniform float uW, uBack;
-varying vec3 vN; varying vec3 vE; varying float vI; varying float vK;
+uniform vec2 uRes; uniform float uW;
 void main() {
   vec4 w = modelMatrix * vec4(position, 1.0);
   vec4 v = viewMatrix * w;
   vec3 n = normalize(mat3(viewMatrix) * mat3(modelMatrix) * normal);
-  vN = n; vE = -v.xyz; vI = aux.w; vK = aux.z;
   vec4 p = projectionMatrix * v;
   bool cloth = aux.z < 3.5 || aux.z > 7.5;
   float along = 0.88 + 0.2 * sin(w.y * 23.0 + w.x * 17.0 + w.z * 11.0);
-  p.xy += normalize(n.xy + vec2(1e-5, 0.0)) * uW * along * (cloth ? 1.0 : 0.78) * 2.0 / uRes * p.w;
-  // behind its own surface: a little everywhere, and far where that surface faces us
-  float back = uBack * (cloth ? 0.16 : aux.z < 4.5 ? 0.7 : aux.z > 6.5 ? 0.4 : 0.1) + 0.3 * smoothstep(0.0, 0.35, dot(n, normalize(-v.xyz)));
-  vec4 b = projectionMatrix * vec4(v.xy, v.z - back, 1.0);
-  p.z = b.z / b.w * p.w;
+  p.xy += normalize(n.xy + vec2(1e-5, 0.0)) * uW * along * (cloth ? 1.0 : 0.8) * 2.0 / uRes * p.w;
   gl_Position = p;
 }`
 const LINE_FRAG = /* glsl */ `
 precision highp float;
 uniform vec3 uInk; uniform float opacity;
-varying vec3 vN; varying vec3 vE; varying float vI; varying float vK;
-void main() {
-  if (dot(normalize(vN), normalize(vE)) > 0.6) discard;
-  if (vK > 2.5 && vK < 3.5 && vI > 0.02) discard; // the cap's rim over the face: its own shade, never a stroke there
-  if (vK < 2.5 && vI > 0.4 && vI < 1.5) discard; // within a fold of one cloth: its shade alone
-  gl_FragColor = vec4(uInk, opacity);
-}`
+void main() { gl_FragColor = vec4(uInk, opacity); }`
 // his shadow, washed on the ground: every point laid down along the light, once for each point of the screen (the stencil),
 // a little wider and paler at its edge, and paler the higher the part that casts it; no shadow map is drawn
 const SHADE_VERT = /* glsl */ `
@@ -555,18 +557,20 @@ export function inkFigure(fig, opts = {}) {
     uCloth: { value: hex(look.cloth) }, uShade: { value: hex(look.clothShade) }, uFold: { value: hex(look.clothFold) },
     uSkin: { value: hex(look.skin) }, uSkinShade: { value: hex(look.skinShade) }, uHair: { value: hex(look.hair) }, uInk: { value: hex(look.ink) },
     uStone: { value: hex(look.stone) }, uStoneShade: { value: hex(look.stoneShade) },
-    uNoise: { value: noise() }, uIhram: { value: ihram ? 1 : 0 }, uPx: { value: 1 },
+    uNoise: { value: noise() }, uIhram: { value: ihram ? 1 : 0 }, uIn: { value: 1 },
     uA: { value: Array.from({ length: 8 }, () => new THREE.Vector4(0, -9, 0, 0.01)) },
     uB: { value: Array.from({ length: 8 }, () => new THREE.Vector4(0, -9, 0, 0.01)) },
     uG: { value: [0, 0, 1, 1, 2, 2, 3, 0] },
   }
   const wash = (defines = {}) => {
-    const m = new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, defines, toneMapped: false, side: THREE.DoubleSide, uniforms: { ...U, opacity: { value: 1 } } })
+    const m = new THREE.ShaderMaterial({ vertexShader: VERT, fragmentShader: FRAG, defines, toneMapped: false, side: THREE.DoubleSide, uniforms: { ...U, opacity: { value: 1 } },
+      stencilWrite: true, stencilFunc: THREE.AlwaysStencilFunc, stencilRef: 1, stencilZPass: THREE.ReplaceStencilOp })
     return m
   }
   const clothM = wash(), headM = wash({ HEADMAP: '' })
-  const lineM = new THREE.ShaderMaterial({ vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, toneMapped: false, side: THREE.DoubleSide, transparent: false,
-    uniforms: { uInk: U.uInk, uRes: { value: new THREE.Vector2(1, 1) }, uW: { value: 1 }, uBack: { value: 0.02 }, opacity: { value: 1 } } })
+  const lineM = new THREE.ShaderMaterial({ vertexShader: LINE_VERT, fragmentShader: LINE_FRAG, toneMapped: false, side: THREE.DoubleSide, depthFunc: THREE.AlwaysDepth,
+    stencilWrite: true, stencilFunc: THREE.EqualStencilFunc, stencilRef: 0,
+    uniforms: { uInk: U.uInk, uRes: { value: new THREE.Vector2(1, 1) }, uW: { value: 1 }, opacity: { value: 1 } } })
   const res = new THREE.Vector2()
   const at = new THREE.Vector3(0, 0.8, 0) // the figure's middle: how large it is drawn sets the line
   function lineFor(renderer, _s, camera) {
@@ -575,8 +579,7 @@ export function inkFigure(fig, opts = {}) {
     const perM = (camera.projectionMatrix.elements[5] * res.y) / 2 / d // the screen's own points for a metre
     const dpr = renderer.getPixelRatio()
     lineM.uniforms.uRes.value.copy(res)
-    lineM.uniforms.uW.value = clamp(0.42 + 0.0045 * (perM / dpr), 0.66, 1.4) * dpr
-    lineM.uniforms.uBack.value = clamp((1.5 * dpr) / perM, 0.0012, 0.026)
+    lineM.uniforms.uW.value = clamp(0.36 + 0.0036 * (perM / dpr), 0.56, 1.15) * dpr
     lineM.uniforms.opacity.value = lineM.opacity
     lineM.uniformsNeedUpdate = true
   }
@@ -584,7 +587,12 @@ export function inkFigure(fig, opts = {}) {
   const shadeM = [[0, 1], [0.022, 0.42]].map(([wide, part]) => new THREE.ShaderMaterial({ vertexShader: SHADE_VERT, fragmentShader: SHADE_FRAG, toneMapped: false, transparent: true, depthWrite: false, side: THREE.DoubleSide,
     stencilWrite: true, stencilFunc: THREE.EqualStencilFunc, stencilRef: 0, stencilZPass: THREE.IncrementStencilOp,
     uniforms: { uKey: U.uKey, uNoise: U.uNoise, uShadow: { value: hex(look.shadow) }, uWide: { value: wide }, uDark: { value: (opts.shadow ?? 0.26) * part }, opacity: { value: 1 } } }))
-  const washFor = (m) => () => {
+  const washFor = (m) => (renderer, _s, camera) => {
+    if (m.uniforms.uIn) {
+      renderer.getDrawingBufferSize(res)
+      const d = Math.max(0.05, -tmp.copy(at).applyMatrix4(camera.matrixWorldInverse).z), dpr = renderer.getPixelRatio()
+      U.uIn.value = clamp(0.3 + 0.0026 * ((camera.projectionMatrix.elements[5] * res.y) / 2 / d / dpr), 0.42, 0.9) * dpr
+    }
     m.uniforms.opacity.value = m.opacity
     m.uniformsNeedUpdate = true
   }
@@ -602,6 +610,7 @@ export function inkFigure(fig, opts = {}) {
     fill.frustumCulled = line.frustumCulled = false
     fill.onBeforeRender = washFor(m)
     line.onBeforeRender = lineFor
+    line.renderOrder = 1 // after every part of him
     parent.add(line, fill)
     meshes.push(fill, line)
     return { fill, line }
@@ -836,6 +845,7 @@ export function inkFigure(fig, opts = {}) {
         pos[i + 1] = N.y + b.y * z + t.y * y
         pos[i + 2] = N.z + b.z * z + t.z * y
         aux[e + 1] = q
+        aux[e + 2] = KIND.sheet + 0.4 * sstep(0.965, 1, w) // up to its edge
         aux[e + 3] = over >= 2 ? 2 : x
       }
     }
@@ -1022,6 +1032,7 @@ export function inkFigure(fig, opts = {}) {
     mesh.onBeforeRender = washFor(clothM)
     const line = new THREE.Mesh(S.geometry, lineM)
     line.onBeforeRender = lineFor
+    line.renderOrder = 1
     line.frustumCulled = false
     mesh.add(line)
     shadeM.forEach((sm, i) => {

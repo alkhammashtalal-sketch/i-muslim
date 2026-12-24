@@ -525,7 +525,7 @@ function floorTexture(rgb) {
 
 function newRenderer(canvas, stencil = false) {
   const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true, ...(stencil ? { stencil } : {}) })
-  r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2))
+  r.setPixelRatio(Math.min(window.devicePixelRatio || 1, stencil ? 3 : 2))
   r.outputColorSpace = THREE.SRGBColorSpace
   r.toneMapping = THREE.NeutralToneMapping
   r.shadowMap.enabled = true
