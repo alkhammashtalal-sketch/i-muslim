@@ -13,7 +13,8 @@ import { ymdKey } from './suhoor'
 export const EID_LATE_KEY = 'muslim.eid.late.v1'
 export const EID_LATE_MS = 60_000
 
-/** This evening's word, when tomorrow is an Eid announced to the person; null on any other day. */
+/** This evening's word, when tomorrow is an Eid announced to the person; null on any other day, and where its minute would pass
+ *  midnight: said on the Eid itself, «غدًا» would leave its reader fasting on it. */
 export function eidLateNow(eids: Eids, timeZone: string, now: Date): EidLate | null {
   const today = ymdIn(now, timeZone)
   const tomorrow = ymdKey(addDays(today, 1))
@@ -23,6 +24,7 @@ export function eidLateNow(eids: Eids, timeZone: string, now: Date): EidLate | n
     const kept = JSON.parse(deviceStorage.getItem(EID_LATE_KEY) ?? 'null') as EidLate | null
     if (kept?.day === day && typeof kept.at === 'number') return kept
     const late = { day, at: now.getTime() + EID_LATE_MS }
+    if (ymdKey(ymdIn(new Date(late.at), timeZone)) !== day) return null
     deviceStorage.setItem(EID_LATE_KEY, JSON.stringify(late))
     return late
   } catch {
