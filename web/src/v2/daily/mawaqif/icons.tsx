@@ -129,7 +129,7 @@ const PATHS: Record<string, ReactNode> = {
   stone: (
     <>
       <path d="M7 20V9a5 5 0 0 1 10 0v11" />
-      <path d="M5 20h14M12 9.5v4M10 11.5h4" />
+      <path d="M5 20h14" />
     </>
   ),
   rings: (
