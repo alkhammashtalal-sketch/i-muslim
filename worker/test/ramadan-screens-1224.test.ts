@@ -253,7 +253,11 @@ describe('one place for each thing', () => {
   })
   it('the alarm changes only through applySuhoor, and the Hijri offset only through saveHijriOffset, each from a tap', () => {
     const s = read('web/src/native/SuhoorSettings.tsx')
-    expect(s).toContain('applySuhoor({ ...prefs, ...patch }, lang)')
+    expect(s.match(/applySuhoor\(/g)).toHaveLength(1)
+    expect(s).toContain('.applySuhoor(at, lang)')
+    // a tap over one still being set is kept, never dropped
+    expect(s).toContain('const was = want.current ?? saved\n    want.current = { ...was, ...change(was) }')
+    expect(s).not.toMatch(/if \(busy\) return/)
     expect(s).not.toContain('saveSuhoorPrefs')
     const h = read('web/src/v2/daily/HijriAdjust.tsx')
     expect(h.match(/saveHijriOffset\(/g)).toHaveLength(1)

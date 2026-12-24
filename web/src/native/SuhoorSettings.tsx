@@ -5,7 +5,7 @@
 // Off until the person's own tap, which is the only moment a permission is asked (device.ts applySuhoor). In the app
 // only: the web has no alarm, so nothing of it shows there. What it says of its sound is what this phone does: an alarm
 // through the silent switch on iOS 26, a notification before it or with alarms refused, the alarm's volume on Android.
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { fill, gregorianText, num, timeOf } from '../v2/daily/format'
 import { RAMADAN_PARTS } from '../v2/daily/ramadan/parts/strings'
@@ -41,8 +41,12 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
   const st = suhoorText(lang)
   const rem = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
   const os = platform()
-  const prefs = useSuhoorPrefs()
-  const [busy, setBusy] = useState(false)
+  const saved = useSuhoorPrefs()
+  // The choice as the person last tapped it, shown at once while the phone is still being set by it; null: as saved.
+  const [tapped, setTapped] = useState<SuhoorPrefs | null>(null)
+  const want = useRef<SuhoorPrefs | null>(null)
+  const prefs = tapped ?? saved
+  const busy = tapped !== null
   const [msg, setMsg] = useState<string | null>(null)
   // On the iPhone: whether it rings as an alarm here (iOS 26, not refused). Asked of the system without a prompt.
   const [alarm, setAlarm] = useState<boolean | null>(os === 'ios' ? null : true)
@@ -60,22 +64,32 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
     }
   }, [os, prefs.on])
 
-  const apply = async (patch: Partial<SuhoorPrefs>) => {
-    if (busy) return
-    setBusy(true)
+  /** A tap while an earlier one is still being set is kept over it and set after it: no tap is lost. */
+  const apply = async (change: (p: SuhoorPrefs) => Partial<SuhoorPrefs>) => {
+    const running = want.current !== null
+    const was = want.current ?? saved
+    want.current = { ...was, ...change(was) }
+    setTapped(want.current)
+    if (running) return
     setMsg(null)
-    try {
-      const r = await (await import('./device')).applySuhoor({ ...prefs, ...patch }, lang)
-      if (r === 'no_place') setMsg(t.noPlace)
-      else if (r === 'denied') setMsg(t.denied)
-      else if (r === 'alarm_denied') setAlarm(false)
-      else if (r === 'error') setMsg(t.error)
-    } catch {
-      setMsg(t.error)
-    } finally {
-      suhoorChanged()
-      setBusy(false)
+    for (let at: SuhoorPrefs | null = null; want.current && want.current !== at; ) {
+      at = want.current
+      try {
+        const r = await (await import('./device')).applySuhoor(at, lang)
+        // nothing could be set: what was tapped over it goes with it
+        if (r === 'no_place' || r === 'error') want.current = at
+        if (r === 'no_place') setMsg(t.noPlace)
+        else if (r === 'denied') setMsg(t.denied)
+        else if (r === 'alarm_denied') setAlarm(false)
+        else if (r === 'error') setMsg(t.error)
+      } catch {
+        want.current = at
+        setMsg(t.error)
+      }
     }
+    want.current = null
+    suhoorChanged()
+    setTapped(null)
   }
 
   // «استمع» beside the calm tone (as the other sounds): the phone's own alarm sound has no file the app can play.
@@ -106,7 +120,7 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
             aria-describedby={hint ? `suhoor-${key}-hint` : undefined}
             aria-busy={busy}
             data-testid={`suhoor-${key}`}
-            onClick={() => void apply({ [key]: !prefs[key] })}
+            onClick={() => void apply((p) => ({ [key]: !p[key] }))}
           />
         </span>
       </div>
@@ -125,10 +139,10 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
             {st.name}
           </span>
           <span className="switch-wrap">
-            <button type="button" role="switch" className="switch" aria-checked={prefs.on} aria-labelledby="suhoor-on" aria-describedby="suhoor-hint" aria-busy={busy} data-testid="suhoor-switch" onClick={() => void apply({ on: !prefs.on })} />
+            <button type="button" role="switch" className="switch" aria-checked={prefs.on} aria-labelledby="suhoor-on" aria-describedby="suhoor-hint" aria-busy={busy} data-testid="suhoor-switch" onClick={() => void apply((p) => ({ on: !p.on }))} />
           </span>
         </div>
-        <div id="suhoor-hint" data-testid="suhoor-hint" data-as={os === 'android' ? 'android' : alarm === false ? 'notification' : 'alarm'}>
+        <div id="suhoor-hint" className="suhoor-hint" data-testid="suhoor-hint" data-as={os === 'android' ? 'android' : alarm === false ? 'notification' : 'alarm'}>
           {os === 'ios' && alarm !== false ? (
             <p className="v2-set-hint">{P.suhoorHint}</p>
           ) : (
@@ -153,7 +167,7 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
             </div>
             <div className="suhoor-min" role="group" aria-labelledby="suhoor-before">
               {SUHOOR_MINUTES.map((m) => (
-                <button key={m} type="button" className="dt-chip" aria-pressed={prefs.minutes === m} data-testid={`suhoor-min-${m}`} onClick={() => void apply({ minutes: m })}>
+                <button key={m} type="button" className="dt-chip" aria-pressed={prefs.minutes === m} data-testid={`suhoor-min-${m}`} onClick={() => void apply(() => ({ minutes: m }))}>
                   {minutesText(m, lang)}
                 </button>
               ))}
@@ -183,7 +197,7 @@ export function SuhoorControls({ lang, now }: { lang: Lang; now?: Date }) {
             <SoundRows
               labelledBy="suhoor-sound"
               value={prefs.sound}
-              onPick={(s) => void apply({ sound: s as SuhoorSound })}
+              onPick={(s) => void apply(() => ({ sound: s as SuhoorSound }))}
               preview={a.preview}
               stopPreview={a.stopPreview}
               rows={[

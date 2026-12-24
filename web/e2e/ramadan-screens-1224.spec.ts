@@ -135,7 +135,10 @@ test.describe('«عند الإفطار»', () => {
     expect(body).toContain('حسن')
     expect(body).toContain('أبو داود')
     expect(body).not.toContain('دعاء الإفطار')
-    await expect(iftar(page).locator('a[href*="65511"]').first()).toBeAttached()
+    // the whole hadith and its page are under «الحديث كاملًا», asked of the server by its number (the server is off here)
+    const asked = page.waitForRequest((r) => r.url().includes('65511'))
+    await iftar(page).getByTestId('mq-full').locator('summary').click()
+    await asked
     // the very words of the situation's own page
     await page.goto('/mawaqif/iftar?lang=ar')
     await expect(page.getByTestId('mq-words').first()).toHaveText(words)
@@ -204,6 +207,25 @@ test.describe('«منبّه السحور»', () => {
     await page.getByTestId('suhoor-monThu').click()
     await page.getByTestId('suhoor-sound-gentle').click()
     await expect.poll(() => stored(page, 'muslim.suhoor.v1')).toMatchObject({ on: true, minutes: 60, monThu: true, white: false, sound: 'gentle' })
+    // five taps at once, each before the phone is set by the one before it: none is lost, and each shows at once
+    await box.evaluate((b) => {
+      for (const id of ['suhoor-min-15', 'suhoor-white', 'suhoor-monThu', 'suhoor-monThu', 'suhoor-min-60']) b.querySelector<HTMLElement>(`[data-testid="${id}"]`)!.click()
+    })
+    await expect(page.getByTestId('suhoor-white')).toHaveAttribute('aria-checked', 'true')
+    await expect.poll(() => stored(page, 'muslim.suhoor.v1')).toMatchObject({ on: true, minutes: 60, monThu: true, white: true, sound: 'gentle' })
+    await page.getByTestId('suhoor-white').click()
+    await expect.poll(() => stored(page, 'muslim.suhoor.v1')).toMatchObject({ white: false })
+    // nothing pressed and no line of words touches its group's edge (CLAUDE.md §8)
+    const atEdge = await box.evaluate((b) =>
+      [...b.querySelectorAll<HTMLElement>('.v2-set-group')].flatMap((g) => {
+        const o = g.getBoundingClientRect()
+        return [...g.querySelectorAll<HTMLElement>('button, .row-label, .v2-set-hint')].filter((e) => e.offsetParent !== null).flatMap((e) => {
+          const r = e.getBoundingClientRect()
+          return Math.min(r.left - o.left, o.right - r.right) < 8 ? [`${e.dataset.testid ?? e.className} ${(e.textContent ?? '').slice(0, 20)}`] : []
+        })
+      }),
+    )
+    expect(atEdge).toEqual([])
     expect(await framesInside(box)).toEqual([])
     expect(await tightControls(box)).toEqual([])
     await page.keyboard.press('Escape')
@@ -298,8 +320,9 @@ test('the Hijri date in the settings: the calendar’s own sheet and store, and 
   await expect.poll(() => stored(page, 'muslim.hijri.offset.v1')).toBe(1)
   await expect(today).toContainText('١٤ رمضان ١٤٤٨')
   await page.goto('/today/calendar?lang=ar')
-  await expect(page.getByText(TODAY.ar.offsetTitle).first()).toBeVisible()
   await expect(page.locator('main')).toContainText('١٤ رمضان')
+  await page.getByRole('button', { name: TODAY.ar.adjustDate }).click()
+  await expect(page.getByText(TODAY.ar.offsetTitle).first()).toBeVisible()
 })
 
 for (const lang of LANGS)

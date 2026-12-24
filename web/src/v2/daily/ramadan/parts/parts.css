@@ -61,6 +61,13 @@
 .rp-btns {
   margin-top: 8px;
 }
+.rp-open {
+  margin-top: 12px;
+}
+/* the row under «عند الإفطار»: the page's own gap alone, as between its cards */
+.rp-iftar ~ .dt-mawaqif {
+  margin-top: 0;
+}
 .rp-done {
   min-height: 44px;
   margin-top: 8px;
@@ -71,6 +78,13 @@
 }
 .rp-sheet > p {
   margin: 0;
+}
+/* the three counts share the whole line */
+.rp-sheet .segmented {
+  display: flex;
+}
+.rp-sheet .segmented button {
+  flex: 1;
 }
 .rp-pick {
   display: grid;

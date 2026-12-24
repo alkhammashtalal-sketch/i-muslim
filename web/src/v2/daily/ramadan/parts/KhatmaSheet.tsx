@@ -6,7 +6,7 @@
 // goal is silent, so one reading is never called twice a night.
 import { useMemo, useState } from 'react'
 import { useI18n } from '../../../../i18n'
-import { saveGoals, type Goal } from '../../../../daily/goals'
+import { GOALS_EVENT, saveGoals, type Goal } from '../../../../daily/goals'
 import { reminderOf } from '../../../../daily/goal-reminders'
 import type { PrayerOptions } from '../../../../daily/prayer'
 import { ALARM_TEXT } from '../../../../native/alarm-strings'
@@ -49,6 +49,7 @@ export function KhatmaSheet({ span, state, goals, today, place, opts, onDone }: 
     const rings = native && remind && !wardRings
     const next = withKhatmaGoal(goals, span, P.khatmaTitle, today, at)
     saveGoals(rings ? next : quietKhatmaGoal(next, span.year))
+    window.dispatchEvent(new Event(GOALS_EVENT)) // the page behind the sheet draws the plan
     // The permission is asked from this tap only, and only for a reminder turned on; the plan stands either way.
     if (native) {
       const d = await import('../../../../native/device').catch(() => null)

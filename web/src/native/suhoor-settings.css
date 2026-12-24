@@ -8,5 +8,11 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  padding: 0 0 10px;
+  /* the inset of the group's own rows and lines (answer.css .v2-set-group), so no choice touches its edge */
+  padding: 10px 14px 12px;
+}
+/* its hint, read by the switch as one block: the same inset as the group's other lines */
+.suhoor-hint > .v2-set-hint {
+  margin: 0 14px;
+  padding: 8px 0 10px;
 }

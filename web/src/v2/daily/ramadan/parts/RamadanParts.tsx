@@ -166,6 +166,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
   const done = () => {
     setWard({ done: ward.done + 1 })
     saveGoals(loadGoals().map((g) => (g.id === khatmaGoalId(span.year) ? setDone(g, today, true) : g)))
+    window.dispatchEvent(new Event(GOALS_EVENT))
     reviewMoment('ward')
     if (isNative()) void import('../../../../native/device').then((d) => d.rescheduleAlerts(lang)).catch(() => undefined)
   }
@@ -175,7 +176,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
       {state.kind === 'none' ? (
         <>
           <p className="dt-body">{P.khatmaIntro}</p>
-          <button type="button" className="dt-btn dt-btn-primary" onClick={() => setSheet(true)} data-testid="khatma-open">
+          <button type="button" className="dt-btn dt-btn-primary rp-open" onClick={() => setSheet(true)} data-testid="khatma-open">
             {P.start}
           </button>
         </>
