@@ -52,6 +52,8 @@ const phone = vi.hoisted(() => {
     /** The page cannot reach the server (its fetch fails; the native sides' own reads still do). */
     pageOffline: false,
     hijriReads: 0,
+    /** What the app's offline layer kept on this phone (its files). */
+    files: new Map<string, string>(),
     /** The words of every notification the page asked for, by its id and its time (the year's scenarios read them). */
     words: new Map<string, string>(),
     ua: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X)',
@@ -61,9 +63,27 @@ const phone = vi.hoisted(() => {
   Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { get userAgent() { return state.ua }, language: 'ar' } })
   g.fetch = (async (url: unknown) => {
     if (String(url).includes('/api/config/hijri')) {
-      if (state.pageOffline) throw new Error('offline')
-      state.hijriReads++
-      return { ok: true, status: 200, json: async () => ({ offset: state.serverGlobal, ...(state.serverOccasions ? { occasions: state.serverOccasions } : {}) }) }
+      // as the app: boot.ts sends every GET of the API through the offline layer (native/offline.ts), the real one here,
+      // which answers with what it kept when there is no network (it was a fetch that throws, and an open with no
+      // network passed for a fresh read of the server's date: review-fasting-moon-1224)
+      const { createOffline } = await import('../../web/src/native/offline')
+      const layer = createOffline({
+        kv: { get: async (f) => state.files.get(f) ?? null, put: async (f, d) => void state.files.set(f, d), remove: async (f) => void state.files.delete(f), list: async () => [] },
+        net: async () => {
+          if (state.pageOffline) throw new TypeError('Load failed')
+          state.hijriReads++
+          return new Response(JSON.stringify({ offset: state.serverGlobal, ...(state.serverOccasions ? { occasions: state.serverOccasions } : {}) }), { status: 200, headers: { 'content-type': 'application/json' } })
+        },
+        bundle: async () => null,
+        appFile: async (rel) => (rel === 'config/hijri.json' ? '{"offset":0}' : null),
+        apiBase: 'https://fakeclock.invalid',
+        meaningLangs: [],
+      })
+      const r = await layer.answer(String(url))
+      if (!r) throw new Error('not the layer’s')
+      // what the network gave is kept a turn later
+      await new Promise<void>((done) => queueMicrotask(done))
+      return r
     }
     throw new Error('no network in this run')
   }) as typeof fetch
@@ -839,6 +859,7 @@ class World {
   }
   async start() {
     S.store.clear()
+    S.files.clear()
     S.listeners.clear()
     S.serverGlobal = 0
     S.serverOccasions = BUNDLED_OCCASIONS
