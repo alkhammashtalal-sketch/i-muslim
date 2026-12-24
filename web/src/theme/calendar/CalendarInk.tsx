@@ -122,7 +122,7 @@ export function Drawn({ p }: { p: CalendarPage }) {
             </span>
           ))}
         </div>
-        <div className="cl-grid" data-testid="cl-grid" data-days={month.length}>
+        <div className="cl-grid" data-testid="cl-grid" data-days={month.length} data-rows={Math.ceil((month[0].weekday + month.length) / 7)}>
           {Array.from({ length: month[0].weekday }, (_, i) => (
             <span key={`b${i}`} aria-hidden="true" />
           ))}

@@ -978,3 +978,30 @@ test('23. item 8: the morning’s wording of 3008 says on the reading screen its
   await open(page, reading('3008', 'evening'), { style: 'ink' })
   await expect(page.getByTestId('focus-composed')).toHaveCount(0)
 })
+
+test('24. item 10: as the calendar opens its three buttons are whole on the screen with their names, in months of five rows and of six', async ({ page }) => {
+  const bad: string[] = []
+  const seen = new Set<string>()
+  for (const lang of ['ar', 'en', 'ur'])
+    for (const [w, h, safe] of [[390, 844, 47], [402, 874, 59], [430, 932, 59], [440, 956, 62]]) {
+      await open(page, SCREENS.find((x) => x.key === 'calendar')!, { style: 'ink', lang, w, h, safe })
+      for (let k = 0; k < 9; k++) {
+        const r = await page.evaluate(() => {
+          // the floating bar where the page has one (a page of «اليوم» has none), else the foot of the phone's safe area
+          const floor = document.querySelector('.v2-nav')?.getBoundingClientRect().top ?? innerHeight - 34
+          const bottoms = [...document.querySelectorAll('.cl-act-t, .cl-act-v')].map((e) => {
+            const g = document.createRange()
+            g.selectNodeContents(e)
+            return g.getBoundingClientRect().bottom
+          })
+          return { rows: document.querySelector<HTMLElement>('.cl-grid')!.dataset.rows!, over: Math.max(...bottoms) - floor }
+        })
+        seen.add(r.rows)
+        if (r.over > 0) bad.push(`${lang} ${w}: ${r.rows} rows, ${r.over.toFixed(0)} under it`)
+        await page.getByTestId('cl-next').click()
+        await page.waitForTimeout(120)
+      }
+    }
+  expect([...seen].sort()).toEqual(expect.arrayContaining(['5', '6']))
+  expect(bad).toEqual([])
+})
