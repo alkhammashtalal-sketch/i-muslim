@@ -487,6 +487,31 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
   })
 })
 
+describe('an Eid’s page and a season’s in the premium design (OccasionPremium.tsx)', () => {
+  const src = (f: string) => fs.readFileSync(path.join(ROOT, 'web/src', f), 'utf8')
+  it('its chunk only in a build with it, read lazily; the words are the page’s own component, one card for each hadith', () => {
+    const page = src('v2/daily/reminders/OccasionPage.tsx')
+    expect(page).toContain("const Premium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/OccasionPremium')) : null")
+    expect(page).toContain("if (import.meta.env.VITE_POLISH_TIMES === 'on' && Premium)")
+    const own = src('v2/polish/times/OccasionPremium.tsx')
+    expect(own).toMatch(/<section key=\{x\.id\} className="tp-card op-card">\s*<OneHadith o=\{o\} id=\{x\.id\} title=\{title\} \/>\s*<\/section>/)
+    // the Ramadan premium page's own frame, ground and buttons, and no picture or style sheet of its own
+    expect(own.match(/^import [^\n]*from '([^']+)'/gm)!.filter((l) => /\.(webp|png|jpg|svg)'/.test(l))).toEqual([])
+    expect([...own.matchAll(/^import '([^']+)'/gm)].map((m) => m[1])).toEqual(['./times-premium.css'])
+  })
+  it('no box in the card: the text’s own frame, ground and padding taken off; nothing cut', () => {
+    const css = src('v2/polish/times/times-premium.css')
+    expect(css).toMatch(/\.op-card \.tool-text \{\s*padding: 0;\s*border: 0;\s*border-radius: 0;\s*background: none;\s*\}/)
+    expect(css.slice(css.indexOf('.op {'))).not.toMatch(/line-clamp|max-height|text-overflow/)
+  })
+  it('the two stars: an Eid’s page alone, in a build with the ornaments, while that Eid is shown; no gold falls there', () => {
+    expect(src('v2/polish/times/OccasionPremium.tsx')).toContain("import.meta.env.VITE_OCC_LANTERNS === 'on' && eid && Stars && (")
+    const stars = src('v2/occasions-art/PremiumStars.tsx')
+    expect(stars).toContain('art?.set === eid')
+    expect(stars).toContain('gold={false}')
+  })
+})
+
 describe('which page «رمضان» is (ramadan-page.ts)', () => {
   it('the ornate style keeps the premium page; every other case the mihrab; one function, read by the page alone', async () => {
     const { ramadanPageOf } = await import('../../web/src/v2/occasions-art/ramadan-page')

@@ -576,3 +576,31 @@ test('the motion: transform and opacity only, over within twenty seconds', async
     for (const p of x.props) expect(['offset', 'computedOffset', 'easing', 'composite', 'transform', 'opacity']).toContain(p)
   }
 })
+
+test('an Eid’s page in the premium build: each hadith whole in one card with no box in it, its two stars at the title’s sides, clear of every text', async ({ page }) => {
+  test.setTimeout(180_000)
+  // (the server's texts are not in the repository: a stand-in that says what it is, long enough to fill a card)
+  const text = Array.from({ length: 14 }, (_, i) => `نص للقياس وحده، السطر ${i + 1} من أربعة عشر.`).join(' ')
+  for (const [size, lang] of [[PHONES[2], 'ar'], [PHONES[1], 'ar'], [PHONES[2], 'en']] as const) {
+    await phone(page, size)
+    await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text, grade: 'صحيح', attribution: 'سطر التخريج', tier: 'sahih', version: null } }))
+    await open(page, 'fitr', `/today/reminder/eidFitr?lang=${lang}`)
+    await page.waitForSelector('[data-testid=occasion-page]')
+    test.skip(!(await page.locator('[data-testid=occasion-premium]').count()), 'a build without the premium times')
+    const cards = page.locator('.op-card')
+    await expect(cards).toHaveCount(2)
+    await expect(cards.first().locator('.tool-text p')).toHaveText(text)
+    const r = await page.evaluate(() => {
+      const box = (e: Element) => getComputedStyle(e)
+      return {
+        framed: [...document.querySelectorAll('.op-card .tool-text, .op-card .cd-make, .op-card .tool-badge')].filter((e) => parseFloat(box(e).borderTopWidth) > 0 || box(e).backgroundImage !== 'none' || !/rgba\(0, 0, 0, 0\)|transparent/.test(box(e).backgroundColor)).map((e) => e.className),
+        cut: [...document.querySelectorAll<HTMLElement>('.op-card, .op-card *')].filter((e) => e.scrollWidth > e.clientWidth + 1 && e.clientWidth > 0 && getComputedStyle(e).overflowX !== 'visible').map((e) => e.className),
+        wide: document.documentElement.scrollWidth > innerWidth,
+      }
+    })
+    expect(r, `${size} ${lang}`).toEqual({ framed: [], cut: [], wide: false })
+    if (!(await page.locator('.ph [data-testid=occ-hangings]').count())) continue
+    await expect(page.locator('.ph .oa-hang')).toHaveCount(2)
+    expect(await room(page, '.ph'), `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
+  }
+})
