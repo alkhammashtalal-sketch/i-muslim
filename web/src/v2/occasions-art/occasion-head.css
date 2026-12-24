@@ -1,26 +1,42 @@
-/* The home's two lines under an occasion's band (boards home-ramadan-*, home-fitr, home-adha). Sizes by the hero's own
- * scale (--s, MihrabHome.tsx), as high as the boards set them, so the count stands over the app's bar on a phone. */
+/* The home's lines under an occasion's band (boards home-ramadan-*, home-fitr, home-adha). Sizes by the hero's own scale
+ * (--s, MihrabHome.tsx). The air between them is what the screen leaves above the app's bar, shared by their ink (occ-air.ts
+ * writes --oa-*; --occ-gap until then, home-occasion.ts occGap), so the next prayer's line is seen on a phone without a
+ * scroll. */
 .oh-big {
-  margin: 2px 20px 0;
+  margin: var(--oa-big, var(--occ-gap, 4px)) 20px 0;
   text-align: center;
   font-family: var(--mh-amiri);
   font-weight: 700;
-  font-size: calc(38px * var(--s, 1));
-  line-height: 1.28;
+  font-size: calc(36px * var(--s, 1) * var(--oa-k, 1));
+  line-height: 1.1;
   color: #13306b;
 }
+/* the mark over «الله» in the box: as high as the greeting's ink, 1.5 of its size */
 .oh-big.is-greeting {
-  margin-top: 5px;
-  font-size: calc(35px * var(--s, 1));
-  line-height: 1.6;
+  padding-top: 0.25em;
+  font-size: calc(33px * var(--s, 1) * var(--oa-k, 1));
+  line-height: 1.25;
+}
+/* with its meaning under it, a line more in the same room */
+.oh-big.has-meaning {
+  font-size: calc(26px * var(--s, 1) * var(--oa-k, 1));
+}
+.oh-meaning {
+  margin: var(--oa-meaning, var(--occ-gap, 4px)) 24px 0;
+  text-align: center;
+  font: 600 0.8125rem/1.23 var(--mh-plex);
+  color: #8a5a1c;
 }
 .oh-next {
   display: block;
-  margin: 2px 24px 6px;
+  margin: var(--oa-next, var(--occ-gap, 4px)) 24px 8px;
   text-align: center;
-  font: 400 0.875rem/1.6 var(--mh-plex);
+  font: 400 0.84375rem/1.26 var(--mh-plex);
   color: #5b4630;
   text-decoration: none;
+}
+.oh-meaning + .oh-next {
+  font-size: 0.8125rem;
 }
 .oh-next:focus-visible {
   outline: 2px solid #f0d58f;

@@ -22,6 +22,22 @@ export const EID_GREETING = 'تقبل الله منا ومنك'
 
 export type HomeOccasion = { title: string; big: string; greeting: boolean }
 
+const can = (prop: string, value: string) => typeof CSS !== 'undefined' && !!CSS.supports?.(prop, value)
+/** The air between the lines under the belt while an occasion is shown (the medallion, its label, the band, the count or
+ *  the greeting, its meaning, the next prayer's line), before occ-air.ts has measured their ink: the room the screen leaves
+ *  above the app's bar shared among them, 2 to 9 px each, so the next prayer's line stands over the bar and nothing of the
+ *  mihrab moves. The numbers: the hero (600) and the belt (22), the medallion's part under it (23) and the large line (its
+ *  size by its height), all by --s; then the label (16), the band (occBand) and the next prayer's line (17), and the meaning
+ *  (16) where there is one. */
+export function occGap(o: HomeOccasion, lang: string): string {
+  if (!can('top', 'clamp(1px, 2px, 3px)')) return '3px'
+  const [px, units, n] = o.greeting && lang !== 'ar' ? [91, 684, 6] : [79, o.greeting ? 695 : 685, 5]
+  return `clamp(2px, calc((${can('height', '100dvh') ? '100dvh' : '100vh'} - env(safe-area-inset-bottom, 0px) - var(--v2-nav-h, 60px) - 22px - var(--mh-extra, 0px) - ${px}px - ${units}px * var(--s, 1)) / ${n}), 9px)`
+}
+
+/** The band's height while an occasion is shown (TitleBand.tsx `tight`): lower where the greeting's meaning stands under it. */
+export const occBand = (o: HomeOccasion, lang: string) => (o.greeting && lang !== 'ar' ? 42 : 46)
+
 /** What the home's band and its large line say, or null: no occasion, or Ramadan with no city chosen (no count). */
 export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Place | null, prefs: PrayerPrefs, now: Date): HomeOccasion | null {
   const offset = useOccasionOffset()

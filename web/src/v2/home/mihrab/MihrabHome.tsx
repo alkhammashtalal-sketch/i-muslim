@@ -51,7 +51,8 @@ import type { InkAxes } from '../../ink-centre'
 import { hijriParts } from '../../../daily/hijri'
 import { useOccasionArt } from '../../occasions-art/look'
 import { edgeAt } from '../../occasions-art/model'
-import { useHomeOccasion, type HomeOccasion } from '../../occasions-art/home-occasion'
+import { occBand, occGap, useHomeOccasion, type HomeOccasion } from '../../occasions-art/home-occasion'
+import { useOccasion } from '../../../occasions/occasion-store'
 import GEO from './geometry.gen.json'
 import './mihrab.css'
 
@@ -85,7 +86,7 @@ function useChunks(skins: Record<string, string>) {
 const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(whenOnline(() => import('../../occasions-art/Hangings'))) : null
 // the count or the greeting and the next prayer's line, their room kept while they load
 const OccasionHead = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(whenOnline(() => import('../../occasions-art/OccasionHead'))) : null
-const headRoom = <div style={{ height: 'calc(49px * var(--s, 1) + 32px)' }} />
+const headRoom = <div style={{ height: 'calc(40px * var(--s, 1) + 25px + 2 * var(--occ-gap, 4px))' }} />
 
 const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
 
@@ -202,21 +203,16 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after }: { lang: str
   const state = useMemo(() => (place && line.today ? prayerState(place, now, line.prefs, line.today) : null), [place, now, line.prefs, line.today])
   // an occasion's name or its countdown in the band (occasions-art/home-occasion.tsx); the next prayer stays under it
   const title = import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occ.title : cardName('nextPrayer', lang as never)
-  // as high as the boards set it: the count and the next prayer's line over the app's bar
-  const st = import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? { marginTop: 1 } : undefined
+  // under the belt while an occasion is shown, the air the screen leaves above the app's bar (occ-air.ts; until it has
+  // measured, home-occasion.ts occGap)
+  const st = import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? { marginTop: 'var(--oa-band, var(--occ-gap))' } : undefined
   if (!place || !state || !times)
     return (
-      <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
+      <section className="mh-sec mh-next" aria-labelledby="mh-next-h" data-testid="mihrab-next">
         <TitleBand title={title} id="mh-next-h" />
-        {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ && (
-          <Suspense fallback={headRoom}>
-            <OccasionHead o={occ} lang={lang as never} onOpen={onCity} />
-          </Suspense>
-        )}
         <button type="button" className="mh-btn mh-setcity" onClick={onCity} data-testid="mihrab-set-city">
           <Fit className="mh-btn-t">{tt.setCity}</Fit>
         </button>
-        {after}
       </section>
     )
   const next = state.next.name as PrayerKey
@@ -224,7 +220,7 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after }: { lang: str
   const sunan = sunanLine(next, lang as never, false)
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
-      <TitleBand title={title} id="mh-next-h" />
+      <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : 0} />
       {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ ? (
         <Suspense fallback={headRoom}>
           <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when }} onOpen={() => openToday('/today/times')} />
@@ -674,15 +670,22 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     </div>
   )
 
-  const occEl = occ ? (
+  // «عيد الفطر اليوم» is the calendar's, computed: said only once the server has announced that Eid for today (engine.ts
+  // eidNow); until then the pill is silent that day (a person may be fasting it)
+  const eids = import.meta.env.VITE_OCC_LANTERNS === 'on' ? [useOccasion('eidFitr'), useOccasion('eidAdha')] : null // eslint-disable-line react-hooks/rules-of-hooks
+  const computedEid = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!eids && !!occ && occ.days <= 0 && ((occ.occasion.key === 'eid_fitr' && !eids[0]) || (occ.occasion.key === 'eid_adha' && !eids[1]))
+  const occEl = occ && !(import.meta.env.VITE_OCC_LANTERNS === 'on' && computedEid) ? (
     <a className="mh-occ" href={hadithPath(occ.occasion.hadithId)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(occ.occasion.hadithId)))} data-testid="mihrab-occasion">
       <span ref={occRef} className="mh-fit">
         ✦ {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
       </span>
     </a>
   ) : null
+  // an occasion's lines under the belt (occNow) stand close, so the next prayer's is above the app's bar: the mihrab and
+  // the belt with its medallion stay where they are
+  const occTight = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow && S.next === 'next-glyphs' && S.band === 'band-kaaba'
   const qLabel = (
-    <p className={`mh-qlabel is-${kaaba?.state ?? 'off'}`} data-testid="mihrab-kaaba-label" aria-hidden="true">
+    <p className={`mh-qlabel is-${kaaba?.state ?? 'off'}`} style={import.meta.env.VITE_OCC_LANTERNS === 'on' && occTight ? { minHeight: 0, lineHeight: '16px' } : undefined} data-testid="mihrab-kaaba-label" aria-hidden="true">
       {kaaba?.text}
     </p>
   )
@@ -744,7 +747,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
             <KaabaMedal place={place} lang={lang} onLabel={setKaaba} />
           </div>
         </div>
-        <div className="mh-body-top">
+        <div className="mh-body-top" style={import.meta.env.VITE_OCC_LANTERNS === 'on' && occTight ? { paddingTop: 'calc(23px * var(--s, 1) + var(--oa-label, var(--occ-gap)))' } : undefined}>
           {qLabel}
           {(heroPart?.kind === 'hero' && heroPart.occasion) || (occNow && S.next === 'next-glyphs') ? null : occEl}
         </div>
@@ -766,7 +769,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const Sec = preview ? PreviewSec : PassSec
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}) } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
       {home && !preview && <StatusGround />}
       {home && (

@@ -6,21 +6,41 @@ import { useId, useLayoutEffect, useRef, useState } from 'react'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
 import { FIT_MIN, laidOut, watchFit } from './fit'
+import { useInk } from '../../use-ink'
 
 /** The cartouche's padding beside the title (the board's «يومك» cartouche is 150 wide for a 45 px title: 105 of ends
  *  and padding). The band runs 28 px in from each side of the page, as on the board's 430. */
 const PAD = 106
 const MIN_W = 150
 const MAX_W = 340
+/** An occasion's band (occasions-art/home-occasion.ts occBand): its cartouche's padding, and the least its title is drawn
+ *  at, 15 px, so a countdown's long title keeps one line and the next prayer's line its place over the app's bar. */
+const LOW_PAD = 56
+const LOW_MIN = 0.72
+/** The height of a title's letters at the board's 21 px. */
+function inkHeight(el: HTMLElement): number {
+  const g = document.createElement('canvas').getContext('2d')
+  if (!g) return 0
+  const cs = getComputedStyle(el)
+  g.font = `${cs.fontWeight} 21px ${cs.fontFamily}`
+  const m = g.measureText(el.textContent ?? '')
+  return m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
+}
+/** The lower band's title in the middle of its cartouche by its ink, whatever its script (CLAUDE.md §8; ink-nudge.ts). */
+const LOW_INK = { '.mh-band-h': 'y' } as const
 
 export function cartoucheWidth(titleW: number) {
   return Math.max(MIN_W, Math.min(MAX_W, Math.ceil(titleW + PAD)))
 }
 
-export function TitleBand({ title, id, testId }: { title: string; id?: string; testId?: string }) {
+export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?: string; testId?: string; tight?: number }) {
   const uid = useId().replace(/:/g, '')
   const h = useRef<HTMLHeadingElement>(null)
-  const [geo, setGeo] = useState({ cw: MIN_W, hh: 50, fit: 1, wrap: false, W: 430 })
+  // an occasion's band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges
+  const low = import.meta.env.VITE_OCC_LANTERNS === 'on' && tight > 0
+  const ink = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useInk(false, LOW_INK) : undefined // eslint-disable-line react-hooks/rules-of-hooks
+  const H0 = low ? tight : 50
+  const [geo, setGeo] = useState({ cw: MIN_W, hh: H0, fit: 1, wrap: false, W: 430 })
   useLayoutEffect(() => {
     const el = h.current
     if (!el) return
@@ -31,32 +51,33 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
       if (!span || !laidOut(span)) return
       span.style.removeProperty('font-size')
       span.style.whiteSpace = 'nowrap'
-      const natural = span.scrollWidth
-      const room = Math.min(MAX_W, W - 90) - PAD
-      let fit = 1
+      const natural = low ? (span.scrollWidth * 21) / (parseFloat(getComputedStyle(span).fontSize) || 21) : span.scrollWidth
+      const room = low ? W - 72 - LOW_PAD : Math.min(MAX_W, W - 90) - PAD
+      const most = low ? Math.min(1, Math.floor(((H0 - 18) / (inkHeight(span) || 1)) * 1000) / 1000) : 1
+      let fit = most
       let wrap = false
-      if (natural > room) {
-        fit = Math.max(FIT_MIN, Math.floor((room / natural) * 1000) / 1000)
+      if (natural * most > room) {
+        fit = Math.max(low ? LOW_MIN : FIT_MIN, Math.floor((room / natural) * 1000) / 1000)
         wrap = natural * fit > room + 0.5
       }
       span.style.whiteSpace = ''
-      const cw = cartoucheWidth(Math.min(room, natural * fit))
+      const cw = low ? Math.max(MIN_W, Math.ceil(Math.min(room, natural * fit) + LOW_PAD)) : cartoucheWidth(Math.min(room, natural * fit))
       // a wrapped title: the band grows with its lines
-      let hh = 50
+      let hh = H0
       if (wrap) {
         span.style.fontSize = `${21 * fit}px`
         span.style.whiteSpace = 'normal'
-        hh = Math.max(50, Math.ceil(span.getBoundingClientRect().height + 20))
+        hh = Math.max(H0, Math.ceil(span.getBoundingClientRect().height + 20))
       }
       setGeo((g) => (g.cw === cw && g.hh === hh && g.fit === fit && g.wrap === wrap && g.W === W ? g : { cw, hh, fit, wrap, W }))
     }
     return watchFit(el, measure)
-  }, [title])
+  }, [title, low, H0])
   const { cw, hh, W } = geo
   const x0 = W / 2 - cw / 2
   const ch = hh - 14
   return (
-    <div className="mh-band-title" style={{ height: hh }} data-testid={testId}>
+    <div ref={low ? ink : undefined} className="mh-band-title" style={{ height: hh }} data-testid={testId}>
       <svg className="mh-band-svg" width={W} height={hh + 4} viewBox={`0 -2 ${W} ${hh + 4}`} aria-hidden="true">
         <defs>
           <LapisPattern id={`${uid}l`} w={W} h={hh} />
