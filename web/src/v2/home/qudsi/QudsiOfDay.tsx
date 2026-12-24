@@ -42,6 +42,8 @@ import { Badge, CardBody, CardButton, FoldButton, GoldBand, OpenMark, Pill, Shar
 import { countLine } from '../wcard/wcard-model'
 import { HOME_CARDS } from '../yourday/strings'
 import { getQudsiNumber, getQudsiToday, qudsiShareText, type QudsiDay, type QudsiItem } from './api'
+import { ShareAsCard } from '../../cards/ShareAsCard'
+import { qudsiShareable } from '../../cards/shareable'
 import { QudsiShareSheet } from './QudsiShare'
 import { QUDSI } from './strings-qudsi'
 import './qudsi.css'
@@ -187,8 +189,18 @@ export function QudsiOfDay({ n, why = false }: { n?: number; why?: boolean } = {
           {copied ? t.copied : ''}
         </span>
       </div>
+      <QudsiCards item={item} he={he} title={count} />
     </article>
   )
+}
+
+/** «شارك كبطاقة» (all-pages-1224 §3): the hadith in every design of the builder; «شارك» beside it keeps its own image. Not
+ *  shown where the grade is not shared, or the entry has no takhrij in words, so no source to write on a card
+ *  (cards/shareable.ts). */
+function QudsiCards({ item, he, title, className }: { item: QudsiItem; he: QudsiDay['he']; title: string; className?: string }) {
+  const { lang } = useI18n()
+  if (!qudsiShareable(item, he)) return null
+  return <ShareAsCard className={className} testId="qudsi-cards" make={async () => (await import('../../cards/decks')).qudsiDeck(item, he, lang, { title: QUDSI[lang].title, kicker: title })} />
 }
 
 type Tr = NonNullable<NonNullable<QudsiDay['he']>['tr']>
@@ -337,6 +349,7 @@ function QudsiW({ day, item, tr, mode, m2 }: { day: QudsiDay; item: QudsiItem; t
           </Pill>
           <FoldButton label={fmt(H.fold, { name: s.title })} />
         </span>
+        <QudsiCards item={item} he={he} title={count} className="wc-pill" />
       </span>
       {sharing && (
         <QudsiShareSheet
