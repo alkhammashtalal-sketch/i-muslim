@@ -56,6 +56,14 @@ export default defineConfig(({ mode }) => {
     },
   }
 
+  // src/v2/in-style.tsx (a screen in the reader's style, «حبر» or «مزخرف») does nothing by being read: said to the bundler,
+  // so a build without VITE_THEME_INK, where no screen uses it, keeps no edge from a screen's file to the file it stands in
+  // (the month asked for the adhkar's 115 KB when it opened).
+  const inStylePure: Plugin = {
+    name: 'muslim-in-style-pure',
+    transform: { filter: { id: /[\\/]src[\\/]v2[\\/]in-style\.tsx$/ }, handler: () => ({ moduleSideEffects: false }) },
+  }
+
   // The native build's entry (add-on 0072-add25): src/main-native.tsx loads the device's storage, then main.tsx.
   const nativeEntry: Plugin = {
     name: 'muslim-native-entry',
@@ -217,6 +225,7 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [
       outDirOf,
+      inStylePure,
       // the premium switches' own strings only in a build with the switch on (flag-packs.ts)
       flagPacks({ ...process.env, ...env }),
       react(),

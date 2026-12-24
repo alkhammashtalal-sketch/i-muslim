@@ -414,6 +414,8 @@ describe('6. the frames, and the one way in', () => {
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)
     // the reading mode's other drawing is folded out of a build without the switch
     expect(read('web/src/v2/daily/adhkar/focus/AdhkarFocus.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && draw) {")
+    // and the file that chooses does nothing by being read, so a build without the switch is the one before it, byte for byte
+    expect(read('web/vite.config.ts')).toMatch(/in-style\\\.tsx\$\/ \}, handler: \(\) => \(\{ moduleSideEffects: false \}\)/)
     // «مزخرف»: nothing round the ornate drawing
     expect(read('web/src/v2/in-style.tsx')).toMatch(/: ornate\n\}/)
   })
