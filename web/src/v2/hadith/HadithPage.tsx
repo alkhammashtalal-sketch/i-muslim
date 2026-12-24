@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { incompleteHadith } from '../../../../shared/incomplete-hadiths'
 import { Sheet } from '../../components/Sheet'
 import { IconChevronBack } from '../../components/Icons'
 import { useI18n } from '../../i18n'
@@ -119,6 +120,8 @@ export function HadithPage({ id }: { id: string }) {
   const { lang, content, t } = useI18n()
   const s = HADITH[lang]
   const num = numFmt(lang)
+  // the source has this text incomplete (shared/incomplete-hadiths.json): not shared, and its explanation always whole
+  const incomplete = incompleteHadith(id)
   const m2 = useMethod2(content)
   const riyad = useRiyadMeanings()
   const bulugh = useBulughMeanings()
@@ -222,7 +225,7 @@ export function HadithPage({ id }: { id: string }) {
         <IconChevronBack />
       </button>
       <h1 className="hd-title">{s.title}</h1>
-      {pair && (
+      {pair && !incomplete && (
         <button type="button" className="v2-icon-btn" onClick={() => void share(pair.ar)} aria-label={s.share}>
           <IconShare />
         </button>
@@ -272,8 +275,8 @@ export function HadithPage({ id }: { id: string }) {
   const quizHints = !weak && quizRow ? quizRow.hints : []
   const quiz = quizHints.length ? (quizRes?.key === key ? quizRes.questions : null) : []
   const quizOn = !!quiz && quiz.length > 0
-  const exCut = quizOn ? folded && !more : long && !more
-  const exFold = quizOn ? !!ex.explanation && folded && (exOverflows || more) : long
+  const exCut = !incomplete && (quizOn ? folded && !more : long && !more)
+  const exFold = !incomplete && (quizOn ? !!ex.explanation && folded && (exOverflows || more) : long)
   const u = UNDERSTAND[lang]
   // «معناه» under the Arabic, where the page shows HadeethEnc's Arabic explanation and benefits (decisions-1.3 #82); a
   // language row with its own explanation shows that instead, and nothing of ours. HadeethEnc named once, at the end.
@@ -381,7 +384,7 @@ export function HadithPage({ id }: { id: string }) {
           {/* «اصنع كروت» (add-on 0072-add104 §2): the hadith, «المعنى الإجمالي» and «من فوائد الحديث» as HadeethEnc
               stores them, in the content language's row the page shows. None for a weak hadith (rule 10). The day's
               hadith (opened from «حديث اليوم») says so on its cover. */}
-          {!weak && (
+          {!weak && !incomplete && (
             <div className="cd-make-row">
               <MakeCardsButton
                 testId="hadith-cards"

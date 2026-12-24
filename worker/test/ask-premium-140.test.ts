@@ -101,8 +101,40 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     // the one file outside the ask path that may change: the interface strings the Worker translates for the world
     // languages (the looks removed and renamed by Talal's word of 16 December, talal-1216-review.md §3)
     const ALLOWED = ['worker/src/config/anylang-ui-source.json']
+    // and one text-safety rule (24 December 2026, topics/legacy-1224.md §6): a hadith whose text HadeethEnc has
+    // incomplete is never chosen. Its own files, and in these three only the lines of that rule.
+    const RULE = ['shared/incomplete-hadiths.json', 'shared/incomplete-hadiths.ts']
+    const RULE_IN = ['worker/src/ask.ts', 'worker/src/hadith.ts', 'worker/src/retrieve.ts']
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
-    expect(changed.filter((f) => !ALLOWED.includes(f))).toEqual([])
+    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN].includes(f))).toEqual([])
+    const lines = execFileSync('git', ['diff', '-U0', BASE, '--', ...RULE_IN], { cwd: ROOT, encoding: 'utf8' }).split('\n')
+    const added = lines.filter((l) => /^\+(?!\+\+)/.test(l)).map((l) => l.slice(1).trim())
+    expect(added).toEqual([
+      // ask.ts
+      "import { incompleteHadith } from '../../shared/incomplete-hadiths'",
+      'if ([...plan.ids, ...block].some(incompleteHadith)) return null // a plan kept from before the rule: made again',
+      "const offered = [...(r.hadiths ?? []).map((h) => h.id), ...prevIds.filter((i) => i.startsWith('hadith:') && !incompleteHadith(i) && !(r.hadiths ?? []).some((h) => h.id === i))]",
+      // hadith.ts
+      "import { incompleteHadith } from '../../shared/incomplete-hadiths'",
+      'if (!row || !dayEligible(row) || incompleteHadith(row.id)) return null',
+      ".filter((r) => r && r.class === 'sahih' && !isMawquf(r) && !incompleteHadith(r.id))",
+      // retrieve.ts
+      "import { incompleteHadith } from '../../shared/incomplete-hadiths'",
+      'function fuse(b0: SearchBase, ul0: UnderstoodLists, opts: RetrieveOptions): RetrieveResult {',
+      '// A hadith whose text the source has incomplete is never chosen (shared/incomplete-hadiths.json).',
+      'const whole = (ids: string[]) => ids.filter((id) => !incompleteHadith(id))',
+      'const b: SearchBase = {',
+      '...b0,',
+      'hbest: b0.hbest.filter(([id]) => !incompleteHadith(id)),',
+      'hadith: whole(b0.hadith),',
+      'hadithEn: whole(b0.hadithEn),',
+      'hadithPhrase: whole(b0.hadithPhrase),',
+      '...(b0.hadithLex ? { hadithLex: whole(b0.hadithLex) } : {}),',
+      '}',
+      'const ul: UnderstoodLists = { ...ul0, hadithTerms: whole(ul0.hadithTerms), hadithPhrase: whole(ul0.hadithPhrase) }',
+    ])
+    // the four lines the rule is written into, and no other, are replaced
+    expect(lines.filter((l) => /^-(?!--)/.test(l))).toHaveLength(4)
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: the answer, the referral, the disputed matter, the apology and the ayah's recitation render as on ramadan-148`, () => {

@@ -41,11 +41,12 @@ const digits = (lang: string, n: number) => new Intl.NumberFormat(lang === 'ar' 
 // the words and steps as the current screen cuts them (tasbih-model.ts tasbihWords, tasbihSteps, whose module the test
 // runner cannot load for its JSON import), from the same rows the Worker serves
 const text = (id: string) => String(toolHadithOut(id, 'ar')!.text)
-const WORDS = data.words.map((w) => {
+// (only with the rows: read as the file loads, they stopped the whole Playwright run on GitHub, where they are absent)
+const WORDS = (HAVE_ROWS ? data.words : []).map((w) => {
   const at = cutVerbatim(text(w.id), w.phrase)
   return at && 'cut' in w && w.cut ? cutVerbatim(at, w.cut) : at
 })
-const STEPS = data.steps.map((x) => ({ words: cutVerbatim(text(data.id), x.phrase), label: 'label' in x && x.label ? cutVerbatim(text(data.id), x.label) : null, count: x.count }))
+const STEPS = (HAVE_ROWS ? data.steps : []).map((x) => ({ words: cutVerbatim(text(data.id), x.phrase), label: 'label' in x && x.label ? cutVerbatim(text(data.id), x.label) : null, count: x.count }))
 
 const INK: string[] = []
 test.afterAll(() => {

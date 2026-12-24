@@ -7,8 +7,9 @@
 name: gate-web
 on:
   push:
-    # the branches of 1.4.0 and of the exploration (QUEUE F2 §3, 12 Dec 18:40) beside the older ones
-    branches: ['*-0072', 'candidate-18', 'ramadan-*', '*-140', '*-144', '*-148', 'rnd-*', 'qf-*']
+    # the branches of 1.4.0 and of the exploration (QUEUE F2 §3, 12 Dec 18:40) beside the older ones,
+    # and the dated ones, -1221, -1224 (QUEUE 24 Dec 14:12)
+    branches: ['*-0072', 'candidate-18', 'ramadan-*', '*-140', '*-144', '*-148', '*-12[0-9][0-9]', 'rnd-*', 'qf-*']
   # a change to the share cards checked before it merges (add-on 0072-add170 §٣): the job «cards» below
   pull_request:
     paths: ['web/src/v2/cards/**', 'worker/test/cards-*', '.github/workflows/gate-web.yml']
@@ -60,16 +61,17 @@ jobs:
         with: { node-version: '24' }
       - run: cd web && npm ci && npx tsc -b
       - run: cd worker && npm ci && npm run typecheck && npx vitest run
-  # Eight shards of up to 350 minutes (GitHub's limit is 6 hours a job): a spec file stays in one shard, and the
+  # Shards of up to 350 minutes (GitHub's limit is 6 hours a job): a spec file stays in one shard, and the
   # lessons' specs take some 8 minutes a language, so shards 1 and 4 ran past 90 (run 46186222488) and 180 minutes
-  # (run 46267668948). 8 + 2 jobs stay under the Free plan's 20 concurrent jobs.
+  # (run 46267668948). Sixteen since 24 Dec: two of the eight still ran to the limit (run 50798036129). 16 + 2 jobs stay
+  # under the Free plan's 20 concurrent jobs.
   playwright:
     runs-on: ubuntu-latest
     timeout-minutes: 350
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}' }
@@ -83,7 +85,7 @@ jobs:
           cd web
           DEVS=$(for f in e2e/*.spec.ts; do if ! head -40 "$f" | grep -q "vite preview"; then echo "$f"; fi; done)
           (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort &) ; sleep 8
-          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/8 --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/16 --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
       - name: Specs on vite preview of the build
         run: |
           cd web
@@ -91,7 +93,7 @@ jobs:
           PREV=$(for f in e2e/*.spec.ts; do if head -40 "$f" | grep -q "vite preview" && [ "$f" != e2e/v2-0072-first-screen-lock.spec.ts ]; then echo "$f"; fi; done)
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
-          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/8 --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/16 --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:

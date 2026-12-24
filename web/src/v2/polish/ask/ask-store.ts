@@ -14,6 +14,7 @@
 //   - The two switches (keep the recent questions; ask again by itself when the connection is back) are preferences,
 //     kept by «احذف نشاطي» as the other settings (decision 104).
 import type { AskResponse } from '../../../../../shared/api'
+import { incompleteHadith } from '../../../../../shared/incomplete-hadiths'
 import { deviceStorage, type KeyValue } from '../../../storage/device'
 
 export const RECENT_KEY = 'muslim.ask.recent.v1'
@@ -159,12 +160,24 @@ export function removeSaved(id: string, storage: KeyValue = deviceStorage) {
   )
 }
 
+/** A kept reply without a hadith whose text the source has incomplete (shared/incomplete-hadiths.json), nor a generated
+ *  sentence that cites it; null when it quoted nothing else (the question is then asked again). What is stored stays. */
+export function withoutIncomplete(res: AskResponse): AskResponse | null {
+  if (res.type !== 'answer' || !res.quotes.some((q) => incompleteHadith(q.id))) return res
+  const quotes = res.quotes.filter((q) => !incompleteHadith(q.id))
+  if (!quotes.length) return null
+  const { direct, ...rest } = res
+  const cites = (x: { cites: string[] }) => x.cites.some(incompleteHadith)
+  return { ...rest, ...(direct && !cites(direct) ? { direct } : {}), quotes, explanation: res.explanation.filter((x) => !cites(x)) }
+}
+
 /** A kept reply read back for its card: the received reply, the «إجابة محفوظة» badge drawn over it. Null when unreadable. */
 export function openKept(raw: string | undefined): AskResponse | null {
   if (!raw) return null
   try {
     const res = JSON.parse(raw) as AskResponse
-    return keepable(res) ? ({ ...res, fromCache: true } as AskResponse) : null
+    const shown = keepable(res) ? withoutIncomplete(res) : null
+    return shown && ({ ...shown, fromCache: true } as AskResponse)
   } catch {
     return null
   }
