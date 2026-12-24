@@ -8,8 +8,9 @@ export function DraftMtNote({ code, className = 'al-draft', as: Tag = 'p' }: { c
   const parts = draftMtParts(code)
   if (!parts || !code) return null
   const w = worldLang(code)
-  // inline: the label's few rules stay out of the first screen's style sheet (size budget)
-  const style = Tag === 'span' ? { display: 'block', fontSize: '0.8em', lineHeight: 1.5, opacity: 0.85 } : { margin: '0.8em 18px', fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, textAlign: 'center' as const }
+  // inline: the label's few rules stay out of the first screen's style sheet (size budget). 0.82 of the 16 px around it:
+  // 13.1 px, no text under 13 (docs/V2_UI_SPEC.md §1.4; the picker's was 12.8)
+  const style = { fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, ...(Tag === 'span' ? { display: 'block' } : { margin: '0.8em 18px', textAlign: 'center' as const }) }
   return (
     <Tag className={className} style={style} role="note" data-testid="draft-mt" data-lang={code}>
       <span lang={w?.tag ?? langTag(code)} dir={w?.dir ?? langDir(code)}>{parts.own}</span>
