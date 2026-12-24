@@ -39,7 +39,7 @@ const PAGES: [key: string, route: string, time?: string][] = [
   ['goals', '/today/goals'],
   ['month', '/today/month'],
   ['name', '/today/name/5'],
-  ['auto', '/mawaqif/auto'],
+  ['qibla', '/today/qibla'],
   ['sources', '/sources'],
   ['translations', '/today/translations'],
   ['wird', '/today/wird'],
@@ -145,9 +145,11 @@ for (const sz of SIZES)
     const bad: string[] = []
     let melted = 0
     for (const [key, route, time] of PAGES) {
-      const { ctx, page } = await open(browser, sz, route, time ?? DAY)
-      const f0 = await frame(page)
       const say = (x: string) => bad.push(`${key}: ${x}`)
+      const opened = await open(browser, sz, route, time ?? DAY).catch((e: Error) => say(`did not open (${e.message.split('\n')[0]})`))
+      if (typeof opened !== 'object') continue
+      const { ctx, page } = opened
+      const f0 = await frame(page)
       if (f0.n !== 1) say(`${f0.n} frames`)
       if (Math.abs(f0.top - sz.top) > 0.6) say(`the page begins at ${f0.top}, the status area is ${sz.top}`)
       if (Math.abs(f0.bottom - sz.h) > 0.6) say(`the page ends at ${f0.bottom} of ${sz.h}`)
