@@ -1,9 +1,9 @@
 /* «ضوء الوقت» on the prayer times (CLAUDE.md §8, Talal 4 Dec 11:06; item rules8-1224): Screen.tsx's `light`, the
  * widget's own state (day-clock.ts useDaySky) on `data-light`: fajr, morning, dhuhr, asr, maghrib, night. Read with the
  * screen (PrayerTimes.tsx, a lazy chunk), never with the first screen.
- *  - The screen reaches under the status area and the home indicator, and its backdrop is held to the whole phone
- *    screen as it scrolls (16 Dec §7.4: no hard edge at the top), under the header and the cards, which scroll over it
- *    as before; the shell's short day sky under it is covered.
+ *  - The backdrop is held to the whole phone screen, the status area and the home indicator too, behind the page's
+ *    scroller (Screen.tsx): the header and the cards scroll over it and melt at the status area's foot (soft-top.ts;
+ *    16 Dec §7.4: no hard edge at the top, nothing raw behind the clock); the shell's short day sky under it is covered.
  *  - By day: the page as it was (the shell's paper and its short sky, the same colours and the same 150 px), with the
  *    paper's light of the hour over it (TimeLayers.tsx PaperLight; Dhuhr leaves it plain, as the board).
  *  - By night: the lapis drawn once as cover with SkyLight's night (PaperLight `ground`), the widget's stars clear of
@@ -14,32 +14,24 @@
  *  are `.dt-screen` with `data-light` too, and this sheet, once read, gave them a second status area over their painted
  *  head: a band of plain paper under the clock (seen on the simulator, 24 December). */
 .dt-lit[data-light] {
-  /* the screen under the status area and the home indicator, as the premium pages (premium-empty.css .pe): the shell's
-   * column keeps both insets as padding, and a fixed layer stops at them in the phone's web view */
-  position: relative;
+  /* the stars (PageStars, z-index -1) under the page's words and over the light */
   isolation: isolate;
-  margin-top: calc(-1 * env(safe-area-inset-top));
-  margin-bottom: calc(-1 * env(safe-area-inset-bottom));
-  padding-top: env(safe-area-inset-top);
-  padding-bottom: env(safe-area-inset-bottom);
-  background: var(--bg);
 }
-/* the light held to the screen as it scrolls (TimeLayers.tsx `sticky`'s way): from the very top, the whole screen tall,
- * taking no room. WebKit holds a sticky box inside its scroller's padding, so it is held the status area higher */
+/* The light: the shell's column whole, its insets too (they are its padding), beside the page and under it, over the
+ * shell's own sky and under the app's offline line; it takes no room. (app.css makes every child of .column position:
+ * relative and z-index 1 (0,5,0), so its place is said with more weight.) */
+:root .column > .dt-light.dt-light[data-light][aria-hidden] {
+  position: absolute;
+  z-index: 0;
+}
 .dt-light {
-  position: sticky;
-  top: calc(-1 * env(safe-area-inset-top));
-  z-index: -1;
-  height: 100vh;
-  margin-top: calc(-1 * env(safe-area-inset-top));
-  margin-bottom: calc(env(safe-area-inset-top) - 100vh);
+  inset: 0;
   pointer-events: none;
   background:
     var(--sky) 0 0 / 100% 150px no-repeat,
     var(--bg);
 }
-.dt-lit[data-light='night'],
-.dt-lit[data-light='night'] .dt-light {
+.dt-light[data-light='night'] {
   background: #0f1f45;
 }
 .dt-lit[data-light='night'] {

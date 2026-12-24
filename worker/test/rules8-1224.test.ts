@@ -116,7 +116,9 @@ describe('«ضوء الوقت» on the prayer times', () => {
     expect(pt).toContain('<Screen title={s.timesTitle} light={light}>')
     const screen = read('web/src/v2/daily/Screen.tsx')
     expect(screen).toContain("import { TimeLayer } from './names/time-layers-lazy'")
-    expect(screen).toContain("<div className={light ? 'dt-screen dt-lit' : 'dt-screen'} data-light={light}>")
+    // the light behind the page's scroller, which carries the light's inks (soft-top-1225.test.ts)
+    expect(screen).toContain('<div className="dt-light" data-light={light} aria-hidden="true" data-testid="screen-light">')
+    expect(screen).toMatch(/className=\{`dt-screen[^`]*\$\{light \? ' dt-lit' : ''\}`\} data-light=\{light\}/)
     expect(screen).toContain('<TimeLayer part="paper" light={light} rtl={rtl} ground />')
     expect(screen).toContain("{light === 'night' && <TimeLayer part=\"stars\" whole={STARS_CLEAR} />}")
   })
@@ -147,7 +149,7 @@ describe('«ضوء الوقت» on the prayer times', () => {
     const css = read('web/src/v2/daily/times-light.css').replace(/\/\*[^]*?\*\//g, '')
     const selectors = [...css.matchAll(/(?:^|[}{])\s*([^{}@]+)\{/g)].flatMap((m) => m[1].split(',').map((x) => x.trim()))
     expect(selectors.length).toBeGreaterThan(15) // the sheet is read, not an empty list
-    for (const sel of selectors) expect(sel).toMatch(/^\.dt-(lit\[data-light|light$)/)
+    for (const sel of selectors) expect(sel).toMatch(/^(\.dt-lit\[data-light|\.dt-light(\[data-light='night'\])?$|:root \.column > \.dt-light\.dt-light\[)/)
     // the class is this frame's and nobody else's
     const page = read('web/src/v2/polish/empty/PremiumPage.tsx')
     expect(page).toContain('`dt-screen pe pe-enter')
@@ -156,9 +158,14 @@ describe('«ضوء الوقت» on the prayer times', () => {
 
   it('the backdrop covers the phone screen with its status area; by night the words off the cards in the paper’s colour; nothing moves', () => {
     const css = read('web/src/v2/daily/times-light.css')
-    // the screen under the status area and the home indicator (premium-empty.css .pe), the light held from the very top
-    expect(css).toMatch(/\.dt-lit\[data-light\] \{[^}]*margin-top: calc\(-1 \* env\(safe-area-inset-top\)\);[^}]*padding-top: env\(safe-area-inset-top\);/)
-    expect(css).toMatch(/\.dt-light \{\s*position: sticky;\s*top: calc\(-1 \* env\(safe-area-inset-top\)\);/)
+    // the light the shell's column whole, its safe areas too, behind the page's scroller: never moved by it, and with more
+    // weight than app.css's «every child of .column» (0,5,0), which would put it in the flow
+    expect(css).toMatch(/:root \.column > \.dt-light\.dt-light\[data-light\]\[aria-hidden\] \{\s*position: absolute;\s*z-index: 0;/)
+    expect(css).toMatch(/\.dt-light \{\s*inset: 0;\s*pointer-events: none;/)
+    expect(read('web/src/styles/app.css')).toMatch(/\.column > :not\(\.folio-art\):not\(\.orn-defs\):not\(\.v2-sky\):not\(\.v2-nav\) \{\s*position: relative;\s*z-index: 1;/)
+    expect(css).not.toMatch(/position: sticky/)
+    // nothing of the page reaches under the clock any more
+    expect(css).not.toMatch(/margin-top|padding-top/)
     expect(css).toMatch(/\.dt-lit\[data-light='night'\] \{\s*--text: #f3ead6;/)
     expect(css).not.toMatch(/(transition|animation)[a-z-]*\s*:/)
     expect(css).not.toMatch(/:is\(|:where\(/)
