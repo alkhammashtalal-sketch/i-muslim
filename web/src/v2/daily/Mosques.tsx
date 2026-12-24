@@ -61,8 +61,9 @@ function askOnce(url: string): Promise<Answer> {
 // the build; the screen below is as it was.
 const Premium = import.meta.env.VITE_POLISH_MOSQUES === 'on' ? lazy(() => import('../polish/mosques/MosquesPremium')) : null
 // «حبر» (relay/w1/topics/design-system-ink.md; the board mosques.png of all-pages-1224): the same page in the reader's other
-// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
-const MosquesInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_MOSQUES === 'on' ? lazy(() => import('../../theme/mosques/MosquesInk')) : null
+// style, in a build with VITE_THEME_INK=on beside it, and with the qibla's switch, whose «غيّر المكان» it writes (web/flag-packs.ts
+// keeps those words out of a build without it). Off, the literal null, as above.
+const MosquesInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_QIBLA === 'on' && import.meta.env.VITE_POLISH_MOSQUES === 'on' ? lazy(() => import('../../theme/mosques/MosquesInk')) : null
 
 export function Mosques() {
   if (import.meta.env.VITE_POLISH_MOSQUES === 'on' && Premium) {

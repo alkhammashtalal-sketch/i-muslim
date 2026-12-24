@@ -198,6 +198,7 @@ export function QcfAyah({ face, text, srText, aya, className = '', srHidden, id,
   const n = arabicDigits(aya)
   // «حبر» by night: the 1439 print's letters are drawn for light paper (its plain palette); on the page's dark ground, the
   // print's own palette for it
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
   const night = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : false
   const words = face.parts.flatMap((p) => p.words.map((w, i) => ({ w, i, p })))
   // The last word and the end mark never wrap apart (as AyahEnd keeps the ornament on the last word's line).

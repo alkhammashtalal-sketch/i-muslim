@@ -211,8 +211,8 @@ const words = (page: Page, but = 'none') =>
 
 /** What the council of 24 Dec 2026 put elsewhere in «حبر» (its second list), by the ornate page's own elements: the plan's pause and its
  *  new start, at the end of its days (item 21; test 29), a month with no day fasted (11), a situation's dots, «١ من ١٢» in
- *  their place (14; test 28). */
-const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots'
+ *  their place (14; test 28); and the app's own name over each reply, which the board of the answer has not (answer.png). */
+const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who'
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0

@@ -28,8 +28,8 @@ import { ASK_FRAMES } from './frames'
 import './ask-ink.css'
 
 /** Where the box's arrow stands quiet while it can send nothing: a question on its way, or a reply whose own button is the
- *  page's filled one. */
-const leads = (x: AskTurn) => x.status !== 'done' || (!!x.res && x.res.type !== 'answer')
+ *  page's filled one (the authority of a referral, «إعادة المحاولة» where the server failed: ErrorCard.tsx). */
+const leads = (x: AskTurn) => x.status !== 'done' || (x.res?.type === 'error' && x.res.code === 'server') || (x.res?.type === 'referral' && !x.res.disputed)
 
 export default function AskInk({ p }: { p: AskPage }) {
   const { t } = useI18n()

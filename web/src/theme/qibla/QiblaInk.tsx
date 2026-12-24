@@ -135,7 +135,7 @@ function NoPlace({ p }: { p: QiblaPage }) {
   const P = QIBLA_PREMIUM_TEXT[lang]
   const [msg, setMsg] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
-  const useMine = async () => {
+  const fromHere = async () => {
     setBusy(true)
     setMsg(s.locating)
     try {
@@ -155,7 +155,7 @@ function NoPlace({ p }: { p: QiblaPage }) {
       </h2>
       <p className="qb-now">{P.noPlaceSub}</p>
       <div className="qb-acts">
-        <InkButton onClick={() => void useMine()} disabled={busy} testId="qb-use-location">
+        <InkButton onClick={() => void fromHere()} disabled={busy} testId="qb-use-location">
           {s.useMyLocation}
         </InkButton>
         <InkButton kind="line" onClick={p.openPlace} testId="qb-search-city">

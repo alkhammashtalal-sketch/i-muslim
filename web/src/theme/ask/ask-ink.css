@@ -31,11 +31,19 @@
 .aq-hero {
   margin: 6px 0 0;
   font-family: var(--font-display);
-  font-size: 2.375rem;
+  font-size: 2.125rem;
   font-weight: 600;
   line-height: 1.2;
   text-align: center;
   text-wrap: balance;
+}
+/* two lines on a phone: the other languages' line is longer, and the left-to-right ones' letters larger than Markazi's */
+.aq-hero:lang(ar) {
+  font-size: 2.375rem;
+}
+[dir='ltr'] .aq-hero {
+  font-size: 1.75rem;
+  line-height: 1.3;
 }
 .aq-hero-s {
   margin: 6px 0 0;
@@ -48,9 +56,13 @@
 .aq-recent {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: baseline;
   justify-content: space-between;
   gap: 0 16px;
+}
+/* (the words' own baseline, not the star's before them) */
+.aq-recent .ik-h > span:not(.ik-mark) {
+  align-self: baseline;
 }
 .aq-foot {
   margin: 10px 0 0;
@@ -67,7 +79,7 @@
   align-items: center;
   justify-content: center;
   gap: 8px;
-  margin: 10px 0 0;
+  margin: 10px 0 8px;
   font-size: 0.84375rem;
   line-height: 1.6;
   color: var(--muted);
@@ -97,6 +109,10 @@
   font-weight: 600;
   line-height: 1.25;
   overflow-wrap: anywhere;
+}
+[dir='ltr'] .aq-q {
+  font-size: 1.75rem;
+  line-height: 1.3;
 }
 
 /* ---------- The reply: no card; its level, its texts' names, the shown one ---------- */
@@ -153,8 +169,10 @@
   flex: none;
   background: var(--gold);
 }
+.ik-page.aq .aq-reply .v2-ans-head {
+  justify-content: space-between;
+}
 .ik-page.aq .aq-reply .v2-pill.badge-verified {
-  margin-inline-start: auto;
   color: var(--text);
 }
 .ik-page.aq .aq-reply .badge-verified,
@@ -182,9 +200,6 @@
   min-width: 44px;
   padding: 0;
   font-size: 0.875rem;
-}
-.ik-page.aq .aq-turn .aq-reply .v2-ayat-seg [role='tab'][aria-selected='true'] {
-  box-shadow: inset 0 -2px 0 var(--gold);
 }
 
 /* ---------- The text in the manuscript's frame, and under it what it is, where it is from and what may be done with it ---------- */
@@ -222,6 +237,7 @@
 .ik-page.aq .aq-reply .sacred {
   font-size: 1.625rem;
   line-height: 2.05;
+  text-wrap: pretty;
   color: var(--text);
 }
 .ik-page.aq .aq-reply .sacred.ma-qcf {
@@ -280,6 +296,7 @@
 }
 .ik-page.aq .aq-reply .ma-source {
   margin: 8px 0 0;
+  text-wrap: balance;
 }
 .ik-page.aq .aq-reply .v2-quote > .quote-meta {
   display: contents;
@@ -377,9 +394,14 @@
   flex: none;
   width: 13px;
   height: 13px;
-  background: var(--gold);
+  background: #b8913f; /* the star's own gold by day (v2/ornament/ornament.css) */
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50.0 2.0L64.0 16.0L83.9 16.0L83.9 35.9L98.0 50.0L83.9 64.0L83.9 83.9L64.0 83.9L50.0 98.0L35.9 83.9L16.0 83.9L16.0 64.0L2.0 50.0L16.0 35.9L16.0 16.0L35.9 16.0Z'/%3E%3C/svg%3E") center / contain no-repeat;
   mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50.0 2.0L64.0 16.0L83.9 16.0L83.9 35.9L98.0 50.0L83.9 64.0L83.9 83.9L64.0 83.9L50.0 98.0L35.9 83.9L16.0 83.9L16.0 64.0L2.0 50.0L16.0 35.9L16.0 16.0L35.9 16.0Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.ik-page.aq[data-light='night'] .aq-reply .v2-tbox-title::before,
+.ik-page.aq[data-light='night'] .aq-reply .section-label::before,
+.ik-page.aq[data-light='night'] .aq-reply .v2-from-sunnah::before {
+  background: var(--gold);
 }
 .ik-page.aq .aq-reply .ref-fatwa-label {
   margin: 14px 0 2px;
@@ -539,6 +561,21 @@
 .ik-page.aq .aq-reply .hd-ans-ex {
   flex: 0 1 auto;
 }
+/* an answer's hadith: its grade right under its takhrij, its explanation and its page on the line of what opens the text */
+.ik-page.aq .aq-reply .v2-quote > .hd-ans {
+  display: contents;
+}
+.ik-page.aq .aq-reply .v2-quote > .hd-ans > .hd-ans-grade {
+  order: 2;
+  margin-top: 2px;
+}
+.ik-page.aq .aq-reply .v2-quote > .hd-ans > .hd-ans-ex,
+.ik-page.aq .aq-reply .v2-quote > .hd-ans > .hd-ans-page {
+  order: 4;
+}
+.ik-page.aq .aq-reply .v2-quote > .hd-ans > .section {
+  order: 5;
+}
 .ik-page.aq .aq-reply .hd-ans-grade {
   justify-content: center;
   gap: 2px 12px;
@@ -573,6 +610,18 @@
 }
 .ik-page.aq .aq-reply .hd-grade-src {
   margin-top: 12px;
+}
+
+/* the words said while a text's meaning in the reader's language is not here yet (v2/pending) */
+.ik-page.aq .aq-reply :is(.pt-unclear, .pt-instant) {
+  border-color: var(--edge);
+  border-radius: 22px;
+  background: transparent;
+}
+.ik-page.aq .aq-reply .pt-mail {
+  color: var(--text);
+  text-decoration-color: var(--edge);
+  text-underline-offset: 6px;
 }
 
 /* ---------- What the question may have meant (Clarify.tsx) ---------- */
@@ -623,6 +672,9 @@
 .ik-page.aq .aq-reply .v2-more-list li + li {
   border-top: 1px solid var(--hair);
 }
+.ik-page.aq .aq-reply .v2-more-list li > * {
+  padding-block: 8px;
+}
 .ik-page.aq .aq-reply .v2-more-end {
   color: var(--muted);
 }
@@ -637,16 +689,32 @@
   border: 0;
   border-radius: 21px;
   background: transparent;
-  box-shadow: inset 0 0 0 1px var(--gold);
+  box-shadow: inset 0 0 0 1px var(--edge);
   color: var(--text);
   font-size: 0.9375rem;
   font-weight: 500;
 }
 .ik-page.aq .aq-reply .v2-actions-row {
-  gap: 2px 4px;
+  gap: 0 8px;
   margin-top: 18px;
   padding-top: 8px;
   border-top: 1px solid var(--hair);
+}
+/* «احفظ» and, at the line's end together, the copy and the two thumbs; how the answer was found on its own line under them */
+.ik-page.aq .aq-reply .v2-actions-row > .v2-act {
+  order: 1;
+}
+/* (the last icon's ink on the page's own edge, its touch past it) */
+.ik-page.aq .aq-reply .v2-actions-row > .v2-act:last-of-type {
+  margin-inline-end: -13px;
+}
+.ik-page.aq .aq-reply .v2-actions-row::after {
+  content: '';
+  flex: 0 0 100%;
+  order: 2;
+}
+.ik-page.aq .aq-reply .v2-actions-row > .how-found-link {
+  order: 3;
 }
 .ik-page.aq .aq-reply .ak-save {
   display: inline-flex;
@@ -673,6 +741,7 @@
 }
 .ik-page.aq .aq-reply .disclaimer {
   margin: 12px 0 0;
+  text-wrap: balance;
   font-size: 0.8125rem;
   line-height: 1.7;
 }
@@ -692,6 +761,14 @@
   font-size: 1.5rem;
   font-weight: 500;
   line-height: 1.5;
+}
+[dir='ltr'] .ik-page.aq .aq-reply .card-title {
+  font-size: 1.4375rem;
+}
+[dir='ltr'] .ik-page.aq .aq-reply .card-body-strong,
+[dir='ltr'] .ik-page.aq .aq-reply .direct {
+  font-size: 1.1875rem;
+  line-height: 1.55;
 }
 .ik-page.aq .aq-reply .card-body {
   margin: 10px 0 0;
@@ -902,7 +979,7 @@
   background: none;
 }
 .ik-page.aq .ik-foot .composer form {
-  gap: 0;
+  gap: 0 8px;
   min-height: 54px;
   padding: 5px 6px;
   border: 0;
@@ -936,6 +1013,57 @@
 }
 .ik-page.aq .ik-foot .composer .counter {
   color: var(--muted);
+}
+/* the voice's two buttons: the one that is on, or listening, in full ink within the gold line; and while it listens, the «×»
+ * that leaves it a button of its own beside it, as large as the others */
+.ik-page.aq .ik-foot .composer .voice-toggle.is-on,
+.ik-page.aq .ik-foot .composer .mic-btn.is-recording,
+.ik-page.aq .ik-foot .composer .mic-btn.is-invite {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+}
+.ik-page.aq .ik-foot .composer .mic-btn::after {
+  border-color: var(--edge);
+}
+.ik-page.aq .ik-foot .composer .mic {
+  gap: 8px;
+}
+.ik-page.aq .ik-foot .composer .mic-cancel {
+  position: static;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font-size: 1.5rem;
+}
+/* what the voice says stands over the box itself, whatever the question's lines: on the sheets' layer, its buttons as the page's */
+.ik-page.aq .ik-foot .composer form {
+  position: relative;
+}
+.ik-page.aq .ik-foot .composer :is(.voice, .voice-mic, .mic) {
+  position: static;
+}
+.ik-page.aq .ik-foot .mic-status,
+.ik-page.aq .ik-foot .voice-bar {
+  inset-inline-end: 14px;
+  border-color: var(--hair);
+  border-radius: 14px;
+  background: var(--raised);
+}
+.ik-page.aq .ik-foot .mic-status.is-error,
+.ik-page.aq .ik-foot .voice-bar.is-note {
+  color: var(--warn);
+}
+.ik-page.aq .ik-foot .voice-bar-btn {
+  min-height: 36px;
+  border-color: var(--edge);
+  border-radius: 18px;
+  background: transparent;
+  color: var(--text);
+  font-weight: 500;
 }
 @media (forced-colors: active) {
   .ik-page.aq .ik-foot .composer form,

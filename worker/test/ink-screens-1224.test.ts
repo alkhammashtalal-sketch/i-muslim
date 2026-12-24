@@ -92,6 +92,13 @@ const { default: MosquesInk } = await import('../../web/src/theme/mosques/Mosque
 const { QIBLA_PREMIUM_TEXT } = await import('../../web/src/v2/polish/qibla/strings-qibla-premium')
 const { default: QiblaPremium } = await import('../../web/src/v2/polish/qibla/QiblaPremium')
 const { default: QiblaInk } = await import('../../web/src/theme/qibla/QiblaInk')
+const { createContext } = await import('../../web/node_modules/react')
+const { ListenAyah } = await import('../../web/src/listen/Listen')
+// the answer card's context, which listen/Listen.tsx makes behind VITE_POLISH_ASK
+;(ListenAyah as { askCard?: unknown }).askCard ??= createContext(null)
+const { default: AskPremium, AskLoading } = await import('../../web/src/v2/polish/ask/AskPremium')
+const { default: AskInk } = await import('../../web/src/theme/ask/AskInk')
+const { ASK_PREMIUM_TEXT } = await import('../../web/src/v2/polish/ask/strings-ask-premium')
 const { MY_CALENDAR_TEXT } = await import('../../web/src/native/my-calendar-strings')
 const { dayKey, MY_FASTS_KEY, ymdOfDate } = await import('../../web/src/native/my-calendar')
 const { fastDayLocal } = await import('../../web/src/v2/daily/fasting-model')
@@ -596,6 +603,62 @@ describe('1–2. nothing missing, nothing new: the qibla', () => {
     })
 })
 
+describe('1–2. nothing missing, nothing new: «اسأل»', () => {
+  const kept = JSON.stringify({ type: 'answer' })
+  const RECENT = [
+    { id: 'a', q: 'لماذا يعبد المسلمون الكعبة؟', at: Date.parse('2026-12-15T10:00:00+03:00'), lang: 'ar', raw: kept },
+    { id: 'b', q: 'ما هي أركان الإسلام؟', at: Date.parse('2026-12-14T10:00:00+03:00'), lang: 'ar' },
+    { id: 'c', q: 'What is Islam?', at: Date.parse('2026-12-02T10:00:00+03:00'), lang: 'en' },
+  ]
+  const props = (lang: Lang, o: object = {}) => {
+    const box = h('div', { className: 'composer' }, h('textarea', { 'aria-label': STRINGS[lang].inputLabel }))
+    return { turns: [], online: true, busy: false, onAsk: noop, onOpen: noop, onRetry: noop, onNewChat: noop, onSettings: noop, onLang: noop, langLabel: 'العربية', langAria: 'اللغة: العربية', composer: box, renderRes: () => h('p', { className: 'card' }, 'x'), ...o }
+  }
+  const page = (lang: Lang, o: object = {}) => {
+    const { onOpen, onNewChat, ...p } = props(lang, o)
+    return { ...p, open: onOpen, newChat: onNewChat, reply: (x: { status: string; stage?: 'search' | 'review' }) => (x.status === 'loading' ? h(AskLoading, { stage: x.stage ?? 'search' }) : p.renderRes()) }
+  }
+  const STARTS: Record<string, { store?: Record<string, unknown>; props?: object }> = {
+    'as it first opens': {},
+    'with what was asked before: today, yesterday and a date': { store: { 'muslim.ask.recent.v1': RECENT } },
+    'not keeping what is asked': { store: { 'muslim.ask.recent.v1': RECENT, 'muslim.ask.prefs.v1': { keepRecent: false, autoRetry: true } } },
+    'with no connection': { props: { online: false } },
+  }
+  for (const [name, o] of Object.entries(STARTS))
+    it(`the start, ${name}: every text and name of the ornate page, in every language`, () => {
+      vi.useFakeTimers({ now: new Date('2026-12-15T12:31:00+03:00') })
+      const bad: string[] = []
+      for (const lang of INTERFACE_LANGS as readonly Lang[]) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        localStorage.clear()
+        for (const [k, v] of Object.entries(o.store ?? {})) localStorage.setItem(k, JSON.stringify(v))
+        const was = render(lang, h(AskPremium as never, props(lang, o.props) as never))
+        const now = render(lang, h(AskInk as never, { p: page(lang, o.props) } as never))
+        expect(says(was).runs.length, lang).toBeGreaterThan(8)
+        expect(was.includes(ASK_PREMIUM_TEXT[lang].recentTitle), `${lang}: the recent list`).toBe(name.startsWith('with what'))
+        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        for (const a of added(was, now)) bad.push(`${lang}: new «${a}»`)
+      }
+      vi.useRealTimers()
+      localStorage.clear()
+      expect(bad).toEqual([])
+    })
+  it('a conversation: the question under «سؤالك», its two honest steps while it waits, the ways out; but the app’s name before each reply, which its board has not', () => {
+    const bad: string[] = []
+    for (const lang of INTERFACE_LANGS as readonly Lang[])
+      for (const [status, stage] of [['loading', 'search'], ['loading', 'review'], ['done']] as const) {
+        root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
+        const turns = [{ id: 1, q: 'ما القبلة؟', status: 'done' }, { id: 2, q: 'لماذا يعبد المسلمون الكعبة؟', status, stage }]
+        const was = render(lang, h(AskPremium as never, props(lang, { turns, busy: status === 'loading' }) as never)).replace(/<p class="ak-who"[\s\S]*?<\/p>/g, '')
+        const now = render(lang, h(AskInk as never, { p: page(lang, { turns, busy: status === 'loading' }) } as never))
+        expect(says(was).runs.length, lang).toBeGreaterThan(5)
+        for (const m of missing(was, now)) bad.push(`${lang} ${status}: ${m}`)
+        for (const a of added(was, now)) bad.push(`${lang} ${status}: new «${a}»`)
+      }
+    expect(bad).toEqual([])
+  })
+})
+
 describe('3. «قوس اليوم»', () => {
   const opts = prayerOptions(resolvePrayer(CHOICES as never, RIYADH as never))
   const day = (d: number) => dayTimes(RIYADH, { y: 2026, m: 12, d }, opts)
@@ -763,14 +826,16 @@ describe('5. the style sheets', () => {
       expect(parts[1], lang).toContain('{t}')
     }
   })
-  it('no colour but the root’s names, the white of the filled star, the breath of gold under the words to say, and the books’ cloth', () => {
+  it('no colour but the root’s names, the white of the filled star, the star’s own gold, the breath of gold under the words to say, and the books’ cloth', () => {
     const found = new Set<string>()
     for (const f of SHEETS)
       for (const { decl } of rules(read(f)))
         for (const [k, v] of decl) if (!/mask/.test(k)) for (const c of v.match(/#[0-9a-f]{3,8}\b|rgba?\([^)]*\)/gi) ?? []) found.add(c)
     // library/ink/addendum.md 1, 4: the five cloths, their gold, the title's, the ribbon, and the light at the hinge
     const cloth = ['#24365a', '#5e2629', '#2c4537', '#6e4527', '#202429', '#c9a86a', '#e2c68b', '#9e3a30', 'rgba(255, 255, 255, 0.06)']
-    expect([...found].sort()).toEqual(['#fff', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth].sort())
+    expect([...found].sort()).toEqual(['#fff', '#b8913f', 'rgba(163, 130, 75, 0.14)', 'rgba(205, 174, 114, 0.16)', ...cloth].sort())
+    // the star before a part of an answer (theme/ask) is the one before the page's own sections
+    expect(read('web/src/v2/ornament/ornament.css')).toMatch(/\.ilm-star-mini path \{\s*fill: #b8913f;/)
   })
   it('Markazi’s faces hold no Latin letter: the Arabic files’ «A» is never drawn', () => {
     const css = read('web/src/theme/fonts/markazi.css').replace(/\/\*[\s\S]*?\*\//g, '')
@@ -799,7 +864,7 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/daily/adhkar/Adhkar.tsx', /const ListInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
       ['web/src/v2/daily/tasbih/Tasbih.tsx', /const TasbihInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_TASBIH === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/tasbih\/TasbihInk'\)\) : null/],
       ['web/src/v2/daily/Calendar.tsx', /const CalendarInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_CALENDAR === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/calendar\/CalendarInk'\)\) : null/],
-      ['web/src/v2/daily/Mosques.tsx', /const MosquesInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_MOSQUES === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/mosques\/MosquesInk'\)\) : null/],
+      ['web/src/v2/daily/Mosques.tsx', /const MosquesInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_QIBLA === 'on' && import\.meta\.env\.VITE_POLISH_MOSQUES === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/mosques\/MosquesInk'\)\) : null/],
       ['web/src/v2/daily/Qibla.tsx', /const QiblaInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_QIBLA === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/qibla\/QiblaInk'\)\) : null/],
       // (its file is itself behind VITE_POLISH_ASK, App.tsx)
       ['web/src/v2/polish/ask/AskPremium.tsx', /const AskInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/ask\/AskInk'\)\) : null/],
