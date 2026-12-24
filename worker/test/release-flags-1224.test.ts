@@ -60,6 +60,32 @@ describe('applyReleaseFlags, trialOf', () => {
   })
 })
 
+describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
+  const run = (kind: string, set: string) => execFileSync('node', ['scripts/gate-specs.mjs', kind, set], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).trim().split('\n')
+  const lists = { store: [...run('dev', 'store'), ...run('preview', 'store')], premium: [...run('dev', 'premium'), ...run('preview', 'premium')] }
+  const all = fs.readdirSync(path.join(ROOT, 'web/e2e')).filter((f) => f.endsWith('.spec.ts')).map((f) => `e2e/${f}`)
+
+  it('no spec is left out of both, but the first-screen lock, which runs on the phone’s build', () => {
+    expect(all.filter((f) => !lists.store.includes(f) && !lists.premium.includes(f))).toEqual(['e2e/v2-0072-first-screen-lock.spec.ts'])
+    expect(all.length).toBeGreaterThan(200)
+    for (const l of Object.values(lists)) expect(new Set(l).size).toBe(l.length)
+  })
+  it('what leaves the store’s run is a premium screen’s own spec: its header builds with a switch that is on in premium and off in the store', () => {
+    const left = all.filter((f) => lists.premium.includes(f) && !lists.store.includes(f))
+    expect(left).toContain('e2e/times-premium-140.spec.ts')
+    for (const f of left) {
+      const h = read(`web/${f}`).split('\n').slice(0, 40).join('\n')
+      const own = [...h.matchAll(/\b(VITE_[A-Z0-9_]+)=(\w+)/g)].filter((m) => m[1] in store)
+      expect(own.some((m) => premium[m[1]] === m[2] && store[m[1]] === 'off'), f).toBe(true)
+    }
+  })
+  it('the workflow takes both lists from it, for the set it was asked for', () => {
+    const gate = read('.github/workflows/gate-web.yml')
+    expect(gate).toContain('node scripts/gate-specs.mjs dev $RELEASE_FLAGS')
+    expect(gate).toContain('node scripts/gate-specs.mjs preview $RELEASE_FLAGS')
+  })
+})
+
 describe('every build reads it', () => {
   it('vite.config.ts before anything reads the environment; the gate names its set; no script or workflow sets a switch of its own', () => {
     const v = read('web/vite.config.ts')

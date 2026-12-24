@@ -79,7 +79,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+        # the premium run has some twenty specs, its own (web/scripts/gate-specs.mjs)
+        shard: ${{ fromJSON(inputs.flags == 'premium' && '[1, 2, 3, 4]' || '[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]') }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}' }
@@ -91,17 +92,22 @@ jobs:
       - name: Specs on vite with the v11 server
         run: |
           cd web
-          DEVS=$(for f in e2e/*.spec.ts; do if ! head -40 "$f" | grep -q "vite preview"; then echo "$f"; fi; done)
+          DEVS=$(node scripts/gate-specs.mjs dev $RELEASE_FLAGS)
           (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort &) ; sleep 8
-          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/16 --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
+          BASE_URL=http://localhost:8802 npx playwright test $DEVS --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-dev-${{ matrix.shard }}.json || echo "dev specs failed" >> ../failed.txt
       - name: Specs on vite preview of the build
         run: |
           cd web
-          # (an if, not a chain of &&: under bash -e a last file that does not match ended the step, run 46186222488)
-          PREV=$(for f in e2e/*.spec.ts; do if head -40 "$f" | grep -q "vite preview" && [ "$f" != e2e/v2-0072-first-screen-lock.spec.ts ]; then echo "$f"; fi; done)
+          PREV=$(node scripts/gate-specs.mjs preview $RELEASE_FLAGS)
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
-          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/16 --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
+          # the premium specs compare with the store's screens (OLD_URL) and tell their half of polish-g1 by POLISH_G1
+          if [ "$RELEASE_FLAGS" = premium ]; then
+            RELEASE_FLAGS=store npx vite build --outDir dist-store > /dev/null
+            (npx vite preview --outDir dist-store --port 8805 --strictPort &) ; sleep 4
+            export OLD_URL=http://localhost:8805 POLISH_G1=1
+          fi
+          BASE_URL=http://localhost:8804 npx playwright test $PREV --shard=${{ matrix.shard }}/${{ strategy.job-total }} --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
         with:
