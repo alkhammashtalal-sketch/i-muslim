@@ -216,7 +216,8 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     // then the screens drawn in «حبر» (theme/<screen>/), one way each, from the screen's own file beside its ornate chunk
     // (v2/in-style.tsx): the times (v2/daily/PrayerTimes.tsx), the month (v2/daily/month/MonthPage.tsx), the adhkar's
     // reading mode, home and lists (v2/daily/adhkar/Adhkar.tsx) and a situation (v2/daily/mawaqif/Mawaqif.tsx)
-    const screens = 6
+    // third batch: «وِردي» (v2/reading/Ward.tsx), «أهدافي» (v2/daily/Goals.tsx), «المسلم الجديد» (starter/new-muslim/NewMuslim.tsx)
+    const screens = 6 + 4
     expect(ways).toBe(6 + screens)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)
