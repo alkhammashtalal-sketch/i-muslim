@@ -12,6 +12,10 @@ export const POLISH_FRAMES: Record<string, InkAxes> = {
   '.polish-head .v2-icon-btn': 'both',
 }
 
+/** How far over the bar the fade begins, px; and on the home with its lines set over the bar and nothing scrolled. */
+const OVER = 44
+const REST = 4
+
 /** The fade before the floating bar (G1 #1): an element of its own on the body, fixed under the bar (z-index 19, the bar
  *  20, the page 1; the welcome, the journey and the sheets above all), as tall as the bar's top from the screen's foot and
  *  44 px more (polish-g1.css). It is there while the bar is shown and goes when the bar hides (bar-hide.ts) or the page
@@ -41,9 +45,18 @@ function fadeBeforeBar() {
     // frame (review of 61e442068)
     fade.classList.toggle('no-rails', !!document.querySelector(".mh-page.is-paper:is([data-look='mihrab'], [data-hero='codex1-hero'])"))
     if (n && n.offsetHeight) fade.style.setProperty('--pg1-bar', `${n.offsetHeight}px`)
+    atRest()
     fitDays()
     fitHeads()
   }
+  // on the home, on a day whose lines are set over the bar (home/mihrab/foot.ts data-line, an occasion's data-occ), it grows with the
+  // first points of the scroll, from REST over the bar to its whole height (polish-g1.css)
+  let over = 0
+  function atRest(home: Element | null = document.querySelector('.scroll.is-home')) {
+    const px = home?.querySelector('.mh-page:is([data-line], [data-occ])') ? Math.min(OVER, REST + Math.max(0, home.scrollTop)) : OVER
+    if (px !== over) fade.style.setProperty('--pg1-over', `${(over = px)}px`)
+  }
+  addEventListener('scroll', (e) => e.target instanceof Element && e.target.matches('.scroll.is-home') && atRest(e.target), { capture: true, passive: true })
   void document.fonts?.ready.then(sync)
   addEventListener('resize', sync)
   new MutationObserver(sync).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'aria-pressed'] })
