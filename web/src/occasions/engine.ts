@@ -14,6 +14,13 @@
 //   - Each occasion has a kill switch in the same server file (`occasions`): `{ "ramadan": { "on": false } }` turns it
 //     off. A missing or unreadable file is the safe default below (DEFAULT_ON). The server can only turn off: an
 //     occasion this build has not built stays off whatever the file says.
+//   - The two Eids are never computed (the review of 24 December: a phone without the server's file called a day Eid by
+//     the calendar, and a personal +1 called the 29th of Ramadan Eid; either may be a day of fasting). They show by the
+//     server's word alone (eidNow): `{ "eidFitr": { "on": true, "date": "2027-03-09", "zones": ["Asia/Riyadh"] } }`, on
+//     that civil day, in those time zones (the Kingdom's alone when none is named: its announcement binds no other
+//     country, which may be fasting), from the day's Fajr to its Maghrib at the person's place. No Hijri date, no offset,
+//     neither the person's nor the server's; no file, a file with no date, or anything unsure: no Eid. The file kept on
+//     the phone is safe, being dated.
 //   - The hour of the day a switch happens is a value per occasion (`switchAt`), from the server too.
 //     ينتظر المراجع الشرعي: occasions.md §5 question 1 (Maghrib, midnight or Fajr; and Eid's identity on its eve or its
 //     morning). Until his answer: Maghrib for an occasion that begins with a night (Ramadan, the last ten), Fajr for
@@ -92,7 +99,8 @@ export const DEFAULT_ON: Readonly<Record<OccasionKey, boolean>> = Object.freeze(
   ramadan: true,
   lastTen: true,
   // islamic-art-1224.md: the two Eids' identity (the greeting on the home, the hanging stars) is built behind
-  // VITE_OCC_LANTERNS; without it they stay off, whatever the server's file says
+  // VITE_OCC_LANTERNS; without it they stay off, whatever the server's file says. Built is not on: an Eid is on by the
+  // server's word with its day alone (occasionOn, eidNow)
   eidFitr: import.meta.env.VITE_OCC_LANTERNS === 'on',
   dhulHijjahTen: false,
   arafah: false,
@@ -101,10 +109,25 @@ export const DEFAULT_ON: Readonly<Record<OccasionKey, boolean>> = Object.freeze(
   tasuaAshura: false,
 })
 
-/** The server's part (web/public/config/hijri.json `occasions`): per occasion its kill switch and its hour. */
-export type OccasionConfig = Partial<Record<OccasionKey, { on?: boolean; switchAt?: SwitchAt }>>
+/** The server's part (web/public/config/hijri.json `occasions`): per occasion its kill switch and its hour; and for the
+ *  two Eids alone the day announced (`date`, a civil day, YYYY-MM-DD) and the time zones it was announced for (`zones`,
+ *  IANA names). */
+export type OccasionConfig = Partial<Record<OccasionKey, { on?: boolean; switchAt?: SwitchAt; date?: string; zones?: string[] }>>
 
 const KEYS = new Set<string>(OCCASIONS.map((o) => o.key))
+/** The two Eids: shown by the server's announcement alone (eidNow), never by a date computed here. */
+export const isEid = (key: OccasionKey): boolean => key === 'eidFitr' || key === 'eidAdha'
+/** Where an Eid shows when the server names no zones: the Kingdom's announcement, for the Kingdom. */
+export const EID_ZONES: readonly string[] = ['Asia/Riyadh']
+
+/** «2027-03-09» as a civil day; null for anything else, and for a day that does not exist. */
+export function civilDay(s: unknown): Ymd | null {
+  const m = typeof s === 'string' ? /^(\d{4})-(\d{2})-(\d{2})$/.exec(s) : null
+  if (!m) return null
+  const [y, mo, d] = [Number(m[1]), Number(m[2]), Number(m[3])]
+  const t = new Date(Date.UTC(y, mo - 1, d))
+  return t.getUTCFullYear() === y && t.getUTCMonth() === mo - 1 && t.getUTCDate() === d ? { y, m: mo, d } : null
+}
 /** What the server sent, as it may be: anything not well formed is dropped (then the default stands), never guessed. */
 export function parseOccasionConfig(raw: unknown): OccasionConfig {
   const out: OccasionConfig = {}
@@ -112,9 +135,14 @@ export function parseOccasionConfig(raw: unknown): OccasionConfig {
   for (const [k, v] of Object.entries(raw as Record<string, unknown>)) {
     if (!KEYS.has(k) || !v || typeof v !== 'object') continue
     const x = v as Record<string, unknown>
-    const one: { on?: boolean; switchAt?: SwitchAt } = {}
+    const one: NonNullable<OccasionConfig[OccasionKey]> = {}
     if (typeof x.on === 'boolean') one.on = x.on
     if (x.switchAt === 'maghrib' || x.switchAt === 'fajr') one.switchAt = x.switchAt
+    if (import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(k as OccasionKey)) {
+      if (civilDay(x.date)) one.date = x.date as string
+      // a list that is no list of names is nobody's, never everybody's
+      if ('zones' in x) one.zones = Array.isArray(x.zones) ? x.zones.filter((z): z is string => typeof z === 'string') : []
+    }
     out[k as OccasionKey] = one
   }
   return out
@@ -126,6 +154,8 @@ const byKey = (k: OccasionKey) => OCCASIONS.find((o) => o.key === k)!
 export function occasionOn(key: OccasionKey, cfg: OccasionConfig = {}): boolean {
   const o = byKey(key)
   if (!DEFAULT_ON[key] || cfg[key]?.on === false) return false
+  // an Eid is on by the server's own word with its day, never by default
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(key)) return cfg[key]?.on === true && !!civilDay(cfg[key]?.date)
   return o.within ? occasionOn(o.within, cfg) : true
 }
 
@@ -157,7 +187,7 @@ export type OccasionState = {
   /** In its days by the date, whether on or not. */
   inDays: boolean
   on: boolean
-  /** The Hijri date that governs it now, and its civil day. */
+  /** The Hijri date that governs it now (null for an Eid: none is computed for it), and its civil day. */
   hijri: { day: number; month: number; year: number } | null
   day: Ymd
 }
@@ -169,11 +199,37 @@ export type OccasionContext = {
   offset: number
   config: OccasionConfig
   times: DayTimes | null
+  /** The phone's own time zone, when it is not the saved place's: the person is away from that place, perhaps where the
+   *  day is one of fasting (eidNow). */
+  phoneZone?: string
+}
+
+/** Whether it is the Eid now, by the server's announcement alone (the rules at the head of this file): on, with its day;
+ *  that civil day in every zone the person is known by (the saved place's, and the phone's own where it differs), each
+ *  among the zones announced; between the day's Fajr and its Maghrib at the place (ينتظر المراجع الشرعي, occasions.md §5
+ *  questions 1 and 2). No place, so no Fajr and no Maghrib: no Eid. */
+export function eidNow(key: OccasionKey, c: OccasionContext): boolean {
+  const e = c.config[key]
+  const day = civilDay(e?.date)
+  if (!isEid(key) || !occasionOn(key, c.config) || !day) return false
+  const zones = e?.zones ?? EID_ZONES
+  for (const z of [c.timeZone, c.phoneZone ?? c.timeZone]) {
+    if (!zones.includes(z)) return false
+    const t = ymdIn(c.now, z)
+    if (t.y !== day.y || t.m !== day.m || t.d !== day.d) return false
+  }
+  const t = c.times?.(day)
+  return !!t && c.now.getTime() >= t.fajr && c.now.getTime() < t.maghrib
 }
 
 /** Every registered occasion's state now. */
 export function occasionsAt(c: OccasionContext): OccasionState[] {
   return OCCASIONS.map((o) => {
+    // (the build's switch written at each place: a build without it, where no Eid is ever on, carries none of the rule)
+    if (import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(o.key)) {
+      const now = eidNow(o.key, c)
+      return { key: o.key, type: o.type, active: now, inDays: now, on: occasionOn(o.key, c.config), hijri: null, day: ymdIn(c.now, c.timeZone) }
+    }
     const day = governingDay(c.now, c.timeZone, switchAtOf(o.key, c.config), c.times)
     const hijri = hijriOfDay(day, c.offset)
     const inDays = !!hijri && inSpan(hijri, o)
@@ -188,7 +244,8 @@ export const activeKeys = (s: readonly OccasionState[]): OccasionKey[] => s.filt
 /** Whether a civil day is in an occasion's days by its date (the suhoor's days: the alarm before that day's Fajr is in
  *  its night, so the civil day's own date is the occasion's), with the occasion on. */
 export function occasionOnDay(key: OccasionKey, d: Ymd, offset: number, cfg: OccasionConfig = {}): boolean {
-  if (!occasionOn(key, cfg)) return false
+  // never an Eid's: its day is announced, not computed (eidNow)
+  if ((import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(key)) || !occasionOn(key, cfg)) return false
   const h = hijriOfDay(d, offset)
   return !!h && inSpan(h, byKey(key))
 }

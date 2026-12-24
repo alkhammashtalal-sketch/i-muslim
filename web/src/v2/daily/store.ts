@@ -152,6 +152,12 @@ export function lastServerHijri(): ServerHijri {
   const at = typeof x?.at === 'number' && Number.isFinite(x.at) ? x.at : null
   return { offset: lastGlobalOffset(), occasions: parseOccasionConfig(x?.occasions), at }
 }
+/** Told of each good read of the server's file as it arrives, whoever asked for it (occasions/occasion-store.ts: an Eid
+ *  called off, or moved to another day, leaves the screen at once). Set in a build with VITE_OCC_LANTERNS=on only. */
+let onServerHijri: ((s: ServerHijri) => void) | null = null
+export const whenServerHijri = (f: (s: ServerHijri) => void) => {
+  onServerHijri = f
+}
 /** The app came back to the foreground (NativeDevice.tsx): the next plan reads the server's offset again. */
 export const forgetGlobalOffset = () => {
   globalOffset = null
@@ -170,6 +176,7 @@ export function loadServerHijri(): Promise<ServerHijri> {
       const at = Date.now()
       set(GLOBAL_OFFSET_KEY, v)
       set(SERVER_HIJRI_KEY, { at, occasions })
+      if (import.meta.env.VITE_OCC_LANTERNS === 'on') onServerHijri?.({ offset: v, occasions, at })
       return { offset: v, occasions, at }
     })
     .catch(() => lastServerHijri())

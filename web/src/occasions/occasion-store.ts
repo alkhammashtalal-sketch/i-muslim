@@ -6,14 +6,16 @@
 //
 // At the first render nothing waits for the network: the last server file kept on the device decides (the launch), then
 // the server's answer applies as a return does: at rest, outside the prayers' quiet windows, else at the next screen.
+// One thing never waits: an Eid that is not (any more), called off or moved to another day by the server's file, or over
+// at its Maghrib, leaves the screen at once, over a reading and in a prayer's quiet window alike (leaveEid).
 import { useSyncExternalStore } from 'react'
 import { totalOffset } from '../daily/hijri'
-import { savedPlace } from '../daily/location'
+import { deviceZone, PLACE_EVENT, savedPlace } from '../daily/location'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../daily/prayer'
 import { addDays } from '../native/add-days'
 import { quietWindows } from '../native/update-rules'
-import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions, type ServerHijri } from '../v2/daily/store'
-import { activeKeys, mayApply, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type SwitchAt, type Trigger } from './engine'
+import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions, whenServerHijri, type ServerHijri } from '../v2/daily/store'
+import { activeKeys, isEid, mayApply, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type SwitchAt, type Trigger } from './engine'
 
 const zone = () => savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
 
@@ -57,7 +59,7 @@ const offsetOf = (server: ServerHijri) => totalOffset(loadHijriOffset(), server.
 
 /** The occasions the date wants now, with a server file. */
 export function wantedOccasions(server: ServerHijri, now = new Date()): OccasionKey[] {
-  return activeKeys(occasionsAt({ now, timeZone: zone(), offset: offsetOf(server), config: server.occasions, times: placeTimes() }))
+  return activeKeys(occasionsAt({ now, timeZone: zone(), offset: offsetOf(server), config: server.occasions, times: placeTimes(), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' ? { phoneZone: deviceZone() ?? undefined } : {}) }))
 }
 
 let shown: readonly OccasionKey[] | null = null
@@ -71,8 +73,35 @@ function show(next: readonly OccasionKey[], offset: number) {
   if (same(shown, next) && offset === shownOffset) return
   if (!same(shown, next)) shown = next
   shownOffset = offset
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on') armEidEnd()
   for (const f of subs) f()
 }
+
+/** The clock of the last look (the tests give their own). */
+let clock = () => new Date()
+/** An Eid shown that is an Eid no more, by the server's file, the clock or the city, leaves now; the rest of what is
+ *  shown stays as it is until it may change (engine.ts mayApply). */
+function leaveEid(server: ServerHijri, now = clock()) {
+  if (!shown?.some(isEid)) return
+  const wanted = wantedOccasions(server, now)
+  show(
+    shown.filter((k) => !isEid(k) || wanted.includes(k)),
+    shownOffset,
+  )
+}
+/** While an Eid is shown, one timer to its Maghrib (the home may lie open past it); none otherwise. */
+let eidEnd: ReturnType<typeof setTimeout> | null = null
+function armEidEnd() {
+  if (eidEnd !== null) clearTimeout(eidEnd)
+  eidEnd = null
+  if (!shown?.some(isEid)) return
+  const now = clock()
+  const at = placeTimes()?.(ymdIn(now, zone()))?.maghrib
+  if (at && at > now.getTime()) eidEnd = setTimeout(eidAgain, at - now.getTime() + 500)
+}
+const eidAgain = () => leaveEid(lastServerHijri())
+// every good read of the server's file, whoever asked for it
+if (import.meta.env.VITE_OCC_LANTERNS === 'on') whenServerHijri((s) => leaveEid(s))
 function first(now: Date) {
   const server = lastServerHijri()
   show(wantedOccasions(server, now), offsetOf(server))
@@ -80,9 +109,11 @@ function first(now: Date) {
 
 /** Look again: the date and the server now, shown if `trigger` allows (engine.ts mayApply), else kept for later. */
 export async function refreshOccasions(trigger: Trigger, atRest: boolean, now = () => new Date()): Promise<readonly OccasionKey[]> {
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on') clock = now
   if (shown === null) first(now())
   const server = await loadServerHijri().catch(() => lastServerHijri())
   const at = now()
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on') leaveEid(server, at)
   // A launch's server answer comes after the first screen: from then on it is a return (never over a reading).
   const t: Trigger = trigger === 'launch' ? 'resume' : trigger
   // engine.ts latch, with the offset applied together with the keys
@@ -102,7 +133,12 @@ export function occasionOffset(now = new Date()): number {
 }
 const subscribe = (f: () => void) => {
   subs.add(f)
-  return () => void subs.delete(f)
+  // another city chosen: an Eid announced for the one before it is not this one's (a listener while anything reads this)
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on' && subs.size === 1) window.addEventListener(PLACE_EVENT, eidAgain)
+  return () => {
+    subs.delete(f)
+    if (import.meta.env.VITE_OCC_LANTERNS === 'on' && !subs.size) window.removeEventListener(PLACE_EVENT, eidAgain)
+  }
 }
 export function useOccasions(): readonly OccasionKey[] {
   return useSyncExternalStore(subscribe, () => shownOccasions())
@@ -116,4 +152,5 @@ export function useOccasionOffset(): number {
 export const resetOccasions = () => {
   shown = null
   shownOffset = 0
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on') armEidEnd()
 }
