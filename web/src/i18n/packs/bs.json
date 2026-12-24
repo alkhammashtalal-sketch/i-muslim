@@ -3831,6 +3831,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Izgled za posebne dane",
   "lookHint": "U ramazanu i na dva bajrama početna i ramazanska stranica ukrašene su visećim fenjerima ili zvijezdama, a zatim se vraćaju na staro.",
-  "nextLine": "Sljedeći namaz: {p}, {when}"
+  "nextLine": "Sljedeći namaz: {p}, {when}",
+  "suhoorIftar": "Sehur i iftar",
+  "allTimes": "Sva vremena"
  }
 }

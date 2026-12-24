@@ -1,0 +1,28 @@
+/* The home's two lines under an occasion's band (boards home-ramadan-*, home-fitr, home-adha). Sizes by the hero's own
+ * scale (--s, MihrabHome.tsx), as high as the boards set them, so the count stands over the app's bar on a phone. */
+.oh-big {
+  margin: 2px 20px 0;
+  text-align: center;
+  font-family: var(--mh-amiri);
+  font-weight: 700;
+  font-size: calc(38px * var(--s, 1));
+  line-height: 1.28;
+  color: #13306b;
+}
+.oh-big.is-greeting {
+  margin-top: 5px;
+  font-size: calc(35px * var(--s, 1));
+  line-height: 1.6;
+}
+.oh-next {
+  display: block;
+  margin: 2px 24px 6px;
+  text-align: center;
+  font: 400 0.875rem/1.6 var(--mh-plex);
+  color: #5b4630;
+  text-decoration: none;
+}
+.oh-next:focus-visible {
+  outline: 2px solid #f0d58f;
+  outline-offset: 2px;
+}

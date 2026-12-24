@@ -51,7 +51,7 @@ import type { InkAxes } from '../../ink-centre'
 import { hijriParts } from '../../../daily/hijri'
 import { useOccasionArt } from '../../occasions-art/look'
 import { edgeAt } from '../../occasions-art/model'
-import { NextLine, OccasionBig, useHomeOccasion, type HomeOccasion } from '../../occasions-art/home-occasion'
+import { useHomeOccasion, type HomeOccasion } from '../../occasions-art/home-occasion'
 import GEO from './geometry.gen.json'
 import './mihrab.css'
 
@@ -83,6 +83,9 @@ function useChunks(skins: Record<string, string>) {
 // «معلّقات» of the occasions (islamic-art-1224.md), in a build with VITE_OCC_LANTERNS=on only: their chunk, its pictures and
 // its styles are read only while the occasions engine shows Ramadan or an Eid (occasions-art/). Off, the literal null.
 const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(whenOnline(() => import('../../occasions-art/Hangings'))) : null
+// the count or the greeting and the next prayer's line, their room kept while they load
+const OccasionHead = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(whenOnline(() => import('../../occasions-art/OccasionHead'))) : null
+const headRoom = <div style={{ height: 'calc(49px * var(--s, 1) + 32px)' }} />
 
 const STAND_IN = { lat: 21.4225, lng: 39.8262, timeZone: 'Asia/Riyadh', name: 'مكة المكرمة' }
 
@@ -205,7 +208,11 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after }: { lang: str
     return (
       <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
         <TitleBand title={title} id="mh-next-h" />
-        {import.meta.env.VITE_OCC_LANTERNS === 'on' && occ && <OccasionBig o={occ} />}
+        {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ && (
+          <Suspense fallback={headRoom}>
+            <OccasionHead o={occ} lang={lang as never} onOpen={onCity} />
+          </Suspense>
+        )}
         <button type="button" className="mh-btn mh-setcity" onClick={onCity} data-testid="mihrab-set-city">
           <Fit className="mh-btn-t">{tt.setCity}</Fit>
         </button>
@@ -218,11 +225,10 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after }: { lang: str
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
       <TitleBand title={title} id="mh-next-h" />
-      {import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? (
-        <>
-          <OccasionBig o={occ} />
-          <NextLine lang={lang as never} prayer={tt.prayers[next]} when={when} onOpen={() => openToday('/today/times')} />
-        </>
+      {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ ? (
+        <Suspense fallback={headRoom}>
+          <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when }} onOpen={() => openToday('/today/times')} />
+        </Suspense>
       ) : (
         <a className="mh-next-main" href="/today/times" onClick={(e) => (e.preventDefault(), openToday('/today/times'))}>
           <span className="mh-next-name">{tt.prayers[next]}</span> <span className="mh-next-in">{when}</span>

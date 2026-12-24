@@ -3904,6 +3904,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Festliches Aussehen",
   "lookHint": "Im Ramadan und an den beiden Festen schmücken hängende Laternen oder Sterne die Startseite und die Ramadan-Seite; danach sehen sie wieder aus wie zuvor.",
-  "nextLine": "Nächstes Gebet: {p}, {when}"
+  "nextLine": "Nächstes Gebet: {p}, {when}",
+  "suhoorIftar": "Suhur und Iftar",
+  "allTimes": "Alle Zeiten"
  }
 }

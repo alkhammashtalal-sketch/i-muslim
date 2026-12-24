@@ -64,7 +64,9 @@
 }
 .rmh-arch {
   position: relative;
-  aspect-ratio: 342 / 318;
+  height: 0;
+  /* 318 / 342 (aspect-ratio is not in Android 10's web view) */
+  padding-bottom: 92.983%;
   color: #f7f1e3;
 }
 .rmh-svg {

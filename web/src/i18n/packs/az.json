@@ -3800,6 +3800,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Mübarək günlərin görünüşü",
   "lookHint": "Ramazanda və iki bayramda ana səhifə ilə Ramazan səhifəsi asılı fənərlər və ya ulduzlarla bəzənir, sonra əvvəlki halına qayıdır.",
-  "nextLine": "Növbəti namaz: {p}, {when}"
+  "nextLine": "Növbəti namaz: {p}, {when}",
+  "suhoorIftar": "Səhur və iftar",
+  "allTimes": "Bütün vaxtlar"
  }
 }

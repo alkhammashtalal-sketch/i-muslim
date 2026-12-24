@@ -3776,6 +3776,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "የልዩ ወቅቶች ገጽታ",
   "lookHint": "በረመዳን እና በሁለቱ ዒዶች መነሻ ገጹ እና የረመዳን ገጽ በተንጠለጠሉ ፋኖሶች ወይም ከዋክብት ያጌጣሉ፣ ከዚያም ወደነበሩበት ይመለሳሉ።",
-  "nextLine": "የሚቀጥለው ሶላት፦ {p}፣ {when}"
+  "nextLine": "የሚቀጥለው ሶላት፦ {p}፣ {when}",
+  "suhoorIftar": "ሱሑር እና ኢፍጣር",
+  "allTimes": "ሁሉም ሰዓቶች"
  }
 }

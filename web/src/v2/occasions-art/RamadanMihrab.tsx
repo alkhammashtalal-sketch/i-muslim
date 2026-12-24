@@ -30,10 +30,10 @@ import { TODAY } from '../daily/strings-today'
 import { useFit } from '../home/mihrab/fit'
 import { Arch } from '../home/mihrab/geo'
 import { lightOf } from '../home/wcard/wcard-model'
-import { TIMES_PREMIUM } from '../polish/times/strings-times-premium'
 import Hangings from './Hangings'
 import { useOccasionArt } from './look'
 import { edgeAt, SETS, type Pairs } from './model'
+import { OCC_ART } from './strings'
 import '../daily/today.css'
 import '../daily/ramadan/ramadan.css'
 import './ramadan-mihrab.css'
@@ -207,7 +207,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
   const { lang } = useI18n()
   const R = RAMADAN[lang]
   const s = TODAY[lang]
-  const P = TIMES_PREMIUM[lang]
+  const P = OCC_ART[lang]
   const night = lightOf(useDaySky().state) === 'night'
   const [all, setAll] = useState(false)
   const state = v.state

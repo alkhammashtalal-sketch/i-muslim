@@ -3956,6 +3956,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Aparência das ocasiões",
   "lookHint": "No Ramadan e nos dois Eids, a página inicial e a do Ramadan são enfeitadas com lanternas ou estrelas suspensas e depois voltam a ser como antes.",
-  "nextLine": "Próxima oração: {p}, {when}"
+  "nextLine": "Próxima oração: {p}, {when}",
+  "suhoorIftar": "Suhur e iftar",
+  "allTimes": "Todos os horários"
  }
 }

@@ -3823,6 +3823,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Muuqaalka munaasabadaha",
   "lookHint": "Ramadaanta iyo labada Ciid, bogga hore iyo bogga Ramadaanta waxaa lagu qurxiyaa faynuusyo ama xiddigo laalaada, ka dibna sidoodii hore ayay ku noqdaan.",
-  "nextLine": "Salaadda xigta: {p}, {when}"
+  "nextLine": "Salaadda xigta: {p}, {when}",
+  "suhoorIftar": "Suxuurka iyo afurka",
+  "allTimes": "Dhammaan waqtiyada"
  }
 }

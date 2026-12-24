@@ -3755,6 +3755,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "特別な日の装い",
   "lookHint": "ラマダーンと二つのイードの間、ホームとラマダーンのページに吊り灯籠や星の飾りが付き、その後は元に戻ります。",
-  "nextLine": "次の礼拝：{p}、{when}"
+  "nextLine": "次の礼拝：{p}、{when}",
+  "suhoorIftar": "スフールとイフタール",
+  "allTimes": "すべての時刻"
  }
 }

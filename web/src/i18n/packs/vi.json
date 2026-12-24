@@ -3878,6 +3878,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Giao diện dịp đặc biệt",
   "lookHint": "Trong tháng Ramadan và hai ngày Eid, trang chính và trang Ramadan được trang trí bằng đèn lồng hoặc ngôi sao treo, rồi trở lại như cũ.",
-  "nextLine": "Lễ nguyện Salah tiếp theo: {p}, {when}"
+  "nextLine": "Lễ nguyện Salah tiếp theo: {p}, {when}",
+  "suhoorIftar": "Suhur và iftar",
+  "allTimes": "Tất cả giờ"
  }
 }

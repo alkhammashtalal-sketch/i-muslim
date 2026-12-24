@@ -3840,6 +3840,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Adon lokuta na musamman",
   "lookHint": "A watan Ramadan da ranakun Idi biyu, ana ƙawata shafin farko da shafin Ramadan da fitilu ko taurari masu rataye, sannan su koma yadda suke.",
-  "nextLine": "Sallah ta gaba: {p}, {when}"
+  "nextLine": "Sallah ta gaba: {p}, {when}",
+  "suhoorIftar": "Sahur da buda baki",
+  "allTimes": "Duk lokuta"
  }
 }

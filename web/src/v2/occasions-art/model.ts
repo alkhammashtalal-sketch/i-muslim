@@ -152,12 +152,13 @@ export const moonLit = (day: number) => (1 - Math.cos((2 * Math.PI * (day - 0.5)
 export type Spark = { x: number; y: number; dx: number; dy: number; s: number; delay: number; dur: number }
 export const GLITTER_MS = 5000
 /** The sparks, the same each time, in the arch's opening: each falls straight down its own column and ends `gap` before
- *  the first text in it (nothing is ever drawn over a text), or at `foot`; one with no room to fall is left out. */
-export function sparks(edge: (x: number) => number, keep: readonly Rect[], gap: number, foot: number, n = 44): Spark[] {
+ *  the first text in it (nothing is ever drawn over a text), or at `foot`; one with no room to fall is left out, at most
+ *  `n` in all. */
+export function sparks(edge: (x: number) => number, keep: readonly Rect[], gap: number, foot: number, n = 36): Spark[] {
   let seed = 11
   const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646
   const out: Spark[] = []
-  for (let i = 0; i < n; i++) {
+  for (let i = 0; i < n * 3 && out.length < n; i++) {
     const x = 55 + rnd() * 320
     const y = edge(x) + 9
     const s = 3.3 + rnd() * 4.9

@@ -3830,6 +3830,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Mwonekano wa siku maalumu",
   "lookHint": "Katika Ramadhani na Idi mbili, ukurasa wa mwanzo na ukurasa wa Ramadhani hupambwa kwa taa au nyota zinazoning’inia, kisha hurudi kama ulivyokuwa.",
-  "nextLine": "Swala inayofuata: {p}, {when}"
+  "nextLine": "Swala inayofuata: {p}, {when}",
+  "suhoorIftar": "Daku na futari",
+  "allTimes": "Nyakati zote"
  }
 }

@@ -3742,6 +3742,8 @@
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "节庆外观",
   "lookHint": "在莱麦丹月和两个尔德节期间，首页和莱麦丹月页面会以悬挂的灯笼或星饰装点，之后恢复原样。",
-  "nextLine": "下一番礼拜：{p}，{when}"
+  "nextLine": "下一番礼拜：{p}，{when}",
+  "suhoorIftar": "封斋饭与开斋",
+  "allTimes": "全部时间"
  }
 }
