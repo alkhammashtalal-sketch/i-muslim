@@ -1,7 +1,8 @@
 // Word meanings (reply 0032 D-11; board WordByWord): the whole screen stays off (WORD_MEANINGS_SOURCE) until Talal's
 // registration with the King Fahd Quran Complex brings the data. No data from any other source: the tests put their
 // own sample on window.__wordMeaningsTest before the page loads, and only then does the screen render.
-import { lazy, Suspense } from 'react'
+import { lazy, Suspense, useEffect } from 'react'
+import { navigate } from '../../../quran/route'
 import { WORD_MEANINGS_SOURCE } from '../flags'
 import { SourceLine, ToolHead, useTools } from '../ToolParts'
 
@@ -13,8 +14,15 @@ export const wordsAvailable = () => WORD_MEANINGS_SOURCE === 'on' || !!testSampl
 
 // Until then, in a build with VITE_POLISH_EMPTY=on only, the premium design's waiting page (relay/w1/topics/
 // empty-screens-premium.md B9 item 4; polish/empty/WordsEmpty.tsx): our ayah's words and «تظهر المعاني بعد وصول بيانات
-// مجمع الملك فهد», no meaning. Off, the branch is dead code and not in the build, and the screen is empty as it was.
+// مجمع الملك فهد», no meaning. Off, the branch is dead code and not in the build, and the address opens the home page (HomeInstead).
 const Waiting = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/empty/WordsEmpty')) : null
+
+/** Nothing in the app leads here while the source is off; an old or typed address opens the home page instead of a page
+ *  with nothing on it (final-review-1224 أ4.5). */
+function HomeInstead() {
+  useEffect(() => navigate('/', { replace: true }), [])
+  return null
+}
 
 export function WordByWord() {
   const { s } = useTools()
@@ -25,7 +33,7 @@ export function WordByWord() {
         <Waiting />
       </Suspense>
     )
-  if (!wordsAvailable() || !sample) return null
+  if (!wordsAvailable() || !sample) return <HomeInstead />
   return (
     <>
       <ToolHead title={s.wordsTitle} />

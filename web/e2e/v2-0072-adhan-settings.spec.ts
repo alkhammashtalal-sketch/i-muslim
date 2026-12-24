@@ -7,6 +7,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
 import { openSettings } from './helpers/look'
+import { rawControls } from './helpers/raw-controls'
 
 const SHOTS = process.env.ADHAN_SHOTS ?? ''
 const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
@@ -136,6 +137,10 @@ for (const lang of ['ar', 'en', 'ur'] as const) {
     expect(refused.length).toBeGreaterThan(0)
     expect(refused.every((r) => r === 0), JSON.stringify(refused)).toBe(true)
     if (SHOTS) await sec.screenshot({ path: `${SHOTS}/adhan-iqama-${lang}.png` })
+
+    // The iqama's five list boxes in the app's own look, as every control here (final-review-1224 أ4.2).
+    await expect(sec.locator('select.adhan-select').first()).toBeVisible()
+    expect(await page.evaluate(rawControls)).toEqual([])
 
     // Nothing wider than the screen, and every label and hint 12 px from the card's edges.
     const wide = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)

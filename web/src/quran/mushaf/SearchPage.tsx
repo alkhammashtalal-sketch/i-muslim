@@ -3,6 +3,7 @@ import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
 import { navigate, mushafPagePath } from '../route'
 import { addMushafFont, loadMushaf, mushafFamily, mushafInfo, type MushafData } from '../uthmani'
+import { IcSearch } from '../../v2/reading/icons'
 import { PageHead } from '../../v2/reading/ui'
 import { useSuras } from '../../v2/reading/useSuraNames'
 import { ROOTS } from './root-strings'
@@ -101,17 +102,19 @@ export function SearchPage() {
           </button>
         ))}
       </div>
-      <input
-        className="field"
-        type="search"
-        dir="rtl"
-        lang="ar"
-        value={q}
-        onChange={(e) => setQ(e.target.value)}
-        placeholder={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
-        aria-label={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
-        data-testid="quran-search"
-      />
+      <div className="rd-search" role="search" dir="rtl">
+        <IcSearch />
+        <input
+          type="search"
+          dir="rtl"
+          lang="ar"
+          value={q}
+          onChange={(e) => setQ(e.target.value)}
+          placeholder={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
+          aria-label={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
+          data-testid="quran-search"
+        />
+      </div>
       {tab === 'root' ? (
         roots === 'missing' ? (
           <p className="small" role="status">
