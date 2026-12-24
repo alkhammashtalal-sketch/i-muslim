@@ -33,6 +33,8 @@ const DownloadsPremium = import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(()
 // well; in any other build each is null (v2/in-style.tsx).
 const RecitersInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../theme/reciters/RecitersInk')) : null
 const DownloadsInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../theme/reciters/DownloadsInk')) : null
+// «محفوظاتي» in «حبر» (theme/reader/SavedInk.tsx), with its three tabs, so beside the premium one.
+const SavedInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../theme/reader/SavedInk')) : null
 
 type Props = {
   sura?: number
@@ -109,14 +111,17 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     if (page === 'search') return <SearchPage />
     if (page === 'hifz') return <HifzPlan />
     // The reader's own pages (reply 0032 C): saved, my portion, reciters.
-    if (page === 'saved')
-      return import.meta.env.VITE_POLISH_ASK === 'on' && SavedWithAnswers ? (
-        <Suspense fallback={null}>
-          <SavedWithAnswers />
-        </Suspense>
-      ) : (
-        <Saved />
-      )
+    if (page === 'saved') {
+      const ornate =
+        import.meta.env.VITE_POLISH_ASK === 'on' && SavedWithAnswers ? (
+          <Suspense fallback={null}>
+            <SavedWithAnswers />
+          </Suspense>
+        ) : (
+          <Saved />
+        )
+      return SavedInk ? <InStyle ink={<SavedInk />} ornate={ornate} /> : ornate
+    }
     if (page === 'ward') return <Ward />
     if (page === 'reciters') {
       const ornate =
