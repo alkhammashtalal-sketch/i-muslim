@@ -6,7 +6,7 @@
 // no card. Pure functions: worker/test/ramadan-0072.test.ts.
 import { hijriParts } from '../../../daily/hijri'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../daily/prayer'
-import { NO_EIDS, dayWord, ramadanDay, type Eids } from '../../../occasions/eid-rule'
+import { NO_EIDS, ramadanMayGoOn, type Eids } from '../../../occasions/eid-rule'
 import { governingDay, type DayTimes, type SwitchAt } from '../../../occasions/engine'
 
 const DAY = 86_400_000
@@ -91,18 +91,15 @@ export function ramadanShownState(now: Date, timeZone: string, offset: number, s
   const civil = ramadanState(today, offset)
   const gov = ramadanState(day, offset)
   if (!civil || !gov) return civil ?? gov
-  for (const d of [day, today]) {
-    const w = dayWord(d, offset, eids)
-    const n = ramadanDay(d, eids.kingdom ?? offset)
-    if (!w || w.announced || w.h.month !== 10 || n < 1 || n > 30) continue
-    const last = ramadanState(addDays(d, -w.h.day), offset)
-    if (last?.phase === 'ramadan') return { ...last, today, phase: 'off', dayN: undefined }
-  }
   const inGov = gov.phase === 'ramadan'
   const inCivil = civil.phase === 'ramadan'
+  if (shown && (inGov || inCivil)) return inGov ? gov : civil
+  for (const d of [day, today]) {
+    const h = ramadanMayGoOn(d, offset, eids) && hijriOf(d, offset)
+    const last = h && ramadanState(addDays(d, -h.day), offset)
+    if (last && last.phase === 'ramadan') return { ...last, today, phase: 'off', dayN: undefined }
+  }
   // Outside the month by both: exactly as before the engine (Sha'ban's countdown by the civil day).
-  if (!inGov && !inCivil) return civil
-  if (shown) return inGov ? gov : civil
   if (!inCivil) return civil
   if (!inGov) return gov
   return { ...gov, phase: 'off', dayN: undefined }

@@ -225,9 +225,12 @@ describe('the Ramadan page and card through the engine (ramadan-model.ts ramadan
     expect(st(t, true)).toMatchObject({ phase: 'ramadan', dayN: 1 })
     expect(st(t, false)).toMatchObject({ phase: 'shaban', daysLeft: 1 })
   })
-  it('the last day after Maghrib: over once applied; the last day while a reading holds it', () => {
+  it('the last day after Maghrib: over once applied and announced; the last day while a reading holds it', () => {
     const t = new Date(maghribOf('2027-03-08') + 5 * 60_000)
-    expect(st(t, false)).toMatchObject({ phase: 'before' })
+    // (nobody has said yet that it was the last: quiet, not a count to the next one; the reviewer's note of 24 December,
+    // moon-word-1224.test.ts)
+    expect(st(t, false)).toMatchObject({ phase: 'off', dayN: undefined, ramadan: { year: 1448 } })
+    expect(ramadanShownState(t, TZ, 0, false, times, 'maghrib', { fitr: ymd('2027-03-09'), adha: null, kingdom: 0 })).toMatchObject({ phase: 'before' })
     expect(st(t, true)).toMatchObject({ phase: 'ramadan', dayN: 29 })
   })
   it('turned off by the server in the month: «off», no day, no card', () => {

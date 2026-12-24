@@ -26,21 +26,22 @@ afterAll(() => {
   vi.useRealTimers()
 })
 type Sent = { notifications: { title: string; body: string; extra: { at: number } }[]; moon?: MoonNative }
-/** One open of the page on an iPhone before iOS 26 (device.ts ctxOf, then reschedule): what the native side is given. */
-async function open(now: number, o: { place?: typeof RIYADH; suhoor?: boolean; extra?: Record<string, boolean>; global: number }) {
+/** One open of the page on an iPhone before iOS 26 (device.ts ctxOf, then reschedule): what the native side is given. `eids`: as
+ *  the app knows them for a person of the Kingdom (none given: nothing known). */
+async function open(now: number, o: { place?: typeof RIYADH; suhoor?: boolean; extra?: Record<string, boolean>; global: number; eids?: object }) {
   vi.setSystemTime(now)
   const place = o.place ?? RIYADH
   const offset = totalOffset(0, o.global)
   const prefs = normalizeSuhoor({ on: !!o.suhoor } as never)
   const side = await suhoorSide(
-    { place, method: 'UmmAlQura' as never, asr: 'standard' as never, adjust: undefined, offset, server: { user: 0, global: o.global, hijriUrl: 'https://api.test/api/config/hijri', globalAt: now, occasions: undefined }, lang: 'ar', platform: 'ios', stop: 'إيقاف', idOf: (d: Parameters<typeof alertId>[0]) => alertId(d, 'suhoor') } as never,
+    { place, method: 'UmmAlQura' as never, asr: 'standard' as never, adjust: undefined, offset, server: { user: 0, global: o.global, hijriUrl: 'https://api.test/api/config/hijri', globalAt: now, occasions: undefined }, eids: o.eids, lang: 'ar', platform: 'ios', stop: 'إيقاف', idOf: (d: Parameters<typeof alertId>[0]) => alertId(d, 'suhoor') } as never,
     { load: () => prefs, now: () => new Date(now), used: () => true, markUsed: () => undefined, available: async () => ({ supported: false, auth: 'denied' }), configure: async () => undefined } as never,
   )
   let got: Sent = { notifications: [] }
   const api = { checkPermissions: async () => ({ display: 'granted' }), apply: async (x: Sent) => void (got = x) }
   const alerts = { bells: [], ward: false, extra: { ...EXTRA_DEFAULTS, ...o.extra }, ...(o.extra ? { occasions: { on: true, off: [] } } : {}) }
   const moon = { user: 0, global: o.global, globalAt: now, hijriUrl: 'https://api.test/api/config/hijri' }
-  await reschedule(api as never, alerts as never, { place, method: 'UmmAlQura', asr: 'standard', lang: 'ar', platform: 'ios', hijriOffset: offset, suhoor: side.alerts, suhoorLater: side.later, moon } as never, new Date(now))
+  await reschedule(api as never, alerts as never, { place, method: 'UmmAlQura', asr: 'standard', lang: 'ar', platform: 'ios', hijriOffset: offset, eids: o.eids, suhoor: side.alerts, suhoorLater: side.later, moon } as never, new Date(now))
   return got
 }
 describe('the suhoor of 30 Ramadan, for whoever turned on the suhoor alone (before iOS 26)', () => {
@@ -54,6 +55,22 @@ describe('the suhoor of 30 Ramadan, for whoever turned on the suhoor alone (befo
       expect(x.notifications.filter((n) => show(n.extra.at).startsWith('2027-03-09'))).toEqual([])
     }
     expect(opened).toEqual(['23 Feb', '25 Feb', '27 Feb'])
+  })
+})
+describe('the same for a person of the Kingdom, who is not left asleep on it (occasions/eid-rule.ts; native/suhoor.ts ramadanFast)', () => {
+  it('9 March 2027, nothing announced: set now with what to do either way; under −1, the month completed, its ordinary words are ready', async () => {
+    const now = riyadh(2027, 3, 1)
+    const x = await open(now, { suhoor: true, global: 0, eids: { fitr: null, adha: null, at: now, kingdom: 0 } })
+    const that = (t: number) => show(t).startsWith('2027-03-09')
+    expect(x.notifications.filter((n) => that(n.extra.at)).map((n) => n.body.split('\n')[0])).toEqual(['إن أُعلن العيد فلا صيام اليوم، وإلا فأكمل الثلاثين'])
+    const rows = (x.moon?.items ?? []).filter((i) => i.kind === 'suhoor' && that(i.at)).map((i) => [i.globals.includes(0), i.globals.includes(-1), /^إن أُعلن العيد/.test(String(i.notification.body))])
+    expect(rows).toEqual(expect.arrayContaining([[true, false, true], [false, true, false]]))
+    expect(rows).toHaveLength(2)
+    // and nothing on the 10th under any number: no thirty-first
+    expect([...x.notifications.map((n) => n.extra.at), ...(x.moon?.items ?? []).filter((i) => i.kind === 'suhoor').map((i) => i.at)].filter((t) => show(t).startsWith('2027-03-10'))).toEqual([])
+    // the Eid announced: gone
+    const eid = await open(riyadh(2027, 3, 8, 20), { suhoor: true, global: 0, eids: { fitr: { y: 2027, m: 3, d: 9 }, adha: null, at: riyadh(2027, 3, 8, 20), kingdom: 0 } })
+    expect([...eid.notifications.map((n) => n.extra.at), ...(eid.moon?.items ?? []).map((i) => i.at)].filter(that)).toEqual([])
   })
 })
 describe('east of Riyadh', () => {

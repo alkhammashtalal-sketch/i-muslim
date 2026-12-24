@@ -148,6 +148,13 @@ export function ramadanDay(day: Ymd, offset: number): number {
   const last = raw(plus(day, -h.day), offset)
   return last?.month === 9 ? last.day + h.day : 0
 }
+/** Whether a day the calendar already gives to Shawwal may still be of Ramadan: no Eid is announced, and the Kingdom's calendar (the
+ *  person's own where its announcements are not theirs) has it within the month's thirty. The month is over by the announcement. */
+export function ramadanMayGoOn(day: Ymd, offset: number, eids: Eids): boolean {
+  const w = dayWord(day, offset, eids)
+  const n = ramadanDay(day, eids.kingdom ?? offset)
+  return !!w && !w.announced && w.h.month === 10 && n > 0 && n <= 30
+}
 /** The thirtieth day from Ramadan's first by the Kingdom's calendar (the person's own where its announcements are not theirs),
  *  whether the calendar calls it «٣٠ رمضان» or «١ شوال»: `doubt`, it is the month's last or the Eid, and nobody has said which;
  *  `told`, the server has said that the month is thirty (Shawwal named, worker/src/hijri-file.ts). Null: another day, or the
