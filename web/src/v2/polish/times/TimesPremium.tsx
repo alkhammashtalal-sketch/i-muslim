@@ -58,7 +58,9 @@ export default function TimesPremium({ v }: { v: TimesView }) {
   const rtl = langMeta(lang).dir === 'rtl'
   const { place, placeName, state, now, t, tz, prefs } = v
   const ink = useTpInk()
-  const hijri = hijriWritten(now, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz)
+  // the one Hijri date of the app: the reader's own shift and the announced months, as in the calendar
+  const hijriOffset = useHijriOffset()
+  const hijri = hijriWritten(now, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz, hijriOffset)
   const greg = gregorianText(now, lang, { day: 'numeric', month: 'long' }, tz)
   const [forbiddenOpen, setForbiddenOpen] = useState(false)
   const { method } = prefs

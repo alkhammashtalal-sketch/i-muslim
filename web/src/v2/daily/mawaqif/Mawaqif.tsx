@@ -138,7 +138,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
             </p>
           )}
           <a className="mq-src-link" href={hadeethEncUrl(item.hadith, lang)} target="_blank" rel="noopener">
-            {fill(s.hadithNo, { n: num(Number(item.hadith), lang) })}
+            {fill(s.hadithNo, { n: digitsIn(item.hadith, lang) })}
           </a>
         </>
       )}

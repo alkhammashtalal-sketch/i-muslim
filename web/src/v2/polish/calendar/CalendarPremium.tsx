@@ -480,7 +480,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
           .join(sep),
       mineOn: (d) => its(d).length > 0,
       fastedOn,
-      hijriToday: hijriWritten(shift(today), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) ?? '',
+      hijriToday: hijriWritten(today, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? '',
       gregorianToday: gregorianText(today, lang, { day: 'numeric', month: 'long', year: 'numeric' }),
       tomorrow: tLine && { date: tomorrow, text: tLine.text, sighting: tLine.sighting ?? null, kind: tomorrowFast?.kind ?? null, label: `${tLine.text}${tLine.sighting ? `${sep}${tLine.sighting}` : ''}${sep}${f.opens}` },
       next,

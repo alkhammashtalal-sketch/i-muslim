@@ -50,7 +50,9 @@ export default function TimesInk({ v }: { v: TimesView }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const { place, placeName, state, now, tz } = v
-  const hijri = hijriWritten(now, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz)
+  // the one Hijri date of the app: the reader's own shift and the announced months, as in the calendar
+  const hijriOffset = useHijriOffset()
+  const hijri = hijriWritten(now, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz, hijriOffset)
   const greg = gregorianText(now, lang, { day: 'numeric', month: 'long' }, tz)
   return (
     <InkPage title={s.timesTitle} testId="times-ink" className="ti" frames={TIMES_FRAMES}>

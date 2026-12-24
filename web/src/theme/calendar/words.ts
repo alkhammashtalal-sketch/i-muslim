@@ -7,7 +7,6 @@ import { RAMADAN } from '../../v2/daily/ramadan/strings-ramadan'
 import type { Upcoming } from '../../v2/polish/calendar/cal-premium-model'
 import { CALENDAR_PREMIUM } from '../../v2/polish/calendar/strings-calendar-premium'
 
-const DAY = 86_400_000
 const capital = (x: string) => x.charAt(0).toLocaleUpperCase() + x.slice(1)
 
 /** «اليوم», «غدًا» or «بعد ٩ أيام». */
@@ -24,7 +23,7 @@ export function upcomingWords(u: Upcoming, offset: number, lang: Lang): { name: 
   const name = u.kind === 'white' ? occ.names.white_days : u.kind === 'ramadan' ? fill(RAMADAN[lang].yearTitle, { y: num(u.year, lang) }) : occ.names[u.key]
   const sub =
     u.kind === 'white'
-      ? fill(CALENDAR_PREMIUM[lang].dayRange, { from: num(13, lang), to: num(15, lang), month: hijriWritten(new Date(u.from.getTime() + offset * DAY), lang, { month: 'long' }) ?? '' })
+      ? fill(CALENDAR_PREMIUM[lang].dayRange, { from: num(13, lang), to: num(15, lang), month: hijriWritten(u.from, lang, { month: 'long' }, undefined, offset) ?? '' })
       : longDate(u.first, lang)
   return { name, sub, at }
 }

@@ -17,6 +17,7 @@ import { METHODS, ymdIn, type DayTimes, type Method } from '../../daily/prayer'
 import { useI18n } from '../../i18n'
 import { forbiddenQuotes, shownQuote, type Quote } from './fatwas'
 import { duration, fill, hijriWritten, gregorianText, num, timeOf } from './format'
+import { useHijriOffset } from './hijri-offset'
 import { IcBook, IcChevron, IcPin } from './icons'
 import { Privacy, Screen } from './Screen'
 import { InStyle } from '../in-style'
@@ -251,7 +252,9 @@ export function PrayerTimes() {
     alertsChanged(lang)
   }
 
-  const hijri = hijriWritten(now, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz)
+  // the one Hijri date of the app: the reader's own shift and the announced months, as in the calendar
+  const hijriOffset = useHijriOffset()
+  const hijri = hijriWritten(now, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz, hijriOffset)
   const greg = gregorianText(now, lang, { day: 'numeric', month: 'long' }, tz)
 
   // The place, the explainer and the method's sheets: the same in both designs.
