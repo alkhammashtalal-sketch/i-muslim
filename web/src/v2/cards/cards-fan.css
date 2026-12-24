@@ -183,7 +183,9 @@
    equal buttons, «شارك» the filled one, 16 px corners. Each its icon beside its label, as on the board, while the label
    fits; where it does not (a longer language, a narrow phone, a large text size) the icon goes over the label and the
    label takes a second line, so the row holds in all 32 languages down to 320 px (reading.css stacks .rd-share-buttons
-   under 360 px: not this row). */
+   under 360 px: not this row). A word longer than its button («Поделиться» at a large text size) takes two lines too, by
+   its hyphen where the phone knows the language's: `anywhere`, for with `break-word` the label kept the whole word's width
+   and ran out over the button's edge. */
 .cd-buttons,
 .rd-share-buttons.cd-buttons {
   flex-direction: row;
@@ -207,7 +209,7 @@
   line-height: 1.35;
   text-align: center;
   white-space: normal;
-  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
   hyphens: auto;
 }
 .cd-buttons > button > svg {

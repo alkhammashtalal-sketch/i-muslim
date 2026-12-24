@@ -24,3 +24,8 @@
   line-height: 1.75;
   overflow-wrap: break-word;
 }
+/* The recordings' pages are written as their addresses (decision 425), one of them a word of fifty letters: it breaks
+   where the line ends. It ran out past the screen, and the whole page moved sideways under the finger. */
+.about-pages .text-link {
+  overflow-wrap: anywhere;
+}

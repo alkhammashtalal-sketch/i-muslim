@@ -136,12 +136,13 @@ jobs:
             web/test-results/
             shots/
           retention-days: 14
-      - name: Specs GitHub cannot run (they need files outside git), to run on the Mac
+      - name: Specs GitHub cannot run, or not whole (files outside git, the native build, the Mac's letters), to run on the Mac
         if: always() && matrix.shard == 1
         run: |
           cd web
           LIST=$(node scripts/gate-specs.mjs data $RELEASE_FLAGS)
-          [ -n "$LIST" ] || exit 0
-          echo "::notice title=Not checked here::$(echo "$LIST" | wc -l | tr -d ' ') specs are skipped for want of files outside git; run them on the Mac"
-          { echo "### Skipped here for want of files outside git (run on the Mac)"; echo "$LIST" | sed 's/^/- /'; echo "### Some of their tests skipped here for the same reason"; node scripts/gate-specs.mjs data-part $RELEASE_FLAGS | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
+          PART=$(node scripts/gate-specs.mjs data-part $RELEASE_FLAGS)
+          [ -n "$LIST$PART" ] || exit 0
+          echo "::notice title=Not checked here::$(echo "$LIST" | grep -c .) specs are skipped for want of files outside git, and $(echo "$PART" | grep -c .) in part; run them on the Mac"
+          { echo "### Skipped here for want of files outside git (run on the Mac)"; echo "$LIST" | sed 's/^/- /'; echo "### Some of their tests skipped here: files outside git, the native build, or the ink (run on the Mac)"; echo "$PART" | sed 's/^/- /'; } >> "$GITHUB_STEP_SUMMARY"
       - run: test ! -f failed.txt

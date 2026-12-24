@@ -444,3 +444,9 @@ a.book-link {
   color: inherit;
   text-underline-offset: 3px;
 }
+/* in a line of text its target is taller than the line (axe's target-size; the Names' source lines were 20 px): an
+ * inline box's padding takes no room in the line, so nothing moves */
+a.book-link:not(.sr-foot-btn):not(.text-link) {
+  padding-top: 8px;
+  padding-bottom: 8px;
+}

@@ -4,6 +4,7 @@ import { expect, test, type Locator, type Page } from '@playwright/test'
 import { HOME } from '../src/v2/home/strings'
 import { HOME_CARDS } from '../src/v2/home/yourday/strings'
 import { SHORTCUTS } from '../src/v2/daily/shortcuts/strings-shortcuts'
+import en from '../src/i18n/en'
 import { namesRoute } from './names-stub'
 
 // «يومك» as cards (add-on 0072-add161 §2; the coordinator's choices by Talal's mandate, 0072-add163 §1), on a preview
@@ -170,6 +171,23 @@ const signature = (page: Page) =>
     return out
   })
 
+/** The reference's ayah line in its parts: the card's title, the sura's title, its order and count, the ayah, the rest. */
+const AYAH_LINE = {
+  ar: /^(article\.dc-ayah-card\S* آية اليوم)(.+)(ترتيبها ١آياتها ٧)(.+)( ١صفحة ١.*)$/,
+  en: /^(article\.dc-ayah-card\S* Ayah of the day)(.+)(Surah 17 ayat)(.+)( ١Page 1.*)$/,
+}
+/** The reference's lines as this build writes the ayah (add-on 0072-add167, src/quran/mushaf-ayah): the King Fahd
+ *  Complex's sura title and words where the build has the Complex's file (public/uthmani/hafs.json, made from files
+ *  outside git), as the reference build had; where it has not, as on GitHub, what the card shows then: the sura's name and
+ *  (أ)'s own text, here the sample's. Every other word of the line, and every other line, is the reference's. */
+async function asBuilt(page: Page, lang: 'ar' | 'en', lines: string[]) {
+  const file = await page.request.get('/uthmani/hafs.json')
+  if (file.ok() && /json/.test(file.headers()['content-type'] ?? '')) return lines
+  const q = firstLine('quran.sample.jsonl') as { sura: number; sura_name: string; text: string }
+  const name = lang === 'ar' ? `سورة ${q.sura_name}` : fill(en.suraNum, { n: q.sura })
+  return lines.map((l) => l.replace(AYAH_LINE[lang], (_, title, _sura, counts, _ayah, rest) => title + name + counts + q.text + rest))
+}
+
 const cardOrder = (page: Page) => page.locator('.yd-frame').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
 const visible = async (l: Locator) => (await l.count()) > 0 && (await l.first().isVisible())
 
@@ -227,7 +245,8 @@ for (const [lang, width] of COMBOS) {
       const noTiles = (l: string) => (/sc-shortcuts\[shortcuts\]/.test(l) ? l.replace(/\].*$/, ']') : l)
       // and «الحديث القدسي لليوم» (add-on 0072-add218, after the reference build) after «هو الله»
       const later = (l: string) => /\[qudsi-compact\]/.test(l)
-      expect(now.filter((s) => !added.includes(s) && !later(s)).map(noTiles)).toEqual(ref.sections[`${lang}-${width}`].map(RENAMED).map(noTiles))
+      const want = await asBuilt(page, lang, ref.sections[`${lang}-${width}`].map(RENAMED))
+      expect(now.filter((s) => !added.includes(s) && !later(s)).map(noTiles)).toEqual(want.map(noTiles))
       // «+ أضف كرتًا» after the fixed sections, before the foot line
       const at = (re: RegExp) => now.findIndex((s) => re.test(s))
       expect(at(/\[yd-add\]/)).toBeGreaterThan(at(/home-sections/))

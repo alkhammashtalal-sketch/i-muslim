@@ -119,11 +119,20 @@ async function worst(page: Page, box: Box, colour: number[]) {
   const y0 = Math.ceil(box.y * dpr) / dpr
   const x1 = Math.floor((box.x + box.width) * dpr) / dpr
   const y1 = Math.floor((box.y + box.height) * dpr) / dpr
-  const { px } = await pixels(page, await page.screenshot({ clip: { x: x0, y: y0, width: x1 - x0, height: y1 - y0 } }))
+  const { px, w, h } = await pixels(page, await page.screenshot({ clip: { x: x0, y: y0, width: x1 - x0, height: y1 - y0 } }))
   const rs: number[] = []
-  for (let i = 0; i < px.length; i += 4) rs.push(ratio(colour, [px[i], px[i + 1], px[i + 2]]))
+  let least = Infinity
+  let where = ''
+  let under = 0
+  for (let i = 0; i < px.length; i += 4) {
+    const r = ratio(colour, [px[i], px[i + 1], px[i + 2]])
+    rs.push(r)
+    if (r < 4.5) under++
+    // the pixel itself, said with a failure: its place in the box and its colour
+    if (r < least) [least, where] = [r, `the pixel ${(i / 4) % w}, ${Math.floor(i / 4 / w)} of ${w} × ${h} is rgb(${px[i]}, ${px[i + 1]}, ${px[i + 2]})`]
+  }
   rs.sort((a, b) => a - b)
-  return { min: rs[0], p5: rs[Math.floor(rs.length * 0.05)] }
+  return { min: rs[0], p5: rs[Math.floor(rs.length * 0.05)], where: `${where}; ${under} under 4.5` }
 }
 /** The corner regions M1 and M2 on both sides (Team B §6), and the shamsa's box, in page pixels. */
 async function regions(page: Page) {
@@ -150,7 +159,7 @@ const CORNER_INK = [0xf4, 0xec, 0xd8]
 
 /** T6 on the page as it is now: the corner regions and texts, and the disc's three texts. */
 async function contrastGate(page: Page, label: string) {
-  const out: Record<string, { min: number; p5: number }> = {}
+  const out: Record<string, { min: number; p5: number; where: string }> = {}
   const texts = await page.locator('.day-date .dd-corner').evaluateAll((els) => els.map((e) => e.getBoundingClientRect().toJSON()))
   const disc: Record<string, Box & { ink: number[] }> = {}
   for (const sel of ['.dc-day', '.dc-month', '.dc-year']) {
@@ -164,7 +173,7 @@ async function contrastGate(page: Page, label: string) {
   for (const [i, b] of texts.entries()) out[`text-${i}`] = await worst(page, { x: b.x, y: b.y, width: b.width, height: b.height }, CORNER_INK)
   for (const [sel, b] of Object.entries(disc)) out[sel] = await worst(page, b, b.ink)
   await tag.evaluate((t) => t.remove())
-  for (const [k, v] of Object.entries(out)) expect(v.min, `${label} ${k}: the worst pixel`).toBeGreaterThanOrEqual(k === '.dc-day' ? 3 : 4.5)
+  for (const [k, v] of Object.entries(out)) expect(v.min, `${label} ${k}: the worst pixel (${v.where})`).toBeGreaterThanOrEqual(k === '.dc-day' ? 3 : 4.5)
   return out
 }
 
