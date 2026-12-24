@@ -48,6 +48,10 @@
 .rp-khatma h2 {
   margin: 0 0 4px;
 }
+/* no word alone on the last line («الشهر.») */
+.rp-khatma .dt-body {
+  text-wrap: pretty;
+}
 /* the buttons' words centred by their ink (CLAUDE.md §8): ink-centre.ts sets --ink-x/--ink-y, the paddings' sums kept */
 .rp-khatma .dt-btn {
   padding: calc(4px + var(--ink-y, 0px)) calc(18px - var(--ink-x, 0px)) calc(4px - var(--ink-y, 0px)) calc(18px + var(--ink-x, 0px));
