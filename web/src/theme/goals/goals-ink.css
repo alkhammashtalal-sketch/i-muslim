@@ -1,0 +1,425 @@
+/* «أهدافي» in «حبر» (all-pages-1224/screens/goals.png and its code, models_gli.py under pages.py; goals/ink/addendum.md): what
+ * is this page's own over the kit (theme/kit/kit.css), read with it alone. The app's own cards and sheets shown here
+ * (Ramadan's, «قضاء الصيام», «حالي اليوم», «أضف هدفًا», a goal's reminder: daily/today.css, wird/wird.css,
+ * daily/goal-reminder.css) lose their card, their fills and the squares behind their icons; every word of them stays. */
+.gi-intro {
+  margin: 17px 0 0;
+  font-size: 0.84375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.gi-intro b {
+  font-weight: 500;
+  color: var(--text);
+}
+.gi-sub {
+  margin: 14px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ---------- The five ---------- */
+.gi-five {
+  margin-top: 18px;
+  padding: 18px 0 16px;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.gi-five-h {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 12px;
+}
+.gi-five-h h2,
+.gi .dt-card h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text);
+}
+/* the letters that are not Arabic: Plex, at the same presence */
+[dir='ltr'] .gi-five-h h2,
+[dir='ltr'] .gi .dt-card h2 {
+  font-family: var(--font-ui);
+  font-size: 1.1875rem;
+  line-height: 1.4;
+}
+.gi-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  margin: -8px 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: start;
+  cursor: pointer;
+}
+.gi-state-ic {
+  display: grid;
+  flex: none;
+}
+.gi-state-ic svg {
+  width: 15px;
+  height: 15px;
+}
+.gi-hide {
+  margin: -8px -12px -8px -8px;
+  color: var(--muted);
+}
+[dir='ltr'] .gi-hide {
+  margin: -8px -8px -8px -12px;
+}
+.gi-stars {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0 4px;
+  /* the first and the last star near the page's sides, as the board */
+  margin: 16px -5px 0;
+}
+.gi-star {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+  min-height: 70px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+.gi-star .ik-star:not(.is-now) {
+  color: var(--muted);
+}
+.gi-star-t {
+  max-width: 100%;
+  font-size: 0.84375rem;
+  font-weight: 500;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.gi-star.is-done {
+  color: var(--text);
+}
+.gi-star.is-next,
+.gi-star.is-next .ik-star:not(.is-now) {
+  color: var(--gold-dark);
+}
+.gi-count {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 14px;
+}
+.gi-count .gi-sub {
+  margin: 0;
+}
+.gi-count-n {
+  flex: none;
+  font-family: var(--font-display);
+  font-size: 2.875rem;
+  font-weight: 600;
+  line-height: 1.05;
+  color: var(--gold-dark);
+}
+[dir='ltr'] .gi-count-n {
+  font-family: var(--font-ui);
+  font-size: 2.25rem;
+}
+.gi-count-t b {
+  display: block;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.gi-count-t span {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+/* this month's days: plain numbers, a gold ring round those all five were done */
+.gi .wd-month {
+  margin-top: 12px;
+}
+.gi .wd-month-days {
+  gap: 2px 4px;
+}
+.gi .wd-month-days li {
+  justify-self: center;
+  width: 2rem;
+  min-height: 2rem;
+  border-radius: 50%;
+  line-height: 1.2;
+}
+.gi .wd-month-days li.is-full {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* ---------- The goals ---------- */
+.gi-goal {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  border-bottom: 1px solid var(--hair);
+}
+.gi-goal .ik-check,
+.gi-goal .gi-x {
+  margin-top: 7px;
+  margin-inline-start: -10px;
+}
+.gi-goal-t {
+  flex: 1;
+  min-width: 0;
+  padding: 14px 0 17px;
+}
+.gi-goal-t p {
+  margin: 0;
+}
+.gi-goal-t .gi-note {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  white-space: pre-line;
+  color: var(--muted);
+}
+.gi-goal-t .ik-bar {
+  margin-top: 8px;
+}
+.gi-wait {
+  display: block;
+  height: 54px;
+}
+.gi-own {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.gi-own svg {
+  flex: none;
+}
+.gi .ik-chips.is-wrap {
+  row-gap: 8px;
+}
+.gi-edit {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0 0;
+}
+
+/* ---------- The app's own cards here: between hairlines ---------- */
+.gi .dt-card {
+  gap: 6px;
+  margin: 18px 0 0;
+  padding: 18px 0 14px;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.gi .dt-card + .dt-card,
+.gi .dt-card + .gi-five,
+.gi .gi-five + .dt-card {
+  margin-top: 0;
+  border-top: 0;
+}
+.gi .dt-row-sub,
+.gi .dt-note {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.gi .wd-q {
+  font-weight: 500;
+}
+.gi .wd-big {
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  line-height: 1.3;
+}
+[dir='ltr'] .gi .wd-big {
+  font-family: var(--font-ui);
+  font-size: 1.25rem;
+}
+.gi .wd-round {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.gi .dt-chip {
+  position: relative;
+  min-height: 36px;
+  padding: 5px 14px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.gi .dt-chip::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.gi .dt-chip[aria-pressed='true'] {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  color: var(--text);
+  font-weight: 600;
+}
+.gi .wd-src {
+  color: var(--muted);
+}
+.gi .wd-src b {
+  font-weight: 500;
+  color: var(--text);
+}
+.gi .wd-how {
+  margin-top: 10px;
+}
+.gi .wd-how-l {
+  font-size: 0.8125rem;
+}
+/* the second button: a hairline; the one filled in a sheet its own (dt-btn-primary) */
+.gi .dt-btn {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--text);
+}
+.gi .dt-btn-primary {
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+}
+/* «أضف تذكيرًا» at the page's head: the app's own way in, quiet beside the stars */
+.gi .gr-new {
+  margin: 16px 0 0;
+}
+.gi .gr-new .dt-btn-primary {
+  min-height: 46px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+}
+.gi .dt-goal-remind {
+  min-height: 36px;
+  margin-top: 12px;
+  padding: 5px 14px;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+  position: relative;
+}
+.gi .dt-goal-remind::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.gi .dt-goal-remind.is-on {
+  color: var(--text);
+}
+.gi .dt-goal-remind svg {
+  width: 16px;
+  height: 16px;
+}
+
+/* ---------- The sheets: «حالي اليوم», «هدف جديد» ---------- */
+.gi .wd-seal {
+  width: 30px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+}
+.gi .wd-opt[aria-checked='true'] .wd-seal {
+  color: var(--text);
+}
+.gi .wd-sheet .wd-src {
+  margin-inline-start: 42px;
+}
+.gi .wd-tick {
+  font-weight: 500;
+}
+.gi .wd-switch::before {
+  border: 1px solid var(--hair);
+  background: transparent;
+}
+.gi .wd-switch::after {
+  box-shadow: none;
+  background: var(--muted);
+}
+.gi .wd-switch[aria-checked='true']::before {
+  background: var(--text);
+}
+.gi .wd-switch[aria-checked='true']::after {
+  background: var(--bg);
+}
+.gi .dt-search input {
+  border: 0;
+  border-radius: 24px;
+  outline: none;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+  padding: 0 18px;
+}
+.gi .dt-search input:focus {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+}
+.gi .dt-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.gi .dt-choice input {
+  -webkit-appearance: none;
+  appearance: none;
+  flex: none;
+  box-sizing: border-box;
+  width: 22px;
+  height: 22px;
+  margin: 0;
+  border: 1.5px solid var(--muted);
+  border-radius: 50%;
+  background: transparent;
+}
+.gi .dt-choice input:checked {
+  border: 7px solid var(--text);
+}
+@media (forced-colors: active) {
+  .gi .dt-chip,
+  .gi .dt-btn,
+  .gi .dt-goal-remind,
+  .gi .wd-round {
+    border: 1px solid ButtonText;
+  }
+  .gi .dt-chip[aria-pressed='true'] {
+    outline: 2px solid Highlight;
+  }
+  .gi .wd-month-days li.is-full {
+    border: 1px solid CanvasText;
+  }
+}

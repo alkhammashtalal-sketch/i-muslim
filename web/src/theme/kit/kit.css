@@ -581,8 +581,120 @@
   padding: 1px 6.14% 0;
 }
 
+/* ---------- A thin bar (bar.tsx) ---------- */
+.ik-bar {
+  display: block;
+  height: 3px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--hair);
+}
+.ik-bar i {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+}
+
+/* ---------- A text link, a row's round check, the privacy line (links.tsx) ---------- */
+.ik-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-decoration: none;
+  cursor: pointer;
+}
+.ik-link svg {
+  flex: none;
+}
+.ik-link-t {
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--hair);
+}
+.ik-check {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--bg);
+  cursor: pointer;
+}
+.ik-check-o {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+/* the empty ring 3 to 1 on the page: it is a control, and says «not yet» */
+.ik-check-o::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.2px var(--muted);
+  opacity: 0.75;
+}
+.ik-check.is-on .ik-check-o {
+  background: var(--text);
+}
+.ik-check.is-on .ik-check-o::before {
+  content: none;
+}
+.ik-priv {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 16px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.ik-priv svg {
+  flex: none;
+}
+
+/* ---------- A page inside the shell's own scroller (shell.ts): it gives its whole room, and the app's bar goes ---------- */
+.shell .ik-host.scroll {
+  gap: 0;
+  overflow: hidden;
+  padding: 0;
+}
+.shell .ik-out {
+  display: none;
+}
+
 /* ---------- Forced colours: what a hairline or a surface said is said by a line ---------- */
 @media (forced-colors: active) {
+  .ik-bar {
+    border: 1px solid CanvasText;
+  }
+  .ik-bar i {
+    background: CanvasText;
+  }
+  .ik-check-o {
+    border: 1px solid ButtonText;
+  }
+  .ik-check.is-on .ik-check-o {
+    background: Highlight;
+    color: HighlightText;
+  }
   .ik-seg,
   .ik-chip,
   .ik-btn,

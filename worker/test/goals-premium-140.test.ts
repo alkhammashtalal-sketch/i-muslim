@@ -30,6 +30,9 @@ vi.stubGlobal('localStorage', store)
 vi.stubGlobal('sessionStorage', new MemStorage())
 vi.stubGlobal('location', new URL('https://example.invalid/today/goals'))
 
+// the occasions' store is the browser's (it has no server snapshot): Ramadan's card, which reads it, is out of season here
+vi.mock('../../web/src/occasions/occasion-store', async (orig) => ({ ...(await orig<object>()), useOccasions: () => [] }))
+
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
@@ -101,15 +104,17 @@ describe('off: the two screens as they were (ramadan-148)', () => {
       expect(src, f).toMatch(/if \(import\.meta\.env\.VITE_POLISH_GOALS === 'on' && Premium\)/)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/goals/m)
     }
-    // nothing else of the app reaches the premium modules
+    // nothing else of the app reaches the premium modules but the page's drawing in «حبر», itself lazy behind both switches
     const hits = execFileSync('git', ['grep', '-l', 'polish/goals', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/goals/')).sort()).toEqual(['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx'])
+    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/goals/')).sort()).toEqual(['web/src/theme/goals/GoalsInk.tsx', 'web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx'])
   })
   it('the base files differ only by the branch and by exports (Prayed.tsx by exports alone)', () => {
     const strip = (s: string) =>
       s
         .replace(/^export (const|function|type) /gm, '$1 ')
         .replace(/import \{ lazy, Suspense, useId/, 'import { useId')
+        // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
+        .replace("import { InStyle } from '../in-style'\n", '')
         .replace(/\n\/\/ «[^\n]*premium design[\s\S]*?\nfunction (WirdPlanBefore|GoalsBefore)\(\) \{/, '\nfunction $1() {')
         .replace(/function (WirdPlanBefore|GoalsBefore)\(/, (_, n) => `function ${n === 'GoalsBefore' ? 'Goals' : 'WirdPlan'}(`)
     for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx', 'web/src/v2/daily/Prayed.tsx']) {

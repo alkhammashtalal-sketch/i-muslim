@@ -46,10 +46,12 @@ type Props = {
   pageRef?: RefObject<HTMLDivElement | null>
   stageRef?: RefObject<HTMLElement | null>
   stage?: HTMLAttributes<HTMLDivElement>
+  /** The page stands in the shell's own main (a reader's page, shell.ts): its words in a plain box, not a second main. */
+  inMain?: boolean
   children: ReactNode
 }
 
-export function InkPage({ title, titleLang, testId, end, onBack = goBack, className, frames, foot, pinned, pageRef, stageRef, stage, children }: Props) {
+export function InkPage({ title, titleLang, testId, end, onBack = goBack, className, frames, foot, pinned, pageRef, stageRef, stage, inMain = false, children }: Props) {
   const { lang } = useI18n()
   const variant = useInkVariant()
   const page = useRef<HTMLDivElement>(null)
@@ -123,9 +125,13 @@ export function InkPage({ title, titleLang, testId, end, onBack = goBack, classN
       </header>
       <div className="ik-body">
         <div {...stage} ref={setScroller} className="dt-screen ik-scroll" data-pinned={pinned ? '' : undefined} data-foot={foot ? '' : undefined}>
-          <main id="main" className="ik-main">
-            {children}
-          </main>
+          {inMain ? (
+            <div className="ik-main">{children}</div>
+          ) : (
+            <main id="main" className="ik-main">
+              {children}
+            </main>
+          )}
         </div>
         {pinned && <div className="ik-pinned">{pinned}</div>}
       </div>

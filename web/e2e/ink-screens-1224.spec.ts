@@ -1,5 +1,6 @@
 // «حبر»'s first screens on the screen itself (all-pages-1224.md; design-system-ink.md §4), in Chrome on a build with the
-// switches on: the times, the month, the adhkar's home on both of its choices, a list, a situation and the reading mode.
+// switches on: the times, the month, the adhkar's home on both of its choices, a list, a situation and the reading mode; the
+// khatma, the goals, «المسلم الجديد» and a step of it, the choice of a prayer, and a step of the prayer, the wudu and the Hajj.
 //   1 every text and every name for a screen reader that «مزخرف» shows is in «حبر», compared by the machine on the same
 //     screen at the same moment (no list of strings here), in Arabic, English, German and Urdu, by day and by night;
 //   2 the contrast of every text on what is really painted under it (the page shot without its letters): 4.5 and over;
@@ -28,6 +29,7 @@ test.setTimeout(900_000)
 
 const AT = { day: '2026-12-15T13:05:00+03:00', night: '2026-12-15T21:38:00+03:00' } as const
 const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'gps', country: 'SA' }
+const NEW_MUSLIM = { 'imuslim.newmuslim.v1': { steps: ['shahada'], plan: { on: true, paused: false, day: 4, seen: [1, 2, 3] }, q: {} } }
 const SCREENS = [
   { key: 'times', route: '/today/times', on: '[data-testid="times-ink"]' },
   { key: 'month', route: '/today/month', on: '[data-testid="month-ink"]' },
@@ -36,11 +38,29 @@ const SCREENS = [
   { key: 'list', route: '/today/adhkar?part=morning&view=list', on: '.al .tool-card' },
   { key: 'situation', route: '/mawaqif/travel', on: '.as .mq-box' },
   { key: 'dhikr', route: '/today/adhkar?part=morning', on: '.af .dhikr-box' },
+  { key: 'ward', route: '/quran/ward', on: '[data-testid="ward-ink"]', store: { 'muslim.reading.v1': { bookmarks: [], notes: [], ward: { days: 30, done: 4, reminder: true, since: '2026-12-10T00:00:00Z' }, favReciters: [] } } },
+  {
+    key: 'goals',
+    route: '/today/goals',
+    on: '[data-testid="goals-ink"]',
+    store: {
+      'muslim.goals.v1': [{ id: 'g1', title: 'صلاة الفجر في المسجد', createdAt: '2026-11-20', doneDays: ['2026-12-02', '2026-12-03', '2026-12-15'], target: 40 }],
+      'muslim.prayed.v1': { full: ['2026-12-02', '2026-12-03'], day: '2026-12-15', prayed: ['fajr'] },
+    },
+  },
+  { key: 'newmuslim', route: '/today/newmuslim', on: '[data-testid="nm-ink"]', store: NEW_MUSLIM },
+  { key: 'nmstep', route: '/today/newmuslim/shahada', on: '[data-testid="nm-ink-step"]', store: NEW_MUSLIM },
+  { key: 'prayers', route: '/today/lesson/prayer', on: '.li .pm-card .ik-star' },
+  { key: 'prayer', route: '/today/lesson/prayer?prayer=fajr&step=2', on: '[data-testid="li-foot"]' },
+  { key: 'wudu', route: '/today/lesson/wudu?step=2', on: '[data-testid="li-foot"]' },
+  { key: 'hajj', route: '/today/lesson/hajj?step=2', on: '[data-testid="li-foot"]' },
 ] as const
-type Screen = { key: string; route: string; on: string }
+type Screen = { key: string; route: string; on: string; store?: Readonly<Record<string, unknown>> }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
 const shown = SCREENS.filter((x) => !ONLY.length || ONLY.includes(x.key))
+/** INK_LANGS=ar,en: the first test in these alone, while one of them is drawn. */
+const SAID = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
 type Style = 'ink' | 'ornate'
 
 /** The three lists where the tree has no rows: the repository's own reviewed segments and counts, for the look alone. */
@@ -72,6 +92,8 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     'imuslim.settings.v1': JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }),
     ...(place ? { 'muslim.place.v1': JSON.stringify(PLACE) } : {}),
     'muslim.style.v1': JSON.stringify({ style, appearance: 'auto' }),
+    // what this phone keeps for the screen itself
+    ...Object.fromEntries(Object.entries(x.store ?? {}).map(([k, v]) => [k, JSON.stringify(v)])),
   }
   const n = ++seeds
   await page.addInitScript(
@@ -102,7 +124,8 @@ test.beforeEach(() => {
 })
 const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt-screen').forEach((e) => (e.scrollTop = 0)))
 
-/** What a page says: its runs of text and its names for a screen reader, the shell's bar apart; and all of it joined. */
+/** What a page says: its runs of text and its names for a screen reader, the shell's two bars apart (a page of the Quran tab
+ *  has its own head in «حبر», with the same title and the same way back); and all of it joined. */
 const words = (page: Page) =>
   page.evaluate(() => {
     const flat = (s: string) => s.replace(/[\s\u00a0\u202f]+/g, ' ').trim()
@@ -111,19 +134,19 @@ const words = (page: Page) =>
     let all = ''
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      if (!p || p.closest('script, style, noscript, .v2-nav')) continue
+      if (!p || p.closest('script, style, noscript, .v2-nav, .column > .topbar')) continue
       all += n.textContent
       const s = flat(n.textContent ?? '')
       if (s && !/^[·✦|–—-]$/.test(s)) runs.push(s)
     }
-    const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav')).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
+    const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav, .column > .topbar')).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
     return { runs, names, all: `${flat(all)} \u0001 ${names.join(' \u0001 ')}` }
   })
 
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0
-  for (const lang of ['ar', 'en', 'de', 'ur'])
+  for (const lang of SAID)
     for (const at of ['day', 'night'] as const)
       for (const x of shown) {
         await open(page, x, { style: 'ornate', lang, at })
@@ -303,7 +326,7 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       })
       if (Math.abs(t.off) > 1) bad.push(`${at}: the title ${t.off.toFixed(1)} from the middle`)
       if (t.top < 47) bad.push(`${at}: the title under the clock, ${t.top.toFixed(1)}`)
-      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in').filter({ visible: true })
+      const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .af-count-in, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn').filter({ visible: true })
       const some = await frames.count()
       for (let i = 0; i < Math.min(some, 14); i++) for (const b of (await inkCentred(page, frames.nth(i), 'both')).bad) bad.push(`${at}: ${b}`)
       const end = await page.evaluate(() => {

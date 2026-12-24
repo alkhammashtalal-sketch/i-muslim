@@ -76,7 +76,8 @@ describe('the switch off: the lessons as they are', () => {
       }
     }
     walk('web/src')
-    expect(hits.sort()).toEqual(['web/src/lessons/LessonScreen.tsx', 'web/src/lessons/lesson-host.tsx'])
+    // and by the lessons' page in «حبر», which reads the look alone (its paintings are the same files)
+    expect(hits.sort()).toEqual(['web/src/lessons/LessonScreen.tsx', 'web/src/lessons/lesson-host.tsx', 'web/src/theme/lessons/LessonsInk.tsx'])
     expect(read('web/src/v2/polish/lessons/look.ts')).toContain('/*#__PURE__*/ createContext')
   })
   it('without opts.premium each lesson asks its figure what it asked before, and nothing new happens', () => {
