@@ -42,6 +42,16 @@ export default function AskInk({ p }: { p: AskPage }) {
     if (turns.length > 1) el?.querySelector('.aq-turn:last-child')?.scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' })
     else if (el) el.scrollTop = 0
   }, [turns.length, last?.id])
+  // the wait is shorter than the screen: once the reply stands in its place, its question goes to the top if the reader has
+  // not moved away from it meanwhile
+  useEffect(() => {
+    const el = stage.current
+    const at = turns.length > 1 && last?.status !== 'loading' && el?.querySelector('.aq-turn:last-child')
+    if (!el || !at) return
+    const from = at.getBoundingClientRect().top - el.getBoundingClientRect().top
+    if (from > 0 && from < el.clientHeight) at.scrollIntoView({ block: 'start', behavior: reduced() ? 'auto' : 'smooth' })
+    // eslint-disable-next-line react-hooks/exhaustive-deps -- the reply's coming alone
+  }, [last?.status])
   return (
     <InkPage
       title={t.navAsk}
