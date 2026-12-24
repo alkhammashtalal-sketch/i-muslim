@@ -1564,7 +1564,7 @@
   "askThis": "Сўраш: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Илмни улашинг",
+  "make": "Карта қилиб улашинг",
   "sheetTitle": "Илмни улашинг",
   "sheetSub": "Тарқатинг",
   "sections": "Бўлимлар",

@@ -1577,7 +1577,7 @@
   "askThis": "Спросить: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Поделитесь знанием",
+  "make": "Поделитесь карточкой",
   "sheetTitle": "Поделитесь знанием",
   "sheetSub": "Расскажите другим",
   "sections": "Разделы",

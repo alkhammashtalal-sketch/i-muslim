@@ -1537,7 +1537,7 @@
   "askThis": "提问：{q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "分享知识",
+  "make": "以卡片分享",
   "sheetTitle": "分享知识",
   "sheetSub": "传播出去",
   "sections": "板块",

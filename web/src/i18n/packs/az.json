@@ -1582,7 +1582,7 @@
   "askThis": "Soruşun: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Elmi paylaş",
+  "make": "Kart kimi paylaş",
   "sheetTitle": "Elmi paylaş",
   "sheetSub": "Yayğınlaşdır",
   "sections": "Bölmələr",
