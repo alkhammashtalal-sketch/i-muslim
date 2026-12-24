@@ -43,9 +43,9 @@ export function useReadingLight() {
 export type ReadingLight = ReturnType<typeof useReadingLight>
 
 /** What is centred by its ink (CLAUDE.md §8; ink-nudge.ts), for the letters of every language: a row's words together; a
- *  row with a switch, its words alone (the switch is in the middle already); the player's two lines; the line of «no
- *  connection». */
-const READ_INK: Record<string, InkAxes> = { '.rdr-row:not(.switch-row)': 'y', '.switch-row > .rdr-row-main': 'y', '.rdr-who': 'y', '.banner': 'y' }
+ *  row with a switch, its words alone (the switch is in the middle already); the bar's two lines, by where the lower one's
+ *  letters end (the ي of a riwaya's name) and as each engine draws them; the player's two; the line of «no connection». */
+const READ_INK: Record<string, InkAxes> = { '.rdr-row:not(.switch-row)': 'y', '.switch-row > .rdr-row-main': 'y', '.rdr-title': 'y', '.rdr-who': 'y', '.banner': 'y' }
 
 /** App.tsx's places for the ground and the two bars. */
 function useSlot(id: string) {
@@ -138,25 +138,28 @@ export function ReadingTop({ sura, name, num, place, riwaya, light, onOptions }:
       <button type="button" className="rdr-btn" onClick={() => navigate('/quran')} aria-label={m.back} data-testid="reading-back">
         <IconChevronBack size={22} />
       </button>
-      <div className="rdr-title">
-        {num ? (
-          <h1 className="is-num">{num}</h1>
-        ) : (
-          <h1 lang="ar" dir="rtl">
-            {name || ' '}
-          </h1>
-        )}
-        <p data-testid="reading-at">
-          {at.riwaya ? (
-            <bdi lang={lang === 'ar' || lang === 'ur' ? 'ar' : 'en-Latn'}>{at.riwaya}</bdi>
+      <div className="rdr-title" ref={ink}>
+        {/* one box, which is moved to the middle by its ink: the bar keeps its height, and the ayat their place */}
+        <div>
+          {num ? (
+            <h1 className="is-num">{num}</h1>
           ) : (
-            <>
-              <span>{at.juz}</span>
-              <i className="rdr-dot" aria-hidden="true" />
-              <span>{at.page}</span>
-            </>
+            <h1 lang="ar" dir="rtl">
+              {name || '\u00a0' /* its line kept until the sura comes, so the line under it does not move */}
+            </h1>
           )}
-        </p>
+          <p data-testid="reading-at">
+            {at.riwaya ? (
+              <bdi lang={lang === 'ar' || lang === 'ur' ? 'ar' : 'en-Latn'}>{at.riwaya}</bdi>
+            ) : (
+              <>
+                <span>{at.juz}</span>
+                <i className="rdr-dot" aria-hidden="true" />
+                <span>{at.page}</span>
+              </>
+            )}
+          </p>
+        </div>
       </div>
       <div className="rdr-acts">
         <button type="button" className="rdr-btn" onClick={() => navigate('/quran/search')} aria-label={m.search} data-testid="reading-search">
@@ -168,7 +171,7 @@ export function ReadingTop({ sura, name, num, place, riwaya, light, onOptions }:
       </div>
       {/* the app's own line, under this bar as it is under the app's header, never behind the clock */}
       {!online && (
-        <p className="banner banner-offline" role="status" ref={ink}>
+        <p className="banner banner-offline" role="status">
           {t.offline}
         </p>
       )}
