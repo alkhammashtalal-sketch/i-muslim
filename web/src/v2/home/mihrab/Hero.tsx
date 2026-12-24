@@ -149,6 +149,19 @@ const Crescent = ({ x, y, s, color }: { x: number; y: number; s: number; color: 
   </g>
 )
 
+/** The halo of the names on the path: soft shades in the sky's own halo colour, as round the date and the city (the council's
+ *  second round, item 4), in the place of an outline 3.4 wide, which read as a sticker's. White letters over the pale horizon of
+ *  dawn and dusk take a deeper one: with the soft one they were 1.8 to 3.4:1 there, by what stands at the letters' edges. */
+const soft = (c: string) => `0 0 1.6px ${c}, 0 0 1.6px ${c}, 0 0 5px ${c}`
+const deep = (c: string) => [2, 2, 4, 4, 4, 4, 8].map((r) => `0 0 ${r}px ${c}`).join(', ')
+const HALO: Record<SkyKey, string> = {
+  fajr: deep('rgba(10,20,50,.95)'),
+  dusk: deep('rgba(20,15,45,.95)'),
+  noon: soft(THEMES.noon.halo),
+  maghrib: soft(THEMES.maghrib.halo),
+  night: soft(THEMES.night.halo),
+}
+
 /** The sun path (gen5.sunpath2 with labels, ltr: order B in every language). `names` and `times` are the language's. */
 function SunPath({ sky, times, now, next, names, at, cut }: { sky: SkyKey; times: Times; now: Date; next: PrayerKey | null; names: Record<PrayerKey, string>; at: Record<PrayerKey, string>; cut: number }) {
   const T = THEMES[sky]
@@ -192,7 +205,7 @@ function SunPath({ sky, times, now, next, names, at, cut }: { sky: SkyKey; times
         </g>
       )}
       {labels.map((l) => (
-        <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight={type(l).weight} fontSize={type(l).size} fill={l.next ? T.hi : T.lab} stroke={T.halo} strokeWidth="3.4" paintOrder="stroke" data-label={l.k}>
+        <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight={type(l).weight} fontSize={type(l).size} fill={l.next ? T.hi : T.lab} style={{ textShadow: HALO[sky] }} data-label={l.k}>
           {names[l.k]} {at[l.k]}
         </text>
       ))}
