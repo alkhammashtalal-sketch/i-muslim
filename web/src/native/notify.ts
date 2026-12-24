@@ -18,7 +18,7 @@ import { IOS_PENDING_LIMIT, planAlerts, type AdhkarReminders, type AdhkarTexts, 
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
 import { anyEventAlert, type MyEvents } from './my-calendar'
-import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type ExtraReminders } from './reminders'
+import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type EidLate, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
 import { entrySound, SILENCE_IOS, type Caps } from './adhan-sound'
@@ -68,6 +68,7 @@ export type AlertContext = {
   hijriOffset?: number
   /** What is known of the two Eids (occasions/eid-rule.ts). */
   eids?: Eids
+  eidLate?: EidLate | null
   /** The prayer alert's sound (add-on 0072-add18 §1) and the downloaded files the phone has verified; and each prayer's
    *  own choice with what the phone's alarm can ring («لكل صلاة صوتها», adhan-prefs.ts, adhan-sound.ts). */
   sound?: { choice: SoundChoice; ready: Ready; adhan?: { prefs: AdhanPrefs; caps: Caps } }
@@ -336,7 +337,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, eids: ctx.eids, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
+  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, eids: ctx.eids, eidLate: ctx.eidLate, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan. The suhoor's notifications
   // (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's alarms below are set from
   // `plan` alone. This is the plan of every build, the premium switches off.

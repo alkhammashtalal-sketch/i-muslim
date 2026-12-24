@@ -13,7 +13,7 @@
 import { addDays, alertId, DAY_SLOTS, IOS_PENDING_LIMIT, planAlerts, type PlanInput, type PlannedAlert } from './bells'
 import { isBell } from './goal-budget'
 import { dayTimes, ymdIn } from '../daily/prayer'
-import { anyExtraOn, intendedReminder, remindersOfDay, seasonsOnly, withoutSeasons, SEASON_KIND } from './reminders'
+import { anyExtraOn, intendedReminder, remindersOfDay, seasonsOnly, stillToSay, withoutSeasons, SEASON_KIND } from './reminders'
 import { anyEventAlert, eventAlertsOfDay, type MyEvents } from './my-calendar'
 import { SEASON_REMINDER_TEXT } from './season-reminder-strings'
 import type { SuhoorAlert } from './suhoor'
@@ -46,7 +46,7 @@ export function calendarAlerts(input: PlanInput, cal: CalendarInput): PlannedAle
       const day = addDays(today, k)
       const t = dayTimes(input.place, day, { method: input.method, asr: input.asr, adjust: input.adjust })
       const said = seasons ? remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths, SEASON_REMINDER_TEXT, input.eids) : []
-      for (const r of said) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
+      for (const r of stillToSay(said, day, now, input.eidLate)) out.push({ id: alertId(day, r.kind), ...r })
       // the evening before a day intended: when that evening says no other fasting reminder (the plan's or a season's)
       if (intended) {
         const planned = base && anyExtraOn(base) ? remindersOfDay(day, t, base, input.lang, offset, input.reminderHadiths, undefined, input.eids) : []

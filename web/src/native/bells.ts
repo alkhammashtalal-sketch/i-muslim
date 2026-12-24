@@ -12,7 +12,7 @@
 import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd, ymdIn } from '../daily/prayer'
 import { preMessage, pushMessage } from '../daily/notify-text'
 import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
-import { anyExtraOn, REMINDER_KINDS, remindersOfDay, SEASON_KIND, withoutSeasons, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
+import { anyExtraOn, REMINDER_KINDS, remindersOfDay, SEASON_KIND, stillToSay, withoutSeasons, type EidLate, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { anyOccasionOn, occasionOfDay, type OccasionPrefs } from './occasions'
 import type { Eids } from '../occasions/eid-rule'
@@ -103,6 +103,8 @@ export type PlanInput = {
   hijriOffset?: number
   /** What is known of the two Eids (occasions/eid-rule.ts): no alert speaks of one, or of the days beside it, but by it. */
   eids?: Eids
+  /** The word of an Eid this phone heard of after its reminder's minute (reminders.ts stillToSay). */
+  eidLate?: EidLate | null
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
   reminderHadiths?: ReminderHadiths
   method: Method
@@ -206,7 +208,7 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
       out.push({ id: alertId(day, kind), at, kind, title: m.title, body: m.body, url: m.url })
     }
     // The optional reminders of the day (each on its own days: Fridays, the evenings before a fast, every morning).
-    if (ex) for (const r of remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths, undefined, input.eids)) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
+    if (ex) for (const r of stillToSay(remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths, undefined, input.eids), day, now, input.eidLate)) out.push({ id: alertId(day, r.kind), ...r })
     // The calendar's season beginning the day after, the evening before at the fixed hour (add-on 0072-add160 §ب10).
     if (occ) {
       const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar), input.eids)

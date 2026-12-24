@@ -186,7 +186,15 @@ function m2Lines(ar: { grade: string | null; attribution: string | null }, lang:
   return [m2?.mark ? `${line} (${m2.mark})` : line]
 }
 
-export type ReminderAlert = { kind: ReminderKind | SeasonKind; at: number; title: string; body: string; url: string }
+export type ReminderAlert = { kind: ReminderKind | SeasonKind; at: number; title: string; body: string; url: string; eidEve?: true }
+/** «غدًا عيد الفطر» for a phone that hears of it after the reminder's minute (the court announces the Fitr after the Maghrib,
+ *  the server from 19:00): the eve, and the moment this phone says it, once (native/eid-late.ts keeps it). */
+export type EidLate = { day: string; at: number }
+/** An evening's reminders still to come at `now`: those ahead of it, and the word of an Eid announced late. Pure. */
+export function stillToSay(list: readonly ReminderAlert[], day: Ymd, now: number, late?: EidLate | null): Omit<ReminderAlert, 'eidEve'>[] {
+  const eve = `${day.y}-${String(day.m).padStart(2, '0')}-${String(day.d).padStart(2, '0')}`
+  return list.flatMap(({ eidEve, ...r }) => (r.at > now ? [r] : eidEve && late?.day === eve && late.at > now ? [{ ...r, at: late.at }] : []))
+}
 
 /** The season reminded on the evening of `day` (for the fast of the day after), or null: the first switch that is on
  *  and names tomorrow, never a day the calendar does not mark «يُستحب صيامه» (so never in Ramadan, on an Eid or a day of
@@ -291,7 +299,8 @@ export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'
     const notice = fastNotice(day, hijriOffset, r, L, eids)
     if (notice) {
       const when = at(notice.kind)
-      if (Number.isFinite(when)) out.push({ kind: notice.kind, at: when, title: fs.noticeTitle, body: notice.lines.join('\n'), url: '/today/calendar' })
+      const eve = dayWord(nextDay(day), hijriOffset, eids, day)
+      if (Number.isFinite(when)) out.push({ kind: notice.kind, at: when, title: fs.noticeTitle, body: notice.lines.join('\n'), url: '/today/calendar', ...(eve?.eid && eve.announced ? { eidEve: true as const } : {}) })
     } else {
       const f = fastingFor(day, hijriOffset, r, eids)
       if (f.bid) push('fastBid', s.bidTitle, said(s.bidLine[f.bid]))

@@ -144,6 +144,8 @@ export const NOT_ERASED: readonly string[] = [
   'muslim.update.v1',
   // the day the Eid's gold last fell on this device, once a day (v2/occasions-art/look.ts)
   'muslim.occasions.glitter.v1',
+  // the evening «غدًا عيد الفطر» was said late on this device, so it is said once (native/eid-late.ts)
+  'muslim.eid.late.v1',
 ]
 
 export type EraseOptions = { withLangPlace: boolean }

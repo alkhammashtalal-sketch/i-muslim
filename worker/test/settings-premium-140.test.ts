@@ -246,9 +246,9 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
     // erase.ts differs from the base by the occasions' keys alone, each named in its group: the server's file kept
     // (occasions-148, NOT_ERASED), and «مظهر المناسبات» with the day the Eid's gold last fell (islamic-art-1224.md, 24
-    // December 2026: a setting, and a mark of this device)
+    // December 2026: a setting, and a mark of this device), and the evening «غدًا عيد الفطر» was said late (eid-late.ts)
     const erase = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' })
-    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.occasions.look.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',"])
+    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.occasions.look.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })
