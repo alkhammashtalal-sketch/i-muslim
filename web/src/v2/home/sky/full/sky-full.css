@@ -888,9 +888,9 @@
 :root[data-look='sky'] .v2-nav {
   gap: 4px;
   border: 0;
-  /* the paper's ivory as glass (add-on 0072-add286 §1): at 72 % over the blurred page, its navy words at 5.2:1 or more
-   * over anything under it; nearly whole where there is no backdrop-filter */
-  background: rgba(243, 234, 214, 0.72);
+  /* the paper's ivory as glass (add-on 0072-add286 §1), at 92 % over the blurred page (the council, 24 December, item 12; 72 %
+   * before it), its navy words well over 4.5:1 on anything under it; nearly whole where there is no backdrop-filter */
+  background: rgba(243, 234, 214, 0.92);
   box-shadow: inset 0 0 0 1px rgba(167, 127, 51, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 16px 30px -16px rgba(14, 27, 54, 0.6);
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {

@@ -46,7 +46,9 @@
   --fade: rgba(246, 244, 239, 0);
   --icon-btn: #ffffff;
   --glass: rgba(255, 255, 255, 0.88);
-  --bar: rgba(255, 255, 255, 0.64);
+  /* the bottom bar: at 92 % over the blurred page, as on the approved boards (the council, 24 December, item 12): at 64 % the
+   * lines under it were read through it */
+  --bar: rgba(255, 255, 255, 0.92);
   --emb-ground: rgba(80, 55, 20, 0.2);
   --mic-bg: rgba(30, 58, 107, 0.07);
   /* The warning colour (CLAUDE.md §8 «تنبيه»): weak and fabricated hadith badges, errors. */
