@@ -825,11 +825,12 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
           <div className="mh-body">{bodyEl}</div>
           {S.footer === 'footer-colophon' && <Colophon text={t.footer} />}
           {footPart?.kind === 'footer' && <footPart.C text={t.footer} />}
-          {/* the lattice the next prayer's gilded cell takes (one pattern for the page) */}
+          {/* the stars the next prayer's gilded cell takes (one pattern for the page), apart from each other: touching, they closed a
+              cross between them */}
           <svg width="0" height="0" aria-hidden="true" focusable="false" style={{ position: 'absolute' }}>
             <defs>
               <pattern id="mh-cell-pat" patternUnits="userSpaceOnUse" width="22" height="22">
-                {[0, 22].flatMap((x) => [0, 22].map((y) => <polygon key={`${x}-${y}`} points={starPts(x, y, 10.34)} fill="rgba(255,250,236,.18)" stroke="rgba(143,106,38,.35)" strokeWidth=".6" />))}
+                {[0, 22].flatMap((x) => [0, 22].map((y) => <polygon key={`${x}-${y}`} points={starPts(x, y, 8.2)} fill="rgba(255,250,236,.18)" stroke="rgba(143,106,38,.35)" strokeWidth=".6" />))}
               </pattern>
             </defs>
           </svg>
