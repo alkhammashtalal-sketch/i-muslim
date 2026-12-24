@@ -3703,7 +3703,8 @@
   "alarmTitle": "Сухур",
   "alarmSub": "Азан фаджра в {time}",
   "notifBody": "Азан фаджра в {time}, через {d}.",
-  "snooze": "Отложить"
+  "snooze": "Отложить",
+  "doubt": "Если объявлен праздник, сегодня поста нет; иначе завершите тридцать."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Готово с первого запуска",

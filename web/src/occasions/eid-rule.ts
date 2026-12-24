@@ -23,6 +23,7 @@
 import { hijriParts, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
 import { announcedHijri, daysApart, eidDays, NO_EID_DAYS, type EidDays, type HijriDay, type OccasionConfig } from './engine'
+import { shiftsOf } from '../../../shared/hijri-months'
 
 /** What is known of the Eids for this person now. */
 export type Eids = EidDays & {
@@ -31,16 +32,21 @@ export type Eids = EidDays & {
   /** The server's own Hijri offset, where its announcements are the person's (0 where its word is in the calendar itself,
    *  daily/hijri.ts); absent elsewhere. */
   readonly kingdom?: number
+  /** The months the server's file names (shared/hijri-months.ts monthNumber): Shawwal among them once the court has completed
+   *  Ramadan to thirty, so that day is its word and not the calendar's (native/suhoor.ts). */
+  readonly named?: readonly number[]
 }
 export const NO_EIDS: Eids = NO_EID_DAYS
 
 /** The zones the server announces for: the Kingdom's, and any the file names for an Eid. */
 const announcing = (cfg: OccasionConfig) => new Set(['Asia/Riyadh', ...(cfg.eidFitr?.zones ?? []), ...(cfg.eidAdha?.zones ?? [])])
 /** From the server's file as last read, for a person known by these zones (the saved place's, the phone's own). */
-export function eidsOf(server: { offset: number; occasions: OccasionConfig; at?: number | null }, zones: readonly (string | null | undefined)[]): Eids {
+export function eidsOf(server: { offset: number; occasions: OccasionConfig; at?: number | null; months?: Record<string, number> | null; of?: number | null }, zones: readonly (string | null | undefined)[]): Eids {
   const own = zones.filter((z): z is string => !!z)
   const here = announcing(server.occasions)
-  return { ...eidDays(server.occasions, own), at: server.at ?? null, ...(own.some((z) => here.has(z)) ? { kingdom: totalOffset(0, server.offset) } : {}) }
+  // (a file of before `months`: its one number's month, v2/daily/store.ts)
+  const named = server.months ? [...shiftsOf(server.months).keys()] : typeof server.of === 'number' ? [server.of] : []
+  return { ...eidDays(server.occasions, own), at: server.at ?? null, ...(own.some((z) => here.has(z)) ? { kingdom: totalOffset(0, server.offset) } : {}), ...(named.length ? { named } : {}) }
 }
 
 export type EidName = 'eid_fitr' | 'eid_adha'

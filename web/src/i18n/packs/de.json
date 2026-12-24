@@ -3784,7 +3784,8 @@
   "alarmTitle": "Suhur",
   "alarmSub": "Fadschr-Adhan um {time}",
   "notifBody": "Der Fadschr-Adhan ist um {time}, in {d}.",
-  "snooze": "Schlummern"
+  "snooze": "Schlummern",
+  "doubt": "Ist das Fest verkündet, fasten Sie heute nicht; sonst vollenden Sie die dreißig."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Bereit ab dem ersten Öffnen",

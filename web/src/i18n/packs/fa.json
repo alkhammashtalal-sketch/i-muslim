@@ -3655,7 +3655,8 @@
   "alarmTitle": "سحری",
   "alarmSub": "اذان صبح {time}",
   "notifBody": "اذان صبح ساعت {time} است، {d} دیگر.",
-  "snooze": "تعویق"
+  "snooze": "تعویق",
+  "doubt": "اگر عید اعلام شده است، امروز روزه نگیرید؛ وگرنه سی روز را کامل کنید."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "از نخستین باز کردن آماده",

@@ -3762,7 +3762,8 @@
   "alarmTitle": "Sahur",
   "alarmSub": "Adhan ng Fajr sa {time}",
   "notifBody": "Ang adhan ng Fajr ay sa {time}, sa loob ng {d}.",
-  "snooze": "I-snooze"
+  "snooze": "I-snooze",
+  "doubt": "Kung may anunsiyo ng ʿĪd, walang ayuno ngayon; kung wala, buuin ang tatlumpu."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Handa mula sa unang pagbukas",

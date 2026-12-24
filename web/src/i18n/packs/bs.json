@@ -3712,7 +3712,8 @@
   "alarmTitle": "Sehur",
   "alarmSub": "Sabah-ezan u {time}",
   "notifBody": "Sabah-ezan je u {time}, za {d}.",
-  "snooze": "Odgodi"
+  "snooze": "Odgodi",
+  "doubt": "Ako je Bajram objavljen, danas ne postite. Ako nije, upotpunite trideset dana."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Spremno od prvog otvaranja",

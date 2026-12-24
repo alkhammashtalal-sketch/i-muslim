@@ -3656,7 +3656,8 @@
   "alarmTitle": "پېشمنی",
   "alarmSub": "د سهار اذان {time}",
   "notifBody": "د سهار اذان په {time} دی، {d} وروسته.",
-  "snooze": "ځنډول"
+  "snooze": "ځنډول",
+  "doubt": "که اختر اعلان شوی وي، نن روژه مه نیسئ؛ که نه، دېرش ورځې پوره کړئ."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "له لومړي ځل خلاصولو سره چمتو",
