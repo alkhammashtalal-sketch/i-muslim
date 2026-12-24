@@ -1,0 +1,358 @@
+// «معلّقات» of the occasions (relay islamic-art-1224.md; web/src/v2/occasions-art/), behind VITE_OCC_LANTERNS:
+//   - the rule that no ornament comes nearer than 8 points to a text, on 320 to 440 wide with long and short texts, and
+//     its order where room is short: the outer pair shrinks, then goes, then the inner; no text is ever moved;
+//   - which set the engine's keys give through a year by the fake clock (Ramadan, the last ten, the two Eids, back), the
+//     server's kill switch, and the settings' «مظهر المناسبات»;
+//   - the motion's limits read from the style sheet: transform and opacity alone, finite, at rest within 20 s, none with
+//     reduced motion, paused off the screen and behind; and that what the watch hears is let go with it;
+//   - the greeting letter for letter, the 32 languages' three lines, and the switch off: the Eids stay off, the home and
+//     the Ramadan page as they were.
+import fs from 'node:fs'
+import path from 'node:path'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { activeKeys, occasionsAt, type DayTimes, type OccasionConfig, type OccasionKey } from '../../web/src/occasions/engine'
+import { dayTimes, type Ymd } from '../../web/src/daily/prayer'
+import { countdownAt, countdownSpan, ramadanOf } from '../../web/src/v2/daily/ramadan/ramadan-model'
+import { apart, ART, artOf, edgeAt, GAP, GLITTER_MS, hangRects, homePairs, MIN_SCALE, moonLit, moonPath, place, SETS, sparks, type ArtSet, type Rect } from '../../web/src/v2/occasions-art/model'
+import { PACK_LANGS } from '../../shared/langs'
+
+const ROOT = path.resolve(__dirname, '../..')
+const DIR = path.join(ROOT, 'web/src/v2/occasions-art')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+
+class MemStorage {
+  m = new Map<string, string>()
+  getItem = (k: string) => this.m.get(k) ?? null
+  setItem = (k: string, v: string) => void this.m.set(k, String(v))
+  removeItem = (k: string) => void this.m.delete(k)
+}
+beforeEach(() => vi.stubGlobal('localStorage', new MemStorage()))
+afterEach(() => {
+  vi.unstubAllEnvs()
+  vi.unstubAllGlobals()
+  vi.resetModules()
+})
+
+// ---- the arch and the texts, as the home draws them: 430 units wide, the texts centred on 215
+const arch = await import('../../web/src/v2/home/mihrab/geo').then(({ Arch, ArchP }) => ({
+  lobed: edgeAt(new Arch(215, 316, 176, 134, 600, 6, 10).cuspedD(false)),
+  iwan: edgeAt(new ArchP(215, 354, 178, 130, 600).edgeD(false)),
+  band: edgeAt(new ArchP(215, 354, 172, 136, 600).edgeD(false)),
+}))
+const mid = (w: number, y0: number, y1: number): Rect => ({ x0: 215 - w / 2, x1: 215 + w / 2, y0, y1 })
+/** The hero's texts: the city and weather, the day, the month's name, the date, the Dhuhr and Asr labels. */
+const texts = (city: number, day: number, month: number, date: number): Rect[] => [mid(city, 182, 202), mid(day, 212, 276), mid(month, 300, 336), mid(date, 356, 374), mid(110, 402, 420), { x0: 285, x1: 285 + 120, y0: 412, y1: 430 }]
+const SETS3 = Object.keys(SETS) as ArtSet[]
+
+describe('no ornament nearer than 8 points to a text (the rule 4 of islamic-art-1224.md)', () => {
+  it('on every width from 320 to 440, for short and long texts, in the three sets and the three arches', () => {
+    let drawn = 0
+    let hidden = 0
+    for (let w = 320; w <= 440; w += 5)
+      for (const set of SETS3)
+        for (const edge of Object.values(arch))
+          for (const city of [60, 180, 290])
+            for (const month of [150, 200, 260, 330, 420])
+              for (const date of [150, 250, 400]) {
+                const keep = texts(city, 130, month, date)
+                const before = JSON.stringify(keep)
+                const gap = GAP / (w / 430)
+                const hangs = place(homePairs(set, edge), keep, gap)
+                expect(JSON.stringify(keep)).toBe(before) // the texts are read, never moved
+                for (const h of hangs) for (const r of hangRects(h.art, h.x, h.top, h.h)) for (const k of keep) expect(apart(r, k, gap)).toBe(true)
+                if (hangs.length) drawn++
+                else hidden++
+              }
+    expect(drawn).toBeGreaterThan(0)
+    expect(hidden).toBeGreaterThan(0) // the longest texts leave no room: then nothing hangs
+  })
+
+  it('with room, the four hang at the boards’ size; the pairs even, each ring on the arch', () => {
+    for (const set of SETS3) {
+      const hangs = place(homePairs(set, arch.lobed), [mid(60, 182, 200)], 9)
+      expect(hangs.map((h) => `${h.at}-${h.side}`)).toEqual(['inner-left', 'inner-right', 'outer-left', 'outer-right'])
+      expect(hangs[0].top + hangs[0].h).toBeCloseTo(312.8, 1)
+      expect(hangs[2].top + hangs[2].h).toBeCloseTo(354.7, 1)
+      expect(Math.abs(hangs[0].h - hangs[1].h)).toBeLessThan(1.5)
+      for (const h of hangs) expect(h.top).toBeCloseTo(arch.lobed(h.x) - 1, 5)
+    }
+  })
+
+  it('as the room goes: the outer shrinks, then goes, then the inner; the outer never larger, never alone', () => {
+    const seen: string[] = []
+    for (let y = 370; y >= 240; y -= 2) {
+      // a wide text under both pairs that rises toward them, as a larger one would
+      const hangs = place(homePairs('ramadan', arch.lobed), [mid(300, y, y + 30)], 9)
+      const size = (at: string) => {
+        const h = hangs.find((x) => x.at === at)
+        return h ? h.h / ((at === 'inner' ? 312.8 : 354.7) - h.top) : 0
+      }
+      const [i, o] = [size('inner'), size('outer')]
+      expect(o).toBeLessThanOrEqual(i + 1e-9)
+      for (const s of [i, o]) if (s) expect(s).toBeGreaterThanOrEqual(MIN_SCALE - 1e-9)
+      const k = `${i === 0 ? '-' : 'I'}${o === 0 ? '-' : o < 0.999 ? 'o' : 'O'}`
+      if (seen.at(-1) !== k) seen.push(k)
+    }
+    expect(seen).toEqual(['IO', 'Io', 'I-', '--'])
+  })
+
+  it('the island and the clock are kept clear of as a text is', () => {
+    // a scene that begins at the screen's top on a phone with a 62-point safe area, its ornaments near it
+    const at = { inner: { art: 'lamp2' as const, x: [60, 300] as const, top: [40, 40] as const, bottom: 140 }, outer: null }
+    expect(place(at, [], 8)).toHaveLength(2)
+    expect(place(at, [{ x0: -1000, y0: -1000, x1: 10_000, y1: 62 }], 8)).toEqual([])
+  })
+
+  it('the Eid’s gold: inside five seconds, and no spark falls over a text', () => {
+    const keep = texts(200, 130, 260, 220)
+    const s = sparks(arch.lobed, keep, 9, 560)
+    expect(s.length).toBeGreaterThan(12)
+    for (const p of s) {
+      expect(p.delay + p.dur).toBeLessThanOrEqual(GLITTER_MS)
+      const path1 = { x0: p.x - Math.abs(p.dx) - p.s, x1: p.x + Math.abs(p.dx) + p.s, y0: p.y - p.s, y1: p.y + p.dy + p.s }
+      for (const k of keep) expect(apart(path1, k, 8)).toBe(true)
+    }
+    expect(sparks(arch.lobed, keep, 9, 560)).toEqual(s)
+  })
+
+  it('each picture’s outline is its file’s own size', () => {
+    for (const [k, a] of Object.entries(ART)) {
+      const b = fs.readFileSync(path.join(DIR, 'art', `${k}.webp`))
+      expect(b.toString('ascii', 12, 16)).toBe('VP8X')
+      expect([b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1]).toEqual([a.w, a.h])
+    }
+    expect(fs.readdirSync(path.join(DIR, 'art')).sort()).toEqual(['adha1.webp', 'adha2.webp', 'fitr1.webp', 'fitr2.webp', 'lamp2.webp', 'lamp3.webp'])
+  })
+})
+
+// ---- the year by the fake clock, Riyadh, Umm al-Qura with offset 0 (worker/test/occasions-148.test.ts)
+const TZ = 'Asia/Riyadh'
+const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: TZ }
+const OPTS = { method: 'UmmAlQura' as const, asr: 'shafi' as const }
+const ymd = (s: string): Ymd => {
+  const [y, m, d] = s.split('-').map(Number)
+  return { y, m, d }
+}
+const times: DayTimes = (d) => {
+  const t = dayTimes(RIYADH, d, OPTS)
+  return { fajr: t.fajr.getTime(), maghrib: t.maghrib.getTime() }
+}
+const noon = (day: string) => new Date(`${day}T12:00:00+03:00`)
+
+describe('the set through the year, by the engine alone', () => {
+  type Engine = typeof import('../../web/src/occasions/engine')
+  const setAt = (e: Engine, now: Date, config: OccasionConfig = {}, look = true) => artOf(e.activeKeys(e.occasionsAt({ now, timeZone: TZ, offset: 0, config, times })), look)
+  const withFlag = async (): Promise<Engine> => {
+    vi.resetModules()
+    vi.stubEnv('VITE_OCC_LANTERNS', 'on')
+    return import('../../web/src/occasions/engine')
+  }
+
+  it('Ramadan at its eve’s Maghrib, the last ten, Eid al-Fitr at its Fajr, back the next Fajr; Eid al-Adha the same', async () => {
+    const e = await withFlag()
+    const maghrib = (d: string) => times(ymd(d))!.maghrib
+    const fajr = (d: string) => times(ymd(d))!.fajr
+    expect(setAt(e, noon('2027-01-25'))).toBeNull()
+    expect(setAt(e, new Date(maghrib('2027-02-07') - 60_000))).toBeNull()
+    expect(setAt(e, new Date(maghrib('2027-02-07')))).toEqual({ set: 'ramadan', lastTen: false })
+    expect(setAt(e, noon('2027-02-15'))).toEqual({ set: 'ramadan', lastTen: false })
+    expect(setAt(e, noon('2027-03-02'))).toEqual({ set: 'ramadan', lastTen: true })
+    // the eve of the Eid: Ramadan has ended at its Maghrib, the Eid begins at its Fajr (occasions.md §5 question 1)
+    expect(setAt(e, new Date(maghrib('2027-03-08') + 60_000))).toBeNull()
+    expect(setAt(e, new Date(fajr('2027-03-09')))).toEqual({ set: 'eidFitr', lastTen: false })
+    expect(setAt(e, new Date(fajr('2027-03-10') - 60_000))).toEqual({ set: 'eidFitr', lastTen: false })
+    expect(setAt(e, new Date(fajr('2027-03-10')))).toBeNull()
+    // the ten, Arafah, the Tashreeq days: no ornament
+    expect(setAt(e, noon('2027-05-10'))).toBeNull()
+    expect(setAt(e, noon('2027-05-15'))).toBeNull()
+    expect(setAt(e, noon('2027-05-16'))).toEqual({ set: 'eidAdha', lastTen: false })
+    expect(setAt(e, noon('2027-05-17'))).toBeNull()
+  })
+
+  it('the server’s switch turns each off, «مظهر المناسبات» all of them', async () => {
+    const e = await withFlag()
+    expect(setAt(e, noon('2027-02-15'), { ramadan: { on: false } })).toBeNull()
+    expect(setAt(e, noon('2027-03-02'), { lastTen: { on: false } })).toEqual({ set: 'ramadan', lastTen: false })
+    expect(setAt(e, noon('2027-03-09'), { eidFitr: { on: false } })).toBeNull()
+    expect(setAt(e, noon('2027-05-16'), { eidAdha: { on: false } })).toBeNull()
+    for (const d of ['2027-02-15', '2027-03-02', '2027-03-09', '2027-05-16']) expect(setAt(e, noon(d), {}, false)).toBeNull()
+    // the file the app carries keeps the two Eids off until the review: the server turns them on
+    const file = e.parseOccasionConfig(JSON.parse(read('web/public/config/hijri.json')).occasions)
+    expect(setAt(e, noon('2027-03-09'), file)).toBeNull()
+    expect(setAt(e, noon('2027-02-15'), file)).toEqual({ set: 'ramadan', lastTen: false })
+  })
+
+  it('without the build’s switch the Eids are off whatever the server says', () => {
+    const on: OccasionConfig = { eidFitr: { on: true }, eidAdha: { on: true } }
+    for (const d of ['2027-03-09', '2027-05-16']) expect(activeKeys(occasionsAt({ now: noon(d), timeZone: TZ, offset: 0, config: on, times }))).toEqual([])
+  })
+
+  it('no season but Ramadan and the two Eids has an ornament', () => {
+    for (const k of ['dhulHijjahTen', 'arafah', 'tashreeq', 'tasuaAshura'] as OccasionKey[]) expect(artOf([k], true)).toBeNull()
+    expect(artOf(['lastTen'], true)).toBeNull()
+  })
+})
+
+describe('«مظهر المناسبات»', () => {
+  it('on until turned off, kept in the app’s storage, the default never written', async () => {
+    const l = await import('../../web/src/v2/occasions-art/look')
+    expect(l.occasionLook()).toBe(true)
+    l.setOccasionLook(false)
+    expect(l.occasionLook()).toBe(false)
+    expect(localStorage.getItem(l.LOOK_KEY)).toBe('off')
+    const { isUserKey } = await import('../../web/src/storage/device')
+    expect(isUserKey(l.LOOK_KEY)).toBe(true) // in the backup file, as every choice of the reader
+    l.setOccasionLook(true)
+    expect(l.occasionLook()).toBe(true)
+    expect(localStorage.getItem(l.LOOK_KEY)).toBeNull()
+  })
+
+  it('the row in the settings: a switch with its name and its line', async () => {
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { default: Row } = await import('../../web/src/v2/occasions-art/LookRow')
+    const html = renderToStaticMarkup(h(Row, { lang: 'ar' }))
+    expect(html).toContain('مظهر المناسبات')
+    expect(html).toMatch(/role="switch"[^>]*aria-checked="true"/)
+  })
+
+  it('the Eid’s gold falls once a day', async () => {
+    const l = await import('../../web/src/v2/occasions-art/look')
+    expect(l.firstGlitter('eidFitr:2027-3-9')).toBe(true)
+    expect(l.firstGlitter('eidFitr:2027-3-9')).toBe(false)
+    expect(l.firstGlitter('eidAdha:2027-5-16')).toBe(true)
+  })
+})
+
+describe('the motion', () => {
+  const css = fs.readFileSync(path.join(DIR, 'occ-art.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
+
+  it('transform and opacity alone, every animation finite and at rest within 20 seconds', () => {
+    const frames = [...css.matchAll(/@keyframes [\w-]+ \{([\s\S]*?)\n\}/g)].map((m) => m[1])
+    expect(frames.length).toBeGreaterThan(5)
+    for (const f of frames) for (const [, prop] of f.matchAll(/^\s+([a-z-]+):/gm)) expect(['transform', 'opacity']).toContain(prop)
+    expect(css).not.toMatch(/infinite|filter|will-change/)
+    // the longest: the sway, 1.2 s of lighting before it
+    const [, dur, delay, n] = /oa-sway ([\d.]+)s calc\(([\d.]+)s - .*?\) ease-in-out (\d+)/.exec(css)!
+    expect(+dur * +n + +delay).toBeLessThanOrEqual(20)
+    const [, bd, bdelay, bn] = /oa-breathe ([\d.]+)s ([\d.]+)s ease-in-out (\d+)/.exec(css)!
+    expect(+bd * +bn + +bdelay).toBeLessThanOrEqual(20)
+    // the lighting: four lamps, one after another, the last lit at 1.2 s
+    const [, ld, step] = /oa-light ([\d.]+)s calc\(var\(--i\) \* ([\d.]+)s\)/.exec(css)!
+    expect(+ld + 3 * +step).toBeCloseTo(1.2, 5)
+    expect(css).toContain('rotate(1.7deg)')
+  })
+
+  it('none with reduced motion; paused off the screen and behind; no canvas, no timer, no frame loop', () => {
+    expect(css).toMatch(/@media \(prefers-reduced-motion: reduce\) \{\s*\.oa \*,[\s\S]*?animation: none;/)
+    expect(css).toMatch(/\.oa\.is-paused \*[\s\S]*?animation-play-state: paused;/)
+    const src = fs.readFileSync(path.join(DIR, 'Hangings.tsx'), 'utf8')
+    expect(src).toContain('!reducedMotion()')
+    expect(src.replace(/\/\/.*$/gm, '')).not.toMatch(/<canvas|setInterval|setTimeout/)
+    expect(src).toContain('aria-hidden="true"')
+    expect(css).toMatch(/\.oa \{[^}]*pointer-events: none/)
+  })
+
+  it('the watch: a class while hidden or off the screen, and nothing left listening after it', async () => {
+    const heard = new Map<string, Set<() => void>>()
+    const doc = {
+      visibilityState: 'visible' as string,
+      addEventListener: (k: string, f: () => void) => void (heard.get(k) ?? heard.set(k, new Set()).get(k)!).add(f),
+      removeEventListener: (k: string, f: () => void) => void heard.get(k)?.delete(f),
+    }
+    let cb: (l: { isIntersecting: boolean }[]) => void = () => undefined
+    let alive = 0
+    vi.stubGlobal(
+      'IntersectionObserver',
+      class {
+        constructor(f: typeof cb) {
+          cb = f
+        }
+        observe = () => void alive++
+        disconnect = () => void alive--
+      },
+    )
+    const cls = new Set<string>()
+    const el = { classList: { toggle: (c: string, on: boolean) => void (on ? cls.add(c) : cls.delete(c)) } } as unknown as HTMLElement
+    const { watchPaused } = await import('../../web/src/v2/occasions-art/Hangings')
+    const off = watchPaused(el, doc as unknown as Document)
+    expect(cls.has('is-paused')).toBe(false)
+    cb([{ isIntersecting: false }])
+    expect(cls.has('is-paused')).toBe(true)
+    cb([{ isIntersecting: true }])
+    expect(cls.has('is-paused')).toBe(false)
+    doc.visibilityState = 'hidden'
+    for (const f of heard.get('visibilitychange')!) f()
+    expect(cls.has('is-paused')).toBe(true)
+    off()
+    expect(alive).toBe(0)
+    expect([...heard.values()].every((s) => s.size === 0)).toBe(true)
+  })
+})
+
+describe('the words and the moon', () => {
+  it('the greeting is Ibn Baz’s, letter for letter, in Arabic in every language', async () => {
+    const { EID_GREETING } = await import('../../web/src/v2/occasions-art/home-occasion')
+    // occasions.md §3.3, fatwa 2433: «… فإذا قابله، وصافحه، وقال: تقبل الله منا ومنك، وعيدك مبارك؛ فلا نعلم به بأسًا»
+    expect(EID_GREETING).toBe('تقبل الله منا ومنك')
+  })
+
+  it('the lines in every built language, the next prayer’s with its two places', async () => {
+    const { OCC_ART } = await import('../../web/src/v2/occasions-art/strings')
+    for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) for (const k of ['look', 'lookHint', 'nextLine', 'suhoorIftar', 'allTimes'] as const) expect(OCC_ART[lang][k], `${lang} ${k}`).toBeTruthy()
+    for (const lang of PACK_LANGS) {
+      const f = path.join(ROOT, `web/src/i18n/packs/${lang}.json`)
+      if (!fs.existsSync(f)) continue
+      const t = JSON.parse(fs.readFileSync(f, 'utf8'))['web/src/v2/occasions-art/strings.ts#OCC_ART']
+      expect(t, lang).toBeTruthy()
+      expect(t.nextLine).toMatch(/\{p\}.*\{when\}/)
+      expect(t.look && t.lookHint && t.suhoorIftar && t.allTimes).toBeTruthy()
+    }
+  })
+
+  it('the count and its span on the arc: the fast by day, the Maghrib to the Fajr by night, the eve too', () => {
+    const days = ramadanOf(ymd('2027-02-15'))!.days
+    const day = countdownAt(RIYADH, noon('2027-02-15'), days, OPTS)!
+    expect(day.kind).toBe('iftar')
+    expect(countdownSpan(RIYADH, day, OPTS)).toEqual({ from: dayTimes(RIYADH, ymd('2027-02-15'), OPTS).fajr, to: dayTimes(RIYADH, ymd('2027-02-15'), OPTS).maghrib })
+    for (const [now, eve, next] of [
+      ['2027-02-15T21:01:00+03:00', '2027-02-15', '2027-02-16'],
+      ['2027-02-16T02:00:00+03:00', '2027-02-15', '2027-02-16'],
+      ['2027-02-07T21:00:00+03:00', '2027-02-07', '2027-02-08'],
+    ]) {
+      const c = countdownAt(RIYADH, new Date(now), days, OPTS)!
+      expect(c.kind).toBe('suhoor')
+      expect(countdownSpan(RIYADH, c, OPTS)).toEqual({ from: dayTimes(RIYADH, ymd(eve), OPTS).maghrib, to: dayTimes(RIYADH, ymd(next), OPTS).fajr })
+    }
+  })
+
+  it('the moon by the day of the month: thin, half, full, then lit on its other side', () => {
+    expect(moonLit(1)).toBeLessThan(0.02)
+    expect(moonLit(8)).toBeGreaterThan(0.45)
+    expect(moonLit(8)).toBeLessThan(0.6)
+    expect(moonLit(15)).toBeGreaterThan(0.98)
+    expect(moonLit(29)).toBeLessThan(0.05)
+    // the outer limb: the right (sweep 1) while it waxes, the left (sweep 0) while it wanes
+    expect(moonPath(8, 0, 0, 10)).toMatch(/A10 10 0 0 1 /)
+    expect(moonPath(22, 0, 0, 10)).toMatch(/A10 10 0 0 0 /)
+  })
+})
+
+describe('the build’s switch', () => {
+  it('every way in is behind VITE_OCC_LANTERNS, read where the bundler folds it, and lazy', () => {
+    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
+    expect(home).toContain("const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(")
+    expect(read('web/src/v2/daily/ramadan/RamadanPage.tsx')).toContain("const RamadanMihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(")
+    expect(read('web/src/v2/occasions-art/look-entry.tsx')).toContain("const Lazy = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(")
+    // the pictures and the style sheets are read by the lazy files alone
+    for (const f of fs.readdirSync(DIR).filter((x) => /\.tsx?$/.test(x))) {
+      const s = fs.readFileSync(path.join(DIR, f), 'utf8')
+      if (/from '\.\/art\/|import '.*\.css'/.test(s)) expect(['Hangings.tsx', 'OccasionHead.tsx', 'RamadanMihrab.tsx']).toContain(f)
+    }
+  })
+
+  it('never on the mushaf’s pages', () => {
+    const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))
+    for (const f of [...walk(path.join(ROOT, 'web/src/quran')), ...walk(path.join(ROOT, 'web/src/v2/reading'))].filter((x) => /\.tsx?$/.test(x))) expect(fs.readFileSync(f, 'utf8'), f).not.toMatch(/occasions-art/)
+  })
+})
