@@ -40,6 +40,7 @@ class FakeInput extends FakeEl {
   type = 'text'
 }
 class FakeArea extends FakeEl {}
+class FakeSelect extends FakeEl {}
 
 type Listener = (e?: unknown) => void
 const target = () => {
@@ -54,7 +55,7 @@ const target = () => {
 
 let watch: (win: Window) => () => void
 beforeAll(async () => {
-  Object.assign(globalThis, { HTMLElement: FakeEl, HTMLInputElement: FakeInput, HTMLTextAreaElement: FakeArea, getComputedStyle: (e: FakeEl) => ({ position: e.position, paddingBottom: e.paddingBottom, fontSize: e.styles.get('font-size') ?? e.fontSize }) })
+  Object.assign(globalThis, { HTMLElement: FakeEl, HTMLInputElement: FakeInput, HTMLTextAreaElement: FakeArea, HTMLSelectElement: FakeSelect, getComputedStyle: (e: FakeEl) => ({ position: e.position, paddingBottom: e.paddingBottom, fontSize: e.styles.get('font-size') ?? e.fontSize }) })
   watch = (await import('../../web/src/components/keyboard-viewport')).watchKeyboardViewport as never
 })
 
@@ -169,6 +170,25 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     expect(scroll.styles.size).toBe(0)
     expect(w.column.styles.size).toBe(0)
   })
+  it('iOS 26: the keyboard\u2019s glass bar lies over the page\u2019s last 24 pt, and the field ends over it', () => {
+    Object.assign(globalThis, { CSS: { supports: (k: string) => k === '-webkit-touch-callout' || k === 'anchor-name' } })
+    const w = world()
+    watch(w.win as never)
+    const scroll = new FakeEl(['scroll'])
+    scroll.parentElement = w.column
+    scroll.paddingBottom = '104px'
+    w.page.parentElement = scroll
+    const f = new FakeInput()
+    let margin = ''
+    f.scrollIntoView = () => void (margin = f.styles.get('scroll-margin-bottom') ?? '')
+    f.parentElement = w.page
+    w.doc.activeElement = f
+    w.vv.height = 363
+    w.vv.fire('resize')
+    expect(scroll.styles.get('padding-bottom')).toBe('36px')
+    expect(margin).toBe('36px')
+    Reflect.deleteProperty(globalThis, 'CSS')
+  })
   it('a two-finger zoom (1.3 and 2) on a focused field with no keyboard: the column stays whole', () => {
     for (const scale of [1.3, 2]) {
       const w = world()
@@ -196,7 +216,7 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     // the press comes before the focus: WebKit reads the size with the focus
     w.doc.fire('mousedown', { target: a })
     expect(size(a)).toBe('16px')
-    w.doc.fire('focusin', { target: a })
+    w.doc.fire('focus', { target: a })
     expect(size(a)).toBe('16px')
     // the next field pressed by its label: raised at its press, and still when the first is left just after
     w.doc.fire('mousedown', { target: label })
@@ -204,17 +224,26 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     expect(size(b)).toBe('16px')
     w.doc.fire('focusout', { target: a })
     expect(size(b)).toBe('16px')
-    w.doc.fire('focusin', { target: b })
+    w.doc.fire('focus', { target: b })
     w.doc.fire('focusout', { target: b })
     expect(size(b)).toBeUndefined()
     // large enough, not a field for letters, or a size set in the page itself: as they are
     for (const e of [big, tick, w.page]) {
       w.doc.fire('mousedown', { target: e })
-      w.doc.fire('focusin', { target: e })
+      w.doc.fire('focus', { target: e })
       expect(size(e)).toBeUndefined()
     }
-    // reached without a press (the keyboard's arrows): raised with the focus
+    // a list to choose from enlarges the page as a field does
+    const list = new FakeSelect()
+    list.fontSize = '14.5px'
+    w.doc.fire('mousedown', { target: list })
+    expect(size(list)).toBe('16px')
+    w.doc.fire('focusout', { target: list })
+    expect(size(list)).toBeUndefined()
+    // reached without a press (the keyboard's arrows, the page itself): raised at «focus»; «focusin» is after the reading
     w.doc.fire('focusin', { target: a })
+    expect(size(a)).toBeUndefined()
+    w.doc.fire('focus', { target: a })
     expect(size(a)).toBe('16px')
     off()
     expect(size(a)).toBeUndefined()
@@ -229,7 +258,7 @@ describe('the keyboard up: the column follows the visual viewport and the docume
       const a = new FakeInput()
       a.fontSize = '15px'
       w.doc.fire('mousedown', { target: a })
-      w.doc.fire('focusin', { target: a })
+      w.doc.fire('focus', { target: a })
       expect(a.styles.size).toBe(0)
       Reflect.deleteProperty(globalThis, 'CSS')
     }
