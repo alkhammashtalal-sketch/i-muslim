@@ -50,18 +50,44 @@ const SitPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => impor
  *  only; in any other build, null. */
 const SitInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/SituationInk')) : null
 
-/** The situation page's frame: the daily screens' (Screen), or the premium one. */
-function SitFrame({ sit, children }: { sit: Situation; children: ReactNode }) {
+/** Where the reader is among a situation's adhkar, and the moves between them, for a frame that draws them itself. */
+export type SitMoves = { at: number; n: number; prev: string; next: string; go: (i: number) => void }
+
+/** The situation page's frame: the daily screens' (Screen), or the premium one. `steps`: the moves as the page draws them, under
+ *  the dhikr; «حبر» draws its own at the screen's foot from `moves`. `after`: what follows them. */
+function SitFrame({ sit, moves, steps, after, children }: { sit: Situation; moves: SitMoves; steps: ReactNode; after: ReactNode; children: ReactNode }) {
   const { lang } = useI18n()
   if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium) {
     const ornate = (
       <Suspense fallback={<div className="dt-screen" />}>
-        <SitPremium sit={sit}>{children}</SitPremium>
+        <SitPremium sit={sit}>
+          {children}
+          {steps}
+          {after}
+        </SitPremium>
       </Suspense>
     )
-    return SitInk ? <InStyle ink={<SitInk sit={sit}>{children}</SitInk>} ornate={ornate} /> : ornate
+    return SitInk ? (
+      <InStyle
+        ink={
+          <SitInk sit={sit} moves={moves}>
+            {children}
+            {after}
+          </SitInk>
+        }
+        ornate={ornate}
+      />
+    ) : (
+      ornate
+    )
   }
-  return <Screen title={sit.name[lang]}>{children}</Screen>
+  return (
+    <Screen title={sit.name[lang]}>
+      {children}
+      {steps}
+      {after}
+    </Screen>
+  )
 }
 
 const grade = (g: string) => (/حسن/.test(g) && !/صحيح/.test(g) ? ' hasan' : '')
@@ -164,10 +190,35 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextStep = steps[at + 1]
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
+  const next = (
+    <div className="mq-next">
+      <span className="mq-dots" aria-label={fill(s.of, { n: String(at + 1), t: String(steps.length) })}>
+        {steps.map((x) => (
+          <i key={x.index} className={x.index === at ? 'on' : undefined} />
+        ))}
+      </span>
+      {at > 0 && (
+        <button type="button" className="mq-nx mq-prev" onClick={() => go(at - 1)}>
+          {s.prev}
+        </button>
+      )}
+      {nextLabel && (
+        <button type="button" className="mq-nx" onClick={() => go(at + 1)} data-testid="mq-next">
+          {nextLabel}
+        </button>
+      )}
+    </div>
+  )
   return (
     // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
     <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
-      <SitFrame sit={sit}>
+      <SitFrame
+        sit={sit}
+        moves={{ at, n: steps.length, prev: s.prev, next: nextLabel ?? s.next, go }}
+        steps={next}
+        // Android: the dhikr on the home screen, and its link for an NFC tag (reply 0067).
+        after={isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}
+      >
         {stages.length > 1 && (
           <div role="group" aria-label={s.stages} className="mq-stages">
             {stages.map((st) => (
@@ -216,25 +267,6 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
           {shareable({ id: item.hadith, grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
         </section>
         <p className="mq-awake">{s.awake}</p>
-        <div className="mq-next">
-          <span className="mq-dots" aria-label={fill(s.of, { n: String(at + 1), t: String(steps.length) })}>
-            {steps.map((x) => (
-              <i key={x.index} className={x.index === at ? 'on' : undefined} />
-            ))}
-          </span>
-          {at > 0 && (
-            <button type="button" className="mq-nx mq-prev" onClick={() => go(at - 1)}>
-              {s.prev}
-            </button>
-          )}
-          {nextLabel && (
-            <button type="button" className="mq-nx" onClick={() => go(at + 1)} data-testid="mq-next">
-              {nextLabel}
-            </button>
-          )}
-        </div>
-        {/* Android: the dhikr on the home screen, and its link for an NFC tag (reply 0067). */}
-        {isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}
       </SitFrame>
     </div>
   )

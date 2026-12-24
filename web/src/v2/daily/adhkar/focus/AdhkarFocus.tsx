@@ -84,6 +84,11 @@ export type FocusView = {
   enter: 'left' | 'right' | 'fade' | null
   sheet: boolean
   setSheet: (open: boolean) => void
+  /** «شارك كبطاقة» of the dhikr on the screen (null: its grade is not shared), whether its set could not be made, and its
+   *  sheet, to stand outside what the swipe turns. */
+  share: (() => void) | null
+  shareFailed: boolean
+  shareSheet: ReactNode
   tap: () => void
   go: (to: number, how: 'next' | 'prev') => void
   back: () => void
@@ -411,6 +416,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   const segs = items && at !== null ? segments(items, part, at, counts, place.said) : []
   const tr = h && lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null
   const labelled = !!h && !!h.box.length && !h.quran
+  const share = h && shareable(h) && (h.box.length > 0 || h.quran) ? () => cards.share(() => listDeck(h, part, { lang, content, say, beside: tr, mark: t.badgeMT })) : null
   const ring = h ? (h.count ? Math.min(1, c / total) : said ? 1 : 0) : 0
   const R = 48
   const C = 2 * Math.PI * R
@@ -418,7 +424,7 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   // «حبر»: the same state and moves in its own drawing
   if (import.meta.env.VITE_THEME_INK === 'on' && draw) {
     const stageOn = { onPointerDown: onDown, onPointerMove: onMove, onPointerUp: onUp, onPointerCancel: onCancel, onClickCapture }
-    return draw({ root, stageRef: stage, cardRef: card, moreRef: moreBtn, stage: stageOn, h, at, n, c, total, ring, said, ended, segs, tr, labelled, enter, sheet, setSheet, tap, go, back })
+    return draw({ root, stageRef: stage, cardRef: card, moreRef: moreBtn, stage: stageOn, h, at, n, c, total, ring, said, ended, segs, tr, labelled, enter, sheet, setSheet, share, shareFailed: cards.failed, shareSheet: cards.sheet, tap, go, back })
   }
 
   return (
@@ -521,9 +527,9 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
                   </p>
                 )}
                 <TrSourceLine tr={tr} tier={h.tier} />
-                {shareable(h) && (h.box.length > 0 || h.quran) && (
+                {share && (
                   <div className="cd-make-row">
-                    <MakeCardsButton testId="focus-cards" onClick={() => cards.share(() => listDeck(h, part, { lang, content, say, beside: tr, mark: t.badgeMT }))} />
+                    <MakeCardsButton testId="focus-cards" onClick={share} />
                     <ShareFailed show={cards.failed} />
                   </div>
                 )}

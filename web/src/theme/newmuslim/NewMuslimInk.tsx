@@ -5,13 +5,16 @@
 // (starter/new-muslim/data.ts, texts.ts: the ayah and the hadith letter for letter with their reference, grade and
 // attribution), the reader's own state (store.ts), the reminder (premium/nm-remind-prefs.ts), the same words.
 //   the path: the intro in the rose headpiece; «أول ٣٠ يومًا» with its thirty dots, no number on any (CLAUDE.md §11), the
-//     one filled button for what comes now, the plan's own moves as links, its days in a sheet, «ذكّرني كل يوم» in the app;
+//     one filled button for what comes now and under it the day's two moves alone, its days in a sheet with «أوقف الخطة» and
+//     «ابدأ من جديد» at their end, each done at once with «تراجع» for five seconds (the council of 24 Dec 2026, second list,
+//     item 21), «ذكّرني كل يوم» in the app;
 //     the six steps as a road; the two lessons, the question, IslamHouse's pages;
 //   a step: where it is, our words, every text in the manuscript's frame with its listening and its place in the Mushaf,
-//     al-Muyassar or its meaning under it; what it leads to; the previous and the next at the foot, near the thumb
+//     al-Muyassar or its meaning under it, and «شارك كبطاقة» of them; what it leads to; the previous and the next at the foot, near the thumb
 //     (all-pages-1224.md §4 1).
 import { useEffect, useState, type ReactNode } from 'react'
 import type { Lang } from '../../../../shared/api'
+import { langDir } from '../../../../shared/langs'
 import { Sheet } from '../../components/Sheet'
 import { machineUi, useI18n } from '../../i18n'
 import { hasLesson, lessonPath, LESSONS } from '../../lessons/registry'
@@ -25,13 +28,17 @@ import { Question } from '../../starter/new-muslim/NewMuslim'
 import { dayDots, dayItems, dayName, hereStep, stepLine, stepLinks, stepStates, type NmItem } from '../../starter/new-muslim/premium/nm-premium-model'
 import { loadRemind, saveRemind, useRemind, type NmRemind } from '../../starter/new-muslim/premium/nm-remind-prefs'
 import { NM_PREMIUM } from '../../starter/new-muslim/premium/strings-nm-premium'
-import { goToDay, markStep, nextDay, pausePlan, restartPlan, resumePlan, skipDay, startPlan, useNm } from '../../starter/new-muslim/store'
+import { goToDay, markStep, nextDay, pausePlan, putPlan, restartPlan, resumePlan, skipDay, startPlan, useNm, type Plan as PlanState } from '../../starter/new-muslim/store'
+import { makeStepDeck } from '../../starter/new-muslim/share-step'
 import { NM } from '../../starter/new-muslim/strings'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from '../../starter/new-muslim/texts'
 import { fill, num, timeOf } from '../../v2/daily/format'
+import { ShareAsCard } from '../../v2/cards/ShareAsCard'
 import { usePlace } from '../../v2/daily/place'
 import { openToday } from '../../v2/daily/Screen'
 import { TODAY } from '../../v2/daily/strings-today'
+import { showLookToast } from '../../v2/home/sky/look-toast'
+import { SKY_TEXT } from '../../v2/home/sky/strings'
 import { focusAskSoon } from '../../v2/home/focus-ask'
 import { contentDir } from '../../v2/lang/served'
 import { InkBell, InkBook, InkButton, InkChevron, InkChip, InkChips, InkFrame, InkHeadpiece, InkLink, InkList, InkNum, InkOut, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkSwitch, InkTick } from '../kit'
@@ -42,6 +49,9 @@ import '../../v2/daily/today.css'
 import '../../starter/new-muslim/new-muslim.css'
 import './newmuslim-ink.css'
 import { countsApart } from '../../i18n/digits'
+
+/** How long «تراجع» stays. */
+const UNDO_MS = 5000
 
 // Shown with the Arabic page alone (the label of al-Muyassar, which is Arabic), as on the ornate page.
 const MUYASSAR_AR = 'التفسير الميسر'
@@ -152,16 +162,13 @@ function Plan({ lang }: { lang: Lang }) {
   const items = dayItems(plan.day, lang)
   const today = NM_PLAN[plan.day - 1]
   const first: NmItem | undefined = items[0]
-  const restart = (
-    <InkLink onClick={act(restartPlan)} testId="nm-plan-restart">
-      {S.restart}
-    </InkLink>
-  )
-  const pause = (
-    <InkLink onClick={act(pausePlan)} testId="nm-plan-pause">
-      {S.pause}
-    </InkLink>
-  )
+  /** Done at once, the sheet closed, and for five seconds what it did with «تراجع» (all-pages-1224.md §4 6: no question before). */
+  const withUndo = (f: () => void, said: string) => () => {
+    const was = plan
+    setDays(false)
+    act(f)()
+    showLookToast({ text: said, undo: SKY_TEXT[lang].undo, onUndo: act(() => putPlan(was)), dir: langDir(lang), lang, ms: UNDO_MS, className: 'ni-toast' })
+  }
   return (
     <section className="ni-plan" aria-labelledby="nm-plan-h" data-testid="nm-plan">
       <div className="ni-plan-h">
@@ -190,7 +197,6 @@ function Plan({ lang }: { lang: Lang }) {
           <InkButton className="ni-wide" onClick={act(resumePlan)} testId="nm-plan-resume">
             {S.resume}
           </InkButton>
-          <div className="ni-links">{restart}</div>
         </>
       ) : (
         <>
@@ -238,17 +244,9 @@ function Plan({ lang }: { lang: Lang }) {
               <InkLink onClick={act(skipDay)} testId="nm-plan-skip">
                 {S.skip}
               </InkLink>
-              {pause}
-              {restart}
             </div>
           ) : (
-            <>
-              <p className="ni-p">{S.planEnd}</p>
-              <div className="ni-links">
-                {pause}
-                {restart}
-              </div>
-            </>
+            <p className="ni-p">{S.planEnd}</p>
           )}
         </>
       )}
@@ -259,38 +257,58 @@ function Plan({ lang }: { lang: Lang }) {
       )}
       {plan.on && remindersHere() && <Remind lang={lang} paused={plan.paused} />}
       <Sheet open={days} onClose={() => setDays(false)} title={S.allDays}>
-        <ol className="ni-day-list" id="ni-days">
-          {NM_PLAN.map((d) => {
-            const titles = dayItems(d.day, lang).map((x) => x.sub ?? x.title)
-            const here = d.day === plan.day
-            return (
-              <li key={d.day}>
-                <button
-                  type="button"
-                  className="ni-day-b"
-                  aria-current={here ? 'step' : undefined}
-                  onClick={() => {
-                    act(() => goToDay(d.day))()
-                    setDays(false)
-                  }}
-                  data-day={d.day}
-                >
-                  <span className="ni-day-n">{fill(S.day, { n: num(d.day, lang) })}</span>
-                  <span className="ni-day-t">{d.review ? S.review : titles.join(' · ')}</span>
-                  {here ? (
-                    <span className="ik-now">{S.current}</span>
-                  ) : plan.seen.includes(d.day) ? (
-                    <span className="ni-day-seen" role="img" aria-label={S.opened}>
-                      <InkTick size={14} />
-                    </span>
-                  ) : null}
-                </button>
-              </li>
-            )
-          })}
-        </ol>
+        <PlanDays
+          lang={lang}
+          plan={plan}
+          onDay={(d) => {
+            act(() => goToDay(d))()
+            setDays(false)
+          }}
+          onPause={withUndo(pausePlan, S.paused)}
+          onRestart={withUndo(restartPlan, fill(S.day, { n: num(1, lang) }))}
+        />
       </Sheet>
     </section>
+  )
+}
+
+/** «أيام الخطة»: the thirty, each a way to it; and at their end the plan stopped for now, and begun again. */
+export function PlanDays({ lang, plan, onDay, onPause, onRestart }: { lang: Lang; plan: PlanState; onDay: (d: number) => void; onPause: () => void; onRestart: () => void }) {
+  const S = NM[lang]
+  return (
+    <>
+      <ol className="ni-day-list" id="ni-days">
+        {NM_PLAN.map((d) => {
+          const titles = dayItems(d.day, lang).map((x) => x.sub ?? x.title)
+          const here = d.day === plan.day
+          return (
+            <li key={d.day}>
+              <button type="button" className="ni-day-b" aria-current={here ? 'step' : undefined} onClick={() => onDay(d.day)} data-day={d.day}>
+                <span className="ni-day-n">{fill(S.day, { n: num(d.day, lang) })}</span>
+                <span className="ni-day-t">{d.review ? S.review : titles.join(' · ')}</span>
+                {here ? (
+                  <span className="ik-now">{S.current}</span>
+                ) : plan.seen.includes(d.day) ? (
+                  <span className="ni-day-seen" role="img" aria-label={S.opened}>
+                    <InkTick size={14} />
+                  </span>
+                ) : null}
+              </button>
+            </li>
+          )
+        })}
+      </ol>
+      <div className="ni-links ni-plan-end">
+        {!plan.paused && (
+          <InkLink onClick={onPause} testId="nm-plan-pause">
+            {S.pause}
+          </InkLink>
+        )}
+        <InkLink onClick={onRestart} testId="nm-plan-restart">
+          {S.restart}
+        </InkLink>
+      </div>
+    </>
   )
 }
 
@@ -572,6 +590,7 @@ function StepInk({ step, lang }: { step: NmStep; lang: Lang }) {
           {step.texts.map((id) => (
             <StepText key={id} id={id} lang={lang} tr={tr} />
           ))}
+          <ShareAsCard className="ik-btn is-line is-gold" testId="nm-cards" make={() => makeStepDeck(step, lang)} />
         </section>
         {links.more.length > 0 && (
           <section aria-labelledby="nm-more-h">
