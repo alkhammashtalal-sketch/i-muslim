@@ -16,10 +16,13 @@ class FakeEl {
   classList: { contains: (c: string) => boolean }
   position = 'static'
   paddingBottom = '0px'
+  fontSize = '16px'
+  /** A label's field. */
+  control: FakeEl | null = null
   scrolled = 0
   offsetHeight = 667
   styles = new Map<string, string>()
-  style = { setProperty: (k: string, v: string) => void this.styles.set(k, v), removeProperty: (k: string) => void this.styles.delete(k) }
+  style = { setProperty: (k: string, v: string) => void this.styles.set(k, v), removeProperty: (k: string) => void this.styles.delete(k), fontSize: '' }
   isContentEditable = false
   constructor(public cls: string[] = []) {
     this.classList = { contains: (c: string) => this.cls.includes(c) }
@@ -38,19 +41,20 @@ class FakeInput extends FakeEl {
 }
 class FakeArea extends FakeEl {}
 
-type Listener = () => void
+type Listener = (e?: unknown) => void
 const target = () => {
   const ls = new Map<string, Listener[]>()
   return {
     addEventListener: (t: string, f: Listener) => void ls.set(t, [...(ls.get(t) ?? []), f]),
     removeEventListener: (t: string, f: Listener) => void ls.set(t, (ls.get(t) ?? []).filter((x) => x !== f)),
-    fire: (t: string) => (ls.get(t) ?? []).forEach((f) => f()),
+    fire: (t: string, e?: unknown) => (ls.get(t) ?? []).forEach((f) => f(e)),
+    heard: () => [...ls.values()].reduce((n, x) => n + x.length, 0),
   }
 }
 
 let watch: (win: Window) => () => void
 beforeAll(async () => {
-  Object.assign(globalThis, { HTMLElement: FakeEl, HTMLInputElement: FakeInput, HTMLTextAreaElement: FakeArea, getComputedStyle: (e: FakeEl) => ({ position: e.position, paddingBottom: e.paddingBottom }) })
+  Object.assign(globalThis, { HTMLElement: FakeEl, HTMLInputElement: FakeInput, HTMLTextAreaElement: FakeArea, getComputedStyle: (e: FakeEl) => ({ position: e.position, paddingBottom: e.paddingBottom, fontSize: e.styles.get('font-size') ?? e.fontSize }) })
   watch = (await import('../../web/src/components/keyboard-viewport')).watchKeyboardViewport as never
 })
 
@@ -126,7 +130,7 @@ describe('the keyboard up: the column follows the visual viewport and the docume
     w.vv.fire('resize')
     expect(w.attrs.has('data-kb')).toBe(false)
   })
-  it('a 15px field: WebKit zooms the page to it by itself (16/15) with the keyboard up, and the column is still held', () => {
+  it('the page enlarged (16/15, as WebKit does by itself for a field under 16px) with the keyboard up: the column is still held', () => {
     const w = world()
     watch(w.win as never)
     const f = new FakeInput()
@@ -177,6 +181,57 @@ describe('the keyboard up: the column follows the visual viewport and the docume
       expect(w.attrs.has('data-kb')).toBe(false)
       expect(w.column.styles.size).toBe(0)
       expect(w.win.scrolls).toBe(0)
+    }
+  })
+  it('the iPhone: a field under 16px has 16px letters from the press (WebKit would enlarge the page and cut its edge), and its own again when left', () => {
+    Object.assign(globalThis, { CSS: { supports: (k: string, v: string) => k === '-webkit-touch-callout' && v === 'none' } })
+    const w = world()
+    const off = watch(w.win as never)
+    const size = (e: FakeEl) => e.styles.get('font-size')
+    const a = new FakeInput(), b = new FakeArea(), big = new FakeInput(), tick = new FakeInput(), label = new FakeEl(['label'])
+    a.fontSize = b.fontSize = tick.fontSize = '15px'
+    big.fontSize = '16px'
+    tick.type = 'checkbox'
+    label.control = b
+    // the press comes before the focus: WebKit reads the size with the focus
+    w.doc.fire('mousedown', { target: a })
+    expect(size(a)).toBe('16px')
+    w.doc.fire('focusin', { target: a })
+    expect(size(a)).toBe('16px')
+    // the next field pressed by its label: raised at its press, and still when the first is left just after
+    w.doc.fire('mousedown', { target: label })
+    expect(size(a)).toBeUndefined()
+    expect(size(b)).toBe('16px')
+    w.doc.fire('focusout', { target: a })
+    expect(size(b)).toBe('16px')
+    w.doc.fire('focusin', { target: b })
+    w.doc.fire('focusout', { target: b })
+    expect(size(b)).toBeUndefined()
+    // large enough, not a field for letters, or a size set in the page itself: as they are
+    for (const e of [big, tick, w.page]) {
+      w.doc.fire('mousedown', { target: e })
+      w.doc.fire('focusin', { target: e })
+      expect(size(e)).toBeUndefined()
+    }
+    // reached without a press (the keyboard's arrows): raised with the focus
+    w.doc.fire('focusin', { target: a })
+    expect(size(a)).toBe('16px')
+    off()
+    expect(size(a)).toBeUndefined()
+    expect(w.doc.heard() + w.vv.heard() + w.win.heard()).toBe(0)
+    Reflect.deleteProperty(globalThis, 'CSS')
+  })
+  it('no other engine enlarges the page by itself: a small field keeps its letters there', () => {
+    for (const css of [undefined, { supports: () => false }]) {
+      if (css) Object.assign(globalThis, { CSS: css })
+      const w = world()
+      watch(w.win as never)
+      const a = new FakeInput()
+      a.fontSize = '15px'
+      w.doc.fire('mousedown', { target: a })
+      w.doc.fire('focusin', { target: a })
+      expect(a.styles.size).toBe(0)
+      Reflect.deleteProperty(globalThis, 'CSS')
     }
   })
   it('no style sheet touched (the first screen\u2019s CSS as it was, budget-0072-add160); the watcher installed once at the start', () => {

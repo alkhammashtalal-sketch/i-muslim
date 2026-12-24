@@ -18,6 +18,11 @@ const KEYBOARD_PX = 120
 const BAR_ROOM_PX = 60
 /** Between the field and the keyboard. */
 const EDGE_PX = 12
+/** WebKit on the iPhone enlarges the whole page to a tapped field whose letters are under this (16/its size): the library's
+ *  search (15px), and every field at the app's «صغير». The page is then wider than the screen and its edge is cut (the
+ *  language button, a card, the field's own frame; cloud run 51630045008). Such a field's letters are this size while it
+ *  is typed in, so the page keeps its scale; nothing changes in it at rest. */
+const FIELD_PX = 16
 
 const typing = (el: Element | null): el is HTMLElement => el instanceof HTMLTextAreaElement || (el instanceof HTMLInputElement && !/^(button|checkbox|radio|range|submit|reset|file|color|image|hidden)$/.test(el.type)) || (el instanceof HTMLElement && el.isContentEditable)
 
@@ -64,8 +69,8 @@ export function watchKeyboardViewport(win: Window = window): () => void {
     }
     const c = el.closest<HTMLElement>('.column')
     if (!col) full = c?.offsetHeight ?? win.innerHeight
-    // measured at the page's own scale: WebKit zooms in by itself on a focused field under 16px (16/its size), and a zoom,
-    // its own or two fingers', shortens the visual viewport with no keyboard
+    // measured at the page's own scale: a zoom, two fingers' or WebKit's own (FIELD_PX), shortens the visual viewport with
+    // no keyboard
     if (c && full - vv.height * (vv.scale || 1) > KEYBOARD_PX && inColumnFlow(el)) {
       const nh = Math.round(vv.height)
       if (col !== c) {
@@ -80,7 +85,7 @@ export function watchKeyboardViewport(win: Window = window): () => void {
         // the field in sight in its own scroller, once the column is its new height
         show(el)
       } else if (nh !== h) {
-        // again at each new height: WebKit's own zoom on a small field comes after the keyboard and leaves less
+        // again at each new height: a zoom that comes after the keyboard leaves less
         c.style.setProperty('height', `${(h = nh)}px`)
         cut(el)
         show(el)
@@ -99,6 +104,30 @@ export function watchKeyboardViewport(win: Window = window): () => void {
     if (win.scrollY !== 0) win.scrollTo(0, 0)
   }
   const later = () => win.setTimeout(update, 60)
+  // -webkit-touch-callout: WebKit on the iPhone and the iPad alone; no other engine enlarges the page by itself
+  const enlarges = typeof CSS !== 'undefined' && CSS.supports('-webkit-touch-callout', 'none')
+  let raised: HTMLElement | null = null
+  const lower = () => {
+    raised?.style.removeProperty('font-size')
+    raised = null
+  }
+  // the field left, not the one pressed next (its press comes before this one's blur)
+  const left = (e: Event) => void (e.target === raised && lower())
+  // on the press, before the focus: WebKit reads the field's size as it takes the focus. A press on a label is its field's.
+  const raise = (e: Event) => {
+    const t = e.target instanceof HTMLElement ? e.target : null
+    const el = (t?.closest('label') as HTMLLabelElement | null)?.control ?? t
+    if (el === raised) return
+    lower()
+    if (!typing(el) || el.style.fontSize || !(parseFloat(getComputedStyle(el).fontSize) < FIELD_PX)) return
+    el.style.setProperty('font-size', `${FIELD_PX}px`)
+    raised = el
+  }
+  if (enlarges) {
+    win.document.addEventListener('mousedown', raise, true)
+    win.document.addEventListener('focusin', raise)
+    win.document.addEventListener('focusout', left)
+  }
   vv.addEventListener('resize', update)
   vv.addEventListener('scroll', update)
   win.addEventListener('scroll', update, { passive: true })
@@ -110,5 +139,9 @@ export function watchKeyboardViewport(win: Window = window): () => void {
     win.removeEventListener('scroll', update)
     win.document.removeEventListener('focusin', later)
     win.document.removeEventListener('focusout', later)
+    win.document.removeEventListener('mousedown', raise, true)
+    win.document.removeEventListener('focusin', raise)
+    win.document.removeEventListener('focusout', left)
+    lower()
   }
 }

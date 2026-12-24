@@ -77,6 +77,7 @@ final class AskUITests: XCTestCase {
         sleep(3)
         let rest = XCUIScreen.main.screenshot()
         try? rest.pngRepresentation.write(to: URL(fileURLWithPath: "\(shots)/\(tag)-rest-sim.png"))
+        let at = field.frame
         field.tap()
         let kb = app.keyboards.firstMatch
         XCTAssertTrue(kb.waitForExistence(timeout: 6), "the software keyboard up")
@@ -95,6 +96,9 @@ final class AskUITests: XCTestCase {
         XCTAssertGreaterThanOrEqual(f.minY, screen.minY, "the box's top on the screen: \(line)")
         XCTAssertLessThanOrEqual(f.maxY, k.minY + 0.5, "the box above the keyboard: \(line)")
         XCTAssertTrue(over.isEmpty, "the bar never over the box: \(line)")
+        // the page at its own scale: WebKit enlarges it for a field under 16 px, and its edge is cut (cloud run 51630045008)
+        XCTAssertEqual(f.width, at.width, accuracy: 1, "the page not enlarged (the field \(at) at rest): \(line)")
+        XCTAssertEqual(f.minX, at.minX, accuracy: 1, "the page not moved sideways (the field \(at) at rest): \(line)")
         app.typeText("ما")
         sleep(1)
         shot("typed")
