@@ -38,7 +38,7 @@ import { RING_AYAH } from './ring-ayah'
 import { islandOf, IslandOrnament, type Rect } from './island'
 import { DESIGNS, WELCOME_DESIGN } from './design'
 import { drawnInkY } from './ink'
-import { CAP, CHAIN, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, SKY_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, frameOf, notchOf, notchSkyOf, skyOf, type Cutout, type FlowerTop } from './flower'
+import { CAP, CHAIN, CHAIN_SIDE, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, SKY_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, frameOf, notchOf, notchSkyOf, skyOf, type Cutout, type FlowerTop } from './flower'
 import { IslandFrame, SkyPatch } from './island-frame'
 import { AyahCloud, creamDrawn } from './AyahCloud'
 import { AYAH_END } from './cloud'
@@ -452,7 +452,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
         {sky && <SkyPatch sky={sky} box={box} />}
-        {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} />}
+        {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} side={sky ? CHAIN_SIDE : 0} />}
         {!brief && (
         <button
           type="button"
@@ -502,8 +502,9 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
 }
 
 /** B8: the chain painting's own chain (./flower.ts CHAIN), in the painting's box, hidden down to `clip` px from its top
- *  (just under the cutout's foot), so below it the page is the chain painting to the pixel. */
-function FlowerChain({ clip }: { clip: number }) {
+ *  (just under the cutout's foot), so below it the page is the chain painting to the pixel; `side` of its columns hidden on
+ *  each side where the clear sky lies under it (./flower.ts CHAIN_SIDE). */
+function FlowerChain({ clip, side }: { clip: number; side: number }) {
   return (
     <img
       className="wl-chain"
@@ -519,7 +520,7 @@ function FlowerChain({ clip }: { clip: number }) {
         top: `${(CHAIN.y / 2857) * 100}%`,
         width: `${(CHAIN.w / 1320) * 100}%`,
         height: `${(CHAIN.h / 2857) * 100}%`,
-        clipPath: `inset(${clip.toFixed(2)}px 0 0 0)`,
+        clipPath: `inset(${clip.toFixed(2)}px ${(side / CHAIN.w) * 100}% 0)`,
         pointerEvents: 'none',
       }}
     />

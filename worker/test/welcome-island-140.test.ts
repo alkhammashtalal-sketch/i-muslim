@@ -11,7 +11,7 @@ import { createElement } from '../../web/node_modules/react'
 import { renderToStaticMarkup } from '../../web/node_modules/react-dom/server'
 import { DEFAULT_DESIGN, DESIGNS } from '../../web/src/v2/welcome/design'
 import { ISLANDS } from '../../web/src/v2/welcome/island'
-import { CAP, CHAIN, FRAME, NOTCHES, SKY, SKY_SRC, chainClip, cutoutOf, frameOf, notchSkyOf, skyOf } from '../../web/src/v2/welcome/flower'
+import { CAP, CHAIN, CHAIN_SIDE, FRAME, NOTCHES, SKY, SKY_SRC, chainClip, cutoutOf, frameOf, notchSkyOf, skyOf } from '../../web/src/v2/welcome/flower'
 import { IslandFrame, SkyPatch } from '../../web/src/v2/welcome/island-frame'
 import { artBox } from '../../web/src/v2/welcome/Welcome'
 
@@ -142,6 +142,12 @@ describe('item 2: the clear sky round the cutout', () => {
     const wl = read('web/src/v2/welcome/Welcome.tsx')
     expect(wl.indexOf('{sky && <SkyPatch sky={sky} box={box} />}')).toBeGreaterThan(wl.indexOf('<img className="wl-paint"'))
     expect(wl.indexOf('{sky && <SkyPatch sky={sky} box={box} />}')).toBeLessThan(wl.indexOf("{FLOWER && top === 'chain' && <FlowerChain"))
+    // over the sky the chain alone, its links (columns 10–21 of the sprite's 32) whole; without it the sprite whole, as before
+    expect(CHAIN.w).toBe(32)
+    expect(CHAIN_SIDE).toBeLessThanOrEqual(9)
+    expect(CHAIN_SIDE).toBeGreaterThan(6)
+    expect(wl).toContain('side={sky ? CHAIN_SIDE : 0} />')
+    expect(wl).toContain('clipPath: `inset(${clip.toFixed(2)}px ${(side / CHAIN.w) * 100}% 0)`,')
     // the sky's tile decoded before the page is shown
     expect(wl).toContain('decoded(EDGE_SRC), decoded(SKY_SRC)')
     expect(/^welcome-flower(-[a-z]+)?\.webp$/.test(path.basename(SKY_SRC))).toBe(true)

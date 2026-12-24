@@ -22,6 +22,10 @@ export type Cutout = { kind: 'island' | 'notch' | 'hole'; rect: Rect | null }
 /** The chain painting's own chain, shown from under the cutout (painting px of 1320 × 2857): the sprite's box. The links
  *  above the hook's ring (rows 270–284) were x 652–667 in rows 0–269; the sprite is wider so its edges lie on lapis. */
 export const CHAIN = { src: '/art/welcome-flower-chain.webp', x: 644, y: 0, w: 32, h: 286 } as const
+/** Over the clear sky (skyOf) the sprite's outer columns hidden on each side: its links are columns 10–21 of 32 and their
+ *  dark edge one more; past it are the ends of the painting's own sprigs (rows 150–195 and 240–244), which with the rest
+ *  of them under the sky stood cut beside the chain. */
+export const CHAIN_SIDE = 9
 /** The chain's axis in the painting (px of 1320), and the hook's ring (its top). */
 export const CHAIN_X = 659.5
 export const HOOK_TOP = 270
