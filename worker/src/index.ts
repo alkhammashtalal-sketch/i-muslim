@@ -53,6 +53,10 @@ export interface Env {
   ADMIN_TOKEN?: string
   LLM_API_KEY?: string
   LLM_MODE?: string
+  /** Another runtime model, its price, and another reviewer, without a deploy of the code (src/model-swap.ts). */
+  LLM_MODEL?: string
+  LLM_MODEL_PRICE?: string
+  REVIEW_MODEL?: string
   EXPLAIN_MODE?: string
   IP_SALT?: string
   MUKHTASAR_PUBLIC?: string

@@ -10,6 +10,7 @@ import limits from './config/limits.json'
 import llmConfig from './config/llm.json'
 import type { Env } from './index'
 import { deviceKey, riyadhDay, riyadhMonth } from './lib/keys.ts'
+import { modelNow, priceOf, type ModelEnv } from './model-swap'
 
 /** Why a new model call is not made: the monthly budget is spent (503), a burst (429), or the day's 60 (429). */
 export type NewCallRefusal = 'monthly_cap' | 'burst' | 'answers_limited'
@@ -26,13 +27,14 @@ export async function bump(env: Env, salt: string, ip: string, scope: string): P
   return row?.count ?? 1
 }
 
-const PRICES = limits.llmPriceUsdPerMTokens as Record<string, { input: number; output: number }>
-
-/** Dollars the recorded tokens cost at the configured model's published price (limits.json, with its source). */
-export function spentUsd(tokensIn: number, tokensOut: number): number {
-  const p = PRICES[llmConfig.model]
+/** Dollars the recorded tokens cost at the configured model's published price (limits.json, with its source). The month's
+ *  row does not say which model took a token, so with another model in its place (src/model-swap.ts) each token is
+ *  counted at the dearer of the two: above what was paid, never below. */
+export function spentUsd(tokensIn: number, tokensOut: number, env: ModelEnv = {}): number {
+  const p = priceOf(llmConfig.model)
   if (!p) throw new Error(`no price for ${llmConfig.model} in limits.json`)
-  return (tokensIn * p.input + tokensOut * p.output) / 1_000_000
+  const now = priceOf(modelNow(env, llmConfig.model), env) ?? p
+  return (tokensIn * Math.max(p.input, now.input) + tokensOut * Math.max(p.output, now.output)) / 1_000_000
 }
 
 /** True once this Riyadh month's recorded tokens have cost the monthly budget. Read by the month key. */
@@ -40,7 +42,7 @@ export async function overBudget(env: Env): Promise<boolean> {
   const row = await env.DB.prepare('SELECT tokens_in, tokens_out FROM usage_monthly WHERE month = ?')
     .bind(riyadhMonth())
     .first<{ tokens_in: number; tokens_out: number }>()
-  return spentUsd(row?.tokens_in ?? 0, row?.tokens_out ?? 0) >= limits.monthlyBudgetUsd
+  return spentUsd(row?.tokens_in ?? 0, row?.tokens_out ?? 0, env) >= limits.monthlyBudgetUsd
 }
 
 /** Checked right before a new model call; null lets it through. `exempt` (the evaluation runner, only while the admin

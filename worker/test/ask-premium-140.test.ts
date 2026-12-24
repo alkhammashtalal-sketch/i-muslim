@@ -106,8 +106,15 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     const RULE = ['shared/incomplete-hadiths.json', 'shared/incomplete-hadiths.ts']
     // …and, of the same day, a hadith's benefits hidden (65405), in hadith.ts and hadith-quiz.ts
     const RULE_IN = ['worker/src/ask.ts', 'worker/src/hadith-quiz.ts', 'worker/src/hadith.ts', 'worker/src/retrieve.ts']
+    // …and the model that takes the runtime model's place when Cloudflare stops it (24 December 2026,
+    // topics/final-review-1224.md أ2; model-swap.test.ts): the callers of a model and its prices, never ask.ts. While the
+    // model is there the request is the one of before (llm.test.ts, «sends one call …»).
+    const SWAP = [
+      ...['anylang/content', 'anylang/models', 'anylang/probe', 'anylang/rich', 'anylang/spend', 'anylang/warm', 'explain', 'index', 'limits', 'llm', 'model-swap'].map((f) => `worker/src/${f}.ts`),
+      ...['anylang', 'limits', 'llm'].map((f) => `worker/src/config/${f}.json`),
+    ]
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
-    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN].includes(f))).toEqual([])
+    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...SWAP].includes(f))).toEqual([])
     const lines = execFileSync('git', ['diff', '-U0', BASE, '--', ...RULE_IN], { cwd: ROOT, encoding: 'utf8' }).split('\n')
     const added = lines.filter((l) => /^\+(?!\+\+)/.test(l)).map((l) => l.slice(1).trim())
     expect(added).toEqual([

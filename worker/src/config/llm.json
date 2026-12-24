@@ -1,6 +1,8 @@
 {
   "provider": "workers-ai",
   "model": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
+  "successors": ["@cf/deepseek-ai/deepseek-v4.1-flash-1214"],
+  "_successors": "24 Dec 2026 (final-review-1224.md أ2): used in this order when Workers AI says the model is gone (src/model-swap.ts). deepseek-v4.1-flash-1214 is the same model's later release, on Workers AI at the same price; it takes the same request (called on 24 Dec 2026, worker/test/model-swap.test.ts holds the rule).",
   "altModel": "@cf/deepseek-ai/deepseek-v4.1-flash-1017",
   "reasoningEffort": "none",
   "thinking": false,

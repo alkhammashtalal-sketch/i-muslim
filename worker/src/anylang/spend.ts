@@ -100,12 +100,12 @@ export async function noteFailed(env: Env, key: string): Promise<void> {
  *  here (method2.ts, content.ts, rich.ts, warm.ts), so none can pass the cap. */
 export async function paidCall(env: Env, model: string, messages: ChatMessage[], also?: string): Promise<ModelReply> {
   if (await lifetimeReached(env)) return { ok: false, error: 'lifetime_cap', usage: { in: 0, out: 0 }, ms: 0, model }
-  const r = await runModel(env.AI, model, messages)
+  const r = await runModel(env, model, messages)
   // a call the Worker stopped waiting for (timeout) may still be run, and billed, by Workers AI with no usage seen here:
   // counted at its ceiling (each character of the prompt a token in, maxTokensPart out), so the total errs above what was
   // paid, never below
   const usage = !r.ok && r.error === 'timeout' ? { in: messages.reduce((a, m) => a + m.content.length, 0), out: cfg.maxTokensPart } : r.usage
-  await record(env, model, usage, also)
+  await record(env, r.model, usage, also)
   return { ...r, usage }
 }
 
@@ -146,7 +146,7 @@ export async function refusal(env: Env, request: Request, scope: 'anyui' | 'anyt
  *  an alert of its own). `layer` false: a call that is not the layer's own (/api/explain's review of a world language's
  *  explanation), counted in the day and the month as before but not in the lifetime total. */
 export async function record(env: Env, model: string, usage: Usage, also?: string, layer = true): Promise<void> {
-  const usd = costUsd(model, usage)
+  const usd = costUsd(model, usage, env)
   const day = riyadhDay()
   const UPSERT = `INSERT INTO spend_daily (day, scope, tokens_in, tokens_out, usd, calls) VALUES (?, ?, ?, ?, ?, 1)
        ON CONFLICT(day, scope) DO UPDATE SET tokens_in = tokens_in + excluded.tokens_in, tokens_out = tokens_out + excluded.tokens_out, usd = usd + excluded.usd, calls = calls + 1`
@@ -193,7 +193,7 @@ export async function warmRefusal(env: Env): Promise<WarmRefusal | null> {
     if ((await lifetimeTotal(env)).usd + cfg.lifetimeMarginUsd >= cfg.lifetimeUsd) return 'lifetime_cap'
     if (spent >= Math.min(cfg.dailyBudgetUsd, w.dailyUsd)) return 'daily_cap'
     const month = await env.DB.prepare('SELECT tokens_in, tokens_out FROM usage_monthly WHERE month = ?').bind(riyadhMonth()).first<{ tokens_in: number; tokens_out: number }>()
-    if (spentUsd(month?.tokens_in ?? 0, month?.tokens_out ?? 0) >= limits.monthlyBudgetUsd - w.monthReserveUsd) return 'monthly_cap'
+    if (spentUsd(month?.tokens_in ?? 0, month?.tokens_out ?? 0, env) >= limits.monthlyBudgetUsd - w.monthReserveUsd) return 'monthly_cap'
     return null
   } catch {
     return 'no_table'
