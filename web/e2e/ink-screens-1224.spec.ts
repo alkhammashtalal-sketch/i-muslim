@@ -952,6 +952,16 @@ test('21. item 3: one filled button under the dhikr; «تمّ» counts, says how
   await expect(count(page), 'passed over, not counted').toHaveAttribute('data-n', '0')
 })
 
+test('22. item 4: the bar lights where the reader is, and nothing on a page of «اليوم»; in both looks', async ({ page }) => {
+  const where = [['/', '/'], ['/quran', '/quran'], ['/books', '/quran'], ['/#about', '#about'], ['/today/adhkar?part=mawaqif', null], ['/today/tasbih', null], ['/today/names', null]] as const
+  for (const style of ['ink', 'ornate'] as const)
+    for (const [route, want] of where) {
+      await open(page, at(route, 'body'), { style })
+      await page.locator('.v2-nav').waitFor({ state: 'attached' })
+      expect(await page.locator('.v2-nav a[aria-current="page"]').evaluateAll((es) => es.map((e) => e.getAttribute('href'))), `${style} ${route}`).toEqual(want ? [want] : [])
+    }
+})
+
 test('23. item 8: the morning’s wording of 3008 says on the reading screen itself that the hadith has the evening’s; in both looks, in four languages', async ({ page }) => {
   const said: Record<string, RegExp> = { ar: /^الحديث بلفظ المساء، وهذا لفظه في الصباح$/, en: /evening wording/, ur: /شام/, de: /./ }
   for (const style of ['ink', 'ornate'] as const)
