@@ -395,15 +395,15 @@ describe('2. «منبّه السحور» on the thirtieth', () => {
     const p = await cutOff()
     kept.set('muslim.suhoor.v1', JSON.stringify(PREFS))
     expect(iso(p.state.suhoorNextNow(p.suhoor.loadSuhoorPrefs())!.day)).toBe('2027-03-09')
-    // not read since before Dhul-Hijjah: the fourteenth may be of Tashreeq, and is not named
+    // not read since before Dhul-Hijjah: the fourteenth and the fifteenth may be of Tashreeq, and are not named
     net.up = true
     at('2027-05-01', '12:00')
     await p.open()
     net.up = false
     at('2027-05-19', '12:00')
     await p.open()
-    expect(iso(p.state.suhoorNextNow(p.suhoor.loadSuhoorPrefs())!.day)).toBe('2027-05-21')
-    expect(p.says().suhoor[0]).toBe('05-21 white')
+    expect(iso(p.state.suhoorNextNow(p.suhoor.loadSuhoorPrefs())!.day)).toBe('2027-05-24')
+    expect(p.says().suhoor[0]).toBe('05-24 monThu')
   }, LONG)
   it('the line in the 32 languages: its own words, both halves, two lines of a phone at the most', async () => {
     const { SUHOOR_TEXT } = await import('../../web/src/native/suhoor-strings')
@@ -460,12 +460,18 @@ describe('4. an Arafah nobody has vouched for', () => {
     const s = p.says()
     expect(s.tomorrow).toBe('غدًا يوم عرفة: بحسب التقويم، والعبرة بإعلان الرؤية')
     expect([calls(s, '05-15'), s.line, s.widgets.slice(0, 2)]).toEqual([[], 'arafah 1', [null, null]])
-    expect(s.list).toContain('05-15 يوم عرفة: بحسب التقويم، والعبرة بإعلان الرؤية')
+    // «أيام الصيام»: the first day in doubt by its name and the same line, and the list ends there
+    expect(s.list).toEqual(['05-14 من عشر ذي الحجة: بحسب التقويم، والعبرة بإعلان الرؤية'])
+    at('2027-05-15', '09:00')
+    expect(p.says().list).toEqual(['05-15 يوم عرفة: بحسب التقويم، والعبرة بإعلان الرؤية'])
     // two days before, and the months ahead, the calendar has it as before
     const f = p.fast.fastDayYmd({ y: 2028, m: 5, d: 4 }, 0, p.eidStore.knownEids(), { y: 2027, m: 5, d: 14 })
     expect(f).toMatchObject({ kind: 'recommended', reasons: expect.arrayContaining(['arafah']) })
-    // the ten days before it are what they were
-    expect(s.today).toBe('غدًا من عشر ذي الحجة: يُستحب صيامه')
+    // the eighth is the Adha if the two months not read began a day sooner each: nothing is said of it; the days before it are
+    // what they were
+    expect(s.today).toBeNull()
+    at('2027-05-13', '09:00')
+    expect(p.says().today).toBe('غدًا من عشر ذي الحجة: يُستحب صيامه')
   }, LONG)
   it('read since the month began: called to, as before', async () => {
     const p = await phone()

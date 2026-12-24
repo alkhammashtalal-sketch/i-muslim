@@ -417,9 +417,9 @@ export function hijriWeekdayText(lang: string, weekday: string, h: { day: string
 export function occasionOf(lang: Lang, noon: Date, offset: number, eids: Eids = NO_EIDS): { occasion?: string } {
   try {
     const occ = cardHijri(lang, noon, offset, eids).occasion
-    // Arafah today or tomorrow by the calendar alone, the server's word of the month not come when the file was written: a widget
-    // has no room for the line that the announcement decides, so it is not named (occasions/eid-rule.ts `unsure`)
-    if (occ?.occasion.key === 'arafah' && dayWord(addDays(civilOf(noon), occ.days), offset, eids, civilOf(noon))?.unsure) return {}
+    // Arafah by the calendar alone, the server's word of the month not come when the file was written: a widget has no room for
+    // the line that the announcement decides, so it is not named, today, tomorrow or in some days (occasions/eid-rule.ts `unsure`)
+    if (occ?.occasion.key === 'arafah' && dayWord(addDays(civilOf(noon), occ.days), offset, eids)?.unsure) return {}
     const s = (HOME[lang] ?? HOME.en).occ
     return occ ? { occasion: `${s.names[occ.occasion.key]} · ${occasionWhen(occ.days, s, lang)}` } : {}
   } catch {

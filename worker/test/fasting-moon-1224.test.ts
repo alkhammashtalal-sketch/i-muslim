@@ -49,15 +49,16 @@ describe('the page’s list', () => {
   it('Arafah: read after the month began, the call stays as it was, with its one offset; read before it, or never, it waits', async () => {
     const now = at(2027, 5, 12)
     const without = await plan(now)
-    const read = await plan(now, { moon: { user: 0, global: 0, globalAt: at(2027, 5, 7, 1), hijriUrl: 'https://x.invalid/api/config/hijri' } })
+    // (from the second day of the month, three in the morning: the one limit, occasions/eid-rule.ts monthReadFrom)
+    const read = await plan(now, { moon: { user: 0, global: 0, globalAt: at(2027, 5, 8, 4), hijriUrl: 'https://x.invalid/api/config/hijri' } })
     expect(read.notifications).toEqual(without.notifications)
     const arafah = (x: { notifications: N[] }) => x.notifications.filter((n) => /عرفة/.test(n.title + line(n)))
     expect(arafah(read)).toHaveLength(2)
     const tag = read.moon!.items.filter((i) => arafah(read).some((n) => n.id === i.id && n.extra.at === i.at && n.title === i.notification.title))
     expect(tag.map((i) => i.globals)).toEqual([[0], [0]])
-    expect(tag[0].needs).toBe(at(2027, 5, 7, 0))
-    expect(read.moon).toMatchObject({ global: 0, globalAt: at(2027, 5, 7, 1), hijriUrl: 'https://x.invalid/api/config/hijri' })
-    for (const globalAt of [at(2027, 5, 6, 23), null]) {
+    expect(tag[0].needs).toBe(at(2027, 5, 8, 3))
+    expect(read.moon).toMatchObject({ global: 0, globalAt: at(2027, 5, 8, 4), hijriUrl: 'https://x.invalid/api/config/hijri' })
+    for (const globalAt of [at(2027, 5, 6, 23), at(2027, 5, 7, 12), null]) {
       const w = await plan(now, { moon: { user: 0, global: 0, globalAt } })
       expect(arafah(w)).toEqual([])
       expect(w.moon!.items.filter((i) => i.globals.join() === '0' && /عرفة/.test(String(i.notification.title)))).toHaveLength(2)
@@ -72,12 +73,15 @@ describe('the page’s list', () => {
   })
   it('«نويتُ صيامه»: no evening for a day of Ramadan, an Eid or Tashreeq, whatever the offset', async () => {
     const { calendarAlerts } = await import('../../web/src/native/calendar-plan')
-    const say = (d: number, hijriOffset: number) =>
-      calendarAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'standard', lang: 'ar', bells: [], ward: false, now: new Date(at(2027, 3, d)), hijriOffset } as never, { intended: [`2027-03-${String(d + 1).padStart(2, '0')}`] })
+    const say = (d: number, hijriOffset: number, eids?: object) =>
+      calendarAlerts({ place: RIYADH, method: 'UmmAlQura', asr: 'standard', lang: 'ar', bells: [], ward: false, now: new Date(at(2027, 3, d)), hijriOffset, eids } as never, { intended: [`2027-03-${String(d + 1).padStart(2, '0')}`] })
     expect(say(8, -1)).toEqual([]) // 30 Ramadan
     expect(say(8, 0)).toEqual([]) // the Eid
     expect(say(9, -1)).toEqual([]) // the Eid, a day later
-    expect(say(9, 0)).toHaveLength(1)
+    // the day after the calendar's first of Shawwal may be the Eid until one is announced (occasions/eid-rule.ts)
+    expect(say(9, 0)).toEqual([])
+    expect(say(9, 0, { fitr: { y: 2027, m: 3, d: 9 }, adha: null })).toHaveLength(1)
+    expect(say(10, 0)).toHaveLength(1)
   })
   it('only what the planners gave: a planner with no line about an Eid gives none in the list, under any offset', () => {
     // the coordinator, 24 Dec 19:10: nothing is said of the Eids but by the announcement; the planner decides it, the list never brings it back
@@ -101,7 +105,9 @@ describe('the page’s list', () => {
 })
 
 describe('no network from before each month: what waits in a year', () => {
-  it('7 of the 121 calls of 1448 with every reminder on, and only next to the two Eids; none of «لا يُصام»', async () => {
+  // (no Eid is announced in it, so the second of Shawwal, which may be the Eid, is called to in no plan: the six of Shawwal
+  // from the third, occasions/eid-rule.ts; it was 7 of 121)
+  it('6 of the 120 calls of 1448 with every reminder on, and only next to the two Eids; none of «لا يُصام»', async () => {
     let all = 0
     const waits: string[] = []
     // each evening planned on its own day at noon, the offset never read
@@ -117,8 +123,8 @@ describe('no network from before each month: what waits in a year', () => {
         waits.push(`${new Date(d).toISOString().slice(5, 10)} ${n.extra.kind}`)
       }
     }
-    expect(all).toBe(121)
-    expect(waits).toEqual(['03-09 fastSeason', '03-09 occasion', '03-10 fastMonThu', '05-14 fastSeason', '05-14 occasion', '05-19 fastBid', '05-20 fastBid'])
+    expect(all).toBe(120)
+    expect(waits).toEqual(['03-10 fastSeason', '03-10 occasion', '05-14 fastSeason', '05-14 occasion', '05-19 fastBid', '05-20 fastBid'])
   }, 120_000)
 })
 

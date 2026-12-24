@@ -21,7 +21,8 @@ export function nameOf(d: FastDay, weekday: number): FastNameKey | null {
     if (r === 'mon_thu') return weekday === 1 ? 'mon' : 'thu'
     return r as FastNameKey
   }
-  // no mark: an Arafah nobody has vouched for, by its name and the sighting line alone (fasting-model.ts)
+  // no mark: an Arafah nobody has vouched for, or a thirtieth of Sha'ban, by its name and the sighting line alone
+  // (fasting-model.ts)
   return (d.reasons[0] as FastNameKey | undefined) ?? null
 }
 

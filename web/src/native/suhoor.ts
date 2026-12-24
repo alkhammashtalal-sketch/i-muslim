@@ -26,7 +26,7 @@ import { SUHOOR_TEXT } from './suhoor-strings'
 import type { Lang } from '../../../shared/api'
 import { langTag } from '../../../shared/langs'
 import { hijriOfDay, occasionOn, type OccasionConfig } from '../occasions/engine'
-import { dayWord, NO_EIDS, type DayWord, type Eids } from '../occasions/eid-rule'
+import { dayWord, NO_EIDS, ramadanDay, type DayWord, type Eids } from '../occasions/eid-rule'
 import { monthNumber } from '../../../shared/hijri-months'
 
 /** The minutes before the Fajr adhan the settings offer (spec §2; Q2 pending with Talal: one place to change). */
@@ -93,15 +93,6 @@ export function saveSuhoorPrefs(p: SuhoorPrefs) {
 
 export type SuhoorReason = 'ramadan' | 'monThu' | 'white' | 'intended'
 
-/** The day of Ramadan a day is by a calendar, counted on past the month's last: the day after a month of twenty-nine is its 30,
- *  after one of thirty its 31. 0 before the month, or where there is no calendar. */
-function ramadanDay(day: Ymd, offset: number): number {
-  const h = hijriOfDay(day, offset)
-  if (h?.month === 9) return h.day
-  if (h?.month !== 10) return 0
-  const last = hijriOfDay(addDays(day, -h.day), offset)
-  return last?.month === 9 ? last.day + h.day : 0
-}
 /** Whether a day's suhoor is Ramadan's, for this alarm alone, and whether the Eid may yet be that day (`doubt`: the alarm's line
  *  then says both, suhoor-strings.ts `doubt`).
  *  Everything else that calls to a fast is silent on a day the Eid may fall on (eid-rule.ts); Ramadan's own suhoor is not.

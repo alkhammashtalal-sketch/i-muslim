@@ -5,7 +5,9 @@ import path from 'node:path'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { LANG_REGISTRY, PACK_LANGS } from '../../shared/langs'
 import { registerPack } from '../../web/src/i18n/pack-core'
+import { NO_EIDS, type Eids } from '../../web/src/occasions/eid-rule'
 import { hijriOfDay } from '../../web/src/occasions/engine'
+import { monthNumber } from '../../shared/hijri-months'
 import { IFTAR_DAYS, IFTAR_WIDGET, waits, widgetIftar } from '../../web/src/native/widget-iftar'
 import { fastingDays } from '../../web/src/native/widget-more'
 import { FAST } from '../../web/src/v2/daily/strings-fasting'
@@ -34,9 +36,16 @@ const OFF = { on: false, monThu: false, white: false }
 const fasts = (i: ReturnType<typeof widgetIftar>) => i.days.filter((d) => d.fast).map((d) => d.date)
 const named = (i: ReturnType<typeof widgetIftar>) => i.days.filter((d) => !d.fast && !d.wait).map((d) => d.date)
 const waiting = (i: ReturnType<typeof widgetIftar>) => i.days.filter((d) => d.wait).map((d) => d.date)
-/** The server's calendar read at this moment (Riyadh). */
-const read = (at: string, occasions?: { ramadan: { on: boolean } }) => ({ at: Date.parse(`${at}+03:00`), occasions })
-const EID = read('2027-03-09T02:00:00')
+/** The server's calendar read at this moment (Riyadh), by a person of the Kingdom, and what it said of the end of Ramadan: a word
+ *  of its own since the one rule on the Eids (occasions/eid-rule.ts; the coordinator, 24 Dec 23:35: a number read after midnight
+ *  is no announcement). `fitr`: the Eid announced; `thirty`: the month completed (Shawwal named, worker/src/hijri-file.ts). */
+const read = (at: string, occasions?: { ramadan: { on: boolean } }, said: Partial<Eids> = {}) => {
+  const t = Date.parse(`${at}+03:00`)
+  return { at: t, occasions, eids: { ...NO_EIDS, at: t, kingdom: 0, ...said } }
+}
+const EID = read('2027-03-09T02:00:00', undefined, { fitr: { y: 2027, m: 3, d: 9 } })
+const LATE = read('2027-03-09T02:00:00', undefined, { fitr: { y: 2027, m: 3, d: 10 }, kingdom: -1 })
+const thirty = (at: string, year: number, kingdom = 0) => read(at, undefined, { kingdom, named: [monthNumber(year, 10)] })
 
 afterEach(() => vi.unstubAllEnvs())
 
@@ -51,7 +60,7 @@ describe('the days the count runs on', () => {
     expect(i.days.map((d) => d.date)).not.toContain('2027-03-09')
   })
   it('the announcement a day later moves both ends', () => {
-    const f = fasts(widgetIftar(days('2027-02-01', 45), -1, OFF, 'ar', EID))
+    const f = fasts(widgetIftar(days('2027-02-01', 45), -1, OFF, 'ar', LATE))
     expect(f[0]).toBe('2027-02-09')
     expect(f.at(-1)).toBe('2027-03-09')
   })
@@ -98,17 +107,18 @@ describe('a day the moon decides waits for its announcement', () => {
     expect(waiting(eid)).toEqual([])
     expect(named(eid)[0]).toBe('2027-03-10')
     // the month completed: the thirtieth is counted, and the day after it is the Eid without asking
-    const full = widgetIftar(days('2027-03-09', 30), -1, OFF, 'ar', EID)
+    const full = widgetIftar(days('2027-03-09', 30), -1, OFF, 'ar', thirty('2027-03-09T02:00:00', 1448, -1))
     expect(at(full, '2027-03-09')).toMatchObject({ fast: true, url: 'imuslim://today/ramadan' })
     expect(at(full, '2027-03-09')).not.toHaveProperty('wait')
   })
-  it('a calendar month of thirty: its last day is counted only when read on it (Ramadan 1451, 5 January to 3 February 2030)', () => {
+  it('a calendar month of thirty: its last day is counted only once the month is said to be thirty (Ramadan 1451, 5 January to 3 February 2030)', () => {
     const month = days('2030-01-05', 32)
     const last = '2030-02-03'
     expect(at(widgetIftar(month, 0, OFF, 'ar', read('2030-02-02T20:00:00')), last)).toMatchObject({ fast: false, wait: true })
-    expect(at(widgetIftar(month, 0, OFF, 'ar', read('2030-02-03T04:30:00')), last)).toMatchObject({ fast: true })
+    expect(at(widgetIftar(month, 0, OFF, 'ar', read('2030-02-03T04:30:00')), last)).toMatchObject({ fast: false, wait: true })
+    expect(at(widgetIftar(month, 0, OFF, 'ar', thirty('2030-02-02T20:00:00', 1451)), last)).toMatchObject({ fast: true })
     // announced as 29: the Eid on it, and no count; the day after the thirtieth is the Eid without asking
-    expect(at(widgetIftar(month, 1, OFF, 'ar', read('2030-02-03T04:30:00')), last)).toBeUndefined()
+    expect(at(widgetIftar(month, 1, OFF, 'ar', read('2030-02-03T04:30:00', undefined, { fitr: { y: 2030, m: 2, d: 3 }, kingdom: 1 })), last)).toBeUndefined()
     expect(at(widgetIftar(month, 0, OFF, 'ar', read('2030-02-02T20:00:00')), '2030-02-04')).toBeUndefined()
   })
   it('the last two days when the calendar was never read since the month began: it may have begun earlier', () => {
@@ -132,25 +142,29 @@ describe('a day the moon decides waits for its announcement', () => {
     expect(named(widgetIftar(days('2027-05-08', 20), 0, OFF, 'ar', since))).toContain('2027-05-15')
   })
   it('the home widget «أيام الصيام» (the same waits): the day is the calendar’s word alone, never «لا يُصام», and nothing after it', () => {
-    const list = (first: string, n: number, offset: number, at: number | null) => fastingDays(days(first, n).map((d) => ({ date: d.date, start: 0 })), offset, 'ar', at)
+    const list = (first: string, n: number, offset: number, r: ReturnType<typeof read>) => fastingDays(days(first, n).map((d) => ({ date: d.date, start: 0 })), offset, 'ar', r.at, undefined, r.eids)
     const A = FAST.ar
-    // read on 8 March after the sunset, seen on the 9th: it may be the thirtieth, and the 10th the Eid
-    expect(list('2027-03-09', 30, 0, read('2027-03-08T19:00:00').at)).toEqual([{ date: '2027-03-09', start: 0, kind: 'sighting', name: A.names.eid_fitr, status: A.sighting }])
+    // read on 8 March after the sunset, seen on the 9th: it may be the thirtieth, and the 10th the Eid. The Eid is not named by
+    // the calendar: the sighting is
+    expect(list('2027-03-09', 30, 0, read('2027-03-08T19:00:00'))).toEqual([{ date: '2027-03-09', start: 0, kind: 'sighting', name: A.heads.sighting, status: A.sighting }])
     // the Eid announced: it is not fasted, and Shawwal's days follow
-    const eid = list('2027-03-09', 30, 0, EID.at)
+    const eid = list('2027-03-09', 30, 0, EID)
     expect(eid[0]).toMatchObject({ date: '2027-03-09', kind: 'not', status: A.status.not })
     expect(eid[1]).toMatchObject({ date: '2027-03-10', kind: 'recommended' })
     // the month completed: Ramadan's last day, then the Eid
-    expect(list('2027-03-09', 30, -1, EID.at).slice(0, 2).map((d) => [d.date, d.name])).toEqual([['2027-03-09', A.names.ramadanLast], ['2027-03-10', A.names.eid_fitr]])
+    expect(list('2027-03-09', 30, -1, LATE).slice(0, 2).map((d) => [d.date, d.name])).toEqual([['2027-03-09', A.names.ramadanLast], ['2027-03-10', A.names.eid_fitr]])
     // in Ramadan the list ends at the Eid the calendar has, without saying it is not fasted
-    const month = list('2027-02-08', 31, 0, read('2027-02-10T12:00:00').at)
+    const month = list('2027-02-08', 31, 0, read('2027-02-10T12:00:00'))
     expect(month.map((d) => d.date)).toEqual(['2027-02-08', '2027-03-08', '2027-03-09'])
     expect(month.every((d) => d.status === A.sighting)).toBe(true)
     // Dhul-Hijjah not read since it began: neither Arafah nor the Eid is said for sure
-    const hajj = list('2027-05-08', 20, 0, read('2027-05-01T12:00:00').at)
+    const hajj = list('2027-05-08', 20, 0, read('2027-05-01T12:00:00'))
     expect(hajj.at(-1)).toMatchObject({ status: A.sighting })
     expect(hajj.some((d) => d.kind === 'not')).toBe(false)
-    expect(list('2027-05-08', 20, 0, read('2027-05-08T12:00:00').at).filter((d) => d.kind === 'not').map((d) => d.date)).toEqual(['2027-05-16', '2027-05-17', '2027-05-18', '2027-05-19'])
+    const adha = (said: Partial<Eids>) => list('2027-05-08', 20, 0, read('2027-05-08T12:00:00', undefined, said)).filter((d) => d.kind === 'not').map((d) => d.date)
+    expect(adha({ adha: { y: 2027, m: 5, d: 16 } })).toEqual(['2027-05-16', '2027-05-17', '2027-05-18', '2027-05-19'])
+    // the month's word alone: Tashreeq is known, and the Adha is named by its own announcement
+    expect(adha({})).toEqual(['2027-05-17', '2027-05-18', '2027-05-19'])
   })
   it('through ten years, however the months are announced: no Eid and no day of Tashreeq is counted or named before its own announcement is read', () => {
     const DAY = 24 * HOUR

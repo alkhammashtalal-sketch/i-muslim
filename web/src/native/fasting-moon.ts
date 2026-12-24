@@ -5,16 +5,17 @@
 // other offsets with it, so the background read of the offset takes away what is no longer right and sets what is.
 //   - An alert right under every offset is not in the list at all: it stays the plain notification it was.
 //   - The offset not read since the month was announced (no network): a call to fast on an evening that could be the eve of
-//     an Eid or of a day of Tashreeq under some offset is not set; it waits (`needs`) for a read from the first midnight
-//     of that month on, the page's or the native side's.
+//     an Eid or of a day of Tashreeq is not set; it waits (`needs`) for a read since that month began, the page's or the
+//     native side's.
+// Whether a day is an Eid or of Tashreeq, or may be, and what settles it, is the one rule's to say (occasions/eid-rule.ts):
+// nothing of it is reckoned here. This file does what nothing else does: it tells the native side what would be right under
+// each number, for a read made with the app closed.
 // The words are the planners' own, made again under each offset (bells.ts, calendar-plan.ts); none is written here.
 // Pure: worker/test/fasting-moon-1224.test.ts; the native rules: SuhoorPlanCore.swift moonPlan, SuhoorRules.java moon*.
-import { totalOffset } from '../daily/hijri'
+import { byComputation, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
-import { fastDayYmd } from '../v2/daily/fasting-model'
+import { dayWord, NO_EIDS, onceTold, settledBy, type Eids } from '../occasions/eid-rule'
 import { DAY_SLOTS, type PlannedAlert } from './bells'
-import { atHourIn } from './occasions'
-import { hijriOf } from './reminders'
 import { GLOBAL_OFFSETS, type SuhoorAlert } from './suhoor'
 
 const DAY_MS = 86_400_000
@@ -34,36 +35,34 @@ export type MoonNative = {
   items: { id: number; at: number; kind: string; globals: number[]; needs?: number; ramadan?: true; notification: Record<string, unknown> }[]
 }
 
-/** The day after the evening an alert belongs to (its id: the day's number × DAY_SLOTS + the kind's slot + 1). */
-function tomorrowOf(id: number): Ymd {
-  const t = new Date((Math.floor((id - 1) / DAY_SLOTS) + 1) * DAY_MS)
+/** The civil day an alert belongs to the evening of (its id: the day's number × DAY_SLOTS + the kind's slot + 1), or `k` after. */
+function dayOf(id: number, k = 0): Ymd {
+  const t = new Date((Math.floor((id - 1) / DAY_SLOTS) + k) * DAY_MS)
   return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
 }
-/** An Eid or a day of Tashreeq. */
-const forbidden = (h: { day: number; month: number } | null) => !!h && ((h.month === 10 && h.day === 1) || (h.month === 12 && h.day >= 10 && h.day <= 13))
 
-/** The time from which a read of the server's offset settles a call to fast, or undefined when no offset can make its
- *  day an Eid or a day of Tashreeq (or when it is not a call: «لا يُصام», Ramadan). The month is announced by the evening
- *  before its first day, so: that day's first midnight at the place, under the latest offset the alert is right for. */
-export function settledFrom(a: Pick<PlannedAlert, 'id' | 'kind'>, globals: readonly number[], user: number, timeZone: string): number | undefined {
+/** What is known of the Eids under a number of the server's, for a plan made under it: the month's word come, and the Kingdom's
+ *  calendar by that number where its announcements are the person's. */
+export const eidsUnder = (eids: Eids, global: number): Eids => ({ ...onceTold(eids), ...(eids.kingdom === undefined ? {} : { kingdom: global }) })
+
+/** The time from which a read of the server's offset settles a call to fast (occasions/eid-rule.ts settledBy, the one judge), or
+ *  undefined when it waits for none, or is not a call: «لا يُصام», Ramadan. By the latest offset the alert is right for. */
+export function settledFrom(a: Pick<PlannedAlert, 'id' | 'kind'>, globals: readonly number[], user: number, eids: Eids = NO_EIDS): number | undefined {
   if (!MOON_KINDS.has(a.kind) || !globals.length) return undefined
-  const day = tomorrowOf(a.id)
-  const off = totalOffset(user, Math.min(...globals))
-  const h = hijriOf(day, off)
-  if (!h || h.month === 9 || fastDayYmd(day, off)?.kind === 'not') return undefined
-  if (!GLOBAL_OFFSETS.some((g) => forbidden(hijriOf(day, totalOffset(user, g))))) return undefined
-  const first = new Date(Date.UTC(day.y, day.m - 1, day.d - (h.day - 1)))
-  const midnight = (zone: string) => atHourIn({ y: first.getUTCFullYear(), m: first.getUTCMonth() + 1, d: first.getUTCDate() }, 0, zone)
-  // east of Riyadh the place's midnight comes before the announcement, which is made in Riyadh's evening
-  return Math.max(midnight(timeZone), midnight('Asia/Riyadh'))
+  const [eve, day] = [dayOf(a.id), dayOf(a.id, 1)]
+  const g = Math.min(...globals)
+  const [off, known] = [totalOffset(user, g), eidsUnder(eids, g)]
+  const w = dayWord(day, off, known, eve)
+  return !w || w.noFast || w.h.month === 9 ? undefined : settledBy(day, off, known, eve)
 }
 
 const keyOf = (a: PlannedAlert) => `${a.id}|${a.at}|${a.title}|${a.body}`
 type Said = Map<string, { alert: PlannedAlert; globals: number[] }>
-function under(plan: (offset: number) => PlannedAlert[], user: number): Said {
+type Plan = (offset: number, global: number) => PlannedAlert[]
+function under(plan: Plan, user: number): Said {
   const out: Said = new Map()
   for (const g of GLOBAL_OFFSETS)
-    for (const a of plan(totalOffset(user, g))) {
+    for (const a of plan(totalOffset(user, g), g)) {
       if (!MOON_KINDS.has(a.kind)) continue
       const had = out.get(keyOf(a))
       if (had) had.globals.push(g)
@@ -74,15 +73,18 @@ function under(plan: (offset: number) => PlannedAlert[], user: number): Said {
 
 /**
  * The plan with the calls that wait taken out (`base`), and the list for the native side (`items`: the alerts of the plan
- * that depend on the offset, those of the other offsets, and those that wait). `full`: the fasting alerts alone as the
- * whole planner makes them under a total offset; `plain`: without the seasons (a Monday kept in the plan because the
- * season of its evening had no room).
+ * that depend on the offset, those of the other offsets, and those that wait). `base` is planned as once the month's word
+ * has come (onceTold), so what waits for it has its place in the plan, and is taken out here. `full`: the fasting alerts
+ * alone as the whole planner makes them under a total offset (and the server's number in it); `plain`: without the seasons
+ * (a Monday kept in the plan because the season of its evening had no room). `eids`: what the page knows of the two Eids.
+ * The numbers are the native side's, each for the month under way, so all of it goes by Umm al-Qura and them alone.
  */
-export function moonPlan(
-  base: readonly PlannedAlert[],
-  i: { moon: MoonServer; timeZone: string; now: number; full: (offset: number) => PlannedAlert[]; plain: (offset: number) => PlannedAlert[]; suhoor?: readonly SuhoorAlert[]; suhoorLater?: readonly SuhoorAlert[] },
-): { base: PlannedAlert[]; items: MoonItem[] } {
-  const { moon, timeZone } = i
+export function moonPlan(base: readonly PlannedAlert[], i: MoonInput): { base: PlannedAlert[]; items: MoonItem[] } {
+  return byComputation(() => planUnder(base, i))
+}
+type MoonInput = { moon: MoonServer; now: number; eids?: Eids; full: Plan; plain: Plan; suhoor?: readonly SuhoorAlert[]; suhoorLater?: readonly SuhoorAlert[] }
+function planUnder(base: readonly PlannedAlert[], i: MoonInput): { base: PlannedAlert[]; items: MoonItem[] } {
+  const { moon, eids } = i
   const said = under(i.full, moon.user)
   const plain = under(i.plain, moon.user)
   const suhoorGlobals = new Map((i.suhoor ?? []).map((a) => [a.id, a]))
@@ -100,12 +102,14 @@ export function moonPlan(
       kept.push(a)
       continue
     }
-    const globals = [said, plain].map((m) => m.get(keyOf(a))?.globals).find((g) => g?.includes(moon.global)) ?? [moon.global]
+    const found = [said, plain].map((m) => m.get(keyOf(a))?.globals)
+    // (in a month to come the page's calendar may not be the number's, which is of the month under way: right under both)
+    const globals = found.find((g) => g?.includes(moon.global)) ?? [...new Set([...(found.find((g) => g) ?? []), moon.global])].sort((x, y) => x - y)
     if (globals.length === GLOBAL_OFFSETS.length) {
       kept.push(a)
       continue
     }
-    const needs = settledFrom(a, globals, moon.user, timeZone)
+    const needs = settledFrom(a, globals, moon.user, eids)
     items.push({ alert: a, globals, ...(needs !== undefined ? { needs } : {}) })
     if (needs === undefined || read >= needs) kept.push(a)
   }
@@ -114,7 +118,7 @@ export function moonPlan(
   const end = base.reduce((m, a) => Math.max(m, a.at), i.now) + MOVE_DAYS * DAY_MS
   for (const { alert, globals } of said.values()) {
     if (globals.includes(moon.global) || alert.at <= i.now || alert.at > end) continue
-    const needs = settledFrom(alert, globals, moon.user, timeZone)
+    const needs = settledFrom(alert, globals, moon.user, eids)
     items.push({ alert, globals, ...(needs !== undefined ? { needs } : {}) })
   }
   for (const a of i.suhoorLater ?? []) if (a.at > i.now && a.at <= end && a.globals) items.push({ alert: a, globals: a.globals, ...(a.ramadan ? { ramadan: true as const } : {}) })

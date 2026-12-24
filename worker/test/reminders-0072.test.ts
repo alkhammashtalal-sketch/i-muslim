@@ -275,7 +275,9 @@ describe('Monday and Thursday', () => {
         const f = fastingFor(day, offset, { fastBid: true, fastMonThu: true })
         const tomorrow = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d + 1, 12)), offset, 'UTC')!
         const tomorrowYmd = { y: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCFullYear(), m: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCMonth() + 1, d: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCDate() }
-        const not = fastDayYmd(tomorrowYmd, offset)?.kind === 'not'
+        // (the 30th of Sha'ban may be the first of Ramadan until it is announced: not «لا يُصام», and no call to its fast either;
+        // the coordinator, 24 Dec 23:37)
+        const not = fastDayYmd(tomorrowYmd, offset)?.kind === 'not' || (tomorrow.month === 8 && tomorrow.day === 30)
         if (!not && !noVoluntaryFast(tomorrow)) continue
         if (not) notDays++
         expect(f, JSON.stringify(tomorrow)).toEqual({})

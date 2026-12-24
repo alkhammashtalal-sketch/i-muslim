@@ -57,12 +57,13 @@ describe('the suhoor of 30 Ramadan, for whoever turned on the suhoor alone (befo
   })
 })
 describe('east of Riyadh', () => {
-  it('Auckland, read at dawn on 9 March, before the evening of the announcement in Riyadh: the calls next to the Eid wait for Riyadh’s midnight', async () => {
+  it('Auckland, read at dawn on 9 March, before the evening of the announcement in Riyadh: the calls next to the Eid wait for the second day of Shawwal in Riyadh', async () => {
     const dawn = Date.UTC(2027, 2, 8, 17) // 06:00 on the 9th in Auckland, 20:00 on the 8th in Riyadh
     const x = await open(dawn, { place: AUCKLAND, extra: { fastShawwal: true, fastMonThu: true }, global: 0 })
     const shawwal = (x.moon?.items ?? []).filter((i) => i.globals.includes(0) && /شوال/.test(String(i.notification.title)))
     expect(shawwal.length).toBeGreaterThan(0)
-    for (const i of shawwal) expect(i.needs).toBe(riyadh(2027, 3, 9, 0))
+    // (the one limit of the rule, occasions/eid-rule.ts monthReadFrom; it was the first day's midnight)
+    for (const i of shawwal) expect(i.needs).toBe(riyadh(2027, 3, 10, 3))
     expect(x.notifications.filter((n) => /شوال/.test(n.title) && n.extra.at < Date.UTC(2027, 2, 9, 11))).toEqual([])
   })
 })
