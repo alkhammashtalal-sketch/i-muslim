@@ -6,7 +6,8 @@ import { namesRoute } from './names-stub'
 // The name card's sky (add-on 0072-add53, Talal's word of 31 October): the painting's starless lapis drawn once as cover
 // (/art/sky-lapis.png, never tiled, so no seam), and over it small sharp gold stars drawn in code (sky-stars.ts), none
 // cut at an edge, none on the shamsa, the line or the listen button; no hard-edged box behind the text. Increased
-// contrast keeps its behaviour: the sky plain, no stars.
+// contrast keeps its behaviour: the sky plain, no stars. Since «ضوء الوقت» (add-on 0072-add283, CLAUDE.md §8) the gold line
+// has a soft veil on the lit sky of a day time, for its 4.5:1: its edge lost in a shadow of its own colour, none by night.
 //   npm run build:native && npx vite preview --port <p> & BASE_URL=http://localhost:<p> npx playwright test v2-0072-sky-stars --project=mobile
 // Review pictures (SHOTS_DIR): the header on the name's page (the home's card is the same component), by day and by night, Arabic and English, at
 // the iPhone 16 Pro Max, the SE and a desktop width; and with BEFORE_SKY=<old sky-stars.png> the same with the old tile.
@@ -83,6 +84,19 @@ function checkStars(g: Awaited<ReturnType<typeof geometry>>) {
   }
 }
 
+/** What lies behind the line and its words, the title and the listen button: `rgba(0, 0, 0, 0)` for nothing, else the box's
+ *  own colour with its shadow's. */
+const grounds = (head: Locator) =>
+  head.locator('.nc-line, .nc-listen, .nc-title, .nc-line *').evaluateAll((xs) =>
+    xs.map((x) => {
+      const s = getComputedStyle(x)
+      return `${[...x.classList].find((c) => /^nc-(line|title|listen)$/.test(c)) ?? 'in the line'}: ${s.backgroundColor}${s.boxShadow === 'none' ? '' : ` / ${s.boxShadow}`}`
+    }),
+  )
+const CLEAR = 'rgba(0, 0, 0, 0)'
+/** The veil of names/time-light.css: 14 px of blur past 10 px of spread, all of the box's own colour, so no edge shows. */
+const VEIL = 'rgba(12, 24, 62, 0.42) / rgba(12, 24, 62, 0.42) 0px 0px 14px 10px'
+
 // The name's page (the home's card is the same component and CSS; on a preview with no server the home shows no card).
 const CASES = [
   ['page', '/today/name/2?lang=ar&theme=light', 'ar'],
@@ -101,9 +115,10 @@ for (const [label, url] of CASES)
     expect(bg.size).toBe('cover')
     expect(bg.repeat).toBe('no-repeat')
     checkStars(await geometry(head))
-    // No box with a fill of its own behind the line or the listen button: their backgrounds are see-through.
-    const fills = await head.locator('.nc-line, .nc-listen, .nc-line *').evaluateAll((xs) => xs.map((x) => getComputedStyle(x).backgroundColor))
-    for (const f of fills) expect(f).toMatch(/rgba\(0, 0, 0, 0\)|transparent/)
+    // No box with an edge behind the text: the line and the title on their veil, everything else see-through.
+    const g = await grounds(head)
+    expect(g.filter((x) => x.startsWith('nc-line'))).toEqual([`nc-line: ${VEIL}`])
+    for (const x of g) expect([`nc-line: ${VEIL}`, `nc-title: ${VEIL}`, `nc-listen: ${CLEAR}`, `in the line: ${CLEAR}`]).toContain(x)
   })
 
 test('a wide card (desktop width): the same rules', async ({ page }) => {
@@ -116,6 +131,8 @@ test('night: the night painting over the same sky, the stars above it', async ({
   const card = await open(page, '/today/name/2?lang=ar&theme=light', 2, '21:30')
   await expect(card).toHaveAttribute('data-night', 'true')
   checkStars(await geometry(card.locator('.nc-head')))
+  // the night's sky is dark enough: nothing behind the text at all
+  for (const x of await grounds(card.locator('.nc-head'))) expect(x).toMatch(/: rgba\(0, 0, 0, 0\)$/)
 })
 
 test('increased contrast: the sky plain, no stars (as before)', async ({ page }) => {
