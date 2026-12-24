@@ -74,23 +74,26 @@
 /* The corners' two rules carried from one to the next, 1 px under each corner. Each side is the art's own section, its 22
  * pixels from the edge inward as the picture has them at the corner's end, so a rule meets its corner with no step. Four boxes
  * of their own, each held to its side as the corners are: as four grounds of one box they were placed inside it, and in a frame
- * of a broken height the lower one stood a point above its corners (the council of 24 Dec 2026, second list, item 12). */
+ * of a broken height the lower one stood a point above its corners (the council of 24 Dec 2026, second list, item 12). The stops
+ * are lengths from the side's own edge, and the box a point deeper than the rule: as parts of a box of 9.4 device pixels, drawn as
+ * 9 here and as 10 there, the inner line moved by one. */
 .ilm-rule {
-  --h: rgba(82, 17, 0, 0.29) 2.3%, #cf956c 6.8%, #edc37e 11.4%, #debc69 15.9%, #dfbe6b 20.5%, #f2c883 25%, #d0966e 29.5%, rgba(77, 7, 1, 0.26) 34.1%, rgba(77, 7, 1, 0) 38.6%, rgba(136, 79, 55, 0) 70.5%, rgba(136, 79, 55, 0.63) 75%, #f8bc95 79.5%, #f8c48e 84.1%, #ca9268 88.6%, rgba(75, 4, 4, 0.34) 93.2%, rgba(75, 4, 4, 0) 97.7%;
-  --v: rgba(137, 85, 42, 0.72) 2.3%, #d09d69 6.8%, #bf9149 11.4%, #c29543 15.9%, #c69746 20.5%, #d5a063 25%, rgba(123, 60, 36, 0.66) 29.5%, rgba(123, 60, 36, 0) 34.1%, rgba(26, 1, 0, 0) 65.9%, rgba(26, 1, 0, 0.15) 70.5%, rgba(142, 105, 65, 0.96) 75%, #ca9c65 79.5%, #cb9a63 84.1%, rgba(107, 69, 23, 0.71) 88.6%, rgba(107, 69, 23, 0) 93.2%;
+  --u: calc(var(--ilm-r) / 100);
+  --h: rgba(82, 17, 0, 0.29) calc(2.3 * var(--u)), #cf956c calc(6.8 * var(--u)), #edc37e calc(11.4 * var(--u)), #debc69 calc(15.9 * var(--u)), #dfbe6b calc(20.5 * var(--u)), #f2c883 calc(25 * var(--u)), #d0966e calc(29.5 * var(--u)), rgba(77, 7, 1, 0.26) calc(34.1 * var(--u)), rgba(77, 7, 1, 0) calc(38.6 * var(--u)), rgba(136, 79, 55, 0) calc(70.5 * var(--u)), rgba(136, 79, 55, 0.63) calc(75 * var(--u)), #f8bc95 calc(79.5 * var(--u)), #f8c48e calc(84.1 * var(--u)), #ca9268 calc(88.6 * var(--u)), rgba(75, 4, 4, 0.34) calc(93.2 * var(--u)), rgba(75, 4, 4, 0) calc(97.7 * var(--u));
+  --v: rgba(137, 85, 42, 0.72) calc(2.3 * var(--u)), #d09d69 calc(6.8 * var(--u)), #bf9149 calc(11.4 * var(--u)), #c29543 calc(15.9 * var(--u)), #c69746 calc(20.5 * var(--u)), #d5a063 calc(25 * var(--u)), rgba(123, 60, 36, 0.66) calc(29.5 * var(--u)), rgba(123, 60, 36, 0) calc(34.1 * var(--u)), rgba(26, 1, 0, 0) calc(65.9 * var(--u)), rgba(26, 1, 0, 0.15) calc(70.5 * var(--u)), rgba(142, 105, 65, 0.96) calc(75 * var(--u)), #ca9c65 calc(79.5 * var(--u)), #cb9a63 calc(84.1 * var(--u)), rgba(107, 69, 23, 0.71) calc(88.6 * var(--u)), rgba(107, 69, 23, 0) calc(93.2 * var(--u));
   position: absolute;
 }
 .ilm-rule.is-t,
 .ilm-rule.is-b {
   right: calc(var(--ilm-c) - 1px);
   left: calc(var(--ilm-c) - 1px);
-  height: var(--ilm-r);
+  height: calc(var(--ilm-r) + 1px);
 }
 .ilm-rule.is-r,
 .ilm-rule.is-l {
   top: calc(var(--ilm-ch) - 1px);
   bottom: calc(var(--ilm-ch) - 1px);
-  width: var(--ilm-r);
+  width: calc(var(--ilm-r) + 1px);
 }
 .ilm-rule.is-t {
   top: 0;

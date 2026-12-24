@@ -142,6 +142,8 @@ const one = (id: string) => ({ id, title: null, text: (said[id] ?? []).join(' �
 let seeds = 0
 async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string; place?: boolean; moves?: boolean }) {
   const { style, lang = 'ar', at = 'day', w = 390, h = 844, safe = 47, bottom = 34, text = 1, base = '', place = true, moves = false } = o
+  // a press on what is not there says so, and does not wait for the whole test's time
+  page.setDefaultTimeout(30_000)
   await page.setViewportSize({ width: w, height: h })
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: safe, bottom, left: 0, right: 0 } } as never)
@@ -238,7 +240,7 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
         said += was.runs.length
         for (const r of new Set([...was.runs, ...was.names])) if (!now.all.includes(r)) bad.push(`${x.key} ${lang} ${at}: «${r}»`)
       }
-  expect(said, 'the ornate screens speak').toBeGreaterThan(ONLY.length ? 100 : 4000)
+  expect(said, 'the ornate screens speak').toBeGreaterThan(ONLY.length ? 12 * ONLY.length * SAID.length : 4000)
   expect(bad).toEqual([])
 })
 
@@ -1149,8 +1151,8 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
 // ── Its second list, by its own numbers ──
 /** Where the frame's rule stands across a side, in points from the frame's own edge: at both corners, where it is the corner's
  *  picture, and in the middle, where it is the rule laid between them. */
-async function rules(page: Page) {
-  const f = page.locator('.ik-frame').first()
+async function rules(page: Page, of: string) {
+  const f = page.locator(of).first()
   const box = (await f.boundingBox())!
   // whole device pixels round it, so nothing is moved by the cut
   const clip = { x: Math.floor(box.x) - 4, y: Math.floor(box.y) - 4, width: Math.ceil(box.width) + 9, height: Math.ceil(box.height) + 9 }
@@ -1195,17 +1197,19 @@ async function rules(page: Page) {
     [src, box.x - clip.x, box.y - clip.y, box.width, box.height, clip.width, own[0], own[1]] as const,
   )
 }
-test('27. item 12: the frame’s four rules and its corners’ on one line, at every height a text gives it', async ({ page }) => {
+test('27. item 12: the frame’s four rules and its corners’ on one line, at every height a text gives it and wherever it stands', async ({ page }) => {
   const bad: string[] = []
-  for (const when of ['day', 'night'] as const) {
-    await open(page, SCREENS.find((x) => x.key === 'nmstep')!, { style: 'ink', at: when })
-    const f = page.locator('.ik-frame').first()
+  // the frame of a text, and the small one of a short ayah
+  for (const [when, step, of] of [['day', 'shahada', '.ik-frame:not(.is-small)'], ['night', 'shahada', '.ik-frame:not(.is-small)'], ['day', 'taharah', '.ik-frame.is-small']] as const) {
+    await open(page, { ...SCREENS.find((x) => x.key === 'nmstep')!, route: `/today/newmuslim/${step}` }, { style: 'ink', at: when })
+    const f = page.locator(of).first()
     await f.scrollIntoViewIfNeeded()
     const tall = Math.ceil((await f.boundingBox())!.height)
-    for (const [more, down] of [[0, 0], [0.25, 0], [0.5, 0], [0.75, 0], [0.4, 0.3], [0.6, 0.7]]) {
-      await f.evaluate((e, [a, b]) => Object.assign((e as HTMLElement).style, { boxSizing: 'border-box', height: `${a}px`, marginTop: `${12 + b}px` }), [tall + more, down])
-      for (const x of await rules(page)) for (const c of x.corners) if (!(Math.abs(c - x.rule) <= 0.4)) bad.push(`${when} ${tall + more} +${down} ${x.side}: ${x.rule.toFixed(2)} beside ${c.toFixed(2)}`)
-    }
+    for (const more of [0, 0.25, 0.5, 0.75])
+      for (const down of [0, 0.25, 0.6]) {
+        await f.evaluate((e, [a, b]) => Object.assign((e as HTMLElement).style, { boxSizing: 'border-box', height: `${a}px`, marginTop: `${12 + b}px` }), [tall + more, down])
+        for (const x of await rules(page, of)) for (const c of x.corners) if (!(Math.abs(c - x.rule) <= 0.4)) bad.push(`${step} ${when} ${tall + more} +${down} ${x.side}: ${x.rule.toFixed(2)} beside ${c.toFixed(2)}`)
+      }
   }
   expect(bad).toEqual([])
 })
@@ -1241,7 +1245,7 @@ test('28. items 14 and 22: a situation’s foot is the dhikr’s own: «١ من 
     }
     await expect(next).toBeDisabled()
     await done.click()
-    await expect(page.locator('.ai .ai-grid')).toBeVisible()
+    await expect(page.locator('.ai .ai-grid').first()).toBeVisible()
   }
 })
 
@@ -1287,7 +1291,8 @@ test('29. item 21: under the plan’s button the day’s two moves alone; its pa
 })
 
 test('30. item 23: «شارك كبطاقة» of a dhikr, a situation and a step opens its cards; a line, never a second filled button', async ({ page }) => {
-  for (const [x, id, one] of [[reading('6082'), 'focus-cards', 'focus-count'], [SCREENS.find((s) => s.key === 'situation')!, 'mq-cards', 'mq-done'], [SCREENS.find((s) => s.key === 'nmstep')!, 'nm-cards', 'nm-next']] as [Screen, string, string][])
+  // (a dhikr of its own words: the ayat of another are not in a tree without the rows, and the button says so)
+  for (const [x, id, one] of [[reading('3008'), 'focus-cards', 'focus-count'], [SCREENS.find((s) => s.key === 'situation')!, 'mq-cards', 'mq-done'], [SCREENS.find((s) => s.key === 'nmstep')!, 'nm-cards', 'nm-next']] as [Screen, string, string][])
     for (const when of ['day', 'night'] as const) {
       await open(page, x, { style: 'ink', at: when })
       const b = page.getByTestId(id)

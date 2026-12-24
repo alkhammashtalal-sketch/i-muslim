@@ -20,7 +20,7 @@ const WORDS = {
     head: 'الأقوال ومن قالها',
     sep: ' — ',
     via: (v) => `، ${v.via}`,
-    src: (v) => (v.site === 'binbaz.org.sa' ? `فتاوى ابن باز · الفتوى ${ar(v.number)} · ${ar(v.title)}` : `موقع ابن عثيمين · ${ar(v.series)} · ${ar(v.title)}`),
+    src: (v) => (v.site === 'binbaz.org.sa' ? `فتاوى ابن باز · الفتوى ${ar(v.number)}، ${ar(v.title)}` : `موقع ابن عثيمين · ${ar(v.series)} · ${ar(v.title)}`),
     open: 'افتح الصفحة',
   },
   en: {
