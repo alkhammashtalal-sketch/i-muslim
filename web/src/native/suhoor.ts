@@ -20,7 +20,7 @@ import { addDays } from './add-days'
 import { hijriParts, totalOffset } from '../daily/hijri'
 import { fastDayYmd } from '../v2/daily/fasting-model'
 import { timeOf } from '../v2/daily/format'
-import { numberLocale } from '../i18n/digits'
+import { unitText } from '../i18n/units'
 import { SUHOOR_TEXT } from './suhoor-strings'
 import type { Lang } from '../../../shared/api'
 import { occasionOnDay, type OccasionConfig } from '../occasions/engine'
@@ -178,12 +178,10 @@ export function snoozeUntil(now: number, fajr: number): number | null {
 /** A goal's alert is not set within two minutes of a suhoor alarm (as with a prayer's alarm). */
 export const clearOfSuhoor = (at: number, slots: readonly { at: number }[]) => !slots.some((s) => Math.abs(s.at - at) < SUHOOR_GOAL_APART_MS)
 
-/** «{d}»: the minutes before Fajr in the language's own words (Intl's unit), an hour and a half as minutes. */
+/** «{d}»: the minutes before Fajr in the language's own words (src/i18n/units.ts), an hour and a half as minutes. */
 export function minutesText(min: number, lang: string): string {
-  const loc = numberLocale(lang)
   try {
-    if (min % 60 === 0) return new Intl.NumberFormat(loc, { style: 'unit', unit: 'hour', unitDisplay: 'long' }).format(min / 60)
-    return new Intl.NumberFormat(loc, { style: 'unit', unit: 'minute', unitDisplay: 'long' }).format(min)
+    return min % 60 === 0 ? unitText(min / 60, 'hour', lang, 'long') : unitText(min, 'minute', lang, 'long')
   } catch {
     return String(min)
   }
