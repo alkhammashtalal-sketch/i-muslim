@@ -8,8 +8,9 @@ import { afterFonts } from '../../ink-centre'
 
 /** A screen under this height is short. */
 export const SHORT = 700
-/** The most the foot gives, in the hero's units: the path's end then lies on the horizon, its names 8 over the belt. */
-export const FOOT_MOST = 80
+/** The most the foot gives, in the hero's units: the path's ends then lie along the horizon, their names between it and the
+ *  belt (Hero.tsx heroFoot). */
+export const FOOT_MOST = 76
 
 /** The top of the app's bar on the screen, with the page at its top. */
 export function barTop(page: HTMLElement): number {

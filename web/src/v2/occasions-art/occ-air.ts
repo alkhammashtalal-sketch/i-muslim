@@ -13,25 +13,27 @@ import { afterFonts, inkBox } from '../ink-centre'
 /** A line: its ink's distance from its box's top, the ink's height, its distance from the box's foot (less than 0 where the
  *  letters reach out of the box). */
 export type Line = { top: number; ink: number; foot: number }
-/** The least air between two lines' ink and the most, and what stays between the last of them and the bar. */
-export const AIR = { least: 8, most: 10, end: 4 } as const
+/** The least air between two lines' ink and the most; and what stays between the last of them and the bar. On a short screen
+ *  the first line may stand nearer the medallion, which is no line, and the last nearer the bar. */
+export const AIR = { least: 8, most: 10, end: 4, short: { first: 4, end: 1 } } as const
 /** The least the greeting is drawn at, of its size. */
 export const GIVE = 0.8
 
 const inks = (lines: Line[]) => lines.reduce((n, l) => n + l.ink, 0)
 /** The points `lines` lack in `room`, each with the least air over it (0 or less: they fit). Pure. */
-export const lackOf = (room: number, lines: Line[]): number => inks(lines) + AIR.least * lines.length + AIR.end - room
+export const lackOf = (room: number, lines: Line[], short = false): number =>
+  inks(lines) + AIR.least * (lines.length - 1) + (short ? AIR.short.first + AIR.short.end : AIR.least + AIR.end) - room
 /** The air over each line, in `room`. Pure. */
 export function airOf(room: number, lines: Line[]): number {
   return Math.max(AIR.least, Math.min(AIR.most, (room - AIR.end - inks(lines)) / lines.length))
 }
 /** The size the large line takes for the least air, of its own (1: as it is). Pure. */
-export function giveOf(room: number, lines: Line[], large: number): number {
-  const lack = lackOf(room, lines)
+export function giveOf(room: number, lines: Line[], large: number, short = false): number {
+  const lack = lackOf(room, lines, short)
   return lack <= 0 ? 1 : Math.max(GIVE, Math.floor((1 - lack / lines[large].ink) * 1000) / 1000)
 }
-/** Each line's margin above it, so the air is `gap` from ink to ink. Pure. */
-export const marginsOf = (gap: number, lines: Line[]): number[] => lines.map((l, i) => gap - l.top - (i ? lines[i - 1].foot : 0))
+/** Each line's margin above it, so the air is `gap` from ink to ink (`first`: over the first). Pure. */
+export const marginsOf = (gap: number, lines: Line[], first = gap): number[] => lines.map((l, i) => (i ? gap - lines[i - 1].foot : first) - l.top)
 
 const LINES = [
   ['label', '.mh-qlabel'],
@@ -67,21 +69,22 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
     const cut = parseFloat(css.getPropertyValue('--mh-cut')) || 0
     const whole = barTop(page) - (medal.getBoundingClientRect().bottom + scrolled(page) + cut * s)
     // what must be over the bar: every line, or on a short screen as far as the large one
-    const must = (l: Line[]) => (window.innerHeight < SHORT ? l.slice(0, big + 1) : l)
+    const short = window.innerHeight < SHORT
+    const must = (l: Line[]) => (short ? l.slice(0, big + 1) : l)
     put('k', null)
     let lines = read()
-    const give = onFoot ? footOf(lackOf(whole, must(lines)), s) : 0
+    const give = onFoot ? footOf(lackOf(whole, must(lines), short), s) : 0
     onFoot?.(give)
     const room = whole + give * s
-    const k = giveOf(room, must(lines), big)
+    const k = giveOf(room, must(lines), big, short)
     if (k < 1) {
       put('k', String(k))
       const less = read()
       // smaller only where that brings the lines over the bar
-      if (lackOf(room, must(less)) <= 0.5) lines = less
+      if (lackOf(room, must(less), short) <= 1) lines = less
       else put('k', null)
     }
-    marginsOf(airOf(room, must(lines)), lines).forEach((m, i) => put(shown[i][0], quarter(m)))
+    marginsOf(short ? AIR.least : airOf(room, lines), lines, short ? AIR.short.first : undefined).forEach((m, i) => put(shown[i][0], quarter(m)))
     // the title in the middle of the cartouche as drawn
     const title = page.querySelector<HTMLElement>('.mh-next .mh-band-h')
     const f = page.querySelector('.mh-next .mh-band-svg [data-frame]')?.getBoundingClientRect()

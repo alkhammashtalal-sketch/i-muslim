@@ -73,9 +73,9 @@ export const LapisPattern = ({ id, w, h }: { id: string; w: number; h: number })
 
 /** The hero's foot on a short screen (the council, 24 December, item 13): `cut` units less between the horizon and the belt,
  *  so what stands under the belt comes over the app's bar; everything above the horizon where it was. The hills and their haze
- *  come up with the foot, and the path under the horizon, with Fajr's and Isha's names on it, keeps as much of its depth as
- *  leaves their letters 8 over the belt. */
-export const heroFoot = (cut: number): Box => (cut > 0 ? { ...BOX, dip: Math.max(0, Math.min(1, (81 - cut) / 40)) } : BOX)
+ *  come up with the foot, and the path under the horizon keeps as much of its depth as leaves Fajr's and Isha's names whole
+ *  between the horizon and the belt, six units clear of it (sunpath.ts labelsOf). */
+export const heroFoot = (cut: number): Box => (cut > 0 ? { ...BOX, dip: Math.max(0, Math.min(1, (76 - cut) / 33)) } : BOX)
 
 /** The sky inside the arch (gen5.merged_sky2 at HB 600): the gradient, the stars, the warm glow, three drifting clouds,
  *  the soft lapis veil behind the text, the three ridges and the haze into the paper. */

@@ -388,6 +388,8 @@ describe('the air under the belt, by the lines’ ink (occ-air.ts)', () => {
     const { FOOT_MOST, footOf } = await import('../../web/src/v2/home/mihrab/foot')
     expect(lackOf(115 + 4 * AIR.least + AIR.end, lines)).toBe(0)
     expect(lackOf(130, lines)).toBe(4 * AIR.least + AIR.end - 15)
+    // a short screen: the band nearer the medallion and the large line nearer the bar, never two lines nearer each other
+    expect(lackOf(130, lines, true)).toBe(3 * AIR.least + AIR.short.first + AIR.short.end - 15)
     expect([footOf(-3, 0.9), footOf(0, 0.9), footOf(9, 0.9), footOf(500, 0.9)]).toEqual([0, 0, 10, FOOT_MOST])
   })
 
@@ -434,12 +436,17 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
   it('a short foot moves nothing over the horizon, and keeps Fajr’s and Isha’s names over the belt', async () => {
     const { heroFoot } = await import('../../web/src/v2/home/mihrab/Hero')
     const { FOOT_MOST } = await import('../../web/src/v2/home/mihrab/foot')
-    const { BOX, xy } = await import('../../web/src/v2/home/mihrab/sunpath')
+    const { BOX, labelsOf, xy } = await import('../../web/src/v2/home/mihrab/sunpath')
     expect(heroFoot(0)).toBe(BOX)
     for (const cut of [10, 41, 60, FOOT_MOST]) {
       for (const u of [0.14, 0.3, 0.5, 0.86]) expect(xy(u, heroFoot(cut))).toEqual(xy(u))
-      // the letters' foot, 7 under their mark, 8 over the belt, which covers the hero's last 8 units
-      for (const u of [0.06, 0.95]) expect(xy(u, heroFoot(cut))[1] + 7, `${cut}`).toBeLessThanOrEqual(600 - 8 - cut - 8 + 1)
+      const day = Object.fromEntries((['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const).map((k, i) => [k, new Date(Date.UTC(2027, 1, 15, 2 + i * 3))])) as never
+      const at = labelsOf(day, 0.5, null, true, heroFoot(cut))
+      const y = (k: string) => at.find((l) => l.k === k)!.y
+      // the letters' foot, 3 under their line, 6 clear of the belt, which covers the hero's last 8 units
+      for (const k of ['fajr', 'isha']) expect(y(k) + 3, `${cut} ${k}`).toBeLessThanOrEqual(600 - 8 - cut - 6 + 0.5)
+      // and where the path is flat, their heads under the horizon's line, clear of Maghrib's name over it
+      if (cut === FOOT_MOST) expect([y('isha') - 9 >= BOX.hy, y('isha') - y('maghrib') >= 20]).toEqual([true, true])
     }
   })
   it('a number is never parted from its word, and the Arabic of a count stands by itself', async () => {

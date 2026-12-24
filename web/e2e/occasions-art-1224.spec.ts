@@ -349,14 +349,14 @@ test('a phone under 700 points high, in the 32 languages: the occasion’s name 
       await page.waitForSelector(when === 'normal' ? '[data-testid=mihrab-occasion]' : '[data-testid=occ-big]')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(500)
-      const y = await page.evaluate((normal) => {
+      const y = await page.evaluate(() => {
         const box = (q: string) => document.querySelector(q)?.getBoundingClientRect()
-        const last = box(normal ? '[data-testid=mihrab-occasion]' : '[data-testid=occ-big] .mh-fit')!
         const labels = [...document.querySelectorAll('.mh-path text')].map((t) => t.getBoundingClientRect().bottom)
-        return { last: last.bottom, bar: box('.v2-nav')!.top, label: Math.max(...labels), belt: box('.mh-bandrow')!.top, wide: document.documentElement.scrollWidth > innerWidth }
-      }, when === 'normal')
-      // the letters' box reaches a little under their ink; the prayers' names stay over the belt
-      if (y.last > y.bar + 4) low.push(`${lang} ${when} ${Math.round(y.last - y.bar)}`)
+        return { pill: box('[data-testid=mihrab-occasion]')?.bottom ?? 0, bar: box('.v2-nav')!.top, label: Math.max(...labels), belt: box('.mh-bandrow')!.top, wide: document.documentElement.scrollWidth > innerWidth }
+      })
+      // the count's or the greeting's letters, or the pill, over the bar; the prayers' names over the belt
+      const last = when === 'normal' ? y.pill : (await lines(page)).big[1]
+      if (last > y.bar + 0.5) low.push(`${lang} ${when} ${Math.round(last - y.bar)}`)
       expect(y.label, `${lang} ${when} ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.belt)
       expect(y.wide, `${lang} ${when}`).toBe(false)
     }

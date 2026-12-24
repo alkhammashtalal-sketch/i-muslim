@@ -67,17 +67,20 @@ export function pathOf(u0: number, u1: number, b: Box = BOX, n = 120): { d: stri
 export type Label = { k: PrayerKey; x: number; y: number; anchor: 'start' | 'middle' | 'end'; next: boolean }
 export function labelsOf(t: Times, nowU: number, next: PrayerKey | null, night: boolean, b: Box = BOX): Label[] {
   const [sx, sy] = xy(nowU, b)
+  // where the path runs flat along the horizon (Box dip), its two lowest names stand under the line and Maghrib's a little
+  // higher over it, so no line crosses a name and no two names touch
+  const flat = 1 - (b.dip ?? 1)
   return KINDS.map((k) => {
     const [x, y] = xy(prayerU(t, k), b)
     const bold = k === next
-    if (k === 'fajr') return { k, x: x + 12, y: y + 4, anchor: 'start', next: bold }
+    if (k === 'fajr') return { k, x: x + 12, y: y + 4 + 7 * flat, anchor: 'start', next: bold }
     if (k === 'dhuhr') return { k, x, y: y + 21, anchor: 'middle', next: bold }
     if (k === 'asr') return { k, x: x + 11, y: y - 5, anchor: 'start', next: bold }
     if (k === 'maghrib') {
       if (Math.abs(sx - x) < 30 && alt(nowU) > -0.05 && !night) return { k, x: sx - 16, y: sy - 14, anchor: 'end', next: bold }
-      return { k, x: x - 10, y: y - 10, anchor: 'end', next: bold }
+      return { k, x: x - 10, y: y - 10 - 3 * flat, anchor: 'end', next: bold }
     }
-    return { k, x: x - 13, y: y + 4, anchor: 'end', next: bold }
+    return { k, x: x - 13, y: y + 4 + 7 * flat, anchor: 'end', next: bold }
   })
 }
 

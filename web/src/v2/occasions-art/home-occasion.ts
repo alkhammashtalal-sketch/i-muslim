@@ -14,6 +14,7 @@ import { timeLeft } from '../daily/ramadan/parts/text'
 import { RAMADAN } from '../daily/ramadan/strings-ramadan'
 import { prayerOptions, type PrayerPrefs } from '../daily/store'
 import { TODAY } from '../daily/strings-today'
+import { SHORT } from '../home/mihrab/foot'
 import { HOME } from '../home/strings'
 import type { OccasionArt } from './model'
 
@@ -37,8 +38,9 @@ export function occGap(o: HomeOccasion, lang: string): string {
   return `clamp(2px, calc((${can('height', '100dvh') ? '100dvh' : '100vh'} - env(safe-area-inset-bottom, 0px) - var(--v2-nav-h, 60px) - 22px - var(--mh-extra, 0px) - ${px}px - ${units}px * var(--s, 1)) / ${n}), 9px)`
 }
 
-/** The band's height while an occasion is shown (TitleBand.tsx `tight`): lower where the greeting's meaning stands under it. */
-export const occBand = (o: HomeOccasion, lang: string) => (o.greeting && lang !== 'ar' ? 42 : 46)
+/** The band's height while an occasion is shown (TitleBand.tsx `tight`): lower where the greeting's meaning stands under it, and
+ *  on a short screen (home/mihrab/foot.ts). */
+export const occBand = (o: HomeOccasion, lang: string, short = typeof window !== 'undefined' && window.innerHeight < SHORT) => (short || (o.greeting && lang !== 'ar') ? 42 : 46)
 
 /** What the home's band and its large line say, or null: no occasion, or Ramadan with no city chosen (no count). */
 export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Place | null, prefs: PrayerPrefs, now: Date): HomeOccasion | null {
