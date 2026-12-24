@@ -40,7 +40,7 @@ import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
 import { watchStatusGround } from './status-ground'
-import { useFoot } from './foot'
+import { BAND_SHORT, SHORT, useFoot } from './foot'
 import { HB, Hero, LapisPattern, archLine, type ArchKind, type CrestKind, type HeroData, type HeroOccasion } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { Star8 } from './Star8'
@@ -201,7 +201,7 @@ function Fit({ className, children, lang }: { className: string; children: React
 }
 
 /** «الصلاة القادمة» (§2.7): the name, the countdown, the sunan line, then the five cells in order B (Fajr on the left). */
-function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot }: { lang: string; times: Times | null; now: Date; place: ReturnType<typeof useDayLine>['place']; onCity: () => void; occ?: HomeOccasion | null; after?: ReactNode; onFoot?: (cut: number) => void }) {
+function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined }: { lang: string; times: Times | null; now: Date; place: ReturnType<typeof useDayLine>['place']; onCity: () => void; occ?: HomeOccasion | null; after?: ReactNode; onFoot?: (cut: number) => void; lined?: boolean }) {
   const tt = TODAY[lang as keyof typeof TODAY] ?? TODAY.en
   const line = useDayLine()
   const state = useMemo(() => (place && line.today ? prayerState(place, now, line.prefs, line.today) : null), [place, now, line.prefs, line.today])
@@ -227,7 +227,8 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot }: { l
   const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ?.eid && !state.now.current && next === 'dhuhr'
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
-      <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : 0} />
+      {/* `lined`: under the next occasion's line; on a short screen the band is as low as an occasion's (foot.ts) */}
+      <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : lined && window.innerHeight < SHORT ? BAND_SHORT : 0} aired={import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ} />
       {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ ? (
         <Suspense fallback={headRoom}>
           <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when }} onOpen={openToday} onFoot={onFoot} />
@@ -778,9 +779,11 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
       </>
     ) : null
   const nextPart = partOf('next')
+  // a day with the next occasion's line, over the band «الصلاة القادمة» (foot.ts)
+  const lined = !!occEl && !occNow && S.next === 'next-glyphs' && S.band === 'band-kaaba'
   const nextEl =
     S.next === 'next-glyphs' ? (
-      <NextPrayer lang={lang} times={line.today} now={now} place={place} onCity={() => setSheet(true)} occ={occNow} onFoot={setCut} after={occNow && !saidInBand(occNow.eid, occ) ? <div style={{ textAlign: 'center' }}>{occEl}</div> : null} />
+      <NextPrayer lang={lang} times={line.today} now={now} place={place} onCity={() => setSheet(true)} occ={occNow} lined={lined} onFoot={setCut} after={occNow && !saidInBand(occNow.eid, occ) ? <div style={{ textAlign: 'center' }}>{occEl}</div> : null} />
     ) : nextPart?.kind === 'next' ? (
       <nextPart.C lang={lang} times={line.today} now={now} onCity={() => setSheet(true)} kaaba={nextPart.qibla ? info.kaaba : null} kaabaLabel={nextPart.qibla ? info.kaabaLabel : null} occasion={nextPart.qibla ? occEl : null} />
     ) : (
@@ -793,7 +796,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const Sec = preview ? PreviewSec : PassSec
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={occEl && !occNow && S.next === 'next-glyphs' && S.band === 'band-kaaba' ? '' : undefined} style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={lined ? '' : undefined} style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
       {home && !preview && <StatusGround />}
       {home && (

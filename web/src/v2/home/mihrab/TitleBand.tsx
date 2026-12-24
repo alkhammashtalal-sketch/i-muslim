@@ -13,8 +13,9 @@ import { afterFonts, inkBox } from '../../ink-centre'
 const PAD = 106
 const MIN_W = 150
 const MAX_W = 340
-/** An occasion's band (occasions-art/home-occasion.ts occBand): its cartouche's padding, and the least its title is drawn
- *  at, 15 px, so a countdown's long title keeps one line and the next prayer's line its place over the app's bar. */
+/** A low band, an occasion's (occasions-art/home-occasion.ts occBand) or a short screen's (foot.ts BAND_SHORT): its cartouche's
+ *  padding, and the least its title is drawn at, 15 px, so a countdown's long title keeps one line and the next prayer's line its
+ *  place over the app's bar. */
 const LOW_PAD = 56
 const LOW_MIN = 0.72
 /** The height of a title's letters at the board's 21 px. */
@@ -31,12 +32,12 @@ export function cartoucheWidth(titleW: number) {
   return Math.max(MIN_W, Math.min(MAX_W, Math.ceil(titleW + PAD)))
 }
 
-export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?: string; testId?: string; tight?: number }) {
+export function TitleBand({ title, id, testId, tight = 0, aired = false }: { title: string; id?: string; testId?: string; tight?: number; aired?: boolean }) {
   const uid = useId().replace(/:/g, '')
   const h = useRef<HTMLHeadingElement>(null)
-  // an occasion's band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges
-  // (occasions-art/occ-air.ts sets them in its middle by their ink)
-  const low = import.meta.env.VITE_OCC_LANTERNS === 'on' && tight > 0
+  // a low band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges. `aired`: an
+  // occasion's, whose title occasions-art/occ-air.ts sets in the middle by its ink
+  const low = tight > 0
   const H0 = low ? tight : 50
   const [geo, setGeo] = useState({ cw: MIN_W, hh: H0, fit: 1, wrap: false, W: 430 })
   useLayoutEffect(() => {
@@ -74,12 +75,12 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
     return watchFit(el, measure)
   }, [title, low, H0])
   // the title in the middle of its cartouche by its ink, as every framed word (CLAUDE.md §8): by its line it stood 3.75 points
-  // high (the luxury critic, 24 December). An occasion's band has its own measure (occ-air.ts)
+  // high (the luxury critic, 24 December)
   useLayoutEffect(() => {
     const el = h.current
     const span = el?.firstElementChild as HTMLElement | null | undefined
     const frame = el?.parentElement?.querySelector('[data-frame]')
-    if (low || !el || !span || !frame) return
+    if (aired || !el || !span || !frame) return
     const centre = () => {
       span.style.removeProperty('translate')
       const ink = inkBox(span)
@@ -97,7 +98,7 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
       alive = false
       span.style.removeProperty('translate')
     }
-  }, [geo, title, low])
+  }, [geo, title, aired])
   const { cw, hh, W } = geo
   const x0 = W / 2 - cw / 2
   const ch = hh - 14
