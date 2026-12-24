@@ -82,40 +82,40 @@ enum WatchFallback {
         "it": "Apri l’app per aggiornare gli orari",
         "az": "Vaxtları yeniləmək üçün tətbiqi açın",
     ]
-    /// The complications' names in the face's editor: «الصلاة القادمة» with its description, and «التاريخ».
+    /// The complications' names in the face's editor: «الصلاة القادمة» with its description, «التاريخ», and «الإفطار» with its own.
     static let names: [String: [String]] = [
-        "ar": ["الصلاة القادمة", "اسم الصلاة القادمة ووقتها والوقت المتبقي", "التاريخ"],
-        "en": ["Next prayer", "The next prayer, its time and the time left", "Date"],
-        "ur": ["اگلی نماز", "اگلی نماز، اس کا وقت اور باقی وقت", "تاریخ"],
-        "id": ["Salat berikutnya", "Salat berikutnya, waktunya, dan sisa waktunya", "Tanggal"],
-        "ms": ["Solat seterusnya", "Solat seterusnya, waktunya dan baki masa", "Tarikh"],
-        "tr": ["Sıradaki namaz", "Sıradaki namaz, vakti ve kalan süre", "Tarih"],
-        "fr": ["Prochaine prière", "La prochaine prière, son heure et le temps restant", "Date"],
-        "es": ["Próxima oración", "La próxima oración, su hora y el tiempo que falta", "Fecha"],
-        "bn": ["পরবর্তী নামাজ", "পরবর্তী নামাজ, তার সময় ও বাকি সময়", "তারিখ"],
-        "hi": ["अगली नमाज़", "अगली नमाज़, उसका समय और बचा हुआ समय", "तारीख़"],
-        "fa": ["نماز بعدی", "نماز بعدی، وقت آن و زمان باقی‌مانده", "تاریخ"],
-        "ru": ["Следующая молитва", "Следующая молитва, её время и сколько осталось", "Дата"],
-        "zh": ["下一番礼拜", "下一番礼拜、其时间和剩余时间", "日期"],
-        "sw": ["Swala inayofuata", "Swala inayofuata, wakati wake na muda uliobaki", "Tarehe"],
-        "ha": ["Sallah ta gaba", "Sallah ta gaba, lokacinta da lokacin da ya rage", "Kwanan wata"],
-        "de": ["Nächstes Gebet", "Das nächste Gebet, seine Zeit und die verbleibende Zeit", "Datum"],
-        "ps": ["راتلونکی لمونځ", "راتلونکی لمونځ، د هغه وخت او پاتې وخت", "نېټه"],
-        "uz": ["Навбатдаги намоз", "Навбатдаги намоз, унинг вақти ва қолган вақт", "Сана"],
-        "bs": ["Sljedeći namaz", "Sljedeći namaz, njegovo vrijeme i preostalo vrijeme", "Datum"],
-        "so": ["Salaadda xigta", "Salaadda xigta, waqtigeeda iyo waqtiga haray", "Taariikhda"],
-        "am": ["የሚቀጥለው ሶላት", "የሚቀጥለው ሶላት፣ ሰዓቱ እና የቀረው ጊዜ", "ቀን"],
-        "yo": ["Irun to kan", "Irun to kan, akoko rẹ ati akoko to ku", "Ọjọ"],
-        "tl": ["Susunod na ṣalāh", "Ang susunod na ṣalāh, ang oras nito at ang natitirang oras", "Petsa"],
-        "ta": ["அடுத்த தொழுகை", "அடுத்த தொழுகை, அதன் நேரம், மீதமுள்ள நேரம்", "தேதி"],
-        "ml": ["അടുത്ത നമസ്കാരം", "അടുത്ത നമസ്കാരം, അതിന്റെ സമയം, ബാക്കിയുള്ള സമയം", "തീയതി"],
-        "ku": ["نوێژی داهاتوو", "نوێژی داهاتوو، کاتەکەی و کاتی ماوە", "ڕێکەوت"],
-        "th": ["ละหมาดเวลาถัดไป", "ละหมาดเวลาถัดไป เวลา และเวลาที่เหลือ", "วันที่"],
-        "vi": ["Lễ nguyện Salah tiếp theo", "Lễ nguyện tiếp theo, giờ của nó và thời gian còn lại", "Ngày"],
-        "ja": ["次の礼拝", "次の礼拝、その時刻と残り時間", "日付"],
-        "pt": ["Próxima oração", "A próxima oração, o seu horário e o tempo restante", "Data"],
-        "it": ["Prossima preghiera", "La prossima preghiera, il suo orario e il tempo rimanente", "Data"],
-        "az": ["Növbəti namaz", "Növbəti namaz, onun vaxtı və qalan vaxt", "Tarix"],
+        "ar": ["الصلاة القادمة", "اسم الصلاة القادمة ووقتها والوقت المتبقي", "التاريخ", "الإفطار", "العدّ إلى الإفطار في أيام الصيام."],
+        "en": ["Next prayer", "The next prayer, its time and the time left", "Date", "Iftar", "The countdown to iftar on fasting days."],
+        "ur": ["اگلی نماز", "اگلی نماز، اس کا وقت اور باقی وقت", "تاریخ", "افطار", "روزے کے دنوں میں افطار تک باقی وقت۔"],
+        "id": ["Salat berikutnya", "Salat berikutnya, waktunya, dan sisa waktunya", "Tanggal", "Berbuka", "Hitung mundur waktu berbuka pada hari puasa."],
+        "ms": ["Solat seterusnya", "Solat seterusnya, waktunya dan baki masa", "Tarikh", "Berbuka", "Kiraan masa berbuka pada hari puasa."],
+        "tr": ["Sıradaki namaz", "Sıradaki namaz, vakti ve kalan süre", "Tarih", "İftar", "Oruç günlerinde iftara kalan süre."],
+        "fr": ["Prochaine prière", "La prochaine prière, son heure et le temps restant", "Date", "Iftar", "Le temps restant jusqu’à l’iftar les jours de jeûne."],
+        "es": ["Próxima oración", "La próxima oración, su hora y el tiempo que falta", "Fecha", "Iftar", "El tiempo que falta para el iftar en los días de ayuno."],
+        "bn": ["পরবর্তী নামাজ", "পরবর্তী নামাজ, তার সময় ও বাকি সময়", "তারিখ", "ইফতার", "রোজার দিনে ইফতার পর্যন্ত বাকি সময়।"],
+        "hi": ["अगली नमाज़", "अगली नमाज़, उसका समय और बचा हुआ समय", "तारीख़", "इफ़्तार", "रोज़े के दिनों में इफ़्तार तक बाक़ी समय।"],
+        "fa": ["نماز بعدی", "نماز بعدی، وقت آن و زمان باقی‌مانده", "تاریخ", "افطار", "زمان باقی‌مانده تا افطار در روزهای روزه."],
+        "ru": ["Следующая молитва", "Следующая молитва, её время и сколько осталось", "Дата", "Ифтар", "Сколько осталось до ифтара в дни поста."],
+        "zh": ["下一番礼拜", "下一番礼拜、其时间和剩余时间", "日期", "开斋", "斋戒日距开斋的倒计时。"],
+        "sw": ["Swala inayofuata", "Swala inayofuata, wakati wake na muda uliobaki", "Tarehe", "Futari", "Muda uliobaki hadi futari siku za funga."],
+        "ha": ["Sallah ta gaba", "Sallah ta gaba, lokacinta da lokacin da ya rage", "Kwanan wata", "Buɗa baki", "Lokacin da ya rage zuwa buɗa baki a kwanakin azumi."],
+        "de": ["Nächstes Gebet", "Das nächste Gebet, seine Zeit und die verbleibende Zeit", "Datum", "Iftar", "Die Zeit bis zum Iftar an Fastentagen."],
+        "ps": ["راتلونکی لمونځ", "راتلونکی لمونځ، د هغه وخت او پاتې وخت", "نېټه", "روژه ماتی", "د روژې په ورځو کې روژه ماتي ته پاتې وخت."],
+        "uz": ["Навбатдаги намоз", "Навбатдаги намоз, унинг вақти ва қолган вақт", "Сана", "Ифтор", "Рўза кунлари ифторгача қолган вақт."],
+        "bs": ["Sljedeći namaz", "Sljedeći namaz, njegovo vrijeme i preostalo vrijeme", "Datum", "Iftar", "Preostalo vrijeme do iftara u danima posta."],
+        "so": ["Salaadda xigta", "Salaadda xigta, waqtigeeda iyo waqtiga haray", "Taariikhda", "Afurka", "Waqtiga u haray afurka maalmaha soonka."],
+        "am": ["የሚቀጥለው ሶላት", "የሚቀጥለው ሶላት፣ ሰዓቱ እና የቀረው ጊዜ", "ቀን", "ኢፍጣር", "በጾም ቀናት እስከ ኢፍጣር የቀረው ጊዜ።"],
+        "yo": ["Irun to kan", "Irun to kan, akoko rẹ ati akoko to ku", "Ọjọ", "Ìṣínu", "Àkókò tó kù títí di ìṣínu ní àwọn ọjọ́ awẹ."],
+        "tl": ["Susunod na ṣalāh", "Ang susunod na ṣalāh, ang oras nito at ang natitirang oras", "Petsa", "Ifṭār", "Ang natitirang oras hanggang ifṭār sa mga araw ng pag-aayuno."],
+        "ta": ["அடுத்த தொழுகை", "அடுத்த தொழுகை, அதன் நேரம், மீதமுள்ள நேரம்", "தேதி", "இஃப்தார்", "நோன்பு நாட்களில் இஃப்தார் வரை மீதமுள்ள நேரம்."],
+        "ml": ["അടുത്ത നമസ്കാരം", "അടുത്ത നമസ്കാരം, അതിന്റെ സമയം, ബാക്കിയുള്ള സമയം", "തീയതി", "നോമ്പുതുറ", "നോമ്പ് ദിവസങ്ങളിൽ നോമ്പുതുറ വരെ ബാക്കിയുള്ള സമയം."],
+        "ku": ["نوێژی داهاتوو", "نوێژی داهاتوو، کاتەکەی و کاتی ماوە", "ڕێکەوت", "بەربانگ", "کاتی ماوە تا بەربانگ لە ڕۆژانی ڕۆژوودا."],
+        "th": ["ละหมาดเวลาถัดไป", "ละหมาดเวลาถัดไป เวลา และเวลาที่เหลือ", "วันที่", "ละศีลอด", "เวลาที่เหลือจนถึงเวลาละศีลอดในวันถือศีลอด"],
+        "vi": ["Lễ nguyện Salah tiếp theo", "Lễ nguyện tiếp theo, giờ của nó và thời gian còn lại", "Ngày", "Xả chay", "Thời gian còn lại đến Iftar trong những ngày nhịn chay."],
+        "ja": ["次の礼拝", "次の礼拝、その時刻と残り時間", "日付", "イフタール", "斎戒の日のイフタールまでの残り時間。"],
+        "pt": ["Próxima oração", "A próxima oração, o seu horário e o tempo restante", "Data", "Iftar", "O tempo restante até o iftar nos dias de jejum."],
+        "it": ["Prossima preghiera", "La prossima preghiera, il suo orario e il tempo rimanente", "Data", "Iftar", "Il tempo rimanente all’iftar nei giorni di digiuno."],
+        "az": ["Növbəti namaz", "Növbəti namaz, onun vaxtı və qalan vaxt", "Tarix", "İftar", "Oruc günlərində iftara qalan vaxt."],
     ]
     // generated by scripts/i18n/native-swift.ts: end
 }
@@ -307,6 +307,164 @@ struct HijriInline: View {
     var body: some View {
         if case .ready(let r) = face.state, let h = r.day.hijri {
             Text(verbatim: h.text).environment(\.layoutDirection, r.model.rtl ? .rightToLeft : .leftToRight)
+        } else {
+            Text(verbatim: WatchFallback.text)
+        }
+    }
+}
+
+// MARK: - «الإفطار» (Ramadan 1.4.0)
+
+extension WatchFace {
+    /// The fasting day counted or the next one, with the slice's words; nil when the slice has none.
+    var iftar: (r: WatchSlice.Ready, block: IftarPlan.Block, state: IftarPlan.State)? {
+        guard case .ready(let r) = state, let b = r.model.iftar else { return nil }
+        let s = IftarPlan.state(b, now: ms)
+        return s == .none ? nil : (r, b, s)
+    }
+}
+
+struct IftarCircular: View {
+    var face: WatchFace
+    var ring = true
+
+    var body: some View {
+        GeometryReader { geo in
+            let s = min(geo.size.width, geo.size.height) / 50
+            if let i = face.iftar {
+                let digits = i.r.model.tasbih?.digits
+                switch i.state {
+                case .counting(let d):
+                    let done = min(1, max(0, (face.ms - d.from) / max(1, d.to - d.from)))
+                    let g = InkCentre.gaps(WT.countdown(to: d.to, now: face.ms, digits: digits), .semibold, 10.5 * s)
+                    ZStack {
+                        if ring {
+                            Circle().inset(by: 3 * s).stroke(Color.white.opacity(0.22), lineWidth: 3.5 * s)
+                            Circle().inset(by: 3 * s).trim(from: 0, to: CGFloat(done))
+                                .stroke(WT.gold, style: StrokeStyle(lineWidth: 3.5 * s, lineCap: .round))
+                                .rotationEffect(.degrees(-90))
+                                .scaleEffect(x: face.rtl ? -1 : 1, y: 1)
+                                .watchAccentable()
+                        }
+                        VStack(spacing: 0) {
+                            Image(systemName: "sunset")
+                                .font(.system(size: 9.5 * s, weight: .semibold))
+                                .foregroundColor(WT.gold2)
+                            CountdownText(target: d.to, now: face.ms, digits: digits, live: face.live)
+                                .font(WT.plex(10.5 * s, .semibold))
+                                .foregroundColor(WT.countdown)
+                                .multilineTextAlignment(.center)
+                                .offset(x: face.live ? 0 : InkCentre.dx(g))
+                        }
+                        .lineLimit(1)
+                        .minimumScaleFactor(0.6)
+                        .frame(width: 34 * s)
+                        .offset(y: g.bottom / 2)
+                    }
+                    .frame(width: geo.size.width, height: geo.size.height)
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel(Text(verbatim: i.block.title + " " + d.at))
+                case .next(let d):
+                    let g = InkCentre.gaps(d.weekday, .bold, 11 * s)
+                    VStack(spacing: 0) {
+                        Image(systemName: "moon")
+                            .font(.system(size: 12 * s, weight: .semibold))
+                            .foregroundColor(WT.gold2)
+                            .watchAccentable()
+                        Text(verbatim: d.weekday)
+                            .font(WT.plex(11 * s, .bold))
+                            .foregroundColor(WT.paper)
+                            .lineLimit(1)
+                            .minimumScaleFactor(0.5)
+                            .offset(x: InkCentre.dx(g))
+                    }
+                    .frame(width: 42 * s)
+                    .offset(y: g.bottom / 2)
+                    .frame(width: geo.size.width, height: geo.size.height)
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel(Text(verbatim: i.block.next + ": " + d.day))
+                case .none:
+                    QuietMark(s: s).frame(width: geo.size.width, height: geo.size.height)
+                }
+            } else {
+                QuietMark(s: s).frame(width: geo.size.width, height: geo.size.height)
+            }
+        }
+    }
+}
+
+struct IftarRectangular: View {
+    var face: WatchFace
+
+    var body: some View {
+        GeometryReader { geo in
+            let s = min(geo.size.width / 170, geo.size.height / 72)
+            if let i = face.iftar {
+                let digits = i.r.model.tasbih?.digits
+                switch i.state {
+                case .counting(let d): lines(i, d, i.block.title, nil, digits, geo.size, s)
+                case .next(let d): lines(i, d, i.block.next, d.day, digits, geo.size, s)
+                case .none: EmptyView()
+                }
+            } else if case .noPlace(let text) = face.state {
+                QuietLine(text: text, s: s, rtl: face.rtl).frame(width: geo.size.width, height: geo.size.height)
+            } else {
+                QuietLine(text: WatchFallback.text, s: s, rtl: face.rtl).frame(width: geo.size.width, height: geo.size.height)
+            }
+        }
+    }
+
+    /// The label, the count (or the day), and the iftar's time; in the middle of the frame by their ink.
+    private func lines(_ i: (r: WatchSlice.Ready, block: IftarPlan.Block, state: IftarPlan.State), _ d: IftarPlan.Day, _ label: String,
+                       _ day: String?, _ digits: String?, _ size: CGSize, _ s: CGFloat) -> some View {
+        let g1 = InkCentre.gaps(label, .semibold, 12 * s), g3 = InkCentre.gaps(d.at, .medium, 13 * s)
+        return VStack(alignment: .leading, spacing: 0) {
+            Text(verbatim: label)
+                .font(WT.plex(12 * s, .semibold))
+                .foregroundColor(WT.gold2)
+            Group {
+                if let day = day {
+                    Text(verbatim: day)
+                } else {
+                    CountdownText(target: d.to, now: face.ms, digits: digits, live: face.live)
+                }
+            }
+            .font(WT.plex(18 * s, .bold))
+            .foregroundColor(WT.paper)
+            .watchAccentable()
+            Text(verbatim: d.at)
+                .font(WT.plex(13 * s, .medium))
+                .foregroundColor(WT.countdown)
+        }
+        .lineLimit(1)
+        .minimumScaleFactor(0.6)
+        .offset(y: InkCentre.dy(first: g1, last: g3))
+        .frame(width: size.width, height: size.height, alignment: .leading)
+        .environment(\.layoutDirection, i.r.model.rtl ? .rightToLeft : .leftToRight)
+    }
+}
+
+/// «يبقى على الإفطار ٥:٤٣:١٢», or «الصيام القادم: الاثنين ٨ فبراير». The face sets its font and colour.
+struct IftarInline: View {
+    var face: WatchFace
+
+    var body: some View {
+        if let i = face.iftar {
+            let digits = i.r.model.tasbih?.digits
+            Group {
+                switch i.state {
+                case .counting(let d):
+                    Text(verbatim: i.block.title + " ") + CountdownText.text(target: d.to, now: face.ms, digits: digits, live: face.live)
+                case .next(let d):
+                    Text(verbatim: i.block.next + ": " + d.day)
+                case .none:
+                    EmptyView()
+                }
+            }
+            .environment(\.locale, WT.locale(digits))
+            .environment(\.layoutDirection, i.r.model.rtl ? .rightToLeft : .leftToRight)
+        } else if case .noPlace(let text) = face.state {
+            Text(verbatim: text)
         } else {
             Text(verbatim: WatchFallback.text)
         }

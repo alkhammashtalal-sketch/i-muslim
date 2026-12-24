@@ -839,10 +839,33 @@ struct FastingDaysView: View {
     var data: WidgetData?
     var date: Date
     var medium: Bool
+    var live = true
 
     var body: some View {
         let board = medium ? Board.medium : Board.small
-        if let data = data, let more = data.more {
+        if let data = data, let block = data.more?.iftar, case .counting(let day) = IftarPlan.state(block, now: date.ms) {
+            // A fasting day, from its Fajr to its Maghrib: the time left until iftar (Ramadan 1.4.0).
+            PaperCard(board: board, rtl: data.rtl, lang: data.lang) { s, _ in
+                VStack(spacing: 4 * s) {
+                    Text(block.title)
+                        .font(MWFont.plex((medium ? 15 : 12.5) * s, .bold))
+                        .foregroundColor(MW.goldInk)
+                    IftarTimer.text(day, now: date, live: live, digits: data.tasbih.digits)
+                        .font(MWFont.plex((medium ? 40 : 30) * s, .bold))
+                        .monospacedDigit()
+                        .foregroundColor(MW.ink)
+                        .environment(\.locale, MWDigits.locale(data.tasbih.digits))
+                    Text(day.at)
+                        .font(MWFont.plex((medium ? 14 : 12.5) * s, .medium))
+                        .foregroundColor(MW.muted)
+                }
+                .multilineTextAlignment(.center)
+                .lineLimit(1)
+                .minimumScaleFactor(0.6)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
+                .padding(14 * s)
+            }
+        } else if let data = data, let more = data.more {
             let today = data.day(at: date)?.date ?? ""
             let coming = more.fasting.filter { $0.date >= today }
             PaperCard(board: board, rtl: data.rtl, lang: data.lang) { s, _ in
@@ -894,6 +917,129 @@ struct FastingDaysView: View {
 
     private func dayText(_ data: WidgetData, _ f: WidgetData.FastDay) -> String {
         data.days.first { $0.date == f.date }?.gregorianShort ?? f.date
+    }
+}
+
+// MARK: - «الإفطار» on the Lock Screen (Ramadan 1.4.0): the rectangle and the circle
+
+enum IftarTimer {
+    /// The time left until the day's Maghrib: the system's own timer, which stops at zero (never counts on past the
+    /// Maghrib while a reload is late); a still text in the pictures.
+    static func text(_ d: IftarPlan.Day, now: Date, live: Bool, digits: String) -> Text {
+        if live, #available(iOS 16.0, *) { return Text(timerInterval: span(d), countsDown: true) }
+        return Countdown.text(to: Date(ms: d.to), now: now, live: live, digits: digits)
+    }
+    static func span(_ d: IftarPlan.Day) -> ClosedRange<Date> { Date(ms: d.from)...Date(ms: max(d.to, d.from + 1000)) }
+    /// How much of the fast has passed, from 0 to 1.
+    static func passed(_ d: IftarPlan.Day, now: Date) -> Double { min(1, max(0, (now.ms - d.from) / max(1, d.to - d.from))) }
+}
+
+struct IftarRectangularView: View {
+    var data: WidgetData?
+    var date: Date
+    var live = true
+
+    var body: some View {
+        let block = data?.more?.iftar
+        let digits = data?.tasbih.digits ?? "0123456789"
+        VStack(alignment: .leading, spacing: 0) {
+            switch IftarPlan.state(block, now: date.ms) {
+            case .counting(let d):
+                Text(block?.title ?? "")
+                    .font(MWFont.plex(12, .semibold))
+                IftarTimer.text(d, now: date, live: live, digits: digits)
+                    .font(MWFont.plex(20, .bold))
+                    .monospacedDigit()
+                    .multilineTextAlignment(.leading)
+                    .environment(\.locale, MWDigits.locale(digits))
+                    .mwAccentable()
+                Text(d.at)
+                    .font(MWFont.plex(12, .medium))
+                    .opacity(0.85)
+            case .next(let d):
+                Text(block?.next ?? "")
+                    .font(MWFont.plex(12, .semibold))
+                Text(d.day)
+                    .font(MWFont.plex(16, .bold))
+                    .mwAccentable()
+                Text(d.at)
+                    .font(MWFont.plex(12, .medium))
+                    .opacity(0.85)
+            case .none:
+                Text(data?.labels.openApp ?? MWFallback.openApp)
+                    .font(MWFont.plex(13, .semibold))
+                    .lineLimit(3)
+            }
+        }
+        .lineLimit(1)
+        .minimumScaleFactor(0.6)
+        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+        .environment(\.layoutDirection, (data?.rtl ?? MWFallback.rtl) ? .rightToLeft : .leftToRight)
+    }
+}
+
+struct IftarCircularView: View {
+    var data: WidgetData?
+    var date: Date
+    var live = true
+    var ring = true
+
+    var body: some View {
+        let block = data?.more?.iftar
+        let digits = data?.tasbih.digits ?? "0123456789"
+        GeometryReader { geo in
+            let s = min(geo.size.width, geo.size.height) / 76
+            ZStack {
+                switch IftarPlan.state(block, now: date.ms) {
+                case .counting(let d):
+                    if ring { passed(d, s) }
+                    VStack(spacing: 0) {
+                        Image(systemName: "sunset")
+                            .font(.system(size: 12 * s, weight: .semibold))
+                        IftarTimer.text(d, now: date, live: live, digits: digits)
+                            .font(MWFont.plex(13 * s, .bold))
+                            .monospacedDigit()
+                            .multilineTextAlignment(.center)
+                            .environment(\.locale, MWDigits.locale(digits))
+                    }
+                    .padding(.horizontal, 12 * s)
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel(Text((block?.title ?? "") + " " + d.at))
+                case .next(let d):
+                    VStack(spacing: 1 * s) {
+                        Image(systemName: "moon")
+                            .font(.system(size: 16 * s, weight: .semibold))
+                            .mwAccentable()
+                        Text(d.weekday)
+                            .font(MWFont.plex(14 * s, .bold))
+                    }
+                    .padding(.horizontal, 8 * s)
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel(Text((block?.next ?? "") + ": " + d.day))
+                case .none:
+                    Image(systemName: "moon")
+                        .font(.system(size: 24 * s, weight: .medium))
+                        .accessibilityLabel(Text(data?.labels.openApp ?? MWFallback.openApp))
+                }
+            }
+            .lineLimit(1)
+            .minimumScaleFactor(0.5)
+            .frame(width: geo.size.width, height: geo.size.height)
+        }
+    }
+
+    /// The fast's ring, filled from the Fajr to the Maghrib by the system as time passes; drawn at the moment in the pictures.
+    @ViewBuilder private func passed(_ d: IftarPlan.Day, _ s: CGFloat) -> some View {
+        if live, #available(iOS 16.0, *) {
+            ProgressView(timerInterval: IftarTimer.span(d), countsDown: false) { EmptyView() } currentValueLabel: { EmptyView() }
+                .progressViewStyle(.circular)
+                .tint(.white)
+        } else {
+            Circle().inset(by: 4 * s).stroke(Color.white.opacity(0.28), lineWidth: 5 * s)
+            Circle().inset(by: 4 * s).trim(from: 0, to: CGFloat(IftarTimer.passed(d, now: date)))
+                .stroke(Color.white, style: StrokeStyle(lineWidth: 5 * s, lineCap: .round))
+                .rotationEffect(.degrees(-90))
+        }
     }
 }
 

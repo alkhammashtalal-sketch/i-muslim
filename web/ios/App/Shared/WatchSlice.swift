@@ -63,6 +63,12 @@ enum WatchSlice {
             "tasbih": ["digits": ((root["tasbih"] as? [String: Any])?["digits"] as? String) ?? "0123456789"],
         ]
         if let p = root["place"] as? [String: Any] { out["place"] = ["name": p["name"] as? String ?? ""] } else { out["place"] = NSNull() }
+        // «العدّ إلى الإفطار» (Ramadan 1.4.0): the fasting days among the days kept, as the app wrote them.
+        if let i = (root["more"] as? [String: Any])?["iftar"] as? [String: Any], let title = i["title"] as? String, let next = i["next"] as? String {
+            let kept = Set(outDays.compactMap { $0["date"] as? String })
+            let fasts = (i["days"] as? [[String: Any]] ?? []).filter { kept.contains($0["date"] as? String ?? "") }
+            out["iftar"] = ["title": title, "next": next, "days": fasts]
+        }
         let nameList = nameDays(root["nameDays"] as? [[String: Any]] ?? [], now: now)
         if !nameList.isEmpty { out["names"] = nameList }
         return try? JSONSerialization.data(withJSONObject: out, options: [.sortedKeys])
@@ -206,6 +212,7 @@ enum WatchSlice {
         var days: [Day]
         var tasbih: Tasbih?
         var names: [Name]?
+        var iftar: IftarPlan.Block?     // absent in a slice cut before 1.4.0
     }
 
     static func read(_ data: Data?) -> Model? {
@@ -251,6 +258,7 @@ enum WatchSlice {
             if d.start > now { out.insert(d.start) }
             for t in d.times where t.prayer && t.at > now { out.insert(t.at) }
         }
+        // «الإفطار»: the Fajr and the Maghrib of the fasting days are among those times already.
         return Array(out.sorted().prefix(max))
     }
 
