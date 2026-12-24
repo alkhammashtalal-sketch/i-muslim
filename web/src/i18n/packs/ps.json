@@ -650,6 +650,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "پلې سټور"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "له آیت {n} څخه",
+  "repeatAyat": "آیتونه تکرارول",
+  "downloadSura": "سورت ښکته کول",
+  "downloadSub": "پرته له انټرنېټه د اورېدو لپاره",
+  "fromStart": "د سورت له پیله",
+  "about": "د دې چاپ او تلاوت په اړه"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "واورئ",
   "listenAyah": "آیت واورئ",

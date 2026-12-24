@@ -6,6 +6,7 @@ import { arabicDigits, fmt, foldArabic, numFmt } from './format'
 import { Mkp } from '../components/Ornaments'
 import { loadPrefs } from './prefs'
 import { navigate, quranPath } from './route'
+import { lastPlace } from './read/places'
 import { LibraryTabs } from '../library/LibraryTabs'
 import { IcBook, IcBookmark, IcChevron, IcMic } from '../v2/reading/icons'
 import { JuzIndex } from '../v2/reading/JuzIndex'
@@ -130,7 +131,9 @@ export function QuranIndex() {
       )}
       {last && (
         <section className="rd-card">
-          <ReaderLink to={quranPath(last.sura, last.aya)} className="rd-row continue-card">
+          {/* The sura opens at its last place by itself (read/places.ts), with no ayah's panel over the reading; one read to
+              its end opens from its start, so its last ayah is named. */}
+          <ReaderLink to={quranPath(last.sura, lastPlace(last.sura) === last.aya ? undefined : last.aya)} className="rd-row continue-card">
             <span className="rd-tile">
               <IcBook />
             </span>

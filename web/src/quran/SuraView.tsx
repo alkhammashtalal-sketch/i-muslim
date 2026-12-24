@@ -9,12 +9,11 @@ import { Divider, Mkp, SuraHead } from '../components/Ornaments'
 import { AyahEnd } from './AyahEnd'
 import { loadPrefs, savePrefs, type ReadMode } from './prefs'
 import { ReaderLink } from './QuranIndex'
-import { ListenBar } from './Listen'
-import { useRecitation, useRecitationHighlight } from './recitation'
+import { litAyah, useReciter, useRecitation, useRecitationHighlight } from './recitation'
 import { isSajda } from '../v2/reading/meta'
 import { SajdaBadge } from '../v2/reading/SajdaBadge'
 import { ayahDigits, useReaderDisplay } from './reader-display'
-import { IcTextSize, ReaderDisplaySheet } from '../v2/reading/ReaderDisplay'
+import { ReaderDisplaySheet } from '../v2/reading/ReaderDisplay'
 import { DISPLAY } from '../v2/reading/display-strings'
 import { ayahText, mushafFamily, mushafInfo, READER_MUSHAF, setMushaf, useMushafKey, useUthmaniSura, type UthmaniSura } from './uthmani'
 import { qcfFamily, useQcfPages, type QcfPage } from './qcf'
@@ -31,11 +30,15 @@ import { indopak } from './mushaf/indopak'
 import { mushafPagePath, navigate } from './route'
 import { pageOf } from '../v2/reading/meta'
 import { useTranslit } from './mushaf/translit'
-import { MORE, MUSHAF } from './mushaf/strings'
+import { MORE } from './mushaf/strings'
 import { AboutSheet, MasahifSheet, TajweedSheet } from './mushaf/MushafSheets'
-import { IcMushaf, IcQiraat } from './mushaf/icons'
-import { QIRAAT } from './qiraat-strings'
 import { ayahPopup } from './ayah-popup'
+import { NowPlaying, ReciterPicker } from '../v2/reading/NowPlaying'
+import { SourceLine, useReadingStrings } from '../v2/reading/ui'
+import { RecitationCredit } from './Listen'
+import type { OptionId } from './read/model'
+import { useOptions, useReadingPlace } from './read/useReader'
+import { AboutReadingSheet, ModeSheet, OptionsSheet, ReadingGround, ReadingPlayer, ReadingTop, useReadingLight } from './read/ReaderParts'
 
 // «القراءات» (add-on 0072-add160 §ب2): its sheets and data load when the button is first pressed.
 const QiraatSheets = lazy(() => import('./QiraatSheets'))
@@ -44,6 +47,8 @@ type Props = {
   sura: number
   selected?: number
   scrollTo?: number
+  /** The sura's last place, for an address that names no ayah (read/places.ts). */
+  last?: number
   onOpen: (aya: number) => void
   onLoaded?: (s: SuraResponse) => void
   /** A long press on a word: its word sheet at once (add-on 0072-add66 §3). */
@@ -89,8 +94,7 @@ function QcfLines({ sura, suraLabel, page, selected, onOpen, press }: { sura: nu
     if (press.swallow(e)) return
     onOpen(aya)
   }
-  const rec = useRecitation()
-  const reciting = (rec.status === 'playing' || rec.status === 'paused') && rec.sura === sura ? rec.aya : 0
+  const reciting = litAyah(useRecitation(), sura)
   // The ayah's id on its first word (p = 1), wherever that is: a tail on the next page carries none.
   const starts = new Set(page.words.filter((w) => w.s === sura && w.t === 'word' && w.p === 1).map((w) => w.a))
   const seen = new Set<number>()
@@ -130,13 +134,17 @@ function byPage(ayat: SuraAyah[]) {
   return groups
 }
 
-export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLong }: Props) {
+// The reading screen (approved by Talal 24 December 11:36): the ayat first, and every option behind «…» (OptionsSheet).
+// The bars, the last place and the words are read/useReader.ts's; drawn by read/ReaderParts.tsx.
+type ReadingSheet = null | 'options' | 'reciter' | 'mode' | 'display' | 'player' | 'about'
+
+export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded, onWordLong }: Props) {
   const { t, lang, content } = useI18n()
   const num = numFmt(lang)
   const [mode, setMode] = useState<ReadMode>(() => loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah'))
   const [data, setData] = useState<{ key: string; s: SuraResponse | null } | 'error' | null>(null)
   const [attempt, setAttempt] = useState(0)
-  const [displayOpen, setDisplayOpen] = useState(false)
+  const [sheet, setSheet] = useState<ReadingSheet>(null)
   // «المصاحف» from the text view too (Talal, 5 Nov 2026): the prints are downloads, so the sheet that downloads them
   // must open where the reader starts, before any print is on the device.
   const [masahif, setMasahif] = useState<null | 'list' | 'about' | 'tajweed'>(null)
@@ -208,27 +216,52 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
   // The ayah's name for VoiceOver: «سورة البقرة» in Arabic, «Surah 2» elsewhere.
   const suraLabel = s ? (lang === 'ar' ? s.name : fmt(t.suraNum, { n: num(sura) })) : undefined
 
-  useEffect(() => {
-    if (!shown || !scrollTo) return
-    const el = document.getElementById(`a-${scrollTo}`)
-    el?.scrollIntoView({ block: 'center' })
-  }, [shown, scrollTo])
+  // The tajweed's colours are made for the paper (add-on 0072-add66 §5, each AA on it): a page coloured by them stays on
+  // the paper by night too, so a rule keeps the colour its key gives it.
+  const sky = useReadingLight()
+  const light = sky === 'night' && uthHafs && colors ? 'dhuhr' : sky
+  const place = useReadingPlace({
+    sura,
+    ayat: s?.ayat.length ?? 0,
+    shown,
+    drawn: `${mode}|${mushaf}|${qcf?.size ? 'qcf' : ''}`,
+    tracked: shown && !otherRiwaya,
+    link: scrollTo,
+    last,
+    selected,
+  })
+  const r = useReadingStrings()
+  const reciter = useReciter()
 
   const chooseMode = (m: ReadMode) => {
+    if (m !== mode) place.hold()
     setMode(m)
     savePrefs({ mode: m })
     // «صفحة» with a print chosen that can be drawn here: the new reader's page (add-on 0072-add129), at this ayah.
     const ed = getMushafPrefs().edition
-    if (m === 'mushaf' && ed !== 'text' && (ed === 'indopak' ? indopak().view().status === 'ready' : knownReady(ed))) navigate(mushafPagePath(pageOf(sura, selected ?? scrollTo ?? 1)))
+    if (m === 'mushaf' && ed !== 'text' && (ed === 'indopak' ? indopak().view().status === 'ready' : knownReady(ed))) navigate(mushafPagePath(pageOf(sura, place.live.get().aya)))
   }
   // Transliteration under each ayah in «آية» (add-on 0072-add130 §1.2): Quran Foundation's line through our server,
   // shown as it comes, off by default.
   const [translit, setTranslit] = useState<boolean>(() => loadPrefs().translit === true)
   const tr = useTranslit(sura, mode === 'ayah' && translit)
+  const rows = useOptions({ sura, mode, mushaf, otherRiwaya, translit })
+  const close = () => setSheet(null)
+  // One sheet at a time: a row's own sheet takes the place of «…», and closing it is the reading again.
+  const pick = (id: OptionId) => {
+    if (id === 'start') place.toStart()
+    setSheet(id === 'repeat' ? 'player' : id === 'reciter' || id === 'mode' || id === 'display' || id === 'about' ? id : null)
+    if (id === 'masahif') setMasahif('list')
+    if (id === 'qiraat') setQiraat(true)
+  }
+  // (a sura that did not come has no name here: its number, so the bar still says what it is)
+  const top = <ReadingTop sura={sura} name={s?.name ?? ''} num={data === 'error' ? fmt(t.suraNum, { n: num(sura) }) : undefined} place={place} riwaya={otherRiwaya ? mushaf : null} light={light} onOptions={s ? () => setSheet('options') : undefined} />
 
   if (data === 'error')
     return (
-      <div className="reader-state">
+      <div className="reader-state" data-light={light}>
+        {top}
+        <ReadingGround light={light} />
         <p className="card-body" role="alert">
           {t.errConnection}
         </p>
@@ -239,7 +272,9 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
     )
   if (data && data.key === key && !data.s)
     return (
-      <div className="reader-state">
+      <div className="reader-state" data-light={light}>
+        {top}
+        <ReadingGround light={light} />
         <p className="card-body">{t.readerNotFound}</p>
         <ReaderLink to="/quran" className="text-link">
           {t.quranIndexTitle}
@@ -279,101 +314,59 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
     )
   }
 
+  // The lines of the text's source, small, after the text, and in «عن هذه الطبعة والتلاوة»: the mushaf by its name,
+  // edition and riwaya (add-on 0072-add65 §2), and the page fonts' credit where they draw (add-on 0072-add71 §2; the
+  // Developer Terms §3.1). The recitation's credit is there too for a Quran Foundation reciter, whose terms name it where
+  // he is heard; mp3quran.net asks for none, so its line is in the sheet alone (relay reader-1224-table.md §5).
+  const textSource = (inSheet = false) =>
+    mode === 'mushaf' && uth ? (
+      <>
+        <p className="small mushaf-source" data-testid={inSheet ? undefined : 'mushaf-source'}>
+          {fmt(DISPLAY[lang].mushafSource, {
+            riwaya: lang === 'ar' || lang === 'ur' ? mushafInfo(mushaf).riwaya.ar : mushafInfo(mushaf).riwaya.latn,
+            edition: fmt(DISPLAY[lang].mushafEdition, { v: lang === 'ar' || lang === 'ur' ? mushafInfo(mushaf).edition.ar.replace(/.*الإصدار /, '') : mushafInfo(mushaf).version }),
+          })}
+          {ownCount && ` ${DISPLAY[lang].mushafOwnCount}`}
+        </p>
+        {!!qcf?.size && (
+          <p className="small mushaf-source" data-testid={inSheet ? undefined : 'qcf-credit'}>
+            {QF_PAGES_CREDIT[lang]}{' '}
+            <a className="text-link" href="https://quran.foundation" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">
+              Quran Foundation
+            </a>
+          </p>
+        )}
+      </>
+    ) : inSheet ? (
+      <SourceLine k="mushaf" name={r.srcMushaf} via={r.srcKsu} />
+    ) : null
+  const meaningSource = s?.meaning_translator && (
+    <p className="small meaning-credit">
+      {t.meaningMine} · <bdi>{namedTranslator({ lang: s.meaning_lang ?? '', translator: s.meaning_translator, source_key: s.meaning_key }) ?? t.meaningArchive}</bdi>
+      {s.meaning_key && (
+        <>
+          {' · '}
+          <a className="text-link" href={quranEncUrl(s.meaning_key, lang)} target="_blank" rel="noopener noreferrer">
+            {fmt(t.quranEncEdition, { v: s.meaning_version ?? '' })}
+          </a>
+        </>
+      )}
+    </p>
+  )
+  const translitOn = mode === 'ayah' && translit && !!tr
+
   return (
-    <article className="sura" aria-busy={!s}>
+    <>
+    <article className="sura" aria-busy={!s} data-light={light}>
       <SuraHead>
         <h2 className="sura-title" lang="ar">
-          {s?.name ?? ' '}
+          {s?.name ?? ' '}
         </h2>
       </SuraHead>
       <p className="sura-meta small">
         {fmt(t.suraNum, { n: num(sura) })}
         {s && ` · ${fmt(t.ayatCount, { n: num(otherRiwaya && uth ? uth.ayat.length : s.ayat.length) })}`}
       </p>
-      {/* The recitation is Hafs's: not over another riwaya's text (add-on 0072-add65; a question for Talal). */}
-      {s && !otherRiwaya && <ListenBar sura={sura} ayat={s.ayat} name={s.name} onOpenAyah={onOpen} />}
-
-      <div className="row reader-mode">
-        <span className="row-label" id="read-mode">
-          {t.modeLabel}
-        </span>
-        <div className="segmented" role="radiogroup" aria-labelledby="read-mode">
-          {(
-            [
-              ['mushaf', t.modeMushaf],
-              ['ayah', t.modeAyah],
-            ] as const
-          ).map(([v, label]) => (
-            <button key={v} type="button" role="radio" aria-checked={mode === v} onClick={() => chooseMode(v)}>
-              {label}
-            </button>
-          ))}
-        </div>
-      </div>
-      {/* «الخط والحجم» (add-on 0072-add60 §5): a sheet over the page, so a recitation goes on. */}
-      <div className="row reader-display-row">
-        <button type="button" className="rdd-open" aria-haspopup="dialog" onClick={() => setDisplayOpen(true)} data-testid="open-display">
-          <IcTextSize size={20} />
-          {DISPLAY[lang].open}
-        </button>
-        <button type="button" className="rdd-open" aria-haspopup="dialog" onClick={() => setMasahif('list')} data-testid="open-masahif">
-          <IcMushaf size={20} />
-          {MUSHAF[lang].masahif}
-        </button>
-        <button type="button" className="rdd-open" aria-haspopup="dialog" onClick={() => setQiraat(true)} data-testid="open-qiraat">
-          <IcQiraat size={20} />
-          {QIRAAT[lang].open}
-        </button>
-      </div>
-      {qiraat !== null && (
-        <Suspense fallback={null}>
-          <QiraatSheets
-            open={qiraat}
-            onClose={() => setQiraat(false)}
-            sura={sura}
-            // the sura's Arabic name where the line reads «سورة …», else its number (the strings say «Surah {sura}»)
-            suraName={s && (lang === 'ar' || lang === 'ur') ? s.name : num(sura)}
-            onChoose={(k) => {
-              // A riwaya is read in the Complex's text view, as «المصاحف» chooses it; Hafs as it was.
-              setMushaf(k)
-              setQiraat(false)
-              if (k !== READER_MUSHAF) {
-                setEdition('text')
-                chooseMode('mushaf')
-              }
-            }}
-          />
-        </Suspense>
-      )}
-      <MasahifSheet
-        open={masahif === 'list'}
-        onClose={() => setMasahif(null)}
-        onAbout={(k) => {
-          setAboutKey(k)
-          setMasahif('about')
-        }}
-        onTajweed={() => setMasahif('tajweed')}
-        page={pageOf(sura, selected ?? scrollTo ?? 1)}
-        onChosen={() => {
-          setMasahif(null)
-          chooseMode('mushaf')
-        }}
-      />
-      <AboutSheet open={masahif === 'about'} onClose={() => setMasahif(null)} about={aboutKey} />
-      <TajweedSheet open={masahif === 'tajweed'} onClose={() => setMasahif(null)} />
-      {mode === 'ayah' && (
-        <div className="row reader-translit-row">
-          <label className="switch-row">
-            <input type="checkbox" checked={translit} onChange={(e) => {
-              setTranslit(e.target.checked)
-              savePrefs({ translit: e.target.checked })
-            }} data-testid="translit-toggle" />
-            <span>{MORE[lang].translit}</span>
-          </label>
-          {translit && tr && <p className="small">{MORE[lang].translitSource}</p>}
-        </div>
-      )}
-      <ReaderDisplaySheet open={displayOpen} onClose={() => setDisplayOpen(false)} sura={sura} aya={selected ?? scrollTo ?? 1} />
 
       {!s || !shown ? (
         // «صفحة» waits for the Complex's text (a local file), so the page never shows one text and then another.
@@ -394,25 +387,6 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
                 {s.basmala}
               </p>
             )
-          )}
-          {mode === 'mushaf' && uth && (
-            // The source of the page's text, small (add-on 0072-add65 §2: each mushaf by its name, edition and riwaya).
-            <p className="small mushaf-source" data-testid="mushaf-source">
-              {fmt(DISPLAY[lang].mushafSource, {
-                riwaya: lang === 'ar' || lang === 'ur' ? mushafInfo(mushaf).riwaya.ar : mushafInfo(mushaf).riwaya.latn,
-                edition: fmt(DISPLAY[lang].mushafEdition, { v: lang === 'ar' || lang === 'ur' ? mushafInfo(mushaf).edition.ar.replace(/.*الإصدار /, '') : mushafInfo(mushaf).version }),
-              })}
-              {ownCount && ` ${DISPLAY[lang].mushafOwnCount}`}
-            </p>
-          )}
-          {mode === 'mushaf' && uth && !!qcf?.size && (
-            // The page fonts' credit, visible where they are drawn (add-on 0072-add71 §2; the Developer Terms §3.1).
-            <p className="small mushaf-source" data-testid="qcf-credit">
-              {QF_PAGES_CREDIT[lang]}{' '}
-              <a className="text-link" href="https://quran.foundation" target="_blank" rel="noopener noreferrer" lang="en" dir="ltr">
-                Quran Foundation
-              </a>
-            </p>
           )}
 
           {otherRiwaya && uth ? (
@@ -469,19 +443,9 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
                   Sahih International
                 </span>
               </p>
-              {s.meaning_translator && (
-                <p className="small meaning-credit">
-                  {t.meaningMine} · <bdi>{namedTranslator({ lang: s.meaning_lang ?? '', translator: s.meaning_translator, source_key: s.meaning_key }) ?? t.meaningArchive}</bdi>
-                  {s.meaning_key && (
-                    <>
-                      {' · '}
-                      <a className="text-link" href={quranEncUrl(s.meaning_key, lang)} target="_blank" rel="noopener noreferrer">
-                        {fmt(t.quranEncEdition, { v: s.meaning_version ?? '' })}
-                      </a>
-                    </>
-                  )}
-                </p>
-              )}
+              {meaningSource}
+              {/* the transliteration's source where it is shown (add-on 0072-add130 §1.2) */}
+              {translitOn && <p className="small meaning-credit" data-testid="translit-source">{MORE[lang].translitSource}</p>}
               <ol className="ayah-list">
                 {byPage(s.ayat).map((g) => [
                   ...g.ayat.map((a) => (
@@ -519,8 +483,88 @@ export function SuraView({ sura, selected, scrollTo, onOpen, onLoaded, onWordLon
               </ol>
             </>
           )}
+          <div className="reading-sources">
+            {textSource()}
+            {!otherRiwaya && reciter.qf && (
+              <p className="listen-credit">
+                <RecitationCredit />
+              </p>
+            )}
+          </div>
         </>
       )}
     </article>
+    <ReadingGround light={light} />
+    {top}
+    {/* The recitation is Hafs's: not over another riwaya's text (add-on 0072-add65; a question for Talal). */}
+    {s && !otherRiwaya && <ReadingPlayer sura={sura} ayat={s.ayat} place={place} light={light} onDisplay={() => setSheet('display')} />}
+
+    {/* The sheets, over the page, so a recitation goes on. */}
+    <OptionsSheet
+      open={sheet === 'options'}
+      onClose={close}
+      sura={sura}
+      rows={rows}
+      onPick={pick}
+      onSwitch={(_, on) => {
+        setTranslit(on)
+        savePrefs({ translit: on })
+      }}
+    />
+    <ReciterPicker open={sheet === 'reciter'} onClose={close} />
+    <ModeSheet
+      open={sheet === 'mode'}
+      onClose={close}
+      mode={mode}
+      onChoose={(m) => {
+        close()
+        chooseMode(m)
+      }}
+    />
+    {/* «الخط والحجم» (add-on 0072-add60 §5) */}
+    <ReaderDisplaySheet open={sheet === 'display'} onClose={close} sura={sura} aya={selected ?? place.live.get().aya} />
+    {s && <NowPlaying open={sheet === 'player'} onClose={close} sura={sura} suraName={s.name} ayat={s.ayat} onOpenAyah={onOpen} />}
+    <AboutReadingSheet open={sheet === 'about'} onClose={close} recitation={!otherRiwaya}>
+      {textSource(true)}
+      {mode === 'ayah' && meaningSource}
+      {translitOn && <p className="small">{MORE[lang].translitSource}</p>}
+    </AboutReadingSheet>
+    {qiraat !== null && (
+      <Suspense fallback={null}>
+        <QiraatSheets
+          open={qiraat}
+          onClose={() => setQiraat(false)}
+          sura={sura}
+          // the sura's Arabic name where the line reads «سورة …», else its number (the strings say «Surah {sura}»)
+          suraName={s && (lang === 'ar' || lang === 'ur') ? s.name : num(sura)}
+          onChoose={(k) => {
+            // A riwaya is read in the Complex's text view, as «المصاحف» chooses it; Hafs as it was.
+            setMushaf(k)
+            setQiraat(false)
+            if (k !== READER_MUSHAF) {
+              setEdition('text')
+              chooseMode('mushaf')
+            }
+          }}
+        />
+      </Suspense>
+    )}
+    <MasahifSheet
+      open={masahif === 'list'}
+      onClose={() => setMasahif(null)}
+      onAbout={(k) => {
+        setAboutKey(k)
+        setMasahif('about')
+      }}
+      onTajweed={() => setMasahif('tajweed')}
+      page={pageOf(sura, selected ?? place.live.get().aya)}
+      onChosen={() => {
+        setMasahif(null)
+        chooseMode('mushaf')
+      }}
+    />
+    <AboutSheet open={masahif === 'about'} onClose={() => setMasahif(null)} about={aboutKey} />
+    <TajweedSheet open={masahif === 'tajweed'} onClose={() => setMasahif(null)} />
+    </>
   )
 }

@@ -36,6 +36,7 @@ export const ACTIVITY_KEYS: readonly string[] = [
   'muslim.myFasts.v1', // «صيامي» (B16): the days fasted, and «قضاء رمضان»
   'muslim.prayed.v1', // «صليت»
   'muslim.qada.v1',
+  'muslim.reader.places.v1', // the last ayah read in each sura (quran/read/places.ts)
   'muslim.shortcuts.order.v1', // «يومك»: the buttons' order
   'muslim.shortcuts.goalsRow.v1', // «يومك»: «أهدافي» moved once into the first row (Ramadan 1.4.0)
   'muslim.today.state.v1', // «حالي اليوم»

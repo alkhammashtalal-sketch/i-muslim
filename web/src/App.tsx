@@ -357,6 +357,9 @@ export default function App() {
   const view = useHashView()
   const route = useRoute()
   const inLibrary = view === 'chat' && (route.view === 'quran' || route.view === 'books')
+  // A sura being read (approved by Talal 24 December 11:36, quran/SuraView.tsx): the reading brings its own bar and its
+  // player, in the places given here, instead of the app's header and the floating bar.
+  const inReading = inLibrary && route.view === 'quran' && !!route.sura
   const inVerify = view === 'chat' && route.view === 'verify'
   // The daily screens (reply 0032 D) bring their own header (back and title).
   const inToday = view === 'chat' && route.view === 'today'
@@ -649,7 +652,7 @@ export default function App() {
   const showInstallLink = !install.installed && (install.ios || install.canPrompt)
   // The bottom bar (V2) on the home page, the library and About; a conversation keeps the composer at the bottom instead.
   // The daily screens and the hadith page are detail pages with their own back button and title (boards).
-  const showNav = !inVerify && !inToday && !inHadith && !inLang && !inStarter && (view === 'about' || inLibrary || turns.length === 0)
+  const showNav = !inReading && !inVerify && !inToday && !inHadith && !inLang && !inStarter && (view === 'about' || inLibrary || turns.length === 0)
   // The floating bar's own height as --v2-nav-h on the shell (add-on 0072-add151 §1.2): the pages under it keep that much
   // room and more at their end (v2-shell.css), so nothing to press at a page's end stays under the bar, also when its
   // labels wrap at a large text size (French at 200% made it 89 px, past the fixed 104 px of room).
@@ -730,10 +733,10 @@ export default function App() {
 
         <div className="column">
           <OrnamentDefs />
-          {/* The sky behind the header (V2): tall on the home page, short elsewhere. */}
-          <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />
+          {/* The sky behind the header (V2): tall on the home page, short elsewhere; the reading's own ground. */}
+          {inReading ? <div id="reading-ground" style={{ position: 'absolute', inset: 0, zIndex: 0, pointerEvents: 'none' }} aria-hidden="true" /> : <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />}
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
-          {!inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !premiumAsk && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
+          {!inReading && !inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !premiumAsk && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">
             {view === 'about' ? (
               <button type="button" className="v2-icon-btn" onClick={() => (location.hash = '')} aria-label={t.back}>
@@ -768,13 +771,15 @@ export default function App() {
           </header>
           )}
 
-          {!online && !premiumAsk && (
+          {/* (in a sura being read it is the reading's own, under its bar: ReaderParts.tsx) */}
+          {!online && !premiumAsk && !inReading && (
             <div className="banner banner-offline" role="status">
               {t.offline}
             </div>
           )}
           {USE_MOCK && !inLibrary && <div className="banner banner-demo">{t.demoBanner}</div>}
 
+          {inReading && <div id="reading-top" className="reading-slot" style={{ zIndex: 3 }} />}
           {view === 'about' ? (
             <Suspense fallback={null}>
               <About />
@@ -825,7 +830,7 @@ export default function App() {
               <LibraryPremium tab={route.view === 'books' ? 'books' : 'quran'} entry={route.view === 'books' ? route.entry : undefined} />
             </Suspense>
           ) : inLibrary ? (
-            <main id="main" className="scroll reader">
+            <main id="main" className={`scroll reader${inReading ? ' is-reading' : ''}`}>
               <Suspense fallback={null}>
               {route.view === 'books' ? (
                 <Books
@@ -950,6 +955,7 @@ export default function App() {
               {turns.length > 0 && <Composer key={draft?.n ?? 0} onSubmit={(q) => submit(q)} busy={busy} draft={draft} />}
             </>
           )}
+          {inReading && <div id="reading-foot" className="reading-slot" style={{ zIndex: 3 }} />}
           {showNav && (
             <nav className={`v2-nav${barHidden ? ' is-hidden' : ''}`} aria-label={t.navLabel} ref={navRef}>
               <a href="/" aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())} data-testid="nav-ask">

@@ -7,6 +7,9 @@ import type { Page } from '@playwright/test'
 import kaaba from '../fixtures/answer-kaaba.json' with { type: 'json' }
 import { digits, geometry, mark, pressHooks, snapshot, touchables } from '../visual-audit-check'
 import { noTip } from './no-tip'
+import { openRow } from './reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 export const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 
@@ -31,7 +34,7 @@ export const SCREENS: Screen[] = [
   { name: 'sura-end', url: '/quran/114' },
   { name: 'ayah', url: '/quran/2/255' },
   { name: 'ayah-sheet', url: '/quran/2', open: (p) => p.locator('.ayah-num').nth(4).click() },
-  { name: 'masahif', url: '/quran/2', open: (p) => p.getByTestId('open-masahif').click() },
+  { name: 'masahif', url: '/quran/2', open: (p) => openRow(p, 'masahif') },
   { name: 'mushaf-page', url: '/quran/page/50' },
   { name: 'search', url: '/quran/search' },
   { name: 'reciters', url: '/quran/reciters' },

@@ -12,6 +12,9 @@ import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { noTip } from './helpers/no-tip'
 import { pastWelcome } from './past-welcome'
 import { workerRoutes } from './helpers/worker-data'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.use({ serviceWorkers: 'block' })
@@ -66,7 +69,7 @@ const SCREENS: Screen[] = [
       await p.getByTestId('word-sheet').waitFor({ timeout: 15000 })
     },
   },
-  { name: 'masahif', url: '/quran/2', ready: '.ayah-num', open: async (p) => (await p.getByTestId('open-masahif').click(), await sheet(p)) },
+  { name: 'masahif', url: '/quran/2', ready: '.ayah-num', open: async (p) => (await openRow(p, 'masahif'), await sheet(p)) },
   { name: 'mushaf-page', url: '/quran/page/50' },
   { name: 'reciters', url: '/quran/reciters' },
   { name: 'search', url: '/quran/search' },

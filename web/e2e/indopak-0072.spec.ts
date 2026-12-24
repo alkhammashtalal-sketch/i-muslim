@@ -1,6 +1,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // The Indo-Pak mushaf (add-on 0072-add147 §4): the King Fahd Complex's «حفص نستعليق» on QUL's 15-line pages, an
 // optional package in «المصاحف» under «الرسم الهندي/الباكستاني — رواية حفص عن عاصم». Its two files are the app's own
@@ -24,7 +27,7 @@ const kept = (page: Page) =>
 
 async function openSheet(page: Page, lang = 'ar') {
   await page.goto(`/quran/2?lang=${lang}`)
-  await page.getByTestId('open-masahif').click()
+  await openRow(page, 'masahif')
   await expect(sheet(page).getByTestId('print-indopak')).toBeVisible()
 }
 async function download(page: Page) {

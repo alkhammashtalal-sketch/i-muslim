@@ -1,7 +1,8 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Quote, SuraResponse } from '../../../shared/api'
 import { AyahSheet, type WordStart } from './AyahSheet'
 import { loadPrefs, savePrefs } from './prefs'
+import { lastPlace, rememberPlace } from './read/places'
 import { QuranIndex } from './QuranIndex'
 import { isCurrentPath, navigate, quranPath, useRoute } from './route'
 import { PAGES } from '../v2/reading/meta'
@@ -69,16 +70,19 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     setOpenAya(aya ?? null)
   }, [sura, aya])
 
-  // Last position: opening a sura without an ayah keeps the last ayah read in that sura.
+  // Last position: opening a sura without an ayah opens it at its own last place (SuraView `last`) and keeps it.
   // An ayah is remembered only once the sura has loaded and the ayah exists (never «البقرة: ٩٩٩»).
   useEffect(() => {
     if (!sura) return
     const m = meta?.n === sura ? meta : null
     if (aya !== undefined && (!m || aya < 1 || aya > m.ayat)) return
+    if (aya !== undefined) return rememberPlace(sura, aya, false)
     const prev = loadPrefs().last
-    savePrefs({ last: { sura, aya: aya ?? (prev?.sura === sura ? prev.aya : 1) } })
+    if (prev?.sura !== sura) savePrefs({ last: { sura, aya: lastPlace(sura) } })
   }, [sura, aya, meta])
 
+  // Read once as the sura opens: the reading then writes it as it goes (read/useReader.ts).
+  const place = useMemo(() => (sura ? lastPlace(sura) : 1), [sura])
   const clearWordStart = useCallback(() => setWordStart(null), [])
   const select = (a: number | null) => {
     if (!sura) return
@@ -143,6 +147,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         sura={sura}
         selected={openAya ?? undefined}
         scrollTo={scrollTo}
+        last={place}
         onOpen={(a) => select(a)}
         onLoaded={loaded}
         onWordLong={(a, w) => {

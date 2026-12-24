@@ -161,6 +161,18 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace("import { useInk } from './v2/use-ink'\nimport { BAR_INK } from './v2/ink-frames-rules8'\n", '')
       .replace(/ {2}\/\/ the bar's language button centred by its ink[^\n]*\n {2}const barInk = useInk\(true, BAR_INK\)\n/, '')
       .replace('className="v2-lang-pill" ref={barInk} onClick', 'className="v2-lang-pill" onClick')
+      // the Quran's reading screen (reader-1224, approved by Talal 24 December 2026): a sura being read has its own bar and
+      // player in the places given here, instead of the app's header, its short sky and the floating bar; and its own line
+      // of «no connection», under that bar (CLAUDE.md §8: nothing but paper or sky behind the clock)
+      .replace(/ {2}\/\/ A sura being read \(approved by Talal 24 December[\s\S]*?const inReading = inLibrary && route\.view === 'quran' && !!route\.sura\n/, '')
+      .replace('const showNav = !inReading && ', 'const showNav = ')
+      .replace("tall on the home page, short elsewhere; the reading's own ground. */}", 'tall on the home page, short elsewhere. */}')
+      .replace(/\{inReading \? <div id="reading-ground"[^\n]*? \/> : (<div className=\{`v2-sky[^\n]*? \/>)\}\n/, '$1\n')
+      .replace('{!inReading && !inToday && !inLang', '{!inToday && !inLang')
+      .replace(/ {10}\{inReading && <div id="reading-(?:top|foot)"[^\n]*\n/g, '')
+      .replace("className={`scroll reader${inReading ? ' is-reading' : ''}`}", 'className="scroll reader"')
+      .replace(/ {10}\{\/\* \(in a sura being read it is the reading's own, under its bar[^\n]*\n/, '')
+      .replace('{!online && !premiumAsk && !inReading && (', '{!online && !premiumAsk && (')
       // the name Android's back button finds «سؤال جديد» by (play-back-1210, native/android/back.ts)
       .replace('aria-label={t.newChat} data-testid="new-chat">', 'aria-label={t.newChat}>')
       // and the answer it clears in either design of «اسأل» (24 Dec): the shell's mark, and the event App.tsx hears
@@ -275,8 +287,9 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
     expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-  const [explain, setExplain] = useState(false)'])
     expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
-    // erase.ts differs from the base by the occasions' kept server offset alone (occasions-148: «muslim.hijri.server.v1» in NOT_ERASED)
-    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-][^+-]/.test(l))).toEqual(["+  'muslim.hijri.server.v1',"])
+    // erase.ts differs from the base by the occasions' kept server offset (occasions-148: «muslim.hijri.server.v1» in NOT_ERASED)
+    // and the last ayah read in each sura, an activity erased (the reading screen, reader-1224: in ACTIVITY_KEYS)
+    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-][^+-]/.test(l))).toEqual(["+  'muslim.reader.places.v1', // the last ayah read in each sura (quran/read/places.ts)", "+  'muslim.hijri.server.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })

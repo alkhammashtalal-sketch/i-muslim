@@ -1,5 +1,8 @@
 import { expect, test, type Page } from '@playwright/test'
 import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/packages'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // The prints as optional downloads (Talal, 5 Nov 2026, relay/w1/0072-talal-final-1.2.md «القارئ ١ الحجم», «QCF في
 // بلا صفحات», «المعلّم», decision 8). Vite dev with the API proxied to next; QF's CDN answered from web/public/qcf
@@ -19,7 +22,7 @@ const sheet = (page: Page) => page.locator('dialog.sheet[open]')
 
 async function openSheet(page: Page, lang = 'ar') {
   await page.goto(`/quran/2?lang=${lang}`)
-  await page.getByTestId('open-masahif').click()
+  await openRow(page, 'masahif')
   await expect(sheet(page).getByTestId('print-v2')).toBeVisible()
 }
 const keptFiles = (page: Page) =>
@@ -187,7 +190,7 @@ test('«نص المصحف بلا صفحات» in the 1422 glyphs is a choice: of
   await expect(page.locator('.qcf-page')).toHaveCount(0)
   const text = await page.locator('.mushaf-text').innerText()
   expect(text.length).toBeGreaterThan(100)
-  await page.getByTestId('open-masahif').click()
+  await openRow(page, 'masahif')
   await sheet(page).getByTestId('qcf-text').check()
   await page.keyboard.press('Escape')
   await page.reload()
@@ -195,7 +198,7 @@ test('«نص المصحف بلا صفحات» in the 1422 glyphs is a choice: of
   await expect(page.getByTestId('qcf-credit')).toBeVisible()
   await shot(page, 'qcf-text-ar')
   // Off again: the Complex's text, unchanged.
-  await page.getByTestId('open-masahif').click()
+  await openRow(page, 'masahif')
   await sheet(page).getByTestId('qcf-text').uncheck()
   await page.keyboard.press('Escape')
   await page.reload()
