@@ -413,7 +413,8 @@
 .li #main .lsn .meaning .en-text {
   color: var(--text);
 }
-.li #main .lsn .ayah :is(.en-text, .rl-line) {
+.li #main .lsn .ayah .en-text,
+.li #main .lsn .ayah .rl-line {
   text-align: center;
 }
 .li #main .lsn .pm-cue .ruling {
@@ -557,7 +558,9 @@
   background: transparent;
 }
 .li #main .lsn .khilaf + .khilaf,
-.li #main .lsn .how-item + :is(.khilaf, .bb-box, .notice) {
+.li #main .lsn .how-item + .khilaf,
+.li #main .lsn .how-item + .bb-box,
+.li #main .lsn .how-item + .notice {
   margin-top: 0;
   border-top: 0;
 }
