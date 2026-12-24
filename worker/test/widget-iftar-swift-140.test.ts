@@ -65,13 +65,14 @@ afterAll(() => {
 
 const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' as const, country: 'SA' }
 const ms = (s: string) => Date.parse(`${s}+03:00`)
-/** widgets.json as the app writes it at `at` (Riyadh), with the suhoor alarm's choices. */
+/** widgets.json as the app writes it at `at` (Riyadh), the server's calendar read then, with the suhoor alarm's choices. */
 async function file(at: string, lang = 'ar', suhoor?: { on: boolean; monThu: boolean; white: boolean }) {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date(ms(at)))
   store.clear()
   store.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang }))
   store.setItem('muslim.place.v1', JSON.stringify(RIYADH))
+  store.setItem('muslim.hijri.server.v1', JSON.stringify({ at: ms(at), occasions: {} }))
   if (suhoor) store.setItem('muslim.suhoor.v1', JSON.stringify({ before: 45, ...suhoor }))
   const data = await buildWidgetData(new Date(ms(at)))
   vi.useRealTimers()
@@ -128,6 +129,23 @@ describe.skipIf(!swiftc)('which is shown, on the iPhone and on the watch', () =>
     expect(s.iftar.days).toEqual(d.more!.iftar.days.filter((x) => kept.includes(x.date)))
     const changes = lines(slicer, 'changes', put(slice), first.from - 1)[0] as number[]
     expect(changes).toEqual(expect.arrayContaining([first.from, first.to, second.from]))
+  })
+  it('the day after the 29th of Ramadan: neither counted nor passed over until the app read the calendar on it; the watch the same', async () => {
+    // the app last opened on the evening of the 29th, before it could know: the Eid or the thirtieth (9 March 2027)
+    const d = await file('2027-03-08T19:00:00')
+    const f = put(d)
+    const day = d.more!.iftar.days.find((x) => x.date === '2027-03-09')!
+    expect(day).toMatchObject({ fast: false, wait: true })
+    const moments = [ms('2027-03-08T19:30:00'), day.from, ms('2027-03-09T12:00:00'), day.to - 1, day.to]
+    const said = lines(phone, 'state', f, ...moments)
+    expect(said.slice(0, 4)).toEqual(Array(4).fill({ kind: 'none' }))
+    expect(said[4]).toEqual({ kind: 'next', date: '2027-03-12' })
+    expect(lines(phone, 'moments', f, moments[0])[0]).toContain(day.to)
+    const slice = JSON.parse(execFileSync(slicer, ['slice', f, String(moments[0])], { encoding: 'utf8' }))
+    expect(slice.iftar.days.find((x: { date: string }) => x.date === '2027-03-09')).toMatchObject({ fast: false, wait: true })
+    // opened again after midnight, the Eid announced: the next fast at once
+    const eid = put(await file('2027-03-09T03:00:00'))
+    expect(lines(phone, 'state', eid, ms('2027-03-09T12:00:00'))[0].kind).toBe('next')
   })
   it('a file written before 1.4.0 has no such days: the older slice is as it was, and nothing is counted', async () => {
     const d = await file('2027-02-08T12:00:00')

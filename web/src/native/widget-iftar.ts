@@ -4,12 +4,15 @@
 // the suhoor alarm on for: that is their own word, and the app does not suppose a fast of itself. The days only named
 // («الصيام القادم») are the fasting calendar's recommended ones too, never a day «لا يُصام».
 // The times are the prayer engine's, already in the widgets' days: nothing is computed here. Pure but for its words.
+// The app may stay closed for days, so a day the moon decides waits for its announcement (Talal's coordinator, 24 Dec 2026:
+// the Eid is not said by calculation): neither counted nor passed over for a later one until the server's calendar was
+// read when that day was already known (waits, below); the widget then asks for the app to be opened.
 // Machine translations but Arabic and English, like the rest of the interface; the later languages in their packs.
 import type { Lang } from '../../../shared/api'
 import type { BaseLang } from '../../../shared/langs'
 import { fill } from '../v2/daily/format'
 import { withPacks } from '../i18n/pack-core'
-import { occasionOnDay, type OccasionConfig } from '../occasions/engine'
+import { hijriOfDay, occasionOnDay, type OccasionConfig } from '../occasions/engine'
 import { fastDayYmd } from '../v2/daily/fasting-model'
 import { RAMADAN } from '../v2/daily/ramadan/strings-ramadan'
 import { suhoorReason, type SuhoorPrefs } from './suhoor'
@@ -30,9 +33,10 @@ const IFTAR_WIDGET_BASE: Record<BaseLang, IftarWords> = {
 export const IFTAR_WIDGET = withPacks<IftarWords>('web/src/native/widget-iftar.ts#IFTAR_WIDGET', IFTAR_WIDGET_BASE)
 
 /** One day: `from` its Fajr and `to` its Maghrib (ms), «الإفطار ٥:٤٣ م», «الاثنين ٨ فبراير» and «الاثنين» (the small
- *  circles), whether the count runs on it (`fast`) or it is only named as the next fasting day, and where a tap goes:
- *  the Ramadan page on Ramadan's days, the fasting calendar on the others. */
-export type WidgetIftarDay = { date: string; from: number; to: number; at: string; day: string; weekday: string; fast: boolean; url: string }
+ *  circles), whether the count runs on it (`fast`) or it is only named as the next fasting day, whether it waits for the
+ *  announcement (`wait`, then neither), and where a tap goes: the Ramadan page on Ramadan's days, the fasting calendar on
+ *  the others. */
+export type WidgetIftarDay = { date: string; from: number; to: number; at: string; day: string; weekday: string; fast: boolean; wait?: true; url: string }
 /** The Swift side reads it as it is (Shared/PrayerPlan.swift IftarPlan.Block), the widgets and the watch both. */
 export type WidgetIftar = { title: string; next: string; days: WidgetIftarDay[] }
 
@@ -41,13 +45,40 @@ type BuiltDay = { date: string; weekday: string; gregorianShort: string; times: 
 /** At most this many days ahead: a whole Ramadan and what follows it. */
 export const IFTAR_DAYS = 45
 
+type Ymd = { y: number; m: number; d: number }
+const plus = (day: Ymd, k: number): Ymd => {
+  const t = new Date(Date.UTC(day.y, day.m - 1, day.d + k))
+  return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
+}
+/** The day's midnight in Riyadh, where the announcement is made: by then the evening that decides the day has passed. */
+const midnight = (day: Ymd) => Date.UTC(day.y, day.m - 1, day.d) - 3 * 3_600_000
+/** An Eid or a day of Tashreeq. */
+const forbidden = (h: { day: number; month: number } | null) => !!h && ((h.month === 10 && h.day === 1) || (h.month === 12 && h.day >= 10 && h.day <= 13))
+
+/**
+ * A day whose fast the moon still decides, the server's calendar last read at `readAt`:
+ *   - the day after the 29th of Ramadan is its thirtieth or the Eid, whichever the calendar says: a read on that day itself;
+ *   - a day that is an Eid or of Tashreeq if its month began a day or two earlier or later (two: two months not read): a
+ *     read since that month began.
+ */
+export function waits(day: Ymd, offset: number, readAt: number | null): boolean {
+  const read = readAt ?? -Infinity
+  const before = hijriOfDay(plus(day, -1), offset)
+  if (before?.month === 9 && before.day === 29) return read < midnight(day)
+  const h = hijriOfDay(day, offset)
+  if (!h || ![-2, -1, 1, 2].some((k) => forbidden(hijriOfDay(day, offset + k)))) return false
+  return read < midnight(plus(day, 1 - h.day))
+}
+
 export function widgetIftar(
   days: readonly BuiltDay[],
   offset: number,
   prefs: Pick<SuhoorPrefs, 'on' | 'monThu' | 'white'> & Partial<Pick<SuhoorPrefs, 'days'>>,
   lang: Lang,
-  occasions?: OccasionConfig,
+  /** The server's calendar as last read (store.ts lastServerHijri): its switches, and when it was read, null when never. */
+  server: { occasions?: OccasionConfig; at: number | null },
 ): WidgetIftar {
+  const { occasions } = server
   const w = IFTAR_WIDGET[lang] ?? IFTAR_WIDGET.en
   const out: WidgetIftarDay[] = []
   for (const d of days.slice(0, IFTAR_DAYS)) {
@@ -55,12 +86,16 @@ export function widgetIftar(
     const day = { y, m, d: dd }
     // Ramadan's days whatever the suhoor alarm's switch; the optional ones only when the person turned them on.
     const fast = suhoorReason(day, offset, { ...prefs, on: true, monThu: prefs.on && prefs.monThu, white: prefs.on && prefs.white }, occasions) !== null
-    if (!fast && fastDayYmd(day, offset)?.kind !== 'recommended') continue
+    const moon = waits(day, offset, server.at)
+    // One that waits stays in the list, to say nothing of a fast on it, where a fast is expected: the day after the 29th of
+    // Ramadan (even where the calendar has the Eid) and a day the person turned on. A day only named is left out.
+    const wait = moon && (fast || occasionOnDay('ramadan', plus(day, -1), offset, occasions))
+    if (!wait && (moon || (!fast && fastDayYmd(day, offset)?.kind !== 'recommended'))) continue
     const fajr = d.times.find((t) => t.key === 'fajr')
     const maghrib = d.times.find((t) => t.key === 'maghrib')
     // no Fajr or no Maghrib that day (the high latitudes): no count, and nothing invented in its place
     if (!fajr || !maghrib || maghrib.at <= fajr.at) continue
-    out.push({ date: d.date, from: fajr.at, to: maghrib.at, at: fill(w.at, { time: maghrib.text }), day: d.gregorianShort, weekday: d.weekday, fast, url: occasionOnDay('ramadan', day, offset, occasions) ? 'imuslim://today/ramadan' : 'imuslim://today/calendar' })
+    out.push({ date: d.date, from: fajr.at, to: maghrib.at, at: fill(w.at, { time: maghrib.text }), day: d.gregorianShort, weekday: d.weekday, fast: fast && !wait, ...(wait ? { wait: true as const } : {}), url: occasionOnDay('ramadan', day, offset, occasions) ? 'imuslim://today/ramadan' : 'imuslim://today/calendar' })
   }
   return { title: (RAMADAN[lang] ?? RAMADAN.en).leftIftar, next: w.next, days: out }
 }

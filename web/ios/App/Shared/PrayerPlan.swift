@@ -13,6 +13,7 @@ enum IftarPlan {
         var day: String             // «الاثنين ٨ فبراير»
         var weekday: String         // «الاثنين», in the small circles
         var fast: Bool              // the count runs on it; else it is only named as the next one
+        var wait: Bool? = nil       // the moon decides it and its announcement was not read yet: neither
         var url: String             // the Ramadan page, or the fasting calendar
     }
     struct Block: Codable {
@@ -23,23 +24,25 @@ enum IftarPlan {
     enum State: Equatable {
         case counting(Day)
         case next(Day)
-        case none                   // nothing in the days the app wrote: they are behind us
+        case none                   // nothing in the days the app wrote (they are behind us), or a day that waits: open the app
     }
 
     static func state(_ b: Block?, now: Double) -> State {
         guard let b = b else { return .none }
         if let d = b.days.first(where: { $0.fast && $0.from <= now && now < $0.to }) { return .counting(d) }
-        if let d = b.days.first(where: { $0.from > now }) { return .next(d) }
+        // the thirtieth day of Ramadan or the Eid, as the sighting says: from the evening before to its Maghrib neither a
+        // fast nor the one after it is named (web/src/native/widget-iftar.ts waits)
+        if let d = b.days.first(where: { ($0.wait == true ? $0.to : $0.from) > now }) { return d.wait == true ? .none : .next(d) }
         return .none
     }
 
     /// When what is shown changes after `now`: the Fajr of each day (the next one moves on, or the count starts) and the
-    /// Maghrib of a counted one, in order, at most `max`.
+    /// Maghrib of a counted one or of one that waits, in order, at most `max`.
     static func moments(_ b: Block?, now: Double, max: Int = 6) -> [Double] {
         var out = Set<Double>()
         for d in b?.days ?? [] {
             if d.from > now { out.insert(d.from) }
-            if d.fast && d.to > now { out.insert(d.to) }
+            if (d.fast || d.wait == true) && d.to > now { out.insert(d.to) }
         }
         return Array(out.sorted().prefix(max))
     }

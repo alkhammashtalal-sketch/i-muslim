@@ -318,7 +318,7 @@ export async function buildMore(
     wird: wirdOf(plan, localDay(now), plan ? duePages(now) : [], ward, lang, sura),
     khatma: khatmaOf(ward, lang, sura),
     fasting: fastingDays(days, hijriOffset, lang),
-    iftar: widgetIftar(days, hijriOffset, loadSuhoorPrefs(), lang, lastServerHijri().occasions),
+    iftar: widgetIftar(days, hijriOffset, loadSuhoorPrefs(), lang, lastServerHijri()),
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
     // add-on 0072-add264: under each dhikr outside Arabic, how to say it and its meaning (the content language's files)
