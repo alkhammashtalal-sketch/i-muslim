@@ -267,9 +267,9 @@ async function main() {
       const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1, isMobile: true, hasTouch: true, locale: lang })
       for (const look of looks) {
         const page = await ctx.newPage()
-        // the mihrab as a tall phone shows it, cut at the picture's height: in a window under 700 its foot is the short
-        // screen's (home/mihrab/foot.ts)
-        if (look.startsWith('mihrab')) await page.setViewportSize({ width: W, height: 932 })
+        // the mihrab with its sky whole, cut at the picture's height: in a phone's window its foot gives points to the lines under
+        // the belt (home/mihrab/foot.ts)
+        if (look.startsWith('mihrab')) await page.setViewportSize({ width: W, height: 1400 })
         await openLook(page, BASE, look, lang, PLACE, at)
         const rec = (await page.evaluate(RECORD)) as Rec
         ;((words[look] ??= {})[dir] ??= {})[phase] = rec
