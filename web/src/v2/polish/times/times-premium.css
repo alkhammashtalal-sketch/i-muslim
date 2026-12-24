@@ -733,7 +733,18 @@
   background: var(--tp-card);
   box-shadow: var(--tp-frame);
 }
+/* the card stays paper by night, so everything written on it is the day's ink: the app's own tokens with the page's (the
+ * count and the fast's length are the shared Ramadan page's, ramadan.css and today.css, and read cream on cream, 1.1:1) */
 .pe[data-light='night'] .tp-rhero {
+  --text: #1d1914;
+  --muted: #5f574b;
+  --gold-dark: #795d24;
+  --link: #1e3a6b;
+  --primary: #1e3a6b;
+  --on-primary: #fbf0d2;
+  --border: rgba(60, 45, 20, 0.2);
+  --card: #fbf5e6;
+  --tint-blue: #dbe7f7;
   --tp-ink: #1d1914;
   --tp-muted: #5f574b;
   --tp-lapis: #1e3a6b;

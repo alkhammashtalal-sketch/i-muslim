@@ -258,7 +258,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
               {state.phase === 'ramadan' && (
                 <>
                   <p className="rmh-year">{fill(R.yearTitle, { y: num(state.ramadan.year, lang) })}</p>
-                  {(v.countdown || !v.hasPlace) && (
+                  {v.countdown && (
                     <p className="rmh-day" data-testid="ramadan-day">
                       {fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })}
                     </p>
