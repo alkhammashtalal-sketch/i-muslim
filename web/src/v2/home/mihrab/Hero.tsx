@@ -34,11 +34,13 @@ const SPARKLES: [number, number, number][] = [
   [26, 212, 2.6], [48, 224, 2], [62, 206, 2.2], [34, 246, 1.6], [56, 252, 1.5],
 ]
 
-/** gen3.geo_pattern's tile, as children of a <pattern> 26 wide. */
-export function Lattice({ id, line, fill, sw, s = 26 }: { id: string; line: string; fill: string; sw: number; s?: number }) {
+/** gen3.geo_pattern's tile, as children of a <pattern> 26 wide. `dy`: how far down it begins, so a band cuts it between its rows of
+ *  stars (two whole rows; cut through them, what is between the stars was left to be read, a row of crosses: the art critic's survey,
+ *  24 December). */
+export function Lattice({ id, line, fill, sw, s = 26, dy = 0 }: { id: string; line: string; fill: string; sw: number; s?: number; dy?: number }) {
   const shapes: LatticeShape[] = useMemo(() => lattice(s), [s])
   return (
-    <pattern id={id} patternUnits="userSpaceOnUse" width={s} height={s}>
+    <pattern id={id} patternUnits="userSpaceOnUse" width={s} height={s} patternTransform={dy ? `translate(0 ${dy})` : undefined}>
       {shapes.map((x, i) =>
         x.kind === 'star' ? (
           <polygon key={i} points={x.points} fill={fill} stroke={line} strokeWidth={sw} />

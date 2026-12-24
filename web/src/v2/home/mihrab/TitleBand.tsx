@@ -106,7 +106,7 @@ export function TitleBand({ title, id, testId, tight = 0 }: { title: string; id?
       <svg className="mh-band-svg" width={W} height={hh + 4} viewBox={`0 -2 ${W} ${hh + 4}`} aria-hidden="true">
         <defs>
           <LapisPattern id={`${uid}l`} w={W} h={hh} />
-          <Lattice id={`${uid}g`} line={G2} fill="rgba(226,194,124,.10)" sw={0.7} s={22} />
+          <Lattice id={`${uid}g`} line={G2} fill="rgba(226,194,124,.10)" sw={0.7} s={22} dy={hh / 2 - 11} />
         </defs>
         <rect x="28" y="0" width={W - 56} height={hh} fill={`url(#${uid}l)`} />
         <rect x="28" y="0" width={W - 56} height={hh} fill={`url(#${uid}g)`} opacity=".85" />
