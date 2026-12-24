@@ -3837,7 +3837,8 @@
   "alarmTitle": "Suhur",
   "alarmSub": "Adhan do Fajr às {time}",
   "notifBody": "O adhan do Fajr é às {time}, daqui a {d}.",
-  "snooze": "Adiar"
+  "snooze": "Adiar",
+  "doubt": "Se o Eid foi anunciado, não jejue hoje. Caso contrário, complete os trinta dias."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Pronto desde a primeira abertura",

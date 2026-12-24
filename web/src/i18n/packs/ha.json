@@ -3720,7 +3720,8 @@
   "alarmTitle": "Sahur",
   "alarmSub": "Kiran sallar Asuba {time}",
   "notifBody": "Kiran sallar Asuba da {time}, bayan {d}.",
-  "snooze": "Jinkirta"
+  "snooze": "Jinkirta",
+  "doubt": "Idan an sanar da Idi, kada ku yi azumi yau. Idan ba a sanar ba, ku cika talatin."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "A shirye tun daga buɗewar farko",

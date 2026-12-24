@@ -3703,7 +3703,8 @@
   "alarmTitle": "Suxuur",
   "alarmSub": "Aadaanka Subax {time}",
   "notifBody": "Aadaanka Subax waa {time}, {d} kadib.",
-  "snooze": "Dib u dhig"
+  "snooze": "Dib u dhig",
+  "doubt": "Haddii Ciid lagu dhawaaqay, maanta lama soomo; haddii kale soddon buuxiya."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Diyaar laga bilaabo furitaanka koowaad",

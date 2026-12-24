@@ -283,4 +283,15 @@
 .dc-occ-when {
   white-space: nowrap;
 }
+/* On «١ شوال» and «١٠ ذو الحجة» by the calendar, in the occasion's place: that the announcement decides, small and quiet. */
+.dc-occ-note {
+  align-self: center;
+  max-width: 400px;
+  margin: -6px 0 0;
+  padding: 0 14px;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-align: center;
+}
 

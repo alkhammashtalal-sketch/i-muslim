@@ -13,12 +13,17 @@
 //   - Arafah, the Adha and Tashreeq follow the server's offset of the month, for the court announces Dhul-Hijjah days
 //     before them (the coordinator, 24 December); the offset is that word only when the file was read since the month
 //     began (`told`). Where it was not, Arafah is not reminded of and the fourteenth is left with Tashreeq.
+//     Words read on the day itself or the day before it alone: further off, «يوم عرفة» stands in the calendar as before.
 //   - Where the server's announcements are the person's (the Kingdom's zone), the days are kept clear by its calendar as
-//     well as by the person's own «±», which may be a day off it.
+//     well as by the person's own «±», which may be a day off it. Elsewhere its word of Dhul-Hijjah is not theirs: where the
+//     month began a day after the Kingdom's, the calendar's fourteenth is still a day of Tashreeq, so it is left with them.
+//   - «عيد الفطر اليوم» in the home's line and the widgets goes by the civil day, midnight to midnight, as the date beside it
+//     does; the ornaments and the greeting go from the day's Fajr to its Maghrib (engine.ts eidNow).
 // Pure: no clock, no storage. Nothing passed is nothing announced, so a place that forgets to ask says nothing.
 import { hijriParts, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
 import { announcedHijri, daysApart, eidDays, NO_EID_DAYS, type EidDays, type HijriDay, type OccasionConfig } from './engine'
+import { shiftsOf } from '../../../shared/hijri-months'
 
 /** What is known of the Eids for this person now. */
 export type Eids = EidDays & {
@@ -27,16 +32,21 @@ export type Eids = EidDays & {
   /** The server's own Hijri offset, where its announcements are the person's (0 where its word is in the calendar itself,
    *  daily/hijri.ts); absent elsewhere. */
   readonly kingdom?: number
+  /** The months the server's file names (shared/hijri-months.ts monthNumber): Shawwal among them once the court has completed
+   *  Ramadan to thirty, so that day is its word and not the calendar's (native/suhoor.ts). */
+  readonly named?: readonly number[]
 }
 export const NO_EIDS: Eids = NO_EID_DAYS
 
 /** The zones the server announces for: the Kingdom's, and any the file names for an Eid. */
 const announcing = (cfg: OccasionConfig) => new Set(['Asia/Riyadh', ...(cfg.eidFitr?.zones ?? []), ...(cfg.eidAdha?.zones ?? [])])
 /** From the server's file as last read, for a person known by these zones (the saved place's, the phone's own). */
-export function eidsOf(server: { offset: number; occasions: OccasionConfig; at?: number | null }, zones: readonly (string | null | undefined)[]): Eids {
+export function eidsOf(server: { offset: number; occasions: OccasionConfig; at?: number | null; months?: Record<string, number> | null; of?: number | null }, zones: readonly (string | null | undefined)[]): Eids {
   const own = zones.filter((z): z is string => !!z)
   const here = announcing(server.occasions)
-  return { ...eidDays(server.occasions, own), at: server.at ?? null, ...(own.some((z) => here.has(z)) ? { kingdom: totalOffset(0, server.offset) } : {}) }
+  // (a file of before `months`: its one number's month, v2/daily/store.ts)
+  const named = server.months ? [...shiftsOf(server.months).keys()] : typeof server.of === 'number' ? [server.of] : []
+  return { ...eidDays(server.occasions, own), at: server.at ?? null, ...(own.some((z) => here.has(z)) ? { kingdom: totalOffset(0, server.offset) } : {}), ...(named.length ? { named } : {}) }
 }
 
 export type EidName = 'eid_fitr' | 'eid_adha'
@@ -52,7 +62,8 @@ export type DayWord = {
   announced: boolean
   /** No voluntary fast on it: the Eids, Tashreeq, and while nothing is announced the days either may fall on. */
   noFast: boolean
-  /** By the calendar the day of Arafah, which the server's file has not been read late enough to vouch for. */
+  /** By the calendar the day of Arafah, which the server's file has not been read late enough to vouch for (it may be the Adha
+   *  itself), in words read on it or the day before: named, and that the announcement decides, with no call to its fast. */
   unsure: boolean
 }
 
@@ -83,8 +94,9 @@ export function dayWordOf(day: Ymd, h: HijriDay | null, eids: Eids = NO_EIDS, re
     eid: said ? key : null,
     hidden: !!key && !said,
     announced,
-    noFast: announced ? settled(at) : mayBe(at, told) || (!!theirs && mayBe(theirs, told)),
-    unsure: !announced && !told && at.month === 12 && at.day === 9,
+    // (the server's word of the month is that of its own zones: `kingdom`)
+    noFast: announced ? settled(at) : mayBe(at, told && (eids.at === undefined || eids.kingdom !== undefined)) || (!!theirs && mayBe(theirs, told)),
+    unsure: !announced && !told && at.month === 12 && at.day === 9 && Math.abs(daysApart(read, day)) <= 1,
   }
 }
 /** The same by the offset (the person's and the server's, hijri.ts totalOffset). */

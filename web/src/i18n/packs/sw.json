@@ -3710,7 +3710,8 @@
   "alarmTitle": "Daku",
   "alarmSub": "Adhana ya Alfajiri saa {time}",
   "notifBody": "Adhana ya Alfajiri ni saa {time}, baada ya {d}.",
-  "snooze": "Ahirisha"
+  "snooze": "Ahirisha",
+  "doubt": "Ikiwa Idi imetangazwa, usifunge leo. Kama sivyo, kamilisha siku thelathini."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Tayari tangu kufunguliwa mara ya kwanza",

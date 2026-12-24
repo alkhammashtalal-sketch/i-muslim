@@ -50,6 +50,9 @@ export type Span = { key: string; hYear: number; start: Date; end: Date }
  *  first day). Ordered by date. */
 export function occasionSpans(keys: string[], today: Date, offset: number, years = 3, eids: Eids = NO_EIDS): Span[] {
   const want = new Set(keys)
+  // (when the server's file was read vouches for a day at hand, not for the years ahead: Arafah's entry, with the line that the
+  // announcement decides in its notes, stands as before)
+  const known = { ...eids, at: undefined }
   const t0 = noon(today)
   const out: Span[] = []
   const open = new Map<string, Span>()
@@ -59,7 +62,7 @@ export function occasionSpans(keys: string[], today: Date, offset: number, years
     const date = noon(new Date(t0.getTime() + i * DAY))
     const h = hijriParts(date, offset)
     if (!h) return []
-    const on = new Set(eventsOfDate(date, offset, eids, date).map((e) => e.key))
+    const on = new Set(eventsOfDate(date, offset, known, date).map((e) => e.key))
     for (const key of want) {
       const run = open.get(key)
       if (on.has(key)) {

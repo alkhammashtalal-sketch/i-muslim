@@ -3621,7 +3621,8 @@
   "alarmTitle": "封斋饭",
   "alarmSub": "晨礼宣礼 {time}",
   "notifBody": "晨礼宣礼在 {time}，还有 {d}。",
-  "snooze": "稍后提醒"
+  "snooze": "稍后提醒",
+  "doubt": "若已宣布开斋节，今天请勿封斋；否则请封满三十天。"
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "首次打开即可使用",

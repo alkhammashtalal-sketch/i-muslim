@@ -3732,7 +3732,8 @@
   "alarmTitle": "Saari",
   "alarmSub": "Adhan Fajr ni {time}",
   "notifBody": "Adhan Fajr wa ni {time}, ni {d}.",
-  "snooze": "Sun siwaju"
+  "snooze": "Sun siwaju",
+  "doubt": "Bi a ba ti kede Ọdun, ẹ ma gba awẹ loni. Bi bẹẹ kọ, ẹ pari ọgbọn ọjọ."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Ó ti ṣetán láti ìgbà àkọ́kọ́ tí o ṣí i",

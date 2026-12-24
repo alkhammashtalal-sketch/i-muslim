@@ -3657,7 +3657,8 @@
   "alarmTitle": "پارشێو",
   "alarmSub": "بانگی بەیانی {time}",
   "notifBody": "بانگی بەیانی کاتژمێر {time}ە، دوای {d}.",
-  "snooze": "دواخستن"
+  "snooze": "دواخستن",
+  "doubt": "ئەگەر جەژن ڕاگەیەندراوە، ئەمڕۆ ڕۆژوو مەگرن؛ ئەگەرنا سی ڕۆژەکە تەواو بکەن."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "لە یەکەم کردنەوەوە ئامادەیە",

@@ -3828,7 +3828,8 @@
   "alarmTitle": "Suhur",
   "alarmSub": "Adhan del Fajr alle {time}",
   "notifBody": "L’adhan del Fajr è alle {time}, tra {d}.",
-  "snooze": "Posticipa"
+  "snooze": "Posticipa",
+  "doubt": "Se l’Eid è annunciato, oggi non si digiuna; altrimenti si completano i trenta."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Pronto dalla prima apertura",

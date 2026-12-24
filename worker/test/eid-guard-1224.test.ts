@@ -6,6 +6,9 @@
 // the phone's own calendar, the identity of the occasions engine. It fails when any of them
 //   - calls a day an Eid (or «tomorrow» an Eid) that the server has not announced; or
 //   - calls to a fast on the day of an Eid announced or a day of Tashreeq after it.
+// Then with a phone cut off since before the month, and with one in Karachi where the Kingdom's announcement is not the
+// person's (the recheck of 24 December): no call to a fast on a day either may fall on, but Ramadan's own suhoor on its
+// thirtieth, and never after it.
 // A new place that speaks of an Eid must be added here; the last tests keep the ways round the rule shut.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -18,6 +21,7 @@ vi.stubEnv('VITE_POLISH_CALENDAR', 'on')
 const ROOT = path.resolve(__dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض' }
+const KARACHI = { lat: 24.8607, lng: 67.0011, timeZone: 'Asia/Karachi', name: 'كراتشي' }
 
 type M = {
   engine: typeof import('../../web/src/occasions/engine')
@@ -32,13 +36,14 @@ type M = {
   plan: typeof import('../../web/src/native/calendar-plan')
   rem: typeof import('../../web/src/native/reminders')
   suhoor: typeof import('../../web/src/native/suhoor')
+  widget: typeof import('../../web/src/native/widget-data')
   prayer: typeof import('../../web/src/daily/prayer')
   names: { ar: Record<string, string>; en: Record<string, string> }
 }
 let m: M
 beforeAll(async () => {
   const at = <T,>(p: Promise<T>) => p
-  const [engine, rule, home, cal, fast, line, prem, dev, bells, plan, rem, suhoor, prayer] = await Promise.all([
+  const [engine, rule, home, cal, fast, line, prem, dev, bells, plan, rem, suhoor, widget, prayer] = await Promise.all([
     at(import('../../web/src/occasions/engine')),
     at(import('../../web/src/occasions/eid-rule')),
     at(import('../../web/src/v2/home/occasions')),
@@ -51,10 +56,11 @@ beforeAll(async () => {
     at(import('../../web/src/native/calendar-plan')),
     at(import('../../web/src/native/reminders')),
     at(import('../../web/src/native/suhoor')),
+    at(import('../../web/src/native/widget-data')),
     at(import('../../web/src/daily/prayer')),
   ])
   const { TODAY } = await import('../../web/src/v2/daily/strings-today')
-  m = { engine, rule, home, cal, fast, line, prem, dev, bells, plan, rem, suhoor, prayer, names: { ar: TODAY.ar.events as Record<string, string>, en: TODAY.en.events as Record<string, string> } }
+  m = { engine, rule, home, cal, fast, line, prem, dev, bells, plan, rem, suhoor, widget, prayer, names: { ar: TODAY.ar.events as Record<string, string>, en: TODAY.en.events as Record<string, string> } }
 }, 120_000)
 
 const addDays = (d: Ymd, k: number): Ymd => {
@@ -85,7 +91,7 @@ type Eids = import('../../web/src/occasions/eid-rule').Eids
 type Said = { what: string; read: Ymd; eid?: Ymd; fast?: Ymd; text?: string }
 
 /** Everything of one day `today`: what is read on it, and what is planned from it. */
-function everything(today: Ymd, offset: number, eids: Eids): Said[] {
+function everything(today: Ymd, offset: number, eids: Eids, place = RIYADH): Said[] {
   const out: Said[] = []
   const now = local(today)
   const spots = (d: Ymd) => ({ read: today, about: d })
@@ -114,17 +120,17 @@ function everything(today: Ymd, offset: number, eids: Eids): Said[] {
   // the widgets: sixty days written today, each read on its own day; and their list of fasting days, read on any day to its own
   for (let k = 0; k < 8; k++) {
     const d = addDays(today, k)
-    eidOccasion(m.home.cardHijri('ar', local(d), offset, eids).occasion, 'widget', d)
+    if (m.widget.occasionOf('ar', local(d), offset, eids).occasion) eidOccasion(m.home.cardHijri('ar', local(d), offset, eids).occasion, 'widget', d)
     const f = m.fast.fastDayYmd(d, offset, eids)
     if (f?.reasons.some((r) => r === 'eid_fitr' || r === 'eid_adha')) out.push({ what: 'widget list', read: d, eid: d })
     if (f?.kind === 'recommended') out.push({ what: 'widget list «يُستحب»', read: d, fast: d })
   }
   // every notification planned today
   const extra = { ...m.rem.EXTRA_DEFAULTS, fastBid: true, fastMonThu: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true }
-  const input = { place: RIYADH, bells: [], ward: false, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', now: local(today), hijriOffset: offset, eids, extra, occasions: { on: true, off: [] }, days: 8 }
+  const input = { place, bells: [], ward: false, method: 'UmmAlQura' as const, asr: 'shafi' as const, lang: 'ar', now: local(today), hijriOffset: offset, eids, extra, occasions: { on: true, off: [] }, days: 8 }
   const intended = Array.from({ length: 9 }, (_, k) => iso(addDays(today, k)))
   for (const a of [...m.bells.planAlerts(input as never), ...m.plan.calendarAlerts(input as never, { intended })]) {
-    const evening = m.prayer.ymdIn(new Date(a.at), 'Asia/Riyadh')
+    const evening = m.prayer.ymdIn(new Date(a.at), place.timeZone)
     const next = addDays(evening, 1)
     const text = `${a.title}\n${a.body}`
     const first = a.body.split('\n')[0]
@@ -135,7 +141,7 @@ function everything(today: Ymd, offset: number, eids: Eids): Said[] {
   }
   // the suhoor's alarms, every kind on
   const prefs = { ...m.suhoor.SUHOOR_DEFAULTS, on: true, monThu: true, white: true, days: intended }
-  for (const s of m.suhoor.suhoorSlots({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', offset, prefs, now: local(today), days: 8, eids })) {
+  for (const s of m.suhoor.suhoorSlots({ place, method: 'UmmAlQura', asr: 'shafi', offset, prefs, now: local(today), days: 8, eids })) {
     const [y, mo, d] = s.day.split('-').map(Number)
     out.push({ what: `suhoor ${s.reason}`, read: today, fast: { y, m: mo, d } })
   }
@@ -176,6 +182,45 @@ async function check(year: number, moved: number | null, offsets: number[]) {
   return heard
 }
 
+/** Nothing announced to the person: by a phone cut off since before each month, or by one in Karachi, connected, the Eids
+ *  announced for the Kingdom alone. The days either Eid and Tashreeq may be are kept clear of every call to a voluntary fast (the
+ *  calendar's marks two days off or more stand as they were), and Ramadan's suhoor goes to its thirtieth day and not past it. */
+async function doubted(year: number, who: 'cut off' | 'elsewhere', offsets: number[]) {
+  const { fitr, adha, days } = walk(year)
+  const long = hijri(addDays(fitr, -1)).day === 30
+  const may = (day: Ymd) => {
+    const [a, b] = [m.engine.daysApart(fitr, day), m.engine.daysApart(adha, day)]
+    // (elsewhere the file read this month vouches for the Kingdom's Arafah, and the month there may begin a day later)
+    return (a >= (long ? -1 : 0) && a <= 1) || (b >= (who === 'cut off' ? -1 : 0) && b <= 4)
+  }
+  const thirtieth = addDays(fitr, long ? -1 : 0)
+  let heard = 0
+  for (const offset of offsets)
+    for (const today of days) {
+      await breathe()
+      const near = Math.abs(m.engine.daysApart(today, fitr)) < 40 ? fitr : adha
+      const eids =
+        who === 'cut off'
+          ? m.rule.eidsOf({ offset: 0, occasions: {}, at: local(addDays(near, -40)).getTime() }, ['Asia/Riyadh', 'Asia/Riyadh'])
+          : m.rule.eidsOf({ offset: 0, occasions: { eidFitr: { on: true, date: iso(fitr) }, eidAdha: { on: true, date: iso(adha) } }, at: local(today).getTime() }, ['Asia/Karachi', 'Asia/Karachi'])
+      for (const s of everything(today, offset, eids, who === 'elsewhere' ? KARACHI : RIYADH)) {
+        heard++
+        const at = `${year} ${who} offset ${offset}, ${iso(today)}: ${s.what} ${s.text ?? ''}`
+        if (s.eid) expect.unreachable(`an Eid not announced on ${iso(s.eid)}: ${at}`)
+        if (!s.fast) continue
+        // Arafah's name, with the line that the announcement decides under it, is no call (home/occasions.ts SIGHTED)
+        if (/^(home|calendar «القادم»): arafah/.test(s.what)) continue
+        if (s.what === 'suhoor ramadan') {
+          if (who === 'cut off') expect(m.engine.daysApart(s.fast, thirtieth), `Ramadan's suhoor on ${iso(s.fast)}: ${at}`).toBeGreaterThanOrEqual(0)
+          continue
+        }
+        const far = s.what.startsWith('calendar') && Math.abs(m.engine.daysApart(today, s.fast)) > 1
+        if (may(s.fast) && !(far && m.engine.daysApart(adha, s.fast) === -1)) expect.unreachable(`a fast on ${iso(s.fast)}: ${at}`)
+      }
+    }
+  return heard
+}
+
 const LONG = 240_000
 describe('nothing says «عيد» but the server, nothing calls to a fast on an Eid or in Tashreeq', () => {
   for (const year of YEARS) {
@@ -187,6 +232,13 @@ describe('nothing says «عيد» but the server, nothing calls to a fast on an 
   it('the person’s own «±», from −2 to +2, moves no Eid: 1448, announced and not', async () => {
     for (const moved of [null, 0, 1, -1]) expect(await check(1448, moved, [-2, -1, 1, 2]), `moved ${moved}`).toBeGreaterThan(300)
   }, LONG)
+})
+
+describe('no word of the month, or a word that is not theirs: no call to a fast on a day either Eid may fall on', () => {
+  for (const year of [1448, 1449, 1451]) {
+    it(`${year}: a phone cut off since before each month`, async () => expect(await doubted(year, 'cut off', year === 1448 ? [0, -1, 1] : [0])).toBeGreaterThan(300), LONG)
+    it(`${year}: Karachi, connected, the Kingdom's Eids announced`, async () => expect(await doubted(year, 'elsewhere', [0])).toBeGreaterThan(300), LONG)
+  }
 })
 
 describe('the engine: an Eid announced ends Ramadan and Arafah on its day, whatever the offsets', () => {

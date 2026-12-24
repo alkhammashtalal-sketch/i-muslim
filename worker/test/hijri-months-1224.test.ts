@@ -72,8 +72,9 @@ describe('the server: `offset`, the one number older versions and the native ala
     const g = file({ '1448-09': 0 }, { eidFitr: { on: true, date: '2027-03-09' } })
     expect([sent(g, '2027-03-08T19:00:00+03:00'), sent(g, '2027-03-15T12:00:00+03:00')]).toEqual([0, 0])
     const h = file({}, { eidFitr: { on: true, date: '2027-03-10' } })
-    // completed to thirty: the native alarm's suhoor of the thirtieth is the day under −1
-    expect([sent(h, '2027-03-08T19:00:00+03:00'), sent(h, '2027-03-09T19:00:00+03:00'), sent(h, '2027-03-20T12:00:00+03:00'), sent(h, '2027-04-20T12:00:00+03:00')]).toEqual([0, -1, -1, 0])
+    // completed to thirty: from 19:00 of the evening it is said on, a day before the Eid itself may be (eid-doubt-1224.test.ts),
+    // so the native alarm's suhoor of the thirtieth is the day under −1 that very night
+    expect(['2027-03-08T18:59', '2027-03-08T19:00', '2027-03-09T03:00', '2027-03-09T19:00', '2027-03-20T12:00', '2027-04-20T12:00'].map((t) => sent(h, `${t}:00+03:00`))).toEqual([0, -1, -1, -1, -1, 0])
   })
   it('the deployed file is sent as it is; a file with no `months` keeps the number typed', () => {
     const raw = fs.readFileSync(path.join(ROOT, 'web/public/config/hijri.json'), 'utf8')

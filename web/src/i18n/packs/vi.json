@@ -3757,7 +3757,8 @@
   "alarmTitle": "Bữa suhoor",
   "alarmSub": "Adhan Fajr lúc {time}",
   "notifBody": "Adhan Fajr lúc {time}, còn {d}.",
-  "snooze": "Báo lại"
+  "snooze": "Báo lại",
+  "doubt": "Nếu đã công bố Eid, hôm nay xin đừng nhịn chay; nếu chưa, xin đủ ba mươi ngày."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Sẵn sàng ngay từ lần mở đầu tiên",

@@ -3634,7 +3634,8 @@
   "alarmTitle": "スフール",
   "alarmSub": "ファジュルのアザーン {time}",
   "notifBody": "ファジュルのアザーンは{time}、あと{d}です。",
-  "snooze": "スヌーズ"
+  "snooze": "スヌーズ",
+  "doubt": "イードが発表済みなら本日は斎戒せず、未発表なら三十日を満たしてください。"
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "はじめて開いたときから準備完了",

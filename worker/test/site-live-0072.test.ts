@@ -6,7 +6,8 @@ import zlib from 'node:zlib'
 import { describe, expect, it } from 'vitest'
 import { numberLocale } from '../../web/src/i18n'
 import { numberLocale as stubLocale } from '../../site/live/stubs/i18n'
-import { placeOfZone, skyAt } from '../../site/live/date-card'
+import { COURT, placeOfZone, skyAt } from '../../site/live/date-card'
+import { TODAY } from '../../web/src/v2/daily/strings-today'
 import zones from '../../site/live/zones.json'
 import { READING, riyadhDate } from '../../site/live/name-card'
 import { riyadhDate as appRiyadhDate } from '../../web/src/v2/daily/names/name-day-api'
@@ -38,7 +39,7 @@ describe('the live date card on the site', () => {
     const app = rules(read('web/src/v2/home/home.css'))
     const site = read('site/live/date-card.css')
     const copied = rules(site.slice(site.indexOf('/* ── From web/src/v2/home/home.css ── */')))
-    expect([...copied.keys()].sort()).toEqual(['.dc-day', '.dc-disc', '.dc-month', '.dc-occ-when', '.dc-occasion', '.dc-occasion > svg', '.dc-year', '.dd-corner', '.dd-end', '.dd-probe', '.dd-start', '.dd-under', '.day-date'].sort())
+    expect([...copied.keys()].sort()).toEqual(['.dc-day', '.dc-disc', '.dc-month', '.dc-occ-note', '.dc-occ-when', '.dc-occasion', '.dc-occasion > svg', '.dc-year', '.dd-corner', '.dd-end', '.dd-probe', '.dd-start', '.dd-under', '.day-date'].sort())
     for (const [sel, decls] of copied) {
       // The app gives the date card's paper and shadow to `.day-date, .dc-card` together; the site has no ayah card.
       const want = sel === '.day-date' ? [...(app.get('.day-date, .dc-card') ?? []), ...(app.get('.day-date') ?? [])] : app.get(sel)
@@ -113,6 +114,13 @@ describe('the live date card on the site', () => {
     expect(s.next).toBeGreaterThan(Date.parse('2026-11-02T16:00:00+03:00'))
     expect(s.next).toBeLessThan(Date.parse('2026-11-02T18:00:00+03:00'))
     expect(s.light).toMatchObject({ k: 1, q: 0 })
+  })
+
+  it('that the announcement decides: the app’s own two lines, shown where the date is an Eid’s by the calendar alone', () => {
+    for (const lang of ['ar', 'en'] as const) expect(COURT[lang]).toEqual({ courtLine: TODAY[lang].courtLine, countryLine: TODAY[lang].countryLine })
+    const src = read('site/live/date-card.ts')
+    expect(src).toMatch(/note\.hidden = !unsaid/)
+    expect(src).toMatch(/unsaid \? null : occasion/)
   })
 
   it('the name card’s own lines are the app’s strings, and its day is the app’s Riyadh day', () => {
