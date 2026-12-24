@@ -40,7 +40,7 @@ async function open(page: Page, path: string, lang: L, at: string, fontSize: 'md
     },
     [TAIF, lang, fontSize] as const,
   )
-  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await pastWelcome(page)
   await page.goto(path)
   await page.evaluate(() => document.fonts.ready)

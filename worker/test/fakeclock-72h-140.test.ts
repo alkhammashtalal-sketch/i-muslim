@@ -52,6 +52,8 @@ const phone = vi.hoisted(() => {
     /** The page cannot reach the server (its fetch fails; the native sides' own reads still do). */
     pageOffline: false,
     hijriReads: 0,
+    /** The words of every notification the page asked for, by its id and its time (the year's scenarios read them). */
+    words: new Map<string, string>(),
     ua: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X)',
     /** Every call of the one budget (goal-budget.ts budgetPlan), for invariant 8's counterfactuals. */
     budget: [] as { now: number; base: any[]; goals: any[]; out: any }[],
@@ -384,6 +386,7 @@ class AndroidModel {
             const at = new Date(n.schedule.at).getTime()
             if (seen.has(n.id) || self.ln.has(n.id)) self.violations.push(`${stamp(self.now())} duplicate id ${n.id} (${n.extra?.kind})`)
             seen.add(n.id)
+            S.words.set(`${n.id}@${at}`, `${n.title}\n${n.body}`)
             if (at <= self.now() + 5000) self.violations.push(`${stamp(self.now())} scheduled at or before now + 5 s: ${n.id} ${n.extra?.kind} at ${stamp(at)}`)
             self.ln.set(n.id, { id: n.id, at, exact: !!n.isExactNotification && self.exact, armed: true, kind: String(n.extra?.kind ?? ''), sound: String(n.channelId ?? n.sound ?? 'default-channel'), addedAt: self.now() })
           }
@@ -647,6 +650,7 @@ class IosPhone {
         apply: async (o) => {
           self.inFlight++
           self.maxInFlight = Math.max(self.maxInFlight, self.inFlight)
+          for (const n of o.notifications ?? []) S.words.set(`${n.id}@${new Date(n.schedule?.at ?? n.at).getTime()}`, `${n.title}\n${n.body}`)
           self.applies.push({ t: Date.now(), notifications: JSON.parse(JSON.stringify(o.notifications ?? [])) })
           try {
             return await self.call({ op: 'apply', notifications: o.notifications ?? [] })
@@ -727,6 +731,8 @@ type Sc = {
   noBg?: [number, number][]
   setup: (w: World) => Promise<void>
   events?: { m: number; name: string; run: (w: World) => Promise<void> }[]
+  /** The premium calendar's build (VITE_POLISH_CALENDAR=on): the seasons' fasting reminders are in it alone. */
+  calendar?: boolean
   /** Run 2 (occasions-148): this scenario's own start and length (default run 1's timeline, 72 h). */
   t0?: number
   hours?: number
@@ -782,6 +788,7 @@ class World {
     S.serverOccasions = BUNDLED_OCCASIONS
     S.pageOffline = false
     S.hijriReads = 0
+    S.words.clear()
     S.budget = []
     S.live = !!this.sc.live
     S_GEO.state = 'granted'
@@ -799,10 +806,12 @@ class World {
       this.and = new AndroidModel(this.java, () => Date.now())
       S.handlers = this.and.handlers()
     }
+    vi.stubEnv('VITE_POLISH_CALENDAR', this.sc.calendar ? 'on' : '')
     vi.resetModules()
     this.page = await loadPage()
   }
   async close() {
+    vi.unstubAllEnvs()
     this.sw?.close()
     this.java?.close()
   }
@@ -1480,7 +1489,16 @@ const readingAcross = (day: string) => async (w: World) => {
   w.sc.events!.push({ m: from, name: `a reading opened before the Maghrib of ${day}`, run: (x) => x.read(true) })
   w.sc.events!.push({ m: to, name: 'the reading closed', run: (x) => x.read(false) })
 }
-function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours: number; server?: number; setup?: (w: World) => Promise<void>; events?: Sc['events']; noOpens?: Sc['noOpens'] }): Sc {
+/** The rest of the Hijri year (DELIVERY-1.4 §1.4–1.8): every fasting reminder there is turned on, the seasons' four with
+ *  the weekly and the white days', and the suhoor alarm on the Mondays, the Thursdays and the white days. What rings is
+ *  then compared with the days written here by hand (perScenario), never with the app's own rule. */
+const everyFast = async (w: World) => {
+  const p = w.page
+  p.prefs.saveExtraReminders({ ...p.prefs.loadExtraReminders(), friday: true, fastMonThu: true, fastBid: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true } as never)
+  await p.device.applySuhoor({ on: true, minutes: 45, monThu: true, white: true, sound: 'default' } as never, LANG)
+  await w.open('every fasting reminder on')
+}
+function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours: number; server?: number; calendar?: boolean; setup?: (w: World) => Promise<void>; events?: Sc['events']; noOpens?: Sc['noOpens'] }): Sc {
   return {
     id: `${id}-${os === 'ios26' ? '26' : os === 'ios18' ? '18' : 'A'}`,
     title: `${title} (${os === 'ios26' ? 'iOS 26' : os === 'ios18' ? 'iOS 18' : 'Android 14'})`,
@@ -1488,6 +1506,7 @@ function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours:
     ios26: os === 'ios26',
     t0: o.t0,
     hours: o.hours,
+    ...(o.calendar ? { calendar: true } : {}),
     setup: async (w) => {
       if (o.server !== undefined) {
         S.serverGlobal = o.server
@@ -1515,6 +1534,17 @@ const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
     events: [{ m: 30, name: 'server: ramadan off', run: (w) => w.setOccasions({ ...BUNDLED_OCCASIONS, ramadan: { on: false } }) }],
     noOpens: [[30, 48 * 60 + 1]],
   }),
+  // The rest of the year. By Umm al-Qura: Eid al-Fitr 9 Mar 2027; Arafah Sat 15 May, Eid al-Adha Sun 16 May, Tashreeq 17–19
+  // May (its Monday and its white 13th among them); Tasu'a Mon 14 Jun, Ashura Tue 15 Jun.
+  occScenario('O9', os, 'Eid al-Fitr with every fasting reminder on: none for the Eid, the six of Shawwal on its evening', { t0: riyadh(2027, 3, 7, 20), hours: 72, calendar: true, setup: everyFast }),
+  occScenario('O10', os, 'Arafah and Eid al-Adha with every fasting reminder on: Arafah’s alone', { t0: riyadh(2027, 5, 13, 20), hours: 96, calendar: true, setup: everyFast }),
+  occScenario('O11', os, 'Eid al-Adha and the days of Tashreeq, a Monday and the 13th in them: no fasting reminder, no suhoor, until the 14th', { t0: riyadh(2027, 5, 15, 20), hours: 120, calendar: true, setup: everyFast }),
+  occScenario('O12', os, 'Tasu’a and Ashura: a reminder each, by the calendar’s days', { t0: riyadh(2027, 6, 12, 20), hours: 96, calendar: true, setup: everyFast }),
+  occScenario('O13', os, 'The announcement a day early in Dhul-Hijjah: offset +1, Arafah on 14 May', { t0: riyadh(2027, 5, 12, 20), hours: 96, server: 1, calendar: true, setup: everyFast }),
+  // occasions.md §4: the days never marked (mid-Sha'ban is O1)
+  occScenario('O14', os, '27 Rajab 1448 (4–5 Jan 2027): nothing turns, nothing said', { t0: riyadh(2027, 1, 4, 20), hours: 48, calendar: true, setup: everyFast }),
+  occScenario('O15', os, 'The Hijri new year 1449 (6 Jun 2027): nothing turns, nothing said', { t0: riyadh(2027, 6, 5, 20), hours: 48, calendar: true, setup: everyFast }),
+  occScenario('O16', os, '12 Rabi’ al-Awwal 1449 (Aug 2027): nothing turns, nothing said', { t0: riyadh(2027, 8, 13, 20), hours: 48, calendar: true, setup: everyFast }),
 ]).concat(
   (['ios26', 'android'] as OsK[]).flatMap((os) => [
     occScenario('O3g', os, 'As O3, the page offline from hour 19 and an open at 04:00 on 8 Feb: the native side keeps its fresher −1', {
@@ -1895,6 +1925,36 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
         const after = sh.filter((d) => d.at > kill)
         return { name: 'after the kill switch and the next open: no suhoor, ordinary', pass: after.length === 0 && w.occLog.filter((e) => e.t > kill).every((e) => e.after.length === 0), detail: `suhoor after the kill: ${after.map((d) => stamp(d.at)).join(', ') || 'none'}; before: ${sh.filter((d) => d.at <= kill).length}` }
       },
+    }
+    // the rest of the year: the evenings a call to fast came and those of «لا يُصام», the suhoor's days, and the page ordinary throughout
+    // (the two Eids' identities are not built yet: DELIVERY-1.4 §1.9). In the days never marked only the week's own
+    // Mondays and Thursdays and the white days speak (12 Rabi' al-Awwal 1449 is the eve of the 13th).
+    const YEAR: Record<string, { calls: string[]; notFasted: string[]; suhoor: string[]; not: string[] }> = {
+      O9: { calls: ['2027-03-09', '2027-03-10'], notFasted: ['2027-03-08'], suhoor: ['2027-03-08'], not: ['2027-03-09'] },
+      O10: { calls: ['2027-05-14'], notFasted: ['2027-05-15', '2027-05-16'], suhoor: [], not: ['2027-05-16', '2027-05-17'] },
+      O11: { calls: ['2027-05-19', '2027-05-20'], notFasted: ['2027-05-16', '2027-05-18'], suhoor: ['2027-05-20'], not: ['2027-05-16', '2027-05-17', '2027-05-18', '2027-05-19'] },
+      O12: { calls: ['2027-06-13', '2027-06-14', '2027-06-16'], notFasted: [], suhoor: ['2027-06-14'], not: [] },
+      O13: { calls: ['2027-05-13'], notFasted: ['2027-05-14', '2027-05-16'], suhoor: ['2027-05-13'], not: ['2027-05-15', '2027-05-16', '2027-05-17'] },
+      O14: { calls: ['2027-01-06'], notFasted: [], suhoor: [], not: [] },
+      O15: { calls: ['2027-06-06'], notFasted: [], suhoor: ['2027-06-07'], not: [] },
+      O16: { calls: ['2027-08-14', '2027-08-15'], notFasted: [], suhoor: ['2027-08-15'], not: [] },
+    }
+    const y = YEAR[base]
+    if (y) {
+      // Two kinds of evening word (add-on 0072-add156 §2): a call to tomorrow's fast («يُستحب صيامه»), and, before an Eid
+      // or a day of Tashreeq the week's reminder would have named, the notice «غدًا عيد الفطر: لا يُصام».
+      const fasts = D.filter((d) => ['fastSeason', 'fastBid', 'fastMonThu'].includes(d.kind) && d.shown).map((d) => ({ on: ymdOf(d.at), text: S.words.get(`${d.id}@${d.due}`) ?? '' }))
+      const say = (xs: typeof fasts) => xs.map((x) => `${x.on} «${x.text.split('\n').slice(0, 2).join(' / ')}»`).join(' | ') || 'none'
+      const same = (a: string[], b: string[]) => JSON.stringify([...a].sort()) === JSON.stringify(b)
+      const notices = fasts.filter((x) => /لا يُصام/.test(x.text))
+      const calls = fasts.filter((x) => !notices.includes(x))
+      out.push({ name: 'the words of every fasting notification are known, a call saying «يُستحب»', pass: fasts.every((x) => x.text) && calls.every((x) => /يُستحب/.test(x.text)), detail: say(fasts) })
+      out.push({ name: `a call to fast on these evenings and no other: ${y.calls.join(', ') || 'none'}`, pass: same(calls.map((x) => x.on), y.calls), detail: say(calls) })
+      out.push({ name: `«لا يُصام» on these evenings and no other: ${y.notFasted.join(', ') || 'none'}`, pass: same(notices.map((x) => x.on), y.notFasted), detail: say(notices) })
+      out.push({ name: `the suhoor on these days and no other: ${y.suhoor.join(', ') || 'none'}`, pass: same(days, y.suhoor), detail: days.join(', ') || 'none' })
+      const tomorrow = (e: string) => new Date(Date.parse(`${e}T12:00:00Z`) + 24 * HOUR).toISOString().slice(0, 10)
+      if (y.not.length) out.push({ name: `no call to fast and no suhoor for ${y.not.join(', ')}`, pass: !y.not.some((n) => days.includes(n) || calls.some((x) => tomorrow(x.on) === n)), detail: say(calls) })
+      out.push({ name: 'nothing but Ramadan turns the app', pass: w.occLog.every((e) => e.after.every((k) => k === 'ramadan' || k === 'lastTen')) && (base === 'O9' || w.occLog.every((e) => e.after.length === 0)), detail: `${w.occLog.length} looks` })
     }
     if (want[base]) out.push(want[base]())
     return out

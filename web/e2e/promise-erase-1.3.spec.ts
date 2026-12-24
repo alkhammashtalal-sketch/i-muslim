@@ -39,7 +39,7 @@ const shot = async (el: Locator, name: string) => {
   await page.setViewportSize(vp)
   await page.waitForTimeout(200)
 }
-const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|\/api\//, (r) => r.abort())
+const quiet = (page: Page) => page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
 const isNativeBuild = async (request: import('@playwright/test').APIRequestContext) => /http-equiv="Content-Security-Policy"/.test(await (await request.get('/')).text())
 type L = 'ar' | 'en' | 'ur'
 const SETTINGS_NAME: Record<L, string> = { ar: 'الإعدادات', en: 'Settings', ur: 'ترتیبات' }

@@ -51,7 +51,7 @@ async function open(page: Page, iso: string, lang: 'ar' | 'en', o: { offset?: nu
   }, o.offset ?? 0)
   // Nothing leaves the page; the hadith route is answered from our copy.
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => (/\/api\/hadith\//.test(r.request().url()) ? r.fallback() : r.abort()))
-  await page.route(/\/api\//, (r) => {
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => {
     const id = r.request().url().match(/\/api\/hadith\/(\d+)/)?.[1]
     const h = id ? HADITHS.get(id) : undefined
     if (!h?.ar) return r.abort()
@@ -214,7 +214,7 @@ for (const [lang, width] of [
 test('the date card: no «غدًا» line in the default build; with the switch on, the line and its evidence', async ({ page }) => {
   await page.clock.setFixedTime(new Date('2026-10-25T10:00:00+03:00'))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route(/\/api\//, (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   // «الأصلي»'s date card, the look this test was written for (the default is «السماء في المحراب» since add255 §2)
   await pinLook(page)
   await page.goto('/?lang=ar')
