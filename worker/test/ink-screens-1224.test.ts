@@ -67,7 +67,7 @@ const { default: MonthInk } = await import('../../web/src/theme/times/MonthInk')
 const { AdhkarHomeInk } = await import('../../web/src/theme/adhkar/AdhkarInk')
 const { default: FocusInk } = await import('../../web/src/theme/adhkar/FocusInk')
 const { arcPoint, dayArc, labelAt } = await import('../../web/src/theme/kit/day-arc')
-const { InkTime } = await import('../../web/src/theme/kit/parts')
+const { InkChip, InkChips, InkRow, InkSwitch, InkTime } = await import('../../web/src/theme/kit/parts')
 const { KIT_FRAMES } = await import('../../web/src/theme/kit/frames')
 import type { Lang } from '../../shared/api'
 import type { Pack } from '../../web/src/i18n/pack-core'
@@ -362,14 +362,16 @@ describe('5. the style sheets', () => {
       for (const { sel } of rules(read(f)))
         for (const one of sel.split(',').map((x) => x.trim())) expect(own.test(one) || one.startsWith(":root[data-style='ink']"), `${f}: ${one}`).toBe(true)
   })
-  it('no shadow but a hairline drawn inside, no gradient but the scroll’s mask, no motion, no letter-spacing, nothing under 13 px but the drawn «✦»', () => {
+  it('no shadow but a hairline drawn inside, no gradient but the scroll’s mask, no motion but a dhikr’s entrance, no letter-spacing, nothing under 13 px but the drawn «✦»', () => {
     for (const f of SHEETS)
       for (const { sel, decl } of rules(read(f)))
         for (const [k, v] of decl) {
           const at = `${f} ${sel} { ${k}: ${v} }`
           if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 (0 0 )?[\d.]+(px)? ?(0 )?)/)
           if (/gradient/.test(v)) expect(/mask/.test(k) || /var\(--surface\), var\(--surface\)/.test(v), at).toBe(true)
-          expect(k, at).not.toMatch(/^(animation|transition|letter-spacing)/)
+          expect(k, at).not.toMatch(/^(transition|letter-spacing)/)
+          // the one thing that moves: the next dhikr coming in where the engine has no view transition (AdhkarFocus `enter`)
+          if (/^animation/.test(k)) expect(sel, at).toMatch(/^(\.af \[data-enter='(left|right|fade)'\](, )?)+$/)
           if (k === 'font-size' && !/dt-sunan-sep/.test(sel)) {
             const n = /^([\d.]+)rem$/.exec(v)
             expect(n, at).not.toBeNull()
@@ -415,8 +417,59 @@ describe('6. the frames, and the one way in', () => {
     // the reading mode's other drawing is folded out of a build without the switch
     expect(read('web/src/v2/daily/adhkar/focus/AdhkarFocus.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && draw) {")
     // and the file that chooses does nothing by being read, so a build without the switch is the one before it, byte for byte
-    expect(read('web/vite.config.ts')).toMatch(/in-style\\\.tsx\$\/ \}, handler: \(\) => \(\{ moduleSideEffects: false \}\)/)
+    const config = read('web/vite.config.ts')
+    expect(config).toContain('const IN_STYLE = /[\\\\/]src[\\\\/]v2[\\\\/]in-style\\.tsx$/')
+    expect(config).toContain('transform: { filter: { id: IN_STYLE }, handler: () => ({ moduleSideEffects: false }) }')
+    // and stands in a file of its own, so a screen that reads it asks for no other screen's code
+    expect(config).toContain("{ name: 'in-style', test: IN_STYLE, priority: 60, includeDependenciesRecursively: false }")
     // «مزخرف»: nothing round the ornate drawing
     expect(read('web/src/v2/in-style.tsx')).toMatch(/: ornate\n\}/)
+  })
+})
+
+describe('7. the kit’s row and chips (the review of 1b8483695)', () => {
+  type El = { type: unknown; props: Record<string, unknown> & { children?: unknown } }
+  it('a row that goes somewhere is a real link: a plain press is the app’s own move, one that asks for another tab the browser’s', () => {
+    const html = render('ar', h(InkRow as never, { title: 'المواقيت', href: '/today/times', onClick: noop, testId: 'r' } as never))
+    expect(html).toMatch(/^<a class="ik-row is-link" href="\/today\/times" data-testid="r">/)
+    expect(html).toContain('ik-chev')
+    let went = 0
+    const row = (InkRow as unknown as (p: object) => El)({ title: 'x', href: '/a', onClick: () => went++ })
+    const press = (o: object) => {
+      let kept = true
+      ;(row.props.onClick as (e: object) => void)({ button: 0, metaKey: false, ctrlKey: false, shiftKey: false, preventDefault: () => (kept = false), ...o })
+      return kept
+    }
+    expect([press({}), went]).toEqual([false, 1])
+    expect([press({ metaKey: true }), press({ ctrlKey: true }), press({ shiftKey: true }), press({ button: 1 }), went]).toEqual([true, true, true, true, 1])
+  })
+  it('a control at a row’s end stands beside what the row opens, never inside its press, and is named by the row’s title', () => {
+    const end = h(InkSwitch as never, { on: true, onChange: noop, labelledBy: 't' } as never)
+    for (const [o, tag] of [[{ onClick: noop }, 'button'], [{ href: '/a', onClick: noop }, 'a']] as const) {
+      const html = render('ar', h(InkRow as never, { title: 'التذكير', titleId: 't', end, testId: 'r', ...o } as never))
+      expect(html).toMatch(/^<div class="ik-row has-end">/)
+      const open = html.slice(html.indexOf('class="ik-row-go"'), html.indexOf(`</${tag}>`))
+      expect(open).toContain('<span class="ik-row-t" id="t">')
+      expect(open).not.toContain('role="switch"')
+      expect(html.slice(html.indexOf(`</${tag}>`))).toMatch(/role="switch" class="switch" aria-checked="true" aria-labelledby="t"/)
+      expect(html, 'no arrow where a control stands').not.toContain('ik-chev')
+    }
+    const still = render('ar', h(InkRow as never, { title: 'التذكير', end, testId: 'r' } as never))
+    expect(still).toMatch(/^<div class="ik-row has-end" data-testid="r"><span class="ik-row-go">/)
+  })
+  it('the chips’ group is read by its label and the chosen chip’s words; one of many choices by its label', () => {
+    const chips = (many: boolean) => render('ar', h(InkChips as never, { label: 'الأقسام', many } as never, h(InkChip as never, { on: false } as never, 'أذكار الصباح'), h(InkChip as never, { on: true } as never, 'أذكار الليل')))
+    const html = chips(false)
+    const [, id, by] = /role="group" id="([^"]+)" aria-label="الأقسام" aria-labelledby="([^"]+)"/.exec(html)!
+    expect(by).toBe(`${id} ${id}-on`)
+    expect(html.match(new RegExp(`id="${id}-on"`, 'g'))).toHaveLength(1)
+    expect(html).toMatch(new RegExp(`aria-pressed="true" id="${id}-on"[^>]*>أذكار الليل`))
+    expect(chips(true)).not.toMatch(/labelledby|-on"/)
+  })
+  it('a foot stands over the floating bar where it shows, and at the screen’s end where the page put the bar away', () => {
+    const css = Object.fromEntries(rules(read('web/src/theme/kit/kit.css')).map((x) => [x.sel, Object.fromEntries(x.decl)]))
+    expect(css[".has-v2-nav .ik-page:not([data-bar-away]) .ik-foot"]['padding-bottom']).toBe('calc(var(--v2-nav-h, 60px) + 36px + env(safe-area-inset-bottom))')
+    expect(css['.ik-foot'].padding).toBe('10px var(--ik-side) calc(14px + env(safe-area-inset-bottom))')
+    expect(css[":root[data-style='ink'][data-ik-foot] .polish-fade"].visibility).toBe('hidden')
   })
 })
