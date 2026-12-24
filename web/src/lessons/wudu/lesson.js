@@ -84,7 +84,7 @@ const T = {
     translitH: 'النطق', qfSrc: 'النطق اللاتيني · Quran Foundation',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
-    hadithSrc: (h) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${arVersion(h.ar.version)} · رقم ${ar(h.id)}`,
+    hadithSrc: (h) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${arVersion(h.ar.version)}، رقم ${ar(h.id)}`,
     openHadith: 'افتحه في الموسوعة',
     quranSrc: 'نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود',
     openQuran: 'افتح الآية في موقعها',

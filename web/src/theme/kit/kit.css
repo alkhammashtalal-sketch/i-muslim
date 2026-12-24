@@ -190,9 +190,14 @@
   width: 13px;
   height: 13px;
 }
-/* a number alone in its circle (num.tsx): a box, so that it moves */
+/* a number alone in its circle (num.tsx): a box, so that it moves; and in it an empty one that stands on the line's foot */
 .ik-num {
   display: block;
+}
+.ik-num > i {
+  display: inline-block;
+  width: 0;
+  height: 0;
 }
 .ik-star {
   position: relative;

@@ -118,6 +118,9 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         // the comma for the dot beside a number, in every build (the council of 24 Dec 2026, item 2)
         .replace("import { countSepOf } from '../../i18n/digits'\n", '')
         .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/, '} · {')
+        // a goal's starting number, thirty in every build (that council's item 23, and its second list, item 2)
+        .replace(/ {2}\/\/ thirty days by default[^\n]*\n {2}\/\/[^\n]*\n(?=.*useState\(30\))/, '')
+        .replace('const [target, setTarget] = useState(30)', 'const [target, setTarget] = useState(40)')
         .replace(/\n\/\/ «[^\n]*premium design[\s\S]*?\nfunction (WirdPlanBefore|GoalsBefore)\(\) \{/, '\nfunction $1() {')
         .replace(/function (WirdPlanBefore|GoalsBefore)\(/, (_, n) => `function ${n === 'GoalsBefore' ? 'Goals' : 'WirdPlan'}(`)
     for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx', 'web/src/v2/daily/Prayed.tsx']) {
