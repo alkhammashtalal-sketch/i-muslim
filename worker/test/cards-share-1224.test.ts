@@ -175,6 +175,23 @@ describe('the situations’ adhkar («أذكار المواقف» and the iftar 
     expect(spansOf({ ...b, said: undefined }, small)[0][1]).toBeGreaterThanOrEqual(end)
   })
 
+  it('no dhikr is cut between two words: at its pauses, or the design leaves it to a last resort, which holds it whole or so', () => {
+    const tight = (room: number, lastResort: boolean): Measure => ({ ...measure(room), words: true, lastResort })
+    for (const { sit, step, key } of all.map((x) => ({ ...x, key: `${x.sit.id}-${x.step.index}` }))) {
+      const d = dhikrDeck(situationCard(sit, step, ctx('ar')), 'ar')
+      if (!d) continue
+      for (const room of [130, 200, 420]) {
+        const x = layoutSectionX(d.sections[0], tight(room, false))
+        const parts = x.cards.flat().map((p) => p.text.trim())
+        // what the design holds ends every card but the last at a pause, a colon never; what it does not hold, it does
+        // not draw
+        if (x.fits) for (const t of parts.slice(0, -1)) expect(t, `${key} ${room}`).toMatch(/[،؛.؟!»}]$/)
+      }
+      const last = layoutSectionX(d.sections[0], tight(130, true))
+      expect(last.cards.flat().map((p) => p.text).join(''), key).toBe(quote(d, 'dhikr').text)
+    }
+  })
+
   it('a recitation: its ayat each with its place, and the hadith that names it with its own grade, never on the ayat', () => {
     const { sit, step } = all.find((x) => x.step.item.kind === 'quran' && !x.step.item.quranLinks)!
     const a = AYAT['quran:2:183']
@@ -247,7 +264,7 @@ describe('the authentic alone (web/src/v2/cards/shareable.ts)', () => {
       ...qudsi.map((r) => r.grade),
       ...sample.filter((r) => r.lang === 'ar').map((r) => r.grade),
       ...Object.keys((gradeMap as { grades: Record<string, unknown> }).grades),
-      ...Object.values((fasting as { reasons: Record<string, { grade?: string; gradeAr?: string }> }).reasons).map((r) => r.grade ?? r.gradeAr ?? ''),
+      ...Object.values((fasting as { reasons: Record<string, { gradeAr: string }> }).reasons).map((r) => r.gradeAr),
       ...Object.values((reminders as { hadiths: Record<string, { gradeAr: string }> }).hadiths).map((r) => r.gradeAr),
       FRIDAY_EVIDENCE!.friday.gradeAr,
     ]),
@@ -346,7 +363,7 @@ describe('the authentic alone (web/src/v2/cards/shareable.ts)', () => {
     const own = new Map<string, string>()
     for (const r of sample) if (r.lang === 'ar') own.set(r.id, r.grade)
     // the fasting calendar's grade is the row's own, but for the two rows of several narrations (its _about)
-    for (const r of Object.values((fasting as unknown as { reasons: Record<string, { id: string; grade: string }> }).reasons)) if (r.grade && !['10108', '5908'].includes(r.id)) own.set(r.id, r.grade)
+    for (const r of Object.values((fasting as unknown as { reasons: Record<string, { id: string; gradeAr: string }> }).reasons)) if (!['10108', '5908'].includes(r.id)) own.set(r.id, r.gradeAr)
     const ids = [...new Set([...OCCASIONS.flatMap((o) => o.hadiths.map((x) => x.id)), ...(calendar as { events: { hadith_id: string }[] }).events.map((e) => e.hadith_id), ...Object.values((reminders as { hadiths: Record<string, { id: string }> }).hadiths).map((r) => r.id)])]
     own.set('10108', reminders.hadiths.fastBid.gradeAr)
     own.set('64673', reminders.hadiths.nameDay.gradeAr)

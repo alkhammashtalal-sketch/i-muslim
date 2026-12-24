@@ -72,7 +72,7 @@ export type Block =
   | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string; at?: [number, number]; glyphs?: { family: string; text: string } }
   /** A quoted text (a hadith, a saying of the Salaf, a scholar's words, a tafsir, a fatwa): Arabic in the text face
    *  unless `lang` says otherwise; `by` is «قال فلان» or the grade with the takhrij; `source` the book or site. */
-  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean; /** the words to say of a dhikr (all-pages-1224 §3), in the large face with no isnad before them: a «قال:» inside them is the narrator's («أَوْ قَالَ:», HadeethEnc 3293), never an isnad's end the first card must reach */ said?: boolean }
+  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean; /** the words to say of a dhikr (all-pages-1224 §3), in the large face with no isnad before them: a «قال:» inside them is the narrator's («أَوْ قَالَ:», HadeethEnc 3293), never an isnad's end the first card must reach; and they are cut at their own pauses alone, never between two words: a design that cannot hold them so leaves the set to a last resort */ said?: boolean }
   /** The app's own words (a lesson's «ماذا تفعل», the name's «أثره في قلبك», the answer's generated explanation): under
    *  their `title` on every card (the section's heading when it is the same, else a line of its own over the text), with
    *  `note` («شرح أعدّه التطبيق») where the screen shows one. */
@@ -306,7 +306,9 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   const hadith = block.kind === 'quote' && !!block.big
   const lock = hadith && !block.said ? isnadEnd(t) : 0
   const inside = guarded(hadith ? openMatn(t) : t)
-  const after = (cs: number[]) => cs.filter((c) => c > lock)
+  // a dhikr's card never ends at a colon either: «أَوْ قَالَ:» stays with what it says
+  const colon = (c: number) => block.kind === 'quote' && !!block.said && /[:：]\s*$/.test(t.slice(0, c))
+  const after = (cs: number[]) => cs.filter((c) => c > lock && !colon(c))
   // a cut between words (decisions 75 and 81): only where it reads, and never before the matn starts
   const between = (cs: number[]) => (sound ? after(cs).filter((c) => soundCut(t, c)) : after(cs))
   let spans = splitAt(0, t.length, after(cutsOf(t, inside, END)))
@@ -324,8 +326,9 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
     for (const re of [END, CLAUSE, PAUSE])
       spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, loose, re, a, b)))))
     // and an isnad so long that it and the matn's first clause fill more than a card (al-Hudaybiya in «تشجير»): its
-    // first piece cut between the matn's words, the isnad still with the matn's first word on its card
-    spans = spans.flatMap(([a, b]) => (a > 0 || fits(t.slice(a, b), true) ? [[a, b] as Span] : splitAt(a, b, between(cutsOf(t, loose, /\s+/g, a, b)))))
+    // first piece cut between the matn's words, the isnad still with the matn's first word on its card (a dhikr's words
+    // have no isnad: `said`)
+    if (!block.said) spans = spans.flatMap(([a, b]) => (a > 0 || fits(t.slice(a, b), true) ? [[a, b] as Span] : splitAt(a, b, between(cutsOf(t, loose, /\s+/g, a, b)))))
   }
   // A hadith's translation that a card cannot hold even drawn smaller (layoutSectionX asks): its quoted speech ("…",
   // “…”, «…») cut at its sentences, then its clauses, then its pauses, as the hadith's own; an ayah quoted in it ({…},
@@ -547,7 +550,7 @@ export function layoutOf(section: Section, m: Measure, sound = true): Layout {
     if (fits && !whole && !held(units)) {
       units = cut(true)
       speech = true
-      if (!held(units) && m.words) {
+      if (!held(units) && m.words && (m.lastResort || !(block.kind === 'quote' && block.said))) {
         // a window design (decision 72): where not even a card of its least words holds, the section is not held, and
         // no cut between words is measured (on a long tafsir it is thousands of measures)
         const head = block.text.trim().split(/\s+/).slice(0, m.minWords ?? 0).join(' ')
