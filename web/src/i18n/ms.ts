@@ -265,7 +265,7 @@ const ms: Strings = {
   explainSource: "Sumber: Tafsir al-Muyassar ↗",
   explainUnavailable: "Penerangan tidak dapat disediakan sekarang. Tafsir al-Muyassar di atas kekal sebagai rujukan.",
   badgeMTUntested: "Terjemahan mesin — bahasa belum diuji",
-  aboutLanguages: "Antara muka dalam sepuluh bahasa: bahasa Arab dan Inggeris telah disemak, dan lapan yang lain terjemahan mesin. Makna ayat dalam {m} selain bahasa Arab, daripada Ensiklopedia Al-Quran dan projek Ayat Universiti King Saud. Tafsir al-Mukhtasar diterjemah ke dalam {x}. Hadis bersama syarahnya dalam {h}, setakat yang telah diterjemah oleh Ensiklopedia Hadis Nabi Terjemahan. Semuanya terjemahan yang telah diterbitkan; kami tidak pernah menterjemah ayat atau hadis dengan mesin. Bagi sesetengah ayat ada terjemahan mesin al-Tafsir al-Muyassar yang telah disemak, dengan label yang jelas.",
+  aboutLanguages: "Antara muka dalam 128 bahasa: bahasa Arab dan Inggeris disemak oleh manusia, yang lain terjemahan mesin, dan yang belum diterjemah dipaparkan dalam bahasa Inggeris. Makna ayat dalam {m} selain bahasa Arab, daripada Ensiklopedia Al-Quran dan projek Ayat Universiti King Saud. Tafsir al-Mukhtasar diterjemah ke dalam {x}. Hadis bersama syarahnya dalam {h}, setakat yang telah diterjemah oleh Ensiklopedia Hadis Nabi Terjemahan. Semuanya terjemahan yang telah diterbitkan; kami tidak pernah menterjemah ayat atau hadis dengan mesin. Bagi sesetengah ayat ada terjemahan mesin al-Tafsir al-Muyassar yang telah disemak, dengan label yang jelas.",
   langCount: {"other": "{n} bahasa"},
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage
