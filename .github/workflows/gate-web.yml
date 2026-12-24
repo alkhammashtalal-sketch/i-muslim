@@ -23,6 +23,11 @@ on:
         description: 'the cards check on its full matrix (the sizes «كبير» and «أكبر», Urdu in Nastaliq, a name of two words)'
         type: boolean
         default: false
+      flags:
+        description: "the build switches of the browser specs (web/release-flags.json): the store's, or every premium screen on"
+        type: choice
+        options: [store, premium]
+        default: store
 permissions:
   contents: read
 jobs:
@@ -68,6 +73,9 @@ jobs:
   playwright:
     runs-on: ubuntu-latest
     timeout-minutes: 350
+    # both servers below read it through web/vite.config.ts (web/release-flags.ts); a push checks what ships
+    env:
+      RELEASE_FLAGS: ${{ inputs.flags || 'store' }}
     strategy:
       fail-fast: false
       matrix:

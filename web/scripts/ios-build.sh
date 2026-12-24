@@ -71,6 +71,10 @@ case "$MODE" in
       if grep -rqE 'update-shot\.json|cal-test\.json|sky-test\.json' "$APP_DIR/App/public/assets"; then
         echo "ios-build: App/public is a TEST build (a shot hook is inside); run npm run build:native && npm run cap:sync" >&2; exit 1
       fi
+      # A build with a switch the store's does not have (web/release-flags.json) says so in its index.html.
+      if grep -q 'name="muslim-flags"' "$APP_DIR/App/public/index.html"; then
+        echo "ios-build: App/public is a trial build, not the store's switches ($(grep -o 'name="muslim-flags"[^>]*' "$APP_DIR/App/public/index.html")); run npm run build:native && npm run cap:sync" >&2; exit 1
+      fi
     fi
     TEAM=Z5XP77C6S7
     AUTH=()

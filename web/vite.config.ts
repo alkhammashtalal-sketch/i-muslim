@@ -8,6 +8,7 @@ import { VitePWA, type ManifestOptions } from 'vite-plugin-pwa'
 import { css74, UA74 } from './android-css74.ts'
 import { flagPacks } from './flag-packs.ts'
 import { checkApiBase, NATIVE_API_DEFAULT, NATIVE_DROPPED_ICONS, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
+import { applyReleaseFlags, TRIAL_META, trialOf } from './release-flags.ts'
 import { onDemandOnAndroid } from './src/native/android/uthmani-paths.ts'
 // The web app's manifest; capacitor.config.ts takes the app's name under the icon from its short_name.
 import manifest from './pwa-manifest.json' with { type: 'json' }
@@ -39,6 +40,9 @@ export default defineConfig(({ mode }) => {
   // inside the app, /api/* goes to the absolute VITE_API_BASE, the CSP travels in index.html, and there is no service
   // worker and no web manifest. Every other mode is the web build, unchanged: relative /api/*, vite-plugin-pwa.
   const native = mode === 'native'
+  // The build switches from web/release-flags.json, the same for the iPhone, Android, the web and the gate; before
+  // anything reads the environment.
+  applyReleaseFlags(process.env)
   // The Android app's copy of the native build (add-on 0072-add122 §5; `npm run build:native:android`): the same mode and
   // the same files, with the code lowered to Chrome 74 (Android 10's built-in WebView, which cannot be updated without a
   // Google account) and the core-js polyfills that its code calls for. The iPhone app's build (`npm run build:native`) and
@@ -78,6 +82,14 @@ export default defineConfig(({ mode }) => {
         return html.replace('</head>', `  <meta name="muslim-build" content="${ANDROID_BUILD_MARK}" />\n  </head>`)
       },
     },
+  }
+
+  // A native build with a switch the store's build does not have (a trial, a TEST build) says so in its index.html, and
+  // ios-build.sh and android-build.sh never archive or release it (web/release-flags.ts). The store's own is unchanged.
+  const trial = native ? trialOf({ ...env, ...process.env }) : ''
+  const trialMark: Plugin = {
+    name: 'muslim-trial-mark',
+    transformIndexHtml: { order: 'post', handler: (html) => html.replace('</head>', `  <meta name="${TRIAL_META}" content="${trial}" />\n  </head>`) },
   }
 
   // The Android build's CSS for WebView 74 (android-css74.ts), once Vite has minified it.
@@ -233,6 +245,7 @@ export default defineConfig(({ mode }) => {
           additionalModernPolyfills: [path.resolve(here, 'src/native/android/webview74-polyfills.js')],
         }),
       androidLegacy && androidHtml,
+      trial !== '' && trialMark,
       androidLegacy && androidCss,
       native
         ? nativeShell
