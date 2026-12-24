@@ -1,0 +1,82 @@
+# The iPhone simulator's checks on GitHub's Mac (QUEUE 24 Dec 2026 14:12), so they wait neither for the project's one Mac
+# nor for the morning. The image macos-15 (arm64; github.com/actions/runner-images,
+# images/macos/macos-15-arm64-Readme.md, image 20261215) has the project's own Xcode, 26.2 (17C52), with iOS 18.5 and the
+# iPhone SE, and iOS 26.2 with the iPhone 17 Pro Max; it is free on a public repository's standard runners.
+# The app is built without data/ (not in git, CLAUDE.md §7), as in ios-duo.yml; no signing, no secret, no archive, and
+# nothing from data/ in the artifact. The steps: scripts/ios-sim/cloud.sh.
+#   gh workflow run ios-sim.yml --ref ios-sim-1224 -f ref=<branch> -f check=kb -f flags=premium
+name: ios-sim
+run-name: "${{ inputs.check || 'kb' }} on ${{ inputs.ref || 'fix-f4-kb-1221' }}"
+on:
+  # the first push registers it; after it, by hand
+  push:
+    branches: ['ios-sim-12[0-9][0-9]']
+    paths: ['.github/workflows/ios-sim.yml', 'scripts/ios-sim/**']
+  workflow_dispatch:
+    inputs:
+      check:
+        description: 'which check'
+        type: choice
+        options: [kb, shots]
+        default: kb
+      ref:
+        description: 'the branch or commit under test'
+        type: string
+        default: ''
+      flags:
+        description: 'the build switches (web/release-flags.json)'
+        type: choice
+        options: [store, premium]
+        default: store
+      device:
+        description: "the simulator (iPhone-17-Pro-Max, iPhone-SE-3rd-generation); empty: the check's own"
+        type: string
+        default: ''
+      runtime:
+        description: "iOS-26-2, iOS-18-5; empty: the check's own"
+        type: string
+        default: ''
+      list:
+        description: 'for shots: «name hh:mm path lang [day]», between «;»'
+        type: string
+        default: ''
+permissions:
+  contents: read
+jobs:
+  sim:
+    runs-on: macos-15
+    timeout-minutes: 120
+    env:
+      APP: ${{ github.workspace }}/app
+      OUT: ${{ github.workspace }}/out
+      WORK: ${{ github.workspace }}/work
+      RELEASE_FLAGS: ${{ inputs.flags || 'premium' }}
+      DEVICE: ${{ inputs.device }}
+      RUNTIME: ${{ inputs.runtime }}
+      LIST: ${{ inputs.list }}
+      CHECK: ${{ inputs.check || 'kb' }}
+    steps:
+      - name: The code under test
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ inputs.ref || 'fix-f4-kb-1221' }}
+          path: app
+      - name: The checks' own scripts
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          path: ci
+          sparse-checkout: scripts/ios-sim
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: '24' }
+      - name: Xcode 26.2, as on the project's Mac
+        run: sudo xcode-select -s /Applications/Xcode_26.2.app/Contents/Developer && xcodebuild -version
+      - name: Build
+        run: bash ci/scripts/ios-sim/cloud.sh build
+      - name: Check
+        run: bash ci/scripts/ios-sim/cloud.sh "$CHECK"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: ios-sim
+          path: out/
+          retention-days: 14

@@ -1,0 +1,108 @@
+#!/bin/bash
+# The iPhone simulator's checks on GitHub's Mac (.github/workflows/ios-sim.yml; QUEUE 24 Dec 2026 14:12: what does not need
+# the project's own Mac runs in the cloud). The same steps as the Mac's own turns, on the same Xcode (26.2) and the same
+# runtimes, one check a run:
+#   kb      the software keyboard on the iPhone SE: the box wholly over it, nothing of the page under the clock
+#           (scripts/ios-uitest/ask-tabbar-140, twelve cases: three screens, Arabic and English, two text sizes)
+#   shots   screens of the app at a moment, a page and a language: LIST, one shot a line or between «;»:
+#           «<name> <hh:mm> <path> <lang> [day, 2026-12-24]»
+# cloud.sh build | cloud.sh kb | cloud.sh shots. APP: the checkout of the code under test. OUT: what is uploaded.
+# WORK: the simulator tests' own build, not uploaded. A run starts from an empty machine, so nothing is ever deleted here.
+# THE DATA: data/processed is not in git (CLAUDE.md §7), so the app is built without the offline copy, as in ios-duo.yml:
+# a check that needs it (server down, a year without an update) stays on the Mac. No signing, no secret, no archive.
+set -uo pipefail
+APP=${APP:?the checkout under test}; OUT=${OUT:?where the results go}; WORK=${WORK:?a folder for the tests build}
+ID=com.alkhammashtalal.imuslim
+BIN=$APP/web/ios/App/build/DerivedData-sim/Build/Products/Debug-iphonesimulator/App.app
+PLACE='{"lat":24.6877,"lng":46.7219,"timeZone":"Asia/Riyadh","name":"الرياض","source":"city"}'
+mkdir -p "$OUT" "$WORK"; RES=$OUT/result.txt
+sim() { xcrun simctl "$@"; }
+
+build() {
+  export VITE_SKY_TEST=1 RELEASE_FLAGS=${RELEASE_FLAGS:-store}
+  { date; git -C "$APP" log --oneline -1; xcodebuild -version | tr '\n' ' '; echo; echo "flags: $RELEASE_FLAGS"; } > "$RES"
+  # a branch from before the one file of switches (web/release-flags.json)
+  if [ ! -f "$APP/web/release-flags.ts" ] && [ "$RELEASE_FLAGS" = premium ]; then
+    for f in ASK CALENDAR EMPTY G1 GOALS LESSONS LIBRARY MOSQUES NEWMUSLIM QIBLA RECITERS SETTINGS TASBIH TIMES; do export "VITE_POLISH_$f=on"; done
+  fi
+  { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
+  # npm run build:native without the steps that read data/ (they skip here) and without the offline copy
+  (cd "$APP/web" && npx tsc -b && npx vite build --mode native) > "$OUT/web.log" 2>&1 || { echo "web build failed" >> "$RES"; tail -40 "$OUT/web.log"; return 1; }
+  (cd "$APP/web" && npx cap sync ios && git checkout -- ios/App/CapApp-SPM/Package.swift) > "$OUT/cap.log" 2>&1 || { echo "cap sync failed" >> "$RES"; tail -40 "$OUT/cap.log"; return 1; }
+  bash "$APP/web/scripts/ios-build.sh" sim ARCHS=arm64 ONLY_ACTIVE_ARCH=YES > "$OUT/xcode.log" 2>&1 || { echo "ios build failed" >> "$RES"; grep -E 'error:|BUILD' "$OUT/xcode.log" | sort -u | tail -40; return 1; }
+  git -C "$APP" status --short >> "$RES"
+  echo "built" >> "$RES"
+}
+
+UDID=
+phone() { # <type> <runtime>
+  UDID=$(sim create "check $1" "com.apple.CoreSimulator.SimDeviceType.$1" "com.apple.CoreSimulator.SimRuntime.$2") || { echo "no simulator $1 $2" >> "$RES"; sim list runtimes >> "$RES"; return 1; }
+  # the software keyboard, as on a phone
+  defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
+  sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null
+  sim spawn "$UDID" defaults write com.apple.keyboard.preferences DidShowContinuousPathIntroduction -bool true
+  sim spawn "$UDID" defaults write com.apple.keyboard.preferences KeyboardContinuousPathEnabled -bool false
+  sim status_bar "$UDID" override --time 9:41 --dataNetwork wifi --wifiBars 3 --cellularBars 4 --batteryState charged --batteryLevel 100
+  sim ui "$UDID" appearance light
+  sim install "$UDID" "$BIN" || { echo "install failed" >> "$RES"; return 1; }
+  echo "simulator: $1 $2" >> "$RES"
+}
+# what the TEST build reads at its start (web/src/sky-test.ts), in the installed app's own folder
+hook() { local c; c=$(sim get_app_container "$UDID" "$ID" app) && printf '%s' "$1" > "$c/public/sky-test.json"; }
+
+UITEST=$APP/scripts/ios-uitest/ask-tabbar-140/AskUITests.xcodeproj
+one() { # <tag> <lang> <path> <field> <app size sm|md> <phone text size>: 0 when it passed
+  local try r=1 log
+  sim ui "$UDID" content_size "$6"
+  hook "$(printf '{"at":"2026-12-21T10:00:00+03:00","lang":"%s","settings":{"fontSize":"%s"},"place":%s,"path":"%s"}' "$2" "$5" "$PLACE" "$3")"
+  # a simulator that did not answer in time is neither a pass nor a failure: asked once more, and the log says so
+  for try in 1 2; do
+    log=$OUT/$1-xcodebuild-$try.log
+    sim terminate "$UDID" "$ID" > /dev/null 2>&1
+    TEST_RUNNER_SHOTS_DIR=$OUT TEST_RUNNER_SHOT_TAG=$1 TEST_RUNNER_FIELD=$4 xcodebuild test-without-building -project "$UITEST" -scheme AskUITests \
+      -destination "id=$UDID" -derivedDataPath "$WORK/dd" -destination-timeout 180 > "$log" 2>&1; r=$?
+    [ $r = 0 ] && break
+    grep -qE "on the page|[Tt]imed out|Failed to (launch|get)|not running|Lost connection" "$log" || break
+    [ $try = 1 ] && echo "again $1 (the simulator did not answer in time)" >> "$RES"
+  done
+  echo "$([ $r = 0 ] && echo PASS || echo FAIL) $1 $(cat "$OUT/$1-frames.json" 2>/dev/null)" >> "$RES"
+  [ $r = 0 ] || grep -E "error:" "$log" | cut -c1-400 | sort -u | head -4 >> "$RES"
+  return $r
+}
+
+kb() {
+  phone "${DEVICE:-iPhone-SE-3rd-generation}" "${RUNTIME:-iOS-18-5}" || return 1
+  local AX=accessibility-extra-extra-extra-large l bad=0
+  xcodebuild build-for-testing -project "$UITEST" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head; return 1; }
+  for l in en ar; do
+    one library-default-$l $l /quran searchField md large || bad=1
+    one reciters-default-$l $l /quran/reciters searchField md large || bad=1
+    one ask-small-$l $l /ask textView sm large || bad=1
+    one library-largest-$l $l /quran searchField md $AX || bad=1
+    one reciters-largest-$l $l /quran/reciters searchField md $AX || bad=1
+    one ask-largest-$l $l /ask textView md $AX || bad=1
+  done
+  return $bad
+}
+
+shots() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local name time path lang day first=1 n=0
+  while read -r name time path lang day; do
+    [ -n "$name" ] || continue
+    sim status_bar "$UDID" override --time "$time" --batteryState charged --batteryLevel 100
+    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path")"
+    # the first start is the slow one (the web view's own first run): the app shown once before the first shot
+    [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
+    sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null; sleep 12
+    if sim io "$UDID" screenshot "$OUT/$name.png" > /dev/null 2>&1; then echo "shot $name $time $path $lang ${day:-}" >> "$RES"; n=$((n + 1)); else echo "no shot $name" >> "$RES"; fi
+  done < <(printf '%s\n' "${LIST:-}" | tr ';' '\n' | sed 's/^ *//')
+  [ $n -gt 0 ]
+}
+
+case "${1:-}" in build | kb | shots) ;; *) echo "cloud.sh build | kb | shots" >&2; exit 2 ;; esac
+"$1"; r=$?
+[ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
+[ "$1" = build ] || date >> "$RES"
+cat "$RES"
+exit $r
