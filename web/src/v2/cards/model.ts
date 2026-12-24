@@ -72,7 +72,7 @@ export type Block =
   | { kind: 'ayah'; text: string; num: string; ref: string; source: string; meaning?: Meaning | null; label?: string; at?: [number, number]; glyphs?: { family: string; text: string } }
   /** A quoted text (a hadith, a saying of the Salaf, a scholar's words, a tafsir, a fatwa): Arabic in the text face
    *  unless `lang` says otherwise; `by` is «قال فلان» or the grade with the takhrij; `source` the book or site. */
-  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean; /** the words to say of a dhikr (all-pages-1224 §3), in the large face with no isnad before them: a «قال:» inside them is the narrator's («أَوْ قَالَ:», HadeethEnc 3293), never an isnad's end the first card must reach; and they are cut at their own pauses alone, never between two words: a design that cannot hold them so leaves the set to a last resort */ said?: boolean }
+  | { kind: 'quote'; text: string; lang: string; dir: Dir; by?: string; source: string; label?: string; context?: string; /** the main quoted text of its card (a hadith, a saying), in the large face */ big?: boolean; /** a hadith's translation (HadeethEnc's): when a sentence of its quoted speech is longer than a card holds even drawn smaller, the speech is cut as the hadith's own is (add-on 0072-add134, as add-on 0072-add112 §3), never otherwise */ speech?: boolean; /** the words to say of a dhikr (all-pages-1224 §3), in the large face with no isnad before them: a «قال:» inside them is the narrator's («أَوْ قَالَ:», HadeethEnc 3293), never an isnad's end the first card must reach; and they are cut at their own pauses alone, never between two words: a design that cannot hold them so leaves the set to a last resort */ said?: boolean; /** an Arabic text of «شارك كبطاقة» (all-pages-1224 §3): no card ends between a condition and its answer, nor beside «أو قال» (partsCondition) */ joined?: boolean }
   /** The app's own words (a lesson's «ماذا تفعل», the name's «أثره في قلبك», the answer's generated explanation): under
    *  their `title` on every card (the section's heading when it is the same, else a line of its own over the text), with
    *  `note` («شرح أعدّه التطبيق») where the screen shows one. */
@@ -286,6 +286,50 @@ export function soundCut(t: string, p: number): boolean {
   return !opens(word)
 }
 
+// MARK: - A condition and its answer (all-pages-1224 §3, the review of 24 December)
+
+/** Arabic letters without their marks, every letter as it is (the alif's hamza kept: «إن» is not «أن»). */
+const plainAr = (t: string) => t.replace(/[\u064B-\u065F\u0670\u0640]/g, '')
+/** The words that open a condition, alone or after a joined «و» or «ف». */
+const COND = /^[وف]?(?:إن|إذا|لو|لئن|كلما|متى|مهما|أينما|حيثما|من)$/
+/** «إن» before one of these is «إنّ» written without its marks, no condition. */
+const NOUNISH = /^(?:ال|لل|في$|من$|على$|لك$|له$|لي$|هذا$|هذه$|ذلك$|رسول)/
+/** «أو قال», «أو:»: the narrator's doubt, which belongs to the word before it and to what follows it. */
+const DOUBT_NEXT = /^[-–—(«\s]*أو(?:\s+(?:كما\s+)?قال|\s*:)/
+const DOUBT_LAST = /(?:^|[\s(«-])أو(?:\s+(?:كما\s+)?قال)?\s*:?\s*$/
+
+/** Whether a cut at `c` of an Arabic text parts a condition from its answer («وإن أرسلتها، | فاحفظها»), or the narrator's
+ *  «أو قال» from what it doubts. The condition is open from its word («إن», «إذا», «مَن», «لو»…) to its answer: a word
+ *  joined to «ف», or, after a pause, a clause that is not joined to the condition by «و», «أو» or «ثم». Where the answer
+ *  has no «ف» and no pause before it («إذا صعدنا كبّرنا»), the clause is kept whole and the cut is taken earlier. «إن
+ *  شاء الله» asks for no answer; «إنّ» and «مِن» are no conditions. */
+export function partsCondition(t: string, c: number): boolean {
+  if (DOUBT_NEXT.test(plainAr(t.slice(c, c + 40))) || DOUBT_LAST.test(plainAr(t.slice(0, c)))) return true
+  const head = t.slice(0, c).trimEnd()
+  // a full stop closes the condition with the sentence
+  if (/[.!?؟][»"”')\]}﴾]*$/.test(head)) return false
+  const from = Math.max(...['.', '!', '?', '؟', '\n'].map((x) => head.lastIndexOf(x))) + 1
+  /** The sentence so far, a clause after another, each with the pause before it. */
+  const clauses = [...head.slice(from).matchAll(/(^|[،؛:,;]+)([^،؛:,;]*)/g)].map((m) => ({ after: m[1], raw: m[2].split(/\s+/).filter(Boolean) })).filter((x) => x.raw.length)
+  const bareWord = (w: string) => plainAr(w).replace(/^[«"“'([{﴿-]+|[»"”')\]}﴾-]+$/g, '')
+  // a word joined to the answer's «ف»: not «في» and the like, nor a condition of its own («فإن»)
+  const answers = (w: string) => /^ف(?![\u064F\u0650])/.test(w.replace(/^[«"“'(]+/, '')) && !/^(?:في|فيه|فيها|فيهم|فيهن|فيك|فوق|فلان|فلانا)$/.test(bareWord(w)) && !COND.test(bareWord(w))
+  for (let k = clauses.length - 1; k >= 0; k--) {
+    const { raw, after } = clauses[k]
+    for (let i = raw.length - 1; i >= 0; i--) {
+      const w = bareWord(raw[i])
+      if (!COND.test(w)) continue
+      const next = bareWord(raw[i + 1] ?? '')
+      if (/إن$/.test(w) && (/ن[\u064B-\u0650]*\u0651/.test(raw[i]) || NOUNISH.test(next) || /^شاء?$/.test(next))) continue
+      // «مَن» by its fatha; with no marks, only at the head of a sentence, a speech or a quotation
+      if (/من$/.test(w) && !/م\u064E/.test(raw[i]) && (/[\u064B-\u0652]/.test(raw[i]) || i > 0 || !(k === 0 || after.includes(':') || /^[«"“(]/.test(raw[0])) || NOUNISH.test(next))) continue
+      if (raw.slice(i + 2).some(answers)) return false
+      return clauses.slice(k + 1).every((x) => !x.raw.some(answers) && /^(?:و|أو$|ثم$)/.test(bareWord(x.raw[0])))
+    }
+  }
+  return false
+}
+
 /** The units of a block, from the largest cut to the smallest, only as small as a card needs: an ayah whole (or, when
  *  `splitAyah` and it is longer than a card, by its waqf marks); any other text by its sentences; a sentence longer than
  *  a card by its joined clauses; one still longer by its pauses («،» «؛» «:»). Never inside «…», {…}, ﴿…﴾, (…) or […],
@@ -308,9 +352,12 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   const inside = guarded(hadith ? openMatn(t) : t)
   // a dhikr's card never ends at a colon either: «أَوْ قَالَ:» stays with what it says
   const colon = (c: number) => block.kind === 'quote' && !!block.said && /[:：]\s*$/.test(t.slice(0, c))
-  const after = (cs: number[]) => cs.filter((c) => c > lock && !colon(c))
+  // nor between a condition and its answer, in the texts of «شارك كبطاقة»
+  const joined = block.kind === 'quote' && !!block.joined
+  const open = (cs: number[]) => cs.filter((c) => c > lock && !colon(c))
+  const after = (cs: number[]) => (joined ? open(cs).filter((c) => !partsCondition(t, c)) : open(cs))
   // a cut between words (decisions 75 and 81): only where it reads, and never before the matn starts
-  const between = (cs: number[]) => (sound ? after(cs).filter((c) => soundCut(t, c)) : after(cs))
+  const between = (cs: number[]) => (sound ? open(cs).filter((c) => soundCut(t, c)) : open(cs))
   let spans = splitAt(0, t.length, after(cutsOf(t, inside, END)))
   for (const re of hadith ? [CLAUSE, PAUSE, REF] : [CLAUSE, PAUSE])
     spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, after(cutsOf(t, inside, re, a, b)))))
@@ -361,6 +408,8 @@ export function spansOf(block: Block, fits: (text: string, first: boolean) => bo
   if (speech && words) {
     const own = hadith || (block.kind === 'quote' && block.speech)
     const g = own ? guarded(t.replace(/[«»"“”()[\]]/g, ' ')) : guarded(t)
+    // a condition longer with its answer than a card holds: at its own pauses, before any cut between two words
+    if (joined) spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, open(cutsOf(t, g, PAUSE, a, b)))))
     spans = spans.flatMap(([a, b]) => (fits(t.slice(a, b), a === 0) ? [[a, b] as Span] : splitAt(a, b, between(cutsOf(t, g, /\s+/g, a, b)))))
   }
   return spans.filter(([a, b]) => b > a)
