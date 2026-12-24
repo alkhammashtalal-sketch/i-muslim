@@ -13,7 +13,7 @@ import { saveStylePrefs, useStylePrefs } from './ink-prefs'
 import { INK_TEXT } from './strings-ink'
 import './style-settings.css'
 // The preview of «حبر» is set in its own font, whatever the style shown now.
-import '@fontsource/markazi-text/arabic-600.css'
+import './fonts/markazi.css'
 
 function Check() {
   return (

@@ -243,9 +243,7 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
   it('the style sheets and the font only in ink-styles.ts, which the runtime alone loads, lazily', () => {
     const styles = read(`${THEME}/ink-styles.ts`)
     expect([...styles.matchAll(/^import '([^']+)'$/gm)].map((m) => m[1])).toEqual([
-      '@fontsource/markazi-text/arabic-400.css',
-      '@fontsource/markazi-text/arabic-500.css',
-      '@fontsource/markazi-text/arabic-600.css',
+      './fonts/markazi.css',
       './tokens-ink.css',
       './ink-components.css',
     ])
@@ -435,7 +433,8 @@ describe('6. contrast in both variants: text ≥ 4.5:1, icons ≥ 3:1 (WCAG)', (
         track: parse(v['--track']),
         surface: over(parse(v['--surface']), bg),
         'surface on raised': over(parse(v['--surface']), parse(v['--raised'])),
-        light: over(lightAt(v['--sky'], EDGE, name.startsWith('night') ? 330 : 300), bg),
+        // by night the light is the page's whole ground, strongest behind its opening words: its first colour itself
+        light: name.startsWith('night') ? parse(/,\s*(#[0-9a-f]{6}) 0%/.exec(v['--sky'])![1]) : over(lightAt(v['--sky'], EDGE, 300), bg),
       }
       if (v['--sky-low']) grounds['light from below'] = over(lightAt(v['--sky-low'], EDGE, 300), bg)
       out.push({ name, v, grounds })
