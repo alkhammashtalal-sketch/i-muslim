@@ -8,7 +8,7 @@ import { VitePWA, type ManifestOptions } from 'vite-plugin-pwa'
 import { css74, UA74 } from './android-css74.ts'
 import { flagPacks } from './flag-packs.ts'
 import { checkApiBase, NATIVE_API_DEFAULT, NATIVE_DROPPED_ICONS, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
-import { applyReleaseFlags, TRIAL_META, trialOf } from './release-flags.ts'
+import { applyReleaseFlags, flagsMark, trialOf } from './release-flags.ts'
 import { onDemandOnAndroid } from './src/native/android/uthmani-paths.ts'
 // The web app's manifest; capacitor.config.ts takes the app's name under the icon from its short_name.
 import manifest from './pwa-manifest.json' with { type: 'json' }
@@ -84,12 +84,11 @@ export default defineConfig(({ mode }) => {
     },
   }
 
-  // A native build with a switch the store's build does not have (a trial, a TEST build) says so in its index.html, and
-  // ios-build.sh and android-build.sh never archive or release it (web/release-flags.ts). The store's own is unchanged.
-  const trial = native ? trialOf({ ...env, ...process.env }) : ''
-  const trialMark: Plugin = {
-    name: 'muslim-trial-mark',
-    transformIndexHtml: { order: 'post', handler: (html) => html.replace('</head>', `  <meta name="${TRIAL_META}" content="${trial}" />\n  </head>`) },
+  // A native build says in its index.html whether it is the store's own or a trial (a switch, a TEST hook, test answers,
+  // another server), and ios-build.sh and android-build.sh archive and release the store's alone (web/release-flags.ts).
+  const buildMark: Plugin = {
+    name: 'muslim-build-mark',
+    transformIndexHtml: { order: 'post', handler: (html) => html.replace('</head>', `  ${flagsMark(trialOf({ ...env, ...process.env }, apiBase))}\n  </head>`) },
   }
 
   // The Android build's CSS for WebView 74 (android-css74.ts), once Vite has minified it.
@@ -245,7 +244,7 @@ export default defineConfig(({ mode }) => {
           additionalModernPolyfills: [path.resolve(here, 'src/native/android/webview74-polyfills.js')],
         }),
       androidLegacy && androidHtml,
-      trial !== '' && trialMark,
+      native && buildMark,
       androidLegacy && androidCss,
       native
         ? nativeShell

@@ -43,6 +43,13 @@ if [ "${DEPLOY_TEST_FAIL_SMOKE:-}" = "1" ] && [ "$ENV_NAME" != "v11" ]; then
   exit 2
 fi
 
+# The build is the store's (web/release-flags.json): a switch, a test server or a set left in this shell is refused, not built.
+LEFT="$(env | grep -oE '^VITE_[A-Z0-9_]+' | tr '\n' ' ')" || true
+if [ -n "$LEFT" ] || [ "${RELEASE_FLAGS:-store}" != "store" ]; then
+  echo "❌ deploy: this shell sets ${LEFT}${RELEASE_FLAGS:+RELEASE_FLAGS=$RELEASE_FLAGS}; unset them first" >&2
+  exit 2
+fi
+
 WR="$ROOT/scripts/wr.sh"
 # The long log is in the main working folder, also when this runs from a worktree.
 MAIN="$(cd "$(git -C "$ROOT" rev-parse --git-common-dir)/.." && pwd)"

@@ -30,9 +30,9 @@ case "$MODE" in
     ls -l "$ANDROID/app/build/outputs/apk/debug/app-debug.apk"
     ;;
   release)
-    # A build with a switch the store's does not have (web/release-flags.json) says so in its index.html.
-    if grep -q 'name="muslim-flags"' "$INDEX"; then
-      echo "android-build: a trial build, not the store's switches ($(grep -o 'name="muslim-flags"[^>]*' "$INDEX")); run npm run build:native:android && npm run cap:sync:android" >&2; exit 1
+    # Only the store's own build is released: vite writes in index.html which one it is (web/release-flags.ts).
+    if ! grep -q 'name="muslim-flags" content="store"' "$INDEX"; then
+      echo "android-build: not the store's build ($(grep -o 'name="muslim-flags"[^>]*' "$INDEX" || echo 'no mark: built before it')); run npm run build:native:android && npm run cap:sync:android" >&2; exit 1
     fi
     export IMUSLIM_UPLOAD_STORE="${IMUSLIM_UPLOAD_STORE:-$HOME/keys/i-muslim-upload.jks}"
     [ -f "$IMUSLIM_UPLOAD_STORE" ] || { echo "android-build: no upload key at $IMUSLIM_UPLOAD_STORE" >&2; exit 1; }

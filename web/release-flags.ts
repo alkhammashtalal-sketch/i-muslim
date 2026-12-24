@@ -3,6 +3,7 @@
 // run is made with the same ones. RELEASE_FLAGS names the set, «store» when it is not given; a switch already in the
 // environment wins (a trial), and is told apart by trialOf, which marks a native build that is not what ships.
 import FLAGS from './release-flags.json' with { type: 'json' }
+import { NATIVE_API_DEFAULT } from './native-build.ts'
 
 export type FlagSet = 'store' | 'premium'
 type Env = Record<string, string | undefined>
@@ -16,12 +17,19 @@ export function applyReleaseFlags(env: Env): FlagSet {
   return name
 }
 
-/** What this build has that the store's does not, «VITE_X=on VITE_SKY_TEST=1», or '' for the store's own. */
-export function trialOf(env: Env): string {
+/** What this build has that the store's does not, «VITE_X=on VITE_SKY_TEST=1», or '' for the store's own. A native build
+ *  gives the server it was made with too (`apiBase`): test answers or another server are a trial as much as a switch. */
+export function trialOf(env: Env, apiBase?: string): string {
   const off = (v: string | undefined) => (!v || v === 'off' ? 'off' : v)
   const changed = Object.entries(SETS.store).filter(([k, v]) => off(env[k]) !== v).map(([k]) => `${k}=${off(env[k])}`)
-  return [...changed, ...FLAGS.test_only.filter((k) => env[k]).map((k) => `${k}=${env[k]}`)].join(' ')
+  const settings = [
+    ...(env.VITE_ASK_MODE ? [`VITE_ASK_MODE=${env.VITE_ASK_MODE}`] : []),
+    ...(apiBase !== undefined && apiBase !== NATIVE_API_DEFAULT ? [`VITE_API_BASE=${apiBase}`] : []),
+  ]
+  return [...changed, ...FLAGS.test_only.filter((k) => env[k]).map((k) => `${k}=${env[k]}`), ...settings].join(' ')
 }
 
-/** The mark of a native build that is a trial (web/scripts/ios-build.sh and android-build.sh refuse to ship it). */
-export const TRIAL_META = 'muslim-flags'
+/** Every native build says in its index.html which it is: «store», or what a trial has. web/scripts/ios-build.sh and
+ *  android-build.sh ship «store» alone; a copy with no mark was built before it, or by something else, and is refused. */
+export const FLAGS_META = 'muslim-flags'
+export const flagsMark = (trial: string): string => `<meta name="${FLAGS_META}" content="${trial ? `trial: ${trial.replace(/[<>"&]/g, '')}` : 'store'}" />`

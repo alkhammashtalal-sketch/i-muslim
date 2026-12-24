@@ -1,12 +1,14 @@
 // The build switches in one file (QUEUE 24 Dec 2026 15:55): web/release-flags.json, read by web/vite.config.ts for every
 // build, dev server and gate run, so what is checked is what ships.
-import { execFileSync } from 'node:child_process'
+import { execFileSync, spawnSync } from 'node:child_process'
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import FLAGS from '../../web/release-flags.json'
 import { FLAG_TABLES } from '../../web/flag-packs'
-import { applyReleaseFlags, TRIAL_META, trialOf } from '../../web/release-flags'
+import { applyReleaseFlags, FLAGS_META, flagsMark, trialOf } from '../../web/release-flags'
+import { NATIVE_API_DEFAULT } from '../../web/native-build'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
@@ -70,8 +72,39 @@ describe('every build reads it', () => {
     for (const f of ['.github/workflows/gate-web.yml', '.github/workflows/ios-duo.yml', 'web/scripts/ios-build.sh', 'web/scripts/android-build.sh']) expect(read(f), f).not.toMatch(own)
     expect(read('web/package.json')).not.toMatch(own)
   })
-  it('a trial never ships: both scripts refuse the mark vite writes', () => {
-    expect(TRIAL_META).toBe('muslim-flags')
-    for (const f of ['web/scripts/ios-build.sh', 'web/scripts/android-build.sh']) expect(read(f), f).toMatch(new RegExp(`if grep -q 'name="${TRIAL_META}"'[\\s\\S]{0,420}exit 1`))
+  it('test answers, another server, a switch or a hook make a native build a trial; the store’s own is marked «store»', () => {
+    expect(trialOf({}, NATIVE_API_DEFAULT)).toBe('')
+    expect(flagsMark('')).toBe('<meta name="muslim-flags" content="store" />')
+    expect(trialOf({ VITE_ASK_MODE: 'mock' }, NATIVE_API_DEFAULT)).toBe('VITE_ASK_MODE=mock')
+    expect(trialOf({}, 'http://localhost:8787')).toBe('VITE_API_BASE=http://localhost:8787')
+    expect(trialOf({ VITE_POLISH_ASK: 'on', VITE_SKY_TEST: '1' }, 'https://i-muslim-v11.example')).toBe('VITE_POLISH_ASK=on VITE_SKY_TEST=1 VITE_API_BASE=https://i-muslim-v11.example')
+    // whatever a switch holds, the mark stays one attribute and never reads «store»
+    expect(flagsMark('VITE_SKY_TEST="store" />')).toBe('<meta name="muslim-flags" content="trial: VITE_SKY_TEST=store /" />')
+    expect(read('web/vite.config.ts')).toContain('flagsMark(trialOf({ ...env, ...process.env }, apiBase))')
+    expect(read('web/vite.config.ts')).toMatch(/\n\s+native && buildMark,/)
+  })
+
+  // The scripts' own check, run on an index.html: the lines are cut from the script, not rewritten here.
+  const checkOf = (f: string) => read(f).match(new RegExp(`if ! grep -q 'name="${FLAGS_META}" content="store"' "\\$INDEX"; then[\\s\\S]*?\\n\\s*fi`))![0]
+  it.each(['web/scripts/ios-build.sh', 'web/scripts/android-build.sh'])('%s ships the store’s mark alone: a trial and a copy with no mark are refused', (f) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'flags-'))
+    const index = path.join(dir, 'index.html')
+    const run = (head: string) => {
+      fs.writeFileSync(index, `<html><head>${head}</head></html>`)
+      return spawnSync('bash', ['-euo', 'pipefail', '-c', `INDEX='${index}'\n${checkOf(f)}\necho shipped`], { encoding: 'utf8' })
+    }
+    expect(run(flagsMark('')).stdout).toBe('shipped\n')
+    for (const head of [flagsMark('VITE_POLISH_ASK=on'), flagsMark('VITE_ASK_MODE=mock'), '']) {
+      const r = run(head)
+      expect([r.status, r.stdout], head).toEqual([1, ''])
+      expect(r.stderr).toContain('not the store')
+    }
+    fs.rmSync(dir, { recursive: true })
+  })
+  it('an upload checks the archive itself; a deploy refuses a shell with a switch left in it', () => {
+    expect(read('web/scripts/ios-build.sh')).toContain('[ "$MODE" != upload ] || INDEX="$ARCHIVE/Products/Applications/App.app/public/index.html"')
+    const run = (env: Record<string, string>) => spawnSync('bash', ['scripts/deploy.sh', '--env', 'v11', '--rev', 'no-such-commit'], { cwd: ROOT, encoding: 'utf8', env: { PATH: process.env.PATH!, HOME: process.env.HOME!, ...env } })
+    for (const env of [{ VITE_ASK_MODE: 'mock' }, { RELEASE_FLAGS: 'premium' }]) expect(run(env).stderr).toMatch(/this shell sets/)
+    expect(run({}).stderr).not.toMatch(/this shell sets/) // it goes on, and stops at the commit that is not there
   })
 })
