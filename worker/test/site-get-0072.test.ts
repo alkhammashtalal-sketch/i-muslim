@@ -262,7 +262,18 @@ describe('the Play Store on the site (20 Dec)', () => {
     const files = ['get.html', 'en/get.html', 'app.html', ...pages(), ...fs.readdirSync(path.join(PUBLIC, 'i18n')).filter((f) => f.endsWith('.json')).map((f) => `i18n/${f}`), ...fs.readdirSync(path.join(PUBLIC, 'i18n/ai')).map((f) => `i18n/ai/${f}`)]
     expect(files.length).toBeGreaterThan(70)
     for (const f of files) {
-      const t = read(f).replace(/<!--[\s\S]*?-->/g, '')
+      let t = read(f).replace(/<!--[\s\S]*?-->/g, '')
+      // 1.4.0: one sentence names Android on purpose, the tour's widgets step (the two systems have not the same
+      // widgets); it alone is set aside, and only of that word: a testing mark in it still fails
+      if (f.startsWith('i18n/')) {
+        const d = JSON.parse(t) as { steps?: { widgets?: string[] } }
+        const said = d.steps?.widgets?.[1]
+        if (said) {
+          expect(said, f).not.toMatch(/play_state|قيد الاختبار|in testing|Google Play/i)
+          d.steps!.widgets![1] = ''
+          t = JSON.stringify(d)
+        }
+      }
       expect(t, f).not.toMatch(/play_state|قيد الاختبار|in testing|أندرويد|اندرويد|Android|Google Play/i)
     }
   })

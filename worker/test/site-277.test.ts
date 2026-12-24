@@ -8,6 +8,7 @@ import { describe, expect, it } from 'vitest'
 import { INTERFACE_LANGS } from '../../shared/langs'
 import { STYLES } from '../../web/src/v2/cards/model'
 import { MUEZZINS } from '../../web/src/native/adhan-prefs'
+import { SUHOOR_TEXT } from '../../web/src/native/suhoor-strings'
 // @ts-expect-error a plain ES module without types
 import { build, SITE } from '../../site/scripts/site-build.mjs'
 
@@ -58,7 +59,7 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
     for (const l of codes) {
       const t = T[l] as { feats: Record<string, string[]>; steps: Record<string, string[]>; app: Record<string, unknown> }
       for (const k of ['muezzins', 'meaning', 'qudsi', 'library', 'widgets', 'look']) expect(t.feats[k], `${l} feats.${k}`).toHaveLength(2)
-      for (const k of ['muezzins', 'library', 'widgets', 'look', 'home', 'adhkar', 'calendar', 'end']) expect(t.steps[k], `${l} steps.${k}`).toHaveLength(3)
+      for (const k of ['muezzins', 'library', 'widgets', 'look', 'home', 'adhkar', 'calendar', 'end', 'ramadan']) expect(t.steps[k], `${l} steps.${k}`).toHaveLength(3)
       for (const k of ['listen_h', 'listen_p', 'listen_credit', 'view_open', 'view_close', 'view_prev']) expect(typeof (t as Record<string, unknown>)[k], `${l} ${k}`).toBe('string')
       for (const k of ['listen', 'opening', 'fajr', 'qudsi', 'look', 'builder']) expect(typeof t.app[k], `${l} app.${k}`).toBe('string')
       expect(Object.keys(t.app.d as object).sort(), l).toEqual([...STYLES].sort())
@@ -67,6 +68,59 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
     }
     // the adhan's words stay Arabic in every language, never translated
     for (const l of codes) expect(JSON.stringify(S[l].steps.muezzins), l).toContain('الصلاة خير من النوم')
+  })
+
+  it('«رمضان» in the tour (1.4.0): its words in every language, the alarm named as the app names it, the Arabic as decided', () => {
+    type Steps = { steps: Record<string, string[]>; feats: Record<string, string[]>; web_ad_not: string }
+    const AI = ['kk', 'kmr', 'ky', 'sq', 'tg', 'tk']
+    for (const l of [...INTERFACE_LANGS, ...AI]) {
+      const t = T[l] as unknown as Steps
+      expect(t.steps.ramadan, l).toHaveLength(3)
+      for (const x of t.steps.ramadan) expect(x.trim(), l).not.toBe('')
+      expect(JSON.stringify([t.steps.ramadan, t.steps.widgets, t.web_ad_not]), l).not.toMatch(/[!！¡]/)
+      if (AI.includes(l)) continue // the app has no such language: no name of its own to follow
+      const pack = path.join(ROOT, `web/src/i18n/packs/${l}.json`)
+      // the app's ten are in the table itself, the later ones in their packs (the table answers English until one is loaded)
+      const name = fs.existsSync(pack) && !['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'].includes(l) ? (JSON.parse(fs.readFileSync(pack, 'utf8'))['web/src/native/suhoor-strings.ts#SUHOOR_TEXT'] as { name: string }).name : SUHOOR_TEXT[l].name
+      expect(t.steps.ramadan[1], l).toContain(name)
+    }
+    const ar = T.ar as unknown as Steps
+    expect(ar.steps.ramadan).toEqual([
+      'رمضان في صفحة واحدة',
+      'الوقت الباقي على الإفطار، وما يُقال عنده بمرجعه، ومواقيت الشهر كلها، وختمة تتوزع صفحاتها على ما بقي من الشهر. و«منبّه السحور» يرنّ قبل أذان الفجر بالوقت الذي تختاره، وهو مطفأ حتى تشغّله.',
+      'تعرف من أول نظرة كم بقي على الإفطار.',
+    ])
+    expect(ar.steps.widgets[1]).toBe('على الآيفون: الصلاة القادمة، ومسار الشمس، والإفطار في أيام الصيام، والأذكار، والحديث القدسي، وآية اليوم، ومنها ما يظهر على شاشة القفل والساعة. وعلى أندرويد: الصلاة القادمة، ومواقيت اليوم، والتاريخ، وآية اليوم، وحديث اليوم، والمسبحة، والأذكار.')
+    expect(ar.feats.widgets[1]).toBe('الصلاة القادمة، والأذكار، وآية اليوم')
+    expect(ar.web_ad_not).toBe('ويبقى للتطبيق المحمّل وحده: الأذان بأصوات المؤذنين، وتذكير الأذكار والصيام، والودجت.')
+  })
+
+  it('«رمضان» is in the tour only where its picture is: never an empty phone, never another language’s picture', () => {
+    const app = fs.readFileSync(path.join(PUBLIC, 'app.js'), 'utf8')
+    // the list the page reads is the files on disk, and each has its height and top colour (tour-shots.mjs writes both)
+    const onDisk = INTERFACE_LANGS.filter((l) => fs.existsSync(path.join(PUBLIC, 'img/s', `${l}-ramadan.webp`)))
+    expect(facts.ramadan).toEqual([...onDisk])
+    const meta = JSON.parse(app.match(/^var META = (.*);$/m)![1]) as Record<string, unknown>
+    for (const l of onDisk) expect(meta[`${l}-ramadan`], l).toBeTruthy()
+    // the page's own rule, run as it is written
+    const steps = app.match(/^var STEPS = \[[\s\S]*?\n\];/m)![0]
+    const rule = app.slice(app.indexOf('var ALL_STEPS = STEPS;'), app.indexOf('var VIEW = '))
+    const here = (lang: string, have: string[], metas = have) =>
+      new Function('TL', 'FACTS', 'META', 'RTL', `${steps}\n${rule}\nstepsHere(); return STEPS.map(function (s) { return s.id })`)(
+        () => lang,
+        { langs: [...INTERFACE_LANGS], ramadan: have },
+        Object.fromEntries(metas.map((l) => [`${l}-ramadan`, { h: 878 }])),
+        { ar: 1, ur: 1, fa: 1, ps: 1, ku: 1 },
+      ) as string[]
+    for (const l of INTERFACE_LANGS) {
+      expect(here(l, []), l).not.toContain('ramadan')
+      expect(here(l, ['ar', 'en'].filter((x) => x !== l)).includes('ramadan'), l).toBe(false)
+      expect(here(l, [l]).indexOf('ramadan'), l).toBe(here(l, [l]).indexOf('home') + 1)
+      expect(here(l, [l], []), l).not.toContain('ramadan')
+    }
+    expect(here('kk', ['en'])).toContain('ramadan') // a language the app has not: English screens, as its other steps
+    expect(here('kk', ['ar'])).not.toContain('ramadan')
+    expect(app).toMatch(/function renderStatic\(\) \{\n\s+stepsHere\(\);/)
   })
 
   it('each language’s page: its own address, preview and texts; the 32 in the sitemap', () => {

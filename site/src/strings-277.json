@@ -20,7 +20,7 @@
    ],
    "widgets": [
     "الودجت",
-    "مسار الشمس، والأذكار بأقسامها، وشاشة القفل"
+    "الصلاة القادمة، والأذكار، وآية اليوم"
    ],
    "look": [
     "{look}",
@@ -36,6 +36,11 @@
     "يومك في صفحة واحدة",
     "«السماء في المحراب» تتبع ساعتك، وفيها مسار الشمس بأوقات الصلاة، والقبلة. وتحتها الصلاة القادمة بنهاية وقتها ومصدره، والحديث القدسي لليوم، ونصوص يومك.",
     "كل شيء على بُعد لمسة من الصفحة الرئيسية."
+   ],
+   "ramadan": [
+    "رمضان في صفحة واحدة",
+    "الوقت الباقي على الإفطار، وما يُقال عنده بمرجعه، ومواقيت الشهر كلها، وختمة تتوزع صفحاتها على ما بقي من الشهر. و«منبّه السحور» يرنّ قبل أذان الفجر بالوقت الذي تختاره، وهو مطفأ حتى تشغّله.",
+    "تعرف من أول نظرة كم بقي على الإفطار."
    ],
    "muezzins": [
     "الأذان بصوت من تختار",
@@ -54,7 +59,7 @@
    ],
    "widgets": [
     "ودجت على شاشتك",
-    "مسار الشمس بأوقات الصلاة، والصلاة القادمة، والأذكار بأقسامها، والحديث القدسي، وآية اليوم، وعلى شاشة القفل أيضًا.",
+    "على الآيفون: الصلاة القادمة، ومسار الشمس، والإفطار في أيام الصيام، والأذكار، والحديث القدسي، وآية اليوم، ومنها ما يظهر على شاشة القفل والساعة. وعلى أندرويد: الصلاة القادمة، ومواقيت اليوم، والتاريخ، وآية اليوم، وحديث اليوم، والمسبحة، والأذكار.",
     "يومك على الشاشة الرئيسية دون أن تفتح التطبيق."
    ],
    "look": [
@@ -79,7 +84,7 @@
   "view_open": "اعرض الكرت بملء الشاشة",
   "view_close": "إغلاق",
   "view_prev": "السابق",
-  "web_ad_not": "ويبقى للتطبيق المحمّل وحده: الأذان بأصوات المؤذنين، وتذكير الأذكار والصيام، والودجت على الشاشة الرئيسية وشاشة القفل.",
+  "web_ad_not": "ويبقى للتطبيق المحمّل وحده: الأذان بأصوات المؤذنين، وتذكير الأذكار والصيام، والودجت.",
   "ch": {
    "day": "يومك"
   }
@@ -104,7 +109,7 @@
    ],
    "widgets": [
     "Widgets",
-    "The sun’s path, adhkar by section, the Lock Screen"
+    "Next prayer, adhkar, ayah of the day"
    ],
    "look": [
     "{look}",
@@ -120,6 +125,11 @@
     "Your day on one page",
     "“The sky in the mihrab” follows your hour, with the sun’s path through the prayer times and the qibla. Below it, the next prayer with when it ends and its source, the qudsi hadith of the day, and the day’s texts.",
     "Everything is one tap from home."
+   ],
+   "ramadan": [
+    "Ramadan on one page",
+    "The time left to iftar, what is said at iftar with its reference, the prayer times of the whole month, and a khatma whose pages are spread over what is left of the month. The “Suhoor alarm” rings before the Fajr adhan, as long before it as you choose, and it stays off until you turn it on.",
+    "You see at first glance how long is left until iftar."
    ],
    "muezzins": [
     "The adhan in the voice you choose",
@@ -138,7 +148,7 @@
    ],
    "widgets": [
     "Widgets on your screen",
-    "The sun’s path with the prayer times, the next prayer, adhkar by section, the qudsi hadith and the ayah of the day, on the Lock Screen too.",
+    "On iPhone: Next prayer, Sun path, Iftar on fasting days, Adhkar, the Qudsi hadith of the day and the Ayah of the day, some of them on the Lock Screen and the watch too. On Android: Next prayer, Today’s times, Date, Ayah of the day, Hadith of the day, Tasbih and Adhkar.",
     "Your day on the Home Screen, without opening the app."
    ],
    "look": [
@@ -163,7 +173,7 @@
   "view_open": "View the card full screen",
   "view_close": "Close",
   "view_prev": "Previous",
-  "web_ad_not": "Only in the installed app: the adhan in the muezzins’ voices, adhkar and fasting reminders, and widgets on the Home Screen and Lock Screen."
+  "web_ad_not": "Only in the installed app: the adhan in the muezzins’ voices, adhkar and fasting reminders, and widgets."
  },
  "ur": {
   "feats": {
@@ -185,7 +195,7 @@
    ],
    "widgets": [
     "وجیٹس",
-    "سورج کا راستہ، حصوں میں اذکار، لاک اسکرین"
+    "اگلی نماز، اذکار، آج کی آیت"
    ],
    "look": [
     "{look}",
@@ -201,6 +211,11 @@
     "آپ کا دن ایک صفحے پر",
     "«محراب میں آسمان» آپ کے وقت کے ساتھ بدلتا ہے، اس میں نمازوں کے اوقات کے ساتھ سورج کا راستہ اور قبلہ ہے۔ اس کے نیچے اگلی نماز اس کے وقت کے اختتام اور ماخذ کے ساتھ، آج کی حدیثِ قدسی، اور دن کے متون۔",
     "ہر چیز ہوم سے ایک لمس کے فاصلے پر۔"
+   ],
+   "ramadan": [
+    "رمضان ایک صفحے پر",
+    "افطار تک باقی وقت، افطار کے وقت کہے جانے والے الفاظ حوالے کے ساتھ، پورے مہینے کے نماز کے اوقات، اور ختمِ قرآن جس کے صفحات مہینے کے باقی دنوں میں تقسیم ہوتے ہیں۔ «سحری کا الارم» فجر کی اذان سے اتنی دیر پہلے بجتا ہے جتنی آپ منتخب کریں، اور جب تک آپ اسے چالو نہ کریں، بند رہتا ہے۔",
+    "پہلی نظر میں معلوم ہو جاتا ہے کہ افطار میں کتنا وقت باقی ہے۔"
    ],
    "muezzins": [
     "اذان اس آواز میں جو آپ چنیں",
@@ -219,7 +234,7 @@
    ],
    "widgets": [
     "آپ کی اسکرین پر وجیٹس",
-    "نمازوں کے اوقات کے ساتھ سورج کا راستہ، اگلی نماز، حصوں میں اذکار، حدیثِ قدسی اور آج کی آیت، لاک اسکرین پر بھی۔",
+    "آئی فون پر: اگلی نماز، سورج کا راستہ، روزے کے دنوں میں افطار، اذکار، آج کی حدیثِ قدسی اور آج کی آیت، ان میں سے کچھ لاک اسکرین اور گھڑی پر بھی۔ اور اینڈرائیڈ پر: اگلی نماز، آج کے اوقات، تاریخ، آج کی آیت، آج کی حدیث، تسبیح اور اذکار۔",
     "ایپ کھولے بغیر آپ کا دن ہوم اسکرین پر۔"
    ],
    "look": [
@@ -244,7 +259,7 @@
   "view_open": "کارڈ پوری اسکرین پر دیکھیں",
   "view_close": "بند کریں",
   "view_prev": "پچھلا",
-  "web_ad_not": "صرف انسٹال شدہ ایپ میں: مؤذنوں کی آواز میں اذان، اذکار اور روزوں کی یاد دہانی، اور ہوم اسکرین اور لاک اسکرین کے وجیٹس۔"
+  "web_ad_not": "صرف انسٹال شدہ ایپ میں: مؤذنوں کی آواز میں اذان، اذکار اور روزوں کی یاد دہانی، اور وجیٹس۔"
  },
  "id": {
   "feats": {
@@ -266,7 +281,7 @@
    ],
    "widgets": [
     "Widget",
-    "Lintasan matahari, zikir per bagian, layar kunci"
+    "Salat berikutnya, zikir, ayat hari ini"
    ],
    "look": [
     "{look}",
@@ -282,6 +297,11 @@
     "Harimu dalam satu halaman",
     "“Langit di mihrab” mengikuti jammu, dengan lintasan matahari melewati waktu salat dan arah kiblat. Di bawahnya, salat berikutnya beserta akhir waktunya dan sumbernya, hadis qudsi hari ini, dan teks harianmu.",
     "Semua hanya satu sentuhan dari beranda."
+   ],
+   "ramadan": [
+    "Ramadan dalam satu halaman",
+    "Sisa waktu hingga berbuka, bacaan saat berbuka beserta rujukannya, waktu salat sebulan penuh, dan khatam yang halamannya dibagi ke sisa hari bulan ini. “Alarm sahur” berbunyi sebelum azan Subuh, selang waktunya Anda pilih sendiri, dan alarm ini mati sampai Anda menyalakannya.",
+    "Sekali pandang, Anda tahu berapa lama lagi waktu berbuka."
    ],
    "muezzins": [
     "Azan dengan suara pilihanmu",
@@ -300,7 +320,7 @@
    ],
    "widgets": [
     "Widget di layarmu",
-    "Lintasan matahari dengan waktu salat, salat berikutnya, zikir per bagian, hadis qudsi, dan ayat hari ini, juga di layar kunci.",
+    "Di iPhone: Salat berikutnya, Jalur matahari, Berbuka pada hari puasa, Zikir, Hadis qudsi hari ini, dan Ayat hari ini, sebagian juga di layar kunci dan jam. Di Android: Salat berikutnya, Waktu salat hari ini, Tanggal, Ayat hari ini, Hadis hari ini, Tasbih, dan Zikir.",
     "Harimu di layar utama tanpa membuka aplikasi."
    ],
    "look": [
@@ -325,7 +345,7 @@
   "view_open": "Lihat kartu layar penuh",
   "view_close": "Tutup",
   "view_prev": "Sebelumnya",
-  "web_ad_not": "Hanya di aplikasi yang terpasang: azan dengan suara para muazin, pengingat zikir dan puasa, serta widget di layar utama dan layar kunci."
+  "web_ad_not": "Hanya di aplikasi yang terpasang: azan dengan suara para muazin, pengingat zikir dan puasa, serta widget."
  },
  "ms": {
   "feats": {
@@ -347,7 +367,7 @@
    ],
    "widgets": [
     "Widget",
-    "Laluan matahari, zikir mengikut bahagian, skrin kunci"
+    "Solat seterusnya, zikir, ayat hari ini"
    ],
    "look": [
     "{look}",
@@ -363,6 +383,11 @@
     "Hari anda dalam satu halaman",
     "“Langit dalam mihrab” mengikut jam anda, dengan laluan matahari melalui waktu solat dan arah kiblat. Di bawahnya, solat seterusnya dengan akhir waktunya dan sumbernya, hadis qudsi hari ini, dan teks harian anda.",
     "Semuanya hanya satu sentuhan dari laman utama."
+   ],
+   "ramadan": [
+    "Ramadan dalam satu halaman",
+    "Baki masa hingga berbuka, bacaan ketika berbuka beserta rujukannya, waktu solat sepanjang bulan, dan khatam yang halamannya dibahagikan kepada baki hari bulan ini. “Penggera sahur” berbunyi sebelum azan Subuh, pada tempoh yang anda pilih, dan ia dimatikan sehingga anda menghidupkannya.",
+    "Sekali pandang, anda tahu berapa lama lagi sebelum berbuka."
    ],
    "muezzins": [
     "Azan dengan suara pilihan anda",
@@ -381,7 +406,7 @@
    ],
    "widgets": [
     "Widget pada skrin anda",
-    "Laluan matahari dengan waktu solat, solat seterusnya, zikir mengikut bahagian, hadis qudsi dan ayat hari ini, juga pada skrin kunci.",
+    "Pada iPhone: Solat seterusnya, Laluan matahari, Berbuka pada hari puasa, Zikir, Hadis qudsi hari ini dan Ayat hari ini, sebahagiannya juga pada skrin kunci dan jam. Pada Android: Solat seterusnya, Waktu solat hari ini, Tarikh, Ayat hari ini, Hadis hari ini, Tasbih dan Zikir.",
     "Hari anda di skrin utama tanpa membuka aplikasi."
    ],
    "look": [
@@ -406,7 +431,7 @@
   "view_open": "Lihat kad skrin penuh",
   "view_close": "Tutup",
   "view_prev": "Sebelumnya",
-  "web_ad_not": "Hanya dalam aplikasi yang dipasang: azan dengan suara para muazin, peringatan zikir dan puasa, serta widget di skrin utama dan skrin kunci."
+  "web_ad_not": "Hanya dalam aplikasi yang dipasang: azan dengan suara para muazin, peringatan zikir dan puasa, serta widget."
  },
  "tr": {
   "feats": {
@@ -428,7 +453,7 @@
    ],
    "widgets": [
     "Widget’lar",
-    "Güneşin yolu, bölümlere ayrılmış zikirler, kilit ekranı"
+    "Sıradaki namaz, zikirler, günün ayeti"
    ],
    "look": [
     "{look}",
@@ -444,6 +469,11 @@
     "Günün tek sayfada",
     "“Mihraptaki gökyüzü” saatine göre değişir; içinde namaz vakitleriyle güneşin yolu ve kıble var. Altında bir sonraki namaz, vaktinin bitişi ve kaynağıyla, günün kutsî hadisi ve günün metinleri.",
     "Her şey ana sayfadan bir dokunuş uzakta."
+   ],
+   "ramadan": [
+    "Ramazan tek sayfada",
+    "İftara kalan süre, iftarda söylenen sözler kaynağıyla birlikte, bütün ayın namaz vakitleri ve sayfaları ayın kalan günlerine paylaştırılan bir hatim. “Sahur alarmı” sabah ezanından, seçtiğiniz süre kadar önce çalar; siz açana kadar kapalıdır.",
+    "İftara ne kadar kaldığını ilk bakışta görürsün."
    ],
    "muezzins": [
     "Ezan, seçtiğin sesle",
@@ -462,7 +492,7 @@
    ],
    "widgets": [
     "Ekranında widget’lar",
-    "Namaz vakitleriyle güneşin yolu, sıradaki namaz, bölümlere ayrılmış zikirler, kutsî hadis ve günün ayeti; kilit ekranında da.",
+    "iPhone’da: Sıradaki namaz, Güneşin yolu, oruç günlerinde İftar, Zikirler, Günün kutsî hadisi ve Günün ayeti; bunlardan bazıları kilit ekranında ve saatte de görünür. Android’de: Sıradaki namaz, Bugünün vakitleri, Tarih, Günün ayeti, Günün hadisi, Tesbih ve Zikirler.",
     "Uygulamayı açmadan günün ana ekranda."
    ],
    "look": [
@@ -487,7 +517,7 @@
   "view_open": "Kartı tam ekran gör",
   "view_close": "Kapat",
   "view_prev": "Önceki",
-  "web_ad_not": "Yalnızca yüklü uygulamada: müezzinlerin sesiyle ezan, zikir ve oruç hatırlatmaları, ana ekran ve kilit ekranı widget’ları."
+  "web_ad_not": "Yalnızca yüklü uygulamada: müezzinlerin sesiyle ezan, zikir ve oruç hatırlatmaları ve widget’lar."
  },
  "fr": {
   "feats": {
@@ -509,7 +539,7 @@
    ],
    "widgets": [
     "Widgets",
-    "La course du soleil, les adhkar par section, l’écran verrouillé"
+    "Prochaine prière, adhkar, verset du jour"
    ],
    "look": [
     "{look}",
@@ -525,6 +555,11 @@
     "Votre journée sur une seule page",
     "« Le ciel dans le mihrab » suit votre heure, avec la course du soleil à travers les horaires de prière et la qibla. En dessous, la prochaine prière avec l’heure où elle prend fin et sa source, le hadith qudsi du jour et les textes de la journée.",
     "Tout est à une touche de l’accueil."
+   ],
+   "ramadan": [
+    "Le Ramadan sur une seule page",
+    "Le temps restant jusqu’à l’iftar, ce que l’on dit à l’iftar avec sa référence, les horaires de prière de tout le mois, et une khatma dont les pages sont réparties sur ce qui reste du mois. L’« Alarme du suhour » sonne avant l’adhan du Fajr, avec l’avance que vous choisissez, et reste désactivée tant que vous ne l’activez pas.",
+    "D’un coup d’œil, vous savez combien de temps il reste avant l’iftar."
    ],
    "muezzins": [
     "L’adhan à la voix que vous choisissez",
@@ -543,7 +578,7 @@
    ],
    "widgets": [
     "Des widgets sur votre écran",
-    "La course du soleil avec les horaires de prière, la prochaine prière, les adhkar par section, le hadith qudsi et le verset du jour, sur l’écran verrouillé aussi.",
+    "Sur iPhone : Prochaine prière, Trajectoire du soleil, Iftar les jours de jeûne, Invocations, Hadith qudsi du jour et Verset du jour, certains aussi sur l’écran verrouillé et sur la montre. Sur Android : Prochaine prière, Horaires du jour, Date, Verset du jour, Hadith du jour, Tasbih et Invocations.",
     "Votre journée sur l’écran d’accueil, sans ouvrir l’application."
    ],
    "look": [
@@ -568,7 +603,7 @@
   "view_open": "Voir la carte en plein écran",
   "view_close": "Fermer",
   "view_prev": "Précédent",
-  "web_ad_not": "Seulement dans l’application installée : l’adhan à la voix des muezzins, les rappels des adhkar et du jeûne, et les widgets de l’écran d’accueil et de l’écran verrouillé."
+  "web_ad_not": "Seulement dans l’application installée : l’adhan à la voix des muezzins, les rappels des adhkar et du jeûne, et les widgets."
  },
  "es": {
   "feats": {
@@ -590,7 +625,7 @@
    ],
    "widgets": [
     "Widgets",
-    "El recorrido del sol, los adhkar por sección, la pantalla de bloqueo"
+    "Próxima oración, adhkar, aleya del día"
    ],
    "look": [
     "{look}",
@@ -606,6 +641,11 @@
     "Tu día en una sola página",
     "«El cielo en el mihrab» sigue tu hora, con el recorrido del sol por los horarios de oración y la alquibla. Debajo, la próxima oración con la hora en que termina y su fuente, el hadiz qudsi del día y los textos de tu día.",
     "Todo a un toque del inicio."
+   ],
+   "ramadan": [
+    "Ramadán en una sola página",
+    "El tiempo que falta para el iftar, lo que se dice en el iftar con su referencia, los horarios de oración de todo el mes y una jatma cuyas páginas se reparten entre los días que quedan del mes. La «Alarma del suhur» suena antes del adhan del Fajr, con la antelación que elijas, y está desactivada hasta que la actives.",
+    "De un vistazo sabes cuánto falta para el iftar."
    ],
    "muezzins": [
     "El adhan con la voz que elijas",
@@ -624,7 +664,7 @@
    ],
    "widgets": [
     "Widgets en tu pantalla",
-    "El recorrido del sol con los horarios de oración, la próxima oración, los adhkar por sección, el hadiz qudsi y la aleya del día, también en la pantalla de bloqueo.",
+    "En iPhone: Próxima oración, Trayectoria del sol, Iftar en los días de ayuno, Adhkar, Hadiz qudsi del día y Aleya del día, algunos también en la pantalla de bloqueo y en el reloj. En Android: Próxima oración, Horarios de hoy, Fecha, Aleya del día, Hadiz del día, Tasbih y Adhkar.",
     "Tu día en la pantalla de inicio, sin abrir la aplicación."
    ],
    "look": [
@@ -649,7 +689,7 @@
   "view_open": "Ver la tarjeta a pantalla completa",
   "view_close": "Cerrar",
   "view_prev": "Anterior",
-  "web_ad_not": "Solo en la aplicación instalada: el adhan con la voz de los almuédanos, los recordatorios de adhkar y ayuno, y los widgets de la pantalla de inicio y de bloqueo."
+  "web_ad_not": "Solo en la aplicación instalada: el adhan con la voz de los almuédanos, los recordatorios de adhkar y ayuno, y los widgets."
  },
  "bn": {
   "feats": {
@@ -671,7 +711,7 @@
    ],
    "widgets": [
     "উইজেট",
-    "সূর্যের পথ, ভাগে ভাগে যিকির, লক স্ক্রিন"
+    "পরবর্তী নামাজ, যিকির, আজকের আয়াত"
    ],
    "look": [
     "{look}",
@@ -687,6 +727,11 @@
     "আপনার দিন এক পাতায়",
     "“মিহরাবে আকাশ” আপনার সময়ের সাথে বদলায়, তাতে নামাজের সময়ের সাথে সূর্যের পথ আর কিবলা। নিচে পরবর্তী নামাজ, তার সময় কখন শেষ ও তার উৎস, আজকের হাদীসে কুদসী, আর দিনের পাঠ।",
     "সবকিছু হোম থেকে এক স্পর্শ দূরে।"
+   ],
+   "ramadan": [
+    "এক পাতায় রমজান",
+    "ইফতার পর্যন্ত বাকি সময়, ইফতারের সময় যা বলা হয় তা সূত্রসহ, পুরো মাসের নামাজের সময়সূচি, আর একটি খতম, যার পৃষ্ঠাগুলো মাসের বাকি দিনগুলোতে ভাগ করা থাকে। «সাহরির অ্যালার্ম» ফজরের আজানের আগে বাজে, কতক্ষণ আগে তা আপনিই বেছে নেন, আর আপনি চালু না করা পর্যন্ত এটি বন্ধ থাকে।",
+    "প্রথম দেখাতেই জানতে পারেন ইফতারের আর কত বাকি।"
    ],
    "muezzins": [
     "আপনার বেছে নেওয়া কণ্ঠে আজান",
@@ -705,7 +750,7 @@
    ],
    "widgets": [
     "আপনার স্ক্রিনে উইজেট",
-    "নামাজের সময়ের সাথে সূর্যের পথ, পরবর্তী নামাজ, ভাগে ভাগে যিকির, হাদীসে কুদসী ও আজকের আয়াত, লক স্ক্রিনেও।",
+    "আইফোনে: পরবর্তী নামাজ, সূর্যের পথ, রোজার দিনে ইফতার, যিকির, আজকের হাদীসে কুদসী ও আজকের আয়াত; এর কিছু লক স্ক্রিন ও ঘড়িতেও দেখা যায়। অ্যান্ড্রয়েডে: পরবর্তী নামাজ, আজকের সময়সূচি, তারিখ, আজকের আয়াত, আজকের হাদীস, তাসবিহ ও যিকির।",
     "অ্যাপ না খুলেই আপনার দিন হোম স্ক্রিনে।"
    ],
    "look": [
@@ -730,7 +775,7 @@
   "view_open": "কার্ডটি পূর্ণ স্ক্রিনে দেখুন",
   "view_close": "বন্ধ করুন",
   "view_prev": "আগের",
-  "web_ad_not": "শুধু ইনস্টল করা অ্যাপে: মুয়াজ্জিনদের কণ্ঠে আজান, যিকির ও রোজার রিমাইন্ডার, আর হোম স্ক্রিন ও লক স্ক্রিনের উইজেট।"
+  "web_ad_not": "শুধু ইনস্টল করা অ্যাপে: মুয়াজ্জিনদের কণ্ঠে আজান, যিকির ও রোজার রিমাইন্ডার, আর উইজেট।"
  },
  "hi": {
   "feats": {
@@ -752,7 +797,7 @@
    ],
    "widgets": [
     "विजेट",
-    "सूरज का रास्ता, हिस्सों में अज़कार, लॉक स्क्रीन"
+    "अगली नमाज़, अज़कार, आज की आयत"
    ],
    "look": [
     "{look}",
@@ -768,6 +813,11 @@
     "आपका दिन एक पन्ने पर",
     "“मेहराब में आसमान” आपके समय के साथ बदलता है, उसमें नमाज़ के समयों के साथ सूरज का रास्ता और क़िब्ला है। उसके नीचे अगली नमाज़, उसके ख़त्म होने का समय और स्रोत, आज की हदीस-ए-क़ुदसी, और दिन के पाठ।",
     "सब कुछ होम से बस एक टैप दूर।"
+   ],
+   "ramadan": [
+    "एक पेज पर रमज़ान",
+    "इफ़्तार तक बाक़ी समय, इफ़्तार के समय जो कहा जाता है वह हवाले के साथ, पूरे महीने के नमाज़ के समय, और एक ख़त्म जिसके पन्ने महीने के बाक़ी दिनों में बँटे होते हैं। «सहरी का अलार्म» फ़ज्र की अज़ान से उतना पहले बजता है, जितना आप चुनें, और जब तक आप इसे चालू न करें, यह बंद रहता है।",
+    "पहली नज़र में पता चल जाता है कि इफ़्तार में कितना समय बाक़ी है।"
    ],
    "muezzins": [
     "आपकी चुनी आवाज़ में अज़ान",
@@ -786,7 +836,7 @@
    ],
    "widgets": [
     "आपकी स्क्रीन पर विजेट",
-    "नमाज़ के समयों के साथ सूरज का रास्ता, अगली नमाज़, हिस्सों में अज़कार, हदीस-ए-क़ुदसी और आज की आयत, लॉक स्क्रीन पर भी।",
+    "आईफ़ोन पर: अगली नमाज़, सूर्य-पथ, रोज़े के दिनों में इफ़्तार, अज़कार, आज की हदीस-ए-क़ुदसी और आज की आयत; इनमें से कुछ लॉक स्क्रीन और घड़ी पर भी। एंड्रॉइड पर: अगली नमाज़, आज के समय, तारीख़, आज की आयत, आज की हदीस, तस्बीह और अज़कार।",
     "ऐप खोले बिना आपका दिन होम स्क्रीन पर।"
    ],
    "look": [
@@ -811,7 +861,7 @@
   "view_open": "कार्ड पूरी स्क्रीन पर देखें",
   "view_close": "बंद करें",
   "view_prev": "पिछला",
-  "web_ad_not": "सिर्फ़ इंस्टॉल किए गए ऐप में: मुअज़्ज़िनों की आवाज़ में अज़ान, अज़कार और रोज़ों की याद, और होम स्क्रीन व लॉक स्क्रीन के विजेट।"
+  "web_ad_not": "सिर्फ़ इंस्टॉल किए गए ऐप में: मुअज़्ज़िनों की आवाज़ में अज़ान, अज़कार और रोज़ों की याद, और विजेट।"
  },
  "fa": {
   "feats": {
@@ -833,7 +883,7 @@
    ],
    "widgets": [
     "ویجت‌ها",
-    "مسیر خورشید، اذکار بخش‌به‌بخش، صفحهٔ قفل"
+    "نماز بعدی، اذکار، آیهٔ روز"
    ],
    "look": [
     "{look}",
@@ -849,6 +899,11 @@
     "روزت در یک صفحه",
     "«آسمان در محراب» با ساعتت همراه است و مسیر خورشید را با اوقات نماز و قبله نشان می‌دهد. زیر آن نماز بعدی با پایان وقت و منبعش، حدیث قدسی امروز و متن‌های روزت.",
     "همه‌چیز یک لمس با صفحهٔ اصلی فاصله دارد."
+   ],
+   "ramadan": [
+    "رمضان در یک صفحه",
+    "زمان باقی‌مانده تا افطار، آنچه هنگام افطار گفته می‌شود همراه با منبع آن، اوقات نماز همهٔ ماه، و ختمی که صفحه‌هایش میان روزهای باقی‌ماندهٔ ماه تقسیم می‌شود. «هشدار سحری» پیش از اذان صبح، به اندازه‌ای که خودتان انتخاب کنید، زنگ می‌زند و تا آن را روشن نکنید خاموش است.",
+    "با یک نگاه می‌دانید تا افطار چقدر مانده است."
    ],
    "muezzins": [
     "اذان با صدایی که برمی‌گزینی",
@@ -867,7 +922,7 @@
    ],
    "widgets": [
     "ویجت روی صفحه‌ات",
-    "مسیر خورشید با اوقات نماز، نماز بعدی، اذکار بخش‌به‌بخش، حدیث قدسی و آیهٔ امروز، روی صفحهٔ قفل هم.",
+    "در آیفون: نماز بعدی، مسیر خورشید، افطار در روزهای روزه، اذکار، حدیث قدسی روز و آیهٔ روز؛ برخی از آن‌ها روی صفحهٔ قفل و ساعت هم دیده می‌شوند. در اندروید: نماز بعدی، اوقات امروز، تاریخ، آیهٔ روز، حدیث روز، تسبیح و اذکار.",
     "روزت روی صفحهٔ اصلی، بی‌آنکه برنامه را باز کنی."
    ],
    "look": [
@@ -892,7 +947,7 @@
   "view_open": "کارت را در تمام صفحه ببین",
   "view_close": "بستن",
   "view_prev": "قبلی",
-  "web_ad_not": "فقط در برنامهٔ نصب‌شده: اذان با صدای مؤذنان، یادآوری اذکار و روزه، و ویجت‌های صفحهٔ اصلی و صفحهٔ قفل."
+  "web_ad_not": "فقط در برنامهٔ نصب‌شده: اذان با صدای مؤذنان، یادآوری اذکار و روزه، و ویجت‌ها."
  },
  "ru": {
   "feats": {
@@ -914,7 +969,7 @@
    ],
    "widgets": [
     "Виджеты",
-    "Путь солнца, азкары по разделам, экран блокировки"
+    "Следующая молитва, азкары, аят дня"
    ],
    "look": [
     "{look}",
@@ -930,6 +985,11 @@
     "Ваш день на одной странице",
     "«Небо в михрабе» следует за вашим часом: путь солнца через времена молитв и кибла. Ниже — следующая молитва с окончанием её времени и источником, хадис кудси дня и тексты дня.",
     "Всё в одном касании от главной."
+   ],
+   "ramadan": [
+    "Рамадан на одной странице",
+    "Время, оставшееся до ифтара; слова, которые говорят при ифтаре, со ссылкой на источник; времена молитв на весь месяц и хатм, страницы которого распределены по оставшимся дням месяца. «Будильник сухура» звонит до азана фаджра за выбранное вами время и выключен, пока вы его не включите.",
+    "С первого взгляда видно, сколько осталось до ифтара."
    ],
    "muezzins": [
     "Азан голосом, который вы выберете",
@@ -948,7 +1008,7 @@
    ],
    "widgets": [
     "Виджеты на вашем экране",
-    "Путь солнца с временами молитв, следующая молитва, азкары по разделам, хадис кудси и аят дня — и на экране блокировки.",
+    "На iPhone: «Следующая молитва», «Путь солнца», «Ифтар» в дни поста, «Азкары», «Хадис кудси дня» и «Аят дня»; часть из них — и на экране блокировки и на часах. На Android: «Следующая молитва», «Время на сегодня», «Дата», «Аят дня», «Хадис дня», «Тасбих» и «Азкары».",
     "Ваш день на главном экране, не открывая приложение."
    ],
    "look": [
@@ -973,7 +1033,7 @@
   "view_open": "Открыть карточку на весь экран",
   "view_close": "Закрыть",
   "view_prev": "Назад",
-  "web_ad_not": "Только в установленном приложении: азан голосами муэдзинов, напоминания об азкарах и посте и виджеты на главном экране и экране блокировки."
+  "web_ad_not": "Только в установленном приложении: азан голосами муэдзинов, напоминания об азкарах и посте и виджеты."
  },
  "zh": {
   "feats": {
@@ -995,7 +1055,7 @@
    ],
    "widgets": [
     "小组件",
-    "太阳轨迹、分类记念词、锁定屏幕"
+    "下一番礼拜、记念词、每日经文"
    ],
    "look": [
     "{look}",
@@ -1011,6 +1071,11 @@
     "一页尽览你的一天",
     "“米哈拉布中的天空”随你的时辰变化，显示太阳经过各礼拜时间的轨迹和朝向。下方是下一番礼拜及其结束时间和来源、今日神圣圣训和当日经文。",
     "一切都在主页一点即达。"
+   ],
+   "ramadan": [
+    "一页看懂莱麦丹月",
+    "距开斋的剩余时间、开斋时所说的话语及其出处、整个月的礼拜时间，以及把页数分配到本月剩余日子的通读全经计划。“封斋饭闹钟”在晨礼宣礼前响起，提前多久由您选择；在您开启之前，它保持关闭。",
+    "一眼就知道距开斋还有多久。"
    ],
    "muezzins": [
     "用你选择的声音宣礼",
@@ -1029,7 +1094,7 @@
    ],
    "widgets": [
     "屏幕上的小组件",
-    "附礼拜时间的太阳轨迹、下一番礼拜、分类记念词、神圣圣训和今日经文，锁定屏幕上也有。",
+    "iPhone 上有：下一番礼拜、太阳轨迹、斋戒日的开斋、记念词、每日神圣圣训和每日经文，其中一些还显示在锁定屏幕和手表上。Android 上有：下一番礼拜、今日时间、日期、每日经文、每日圣训、赞念和记念词。",
     "不打开应用，主屏幕上就有你的一天。"
    ],
    "look": [
@@ -1054,7 +1119,7 @@
   "view_open": "全屏查看卡片",
   "view_close": "关闭",
   "view_prev": "上一张",
-  "web_ad_not": "仅限已安装的应用：宣礼员声音的宣礼、记念词和斋戒提醒，以及主屏幕和锁定屏幕小组件。"
+  "web_ad_not": "仅限已安装的应用：宣礼员声音的宣礼、记念词和斋戒提醒，以及小组件。"
  },
  "sw": {
   "feats": {
@@ -1076,7 +1141,7 @@
    ],
    "widgets": [
     "Wijeti",
-    "Njia ya jua, adhkari kwa sehemu, skrini iliyofungwa"
+    "Swala inayofuata, adhkari, aya ya siku"
    ],
    "look": [
     "{look}",
@@ -1092,6 +1157,11 @@
     "Siku yako katika ukurasa mmoja",
     "“Anga ndani ya mihrabu” hufuata saa yako, na njia ya jua kupitia nyakati za Swala na kibla. Chini yake, Swala inayofuata pamoja na mwisho wa wakati wake na chanzo chake, hadithi qudsi ya leo, na maandiko ya siku yako.",
     "Kila kitu kiko mguso mmoja kutoka nyumbani."
+   ],
+   "ramadan": [
+    "Ramadhani katika ukurasa mmoja",
+    "Muda uliobaki hadi futari, yanayosemwa wakati wa kufuturu pamoja na rejea yake, nyakati za Swala za mwezi mzima, na khitma ambayo kurasa zake zinagawanywa kwa siku zilizobaki za mwezi. “Kengele ya daku” hulia kabla ya adhana ya Alfajiri, kwa muda unaouchagua, na imezimwa hadi uiwashe.",
+    "Kwa mtazamo mmoja unajua muda uliobaki hadi futari."
    ],
    "muezzins": [
     "Adhana kwa sauti unayoichagua",
@@ -1110,7 +1180,7 @@
    ],
    "widgets": [
     "Wijeti kwenye skrini yako",
-    "Njia ya jua pamoja na nyakati za Swala, Swala inayofuata, adhkari kwa sehemu, hadithi qudsi na aya ya leo, hata kwenye skrini iliyofungwa.",
+    "Kwenye iPhone: Swala inayofuata, Njia ya jua, Futari siku za funga, Adhkari, Hadithi Qudsi ya siku na Aya ya siku, na baadhi yake huonekana pia kwenye skrini iliyofungwa na kwenye saa. Kwenye Android: Swala inayofuata, Nyakati za leo, Tarehe, Aya ya siku, Hadithi ya siku, Tasbihi na Adhkari.",
     "Siku yako kwenye skrini ya nyumbani bila kufungua programu."
    ],
    "look": [
@@ -1135,7 +1205,7 @@
   "view_open": "Tazama kadi kwa skrini nzima",
   "view_close": "Funga",
   "view_prev": "Iliyotangulia",
-  "web_ad_not": "Katika programu iliyosakinishwa pekee: adhana kwa sauti za waadhini, vikumbusho vya adhkari na funga, na wijeti za skrini ya nyumbani na skrini iliyofungwa."
+  "web_ad_not": "Katika programu iliyosakinishwa pekee: adhana kwa sauti za waadhini, vikumbusho vya adhkari na funga, na wijeti."
  },
  "ha": {
   "feats": {
@@ -1157,7 +1227,7 @@
    ],
    "widgets": [
     "Widget",
-    "Hanyar rana, zikirai a sassa, allon kulle"
+    "Sallah ta gaba, zikirai, ayar yini"
    ],
    "look": [
     "{look}",
@@ -1173,6 +1243,11 @@
     "Ranarka a shafi ɗaya",
     "“Sama a cikin mihrabi” tana bin lokacinka, da hanyar rana ta cikin lokutan sallah da alƙibla. A ƙarƙashinta, sallah mai zuwa da ƙarshen lokacinta da tushensa, hadisi ƙudsi na yau, da nassoshin ranarka.",
     "Komai taɓawa ɗaya ce daga shafin gida."
+   ],
+   "ramadan": [
+    "Ramadan a shafi ɗaya",
+    "Lokacin da ya rage zuwa buɗa baki, abin da ake faɗa a lokacin buɗa baki tare da madogararsa, lokutan sallah na watan gaba ɗaya, da saukar Alƙur’ani wadda aka raba shafukanta a kan sauran kwanakin watan. “Ƙararrawar sahur” tana ƙara kafin kiran sallar Asuba, da tazarar da kuka zaɓa, kuma a kashe take har sai kun kunna ta.",
+    "Daga kallo ɗaya za ku san saura nawa a yi buɗa baki."
    ],
    "muezzins": [
     "Kiran sallah da muryar da ka zaɓa",
@@ -1191,7 +1266,7 @@
    ],
    "widgets": [
     "Widget a allonka",
-    "Hanyar rana da lokutan sallah, sallah mai zuwa, zikirai a sassa, hadisi ƙudsi da ayar yau, har a allon kulle.",
+    "A iPhone: Sallah ta gaba, Hanyar rana, Buɗa baki a ranakun azumi, Zikirai, Hadisin Ƙudusi na yini da Ayar yini, wasu daga cikinsu kuma a allon kulle da agogo. A Android: Sallah ta gaba, Lokutan yau, Kwanan wata, Ayar yini, Hadisin yini, Tasbihi da Zikirai.",
     "Ranarka a allon gida ba tare da buɗe manhajar ba."
    ],
    "look": [
@@ -1216,7 +1291,7 @@
   "view_open": "Duba katin a cikakken allo",
   "view_close": "Rufe",
   "view_prev": "Na baya",
-  "web_ad_not": "A manhajar da aka saka kaɗai: kiran sallah da muryoyin ladanai, tunatarwar zikirai da azumi, da widget na allon gida da allon kulle."
+  "web_ad_not": "A manhajar da aka saka kaɗai: kiran sallah da muryoyin ladanai, tunatarwar zikirai da azumi, da widget."
  },
  "de": {
   "feats": {
@@ -1238,7 +1313,7 @@
    ],
    "widgets": [
     "Widgets",
-    "Der Lauf der Sonne, Adhkar nach Abschnitten, der Sperrbildschirm"
+    "Nächstes Gebet, Adhkar, Vers des Tages"
    ],
    "look": [
     "{look}",
@@ -1254,6 +1329,11 @@
     "Dein Tag auf einer Seite",
     "„Der Himmel im Mihrab“ folgt deiner Stunde, mit dem Lauf der Sonne durch die Gebetszeiten und der Qibla. Darunter das nächste Gebet mit dem Ende seiner Zeit und seiner Quelle, der Hadith Qudsi des Tages und die Texte deines Tages.",
     "Alles ist nur einen Tipp von der Startseite entfernt."
+   ],
+   "ramadan": [
+    "Ramadan auf einer Seite",
+    "Die Zeit bis zum Iftar, die Worte, die beim Iftar gesprochen werden, mit Quellenangabe, die Gebetszeiten des ganzen Monats und eine Khatma, deren Seiten auf die restlichen Tage des Monats verteilt sind. Der „Suhur-Wecker“ klingelt vor dem Fadschr-Adhan, mit dem Vorlauf, den du wählst, und bleibt aus, bis du ihn einschaltest.",
+    "Auf den ersten Blick weißt du, wie lange es noch bis zum Iftar ist."
    ],
    "muezzins": [
     "Der Adhan mit der Stimme deiner Wahl",
@@ -1272,7 +1352,7 @@
    ],
    "widgets": [
     "Widgets auf deinem Bildschirm",
-    "Der Lauf der Sonne mit den Gebetszeiten, das nächste Gebet, Adhkar nach Abschnitten, der Hadith Qudsi und der Vers des Tages, auch auf dem Sperrbildschirm.",
+    "Auf dem iPhone: Nächstes Gebet, Sonnenbahn, Iftar an Fastentagen, Adhkar, Hadith Qudsi des Tages und Vers des Tages, einige davon auch auf dem Sperrbildschirm und auf der Uhr. Auf Android: Nächstes Gebet, Heutige Zeiten, Datum, Vers des Tages, Hadith des Tages, Tasbih und Adhkar.",
     "Dein Tag auf dem Home-Bildschirm, ohne die App zu öffnen."
    ],
    "look": [
@@ -1297,7 +1377,7 @@
   "view_open": "Karte im Vollbild ansehen",
   "view_close": "Schließen",
   "view_prev": "Zurück",
-  "web_ad_not": "Nur in der installierten App: der Adhan mit den Stimmen der Muezzine, Erinnerungen an Adhkar und Fasten sowie Widgets auf dem Home- und dem Sperrbildschirm."
+  "web_ad_not": "Nur in der installierten App: der Adhan mit den Stimmen der Muezzine, Erinnerungen an Adhkar und Fasten sowie Widgets."
  },
  "ps": {
   "feats": {
@@ -1319,7 +1399,7 @@
    ],
    "widgets": [
     "ویجټونه",
-    "د لمر لاره، برخه‌برخه اذکار، د قلف پاڼه"
+    "راتلونکی لمونځ، اذکار، د ورځې آیت"
    ],
    "look": [
     "{look}",
@@ -1335,6 +1415,11 @@
     "ستاسو ورځ په یوه پاڼه",
     "«په محراب کې اسمان» ستاسو له ساعت سره بدلېږي، د لمانځه له وختونو سره د لمر لاره او قبله پکې ده. لاندې یې راتلونکی لمونځ د وخت له پای او سرچینې سره، د نن قدسي حدیث، او د ورځې متنونه.",
     "هر څه د کور پاڼې څخه یو لمس لرې دي."
+   ],
+   "ramadan": [
+    "رمضان په یوه پاڼه کې",
+    "تر روژه ماتي پاتې وخت، د روژه ماتي پر مهال ویل کېدونکي الفاظ له حوالې سره، د ټولې میاشتې د لمانځه وختونه، او یو ختم چې پاڼې یې د میاشتې پر پاتې ورځو وېشل کېږي. «د پېشمني الارم» د سهار له اذان مخکې په هغه وخت غږېږي چې تاسو یې ټاکئ، او تر هغه بند وي چې تاسو یې چالان کړئ.",
+    "په لومړي نظر پوهېږئ چې روژه ماتي ته څومره وخت پاتې دی."
    ],
    "muezzins": [
     "اذان په هغه غږ چې تاسو یې غوره کوئ",
@@ -1353,7 +1438,7 @@
    ],
    "widgets": [
     "ستاسو په پرده ویجټونه",
-    "د لمانځه له وختونو سره د لمر لاره، راتلونکی لمونځ، برخه‌برخه اذکار، قدسي حدیث او د نن آیت، د قلف په پاڼه هم.",
+    "په آیفون کې: راتلونکی لمونځ، د لمر لار، د روژې په ورځو کې روژه ماتی، اذکار، د ورځې قدسي حدیث او د ورځې آیت، ځینې یې د قلف په پاڼه او ساعت کې هم. په انډرایډ کې: راتلونکی لمونځ، د نن وختونه، نېټه، د ورځې آیت، د ورځې حدیث، تسبیح او اذکار.",
     "ستاسو ورځ د کور په پرده، پرته له دې چې اپ پرانیزئ."
    ],
    "look": [
@@ -1378,7 +1463,7 @@
   "view_open": "کارت په بشپړه پرده وګورئ",
   "view_close": "بندول",
   "view_prev": "مخکینی",
-  "web_ad_not": "یوازې په نصب شوي اپ کې: د مؤذنانو په غږ اذان، د اذکارو او روژې یادونې، او د کور پردې او قلف پاڼې ویجټونه."
+  "web_ad_not": "یوازې په نصب شوي اپ کې: د مؤذنانو په غږ اذان، د اذکارو او روژې یادونې، او ویجټونه."
  },
  "uz": {
   "feats": {
@@ -1400,7 +1485,7 @@
    ],
    "widgets": [
     "Виджетлар",
-    "Қуёш йўли, бўлимлар бўйича зикрлар, қулф экрани"
+    "Навбатдаги намоз, зикрлар, кун ояти"
    ],
    "look": [
     "{look}",
@@ -1416,6 +1501,11 @@
     "Кунингиз бир саҳифада",
     "«Меҳробдаги осмон» соатингизга эргашади: намоз вақтлари орқали қуёш йўли ва қибла. Остида кейинги намоз вақтининг тугаши ва манбаи билан, бугунги қудсий ҳадис ва кун матнлари.",
     "Ҳаммаси бош саҳифадан бир босиш узоқликда."
+   ],
+   "ramadan": [
+    "Рамазон бир саҳифада",
+    "Ифторгача қолган вақт, ифторда айтиладиган сўзлар манбаси билан, бутун ойнинг намоз вақтлари ва саҳифалари ойнинг қолган кунларига тақсимланадиган хатм. «Саҳарлик будильниги» бомдод азонидан ўзингиз танлаган вақт олдин жиринглайди ва сиз ёқмагунингизча ўчиқ туради.",
+    "Ифторгача қанча қолганини бир қарашда биласиз."
    ],
    "muezzins": [
     "Азон сиз танлаган овозда",
@@ -1434,7 +1524,7 @@
    ],
    "widgets": [
     "Экранингизда виджетлар",
-    "Намоз вақтлари билан қуёш йўли, кейинги намоз, бўлимлар бўйича зикрлар, қудсий ҳадис ва кун ояти, қулф экранида ҳам.",
+    "iPhone’да: Навбатдаги намоз, Қуёш йўли, рўза кунларида Ифтор, Зикрлар, Кун қудсий ҳадиси ва Кун ояти; улардан айримлари қулф экрани ва соатда ҳам кўринади. Android’да: Навбатдаги намоз, Бугунги вақтлар, Сана, Кун ояти, Кун ҳадиси, Тасбеҳ ва Зикрлар.",
     "Иловани очмасдан кунингиз бош экранда."
    ],
    "look": [
@@ -1459,7 +1549,7 @@
   "view_open": "Картани тўлиқ экранда кўриш",
   "view_close": "Ёпиш",
   "view_prev": "Олдинги",
-  "web_ad_not": "Фақат ўрнатилган иловада: муаззинлар овозида азон, зикр ва рўза эслатмалари, бош экран ва қулф экрани виджетлари."
+  "web_ad_not": "Фақат ўрнатилган иловада: муаззинлар овозида азон, зикр ва рўза эслатмалари ҳамда виджетлар."
  },
  "bs": {
   "feats": {
@@ -1481,7 +1571,7 @@
    ],
    "widgets": [
     "Widgeti",
-    "Put sunca, zikrovi po dijelovima, zaključani ekran"
+    "Sljedeći namaz, zikrovi, ajet dana"
    ],
    "look": [
     "{look}",
@@ -1497,6 +1587,11 @@
     "Tvoj dan na jednoj stranici",
     "„Nebo u mihrabu“ prati tvoj sat, s putem sunca kroz namaska vremena i kiblom. Ispod je sljedeći namaz s krajem njegovog vremena i izvorom, hadis kudsi dana i tekstovi tvog dana.",
     "Sve je na jedan dodir od početne."
+   ],
+   "ramadan": [
+    "Ramazan na jednoj stranici",
+    "Vrijeme preostalo do iftara, ono što se govori pri iftaru, s izvorom, namaska vremena za cijeli mjesec i hatma čije su stranice raspoređene na preostale dane mjeseca. „Alarm za sehur“ zvoni prije sabahskog ezana, onoliko ranije koliko odabereš, i isključen je dok ga ne uključiš.",
+    "Na prvi pogled znaš koliko je ostalo do iftara."
    ],
    "muezzins": [
     "Ezan glasom koji odabereš",
@@ -1515,7 +1610,7 @@
    ],
    "widgets": [
     "Widgeti na tvom ekranu",
-    "Put sunca s namaskim vremenima, sljedeći namaz, zikrovi po dijelovima, hadis kudsi i ajet dana, i na zaključanom ekranu.",
+    "Na iPhoneu: Sljedeći namaz, Putanja sunca, Iftar u danima posta, Zikrovi, Hadis kudsi dana i Ajet dana, neki od njih i na zaključanom ekranu i satu. Na Androidu: Sljedeći namaz, Današnja vremena, Datum, Ajet dana, Hadis dana, Tespih i Zikrovi.",
     "Tvoj dan na početnom ekranu, bez otvaranja aplikacije."
    ],
    "look": [
@@ -1540,7 +1635,7 @@
   "view_open": "Pogledaj karticu preko cijelog ekrana",
   "view_close": "Zatvori",
   "view_prev": "Prethodna",
-  "web_ad_not": "Samo u instaliranoj aplikaciji: ezan glasovima mujezina, podsjetnici za zikrove i post te widgeti na početnom i zaključanom ekranu."
+  "web_ad_not": "Samo u instaliranoj aplikaciji: ezan glasovima mujezina, podsjetnici za zikrove i post te widgeti."
  },
  "so": {
   "feats": {
@@ -1562,7 +1657,7 @@
    ],
    "widgets": [
     "Widget-yada",
-    "Socodka qorraxda, adkaarta qaybo ahaan, shaashadda quful"
+    "Salaadda xigta, adkaarta, aayadda maalinta"
    ],
    "look": [
     "{look}",
@@ -1578,6 +1673,11 @@
     "Maalintaada hal bog",
     "“Cirka mixraabka” wuxuu raacaa saacaddaada, socodka qorraxda ee waqtiyada salaadda iyo qiblada. Hoostiisa salaadda xigta oo leh dhammaadka waqtigeeda iyo isheeda, xadiiska qudsiga ah ee maanta, iyo qoraallada maalinta.",
     "Wax walba hal taabasho ayay u jiraan bogga hore."
+   ],
+   "ramadan": [
+    "Ramadaan hal bog",
+    "Waqtiga ka haray afurka, waxa la yiraahdo marka la afurayo oo leh tixraaciisa, waqtiyada salaadda ee bisha oo dhan, iyo khatmo bogaggeeda loo qaybiyay maalmaha bisha ka haray. “Saacadda kicinta suxuurka” waxay dhawaaqdaa ka hor aadaanka Fajarka, inta aad doorato, wayna damsan tahay ilaa aad shido.",
+    "Hal jalleec baad ku ogaanaysaa inta ka hartay afurka."
    ],
    "muezzins": [
     "Aadaanka codka aad doorato",
@@ -1596,7 +1696,7 @@
    ],
    "widgets": [
     "Widget-yo shaashaddaada",
-    "Socodka qorraxda iyo waqtiyada salaadda, salaadda xigta, adkaarta qaybo ahaan, xadiiska qudsiga iyo aayadda maanta, shaashadda quful sidoo kale.",
+    "iPhone-ka: Salaadda xigta, Jidka qorraxda, Afurka maalmaha soonka, Adkaarta, Xadiiska Qudsiga ee maalinta iyo Aayadda maalinta, qaarkoodna waxay sidoo kale ka muuqdaan shaashadda quful iyo saacadda. Android-ka: Salaadda xigta, Waqtiyada maanta, Taariikhda, Aayadda maalinta, Xadiiska maalinta, Tasbiix iyo Adkaarta.",
     "Maalintaada shaashadda hore adigoon furin app-ka."
    ],
    "look": [
@@ -1621,7 +1721,7 @@
   "view_open": "Kaarka ku arag shaashad buuxda",
   "view_close": "Xir",
   "view_prev": "Hore",
-  "web_ad_not": "App-ka la rakibay oo keliya: aadaanka codadka mu’addinnada, xusuusinta adkaarta iyo soonka, iyo widget-yada shaashadda hore iyo shaashadda quful."
+  "web_ad_not": "App-ka la rakibay oo keliya: aadaanka codadka mu’addinnada, xusuusinta adkaarta iyo soonka, iyo widget-yada."
  },
  "am": {
   "feats": {
@@ -1643,7 +1743,7 @@
    ],
    "widgets": [
     "ዊጀቶች",
-    "የፀሐይ ጉዞ፣ በክፍል የተከፈሉ አዝካሮች፣ የመቆለፊያ ማያ"
+    "የሚቀጥለው ሶላት፣ አዝካር፣ የዕለቱ አንቀጽ"
    ],
    "look": [
     "{look}",
@@ -1659,6 +1759,11 @@
     "ቀንዎ በአንድ ገጽ",
     "“ሰማይ በሚሕራብ ውስጥ” ሰዓትዎን ይከተላል፤ የፀሐይ ጉዞ በሶላት ሰዓታት በኩልና ቂብላ አለበት። ከስሩ ቀጣዩ ሶላት የሰዓቱ ማብቂያና ምንጩ፣ የዛሬው ሐዲሰ ቁድሲ፣ የቀኑ ጽሑፎችም።",
     "ሁሉም ነገር ከመነሻ ገጹ አንድ ንክኪ ርቀት ላይ ነው።"
+   ],
+   "ramadan": [
+    "ረመዳን በአንድ ገጽ",
+    "እስከ ኢፍጣር የቀረው ጊዜ፣ በኢፍጣር ጊዜ የሚባለው ከነማስረጃው፣ የወሩ ሙሉ የሶላት ሰዓታት፣ እና ገጾቹ በወሩ ቀሪ ቀናት የሚከፋፈሉ ኸትም። «የሱሑር ማንቂያ» ከፈጅር አዛን በፊት እርስዎ በሚመርጡት ያህል ቀድሞ ይደውላል፤ እርስዎ እስኪያበሩት ድረስም ጠፍቶ ይቆያል።",
+    "እስከ ኢፍጣር ምን ያህል እንደቀረ በመጀመሪያ እይታ ያውቃሉ።"
    ],
    "muezzins": [
     "አዛን በመረጡት ድምፅ",
@@ -1677,7 +1782,7 @@
    ],
    "widgets": [
     "በማያዎ ላይ ዊጀቶች",
-    "የፀሐይ ጉዞ ከሶላት ሰዓታት ጋር፣ ቀጣዩ ሶላት፣ በክፍል የተከፈሉ አዝካሮች፣ ሐዲሰ ቁድሲና የዛሬው አንቀጽ፣ በመቆለፊያ ማያም።",
+    "በአይፎን ላይ፦ የሚቀጥለው ሶላት፣ የፀሐይ መንገድ፣ በጾም ቀናት ኢፍጣር፣ አዝካር፣ የዕለቱ ቁድሲ ሐዲሥና የዕለቱ አንቀጽ፤ ከእነዚህ የተወሰኑት በመቆለፊያ ማያና በሰዓትም ይታያሉ። በአንድሮይድ ላይ፦ የሚቀጥለው ሶላት፣ የዛሬ ሰዓታት፣ ቀን፣ የዕለቱ አንቀጽ፣ የዕለቱ ሐዲሥ፣ ተስቢሕና አዝካር።",
     "መተግበሪያውን ሳይከፍቱ ቀንዎ በመነሻ ማያ ላይ።"
    ],
    "look": [
@@ -1702,7 +1807,7 @@
   "view_open": "ካርዱን በሙሉ ማያ ይመልከቱ",
   "view_close": "ዝጋ",
   "view_prev": "ቀዳሚ",
-  "web_ad_not": "በተጫነው መተግበሪያ ብቻ፦ በሙአዚኖች ድምፅ አዛን፣ የአዝካርና የጾም ማስታወሻዎች፣ የመነሻ ማያና የመቆለፊያ ማያ ዊጀቶች።"
+  "web_ad_not": "በተጫነው መተግበሪያ ብቻ፦ በሙአዚኖች ድምፅ አዛን፣ የአዝካርና የጾም ማስታወሻዎች፣ እና ዊጀቶች።"
  },
  "yo": {
   "feats": {
@@ -1724,7 +1829,7 @@
    ],
    "widgets": [
     "Àwọn widget",
-    "Ipa ọ̀nà oòrùn, àwọn iranti ní ìsọ̀rí, ojú-ìbojú títìpa"
+    "Irun to kan, awọn iranti, aaya ti oni"
    ],
    "look": [
     "{look}",
@@ -1740,6 +1845,11 @@
     "Ọjọ́ rẹ ní ojú-ìwé kan",
     "“Ojú ọ̀run nínú mihrab” ń tẹ̀lé wákàtí rẹ, pẹ̀lú ipa ọ̀nà oòrùn láàrin àwọn àkókò irun àti qibla. Lábẹ́ rẹ̀, irun tó kàn pẹ̀lú ìparí àkókò rẹ̀ àti orísun rẹ̀, hadith qudsi ti òní, àti àwọn ọ̀rọ̀ ọjọ́ rẹ.",
     "Gbogbo nǹkan jẹ́ ìfọwọ́kàn kan sí ojú-ìwé ilé."
+   ],
+   "ramadan": [
+    "Ramadan lórí ojú-ewé kan",
+    "Àkókò tó kù kí a ṣínu, ohun tí a máa ń sọ nígbà ìṣínu pẹ̀lú ìtọ́kasí rẹ̀, àwọn àkókò irun gbogbo oṣù náà, àti khatmah tí a pín àwọn ojú-ewé rẹ̀ sí àwọn ọjọ́ tó kù nínú oṣù. “Aago itaniji saari” máa ń dún ṣíwájú ìpè irun Alfajr, ní ìwọ̀n àkókò tí o bá yàn, ó sì wà ní pípa títí tí o fi máa tàn án.",
+    "Ní ìwò àkọ́kọ́, o máa mọ bí àkókò ìṣínu ṣe kù tó."
    ],
    "muezzins": [
     "Ìpè irun pẹ̀lú ohùn tí o yàn",
@@ -1758,7 +1868,7 @@
    ],
    "widgets": [
     "Àwọn widget lórí ojú-ìbojú rẹ",
-    "Ipa ọ̀nà oòrùn pẹ̀lú àwọn àkókò irun, irun tó kàn, àwọn iranti ní ìsọ̀rí, hadith qudsi àti āyah ti òní, àti lórí ojú-ìbojú títìpa.",
+    "Lórí iPhone: Irun to kan, Ọ̀nà òòrùn, Ìṣínu ní àwọn ọjọ́ ààwẹ̀, Awọn iranti, Hadiisi Qudsi ti oni àti Aaya ti oni, àwọn kan nínú wọn tún máa ń hàn lórí ojú-ìbojú títìpa àti aago ọwọ́. Lórí Android: Irun to kan, Awọn akoko oni, Ọjọ, Aaya ti oni, Hadiisi ti oni, Tasbiih àti Awọn iranti.",
     "Ọjọ́ rẹ lórí ojú-ìbojú ilé láìṣí áàpù."
    ],
    "look": [
@@ -1783,7 +1893,7 @@
   "view_open": "Wo káàdì ní ojú-ìbojú kíkún",
   "view_close": "Pa á dé",
   "view_prev": "Ti tẹ́lẹ̀",
-  "web_ad_not": "Nínú áàpù tí a fi sórí ẹ̀rọ nìkan: ìpè irun pẹ̀lú ohùn àwọn ládhaani, ìránnilétí iranti àti ààwẹ̀, àti àwọn widget ojú-ìbojú ilé àti ojú-ìbojú títìpa."
+  "web_ad_not": "Nínú áàpù tí a fi sórí ẹ̀rọ nìkan: ìpè irun pẹ̀lú ohùn àwọn ládhaani, ìránnilétí iranti àti ààwẹ̀, àti àwọn widget."
  },
  "tl": {
   "feats": {
@@ -1805,7 +1915,7 @@
    ],
    "widgets": [
     "Mga widget",
-    "Ang landas ng araw, adhkār ayon sa bahagi, ang Lock Screen"
+    "Susunod na ṣalāh, adhkār, talata ng araw"
    ],
    "look": [
     "{look}",
@@ -1821,6 +1931,11 @@
     "Ang araw mo sa iisang pahina",
     "Ang “langit sa mihrab” ay sumusunod sa iyong oras, kasama ang landas ng araw sa mga oras ng ṣalāh at ang qiblah. Sa ilalim nito, ang susunod na ṣalāh kasama ang pagtatapos ng oras nito at pinagmulan, ang hadith qudsi ngayong araw, at ang mga teksto ng araw mo.",
     "Lahat ay isang pindot lang mula sa home."
+   ],
+   "ramadan": [
+    "Ang Ramaḍān sa iisang pahina",
+    "Ang oras na natitira hanggang ifṭār, ang sinasabi sa ifṭār kasama ang sanggunian nito, ang mga oras ng ṣalāh sa buong buwan, at isang khatmah na hinati ang mga pahina sa natitirang mga araw ng buwan. Ang “Alarma sa suhoor” ay tumutunog bago ang adhān ng Fajr, kasing-aga ng pipiliin mo, at nakapatay hanggang buksan mo.",
+    "Sa unang tingin, alam mo kung gaano pa katagal bago ang ifṭār."
    ],
    "muezzins": [
     "Ang adhān sa tinig na pipiliin mo",
@@ -1839,7 +1954,7 @@
    ],
    "widgets": [
     "Mga widget sa iyong screen",
-    "Ang landas ng araw kasama ang mga oras ng ṣalāh, ang susunod na ṣalāh, adhkār ayon sa bahagi, hadith qudsi at āyah ng araw, pati sa Lock Screen.",
+    "Sa iPhone: Susunod na ṣalāh, Landas ng araw sa langit, Ifṭār sa mga araw ng pag-aayuno, Adhkār, Ḥadīth Qudsī ng araw at Talata ng araw; ang ilan sa mga ito ay nasa Lock Screen at sa relo rin. Sa Android: Susunod na ṣalāh, Mga oras ngayong araw, Petsa, Talata ng araw, Ḥadīth ng araw, Tasbīḥ at Adhkār.",
     "Ang araw mo sa Home Screen nang hindi binubuksan ang app."
    ],
    "look": [
@@ -1864,7 +1979,7 @@
   "view_open": "Tingnan ang card nang full screen",
   "view_close": "Isara",
   "view_prev": "Nakaraan",
-  "web_ad_not": "Sa naka-install na app lamang: ang adhān sa tinig ng mga muezzin, mga paalala ng adhkār at pag-aayuno, at mga widget sa Home Screen at Lock Screen."
+  "web_ad_not": "Sa naka-install na app lamang: ang adhān sa tinig ng mga muezzin, mga paalala ng adhkār at pag-aayuno, at mga widget."
  },
  "ta": {
   "feats": {
@@ -1886,7 +2001,7 @@
    ],
    "widgets": [
     "விட்ஜெட்கள்",
-    "சூரியனின் பாதை, பிரிவுவாரியான அத்கார், பூட்டுத் திரை"
+    "அடுத்த தொழுகை, அத்கார், இன்றைய வசனம்"
    ],
    "look": [
     "{look}",
@@ -1902,6 +2017,11 @@
     "உங்கள் நாள் ஒரே பக்கத்தில்",
     "“மிஹ்ராபில் வானம்” உங்கள் நேரத்தைப் பின்தொடர்கிறது; தொழுகை நேரங்களின் வழியே சூரியனின் பாதையும் கிப்லாவும் உள்ளன. அதன் கீழே அடுத்த தொழுகை, அதன் நேரம் முடிவதும் மூலமும், இன்றைய ஹதீஸ் குத்ஸீ, நாளின் உரைகள்.",
     "அனைத்தும் முகப்பிலிருந்து ஒரு தொடுதல் தொலைவில்."
+   ],
+   "ramadan": [
+    "ஒரே பக்கத்தில் ரமளான்",
+    "இஃப்தார் வரை மீதமுள்ள நேரம், இஃப்தார் நேரத்தில் சொல்லப்படுவது அதன் ஆதாரத்துடன், மாதம் முழுவதற்கான தொழுகை நேரங்கள், மாதத்தின் மீதமுள்ள நாட்களுக்குப் பக்கங்கள் பிரிக்கப்படும் ஒரு கத்தம். «ஸஹர் அலாரம்» ஃபஜ்ர் பாங்குக்கு முன், நீங்கள் தேர்ந்தெடுக்கும் நேரத்தில் ஒலிக்கும்; நீங்கள் இயக்கும் வரை அணைந்தே இருக்கும்.",
+    "இஃப்தாருக்கு இன்னும் எவ்வளவு நேரம் உள்ளது என்பதை முதல் பார்வையிலேயே அறிவீர்கள்."
    ],
    "muezzins": [
     "நீங்கள் தேர்ந்தெடுக்கும் குரலில் பாங்கு",
@@ -1920,7 +2040,7 @@
    ],
    "widgets": [
     "உங்கள் திரையில் விட்ஜெட்கள்",
-    "தொழுகை நேரங்களுடன் சூரியனின் பாதை, அடுத்த தொழுகை, பிரிவுவாரியான அத்கார், ஹதீஸ் குத்ஸீ, இன்றைய ஆயத், பூட்டுத் திரையிலும்.",
+    "ஐஃபோனில்: அடுத்த தொழுகை, சூரியனின் பாதை, நோன்பு நாட்களில் இஃப்தார், அத்கார், இன்றைய ஹதீஸ் குத்ஸீ, இன்றைய வசனம்; இவற்றில் சில பூட்டுத் திரையிலும் கடிகாரத்திலும் தோன்றும். ஆண்ட்ராய்டில்: அடுத்த தொழுகை, இன்றைய நேரங்கள், தேதி, இன்றைய வசனம், இன்றைய ஹதீஸ், தஸ்பீஹ், அத்கார்.",
     "செயலியைத் திறக்காமலே உங்கள் நாள் முகப்புத் திரையில்."
    ],
    "look": [
@@ -1945,7 +2065,7 @@
   "view_open": "அட்டையை முழுத் திரையில் பாருங்கள்",
   "view_close": "மூடு",
   "view_prev": "முந்தையது",
-  "web_ad_not": "நிறுவிய செயலியில் மட்டும்: முஅத்தின்களின் குரலில் பாங்கு, அத்கார் மற்றும் நோன்பு நினைவூட்டல்கள், முகப்புத் திரை மற்றும் பூட்டுத் திரை விட்ஜெட்கள்."
+  "web_ad_not": "நிறுவிய செயலியில் மட்டும்: முஅத்தின்களின் குரலில் பாங்கு, அத்கார் மற்றும் நோன்பு நினைவூட்டல்கள், விட்ஜெட்கள்."
  },
  "ml": {
   "feats": {
@@ -1967,7 +2087,7 @@
    ],
    "widgets": [
     "വിജറ്റുകൾ",
-    "സൂര്യന്റെ പാത, വിഭാഗങ്ങളായി അദ്കാർ, ലോക്ക് സ്ക്രീൻ"
+    "അടുത്ത നമസ്കാരം, അദ്കാർ, ഇന്നത്തെ ആയത്ത്"
    ],
    "look": [
     "{look}",
@@ -1983,6 +2103,11 @@
     "നിങ്ങളുടെ ദിവസം ഒറ്റ പേജിൽ",
     "“മിഹ്‌റാബിലെ ആകാശം” നിങ്ങളുടെ സമയം പിന്തുടരുന്നു; നമസ്കാര സമയങ്ങളിലൂടെ സൂര്യന്റെ പാതയും ഖിബ്‌ലയും അതിലുണ്ട്. താഴെ അടുത്ത നമസ്കാരം, അതിന്റെ സമയം തീരുന്നതും ഉറവിടവും, ഇന്നത്തെ ഹദീസ് ഖുദ്സി, ദിവസത്തെ പാഠങ്ങൾ.",
     "എല്ലാം ഹോമിൽ നിന്ന് ഒരു സ്പർശം അകലെ."
+   ],
+   "ramadan": [
+    "റമദാൻ ഒരൊറ്റ പേജിൽ",
+    "നോമ്പുതുറ വരെ ബാക്കിയുള്ള സമയം, നോമ്പ് തുറക്കുമ്പോൾ ചൊല്ലുന്നത് അതിന്റെ അവലംബത്തോടെ, മാസം മുഴുവനുമുള്ള നമസ്കാര സമയങ്ങൾ, മാസത്തിലെ ബാക്കി ദിവസങ്ങളിലേക്ക് പേജുകൾ വീതിക്കുന്ന ഒരു ഖത്മ്. «അത്താഴ അലാറം» സുബ്ഹ് ബാങ്കിന് മുമ്പ്, നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന സമയത്ത് മുഴങ്ങുന്നു; നിങ്ങൾ ഓൺ ചെയ്യുന്നതുവരെ അത് ഓഫ് ആയിരിക്കും.",
+    "നോമ്പുതുറയ്ക്ക് ഇനി എത്ര സമയമുണ്ടെന്ന് ആദ്യ നോട്ടത്തിൽ അറിയാം."
    ],
    "muezzins": [
     "നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ശബ്ദത്തിൽ ബാങ്ക്",
@@ -2001,7 +2126,7 @@
    ],
    "widgets": [
     "നിങ്ങളുടെ സ്ക്രീനിൽ വിജറ്റുകൾ",
-    "നമസ്കാര സമയങ്ങളോടൊപ്പം സൂര്യന്റെ പാത, അടുത്ത നമസ്കാരം, വിഭാഗങ്ങളായി അദ്കാർ, ഹദീസ് ഖുദ്സി, ഇന്നത്തെ ആയത്ത്, ലോക്ക് സ്ക്രീനിലും.",
+    "ഐഫോണിൽ: അടുത്ത നമസ്കാരം, സൂര്യന്റെ പാത, നോമ്പുള്ള ദിവസങ്ങളിൽ നോമ്പുതുറ, അദ്കാർ, ഇന്നത്തെ ഹദീസ് ഖുദ്സി, ഇന്നത്തെ ആയത്ത്; ഇവയിൽ ചിലത് ലോക്ക് സ്ക്രീനിലും വാച്ചിലും കാണാം. ആൻഡ്രോയിഡിൽ: അടുത്ത നമസ്കാരം, ഇന്നത്തെ സമയങ്ങൾ, തീയതി, ഇന്നത്തെ ആയത്ത്, ഇന്നത്തെ ഹദീസ്, തസ്ബീഹ്, അദ്കാർ.",
     "ആപ്പ് തുറക്കാതെ തന്നെ നിങ്ങളുടെ ദിവസം ഹോം സ്ക്രീനിൽ."
    ],
    "look": [
@@ -2026,7 +2151,7 @@
   "view_open": "കാർഡ് പൂർണ സ്ക്രീനിൽ കാണുക",
   "view_close": "അടയ്ക്കുക",
   "view_prev": "മുമ്പത്തേത്",
-  "web_ad_not": "ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പിൽ മാത്രം: മുഅദ്ദിനുകളുടെ ശബ്ദത്തിൽ ബാങ്ക്, അദ്കാറിന്റെയും നോമ്പിന്റെയും ഓർമപ്പെടുത്തലുകൾ, ഹോം സ്ക്രീനിലെയും ലോക്ക് സ്ക്രീനിലെയും വിജറ്റുകൾ."
+  "web_ad_not": "ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പിൽ മാത്രം: മുഅദ്ദിനുകളുടെ ശബ്ദത്തിൽ ബാങ്ക്, അദ്കാറിന്റെയും നോമ്പിന്റെയും ഓർമപ്പെടുത്തലുകൾ, വിജറ്റുകൾ."
  },
  "ku": {
   "feats": {
@@ -2048,7 +2173,7 @@
    ],
    "widgets": [
     "ویجێتەکان",
-    "ڕێڕەوی خۆر، زیکرەکان بەشبەش، شاشەی قوفڵ"
+    "نوێژی داهاتوو، زیکرەکان، ئایەتی ڕۆژ"
    ],
    "look": [
     "{look}",
@@ -2064,6 +2189,11 @@
     "ڕۆژەکەت لە یەک پەڕەدا",
     "«ئاسمان لە میحرابدا» لەگەڵ کاتژمێرەکەت دەگۆڕێت، ڕێڕەوی خۆر بە کاتەکانی نوێژ و قیبلەی تێدایە. لە ژێریدا نوێژی داهاتوو بە کۆتایی کاتەکەی و سەرچاوەکەی، فەرموودەی قودسی ئەمڕۆ، و دەقەکانی ڕۆژەکەت.",
     "هەموو شتێک یەک دەستلێدان لە پەڕەی سەرەکییەوە دوورە."
+   ],
+   "ramadan": [
+    "ڕەمەزان لە یەک لاپەڕەدا",
+    "کاتی ماوە بۆ بەربانگ، ئەوەی لە کاتی بەربانگدا دەوترێت لەگەڵ سەرچاوەکەی، کاتەکانی نوێژی هەموو مانگەکە، و خەتمێک کە لاپەڕەکانی بەسەر ڕۆژە ماوەکانی مانگدا دابەش دەکرێن. «ئاگادارکەرەوەی پارشێو» پێش بانگی بەیانی لێدەدات، بەو ماوەیەی خۆت هەڵیدەبژێریت، و کوژاوەیە تا خۆت دایدەگیرسێنیت.",
+    "بە یەک تەماشا دەزانیت چەندی ماوە بۆ بەربانگ."
    ],
    "muezzins": [
     "بانگ بەو دەنگەی هەڵیدەبژێریت",
@@ -2082,7 +2212,7 @@
    ],
    "widgets": [
     "ویجێت لەسەر شاشەکەت",
-    "ڕێڕەوی خۆر بە کاتەکانی نوێژ، نوێژی داهاتوو، زیکرەکان بەشبەش، فەرموودەی قودسی و ئایەتی ئەمڕۆ، لەسەر شاشەی قوفڵیش.",
+    "لە ئایفۆن: نوێژی داهاتوو، ڕێڕەوی خۆر، بەربانگ لە ڕۆژانی ڕۆژوودا، زیکرەکان، فەرموودەی قودسیی ڕۆژ و ئایەتی ڕۆژ، هەندێکیان لەسەر شاشەی قوفڵ و کاتژمێریش دەردەکەون. لە ئەندرۆید: نوێژی داهاتوو، کاتەکانی ئەمڕۆ، ڕێکەوت، ئایەتی ڕۆژ، فەرموودەی ڕۆژ، تەسبیح و زیکرەکان.",
     "ڕۆژەکەت لەسەر شاشەی سەرەکی بێ ئەوەی ئەپەکە بکەیتەوە."
    ],
    "look": [
@@ -2107,7 +2237,7 @@
   "view_open": "کارتەکە بە پڕی شاشە ببینە",
   "view_close": "داخستن",
   "view_prev": "پێشوو",
-  "web_ad_not": "تەنها لە ئەپی دامەزراودا: بانگ بە دەنگی بانگبێژەکان، بیرخستنەوەی زیکر و ڕۆژوو، و ویجێتەکانی شاشەی سەرەکی و شاشەی قوفڵ."
+  "web_ad_not": "تەنها لە ئەپی دامەزراودا: بانگ بە دەنگی بانگبێژەکان، بیرخستنەوەی زیکر و ڕۆژوو، و ویجێتەکان."
  },
  "th": {
   "feats": {
@@ -2129,7 +2259,7 @@
    ],
    "widgets": [
     "วิดเจ็ต",
-    "เส้นทางดวงอาทิตย์ อัซการแยกหมวด หน้าจอล็อก"
+    "ละหมาดเวลาถัดไป อัซการ อายะฮ์ประจำวัน"
    ],
    "look": [
     "{look}",
@@ -2145,6 +2275,11 @@
     "วันของคุณในหน้าเดียว",
     "“ท้องฟ้าในมิห์รอบ” เปลี่ยนตามชั่วโมงของคุณ พร้อมเส้นทางดวงอาทิตย์ผ่านเวลาละหมาดและกิบลัต ด้านล่างคือละหมาดถัดไปพร้อมเวลาสิ้นสุดและแหล่งที่มา หะดีษกุดซีของวันนี้ และบทอ่านประจำวัน",
     "ทุกอย่างอยู่ห่างจากหน้าหลักเพียงแตะเดียว"
+   ],
+   "ramadan": [
+    "รอมฎอนในหน้าเดียว",
+    "เวลาที่เหลือจนถึงอิฟฏอร สิ่งที่กล่าวเมื่อละศีลอดพร้อมที่มา เวลาละหมาดตลอดทั้งเดือน และคอตัมที่แบ่งจำนวนหน้าตามวันที่เหลือของเดือน “นาฬิกาปลุกสุหูร” ปลุกก่อนอะซานซุบฮิ โดยคุณเลือกได้ว่าจะให้ก่อนนานเท่าใด และจะปิดอยู่จนกว่าคุณจะเปิด",
+    "มองครั้งเดียวก็รู้ว่าอีกนานเท่าใดจะถึงเวลาละศีลอด"
    ],
    "muezzins": [
     "อะซานด้วยเสียงที่คุณเลือก",
@@ -2163,7 +2298,7 @@
    ],
    "widgets": [
     "วิดเจ็ตบนหน้าจอของคุณ",
-    "เส้นทางดวงอาทิตย์พร้อมเวลาละหมาด ละหมาดถัดไป อัซการแยกหมวด หะดีษกุดซี และอายะฮ์ประจำวัน บนหน้าจอล็อกด้วย",
+    "บน iPhone: ละหมาดเวลาถัดไป เส้นทางดวงอาทิตย์ ละศีลอดในวันถือศีลอด อัซการ หะดีษกุดสีย์ประจำวัน และอายะฮ์ประจำวัน บางรายการแสดงบนหน้าจอล็อกและนาฬิกาด้วย บน Android: ละหมาดเวลาถัดไป เวลาละหมาดวันนี้ วันที่ อายะฮ์ประจำวัน หะดีษประจำวัน ตัสเบียะห์ และอัซการ",
     "วันของคุณบนหน้าจอโฮมโดยไม่ต้องเปิดแอป"
    ],
    "look": [
@@ -2188,7 +2323,7 @@
   "view_open": "ดูการ์ดแบบเต็มจอ",
   "view_close": "ปิด",
   "view_prev": "ก่อนหน้า",
-  "web_ad_not": "เฉพาะในแอปที่ติดตั้ง: อะซานด้วยเสียงมุอัซซิน การเตือนอัซการและการถือศีลอด และวิดเจ็ตบนหน้าจอโฮมและหน้าจอล็อก"
+  "web_ad_not": "เฉพาะในแอปที่ติดตั้ง: อะซานด้วยเสียงมุอัซซิน การเตือนอัซการและการถือศีลอด และวิดเจ็ต"
  },
  "vi": {
   "feats": {
@@ -2210,7 +2345,7 @@
    ],
    "widgets": [
     "Tiện ích",
-    "Đường đi của mặt trời, azkar theo mục, màn hình khóa"
+    "Lễ nguyện Salah tiếp theo, azkar, câu Kinh trong ngày"
    ],
    "look": [
     "{look}",
@@ -2226,6 +2361,11 @@
     "Ngày của bạn trên một trang",
     "“Bầu trời trong mihrab” theo giờ của bạn, với đường đi của mặt trời qua các giờ lễ nguyện và hướng qiblah. Bên dưới là lễ nguyện kế tiếp cùng giờ kết thúc và nguồn, hadith qudsi hôm nay và các bài đọc trong ngày.",
     "Mọi thứ chỉ cách trang chủ một lần chạm."
+   ],
+   "ramadan": [
+    "Ramadan trên một trang",
+    "Thời gian còn lại đến Iftar, lời đọc khi xả chay kèm nguồn dẫn, giờ lễ nguyện của cả tháng, và một Khatm với số trang chia theo những ngày còn lại của tháng. “Báo thức suhoor” đổ chuông trước Adhan Fajr, sớm hơn bao lâu do bạn chọn, và tắt cho đến khi bạn bật.",
+    "Nhìn một lần là biết còn bao lâu đến giờ xả chay."
    ],
    "muezzins": [
     "Azan bằng giọng bạn chọn",
@@ -2244,7 +2384,7 @@
    ],
    "widgets": [
     "Tiện ích trên màn hình",
-    "Đường đi của mặt trời với giờ lễ nguyện, lễ nguyện kế tiếp, azkar theo mục, hadith qudsi và câu kinh hôm nay, cả trên màn hình khóa.",
+    "Trên iPhone: Lễ nguyện Salah tiếp theo, Đường đi của mặt trời, Xả chay vào ngày nhịn chay, Azkar, Hadith Qudsi trong ngày và Câu Kinh trong ngày, một số còn hiện trên màn hình khóa và đồng hồ. Trên Android: Lễ nguyện Salah tiếp theo, Giờ lễ nguyện hôm nay, Ngày, Câu Kinh trong ngày, Hadith trong ngày, Tasbih và Azkar.",
     "Ngày của bạn trên màn hình chính mà không cần mở ứng dụng."
    ],
    "look": [
@@ -2269,7 +2409,7 @@
   "view_open": "Xem thẻ toàn màn hình",
   "view_close": "Đóng",
   "view_prev": "Trước",
-  "web_ad_not": "Chỉ trong ứng dụng đã cài đặt: Azan bằng giọng các muezzin, lời nhắc azkar và nhịn chay, cùng tiện ích trên màn hình chính và màn hình khóa."
+  "web_ad_not": "Chỉ trong ứng dụng đã cài đặt: Azan bằng giọng các muezzin, lời nhắc azkar và nhịn chay, cùng tiện ích."
  },
  "ja": {
   "feats": {
@@ -2291,7 +2431,7 @@
    ],
    "widgets": [
     "ウィジェット",
-    "太陽の軌跡、項目別のズィクル、ロック画面"
+    "次の礼拝、ズィクル、今日のアーヤ"
    ],
    "look": [
     "{look}",
@@ -2307,6 +2447,11 @@
     "一日をひとつのページに",
     "「ミフラーブの空」はあなたの時刻に合わせて変わり、礼拝時刻をたどる太陽の軌跡とキブラを示します。その下に次の礼拝とその終わりの時刻と出典、今日のハディース・クドスィー、そして一日のテキスト。",
     "すべてがホームからワンタップ。"
+   ],
+   "ramadan": [
+    "ラマダーンを一つのページに",
+    "イフタールまでの残り時間、イフタールのときに唱える言葉とその出典、ひと月分の礼拝時刻、そして月の残りの日数にページを割り振るハトム。「スフールのアラーム」はファジュルのアザーンより、選んだ時間だけ前に鳴ります。オンにするまではオフのままです。",
+    "ひと目でイフタールまでの時間がわかります。"
    ],
    "muezzins": [
     "あなたが選ぶ声でアザーンを",
@@ -2325,7 +2470,7 @@
    ],
    "widgets": [
     "画面にウィジェットを",
-    "礼拝時刻つきの太陽の軌跡、次の礼拝、項目別のズィクル、ハディース・クドスィー、今日の節、ロック画面にも。",
+    "iPhoneでは：次の礼拝、太陽の軌道、断食の日のイフタール、ズィクル、今日のハディース・クドスィー、今日のアーヤ。一部はロック画面や時計にも表示されます。Androidでは：次の礼拝、今日の時刻、日付、今日のアーヤ、今日のハディース、タスビーフ、ズィクル。",
     "アプリを開かずに、ホーム画面であなたの一日を。"
    ],
    "look": [
@@ -2350,7 +2495,7 @@
   "view_open": "カードを全画面で見る",
   "view_close": "閉じる",
   "view_prev": "前へ",
-  "web_ad_not": "インストールしたアプリだけで：ムアッズィンの声のアザーン、ズィクルと断食のリマインダー、ホーム画面とロック画面のウィジェット。"
+  "web_ad_not": "インストールしたアプリだけで：ムアッズィンの声のアザーン、ズィクルと断食のリマインダー、ウィジェット。"
  },
  "pt": {
   "feats": {
@@ -2372,7 +2517,7 @@
    ],
    "widgets": [
     "Widgets",
-    "O percurso do sol, os adhkar por secção, o ecrã bloqueado"
+    "Próxima oração, adhkar, versículo do dia"
    ],
    "look": [
     "{look}",
@@ -2388,6 +2533,11 @@
     "O seu dia numa só página",
     "«O céu no mihrab» acompanha a sua hora, com o percurso do sol pelos horários de oração e a qibla. Por baixo, a próxima oração com a hora em que termina e a sua fonte, o hadith qudsi do dia e os textos do seu dia.",
     "Tudo a um toque do início."
+   ],
+   "ramadan": [
+    "O Ramadan numa só página",
+    "O tempo que falta para o iftar, o que se diz no iftar com a respetiva referência, os horários de oração de todo o mês e uma khatma com as páginas distribuídas pelos dias que restam do mês. O “Alarme do suhur” toca antes do adhan do Fajr, com a antecedência que escolher, e fica desativado até o ativar.",
+    "Num relance sabe quanto falta para o iftar."
    ],
    "muezzins": [
     "O adhan na voz que escolher",
@@ -2406,7 +2556,7 @@
    ],
    "widgets": [
     "Widgets no seu ecrã",
-    "O percurso do sol com os horários de oração, a próxima oração, os adhkar por secção, o hadith qudsi e o versículo do dia, também no ecrã bloqueado.",
+    "No iPhone: Próxima oração, Trajetória do sol, Iftar nos dias de jejum, Adhkar, Hadith qudsi do dia e Versículo do dia, alguns também no ecrã bloqueado e no relógio. No Android: Próxima oração, Horários de hoje, Data, Versículo do dia, Hadith do dia, Tasbih e Adhkar.",
     "O seu dia no ecrã principal, sem abrir a aplicação."
    ],
    "look": [
@@ -2431,7 +2581,7 @@
   "view_open": "Ver o cartão em ecrã inteiro",
   "view_close": "Fechar",
   "view_prev": "Anterior",
-  "web_ad_not": "Só na aplicação instalada: o adhan na voz dos muezins, lembretes de adhkar e de jejum, e widgets no ecrã principal e no ecrã bloqueado."
+  "web_ad_not": "Só na aplicação instalada: o adhan na voz dos muezins, lembretes de adhkar e de jejum, e widgets."
  },
  "it": {
   "feats": {
@@ -2453,7 +2603,7 @@
    ],
    "widgets": [
     "Widget",
-    "Il percorso del sole, gli adhkar per sezione, la schermata di blocco"
+    "Prossima preghiera, adhkar, versetto del giorno"
    ],
    "look": [
     "{look}",
@@ -2469,6 +2619,11 @@
     "La tua giornata in una pagina",
     "«Il cielo nel mihrab» segue la tua ora, con il percorso del sole attraverso gli orari di preghiera e la qibla. Sotto, la prossima preghiera con l’ora in cui termina e la sua fonte, l’hadith qudsi del giorno e i testi della tua giornata.",
     "Tutto a un tocco dalla home."
+   ],
+   "ramadan": [
+    "Il Ramadan in una sola pagina",
+    "Il tempo rimanente all’iftar, ciò che si dice all’iftar con il suo riferimento, gli orari di preghiera di tutto il mese e una khatma le cui pagine sono distribuite nei giorni che restano del mese. La «Sveglia del suhur» suona prima dell’adhan del Fajr, con l’anticipo che scegli, e resta spenta finché non la attivi.",
+    "Al primo sguardo sai quanto manca all’iftar."
    ],
    "muezzins": [
     "L’adhan con la voce che scegli",
@@ -2487,7 +2642,7 @@
    ],
    "widgets": [
     "Widget sul tuo schermo",
-    "Il percorso del sole con gli orari di preghiera, la prossima preghiera, gli adhkar per sezione, l’hadith qudsi e il versetto del giorno, anche sulla schermata di blocco.",
+    "Su iPhone: Prossima preghiera, Percorso del sole, Iftar nei giorni di digiuno, Adhkar, Hadith qudsi del giorno e Versetto del giorno, alcuni anche sulla schermata di blocco e sull’orologio. Su Android: Prossima preghiera, Orari di oggi, Data, Versetto del giorno, Hadith del giorno, Tasbih e Adhkar.",
     "La tua giornata sulla schermata Home, senza aprire l’app."
    ],
    "look": [
@@ -2512,7 +2667,7 @@
   "view_open": "Vedi la carta a schermo intero",
   "view_close": "Chiudi",
   "view_prev": "Precedente",
-  "web_ad_not": "Solo nell’app installata: l’adhan con la voce dei muezzin, i promemoria degli adhkar e del digiuno, e i widget della schermata Home e di blocco."
+  "web_ad_not": "Solo nell’app installata: l’adhan con la voce dei muezzin, i promemoria degli adhkar e del digiuno, e i widget."
  },
  "az": {
   "feats": {
@@ -2534,7 +2689,7 @@
    ],
    "widgets": [
     "Vidjetlər",
-    "Günəşin yolu, bölmələr üzrə zikrlər, kilid ekranı"
+    "Növbəti namaz, zikrlər, günün ayəsi"
    ],
    "look": [
     "{look}",
@@ -2550,6 +2705,11 @@
     "Günün bir səhifədə",
     "“Mehrabdakı səma” saatına uyğun dəyişir: namaz vaxtları boyunca günəşin yolu və qiblə. Altında növbəti namaz vaxtının bitməsi və mənbəyi ilə, bugünkü qüdsi hədis və günün mətnləri.",
     "Hər şey ana səhifədən bir toxunuş uzaqdadır."
+   ],
+   "ramadan": [
+    "Ramazan bir səhifədə",
+    "İftara qalan vaxt, iftarda deyilən sözlər mənbəyi ilə birlikdə, bütün ayın namaz vaxtları və səhifələri ayın qalan günlərinə bölünən xətm. «Sahur zəngli saatı» sübh azanından, seçdiyin qədər əvvəl çalır və sən onu yandırana qədər sönülü qalır.",
+    "İftara nə qədər qaldığını ilk baxışdan bilirsən."
    ],
    "muezzins": [
     "Azan seçdiyin səslə",
@@ -2568,7 +2728,7 @@
    ],
    "widgets": [
     "Ekranında vidjetlər",
-    "Namaz vaxtları ilə günəşin yolu, növbəti namaz, bölmələr üzrə zikrlər, qüdsi hədis və günün ayəsi, kilid ekranında da.",
+    "iPhone-da: Növbəti namaz, Günəşin yolu, oruc günlərində İftar, Zikrlər, Günün qüdsi hədisi və Günün ayəsi; bəziləri kilid ekranında və saatda da görünür. Android-də: Növbəti namaz, Bugünkü vaxtlar, Tarix, Günün ayəsi, Günün hədisi, Təsbeh və Zikrlər.",
     "Tətbiqi açmadan günün ana ekranda."
    ],
    "look": [
@@ -2593,7 +2753,7 @@
   "view_open": "Kartı tam ekranda gör",
   "view_close": "Bağla",
   "view_prev": "Əvvəlki",
-  "web_ad_not": "Yalnız quraşdırılmış tətbiqdə: müəzzinlərin səsi ilə azan, zikr və oruc xatırlatmaları, ana ekran və kilid ekranı vidjetləri."
+  "web_ad_not": "Yalnız quraşdırılmış tətbiqdə: müəzzinlərin səsi ilə azan, zikr və oruc xatırlatmaları və vidjetlər."
  },
  "kk": {
   "feats": {
@@ -2615,7 +2775,7 @@
    ],
    "widgets": [
     "Виджеттер",
-    "Күннің жолы, бөлімдер бойынша зікірлер, құлып экраны"
+    "Келесі намаз, зікірлер, күннің аяты"
    ],
    "look": [
     "{look}",
@@ -2631,6 +2791,11 @@
     "Күніңіз бір бетте",
     "«Михрабтағы аспан» сағатыңызға ілеседі: намаз уақыттары арқылы күннің жолы және құбыла. Астында келесі намаз уақытының аяқталуы мен дереккөзімен, бүгінгі құдси хадис және күннің мәтіндері.",
     "Бәрі басты беттен бір жанасу жерде."
+   ],
+   "ramadan": [
+    "Рамазан бір бетте",
+    "Ауызашарға дейін қалған уақыт, ауыз ашарда айтылатын сөздер дереккөзімен, бүкіл айдың намаз уақыттары және беттері айдың қалған күндеріне бөлінетін хатым. «Сәресі оятқышы» таң намазының азанынан өзіңіз таңдаған уақыт бұрын шырылдайды және оны өзіңіз қоспайынша өшірулі тұрады.",
+    "Ауызашарға қанша қалғанын бір қарағаннан білесіз."
    ],
    "muezzins": [
     "Азан сіз таңдаған дауыспен",
@@ -2649,7 +2814,7 @@
    ],
    "widgets": [
     "Экраныңыздағы виджеттер",
-    "Намаз уақыттарымен күннің жолы, келесі намаз, бөлімдер бойынша зікірлер, құдси хадис және күннің аяты, құлып экранында да.",
+    "iPhone-да: келесі намаз, күннің жолы, ораза күндеріндегі ауызашар, зікірлер, күннің құдси хадисі және күннің аяты; олардың кейбірі құлып экраны мен сағатта да көрінеді. Android-та: келесі намаз, бүгінгі уақыттар, күн-ай, күннің аяты, күннің хадисі, тәспі және зікірлер.",
     "Қолданбаны ашпай-ақ күніңіз басты экранда."
    ],
    "look": [
@@ -2674,7 +2839,7 @@
   "view_open": "Карточканы толық экранда көру",
   "view_close": "Жабу",
   "view_prev": "Алдыңғы",
-  "web_ad_not": "Тек орнатылған қолданбада: муәззиндердің дауысымен азан, зікір мен ораза еске салғыштары, басты экран мен құлып экранының виджеттері.",
+  "web_ad_not": "Тек орнатылған қолданбада: муәззиндердің дауысымен азан, зікір мен ораза еске салғыштары және виджеттер.",
   "app": {
    "listen": "Тыңдау",
    "stop": "Тоқтату",
@@ -2738,7 +2903,7 @@
    ],
    "widgets": [
     "Wîdget",
-    "Rêya rojê, zikir li gorî beşan, ekrana kilîtkirî"
+    "Nimêja din, zikir, ayeta rojê"
    ],
    "look": [
     "{look}",
@@ -2754,6 +2919,11 @@
     "Roja te li ser rûpelekê",
     "“Ezman di mihrabê de” li gorî saeta te diguhere: rêya rojê di demên nimêjê re û qible. Li jêr nimêja din bi dawiya dema wê û çavkaniya wê, hedîsa qudsî ya îro û nivîsên rojê.",
     "Her tişt bi destdanekê ji rûpela sereke ye."
+   ],
+   "ramadan": [
+    "Remezan li ser rûpelekê",
+    "Dema mayî heta fitarê, tiştê ku di fitarê de tê gotin bi çavkaniya xwe, demên nimêjê yên tevahiya mehê, û xetmek ku rûpelên wê li ser rojên mayî yên mehê têne parvekirin. “Alarma paşîvê” berî banga sibehê, bi qasî ku tu hildibijêrî, lêdide û heta ku tu venekî girtî dimîne.",
+    "Di nihêrîna pêşîn de dizanî çiqas maye heta fitarê."
    ],
    "muezzins": [
     "Bang bi dengê ku tu hildibijêrî",
@@ -2772,7 +2942,7 @@
    ],
    "widgets": [
     "Wîdget li ser ekrana te",
-    "Rêya rojê bi demên nimêjê, nimêja din, zikir li gorî beşan, hedîsa qudsî û ayeta rojê, li ser ekrana kilîtkirî jî.",
+    "Li ser iPhone: nimêja din, rêya rojê, fitar di rojên rojiyê de, zikir, hedîsa qudsî ya rojê û ayeta rojê; hin ji wan li ser ekrana kilîtkirî û li ser saetê jî xuya dibin. Li ser Android: nimêja din, demên îro, dîrok, ayeta rojê, hedîsa rojê, tizbî û zikir.",
     "Roja te li ser ekrana sereke bêyî vekirina sepanê."
    ],
    "look": [
@@ -2797,7 +2967,7 @@
   "view_open": "Kartê di ekrana tijî de bibîne",
   "view_close": "Bigire",
   "view_prev": "Berê",
-  "web_ad_not": "Tenê di sepana sazkirî de: bang bi dengê bangdêran, bîrxistinên zikir û rojiyê, û wîdgetên ekrana sereke û ekrana kilîtkirî.",
+  "web_ad_not": "Tenê di sepana sazkirî de: bang bi dengê bangdêran, bîrxistinên zikir û rojiyê, û wîdget.",
   "app": {
    "listen": "Guhdarî bike",
    "stop": "Rawestîne",
@@ -2861,7 +3031,7 @@
    ],
    "widgets": [
     "Виджеттер",
-    "Күндүн жолу, бөлүмдөр боюнча зикирлер, кулпу экраны"
+    "Кийинки намаз, зикирлер, күндүн аяты"
    ],
    "look": [
     "{look}",
@@ -2877,6 +3047,11 @@
     "Күнүңүз бир бетте",
     "«Мехрабдагы асман» саатыңызга ылайык өзгөрөт: намаз убакыттары аркылуу күндүн жолу жана кыбыла. Астында кийинки намаз убактысынын бүтүшү жана булагы менен, бүгүнкү кудси хадис жана күндүн тексттери.",
     "Баары башкы беттен бир тийүүдө."
+   ],
+   "ramadan": [
+    "Рамазан бир бетте",
+    "Ооз ачууга чейин калган убакыт, ооз ачканда айтыла турган сөздөр булагы менен, бүт айдын намаз убакыттары жана барактары айдын калган күндөрүнө бөлүнгөн хатм. «Сухур ойготкучу» багымдат азанынан өзүңүз тандаган убакытка эрте шыңгырайт жана аны өзүңүз күйгүзмөйүнчө өчүк турат.",
+    "Ооз ачууга канча калганын бир карап эле билесиз."
    ],
    "muezzins": [
     "Азан сиз тандаган үн менен",
@@ -2895,7 +3070,7 @@
    ],
    "widgets": [
     "Экраныңыздагы виджеттер",
-    "Намаз убакыттары менен күндүн жолу, кийинки намаз, бөлүмдөр боюнча зикирлер, кудси хадис жана күндүн аяты, кулпу экранында да.",
+    "iPhone’до: кийинки намаз, күндүн жолу, орозо күндөрүндөгү ооз ачуу, зикирлер, күндүн кудси хадиси жана күндүн аяты; алардын айрымдары кулпу экранында жана саатта да көрүнөт. Android’де: кийинки намаз, бүгүнкү убакыттар, дата, күндүн аяты, күндүн хадиси, тасбих жана зикирлер.",
     "Тиркемени ачпай эле күнүңүз башкы экранда."
    ],
    "look": [
@@ -2920,7 +3095,7 @@
   "view_open": "Карточканы толук экранда көрүү",
   "view_close": "Жабуу",
   "view_prev": "Мурунку",
-  "web_ad_not": "Орнотулган тиркемеде гана: муэззиндердин үнү менен азан, зикир жана орозо эскертмелери, башкы экран жана кулпу экранынын виджеттери.",
+  "web_ad_not": "Орнотулган тиркемеде гана: муэззиндердин үнү менен азан, зикир жана орозо эскертмелери жана виджеттер.",
   "app": {
    "listen": "Угуу",
    "stop": "Токтотуу",
@@ -2984,7 +3159,7 @@
    ],
    "widgets": [
     "Widget-et",
-    "Rruga e diellit, dhikret sipas pjesëve, ekrani i kyçjes"
+    "Namazi i radhës, dhikret, ajeti i ditës"
    ],
    "look": [
     "{look}",
@@ -3000,6 +3175,11 @@
     "Dita jote në një faqe",
     "„Qielli në mihrab“ ndjek orën tënde, me rrugën e diellit nëpër kohët e namazit dhe kiblën. Poshtë, namazi i radhës me fundin e kohës dhe burimin, hadithi kudsij i ditës dhe tekstet e ditës.",
     "Gjithçka është një prekje larg nga faqja kryesore."
+   ],
+   "ramadan": [
+    "Ramazani në një faqe",
+    "Koha e mbetur deri në iftar, ajo që thuhet në iftar bashkë me burimin, kohët e namazit për gjithë muajin dhe një hatme, faqet e së cilës ndahen në ditët e mbetura të muajit. „Alarmi i syfyrit“ bie para ezanit të sabahut, aq më herët sa zgjedh ti, dhe qëndron i fikur derisa ta ndezësh.",
+    "Me një vështrim e di sa ka mbetur deri në iftar."
    ],
    "muezzins": [
     "Ezani me zërin që zgjedh",
@@ -3018,7 +3198,7 @@
    ],
    "widgets": [
     "Widget-e në ekranin tënd",
-    "Rruga e diellit me kohët e namazit, namazi i radhës, dhikret sipas pjesëve, hadithi kudsij dhe ajeti i ditës, edhe në ekranin e kyçjes.",
+    "Në iPhone: namazi i radhës, rruga e diellit, iftari në ditët e agjërimit, dhikret, hadithi kudsij i ditës dhe ajeti i ditës; disa prej tyre shfaqen edhe në ekranin e kyçjes dhe në orë. Në Android: namazi i radhës, kohët e sotme, data, ajeti i ditës, hadithi i ditës, tesbihu dhe dhikret.",
     "Dita jote në ekranin kryesor pa hapur aplikacionin."
    ],
    "look": [
@@ -3043,7 +3223,7 @@
   "view_open": "Shiko kartën në ekran të plotë",
   "view_close": "Mbyll",
   "view_prev": "E mëparshmja",
-  "web_ad_not": "Vetëm në aplikacionin e instaluar: ezani me zërat e myezinëve, kujtesat e dhikreve dhe të agjërimit, dhe widget-et e ekranit kryesor dhe të ekranit të kyçjes.",
+  "web_ad_not": "Vetëm në aplikacionin e instaluar: ezani me zërat e myezinëve, kujtesat e dhikreve dhe të agjërimit, dhe widget-et.",
   "app": {
    "listen": "Dëgjo",
    "stop": "Ndalo",
@@ -3107,7 +3287,7 @@
    ],
    "widgets": [
     "Виҷетҳо",
-    "Роҳи офтоб, зикрҳо аз рӯи бахшҳо, экрани қулф"
+    "Намози навбатӣ, зикрҳо, ояти рӯз"
    ],
    "look": [
     "{look}",
@@ -3123,6 +3303,11 @@
     "Рӯзи шумо дар як саҳифа",
     "«Осмон дар меҳроб» бо соати шумо ҳамроҳ аст: роҳи офтоб аз миёни вақтҳои намоз ва қибла. Дар зераш намози навбатӣ бо анҷоми вақт ва манбааш, ҳадиси қудсии имрӯз ва матнҳои рӯз.",
     "Ҳама чиз як ламс аз саҳифаи асосӣ дур аст."
+   ],
+   "ramadan": [
+    "Рамазон дар як саҳифа",
+    "Вақти то ифтор монда, суханоне, ки ҳангоми ифтор гуфта мешаванд, бо манбаашон, вақтҳои намози тамоми моҳ ва хатме, ки саҳифаҳояш ба рӯзҳои боқимондаи моҳ тақсим мешаванд. «Соати зангдори саҳарӣ» пеш аз азони бомдод, ҳамон қадар пештар, ки шумо интихоб мекунед, занг мезанад ва то онро фурӯзон накунед, хомӯш мемонад.",
+    "Бо як нигоҳ медонед, ки то ифтор чӣ қадар мондааст."
    ],
    "muezzins": [
     "Азон бо овозе, ки интихоб мекунед",
@@ -3141,7 +3326,7 @@
    ],
    "widgets": [
     "Виҷетҳо дар экрани шумо",
-    "Роҳи офтоб бо вақтҳои намоз, намози навбатӣ, зикрҳо аз рӯи бахшҳо, ҳадиси қудсӣ ва ояти рӯз, дар экрани қулф низ.",
+    "Дар iPhone: намози навбатӣ, роҳи офтоб, ифтор дар рӯзҳои рӯза, зикрҳо, ҳадиси қудсии рӯз ва ояти рӯз; баъзеи онҳо дар экрани қулф ва соат низ намоён мешаванд. Дар Android: намози навбатӣ, вақтҳои имрӯз, сана, ояти рӯз, ҳадиси рӯз, тасбеҳ ва зикрҳо.",
     "Рӯзи шумо дар экрани асосӣ бе кушодани барнома."
    ],
    "look": [
@@ -3166,7 +3351,7 @@
   "view_open": "Кортро дар экрани пурра бинед",
   "view_close": "Пӯшидан",
   "view_prev": "Қаблӣ",
-  "web_ad_not": "Танҳо дар барномаи насбшуда: азон бо овози муаззинон, ёдрасиҳои зикр ва рӯза, виҷетҳои экрани асосӣ ва экрани қулф.",
+  "web_ad_not": "Танҳо дар барномаи насбшуда: азон бо овози муаззинон, ёдрасиҳои зикр ва рӯза ва виҷетҳо.",
   "app": {
    "listen": "Гӯш кардан",
    "stop": "Қатъ",
@@ -3230,7 +3415,7 @@
    ],
    "widgets": [
     "Widgetler",
-    "Günüň ýoly, bölümler boýunça zikirler, gulp ekrany"
+    "Indiki namaz, zikirler, günüň aýaty"
    ],
    "look": [
     "{look}",
@@ -3246,6 +3431,11 @@
     "Günüňiz bir sahypada",
     "“Mihrapdaky asman” sagadyňyza görä üýtgeýär: namaz wagtlarynyň üstünden günüň ýoly we kyble. Aşagynda indiki namaz wagtynyň gutarýan pursaty we çeşmesi bilen, şu günüň kudsy hadysy we günüň tekstleri.",
     "Hemme zat baş sahypadan bir degme uzaklykda."
+   ],
+   "ramadan": [
+    "Remezan bir sahypada",
+    "Agzaçara çenli galan wagt, agzaçarda aýdylýan sözler çeşmesi bilen, tutuş aýyň namaz wagtlary we sahypalary aýyň galan günlerine paýlanýan hatym. “Säherlik jaňly sagady” ertir azanyndan öň, özüňiziň saýlan wagtyňyzda jyrlaýar we ony özüňiz açýançaňyz öçük durýar.",
+    "Agzaçara näçe wagt galanyny bir seredişde bilýärsiňiz."
    ],
    "muezzins": [
     "Azan siziň saýlan sesiňiz bilen",
@@ -3264,7 +3454,7 @@
    ],
    "widgets": [
     "Ekranyňyzda widgetler",
-    "Namaz wagtlary bilen günüň ýoly, indiki namaz, bölümler boýunça zikirler, kudsy hadys we günüň aýaty, gulp ekranynda hem.",
+    "iPhone-da: indiki namaz, günüň ýoly, oraza günlerinde agzaçar, zikirler, günüň kudsy hadysy we günüň aýaty; olaryň käbiri gulp ekranynda we sagatda hem görünýär. Android-de: indiki namaz, şu günki wagtlar, sene, günüň aýaty, günüň hadysy, tesbih we zikirler.",
     "Programmany açmazdan günüňiz baş ekranda."
    ],
    "look": [
@@ -3289,7 +3479,7 @@
   "view_open": "Kartoçkany doly ekranda görmek",
   "view_close": "Ýap",
   "view_prev": "Öňki",
-  "web_ad_not": "Diňe gurlan programmada: müeddinleriň sesi bilen azan, zikir we oraza ýatlatmalary, baş ekran we gulp ekranynyň widgetleri.",
+  "web_ad_not": "Diňe gurlan programmada: müeddinleriň sesi bilen azan, zikir we oraza ýatlatmalary we widgetler.",
   "app": {
    "listen": "Diňle",
    "stop": "Duruz",

@@ -7,7 +7,8 @@
 //   facts.js            window.MUSLIM_FACTS: the 32 languages (shared/langs.ts), the books of the library
 //                       (data/library.json), the card designs in the app's order (web/src/v2/cards/model.ts STYLES), the
 //                       approved muezzins with their two short clips (web/public/sounds/manifest.json), the Play Store
-//                       link (site/src/site-config.json, the one switch), and which card pictures exist.
+//                       link (site/src/site-config.json, the one switch), which card pictures exist, and the languages
+//                       that have the Ramadan page's picture (the tour shows that step only there).
 //   audio/              those clips, copied byte for byte from web/public/sounds/ (decision 425; Doha: Public Domain).
 //   i18n/<code>.json    «app»: the app's own words for what the site shows (adhan-strings.ts, muezzins.ts, the card
 //                       design names of strings.ts styleName, «مظهر يومك», «صمّم صفحتك», the qudsi card's title), and
@@ -93,6 +94,7 @@ export async function build() {
     play: cfg.playStoreUrl || null,
     cards2x: F.designs.every((d) => [1, 2, 3].every((n) => has(`img/cards/${d}-${n}@2x.webp`))),
     thumbs: F.designs.every((d) => [1, 2, 3].every((n) => has(`img/cards/t/${d}-${n}.webp`))),
+    ramadan: F.langs.filter((l) => has(`img/s/${l}-ramadan.webp`)),
   }
   files['facts.js'] =
     '/* Written by site/scripts/site-build.mjs from the app\'s code (add-on 0072-add277 §1.6); do not edit. */\n' +
