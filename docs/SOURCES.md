@@ -132,17 +132,18 @@ node scripts/index/d1-size-estimate.mjs --base data/processed/hadith.sql --add d
 
 ## [ك] Quran Foundation: النطق اللاتيني، وابن كثير المختصر بالإنجليزية (الملحق 0071-add14)
 
-- **القرار:** الملحق 0071-add2 §4، للنطق من Quran Foundation API، و§5 لتفسيري الإنجليزية. والتطبيق أنشأه طلال في dev-console.quran.foundation: Server، وAPI access only، وPrelive، وصلاحية `content` ومعها `offline_access`.
+- **القرار:** الملحق 0071-add2 §4، للنطق من Quran Foundation API، و§5 لتفسيري الإنجليزية. والتطبيق أنشأه طلال في dev-console.quran.foundation: Server، وAPI access only، وPrelive، وصلاحية `content` ومعها `offline_access`. ثم الإنتاج على next منذ 1 نوفمبر 2026 (`QF_ENV=production`، الملحقان 0072-add81 و0072-add82). وموافقة QF وQUL بلّغ بها طلال 3 نوفمبر 17:57 (0072-add125؛ `docs/permissions/README.md`).
 - **ما يُؤخذ:**
   - الترجمة 57 «Transliteration»، النطق اللاتيني بحروفه كما يأتي، مثل «Alhamdu lillahi rabbi alAAalameen».
   - والتفسير 169 «Ibn Kathir (Abridged)» بالإنجليزية، بعناوينه وفقراته.
   - (تحقّقتُ من الرقمين من قائمتي `/resources/translations` و`/resources/tafsirs` في 22 أكتوبر.)
-- **الطريقة:** من الخادم وحده (`worker/src/qf.ts`)، بتوكن OAuth2 client credentials يُحفظ حتى قبيل انتهائه (3600 ثانية)، وبالترويستين `x-auth-token` و`x-client-id`. والمفتاحان سرّان في v11، ولا يكتبان في ملف.
-- **شروطهم (Developer Terms، آخر تحديث 2026-10-11):**
-  - **§2.1:** لا «Cache or store QF Content longer than 1 week» خارج Content Sync. فالكاش عندنا ستة أيام في الحافة والجهاز، ولا شيء منه في D1.
-  - **§2.2:** «credits Quran Foundation in a reasonably accessible place». فالسطر تحت النص «Ibn Kathir (Abridged) · Quran Foundation» مع الرابط.
-  - **§2.3:** لا تجاوز لحدود الطلبات المنشورة، ولم يُنشر رقم. ومع 429 لا نعيد الطلب ونعرض لا شيء من QF.
-- **الإنتاج:** يحتاج مراجعة QF، وطلال يقدّمه (STATUS).
+  - ثم من نوفمبر، وكل واحد بصفه في `docs/COMPONENTS.csv`: تلاوات القرّاء الذين لم تجتز توقيتاتهم في mp3quran الفحص، وكلمات صفحات المصحف وخطوطها (0072-add71)، ومعنى الكلمة بالفارسية والتاميلية (0072-add160 §أ7).
+- **الطريقة:** من الخادم وحده (`worker/src/qf.ts`)، بتوكن OAuth2 client credentials يُحفظ حتى قبيل انتهائه (3600 ثانية)، وبالترويستين `x-auth-token` و`x-client-id`. والمفتاحان سرّان في العامل (v11 ثم next)، ولا يكتبان في ملف.
+- **شروطهم (Developer Terms، آخر تحديث 2026-10-11؛ والنصوص بحروفها وأرقام فقراتها كما قُرئت 3 نوفمبر في `docs/sources-quran-reader.md`):**
+  - **§3.1:** لا «Cache or store QF Content longer than 1 week» خارج Content Sync. فالكاش عندنا ستة أيام على الأكثر (ثلاثة في الحافة وثلاثة في الجهاز)، ولا شيء منه في D1. ومن 1.4.0 لا يُحفظ جواب صفحة المصحف في الجهاز، بل في ذاكرة الزيارة يومًا على الأكثر؛ والنسخة بلا إنترنت من Content Sync وحده، بمزامنة كل سبعة أيام، وتُحذف إذا قال QF إن المورد لم يعد متاحًا.
+  - **§3.1 أيضًا:** «credits Quran Foundation in a reasonably accessible place». فالسطر تحت النص «Ibn Kathir (Abridged) · Quran Foundation» مع الرابط.
+  - **§3.1 أيضًا:** لا تجاوز لحدود الطلبات المنشورة، ولم يُنشر رقم. ومع 429 لا نعيد الطلب ونعرض لا شيء من QF.
+- **الإنتاج:** مُنح، ويعمل على next منذ 1 نوفمبر 2026. وصلاحية القراءات `qiraat.read` لا يستعملها التطبيق، ولم يُسجَّل عندنا منحها.
 
 ## [هـ-صوت] mp3quran.net — التلاوة البشرية (الرمز «و» في جدول `CLAUDE.md`)
 

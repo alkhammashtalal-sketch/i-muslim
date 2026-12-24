@@ -50,16 +50,8 @@ public class SuhoorService extends Service {
     }
 
     private Notification notification(long now) {
-        NotificationCompat.Builder b = new NotificationCompat.Builder(this, SuhoorStore.CHANNEL)
-            .setSmallIcon(R.drawable.ic_stat_muslim)
-            .setColor(0xFF1E3A6B)
-            .setContentTitle(SuhoorStore.word(this, "title", "السحور"))
-            .setContentText(sub)
-            .setContentIntent(SuhoorReceiver.openIntent(this))
+        NotificationCompat.Builder b = SuhoorNote.base(this, SuhoorStore.CHANNEL, sub)
             .setDeleteIntent(self(ACTION_STOP, 1))
-            .setCategory(NotificationCompat.CATEGORY_ALARM)
-            .setPriority(NotificationCompat.PRIORITY_HIGH)
-            .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
             .setOngoing(true)
             .addAction(R.drawable.ic_media_stop, SuhoorStore.word(this, "stop", "إيقاف"), self(ACTION_STOP, 1));
         if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction(0, SuhoorStore.word(this, "snooze", "غفوة"), self(ACTION_SNOOZE, 2));

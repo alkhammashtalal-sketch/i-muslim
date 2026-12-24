@@ -17,7 +17,10 @@ import { isAndroid } from '../platform'
 /** The plan B of add163 §٣.3 (ج): with this off, no exact alarm and no service; the short adhan on the channel. */
 export const ANDROID_FULL_ADHAN_SERVICE = true
 
-export type AdhanItem = { id: number; at: number; prayer: Prayer; file: string; title: string; body: string }
+/** One prayer the adhan service holds. `chan` and `ntitle`: the prayer's own notification (its channel and title), which
+ *  the item's guard posts if the exact alarm is gone (AdhanGuardRules.java, fake-clock F4). `note`: a prayer that rings
+ *  by the plugin's notification (not the service), given only for its guard. */
+export type AdhanItem = { id: number; at: number; prayer: Prayer; file: string; title: string; body: string; chan?: string; ntitle?: string; note?: boolean }
 type Plugin = {
   /** Whether exact alarms are allowed now (always on Android 11 and earlier). */
   status(): Promise<{ exact: boolean; sdk: number }>
@@ -68,6 +71,23 @@ export function adhanItems(plan: PlannedAlert[], prefs: AdhanPrefs, caps: Caps, 
     const file = serviceFile(a.kind, modeFor(prefs, a.kind, legacy), muezzinFor(prefs, a.kind), ready)
     if (!file) continue
     out.push({ id: a.id, at: a.at, prayer: a.kind, file, title: t.playing.replace('{p}', prayerName(lang, a.kind)), body: a.body })
+  }
+  return out
+}
+
+/** «الأذان يُسمع دائمًا» with «Alarms & reminders» withdrawn while the app is closed (fake-clock F4): every prayer of the
+ *  plan goes to the service with its own notification's channel and title, the adhan's items as they are and the
+ *  others as `note`, so the native guard can ring each one inexactly when its exact alarm is cancelled. `chanOf`: the
+ *  channel the prayer's notification would ring on without the service (notify.ts soundOf, the service's caps off). */
+export function withGuards(plan: PlannedAlert[], items: AdhanItem[], chanOf: (a: PlannedAlert) => string | undefined): AdhanItem[] {
+  const byId = new Map(items.map((x) => [x.id, x]))
+  const out: AdhanItem[] = []
+  for (const a of plan) {
+    if (!isPrayer(a.kind)) continue
+    const chan = chanOf(a)
+    const had = byId.get(a.id)
+    const extra = { ...(chan ? { chan } : {}), ntitle: a.title }
+    out.push(had ? { ...had, ...extra } : { id: a.id, at: a.at, prayer: a.kind, file: '', title: a.title, body: a.body, ...extra, note: true })
   }
   return out
 }

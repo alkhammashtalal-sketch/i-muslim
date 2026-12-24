@@ -99,11 +99,12 @@ export const khatmaGoalId = (year: number) => `${RAMADAN_GOAL_PREFIX}${year}`
 /** The «ختمة رمضان» goal (title in the person's language), its reminder kept from today to the month's last day, and
  *  ringing only while «ramadan» is on (its id's prefix: goal-reminders.ts occasionGoalOff, and the native sides); an
  *  existing one keeps its marks, its reminder's time and style; `time` for a new reminder (after Isha by default, the
- *  sheet's choice). Returns the goals with it in its place. */
-export function withKhatmaGoal(goals: readonly Goal[], span: RamadanSpan, title: string, today: string, time?: string, now = new Date()): Goal[] {
+ *  sheet's choice); `begun`: the plan is not begun again, so the goal keeps the day it began. Returns the goals with it
+ *  in its place. */
+export function withKhatmaGoal(goals: readonly Goal[], span: RamadanSpan, title: string, today: string, time?: string, now = new Date(), begun?: string): Goal[] {
   const id = khatmaGoalId(span.year)
   const had = goals.find((g) => g.id === id)
-  const range = { kind: 'range' as const, from: today > span.first ? today : span.first, to: span.last }
+  const range = { kind: 'range' as const, from: begun ?? (today > span.first ? today : span.first), to: span.last }
   const base: GoalReminder = had?.reminder ?? newReminder(today, freeSlot(goals), time)
   const reminder: GoalReminder = { ...base, on: true, start: range.from, span: range, repeat: 'daily' }
   const goal: Goal = had ? { ...had, title, reminder, target: span.days } : { id, title, createdAt: now.toISOString(), doneDays: [], target: span.days, reminder }

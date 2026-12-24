@@ -88,6 +88,15 @@ for (const code of PACK_LANGS) registerPack(code, JSON.parse(read(`web/src/i18n/
 type Lang = keyof typeof STRINGS
 const ctx = (lang: Lang) => ({ lang, t: STRINGS[lang], content: lang, world: null })
 const render = (lang: Lang, node: unknown) => renderToStaticMarkup(h(I18nContext.Provider, { value: ctx(lang) }, node as never))
+const renderIn = render
+/** Without what one more component changes in the markup and nobody sees: React's own ids (counted along the tree, each
+ *  written here by its order) and its marks of a boundary whose chunk is still on its way. */
+const bare = (s: string) => {
+  const ids = new Map<string, string>()
+  return s
+    .replace(/<!--\$!--><template[^>]*><\/template><!--\/\$-->/g, '')
+    .replace(/_R_\w+_/g, (id) => ids.get(id) ?? (ids.set(id, `_R${ids.size}_`), ids.get(id)!))
+}
 const decode = (s: string) =>
   s
     .replace(/&#x([0-9a-f]+);/gi, (_, x) => String.fromCodePoint(parseInt(x, 16)))
@@ -148,15 +157,27 @@ describe('off: the settings as they were (ramadan-148)', () => {
       // the engine at the launch, a screen change and the way back, set aside as their own
       .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
+      // the name Android's back button finds «سؤال جديد» by (play-back-1210, native/android/back.ts)
+      .replace('aria-label={t.newChat} data-testid="new-chat">', 'aria-label={t.newChat}>')
+      // and the answer it clears in either design of «اسأل» (24 Dec): the shell's mark, and the event App.tsx hears
+      .replace(' data-answer={turns.length > 0 || undefined}>', '>')
+      .replace(/ {4}\/\/ Android's back button on an answer[^\n]*\n {4}const answerBack = [^\n]*\n {4}window\.addEventListener\('muslim:answer-back', answerBack\)\n/, '')
+      .replace("      window.removeEventListener('muslim:answer-back', answerBack)\n", '')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
     expect(strip).toBe(base)
   })
-  it('components/Sheets.tsx is the base file, byte for byte', () => {
-    expect(read('web/src/components/Sheets.tsx')).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+  it('components/Sheets.tsx is the base file, byte for byte, but the two rows of Ramadan 1.4.0', () => {
+    // «منبّه السحور» and «ضبط التاريخ الهجري» (r140/spec.md §2 and §5, approved 24 December 11:36), after «المنبّه»
+    const strip = read('web/src/components/Sheets.tsx')
+      .replace(/\/\/ «منبّه السحور» and «ضبط التاريخ الهجري» \(Ramadan 1\.4\.0\)[^\n]*\nconst SuhoorSettings = [^\n]*\nconst HijriSettings = [^\n]*\n/, '')
+      .replace(/ {6}\{\/\* «منبّه السحور» and «ضبط التاريخ الهجري»[\s\S]*?<\/Suspense>\n/, '')
+    expect(strip).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: SettingsSheet renders the base's markup, in a browser and in the app`, () => {
+      // the two rows of Ramadan 1.4.0 are chunks of their own: here, before they load, an empty boundary and nothing else
+      const render = (l: Lang, node: unknown) => bare(renderIn(l, node))
       const web = render(lang, h(SettingsSheet, props()))
       expect(web).toBe(render(lang, h(SettingsSheetB, props())))
       expect(web).not.toContain('sp-')

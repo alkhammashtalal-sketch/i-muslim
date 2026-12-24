@@ -188,8 +188,10 @@ describe('the screens read it so, and the Arabic lines are untouched', () => {
     for (const f of [ADHKAR, MAWAQIF, PARTS]) {
       const was = spans(atBase(f))
       expect(was.length, f).toBeGreaterThan(0)
-      const now = read(f)
-      for (const s of was) expect(now, `${f}: ${s}`).toContain(s)
+      // their letters and marks, whatever the line's indent (Ramadan 1.4.0 moved the card's body into DhikrBody)
+      const flat = (x: string) => x.replace(/\n\s+/g, '\n')
+      const now = flat(read(f))
+      for (const s of was) expect(now, `${f}: ${s}`).toContain(flat(s))
     }
   })
 

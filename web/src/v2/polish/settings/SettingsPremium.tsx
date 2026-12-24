@@ -132,6 +132,9 @@ const WHOLE = '.sp-box, .sp-card, .sp-search, .sp-v2, .v2-set-section'
 // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19 «اسأل»), as SettingsSheet loads them: in a build with
 // VITE_POLISH_ASK=on only, lazily; off, dead code and no chunk.
 const AskSettings = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import('../ask/AskSettings')) : null
+// «منبّه السحور» and «ضبط التاريخ الهجري» (Ramadan 1.4.0), as SettingsSheet loads them.
+const SuhoorSettings = lazy(() => import('../../../native/SuhoorSettings'))
+const HijriSettings = lazy(() => import('../../daily/HijriAdjust'))
 
 const SCAN_ICONS: Record<string, SpIcon> = {
   'ak-set-keep': 'save',
@@ -143,6 +146,8 @@ const SCAN_ICONS: Record<string, SpIcon> = {
   'alert-pre': 'bell',
   'alarm-fajr': 'alarm',
   'alarm-sound': 'alarm',
+  'suhoor-on': 'alarm',
+  'set-hijri-row': 'calendar',
   'alert-morning': 'sun',
   'alert-evening': 'moon',
   'alert-friday': 'kahf',
@@ -487,6 +492,12 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                   <div data-sp-scan className="sp-sub">
                     <AdhkarHapticsRow lang={lang} />
                   </div>
+                  {/* «ضبط التاريخ الهجري» (Ramadan 1.4.0, r140/spec.md §5): the calendar's own sheet from a row here */}
+                  <div className="sp-dev" data-sp-scan>
+                    <Suspense fallback={null}>
+                      <HijriSettings lang={lang} />
+                    </Suspense>
+                  </div>
                 </div>
               </Group>
 
@@ -574,6 +585,9 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                     <div data-sp-scan>
                       <AlertSettings lang={lang} part="timing" />
                       <FajrAlarmSettings lang={lang} />
+                      <Suspense fallback={null}>
+                        <SuhoorSettings lang={lang} />
+                      </Suspense>
                     </div>
                   </div>
                 </Group>

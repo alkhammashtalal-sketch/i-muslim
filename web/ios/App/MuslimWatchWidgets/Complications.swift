@@ -97,6 +97,39 @@ struct HijriEntryView: View {
     }
 }
 
+/// «الإفطار» (Ramadan 1.4.0, r140/spec.md §3): the time left until iftar on a fasting day, else the next fasting day.
+struct IftarComplication: Widget {
+    let kind = "muslim.watch.iftar"
+
+    var body: some WidgetConfiguration {
+        StaticConfiguration(kind: kind, provider: SliceProvider()) { e in
+            IftarEntryView(entry: e)
+        }
+        .configurationDisplayName(Text(verbatim: Gallery.iftar))
+        .description(Text(verbatim: Gallery.iftarDesc))
+        .supportedFamilies([.accessoryCircular, .accessoryRectangular, .accessoryInline])
+    }
+}
+
+struct IftarEntryView: View {
+    @Environment(\.widgetFamily) private var family
+    var entry: SliceEntry
+
+    var body: some View {
+        let f = face(entry)
+        Group {
+            switch family {
+            case .accessoryCircular: IftarCircular(face: f)
+            case .accessoryRectangular: IftarRectangular(face: f)
+            default: IftarInline(face: f)
+            }
+        }
+        .containerBackground(for: .widget) {
+            if family == .accessoryCircular { AccessoryWidgetBackground() } else { Color.clear }
+        }
+    }
+}
+
 /// The complications' names in the face's editor, in the watch's language (the iPhone widgets' own names;
 /// ComplicationViews.swift WatchFallback.names).
 enum Gallery {
@@ -104,6 +137,8 @@ enum Gallery {
     static var nextDesc: String { WatchFallback.name(1) }
     static var hijri: String { WatchFallback.name(2) }
     static var hijriDesc: String { WatchFallback.name(2) }
+    static var iftar: String { WatchFallback.name(3) }
+    static var iftarDesc: String { WatchFallback.name(4) }
 }
 
 @main
@@ -114,5 +149,6 @@ struct MuslimWatchWidgets: WidgetBundle {
         NameCardComplication()
         NextPrayerComplication()
         HijriComplication()
+        IftarComplication()
     }
 }

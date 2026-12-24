@@ -1,5 +1,53 @@
 import Foundation
 
+/// «العدّ إلى الإفطار» (Ramadan 1.4.0; relay/w1/0072-review-queue/r140/spec.md §3) in the widgets, on the Lock Screen and on
+/// the watch: from the Fajr to the Maghrib of a fasting day the time left, on any other moment the next fasting day.
+/// The days, their two times and every word are the app's (web/src/native/widget-iftar.ts); only «which of them now» is
+/// decided here, the same for the iPhone and the watch.
+enum IftarPlan {
+    struct Day: Codable, Equatable {
+        var date: String
+        var from: Double            // ms: its Fajr
+        var to: Double              // ms: its Maghrib
+        var at: String              // «الإفطار ٥:٤٣ م»
+        var day: String             // «الاثنين ٨ فبراير»
+        var weekday: String         // «الاثنين», in the small circles
+        var fast: Bool              // the count runs on it; else it is only named as the next one
+        var wait: Bool? = nil       // the moon decides it and its announcement was not read yet: neither
+        var url: String             // the Ramadan page, or the fasting calendar
+    }
+    struct Block: Codable {
+        var title: String           // «يبقى على الإفطار»
+        var next: String            // «الصيام القادم»
+        var days: [Day]
+    }
+    enum State: Equatable {
+        case counting(Day)
+        case next(Day)
+        case none                   // nothing in the days the app wrote (they are behind us), or a day that waits: open the app
+    }
+
+    static func state(_ b: Block?, now: Double) -> State {
+        guard let b = b else { return .none }
+        if let d = b.days.first(where: { $0.fast && $0.from <= now && now < $0.to }) { return .counting(d) }
+        // the thirtieth day of Ramadan or the Eid, as the sighting says: from the evening before to its Maghrib neither a
+        // fast nor the one after it is named (web/src/native/widget-iftar.ts waits)
+        if let d = b.days.first(where: { ($0.wait == true ? $0.to : $0.from) > now }) { return d.wait == true ? .none : .next(d) }
+        return .none
+    }
+
+    /// When what is shown changes after `now`: the Fajr of each day (the next one moves on, or the count starts) and the
+    /// Maghrib of a counted one or of one that waits, in order, at most `max`.
+    static func moments(_ b: Block?, now: Double, max: Int = 6) -> [Double] {
+        var out = Set<Double>()
+        for d in b?.days ?? [] {
+            if d.from > now { out.insert(d.from) }
+            if (d.fast || d.wait == true) && d.to > now { out.insert(d.to) }
+        }
+        return Array(out.sorted().prefix(max))
+    }
+}
+
 // The plans of «منبّه الفجر» (add-on 0072-add34 §ب6) and «عدّاد الصلاة القادمة» (§ب7), from the times the app already
 // writes for its widgets into the App Group (widgets.json: web/src/native/widget-data.ts, 60 days ahead, every time
 // ready to show in the app's language). Nothing is computed here that the app has not computed: the next of the five
@@ -277,5 +325,65 @@ enum PrayerPlan {
     /// What the set adhan alarms were made with: each prayer's file and whether it is on the phone, the stop word.
     static func adhanSignature(sounds: [String: String], present: [String: Bool], stop: String) -> String {
         adhanPrayers.map { p in "\(p)=\(sounds[p] ?? "")/\(present[p] == true ? "file" : "-")" }.joined(separator: ";") + "|\(stop)"
+    }
+}
+
+/// A time left in words («ساعتان و٤٥ دقيقة», "2 hours, 45 minutes"), one place for Siri's answer (SiriAnswers), the
+/// widget's label (SunPath) and the watch's (WatchSun). The system's own formatter in the app's language, and the
+/// app's words where the system has none: it carries no time units for Central Kurdish («٢ h, ٤٥ min») nor Pashto's
+/// plural hours («۲ h») (DELIVERY-1.4 1.24, U4). Here and not in a file of its own: PrayerPlan is in the app, the
+/// widgets, the watch's app and its complications alike.
+enum SpokenTime {
+    /// The words of the web's TODAY «hours.other» and «minutes.other» (web/src/i18n/packs/ku.json, ps.json), and how
+    /// two are joined where the system's own joining is a Latin comma. worker/test/spoken-time-1224.test.ts holds them.
+    static let own: [String: (hour: String, minute: String, joined: String?)] = [
+        "ku": (hour: "کاتژمێر", minute: "خولەک", joined: " و "),
+        "ps": (hour: "ساعته", minute: "دقیقې", joined: nil),
+    ]
+
+    /// The hours and minutes, a zero part left out; `numbers` a CLDR numbering system, or the language's default.
+    static func words(minutes: Int, lang: String, numbers: String? = nil) -> String {
+        let f = DateComponentsFormatter()
+        f.allowedUnits = minutes >= 60 ? [.hour, .minute] : [.minute]
+        f.unitsStyle = .full
+        f.zeroFormattingBehavior = .dropAll
+        var cal = Calendar(identifier: .gregorian)
+        cal.locale = Locale(identifier: tag(lang) + (numbers.map { "@numbers=\($0)" } ?? ""))
+        f.calendar = cal
+        guard let said = f.string(from: TimeInterval(minutes * 60)) else { return String(minutes) }
+        return own[lang].map { mended(said, $0) } ?? said
+    }
+
+    /// The words set after «بعد»: Arabic's dual in the genitive («بعد ساعتين»), where the system writes it as a subject
+    /// («ساعتان»). One place for Siri's answer, the widget's label and the watch's.
+    static func afterWord(_ words: String, lang: String) -> String {
+        guard lang == "ar" else { return words }
+        return words.replacingOccurrences(of: "ساعتان", with: "ساعتين").replacingOccurrences(of: "دقيقتان", with: "دقيقتين")
+    }
+
+    /// Only the root's «h» and «min» are replaced: a system that has the words keeps its own.
+    private static func mended(_ s: String, _ w: (hour: String, minute: String, joined: String?)) -> String {
+        var fell = false
+        let parts = s.split(separator: " ", omittingEmptySubsequences: false).map { p -> String in
+            let comma = p.hasSuffix(",") ? "," : ""
+            switch p.dropLast(comma.count) {
+            case "h": fell = true; return w.hour + comma
+            case "min": fell = true; return w.minute + comma
+            default: return String(p)
+            }
+        }
+        let out = parts.joined(separator: " ")
+        return fell ? (w.joined.map { out.replacingOccurrences(of: ", ", with: $0) } ?? out) : out
+    }
+
+    /// The app's language code as the system's (shared/langs.ts `tag`): the four the app names otherwise.
+    static func tag(_ lang: String) -> String {
+        switch lang {
+        case "zh": return "zh-Hans"
+        case "uz": return "uz-Cyrl"
+        case "tl": return "fil"
+        case "ku": return "ckb"
+        default: return lang
+        }
     }
 }

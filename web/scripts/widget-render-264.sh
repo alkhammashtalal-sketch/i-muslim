@@ -25,7 +25,7 @@ SDK="$(xcrun --sdk iphonesimulator --show-sdk-path)"
 MAIN="$(dirname "$BIN")/widget-render-264-main/main.swift"
 mkdir -p "$(dirname "$MAIN")" && cp "$HERE/widget-render-264.swift" "$MAIN" && rm -f "$BIN"
 ARCH="$(uname -m)"; [ "$ARCH" = arm64 ] || ARCH=x86_64
-SRC=("$W/Theme.swift" "$W/../Shared/SkyArt.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$W/MoreViews.swift" "$W/WeatherFetch.swift"
+SRC=("$W/Theme.swift" "$W/../Shared/SkyArt.swift" "$W/../Shared/PrayerPlan.swift" "$W/Views.swift" "$W/WidgetData.swift" "$W/NameViews.swift" "$W/MoreViews.swift" "$W/WeatherFetch.swift"
      "$W/CountdownViews.swift" "$W/NameAyahFit.swift" "$W/Paging.swift" "$W/PagedViews.swift")
 FLAGS=()
 if [ "$MODE" = after ]; then SRC+=("$W/AdhkarNav.swift"); FLAGS=(-D AFTER); fi

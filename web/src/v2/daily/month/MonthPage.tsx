@@ -10,6 +10,7 @@ import { Sheet } from '../../../components/Sheet'
 import { ymdIn, type DayTimes } from '../../../daily/prayer'
 import { langMeta, useI18n } from '../../../i18n'
 import { isNative } from '../../../native/platform'
+import { shareImage } from '../../../native/share'
 import { toBlob } from '../../reading/share-image'
 import { storeMark } from '../../reading/store-mark'
 import { useReadingStrings } from '../../reading/ui'
@@ -143,7 +144,7 @@ export function MonthPage() {
             hijriAt: (r) => hijriAt(r, offset),
             tz,
             openPlace: () => setPlaceSheet(true),
-            share: !isNative() && rows ? () => setShareOpen(true) : null,
+            share: rows ? () => setShareOpen(true) : null,
             sheets,
           }}
         />
@@ -222,13 +223,11 @@ export function MonthPage() {
             </table>
           </div>
           <p className="dt-note">{RAMADAN[lang].tableNote}</p>
-          {!isNative() && (
-            <div className="dt-btn-row">
-              <button type="button" className="dt-btn dt-btn-primary" onClick={() => setShareOpen(true)} data-testid="month-share">
-                {M.share}
-              </button>
-            </div>
-          )}
+          <div className="dt-btn-row">
+            <button type="button" className="dt-btn dt-btn-primary" onClick={() => setShareOpen(true)} data-testid="month-share">
+              {M.share}
+            </button>
+          </div>
         </section>
       )}
       <Privacy>{s.privacyTimes}</Privacy>
@@ -265,13 +264,13 @@ function MonthShareSheet({ open, onClose, input, fileBase }: { open: boolean; on
     a.click()
     a.remove()
   }
-  // The browser's share sheet with the image, else a download. Inside the iPhone and Android apps the image is not
-  // offered yet: the system sheet's «Save Image» asks for Photos with a purpose text that names the ayah's image and
-  // «شارك العلم» only (ios/App/App/*.lproj/InfoPlist.strings, worker/test/native-shell.test.ts, add-on 0072-add223);
-  // naming this table there is the coordinator's call (add-on 0072-add287 §1 report).
+  // The browser's share sheet with the image, else a download. Inside the iPhone and Android apps the same path as the
+  // ayah's card (native/share.ts: a cache file, then the system sheet, which offers «Save Image» on iPhone with the
+  // Photos purpose text that names this table, ios/App/App/*.lproj/InfoPlist.strings).
   const share = async () => {
     if (!got) return
     try {
+      if (isNative()) return void (await shareImage(await toBlob(got.canvas), fileName, input.title, text))
       const file = new File([await toBlob(got.canvas)], fileName, { type: 'image/png' })
       const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean }
       if (nav.share && nav.canShare?.({ files: [file] })) return void (await nav.share({ files: [file], title: input.title, text }).catch(() => undefined))
@@ -293,9 +292,12 @@ function MonthShareSheet({ open, onClose, input, fileBase }: { open: boolean; on
         <button type="button" className="rd-primary" onClick={share} disabled={!got} data-testid="month-share-go">
           {r.shareImage}
         </button>
-        <button type="button" className="rd-secondary" onClick={save} disabled={!got}>
-          {r.saveImage}
-        </button>
+        {/* the app's web view cannot download a file; its system sheet saves the image */}
+        {!isNative() && (
+          <button type="button" className="rd-secondary" onClick={save} disabled={!got}>
+            {r.saveImage}
+          </button>
+        )}
       </div>
     </Sheet>
   )

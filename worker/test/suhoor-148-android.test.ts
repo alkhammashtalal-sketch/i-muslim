@@ -37,6 +37,12 @@ describe('Android’s suhoor rules on a fake clock', () => {
   it.skipIf(!javac)('the snooze: never within a minute of Fajr from any minute choice; the ringing stops at five minutes or at Fajr', () => {
     expect(run('snooze')).toEqual({ past: 0, rings: [2, 3, 5, 6, 9], refused: true, ringUntil: true, ringFive: true })
   })
+  it.skipIf(!javac)('without «Alarms & reminders» (the default of a new install from Android 14 on): set again as it comes near, it rings five minutes late at the most and never after Fajr, with four wakes at the most; set once in the evening it could come an hour late', () => {
+    const r = run('held')
+    expect(r).toMatchObject({ runs: 2000, past: 0, backwards: 0, onceMin: 60 })
+    expect(r.lateSec).toBeLessThanOrEqual(315)
+    expect(r.wakes).toBeLessThanOrEqual(4)
+  })
   it.skipIf(!javac)('request codes: one a day and its snooze, no clash over two years, apart from the adhan’s and the goals’ ids', () => {
     expect(run('codes')).toEqual({ clash: 0, bad: 0, high: true })
   })
@@ -100,6 +106,25 @@ describe('the Android guards', () => {
     expect(s).toContain('am.setAlarmClock(new AlarmManager.AlarmClockInfo(at, SuhoorReceiver.openIntent(ctx)), p)')
     expect(s).toContain('am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, p)')
   })
+  it('where no service may start it rings as a notification: the alarm’s own volume, repeated until answered, with «إيقاف» and «غفوة», gone when the service would stop', () => {
+    const r = code(`${PKG}/suhoor/SuhoorReceiver.java`)
+    // the refused start is never swallowed, and the days after it are set again as after the service's ring
+    expect(r).toMatch(/startForegroundService\(ctx, s\);\s+return;\s+\} catch \(RuntimeException e\) \{\s+SuhoorNote\.ring\(ctx, intent\);\s+\}\s+\}\s+final PendingResult pending = goAsync\(\);/)
+    const n = code(`${PKG}/suhoor/SuhoorNote.java`)
+    expect(n).toContain('RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM) : gentle, SuhoorStore.alarmAudio());')
+    expect(n).toContain('n.flags |= Notification.FLAG_INSISTENT;')
+    expect(n).toContain('.setTimeoutAfter(Math.max(1000, SuhoorRules.ringUntil(now, fajr) - now))')
+    expect(n).toContain('.setDeleteIntent(stop)')
+    expect(n).toContain('if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction(')
+    expect(n).toContain('SuhoorStore.noteRing(ctx, now);')
+    expect(n.indexOf('.cancel(SuhoorService.NOTIFICATION);')).toBeLessThan(n.indexOf('SuhoorStore.snooze(ctx, '))
+    // both ways of ringing say the same words
+    expect(code(`${PKG}/suhoor/SuhoorService.java`)).toContain('SuhoorNote.base(this, SuhoorStore.CHANNEL, sub)')
+    // the wakes before an inexact alarm: only without the grant, only where they cannot take its place, never late over it
+    const s = code(`${PKG}/suhoor/SuhoorStore.java`)
+    expect(s).toContain('long near = first > 0 && !exact(ctx) && mayWake(ctx) ? SuhoorRules.nearAt(now, first) : -1;')
+    expect(r).toContain('if (intent.getLongExtra("at", 0) > System.currentTimeMillis() + SuhoorRules.LEAD_MS) SuhoorStore.rearm(ctx);')
+  })
   it('never rung late: an alarm arriving at or after Fajr rings nothing; a restart re-arms without ringing', () => {
     const r = code(`${PKG}/suhoor/SuhoorReceiver.java`)
     expect(r).toContain('if (fajr > 0 && System.currentTimeMillis() >= fajr) return;')
@@ -110,7 +135,7 @@ describe('the Android guards', () => {
     expect(s).toContain('if (SuhoorRules.snoozeAt(now, fajr) >= 0) b.addAction')
     expect(s).toContain('RingtoneManager.TYPE_ALARM')
     expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('"muslim_calm"')
-    for (const f of ['SuhoorService.java', 'SuhoorStore.java', 'SuhoorReceiver.java']) expect(code(`${PKG}/suhoor/${f}`)).not.toMatch(/adhan/i)
+    for (const f of ['SuhoorService.java', 'SuhoorStore.java', 'SuhoorReceiver.java', 'SuhoorNote.java']) expect(code(`${PKG}/suhoor/${f}`)).not.toMatch(/adhan/i)
   })
   it('the manifest and the plugin', () => {
     const m = read('web/android/app/src/main/AndroidManifest.xml')
@@ -119,10 +144,10 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/MainActivity.java`)).toContain('registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('@CapacitorPlugin(name = "SuhoorAlarm")')
   })
-  it('the adhan’s service and receiver are as they were (b1a9715b4)', () => {
-    for (const f of ['adhan/AdhanService.java', 'adhan/AdhanReceiver.java', 'adhan/AdhanAlarmPlugin.java']) {
-      const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/${f}`], { cwd: ROOT, encoding: 'utf8' })
-      expect(read(`${PKG}/${f}`), f).toBe(was)
-    }
+  it('the adhan’s service is as it was (b1a9715b4); its receiver and plugin changed only for the guards (fix-f4-kb-1221)', () => {
+    const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/adhan/AdhanService.java`], { cwd: ROOT, encoding: 'utf8' })
+    expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(was)
+    // the suhoor never reaches the adhan's code (adhan-guard-f4.test.ts pins the guards themselves)
+    for (const f of ['adhan/AdhanReceiver.java', 'adhan/AdhanAlarmPlugin.java', 'adhan/AdhanGuardRules.java']) expect(code(`${PKG}/${f}`), f).not.toMatch(/[Ss]uhoor/)
   })
 })

@@ -113,30 +113,9 @@ enum SunPath {
     /// every ten minutes for three hours and every half hour to twelve, so the words hold to that step.
     static func spokenLeft(seconds: Double, lang: String, digits: String, after: String = "{t}") -> String {
         let minutes = max(1, Int((max(0, seconds) / 60).rounded(.up)))
-        let f = DateComponentsFormatter()
-        var cal = Calendar(identifier: .gregorian)
-        cal.locale = Locale(identifier: tag(lang))
-        f.calendar = cal
-        f.unitsStyle = .full
-        f.allowedUnits = minutes >= 60 ? [.hour, .minute] : [.minute]
-        f.zeroFormattingBehavior = .dropAll
-        var words = f.string(from: TimeInterval(minutes * 60)) ?? String(minutes)
-        // Arabic after «بعد»: the dual in the genitive («بعد ساعتين»), where the system writes it as a subject («ساعتان»)
-        if lang == "ar" && after != "{t}" {
-            words = words.replacingOccurrences(of: "ساعتان", with: "ساعتين").replacingOccurrences(of: "دقيقتان", with: "دقيقتين")
-        }
+        var words = SpokenTime.words(minutes: minutes, lang: lang)
+        if after != "{t}" { words = SpokenTime.afterWord(words, lang: lang) }
         return after.replacingOccurrences(of: "{t}", with: writeDigits(words, digits))
-    }
-
-    /// The app's language code as the system's (shared/langs.ts `tag`): the four the app names otherwise.
-    static func tag(_ lang: String) -> String {
-        switch lang {
-        case "zh": return "zh-Hans"
-        case "uz": return "uz-Cyrl"
-        case "tl": return "fil"
-        case "ku": return "ckb"
-        default: return lang
-        }
     }
 
     /// Every decimal digit of a text (Latin, Arabic-Indic, Persian, Bengali, Devanagari…) as the app's own (`digits`).

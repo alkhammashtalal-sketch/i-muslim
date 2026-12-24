@@ -230,7 +230,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "تنها وقتی به کار می‌رود که بخواهید تصویری را که در برنامه ساخته‌اید (تصویر یک آیه یا «دانش را به اشتراک بگذارید») ذخیره کنید، تا به عکس‌هایتان افزوده شود.",
+   "t": "تنها وقتی به کار می‌رود که بخواهید تصویری را که در برنامه ساخته‌اید (تصویر یک آیه، جدول اوقات نماز ماه یا «دانش را به اشتراک بگذارید») ذخیره کنید، تا به عکس‌هایتان افزوده شود.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -238,7 +238,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "تنها وقتی به کار می‌رود که «زنگ فجر» را در تنظیمات روشن کنید، تا هنگام فجر به صدا درآید، حتی اگر گوشی بی‌صدا باشد. هر وقت بخواهید می‌توانید آن را خاموش کنید.",
+   "t": "تا اذان هر نماز در وقتش با صدای مؤذنی که برگزیده‌اید شنیده شود، حتی اگر گوشی بی‌صدا یا در تمرکز باشد، و برای زنگ صبح اگر روشنش کنید. هر زمان بخواهید می‌توانید آن را از تنظیمات اذان خاموش کنید.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -706,7 +706,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Используется, только когда вы решаете сохранить изображение, созданное в приложении (изображение аята или «Поделитесь знанием»), чтобы добавить его в «Фото».",
+   "t": "Используется, только когда вы решаете сохранить изображение, созданное в приложении (изображение аята, расписание молитв на месяц или «Поделитесь знанием»), чтобы добавить его в «Фото».",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -714,7 +714,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Используется, только когда вы включаете «Будильник на Фаджр» в настройках, чтобы он звонил во время Фаджра, даже если телефон в беззвучном режиме. Его можно выключить в любое время.",
+   "t": "Чтобы азан каждой молитвы звучал в своё время голосом выбранного вами муэдзина, даже когда телефон в бесшумном режиме или в режиме фокусирования, а также для будильника на фаджр, если вы его включите. Отключить это можно в настройках азана в любое время.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -1182,7 +1182,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "仅在您选择保存在应用中制作的图片（经文图片或“分享知识”）时使用，以将其添加到您的照片中。",
+   "t": "仅在您选择保存在应用中制作的图片（经文图片、本月礼拜时间表或“分享知识”）时使用，以将其添加到您的照片中。",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -1190,7 +1190,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "仅在您于设置中开启“晨礼闹钟”时使用，以便在晨礼时间响铃，即使手机处于静音状态。您可以随时将其关闭。",
+   "t": "让每次礼拜的宣礼在其时间以您所选宣礼员的声音响起，即使手机静音或处于专注模式；若您开启晨礼闹钟，也用于它。您可随时在宣礼设置中关闭。",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -1658,7 +1658,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Hutumika tu unapochagua kuhifadhi picha uliyotengeneza katika programu (picha ya aya au «Shiriki elimu»), ili iongezwe kwenye Picha zako.",
+   "t": "Hutumika tu unapochagua kuhifadhi picha uliyotengeneza katika programu (picha ya aya, ratiba ya nyakati za swala za mwezi au «Shiriki elimu»), ili iongezwe kwenye Picha zako.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -1666,7 +1666,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Hutumika tu unapowasha «Kengele ya Alfajiri» katika Mipangilio, ili ilie wakati wa Alfajiri hata simu ikiwa kimya. Unaweza kuizima wakati wowote.",
+   "t": "Ili adhana ya kila swala isikike kwa wakati wake kwa sauti ya muadhini uliyemchagua, hata simu ikiwa kimya au kwenye Umakini, na kwa kengele ya Alfajiri ukiiwasha. Unaweza kuizima kwenye mipangilio ya adhana wakati wowote.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -2134,7 +2134,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Ana amfani da shi ne kawai lokacin da ka zaɓi adana hoton da ka yi a cikin manhajar (hoton aya ko «Raba ilimi»), don a ƙara shi cikin Hotunanka.",
+   "t": "Ana amfani da shi ne kawai lokacin da ka zaɓi adana hoton da ka yi a cikin manhajar (hoton aya, jadawalin lokutan sallah na wata ko «Raba ilimi»), don a ƙara shi cikin Hotunanka.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -2142,7 +2142,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Ana amfani da shi ne kawai lokacin da ka kunna «Ƙararrawar Asuba» a Saituna, domin ta yi ƙara a lokacin Asuba ko da wayar tana shiru. Za ka iya kashe ta a kowane lokaci.",
+   "t": "Domin a ji kiran sallar kowace salla a lokacinta da muryar ladanin da ka zaɓa, ko waya na shiru ko a Mayar da hankali, da kuma ƙararrawar Asuba idan ka kunna ta. Kana iya kashe shi a saitunan kiran salla a kowane lokaci.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -2610,7 +2610,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Wird nur verwendet, wenn Sie ein in der App erstelltes Bild sichern möchten (das Bild eines Verses oder „Teilen Sie Wissen“), um es Ihren Fotos hinzuzufügen.",
+   "t": "Wird nur verwendet, wenn Sie ein in der App erstelltes Bild sichern möchten (das Bild eines Verses, die Gebetszeiten des Monats oder „Teilen Sie Wissen“), um es Ihren Fotos hinzuzufügen.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -2618,7 +2618,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Wird nur verwendet, wenn Sie den „Fadschr-Wecker“ in den Einstellungen einschalten, damit er zur Fadschr-Zeit klingelt, auch wenn das Telefon stumm ist. Sie können ihn jederzeit ausschalten.",
+   "t": "Damit der Adhan jedes Gebets zu seiner Zeit mit der Stimme des gewählten Muezzins zu hören ist, auch im Stummmodus oder Fokus, und für den Fadschr-Wecker, wenn Sie ihn einschalten. Sie können es jederzeit in den Adhan-Einstellungen ausschalten.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -3086,7 +3086,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "یوازې هغه وخت کارول کېږي چې تاسې وغواړئ هغه انځور خوندي کړئ چې په اپلیکېشن کې مو جوړ کړی (د یوه آیت انځور یا «علم شریک کړئ»)، ترڅو ستاسو انځورونو ته ورزیات شي.",
+   "t": "یوازې هغه وخت کارول کېږي چې تاسې وغواړئ هغه انځور خوندي کړئ چې په اپلیکېشن کې مو جوړ کړی (د یوه آیت انځور، د میاشتې د لمانځه وختونه یا «علم شریک کړئ»)، ترڅو ستاسو انځورونو ته ورزیات شي.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -3094,7 +3094,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "یوازې هغه وخت کارول کېږي چې تاسې په ترتیباتو کې «د سهار زنګ» چالان کړئ، ترڅو د سهار په وخت کې وغږېږي، که څه هم موبایل چوپ وي. هر وخت چې وغواړئ، کولای شئ یې بند کړئ.",
+   "t": "څو د هر لمانځه اذان په خپل وخت ستاسو د غوره کړي مؤذن په غږ واورېدل شي، که څه هم تلیفون چوپ یا په تمرکز کې وي، او د سهار الارم لپاره که یې روښانه کړئ. هر وخت یې د اذان له تنظیماتو بندولی شئ.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -3562,7 +3562,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Фақат иловада яратган расмингизни (оят расми ёки «Илмни улашинг») сақлашни танлаганингизда, уни Расмларингизга қўшиш учун ишлатилади.",
+   "t": "Фақат иловада яратган расмингизни (оят расми, ойлик намоз вақтлари ёки «Илмни улашинг») сақлашни танлаганингизда, уни Расмларингизга қўшиш учун ишлатилади.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -3570,7 +3570,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Фақат Созламаларда «Бомдод будильниги»ни ёққанингизда ишлатилади, токи телефон овозсиз бўлса ҳам бомдод вақтида жирингласин. Уни истаган пайтда ўчиришингиз мумкин.",
+   "t": "Ҳар бир намоз азони ўз вақтида сиз танлаган муаззин овозида эшитилиши учун, телефон жимжит ёки Фокусда бўлса ҳам, ва бомдод будильнигини ёқсангиз, у учун ҳам. Уни истаган пайт азон созламаларидан ўчириб қўйишингиз мумкин.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -4038,7 +4038,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Koristi se samo kada odlučite sačuvati sliku koju ste napravili u aplikaciji (sliku ajeta ili „Podijeli znanje“), da bi se dodala u Vaše Fotografije.",
+   "t": "Koristi se samo kada odlučite sačuvati sliku koju ste napravili u aplikaciji (sliku ajeta, raspored namaskih vremena za mjesec ili „Podijeli znanje“), da bi se dodala u Vaše Fotografije.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -4046,7 +4046,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Koristi se samo kada uključite „Alarm za sabah“ u Postavkama, da zvoni u vrijeme sabaha čak i kada je telefon utišan. Možete ga isključiti u bilo kojem trenutku.",
+   "t": "Da se ezan svakog namaza čuje u svoje vrijeme glasom mujezina kojeg ste odabrali, i kad je telefon na nečujnom ili u Fokusu, te za alarm sabaha ako ga uključite. Možete ga isključiti u postavkama ezana u bilo koje vrijeme.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -4514,7 +4514,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Waxaa la isticmaalaa oo keliya marka aad doorato inaad kaydiso sawir aad ku samaysay barnaamijka (sawirka aayad ama «La wadaag aqoonta»), si loogu daro Sawirradaada.",
+   "t": "Waxaa la isticmaalaa oo keliya marka aad doorato inaad kaydiso sawir aad ku samaysay barnaamijka (sawirka aayad, jadwalka waqtiyada salaadda ee bisha ama «La wadaag aqoonta»), si loogu daro Sawirradaada.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -4522,7 +4522,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Waxaa la isticmaalaa oo keliya marka aad shido «Digniinta Subaxa» ee Dejinta, si ay u dhawaaqdo waqtiga Subaxa xitaa haddii taleefanku aamusan yahay. Waad demin kartaa wakhti kasta.",
+   "t": "Si aadaanka salaad kasta loogu maqlo waqtigeeda codka mu’adinka aad dooratay, xataa haddii taleefanku aamusan yahay ama Diiradda ku jiro, iyo saacad-toosinta Subax haddii aad shiddo. Waad ka dami kartaa dejinta aadaanka goor kasta.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -4990,7 +4990,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "የሚያገለግለው በመተግበሪያው የሠሩትን ምስል (የአንቀጽ ምስል ወይም «እውቀትን አጋራ») ለማስቀመጥ ሲመርጡ ብቻ ነው፣ ወደ ፎቶዎችዎ እንዲታከል።",
+   "t": "የሚያገለግለው በመተግበሪያው የሠሩትን ምስል (የአንቀጽ ምስል፣ የወሩ የሶላት ሰዓታት ሰንጠረዥ ወይም «እውቀትን አጋራ») ለማስቀመጥ ሲመርጡ ብቻ ነው፣ ወደ ፎቶዎችዎ እንዲታከል።",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -4998,7 +4998,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "የሚያገለግለው በቅንብሮች ውስጥ «የፈጅር ማንቂያ»ን ሲያበሩ ብቻ ነው፣ ስልኩ ፀጥ ቢልም በፈጅር ሰዓት እንዲጮህ። በፈለጉ ጊዜ ማጥፋት ይችላሉ።",
+   "t": "የእያንዳንዱ ሶላት አዛን ስልኩ በጸጥታ ወይም በትኩረት ላይ ቢሆንም በሰዓቱ በመረጡት ሙአዚን ድምፅ እንዲሰማ፣ እንዲሁም የፈጅር ማንቂያን ካበሩት ለሱ። በማንኛውም ጊዜ ከአዛን ቅንብሮች ማጥፋት ይችላሉ።",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -5466,7 +5466,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "A n lo o nikan nigba ti ẹ ba yan lati fi aworan ti ẹ ṣe ninu ohun elo naa pamọ (aworan aaya kan tabi “Ẹ pín ìmọ̀”), ki a le fi kun Photos yin.",
+   "t": "A n lo o nikan nigba ti ẹ ba yan lati fi aworan ti ẹ ṣe ninu ohun elo naa pamọ (aworan aaya kan, awọn akoko irun oṣù tabi “Ẹ pín ìmọ̀”), ki a le fi kun Photos yin.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -5474,7 +5474,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "A n lo o nikan nigba ti ẹ ba tan “Itaniji Subhi” ninu Eto, ki o le dun ni akoko Subhi bi foonu ba tilẹ wa lori idakẹjẹ. Ẹ le pa a nigbakugba.",
+   "t": "Kí ìpè ìrun kọ̀ọ̀kan lè gbọ́ ní àkókò rẹ̀ ní ohùn mùéssìn tí o yàn, kódà bí fóònù bá wà ní ìpalọ́lọ́ tàbí Ìfojúsùn, àti fún aago Àfẹ̀mọ́júmọ́ bí o bá tàn án. O lè pa á nínú ètò ìpè ìrun nígbàkígbà.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -5942,7 +5942,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Ginagamit lang kapag pinili mong i-save ang larawang ginawa mo sa app (larawan ng isang talata o “Ibahagi ang kaalaman”), para idagdag ito sa iyong Photos.",
+   "t": "Ginagamit lang kapag pinili mong i-save ang larawang ginawa mo sa app (larawan ng isang talata, mga oras ng ṣalāh sa buwan o “Ibahagi ang kaalaman”), para idagdag ito sa iyong Photos.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -5950,7 +5950,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Ginagamit lang kapag binuksan mo ang “Alarma sa Fajr” sa Mga setting, para tumunog ito sa oras ng Fajr kahit naka-silent ang telepono. Maaari mo itong patayin anumang oras.",
+   "t": "Para marinig ang adhan ng bawat ṣalāh sa oras nito sa boses ng muezzin na pinili mo, kahit naka-silent o nasa Focus ang telepono, at para sa alarm ng Fajr kung bubuksan mo ito. Maaari mo itong patayin sa settings ng adhan anumang oras.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -6418,7 +6418,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "செயலியில் நீங்கள் உருவாக்கிய படத்தை (ஒரு வசனத்தின் படம் அல்லது «அறிவைப் பகிர்») சேமிக்கத் தேர்ந்தெடுக்கும்போது மட்டுமே, அதை உங்கள் புகைப்படங்களில் சேர்க்கப் பயன்படுத்தப்படுகிறது.",
+   "t": "செயலியில் நீங்கள் உருவாக்கிய படத்தை (ஒரு வசனத்தின் படம், மாதத் தொழுகை நேரங்கள் அல்லது «அறிவைப் பகிர்») சேமிக்கத் தேர்ந்தெடுக்கும்போது மட்டுமே, அதை உங்கள் புகைப்படங்களில் சேர்க்கப் பயன்படுத்தப்படுகிறது.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -6426,7 +6426,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "அமைப்புகளில் «ஃபஜ்ர் அலாரம்» இயக்கும்போது மட்டுமே பயன்படுத்தப்படுகிறது; கைபேசி அமைதியாக இருந்தாலும் ஃபஜ்ர் நேரத்தில் ஒலிக்கும். எப்போது வேண்டுமானாலும் அதை அணைக்கலாம்.",
+   "t": "ஒவ்வொரு தொழுகையின் பாங்கும் உரிய நேரத்தில் நீங்கள் தேர்ந்த முஅத்தினின் குரலில், போன் அமைதி அல்லது கவன நிலையில் இருந்தாலும் கேட்க; ஃபஜ்ர் அலாரத்தை இயக்கினால் அதற்கும். பாங்கு அமைப்புகளில் எப்போது வேண்டுமானாலும் நிறுத்தலாம்.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -6894,7 +6894,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "ആപ്പിൽ നിങ്ങൾ ഉണ്ടാക്കിയ ചിത്രം (ഒരു ആയത്തിന്റെ ചിത്രം അല്ലെങ്കിൽ «അറിവ് പങ്കിടുക») സംരക്ഷിക്കാൻ തിരഞ്ഞെടുക്കുമ്പോൾ മാത്രം, അത് നിങ്ങളുടെ ഫോട്ടോകളിലേക്ക് ചേർക്കാൻ ഉപയോഗിക്കുന്നു.",
+   "t": "ആപ്പിൽ നിങ്ങൾ ഉണ്ടാക്കിയ ചിത്രം (ഒരു ആയത്തിന്റെ ചിത്രം, മാസത്തെ നമസ്കാര സമയങ്ങൾ അല്ലെങ്കിൽ «അറിവ് പങ്കിടുക») സംരക്ഷിക്കാൻ തിരഞ്ഞെടുക്കുമ്പോൾ മാത്രം, അത് നിങ്ങളുടെ ഫോട്ടോകളിലേക്ക് ചേർക്കാൻ ഉപയോഗിക്കുന്നു.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -6902,7 +6902,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "ക്രമീകരണങ്ങളിൽ «ഫജ്ർ അലാറം» ഓണാക്കുമ്പോൾ മാത്രം ഉപയോഗിക്കുന്നു; ഫോൺ നിശബ്ദമാണെങ്കിലും ഫജ്ർ സമയത്ത് അത് മുഴങ്ങും. എപ്പോൾ വേണമെങ്കിലും നിങ്ങൾക്ക് അത് ഓഫാക്കാം.",
+   "t": "ഓരോ നമസ്കാരത്തിന്റെയും ബാങ്ക് സമയത്ത് നിങ്ങൾ തിരഞ്ഞെടുത്ത മുഅദ്ദിന്റെ ശബ്ദത്തിൽ, ഫോൺ സൈലന്റിലോ ഫോക്കസിലോ ആയാലും കേൾക്കാൻ; ഫജ്ർ അലാറം ഓണാക്കിയാൽ അതിനും. ബാങ്ക് ക്രമീകരണങ്ങളിൽ എപ്പോൾ വേണമെങ്കിലും ഓഫാക്കാം.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -7370,7 +7370,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "تەنها کاتێک بەکاردێت کە هەڵدەبژێرن وێنەیەک پاشەکەوت بکەن کە لە ئەپەکەدا دروستتان کردووە (وێنەی ئایەتێک یان «زانست هاوبەش بکە»)، بۆ ئەوەی بخرێتە سەر وێنەکانتان.",
+   "t": "تەنها کاتێک بەکاردێت کە هەڵدەبژێرن وێنەیەک پاشەکەوت بکەن کە لە ئەپەکەدا دروستتان کردووە (وێنەی ئایەتێک، خشتەی کاتەکانی نوێژی مانگ یان «زانست هاوبەش بکە»)، بۆ ئەوەی بخرێتە سەر وێنەکانتان.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -7378,7 +7378,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "تەنها کاتێک بەکاردێت کە «زەنگی بەیانی» لە ڕێکخستنەکاندا هەڵدەکەن، بۆ ئەوەی لە کاتی بەیانیدا لێبدات، تەنانەت ئەگەر مۆبایلەکە بێدەنگ بێت. هەر کاتێک بتانەوێت دەتوانن بیکوژێننەوە.",
+   "t": "بۆ ئەوەی بانگی هەر نوێژێک لە کاتی خۆیدا بە دەنگی ئەو بانگبێژەی هەڵتبژاردووە ببیسترێت، تەنانەت ئەگەر مۆبایل بێدەنگ یان لە تەرکیزدا بێت، و بۆ زەنگی بەیانی ئەگەر هەڵیبکەیت. هەر کاتێک بتەوێت دەتوانیت لە ڕێکخستنەکانی بانگ بیکوژێنیتەوە.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -7846,7 +7846,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "ใช้เฉพาะเมื่อคุณเลือกบันทึกภาพที่คุณสร้างในแอป (ภาพอายะฮ์หรือ “แบ่งปันความรู้”) เพื่อเพิ่มลงในรูปภาพของคุณ",
+   "t": "ใช้เฉพาะเมื่อคุณเลือกบันทึกภาพที่คุณสร้างในแอป (ภาพอายะฮ์ ตารางเวลาละหมาดประจำเดือน หรือ “แบ่งปันความรู้”) เพื่อเพิ่มลงในรูปภาพของคุณ",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -7854,7 +7854,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "ใช้เฉพาะเมื่อคุณเปิด “ปลุกเวลาศุบฮิ” ในการตั้งค่า เพื่อให้ดังในเวลาศุบฮิแม้โทรศัพท์จะปิดเสียงอยู่ คุณปิดได้ทุกเมื่อ",
+   "t": "เพื่อให้ได้ยินอะซานของแต่ละเวลาละหมาดตรงเวลาด้วยเสียงมุอัซซินที่คุณเลือก แม้โทรศัพท์อยู่ในโหมดเงียบหรือโฟกัส และสำหรับนาฬิกาปลุกซุบฮีหากคุณเปิดไว้ คุณปิดได้ทุกเมื่อในการตั้งค่าอะซาน",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -8322,7 +8322,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Chỉ được dùng khi bạn chọn lưu một hình ảnh bạn tạo trong ứng dụng (hình một câu Kinh hoặc “Chia sẻ kiến thức”), để thêm vào Ảnh của bạn.",
+   "t": "Chỉ được dùng khi bạn chọn lưu một hình ảnh bạn tạo trong ứng dụng (hình một câu Kinh, giờ lễ nguyện Salah trong tháng hoặc “Chia sẻ kiến thức”), để thêm vào Ảnh của bạn.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -8330,7 +8330,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Chỉ được dùng khi bạn bật “Báo thức Fajr” trong Cài đặt, để nó reo vào giờ Fajr ngay cả khi điện thoại đang im lặng. Bạn có thể tắt nó bất cứ lúc nào.",
+   "t": "Để Adhan của mỗi giờ Salah vang đúng giờ bằng giọng muezzin bạn chọn, kể cả khi điện thoại im lặng hay ở chế độ Tập trung, và cho báo thức Fajr nếu bạn bật. Bạn có thể tắt trong cài đặt Adhan bất cứ lúc nào.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -8798,7 +8798,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "アプリで作った画像（アーヤの画像または「知識を分かち合う」）を保存することを選んだときだけ、写真に追加するために使われます。",
+   "t": "アプリで作った画像（アーヤの画像、月間の礼拝時刻表、または「知識を分かち合う」）を保存することを選んだときだけ、写真に追加するために使われます。",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -8806,7 +8806,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "設定で「ファジュルのアラーム」をオンにしたときだけ使われ、端末が消音でもファジュルの時刻に鳴ります。いつでもオフにできます。",
+   "t": "各礼拝のアザーンが、電話が消音や集中モードでも、選んだムアッジンの声で時刻どおりに聞こえるように使います。ファジュルのアラームを有効にした場合にも使います。アザーンの設定からいつでもオフにできます。",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -9274,7 +9274,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Usado apenas quando você escolhe salvar uma imagem que criou no app (a imagem de um versículo ou “Compartilhe conhecimento”), para adicioná-la às suas Fotos.",
+   "t": "Usado apenas quando você escolhe salvar uma imagem que criou no app (a imagem de um versículo, os horários de oração do mês ou “Compartilhe conhecimento”), para adicioná-la às suas Fotos.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -9282,7 +9282,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Usado apenas quando você ativa o “Despertador do Fajr” em Configurações, para que ele toque na hora do Fajr mesmo com o telefone no silencioso. Você pode desativá-lo a qualquer momento.",
+   "t": "Para que o adhan de cada oração seja ouvido na hora com a voz do muezim que você escolheu, mesmo com o telefone no silencioso ou em Foco, e para o alarme do Fajr se você o ativar. Você pode desativar nos ajustes do adhan a qualquer momento.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -9750,7 +9750,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Usato solo quando scegli di salvare un’immagine creata nell’app (l’immagine di un versetto o «Condividi la conoscenza»), per aggiungerla alle tue Foto.",
+   "t": "Usato solo quando scegli di salvare un’immagine creata nell’app (l’immagine di un versetto, gli orari della preghiera del mese o «Condividi la conoscenza»), per aggiungerla alle tue Foto.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -9758,7 +9758,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Usato solo quando attivi la «Sveglia del Fajr» nelle Impostazioni, perché suoni all’ora del Fajr anche quando il telefono è silenzioso. Puoi disattivarla in qualsiasi momento.",
+   "t": "Perché l’adhan di ogni preghiera si senta alla sua ora con la voce del muezzin scelto, anche col telefono in silenzioso o in Full immersion, e per la sveglia del Fajr se la attivi. Puoi disattivarlo nelle impostazioni dell’adhan in qualsiasi momento.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -10226,7 +10226,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSPhotoLibraryAddUsageDescription": {
-   "t": "Yalnız tətbiqdə yaratdığınız şəkli (ayənin şəkli və ya “Elmi paylaş”) saxlamağı seçdiyiniz zaman, onu Şəkillərinizə əlavə etmək üçün istifadə olunur.",
+   "t": "Yalnız tətbiqdə yaratdığınız şəkli (ayənin şəkli, aylıq namaz vaxtları cədvəli və ya “Elmi paylaş”) saxlamağı seçdiyiniz zaman, onu Şəkillərinizə əlavə etmək üçün istifadə olunur.",
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSCalendarsWriteOnlyAccessUsageDescription": {
@@ -10234,7 +10234,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Yalnız Ayarlarda “Sübh zəngi”ni açdığınız zaman istifadə olunur ki, telefon səssiz olsa belə sübh vaxtı zəng çalsın. Onu istədiyiniz vaxt söndürə bilərsiniz.",
+   "t": "Hər namazın azanı, telefon səssizdə və ya Fokusda olsa belə, seçdiyiniz müəzzinin səsi ilə vaxtında eşidilsin deyə; sübh zəngli saatını açsanız, onun üçün də. İstənilən vaxt azan ayarlarından söndürə bilərsiniz.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
