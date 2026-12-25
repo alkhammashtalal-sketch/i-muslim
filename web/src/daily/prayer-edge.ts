@@ -23,6 +23,10 @@ export const FROM_LAT = 44
 const POLAR_LAT = 65
 /** The library's own error on an ordinary day is under a minute, its rounding half of one. */
 export const TRUST_MS = 3 * MIN
+/** Its Asr is reckoned by the declination of the date's midnight in Greenwich, not of the afternoon: some minutes off for
+ *  weeks from about 55° on, where an error that hovers about three minutes made Asr jump to and fro by them from one day to
+ *  the next (Reykjavik 15:36, 15:36, 15:41). There it is held to a minute. */
+const ASR_FROM = 55
 
 type At = { lat: number; lng: number }
 type Key = 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'
@@ -59,14 +63,14 @@ function held(pt: PrayerTimes, at: At): PrayerTimes {
   const p = pt.calculationParameters
   const added = (k: Key) => ((p.adjustments[k] || 0) + (p.methodAdjustments[k] || 0)) * MIN
   const raw = (t: PrayerTimes, k: Key) => t[k].getTime() - added(k)
-  const right = (k: Key, want: number) => Math.abs(raw(pt, k) - want) <= TRUST_MS
+  const right = (k: Key, want: number, trust = TRUST_MS) => Math.abs(raw(pt, k) - want) <= trust
   const put = (k: Key, ms: number) => (pt[k] = new Date(Math.round(ms / MIN) * MIN + added(k)))
   const noon = raw(pt, 'dhuhr')
 
   // Asr: an upright thing's shadow is its noon shadow and once its length (twice for the Hanafis)
   const z = Math.abs(at.lat - sunAt(noon).dec)
   const asr = moment(at, noon, noon + DAY / 2, Math.atan(1 / ((p.madhab === 'hanafi' ? 2 : 1) + Math.tan(z * D))) / D)
-  if (!right('asr', asr)) put('asr', asr)
+  if (!right('asr', asr, Math.abs(at.lat) < ASR_FROM ? TRUST_MS : MIN)) put('asr', asr)
 
   // Fajr and Isha by an angle. The Moonsighting Committee's past 55° are a part of the night alone, with no angle in them.
   if (p.method === 'MoonsightingCommittee' && at.lat >= 55) return pt

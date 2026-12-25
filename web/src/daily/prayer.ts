@@ -14,6 +14,8 @@ export const METHODS = ['UmmAlQura', 'MuslimWorldLeague', 'Egyptian', 'Karachi',
 export type Method = (typeof METHODS)[number]
 export type AsrSchool = 'shafi' | 'hanafi'
 export type LatLng = { lat: number; lng: number }
+/** A place with its clock, where it is known: near the date line the civil day is the clock's (askedDate). */
+export type PlaceAt = LatLng & { timeZone?: string }
 export type Ymd = { y: number; m: number; d: number }
 
 export type PrayerOptions = {
@@ -69,7 +71,19 @@ export function methodParams(method: Method, asrSchool: AsrSchool, at?: LatLng) 
   return params
 }
 
-export function dayObject(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayObject {
+/** The date the library is asked for, so that its noon falls on `day` at the place. The library goes by the longitude's day;
+ *  in Samoa, Tonga, the Line Islands of Kiribati and the eastern tip of Chukotka the clock is a day ahead of that (what it
+ *  gave for today was tomorrow's, and the app said «Fajr» all day). Only past 150° can the two differ. */
+function askedDate(at: PlaceAt, day: Ymd): Date {
+  let k = 0
+  if (at.timeZone && Math.abs(at.lng) > 150) {
+    const noon = ymdIn(new Date(Date.UTC(day.y, day.m - 1, day.d, 12) - at.lng * 240_000), at.timeZone)
+    k = (Date.UTC(day.y, day.m - 1, day.d) - Date.UTC(noon.y, noon.m - 1, noon.d)) / DAY_MS
+  }
+  return new Date(day.y, day.m - 1, day.d + k)
+}
+
+export function dayObject(at: PlaceAt, day: Ymd, opts: PrayerOptions = {}): DayObject {
   const method: Method = opts.method ?? 'UmmAlQura'
   const asrSchool: AsrSchool = opts.asr ?? 'shafi'
   const coords = new Coordinates(at.lat, at.lng)
@@ -78,13 +92,12 @@ export function dayObject(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayOb
   const ramadanIsha = ramadanIshaApplies(method) && inRamadan
   for (const k of ORDER) params.adjustments[k] = opts.adjust?.[k] ?? 0
   if (ramadanIsha) params.adjustments.isha += 30
-  const date = new Date(day.y, day.m - 1, day.d)
-  return { pt: edgeTimes(coords, date, params), method, asrSchool, ramadanIsha }
+  return { pt: edgeTimes(coords, askedDate(at, day), params), method, asrSchool, ramadanIsha }
 }
 
 /** Times for one civil day at one place. adhan reads the date from the Date's local fields, so it gets a local
  *  midnight carrying the place's (y, m, d); the results are absolute instants, shown in the place's time zone. */
-export function dayTimes(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayTimes {
+export function dayTimes(at: PlaceAt, day: Ymd, opts: PrayerOptions = {}): DayTimes {
   return timesOf(dayObject(at, day, opts))
 }
 
@@ -116,16 +129,18 @@ export function timesOf({ pt: t, method, asrSchool, ramadanIsha }: DayObject): D
   }
 }
 
-/** Ramadan by the Umm al-Qura calendar at noon UTC of that civil day; false when the calendar is unavailable. */
+/** Ramadan by the Umm al-Qura calendar at noon UTC of that civil day, read in UTC (in the phone's own zone it is the next
+ *  day from UTC+12 on); false when the calendar is unavailable. */
 export function isRamadan(day: Ymd): boolean {
-  const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)))
+  const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)), 0, 'UTC')
   return h?.month === 9
 }
 
 /** The next of the five prayers (sunrise excluded) after `now`, looking into tomorrow after Isha: from the one source of
  *  the prayer state (add-on 0072-add271 §1, prayer-window.ts), with the days either side of today's noon at the place
  *  (the old look-ahead of 36 hours skipped to the day after tomorrow after an early Isha). */
-export function nextPrayer(at: LatLng, now: Date, timeZone: string, opts: PrayerOptions = {}): { name: 'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'; at: Date } {
+export function nextPrayer(place: LatLng, now: Date, timeZone: string, opts: PrayerOptions = {}): { name: 'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'; at: Date } {
+  const at = { ...place, timeZone }
   const today = dayTimes(at, ymdIn(now, timeZone), opts)
   const noon = today.dhuhr.getTime()
   const yesterday = dayTimes(at, ymdIn(new Date(noon - DAY_MS), timeZone), opts)

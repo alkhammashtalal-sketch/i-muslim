@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest'
 import { Body, Equator, Horizon, Observer } from '../../web/node_modules/astronomy-engine'
 import { Coordinates, PrayerTimes, SunnahTimes } from '../../web/node_modules/adhan'
 import { autoRule } from '../../web/src/daily/method-auto'
-import { dayObject, dayTimes, methodParams, METHODS, type AsrSchool, type LatLng, type Method, type Ymd } from '../../web/src/daily/prayer'
+import { dayObject, dayTimes, isRamadan, methodParams, METHODS, type AsrSchool, type LatLng, type Method, type Ymd } from '../../web/src/daily/prayer'
 import { FROM_LAT } from '../../web/src/daily/prayer-edge'
 
 const MIN = 60_000
@@ -31,6 +31,8 @@ const height = (at: LatLng, d: Date) => {
 
 // A city of the app's list, its place, zone and country; the day; the library's false Isha, and the one the app says
 const FALSE_ISHA: [string, LatLng, string, string, string, string, string][] = [
+  // (by the phone's own place: on a day the false evening falls on a band of latitude some hundred metres wide, here the city's north)
+  ['Hamburg', { lat: 53.589, lng: 9.993 }, 'Europe/Berlin', 'DE', '2029-07-26', '18:51', '22:35'],
   ['Southampton', { lat: 50.904, lng: -1.4043 }, 'Europe/London', 'GB', '2027-07-18', '20:44', '22:23'],
   ['Naro-Fominsk, by Moscow', { lat: 55.3875, lng: 36.7331 }, 'Europe/Moscow', 'RU', '2027-08-03', '19:58', '21:44'],
   ['Kyiv', { lat: 50.4547, lng: 30.5238 }, 'Europe/Kyiv', 'UA', '2028-07-07', '20:13', '22:16'],
@@ -142,6 +144,23 @@ describe('two years of every day, by each country’s own method and three other
 })
 
 describe('everywhere else the library as it is', () => {
+  // the eight of daily-prayer.test.ts
+  const KINGDOM: [string, LatLng][] = [['Makkah', { lat: 21.4266, lng: 39.8256 }], ['Madinah', { lat: 24.4686, lng: 39.6142 }], ['Riyadh', { lat: 24.6877, lng: 46.7219 }], ['Jeddah', { lat: 21.4901, lng: 39.1862 }], ['Dammam', { lat: 26.4344, lng: 50.1033 }], ['Abha', { lat: 18.2164, lng: 42.5053 }], ['Tabuk', { lat: 28.3998, lng: 36.5715 }], ['Ha’il', { lat: 27.5219, lng: 41.6907 }]]
+  it.each(KINGDOM)('%s: seven years of days by Umm al-Qura, not a minute moved, Ramadan’s Isha half an hour later', (_n, at) => {
+    let ramadan = 0
+    for (const asr of ['shafi', 'hanafi'] as const)
+      for (let u = Date.UTC(2026, 0, 1); u < Date.UTC(2033, 0, 1); u += DAY) {
+        const day = dayOf(u)
+        const lib = library(at, day, 'UmmAlQura', asr) as unknown as Six
+        // as the app asks for them: the place with its clock, Ramadan by the calendar
+        const t = dayTimes({ ...at, timeZone: 'Asia/Riyadh' }, day, { method: 'UmmAlQura', asr })
+        const late = isRamadan(day) ? 30 * MIN : 0
+        if (late) ramadan++
+        if (ORDER.some((k) => t[k].getTime() !== lib[k].getTime() + (k === 'isha' ? late : 0))) expect(ORDER.map((k) => t[k].toISOString()), new Date(u).toISOString()).toEqual(ORDER.map((k) => lib[k].toISOString()))
+      }
+    // seven Ramadans, and the eighth that begins in December 2030
+    expect(ramadan / 2).toBeGreaterThan(29 * 7)
+  })
   it('below 44° every time of every method, to the bit, the night’s middle and its last third with them', () => {
     for (const at of [{ lat: 21.4225, lng: 39.8262 }, { lat: 24.6877, lng: 46.7219 }, { lat: 41.0138, lng: 28.9497 }, { lat: 43.99, lng: -79.4 }, { lat: -37.814, lng: 144.9633 }, { lat: -6.2146, lng: 106.8451 }]) {
       expect(Math.abs(at.lat)).toBeLessThan(FROM_LAT)
