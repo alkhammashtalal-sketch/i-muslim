@@ -39,7 +39,7 @@
   background: #f3e9d2 url('./art/paper2.webp') 0 0 / 360px;
 }
 .polish-ground[data-light='night'] {
-  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
+  background: #0f1f45 url('/art/lapis3x.webp') center top / 384px;
 }
 
 /* ── The head: polish/header/painted-header.css; the pill and the tag on its bar ── */
