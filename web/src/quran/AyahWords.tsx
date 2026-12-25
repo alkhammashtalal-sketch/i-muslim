@@ -15,7 +15,8 @@ function split(text: string, map: (i: number) => number | null): (Token | string
 
 /** The ayah of the ayah sheet with each word its own element (add-on 0072-add66 §1 and §4): touching one opens its word
  *  sheet, and VoiceOver reads each as «الكلمة ٣ من ٧» rather than reading the ayah with a machine voice. The marker
- *  stays on the line of the last word (AyahEnd). Two forms:
+ *  stays on the line of the last word (AyahEnd); every space is a node of its own, that after «۞» too (AyahEnd says why:
+ *  the iPhone's justified lines). Two forms:
  *   - the reading text (أ), as today, each word tied to its Complex word by align.ts (`map`; a word with none, or a
  *     waqf mark standing alone, is plain text);
  *   - the Complex's Uthmanic words coloured by tajweed («التجويد الملوّن» on), `words` and `spans`. */
@@ -80,7 +81,8 @@ export function AyahWords({
   while (last >= 0 && typeof tokens[last] === 'string') last--
   return (
     <>
-      {hizb && <span aria-hidden="true">۞ </span>}
+      {hizb && <span aria-hidden="true">۞</span>}
+      {hizb && ' '}
       {tokens.slice(0, Math.max(last, 0)).map((t, i) => (typeof t === 'string' ? t : word(t, i)))}
       <span className="ayah-end">
         {last >= 0 && word(tokens[last] as Token, last)}

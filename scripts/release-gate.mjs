@@ -123,19 +123,21 @@ export function branchStateOk(state) {
 
 /** The sensitive areas: a change here waits for the 72 hours, a real phone's 48 hours, the coordinator and Talal. */
 export const SENSITIVE = [
-  /^web\/ios\/App\/App\/(Adhan|Fajr|AlertPlan|AlertSounds|Goal|PrayerActions|MuslimBackground)[^/]*\.swift$/,
+  /^web\/ios\/App\/App\/(Adhan|Fajr|Suhoor|AlertPlan|AlertSounds|Goal|PrayerActions|MuslimBackground)[^/]*\.swift$/,
   /^web\/ios\/App\/Shared\/PrayerPlan\.swift$/,
   /^web\/ios\/App\/MuslimWidgets\//,
   /^web\/ios\/App\/MuslimWatch[^/]*\//,
-  /^web\/src\/native\/(notify|bells|device|alert-plan-ios|alert-prefs|alert-sounds|alert-sounds-device|fajr-alarm|goal-device|goal-budget|pre-prayer|reminders|wird-reminder|prayer-actions|sleep-plan|adhan-[^/]*|widget-[^/]*)\.tsx?$/,
-  /^web\/src\/native\/(AdhanCheck|AdhanSettings|AlertSettings|FajrAlarmSettings)\.tsx$/,
+  /^web\/src\/native\/(notify|bells|device|alert-plan-ios|alert-prefs|alert-sounds|alert-sounds-device|fajr-alarm|suhoor[^/]*|calendar-plan|fasting-moon|goal-device|goal-budget|pre-prayer|reminders|wird-reminder|prayer-actions|sleep-plan|adhan-[^/]*|widget-[^/]*)\.tsx?$/,
+  /^web\/src\/native\/(AdhanCheck|AdhanSettings|AlertSettings|FajrAlarmSettings|SuhoorSettings)\.tsx$/,
+  // the suhoor alarm and the calls to a fast ring by the one rule on the Eids (review of the moon, 25 Dec 2026, finding 10)
+  /^web\/src\/occasions\/eid-(rule|store)\.ts$/,
   // «كل شيء يعمل من أول فتح» (1.4.0): what is on by default, the permission journey and the khatma reminder's default
   // decide what rings (review of defaults-140, C4)
   /^web\/src\/native\/(first-run-defaults|defaults-boot|permission-journey[^/]*|ward-default)\.ts$/,
   /^web\/src\/native\/android\/(adhan-alarm|alert-channels|journey-android)\.ts$/,
   /^web\/src\/v2\/daily\/push\.ts$/,
   /^web\/src\/daily\/goal-reminders\.ts$/,
-  /^web\/android\/app\/src\/main\/java\/.*\/(adhan|goals|widget)\/[^/]+$/,
+  /^web\/android\/app\/src\/main\/java\/.*\/(adhan|goals|suhoor|widget)\/[^/]+$/,
   /^web\/android\/app\/src\/main\/java\/.*\/(AlertChannels|AlertSoundsPlugin)\.java$/,
   /^web\/android\/app\/src\/main\/AndroidManifest\.xml$/,
   // Android's way to the system for every local notification (C1 of the review of defaults-140, 13 Dec).
