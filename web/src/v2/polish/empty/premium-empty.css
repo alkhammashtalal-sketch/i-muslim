@@ -193,6 +193,11 @@
   text-align: center;
   color: #1a1610;
 }
+/* under its topic's tag, which grows with the phone's text (10 at the usual one, as above) */
+.pe-ttag ~ blockquote .pe-saying {
+  margin-top: 10px;
+  margin-top: max(10px, calc(1rem - 6px));
+}
 .pe-saying .sl-gloss {
   font-weight: 400;
   color: var(--pe-muted);
@@ -348,6 +353,13 @@
   font-size: 0.8125rem;
   font-weight: 500;
   color: var(--pe-muted);
+}
+
+/* A field's hint whole in its field (v2/fit-hint.ts): set only where the hint at its own size is wider than the field */
+.pe input[style*='--hint']::placeholder,
+.pe textarea[style*='--hint']::placeholder {
+  font-size: var(--hint);
+  line-height: var(--hint-line);
 }
 
 /* The topics: one row that scrolls across */
