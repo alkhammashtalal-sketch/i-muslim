@@ -22,12 +22,21 @@ vi.mock('../../web/src/native/android/bars', () => ({ androidBars: async (o: unk
 /** The module new each time: it keeps who speaks. */
 let clockOver: typeof import('../../web/src/native/status-bar').clockOver
 let OVER: typeof import('../../web/src/native/status-bar').OVER
-const settled = () => new Promise((r) => setTimeout(r, 5))
+/** Until the phone has been told nothing new for a while (a fixed wait passed or fell with what else the machine was doing). */
+const settled = async () => {
+  const n = () => phone.said.length + phone.bars.length
+  for (let still = 0, was = -1; still < 4; still = n() === was ? still + 1 : 0) {
+    was = n()
+    await new Promise((r) => setTimeout(r, 5))
+  }
+}
 beforeEach(async () => {
   phone.os = 'ios'
   phone.said.length = phone.bars.length = 0
   vi.resetModules()
   ;({ clockOver, OVER } = await import('../../web/src/native/status-bar'))
+  // (asked for at the first word: read here first, so that a word reaches it in the same turn)
+  await Promise.all([import('../../web/node_modules/@capacitor/status-bar/dist/plugin.cjs.js'), import('../../web/src/native/android/bars')])
 })
 afterEach(() => void vi.restoreAllMocks())
 

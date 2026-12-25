@@ -186,7 +186,10 @@ enum AdhanAlarmScheduler {
         let existing = ours().map { a -> PrayerPlan.Existing in
             var fixed: Double?
             if case .fixed(let d)? = a.schedule { fixed = d.timeIntervalSince1970 * 1000 }
-            return PrayerPlan.Existing(id: a.id, at: same ? fixed : nil, due: PrayerPlan.isDue(fixed: fixed, alerting: a.state == .alerting, now: nowMs))
+            // one ringing now, or about to, stays through a renewal; but not where its prayer is no longer chosen: its bell was
+            // turned off this minute (by what the person chose, not by whether its sound's file is here at this moment)
+            let chosen = cfg.sounds[PrayerPlan.adhanPrayer(a.id) ?? ""] != nil
+            return PrayerPlan.Existing(id: a.id, at: same ? fixed : nil, due: chosen && PrayerPlan.isDue(fixed: fixed, alerting: a.state == .alerting, now: nowMs))
         }
         let diff = PrayerPlan.reconcileAdhan(existing: existing, wanted: wanted, keepDue: allowed && !prayers.isEmpty)
         for id in diff.cancel { try? AlarmManager.shared.cancel(id: id) }

@@ -177,7 +177,9 @@ final class Phone {
 
     /// AlertPlanner.moonNow: the page's list by the offset in force.
     func moonNow() {
-        guard let moon = SuhoorPlanCore.loadMoon(defaults) else { return }
+        guard var moon = SuhoorPlanCore.loadMoon(defaults) else { return }
+        let eids = SuhoorPlanCore.currentEids(defaults)
+        moon.items = moon.items.map { SuhoorPlanCore.moonItem($0, eids, zone: suhoor?.zone) }
         let g = SuhoorPlanCore.currentGlobal(suhoor, defaults)
         let ch = SuhoorPlanCore.moonPlan(moon, pending: pending.values.map { SuhoorPlanCore.MoonPending(id: $0.item.id, at: $0.item.at, kind: $0.item.kind) }, global: g,
                                          readAt: SuhoorPlanCore.currentGlobalAt(defaults), ramadanOn: SuhoorPlanCore.currentRamadanOn(suhoor, defaults), now: now,
@@ -374,12 +376,14 @@ final class Phone {
     }
 
     /// MuslimBackground.refresh.
-    func refresh(_ reason: String, serverGlobal: Int?, serverRamadanOn: Bool? = nil) {
+    func refresh(_ reason: String, serverGlobal: Int?, serverRamadanOn: Bool? = nil, answer: String? = nil) {
         // SuhoorGlobalOffset.refresh: the suhoor's address while it is on, else the fasting alerts' (SuhoorPlanCore.Moon)
         let url = (suhoor?.on == true ? suhoor?.hijriUrl : nil) ?? SuhoorPlanCore.loadMoon(defaults)?.hijriUrl
         if reason == "background", let u = url, u.hasPrefix("http"), serverGlobal != nil {
             let s = suhoor
             if let g = serverGlobal { SuhoorPlanCore.keepGlobal(g, at: now, defaults) } // read now (SuhoorGlobalOffset.refresh); a failed read keeps the last value
+            // the Eids announced, from the same answer
+            if let data = answer?.data(using: .utf8) { SuhoorPlanCore.keepEids(SuhoorPlanCore.parseEids(data, zones: SuhoorPlanCore.ownZones(s, phone: "Asia/Riyadh")), at: now, defaults) }
             // the «ramadan» switch from the same answer (occasions-148 review), and before iOS 26 the pending Ramadan
             // suhoor notifications taken away while it is off
             if serverGlobal != nil { SuhoorPlanCore.keepRamadanOn(serverRamadanOn ?? true, at: now, defaults) }
@@ -583,7 +587,7 @@ while let line = readLine(strippingNewline: true) {
         emit(["supported": phone.ios26, "auth": phone.ios26 ? phone.auth : "notDetermined"])
     // the system's and the person's events
     case "refresh":
-        phone.refresh(str(m["reason"]) ?? "open", serverGlobal: num(m["global"]).map { Int($0) }, serverRamadanOn: m["ramadanOn"] as? Bool)
+        phone.refresh(str(m["reason"]) ?? "open", serverGlobal: num(m["global"]).map { Int($0) }, serverRamadanOn: m["ramadanOn"] as? Bool, answer: str(m["answer"]))
         emit(["ok": true])
     case "launch":
         // MuslimBackground.register: the sync first; a new build's first launch rebuilds (timeChanged → refresh)

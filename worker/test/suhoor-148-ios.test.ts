@@ -8,6 +8,7 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
+import { alertId, DAY_SLOTS } from '../../web/src/native/bells'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const APP = 'web/ios/App/App'
@@ -92,6 +93,43 @@ describe('the server’s offset and the alarm stopped', () => {
     expect(r.pageOff).toBe(1)
     expect(r.drop).toEqual(['a'])
     expect(r.keep).toEqual([])
+  })
+
+  it.skipIf(!swiftc)('before iOS 26: the suhoor’s notification of a day announced as an Eid goes, with the app closed; the thirtieth completed, and with no announcement, it stays', () => {
+    expect(run('eidItem')).toEqual({
+      announced: 0,
+      completed: 1,
+      none: 1,
+      honolulu: 1,
+      honoluluEid: 0,
+      // the second of Shawwal: the person's own fast stays, a day the calendar still counts in Ramadan goes
+      ownFast: 1,
+      stillRamadan: 0,
+      // 15 May, the four days of the Adha and Tashreeq, 20 May
+      adha: [1, 0, 0, 0, 0, 1],
+      other: 1,
+      plan: ['29', '30'],
+      planFull: ['30'],
+      planNone: [],
+    })
+  })
+  it.skipIf(!swiftc)('a suhoor that rings before midnight is of the next day’s fast: the Eid’s own goes, the first after Tashreeq stays', () => {
+    const ids = [15, 16, 17, 18, 19, 20].map((d) => alertId({ y: 2027, m: 5, d }, 'suhoor'))
+    expect(JSON.parse(execFileSync(bin, ['eidMidnight', ids.join()], { encoding: 'utf8' }))).toEqual({
+      // the fasts of 15 May, the Adha and Tashreeq (16 to 19), and 20 May
+      left: [1, 0, 0, 0, 0, 1],
+      // one that rings on its own day, and one whose id is no number: the moment's day
+      sameDay: 0,
+      noNumber: 0,
+    })
+    expect(DAY_SLOTS).toBe(32)
+    expect(read(`${APP}/SuhoorPlanCore.swift`)).toContain('(n - 1) / 32)')
+  })
+  it('the background’s step asks it for every notification it holds', () => {
+    const now = code(`${APP}/AlertPlan.swift`).split('static func moonNow(')[1].split('static func moon(')[0]
+    expect(now).toContain('let eids = SuhoorPlanCore.currentEids()')
+    expect(now).toContain('moon.items = moon.items.map { SuhoorPlanCore.moonItem($0, eids, zone: saved?.zone) }')
+    expect(now.indexOf('moonItem(')).toBeLessThan(now.indexOf('moonPlan(moon'))
   })
 
   it.skipIf(!swiftc)('occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago keeps a goal alarm away', () => {

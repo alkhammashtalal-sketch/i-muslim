@@ -419,7 +419,9 @@ export function hijriWeekdayText(lang: string, weekday: string, h: { day: string
 
 export function occasionOf(lang: Lang, noon: Date, offset: number, eids: Eids = NO_EIDS): { occasion?: string } {
   try {
-    const occ = cardHijri(lang, noon, offset, eids).occasion
+    const { occasion: occ, unsaid } = cardHijri(lang, noon, offset, eids)
+    // where the home writes in the line's place that the announcement decides, a widget, with no room for that, counts to nothing
+    if (unsaid) return {}
     // Arafah by the calendar alone, the server's word of the month not come when the file was written: a widget has no room for
     // the line that the announcement decides, so it is not named, today, tomorrow or in some days (occasions/eid-rule.ts `unsure`)
     if (occ?.occasion.key === 'arafah' && dayWord(addDays(civilOf(noon), occ.days), offset, eids)?.unsure) return {}

@@ -135,7 +135,7 @@ async function phone(where: Place = 'riyadh', user = 0) {
       const { offset, eids } = knows()
       const card = home.cardHijri('ar', new Date(), offset, eids)
       const now = new Date()
-      return { home: card.occasion && `${card.occasion.occasion.key} ${card.occasion.days}`, widget: widget.occasionOf('ar', new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12), offset, eids).occasion ?? null }
+      return { home: card.unsaid ? 'announcement' : card.occasion && `${card.occasion.occasion.key} ${card.occasion.days}`, widget: widget.occasionOf('ar', new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12), offset, eids).occasion ?? null }
     },
     /** Whether the iftar's widget waits for the announcement on a day. */
     waits: (day: string) => {
@@ -223,8 +223,8 @@ describe('2. a calendar of thirty days does not deny an Eid that may be announce
     expect(p.line()).toEqual({ home: 'eid_fitr 3', widget: 'عيد الفطر · بعد ٣ أيام' })
     for (const hour of ['12:00', '21:30']) {
       await p.open('2030-02-02', hour)
-      expect([hour, p.line().home]).toEqual([hour, 'white_days 14'])
-      expect(p.line().widget).not.toContain('عيد')
+      // nor «الأيام البيض بعد ١٤ يومًا», which would say that tomorrow is a day of fasting; the widget, with no room for the line, counts to nothing
+      expect([hour, p.line()]).toEqual([hour, { home: 'announcement', widget: null }])
     }
     net.file = file({ fitr: '2030-02-04' })
     await p.open('2030-02-02', '21:30')
@@ -241,7 +241,7 @@ describe('2. a calendar of thirty days does not deny an Eid that may be announce
     expect(p.line().home).toBe('eid_fitr 4')
     for (const day of ['2027-03-07', '2027-03-08']) {
       await p.open(day, '12:00')
-      expect([day, p.line().home, p.line().widget]).toEqual([day, expect.stringMatching(/^white_days /), expect.not.stringContaining('عيد')])
+      expect([day, p.line()]).toEqual([day, { home: 'announcement', widget: null }])
     }
   }, LONG)
   it('a calendar of twenty-nine days is as it was: 1448 through 7 March the count of days, on the 8th none', async () => {
@@ -250,7 +250,7 @@ describe('2. a calendar of thirty days does not deny an Eid that may be announce
     expect(p.line().home).toBe('eid_fitr 2')
     expect(p.page().said).toEqual(['ramadan', 1448, 29, true])
     await p.open('2027-03-08', '12:00')
-    expect(p.line().home).not.toContain('eid')
+    expect(p.line()).toEqual({ home: 'announcement', widget: null })
   }, LONG)
 })
 

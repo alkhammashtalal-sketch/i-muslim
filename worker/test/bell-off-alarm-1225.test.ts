@@ -3,6 +3,8 @@
 // tapBell, device.ts, notify.ts) over the real @capacitor/core, and the phone behind `nativePromise` keeps what AlarmKit would hold as the
 // native side makes it (AdhanAlarm.swift: the alarms of the prayers last configured, at the times of the widgets' file). The iPhone's own
 // Swift runs the same in the fake clock (fakeclock-72h-140.test.ts, B1).
+import fs from 'node:fs'
+import path from 'node:path'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
 type O = Record<string, any>
@@ -168,5 +170,15 @@ describe('before iOS 26', () => {
     await push.tapBell('asr', CTX)
     expect([held(), notified('asr')]).toEqual([[], []])
     for (const id of before) expect(phone.pending.map((n) => n.id)).toContain(id)
+  })
+})
+
+describe('the iPhone’s own renewal (AdhanAlarm.swift renewNow)', () => {
+  it('an alarm that rings now, or within the minute, stays only while its prayer is chosen', () => {
+    const swift = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/ios/App/App/AdhanAlarm.swift'), 'utf8')
+    // by the person's choice (Saved.sounds), so a sound's file away for a moment never cuts an adhan that is ringing
+    expect(swift).toContain('let chosen = cfg.sounds[PrayerPlan.adhanPrayer(a.id) ?? ""] != nil')
+    expect(swift.match(/PrayerPlan\.isDue\(/g)).toHaveLength(1)
+    expect(swift).toContain('due: chosen && PrayerPlan.isDue(fixed: fixed, alerting: a.state == .alerting, now: nowMs)')
   })
 })
