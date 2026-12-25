@@ -55,8 +55,9 @@
 }
 .fx-ib,
 .fx-nav {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   box-sizing: border-box;
   border: 1px solid var(--fx-line);
   border-radius: 50%;
@@ -83,8 +84,9 @@
   color: var(--fx-lapis);
 }
 .fx-pill {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   min-width: 44px;
   min-height: 44px;
   padding: 0;

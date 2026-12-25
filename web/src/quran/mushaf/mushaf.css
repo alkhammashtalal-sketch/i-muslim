@@ -111,7 +111,7 @@
 .mr-hifz-acts { display: flex; gap: 8px; justify-content: flex-end; }
 .mr-q { margin: 0; font: 600 16px/1.5 var(--font-ui); }
 .mr-grades { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-.mr-grade { min-height: 56px; display: grid; gap: 2px; text-align: center; border-radius: 14px; border: 1px solid var(--mp-line); background: var(--card); color: var(--text); padding: 6px; }
+.mr-grade { min-height: 56px; display: flex; flex-direction: column; justify-content: center; gap: 2px; text-align: center; border-radius: 14px; border: 1px solid var(--mp-line); background: var(--card); color: var(--text); padding: 6px; }
 .mr.paper-night .mr-grade { background: #221e19; color: var(--mp-ink); }
 .mr-grade .small { color: var(--muted); }
 .mr.paper-night .mr-grade .small { color: var(--mp-muted); }
@@ -147,7 +147,9 @@
 .ms-row[aria-pressed='true'] { box-shadow: inset 0 0 0 1.5px var(--primary); background: var(--tint-blue); }
 .ms-h { font: 600 14px/1.5 var(--font-ui); color: var(--muted); margin: 8px 0 0; }
 .ms-opts { display: grid; gap: 8px; }
-.ms-opt { display: grid; grid-template-columns: 44px 1fr; align-items: center; min-height: 56px; text-align: start; border-radius: 16px; border: 0; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 4px 12px 4px 0; }
+.ms-opt { display: flex; align-items: center; min-height: 56px; text-align: start; border-radius: 16px; border: 0; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 4px 12px 4px 0; }
+.ms-opt > .ms-radio { flex: none; }
+.ms-opt > :last-child { flex: 1; min-width: 0; }
 [dir='rtl'] .ms-opt { padding: 4px 0 4px 12px; }
 .ms-opt[aria-checked='true'] { box-shadow: inset 0 0 0 1.5px var(--primary); background: var(--tint-blue); }
 .ms-key { list-style: none; padding: 0; margin: 4px 0; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 12px; }
@@ -171,7 +173,7 @@
 .mushaf-search .rd-search { margin: 12px 0 4px; }
 .mushaf-search .rd-search input { font-size: 18px; }
 .ms-results { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
-.ms-result { display: grid; gap: 4px; width: 100%; text-align: start; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 8px 12px; }
+.ms-result { display: flex; flex-direction: column; gap: 4px; width: 100%; text-align: start; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 8px 12px; }
 .ms-ayah { font-size: calc(22px * var(--rd-quran-scale, 1)); line-height: 2.2; color: var(--text); }
 .ms-ayah mark { background: var(--tint-gold); color: inherit; border-radius: 4px; }
 /* Search by root (add144 §2): a word the two sources root differently says so under its ayah; the near roots as chips. */
@@ -179,7 +181,7 @@
 .ms-root-suggest .rd-chip { font-size: 18px; }
 .hp-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .hp-row { display: flex; gap: 8px; align-items: center; }
-.hp-open { flex: 1; display: grid; text-align: start; min-height: 56px; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 6px 12px; }
+.hp-open { flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: start; min-height: 56px; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 6px 12px; }
 
 /* Transliteration under an ayah (add130 §1.2): Quran Foundation's line, as it comes, apart from the Arabic. */
 .translit { direction: ltr; text-align: left; font: italic 15px/1.6 var(--font-ui); color: var(--muted); margin: 2px 0 0; }

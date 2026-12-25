@@ -394,8 +394,9 @@
 /* the adhan and the bell at the row's end: 44 to touch, the bell that is on in a gold disc */
 .tp-ic {
   flex: none;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   padding: 0;
@@ -599,8 +600,9 @@
 }
 .tp-arrow {
   flex: none;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   padding: 0;

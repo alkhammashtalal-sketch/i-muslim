@@ -52,8 +52,9 @@
   border-radius: 50%;
 }
 .qp .qp-back {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0;
   border: 0;
   background: rgba(255, 255, 255, 0.12);
@@ -418,8 +419,9 @@
 /* «ذكّرني قبلها»: a 50 × 30 switch in a 56 × 44 target */
 .qp .qp-sw {
   flex: none;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 56px;
   height: 44px;
   padding: 0;

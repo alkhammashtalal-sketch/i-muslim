@@ -1069,8 +1069,9 @@
   border: 0;
   background: transparent;
   color: var(--border);
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
 }
 .dt-goal-tick.is-done {

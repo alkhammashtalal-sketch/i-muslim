@@ -2,5 +2,5 @@
    is in the first screen's style sheet, styles/boot-css-*.ts). A spread's two bookmarks: each with its page's number
    under it, the right page's on the right. Contrast: --mp-muted on the bar ≥ 4.5 (mushaf.css). */
 .mr-bms { display: flex; }
-.mr-top-acts .mr-bm { display: grid; place-items: center; align-content: center; gap: 1px; }
-.mr-bm-n { font: 600 11px/1 var(--font-ui); color: var(--mp-muted); }
+.mr-top-acts .mr-bm { display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.mr-bm-n { margin-top: 1px; font: 600 11px/1 var(--font-ui); color: var(--mp-muted); }
