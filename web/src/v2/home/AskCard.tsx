@@ -212,10 +212,14 @@ export function AskCard({
     const h = el.scrollHeight
     if (empty) el.value = ''
     // a typed question scrolls past 140 px; a suggestion, shown as the placeholder, cannot scroll, so it is held whole
-    // (the home's box at the phone's larger text sizes: as many lines as at the usual size, the caps grown with its letters)
-    const grow = short ? Math.max(1, parseFloat(cs.fontSize) / 19) : 1
+    // (the home's box at the phone's larger text sizes: as many lines as at the usual size, the caps grown with its letters;
+    // the suggestion's in the other looks as well, whose sheet stops the field at 140: in «السماء» at the largest text the
+    // second line of «اسلام کے ارکان کیا ہیں؟» was cut)
+    const whole = empty && !short
+    const grow = short ? Math.max(1, parseFloat(cs.fontSize) / 19) : whole ? Math.max(1, parseFloat(getComputedStyle(document.documentElement).fontSize) / 16) : 1
     const box = Math.min(h, (empty ? 260 : 140) * grow)
     el.style.height = `${box}px`
+    el.style.maxHeight = whole ? 'none' : ''
     // Its ink in the box's middle, by moving the text within the same height (add-on 0072-add286 §3: on one line, and on
     // two or three as well, where build 40 left the lines low): the first line's letters make the top, the last line's
     // the bottom, each line as the box wraps it (the words laid on the content width, as the browser breaks them).
