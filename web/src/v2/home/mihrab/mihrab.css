@@ -820,6 +820,9 @@
 /* the capsule: the field draws the ring; the mic and the send sit inside it at its end */
 .mh-ask .ask-card form {
   grid-template-columns: minmax(0, 1fr) auto;
+  /* with the field's own 4 points, 8 between the words and the first button (home.css has 10 there: a Somali placeholder of one word
+   * was broken in two at 360) */
+  column-gap: 4px;
   padding: 0;
   margin: 0;
   border: 0;

@@ -220,18 +220,20 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as L[])
       if (n) expect(dir).toBe(lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr')
     })
 
-/** The box as it was before 25 December: 4 points between the buttons, the frame's sides and the field's start wider. */
+/** The box as it was before 25 December: 4 points between the buttons, the frame's sides, the field's start and the row's gap wider. */
 const BEFORE = `
+  .mh-ask .ask-card form { column-gap: 10px !important }
   .mh-ask { padding-inline: clamp(14px, 5vw, 22px) !important }
   .mh-ask .ask-card .ask-actions, .mh-ask .ask-card .voice { gap: 4px !important }
   .mh-ask .ask-card textarea#q { padding-inline-start: 16px !important }
   .mh-ask .ask-card form.is-stacked textarea#q { padding-inline-end: 16px !important }`
 
 // The coordinator, 25 December, item 27: 8 points between the three buttons (CLAUDE.md §8), «كلمات السؤال لا تُقص في أي لغة على 360،
-// ولا يزيد ارتفاع الصندوق سطرًا على 390». What the gaps take comes from the frame's sides and the field's start, not from the words:
-// their room is what it was, so on no phone, in no language and with no font does a line break that did not.
-for (const width of [360, 390])
-  test(`§3 the buttons 8 points apart, the words whole and the box no taller for it, ${width}, in the 32 languages`, async ({ page, browserName }) => {
+// ولا يزيد ارتفاع الصندوق سطرًا على 390». What the gaps take comes from the frame's sides, the field's start and the row's own gap,
+// not from the words. So the short question stands on one line in every language and on every phone, beside the buttons, or over them
+// where it is longer than the row leaves it; and at 390 beside them in all the 32, the box one line high.
+for (const width of [320, 360, 390])
+  test(`§3 the buttons 8 points apart, the words on one line and the box no taller for it, ${width}, in the 32 languages`, async ({ page, browserName }) => {
     test.setTimeout(420_000)
     await page.setViewportSize({ width, height: 844 })
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
@@ -255,6 +257,7 @@ for (const width of [360, 390])
           line,
           room: el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight),
           cut: need - h,
+          high: h,
           stacked: f.classList.contains('is-stacked'),
           tall: f.getBoundingClientRect().height,
           gaps: b.slice(1).map((x, i) => +(x.left - b[i].right).toFixed(2)),
@@ -277,8 +280,10 @@ for (const width of [360, 390])
       if (browserName === 'chromium') expect(now.gaps.length, at).toBe(2)
       if (now.gaps.some((x) => x < 7.99)) out.push(`${lang}: the buttons ${now.gaps.join(' and ')} apart`)
       if (now.words > now.room + 0.5) out.push(`${lang}: a word of ${now.words.toFixed(1)} in ${now.room.toFixed(1)}`)
+      if (now.line > now.room + 0.5 || now.high > 54.5) out.push(`${lang}: a line of ${now.line.toFixed(1)} in ${now.room.toFixed(1)}, the field ${now.high} high`)
       if (now.cut > 1) out.push(`${lang}: ${now.cut} points of the words out of the box`)
-      if (now.stacked !== then.stacked || now.tall > then.tall + 0.5) out.push(`${lang}: the box ${then.tall} → ${now.tall}${now.stacked && !then.stacked ? ', the buttons under the words' : ''}`)
+      if (width === 390 && now.stacked) out.push(`${lang}: the buttons under the words`)
+      if ((now.stacked && !then.stacked) || now.tall > then.tall + 0.5) out.push(`${lang}: the box ${then.tall} → ${now.tall}${now.stacked && !then.stacked ? ', the buttons under the words' : ''}`)
       // (the comparison is with the box as it was, not with itself)
       expect(then.gaps[0], at).toBeCloseTo(4, 1)
     }

@@ -34,7 +34,7 @@ describe('the buttons in the question’s box', () => {
       }
   })
 
-  it('the words’ room is what it was: the frame’s two sides and the field’s start give the 8 points', () => {
+  it('the words’ room is six points more than it was: the frame’s two sides and the field’s start give the 8 points, and the row’s gap six', () => {
     // the capsule under «السماء في المحراب»: from one side of the frame to the other, all that is not words
     const sides = said(MIHRAB, '.mh-ask', 'padding')[0]
     expect(sides).toBe('22px clamp(12px, calc(5vw - 2px), 20px) 20px')
@@ -44,6 +44,12 @@ describe('the buttons in the question’s box', () => {
     // (two points at each side of the frame, at every width: 14, 5vw and 22 before)
     expect(2 * gap + start - 2 * 2).toBe(was)
     for (const [side, dir] of [['padding-right', "[dir='rtl'] .mh-ask textarea"], ['padding-left', "[dir='ltr'] .mh-ask textarea"]] as const) expect(said(MIHRAB, dir, side)).toEqual([`${start}px`])
+    // the row's gap before the buttons (home.css: 10) with the field's end: 8 points from the words to the first of them, and the box's
+    // own reckoning of the room (AskCard.tsx) counts that gap
+    const [end] = said(MIHRAB, "[dir='ltr'] .mh-ask textarea", 'padding-right').map(parseFloat)
+    expect(said('v2/home/home.css', '.ask-card form', 'gap')).toEqual(['10px'])
+    expect(parseFloat(said(MIHRAB, '.mh-ask .ask-card form', 'column-gap')[0]) + end).toBe(8)
+    expect(fs.readFileSync(path.join(WEB, 'v2/home/AskCard.tsx'), 'utf8')).toMatch(/const row = short \? \(parseFloat\(getComputedStyle\(form\)\.columnGap\) \|\| 0\)[^\n]*\n\s*const room = form\.clientWidth - actions\.offsetWidth - row -/)
     // the glass arc: two points between two of its buttons, from the field's start
     expect(parseFloat(said(ARC, '.g2-ask .voice', 'gap')[0]) + parseFloat(said(ARC, '.g2-ask textarea', 'padding-inline-start')[0])).toBe(6 + 22)
   })
