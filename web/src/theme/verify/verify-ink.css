@@ -19,6 +19,13 @@
   line-height: 1.7;
   color: var(--muted);
 }
+/* (the model's name in Arabic has a comma to break at, so no line begins with the point between two parts) */
+.vfi .verify-model {
+  white-space: normal;
+}
+.vfi .verify-model[dir='ltr'] {
+  white-space: nowrap;
+}
 .vfi .verify-demo {
   padding: 0;
   border: 0;

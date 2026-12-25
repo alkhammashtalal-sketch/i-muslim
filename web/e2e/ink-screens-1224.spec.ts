@@ -3,7 +3,8 @@
 // khatma, the goals, «المسلم الجديد» and a step of it, the choice of a prayer, and a step of the prayer, the wudu and the Hajj;
 // the tasbih, the calendar, and the library on both of its tabs; «رمضان» in the month and before it, a season's page, an Eid's and
 // Friday's, and «الخط والحجم»; the hadith and what is read of them, the salaf, the names, the saved, the search, the memorised
-// pages, «خطتي» («رياض الصالحين», whose files a checkout has not, is ink-b6a-1224.spec.ts's).
+// pages, «خطتي» («رياض الصالحين», whose files a checkout has not, is ink-b6a-1224.spec.ts's); «اختبر حفظك», «كلمات القرآن», a step of
+// the starting path, a book of the creed and «تحقّق بنفسك»; and of the Quran's reading, no page of the kit, its texts and its lines.
 //   1 every text and every name for a screen reader that «مزخرف» shows is in «حبر», compared by the machine on the same
 //     screen at the same moment (no list of strings here), in Arabic, English, German and Urdu, by day and by night;
 //   2 the contrast of every text on what is really painted under it (the page shot without its letters): 4.5 and over;
@@ -13,7 +14,7 @@
 //     bar; the framed words centred by their ink;
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
-//     once, and where it should be.
+//     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف».
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -28,6 +29,7 @@ import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import steps from '../src/starter/new-muslim/texts/base.json' with { type: 'json' }
 import qudsi from '../../data/samples/qudsi-1.3.sample.json' with { type: 'json' }
+import { RING_AYAH } from '../src/v2/welcome/ring-ayah'
 import { inkCentred } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 import { fromData } from './names-stub'
@@ -89,6 +91,10 @@ const KEPT = {
   },
   'muslim.ask.saved.v1': RECENT['muslim.ask.recent.v1'].slice(0, 1),
 }
+/** A page of the Quran in the review's cards, so that «اختبر حفظك» has an ayah to ask. */
+const HIFZ = { 'imuslim.hifz.v1': { v: 1, cards: { 1: { due: '2026-12-14T09:00:00.000Z', stability: 3, difficulty: 5, elapsed_days: 0, scheduled_days: 3, learning_steps: 0, reps: 1, lapses: 0, state: 2, last_review: '2026-12-10T09:00:00.000Z' } } } }
+/** The Quran's reading on its text, as a phone with no print of it has it. */
+const READING = { 'imuslim.reader.v1': { edition: 'text' } }
 const SCREENS = [
   { key: 'times', route: '/today/times', on: '[data-testid="times-ink"]' },
   { key: 'month', route: '/today/month', on: '[data-testid="month-ink"]' },
@@ -151,6 +157,21 @@ const SCREENS = [
   { key: 'plan', route: '/today/wird', on: '.pli .pli-amounts' },
   { key: 'planday', route: '/today/wird', on: '.pli .pli-days', store: PLAN },
   { key: 'five', route: '/today/wirdfive', on: '.fvi .ik-framed', store: PLAN },
+  { key: 'selftest', route: '/today/selftest', on: '.sti .sti-steps' },
+  { key: 'selftest1', route: '/today/selftest', on: '.sti .ik-framed', store: HIFZ, still: true, press: '[data-testid="show-next"]' },
+  { key: 'words', route: '/today/words', on: '.wdi .wdi-w' },
+  { key: 'step', route: '/start/salah', on: '.ssi .ss-story' },
+  { key: 'step1', route: '/start/islam', on: '.ssi .ss-q' },
+  { key: 'book', route: '/book/usul', on: '.bki .segment', press: '.book-toc > summary' },
+  { key: 'verify', route: '/verify', on: '.vfi .verify-case' },
+] as const
+/** The Quran's reading keeps its own elements in both looks and is no page of the kit (quran/SuraView.tsx, quran/mushaf/MushafReader.tsx):
+ *  its texts are the first test's, its lines test 34's. */
+const READER = [
+  { key: 'reading', route: '/quran/1', on: '.is-reading .ayah, .is-reading .ayah-own', store: READING },
+  { key: 'ayat', route: '/quran/2', on: '.is-reading .ayah-line, .is-reading .ayah', store: { 'imuslim.reader.v1': { edition: 'text', mode: 'ayah' } } },
+  { key: 'options', route: '/quran/1', on: '.is-reading .ayah, .is-reading .ayah-own', store: READING, press: '[data-testid="reading-options"]' },
+  { key: 'panel', route: '/quran/2/255', on: 'dialog[open] .rd-ayah-box', store: READING },
 ] as const
 /** A name's page in «مزخرف» draws the approved card's own star between a line's parts (add-on 0072-add23 §4.4, a comma to a screen
  *  reader; v2-0072-names-add23.spec.ts): in «حبر», and on every other page in both looks, the comma. */
@@ -164,12 +185,15 @@ type Screen = {
   press?: string
   /** A question asked once the page is up, and the kind of reply it gets (REPLIES). */
   ask?: keyof typeof REPLIES
+  /** What the page picks by chance is the same at every opening. */
+  still?: boolean
   /** Its own day and night, where the page is about a time of the year. */
   time?: Readonly<Record<keyof typeof AT, string>>
 }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
 const shown = SCREENS.filter((x) => !ONLY.length || ONLY.includes(x.key))
+const read = READER.filter((x) => !ONLY.length || ONLY.includes(x.key))
 /** INK_LANGS=ar,en: the first test in these alone, while one of them is drawn. */
 const TONGUES = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
 type Style = 'ink' | 'ornate'
@@ -188,6 +212,19 @@ const list = {
 const said: Record<string, string[]> = {}
 for (const [id, phrase] of [...tasbih.words.map((w) => [w.id, w.phrase]), ...tasbih.steps.flatMap((x) => ('label' in x && x.label ? [[tasbih.id, x.phrase], [tasbih.id, x.label]] : [[tasbih.id, x.phrase]])), ...tasbih.alt.steps.map((x) => [tasbih.alt.id, x.phrase])]) (said[id] ??= []).push(phrase)
 const one = (id: string) => ({ id, title: null, text: (said[id] ?? []).join(' … '), grade: 'صحيح', attribution: 'رواه مسلم', tier: '1', version: null, highlights: [], count: null })
+
+/** A book of the creed as /api/book/<book> gives it, and a step's stories, from the repository's own samples, for the look alone. */
+const lines = (f: string) => fs.readFileSync(path.resolve(import.meta.dirname, '../../data/samples', f), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Record<string, string & number>)
+function bookOf(key: string) {
+  const rows = lines('aqeedah.sample.jsonl').filter((x) => x.id.startsWith(`aqeedah:${key}:`))
+  const chapters: { title: string; segments: object[] }[] = []
+  for (const x of rows) {
+    if (chapters.at(-1)?.title !== x.chapter) chapters.push({ title: x.chapter, segments: [] })
+    chapters.at(-1)!.segments.push({ id: x.id, chapter: x.chapter, page: x.page, pageEnd: x.page_end, text: x.text })
+  }
+  return rows.length ? { key, name: rows[0].book, chapters } : null
+}
+const storiesOf = (step: string) => ({ step, stories: lines('hadith.sample.jsonl').slice(0, 4).map((h) => ({ id: h.id, title: h.title, lang: h.lang, grade: h.grade, attribution: h.attribution })), chapters: [{ id: '1', title: 'صفة الصلاة' }, { id: '2', title: 'فضل الصلاة' }] })
 
 let seeds = 0
 async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string; place?: boolean; moves?: boolean }) {
@@ -210,7 +247,14 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     })
     await page.route(/\/qudsi\/ar\.json$/, (r) => r.fulfill({ json: { v: 1, m: qudsi.m, epoch: '2026-01-01', source: {}, items: qudsi.rows.map((x) => ({ n: x.n, text: x.text, grade: x.grade, takhrij: x.takhrij, narrator: null, more: [] })), he: {} } }))
     await page.route(/\/api\/ask(\?|$)/, (r) => r.fulfill({ json: { ...REPLIES[reply], ...(reply === 'answer' ? { answer_lang: 'ar' } : {}) } }))
+    await page.route(/\/api\/book\/[\w-]+(\?|$)/, (r) => {
+      const b = bookOf(new URL(r.request().url()).pathname.split('/').pop()!)
+      return b ? r.fulfill({ json: b }) : r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } })
+    })
     if (!HAVE_ROWS) {
+      // «كلمات القرآن» asks for Ar-Ra'd 17: its last words, as the welcome has them from our text (worker/test/welcome-0048.test.ts)
+      await page.route(/\/api\/passage\/quran(:|%3A)13(:|%3A)17(\?|$)/, (r) => r.fulfill({ json: { id: 'quran:13:17', kind: 'ayah', text: RING_AYAH.text, ref: '', url: '', sura_name: RING_AYAH.suraName, page: 251, tafsir: [] } }))
+      await page.route(/\/api\/starter\/[\w-]+\/stories(\?|$)/, (r) => r.fulfill({ json: storiesOf(new URL(r.request().url()).pathname.split('/').at(-2)!) }))
       await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
       await page.route(/\/api\/adhkar\/hadith\/\d+(\?|$)/, (r) => r.fulfill({ json: one(new URL(r.request().url()).pathname.split('/').pop()!) }))
     }
@@ -239,6 +283,7 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     },
     [store, n, 16 * text] as const,
   )
+  if (x.still) await page.addInitScript(() => (Math.random = () => 0.2))
   await page.goto('about:blank')
   await page.goto(base + x.route)
   await page.waitForLoadState('networkidle').catch(() => undefined)
@@ -296,7 +341,7 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
   let said = 0
   for (const lang of TONGUES)
     for (const at of ['day', 'night'] as const)
-      for (const x of shown) {
+      for (const x of [...shown, ...read]) {
         await open(page, x, { style: 'ornate', lang, at })
         const was = await words(page, ELSEWHERE)
         await open(page, x, { style: 'ink', lang, at })
@@ -1206,8 +1251,9 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
         const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
         for (let n = walk.nextNode(); n; n = walk.nextNode()) {
           const e = n.parentElement
-          // (the encyclopedia's explanation is its own text whole: an ayah's number that it writes inside it stays as written)
-          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea, .hd-ex') || !e.checkVisibility()) continue
+          // (the encyclopedia's explanation is its own text whole: an ayah's number that it writes inside it stays as written; so are the
+          // cases of the challenge's package on «تحقّق بنفسك», and its note on what is judged by hand)
+          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea, .hd-ex, .verify-fields dd[lang="ar"], .verify-result [lang="ar"]') || !e.checkVisibility()) continue
           const text = (n.textContent ?? '').trim()
           // a run with a Latin letter keeps its own digits: «Book 2, Hadith 363», «mp3quran.net», a library's version
           const ours = text.replace(/[A-Za-z0-9@][A-Za-z0-9 .,:/_@()+-]*/g, (m) => (/[A-Za-z]/.test(m) ? '' : m))
@@ -1469,4 +1515,48 @@ test('33. item 18: an ayah of a step in the Complex’s Hafs font, as the answer
       expect(x.size, 'the ayah is the largest text').toBeGreaterThan(hadith[1])
     }
   }
+})
+
+// ── The seventh batch: the Quran's reading ──
+/** The Quran's words as they stand: each with its line and its place across it, its width, its face and its size; and of each block its
+ *  width and how its lines are set. The ayah's marker is left out: it is ornament, drawn in each look's own way in the same box. */
+const quranLines = (page: Page) =>
+  page.evaluate(() => {
+    const root = document.querySelector('dialog[open]') ?? document
+    const all = [...root.querySelectorAll('.mushaf-text, .ayah-line, .basmala, .ayah-own, .sacred-reader, .is-reading .ayah')].filter((e) => e.getClientRects().length)
+    return all
+      .filter((e) => !all.some((o) => o !== e && o.contains(e)))
+      .map((el) => {
+        const c = getComputedStyle(el)
+        const words: (string | number)[][] = []
+        let top: number | null = null
+        const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+        for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+          if (n.parentElement!.closest('.mkp')) continue
+          const s = getComputedStyle(n.parentElement!)
+          for (const m of n.textContent!.matchAll(/\S+/g)) {
+            const range = document.createRange()
+            range.setStart(n, m.index)
+            range.setEnd(n, m.index + m[0].length)
+            const r = range.getBoundingClientRect()
+            if (!r.width) continue
+            top ??= r.top
+            words.push([m[0], Math.round(r.top - top), Math.round(r.left), Math.round(r.width), s.fontSize, s.fontFamily])
+          }
+        }
+        return { set: [c.lineHeight, c.textAlign, c.wordSpacing, c.letterSpacing, Math.round(el.getBoundingClientRect().width)].join(' '), words }
+      })
+  })
+test('34. the Quran’s words in «حبر»: on the lines, of the face, of the size and in the place that they have in «مزخرف», in the page, by the ayah and in an ayah’s panel', async ({ page }) => {
+  let n = 0
+  for (const x of READER.filter((x) => x.key !== 'options'))
+    for (const [lang, w, text] of [['ar', 390, 1], ['ar', 320, 1.5], ['en', 375, 1], ['ur', 440, 1]] as const) {
+      const at = { lang, w, h: w === 320 ? 568 : 844, text }
+      await open(page, x, { style: 'ornate', ...at })
+      const was = await quranLines(page)
+      await open(page, x, { style: 'ink', ...at })
+      expect(await quranLines(page), `${x.key} ${lang} ${w} ×${text}`).toEqual(was)
+      n += was.flatMap((b) => b.words).length
+    }
+  expect(n, 'the Quran’s words compared').toBeGreaterThan(300)
 })
