@@ -219,6 +219,49 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
         }
       })
 
+// The looks whose box turns the suggestions itself: each of them whole in its field, which cannot be scrolled (25 December:
+// «السماء» at the largest text cut the second line of «اسلام کے ارکان کیا ہیں؟», its sheet's 140 px for a typed question).
+for (const look of ['sky', 'khalil', 'viewer'] as const)
+  test(`every suggestion whole in its field at the largest text, in the look «${look}» (ar, en, ur)`, async ({ page }) => {
+    test.setTimeout(120_000)
+    if (LOOK) return
+    await page.setViewportSize({ width: 390, height: 844 })
+    await page.clock.install({ time: new Date('2026-12-02T09:00:00+03:00') })
+    await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
+    await pastWelcome(page)
+    const cut: string[] = []
+    let seen = 0
+    for (const lang of ['ar', 'en', 'ur'] as L[]) {
+      await page.addInitScript(([l, k]) => {
+        localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false, look: k }))
+        const big = () => document.documentElement && (document.documentElement.style.setProperty('font-size', '200%', 'important'), true)
+        if (!big()) new MutationObserver((_, mo) => big() && mo.disconnect()).observe(document, { childList: true, subtree: true })
+      }, [lang, look] as const)
+      await page.goto('/')
+      const box = page.locator('.ask-card textarea#q')
+      await box.waitFor()
+      await page.evaluate(() => document.fonts.ready)
+      const names = new Set<string>()
+      for (let i = 0; i < 12; i++) {
+        const m = await box.evaluate((e) => {
+          const f = e as HTMLTextAreaElement
+          const [q, h] = [f.placeholder, f.clientHeight]
+          f.value = q
+          const need = f.scrollHeight
+          f.value = ''
+          return { q, h, need }
+        })
+        if (names.has(m.q) && names.size > 1) break
+        names.add(m.q)
+        seen++
+        if (m.need > m.h + 1) cut.push(`${lang} «${m.q}»: ${m.need} px in ${m.h}`)
+        await page.clock.runFor(4000)
+      }
+    }
+    expect(seen).toBeGreaterThan(6)
+    expect(cut).toEqual([])
+  })
+
 test('a longer question wraps whole and the box grows with it (ar, 320)', async ({ page }) => {
   const box = await open(page, 'ar', 320, false)
   const h0 = (await box.boundingBox())!.height
