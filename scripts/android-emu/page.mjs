@@ -76,8 +76,27 @@ async function until(what, code, ms = 30_000) {
 const where = async () =>
   JSON.parse(await js(`JSON.stringify({ at: location.pathname + location.hash, sheets: document.querySelectorAll('dialog[open]').length, over: document.querySelectorAll('[data-back]').length, answer: !!document.querySelector('.shell[data-answer]') })`))
 const tap = (sel) => js(`(() => { const e = [...document.querySelectorAll(${JSON.stringify(sel)})].find((x) => x.getClientRects().length); if (!e) throw new Error('not on the page: ' + ${JSON.stringify(sel)}); e.click() })()`)
-/** As the app's own navigate() does (web/src/quran/route.ts): an entry in the history, and the page told. */
-const go = (to) => js(`(history.pushState(null, '', ${JSON.stringify(to)}), dispatchEvent(new PopStateEvent('popstate')))`)
+/** As the app's own goTo() does (App.tsx): «عن التطبيق» left first, whose mark in the address tells no one when it goes
+ *  (the walk of 25 Dec 2026 stood on that page to its end); then an entry in the history, and the page told. */
+const go = (to) => js(`(() => { if (location.hash) { history.replaceState(null, '', location.pathname + location.search); dispatchEvent(new HashChangeEvent('hashchange')) } history.pushState(null, '', ${JSON.stringify(to)}); dispatchEvent(new PopStateEvent('popstate')) })()`)
+/** A finger on a thing of the page: brought under it, at rest there (the same place twice, and the thing itself what lies at
+ *  its middle; a page that still moves after it is brought back to it), then pressed. The web view passes over a page nobody
+ *  touched when it is asked whether there is one to go back to (`canGoBack`), and back.ts then goes home: a page reached by
+ *  `go` alone is not one a person was on (the sura's back of 25 Dec 2026, on Android 14, 15 and 16 alike). */
+async function press(what, thing, ms = 45_000) {
+  await until(what, thing, 60_000)
+  const place = `(() => { const e = ${thing}; if (!e) return ''; const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2, t = document.elementFromPoint(x, y); if (t && e.contains(t)) return JSON.stringify({ x, y }); e.scrollIntoView({ block: 'center' }); return '' })()`
+  let p = null
+  for (let end = Date.now() + ms, was = ''; Date.now() < end && !p; ) {
+    await sleep(600)
+    const now = await js(place)
+    if (now && now === was) p = JSON.parse(now)
+    was = now
+  }
+  if (!p) throw new Error(`${what} did not come to rest under the finger in ${ms / 1000} s`)
+  await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] })
+  await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+}
 
 const SETTINGS = (extra) => ({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...extra })
 const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
@@ -97,6 +116,9 @@ async function start(link, { welcome = false } = {}) {
   sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
   await attach()
   await until('the app drawn', `document.querySelector('.shell') && document.readyState === 'complete'`, 60_000)
+  // the phone's own part of the app is a file of its own, read after the page is drawn; the back button is heard from it on
+  // (NativeDevice.tsx). On these slow machines that is seconds after the first picture
+  await until('the phone’s own part of the app', `performance.getEntriesByType('resource').some((e) => /NativeDevice-[\\w-]+\\.js/.test(e.name))`, 60_000)
   await sleep(2500)
   if (!welcome) await enter()
 }
@@ -111,28 +133,38 @@ async function enter() {
   await until('the welcome gone', `!document.querySelector('[data-testid=welcome]')`)
   await sleep(2000)
 }
-const back = async () => (sh('input keyevent 4'), await sleep(1500))
+const back = async () => void sh('input keyevent 4')
 
 /** The web view's own warning that the layers of what it shows pass its drawing memory («some content may not draw»): seen on
  *  25 Dec 2026 with the settings over the home page, a band of them blank on Android 16 half a minute later. */
 const shortOf = () => Number(quiet(() => sh(`logcat -d -s chromium:E | grep -c 'tile memory limits exceeded'`), '0')) || 0
 
 let bad = 0
-/** One step: the back button, then what is expected. `want.front` false: in the background, its process alive. */
-async function step(name, want, how = back) {
+/** One step: the back button once, then what is expected, waited for (these machines draw slowly) and still so a second
+ *  later. `want.front` false: in the background, its process alive. `times`: how often the finger tries, for the system's
+ *  own gesture, which it may not take from a machine this slow; it is made again only while nothing at all has moved. */
+async function step(name, want, how = back, times = 1) {
   const was = pid()
-  await how()
-  let ok = true
+  const read = async () => (want.front === false ? { front: front(), alive: pid() === was && !!was } : front() ? { front: true, ...(await where()) } : { front: false })
+  const as = (got) => (want.front === false ? got.front === false && got.alive : got.front === true && Object.entries(want).every(([k, v]) => got[k] === v))
+  const before = JSON.stringify(await read())
   let got
-  if (want.front === false) {
-    got = { front: front(), alive: pid() === was && !!was }
-    ok = got.front === false && got.alive
-  } else {
-    got = front() ? { front: true, ...(await where()) } : { front: false }
-    ok = got.front === true && Object.entries(want).every(([k, v]) => got[k] === v)
+  let ok = false
+  let made = 0
+  while (!ok && made < times && (!made || JSON.stringify(got) === before)) {
+    made++
+    await how()
+    for (const end = Date.now() + 10_000; Date.now() < end && !ok; ) {
+      await sleep(700)
+      got = await read()
+      if (!as(got)) continue
+      await sleep(1200)
+      got = await read()
+      ok = as(got)
+    }
   }
   if (!ok) (bad++, quiet(() => shot(`fail-${name.replace(/[^\w]+/g, '-')}`)))
-  say(`${ok ? 'PASS' : 'FAIL'} ${name}${ok ? '' : ` wanted ${JSON.stringify(want)}`} ${JSON.stringify(got)}`)
+  say(`${ok ? 'PASS' : 'FAIL'} ${name}${ok ? '' : ` wanted ${JSON.stringify(want)}`} ${JSON.stringify(got)}${made > 1 ? ` (the gesture made ${made} times)` : ''}`)
 }
 async function scene(title, f) {
   say(`== ${title}`)
@@ -160,8 +192,8 @@ async function backButton() {
   })
   await scene('the Quran', async () => {
     await start()
-    await go('/quran')
-    await go('/quran/36')
+    await press('«المكتبة» in the bar', `document.querySelector('.v2-nav a[href="/quran"]')`)
+    await press('the sura in the list', `document.querySelector('a.sura-row[href$="/quran/36"]')`)
     await until('the sura', `document.querySelector('button.ayah-num')`, 60_000)
     await tap('button.ayah-num')
     await until('the ayah’s sheet', `document.querySelector('dialog[open]')`)
@@ -193,7 +225,7 @@ async function backButton() {
     await sleep(4000)
     shot('answer')
     // the keyboard, if it is up, takes the first back for itself, as in every app
-    if (/mInputShown=true/.test(sh('dumpsys input_method'))) (say('   the keyboard is up: its own back first'), await back())
+    if (/mInputShown=true/.test(sh('dumpsys input_method'))) (say('   the keyboard is up: its own back first'), await back(), await sleep(1500))
     await step('an answer is cleared, the app stays', { answer: false, front: true })
     await step('then the home page', { at: '/' })
     await step('and out', { front: false })
@@ -251,9 +283,9 @@ async function backButton() {
     await go('/quran')
     await sleep(1000)
     const [, w, h] = sh('wm size').match(/(\d+)x(\d+)/)
-    const swipe = async () => (sh(`input swipe 2 ${Math.round(h / 2)} ${Math.round(w / 2)} ${Math.round(h / 2)} 160`), await sleep(1800))
-    await step('from the edge: the page before', { at: '/' }, swipe)
-    await step('from the edge on the home page: out', { front: false }, swipe)
+    const swipe = async () => void sh(`input swipe 2 ${Math.round(h / 2)} ${Math.round(w / 2)} ${Math.round(h / 2)} 220`)
+    await step('from the edge: the page before', { at: '/' }, swipe, 4)
+    await step('from the edge on the home page: out', { front: false }, swipe, 4)
   })
   const crash = quiet(() => sh('logcat -d -b crash')).split('\n').filter((l) => /FATAL|imuslim/.test(l))
   if (crash.length) (bad++, say(`FAIL the app crashed: ${crash.slice(0, 6).join(' | ')}`))
@@ -263,21 +295,9 @@ async function backButton() {
 async function listen() {
   await start('imuslim://quran/36')
   const button = `[...document.querySelectorAll('button')].find((b) => b.getClientRects().length && /^(استمع|Listen)/.test((b.innerText || b.getAttribute('aria-label') || '').trim()))`
-  await until('the button «استمع»', button, 60_000)
-  await js(`${button}.scrollIntoView({ block: 'center' })`)
-  // The sura settles in its place first: a press sent while it still moved landed on an ayah and opened its sheet (25 Dec
-  // 2026, Android 14, 15 and 16). The same place twice, and the button itself the thing under the finger.
-  const place = `(() => { const e = ${button}; if (!e) return ''; const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2, t = document.elementFromPoint(x, y); return t && e.contains(t) ? JSON.stringify({ x, y }) : '' })()`
-  let p = null
-  for (let i = 0, was = ''; i < 60 && !p; i++) {
-    await sleep(500)
-    const now = await js(place)
-    if (now && now === was) p = JSON.parse(now)
-    was = now
-  }
-  if (!p) throw new Error('«استمع» did not come to rest under the finger in 30 s')
-  await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] })
-  await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  // The sura settles in its place first: a press sent while it still moved landed on an ayah and opened its sheet, and a
+  // button brought once under the finger had gone from it again (25 Dec 2026, Android 14, 15 and 16).
+  await press('the button «استمع»', button)
   await sleep(6000)
   shot(`listen-${Date.now()}`)
 }
@@ -336,6 +356,7 @@ async function walk(lang) {
   await cdp('Runtime.enable')
   all.agent = await js('navigator.userAgent')
   say(`== every page in «${lang}», ${(all.agent.match(/Android \d+/) || [''])[0]}, web view ${(all.agent.match(/Chrome\/[\d.]+/) || [''])[0]}`)
+  let before = ''
   for (const [key, to, touch] of WALK) {
     let why = ''
     try {
@@ -366,8 +387,11 @@ async function walk(lang) {
       const undrawn = shortOf() - lack
       if (undrawn > 0) say(`   ${lang} ${key}: the web view short of drawing memory, ${undrawn} times`)
       const past = [...s.long, ...s.wide]
-      why = s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : s.at !== to ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
-      if (touch) (await back(), await sleep(300))
+      // the same boxes as the page before it: that page still stands there, whatever the address says
+      const same = JSON.stringify(s.boxes) === before
+      before = JSON.stringify(s.boxes)
+      why = same ? 'the page before it still stands there' : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : s.at !== to ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
+      if (touch) (await back(), await sleep(1800))
     } catch (e) {
       why = `stopped, ${e.message.split('\n')[0]}`
       quiet(() => shot(`walk-${lang}-${key}-stopped`))

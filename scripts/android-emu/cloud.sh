@@ -251,6 +251,9 @@ audio() {
   crashes
 }
 
+# the recitation alone, with the app put away and then the phone locked: a quarter of `audio`'s time
+listen() { tone; ready; node "$HERE/page.mjs" seed || true; recite default; crashes; }
+
 restart() {
   tone; ready
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
@@ -344,7 +347,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | exact | audio | restart | tap | walk) ;; *) echo "cloud.sh build | back | exact | audio | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do
