@@ -128,16 +128,16 @@ describe('3. the engine: «الحبر والورق» from Fajr to Maghrib, «ا�
   })
   it('the page applies it only on those moments: no timer moves it (theme/ink-runtime.ts)', () => {
     const src = code('web/src/theme/ink-runtime.ts')
-    expect(src).not.toMatch(/setInterval|requestAnimationFrame/)
-    // its one timeout puts the status bar back after the welcome page, never the variant
-    expect(src.match(/setTimeout\(/g)).toHaveLength(1)
-    expect(src).toMatch(/setTimeout\(then, 400\)/)
+    expect(src).not.toMatch(/setInterval|requestAnimationFrame|setTimeout/)
     for (const ev of ["'visibilitychange'", "'resume'", "'pageshow'", 'NAVIGATE', "'popstate'", "'hashchange'"]) expect(src).toContain(ev)
     expect([...new Set([...src.matchAll(/refresh\('([a-z]+)'\)|look\('([a-z]+)'\)/g)].map((m) => m[1] ?? m[2]))].sort()).toEqual(['navigate', 'open', 'resume', 'setting'])
-    // the bars follow: theme-color, color-scheme and the iPhone's status bar
+    // the bars follow: theme-color, color-scheme and the phone's clock, through its one owner (native/status-bar.ts;
+    // clock-1225.test.ts), under any page's own word and the welcome's
     expect(src).toContain("meta('theme-color')")
     expect(src).toContain("meta('color-scheme')")
-    expect(src).toMatch(/StatusBar\.setStyle\(\{ style: night \? Style\.Dark : Style\.Light \}\)/)
+    expect(src).toMatch(/const ground = night \? 'night' : 'paper'/)
+    expect(src).toMatch(/clockOver\(ground, rank\)/)
+    expect(src).not.toMatch(/StatusBar\.|capacitor/)
     expect(themeColorOf({ style: 'ink', variant: 'day', light: 'duha', source: 'prayer' })).toBe('#F4EFE5')
     expect(themeColorOf({ style: 'ink', variant: 'night', light: 'early', source: 'prayer' })).toBe('#0D1828')
     expect(themeColorOf({ style: 'ink', variant: 'night', light: 'late', source: 'prayer' })).toBe('#0A1322')

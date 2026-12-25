@@ -27,6 +27,7 @@ import { langMeta, useI18n } from '../../../i18n'
 import { unitText } from '../../../i18n/units'
 import { tapLight } from '../../../native/haptics'
 import { platform } from '../../../native/platform'
+import { ClockOverTop } from '../../../native/status-bar'
 import { Compass } from '../../daily/Qibla'
 import { QiblaDial } from './QiblaDial'
 import { fill, gregorianText, num, timeOf } from '../../daily/format'
@@ -198,6 +199,7 @@ export default function QiblaPremium() {
 
   // The page: its way in, a press's light tap, and its framed texts centred by their ink (as PremiumPage.tsx).
   const root = useRef<HTMLDivElement>(null)
+  const top = useRef<HTMLDivElement>(null)
   const [from] = useState(() => slideFrom(takeWay(), rtl))
   useWholeWords(root)
   useEffect(() => {
@@ -223,7 +225,8 @@ export default function QiblaPremium() {
       style={{ '--pe-in': `${from}px` } as CSSProperties}
       onClick={(e) => pressTap(e.target)}
     >
-      <div className="qp-top">
+      <ClockOverTop top={top} page={light === 'night' ? 'night' : 'paper'} />
+      <div className="qp-top" ref={top}>
         <div className="qp-bg" style={{ '--qp-night': `url(${night})` } as CSSProperties} aria-hidden="true" data-testid="qp-sky" data-light={light}>
           <TimeLayer part="head" light={light} rtl={rtl} />
         </div>

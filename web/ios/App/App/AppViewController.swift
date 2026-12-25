@@ -19,6 +19,14 @@ class AppViewController: CAPBridgeViewController {
         super.setStatusBarVisible(isStatusBarVisible)
     }
 
+    // The clock's ink is the page's to say, always light or dark by name (web/src/native/status-bar.ts). The status bar's plugin
+    // asks for «default» of its own at every appearance of this view (after the launch, after a full-screen page of the phone's),
+    // which would draw the clock black over the night until the page's next word: not followed.
+    override func setStatusBarStyle(_ statusBarStyle: UIStatusBarStyle) {
+        if statusBarStyle == .default { return }
+        super.setStatusBarStyle(statusBarStyle)
+    }
+
     override func capacitorDidLoad() {
         super.capacitorDidLoad()
         if Bundle.main.object(forInfoDictionaryKey: "UIStatusBarHidden") as? Bool == true {

@@ -7,6 +7,7 @@
 // other settings (§5, settings.ts), so they travel to iCloud and the backup file with them.
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { langMeta, numberLocale, useI18n } from '../../../i18n'
+import { OVER, useClockOver } from '../../../native/status-bar'
 import type { Settings } from '../../../settings'
 import { holdSky } from '../sky/idle'
 import { reducedMotion } from '../sky/full/states'
@@ -64,6 +65,8 @@ export default function Builder({ settings, update, page, onClose, onDone }: Pro
   const [editing, setEditing] = useState(false)
   const def = useMemo(() => defOf(d), [d])
 
+  // the phone's clock over this page's paper, the home under it whatever it is
+  useClockOver('paper', OVER.layer)
   // the home's sky rests while the builder is open (§6)
   useEffect(() => {
     holdSky(true)

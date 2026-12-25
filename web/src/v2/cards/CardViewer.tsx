@@ -15,6 +15,7 @@
 import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type PointerEvent as RPointerEvent, type ReactNode, type SyntheticEvent, type WheelEvent as RWheelEvent } from 'react'
 import { createPortal } from 'react-dom'
 import { IconClose } from '../../components/Icons'
+import { OVER, useClockOver } from '../../native/status-bar'
 import { IcDownload, IcShare } from '../reading/icons'
 import { axisOf, clampPan, clampZoom, closes, dragX, fitBox, slideX, swipeTo, tapZoom, VIEWER, type Axis } from './viewer-gesture'
 import './card-viewer.css'
@@ -99,6 +100,8 @@ const stop = (e: SyntheticEvent) => e.stopPropagation()
 const dist = (a: { x: number; y: number }, b: { x: number; y: number }) => Math.hypot(a.x - b.x, a.y - b.y)
 
 function Viewer(props: Props & { at: number }) {
+  // the phone's clock over this dark ground
+  useClockOver('night', OVER.layer)
   const { at, total, side, still, size, labels } = props
   const dialog = useRef<HTMLDialogElement>(null)
   const stage = useRef<HTMLDivElement>(null)

@@ -21,8 +21,9 @@ import path from 'node:path'
 
 const WEB = path.resolve(import.meta.dirname, '..')
 const FLAGS = JSON.parse(fs.readFileSync(path.join(WEB, 'release-flags.json'), 'utf8'))
-/** Specs with one half for each build, told by an environment variable the gate gives in the premium run. */
-export const BOTH = ['polish-g1.spec.ts', 'adhkar-focus-140.spec.ts']
+/** Specs with one half for each build, told by an environment variable the gate gives in the premium run, or that measure
+ *  every page as each build draws it (clock-1225: the same pages stand on another ground where a switch is on). */
+export const BOTH = ['polish-g1.spec.ts', 'adhkar-focus-140.spec.ts', 'clock-1225.spec.ts']
 /** Specs that measure the store's screens though their header's build has a switch of its own: ink-webkit-140 opens the
  *  adhkar list, the times, the goals and the settings as they ship, and the reading mode only where the build has it. */
 export const STORE = ['ink-webkit-140.spec.ts']

@@ -127,8 +127,7 @@ describe('«ضوء الوقت» on the prayer times', () => {
 
   it('by night the iPhone’s clock and battery light over the lapis, dark again after, as the journey’s page (Journey.tsx)', () => {
     const pt = read('web/src/v2/daily/PrayerTimes.tsx')
-    expect(pt).toContain("const overNight = !TimesPremium && light === 'night'")
-    expect(pt).toMatch(/if \(!isNative\(\) \|\| isAndroid\(\) \|\| !overNight\) return\s*void import\('@capacitor\/status-bar'\)[^\n]*Style\.Dark[^\n]*\s*return \(\) => \{\s*void import\('@capacitor\/status-bar'\)[^\n]*Style\.Light/)
+    expect(pt).toContain("useClockOver(!TimesPremium && light === 'night' ? 'night' : null)")
   })
 
   it('the links and small lines off the cards in inks of their light, the day’s inks kept on the cards, the sheets and the buttons', () => {
