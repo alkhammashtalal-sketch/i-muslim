@@ -121,7 +121,9 @@
 .vfi .verify-sub {
   margin-top: 2px;
 }
+/* (a point on each side of a reference, so that the comma's room between two is 8 and more) */
 .ik-page.vfi .verify-case .verify-sub .text-link {
+  margin-inline: 1px;
   padding: 0;
   border: 0;
   text-decoration: underline;
