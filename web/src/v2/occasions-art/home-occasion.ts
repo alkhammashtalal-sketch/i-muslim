@@ -7,6 +7,8 @@ import { useMemo } from 'react'
 import type { Lang } from '../../../../shared/api'
 import type { Place } from '../../daily/location'
 import { ymdIn } from '../../daily/prayer'
+import { thirtieth } from '../../occasions/eid-rule'
+import { useEids } from '../../occasions/eid-store'
 import { useOccasionOffset } from '../../occasions/occasion-store'
 import { unparted } from '../daily/format'
 import { countdownAt, ramadanOf } from '../daily/ramadan/ramadan-model'
@@ -42,9 +44,11 @@ export function occGap(o: HomeOccasion, lang: string): string {
  *  on a short screen (home/mihrab/foot.ts). */
 export const occBand = (o: HomeOccasion, lang: string, short = typeof window !== 'undefined' && window.innerHeight < SHORT) => (short || (o.greeting && lang !== 'ar') ? 42 : 46)
 
-/** What the home's band and its large line say, or null: no occasion, or Ramadan with no city chosen (no count). */
+/** What the home's band and its large line say, or null: no occasion, Ramadan with no city chosen (no count), or a count on a day
+ *  nobody has said is Ramadan's thirtieth or the Eid (eid-rule.ts `thirtieth`): the next prayer's own card then, as on any day. */
 export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Place | null, prefs: PrayerPrefs, now: Date): HomeOccasion | null {
   const offset = useOccasionOffset()
+  const eids = useEids()
   const day = place ? ymdIn(now, place.timeZone) : null
   const key = day ? `${day.y}-${day.m}-${day.d}` : ''
   const ramadan = art?.set === 'ramadan'
@@ -52,7 +56,7 @@ export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Plac
   if (!art) return null
   if (art.set !== 'ramadan') return { title: HOME[lang].occ.names[art.set === 'eidFitr' ? 'eid_fitr' : 'eid_adha'], big: EID_GREETING, greeting: true, eid: art.set }
   const c = place && month ? countdownAt(place, now, month.days, prayerOptions(prefs)) : null
-  if (!c) return null
+  if (!c || thirtieth(ymdIn(c.at, place!.timeZone), offset, eids) === 'doubt') return null
   const R = RAMADAN[lang]
   return { title: c.kind === 'iftar' ? R.leftIftar : R.leftFajr, big: unparted(timeLeft(c.at.getTime() - now.getTime(), lang, TODAY[lang])), greeting: false, at: c.at.getTime() }
 }

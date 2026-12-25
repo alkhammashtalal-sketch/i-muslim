@@ -28,6 +28,8 @@
 //     ينتظر المراجع الشرعي: occasions.md §5 question 1 (Maghrib, midnight or Fajr; and Eid's identity on its eve or its
 //     morning). Until his answer: Maghrib for an occasion that begins with a night (Ramadan, the last ten), Fajr for
 //     the others.
+//   - On the night after a month's twenty-ninth nobody knows whether the month goes on until it is announced: no reckoning
+//     brings Ramadan in on it or takes it out (`doubtfulEve`); the look stays as it was until the word, or that day's Fajr.
 //   - A switch never interrupts a reading or a prayer: occasion-store.ts applies a new state only at a launch, or at a
 //     return or a screen change outside the prayers' quiet windows, the rule «يتوفر إصدار جديد» keeps
 //     (native/update-rules.ts: `atRest` and `quietWindows`).
@@ -35,6 +37,7 @@ import { hijriParts } from '../daily/hijri'
 import { ymdIn, type Ymd } from '../daily/prayer'
 import { addDays } from '../native/add-days'
 import { inQuiet } from '../native/update-rules'
+import { monthNumber } from '../../../shared/hijri-months'
 
 export type OccasionKey = 'ramadan' | 'lastTen' | 'eidFitr' | 'dhulHijjahTen' | 'arafah' | 'eidAdha' | 'tashreeq' | 'tasuaAshura'
 /** «eid»: a celebration identity (the two Eids alone); «worship-season»: content and reminders, no decoration. */
@@ -228,6 +231,8 @@ export type OccasionState = {
   active: boolean
   /** In its days by the date, whether on or not. */
   inDays: boolean
+  /** On past its twenty-ninth, on the night nobody has said is still its own (`doubtfulEve`): what names a day waits. */
+  waits: boolean
   on: boolean
   /** The Hijri date that governs it now (null for an Eid: none is computed for it), and its civil day. */
   hijri: { day: number; month: number; year: number } | null
@@ -244,6 +249,8 @@ export type OccasionContext = {
   /** The phone's own time zone, when it is not the saved place's: the person is away from that place, perhaps where the
    *  day is one of fasting (eidNow). */
   phoneZone?: string
+  /** The Hijri months the server has said the beginning of, to this person (monthNumber). */
+  named?: readonly number[]
 }
 
 /** Whether it is the Eid now, by the server's announcement alone (the rules at the head of this file): on, with its day;
@@ -259,20 +266,41 @@ export function eidNow(key: OccasionKey, c: OccasionContext): boolean {
   return !!t && c.now.getTime() >= t.fajr && c.now.getTime() < t.maghrib
 }
 
+/** On the night after a month's twenty-ninth, from its Maghrib to the next day's Fajr, while nobody has said whether the month goes
+ *  on: that twenty-ninth, whose look stays (islamic-art-1224.md, «الدخول والخروج: بإعلان الخادم لا بالحساب»). Null on every other
+ *  night, by day, with no place, once the server has said the month (`named`, or by an Eid's day), and after thirty days. From
+ *  the day's Fajr the calendar decides, for who has no word: no network, or another country. */
+function doubtfulEve(c: OccasionContext, eids: EidDays): Ymd | null {
+  const today = ymdIn(c.now, c.timeZone)
+  const t = c.times?.(today)
+  const now = c.now.getTime()
+  if (!t || !Number.isFinite(t.fajr) || !Number.isFinite(t.maghrib) || (now >= t.fajr && now < t.maghrib)) return null
+  const next = now < t.fajr ? today : addDays(today, 1)
+  const eve = addDays(next, -1)
+  const h = hijriOfDay(next, c.offset)
+  const last = announcedHijri(eve, hijriOfDay(eve, c.offset), eids)
+  const first = announcedHijri(next, h, eids)
+  // (a day counted from an Eid announced is another object than the calendar's: it has been said)
+  return h && last && first === h && first.month !== last.month && last.day < 30 && !c.named?.includes(monthNumber(h.year, h.month)) ? eve : null
+}
+
 /** Every registered occasion's state now. */
 export function occasionsAt(c: OccasionContext): OccasionState[] {
   const eids = eidDays(c.config, [c.timeZone, c.phoneZone])
+  const eve = doubtfulEve(c, eids)
   return OCCASIONS.map((o) => {
     // (the build's switch written at each place: a build without it, where no Eid is ever on, carries none of the rule)
     if (import.meta.env.VITE_OCC_LANTERNS === 'on' && isEid(o.key)) {
       const now = eidNow(o.key, c)
-      return { key: o.key, type: o.type, active: now, inDays: now, on: occasionOn(o.key, c.config), hijri: null, day: ymdIn(c.now, c.timeZone) }
+      return { key: o.key, type: o.type, active: now, inDays: now, waits: false, on: occasionOn(o.key, c.config), hijri: null, day: ymdIn(c.now, c.timeZone) }
     }
-    const day = governingDay(c.now, c.timeZone, switchAtOf(o.key, c.config), c.times)
+    const at = switchAtOf(o.key, c.config)
+    const held = at === 'maghrib' ? eve : null
+    const day = held ?? governingDay(c.now, c.timeZone, at, c.times)
     const hijri = announcedHijri(day, hijriOfDay(day, c.offset), eids)
     const inDays = !!hijri && inSpan(hijri, o)
     const on = occasionOn(o.key, c.config)
-    return { key: o.key, type: o.type, active: inDays && on, inDays, on, hijri, day }
+    return { key: o.key, type: o.type, active: inDays && on, inDays, waits: inDays && !!held, on, hijri, day }
   })
 }
 

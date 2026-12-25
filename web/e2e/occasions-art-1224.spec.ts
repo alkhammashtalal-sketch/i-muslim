@@ -12,7 +12,7 @@ import { expect, test, type Page } from '@playwright/test'
 
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00' }
+const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -281,6 +281,32 @@ test('an Eid is the server’s word: with no file, no date, another day’s date
   await expect(big).toHaveCount(0)
   await expect(page.locator('[data-testid=occ-hangings]')).toHaveCount(0)
   expect(await page.evaluate(() => (window as unknown as { same?: boolean }).same)).toBe(true)
+})
+
+test('the evening of the 29th of Ramadan: the lanterns stay until the word, and nothing names the day after', async ({ page }) => {
+  test.setTimeout(120_000)
+  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  const sets = () => page.locator('[data-testid=occ-hangings]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.set))
+  await phone(page, PHONES[2])
+  for (const [at, occasions] of [['nothing said', {}], ['the Eid tomorrow', EIDS]] as const) {
+    const said = at !== 'nothing said'
+    await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
+    await open(page, 'doubt', '/?lang=ar', { occasions })
+    await page.waitForSelector('[data-testid=mihrab-next]')
+    await page.waitForTimeout(900)
+    expect(await sets(), at).toEqual(said ? [] : ['ramadan'])
+    // the next prayer's own card, as on any day: no count to a Fajr nobody may be fasting from, and no greeting
+    await expect(page.locator('[data-testid=occ-big]'), at).toHaveCount(0)
+    const line = (await page.locator('[data-testid=mihrab-occasion]').allTextContents()).join(' ')
+    if (said) expect(line, at).toContain('عيد الفطر غدًا')
+    else expect(line, at).not.toContain('عيد')
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/doubt-home-${said ? 'said' : 'waits'}.png` })
+    if (!(await page.goto('/today/ramadan?lang=ar').then(() => page.locator('.rmh-arch').waitFor({ timeout: 8_000 }).then(() => true, () => false)))) continue // the premium page, or «حبر»'s own
+    await expect(page.locator('[data-testid=ramadan-head]'), at).toHaveAttribute('data-phase', said ? 'before' : 'off')
+    await expect(page.locator('.rmh-big'), at).toHaveText(said ? /يبقى على رمضان/ : 'رمضان ١٤٤٨')
+    expect(await sets(), at).toEqual(said ? [] : ['ramadan'])
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/doubt-page-${said ? 'said' : 'waits'}.png` })
+  }
 })
 
 test('390 by 844: the lines under the belt clear of each other, the title in its cartouche’s middle, the next prayer’s line over the bar', async ({ page: first, context }) => {
