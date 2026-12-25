@@ -455,8 +455,8 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
 }
 
 /** A tap's own side: `was`, the saved choice before it (C2: a change that only turns things off is saved at once); and
- *  `onPlan`, what the plan hands the alarms (Android's adhan service, android/notify-android.ts androidTapPlan; none on
- *  the iPhone, as before). */
+ *  `onPlan`, what the plan hands the alarms (Android's adhan service, android/notify-android.ts androidTapPlan; on the
+ *  iPhone AlarmKit's from a tap on a bell alone, device.ts applyNativeAlerts). */
 export type TapSide = { was?: AlertPrefs; onPlan?: (plan: PlannedAlert[]) => Promise<unknown> }
 
 /**

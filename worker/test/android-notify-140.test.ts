@@ -494,18 +494,18 @@ describe('the integration line (defaults-int-140): the review\'s condition 2 and
 })
 
 describe('the iPhone unchanged', () => {
-  it('a Fajr bell tap on iOS goes through AlertPlan.apply as before, and the tap sets no alarm (as before)', async () => {
+  it('a Fajr bell tap on iOS goes through AlertPlan.apply as before, and never to Android\'s service (its AlarmKit alarms: bell-off-alarm-1225.test.ts)', async () => {
     phone.os('ios')
     expect(Capacitor.getPlatform()).toBe('ios')
     const r = await device.applyNativeAlerts({ bells: ['fajr'], ward: false }, RIYADH, 'en')
     expect(r).toBe('ok')
     expect(s.calls).toContain('AlertPlan.apply')
     expect(s.calls).not.toContain('LocalNotifications.schedule')
-    expect(s.calls.filter((c) => c.startsWith('AdhanService.') || c.startsWith('AdhanAlarm.'))).toEqual([])
+    expect(s.calls.filter((c) => c.startsWith('AdhanService.'))).toEqual([])
     expect(s.applied.at(-1)!.some((n) => (n.extra as { kind?: string }).kind === 'fajr')).toBe(true)
   })
 
-  it('the iPhone keeps its own api; Android gets a plain object without `apply`; the tap\'s onPlan is Android\'s alone', async () => {
+  it('the iPhone keeps its own api; Android gets a plain object without `apply`; the onPlan of the taps that are no bell\'s is Android\'s alone', async () => {
     const src = read('web/src/native/device.ts')
     expect(src).toContain("platform() === 'ios' ? iosNotifyApi(LocalNotifications)")
     expect(src).not.toMatch(/: LocalNotifications\)/)
