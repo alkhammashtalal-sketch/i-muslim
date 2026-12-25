@@ -33,11 +33,11 @@ export const ART: Record<ArtKey, { w: number; h: number; outline: readonly (read
   lamp2: { w: 180, h: 662, outline: [[0, 0.09, 0.13], [0.08, 0.37, 0.09], [0.36, 0.42, 0.4], [0.41, 0.95, 0.5], [0.94, 1, 0.14]] },
   lamp3: { w: 180, h: 548, outline: [[0, 0.09, 0.13], [0.08, 0.6, 0.05], [0.58, 1, 0.5]] },
   // the two Eids' stars as the council asked for them (24 December): no flower on the chain and no drop, which made them a
-  // tree's baubles; the middle gold, and the Adha's in lapis
-  fitr1: { w: 240, h: 481, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.57, 0.12], [0.56, 0.97, 0.5], [0.96, 1, 0.12]] },
-  fitr2: { w: 180, h: 448, outline: [[0, 0.08, 0.11], [0.07, 0.58, 0.05], [0.56, 0.65, 0.11], [0.63, 0.97, 0.5], [0.96, 1, 0.14]] },
-  adha1: { w: 240, h: 477, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.61, 0.31], [0.6, 0.93, 0.5], [0.92, 1, 0.31]] },
-  adha2: { w: 180, h: 447, outline: [[0, 0.08, 0.11], [0.07, 0.61, 0.05], [0.59, 0.69, 0.31], [0.67, 0.93, 0.5], [0.92, 1, 0.38]] },
+  // tree's baubles; the middle gold, and the Adha's in lapis; each whole to its lowest point (design/occasions-art/finish-tips.mjs)
+  fitr1: { w: 240, h: 485, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.57, 0.12], [0.56, 0.97, 0.5], [0.96, 1, 0.12]] },
+  fitr2: { w: 180, h: 451, outline: [[0, 0.08, 0.11], [0.07, 0.58, 0.05], [0.56, 0.65, 0.11], [0.63, 0.97, 0.5], [0.96, 1, 0.14]] },
+  adha1: { w: 240, h: 481, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.61, 0.31], [0.6, 0.93, 0.5], [0.92, 1, 0.31]] },
+  adha2: { w: 180, h: 452, outline: [[0, 0.08, 0.11], [0.07, 0.61, 0.05], [0.59, 0.69, 0.31], [0.67, 0.93, 0.5], [0.92, 1, 0.38]] },
 }
 
 export type Rect = { x0: number; y0: number; x1: number; y1: number }
