@@ -76,7 +76,7 @@ export async function run(list, d) {
   d.print(`  على الخادم الآن: ${before[of.key] ? dateText(before[of.key]) : 'لا إعلان'}`)
   d.print(`  بعد الكتابة: ${date ? dateText(date) : 'لا إعلان'}\n`)
   try {
-    d.print(await d.say({ file: { ...file, announced: after }, which, evening: of.evening, date: want }))
+    d.print(await d.say({ which, evening: of.evening, date: want, announced: after }))
   } catch (e) {
     return stop(`لم أستطع عرض ما سيقوله التطبيق، فلم أكتب شيئًا.\n${e.message}`)
   }
@@ -110,11 +110,19 @@ const real = {
     if (!r.ok) throw new Error(`أجاب ${r.status}`)
     return r.json()
   },
-  /** What the app says with a file, in Riyadh and in Karachi. */
-  say(what) {
-    const r = spawnSync(path.join(ROOT, 'worker/node_modules/.bin/vite-node'), [path.join(ROOT, 'scripts/announce/say.ts')], { cwd: path.join(ROOT, 'worker'), input: JSON.stringify(what), encoding: 'utf8' })
-    if (r.status !== 0) throw new Error((r.stderr || r.error?.message || '').trim().split('\n').slice(0, 4).join('\n'))
-    return r.stdout.trimEnd()
+  /** What the app says with these announcements on the server, in Riyadh and in Karachi: each by its own clock. */
+  say({ which, evening, date, announced }) {
+    const at = (TZ) => {
+      const r = spawnSync(path.join(ROOT, 'worker/node_modules/.bin/vite-node'), [path.join(ROOT, 'scripts/announce/say.ts')], {
+        cwd: path.join(ROOT, 'worker'),
+        env: { ...process.env, TZ },
+        input: JSON.stringify({ which, evening, date, announced }),
+        encoding: 'utf8',
+      })
+      if (r.status !== 0) throw new Error((r.stderr || r.error?.message || '').trim().split('\n').slice(0, 4).join('\n'))
+      return r.stdout.trimEnd()
+    }
+    return ['Asia/Riyadh', 'Asia/Karachi'].map(at).join('\n')
   },
   async ask(question) {
     if (!process.stdin.isTTY) return null

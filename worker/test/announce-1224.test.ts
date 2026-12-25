@@ -1,6 +1,8 @@
 // scripts/announce.mjs, the Supreme Court's announcement on the app's server (QUEUE 24 Dec 2026 23:42 item 8): which dates
 // it takes and when, that nothing is written before the live file, the app's words and the confirmation have passed, that
-// the live file is read after it, and the way back. No network, no Cloudflare: what reaches outside is given by the test.
+// the live file is read after it, and the way back; then the server's side of it (what it lays over its file, and what it
+// refuses), and the app's own words for each of the three in Riyadh and in Karachi. No network, no Cloudflare: what reaches
+// outside is given by the test.
 import { spawnSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -9,6 +11,11 @@ import { describe, expect, it } from 'vitest'
 import { args, changed, run, SERVERS } from '../../scripts/announce.mjs'
 // @ts-expect-error a plain script, no types
 import { announcement, check, WHICH } from '../../scripts/announce/rule.mjs'
+import { announcedOf } from '../../shared/hijri-announced'
+import { handleAppFiles } from '../src/app-files'
+import { withAnnounced } from '../src/hijri-announced'
+import { hijriFileAt } from '../src/hijri-file'
+import type { Env } from '../src/index'
 
 const at = (riyadh: string) => new Date(`${riyadh}:00+03:00`)
 const RAMADAN = '1448-09-01'
@@ -61,7 +68,7 @@ async function tool(list: string[], o: { now?: string; announced?: Record<string
     print: (s: string) => lines.push(s),
     wait: async () => {},
     live: async (url: string) => (reads.push(url), { offset: 0, ...(live ? { announced: live } : {}) }),
-    say: async ({ file, date }: { file: { announced: Record<string, string> }; date: string }) => o.says?.() ?? `SAYS ${date} ${JSON.stringify(file.announced)}`,
+    say: async ({ announced, date }: { announced: Record<string, string>; date: string }) => o.says?.() ?? `SAYS ${date} ${JSON.stringify(announced)}`,
     ask: async () => (o.typed === undefined ? '2027-03-09' : o.typed),
     write: async (env: string, value: Record<string, string>) => {
       if (o.writes === false) return { ok: false, text: 'REFUSE: next is frozen (FREEZE_NEXT)' }
@@ -146,6 +153,105 @@ describe('the tool', () => {
     expect(Object.keys(changed({ [FITR]: 'b' }, RAMADAN, 'a'))).toEqual([RAMADAN, FITR])
     expect(args(['fitr', '--show', '2027-03-09'])).toMatchObject({ words: ['fitr', '2027-03-09'], show: true })
   })
+})
+
+describe('the server lays it over its file (src/hijri-announced.ts)', () => {
+  const FILE = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/public/config/hijri.json'), 'utf8')
+  const ADHA = '1448-12-10'
+  type Sent = { offset: number; months: Record<string, number>; announced: Record<string, string>; occasions: Record<string, { on: boolean; date?: string; zones?: string[] }> }
+  const sent = (value: object | string | undefined, t: string, file = FILE) =>
+    JSON.parse(hijriFileAt(withAnnounced(file, typeof value === 'object' ? JSON.stringify(value) : value), Date.parse(`${t}:00+03:00`))) as Sent
+
+  it('a day is judged as the tool judges it: the same two for each of the three, this year and the next ones', () => {
+    for (const which of ['ramadan', 'fitr', 'adha'])
+      for (const from of ['2026-12-25', '2027-06-01', '2028-06-01', '2029-06-01']) {
+        const of = announcement(which, at(`${from}T12:00`))
+        for (let k = -4; k <= 4; k++) {
+          const day = new Date(Date.parse(`${of.calendar}T12:00:00Z`) + k * 86_400_000).toISOString().slice(0, 10)
+          const night = at(`${of.evening}T18:00`)
+          expect([day, announcedOf(of.key, day) !== null]).toEqual([day, check(which, day, night).ok])
+        }
+      }
+    for (const [k, d] of [['1448-10-02', '2027-03-10'], ['1448-1-1', '2027-03-09'], [FITR, '2027-02-30'], [FITR, 20270309], [FITR, null], ['mawlid', '2027-03-09']] as const) expect(announcedOf(k, d), `${k} ${d}`).toBeNull()
+  })
+
+  it('with nothing announced the file is sent as it is deployed, and it says so', () => {
+    for (const v of [undefined, '', '{}', 'not json', '[]', '"2027-03-09"', { [FITR]: '2027-03-19' }, { x: '2027-03-09' }]) expect(sent(v, '2027-03-08T20:00'), JSON.stringify(v)).toEqual(sent(undefined, '2027-03-08T20:00'))
+    expect(JSON.parse(FILE).announced).toEqual({})
+  })
+
+  it('Ramadan names its month: 0 on the calendar’s day, −1 a day later', () => {
+    expect(sent({ [RAMADAN]: '2027-02-08' }, '2027-02-06T20:00')).toMatchObject({ months: { '1448-09': 0 }, offset: 0, announced: { [RAMADAN]: '2027-02-08' } })
+    expect(sent({ [RAMADAN]: '2027-02-09' }, '2027-02-08T20:00')).toMatchObject({ months: { '1448-09': -1 }, offset: -1 })
+  })
+
+  it('an Eid is on from seven in the evening before its day, for the Kingdom, and Ramadan completed to thirty is said at once', () => {
+    const eid = { on: true, date: '2027-03-09', zones: ['Asia/Riyadh'] }
+    expect(sent({ [FITR]: '2027-03-09' }, '2027-03-08T18:40').occasions.eidFitr).toEqual({ ...eid, on: false })
+    expect(sent({ [FITR]: '2027-03-09' }, '2027-03-08T19:00').occasions.eidFitr).toEqual(eid)
+    const completed = sent({ [RAMADAN]: '2027-02-08', [FITR]: '2027-03-10' }, '2027-03-08T20:00')
+    expect(completed.occasions.eidFitr.on).toBe(false)
+    expect(completed.months).toEqual({ '1448-09': 0, '1448-10': -1 })
+    expect(sent({ [ADHA]: '2027-05-17' }, '2027-05-06T20:00')).toMatchObject({ months: { '1448-12': -1 }, occasions: { eidAdha: { on: false }, ramadan: { on: true } } })
+  })
+
+  it('is the later word: over a month and an Eid typed in the file, the rest of the file untouched; and taking it back leaves the file', () => {
+    const typed = JSON.stringify({ ...JSON.parse(FILE), months: { '1448-10': -1, '1448-08': 1 }, occasions: { ...JSON.parse(FILE).occasions, eidFitr: { on: true, date: '2027-03-10', zones: ['Asia/Riyadh'] } } })
+    const now = sent({ [FITR]: '2027-03-09' }, '2027-03-08T20:00', typed)
+    expect(now.occasions.eidFitr.date).toBe('2027-03-09')
+    expect(now.months['1448-08']).toBe(1)
+    expect(now.months['1448-10'] ?? 0).toBe(0)
+    expect(sent({}, '2027-03-08T20:00', typed)).toEqual(sent(undefined, '2027-03-08T20:00', typed))
+    // of two years the latest Eid stands
+    expect(sent({ [FITR]: '2027-03-09', '1449-10-01': announcement('fitr', at('2027-06-01T12:00')).calendar }, '2027-06-02T12:00').occasions.eidFitr.date).toMatch(/^2028-/)
+  })
+
+  it('answers so on both of its addresses, from the value written on the Worker', async () => {
+    const env = (value?: string) => ({ ASSETS: { fetch: async () => new Response(FILE, { headers: { 'content-type': 'application/json' } }) }, HIJRI_ANNOUNCED: value }) as unknown as Env
+    for (const url of ['https://x.dev/api/config/hijri?t=1', 'https://x.dev/config/hijri.json']) {
+      const read = async (value?: string) => (await (await handleAppFiles(new Request(url), env(value), new URL(url)))!.json()) as Sent
+      expect((await read(JSON.stringify({ [RAMADAN]: '2027-02-08' }))).announced).toEqual({ [RAMADAN]: '2027-02-08' })
+      expect((await read()).announced).toEqual({})
+    }
+  })
+})
+
+describe('what the app will say (scripts/announce/say.ts), by the app’s own functions', () => {
+  const ROOT = path.resolve(import.meta.dirname, '../..')
+  const say = (TZ: string, what: object) => {
+    const r = spawnSync(path.join(ROOT, 'worker/node_modules/.bin/vite-node'), [path.join(ROOT, 'scripts/announce/say.ts')], { cwd: path.join(ROOT, 'worker'), env: { ...process.env, TZ }, input: JSON.stringify(what), encoding: 'utf8' })
+    expect(r.stderr).toBe('')
+    return r.stdout.trimEnd().split('\n')
+  }
+  const fitr = (date: string) => ({ which: 'fitr', evening: '2027-03-08', date, announced: { [RAMADAN]: '2027-02-08', [FITR]: date } })
+
+  it('the Eid tomorrow: named in Riyadh from its evening, in Karachi never', () => {
+    const [name, evening, day] = say('Asia/Riyadh', fitr('2027-03-09'))
+    expect(name).toBe('الرياض')
+    expect(evening).toMatch(/٢٩ رمضان ١٤٤٨ هـ · عيد الفطر غدًا · غدًا عيد الفطر: لا يُصام · ولا منبّه سحور/)
+    expect(day).toMatch(/١ شوال ١٤٤٨ هـ · عيد الفطر اليوم/)
+    const karachi = say('Asia/Karachi', fitr('2027-03-09'))
+    expect(karachi[0]).toBe('كراتشي')
+    expect(karachi.join()).not.toContain('عيد الفطر')
+    expect(karachi[2]).toContain('العبرة بالإعلان')
+  }, 60_000)
+
+  it('Ramadan completed to thirty: the day between is fasted, with its suhoor, and the Eid is said the evening after', () => {
+    const lines = say('Asia/Riyadh', fitr('2027-03-10'))
+    expect(lines).toHaveLength(5)
+    expect(lines[1]).toMatch(/٢٩ رمضان[\s\S]*ومنبّه السحور يرنّ قبل فجر الغد/)
+    expect(lines[2]).toMatch(/9 مارس، ظهرًا: ٣٠ رمضان ١٤٤٨ هـ/)
+    expect(lines[2]).not.toMatch(/عيد/)
+    expect(lines[3]).toMatch(/9 مارس، ليلًا: ٣٠ رمضان ١٤٤٨ هـ · عيد الفطر غدًا/)
+    expect(lines[4]).toMatch(/١ شوال ١٤٤٨ هـ · عيد الفطر اليوم/)
+  }, 60_000)
+
+  it('the Adha: the ten, Arafah and the day; and the first of Ramadan', () => {
+    const adha = say('Asia/Riyadh', { which: 'adha', evening: '2027-05-06', date: '2027-05-17', announced: { '1448-12-10': '2027-05-17' } }).join('\n')
+    expect(adha).toMatch(/8 مايو، ظهرًا: ١ ذو الحجة[\s\S]*16 مايو، ظهرًا: ٩ ذو الحجة ١٤٤٨ هـ · يوم عرفة اليوم[\s\S]*17 مايو، ظهرًا: ١٠ ذو الحجة ١٤٤٨ هـ · عيد الأضحى اليوم/)
+    const ramadan = say('Asia/Riyadh', { which: 'ramadan', evening: '2027-02-06', date: '2027-02-08', announced: { [RAMADAN]: '2027-02-08' } }).join('\n')
+    expect(ramadan).toMatch(/7 فبراير، ليلًا: ٣٠ شعبان[\s\S]*ومنبّه السحور يرنّ قبل فجر الغد[\s\S]*8 فبراير، ظهرًا: ١ رمضان ١٤٤٨ هـ · رمضان اليوم/)
+  }, 60_000)
 })
 
 describe('the way from a phone (.github/workflows/announce.yml)', () => {
