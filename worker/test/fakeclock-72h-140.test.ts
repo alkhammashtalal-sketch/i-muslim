@@ -1785,6 +1785,24 @@ const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
   occScenario('O14', os, '27 Rajab 1448 (4–5 Jan 2027): nothing turns, nothing said', { t0: riyadh(2027, 1, 4, 20), hours: 48, calendar: true, setup: everyFast }),
   occScenario('O15', os, 'The Hijri new year 1449 (6 Jun 2027): nothing turns, nothing said', { t0: riyadh(2027, 6, 5, 20), hours: 48, calendar: true, setup: everyFast }),
   occScenario('O16', os, '12 Rabi’ al-Awwal 1449 (Aug 2027): nothing turns, nothing said', { t0: riyadh(2027, 8, 13, 20), hours: 48, calendar: true, setup: everyFast }),
+  // The coordinator, 25 Dec: five adhans on and no other reminder, the day after tomorrow intended (Tuesday 12 October 2027). Before
+  // iOS 26 its suhoor is one of the 64, and takes the farthest adhan's place (native/calendar-plan.ts b2); that adhan is back by the
+  // opens after it. No open from hour 72, so what rings at the end is what the last open planned.
+  occScenario('N1', os, 'five adhans and nothing else, the day after tomorrow intended; the app closed from hour 72', {
+    t0: riyadh(2027, 10, 10, 20),
+    hours: 13 * 24,
+    calendar: true,
+    closed: true,
+    noOpens: [[at(72), at(13 * 24 + 1)]],
+    setup: async (w) => {
+      const pend = async () => (w.ios ? ((await w.ios.call({ op: 'state' })).pending as O[]).map((p) => ({ id: String(p.id), kind: String(p.kind), at: Number(p.at) })) : [])
+      w.marks.before = await pend()
+      await w.page.device.applySuhoor({ on: false, minutes: 45, monThu: false, white: false, sound: 'default', days: ['2027-10-12'] } as never, LANG)
+      await w.open('one day intended')
+      w.marks.intended = await pend()
+    },
+    events: [{ m: at(71, 59), name: 'what the last open left pending', run: async (w) => void (w.marks.last = w.ios ? ((await w.ios.call({ op: 'state' })).pending as O[]).map((p) => ({ id: String(p.id), kind: String(p.kind), at: Number(p.at) })) : []) }],
+  }),
   // The review of 24 Dec (review-hijri-year-1224.md §3): the date announced after the last open, the app closed since.
   occScenario('M1', os, 'Eid al-Fitr a day late: −1 at 21:00 on 8 Mar, the app closed from then on', { t0: riyadh(2027, 3, 7, 20), hours: 73, calendar: true, closed: true, setup: everySeason(), events: [moonTo(at(25), -1)], noOpens: [[at(25), at(74)]] }),
   occScenario('M2', os, 'Dhul-Hijjah a day late: −1 at 21:00 on 17 May, closed: 20 May is a day of Tashreeq', { t0: riyadh(2027, 5, 17, 20), hours: 73, calendar: true, closed: true, setup: everySeason(), events: [moonTo(at(1), -1)], noOpens: [[at(1), at(74)]] }),
@@ -2185,6 +2203,21 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
   const shownN = (from: number, to: number) => D.filter((d) => d.shown && d.at >= from && d.at < to)
   if (r.id.startsWith('M')) {
     out.push(...moonChecks(r.id, r.deliveries, S.words, ymdOf))
+    return out
+  }
+  if (r.id.startsWith('N1')) {
+    const sh = D.filter((d) => d.kind === 'suhoor')
+    out.push({ name: 'the day intended rings once at its suhoor, and no other day', pass: sh.length === 1 && ymdOf(sh[0].at) === '2027-10-12' && sh[0].shown, detail: sh.map((d) => `${d.type} ${stamp(d.at)}`).join(', ') || 'none' })
+    if (r.id === 'N1-18') {
+      type P = { id: string; kind: string; at: number }
+      const [before, intended, last] = [w.marks.before, w.marks.intended, w.marks.last] as P[][]
+      const adhan = (p: P) => (FIVE as readonly string[]).includes(p.kind)
+      const gave = before.filter((p) => adhan(p) && !intended.some((q) => q.id === p.id))
+      const farthest = before.filter(adhan).sort((a, b) => b.at - a.at)[0]
+      out.push({ name: 'one adhan gave its place: the farthest of the plan, a week away or more', pass: gave.length === 1 && gave[0].id === farthest.id && gave[0].at >= T0 + 7 * 24 * HOUR, detail: `${gave.map((p) => `${p.kind} ${stamp(p.at)}`).join(', ') || 'none'}; pending ${before.length} then ${intended.length}` })
+      out.push({ name: 'the opens after it: that adhan is pending again', pass: gave.length > 0 && gave.every((p) => last.some((q) => q.id === p.id)), detail: `pending at hour 72: ${last.length}` })
+      out.push({ name: '…and rings at its time', pass: gave.length > 0 && gave.every((p) => D.some((d) => d.prayer === p.kind && d.sounded && Math.abs(d.at - p.at) < MIN)), detail: gave.map((p) => D.filter((d) => d.prayer === p.kind && Math.abs(d.at - p.at) < 12 * HOUR).map((d) => stamp(d.at)).join(', ')).join('; ') || 'none' })
+    }
     return out
   }
   if (r.id.startsWith('O')) {

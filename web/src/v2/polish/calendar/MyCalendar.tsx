@@ -1,8 +1,8 @@
 // «مناسباتي» and «صيامي» in the premium calendar (B16, relay/w1/topics/calendar-premium.md add-on 19:10 §3–6):
 //   - the day sheet's part: the end of the suhoor (Fajr) and the iftar (Maghrib) of that day in the person's place, from
 //     the prayer engine and their own method (daily/prayer.ts dayTimes, as the Ramadan card); «نويتُ صيامه» on a day
-//     ahead that the calendar does not mark «لا يُصام» (its evening reminder and its suhoor alarm, suhoor.ts days), or
-//     «صمتُ هذا اليوم» on today and the days past; «قضيتُ فيه يومًا من رمضان» while some are owed; the person's occasions
+//     ahead that the calendar does not mark «لا يُصام», and at the end of Sha'ban under the card's own word of who fasts it
+//     (its evening reminder and its suhoor alarm, suhoor.ts days), or «صمتُ هذا اليوم» on today and the days past; «قضيتُ فيه يومًا من رمضان» while some are owed; the person's occasions
 //     of the day and «مناسبة في هذا اليوم»;
 //   - the occasion sheet (new or edited: the name, the day with its Hijri and Gregorian dates, once, every month or every
 //     year on either calendar, the reminder and its time, delete) and the list of the person's occasions;
@@ -16,7 +16,8 @@ import { savedPlace } from '../../../daily/location'
 import { dayTimes } from '../../../daily/prayer'
 import { dayKey, nextOccurrence, toggleDay, ymdOfDate, type EventBasis, type EventRemind, type EventRepeat, type MyEvent, type MyEvents, type MyFasts } from '../../../native/my-calendar'
 import { MY_CALENDAR_TEXT } from '../../../native/my-calendar-strings'
-import type { DayWord } from '../../../occasions/eid-rule'
+import type { DayWord, Eids } from '../../../occasions/eid-rule'
+import { statusOf } from '../../daily/fasting-line'
 import type { FastDay } from '../../daily/fasting-model'
 import { gregorianText, hijriWritten, num, timeOf } from '../../daily/format'
 import { IcChevron, IcPlus } from '../../daily/icons'
@@ -37,11 +38,18 @@ export function suhoorIftar(date: Date, lang: Lang, ramadan: boolean): { suhoor:
   return { suhoor: timeOf(t.fajr, lang, place.timeZone), iftar: timeOf(t.maghrib, lang, place.timeZone) }
 }
 
-/** Whether «نويتُ صيامه» is offered: a day from tomorrow on (today's suhoor has passed by the time it is read), never a
- *  day the calendar marks «لا يُصام», never in Ramadan (its fast is the obligation), and never one that may be an Eid or of
- *  Tashreeq while nobody has said (`word`: the day's by occasions/eid-rule.ts). */
+/** A day of Ramadan by the person's calendar, or by the Kingdom's where its announcements are theirs (as the suhoor's alarm has it,
+ *  native/suhoor.ts ramadanFast). */
+export const ramadanOn = (date: Date, offset: number, eids: Eids) => [offset, eids.kingdom ?? offset].some((o) => hijriParts(date, o)?.month === 9)
+/** The day's card says above the switch who fasts it (DaySheet.tsx): the day or two before Ramadan, «لا يُصام إلا لعادة أو قضاء أو
+ *  نذر»; the thirtieth of Sha'ban with no word yet of the month, that the announcement decides. */
+const saysWho = (fast: FastDay | null) => !!fast && (statusOf(fast) === 'notHabit' || (!fast.kind && fast.sighting && fast.reasons.includes('doubt')))
+/** Whether «نويتُ صيامه» is offered: a day from tomorrow on (today's suhoor has passed by the time it is read), never in
+ *  Ramadan (its fast is the obligation), never one that may be an Eid or of Tashreeq while nobody has said (`word`: the day's by
+ *  occasions/eid-rule.ts), and never a day the calendar marks «لا يُصام», but for the end of Sha'ban, fasted for a habit, a fast made up or
+ *  a vow (HadeethEnc 4508; the coordinator, 25 December), where the card says so (`saysWho`). */
 export const canIntend = (date: Date, today: Date, fast: FastDay | null, inRamadan: boolean, word?: DayWord | null) =>
-  civilOf(date).getTime() > civilOf(today).getTime() && fast?.kind !== 'not' && !inRamadan && !word?.noFast && !word?.unsure
+  civilOf(date).getTime() > civilOf(today).getTime() && !inRamadan && (saysWho(fast) || (fast?.kind !== 'not' && !word?.noFast && !word?.unsure))
 /** «صمتُ هذا اليوم» on today and the days past, never a day «لا يُصام». */
 export const canMarkFasted = (date: Date, today: Date, fast: FastDay | null) => civilOf(date).getTime() <= civilOf(today).getTime() && fast?.kind !== 'not'
 
