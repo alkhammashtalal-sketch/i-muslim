@@ -20,9 +20,10 @@ import data from '../../../../data/occasions.json'
 import { EVENTS } from '../daily/calendar-model'
 import { hijriParts } from '../../daily/hijri'
 import { savedPlace } from '../../daily/location'
-import { dayTimes, ymdIn } from '../../daily/prayer'
+import { dayTimes, type Ymd } from '../../daily/prayer'
 import { loadPrayerPrefs, prayerOptions } from '../daily/store'
 import { civilOf, dayWordOf, mayBeFirst, NO_EIDS, thirtieth, type Eids } from '../../occasions/eid-rule'
+import { monthNumber } from '../../../../shared/hijri-months'
 import { plural } from '../daily/format'
 import { hijriDisc } from './hijri-disc'
 import type { OccasionStrings } from './strings'
@@ -40,7 +41,7 @@ export const OCCASIONS: Occasion[] = (data.occasions as Row[]).map((o) => {
   return { key: o.key as OccasionKey, month: o.month === 'each' ? 'each' : Number(o.month), day: o.day, to: o.to ?? o.day, notIn: o.not_in ?? [], hadithId }
 })
 
-type HDay = { day: number; month: number }
+type HDay = { day: number; month: number; year?: number }
 
 /** The occasions whose day the moon's sighting decides (the Sharia review, add-on 0072-add155 §3.4: «صوموا لرؤيته
  *  وأفطروا لرؤيته», HadeethEnc 65492, agreed upon): Ramadan, the two Eids and Arafah (the ninth of Dhul-Hijjah). Their
@@ -50,11 +51,11 @@ export const SIGHTED: ReadonlySet<OccasionKey> = new Set<OccasionKey>(['ramadan'
 /** Whether an occasion's count goes by the calendar alone while the announcement decides its day, near enough for a day to matter: Ramadan
  *  and Arafah the day before and on the day; an Eid not announced to the person, whose count stops two days before it, on its last two.
  *  The line that says so then stands under it (daily/court-line.ts). An Eid announced is the announcement itself, and so is a Ramadan named. */
-export function byCalendar(occ: { occasion: { key: OccasionKey }; days: number } | null, eids: Eids = NO_EIDS): boolean {
+export function byCalendar(occ: { occasion: { key: OccasionKey }; days: number; year?: number } | null, eids: Eids = NO_EIDS): boolean {
   if (!occ || !SIGHTED.has(occ.occasion.key)) return false
-  // Ramadan named by the server (it is, on the evening of its announcement), to who its announcements are for: a month's number is its
-  // year's twelve and its own, from 0
-  if (occ.occasion.key === 'ramadan' && eids.kingdom !== undefined && eids.named?.some((n) => n % 12 === 8)) return false
+  // Ramadan named by the server (it is, on the evening of its announcement), to who its announcements are for: this one, by its year, for
+  // the file keeps the months it named in the years before
+  if (occ.occasion.key === 'ramadan' && eids.kingdom !== undefined && occ.year !== undefined && eids.named?.includes(monthNumber(occ.year, 9))) return false
   if (occ.occasion.key === 'eid_fitr') return !eids.fitr && occ.days <= 3
   if (occ.occasion.key === 'eid_adha') return !eids.adha && occ.days <= 3
   return occ.days <= 1
@@ -79,26 +80,28 @@ export const holdsOn = (o: Occasion, h: HDay) => h.day >= o.day && h.day <= o.to
 /** The occasion of today (`days` 0), else the next one to begin, `days` local days from `today`; null when the Hijri
  *  date cannot be computed (no Umm al-Qura in this engine) or nothing begins within `horizon` days. `eids`: what is known
  *  of the two Eids (none given: none announced). `fitrWaits`: today or tomorrow may be the Fitr, so until it is announced it is
- *  not named on a later day. */
-export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, horizon = 400, eids: Eids = NO_EIDS, fitrWaits = false): { occasion: Occasion; days: number } | null {
+ *  not named on a later day. `year`: the Hijri year of the day it falls on. */
+export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, horizon = 400, eids: Eids = NO_EIDS, fitrWaits = false): { occasion: Occasion; days: number; year?: number } | null {
   const read = civilOf(today)
   for (let i = 0; i <= horizon; i++) {
     // Local noon, stepped by the calendar date (safe across a daylight-saving change).
     const date = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12)
-    const w = dayWordOf(civilOf(date), hijriOf(date), eids, read)
+    const h = hijriOf(date)
+    const w = dayWordOf(civilOf(date), h, eids, read)
     if (!w) return null
     const eid = fitrWaits && w.eid === 'eid_fitr' && !w.announced ? null : w.eid
     const o = OCCASIONS.find((x) => (x.key === 'eid_fitr' || x.key === 'eid_adha' ? eid === x.key : i === 0 ? holdsOn(x, w.h) : beginsOn(x, w.h)))
-    if (o) return { occasion: o, days: i }
+    if (o) return { occasion: o, days: i, year: h?.year }
   }
   return null
 }
 
-/** Whether the Fajr of the day has come at the saved place: from it the calendar names a day nobody has spoken of, as the look does
- *  (occasions/engine.ts doubtfulEve). With no place there is no Fajr, and the civil day begins the day there too. */
-function dawned(now: Date): boolean {
+/** Whether a day's Fajr has come at the saved place: from it the calendar names a day nobody has spoken of, as the look does
+ *  (occasions/engine.ts doubtfulEve). The day by its own date, the phone's: at the place the date may still be the day before's, whose Fajr
+ *  has long passed. With no place there is no Fajr, and the civil day begins the day there too. */
+function dawned(now: Date, day: Ymd): boolean {
   const p = savedPlace()
-  return !p || !(now.getTime() < dayTimes(p, ymdIn(now, p.timeZone), prayerOptions(loadPrayerPrefs(p))).fajr.getTime())
+  return !p || !(now.getTime() < dayTimes(p, day, prayerOptions(loadPrayerPrefs(p))).fajr.getTime())
 }
 
 /** The date card's Hijri date and its occasion line, from one offset (add-on 0071-add15 §3: the disc applies the same
@@ -113,7 +116,7 @@ export function cardHijri(lang: string, now: Date, offset: number, eids: Eids = 
   const [today, tomorrow] = [0, 1].map((k) => civilOf(new Date(now.getFullYear(), now.getMonth(), now.getDate() + k, 12)))
   // today or tomorrow a thirtieth nobody has spoken of: it may be the Fitr
   const fitrWaits = [today, tomorrow].some((d) => thirtieth(d, offset, eids) === 'doubt')
-  const ramadanWaits = mayBeFirst(tomorrow, offset, eids) || (mayBeFirst(today, offset, eids) && !dawned(now))
+  const ramadanWaits = mayBeFirst(tomorrow, offset, eids) || (mayBeFirst(today, offset, eids) && !dawned(now, today))
   return { disc: hijriDisc(lang, now, undefined, offset), occasion: ramadanWaits ? null : nextOccasion(now, of, undefined, eids, fitrWaits), unsaid: fitrWaits || ramadanWaits || !!dayWordOf(today, of(noon), eids)?.hidden }
 }
 

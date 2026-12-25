@@ -269,6 +269,16 @@ describe('under an Eid’s or a season’s hadith', () => {
     await p.answer(hadith('fa'), row({ lang: 'fa', title: 'عنوان', text: 'واژه‌های فارسی' }))
     expect(p.draw('en')).toContain('English words')
     p.end()
+    // nor does the explanation of the language left stand there while the new one's is on its way
+    const q = await page()
+    for (const l of ['de', 'fa']) {
+      q.draw(l)
+      await q.answer(hadith(l), row())
+      expect(q.draw(l), l).not.toContain('hd-m2-text')
+      await q.answer(`/sharh/${l}/65519.json`, sharh(l))
+      expect(q.draw(l), l).toContain(`<div class="hd-m2-text" lang="${l}"`)
+    }
+    q.end()
   }, LONG)
   it('the Encyclopedia’s own words and title in their own direction', async () => {
     const p = await page()

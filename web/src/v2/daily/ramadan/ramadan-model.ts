@@ -117,10 +117,11 @@ export function ramadanShownState(now: Date, timeZone: string, offset: number, s
 }
 
 /** The night, Maghrib to Fajr, of a day that may be Ramadan's first with nobody having said (eid-rule.ts mayBeFirst). Without a
- *  place there is no Maghrib, so no night of it: the civil day, as before. */
+ *  place there is no Maghrib to wait from: the whole of Sha'ban's twenty-ninth waits, as the line under the date does (home/occasions.ts
+ *  cardHijri), or its evening would say «يومان» of a month that may begin with it; and from midnight the civil day, as the look goes there. */
 function eveOfDoubt(now: Date, today: Ymd, offset: number, times: DayTimes | null, eids: Eids): boolean {
   const t = times?.(today)
-  if (!t || !Number.isFinite(t.fajr) || !Number.isFinite(t.maghrib)) return false
+  if (!t || !Number.isFinite(t.fajr) || !Number.isFinite(t.maghrib)) return mayBeFirst(addDays(today, 1), offset, eids)
   if (now.getTime() < t.fajr) return mayBeFirst(today, offset, eids)
   return now.getTime() >= t.maghrib && mayBeFirst(addDays(today, 1), offset, eids)
 }

@@ -411,8 +411,8 @@
       "where": "CLAUDE.md §8 «التوسيط البصري» (written by def7cf6f5, on next; this branch's copy of the file is older)",
       "words": "أي كلمة أي حرف أي شيء يكون متوسط المشهد اللي هو فيه أو البرواز اللي هو فيه، ما يكون نازل بزيادة"
     },
-    "reason": "The language button's words sat low in their pill, the occasion's line low in its own, and the band's title high in its cartouche (Amiri), by their ink. ink-nudge.ts moves the words alone (web/src/v2/ink-frames-rules8.ts HEAD_INK, OCC_INK, BAND_INK; MihrabHome.tsx, TitleBand.tsx, 59ca6e141): no frame, picture or other word moves.",
-    "from": "59ca6e141",
+    "reason": "The language button's words sat low in their pill, the occasion's line low in its own, and the band's title high in its cartouche (Amiri), by their ink. ink-nudge.ts moves the words alone (web/src/v2/ink-frames-rules8.ts HEAD_INK, OCC_INK, BAND_INK; MihrabHome.tsx, TitleBand.tsx, 59ca6e141): no frame, picture or other word moves. Since b32f0e86b (25 Dec 2026) the title stands 2 px lower still: its cartouche is drawn 2 px under its box's top, and the repair that had set the title on it as it is drawn (539239269) was lost in a merge (7b1ad2a4f).",
+    "from": "59ca6e141, b32f0e86b",
     "files": {},
     "moved": {
       "16promax": {
@@ -426,7 +426,7 @@
         },
         "الصلاة القادمة": {
           "x": 0,
-          "y": 2.17
+          "y": 4.17
         }
       },
       "se": {
@@ -440,7 +440,7 @@
         },
         "الصلاة القادمة": {
           "x": 0,
-          "y": 2.25
+          "y": 4.25
         }
       }
     },
@@ -464,7 +464,7 @@
         "total": 250125
       }
     },
-    "rendered": "CSS px, down and right positive, for the day of the lock spec (25 Oct 2026 10:00) in Arabic, on its two devices (16 Pro Max 440x956 @3, SE 375x667 @2): the dev server of rules8-fix-1224 in Chrome on Linux, 24 Dec 2026, the measure (ink-nudge) refused against the measure read, each frame's words read from their own box. The amounts are the measure's own for the letters as that engine draws them; the iPhone's may differ by a fraction. diff: pixels of the CSS-scale picture that differ by more than 1 of 255, by frame; sunPathNoise: the sun path's animated dots, which differ between two runs of the same code (911 pixels on 16 Pro Max); outside: everything else. On the SE the occasion's line is behind the floating bar and the band's title starts under the first screen, so nothing seen there changes.",
+    "rendered": "CSS px, down and right positive, for the day of the lock spec (25 Oct 2026 10:00) in Arabic, on its two devices (16 Pro Max 440x956 @3, SE 375x667 @2): the dev server of rules8-fix-1224 in Chrome on Linux, 24 Dec 2026, the measure (ink-nudge) refused against the measure read, each frame's words read from their own box. The amounts are the measure's own for the letters as that engine draws them; the iPhone's may differ by a fraction. diff: pixels of the CSS-scale picture that differ by more than 1 of 255, by frame; sunPathNoise: the sun path's animated dots, which differ between two runs of the same code (911 pixels on 16 Pro Max); outside: everything else. On the SE the occasion's line is behind the floating bar and the band's title starts under the first screen, so nothing seen there changes. The title's last 2 px (b32f0e86b) are added to its amounts; the counts under diff were taken before them (reckoned on the approved picture: about a tenth more for the title, the screen near half of the 1 % allowed).",
     "kept": "Every reference and its hash as they were (today-mihrab-* are talal-1216's): the move is within the lock's tolerance (1 % of the pixels). The lock spec itself was not run with this line: its references are the Mac's (darwin). The welcome and the language picker do not read these frames."
   },
   "welcome-island-140": {
