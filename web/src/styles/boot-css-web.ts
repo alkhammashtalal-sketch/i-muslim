@@ -65,3 +65,5 @@ import './larger-text.css'
 import '../v2/home/wcard/wcard.css'
 import '../v2/pending/pending.css'
 import '../v2/home/yourday/share-ajr.css'
+// A daily page's foot to the phone's own edge (v2/daily/Screen.tsx, item top-melt-1225): last, over today.css.
+import '../v2/daily/page-edges.css'
