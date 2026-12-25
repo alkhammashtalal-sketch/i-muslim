@@ -71,6 +71,7 @@ public class WidgetRenderTest {
             // The widget list's pictures, at their own proportions (res/drawable*-nodpi/widget_preview_*.webp).
             save(p, "next", d, t, 170, 170, 0, "preview-next-" + lang);
             save(p, "tasbih", d, t, 170, 170, 0, "preview-tasbih-" + lang);
+            save(p, "date", d, t, 170, 170, 0, "preview-date-" + lang);
             save(p, "times", d, t, 364, 382, 0, "preview-times-" + lang);
             save(p, "mawaqif", d, t, 364, 382, 0, "preview-mawaqif-" + lang);
             save(p, "nameSmall", d, t, 170, 216, 0, "preview-name_small-" + lang);
