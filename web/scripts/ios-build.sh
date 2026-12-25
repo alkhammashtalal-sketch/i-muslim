@@ -63,6 +63,8 @@ case "$MODE" in
     echo "ios-build: $OUT/DerivedData-device/Build/Products/Release-iphoneos/App.app (unsigned)" ;;
   archive | archive-signed | upload)
     ARCHIVE="$OUT/App.xcarchive"
+    # The pictures of «التصاميم الجاهزة» are this code's (a warning on the work branches at GitHub, never here).
+    node "$WEB/scripts/looks-pictures-hash.mjs" --check || exit 1
     if [ "$MODE" != upload ]; then
       # The app carries web/ios/App/App/public, which only `cap sync` refreshes: never archive an older copy (reply 0042:
       # build 1's copy still had the old About page). It must be the native build (its CSP meta) and equal web/dist.
