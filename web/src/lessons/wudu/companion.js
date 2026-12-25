@@ -209,6 +209,9 @@ export const F = {
   chest: { curl: [[12, 16, 10], [13, 18, 10], [14, 18, 10], [14, 18, 10]], spread: [2, 0, -2, -4], thumb: [26, 18, 4, 10, 8] },
   // wudu: a hand cupped for water (mouth and nose)
   cup: { curl: [[22, 26, 14], [22, 28, 14], [24, 28, 14], [26, 30, 16]], spread: [1, 0, -1, -2], thumb: [30, 30, 10, 16, 10] },
+  // wudu, the head: the hand laid over the hair, bent as the head is round (laidOnHair below: how far). bend: each finger
+  // joint's share of its bending; thumb: beside the index, and the most it leans and curls
+  head: { bend: [1, 0.9, 0.6], spread: [1, 0, -1, -3], thumb: [16, 24, 10, 14, 10] },
   // wudu, the ears (Ibn Baz 8680 «يدخل أصبعيه في الصماخين ويمسح بإبهاميه ظاهر أذنيه»): the index bent toward the ear,
   // the other fingers closed; the thumb's pad on the head right behind the ear's mark, where the back of the ear is
   // (add-on 0072-add7 §1; measured: tools in relay/w1/0072-wudu/README.md)
@@ -310,7 +313,87 @@ export const CYCLE = {
   ears: { period: 1900, still: 0, swing: true }, // the thumbs pass along the backs of the ears
   heel: { period: 3400, still: 1 }, // the right hand from the toes to the ankle and the heel
 }
-const REST = { k: (kind) => CYCLE[kind]?.still ?? 0, R: null }
+// the figure's short hair, as the hands pass over it: half its size across, up, forward and back from the head's centre, in
+// the head's own frame, and how much narrower the head is down to its nape; «حبر» gives its own (../ink-figure.js)
+export const HAIR = { x: 0.1005, y: 0.1135, front: 0.1075, back: 0.1115, nape: 0 }
+// where the short hair ends (metres from the head's centre, more than 0 where there is hair): across the forehead's top, down
+// before the ears, and round behind them to the nape; the line of the ink figure's hair (../ink-figure.js)
+export const hairLine = (x, y, z) => Math.max(y - 0.066 + Math.abs(x) * 0.22 - Math.max(-z, 0) * 0.6, Math.min(y + 0.014 + Math.min(0.07, Math.max(0, -z - 0.012)) * 0.72, 0.021 - z - Math.min(0.05, Math.max(0, 0.03 - y)) * 0.35))
+// the wiping of the head (3444 «فأقبل بهما وأدبر»), over the hair itself: the palms' place on it, by the turn over the head
+// from its top (radians, forward more than 0): from the front, the heels of the hands on the hair's line above the forehead,
+// to the nape, the fingertips on the hair's end there; x, how far each palm is from the middle, so that neither hand is on the other
+export const WIPE = { front: 0.7, nape: -1.1, x: 0.052 }
+const REST = { k: (kind) => CYCLE[kind]?.still ?? 0, R: null, hair: HAIR }
+// on the way to the wiping and from it, how far the hands' way bows out before the face (metres, at its middle)
+const BOW = 0.07
+/** How far a point is over the hair (the head's own frame; close to it). */
+export function overHair(h, p) {
+  const low = 1 - h.nape * Math.min(1, Math.max(0, -p.y / h.y)), X = h.x * low, Z = (p.z > 0 ? h.front : h.back) * low
+  const a = p.x / X, b = p.y / h.y, c = p.z / Z, f = Math.hypot(a, b, c)
+  return ((f - 1) * f) / Math.hypot(a / X, b / h.y, c / Z)
+}
+/** A hand laid on the hair: each finger, and the thumb, bends as a hand closes, its joints together, until it lies on it.
+ *  W, d, n and sTh as buildHand has them, here in the head's own frame. */
+function laidOnHair(h, W, d, n, sTh) {
+  const { spread, thumb, bend } = F.head
+  // the most a digit can bend, of `most`, with every bone of it over the hair
+  const close = (most, start, turn, len, r) => {
+    let lo = 0, hi = 1
+    for (let m = 0; m < 12; m++) {
+      const a = (lo + hi) / 2, P = start.clone(), t = turn(a, -1)
+      let least = 1
+      len.forEach((l, k) => {
+        t.applyAxisAngle(turn.axis, turn(a, k) * D)
+        for (let i = 0; i < 2; i++) least = Math.min(least, overHair(h, P.addScaledVector(t, l / 2)) - r[k])
+      })
+      if (least > 0.0008) lo = a
+      else hi = a
+    }
+    return lo * most
+  }
+  const curl = HAND.fingers.map((g, i) => {
+    const sp = spread[i] * D, dir = d.clone().multiplyScalar(Math.cos(sp)).addScaledVector(sTh, Math.sin(sp)).normalize()
+    const turn = (a, k) => (k < 0 ? dir.clone() : a * 45 * bend[k])
+    turn.axis = dir.clone().cross(n).normalize()
+    const a = close(45, W.clone().addScaledVector(d, g.base).addScaledVector(sTh, g.off).addScaledVector(n, -0.003), turn, g.len, g.r)
+    return bend.map((b) => b * a)
+  })
+  const [ab, lean, ...joints] = thumb, side = d.clone().multiplyScalar(Math.cos(ab * D)).addScaledVector(sTh, Math.sin(ab * D)).normalize()
+  const turn = (a, k) => {
+    if (k >= 0) return a * joints[k]
+    const t = side.clone().addScaledVector(n, Math.tan((a * lean - 12 * (1 - a)) * D)).normalize()
+    turn.axis = t.clone().cross(sTh.clone().negate().add(n).normalize()).normalize()
+    return t
+  }
+  const a = close(1, W.clone().addScaledVector(d, 0.022).addScaledVector(sTh, 0.021).addScaledVector(n, 0.004), turn, HAND.thumb.len, HAND.thumb.r)
+  return { curl, spread, thumb: [ab, a * lean - 12 * (1 - a), ...joints.map((c) => a * c)] }
+}
+/** The hand turned evenly from one placement's direction and palm (A) to another's (B), into d and n. */
+function turnHand(A, B, e, d, n) {
+  const at = (T) => {
+    const y = T.d.clone().normalize(), z = T.n.clone().addScaledVector(y, -T.n.dot(y)).normalize()
+    return new THREE.Quaternion().setFromRotationMatrix(new THREE.Matrix4().makeBasis(y.clone().cross(z), y, z))
+  }
+  const q = at(A).slerp(at(B), e)
+  d.set(0, 1, 0).applyQuaternion(q)
+  n.set(0, 0, 1).applyQuaternion(q)
+}
+/** Where a hand as it is built (its points: buildHand below) passes within the head, how to move it out: before the face and to
+ *  the hand's own side `s`, never across, so its way round is one way; null where no part of it is deeper in it than `deep`. */
+function outOfHead(h, j, hand, s, deep) {
+  const inv = j.headQ.clone().invert()
+  let least = -deep - 0.0003, at = null
+  const look = (P, r) => {
+    const q = P.clone().sub(j.head).applyQuaternion(inv), over = overHair(h, q) - r
+    if (over < least) (least = over), (at = q)
+  }
+  look(hand.palmC, 0.013)
+  hand.fingers.forEach((pts, i) => pts.forEach((P, k) => (look(P, HAND.fingers[i].r[Math.min(k, 2)]), k && look(P.clone().lerp(pts[k - 1], 0.5), HAND.fingers[i].r[k - 1]))))
+  hand.thumb.forEach((P, k) => look(P, HAND.thumb.r[Math.min(k, 2)]))
+  if (!at) return null
+  const out = V(at.x / h.x ** 2, at.y / h.y ** 2, at.z / (at.z > 0 ? h.front : h.back) ** 2).normalize()
+  return V(s * Math.max(0, s * out.x), Math.max(0, out.y), Math.max(0, out.z) + 0.2).normalize().multiplyScalar(-deep - least).applyQuaternion(j.headQ)
+}
 // how far over the elbow the washing hand reaches, as a fraction of the forearm from the wrist (1 is the elbow joint)
 export const ELBOW_OVER = 1.2
 function wuduTargets(kind, j, s, medial, ctx) {
@@ -338,11 +421,15 @@ function wuduTargets(kind, j, s, medial, ctx) {
       const P = R.W.clone().lerp(R.E, along).addScaledVector(upv, 0.036 + 0.017).addScaledVector(across, -0.012)
       return at(P, across.clone().addScaledVector(upv, -0.35), upv.clone().negate(), V(1, -0.6, -0.3), F.grip)
     }
-    case 'head': { // both hands on the head, from its front to the nape and back to where they began (3444 «فأقبل بهما وأدبر»)
-      const th = lerp(0.62, -0.95, k) // the hands' angle over the head, from the hairline (+) to the nape (-)
-      const R = L.headR * 1.04 + 0.018
-      const P = H.clone().add(V(s * 0.045, R * Math.cos(th), R * Math.sin(th)))
-      return at(P, V(-s * 0.3, Math.sin(th), -Math.cos(th)), V(0, -Math.cos(th), -Math.sin(th)), V(s, 0.3, 0.2), F.flat)
+    case 'head': { // both hands on the hair, from the head's front to the nape and back to where they began (3444 «فأقبل بهما وأدبر»)
+      const h = ctx.hair, t = lerp(WIPE.front, WIPE.nape, k), q = Math.sqrt(1 - (WIPE.x / h.x) ** 2), fb = t > 0 ? h.front : h.back
+      const on = V(s * WIPE.x, h.y * q * Math.cos(t), fb * q * Math.sin(t)) // the hair under the palm
+      const out = V(on.x / h.x ** 2, on.y / h.y ** 2, on.z / fb ** 2).normalize() // straight out of it
+      const d = V(0, h.y * Math.sin(t), -fb * Math.cos(t)).normalize() // along it toward the nape
+      const n = out.clone().negate(), P = on.addScaledVector(out, 0.0152)
+      const f = laidOnHair(h, P.clone().addScaledVector(d, -0.046), d, n, s === RIGHT ? d.clone().cross(n) : n.clone().cross(d))
+      for (const v of [P, d, n]) v.applyQuaternion(j.headQ)
+      return at(P.add(H), d, n, V(s, 0.3, 0.2), f)
     }
     case 'ears': // the index fingers in the ears, the thumbs passing along their backs (Ibn Baz 8680)
       return at(H.clone().add(V(s * EAR.x, EAR.y + k * 0.004, EAR.z)), V(0, 1, EAR.dz), V(-s, 0, 0), V(s, -1, -0.1), F.ear)
@@ -523,6 +610,43 @@ function floorTexture(rgb) {
   return t
 }
 
+/** Short hair on the head: over the skull (its half sizes below) out to HAIR, a little thinner toward its own line (hairLine)
+ *  and closed there on the skin. Rows from the crown's back to the line, along every direction round it. */
+function shortHair() {
+  const S = V(L.headR * 0.93, L.headR * 1.04, L.headR), ROWS = 18, COLS = 120
+  const up = V(0, Math.cos(38 * D), -Math.sin(38 * D)), e1 = V(1, 0, 0), e2 = up.clone().cross(e1)
+  const at = (a, c, size) => { // the point of an ellipsoid in the direction at a from the middle of the hair, c round it
+    const v = up.clone().multiplyScalar(Math.cos(a)).addScaledVector(e1, Math.sin(a) * Math.cos(c)).addScaledVector(e2, Math.sin(a) * Math.sin(c))
+    return v.multiplyScalar(1 / Math.hypot(v.x / size.x, v.y / size.y, v.z / size.z))
+  }
+  const pos = [], nor = [], idx = []
+  for (let k = 0; k <= COLS; k++) {
+    const c = (k / COLS) * Math.PI * 2 + Math.PI / 2
+    let lo = 0.6, hi = 2.6 // the hair's end in this direction
+    for (let a = lo; a < 2.6; a += 0.02) {
+      const v = at(a, c, S)
+      if (hairLine(v.x, v.y, v.z) < 0) { hi = a; break }
+      lo = a
+    }
+    for (let m = 0; m < 16; m++) { const a = (lo + hi) / 2, v = at(a, c, S); if (hairLine(v.x, v.y, v.z) > 0) lo = a; else hi = a }
+    for (let r = 0; r <= ROWS + 1; r++) {
+      const u = Math.min(1, r / ROWS), a = lo * u
+      const skin = at(a, c, S), back = skin.z > 0 ? HAIR.front : HAIR.back, full = at(a, c, { x: HAIR.x, y: HAIR.y, z: back })
+      const edge = u * u * u * u // thinner in its last part
+      const v = r > ROWS ? skin.multiplyScalar(0.99) : skin.lerp(full, 1 - 0.72 * edge)
+      pos.push(v.x, v.y, v.z)
+      const n = V(v.x / S.x ** 2, v.y / S.y ** 2, v.z / S.z ** 2).normalize()
+      nor.push(n.x, n.y, n.z)
+      if (k < COLS && r <= ROWS) { const i = k * (ROWS + 2) + r, o = i + ROWS + 2; idx.push(i, o, i + 1, i + 1, o, o + 1) }
+    }
+  }
+  const g = new THREE.BufferGeometry()
+  g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3))
+  g.setAttribute('normal', new THREE.Float32BufferAttribute(nor, 3))
+  g.setIndex(idx)
+  return g
+}
+
 function newRenderer(canvas, stencil = false) {
   const r = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true, ...(stencil ? { stencil } : {}) })
   r.setPixelRatio(Math.min(window.devicePixelRatio || 1, stencil ? 2.5 : 2)) // «حبر» a little finer: its line on the sharpest screens, within the frame's time
@@ -603,7 +727,7 @@ export function createCompanion(canvas, opts = {}) {
   const fig = new THREE.Group()
   scene.add(fig)
   const inkFig = P ? new THREE.Group() : null
-  const K = inkFig ? P.figure(inkFig) : null
+  const K = inkFig ? P.figure(inkFig, { bare: true }) : null
   const inkContact = K ? contactShadow(scene) : null
   if (K) {
     scene.add(inkFig)
@@ -664,7 +788,8 @@ export function createCompanion(canvas, opts = {}) {
   const neck = limb(0.046, 0.046, skinM)
   if (K) for (const t of [torso, robeUp, robeLow, robeLow2, feet.R.body, feet.L.body]) t.update = () => {}
 
-  // head: no facial features; hair at the back and a cap on top show which way the head is turned
+  // head: no facial features; the short hair shows which way it is turned. It is uncovered in this lesson from its first step
+  // to its last: the head itself is wiped («وامسحوا برءوسكم»), from its front to the nape, and wiping over a cap is not that
   const headG = new THREE.Group()
   fig.add(headG)
   const hm = (geo, m) => {
@@ -675,14 +800,7 @@ export function createCompanion(canvas, opts = {}) {
   }
   const skull = hm(sph(L.headR), skinM)
   skull.scale.set(0.93, 1.04, 1)
-  // the hair is the same rounded head shifted back a little: where the two meet is a soft hairline
-  const hair = hm(sph(L.headR), hairM)
-  hair.scale.set(0.95, 1.03, 0.97)
-  hair.position.set(0, 0.014, -0.024)
-  const cap = hm(new THREE.SphereGeometry(L.headR * 1.06, 32, 12, 0, Math.PI * 2, 0, Math.PI * 0.3), capM)
-  cap.scale.set(0.93, 1.04, 1)
-  cap.position.y = 0.004
-  cap.rotation.x = -0.12
+  const hair = hm(shortHair(), hairM)
   // the ears (add-on 0072-add156 §3, so the wiping of the ears reads): a plain smooth shape on each side of the head,
   // behind its opening (earPoint), the back edge a little away from the head; no feature of the face is drawn
   for (const s of [RIGHT, -RIGHT]) {
@@ -895,7 +1013,7 @@ export function createCompanion(canvas, opts = {}) {
     // so a placement of the left hand can follow it (the left hand washing the right forearm)
     const robe = robeInfo(j)
     const handPts = {}
-    const ctx = { k: cycleK(time), R: null }
+    const ctx = { k: cycleK(time), R: null, hair: K?.hair ?? HAIR }
     for (const arm of arms) {
       const A = handTargets(p.armsFrom, j, arm.side, robe, ctx), B = handTargets(p.armsTo, j, arm.side, robe, ctx)
       const w = A.w.clone().lerp(B.w, p.e)
@@ -903,10 +1021,27 @@ export function createCompanion(canvas, opts = {}) {
       const n = A.n.clone().normalize().lerp(B.n.clone().normalize(), p.e)
       const pole = A.pole.clone().lerp(B.pole, p.e).normalize()
       const S = arm.side === RIGHT ? j.shoulderR : j.shoulderL
-      const { E, W } = ik(S, w, L.upper, L.fore, pole)
+      const f = lerpF(A.f, B.f, p.e), wiping = p.e < 1 && (p.armsFrom === 'head' || p.armsTo === 'head')
+      if (wiping) {
+        turnHand(A, B, p.e, d, n)
+        w.addScaledVector(V(arm.side * 0.3, 0, 1), BOW * Math.sin(Math.PI * p.e) ** 2)
+      }
+      let { E, W } = ik(S, w, L.upper, L.fore, pole)
+      let hand = buildHand(arm.hand, arm.side, W, d, n, f)
+      if (wiping) {
+        // to the wiping of the head and from it, in the same time, the hand goes round the head and not through it; a finger's
+        // own way into the ear is let be
+        const ears = p.armsTo === 'ears' ? p.e : p.armsFrom === 'ears' ? 1 - p.e : 0
+        for (let m = 0; m < 10; m++) {
+          const out = outOfHead(ctx.hair, j, hand, arm.side, 0.011 * ears * ears)
+          if (!out) break
+          ;({ E, W } = ik(S, w.add(out), L.upper, L.fore, pole))
+          hand = buildHand(arm.hand, arm.side, W, d, n, f)
+        }
+      }
       placeArm(arm, S, E, W, p.roll)
       if (arm.side === RIGHT) ctx.R = { S, E, W }
-      handPts[arm.side === RIGHT ? 'R' : 'L'] = { S, E, W, pole, ...buildHand(arm.hand, arm.side, W, d, n, lerpF(A.f, B.f, p.e)) }
+      handPts[arm.side === RIGHT ? 'R' : 'L'] = { S, E, W, pole, ...hand }
     }
     // the shins under the robe (seen only below a lifted hem)
     place(shins[0], j.kneeR, j.ankleR.clone().addScaledVector(j.feet.R.shin, 0.1))
@@ -1309,7 +1444,7 @@ export function createCompanion(canvas, opts = {}) {
     const pts = (tube) => { const a = tube.pos, out = []; for (let i = 0; i < a.length; i += 3) out.push(V(a[i], a[i + 1], a[i + 2])); return out }
     const headPts = []
     headG.updateMatrixWorld(true)
-    for (const m of [skull, hair, cap]) {
+    for (const m of [skull, hair]) {
       const pa = m.geometry.attributes.position
       for (let i = 0; i < pa.count; i++) headPts.push(V().fromBufferAttribute(pa, i).applyMatrix4(m.matrixWorld))
     }
