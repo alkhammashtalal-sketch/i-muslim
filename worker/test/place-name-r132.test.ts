@@ -1,8 +1,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
-import type { Place } from '../../web/src/daily/location'
-import { placeNameIn } from '../../web/src/v2/daily/place'
+import { NAMES_EDITION, searchCities, type Place } from '../../web/src/daily/location'
+import { cityName, findName, loadCities, localCityName, oneEntry, placeNameIn } from '../../web/src/v2/daily/place'
 import type { Lang } from '../../shared/api'
 
 // 1.3.2 item 2.3 (decision 443; rescued by add-on 0072-add287 §1 from r132-ui 3fd3bfb64): a city picked in one language
@@ -51,10 +51,65 @@ describe('placeNameIn', () => {
   })
 })
 
+// The coordinator, 25 December 2026: «اسم المدينة: «القدس» وحدها… وإن صار الاسمان متطابقين فمدخل واحد في القائمة».
+describe('al-Quds', () => {
+  const real = globalThis.fetch
+  const served = async (u: string | URL | Request) => {
+    const p = String(u)
+    const f = p === '/geo/cities.json' ? path.join(GEO, 'cities.json') : p.startsWith('/geo/names/') ? path.join(GEO, 'names', path.basename(p)) : null
+    return f && fs.existsSync(f) ? new Response(fs.readFileSync(f)) : new Response('not found', { status: 404 })
+  }
+  beforeAll(() => void (globalThis.fetch = vi.fn(served) as typeof fetch))
+  afterAll(() => void (globalThis.fetch = real))
+  const quds: Place = { lat: 31.769, lng: 35.216, timeZone: 'Asia/Jerusalem', source: 'city', country: 'IL' }
+  const east: Place = { lat: 31.783, lng: 35.234, timeZone: 'Asia/Hebron', source: 'city', country: 'PS' }
+
+  it('one name in Arabic, picked or located, and one entry in the list; its three rows by their own names elsewhere', async () => {
+    const rows = await loadCities()
+    const find = (q: string, lang: Lang) => oneEntry(searchCities(rows, q, 30, (r) => localCityName(r, lang)), lang).map((r) => cityName(r, lang))
+    expect(find('القدس', 'ar')).toEqual(['القدس'])
+    expect(find('jerusalem', 'ar')).toEqual(['القدس'])
+    expect(find('east jeru', 'ar')).toEqual(['القدس'])
+    expect(find('jerusalem', 'en')).toEqual(['Jerusalem'])
+    expect(find('east jeru', 'en')).toEqual(['East Jerusalem'])
+    for (const p of [quds, east]) expect(await placeNameIn(p, 'ar')).toBe('القدس')
+    expect(await placeNameIn({ lat: 31.7781, lng: 35.2354, timeZone: 'Asia/Jerusalem', source: 'gps' }, 'ar')).toBe('القدس')
+    expect(JSON.stringify(rows)).not.toContain('أورسالم')
+  })
+  it('two cities of one name far from each other stay two entries', async () => {
+    const rows = await loadCities()
+    const all = searchCities(rows, 'tripoli', 30).filter((r) => r[0] === 'Tripoli')
+    expect(all.length).toBe(2)
+    expect(oneEntry(all, 'en').length).toBe(2)
+  })
+  it('who saved the city with an earlier name has it named again, once; the times’ place itself is not touched', async () => {
+    for (const [p, was] of [[quds, 'أورسالم'], [east, 'القدس الشرقية']] as const) {
+      expect(await findName({ ...p, name: was, nameLang: 'ar' }, 'ar')).toEqual({ name: 'القدس', read: true })
+      // the name kept with its edition is not asked for again
+      const before = vi.mocked(globalThis.fetch).mock.calls.length
+      expect(await findName({ ...p, name: 'كما حُفظ', nameLang: 'ar', nameEd: NAMES_EDITION.ar }, 'ar')).toEqual({ name: 'كما حُفظ', read: true })
+      expect(vi.mocked(globalThis.fetch).mock.calls.length).toBe(before)
+    }
+    // the other languages' names are as they were: nothing is asked of who reads in them
+    expect(await findName({ ...quds, name: 'Mon Jérusalem', nameLang: 'fr' }, 'fr' as Lang)).toEqual({ name: 'Mon Jérusalem', read: true })
+  })
+  it('a list that does not come (the web with no network): the old name is shown and not kept as this language’s', async () => {
+    vi.resetModules()
+    const again = await import('../../web/src/v2/daily/place')
+    globalThis.fetch = vi.fn(async () => Promise.reject(new TypeError('offline'))) as typeof fetch
+    expect(await again.findName({ ...quds, name: 'Jerusalem', nameLang: 'en' }, 'ar')).toEqual({ name: 'Jerusalem', read: false })
+    // the list alone came, not the language's names: the same
+    globalThis.fetch = vi.fn(async (u: string | URL | Request) => (String(u) === '/geo/cities.json' ? served(u) : Promise.reject(new TypeError('offline')))) as typeof fetch
+    expect(await again.findName({ ...quds, name: 'القدس', nameLang: 'ar', nameEd: 2 }, 'tr' as Lang)).toEqual({ name: 'Jerusalem', read: false })
+    const source = src('web/src/v2/daily/place.tsx')
+    expect(source).toMatch(/&& name && read && now && [^\n]* savePlace\(\{ \.\.\.now, name, nameLang: lang, nameEd: NAMES_EDITION\[lang\] \}\)/)
+  })
+})
+
 describe('the callers', () => {
   it('the picker saves the language with the name; the widget file, the sky scene and every place line use the lookup', () => {
     const place = src('web/src/v2/daily/place.tsx')
-    expect(place).toMatch(/name: cityName\(r, lang\), nameLang: lang, source: 'city'/)
+    expect(place).toMatch(/name: cityName\(r, lang\), nameLang: lang, nameEd: NAMES_EDITION\[lang\], source: 'city'/)
     expect(src('web/src/native/widget-data.ts')).toMatch(/placeNameIn\(place, lang\)/)
     expect(src('web/src/v2/home/sky/SkyTop.tsx')).toMatch(/usePlaceName\(place\)/)
     expect(src('web/src/v2/home/sky/SkyTop.tsx')).not.toMatch(/place\?\.name \?\?/)
