@@ -94,6 +94,31 @@ describe('the server’s offset and the alarm stopped', () => {
     expect(r.keep).toEqual([])
   })
 
+  it.skipIf(!swiftc)('before iOS 26: the suhoor’s notification of a day announced as an Eid goes, with the app closed; the thirtieth completed, and with no announcement, it stays', () => {
+    expect(run('eidItem')).toEqual({
+      announced: 0,
+      completed: 1,
+      none: 1,
+      honolulu: 1,
+      honoluluEid: 0,
+      // the second of Shawwal: the person's own fast stays, a day the calendar still counts in Ramadan goes
+      ownFast: 1,
+      stillRamadan: 0,
+      // 15 May, the four days of the Adha and Tashreeq, 20 May
+      adha: [1, 0, 0, 0, 0, 1],
+      other: 1,
+      plan: ['29', '30'],
+      planFull: ['30'],
+      planNone: [],
+    })
+  })
+  it('the background’s step asks it for every notification it holds', () => {
+    const now = code(`${APP}/AlertPlan.swift`).split('static func moonNow(')[1].split('static func moon(')[0]
+    expect(now).toContain('let eids = SuhoorPlanCore.currentEids()')
+    expect(now).toContain('moon.items = moon.items.map { SuhoorPlanCore.moonItem($0, eids, zone: saved?.zone) }')
+    expect(now.indexOf('moonItem(')).toBeLessThan(now.indexOf('moonPlan(moon'))
+  })
+
   it.skipIf(!swiftc)('occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago keeps a goal alarm away', () => {
     expect(run('justRang')).toEqual({ before: 0, at: 1, after30: 1, after120: 0, off: 0 })
   })

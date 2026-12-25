@@ -304,8 +304,10 @@ enum AlertPlanner {
     /// page's plan, and after each background read of the offset. Call through AlertSerial only.
     @MainActor
     static func moonNow(now: Date = Date()) async {
-        guard let moon = SuhoorPlanCore.loadMoon() else { return }
+        guard var moon = SuhoorPlanCore.loadMoon() else { return }
         let saved = SuhoorPlanCore.load()
+        let eids = SuhoorPlanCore.currentEids()
+        moon.items = moon.items.map { SuhoorPlanCore.moonItem($0, eids, zone: saved?.zone) }
         let global = SuhoorPlanCore.currentGlobal(saved)
         let pending = await center.pendingNotificationRequests().map(item)
         let ch = SuhoorPlanCore.moonPlan(moon, pending: pending.map { SuhoorPlanCore.MoonPending(id: $0.id, at: $0.at, kind: $0.kind) }, global: global,
