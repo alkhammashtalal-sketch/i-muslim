@@ -65,6 +65,8 @@ export function UpdateScreen({ shown, lang, light: shotLight, onLater, onUpdate 
   return (
     <div
       className={`up-page${night ? ' is-night' : ''}${shown.kind === 'mandatory' ? ' is-must' : ''}`}
+      // Android's back button is «لاحقًا» here (native/android/back.ts); an update that must be taken has none: the app goes to the background
+      data-back={shown.kind === 'normal' ? '.up-later' : undefined}
       role="dialog"
       aria-modal="true"
       aria-labelledby="up-title"
