@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DATA, namesRoute, shown, type Day } from './names-stub'
+import { digitsIn } from '../src/i18n/digits'
 import { letters } from '../src/quran/mushaf/letters'
 import { HAVE_ROWS, hadithPair, passageOut, toolHadithOut, workerRoutes } from './helpers/worker-data'
 
@@ -237,17 +238,19 @@ test('the readings in the other eight languages: the line in that language, the 
   }
 })
 
+// In the Arabic interface the numbers of the readings are written in Arabic digits, as every number of a source (NameEntry.tsx Cited);
+// outside Arabic the readings keep their own.
 test('ar: an ayah the readings cite by number is a link to its page in the reader (الحفيظ: هود 57)', async ({ page }) => {
   const { card, body } = await open(page, 'ar', 2)
   expect(body.entry.name).toBe('الحفيظ')
   const made = card.getByTestId('name-day-readings')
   const link = made.locator('a.nd-cite[data-cite="quran:11:57"]')
-  await expect(link).toHaveText('هود 57')
+  await expect(link).toHaveText('هود ٥٧')
   await expect(link).toHaveAttribute('href', '/quran/11/57')
-  await expect(made.locator('a.nd-cite[data-cite="quran:12:64"]')).toHaveText('يوسف 64')
+  await expect(made.locator('a.nd-cite[data-cite="quran:12:64"]')).toHaveText('يوسف ٦٤')
   // The reading's own words around it, letter for letter (rewritten from al-Saʿdi's quoted words, add-on 0072-add157 §1.2–1.3).
-  await expect(made).toContainText('إثبات الاسم من هود 57. وقال السعدي في قول يعقوب عليه السلام في يوسف 64')
-  await expect(made).toContainText(shown(DATA.entries.find((e) => e.n === 2)!.readings.meaning))
+  await expect(made).toContainText('إثبات الاسم من هود ٥٧. وقال السعدي في قول يعقوب عليه السلام في يوسف ٦٤')
+  await expect(made).toContainText(digitsIn(shown(DATA.entries.find((e) => e.n === 2)!.readings.meaning), 'ar'))
   await shoot(page, card, 'app-ar-390-links.png')
   await link.click()
   await expect(page).toHaveURL(/\/quran\/11\/57(\?|$)/)
@@ -278,7 +281,7 @@ test('ar: a hadith the readings cite by number, matched to HadeethEnc, is a link
   const { card, body } = await open(page, 'ar', 18)
   expect(body.entry.name).toBe('الباطن')
   const link = card.getByTestId('name-day-readings').locator('a.nd-cite[data-cite="hadith:6335"]')
-  await expect(link).toHaveText('مسلم 2713')
+  await expect(link).toHaveText('مسلم ٢٧١٣')
   await expect(link).toHaveAttribute('href', '/hadith/6335')
   await link.click()
   await expect(page).toHaveURL(/\/hadith\/6335(\?|$)/)
@@ -295,7 +298,9 @@ test('ar: what did not match is not in the readings, and no number is left outsi
     await expect(made).toBeVisible()
     const text = (await made.locator('[data-testid="name-day-readings-ar"]').textContent()) ?? ''
     const linked = (await made.locator('a.nd-cite').allTextContents()).join(' ')
-    expect(text.replace(/[^\d]/g, '')).toBe(linked.replace(/[^\d]/g, ''))
-    await expect(made).not.toContainText(/2590|2441|مسلم 2713/)
+    // (each number in the digits it is shown in)
+    const numbers = (x: string) => x.replace(/[^\d٠-٩]/g, '')
+    expect(numbers(text)).toBe(numbers(linked))
+    await expect(made).not.toContainText(/2590|2441|مسلم 2713|٢٥٩٠|٢٤٤١|مسلم ٢٧١٣/)
   }
 })
