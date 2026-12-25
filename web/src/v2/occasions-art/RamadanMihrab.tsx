@@ -103,7 +103,8 @@ function Fitted({ children }: { children: string }) {
   )
 }
 
-function Mihrab({ v }: { v: RamadanView }) {
+/** The mihrab alone, for the page's other drawing too (theme/ramadan/RamadanInk.tsx). */
+export function Mihrab({ v }: { v: RamadanView }) {
   const { lang } = useI18n()
   const rtl = langMeta(lang).dir === 'rtl'
   const R = RAMADAN[lang]

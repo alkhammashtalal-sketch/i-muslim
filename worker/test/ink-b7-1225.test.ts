@@ -141,3 +141,25 @@ describe('1. the Quran’s reading', () => {
     expect(read('web/src/quran/mushaf/MushafSheets.tsx').split(`prefs.paper === 'night' || (${night})`)).toHaveLength(4)
   })
 })
+
+describe('the two pages by the newer boards of 24 December (islamic-art-1224/screens)', () => {
+  it('the frame round the Quran’s reading: one gold line in the lines’ own margin, still behind the ayat, the page’s one ornament; the bar has no line of its own', () => {
+    const css = rules(read(READ))
+    const of = (end: string) => Object.fromEntries(css.find(({ sel }) => sel === `${P} ${end}`)!.decl)
+    expect([of('.rdf').left, of('.rdf').right, of('.rdf')['pointer-events']]).toEqual(['8px', '8px', 'none'])
+    expect(of('.rdf > i').border).toBe('1px solid var(--gold)')
+    // the ayat are gone 4 points past --rdr-over (quran/read/read.css): under the rosette's foot, 14 + 17 below the bar
+    expect(of('.scroll.is-reading[data-bars]')['--rdr-over']).toBe('calc(var(--rdr-bar, 57px) + 29px)')
+    expect(read('web/src/quran/read/read.css')).toContain('transparent calc(var(--rdr-over) + 4px)')
+    expect(read('web/src/theme/reader/FrameInk.tsx')).toMatch(/const UNDER = 14\nconst OVER = 10\nconst AWAY = 4/)
+    expect(of('.rdr-top')['--rdr-line']).toBe('transparent')
+    expect(css.some(({ sel }) => /\.sura-head::before/.test(sel))).toBe(false)
+  })
+  it('«رمضان»: in a build with the occasions’ look what is left stands in the night mihrab, drawn once for both looks; without it the arc on the page', () => {
+    const own = read('web/src/theme/ramadan/RamadanInk.tsx')
+    expect(own).toContain("const Mihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../v2/occasions-art/RamadanMihrab').then((m) => ({ default: m.Mihrab }))) : null")
+    expect(own).toContain('{Mihrab && at && <Arch v={v} />}')
+    expect(own).toContain('{!Mihrab && at && (')
+    expect(read('web/src/v2/occasions-art/RamadanMihrab.tsx')).toContain('export function Mihrab({ v }: { v: RamadanView }) {')
+  })
+})

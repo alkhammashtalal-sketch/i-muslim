@@ -3,6 +3,9 @@
 // names), read only in a build with VITE_THEME_INK=on, and only when the reader's style is «حبر». It draws the Ramadan page's
 // own state, rows, countdown and words (RamadanPage.tsx RamadanView), as the ornate drawing does (RamadanPremium.tsx); nothing
 // is computed here but where the Sun or the crescent stands between the countdown's own two ends.
+//   0 in a build with the occasions' look (VITE_OCC_LANTERNS), what is left stands in the night mihrab with its two lanterns, and the day
+//     under it, as on the newer board (islamic-art-1224/screens/ramadan-page-day.png and -night.png, approved 24 December 12:03);
+//     without it, as on the first:
 //   1 the day of the month with its year; the arc of the fast, from Fajr to Maghrib, or of the night before a suhoor's end, with
 //     what is left in it and its two ends under it, each with its time; the fast's length; the Lock Screen's countdown (iPhone).
 //     Before Ramadan: what is left until it, and its first day. While nobody has said whether a day is Ramadan's thirtieth or
@@ -11,7 +14,7 @@
 //     the suhoor's alarm and the fasting's adhkar; «ختمة رمضان»;
 //   3 the month's times between suhoor and iftar with the fast's length, or all of them; the note, «أرسل جدول رمضان», and the
 //     line on the announcement; then the fatwa on the end of suhoor.
-import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
 import { langMeta, useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
 import { fill, gregorianText, num, plural, timeOf, unparted } from '../../v2/daily/format'
@@ -38,6 +41,15 @@ import '../adhkar/adhkar-ink.css'
 import '../times/times-ink.css'
 import './ramadan-ink.css'
 
+const Mihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../v2/occasions-art/RamadanMihrab').then((m) => ({ default: m.Mihrab }))) : null
+/** The mihrab in its place before it is read, so nothing under it moves. */
+const Arch = ({ v }: { v: RamadanView }) =>
+  Mihrab && (
+    <Suspense fallback={<div className="ri-arch" />}>
+      <Mihrab v={v} />
+    </Suspense>
+  )
+
 const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(d.y, d.m - 1, d.d, 12))
 
 export default function RamadanInk({ v }: { v: RamadanView }) {
@@ -60,7 +72,7 @@ export default function RamadanInk({ v }: { v: RamadanView }) {
               <Today v={v} state={state} />
             ) : (
               <>
-                <Coming state={state} />
+                {Mihrab ? <Arch v={v} /> : <Coming state={state} />}
                 {court}
               </>
             )}
@@ -106,12 +118,13 @@ function Today({ v, state }: { v: RamadanView; state: RamadanState }) {
   const arc: DayArc | null = span && span.to > span.from ? { night, now: Math.min(1, Math.max(0, (v.now.getTime() - span.from) / (span.to - span.from))), from: night ? 'maghrib' : 'fajr', to: night ? 'fajr' : 'maghrib', marks: [] } : null
   return (
     <>
+      {Mihrab && at && <Arch v={v} />}
       <h2 className="ri-day">
         <span data-testid="ramadan-day">{day}</span>
         {ends && <span className="ri-year"> {y}</span>}
       </h2>
       {!ends && <p className="ri-sub">{year}</p>}
-      {at && (
+      {!Mihrab && at && (
         <div className="ri-arc">
           <div className="ri-arc-in">
             {arc && <InkDayArc arc={arc} rtl={langMeta(lang).dir === 'rtl'} next={arc.to} nameOf={(k) => s.prayers[k as 'fajr' | 'maghrib']} bare />}
