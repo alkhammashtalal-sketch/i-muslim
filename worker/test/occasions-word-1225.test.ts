@@ -1,148 +1,18 @@
-// The occasions' look by the announcement and not by a calculation, and on the welcome page (relay islamic-art-1224.md, its table and «الدخول
-// والخروج: بإعلان الخادم لا بالحساب»; the independent reviews of 25 December: review-occasions-art-1225.md finding 7, review-moon-1225.md
-// findings 3 and 4):
-//   - Ramadan's first night waits for its name in the server's file, wherever the person is; with no word its first day comes by the calendar;
-//   - the lanterns stay through the thirtieth nobody has called, and go with the Eid's word; what is counted on it waits;
+// The occasions on the welcome page (relay islamic-art-1224.md, its table's last row, approved 24 December 12:03), and the home's words of the
+// days the announcement decides (review-moon-1225.md, findings 3 and 4). The nights in doubt themselves: occasions-doubt-1225.test.ts.
 //   - the count to an Eid nobody announced has its line on its last two days, an Eid announced has none;
 //   - the welcome's lanterns and stars hang from the ayah's cloud, clear of «مسلم»'s medallion and of the roses; the crescent and the sun lit
 //     lie over the painting's own;
 //   - the date card takes its date again when the day turns; a translation's footnote marks go where its footnotes do not stand.
 import fs from 'node:fs'
 import path from 'node:path'
-import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { dayTimes, type Ymd } from '../../web/src/daily/prayer'
-import { eidsOf, NO_EIDS, ramadanAwaited } from '../../web/src/occasions/eid-rule'
+import { describe, expect, it } from 'vitest'
+import { eidsOf } from '../../web/src/occasions/eid-rule'
 import { withoutMarks } from '../../web/src/quran/footnote-marks'
 import { byCalendar, cardHijri } from '../../web/src/v2/home/occasions'
-import { artOf } from '../../web/src/v2/occasions-art/model'
 
 const ROOT = path.resolve(__dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
-const OPTS = { method: 'UmmAlQura' as const, asr: 'shafi' as const }
-const ymd = (s: string): Ymd => {
-  const [y, m, d] = s.split('-').map(Number)
-  return { y, m, d }
-}
-const CITIES = {
-  riyadh: { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' },
-  karachi: { lat: 24.8607, lng: 67.0011, timeZone: 'Asia/Karachi', name: 'كراتشي', source: 'city', country: 'PK' },
-  jakarta: { lat: -6.2088, lng: 106.8456, timeZone: 'Asia/Jakarta', name: 'جاكرتا', source: 'city', country: 'ID' },
-  london: { lat: 51.5074, lng: -0.1278, timeZone: 'Europe/London', name: 'لندن', source: 'city', country: 'GB' },
-} as const
-type City = keyof typeof CITIES
-const at = (c: City, day: string) => dayTimes(CITIES[c], ymd(day), OPTS)
-const MIN = 60_000
-
-beforeEach(() => {
-  vi.stubEnv('VITE_OCC_LANTERNS', 'on')
-  vi.useFakeTimers()
-})
-afterEach(() => {
-  vi.useRealTimers()
-  vi.unstubAllEnvs()
-  vi.unstubAllGlobals()
-  vi.doUnmock('../../web/src/daily/location')
-  vi.resetModules()
-})
-/** The store on a phone in a city, with the server's file as it was last read: `file`, read at `read` (ms). */
-async function phone(city: City, file: { months?: Record<string, number>; occasions?: object } | null, readAt?: number, own = 0) {
-  const m = new Map<string, string>([['muslim.place.v1', JSON.stringify(CITIES[city])]])
-  if (file) m.set('muslim.hijri.server.v1', JSON.stringify({ at: readAt ?? 0, months: file.months ?? {}, occasions: file.occasions ?? {} }))
-  if (own) m.set('muslim.hijri.offset.v1', String(own))
-  vi.stubGlobal('localStorage', { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, String(v)), removeItem: (k: string) => void m.delete(k), clear: () => m.clear(), key: () => null, length: 0 })
-  vi.resetModules()
-  vi.doMock('../../web/src/daily/location', async (orig) => ({ ...(await orig<typeof import('../../web/src/daily/location')>()), deviceZone: () => CITIES[city].timeZone }))
-  const occ = await import('../../web/src/occasions/occasion-store')
-  const { lastServerHijri, refreshHijriCalendar } = await import('../../web/src/v2/daily/store')
-  refreshHijriCalendar()
-  return (now: number) => {
-    vi.setSystemTime(now)
-    const s = lastServerHijri()
-    const keys = occ.wantedOccasions(s, new Date(now))
-    return { keys, lingers: occ.ramadanLingers(s, new Date(now)), art: artOf(keys, true, occ.ramadanLingers(s, new Date(now)))?.set ?? null }
-  }
-}
-const EVE = '2027-02-07' // 30 Sha'ban 1448 by Umm al-Qura
-const FIRST = '2027-02-08' // 1 Ramadan 1448 by it
-const LAST = '2027-03-08' // 29 Ramadan
-const NEXT = '2027-03-09' // 1 Shawwal by it, or Ramadan's thirtieth
-
-describe('Ramadan’s first night is the announcement’s', () => {
-  it('no word yet: nothing at its Maghrib, nor in the night; its first day with its Fajr, by the calendar', async () => {
-    for (const city of Object.keys(CITIES) as City[]) {
-      const before = at(city, EVE).maghrib.getTime() - 3 * 3_600_000
-      const look = await phone(city, {}, before)
-      expect(look(at(city, EVE).maghrib.getTime() + 5 * MIN).keys, city).toEqual([])
-      expect(look(at(city, FIRST).fajr.getTime() - 5 * MIN).keys, city).toEqual([])
-      // (the app's own Fajr of the city, by its country's method, an hour from this one at most)
-      expect(look(at(city, FIRST).sunrise.getTime()).keys, city).toEqual(['ramadan'])
-      expect(look(at(city, FIRST).maghrib.getTime() + 5 * MIN).keys, city).toEqual(['ramadan'])
-    }
-  })
-  it('the month named that evening: at once, in every city', async () => {
-    for (const city of Object.keys(CITIES) as City[]) {
-      const now = at(city, EVE).maghrib.getTime() + 5 * MIN
-      expect((await phone(city, { months: { '1448-09': 0 } }, now))(now).art, city).toBe('ramadan')
-    }
-  })
-  it('named a day later than the calendar: not that night, nor the day after it; the next night', async () => {
-    const now = at('riyadh', EVE).maghrib.getTime() + 90 * MIN
-    const look = await phone('riyadh', { months: { '1448-09': -1 } }, now)
-    expect(look(now).keys).toEqual([])
-    expect(look(at('riyadh', FIRST).dhuhr.getTime()).keys).toEqual([])
-    expect(look(at('riyadh', FIRST).maghrib.getTime() + 5 * MIN).keys).toEqual(['ramadan'])
-  })
-  it('a file read after the month’s first midnight that says nothing of it leaves it to the calendar: no wait', () => {
-    const day = ymd(FIRST)
-    const midnight = Date.parse('2027-02-08T00:00:00+03:00')
-    const eids = (at: number | null, months = {}) => eidsOf({ offset: 0, occasions: {}, at, months }, ['Asia/Riyadh'])
-    expect(ramadanAwaited(day, 0, eids(null))).toBe(true)
-    expect(ramadanAwaited(day, 0, eids(midnight - 1))).toBe(true)
-    expect(ramadanAwaited(day, 0, eids(midnight))).toBe(false)
-    expect(ramadanAwaited(day, 0, eids(midnight - 1, { '1448-09': 0 }))).toBe(false)
-    expect(ramadanAwaited(day, 0, NO_EIDS)).toBe(false) // nothing given: not judged
-    expect(ramadanAwaited(ymd('2027-02-09'), 0, eids(null))).toBe(false) // the second day waits for no one
-  })
-})
-
-describe('the thirtieth nobody has called: the lanterns stay', () => {
-  const evening = (c: City) => at(c, LAST).maghrib.getTime() + 20 * MIN
-  it('from the Maghrib of the twenty-ninth to that of the day after, with nothing said or counted of it', async () => {
-    for (const city of Object.keys(CITIES) as City[]) {
-      const look = await phone(city, { months: { '1448-09': 0 } }, at(city, LAST).dhuhr.getTime())
-      for (const now of [evening(city), at(city, NEXT).fajr.getTime() + MIN, at(city, NEXT).dhuhr.getTime()]) {
-        const s = look(now)
-        expect(s.keys, city).toEqual([])
-        expect([s.lingers, s.art], city).toEqual([true, 'ramadan'])
-      }
-      const after = look(at(city, NEXT).maghrib.getTime() + 5 * MIN)
-      expect([after.lingers, after.art], city).toEqual([false, null])
-    }
-  })
-  it('the Eid announced: they go with the word, and its stars come at its Fajr', async () => {
-    const look = await phone('riyadh', { months: { '1448-09': 0 }, occasions: { eidFitr: { on: true, date: NEXT, zones: ['Asia/Riyadh'] } } }, evening('riyadh'))
-    expect(look(evening('riyadh'))).toEqual({ keys: [], lingers: false, art: null })
-    expect(look(at('riyadh', NEXT).fajr.getTime() + 5 * MIN).art).toBe('eidFitr')
-  })
-  it('the month completed: Ramadan itself, and no doubt left', async () => {
-    const look = await phone('riyadh', { months: { '1448-09': 0, '1448-10': -1 }, occasions: { eidFitr: { on: true, date: '2027-03-10', zones: ['Asia/Riyadh'] } } }, evening('riyadh'))
-    const s = look(evening('riyadh'))
-    expect(s.keys).toEqual(['ramadan', 'lastTen'])
-    expect([s.lingers, s.art]).toEqual([false, 'ramadan'])
-  })
-  it('turned off by the server, nothing stays; and by «مظهر المناسبات»', async () => {
-    const look = await phone('riyadh', { occasions: { ramadan: { on: false } } }, at('riyadh', LAST).dhuhr.getTime())
-    expect(look(evening('riyadh'))).toEqual({ keys: [], lingers: false, art: null })
-    expect(artOf([], false, true)).toBeNull()
-    expect(artOf([], true, true)).toEqual({ set: 'ramadan', lastTen: true })
-    // an Eid is never behind it
-    expect(artOf(['eidFitr'], true, true)?.set).toBe('eidFitr')
-  })
-  it('the home counts to no iftar and no suhoor of it: the band is the next prayer’s', () => {
-    expect(read('web/src/v2/occasions-art/home-occasion.ts')).toContain("thirtieth(ymdIn(c.at, place.timeZone), offset, eids) === 'doubt') return null")
-  })
-})
-
 describe('the count that goes by the calendar says so (home/occasions.ts byCalendar)', () => {
   const eids = (o: object = {}) => eidsOf({ offset: 0, occasions: o as never, at: Date.parse('2027-03-01T10:00:00+03:00'), months: { '1448-09': 0 } }, ['Asia/Riyadh'])
   const line = (day: string, e = eids()) => {
@@ -166,6 +36,9 @@ describe('the count that goes by the calendar says so (home/occasions.ts byCalen
     expect(byCalendar(null)).toBe(false)
     expect(line('2027-02-07', eidsOf({ offset: 0, occasions: {}, at: 1, months: {} }, ['Asia/Riyadh']))).toEqual({ key: 'ramadan', days: 1, note: true })
     expect(line('2027-02-07')).toEqual({ key: 'ramadan', days: 1, note: false }) // (named: eids() above)
+    // elsewhere the Kingdom's word of the month is not theirs
+    const karachi = eidsOf({ offset: 0, occasions: {}, at: 1, months: { '1448-09': 0 } }, ['Asia/Karachi'])
+    expect(line('2027-02-07', karachi)).toEqual({ key: 'ramadan', days: 1, note: true })
   })
   it('the home’s hero writes it, and the date card’s line does not say it twice', () => {
     expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('{byCalendar(occ, eids) && (')

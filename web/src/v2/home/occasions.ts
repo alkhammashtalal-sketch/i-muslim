@@ -46,8 +46,9 @@ export const SIGHTED: ReadonlySet<OccasionKey> = new Set<OccasionKey>(['ramadan'
  *  The line that says so then stands under it (daily/court-line.ts). An Eid announced is the announcement itself, and so is a Ramadan named. */
 export function byCalendar(occ: { occasion: { key: OccasionKey }; days: number } | null, eids: Eids = NO_EIDS): boolean {
   if (!occ || !SIGHTED.has(occ.occasion.key)) return false
-  // Ramadan named by the server (it is, on the evening of its announcement): a month's number is its year's twelve and its own, from 0
-  if (occ.occasion.key === 'ramadan' && eids.named?.some((n) => n % 12 === 8)) return false
+  // Ramadan named by the server (it is, on the evening of its announcement), to who its announcements are for: a month's number is its
+  // year's twelve and its own, from 0
+  if (occ.occasion.key === 'ramadan' && eids.kingdom !== undefined && eids.named?.some((n) => n % 12 === 8)) return false
   if (occ.occasion.key === 'eid_fitr') return !eids.fitr && occ.days <= 3
   if (occ.occasion.key === 'eid_adha') return !eids.adha && occ.days <= 3
   return occ.days <= 1

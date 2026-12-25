@@ -66,8 +66,9 @@
   gap: 8px;
 }
 .ak-hbtn {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   border: 0;

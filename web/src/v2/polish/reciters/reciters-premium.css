@@ -448,8 +448,9 @@
   flex: none;
   inline-size: 44px;
   block-size: 44px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -597,8 +598,9 @@
   flex: none;
   inline-size: 44px;
   block-size: 44px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -753,8 +755,9 @@
   flex: none;
   inline-size: 44px;
   block-size: 44px;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   padding: 0;
   border: 0;
   background: none;
