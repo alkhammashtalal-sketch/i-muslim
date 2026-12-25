@@ -121,7 +121,7 @@ export function ReciterPicker({ open, onClose }: { open: boolean; onClose: () =>
                   {x.style && x.style !== 'مرتل' && ` · ${x.style}`}
                 </span>
               )}
-              {!x.suras.length && !!x.whole?.length && <span className="np-sub" style={{ overflowWrap: 'anywhere' }}>{RECITATION[lang].wholeOnly}</span>}
+              {!x.suras.length && !!x.whole?.length && <span className="np-sub" style={{ overflowWrap: 'anywhere', wordBreak: 'break-word' }}>{RECITATION[lang].wholeOnly}</span>}
             </span>
             <span className="np-pick-check" aria-hidden="true">
               {x.read === chosen.read ? '✓' : ''}
