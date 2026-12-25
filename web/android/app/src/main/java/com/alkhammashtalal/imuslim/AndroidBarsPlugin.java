@@ -1,12 +1,15 @@
 package com.alkhammashtalal.imuslim;
 
 import android.content.res.Configuration;
+import android.graphics.Canvas;
 import android.graphics.Rect;
+import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.GradientDrawable;
 import android.os.Build;
 import android.view.DisplayCutout;
 import android.view.View;
 import android.view.WindowInsets;
+import androidx.core.view.ViewCompat;
 import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
@@ -19,8 +22,8 @@ import com.getcapacitor.util.WebColor;
  * The colours behind the status and navigation bars (reply 0066; web/src/native/android/bars.ts). They show only where
  * Capacitor keeps the page between the bars (a web view older than 140): its padding is the window's own background,
  * here the top colour above the middle and the bottom colour below it. With a newer web view the page covers them.
- * Capacitor's SystemBars puts the theme's background back at every style change and configuration change, so the last
- * colours are set again after a configuration change.
+ * Capacitor's SystemBars would put the theme's background back at every style change and configuration change; ours stays
+ * (Ground), and the last colours are set again after a configuration change.
  * And the display's cutouts (B8, relay/w1/topics/welcome-flower-arch.md item 3): the welcome page hangs its lantern's
  * chain from a punch hole in the middle of the top edge, and shows the rosette painting otherwise.
  */
@@ -93,6 +96,48 @@ public class AndroidBarsPlugin extends Plugin {
 
     private void apply() {
         if (behind == null) return;
-        getActivity().getWindow().getDecorView().setBackground(new GradientDrawable(GradientDrawable.Orientation.TOP_BOTTOM, behind));
+        View decor = getActivity().getWindow().getDecorView();
+        if (decor.getBackground() instanceof Ground) {
+            ((Ground) decor.getBackground()).set(behind);
+            return;
+        }
+        // once, over the theme's own: the padding that takes away is put back, and asked for again should it have been gone
+        int left = decor.getPaddingLeft();
+        int top = decor.getPaddingTop();
+        int right = decor.getPaddingRight();
+        int bottom = decor.getPaddingBottom();
+        Ground ground = new Ground();
+        ground.set(behind);
+        decor.setBackground(ground);
+        decor.setPadding(left, top, right, bottom);
+        ViewCompat.requestApplyInsets(decor);
+    }
+
+    /**
+     * The window's background, its colours changed where it stands. Android sets a window's padding to 0 each time its
+     * background is replaced (DecorView.drawableChanged, Android 10 to 16), and that padding is what keeps the page between
+     * the bars: at every change of the bars' style the page was laid out under them and back again, and on Android 10 it
+     * could stay there, every page's head under the clock (the walk of 25 Dec 2026). A colour is recoloured in place
+     * (View.setBackgroundColor), so this is one, and the colour SystemBars has for it is passed over.
+     */
+    private static final class Ground extends ColorDrawable {
+
+        private final GradientDrawable both = new GradientDrawable();
+
+        void set(int[] colors) {
+            both.setOrientation(GradientDrawable.Orientation.TOP_BOTTOM);
+            both.setColors(colors);
+            super.setColor(colors[0]);
+            invalidateSelf();
+        }
+
+        @Override
+        public void setColor(int color) {}
+
+        @Override
+        public void draw(Canvas canvas) {
+            both.setBounds(getBounds());
+            both.draw(canvas);
+        }
     }
 }
