@@ -179,6 +179,26 @@ const WORDS = {
   fr: { name: 'Appeler ma mère', note: 'Demander l’heure du médecin', alert: 'Appel maman' },
 } as const
 
+test.beforeEach(async ({ page }) => {
+  await page.addInitScript(() => {
+    const w = window as unknown as { hist: unknown[] }
+    w.hist = []
+    const real = CSSStyleDeclaration.prototype.setProperty
+    CSSStyleDeclaration.prototype.setProperty = function (n: string, v: string | null, i?: string) {
+      const el = document.querySelector<HTMLInputElement>('input.gr-field[type=time]')
+      if (el && el.style === this && n === 'padding-top') {
+        const cs = getComputedStyle(el)
+        const g = document.createElement('canvas').getContext('2d')!
+        g.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+        const text = new Intl.DateTimeFormat(`${navigator.language}-u-nu-latn`, { hour: 'numeric', minute: '2-digit' }).format(new Date(2000, 0, 1, 8, 30))
+        const m = g.measureText(text)
+        const r = el.getBoundingClientRect()
+        w.hist.push({ at: Math.round(performance.now()), v, before: [cs.paddingTop, cs.paddingBottom], top: r.top, h: r.height, lh: cs.lineHeight, text, w: m.width, fa: m.fontBoundingBoxAscent, fd: m.fontBoundingBoxDescent, aa: m.actualBoundingBoxAscent, ad: m.actualBoundingBoxDescent, fonts: document.fonts.status, has: document.fonts.check(g.font, text), n: [...document.fonts].filter((f) => f.status === 'loaded').map((f) => `${f.family} ${f.weight} ${f.unicodeRange.slice(0, 12)}`) })
+      }
+      return real.call(this, n, v, i)
+    }
+  })
+})
 for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
   test(`goals286: from home to a free goal with two reminders and its details (${lang}, 390)`, async ({ page }) => {
     test.setTimeout(180_000)
@@ -226,6 +246,7 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
       ['add-time', sheet.getByTestId('goal-time-add'), 'y'],
     ])
     // PROBE: what the time field holds and what the app wrote on it
+    console.log(`PROBE ${lang} history ${JSON.stringify(await page.evaluate(() => (window as unknown as { hist: unknown[] }).hist))}`)
     const probe = async (label: string) => {
       const f = sheet.getByTestId('goal-reminder-time-0')
       const o = await f.evaluate((el: HTMLInputElement) => {
