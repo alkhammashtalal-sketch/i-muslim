@@ -247,6 +247,19 @@ restart() {
   restarted; crashes
 }
 
+# A press on a notification as a person makes it: again when the shade is still the window in front and the notification is
+# still on it. On 25 Dec 2026 the shade of Android 14 took none of a press made while it was settling (its log has no
+# start at all, and the picture after it shows the shade as it was). What the app does with a press that is taken is not
+# touched by this.
+pressnote() {
+  local i
+  press "$1" || return 1
+  for i in 2 3; do
+    sleep 5; sh_ dumpsys window | grep -E 'mCurrentFocus' | grep -qE 'NotificationShade|StatusBar' || return 0
+    log "the shade is still in front, press $i"; press "$1" || return 0
+  done
+}
+
 # ---- a tap on the adhan's own notification (QUEUE 24 Dec 23:42 item 12)
 tone() {
   python3 -I - "$OUT/tone.wav" <<'Y'
@@ -258,7 +271,7 @@ Y
 # tapped <what> <the page wanted> <id:note:seconds:prayer> <seconds to wait> <the notification's title>
 tapped() { # and, last, the part of the page that must be in view
   log "== $1"; plan "$3"; asleep; sleep "$4"; awake; sh_ cmd statusbar expand-notifications; sleep 4; pic "tap-shade-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"
-  press "$5" || { verdict 1 "$1: the notification is there"; return; }
+  pressnote "$5" || { verdict 1 "$1: the notification is there"; return; }
   sleep 3; timeout 300 node "$HERE/page.mjs" at "$2" "$1" "${6:-}" || BAD=1; pic "tap-page-$(echo "$3" | tr -c '[:alnum:]\n' -)$(sh_ date +%m%d | tr -d '\r')"
   [ "${STAY:-}" ] || quiet_
 }
@@ -268,7 +281,7 @@ over() {
   log "== $1"; awake; timeout 300 node "$HERE/page.mjs" open "$4" "$5" || { BAD=1; return; }
   sh_ am broadcast -f 32 -n $ID/.adhan.AdhanReceiver -a $ID.adhan.ALARM --ei id "$2" --el at "$(now)000" --es file muslim-test-000000000000.wav --es title "T$2" --es body b --es ntitle "N$2" --es stop stop --es channel adhan --ef volume 0.2 --es prayer "$3" > /dev/null
   sleep 6; sh_ cmd statusbar expand-notifications; sleep 4; pic "tap-over-shade-$2"
-  press "T$2" || { verdict 1 "$1: the notification is there"; return; }
+  pressnote "T$2" || { verdict 1 "$1: the notification is there"; return; }
   sleep 3; timeout 300 node "$HERE/page.mjs" at "$6" "$1" "${7:-}" || BAD=1; pic "tap-over-page-$2"; quiet_
 }
 # The app opened by the notification, left, then ended by the system for its memory («am kill», which ends only what is in
