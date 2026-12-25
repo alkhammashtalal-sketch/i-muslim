@@ -6,7 +6,9 @@
 #           (scripts/ios-uitest/ask-tabbar-140, twelve cases: three screens, Arabic and English, two text sizes;
 #           LIST: some of them alone, by name, e.g. «library-largest-ar ask-largest-ar»)
 #   shots   screens of the app at a moment, a page and a language: LIST, one shot a line or between «;»:
-#           «<name> <hh:mm> <path> <lang> [day, 2026-12-24] [points scrolled down]»
+#           «<name> <hh:mm> <path> <lang> [day, 2026-12-24] [points scrolled down] [fitr:<day> | adha:<day>]»
+#           the last: that Eid announced for the Kingdom in the evening before the day, as the phone keeps the server's word
+#           (web/src/v2/daily/store.ts); our server is then out of the simulator's reach, so its own file cannot replace it
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 # cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
@@ -105,15 +107,33 @@ kb() {
 tiny() { sips -s format bmp -z 24 12 "$1" --out "$2" > /dev/null 2>&1; }
 apart() { cmp -l "$1" "$2" 2> /dev/null | awk 'function o(s, i, v) { v = 0; for (i = 1; i <= length(s); i++) v = v * 8 + substr(s, i, 1); return v } { d = o($2) - o($3); if (d > 40 || d < -40) n++ } END { print n + 0 }'; }
 
+# the server's word of an Eid as the phone keeps it (key muslim.hijri.server.v1), read well at 19:30 of the evening before
+word() { # fitr:<day> | adha:<day>
+  local key day=${1#*:} at
+  case $1 in fitr:*) key=eidFitr ;; adha:*) key=eidAdha ;; *) return 1 ;; esac
+  at=$(($(date -j -u -f '%Y-%m-%d %H:%M:%S' "$day 16:30:00" +%s) - 86400))
+  printf '{"at":%s000,"occasions":{"ramadan":{"on":true,"switchAt":"maghrib"},"lastTen":{"on":true,"switchAt":"maghrib"},"%s":{"on":true,"date":"%s","zones":["Asia/Riyadh"]}},"months":{}}' "$at" "$key" "$day"
+}
+away() { # our servers' names lead nowhere from now on: the simulator asks this Mac for them
+  local h
+  for h in $(grep -rhoE 'i-muslim-[a-z0-9]+\.[a-z0-9.-]+\.workers\.dev' "$BIN/public" --include='*.js' --include='*.html' | sort -u); do echo "127.0.0.1 $h" | sudo tee -a /etc/hosts > /dev/null; echo "out of reach: $h" >> "$RES"; done
+  sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder 2> /dev/null
+}
 shots() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
-  local name time path lang day down try first=1 n=0
-  while read -r name time path lang day down; do
+  local name time path lang day down eid try first=1 n=0 kept
+  printf '%s' "${LIST:-}" | grep -qE '(fitr|adha):' && away
+  while read -r name time path lang day down eid; do
     [ -n "$name" ] || continue
     sim status_bar "$UDID" override --time "$time" --batteryState charged --batteryLevel 100
-    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"%s}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "${down:+,\"scroll\":$down}")"
+    # the word as a string inside the hook's own JSON; none, and what an earlier shot kept is taken out
+    kept='"muslim.hijri.server.v1":"null"'
+    [ -n "$eid" ] && kept="\"muslim.hijri.server.v1\":\"$(word "$eid" | sed 's/"/\\"/g')\""
+    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"%s,"store":{%s}}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "${down:+,\"scroll\":$down}" "$kept")"
     # the first start is the slow one (the web view's own first run): the app shown once before the first shot
     [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
+    # a word is read as the app starts: once to keep it, then the shot's own start
+    [ -n "$eid" ] && { sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null; sleep 12; }
     sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null; sleep 2
     # the launch picture, to tell when it has gone: on a slow machine it is still up twelve seconds later (24 December,
     # one of eight shots). The home's welcome page is that same picture, so there the wait only ends by its count
