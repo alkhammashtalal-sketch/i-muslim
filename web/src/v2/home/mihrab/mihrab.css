@@ -1134,7 +1134,7 @@
   color: #13306b;
 }
 .mh-tiles .sc-label {
-  font: 600 14px var(--mh-plex);
+  font: 600 calc(14px * var(--sc-fit, 1)) var(--mh-plex);
   line-height: 1.3;
   color: #2a1e14;
   text-align: center;
@@ -1361,7 +1361,7 @@
   height: 20px;
 }
 .mh-page .mh-tiles .sc-label {
-  font: 600 14px var(--mh-plex);
+  font: 600 calc(14px * var(--sc-fit, 1)) var(--mh-plex);
   line-height: 1.3;
   color: #2a1e14;
   overflow-wrap: anywhere;

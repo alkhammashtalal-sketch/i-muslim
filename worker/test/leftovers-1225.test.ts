@@ -6,6 +6,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
+import { namesPlan } from '../../web/src/v2/daily/shortcuts/names-fit'
 
 const SRC = path.resolve(import.meta.dirname, '../../web/src')
 const read = (f: string) => fs.readFileSync(path.join(SRC, f), 'utf8')
@@ -41,5 +42,29 @@ describe('styles written on an element, by Android 10’s web view (Chrome 74)',
     const wraps = styles.filter(([, s]) => /overflowWrap: *'anywhere'/.test(s))
     expect(wraps.length).toBeGreaterThan(0)
     expect(wraps.filter(([, s]) => !/wordBreak: *'break-word'/.test(s))).toEqual([])
+  })
+})
+
+describe('the names under the circles: no word broken inside itself (names-fit.ts)', () => {
+  const never = () => {
+    throw new Error('measured for nothing')
+  }
+  it('as they are where every word fits; a little smaller, all of them, down to 85 %; past that two to a row', () => {
+    expect(namesPlan(1, never)).toEqual({ wide: false, fit: 1 })
+    expect(namesPlan(0.9726, never)).toEqual({ wide: false, fit: 0.972 })
+    expect(namesPlan(0.85, never)).toEqual({ wide: false, fit: 0.85 })
+    expect(namesPlan(0.62, () => 1)).toEqual({ wide: true, fit: 1 })
+    expect(namesPlan(0.3, () => 0.71)).toEqual({ wide: true, fit: 0.71 })
+  })
+  it('every look’s name takes that size, and two to a row come after the narrow phone’s three', () => {
+    for (const f of ['v2/daily/shortcuts/shortcuts.css', 'v2/home/wcard/wcard.css', 'v2/home/mihrab/mihrab.css', 'v2/home/codex/codex.css', 'v2/home/glass/sky1.css', 'v2/home/glass/arc.css']) {
+      const rules = [...read(f).matchAll(/\.sc-label \{([^}]*)\}/g)].map((m) => m[1]).filter((r) => /font(-size)?:/.test(r))
+      expect(rules.length, f).toBeGreaterThan(0)
+      for (const r of rules) expect(r, f).toMatch(/font(-size)?: [^;]*calc\([\d.]+(rem|px) \* var\(--sc-fit, 1\)\)/)
+    }
+    const css = read('v2/daily/shortcuts/shortcuts.css')
+    expect(css.indexOf('.sc-grid.is-wide')).toBeGreaterThan(css.indexOf('repeat(3, minmax(0, 1fr))'))
+    // the narrow phone hides its fourth only where three stand to a row
+    expect(read('v2/home/yourday/yourday.css')).toContain('.sc-grid.is-first-row:not(.is-wide) > :nth-child(n + 4)')
   })
 })

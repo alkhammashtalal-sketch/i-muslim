@@ -2094,7 +2094,7 @@
   "next": "Nächstes Fasten"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
-  "wuduLesson": "Gebetswaschung",
+  "wuduLesson": "Gebets\u00adwaschung",
   "quran": "Quran",
   "ask": "Fragen",
   "arrange": "Anordnen",

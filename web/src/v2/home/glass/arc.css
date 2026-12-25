@@ -573,7 +573,7 @@
   height: 22px;
 }
 .mh-page .g2-tiles .sc-label {
-  font: 600 13.5px var(--mh-plex);
+  font: 600 calc(13.5px * var(--sc-fit, 1)) var(--mh-plex);
   line-height: 1.3;
   color: #2a1e14;
   overflow-wrap: anywhere;

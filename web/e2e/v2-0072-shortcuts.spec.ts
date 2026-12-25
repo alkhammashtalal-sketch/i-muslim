@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { INTERFACE_LANGS } from '../../shared/langs'
 import { SHORTCUT_IDS } from '../src/v2/daily/shortcuts/model'
 import { SHORTCUTS } from '../src/v2/daily/shortcuts/strings-shortcuts'
 import { TODAY } from '../src/v2/daily/strings-today'
@@ -134,12 +135,15 @@ for (const look of ['emoji', 'line'] as const)
   })
 
 // ---------- T2
-// 25 December: at the phone's larger text sizes four circles to a row broke a name inside its word («سکھائیں» at 200 %)
-for (const look of ['sky', 'khalil'] as const)
-  test(`a name under its circle keeps its words whole at every size of the text, in the look «${look}»`, async ({ page }) => {
-    test.setTimeout(120_000)
+// 25 December: a name's word was broken inside itself where it is wider than a quarter of the row: «سکھائیں» at the phone's largest
+// text in the sky's looks, «Омовение» on a phone 360 wide in the default one, «Gebetswaschung» on every phone (names-fit.ts)
+for (const look of ['mihrab', 'sky', 'khalil'] as const)
+  test(`no name under its circle is broken inside a word, in the look «${look}»`, async ({ page }) => {
+    test.setTimeout(400_000)
     const bad: string[] = []
-    for (const lang of ['ar', 'en', 'ur', 'de', 'tr']) {
+    for (const lang of look === 'mihrab' ? INTERFACE_LANGS : (['ar', 'en', 'ur', 'de', 'tr', 'ru', 'ml'] as const)) {
+      // (their lines break between words that no space parts)
+      if (['th', 'ja', 'zh'].includes(lang)) continue
       await page.addInitScript(
         ([place, l, k]) => {
           localStorage.setItem('muslim.welcome.v1', '1')
@@ -150,31 +154,42 @@ for (const look of ['sky', 'khalil'] as const)
       )
       await page.setViewportSize({ width: 390, height: 844 })
       await page.goto(`${BASE}/?theme=light`)
-      await expect(page.locator('.sc-shortcuts.is-ringed .sc-label').first()).toBeVisible()
+      await expect(page.locator(look === 'mihrab' ? '.mh-tiles .sc-label' : ':root[data-look] .sc-shortcuts.is-ringed .sc-label').first()).toBeVisible({ timeout: 30_000 })
       await page.evaluate(() => document.fonts.ready)
-      for (const [width, usual] of [[390, 4], [320, 3]] as const)
-        for (const text of [100, 135, 200]) {
-          await page.setViewportSize({ width, height: 844 })
-          const got = await page.evaluate(async (text) => {
-            document.documentElement.style.setProperty('font-size', `${text}%`, 'important')
-            await new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok)))
-            const cut: string[] = []
-            for (const el of document.querySelectorAll('.sc-shortcuts.is-ringed .sc-label')) {
-              const n = el.firstChild as Text
-              for (const w of n.data.matchAll(/\S+/g)) {
-                const r = document.createRange()
-                r.setStart(n, w.index)
-                r.setEnd(n, w.index + w[0].length)
-                if (new Set([...r.getClientRects()].filter((x) => x.width > 0).map((x) => Math.round(x.top))).size > 1) cut.push(w[0])
-              }
+      const see = async (width: number, text: number, what: string) => {
+        await page.setViewportSize({ width, height: 844 })
+        const got = await page.evaluate(async (text) => {
+          document.documentElement.style.setProperty('font-size', `${text}%`, 'important')
+          for (let i = 0; i < 4; i++) await new Promise((ok) => requestAnimationFrame(ok))
+          const cut: string[] = []
+          const labels = [...document.querySelectorAll<HTMLElement>('.sc-shortcuts.is-ringed .sc-label')].filter((el) => el.offsetWidth)
+          for (const el of labels) {
+            const n = el.firstChild as Text
+            // (a hyphen, a soft one and a zero-width space are where a word may be divided)
+            for (const w of n.data.matchAll(/[^\s\u00AD\u200B-]+/g)) {
+              const r = document.createRange()
+              r.setStart(n, w.index)
+              r.setEnd(n, w.index + w[0].length)
+              if (new Set([...r.getClientRects()].filter((x) => x.width > 0).map((x) => Math.round(x.top))).size > 1) cut.push(w[0])
             }
-            return { cut, columns: getComputedStyle(document.querySelector('.sc-shortcuts.is-ringed .sc-grid')!).gridTemplateColumns.split(' ').length, wide: document.documentElement.scrollWidth - innerWidth }
-          }, text)
-          const at = `${lang} ${width} at ${text} %`
-          if (got.cut.length) bad.push(`${at}: ${got.cut.join(', ')}`)
-          if (text === 100 && got.columns !== usual) bad.push(`${at}: ${got.columns} to a row`)
-          if (got.wide > 0) bad.push(`${at}: ${got.wide} px past the screen`)
-        }
+          }
+          const grid = document.querySelector('.sc-shortcuts.is-ringed .sc-grid')!
+          return { n: labels.length, cut, columns: getComputedStyle(grid).gridTemplateColumns.split(' ').length, size: parseFloat(getComputedStyle(labels[0]).fontSize), wide: document.documentElement.scrollWidth - innerWidth }
+        }, text)
+        const at = `${lang} ${width} at ${text} %${what}`
+        if (got.cut.length) bad.push(`${at}: ${got.cut.join(', ')}`)
+        // at the usual size nothing changes for whoever had no broken word
+        if (text === 100 && !what && ['ar', 'en', 'ur'].includes(lang) && got.columns !== (width < 360 ? 3 : 4)) bad.push(`${at}: ${got.columns} to a row`)
+        if (got.size < 11.4) bad.push(`${at}: ${got.size} px`)
+        if (got.wide > 0) bad.push(`${at}: ${got.wide} px past the screen`)
+        return got.n
+      }
+      // (the default look's names keep one size)
+      for (const width of [390, 360, 320]) for (const text of look === 'mihrab' ? [100] : [100, 135, 200]) await see(width, text, '')
+      await see(390, 100, '')
+      await page.getByTestId('shortcuts-all').click()
+      expect(await see(390, 100, ', all of them')).toBeGreaterThan(8)
+      await see(360, 100, ', all of them')
     }
     expect(bad).toEqual([])
   })
