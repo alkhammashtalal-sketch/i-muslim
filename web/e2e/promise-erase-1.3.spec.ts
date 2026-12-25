@@ -48,7 +48,9 @@ const SETTINGS = 'imuslim.settings.v1'
 const settingsOf = (lang: L) => JSON.stringify({ lang, fontSize: 'lg', simple: true, content: lang })
 const READING = JSON.stringify({ bookmarks: [{ sura: 2, aya: 255, at: '2026-11-01T00:00:00Z' }], notes: [{ sura: 1, aya: 1, text: 'n' }], ward: { days: 30, done: 5, reminder: true }, favReciters: [7] })
 const TASBIH = JSON.stringify({ day: '2026-11-15', total: 50, word: 1, limit: 33, n: 3, vibrate: false, after: true, step: 1 })
-const PLACE = JSON.stringify({ lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'city', name: 'الرياض' })
+/** The city as the app keeps it: its name with the language it is written in (and the edition of that language's names:
+ *  NAMES_EDITION, src/daily/location.ts), so that the app has nothing to look up and nothing to write. */
+const placeIn = (lang: L) => JSON.stringify({ lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'city', name: { ar: 'الرياض', en: 'Riyadh', ur: 'ریاض' }[lang], nameLang: lang, nameEd: lang === 'ar' ? 2 : undefined })
 /** Activity (erased whole), with values the screens read. */
 const ACTIVITY: Record<string, string> = {
   'muslim.wird.v1': JSON.stringify({ k: 'wird' }),
@@ -68,7 +70,7 @@ const KEPT: Record<string, string> = {
   'muslim.cards.style.v1': JSON.stringify('sky'),
   'imuslim.downloads.v1': JSON.stringify({ k: 'dl' }),
 }
-const LANG_PLACE: Record<string, string> = { 'muslim.place.v1': PLACE, 'muslim.place.gpsAt.v1': '1763200000000', 'muslim.lang.v1': JSON.stringify({ prev: 'ar' }) }
+const langPlace = (lang: L): Record<string, string> => ({ 'muslim.place.v1': placeIn(lang), 'muslim.place.gpsAt.v1': '1763200000000', 'muslim.lang.v1': JSON.stringify({ prev: 'ar' }) })
 const seedOf = (lang: L): Record<string, string> => ({
   [SETTINGS]: settingsOf(lang),
   'muslim.welcome.v1': '1',
@@ -76,7 +78,7 @@ const seedOf = (lang: L): Record<string, string> => ({
   'muslim.tasbih.v1': TASBIH,
   ...ACTIVITY,
   ...KEPT,
-  ...LANG_PLACE,
+  ...langPlace(lang),
 })
 
 /** Another phone's writes in iCloud (src/storage/cloud.ts Entry), counter 5. */
@@ -301,7 +303,7 @@ test.describe('the app: «وعدنا» with six lines, and «احذف نشاطي
         expect(tasbih.total ?? 0).toBe(0)
         expect(tasbih).toMatchObject({ word: 1, limit: 33, vibrate: false, after: true })
         expect(JSON.parse(p[SETTINGS])).toMatchObject({ lang, content: lang, fontSize: 'lg', simple: true })
-        for (const [k, v] of Object.entries({ ...KEPT, ...LANG_PLACE })) expect(p[k], k).toBe(v)
+        for (const [k, v] of Object.entries({ ...KEPT, ...langPlace(lang) })) expect(p[k], k).toBe(v)
       }
       await check()
       await expect(page.locator('html')).toHaveAttribute('lang', lang)
@@ -329,7 +331,7 @@ test.describe('the app: «وعدنا» with six lines, and «احذف نشاطي
     await Promise.all([page.waitForEvent('load'), sec.getByTestId('erase-confirm-yes').click()])
     await expect(page.locator('#q')).toBeVisible()
     const p = await native(page, 'fake.prefs')
-    for (const k of [...Object.keys(ACTIVITY), ...Object.keys(LANG_PLACE)]) expect(p[k], k).toBeUndefined()
+    for (const k of [...Object.keys(ACTIVITY), ...Object.keys(langPlace('ur'))]) expect(p[k], k).toBeUndefined()
     for (const [k, v] of Object.entries(KEPT)) expect(p[k], k).toBe(v)
     expect(JSON.parse(p[SETTINGS])).toMatchObject({ fontSize: 'lg', simple: true })
     // the phone's language (the test browser's locale is Arabic)
@@ -364,7 +366,7 @@ test.describe('the app: «وعدنا» with six lines, and «احذف نشاطي
     await sec.getByTestId('erase-confirm-yes').click({ noWaitAfter: true, timeout: 5000 }).catch(() => undefined)
     await expect.poll(() => Object.keys(ACTIVITY).filter((k) => k in prefs), { timeout: 10_000 }).toEqual([])
     expect(JSON.parse(prefs['muslim.reading.v1']).bookmarks ?? []).toEqual([])
-    for (const [k, v] of Object.entries({ ...KEPT, ...LANG_PLACE })) expect(prefs[k], k).toBe(v)
+    for (const [k, v] of Object.entries({ ...KEPT, ...langPlace('ar') })) expect(prefs[k], k).toBe(v)
     expect(JSON.parse(prefs[SETTINGS])).toMatchObject({ lang: 'ar', fontSize: 'lg' })
   })
 
