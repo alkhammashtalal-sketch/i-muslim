@@ -10,18 +10,20 @@
 .ri-head p {
   margin: 0;
 }
+/* (the lines of the page's head and of its notes are whole points high at the phone's own text size: 42, 32, 22 and 24, so that
+ * the hairlines and the framed words under them stand on the screen's own lines) */
 .ri-day {
   margin: 14px 0 0;
   font-family: var(--font-display);
   font-size: 2.125rem;
   font-weight: 600;
-  line-height: 1.25;
+  line-height: 1.2353;
   text-wrap: balance;
 }
 [dir='ltr'] .ri-day {
   font-family: var(--font-ui);
   font-size: 1.5rem;
-  line-height: 1.35;
+  line-height: 1.3334;
 }
 .ri-year {
   font-size: 1.75rem;
@@ -44,14 +46,14 @@
 .ri-head .ri-sub {
   margin-top: 8px;
   font-size: 0.875rem;
-  line-height: 1.6;
+  line-height: 1.5715;
   color: var(--muted);
   text-wrap: balance;
 }
 .ri-court {
   margin: 12px 0 0;
   font-size: 0.8125rem;
-  line-height: 1.7;
+  line-height: 1.6924;
   color: var(--muted);
 }
 .ri-head .ri-court {
@@ -274,6 +276,7 @@
 }
 .ri-note {
   font-size: 0.875rem;
+  line-height: 1.7143;
   color: var(--muted);
 }
 .ri-bar {
