@@ -770,6 +770,9 @@ dialog.sp-dialog.sp-ornate::backdrop {
   gap: 0;
   margin: 0;
 }
+.sp-ornate .sp-box > [data-sp-scan] > .v2-set-section + .section {
+  border-top: 1px solid var(--sp-rule);
+}
 .sp-ornate .sp-box > [data-sp-scan] > .section > .row {
   min-height: 56px;
   padding: 9px 0;
@@ -841,6 +844,11 @@ dialog.sp-dialog.sp-ornate::backdrop {
   }
 }
 
+/* a row whose icon is not named here keeps its lapis square (with no value the whole background fell away, and the square
+ * stood empty: «ضبط التاريخ الهجري») */
+.sp-ornate .sp-dev {
+  --sp-icon: none;
+}
 /* The icons of the rows the device components draw (generated from icons.tsx SP_ICONS: the gold line on the lapis
  * square). The first row of each card takes its group's; each
  * row its own, by its label's id (data-sp-ic, set by SettingsPremium from the label: no :has()). */
@@ -855,6 +863,9 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-dev [data-testid="backup-restore"]::before {
   --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4.5 12a7.5 7.5 0 1 0 2.2-5.3'/%3E%3Cpath d='M4.5 4.5v3.8h3.8'/%3E%3C/svg%3E");
+}
+.sp-ornate .sp-dev [data-testid="set-hijri-row"]::before {
+  --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='5.5' width='16' height='14' rx='2'/%3E%3Cpath d='M4 10h16M8.5 3.5v4M15.5 3.5v4'/%3E%3C/svg%3E");
 }
 .sp-ornate .sp-dev [data-testid="erase-open"]::before {
   --sp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f0d38c' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 7h14M10 7V4.5h4V7M7 7l1 13h8l1-13'/%3E%3C/svg%3E");

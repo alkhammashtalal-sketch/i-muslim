@@ -205,6 +205,16 @@ for (const lang of ['ar', 'en', 'ur'] as const)
         expect(s.dir).toBe(RTL.has(lang) ? 'rtl' : 'ltr')
         expect(s.wide, 'nothing wider than the screen').toBeLessThanOrEqual(0)
         expect(s.small, 'text under 13 px').toEqual([])
+        // every row with an icon's square has its icon in it («ضبط التاريخ الهجري» stood beside an empty one)
+        expect(
+          await page.evaluate(() =>
+            [...document.querySelectorAll<HTMLElement>('.sp-dev .v2-set-group > .row, .sp-dev .v2-set-group > .v2-set-row, .sp-ask > .section > .row')].flatMap((e) => {
+              const b = getComputedStyle(e, '::before')
+              return e.offsetWidth && b.content !== 'none' && b.width === '34px' && !b.backgroundImage.includes('url(') ? [e.dataset.testid ?? e.textContent?.trim().slice(0, 30)] : []
+            }),
+          ),
+          'an empty icon square',
+        ).toEqual([])
         expect(s.tiny, 'targets under 44 px').toEqual([])
         if (SHOTS && w === 320) {
           fs.mkdirSync(SHOTS, { recursive: true })
