@@ -1580,3 +1580,61 @@ test('35. a passage’s own address opens its book at it, in both looks, and whe
     expect(at[1], `${style}: ${at}`).toBeGreaterThan(at[2])
   }
 })
+test('36. the frame round the reading: under the bar and over the recitation’s pill, the ayat between its sides, and no ink of theirs on its line at any place of the page, with the two bars and without', async ({ page }) => {
+  let away = 0
+  for (const [key, lang, w, h, text] of [['ayat', 'ar', 375, 667, 1], ['ayat', 'en', 390, 844, 1], ['reading', 'ar', 320, 568, 1.5]] as const) {
+    const at = `${key} ${lang} ${w} ×${text}`
+    await open(page, READER.find((x) => x.key === key)!, { style: 'ink', lang, w, h, text })
+    const frame = page.getByTestId('reading-frame')
+    await expect(frame).toBeVisible()
+    for (const bars of ['on', 'off'] as const) {
+      if (bars === 'off') {
+        // read down until the bars go
+        await page.locator('#main').evaluate((e) => (e.scrollTop = 40))
+        await page.waitForTimeout(500)
+        await page.mouse.move(w / 2, h / 2)
+        for (let i = 0; i < 8 && (await page.locator('#main').getAttribute('data-bars')) === 'on'; i++) {
+          await page.mouse.wheel(0, 60)
+          await page.waitForTimeout(120)
+        }
+      }
+      if ((await page.locator('#main').getAttribute('data-bars')) !== bars) continue // (a sura that fits the screen keeps its bars)
+      if (bars === 'off') away++
+      await page.waitForTimeout(400)
+      const f = (await frame.boundingBox())!
+      const col = (await page.locator('#main').boundingBox())!
+      expect(Math.round(f.x - col.x), at).toBe(8)
+      expect(Math.round(col.width - f.width), at).toBe(16)
+      if (bars === 'on') {
+        const [bar, pill] = [(await page.locator('.rdr-top').boundingBox())!, (await page.locator('.rdr-pill').boundingBox())!]
+        expect(f.y - bar.y - bar.height, at).toBeCloseTo(14, 0)
+        expect(pill.y - f.y - f.height, at).toBeCloseTo(10, 0)
+      }
+      // the words keep the margins they have always had: clear of the sides
+      const words = await page.evaluate(() => {
+        const r = [...document.querySelectorAll('.mushaf-text, .ayah-line, .ayah-own, .basmala')].filter((e) => e.getClientRects().length).map((e) => e.getBoundingClientRect())
+        return [Math.min(...r.map((b) => b.left)), Math.max(...r.map((b) => b.right))]
+      })
+      expect(words[0] - f.x, at).toBeGreaterThanOrEqual(8)
+      expect(f.x + f.width - words[1], at).toBeGreaterThanOrEqual(8)
+      // the strips of its two lines, with the ayat passing and with none: the same to the pixel
+      const strips = async () => [await page.screenshot({ clip: { x: 0, y: f.y - (bars === 'on' ? 14 : 3), width: w, height: bars === 'on' ? 31 : 6 } }), await page.screenshot({ clip: { x: 0, y: f.y + f.height - 4, width: w, height: 7 } })]
+      const hide = await page.addStyleTag({ content: '#main > * { visibility: hidden !important }' })
+      const bare = await strips()
+      await hide.evaluate((e) => (e as HTMLElement).remove())
+      const top = await page.locator('#main').evaluate((e) => e.scrollTop)
+      for (const by of [0, 9, 17, 26, 38, 51]) {
+        await page.locator('#main').evaluate((e, y) => (e.scrollTop = y), top + by)
+        await page.waitForTimeout(60)
+        if ((await page.locator('#main').getAttribute('data-bars')) !== bars) break
+        const seen = await strips()
+        expect(seen[0].equals(bare[0]), `${at}, bars ${bars}, ${by} down: its upper line`).toBe(true)
+        expect(seen[1].equals(bare[1]), `${at}, bars ${bars}, ${by} down: its lower line`).toBe(true)
+      }
+    }
+  }
+  expect(away, 'read with the bars gone').toBeGreaterThan(1)
+  // «مزخرف» has none of it
+  await open(page, READER.find((x) => x.key === 'ayat')!, { style: 'ornate' })
+  await expect(page.getByTestId('reading-frame')).toHaveCount(0)
+})

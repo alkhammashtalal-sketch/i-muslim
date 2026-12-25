@@ -232,10 +232,11 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     // font in a name's card and its sheet (NameCard.tsx, Names.tsx), «محفوظاتي» (quran/Quran.tsx), the Quran's search
     // (quran/mushaf/SearchPage.tsx), the memorised pages (quran/mushaf/HifzViews.tsx), «عن الترجمات»
     // (v2/sources/AboutTranslations.tsx), «خطتي» (v2/wird/WirdPlan.tsx) and «جلسة خمس دقائق» (v2/wird/FiveMinutes.tsx)
+    // and the frame round the Quran's reading (quran/read/ReaderParts.tsx);
     // seventh batch: «اختبر حفظك» (v2/wird/SelfTest.tsx), «كلمات
     // القرآن» (v2/daily/words/WordByWord.tsx), a step of the starting path (starter/StarterStep.tsx), a book of the creed
     // (library/BookView.tsx) and «تحقّق بنفسك» (verify/Verify.tsx)
-    const screens = 6 + 3 + 4 + 3 + 6 + 5 + (1 + 2 + 1 + 1 + 1 + 2 + 2 + 1 + 1 + 1 + 1 + 2) + (1 + 1 + 1 + 1 + 1)
+    const screens = 6 + 3 + 4 + 3 + 6 + 5 + (1 + 2 + 1 + 1 + 1 + 2 + 2 + 1 + 1 + 1 + 1 + 2) + (1 + 1 + 1 + 1 + 1) + 1
     expect(ways).toBe(6 + screens)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)

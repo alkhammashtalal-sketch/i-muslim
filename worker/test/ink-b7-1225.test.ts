@@ -97,16 +97,18 @@ describe('1. the Quran’s reading', () => {
     expect(css.find(({ sel }) => sel.endsWith('.rdd-tajweed-key .tj-swatch + span'))!.decl).toEqual([['color', 'var(--text) !important']])
     // the sura's page itself: its light is the day's when it is coloured (SuraView.tsx), and «حبر» lays the paper under it
     expect(read('web/src/quran/SuraView.tsx')).toMatch(/'dhuhr'/)
-    expect(read('web/src/quran/read/ReaderParts.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && ink) return ink === light ? null : createPortal(<PaperByNight />, slot)")
+    expect(read('web/src/quran/read/ReaderParts.tsx')).toContain('{ink !== light && <PaperByNight />}')
   })
-  it('no shadow but a hairline drawn inside or a flat ring, no gradient, no motion, no letter-spacing, nothing under 13 px', () => {
+  it('no shadow but a hairline drawn inside or a flat ring, no gradient, no motion but the frame’s with the bars, no letter-spacing, nothing under 13 px', () => {
     for (const f of FILES)
       for (const { sel, decl } of rules(read(f)))
         for (const [k, v] of decl) {
           const at = `${f} ${sel} { ${k}: ${v} }`
           if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 0 0 [\d.]+px |0 0 0 3px )/)
           expect(v, at).not.toMatch(/gradient/)
-          expect(k, at).not.toMatch(/^(animation|transition|letter-spacing|word-spacing)/)
+          // (the frame round the reading goes with the two bars, in their own time: quran/read/read.css .rdr-top)
+          if (k === 'transition' && /\.rdf\b/.test(sel)) expect(v, at).toMatch(/^(none|((top|bottom|opacity) 0\.18s ease(,\s*|$))+)$/)
+          else expect(k, at).not.toMatch(/^(animation|transition|letter-spacing|word-spacing)/)
           if (k !== 'font-size') continue
           const rem = /^([\d.]+)rem$/.exec(v)
           // (the rest are the marker's, in its box of 28, 30, 24 and 22 points)

@@ -3,7 +3,7 @@
 // player at the foot, the options' sheet and «عن هذه الطبعة والتلاوة». The state and the words are useReader.ts's and
 // model.ts's: another look draws the same over them. The bars stand in App.tsx's places before and after the page's
 // column, so they are first and last for a screen reader and the keyboard, and the column alone fades under them.
-import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Sheet } from '../../components/Sheet'
 import { IconChevronBack } from '../../components/Icons'
@@ -52,6 +52,8 @@ export type ReadingLight = ReturnType<typeof useReadingLight>
  *  letters end (the ي of a riwaya's name) and as each engine draws them; the player's two; the line of «no connection». */
 const READ_INK: Record<string, InkAxes> = { '.rdr-row:not(.switch-row)': 'y', '.switch-row > .rdr-row-main': 'y', '.rdr-title': 'y', '.rdr-who': 'y', '.banner': 'y' }
 
+const FrameInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/reader/FrameInk')) : null
+
 /** App.tsx's places for the ground and the two bars. */
 function useSlot(id: string) {
   const [el, setEl] = useState<HTMLElement | null>(null)
@@ -72,7 +74,17 @@ export function ReadingGround({ light }: { light: ReadingLight }) {
   useClockOver(import.meta.env.VITE_THEME_INK === 'on' && ink ? null : night ? 'night' : 'paper')
   if (!slot) return null
   // «حبر»'s ground and its light are the app's own, behind every page; only a page that stays on the paper by night brings its own
-  if (import.meta.env.VITE_THEME_INK === 'on' && ink) return ink === light ? null : createPortal(<PaperByNight />, slot)
+  // (./FrameInk.tsx: the gold line round the reading, behind the ayat)
+  if (import.meta.env.VITE_THEME_INK === 'on' && FrameInk && ink)
+    return createPortal(
+      <>
+        {ink !== light && <PaperByNight />}
+        <Suspense fallback={null}>
+          <FrameInk />
+        </Suspense>
+      </>,
+      slot,
+    )
   return createPortal(
     <div className="rdr-ground" data-light={light}>
       <TimeLayer part="paper" light={light} rtl={langMeta(lang).dir === 'rtl'} ground={night} />
