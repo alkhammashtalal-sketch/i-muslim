@@ -112,6 +112,7 @@
 
       </div>
       <button class="tourbtn" type="button" id="startTour"><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></i><span data-t="start_tour">Танишувни бошлаш</span></button>
+      <button class="tourbtn tofilm" type="button" id="filmHero"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.4"/><path d="M10.2 9v6l4.8-3z" fill="currentColor"/></svg></i><span data-t="film_play">Фильмни кўриш</span></button>
       <ul class="vowline" id="vowline"></ul>
     </div>
 
@@ -154,6 +155,20 @@
 </div>
 
 <div class="band" aria-hidden="true"></div>
+
+<section class="page-sec" id="film">
+  <div class="wrap">
+    <div class="sh"><h2 data-t="film_h">Муслим бир ярим дақиқада</h2><p data-t="film_p">Илова ва у нима учун яратилгани ҳақида қисқа фильм. Овоз арабча, субтитрлар ўзбекча.</p></div>
+    <button class="cin" id="filmOpen" type="button">
+      <span class="cin-pic">
+        <img src="/film/poster.webp" srcset="/film/poster-s.webp 860w, /film/poster.webp 1600w" sizes="(min-width:1180px) 1100px, 100vw" alt="" width="1600" height="900" loading="lazy" decoding="async">
+        <video id="filmScene" muted loop playsinline preload="none" aria-hidden="true"></video>
+      </span>
+      <span class="cin-go"><i><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></i><b data-t="film_play">Фильмни кўриш</b></span>
+    </button>
+    <p class="credit" data-t="film_note">Саҳналар сунъий интеллект ёрдамида яратилган. Илова экранлари ҳақиқий.</p>
+  </div>
+</section>
 
 <section class="page-sec" id="features">
   <div class="wrap">
@@ -258,6 +273,11 @@
     <button type="button" class="vw-b" id="vwNext"><svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path class="ltr" d="M9 6l6 6-6 6"/><path class="rtl" d="M15 6l-6 6 6 6"/></svg></button>
   </div>
   <button type="button" class="vw-x" id="vwX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</dialog>
+
+<dialog id="filmDlg" class="viewer filmdlg">
+  <div class="film-stage"><video id="filmV" controls playsinline preload="none"></video><p class="film-msg" id="filmMsg" role="status" hidden></p></div>
+  <button type="button" class="vw-x" id="filmX"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
 </dialog>
 
 <dialog id="langDlg">

@@ -373,7 +373,9 @@ describe('the home page of add-on 0072-add209 (index.html, tour.css, app.js, i18
     expect(urls.length).toBeGreaterThan(5)
     for (const u of urls) expect(fs.existsSync(path.join(PUBLIC, u)), u).toBe(true)
     // The script reads only its own language files (connect-src 'self'), by relative path.
-    expect([...js.matchAll(/\bfetch\(/g)]).toHaveLength(1)
+    // and the film's own files (25 Dec 2026: the scene, and the film by either way), every one a path of this site.
+    expect([...js.matchAll(/\bfetch\(([^)]{0,22})/g)].map((m) => m[1])).toEqual(['url', "'/film/scene' + (inner", 'FILM.lo.u', 'q.u'])
+    for (const u of js.matchAll(/'\/film\/[^']*'/g)) expect(u[0]).toMatch(/^'\/film\/(scene)?'$/)
     // From the site's root, so a language's own page (/fr/) reads the same files (add-on 0072-add277 ج11).
     expect(js).toContain("var AI_URL = window.MUSLIM_I18N_AI || '/i18n/ai/';")
     expect(js).toContain("var url = isFull(code) ? '/i18n/' + code + '.json' : AI_URL + code + '.json';")
@@ -417,7 +419,8 @@ describe('public/_headers', () => {
     expect(csp['font-src']).toEqual(["'self'"])
     expect(csp['img-src']).toEqual(["'self'"])
     // «استمع»: the muezzins' clips, this site's copies of the app's files (add-on 0072-add277 §1.4)
-    expect(csp['media-src']).toEqual(["'self'"])
+    // blob: the film's buffer in the browser (25 Dec 2026): this host answers no byte ranges (worker/test/site-film.test.ts)
+    expect(csp['media-src']).toEqual(["'self'", 'blob:'])
     expect(csp['frame-ancestors']).toEqual(["'none'"])
     expect(csp['form-action']).toEqual(["'none'"])
     expect(csp['base-uri']).toEqual(["'none'"])

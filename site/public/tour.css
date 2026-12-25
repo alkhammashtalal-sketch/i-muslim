@@ -393,3 +393,33 @@ html[dir=rtl] .clip{padding:0 6px 0 14px}
   .shamsa-w{-webkit-mask-image:linear-gradient(90deg,transparent 0,transparent 13%,#000 27%);mask-image:linear-gradient(90deg,transparent 0,transparent 13%,#000 27%)}
   html[dir=rtl] .shamsa-w{-webkit-mask-image:linear-gradient(270deg,transparent 0,transparent 13%,#000 27%);mask-image:linear-gradient(270deg,transparent 0,transparent 13%,#000 27%)}
 }
+
+/* ---------- the film (25 Dec 2026): a gold-framed screen whose main scene plays by itself; a tap opens it whole ---------- */
+#film{padding-bottom:40px}
+#film .credit{margin-top:46px}
+.cin{position:relative;display:block;width:min(1100px,100%);margin-inline:auto;padding:10px;background:linear-gradient(135deg,#D9BC77,#9C7A3C 45%,#E3C987 70%,#8E6E33);box-shadow:0 22px 34px -26px rgba(14,27,54,.8);-webkit-tap-highlight-color:transparent}
+.cin-pic{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:var(--night)}
+.cin-pic img,.cin-pic video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cin-pic video{opacity:0;transition:opacity .5s}
+.cin-pic video.on{opacity:1}
+.cin-go{position:absolute;inset-inline-start:30px;bottom:30px;display:flex;align-items:center;gap:12px;min-height:60px;padding:0 24px 0 9px;border-radius:999px;background:rgba(14,27,54,.88);color:var(--vellum);font:700 20px/1.25 var(--sans);box-shadow:inset 0 0 0 1px rgba(201,166,96,.75);transition:background .2s}
+html[dir=rtl] .cin-go{padding:0 9px 0 24px}
+.cin-go b{white-space:nowrap}
+.cin-go i{width:44px;height:44px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--night);transition:box-shadow .25s}
+.cin-go i svg{width:19px;height:19px}
+.cin:hover .cin-go i{box-shadow:0 0 0 6px rgba(201,166,96,.25)}
+.cin:focus-visible{outline-offset:5px;border-radius:0}
+/* the film from the first screen: beside «ابدأ الجولة», an outlined ring, not a second gold one */
+.tourbtn.tofilm{margin-inline-start:26px;vertical-align:top}
+.tourbtn.tofilm i{background:none;color:var(--gold-hi);box-shadow:inset 0 0 0 1.5px var(--gold)}
+.tourbtn.tofilm i svg{width:21px;height:21px}
+.tourbtn.tofilm:hover i{box-shadow:inset 0 0 0 1.5px var(--gold),0 0 0 6px rgba(201,166,96,.18)}
+@media (max-width:920px){.tourbtn.tofilm{margin-inline-start:22px}}
+.filmdlg[open]{grid-template-rows:1fr}
+.filmdlg{background:#05080f}
+.film-stage{position:relative;display:grid;place-items:center;min-height:0;padding:76px 0 24px}
+.film-stage video{display:block;width:100%;height:100%;max-height:calc(100dvh - 100px);background:#05080f}
+.film-stage video::cue{font-family:var(--sans);font-size:.8em;line-height:1.45;background:rgba(5,8,15,.78);color:#fff}
+.film-msg{position:absolute;inset-inline:16px;top:50%;margin:0 auto;width:fit-content;max-width:min(460px,100% - 32px);transform:translateY(-50%);padding:12px 20px;border-radius:12px;background:rgba(14,27,54,.92);color:var(--vellum);font-size:16px;line-height:1.6;text-align:center;pointer-events:none}
+@media (max-width:700px){#film{padding-top:84px}.cin{width:calc(100% + 28px);margin-inline:-14px;padding:6px}.cin-go{inset-inline-start:16px;bottom:16px;min-height:52px;font-size:17px;gap:10px;padding:0 18px 0 7px}html[dir=rtl] .cin-go{padding:0 7px 0 18px}.cin-go i{width:38px;height:38px}.cin-go i svg{width:17px;height:17px}}
+@media (max-height:520px){.film-stage{padding:8px 0}.film-stage video{max-height:calc(100dvh - 16px)}}

@@ -28,6 +28,9 @@ const TYPES = {
   '.m4a': 'audio/mp4',
   '.ogg': 'audio/ogg',
   '.caf': 'audio/x-caf',
+  // the film and its subtitles (25 Dec 2026), as Cloudflare types them; sent whole, as Cloudflare does (no byte ranges)
+  '.mp4': 'video/mp4',
+  '.vtt': 'text/vtt; charset=utf-8',
 }
 
 /** public/_headers as [pattern RegExp, [name, value][]][] (Cloudflare's format: a path line, then indented headers). */
