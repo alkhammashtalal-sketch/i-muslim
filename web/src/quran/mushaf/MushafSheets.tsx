@@ -7,6 +7,7 @@ import { MUSHAFS, setMushaf, useMushafKey, type MushafKey } from '../uthmani'
 import { PAGES } from '../../v2/reading/meta'
 import { EDITIONS, PAPERS, SIMPLE_KEY, SIMPLE_NIGHT, setEdition, setPaper, setQcfText, setTajweedMode, useMushafPrefs, type Edition, type Paper, type TajweedMode } from './editions'
 import { MushafPage } from './MushafPage'
+import { knownQfExtras, useQfExtras } from '../qf-extras'
 import { useEditionOffered, useEditionReady } from './pages'
 import { MUSHAF } from './strings'
 import { PKG } from './package-strings'
@@ -150,6 +151,10 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
   const ready = useEditionReady(e)
   const [preview, setPreview] = useState(false)
   const downloaded = v.status === 'ready'
+  // Our server says the prints' pages are off (its switch QF_PAGES, docs/REMOTE-SWITCHES.md): the package's fonts would
+  // come, 48 to 98 MB of them, and no page could be drawn with them. Nothing is offered then, and the line a downloaded
+  // print already shows says why. No answer yet, or no connection: as always.
+  const pagesOn = useQfExtras().pages || !knownQfExtras()
   const line = countsApart(`${s.riwayaHafs}${v.totalBytes ? ` · ${fmt(p.size, { size: mb(v.totalBytes, lang) })}` : ''}`, lang)
   return (
     <div className="ms-print" aria-current={chosen} data-testid={`print-${e.key}`}>
@@ -175,25 +180,33 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
           <p className="small">{p.previewOffline}</p>
         )
       ) : null}
+      {!downloaded && !pagesOn && (
+        <p className="small" data-testid={`pages-off-${e.key}`}>
+          {s.noPages}
+        </p>
+      )}
       {e.header === 'name' && (downloaded || preview) && <p className="small ms-note">{s.headerNote}</p>}
-      <div className="ms-acts">
-        {!downloaded && (
-          <button type="button" className="btn btn-quiet" aria-expanded={preview} onClick={() => setPreview((x) => !x)} data-testid={`preview-btn-${e.key}`}>
-            {preview ? p.previewHide : p.preview}
-          </button>
-        )}
-        {e.about && downloaded && (
-          <button type="button" className="btn btn-quiet" onClick={onAbout}>
-            {s.aboutMushaf}
-          </button>
-        )}
-        {e.tajweed && downloaded && (
-          <button type="button" className="btn btn-quiet" onClick={onTajweed}>
-            {s.tajweed}
-          </button>
-        )}
-      </div>
-      <PackageRow e={e} v={v} />
+      {(downloaded || pagesOn) && (
+        <div className="ms-acts">
+          {!downloaded && (
+            <button type="button" className="btn btn-quiet" aria-expanded={preview} onClick={() => setPreview((x) => !x)} data-testid={`preview-btn-${e.key}`}>
+              {preview ? p.previewHide : p.preview}
+            </button>
+          )}
+          {e.about && downloaded && (
+            <button type="button" className="btn btn-quiet" onClick={onAbout}>
+              {s.aboutMushaf}
+            </button>
+          )}
+          {e.tajweed && downloaded && (
+            <button type="button" className="btn btn-quiet" onClick={onTajweed}>
+              {s.tajweed}
+            </button>
+          )}
+        </div>
+      )}
+      {/* (a download begun before keeps its row: what came can be deleted there) */}
+      {(pagesOn || v.status !== 'none') && <PackageRow e={e} v={v} />}
     </div>
   )
 }

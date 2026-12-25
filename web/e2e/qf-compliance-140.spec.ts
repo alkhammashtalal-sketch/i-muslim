@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { routeCdn } from './helpers/packages'
+import { workerRoutes } from './helpers/worker-data'
 import { openRow } from './helpers/reader-options'
 // The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
 // what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
@@ -131,6 +132,42 @@ test.describe('a downloaded 1422 print', () => {
     expect(offline.filter((p) => p.startsWith('/api/qf/page/'))).toEqual([])
   })
 })
+
+// QF's pages switched off on our server (QF_PAGES, docs/REMOTE-SWITCHES.md; so on next since 13 December 2026): the
+// prints' downloads, 48 to 98 MB each, would hold fonts no page could be drawn with. None is offered then, and the line
+// a downloaded print shows stands in its place, in Arabic and outside it; with the pages on, and before the server has
+// answered, the downloads are there. The Indo-Pak mushaf is the app's own package: offered either way.
+for (const lang of ['ar', 'en'] as const)
+  test(`the server's pages off: no print's download is offered, and the line says why (${lang})`, async ({ page }) => {
+    let pages: boolean | null = false
+    let cdn = 0
+    await page.route('https://verses.quran.foundation/**', (r) => (cdn++, r.abort()))
+    await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
+    // al-Fatiha from the repository's samples (or the rows here), so the reader and its «…» are up
+    await workerRoutes(page, ['sura'], { samples: true })
+    await page.route(/\/api\/qf\/extras$/, (r) => (pages === null ? r.abort('internetdisconnected') : r.fulfill({ json: { reciters: true, pages, sync: true } })))
+    const sheet = page.locator('dialog.sheet[open]')
+    const open = async () => {
+      await page.goto(`/quran/1?lang=${lang}`)
+      await openRow(page, 'masahif')
+      await expect(sheet.getByTestId('print-v2')).toBeVisible({ timeout: 30_000 })
+    }
+    await open()
+    const prints = sheet.locator('[data-testid^="print-v"]')
+    const n = await prints.count()
+    expect(n).toBeGreaterThanOrEqual(2)
+    await expect(sheet.locator('[data-testid^="pages-off-"]')).toHaveCount(n)
+    await expect(sheet.getByTestId('pages-off-v2')).toHaveText({ ar: 'صفحات هذه الطبعة لا تصل الآن. يُعرض نص المجمع بخطه.', en: 'This print’s pages cannot be reached now. The Complex’s text is shown in its font.' }[lang])
+    await expect(sheet.locator('[data-testid^="download-v"], [data-testid^="preview-btn-v"]')).toHaveCount(0)
+    await expect(sheet.getByTestId('download-indopak')).toBeVisible()
+    for (const on of [true, null]) {
+      pages = on
+      await open()
+      await expect(sheet.getByTestId('download-v2')).toBeVisible()
+      await expect(sheet.locator('[data-testid^="pages-off-"]')).toHaveCount(0)
+    }
+    expect(cdn, 'nothing asked of the prints\' own host').toBe(0)
+  })
 
 test('the «mushaf-pages» copies an earlier build kept are deleted at start; the downloads\' store stays', async ({ page }) => {
   // No fonts and no Quran data: every /api answer is a 404 of ours, QF's extras off.
