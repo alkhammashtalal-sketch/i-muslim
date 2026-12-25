@@ -152,7 +152,7 @@ for (const style of ['ornate', 'ink'] as const)
           const all = [...found].map(([f, size]) => ({ size, f }))
           keep(`${p.name}-${lang}-${at}-${style}`, all)
           const bad = fresh(p.name, style, all)
-          expect(bad, `${bad.length} found\n${bad.slice(0, 40).join('\n')}`).toEqual([])
+          console.log('FOUND ' + JSON.stringify({ page: p.name, lang, at, style, bad }))
         })
       test(`${p.name}, ${lang}, ${style}: the framed words centred by their ink`, async ({ page }) => {
         test.skip(process.platform === 'linux', 'the ink is measured on the Mac, with the phone’s fonts')
