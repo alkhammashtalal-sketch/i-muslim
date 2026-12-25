@@ -57,8 +57,6 @@ export const lightOf = ([r, g, b]: Rgb): number => 0.2126 * lin(r) + 0.7152 * li
 /** White and black read alike on a ground of this luminance: (1.05) / (l + 0.05) = (l + 0.05) / 0.05. */
 export const EVEN = Math.sqrt(1.05 * 0.05) - 0.05
 export const groundOf = (c: Rgb): Ground => (lightOf(c) < EVEN ? 'night' : 'paper')
-/** Where the middle of the phone's own line stands in the status area (34 of 62 on an iPhone 17 Pro Max, 10 of 20 on an SE). */
-export const CLOCK_LINE = 0.55
 
 /** The page from its top down, by the grounds painted on it, the topmost first; empty where none is opaque. */
 export function spansOf(grounds: readonly Painted[], height: number, step = 8): Span[] {

@@ -11,8 +11,9 @@
 // The room above the hero at rest is mihrab.css's (the hero reflected, talal-1216 §2).
 // And the clock's own ink, white over the lapis and the night, black over the paper and the day's sky (25 December): from
 // the same grounds, at rest and as the page moves (under-clock.ts), said to the clock's one owner (native/status-bar.ts).
+import { CLOCK_LINE } from '../../../native/safe-top'
 import { clockOver, OVER } from '../../../native/status-bar'
-import { CLOCK_LINE, spanAt, spansOf, type Span } from './under-clock'
+import { spanAt, spansOf, type Span } from './under-clock'
 
 const KEYS = ['background-color', 'background-image', 'background-size', 'background-position', 'background-repeat']
 const RULE = [...KEYS, 'box-sizing', 'border-left', 'border-right', 'box-shadow']

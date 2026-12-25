@@ -11,8 +11,9 @@
 //    Android's two bars go with it (android/bars.ts). Nothing in the browser.
 //    Who speaks, and that no layer over the whole screen is left out: worker/test/clock-1225.test.ts. That it reads, on the
 //    pixels: web/e2e/clock-1225.spec.ts.
-import { useEffect } from 'react'
+import { useEffect, useState, type RefObject } from 'react'
 import { platform } from './platform'
+import { CLOCK_LINE, safeTop } from './safe-top'
 
 /** Show (or hide) the status bar in the iPhone app; nothing elsewhere. */
 export function iosStatusBar(visible: boolean): void {
@@ -83,5 +84,29 @@ export function useClockOver(ground: Ground | null, rank: Rank = OVER.page, foot
 /** The same as an element that draws nothing, where a hook would speak for both of a page's two drawings (v2/in-style.tsx). */
 export function ClockOver({ ground, rank, foot }: { ground: Ground; rank?: Rank; foot?: Ground }): null {
   useClockOver(ground, rank, foot)
+  return null
+}
+
+/** The same in a page whose dark top goes up with it: the night's while `top` is behind the clock, then the page's own. */
+export function ClockOverTop({ top, page }: { top: RefObject<HTMLElement | null>; page: Ground }): null {
+  const [under, setUnder] = useState(true)
+  useEffect(() => {
+    if (platform() === 'web' || !top.current || typeof IntersectionObserver === 'undefined') return
+    // the screen cut down to the clock's own line; a phone turned or resized cuts it again
+    let io: IntersectionObserver | undefined
+    const watch = () => {
+      const y = Math.round(safeTop() * CLOCK_LINE)
+      io?.disconnect()
+      io = new IntersectionObserver((e) => setUnder(e[e.length - 1].isIntersecting), { rootMargin: `${-y}px 0px ${y + 1 - innerHeight}px 0px` })
+      io.observe(top.current!)
+    }
+    watch()
+    addEventListener('resize', watch)
+    return () => {
+      io?.disconnect()
+      removeEventListener('resize', watch)
+    }
+  }, [top])
+  useClockOver(under ? 'night' : page, OVER.page, page)
   return null
 }

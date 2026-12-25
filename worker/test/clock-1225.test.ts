@@ -161,6 +161,11 @@ describe('every layer over the whole screen speaks', () => {
     expect(read(file)).toContain('coverHome(true)')
     expect(read('web/src/theme/ink-runtime.ts')).toContain('const rank = covered ? OVER.layer : OVER.style')
   })
+  it('the painted qibla, its lapis going up with the page: inside its own drawing, so «حبر»’s keeps its own word', () => {
+    const src = read('web/src/v2/polish/qibla/QiblaPremium.tsx')
+    expect(src).toMatch(/<ClockOverTop top=\{top\} page=\{light === 'night' \? 'night' : 'paper'\} \/>\n\s+<div className="qp-top" ref=\{top\}>/)
+    expect(src).not.toContain('useClockOver')
+  })
   it('the painted head, lapis by day too, speaks wherever it is drawn', () => {
     expect(read('web/src/v2/polish/header/PaintedHeader.tsx')).toContain("useClockOver('night', OVER.page, light === 'night' ? 'night' : 'paper')")
   })
