@@ -185,7 +185,8 @@
    label takes a second line, so the row holds in all 32 languages down to 320 px (reading.css stacks .rd-share-buttons
    under 360 px: not this row). A word longer than its button («Поделиться» at a large text size) takes two lines too, by
    its hyphen where the phone knows the language's: `anywhere`, for with `break-word` the label kept the whole word's width
-   and ran out over the button's edge. */
+   and ran out over the button's edge; and `word-break`, the same for the engines that do not know it (WebView 74,
+   iOS 15.0–15.3). */
 .cd-buttons,
 .rd-share-buttons.cd-buttons {
   flex-direction: row;
@@ -209,6 +210,7 @@
   line-height: 1.35;
   text-align: center;
   white-space: normal;
+  word-break: break-word;
   overflow-wrap: anywhere;
   hyphens: auto;
 }
@@ -272,7 +274,7 @@
 }
 .cd-card-title {
   margin: 0;
-  font-family: 'Amiri', serif;
+  font-family: var(--font-text);
   font-size: 1.5rem;
   font-weight: 700;
   line-height: 1.6;
@@ -299,7 +301,7 @@
 }
 .cd-pick-title {
   margin: 0;
-  font-family: 'Amiri', serif;
+  font-family: var(--font-text);
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.5;

@@ -9,7 +9,8 @@
 // - «موافق، ابدأ»: each permission in turn, each in the system's own prompt («٢ من ٣» above). «لاحقًا»: no prompt; what
 //   needs no permission stays on, and the gentle card (JourneyCard.tsx) offers the rest from the next day.
 // «ضوء الوقت» (CLAUDE.md §8): the page's light of the time, by night the sky with the text in the paper's colour.
-import { useEffect, useId, useMemo, useRef, useState, type ReactElement } from 'react'
+// «حبر» draws this same state its own way (theme/journey/JourneyInk.tsx, in a build with VITE_THEME_INK=on only): JourneyDraw.
+import { lazy, useEffect, useId, useMemo, useRef, useState, type ReactElement } from 'react'
 import { JOURNEY_TEXT } from '../../native/journey-strings'
 import { checkPerm, featuresNow, journeyView, laterJourney, probeDevice, startJourney, type JourneyChoice } from '../../native/permission-journey-device'
 import { stepsFor, type Device, type Perm, type PermState } from '../../native/permission-journey'
@@ -21,10 +22,28 @@ import { TimeLayer } from '../daily/names/time-layers-lazy'
 import { langDir } from '../../../../shared/langs'
 import { fmt, numFmt } from '../../quran/format'
 import type { Lang } from '../../../../shared/api'
+import { InStyle } from '../in-style'
 import { Alarm, Bell, Check, Mihrab, Pin } from './icons'
 import './journey.css'
 
+const JourneyInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/journey/JourneyInk')) : null
+
 const ROW_TEXT: Record<JourneyRow, 'onAdhan' | 'onAdhkar' | 'onReminders' | 'onName'> = { adhan: 'onAdhan', adhkar: 'onAdhkar', reminders: 'onReminders', name: 'onName' }
+
+/** What «حبر» draws: the state, the words and the moves of this page. */
+export type JourneyDraw = {
+  lang: string
+  rtl: boolean
+  upgrade: boolean
+  rows: readonly { id: JourneyRow; text: string; on: boolean; toggle: () => void }[]
+  fajr: { on: boolean; toggle: () => void } | null
+  perms: readonly { id: Perm; icon: ReactElement; name: string; why: string }[]
+  busy: boolean
+  /** «٢ من ٣», while the system asks. */
+  step: string | null
+  start: () => void
+  later: () => void
+}
 
 export default function Journey({ lang, onDone }: { lang: string; onDone: () => void }) {
   // the phone first (AlarmKit asked of the native side: the web view's user agent cannot tell), then the page
@@ -109,7 +128,7 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
     dnd: { icon: <Bell />, name: t.dnd, why: t.dndWhy },
   }
 
-  return (
+  const page = (
     <div className="jr" role="dialog" aria-modal="true" aria-labelledby={`${ids}-t`} dir={rtl ? 'rtl' : 'ltr'} lang={lang} data-light={light} data-testid="journey" data-kind={view.kind}>
       <TimeLayer part="paper" light={light} rtl={rtl} sticky ground />
       {light === 'night' && <TimeLayer part="stars" />}
@@ -214,4 +233,20 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
       </div>
     </div>
   )
+  if (JourneyInk) {
+    const v: JourneyDraw = {
+      lang,
+      rtl,
+      upgrade,
+      rows: view.rows.map((r) => ({ id: r, text: t[ROW_TEXT[r]], on: !off.includes(r), toggle: () => toggleRow(r) })),
+      fajr: view.fajr ? { on: fajr, toggle: () => setFajr((x) => !x) } : null,
+      perms: perms.map((p) => ({ id: p, ...permText[p as Exclude<Perm, 'critical'>] })),
+      busy,
+      step: step && step.total > 1 ? fmt(t.step, { n: num(step.n), total: num(step.total) }) : null,
+      start: () => void start(),
+      later: () => void later(),
+    }
+    return <InStyle ink={<JourneyInk v={v} />} ornate={page} />
+  }
+  return page
 }

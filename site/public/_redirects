@@ -1,3 +1,2 @@
-/get / 302
-/en/ /?lang=en 302
-/en /?lang=en 302
+# The stable links /get and /app are pages (get.html, en/get.html, app.html), not redirects: assets/route.js sends a phone to its
+# own store (Play Store or App Store) and any other device sees the page with both buttons (20 Dec, relay/w1/QUEUE.md).

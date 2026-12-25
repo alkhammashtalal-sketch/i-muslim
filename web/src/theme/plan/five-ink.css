@@ -1,0 +1,59 @@
+/* «جلسة خمس دقائق» in «حبر»: the page's own elements (v2/wird/wird.css) dressed under `.fvi`, read with this page alone. */
+.fvi .wd-screen {
+  gap: 0;
+}
+.fvi .wd-card {
+  gap: 0;
+  margin-top: 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.fvi .wd-card > .dt-row-sub {
+  margin: 0 0 12px;
+  text-align: center;
+  text-wrap: balance;
+  line-height: 1.7;
+}
+.fvi .wd-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--hair);
+}
+.fvi .wd-steps:empty {
+  display: none;
+}
+.fvi .wd-steps li,
+.fvi .wd-steps li + li {
+  border-top: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.fvi .wd-row {
+  min-height: 62px;
+  padding: 8px 0;
+}
+.fvi .wd-row > svg {
+  color: var(--muted);
+}
+.fvi .wd-t3 {
+  font-weight: 400;
+  color: var(--muted);
+}
+.fvi .wd-t1 {
+  font-size: 1rem;
+}
+.fvi .dt-btn-primary {
+  margin-top: 22px;
+  background: var(--text);
+  font-size: 1rem;
+}
+.fvi .dt-note {
+  margin: 14px 0 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}

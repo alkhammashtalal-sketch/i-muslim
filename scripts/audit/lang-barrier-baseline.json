@@ -1664,6 +1664,14 @@
    "was": 152,
    "now": 189,
    "why": "Add-on 0072-add264 (Talal 30 Nov): a new field measured, adhkar.mawaqifSay, how to say each dhikr of «أذكار المواقف» in the reader's letters. Before it was not counted (every dhikr was Arabic alone for this, unmeasured); now the 30 with a printed reading from Hisn al-Muslim (or Arabic letters) count human and these 37 without one count as Arabic alone. Nothing shown got worse."
+  },
+  {
+   "lang": "ru",
+   "kind": "ui",
+   "count": "latinLeak",
+   "was": 16,
+   "now": 18,
+   "why": "mp3quran's Russian list gives a page's search words in the place of two reciters' names (256 and 259: «Коран,Аудио,Библиотека,MP3,…», the second with another reciter's name in it). The audit passed them, since MP3 is allowed, so the old count was 18 by the measure as it is now (a row that is no name counts, scripts/ingest/reciter-name-rule.mjs). The two now show mp3quran's own English names, in Latin letters, as fifteen others do where its Russian list has no Cyrillic; nothing is spelled by us (add-on 0072-add158 §1.6)."
   }
  ],
  "written": "2026-11-11",
@@ -2830,7 +2838,7 @@
     "englishOnly": 2,
     "arabicOnly": 0,
     "absent": 0,
-    "latinLeak": 16
+    "latinLeak": 18
    },
    "notifications": {
     "englishOnly": 0,

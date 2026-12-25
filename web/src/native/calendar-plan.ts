@@ -12,7 +12,7 @@
 //         with no place free it takes the farthest adhan's, when that one is BELL_GIVES_DAYS or more from now; one place for a
 //         day intended, BELL_GIVES_MAX in all; never a nearer adhan's, nor another alert's (the sunrise's among them) while such an
 //         adhan is there. That adhan is of the plan's last: the app plans again at every open, so it is back once the day has
-//         passed, days before it is due. Where the plan is shorter than that (the adhan and the iqama fill the 64 in six days),
+//         passed, days before it is due. Where the plan has no adhan that far (the adhan of the week and the iqama fill the 64),
 //         (b) as for the others. The suhoor of Ramadan, of a Monday, a Thursday or a white day is none of this: it is the plan's
 //         own (goal-budget.ts);
 //     (c) never more than 64.

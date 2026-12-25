@@ -4,13 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>التحميل · مسلم</title>
-<meta name="description" content="حمّل تطبيق «مسلم» من آب ستور، أو افتحه على الويب من أي متصفح.">
+<meta name="description" content="حمّل تطبيق «مسلم» من آب ستور أو بلاي ستور، أو افتحه على الويب من أي متصفح.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f4ef">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="/assets/icon-192.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="alternate" hreflang="ar" href="https://i-muslim-site.alkhammashtalal.workers.dev/get?lang=ar">
+<link rel="icon" href="/assets/favicon-32.png?v=0072-add285" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon-48.png?v=0072-add285" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/icon-192.png?v=0072-add285" sizes="192x192" type="image/png">
+<link rel="icon" href="/assets/icon-512.png?v=0072-add285" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=0072-add285" sizes="180x180">
+<link rel="canonical" href="https://i-muslim-site.alkhammashtalal.workers.dev/get">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مسلم">
+<meta property="og:title" content="التحميل · مسلم">
+<meta property="og:description" content="حمّل تطبيق «مسلم» من آب ستور أو بلاي ستور، أو افتحه على الويب من أي متصفح.">
+<meta property="og:url" content="https://i-muslim-site.alkhammashtalal.workers.dev/get">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://i-muslim-site.alkhammashtalal.workers.dev/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="أيقونة تطبيق مسلم، وتحتها: تعلّم وتثقّف في الإسلام بلغتك">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="التحميل · مسلم">
+<meta name="twitter:description" content="حمّل تطبيق «مسلم» من آب ستور أو بلاي ستور، أو افتحه على الويب من أي متصفح.">
+<meta name="twitter:image" content="https://i-muslim-site.alkhammashtalal.workers.dev/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="أيقونة تطبيق مسلم، وتحتها: تعلّم وتثقّف في الإسلام بلغتك">
+<link rel="alternate" hreflang="ar" href="https://i-muslim-site.alkhammashtalal.workers.dev/get">
 <link rel="alternate" hreflang="en" href="https://i-muslim-site.alkhammashtalal.workers.dev/en/get">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -23,17 +44,17 @@
   </header>
 
   <main>
-    <!-- صفحة الرابط الثابت /get لكل رمز QR (الملحق 0072-add81 §2): الآيفون يُحوَّل إلى آب ستور قبل أن يصلها، وتظهر
-         لأندرويد وللحاسوب. زر بلاي ستور من site/src/stores.js، ويصير رابطًا إلى المتجر حين يُنشر التطبيق فيه. -->
+    <!-- صفحة الرابط الثابت /get لكل رمز QR (الملحق 0072-add81 §2، وتحديث 20 ديس 17:10): assets/route.js يحوّل جهازًا
+         إلى متجره (بلاي ستور أو آب ستور)، وتبقى الصفحة بالزرين لغيره. زر بلاي ستور من site/src/stores.js. -->
     <section class="hero">
       <h1>حمّل التطبيق</h1>
       <p class="lead">اختر متجر جهازك، أو افتح «مسلم» على الويب من أي متصفح.</p>
       <div class="stores">
         <a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">حمّله من آب ستور</a>
-        <span class="btn" data-store="google-play" role="link" aria-disabled="true">بلاي ستور: قيد الاختبار</span>
+        <a class="btn" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim" rel="noopener noreferrer">حمّله من بلاي ستور</a>
         <a class="btn" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/" rel="noopener noreferrer">افتح على الويب</a>
       </div>
-      <p class="platforms">تطبيق أندرويد في اختبار جوجل قبل نشره في المتجر، وتستطيع الآن أن تفتح «مسلم» على الويب من متصفح جوالك.</p>
+      <p class="platforms">«مسلم» في آب ستور وبلاي ستور، وتستطيع أن تفتحه على الويب من متصفح جوالك.</p>
     </section>
   </main>
 
@@ -47,5 +68,6 @@
     </nav>
   </footer>
 </div>
+<script src="/assets/route.js" defer></script>
 </body>
 </html>

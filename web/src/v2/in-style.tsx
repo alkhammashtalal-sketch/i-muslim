@@ -7,8 +7,11 @@
 //   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
 // (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
 import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
+import { useI18n } from '../i18n'
+import { countsApart, digitsIn } from '../i18n/digits'
 import type { fitShelves } from '../library/premium/Shelves'
 import type { QuranIndexView } from '../quran/QuranIndex'
+import type { FastingDraw, IftarDraw, KhatmaDraw } from './daily/ramadan/parts/RamadanParts'
 import type { CalendarPage } from './polish/calendar/CalendarPremium'
 import type { MosquesPage } from './polish/mosques/MosquesPremium'
 import type { QiblaPage } from './polish/qibla/QiblaPremium'
@@ -31,13 +34,31 @@ export const useInkNight = () => useSyncExternalStore(subscribe, isInkNight, () 
 export const useInk = () => useSyncExternalStore(subscribe, isInk, isInk)
 
 const isInkPage = () => isInk() && !document.documentElement.hasAttribute('data-ink-home')
+/** For a line that a screen composes itself with « · » between its numbers: in «حبر» the comma stands there in the languages where
+ *  that dot by a number reads as a zero (i18n/digits.ts countsApart; the council of 24 Dec 2026, item 2); with «مزخرف», and on the
+ *  home, the line as it is. In the screen's file:
+ *    const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
+ *    {apart ? apart(line) : line} */
+export function useApart(): (line: string) => string {
+  const { lang } = useI18n()
+  const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)
+  return (line) => (ink ? countsApart(line, lang) : line)
+}
+/** For the number of a source or of a hadith in a line written in Arabic, as the data has it (its item 12): in «حبر», and in the
+ *  Arabic interface alone, its digits are the Arabic ones; no letter changes. Used as useApart is. */
+export function useDigits(): (line: string) => string {
+  const { lang } = useI18n()
+  const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)
+  return (line) => (ink && lang === 'ar' ? digitsIn(line, 'ar') : line)
+}
 
 /** `locked`: a screen that is also one of the locked first screens (CLAUDE.md §8), the language picker the welcome opens: it
  *  keeps its look there, where the root carries the home's mark (theme/ink-runtime.ts). */
-export function InStyle({ ink, ornate, locked }: { ink: ReactNode; ornate: ReactNode; locked?: boolean }) {
+export function InStyle({ ink, ornate, locked, part }: { ink: ReactNode; ornate: ReactNode; locked?: boolean; part?: boolean }) {
   const shown = locked ? isInkPage : isInk
-  // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does
-  return useSyncExternalStore(subscribe, shown, shown) ? <Suspense fallback={<div className="dt-screen" />}>{ink}</Suspense> : ornate
+  // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does; for a part of a page
+  // (`part`), its ornate drawing keeps it
+  return useSyncExternalStore(subscribe, shown, shown) ? <Suspense fallback={part ? ornate : <div className="dt-screen" />}>{ink}</Suspense> : ornate
 }
 
 /** For a screen whose state lives in its ornate component: that component stays the one that keeps the state, and where it is
@@ -53,5 +74,9 @@ export type InkDrawings = {
   suras: (v: QuranIndexView) => ReactNode
   /** The books' spines sized for their other look (their titles, colours and order the shelves' own). */
   shelves: fitShelves
+  /** «رمضان»'s sections, each of which keeps its own state (daily/ramadan/parts/RamadanParts.tsx). */
+  iftar: (v: IftarDraw) => ReactNode
+  fasting: (v: FastingDraw) => ReactNode
+  khatma: (v: KhatmaDraw) => ReactNode
 }
 export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})

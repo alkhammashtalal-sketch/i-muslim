@@ -2,9 +2,8 @@
 // §2.2; its name «بلاي ستور», add-on 0072-add179 §3). The home page of add-on 0072-add209 (index.html, app.js, i18n/)
 // has its own Play Store pill, outside this script:
 //   node site/scripts/stores.mjs
-// Run it once after setting PLAY_STORE_URL there, the one line that flips the Play Store on: the disabled
-// «بلاي ستور: قيد الاختبار» becomes «حمّله من بلاي ستور», a link to the store. worker/test/site-get-0072.test.ts fails
-// until it has run.
+// Run it after changing PLAY_STORE_URL there: a link, «حمّله من بلاي ستور», or with no address the disabled pill.
+// worker/test/site-get-0072.test.ts fails until it has run.
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'

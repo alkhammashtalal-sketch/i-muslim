@@ -168,6 +168,8 @@ const RUN = process.env.FAKECLOCK_72H === '1'
 const OUT = process.env.FAKECLOCK_OUT ?? path.join(os.tmpdir(), 'fake-clock-72h.json')
 const ONLY = (process.env.FAKECLOCK_ONLY ?? '').split(',').filter(Boolean)
 const S = phone.state
+/** The page's own keys of the server's Hijri file (web/src/v2/daily/store.ts GLOBAL_OFFSET_KEY, SERVER_HIJRI_KEY). */
+const HIJRI_KEPT = ['muslim.hijri.global.v1', 'muslim.hijri.server.v1'] as const
 const MIN = 60_000
 const HOUR = 60 * MIN
 // 2027-02-06 20:00 Riyadh (UTC+3), two nights before Ramadan 1448: run 1's timeline. Run 2 (occasions-148,
@@ -861,6 +863,8 @@ class World {
   placeAt: { t: number; place: typeof RIYADH | null }[] = []
   suhoorOnAt: number | null = null
   notes: string[] = []
+  /** What the page had of the server's Hijri file after each open. */
+  hijriRead: { t: number; kept: (string | undefined)[] }[] = []
   marks: O = {}
   /** occasions-148: the server's occasions part over time, the occasions the page showed at each trigger, the reading. */
   occAt: { t: number; cfg: Record<string, unknown> | undefined }[] = [{ t: T0, cfg: BUNDLED_OCCASIONS }]
@@ -934,6 +938,7 @@ class World {
     await this.page.fajr.refreshAlarmSoundNow?.(LANG).catch(() => undefined)
     this.and?.count(why)
     this.log(why)
+    this.hijriRead.push({ t: this.now(), kept: HIJRI_KEPT.map((k) => S.store.get(k)) })
     // App.tsx: the occasions looked at again (a cold launch: «launch»; a return: «resume», at rest unless a reading is open)
     await this.occ(this.coldPending ? 'launch' : 'resume', !this.reading)
     this.coldPending = false
@@ -990,6 +995,24 @@ class World {
     let p: typeof RIYADH | null = null
     for (const x of this.placeAt) if (x.t <= t) p = x.place
     return p
+  }
+  /** `f` by the Hijri calendar the phone had read by `t` (its last open): Umm al-Qura's Isha is two hours after Maghrib in
+   *  Ramadan, and Ramadan is the month as announced (daily/prayer.ts isRamadan), so a prayer's time then is a matter of what
+   *  the phone knew then, as it is of where it was (placeIn). */
+  byHijriRead<T>(t: number, f: () => T): T {
+    const last = this.hijriRead.filter((x) => x.t <= t).pop()
+    if (!last) return f()
+    const put = (v: (string | undefined)[]) => {
+      HIJRI_KEPT.forEach((k, i) => (v[i] === undefined ? S.store.delete(k) : S.store.set(k, v[i])))
+      this.page.store.refreshHijriCalendar()
+    }
+    const now = HIJRI_KEPT.map((k) => S.store.get(k))
+    put(last.kept)
+    try {
+      return f()
+    } finally {
+      put(now)
+    }
   }
   globalIn(t: number) {
     let g = 0
@@ -1896,8 +1919,18 @@ function prayerTime(w: World, prayer: string, t: number): number | null {
   if (!place) return null
   const pp = w.page.store.loadPrayerPrefs(place)
   const [y, m, d] = ymdOf(t).split('-').map(Number)
-  const times = w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust }) as unknown as Record<string, Date>
+  const times = w.byHijriRead(t, () => w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust })) as unknown as Record<string, Date>
   return times[prayer]?.getTime() ?? null
+}
+/** Isha by the server's word at `t`, whether or not the phone has read it: a phone not opened between the announcement and
+ *  the next Isha rings it by the calendar it had, half an hour away. Recorded, no pass or fail. */
+function announcedIsha(w: World, t: number): number | null {
+  const place = w.placeIn(t)
+  if (!place) return null
+  const pp = w.page.store.loadPrayerPrefs(place)
+  const [y, m, d] = ymdOf(t).split('-').map(Number)
+  const h = w.page.hijri.byComputation(() => w.page.hijri.hijriParts(new Date(Date.UTC(y, m - 1, d, 12)), w.globalIn(t), 'UTC'))
+  return w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust, ramadan: h?.month === 9 }).isha.getTime()
 }
 function invariants(w: World, r: Result): Result['invariants'] {
   const inv: Result['invariants'] = {}
@@ -1912,6 +1945,10 @@ function invariants(w: World, r: Result): Result['invariants'] {
     if (d.exact === false) inexact++
     const due = d.prayer && d.kind !== 'iqama' ? prayerTime(w, d.prayer, d.at) ?? d.due : d.due
     const late = d.at - due
+    if (d.prayer === 'isha' && (d.kind === 'isha' || d.kind === 'adhan')) {
+      const said = announcedIsha(w, d.at)
+      if (said !== null && Math.abs(said - due) > 2 * MIN) w.notes.push(`${stamp(d.at)} ${d.source} isha: by the calendar the phone had at its last open; the server's word since puts it at ${stamp(said)}`)
+    }
     if (late > 2 * MIN) i1.push(`${stamp(d.at)} ${d.source} ${d.kind}${d.prayer ? ' ' + d.prayer : ''}: due ${stamp(due)}, delivered ${Math.round(late / 1000)} s late`)
     else if (d.prayer && (d.kind === d.prayer || d.kind === 'adhan' || d.kind === 'fajrAlarm') && late < -2 * MIN) i1.push(`${stamp(d.at)} ${d.source} ${d.kind} ${d.prayer}: the prayer is at ${stamp(due)}, delivered ${Math.round(-late / 1000)} s early (wrong time)`)
   }
@@ -2031,8 +2068,30 @@ function invariants(w: World, r: Result): Result['invariants'] {
     inv['8 iOS 18: no floor prayer out for a suhoor, no suhoor out for a goal'] = {
       checked: c8,
       fails: i8,
-      note: lastB ? `last plan: ${lastB.base.length} candidates → ${lastB.out.base.length} settings + ${lastB.out.goals.length} goals; floor-day prayers among the candidates ${lastB.base.filter((a: O) => (FIVE as readonly string[]).includes(a.kind) && a.at <= lastB.now + 7 * 24 * HOUR).length} of ${5 * 7} (bells.ts planAlerts keeps the 64 nearest of everything before the budget: with the iqama, the pre-alert and the adhkar on, the 7 floor days cannot all be candidates)` : undefined,
+      note: lastB ? `last plan: ${lastB.base.length} candidates → ${lastB.out.base.length} settings + ${lastB.out.goals.length} goals; floor-day prayers among the candidates ${lastB.base.filter((a: O) => (FIVE as readonly string[]).includes(a.kind) && a.at <= lastB.now + 7 * 24 * HOUR).length} of ${5 * 7}` : undefined,
     }
+    // Note N3 of run 1, now a check (prayers-first-1225): with everything on, every prayer of the seven days ahead is in
+    // the plan handed to the phone, whatever the iqama, the pre-alert, the adhkar, the reminders and the goals ask for.
+    const i8b: string[] = []
+    let c8b = 0
+    for (const b of recs) {
+      const place = w.placeIn(b.now)
+      if (!place || !b.base.length || w.page.push.loadPushPrefs().bells.length < 5) continue
+      c8b++
+      const inPlan = b.out.base.filter((a: O) => (FIVE as readonly string[]).includes(a.kind)).map((a: O) => a.at as number)
+      const pp = w.page.store.loadPrayerPrefs(place)
+      const out: string[] = []
+      for (let k = 0; k <= 7; k++) {
+        const [y, m, d] = ymdOf(b.now + k * 24 * HOUR).split('-').map(Number)
+        const t = w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust }) as unknown as Record<string, Date>
+        for (const p of FIVE) {
+          const x = t[p].getTime()
+          if (x > b.now + 5000 && x <= b.now + 7 * 24 * HOUR && !inPlan.some((y2: number) => Math.abs(y2 - x) < MIN)) out.push(`${p} ${stamp(x)}`)
+        }
+      }
+      if (out.length) i8b.push(`${stamp(b.now)}: ${out.length} prayer(s) of the seven days not in the plan (${out.slice(0, 4).join(', ')})`)
+    }
+    inv['8b iOS 18, everything on: every prayer of the seven days in the plan'] = { checked: c8b, fails: i8b }
   }
   // the defaults' 7 days (6–10): iOS's 64 always hold 7 whole days of the five prayers, with the default set
   if (w.ios && w.sc.live) {

@@ -86,7 +86,7 @@ describe('§5 the font and sizes', () => {
   it('the ayah markers in either digits; the text itself is never touched', () => {
     expect(disp.ayahDigits(255, 'arab')).toBe('٢٥٥')
     expect(disp.ayahDigits(255, 'latn')).toBe('255')
-    expect(read('web/src/quran/SuraView.tsx')).toContain('<Mkp n={ayahDigits(aya, d.digits)}')
+    expect(read('web/src/quran/AyahNumber.tsx')).toContain('<Mkp n={ayahDigits(aya, d.digits)}')
     expect(read('web/src/quran/AyahSheet.tsx')).toContain('ayahDigits(ayahOf(p.id), display.digits)')
     // The preview is an ayah from the data, never typed.
     expect(read('web/src/v2/reading/ReaderDisplay.tsx')).toContain('getAyah(sura, aya, content)')

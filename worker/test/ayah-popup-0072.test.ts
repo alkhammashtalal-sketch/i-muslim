@@ -23,11 +23,11 @@ describe('ayahPopup (quran/ayah-popup.ts)', () => {
     expect(ayahPopup()).toBeUndefined()
   })
   it('the three ayah-end controls take it (the pages of the prints, the Indo-Pak pages, «بلا صفحات»)', () => {
-    for (const [f, n] of [['quran/mushaf/MushafPage.tsx', 1], ['quran/mushaf/IndopakPage.tsx', 1], ['quran/SuraView.tsx', 1]] as const) {
+    for (const [f, n] of [['quran/mushaf/MushafPage.tsx', 1], ['quran/mushaf/IndopakPage.tsx', 1], ['quran/AyahNumber.tsx', 1]] as const) {
       const s = fs.readFileSync(path.join(WEB, f), 'utf8')
       expect(s.split('aria-haspopup={ayahPopup()}').length - 1, f).toBe(n)
     }
-    const sura = fs.readFileSync(path.join(WEB, 'quran/SuraView.tsx'), 'utf8')
+    const sura = fs.readFileSync(path.join(WEB, 'quran/AyahNumber.tsx'), 'utf8')
     expect(sura).not.toMatch(/className="ayah-num"[^>]*aria-haspopup="dialog"/)
   })
 })

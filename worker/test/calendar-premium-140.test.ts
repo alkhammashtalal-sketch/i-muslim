@@ -785,7 +785,7 @@ describe('item 8: the one budget of 64 (the coordinator\'s rule of 15 Dec for B1
       expect(r.asked).toHaveLength(5)
       expect(r.nights).toEqual(r.asked.slice(0, 3))
       expect(r.gone.sort((a, b) => b.at - a.at)).toEqual(far(r.base, 3))
-      // a plan with no adhan a week away: the adhan and the iqama fill the 64 in six days. The farthest other alert gives way, as before
+      // a plan with no adhan a week away: the week's adhan and the iqama fill the 64. The farthest other alert gives way, as before
       const six = await planned(place, now, [key(now, 2, place.timeZone)], { iqama: { on: true, min: { fajr: 20, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } } })
       expect(Math.max(...six.base.map((a) => a.at)) - now.getTime()).toBeLessThan(7 * DAY)
       expect(six.nights).toEqual(six.asked)

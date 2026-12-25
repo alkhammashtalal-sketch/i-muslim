@@ -1,0 +1,242 @@
+/* «الخط والحجم» in «حبر» (DisplayInk.tsx): the panel's own elements (v2/reading/ReaderDisplay.tsx, display.css) on this page alone,
+ * under `.di`. The ornate panel, and the reader's sheet that holds the same one, meet nothing here. */
+.di .rdd-panel {
+  gap: 0;
+}
+.di .rdd-panel .rd-section {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.di .rd-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 0 6px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.di .rd-section:first-child .rd-section-title {
+  margin-top: 12px;
+}
+.di .rdd-hint {
+  margin: 0 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+
+/* ---------- The font and the digits: chips ---------- */
+.di .rd-chips {
+  gap: 12px 8px;
+}
+.di .rdd-panel .rd-chip {
+  position: relative;
+  min-height: 36px;
+  padding: 5px 14px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+.di .rdd-panel .rd-chip::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.di .rdd-panel .rd-chip[aria-pressed='true'] {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  color: var(--text);
+  font-weight: 600;
+}
+.di .rdd-digits {
+  font-weight: inherit;
+}
+/* (the Complex's Hafs draws a mark of its own where Urdu writes its ye: that name is in the app's letters there) */
+[lang='ur'] .di .rdd-font-hafs {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+}
+
+/* ---------- The mushafs: rows between hairlines, a tick on the chosen one ---------- */
+.di .rdd-mushafs {
+  gap: 0;
+  border-top: 1px solid var(--hair);
+}
+.di .rdd-mushaf,
+.di .rdd-mushaf[aria-checked='true'] {
+  position: relative;
+  min-height: 58px;
+  padding: 7px 0;
+  padding-inline-end: 34px;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  font: inherit;
+  line-height: 1.5;
+}
+.di .rdd-mushaf .rdd-mushaf-name,
+.di .rdd-mushaf[aria-checked='true'] .rdd-mushaf-name {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.di .rdd-mushaf-sub {
+  font-size: 0.8125rem;
+}
+.di .rdd-mushaf[aria-checked='true']::after {
+  content: '';
+  position: absolute;
+  inset-inline-end: 6px;
+  top: 50%;
+  width: 7px;
+  height: 13px;
+  margin-top: -10px;
+  border: solid var(--text);
+  border-width: 0 1.8px 1.8px 0;
+  transform: rotate(42deg);
+}
+
+/* ---------- The coloured tajweed ---------- */
+.di .rdd-switch-row {
+  margin-top: 22px;
+}
+.di .rdd-switch-row .rd-section-title {
+  margin: 0;
+}
+/* the app's one switch (ink-components.css .switch): 46 × 28 in a hairline, ink when on */
+.di .rdd-switch {
+  width: 46px;
+  height: 28px;
+  margin: 8px 0;
+  border-color: var(--off);
+  background: transparent;
+}
+.di .rdd-switch::before {
+  inset: -9px 0;
+}
+.di .rdd-switch-knob {
+  top: 2px;
+  inset-inline-start: 2px;
+  width: 22px;
+  height: 22px;
+  background: var(--muted);
+  box-shadow: none;
+  opacity: 0.55;
+}
+.di .rdd-switch[aria-checked='true'] {
+  border-color: var(--text);
+  background: var(--text);
+}
+.di .rdd-switch[aria-checked='true'] .rdd-switch-knob {
+  inset-inline-start: 20px;
+  background: var(--bg);
+  opacity: 1;
+}
+.di .rdd-tajweed-key .rd-section-title {
+  margin-top: 14px;
+}
+
+/* ---------- The three sizes ---------- */
+.di .rdd-panel .rd-section > .rdd-size:first-child {
+  margin-top: 26px;
+  border-top: 1px solid var(--hair);
+}
+.di .rdd-size {
+  min-height: 58px;
+  box-sizing: border-box;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.di .rdd-size + .rdd-size {
+  border-top: 0;
+}
+.di .rdd-size-label {
+  font-size: 1rem;
+}
+.di .rdd-value {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.di .rdd-step {
+  position: relative;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+}
+/* the kit's own plus (kit/icons.tsx InkPlus) and its lying half for the minus, in the place of the letters of them */
+.di .rdd-step > span {
+  visibility: hidden;
+}
+.di .rdd-step::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M5.5 12h13'/%3E%3C/svg%3E") center / 22px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M5.5 12h13'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+.di .rdd-step[data-testid$='-plus']::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5.5v13M5.5 12h13'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5.5v13M5.5 12h13'/%3E%3C/svg%3E");
+}
+.di .rdd-step[aria-disabled='true'] {
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--off);
+  opacity: 1;
+}
+
+/* ---------- The ayah as it will be, and the way back to the app's own ---------- */
+/* (the ayah is the framed element itself: a block, for as a column its last word, held to its marker, went under the others) */
+.ik-page.di .rdd-preview-ayah.ik-framed {
+  display: block;
+  min-height: 0;
+  margin-top: 10px;
+  padding: 44px 24px 38px;
+}
+.di .rdd-preview .translation,
+.di .rdd-preview-tafsir {
+  margin-top: 12px;
+}
+.di .rdd-reset {
+  position: relative;
+  width: auto;
+  min-height: 42px;
+  margin-top: 26px;
+  padding: 6px 20px;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-size: 0.90625rem;
+  font-weight: 500;
+}
+.di .rdd-reset::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+/* nothing to put back: quiet, and read all the same */
+.di .rdd-reset[aria-disabled='true'] {
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+}
+@media (forced-colors: active) {
+  .di .rdd-panel .rd-chip,
+  .di .rdd-step,
+  .di .rdd-reset {
+    border: 1px solid ButtonText;
+  }
+  .di .rdd-panel .rd-chip[aria-pressed='true'] {
+    outline: 2px solid Highlight;
+  }
+}

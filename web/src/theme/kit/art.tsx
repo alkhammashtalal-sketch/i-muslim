@@ -7,13 +7,22 @@ import { createPortal } from 'react-dom'
 import { Divider, Headpiece, Ring, Star, TextFrame } from '../../v2/ornament'
 
 /** (أ) The rose headpiece, right under the page's head, with the opening words in its clear middle; what is longer goes on
- *  under it. */
-export const InkHeadpiece = ({ children }: { children: ReactNode }) => (
-  <div className="ik-headpiece">
+ *  under it. `clear`: the words of a page that writes several lines there, in any language and at any size: each line is as
+ *  wide as the vines leave it at its height, 8 points off their leaves (kit.css .ik-vine). */
+export const InkHeadpiece = ({ children, clear = false }: { children: ReactNode; clear?: boolean }) => (
+  <div className={`ik-headpiece${clear ? ' is-clear' : ''}`}>
     <div className="ik-headpiece-art" aria-hidden="true">
       <Headpiece />
     </div>
-    <div className="ik-headpiece-in">{children}</div>
+    <div className="ik-headpiece-in">
+      {clear && (
+        <>
+          <span className="ik-vine is-l" aria-hidden="true" />
+          <span className="ik-vine is-r" aria-hidden="true" />
+        </>
+      )}
+      {children}
+    </div>
   </div>
 )
 
@@ -61,8 +70,9 @@ export const InkRing = ({ children, size }: { children: ReactNode; size?: string
  *  evidence): into every `of` under this box, whenever it comes, and into nothing else, so a translation beside it stays
  *  outside. The frame has a place of its own in the text's box (a span React does not know, put back if the text is written
  *  again), and the text's room is written in kit.css (`.ik-framed`), before the page is painted, so its words stand where
- *  they are with or without the picture. */
-export function InkFramed({ of, className, children }: { of: string; className?: string; children: ReactNode }) {
+ *  they are with or without the picture. `full`: the page's one text, in the frame and the room of <InkFrame>, not the small
+ *  one of a list's. */
+export function InkFramed({ of, full = false, className, children }: { of: string; full?: boolean; className?: string; children: ReactNode }) {
   const root = useRef<HTMLDivElement>(null)
   const [places, setPlaces] = useState<Element[]>([])
   useLayoutEffect(() => {
@@ -70,9 +80,10 @@ export function InkFramed({ of, className, children }: { of: string; className?:
     if (!el) return
     const look = () => {
       const now = [...el.querySelectorAll(of)].map((b) => {
+        // (also where the page writes the text's class again, as a hadith covered and shown: given back, and only when gone)
+        for (const c of full ? ['ik-framed', 'is-full'] : ['ik-framed']) if (!b.classList.contains(c)) b.classList.add(c)
         const had = [...b.children].find((c) => c.classList.contains('ik-framed-art'))
         if (had) return had
-        b.classList.add('ik-framed')
         const place = document.createElement('span')
         place.className = 'ik-framed-art'
         b.prepend(place)
@@ -82,13 +93,13 @@ export function InkFramed({ of, className, children }: { of: string; className?:
     }
     look()
     const mo = new MutationObserver(look)
-    mo.observe(el, { childList: true, subtree: true })
+    mo.observe(el, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] })
     return () => mo.disconnect()
-  }, [of])
+  }, [of, full])
   return (
     <div ref={root} className={className}>
       {children}
-      {places.map((b, i) => createPortal(<TextFrame small />, b, String(i)))}
+      {places.map((b, i) => createPortal(<TextFrame small={!full} />, b, String(i)))}
     </div>
   )
 }

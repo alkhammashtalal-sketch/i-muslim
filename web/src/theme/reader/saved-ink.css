@@ -1,0 +1,62 @@
+/* «محفوظاتي» in «حبر» (the tabs of all-pages-1224/screens/answer.png, the rows of library.png), read with this page alone. */
+.svi .ik-tabs {
+  justify-content: center;
+  gap: 0 24px;
+}
+.svi-list > .ik-row {
+  min-height: 72px;
+}
+.svi-list .ik-row-go {
+  padding: 11px 0;
+}
+.svi-first {
+  display: block;
+  font-family: var(--font-text);
+  font-size: 1.125rem;
+  line-height: 1.8;
+}
+.svi-x {
+  margin-inline-end: -13px;
+  color: var(--muted);
+}
+.svi-none {
+  margin: 32px 0 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.svi-note {
+  padding: 13px 0 6px;
+  border-bottom: 1px solid var(--hair);
+}
+.svi-note > p {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.75;
+}
+.svi-note > a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  min-height: 44px;
+  padding-top: 4px;
+  box-sizing: border-box;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  text-decoration: none;
+  color: var(--muted);
+}
+.svi-note .svi-first {
+  font-size: 1rem;
+}
+.svi-foot {
+  margin: 16px 0 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}

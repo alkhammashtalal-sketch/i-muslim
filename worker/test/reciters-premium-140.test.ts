@@ -99,10 +99,14 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     expect(dn.match(/import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && P\?\.(waiting|cellular)/g)).toEqual(['import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.waiting', 'import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.cellular'])
     // the base page itself is untouched
     expect(git('diff', '--name-only', BASE, '--', 'web/src/v2/reading/Reciters.tsx', 'web/src/v2/reading/ReciterAvatar.tsx', 'web/src/v2/reading/ReciterAvatar.css', 'web/src/v2/reading/downloads.css').trim()).toBe('')
-    // (reading.css but for the opening words of an ayah, which wrap since the council of 24 Dec 2026, item 9, and the quoted text
-    // in the app's Naskh, not the phone's, since 560bd655a)
-    const css = (s: string) => s.replace(/\/\*(?:(?!\*\/)[\s\S])*\*\/\s*\.rd-first \{[^}]*\}/, '').replace("font-family: 'Amiri', var(--font-ar, serif);", 'font-family: var(--font-text);')
-    expect(css(read('web/src/v2/reading/reading.css'))).toBe(css(git('show', `${BASE}:web/src/v2/reading/reading.css`)))
+    // reading.css but for two things outside the page: the opening words of an ayah, which wrap since the council of 24 Dec
+    // 2026 (item 9), and the ayat inside Ibn Kathir's English in the app's Naskh, by the language their paragraphs carry
+    // (gate-rest-1225; arabic-type-talal1216.test.ts)
+    const css = (s: string) => s.replace(/\/\*(?:(?!\*\/)[\s\S])*\*\/\s*\.rd-first \{[^}]*\}/, '')
+    const was = git('show', `${BASE}:web/src/v2/reading/reading.css`)
+    const [amiri, naskh] = [".rd-qf p[dir='rtl'] {\n  font-family: 'Amiri', var(--font-ar, serif);", ".rd-qf p[lang='ar'] {\n  font-family: var(--font-text);"]
+    expect(was.split(amiri)).toHaveLength(2)
+    expect(css(read('web/src/v2/reading/reading.css'))).toBe(css(was).replace(amiri, naskh))
     expect(import.meta.env.VITE_POLISH_RECITERS).toBeUndefined()
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
@@ -400,7 +404,8 @@ describe('the images and the look', () => {
     expect(section).toContain('rc_empty.jpg')
   })
   it('the waves as the board places them; the empty painting whole at 2:1, never cut', () => {
-    expect(css).toContain("url('./art/rc_wave.jpg') center 20% / 170% auto no-repeat")
+    // the board's size, 170% of the card's width, from the card's top; its foot melts, so a tall head shows no edge of it
+    expect(css).toMatch(/\.rcp \.rcp-cur-bg::before \{[^}]*padding-top: 85%;[^}]*url\('\.\/art\/rc_wave\.jpg'\) center top \/ 170% auto no-repeat;[^}]*mask-image: linear-gradient\(180deg, #000 76%, transparent\)/)
     expect(css).toMatch(/\.rcp-emp-img \{[^}]*aspect-ratio: 2 \/ 1;/)
     expect(css).not.toMatch(/object-fit:\s*cover/)
   })

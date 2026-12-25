@@ -10,7 +10,7 @@ export default function SourcesInk({ title, children }: { title: string; childre
   const all = children as ReactNode[]
   return (
     <InkPage title={title} testId="sources-ink" className="sri">
-      <InkHeadpiece>{all[0]}</InkHeadpiece>
+      <InkHeadpiece clear>{all[0]}</InkHeadpiece>
       <InkDivider />
       <InkMarks of=".sr-group-h > h2, .sr-follow h2, .sr-err > h2" className="sri-page">
         {all.slice(1)}

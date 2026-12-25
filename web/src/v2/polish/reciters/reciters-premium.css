@@ -74,11 +74,29 @@
   position: absolute;
   inset: 0 0 -2.5rem;
   z-index: -1;
-  background:
-    linear-gradient(180deg, rgba(14, 28, 62, 0.05) 0%, rgba(14, 28, 62, 0.45) 30%, rgba(14, 28, 62, 0.8) 52%, rgba(14, 28, 62, 0.8) calc(100% - 2.5rem), rgba(14, 28, 62, 0.4)),
-    #16305f url('./art/rc_wave.jpg') center 20% / 170% auto no-repeat;
+  background: #16305f;
   -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 2.5rem), transparent);
   mask-image: linear-gradient(180deg, #000 calc(100% - 2.5rem), transparent);
+}
+/* the waves at the board's size, 170% of the card's width (the picture is 1500 × 750, so 85% high), from the card's top,
+ * their foot melting into the lapis: a head taller than the picture (a narrow phone, a long name, a large text) showed
+ * the picture's two edges as lines across the card */
+.rcp .rcp-cur-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding-top: 85%;
+  background: url('./art/rc_wave.jpg') center top / 170% auto no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, #000 76%, transparent);
+  mask-image: linear-gradient(180deg, #000 76%, transparent);
+}
+.rcp .rcp-cur-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(14, 28, 62, 0.05) 0%, rgba(14, 28, 62, 0.45) 30%, rgba(14, 28, 62, 0.8) 52%, rgba(14, 28, 62, 0.8) calc(100% - 2.5rem), rgba(14, 28, 62, 0.4));
 }
 .rcp .rcp-cur-in {
   position: relative;
@@ -218,7 +236,8 @@
 .rcp .rcp-cur-dl .rd-primary,
 .rcp .rcp-cur-dl .rd-secondary {
   min-block-size: 44px;
-  padding: 0 14px;
+  /* room over and under a label of two lines: at the phone's largest text the marks of «كاملًا» lay on the edge */
+  padding: 10px 14px;
   border-radius: 22px;
   font-size: 0.875rem;
   font-weight: 700;
@@ -380,7 +399,9 @@
   text-align: start;
 }
 .rcp .rd-reciter-name {
-  overflow-wrap: break-word;
+  /* a name of one long word breaks inside its row, never past it (the row's text box is as wide as its longest word) */
+  word-break: break-word;
+  overflow-wrap: anywhere;
   font-size: 0.96875rem;
   font-weight: 700;
   line-height: 1.45;

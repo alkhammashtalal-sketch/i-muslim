@@ -1,0 +1,218 @@
+/* «هو الله» in «حبر»: the page's own elements (v2/daily/tools.css, names/name-day.css) dressed under `.nmi`, read with this page
+ * alone. */
+.nmi-sub {
+  margin: 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--gold-dark);
+}
+
+/* ---------- What the list is, and where it comes from ---------- */
+.nmi .tool-card {
+  margin: 4px 0 18px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+  text-wrap: balance;
+}
+.nmi .nm-order {
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.nmi .tool-btn {
+  width: auto;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 6px;
+}
+.nmi .tool-quote {
+  margin: 4px 0 8px;
+  padding: 14px 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.65;
+  text-align: start;
+  text-wrap: pretty;
+}
+:root[data-style='ink'] .nmi .tool-quote > .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  border: 0;
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  color: var(--muted);
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.nmi .tool-source {
+  justify-content: center;
+  text-align: center;
+}
+.nmi .tool-source b {
+  font-weight: 500;
+}
+.nmi .ik-search .tool-field {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.nmi .tool-note {
+  margin: 28px 0 0;
+  text-align: center;
+}
+
+/* ---------- The names, a row each ---------- */
+.nmi .nm-list {
+  gap: 0;
+  margin-top: 16px;
+  border-top: 1px solid var(--hair);
+}
+.nmi .nm-list a {
+  position: relative;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  column-gap: 8px;
+  min-height: 66px;
+  padding: 9px 0;
+  padding-inline-end: 26px;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.nmi .nm-list a::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  inset-inline-end: 5px;
+  box-sizing: border-box;
+  width: 9px;
+  height: 9px;
+  margin-top: -5px;
+  border: solid var(--muted);
+  border-width: 0 0 1.6px 1.6px;
+  transform: rotate(45deg);
+}
+[dir='ltr'] .nmi .nm-list a::after {
+  transform: rotate(-135deg);
+}
+.nmi .nm-n {
+  text-align: start;
+  color: var(--gold-dark);
+}
+/* a name over its sound and its meaning, at the row's start in a language that reads from the left too */
+.nmi .nm-name {
+  justify-self: start;
+  font-size: 1.375rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+.nmi .names-grid {
+  gap: 0;
+  margin-top: 16px;
+  border-top: 1px solid var(--hair);
+}
+.nmi .names-grid button {
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+/* ---------- The appendix ---------- */
+.nmi .nm-appendix {
+  margin: 28px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.nmi .nm-appendix > h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.nmi .nm-in-ar {
+  font-size: 0.8125rem;
+}
+.nmi .nm-appendix ul {
+  border-top: 1px solid var(--hair);
+}
+.nmi .nm-appendix li,
+.nmi .nm-appendix li:first-child {
+  padding: 11px 0;
+  border-top: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.nmi .nm-note {
+  margin: 0;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+}
+.nmi .nm-note > b {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.nmi .nm-note .nd-cite {
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.nmi .nm-book {
+  margin: 0;
+}
+
+/* ---------- A name's sheet ---------- */
+.nmi .tool-text > .ma {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 2.1;
+  text-align: center;
+}
+.nmi .name-big {
+  margin: 0 0 6px;
+  color: var(--text);
+}
+.nmi .tool-label {
+  margin: 14px 0 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.nmi .tool-tafsir {
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.65;
+}

@@ -13,6 +13,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { ARABIC_LETTERS, cleanName, isCyrillicName, isName, sameArabicName } from './reciter-name-rule.mjs'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const RAW = path.join(ROOT, 'data/raw/recitation')
@@ -25,8 +26,7 @@ const LATIN_AS_ENGLISH = ['hi', 'am', 'ta', 'ja']
 // no Uzbek list, so each reciter takes the name mp3quran's Russian list writes in Cyrillic where it has one: a name in
 // Cyrillic letters (one stray Latin letter as mp3quran typed it is kept), not a list of keywords (two of its Russian
 // rows are «Коран,Аудио,Библиотека,MP3,…»); else mp3quran's English name, as before.
-export const CYRILLIC_FROM_RUSSIAN = ['uz']
-export const isCyrillicName = (n) => !!n && !/[,،]/.test(n) && (n.match(/[\u0400-\u04FF]/g) ?? []).length > (n.match(/[A-Za-z]/g) ?? []).length
+const CYRILLIC_FROM_RUSSIAN = ['uz']
 
 if (process.argv.includes('--fetch'))
   for (const l of Object.keys(LANGS)) {
@@ -42,7 +42,7 @@ const SRC = path.join(ROOT, 'data/sources/mp3quran/reciters-1.3')
 const cache = new Map()
 const lists = (dir, mp) => {
   const k = `${dir}:${mp}`
-  if (!cache.has(k)) cache.set(k, new Map(read(path.join(dir, `reciters-${mp}.json`)).reciters.map((x) => [x.id, x.name.trim()])))
+  if (!cache.has(k)) cache.set(k, new Map(read(path.join(dir, `reciters-${mp}.json`)).reciters.map((x) => [x.id, cleanName(x.name)])))
   return cache.get(k)
 }
 const reciterOfIn = (dir) => new Map(read(path.join(dir, 'reciters-ar.json')).reciters.flatMap((x) => x.moshaf.map((m) => [m.id, x.id])))
@@ -51,15 +51,21 @@ const moreFile = path.join(ROOT, 'web/src/config/recitation-more.json')
 if (fs.existsSync(moreFile)) rec.push(...read(moreFile).reciters.map((r) => ({ ...r, dir: SRC })))
 const reciterOf = new Map([RAW, ...(rec.some((r) => r.dir === SRC) ? [SRC] : [])].map((d) => [d, reciterOfIn(d)]))
 const nameIn = (r, mp) => lists(r.dir, mp).get(reciterOf.get(r.dir).get(r.read))
+const english = (r) => cleanName(nameIn(r, 'eng') ?? r.name.en)
 const names = {}
+const left = []
 for (const [mp, app] of Object.entries(LANGS))
   for (const r of rec) {
     const n = nameIn(r, mp)
-    if (n) (names[app] ??= {})[r.read] = n
+    // A row that is not a name (reciter-name-rule.mjs) is left: the Arabic name in Arabic letters, else the English one
+    const real = isName(n) && (!ARABIC_LETTERS.includes(app) || sameArabicName(n, r.name.ar))
+    if (n) (names[app] ??= {})[r.read] = real ? n : ARABIC_LETTERS.includes(app) ? cleanName(r.name.ar) : english(r)
+    if (n && !real) left.push(`${app} ${r.read} «${n}»`)
   }
 for (const l of ARABIC_SCRIPT) names[l] = Object.fromEntries(rec.map((r) => [r.read, r.name.ar]))
-for (const l of LATIN_AS_ENGLISH) names[l] = Object.fromEntries(rec.map((r) => [r.read, nameIn(r, 'eng') ?? r.name.en]))
+for (const l of LATIN_AS_ENGLISH) names[l] = Object.fromEntries(rec.map((r) => [r.read, english(r)]))
 for (const l of CYRILLIC_FROM_RUSSIAN)
-  names[l] = Object.fromEntries(rec.map((r) => [r.read, ((ru) => (isCyrillicName(ru) ? ru : (nameIn(r, 'eng') ?? r.name.en)))(nameIn(r, 'ru'))]))
-fs.writeFileSync(path.join(ROOT, 'web/src/config/reciter-names.json'), JSON.stringify({ _about: 'scripts/ingest/reciter-names.mjs: the reciters’ names as mp3quran.net writes them in each language (/reciters?language=), by read id. Pashto and Central Kurdish: the Arabic name (mp3quran’s own). Hindi, Amharic, Tamil and Japanese: mp3quran’s English name, in Latin letters (add-on 0072-add158 §1.6: no list of theirs, and neither QuranEnc nor HadeethEnc publishes these names). Uzbek: mp3quran’s Russian name in Cyrillic where it has one, else its English name (decision 14, decisions-1.3).', names }, null, 1) + '\n')
+  names[l] = Object.fromEntries(rec.map((r) => [r.read, ((ru) => (isCyrillicName(ru) ? ru : english(r)))(nameIn(r, 'ru'))]))
+fs.writeFileSync(path.join(ROOT, 'web/src/config/reciter-names.json'), JSON.stringify({ _about: 'scripts/ingest/reciter-names.mjs: the reciters’ names as mp3quran.net writes them in each language (/reciters?language=), by read id. Pashto and Central Kurdish: the Arabic name (mp3quran’s own). Hindi, Amharic, Tamil and Japanese: mp3quran’s English name, in Latin letters (add-on 0072-add158 §1.6: no list of theirs, and neither QuranEnc nor HadeethEnc publishes these names). Uzbek: mp3quran’s Russian name in Cyrillic where it has one, else its English name (decision 14, decisions-1.3). A row of a list that is not a name (search words, a stray sign, the name’s meaning put into Urdu or Persian) is left for mp3quran’s Arabic name in those two and its English one elsewhere (scripts/ingest/reciter-name-rule.mjs).', names }, null, 1) + '\n')
 console.log(Object.entries(names).map(([l, v]) => `${l} ${Object.keys(v).length}`).join(', '))
+if (left.length) console.log(`left, not a name: ${left.length}\n${left.join('\n')}`)

@@ -881,7 +881,7 @@ describe('the council’s words', () => {
       'تخطَّ اليوم',
       'قبلها ٤، الفرض ٤، بعدها ٢',
     ])
-    expect([MQ_PREMIUM_TEXT.ar.tabMawaqif, MQ_PREMIUM_TEXT.ar.tabDuas]).toEqual(['أذكار', 'أدعية'])
+    expect([MQ_PREMIUM_TEXT.ar.tabMawaqif, MQ_PREMIUM_TEXT.ar.tabDuas]).toEqual(['أذكار المواقف', 'أذكار وأدعية'])
     // the Arabic voice's sentence is said in the Arabic interface of the Arabic voice alone
     expect(read('web/src/listen/Listen.tsx')).toContain("const line = lang === 'ar' && tag.split('-')[0] === 'ar' ? NO_ARABIC_VOICE : LISTEN[lang].installVoice.replace('{lang}', langName(tag, lang))")
   })
@@ -907,6 +907,7 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/polish/ask/AskPremium.tsx', /const AskInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/ask\/AskInk'\)\) : null/],
       // (its file is itself behind VITE_POLISH_LIBRARY, App.tsx)
       ['web/src/library/premium/LibraryPremium.tsx', /const LibraryInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/library\/LibraryInk'\)\) : null/],
+      // (its foot reads the adhkar's focus words, so that one's own switch too: its value is '1')
       ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' && import\.meta\.env\.VITE_ADHKAR_FOCUS === '1' \? lazy/],
     ]
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)

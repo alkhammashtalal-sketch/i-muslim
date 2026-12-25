@@ -58,7 +58,7 @@ describe('the titles handed to the phone’s search', () => {
     for (const x of [...all('ar'), ...all('en')]) for (const s of [x.title, ...x.keywords]) expect(s.split(/\s+/).length, s).toBeLessThanOrEqual(7)
     const from = [...read('web/src/native/title-index.ts').matchAll(/ from '([^']+)'/g)].map((m) => m[1])
     expect(from.sort()).toEqual(
-      ['@capacitor/core', '../../../shared/api', '../../../data/mawaqif.json', '../i18n', '../i18n/pack-core', '../lessons/hajj/meta', '../lessons/prayer/meta', '../lessons/wudu/meta', '../quran/api', '../quran/format', '../v2/daily/mawaqif/strings-mawaqif', '../v2/daily/ramadan/strings-ramadan', '../v2/daily/shortcuts/strings-shortcuts', '../v2/daily/strings-today', '../v2/daily/adhkar/strings-virtue', './quick-actions', './sura-latin'].sort(),
+      ['@capacitor/core', '../../../shared/api', '../../../data/mawaqif.json', '../i18n', '../i18n/pack-core', '../lessons/registry', '../quran/api', '../quran/format', '../v2/daily/mawaqif/strings-mawaqif', '../v2/daily/ramadan/strings-ramadan', '../v2/daily/shortcuts/strings-shortcuts', '../v2/daily/strings-today', '../v2/daily/adhkar/strings-virtue', './quick-actions', './sura-latin'].sort(),
     )
     // of the situations' file, their names; of the reader's server, the suras' list
     expect(read('web/src/native/title-index.ts')).not.toMatch(/segments|getSura\(|hadeeth|\.text\b/)

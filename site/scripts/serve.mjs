@@ -1,8 +1,8 @@
 // A local server for site/public that behaves like Workers Static Assets with site/wrangler.jsonc, for the tests and
 // a quick look, with no Cloudflare and no wrangler:
 //   node site/scripts/serve.mjs [port]          (default 8852; 127.0.0.1 only)
-// The rules of public/_redirects come first, as Cloudflare applies them before the files (add-on 0072-add209 §3: /get
-// and /en/ are 302s to the home page). html_handling "auto-trailing-slash": / serves index.html, /privacy serves
+// The rules of public/_redirects come first, as Cloudflare applies them before the files (none since 20 Dec: /get and
+// /app are pages). html_handling "auto-trailing-slash": / serves index.html, /privacy serves
 // privacy.html, /privacy.html and /privacy/ redirect to /privacy. not_found_handling "404-page": the nearest 404.html,
 // status 404. The rules of public/_headers are applied (path patterns with *). No Worker code runs: the site is static
 // files only since add209 (site/src/get.js is kept, unused).
@@ -23,6 +23,14 @@ const TYPES = {
   '.svg': 'image/svg+xml',
   '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
+  // the muezzins' clips (add-on 0072-add277 §1.4), as Cloudflare types them
+  '.m4a': 'audio/mp4',
+  '.ogg': 'audio/ogg',
+  '.caf': 'audio/x-caf',
+  // the film and its subtitles (25 Dec 2026), as Cloudflare types them; sent whole, as Cloudflare does (no byte ranges)
+  '.mp4': 'video/mp4',
+  '.vtt': 'text/vtt; charset=utf-8',
 }
 
 /** public/_headers as [pattern RegExp, [name, value][]][] (Cloudflare's format: a path line, then indented headers). */
@@ -100,6 +108,11 @@ export function createServer() {
     const url = new URL(req.url ?? '/', 'http://localhost')
     const headers = {}
     for (const [re, hs] of rules) if (re.test(url.pathname)) for (const [k, v] of hs) headers[k.toLowerCase()] = v
+    // plain http on this machine: WebKit upgrades even 127.0.0.1 under upgrade-insecure-requests (Chrome spares
+    // localhost), so the page would ask for https://127.0.0.1 and load nothing; the deployed site is https, where the
+    // directive changes nothing. The rest of the policy stays as it is (add-on 0072-add281: the checks run on WebKit).
+    if (headers['content-security-policy']) headers['content-security-policy'] = headers['content-security-policy'].replace(/;\s*upgrade-insecure-requests/, '')
+    delete headers['strict-transport-security']
     if (req.method !== 'GET' && req.method !== 'HEAD') {
       res.writeHead(405, headers).end()
       return

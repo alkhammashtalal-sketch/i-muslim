@@ -6,7 +6,7 @@
 //   - on, every row of the base SettingsSheet is in the premium page (the inventory), in a browser and in the app;
 //   - the search folds Arabic (diacritics, hamza forms, ta marbuta), Urdu and Persian letters, Latin accents; it marks
 //     the letters as written;
-//   - the count's Arabic forms (نتيجة، نتيجتان، ٣ نتائج، ١١ نتيجة …);
+//   - the count's Arabic forms (نتيجة واحدة، نتيجتان، ٣ نتائج، ١١ نتيجة …);
 //   - every result of the page's own rows taps its row's very function, and that function does the row's work; the
 //     suggestions find their row in all 32 languages; the new words in all 32.
 import { execFileSync } from 'node:child_process'
@@ -312,6 +312,12 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     expect(css.filter((l) => l.includes('{'))).toEqual(['+.al-select {', '+.al-report textarea {'])
     // WorldSettings.tsx differs by one class alone: its list drawn as the app's own, not the browser's (visible-1224)
     expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/WorldSettings.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l)).map((l) => l.slice(1).replace(' al-select', ''))).toEqual(Array(2).fill('        <select className="v2-set-value" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">'))
+    // DraftMtNote.tsx: its style line alone, 12.8 px to 13.1 in the language picker (gate-rest-1225)
+    const note = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\/)\S/.test(l))
+    expect(note).toEqual([
+      "-  const style = Tag === 'span' ? { display: 'block', fontSize: '0.8em', lineHeight: 1.5, opacity: 0.85 } : { margin: '0.8em 18px', fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, textAlign: 'center' as const }",
+      "+  const style = { fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, ...(Tag === 'span' ? { display: 'block' } : { margin: '0.8em 18px', textAlign: 'center' as const }) }",
+    ])
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
     // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
@@ -398,9 +404,9 @@ describe('the search', () => {
     const [x] = Q.searchRows([{ key: 'look', group: 'مظهر يومك', title: 'مظهر يومك', words: ['السماء في المحراب', 'العنكبوت المغربي'] }], 'المغربي')
     expect(x.word).toBe('العنكبوت المغربي')
   })
-  it('the count in Arabic: نتيجة، نتيجتان، ٣ نتائج، ١٠ نتائج، ١١ نتيجة، ١٠٠ نتيجة; none is «لا نتيجة»', () => {
+  it('the count in Arabic: نتيجة واحدة، نتيجتان، ٣ نتائج، ١٠ نتائج، ١١ نتيجة، ١٠٠ نتيجة; none is «لا نتيجة»', () => {
     const c = SETTINGS_PREMIUM_TEXT.ar.count
-    expect([1, 2, 3, 10, 11, 99, 100, 102].map((n) => plural(c, n, 'ar'))).toEqual(['نتيجة', 'نتيجتان', '٣ نتائج', '١٠ نتائج', '١١ نتيجة', '٩٩ نتيجة', '١٠٠ نتيجة', '١٠٢ نتيجة'])
+    expect([1, 2, 3, 10, 11, 99, 100, 102].map((n) => plural(c, n, 'ar'))).toEqual(['نتيجة واحدة', 'نتيجتان', '٣ نتائج', '١٠ نتائج', '١١ نتيجة', '٩٩ نتيجة', '١٠٠ نتيجة', '١٠٢ نتيجة'])
     expect(plural(c, 0, 'ar')).toBe('لا نتيجة')
     expect(SETTINGS_PREMIUM_TEXT.ar.none).toBe('لا نتيجة')
     expect([1, 2].map((n) => plural(SETTINGS_PREMIUM_TEXT.en.count, n, 'en'))).toEqual(['1 result', '2 results'])

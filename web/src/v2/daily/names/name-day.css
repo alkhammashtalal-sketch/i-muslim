@@ -14,17 +14,6 @@
     0 12px 32px var(--sh2);
   padding: 16px 16px 18px;
 }
-.nd-head {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-.nd-title {
-  margin: 0;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--gold-dark);
-}
 .nd-name {
   margin: 0;
   font-size: 1.375rem;
@@ -63,14 +52,6 @@
 .nd-tafsir.is-empty {
   color: var(--muted);
   font-size: 0.875rem;
-}
-.nd-more summary {
-  display: flex;
-  align-items: center;
-  min-height: 44px;
-  cursor: pointer;
-  font-size: 0.875rem;
-  color: var(--azure);
 }
 .nd-meaning {
   margin-top: 6px;
@@ -111,57 +92,6 @@
   text-underline-offset: 3px;
 }
 
-/* Add-on 0072-add1. The home card, short: the name and its ayah, the whole card a link to the name's page. */
-a.nd-short {
-  display: block;
-  color: var(--text);
-  text-decoration: none;
-}
-a.nd-short:focus-visible {
-  outline: 3px solid var(--azure);
-  outline-offset: 3px;
-}
-.nd-short .nd-head,
-.nd-short .nd-title,
-.nd-short .nd-name,
-.nd-short .nd-short-q,
-.nd-short .nd-ayah,
-.nd-short .nd-ref,
-.nd-short .nd-short-meaning,
-.nd-short .nd-hadith {
-  display: block;
-}
-.nd-short-q {
-  margin-top: 10px;
-  border-top: 1px solid var(--border);
-  padding-top: 8px;
-}
-.nd-short-meaning {
-  margin-top: 6px;
-  font-size: 0.9375rem;
-  line-height: 1.7;
-  color: var(--text);
-}
-.nd-short .nd-hadith {
-  margin: 6px 0 2px;
-  font-family: var(--font-text);
-  font-size: 1.125rem;
-  line-height: 2;
-}
-.nd-more {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  min-height: 44px;
-  margin-top: 10px;
-  border-top: 1px solid var(--border);
-  padding-top: 6px;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  color: var(--azure);
-}
-
 /* The name's page: the entry, then its sheet in «القواعد المثلى», the previous and next names, and «كل الأسماء». */
 .nd-page {
   display: flex;
@@ -170,11 +100,6 @@ a.nd-short:focus-visible {
 }
 .nd-page h2.nd-name {
   font-size: 1.75rem;
-}
-.nd-book {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
 }
 .nd-nav {
   display: grid;

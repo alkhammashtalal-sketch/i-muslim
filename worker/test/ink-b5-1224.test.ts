@@ -195,9 +195,9 @@ describe('2. the settings: one page, two dresses', () => {
     expect(src).toMatch(/<div id=\{`\$\{lookId\}-four`\} hidden=\{!open\}>/)
     for (const w of ['s.appearanceTitle', 'label[prefs.appearance]', 's.autoSub', 's.note']) expect(src, w).toContain(w)
   })
-  it('the home’s mark is lifted while it is open and put back as it closes, and by nothing else', () => {
+  it('the home’s mark is lifted while it is open and put back as it closes, and by nothing else but the first opening, which covers it too (ink-b6b-1224.test.ts)', () => {
     expect(skin).toMatch(/coverHome\(true\)[\s\S]*return \(\) => \{\n\s+coverHome\(false\)/)
-    const users = ['web/src/theme/settings/skin.tsx']
+    const users = ['web/src/theme/settings/skin.tsx', 'web/src/theme/journey/JourneyInk.tsx']
     const walk = (d: string): string[] => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []))
     for (const f of walk('web/src')) if (!users.includes(f) && f !== 'web/src/theme/ink-runtime.ts') expect(read(f), f).not.toMatch(/coverHome/)
   })

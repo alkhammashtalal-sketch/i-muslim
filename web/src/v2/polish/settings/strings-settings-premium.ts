@@ -8,7 +8,7 @@
 //   - `suggest`: the words offered when nothing is found («الخط»، «الفجر»، «القارئ»، «نسخة»). Each is a piece of the title
 //     of its row in the same language (the font size, the Fajr alarm, the reciter, the backup), so each finds its row
 //     (worker/test/settings-premium-140.test.ts checks it in all 32); only those with a row on this device are offered.
-//   - `count`: the results' count by the language's plural forms (Arabic: «نتيجة»، «نتيجتان»، «٣ نتائج»، «١١ نتيجة»).
+//   - `count`: the results' count by the language's plural forms (Arabic: «نتيجة واحدة»، «نتيجتان»، «٣ نتائج»، «١١ نتيجة»).
 //   - `aboutGroup`: {app} is the app's own name in the language (STRINGS.appName).
 import type { Lang } from '../../../../../shared/api'
 import { withPacks } from '../../../i18n/pack-core'
@@ -20,7 +20,7 @@ const ar = {
   /** the «×» in the field */
   clear: 'امسح البحث',
   /** over the results */
-  count: { zero: 'لا نتيجة', one: 'نتيجة', two: 'نتيجتان', few: '{n} نتائج', many: '{n} نتيجة', other: '{n} نتيجة' } as Plural,
+  count: { zero: 'لا نتيجة', one: 'نتيجة واحدة', two: 'نتيجتان', few: '{n} نتائج', many: '{n} نتيجة', other: '{n} نتيجة' } as Plural,
   /** nothing found */
   none: 'لا نتيجة',
   /** before the suggested words */

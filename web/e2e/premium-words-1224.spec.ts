@@ -129,7 +129,8 @@ const broken = (page: Page) =>
 
 /** The words cut across: past the screen's edge, or past a box that hides what leaves it (overflow), by more than a pixel.
  *  Not in a row that scrolls across, nor where the design ends a line with «…». And a line cut through its letters by the
- *  top or the foot of such a box (a line wholly past it is one the design leaves out). */
+ *  top or the foot of such a box (a line wholly past it is one the design leaves out: no box round that one cuts it). A
+ *  book's title runs down its spine (writing-mode): its letters' heights lie across the screen, its line down it. */
 const cut = (page: Page) =>
   page.evaluate(() => {
     const out: string[] = []
@@ -140,9 +141,12 @@ const cut = (page: Page) =>
       if (!el || !n.nodeValue?.trim() || el.closest('svg, script, style, noscript, select, option, textarea, .sr-only')) continue
       if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true } as never)) continue
       range.selectNodeContents(n)
-      const half = 0.36 * parseFloat(getComputedStyle(el).fontSize)
-      const rects = [...range.getClientRects()].filter((r) => r.width > 0.5)
+      const own = getComputedStyle(el)
+      const half = 0.36 * parseFloat(own.fontSize)
+      const turned = own.writingMode !== 'horizontal-tb'
+      const rects = [...range.getClientRects()].filter((r) => r.width > 0.5 && r.height > 0.5)
       if (!rects.length) continue
+      const lines = rects.map((r) => (turned ? { t: r.top, f: r.bottom, gone: false } : { t: r.top + r.height / 2 - half, f: r.top + r.height / 2 + half, gone: false }))
       const l = Math.min(...rects.map((r) => r.left))
       const r = Math.max(...rects.map((r) => r.right))
       let a = 0
@@ -158,10 +162,11 @@ const cut = (page: Page) =>
         }
         if (/hidden|clip/.test(st.overflowY)) {
           const box = up.getBoundingClientRect()
-          for (const r of rects) {
-            const mid = r.top + r.height / 2
-            const [t, f] = [mid - half, mid + half]
-            if ((t < box.top - 1 && f > box.top + 1) || (f > box.bottom + 1 && t < box.bottom - 1))
+          for (const line of lines) {
+            const { t, f } = line
+            if (line.gone) continue
+            if (f <= box.top + 1 || t >= box.bottom - 1) line.gone = true
+            else if (t < box.top - 1 || f > box.bottom + 1)
               out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${n.nodeValue.trim().slice(0, 40)}» ${Math.round(t)}–${Math.round(f)} high in ${Math.round(box.top)}–${Math.round(box.bottom)} of .${String(up.className).split(' ')[0]}`)
           }
         }
@@ -172,7 +177,9 @@ const cut = (page: Page) =>
   })
 
 /** The words past the edge of their own small ground (a badge, a button, a chip: the nearest box round them with a colour,
- *  a picture or a line of its own, no taller than 160 px), by their letters and by more than a pixel. */
+ *  a picture or a line of its own, no taller than 160 px), by their letters and by more than a pixel. A ground cut to the
+ *  letters (background-clip: text, the gold leaf of a book's title) is their paint and no ground; and down a spine the
+ *  letters' heads look to the right. */
 const spill = (page: Page) =>
   page.evaluate(() => {
     const out: string[] = []
@@ -187,7 +194,8 @@ const spill = (page: Page) =>
       for (let up: Element | null = el, i = 0; up && i < 4; up = up.parentElement, i++) {
         const st = getComputedStyle(up)
         if (/hidden|clip|auto|scroll/.test(st.overflowX + st.overflowY)) break
-        if (st.display !== 'inline' && (st.backgroundImage !== 'none' || !/, 0\)$|transparent/.test(st.backgroundColor) || st.boxShadow !== 'none' || parseFloat(st.borderTopWidth) > 0)) {
+        const leaf = /text/.test(st.webkitBackgroundClip || st.backgroundClip)
+        if (st.display !== 'inline' && ((!leaf && (st.backgroundImage !== 'none' || !/, 0\)$|transparent/.test(st.backgroundColor))) || st.boxShadow !== 'none' || parseFloat(st.borderTopWidth) > 0)) {
           own = up
           break
         }
@@ -196,14 +204,18 @@ const spill = (page: Page) =>
       if (!box || box.height > 160) continue
       const st = getComputedStyle(el)
       g.font = `${st.fontWeight} ${st.fontSize} ${st.fontFamily}`
+      const turned = st.writingMode !== 'horizontal-tb'
       for (const m of n.nodeValue.matchAll(/\S+/g)) {
         range.setStart(n, m.index)
         range.setEnd(n, m.index + m[0].length)
         const t = g.measureText(m[0])
+        const over = t.fontBoundingBoxAscent / (t.fontBoundingBoxAscent + t.fontBoundingBoxDescent)
         for (const r of range.getClientRects()) {
           if (r.width <= 0.5) continue
-          const base = r.top + (r.height * t.fontBoundingBoxAscent) / (t.fontBoundingBoxAscent + t.fontBoundingBoxDescent)
-          const past = Math.max(box.left - r.left, r.right - box.right, box.top - (base - t.actualBoundingBoxAscent), base + t.actualBoundingBoxDescent - box.bottom)
+          const base = turned ? r.right - r.width * over : r.top + r.height * over
+          const past = turned
+            ? Math.max(box.top - r.top, r.bottom - box.bottom, base + t.actualBoundingBoxAscent - box.right, box.left - (base - t.actualBoundingBoxDescent))
+            : Math.max(box.left - r.left, r.right - box.right, box.top - (base - t.actualBoundingBoxAscent), base + t.actualBoundingBoxDescent - box.bottom)
           if (past > 1) out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${m[0]}» ${Math.round(past * 10) / 10} px past .${String(own!.className).split(' ')[0]}`)
         }
       }

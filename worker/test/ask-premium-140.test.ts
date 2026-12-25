@@ -84,8 +84,9 @@ beforeEach(() => store.clear())
 describe('off: «اسأل» as it was (ramadan-148)', () => {
   it('every branch reads VITE_POLISH_ASK === "on" where it is written; the premium modules only lazily, from three files', () => {
     const hits = execFileSync('git', ['grep', '-lE', "(from |import\\()'[./]+(v2/)?polish/ask/", '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    // (and the same page in «حبر», a chunk that AskPremium.tsx alone asks for, behind VITE_THEME_INK)
-    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx', 'web/src/theme/ask/AskInk.tsx'])
+    // (and the same page in «حبر», a chunk that AskPremium.tsx alone asks for, behind VITE_THEME_INK; and «محفوظاتي»'s, whose
+    // answers it draws from the same store, a chunk that Quran.tsx alone asks for, behind both switches)
+    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx', 'web/src/theme/ask/AskInk.tsx', 'web/src/theme/reader/SavedInk.tsx'])
     for (const f of ['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx']) {
       const src = read(f)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/ask/m)
@@ -420,11 +421,13 @@ describe('the words: 32 languages, the packs\' own block, no exclamation mark', 
 describe('the privacy policy: one line in each of the ten pages', () => {
   const pages = ['privacy.html', ...['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'].map((l) => `${l}/privacy.html`)]
   it('the line is under «what stays on your device», once', () => {
+    const device = (h: string) => h.slice(h.indexOf('id="p-device"'), h.indexOf('</section>', h.indexOf('id="p-device"')))
     for (const p of pages) {
       const html = read(`site/public/${p}`)
-      const dev = html.slice(html.indexOf('id="p-device"'), html.indexOf('</section>', html.indexOf('id="p-device"')))
+      const dev = device(html)
       const before = execFileSync('git', ['show', `${BASE}:site/public/${p}`], { cwd: ROOT, encoding: 'utf8' })
-      expect(html.split('\n').length - before.split('\n').length, p).toBe(1)
+      // its own section alone: the page's head has lines of its own (the link preview's tags, add-on 0072-add285)
+      expect(dev.split('\n').length - device(before).split('\n').length, p).toBe(1)
       expect((html.match(/<li>/g) ?? []).length - (before.match(/<li>/g) ?? []).length, p).toBe(1)
       expect(dev, p).toMatch(/«[^»]+»/)
       expect(html, p).not.toMatch(/<li><strong>[^<]*<\/strong>[^<]*!/)
