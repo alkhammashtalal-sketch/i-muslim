@@ -2,12 +2,15 @@
 // farther north (Reykjavik, 00:04; Bodø on the first evenings after the midnight sun, 00:42). Until it enters, the one before it
 // is current, and nothing says «the time of Isha» with the sun still up: the home, the times' page, the widgets and the watch
 // (web/src/daily/prayer-window.ts). And the server rings it, as the phone does (worker/src/push/schedule.ts).
+import fs from 'node:fs'
+import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { dayTimes, ymdIn, type Method } from '../../web/src/daily/prayer'
 import type { Place } from '../../web/src/daily/location'
 import { planAlerts, type PlanInput } from '../../web/src/native/bells'
 import { windowsOfDay } from '../../web/src/native/widget-data'
 import { prayerState } from '../../web/src/v2/daily/prayer-state'
+import { passedOf } from '../../web/src/v2/home/glass/Sky2'
 import type { PrayerChoices } from '../../web/src/v2/daily/store'
 import { AFTER_ISHA_MS, nextBell, type SubPrefs } from '../src/push/schedule'
 
@@ -82,5 +85,22 @@ describe('the server rings an evening’s prayer that comes after midnight, as t
     expect(rung.filter((x) => x.endsWith('isha'))).toHaveLength(3)
     // the portion comes half an hour after each Isha
     for (const x of rung.filter((y) => y.endsWith('isha'))) expect(rung).toContain(`${iso(new Date(Date.parse(`${x.slice(0, 16)}:00Z`) + AFTER_ISHA_MS))} ward`)
+  })
+})
+
+describe('the ring of «السماء الممتدّة ٢»', () => {
+  const RIYADH = place(24.6877, 46.7219, 'Asia/Riyadh')
+  // after Isha it was counted from last night's: two hours into a night of some ten it stood at four fifths
+  it.each([['2026-12-25T21:00', 0.2], ['2026-12-25T23:58', 0.5], ['2026-12-26T00:02', 0.5], ['2026-12-26T04:50', 0.95]] as const)('Riyadh, %s: the share of this night', (at, about) => {
+    const now = new Date(`${at}:00+03:00`)
+    const s = prayerState(RIYADH, now, by('UmmAlQura'))
+    expect(s.next.name).toBe('fajr')
+    expect(passedOf(s.prev.at, s.next.at, now)).toBeGreaterThan(about - 0.08)
+    expect(passedOf(s.prev.at, s.next.at, now)).toBeLessThan(about + 0.08)
+  })
+  it('its card says the next prayer’s own time: the night London’s clock changes, tomorrow’s Fajr', () => {
+    const src = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src/v2/home/glass/Sky2.tsx'), 'utf8')
+    expect(src).toContain('{clockOf(state.next.at, lang, place.timeZone)}')
+    expect(src).not.toMatch(/times\[next\]/)
   })
 })

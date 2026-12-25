@@ -13,7 +13,6 @@ import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
 import { cardName } from '../yourday/names'
 import { roomTo, useFit } from '../mihrab/fit'
-import { KINDS } from '../mihrab/sunpath'
 import type { PrayerKey } from '../mihrab/geo'
 import { clockOf } from '../mihrab/MihrabHome'
 import type { HeroInfo, LookChunk, NextProps } from '../sections/parts'
@@ -53,12 +52,11 @@ export function leftText(ms: number, lang: string) {
   return `⁦${nf.format(Math.floor(m / 60))}:${nf2.format(m % 60)}⁩`
 }
 
-/** The share of the time from the prayer before to the next one that has passed (the ring's arc). */
-export function passedOf(times: Record<PrayerKey, Date>, next: PrayerKey, nextAt: Date, now: Date) {
-  const i = KINDS.indexOf(next)
-  const prev = i > 0 ? times[KINDS[i - 1]].getTime() : times.isha.getTime() - 86_400_000
-  const span = nextAt.getTime() - prev
-  return span > 0 ? Math.min(1, Math.max(0, (now.getTime() - prev) / span)) : 0
+/** The share of the time from the prayer before to the next one that has passed (the ring's arc): from tonight's Isha to the
+ *  Fajr after it, before midnight too. */
+export function passedOf(prevAt: Date, nextAt: Date, now: Date) {
+  const span = nextAt.getTime() - prevAt.getTime()
+  return span > 0 ? Math.min(1, Math.max(0, (now.getTime() - prevAt.getTime()) / span)) : 0
 }
 
 /** «الصلاة القادمة» of «السماء الممتدّة ٢»: the ring, the prayer and its time, the Kaaba. Decision 411/5 (Talal 1 December
@@ -89,7 +87,7 @@ function Sky2NextOf({ lang, times, now, onCity, kaaba, kaabaLabel, occasion, fir
     )
   const next = state.next.name as PrayerKey
   const sunan = sunanLine(next, lang as never, false)
-  const passed = passedOf(times, next, state.next.at, now)
+  const passed = passedOf(state.prev.at, state.next.at, now)
   const C = 2 * Math.PI * 34
   return (
     <>
@@ -113,7 +111,7 @@ function Sky2NextOf({ lang, times, now, onCity, kaaba, kaabaLabel, occasion, fir
           </span>
           <span className="g2-next-name mh-next-name">
             <Fit className="g2-next-name-t" room=".g2-next" stop={first ? undefined : '.g2-kaaba'} words>
-              {tt.prayers[next]} {clockOf(times[next], lang, place.timeZone)}
+              {tt.prayers[next]} {clockOf(state.next.at, lang, place.timeZone)}
             </Fit>
           </span>
           {sunan && <span className="g2-sunan">{sunan.text}</span>}
