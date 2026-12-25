@@ -11,7 +11,7 @@ export const addDays = (date, n) => iso(at(date) + n * DAY)
 /** What is announced, each on the evening of the twenty-ninth of the month before: the first of Ramadan, the first of
  *  Shawwal, and the first of Dhul Hijjah, said by its Eid, the tenth. */
 export const WHICH = Object.freeze({
-  ramadan: Object.freeze({ month: 9, day: 1, before: 8, ar: 'أول رمضان' }),
+  ramadan: Object.freeze({ month: 9, day: 1, before: 8, past: 29, ar: 'أول رمضان' }),
   fitr: Object.freeze({ month: 10, day: 1, before: 9, ar: 'عيد الفطر' }),
   adha: Object.freeze({ month: 12, day: 10, before: 11, ar: 'عيد الأضحى' }),
 })
@@ -29,13 +29,14 @@ export function riyadh(now) {
   return { date: local.slice(0, 10), hour: Number(local.slice(11, 13)) }
 }
 
-/** The announcement an instant belongs to: the one whose day passed at most three days ago, else the next to come.
+/** The announcement an instant belongs to: the one whose day passed at most three days ago (`past`: Ramadan's to the month's end, for
+ *  its line numbers every day of it, and may have to be put right or taken back on any of them), else the next to come.
  *  `evening`: the calendar's twenty-ninth of the month before; `calendar`: the calendar's day; `next`: the day after. */
 export function announcement(which, now) {
   const w = WHICH[which]
   if (!w) return null
   const today = riyadh(now).date
-  for (let i = -3; i < 390; i++) {
+  for (let i = -(w.past ?? 3); i < 390; i++) {
     const calendar = addDays(today, i)
     const h = hijri(calendar)
     if (h.month !== w.month || h.day !== w.day) continue
@@ -59,7 +60,11 @@ export function knownZone(z) {
   }
 }
 /** The places whose zone has two names: a city's row has the first, some phones answer with the second. Whoever is told is known by both. */
-const TWO_NAMES = [['Asia/Kolkata', 'Asia/Calcutta'], ['Asia/Yangon', 'Asia/Rangoon'], ['Asia/Kathmandu', 'Asia/Katmandu'], ['Asia/Ho_Chi_Minh', 'Asia/Saigon'], ['Europe/Kyiv', 'Europe/Kiev'], ['Africa/Asmara', 'Africa/Asmera']]
+const TWO_NAMES = [
+  ['Asia/Kolkata', 'Asia/Calcutta'], ['Asia/Yangon', 'Asia/Rangoon'], ['Asia/Kathmandu', 'Asia/Katmandu'], ['Asia/Ho_Chi_Minh', 'Asia/Saigon'], ['Europe/Kyiv', 'Europe/Kiev'], ['Africa/Asmara', 'Africa/Asmera'],
+  ['America/Indiana/Indianapolis', 'America/Indianapolis'], ['America/Kentucky/Louisville', 'America/Louisville'],
+  ...['Buenos_Aires', 'Catamarca', 'Cordoba', 'Jujuy', 'Mendoza'].map((c) => [`America/Argentina/${c}`, `America/${c}`]),
+]
 export const namesOf = (z) => TWO_NAMES.find((pair) => pair.includes(z)) ?? [z]
 
 const REGION = new Intl.DisplayNames('ar', { type: 'region' })

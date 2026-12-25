@@ -25,7 +25,7 @@ on:
         type: string
         default: ''
       zones:
-        description: 'an Eid other countries announced for the same day: their time zones (Asia/Kuwait,Asia/Qatar); empty: the Kingdom alone'
+        description: 'an Eid other countries announced for the same day: their time zones (Asia/Kuwait,Asia/Qatar); empty: the Kingdom alone. With «undo»: those countries alone are taken back'
         type: string
         default: ''
 permissions:
@@ -39,7 +39,12 @@ jobs:
     timeout-minutes: 15
     environment: announce
     steps:
+      # GitHub shows the button only for a file on the default branch, and `main` has no tool: there the repository's variable
+      # ANNOUNCE_REF names the release's branch, and the tool is taken from it
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: "${{ vars.ANNOUNCE_REF || github.ref }}" }
+      - name: The tool is on this branch
+        run: '[ -f scripts/announce.mjs ] || { echo "ليست الأداة على هذا الفرع. اكتب اسم فرع الإصدار في متغير المستودع ANNOUNCE_REF. لم يُكتب شيء." >&2; exit 1; }'
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '24', cache: npm, cache-dependency-path: worker/package-lock.json }
       # say.ts calls the app's own functions, and a few of them import the interface's packages
