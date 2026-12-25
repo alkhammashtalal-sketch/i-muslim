@@ -221,7 +221,8 @@ describe('days counted, never in a row', () => {
     store.setItem(prayed.PRAYED_KEY ?? 'muslim.prayed.v1', JSON.stringify(log))
     const html = decode(render('ar', h(GoalsBody)))
     expect(html).toContain('data-testid="five-count" data-n="3"')
-    expect(html).toContain(GOALS_PREMIUM_TEXT.ar.fullDays.few!)
+    // (under its number, so the words say no number of their own: the council of 25 Dec 2026, item 19)
+    expect(html).toContain('الأيام التي أتممتَ فيها الخمس')
     expect(html).not.toMatch(/متتالي|in a row/)
   })
   it('a goal: its days of forty in the app\'s own words (TODAY.doneOf), and forty dots, twelve lit', () => {

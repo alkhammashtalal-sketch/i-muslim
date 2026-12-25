@@ -5,7 +5,7 @@
 // and English written for the screens, short and calm (CLAUDE.md §11: no exclamation, nothing of marketing); the other
 // thirty machine-translated like the rest of the interface, with each language's own words for «download», «reciter»
 // and «mobile data» as its pack already has them. No ayah and no hadith is here: «الفاتحة» is the sura's name, and the
-// sample is the reciter's own recording (source و, mp3quran). Counts are written as labels («منزّلة {n}»,
+// sample is the reciter's own recording (source و, mp3quran). Counts are written as labels («على جهازك {n}»,
 // "Downloaded: {n}"), so no language needs plural forms. {n} a number in the language's digits, {name} a reciter's name.
 import type { Lang } from '../../../../../shared/api'
 
@@ -47,16 +47,16 @@ const ar: RecitersPremiumText = {
   sample: 'استمع لنموذج: الفاتحة',
   sampleStop: 'أوقف النموذج',
   sampleOf: 'نموذج الفاتحة بصوت {name}',
-  downloadedN: 'منزّلة {n}',
+  downloadedN: 'على جهازك {n}',
   wifiTitle: 'التنزيل على الواي فاي فقط',
-  wifiSub: 'يتوقف على بيانات الجوال، ويُكمل حين تتصل بالواي فاي',
+  wifiSub: 'يقف إذا كنت على بيانات الجوال، ويُكمل حين تتصل بالواي فاي',
   wifiWaiting: 'ينتظر الواي فاي ليُكمل',
   wifiConfirm: 'أنت على بيانات الجوال، فيبدأ التنزيل حين تتصل بالواي فاي.',
   ringLabel: 'السور',
   offline: 'تُسمع بلا إنترنت، ولا تُحذف وحدها.',
   active: 'التنزيل الجاري',
   byReciter: 'حسب القارئ',
-  emptyTitle: 'لا تلاوة منزّلة بعد',
+  emptyTitle: 'لا تلاوة على جهازك بعد',
   emptyBody: 'احفظ على جهازك سورة من «استمع» في صفحتها، أو المصحف كاملًا من صفحة القرّاء، وتسمعها بلا إنترنت.',
   emptyMushaf: 'نزّل المصحف كاملًا',
   emptyPick: 'اختر القارئ',

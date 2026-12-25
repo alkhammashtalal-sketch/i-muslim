@@ -8,7 +8,7 @@
 //   4 by reciter: each opens his suras, a sura deleted, and all of his after the same confirmation.
 import { useEffect, useState } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
-import { countSepOf, countsApart } from '../../i18n/digits'
+import { countSepOf } from '../../i18n/digits'
 import {
   cancelAll,
   deleteReciter,
@@ -24,6 +24,7 @@ import {
   useDownloads,
 } from '../../quran/downloads'
 import { DOWNLOADS } from '../../quran/download-strings'
+import { surasHere } from '../../quran/suras-here'
 import { fmt, numFmt } from '../../quran/format'
 import { allReciters, reciterLabel, useOnline } from '../../quran/recitation'
 import { navigate } from '../../quran/route'
@@ -140,7 +141,7 @@ export default function DownloadsInk() {
                   <ReciterAvatar reciter={r} />
                   <span className="ik-row-text">
                     <span className="ik-row-t dli-name">{reciterLabel(r, lang)}</span>
-                    <span className="ik-row-s">{countsApart(fmt(t.suras, { n: num(downloadedSuras(read).length), size: formatBytes(downloadedBytes(read), lang) }), lang)}</span>
+                    <span className="ik-row-s">{surasHere(t, downloadedSuras(read).length, formatBytes(downloadedBytes(read), lang), lang)}</span>
                   </span>
                   <InkChevron />
                 </button>

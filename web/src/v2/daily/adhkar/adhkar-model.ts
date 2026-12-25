@@ -131,6 +131,16 @@ export function partNow(now = new Date()): AdhkarPart {
   return now >= d.fajr && now < d.asr ? 'morning' : 'evening'
 }
 
+/** The list that «الآن» stands under, or none between the noon prayer and Asr: the page opens on the morning's there (`partNow`), but the
+ *  sources of «متى تقال» (data/adhkar-times.json) end the morning at the zawal and let the evening's in from it (Ibn Baz 11412,
+ *  Ibn Uthaymeen 5754), so neither is said to be now's. Without a place, by the clock, 12:00 to 15:00. */
+export function nowPart(now = new Date()): AdhkarPart | null {
+  const place = savedPlace()
+  const noon = place ? now >= dayTimes(place, ymdIn(now, place.timeZone), prayerOptions(loadPrayerPrefs(place))).dhuhr : now.getHours() >= 12
+  const part = partNow(now)
+  return part === 'morning' && noon ? null : part
+}
+
 /** A count's key: by list when there are two, so a dhikr said in the morning is counted afresh in the evening. */
 export const countKey = (id: string, part?: AdhkarPart | null) => (part ? `${part}:${id}` : id)
 export const ADHKAR_KEY = 'muslim.adhkar.v1'

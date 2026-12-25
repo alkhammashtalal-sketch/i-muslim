@@ -3937,7 +3937,8 @@
   "licence": "Teksto ng lisensya",
   "searchStyle": "estilo, tema, disenyo, itsura",
   "searchAppearance": "itsura, madilim, maliwanag, gabi, araw",
-  "tapDone": "I-tap ang “{done}” kapag nasabi mo na."
+  "tapDone": "I-tap ang “{done}” kapag nasabi mo na.",
+  "countReset": "Na-reset ang bilang"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Anyo sa mga natatanging araw",

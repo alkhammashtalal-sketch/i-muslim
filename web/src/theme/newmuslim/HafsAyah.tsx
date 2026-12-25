@@ -9,7 +9,7 @@ import { useEffect } from 'react'
 import { complexText } from '../../quran/mushaf-ayah/glyphs'
 import { useComplexAyah } from '../../quran/mushaf-ayah/MushafAyah'
 import { addMushafFont, mushafFamily } from '../../quran/uthmani'
-import { waqfTied } from '../../quran/waqf'
+import { ayahTied } from '../../quran/waqf'
 
 export function HafsAyah({ sura, aya, text }: { sura: number; aya: number; text: string }) {
   const own = useComplexAyah(sura, aya)
@@ -20,12 +20,12 @@ export function HafsAyah({ sura, aya, text }: { sura: number; aya: number; text:
   if (!own)
     return (
       <p className="ma ma-text" data-face="text" data-ayah={id}>
-        {waqfTied(text)}
+        {ayahTied(text)}
       </p>
     )
   return (
     <p className="ma ma-hafs" data-face="hafs" data-ayah={id} style={{ fontFamily: `'${mushafFamily('hafs')}'` }}>
-      <span aria-hidden="true">{complexText(own)}</span>
+      <span aria-hidden="true">{ayahTied(complexText(own))}</span>
       <span className="sr-only">{text}</span>
     </p>
   )

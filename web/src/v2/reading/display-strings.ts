@@ -55,7 +55,7 @@ const ar: DisplayStrings = {
   mushafSource: '{riwaya}، {edition}، مجمع الملك فهد لطباعة المصحف الشريف',
   mushafOwnCount: 'وترقيم الآيات بعدّ هذه الرواية.',
   mushafEdition: 'الخط الحاسوبي للمجمع، الإصدار {v}',
-  fontHint: 'يغيّر خط «آيات» وورقة الآية. أما «صفحة» فبخط مصحفها.',
+  fontHint: 'يغيّر خط «آية آية» وورقة الآية. أما «صفحة» فبخط مصحفها.',
   quranSize: 'حجم النص القرآني',
   translationSize: 'حجم الترجمة',
   tafsirSize: 'حجم التفسير',

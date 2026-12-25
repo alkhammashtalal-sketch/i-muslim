@@ -3906,7 +3906,8 @@
   "licence": "Ọ̀rọ̀ ìwé-àṣẹ",
   "searchStyle": "ara, àkòrí, àwòṣe, ìrísí",
   "searchAppearance": "ìrísí, òkùnkùn, ìmọ́lẹ̀, òru, ọ̀sán",
-  "tapDone": "Tẹ “{done}” lẹ́yìn tí o bá sọ ọ́."
+  "tapDone": "Tẹ “{done}” lẹ́yìn tí o bá sọ ọ́.",
+  "countReset": "A ti da kíkà padà sí odo"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Irisi awọn ọjọ pataki",

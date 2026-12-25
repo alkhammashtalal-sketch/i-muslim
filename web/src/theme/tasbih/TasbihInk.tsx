@@ -27,11 +27,13 @@ import type { Limit } from '../../v2/daily/tasbih/tasbih-model'
 import { Failed, HadithBlock, Loading, useTools } from '../../v2/daily/ToolParts'
 import { adab } from '../../v2/hadith/adab'
 import { useStill } from '../../v2/home/sky/full/states'
+import { hideLookToast } from '../../v2/home/sky/look-toast'
 import { InkDraw } from '../../v2/in-style'
 import { TASBIH_PREMIUM_TEXT } from '../../v2/polish/tasbih/strings-tasbih-premium'
 import TasbihPremium, { type TasbihView } from '../../v2/polish/tasbih/TasbihPremium'
 import { DOTS, dotCurrent, dotsFilled, focusCounts, nextLimit, stepState } from '../../v2/polish/tasbih/tasbih-premium-model'
-import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkNum, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, KIT_FRAMES } from '../kit'
+import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkNum, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, inkUndo, KIT_FRAMES } from '../kit'
+import { INK_TEXT } from '../strings-ink'
 import { TASBIH_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './tasbih-ink.css'
@@ -69,6 +71,21 @@ const FocusIcon = () => (
     <path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4" />
   </Icon>
 )
+
+/** «صفّر» at once, with no question before; where something was counted, «تراجع» puts the count back for five seconds, or until the next
+ *  press begins the new one. The day's total is as it was: nothing counted is taken from it. */
+function useReset(v: TasbihView, over?: string) {
+  const { lang } = useTools()
+  const { n } = v.st
+  useEffect(() => {
+    if (n) hideLookToast()
+  }, [n])
+  return (reset = v.reset) => {
+    const { after, word, limit, n, step } = v.st
+    reset()
+    if (n || step) inkUndo(INK_TEXT[lang].countReset, () => v.change((x) => ({ ...x, after, word, limit, n, step })), lang, over)
+  }
+}
 
 /** The ring, its dial and the count. `still`: no flash and no light at a round's end. */
 function Dial({ v, still }: { v: TasbihView; still: boolean }) {
@@ -178,6 +195,7 @@ export function Drawn({ v }: { v: TasbihView }) {
   const P = TASBIH_PREMIUM_TEXT[lang]
   const still = useStill()
   const { st, texts, words } = v
+  const reset = useReset(v)
   const rtl = langMeta(lang).dir === 'rtl'
   const end = (
     <InkIconButton ref={v.focusOpen} label={P.focus} title={P.focus} onClick={() => v.setFocus(true)} disabled={!texts} testId="tasbih-focus-open">
@@ -232,14 +250,14 @@ export function Drawn({ v }: { v: TasbihView }) {
               <p className="sb-hint">{st.after ? s.autoNext : s.tapHint}</p>
               {st.after ? (
                 <div className="sb-ctl">
-                  <InkButton kind="line" aria-pressed={st.after} onClick={v.toggleAfter} testId="after-prayer">
+                  <InkButton kind="line" aria-pressed={st.after} onClick={() => (v.afterDone ? v.toggleAfter() : reset(v.toggleAfter))} testId="after-prayer">
                     {v.afterDone ? s.done : s.reset}
                   </InkButton>
                 </div>
               ) : (
                 <div className="sb-ctl">
                   <InkSegments label={P.limit} choices={LIMITS.map((l) => ({ id: String(l), text: l ? num(l) : s.limitNone }))} value={String(st.limit)} onChange={(l) => v.setLimit(Number(l) as Limit)} />
-                  <InkIconButton ring label={s.reset} title={s.reset} onClick={v.reset} testId="tasbih-reset">
+                  <InkIconButton ring label={s.reset} title={s.reset} onClick={() => reset()} testId="tasbih-reset">
                     <ResetIcon />
                   </InkIconButton>
                 </div>
@@ -306,6 +324,7 @@ function Focus({ v, still, rtl }: { v: TasbihView; still: boolean; rtl: boolean 
   const { lang, s, num } = useTools()
   const P = TASBIH_PREMIUM_TEXT[lang]
   const ref = useRef<HTMLDivElement>(null)
+  const reset = useReset(v, '.sb-fbar')
   useEffect(() => {
     const el = ref.current
     if (!el) return
@@ -358,7 +377,7 @@ function Focus({ v, still, rtl }: { v: TasbihView; still: boolean; rtl: boolean 
         <InkButton kind="line" onClick={close} testId="focus-end">
           {P.endFocus}
         </InkButton>
-        <InkIconButton ring label={s.reset} title={s.reset} onClick={v.reset} testId="focus-reset">
+        <InkIconButton ring label={s.reset} title={s.reset} onClick={() => reset()} testId="focus-reset">
           <ResetIcon />
         </InkIconButton>
       </div>

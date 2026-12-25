@@ -23,6 +23,7 @@ import {
   useSizes,
 } from '../../../quran/downloads'
 import { DOWNLOADS } from '../../../quran/download-strings'
+import { surasHere } from '../../../quran/suras-here'
 import { fmt, numFmt } from '../../../quran/format'
 import { allReciters, reciterLabel, useOnline } from '../../../quran/recitation'
 import { navigate } from '../../../quran/route'
@@ -37,7 +38,7 @@ import { stopSample } from './sample'
 import { RECITERS_PREMIUM_TEXT, totalLabel } from './strings-reciters-premium'
 import { setWifiOnly, useWifiPref } from './wifi-only'
 import empty from './art/rc_empty.jpg'
-import { countSepOf, countsApart } from '../../../i18n/digits'
+import { countSepOf } from '../../../i18n/digits'
 import { sepOf } from '../../daily/arabic-marks'
 import '../../reading/downloads.css'
 import './reciters-premium.css'
@@ -136,7 +137,7 @@ export default function DownloadsPremium() {
                     <span className="rd-reciter-name" id={`dl-r-${read}`}>
                       {name}
                     </span>
-                    <span className="rd-row-sub">{countsApart(fmt(t.suras, { n: num(list.length), size: formatBytes(downloadedBytes(read), lang) }), lang)}</span>
+                    <span className="rd-row-sub">{surasHere(t, list.length, formatBytes(downloadedBytes(read), lang), lang)}</span>
                   </span>
                   <span className="rcp-se" aria-hidden="true">
                     <IcChevron size={16} />

@@ -6,7 +6,7 @@
 import { useEffect, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
-import { arabicDigits, fmt, numFmt } from '../../quran/format'
+import { arabicDigits, fmt, numFmt, suraAya } from '../../quran/format'
 import { openPlace } from '../../quran/read/open-place'
 import { navigate, quranPath } from '../../quran/route'
 import { waqfTied } from '../../quran/waqf'
@@ -15,10 +15,10 @@ import { ASK_PREMIUM_TEXT } from '../../v2/polish/ask/strings-ask-premium'
 import { whenOf } from '../../v2/polish/ask/when'
 import { pageOf } from '../../v2/reading/meta'
 import { useOpenings } from '../../v2/reading/openings'
-import { removeBookmark, useReading } from '../../v2/reading/store'
+import { putBookmark, removeBookmark, useReading } from '../../v2/reading/store'
 import { useReadingStrings, whenLabel } from '../../v2/reading/ui'
 import { isolate, useSuras } from '../../v2/reading/useSuraNames'
-import { InkCross, InkDivider, InkIconButton, InkList, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkTabList, useWholeShell } from '../kit'
+import { InkCross, InkDivider, InkIconButton, InkList, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkTabList, inkUndo, useWholeShell } from '../kit'
 import './saved-ink.css'
 
 type Tab = 'bookmarks' | 'notes' | 'answers'
@@ -67,6 +67,11 @@ export default function SavedInk() {
     if (typeof path === 'string') navigate(path)
     else path()
   }
+  /** Off at once, with no question before, and for five seconds «تراجع» puts it back in its place. */
+  const takeOff = (b: (typeof bookmarks)[number], at: number) => {
+    removeBookmark(b.sura, b.aya)
+    inkUndo(r.bookmarkRemoved, () => putBookmark(b, at), lang)
+  }
   const answer = (k: S.Kept, remove: boolean) => (
     <InkRow
       key={k.id}
@@ -99,16 +104,16 @@ export default function SavedInk() {
       {tab === 'bookmarks' &&
         (bookmarks.length ? (
           <section className="svi-list" aria-label={listName(r.tabBookmarks)}>
-            {bookmarks.map((b) => (
+            {bookmarks.map((b, at) => (
               <div key={`${b.sura}:${b.aya}`} className="ik-row has-end">
                 <a className="ik-row-go" href={quranPath(b.sura, b.aya)} onClick={to(() => openPlace(lang, b.sura, b.aya))}>
                   <span className="ik-row-text">
-                    <span className="ik-row-t">{[name(b.sura), num(b.aya), fmt(r.page, { n: num(pageOf(b.sura, b.aya)) })].join(countSepOf(lang))}</span>
+                    <span className="ik-row-t">{[suraAya(name(b.sura), num(b.aya), lang), fmt(r.page, { n: num(pageOf(b.sura, b.aya)) })].join(countSepOf(lang))}</span>
                     <First x={b} />
                     <InkSub>{whenLabel(b.at, r, num, lang)}</InkSub>
                   </span>
                 </a>
-                <InkIconButton className="svi-x" label={`${r.removeBookmark}: ${name(b.sura)} ${num(b.aya)}`} onClick={() => removeBookmark(b.sura, b.aya)}>
+                <InkIconButton className="svi-x" label={`${r.removeBookmark}: ${name(b.sura)} ${num(b.aya)}`} onClick={() => takeOff(b, at)}>
                   <InkCross />
                 </InkIconButton>
               </div>
@@ -124,11 +129,7 @@ export default function SavedInk() {
               <div key={`${n.sura}:${n.aya}`} className="svi-note">
                 <p dir="auto">{n.text}</p>
                 <a href={quranPath(n.sura, n.aya)} aria-label={`${r.openAyah}: ${name(n.sura)} ${num(n.aya)}`} onClick={to(quranPath(n.sura, n.aya))}>
-                  <span>
-                    {name(n.sura)}
-                    {countSepOf(lang)}
-                    {num(n.aya)}
-                  </span>
+                  <span>{suraAya(name(n.sura), num(n.aya), lang)}</span>
                   <First x={n} />
                 </a>
               </div>

@@ -3837,7 +3837,8 @@
   "licence": "Лицензия матни",
   "searchStyle": "услуб, мавзу, дизайн, кўриниш",
   "searchAppearance": "кўриниш, қоронғи, ёруғ, тун, кун",
-  "tapDone": "Айтиб бўлгач, «{done}»ни босинг."
+  "tapDone": "Айтиб бўлгач, «{done}»ни босинг.",
+  "countReset": "Ҳисоб нолга туширилди"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Муборак кунлар кўриниши",

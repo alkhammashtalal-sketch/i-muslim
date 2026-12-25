@@ -3795,7 +3795,8 @@
   "licence": "许可证文本",
   "searchStyle": "风格、主题、设计、外观",
   "searchAppearance": "外观、深色、浅色、夜间、白天、深色模式",
-  "tapDone": "念完后点按“{done}”。"
+  "tapDone": "念完后点按“{done}”。",
+  "countReset": "计数已归零"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "节庆外观",

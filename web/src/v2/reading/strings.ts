@@ -35,7 +35,7 @@ const ar = {
   actRepeat: 'كرّر',
   actImage: 'صورة',
   bookmarkAdded: 'حُفظت العلامة',
-  bookmarkRemoved: 'أُزيلت العلامة',
+  bookmarkRemoved: 'حُذفت العلامة',
   noteTitle: 'ملاحظة على الآية',
   noteLabel: 'ملاحظتك على الآية',
   notePrivacy: 'تبقى على جهازك، ولا تصلنا.',

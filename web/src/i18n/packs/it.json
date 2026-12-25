@@ -4006,7 +4006,8 @@
   "licence": "Testo della licenza",
   "searchStyle": "stile, tema, grafica, aspetto",
   "searchAppearance": "aspetto, scuro, chiaro, notte, giorno, modalità scura",
-  "tapDone": "Tocca «{done}» quando l’hai detto."
+  "tapDone": "Tocca «{done}» quando l’hai detto.",
+  "countReset": "Conteggio azzerato"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Aspetto delle ricorrenze",

@@ -15,7 +15,8 @@
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
 //     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
-//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply; 39 what the day's portion opens.
+//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply; 39 what the day's portion opens;
+//     40 «تراجع» after a bookmark taken off and a count begun again.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -311,13 +312,15 @@ const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt
 const words = (page: Page, but = 'none') =>
   page.evaluate((but) => {
     // (a number's digits and what parts two of them may be «حبر»'s own, tests 20 and 26: here they are read alike; and a comma that ends a
-    // run, as where the words of a name are kept on one line, v2/hadith/adab.tsx, is the comma it is in the whole)
+    // run, as where the words of a name are kept on one line, v2/hadith/adab.tsx, is the comma it is in the whole; an ayah's reference is
+    // «البقرة: ٢٥٥» in «حبر» wherever it is, the council of 25 December 2026, and «البقرة، ٢٥٥» on the ornate saved: alike too)
     const flat = (s: string) =>
       s
         .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660))
         .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
         .replace(/[\s\u00a0\u202f]+/g, ' ')
         .replace(/ [·✦] |، ?/g, ' · ')
+        .replace(/([\p{L}\u2069]): (?=\d)/gu, '$1 · ')
         .trim()
     const runs: string[] = []
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
@@ -1428,7 +1431,7 @@ test('28. items 14 and 22: a situation’s foot is the dhikr’s own: «١ من 
 
 test('29. item 21: under the plan’s button the day’s two moves alone; its pause and its new start at the end of its days, each undone within five seconds', async ({ page }) => {
   const plan = () => page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.newmuslim.v1')!).plan)
-  const toast = page.locator('.ni-toast')
+  const toast = page.locator('.ik-toast')
   for (const [lang, when] of [['ar', 'day'], ['en', 'night']] as const) {
     await open(page, SCREENS.find((x) => x.key === 'newmuslim')!, { style: 'ink', lang, at: when })
     expect(await page.locator('[data-testid="nm-plan"] .ni-links > *').evaluateAll((es) => es.map((e) => e.getAttribute('data-testid')))).toEqual(['nm-plan-next', 'nm-plan-skip'])
@@ -1756,6 +1759,67 @@ test('39. the day’s portion opens the reading at its ayah: the page of the sur
       await expect.poll(() => line.evaluate((e) => e.getClientRects()[0].top), said).toBeLessThan(bar + 120)
       expect(await line.evaluate((e) => e.getClientRects()[0].top), said).toBeGreaterThan(bar)
       await expect(page.locator('dialog[open]'), said).toHaveCount(0)
+    }
+  }
+})
+test('40. a bookmark taken off and a count begun again are put back by «تراجع» for five seconds, clear of what stands at the foot; the next press of the count takes it away', async ({ page }) => {
+  const toast = page.locator('.ik-toast')
+  const undo = toast.getByTestId('look-toast-undo')
+  const whole = async (at: string, over: string) => {
+    const [t, u, f] = [(await toast.boundingBox())!, (await undo.boundingBox())!, (await page.locator(over).first().boundingBox())!]
+    expect(Math.min(u.width, u.height), `${at}: 44 to the finger`).toBeGreaterThanOrEqual(44)
+    expect(t.x >= 0 && t.x + t.width <= 390, `${at}: whole on the screen`).toBe(true)
+    expect(t.y + t.height, `${at}: 8 over what stands at the foot`).toBeLessThanOrEqual(f.y - 8)
+  }
+  if (!ONLY.length || ONLY.includes('saved')) {
+    await open(page, SCREENS.find((x) => x.key === 'saved')!, { style: 'ink' })
+    const kept = () => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.reading.v1')!) as { bookmarks: unknown[] }).bookmarks)
+    const was = await kept()
+    expect(was).toHaveLength(2)
+    await page.locator('.svi-x').first().click()
+    await expect(page.locator('.svi-x')).toHaveCount(1)
+    await expect(toast.locator('.look-toast-text')).toHaveText('حُذفت العلامة')
+    await whole('saved', '.v2-nav')
+    await undo.click()
+    await expect(page.locator('.svi-x')).toHaveCount(2)
+    expect(await kept()).toEqual(was)
+    await expect(toast).toHaveCount(0)
+    // and it goes by itself, the change kept
+    await page.locator('.svi-x').last().click()
+    await page.waitForTimeout(3500)
+    await expect(toast).toBeVisible()
+    await page.waitForTimeout(2500)
+    await expect(toast).toHaveCount(0)
+    expect(await kept()).toEqual(was.slice(0, 1))
+  }
+  if (!ONLY.length || ONLY.includes('tasbih')) {
+    await open(page, SCREENS.find((x) => x.key === 'tasbih')!, { style: 'ink' })
+    const count = () => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.tasbih.v1')!) as { n: number }).n)
+    for (const [where, ring, reset, foot] of [['the page', '.sb .sb-dial', 'tasbih-reset', '.v2-nav'], ['the focus', '.sb-focus .sb-dial', 'focus-reset', '.sb-fbar']] as const) {
+      if (where === 'the focus') await page.getByTestId('tasbih-focus-open').click()
+      const dial = page.locator(ring).last()
+      const from = await count()
+      for (let i = 0; i < 3; i++) await dial.click()
+      expect(await count(), where).toBe(from + 3)
+      await page.getByTestId(reset).click()
+      expect(await count(), where).toBe(0)
+      await expect(toast.locator('.look-toast-text')).toHaveText('صُفّر العدّ')
+      await whole(where, foot)
+      await undo.click()
+      expect(await count(), `${where}, undone`).toBe(from + 3)
+      await page.getByTestId(reset).click()
+      await expect(toast).toBeVisible()
+      await dial.click()
+      await expect(toast, `${where}: the new count begun`).toHaveCount(0)
+      expect(await count(), where).toBe(1)
+      // nothing counted: nothing to put back
+      await page.getByTestId(reset).click()
+      await undo.click()
+      await page.getByTestId(reset).click()
+      await expect(toast).toBeVisible()
+      await page.waitForTimeout(5400)
+      await page.getByTestId(reset).click()
+      await expect(toast, `${where}: at zero already`).toHaveCount(0)
     }
   }
 })

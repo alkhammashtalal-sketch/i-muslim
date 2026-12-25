@@ -256,14 +256,15 @@
   font-weight: 500;
   color: var(--text);
 }
-/* «الحديث كاملًا» opens downward, by the small chevron the other folds have (and not by WebKit's triangle) */
-.ai .mq-full > summary {
+/* «الحديث كاملًا», «متى تقال» and the widget's order open downward, by the small chevron the other folds have (and not by WebKit's
+ * triangle): without it «متى تقال» read as a heading with nothing under it */
+.ai :is(.mq-full, .adhkar-times, .mq-order) > summary {
   justify-content: space-between;
 }
-.ai .mq-full > summary::-webkit-details-marker {
+.ai :is(.mq-full, .adhkar-times, .mq-order) > summary::-webkit-details-marker {
   display: none;
 }
-.ai .mq-full > summary::after {
+.ai :is(.mq-full, .adhkar-times, .mq-order) > summary::after {
   content: '';
   flex: none;
   width: 7px;
@@ -273,7 +274,7 @@
   border-width: 0 1.5px 1.5px 0;
   transform: rotate(45deg);
 }
-.ai .mq-full[open] > summary::after {
+.ai :is(.mq-full, .adhkar-times, .mq-order)[open] > summary::after {
   margin-top: 4px;
   transform: rotate(-135deg);
 }

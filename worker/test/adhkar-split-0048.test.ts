@@ -17,7 +17,7 @@ class MemStorage {
 const store = new MemStorage()
 vi.stubGlobal('localStorage', store)
 
-const { ADHKAR_SPLIT, boxText, CATS, chipsOf, composeBox, countKey, partItems, partNow, PARTS } = await import('../../web/src/v2/daily/adhkar/adhkar-model')
+const { ADHKAR_SPLIT, boxText, CATS, chipsOf, composeBox, countKey, nowPart, partItems, partNow, PARTS } = await import('../../web/src/v2/daily/adhkar/adhkar-model')
 const { dayTimes } = await import('../../web/src/daily/prayer')
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -178,6 +178,15 @@ describe('the two lists of «أذكار الصباح والمساء»', () => {
     expect(partNow(new Date(d.asr.getTime() - 60_000))).toBe('morning')
     expect(partNow(new Date(d.asr.getTime() + 60_000))).toBe('evening')
     expect(partNow(new Date(d.fajr.getTime() - 60_000))).toBe('evening')
+    // «الآن» is under the morning's till the noon prayer alone: from the zawal the evening's time is in (Ibn Baz 11412, Ibn Uthaymeen 5754,
+    // both in data/adhkar-times.json), so till Asr it is under neither; the council of 25 December 2026
+    expect([-1, 1].map((m) => nowPart(new Date(d.dhuhr.getTime() + m * 60_000)))).toEqual(['morning', null])
+    expect([-1, 1].map((m) => nowPart(new Date(d.asr.getTime() + m * 60_000)))).toEqual([null, 'evening'])
+    expect([-1, 1].map((m) => nowPart(new Date(d.fajr.getTime() + m * 60_000)))).toEqual(['evening', 'morning'])
     store.removeItem('muslim.place.v1')
+    // without a place, by the clock
+    expect([3, 4, 11, 12, 14, 15].map((h) => nowPart(new Date(2026, 9, 14, h, 30)))).toEqual(['evening', 'morning', 'morning', null, null, 'evening'])
+    const times = JSON.stringify(JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/adhkar-times.json'), 'utf8')))
+    expect(times).toContain('المعروف أن المساء يكون من الزوال إلى منتصف الليل، وأن الصباح يكون من طلوع الفجر إلى الزوال')
   })
 })

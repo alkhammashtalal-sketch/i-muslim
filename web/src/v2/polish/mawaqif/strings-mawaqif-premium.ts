@@ -7,7 +7,7 @@ import type { Lang } from '../../../../../shared/api'
 import { withPacks } from '../../../i18n/pack-core'
 
 const ar = {
-  /** the mark on the card of the list the time asks for (adhkar-model.ts partNow) */
+  /** the mark on the card of the list the time asks for (adhkar-model.ts nowPart) */
   now: 'الآن',
   /** the three time cards' group, for the screen reader */
   times: 'أذكار الوقت',

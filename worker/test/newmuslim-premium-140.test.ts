@@ -184,7 +184,7 @@ describe('off by default: nothing changes without VITE_POLISH_NEWMUSLIM=on', () 
 
 describe('the texts byte for byte, in the premium frames', () => {
   // a word and the pause mark after it are one for the line (quran/waqf.tsx): their spans apart, the text is the data's
-  const ayahOf = (html: string) => html.replace(/<span style="white-space:nowrap">([^<]*)<\/span>/g, '$1')
+  const ayahOf = (html: string) => html.replace(/<span style="white-space:nowrap">([^<]*)<\/span>/g, '$1').replace(/<span style="display:inline-block;max-width:100%">([^<]*)<\/span>/g, '$1')
   it('every ayah of every step: its text, al-Muyassar (Arabic) and its reference, as our data has them', () => {
     for (const s of D.NM_STEPS)
       for (const id of s.texts.filter(X.isAyah)) {
@@ -214,7 +214,7 @@ describe('the texts byte for byte, in the premium frames', () => {
   })
   it('no text of an ayah or a hadith is written in the premium files: they read ../texts.ts alone', () => {
     const src = code(`${PDIR}/NewMuslimPremium.tsx`)
-    expect(src).toMatch(/\{waqfTied\(a\.text\)\}/)
+    expect(src).toMatch(/\{ayahTied\(a\.text\)\}/)
     expect(src).toMatch(/\{adab\(h\.text\)\}/)
     expect(src).toMatch(/\{h\.grade\}/)
     expect(src).toMatch(/\{h\.attribution\}/)

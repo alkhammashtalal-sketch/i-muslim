@@ -12,7 +12,7 @@
 // The wudu lesson review page (reply 0072 item 12; add-on 0069-add3), in the prayer lesson's pattern (0071-prayer).
 // Every ayah and hadith on the page is a field of a row in data/processed, put in the page with textContent as stored;
 // the elements carry data-ref/data-field so the check (tools/check.py) can compare each one with its row, byte for
-// byte. Ibn Baz's words in «حكمه» are exact slices of his pages saved in sources/binbaz. No transliteration: the
+// byte. Ibn Baz's words in «الحكم» are exact slices of his pages saved in sources/binbaz. No transliteration: the
 // HadeethEnc English translation writes none for these texts.
 import { createCompanion } from './companion.js'
 import { createTexts } from '../texts.js'
@@ -79,7 +79,7 @@ const T = {
     kicker: ['تمهيد', 'قبل الغسل', 'أعضاء الوضوء', 'الختام', 'ملحق'],
     replay: 'أعد الحركة', noface: 'بلا ملامح وجه', why: 'لماذا',
     prev: 'السابق', next: 'التالي', count: (i) => `الخطوة ${ar(i + 1)} من ${ar(N)}`,
-    howH: 'الدليل', sayH: 'ماذا تقول', readH: 'ماذا تقرأ', doH: 'ماذا تفعل', rulingH: 'حكمه',
+    howH: 'الدليل', sayH: 'ماذا تقول', readH: 'ماذا تقرأ', doH: 'ماذا تفعل', rulingH: 'الحكم',
     translitH: 'النطق', qfSrc: 'النطق اللاتيني · Quran Foundation',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
@@ -116,7 +116,7 @@ const T = {
     fromWords: 'من معاني الكلمات في الموسوعة', fromHE: 'من شرح موسوعة الأحاديث',
     pronH: 'النطق كما كتبته الترجمة الإنجليزية في الموسوعة',
     rulingSrc: (title) => `فتاوى ابن باز · ${title}`, openPage: 'افتح الصفحة',
-    rulingNone: 'لم نجد في مصادرنا بعد نصًّا صريحًا في حكمه.',
+    rulingNone: 'لم نجد في مصادرنا بعد نصًّا صريحًا في الحكم.',
     disputedBadge: 'فيها أكثر من قول', disputedText: 'هذه المسألة فيها أكثر من قول عند أهل العلم',
     referralBody: 'تطبيق «مسلم» لا يُصدر حكمًا على الحالات الفردية. يمكنك عرض سؤالك على الجهة الرسمية المختصة.',
     referralButton: 'الرئاسة العامة للبحوث العلمية والإفتاء',
@@ -826,7 +826,7 @@ function footer() {
   const srcs = sec('sources', L === 'ar' ? 'المصادر' : 'Sources', h('ul', {},
     h('li', { text: L === 'ar' ? 'القرآن الكريم والتفسير الميسر وترجمة Sahih International: المصحف الإلكتروني بجامعة الملك سعود (quran.ksu.edu.sa)، كما في بياناتنا.' : 'The Quran, al-Muyassar and the Sahih International translation: quran.ksu.edu.sa, as in our data.' }),
     h('li', { text: L === 'ar' ? 'الأحاديث ودرجاتها ومخرّجوها وشرحها: موسوعة الأحاديث النبوية المترجمة (hadeethenc.com)، العربية v1.7.0 والإنجليزية v1.25.0، بلا تعديل.' : 'The hadith, their grades, attributions and explanation: HadeethEnc (hadeethenc.com), Arabic v1.7.0 and English v1.25.0, unmodified.' }),
-    h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. ولا يُعرض منها إلا ما قال بلفظه: فرض أو واجب أو سنة أو مستحب. وما لم نجد له نصًّا صريحًا تبقى خانته فارغة.' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Only what says in so many words obligatory (fard or wajib), sunna or recommended is shown; where we found no explicit text, the field stays empty.' }),
+    h('li', { text: L === 'ar' ? 'الأحكام في خانة «الحكم»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. ولا يُعرض منها إلا ما قال بلفظه: فرض أو واجب أو سنة أو مستحب. وما لم نجد له نصًّا صريحًا تبقى خانته فارغة.' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Only what says in so many words obligatory (fard or wajib), sunna or recommended is shown; where we found no explicit text, the field stays empty.' }),
     h('li', { text: L === 'ar' ? 'الصور الحقيقية تحت بعض الخطوات: من ويكيميديا كومنز برخص حرة، مقصوصة إلى الخطوة، وتحت كل صورة مصوّرها ورخصتها ورابطها. وما لم نجد له صورة بشروطها بقي بالرفيق وحده، ولا صورة مولّدة.' : 'The real photos under some steps: from Wikimedia Commons under free licences, cut to the step, each with its photographer, licence and link under it. A step with no photo that met the conditions keeps the companion alone; no photo is generated.' })))
   // the tools whose code or files are in this page in the app, each licence copied from the file that came with it
   // (the review page's list, without esbuild and Playwright, which built and photographed the review page only)

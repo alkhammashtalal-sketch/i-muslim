@@ -125,12 +125,13 @@ describe('2. a mark on the line of its word', () => {
   })
   it('the places that write an ayah without its marker keep it too', () => {
     for (const [f, what] of [
-      ['web/src/starter/new-muslim/NewMuslim.tsx', '{waqfTied(a.text)}'],
-      ['web/src/starter/new-muslim/premium/NewMuslimPremium.tsx', '{waqfTied(a.text)}'],
+      // (`ayahTied`: the same, with the words of tawhid whole in a frame)
+      ['web/src/starter/new-muslim/NewMuslim.tsx', '{ayahTied(a.text)}'],
+      ['web/src/starter/new-muslim/premium/NewMuslimPremium.tsx', '{ayahTied(a.text)}'],
       ['web/src/v2/wird/SelfTest.tsx', '{waqfTied(a.text)}'],
       ['web/src/v2/daily/names/Names.tsx', '{waqfTied(ayah.text)}'],
       ['web/src/v2/home/DayCard.tsx', '﴿{waqfTied(ayah.text)}﴾'],
-      ['web/src/theme/newmuslim/HafsAyah.tsx', '{waqfTied(text)}'],
+      ['web/src/theme/newmuslim/HafsAyah.tsx', '{ayahTied(text)}'],
       ['web/src/v2/reading/Ward.tsx', '{waqfTied(first.cut)}'],
       ['web/src/theme/ward/WardInk.tsx', '{waqfTied(today.first.cut)}'],
       ['web/src/theme/reader/SavedInk.tsx', '{waqfTied(x.first)}'],

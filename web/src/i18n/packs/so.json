@@ -3878,7 +3878,8 @@
   "licence": "Qoraalka shatiga",
   "searchStyle": "qaab, mawduuc, naqshad, muuqaal",
   "searchAppearance": "muuqaal, mugdi, iftiin, habeen, maalin",
-  "tapDone": "Taabo “{done}” kadib markaad tidhaahdo."
+  "tapDone": "Taabo “{done}” kadib markaad tidhaahdo.",
+  "countReset": "Tirada dib ayaa loo dejiyay"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Muuqaalka munaasabadaha",

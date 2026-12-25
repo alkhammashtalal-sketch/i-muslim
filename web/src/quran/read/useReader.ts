@@ -377,7 +377,8 @@ export function useOptions({ sura, mode, mushaf, otherRiwaya, translit }: { sura
     values: {
       reciter: reciterLabel(reciter, lang),
       mode: mode === 'mushaf' ? t.modeMushaf : t.modeAyah,
-      masahif: ed === 'text' ? m.textMode : ed === 'indopak' ? IP_STRINGS[lang].name : edition(ed).name(m),
+      // (in Arabic the text's own owner, as its row in the sheet says it: «بلا صفحات» under «طريقة القراءة: صفحة» denied it)
+      masahif: ed === 'text' ? (lang === 'ar' ? 'نص المجمع' : m.textMode) : ed === 'indopak' ? IP_STRINGS[lang].name : edition(ed).name(m),
       qiraat: lang === 'ar' || lang === 'ur' ? w.ar : w.latn,
       display: new Intl.NumberFormat(numberLocale(lang), { style: 'percent', maximumFractionDigits: 0 }).format(display.quran),
       repeat: rep.active && rep.sura === sura ? (rep.total === null ? p.repeatEndless : timesText(rep.total, lang, num)) : p.repeatOff,

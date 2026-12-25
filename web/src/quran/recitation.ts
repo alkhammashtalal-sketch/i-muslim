@@ -124,9 +124,11 @@ export function useAllReciters(ask = true): Reciter[] {
 export const getReciter = () => reciter
 /** The reciter's name as mp3quran gives it: Arabic in Arabic, English elsewhere. */
 /** The reciter's name in the interface's language as mp3quran.net writes it there (web/src/config/reciter-names.json,
- *  add-on 0072-add157 §7.1), else its English name; Arabic in Arabic. A server's reciter not in the list keeps English. */
+ *  add-on 0072-add157 §7.1), else its English name; Arabic in Arabic. A server's reciter not in the list keeps English.
+ *  One reciter alone has a title before his name there («شيخ أبو بكر الشاطري»): in Arabic it is written as the others' are (the
+ *  council of 25 December 2026, item 19). */
 export const reciterLabel = (r: Reciter, lang: string) =>
-  lang === 'ar' ? r.name.ar : ((RECITER_NAMES.names as Record<string, Record<string, string>>)[lang]?.[String(r.read)] ?? r.name.en ?? r.name.ar)
+  lang === 'ar' ? r.name.ar.replace(/^شيخ /, '') : ((RECITER_NAMES.names as Record<string, Record<string, string>>)[lang]?.[String(r.read)] ?? r.name.en ?? r.name.ar)
 export const hasRecitation = (sura: number) => reciter.suras.includes(sura)
 /** The chosen reciter has this sura only as a whole, with no checked ayah timing (add-on 0072-add160 §ب3). */
 export const wholeOnly = (sura: number) => !reciter.suras.includes(sura) && !!reciter.whole?.includes(sura)

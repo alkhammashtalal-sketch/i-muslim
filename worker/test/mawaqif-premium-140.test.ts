@@ -257,14 +257,19 @@ describe('item 4: «أذكار وأدعية», the five sections by their curren
 })
 
 describe('item 1: «الآن» by the adhkar page’s own function', () => {
-  it('the home reads partNow and nothing else of the clock', () => {
+  it('the home reads nowPart and nothing else of the clock', () => {
     const src = read('web/src/v2/polish/mawaqif/AdhkarPremium.tsx')
-    expect(src).toMatch(/useState\(\(\) => partNow\(\)\)/)
+    expect(src).toMatch(/useState\(\(\) => nowPart\(\)\)/)
     expect(src).not.toMatch(/new Date|dayTimes|getHours|savedPlace/)
-    const html = render('ar', h(AdhkarHome, { choice: 'mawaqif', onChoice: () => {}, onOpen: () => {} }))
-    // without a saved place the clock decides (adhkar-model.ts); one card is marked, and it is the morning's or the evening's
-    expect((html.match(/data-testid="mq-now"/g) ?? []).length).toBe(1)
-    expect(html).toMatch(/data-testid="mq-time-(morning|evening)" aria-current="time"/)
+    // without a saved place the clock decides (adhkar-model.ts); one card is marked, the morning's or the evening's, and none from noon to
+    // Asr, for the evening's time is in from the zawal (the council of 25 December 2026)
+    for (const [at, marked] of [[8, 'morning'], [13, null], [17, 'evening']] as const) {
+      vi.useFakeTimers({ now: new Date(2026, 11, 15, at), toFake: ['Date'] })
+      const html = render('ar', h(AdhkarHome, { choice: 'mawaqif', onChoice: () => {}, onOpen: () => {} }))
+      vi.useRealTimers()
+      expect((html.match(/data-testid="mq-now"/g) ?? []).length, String(at)).toBe(marked ? 1 : 0)
+      expect(/data-testid="mq-time-(\w+)" aria-current="time"/.exec(html)?.[1] ?? null, String(at)).toBe(marked)
+    }
   })
 })
 

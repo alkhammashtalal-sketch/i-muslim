@@ -3831,7 +3831,8 @@
   "licence": "የፈቃዱ ጽሑፍ",
   "searchStyle": "ቅጥ, ገጽታ, ንድፍ",
   "searchAppearance": "ገጽታ, ጨለማ, ብሩህ, ሌሊት, ቀን",
-  "tapDone": "ካሉት በኋላ «{done}» ይንኩ።"
+  "tapDone": "ካሉት በኋላ «{done}» ይንኩ።",
+  "countReset": "ቆጠራው ወደ ዜሮ ተመልሷል"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "የልዩ ወቅቶች ገጽታ",

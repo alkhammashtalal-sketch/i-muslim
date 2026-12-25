@@ -143,6 +143,8 @@ const flat = (s: string) =>
     .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
     .replace(/[\s\u00a0\u202f]+/g, ' ')
     .replace(/ [·✦] |، /g, ' · ')
+    // an ayah's reference is «البقرة: ٢٥٥» in «حبر» wherever it is, and «البقرة، ٢٥٥» on the ornate saved (the council of 25 Dec 2026, item 18)
+    .replace(/([\p{L}\u2069]): (?=\d)/gu, '$1 · ')
     .trim()
 /** What a page says: its runs of text (a separator or a «✕» alone is a mark, drawn in «حبر»), its whole text as it is read,
  *  and the names it gives a screen reader. */

@@ -303,7 +303,8 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
       expect(decode(html.replace(/<[^>]+>/g, '')), id).toBe(x.text)
     }
     const src = read('web/src/theme/newmuslim/HafsAyah.tsx')
-    expect(src).toContain('<span aria-hidden="true">{complexText(own)}</span>')
+    // (its words of tawhid whole on their line, in either text: quran/waqf.tsx)
+    expect(src).toContain('<span aria-hidden="true">{ayahTied(complexText(own))}</span>')
     expect(src).toContain('<span className="sr-only">{text}</span>')
     expect(src).toContain("addMushafFont('hafs')")
   })

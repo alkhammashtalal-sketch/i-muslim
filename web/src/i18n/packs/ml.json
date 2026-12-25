@@ -3839,7 +3839,8 @@
   "licence": "ലൈസൻസ് പാഠം",
   "searchStyle": "ശൈലി, തീം, ഡിസൈൻ, രൂപം",
   "searchAppearance": "രൂപം, ഇരുണ്ട, തെളിഞ്ഞ, രാത്രി, പകൽ",
-  "tapDone": "ചൊല്ലിയ ശേഷം “{done}” ടാപ്പ് ചെയ്യുക."
+  "tapDone": "ചൊല്ലിയ ശേഷം “{done}” ടാപ്പ് ചെയ്യുക.",
+  "countReset": "എണ്ണം പുനഃസജ്ജമാക്കി"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "വിശേഷ ദിവസങ്ങളിലെ രൂപം",

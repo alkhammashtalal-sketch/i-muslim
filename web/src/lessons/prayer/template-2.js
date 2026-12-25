@@ -90,7 +90,7 @@ const BOXES2 = {
 const FATIHA = ['quran:1:1', 'quran:1:2', 'quran:1:3', 'quran:1:4', 'quran:1:5', 'quran:1:6', 'quran:1:7']
 
 /** The new steps: our words (title, what to do) and their texts by name (prayers-2-texts.json: how = HadeethEnc
- *  excerpts, bbhow = scholars' words under the evidence, rulings = their words under «حكمه», say = what is said). */
+ *  excerpts, bbhow = scholars' words under the evidence, rulings = their words under «الحكم», say = what is said). */
 export const STEPS2 = {
   // ---- the regular sunnahs ----
   b2_rw_what: {

@@ -435,8 +435,9 @@ describe('4b. seen in the pictures', () => {
     expect(css).toMatch(/\.ri-fatwa \.rm-fatwa-rest > summary > svg \{\n {2}transform: rotate\(-90deg\)/)
     expect(css).toMatch(/\.ri-fatwa \.rm-fatwa-rest\[open\] > summary > svg \{\n {2}transform: rotate\(90deg\)/)
     const adhkar = read('web/src/theme/adhkar/adhkar-ink.css')
-    expect(adhkar).toMatch(/\.ai \.mq-full > summary::after \{[^}]*transform: rotate\(45deg\)/)
-    expect(adhkar).toMatch(/\.ai \.mq-full\[open\] > summary::after \{[^}]*transform: rotate\(-135deg\)/)
+    // («متى تقال» and the widget's order with it since the fourth round)
+    expect(adhkar).toMatch(/\.ai :is\(\.mq-full, \.adhkar-times, \.mq-order\) > summary::after \{[^}]*transform: rotate\(45deg\)/)
+    expect(adhkar).toMatch(/\.ai :is\(\.mq-full, \.adhkar-times, \.mq-order\)\[open\] > summary::after \{[^}]*transform: rotate\(-135deg\)/)
   })
   it('the Complex’s Hafs has a mark of its own at the ye of Urdu: that name is in the app’s letters there', () => {
     // (the panel's dress is shared with the reading's sheet: theme/reader/sheets-ink.css)

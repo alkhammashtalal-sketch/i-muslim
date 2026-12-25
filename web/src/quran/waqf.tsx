@@ -44,3 +44,20 @@ export function waqfTied(text: string): ReactNode {
     )
   })
 }
+
+/** A letter with what stands on it: the vowels, the small letters and the marks of the two texts (our data's and the Complex's). */
+const V = '[\\u064B-\\u065F\\u0670\\u06D6-\\u06ED\\u0640]*'
+const letters = (...of: string[]) => of.map((c) => c + V).join('')
+/** «لا إله إلا هو», and with «الله», «أنت» and «أنا», in either text: «لَا إِلَٰهَ إِلَّا», «لَآ إِلَـٰهَ إِلَّآ». */
+const TAWHID = new RegExp(
+  `(\\S*${[letters('ل', '[اآ]'), letters('[إٱا]', 'ل', 'ه'), letters('[إٱا]', 'ل', '[اآ]')].join('\\s+')}\\s+(?:${[letters('ه', 'و'), letters('[ٱا]', 'ل', 'ل', 'ه'), letters('[أا]', 'ن', 'ت'), letters('[أا]', 'ن', '[اآ]')].join('|')})(?!\\S*[\\u0621-\\u064A])\\S*(?: ${MARKS})*)`,
+)
+const PIECE: CSSProperties = { display: 'inline-block', maxWidth: '100%' }
+
+/** An ayah quoted in a frame, its words of tawhid whole on their line too («لا إله إلا ‖ الله» stood at a line's end in a step of the new
+ *  Muslim: the council's sharia critic, 25 December 2026). The Mushaf's own reading is `waqfTied`'s: no line of it moves. */
+export function ayahTied(text: string): ReactNode {
+  const parts = text.split(TAWHID)
+  if (parts.length === 1) return waqfTied(text)
+  return parts.map((p, i) => (i % 2 ? <span key={i} style={PIECE}>{waqfTied(p)}</span> : p && <Fragment key={i}>{waqfTied(p)}</Fragment>))
+}

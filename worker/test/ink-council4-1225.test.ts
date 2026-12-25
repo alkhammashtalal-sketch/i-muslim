@@ -4,9 +4,18 @@
 //   ب what the third round had spoilt: the first dhikr's frame, the tasbih's note;
 //   ج one line under a link, the grade before its takhrij, one line between two parts and none for an empty room, the mark in the middle of
 //     its circle, the plan's links in words alone, the rosette with no heads, the room under a name.
+//   د the rakahs counted once; the downloads' words; an arrow on every fold; «تراجع» after a bookmark taken off and a count begun again; an
+//     ayah's reference in one form; the words the council wrote; «لا شريك له» and an ayah's «لا إله إلا هو» whole on their line.
 import fs from 'node:fs'
 import path from 'node:path'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
+
+const store = new Map<string, string>()
+const storage = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, String(v)), removeItem: (k: string) => void store.delete(k), clear: () => store.clear(), key: () => null, length: 0 }
+vi.stubGlobal('localStorage', storage)
+vi.stubGlobal('sessionStorage', storage)
+const { createElement: h } = await import('../../web/node_modules/react')
+const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
@@ -85,5 +94,103 @@ describe('ج. the luxury and the type', () => {
   })
   it('what is said under a name is 4 under it in every row, and in the sources’ own', () => {
     expect([has('kit/kit.css', '.ik-row-t + .ik-row-s', 'margin-top'), has('about/sources-ink.css', '.sri .sr-row-sub', 'margin-top')]).toEqual(['4px', '4px'])
+  })
+})
+
+describe('د. the use and the Arabic', () => {
+  it('the rakahs are counted beside the five prayers alone: every other prayer’s own line says its own', () => {
+    const src = read('web/src/lessons/prayer/lesson.js')
+    expect(src).toContain("p.rakat >= 2 && (p.batch ?? 1) < 2 ? h('span', { class: 'pm-meta', text: t.rakat(p.rakat) }) : null,")
+    const others = (JSON.parse(read('web/src/lessons/prayer/prayers-batch-2.json')) as { prayers: { rakat: number; recite: { ar: string } }[] }).prayers
+    expect(others).toHaveLength(13)
+    for (const p of others.filter((x) => x.rakat >= 2)) expect(p.recite.ar).toMatch(/ركعتان/)
+  })
+  it('the downloads’ words: what stops the download, a reciter’s suras counted, «على جهازك» and never «منزّل»', async () => {
+    const [{ RECITERS_PREMIUM_TEXT }, { DOWNLOADS }, { surasHere }] = await Promise.all([import('../../web/src/v2/polish/reciters/strings-reciters-premium'), import('../../web/src/quran/download-strings'), import('../../web/src/quran/suras-here')])
+    const P = RECITERS_PREMIUM_TEXT.ar
+    expect([P.wifiSub, P.downloadedN, P.emptyTitle]).toEqual(['يقف إذا كنت على بيانات الجوال، ويُكمل حين تتصل بالواي فاي', 'على جهازك {n}', 'لا تلاوة على جهازك بعد'])
+    expect([DOWNLOADS.ar.mushafDone, DOWNLOADS.ar.empty.split('.')[0]]).toEqual(['المصحف كاملًا على جهازك بصوته ✓', 'لا تلاوة على جهازك بعد'])
+    expect([1, 2, 7, 36, 100].map((n) => surasHere(DOWNLOADS.ar, n, '٣٢٤ م.ب', 'ar'))).toEqual(['سورة واحدة، ٣٢٤ م.ب', 'سورتان، ٣٢٤ م.ب', '٧ سور، ٣٢٤ م.ب', '٣٦ سورة، ٣٢٤ م.ب', '١٠٠ سورة، ٣٢٤ م.ب'])
+    expect(surasHere(DOWNLOADS.en, 36, '324 MB', 'en')).toBe(DOWNLOADS.en.suras.replace('{n}', '36').replace('{size}', '324 MB'))
+    for (const f of ['web/src/theme/reciters/DownloadsInk.tsx', 'web/src/v2/polish/reciters/DownloadsPremium.tsx', 'web/src/v2/reading/Downloads.tsx']) expect(read(f), f).toMatch(/\{surasHere\(t, /)
+    for (const f of ['web/src/v2/polish/reciters/strings-reciters-premium.ts', 'web/src/quran/download-strings.ts']) expect(read(f).split('const en')[0], f).not.toMatch(/منز[ّ]?ل/)
+  })
+  it('«متى تقال», «الحديث كاملًا» and the widget’s order have one arrow, that turns once they are open', () => {
+    const folds = '.ai :is(.mq-full, .adhkar-times, .mq-order)'
+    const f = 'adhkar/adhkar-ink.css'
+    expect([has(f, `${folds} > summary`, 'justify-content'), has(f, `${folds} > summary::after`, 'transform'), has(f, `${folds}[open] > summary::after`, 'transform')]).toEqual(['space-between', 'rotate(45deg)', 'rotate(-135deg)'])
+  })
+  it('a bookmark taken off, and a count begun again, are put back by «تراجع» for five seconds: at once, in their place, with no question', async () => {
+    const S = await import('../../web/src/v2/reading/store')
+    const first = { cut: 'أول', more: false }
+    for (const [s, a] of [[1, 1], [2, 255], [112, 1]] as const) S.toggleBookmark(s, a, first)
+    const list = () => (JSON.parse(store.get('muslim.reading.v1')!) as { bookmarks: { sura: number; aya: number; at: string }[] }).bookmarks
+    const was = list()
+    expect(was.map((b) => b.sura)).toEqual([112, 2, 1])
+    S.removeBookmark(2, 255)
+    expect(list().map((b) => b.sura)).toEqual([112, 1])
+    S.putBookmark(was[1] as never, 1)
+    expect(list()).toEqual(was)
+    // marked again in the meantime: it is not there twice
+    S.putBookmark(was[1] as never, 1)
+    expect(list()).toEqual(was)
+    const { READING } = await import('../../web/src/v2/reading/strings')
+    const { INK_TEXT } = await import('../../web/src/theme/strings-ink')
+    expect([READING.ar.bookmarkRemoved, INK_TEXT.ar.countReset]).toEqual(['حُذفت العلامة', 'صُفّر العدّ'])
+    expect(read('web/src/theme/kit/undo.ts')).toContain('const UNDO_MS = 5000')
+    expect(read('web/src/theme/reader/SavedInk.tsx')).toMatch(/removeBookmark\(b\.sura, b\.aya\)\n\s+inkUndo\(r\.bookmarkRemoved, \(\) => putBookmark\(b, at\), lang\)/)
+    const sb = read('web/src/theme/tasbih/TasbihInk.tsx')
+    expect(sb).toMatch(/if \(n \|\| step\) inkUndo\(INK_TEXT\[lang\]\.countReset, \(\) => v\.change\(\(x\) => \(\{ \.\.\.x, after, word, limit, n, step \}\)\), lang, over\)/)
+    expect(sb).not.toMatch(/onClick=\{v\.reset\}/)
+  })
+  it('an ayah’s reference is «البقرة: ٢٥٥» in Arabic, in its panel, the names, the saved and the memorising; elsewhere as it was', async () => {
+    const { suraAya } = await import('../../web/src/quran/format')
+    expect([suraAya('البقرة', '٢٥٥', 'ar'), suraAya('البقرة', '۲۵۵', 'ur'), suraAya('Sura 2', '255', 'en')]).toEqual(['البقرة: ٢٥٥', 'البقرة، ۲۵۵', 'Sura 2 · 255'])
+    for (const [f, n] of [['quran/AyahSheet.tsx', 1], ['v2/daily/names/Names.tsx', 1], ['v2/daily/names/NameCard.tsx', 1], ['v2/wird/SelfTest.tsx', 1], ['theme/reader/SavedInk.tsx', 2]] as const) expect(read(`web/src/${f}`).match(/\bsuraAya\(/g), f).toHaveLength(n)
+    // the ornate card of a name keeps its own star between its three parts (add-on 0072-add23)
+    expect(read('web/src/v2/daily/names/NameCard.tsx')).toMatch(/const star = <Parts parts=\{parts\} \/>/)
+  })
+  it('the words as the council wrote them, in Arabic alone', async () => {
+    const [{ DISPLAY }, { MORE }, { HADITH }, { RECITERS, reciterLabel }, G] = await Promise.all([import('../../web/src/v2/reading/display-strings'), import('../../web/src/quran/mushaf/strings'), import('../../web/src/v2/hadith/strings'), import('../../web/src/quran/recitation'), import('../../web/src/v2/polish/goals/strings-goals-premium')])
+    expect(DISPLAY.ar.fontHint).toBe('يغيّر خط «آية آية» وورقة الآية. أما «صفحة» فبخط مصحفها.')
+    expect(MORE.ar.planEmpty).toBe('لا شيء في خطتك بعد. افتح صفحة واضغط عليها، ثم اختر «الحفظ».')
+    expect(HADITH.ar.narrated).toBe('التخريج')
+    for (const f of ['hajj', 'wudu', 'prayer']) {
+      const src = read(`web/src/lessons/${f}/lesson.js`)
+      expect(src, f).toContain("rulingH: 'الحكم'")
+      expect(src, f).toContain("rulingNone: 'لم نجد في مصادرنا بعد نصًّا صريحًا في الحكم.'")
+      expect(src, f).not.toContain('«حكمه»')
+    }
+    // one reciter alone has a title before his name in the source; every other name is the source's own
+    const said = RECITERS.filter((r) => reciterLabel(r, 'ar') !== r.name.ar)
+    expect(said.map((r) => [r.name.ar, reciterLabel(r, 'ar')])).toEqual([['شيخ أبو بكر الشاطري', 'أبو بكر الشاطري']])
+    expect(read('web/src/v2/reading/ReciterAvatar.tsx')).toContain("reciterLabel(reciter, 'ar').trim().charAt(0)")
+    expect(read('web/src/quran/read/useReader.ts')).toContain("ed === 'text' ? (lang === 'ar' ? 'نص المجمع' : m.textMode)")
+    expect(G.GOALS_PREMIUM_TEXT.ar.fullDays).toEqual({ other: 'الأيام التي أتممتَ فيها الخمس' })
+    expect(read('web/src/verify/strings.ts')).toContain('وإجابة التطبيق عن كل منها')
+    expect(read('data/sources.json')).toContain('ترجمات معاني القرآن إلى {n} لغة، ولكل ترجمة إصدارها')
+  })
+  it('«لا شريك له» is whole on its line, and in an ayah of a frame «لا إله إلا هو» with its mark; not a letter changes, and the reading of the Mushaf is as it was', async () => {
+    const [{ adab }, { ayahTied, waqfTied }] = await Promise.all([import('../../web/src/v2/hadith/adab'), import('../../web/src/quran/waqf')])
+    const html = (n: unknown) => renderToStaticMarkup(h('p', null, n as never))
+    const bare = (s: string) => s.replace(/<[^>]+>/g, '')
+    const piece = (s: string) => `<span style="display:inline-block;max-width:100%">${s}</span>`
+    expect(html(adab('وحده لا شريك له، له الملك'))).toContain(piece('لا شريك له،'))
+    for (const [text, held] of [
+      ['ثُمَّ لَا إِلَٰهَ إِلَّا هُوَ ۖ يُحْيِي', 'لَا إِلَٰهَ إِلَّا <span style="white-space:nowrap">هُوَ ۖ</span>'],
+      ['فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ', 'لَا إِلَٰهَ إِلَّا اللَّهُ'],
+      ['ٱللَّهُ لَآ إِلَٰهَ إِلَّا هُوَۚ ٱلۡحَيُّ', 'لَآ إِلَٰهَ إِلَّا هُوَۚ'],
+    ]) {
+      expect(html(ayahTied(text)), text).toContain(piece(held))
+      expect(bare(html(ayahTied(text))), text).toBe(text)
+    }
+    expect(html(ayahTied('لَا إِلَٰهَ لَكُمْ'))).toBe('<p>لَا إِلَٰهَ لَكُمْ</p>')
+    // the reading's own lines are `waqfTied`'s, and it knows nothing of this
+    expect(html(waqfTied('أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ'))).not.toContain('inline-block')
+    for (const f of ['web/src/quran/AyahEnd.tsx', 'web/src/quran/SuraView.tsx', 'web/src/quran/AyahWords.tsx']) expect(read(f), f).not.toContain('ayahTied')
+    for (const f of ['web/src/starter/new-muslim/NewMuslim.tsx', 'web/src/starter/new-muslim/premium/NewMuslimPremium.tsx']) {
+      expect(read(f), f).toContain('{adab(step.body[lang] ?? step.body.en)}')
+      expect(read(f), f).toContain('{ayahTied(a.text)}')
+    }
   })
 })

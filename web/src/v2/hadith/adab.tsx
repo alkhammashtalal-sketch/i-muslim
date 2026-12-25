@@ -1,7 +1,7 @@
 import { Fragment, type CSSProperties, type ReactNode } from 'react'
 
 // Words of the Arabic that a line's end does not part (the council's sharia and type critics, 25 December 2026): «لا إله» stood
-// alone at the end of a line with «إلا الله» under it, «رسول / الله» in a sacred hadith, «صلى الله / عليه وسلم». The scholars of
+// alone at the end of a line with «إلا الله» under it, «رسول / الله» in a sacred hadith, «صلى الله / عليه وسلم», «لا شريك / له». The scholars of
 // hadith asked it of whoever writes a book (Ibn as-Salah, the twenty-fifth kind). Nothing is written here: the text is the
 // source's letter for letter, and each of these is one piece on its line; where the screen has no room for one (a small phone
 // with large text) it wraps inside itself, as before.
@@ -14,6 +14,7 @@ const any = (...s: string[]) => `(?:${s.map(words).join('|')})`
 const HOLD = new RegExp(
   [
     `[^\\s]*${any('لا إله إلا')}\\s+${any('الله', 'هو', 'أنت', 'أنا')}`,
+    `[^\\s]*${any('لا شريك له')}`,
     `[^\\s]*${any('صلى الله عليه')}(?:\\s+${any('وعلى آله', 'وآله')})?\\s+${any('وسلم')}`,
     `[^\\s]*${any('رضي الله')}(?:\\s+${any('تعالى')})?\\s+${any('عن')}`,
     `[^\\s]*(?:${any('عز وجل', 'سبحانه وتعالى', 'تبارك وتعالى', 'جل وعلا', 'جل جلاله', 'عليه السلام', 'عليهم السلام', 'رحمه الله', 'رحمها الله', 'رحمهم الله')})`,

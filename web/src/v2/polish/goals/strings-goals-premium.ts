@@ -79,7 +79,7 @@ const ar: GoalsPremiumStrings = {
   missNote: "اليوم الذي يفوتك لا يُحسب عليك، وتكمل من حيث وقفت.",
   editPlan: "عدّل الخطة",
   fiveToday: "الصلوات الخمس اليوم",
-  fullDays: { one: "يوم أتممتَ فيه الخمس", two: "يومان أتممتَ فيهما الخمس", few: "أيام أتممتَ فيها الخمس", many: "يومًا أتممتَ فيها الخمس", other: "يوم أتممتَ فيه الخمس" },
+  fullDays: { other: "الأيام التي أتممتَ فيها الخمس" }, // under its number, so no «٢ يومان» (the council of 25 Dec 2026, item 19)
   sinceStart: "منذ بدأت · لا يضيع يوم أنجزته",
   myGoals: "أهداف أضفتها",
   ownGoal: "هدف خاص بك",

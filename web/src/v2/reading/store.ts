@@ -80,6 +80,8 @@ export function toggleBookmark(sura: number, aya: number, first: { cut: string; 
   return !has
 }
 export const removeBookmark = (sura: number, aya: number) => write({ ...data, bookmarks: data.bookmarks.filter((b) => !same(sura, aya)(b)) })
+/** One taken off is put back where it was, with its words and its day («تراجع»); nothing, where the ayah has been marked again since. */
+export const putBookmark = (b: Bookmark, at: number) => void (isBookmarked(b.sura, b.aya) || write({ ...data, bookmarks: [...data.bookmarks.slice(0, at), b, ...data.bookmarks.slice(at)] }))
 
 export const noteOf = (sura: number, aya: number) => data.notes.find(same(sura, aya))
 export function saveNote(sura: number, aya: number, text: string, first: { cut: string; more: boolean }) {
