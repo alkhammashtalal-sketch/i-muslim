@@ -883,8 +883,9 @@ test.describe('in WebKit, the iPhone’s engine', () => {
       await shot(page, `wk-back-${at === NOON ? 'day' : 'night'}`)
     }
   })
-  inWebKit('centred by the ink: the bar, the player, the options’ rows, the line of «no connection» (ar, en, ur, fr)', async (page) => {
-    for (const lang of LANGS) {
+  // (a test to a language: WebKit takes a minute and a half to measure one, and the four together ran out of a test's time)
+  for (const lang of LANGS)
+    inWebKit(`centred by the ink: the bar, the player, the options’ rows, the line of «no connection» (${lang})`, async (page) => {
       await open(page, '/quran/2', { lang })
       await barsCentred(page, lang)
       await openOptions(page)
@@ -893,9 +894,8 @@ test.describe('in WebKit, the iPhone’s engine', () => {
       await closeSheet(page)
       await connect(page, false)
       await expect.poll(async () => (await inkCentred(page, top(page).locator('.banner'), 'y')).bad, { message: lang }).toEqual([])
-      if (lang === 'ar') await shot(page, 'wk-offline-ar')
-    }
-  })
+      await shot(page, `wk-offline-${lang}`)
+    })
   inWebKit('the player while it plays, on the narrowest phone, and at twice the text: every word whole, nothing on nothing', async (page) => {
     for (const [name, size] of [['narrow', SIZES.narrow], ['se', SIZES.se]] as const)
       for (const lang of LANGS) {
