@@ -4,6 +4,7 @@
 // text from the server, with their surah and number.
 import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { getAyah } from '../../quran/api'
 import { plan as hifzPlan, reviewAgain } from '../../quran/mushaf/hifz-store'
 import { Screen } from '../daily/Screen'
@@ -71,7 +72,7 @@ export function SelfTest() {
   const [after, setAfter] = useState<Ayah>(null)
   const [shown, setShown] = useState(false)
   const [said, setSaid] = useState<'knew' | 'review' | null>(null)
-  const ref = (p: Pos) => `${isolate(suras?.find((s) => s.n === p[0])?.name ?? num(p[0], lang))} · ${num(p[1], lang)}`
+  const ref = (p: Pos) => `${isolate(suras?.find((s) => s.n === p[0])?.name ?? num(p[0], lang))}${countSepOf(lang)}${num(p[1], lang)}`
   const load = useCallback((p: Pos, set: (a: Ayah) => void) => {
     getAyah(p[0], p[1]).then(
       (r) => set(r?.text ? { pos: p, text: r.text } : null),

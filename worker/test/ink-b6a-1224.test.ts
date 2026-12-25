@@ -142,7 +142,7 @@ const flat = (s: string) =>
 /** What a page says: its runs of text (a separator or a «✕» alone is a mark, drawn in «حبر»), its whole text as it is read,
  *  and the names it gives a screen reader. */
 function says(html: string) {
-  const runs = [...html.matchAll(/>([^<]+)</g)].map((m) => flat(decode(m[1]))).filter((x) => x && !/^[·✦|–—✕-]$/.test(x))
+  const runs = [...html.matchAll(/>([^<]+)</g)].map((m) => flat(decode(m[1]))).filter((x) => x && !/^[·✦|–—✕،-]$/.test(x))
   const text = flat(decode(html.replace(/<(\/?)(small|b|i|em|span|bdi|a|strong|svg|path|circle|g)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' \u0001 ')))
   // (the ornate «محفوظاتي» leaves its lists' number unwritten, «（{n}）», in Chinese and Japanese: the name alone is read)
   const names = [...html.matchAll(/aria-label="([^"]*)"/g)].map((m) => flat(decode(m[1])).replace('（{n}）', '')).filter(Boolean)
@@ -305,11 +305,11 @@ describe('3. the rules of the texts', () => {
     const css = read('web/src/theme/salaf/salaf-ink.css')
     expect(css).not.toMatch(/line-clamp|ellipsis/)
   })
-  it('no «·» nor «✦» between two numbers whose zero is a dot', () => {
+  it('no «·» nor «✦» between two numbers whose zero is a dot, in both looks', () => {
     const wrong = /[٠-٩۰-۹][^·✦،.\u0001]{0,24} [·✦] [^·✦،.\u0001]{0,3}[٠-٩۰-۹]/
     planStore.set(PLAN())
     for (const lang of ['ar', 'ur', 'fa', 'ps', 'ku'] as Lang[])
-      for (const C of [PlanInk, SalafInk, SavedInk]) {
+      for (const C of [PlanInk, SalafInk, SavedInk, WirdPlanPremium, SalafPremium, SavedWithAnswers]) {
         const html = render(lang, h(C))
         expect(decode(html.replace(/<[^>]+>/g, ' \u0001 ')).replace(/[\s\u00a0]+/g, ' '), `${lang}`).not.toMatch(wrong)
       }

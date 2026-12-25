@@ -17,6 +17,7 @@ import '../v2/reading/ReciterAvatar.css'
 import { isAndroid, platform } from './platform'
 import { ALERT_TEXT, withMin } from './alert-strings'
 import { numberLocale } from '../i18n'
+import { countSepOf } from '../i18n/digits'
 import { anyPrayerBell, TEST_SECONDS } from './adhan-try'
 import { ADHAN_TRY_TEXT } from './adhan-try-strings'
 import { loadPushPrefs } from '../v2/daily/push'
@@ -73,13 +74,13 @@ export const fajrListenMode = (m: SoundManifest, z: Muezzin, os: 'ios' | 'androi
 export const modeLabel = (t: (typeof ADHAN_TEXT)['ar'], prayer: Prayer, mode: AdhanMode, lang = 'ar'): string =>
   prayer === 'fajr' && mode === 'short' ? tathwibLabel(lang) : t.modes[mode]
 
-/** The voice's label without its name (CLAUDE.md §14: no person's name; a system voice is called by one): «رجل ١ · محسّن». */
+/** The voice's label without its name (CLAUDE.md §14: no person's name; a system voice is called by one): «رجل ١، محسّن» (the comma beside a number whose zero is a dot, i18n/digits.ts countSepOf). */
 export function voiceLabels(voices: DeviceVoice[], t: (typeof ADHAN_TEXT)['ar'], lang: Lang): { id: string; label: string }[] {
   const seen: Record<string, number> = {}
   return voices.map((v) => {
     const g = v.gender === 'male' ? t.voiceMale : v.gender === 'female' ? t.voiceFemale : t.voice
     seen[g] = (seen[g] ?? 0) + 1
-    return { id: v.id, label: `${g} ${num(seen[g], lang)}${v.quality === 'default' ? '' : ` · ${t.voiceEnhanced}`}` }
+    return { id: v.id, label: `${g} ${num(seen[g], lang)}${v.quality === 'default' ? '' : `${countSepOf(lang)}${t.voiceEnhanced}`}` }
   })
 }
 
