@@ -480,6 +480,11 @@
 .af .dhikr-box {
   font-size: 1.28125rem;
 }
+/* four points nearer the frame at each side: «لا إله إلا الله» whole on its line, the first of the morning's in seven lines, and the
+ * buttons under it clear of the page's foot (the council of 25 December 2026) */
+.af .ik-frame-in {
+  padding-inline: 18px;
+}
 .af .af-src {
   margin: 12px 0 0;
   font-size: 0.8125rem;

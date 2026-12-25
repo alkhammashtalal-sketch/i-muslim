@@ -266,8 +266,9 @@
   padding: 4px 18px;
   font-size: 0.875rem;
 }
+/* (with nothing counted yet it is the last words over the list's line: it had one point there) */
 .sb-note {
-  margin: 12px 0 0;
+  margin: 12px 0 20px;
   text-align: center;
   font-size: 0.8125rem;
   line-height: 1.6;
