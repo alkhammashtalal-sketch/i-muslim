@@ -232,6 +232,14 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined
   // under an occasion's count that runs to this same prayer (iftar at Maghrib, the end of suhoor at Fajr), its hour: the wait is the
   // count's own, a line above
   const under = import.meta.env.VITE_OCC_LANTERNS === 'on' && occ?.at === state.next.at.getTime() ? timeOf(state.next.at, lang as never, place.timeZone) : when
+  // the day's five lines at their longest, by which the page is laid all day and not by this hour's prayer (foot.ts): each prayer's
+  // name with the wait for it from the prayer before, as so many hours and fifty-nine minutes
+  const day = lined
+    ? KINDS.map((k, i) => {
+        const gap = times[k].getTime() - (i ? times[KINDS[i - 1]].getTime() : times.isha.getTime() - 86_400_000)
+        return `${tt.prayers[k]}\t${wait((Math.max(0, Math.floor(gap / 3_600_000)) * 60 + 59) * 60_000)}`
+      }).join('\n')
+    : undefined
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
       {/* `lined`: under the next occasion's line; on a short screen the band is as low as an occasion's (foot.ts) */}
@@ -242,8 +250,7 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined
         </Suspense>
       ) : (
         <a className="mh-next-main" href="/today/times" onClick={(e) => (e.preventDefault(), openToday('/today/times'))}>
-          {/* `data-long`: the longest it says, ten hours and fifty-nine minutes, by which the page is laid all day (foot.ts) */}
-          <span className="mh-next-name">{tt.prayers[next]}</span> <span className="mh-next-in" data-long={lined ? wait(659 * 60_000) : undefined}>{when}</span>
+          <span className="mh-next-name">{tt.prayers[next]}</span> <span className="mh-next-in" data-day={day}>{when}</span>
         </a>
       )}
       {sunan && !eidMorning && <p className="mh-next-sunan">{sunan.text}</p>}

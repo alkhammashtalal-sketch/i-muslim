@@ -524,6 +524,11 @@
 .mh-page[data-line] .mh-qlabel {
   margin-top: -4px;
 }
+/* (a Malayalam letter and a Chinese one reach a point higher) */
+.mh-page[data-line] .mh-qlabel:lang(ml),
+.mh-page[data-line] .mh-qlabel:lang(zh) {
+  margin-top: -3px;
+}
 .mh-page[data-line] .mh-qlabel + .mh-occ {
   margin-top: 5px;
 }

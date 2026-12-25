@@ -13,7 +13,7 @@ import { ORNATE } from '../playwright.config'
 
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
+const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -480,7 +480,7 @@ test('an occasion’s own day, 390 by 844: its line stands in the place of the m
 // names the next occasion every day, so on a day that only counts to it the hint stands and the line is under it, or under the
 // prayers' table where the phone has no room for both; the next prayer's line over the app's bar on every phone.
 for (const [w, h, top, bottom, langs, both] of [
-  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'de', 'fa', 'pt', 'ru', 'zh']],
+  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'zh']],
   [440, 956, 62, 34, ['ar', 'en', 'ur', 'de', 'tr', 'ta'], ['ar', 'en', 'ur', 'de', 'tr', 'ta']],
   [375, 812, 50, 34, ALL, ['ar', 'ur']],
   [360, 740, 0, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],
@@ -492,7 +492,7 @@ for (const [w, h, top, bottom, langs, both] of [
     const out: string[] = []
     const under: string[] = []
     for (const lang of langs)
-      for (const when of w === 390 ? (['normal', 'dark'] as const) : (['normal'] as const)) {
+      for (const when of ['normal', 'late', 'dark'] as const) {
         await open(page, when, `/?lang=${lang}`, { runs: true })
         await page.waitForSelector('[data-testid=mihrab-occasion]')
         await page.evaluate(() => document.fonts.ready)
@@ -501,7 +501,7 @@ for (const [w, h, top, bottom, langs, both] of [
         const at = `${lang} ${when} ${JSON.stringify(y)}`
         expect(y.hint, at).not.toBeNull()
         // (eight points for Arabic and Latin letters; the marks of a Thai or a Hindi word reach higher)
-        if (y.hint![0] - y.medal < (['th', 'hi', 'bn', 'vi', 'ja'].includes(lang) ? 3.5 : 6.9)) out.push(`${lang} ${when}: the hint by the medallion ${Math.round((y.hint![0] - y.medal) * 10) / 10}`)
+        if (y.hint![0] - y.medal < (['th', 'hi', 'bn', 'vi', 'ja'].includes(lang) ? 3.5 : 6.9)) out.push(`${lang} ${when}: the hint by the medallion ${(y.hint![0] - y.medal).toFixed(2)}`)
         const low = y.pill[0] >= y.table
         if (!low) {
           under.push(`${lang} ${when}`)
@@ -512,7 +512,7 @@ for (const [w, h, top, bottom, langs, both] of [
         }
         // (on a phone under 700 points high the band that names the prayer, whole)
         const foot = h < 700 ? y.band[1] + 2.5 : y.next + 7.2
-        if (foot > y.bar) out.push(`${lang} ${when} ${Math.round(foot - y.bar)}`)
+        if (foot > y.bar) out.push(`${lang} ${when} ${(foot - y.bar).toFixed(2)}`)
         if (y.wide) out.push(`${lang} ${when}: wider than the phone`)
         if (!(await titleSet(page))) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
         if (process.env.SHOTS && when === 'normal' && ['ar', 'en', 'de', 'ta'].includes(lang)) await page.screenshot({ path: `${process.env.SHOTS}/count-${w}x${h}-${lang}.png` })
@@ -520,8 +520,11 @@ for (const [w, h, top, bottom, langs, both] of [
     console.log('UNDER THE HINT', w, h, under.join(', '))
     expect(out).toEqual([])
     for (const lang of both) expect(under, lang).toContain(`${lang} normal`)
-    // the same place at every hour (foot.ts data-long): never over the band by day and under the table by night
-    if (w === 390) for (const lang of ALL) expect(under.filter((x) => x.startsWith(`${lang} `)).length % 2, lang).toBe(0)
+    // the same place at every hour, on every phone (foot.ts dayLine): never over the band by day and under the table by night
+    for (const lang of langs) {
+      const at = under.filter((x) => x.startsWith(`${lang} `))
+      expect([0, 3], `${lang}: ${at.join(', ')}`).toContain(at.length)
+    }
   })
 
 test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky under them', async ({ page }) => {

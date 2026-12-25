@@ -519,6 +519,39 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(home).toMatch(/\|\| below \? null : occEl\}/)
     expect(home).toContain(': below ? <div className="mh-occ-low" ')
   })
+  it('and one place all day: decided by the day’s five prayers with the longest wait for each, not by this hour’s (a French «Dhouhr» had it under the medallion and a «Maghrib» under the table)', async () => {
+    const { dayLine, NAME_LEAST, WHEN_LEAST, whenLaid } = await import('../../web/src/v2/home/mihrab/foot')
+    const name = (wide: number, up = 32, down = 9) => ({ wide, up, down })
+    const wait = (wide: number, up = 21, down = 6) => ({ wide, up, down })
+    // «when» beside the name where it fits from WHEN_LEAST of its size, and else on a row of its own, there no larger than the
+    // name's own proportion and never under WHEN_LEAST for that
+    expect(whenLaid(342, 98, 14, 200, NAME_LEAST)).toEqual({ k: 1, own: false })
+    expect(whenLaid(342, 98, 14, 235, NAME_LEAST)).toEqual({ k: 0.978, own: false })
+    expect(whenLaid(342, 160, 14, 262, 1)).toEqual({ k: 1, own: true })
+    expect(whenLaid(342, 160, 14, 262, 0.9)).toEqual({ k: 0.9, own: true })
+    expect(whenLaid(342, 160, 14, 262, NAME_LEAST)).toEqual({ k: WHEN_LEAST, own: true })
+    // (one that must be smaller still to be no wider than the row stays so)
+    expect(whenLaid(342, 160, 14, 480, NAME_LEAST)).toEqual({ k: 0.712, own: true })
+    // the room under the band: one row, the taller letters of the two and eight points; two rows, both and sixteen
+    expect(dayLine([{ name: name(98), wait: wait(200) }], 342, 14, 1)).toBe(8 + 32 + 9)
+    expect(dayLine([{ name: name(98, 20, 2), wait: wait(200) }], 342, 14, 1)).toBe(8 + 21 + 6)
+    expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, 1)).toBe(16 + 41 + 27)
+    expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, NAME_LEAST)).toBeCloseTo(16 + 41 + 27 * WHEN_LEAST, 5)
+    // and of the day's prayers the one that takes most, wherever it stands among them: the same at every hour
+    const day = [[70, 200], [98, 235], [90, 200], [160, 262], [98, 200]].map(([n, w]) => ({ name: name(n), wait: wait(w) }))
+    for (let i = 0; i < 5; i++) expect(dayLine([...day.slice(i), ...day.slice(0, i)], 342, 14, 1)).toBe(16 + 41 + 27)
+    const foot = read('web/src/v2/home/mihrab/foot.ts')
+    // what the home gives it to read: each prayer's name and the wait from the prayer before, in full hours and fifty-nine minutes
+    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
+    expect(home).toMatch(/const day = lined\s*\? KINDS\.map\(\(k, i\) => \{\s*const gap = times\[k\]\.getTime\(\) - \(i \? times\[KINDS\[i - 1\]\]\.getTime\(\) : times\.isha\.getTime\(\) - 86_400_000\)/)
+    expect(home).toContain('* 60 + 59) * 60_000)}`')
+    expect(home).toContain('<span className="mh-next-in" data-day={day}>{when}</span>')
+    expect(foot).toContain("(when.dataset.day ?? '').split('\\n')")
+    // decided again once the fonts are in, and when the band's title, on two lines before its face came, is on one
+    expect(foot).toContain("early.current = document.fonts?.status === 'loading'")
+    expect(foot).toContain('!!under && !early.current')
+    expect(foot).toContain("page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')")
+  })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
     const { saidInBand } = await import('../../web/src/v2/home/occasions')
     const line = (key: string, days: number) => ({ occasion: { key }, days }) as never
