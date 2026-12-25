@@ -1,0 +1,35 @@
+// The page between the phone's bars (web/android AndroidBarsPlugin.java), with a web view older than 140: Capacitor pads the
+// window, and Android takes that padding away each time the window's background is replaced (DecorView.drawableChanged). So the
+// background is replaced once and recoloured where it stands after that. On the phone: scripts/android-emu, `bars`.
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
+const JAVA = 'web/android/app/src/main/java/com/alkhammashtalal/imuslim'
+
+describe('the window keeps its padding when the bars’ colours change', () => {
+  const plugin = read(`${JAVA}/AndroidBarsPlugin.java`)
+  it('one background of ours, a colour drawable, changed in place; the first time over the theme’s the padding is kept', () => {
+    expect(plugin).toMatch(/class Ground extends ColorDrawable/)
+    expect(plugin).toMatch(/instanceof Ground\) \{\n\s+\(\(Ground\) decor\.getBackground\(\)\)\.set\(behind\);\n\s+return;/)
+    // whoever recolours the window's background (SystemBars) leaves ours as it is
+    expect(plugin).toMatch(/@Override\s+public void setColor\(int color\) \{\}/)
+    const once = plugin.slice(plugin.indexOf('private void apply()'), plugin.indexOf('private static final class Ground'))
+    expect(once.match(/setBackground\(/g)).toHaveLength(1)
+    expect(once.indexOf('getPaddingTop()')).toBeLessThan(once.indexOf('decor.setBackground(ground)'))
+    expect(once.indexOf('decor.setBackground(ground)')).toBeLessThan(once.indexOf('decor.setPadding(left, top, right, bottom)'))
+  })
+  it('nothing else of ours replaces the window’s background', () => {
+    const files = fs.readdirSync(path.join(ROOT, JAVA), { recursive: true }).map(String).filter((f) => /\.(java|kt)$/.test(f))
+    expect(files.length).toBeGreaterThan(20)
+    const at = files.filter((f) => /getDecorView\(\)\s*\.setBackground|getWindow\(\)\s*\.setBackgroundDrawable/.test(read(`${JAVA}/${f}`)))
+    expect(at).toEqual([])
+  })
+  it('Capacitor still recolours it by setBackgroundColor, which changes a colour drawable in place (after an update of it: read again)', () => {
+    const bars = read('web/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/plugin/SystemBars.java')
+    expect(bars.match(/\.setBackground\w*\(/g)).toEqual(['.setBackgroundColor('])
+    expect(bars).toContain('getActivity().getWindow().getDecorView().setBackgroundColor(')
+  })
+})

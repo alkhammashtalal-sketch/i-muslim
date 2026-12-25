@@ -15,7 +15,7 @@
 //   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
-import { afterFonts, canvas, fontOf, inkBox, lettersOf, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
 
 /** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
 export const NUDGE_FRAMES: Record<string, InkAxes> = {
@@ -191,7 +191,7 @@ const write = (p: Plan) => {
  *  after (at most twice, these frames only), and moved by what is left. */
 export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
   const g = canvas()
-  if (!g) return
+  if (!g || !readsInk(g)) return
   const list: [HTMLElement, InkAxes][] = []
   for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes])
   for (const [el] of list) {
