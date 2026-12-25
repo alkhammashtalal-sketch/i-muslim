@@ -406,12 +406,12 @@ test('rows: at the usual text a prayer\'s time and its buttons stay beside its n
 for (const at of ['day', 'night'] as const)
   test(`foot: under the bar the page's own ground, ${at}`, async ({ page }) => {
     await open(page, '/quran', { at })
-    // the ground alone: a star of the page's night is no part of it. It moves with the page and melts under the bar as the
-    // page's words do, and where one stands in the margin is the page's length to say (Downloads, one at the bar's foot)
-    await page.addStyleTag({ content: '.tl-stars { visibility: hidden !important }' })
     for (const url of ['/quran', '/books', '/quran/reciters', '/quran/downloads', '/ask']) {
       if (url !== '/quran') await go(page, url)
       if (!(await page.locator('.v2-nav').count())) continue
+      // the ground alone: a star of the page's night is no part of it. It moves with the page and melts under the bar as
+      // the page's words do, and where one stands in the margin is the page's length to say (Downloads: one at the foot)
+      await page.addStyleTag({ content: '.tl-stars { visibility: hidden !important }' })
       for (const y of [0, 420]) {
         await scrollTo(page, y)
         await page.locator('.v2-nav').evaluate(async (el) => {
