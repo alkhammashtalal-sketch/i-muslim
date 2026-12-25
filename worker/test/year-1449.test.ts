@@ -11,6 +11,7 @@ import { hijriParts } from '../../web/src/daily/hijri'
 import { dayTimes, type LatLng, type Ymd } from '../../web/src/daily/prayer'
 import { nameOfRiyadhDay } from '../../web/src/native/reminders'
 import { ASBAB_AYAT, nameCardOfDay } from '../../web/src/native/story-notif'
+import type { Eids } from '../../web/src/occasions/eid-rule'
 import { activeKeys, FORBIDDEN, occasionsAt } from '../../web/src/occasions/engine'
 import { DAILY_AYAT, dailyAyah } from '../../web/src/v2/home/daily-ayah'
 import { nextOccasion } from '../../web/src/v2/home/occasions'
@@ -101,24 +102,30 @@ describe('the occasions, by the clock of Riyadh', () => {
     )
   })
 
-  it('the two Eids are named on the home’s line on their day, and the unmarked days never', () => {
-    const today: Record<string, string[]> = {}
+  it('the two Eids are named on the home’s line on the day announced, never by the calendar alone, and the unmarked days never', () => {
     const marked = new Set(calendar.not_marked.days.map((d) => `${d.month}-${d.day}`))
     expect(FORBIDDEN.every((f) => marked.has(`${f.month}-${f.day}`))).toBe(true)
-    for (const t of year1449) {
-      const d = ymd(t)
-      const o = nextOccasion(new Date(d.y, d.m - 1, d.d, 12), (x) => hijriParts(new Date(Date.UTC(x.getFullYear(), x.getMonth(), x.getDate(), 12)), 0, 'UTC'))
-      expect(o, iso(t)).not.toBeNull() // the line always has a next one
-      const h = hijriOf(d)!
-      if (o!.days === 0) {
-        expect(marked.has(`${h.month}-${h.day}`), iso(t)).toBe(false)
-        ;(today[o!.occasion.key] ??= []).push(`${h.month}-${h.day}`)
+    const dayOf = (month: number, day: number) => ymd(year1449.find((t) => hijriOf(ymd(t))!.month === month && hijriOf(ymd(t))!.day === day)!)
+    const named = (eids?: Eids) => {
+      const today: Record<string, string[]> = {}
+      for (const t of year1449) {
+        const d = ymd(t)
+        const o = nextOccasion(new Date(d.y, d.m - 1, d.d, 12), (x) => hijriParts(new Date(Date.UTC(x.getFullYear(), x.getMonth(), x.getDate(), 12)), 0, 'UTC'), undefined, eids)
+        expect(o, iso(t)).not.toBeNull() // the line always has a next one
+        const h = hijriOf(d)!
+        if (o!.days === 0) {
+          expect(marked.has(`${h.month}-${h.day}`), iso(t)).toBe(false)
+          ;(today[o!.occasion.key] ??= []).push(`${h.month}-${h.day}`)
+        }
       }
+      return today
     }
-    expect(today.eid_fitr).toEqual(['10-1'])
-    expect(today.eid_adha).toEqual(['12-10'])
-    expect(today.arafah).toEqual(['12-9'])
-    expect(today.ramadan).toEqual(['9-1'])
+    // nothing announced: neither Eid is called on its day (occasions/eid-rule.ts); announced: on that day
+    const alone = named()
+    const told = named({ fitr: dayOf(10, 1), adha: dayOf(12, 10) })
+    expect([alone.eid_fitr, alone.eid_adha]).toEqual([undefined, undefined])
+    expect([told.eid_fitr, told.eid_adha]).toEqual([['10-1'], ['12-10']])
+    for (const today of [alone, told]) expect([today.arafah, today.ramadan]).toEqual([['12-9'], ['9-1']])
   })
 })
 
