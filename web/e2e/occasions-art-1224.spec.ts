@@ -753,3 +753,25 @@ test('an Eid’s page in the premium build: each hadith whole in one card with n
     expect(air.least, `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
   }
 })
+
+test('an Eid’s page in «حبر»: two stars where its name leaves them room, and where it leaves none its head stands no higher for them', async ({ page }) => {
+  await phone(page, PHONES[2])
+  await page.addInitScript(() => localStorage.setItem('muslim.style.v1', '{"style":"ink","appearance":"auto"}'))
+  await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text: 'نص للقياس وحده.', grade: 'صحيح', attribution: 'سطر للقياس', tier: '1', version: 'v1' } }))
+  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  // (Arabic first: the announcement is read then, and known from the start on the pages after it)
+  for (const lang of ['ar', 'de', 'en', 'ur', 'ja']) {
+    await open(page, 'adha', `/today/reminder/eidAdha?lang=${lang}`)
+    await page.waitForSelector('[data-testid=occasion-page]')
+    test.skip(!(await page.locator('[data-testid=occasion-ink]').count()), 'a build without «حبر»')
+    await expect(page.locator('.oi-eid .oa-hang'), `${lang}: its stars`).toHaveCount(lang === 'ja' ? 0 : 2)
+    await page.evaluate(() => document.fonts.ready.then(() => new Promise((f) => requestAnimationFrame(() => requestAnimationFrame(f)))))
+    const at = await page.evaluate(() => {
+      const [head, name] = [document.querySelector('.oi-eid')!, document.querySelector('.oi-eid h2')!]
+      return { over: name.getBoundingClientRect().top - head.getBoundingClientRect().top, hung: head.querySelectorAll('.oa-hang').length }
+    })
+    if (at.hung) expect(at.over, `${lang}: the room its stars hang in`).toBeGreaterThan(40)
+    else expect(at.over, `${lang}: nothing over a name with no star`).toBeLessThanOrEqual(14.5)
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/eid-ink-${lang}.png` })
+  }
+})

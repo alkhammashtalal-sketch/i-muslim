@@ -54,8 +54,9 @@ function EidName({ eid, title }: { eid: EidPage; title: string }) {
     ro.observe(b)
     return () => ro.disconnect()
   }, [eid, hung])
+  // (the head is higher only for the stars that hang in it: a long name leaves them no room, and stands as on any other day)
   return (
-    <div ref={scene} className={`oi-eid${hung ? ' is-hung' : ''}`}>
+    <div ref={scene} className={`oi-eid${hung && pairs ? ' is-hung' : ''}`}>
       <h2>
         <b ref={name}>{title}</b>
       </h2>
