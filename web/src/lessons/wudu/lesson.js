@@ -355,11 +355,12 @@ function quranEvidence(ex) {
   return h('div', { class: 'how-item quran-ev' }, ...kids)
 }
 // a sunnah.com hadith by its reference and link only
+const refLabel = (r) => (state.lang === 'ar' ? ar(r.label.ar) : r.label[state.lang])
 function refItem(r) {
   const t = T[state.lang]
   return h('div', { class: 'how-item ev-item ref' }, r.topic ? h('p', { class: 'topic', text: r.topic[state.lang] }) : null,
     h('p', { class: 'part-label ev-src', text: 'sunnah.com' }),
-    h('p', { class: 'src' }, h('strong', { text: r.label[state.lang] }), h('span', { text: ' · ' }), h('a', { href: r.url, dir: 'ltr', target: '_blank', rel: 'noopener', text: r.url })))
+    h('p', { class: 'src' }, h('strong', { text: refLabel(r) }), h('span', { text: ' · ' }), h('a', { href: r.url, dir: 'ltr', target: '_blank', rel: 'noopener', text: r.url })))
 }
 const evidenceBlock = (ex) => (ex.src === 'quran' ? quranEvidence(ex) : ex.src === 'binbaz' ? rulingQuote(ex) : ex.src === 'ref' ? refItem(ex) : excerptBlock(ex))
 
@@ -630,9 +631,11 @@ function lessonMap() {
   const t = T[state.lang]
   return [h('h2', { text: t.mapH }), h('ol', { class: 'map' }, STEPS.map((s) => {
     // hadith numbers, and the ayah by its sura and number
-    const ids = [...new Set([...s.how.filter((x) => x.src !== 'quran').map((x) => x.id), ...(s.say?.id ? [s.say.id] : [])])]
+    const ids = [...new Set([...s.how.filter((x) => !x.src).map((x) => x.id), ...(s.say?.id ? [s.say.id] : [])])]
+    // a hadith known by its book alone, as its own line in the step names it (refItem); a fatwa's number is no hadith's
+    const refs = s.how.filter((x) => x.src === 'ref').map(refLabel)
     const qs = s.how.filter((x) => x.src === 'quran').map((x) => { const A = DATA.quran[x.id]; return state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`) })
-    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), ...qs].filter(Boolean).join(apart())
+    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), ...refs, ...qs].filter(Boolean).join(apart())
     return h('li', {}, h('span', { class: 'n', text: state.lang === 'ar' ? ar(s.n + 1) : String(s.n + 1) }),
       h('span', {}, h('button', { type: 'button', onclick: () => go(s.n), text: s.title[state.lang] }), h('br'), h('span', { class: 'ids', text: idText })))
   }))]

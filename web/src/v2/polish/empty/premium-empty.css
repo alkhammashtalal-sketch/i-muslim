@@ -384,7 +384,7 @@ html[data-kb] .pe:not(.ak) {
 /* The topics: one row that scrolls across */
 .pe-chips {
   display: flex;
-  gap: 7px;
+  gap: 8px;
   overflow-x: auto;
   padding: 4px 2px 6px;
   scrollbar-width: none;

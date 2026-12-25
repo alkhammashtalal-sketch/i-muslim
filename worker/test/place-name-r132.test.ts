@@ -76,6 +76,16 @@ describe('al-Quds', () => {
     expect(await placeNameIn({ lat: 31.7781, lng: 35.2354, timeZone: 'Asia/Jerusalem', source: 'gps' }, 'ar')).toBe('القدس')
     expect(JSON.stringify(rows)).not.toContain('أورسالم')
   })
+  it('in Persian, Urdu and Kurdish the word their readers use, and not the source’s other one; a place saved with that is named again', async () => {
+    const rows = await loadCities()
+    for (const [lang, name, was] of [['fa', 'قدس', 'اورشلیم'], ['ur', 'القدس', 'یروشلم'], ['ku', 'قودس', 'ئورشەلیم']] as const) {
+      expect(await placeNameIn(quds, lang as Lang), lang).toBe(name)
+      expect(searchCities(rows, name, 30, (r) => localCityName(r, lang as Lang)).map((r) => r[0]), lang).toContain('Jerusalem')
+      expect(await findName({ ...quds, name: was, nameLang: lang }, lang as Lang), lang).toEqual({ name, read: true })
+      expect(fs.readFileSync(path.join(GEO, 'names', `${lang}.json`), 'utf8'), lang).not.toContain(was)
+    }
+    expect(await placeNameIn(east, 'ur' as Lang)).toBe('مشرقی القدس')
+  })
   it('two cities of one name far from each other stay two entries', async () => {
     const rows = await loadCities()
     const all = searchCities(rows, 'tripoli', 30).filter((r) => r[0] === 'Tripoli')

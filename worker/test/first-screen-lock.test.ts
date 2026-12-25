@@ -27,6 +27,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   add265?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; contrast: { approvedBy: string; date: string; decision: string; rule: string; change: string; inTheseImages: string }; from: string; files: Record<string, string>; previous: Record<string, string>; changed: string; kept: string }
   'welcome-premium-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: string; recommendation: string; steps: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; where: string; rendered: string; kept: string }
   'talal-1216'?: { approval: string; approvedBy: string; confirmed: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; diff: Record<string, Record<string, number>>; rendered: string; kept: string }
+  'home-line-1225'?: { approval: string; approvedBy: string; date: string; relay: string[]; words: string; condition: { words: string; met: string; answer: string }; pictures: { words: string; state: string }; files: Record<string, string> }
   'rules8-1224'?: { approval: string; approvedBy: string; notApproved: string; note: string; date: string; rule: { date: string; where: string; words: string }; reason: string; from: string; files: Record<string, string>; moved: Record<string, Record<string, { x: number; y: number }>>; diff: Record<string, { changed: number; outside: number; total: number }>; rendered: string; kept: string }
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
   'welcome-label-140'?: { approval: string; approvedBy: string; relay: string[]; date: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; rendered: string; kept: string }
@@ -409,6 +410,20 @@ describe('the first screens are locked to their approved references', () => {
     for (const [f, hash] of Object.entries(LOCK['welcome-label-140']!.files)) expect(LOCK.files[f], f).toBe(hash)
   })
 
+  // The coordinator, 25 December, items 18 and 21: the five changes of the first screen (the list of 24 December that Talal approved),
+  // his line letter for letter. No reference is taken again under it before «حبر» comes: they are drawn once, then.
+  it('the home’s line in the hint’s place and four changes with it (home-line-1225): the coordinator’s line, its condition met, no reference taken yet', () => {
+    const a = LOCK['home-line-1225']!
+    expect(a.approval).toBe('25 ديسمبر 2026، المنسّق: سطر المناسبة مكان عبارة القبلة، والشريط أعلى، والخيط على شكل العقد، والتاريخ الميلادي كحلي، و«اختر مدينتك»')
+    expect(a.approvedBy).toBe('w1-coordinator')
+    expect(a.date).toBe('2026-12-25T15:19+03:00')
+    // «the hint comes back on a day with no occasion»: the page says it so (MihrabHome.tsx data-line)
+    expect(a.condition.words).toContain('تعود في اليوم الذي لا مناسبة فيه')
+    expect(fs.readFileSync(path.join(WEB, 'src/v2/home/mihrab/MihrabHome.tsx'), 'utf8')).toContain("data-line={lined ? (counts ? 'counts' : '') : undefined}")
+    expect(a.pictures.words).toBe('والصور المرجعية مرة واحدة بعد حزمة «حبر» كما قلت.')
+    expect(a.files).toEqual({})
+    for (const f of ['today-mihrab-16promax-mobile-darwin.png', 'today-mihrab-se-mobile-darwin.png']) expect(LOCK.files[f], f).toBe(LOCK['talal-1216']!.files[f])
+  })
   // Item rules8-1224: two frames of the default look's first screen moved to their middle by their ink («العربية», the
   // «الصلاة القادمة» title), under Talal's standing rule of 3 December 09:43 (CLAUDE.md §8 «التوسيط البصري»). The line says
   // what was approved, the rule, and what was not, the image; no reference is taken again, and the move is within the

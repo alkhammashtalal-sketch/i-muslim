@@ -177,8 +177,10 @@ describe('the tool', () => {
     const button = (...more: string[]) => tool(['ramadan', '2027-02-07', '--confirm', '2027-02-07', ...more], { now: night.now, typed: null })
     expect((await button('--early', EARLY_WORD)).wrote).toHaveLength(1)
     for (const more of [[], ['--early'], ['--early', ''], ['--early', 'yes']]) expect((await button(...more)).wrote, more.join(' ')).toEqual([])
-    // shown alone it asks for nothing
-    expect(await tool(['ramadan', '2027-02-07', '--show'], { now: '2026-12-25T15:00' })).toMatchObject({ code: 0, wrote: [], asked: [] })
+    // shown alone it asks for nothing, and says the word the button's run will want (announce.yml `early`); the calendar's day has none
+    const shown = (day: string) => tool(['ramadan', day, '--show'], { now: '2026-12-25T15:00' })
+    expect(await shown('2027-02-07')).toMatchObject({ code: 0, wrote: [], asked: [], out: expect.stringContaining(EARLY_WORD) })
+    expect((await shown('2027-02-08')).out).not.toContain(EARLY_WORD)
     // two days before it: refused, whatever is typed
     expect(await tool(['ramadan', '2027-02-06'], { ...night, typed: '2027-02-06', word: EARLY_WORD })).toMatchObject({ code: 1, wrote: [], reads: [] })
   })

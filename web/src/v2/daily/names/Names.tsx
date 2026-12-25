@@ -222,7 +222,7 @@ export function Names() {
               {fill(d.orderIntro, { n: num(list.entries.length) })}
             </p>
           )}
-          <div style={{ marginTop: 8 }}>
+          <div style={{ margin: '8px 0' }}>
             <button type="button" className="tool-btn" aria-expanded={why} onClick={() => setWhy((v) => !v)} data-testid="why-not-famous">
               {s.whyNotFamous}
             </button>

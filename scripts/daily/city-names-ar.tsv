@@ -59,6 +59,7 @@ row	name	country	arabic	from	also
 133	Kyiv	UA	كييف	geonames	
 135	Huizhou	CN	—	none	
 136	Buenos Aires	AR	بوينس آيرس	geonames	بوئنوس آيرس
+138	Taichung	TW	تايتشونغ	known	
 139	Kanpur	IN	كانبور	known	
 140	Toronto	CA	تورونتو	geonames	تورنتو
 141	Quito	EC	كيتو	geonames	
@@ -298,6 +299,7 @@ row	name	country	arabic	from	also
 717	Barcelona	VE	برشلونة	geonames	
 718	Bangui	CF	بانغي	known	
 720	Bhayandar	IN	بياندار	geonames	بهاياندر
+721	Culiacán	MX	كولياكان	known	
 723	Anqing	CN	—	none	
 724	Oran	DZ	وهران	known	ولاية وهران
 725	Freetown	SL	فريتون	geonames	فريتاون
@@ -425,6 +427,7 @@ row	name	country	arabic	from	also
 1110	Aqsu	CN	أقسو	geonames	
 1114	Pasir Gudang	MY	باسير غودانغ	review	
 1115	Astrakhan	RU	أستراخان	geonames	
+1124	Ibagué	CO	إيباغي	known	
 1125	Antwerp	BE	أنتويرب	geonames	
 1130	Cangzhou	CN	—	none	
 1134	San Salvador	SV	سان سلفادور	geonames	سان سالوادور
@@ -453,6 +456,7 @@ row	name	country	arabic	from	also
 1227	Shanwei	CN	—	none	
 1228	Montería	CO	مونتيريا	geonames	مونتريا
 1229	Ruiru	KE	رويرو	letters	
+1230	Valledupar	CO	فاليدوبار	known	
 1231	Belagavi	IN	—	none	
 1232	Ajman	AE	عجمان	known	اجمان
 1235	Port Sudan	SD	بورتسودان	known	بور سودان
@@ -487,6 +491,7 @@ row	name	country	arabic	from	also
 1371	Dasmariñas	PH	—	none	
 1377	Bissau	GW	بيساو	geonames	بساؤ
 1380	Mawlamyine	MM	مولمين	geonames	ماولاميئن
+1382	Palma	ES	بالما	known	ميورقة
 1391	Manizales	CO	مانيزاليس	geonames	مانزيليس
 1393	Buôn Ma Thuột	VN	بوون ما ثوت	geonames	بوون ما توت
 1394	Stavropol	RU	ستافروبول	geonames	
@@ -546,6 +551,7 @@ row	name	country	arabic	from	also
 1619	Chitungwiza	ZW	—	none	
 1624	Bharatpur	NP	—	none	
 1627	6th of October City	EG	السادس من أكتوبر	known	
+1630	Cascavel	BR	كاسكافيل	known	
 1633	Avellaneda	AR	أفيانيدا	geonames	آوياندا
 1636	Florence	IT	فلورنسا	geonames	فلورانس
 1637	Ahilyanagar	IN	أحمد نغر	geonames	أحمد نجر
@@ -748,6 +754,7 @@ row	name	country	arabic	from	also
 2598	Sylhet	BD	سيلهت	geonames	
 2600	Garland	US	غارلاند	geonames	جارلاند
 2605	Centurion	ZA	—	none	
+2607	Pākdasht	IR	باكدشت	known	
 2612	Eindhoven	NL	آيندهوفن	geonames	
 2613	Boise	US	بويسي	geonames	بوئسي
 2614	Rewa	IN	ريوا	letters	
@@ -774,6 +781,7 @@ row	name	country	arabic	from	also
 2695	Bexley	GB	بكسلي	letters	
 2697	Nassau	BS	ناساو	geonames	ناسائو
 2699	Rennes	FR	رين	geonames	
+2702	Tanjung Pinang	ID	تانجونغ بينانغ	known	
 2724	Nzérékoré	GN	نزيريكوري	letters	
 2725	Regina	CA	ريجاينا	geonames	رجاينا
 2731	Quthbullapur	IN	—	none	
@@ -784,6 +792,7 @@ row	name	country	arabic	from	also
 2764	Concepción	CL	كونسيبسيون	review	
 2765	Ramadi	IQ	الرمادي	known	
 2768	Mainz	DE	ماينتس	geonames	
+2775	Haeju	KP	هايجو	known	
 2776	Formosa	AR	فورموزا	geonames	فارموسا
 2778	Jiexiu	CN	—	none	
 2780	Tilburg	NL	تيلبورخ	letters	
@@ -804,6 +813,7 @@ row	name	country	arabic	from	also
 2869	Monclova	MX	مونكلوفا	review	مونكلووا
 2870	Tân An	VN	تان ان	geonames	
 2873	Huntsville	US	هنتسفيل	geonames	
+2881	Kure	JP	كوره	known	
 2883	Bnei Brak	IL	بني براك	known	بنئي برق
 2885	Yingtan	CN	—	none	
 2886	Des Moines	US	دي موين	geonames	
@@ -927,6 +937,7 @@ row	name	country	arabic	from	also
 3499	San Luis Río Colorado	MX	سان لويس ريو كولورادو	letters	
 3503	Al Muharraq	BH	المحرق	geonames	
 3504	Bielsko-Biala	PL	بيلسكو بياوا	letters	
+3517	Oceanside	US	أوشنسايد	known	
 3520	Salem	US	سايلم	geonames	
 3521	Wigan	GB	ويغان	review	
 3523	Karaman	TR	كارامان	geonames	قرامان
@@ -958,6 +969,7 @@ row	name	country	arabic	from	also
 3659	Angers	FR	أنجيه	geonames	
 3660	Ilford	GB	إلفورد	review	ايلفورد
 3661	Hasilpur	PK	هاسيلبور	geonames	
+3666	Đồng Xoài	VN	دونغ شواي	known	
 3669	Berezniki	RU	بيريزنيكي	geonames	برزنيكي
 3672	Hollywood	US	هوليوود	geonames	
 3678	Tuguegarao	PH	توغيغاراو	review	
@@ -993,6 +1005,7 @@ row	name	country	arabic	from	also
 3819	Szeged	HU	—	none	
 3820	Malakal	SS	ملكال	geonames	ملاكال
 3823	Salamanca	MX	سلامنكا	geonames	
+3827	Mytishchi	RU	ميتيشي	known	
 3833	Trà Vinh	VN	ترا فينه	review	تان فو ترا وينه
 3840	Dubai Investments Park	AE	مجمع دبي للاستثمار	known	
 3846	Manzanillo	MX	مانزانيلو	letters	
@@ -1152,6 +1165,7 @@ row	name	country	arabic	from	also
 4710	Onomichi	JP	أونوميتشي	letters	
 4711	Denton	US	دينتون	geonames	
 4712	Etah	IN	—	none	
+4717	Novomoskovsk	RU	نوفوموسكوفسك	known	
 4724	Ho	GH	—	none	
 4726	Lào Cai	VN	لاو كاي	geonames	لائو كاي
 4728	Udon Thani	TH	أودون ثاني	review	اودون تاني
@@ -1185,6 +1199,7 @@ row	name	country	arabic	from	also
 4852	Koidu	SL	كويدو	geonames	
 4853	Norman	US	نورمان	review	
 4861	Seto	JP	سيتو	geonames	
+4865	Opole	PL	أوبولي	known	
 4877	Wau	SS	واو	geonames	واؤ
 4880	Athens	US	أثينس	review	
 4881	Amaigbo	NG	أمايغبو	review	امايقبو
@@ -1319,6 +1334,7 @@ row	name	country	arabic	from	also
 5627	Mbale	UG	مبالي	letters	
 5648	Lowell	US	لوويل	geonames	
 5658	Antioch	US	أنتيوك	geonames	
+5659	Paulínia	BR	باولينيا	known	
 5663	Masindi	UG	ماسيندي	letters	
 5673	Manchester	US	مانشستر	geonames	مانتشستر
 5676	Geylang	SG	—	none	
@@ -1334,6 +1350,7 @@ row	name	country	arabic	from	also
 5716	Dchira El Jihadia	MA	الدشيرة الجهادية	known	
 5722	Arzamas	RU	أرزاماس	geonames	
 5730	San Juan	AR	سان خوان	geonames	سان جوآن
+5731	Sehore	IN	سيهور	known	
 5736	Leninsk-Kuznetsky	RU	لينينسك كوزنيتسكي	review	ليننسك كوزنيتسكي
 5740	Thunder Bay	CA	ثاندر باي	geonames	
 5745	Waterbury	US	واتربوري	geonames	
@@ -1366,6 +1383,7 @@ row	name	country	arabic	from	also
 5909	San Justo	AR	سان خوستو	geonames	
 5921	Slovyansk	UA	سلوفيانسك	geonames	اسلوفيانسك
 5945	Hidalgo del Parral	MX	—	none	
+5946	Saijō	JP	سايجو	known	
 5947	Jena	DE	يينا	geonames	جينا
 5950	Gera	DE	غيرا	review	
 5954	Angoche	MZ	أنغوتشي	geonames	
@@ -1438,7 +1456,9 @@ row	name	country	arabic	from	also
 6350	Richmond Hill	US	ريتشموند هيل	review	
 6354	Pandharpur	IN	—	none	
 6357	Burzaco	AR	بورزاكو	review	بورساكو
+6360	Zwickau	DE	تسفيكاو	known	
 6364	Kaiserslautern	DE	كايزرسلاوترن	review	
+6366	Soma	TR	سوما	known	
 6367	Thimphu	BT	تيمفو	geonames	
 6378	Cárdenas	CU	—	none	
 6381	Serov	RU	سيروف	geonames	سروف
@@ -1482,6 +1502,7 @@ row	name	country	arabic	from	also
 6531	Ouislane	MA	ويسلان	known	
 6532	Hemel Hempstead	GB	هيميل هيمبستيد	geonames	
 6542	Río Gallegos	AR	ريو غاليغوس	geonames	
+6549	Shkodër	AL	شكودر	known	سكوتاري
 6555	Cipolletti	AR	سيبوليتي	review	
 6557	Burdur	TR	بوردور	geonames	بردود
 6564	Tiruchengode	IN	—	none	
@@ -1551,6 +1572,7 @@ row	name	country	arabic	from	also
 6915	Guliston	UZ	كلستان	review	
 6925	Kirovo-Chepetsk	RU	كيروفو-تشيبيتسك	geonames	
 6926	Berdsk	RU	بيردسك	geonames	بردسك
+6930	Reconquista	AR	ريكونكيستا	known	
 6932	Pollachi	IN	—	none	
 6935	El Khroub	DZ	الخروب	known	
 6937	Wajir	KE	واجير	letters	
@@ -1558,6 +1580,7 @@ row	name	country	arabic	from	also
 6946	Dubai Silicon Oasis	AE	واحة دبي للسيليكون	known	
 6948	Cafunfo	AO	كافونفو	letters	
 6951	Roha	IN	روها	letters	
+6952	Alvand	IR	ألوند	known	
 6960	Dinga	PK	—	none	
 6966	Point Pedro	LK	—	none	
 6968	Avignon	FR	أفينيون	geonames	آوينيون
@@ -1618,6 +1641,7 @@ row	name	country	arabic	from	also
 7286	Moncton	CA	مونكتون	geonames	
 7300	Dausa	IN	دوسه	letters	
 7314	Flensburg	DE	فلنسبورغ	geonames	
+7315	Longnan	CN	لونغنان	known	
 7329	Arauca	CO	أراوكا	geonames	آراؤكا
 7330	El Bayadh	DZ	البيض	known	
 7335	Alhambra	US	ألهامبرا	geonames	
@@ -1656,6 +1680,7 @@ row	name	country	arabic	from	also
 7547	Ḩawsh ‘Īsá	EG	حوش عيسى	known	
 7553	Uccle	BE	أوكل	review	
 7555	David	PA	دافيد	review	داود
+7560	Minden	DE	ميندن	known	
 7564	Norderstedt	DE	نوردرشتيت	geonames	نردراشتت
 7565	Fayetteville	US	فايتفيل	geonames	
 7566	Sioux City	US	سيوكس سيتي	geonames	
@@ -1684,7 +1709,7 @@ row	name	country	arabic	from	also
 7683	Bartın	TR	بارتين	geonames	بارتن
 7686	Al Khānkah	EG	الخانكة	known	
 7712	Farmington Hills	US	فارمنغتون هيلز	geonames	فارمنجتون هيلز
-7716	Mount Pleasant	US	مونت بليستانت	geonames	
+7716	Mount Pleasant	US	ماونت بليزانت	known	
 7743	Rockhampton	AU	روكهامبتون	geonames	
 7749	Largo	US	لارغو	geonames	لارجو
 7756	Aveiro	PT	أفيرو	geonames	آويرو
@@ -1733,6 +1758,7 @@ row	name	country	arabic	from	also
 8034	Springdale	US	سبرينغدل	geonames	
 8035	Luleå	SE	لوليو	geonames	لليه
 8043	Nchelenge	ZM	نشيلينغي	review	ريف نشيلنجي
+8052	Hasselt	BE	هاسلت	known	
 8053	Keningau	MY	كينينغاو	geonames	كينينجاو
 8083	Tsubame	JP	تسوبامي	geonames	
 8091	Mungyeong	KR	—	none	
@@ -1839,6 +1865,7 @@ row	name	country	arabic	from	also
 8710	Bouar	CF	بوار	geonames	بؤار
 8722	Peckham	GB	بيكهام	review	
 8727	Madīnat as Sādāt	EG	مدينة السادات	known	
+8731	Fuengirola	ES	فوينخيرولا	known	سهيل
 8735	Silver Spring	US	سيلفر سبرينغ	review	
 8737	Qarasu	CN	—	none	
 8738	Tokmok	KG	توكموك	geonames	
@@ -1848,6 +1875,7 @@ row	name	country	arabic	from	also
 8752	Krishnagiri	IN	—	none	
 8758	Szolnok	HU	سولنوك	review	سلنوك
 8765	Tôlanaro	MG	تولاناروا	geonames	
+8767	Flower Mound	US	فلاور ماوند	known	
 8768	Stargard	PL	ستارغارد	review	
 8773	Guasave	MX	—	none	
 8780	Khopoli	IN	—	none	
@@ -1909,6 +1937,7 @@ row	name	country	arabic	from	also
 9148	Neubrandenburg	DE	نويبراندنبورغ	review	
 9149	Artemisa	CU	أرتيميسا	geonames	آرتميسا
 9151	Stamford Hill	GB	ستامفورد هيل	review	
+9152	Sanlúcar de Barrameda	ES	سانلوكار دي باراميدا	known	شلوقة
 9153	Bir el Djir	DZ	بئر الجير	known	
 9154	Bungoma	KE	—	none	
 9176	Belogorsk	RU	بيلوغورسك	geonames	
@@ -1947,6 +1976,7 @@ row	name	country	arabic	from	also
 9413	Bergen op Zoom	NL	بيرخن أوب زووم	geonames	
 9428	Cheria	DZ	الشريعة	known	
 9437	Oued Lill	TN	وادي الليل	known	
+9445	Liberdade	BR	ليبردادي	known	
 9450	Johnson City	US	جونسون سيتي	geonames	
 9453	Ţurayf	SA	طريف	known	
 9454	Calapan	PH	—	none	
@@ -1998,6 +2028,7 @@ row	name	country	arabic	from	also
 9679	Lodi	US	لودي	geonames	
 9680	La Línea de la Concepción	ES	لا لينيا دي لا كونسيبسيون	review	
 9686	Haskovo	BG	هاسكوفو	geonames	خاسكوو
+9701	Celina	US	سيلينا	known	
 9703	Bandar Seri Begawan	BN	بندر سري بكاوان	geonames	
 9709	Waterlooville	GB	واترلوويل	letters	
 9720	Kaposvár	HU	—	none	
@@ -2105,6 +2136,7 @@ row	name	country	arabic	from	also
 10273	Fort Portal	UG	—	none	
 10275	Troyes	FR	تروا	geonames	تروئي
 10282	Beckenham	GB	بكنهام	letters	
+10284	Seraing	BE	—	none	
 10294	Towada	JP	تووادا	geonames	
 10298	Brentwood	US	برينتوود	geonames	
 10305	West Allis	US	ويست أليس	geonames	
@@ -2130,7 +2162,7 @@ row	name	country	arabic	from	also
 10403	Kuwait City	KW	مدينة الكويت	known	الكويت
 10414	Hurlingham	AR	هورلينغهام	geonames	
 10420	Chelsea	GB	تشيلسي	geonames	
-10436	Meriden	US	ميريديان	geonames	
+10436	Meriden	US	ميريدن	known	
 10451	Yamethin	MM	—	none	
 10459	North Lakhimpur	IN	—	none	
 10462	Brandenburg an der Havel	DE	براندنبورغ	review	
@@ -2167,7 +2199,7 @@ row	name	country	arabic	from	also
 10628	Wallasey	GB	والاسي	letters	
 10629	Kamphaeng Phet	TH	—	none	
 10632	Thiruvarur	IN	تهرووارور	letters	
-10641	Brookline	US	بروكلين	geonames	بروكلاين
+10641	Brookline	US	بروكلاين	known	
 10642	Novi	US	نوفي	geonames	
 10652	Ṣāleḥīeh	IR	صالحية	review	
 10660	Mnihla	TN	المنيهلة	known	
@@ -2312,6 +2344,7 @@ row	name	country	arabic	from	also
 11496	Umred	IN	—	none	
 11501	Maisons-Alfort	FR	ميزون ألفور	geonames	مزون الفور
 11504	Huesca	ES	وشقة	geonames	
+11507	Barbosa	CO	باربوسا	known	
 11519	Domodedovo	RU	دوموديدوفو	geonames	دوموددوفو
 11520	Chenārān	IR	—	none	
 11521	Briarwood	US	—	none	
@@ -2420,6 +2453,7 @@ row	name	country	arabic	from	also
 12098	Bejaâd	MA	أبي الجعد	known	
 12105	Sidlaghatta	IN	—	none	
 12107	El Bagre	CO	—	none	
+12108	Miyako	JP	مياكو	known	
 12126	Sidi Taibi	MA	سيدي الطيبي	known	
 12127	Staines	GB	ستينز	review	استاينز
 12135	The Hammocks	US	ذا هاموكس	review	هاموكس
@@ -2463,7 +2497,9 @@ row	name	country	arabic	from	also
 12305	Mellit	SD	مليط	known	
 12309	Poway	US	باواي	geonames	
 12322	Snezhinsk	RU	سنجينسك	geonames	
+12323	Dunaújváros	HU	دونايوفاروش	known	
 12326	Sfântu Gheorghe	RO	سفانتو جيورجي	geonames	سفانتو جئورجه
+12327	Pijijiapan	MX	بيخيخيابان	known	
 12328	Moyobamba	PE	مويوبامبا	geonames	موجوبامبا
 12348	Al-Hamdaniya	IQ	الحمدانية	known	قضاء الحمدانية
 12349	Shelādiz	IQ	شيلادزي	known	
@@ -2480,6 +2516,7 @@ row	name	country	arabic	from	also
 12406	Ḥawṭah Banī Tamīm	SA	حوطة بني تميم	known	
 12408	Laylá	SA	ليلى	known	
 12410	Al Khurmah	SA	الخرمة	known	
+12411	Turubah	SA	تربة حائل	known	
 12412	Badr Ḩunayn	SA	بدر	known	
 12413	Thuwal	SA	ثول	known	
 12414	Şāmitah	SA	صامطة	known	

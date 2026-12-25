@@ -13,7 +13,7 @@ import { ORNATE } from '../playwright.config'
 
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
+const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -433,42 +433,99 @@ for (const [when, what] of [['night', 'the count under its name over the app’s
     expect(low).toEqual([])
   })
 
-test('a day with the next occasion’s line, 390 by 844: it stands in the hint’s place, and the next prayer’s line by 720, eight points over the app’s bar, in the 32 languages', async ({ page }) => {
+/** Under the belt: the medallion, its hint and the occasion's line, the band, the next prayer's line and the prayers' table, the
+ *  letters by their ink; and the app's bar. */
+const belt = (page: Page) =>
+  page.evaluate(() => {
+    const box = (q: string) => document.querySelector(q)!.getBoundingClientRect()
+    const g = document.createElement('canvas').getContext('2d')!
+    // a text's letters, the top of its first line and the foot of its last
+    const ink = (q: string) => {
+      const el = document.querySelector(q)!
+      const cs = getComputedStyle(el)
+      g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+      const m = g.measureText(el.textContent!.trim())
+      const range = document.createRange()
+      range.selectNodeContents(el)
+      const r = [...range.getClientRects()]
+      if (!r.length) return null
+      const base = (b: DOMRect) => b.top + (b.height * m.fontBoundingBoxAscent) / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent)
+      return [base(r[0]) - m.actualBoundingBoxAscent, base(r.at(-1)!) + m.actualBoundingBoxDescent]
+    }
+    const pill = box('[data-testid=mihrab-occasion]')
+    return { next: Math.max(ink('.mh-next-name')![1], ink('.mh-next-in')![1]), bar: box('.v2-nav').top, hint: ink('[data-testid=mihrab-kaaba-label]'), medal: box('.mh-medal-svg').bottom, pill: [pill.top, pill.bottom], band: [box('.mh-next .mh-band-svg > rect').top, box('.mh-next .mh-band-svg > rect').bottom], table: box('[data-testid=mihrab-table]').bottom, wide: document.documentElement.scrollWidth > innerWidth }
+  })
+
+test('an occasion’s own day, 390 by 844: its line stands in the place of the medallion’s hint, and the next prayer’s line by 720, eight points over the app’s bar, in the 32 languages', async ({ page }) => {
   test.setTimeout(600_000)
   await phone(page, [390, 844, 47], 34)
   const out: string[] = []
-  for (const lang of ALL)
-    for (const when of ['normal', 'dark'] as const) {
-      await open(page, when, `/?lang=${lang}`, { runs: true })
-      await page.waitForSelector('[data-testid=mihrab-occasion]')
-      await page.evaluate(() => document.fonts.ready)
-      await page.waitForTimeout(400)
-      const y = await page.evaluate(() => {
-        const box = (q: string) => document.querySelector(q)!.getBoundingClientRect()
-        const g = document.createElement('canvas').getContext('2d')!
-        // the foot of a text's letters, on its last line
-        const foot = (q: string) => {
-          const el = document.querySelector(q)!
-          const cs = getComputedStyle(el)
-          g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
-          const m = g.measureText(el.textContent!.trim())
-          const range = document.createRange()
-          range.selectNodeContents(el)
-          const r = [...range.getClientRects()].pop()!
-          return r.top + (r.height * m.fontBoundingBoxAscent) / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent) + m.actualBoundingBoxDescent
-        }
-        const hint = document.querySelector('[data-testid=mihrab-kaaba-label]')
-        return { next: Math.max(foot('.mh-next-name'), foot('.mh-next-in')), bar: box('.v2-nav').top, hint: hint?.getClientRects().length ?? 0, medal: box('.mh-medal-svg').bottom, pill: [box('[data-testid=mihrab-occasion]').top, box('[data-testid=mihrab-occasion]').bottom], band: box('.mh-next .mh-band-svg > rect').top }
-      })
-      const at = `${lang} ${when} ${JSON.stringify(y)}`
-      expect(y.hint, at).toBe(0)
-      expect(Math.abs(y.pill[0] - y.medal - 8), at).toBeLessThanOrEqual(1)
-      expect(Math.abs(y.band - y.pill[1] - 8), at).toBeLessThanOrEqual(0.6)
-      if (y.next > y.bar - 7.2) out.push(`${lang} ${when} ${Math.round(y.next - y.bar + 8)}`)
-      if (!(await titleSet(page))) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
-    }
+  for (const lang of ALL) {
+    await open(page, 'white', `/?lang=${lang}`, { runs: true })
+    await page.waitForSelector('[data-testid=mihrab-occasion]')
+    await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(400)
+    const y = await belt(page)
+    const at = `${lang} ${JSON.stringify(y)}`
+    expect(y.hint, at).toBeNull()
+    expect(Math.abs(y.pill[0] - y.medal - 8), at).toBeLessThanOrEqual(1)
+    expect(Math.abs(y.band[0] - y.pill[1] - 8), at).toBeLessThanOrEqual(0.6)
+    if (y.next > y.bar - 7.2) out.push(`${lang} ${Math.round(y.next - y.bar + 8)}`)
+    if (!(await titleSet(page))) out.push(`${lang}: the title off its cartouche’s middle`)
+  }
   expect(out).toEqual([])
 })
+
+// The coordinator, 25 December, item 18: «عبارة «اضغط لتفعيل القبلة» تعود في اليوم الذي لا مناسبة فيه، ما لم تُفعَّل القبلة». The home
+// names the next occasion every day, so on a day that only counts to it the hint stands and the line is under it, or under the
+// prayers' table where the phone has no room for both; the next prayer's line over the app's bar on every phone.
+for (const [w, h, top, bottom, langs, both] of [
+  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'zh']],
+  [440, 956, 62, 34, ['ar', 'en', 'ur', 'de', 'tr', 'ta'], ['ar', 'en', 'ur', 'de', 'tr', 'ta']],
+  [375, 812, 50, 34, ALL, ['ar', 'ur']],
+  [360, 740, 0, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],
+  [375, 667, 20, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],
+] as const)
+  test(`a day that counts to an occasion, ${w} by ${h}: the medallion’s hint stands, the line under it or under the prayers’ table, and the next prayer’s line over the app’s bar`, async ({ page }) => {
+    test.setTimeout(600_000)
+    await phone(page, [w, h, top], bottom)
+    const out: string[] = []
+    const under: string[] = []
+    for (const lang of langs)
+      for (const when of ['normal', 'late', 'dark'] as const) {
+        await open(page, when, `/?lang=${lang}`, { runs: true })
+        await page.waitForSelector('[data-testid=mihrab-occasion]')
+        await page.evaluate(() => document.fonts.ready)
+        await page.waitForTimeout(400)
+        const y = await belt(page)
+        const at = `${lang} ${when} ${JSON.stringify(y)}`
+        expect(y.hint, at).not.toBeNull()
+        // (eight points for Arabic and Latin letters; the marks of a Thai or a Hindi word reach higher)
+        if (y.hint![0] - y.medal < (['th', 'hi', 'bn', 'vi', 'ja'].includes(lang) ? 3.5 : 6.9)) out.push(`${lang} ${when}: the hint by the medallion ${(y.hint![0] - y.medal).toFixed(2)}`)
+        const low = y.pill[0] >= y.table
+        if (!low) {
+          under.push(`${lang} ${when}`)
+          if (y.pill[0] - y.hint![1] < 3.5 || Math.abs(y.band[0] - y.pill[1] - 8) > 0.6) out.push(`${lang} ${when}: the line between the hint and the band ${at}`)
+        } else {
+          if (y.pill[0] - y.table < 8) out.push(`${lang} ${when}: the line by the table`)
+          if (y.band[0] - y.hint![1] < 4.5) out.push(`${lang} ${when}: the hint by the band ${at}`)
+        }
+        // (on a phone under 700 points high the band that names the prayer, whole)
+        const foot = h < 700 ? y.band[1] + 2.5 : y.next + 7.2
+        if (foot > y.bar) out.push(`${lang} ${when} ${(foot - y.bar).toFixed(2)}`)
+        if (y.wide) out.push(`${lang} ${when}: wider than the phone`)
+        if (!(await titleSet(page))) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
+        if (process.env.SHOTS && when === 'normal' && ['ar', 'en', 'de', 'ta'].includes(lang)) await page.screenshot({ path: `${process.env.SHOTS}/count-${w}x${h}-${lang}.png` })
+      }
+    console.log('UNDER THE HINT', w, h, under.join(', '))
+    expect(out).toEqual([])
+    for (const lang of both) expect(under, lang).toContain(`${lang} normal`)
+    // the same place at every hour, on every phone (foot.ts dayLine): never over the band by day and under the table by night
+    for (const lang of langs) {
+      const at = under.filter((x) => x.startsWith(`${lang} `))
+      expect([0, 3], `${lang}: ${at.join(', ')}`).toContain(at.length)
+    }
+  })
 
 test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky under them', async ({ page }) => {
   await phone(page, [390, 844, 47], 34)
@@ -697,5 +754,27 @@ test('an Eid’s page in the premium build: each hadith whole in one card with n
     const air = await room(page, '.ph')
     expect(air.n, `${size} ${lang}`).toBe(2)
     expect(air.least, `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
+  }
+})
+
+test('an Eid’s page in «حبر»: two stars where its name leaves them room, and where it leaves none its head stands no higher for them', async ({ page }) => {
+  await phone(page, PHONES[2])
+  await page.addInitScript(() => localStorage.setItem('muslim.style.v1', '{"style":"ink","appearance":"auto"}'))
+  await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text: 'نص للقياس وحده.', grade: 'صحيح', attribution: 'سطر للقياس', tier: '1', version: 'v1' } }))
+  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  // (Arabic first: the announcement is read then, and known from the start on the pages after it)
+  for (const lang of ['ar', 'de', 'en', 'ur', 'ja']) {
+    await open(page, 'adha', `/today/reminder/eidAdha?lang=${lang}`)
+    await page.waitForSelector('[data-testid=occasion-page]')
+    test.skip(!(await page.locator('[data-testid=occasion-ink]').count()), 'a build without «حبر»')
+    await expect(page.locator('.oi-eid .oa-hang'), `${lang}: its stars`).toHaveCount(lang === 'ja' ? 0 : 2)
+    await page.evaluate(() => document.fonts.ready.then(() => new Promise((f) => requestAnimationFrame(() => requestAnimationFrame(f)))))
+    const at = await page.evaluate(() => {
+      const [head, name] = [document.querySelector('.oi-eid')!, document.querySelector('.oi-eid h2')!]
+      return { over: name.getBoundingClientRect().top - head.getBoundingClientRect().top, hung: head.querySelectorAll('.oa-hang').length }
+    })
+    if (at.hung) expect(at.over, `${lang}: the room its stars hang in`).toBeGreaterThan(40)
+    else expect(at.over, `${lang}: nothing over a name with no star`).toBeLessThanOrEqual(14.5)
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/eid-ink-${lang}.png` })
   }
 })

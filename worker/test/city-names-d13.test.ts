@@ -59,11 +59,41 @@ describe('the files', () => {
   })
   it('the names read again on 25 December 2026 are the list\'s, each of its own row; a table of another list is refused', () => {
     const table = arabicNames() as Map<number, { name: string; country: string; arabic: string | null; from: string; also: string | null }>
-    expect(table.size).toBe(2497)
+    expect(table.size).toBe(2534)
     for (const [i, t] of table) expect([rows[i][0], rows[i][4], rows[i][1] || null, rows[i][6] ?? null], String(i)).toEqual([t.name, t.country, t.arabic, t.also])
     expect(new Set([...table.values()].map((t) => t.from))).toEqual(new Set(['geonames', 'letters', 'known', 'review', 'none']))
     expect([...table.values()].filter((t) => (t.arabic === null) !== (t.from === 'none'))).toEqual([])
     expect(() => layArabic(rows.slice(1).map((r) => [...r]))).toThrow('city-names-ar.tsv: row')
+  })
+  // The third independent review (25 December 2026): Brookline in Massachusetts stood under Brooklyn's name, Meriden under Meridian's,
+  // and two Saudi towns 794 km apart were both «تربة»: another city's hours, picked by its name.
+  it('no Arabic name is that of two cities of one country, but of one city listed twice', () => {
+    const fold = (n: string) => n.normalize('NFD').replace(/[^a-z]/gi, '').toLowerCase()
+    const rad = Math.PI / 180
+    const km = (a: (typeof rows)[number], b: (typeof rows)[number]) => 12742 * Math.asin(Math.sqrt(Math.sin(((b[2] - a[2]) * rad) / 2) ** 2 + Math.cos(a[2] * rad) * Math.cos(b[2] * rad) * Math.sin(((b[3] - a[3]) * rad) / 2) ** 2))
+    const seen = new Map<string, (typeof rows)[number]>()
+    const two: string[] = []
+    for (const r of rows) {
+      if (!r[1]) continue
+      const first = seen.get(`${r[4]} ${r[1]}`)
+      if (!first) seen.set(`${r[4]} ${r[1]}`, r)
+      else if (fold(first[0]) !== fold(r[0]) && km(first, r) > 25) two.push(`${r[1]}: ${first[0]} and ${r[0]} (${r[4]}), ${Math.round(km(first, r))} km`)
+    }
+    expect(two).toEqual([])
+  })
+  it.each([
+    ['Brooklyn', 'US', 'بروكلين'],
+    ['Brookline', 'US', 'بروكلاين'],
+    ['Meridian', 'US', 'ميريديان'],
+    ['Meriden', 'US', 'ميريدن'],
+    ['Turabah', 'SA', 'تربة'],
+    ['Turubah', 'SA', 'تربة حائل'],
+    // other words altogether in the source, or the city's name in another age: found by it still, where it was right
+    ['Cascavel', 'BR', 'كاسكافيل'],
+    ['Palma', 'ES', 'بالما', 'ميورقة'],
+    ['Shkodër', 'AL', 'شكودر', 'سكوتاري'],
+  ])('%s (%s) is «%s»', (name, country, ar, also?: string) => {
+    expect(rows.filter((r) => r[0] === name && r[4] === country).map((r) => [r[1], r[6]])).toContainEqual([ar, also])
   })
   it('each built from this list (its rows and count), its names in the language\'s letters and not the list\'s own', () => {
     for (const l of CITY_NAME_LANGS) {

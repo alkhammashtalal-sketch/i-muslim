@@ -68,6 +68,10 @@ export function rowsWithIds() {
   return file.rows.map((r, i) => ({ i, name: r[0], id: byKey.get(`${r[0]}|${r[4]}|${r[2]}|${r[3]}`) ?? null }))
 }
 
+/** Names put right by hand, by the list's row: al-Quds, whose name in these three was another word of the source's (the
+ *  coordinator, 25 December 2026, item 22). The Urdu and the Kurdish are to be read by a speaker of each. */
+export const BY_HAND = { fa: { 594: 'قدس' }, ur: { 594: 'القدس', 1413: 'مشرقی القدس' }, ku: { 594: 'قودس' } }
+
 /** One pass over the zip: our cities' rows in our languages' codes, as GeoNames gives them (outside git). */
 async function filter() {
   const ids = new Set(rowsWithIds().map((r) => r.id).filter(Boolean))
@@ -122,7 +126,8 @@ export function build() {
     const names = {}
     for (const r of rows) {
       const b = r.id && best.get(`${r.id}|${lang}`)
-      if (b && apos(b.name) !== apos(r.name)) names[r.i] = b.name
+      const name = BY_HAND[lang]?.[r.i] ?? (b && b.name)
+      if (name && apos(name) !== apos(r.name)) names[r.i] = name
     }
     files[lang] = { _about: `GeoNames alternate names (alternateNamesV2, CC BY 4.0, https://www.geonames.org/), the ${lang} name of the cities of cities.json by row index where GeoNames has one that differs from the list's own; scripts/daily/city-names.mjs (decision 13).`, of, count: rows.length, names }
   }

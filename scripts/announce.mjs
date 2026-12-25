@@ -113,6 +113,8 @@ export async function run(list, d) {
   d.print(`  بعد الكتابة: ${date ? dateText(date) + places(zones) : 'لا إعلان'}`)
   if (date && held && held !== date && others.length) d.print('  البلدان المكتوبة كانت لليوم السابق، فتُزال معه.')
   if (early && !undo) d.print(`  ${earlyText(of, ramadanOf)}`)
+  // (whoever writes it from the phone gives the word beforehand, and reads it here)
+  if (early && !undo && o.show) d.print(`  ولكتابته تُكتب مع التاريخ كلمة تأكيده: ${EARLY_WORD}`)
   for (const c of o.zones ? leftOut(zones) : []) d.print(`  تنبيه: ${c.name} لها توقيتات أخرى لم تُكتب: ${c.zones.join('، ')}`)
   d.print('')
   try {

@@ -73,7 +73,7 @@ for (const [k, v] of Object.entries({
 
 // ---- the page's drawing stands aside: a sura that calls the reader's own hook with what Quran.tsx gives it
 type Props = { sura: number; selected?: number; scrollTo?: number; last?: number; onLoaded?: (s: unknown) => void }
-const seen = vi.hoisted(() => ({ place: null as unknown, props: null as unknown, close: null as null | (() => void), wait: 0 }))
+const seen = vi.hoisted(() => ({ place: null as unknown, props: null as unknown, close: null as null | (() => void), wait: 0, print: false }))
 vi.mock('../../web/src/quran/SuraView', async () => {
   const { useEffect, useLayoutEffect, useState } = await import('../../web/node_modules/react')
   const { usePlayer, useReadingPlace } = await import('../../web/src/quran/read/useReader')
@@ -101,7 +101,7 @@ vi.mock('../../web/src/quran/SuraView', async () => {
 vi.mock('../../web/src/quran/AyahSheet', () => ({ AyahSheet: ({ onClose }: { onClose: () => void }) => ((seen.close = onClose), null) }))
 vi.mock('../../web/src/quran/QuranIndex', () => ({ QuranIndex: () => null }))
 vi.mock('../../web/src/quran/mushaf/MushafReader', () => ({ MushafReader: () => null, startPage: () => 1 }))
-vi.mock('../../web/src/quran/mushaf/pages', () => ({ useEditionReady: () => false, knownReady: () => false }))
+vi.mock('../../web/src/quran/mushaf/pages', () => ({ useEditionReady: () => seen.print, knownReady: () => false }))
 vi.mock('../../web/src/quran/mushaf/indopak', () => ({ indopak: () => ({ loaded: () => true }), useIndopakPackage: () => ({ status: 'none' }) }))
 for (const f of ['v2/reading/Reciters', 'v2/reading/Downloads', 'v2/reading/ReaderDisplay', 'v2/reading/Saved', 'v2/reading/Ward', 'quran/mushaf/SearchPage', 'quran/mushaf/HifzViews'])
   vi.doMock(`../../web/src/${f}`, () => ({ Reciters: () => null, DownloadsPage: () => null, ReaderDisplayPage: () => null, Saved: () => null, Ward: () => null, SearchPage: () => null, HifzPlan: () => null }))
@@ -273,6 +273,19 @@ describe('a place asked for: the day’s portion, a quarter of a juz, a bookmark
     openPlace('en', 2, 143)
     expect(asked()).toEqual(['/quran/page/22', [2, 143]])
     await wait(50)
+  })
+  it.each([
+    ['«آية آية»', () => savePrefs({ mode: 'ayah' })],
+    ['«نص المصحف بلا صفحات»', () => setEdition('text')],
+  ])('from a print at the sura’s own address, its page not turned, by %s: the text at the page on the screen, not at a place kept before', async (_, leave) => {
+    rememberPlace(2, 200, false)
+    setEdition('v4')
+    seen.print = true
+    await to('/quran/2') // the print, at the sura's first page
+    await act(async () => (leave(), openPlace('ar', 2, 1)))
+    await wait(50)
+    seen.print = false
+    expect([at.pathname, top(), live(), lastPlace(2)]).toEqual(['/quran/2', 1, 1, 1])
   })
   it('every such button in every look goes this way; a note, whose words are in the panel, and «استمع إليها مرتين», whose «كرّر» is there, by the ayah’s link', () => {
     const src = (f: string) => fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src', f), 'utf8')

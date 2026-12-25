@@ -91,8 +91,10 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     if (prev?.sura !== sura) savePrefs({ last: { sura, aya: lastPlace(sura) } })
   }, [sura, aya, meta])
 
-  // Read once as the sura opens: the reading then writes it as it goes (read/useReader.ts).
-  const place = useMemo(() => (sura ? lastPlace(sura) : 1), [sura])
+  // Read once as the sura opens: the reading then writes it as it goes (read/useReader.ts). And once more as a print at the sura's
+  // own address gives way to the text («آية آية», «نص المصحف بلا صفحات»): the page it showed has just been kept (read/open-place.ts).
+  const inPrint = !!sura && pageMode && (!!ed || ip) && ready === true
+  const place = useMemo(() => (sura && !inPrint ? lastPlace(sura) : 1), [sura, inPrint])
   const clearWordStart = useCallback(() => setWordStart(null), [])
   const select = (a: number | null) => {
     if (!sura) return

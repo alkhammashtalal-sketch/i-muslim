@@ -77,7 +77,7 @@ export const KNOWN: { kind: string; has: string; why: string }[] = (() => {
 export const known = (finding: string) => KNOWN.some((k) => finding.includes(k.kind) && finding.includes(k.has))
 
 // Declared as the page's own functions (geometry and mark call touchables), each also as window.__va_<name>.
-const HELPERS = [touchables, geometry, digits, snapshot, mark].map((f) => `${f.toString()}\nwindow.__va_${f.name} = ${f.name};`).join('\n')
+export const HELPERS = [touchables, geometry, digits, snapshot, mark].map((f) => `${f.toString()}\nwindow.__va_${f.name} = ${f.name};`).join('\n')
 
 /** The answers that are not failures of a screen: «not here», in the status the Worker itself gives for it, which the app
  *  shows nothing for. Any other status of these routes is a failure, and so is any other route.

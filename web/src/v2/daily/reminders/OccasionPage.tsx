@@ -71,7 +71,8 @@ export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: str
     }
   }, [bare, id, content, key])
   if (h === 'loading') return <Loading />
-  if (h === 'error') return <Failed onRetry={() => setAgain((n) => n + 1)} />
+  // (in the hadith's own place on the page's card, set apart from the next as the hadiths are)
+  if (h === 'error') return <Failed className="occ-hadith" onRetry={() => setAgain((n) => n + 1)} />
   const none = untranslated(lang, content, h)
   return (
     <div className="occ-hadith" data-testid={`occasion-hadith-${id}`}>

@@ -68,3 +68,15 @@ describe('the names under the circles: no word broken inside itself (names-fit.t
     expect(read('v2/home/yourday/yourday.css')).toContain('.sc-grid.is-first-row:not(.is-wide) > :nth-child(n + 4)')
   })
 })
+
+// CLAUDE.md §8: «لا كرت داخل كرت». An occasion's hadith that did not arrive showed its card inside the page's own (the iPhone's pictures
+// of 25 December, a build with none of the texts).
+describe('a hadith that did not arrive on an occasion’s page', () => {
+  it('is said on the page’s card, in the hadith’s own place, with no frame of its own; elsewhere in a card as before', () => {
+    expect(read('v2/daily/ToolParts.tsx')).toMatch(/export function Failed\(\{ onRetry, className = 'tool-card pad' \}[^]*?<div className=\{className\} role="alert">/)
+    const page = read('v2/daily/reminders/OccasionPage.tsx')
+    expect(page).toContain('<Failed className="occ-hadith" ')
+    expect(page.match(/<Failed /g)).toHaveLength(1)
+    expect(page).toMatch(/<section className="tool-card pad" data-testid="occasion-page"[^]*?<OneHadith /)
+  })
+})
