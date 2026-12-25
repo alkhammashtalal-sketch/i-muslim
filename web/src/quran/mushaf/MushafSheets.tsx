@@ -69,8 +69,9 @@ const ERR: Record<PkgError, 'errIntegrity' | 'errNetwork' | 'errOffline' | 'errQ
 /** What a package row does: the three prints' (packages.ts), or the Indo-Pak mushaf's (indopak.ts). */
 type RowOps = { id: string; name: string; start: () => void; cancel: () => void; remove: () => Promise<void> }
 
-/** The package's state and its buttons: download (its size), progress and stop, resume, retry, delete. */
-function PackageRow({ e, v, ops }: { e?: Edition; v: PkgView; ops?: RowOps }) {
+/** The package's state and its buttons: download (its size), progress and stop, resume, retry, delete. `off`: its pages
+ *  cannot be had now (PrintCard), so what came can be deleted and the rest is not offered. */
+function PackageRow({ e, v, ops, off = false }: { e?: Edition; v: PkgView; ops?: RowOps; off?: boolean }) {
   const { lang } = useI18n()
   const p = PKG[lang]
   const s = MUSHAF[lang]
@@ -133,9 +134,11 @@ function PackageRow({ e, v, ops }: { e?: Edition; v: PkgView; ops?: RowOps }) {
         </button>
       ) : (
         <span className="ms-acts">
-          <button type="button" className="btn" onClick={start} disabled={!!busy} data-testid={`resume-${o.id}`}>
-            {v.status === 'partial' && !v.error ? p.resume : p.retry}
-          </button>
+          {!off && (
+            <button type="button" className="btn" onClick={start} disabled={!!busy} data-testid={`resume-${o.id}`}>
+              {v.status === 'partial' && !v.error ? p.resume : p.retry}
+            </button>
+          )}
           {v.files > 0 && del}
         </span>
       )}
@@ -149,12 +152,13 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
   const p = PKG[lang]
   const v = usePackage(e.key)
   const ready = useEditionReady(e)
-  const [preview, setPreview] = useState(false)
+  const [asked, setAsked] = useState(false)
   const downloaded = v.status === 'ready'
   // Our server says the prints' pages are off (its switch QF_PAGES, docs/REMOTE-SWITCHES.md): the package's fonts would
   // come, 48 to 98 MB of them, and no page could be drawn with them. Nothing is offered then, and the line a downloaded
   // print already shows says why. No answer yet, or no connection: as always.
   const pagesOn = useQfExtras().pages || !knownQfExtras()
+  const preview = asked && pagesOn
   const line = countsApart(`${s.riwayaHafs}${v.totalBytes ? ` · ${fmt(p.size, { size: mb(v.totalBytes, lang) })}` : ''}`, lang)
   return (
     <div className="ms-print" aria-current={chosen} data-testid={`print-${e.key}`}>
@@ -189,7 +193,7 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
       {(downloaded || pagesOn) && (
         <div className="ms-acts">
           {!downloaded && (
-            <button type="button" className="btn btn-quiet" aria-expanded={preview} onClick={() => setPreview((x) => !x)} data-testid={`preview-btn-${e.key}`}>
+            <button type="button" className="btn btn-quiet" aria-expanded={preview} onClick={() => setAsked((x) => !x)} data-testid={`preview-btn-${e.key}`}>
               {preview ? p.previewHide : p.preview}
             </button>
           )}
@@ -205,8 +209,8 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
           )}
         </div>
       )}
-      {/* (a download begun before keeps its row: what came can be deleted there) */}
-      {(pagesOn || v.status !== 'none') && <PackageRow e={e} v={v} />}
+      {/* (a download begun before keeps its row: what came can be deleted there, and the rest is not offered) */}
+      {(pagesOn || v.status !== 'none') && <PackageRow e={e} v={v} off={!pagesOn} />}
     </div>
   )
 }
