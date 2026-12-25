@@ -80,10 +80,10 @@ export function InkFramed({ of, full = false, className, children }: { of: strin
     if (!el) return
     const look = () => {
       const now = [...el.querySelectorAll(of)].map((b) => {
+        // (also where the page writes the text's class again, as a hadith covered and shown: given back, and only when gone)
+        for (const c of full ? ['ik-framed', 'is-full'] : ['ik-framed']) if (!b.classList.contains(c)) b.classList.add(c)
         const had = [...b.children].find((c) => c.classList.contains('ik-framed-art'))
         if (had) return had
-        b.classList.add('ik-framed')
-        if (full) b.classList.add('is-full')
         const place = document.createElement('span')
         place.className = 'ik-framed-art'
         b.prepend(place)
@@ -93,7 +93,7 @@ export function InkFramed({ of, full = false, className, children }: { of: strin
     }
     look()
     const mo = new MutationObserver(look)
-    mo.observe(el, { childList: true, subtree: true })
+    mo.observe(el, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] })
     return () => mo.disconnect()
   }, [of, full])
   return (

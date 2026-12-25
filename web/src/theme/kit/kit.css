@@ -696,9 +696,12 @@
 }
 
 /* ---------- A page inside the shell's own scroller (shell.ts): it gives its whole room, and the app's bar goes ---------- */
+/* nothing cut and nothing to scroll in it: a box that hides what passes it could still be scrolled, by a press on a key or by a
+ * part brought into sight, and took the head up under the clock (34 points, the home indicator's), and it cut the words above it */
 .shell .ik-host.scroll {
   gap: 0;
-  overflow: hidden;
+  min-height: 0;
+  overflow: visible;
   padding: 0;
 }
 .shell .ik-out {

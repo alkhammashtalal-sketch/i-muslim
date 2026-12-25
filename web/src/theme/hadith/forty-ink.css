@@ -110,12 +110,17 @@
 .fti .wd-forty-meaning > .src {
   color: var(--muted);
 }
-.fti .wd-forty-meaning > .src a {
+.fti .wd-forty-body .wd-forty-meaning > .src a {
+  padding: 0;
+  font-weight: 400;
   color: inherit;
   text-decoration: underline;
   text-decoration-color: var(--edge);
   text-decoration-thickness: 1px;
   text-underline-offset: 5px;
+}
+.fti .wd-forty-body .wd-forty-meaning > .src a::after {
+  content: none;
 }
 .fti .wd-btn-row {
   justify-content: center;

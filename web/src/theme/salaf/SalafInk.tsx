@@ -57,7 +57,6 @@ function More({ card }: { card: SalafCard }) {
           {PROOF}
         </a>
       )}
-      {proof && explain && <span aria-hidden="true">·</span>}
       {explain && (
         <a href={explain} onClick={(e) => (e.preventDefault(), navigate(explain))} data-testid="salaf-explain">
           {EXPLAIN}
@@ -140,7 +139,6 @@ export default function SalafInk() {
             <p className="sli-by">{salafAttribution(card)}</p>
             <p className="sli-src">
               <BookLink id={bookIdOfShamela(card.url)}>{digitsIn(salafSource(card), 'ar')}</BookLink>
-              <span aria-hidden="true">·</span>
               <a href={card.url} target="_blank" rel="noopener noreferrer">
                 {SHAMELA}
               </a>

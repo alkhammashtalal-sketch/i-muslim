@@ -41,12 +41,13 @@
   line-height: 1.6;
   color: var(--gold-dark);
 }
+/* its links apart by their room alone: a dot between two could begin a line */
 .sli-src {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 0 8px;
+  gap: 0 18px;
   margin: 0;
   font-size: 0.8125rem;
   line-height: 1.6;

@@ -37,12 +37,26 @@
 .wqi .dt-grade > svg {
   display: none;
 }
+/* its source: a line, its arrow after its last word, on whichever line that stands */
 .wqi .wd-hadith > .dt-source {
-  justify-content: center;
+  display: block;
+  box-sizing: border-box;
+  padding: 12px 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
+  line-height: 1.55;
 }
 .wqi .wd-hadith .dt-source-ic {
   display: none;
 }
 .wqi .wd-hadith .dt-source-text {
-  flex: 0 1 auto;
+  line-height: inherit;
+}
+.wqi .wd-hadith > .dt-source > svg {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-inline-start: 6px;
+  vertical-align: -2px;
 }

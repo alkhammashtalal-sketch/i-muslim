@@ -112,7 +112,10 @@
   text-wrap: balance;
   line-height: 1.7;
 }
+/* (its translation and the mark of a machine's under it, where the line has no room for them) */
 .hdi .grade-badge {
+  flex-wrap: wrap;
+  justify-content: center;
   min-height: 0;
   padding: 0;
   border: 0;
@@ -130,7 +133,10 @@
 .hdi .grade-badge.is-weak > .grade-icon {
   display: grid;
 }
+/* a reference's name beside it, or over it where the text is large or the phone narrow */
 .hdi .hd-row {
+  flex-wrap: wrap;
+  gap: 0 12px;
   padding: 11px 0;
   border-top: 1px solid var(--hair);
 }
@@ -142,14 +148,17 @@
   line-height: 1.85;
 }
 .hdi .hd-row-v {
+  flex: 1 1 11rem;
   line-height: 1.7;
 }
-/* the source, then «شارك كبطاقة», as the board */
+/* the source, then «شارك كبطاقة», as the board; its arrow after its last word, on whichever line that stands */
 .hdi .hd-source {
-  justify-content: center;
+  display: block;
   margin: 0;
   border: 0;
   text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
 }
 .hdi .hd-row ~ .hd-source {
   border-top: 1px solid var(--hair);
@@ -157,14 +166,14 @@
 .hdi .hd-source-icon {
   display: none;
 }
-.hdi .hd-source-text {
-  flex: 0 1 auto;
-}
 .hdi .hd-source-name {
   font-weight: 400;
   color: var(--muted);
 }
 .hdi .hd-source-chev {
+  display: inline-block;
+  margin-inline-start: 6px;
+  vertical-align: -2px;
   color: var(--muted);
 }
 /* it opens: its arrow the way the reading goes */
@@ -230,7 +239,8 @@
 .hdi .hd-hints {
   gap: 8px;
 }
-.hdi .hd-num {
+/* (the premium's own rules of a number and of the right answer carry the root's mark: so do these a class more) */
+.hdi .hd-part .hd-num {
   width: auto;
   min-width: 14px;
   height: auto;
@@ -308,10 +318,10 @@
   gap: 0;
   border-top: 1px solid var(--hair);
 }
-.hdi .hd-opt,
-.hdi .hd-opt.is-selected,
-.hdi .hd-opt.is-right,
-.hdi .hd-opt.is-wrong {
+.hdi .hd-quiz .hd-opt,
+.hdi .hd-quiz .hd-opt.is-selected,
+.hdi .hd-quiz .hd-opt.is-right,
+.hdi .hd-quiz .hd-opt.is-wrong {
   border: 0;
   border-bottom: 1px solid var(--hair);
   border-radius: 0;
