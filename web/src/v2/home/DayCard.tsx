@@ -94,6 +94,12 @@ function IconBook() {
   )
 }
 
+/** The date, the same one through a day and taken again when the day turns (the minute's clock, daily/prayer-state.ts). */
+function useToday(): Date {
+  const clock = useNow()
+  return useMemo(() => clock, [clock.toDateString()]) // eslint-disable-line react-hooks/exhaustive-deps
+}
+
 /** The date card and the lines under it (the locked first screen, CLAUDE.md §8). «آية اليوم» and «حديث اليوم» are
  *  AyahOfDay and HadithOfDay below, cards of «يومك» (add-on 0072-add161 §2). Of the day's three cards (reply 0071 §3)
  *  each is an article, not a link. The ayah and its reference open the ayah page, the hadith and its badge open the hadith page; «التفسير» and «استمع»
@@ -104,8 +110,7 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   const s = HOME[lang]
   // One date for the day it is: taken again when the day turns, for a home left open or kept in the phone's memory over a midnight, whose
   // «غدًا» would be said of the day that has come (the review of 25 December, finding 3).
-  const clock = useNow()
-  const now = useMemo(() => clock, [clock.toDateString()]) // eslint-disable-line react-hooks/exhaustive-deps
+  const now = useToday()
   // The Umm al-Qura date on the disc (reply 0031-add10 §5) and the occasion under the card, with the same offset.
   const offset = useHijriOffset()
   // the two Eids by the one rule (occasions/eid-rule.ts): «اليوم» and «غدًا» of an Eid by the server's word alone
@@ -229,7 +234,7 @@ export function AyahOfDay() {
   const s = HOME[lang]
   const view = useCardView()
   const ayahTitle = useId()
-  const [now] = useState(() => new Date())
+  const now = useToday()
   const day = useMemo(() => dailyAyah(now.getTime()), [now])
   const [ayah, setAyah] = useState<PassageResponse | null>(null)
   const [failed, setFailed] = useState(false)

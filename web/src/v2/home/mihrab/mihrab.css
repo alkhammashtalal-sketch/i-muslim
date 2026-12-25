@@ -91,9 +91,13 @@
 :root[data-home-look='mihrab'] .day-date,
 :root[data-home-look='mihrab'] .dd-under,
 :root[data-home-look='mihrab'] .dc-occasion,
-/* with its count, which this home says in its hero, the line under it as well (MihrabHome.tsx) */
-:root[data-home-look='mihrab'] .dc-occ-note {
+/* and in the days this home writes the count's line in its hero, not twice (home/occasions.ts byCalendar) */
+:root[data-home-look='mihrab'] .dc-occ-note[data-near] {
   display: none;
+}
+/* the rest of the days it stands by itself, its count being in the hero: clear of the belt over it, which hid the top of its letters */
+:root[data-home-look='mihrab'] .dc-occ-note {
+  margin-top: 24px;
 }
 
 /* ---- the hero */

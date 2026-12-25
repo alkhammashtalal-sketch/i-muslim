@@ -71,7 +71,7 @@ describe('a countdown to Ramadan, an Eid or Arafah: the sighting decides (0072-a
     for (const lang of Object.keys(TODAY) as (keyof typeof TODAY)[]) expect(TODAY[lang].courtLine.length, lang).toBeGreaterThan(20)
     const card = fs.readFileSync(path.join(WEB, 'src/v2/home/DayCard.tsx'), 'utf8')
     // (`unsaid`: the calendar's own 1 Shawwal or 10 Dhul-Hijjah with no announcement, the same line: item 4 of the same day)
-    expect(card).toMatch(/\(unsaid \|\| \(occ && SIGHTED\.has\(occ\.occasion\.key\)\)\) && \(\s*<p className="dc-occ-note" data-testid="occasion-sighting">\s*\{courtLine\(lang\)\}/)
+    expect(card).toMatch(/\(unsaid \|\| \(occ && SIGHTED\.has\(occ\.occasion\.key\)\)\) && \(\s*<p className="dc-occ-note" data-near=[^\n]*data-testid="occasion-sighting">\s*\{courtLine\(lang\)\}/)
     const rm = fs.readFileSync(path.join(WEB, 'src/v2/daily/ramadan/RamadanCard.tsx'), 'utf8')
     expect(rm).toContain("{state.phase === 'shaban' && <small className=\"rm-card-note\">{courtLine(lang)}</small>}")
     // in the Kingdom the Supreme Court's announcement; elsewhere the reader's own country's (24 December 2026, item 5)
