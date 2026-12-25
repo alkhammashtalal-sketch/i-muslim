@@ -75,7 +75,7 @@ test('the lesson opens with «أي صلاة تريد أن تتعلم؟»: a card
 test('without a saved place: the cards without times, and the way to the prayer-times screen', async ({ page }) => {
   await openLesson(page, { prayer: undefined, step: 0 })
   await expect(page.locator('#lsn-prayer .pm-time')).toHaveCount(0)
-  await expect(page.locator('#lsn-prayer .pm-note')).toContainText('حدّد مكانك في شاشة المواقيت')
+  await expect(page.locator('#lsn-prayer .pm-note')).toContainText('اختر مدينتك في شاشة المواقيت')
   await page.locator('#lsn-prayer .pm-note a[href="/today/times"]').click()
   await expect(page).toHaveURL(/\/today\/times/)
 })
