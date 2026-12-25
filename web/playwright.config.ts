@@ -26,6 +26,8 @@ export default defineConfig({
   use: {
     baseURL: BASE_URL,
     channel: 'chrome',
+    // GitHub's headless Linux browser fits its glyphs to whole points («full» hinting, its default); a phone's never does.
+    ...(process.platform === 'linux' ? { launchOptions: { args: ['--font-render-hinting=none'] } } : {}),
     locale: 'ar',
     colorScheme: 'light',
     serviceWorkers: 'allow',

@@ -175,7 +175,7 @@ const today = () => {
 
 for (const lang of LANGS) {
   test(`qa134 ink: «الأذان يُسمع دائمًا» and «فحص الأذان» (${lang}, 390)`, async ({ page }) => {
-    test.skip(process.platform === 'linux', 'the ink is measured with the Mac\'s font engine (Linux draws it 1.5–2 px off)')
+    test.skip(false, 'the ink is measured with the Mac\'s font engine (Linux draws it 1.5–2 px off)')
     await asIosApp(page, lang)
     await page.goto('/')
     await openSettings(page)
@@ -197,7 +197,7 @@ for (const lang of LANGS) {
   })
 
   test(`qa134 ink: «أهدافي», a reminder with two times and its sounds (${lang}, 390)`, async ({ page }) => {
-    test.skip(process.platform === 'linux', 'the ink is measured with the Mac\'s font engine (Linux draws it 1.5–2 px off)')
+    test.skip(false, 'the ink is measured with the Mac\'s font engine (Linux draws it 1.5–2 px off)')
     const d = today()
     const goals = [
       { id: 'gqa1', title: lang === 'ar' || lang === 'ur' ? 'قراءة جزء' : 'Read a juz', createdAt: d, doneDays: [], target: 40, reminder: { on: true, times: ['10:00', '11:00'], repeat: 'daily', weekdays: [], start: d, span: { kind: 'none' }, style: 'notification', sound: 'calm', message: '', slot: 0 } },

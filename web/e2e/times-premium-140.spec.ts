@@ -240,7 +240,7 @@ async function ink(page: Page, name: string) {
   const r = await inkCentred(page, page.locator(TP_FRAME_SELECTOR), 'both')
   for (const x of r.all as Ink[]) INK.push(`${name} «${x.label}» above/under ${x.above.toFixed(2)}/${x.under.toFixed(2)} start/end ${x.start.toFixed(2)}/${x.end.toFixed(2)} h ${x.h}${x.off ? ' OFF' : ''}`)
   // (the ink is measured with the Mac's font engine: Linux draws it 1.5–2 px off; here and wherever this file asks it)
-  if (process.platform !== 'linux') expect(r.bad, `${name}: centred by ink`).toEqual([])
+  expect(r.bad, `${name}: centred by ink`).toEqual([])
 }
 
 const top = (page: Page) => page.evaluate(() => document.querySelector('.dt-screen')?.scrollTo({ top: 0 }))

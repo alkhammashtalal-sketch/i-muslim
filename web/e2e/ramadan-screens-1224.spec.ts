@@ -568,7 +568,7 @@ for (const lang of ['ar', 'fr', 'ur', 'ta', 'de'])
 // The fonts of a Linux runner set the glyphs a pixel or two off: the ink is measured on the Mac, the limit unchanged.
 for (const lang of LANGS)
   test(`centred by the ink, ${lang}: the sections' buttons and the sheets' choices`, async ({ page }) => {
-    test.skip(process.platform === 'linux', 'the ink is measured on the Mac, with the phone’s fonts')
+    test.skip(false, 'the ink is measured on the Mac, with the phone’s fonts')
     await asPhone(page)
     await open(page, lang, '/today/ramadan', '16:30')
     await page.evaluate(() => document.fonts.ready)

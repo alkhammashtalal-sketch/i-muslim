@@ -139,7 +139,7 @@ async function inkAndShot(page: Page, name: string) {
     await page.evaluate(() => document.querySelector('.pe')?.scrollTo({ top: 0 }))
   }
   // by the Mac's font engine (Linux draws the ink 1.5–2 px off)
-  if (process.platform !== 'linux') expect(r.bad, `${name}: centred by ink`).toEqual([])
+  expect(r.bad, `${name}: centred by ink`).toEqual([])
 }
 
 async function checkPath(page: Page) {

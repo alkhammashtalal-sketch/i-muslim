@@ -83,7 +83,7 @@ async function inkAndShot(page: Page, name: string) {
     await page.screenshot({ path: path.join(SHOTS, `${name}-playwright.png`) })
   }
   // by the Mac's font engine (Linux draws the ink 1.5–2 px off)
-  if (process.platform !== 'linux') expect(r.bad, `${name}: centred by ink`).toEqual([])
+  expect(r.bad, `${name}: centred by ink`).toEqual([])
 }
 
 for (const d of DEVICES)
