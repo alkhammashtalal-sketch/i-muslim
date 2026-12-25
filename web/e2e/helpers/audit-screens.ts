@@ -63,7 +63,9 @@ export const SCREENS: Screen[] = [
   // the figure held still (the lesson's own `still`, its movement drawn once): on a machine with no graphics card each
   // frame of the movement is seconds of the page's time, and no press is answered in its 6 s (51573848995: none of nine;
   // 51572378105, the same lesson on a quicker machine: all of them). No check here is of the movement.
-  { name: 'lesson-wudu', url: '/today/lesson/wudu?still=1' },
+  // Its page is made again once the figure stands (lesson.js render): what is looked at and pressed is the page a reader
+  // stays with, never one about to be replaced (51758293163: three of its controls were gone between the mark and the press).
+  { name: 'lesson-wudu', url: '/today/lesson/wudu?still=1', open: (p) => p.locator('#lsn-wudu[data-ready="1"]').waitFor({ state: 'attached', timeout: 30000 }) },
 ]
 
 /** Findings that are not bugs to fix here: each with the reason (README of add-on 0072-add151). A finding matches when
