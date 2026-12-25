@@ -1,0 +1,2498 @@
+row	name	country	arabic	from	also
+4	Guangzhou	CN	غوانزو	geonames	
+7	Istanbul	TR	إسطنبول	known	استانبول
+8	Lagos	NG	لاغوس	geonames	لاجوس
+9	Ho Chi Minh City	VN	مدينة هو تشي مينه	geonames	
+11	Wuhan	CN	ووهان	geonames	وهان
+13	Xi’an	CN	شيآن	geonames	
+14	Mumbai	IN	مومباي	geonames	بمبئي
+15	São Paulo	BR	ساو باولو	geonames	
+17	Hangzhou	CN	هانغتشو	geonames	
+18	Karachi	PK	كراتشي	geonames	كاراتشي
+20	Moscow	RU	موسكو	geonames	ماسكو
+21	Dhaka	BD	دكا	geonames	داكا
+22	Seoul	KR	سيول	geonames	سئول
+23	Harbin	CN	هاربن	geonames	
+24	Tokyo	JP	طوكيو	geonames	توكيو
+28	Johannesburg	ZA	جوهانسبرغ	geonames	جوهانسبرج
+29	Weifang	CN	—	none	
+30	Nanjing	CN	نانجينغ	geonames	
+33	London	GB	لندن	geonames	لأندأن
+37	Jinan	CN	جينان	geonames	جنان
+38	Hanoi	VN	هانوي	geonames	خانوي
+40	Lima	PE	ليما	geonames	
+41	Bogotá	CO	بوغوتا	geonames	بوجوتا
+43	Hong Kong	HK	هونغ كونغ	geonames	
+47	Tehran	IR	طهران	geonames	تهران
+48	Yantai	CN	—	none	
+49	Hyderabad	IN	حيدر آباد	letters	
+50	Rio de Janeiro	BR	ريو دي جانيرو	geonames	
+55	Abidjan	CI	أبيدجان	geonames	آبدجان
+56	Nanning	CN	نانينغ	geonames	
+58	Shijiazhuang	CN	شيجياتشوانغ	geonames	
+61	Sydney	AU	سيدني	geonames	
+66	Taiyuan	CN	تاي يوان	geonames	تائي يوآن
+67	Alexandria	EG	الإسكندرية	known	
+70	Santiago	CL	سانتياغو	geonames	
+73	Zibo	CN	زيبو	geonames	زايبو
+78	Surat	IN	سورات	known	
+82	Yangon	MM	يانغون	geonames	
+85	Nairobi	KE	نيروبي	geonames	نايروبي
+88	Lanzhou	CN	لانتشو	geonames	لان جو
+91	Fuzhou	CN	فوتشو	review	فو جو
+95	Chattogram	BD	شيتاغونغ	geonames	شيتاجونج
+96	Addis Ababa	ET	أديس أبابا	geonames	
+97	Zaozhuang	CN	—	none	
+100	Los Angeles	US	لوس أنجلوس	geonames	لاس اينجلس
+102	Dubai	AE	دبي	known	دبئي
+104	Ningbo	CN	نينغبو	geonames	
+106	Casablanca	MA	الدار البيضاء	known	أنفا
+109	Ankara	TR	أنقرة	geonames	
+110	Shiyan	CN	—	none	
+113	Tangshan	CN	—	none	
+116	Durban	ZA	ديربان	geonames	دوربان
+118	Changzhou	CN	—	none	
+120	Madrid	ES	مدريد	geonames	مادريد
+123	Datong	CN	—	none	
+124	Bursa	TR	بورصة	geonames	برصه
+126	Quezon City	PH	كيزون سيتي	known	
+133	Kyiv	UA	كييف	geonames	
+135	Huizhou	CN	—	none	
+136	Buenos Aires	AR	بوينس آيرس	geonames	بوئنوس آيرس
+139	Kanpur	IN	كانبور	known	
+140	Toronto	CA	تورونتو	geonames	تورنتو
+141	Quito	EC	كيتو	geonames	
+142	Brisbane	AU	بريزبن	geonames	برسبان
+143	Luanda	AO	لواندا	geonames	
+146	Linyi	CN	—	none	
+147	Baoding	CN	—	none	
+151	Belo Horizonte	BR	بيلو هوريزونتي	geonames	بلو هوريزونته
+155	Abuja	NG	أبوجا	geonames	
+156	Gazipur	BD	غازيبور	geonames	
+157	Chicago	US	شيكاغو	geonames	شيكاجو
+161	Haiphong	VN	هايفونغ	geonames	هايفونج
+162	Yunfu	CN	—	none	
+163	Navi Mumbai	IN	نافي مومباي	known	
+167	Gujranwala	PK	غوجرانوالا	known	
+168	Medan	ID	ميدان	geonames	مدان
+170	Xining	CN	شينينغ	geonames	
+171	Ouagadougou	BF	واغادوغو	geonames	
+173	Fortaleza	BR	فورتاليزا	geonames	فورتالزا
+176	Daegu	KR	دايغو	review	دائجو
+177	Algiers	DZ	الجزائر	known	ئالجير
+181	Rome	IT	روما	geonames	
+182	Queens	US	كوينز	known	
+184	Mashhad	IR	مشهد	geonames	
+185	Shaoxing	CN	شاوشينغ	review	
+186	Nantong	CN	—	none	
+189	Gaziantep	TR	غازي عنتاب	known	عنتاب
+190	Lubumbashi	CD	لوبومباشي	geonames	لوبمباشي
+193	Brasília	BR	برازيليا	geonames	بئرازيليا
+194	Zhuhai	CN	تشوهاي	review	جوهاي
+195	Santo Domingo	DO	سانتو دومينغو	known	
+196	Lomé	TG	لومي	geonames	
+197	Multan	PK	ملتان	letters	
+199	Depok	ID	ديبوك	known	
+206	Córdoba	AR	كوردوبا	geonames	
+209	Kunshan	CN	كونشان	letters	
+211	Zunyi	CN	—	none	
+212	La Paz	BO	لاباز	geonames	
+214	Medellín	CO	ميديلين	geonames	مدلين
+215	Puning	CN	—	none	
+218	Tashkent	UZ	طشقند	geonames	تاشقند
+219	Ganzhou	CN	—	none	
+220	Almaty	KZ	ألماتي	geonames	آلماآتي
+221	Khartoum	SD	الخرطوم	known	ااالخرطوم
+225	Accra	GH	أكرا	geonames	
+228	Conakry	GN	كوناكري	known	
+229	Tangerang	ID	تانغيرانغ	known	
+233	Jieyang	CN	—	none	
+234	Jilin	CN	—	none	
+236	Bucharest	RO	بوخارست	geonames	بخارست
+238	Kakamega	KE	—	none	
+240	Nanchong	CN	—	none	
+245	Thāne	IN	ثانه	review	تانه
+247	Diyarbakır	TR	ديار بكر	geonames	
+250	Adana	TR	أضنة	geonames	آدانا
+251	Nanyang	CN	—	none	
+254	Sharjah	AE	الشارقة	known	إمارة الشارقة
+256	Jiangmen	CN	—	none	
+257	Benin City	NG	مدينة بنين	review	
+259	Fuyang	CN	—	none	
+260	Montréal	CA	مونتريال	geonames	مونترآل
+264	Chaozhou	CN	—	none	
+265	Minsk	BY	مينسك	geonames	منسك
+267	Qingyuan	CN	—	none	
+270	Pimpri-Chinchwad	IN	—	none	
+273	Soweto	ZA	سويتو	geonames	سووتو
+274	Semarang	ID	سيمارانغ	review	
+277	Barcelona	ES	برشلونة	geonames	بارسلون
+281	Kampala	UG	كمبالا	geonames	كامبالا
+286	Suzhou	CN	—	none	
+291	Yancheng	CN	—	none	
+295	Taizhou	CN	—	none	
+296	Daqing	CN	—	none	
+298	Manila	PH	مانيلا	geonames	
+301	Dazhou	CN	—	none	
+303	Makkah	SA	مكة المكرمة	known	
+304	Philadelphia	US	فيلادلفيا	geonames	
+306	Guilin	CN	—	none	
+307	Damascus	SY	دمشق	known	د مشق
+309	Zhaoqing	CN	—	none	
+311	Mianyang	CN	—	none	
+312	Auckland	NZ	أوكلاند	geonames	آوكلند
+316	Harare	ZW	هراري	geonames	هاراري
+317	Monrovia	LR	مونروفيا	geonames	مانروويا
+318	Putian	CN	—	none	
+320	Goiânia	BR	غويانيا	geonames	جويانيا
+321	San Antonio	US	سان أنطونيو	geonames	سان آنتونيو
+323	Jinzhou	CN	—	none	
+324	Stockholm	SE	ستوكهولم	geonames	استكهلم
+327	Munich	DE	ميونخ	geonames	مونخ
+329	Belém	BR	بيليم	geonames	بلم
+333	Nashik	IN	ناسك	letters	
+334	Taizhou	CN	—	none	
+335	Asunción	PY	أسونسيون	geonames	
+337	Zapopan	MX	زابوبان	review	
+338	Makassar	ID	ماكاسار	letters	
+339	Adelaide	AU	أديليد	geonames	آدلايد
+341	Madurai	IN	مادوراي	geonames	مادورائ
+342	Jinhua	CN	جينهوا	geonames	جنهوا
+345	Changde	CN	—	none	
+346	Kuala Lumpur	MY	كوالالمبور	geonames	كوالا لامبور
+347	Kayseri	TR	قيصرية	geonames	
+349	Karaj	IR	كرج	known	
+351	Daejeon	KR	دايجون	review	دائجئون
+352	Baoji	CN	—	none	
+355	Tirunelveli	IN	تيرونلفلي	geonames	ترونلويلي
+358	Agra	IN	أغرا	known	
+363	Jinjiang	CN	—	none	
+364	Faridabad	IN	فريدآباد	letters	
+366	Qujing	CN	—	none	
+369	Zhanjiang	CN	—	none	
+372	Luoyang	CN	لويانغ	geonames	
+374	The Bronx	US	البرونكس	known	
+376	Huế	VN	هيو	geonames	
+377	Milan	IT	ميلانو	review	
+378	Najafgarh	IN	—	none	
+380	N'Djamena	TD	انجمينا	geonames	
+381	Handan	CN	—	none	
+382	Bannu	PK	بانو	review	
+383	Yichang	CN	—	none	
+384	Antananarivo	MG	أنتاناناريفو	geonames	آنتاناناريوو
+388	Jamshedpur	IN	جمشيدبور	geonames	
+390	Antalya	TR	أنطاليا	geonames	آنتاليا
+397	Maoming	CN	—	none	
+399	Tripoli	LY	طرابلس	known	ترابلس
+400	Madinah	SA	المدينة المنورة	known	
+403	Qinzhou	CN	—	none	
+404	Luohe	CN	لوهي	letters	
+405	Xiangyang	CN	—	none	
+406	Yangjiang	CN	—	none	
+408	Pimpri	IN	—	none	
+410	Amman	JO	عمّان	known	ئاممان
+420	Nizhniy Novgorod	RU	نيجني نوفغورود	geonames	
+423	Xuzhou	CN	—	none	
+425	Ra’s Bayrūt	LB	رأس بيروت	known	
+426	Neijiang	CN	—	none	
+429	Dombivali	IN	دومبيولي	letters	
+431	Jining	CN	—	none	
+437	Liaocheng	CN	—	none	
+443	Karbala	IQ	كربلاء	known	كةربالا
+444	Changzhi	CN	—	none	
+448	Mombasa	KE	مومباسا	geonames	ممباسا
+450	Srinagar	IN	سرينغر	geonames	
+456	Shymkent	KZ	شيمكنت	geonames	شمكنت
+457	Weinan	CN	—	none	
+458	Ghāziābād	IN	غازي آباد	review	
+460	Dhanbad	IN	دنباد	geonames	دان اباد
+466	Jiaxing	CN	—	none	
+468	Zhongwei	CN	—	none	
+471	Pekanbaru	ID	بيكانبارو	known	
+473	Bandar Lampung	ID	بندر لامبونغ	known	
+475	Varanasi	IN	وارانسي	geonames	بنارس
+480	Birmingham	GB	برمينغهام	geonames	
+482	Sofia	BG	صوفيا	geonames	
+484	Yerevan	AM	يريفان	geonames	ايروان
+488	Bijie	CN	—	none	
+489	Monterrey	MX	مونتيري	geonames	مونتري
+491	Rostov-on-Don	RU	روستوف-نا-دونو	geonames	روستوو نا دانو
+492	Zhuzhou	CN	—	none	
+495	Touba	SN	طوبى	known	
+499	Shangrao	CN	—	none	
+501	Huaibei	CN	—	none	
+502	Maiduguri	NG	مايدوغوري	review	
+504	Meishan	CN	مايشان	letters	
+510	Fuzhou	CN	فوتشو	review	
+511	Guigang	CN	—	none	
+513	Jabalpur	IN	جبلبور	geonames	
+518	Hengyang	CN	—	none	
+519	Prayagraj	IN	براياغراج	review	اله آباد
+520	Trujillo	PE	تروخيو	geonames	
+523	Yulin	CN	—	none	
+524	Jodhpur	IN	جودبور	geonames	
+526	Jingzhou	CN	—	none	
+529	Voronezh	RU	فورونيج	known	
+531	Yichun	CN	—	none	
+533	Jos	NG	جوس	geonames	جاس
+534	Tangier	MA	طنجة	known	تنجه
+536	Xianyang	CN	—	none	
+537	Mexicali	MX	مكسيكالي	geonames	مخيكالي
+539	Maceió	BR	ماسايو	geonames	ماسئيو
+544	Ashgabat	TM	عشق آباد	geonames	ئاشخاباد
+545	Shaoguan	CN	—	none	
+547	Raipur	IN	رايبور	geonames	
+549	Longyan	CN	لونغيان	geonames	
+550	Köln	DE	كولونيا	known	قلونية
+552	Tiruchirappalli	IN	—	none	
+555	Zamboanga	PH	زامبوانغا	known	
+559	Volgograd	RU	فولغوغراد	geonames	فولجوجراد
+567	Hanzhong	CN	—	none	
+568	Hezhou	CN	—	none	
+570	Kota	IN	كوتا	letters	
+575	San Jose	US	سان هوزيه	geonames	سا ن جوز
+578	Guatemala City	GT	مدينة غواتيمالا	geonames	
+579	Meizhou	CN	—	none	
+587	Pingdingshan	CN	—	none	
+589	Sargodha	PK	سرغودها	known	
+590	Austin	US	أوستن	geonames	
+592	Bengbu	CN	—	none	
+594	Jerusalem	IL	القدس	known	
+598	Cebu City	PH	مدينة سيبو	geonames	
+601	Tiruppur	IN	—	none	
+603	Xiangtan	CN	—	none	
+604	Linfen	CN	لينفن	letters	
+606	Zhenjiang	CN	—	none	
+609	Sulţānah	SA	سلطانة	known	
+616	Kingston	JM	كينغستون	known	
+618	Baoshan	CN	باوشان	letters	
+620	Nay Pyi Taw	MM	نايبيداو	known	
+621	Eskişehir	TR	إسكي شهر	known	
+623	Chengde	CN	—	none	
+625	São Luís	BR	ساو لويز	geonames	ساؤ لوئيس
+627	Cartagena	CO	كارتاخينا	review	
+630	Sialkot	PK	سيالكوت	known	
+635	Xiaogan	CN	—	none	
+639	Bobo-Dioulasso	BF	بوبوديولاسو	geonames	بوبو ديولاسو
+640	Bahawalpur	PK	بهاولبور	known	
+643	Donetsk	UA	دونيتسك	geonames	
+646	Bishkek	KG	بيشكك	geonames	بشكيك
+649	Pingxiang	CN	—	none	
+656	Qiqihar	CN	—	none	
+659	Marseille	FR	مرسيليا	geonames	مارساي
+660	Bhiwandi	IN	—	none	
+664	Teresina	BR	تيريسينا	geonames	تريسينا
+667	Rotterdam	NL	روتردام	geonames	
+672	Jiaozuo	CN	جياوزوو	letters	
+674	Benxi	CN	بنشي	letters	
+685	Thanh Hóa	VN	تانه هوا	geonames	تان هوا
+688	Libreville	GA	ليبرفيل	geonames	لبرول
+691	Weihai	CN	ويهاي	letters	
+695	Ahvaz	IR	الأهواز	geonames	
+700	Xinyu	CN	شينيو	letters	
+702	Yibin	CN	—	none	
+705	Bouaké	CI	بواكي	geonames	
+707	San Francisco	US	سان فرانسيسكو	geonames	سان فرانسسكو
+713	João Pessoa	BR	جواو بيسوا	geonames	
+716	Dandong	CN	داندونغ	geonames	داندونج
+717	Barcelona	VE	برشلونة	geonames	
+718	Bangui	CF	بانغي	known	
+720	Bhayandar	IN	بياندار	geonames	بهاياندر
+723	Anqing	CN	—	none	
+724	Oran	DZ	وهران	known	ولاية وهران
+725	Freetown	SL	فريتون	geonames	فريتاون
+727	Narela	IN	نيرلا	letters	
+728	Xingtai	CN	—	none	
+737	Thiruvananthapuram	IN	ثيروفانانثابورام	geonames	تريواندروم
+738	Zhaotong	CN	—	none	
+741	Chuzhou	CN	—	none	
+743	Port Said	EG	بورسعيد	known	بور سعيد
+744	Cúcuta	CO	كوكوتا	geonames	سوسوتا
+750	Bujumbura	BI	بوجومبورا	geonames	باجمبورا
+758	Wuzhou	CN	—	none	
+761	Benghazi	LY	بنغازي	known	
+763	Alīgarh	IN	عليكرة	review	
+764	Shaoyang	CN	—	none	
+765	Malatya	TR	ملطية	geonames	مالاطيه
+766	Winnipeg	CA	وينيبيغ	geonames	
+768	Andijon	UZ	أنديجان	letters	
+770	Buraydah	SA	بريدة	known	
+771	Hegang	CN	هيغانغ	geonames	
+772	Morelia	MX	موريليا	geonames	
+773	Riga	LV	ريغا	geonames	
+775	Amsterdam	NL	أمستردام	geonames	
+784	Torreón	MX	—	none	
+785	Deyang	CN	—	none	
+788	Yangquan	CN	—	none	
+794	São José dos Campos	BR	—	none	
+801	San Luis Potosí	MX	سان لويس بوتوسي	geonames	
+802	Aguascalientes	MX	أغواسكالينتس	review	
+808	Mississauga	CA	ميسيساغا	geonames	
+810	Namangan	UZ	نمنكان	geonames	
+813	Saltillo	MX	سالتيو	geonames	سالتيللو
+816	Warangal	IN	وارانغال	review	
+820	Santo Domingo Este	DO	سانتو دومينغو الشرقية	review	
+826	Agadir	MA	أكادير	known	أغادير
+828	Sarajevo	BA	سراييفو	geonames	ساراجيوو
+832	Bauchi	NG	باوتشي	geonames	
+835	Zhangjiakou	CN	—	none	
+836	Washington	US	واشنطن	known	
+838	Fuxin	CN	فوشين	review	
+841	Huangshi	CN	—	none	
+842	Liaoyang	CN	—	none	
+846	Zaragoza	ES	سرقسطة	geonames	ساراجوسا
+852	Binzhou	CN	—	none	
+854	Yuncheng	CN	—	none	
+855	Dezhou	CN	—	none	
+859	Gorakhpur	IN	غوراخبور	geonames	جوراخبور
+862	Denpasar	ID	دينباسار	review	
+863	Guntur	IN	غنتور	geonames	جونتور
+865	Sanmenxia	CN	سامينشيا	letters	
+867	Madīnat an Naşr	EG	مدينة نصر	known	
+871	Bulawayo	ZW	بولاوايو	geonames	بلاويو
+872	Mudanjiang	CN	—	none	
+873	Aracaju	BR	أراكاجو	geonames	
+875	Athens	GR	أثينا	geonames	
+876	Zagreb	HR	زغرب	geonames	زاجريب
+877	Leshan	CN	ليشان	letters	
+880	Rizhao	CN	—	none	
+883	Acapulco de Juárez	MX	أكابولكو	geonames	
+887	Suining	CN	—	none	
+891	Puyang	CN	—	none	
+893	Boston	US	بوسطن	geonames	بوستون
+896	Portland	US	بورتلاند	geonames	
+898	Tlaquepaque	MX	—	none	
+900	Macau	MO	ماكاو	geonames	
+901	Palermo	IT	باليرمو	review	بالرمو
+919	Jeonju	KR	جونجو	geonames	جئونجو
+921	Al Aḩmadī	KW	الأحمدي	known	احمدي
+922	Cuenca	EC	كوينكا	review	كوئنكا
+924	Likasi	CD	ليكاسي	geonames	
+926	Hebi	CN	—	none	
+927	Comilla	BD	كوميلا	letters	
+929	Chunian	PK	—	none	
+932	Jingmen	CN	—	none	
+933	Barnaul	RU	بارناول	geonames	بارناؤل
+935	Siping	CN	—	none	
+936	Bhilai	IN	بهيلاي	review	بالاي
+940	Djibouti	DJ	جيبوتي	known	جبوتي
+941	Glasgow	GB	غلاسكو	geonames	جلاسجو
+943	Louisville	US	لويفيل	geonames	
+947	Kermanshah	IR	كرمانشاه	geonames	استان كرمانشاه
+950	Suizhou	CN	—	none	
+951	Villa Nueva	GT	فيا نويفا	review	
+954	Arusha	TZ	أروشا	geonames	
+959	Stuttgart	DE	شتوتغارت	geonames	
+961	Cuttack	IN	كاتك	letters	
+962	Borivli	IN	بوري والي	letters	
+965	Gothenburg	SE	غوتنبرغ	geonames	جوتنبرج
+970	Bhavnagar	IN	—	none	
+971	Benoni	ZA	بينوني	geonames	
+973	Tuxtla	MX	توكستلا غوتيريز	geonames	
+975	Sanming	CN	—	none	
+981	Shuangyashan	CN	—	none	
+993	Mar del Plata	AR	مار ديل بلاتا	review	
+996	Málaga	ES	مالقة	geonames	مالاجا
+997	Shekhupura	PK	شيخوبورة	review	
+999	Zhangzhou	CN	—	none	
+1000	Reynosa	MX	رينوسا	review	ريئنوسا
+1011	Genoa	IT	جنوة	geonames	جنوا
+1013	Malacca	MY	ملقا	geonames	ملاكا
+1019	Jammu	IN	جامو	review	
+1025	Gujrat	PK	غوجرات	known	
+1028	Shihezi	CN	—	none	
+1030	Nakuru	KE	ناكورو	letters	
+1035	Surrey	CA	سوري	geonames	
+1040	Dresden	DE	دريسدن	geonames	درسدن
+1042	Albuquerque	US	ألباكركي	geonames	
+1045	Sukkur	PK	سكر	letters	
+1046	Milwaukee	US	ميلواكي	geonames	ملواكي
+1048	Wenchang	CN	—	none	
+1054	Bloemfontein	ZA	بلومفونتين	geonames	
+1061	Huaihua	CN	—	none	
+1074	Jiamusi	CN	—	none	
+1075	Korla	CN	—	none	
+1078	San Miguel de Tucumán	AR	سان ميغيل دي توكومان	geonames	
+1080	Sevastopol	UA	سيفاستوبول	geonames	
+1081	Nellore	IN	نيلور	geonames	نلور
+1083	Bremen	DE	بريمن	geonames	برمن
+1084	Wanning	CN	—	none	
+1088	Xinzhou	CN	—	none	
+1091	Tucson	US	توسون	geonames	توسان
+1096	Fresno	US	فريسنو	geonames	فرزنو
+1097	Mbeya	TZ	مبيا	geonames	امبيا
+1106	Mersin	TR	مرسين	known	
+1110	Aqsu	CN	أقسو	geonames	
+1114	Pasir Gudang	MY	باسير غودانغ	review	
+1115	Astrakhan	RU	أستراخان	geonames	
+1125	Antwerp	BE	أنتويرب	geonames	
+1130	Cangzhou	CN	—	none	
+1134	San Salvador	SV	سان سلفادور	geonames	سان سالوادور
+1135	Beihai	CN	بيهاي	review	بيئهائي
+1139	Üsküdar	TR	أسكودار	review	اسكدار
+1143	Hengshui	CN	—	none	
+1145	Erode	IN	—	none	
+1152	Al Fayyum	EG	الفيوم	known	استان فيوم
+1153	Durgapur	IN	—	none	
+1155	Victoria de Durango	MX	—	none	
+1160	Guangyuan	CN	—	none	
+1163	Nuremberg	DE	نورنبيرغ	geonames	
+1176	Atlanta	US	أتلانتا	geonames	
+1180	Tonghua	CN	—	none	
+1189	Zhangye	CN	—	none	
+1191	Kashgar	CN	كاشغر	geonames	
+1196	Leipzig	DE	لايبزيغ	geonames	
+1197	Pingliang	CN	—	none	
+1201	Arāk	IR	أراك	review	
+1209	Jalalpur Pirwala	PK	—	none	
+1216	Karagandy	KZ	قراغندة	geonames	قراغندا
+1217	Loudi	CN	—	none	
+1221	Dera Ghazi Khan	PK	ديرة غازي خان	review	
+1223	Higashiosaka	JP	هيغاشيوساكا	geonames	
+1224	Pindi Bhattian	PK	—	none	
+1227	Shanwei	CN	—	none	
+1228	Montería	CO	مونتيريا	geonames	مونتريا
+1229	Ruiru	KE	رويرو	letters	
+1231	Belagavi	IN	—	none	
+1232	Ajman	AE	عجمان	known	اجمان
+1235	Port Sudan	SD	بورتسودان	known	بور سودان
+1238	Al Khuşūş	EG	الخصوص	known	
+1241	Miami	US	ميامي	geonames	مايامي
+1246	Vellore	IN	فيلور	review	ويلور
+1248	Kurashiki	JP	كوراشيكي	geonames	
+1252	Jijiga	ET	—	none	
+1265	Bristol	GB	بريستول	geonames	
+1271	Jincheng	CN	—	none	
+1280	Kupang	ID	كوبانغ	review	
+1281	Vereeniging	ZA	فيرينخن	geonames	فيرينجنغ
+1283	Long Beach	US	لونغ بيتش	geonames	
+1297	Fukuyama	JP	فوكوياما	letters	
+1299	Nanping	CN	—	none	
+1301	Ciudad Apodaca	MX	—	none	
+1308	Longshan	CN	—	none	
+1314	Heyuan	CN	هيوان	letters	
+1318	Huangshan	CN	—	none	
+1320	Jalgaon	IN	—	none	
+1328	Ţarţūs	SY	طرطوس	known	ترطوس
+1329	Mek'ele	ET	ميكيلي	letters	
+1332	Huancayo	PE	هوانكايو	review	اوانكايو
+1334	Mbandaka	CD	مباندكا	geonames	مبانداكا
+1335	Malanje	AO	مالانجي	geonames	مالانجه
+1336	Namp’o	KP	نامبو	geonames	
+1347	Batman	TR	باتمان	review	
+1350	Udaipur	IN	أودايبور	review	
+1356	Bắc Giang	VN	—	none	
+1361	Constantine	DZ	قسنطينة	known	قسطنطينه
+1367	Elazığ	TR	إلازيغ	known	
+1371	Dasmariñas	PH	—	none	
+1377	Bissau	GW	بيساو	geonames	بساؤ
+1380	Mawlamyine	MM	مولمين	geonames	ماولاميئن
+1391	Manizales	CO	مانيزاليس	geonames	مانزيليس
+1393	Buôn Ma Thuột	VN	بوون ما ثوت	geonames	بوون ما توت
+1394	Stavropol	RU	ستافروبول	geonames	
+1398	Tel Aviv	IL	تل أبيب	known	تل آويو
+1406	Ismailia	EG	الإسماعيلية	known	اسماعيليه
+1407	Ningde	CN	—	none	
+1408	Akola	IN	أكولا	review	
+1411	Jiuquan	CN	—	none	
+1412	Veracruz	MX	فيراكروز	review	وراكروس
+1413	East Jerusalem	PS	القدس	known	القدس الشرقية
+1416	Sumgayit	AZ	سومغايت	geonames	سمقاييت
+1417	Tando Bago	PK	—	none	
+1423	Minna	NG	مينا	geonames	منا
+1427	Bratislava	SK	براتيسلافا	geonames	براتسلاوا
+1431	Luxor	EG	الأقصر	known	اقصر
+1450	Tirana	AL	تيرانا	geonames	
+1453	San Juan	PR	سان خوان	geonames	
+1460	Zürich	CH	زيورخ	geonames	زوريخ
+1466	Magnitogorsk	RU	ماغنيتوغورسك	review	
+1473	San Nicolás de los Garza	MX	—	none	
+1476	Minneapolis	US	مينيابولس	geonames	
+1477	Jayapura	ID	جايابورا	review	
+1478	Thoothukudi	IN	توتوكودي	letters	
+1480	Ballari	IN	بلاري	letters	
+1481	Chaoyang	CN	—	none	
+1485	Kom Ombo	EG	كوم أمبو	known	
+1489	Tonalá	MX	تونالا	letters	
+1491	Panama City	PA	مدينة بنما	known	
+1493	Hirakata	JP	هيراكاتا	geonames	
+1507	Kassala	SD	كسلا	known	
+1510	Antofagasta	CL	أنتوفاغاستا	geonames	
+1513	Agartala	IN	—	none	
+1515	West Jerusalem	IL	القدس	known	
+1520	Sunshine Coast	AU	صن شاين كوست	review	
+1524	Barinas	VE	باريناس	geonames	
+1534	Sejong	KR	سيجونغ	geonames	
+1537	Tallinn	EE	تالين	geonames	تاللين
+1538	Tanga	TZ	تانغا	review	
+1539	El Obeid	SD	الأبيض	known	
+1540	Lobito	AO	لوبيتو	review	
+1543	Bello	CO	بييو	letters	
+1548	Gauriganj	IN	—	none	
+1553	Arlington	US	أرلينغتون	geonames	
+1555	Ambato	EC	أمباتو	geonames	
+1558	Windhoek	NA	ويندهوك	geonames	
+1560	Bochum	DE	بوخوم	geonames	بوخم
+1561	Suita	JP	سويتا	geonames	
+1565	Kahramanmaraş	TR	كهرمان مرعش	review	قهرمان مراش
+1578	Wellington	NZ	ويلينغتون	geonames	
+1584	Iaşi	RO	ياش	geonames	اياشي
+1590	Toyohashi	JP	تويوهاشي	geonames	
+1603	Rohtak	IN	روهتاك	geonames	روتك
+1605	Rustenburg	ZA	روستنبرغ	geonames	
+1608	Emalahleni	ZA	—	none	
+1609	Bafoussam	CM	بافوسام	geonames	بافؤسام
+1610	Thủ Dầu Một	VN	ثو داو موت	geonames	تو دائو موت
+1619	Chitungwiza	ZW	—	none	
+1624	Bharatpur	NP	—	none	
+1627	6th of October City	EG	السادس من أكتوبر	known	
+1633	Avellaneda	AR	أفيانيدا	geonames	آوياندا
+1636	Florence	IT	فلورنسا	geonames	فلورانس
+1637	Ahilyanagar	IN	أحمد نغر	geonames	أحمد نجر
+1638	Kollam	IN	كولام	letters	
+1639	Huanggang	CN	—	none	
+1641	Sukabumi	ID	سوكابومي	letters	
+1648	Yenagoa	NG	—	none	
+1656	Alanya	TR	ألانيا	geonames	آلانيه
+1662	New Orleans	US	نيو أورلينز	geonames	
+1667	Maradi	NE	مرادي	geonames	
+1672	Mingora	PK	مينغورة	review	
+1673	Santarém	BR	سانتاريم	review	
+1678	Maseru	LS	ماسيرو	geonames	ماسرو
+1680	Aurora	US	أورورا	geonames	
+1683	Taraz	KZ	طراز	geonames	تاراز
+1684	Yangsan	KR	—	none	
+1687	Abū al-Kahṣīb	IQ	أبو الخصيب	known	
+1691	Iwaki	JP	إيواكي	review	
+1693	Tete	MZ	تيتي	geonames	
+1694	Bacoor	PH	باكوور	letters	
+1697	Brahmapur	IN	—	none	
+1703	Kyzylorda	KZ	كيزيلوردا	geonames	قزل اوردا
+1704	Sinjhoro	PK	سنجهورو	letters	
+1707	Muzaffarpur	IN	مظفربور	geonames	
+1708	Tapachula	MX	—	none	
+1710	Villahermosa	MX	فيلاهيرموسا	geonames	بيائرموسا
+1716	Ras Al Khaimah	AE	رأس الخيمة	known	
+1718	Kendari	ID	كينداري	review	كنداري
+1721	Tarsus	TR	طرسوس	geonames	تارسوس
+1728	São José dos Pinhais	BR	—	none	
+1730	Arkhangel’sk	RU	أرخانغلسك	review	
+1731	Muzaffarnagar	IN	—	none	
+1739	Alicante	ES	أليكانتي	review	آليكانته
+1740	Bimbo	CF	بيمبو	geonames	بمبو
+1746	Ambon	ID	أمبون	geonames	آمبن
+1749	Chifeng	CN	—	none	
+1757	Belgorod	RU	بيلغورود	geonames	
+1758	Toamasina	MG	توماسينا	geonames	توآمسينا
+1761	Kosti	SD	كوستي	known	
+1777	Temara	MA	تمارة	known	
+1780	Kukatpally	IN	—	none	
+1785	Celaya	MX	سيلايا	geonames	سلايا
+1798	Randburg	ZA	راندبورغ	geonames	راندبورج
+1800	Simferopol	UA	سيمفيروبول	review	
+1801	Lublin	PL	لوبلين	geonames	لبلن
+1803	San José	CR	سان خوسيه	geonames	سان جوز
+1807	Asahikawa	JP	أساهيكاوا	geonames	
+1811	Wad Medani	SD	ود مدني	known	واد مدني
+1813	Nukus	UZ	نوكوس	known	نؤكيس
+1824	Ganja	AZ	كنجة	review	جنجا
+1826	Bonn	DE	بون	geonames	
+1830	Smolensk	RU	سمولينسك	geonames	اسمولنسك
+1833	Soyapango	SV	—	none	
+1834	Tongshan	CN	—	none	
+1837	Ciudad Obregón	MX	—	none	
+1846	Vijayapura	IN	—	none	
+1860	Kikuyu	KE	كيكويو	letters	
+1869	Shivamogga	IN	—	none	
+1887	Islington	GB	إزلنغتون	review	
+1890	Ust-Kamenogorsk	KZ	أوست-كامينوغورسك	geonames	
+1892	Zinder	NE	زيندر	geonames	زندر
+1900	Chiniot	PK	تشينيوت	review	
+1904	Constanţa	RO	كونستانتسا	geonames	
+1909	Riverside	US	ريفرسايد	geonames	
+1910	Baicheng	CN	—	none	
+1911	Chimbote	PE	—	none	
+1923	Maroua	CM	مارووا	geonames	مارؤا
+1938	Cincinnati	US	سينسيناتي	geonames	
+1940	Coatzacoalcos	MX	كواتزاكوالكوس	letters	
+1941	Santa Ana	US	سانتا أنا	geonames	
+1960	Akita	JP	أكيتا	geonames	
+1963	Parbhani	IN	—	none	
+1965	Iksan	KR	إكسان	review	
+1969	Port-de-Paix	HT	—	none	
+1971	Posadas	AR	بوساداس	geonames	
+1974	Stockton	US	ستوكتون	geonames	استوكتون
+1983	Armenia	CO	أرمينيا	geonames	
+1985	Sumbawanga	TZ	سومباوانغا	review	
+1987	Akashi	JP	أكاشي	geonames	
+2001	Solwezi	ZM	سولويزي	geonames	سولوزي
+2004	South Dublin	IE	—	none	
+2009	Surgut	RU	سورغوت	geonames	
+2017	Biñan	PH	—	none	
+2023	Uruapan	MX	—	none	
+2041	Darbhanga	IN	دربهانغا	review	دربنقا
+2047	Murmansk	RU	مورمانسك	geonames	مرمنسك
+2048	Tirupati	IN	—	none	
+2055	Baiyin	CN	—	none	
+2061	Vigo	ES	فيغو	geonames	
+2066	Cholula	MX	—	none	
+2068	Semey	KZ	سيماي	geonames	سمي
+2070	Dindigul	IN	—	none	
+2071	Ponta Grossa	BR	—	none	
+2075	Thanjavur	IN	ثانجافور	review	تانجاوور
+2076	Kariega	ZA	يوتينهاغ	geonames	
+2077	Adıyaman	TR	أديامان	geonames	
+2079	Resistencia	AR	ريسيستينسيا	geonames	رزيستنسيا
+2081	Atyrau	KZ	أتيراو	geonames	آتيراؤ
+2095	Meads	US	ميدز	letters	
+2103	Ichalkaranji	IN	—	none	
+2111	Songea	TZ	سونغيا	review	
+2114	Tin Shui Wai	HK	تين شوي واي	letters	
+2115	Long Xuyên	VN	لونغ شوين	review	
+2117	Bathinda	IN	باتيندا	letters	
+2121	São Gonçalo	BR	ساو غونسالو	geonames	
+2124	Haifa	IL	حيفا	known	
+2127	Artux	CN	—	none	
+2131	Brighton	GB	برايتون	geonames	
+2142	Geelong	AU	غيلونغ	geonames	
+2144	Xinyuan	CN	—	none	
+2147	Valparaíso	CL	فالبارايسو	geonames	
+2151	Itagüí	CO	—	none	
+2152	Nicolás Romero	MX	نيكولاس روميرو	review	
+2153	Gebze	TR	غبزة	review	
+2162	Bukhara	UZ	بخارى	geonames	بخارا
+2176	Qarshi	UZ	قرشي	geonames	قارشي
+2180	Sincelejo	CO	سينسيليخو	geonames	سنسيلخو
+2181	Khomeynī Shahr	IR	خميني شهر	letters	
+2196	Strasbourg	FR	ستراسبورغ	geonames	
+2205	Loja	EC	لوخا	geonames	لوجا
+2208	Luena	AO	لوينا	geonames	
+2211	Turpan	CN	—	none	
+2212	Rourkela	IN	روركلا	letters	
+2219	Ar Rayyān	QA	الريان	known	ارريان
+2225	Santa Maria	BR	سانتا ماريا	letters	
+2227	Hafar Al-Batin	SA	حفر الباطن	known	
+2232	Mỹ Tho	VN	مي ثو	geonames	مئي تهو
+2234	Derby	GB	ديربي	geonames	
+2235	Dessie	ET	ديسي	geonames	
+2236	Hạ Long	VN	ها لونغ	review	
+2239	Cherkasy	UA	—	none	
+2241	Southampton	GB	ساوثهامبتون	geonames	
+2244	Ghulja	CN	—	none	
+2246	Merlo	AR	ميرلو	geonames	مرلو
+2247	Yeosu	KR	يوسو	review	يئوسو
+2248	Durg	IN	دورغ	review	
+2256	Mirpur Khas	PK	ميربور خاص	review	
+2260	Sterlitamak	RU	سترليتاماك	geonames	استرليتاماك
+2261	Anantapur	IN	—	none	
+2270	Bagerhat	BD	باغرهات	geonames	باغر هات
+2285	Gent	BE	غنت	geonames	جنت
+2290	Nogales	MX	—	none	
+2291	El Daein	SD	الضعين	known	الدعين
+2300	Chernivtsi	UA	—	none	
+2301	Jersey City	US	جيرسي سيتي	geonames	جرزي سيتي
+2309	Wolverhampton	GB	وولفرهامبتون	geonames	
+2317	Marāgheh	IR	مراغة	known	
+2318	Marāgheh	IR	مراغة	known	
+2325	Karamay	CN	—	none	
+2328	Tongliao	CN	—	none	
+2340	Baranagar	IN	—	none	
+2341	Skardu	PK	سكردو	letters	
+2350	Gajuwaka	IN	—	none	
+2355	Stoke-on-Trent	GB	ستوك-أون-ترينت	geonames	
+2356	Buffalo	US	بوفالو	geonames	
+2359	San Salvador de Jujuy	AR	سان سلفادور دي خوخوي	geonames	سان سالوادور دل خوخوئي
+2374	Latina	ES	لاتينا	letters	
+2375	Los Mochis	MX	—	none	
+2385	Germiston	ZA	—	none	
+2389	Sari	IR	ساري	geonames	
+2399	Mueang Nonthaburi	TH	نونتابوري	review	
+2400	Muridke	PK	موريدكي	geonames	مريدكي
+2417	Qina	EG	قنا	known	
+2424	Suihua	CN	—	none	
+2426	Santiago del Estero	AR	سانتياغو ديل استيرو	geonames	
+2427	Sétif	DZ	سطيف	known	ستيف
+2428	Begusarai	IN	بيغوساراي	review	بجساراي
+2430	Qarchak	IR	—	none	
+2438	Menongue	AO	مينونغي	review	
+2445	A Coruña	ES	لا كورونيا	geonames	اي كرونا
+2447	Altona	DE	ألتونا	review	
+2459	Burnaby	CA	بورنبي	geonames	برنابي
+2460	Lubbock	US	لوبوك	geonames	
+2465	Tehuacán	MX	تيواكان	review	تهواكان
+2475	Gilbert	US	غيلبرت	review	
+2477	Paraná	AR	بارانا	geonames	
+2484	Americana	BR	أمريكانا	review	
+2485	Hami	CN	—	none	
+2490	Northampton	GB	نورثامبتون	geonames	
+2491	Juliaca	PE	خولياكا	letters	
+2497	Gorgān	IR	جرجان	known	استر آباد
+2500	Groningen	NL	غرونينغن	geonames	
+2501	Biratnagar	NP	بيراتنغر	geonames	بيراتناغار
+2502	Braunschweig	DE	براونشفايغ	geonames	
+2510	Trabzon	TR	طرابزون	geonames	ترابزون
+2522	Angarsk	RU	أنغارسك	geonames	
+2524	Ramagundam	IN	—	none	
+2533	Bahawalnagar	PK	بهاولنغر	review	
+2537	Arica	CL	أريكا	geonames	
+2539	Rio Verde	BR	ريو فيردي	review	
+2542	Winston-Salem	US	وينستون-سالم	geonames	
+2556	Klang	MY	كلانغ	review	كلاج
+2558	Golestān	IR	كلستان	review	
+2570	Lille	FR	ليل	geonames	للي
+2572	Ormoc	PH	أورموك	review	
+2579	Balıkesir	TR	باليكسير	review	بالق أسير
+2580	Temuco	CL	تيموكو	geonames	تموكو
+2581	Norfolk	US	نورفولك	geonames	
+2586	Amarapura	MM	—	none	
+2598	Sylhet	BD	سيلهت	geonames	
+2600	Garland	US	غارلاند	geonames	جارلاند
+2605	Centurion	ZA	—	none	
+2612	Eindhoven	NL	آيندهوفن	geonames	
+2613	Boise	US	بويسي	geonames	بوئسي
+2614	Rewa	IN	ريوا	letters	
+2616	Bole	CN	—	none	
+2617	Muzaffargarh	PK	—	none	
+2623	Thành Phố Bà Rịa	VN	با ريا	review	
+2624	Georgetown	GY	جورجتاون	known	
+2627	North Las Vegas	US	نورث لاس فيغاس	geonames	
+2640	Yongkang	TW	—	none	
+2642	Granada	ES	غرناطة	geonames	جرانادا
+2646	Dzerzhinsk	RU	دزيرجينسك	geonames	
+2650	Singida	TZ	سينغيدا	review	
+2653	Fremont	US	فريمونت	geonames	
+2656	Jiayuguan	CN	—	none	
+2657	Abadan	IR	عبادان	geonames	
+2660	Neuquén	AR	نيوكوين	geonames	نئوكن
+2668	José C. Paz	AR	خوسيه سي باز	geonames	
+2669	Marka	SO	مركا	known	مركه
+2680	Spokane	US	سبوكين	geonames	
+2681	Tripoli	LB	طرابلس	known	ترابلس
+2686	Lucena	PH	لوسينا	letters	
+2689	Jinchang	CN	—	none	
+2694	Meycauayan	PH	—	none	
+2695	Bexley	GB	بكسلي	letters	
+2697	Nassau	BS	ناساو	geonames	ناسائو
+2699	Rennes	FR	رين	geonames	
+2724	Nzérékoré	GN	نزيريكوري	letters	
+2725	Regina	CA	ريجاينا	geonames	رجاينا
+2731	Quthbullapur	IN	—	none	
+2749	Mutare	ZW	موتاري	geonames	موتاره
+2755	Atsugi	JP	أتسوغي	geonames	
+2756	Heihe	CN	—	none	
+2763	Tongchuanshi	CN	—	none	
+2764	Concepción	CL	كونسيبسيون	review	
+2765	Ramadi	IQ	الرمادي	known	
+2768	Mainz	DE	ماينتس	geonames	
+2776	Formosa	AR	فورموزا	geonames	فارموسا
+2778	Jiexiu	CN	—	none	
+2780	Tilburg	NL	تيلبورخ	letters	
+2784	Kanchipuram	IN	كانشيبورام	review	كانتشيبورام
+2789	Kankan	GN	كانكان	letters	
+2793	Olongapo	PH	—	none	
+2795	Banja Luka	BA	بانيا لوكا	geonames	بانجا لوكا
+2804	Singrauli	IN	—	none	
+2813	Kropyvnytskyi	UA	كروبيفنيتسكي	review	كيرووهراد
+2814	Kharagpur	IN	—	none	
+2816	Jacobabad	PK	جيكب آباد	review	
+2827	Barking	GB	باركينغ	review	
+2828	Wuhai	CN	ووهاي	letters	
+2852	San Bernardino	US	سان بيرناردينو	geonames	
+2853	Ciudad Acuña	MX	سيوداد أكونيا	review	
+2855	Bidar	IN	بيدر	letters	
+2868	Longgang	CN	—	none	
+2869	Monclova	MX	مونكلوفا	review	مونكلووا
+2870	Tân An	VN	تان ان	geonames	
+2873	Huntsville	US	هنتسفيل	geonames	
+2883	Bnei Brak	IL	بني براك	known	بنئي برق
+2885	Yingtan	CN	—	none	
+2886	Des Moines	US	دي موين	geonames	
+2889	Gojra	PK	غوجرا	geonames	جوجرا
+2897	Jerez de la Frontera	ES	شريش	geonames	
+2906	Cape Coast	GH	—	none	
+2923	Modesto	US	موديستو	geonames	
+2925	Lijiang	CN	ليجيانغ	review	
+2926	Konibodom	TJ	كانيبادام	review	كان بادام
+2933	Burgas	BG	بورغاس	geonames	
+2943	Bogra	BD	بوغرا	review	
+2944	Kostanay	KZ	كوستناي	geonames	
+2951	Anand	IN	أناند	geonames	آنند
+2960	Ongole	IN	—	none	
+2967	Phan Rang-Tháp Chàm	VN	فان رانغ	review	
+2978	Móstoles	ES	موستوليس	geonames	موستولس
+2983	Turku	FI	توركو	geonames	تركو
+2987	San Felipe	VE	سان فيليب	geonames	
+2989	Hosapete	IN	—	none	
+2990	Việt Yên	VN	—	none	
+2992	Sumbe	AO	سومبي	geonames	
+2993	Ségou	ML	سيغو	geonames	سيجو
+3006	Linz	AT	لينتس	review	لنز
+3009	Córdoba	MX	كوردوبا	letters	
+3015	Trieste	IT	ترييستي	known	
+3017	Moreno Valley	US	مورينو فالي	geonames	
+3018	Secunderabad	IN	سكندر آباد	letters	
+3019	Punggol	SG	—	none	
+3026	Matsue	JP	ماتسوي	review	
+3031	Fianarantsoa	MG	فيانارانتسوا	geonames	فياناراتسوا
+3035	Bandundu Province	CD	باندوندو	review	استان باندونو
+3044	Chāpra	IN	—	none	
+3048	Fayetteville	US	فايتفيل	review	
+3050	Huntington Beach	US	هونتينغتون بيتش	geonames	
+3055	Swindon	GB	سويندون	geonames	سوئيندون
+3059	Townsville	AU	تاونسفيل	geonames	تاونزويل
+3061	La Pintana	CL	—	none	
+3065	Dadu	PK	دادو	letters	
+3073	Morena	IN	مورينا	letters	
+3074	Nicosia	CY	نيقوسيا	geonames	
+3076	Nasīm Shahr	IR	نسيم شهر	review	
+3082	Charleroi	BE	شارلوروا	geonames	شارلروآ
+3092	Salé Al Jadida	MA	سلا الجديدة	known	
+3106	Armavir	RU	أرمافير	geonames	آرماوير
+3113	Dudley	GB	دادلي	letters	
+3115	Yuzhno-Sakhalinsk	RU	يوجنو-ساخالينسك	geonames	يوجنو سخالينسك
+3116	Hagen	DE	هاغن	geonames	
+3120	Khūy	IR	خوي	letters	
+3122	Changji	CN	—	none	
+3125	Amarillo	US	أماريلو	geonames	
+3126	Bulandshahr	IN	بلندشهر	geonames	بلند شهر
+3127	Lusail	QA	لوسيل	known	
+3130	Capiatá	PY	—	none	
+3144	Bhind	IN	—	none	
+3148	Ciudad Madero	MX	سيوداد ماديرو	review	سيوداد مادرو
+3150	Gemena	CD	جيمينا	geonames	جمنا
+3154	Toruń	PL	تورون	geonames	تروني
+3155	Almería	ES	ألمرية	geonames	آلمريا
+3157	Ahmadpur East	PK	أحمدبور الشرقية	review	
+3158	Huánuco	PE	هوانوكو	geonames	اوانوكو
+3161	Reims	FR	رانس	geonames	
+3173	Moundou	TD	موندو	geonames	مؤندؤ
+3178	Mocuba	MZ	موكوبا	letters	
+3179	Hetauda	NP	—	none	
+3180	Durrës	AL	دوريس	review	
+3184	La Plata	AR	لابلاتا	geonames	
+3187	Panvel	IN	—	none	
+3189	Maharagama	LK	—	none	
+3195	Grand Rapids	US	غراند رابيدز	review	
+3218	Būkān	IR	بوكان	letters	
+3219	Taguatinga	BR	تاغواتينغا	geonames	
+3222	Luanshya	ZM	لوانشيا	letters	
+3227	Uji	JP	أوجي	review	
+3231	Hyesan	KP	هيسان	geonames	هايسان
+3239	Hamilton	NZ	هاميلتون	geonames	
+3250	Angren	UZ	أنغرين	review	
+3251	Ciudad del Carmen	MX	سيوداد ديل كارمن	review	سيوداد دل كارمن
+3253	Business Bay	AE	الخليج التجاري	known	
+3260	Knoxville	US	نوكسفيل	geonames	
+3270	Jinshanlu	CN	—	none	
+3277	Jōetsu	JP	جويتسو	geonames	
+3279	Sunrise Manor	US	صن رايز مانور	review	
+3280	Sambalpur	IN	—	none	
+3283	Bytom	PL	بيتوم	letters	
+3289	Odawara	JP	أوداوارا	geonames	
+3291	Anjō	JP	أنجو	geonames	
+3296	Acarigua	VE	—	none	
+3306	Ait Melloul	MA	آيت ملول	known	
+3319	Kırıkkale	TR	كيركالي	geonames	
+3320	Batumi	GE	باطومي	geonames	باتومي
+3321	Burlington	CA	بيرلينغتون	review	
+3323	Brownsville	US	براونزفيل	geonames	براؤنزول
+3330	Raebareli	IN	راي بريلي	geonames	رائه برلي
+3335	Mopti	ML	موبتي	geonames	مبتي
+3339	Haridwar	IN	هريدوار	letters	
+3343	Le Havre	FR	لوهافر	review	لو آور
+3347	Poza Rica de Hidalgo	MX	—	none	
+3356	Toyokawa	JP	تويوكاوا	geonames	
+3362	Al Qāmishlī	SY	القامشلي	known	القامشلو
+3363	Abakan	RU	أباكان	geonames	
+3365	Breda	NL	بريدا	geonames	بردا
+3374	Unaizah	SA	عنيزة	known	
+3375	Mobile	US	موبيل	geonames	
+3377	Fort Lauderdale	US	فورت لاودردال	geonames	
+3383	Saarbrücken	DE	ساربروكن	geonames	زاربروكن
+3391	Sirsa	IN	سيرسا	letters	
+3417	Fardīs	IR	فرديس	letters	
+3419	Guna	IN	—	none	
+3424	Chandannagar	IN	—	none	
+3425	Baharampur	IN	—	none	
+3427	Berazategui	AR	بيرازاتيغي	geonames	براساتئي
+3429	Madanapalle	IN	—	none	
+3439	Yangju	KR	—	none	
+3455	Jizzax	UZ	جيزك	geonames	جيزاخ
+3459	Neyveli	IN	نيفيلي	review	نيوالي
+3474	Chlef	DZ	الشلف	known	
+3479	Spring Valley	US	سبرينغ فالي	geonames	
+3480	Livingstone	ZM	—	none	
+3482	Santa Rosa	US	سانتا روسا	geonames	
+3490	Meiktila	MM	ميكتيلا	review	ميئكتيلا
+3499	San Luis Río Colorado	MX	سان لويس ريو كولورادو	letters	
+3503	Al Muharraq	BH	المحرق	geonames	
+3504	Bielsko-Biala	PL	بيلسكو بياوا	letters	
+3520	Salem	US	سايلم	geonames	
+3521	Wigan	GB	ويغان	review	
+3523	Karaman	TR	كارامان	geonames	قرامان
+3535	Naga	PH	—	none	
+3546	Badlapur	IN	—	none	
+3551	Ube	JP	أوبي	review	
+3555	Santander	ES	سانتاندير	geonames	سانتاندر
+3557	Shimla	IN	شيملا	geonames	شمله
+3558	Shāhīn Shahr	IR	شاهين شهر	letters	
+3559	Croydon	GB	كرويدون	letters	
+3565	Albacete	ES	ألباسيتي	review	آلباسته
+3577	Tunja	CO	تونخا	geonames	تنجا
+3579	Quillacollo	BO	كياكويو	geonames	قويلاكولو
+3584	Warrington	GB	وارينغتون	review	
+3587	Herne	DE	هيرنه	geonames	هرنه
+3589	Mansfield	GB	منزفيلد	letters	
+3597	Urayasu	JP	أوراياسو	review	
+3599	Dagupan	PH	—	none	
+3611	Bahadurgarh	IN	—	none	
+3618	Malāyer	IR	ملاير	letters	
+3619	Springfield	US	سبرينغفيلد	geonames	
+3620	Sunderland	GB	سندرلاند	geonames	ساندرلند
+3626	San Luis	AR	سان لويس	geonames	سان لوئيس
+3631	Jaunpur	IN	جونبور	review	
+3641	Gurúè	MZ	—	none	
+3642	San Miguel	AR	سان ميغيل	geonames	
+3654	Piranshahr	IR	بيرانشهر	letters	
+3656	Florencia	CO	فلورنسيا	geonames	فلورانسيا
+3659	Angers	FR	أنجيه	geonames	
+3660	Ilford	GB	إلفورد	review	ايلفورد
+3661	Hasilpur	PK	هاسيلبور	geonames	
+3669	Berezniki	RU	بيريزنيكي	geonames	برزنيكي
+3672	Hollywood	US	هوليوود	geonames	
+3678	Tuguegarao	PH	توغيغاراو	review	
+3690	Linköping	SE	لينشوبينغ	geonames	
+3704	Greater Sudbury	CA	سودبوري	review	
+3709	Murfreesboro	US	مورفريزبورو	letters	
+3711	Dar Bouazza	MA	دار بوعزة	known	
+3721	Shahrud	IR	شاهرود	review	
+3724	Mthatha	ZA	متهاتها	letters	
+3732	Zenica	BA	زينيتسا	geonames	زنيتسا
+3739	Musoma	TZ	موسوما	geonames	ماسوما
+3742	Ilagan	PH	—	none	
+3748	Vapi	IN	—	none	
+3753	‘Ibrī	OM	عبري	known	
+3756	Moga	IN	—	none	
+3757	Peterborough	GB	بيتربورو	review	
+3762	Şalālah	OM	صلالة	known	سلالة
+3765	Aydın	TR	آيدين	review	آيدن
+3766	Envigado	CO	—	none	
+3771	Mostaganem	DZ	مستغانم	known	مستاغانم
+3775	Leverkusen	DE	ليفركوزن	geonames	لوركوزن
+3785	Kitale	KE	كيتالي	review	
+3789	Oxford	GB	أكسفورد	geonames	
+3791	Kunduz	AF	قندوز	known	قندز
+3796	N'dalatando	AO	ندالاتاندو	geonames	ايندالاتاندو
+3797	Budaun	IN	—	none	
+3807	Madhyamgram	IN	—	none	
+3810	Tacheng	CN	—	none	
+3812	Tauranga	NZ	تاورانغا	review	
+3815	San Juan de los Morros	VE	سان خوان دي لوس موروس	geonames	
+3817	Sullana	PE	سويانا	letters	
+3818	's-Hertogenbosch	NL	دن بوش	review	هرتوجن بوش
+3819	Szeged	HU	—	none	
+3820	Malakal	SS	ملكال	geonames	ملاكال
+3823	Salamanca	MX	سلامنكا	geonames	
+3833	Trà Vinh	VN	ترا فينه	review	تان فو ترا وينه
+3840	Dubai Investments Park	AE	مجمع دبي للاستثمار	known	
+3846	Manzanillo	MX	مانزانيلو	letters	
+3853	Tuxtepec	MX	—	none	
+3859	Limuru	KE	ليمورو	letters	
+3866	Catamarca	AR	سان فرناندو ديل فالي دي كاتاماركا	geonames	سان فرناندو دل والي دي كاتاماركا
+3879	George Town	MY	جورج تون	geonames	
+3895	Ueda	JP	أويدا	review	
+3901	Salzburg	AT	سالزبورغ	geonames	
+3908	Río Cuarto	AR	ريو كوارتو	geonames	
+3918	Marbella	ES	ماربيا	geonames	ماربلا
+3919	Ereğli	TR	إيرغلي	review	ارغلي
+3923	San Pablo de las Salinas	MX	—	none	
+3924	Lampang	TH	—	none	
+3929	Fès al Bali	MA	فاس البالي	known	
+3939	Tema	GH	تيما	geonames	تما
+3940	Yichun	CN	—	none	
+3959	Al Ḩawāmidīyah	EG	الحوامدية	known	
+3964	Birendranagar	NP	بيرندرانجر	geonames	
+3968	Brăila	RO	برايلا	review	براءيلا
+3970	Bumba	CD	بومبا	geonames	بامبا
+3971	Rudrapur	IN	—	none	
+3973	Miskolc	HU	ميشكولتس	geonames	مسكولس
+3982	Xai-Xai	MZ	خاي-خاي	geonames	خاي خاي
+3983	Springfield	US	سبرينغفيلد	geonames	
+4006	Andong	KR	أندونغ	geonames	
+4011	Chincha Alta	PE	—	none	
+4018	As Samawah	IQ	السماوة	known	
+4027	Simele	IQ	سميل	known	
+4037	Gonbad-e Kāvūs	IR	كنبد كاووس	review	
+4043	Stavanger	NO	ستافانغر	review	استاونجر
+4045	Poole	GB	بول	review	
+4051	Koforidua	GH	كوفوريدوا	review	كوفوريدوئا
+4060	Kırşehir	TR	قرشهر	geonames	قر شهر
+4067	Badajoz	ES	بطليوس	geonames	باداخوز
+4075	Piedras Negras	MX	—	none	
+4077	Astoria	US	أستوريا	review	
+4081	Raigarh	IN	رايغار	review	
+4084	Malkajgiri	IN	—	none	
+4085	Gimcheon	KR	—	none	
+4088	Bandar Tasik Puteri	MY	—	none	
+4091	Dili	TL	ديلي	geonames	دلي
+4096	Split	HR	سبليت	geonames	
+4098	Hollywood	US	هوليوود	geonames	
+4103	Agadez	NE	أغاديس	geonames	
+4104	Burnley	GB	برنلي	letters	
+4111	Harrow	GB	هارو	letters	
+4112	Berrechid	MA	برشيد	known	
+4114	Tambacounda	SN	تمباكوندا	geonames	تامباكؤندا
+4115	Huddersfield	GB	هدرسفيلد	geonames	هادرزفيلد
+4121	Komaki	JP	كوماكي	geonames	
+4125	Bhuj	IN	بهوج	review	بهوي
+4127	Jyväskylä	FI	يوفاسكولا	geonames	جيواسكيلا
+4135	Moreno	AR	مورينو	geonames	مورنو
+4137	Rockford	US	روكفورد	geonames	
+4140	Nîmes	FR	نيم	geonames	نائيم
+4141	Dundee	GB	دندي	geonames	داندي
+4147	Ciudad Delicias	MX	ديليسياس	geonames	دليسياس
+4169	Bridgeport	US	بريدجبورت	geonames	
+4173	Aktau	KZ	أكتاو	geonames	آقتاؤ
+4187	Debre Birhan	ET	ديبري بيرهان	geonames	دبره برهان
+4194	Beed	IN	—	none	
+4195	Khasnahzān	IQ	كسنزان	known	
+4203	Ruda Śląska	PL	رودا شلوسكا	letters	
+4204	Nouadhibou	MR	نواذيبو	known	نوادهيبو
+4218	Taishan	CN	تايشان	geonames	تائشان
+4219	El Eulma	DZ	العلمة	known	
+4226	Concordia	AR	كونكورديا	geonames	
+4236	Basildon	GB	باسيلدون	review	بزيلدون
+4240	Mesquite	US	مسكيت	review	
+4241	Ashikaga	JP	أشيكاغا	geonames	
+4245	Umarkot	PK	عمركوت	review	
+4246	León	NI	ليون	geonames	لئون
+4262	Navoiy	UZ	نوائي	review	ناوائي
+4263	Syracuse	US	سيراكيوز	geonames	سائراكيوز
+4275	Godhra	IN	—	none	
+4276	Khemisset	MA	الخميسات	known	
+4277	Çanakkale	TR	جناق قلعة	review	
+4278	Torrance	US	تورانس	review	
+4282	Lévis	CA	ليفي	review	
+4285	Fresnillo	MX	فريسنيو	review	فرسنيلو
+4289	Norwich	GB	نوريتش	review	
+4291	Moriguchi	JP	موريغوتشي	geonames	
+4292	Amiens	FR	أميان	geonames	
+4298	Aalborg	DK	آلبورغ	geonames	
+4299	La Trinidad	PH	—	none	
+4306	Okinawa	JP	أوكيناوا	review	
+4312	Rybnik	PL	ريبنيك	geonames	ربنيك
+4315	Tuzla	BA	توزلا	geonames	تزلا
+4322	Inezgane	MA	إنزكان	known	
+4328	Chhatarpur	IN	—	none	
+4339	Facatativá	CO	فاكاتاتيفا	review	فاكاتاتيوا
+4342	Myingyan	MM	ماينغيان	geonames	ماينجيان
+4343	Kamālshahr	IR	كمال شهر	review	
+4350	Bondoukou	CI	بوندوكو	review	
+4352	Tarragona	ES	تاراغونا	review	
+4367	Asaka	JP	أساكا	review	
+4372	Īlām	IR	إيلام	review	الام
+4376	Fullerton	US	فوليرتون	geonames	
+4378	Norilsk	RU	نوريلسك	geonames	نورلسك
+4381	Mtwara	TZ	متوارا	geonames	امتوارا
+4386	Qeładizê	IQ	قلعة دزة	known	
+4391	Buea	CM	بويا	geonames	بوئيا
+4405	Ayacucho	PE	أياكوتشو	geonames	
+4406	Torbat-e Ḩeydarīyeh	IR	تربت حيدرية	review	
+4408	Chamartín	ES	تشامارتين	review	
+4409	Şaḩam	OM	صحم	known	
+4418	Shinyanga	TZ	شينيانغا	review	
+4438	Şabāḩ as Sālim	KW	صباح السالم	geonames	
+4449	Kousséri	CM	كوسيري	review	
+4456	Sarh	TD	صارح	geonames	
+4461	Altamira	BR	ألتاميرا	review	
+4462	Naga	PH	—	none	
+4467	Metairie	US	ميتيري	review	
+4474	Ksar El Kebir	MA	القصر الكبير	known	
+4480	Bertoua	CM	بيرتوا	geonames	برتوا
+4481	Jacmel	HT	جاكميل	review	جكمل
+4482	Srikakulam	IN	سريكاكولام	review	سريكاكولم
+4487	Resende	BR	ريزيندي	review	ريسندي
+4495	Mandya	IN	مانديا	letters	
+4502	Negombo	LK	نيغومبو	review	نجومبو
+4505	Wuyishan	CN	—	none	
+4512	Foggia	IT	فودجا	review	
+4519	Dawei	MM	داوي	geonames	داوئي
+4524	Marīvān	IR	مريوان	review	
+4533	Būsh	EG	ناصر	known	
+4538	West Valley City	US	ويست فالي سيتي	geonames	
+4558	Dayton	US	دايتون	geonames	
+4566	Pyay	MM	—	none	
+4567	Rabak	SD	ربك	known	رباك
+4570	Tyre	LB	صور	known	الصور
+4572	Andīmeshk	IR	أنديمشك	review	
+4578	Hinthada	MM	هنثادا	geonames	
+4585	Mīāndoāb	IR	مياندوآب	review	
+4587	Laghouat	DZ	الأغواط	known	اغواط
+4594	El Geneina Fort	SD	الجنينة	known	
+4606	Warren	US	وارين	geonames	
+4624	Sinnūris	EG	سنورس	known	
+4626	Milagro	EC	ميلاغرو	geonames	
+4629	Thornton	US	ثورنتون	geonames	
+4630	Valdivia	CL	فالديفيا	geonames	بالديبيا
+4631	Olmaliq	UZ	ألماليق	review	
+4633	High Wycombe	GB	هاي ويكومب	review	هاي وايكام
+4648	Dunedin	NZ	دنيدن	review	دانيدين
+4651	Schaerbeek	BE	سخاربيك	review	
+4655	Silifke	TR	سيليفكي	review	سلوكيه
+4657	Langley	CA	لانغلي	geonames	
+4665	Gloucester	GB	غلوستر	geonames	جلوستر
+4673	Bettiah	IN	بيتياه	letters	
+4680	Sterling Heights	US	ستيرلينغ هايتس	geonames	
+4681	Surat Thani	TH	سورات ثاني	review	سورات تاني
+4682	Fürth	DE	فورت	geonames	فرته
+4690	Bielany	PL	بيلاني	review	بيلانه
+4695	Abiko	JP	أبيكو	review	
+4696	Kadoma	JP	كادوما	geonames	
+4700	Kāshmar	IR	كاشمر	letters	
+4710	Onomichi	JP	أونوميتشي	letters	
+4711	Denton	US	دينتون	geonames	
+4712	Etah	IN	—	none	
+4724	Ho	GH	—	none	
+4726	Lào Cai	VN	لاو كاي	geonames	لائو كاي
+4728	Udon Thani	TH	أودون ثاني	review	اودون تاني
+4733	Zipaquirá	CO	—	none	
+4734	Jīroft	IR	جيرفت	letters	
+4735	Cedar Rapids	US	سيدار رابيدز	geonames	
+4744	Roseville	US	روزفيل	geonames	
+4747	Sīdī Ḥusayn	TN	سيدي حسين	known	
+4751	Colchester	GB	كولشيستر	geonames	كولتشيستر
+4754	Chaman	PK	تشمن	review	
+4762	Tottenham	GB	توتنهام	geonames	تاتنهام
+4764	Aley	LB	عاليه	known	
+4766	Tychy	PL	تيشي	letters	
+4769	Mardin	TR	ماردين	geonames	ماردن
+4781	Deoria	IN	ديوريا	letters	
+4785	Sherbrooke	CA	شيربروك	geonames	شربروك
+4791	Thousand Oaks	US	ثاوزند أوكس	review	تاوزند اوكس
+4794	Győr	HU	جيور	review	
+4797	Quibdó	CO	كيبدو	geonames	قيبدو
+4809	Zacatecas	MX	ساكاتيكاس	geonames	
+4813	Bingöl	TR	بينغول	geonames	
+4818	Stamford	US	ستامفورد	geonames	
+4823	Magelang	ID	ماغيلانغ	review	
+4834	Besançon	FR	بيزانسون	review	بزانسون
+4835	Lugazi	UG	—	none	
+4841	Al Manāqil	SD	المناقل	known	
+4844	Manzanillo	CU	منزانيلو	letters	
+4848	Rionegro	CO	—	none	
+4849	Shache	CN	—	none	
+4851	Khanna	IN	كهنا	letters	
+4852	Koidu	SL	كويدو	geonames	
+4853	Norman	US	نورمان	review	
+4861	Seto	JP	سيتو	geonames	
+4877	Wau	SS	واو	geonames	واؤ
+4880	Athens	US	أثينس	review	
+4881	Amaigbo	NG	أمايغبو	review	امايقبو
+4883	Chiang Mai	TH	—	none	
+4892	Mataró	ES	ماتارو	geonames	
+4905	Simi Valley	US	سيمي فالي	geonames	سمي ويلي
+4910	La Victoria	VE	لا فيكتوريا	review	
+4917	Lalitpur	IN	—	none	
+4919	Maxixe	MZ	ماكسيكسي	geonames	
+4924	Iizuka	JP	إيزوكا	review	
+4931	Ālā'ĕr	CN	—	none	
+4940	Topeka	US	توبيكا	geonames	
+4946	Les Cayes	HT	لي كاي	review	لي سائيس
+4960	Jagdalpur	IN	—	none	
+4963	Mailsi	PK	ميلسي	review	تصيل ميلسي
+4966	Karabük	TR	كارابوك	geonames	
+4968	Tsuruoka	JP	تسوروكا	geonames	
+4971	Uruma	JP	أوروما	review	
+4972	Debre Tabor	ET	ديبري تابور	geonames	دبره تابور
+4973	Sakiet ed Daier	TN	ساقية الدائر	known	
+4982	Dokri	PK	دوكري	review	دكري
+4984	Az Zulfī	SA	الزلفي	geonames	
+4985	Sultan Kudarat	PH	سلطان قدرت	letters	
+4992	San Francisco de Macorís	DO	سان فرانسيسكو دي ماكوريس	geonames	سان فرانسسكو دي ماكوريس
+5002	Ağrı	TR	أغري	geonames	
+5004	Bến Tre	VN	بن تري	geonames	بن تره
+5006	New Mirpur City	PK	ميربور	review	
+5022	Dārjiling	IN	—	none	
+5056	Hoima	UG	هويما	letters	
+5070	Recklinghausen	DE	ريكلينغهاوزن	review	
+5075	Amherst	US	أمهرست	review	
+5077	Shahr-e Ṣadrā	IR	صدرا	review	
+5079	Burton upon Trent	GB	—	none	
+5100	San Pedro de la Paz	CL	—	none	
+5102	Lahti	FI	لاهتي	geonames	لاختي
+5105	Siracusa	IT	سرقوسة	geonames	
+5106	Mubende	UG	موبيندي	letters	
+5107	Stara Zagora	BG	ستارا زاغورا	geonames	
+5109	Alberton	ZA	البرتون	letters	
+5112	Ekibastuz	KZ	إكيباستوز	review	
+5117	Bhadrak	IN	بهادراك	letters	
+5122	Sawai Madhopur	IN	—	none	
+5132	Berkeley	US	بيركيلي	geonames	
+5135	West Palm Beach	US	ويست بالم بيتش	geonames	
+5140	El Mourouj	TN	المروج	known	
+5141	Ţūz Khūrmātū	IQ	طوزخورماتو	known	توز خورماتو
+5142	Trento	IT	ترينتو	geonames	ترنتو
+5158	Fernando de la Mora	PY	فيرناندو دي لا مورا	geonames	فرناندو دلا مورا
+5165	International City	AE	المدينة العالمية	known	
+5166	Dubai Marina	AE	مرسى دبي	known	دبي مارينا
+5168	Nabatîyé et Tahta	LB	النبطية	known	النبطية والطهطا
+5171	Orekhovo-Zuyevo	RU	أوريخوفو-زويفو	geonames	اوريخوو زوئيوو
+5175	Madhyapur Thimi	NP	—	none	
+5179	Bottrop	DE	بوتروب	review	
+5182	Malindi	KE	ماليندي	geonames	
+5184	Rize	TR	ريزة	review	
+5185	Almirante Tamandaré	BR	ألميرانتي تامانداري	review	آلميرانته تامانداره
+5188	Leiden	NL	لايدن	geonames	
+5191	Bergedorf	DE	بيرغيدورف	review	
+5192	Sambrial	PK	سمبريال	letters	
+5201	Īz̄eh	IR	إيذه	review	
+5202	Nazilli	TR	نازيلي	letters	
+5205	Lira	UG	ليرا	letters	
+5217	Madhavaram	IN	مدهاوارام	letters	
+5224	Huaraz	PE	هواراز	review	اواراز
+5229	Barshi	IN	بارسي	geonames	
+5237	Bandar-e Anzalī	IR	بندر أنزلي	review	
+5243	Iguala de la Independencia	MX	—	none	
+5245	Zomba	MW	زومبا	letters	
+5247	Malita	PH	ماليتا	letters	
+5258	Setúbal	PT	سيتوبال	geonames	ستوبال
+5268	San Rafael	AR	سان رافائيل	geonames	سان رافائل
+5272	Narmadapuram	IN	نارمادابورام	review	
+5273	Amreli	IN	أمريلي	review	امرلي
+5285	Jalingo	NG	جالينغو	review	
+5293	Achinsk	RU	أتشينسك	geonames	
+5302	Narasaraopet	IN	—	none	
+5307	Kadoma	ZW	كادوما	letters	
+5314	Heroica Guaymas	MX	—	none	
+5319	Kroonstad	ZA	كرونستاد	letters	
+5332	Dąbrowa Górnicza	PL	—	none	
+5353	Azamgarh	IN	—	none	
+5357	Taldykorgan	KZ	تالديكورغان	geonames	
+5360	Al Majaz	AE	المجاز	known	
+5363	Yelahanka	IN	يلهانكا	letters	
+5365	Chittorgarh	IN	شيتورغاره	geonames	شيتورجاره
+5369	Rouen	FR	روان	geonames	
+5371	Westminster	US	ويستمنستر	review	
+5378	Digos	PH	—	none	
+5380	Aïn Beïda	DZ	عين البيضاء	known	
+5381	Shahre Jadide Andisheh	IR	أنديشه	review	
+5382	Andīsheh	IR	أنديشه	review	
+5388	Round Rock	US	راوند روك	geonames	
+5420	Uzhhorod	UA	—	none	
+5421	Kasese	UG	كاسيسي	letters	
+5423	Arvada	US	أرفادا	geonames	
+5430	Beaumont	US	بومونت	geonames	
+5432	Sanxia	TW	سانشيا	review	سانشيا ضلع
+5438	Lasnamäe	EE	لاسناماي	letters	
+5440	Amasya	TR	أماصيا	geonames	آماسيه
+5459	Giridih	IN	—	none	
+5470	Springfield	US	سبرينغفيلد	review	
+5472	Guadalajara de Buga	CO	—	none	
+5475	Pardīs	IR	—	none	
+5477	Downey	US	داوني	geonames	
+5481	Hatsukaichi	JP	—	none	
+5490	Akishima	JP	أكيشيما	geonames	
+5494	Worthing	GB	وورثينغ	review	
+5499	Wardha	IN	وردها	letters	
+5501	Pattoki	PK	—	none	
+5506	Songyuan	CN	—	none	
+5528	Bagrām	AF	باغرام	review	
+5529	Chesterfield	GB	تشيسترفيلد	review	
+5533	Fairfield	US	فيرفيلد	geonames	
+5537	Taourirt	MA	تاوريرت	known	
+5545	Jönköping	SE	يونشوبينغ	geonames	
+5554	Bushwick	US	بوشويك	review	
+5559	Bouskoura	MA	بوسكورة	known	
+5563	Kisii	KE	كيسي	letters	
+5578	Laoag	PH	—	none	
+5584	Port Blair	IN	—	none	
+5585	Minatitlán	MX	ميناتيتلان	letters	
+5592	West Jordan	US	ويست جوردان	geonames	
+5593	Bagalkot	IN	باغالاكوت	geonames	باجالاكوت
+5599	Bou Saâda	DZ	بوسعادة	known	بلد السعادة
+5601	Qūchān	IR	قوجان	review	
+5610	Terrebonne	CA	تيربون	geonames	
+5619	Mulhouse	FR	ميلوز	geonames	
+5620	Al Fqih Ben Çalah	MA	الفقيه بن صالح	known	
+5622	Beau Bassin-Rose Hill	MU	بو باسين - روز هيل	geonames	
+5623	Tuscaloosa	US	توسكالوسا	geonames	
+5627	Mbale	UG	مبالي	letters	
+5648	Lowell	US	لوويل	geonames	
+5658	Antioch	US	أنتيوك	geonames	
+5663	Masindi	UG	ماسيندي	letters	
+5673	Manchester	US	مانشستر	geonames	مانتشستر
+5676	Geylang	SG	—	none	
+5678	Bender	MD	بيندر	geonames	بندر
+5679	Mbombela	ZA	نيلسبرويت	geonames	مبومبيلا
+5685	Temecula	US	تيميكولا	geonames	
+5688	Qal‘at Sukkar	IQ	قلعة سكر	known	
+5698	Sutton Coldfield	GB	ساتن كولدفيلد	letters	
+5701	Kecskemét	HU	—	none	
+5702	Seversk	RU	سيفيرسك	review	سورسك
+5704	Murrieta	US	مورريتا	geonames	
+5709	Centennial	US	سينتينيال	geonames	
+5716	Dchira El Jihadia	MA	الدشيرة الجهادية	known	
+5722	Arzamas	RU	أرزاماس	geonames	
+5730	San Juan	AR	سان خوان	geonames	سان جوآن
+5736	Leninsk-Kuznetsky	RU	لينينسك كوزنيتسكي	review	ليننسك كوزنيتسكي
+5740	Thunder Bay	CA	ثاندر باي	geonames	
+5745	Waterbury	US	واتربوري	geonames	
+5747	Boulogne-Billancourt	FR	بولون-بيانكور	geonames	بولوني بيانكور
+5752	Mascara	DZ	معسكر	known	مسكره
+5760	West Covina	US	ويست كوفينا	geonames	
+5764	Baghlān	AF	بغلان	geonames	باغلان
+5767	Trincomalee	LK	ترينكومالي	geonames	ترنكومالي
+5774	North Charleston	US	نورث تشارلستون	geonames	
+5777	Abu Gharaq	IQ	أبي غرق	known	
+5780	Birnin Kebbi	NG	بيرنين كيبي	geonames	برنن كبي
+5781	Santa Cruz	PH	سانتا كروز	letters	
+5787	Douliu	TW	دوليو	letters	
+5789	Catbalogan	PH	—	none	
+5798	Pompano Beach	US	بومبانو بيتش	review	بومبانو سيتي
+5806	Maidstone	GB	ميدستون	review	ميدنستون
+5808	Umm Qaşr	IQ	أم قصر	known	
+5812	Chālūs	IR	جالوس	review	
+5826	Thohoyandou	ZA	—	none	
+5836	Bedford	GB	بيدفورد	geonames	
+5845	Kotri	PK	—	none	
+5861	Mīāneh	IR	ميانه	letters	
+5869	Mingachevir	AZ	مينغاتشفير	review	
+5875	Sydney	CA	سيدني	geonames	
+5878	Khurja	IN	خورجه	letters	
+5879	Mati	PH	ماتي	letters	
+5882	Funchal	PT	فونشال	geonames	
+5902	Coatepeque	GT	—	none	
+5905	'Ākra	IQ	عقرة	known	
+5909	San Justo	AR	سان خوستو	geonames	
+5921	Slovyansk	UA	سلوفيانسك	geonames	اسلوفيانسك
+5945	Hidalgo del Parral	MX	—	none	
+5947	Jena	DE	يينا	geonames	جينا
+5950	Gera	DE	غيرا	review	
+5954	Angoche	MZ	أنغوتشي	geonames	
+5955	Depok	ID	ديبوك	known	
+5969	Abreu e Lima	BR	أبريو إي ليما	review	
+5979	Oued Zem	MA	وادي زم	known	واد زم
+5985	El Kelaa des Srarhna	MA	قلعة السراغنة	known	
+5991	Woking	GB	ووكينغ	review	
+5992	Roorkee	IN	روركي	geonames	
+5994	Yuxi	CN	—	none	
+5999	Berbérati	CF	بربيراتي	geonames	برباراتي
+6003	Male	MV	ماليه	known	
+6004	El Cajon	US	إل كاهون	review	ال كاجون
+6006	Piacenza	IT	بياتشنزا	review	
+6007	Gardez	AF	كرديز	review	
+6017	Moers	DE	مويرس	geonames	مئرس
+6019	Buzău	RO	بوزاو	geonames	بوزاؤ
+6023	Francistown	BW	فرانسيستاون	geonames	
+6038	Kashipur	IN	—	none	
+6040	West Bromwich	GB	ويست بروميتش	geonames	
+6045	Kharian	PK	—	none	
+6046	Bendigo	AU	بينديغو	geonames	
+6054	Liberec	CZ	ليبيريتس	geonames	لبريك
+6065	Xincheng	CN	—	none	
+6067	Pasrur	PK	—	none	
+6072	Erlangen	DE	إرلنغن	review	
+6080	Edison	US	إديسون	review	
+6084	La Vega	DO	لافيغا	geonames	لا ويغا
+6089	Apatzingán	MX	—	none	
+6109	Nakhon Si Thammarat	TH	ناخون سي تامارات	review	ناكهون سي تهامارات
+6114	Kot Radha Kishan	PK	كوت رادها كشن	geonames	
+6123	Wilmersdorf	DE	فيلمرسدورف	review	ويلمرسدرف
+6129	Zonguldak	TR	زونغولداق	geonames	
+6136	Worcester	GB	ووستر	review	وركستر
+6141	Bath	GB	باث	geonames	
+6142	Sidi Slimane	MA	سيدي سليمان	known	
+6146	South Bend	US	ساوث بند	geonames	
+6152	Khanty-Mansiysk	RU	خانتي-مانسييسك	geonames	خانتي مانسيئسك
+6153	Isulan	PH	إسولان	review	
+6155	Mbaké	SN	مباكي	review	امباكه
+6156	Pavlohrad	UA	—	none	
+6168	Albany	US	ألباني	geonames	
+6173	Gillingham	GB	جيلينغهام	review	
+6176	Ocaña	CO	أوكانيا	review	
+6186	New Bedford	US	نيو بدفورد	geonames	
+6187	Lāhījān	IR	لاهيجان	letters	
+6191	Jolo	PH	جولو	letters	
+6194	Elbasan	AL	إلباسان	review	
+6227	Masjed Soleymān	IR	مسجد سليمان	letters	
+6233	Klagenfurt am Wörthersee	AT	كلاغنفورت أم فيرترسي	geonames	
+6236	Gangtok	IN	—	none	
+6242	Renton	US	رينتون	geonames	
+6254	Qaşr Bin Ghashīr	LY	قصر بن غشير	known	
+6267	Shahrak-e Pardīsān	IR	برديسان	review	
+6269	Tājūrā’	LY	تاجوراء	known	
+6275	Raja Jang	PK	—	none	
+6281	Sakiet ez Zit	TN	ساقية الزيت	known	
+6282	al-Yarmūk	SY	مخيم اليرموك	known	
+6291	Bislig	PH	—	none	
+6293	Dipalpur	PK	—	none	
+6307	Zelenodolsk	RU	زيلينودولسك	geonames	
+6314	Santiago de Compostela	ES	سانتياغو دي كومبوستيلا	geonames	سانتياجو دي كومبوستيلا
+6315	Roubaix	FR	روبيه	geonames	روبه
+6320	Kāsganj	IN	—	none	
+6322	Hualien City	TW	هوالين	letters	
+6335	Guercif	MA	جرسيف	known	
+6341	Bhola	BD	بهولا	review	ضلع بهولا
+6347	Zárate	AR	زاراتي	geonames	
+6349	Kohima	IN	كوهيما	letters	
+6350	Richmond Hill	US	ريتشموند هيل	review	
+6354	Pandharpur	IN	—	none	
+6357	Burzaco	AR	بورزاكو	review	بورساكو
+6364	Kaiserslautern	DE	كايزرسلاوترن	review	
+6367	Thimphu	BT	تيمفو	geonames	
+6378	Cárdenas	CU	—	none	
+6381	Serov	RU	سيروف	geonames	سروف
+6382	Habboûch	LB	حبوش	geonames	
+6388	League City	US	ليغ سيتي	geonames	ليج سيتي
+6389	Flint	US	فلينت	geonames	
+6390	Silvassa	IN	سيلفاسا	review	سيلواسا
+6400	Allen	US	ألين	geonames	
+6402	Aïn Oussera	DZ	عين وسارة	known	
+6413	Dar‘ā	SY	درعا	known	أذرعات
+6417	Trelew	AR	تريليو	geonames	ترلئو
+6420	Kâhta	TR	كاهتا	geonames	كاختا
+6423	Dorchester	US	دورتشستر	review	
+6426	Temixco	MX	تيميكسكو	review	تميكسكو
+6429	Catarman	PH	كاتارمان	letters	
+6437	Oulad Teïma	MA	أولاد تايمة	known	
+6441	Rochdale	GB	روتشديل	review	
+6443	Jérémie	HT	جيريمي	letters	
+6446	Parand	IR	—	none	
+6450	Amalner	IN	أمالنر	review	آمل نير
+6452	Luján	AR	لوخان	geonames	لوجان
+6456	Villa Alemana	CL	فيلا أليمانا	review	ويا آلمانا
+6457	Brikama	GM	بريكاما	letters	
+6459	Tellicherry	IN	تالاسيري	review	تالاسري
+6463	Mission Viejo	US	ميشن فيخو	review	
+6466	Manjeri	IN	مانجيري	review	منجيري
+6468	Messaad	DZ	مسعد	known	
+6469	Escalante	PH	إسكالانتي	review	
+6475	Dijkot	PK	—	none	
+6478	Bekobod	UZ	بيك آباد	letters	
+6487	Villa Mercedes	AR	فيلا مرسيدس	geonames	
+6488	Ben Guerir	MA	ابن جرير	known	
+6493	Dogonbadan	IR	—	none	
+6496	Lawton	US	لوتون	geonames	
+6504	Estelí	NI	إستيلي	review	استلي
+6505	Soligorsk	BY	ساليهورسك	letters	
+6508	South Gate	US	ساوث غيت	review	
+6510	Caloundra	AU	كالوندرا	letters	
+6523	Sparks	US	سباركس	geonames	
+6525	Cáceres	ES	كاسيريس	review	قشرش
+6531	Ouislane	MA	ويسلان	known	
+6532	Hemel Hempstead	GB	هيميل هيمبستيد	geonames	
+6542	Río Gallegos	AR	ريو غاليغوس	geonames	
+6555	Cipolletti	AR	سيبوليتي	review	
+6557	Burdur	TR	بوردور	geonames	بردود
+6564	Tiruchengode	IN	—	none	
+6565	Amozoc de Mota	MX	آموسوك دي موتا	letters	
+6566	Brockton	US	بروكتون	geonames	
+6568	Mons	BE	مونس	geonames	
+6577	San Fernando	ES	سان فرناندو	geonames	
+6579	Federal Way	US	فيدرال واي	geonames	
+6583	Lindi	TZ	ليندي	geonames	لندي
+6584	Lee's Summit	US	ليز ساميت	geonames	
+6602	Rawad	TN	رواد	known	
+6605	Spokane Valley	US	سبوكان فالي	geonames	
+6608	Parli Vaijnāth	IN	—	none	
+6610	Alkmaar	NL	ألكمار	geonames	
+6615	Leskovac	RS	ليسكوفاتس	geonames	لسكواس
+6616	Behshahr	IR	بهشهر	review	
+6618	Tiflet	MA	تيفلت	known	
+6625	Mainpuri	IN	—	none	
+6629	Roswell	US	روزويل	geonames	
+6645	Yilan	TW	—	none	
+6653	Fall River	US	فول ريفر	geonames	
+6660	Lawrence	US	لورانس	geonames	
+6661	Gambat	PK	—	none	
+6664	The Woodlands	US	ذا وودلاندز	geonames	
+6668	West Albany	US	ويست ألباني	review	
+6680	Quincy	US	كوينسي	geonames	
+6681	Aflou	DZ	أفلو	known	
+6682	Yala	TH	يالا	letters	
+6683	Dipolog	PH	—	none	
+6700	Hesperia	US	هيسبيريا	geonames	
+6706	Polatlı	TR	بولاتلي	review	
+6718	Râmnicu Vâlcea	RO	رامنيكو فالتشيا	review	
+6725	Lorca	ES	لوركا	geonames	
+6728	Jinja	UG	جينجا	geonames	جنجه
+6729	Nouméa	NC	نوميا	geonames	نومئا
+6735	La Marsa	TN	المرسى	known	
+6751	Magadan	RU	ماغادان	geonames	ماجادان
+6753	Beni Mered	DZ	بني مراد	known	
+6757	Akot	IN	أكوت	review	اكات
+6766	Njombe	TZ	نجومبي	geonames	نجومبه
+6774	Ratchaburi	TH	—	none	
+6778	Sendai	JP	ساتسوما سينداي	review	
+6782	Muğla	TR	موغلا	geonames	مغلا
+6793	Arden-Arcade	US	آردن آركيد	letters	
+6797	Rohri	PK	—	none	
+6798	Westminster	US	ويستمنستر	review	
+6801	Longmont	US	لونغمونت	geonames	
+6806	Muan	KR	موان	geonames	
+6811	Kabirwala	PK	كبير والا	letters	
+6827	Stevenage	GB	ستيفنيج	review	استيونج
+6836	Ratingen	DE	راتينغن	review	
+6838	Soran	IQ	سوران	known	
+6856	Marl	DE	مارل	letters	
+6864	Daisen	JP	دايسين	geonames	
+6872	Launceston	AU	لونسيستون	review	
+6875	Kunjah	PK	كنجاه	letters	
+6878	Lqoliaa	MA	القليعة	known	
+6879	Yulinshi	CN	—	none	
+6881	Al Badrashayn	EG	البدرشين	known	
+6882	Thakhèk	LA	ثاخيك	geonames	تاخك
+6884	Namyangju	KR	—	none	
+6887	Meridian	US	ميريديان	geonames	
+6888	San Leandro	US	سان ليندرو	geonames	
+6901	Mihara	JP	ميهارا	letters	
+6905	Moḩammadīyeh	IR	محمدية	review	
+6908	Nanaimo	CA	نانايمو	review	نانائمو
+6915	Guliston	UZ	كلستان	review	
+6925	Kirovo-Chepetsk	RU	كيروفو-تشيبيتسك	geonames	
+6926	Berdsk	RU	بيردسك	geonames	بردسك
+6932	Pollachi	IN	—	none	
+6935	El Khroub	DZ	الخروب	known	
+6937	Wajir	KE	واجير	letters	
+6942	Wembley	GB	ويمبلي	review	ومبلي
+6946	Dubai Silicon Oasis	AE	واحة دبي للسيليكون	known	
+6948	Cafunfo	AO	كافونفو	letters	
+6951	Roha	IN	روها	letters	
+6960	Dinga	PK	—	none	
+6966	Point Pedro	LK	—	none	
+6968	Avignon	FR	أفينيون	geonames	آوينيون
+6971	Grays	GB	—	none	
+6988	Murādnagar	IN	—	none	
+7006	Alīgūdarz	IR	—	none	
+7012	Hongseong	KR	هونغسيونغ	geonames	
+7020	Kūhdasht	IR	كوهدشت	letters	
+7022	Cruzeiro do Sul	BR	كروزيرو دو سول	letters	
+7046	Nuneaton	GB	نونيتون	review	نانيتون
+7047	Toms River	US	تامز ريور	letters	
+7049	Habiganj	BD	حبيغنج	geonames	حبيجنج
+7052	Rafaela	AR	رافاييلا	geonames	رافائلا
+7071	Norwalk	US	نورووك	review	
+7072	Waukegan	US	ووكيغان	review	
+7075	Berisso	AR	بيريسو	geonames	بريسو
+7078	Hawthorne	US	هوثورن	review	
+7087	Mobara	JP	موبارا	geonames	
+7091	Le Kram	TN	الكرم	known	
+7092	Hastings	NZ	هاستينغز	review	
+7097	Fort Smith	US	فورت سميث	geonames	فورت اسميت
+7099	North Vancouver	CA	نورث فانكوفر	review	
+7100	Suffolk	US	سوفولك	geonames	
+7107	Bais	PH	بايس	review	
+7108	Mogoditshane	BW	موقوديتشان	letters	
+7117	Yingge	TW	—	none	
+7123	Al-Tabqa	SY	الطبقة	known	الثورة
+7127	Redditch	GB	ريديتش	review	
+7134	Arecibo	PR	أريسيبو	geonames	آرسيبو
+7147	Kadugli	SD	كادقلي	known	
+7159	Junín	AR	خونين	review	
+7166	Whittier	US	ويتير	geonames	
+7169	Ben Gardane	TN	بن قردان	known	
+7172	Maghnia	DZ	مغنية	known	
+7175	Qaraçuxur	AZ	—	none	
+7184	Lund	SE	لوند	geonames	
+7186	Sefrou	MA	صفرو	known	
+7188	Menifee	US	مينيفي	geonames	
+7193	Houndé	BF	هوندي	geonames	هاندي
+7196	Tracy	US	تريسي	review	تراساي
+7197	Ad Douiem	SD	الدويم	known	
+7200	Bend	US	بيند	geonames	
+7212	San Ramón de la Nueva Orán	AR	أوران	review	
+7213	Ad Dawādimī	SA	الدوادمي	known	
+7216	Louis Trichardt	ZA	—	none	
+7224	Kasoa	GH	كاسوا	letters	
+7228	Nanterre	FR	نانتير	geonames	نانتر
+7233	Atlixco	MX	أتليكسكو	review	
+7236	Mayiladuthurai	IN	—	none	
+7243	Abū an Numrus	EG	أبو النمرس	known	
+7246	Toledo	ES	طليطلة	geonames	
+7261	Germantown	US	جيرمانتاون	geonames	
+7265	Clifton	US	كليفتون	review	
+7271	Dunkirk	FR	دونكيرك	geonames	دنكرك
+7276	Maduravoyal	IN	—	none	
+7281	Grimsby	GB	غريمسبي	review	
+7284	Cannock	GB	كانوك	letters	
+7286	Moncton	CA	مونكتون	geonames	
+7300	Dausa	IN	دوسه	letters	
+7314	Flensburg	DE	فلنسبورغ	geonames	
+7329	Arauca	CO	أراوكا	geonames	آراؤكا
+7330	El Bayadh	DZ	البيض	known	
+7335	Alhambra	US	ألهامبرا	geonames	
+7342	Ogden	US	أوغدن	geonames	
+7352	Maun	BW	ماون	geonames	ماؤن
+7357	Redwood City	US	ريدوود سيتي	review	
+7361	Mehestan	IR	مهستان	review	
+7365	Bellingham	US	بيلينغام	geonames	
+7370	Hingoli	IN	—	none	
+7373	Monte Chingolo	AR	مونتي شينغولو	geonames	
+7377	Mohammed Bin Zayed City	AE	مدينة محمد بن زايد	known	
+7379	Rukban	JO	الركبان	known	الرقبان
+7395	Konotop	UA	—	none	
+7407	Nakatsu	JP	ناكاتسو	geonames	
+7414	Akhisar	TR	آق حصار	review	
+7425	Fnidek	MA	الفنيدق	known	
+7427	East Norwalk	US	إيست نورووك	review	
+7432	Sunrise	US	صن رايز	review	
+7438	Nowy Sącz	PL	نووي سونتس	letters	
+7443	Karakol	KG	قره قول	geonames	
+7447	Ettadhamen	TN	التضامن	known	
+7467	Feni	BD	فيني	geonames	فئني
+7468	Udhampur	IN	—	none	
+7473	Reinickendorf	DE	راينيكندورف	review	
+7484	Hemet	US	هيميت	geonames	
+7490	Sliven	BG	سليفن	geonames	
+7492	South Shields	GB	ساوث شيلدز	review	ساوت شيلدز
+7493	Derry	GB	ديري	geonames	دري
+7497	Hamma Bouziane	DZ	حامة بوزيان	known	
+7510	Johns Creek	US	جونز كريك	geonames	
+7512	Mission	US	ميشن	geonames	
+7532	Wensu	CN	—	none	
+7534	Al-Khārijah	EG	الخارجة	known	
+7543	Mar del Tuyú	AR	مار ديل تويو	geonames	مار دل تويو
+7544	San Fernando	PH	—	none	
+7547	Ḩawsh ‘Īsá	EG	حوش عيسى	known	
+7553	Uccle	BE	أوكل	review	
+7555	David	PA	دافيد	review	داود
+7564	Norderstedt	DE	نوردرشتيت	geonames	نردراشتت
+7565	Fayetteville	US	فايتفيل	geonames	
+7566	Sioux City	US	سيوكس سيتي	geonames	
+7570	Shīrvān	IR	شيروان	letters	
+7584	Sidi Kacem	MA	سيدي قاسم	known	سدي قاسم
+7586	Halifax	GB	هاليفاكس	review	هليفكس
+7587	Torrevieja	ES	توريفييخا	review	تربيخا
+7601	Douar Hicher	TN	دوار هيشر	known	
+7604	Lake Forest	US	ليك فورست	review	
+7609	Merced	US	ميرسيد	geonames	
+7621	Troitsk	RU	ترويتسك	geonames	تروئتسك
+7622	Mādabā	JO	مادبا	known	
+7628	Colombes	FR	كولومب	geonames	
+7630	Longview	US	لونغفيو	geonames	
+7635	Caldas	CO	كالداس	letters	
+7645	Bryan	US	بريان	geonames	
+7649	Edmonton	GB	إدمونتون	review	
+7650	Westland	US	ويستلاند	geonames	
+7656	Gosport	GB	غوسبورت	review	
+7658	Le Tampon	RE	—	none	
+7668	Ashoknagar	IN	—	none	
+7671	Gwangju	KR	—	none	
+7672	Agboville	CI	—	none	
+7673	Villingen-Schwenningen	DE	فيلينغن-شفنينغن	geonames	
+7681	Mhow	IN	مهو	letters	
+7683	Bartın	TR	بارتين	geonames	بارتن
+7686	Al Khānkah	EG	الخانكة	known	
+7712	Farmington Hills	US	فارمنغتون هيلز	geonames	فارمنجتون هيلز
+7716	Mount Pleasant	US	مونت بليستانت	geonames	
+7743	Rockhampton	AU	روكهامبتون	geonames	
+7749	Largo	US	لارغو	geonames	لارجو
+7756	Aveiro	PT	أفيرو	geonames	آويرو
+7759	Rouissat	DZ	الرويسات	known	
+7767	Homestead	US	هومستيد	geonames	
+7771	Avondale	US	أفونديل	geonames	
+7778	Bargarh	IN	—	none	
+7784	Chatham	GB	تشاتام	review	
+7786	Tustin	US	توستين	geonames	
+7791	Khemis Miliana	DZ	خميس مليانة	known	
+7800	Mountain View	US	ماونتن فيو	geonames	مانتين ويو
+7802	Kairāna	IN	كيرانا	letters	
+7807	Somerville	US	سومرفيل	geonames	
+7813	Lawrence	US	لورانس	geonames	
+7818	Neumünster	DE	نيومنستر	letters	
+7826	Nyeri	KE	نييري	review	نيئري
+7831	Srikalahasti	IN	شري كالاهستي	letters	
+7841	Hajiawa	IQ	حاجي آوا	known	
+7851	Drobeta-Turnu Severin	RO	دروبيتا تورنو سيفيرين	geonames	اتلا دروبيتا ترنو
+7858	Medford	US	ميدفورد	geonames	
+7860	Zrenjanin	RS	—	none	
+7869	Kidapawan	PH	—	none	
+7886	Shadrinsk	RU	شادرينسك	geonames	شادرنسك
+7921	Būmahen	IR	بومهن	review	بوم هند
+7926	Netrakona	BD	نتركونا	letters	
+7938	Bistriţa	RO	بيستريتسا	geonames	بسترتسا
+7943	Coffs Harbour	AU	كوفس هاربور	geonames	
+7944	Chiang Rai	TH	—	none	
+7951	Avilés	ES	أفيليس	geonames	آبيلس
+7954	Gualeguaychú	AR	غواليغوايتشو	review	
+7958	Alameda	US	ألاميدا	geonames	
+7962	Arona	ES	أرونا	geonames	
+7968	Bhadohi	IN	بهدوهي	letters	
+7973	Town 'n' Country	US	تاون آند كانتري	review	تاون ان كانتري
+7974	Bellflower	US	بيلفلاوير	geonames	
+7979	Joensuu	FI	يوينسو	geonames	جوئنسو
+7980	Medininagar	IN	—	none	
+7982	Reutov	RU	ريوتوف	geonames	رئوتوف
+7985	Bandar-e Emam Khomeyni	IR	ميناء الإمام الخميني	geonames	بندر امام خميني
+7998	Southall	GB	ساوثهول	review	
+8001	Valvedditturai	LK	فالفتيثوري	geonames	
+8010	Daet	PH	دايت	letters	
+8016	Wa	GH	وا	letters	
+8020	Szombathely	HU	سومباتهاي	review	سمباتهي
+8026	Tanuku	IN	تنوكو	letters	
+8034	Springdale	US	سبرينغدل	geonames	
+8035	Luleå	SE	لوليو	geonames	لليه
+8043	Nchelenge	ZM	نشيلينغي	review	ريف نشيلنجي
+8053	Keningau	MY	كينينغاو	geonames	كينينجاو
+8083	Tsubame	JP	تسوبامي	geonames	
+8091	Mungyeong	KR	—	none	
+8093	Paisley	GB	بيزلي	review	
+8111	Putney	GB	بوتني	review	باتني
+8112	Karwar	IN	كاروار	review	كروار
+8115	Scranton	US	سكرانتون	geonames	
+8128	Auburn	US	أوبورن	geonames	
+8131	Dubai Festival City	AE	دبي فستيفال سيتي	known	
+8133	Hassi Bahbah	DZ	حاسي بحبح	known	
+8140	Shirpur	IN	—	none	
+8148	La Rochelle	FR	لا روشيل	geonames	لا روشل
+8151	Fishers	US	فيشرز	geonames	
+8153	Saint Joseph	US	سنت جوزف	letters	
+8166	La Louvière	BE	لا لوفيير	review	لا لووير
+8168	Pančevo	RS	—	none	
+8171	Rueil-Malmaison	FR	روي-مالميزون	geonames	روي ملمزون
+8182	Badagara	IN	—	none	
+8190	Crewe	GB	كرو	letters	
+8198	Antibes	FR	أنتيب	geonames	
+8217	Babahoyo	EC	باباويو	letters	
+8218	Midyat	TR	مديات	geonames	ضلع مديات
+8219	Lae	PG	لاي	geonames	
+8227	Ratnagiri	IN	—	none	
+8228	Mbabane	SZ	مبابان	geonames	امباباني
+8237	Bracknell	GB	براكنل	letters	
+8254	Arlington Heights	US	أرلينغتون هايتس	geonames	
+8257	Maymana	AF	ميمنة	geonames	ضلع ميمنه
+8267	Mashtūl as Sūq	EG	مشتول السوق	known	
+8273	Belovo	RU	بيلوفو	geonames	
+8288	Souk El Arbaa	MA	سوق الأربعاء	known	
+8297	Al Karama	AE	الكرامة	known	
+8298	Tezpur	IN	—	none	
+8302	Nevşehir	TR	نوشهر	geonames	نو شهر
+8309	Schiedam	NL	سخيدام	review	اسخيدام
+8313	Srivilliputhur	IN	—	none	
+8315	Bariq	SA	بارق	known	
+8322	East Kilbride	GB	إيست كيلبرايد	review	
+8323	Wyoming	US	وايومنغ	geonames	
+8324	Kruševac	RS	كروشيفاتس	geonames	
+8332	Loveland	US	لوفلاند	geonames	
+8335	Hove	GB	هوو	letters	
+8339	Virac	PH	فيراك	review	
+8342	Bismarck	US	بيسمارك	geonames	
+8343	Basyūn	EG	بسيون	known	
+8357	Aprilia	IT	أبريليا	geonames	
+8362	Jaora	IN	—	none	
+8363	Bethlehem	US	بيثلهيم	review	
+8370	Albany	US	ألباني	geonames	
+8381	Aylesbury	GB	أيلزبري	geonames	
+8383	Bhalwal	PK	بهلوال	geonames	
+8385	Helmond	NL	هيلموند	geonames	هلموند
+8388	Alicia	PH	أليسيا	review	
+8389	Schaumburg	US	شامبورغ	geonames	
+8400	Asbest	RU	أسبيست	geonames	آسبست
+8407	Brownsville	US	براونزفيل	letters	
+8421	Iţsā	EG	إطسا	known	
+8426	Bolingbrook	US	بولينغبروك	review	
+8427	Yadgir	IN	—	none	
+8428	Bosaso	SO	بوصاصو	known	بوساسو
+8430	Kilifi	KE	كيليفي	letters	
+8435	Iowa City	US	آيوا سيتي	geonames	
+8440	Vélez-Málaga	ES	فيليث مالقة	review	
+8444	Missouri City	US	ميسوري سيتي	geonames	
+8449	Meshgīn Shahr	IR	—	none	
+8454	Béziers	FR	بيزييه	geonames	بزيه
+8462	Inuyama	JP	إنوياما	geonames	
+8465	Sarai Alamgir	PK	—	none	
+8468	Bocholt	DE	بوخولت	review	
+8472	Jonesboro	US	جونزبورو	geonames	جونزبرو
+8474	Kortrijk	BE	كورتريك	letters	
+8475	Youssoufia	MA	اليوسفية	known	
+8488	Bundaberg	AU	بوندابيرغ	review	
+8510	Virudhachalam	IN	—	none	
+8517	Târgu Jiu	RO	تارغو جيو	review	
+8536	Bonao	DO	بوناو	geonames	بوناؤ
+8539	Belek	TR	—	none	
+8541	Kadiyivka	UA	كاديفكا	review	
+8543	General Roca	AR	جنرال روكا	geonames	
+8552	Southfield	US	ساوثفيلد	geonames	
+8554	Pattukkottai	IN	—	none	
+8559	Ţāmiyah	EG	طامية	known	
+8565	Berdychiv	UA	بيرديتشيف	geonames	
+8566	Sihanoukville	KH	سيهانوكفيل	geonames	
+8570	Beled Hawo	SO	بلد حواء	known	
+8577	Balanga	PH	—	none	
+8578	San Juan de la Maguana	DO	سان خوان دي لا ماغوانا	geonames	
+8581	Rābigh	SA	رابغ	known	
+8591	Nanyuki	KE	نانيوكي	letters	
+8595	Chopda	IN	—	none	
+8607	Naro-Fominsk	RU	نارو-فومينسك	geonames	ناروفومنسك
+8610	Wusu	CN	—	none	
+8638	Abancay	PE	أبانكاي	geonames	
+8652	Sagay	PH	—	none	
+8661	Sault Ste. Marie	CA	سو ساينت ماري	geonames	
+8667	Larnaca	CY	لارنكا	geonames	لارناكا
+8670	Al Līth	SA	الليث	known	
+8674	Waukesha	US	ووكيشا	review	
+8676	Gouda	NL	غودا	review	خاودا
+8677	Sheopur	IN	—	none	
+8678	Channapatna	IN	—	none	
+8702	Yüksekova	TR	يوكسكوفا	geonames	ضلع يكسيكووا
+8705	Borås	SE	بوروس	geonames	بوراس
+8710	Bouar	CF	بوار	geonames	بؤار
+8722	Peckham	GB	بيكهام	review	
+8727	Madīnat as Sādāt	EG	مدينة السادات	known	
+8735	Silver Spring	US	سيلفر سبرينغ	review	
+8737	Qarasu	CN	—	none	
+8738	Tokmok	KG	توكموك	geonames	
+8740	Borongan	PH	—	none	
+8745	Oroquieta	PH	أوروكييتا	review	اوروكوئيتا
+8749	Zelenogorsk	RU	زيلينوغورسك	geonames	
+8752	Krishnagiri	IN	—	none	
+8758	Szolnok	HU	سولنوك	review	سلنوك
+8765	Tôlanaro	MG	تولاناروا	geonames	
+8768	Stargard	PL	ستارغارد	review	
+8773	Guasave	MX	—	none	
+8780	Khopoli	IN	—	none	
+8782	Centreville	US	سنترويل	letters	
+8785	Lafayette	US	لافاييت	geonames	
+8790	Passaic	US	باسيك	review	
+8795	Tenri	JP	تنري	review	
+8798	Sougueur	DZ	السوقر	known	
+8799	Redlands	US	ريدلاندس	geonames	
+8805	Celle	DE	تسيله	review	سله
+8808	Panjim	IN	—	none	
+8825	Uwajima	JP	أواجيما	review	
+8829	Lahraouyine	MA	الهراويين	known	
+8834	Södertälje	SE	سودرتاليا	geonames	سودتليا
+8842	Koppal	IN	—	none	
+8853	Chingford	GB	—	none	
+8863	Auraiya	IN	أورايا	review	
+8868	Halmstad	SE	هالمستاد	geonames	
+8872	Beloretsk	RU	بيلوريتسك	geonames	بلورتسك
+8882	Linares	MX	ليناريس	geonames	
+8885	Maidenhead	GB	ميدنهد	letters	
+8894	Anan	JP	أنان	geonames	
+8895	Martil	MA	مرتيل	known	
+8897	Gniezno	PL	—	none	
+8905	Şirvan	AZ	شيروان	review	سروان
+8913	Doğubayazıt	TR	دوغو بايزيد	review	دغو بايزيد
+8917	Stafford	GB	ستافورد	review	
+8924	Muncie	US	مونسي	geonames	
+8930	Khāliş	IQ	الخالص	known	خالص
+8931	Ayvalık	TR	أيفاليك	review	ايوالق
+8946	Izmayil	UA	إزمايل	review	ايزمائيل
+8971	Basavakalyan	IN	باساواكاليان	letters	
+8974	Las Piedras	UY	—	none	
+8977	Abū ‘Arīsh	SA	أبو عريش	known	
+8990	Frederick	US	فريدريك	geonames	
+8996	Mobārakeh	IR	مباركة	review	
+9000	Pittsburg	US	بيتسبورغ	geonames	بيتسبورج
+9006	Gujar Khan	PK	غوجر خان	review	
+9008	Xininglu	CN	—	none	
+9011	Ridgewood	US	ريدجوود	review	
+9021	Bargny	SN	—	none	
+9023	Verdun	CA	فيردان	review	
+9029	Union City	US	يونيون سيتي	geonames	
+9040	Mindelo	CV	مينديلو	geonames	مندلو
+9051	Ihnāsyā al Madīnah	EG	إهناسيا المدينة	known	
+9055	Royal Tunbridge Wells	GB	رويال تونبريدج ويلز	review	رويال تانبريج ولز
+9056	Walnut Creek	US	والنوت كريك	geonames	
+9088	Mount Vernon	US	ماونت فيرنون	geonames	
+9098	Aschaffenburg	DE	أشافنبورغ	geonames	
+9114	Maple Grove	US	مابل غروف	geonames	مابل جروف
+9118	Bīsalpur	IN	—	none	
+9125	Al Faḩāḩīl	KW	الفحيحيل	known	الفحاحيل
+9131	Söke	TR	سوكه	letters	
+9135	Wimbledon	GB	ويمبلدون	geonames	
+9137	Redondo Beach	US	ريدوندو بيتش	geonames	
+9138	Corby	GB	كوربي	letters	
+9139	Aïn Harrouda	MA	عين حرودة	known	
+9141	Langarūd	IR	—	none	
+9148	Neubrandenburg	DE	نويبراندنبورغ	review	
+9149	Artemisa	CU	أرتيميسا	geonames	آرتميسا
+9151	Stamford Hill	GB	ستامفورد هيل	review	
+9153	Bir el Djir	DZ	بئر الجير	known	
+9154	Bungoma	KE	—	none	
+9176	Belogorsk	RU	بيلوغورسك	geonames	
+9195	Deva	RO	ديفا	geonames	
+9210	Waldorf	US	والدورف	letters	
+9211	Dessau	DE	ديساو	geonames	دسائو
+9231	Glen Burnie	US	غلين بيرني	review	
+9233	Banepā	NP	—	none	
+9236	Jaisalmer	IN	جيسلمير	letters	
+9243	Paignton	GB	—	none	
+9248	Babati	TZ	باباتي	review	
+9254	Omīdīyeh	IR	أميدية	review	
+9259	Ixtapa-Zihuatanejo	MX	إكستابا زيواتانيخو	review	
+9275	Sangamner	IN	—	none	
+9279	South San Francisco	US	ساوث سان فرانسيسكو	review	
+9302	Washington	GB	واشنطن	review	
+9311	Nizhyn	UA	—	none	
+9312	Rockville	US	روكفيل	geonames	
+9317	Lincoln Park	US	لينكولن بارك	review	
+9319	Abū al Maţāmīr	EG	أبو المطامير	known	
+9325	Aleksin	RU	أليكسين	geonames	آلكسين
+9327	Sidi Aïssa	DZ	سيدي عيسى	known	
+9329	Saiki	JP	سايكي	geonames	
+9333	General Pico	AR	جنرال بيكو	review	
+9346	Trang	TH	—	none	
+9363	La Mohammedia	TN	المحمدية	known	
+9364	Jidd Ḩafş	BH	جد حفص	geonames	
+9374	Qaraqash	CN	—	none	
+9378	North Little Rock	US	نورث ليتل روك	geonames	
+9385	Smila	UA	سميلا	review	
+9386	Bayside	US	بايسايد	review	
+9401	Tōgane	JP	توغاني	review	
+9405	Bayonne	US	بايون	letters	
+9406	Brixton	GB	بريكستون	review	
+9408	Besbes	DZ	البسباس	known	
+9413	Bergen op Zoom	NL	بيرخن أوب زووم	geonames	
+9428	Cheria	DZ	الشريعة	known	
+9437	Oued Lill	TN	وادي الليل	known	
+9450	Johnson City	US	جونسون سيتي	geonames	
+9453	Ţurayf	SA	طريف	known	
+9454	Calapan	PH	—	none	
+9456	Kherson	UA	خيرسون	geonames	خرسون
+9460	Silvan	TR	سيلوان	review	
+9478	Tatabánya	HU	تاتابانيا	letters	
+9482	Ellicott City	US	إليكوت سيتي	review	
+9486	Finchley	GB	فينشلي	review	
+9491	Saint Charles	US	سانت تشارلز	review	
+9502	Wrexham	GB	ريكسهام	review	وركسام
+9516	Souq Sebt Oulad Nemma	MA	سوق السبت أولاد النمة	known	
+9527	Korba	TN	قربة	known	
+9533	Iganga	UG	—	none	
+9534	Al Manşūrah	QA	المنصورة	geonames	
+9535	Middletown	US	ميدلتاون	review	
+9536	Burām	SD	برام	known	
+9537	Dār Kulayb	BH	دار كليب	geonames	
+9538	Afgooye	SO	أفجوي	known	
+9543	Ellesmere Port Town	GB	—	none	
+9546	Fīrūzābād	IR	فيروز آباد	letters	
+9554	Torquay	GB	توركي	letters	
+9557	Pankow	DE	بانكوف	review	
+9558	Aïn M’Lila	DZ	عين مليلة	known	
+9559	Meleuz	RU	ميليوز	review	ملئوز
+9566	Herten	DE	هيرتن	geonames	هرتن
+9567	Jagraon	IN	—	none	
+9575	Kopargaon	IN	—	none	
+9576	Skhirate	MA	الصخيرات	known	
+9585	Belize City	BZ	مدينة بليز	geonames	بليز سيتي
+9586	Lala Musa	PK	لاله موسى	review	
+9590	Irpin	UA	—	none	
+9596	Lalmonirhat	BD	لالمونيرهات	geonames	لال منير هات
+9600	Ouezzane	MA	وزان	known	
+9607	Shawnee	US	شاوني	geonames	
+9608	Mecheria	DZ	المشرية	known	
+9612	Bāzār-e Yakāwlang	AF	—	none	
+9616	Cricklewood	GB	كريكلوود	review	
+9618	King Faisal Military City	SA	حفر الباطن	known	
+9620	Itauguá	PY	—	none	
+9624	Embu	KE	إمبو	review	
+9629	Khulm	AF	خلم	geonames	
+9630	Gitega	BI	جيتيغا	known	
+9633	Busia	UG	بوسيا	letters	
+9636	Azul	AR	أزول	geonames	آسول
+9640	Hita	JP	هيتا	geonames	
+9643	Tongaat	ZA	—	none	
+9649	Tecate	MX	تيكاتي	review	تكت
+9653	Khatauli	IN	خاتاولي	letters	
+9679	Lodi	US	لودي	geonames	
+9680	La Línea de la Concepción	ES	لا لينيا دي لا كونسيبسيون	review	
+9686	Haskovo	BG	هاسكوفو	geonames	خاسكوو
+9703	Bandar Seri Begawan	BN	بندر سري بكاوان	geonames	
+9709	Waterlooville	GB	واترلوويل	letters	
+9720	Kaposvár	HU	—	none	
+9728	Tuapse	RU	توابسه	review	
+9729	Alba Iulia	RO	ألبا يوليا	geonames	آلبا ايوليا
+9731	Skanes	TN	صقانس	known	
+9736	Madera	US	ماديرا	geonames	
+9746	Ali Mendjeli	DZ	علي منجلي	known	
+9748	West Des Moines	US	ويست دي موينز	geonames	
+9755	Ihnāsīyah	EG	إهناسيا الخضراء	known	
+9757	Chinnachowk	IN	—	none	
+9767	Nawalgarh	IN	—	none	
+9772	Kunnamkulam	IN	كونامكولم	letters	
+9774	Bognor Regis	GB	—	none	
+9776	Colón	CU	كولون	letters	
+9791	Machakos	KE	—	none	
+9796	Shendi	SD	شندي	known	
+9800	Georgetown	US	جورجتاون	geonames	
+9807	Kanchanaburi	TH	—	none	
+9810	Alpharetta	US	ألفاريتا	geonames	
+9820	Dédougou	BF	ديدوغو	geonames	
+9821	Bowling Green	US	بولينغ غرين	geonames	
+9825	Dundalk	US	دوندالك	review	
+9830	Užice	RS	—	none	
+9836	Nago	JP	ناغو	geonames	
+9843	Slatina	RO	سلاتينا	geonames	ستيئا
+9844	North Bergen	US	نورث بيرغن	review	
+9849	Great Yarmouth	GB	غريت يارموث	review	
+9855	Florence-Graham	US	فلورنس غراهام	review	
+9857	Waltham	US	والثام	geonames	
+9862	Garbsen	DE	غاربسن	review	
+9865	Margate	GB	مارغيت	review	
+9870	Mercedes	AR	مرسيدس	geonames	
+9871	West Hartford	US	ويست هارتفورد	review	
+9872	Kelaa Kebira	TN	القلعة الكبرى	known	
+9885	Tetovo	MK	تيتوفو	geonames	تتوفو
+9889	Rogers	US	روجرز	geonames	
+9893	Fredericton	CA	فريدريكتون	geonames	فردريكتون
+9912	Urla	TR	أورلا	review	
+9941	Moknine	TN	المكنين	known	
+9944	Ashford	GB	آشفورد	review	
+9951	Jupiter	US	جوبيتر	geonames	
+9957	Tiquipaya	BO	—	none	
+9959	Çubuk	TR	—	none	
+9963	Belebey	RU	بيليبي	geonames	
+9966	Wellington	US	ويلنغتون	geonames	
+9967	Sale	GB	سيل	letters	
+9969	Tonypandy	GB	—	none	
+9977	Acton	GB	أكتون	review	
+9982	North Miami	US	نورث ميامي	geonames	
+9987	Mohammadia	DZ	المحمدية	known	
+9988	Érd	HU	إيرد	review	
+9996	Benslimane	MA	ابن سليمان	known	
+10002	Tulare	US	تولاري	geonames	
+10004	Kogon Shahri	UZ	—	none	
+10008	Sopron	HU	شوبرون	geonames	
+10011	Berat	AL	بيرات	geonames	برات
+10016	Levallois-Perret	FR	لوفالوا-بيري	geonames	
+10023	Chidambaram	IN	—	none	
+10030	La Habra	US	لا هابرا	geonames	لا حابرا
+10034	Asakusa	JP	أساكوسا	geonames	
+10036	Yangambi	CD	يانغامبي	geonames	يانجامبي
+10039	Auburn	US	أوبورن	geonames	
+10043	Lār	IR	لار	review	
+10053	Meshkīn Dasht	IR	مشكين دشت	review	مشكين آباد
+10078	Zalaegerszeg	HU	—	none	
+10090	Kiryat Gat	IL	كريات غات	known	
+10095	Darāw	EG	دراو	known	
+10096	Beni Enzar	MA	بني أنصار	known	
+10097	Revda	RU	ريفدا	geonames	
+10123	Tríkala	GR	تريكالا	review	ترحاله
+10124	Kolea	DZ	القليعة	known	
+10125	Chambéry	FR	شامبيري	geonames	شامبري
+10132	Dmitrov	RU	دميتروف	geonames	دمتروف
+10135	Faqirwali	PK	فقيروالي	letters	
+10141	Alcoy	ES	ألكوي	geonames	
+10147	Malaybalay	PH	مالايبالاي	review	مالايبالائي
+10154	Burnsville	US	بورنسفيل	geonames	برنزويل
+10158	Monterey Park	US	مونتيري بارك	review	
+10159	Widnes	GB	ويدنز	letters	
+10170	Mdiq	MA	المضيق	known	
+10176	Sig	DZ	سيق	known	
+10180	Mushie	CD	موشي	geonames	
+10185	Neuilly-sur-Seine	FR	نويي-سور-سين	geonames	
+10195	Rocklin	US	روكلين	geonames	
+10198	Apatity	RU	أباتيتي	geonames	
+10200	Kesennuma	JP	كيسين-نوما	geonames	
+10202	Runcorn	GB	رانكورن	letters	
+10212	Horsens	DK	هورسينس	geonames	هورزنس
+10213	Banfield	AR	بانفيلد	geonames	
+10215	Biga	TR	—	none	
+10217	National City	US	ناشيونال سيتي	geonames	ناشنال سيتي
+10220	Bury	GB	بوري	review	بري
+10221	Dewsbury	GB	ديوسبري	review	دوزبري
+10226	Bangor	GB	بانغور	review	
+10232	Stupino	RU	ستوبينو	geonames	
+10234	Nekā	IR	نكا	review	
+10245	Sidi Bennour	MA	سيدي بنور	known	
+10252	Soroti	UG	سوروتي	letters	
+10255	Springfield	US	سبرينغفيلد	geonames	
+10257	Bethesda	US	بيثيسدا	geonames	
+10266	Terre Haute	US	تير هوت	geonames	
+10269	Tartagal	AR	تارتغال	geonames	
+10270	Vineland	US	فاينلاند	review	
+10273	Fort Portal	UG	—	none	
+10275	Troyes	FR	تروا	geonames	تروئي
+10282	Beckenham	GB	بكنهام	letters	
+10294	Towada	JP	تووادا	geonames	
+10298	Brentwood	US	برينتوود	geonames	
+10305	West Allis	US	ويست أليس	geonames	
+10308	Tynemouth	GB	تايموث	letters	
+10309	Akim Oda	GH	أكيم أودا	review	
+10312	Redmond	US	ريدموند	geonames	ردموند
+10331	Bristol	US	بريستول	geonames	
+10333	Gardena	US	غاردينا	geonames	جاردينا
+10337	Fethiye	TR	فتحية	geonames	
+10338	Bensalem	US	بنسالم	review	
+10339	District of Taher	DZ	الطاهير	known	
+10343	Midelt	MA	ميدلت	known	
+10371	Trinidad	CU	ترينيداد	letters	
+10374	Parkent	UZ	—	none	
+10379	Bandar-e Kangān	IR	—	none	
+10380	Vavuniya	LK	فافونيا	review	واوونيا
+10381	Ech Chettia	DZ	الشطية	known	
+10382	Rosenheim	DE	روزنهايم	review	رزنهايم
+10385	Stroud	GB	ستراود	review	
+10394	Ābyek	IR	—	none	
+10398	Halesowen	GB	هيلزاوون	letters	
+10399	La Mesa	US	لا ميسا	geonames	
+10403	Kuwait City	KW	مدينة الكويت	known	الكويت
+10414	Hurlingham	AR	هورلينغهام	geonames	
+10420	Chelsea	GB	تشيلسي	geonames	
+10436	Meriden	US	ميريديان	geonames	
+10451	Yamethin	MM	—	none	
+10459	North Lakhimpur	IN	—	none	
+10462	Brandenburg an der Havel	DE	براندنبورغ	review	
+10472	Békéscsaba	HU	—	none	
+10473	Rüsselsheim am Main	DE	روسلسهايم	geonames	روسلزهايم
+10479	Springfield	US	سبرينغفيلد	geonames	
+10480	Shegaon	IN	—	none	
+10484	Great Falls	US	غريت فولز	geonames	
+10485	Ksar el Boukhari	DZ	قصر البخاري	known	
+10490	Nag Hammâdi	EG	نجع حمادي	known	
+10501	Gobichettipalayam	IN	—	none	
+10505	Ferizaj	XK	فيريزاج	geonames	فريزاج
+10508	Esfarāyen	IR	إسفراين	review	
+10509	Drummondville	CA	دروموندفيل	review	دروموندويل
+10511	Sonsonate	SV	سونسونات	geonames	سنسناته
+10515	Huntington Park	US	هونتينغتون بارك	geonames	
+10525	Lancaster	US	لانكستر	review	
+10529	Narasapur	IN	—	none	
+10538	Craigavon	GB	—	none	
+10539	Aboisso	CI	أبويسو	review	ابوايسو
+10548	Idaho Falls	US	أيداهو فولز	geonames	
+10565	Langenfeld	DE	لانغنفيلد	review	
+10566	Al Warqaa	AE	الورقاء	known	
+10572	Dilling	SD	الدلنج	known	
+10578	San Francisco	AR	سان فرانسيسكو	geonames	سان فرانسسكو
+10589	Sarpsborg	NO	—	none	
+10594	Royal Oak	US	رويال أوك	geonames	
+10604	Brentwood	US	برينتوود	geonames	
+10606	Goz Beida	TD	قوز بيضة	geonames	قوز ألبيض
+10607	Gohad	IN	غوهاد	review	جوهاد
+10608	Golpāyegān	IR	—	none	
+10622	Benalmádena	ES	بينالمادينا	geonames	بنالمادنا
+10624	Ardakān	IR	أردكان	review	
+10628	Wallasey	GB	والاسي	letters	
+10629	Kamphaeng Phet	TH	—	none	
+10632	Thiruvarur	IN	تهرووارور	letters	
+10641	Brookline	US	بروكلين	geonames	بروكلاين
+10642	Novi	US	نوفي	geonames	
+10652	Ṣāleḥīeh	IR	صالحية	review	
+10660	Mnihla	TN	المنيهلة	known	
+10661	Carson City	US	كارسون سيتي	geonames	
+10673	Guerara	DZ	القرارة	known	
+10675	Woodland	US	ووودلاند	geonames	
+10682	Lehi	US	ليهي	geonames	
+10686	White Plains	US	وايت بلينس	geonames	
+10697	Fort Beaufort	ZA	—	none	
+10699	Arcadia	US	أركاديا	geonames	
+10700	Reston	US	رستون	letters	
+10712	Larbaâ	DZ	الأربعاء	known	
+10716	Trenčín	SK	ترينتشين	geonames	
+10717	Žižkov	CZ	—	none	
+10724	Sillod	IN	—	none	
+10729	Nikšić	ME	—	none	
+10732	Myaungmya	MM	—	none	
+10744	Lorient	FR	لوريان	letters	
+10752	Streatham	GB	ستريتهام	review	
+10755	Caucasia	CO	كاوكاسيا	letters	
+10756	Bowie	US	باوي	geonames	
+10763	Sarcelles	FR	سارسيل	geonames	سارسل
+10765	Acámbaro	MX	أكامبارو	review	
+10768	Pessac	FR	بيساك	review	
+10783	Al Wāsiţah	EG	الواسطى	known	
+10791	Bootle	GB	بوتل	letters	
+10793	Emin	CN	—	none	
+10799	Ksar	MR	لكصر	known	
+10800	Görlitz	DE	غورليتس	review	جورليتس
+10804	Stolberg	DE	شتولبرغ	geonames	
+10811	Harsīn	IR	هرسين	letters	
+10814	Bebington	GB	—	none	
+10818	Vénissieux	FR	فينيسيو	review	ونيسيو
+10820	Cergy	FR	سيرجي	geonames	
+10821	Ālbū Kamāl	SY	البوكمال	known	أبو كمال
+10849	Medford	US	ميدفورد	geonames	
+10850	Kidderminster	GB	كيدرمينستر	letters	
+10853	Morley	GB	مورلي	letters	
+10867	Garoowe	SO	غاروي	known	غاروه
+10881	Margate	US	مارغيت	geonames	مارجيت
+10885	Thanbyuzayat	MM	—	none	
+10888	Bergama	TR	برغاما	review	
+10891	Boufarik	DZ	بوفاريك	known	
+10892	Chitral	PK	تشيترال	review	
+10901	Anamur	TR	أنامور	geonames	
+10903	Pflugerville	US	بفلوغرفيل	geonames	بفلوجرفيل
+10914	Kāmyārān	IR	كامياران	letters	
+10916	Borūjen	IR	بروجن	review	امروجان
+10917	As Sawānī	LY	السواني	known	
+10922	Annaka	JP	أناكا	geonames	
+10923	Lunglei	IN	—	none	
+10924	Jahangira	PK	—	none	
+10933	Fountain Valley	US	فوونتين فالي	geonames	
+10934	Hoskote	IN	هوسكوتي	letters	
+10939	Stourbridge	GB	ستوربريدج	review	استاوربريج
+10945	Veszprém	HU	—	none	
+10957	Hattingen	DE	هاتينغن	review	
+10963	Livingston	GB	ليفينغستون	review	
+10967	Bobbili	IN	بوبيلي	review	بوبلي
+10972	Taunton	US	تونتون	geonames	
+10979	Battir	PS	بتير	known	
+10983	Chicopee	US	شيكوبي	geonames	
+10987	Kettering	GB	كيترينغ	review	
+11008	Oberá	AR	أوبيرا	review	اوبرا
+11020	Sukuta	GM	سوكوتا	letters	
+11040	Pul-e Khumrī	AF	بل خمري	review	
+11045	Caleta Olivia	AR	كاليتا أوليفيا	review	كالتا اوليويا
+11057	Kūt-e ‘Abdollāh	IR	كوت عبدالله	letters	
+11073	Paita	PE	—	none	
+11074	Kendale Lakes	US	كنديل ليكس	letters	
+11075	Smyrna	US	سميرنا	geonames	
+11089	Tiruvallur	IN	تيرووالور	letters	
+11092	Tirur	IN	تيرور	letters	
+11094	Kimilili	KE	كيميليلي	letters	
+11101	Hendersonville	US	هيندرسونفيل	geonames	
+11103	Melo	UY	ميلو	geonames	
+11119	Zvyahel	UA	زفياهل	review	زوياهل
+11130	Chumphon	TH	—	none	
+11135	Zarrīn Shahr	IR	زرين شهر	letters	
+11137	Rocky Mount	US	روكي ماونت	geonames	
+11141	Berrouaghia	DZ	البرواقية	known	
+11142	Tsévié	TG	سيفييه	geonames	
+11145	Aïn Touta	DZ	عين التوتة	known	
+11153	Serowe	BW	سيروي	geonames	
+11158	Kawm Ḩamādah	EG	كوم حمادة	known	
+11161	Hashtgerd	IR	—	none	
+11162	'Ārdamatā	SD	أردمتا	known	
+11163	My Drarga	MA	الدراركة	known	
+11167	Dakhla	MA	أكادير	known	
+11168	Świętochłowice	PL	شفينتوخوفيتسه	geonames	اشفينتوخوويتسه
+11192	Bellevue	US	بيليفيو	geonames	
+11201	Rîbniţa	MD	ريبنيتا	letters	
+11205	Shoreline	US	شورلين	geonames	
+11214	Ksar Hellal	TN	قصر هلال	known	
+11220	Tønsberg	NO	تونسبيرغ	geonames	
+11225	Bozüyük	TR	بوزويوك	letters	
+11237	Anderson	US	أندرسون	review	
+11248	Tamiami	US	تاميامي	letters	
+11249	Aïn Defla	DZ	عين الدفلى	known	عين الدفلة
+11250	Kas	SD	كاس	known	
+11262	Towson	US	تاوسن	letters	
+11264	Challakere	IN	—	none	
+11271	Drean	DZ	الذرعان	known	
+11279	Ābyek	IR	آبيك	letters	
+11290	Eqbālīyeh	IR	إقبالية	review	
+11294	Luang Prabang	LA	لوانغ برابانغ	geonames	
+11301	Jinotega	NI	خينوتيغا	review	
+11310	Reghaïa	DZ	الرغاية	known	
+11317	West Haven	US	ويست هيفن	geonames	
+11318	Miyakojima	JP	مياكوجيما	geonames	
+11319	Rosemead	US	روزميد	review	
+11324	Euskirchen	DE	أويسكيرشن	review	ائوسكيرش
+11330	Al Khafjī	SA	الخفجي	known	
+11334	San José de las Lajas	CU	سان خوسيه دي لاس لاخاس	geonames	سان جوسي دي لاس لاهاس
+11336	Jelgava	LV	يلجافا	geonames	
+11337	Mamoudzou	YT	مامودزو	known	
+11349	Mount Prospect	US	مونت بروسبكت	geonames	
+11360	Barry	GB	باري	review	
+11367	Odivelas	PT	أوديفيلاش	review	اوديولاس
+11380	Sihor	IN	سهور	letters	
+11381	Huacho	PE	هواتشو	geonames	
+11384	Belorechensk	RU	بيلوريتشينسك	geonames	
+11390	Chelghoum el Aïd	DZ	شلغوم العيد	known	
+11391	Deglur	IN	—	none	
+11394	Hamilton	GB	هاميلتون	review	هميلتون
+11403	Swedru	GH	سويدرو	review	اقونا سويدرو
+11411	Nelson	NZ	نيلسون	geonames	
+11412	Ain El Aouda	MA	عين العودة	known	
+11415	Sittingbourne	GB	—	none	
+11420	Normal	US	نورمال	geonames	
+11421	Ajaccio	FR	أجاكسيو	geonames	
+11426	Az̧ Z̧a‘āyin	QA	الضعاين	known	
+11434	Spring	US	سبرينغ	geonames	
+11436	Allapattah	US	—	none	
+11439	Dullewala	PK	دليوالا	letters	
+11443	Gravesend	GB	—	none	
+11457	Blue Springs	US	بلو سبرينغز	geonames	
+11460	Koumra	TD	كمرا	geonames	
+11477	Hacienda Heights	US	هاسيندا هايتس	review	
+11487	Kanakapura	IN	—	none	
+11491	Ozone Park	US	أوزون بارك	review	
+11496	Umred	IN	—	none	
+11501	Maisons-Alfort	FR	ميزون ألفور	geonames	مزون الفور
+11504	Huesca	ES	وشقة	geonames	
+11519	Domodedovo	RU	دوموديدوفو	geonames	دوموددوفو
+11520	Chenārān	IR	—	none	
+11521	Briarwood	US	—	none	
+11522	Eger	HU	—	none	
+11525	Pīshvā	IR	—	none	
+11531	Lakewood	US	ليكوود	review	
+11536	Ottapalam	IN	—	none	
+11540	Mongo	TD	مونقو	geonames	منقو
+11549	Wheaton	US	ويتون	geonames	
+11552	Assi Bou Nif	DZ	حاسي بونيف	known	
+11556	Charikar	AF	تشاريكار	review	
+11559	Blois	FR	بلوا	geonames	
+11563	Hoboken	US	هابوكن	letters	
+11564	Watsonville	US	واتسونفيل	geonames	
+11569	Miyoshi	JP	ميوشي	letters	
+11570	Anapa	RU	أنابا	geonames	
+11573	Frýdek-Místek	CZ	فريدك-ميستك	geonames	
+11592	Menemen	TR	مينيمن	letters	
+11595	Braintree	GB	براينتري	letters	
+11599	Brive-la-Gaillarde	FR	بريف لا غايارد	review	
+11609	Revere	US	ريفير	review	
+11621	West New York	US	ويست نيويورك	review	
+11625	Voi	KE	فوي	review	ووي
+11636	São Tomé	ST	ساو تومي	geonames	
+11651	Hell-Ville	MG	أندواني	geonames	
+11652	Arsikere	IN	أرسيكيري	review	ارسيكره
+11655	Phaltan	IN	—	none	
+11661	Tingo María	PE	—	none	
+11663	Silivri	TR	سيليفري	review	سلوري
+11681	Miryang	KR	—	none	
+11682	Fréjus	FR	فريجوس	review	
+11686	Al Sajaah	AE	الصجعة	known	
+11697	Ben Jerrar	MA	بن جرار	known	
+11699	Bitlis	TR	بدليس	geonames	بتليس
+11725	'Alī Ābād-e Katūl	IR	علي آباد كتول	review	
+11727	Verviers	BE	فيرفييه	review	
+11729	San José del Guaviare	CO	سان خوسيه ديل جوافيار	geonames	
+11736	Adilcevaz	TR	—	none	
+11743	Bandar-e Genāveh	IR	—	none	
+11747	Muadamiyat al-Sham	SY	معضمية الشام	known	
+11749	Delano	US	ديلانو	geonames	
+11752	West Sacramento	US	ويست ساكرامينتو	geonames	
+11760	Ergani	TR	إرغاني	review	
+11761	Perth Amboy	US	بيرث أمبوي	review	
+11762	Río Grande	AR	ريو غراندي	geonames	
+11771	Palapye	BW	—	none	
+11775	Kahnūj	IR	كهنوج	letters	
+11780	Southaven	US	ساوثهيفن	review	
+11782	Brentwood	GB	برنتوود	letters	
+11795	Lalian	PK	لاليان	letters	
+11799	Peabody	US	بيبودي	geonames	
+11809	DeSoto	US	دي سوتو	geonames	
+11822	Tarhuna	LY	ترهونة	known	
+11840	Frechen	DE	فريشن	geonames	فرشن
+11842	La Crosse	US	لاكروس	geonames	
+11844	Eilat	IL	إيلات	known	آيلة
+11847	Welland	CA	ويلاند	geonames	
+11850	Mansoûra	DZ	المنصورة	known	
+11860	Sammamish	US	ساماميش	geonames	
+11878	Tres Arroyos	AR	تريس آرويوس	geonames	ترس آرويوس
+11884	Albany	US	ألباني	geonames	
+11887	Antratsyt	UA	أنتراتسيت	geonames	
+11892	Sar-e Pul	AF	سر بل	review	
+11894	Ad Darwa	MA	الدروة	known	
+11900	Fontenay-sous-Bois	FR	فونتوني سو بوا	geonames	فونتني سو بوآ
+11902	Mouscron	BE	موسكرون	review	موزكرون
+11904	Ta Khmau	KH	تا خماو	geonames	تا خماؤ
+11909	Thodupuzha	IN	—	none	
+11910	Methuen	US	ميثيون	geonames	
+11919	Jūrmala	LV	جورمالا	geonames	جرمالا
+11921	Wilmington	US	ويلمنغتون	review	
+11927	Al Aaroui	MA	العروي	known	
+11928	Dunstable	GB	دونستابل	geonames	دانستيبل
+11937	Roskilde	DK	روسكيلد	review	راسكيله
+11945	Levittown	US	ليفيتاون	geonames	لويت تاون
+11951	Devakottai	IN	ديواكوتتاي	letters	
+11952	Bad Homburg vor der Höhe	DE	باد هومبورغ	review	
+11960	Joplin	US	جوبلن	geonames	
+11975	Mampong	GH	—	none	
+11977	Būlāq Abū al ‘Ilā	EG	بولاق أبو العلا	known	
+11986	Kasba Tadla	MA	قصبة تادلة	known	
+11988	Zepu	CN	—	none	
+11991	Segovia	ES	شقوبية	geonames	
+11993	En Nedjma	DZ	النجمة	known	
+11997	Futtsu	JP	فوتسو	geonames	
+11998	Morecambe	GB	موركم	letters	
+12001	Shahr-e Bābak	IR	شهر بابك	letters	
+12009	Khagaul	IN	—	none	
+12014	Takāb	IR	تكاب	letters	
+12018	Welwyn Garden City	GB	—	none	
+12024	Agustín Codazzi	CO	—	none	
+12028	Ksar Chellala	DZ	قصر الشلالة	known	
+12034	Sūsangerd	IR	—	none	
+12036	Haabersti	EE	هابرستي	letters	
+12037	Acre	IL	عكا	known	
+12041	Grapevine	US	غرابفين	geonames	جرابفين
+12044	Tŭytepa	UZ	—	none	
+12046	Neu-Ulm	DE	نوي-أولم	geonames	
+12048	Stratford	US	ستراتفورد	review	
+12052	El Nido	PH	إل نيدو	review	
+12056	Kangāvar	IR	—	none	
+12078	Châlons-en-Champagne	FR	شالون أون شامبانيا	review	
+12080	Tigard	US	تيغارد	geonames	
+12092	Plainfield	US	بلينفيلد	review	
+12097	Aïn Oulmene	DZ	عين ولمان	known	
+12098	Bejaâd	MA	أبي الجعد	known	
+12105	Sidlaghatta	IN	—	none	
+12107	El Bagre	CO	—	none	
+12126	Sidi Taibi	MA	سيدي الطيبي	known	
+12127	Staines	GB	ستينز	review	استاينز
+12135	The Hammocks	US	ذا هاموكس	review	هاموكس
+12137	Ţarīf Kalbā	AE	كلباء	known	
+12145	Żoliborz	PL	—	none	
+12148	Birkat as Sab‘	EG	بركة السبع	known	بركة السبح
+12149	Royal Leamington Spa	GB	ليمينغتون سبا	review	
+12154	Whangarei	NZ	وانغاري	review	فانارئي
+12158	Babīlā	SY	ببيلا	known	باب بيلا
+12160	Buckeye	US	باكاي	review	باكيي
+12167	Donetsk	RU	دونتسك	letters	
+12176	Boende	CD	بويندي	geonames	بوئندي
+12186	Belleville	CA	بيلفيل	review	
+12188	Hinckley	GB	هينكلي	letters	
+12192	Mao	TD	ماو	geonames	ماؤ
+12198	Merzifon	TR	مرزيفون	review	ضلع مرزيفون
+12207	Suhum	GH	سوهوم	letters	
+12211	Skien	NO	شين	review	
+12216	Tolga	DZ	طولقة	known	
+12220	Passau	DE	باساو	review	
+12221	Abovyan	AM	أبوفيان	geonames	آبوويان
+12228	Cumbernauld	GB	كومبرنولد	review	كامبرنولد
+12236	Hyères	FR	إيير	review	ايئر
+12242	Burien	US	بورين	geonames	
+12245	Tarnobrzeg	PL	تارنوبجيغ	review	تارنوبزك
+12248	Tūyserkān	IR	تويسركان	letters	
+12258	Bindura	ZW	بيندورا	geonames	بندورا
+12261	Matli	PK	ماتلي	geonames	
+12262	North Bay	CA	نورث باي	geonames	نارته بي
+12263	Tubod	PH	توبد	letters	
+12268	Kirkcaldy	GB	كيركالدي	review	
+12271	Ness Ziona	IL	نيس زيونا	known	نس زيونا
+12273	Speyer	DE	شباير	review	
+12274	Saint-Hyacinthe	CA	سانت هياسنت	review	
+12281	Nanao	JP	ناناو	geonames	
+12291	La Calera	CL	لا كاليرا	letters	
+12296	Aliso Viejo	US	أليسو فيجو	geonames	
+12297	Bletchley	GB	—	none	
+12302	Yeovil	GB	يوفيل	review	يئوويل
+12303	Keighley	GB	كيثلي	review	كيلي
+12305	Mellit	SD	مليط	known	
+12309	Poway	US	باواي	geonames	
+12322	Snezhinsk	RU	سنجينسك	geonames	
+12326	Sfântu Gheorghe	RO	سفانتو جيورجي	geonames	سفانتو جئورجه
+12328	Moyobamba	PE	مويوبامبا	geonames	موجوبامبا
+12348	Al-Hamdaniya	IQ	الحمدانية	known	قضاء الحمدانية
+12349	Shelādiz	IQ	شيلادزي	known	
+12361	Juigalpa	NI	خويجالبا	geonames	
+12363	Rawalakot	PK	راولاكوت	review	
+12364	Buni	PK	بوني	review	بني
+12379	‘Ayn al ‘Arab	SY	عين العرب	known	
+12391	Al Badā’i‘ al Wusţá	SA	البدائع	known	
+12394	Afif	SA	عفيف	known	
+12395	Al Bukayrīyah	SA	البكيرية	geonames	
+12397	Raḩīmah	SA	رحيمة	known	
+12398	Turaif	SA	طريف	known	
+12400	Taymā’	SA	تيماء	known	
+12406	Ḥawṭah Banī Tamīm	SA	حوطة بني تميم	known	
+12408	Laylá	SA	ليلى	known	
+12410	Al Khurmah	SA	الخرمة	known	
+12412	Badr Ḩunayn	SA	بدر	known	
+12413	Thuwal	SA	ثول	known	
+12414	Şāmitah	SA	صامطة	known	
+12418	Ḩaql	SA	حقل	known	
+12419	Riyāḑ al Khabrā’	SA	رياض الخبراء	geonames	
+12423	As Sulayyil	SA	السليل	known	
+12425	Turabah	SA	تربة	known	
+12429	Qaisumah	SA	القيصومة	known	
+12430	Mahd adh Dhahab	SA	مهد الذهب	known	
+12431	Khulayş	SA	خليص	known	
+12434	Baq‘ā’	SA	بقعاء	geonames	
+12435	Al ‘Aqīq	SA	العقيق	known	
+12437	Al Khabrā’	SA	الخبراء	geonames	
+12438	Al Baţţālīyah	SA	البطالية	known	
+12439	Al Munayzilah	SA	المنيزلة	known	
+12440	‘Uyūn al Jiwā’	SA	عيون الجواء	geonames	

@@ -33,7 +33,11 @@ export function usePlace(): [Place | null, (p: Place) => void] {
   return [place, update]
 }
 
-type CityFile = { tz: string[]; rows: [string, string | 0, number, number, string, number][] }
+type CityFile = { tz: string[]; rows: [string, string | 0, number, number, string, number, string?][] }
+/** A row GeoNames puts at another city's place: its «King Faisal Military City», which is by Khamis Mushait, stands in Hafar
+ *  al-Batin. It is that city in every language, so nobody takes its hours for their own (the coordinator, 25 December 2026). */
+const STANDS_IN = { 'King Faisal Military City': 'Hafar Al-Batin' } as Record<string, string>
+const standsIn = new Map<CityRow, CityRow>()
 let cities: Promise<CityRow[]> | null = null
 /** The city list, fetched from our own static file the first time it is needed. */
 export function loadCities(): Promise<CityRow[]> {
@@ -42,7 +46,17 @@ export function loadCities(): Promise<CityRow[]> {
       if (!r.ok) throw new Error(`HTTP ${r.status}`)
       return r.json() as Promise<CityFile>
     })
-    .then((f) => f.rows.map((r): CityRow => [r[0], r[1] || null, r[2], r[3], r[4], f.tz[r[5]], 0]))
+    .then((f) => {
+      const rows = f.rows.map((r): CityRow => [r[0], r[1] || null, r[2], r[3], r[4], f.tz[r[5]], 0, r[6]])
+      for (const r of rows) {
+        const at = r[4] === 'SA' && STANDS_IN[r[0]] && rows.find((o) => o[0] === STANDS_IN[r[0]] && o[4] === 'SA')
+        if (!at) continue
+        r[0] = at[0]
+        r[1] = at[1]
+        standsIn.set(r, at)
+      }
+      return rows
+    })
   cities.catch(() => (cities = null))
   return cities
 }
@@ -70,6 +84,7 @@ export function loadCityNames(lang: Lang): Promise<void> {
       if (f.count !== rows.length) return
       const m = new Map<CityRow, string>()
       for (const [i, n] of Object.entries(f.names)) if (rows[Number(i)]) m.set(rows[Number(i)], n)
+      for (const [r, at] of standsIn) m.set(r, m.get(at) ?? at[0])
       localNames.set(lang, m)
     })
     p.catch(() => namesLoading.delete(lang))
@@ -83,6 +98,11 @@ export const localCityName = (r: CityRow, lang: Lang): string | undefined => loc
 /** The city's name in the interface: the Arabic name GeoNames lists in the Arabic interface; in the other languages its
  *  name in that language where GeoNames has one (decision 13), else its own name. */
 export const cityName = (r: CityRow, lang: Lang) => (lang === 'ar' && r[1] ? r[1] : (localCityName(r, lang) ?? r[0]))
+
+/** What stands under a city's name in the picker: its Latin name where another is shown, and its country's code. Al-Quds has no
+ *  code beside it (the coordinator's decision, 25 December 2026). */
+export const underCity = (r: CityRow, lang: Lang): string =>
+  [r[0] !== cityName(r, lang) && r[0], !/\bJerusalem$/.test(r[0]) && r[4]].filter(Boolean).join(' · ')
 
 /** One entry for one city: rows of the list near each other that this language calls by one name are the first of them, the
  *  largest (al-Quds, its east and its west in Arabic; the coordinator, 25 December 2026). */
@@ -241,10 +261,11 @@ export function PlaceSheet({ open, onClose, onPick }: { open: boolean; onClose: 
               <li key={`${r[0]}|${r[2]}|${r[3]}`}>
                 <button type="button" onClick={() => onPick({ lat: r[2], lng: r[3], timeZone: r[5], name: cityName(r, lang), nameLang: lang, nameEd: NAMES_EDITION[lang], source: 'city', country: r[4] })}>
                   <span className="dt-city-name">{cityName(r, lang)}</span>
-                  <span className="dt-city-sub" dir="ltr">
-                    {r[0] !== cityName(r, lang) ? `${r[0]} · ` : ''}
-                    {r[4]}
-                  </span>
+                  {underCity(r, lang) && (
+                    <span className="dt-city-sub" dir="ltr">
+                      {underCity(r, lang)}
+                    </span>
+                  )}
                 </button>
               </li>
             ))}
