@@ -29,7 +29,7 @@ export const LIGHTS = { moon: { x: 194, y: 318, size: 380 }, sun: { x: 703, y: 2
  *  which is wider, nearer the middle and less, so that its own middle is the medallion's and it covers none of the painting's stars
  *  (the two at x 48–55 and 385–390 beside it). */
 export const HANG_X = { ramadan: [88, 352], eidFitr: [97, 343], eidAdha: [97, 343] } as const
-export const HANG_FOOT = { ramadan: 436, eidFitr: 414, eidAdha: 414 } as const
+export const HANG_FOOT = { ramadan: 436, eidFitr: 415, eidAdha: 415 } as const
 /** The stars as they are on the painting's lapis. */
 const HERE = { fitr1: fitr, adha1: adha } as const
 
@@ -59,7 +59,8 @@ export default function WelcomeOccasion({ art, scene, u, height }: { art: Occasi
   const k = height / (H * u)
   const pairs = useMemo(() => welcomePairs(art.set, k), [art.set, k])
   return (
-    <div className="wl-occ" data-set={art.set} data-testid="welcome-occasion" aria-hidden="true" style={{ width: 440, height: H, transform: `scale(${u}, ${u * k})` }}>
+    // (another occasion while the page stands is another layer, unseen until its own pictures have come)
+    <div key={art.set} className="wl-occ" data-set={art.set} data-testid="welcome-occasion" aria-hidden="true" style={{ width: 440, height: H, transform: `scale(${u}, ${u * k})` }}>
       <Light eid={art.set !== 'ramadan'} />
       <Hangings art={art} scene={scene} scale={u} edge={rimAt} pairs={pairs} src={HERE} day="" gold={false} night />
     </div>

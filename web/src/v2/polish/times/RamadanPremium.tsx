@@ -9,6 +9,7 @@
 //   - the fasting adhkar and Ibn Baz's fatwa 11916, the page's own components, unchanged.
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
+import { orNothing } from '../../../lazy-screens'
 import { clockText, fill, gregorianText, num, timeOf } from '../../daily/format'
 import { daysText } from '../../daily/ramadan/days-text'
 import { hoursMinutes } from '../../daily/ramadan/ramadan-model'
@@ -27,7 +28,7 @@ import '../../daily/ramadan/ramadan.css'
 import './times-premium.css'
 
 // islamic-art-1224.md: the page as it is, and the two lanterns alone, in a build with VITE_OCC_LANTERNS=on only
-const Lanterns = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../occasions-art/PremiumLanterns')) : null
+const Lanterns = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(orNothing(() => import('../../occasions-art/PremiumLanterns'))) : null
 
 const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(d.y, d.m - 1, d.d, 12))
 

@@ -34,7 +34,7 @@ const asApp = (page: Page) =>
 async function open(page: Page, when: keyof typeof WHEN, o: { lang?: string; occasions?: object; look?: string; seen?: boolean; app?: boolean; late?: number } = {}) {
   if (o.app) await asApp(page)
   const asked: string[] = []
-  page.on('request', (r) => void (/(?:lamp\d|fitr\d|adha\d|wl-(?:moon|sun))[^/]*\.webp/.test(r.url()) && asked.push(r.url())))
+  page.on('request', (r) => void (/(?:lamp\d|fitr\d|adha\d|wl-(?:moon|sun|fitr|adha))[^/]*\.webp|WelcomeOccasion|Hangings/.test(r.url()) && asked.push(r.url())))
   await page.clock.install({ time: new Date(WHEN[when]) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route('**/config/hijri.json', async (r) => {

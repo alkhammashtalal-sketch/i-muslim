@@ -50,7 +50,7 @@ import { useFit } from './fit'
 import { degIso } from './strings'
 import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
 import type { KaabaState } from './kaaba-state'
-import { whenOnline } from '../../../lazy-screens'
+import { orNothing, whenOnline } from '../../../lazy-screens'
 import { useInk } from '../../use-ink'
 import type { InkAxes } from '../../ink-centre'
 import { hijriParts } from '../../../daily/hijri'
@@ -88,7 +88,7 @@ function useChunks(skins: Record<string, string>) {
 
 // «معلّقات» of the occasions (islamic-art-1224.md), in a build with VITE_OCC_LANTERNS=on only: their chunk, its pictures and
 // its styles are read only while the occasions engine shows Ramadan or an Eid (occasions-art/). Off, the literal null.
-const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(whenOnline(() => import('../../occasions-art/Hangings'))) : null
+const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(orNothing(() => import('../../occasions-art/Hangings'))) : null
 // the count or the greeting and the next prayer's line, their room kept while they load
 const OccasionHead = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(whenOnline(() => import('../../occasions-art/OccasionHead'))) : null
 const headRoom = <div style={{ height: 'calc(40px * var(--s, 1) + 25px + 2 * var(--occ-gap, 4px))' }} />

@@ -42,6 +42,7 @@ describe('the count that goes by the calendar says so (home/occasions.ts byCalen
   })
   it('the home’s hero writes it, and the date card’s line does not say it twice', () => {
     expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('{byCalendar(occ, eids) && (')
+    expect(read('web/src/v2/home/DayCard.tsx')).toContain("data-near={unsaid || byCalendar(occ, eids) ? '' : undefined}")
     expect(read('web/src/v2/home/mihrab/mihrab.css')).toMatch(/:root\[data-home-look='mihrab'\] \.dc-occ-note\[data-near\] \{\s*display: none;/)
     // the rest of the days it stands under the belt, clear of it (its -6 px of the date card's put the belt over its letters)
     expect(read('web/src/v2/home/mihrab/mihrab.css')).toMatch(/:root\[data-home-look='mihrab'\] \.dc-occ-note \{\s*margin-top: 24px;/)
@@ -81,9 +82,10 @@ describe('the welcome page (WelcomeOccasion.tsx)', () => {
         expect(away, set).toBeGreaterThan(ring.r + 8)
         if (set === 'ramadan') continue
         expect(i ? 440 - (p.x[i] + half) : p.x[i] - half, set).toBeGreaterThan(44)
-        // a star's middle by the medallion's, and still it covers neither of the painting's own two beside it (their rays to x 57, from 379)
+        // a star's middle (its widest row: 363.5 of its picture's 485, 360.5 of the 481) by the medallion's, and still it covers neither of
+        // the painting's own two beside it (their rays to x 57, from 379)
         const still = (ART[p.art].w * h) / ART[p.art].h / 2
-        expect(Math.abs(p.top[i] + 0.7536 * h - ring.y), set).toBeLessThan(1)
+        expect(Math.abs(p.top[i] + 0.7495 * h - ring.y), set).toBeLessThan(1)
         expect(i ? 379 - (p.x[i] + still) : p.x[i] - still - 57, set).toBeGreaterThan(0)
       }
     }
