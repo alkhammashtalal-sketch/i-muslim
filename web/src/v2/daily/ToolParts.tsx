@@ -183,10 +183,11 @@ export function Loading() {
   )
 }
 
-export function Failed({ onRetry }: { onRetry: () => void }) {
+/** `className`: another place than a card of its own, for one text of several on a card (CLAUDE.md §8: one frame a section). */
+export function Failed({ onRetry, className = 'tool-card pad' }: { onRetry: () => void; className?: string }) {
   const { s } = useTools()
   return (
-    <div className="tool-card pad" role="alert">
+    <div className={className} role="alert">
       <p className="tool-note">{s.failed}</p>
       <button type="button" className="tool-btn" onClick={onRetry}>
         {s.retry}
