@@ -111,15 +111,20 @@ async function pixels(page: Page, png: Buffer) {
   return r
 }
 type Box = { x: number; y: number; width: number; height: number }
+/** The pixels wholly inside a box, `k` of them to its unit, `ring` of them left out all round. */
+const whole = (b: Box, k = 1, ring = 0): Box => {
+  const x = (Math.ceil(b.x * k) + ring) / k
+  const y = (Math.ceil(b.y * k) + ring) / k
+  return { x, y, width: (Math.floor((b.x + b.width) * k) - ring) / k - x, height: (Math.floor((b.y + b.height) * k) - ring) / k - y }
+}
 /** The worst contrast and the 5th percentile of a colour against every pixel of a box of the page: the device pixels
- *  wholly inside the box (a clip is rounded outwards, which would take in a row of the painting beyond it). */
-async function worst(page: Page, box: Box, colour: number[]) {
+ *  wholly inside the box (a clip is rounded outwards, which would take in a row of the painting beyond it), `ring` of
+ *  them left out at its edge. */
+async function worst(page: Page, box: Box, colour: number[], ring = 0) {
   const dpr = await page.evaluate(() => devicePixelRatio)
-  const x0 = Math.ceil(box.x * dpr) / dpr
-  const y0 = Math.ceil(box.y * dpr) / dpr
-  const x1 = Math.floor((box.x + box.width) * dpr) / dpr
-  const y1 = Math.floor((box.y + box.height) * dpr) / dpr
-  const { px, w, h } = await pixels(page, await page.screenshot({ clip: { x: x0, y: y0, width: x1 - x0, height: y1 - y0 } }))
+  return worstOf(await pixels(page, await page.screenshot({ clip: whole(box, dpr, ring) })), colour)
+}
+function worstOf({ px, w, h }: { px: number[]; w: number; h: number }, colour: number[]) {
   const rs: number[] = []
   let least = Infinity
   let where = ''
@@ -134,25 +139,24 @@ async function worst(page: Page, box: Box, colour: number[]) {
   rs.sort((a, b) => a - b)
   return { min: rs[0], p5: rs[Math.floor(rs.length * 0.05)], where: `${where}; ${under} under 4.5` }
 }
-/** The corner regions M1 and M2 on both sides (Team B §6), and the shamsa's box, in page pixels. */
-async function regions(page: Page) {
-  return page.locator('.day-date').evaluate((e) => {
-    const c = e.getBoundingClientRect()
-    const S = { x: c.left + (83 / 1200) * c.width, y: c.top + (75 / 865) * c.height, w: (1034 / 1200) * c.width, h: (711 / 865) * c.height }
-    const out: Record<string, { x: number; y: number; width: number; height: number }> = {}
-    for (const [name, bw, bh] of [
-      ['M1', 0.246, 0.13],
-      ['M2', 0.308, 0.092],
-    ] as const) {
-      const y1 = S.y + S.h - 0.073 * S.h
-      out[`${name}-left`] = { x: S.x + 0.017 * S.w, y: y1 - bh * S.h, width: bw * S.w, height: bh * S.h }
-      out[`${name}-right`] = { x: S.x + S.w - 0.017 * S.w - bw * S.w, y: y1 - bh * S.h, width: bw * S.w, height: bh * S.h }
-    }
-    const r = (246 / 1200) * c.width
-    out.shamsa = { x: c.left + (599 / 1200) * c.width - r, y: c.top + (430 / 865) * c.height - r, width: 2 * r, height: 2 * r }
-    return out
-  })
+/** The corner regions M1 and M2 on both sides (Team B §6), and the shamsa's box, of a card (or the painting) this big. */
+function regionsOf(c: Box) {
+  const S = { x: c.x + (83 / 1200) * c.width, y: c.y + (75 / 865) * c.height, w: (1034 / 1200) * c.width, h: (711 / 865) * c.height }
+  const out: Record<string, Box> = {}
+  for (const [name, bw, bh] of [
+    ['M1', 0.246, 0.13],
+    ['M2', 0.308, 0.092],
+  ] as const) {
+    const y1 = S.y + S.h - 0.073 * S.h
+    out[`${name}-left`] = { x: S.x + 0.017 * S.w, y: y1 - bh * S.h, width: bw * S.w, height: bh * S.h }
+    out[`${name}-right`] = { x: S.x + S.w - 0.017 * S.w - bw * S.w, y: y1 - bh * S.h, width: bw * S.w, height: bh * S.h }
+  }
+  const r = (246 / 1200) * c.width
+  out.shamsa = { x: c.x + (599 / 1200) * c.width - r, y: c.y + (430 / 865) * c.height - r, width: 2 * r, height: 2 * r }
+  return out
 }
+/** The same in page pixels. */
+const regions = async (page: Page) => regionsOf(await page.locator('.day-date').evaluate((e) => e.getBoundingClientRect().toJSON()))
 const HIDE_CORNERS = '.day-date .dd-corner { color: transparent !important; text-shadow: none !important; }'
 const HIDE_DISC = '.day-date .dc-disc span { color: transparent !important; }'
 const CORNER_INK = [0xf4, 0xec, 0xd8]
@@ -169,7 +173,13 @@ async function contrastGate(page: Page, label: string) {
   const reg = await regions(page)
   const tag = await page.addStyleTag({ content: HIDE_CORNERS + HIDE_DISC })
   await settle(page)
-  for (const [k, b] of Object.entries(reg)) if (k !== 'shamsa') out[k] = await worst(page, b, CORNER_INK)
+  // A region without the device pixels at its very edge: the browser draws the painting on whole device pixels, the region
+  // is worked out in fractions of one, and a shrunk pixel is mixed from the painting's on either side of it, so an edge
+  // pixel holds what lies beyond. A star's tip ends in the painting's row 641 and M1 begins at 641.7: at 320 px, where the
+  // card stood at one fraction of a pixel and not at another, that one pixel read 4.3 and 3.6 (run 51678701387). The
+  // painting is held to the region's very edge in its own pixels (a test of its own, after these), and the dates' boxes
+  // whole, below.
+  for (const [k, b] of Object.entries(reg)) if (k !== 'shamsa') out[k] = await worst(page, b, CORNER_INK, 1)
   for (const [i, b] of texts.entries()) out[`text-${i}`] = await worst(page, { x: b.x, y: b.y, width: b.width, height: b.height }, CORNER_INK)
   for (const [sel, b] of Object.entries(disc)) out[sel] = await worst(page, b, b.ink)
   await tag.evaluate((t) => t.remove())
@@ -326,6 +336,27 @@ for (const [width, dsf] of [
         await ctx.close()
       }
     })
+
+test('T6: the painting’s own pixels in the corner regions, to their very edge, read 4.5:1', async ({ page }) => {
+  await setup(page)
+  await open(page, 'ar')
+  const boxes = Object.entries(regionsOf({ x: 0, y: 0, width: 1200, height: 865 })).flatMap(([k, b]) => (k === 'shamsa' ? [] : [{ k, ...whole(b) }]))
+  const art = await page.evaluate(async (boxes) => {
+    const i = new Image()
+    i.src = '/art/card-date-B4.webp'
+    await i.decode()
+    const c = Object.assign(document.createElement('canvas'), { width: i.naturalWidth, height: i.naturalHeight })
+    const g = c.getContext('2d')!
+    g.drawImage(i, 0, 0)
+    return { size: [c.width, c.height], px: boxes.map((b) => Array.from(g.getImageData(b.x, b.y, b.width, b.height).data)) }
+  }, boxes)
+  expect(art.size).toEqual([1200, 865])
+  expect(boxes).toHaveLength(4)
+  for (const [i, b] of boxes.entries()) {
+    const v = worstOf({ px: art.px[i], w: b.width, h: b.height }, CORNER_INK)
+    expect(v.min, `${b.k} of the painting: the worst pixel (${v.where})`).toBeGreaterThanOrEqual(4.5)
+  }
+})
 
 // Each bound crossed in view, the fade frozen at 100 ms of its 200. One test per width and bound: the twelve pages in one
 // test (each a new context, the home page and some forty screenshots) passed 60 s on a loaded Mac (add-on 0072-add47

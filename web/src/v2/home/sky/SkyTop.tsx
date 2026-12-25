@@ -98,9 +98,11 @@ function fadeEnds(g: CanvasRenderingContext2D, x0: number, w: number, h: number,
 const reduced = () => typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches
 const BLOCK = { compass: { h: 386, cy: 200 }, zaman: { h: 350, cy: 222 } }
 /** The first screen on a small phone (add-on 0072-add141 §2): the next prayer whole above the tab bar, with this room
- *  between them; the sky is drawn smaller to make that room, never under FIT_MIN of its size. */
+ *  between them; the sky is drawn smaller to make that room, never under FIT_MIN of its size (0.6 while the next prayer's
+ *  line had one row under its name; with the current prayer said there too, add-on 0072-add271 §4, it has two at 360 px,
+ *  and on the smallest phone in the rain it ended under the bar). */
 const FIT_GAP = 8
-const FIT_MIN = 0.6
+const FIT_MIN = 0.55
 
 /** The temperature as a control (weather-credit.ts, D6): a button that opens the weather's card. */
 function TempCredit({ style, label, onCard, children, el }: { style: CSSProperties; label: string; onCard: () => void; children: ReactNode; el?: RefObject<HTMLButtonElement | null> }) {

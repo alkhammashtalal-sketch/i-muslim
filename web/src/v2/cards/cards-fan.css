@@ -237,14 +237,14 @@
   margin: 0;
 }
 .cd-card-ayah {
-  font-family: 'Cards Hafs', 'Amiri', serif;
+  font-family: 'Cards Hafs', var(--font-text);
   font-size: 1.5rem;
   line-height: 2.2;
   text-align: center;
   color: var(--text);
 }
 .cd-card-quote {
-  font-family: 'Amiri', serif;
+  font-family: var(--font-text);
   font-size: 1.125rem;
   line-height: 2;
   color: var(--text);
