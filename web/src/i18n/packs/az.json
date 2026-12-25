@@ -3688,7 +3688,9 @@
   "alarmSub": "Sübh azanı saat {time}",
   "notifBody": "Sübh azanı saat {time}-dadır, {d} sonra.",
   "snooze": "Təxirə sal",
-  "doubt": "Bayram elan edilibsə, bu gün oruc tutmayın; yoxsa otuzu tamamlayın."
+  "doubt": "Bayram elan edilibsə, bu gün oruc tutmayın; yoxsa otuzu tamamlayın.",
+  "thirtieth": "Ramazan elan edilibsə, bu gün onun ilk günüdür; yoxsa yalnız adət edilmiş, qəza və ya nəzir orucu tutulur.",
+  "before": "Bu gün yalnız adət edilmiş, qəza və ya nəzir orucu tutulur."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "İlk açılışdan hazırdır",

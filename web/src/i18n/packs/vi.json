@@ -3765,7 +3765,9 @@
   "alarmSub": "Adhan Fajr lúc {time}",
   "notifBody": "Adhan Fajr lúc {time}, còn {d}.",
   "snooze": "Báo lại",
-  "doubt": "Nếu đã công bố Eid, hôm nay xin đừng nhịn chay; nếu chưa, xin đủ ba mươi ngày."
+  "doubt": "Nếu đã công bố Eid, hôm nay xin đừng nhịn chay; nếu chưa, xin đủ ba mươi ngày.",
+  "thirtieth": "Nếu đã công bố Ramadan, hôm nay là ngày đầu tiên; nếu chưa, hôm nay chỉ nhịn chay theo thói quen, nhịn bù hoặc vì lời nguyện.",
+  "before": "Hôm nay chỉ nhịn chay theo thói quen, nhịn bù hoặc vì lời nguyện."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Sẵn sàng ngay từ lần mở đầu tiên",

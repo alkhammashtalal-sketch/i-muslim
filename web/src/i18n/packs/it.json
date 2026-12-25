@@ -3838,7 +3838,9 @@
   "alarmSub": "Adhan del Fajr alle {time}",
   "notifBody": "L’adhan del Fajr è alle {time}, tra {d}.",
   "snooze": "Posticipa",
-  "doubt": "Se l’Eid è annunciato, oggi non si digiuna; altrimenti si completano i trenta."
+  "doubt": "Se l’Eid è annunciato, oggi non si digiuna; altrimenti si completano i trenta.",
+  "thirtieth": "Se il Ramadan è annunciato, oggi è il suo primo giorno; altrimenti si digiuna solo per abitudine, recupero o voto.",
+  "before": "Oggi si digiuna solo per abitudine, recupero o voto."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Pronto dalla prima apertura",

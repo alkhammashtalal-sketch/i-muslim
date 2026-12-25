@@ -3718,7 +3718,9 @@
   "alarmSub": "Adhana ya Alfajiri saa {time}",
   "notifBody": "Adhana ya Alfajiri ni saa {time}, baada ya {d}.",
   "snooze": "Ahirisha",
-  "doubt": "Ikiwa Idi imetangazwa, usifunge leo. Kama sivyo, kamilisha siku thelathini."
+  "doubt": "Ikiwa Idi imetangazwa, usifunge leo. Kama sivyo, kamilisha siku thelathini.",
+  "thirtieth": "Ikiwa Ramadhani imetangazwa, leo ni siku yake ya kwanza. Kama sivyo, leo ni funga ya mazoea, ya kulipa au ya nadhiri tu.",
+  "before": "Leo ni funga ya mazoea, ya kulipa au ya nadhiri tu."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Tayari tangu kufunguliwa mara ya kwanza",

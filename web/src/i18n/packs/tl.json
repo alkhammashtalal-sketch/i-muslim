@@ -3770,7 +3770,9 @@
   "alarmSub": "Adhan ng Fajr sa {time}",
   "notifBody": "Ang adhan ng Fajr ay sa {time}, sa loob ng {d}.",
   "snooze": "I-snooze",
-  "doubt": "Kung may anunsiyo ng ʿĪd, walang ayuno ngayon; kung wala, buuin ang tatlumpu."
+  "doubt": "Kung may anunsiyo ng ʿĪd, walang ayuno ngayon; kung wala, buuin ang tatlumpu.",
+  "thirtieth": "Kung inanunsiyo na ang Ramaḍān, ngayon ang unang araw nito; kung hindi, nakagawian, pambayad o panata lamang ang pag-aayuno.",
+  "before": "Nakagawian, pambayad o panata lamang ang pag-aayuno ngayon."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Handa mula sa unang pagbukas",

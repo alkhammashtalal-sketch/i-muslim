@@ -3728,7 +3728,9 @@
   "alarmSub": "Kiran sallar Asuba {time}",
   "notifBody": "Kiran sallar Asuba da {time}, bayan {d}.",
   "snooze": "Jinkirta",
-  "doubt": "Idan an sanar da Idi, kada ku yi azumi yau. Idan ba a sanar ba, ku cika talatin."
+  "doubt": "Idan an sanar da Idi, kada ku yi azumi yau. Idan ba a sanar ba, ku cika talatin.",
+  "thirtieth": "Idan an sanar da Ramadan, yau ce ranarsa ta farko. Idan ba a sanar ba, ba a azumi yau sai na al'ada, ramuwa ko bakance.",
+  "before": "Ba a azumi yau sai na al'ada, ramuwa ko bakance."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "A shirye tun daga buɗewar farko",

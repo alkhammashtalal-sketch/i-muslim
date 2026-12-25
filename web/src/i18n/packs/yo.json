@@ -3740,7 +3740,9 @@
   "alarmSub": "Adhan Fajr ni {time}",
   "notifBody": "Adhan Fajr wa ni {time}, ni {d}.",
   "snooze": "Sun siwaju",
-  "doubt": "Bi a ba ti kede Ọdun, ẹ ma gba awẹ loni. Bi bẹẹ kọ, ẹ pari ọgbọn ọjọ."
+  "doubt": "Bi a ba ti kede Ọdun, ẹ ma gba awẹ loni. Bi bẹẹ kọ, ẹ pari ọgbọn ọjọ.",
+  "thirtieth": "Bi a ba ti kede Ramadan, oni ni ọjọ akọkọ rẹ. Bi bẹẹ kọ, awẹ ti a maa n gba, awẹ isanpada tabi ti ẹ̀jẹ́ nikan ni a n gba loni.",
+  "before": "Awẹ ti a maa n gba, awẹ isanpada tabi ti ẹ̀jẹ́ nikan ni a n gba loni."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Ó ti ṣetán láti ìgbà àkọ́kọ́ tí o ṣí i",

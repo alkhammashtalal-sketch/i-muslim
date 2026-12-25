@@ -3711,7 +3711,9 @@
   "alarmSub": "Aadaanka Subax {time}",
   "notifBody": "Aadaanka Subax waa {time}, {d} kadib.",
   "snooze": "Dib u dhig",
-  "doubt": "Haddii Ciid lagu dhawaaqay, maanta lama soomo; haddii kale soddon buuxiya."
+  "doubt": "Haddii Ciid lagu dhawaaqay, maanta lama soomo; haddii kale soddon buuxiya.",
+  "thirtieth": "Haddii Ramadaan lagu dhawaaqay, maanta ayuu bilaabmayaa; haddii kale waa soonka caadiga ah, qadada ama nadarka oo keliya.",
+  "before": "Maanta waa soonka caadiga ah, qadada ama nadarka oo keliya."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Diyaar laga bilaabo furitaanka koowaad",

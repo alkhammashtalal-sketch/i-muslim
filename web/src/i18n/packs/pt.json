@@ -3847,7 +3847,9 @@
   "alarmSub": "Adhan do Fajr às {time}",
   "notifBody": "O adhan do Fajr é às {time}, daqui a {d}.",
   "snooze": "Adiar",
-  "doubt": "Se o Eid foi anunciado, não jejue hoje. Caso contrário, complete os trinta dias."
+  "doubt": "Se o Eid foi anunciado, não jejue hoje. Caso contrário, complete os trinta dias.",
+  "thirtieth": "Se o Ramadan foi anunciado, hoje é o seu primeiro dia. Se não, hoje só se jejua por hábito, reposição ou voto.",
+  "before": "Hoje só se jejua por hábito, reposição ou voto."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Pronto desde a primeira abertura",

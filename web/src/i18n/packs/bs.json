@@ -3721,7 +3721,9 @@
   "alarmSub": "Sabah-ezan u {time}",
   "notifBody": "Sabah-ezan je u {time}, za {d}.",
   "snooze": "Odgodi",
-  "doubt": "Ako je Bajram objavljen, danas ne postite. Ako nije, upotpunite trideset dana."
+  "doubt": "Ako je Bajram objavljen, danas ne postite. Ako nije, upotpunite trideset dana.",
+  "thirtieth": "Ako je ramazan objavljen, danas mu je prvi dan. Ako nije, danas se posti samo iz navike, radi naknade ili zavjeta.",
+  "before": "Danas se posti samo iz navike, radi naknade ili zavjeta."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Spremno od prvog otvaranja",

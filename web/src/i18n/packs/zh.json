@@ -3629,7 +3629,9 @@
   "alarmSub": "晨礼宣礼 {time}",
   "notifBody": "晨礼宣礼在 {time}，还有 {d}。",
   "snooze": "稍后提醒",
-  "doubt": "若已宣布开斋节，今天请勿封斋；否则请封满三十天。"
+  "doubt": "若已宣布开斋节，今天请勿封斋；否则请封满三十天。",
+  "thirtieth": "若已宣布莱麦丹月，今天是第一天；否则今天只封惯常的斋、补斋或许愿的斋。",
+  "before": "今天只封惯常的斋、补斋或许愿的斋。"
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "首次打开即可使用",

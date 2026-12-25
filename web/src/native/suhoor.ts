@@ -20,10 +20,11 @@ import { deviceStorage } from '../storage/device'
 import { dayTimes, ymdIn, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd } from '../daily/prayer'
 import { addDays } from './add-days'
 import { byComputation, totalOffset } from '../daily/hijri'
+import { fastDayYmd } from '../v2/daily/fasting-model'
 import { plural, timeOf } from '../v2/daily/format'
 import { TODAY } from '../v2/daily/strings-today'
 import { numberLocale } from '../i18n/digits'
-import { SUHOOR_TEXT } from './suhoor-strings'
+import { SUHOOR_TEXT, type SuhoorText } from './suhoor-strings'
 import type { Lang } from '../../../shared/api'
 import { langTag } from '../../../shared/langs'
 import { hijriOfDay, occasionOn, type OccasionConfig } from '../occasions/engine'
@@ -151,6 +152,18 @@ export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 
   return intended ? 'intended' : null
 }
 
+/** What the alarm's line says on a day intended near Ramadan (`intended` alone: a Monday or a Thursday chosen is a habit, and is told
+ *  so by the choice). The app does not know why the day was intended, and nothing but a habit, a fast made up or a vow is fasted then
+ *  (the council's Sharia critic, 25 December; HadeethEnc 4508 and its explanation), so the line says that:
+ *    `thirtieth`  the thirtieth of Sha'ban while it may still be the first of Ramadan: what it is either way;
+ *    `before`     a day or two before Ramadan without a doubt, the thirtieth among them once the month is announced.
+ *  By the calendar's own mark of the day (v2/daily/fasting-model.ts), the Kingdom's where its announcements are the person's. */
+export type SuhoorEve = 'thirtieth' | 'before'
+function eveOf(day: Ymd, offset: number, eids: Eids): SuhoorEve | undefined {
+  const d = fastDayYmd(day, eids.kingdom ?? offset, eids)
+  return d?.beforeRamadan ? 'before' : d && !d.kind && d.reasons.includes('doubt') ? 'thirtieth' : undefined
+}
+
 /** The server's offsets (hijri.ts: each of −2…2). */
 export const GLOBAL_OFFSETS = [-2, -1, 0, 1, 2] as const
 
@@ -166,9 +179,9 @@ export function suhoorSlotsByGlobal(i: Omit<SuhoorInput, 'offset'> & { user: num
       const end = s.reason === 'ramadan' ? settledEnd(s.day, totalOffset(i.user, 0), i.eids ?? NO_EIDS) : null
       if (end === 'past') continue
       const unsure = end === 'told' ? false : end === 'doubt' || !!doubt
-      // one a day under each number; two where the numbers do not say the same of it (the thirtieth: in doubt under the number
-      // the page has, no longer under the one that completes the month)
-      const key = `${s.day}${unsure ? '?' : ''}`
+      // one a day under each number; two or three where the numbers do not say the same of it (the thirtieth of Ramadan: in doubt
+      // under the number the page has, no longer under the one that completes the month; a day intended near its beginning, eveOf)
+      const key = `${s.day} ${unsure ? 'doubt' : (s.eve ?? '')}`
       const had = by.get(key)
       // `ramadan`: a Ramadan day under every offset it is kept for, so the server's kill switch takes it away on the
       // phone (occasions-148 review); a day that is also the person's own fast (Monday, a white day) under one keeps it.
@@ -198,8 +211,10 @@ function settledEnd(key: string, offset: number, eids: Eids): 'past' | 'told' | 
 export const ymdKey = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
 
 /** One alarm: the fasting day (the place's date), when it rings and that day's Fajr adhan, both in ms. `doubt`: the thirtieth of
- *  Ramadan with no word yet of the Eid (ramadanFast). */
-export type SuhoorSlot = { day: string; at: number; fajr: number; reason: SuhoorReason; doubt?: true }
+ *  Ramadan with no word yet of the Eid (ramadanFast); `eve`: a day intended near Ramadan (eveOf). */
+export type SuhoorSlot = { day: string; at: number; fajr: number; reason: SuhoorReason; doubt?: true; eve?: SuhoorEve }
+/** The line a slot has in the place of its Fajr's, or null: the thirtieth in doubt, or a day intended near Ramadan. */
+const lineOf = (t: SuhoorText, s: SuhoorSlot) => (s.doubt ? t.doubt : s.eve ? t[s.eve] : null)
 
 export type SuhoorInput = {
   place: LatLng & { timeZone: string }
@@ -233,7 +248,8 @@ export function suhoorSlots(i: SuhoorInput): SuhoorSlot[] {
     const at = fajr - i.prefs.minutes * 60_000
     if (at <= now + SUHOOR_LEAD_MS) continue
     const w = reason === 'ramadan' ? dayWord(day, i.offset, i.eids) : null
-    out.push({ day: ymdKey(day), at, fajr, reason, ...(w && ramadanFast(day, w, i.eids ?? NO_EIDS).doubt ? { doubt: true as const } : {}) })
+    const eve = reason === 'intended' ? eveOf(day, i.offset, i.eids ?? NO_EIDS) : undefined
+    out.push({ day: ymdKey(day), at, fajr, reason, ...(w && ramadanFast(day, w, i.eids ?? NO_EIDS).doubt ? { doubt: true as const } : {}), ...(eve ? { eve } : {}) })
   }
   return out
 }
@@ -294,7 +310,8 @@ export function suhoorAlerts(slots: readonly SuhoorSlot[], prefs: SuhoorPrefs, l
     const [y, m, dd] = s.day.split('-').map(Number)
     const time = timeOf(new Date(s.fajr), lang as Lang, timeZone)
     const line = t.notifBody.replace('{time}', time).replace('{d}', d)
-    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: s.doubt ? `${t.doubt}\n${line}` : line, url: SUHOOR_URL, sound: prefs.sound, ...(s.reason === 'intended' ? { intended: true as const } : {}), ...(s.reason === 'ramadan' ? { ramadan: true as const } : {}) }
+    const first = lineOf(t, s)
+    return { id: idOf({ y, m, d: dd }), at: s.at, kind: 'suhoor', title: t.alarmTitle, body: first ? `${first}\n${line}` : line, url: SUHOOR_URL, sound: prefs.sound, ...(s.reason === 'intended' ? { intended: true as const } : {}), ...(s.reason === 'ramadan' ? { ramadan: true as const } : {}) }
   })
 }
 
@@ -307,7 +324,7 @@ export type SuhoorNative = {
   snooze: string
   channel: string
   /** `ramadan`: a Ramadan day, which the native sides drop while the server's «ramadan» is off (occasions-148 review). `sub`: the
-   *  line under the title; on the thirtieth in doubt, what to do either way (suhoor-strings.ts `doubt`). */
+   *  line under the title; on the thirtieth in doubt, and on a day intended near Ramadan, what the day is (lineOf). */
   slots: { day: string; at: number; fajr: number; sub: string; globals?: number[]; ramadan?: true }[]
   /** The server's «ramadan» switch the page read with the offset (occasions/engine.ts occasionOn), kept by the same
    *  fresher-read rule; absent: on. */
@@ -339,6 +356,6 @@ export function suhoorNative(slots: readonly (SuhoorSlot & { globals?: number[];
     snooze: t.snooze,
     channel: t.name,
     // (of a day's two, the one under the number in force first: a snooze on the iPhone takes its line from the first of its day)
-    slots: [...slots].sort((a, b) => a.at - b.at || now(b) - now(a)).map((s) => ({ day: s.day, at: s.at, fajr: s.fajr, sub: s.doubt ? t.doubt : t.alarmSub.replace('{time}', timeOf(new Date(s.fajr), lang as Lang, timeZone)), ...(s.globals ? { globals: s.globals } : {}), ...((s.ramadan ?? s.reason === 'ramadan') ? { ramadan: true as const } : {}) })),
+    slots: [...slots].sort((a, b) => a.at - b.at || now(b) - now(a)).map((s) => ({ day: s.day, at: s.at, fajr: s.fajr, sub: lineOf(t, s) ?? t.alarmSub.replace('{time}', timeOf(new Date(s.fajr), lang as Lang, timeZone)), ...(s.globals ? { globals: s.globals } : {}), ...((s.ramadan ?? s.reason === 'ramadan') ? { ramadan: true as const } : {}) })),
   }
 }

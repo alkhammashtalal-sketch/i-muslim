@@ -3794,7 +3794,9 @@
   "alarmSub": "Fadschr-Adhan um {time}",
   "notifBody": "Der Fadschr-Adhan ist um {time}, in {d}.",
   "snooze": "Schlummern",
-  "doubt": "Ist das Fest verkündet, fasten Sie heute nicht; sonst vollenden Sie die dreißig."
+  "doubt": "Ist das Fest verkündet, fasten Sie heute nicht; sonst vollenden Sie die dreißig.",
+  "thirtieth": "Ist der Ramadan verkündet, beginnt er heute; sonst nur gewohntes, nachzuholendes oder gelobtes Fasten.",
+  "before": "Heute nur gewohntes, nachzuholendes oder gelobtes Fasten."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Bereit ab dem ersten Öffnen",
