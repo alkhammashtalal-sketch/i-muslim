@@ -9,10 +9,6 @@
   align-items: center;
   min-width: 0;
 }
-/* the way back stands where every page has it, the language after it */
-.aq-lead > .ik-back + .aq-lang {
-  padding-inline-start: 2px;
-}
 .aq-lang {
   display: inline-flex;
   align-items: center;
@@ -34,6 +30,22 @@
   flex: none;
   width: 16px;
   height: 16px;
+}
+/* the way back stands where every page has it, the language after it. Where the title leaves its name no room (a large text on a small
+ * phone: «Deutsch» ran under «Fragen»), its globe stands for it: the name goes whole to a second line, which the button does not show, and
+ * is still said (its label) */
+.aq-lead > .ik-back + .aq-lang {
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  height: 44px;
+  padding-inline: 2px 4px;
+  overflow: hidden;
+  line-height: 44px;
+  white-space: nowrap;
+}
+.aq-lead > .ik-back + .aq-lang > svg {
+  height: 44px;
 }
 
 /* ---------- With no question yet ---------- */
