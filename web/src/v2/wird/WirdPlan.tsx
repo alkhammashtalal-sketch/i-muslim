@@ -6,7 +6,7 @@
 import { lazy, Suspense, useId, useMemo, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
-import { navigate, quranPath } from '../../quran/route'
+import { openPlace } from '../../quran/read/open-place'
 import { addPages, shiftDue } from '../../quran/mushaf/hifz-store'
 import { Privacy, Screen, openToday } from '../daily/Screen'
 import { InStyle } from '../in-style'
@@ -293,7 +293,7 @@ function Current({ plan }: { plan: Plan }) {
           <>
             <p className="wd-big">{range(portion.from, portion.to)}</p>
             <p className="dt-row-sub">{fill(P.pagesRange, { a: n(pageOf(...portion.from)), b: n(pageOf(...portion.to)) })}</p>
-            <button type="button" className="dt-btn dt-btn-wide" onClick={() => navigate(quranPath(portion.from[0], portion.from[1]))}>
+            <button type="button" className="dt-btn dt-btn-wide" onClick={() => openPlace(lang, ...portion.from)}>
               {W.openPortion}
             </button>
             <button type="button" className="dt-btn dt-btn-primary dt-btn-wide" aria-pressed={portion.marked} onClick={() => mark(!portion.marked)} data-testid="memorised">

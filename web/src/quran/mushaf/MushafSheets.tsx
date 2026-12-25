@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { fmt } from '../format'
+import { openPlace } from '../read/open-place'
 import { navigate, quranPath } from '../route'
 import { MUSHAFS, setMushaf, useMushafKey, type MushafKey } from '../uthmani'
 import { PAGES } from '../../v2/reading/meta'
@@ -300,7 +301,8 @@ export function MasahifSheet({ open, onClose, onAbout, onTajweed, page, onChosen
     setEdition('text')
     onClose()
     const [sura, aya] = PAGES[page - 1] ?? [1, 1]
-    navigate(quranPath(sura, key === 'hafs' ? aya : undefined))
+    if (key === 'hafs') openPlace(lang, sura, aya)
+    else navigate(quranPath(sura))
   }
   const textHafs = prefs.edition === 'text' && riwaya === 'hafs'
   return (

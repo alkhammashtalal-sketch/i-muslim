@@ -6,6 +6,7 @@ import { arabicDigits, fmt, foldArabic, numFmt } from './format'
 import { Mkp } from '../components/Ornaments'
 import { loadPrefs } from './prefs'
 import { navigate, quranPath } from './route'
+import { openPlace } from './read/open-place'
 import { lastPlace } from './read/places'
 import { LibraryTabs } from '../library/LibraryTabs'
 import { IcBook, IcBookmark, IcChevron, IcMic } from '../v2/reading/icons'
@@ -28,17 +29,21 @@ import { InkDraw } from '../v2/in-style'
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
   to,
+  place,
   className,
   children,
   label,
   current,
 }: {
   to: string
+  /** The ayah `to` names, when it is a place to read from (a quarter, a bookmark): opened with no ayah's panel over it. */
+  place?: [sura: number, aya: number]
   className?: string
   children: ReactNode
   label?: string
   current?: boolean
 }) {
+  const { lang } = useI18n()
   return (
     <a
       href={to}
@@ -48,7 +53,8 @@ export function ReaderLink({
       onClick={(e) => {
         if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
         e.preventDefault()
-        navigate(to)
+        if (place) openPlace(lang, ...place)
+        else navigate(to)
       }}
     >
       {children}

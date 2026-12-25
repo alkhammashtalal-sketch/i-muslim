@@ -56,7 +56,8 @@ class Sizes {
 }
 const doc = Object.assign(node(9, '#document'), { documentElement: Object.assign(node(1, 'HTML'), { style: { setProperty: () => undefined, removeProperty: () => undefined }, dataset: {}, dir: 'rtl' }), body: node(1, 'BODY'), activeElement: null, visibilityState: 'visible', querySelector: () => null, getElementById: (id: string) => (id === 'main' ? col : (col.ayah(Number(/^a-(\d+)$/.exec(id)?.[1])) as unknown)) })
 const at = { href: '', pathname: '/', search: '', hash: '', origin: 'https://example.invalid' }
-const go = (_: unknown, __: string, url: string) => void Object.assign(at, { pathname: url.split('?')[0] })
+const hist = { state: null as unknown, pushState: (_: unknown, __: string, url: string) => go(_, url), replaceState: (_: unknown, __: string, url: string) => go(_, url) }
+const go = (state: unknown, url: string) => ((hist.state = state), void Object.assign(at, { pathname: url.split('?')[0] }))
 const win = Object.assign(new Target(), { innerWidth: 390, document: doc, HTMLIFrameElement: class {}, matchMedia: () => ({ matches: true, addEventListener: () => undefined, removeEventListener: () => undefined }) })
 const store = new Map<string, string>()
 const mem = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, String(v)), removeItem: (k: string) => void store.delete(k), clear: () => store.clear(), key: (i: number) => [...store.keys()][i] ?? null, get length() { return store.size } }
@@ -66,7 +67,7 @@ const turns: (() => void)[] = []
 const clock = { at: 0, slow: 0 }
 for (const [k, v] of Object.entries({
   ResizeObserver: Sizes, window: Object.assign(win, { setTimeout: (f: () => void, ms: number) => setTimeout(f, ms), clearTimeout: (t: never) => clearTimeout(t) }),
-  document: doc, location: at, history: { pushState: go, replaceState: go, state: null }, navigator: { onLine: true, language: 'ar', userAgent: '' }, localStorage: mem, sessionStorage: mem,
+  document: doc, location: at, history: hist, navigator: { onLine: true, language: 'ar', userAgent: '' }, localStorage: mem, sessionStorage: mem,
   getComputedStyle: () => ({ scrollPaddingTop: '75px' }), requestAnimationFrame: (f: () => void) => setTimeout(f, 16), cancelAnimationFrame: (t: never) => clearTimeout(t), setImmediate: (f: () => void) => turns.push(f), performance: { now: () => Date.now() + clock.at }, fetch: async () => ({ ok: false, status: 404 }), __ASK_MOCK__: false, IS_REACT_ACT_ENVIRONMENT: true,
 })) vi.stubGlobal(k, v)
 
@@ -110,7 +111,9 @@ const { createRoot } = await import('../../web/node_modules/react-dom/client')
 const { Quran } = await import('../../web/src/quran/Quran')
 const { navigate, useRoute } = await import('../../web/src/quran/route')
 const { lastPlace, rememberPlace } = await import('../../web/src/quran/read/places')
-const { loadPrefs } = await import('../../web/src/quran/prefs')
+const { openPlace } = await import('../../web/src/quran/read/open-place')
+const { setEdition } = await import('../../web/src/quran/mushaf/editions')
+const { loadPrefs, savePrefs } = await import('../../web/src/quran/prefs')
 const { whereOf } = await import('../../web/src/quran/read/model')
 const { SURA_AYAT } = await import('../../web/src/v2/reading/meta')
 
@@ -228,6 +231,56 @@ describe('a page of the mushaf where no print is drawn', () => {
   it('a word found is opened at its own ayah there, on its page where a print is drawn', () => {
     const src = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src/quran/mushaf/SearchPage.tsx'), 'utf8')
     expect(src).toContain('navigate(pagesHere() ? mushafPagePath(h.page) : quranPath(h.sura, h.aya))')
+  })
+})
+
+describe('a place asked for: the day’s portion, a quarter of a juz, a bookmark (the coordinator, 25 December, item 16)', () => {
+  const opened = async (lang: string, sura: number, aya: number) => {
+    await act(async () => openPlace(lang, sura, aya))
+    await wait(50)
+    return [at.pathname, top(), live()]
+  }
+  afterEach(() => setEdition('text'))
+  it('its ayah at the top of the text, no panel over it, and it is the place kept', async () => {
+    rememberPlace(2, 7, false)
+    seen.close = null
+    expect(await opened('ar', 2, 142)).toEqual(['/quran/2', 142, 142])
+    expect(seen.close, 'no panel').toBeNull()
+    expect([lastPlace(2), loadPrefs().last]).toEqual([142, { sura: 2, aya: 142 }])
+    await to('/quran')
+    expect(await opened('en', 18, 1)).toEqual(['/quran/18', 1, 1])
+    expect(seen.close, 'no panel').toBeNull()
+  })
+  it('a print chosen that cannot be drawn here: the very ayah in the text, not the first of its page', async () => {
+    setEdition('v4')
+    seen.close = null
+    expect(await opened('ar', 2, 143)).toEqual(['/quran/2', 143, 143]) // (its page, 22, begins at 142)
+    expect(seen.close, 'no panel').toBeNull()
+    // …and the page alone, asked for after it, at its own first ayah
+    await to('/quran')
+    await to('/quran/page/22')
+    expect([at.pathname, top(), live()]).toEqual(['/quran/2', 142, 142])
+  })
+  it('a print chosen and drawn: its page, by the reading mode; ayah by ayah, the text', async () => {
+    setEdition('v4')
+    const asked = () => [at.pathname, (hist.state as { place?: number[] } | null)?.place]
+    openPlace('ar', 2, 143)
+    expect(asked()).toEqual(['/quran/page/22', [2, 143]])
+    savePrefs({ mode: 'ayah' })
+    openPlace('ar', 2, 143)
+    expect(asked()).toEqual(['/quran/2', undefined])
+    savePrefs({ mode: 'mushaf' })
+    openPlace('en', 2, 143)
+    expect(asked()).toEqual(['/quran/page/22', [2, 143]])
+    await wait(50)
+  })
+  it('every such button in every look goes this way; a note, whose words are in the panel, and «استمع إليها مرتين», whose «كرّر» is there, by the ayah’s link', () => {
+    const src = (f: string) => fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src', f), 'utf8')
+    for (const [f, n] of [['v2/reading/Ward.tsx', 2], ['v2/wird/WirdCard.tsx', 1], ['v2/wird/WirdPlan.tsx', 1], ['v2/wird/FiveMinutes.tsx', 1], ['v2/polish/goals/WirdPlanPremium.tsx', 1], ['theme/plan/PlanInk.tsx', 1], ['v2/daily/ramadan/parts/RamadanParts.tsx', 2], ['theme/library/IndexInk.tsx', 1], ['theme/reader/SavedInk.tsx', 1], ['quran/mushaf/MushafReader.tsx', 1], ['quran/mushaf/MushafSheets.tsx', 1]] as const)
+      expect((src(f).match(/openPlace\(lang, /g) ?? []).length, f).toBe(n)
+    for (const f of ['v2/reading/JuzIndex.tsx', 'v2/reading/Saved.tsx', 'v2/polish/ask/SavedWithAnswers.tsx']) expect((src(f).match(/<ReaderLink [^>]*place=\{\[/g) ?? []).length, f).toBe(1)
+    const byLink = ['v2/reading', 'v2/wird', 'v2/polish/goals', 'v2/daily/ramadan', 'theme/plan'].flatMap((d) => (fs.readdirSync(path.resolve(import.meta.dirname, '../../web/src', d), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f)).flatMap((f) => src(`${d}/${f}`).match(/navigate\(quranPath\([^)]*\)\)/g) ?? []))
+    expect(byLink).toEqual(['navigate(quranPath(held.from[0], held.from[1]))', 'navigate(quranPath(2, 184))'])
   })
 })
 

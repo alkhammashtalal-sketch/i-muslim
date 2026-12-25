@@ -8,7 +8,7 @@ import { fmt, numFmt } from './format'
 import { Divider, Mkp, SuraHead } from '../components/Ornaments'
 import { AyahEnd } from './AyahEnd'
 import { AyahNumber } from './AyahNumber'
-import { loadPrefs, savePrefs, type ReadMode } from './prefs'
+import { loadPrefs, readMode, savePrefs, type ReadMode } from './prefs'
 import { ReaderLink } from './QuranIndex'
 import { litAyah, useReciter, useRecitation, useRecitationHighlight } from './recitation'
 import { isSajda } from '../v2/reading/meta'
@@ -127,7 +127,7 @@ type ReadingSheet = null | 'options' | 'reciter' | 'mode' | 'display' | 'player'
 export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded, onWordLong }: Props) {
   const { t, lang, content } = useI18n()
   const num = numFmt(lang)
-  const [mode, setMode] = useState<ReadMode>(() => loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah'))
+  const [mode, setMode] = useState<ReadMode>(() => readMode(lang))
   const [data, setData] = useState<{ key: string; s: SuraResponse | null } | 'error' | null>(null)
   const [attempt, setAttempt] = useState(0)
   const [sheet, setSheet] = useState<ReadingSheet>(null)

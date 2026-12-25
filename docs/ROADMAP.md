@@ -96,6 +96,7 @@ Talal, 31 October 23:09: «خلاص أجّلها للإصدار القادم». 
 ## After 1.4.0
 
 - **Android: more than 64 pending notifications.** 1.4.0 keeps iOS's limit of 64 on both systems (`web/src/native/bells.ts`, `IOS_PENDING_LIMIT`). Android itself allows 500 alarms an app, so its reminders could be laid out for more days ahead. Put off with the coordinator's agreement (25 December 2026), for two reasons: 128 of them, with the adhan's own alarms, the goals' and the suhoor's, may pass the system's 500 after a time-zone change, when old and new stand together; and it touches four files the release gate calls sensitive (`device.ts`, `notify.ts`, `calendar-plan.ts`, `suhoor.ts`), each owing the 72-hour clock and 48 hours on a real phone, two weeks before the freeze.
+- **Umm al-Qura or Qatar chosen by hand in the far north.** Both set Isha at a fixed gap after Maghrib (90 minutes, and two hours in Ramadan for Umm al-Qura), so on summer nights at the latitude of Oslo or Helsinki the next Fajr may come before that Isha. The app never chooses them there by itself; only a person who picks one by hand meets it. Put off with the coordinator's agreement (25 December 2026), and the rule for it belongs to the religious reviewer (`docs/SHARIA_REVIEW_QUEUE.md` item 7).
 
 ## After 1.1
 Only new ideas that have not been planned or decided yet.

@@ -1,11 +1,12 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import type { Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
 import { AyahSheet, type WordStart } from '../AyahSheet'
 import { OVER, useClockOver } from '../../native/status-bar'
-import { navigate, mushafPagePath, quranPath } from '../route'
+import { navigate, mushafPagePath } from '../route'
+import { openPlace, placeAsked } from '../read/open-place'
 import { loadPrefs, savePrefs } from '../prefs'
 import { useSuras } from '../../v2/reading/useSuraNames'
 import { juzOf, PAGES, pageOf, SURA_AYAT, firstWords } from '../../v2/reading/meta'
@@ -129,12 +130,13 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
     if (!ip) setPage(start)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [start, ip])
-  // The Indo-Pak page of the ayah the reader opens at (its link's ayah, or the Madinah page's first); not when the
+  // The Indo-Pak page of the ayah the reader opens at (its link's ayah, the place asked for, or the Madinah page's first); not when the
   // route changed because this reader followed its own page (one Madinah page can lie on two Indo-Pak pages).
   const followed = useRef<number | null>(null)
+  const asked = useMemo(() => placeAsked(start), [start])
   useEffect(() => {
     if (!ipx || followed.current === start) return
-    const [fs, fa] = focus ? [focus.sura, focus.aya] : ((PAGES[start - 1] as [number, number] | undefined) ?? [1, 1])
+    const [fs, fa] = focus ? [focus.sura, focus.aya] : (asked ?? (PAGES[start - 1] as [number, number] | undefined) ?? [1, 1])
     setPage(ipx.pageOf(fs, fa))
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [ipx, start])
@@ -343,7 +345,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
             </button>
             <button type="button" className="icon-btn plain" aria-label={s.modeAyah} onClick={() => {
               savePrefs({ mode: 'ayah' })
-              navigate(quranPath(first[0], first[1]))
+              openPlace(lang, first[0], first[1])
             }}>
               <IcAyat size={20} />
             </button>

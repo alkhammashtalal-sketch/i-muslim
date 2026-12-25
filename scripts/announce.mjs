@@ -9,16 +9,18 @@
 //   node scripts/announce.mjs undo <fitr|adha> --zones Asia/Dhaka   takes those countries alone back: the Kingdom's and the others stay
 //   --env v11        the test server in place of the app's (i-muslim-next)
 //   --confirm <date> the confirmation given beforehand (.github/workflows/announce.yml), in place of the question
+//   --early <word>   and the word a day before the calendar's asks for beside the date (announce/rule.mjs EARLY_WORD)
 //
 // In order: the date's rule (announce/rule.mjs), the live file, what the app will say in Riyadh, in the first of the countries
-// added and in Karachi (the app's own functions, announce/say.ts), the date typed again, the writing, and the live file read until it says the same. What is
+// added and in Karachi (the app's own functions, announce/say.ts), the date typed again (and for a day
+// before the calendar's its word), the writing, and the live file read until it says the same. What is
 // written is one value of the Worker, HIJRI_ANNOUNCED, through the guard scripts/wr.sh: no code and no other file is
 // deployed, and the value is taken back as quickly. The server lays it over its own file (worker/src/app-files.ts).
 import { spawnSync } from 'node:child_process'
 import path from 'node:path'
 import process from 'node:process'
 import readline from 'node:readline/promises'
-import { announcement, check, dateText, knownZone, leftOut, namesOf, WHICH, zoneText } from './announce/rule.mjs'
+import { announcement, check, dateText, EARLY_WORD, earlyText, knownZone, leftOut, namesOf, saysEarly, WHICH, zoneText } from './announce/rule.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 export const SERVERS = { next: 'https://i-muslim-next.alkhammashtalal.workers.dev', v11: 'https://i-muslim-v11.alkhammashtalal.workers.dev' }
@@ -27,12 +29,13 @@ const USAGE = 'node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD> [--zon
 
 /** The arguments: the words, and the options with a value or without; null for an option it does not know. */
 export function args(list) {
-  const o = { words: [], env: 'next', show: false, confirm: null, zones: null }
+  const o = { words: [], env: 'next', show: false, confirm: null, early: null, zones: null }
   for (let i = 0; i < list.length; i++) {
     const a = list[i]
     if (a === '--show') o.show = true
     else if (a === '--env') o.env = list[++i] ?? ''
     else if (a === '--confirm') o.confirm = list[++i] ?? ''
+    else if (a === '--early') o.early = list[++i] ?? ''
     else if (a === '--zones') o.zones = (list[++i] ?? '').split(/[,،\s]+/).filter(Boolean)
     else if (a.startsWith('-')) return null
     else o.words.push(a)
@@ -41,7 +44,7 @@ export function args(list) {
 }
 
 /** The announcements the server holds, with this one added or taken out: for each Hijri day the day announced, or with the other
- *  countries it is announced for, { date, zones }. */
+ *  countries it is announced for, { date, zones }; a day before the calendar's has its mark, `early`. */
 export function changed(live, key, said) {
   const next = { ...live }
   if (said) next[key] = said
@@ -69,9 +72,10 @@ export async function run(list, d) {
   if (o.zones && which === 'ramadan') return stop('البلدان للعيدين وحدهما: رمضان يُكتب شهرًا في تقويم المملكة.')
   const strange = (o.zones ?? []).filter((z) => !knownZone(z))
   if (strange.length) return stop(`لا أعرف هذا التوقيت: ${strange.join('، ')}. يُكتب بحروفه هكذا: Asia/Kuwait`)
-  const rule = undo ? { ok: true, of: announcement(which, d.now) } : check(which, date, d.now)
-  if (!rule.ok && !(rule.early && o.show)) return stop(rule.why)
-  const { of } = rule
+  // the date first, with nothing asked of the server; an evening that has not come by the calendar is judged once more below, by
+  // the first of Ramadan the server holds
+  let rule = undo ? { ok: true, of: announcement(which, d.now) } : check(which, date, d.now)
+  if (!rule.ok && !rule.early) return stop(rule.why)
 
   let file
   try {
@@ -81,6 +85,10 @@ export async function run(list, d) {
   }
   const before = file?.announced
   if (!before || typeof before !== 'object') return stop('الخادم الحي لا يعرف الإعلان بعد: يُنشر خادم 1.4.0 أولًا. لم أكتب شيئًا.')
+  const ramadanOf = (key) => dayOf(before[key])
+  if (!undo) rule = check(which, date, d.now, ramadanOf)
+  if (!rule.ok && !(rule.early && o.show)) return stop(rule.why)
+  const { of } = rule
   if (undo && !before[of.key]) return stop(`لا إعلان مكتوب لـ${ar}.`)
   const [held, others] = [dayOf(before[of.key]), zonesOf(before[of.key])]
   // a country put by mistake is taken back alone: the day stays the one written
@@ -95,7 +103,8 @@ export async function run(list, d) {
   // the same day again says nothing new of the countries; another day is the Kingdom's alone, and theirs were of the day before it
   const typedZones = (o.zones ?? []).flatMap(namesOf).filter((z) => z !== 'Asia/Riyadh')
   const zones = undo ? others.filter((z) => !typedZones.includes(z)) : [...new Set([...(held === date ? others : []), ...typedZones])]
-  const after = changed(before, of.key, date && (zones.length ? { date, zones } : date))
+  const early = date === of.before
+  const after = changed(before, of.key, date && (zones.length || early ? { date, ...(zones.length ? { zones } : {}), ...(early ? { early: true } : {}) } : date))
   const want = date ?? held
   const places = (list) => (list.length ? `، ومعها ${list.map(zoneText).join('، ')}` : '')
   d.print(`${ar} ${of.key.slice(0, 4)}`)
@@ -103,6 +112,7 @@ export async function run(list, d) {
   d.print(`  على الخادم الآن: ${held ? dateText(held) + places(others) : 'لا إعلان'}`)
   d.print(`  بعد الكتابة: ${date ? dateText(date) + places(zones) : 'لا إعلان'}`)
   if (date && held && held !== date && others.length) d.print('  البلدان المكتوبة كانت لليوم السابق، فتُزال معه.')
+  if (early && !undo) d.print(`  ${earlyText(of, ramadanOf)}`)
   for (const c of o.zones ? leftOut(zones) : []) d.print(`  تنبيه: ${c.name} لها توقيتات أخرى لم تُكتب: ${c.zones.join('، ')}`)
   d.print('')
   try {
@@ -115,6 +125,9 @@ export async function run(list, d) {
 
   const typed = o.confirm ?? (await d.ask(`\nللتأكيد اكتب التاريخ ${date ? 'مرة أخرى' : 'الذي سيُزال'}: `))
   if (typed?.trim() !== want) return stop('التأكيد لا يطابق التاريخ، فلم أكتب شيئًا.')
+  // a day before the calendar's: its word too, unless the server holds that day already (countries added to it)
+  if (early && !undo && held !== date && !saysEarly(o.confirm === null ? await d.ask(`اليوم قبل يوم التقويم. إن كان هذا نص الإعلان فاكتب: ${EARLY_WORD}\n`) : o.early))
+    return stop(`اليوم قبل يوم التقويم، ولم تُكتب كلمة تأكيده («${EARLY_WORD}»)، فلم أكتب شيئًا.`)
   const w = await d.write(o.env, after)
   if (!w.ok) return stop(`لم يُكتب شيء. ما قاله الأمر:\n${w.text}`)
   d.print('\nكُتب. أقرأ الملف الحي…')

@@ -461,7 +461,9 @@ test.describe('«ختمة رمضان»', () => {
     await page.getByTestId('khatma-open').click()
     await page.getByTestId('khatma-start').click()
     await page.getByTestId('khatma-read').click()
-    await expect(page).toHaveURL(/\/quran\/1(\/1)?/)
+    // the text itself, with no ayah's panel over it (the coordinator, 25 December, item 16)
+    await expect(page).toHaveURL(/\/quran\/1(\?|$)/)
+    await expect(page.locator('dialog[open]')).toHaveCount(0)
   })
 })
 

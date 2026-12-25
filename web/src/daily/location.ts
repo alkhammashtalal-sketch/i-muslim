@@ -20,8 +20,11 @@ import { deviceStorage } from '../storage/device'
 /** `country`: the ISO code of a city picked from the list (add-on 0071-add13 §1, «تلقائي حسب البلد»); places saved
  *  before it, and located ones, go by their time zone (web/src/daily/method-auto.ts). `nameLang`: the interface language
  *  a picked city's `name` is written in; in another language the name is looked up again (web/src/v2/daily/place.tsx
- *  placeNameIn, 1.3.2 item 2.3). */
-export type Place = LatLng & { timeZone: string; name?: string; source: 'gps' | 'city'; country?: string; nameLang?: string }
+ *  placeNameIn, 1.3.2 item 2.3). `nameEd`: the edition of that language's names it was taken from (NAMES_EDITION). */
+export type Place = LatLng & { timeZone: string; name?: string; source: 'gps' | 'city'; country?: string; nameLang?: string; nameEd?: number }
+/** The languages whose names in the list were put right after it shipped, and the edition they are at: a city saved with a name
+ *  of an earlier one is named again, once, with nothing asked (Arabic, 25 December 2026: «القدس» for «أورسالم»). */
+export const NAMES_EDITION: Readonly<Record<string, number | undefined>> = { ar: 2 }
 /** One row of data/processed/cities.json: [name, arabicName, lat, lng, countryCode, timeZone, population]. */
 export type CityRow = [string, string | null, number, number, string, string, number]
 

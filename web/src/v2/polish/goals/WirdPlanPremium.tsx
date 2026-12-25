@@ -21,7 +21,8 @@ import { FIVE, type Five } from '../../../daily/prayed'
 import { useI18n } from '../../../i18n'
 import { JUZ_KEYS } from '../../../quran/mushaf/hifz-keys'
 import { addPages, shiftDue } from '../../../quran/mushaf/hifz-store'
-import { mushafPagePath, navigate, quranPath } from '../../../quran/route'
+import { openPlace } from '../../../quran/read/open-place'
+import { mushafPagePath, navigate } from '../../../quran/route'
 import { deviceStorage } from '../../../storage/device'
 import { feel } from '../../daily/adhkar/focus/haptics'
 import { fill, gregorianText, hijriWritten, num, plural } from '../../daily/format'
@@ -337,7 +338,7 @@ function Today({ plan }: { plan: Plan }) {
               </div>
             </div>
             <div className="gp-acts">
-              <button type="button" className="pe-btn" onClick={() => navigate(quranPath(portion.from[0], portion.from[1]))}>
+              <button type="button" className="pe-btn" onClick={() => openPlace(lang, ...portion.from)}>
                 <IcBook size={18} />
                 {W.openPortion}
               </button>

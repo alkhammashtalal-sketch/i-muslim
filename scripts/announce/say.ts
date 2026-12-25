@@ -12,7 +12,7 @@ import { hijriFileAt } from '../../worker/src/hijri-file'
 // @ts-expect-error a plain script, no types
 import { knownZone, zoneText } from './rule.mjs'
 
-type What = { which: 'ramadan' | 'fitr' | 'adha'; evening: string; date: string; announced: Record<string, string | { date: string; zones: string[] }> }
+type What = { which: 'ramadan' | 'fitr' | 'adha'; evening: string; date: string; announced: Record<string, string | { date: string; zones?: string[]; early?: true }> }
 const PLACES: Record<string, { name: string; lat: number; lng: number; timeZone: string; country: string; source: string }> = {
   'Asia/Riyadh': { name: 'الرياض', lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', country: 'SA', source: 'city' },
   'Asia/Karachi': { name: 'كراتشي', lat: 24.8607, lng: 67.0011, timeZone: 'Asia/Karachi', country: 'PK', source: 'city' },
