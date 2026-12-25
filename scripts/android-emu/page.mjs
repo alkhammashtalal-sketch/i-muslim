@@ -527,6 +527,22 @@ async function typing() {
     if (own && own.data) fs.writeFileSync(path.join(OUT, `typing-${name}-own.png`), Buffer.from(own.data, 'base64'))
   }
   const BOX = `[...document.querySelectorAll('textarea')].find((e) => e.getClientRects().length)`
+  // who moves the page once the field is pressed (Android 17, 25 December: the home stood at its top with the keyboard up, the
+  // field under it): the page's scroll, every hand of ours that writes it, and the window's own changes
+  const WATCH = `(() => {
+    const sc = document.querySelector('main'), d = Object.getOwnPropertyDescriptor(Element.prototype, 'scrollTop'), L = (window.__moves = []), t0 = performance.now()
+    const say = (w) => { if (L.length < 80) L.push(Math.round(performance.now() - t0) + ' ' + w) }
+    if (!sc) return
+    Object.defineProperty(sc, 'scrollTop', { configurable: true, get() { return d.get.call(this) }, set(v) { say('written ' + v + ' ' + String(new Error().stack).split('\\n').slice(2, 5).join(' < ')); d.set.call(this, v) } })
+    for (const k of ['scrollTo', 'scrollBy', 'scroll']) { const was = sc[k]; sc[k] = function () { say(k + ' ' + JSON.stringify([].slice.call(arguments)) + ' ' + String(new Error().stack).split('\\n').slice(2, 5).join(' < ')); return was.apply(this, arguments) } }
+    const into = Element.prototype.scrollIntoView
+    Element.prototype.scrollIntoView = function () { say('scrollIntoView ' + this.className + ' ' + String(new Error().stack).split('\\n').slice(2, 5).join(' < ')); return into.apply(this, arguments) }
+    sc.addEventListener('scroll', () => say('at ' + Math.round(sc.scrollTop) + ' of ' + sc.scrollHeight))
+    addEventListener('resize', () => say('window ' + innerHeight + ', at ' + Math.round(sc.scrollTop)))
+    if (window.visualViewport) for (const k of ['resize', 'scroll']) visualViewport.addEventListener(k, () => say('viewport ' + k + ' ' + Math.round(visualViewport.height) + ' from ' + Math.round(visualViewport.offsetTop)))
+    for (const k of ['focusin', 'focusout']) addEventListener(k, (e) => say(k + ' ' + e.target.tagName))
+  })()`
+  const PLACE = `(() => { const e = ${BOX}, sc = document.querySelector('main'), r = e.getBoundingClientRect(); return JSON.stringify({ top: Math.round(r.top), foot: Math.round(r.bottom), window: innerHeight, at: sc ? Math.round(sc.scrollTop) : -1, focus: document.activeElement === e }) })()`
   const STYLE = (css) => `(() => { const s = document.createElement('style'); s.textContent = ${JSON.stringify(css)}; document.head.appendChild(s) })()`
   const PLAIN = `(() => {
     document.querySelectorAll('link[rel=stylesheet],style').forEach((e) => e.remove())
@@ -554,9 +570,14 @@ async function typing() {
       await sleep(1500)
       if (dress) (await js(dress), await sleep(1500))
       const rest = await js('innerHeight')
+      await js(WATCH)
       await press('the box', BOX)
       await sleep(3500)
       await pic(name)
+      const it = JSON.parse(await js(PLACE))
+      const seen = it.top >= 0 && it.foot <= it.window
+      say(`${seen ? 'PASS' : 'FAIL'} ${name}: the field at ${it.top} to ${it.foot} of the ${it.window} the keyboard leaves${it.focus ? '' : ', without the focus'}; the page at ${it.at}`)
+      for (const w of JSON.parse(await js('JSON.stringify(window.__moves || [])')).slice(0, seen ? 12 : 60)) say(`      ${w}`)
       say(`   ${name}: ${rest} high at rest, ${await js('innerHeight')} with the keyboard, scrolled ${await js('Math.round(scrollY)')} of ${await js('document.documentElement.scrollHeight')}`)
       if (name !== 'home' && name !== 'plain') continue
       // does it stay: the page moved by a finger, the keyboard sent away, and brought back
