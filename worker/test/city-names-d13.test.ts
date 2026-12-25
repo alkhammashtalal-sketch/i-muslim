@@ -4,9 +4,9 @@ import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 // @ts-expect-error: a plain .mjs script
 import { build, chooseNames, GEO_CODES, inScript, listId, OURS } from '../../scripts/daily/city-names.mjs'
 // @ts-expect-error: a plain .mjs script
-import { ARABIC } from '../../scripts/daily/city-names-ar.mjs'
+import { arabicNames, isArabic, layArabic } from '../../scripts/daily/city-names-ar.mjs'
 import { searchCities, type CityRow } from '../../web/src/daily/location'
-import { cityName, CITY_NAME_LANGS, loadCityNames, loadCities, nearestCity } from '../../web/src/v2/daily/place'
+import { cityName, CITY_NAME_LANGS, loadCityNames, loadCities, localCityName, nearestCity, oneEntry, placeNameIn, underCity } from '../../web/src/v2/daily/place'
 import type { Lang } from '../../shared/api'
 
 // Decision 13 (relay/w1/0072-review-queue/decisions-1.3.md): the city names in the reader's language from GeoNames'
@@ -15,7 +15,7 @@ import type { Lang } from '../../shared/api'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const GEO = path.join(ROOT, 'web/public/geo')
 const citiesBuf = fs.readFileSync(path.join(GEO, 'cities.json'))
-const rows = JSON.parse(citiesBuf.toString('utf8')).rows as [string, string | 0, number, number, string, number][]
+const rows = JSON.parse(citiesBuf.toString('utf8')).rows as [string, string | 0, number, number, string, number, string?][]
 const of = listId(rows) as string
 type NamesFile = { of: string; count: number; names: Record<string, string> }
 const file = (l: string) => JSON.parse(fs.readFileSync(path.join(GEO, 'names', `${l}.json`), 'utf8')) as NamesFile
@@ -28,15 +28,42 @@ describe('the files', () => {
     expect(files).not.toContain('ar')
     expect(files).not.toContain('en')
   })
-  it('the Arabic names of ours are in the list, each of its own row', () => {
-    let n = 0
-    for (const [country, names] of Object.entries(ARABIC as Record<string, Record<string, string>>))
-      for (const [name, ar] of Object.entries(names)) {
-        const mine = rows.filter((r) => r[0] === name && r[4] === country)
-        expect(mine.map((r) => r[1]), `${name} ${country}`).toEqual(mine.map(() => ar))
-        n += mine.length
-      }
-    expect(n).toBeGreaterThanOrEqual(3)
+  // The coordinator, 25 December 2026 (15:19, item 17): a third of the list's Arabic names were not Arabic (Dubai in Urdu,
+  // Alexandria in Kurdish, London in Uyghur). Every name in Arabic's own letters, and ten cities by name, so it cannot return.
+  it('every Arabic name in Arabic\'s own letters alone, a space and a hyphen: no Persian, Urdu, Kurdish or Uyghur letter', () => {
+    const odd = rows.map((r, i) => `${i} ${r[0]} ${r[1]}`).filter((_, i) => rows[i][1] && !/^[ءآأؤإئابةتثجحخدذرزسشصضطظعغفقكلمنهوىي -]+$/.test(String(rows[i][1]).replace('عمّان', 'عمان')))
+    expect(odd).toEqual([])
+    for (const ch of 'پچژگکیەێۆڵۋېںٹڈڑےہھ') {
+      expect(rows.filter((r) => String(r[1]).includes(ch)).map((r) => r[0]), ch).toEqual([])
+      expect(isArabic(`لند${ch}ن`), ch).toBe(false)
+    }
+    // the name a city is also searched by, in the same letters
+    expect(rows.filter((r) => r[6] !== undefined && !isArabic(r[6])).map((r) => r[6])).toEqual([])
+    // and the script that builds the list refuses such a name
+    expect(() => layArabic([['London', 'لأندأن', 51.5, -0.1, 'GB'], ['Dubai', 'دبئی', 25.2, 55.2, 'AE']], new Map())).toThrow('دبئی')
+  })
+  it.each([
+    ['Makkah', 'SA', 'مكة المكرمة'],
+    ['Madinah', 'SA', 'المدينة المنورة'],
+    ['Dubai', 'AE', 'دبي'],
+    ['Alexandria', 'EG', 'الإسكندرية'],
+    ['Damascus', 'SY', 'دمشق'],
+    ['Amman', 'JO', 'عمّان'],
+    ['London', 'GB', 'لندن'],
+    ['Istanbul', 'TR', 'إسطنبول'],
+    ['Hafar Al-Batin', 'SA', 'حفر الباطن'],
+    ['Unaizah', 'SA', 'عنيزة'],
+    ['Eilat', 'IL', 'إيلات'],
+  ])('%s (%s) is «%s»', (name, country, ar) => {
+    expect(rows.filter((r) => r[0] === name && r[4] === country).map((r) => r[1])).toEqual([ar])
+  })
+  it('the names read again on 25 December 2026 are the list\'s, each of its own row; a table of another list is refused', () => {
+    const table = arabicNames() as Map<number, { name: string; country: string; arabic: string | null; from: string; also: string | null }>
+    expect(table.size).toBe(2497)
+    for (const [i, t] of table) expect([rows[i][0], rows[i][4], rows[i][1] || null, rows[i][6] ?? null], String(i)).toEqual([t.name, t.country, t.arabic, t.also])
+    expect(new Set([...table.values()].map((t) => t.from))).toEqual(new Set(['geonames', 'letters', 'known', 'review', 'none']))
+    expect([...table.values()].filter((t) => (t.arabic === null) !== (t.from === 'none'))).toEqual([])
+    expect(() => layArabic(rows.slice(1).map((r) => [...r]))).toThrow('city-names-ar.tsv: row')
   })
   it('each built from this list (its rows and count), its names in the language\'s letters and not the list\'s own', () => {
     for (const l of CITY_NAME_LANGS) {
@@ -121,5 +148,42 @@ describe('in the app', () => {
     const { localCityName } = await import('../../web/src/v2/daily/place')
     expect(searchCities(list, 'Pékin', 5, (r) => localCityName(r, 'fr')).map((r) => r[0])).toContain('Beijing')
     expect(searchCities(list, 'Pékin', 5)).toEqual([])
+  })
+  it('a city is found by the Arabic name it had before, and shown by the one it has', async () => {
+    const list = await loadCities()
+    const find = (q: string) => oneEntry(searchCities(list, q, 30), 'ar').map((r) => cityName(r, 'ar'))
+    expect(find('استانبول')).toEqual(['إسطنبول'])
+    expect(find('اسطنبول')).toEqual(['إسطنبول'])
+    expect(find('شيكاجو')).toContain('شيكاغو')
+    expect(find('بمبئي')).toEqual(['مومباي'])
+    expect(find('القدس الشرقية')).toEqual(['القدس'])
+    // a name that was another city's is not kept: «موسكو» stood for Mesquite, in Texas
+    expect(find('موسكو')).toEqual(['موسكو'])
+    expect(find('جحفية')).toEqual([])
+  })
+  it('under a city\'s name its Latin one and its country\'s code; beside al-Quds no code, in any language', async () => {
+    const list = await loadCities()
+    const of = (name: string) => list.find((r) => r[0] === name)!
+    expect(underCity(of('Riyadh'), 'ar')).toBe('Riyadh · SA')
+    expect(underCity(of('Riyadh'), 'en')).toBe('SA')
+    for (const lang of ['ar', 'en', ...CITY_NAME_LANGS] as Lang[]) {
+      await loadCityNames(lang)
+      for (const name of ['Jerusalem', 'East Jerusalem', 'West Jerusalem']) expect(underCity(of(name), lang), `${lang} ${name}`).toBe(cityName(of(name), lang) === name ? '' : name)
+    }
+  })
+  it('GeoNames\' «King Faisal Military City» stands in Hafar al-Batin: it is that city in every language, and is not found by its own name', async () => {
+    const list = await loadCities()
+    for (const lang of ['ar', 'en', ...CITY_NAME_LANGS] as Lang[]) {
+      await loadCityNames(lang)
+      const find = (q: string) => oneEntry(searchCities(list, q, 30, (r) => localCityName(r, lang)), lang)
+      expect(find('king faisal'), lang).toEqual([])
+      const [hafar, ...more] = find('hafar al')
+      expect(more, lang).toEqual([])
+      // who stands there, or picked it before, reads the city whose hours they are given
+      const near = await nearestCity({ lat: 28.45, lng: 45.967 }, lang)
+      expect(cityName(near!, lang), lang).toBe(cityName(hafar, lang))
+      expect(await placeNameIn({ lat: 28.45, lng: 45.967, timeZone: 'Asia/Riyadh', source: 'city', country: 'SA', name: 'King Faisal Military City', nameLang: 'xx' }, lang), lang).toBe(cityName(hafar, lang))
+    }
+    expect(cityName((await nearestCity({ lat: 28.45, lng: 45.967 }, 'ar'))!, 'ar')).toBe('حفر الباطن')
   })
 })

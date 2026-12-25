@@ -25,8 +25,9 @@ export type Place = LatLng & { timeZone: string; name?: string; source: 'gps' | 
 /** The languages whose names in the list were put right after it shipped, and the edition they are at: a city saved with a name
  *  of an earlier one is named again, once, with nothing asked (Arabic, 25 December 2026: «القدس» for «أورسالم»). */
 export const NAMES_EDITION: Readonly<Record<string, number | undefined>> = { ar: 2 }
-/** One row of data/processed/cities.json: [name, arabicName, lat, lng, countryCode, timeZone, population]. */
-export type CityRow = [string, string | null, number, number, string, string, number]
+/** One row of data/processed/cities.json: [name, arabicName, lat, lng, countryCode, timeZone, population], and in the app's list
+ *  the Arabic name it was shown by before, searched and never shown («استانبول»; scripts/daily/city-names-ar.mjs). */
+export type CityRow = [string, string | null, number, number, string, string, number, string?]
 
 const KEY = 'muslim.place.v1'
 /** When a located place was last read (the tap on «استعمل موقعي», or the last refresh tried), in ms since 1970. */
@@ -316,14 +317,14 @@ export function startGpsRefresh(delayMs = 2000): () => void {
 
 const fold = (s: string) => s.normalize('NFKD').replace(/[̀-ًͯ-ٰٟ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase().trim()
 
-/** Cities whose name (Latin or Arabic) starts with the query, the most populous first. */
+/** Cities whose name (Latin or Arabic, or the Arabic one they had before) starts with the query, the most populous first. */
 export function searchCities(rows: CityRow[], q: string, limit = 20, local?: (r: CityRow) => string | undefined): CityRow[] {
   const f = fold(q)
   if (!f) return []
   const out: CityRow[] = []
   for (const r of rows) {
     const l = local?.(r)
-    if (fold(r[0]).startsWith(f) || (r[1] && fold(r[1]).startsWith(f)) || (l && fold(l).startsWith(f))) out.push(r)
+    if ([r[0], r[1], l, r[7]].some((n) => n && fold(n).startsWith(f))) out.push(r)
     if (out.length >= limit) break
   }
   return out
