@@ -4,6 +4,8 @@
 // isolate, as the page already shows a proper name (Sources.tsx `<bdi dir="ltr">`). The words are the registry's, letter
 // for letter: only the elements round them change (worker/test/rules8-1224.test.ts).
 import type { ReactNode } from 'react'
+import { useI18n } from '../../i18n'
+import { digitsIn } from '../../i18n/digits'
 
 const ARABIC_SCRIPT = /[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]/
 /** A Latin name: from a Latin letter through letters, digits and the marks names and licences carry («CC BY-SA 2.0»,
@@ -34,10 +36,12 @@ export function latinParts(s: string): Part[] {
   return out
 }
 
-/** The text with each Latin name in its own left-to-right isolate. */
-export function LatinRuns({ text }: { text: string }): ReactNode {
-  const parts = latinParts(text)
-  if (parts.length === 1 && !parts[0].latin) return text
+/** The text with each Latin name in its own left-to-right isolate; in the Arabic interface a number of the text's own is in Arabic digits
+ *  («المغربي (١٥٠٤)»: the council of 24 December 2026, item 12), and one inside a Latin name stays as the name has it. */
+export function LatinRuns({ text: words }: { text: string }): ReactNode {
+  const { lang } = useI18n()
+  const parts = latinParts(words).map((p) => (lang === 'ar' && !p.latin ? { ...p, text: digitsIn(p.text, lang) } : p))
+  if (parts.length === 1 && !parts[0].latin) return parts[0].text
   return parts.map((p, i) =>
     p.latin ? (
       <bdi key={i} dir="ltr">
