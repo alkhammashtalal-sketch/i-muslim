@@ -124,7 +124,11 @@ describe('1. the Quran’s reading', () => {
     expect(frames).toContain('<InkFramed root={body} of=".rd-ayah-box" full />')
     expect(frames).toContain('useEffect(() => watchNudge(body, SHEET_FRAMES), [body])')
     // Sheet.tsx is read before the first screen: what it asks of «حبر» is in in-style.tsx, there already, and brings nothing with it
+    // but the look's own file, which the style gives it before it is shown (ink-runtime.ts waits for ink-styles.ts), and no other name
     expect([...own.matchAll(/^import (?!type)[^\n]* from '([^']+)'/gm)].map((m) => m[1])).toEqual(['react'])
+    expect(own.replace(/^\s*(\/\/|\/?\*).*$/gm, '')).not.toMatch(/import\(/)
+    expect(read('web/src/theme/ink-styles.ts')).toContain("drawSheets(lazy(() => import('./reader/SheetFrames')))")
+    expect(read('web/src/theme/ink-runtime.ts')).toContain("if (loadStylePrefs().style === 'ink') await loadInkStyles().catch(() => undefined)")
   })
   it('the reciter has the thin ring of «القرّاء», not the ornate one; without the switch the line folds to the one it was', () => {
     expect(read('web/src/v2/reading/NowPlaying.tsx')).toContain("{import.meta.env.VITE_ART_KIT === 'on' && !(import.meta.env.VITE_THEME_INK === 'on' && ink) ? (")

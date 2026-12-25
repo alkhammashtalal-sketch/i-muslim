@@ -1,5 +1,5 @@
 // What «حبر» draws in a sheet over the reading, read only in a build with VITE_THEME_INK=on, and only when a sheet opens in that style
-// (v2/in-style.tsx InSheet): the sheets are the app's own in both looks (components/Sheet.tsx), dressed by sheets-ink.css.
+// (v2/in-style.tsx InSheet, which the style gives this as it starts): the sheets are the app's own in both looks (components/Sheet.tsx), dressed by sheets-ink.css.
 //   - the manuscript's frame round the ayah of its panel (quran/AyahSheet.tsx; all-pages-1224.md §5 «ورقة الآية»: ج); its room round the
 //     words is in the style sheet, there before the picture comes;
 //   - the framed words, each in its frame's middle by its ink (CLAUDE.md §8), as the kit's are on a page (theme/kit/frames.ts).

@@ -6,7 +6,7 @@
 //   const TimesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/times/TimesInk')) : null
 //   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
 // (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
-import { createContext, lazy, Suspense, useState, useSyncExternalStore, type ReactNode } from 'react'
+import { createContext, Suspense, useState, useSyncExternalStore, type ComponentType, type ReactNode } from 'react'
 import type { fitShelves } from '../library/premium/Shelves'
 import type { QuranIndexView } from '../quran/QuranIndex'
 import type { FastingDraw, IftarDraw, KhatmaDraw } from './daily/ramadan/parts/RamadanParts'
@@ -61,8 +61,10 @@ export type InkDrawings = {
 }
 export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})
 
-// What «حبر» draws in a sheet (theme/reader/SheetFrames.tsx), read when one opens in that style and not before.
-const SheetFrames = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../theme/reader/SheetFrames')) : null
+/** What «حبر» draws in a sheet (theme/reader/SheetFrames.tsx), given by the style itself as its sheets are read, before it is shown
+ *  (theme/ink-runtime.ts): this file is read before the first screen, and even the names of that one's files are left out of it. */
+let SheetFrames: ComponentType<{ body: HTMLElement }> | null = null
+export const drawSheets = (by: ComponentType<{ body: HTMLElement }>) => void (SheetFrames = by)
 /** A sheet's body (components/Sheet.tsx), its elements the same in both looks: in «حبر» its framed words are centred by their ink and an
  *  ayah in it has the manuscript's frame; in «مزخرف», and on the home, the element alone. */
 export function InSheet({ children }: { children: ReactNode }) {
