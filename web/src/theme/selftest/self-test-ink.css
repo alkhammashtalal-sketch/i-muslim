@@ -53,9 +53,8 @@
   width: 100%;
   margin-top: 26px;
 }
-.sti-wide + .sti-wide {
+.sti-wide.is-second {
   min-height: 50px;
-  margin-top: 12px;
   border-radius: 25px;
   font-size: 1rem;
 }

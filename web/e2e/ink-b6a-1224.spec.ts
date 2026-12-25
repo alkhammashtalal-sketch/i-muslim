@@ -148,7 +148,9 @@ test('4. «خطتي»: from its setting to its day, the day memorised and not, a
   await page.getByTestId('memorised').click()
   await expect(page.getByTestId('memorised')).toHaveAttribute('aria-pressed', 'true')
   expect((await kept()).doneOn).toBeTruthy()
-  expect(await filled(page)).toHaveLength(0)
+  // («افتح ورد اليوم», at the screen's foot: the one filled button of the day, memorised or not; the council's third round, 13 and 14)
+  await expect(page.locator('.ik-foot > [data-testid="open-portion"]')).toBeInViewport({ ratio: 1 })
+  expect(await filled(page)).toHaveLength(1)
   await page.getByTestId('memorised').click()
   await expect(page.getByTestId('memorised')).toHaveAttribute('aria-pressed', 'false')
   // the prayer a part follows, from its sheet

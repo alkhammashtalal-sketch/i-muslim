@@ -107,7 +107,7 @@ const ar: WirdPlanStrings = {
   finishAround: 'تختمها نحو',
   daysOfPlan: 'أيام الخطة',
   today: 'اليوم',
-  savePlan: 'احفظ الخطة',
+  savePlan: 'ابدأ الخطة',
   memorised: 'حفظت ورد اليوم',
   memorisedDone: 'حُفظ اليوم',
   removePlan: 'احذف الخطة',

@@ -129,6 +129,11 @@
 .ik-scroll[data-foot] .ik-main {
   padding-bottom: 28px;
 }
+/* a page's one filled button alone in it: the column's width */
+.ik-foot > .ik-btn {
+  display: flex;
+  width: 100%;
+}
 /* over the app's floating bar where it shows: the bar's own height, the 22 it floats over the edge, and 14 between; the
  * fade before that bar, which would lie over the controls, goes meanwhile (Page.tsx) */
 .has-v2-nav .ik-page:not([data-bar-away]) .ik-foot {

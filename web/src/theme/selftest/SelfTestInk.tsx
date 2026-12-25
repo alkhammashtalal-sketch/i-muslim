@@ -1,8 +1,8 @@
 // «اختبر حفظك» in «حبر» (/today/selftest; the approved board empty/ink/ink-m3-selftest.png and its addendum; all-pages-1224.md §5: ب، هـ),
 // read only in a build with VITE_THEME_INK=on, and only when the reader's style is «حبر».
 //   before anything is memorised (`onAdded`, as polish/empty/SelfTestEmpty.tsx, from the same words and the same store): the lectern in
-//     a gold ring, the title, the three steps between hairlines, «اختر سورًا أحفظها» the one filled button, «ابدأ خطة حفظ» the second,
-//     and the privacy line; the surahs in a sheet;
+//     a gold ring, the title, the three steps between hairlines, «ابدأ خطة حفظ» and the privacy line; «اختر سورًا أحفظها», the one filled
+//     button, at the screen's foot; the surahs in a sheet;
 //   the test itself: the page's own ayat, words and buttons as they stand (v2/wird/SelfTest.tsx), each ayah in the manuscript's frame,
 //     dressed by self-test-ink.css.
 import { useState, type ReactNode } from 'react'
@@ -27,7 +27,7 @@ const Rahl = () => (
   </svg>
 )
 
-function Empty({ onAdded }: { onAdded: () => void }) {
+function Empty({ title, onAdded }: { title: string; onAdded: () => void }) {
   const { lang } = useI18n()
   const E = EMPTY_TEXT[lang]
   const suras = useSuras()
@@ -45,7 +45,17 @@ function Empty({ onAdded }: { onAdded: () => void }) {
     [E.step3, E.step3Sub],
   ]
   return (
-    <>
+    <InkPage
+      title={title}
+      testId="self-test-empty"
+      className="sti"
+      frames={TEST_FRAMES}
+      foot={
+        <InkButton onClick={() => setPicking(true)} aria-haspopup="dialog" testId="self-test-pick">
+          {E.pickSuras}
+        </InkButton>
+      }
+    >
       <div className="sti-hero">
         <span className="sti-rahl" aria-hidden="true">
           <Rahl />
@@ -66,10 +76,7 @@ function Empty({ onAdded }: { onAdded: () => void }) {
           </li>
         ))}
       </ol>
-      <InkButton className="sti-wide" onClick={() => setPicking(true)} aria-haspopup="dialog" testId="self-test-pick">
-        {E.pickSuras}
-      </InkButton>
-      <InkButton kind="line" className="sti-wide" onClick={() => openToday('/today/wird')} testId="self-test-plan">
+      <InkButton kind="line" className="sti-wide is-second" onClick={() => openToday('/today/wird')} testId="self-test-plan">
         {E.startPlan}
       </InkButton>
       <InkPrivacy>{E.private}</InkPrivacy>
@@ -99,21 +106,16 @@ function Empty({ onAdded }: { onAdded: () => void }) {
           {E.addThem}
         </InkButton>
       </Sheet>
-    </>
+    </InkPage>
   )
 }
 
 export default function SelfTestInk({ title, onAdded, children }: { title: string; onAdded?: () => void; children?: ReactNode }) {
+  if (onAdded) return <Empty title={title} onAdded={onAdded} />
   return (
-    <InkPage title={title} testId={onAdded ? 'self-test-empty' : 'self-test-ink'} className="sti" frames={TEST_FRAMES}>
-      {onAdded ? (
-        <Empty onAdded={onAdded} />
-      ) : (
-        <>
-          <InkDivider />
-          <InkFramed of=".wd-ayah">{children}</InkFramed>
-        </>
-      )}
+    <InkPage title={title} testId="self-test-ink" className="sti" frames={TEST_FRAMES}>
+      <InkDivider />
+      <InkFramed of=".wd-ayah">{children}</InkFramed>
     </InkPage>
   )
 }

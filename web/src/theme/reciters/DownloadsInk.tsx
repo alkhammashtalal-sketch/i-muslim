@@ -37,7 +37,7 @@ import { DISPLAY } from '../../v2/reading/display-strings'
 import { IcDownload } from '../../v2/reading/icons'
 import { ReciterAvatar } from '../../v2/reading/ReciterAvatar'
 import { isolate, useSuras } from '../../v2/reading/useSuraNames'
-import { InkBar, InkButton, InkChevron, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRow, InkSection, InkSub, InkSwitch, useInitials, useWholeShell } from '../kit'
+import { InkBar, InkButton, InkChevron, InkDivider, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRow, InkSection, InkSub, InkSwitch, useInitials, useWholeShell } from '../kit'
 import { DOWNLOADS_FRAMES } from './frames'
 import './downloads-ink.css'
 
@@ -67,6 +67,7 @@ export default function DownloadsInk() {
 
   return (
     <InkPage title={t.title} testId="downloads-ink" className="dli" inMain onBack={back} frames={DOWNLOADS_FRAMES}>
+      <InkDivider />
       {reads.length === 0 ? (
         <section className="dli-empty" aria-labelledby="dli-empty-h" data-testid="rcp-empty">
           <span className="dli-none" aria-hidden="true">

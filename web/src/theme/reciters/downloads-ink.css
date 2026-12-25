@@ -12,6 +12,11 @@
   border-top: 1px solid var(--hair);
   border-bottom: 1px solid var(--hair);
 }
+/* (right under the divider, with no hairline of its own over it) */
+.dli .ik-divider + .dli-total {
+  margin-top: -8px;
+  border-top: 0;
+}
 .dli-total-t {
   flex: 1 1 9rem;
   min-width: 0;

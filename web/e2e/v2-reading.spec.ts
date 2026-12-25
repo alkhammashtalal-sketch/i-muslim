@@ -154,9 +154,9 @@ test.describe('reading additions (0032 C)', () => {
     await page.getByRole('button', { name: 'أتممت ورد اليوم' }).click()
     await expect(page.locator('.rd-ward-big')).toHaveText('الجزء ٢')
     await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '1')
-    // The seven-day plan is written out and marked suggested, «سبعة أيام مقترحة» (add-on 0072-add154 §2: «واقتراح السبع
-    // ظاهر»; web/src/v2/wird/strings.ts khatmaSeven), no longer the digit chip «٧ أيام».
-    await page.getByRole('button', { name: /^سبعة أيام/ }).click()
+    // The seven-day plan is marked suggested, «٧ أيام مقترحة» (add-on 0072-add154 §2: «واقتراح السبع ظاهر»;
+    // web/src/v2/wird/strings.ts khatmaSeven), its number in digits as the others' (the board wird.png of 24 December).
+    await page.getByRole('button', { name: /^٧ أيام مقترحة/ }).click()
     await expect(page.locator('.rd-ward-big')).toHaveText('الورد ١')
     // The reminder inside the app, on the reader's index.
     await page.getByRole('switch', { name: 'تذكير بالورد' }).click()

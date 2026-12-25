@@ -118,6 +118,9 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/g, '} · {')
         // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
         .replace("import { InStyle } from '../in-style'\n", '')
+        // a portion of one ayah says its number once, in every build (that council's third round, item 14)
+        .replace('  // (a portion of one ayah has its number once)\n', '')
+        .replace("${a[1] === b[1] ? '' : `–${n(b[1])}`}`", '–${n(b[1])}`')
         // a goal's starting number, thirty in every build (that council's item 23, and its second list, item 2)
         .replace(/ {2}\/\/ thirty days by default[^\n]*\n {2}\/\/[^\n]*\n(?=.*useState\(30\))/, '')
         .replace('const [target, setTarget] = useState(30)', 'const [target, setTarget] = useState(40)')
@@ -133,12 +136,14 @@ describe('off: the two screens as they were (ramadan-148)', () => {
   const plan = () => days.makePlan({ kind: 'sura', n: 3 }, 5, model.DEFAULT_AFTER, true, today)
   /** A line's separator aside: the comma stands for the dot beside an Arabic number since the council of 24 Dec 2026, item 2. */
   const apart = (html: string) => html.replace(/ · |، /g, ' | ')
+  /** And «آل عمران ٦–٦» is «آل عمران ٦» since its third round. */
+  const once = (html: string) => html.replace(/ ([\d٠-٩۰-۹]+)–\1(?![\d٠-٩۰-۹])/g, ' $1')
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: «أهدافي» and «خطتي» (setting and the day) render the same markup as on ramadan-148`, () => {
       expect(render(lang, h(Goals))).toBe(render(lang, h(GoalsB)))
-      expect(apart(render(lang, h(WirdPlan)))).toBe(apart(render(lang, h(WirdPlanB))))
+      expect(apart(render(lang, h(WirdPlan)))).toBe(once(apart(render(lang, h(WirdPlanB)))))
       planStore.set(plan())
-      expect(apart(render(lang, h(WirdPlan)))).toBe(apart(render(lang, h(WirdPlanB))))
+      expect(apart(render(lang, h(WirdPlan)))).toBe(once(apart(render(lang, h(WirdPlanB)))))
       // with goals, the five marked, the five hidden
       goalsLib.saveGoals([{ id: 'g1', title: 'x', createdAt: today, doneDays: [today], target: 40 }])
       prayed.savePrayed({ full: ['2026-12-01'], day: today, prayed: ['fajr'] })

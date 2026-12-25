@@ -337,9 +337,10 @@ const words = (page: Page, but = 'none') =>
  *  their place (14; test 28); and the app's own name over each reply, which the board of the answer has not (answer.png). And the
  *  hours in Ramadan's table, there without «ص/م», which their columns say (compared one by one in ink-b6b-1224.test.ts); the
  *  sentence of the time now with its end in its row, there «حتى ٢:٤٧» in the row and the sentence under them (11; test 25); how a
- *  dhikr is counted, said there of «تمّ», the one filled button (its first list, item 3; test 21); and the small numbers of the qibla's
- *  dial, of which «حبر» leaves out the one under the mark (ink-b6b-1224.test.ts holds the others). */
-const ELSEWHERE = '.qd text[font-size="11"], [data-testid="tp-row-line"], #fx-hint, [data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who, [data-testid="ramadan-table"] [data-k]'
+ *  dhikr is counted, said there of «تمّ», the one filled button (its first list, item 3; test 21); the small numbers round the ornate
+ *  qibla's dial, which the board's has not (its third round, 11); and «خطتي»'s opening line, whose second sentence «حبر» says once, whole,
+ *  under the plan's own lines (that round's 14; ink-b6a-1224.test.ts holds both sentences). */
+const ELSEWHERE = '.qd text[font-size="11"], .gp-intro, [data-testid="tp-row-line"], #fx-hint, [data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who, [data-testid="ramadan-table"] [data-k]'
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0

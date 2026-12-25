@@ -318,7 +318,7 @@ export type MoreStrings = {
 const moreAr: MoreStrings = {
   levelWord: 'كلمة', levelLine: 'سطر', levelAyah: 'آية', hideBy: 'الكشف', showAll: 'أظهر الكل', done: 'انتهيت', reciteHint: 'سمّع من حفظك، واضغط الكلمة لتكشفها',
   howWas: 'كيف كان تسميعك؟', howNote: 'اختيارك يحدد موعد مراجعتها القادمة', again: 'أحتاج إعادتها', hard: 'بصعوبة', good: 'حفظتها', easy: 'بسهولة', nextOn: 'المراجعة {date}',
-  fsrsNote: 'المواعيد بطريقة التكرار المتباعد، من مكتبة مفتوحة المصدر', plan: 'خطتي', planIntro: 'ما حفظته يعود إليك في وقته، قبل أن يُنسى.', dueToday: 'للمراجعة اليوم', upcoming: 'القادم',
+  fsrsNote: 'المواعيد بطريقة التكرار المتباعد.', plan: 'مراجعة الحفظ', planIntro: 'ما حفظته يعود إليك في وقته، قبل أن يُنسى.', dueToday: 'للمراجعة اليوم', upcoming: 'القادم',
   planEmpty: 'لا شيء في خطتك بعد. افتح صفحة، ثم «الحفظ».', planNote: 'خطتك على جهازك وحده. وموعد المراجعة يظهر هنا وفي أعلى المصحف، بلا إشعارات.', pageItem: 'صفحة {n}، {sura}',
   dueLine: 'حان موعد مراجعة صفحة {n}', review: 'راجِع', hideLine: 'أخفِ هذا السطر', remove: 'أزل من الخطة',
   searchTitle: 'البحث في القرآن', byWord: 'الكلمة', byRoot: 'الجذر', searchHint: 'اكتب كلمة من القرآن', results: 'المواضع: {n}', noResults: 'لا موضع لهذه الكلمة.',

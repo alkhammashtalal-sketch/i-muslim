@@ -93,6 +93,8 @@ const { AboutTranslations } = await import('../../web/src/v2/sources/AboutTransl
 const { default: TranslationsInk } = await import('../../web/src/theme/about/TranslationsInk')
 const { default: WirdPlanPremium } = await import('../../web/src/v2/polish/goals/WirdPlanPremium')
 const { default: PlanInk } = await import('../../web/src/theme/plan/PlanInk')
+const { WIRD_PLAN } = await import('../../web/src/v2/wird/strings-plan')
+const { GOALS_PREMIUM_TEXT } = await import('../../web/src/v2/polish/goals/strings-goals-premium')
 const { FiveMinutes } = await import('../../web/src/v2/wird/FiveMinutes')
 const { default: FiveInk } = await import('../../web/src/theme/plan/FiveInk')
 const { planStore } = await import('../../web/src/v2/wird/stores')
@@ -215,7 +217,15 @@ describe('1. nothing missing, nothing new', () => {
   }, 60_000)
   it('«خطتي»: setting a plan, its daily face with the khatma, a pause, a plan done', () => {
     const pair = (lang: Lang): [string, string] => [render(lang, h(WirdPlanPremium)), render(lang, h(PlanInk))]
-    expect(compare('no plan', pair, 40)).toEqual([])
+    // the opening line's second sentence, that the days end at the ends of ayat, is said once and whole under the plan's lines (the council's
+    // third round, 14): the first alone opens the page (in Thai, which writes no stop, the line stays whole)
+    const first = (lang: Lang) => WIRD_PLAN[lang].planIntro.split(/(?<=[.。۔।።])/u)[0]
+    expect(compare('no plan', pair, 40)).toEqual(LANGS.filter((l) => first(l) !== WIRD_PLAN[l].planIntro).map((l) => `no plan ${l}: «${flat(WIRD_PLAN[l].planIntro)}» 1 → 0`))
+    for (const l of LANGS) {
+      const runs = says(render(l, h(PlanInk))).runs
+      for (const said of [first(l), GOALS_PREMIUM_TEXT[l].ayahEnds]) expect(runs.filter((r) => r === flat(said)), `${l}: ${said}`).toHaveLength(1)
+    }
+    expect(LANGS.filter((l) => first(l) === WIRD_PLAN[l].planIntro).length).toBeLessThanOrEqual(1)
     const p = PLAN()
     planStore.set(p)
     expect(compare('today', pair, 40)).toEqual([])
@@ -248,7 +258,8 @@ describe('1. nothing missing, nothing new', () => {
   })
   it('the search, the memorised pages, the translations: every text and name of the ornate page', () => {
     expect(compare('search', both(SearchPage, SearchInk), 2)).toEqual([])
-    expect(compare('hifz', both(HifzPlan, HifzInk), 4)).toEqual([])
+    // with no page in it yet, what opens the Mushaf: the app's own words (the council's third round, 15)
+    expect(compare('hifz', both(HifzPlan, HifzInk), 4)).toEqual(LANGS.map((l) => `hifz ${l}: new «${flat(STRINGS[l].readQuran)}»`))
     expect(compare('translations', both(AboutTranslations, TranslationsInk), 6)).toEqual([])
   })
 })
