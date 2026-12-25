@@ -11,7 +11,10 @@
 #   restart the adhan and «منبّه السحور» after a restart of the phone alone (a part of audio), with what stood set
 #   tap     a tap on the adhan's own notification, on a day of Ramadan and on an ordinary day: the page it opens; over a page
 #           already open; and the app given back by the system after such a tap, opened by its icon: the welcome again
-#   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 34, 35, 36, 37.0.
+#   walk    every page of the app in LANGS (Arabic and English): it opens, has its words, throws nothing and is no wider than
+#           the phone; its pictures; and where each piece of it stands. On 29 (Android 10, the oldest it serves, whose web
+#           view is Chrome 74) and on a later one, then: node walk-cmp.mjs <walk-ar.json of 29> <walk-ar.json of 34>
+#   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 29, 34, 35, 36, 37.0.
 # THE DATA: data/ is not in git (CLAUDE.md §7), so the app is built without the offline copy. No secret, no key of ours (a
 # debug build). A run starts from an empty machine, so nothing is ever deleted here.
 set -uo pipefail
@@ -305,7 +308,17 @@ back() {
   timeout 3000 node "$HERE/page.mjs" back || { [ $? = 124 ] && log "FAIL the back round: not done in 50 minutes, stopped after the line above"; BAD=1; }
 }
 
-case "${1:-}" in build | back | exact | audio | restart | tap) ;; *) echo "cloud.sh build | back | exact | audio | restart | tap" >&2; exit 2 ;; esac
+# A day of its own, the same on every phone, so two phones' pages hold the same words (a day near today: the server's
+# certificate must stand in it)
+walk() {
+  local l
+  ready
+  sh_ settings put global auto_time 0; sh_ date -u 122607002026.00 > /dev/null; sleep 3; log "the phone's day: $(sh_ date | tr -d '\r')"
+  for l in ${LANGS:-ar en}; do timeout 3300 node "$HERE/page.mjs" walk "$l" || { [ $? = 124 ] && log "FAIL the walk in $l: not done in 55 minutes"; BAD=1; }; done
+  crashes
+}
+
+case "${1:-}" in build | back | exact | audio | restart | tap | walk) ;; *) echo "cloud.sh build | back | exact | audio | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do

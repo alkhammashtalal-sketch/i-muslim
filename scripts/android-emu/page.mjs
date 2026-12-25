@@ -5,7 +5,7 @@
 // And hands for the other rounds of cloud.sh. For the sound: `seed`, the app past its welcome with a place; `listen`, a sura
 // opened and its recitation started by a touch. For a notification's tap: `open <link> [#hash]`, the app standing open on a
 // page; `at <the page wanted> <what> [what must be in view]`, the page the tap opened; `welcome <what>`, the welcome page
-// shown, as at every launch by the icon (CLAUDE.md §8).
+// shown, as at every launch by the icon (CLAUDE.md §8). `walk <language>`: every page of the app, one after another.
 // Node alone (24: fetch and WebSocket are built in); nothing to install.
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
@@ -29,6 +29,8 @@ const front = () => /(?:topResumedActivity|mResumedActivity)[^\n]*com\.alkhammas
 let ws = null
 let n = 0
 const waiting = new Map()
+/** What the page's code threw and nothing caught, since it was last emptied (`walk`). */
+const thrown = []
 /** Every wait here has its own end: a port that takes the connection and never answers would hold the round for hours. */
 async function attach() {
   quiet(() => ws?.close())
@@ -44,6 +46,7 @@ async function attach() {
     if (!open) continue
     ws.onmessage = (m) => {
       const d = JSON.parse(m.data)
+      if (d.method === 'Runtime.exceptionThrown') thrown.push(((d.params.exceptionDetails.exception || {}).description || d.params.exceptionDetails.text || '').split('\n').slice(0, 2).join(' | ').slice(0, 260))
       const w = waiting.get(d.id)
       if (w) (waiting.delete(d.id), d.error ? w[1](new Error(d.error.message)) : w[0](d.result))
     }
@@ -244,7 +247,106 @@ async function listen() {
   shot(`listen-${Date.now()}`)
 }
 
+// ---- every page of the app (DELIVERY-1.4 row 5.8: the oldest web view it serves, Android 10's Chrome 74, and a later one)
+/** The pages by the app's own links (web/src/quran/route.ts, web/src/v2/daily/TodayView.tsx). «/today/mosques» goes home
+ *  on Android, by design (native/android/maps.ts). A page reached by a touch has the touch's own selector last. */
+const WALK = `home / ; settings / [data-testid=mihrab-settings] ; ask /ask ; about /#about ; language /language ; sources /sources
+  translations /today/translations ; quran /quran ; sura /quran/36 ; sura-short /quran/112 ; ayah /quran/2/255 ; mushaf /quran/page/50
+  saved /quran/saved ; ward /quran/ward ; reciters /quran/reciters ; downloads /quran/downloads ; display /quran/display
+  search /quran/search ; hifz /quran/hifz ; books /books ; usul /book/usul ; tawhid /book/tawhid ; hadith /hadith/4196
+  mawaqif /mawaqif ; graves /mawaqif/graves ; adhkar /today/adhkar ; tasbih /today/tasbih ; names /today/names ; words /today/words
+  times /today/times ; month /today/month ; qibla /today/qibla ; calendar /today/calendar ; goals /today/goals ; name /today/name/5
+  salaf /today/salaf/1 ; qudsi /today/qudsi/1 ; friday /today/reminder/friday ; ramadan /today/ramadan ; prayer /today/lesson/prayer
+  wudu /today/lesson/wudu ; hajj /today/lesson/hajj ; tajweed /today/lesson/tajweed ; wird /today/wird ; five /today/wirdfive
+  selftest /today/selftest ; forty /today/forty ; riyad /today/riyad ; riyad-bab /today/riyad/1 ; newmuslim /today/newmuslim
+  shahada /today/newmuslim/shahada ; salah /start/salah ; islam /start/islam`
+  .split(/[;\n]/).map((l) => l.trim().split(/\s+/)).filter((l) => l.length > 1)
+/** What stands on the page, in words Chrome 74 reads: its letters on the screen, what runs past the phone's side, and the
+ *  box of every piece from its top (walk-cmp.mjs sets two phones' boxes side by side). */
+const STANDS = `(() => {
+  const W = innerWidth, H = innerHeight, top = [...document.querySelectorAll('dialog[open]')].pop() || document.querySelector('.shell') || document.body
+  const name = (e) => e.tagName.toLowerCase() + (e.getAttribute('class') || '').trim().split(/\\s+/).filter(Boolean).slice(0, 2).map((c) => '.' + c).join('')
+  const nth = (e) => { let n = 0; for (let x = e.previousElementSibling; x; x = x.previousElementSibling) if (name(x) === name(e)) n++; return n ? ':' + n : '' }
+  const boxes = {}, wide = []
+  let letters = 0, count = 0
+  const see = (e, way, scrolls) => {
+    const s = getComputedStyle(e)
+    if (s.display === 'none' || s.visibility === 'hidden') return
+    const r = e.getBoundingClientRect(), here = way + '>' + name(e) + nth(e)
+    if (r.width > 0 && r.height > 0 && r.top < H * 2.5 && r.bottom > -H) {
+      if (count++ < 2500) boxes[here.slice(-180)] = [r.left, r.top, r.width, r.height].map((v) => Math.round(v * 10) / 10)
+      if (r.top < H && r.bottom > 0) for (const t of e.childNodes) if (t.nodeType === 3) letters += t.data.trim().length
+      if (!scrolls && s.position !== 'absolute' && (r.right > W + 1.5 || r.left < -1.5)) wide.push(name(e) + ' ' + Math.round(r.left) + '…' + Math.round(r.right))
+    }
+    if (e.tagName === 'svg' || e.tagName === 'SVG' || e.tagName === 'CANVAS') return
+    const on = scrolls || s.overflowX === 'auto' || s.overflowX === 'scroll' || s.overflowX === 'hidden'
+    for (const c of e.children) see(c, here, on)
+  }
+  see(top, '', false)
+  const long = [document.scrollingElement, ...document.querySelectorAll('.dt-screen, .thread, .shell, main')].filter((e) => e && e.scrollWidth > e.clientWidth + 1 && !/auto|scroll/.test(getComputedStyle(e).overflowX)).map((e) => name(e) + ' ' + e.scrollWidth + ' of ' + e.clientWidth)
+  return JSON.stringify({ at: location.pathname + location.hash, W, H, letters, wide: wide.slice(0, 6), long, boxes })
+})()`
+/** The page's own scroller moved by that much: the tallest there is. */
+const DOWN = (y) => `(() => { const s = [document.scrollingElement, ...document.querySelectorAll('*')].filter((e) => e && e.scrollHeight > e.clientHeight + 40 && (e === document.scrollingElement || /auto|scroll/.test(getComputedStyle(e).overflowY))).sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth || b.scrollHeight - a.scrollHeight)[0]; if (!s) return 0; const was = s.scrollTop; s.scrollTop = was + ${y}; return s.scrollTop - was })()`
+const picture = async (name) => {
+  const r = await cdp('Page.captureScreenshot', { format: 'jpeg', quality: 72 }).catch(() => null)
+  if (r) fs.writeFileSync(path.join(OUT, `${name}.jpg`), Buffer.from(r.data, 'base64'))
+  else quiet(() => shot(name))
+}
+async function walk(lang) {
+  const file = path.join(OUT, `walk-${lang}.json`)
+  const all = { lang, agent: '', pages: {} }
+  seed({ lang, content: lang })
+  await start('imuslim://quran')
+  await cdp('Runtime.enable')
+  all.agent = await js('navigator.userAgent')
+  say(`== every page in «${lang}», ${(all.agent.match(/Android \d+/) || [''])[0]}, web view ${(all.agent.match(/Chrome\/[\d.]+/) || [''])[0]}`)
+  for (const [key, to, touch] of WALK) {
+    let why = ''
+    try {
+      if (!pid() || !front()) (await start('imuslim://quran'), await cdp('Runtime.enable'))
+      thrown.length = 0
+      const [route, hash] = to.split('#')
+      await go('/quran')
+      await sleep(300)
+      await go(route)
+      if (hash) await js(`location.hash = ${JSON.stringify(hash)}`)
+      if (touch) (await until('its button', `document.querySelector(${JSON.stringify(touch)})`), await tap(touch))
+      // drawn: its letters stand still for a second, and there are some
+      let was = -1
+      let s = null
+      for (const end = Date.now() + 25_000; Date.now() < end; await sleep(1000)) {
+        s = JSON.parse(await js(STANDS))
+        if (s.letters === was && was >= 20) break
+        was = s.letters
+      }
+      await js('document.fonts.ready.then(() => 1)')
+      await sleep(400)
+      s = JSON.parse(await js(STANDS))
+      all.pages[key] = { ...s, thrown: [...thrown] }
+      await picture(`walk-${lang}-${key}`)
+      if ((await js(DOWN(800))) > 60) (await sleep(700), await picture(`walk-${lang}-${key}-down`))
+      if (['home', 'quran', 'times', 'ask'].includes(key)) shot(`walk-${lang}-${key}-phone`)
+      const past = [...s.long, ...s.wide]
+      why = s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : s.at !== to ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
+      if (touch) (await back(), await sleep(300))
+    } catch (e) {
+      why = `stopped, ${e.message.split('\n')[0]}`
+      quiet(() => shot(`walk-${lang}-${key}-stopped`))
+      await start('imuslim://quran').catch(() => {})
+      await cdp('Runtime.enable').catch(() => {})
+    }
+    if (why) bad++
+    say(`${why ? 'FAIL' : 'PASS'} ${lang} ${key}${why ? `: ${why}` : ''}`)
+    fs.writeFileSync(file, JSON.stringify(all))
+  }
+}
+
 const what = process.argv[2]
+if (what === 'walk') {
+  await walk(process.argv[3] || 'ar').catch((e) => (bad++, say(`FAIL the walk stopped: ${e.message.split('\n')[0]}`)))
+  process.exit(bad ? 1 : 0)
+}
 if (what === 'seed') (seed(), process.exit(0))
 if (what === 'listen') {
   try {
@@ -308,7 +410,7 @@ if (what === 'welcome') {
   say(`${ok ? 'PASS' : 'FAIL'} ${name}: ${JSON.stringify(got)}${ok ? '' : ` (wanted the welcome page at /; in front: ${front()})`}`)
   process.exit(ok ? 0 : 1)
 }
-if (what !== 'back') (console.error('page.mjs back | seed | listen | open | at | welcome'), process.exit(2))
+if (what !== 'back') (console.error('page.mjs back | seed | listen | open | at | welcome | walk'), process.exit(2))
 await backButton()
 say(bad ? `${bad} not as wanted` : 'all as wanted')
 process.exit(bad ? 1 : 0)
