@@ -56,8 +56,9 @@ for (const width of [390, 320])
         const btn = page.getByTestId('month-share')
         await expect(btn).toBeVisible()
         const box = (await btn.boundingBox())!
-        expect(box.width).toBeGreaterThanOrEqual(44)
-        expect(box.height).toBeGreaterThanOrEqual(44)
+        // (to the thousandth: 44 is told as 43.999998 where the button stands on a part of a pixel)
+        expect(Math.round(box.width * 1000) / 1000).toBeGreaterThanOrEqual(44)
+        expect(Math.round(box.height * 1000) / 1000).toBeGreaterThanOrEqual(44)
         expect(box.x).toBeGreaterThanOrEqual(0)
         expect(box.x + box.width).toBeLessThanOrEqual(width)
         // in the month's header, above the table

@@ -993,6 +993,10 @@
 .tp .rm-count .dt-muted {
   color: #e6dcc3;
 }
+/* the date under the day in the narrow table: no text of this page under 13 px */
+.tp-table .rm-under {
+  font-size: 0.8125rem;
+}
 /* today's row in lapis: its day, and the date under it in the narrow table */
 .tp-table tr.is-today .tp-rn,
 .tp-table tr.is-today .rm-under {

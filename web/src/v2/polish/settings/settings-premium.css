@@ -765,6 +765,22 @@ dialog.sp-dialog.sp-ornate::backdrop {
   margin: -4px 0 0;
   padding: 0 0 10px;
 }
+/* «مظهر المناسبات» beside them (occasions-art/LookRow.tsx: the settings' own row and small line), as they are */
+.sp-ornate .sp-box > [data-sp-scan] > .section {
+  gap: 0;
+  margin: 0;
+}
+.sp-ornate .sp-box > [data-sp-scan] > .section > .row {
+  min-height: 56px;
+  padding: 9px 0;
+}
+.sp-ornate .sp-box > [data-sp-scan] > .section > p.small {
+  margin: -4px 0 0;
+  padding: 0 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: #5f574b;
+}
 
 /* «وعدنا» under «بياناتك»: its own lit card */
 .sp-ornate .sp-promise .v2-set-section {
