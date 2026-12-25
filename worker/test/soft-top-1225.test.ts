@@ -98,20 +98,21 @@ describe('the frame every daily page stands in (Screen.tsx)', () => {
   const screen = read('web/src/v2/daily/Screen.tsx')
 
   it('its scroller watched, and to the phone’s bottom edge, the home indicator’s inset its own room', () => {
-    expect(screen).toContain("ref={still ? undefined : softTop} className={`dt-screen${still ? '' : ' dt-page'}")
+    expect(screen).toContain("ref={softTop} className={`dt-screen${still ? '' : ' dt-page'}")
     expect(read('web/src/v2/daily/page-edges.css')).toMatch(/\.dt-page \{\s*margin-bottom: calc\(-1 \* env\(safe-area-inset-bottom\)\);\s*padding-bottom: env\(safe-area-inset-bottom\);\s*\}/)
   })
 
   it('the light beside the scroller, not in it: the melt would take it away with the page', () => {
     const light = screen.indexOf('className="dt-light"')
-    const scroller = screen.indexOf('ref={still ? undefined : softTop}')
+    const scroller = screen.indexOf('ref={softTop}')
     expect(light).toBeGreaterThan(0)
     expect(scroller).toBeGreaterThan(light)
     expect(screen.slice(light, scroller)).toMatch(/<TimeLayer part="paper"[^\n]*\n\s*<\/div>\n\s*\)\}\n\s*<div $/)
   })
 
-  it('the language picker alone keeps the edges it was approved with (a locked first screen)', () => {
+  it('the language picker (a locked first screen) keeps the foot it was approved with; its top melts once it has moved, as every page’s', () => {
     expect(read('web/src/v2/lang/LangPicker.tsx')).toContain('<Screen title={s.title} still>')
+    expect(screen).not.toContain('ref={still')
     expect(read('web/e2e/first-screen-lock.json').length).toBeGreaterThan(10)
   })
 
