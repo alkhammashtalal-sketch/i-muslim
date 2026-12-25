@@ -199,25 +199,35 @@ quiet_() { gone; sleep 2; }
 # (BOOT_COMPLETED) when it gets to it, on a slow machine minutes after the boot, and a prayer whose time passed before that
 # word is dropped by design (AdhanAlarmPlugin.arm: never rung late). So the adhan is set well ahead, and when the word came
 # and what stood set before and after it are written: a silent adhan then says why.
-setnow() { grep -oE "$ID\.(adhan|suhoor)\.[A-Z_]+" "$OUT/$1" | sort | uniq -c | tr -s ' \n' ' '; }
+# Only what stands set: the system's list names each pending alarm («RTC_WAKEUP #n: Alarm{…}») and, under it, its tag; the
+# same tags come again further down, in its history of those that rang or were taken away.
+setnow() { awk -v id="$ID" '/^ *[A-Z_]+ #[0-9]+: Alarm/ { a = index($0, id); next } a && /tag=/ { if (match($0, /(adhan|suhoor)\.[A-Z_]+/)) print substr($0, RSTART, RLENGTH); a = 0 }' "$OUT/$1" | sort | uniq -c | tr -s ' \n' ' '; }
 sounding() { # sounding <seconds>: waits that long at the most for a player of the app, and says how long it took
   local f u; f=$(now); u=$(sh_ stat -c %u /data/data/$ID | tr -d '\r')
   while [ $(($(now) - f)) -lt "$1" ]; do sh_ dumpsys audio | grep -qE "AudioPlaybackConfiguration.*u/pid:$u/.*state:started" && { log "sounding after $(($(now) - f)) s"; return; }; sleep 2; done
   log "nothing sounding in $1 s"
 }
 restarted() {
-  local n b
+  local n b a s
   log "== after a restart of the phone, the app not opened"
   sh_ setprop persist.logd.size 16M
-  plan 41:0:600; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 720 > /dev/null; sleep 4; n=$(now)
-  sh_ dumpsys alarm > "$OUT/alarm-before.txt"; log "set before it: $(setnow alarm-before.txt)"
-  adb_ reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s"
-  while b=$(sh_ logcat -d -b events | grep am_proc_start | grep -m1 "$ID" | tr -d '\r'); [ -z "$b" ] && [ "$(now)" -lt $((n + 560)) ]; do sleep 5; done
-  log "the app first woken: ${b:-not in 560 s}"
+  # The suhoor first, then the app ended, and the adhan last: the probe closes onto the app's own page, which sets its plan
+  # again and drops an adhan it does not know. On 25 Dec 2026 (Android 14, 15 and 16) the check's adhan was gone in that way
+  # before the restart began, and the silence after it was written as the app's failure.
+  s=$(($(now) + 760)); sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 760 > /dev/null; sleep 6; gone
+  a=$(($(now) + 600)); plan 41:0:600; n=$(now)
+  sh_ dumpsys alarm > "$OUT/alarm-before.txt"; b=$(setnow alarm-before.txt); log "set before it: $b"
+  case "$b" in *adhan.ALARM*suhoor.ALARM*) ;; *) log "FAIL the check's own alarms do not stand before the restart: it says nothing of the app"; BAD=1; return ;; esac
+  # The grant given by a command is kept in memory and written to the disk some time after: written now, so the restart does
+  # not take it back (Android 14 that night: the suhoor's alarm came back inexact, its window 8 min 34 s)
+  sh_ cmd appops write-settings > /dev/null 2>&1; sleep 2
+  adb_ reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s, exact alarms: $(sh_ appops get $ID SCHEDULE_EXACT_ALARM | tr -d '\r' | tail -1)"
+  while b=$(sh_ logcat -d -b events | grep am_proc_start | grep -m1 "$ID" | tr -d '\r'); [ -z "$b" ] && [ "$(now)" -lt $((a - 40)) ]; do sleep 5; done
+  log "the app first woken: ${b:-not before $((a - n - 40)) s}"
   sleep 8; sh_ dumpsys alarm > "$OUT/alarm-after.txt"; log "set $(($(now) - n)) s after: $(setnow alarm-after.txt)"
-  while [ "$(now)" -lt $((n + 594)) ]; do sleep 2; done; sounding 45; heard restart-adhan 'USAGE_[A-Z_]+'
+  while [ "$(now)" -lt $((a - 6)) ]; do sleep 2; done; sounding 45; heard restart-adhan 'USAGE_[A-Z_]+'
   sh_ logcat -d -b all > "$OUT/restart-log.txt"
-  gone; while [ "$(now)" -lt $((n + 716)) ]; do sleep 2; done; sounding 45; heard restart-suhoor USAGE_ALARM; hard restart; quiet_
+  gone; while [ "$(now)" -lt $((s - 6)) ]; do sleep 2; done; sounding 45; heard restart-suhoor USAGE_ALARM; hard restart; quiet_
 }
 adhan() { log "== the adhan, the app closed, the screen locked ($1)"; adb_ logcat -c; plan 40:0:70; asleep; sleep 75; heard "adhan-$1" 'USAGE_[A-Z_]+'; hard "adhan-$1"; quiet_; }
 suhoor() { log "== the suhoor alarm, the app closed, the screen locked ($1)"; adb_ logcat -c; sh_ am start -n $ID/.suhoor.SuhoorProbeActivity -e in 90 > /dev/null; sleep 4; gone; asleep; sleep 95; heard "suhoor-$1" USAGE_ALARM; awake; pic "suhoor-$1"; hard "suhoor-$1"; quiet_; }

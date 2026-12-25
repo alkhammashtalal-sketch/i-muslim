@@ -240,7 +240,18 @@ async function listen() {
   await start('imuslim://quran/36')
   const button = `[...document.querySelectorAll('button')].find((b) => b.getClientRects().length && /^(استمع|Listen)/.test((b.innerText || b.getAttribute('aria-label') || '').trim()))`
   await until('the button «استمع»', button, 60_000)
-  const p = JSON.parse(await js(`(() => { const e = ${button}; e.scrollIntoView({ block: 'center' }); const r = e.getBoundingClientRect(); return JSON.stringify({ x: r.x + r.width / 2, y: r.y + r.height / 2 }) })()`))
+  await js(`${button}.scrollIntoView({ block: 'center' })`)
+  // The sura settles in its place first: a press sent while it still moved landed on an ayah and opened its sheet (25 Dec
+  // 2026, Android 14, 15 and 16). The same place twice, and the button itself the thing under the finger.
+  const place = `(() => { const e = ${button}; if (!e) return ''; const r = e.getBoundingClientRect(), x = r.x + r.width / 2, y = r.y + r.height / 2, t = document.elementFromPoint(x, y); return t && e.contains(t) ? JSON.stringify({ x, y }) : '' })()`
+  let p = null
+  for (let i = 0, was = ''; i < 60 && !p; i++) {
+    await sleep(500)
+    const now = await js(place)
+    if (now && now === was) p = JSON.parse(now)
+    was = now
+  }
+  if (!p) throw new Error('«استمع» did not come to rest under the finger in 30 s')
   await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] })
   await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
   await sleep(6000)
