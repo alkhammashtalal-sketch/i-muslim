@@ -484,6 +484,17 @@ async function bars() {
       await attach()
       await same('left and given back')
       shot(`bars-${lang}`)
+      // the box held, the app left and given back with its keyboard: what is drawn, at once and after some seconds (on 25 December
+      // Android 16's emulator had the prayers' row twice over the box); pictures, to be looked at
+      await press('the question’s box', `document.querySelector('textarea')`).catch(() => {})
+      await sleep(3000)
+      shot(`typing-${lang}`)
+      sh('input keyevent 3')
+      await sleep(2500)
+      sh(`am start -W -n ${ID}/.MainActivity`)
+      for (const [n, wait] of [[1, 1000], [2, 3000], [3, 5000]]) (await sleep(wait), shot(`typing-${lang}-back-${n}`))
+      await attach()
+      await js('(document.activeElement?.blur(), 1)')
     } catch (e) {
       bad++
       quiet(() => shot(`bars-${lang}-stopped`))
