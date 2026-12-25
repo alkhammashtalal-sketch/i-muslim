@@ -31,6 +31,7 @@ import type { PassageResponse, TafsirText } from '../../../../../shared/api'
 import { Mkp } from '../../../components/Ornaments'
 import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, STAR_LETTER, type SkyClear, type SkyStar } from './sky-stars'
 import { useI18n } from '../../../i18n'
+import { countSepOf } from '../../../i18n/digits'
 import { AyahEnd } from '../../../quran/AyahEnd'
 import { getKatheerEn, type QfTafsir } from '../../../quran/api'
 import { arabicBlockLang, arabicDigits, fmt, numFmt } from '../../../quran/format'
@@ -315,7 +316,7 @@ function AyahQuote({ part, label }: { part: Extract<Loaded, { kind: 'ayah' }>; l
   const p = part.p
   const a = p.ayah!
   const refParts = refOf(a)
-  const refLine = refParts.join(' · ')
+  const refLine = refParts.join(countSepOf(lang))
   const byKind = lang !== 'ar' ? meaningSource(p.meaning) : undefined
   const loc: ReportLoc = { type: 'ayah', id: `${a.sura}:${a.aya}`, lang, source: 'ksu', label: refLine, ...(byKind ? { byKind } : {}) }
   return (
@@ -567,7 +568,7 @@ function TafsirFolds({ part }: { part: Extract<Loaded, { kind: 'ayah' }> }) {
       alive = false
     }
   }, [lang, a.sura, a.aya])
-  const loc: ReportLoc = { type: 'ayah', id: `${a.sura}:${a.aya}`, lang, source: 'ksu', label: refOf(a).join(' · ') }
+  const loc: ReportLoc = { type: 'ayah', id: `${a.sura}:${a.aya}`, lang, source: 'ksu', label: refOf(a).join(countSepOf(lang)) }
   return (
     <>
       <p className="nd-ref nc-of">

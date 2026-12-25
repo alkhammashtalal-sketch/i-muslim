@@ -12,7 +12,7 @@ import { navigate, useRoute } from '../../../quran/route'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { salafDeck } from '../../cards/decks'
-import { quoteNote } from '../../daily/arabic-marks'
+import { arabicIndicIn, quoteNote, sepOf } from '../../daily/arabic-marks'
 import { num } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafParts, salafProofUrl, salafSource, type SalafCard } from '../../daily/salaf/salaf-model'
@@ -97,6 +97,8 @@ export default function SalafPremium() {
   const [sharing, setSharing] = useState(st.share)
   const [cards, setCards] = useState(false)
   const [topic, setTopic] = useState<string | null>(null)
+  // in the Arabic interface the volume's and the page's numbers in Arabic digits (the council of 24 Dec 2026, item 12)
+  const srcOf = (c: SalafCard) => (lang === 'ar' ? arabicIndicIn(salafSource(c)) : salafSource(c))
   const topics = useMemo(() => salafTopics(), [])
   const list = salafUnder(topic)
   const card = st.card
@@ -107,6 +109,11 @@ export default function SalafPremium() {
     openToday(`/today/salaf/${n}`)
     document.querySelector('.pe')?.scrollTo({ top: 0 })
   }
+  const book = card && (
+    <BookLink id={bookIdOfShamela(card.url)}>
+      <span className="sl-source">{srcOf(card)}</span>
+    </BookLink>
+  )
   return (
     <PremiumPage title={SALAF_TITLE} titleLang="ar" testId="salaf-premium">
       {card && note ? (
@@ -130,12 +137,19 @@ export default function SalafPremium() {
             </blockquote>
             <p className="pe-by">{salafAttribution(card)}</p>
             <p className="pe-src">
-              <BookLink id={bookIdOfShamela(card.url)}>
-                <span className="sl-source">{salafSource(card)}</span>
-              </BookLink>
-              <span className="pe-dot" aria-hidden="true">
-                ·
-              </span>
+              {sepOf(srcOf(card)) === ' · ' ? (
+                <>
+                  {book}
+                  <span className="pe-dot" aria-hidden="true">
+                    ·
+                  </span>
+                </>
+              ) : (
+                <span>
+                  {book}
+                  <span aria-hidden="true">،</span>
+                </span>
+              )}
               <a href={card.url} target="_blank" rel="noopener noreferrer">
                 {SHAMELA}
               </a>

@@ -115,7 +115,7 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace(/import \{ lazy, Suspense, useId/, 'import { useId')
         // the comma for the dot beside a number, in every build (the council of 24 Dec 2026, item 2)
         .replace("import { countSepOf } from '../../i18n/digits'\n", '')
-        .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/, '} · {')
+        .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/g, '} · {')
         // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
         .replace("import { InStyle } from '../in-style'\n", '')
         // a goal's starting number, thirty in every build (that council's item 23, and its second list, item 2)

@@ -3,6 +3,7 @@ import type { PassageResponse } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
 import { Mkp } from '../../components/Ornaments'
 import { numberLocale, useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { getAyah } from '../../quran/api'
 import { AyahEnd } from '../../quran/AyahEnd'
 import { ayahOf, fmt } from '../../quran/format'
@@ -110,7 +111,9 @@ function MushafChoice() {
               {arabic ? m.riwaya.ar : m.riwaya.latn}
             </span>
             <span className="rdd-mushaf-sub small">
-              {fmt(s.mushafEdition, { v: arabic ? m.edition.ar.replace(/.*الإصدار /, '') : m.version })} · {fmt(s.mushafSize, { size: formatBytes(m.bytes, lang) })}
+              {fmt(s.mushafEdition, { v: arabic ? m.edition.ar.replace(/.*الإصدار /, '') : m.version })}
+              {countSepOf(lang)}
+              {fmt(s.mushafSize, { size: formatBytes(m.bytes, lang) })}
             </span>
           </button>
         ))}

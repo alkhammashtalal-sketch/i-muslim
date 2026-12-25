@@ -9,10 +9,12 @@ import './search-ink.css'
 export default function SearchInk({ title, onBack, children }: { title: string; onBack: () => void; children: ReactNode }) {
   useWholeShell()
   const [, ways, box, ...found] = children as ReactNode[]
+  // the page's own box is a pill with its glass: here its field alone, in the kit's
+  const field = (box as { props: { children: ReactNode[] } }).props.children[1]
   return (
     <InkPage title={title} testId="search-ink" className="sqi" inMain onBack={onBack}>
       {ways}
-      <InkSearchBox>{box}</InkSearchBox>
+      <InkSearchBox role="search">{field}</InkSearchBox>
       {found}
     </InkPage>
   )

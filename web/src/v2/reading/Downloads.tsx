@@ -32,7 +32,7 @@ import { ReciterAvatar } from './ReciterAvatar'
 import { PageHead } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { DISPLAY } from './display-strings'
-import { countsApart } from '../../i18n/digits'
+import { countsApart, countSepOf } from '../../i18n/digits'
 import './downloads.css'
 import './display.css'
 
@@ -155,7 +155,7 @@ export function MushafDownload() {
   }
   const options = Array.from({ length: 114 }, (_, i) => i + 1).map((n) => (
     <option key={n} value={n}>
-      {`${num(n)} · ${suraName(n)}`}
+      {`${num(n)}${countSepOf(lang)}${suraName(n)}`}
     </option>
   ))
   return (

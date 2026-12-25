@@ -1,6 +1,7 @@
 import { useEffect, useId, useRef, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import { hasRecitation, useRecitation } from '../../quran/recitation'
 import { IcRepeat, IcStop } from './icons'
@@ -65,7 +66,9 @@ export function RepeatSheet({ open, onClose, sura, aya, suraName, suraAyat }: Pr
                 <select id={fromId} value={from} onChange={(e) => setFrom(Number(e.target.value))}>
                   {ayahOptions.map((a) => (
                     <option key={a} value={a}>
-                      {suraName} · {num(a)}
+                      {suraName}
+                      {countSepOf(lang)}
+                      {num(a)}
                     </option>
                   ))}
                 </select>
@@ -75,7 +78,9 @@ export function RepeatSheet({ open, onClose, sura, aya, suraName, suraAyat }: Pr
                 <select id={toId} value={to} onChange={(e) => setTo(Number(e.target.value))}>
                   {ayahOptions.map((a) => (
                     <option key={a} value={a}>
-                      {suraName} · {num(a)}
+                      {suraName}
+                      {countSepOf(lang)}
+                      {num(a)}
                     </option>
                   ))}
                 </select>

@@ -8,6 +8,7 @@ import { GOALS_EVENT, loadGoals, saveGoals, setDone, type Goal } from '../../../
 import { dayTimes, ymdIn } from '../../../daily/prayer'
 import { FIVE, fullDays, loadPrayed, marksOn, PRAYED_EVENT, savePrayed, setPrayed, type Five, type PrayedLog } from '../../../daily/prayed'
 import { useI18n } from '../../../i18n'
+import { countsApart } from '../../../i18n/digits'
 import { platform } from '../../../native/platform'
 import { reviewMoment } from '../../../native/review'
 import { WIDGET_STRINGS } from '../../../native/widget-strings'
@@ -95,7 +96,7 @@ export function useHifzRows(): { href: string; open: () => void; icon: ReactNode
   if (plan) {
     const what = plan.what.kind === 'sura' ? isolate(suras?.find((x) => x.n === plan.what.n)?.name ?? n(plan.what.n)) : fill(P.juzN, { n: n(plan.what.n) })
     const portion = todayPortion(plan, today)
-    planLine = portion ? `${what} · ${fill(G.dayOf, { n: n(portion.index + 1), total: n(plan.ends.length) })}` : `${what} · ${W.planDone}`
+    planLine = countsApart(portion ? `${what} · ${fill(G.dayOf, { n: n(portion.index + 1), total: n(plan.ends.length) })}` : `${what} · ${W.planDone}`, lang)
   }
   const list = portions(ward.days)
   const kDone = Math.min(ward.done, list.length)

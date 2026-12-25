@@ -36,7 +36,8 @@ import { MakeCardsButton } from '../cards/MakeCardsButton'
 import { hadithDeck } from '../cards/decks'
 import type { Deck } from '../cards/model'
 import { ArtFrame, UNBOXED } from '../ornament/ArtKit'
-import { InStyle, useDigits } from '../in-style'
+import { InStyle } from '../in-style'
+import { digitsIn } from '../../i18n/digits'
 
 // The page in «حبر» (theme/hadith/, the approved board all-pages-1224/screens/hadith.png), in a build with VITE_THEME_INK=on
 // only; in any other it is null, and what it stands for below folds to the page as it is (v2/in-style.tsx).
@@ -126,7 +127,8 @@ export function HadithPage({ id }: { id: string }) {
   const { lang, content, t } = useI18n()
   const s = HADITH[lang]
   const num = numFmt(lang)
-  const digits = import.meta.env.VITE_THEME_INK === 'on' ? useDigits() : null
+  // in the Arabic interface a source's numbers in Arabic digits, no letter of them changed (the council of 24 Dec 2026, item 12)
+  const digits = (x: string) => (lang === 'ar' ? digitsIn(x, 'ar') : x)
   // the source has this text incomplete (shared/incomplete-hadiths.json): not shared, and its explanation always whole
   const incomplete = incompleteHadith(id)
   const m2 = useMethod2(content)
@@ -286,7 +288,7 @@ export function HadithPage({ id }: { id: string }) {
   const exLang = ex === tr ? trLang : 'ar'
   const long = (ex.explanation?.length ?? 0) > LONG
   const version = ar.version?.replace(/^v/, '')
-  const sourceDetail = version ? fmt(s.sourceVersion, { v: digits ? digits(version) : version }) : undefined
+  const sourceDetail = version ? fmt(s.sourceVersion, { v: digits(version) }) : undefined
   const sourceLabel = (name: string) => fmt(s.aboutSource, { name })
   const refs = splitReferences(ar.reference)
   // «تأكد من فهمك»: shown when the row in the quiz's language has benefits and kept questions; until they are known
@@ -386,14 +388,14 @@ export function HadithPage({ id }: { id: string }) {
             <Row k={refs.shown.length + refs.rest.length > 1 ? s.references : s.reference} lang="ar">
               {refs.shown.map((l, k) => (
                 <span key={k} className="hd-ref">
-                  {digits ? digits(l) : l}
+                  {digits(l)}
                 </span>
               ))}
               {refs.rest.length > 0 && (
                 <span id="hd-refs-rest" className="hd-refs-rest" hidden={!allRefs}>
                   {refs.rest.map((l, k) => (
                     <span key={k} className="hd-ref">
-                      {digits ? digits(l) : l}
+                      {digits(l)}
                     </span>
                   ))}
                 </span>
@@ -550,7 +552,7 @@ export function HadithPage({ id }: { id: string }) {
       <Sheet open={sheet} onClose={() => setSheet(false)} title={s.sourceSheetTitle}>
         <div className="hd-sheet">
           <p className="hd-sheet-name">{s.sourceName}</p>
-          {version && <Row k={s.rowVersion}>{digits ? digits(version) : version}</Row>}
+          {version && <Row k={s.rowVersion}>{digits(version)}</Row>}
           <Row k={s.rowVia}>{s.rowVia_value}</Row>
           <Row k={s.rowShow}>{s.rowShow_value}</Row>
           <a className="hd-open" href={(showTr && tr ? tr : ar).url} target="_blank" rel="noopener noreferrer">

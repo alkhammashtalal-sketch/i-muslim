@@ -201,7 +201,7 @@ test.describe('reply 0071 §3: the day in three cards (the prototype)', () => {
     // Each card is an article named by its title (the date card by its date).
     await expect(page.getByRole('article', { name: 'آية اليوم' })).toBeVisible()
     await expect(page.getByRole('article', { name: 'حديث اليوم' })).toBeVisible()
-    await expect(page.locator('.day-date')).toHaveAttribute('aria-label', /^التاريخ، الخميس · .+هـ · ٢٢ أكتوبر ٢٠٢٦$/)
+    await expect(page.locator('.day-date')).toHaveAttribute('aria-label', /^التاريخ، الخميس، .+هـ، ٢٢ أكتوبر ٢٠٢٦$/)
   })
 
   test('the date card: B4 cut at its own separator, lossless 1200 × 865, at its own aspect ratio; the Hijri date on the shamsa, the Gregorian in the corners', async ({ page }) => {
@@ -253,7 +253,7 @@ test.describe('reply 0071 §3: the day in three cards (the prototype)', () => {
     expect(r.cardClipped).toBeLessThanOrEqual(0)
     expect(r.text.startsWith(want.trimEnd())).toBe(true)
     for (const o of r.others) expect(r.size).toBeGreaterThan(o)
-    await expect(card.locator('.dc-ref')).toHaveText('البقرة · ٢٥٥ · مدنية')
+    await expect(card.locator('.dc-ref')).toHaveText('البقرة، ٢٥٥، مدنية')
     await expect(card.locator('a.dc-zone')).toHaveAttribute('href', '/quran/2/255')
     await expect(card.locator('.dc-pills button')).toHaveText(['استمع', 'التفسير'])
   })

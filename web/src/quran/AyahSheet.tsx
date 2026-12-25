@@ -4,6 +4,7 @@ import { Sheet } from '../components/Sheet'
 import { Mkp } from '../components/Ornaments'
 import { AyahEnd } from './AyahEnd'
 import { useI18n } from '../i18n'
+import { countSepOf } from '../i18n/digits'
 import { isOffline, OFFLINE_LINE } from '../offline-line/strings'
 import { ExplainBox } from '../trust/ExplainBox'
 import { AnyText, SacredLine } from '../anylang/AnyText'
@@ -315,7 +316,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
     page ? fmt(r.page, { n: lang === 'ar' ? arabicDigits(page) : num(page) }) : null,
   ]
     .filter(Boolean)
-    .join(' · ')
+    .join(countSepOf(lang))
 
   const meaning = p?.meaning ? (
     <MeaningBlock meaning={p.meaning} textEn={p.text_en} />

@@ -13,6 +13,7 @@
 //     line on the announcement; then the fatwa on the end of suhoor.
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { langMeta, useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { fill, gregorianText, num, plural, timeOf, unparted } from '../../v2/daily/format'
 import { courtLine } from '../../v2/daily/court-line'
 import { daysText } from '../../v2/daily/ramadan/days-text'
@@ -232,7 +233,7 @@ function Khatma({ x }: { x: KhatmaDraw }) {
         <>
           <p className="ri-plan">{plural(P.planLine, state.count, lang, { d: daysText(state.every, lang) })}</p>
           <p className="ri-note">{plural(P.pagesDay, state.pages, lang)}</p>
-          {state.remind && <p className="ri-note">{fill(P.remindLine, { time: state.remind.map((h) => hourText(h, lang)).join(' · ') })}</p>}
+          {state.remind && <p className="ri-note">{fill(P.remindLine, { time: state.remind.map((h) => hourText(h, lang)).join(countSepOf(lang)) })}</p>}
           <div className="ri-bar" role="progressbar" aria-valuemin={0} aria-valuemax={state.total} aria-valuenow={state.done} aria-label={fill(r.wardProgress, { n: num(state.done, lang), total: num(state.total, lang) })}>
             <InkBar value={state.total ? state.done / state.total : 0} />
           </div>

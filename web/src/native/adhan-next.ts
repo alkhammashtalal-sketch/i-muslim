@@ -3,7 +3,7 @@
 // screenshots. It says the next prayer the phone itself holds (an AlarmKit alarm or a notification, as the system
 // gives it back) to the second, the calculation method, the place, and the prayer's minutes when they are not zero.
 // Pure (no Capacitor): worker/test/adhan-diag-1220.test.ts. What it reads: adhan-check-device.ts readNext.
-import { numberLocale, timeOptions } from '../i18n/digits'
+import { countsApart, numberLocale, timeOptions } from '../i18n/digits'
 
 export const NEXT_PRAYERS = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
 export type NextPrayer = (typeof NEXT_PRAYERS)[number]
@@ -69,7 +69,7 @@ const fillJoined = (words: string, key: string, value: string) => words.replace(
 
 /** The line: the prayer and its time (in the place's zone, as the times page shows it), the same moment on the phone's
  *  own clock when the phone's zone is not the place's (the independent review, condition 1: a wrong zone on one phone
- *  must show), the method, the place, the prayer's minutes when not zero, and the phone's own zone, joined by « · ». */
+ *  must show), the method, the place, the prayer's minutes when not zero, and the phone's own zone, joined by « · », or by the comma beside numbers whose zero is a dot (i18n/digits.ts countsApart). */
 export function nextLine(o: { lang: string; next: Scheduled | null; prayerName: (p: NextPrayer) => string; method: string; place: string | null; adjust: Partial<Record<NextPrayer, number>>; words: NextWords; timeZone?: string; phoneZone?: string; now?: number }): string {
   const parts: string[] = []
   const when = o.next?.at ?? o.now ?? Date.now()
@@ -86,5 +86,5 @@ export function nextLine(o: { lang: string; next: Scheduled | null; prayerName: 
   // The number never wraps alone onto a line of its own (Urdu on the SE): no-break spaces on either side of it.
   if (m) parts.push(fillJoined(o.words.nextAdjust, 'n', signedMinutes(m, o.lang)))
   if (phoneOffset !== null) parts.push(fillJoined(o.words.nextPhoneZone, 'z', offsetText(phoneOffset, o.lang)))
-  return parts.join(' · ')
+  return countsApart(parts.join(' · '), o.lang)
 }

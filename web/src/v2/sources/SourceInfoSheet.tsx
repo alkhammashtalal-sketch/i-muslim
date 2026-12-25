@@ -5,6 +5,7 @@
 import type { ReactNode } from 'react'
 import type { Lang, SourcesStatus } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { fmt } from '../../quran/format'
 import { IconExternalV2 } from '../answer/icons'
 import { V2Sheet } from '../answer/SourceSheets'
@@ -110,7 +111,7 @@ export function SourceInfoSheet({ source, onClose, status }: { source: Source | 
       ])
     const version = versionOf(source, lang, s, status)
     if (version) rows.push([s.rowVersion, version])
-    if (source.fetched?.length) rows.push([s.rowFetched, source.fetched.map((d) => dateText(d, lang)).join(' · ')])
+    if (source.fetched?.length) rows.push([s.rowFetched, source.fetched.map((d) => dateText(d, lang)).join(countSepOf(lang))])
     else if (source.fetchedNote) rows.push([s.rowFetched, <LatinRuns key="note" text={text(source.fetchedNote, lang)} />])
     if (source.check && status?.checked_at) rows.push([s.rowChecked, dateText(status.checked_at, lang)])
     if (source.licence)

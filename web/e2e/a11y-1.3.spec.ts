@@ -118,7 +118,7 @@ const KNOWN: { rule: string; html: string; why: string }[] = [
   {
     rule: 'label-content-name-mismatch',
     html: 'class="dc-zone" href="/quran/',
-    why: 'the ayah of the day: the link shows the ayah, whose words are not read by the machine voice (CLAUDE.md §11, add-on 0072-add150 §3); it is named by the reference line it shows («صفحة الآية: الرعد · ٩ · مكية»)',
+    why: 'the ayah of the day: the link shows the ayah, whose words are not read by the machine voice (CLAUDE.md §11, add-on 0072-add150 §3); it is named by the reference line it shows («صفحة الآية: الرعد، ٩، مكية»)',
   },
   {
     rule: 'label-content-name-mismatch',

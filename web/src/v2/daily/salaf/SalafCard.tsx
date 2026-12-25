@@ -14,6 +14,7 @@ import { BookLink } from '../../../library/BookLink'
 import { bookIdOfShamela } from '../../../library/library-path'
 import { lazy, useMemo, useState } from 'react'
 import { useI18n } from '../../../i18n'
+import { arabicIndicIn, sepOf } from '../arabic-marks'
 import { IcShare } from '../../reading/icons'
 import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafOfDay, salafOfDayIn, salafParts, salafProofUrl, salafShown, salafSource, type SalafCard as Card } from './salaf-model'
 import { hadithPath, navigate } from '../../../quran/route'
@@ -50,7 +51,10 @@ type CardTr = { lang: string; labels: Method2Salaf['labels']; card: Method2Salaf
  *  (add-on 0072-add163 §ب); without it, the Arabic card as it always was. `page`: on the saying's own page, where the
  *  illuminated frame stands round it in a build with VITE_ART_KIT=on (ornament/ArtKit.tsx). */
 export function SalafCardView({ card, onShare, onCards, tr, page = false }: { card: Card; onShare?: () => void; onCards?: () => void; tr?: CardTr | null; page?: boolean }) {
+  const { lang } = useI18n()
   if (tr) return <SalafCardTr card={card} onShare={onShare} onCards={onCards} tr={tr} />
+  // in the Arabic interface the volume's and the page's numbers in Arabic digits (the council of 24 Dec 2026, item 12)
+  const src = lang === 'ar' ? arabicIndicIn(salafSource(card)) : salafSource(card)
   const saying = (
     <blockquote className="sl-quote" style={import.meta.env.VITE_ART_KIT === 'on' && page ? UNBOXED : undefined} cite={card.url}>
       <p className="sl-text">
@@ -77,9 +81,9 @@ export function SalafCardView({ card, onShare, onCards, tr, page = false }: { ca
       <p className="sl-ref">
         {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
         <BookLink id={bookIdOfShamela(card.url)}>
-          <span className="sl-source">{salafSource(card)}</span>
+          <span className="sl-source">{src}</span>
         </BookLink>
-        <span aria-hidden="true"> · </span>
+        <span aria-hidden="true">{sepOf(src)}</span>
         <a className="sl-link" href={card.url} target="_blank" rel="noopener noreferrer">
           {SHAMELA}
         </a>
@@ -197,7 +201,7 @@ function SalafCardTr({ card, onShare, onCards, tr }: { card: Card; onShare?: () 
             {salafSource(card)}
           </span>
         )}
-        <span aria-hidden="true"> · </span>
+        <span aria-hidden="true">{sepOf(c?.source ?? '')}</span>
         <a className="sl-link" href={card.url} target="_blank" rel="noopener noreferrer">
           {tr.labels.shamela}
         </a>

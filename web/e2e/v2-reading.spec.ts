@@ -215,7 +215,7 @@ test.describe('reading additions (0032 C)', () => {
     await page.goto('/quran/33/56?lang=ar')
     const s = sheet(page)
     await expect(s.getByRole('heading', { name: 'الآية', exact: true })).toBeVisible()
-    await expect(s.locator('.rd-ayah-ref')).toHaveText('الأحزاب · ٥٦ · مدنية · صفحة ٤٢٦')
+    await expect(s.locator('.rd-ayah-ref')).toHaveText('الأحزاب، ٥٦، مدنية، صفحة ٤٢٦')
     await expect(s.getByRole('heading', { name: 'استمع للآية' })).toBeVisible()
     await expect(s.getByRole('heading', { name: 'التفسير' })).toBeVisible()
     const chips = s.getByRole('group', { name: 'مصدر التفسير' }).getByRole('button')

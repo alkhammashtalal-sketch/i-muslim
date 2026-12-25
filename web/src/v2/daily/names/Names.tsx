@@ -15,7 +15,7 @@
 // Add-on 0072-add177 §3د: outside Arabic, under each name its pronunciation in the reader's script and its meaning in
 // the reader's language once reviewed (NameGloss.tsx), in the list, the book's grid (the pronunciation) and its sheet.
 import { lazy, useEffect, useMemo, useState, type MouseEvent } from 'react'
-import type { PassageResponse, SuraSummary } from '../../../../../shared/api'
+import type { Lang, PassageResponse, SuraSummary } from '../../../../../shared/api'
 import names from '../../../../../data/names.json'
 import { Sheet } from '../../../components/Sheet'
 import { navigate } from '../../../quran/route'
@@ -26,11 +26,12 @@ import { getNamesList, namePath, numLabel, type NamesList } from './name-day-api
 import { Cited } from './NameEntry'
 import { NameGloss, useNamesI18n } from './NameGloss'
 import { NAME_DAY } from './strings-name-day'
-import { InStyle, useApart } from '../../in-style'
+import { InStyle } from '../../in-style'
+import { countsApart, countSepOf } from '../../../i18n/digits'
 import './name-day.css'
 
 // The page in «حبر» (theme/names/NamesInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
-// (v2/in-style.tsx), and an ayah's place is parted by the dot as before (in-style.tsx useApart).
+// (v2/in-style.tsx).
 const NamesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/names/NamesInk')) : null
 // and in a name's sheet, on such a page, the ayah stands in the Complex's Hafs text and font (theme/newmuslim/HafsAyah.tsx).
 const HafsAyah = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/newmuslim/HafsAyah').then((m) => ({ default: m.HafsAyah }))) : null
@@ -59,16 +60,15 @@ export function useSuraNames() {
   return suras
 }
 
-function refOf(n: Name, suras: SuraSummary[] | null, num: (x: number) => string) {
+function refOf(n: Name, suras: SuraSummary[] | null, num: (x: number) => string, lang: Lang) {
   if (!n.quran) return null
   const [, s, a] = n.quran.ayah.split(':').map(Number)
   const name = suras?.find((x) => x.n === s)?.name
-  return name ? `${name} · ${num(a)}` : null
+  return name ? `${name}${countSepOf(lang)}${num(a)}` : null
 }
 
 export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () => void; suras: SuraSummary[] | null }) {
   const { lang, s, num } = useTools()
-  const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
   const gloss = useNamesI18n()
   const [ayah, setAyah] = useState<PassageResponse | null | 'error'>(null)
   const [hadith, setHadith] = useState<ToolHadith | null | 'error'>(null)
@@ -89,7 +89,7 @@ export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () =
           <NameGloss name={n.name} place="sheet" file={gloss.file} lang={gloss.lang} />
           {n.quran && (
             <>
-              <p className="tool-label">{apart ? apart(fill(s.evidence, { ref: refOf(n, suras, num) ?? n.quran.ayah })) : fill(s.evidence, { ref: refOf(n, suras, num) ?? n.quran.ayah })}</p>
+              <p className="tool-label">{fill(s.evidence, { ref: refOf(n, suras, num, lang) ?? n.quran.ayah })}</p>
               {ayah === 'error' ? (
                 <Failed onRetry={() => getPassage(n.quran!.ayah).then(setAyah, () => setAyah('error'))} />
               ) : !ayah ? (
@@ -159,8 +159,7 @@ const goTo = (path: string) => (e: MouseEvent) => {
 
 /** The book's list as it was: the 99 in a grid, each opening its sheet. */
 function BookGrid({ shown, suras, onOpen }: { shown: Name[]; suras: SuraSummary[] | null; onOpen: (n: Name) => void }) {
-  const { s, num } = useTools()
-  const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
+  const { s, num, lang } = useTools()
   const gloss = useNamesI18n()
   return (
     <div className="names-grid">
@@ -171,7 +170,7 @@ function BookGrid({ shown, suras, onOpen }: { shown: Name[]; suras: SuraSummary[
           </span>
           {/* The pronunciation alone here (the grid is small); the meaning is in the name's sheet. */}
           <NameGloss name={n.name} place="list" file={gloss.file} lang={gloss.lang} pronOnly />
-          <span className="tool-muted">{apart ? apart(refOf(n, suras, num) ?? (n.sunnah ? s.sunnahShort : '')) : refOf(n, suras, num) ?? (n.sunnah ? s.sunnahShort : '')}</span>
+          <span className="tool-muted">{refOf(n, suras, num, lang) ?? (n.sunnah ? s.sunnahShort : '')}</span>
         </button>
       ))}
     </div>
@@ -180,7 +179,6 @@ function BookGrid({ shown, suras, onOpen }: { shown: Name[]; suras: SuraSummary[
 
 export function Names() {
   const { s, num, lang } = useTools()
-  const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
   const gloss = useNamesI18n()
   const d = NAME_DAY[lang]
   const suras = useSuraNames()
@@ -211,7 +209,7 @@ export function Names() {
   const bookLabel = (entryName: string) => {
     const b = bookNamesOf(entryName)
     if (!b.length) return fill(d.notInList, { book: s.bookName })
-    return [...new Set(b.map((n) => refOf(n, suras, num) ?? (n.sunnah ? s.sunnahShort : '')))].filter(Boolean).join(' · ')
+    return countsApart([...new Set(b.map((n) => refOf(n, suras, num, lang) ?? (n.sunnah ? s.sunnahShort : '')))].filter(Boolean).join(' · '), lang)
   }
   const page = (
     <>
@@ -267,7 +265,7 @@ export function Names() {
                       {/* A sura's Arabic name and its ayah, marked Arabic for the screen reader's voice; a line of the interface
                           («في السنة», «ليس في …») keeps the page's language (B8 of 1.3). */}
                       <span className="nm-ref" lang={((b) => (b.length && b.every((n) => n.quran && !n.sunnah) ? 'ar' : undefined))(bookNamesOf(e.name))}>
-                        {apart ? apart(bookLabel(e.name)) : bookLabel(e.name)}
+                        {bookLabel(e.name)}
                       </span>
                     </a>
                   </li>

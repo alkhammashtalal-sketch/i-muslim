@@ -618,12 +618,13 @@ describe('offline: the layer', () => {
 
 describe('lock screen and the native project', () => {
   it('the recitation’s title names the sura and the ayah, never its text', () => {
-    expect(nowPlayingTitle(2, 255, 'ar', new Map([[2, 'البقرة']]))).toBe('سورة البقرة · ٢٥٥')
+    // (the comma where a zero is a dot: «٢ · ٢٥٥» reads as «٢٠ ٢٥٥», i18n/digits.ts countSepOf)
+    expect(nowPlayingTitle(2, 255, 'ar', new Map([[2, 'البقرة']]))).toBe('سورة البقرة، ٢٥٥')
     expect(nowPlayingTitle(2, 255, 'en', null)).toBe('Surah 2 · 255')
     // a language outside the registry reads English; Persian, a built later language, its own words and digits
     expect(nowPlayingTitle(2, 255, 'ko', null)).toBe('Surah 2 · 255')
     registerPack('fa', JSON.parse(fs.readFileSync(path.join(ROOT, 'web/src/i18n/packs/fa.json'), 'utf8')))
-    expect(nowPlayingTitle(2, 255, 'fa', null)).toBe('سورهٔ ۲ · ۲۵۵')
+    expect(nowPlayingTitle(2, 255, 'fa', null)).toBe('سورهٔ ۲، ۲۵۵')
   })
 
   it('the lock screen names the reciter only as the one switch SHOW_RECITER_NAME allows (docs/SOURCES.md)', () => {

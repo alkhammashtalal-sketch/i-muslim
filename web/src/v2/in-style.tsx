@@ -7,8 +7,6 @@
 //   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
 // (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
 import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
-import { useI18n } from '../i18n'
-import { countsApart, digitsIn } from '../i18n/digits'
 import type { fitShelves } from '../library/premium/Shelves'
 import type { QuranIndexView } from '../quran/QuranIndex'
 import type { FastingDraw, IftarDraw, KhatmaDraw } from './daily/ramadan/parts/RamadanParts'
@@ -34,24 +32,6 @@ export const useInkNight = () => useSyncExternalStore(subscribe, isInkNight, () 
 export const useInk = () => useSyncExternalStore(subscribe, isInk, isInk)
 
 const isInkPage = () => isInk() && !document.documentElement.hasAttribute('data-ink-home')
-/** For a line that a screen composes itself with « · » between its numbers: in «حبر» the comma stands there in the languages where
- *  that dot by a number reads as a zero (i18n/digits.ts countsApart; the council of 24 Dec 2026, item 2); with «مزخرف», and on the
- *  home, the line as it is. In the screen's file:
- *    const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
- *    {apart ? apart(line) : line} */
-export function useApart(): (line: string) => string {
-  const { lang } = useI18n()
-  const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)
-  return (line) => (ink ? countsApart(line, lang) : line)
-}
-/** For the number of a source or of a hadith in a line written in Arabic, as the data has it (its item 12): in «حبر», and in the
- *  Arabic interface alone, its digits are the Arabic ones; no letter changes. Used as useApart is. */
-export function useDigits(): (line: string) => string {
-  const { lang } = useI18n()
-  const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)
-  return (line) => (ink && lang === 'ar' ? digitsIn(line, 'ar') : line)
-}
-
 /** `locked`: a screen that is also one of the locked first screens (CLAUDE.md §8), the language picker the welcome opens: it
  *  keeps its look there, where the root carries the home's mark (theme/ink-runtime.ts). */
 export function InStyle({ ink, ornate, locked, part }: { ink: ReactNode; ornate: ReactNode; locked?: boolean; part?: boolean }) {

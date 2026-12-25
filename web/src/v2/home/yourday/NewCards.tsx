@@ -5,6 +5,7 @@
 // weather has no page, so its card holds Open-Meteo's credit link instead (weather-credit.ts).
 import { useMemo, useState } from 'react'
 import { numberLocale, useI18n } from '../../../i18n'
+import { countsApart, countSepOf } from '../../../i18n/digits'
 import { qiblaBearing } from '../../../daily/qibla'
 import { LESSONS, hasLesson, lessonPath } from '../../../lessons/registry'
 import { useDayLine } from '../../daily/day-clock'
@@ -51,13 +52,13 @@ export function NextPrayerCard() {
   const nowText = nowShortText(state.now, lang, place.timeZone)
   if (view) return <PrayerCard today={state.today} next={state.next} now={now} timeZone={place.timeZone} nowText={nowText} testId="yd-nextPrayer" />
   const at = timeOf(state.next.at, lang, place.timeZone)
-  const when = `${fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })} · ${nowText}`
+  const when = `${fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })} · ${nowText}${placeName ? ` · ${placeName}` : ''}`
   return (
     <CompactCard
       seal={<IcClock size={22} />}
       title={H.nextPrayer}
       line={`${s.prayers[state.next.name]} ${at}`}
-      sub={placeName ? `${when} · ${placeName}` : when}
+      sub={countsApart(when, lang)}
       href={TIMES}
       large={large}
       testId="yd-nextPrayer"
@@ -156,7 +157,7 @@ export function WeatherCard() {
       {by[1] ?? ''}
     </>
   )
-  const line = !place ? s.setCity : wx ? [wx.temp != null ? tempText(lang, wx.temp) : null, c.states[wx.state]].filter(Boolean).join(' · ') : null
+  const line = !place ? s.setCity : wx ? [wx.temp != null ? tempText(lang, wx.temp) : null, c.states[wx.state]].filter(Boolean).join(countSepOf(lang)) : null
   return (
     <CompactCard
       seal={<SealWeather />}

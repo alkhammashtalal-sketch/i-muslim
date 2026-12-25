@@ -25,6 +25,7 @@ import { Sheet } from '../../components/Sheet'
 import { NOTE_MAX, type Goal } from '../../daily/goals'
 import { adhkarOf, freeSlot, goalConflicts, GOAL_SOUNDS, keepLinked, lastDay, MAX_SPAN_DAYS, MAX_SPAN_WEEKS, MAX_TIMES, newReminder, nextTime, reminderOf, withReminder, ymdOf, type GoalReminder, type GoalSound, type Link, type Repeat } from '../../daily/goal-reminders'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { isAndroid, platform } from '../../native/platform'
 import { ADHAN_TEXT } from '../../native/adhan-strings'
 import { ALERT_TEXT, withMin } from '../../native/alert-strings'
@@ -60,8 +61,9 @@ export function reminderSummary(r: GoalReminder, lang: Lang): string {
   const t = GOAL_REMINDER_TEXT[lang]
   const order = Array.from({ length: 7 }, (_, i) => (firstDay(lang) + i) % 7)
   const repeat = r.repeat === 'weekdays' ? order.filter((d) => r.weekdays.includes(d)).map((d) => weekdayName(d, lang)).join(listSep(lang)) : t[REPEAT_KEYS[r.repeat]]
-  // the times apart from the days by a middle dot, so «٦:٣٠ ص · ٩:٠٠ م، أحد، اثنين» reads as two lists
-  const line = fill(t.summary, { t: r.times.map((x) => timeText(x, lang)).join(' · '), r: repeat })
+  // the times apart from the days by a middle dot, so «6:30 AM · 9:00 PM, Sun, Mon» reads as two lists; beside numbers whose zero is a
+  // dot, the comma (i18n/digits.ts countSepOf)
+  const line = fill(t.summary, { t: r.times.map((x) => timeText(x, lang)).join(countSepOf(lang)), r: repeat })
   // and its end, when it has one: «… حتى ٣١ ديسمبر»
   const end = lastDay(r)
   return end ? `${line}${listSep(lang)}${fill(t.until, { d: dayText(end, lang) })}` : line

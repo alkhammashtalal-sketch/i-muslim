@@ -51,10 +51,10 @@ describe('nextScheduled: the soonest prayer the phone holds', () => {
 
 describe('the line, to the second, in the language’s digits', () => {
   const words = (l: string) => ADHAN_CHECK_TEXT[l]
-  it('Arabic: «الفجر ٥:٠٩:٠٠ ص · تقويم أم القرى · الرياض», no Latin letter, and the minutes when not zero', () => {
+  it('Arabic: «الفجر ٥:٠٩:٠٠ ص، تقويم أم القرى، الرياض», no Latin letter, and the minutes when not zero', () => {
     expect(secondsTime(FAJR, 'ar', RIYADH)).toBe('٥:٠٩:٠٠ ص')
     const base = { lang: 'ar', next: { prayer: 'fajr' as const, at: FAJR, via: 'alarm' as const }, prayerName: () => 'الفجر', method: 'تقويم أم القرى', place: 'الرياض', words: words('ar'), timeZone: RIYADH }
-    expect(nextLine({ ...base, adjust: {} })).toBe('الفجر ٥:٠٩:٠٠ ص · تقويم أم القرى · الرياض')
+    expect(nextLine({ ...base, adjust: {} })).toBe('الفجر ٥:٠٩:٠٠ ص، تقويم أم القرى، الرياض')
     const adjusted = nextLine({ ...base, adjust: { fajr: -1, dhuhr: 2 } })
     expect(adjusted).toContain(`تعديل الدقائق\u00a0${signedMinutes(-1, 'ar')}`)
     expect(adjusted).toContain('١')
@@ -67,7 +67,7 @@ describe('the line, to the second, in the language’s digits', () => {
   it('the minutes never wrap alone: a no-break space joins the number to its words, in every language', () => {
     for (const l of ALL_LANGS) {
       const line = nextLine({ lang: l, next: { prayer: 'fajr', at: FAJR, via: 'alarm' }, prayerName: () => 'x', method: 'm', place: 'p', adjust: { fajr: 2 }, words: words(l), timeZone: RIYADH })
-      const tail = line.split(' · ').pop()!
+      const tail = line.split(/ · |، /).pop()!
       const n = signedMinutes(2, l)
       expect(tail.includes(n), l).toBe(true)
       const at = tail.indexOf(n)
@@ -95,7 +95,7 @@ describe('the line, to the second, in the language’s digits', () => {
     expect(offsetText(180, 'ar')).toBe('+٣')
     expect(offsetText(330, 'en')).toBe('+5:30')
     expect(offsetText(-300, 'en')).toBe('-5')
-    expect(fajrIn('ar', RIYADH)).toBe('x ٥:٠٩:٠٠ ص · m · p · منطقة الجوال\u00a0+٣')
+    expect(fajrIn('ar', RIYADH)).toBe('x ٥:٠٩:٠٠ ص، m، p، منطقة الجوال\u00a0+٣')
     expect(fajrIn('en', RIYADH).replace(/[ \u00a0]/g, ' ')).toBe('x 5:09:00 AM · m · p · phone zone +3')
   })
   it('the phone’s zone not the place’s: the same moment on the phone’s clock too, labelled', () => {
@@ -114,7 +114,7 @@ describe('the line, to the second, in the language’s digits', () => {
   it('in every language: the phone’s time and zone are there, their values never wrap alone, no Latin in the Arabic scripts', () => {
     for (const l of ALL_LANGS) {
       const line = fajrIn(l, 'Europe/London')
-      const parts = line.split(' · ')
+      const parts = line.split(/ · |، /)
       expect(parts.length, l).toBe(5)
       expect(parts[1], l).toContain(secondsTime(FAJR, l, 'Europe/London'))
       expect(parts[4], l).toContain(offsetText(0, l))

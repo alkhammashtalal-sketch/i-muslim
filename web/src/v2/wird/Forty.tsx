@@ -12,7 +12,7 @@ import { GRADES } from '../../quran/mushaf/hifz-store'
 import { hadithPath, navigate } from '../../quran/route'
 import { contentDir } from '../lang/served'
 import { Screen } from '../daily/Screen'
-import { InStyle, useApart } from '../in-style'
+import { InStyle } from '../in-style'
 import { fill, num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
 import { addHadith, inReview, isDue, rateHadith, useFortyCards } from './forty-store'
@@ -32,7 +32,6 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
   const { lang } = useI18n()
   const P = WIRD_PLAN[lang]
   const m = MORE[lang]
-  const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
   useFortyCards()
   const [open, setOpen] = useState(false)
   const [hidden, setHidden] = useState(false)
@@ -65,7 +64,7 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
               {t.tr.grade} · {t.tr.attribution}
             </span>
           )}
-          {sahih && <span className="dt-muted">{apart ? apart(sahih) : sahih}</span>}
+          {sahih && <span className="dt-muted">{sahih}</span>}
           {/* hadith 41: its grade as HadeethEnc writes it, and Ibn Rajab's view of it named here, his words in the body */}
           {rajab && <span className="dt-muted">{P.ibnRajab41}</span>}
           {due && <span className="wd-due">{P.dueToday}</span>}

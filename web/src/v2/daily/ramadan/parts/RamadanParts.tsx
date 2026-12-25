@@ -10,6 +10,7 @@
 // theme/ramadan/RamadanInk.tsx): IftarDraw, FastingDraw, KhatmaDraw.
 import { useContext, useEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react'
 import { useI18n } from '../../../../i18n'
+import { countSepOf } from '../../../../i18n/digits'
 import { Sheet } from '../../../../components/Sheet'
 import { GOALS_EVENT, loadGoals, saveGoals, setDone, type Goal } from '../../../../daily/goals'
 import { dayStr } from '../../../../daily/goal-reminders'
@@ -249,7 +250,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
             {state.remind && (
               <>
                 <br />
-                {fill(P.remindLine, { time: state.remind.map((x) => hourText(x, lang)).join(' · ') })}
+                {fill(P.remindLine, { time: state.remind.map((x) => hourText(x, lang)).join(countSepOf(lang)) })}
               </>
             )}
           </p>

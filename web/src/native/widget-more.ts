@@ -29,6 +29,7 @@ import { creditText } from '../v2/home/sky/weather-credit'
 import { keptHours, type Weather } from '../v2/home/sky/weather'
 import { HOME } from '../v2/home/strings'
 import { STRINGS } from '../i18n'
+import { countSepOf } from '../i18n/digits'
 import { HOME_CARDS } from '../v2/home/yourday/strings'
 import { portions } from '../v2/reading/meta'
 import { duePages } from '../quran/mushaf/hifz-keys'
@@ -179,7 +180,7 @@ export function wirdOf(plan: Plan | null, today: string, due: number[], ward: Wa
   const portion = todayPortion(plan, today)
   const rows: (WidgetWirdRow & { after: string })[] = []
   if (portion) rows.push({ part: 'new', title: W.partNew, line: rangeText(portion.from, portion.to, sura, lang), done: portion.marked, after: plan.after.new })
-  if (!paused && due.length) rows.push({ part: 'review', title: W.partReview, line: due.slice(0, 2).map((p) => fill(W.pageN, { n: num(p, lang) })).join(' · '), done: false, after: plan.after.review })
+  if (!paused && due.length) rows.push({ part: 'review', title: W.partReview, line: due.slice(0, 2).map((p) => fill(W.pageN, { n: num(p, lang) })).join(countSepOf(lang)), done: false, after: plan.after.review })
   const list = portions(ward.days)
   const k = list[Math.min(ward.done, list.length)]
   if (plan.withKhatma && (!paused || plan.pause?.keepKhatma) && k) rows.push({ part: 'khatma', title: W.partKhatma, line: rangeText(k.from, k.to, sura, lang), done: false, after: plan.after.khatma })

@@ -33,7 +33,7 @@ import { daysText, RAMADAN_PATH } from './days-text'
 
 // The home card's line and path, read there without this page's code (add-on 0072-add160 §ب12).
 export { daysText, RAMADAN_PATH }
-import { numberLocale } from '../../../i18n/digits'
+import { countsApart, numberLocale } from '../../../i18n/digits'
 
 /** The fasting adhkar, in the adhkar page all year (data/mawaqif.json «الصيام»; add-on 0072-add38 §1). */
 const toAdhkar = (e: MouseEvent) => {
@@ -365,7 +365,7 @@ export function LockCountdown({ countdown, now, lang, tz, placeName }: { countdo
   const start = async () => {
     setMsg(null)
     const name = countdown.kind === 'iftar' ? s.prayers.maghrib : s.prayers.fajr
-    const at = [`${name} ${timeOf(countdown.at, lang, tz)}`, placeName].filter(Boolean).join(' · ')
+    const at = countsApart([`${name} ${timeOf(countdown.at, lang, tz)}`, placeName].filter(Boolean).join(' · '), lang)
     const r = await FastingCountdown.start({
       kind: countdown.kind,
       title: countdown.kind === 'iftar' ? R.leftIftar : R.leftFajr,
