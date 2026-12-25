@@ -248,7 +248,8 @@ test.beforeEach(() => {
 const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt-screen').forEach((e) => (e.scrollTop = 0)))
 
 /** What a page says: its runs of text and its names for a screen reader, the shell's two bars apart (a page of the Quran tab
- *  has its own head in «حبر», with the same title and the same way back); and all of it joined. */
+ *  has its own head in «حبر», with the same title and the same way back; the language and the settings of the shell's bar over
+ *  «هو الله» are where every page of «حبر» has them, on the home and in the settings); and all of it joined. */
 const words = (page: Page, but = 'none') =>
   page.evaluate((but) => {
     // (a number's digits and what parts two of them may be «حبر»'s own, tests 20 and 26: here they are read alike)
@@ -264,12 +265,12 @@ const words = (page: Page, but = 'none') =>
     let all = ''
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      if (!p || p.closest('script, style, noscript, .v2-nav, .column > .topbar') || p.closest(but)) continue
+      if (!p || p.closest('script, style, noscript, .v2-nav, .column > .topbar, .polish-head > .ph-end') || p.closest(but)) continue
       all += n.textContent
       const s = flat(n.textContent ?? '')
-      if (s && !/^[·✦|–—-]$/.test(s)) runs.push(s)
+      if (s && !/^[·✦|–—✕-]$/.test(s)) runs.push(s)
     }
-    const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav, .column > .topbar') && !e.closest(but)).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
+    const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav, .column > .topbar, .polish-head > .ph-end') && !e.closest(but)).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
     return { runs, names, all: `${flat(all)} \u0001 ${names.join(' \u0001 ')}` }
   }, but)
 
