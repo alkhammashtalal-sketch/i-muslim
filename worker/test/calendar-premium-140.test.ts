@@ -452,6 +452,32 @@ describe('item 4: the day sheet', () => {
     expect(canMarkFasted(today, today, day(2026, 12, 13))).toBe(true)
     expect(canMarkFasted(local(2026, 12, 14), today, day(2026, 12, 14))).toBe(false)
   })
+  it('the end of Sha\'ban: «نويتُ صيامه» under the card\'s own word of who fasts it, and no switch where the card says nothing (HadeethEnc 4508)', async () => {
+    const { DayExtras, canIntend, ramadanOn } = await import('../../web/src/v2/polish/calendar/MyCalendar')
+    const { DaySheet } = await import('../../web/src/v2/polish/calendar/DaySheet')
+    const { readFasts } = await import('../../web/src/native/my-calendar')
+    const { FAST } = await import('../../web/src/v2/daily/strings-fasting')
+    const { capital } = await import('../../web/src/v2/daily/fasting-line')
+    const { civilOf, dayWord, NO_EIDS } = await import('../../web/src/occasions/eid-rule')
+    const sheet = (lang: Lang, d: Date, today: Date) => {
+      const [fast, word] = [fastDayLocal(d, 0, NO_EIDS, today), dayWord(civilOf(d), 0, NO_EIDS, civilOf(today))]
+      const mine = h(DayExtras, { date: d, today, fast, word, inRamadan: ramadanOn(d, 0, NO_EIDS), intended: false, fasts: readFasts(null), dayEvents: [], onIntend: () => {}, onFasts: () => {}, onNewEvent: () => {}, onEditEvent: () => {} })
+      return render(lang, h(DaySheet, { date: d, title: '', sub: '', fast, events: [], onClose: () => {}, mine }))
+    }
+    // the 29th and the 30th of Sha'ban 1448, days ahead; the 30th on its eve, with nothing announced
+    const [early, eve] = [local(2027, 2, 1), local(2027, 2, 6)]
+    for (const lang of ['ar', 'en', 'ur'] as const)
+      for (const [d, today, said] of [[6, early, FAST[lang].status.notHabit], [7, early, FAST[lang].status.notHabit], [7, eve, FAST[lang].sighting]] as const) {
+        const html = sheet(lang, local(2027, 2, d), today)
+        const at = html.indexOf(`>${capital(said)}<`)
+        expect([lang, d, at > 0, html.indexOf('data-testid="cp-intend"') > at]).toEqual([lang, d, true, true])
+      }
+    // Ramadan's first day, an Eid and Tashreeq: no switch, on the eve or before it
+    for (const [d, today] of [[local(2027, 2, 8), early], [local(2027, 2, 8), local(2027, 2, 7)], [local(2027, 3, 9), early], [local(2027, 3, 9), local(2027, 3, 8)], [local(2027, 5, 18), early], [local(2027, 5, 18), local(2027, 5, 17)]])
+      expect(sheet('ar', d, today), d.toDateString()).not.toContain('data-testid="cp-intend"')
+    // a day the rule keeps clear while its card says nothing of it: the switch waits with the card
+    expect(canIntend(local(2027, 2, 7), eve, { kind: null, reasons: [], sighting: false }, false, dayWord(civilOf(local(2027, 2, 7)), 0, NO_EIDS, civilOf(eve)))).toBe(false)
+  })
   it('the sheet\'s part: no switch to intend on an Eid; the occasion button; the times from the prayer engine when a place is saved', async () => {
     const { DayExtras } = await import('../../web/src/v2/polish/calendar/MyCalendar')
     const { readFasts } = await import('../../web/src/native/my-calendar')
