@@ -438,7 +438,7 @@ describe('the privacy policy: one line in each of the ten pages', () => {
     expect(ar).toContain('يمسحان الأسئلة الأخيرة وحدها')
     expect(ar).toContain('تُحذف واحدةً واحدةً من «الإجابات» في «محفوظاتي»، أو كلها مع «احذف نشاطي»')
     expect(read('site/public/en/privacy.html')).toContain('clear the recent questions only; the answers you keep are removed one by one from «Answers» in «Saved», or all together with «Delete my activity»')
-    for (const p of pages) expect(read(`site/public/${p}`), p).toMatch(/<time datetime="2026-12-15">/)
+    for (const p of pages) expect(read(`site/public/${p}`), p).toMatch(/<time datetime="2026-12-25">/)
   })
 })
 

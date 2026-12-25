@@ -112,7 +112,8 @@ for (const [label, url] of CASES)
       return { image: s.backgroundImage, size: s.backgroundSize, repeat: s.backgroundRepeat }
     })
     expect(bg.image).toContain('/art/lapis3x.webp')
-    expect(bg.size).toBe('384px')
+    // the built sheet writes the height out («384px auto»), the same size
+    expect(bg.size.replace(/ auto$/, '')).toBe('384px')
     expect(bg.repeat).toBe('repeat')
     checkStars(await geometry(head))
     // No box with an edge behind the text: the line and the title on their veil, everything else see-through.

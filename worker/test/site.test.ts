@@ -441,10 +441,10 @@ describe('the privacy policy', () => {
   const en = visibleText(read('en/privacy.html'))
 
   it('carries its date of last update', () => {
-    // «اسأل»'s recent questions and saved answers on the device (B19), the same day in all ten pages.
-    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-12-15">/)
-    expect(ar).toContain('آخر تحديث: ١٥ ديسمبر ٢٠٢٦')
-    expect(en).toContain('Last updated: 15 December 2026')
+    // the weather's line as 1.4.0 has the looks (25 December), the same day in all ten pages.
+    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-12-25">/)
+    expect(ar).toContain('آخر تحديث: ٢٥ ديسمبر ٢٠٢٦')
+    expect(en).toContain('Last updated: 25 December 2026')
   })
 
   it('names, in both languages, what part ب of reply 0033 asks for', () => {
