@@ -3,8 +3,11 @@
 // recommended high-latitude rule, and the nearest-day polar resolution. In Ramadan Umm al-Qura's Isha is 120 minutes
 // after Maghrib: adhan does not add it, so we add 30 minutes (adhan's own docs; SPA: «ساعتان بين المغرب والعشاء في
 // رمضان»). Dhuhr is adhan's solar transit (the zawal) rounded to the nearest minute: up to 30 s before the zawal.
-import { CalculationMethod, Coordinates, HighLatitudeRule, Madhab, PolarCircleResolution, PrayerTimes, SunnahTimes } from 'adhan'
+// Past 44° three of adhan's times are held against the sun itself (prayer-edge.ts): its one step fails where the sun only
+// just reaches an angle.
+import { CalculationMethod, Coordinates, HighLatitudeRule, Madhab, PolarCircleResolution, type PrayerTimes } from 'adhan'
 import { hijriParts } from './hijri'
+import { edgeTimes } from './prayer-edge'
 import { prayerNow } from './prayer-window'
 
 export const METHODS = ['UmmAlQura', 'MuslimWorldLeague', 'Egyptian', 'Karachi', 'Dubai', 'Kuwait', 'Qatar', 'Singapore', 'Turkey', 'Tehran', 'NorthAmerica', 'MoonsightingCommittee'] as const
@@ -32,7 +35,7 @@ export type DayTimes = {
   /** Suhoor ends at Fajr; iftar is at Maghrib. */
   suhoorEnd: Date
   iftar: Date
-  /** From SunnahTimes: the middle of the night and the start of its last third (for tahajjud). */
+  /** As adhan's SunnahTimes: the middle of the night and the start of its last third (for tahajjud), Maghrib to Fajr. */
   midnight: Date
   lastThird: Date
   method: Method
@@ -76,7 +79,7 @@ export function dayObject(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayOb
   for (const k of ORDER) params.adjustments[k] = opts.adjust?.[k] ?? 0
   if (ramadanIsha) params.adjustments.isha += 30
   const date = new Date(day.y, day.m - 1, day.d)
-  return { pt: new PrayerTimes(coords, date, params), method, asrSchool, ramadanIsha }
+  return { pt: edgeTimes(coords, date, params), method, asrSchool, ramadanIsha }
 }
 
 /** Times for one civil day at one place. adhan reads the date from the Date's local fields, so it gets a local
@@ -85,9 +88,17 @@ export function dayTimes(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayTim
   return timesOf(dayObject(at, day, opts))
 }
 
+/** So many seconds after Maghrib, to the nearest minute as adhan rounds. */
+function intoNight(maghrib: Date, seconds: number): Date {
+  const t = new Date(maghrib.getTime() + seconds * 1000)
+  const s = t.getUTCSeconds()
+  return new Date(t.getTime() + (s >= 30 ? 60 - s : -s) * 1000)
+}
+
 /** The day's times from adhan's object. */
 export function timesOf({ pt: t, method, asrSchool, ramadanIsha }: DayObject): DayTimes {
-  const s = new SunnahTimes(t)
+  const next = edgeTimes(t.coordinates, new Date(t.date.getFullYear(), t.date.getMonth(), t.date.getDate() + 1), t.calculationParameters).fajr
+  const night = (next.getTime() - t.maghrib.getTime()) / 1000
   return {
     fajr: t.fajr,
     sunrise: t.sunrise,
@@ -97,8 +108,8 @@ export function timesOf({ pt: t, method, asrSchool, ramadanIsha }: DayObject): D
     isha: t.isha,
     suhoorEnd: t.fajr,
     iftar: t.maghrib,
-    midnight: s.middleOfTheNight,
-    lastThird: s.lastThirdOfTheNight,
+    midnight: intoNight(t.maghrib, night / 2),
+    lastThird: intoNight(t.maghrib, night * (2 / 3)),
     method,
     asrSchool,
     ramadanIsha,

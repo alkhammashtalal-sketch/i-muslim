@@ -37,7 +37,7 @@
 ابن عثيمين، «كتاب الصلاة - 6» (الشرح الصوتي، المكتبة الصوتية في موقعه): https://binothaimeen.net/ar/voice_library/lessonDetails/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9%20-%206/a6c3ab46-207b-4c28-812a-b30cb6bd2adf (النص من واجهة الموقع: `https://shekhapi.binothaimeen.net/lessons/audios/show/a6c3ab46-207b-4c28-812a-b30cb6bd2adf/0/1?getManySectionsWithAllParent=audio_library&getAllPaths=1`)
 > ولكن ما المراد بنصف الليل؟ هل الليل من غروب الشمس إلى طلوعها، أو من غروب الشمس إلى طلوع الفجر؟ … أما في الشرع: فالظاهر أن الليل ينتهي بطلوع الفجر، وعلى هذا نقول: نصف الليل من صلاة العشاء من مَغِيبِ الشمس؛ يعني: الليل الذي يُنَصَّف من أجل معرفة صلاة العشاء هو: من غروب إلى طلوع الفجر، فتُنَصِّف ما بينهما، وما بينهما هو آخر الوقت
 
-**والتطبيق يحسبه كذلك:** adhan 4.4.4، `SunnahTimes`:
+**والتطبيق يحسبه كذلك** (بحساب `SunnahTimes` في adhan 4.4.4، والفجر فيه فجر `prayer-edge.ts`):
 ```
 nightDuration = (nextDayPrayerTimes.fajr - prayerTimes.maghrib)
 middleOfTheNight = maghrib + nightDuration / 2
