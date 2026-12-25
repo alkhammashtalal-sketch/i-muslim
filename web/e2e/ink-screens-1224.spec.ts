@@ -1736,6 +1736,19 @@ test('38. from a reply, of any kind, the way back is the first thing in the head
     await expect(page.getByTestId('aq-start')).toBeVisible()
     await expect(page.getByTestId('aq-back')).toHaveCount(0)
   }
+  // and in «مزخرف» since the council's fourth round (25 December 2026, item 22), 8 clear of the language and whole on a small phone
+  for (const [key, lang, w, h] of [['answer', 'ar', 390, 844], ['referral', 'de', 320, 568]] as const) {
+    await open(page, SCREENS.find((x) => x.key === key)!, { style: 'ornate', lang, w, h })
+    const [back, tongue, pen, sets] = await Promise.all(['ak-back', 'ak-lang', 'ak-new', 'ak-settings'].map(async (id) => (await page.getByTestId(id).boundingBox())!))
+    expect(Math.min(back.width, back.height), key).toBeGreaterThanOrEqual(44)
+    const row = [back, tongue, pen, sets].sort((a, b) => a.x - b.x)
+    expect(row.map((r) => [back, tongue, pen, sets].indexOf(r)), key).toEqual(lang === 'ar' ? [3, 2, 1, 0] : [0, 1, 2, 3])
+    for (const [i, r] of row.entries()) if (i) expect(r.x - row[i - 1].x - row[i - 1].width, `${key}: ${i}`).toBeGreaterThanOrEqual(8)
+    expect(row[0].x >= 0 && row[3].x + row[3].width <= w, key).toBe(true)
+    await page.getByTestId('ak-back').click()
+    await expect(page.getByTestId('ak-start')).toBeVisible()
+    await expect(page.getByTestId('ak-back')).toHaveCount(0)
+  }
 })
 test('39. the day’s portion opens the reading at its ayah: the page of the sura, the ayah in sight, and no ayah’s panel over it (25 December 2026), from the plan and from the khatma, in both looks', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('planday') && !ONLY.includes('ward'), 'neither the plan nor the khatma')

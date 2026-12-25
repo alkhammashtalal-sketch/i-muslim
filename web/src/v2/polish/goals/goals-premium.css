@@ -575,13 +575,10 @@
   flex: 1 1 140px;
   font-size: 0.875rem;
 }
-.gp-mark {
+/* the day's one filled button opens its portion; «حفظت ورد اليوم» is pressed after it (the council of 25 December 2026, item 22) */
+.gp-open {
   background: linear-gradient(180deg, #27498a, #1b3463) !important;
   color: #fbf0d2 !important;
-}
-.gp-mark.is-done {
-  background: linear-gradient(180deg, #fffaf0, #f3e6c8) !important;
-  color: #1e3a6b !important;
 }
 .gp-rev {
   display: grid;

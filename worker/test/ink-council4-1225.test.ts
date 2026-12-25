@@ -6,6 +6,8 @@
 //     its circle, the plan's links in words alone, the rosette with no heads, the room under a name.
 //   د the rakahs counted once; the downloads' words; an arrow on every fold; «تراجع» after a bookmark taken off and a count begun again; an
 //     ayah's reference in one form; the words the council wrote; «لا شريك له» and an ayah's «لا إله إلا هو» whole on their line.
+//   هـ five places of the ornate look: the way back from a reply, the plan's filled button, «تابع» in its word, «متى تقال» by night, a story's
+//     line in one run.
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it, vi } from 'vitest'
@@ -192,5 +194,43 @@ describe('د. the use and the Arabic', () => {
       expect(read(f), f).toContain('{adab(step.body[lang] ?? step.body.en)}')
       expect(read(f), f).toContain('{ayahTied(a.text)}')
     }
+  })
+})
+
+describe('هـ. the ornate look, in five places', () => {
+  const css = (f: string) => rulesOf(`web/src/${f}`)
+  const says = (f: string, sel: string) => css(f).filter((r) => r.sel === sel).map((r) => r.decl).join(' ')
+  it('from a reply the way back stands first in the head, before the language, and goes where the pen does; at the start there is none', () => {
+    const src = read('web/src/v2/polish/ask/AskPremium.tsx')
+    expect(src).toMatch(/lead=\{\s+<span className="ak-hacts">[\s\S]{0,260}\{!start && \(\s+<button\s+type="button"\s+className="ak-hbtn"\s+onClick=\{\(\) => \{\s+markBack\(\)\s+onNewChat\(\)\s+\}\}\s+aria-label=\{TODAY\[lang\]\.back\}\s+data-testid="ak-back"/)
+    expect(src.indexOf('data-testid="ak-back"')).toBeLessThan(src.indexOf('data-testid="ak-lang"'))
+  })
+  it('the plan’s filled button opens the day’s portion; a download held goes on by «تابع» in its word', () => {
+    const plan = read('web/src/v2/polish/goals/WirdPlanPremium.tsx')
+    expect(plan).toMatch(/<button type="button" className="pe-btn gp-open" onClick=\{\(\) => openPlace\(lang, \.\.\.portion\.from\)\}>/)
+    expect(plan).toMatch(/className="pe-btn" aria-pressed=\{portion\.marked\}[\s\S]{0,60}data-testid="memorised"/)
+    expect(read('web/src/v2/polish/goals/goals-premium.css')).not.toContain('gp-mark')
+    const dl = read('web/src/v2/polish/reciters/DownloadsPremium.tsx')
+    expect(dl).toMatch(/className="rcp-pz rcp-on" onClick=\{resumeAll\} disabled=\{!online\} data-testid="rcp-resume">\s+\{t\.resume\}/)
+    expect(dl).not.toContain('IcPlay')
+  })
+  it('by night «متى تقال» is read on the sky it stands on: 4.5 and over for its heading, its words and its links', () => {
+    const f = 'v2/polish/mawaqif/mawaqif-premium.css'
+    expect(css(f).filter((r) => /:is\(\.mq-card/.test(r.sel) && r.sel.includes('.adhkar-times'))).toEqual([])
+    const own = says(f, ".pe[data-light='night'] .adhkar-times")
+    expect(own).toMatch(/--gold-dark: #d9b866; --azure: var\(--pe-lapis\);/)
+    const night = says('v2/polish/empty/premium-empty.css', ".pe[data-light='night'] .pe-main")
+    const lum = (hex: string) => {
+      const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4))
+      return 0.2126 * r + 0.7152 * g + 0.0722 * b
+    }
+    // (the night's sky under the list, its lightest: #14295c)
+    for (const ink of ['#d9b866', /--pe-ink: (#\w{6})/.exec(night)![1], /--pe-lapis: (#\w{6})/.exec(night)![1]]) expect((lum(ink) + 0.05) / (lum('#14295c') + 0.05), ink).toBeGreaterThanOrEqual(4.5)
+  })
+  it('a story’s grade, its dot and who relates it are one run of text, so no «صحيح ·» is left alone at the end of a line', () => {
+    expect(says('starter/starter.css', '.ss-meta')).toMatch(/^display: block;/)
+    expect(says('starter/starter.css', '.ss-meta > [aria-hidden]')).toMatch(/margin: 0 6px/)
+    // «حبر» draws the dot at the start of what follows, in its own boxes (the third round's item 23)
+    expect([has('starter/step-ink.css', '.ssi .ss-meta', 'display'), has('starter/step-ink.css', '.ssi .ss-meta > [aria-hidden]', 'display')]).toEqual(['flex', 'none'])
   })
 })

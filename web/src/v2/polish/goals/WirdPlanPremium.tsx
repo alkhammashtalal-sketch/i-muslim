@@ -338,11 +338,11 @@ function Today({ plan }: { plan: Plan }) {
               </div>
             </div>
             <div className="gp-acts">
-              <button type="button" className="pe-btn" onClick={() => openPlace(lang, ...portion.from)}>
+              <button type="button" className="pe-btn gp-open" onClick={() => openPlace(lang, ...portion.from)}>
                 <IcBook size={18} />
                 {W.openPortion}
               </button>
-              <button type="button" className={`pe-btn gp-mark${portion.marked ? ' is-done' : ''}`} aria-pressed={portion.marked} onClick={() => mark(!portion.marked)} data-testid="memorised">
+              <button type="button" className="pe-btn" aria-pressed={portion.marked} onClick={() => mark(!portion.marked)} data-testid="memorised">
                 {portion.marked ? P.memorisedDone : P.memorised}
               </button>
             </div>

@@ -18,7 +18,7 @@
 // Nothing of the recent list or the saved answers is sent anywhere (ask-store.ts).
 import { lazy, Suspense, useCallback, useEffect, useId, useLayoutEffect, useRef, useState, type Context, type CSSProperties, type ReactNode } from 'react'
 import type { AskResponse } from '../../../../../shared/api'
-import { IconPen, IconSliders } from '../../../components/Icons'
+import { IconChevronBack, IconPen, IconSliders } from '../../../components/Icons'
 import { ListenAyah, type AskCardCtx, type AskCardHost } from '../../../listen/Listen'
 import { SUGGESTIONS } from '../../../config/suggestions'
 import { langMeta, useI18n } from '../../../i18n'
@@ -28,6 +28,7 @@ import { inRem } from '../../../text-size'
 import { reduced } from '../../motion/tokens'
 import { useDaySky } from '../../daily/day-clock'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
+import { TODAY } from '../../daily/strings-today'
 import { lightOf } from '../../home/wcard/wcard-model'
 import { InStyle } from '../../in-style'
 import { IcGlobeSmall } from '../../lang/icons'
@@ -561,10 +562,28 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
         light={light}
         rtl={rtl}
         lead={
-          <button type="button" className="ak-pill" onClick={onLang} aria-label={langAria} data-testid="ak-lang">
-            <IcGlobeSmall />
-            {langLabel}
-          </button>
+          <span className="ak-hacts">
+            {/* from a reply, the way back to the start of «اسأل», where every page has its own, and goes where the pen does (the council of 25 December
+                2026, item 22, as «حبر» has it) */}
+            {!start && (
+              <button
+                type="button"
+                className="ak-hbtn"
+                onClick={() => {
+                  markBack()
+                  onNewChat()
+                }}
+                aria-label={TODAY[lang].back}
+                data-testid="ak-back"
+              >
+                <IconChevronBack size={20} />
+              </button>
+            )}
+            <button type="button" className="ak-pill" onClick={onLang} aria-label={langAria} data-testid="ak-lang">
+              <IcGlobeSmall />
+              {langLabel}
+            </button>
+          </span>
         }
         pill={
           <span className="ak-hacts">

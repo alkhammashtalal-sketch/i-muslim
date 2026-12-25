@@ -29,7 +29,7 @@ import { allReciters, reciterLabel, useOnline } from '../../../quran/recitation'
 import { navigate } from '../../../quran/route'
 import { openToday } from '../../daily/Screen'
 import { DISPLAY } from '../../reading/display-strings'
-import { IcChevron, IcDownload, IcMic, IcPause, IcPlay } from '../../reading/icons'
+import { IcChevron, IcDownload, IcMic, IcPause } from '../../reading/icons'
 import { ReciterAvatar } from '../../reading/ReciterAvatar'
 import { isolate, useSuras } from '../../reading/useSuraNames'
 import { PremiumPage } from '../empty/PremiumPage'
@@ -287,8 +287,9 @@ function Active() {
         </span>
         {q &&
           (q.paused ? (
-            <button type="button" className="rcp-pz" onClick={resumeAll} disabled={!online} aria-label={t.resume} data-testid="rcp-resume">
-              <IcPlay size={17} />
+            // in its word: «▷» beside a reciter plays him everywhere else (the council of 25 December 2026, item 22)
+            <button type="button" className="rcp-pz rcp-on" onClick={resumeAll} disabled={!online} data-testid="rcp-resume">
+              {t.resume}
             </button>
           ) : (
             <button type="button" className="rcp-pz" onClick={pauseAll} aria-label={t.pause} data-testid="rcp-pause">

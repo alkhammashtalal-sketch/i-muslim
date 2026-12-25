@@ -101,6 +101,9 @@
 /* the grade, a dot and who relates it; where that goes down a line of its own the dot does not stay behind: it is drawn at the start
  * of what follows, in a strip that the line's own start cuts away */
 .ssi .ss-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   gap: 2px 0;
   margin-inline-start: -15px;
 }

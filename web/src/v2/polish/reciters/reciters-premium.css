@@ -573,8 +573,16 @@
 }
 .rcp .rcp-act-h {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 10px;
+}
+/* the name and the count keep room for their words: beside a longer «تابع» on a small phone, the button goes under them */
+.rcp .rcp-act-h .rcp-rt {
+  flex: 1 1 8.5rem;
+}
+.rcp .rcp-act-h .rd-row-sub {
+  text-wrap: balance;
 }
 .rcp .rcp-act .rd-avatar,
 .rcp .rcp-act .rd-avatar img {
@@ -607,6 +615,18 @@
   background: linear-gradient(180deg, #f6dc95, #d9b45c);
   color: #1b3463;
   cursor: pointer;
+}
+.rcp .rcp-on {
+  margin-inline-start: auto;
+  inline-size: auto;
+  block-size: auto;
+  min-inline-size: 64px;
+  min-block-size: 44px;
+  padding: 0 18px;
+  border-radius: 22px;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
 }
 .rcp .rcp-pz:disabled {
   opacity: 0.55;
