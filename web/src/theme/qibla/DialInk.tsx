@@ -44,10 +44,11 @@ const PLEX = "'IBM Plex Sans Arabic', system-ui, sans-serif"
 const NUMBER = 22
 const LABEL = 13
 
-/** A star of eight equal points (V2_UI_SPEC.md, rule 9: never four). */
+/** A star of the sky: eight points, all as long (V2_UI_SPEC.md, rule 9: never four). So small, the two squares of the headings' star
+ *  are a grain and no star, so these are sharper. */
 const star = (x: number, y: number, r: number) =>
   Array.from({ length: 16 }, (_, i) => {
-    const [dx, dy] = pol(i % 2 ? r * 0.52 : r, i * 22.5)
+    const [dx, dy] = pol(i % 2 ? r * 0.55 : r, i * 22.5)
     return `${f(x + dx)},${f(y + dy)}`
   }).join(' ')
 /** The small stars of the lapis, between the rays' ends and the turn's arc and between it and the ticks: angle, distance, size. */
@@ -269,7 +270,7 @@ export default function DialInk({ bearing, heading, live, aligned }: { bearing: 
       data-turn={ghost ? undefined : Math.round(t)}
     >
       <Defs id={id} />
-      <path className="qdi-top" d="M-7.5 -179H7.5L0 -166.5Z" />
+      <path className="qb-top" d="M-7.5 -179H7.5L0 -166.5Z" />
       {aligned && <circle className="qd-glow" r={RIM} fill="none" stroke="#f0cd78" strokeWidth="6" filter={`url(#${id}light)`} opacity=".9" />}
       <Ground id={id} />
       <g transform={`rotate(${f(-h)})`} data-testid="qd-ring">

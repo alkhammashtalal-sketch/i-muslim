@@ -124,7 +124,7 @@ describe('د. the qibla’s own face in «حبر»', () => {
   })
   it('«°» is no «٥»: two fifths of the number, raised, in the dark gold, in the heart and in the line under the dial', () => {
     expect(dial({ bearing: 243.8 })).toMatch(/٢٤٤<tspan font-size="8\.80" dy="-7\.92" fill="#7e6230">°<\/tspan>/)
-    expect(read('web/src/theme/qibla/qibla-ink.css')).toMatch(/\.qb-deg \{\s+position: relative;\s+top: -0\.95em;\s+font-size: 0\.42em;\s+color: var\(--gold-dark\);\s+\}/)
+    expect(read('web/src/theme/qibla/qibla-ink.css')).toMatch(/\.qb-deg \{\s+position: relative;\s+top: -0\.95em;\s+font-size: 0\.8125rem;\s+color: var\(--gold-dark\);\s+\}/)
     const page = read('web/src/theme/qibla/QiblaInk.tsx')
     for (const said of ['p.advice', 'p.noSensor']) expect(page).toContain(`<Degrees>{${said}}</Degrees>`)
     expect(page).toContain('{p.face ? <DialInk {...p.face} /> : p.dial}')

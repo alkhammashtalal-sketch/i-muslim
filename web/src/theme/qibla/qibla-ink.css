@@ -46,7 +46,7 @@
   overflow: visible;
 }
 /* where the phone points, over the ring and still: on the page's own ground */
-.qdi-top {
+.qb-top {
   fill: var(--gold);
 }
 /* no place yet: the dial faint, smaller, over what asks for one */
@@ -74,7 +74,7 @@
 .qb-deg {
   position: relative;
   top: -0.95em;
-  font-size: 0.42em;
+  font-size: 0.8125rem;
   color: var(--gold-dark);
 }
 .qb-now,

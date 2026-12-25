@@ -132,7 +132,7 @@ const flat = (s: string) => s.replace(/[\s\u00a0\u202f]+/g, ' ').trim()
  *  them), and the names it gives a screen reader. */
 function says(html: string) {
   const runs = [...html.matchAll(/>([^<]+)</g)].map((m) => flat(decode(m[1]))).filter((x) => x && !/^[·✦|–—-]$/.test(x))
-  const text = flat(decode(html.replace(/<(\/?)(small|b|i|em|span|bdi|a|strong|svg|path|circle|g)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' \u0001 ')))
+  const text = flat(decode(html.replace(/<(\/?)(small|b|i|em|span|tspan|bdi|a|strong|svg|path|circle|g)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' \u0001 ')))
   const names = [...html.matchAll(/aria-label="([^"]*)"/g)].map((m) => flat(decode(m[1]))).filter(Boolean)
   return { runs, text, names }
 }
@@ -577,7 +577,7 @@ describe('1–2. nothing missing, nothing new: the qibla', () => {
     'no compass in this phone': { sensor: 'none' },
   }
   for (const [name, o] of Object.entries(STATES))
-    it(`${name}: every text and name of the ornate page, in every language, and the approved dial as it is`, () => {
+    it(`${name}: every text and name of the ornate page, in every language, but the numbers round its dial; and the same state on the dial of «حبر»`, () => {
       vi.useFakeTimers({ now: new Date('2026-12-15T12:31:00+03:00') })
       Object.assign(phone, { heading: null, accuracy: null, sensor: 'idle' }, o)
       Object.assign(globalThis, { __qiblaRemindersHere: !!o.app })
@@ -587,14 +587,21 @@ describe('1–2. nothing missing, nothing new: the qibla', () => {
         localStorage.clear()
         if (o.place !== null) localStorage.setItem('muslim.place.v1', JSON.stringify(RIYADH))
         const was = render(lang, h(QiblaPremium as never))
+        // (the board's dial has no number round it, only the ticks: the council's third round, 11)
+        const bare = was.replace(/<text [^>]*font-size="11"[^>]*>[^<]*<\/text>/g, '')
         const now = render(lang, h(QiblaInk as never, null, h(QiblaPremium as never)))
-        expect(says(was).runs.length, lang).toBeGreaterThan(6)
-        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        expect(says(bare).runs.length, lang).toBeGreaterThan(6)
+        for (const m of missing(bare, now)) bad.push(`${lang}: ${m}`)
         // what it adds: the reminder's own words, which the ornate page gives a reader alone
         const own = [QIBLA_PREMIUM_TEXT[lang].remind, QIBLA_PREMIUM_TEXT[lang].remindSub].map(flat)
         for (const a of added(was, now)) if (!own.includes(a)) bad.push(`${lang}: new «${a}»`)
-        const dial = (html: string) => /<svg class="dt-compass[\s\S]*?<\/svg>/.exec(html)![0].replace(/qd[A-Za-z0-9]+?(?=bz|gold|pp|gg|gl|")/g, '')
-        expect(dial(now), lang).toBe(dial(was))
+        // its name for a reader, the turn it shows, and what it draws of it: the Kaaba, the arc, the degrees or ✓
+        const dial = (html: string) => {
+          const svg = /<svg class="dt-compass[\s\S]*?<\/svg>/.exec(html)![0]
+          return { name: /aria-label="([^"]*)"/.exec(svg)![1], turn: /data-turn="([^"]*)"/.exec(svg)?.[1], has: ['qd-kaaba', 'qd-arc', 'qd-centre', 'qd-ok'].filter((x) => svg.includes(`data-testid="${x}"`)), is: /class="([^"]*)"/.exec(svg)![1].includes('is-ok') }
+        }
+        expect(now, lang).toContain('class="dt-compass qd qdi')
+        expect(dial(now), lang).toEqual(dial(was))
       }
       vi.useRealTimers()
       localStorage.clear()
