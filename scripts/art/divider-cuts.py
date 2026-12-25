@@ -1,5 +1,5 @@
-"""Two pictures cut from the illumination's divider (web/src/v2/ornament/art/divider.webp, docs/AI_USE.md), for «حبر» alone (the council of 25
-December 2026). Nothing is drawn here: every pixel is the divider's own.
+"""Three pictures cut from the illumination's divider and its headpiece (web/src/v2/ornament/art/divider.webp and headpiece.webp,
+docs/AI_USE.md), for «حبر» alone (the council of 25 December 2026). Nothing is drawn here: every pixel is the picture's own.
 
   rosette.webp       its eight-pointed rosette alone, for the gold frame round the Quran's reading: cut as a picture of the whole divider it
                      had the ends of four branches beside it (the luxury critic, item 1). The branch is parted from it at the thinnest place of
@@ -7,6 +7,8 @@ December 2026). Nothing is drawn here: every pixel is the divider's own.
   divider-five.webp  the divider with its four flowers beside the rosette, of six petals each, replaced by its own flower of five, from the
                      ends of its branches: white and pointed on the night's ground the six read as a six-pointed star (the same critic; the
                      rule: no mark that reads as another religion's).
+  headpiece-five.webp  the headpiece, its one white flower of six petals at each side replaced by the flower of five lower on the same branch,
+                     for the same reason. Its other white flowers have five; its corner (corner.webp) and the ring (ring.webp) have none of six.
 
 Build time only (Pillow, numpy and scipy):  python3 -I scripts/art/divider-cuts.py
 """
@@ -18,12 +20,15 @@ from scipy import ndimage
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SRC = os.path.join(ROOT, 'web/src/v2/ornament/art/divider.webp')
+HEAD = os.path.join(ROOT, 'web/src/v2/ornament/art/headpiece.webp')
 OUT = os.path.join(ROOT, 'web/src/theme/kit/art')
 W, H = 690, 148
 CUT = 272  # the last column of the branch, on the left; the other side is its mirror
 SIX = (264, 52)  # the flower of six beside the rosette, on the left over the middle; the other three are its mirrors
 FIVE = (175, 94)  # the flower of five, on the left under the middle, one petal up
 REACH = 10.6  # a flower's petals end inside this
+# in the headpiece, at each side: the flower of six, and the flower of five under it on the branch, each held from its lower inner petal
+HEAD_FLOWERS = (((16, 223), (16, 494)), ((1273, 223), (1273, 494)))
 
 
 def rosette(a: np.ndarray) -> np.ndarray:
@@ -57,11 +62,44 @@ def five(a: np.ndarray) -> np.ndarray:
     return out
 
 
+def head_five(a: np.ndarray) -> np.ndarray:
+    out, size, wide = a.copy(), 17, a.shape[1]
+    y, x = np.mgrid[-size : size + 1, -size : size + 1]
+    away = np.hypot(x, y)
+
+    def spot(img, c):
+        xs = np.arange(c[0] - size, c[0] + size + 1)
+        inside = (xs >= 0) & (xs < wide)
+        s = img[c[1] - size : c[1] + size + 1][:, np.clip(xs, 0, wide - 1)].copy()
+        s[:, ~inside] = 0
+        return s, xs[inside], inside
+
+    def stem(s, beyond):
+        """The coral and gold that goes on past the window: the flower's stem, and not a petal's own rosy edge."""
+        red, green, blue, alpha = (s[..., i].astype(int) for i in range(4))
+        parts, _ = ndimage.label((red - green > 18) & (red - blue > 32) & (alpha > 8) & (away > beyond), structure=np.ones((3, 3)))
+        on = set(np.unique(np.concatenate([parts[0], parts[-1], parts[:, 0], parts[:, -1]]))) - {0}
+        return np.isin(parts, list(on))
+
+    for six, five_ in HEAD_FLOWERS:
+        flower, _, _ = spot(a, five_)
+        flower[(away > 15.6) | stem(flower, 10)] = 0
+        parts, _ = ndimage.label(flower[..., 3] > 8, structure=np.ones((3, 3)))
+        flower[parts != parts[size, size]] = 0
+        under, xs, inside = spot(out, six)
+        under[(away <= 16.8) & ~stem(under, 7.5)] = 0
+        made = Image.fromarray(under)
+        made.alpha_composite(Image.fromarray(flower))
+        out[six[1] - size : six[1] + size + 1, xs] = np.array(made)[:, inside]
+    return out
+
+
 if __name__ == '__main__':
     src = np.array(Image.open(SRC).convert('RGBA'))
-    assert src.shape == (H, W, 4)
+    head = np.array(Image.open(HEAD).convert('RGBA'))
+    assert src.shape == (H, W, 4) and head.shape == (616, 1290, 4)
     os.makedirs(OUT, exist_ok=True)
-    for name, made in (('rosette', rosette(src)), ('divider-five', five(src))):
+    for name, made in (('rosette', rosette(src)), ('divider-five', five(src)), ('headpiece-five', head_five(head))):
         path = os.path.join(OUT, f'{name}.webp')
         Image.fromarray(made).save(path, quality=92, alpha_quality=100, method=6, exact=False)
         print(os.path.relpath(path, ROOT), made.shape[1], '×', made.shape[0], os.path.getsize(path))

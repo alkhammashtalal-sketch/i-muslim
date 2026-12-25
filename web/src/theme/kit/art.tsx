@@ -1,27 +1,33 @@
-// The five pieces of illumination as «حبر» places them (all-pages-1224.md §1; v2/ornament, drawn there, never here): the
+// The five pieces of illumination as «حبر» places them (all-pages-1224.md §1; v2/ornament, drawn there; its headpiece and its divider in
+// the kit's own cuts of them, ./art): the
 // one file of the kit that reads them, so a change of their shape is met here alone. Each is the drawing; its room is
 // written in kit.css with the page's first drawing, so the words stand in their place before the picture comes, and stay
 // there if it cannot. Decoration only: hidden from readers, no touch, gone in forced colours.
 import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { afterFonts } from '../../v2/ink-centre'
-import { Headpiece, Ring, Star, TextFrame } from '../../v2/ornament'
+import { Ring, Star, TextFrame } from '../../v2/ornament'
 import { usePicture } from '../../v2/ornament/picture'
 import dividerArt from './art/divider-five.webp'
+import headArt from './art/headpiece-five.webp'
 import { isShort } from './lines'
 import './frame-2x.css'
 
 /** (أ) The rose headpiece, right under the page's head, with the opening words in its clear middle; what is longer goes on
  *  under it. The words of a page that writes several lines there stand in a box of their own, `ik-opening`: a block of even
- *  lines, as wide as the vines leave it at its height, in any language and at any size (kit.css). */
-export const InkHeadpiece = ({ children }: { children: ReactNode }) => (
-  <div className="ik-headpiece">
-    <div className="ik-headpiece-art" aria-hidden="true">
-      <Headpiece />
+ *  lines, as wide as the vines leave it at its height, in any language and at any size (kit.css). The picture is the kit's own cut, as the
+ *  divider's under it and for the same reason: at each side one white flower had six petals. As v2/ornament/Headpiece.tsx in all else. */
+export function InkHeadpiece({ children }: { children: ReactNode }) {
+  const pic = usePicture()
+  return (
+    <div className="ik-headpiece">
+      <div className="ik-headpiece-art" aria-hidden="true">
+        {!pic.gone && <img className={`ilm ilm-head-art${pic.seen}`} src={headArt} width={430} height={205} alt="" decoding="async" draggable={false} {...pic.on} />}
+      </div>
+      <div className="ik-headpiece-in">{children}</div>
     </div>
-    <div className="ik-headpiece-in">{children}</div>
-  </div>
-)
+  )
+}
 
 /** (ب) The divider under a list page's title, in the kit's own cut of it: the four flowers beside its rosette have five petals, as the others at
  *  the ends of its branches. The picture's own had six, and white and pointed by night they read as six-pointed stars

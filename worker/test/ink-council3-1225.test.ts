@@ -11,6 +11,7 @@
 //   ط the small frame round two lines or fewer, wherever a frame is, and its rules on a screen of two pixels a point; no flower of six petals
 //     beside the divider's rosette; a filled button as wide as its column; the words the council wrote; the long takhrij with its hadith open.
 // The look itself is web/e2e/ink-screens-1224.spec.ts (37: the words by their ink).
+import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { beforeAll, describe, expect, it, vi } from 'vitest'
@@ -417,6 +418,26 @@ describe('ط. the small frame, the divider, the wide button, the words', () => {
     for (const f of ['docs/COMPONENTS.csv', 'docs/AI_USE.md']) expect(read(f), f).toContain('divider-five.webp')
     // offline with the art kit's (vite.config.ts)
     expect(read('web/vite.config.ts')).toContain("'assets/divider-*.webp'")
+  })
+  it('the headpiece too: at each side its one white flower of six petals is its own of five; and the kit draws neither picture of the ornate look’s', () => {
+    const art = read('web/src/theme/kit/art.tsx')
+    expect(art).toContain("import headArt from './art/headpiece-five.webp'")
+    expect(art).toContain('src={headArt} width={430} height={205}')
+    // the ring and the frame's corner have flowers of five alone (counted at eight times their size), so they are the ornament's own
+    expect(art).toContain("import { Ring, Star, TextFrame } from '../../v2/ornament'")
+    for (const f of sheets('web/src/theme').map((x) => path.dirname(x)).filter((d, i, all) => all.indexOf(d) === i))
+      for (const x of fs.readdirSync(path.join(ROOT, f)).filter((n) => /\.(tsx?|css)$/.test(n))) expect(read(`${f}/${x}`).replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, ''), `${f}/${x}`).not.toMatch(/<(?:Headpiece|Divider)\b|ornament\/art\/(?:headpiece|divider)\.webp/)
+    expect(read('web/src/v2/ornament/Headpiece.tsx')).toContain("import art from './art/headpiece.webp'")
+    const rows = read('docs/COMPONENTS.csv').split('\n')
+    for (const [name, w, h] of [['headpiece-five', 1290, 616], ['divider-five', 690, 148], ['rosette', 144, 148]] as const) {
+      const webp = fs.readFileSync(path.join(ROOT, `web/src/theme/kit/art/${name}.webp`))
+      expect([webp.toString('latin1', 8, 12), webp.readUIntLE(24, 3) + 1, webp.readUIntLE(27, 3) + 1], name).toEqual(['WEBP', w, h])
+      // the file its row speaks of, made by the script
+      const row = rows.find((r) => r.includes(`web/src/theme/kit/art/${name}.webp`))!
+      expect(row, name).toContain(`sha1 ${createHash('sha1').update(webp).digest('hex').slice(0, 8)}…`)
+      expect(row, name).toContain('scripts/art/divider-cuts.py')
+      expect(read('docs/AI_USE.md'), name).toContain(`web/src/theme/kit/art/${name}.webp`)
+    }
   })
   it('a filled button is as wide as its column; in the lesson’s foot, beside the step’s number, as its words', () => {
     const kit = 'web/src/theme/kit/kit.css'
