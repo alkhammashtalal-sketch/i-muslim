@@ -314,7 +314,10 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/WorldSettings.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l)).map((l) => l.slice(1).replace(' al-select', ''))).toEqual(Array(2).fill('        <select className="v2-set-value" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">'))
     // DraftMtNote.tsx: its style line alone, 12.8 px to 13.1 in the language picker (gate-rest-1225)
     const note = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\/)\S/.test(l))
-    expect(note.map((l) => l.slice(0, 19))).toEqual(['-  const style = Tag', '+  const style = { f'].map((l) => l.slice(0, 19)))
+    expect(note).toEqual([
+      "-  const style = Tag === 'span' ? { display: 'block', fontSize: '0.8em', lineHeight: 1.5, opacity: 0.85 } : { margin: '0.8em 18px', fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, textAlign: 'center' as const }",
+      "+  const style = { fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, ...(Tag === 'span' ? { display: 'block' } : { margin: '0.8em 18px', textAlign: 'center' as const }) }",
+    ])
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
     // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')

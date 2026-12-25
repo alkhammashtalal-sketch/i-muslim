@@ -76,6 +76,7 @@
   line-height: 1.4;
   text-align: center;
   color: #77581c;
+  word-break: break-word;
   overflow-wrap: anywhere;
 }
 
@@ -476,7 +477,7 @@
   flex-direction: column;
 }
 .v2-build-title {
-  font-family: Amiri, serif;
+  font-family: var(--font-text);
   font-weight: 700;
   font-size: 23px;
   line-height: 1.5;

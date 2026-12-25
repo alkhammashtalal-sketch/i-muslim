@@ -343,25 +343,5 @@
   "kind": "digits latin-in-",
   "has": "a «IslamHouse ",
   "why": "«المكتبة»: IslamHouse's own number of a book, the end of its address, by which data/library.json names an edition with no title of its own: an identifier."
- },
- {
-  "kind": "small",
-  "has": "a «IslamHouse 2828018»",
-  "why": "One of a book's several editions in the reader's language (English: three of the tajweed book, two of Hisn): a line each, 30 px from one to the next, their letters 8 pt apart (16 December, §7.3 rule 3). 44 px each needs 14 px more between them, a change of the page that is not decided: a question for Talal in relay/w1/0072-review-queue/gate-rest-1225. Where the edition is one link it is 44 (library-books.css)."
- },
- {
-  "kind": "small",
-  "has": "a «IslamHouse 396784»",
-  "why": "As above."
- },
- {
-  "kind": "small",
-  "has": "a «IslamHouse 178975»",
-  "why": "As above."
- },
- {
-  "kind": "small",
-  "has": "a «حصن المسلم من أذكار الكتاب والسنة»",
-  "why": "As above."
  }
 ]

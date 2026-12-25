@@ -41,6 +41,10 @@ test('English: «Ibn Kathir (English)» is a choice; its headings and paragraphs
   await expect(text.locator('h5')).toHaveText('The Meaning of Al-Hamd')
   await expect(text.locator('p').nth(1)).toHaveText('الْحَمْدُ للَّهِ')
   await expect(text.locator('p').nth(1)).toHaveAttribute('dir', 'auto')
+  // the ayah in the app's Naskh, the English around it in the interface's face
+  const face = (n: number) => text.locator('p').nth(n).evaluate((p) => getComputedStyle(p).fontFamily.split(',')[0].replace(/["']/g, ''))
+  expect(await face(1)).toBe('Amiri Arabic')
+  expect(await face(0)).not.toBe('Amiri Arabic')
   await expect(sheet.locator('.rd-source', { hasText: 'Quran Foundation' })).toContainText('Ibn Kathir (Abridged)')
   await expect(sheet.getByRole('button', { name: /Read more|Show more/ }).last()).toBeVisible()
 })

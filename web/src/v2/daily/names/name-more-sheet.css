@@ -32,6 +32,11 @@
   font-size: 0.875rem;
   color: var(--muted);
 }
+/* here the link is a box of its row, not a word in a line: its taller target (sources.css) takes no room either */
+.nm-book > a.book-link {
+  margin-top: -8px;
+  margin-bottom: -8px;
+}
 .nm-book-t {
   font-weight: 600;
   color: var(--text);

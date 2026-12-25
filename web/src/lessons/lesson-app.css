@@ -133,7 +133,9 @@
   border-radius: var(--radius-sm);
   background: var(--card);
   /* a word longer than the line (Malayalam «among scholars», prayer step 11 at 320 px and the largest text: 3 px out of
-     its box) breaks inside rather than running past the card, as .rl-text's do */
+     its box) breaks inside rather than running past the card, as .rl-text's do; `word-break` for the engines that do not
+     know `anywhere` (WebView 74, iOS 15.0–15.3) */
+  word-break: break-word;
   overflow-wrap: anywhere;
 }
 :is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .views-head {

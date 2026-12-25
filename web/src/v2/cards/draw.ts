@@ -2842,6 +2842,9 @@ function heroCardIll(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, p: Ext
 function footPair(ctx: CanvasRenderingContext2D, o: DrawOpts, d: Spec, slot: Slot, num: string, foot: { face: Face; px: number; ink: string }, k = 1) {
   const dir = o.deck.dir
   const face = (t: string) => (katibehFor(t) ? foot.face : faceFor(d, 'meta', t))
+  // measured on the baseline it is drawn on: heroCardIll leaves the context at its heading's 'middle', and the pair stood
+  // 0.16 to 0.32 of its size too high, «زليج»'s «مسلم» up out of its row in the arch's foot
+  ctx.textBaseline = 'alphabetic'
   let px = foot.px * k
   const gap = () => px * 1.1
   const wOf = (t: string) => {
