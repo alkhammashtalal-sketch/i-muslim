@@ -28,8 +28,10 @@ EPID=; WPID=; BAD=0
 # image draws through ANGLE; `adb logcat` then waits for ever for a phone that is gone, and a job sat to its limit of four
 # hours with nothing checked. So on 14 to 16 the drawing goes through ANGLE on the machine's side («swangle»); a round
 # whose phone ends begins again with the next of these; and every word to the phone has an end of its own.
+# On 14 all three of the machine's modes end on a sura's page (a RenderThread of the emulator, 25 Dec 2026): there the
+# phone draws inside itself first («guest»), so nothing of its drawing runs in the emulator program.
 #   GPUS: the drawing modes to try, in order (emulator -help-gpu). GPU: the one of this round (set below, not by hand)
-A=${API:-0}; if [ "${A%%.*}" -ge 37 ]; then GPUS=${GPUS:-swiftshader_indirect swangle lavapipe}; else GPUS=${GPUS:-swangle lavapipe swiftshader}; fi
+A=${API:-0}; if [ "${A%%.*}" -ge 37 ]; then GPUS=${GPUS:-swiftshader_indirect swangle lavapipe}; elif [ "${A%%.*}" = 34 ]; then GPUS=${GPUS:-guest swangle lavapipe}; else GPUS=${GPUS:-swangle lavapipe swiftshader}; fi
 adb_() { timeout "${T:-60}" "$ADB" "$@"; }
 sh_() { adb_ shell "$@"; }
 living() { case "$(ps -o stat= -p "$EPID" 2>/dev/null)" in '' | Z*) return 1 ;; esac; }
