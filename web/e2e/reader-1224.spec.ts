@@ -294,6 +294,23 @@ async function lineStarts(page: Page) {
     [b, x + width, height, line] as const,
   )
 }
+/** Every line on the first screen begins at the margin, the printed mushaf's and then another riwaya's, at three widths. */
+async function linesAtTheMargin(page: Page) {
+  for (const size of [SIZES.mini, [390, 844], SIZES.max] as const) {
+    await open(page, '/quran/2', { size })
+    const starts = await lineStarts(page)
+    expect(starts.length, `${size[0]}`).toBeGreaterThanOrEqual(5)
+    expect(Math.max(...starts), `${size[0]}: ${starts.join(' ')}`).toBeLessThanOrEqual(2.5)
+    await openRow(page, 'qiraat')
+    await page.getByTestId('qiraa-warsh').click()
+    await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
+    await expect(page.locator('dialog[open]')).toHaveCount(0)
+    await page.evaluate(() => document.fonts.ready.then(() => undefined))
+    const other = await lineStarts(page)
+    expect(other.length, `${size[0]}, Warsh`).toBeGreaterThanOrEqual(5)
+    expect(Math.max(...other), `${size[0]}, Warsh: ${other.join(' ')}`).toBeLessThanOrEqual(2.5)
+  }
+}
 /** Read down 300 and then 800 px, the ground behind the clock is as it was at rest. */
 async function stillTop(page: Page, what: string) {
   const rest = await strip(page)
@@ -803,6 +820,7 @@ test.describe('the last place', () => {
 })
 
 test.describe('the look', () => {
+  test('every line of the page begins at its margin, those with an ayah’s end in them too', async ({ page }) => linesAtTheMargin(page))
   test('centred by the ink: the bar, the player, the options’ rows (ar, en, ur, fr)', async ({ page }) => {
     test.setTimeout(240_000)
     for (const lang of LANGS) {
@@ -902,22 +920,7 @@ test.describe('in WebKit, the iPhone’s engine', () => {
         await shot(page, `wk-open-${name}-${lang}-${lang === 'en' ? 'night' : 'day'}`)
       }
   })
-  inWebKit('every line of the page begins at its margin, those with an ayah’s end in them too; so does each of another riwaya', async (page) => {
-    for (const size of [SIZES.mini, [390, 844], SIZES.max] as const) {
-      await open(page, '/quran/2', { size })
-      const starts = await lineStarts(page)
-      expect(starts.length, `${size[0]}`).toBeGreaterThanOrEqual(5)
-      expect(Math.max(...starts), `${size[0]}: ${starts.join(' ')}`).toBeLessThanOrEqual(2.5)
-      await openRow(page, 'qiraat')
-      await page.getByTestId('qiraa-warsh').click()
-      await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
-      await expect(page.locator('dialog[open]')).toHaveCount(0)
-      await page.evaluate(() => document.fonts.ready.then(() => undefined))
-      const other = await lineStarts(page)
-      expect(other.length, `${size[0]}, Warsh`).toBeGreaterThanOrEqual(5)
-      expect(Math.max(...other), `${size[0]}, Warsh: ${other.join(' ')}`).toBeLessThanOrEqual(2.5)
-    }
-  })
+  inWebKit('every line of the page begins at its margin, those with an ayah’s end in them too; so does each of another riwaya', linesAtTheMargin)
   inWebKit('the ground behind the clock never changes, day and night; the bars away and back', async (page) => {
     for (const at of [NOON, NIGHT]) {
       await open(page, '/quran/2', { at })
