@@ -74,7 +74,7 @@ const ar: DisplayStrings = {
   rangeAsk: 'نزّل هذه السور',
   rangeConfirm: 'تُنزَّل السور من {from} إلى {to} بصوت {name}، نحو {size}، سورةً بعد سورة. ويمكنك إيقافه واستئنافه.',
   rangeDone: 'سور هذا النطاق كلها منزّلة ✓',
-  rangeProgress: 'نُزّل من سور النطاق {n} من {m}',
+  rangeProgress: 'على جهازك من سور النطاق {n} من {m}',
 }
 
 const en: DisplayStrings = {

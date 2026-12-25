@@ -43,7 +43,7 @@ const ar: DownloadStrings = {
   cellular: 'أنت على بيانات الجوال، والتنزيل نحو {size}.',
   start: 'ابدأ التنزيل',
   cancel: 'إلغاء',
-  progress: 'نُزّلت {n} من {m} سورة',
+  progress: 'على جهازك {n} من {m} سورة',
   pause: 'إيقاف مؤقت',
   resume: 'تابع',
   paused: 'التنزيل موقوف',

@@ -143,6 +143,11 @@
   cursor: default;
   opacity: 0.5;
 }
+.dli-now .dli-on {
+  min-height: 38px;
+  padding: 5px 16px;
+  border-radius: 19px;
+}
 .dli-x {
   justify-content: flex-start;
 }

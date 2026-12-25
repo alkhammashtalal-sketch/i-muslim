@@ -400,7 +400,13 @@ body > .ink-light {
   box-shadow: 0 0 0 1px rgba(163, 130, 75, 0.4);
 }
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rd-avatar.has-photo {
+  /* the white that they were cut on is the paper by night: white, it was the brightest thing on the page */
+  isolation: isolate;
+  background: #f4efe5;
   box-shadow: 0 0 0 1px rgba(205, 174, 114, 0.4);
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rd-avatar.has-photo > img {
+  mix-blend-mode: multiply;
 }
 
 /* ---------- A reciter with no photo: his first letter in a gold line, on the page's own ground (white by night too, the gold on

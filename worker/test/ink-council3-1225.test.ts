@@ -1,7 +1,9 @@
 // The council's third round over «حبر» (the coordinator's order of 25 December 2026, INK-FIXES-3.md), in the way of ink-b6b-1224.test.ts:
 //   د the qibla's own face (theme/qibla/DialInk.tsx), the approved board's: what turns and what stays upright, eight-pointed stars and
 //     flowers of five petals, the app's own drawing of the Kaaba, the mark that covers nothing, the small raised «°»; the bearing, the
-//     turn, the arc and the facing as the page gives them.
+//     turn, the arc and the facing as the page gives them;
+//   و no word of the downloads that may be read of the Revelation, «تابع» written; the names soon, their order and their book at the
+//     end; the reciters' photos on paper by night.
 // The look itself is web/e2e/ink-screens-1224.spec.ts (37: the words by their ink).
 import fs from 'node:fs'
 import path from 'node:path'
@@ -128,5 +130,32 @@ describe('د. the qibla’s own face in «حبر»', () => {
     const page = read('web/src/theme/qibla/QiblaInk.tsx')
     for (const said of ['p.advice', 'p.noSensor']) expect(page).toContain(`<Degrees>{${said}}</Degrees>`)
     expect(page).toContain('{p.face ? <DialInk {...p.face} /> : p.dial}')
+  })
+})
+
+describe('و. the downloads, the names, the reciters', () => {
+  it('«على جهازك ٣٦ من ١١٤ سورة»: no «نُزّلت سورة» in Arabic, which may be read of the Revelation; the held download goes on with the word «تابع»', () => {
+    for (const f of ['web/src/quran/download-strings.ts', 'web/src/v2/reading/display-strings.ts']) expect(read(f), f).not.toMatch(/نُزّل(ت)? /)
+    expect(read('web/src/quran/download-strings.ts')).toContain("progress: 'على جهازك {n} من {m} سورة',")
+    const page = read('web/src/theme/reciters/DownloadsInk.tsx')
+    expect(page).toMatch(/<InkButton kind="line" className="dli-on" onClick=\{resumeAll\} disabled=\{!online\} testId="rcp-resume">\s+\{t\.resume\}\s+<\/InkButton>/)
+    expect(page).not.toContain('InkPlay')
+  })
+  it('«هو الله»: what the list is and why not the well-known one, the search, the names; then in what order they stand and their book', () => {
+    const page = read('web/src/theme/names/NamesInk.tsx')
+    const at = ['{intro}', '{why}', '{quote}', '<InkSearchBox', '{list}', '{order}', '{source}'].map((x) => page.indexOf(x))
+    expect(at.every((x, i) => x > 0 && (!i || x > at[i - 1])), String(at)).toBe(true)
+    // the parts it parts are the page's own, in the order it names them
+    const own = read('web/src/v2/daily/names/Names.tsx')
+    const parts = ['fill(s.namesIntro', '{ordered && (', 'data-testid="why-not-famous"', '{why && (', '<SourceLine name={s.bookName} detail={s.bookBy}'].map((x) => own.indexOf(x, own.indexOf('<section className="tool-card pad">')))
+    expect(parts.every((x, i) => x > 0 && (!i || x > parts[i - 1])), String(parts)).toBe(true)
+  })
+  it('a reciter’s photo by night stands on the paper, not on white; by day as it was', () => {
+    const css = read('web/src/theme/ink-components.css')
+    const night = ":root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rd-avatar.has-photo"
+    const of = (sel: string) => css.slice(css.indexOf(`${sel} {`), css.indexOf('}', css.indexOf(`${sel} {`)))
+    expect(of(night)).toMatch(/isolation: isolate;\s+background: #f4efe5;/)
+    expect(of(`${night} > img`)).toContain('mix-blend-mode: multiply;')
+    expect(css).not.toMatch(/data-ink='day'\][^{]*rd-avatar/)
   })
 })

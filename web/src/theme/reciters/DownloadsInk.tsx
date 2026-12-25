@@ -37,7 +37,7 @@ import { DISPLAY } from '../../v2/reading/display-strings'
 import { IcDownload } from '../../v2/reading/icons'
 import { ReciterAvatar } from '../../v2/reading/ReciterAvatar'
 import { isolate, useSuras } from '../../v2/reading/useSuraNames'
-import { InkBar, InkButton, InkChevron, InkDivider, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRow, InkSection, InkSub, InkSwitch, useInitials, useWholeShell } from '../kit'
+import { InkBar, InkButton, InkChevron, InkDivider, InkIconButton, InkList, InkPage, InkPause, InkRow, InkSection, InkSub, InkSwitch, useInitials, useWholeShell } from '../kit'
 import { DOWNLOADS_FRAMES } from './frames'
 import './downloads-ink.css'
 
@@ -254,7 +254,7 @@ function Active() {
     const all = q.all ? q.all.length : 114
     share = have / all
     const done = q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })
-    // «جارٍ التنزيل ٣١٪، نُزّلت ٣٦ …»: no dot beside a number whose zero is a dot (Urdu's and Persian's held line opens with one)
+    // «جارٍ التنزيل ٣١٪، على جهازك ٣٦ …»: no dot beside a number whose zero is a dot (Urdu's and Persian's held line opens with one)
     line = q.paused ? `${t.paused}${sepOf(t.paused, done)}${done}` : `${fmt(t.downloading, { pct: pct(have, all) })}${countSepOf(lang)}${done}`
   } else if (job) {
     share = job.total ? Math.min(1, job.bytes / job.total) : 0
@@ -285,9 +285,15 @@ function Active() {
           </button>
         )}
       </div>
-      {q && (
-        <button type="button" className="dli-hold ik-tap" onClick={q.paused ? resumeAll : pauseAll} disabled={q.paused && !online} aria-label={q.paused ? t.resume : t.pause} data-testid={q.paused ? 'rcp-resume' : 'rcp-pause'}>
-          {q.paused ? <InkPlay size={17} /> : <InkPause size={17} />}
+      {/* held: the word itself, for a «▷» beside a reciter reads as his recitation (the council's third round, 18) */}
+      {q?.paused && (
+        <InkButton kind="line" className="dli-on" onClick={resumeAll} disabled={!online} testId="rcp-resume">
+          {t.resume}
+        </InkButton>
+      )}
+      {q && !q.paused && (
+        <button type="button" className="dli-hold ik-tap" onClick={pauseAll} aria-label={t.pause} data-testid="rcp-pause">
+          <InkPause size={17} />
         </button>
       )}
     </section>
