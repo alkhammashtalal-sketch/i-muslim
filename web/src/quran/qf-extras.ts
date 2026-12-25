@@ -5,7 +5,8 @@ import { api } from '../api/base'
 // server says so (GET /api/qf/extras; worker/src/qf-extras.ts, the flag QF_EXTRAS). The app never calls Quran
 // Foundation itself and holds no key. Asked lazily, never at launch: by the reciters' list, the reciter picker, a saved
 // QF reciter, the downloads, or «صفحة» with the QCF fonts in the app. A 404 (the flag off, the default) or no
-// connection: nothing changes anywhere.
+// connection: nothing changes anywhere. A fault of the server is no «off» either (worker/src/qf-extras.ts: 503 where its
+// keys are missing): the prints' downloads went for the whole visit after one 429.
 
 /** `wbw`: the word meanings in Persian and Tamil are served (worker/src/qf-wbw.ts, flag QF_WBW), for the sources page. */
 export type QfExtras = { reciters: boolean; pages: boolean; sync: boolean; wbw: boolean }
@@ -17,9 +18,13 @@ const listeners = new Set<() => void>()
 export function getQfExtras(): Promise<QfExtras> {
   status ??= fetch(api('/api/qf/extras'))
     .then(async (r) => {
-      // Any answer of the server (a 404 with the flag off): known. No connection: unknown, asked again next time. Its body
-      // is read whatever it is: an answer left unread stays an open request until the browser clears it.
+      // What the server says (a 404 with the flag off): known. No connection, or a fault of its own (429, 5xx): unknown, asked
+      // again next time. Its body is read whatever it is: an answer left unread stays an open request until the browser clears it.
       const body = (await r.json().catch(() => null)) as Partial<QfExtras> | null
+      if (!r.ok && r.status !== 404) {
+        status = null
+        return NONE
+      }
       const j = r.ok ? body : null
       const v: QfExtras = { reciters: j?.reciters === true, pages: j?.pages === true, sync: j?.sync === true, wbw: j?.wbw === true }
       known = v
