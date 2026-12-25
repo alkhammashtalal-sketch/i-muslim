@@ -70,7 +70,7 @@ async function open(page: Page, d: Device, lang: string, at: keyof typeof TIMES 
   if (seed.reduced) await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.clock.setFixedTime(at instanceof Date ? at : new Date(TIMES[at]))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   const store: Record<string, string> = {
     'muslim.welcome.v1': '1',
     'imuslim.settings.v1': JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }),
