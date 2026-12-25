@@ -5,6 +5,7 @@ import { fakeRecitation } from './helpers/fake-recitation'
 import { inkCentred } from './helpers/ink'
 import { chooseMode, closeSheet, openOptions, openRow } from './helpers/reader-options'
 import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
+import { RECITATION } from '../src/quran/recitation-strings'
 
 // The Quran reading screen (approved by Talal 24 December 2026, final-review-1224/reader-ink; the table of the old
 // controls and their places: relay reader-1224-table.md), touch by touch, in the present look:
@@ -404,7 +405,8 @@ test.describe('the player', () => {
     const from = /[٠-٩]+/.exec(await line(page).innerText())![0]
     expect(from).not.toBe('١')
     const main = player(page).locator('.listen-main')
-    await expect(main).toHaveAccessibleName('استمع')
+    const { listen, pause, resume } = RECITATION.ar // the button's own words, as the app has them
+    await expect(main).toHaveAccessibleName(listen)
     await expect(main).toHaveAccessibleDescription(`من الآية ${from}`)
     // every ayah lit from the press on: the one it names is the first, never the one before it for a frame
     await page.evaluate(() => {
@@ -417,7 +419,7 @@ test.describe('the player', () => {
       }).observe(document.querySelector('.sura')!, { subtree: true, attributes: true, attributeFilter: ['class'] })
     })
     await main.click()
-    await expect(main).toHaveAccessibleName('إيقاف مؤقت')
+    await expect(main).toHaveAccessibleName(pause)
     const lit = page.locator('.ayah.is-reciting')
     await expect(lit).toHaveCount(1)
     expect(ar(Number(await lit.getAttribute('data-aya')))).toBe(from)
@@ -427,10 +429,10 @@ test.describe('the player', () => {
     await shot(page, 'player-on-ar')
     expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
     await main.click()
-    await expect(main).toHaveAccessibleName('متابعة')
+    await expect(main).toHaveAccessibleName(resume)
     await player(page).locator('.listen-stop').click()
     await expect(page.locator('.ayah.is-reciting')).toHaveCount(0)
-    await expect(main).toHaveAccessibleName('استمع')
+    await expect(main).toHaveAccessibleName(listen)
   })
   test('the bookmark marks the ayah at the top, and is taken off; «محفوظاتي» has it', async ({ page }) => {
     await open(page, '/quran/2')
@@ -652,7 +654,7 @@ test.describe('the bars', () => {
     await readOn(page, 500)
     expect(await hidden(page)).toBe(true)
     // still in the accessibility tree while away
-    await expect(page.getByRole('button', { name: 'استمع', exact: true })).toHaveCount(1)
+    await expect(page.getByRole('button', { name: RECITATION.ar.listen, exact: true })).toHaveCount(1)
     await page.getByTestId('reading-options').focus()
     expect(await hidden(page)).toBe(false)
     await readOn(page, 300)
