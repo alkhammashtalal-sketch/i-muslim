@@ -452,8 +452,9 @@ const narrow = (page: Page, safe: number) =>
     const walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 17's)
-      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n')) continue
+      // (the tasbih's number, in its dial, and the words of the qibla's: a font's box is far taller than its digits; their own places are
+      // tests 17's and 37's, by the ink)
+      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n, .qdi')) continue
       const cs = getComputedStyle(p)
       if (cs.visibility === 'hidden' || !p.checkVisibility()) continue
       // (heard, not seen: a part of the page that says the page's name again)
