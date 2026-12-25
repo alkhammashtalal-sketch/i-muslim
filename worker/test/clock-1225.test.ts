@@ -4,6 +4,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { arcGradient } from '../../web/src/v2/home/glass/arc'
 import { sky1Gradient } from '../../web/src/v2/home/glass/Sky1'
 import { groundOf, spanAt, spansOf } from '../../web/src/v2/home/mihrab/under-clock'
+import { groundAt } from '../../web/src/v2/home/sky/clock-ground'
 
 // The phone's clock, signal and battery (25 December 2026: black on the lapis of «يومك», by day and at night). One owner
 // tells the phone, web/src/native/status-bar.ts; what is at the screen's top says what it is. The rules here; that it
@@ -206,5 +207,28 @@ describe('«يومك»: read from the page’s own grounds', () => {
     expect(src).toMatch(/const resized = \(\) => \{[\s\S]*?read\(\)\n\s+move\(\)/)
     expect(src).toContain('clock?.drop()')
     expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('{home && !preview && <StatusGround of={`${S.base} ${S.hero} ${sky}`} />}')
+  })
+})
+
+describe('a sky that is drawn: read from the drawing', () => {
+  const same = (l: number) => [l, l] as const
+  it('each 8 px by its own light, and the first and the last past the drawing’s ends', () => {
+    // a photographed dawn: light clouds at the top, the dark blue under them, the paper at the foot
+    const dawn = [same(0.4), same(0.4), same(0.1), same(0.05), same(0.8)]
+    expect([-60, 0, 15, 16, 31, 32, 900].map((y) => groundAt(dawn, y))).toEqual(['paper', 'paper', 'paper', 'night', 'night', 'paper', 'paper'])
+  })
+  it('two sides unlike each other: the letters whose worse side is the better', () => {
+    const worst = (white: boolean, [a, b]: readonly [number, number]) => Math.min(...[a, b].map((l) => (white ? 1.05 / (l + 0.05) : (l + 0.05) / 0.05)))
+    for (const sides of [[0.02, 0.3], [0.05, 0.5], [0.3, 0.12], [0.18, 0.18], [0.179, 0.18]] as const)
+      expect(groundAt([sides], 0), `${sides}`).toBe(worst(true, sides) > worst(false, sides) ? 'night' : 'paper')
+  })
+  it('not drawn yet, or not to be read: nothing is said for it', () => {
+    expect(groundAt([], 0)).toBeNull()
+  })
+  it('the home’s photographed sky reads it at each drawing and as the page moves; the whole sky at each drawing by day', () => {
+    const full = read('web/src/v2/home/sky/full/SkyFull.tsx')
+    expect(full).toMatch(/lights\.current = night \? \[\] : lightsOf\(/)
+    expect(full).toContain('sayClock({ y: st, capped })')
+    expect(read('web/src/v2/home/sky/viewer/SkyWhole.tsx')).toMatch(/if \(L\.isDay && !movingRef\.current\) setDayTop\(groundAt\(lightsOf\(/)
   })
 })

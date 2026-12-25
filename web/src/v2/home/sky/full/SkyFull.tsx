@@ -19,6 +19,7 @@ import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRe
 import { createPortal } from 'react-dom'
 import { langMeta, numberLocale, useI18n } from '../../../../i18n'
 import { clockOver } from '../../../../native/status-bar'
+import { safeTop } from '../../../../native/safe-top'
 import { qiblaBearing } from '../../../../daily/qibla'
 import { useHijriOffset } from '../../../daily/hijri-offset'
 import { useDayLine, useDaySky } from '../../../daily/day-clock'
@@ -31,11 +32,13 @@ import { PUSH_TEXT } from '../../../../daily/notify-text'
 import { useEids } from '../../../../occasions/eid-store'
 import { cardHijri, occasionWhen } from '../../occasions'
 import { Star8 } from '../../mihrab/Star8'
+import { CLOCK_LINE } from '../../mihrab/under-clock'
 import { HOME } from '../../strings'
 import { hadithPath, navigate } from '../../../../quran/route'
 import { bodies } from '../engine/astro'
 import { drawMilkyWay, drawMoon, drawStars, projectDate, type Hit } from '../engine/draw'
 import { DAY_MOON_LOOK, NIGHT_LOOK, bolt, drawFullClouds, drawOpenDay, drawWisps, drawNightAir, drawPhoto, drawSun, drawTone, fullView, streakTile, type FullTime } from '../engine/full'
+import { groundAt, lightsOf, type Lights } from '../clock-ground'
 import { drawHorizon, drawsHorizon, horizonTop } from '../engine/horizon'
 import { fullPictures, loadFull, loadMilkyWay, type FullBundle, type FullPicture } from '../engine/load'
 import { attachGestures, type Zoom } from '../gestures'
@@ -224,22 +227,22 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
     setCapHost((section.current?.closest('.column') as HTMLElement | null) ?? null)
   }, [])
   const back = useRef<HTMLDivElement>(null)
-  // the phone's clock: in the header's ink over the sky, and over the cap once it is in, as the header's own words
-  // (sky-full.css [data-look-capped])
+  // the phone's clock: over the sky in the ink that reads on the drawing itself, where the page has brought it (clock-ground.ts;
+  // the header's ink until it is drawn), and over the cap once it is in, as the header's own words (sky-full.css
+  // [data-look-capped])
   const clock = useRef<ReturnType<typeof clockOver> | null>(null)
-  const inks = useRef({ sky: ink, night })
-  const sayClock = useCallback((capped: boolean) => {
-    const { sky, night } = inks.current
-    clock.current?.to((capped ? night : sky === 'light') ? 'night' : 'paper')
+  const lights = useRef<Lights>([])
+  const clockAt = useRef({ sky: ink, night, y: 0, line: 0, capped: false })
+  const sayClock = useCallback((now: Partial<typeof clockAt.current>) => {
+    const u = Object.assign(clockAt.current, now)
+    const day = u.capped ? 'paper' : (groundAt(lights.current, u.y + u.line) ?? (u.sky === 'light' ? 'night' : 'paper'))
+    clock.current?.to(u.night ? 'night' : day)
   }, [])
   useEffect(() => {
     const c = (clock.current = clockOver('night'))
     return c.drop
   }, [])
-  useEffect(() => {
-    inks.current = { sky: ink, night }
-    sayClock('lookCapped' in document.documentElement.dataset)
-  }, [ink, night, sayClock])
+  useEffect(() => sayClock({ sky: ink, night }), [ink, night, sayClock])
   const cap = useRef<HTMLDivElement>(null)
   const above = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -275,8 +278,8 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
         capped = c >= 0.5
         if (capped) root.dataset.lookCapped = ''
         else delete root.dataset.lookCapped
-        sayClock(capped)
       }
+      sayClock({ y: st, capped })
     }
     const on = () => (raf ||= requestAnimationFrame(apply))
     sc.addEventListener('scroll', on, { passive: true })
@@ -446,6 +449,10 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
       if (x > 28 && x < W - 28) q = { x, y: horizonTop(W, hz, x) }
     }
     setMarks({ moon, qibla: q, sun })
+    // what the phone's clock stands on, down to where the cap comes in (at night it is dark all the way)
+    const over = back.current?.querySelectorAll<HTMLElement>('.sf-veil, .sf-fade')
+    lights.current = night ? [] : lightsOf([{ canvas: base.current }, { canvas: far.current, x: M }, { canvas: near.current, x: M }], [...(over ?? [])], W, H)
+    sayClock({ line: lights.current.length ? safeTop() * CLOCK_LINE : 0 })
     try {
       performance.measure('sky-full', { start: t0, end: performance.now() })
     } catch {

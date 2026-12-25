@@ -52,9 +52,13 @@ export function colourAt(p: Painted, y: number, stops = stopsOf(p.image, p.heigh
 }
 
 const lin = (v: number) => (v / 255 <= 0.03928 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4)
+/** A colour's relative luminance. */
+export const lightOf = ([r, g, b]: Rgb): number => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b)
 /** White and black read alike on a ground of this luminance: (1.05) / (l + 0.05) = (l + 0.05) / 0.05. */
-const EVEN = Math.sqrt(1.05 * 0.05) - 0.05
-export const groundOf = ([r, g, b]: Rgb): Ground => (0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b) < EVEN ? 'night' : 'paper')
+export const EVEN = Math.sqrt(1.05 * 0.05) - 0.05
+export const groundOf = (c: Rgb): Ground => (lightOf(c) < EVEN ? 'night' : 'paper')
+/** Where the middle of the phone's own line stands in the status area (34 of 62 on an iPhone 17 Pro Max, 10 of 20 on an SE). */
+export const CLOCK_LINE = 0.55
 
 /** The page from its top down, by the grounds painted on it, the topmost first; empty where none is opaque. */
 export function spansOf(grounds: readonly Painted[], height: number, step = 8): Span[] {

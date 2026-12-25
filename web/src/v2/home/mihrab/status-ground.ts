@@ -12,7 +12,7 @@
 // And the clock's own ink, white over the lapis and the night, black over the paper and the day's sky (25 December): from
 // the same grounds, at rest and as the page moves (under-clock.ts), said to the clock's one owner (native/status-bar.ts).
 import { clockOver, OVER } from '../../../native/status-bar'
-import { spanAt, spansOf, type Span } from './under-clock'
+import { CLOCK_LINE, spanAt, spansOf, type Span } from './under-clock'
 
 const KEYS = ['background-color', 'background-image', 'background-size', 'background-position', 'background-repeat']
 const RULE = [...KEYS, 'box-sizing', 'border-left', 'border-right', 'box-shadow']
@@ -51,8 +51,7 @@ export function watchStatusGround(page: HTMLElement): () => void {
     said = undefined
   }
   const say = (y: number) => {
-    // the middle of the clock's line in the status area (34 of 62 on an iPhone 17 Pro Max, 10 of 20 on an SE)
-    const at = spanAt(spans, y + top * 0.55)
+    const at = spanAt(spans, y + top * CLOCK_LINE)
     if (!at || at === said) return
     said = at
     const ends = { top: at.colour, foot: spanAt(spans, y + sc.clientHeight - 12)?.ground }

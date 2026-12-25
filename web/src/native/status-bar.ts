@@ -62,6 +62,7 @@ export function clockOver(ground: Ground, rank: Rank = OVER.page, ends: Ends = {
   tell()
   return {
     to: (g, e) => {
+      if (g === word.ground && !e) return
       Object.assign(word, e, { ground: g })
       tell()
     },
