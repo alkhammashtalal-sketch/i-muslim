@@ -494,6 +494,31 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(whenSize(342, 160, 14, 600)).toBe(WHEN_UNDER)
     expect(whenSize(342, 100, 14, 200)).toBe(1)
   })
+  it('a day that only counts to an occasion: the medallion’s hint stands, and the line under it, or under the prayers’ table where the phone has no room for both (the coordinator, 25 December, item 18)', async () => {
+    const { FOOT_MOST, staysLow, UNDER_WORD } = await import('../../web/src/v2/home/mihrab/foot')
+    // the next prayer's line, its name at its least, may stand as much under its place as the foot gives at the most
+    const bar = 728
+    const s = 0.907
+    const last = bar - 8 + FOOT_MOST * s
+    expect([staysLow(last, bar, s, false), staysLow(last + 0.2, bar, s, false), staysLow(last + 0.3, bar, s, false)]).toEqual([false, false, true])
+    // under the table it stays till there are three points to spare: it does not go to and fro
+    expect([staysLow(last, bar, s, true), staysLow(last - 2.9, bar, s, true), staysLow(last - 3.1, bar, s, true)]).toEqual([true, true, false])
+    // on a short screen the band, three points clear
+    expect([staysLow(bar - 3 + FOOT_MOST * s, bar, s, false, 3), staysLow(bar - 2 + FOOT_MOST * s, bar, s, false, 3)]).toEqual([false, true])
+    const css = read('web/src/v2/home/mihrab/mihrab.css')
+    // the hint leaves on an occasion's own day alone, and the air between the two is what the measure counts
+    expect(css).toMatch(/\.mh-page\[data-line=''\] \.mh-qlabel\.is-off \{\s*display: none;/)
+    expect(css).not.toMatch(/\[data-line\] \.mh-qlabel\.is-off \{/)
+    expect(css).toContain(`.mh-page[data-line] .mh-qlabel + .mh-occ {\n  margin-top: ${UNDER_WORD}px;`)
+    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
+    // a day the announcement decides, or an occasion's eve with that line under it, keeps its place under the medallion
+    expect(home).toContain('const oneLine = lined && !!occ && !unsaid && !byCalendar(occ, eids)')
+    expect(home).toContain('const counts = oneLine && occ.days > 0')
+    expect(home).toContain("data-line={lined ? (counts ? 'counts' : '') : undefined}")
+    // the line in one of the two places and never in both
+    expect(home).toMatch(/\|\| below \? null : occEl\}/)
+    expect(home).toContain(': below ? <div className="mh-occ-low" ')
+  })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
     const { saidInBand } = await import('../../web/src/v2/home/occasions')
     const line = (key: string, days: number) => ({ occasion: { key }, days }) as never
