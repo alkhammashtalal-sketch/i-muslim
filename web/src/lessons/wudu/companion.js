@@ -637,7 +637,7 @@ function shortHair() {
       pos.push(v.x, v.y, v.z)
       const n = V(v.x / S.x ** 2, v.y / S.y ** 2, v.z / S.z ** 2).normalize()
       nor.push(n.x, n.y, n.z)
-      if (k < COLS && r <= ROWS) { const i = k * (ROWS + 2) + r, o = i + ROWS + 2; idx.push(i, o, i + 1, i + 1, o, o + 1) }
+      if (k < COLS && r <= ROWS) { const i = k * (ROWS + 2) + r, o = i + ROWS + 2; idx.push(i, i + 1, o, i + 1, o + 1, o) } // seen from outside
     }
   }
   const g = new THREE.BufferGeometry()

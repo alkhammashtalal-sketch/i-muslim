@@ -224,6 +224,40 @@ describe('the wiping of the head (al-Ma’ida 6, hadith 3444), in both looks', (
     expect(read('web/src/lessons/hajj/lesson.js')).toContain("from '../prayer/companion.js'")
   })
 
+  it('the hair, the head and the hands are turned to whoever looks at them: no part is drawn inside out, which a browser leaves out', async () => {
+    const canvas = stage()
+    const { createCompanion } = await import('../../web/src/lessons/wudu/companion.js')
+    const { inkScene } = await import('../../web/src/lessons/ink-scene.js')
+    const [a, b, c, n, q] = Array.from({ length: 5 }, () => new THREE.Vector3())
+    for (const [look, more] of [['ornate', {}], ['ornate, the premium design', { quality: true, stage: 'painted' }], ['ink', { painted: inkScene('wudu', () => null) }]] as const) {
+      const w = createCompanion(canvas(), { still: true, rug: false, ...more })
+      w.setPose('wHead', { instant: true })
+      w.renderNow()
+      let hair = 0
+      w.scene.traverseVisible((o: THREE.Object3D) => {
+        const m = o as THREE.Mesh, g = m.geometry, mat = m.material as THREE.MeshStandardMaterial
+        if (!m.isMesh || mat.side !== THREE.FrontSide || !g.attributes.normal) return
+        const P = g.attributes.position as THREE.BufferAttribute, N = g.attributes.normal as THREE.BufferAttribute, ix = g.index, count = ix ? ix.count : P.count
+        let out = 0, all = 0
+        for (let i = 0; i < count; i += 3) {
+          const at = [0, 1, 2].map((t) => (ix ? ix.getX(i + t) : i + t))
+          a.fromBufferAttribute(P, at[0]), b.fromBufferAttribute(P, at[1]), c.fromBufferAttribute(P, at[2])
+          const face = b.sub(a).cross(c.sub(a))
+          if (face.length() < 2e-9) continue
+          n.set(0, 0, 0)
+          for (const t of at) n.add(q.fromBufferAttribute(N, t))
+          all++
+          if (face.dot(n) > 0) out++
+        }
+        const colour = mat.color?.getHexString()
+        if (colour === '3a2e28') hair++
+        if (all) expect(out / all, `${look}: ${mat.type} ${colour ?? ''}`).toBeGreaterThan(0.95)
+      })
+      // «حبر» draws the hair on the head's own surface (ink-figure.js); the companion's own look has it as a part
+      expect(hair, look).toBe(look === 'ink' ? 0 : 1)
+    }
+  })
+
   it('from the hair’s line above the forehead to its end at the nape and back, on the hair, in the same time', async () => {
     const { w, make, hair } = await looks()
     expect(w.CYCLE.head).toEqual({ period: 3800, still: 0.5 })

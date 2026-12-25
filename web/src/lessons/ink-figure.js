@@ -486,6 +486,7 @@ const SLEEVE_ROWS = (() => {
 /** The figure: `fig` the companion's group, its own meshes no longer drawn. */
 export function inkFigure(fig, opts = {}) {
   const ihram = !!opts.ihram, bare = ihram || !!opts.bare // the head uncovered
+  const wipes = bare && !ihram // the wudu: his hands on his head, bent back from the arms
   const look = { ...INK_LOOK, ...(opts.look ?? {}) }
   const cloth = new Sheets(), skin = new Sheets()
 
@@ -497,7 +498,7 @@ export function inkFigure(fig, opts = {}) {
   const sheet = ihram ? cloth.grid(35, 60, KIND.sheet, true) : null
   const neck = skin.grid(9, 20, KIND.skin)
   const arms = [KIND.armR, KIND.armL].map((k) => skin.grid(24, 16, k))
-  const palms = [KIND.armR, KIND.armL].map((k) => skin.grid(13, 16, k))
+  const palms = [KIND.armR, KIND.armL].map((k) => skin.grid(wipes ? 18 : 13, 16, k))
   const digits = [KIND.armR, KIND.armL].map((k) => Array.from({ length: 5 }, () => skin.grid(12, 9, k)))
   const feetG = ['R', 'L'].map(() => ({ body: skin.grid(19, 16, KIND.skin), shin: skin.grid(9, 14, KIND.skin), toes: Array.from({ length: 5 }, () => skin.grid(9, 9, KIND.skin)) }))
   cloth.build()
@@ -530,7 +531,7 @@ export function inkFigure(fig, opts = {}) {
     for (let k = 0; k <= skull.cols; k++) {
       const a = (k / skull.cols) * TAU, sa = Math.sin(a)
       // the hair a little fuller than the head under it, where the head is uncovered
-      const full = bare ? 1 + 0.035 * sstep(0.02, 0.07, sy * HEAD.y - Math.max(0, sa) * 0.03) + 0.03 * Math.max(0, -sa) * sstep(-0.5, 0, sy) * (ihram ? 1 : cr) : 1
+      const full = bare ? 1 + 0.035 * sstep(0.02, 0.07, sy * HEAD.y - Math.max(0, sa) * 0.03) + 0.03 * Math.max(0, -sa) * sstep(-0.5, 0, sy) * (wipes ? cr : 1) : 1
       put(headS, skull, r, k, X * cr * Math.cos(a) * full, HEAD.y * sy * full - chin, (sa > 0 ? ZF : ZB) * cr * sa * full)
     }
   }
@@ -974,9 +975,19 @@ export function inkFigure(fig, opts = {}) {
     const on = bare ? 0 : (s2 - 0.06 - from) / (s2 + 0.022 - from)
     tubeOf(g, bare ? from : s2 - 0.06, s2 + 0.022, bare ? 0.07 : 0.05, tmpB.x, tmpB.y, tmpB.z, (t) => { const r = read(ARM, lerp(on, 1, t), 1); return [r, r, r] })
     // the palm, from before the wrist to the knuckles
+    const along = (m) => small.add(W.x + d.x * m - h.n.x * 0.002, W.y + d.y * m - h.n.y * 0.002, W.z + d.z * m - h.n.z * 0.002)
+    const palm = (m) => [read(PALM, m, 1), read(PALM, m, 2), read(PALM, m, 2)]
     small.start()
-    for (const m of [-0.02, 0.112]) small.add(W.x + d.x * m - h.n.x * 0.002, W.y + d.y * m - h.n.y * 0.002, W.z + d.z * m - h.n.z * 0.002)
-    tubeOf(palms[n], 0, 0.128, 0.004, sTh.x, sTh.y, sTh.z, (t) => { const m = lerp(-0.02, 0.108, t); return [read(PALM, m, 1), read(PALM, m, 2), read(PALM, m, 2)] })
+    if (wipes) {
+      // from the knuckles back, its end round at the wrist, where a hand so bent is seen from behind
+      along(0.112)
+      along(-0.02)
+      tubeOf(palms[n], 0.004, 0.112, 0.004, sTh.x, sTh.y, sTh.z, (t) => palm(lerp(0.108, 0, t)), 0.022)
+    } else {
+      along(-0.02)
+      along(0.112)
+      tubeOf(palms[n], 0, 0.128, 0.004, sTh.x, sTh.y, sTh.z, (t) => palm(lerp(-0.02, 0.108, t)))
+    }
     const R = [[0.0091, 0.0066], [0.0092, 0.0067], [0.0089, 0.0064], [0.0081, 0.0058], [0.0122, 0.0084]]
     h.fingers.concat([h.thumb]).forEach((pts, i) => {
       small.start()
