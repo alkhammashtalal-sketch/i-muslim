@@ -24,6 +24,7 @@ import { SUGGESTIONS } from '../../../config/suggestions'
 import { langMeta, useI18n } from '../../../i18n'
 import { fmt, numFmt } from '../../../quran/format'
 import { navigate } from '../../../quran/route'
+import { inRem } from '../../../text-size'
 import { reduced } from '../../motion/tokens'
 import { useDaySky } from '../../daily/day-clock'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
@@ -258,11 +259,12 @@ function useOneLine() {
       el.style.removeProperty('font-size')
       el.classList.remove('is-wrap')
       const max = parseFloat(getComputedStyle(el).fontSize) || 27
-      const min = Math.min(max, 15 * Math.max(1, (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16) / 16))
+      const root = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16
+      const min = Math.min(max, 15 * Math.max(1, root / 16))
       let size = max
       while (el.scrollWidth > el.clientWidth + 0.5 && size > min) {
         size -= 0.5
-        el.style.fontSize = `${size}px`
+        el.style.fontSize = inRem(size, root)
       }
       if (el.scrollWidth > el.clientWidth + 0.5) el.classList.add('is-wrap')
     }

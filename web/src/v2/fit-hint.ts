@@ -3,6 +3,7 @@
 // were in German. It is drawn at the largest size at which it fits, never larger than the hint's own letters; what is
 // typed keeps the field's size. The field's style sheet reads the two properties set here, --hint and --hint-line
 // (quran/quran-ink.css, polish/empty/premium-empty.css).
+import { inRem } from '../text-size'
 
 /** The hint is never smaller than this; under it (none of the 32 languages on a phone) its end may go. */
 const HINT_MIN = 11
@@ -26,8 +27,8 @@ export function fitHint(field: HTMLInputElement | HTMLTextAreaElement) {
   const m = pen.measureText(field.placeholder)
   const size = hintSize(own, m.width, room)
   if (!size) return
-  field.style.setProperty('--hint', `${size}px`)
+  field.style.setProperty('--hint', inRem(size))
   // on the field's own line, so the smaller letters stand in its middle and not at its top
   const line = parseFloat(st.lineHeight) || ((m.fontBoundingBoxAscent + m.fontBoundingBoxDescent) * typed) / own || typed * 1.5
-  field.style.setProperty('--hint-line', `${Math.round(line * 10) / 10}px`)
+  field.style.setProperty('--hint-line', inRem(Math.round(line * 10) / 10))
 }

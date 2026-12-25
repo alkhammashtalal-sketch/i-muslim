@@ -806,15 +806,29 @@
   color: var(--tp-ink);
 }
 /* the painting gives its place to a text of 130 % and more, beside which «و٤٧ دقيقة» was cut in its word (the council's second
- * round, item 6): all of it while 1rem is under 20.5 px, none of it over */
+ * round, item 6): all of it while 1rem is under 20.5 px, none of it over. Asked for first: a web view that does not know
+ * clamp() (Chrome 74) takes one with a var() in it as it reads the sheet and has no size at all when it draws, the picture
+ * then at its own 508 × 520 */
 .tp-rart {
-  --whole: calc((20.5px - 1rem) * 999);
   flex: none;
-  width: clamp(0px, var(--whole), 118px);
-  height: clamp(0px, var(--whole), 121px);
-  margin-inline-end: clamp(0px, var(--whole), 14px);
+  width: 118px;
+  height: 121px;
+  margin-inline-end: 14px;
   object-fit: fill;
   filter: drop-shadow(0 2px 4px rgba(60, 40, 10, 0.25));
+}
+@supports (width: clamp(0px, 1px, 2px)) {
+  .tp-rart {
+    --whole: calc((20.5px - 1rem) * 999);
+    width: clamp(0px, var(--whole), 118px);
+    height: clamp(0px, var(--whole), 121px);
+    margin-inline-end: clamp(0px, var(--whole), 14px);
+  }
+}
+/* «عند الإفطار», brought up by the Maghrib alert's tap: the page's own padding clears the header here (premium-empty.css
+ * .pe); the daily page's 72 px left its name behind it */
+.pe .rp-iftar {
+  scroll-margin-top: 0;
 }
 .tp-rtx {
   flex: 1;

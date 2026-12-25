@@ -39,6 +39,11 @@ export function applyPhoneScale(doc: Document = document): number {
   return s
 }
 
+/** A text's size reckoned from sizes the page was read for (getComputedStyle), as it is written back: in rem. The Android
+ *  web view puts the phone's text size on every size written, px and rem alike, and has it in every size read, the root's
+ *  too (16 px read as 20.8 at 130 %, relay/w1/0066-report.md): written in px it was on it twice. The same size elsewhere. */
+export const inRem = (px: number, root = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16) => `${px / root}rem`
+
 /** Follows the phone's Text Size: now, and each time the app is shown again. Returns the stop. */
 export function followPhoneTextSize(): () => void {
   applyPhoneScale()

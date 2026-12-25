@@ -29,7 +29,24 @@
   background: #f3e9d2 url('./art/paper2.webp') 0 0 / 360px;
   color: var(--pe-ink);
   font-family: var(--font-ui);
+  /* (the first for the web views that do not know the second: Chrome 74, iOS 15.0 to 15.3) */
+  overflow-wrap: break-word;
   overflow-wrap: anywhere;
+  /* what is brought to the page's top (the next control a keyboard or a switch reaches, a new question in «اسأل») stands
+     under the small header (118, header-geometry.ts SMALL) and 8 more, never behind it */
+  scroll-padding-top: calc(env(safe-area-inset-top) + 126px);
+}
+@media (prefers-reduced-motion: reduce) {
+  /* the header stays big there (176, BIG; PaintedHeader.tsx) */
+  .pe {
+    scroll-padding-top: calc(env(safe-area-inset-top) + 184px);
+  }
+}
+/* while a field in the page is typed in, the page ends on the keyboard (components/keyboard-viewport.ts): the column has no
+   room for the home indicator then, and the margin over it put the field's foot 22 px under the keyboard («القرّاء»). The
+   box of «اسأل» holds its own place there */
+html[data-kb] .pe:not(.ak) {
+  margin-bottom: 0;
 }
 .pe[data-light='night'] {
   background: #0f1f45 url('/art/lapis3x.webp') center top / 384px;
@@ -136,6 +153,8 @@
   font-weight: 700;
   font-size: 1.09375rem;
   line-height: 1.5;
+  /* whole-words.ts reads its longest word as it stands whole: broken by the page's own rule it is never seen too wide */
+  overflow-wrap: normal;
   color: #1e3a6b;
   text-align: center;
 }
