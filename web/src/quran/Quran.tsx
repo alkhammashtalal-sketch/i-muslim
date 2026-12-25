@@ -195,11 +195,13 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   )
 }
 
-/** /quran/page/N where no print can be drawn: the sura of that page, at its first ayah, in SuraView. */
+/** /quran/page/N where no print can be drawn: the sura of that page in SuraView, its first ayah at the top, as a place left is opened. A
+ *  page was asked for («ابدأ المراجعة» of the wird, a memorised page), so no ayah's panel stands over it, as a link to an ayah has. */
 function SuraFromPage({ page }: { page: number }) {
   useEffect(() => {
     const [s, a] = PAGES[page - 1] ?? [1, 1]
-    navigate(quranPath(s, a), { replace: true })
+    rememberPlace(s, a, false)
+    navigate(quranPath(s), { replace: true })
   }, [page])
   return null
 }

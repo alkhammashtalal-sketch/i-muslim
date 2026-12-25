@@ -941,6 +941,25 @@ test.describe('from one sura to another, and away (the independent review of 25 
     await page.evaluate(() => window.dispatchEvent(new CustomEvent('recitation-next-sura', { detail: { sura: 19 } })))
     await expect(top(page).locator('h1')).toHaveText('مريم')
   })
+  test('a page of the mushaf where no print is on the phone: its first ayah at the top of the text, and no panel over it', async ({ page }) => {
+    await open(page, '/quran/2')
+    await fromOutside(page, '/quran/page/78?lang=ar')
+    await expect(top(page).locator('h1')).toHaveText('النساء')
+    await page.waitForTimeout(600)
+    expect((await firstUnder(page))!.aya).toBe(7)
+    await expect(line(page)).toHaveText('من الآية ٧')
+    await expect(page.locator('dialog[open]')).toHaveCount(0)
+    await shot(page, 'page-as-text-ar')
+  })
+  test('a word found by the search opens at its own ayah there, not at the first of its page', async ({ page }) => {
+    test.skip(!fs.existsSync(path.resolve(import.meta.dirname, '../public/uthmani/hafs.json')), 'needs the Complex’s words (npm run build makes them)')
+    await open(page, '/quran/2')
+    await fromOutside(page, '/quran/search?lang=ar')
+    await page.getByTestId('quran-search').fill('المقتسمين')
+    await page.locator('.ms-result').first().click()
+    await expect(page.locator('dialog[open]')).toContainText('الحجر')
+    expect(new URL(page.url()).pathname).toBe('/quran/15/90')
+  })
   // what WebView 74 and iOS 15.0–15.3 do not read is taken away: the container's rules and `anywhere`
   test('a long name beside the buttons at the largest text: broken inside, never under them', async ({ page }) => {
     await open(page, '/quran/2', { lang: 'en', size: [360, 640] })

@@ -1,5 +1,7 @@
 // Where a sura opens and what is kept of its reading, the reader's own component and hooks run by React over a page that is
 // a stand-in (the review of 25 December 2026): the ayat are boxes of three lines, the column scrolls and says so.
+import fs from 'node:fs'
+import path from 'node:path'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 // ---- the least of a browser: a document that React mounts on, an address, a column that scrolls
@@ -167,6 +169,26 @@ describe('where a sura opens', () => {
     expect(at.pathname).toBe('/quran/2')
     await to(`/quran/${sura}`)
     expect([top(), live()]).toEqual([want, want])
+  })
+})
+
+describe('a page of the mushaf where no print is drawn', () => {
+  it('its first ayah at the top of the text, and no ayah’s panel over it: «ابدأ المراجعة», a memorised page', async () => {
+    seen.close = null
+    rememberPlace(4, 100, false)
+    for (const [page, sura, aya] of [[78, 4, 7], [604, 112, 1], [77, 4, 1], [3, 2, 6]]) {
+      await to(`/quran/page/${page}`)
+      expect([page, at.pathname, top(), live()]).toEqual([page, `/quran/${sura}`, aya, aya])
+      expect(seen.close, `page ${page}: no panel`).toBeNull()
+      await to('/quran')
+    }
+    // a link to an ayah has its panel, as before
+    await to('/quran/4/7')
+    expect(seen.close).not.toBeNull()
+  })
+  it('a word found is opened at its own ayah there, on its page where a print is drawn', () => {
+    const src = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src/quran/mushaf/SearchPage.tsx'), 'utf8')
+    expect(src).toContain('navigate(pagesHere() ? mushafPagePath(h.page) : quranPath(h.sura, h.aya))')
   })
 })
 
