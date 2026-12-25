@@ -206,7 +206,18 @@ const COVERS: Record<string, { from: string; look?: string; up: (p: Page) => Pro
     away: (p) => p.locator('.bd-back').click(),
   },
   'the whole sky': { from: '/', look: 'viewer', up: (p) => p.locator('[data-testid=sky-open-whole]').click(), shown: '.sv3', away: (p) => p.locator('[data-testid=sky-whole-close]').click() },
-  'the sky’s window': { from: '/', look: 'khalil', up: (p) => p.locator('[data-testid=sky-wide]').click(), shown: '.sky-viewer', away: (p) => p.locator('[data-testid=sky-viewer-close]').click() },
+  'the sky’s window': {
+    from: '/',
+    look: 'maghribi',
+    // the window drawn nearer, then the whole of it
+    up: async (p) => {
+      await p.locator('[data-testid=sky-pad]').focus()
+      await p.keyboard.press('+')
+      await p.locator('[data-testid=sky-wide]').click()
+    },
+    shown: '.sky-viewer',
+    away: (p) => p.locator('[data-testid=sky-viewer-close]').click(),
+  },
   'the voice': { from: '/?voicemode=1', up: (p) => p.locator('.voice-toggle').first().click(), shown: 'dialog.voicemode[open]', away: (p) => p.keyboard.press('Escape') },
 }
 for (const style of STYLES)
