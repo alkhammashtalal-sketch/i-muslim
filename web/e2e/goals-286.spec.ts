@@ -225,6 +225,27 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
       ['time', sheet.locator('input.gr-field[type=time]'), 'y'],
       ['add-time', sheet.getByTestId('goal-time-add'), 'y'],
     ])
+    // PROBE: what the time field holds and what the app wrote on it
+    const probe = async (label: string) => {
+      const f = sheet.getByTestId('goal-reminder-time-0')
+      const o = await f.evaluate((el: HTMLInputElement) => {
+        const cs = getComputedStyle(el)
+        const g = document.createElement('canvas').getContext('2d')!
+        g.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+        const m = g.measureText('8:30 AM')
+        const r = el.getBoundingClientRect()
+        return { inline: el.getAttribute('style'), pad: [cs.paddingTop, cs.paddingBottom], lh: cs.lineHeight, fs: cs.fontSize, ff: cs.fontFamily, disp: cs.display, ai: cs.alignItems, h: r.height, top: r.top, dpr: devicePixelRatio, fa: m.fontBoundingBoxAscent, fd: m.fontBoundingBoxDescent, aa: m.actualBoundingBoxAscent, ad: m.actualBoundingBoxDescent, lang: navigator.language, box: cs.boxSizing, minh: cs.minHeight }
+      })
+      console.log(`PROBE ${lang} ${label} ${JSON.stringify(o)}`)
+      const ink = await inkCentred(page, f, 'y')
+      console.log(`PROBE ${lang} ${label} ink ${JSON.stringify(ink.all)}`)
+      if (process.env.SHOTS) await f.screenshot({ path: `${process.env.SHOTS}/time-${lang}-${label}.png` })
+    }
+    await probe('as it is')
+    await sheet.getByTestId('goal-reminder-time-0').evaluate((el: HTMLElement) => { for (const p of ['padding-top', 'padding-right', 'padding-bottom', 'padding-left']) el.style.removeProperty(p) })
+    await probe('no nudge')
+    await sheet.getByTestId('goal-reminder-time-0').evaluate((el: HTMLElement) => el.style.setProperty('line-height', '32px', 'important'))
+    await probe('line 32')
     // kept with the goal: two times, four weeks (as 28 days), an alarm, the name, the details
     const kept = await page.evaluate(() => JSON.parse(localStorage.getItem('muslim.goals.v1') ?? '[]'))
     expect(kept).toHaveLength(1)
