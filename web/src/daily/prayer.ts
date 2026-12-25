@@ -67,7 +67,8 @@ export function methodParams(method: Method, asrSchool: AsrSchool, at?: LatLng) 
   const params = CalculationMethod[method]()
   params.madhab = asrSchool === 'hanafi' ? Madhab.Hanafi : Madhab.Shafi
   // adhan asks for a seventh of the night above 48° north alone: as far south (Ushuaia, Punta Arenas) it kept the middle of the night,
-  // whose Isha came after the Fajr that follows it. One rule for one latitude, on either side (the coordinator, 25 December 2026, item 9).
+  // whose Isha came after the Fajr that follows it. One part of the night for one latitude, on either side (the coordinator, 25 December
+  // 2026, item 9); in the south on the nights the sun does not reach the angle alone (item 25; prayer-edge.ts byAngle).
   if (at) params.highLatitudeRule = HighLatitudeRule.recommended(new Coordinates(Math.abs(at.lat), at.lng))
   params.polarCircleResolution = PolarCircleResolution.AqrabYaum
   return params

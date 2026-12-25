@@ -185,16 +185,19 @@ describe('the rules a method has of its own, on the first days of the sun', () =
     }
   })
   it('an angle the sun reaches before the night’s part is over decides: Rothera, 29 June 2027, fifteen degrees', () => {
-    // the app's part is a seventh of the night there, as at the same latitude north, and it is over before any method's angle:
-    // the middle of the night, whose part is longer, is given by hand
+    // by the middle of the night, given by hand; and in the app, where in the south the angle decides on every night the sun reaches it
+    // (at the same latitude north a seventh of the night is over before any method's angle)
     const at = { lat: -67.5678, lng: -68.1238 }
     const p = methodParams('NorthAmerica', 'shafi', at)
     p.highLatitudeRule = HighLatitudeRule.MiddleOfTheNight
     const t = edgeTimes(new Coordinates(at.lat, at.lng), new Date(2027, 5, 29), p)
     for (const k of ['fajr', 'isha'] as const) expect(height(at, t[k].getTime()), k).toBeCloseTo(-15, 1)
     const app = dayObject(at, ymd('2027-06-29'), { method: 'NorthAmerica', ramadan: false }).pt
-    const night = DAY - (app.maghrib.getTime() - app.sunrise.getTime())
-    for (const part of [app.sunrise.getTime() - app.fajr.getTime(), app.isha.getTime() - app.maghrib.getTime()]) expect(Math.abs(part - night / 7) / MIN).toBeLessThanOrEqual(3)
+    for (const k of ['fajr', 'isha'] as const) expect(app[k].getTime(), k).toBe(t[k].getTime())
+    const north = { lat: 67.5678, lng: -68.1238 }
+    const winter = dayObject(north, ymd('2027-12-29'), { method: 'NorthAmerica', ramadan: false }).pt
+    const night = DAY - (winter.maghrib.getTime() - winter.sunrise.getTime())
+    for (const part of [winter.sunrise.getTime() - winter.fajr.getTime(), winter.isha.getTime() - winter.maghrib.getTime()]) expect(Math.abs(part - night / 7) / MIN).toBeLessThanOrEqual(3)
   })
 })
 

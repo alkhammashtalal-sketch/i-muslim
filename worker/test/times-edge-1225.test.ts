@@ -4,7 +4,7 @@
 // bit) and against another almanac than the repair's own (astronomy-engine).
 import { describe, expect, it } from 'vitest'
 import { Body, Equator, Horizon, Observer } from '../../web/node_modules/astronomy-engine'
-import { Coordinates, HighLatitudeRule, PrayerTimes, SunnahTimes } from '../../web/node_modules/adhan'
+import { Coordinates, HighLatitudeRule, PrayerTimes, Rounding, SunnahTimes } from '../../web/node_modules/adhan'
 import { autoRule } from '../../web/src/daily/method-auto'
 import { dayObject, dayTimes, isRamadan, methodParams, METHODS, type AsrSchool, type LatLng, type Method, type Ymd } from '../../web/src/daily/prayer'
 import { edgeTimes, FROM_LAT } from '../../web/src/daily/prayer-edge'
@@ -74,7 +74,7 @@ describe('an evening the library gives a false Isha', () => {
     }
   })
   it('and an Isha too late, where the middle of the night is the rule: the same', () => {
-    // Punta Arenas and its neighbours, by the rule the library alone would give them (the app's is a seventh of the night there)
+    // Punta Arenas and its neighbours, by the rule the library alone would give them
     const rows: ['isha' | 'fajr', LatLng, string][] = [
       ['isha', { lat: -53.1628, lng: -70.9092 }, '2027-01-21'],
       ['isha', { lat: -51.6253, lng: -69.2523 }, '2027-01-14'],
@@ -141,7 +141,8 @@ describe('two years of every day, by each country’s own method and three other
         for (const k of ORDER) {
           if (t[k].getTime() === lib[k].getTime()) continue
           expect(['fajr', 'asr', 'isha'], `${say}: ${k}`).toContain(k)
-          if (k === 'asr') continue
+          // (the south's Fajr and Isha, every night of them by every method: «in the south the angle decides» below)
+          if (k === 'asr' || at.lat < 0) continue
           // the library's stands where the sun is not at the angle, by more than ours and by more than its rounding
           const angle = k === 'fajr' ? p.fajrAngle : p.ishaAngle
           const off = (d: Date) => Math.abs(height(at, d) + angle)
@@ -149,8 +150,9 @@ describe('two years of every day, by each country’s own method and three other
         }
       }
   }, 60_000)
-  it('no Isha and no Fajr leaps from one day to the next: 35 minutes at most below the polar circle, where the angle takes over from the rule', () => {
-    for (const [name, at, country] of NORTH.filter(([, at]) => Math.abs(at.lat) < 65)) {
+  // (the south leaps twice a summer, by the coordinator's decision: each of its leaps is named below)
+  it('in the north no Isha and no Fajr leaps from one day to the next: 35 minutes at most below the polar circle, where the angle takes over from the rule', () => {
+    for (const [name, at, country] of NORTH.filter(([, at]) => at.lat > 0 && at.lat < 65)) {
       const { method } = autoRule({ country })
       let was: Six | null = null
       for (let u = Date.UTC(2026, 11, 31); u < Date.UTC(2029, 0, 1); u += DAY) {
@@ -162,14 +164,27 @@ describe('two years of every day, by each country’s own method and three other
   }, 60_000)
 })
 
-describe('as far south as north: one rule for one latitude (the coordinator, 25 December 2026)', () => {
-  // the library asks for a seventh of the night above 48° north alone: with the middle of the night their Isha came after the
-  // Fajr that follows it, on 58 to 89 nights of two years
+describe('in the south the angle decides on every night the sun reaches it, a seventh of the night on the others (the coordinator, 25 December 2026, items 9 and 25)', () => {
+  // The library asks for a seventh of the night above 48° north alone. With the middle of the night, on the nights the sun does not reach
+  // Isha's angle, their Isha came after the Fajr that follows it, on 58 to 89 nights of two years. The seventh is for those nights. On the
+  // others a prayer is at its own sign: a seventh there held Fajr back, which is the end of suhoor, by 25 to 107 minutes in Ramadan 1448.
   const SOUTH: [string, LatLng, string, string][] = [
     ['Ushuaia', { lat: -54.8108, lng: -68.3159 }, 'AR', 'America/Argentina/Ushuaia'],
+    ['Río Grande', { lat: -53.7877, lng: -67.7097 }, 'AR', 'America/Argentina/Ushuaia'],
     ['Punta Arenas', { lat: -53.1628, lng: -70.9092 }, 'CL', 'America/Punta_Arenas'],
+    ['Río Gallegos', { lat: -51.6253, lng: -69.2523 }, 'AR', 'America/Argentina/Rio_Gallegos'],
   ]
-  it('the rule of a place is the rule of its latitude on the other side, by every method', () => {
+  /** What the released app says: the library by its own recommended rule, the middle of the night in the whole of the south. */
+  const released = (at: LatLng, { y, m, d }: Ymd, method: Method) => {
+    const p = methodParams(method, 'shafi', at)
+    p.highLatitudeRule = HighLatitudeRule.recommended(new Coordinates(at.lat, at.lng))
+    expect(p.highLatitudeRule).toBe(HighLatitudeRule.MiddleOfTheNight)
+    return new PrayerTimes(new Coordinates(at.lat, at.lng), new Date(y, m - 1, d), p) as unknown as Six
+  }
+  /** The sun's least height of the night before a day's noon (−1) or after it (+1), by the other almanac. */
+  const lowest = (at: LatLng, dhuhr: number, side: 1 | -1) => Math.min(...[-10, -5, 0, 5, 10].map((k) => height(at, new Date(dhuhr + (side * DAY) / 2 + k * MIN))))
+
+  it('the part of the night of a place is that of its latitude on the other side, by every method', () => {
     for (const method of METHODS)
       for (let lat = 0; lat <= 90; lat += 0.5) {
         const [north, south] = [lat, -lat].map((x) => methodParams(method, 'shafi', { lat: x, lng: 10 }).highLatitudeRule)
@@ -177,22 +192,84 @@ describe('as far south as north: one rule for one latitude (the coordinator, 25 
         expect(north, `${method} ${lat}`).toBe(lat > 48 ? HighLatitudeRule.SeventhOfTheNight : HighLatitudeRule.MiddleOfTheNight)
       }
   })
-  it.each(SOUTH)('%s: every night of two years ends after its Isha, by every method: three hours at least', (_n, at, country) => {
-    expect(METHODS).toContain(autoRule({ country }).method)
+  it.each(SOUTH)('%s: every night of Ramadan 1448: Fajr with the sun 18° down, Isha 17°, as the released app has them, to the bit', (_n, at, country) => {
+    const { method } = autoRule({ country })
+    expect(method).toBe('MuslimWorldLeague')
+    let nights = 0
+    for (let u = Date.UTC(2027, 1, 1); u < Date.UTC(2027, 2, 15); u += DAY) {
+      if (!isRamadan(dayOf(u))) continue
+      nights++
+      const say = new Date(u).toISOString().slice(0, 10)
+      const [t, was] = [ours(at, dayOf(u), method), released(at, dayOf(u), method)]
+      expect(Math.abs(height(at, t.fajr) + 18), `${say} Fajr`).toBeLessThan(0.1)
+      expect(Math.abs(height(at, t.isha) + 17), `${say} Isha`).toBeLessThan(0.1)
+      for (const k of ORDER) expect(t[k].getTime(), `${say} ${k}`).toBe(was[k].getTime())
+    }
+    expect(nights).toBe(29)
+  })
+  it.each(SOUTH)('%s: every night of two years by every method: at the angle where the sun reaches it, a seventh of the night where it does not; Maghrib, Isha, Fajr, sunrise in their order', (_n, at) => {
+    const seen = { sign: 0, none: 0 }
     for (const method of METHODS) {
-      let was: Six | null = null
+      const p = methodParams(method, 'shafi', at)
+      const add = (k: 'fajr' | 'sunrise' | 'maghrib' | 'isha') => (p.methodAdjustments[k] || 0) * MIN
       for (let u = Date.UTC(2026, 11, 1); u < Date.UTC(2028, 11, 1); u += DAY) {
-        const t = ours(at, dayOf(u), method)
-        const say = `${method} ${new Date(u).toISOString().slice(0, 10)}`
-        for (let i = 1; i < 6; i++) expect(t[ORDER[i]].getTime(), `${say}: ${ORDER[i - 1]} then ${ORDER[i]}`).toBeGreaterThan(t[ORDER[i - 1]].getTime())
-        if (was) expect((t.fajr.getTime() - was.isha.getTime()) / MIN, `${say}: the night’s Isha, then this Fajr`).toBeGreaterThan(180)
-        was = t
+        const [eve, morn] = [ours(at, dayOf(u), method), ours(at, dayOf(u + DAY), method)]
+        const say = `${method} the night of ${new Date(u).toISOString().slice(0, 10)}`
+        const seq = [eve.maghrib, eve.isha, morn.fajr, morn.sunrise].map((d) => d.getTime())
+        for (let i = 1; i < 4; i++) expect(seq[i], `${say}: ${seq.map((x) => new Date(x).toISOString().slice(11, 16)).join(' ')}`).toBeGreaterThan(seq[i - 1])
+        // the Moonsighting Committee's are its season's own minutes; Umm al-Qura's Isha and Qatar's are minutes after Maghrib
+        if (method === 'MoonsightingCommittee') continue
+        // (the night is from sunset: Tehran's Maghrib is by an angle of its own)
+        const [set, rise] = [library(at, dayOf(u), method).sunset.getTime(), morn.sunrise.getTime() - add('sunrise')]
+        const seventh = (rise - set) / 7
+        // the times are of whole minutes: half a minute of the sun's fastest, and a whole one where the method rounds up (Singapore's)
+        const minute = 0.25 * Math.cos((at.lat * Math.PI) / 180)
+        const near = 0.02 + minute * (p.rounding === Rounding.Up ? 1 : 0.5)
+        const low = lowest(at, eve.dhuhr.getTime(), 1)
+        const by = (angle: number, time: Date, part: number, which: string) => {
+          if (low < -angle - 0.02) {
+            seen.sign++
+            expect(Math.abs(height(at, time) + angle), `${say}: ${which}, the sun ${height(at, time).toFixed(2)}`).toBeLessThan(near)
+          } else if (low > -angle + 0.02) {
+            seen.none++
+            // (three minutes: the library takes its seventh of the night that follows a day, for its Fajr too)
+            expect(Math.abs(part - seventh) / MIN, `${say}: ${which}, ${part / MIN} minutes of ${seventh / MIN}`).toBeLessThanOrEqual(3)
+          }
+        }
+        by(p.fajrAngle, new Date(morn.fajr.getTime() - add('fajr')), rise - (morn.fajr.getTime() - add('fajr')), 'Fajr')
+        if (!p.ishaInterval) by(p.ishaAngle, new Date(eve.isha.getTime() - add('isha')), eve.isha.getTime() - add('isha') - set, 'Isha')
+        // a night with neither sign: three hours at least between them, as since item 9
+        if (!p.ishaInterval && low > -Math.min(p.ishaAngle, p.fajrAngle)) expect((seq[2] - seq[1]) / MIN, `${say}: the night’s Isha, then the Fajr`).toBeGreaterThan(180)
       }
     }
-  }, 60_000)
+    expect(seen.none).toBeGreaterThan(300)
+    expect(seen.sign).toBeGreaterThan(9000)
+  }, 120_000)
+  it('and each leaps twice a summer and no more, by some two hours and a half: the day its sign ends and the day it comes back', () => {
+    const leaps = (at: LatLng, country: string) => {
+      const { method } = autoRule({ country })
+      const found: string[] = []
+      let was: Six | null = null
+      for (let u = Date.UTC(2026, 11, 1); u < Date.UTC(2027, 11, 1); u += DAY) {
+        const t = ours(at, dayOf(u), method)
+        for (const k of ['isha', 'fajr'] as const) {
+          const by = was ? Math.round((t[k].getTime() - was[k].getTime() - DAY) / MIN) : 0
+          if (Math.abs(by) > 35) found.push(`${k} ${new Date(u).toISOString().slice(0, 10)} ${by}`)
+        }
+        was = t
+      }
+      return found
+    }
+    expect(Object.fromEntries(SOUTH.map(([name, at, country]) => [name, leaps(at, country)]))).toEqual({
+      Ushuaia: ['isha 2027-01-28 148', 'fajr 2027-02-01 -168', 'fajr 2027-11-11 158', 'isha 2027-11-14 -160'],
+      'Río Grande': ['isha 2027-01-24 147', 'fajr 2027-01-29 -149', 'fajr 2027-11-15 162', 'isha 2027-11-18 -156'],
+      'Punta Arenas': ['isha 2027-01-21 151', 'fajr 2027-01-26 -160', 'fajr 2027-11-17 152', 'isha 2027-11-20 -142'],
+      'Río Gallegos': ['isha 2027-01-13 158', 'fajr 2027-01-20 -147', 'fajr 2027-11-24 156', 'isha 2027-11-28 -146'],
+    })
+  })
   it.each([
     [SOUTH[0], ['23:10', '03:57'], ['01:34', '01:33']],
-    [SOUTH[1], ['23:13', '04:15'], ['01:44', '01:44']],
+    [SOUTH[2], ['23:13', '04:15'], ['01:44', '01:44']],
   ] as const)('the night of 25 December 2026: Isha and the Fajr after it, and what they were (%s)', ([, at, country, zone], now, before) => {
     const { method } = autoRule({ country })
     const [eve, next] = [ymd('2026-12-25'), ymd('2026-12-26')]
