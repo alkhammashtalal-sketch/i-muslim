@@ -17,7 +17,7 @@ on:
       check:
         description: 'which check'
         type: choice
-        options: [back, exact, audio, listen, restart, tap, walk]
+        options: [back, bars, exact, audio, listen, restart, tap, walk]
         default: back
       ref:
         description: 'the branch or commit under test'

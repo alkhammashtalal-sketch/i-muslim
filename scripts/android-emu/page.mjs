@@ -6,6 +6,7 @@
 // opened and its recitation started by a touch. For a notification's tap: `open <link> [#hash]`, the app standing open on a
 // page; `at <the page wanted> <what> [what must be in view]`, the page the tap opened; `welcome <what>`, the welcome page
 // shown, as at every launch by the icon (CLAUDE.md §8). `walk <language>`: every page of the app, one after another.
+// `bars`: the page's place between the phone's bars, whatever is done to them.
 // Node alone (24: fetch and WebSocket are built in); nothing to install.
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
@@ -305,16 +306,19 @@ async function listen() {
 
 // ---- every page of the app (DELIVERY-1.4 row 5.8: the oldest web view it serves, Android 10's Chrome 74, and a later one)
 /** The pages by the app's own links (web/src/quran/route.ts, web/src/v2/daily/TodayView.tsx). «/today/mosques» goes home
- *  on Android, by design (native/android/maps.ts). A page reached by a touch has the touch's own selector last. */
+ *  on Android, by design (native/android/maps.ts). A page reached by a touch has the touch's own selector last. After «|»: the
+ *  page the app gives instead, where it has that one switched off (the words and the tajweed lesson in the store's build), or
+ *  its text is another page's (the situations are a part of the adhkar; a mushaf's page with no print on the phone opens its
+ *  first ayah). «=»: this build may show the page before it again (the cloud's has no Riyad, and both its pages say so). */
 const WALK = `home / ; settings / [data-testid=mihrab-settings] ; ask /ask ; about /#about ; language /language ; sources /sources
-  translations /today/translations ; quran /quran ; sura /quran/36 ; sura-short /quran/112 ; ayah /quran/2/255 ; mushaf /quran/page/50
+  translations /today/translations ; quran /quran ; sura /quran/36 ; sura-short /quran/112 ; ayah /quran/2/255 ; mushaf /quran/page/50|/quran/3/1
   saved /quran/saved ; ward /quran/ward ; reciters /quran/reciters ; downloads /quran/downloads ; display /quran/display
   search /quran/search ; hifz /quran/hifz ; books /books ; usul /book/usul ; tawhid /book/tawhid ; hadith /hadith/4196
-  mawaqif /mawaqif ; graves /mawaqif/graves ; adhkar /today/adhkar ; tasbih /today/tasbih ; names /today/names ; words /today/words
+  mawaqif /mawaqif|/today/adhkar ; graves /mawaqif/graves ; adhkar /today/adhkar ; tasbih /today/tasbih ; names /today/names ; words /today/words|/
   times /today/times ; month /today/month ; qibla /today/qibla ; calendar /today/calendar ; goals /today/goals ; name /today/name/5
   salaf /today/salaf/1 ; qudsi /today/qudsi/1 ; friday /today/reminder/friday ; ramadan /today/ramadan ; prayer /today/lesson/prayer
-  wudu /today/lesson/wudu ; hajj /today/lesson/hajj ; tajweed /today/lesson/tajweed ; wird /today/wird ; five /today/wirdfive
-  selftest /today/selftest ; forty /today/forty ; riyad /today/riyad ; riyad-bab /today/riyad/1 ; newmuslim /today/newmuslim
+  wudu /today/lesson/wudu ; hajj /today/lesson/hajj ; tajweed /today/lesson/tajweed|/ ; wird /today/wird ; five /today/wirdfive
+  selftest /today/selftest ; forty /today/forty ; riyad /today/riyad ; riyad-bab /today/riyad/1 = ; newmuslim /today/newmuslim
   shahada /today/newmuslim/shahada ; salah /start/salah ; islam /start/islam`
   .split(/[;\n]/).map((l) => l.trim().split(/\s+/)).filter((l) => l.length > 1)
 /** What stands on the page, in words Chrome 74 reads: its letters on the screen, what runs past the phone's side, and the
@@ -358,7 +362,9 @@ async function walk(lang) {
   all.agent = await js('navigator.userAgent')
   say(`== every page in «${lang}», ${(all.agent.match(/Android \d+/) || [''])[0]}, web view ${(all.agent.match(/Chrome\/[\d.]+/) || [''])[0]}`)
   let before = ''
-  for (const [key, to, touch] of WALK) {
+  for (const [key, ways, last] of WALK) {
+    const [to, ...also] = ways.split('|')
+    const touch = last === '=' ? '' : last
     let why = ''
     try {
       if (!pid() || !front()) (await start('imuslim://quran'), await cdp('Runtime.enable'))
@@ -391,7 +397,7 @@ async function walk(lang) {
       // the same boxes as the page before it: that page still stands there, whatever the address says
       const same = JSON.stringify(s.boxes) === before
       before = JSON.stringify(s.boxes)
-      why = same ? 'the page before it still stands there' : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : s.at !== to ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
+      why = same && last !== '=' ? 'the page before it still stands there' : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : ![to, ...also].includes(s.at) ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
       if (touch) (await back(), await sleep(1800))
     } catch (e) {
       why = `stopped, ${e.message.split('\n')[0]}`
@@ -405,7 +411,86 @@ async function walk(lang) {
   }
 }
 
+// ---- the page between the bars
+/** With a web view older than 140 the app keeps the page between the phone's bars (Capacitor pads the window), whose colours change
+ *  with the pages: the welcome's painting, the lapis, the night, the paper. In the walk of 25 Dec 2026, on Android 10, the page
+ *  was left under them from the first such change to the end: every head under the clock, in one language of the two. So:
+ *  the page opens clear of the bars, and through pages of every ground, slowly and then at a run, the phone's dark theme on and
+ *  off, the keyboard come and gone and the app left and given back, its height never changes; what it was given in between
+ *  counts as well (a page laid out under the bar and back is a jump the eye sees). A newer web view goes under the bars, by
+ *  design: there its own safe area must hold the clock's height. */
+async function bars() {
+  const HOLD = `(() => { window.__h = []; if (!window.__held) { window.__held = 1; addEventListener('resize', () => window.__h.push(innerHeight)) } return 1 })()`
+  const STATE = `JSON.stringify({ h: innerHeight, screen: screen.height, safe: (() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;height:env(safe-area-inset-top)'; document.body.appendChild(d); const v = d.getBoundingClientRect().height; d.remove(); return Math.round(v) })(), seen: (window.__h || []).slice(0, 12) })`
+  const state = async () => JSON.parse(await js(STATE))
+  const PAGES = ['/today/times', '/', '/quran', '/today/ramadan', '/ask', '/', '/books', '/quran/36', '/', '/today/adhkar', '/']
+  for (const lang of ['ar', 'en', 'ar', 'en']) {
+    const name = `«${lang}»`
+    try {
+      seed({ lang, content: lang })
+      await start()
+      let s = await state()
+      const own = s.h
+      const under = s.h >= s.screen - 4
+      const clear = under ? s.safe >= 20 : s.h <= s.screen - 40
+      if (!clear) bad++
+      say(`${clear ? 'PASS' : 'FAIL'} ${name}: opened ${own} of ${s.screen} high, ${under ? `under the bars, its safe area ${s.safe}` : 'between the bars'}`)
+      const same = async (what, keep = false) => {
+        s = await state()
+        const ok = s.h === own && (keep || s.seen.every((h) => h === own))
+        if (!ok) (bad++, quiet(() => shot(`bars-${lang}-${what.replace(/[^a-z]+/gi, '-').slice(0, 30)}`)))
+        say(`${ok ? 'PASS' : 'FAIL'} ${name} ${what}: ${s.h}${s.seen.length ? ` (given in between: ${s.seen.join(' ')})` : ''}`)
+        await js(HOLD)
+      }
+      await js(HOLD)
+      for (const to of PAGES) (await go(to), await sleep(1600))
+      await same('through the pages')
+      for (let i = 0; i < 3; i++) for (const to of PAGES) (await go(to), await sleep(120))
+      await sleep(2500)
+      await same('at a run')
+      await go('/')
+      await tap('[data-testid=mihrab-settings]')
+      await sleep(1500)
+      await same('the settings over the home')
+      await back()
+      await sleep(1500)
+      sh('cmd uimode night yes')
+      await sleep(4000)
+      await same('the phone gone dark')
+      sh('cmd uimode night no')
+      await sleep(4000)
+      await same('and light again')
+      await go('/ask')
+      await until('the question’s box', `document.querySelector('textarea')`)
+      await sleep(1500)
+      await press('the question’s box', `document.querySelector('textarea')`).catch(() => {})
+      await sleep(3000)
+      const typing = await state()
+      if (typing.h === own) say(`   ${name}: the keyboard did not come (or lies over the page)`)
+      if (/mInputShown=true/.test(quiet(() => sh('dumpsys input_method')))) await back()
+      await sleep(3000)
+      await same(`the keyboard come (${typing.h}) and gone`, true)
+      sh('input keyevent 3')
+      await sleep(2500)
+      sh(`am start -W -n ${ID}/.MainActivity`)
+      await sleep(4000)
+      await attach()
+      await same('left and given back')
+      shot(`bars-${lang}`)
+    } catch (e) {
+      bad++
+      quiet(() => shot(`bars-${lang}-stopped`))
+      say(`FAIL ${name}: stopped, ${e.message.split('\n')[0]}`)
+    }
+  }
+  quiet(() => sh('cmd uimode night no'))
+}
+
 const what = process.argv[2]
+if (what === 'bars') {
+  await bars()
+  process.exit(bad ? 1 : 0)
+}
 if (what === 'walk') {
   await walk(process.argv[3] || 'ar').catch((e) => (bad++, say(`FAIL the walk stopped: ${e.message.split('\n')[0]}`)))
   process.exit(bad ? 1 : 0)
@@ -473,7 +558,7 @@ if (what === 'welcome') {
   say(`${ok ? 'PASS' : 'FAIL'} ${name}: ${JSON.stringify(got)}${ok ? '' : ` (wanted the welcome page at /; in front: ${front()})`}`)
   process.exit(ok ? 0 : 1)
 }
-if (what !== 'back') (console.error('page.mjs back | seed | listen | open | at | welcome | walk'), process.exit(2))
+if (what !== 'back') (console.error('page.mjs back | seed | listen | open | at | welcome | walk | bars'), process.exit(2))
 await backButton()
 say(bad ? `${bad} not as wanted` : 'all as wanted')
 process.exit(bad ? 1 : 0)
