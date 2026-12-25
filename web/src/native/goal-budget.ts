@@ -16,21 +16,19 @@
 // left (GoalReminders.swift topUp), never taking a prayer's place. Android has no such limit but follows the same plan.
 // Pure: worker/test/goals-280.test.ts (it fails if more than 64 are planned or a prayer leaves for a goal).
 import type { GoalAlert } from '../daily/goal-reminders'
-import { IOS_PENDING_LIMIT, type PlannedAlert } from './bells'
+import { IOS_PENDING_LIMIT, isBell, PRAYER_FLOOR_DAYS, type PlannedAlert } from './bells'
 
 /** The goals are planned this many days ahead, today counted. */
 export const GOAL_DAYS = 3
-/** The prayers of this many days ahead are never given up for a goal. */
-export const PRAYER_FLOOR_DAYS = 7
+/** The prayers of this many days ahead are never given up for a goal, nor for another reminder (bells.ts planAlerts). */
+export { isBell, PRAYER_FLOOR_DAYS }
 const DAY_MS = 86_400_000
-const BELLS = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'])
 const LINKED = new Set(['adhkarMorning', 'adhkarEvening'])
-export const isBell = (kind: string) => BELLS.has(kind)
 const SUHOOR = 'suhoor'
 
 export type Budgeted = { alerts: (PlannedAlert | GoalAlert)[]; base: PlannedAlert[]; goals: GoalAlert[] }
 
-/** The settings' plan (`base`, bells.ts planAlerts, at most 64 in time order, with the suhoor's notifications when
+/** The settings' plan (`base`, bells.ts planAlerts, at most 64: the prayers of these days first; with the suhoor's notifications when
  *  they are planned: suhoor.ts suhoorAlerts) and the goals' alerts, as one plan of at most `limit`. */
 export function budgetPlan(base: readonly PlannedAlert[], goals: readonly GoalAlert[], now: number, limit = IOS_PENDING_LIMIT): Budgeted {
   const cap = Math.max(0, Math.min(limit, IOS_PENDING_LIMIT))

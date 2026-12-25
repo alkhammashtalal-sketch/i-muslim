@@ -258,11 +258,20 @@ describe('1.4.0 defaults: iOS\'s 64 (no scheduling change: the planner as it is,
     expect(min).toBeGreaterThanOrEqual(7)
   })
 
-  it('why the alert before the prayer and the iqama stay off by default: with them on, the 64 hold fewer than seven days', () => {
+  // Until prayers-first-1225 these two took the prayers' own places (fewer than seven days); now the seven days stay and
+  // what is short is the two themselves: still the reason they are off by default.
+  it('why the alert before the prayer and the iqama stay off by default: with them on, the seven days of the prayers stay and the 64 hold only a few days of the two', () => {
     const plan = planAlerts({ ...base(), pre: { on: true, min: 15 }, iqama: { on: true, min: { fajr: 25, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } } })
     const days = fullDays(plan)
-    console.log(`defaults140: with pre-alert and iqama the 64 hold ${days} whole days of the five prayers`)
-    expect(days).toBeLessThan(7)
+    const pre = plan.filter((a) => a.kind.startsWith('pre')).length / 5
+    const iqama = plan.filter((a) => a.kind.startsWith('iq')).length / 5
+    console.log(`defaults140: with pre-alert and iqama the 64 hold ${days} whole days of the five prayers, ${pre} of the pre-alert, ${iqama} of the iqama`)
+    expect(plan).toHaveLength(IOS_PENDING_LIMIT)
+    expect(days).toBe(7)
+    expect(pre).toBeGreaterThan(0)
+    expect(iqama).toBeGreaterThan(0)
+    expect(pre).toBeLessThan(4)
+    expect(iqama).toBeLessThan(4)
   })
 })
 
